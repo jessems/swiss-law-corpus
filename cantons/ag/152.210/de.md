@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4290/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/4292/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Geschäftsführung des Grossen Rates
 (Geschäftsordnung, GO)
-Vom 4. Juni 1991 (Stand 1. Januar 2013)
+Vom 4. Juni 1991 (Stand 1. April 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 86 Abs. 2 der Kantonsverfassung, § 8 des Gesetzes über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung (Geschäftsverkehrsgesetz [GVG]) vom 19. Juni
@@ -292,7 +292,8 @@ Kommission für allgemeine Verwaltung;
 8.
 Kommission für Volkswirtschaft und Abgaben;
 9.
-Geschäftsprüfungskommission.
+Geschäftsprüfungskommission;
+10. * Einbürgerungskommission.
 2
 Der Rat legt zu Beginn jeder Amtsperiode auf Vorschlag des Büros die Zahl der
 Kommissionsmitglieder und ihrer Stellvertreter fest. Das Büro wählt daraufhin die
@@ -341,25 +342,23 @@ Die Kommission für Aufgabenplanung und Finanzen ist für die Belange der Finanz
 Finanzkontrolle einen besonderen Ausschuss. Der Ausschuss besteht aus dem Präsidenten und zwei weiteren Mitgliedern der Kommission. *
 1
 
-7
-
-152.210
-
 § 20 * Besondere Zuständigkeiten
-1
 Die Kommission für Justiz hat zusätzlich die folgenden Zuständigkeiten:
-1.
-Behandlung der Begnadigungs- und Einbürgerungsgesuche gemäss Gesetzgebung über die Begnadigung und das Bürgerrecht;
+1. * Behandlung der Begnadigungsgesuche gemäss Gesetzgebung über die Begnadigung;
 2.
 Behandlung von Petitionen, die an den Grossen Rat gerichtet sind und ihr
 zugewiesen werden;
 3. * …
 3bis. * Unterbreitung von Disziplinarfällen an das Justizgericht;
+
+1
+
+7
+
+152.210
 3ter. * Festlegung der einzelnen Pensen der hauptamtlichen Richterinnen und Richter
 sowie der Zahl der nebenamtlichen Richterinnen und Richter für das Obergericht und das Spezialverwaltungsgericht;
-3quater. *Zustimmung zum Einsatz von Oberrichterinnen und Oberrichtern als
-Ersatzrichterinnen und Ersatzrichter am Obergericht sowie Festlegung des
-Umfangs des Einsatzes;
+3quater. * Zustimmung zum Einsatz von Oberrichterinnen und Oberrichtern als Ersatzrichterinnen und Ersatzrichter am Obergericht sowie Festlegung des Umfangs des Einsatzes;
 4.
 Prüfung der fachlichen und persönlichen Eignung von Richterinnen und Richtern, die vom Grossen Rat zu wählen sind.
 2
@@ -403,9 +402,6 @@ Die Akten der zur Behandlung gelangenden Einbürgerungs- und Begnadigungsgesuche
 
 …
 
-8
-
-152.210
 § 30 *
 
 …
@@ -414,6 +410,9 @@ Die Akten der zur Behandlung gelangenden Einbürgerungs- und Begnadigungsgesuche
 
 …
 
+8
+
+152.210
 2.3.3. Nichtständige Kommissionen
 § 32
 Aufgabe
@@ -443,9 +442,6 @@ Fraktionen und Kommissionen über Verfahrensfragen, namentlich über die Geschä
 Das Ratspräsidium lädt die Präsidenten der Fraktionen und Kommissionen zur
 Präsidentenkonferenz ein, so oft es die Geschäfte erfordern.
 
-9
-
-152.210
 2.5. Protokollführung und Parlamentsdienst *
 § 35
 Beschlussprotokoll
@@ -455,8 +451,13 @@ Verhandlungsgegenstände und hält die Anträge, die Ergebnisse von Abstimmungen
 und Wahlen sowie die Beschlüsse fest.
 2
 Es wird vom Präsidenten und vom Protokollführer unterzeichnet.
+
+9
+
+152.210
 § 36
 Ratsprotokoll
+1
 Das Ratsprotokoll wird vom Präsidenten und vom Protokollführer unterzeichnet.
 Es enthält wörtlich insbesondere als Bestandteile: *
 a) * den Inhalt der Verhandlungen, insbesondere die Wortmeldungen, die Anträge,
@@ -471,8 +472,6 @@ Das Ratsprotokoll ist jedem Redner zu allfälligen formellen Verbesserungen, die
 den Inhalt der Rede nicht ändern dürfen, vorzulegen.
 3
 Das Ratsprotokoll wird veröffentlicht. *
-1
-
 § 37
 Kanzlei
 …*
@@ -502,27 +501,24 @@ e)
 Protokollführung in den Kommissionen, im Plenum und in den übrigen Organen des Grossen Rates;
 f)
 Sekretariatsdienste wie Bereitstellung und Versand der Einladungen und Akten;
+g)
+Abwicklung des Rechnungswesens für den Grossen Rat und seine Organe;
+h)
+Sicherstellung der Informatikunterstützung;
+i)
+Sicherstellung des Weibeldienstes;
+j)
+Führung der Sekretariate von Kommissionen des Grossen Rates;
+k)
+Beratung in Rechtsfragen;
+l)
+Dokumentationsdienst zu Gunsten der Ratsmitglieder und der Kommissionen;
+m) Information der Öffentlichkeit.
 1
 
 10
 
 152.210
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-
-Abwicklung des Rechnungswesens für den Grossen Rat und seine Organe;
-Sicherstellung der Informatikunterstützung;
-Sicherstellung des Weibeldienstes;
-Führung der Sekretariate von Kommissionen des Grossen Rates;
-Beratung in Rechtsfragen;
-Dokumentationsdienst zu Gunsten der Ratsmitglieder und der Kommissionen;
-Information der Öffentlichkeit.
-
 2.6. Arbeitsplätze der Ratsmitglieder
 § 40
 Bereitstellung
@@ -557,13 +553,14 @@ Ratssekretär. *
 Die Namen der entschuldigt und unentschuldigt Abwesenden sind im Ratsprotokoll festzuhalten.
 1
 
-11
-
-152.210
 § 43
 Eingang neuer Geschäfte
 1
 Zu Beginn jeder Sitzung wird für die Ratsmitglieder eine Liste mit den neu eingegangenen Vorlagen aufgelegt.
+
+11
+
+152.210
 § 43a * Verordnungen zum Bundesrecht
 1
 Der Regierungsrat teilt dem Grossen Rat den Gegenstand der erlassenen Verordnungen zum Vollzug von Bundesrecht im Sinne von § 91 Abs. 2bis lit. a und b der
@@ -603,19 +600,21 @@ Redezeiten gewähren. *
 3
 Der Rat kann für einzelne Debatten die Redezeit der Ratsmitglieder generell auf
 fünf Minuten beschränken.
-
-12
-
-152.210
 § 47
 Organisierte Debatte
 1
 Für die Behandlung eines Geschäftes kann der Rat auf Antrag des Büros die Gesamtredezeit beschränken.
+
+12
+
+152.210
 2
+
 Das Büro verteilt die festgelegte Gesamtredezeit angemessen auf die Kommissionsberichterstatter, die Vertreter des Regierungsrates und der Justizleitung sowie die
 Fraktionen und die Ratsmitglieder, die keiner Fraktion angehören. Die Fraktionen
 teilen dem Präsidenten rechtzeitig mit, wie die ihnen zustehende Redezeit auf ihre
 Mitglieder verteilt wird. *
+
 § 48
 Eintreten auf die Vorlage
 Im Eintretensbeschluss entscheidet der Grosse Rat, ob er ein Geschäft behandeln
@@ -1474,6 +1473,8 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+08.05.2012
+08.05.2012
 
 Inkrafttreten
 01.08.2005
@@ -1526,6 +1527,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.04.2013
+01.04.2013
 
 Element
 § 36 Abs. 1
@@ -1578,6 +1581,8 @@ Ingress
 § 47 Abs. 2
 § 52 Abs. 1
 § 67 Abs. 2
+§ 17 Abs. 1, lit. 10.
+§ 20 Abs. 1, lit. 1.
 
 Änderung
 geändert
@@ -1629,6 +1634,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 
 AGS Fundstelle
@@ -1682,6 +1689,8 @@ AGS 2012/6-5
 AGS 2012/6-5
 AGS 2012/6-5
 AGS 2012/6-5
+AGS 2013/1-8
+AGS 2013/1-8
 
 25
 
@@ -1712,6 +1721,7 @@ Ingress
 § 15 Abs. 4
 § 15 Abs. 5
 § 17
+§ 17 Abs. 1, lit. 10.
 § 17 Abs. 4
 § 18
 § 19 Abs. 1
@@ -1720,6 +1730,7 @@ Ingress
 § 19 Abs. 4
 § 19 Abs. 5
 § 20
+§ 20 Abs. 1, lit. 1.
 § 20 Abs. 1, lit. 3.
 § 20 Abs. 1, lit. 3bis.
 § 20 Abs. 1, lit. 3ter.
@@ -1749,8 +1760,6 @@ Titel 2.5.
 § 41
 § 41 Abs. 2
 § 41 Abs. 3
-§ 42 Abs. 3
-§ 43a
 
 26
 
@@ -1778,6 +1787,7 @@ Beschluss
 11.01.2005
 11.01.2005
 11.01.2005
+08.05.2012
 11.01.2005
 11.01.2005
 11.01.2005
@@ -1786,6 +1796,7 @@ Beschluss
 11.01.2005
 11.01.2005
 11.01.2005
+08.05.2012
 06.12.2011
 06.12.2011
 06.12.2011
@@ -1815,8 +1826,6 @@ Beschluss
 20.11.2001
 20.11.2001
 20.11.2001
-18.03.1997
-11.01.2005
 
 Inkrafttreten
 01.05.2005
@@ -1842,6 +1851,7 @@ Inkrafttreten
 01.05.2005
 01.05.2005
 01.05.2005
+01.04.2013
 01.08.2005
 01.08.2005
 01.08.2005
@@ -1850,6 +1860,7 @@ Inkrafttreten
 01.08.2005
 01.05.2005
 01.05.2005
+01.04.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1879,8 +1890,6 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2002
-28.04.1997
-01.05.2005
 
 Änderung
 geändert
@@ -1907,6 +1916,7 @@ eingefügt
 eingefügt
 totalrevidiert
 eingefügt
+eingefügt
 totalrevidiert
 geändert
 geändert
@@ -1914,6 +1924,7 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1943,8 +1954,6 @@ totalrevidiert
 Titel geändert
 geändert
 geändert
-geändert
-totalrevidiert
 
 AGS Fundstelle
 AGS 2005 S. 82
@@ -1970,6 +1979,7 @@ AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
+AGS 2013/1-8
 AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
@@ -1978,6 +1988,7 @@ AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
+AGS 2013/1-8
 AGS 2012/6-5
 AGS 2012/6-5
 AGS 2012/6-5
@@ -2007,11 +2018,11 @@ AGS 2005 S. 82
 AGS 2001 S. 266
 AGS 2001 S. 266
 AGS 2001 S. 266
-AGS 1997 S. 83
-AGS 2005 S. 82
 
 152.210
 Element
+§ 42 Abs. 3
+§ 43a
 § 45 Abs. 1
 § 45 Abs. 1
 § 45 Abs. 3
@@ -2064,6 +2075,8 @@ Titel 6.
 § 92a
 
 Beschluss
+18.03.1997
+11.01.2005
 11.01.2005
 06.12.2011
 06.12.2011
@@ -2116,6 +2129,8 @@ Beschluss
 18.09.2007
 
 Inkrafttreten
+28.04.1997
+01.05.2005
 01.05.2005
 01.01.2013
 01.01.2013
@@ -2169,6 +2184,8 @@ Inkrafttreten
 
 Änderung
 geändert
+totalrevidiert
+geändert
 geändert
 geändert
 totalrevidiert
@@ -2220,6 +2237,8 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+AGS 1997 S. 83
+AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2012/6-5
 AGS 2012/6-5
