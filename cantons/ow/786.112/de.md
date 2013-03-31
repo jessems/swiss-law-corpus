@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.112"
 title: "Ausführungsbestimmungen über geschützte Tier- und Pflanzenarten"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/68656/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/68660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13398"
 format: "pdf"
 ---
@@ -12,17 +12,19 @@ format: "pdf"
 786.112
 Ausführungsbestimmungen
 über geschützte Tier- und Pflanzenarten
-vom 18. Dezember 19901
-
+vom 18. Dezember 1990 (Stand 1. April 2013)
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 20 Absatz 2 des Bundesgesetzes über den Naturund Heimatschutz vom 1. Juli 19662,
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19683
+in Ausführung von Artikel 20 Absatz 2 des Bundesgesetzes über den
+Natur- und Heimatschutz vom 1. Juli 19661),
+gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19682)
 sowie Artikel 27 und 39 der Verordnung über den Natur- und
-Landschaftsschutz vom 30. März 19904,
+Landschaftsschutz vom 30. März 19903),
 erlässt folgende Ausführungsbestimmungen:
 Art. 1
 
 Zweck
+
+1
 
 Diese Ausführungsbestimmungen bezeichnen die ganz oder teilweise
 geschützten Tier- und Pflanzenarten sowie deren Schutzumfang.
@@ -55,23 +57,104 @@ Vollständig geschützte Tierarten
 
 In Ergänzung zu den durch die Jagd- und Fischereigesetzgebung
 geschützten Tiere dürfen die im Anhang 1 aufgeführten Tierarten weder
-vernichtet noch aus ihrem Lebensraum entfernt werden. Eier, Larven sowie
-Nester sind in den Schutz eingeschlossen.
+vernichtet noch aus ihrem Lebensraum entfernt werden. Eier, Larven
+sowie Nester sind in den Schutz eingeschlossen.
+
+1
+2
+3
+
+SR 451
+GDB 101.0
+GDB 786.11
+
+OGS 1991, 45
+
+786.112
 2
 
 Ist das Entfernen geschützter Tierarten unumgänglich, so hat dies in
-Absprache mit dem Amt für Wald und Raumentwicklung5 zu erfolgen.
+Absprache mit dem Amt für Wald und Raumentwicklung zu erfolgen. *
+Art. 3a *
+
+Teilweise geschützte Tierarten
+a. Schutz der Dunklen Europäischen Biene
+
+1
+
+Die Reinrassigkeit der Dunklen Europäischen Biene (Apis mellifera
+mellifera) ist dauerhaft zu erhalten. Kreuzungen mit anderen Bienenarten
+sind soweit zu verhindern, als sich dies als möglich und zumutbar erweist.
+Im Übrigen darf sie weiterhin wirtschaftlich genutzt und im Krankheitsfall
+auch getötet werden.
+2
+
+Das Halten jeglicher fremder Bienenrassen im Einzugsgebiet der
+Belegstation
+im
+Grossen
+Melchtal
+ist
+gemäss
+folgender
+Gebietsabgrenzung verboten:
+Grenzen: Ab Gräfimattstand (P2050) entlang der Kantonsgrenze
+Obwalden–Nidwalden über Widderfeldstock–Nünalphorn–Huetstock bis
+Graustock, entlang der Kantonsgrenze Obwalden–Bern Gwärtler–
+Spycherflue–Rothorn bis Wit Ris, von da dem Grat entlang über
+Hochstollen–Brünighaupt–Bachegg–Bockistock–Heitlistock bis Wandelen
+über den Arnigrat bis Höch Dossen. Von da entlang dem Grat über
+Schiltiflue zu Unter Büelen (P1150) über Barfeld (P940) zur Melchaa,
+Richtung Muri (P803), der Kuppe entlang zur Flue (P1237) zur Linderen
+(P1427), Richtung Burch (P1682) zum Hüser und von da wieder zum
+Gräfimattstand.
+Art. 3b *
+
+b. Widerhandlungen und Wiederherstellung
+
+1
+
+Widerhandlungen gegen die Vorschriften von Art. 3a Abs. 2 dieser
+Ausführungsbestimmungen sind nach Art. 34 Bst. d der Verordnung über
+den Natur- und Landschaftsschutz (Naturschutzverordnung) 4) strafbar.
+2
+
+Entstehen durch eine Widerhandlung Schäden, wie insbesondere eine
+Beeinträchtigung der Reinrassigkeit der Dunklen Europäischen Biene, so
+kann die fehlbare Person in sinngemässer Anwendung von Art. 35 der
+Verordnung
+über
+den
+Naturund
+Landschaftsschutz
+(Naturschutzverordnung)5) zur Wiederherstellung des ursprünglichen
+Zustands bzw. zum Ersatz des entstandenen Schadens verhalten
+werden.
+
+4
+5
+
+2
+
+GDB 786.11
+GDB 786.11
+
+786.112
 Art. 4
 
 Vollständig geschützte Pflanzenarten
 
+1
+
 Die im Anhang 2 aufgeführten Pflanzenarten dürfen weder vernichtet
-beziehungsweise gesammelt noch aus ihrem Lebensraum entfernt werden.
+beziehungsweise gesammelt noch aus ihrem Lebensraum entfernt
+werden.
 Art. 5
 
 Teilweise geschützte Pflanzenarten
 
 1
+
 Von den im Anhang 3 aufgeführten Pflanzenarten dürfen ausserhalb von
 Pflanzenschutzgebieten höchstens Sträusse von fünf Stück gesammelt
 werden, wenn die Art am betreffenden Standort häufig vorkommt.
@@ -84,38 +167,154 @@ Art. 6
 Besondere Schutzvorschriften
 
 1
-Schilf, See- und Teichrosen im Ufer- beziehungsweise Wasserbereich von
-Gewässern dürfen weder ausgegraben, überschüttet noch bedeckt, bedüngt
-oder auf andere Weise vernichtet werden.
+
+Schilf, See- und Teichrosen im Ufer- beziehungsweise Wasserbereich
+von Gewässern dürfen weder ausgegraben, überschüttet noch bedeckt,
+bedüngt oder auf andere Weise vernichtet werden.
 2
 
 Das Befahren dieser Pflanzenbestände mit Booten oder Sportgeräten ist
 verboten.
-
-AB über geschützte Tier- und Pflanzenarten
-
 Art. 7
-
-786.112
 
 Übergangsbestimmung
 
-Die nach bisherigem Recht bestehenden Pflanzenschutzgebiete, welche im
-Gelände durch Tafeln gekennzeichnet sind und in denen jedes Pflücken,
-Ausgraben, Ausreissen und Überdecken von wildwachsenden Pflanzen
-verboten ist, bleiben bis zum Erlass kantonaler Schutzpläne in Kraft.
+1
+
+Die nach bisherigem Recht bestehenden Pflanzenschutzgebiete, welche
+im Gelände durch Tafeln gekennzeichnet sind und in denen jedes
+Pflücken, Ausgraben, Ausreissen und Überdecken von wildwachsenden
+Pflanzen verboten ist, bleiben bis zum Erlass kantonaler Schutzpläne in
+Kraft.
 Art. 8
 
 Aufhebung bisherigen Rechts
 
-Der Regierungsratsbeschluss betreffend den Schutz der Weinbergschnecke
-vom 8. Mai 19676 wird aufgehoben.
+1
+
+Der
+Regierungsratsbeschluss
+betreffend
+den
+Weinbergschnecke vom 8. Mai 19676) wird aufgehoben.
 Art. 9
+1
+
+6
+
+Schutz
+
+der
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. Januar 1991 in Kraft.
 
+OGS 1971, 13
+3
+
+786.112
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 1991, 45
+geändert durch
+- die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1.
+August 2007 (OGS 2007, 26 und 35),
+- Nachtrag vom 5. Februar 2013, in Kraft seit 1. April 2013 (OGS 2013, 6)
+
+4
+
+786.112
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.12.1990
+01.05.2007
+
+01.01.1991
+01.08.2007
+
+Erlass
+Art. 3 Abs. 2
+
+Erstfassung
+geändert
+
+05.02.2013
+05.02.2013
+
+01.04.2013
+01.04.2013
+
+Art. 3a
+Art. 3b
+
+eingefügt
+eingefügt
+
+OGS 1991, 45
+OGS 2007, 26
+und 35
+OGS 2013, 6
+OGS 2013, 6
+
+5
+
+786.112
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+Art. 3 Abs. 2
+
+18.12.1990
+01.05.2007
+
+01.01.1991
+01.08.2007
+
+Erstfassung
+geändert
+
+Art. 3a
+Art. 3b
+
+05.02.2013
+05.02.2013
+
+01.04.2013
+01.04.2013
+
+eingefügt
+eingefügt
+
+OGS 1991, 45
+OGS 2007, 26
+und 35
+OGS 2013, 6
+OGS 2013, 6
+
+6
+
+786.112
 ANHANG 1
 zu den Ausführungsbestimmungen über den Artenschutz:
 Vollständig geschützte Tierarten
@@ -176,6 +375,8 @@ Boloria aquilonaris
 Eurodryas aurinia
 Maculinea arion
 Maculinea alcon
+Maculinea teleius
+Maculinea nausithous
 
 Schmetterlingshaft
 Apollo
@@ -195,14 +396,10 @@ Hochmoor-Perlmutterfalter
 Skabiosenscheckenfalter
 Schwarzgefleckter Bläuling
 Kleiner Moorbläuling
-
-AB über geschützte Tier- und Pflanzenarten
-
 Grosser Moorbläuling
 Dunkler Moorbläuling
 
-Maculinea teleius
-Maculinea nausithous
+786.112
 
 Schnecken:
 Weinbergschnecke
@@ -288,6 +485,14 @@ Gegenblättriger Steinbrech
 Zweiblütiger Steinbrech
 GrossbIütiger Steinbrech
 Trauben-Steinbrech
+
+Saxifragaceae:
+Saxifraga oppositifolia
+Saxifraga biflora
+Saxifraga macropetala
+Saxifraga paniculata
+
+786.112
 Strauss-Steinbrech
 Blaugrüner Steinbrech
 Sternblütiger Steinbrech
@@ -300,11 +505,6 @@ Mannsschild Steinbrech
 Séguiers Steinbrech
 Moschus-Steinbrech
 
-Saxifragaceae:
-Saxifraga oppositifolia
-Saxifraga biflora
-Saxifraga macropetala
-Saxifraga paniculata
 Saxifraga halleri
 Saxifraga caesia
 Saxifraga stellaris
@@ -326,10 +526,6 @@ Droseraceae:
 Drosera anglica
 Drosera rotundifolia
 Dorsera obovata
-
-786.112
-
-AB über geschützte Tier- und Pflanzenarten
 
 Rosengewächse:
 Blutauge
@@ -393,11 +589,14 @@ Cyclamen purpurascens
 
 Nelkengewächse:
 Pracht-Nelke
-Stein-Nelke
-Stengelloses Leimkraut
 
 Caryophyllaceae:
 Dianthus superbus
+
+786.112
+Stein-Nelke
+Stengelloses Leimkraut
+
 Dianthus silvester
 silene acaulis
 
@@ -466,15 +665,6 @@ Alisma lanceolatum
 Liliengewächse:
 Paradieslilie
 Türkenbund
-
-Liliaceae:
-Paradisea liliastrum
-Lilium martagon
-
-786.112
-
-AB über geschützte Tier- und Pflanzenarten
-
 Feuerlilie
 Faltenlilie
 Aestige Graslilie
@@ -482,6 +672,9 @@ Astlose Graslilie
 Maiglöckchen
 Bisamhyazinthe
 
+Liliaceae:
+Paradisea liliastrum
+Lilium martagon
 Lilium bulbiferum croceum
 Lloydia serotina
 Anthericum ramosum
@@ -498,6 +691,8 @@ Amaryllidiaceae:
 Narcissus pseudonarcissus
 Narcissus radiiflorus
 Narcissus poeticus
+
+786.112
 
 Schwertliliengewächse:
 Gelbe Schwertlilie
@@ -591,6 +786,8 @@ Hammarbya monophyllos
 Liparis loeselii
 Corallorhiza trifida
 
+786.112
+
 Rohrkolbengewächse:
 Breitblättriger Rohrkolben
 Schuttleworths Rohrkolben
@@ -600,10 +797,6 @@ Typhaceae:
 Thypha latifolia
 Thypha shuttleworthii
 Thypha minima
-
-786.112
-
-AB über geschützte Tier- und Pflanzenarten
 
 Igelkolbengewächse:
 Ästiger Igelkolben
@@ -622,7 +815,6 @@ Araceae:
 Acorus calamus
 
 Einteilung nach BINZ/HEITZ (1986)
-
 ANHANG 3
 zu den Ausführungsbestimmungen über den Artenschutz:
 Teilweise geschützte Pflanzenarten
@@ -678,6 +870,15 @@ Clusius Enzian
 Kochscher Enzian
 Aufgeblasener Enzian
 Schnee-Enzian
+
+Gentianaceae:
+Gentiana cruciata
+Gentiana clusii
+Gentiana acaulis
+Gentiana utriculosa
+Gentiana nivalis
+
+786.112
 Bayrischer Enzian
 RundbIättriger Enzian
 Frühlings-Enzian
@@ -686,12 +887,6 @@ Gefranster Enzian
 Zarter Enzian
 Reichästiger Enzian
 
-Gentianaceae:
-Gentiana cruciata
-Gentiana clusii
-Gentiana acaulis
-Gentiana utriculosa
-Gentiana nivalis
 Gentiana bavarica
 Gentiana orbicularis
 Gentiana verna
@@ -727,39 +922,13 @@ Scilla bifolia
 Scheingräser:
 Scheiden-Wollgras
 Scheuchzers Wollgras
+Schmalblättriges Wollgras
+Breitblättriges Wollgras
 
 Cyperaceae:
 Eriophorum vaginatum
 Eriophorum scheuchzeri
-
-786.112
-
-AB über geschützte Tier- und Pflanzenarten
-
-Schmalblättriges Wollgras
-Breitblättriges Wollgras
-
-786.112
-
 Eriophorum angustifolium
 Eriophorum latifolium
 
 Einteilung nach BINZ/HEITZ (1986)
-
-1
-
-2
-3
-4
-5
-6
-
-LB XXI, 158; geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
-(ABl 2007, 810 und 1003)
-SR 451
-GDB 101
-GDB 786.11
-Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 19.)
-LB XII, 34
