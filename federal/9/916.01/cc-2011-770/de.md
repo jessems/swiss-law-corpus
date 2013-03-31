@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130201-de-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Februar 2013)
+vom 26. Oktober 2011 (Stand am 1. April 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -1021,7 +1021,7 @@ Anhang 4 Ziff. 49 2327 3417 Ziff. III 2 4477 Ziff. IV 62 4631 4971 6225, 2008 35
 Agrareinfuhrverordnung
 
 Anhang 118
-(Art. 1, 4, 5, 7, 10, 27, 32, 34 und 37)
+(Art. 1, 4, 5, 7, 10, 27, 32, 34, 37)
 
 Verzeichnis der anwendbaren Zollansätze bei der Einfuhr von
 landwirtschaftlichen Erzeugnissen mit Angabe der GEB-Pflicht,
@@ -1077,8 +1077,8 @@ in der TZV geregelt.
 18
 
 Bereinigt gemäss Ziff. I der V des WBF vom 17. Sept. 2012 (AS 2012 5059), vom
-31. Okt. 2012 (AS 2012 6229) und vom 22. Jan. 2013, in Kraft seit 1. Febr. 2013
-(AS 2013 329).
+31. Okt. 2012 (AS 2012 6229) und vom 18. März. 2013, in Kraft seit 1. April 2013
+(AS 2013 901).
 
 17
 
@@ -7761,24 +7761,24 @@ Zollansatz je 100 kg brutto
 1702.9034
 1702.9038
 
-5.00
-5.00
-5.00
+10.00
+10.00
+10.00
 18.70
 18.70
-5.00
-4.80
-6.40
-13.40
-6.70
-13.40
+10.00
+6.00
+8.00
+16.60
+7.10
+16.60
 0.00
-5.00
+10.00
 0.00
-6.40
+8.00
 18.70
 18.70
-1.50
+4.50
 0.00
 10.00
 10.00
@@ -8042,8 +8042,8 @@ brutto
 3.00
 28.35
 51.50
-0.00 *
-0.00 *
+0.00
+0.00
 45.90
 43.00
 3.00
@@ -8225,7 +8225,7 @@ brutto
 40.00
 0.00
 0.00
-0.00 *
+0.00
 3.00
 0.95
 0.00
@@ -8317,8 +8317,8 @@ brutto
 28.35
 55.00
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
 0.00
 0.00
 45.90
@@ -8334,8 +8334,8 @@ brutto
 57.00
 0.00
 
-Fassung gemäss Ziff. I der V des BLW vom 21. Jan. 2013, in Kraft seit 1. Febr. 2013
-(AS 2013 325).
+Fassung gemäss Ziff. I der V des BLW vom 18. März 2013, in Kraft seit 1. April 2013
+(AS 2013 903).
 
 916.01
 
@@ -8405,8 +8405,8 @@ brutto
 [1]
 
 0.95
-2.00
-2.00 *
+4.00 *
+4.00 *
 4.85
 4.85
 10.35
@@ -8521,18 +8521,18 @@ brutto
 [1]
 
 3.00
-0.00
-0.00 *
-2.00
+1.00 *
+2.00 *
+4.00 *
 8.00
 7.70
-4.00
+6.00 *
+5.00 *
+10.70
+8.00
+10.70
 3.00 *
-10.70
-8.00 *
-10.70
-1.00
-8.00 *
+8.00
 2.70
 10.70
 0.00
@@ -8753,18 +8753,18 @@ brutto
 [1]
 
 0.00
-1.00 *
-2.00
-2.00
 3.00 *
+4.00 *
+4.00 *
+5.00 *
 0.00
-2.00
-4.00
-2.00
-8.00
+4.00 *
+6.00 *
+4.00 *
+10.00 *
 9.70
 0.70
-7.00
+9.00 *
 0.00
 0.00
 0.00
@@ -8846,6 +8846,9 @@ Tarifnummer
 2309.9011
 2309.9089
 3823.1110
+[1]
+
+60
 
 Landwirtschaft
 
@@ -8864,16 +8867,16 @@ brutto
 0.00
 0.00
 0.00
-4.00
+0.00 *
 0.00
 0.00
-0.70
-20.70
-10.70
-10.70
-29.70
+0.00 *
+0.00 *
+0.00 *
+0.00 *
+0.00 *
 0.00
-9.70
+0.00 *
 0.00
 0.00
 1.70
@@ -8935,18 +8938,18 @@ brutto
 0.00
 0.00
 0.00
-5.70
+0.00 *
 0.00
-10.70
+0.00 *
 0.00
-10.70
-0.00
-0.00
+0.00 *
 0.00
 0.00
 0.00
-29.70
-29.70
+0.00
+0.00
+0.00 *
+0.00 *
 0.00
 0.00
 0.00
@@ -9010,30 +9013,30 @@ brutto
 0.00
 0.00
 0.00
-10.70
+0.00 *
 0.00
-30.00
-0.00
-0.00
-10.70
+0.00 *
 0.00
 0.00
-29.70
-0.00
-29.70
-3.70
+0.00 *
 0.00
 0.00
+0.00 *
 0.00
-8.70
-0.00
-0.00
-5.00 *
+0.00 *
+0.00 *
 0.00
 0.00
 0.00
 8.70
-160.30 *
+0.00
+0.00
+5.00
+0.00
+0.00
+0.00
+8.70
+160.40 *
 11.70
 0.00
 
@@ -9080,20 +9083,20 @@ brutto
 0.00
 4.00
 0.00
-10.70
+0.00 *
 0.00
 0.00
 0.00
-30.00
-11.00
+0.00 *
+0.00 *
 0.00
-24.70
+0.00 *
 0.00
-20.70
+0.00 *
 0.00
 0.00
-29.70
-29.70
+0.00 *
+0.00 *
 0.00
 0.00
 0.00
@@ -9109,10 +9112,8 @@ brutto
 0.00
 17.70
 
-[1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
+Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
 mit einem «*» gekennzeichnet.
-
-60
 
 916.01
 

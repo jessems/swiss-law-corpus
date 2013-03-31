@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130201-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° febbraio 2013)
+del 26 ottobre 2011 (Stato 1° aprile 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -1085,8 +1085,8 @@ Contingente doganale
 01
 01
 
-Aggiornato dal n. I dell’O del DEFR del 17 sett. 2012 (RU 2012 5059), del 31 ott. 2012
-(RU 2012 6229) e del 22 gen 2013, in vigore dal 1° feb. 2013 (RU 2013 329).
+Aggiornato dai n. I delle O del DEFR del 17 set. 2012 (RU 2012 5059), del 31 ott. 2012
+(RU 2012 6229) e del 18 mar. 2013, in vigore dal 1° apr. 2013 (RU 2013 901).
 
 17
 
@@ -8082,24 +8082,24 @@ Aliquota di dazio
 per 100 kg lordi
 [1] (CHF)
 
-5.00
-5.00
-5.00
+10.00
+10.00
+10.00
 18.70
 18.70
-5.00
-4.80
-6.40
-13.40
-6.70
-13.40
+10.00
+6.00
+8.00
+16.60
+7.10
+16.60
 0.00
-5.00
+10.00
 0.00
-6.40
+8.00
 18.70
 18.70
-1.50
+4.50
 0.00
 10.00
 10.00
@@ -8362,8 +8362,8 @@ lordi
 3.00
 28.35
 51.50
-0.00 *
-0.00 *
+0.00
+0.00
 45.90
 43.00
 3.00
@@ -8543,7 +8543,7 @@ lordi
 40.00
 0.00
 0.00
-0.00 *
+0.00
 3.00
 0.95
 0.00
@@ -8634,8 +8634,8 @@ lordi
 28.35
 55.00
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
 0.00
 0.00
 45.90
@@ -8650,8 +8650,8 @@ lordi
 0.95
 57.00
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 21 gen. 2013, in vigore dal 1° feb. 2013
-(RU 2013 325).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 18 mar. 2013, in vigore dal 1° apr. 2013
+(RU 2013 903).
 
 916.01
 
@@ -8730,8 +8730,8 @@ lordi
 
 28.35
 0.95
-2.00
-2.00 *
+4.00 *
+4.00 *
 4.85
 4.85
 10.35
@@ -8784,18 +8784,18 @@ lordi
 
 3.00
 3.00
-0.00
-0.00 *
-2.00
+1.00 *
+2.00 *
+4.00 *
 8.00
 7.70
-4.00
+6.00 *
+5.00 *
+10.70
+8.00
+10.70
 3.00 *
-10.70
-8.00 *
-10.70
-1.00
-8.00 *
+8.00
 2.70
 10.70
 0.00
@@ -9068,18 +9068,18 @@ lordi
 
 0.00
 0.00
-1.00 *
-2.00
-2.00
 3.00 *
+4.00 *
+4.00 *
+5.00 *
 0.00
-2.00
-4.00
-2.00
-8.00
+4.00 *
+6.00 *
+4.00 *
+10.00 *
 9.70
 0.70
-7.00
+9.00 *
 0.00
 0.00
 0.00
@@ -9172,6 +9172,13 @@ lordi
 (CHF)
 [1]
 
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
 0.10
 2.70
 1.35
@@ -9183,16 +9190,16 @@ lordi
 0.00
 0.00
 0.00
-4.00
+0.00 *
 0.00
 0.00
-0.70
-20.70
-10.70
-10.70
-29.70
+0.00 *
+0.00 *
+0.00 *
+0.00 *
+0.00 *
 0.00
-9.70
+0.00 *
 0.00
 0.00
 1.70
@@ -9208,12 +9215,41 @@ lordi
 0.00
 0.00
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
+0.10
+6.70
+14.70
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00 *
+0.00
+0.00 *
+0.00
+0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00 *
+0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+11.70
+8.70
+0.00
+0.00
+3.70
 
 1207.9987
 1209.2911
@@ -9250,42 +9286,6 @@ lordi
 2309.9041
 3505.1010
 3823.1210
-
-0.10
-6.70
-14.70
-0.00
-0.00
-0.00
-0.00
-0.00
-5.70
-0.00
-10.70
-0.00
-10.70
-0.00
-0.00
-0.00
-0.00
-0.00
-29.70
-29.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-11.70
-8.70
-0.00
-0.00
-3.70
 
 Aliquota di Voce di
 dazio per tariffa
@@ -9339,30 +9339,30 @@ lordi
 0.00
 0.00
 0.00
-10.70
+0.00 *
 0.00
-30.00
-0.00
-0.00
-10.70
+0.00 *
 0.00
 0.00
-29.70
-0.00
-29.70
-3.70
+0.00 *
 0.00
 0.00
+0.00 *
 0.00
-8.70
-0.00
-0.00
-5.00 *
+0.00 *
+0.00 *
 0.00
 0.00
 0.00
 8.70
-160.30 *
+0.00
+0.00
+5.00
+0.00
+0.00
+0.00
+8.70
+160.40 *
 11.70
 0.00
 
@@ -9414,20 +9414,20 @@ lordi
 0.00
 4.00
 0.00
-10.70
+0.00 *
 0.00
 0.00
 0.00
-30.00
-11.00
+0.00 *
+0.00 *
 0.00
-24.70
+0.00 *
 0.00
-20.70
+0.00 *
 0.00
 0.00
-29.70
-29.70
+0.00 *
+0.00 *
 0.00
 0.00
 0.00
