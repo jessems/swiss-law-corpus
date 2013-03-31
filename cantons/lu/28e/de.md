@@ -1,116 +1,99 @@
 ---
 jurisdiction: "LU"
 number: "28e"
-title: "Verordnung über die kantonale Einwohnerbefragung"
+title: "Verordnung über die kantonalen Bevölkerungsbefragungen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/62160/de"
+version: "2013-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/28e/versions/2561/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11749"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 28e
-Verordnung
-über die kantonale Einwohnerbefragung
-vom 16. Juni 2009* (Stand 1. Juli 2009)
+28e
+
+Verordnung<br>über die kantonalen Bevölkerungsbefragungen
+
+vom 05.03.2013 (Stand 01.04.2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 13 Absatz 1 und 17 des Statistikgesetzes vom 13. Februar 2006 1,
+
+gestützt auf die §§ 13 Absatz 1 und 17 des Statistikgesetzes vom 13. Februar 2006[^1],
+
 auf Antrag des Finanzdepartementes,
+
 beschliesst:
 
-§1
+###### § 1 Zweck und Bezeichnung der Befragungen
 
-Zweck und Bezeichnung der Befragung
+<sup>1</sup> Der Kanton Luzern führt regelmässig Bevölkerungsbefragungen durch. Diese geben Auskunft über die Zufriedenheit der Luzerner Bevölkerung in verschiedenen Lebensbereichen, mit der kantonalen Politik und mit den staatlichen Leistungen.
 
-1
+<sup>2</sup> Die Bevölkerungsbefragungen dienen den politischen Entscheidungsträgerinnen und ‑trägern als Instrument zur Überprüfung der politischen Ziele und zur Formulierung von Massnahmen.
 
-Der Kanton Luzern führt regelmässig eine Einwohnerbefragung durch. Diese gibt Auskunft über die Zufriedenheit der Luzerner Bevölkerung in verschiedenen Lebensbereichen, mit der kantonalen Politik und mit staatlichen Leistungen.
-2
-Die Einwohnerbefragung dient den politischen Entscheidungsträgerinnen und -trägern
-als Instrument zur Überprüfung der politischen Ziele und zur Formulierung von Massnahmen.
+<sup>3</sup> Die Bevölkerungsbefragungen werden entweder als umfassende Befragungen oder als themenspezifische Befragungen durchgeführt.
 
-§2
+###### § 2 Erhebungsgegenstand
 
-Erhebungsgegenstand
-Folgende Merkmale werden bei den Befragten erhoben:
-a. Einschätzungen und Beurteilungen zu verschiedenen Themen, wie Wohnort Kanton
-Luzern, Politik, Staat und Verwaltung, Sicherheit, Bildung, Kultur, Freizeit und
-Sport, Gesundheit, soziale Wohlfahrt, Verkehr, Umwelt und Raumordnung, Volkswirtschaft, Finanzen und Steuern,
-b. Nutzung und Beurteilung verschiedener Angebote und staatlicher Leistungen,
-c. soziodemografische Merkmale zur Bestimmung der Lebenslage der Befragten: Nationalität, Alter, Geschlecht, Zivilstand, Wohnort, Haushaltgrösse, Erwerbsstatus,
-Arbeitsmarktstatus, Ausbildungsniveau.
+<sup>1</sup> Für die umfassenden Befragungen werden bei den Befragten folgende Merkmale erhoben:
 
-1
+- a. Einschätzungen und Beurteilungen zu verschiedenen Themen wie Wohnort Kanton Luzern, Politik, Staat und Verwaltung, Sicherheit, Bildung, Kultur, Freizeit und Sport, Gesundheit, soziale Wohlfahrt, Verkehr, Umwelt und Raumordnung, Volkswirtschaft, Finanzen und Steuern,
+- b. Nutzung und Beurteilung verschiedener Angebote und staatlicher Leistungen.
 
-* G 2009 184
-1
-SRL Nr. 28a
+<sup>2</sup> Die themenspezifischen Befragungen liefern vertiefte Informationen zu jeweils vom Regierungsrat festgelegten Themenschwerpunkten.
 
-2
+<sup>3</sup> Zur Bestimmung der Lebenslage der Befragten werden die folgenden soziodemografischen Merkmale erfasst: Erwerbsstatus, Arbeitsmarktstatus, Ausbildungsniveau.
 
-Nr. 28e
+<sup>4</sup> Zur Gewinnung zusätzlicher Analysemerkmale verknüpft die zentrale Statistikstelle gestützt auf § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 2006[^2] die Ergebnisse der Bevölkerungsbefragungen mit Daten der kantonalen Einwohnerplattform sowie des kantonalen Gebäude- und Wohnungsregisters.
 
-2
-Zur Gewinnung zusätzlicher Analysemerkmale kann die zentrale Statistikstelle die Ergebnisse mit Daten der kantonalen Einwohnerplattform sowie des kantonalen Gebäudeund Wohnungsregisters verknüpfen.
+###### § 3 Befragte
 
-§3
+<sup>1</sup> Befragt wird eine repräsentative Stichprobe der in Privathaushalten lebenden Wohnbevölkerung mit Hauptwohnsitz im Kanton Luzern.
 
-Befragte
+<sup>2</sup> Bei den umfassenden Befragungen werden Personen im Alter von 15 bis 79 Jahren befragt. Bei den themenspezifischen Befragungen bestimmt der Regierungsrat je nach Themenschwerpunkt das Alterssegment der Befragten.
 
-1
+<sup>3</sup> Die Teilnahme an den Bevölkerungsbefragungen ist freiwillig.
 
-Befragt wird eine repräsentative Stichprobe der in Privathaushaltungen lebenden
-Wohnbevölkerung ab 15 Jahren mit Hauptwohnsitz im Kanton Luzern.
-2
+###### § 4 Erhebungsorgan
 
-Die Teilnahme an der Befragung ist freiwillig.
+<sup>1</sup> Die zentrale Statistikstelle ist für die Koordination und die Durchführung der Bevölkerungsbefragungen verantwortlich. Sie
 
-3
+- a. definiert die zu erhebende Stichprobe und die methodischen, technischen und inhaltlichen Spezifikationen der Befragungen,
+- b. ist zuständig für die Ziehung der Stichprobe aus den Einwohnerregistern,
+- c. legt in Zusammenarbeit mit den Departementen und der Staatskanzlei den Fragenkatalog fest,
+- d. legt die Befragungsmethode fest,
+- e. beauftragt für die Durchführung der Befragungen ein externes Befragungsinstitut.
 
-Die Befragung findet mittels telefonischer Interviews statt.
+###### § 5 Periodizität und Erhebungszeitpunkt
 
-§4
+<sup>1</sup> Die umfassenden Befragungen finden alle vier Jahre im zweiten Halbjahr statt, das nächste Mal im Jahr 2015.
 
-Erhebungsorgan
+<sup>2</sup> Die themenspezifischen Befragungen finden alle vier Jahre im zweiten Halbjahr statt, erstmals im Jahr 2013.
 
-1
+###### § 6 Auswertung und Veröffentlichung
 
-Die zentrale Statistikstelle ist für die Koordination und die Durchführung der Einwohnerbefragung verantwortlich.
-2
+<sup>1</sup> Die zentrale Statistikstelle wertet die Bevölkerungsbefragungen aus und veröffentlicht die Ergebnisse.
 
-Sie definiert die zu erhebende Stichprobe und die methodischen, technischen und inhaltlichen Spezifikationen der Befragungen.
-3
+###### § 7 Aufhebung eines Erlasses
 
-Sie ist zuständig für die Ziehung der Stichprobe aus den Einwohnerregistern.
+<sup>1</sup> Die Verordnung über die kantonale Einwohnerbefragung vom 16. Juni 2009[^3] wird aufgehoben.
 
-4
+###### § 8 Inkrafttreten
 
-Sie legt in Zusammenarbeit mit den Departementen den Fragenkatalog fest.
+<sup>1</sup> Die Verordnung tritt am 1. April 2013 in Kraft. Sie ist zu veröffentlichen.
 
-5
+G 2013 54
 
-Sie beauftragt für die Durchführung der telefonischen Befragung ein externes Befragungsinstitut.
+# Änderungstabelle - nach Paragraf
 
-§5
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 05.03.2013 | 01.04.2013 | Erstfassung | G 2013 54 |
 
-Periodizität und Erhebungszeitpunkt
-Die Einwohnerbefragung findet alle zwei Jahre im vierten Quartal statt, erstmals im Jahr
-2009.
+# Änderungstabelle - nach Beschlussdatum
 
-§6
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 05.03.2013 | 01.04.2013 | Erlass | Erstfassung | G 2013 54 |
 
-Auswertung und Veröffentlichung
-
-Die zentrale Statistikstelle wertet die Einwohnerbefragung aus und veröffentlicht die
-Ergebnisse.
-
-§7
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Juli 2009 in Kraft. Sie ist zu veröffentlichen.
-Luzern, 16. Juni 2009
-Im Namen des Regierungsrates
-Der Präsident: Max Pfister
-Der Staatsschreiber: Markus Hodel
+[^1]: SRL Nr. 28a
+[^2]: SRL Nr. 28a
+[^3]: G 2009 184 (SRL Nr. 28e)
