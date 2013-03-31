@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "fr"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/127085/fr"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/127087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -102,19 +102,11 @@ le Groupe sécurité canton–communes, [Teneur du 14. 5. 2008]
 
 b
 
-la Commission d’experts pour le sport (CES), [Teneur du 29. 10. 2008]
+la Commission d'experts pour le sport (CES), [Teneur du 29. 10. 2008]
 
 c
 
-... [Abrogée le 17. 11. 1999]
-
-d
-
-... [Abrogée le 9. 6. 1999]
-
-e
-
-... [Abrogée le 9. 6. 1999]
+la Commission sur l'exercice de la prostitution. [Introduite le 5. 12. 2012]
 
 2 Le Conseil-exécutif et la Direction peuvent instituer d'autres commissions consultatives. Les
 
@@ -184,8 +176,8 @@ chefs des services décentralisés.
 IV. Tâches des unités administratives
 Art. 7
 Secrétariat général (SG POM)
-
 Le Secrétariat général
+
 a
 
 conseille et seconde le directeur ou la directrice dans la conduite et l'accomplissement des
@@ -588,3 +580,5 @@ ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur 
 administratives; en vigueur dès le 1. 1. 2009
 9.2.2011 O
 ROB 11–20; en vigueur dès le 1. 5. 2011
+5.12.2012 O
+ROB 13–7 (art. 10); O sur l'exercice de la prostitution (OEP); en vigueur dès le 1. 4. 2013
