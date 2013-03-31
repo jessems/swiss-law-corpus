@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130201-de-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Februar 2013)
+vom 4. April 2007 (Stand am 1. April 2013)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -280,7 +280,7 @@ Zollerleichterungsverordnung
 
 631.012
 
-b.8 Anhang 2 Ziffer 1 zur Verordnung des EVD vom 7. Dezember 19989 über
+b.8 Anhang 2 Ziffer 1 zur Verordnung des WBF9 vom 7. Dezember 199810 über
 Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen, wenn sie zu
 den Zollansätzen der Tariflinien «zur menschlichen Ernährung», «zu technischen Zwecken» oder «zur Herstellung von Nahrungsmitteln» veranlagt
 worden sind.
@@ -343,12 +343,15 @@ eine Zusammenstellung der hergestellten oder verkauften Menge je Futterart.
 3 Genügt das Gesuch den Anforderungen nicht, so räumt die OZD der gesuchstel-
 
 lenden Person eine kurze Frist zur Nachbesserung ein.
-
 8
 9
 
+10
+
 Fassung gemäss Ziff. I der V des EFD vom 4. Aug. 2010, in Kraft seit 1. Sept. 2010
 (AS 2010 3503).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 SR 916.112.231
 
 5
@@ -414,7 +417,7 @@ Verkaufs- und Lieferdokumente.
 
 3 Für weitergegebene Waren, für die eine Rückerstattung gewährt wurde oder ge-
 
-währt wird, muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.10
+währt wird, muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.11
 Art. 18
 
 Fabrikationskontrolle und Verkaufsstatistik
@@ -423,7 +426,7 @@ Fabrikationskontrolle und Verkaufsstatistik
 
 Produkt enthalten:
 
-10
+11
 
 6
 
@@ -623,11 +626,11 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Zollbegünstigungsverordnung vom 20. September 199911;
+Zollbegünstigungsverordnung vom 20. September 199912;
 
 2.
 
-Verordnung vom 20. Mai 199612 über die Rückerstattung von Zöllen auf
+Verordnung vom 20. Mai 199613 über die Rückerstattung von Zöllen auf
 Futtermitteln für Zoo-, Labor- und andere Tiere.
 
 Art. 29
@@ -635,9 +638,9 @@ Art. 29
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
-11
-
 12
+
+13
 
 [AS 1999 2474, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969, 2005 501 727
 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073 1257 1431
@@ -650,11 +653,11 @@ Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
 Zollordnung im Allgemeinen
 
-Anhang 113
+Anhang 114
 (Art. 3)
 
 Zollerleichterungen je nach Verwendungszweck
-Tarifnummer14 Warenbezeichnung
+Tarifnummer15 Warenbezeichnung
 
 Verwendung
 
@@ -674,9 +677,9 @@ Zugeschnittene Rindsbinden, ausge30 99 beint, frisch oder gekühlt
 0202.
 Zugeschnittene Rindsbinden, ausge30 99 beint, gefroren
 
-13
-
 14
+
+15
 
 10
 
@@ -727,8 +730,8 @@ Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953), vom 27. März 2012
 (AS 2012 3779), vom 27. Juli 2012 (AS 2012 4171), vom 27. Aug. 2012 (AS 2012 4581),
 der V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 2012
 (AS 2012 5419), vom 28. Nov. 2012 (AS 2012 6799), der V des EFD vom 9. Nov. 2012
-(AS 2012 6289), der V der OZD vom 19. Dez. 2012 (AS 2013 25) und vom 25. Jan.
-2013, in Kraft seit 1. Febr. 2013 (AS 2013 393).
+(AS 2012 6289), der V der OZD vom 19. Dez. 2012 (AS 2013 25), vom 25. Jan. 2013
+(AS 2013 393) und vom 25. März 2013, in Kraft seit 1. April 2013 (AS 2013 941).
 SR 632.10 Anhang
 
 631.012
@@ -2831,14 +2834,13 @@ Glukose, fest, chemisch rein oder
 1702.
 Glukosesirup
 30 48
-
 1904.
 
 Getreidekörner, gebrochen und
 90 90 zubereitet
 Bemerkung:
 Waren aus der Europäischen Gemeinschaft, aus der Europäischen Freihandelsassoziation und aus begünstigten Ländern gemäss Verordnung vom
-27. Juni 199515 über die Zollansätze
+27. Juni 199516 über die Zollansätze
 für Waren im Verkehr mit Staaten,
 mit denen Freihandelsabkommen
 bestehen: Fr. 4.80.
@@ -2859,7 +2861,7 @@ an Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und
 Wasser bestehend, auch mit Salz oder
 anderen Würzzusätzen
 
-15
+16
 
 30
 
@@ -2886,12 +2888,12 @@ Ester und Gluconsäure
 
 zur Raffinierung
 
-2.60
+7.10
 
 zu technischen
 Zwecken
 
-2.40
+3.––
 
 als Nährstoff für Bakterien bei der Herstellung
 pharmazeutischer
@@ -2900,7 +2902,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.30
+––.40
 
 zur industriellen
 Weiterverarbeitung
@@ -2918,7 +2920,7 @@ von Tomatenpulver
 
 3.—
 
-frei
+1.70
 
 6.—
 
@@ -4307,7 +4309,7 @@ Anhang 2
 
 Text des Verwendungsvorbehaltes (Art. 8 Abs. 1)
 Die gelieferte Ware wurde zu einem reduzierten Zollansatz eingeführt. Sie darf nur
-zu [16] verwendet werden. Eine allfällige Änderung des Verwendungszweckes muss
+zu [17] verwendet werden. Eine allfällige Änderung des Verwendungszweckes muss
 der Oberzolldirektion vorgängig gemeldet und die Differenz der Einfuhrabgaben
 muss nachentrichtet werden (Art. 14 und 26 des Zollgesetzes vom 18. März 2005).
 
@@ -4320,7 +4322,7 @@ Einfuhrabgaben müssen nachentrichtet werden (Art. 14 und 26 des Zollgesetzes vo
 18. März 2005).
 Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Ziegenund Schweinegattung sowie Kaninchen und Hausgeflügel.
 
-16
+17
 
 42
 
