@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/76972/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/76974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. Januar 2013)
+Vom 25. Mai 2004 (Stand 1. April 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 1986 1)
@@ -38,7 +38,7 @@ Personelles mit Aussenwirkung wie Bewilligungen zur Aussage vor Gericht und Umwa
 in Urlaub;
 2.
 Verfügungen der Departemente über die Genehmigung von
-Reglementen, Statuten, Verträgen und Formularen;
+Reglementen, Statuten, Verträgen und Formularen.
 
 1)
 2)
@@ -115,7 +115,7 @@ e)*
 
 vom Leiter oder von der Leiterin des Kreisbauamtes:
 1.
-Bewilligungen gemäss 6. Abschnitt des Strassengesetzes (Benützung der Strassen), inkl. Verfügungen über Gebühren;
+Bewilligungen gemäss 6. Abschnitt des Strassengesetzes (Benützung der Strassen), inkl. Verfügungen über Gebühren.
 …
 vom Chef des Amtes für Denkmalpflege und Archäologie:
 1.
@@ -123,7 +123,7 @@ Verwendung von Mitteln für Beiträge an Restaurierungen
 und der damit verbundenen Bauuntersuchungen und Dokumentationen historischer Kulturdenkmäler bis 20’000 Franken,
 sofern der festgelegte Betrag vom Empfänger oder von der
 Empfängerin nicht bestritten wird. Ist der Betrag bestritten, so
-entscheidet der Regierungsrat.
+entscheidet der Regierungsrat;
 2.*
 Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz1) im Bereich des Kulturgüterschutzes.
 
@@ -136,7 +136,7 @@ a)
 vom Chef oder von der Chefin des Gesundheitsamtes:
 1.*
 Betriebs- und Berufsausübungsbewilligungen;
-1.bis* Massnahmen gegen Bewilligungsinhaber und Bewilligungsinhaberinnen;
+1bis.* Massnahmen gegen Bewilligungsinhaber und Bewilli-gungsinhaberinnen;
 2.
 Verfügungen über die Zulassung bzw. Nicht-Zulassung von
 Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung;
@@ -153,7 +153,7 @@ b)
 vom Leiter oder von der Leiterin der Abteilung Pharmazeutischer
 Dienst:
 1.
-Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel;
+Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel.
 c)
 vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher
 Dienst:
@@ -195,7 +195,7 @@ Entbindungen von der ärztlichen Schweigepflicht;
 2.*
 Bewilligungen zur Aussage vor Gericht;
 3.*
-Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung;
+Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung.
 …
 vom Chef oder der Chefin des Amtes für soziale Sicherheit
 1.
@@ -225,7 +225,7 @@ die Jugendhilfe und -förderung;
 die Gleichstellung, soweit nicht an die Oberämter delegiert;
 9.*
 das Alter;
-10.* die Integration;
+10.* die Integration.
 11.* …
 vom Leiter oder von der Leiterin der Abteilung Sozialinstitutionen
 und Organisationen Verfügungen und Anordnungen nach der Gesetzgebung über
@@ -270,7 +270,6 @@ o)*
 2)
 3)
 4)
-5)
 
 vom Leiter oder von der Leiterin der Abteilung Sozialleistungen und
 Existenzsicherung Verfügungen und Anordnungen nach der Gesetzgebung über
@@ -313,10 +312,9 @@ Kantonspolizei (Bewilligungen für Privatdetektive und private
 Sicherheitsunternehmen2));
 6.*
 Verfügungen in Anwendung von § 3 ff. Verordnung über das
-Filmwesen3);
+Filmwesen3).
 7.*
-Verfügungen in Anwendung von § 4 Absatz 7 Verordnung
-über den Ladenschluss4).
+…
 …
 vom Leiter oder von der Leiterin, vom stellvertretenden Leiter oder
 von der stellvertretenden Leiterin oder vom Verwaltungsjuristen
@@ -324,7 +322,7 @@ oder von der Verwaltungsjuristin der Administrativmassnahmen im
 Strassenverkehr:
 1.*
 Verfügungen in Anwendung von § 8 Verordnung über den
-Strassenverkehr5);
+Strassenverkehr4).
 vom Leiter oder von der Leiterin, dem Stellvertreter oder der Stellvertreterin, dem Dienststellenleiter oder der Dienststellenleiterin der
 Abteilung Migration und Schweizer Ausweise, Verfügungen nach
 dem:
@@ -335,7 +333,6 @@ dem Asylgesetz;
 BGS 736.12.
 BGS 511.11.
 BGS 434.54.
-BGS 513.431.
 BGS 733.11.
 
 5
@@ -354,19 +351,19 @@ vom Chef oder von der Chefin Amt für Justizvollzug
 die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
 2.
 Verfügungen in Anwendung von § 3 Buchstabe a Gesetz über
-den Vollzug von Freiheitsstrafen.
+den Vollzug von Freiheitsstrafen;
 3.*
 die den einzelnen Leitern oder Leiterinnen der Abteilungen
 des Amtes zugewiesenen Verrichtungen.
 vom Direktor oder von der Direktorin der Justizvollzugsanstalt Solothurn, vom Verwalter oder von der Verwalterin der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe
 1.
-Strafanträge wegen Sachbeschädigung
+Strafanträge wegen Sachbeschädigung.
 vom Kommandanten oder von der Kommandantin, vom Leiter oder
 von der Leiterin der Sicherheitsabteilung, vom Leiter oder von der
 Leiterin der Kriminalabteilung oder vom Leiter oder von der Leiterin
 der Kommandoabteilung der Polizei Kanton Solothurn
 1.
-Strafanträge wegen Sachbeschädigung
+Strafanträge wegen Sachbeschädigung.
 
 2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
 § 5
@@ -374,9 +371,12 @@ Strafanträge wegen Sachbeschädigung
 Namens des Departementes werden unterzeichnet:
 a)*
 …
+abis)* vom Departementssekretär oder von der Departementssekretärin:
+1.
+Bewilligung des Besuchs von allgemein bildenden Schulen auf
+der Sekundarstufe II und von tertiären Bildungsgängen ausserhalb des Kantons.
 b)*
-vom Vorsteher oder von der Vorsteherin des Amtes für Volksschule
-und Kindergarten:
+vom Vorsteher oder von der Vorsteherin des Volksschulamtes:
 1.*
 Befreiung von der Schulpflicht (§ 20 VSG);
 2.*
@@ -401,10 +401,10 @@ Genehmigungen von Statutenänderungen bestehender
 Zweckverbände;
 10.* Genehmigungen von Schulordnungen;
 11.* Genehmigungen von Musikschul- und Kindergartenreglementen;
-12.* Einsatz von Stellvertretungen für Kursleiter oder Kursleiterinnen und Teilnehmer oder Teilnehmerinnen von Weiterbildungen;
 6
 
 122.218
+12.*
 13.*
 14.*
 15.*
@@ -412,7 +412,8 @@ Zweckverbände;
 c)*
 d)*
 
-Entlastung und Beurlaubung von Kursleitern oder Kursleiterinnen.
+Einsatz von Stellvertretungen für Kursleiter oder Kursleiterinnen und Teilnehmer oder Teilnehmerinnen von Weiterbildungen;
+Entlastung und Beurlaubung von Kursleitern oder Kursleiterinnen;
 Ausnahmen von der Gestaltung der Blockzeiten (§ 10 bis Abs. 3
 VSG);
 Sonderschulmassnahmen (§ 37ter Abs. 2 VSG);
@@ -435,12 +436,12 @@ Fahrzeugen;
 2.
 Beschwerdeentscheide betreffend Gebührenforderungen;
 3.*
-Zulassung zur Prüfung von Fachpersonen der Amtschreibereien;
+Zulassung zur Prüfung von Fachpersonen der Amtschreibereien.
 b)* …
 c)*
 vom Leiter oder von der Leiterin Rechtsdienst des Steueramtes:
 1.
-Genehmigung von Steuerreglementen der Gemeinden;
+Genehmigung von Steuerreglementen der Gemeinden.
 d)* vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
 1.
 Erlass von Steuern und Gebühren.
@@ -461,13 +462,12 @@ können auch vom Leiter oder von der Leiterin Energiefachstelle unterzeichnet we
 Verfügungen nach der Bundesgesetzgebung über die Energie;
 4.*
 …
-5.*
-Verfügungen nach der Gesetzgebung über das Militär und
-den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
 
 7
 
 122.218
+5.*
+
 b)*
 
 c)*
@@ -480,21 +480,30 @@ f)
 
 g)
 
+1)
+
+8
+
+Verfügungen nach der Gesetzgebung über das Militär und
+den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
+6.*
+Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung
+über den Ladenschluss1).
 vom Departementssekretär oder von der Departementssekretärin
 oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
 1.*
-Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung;
+Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung.
 vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei
 oder vom Kantonsoberförster oder von der Kantonsoberförsterin
 oder vom Kreisförster oder von der Kreisförsterin:
 1.
-Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle;
+Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle.
 vom Departementssekretär oder von der Departementssekretärin,
 vom Amtsvorsteher oder von der Amtsvorsteherin:
 1.
 Verfügungen nach der Verordnung über das Bodenverbesserungswesen;
 2.
-Verfügungen nach der Landwirtschaftsgesetzgebung;
+Verfügungen nach der Landwirtschaftsgesetzgebung.
 vom Kantonstierarzt oder von der Kantonstierärztin:
 1.
 Erteilung der Viehhandelspatente;
@@ -506,7 +515,7 @@ Bieneninspektorinnen;
 4.
 Wahl der Schätzungsexperten und Schätzungsexpertinnen;
 5.
-Wahl der Bieneninspektoren und Bieneninspektorinnen;
+Wahl der Bieneninspektoren und Bieneninspektorinnen.
 vom Chef oder von der Chefin des Amtes für Berufliche Vorsorge
 und Stiftungsaufsicht:
 1.
@@ -524,6 +533,9 @@ oder von der Leiterin Bürgerrecht unterzeichnet werden;
 den Zivilstand und das Zivilstandswesen; diese Verrichtungen
 können auch vom Leiter oder von der Leiterin Zivilstand unterzeichnet werden.
 
+BGS 513.431.
+
+122.218
 2.2.6. Geschäftskreis der Staatskanzlei*
 § 7bis*
 1
@@ -531,16 +543,7 @@ Namens der Staatskanzlei werden vom Chef oder von der Chefin Legistik
 und Justiz unterzeichnet:
 a)
 Verfügungen gemäss § 2 Buchstabe b, Ziffern 1-5;
-8
-
-122.218
 b)
-
-c)
-
-d)
-e)*
-
 In Begnadigungssachen
 1.
 Empfehlungen zum Rückzug eines Gesuches;
@@ -548,6 +551,7 @@ Empfehlungen zum Rückzug eines Gesuches;
 Entscheide über die aufschiebende Wirkung eines Gesuches;
 3.
 verfahrensleitende Verfügungen sowie verfahrensabschliessende Verfügungen, wenn kein Sachentscheid und kein Nichteintretensentscheid zu fällen ist.
+c)
 In Rechtsanwalts- und Notariatssachen
 1.
 Verfügungen nach der Juristischen Prüfungsverordnung;
@@ -558,7 +562,9 @@ Bewilligungen nach § 10 Absatz 2 des Anwaltsgesetzes;
 4.
 Verfügungen über die Entbindung von Notaren von der
 Schweigepflicht.
-Verfügungen nach der Verordnung über die juristische Grundausbildung.
+d)
+Verfügungen nach der Verordnung über die juristische Grundausbildung;
+e)*
 Verfügungen nach der Übergangsverordnung zum Verfahren bei
 medizinischer Staatshaftung.
 
@@ -1408,6 +1414,16 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 
+18.12.2012
+18.12.2012
+06.05.2013
+06.05.2013
+
+01.04.2013
+01.04.2013
+01.01.2012
+01.01.2012
+
 Element
 § 7 Abs. 1, a),
 5.
@@ -1415,7 +1431,7 @@ Element
 § 4 Abs. 1, n),
 1.
 § 4 Abs. 1, a),
-1.bis
+1bis.
 § 4 Abs. 1, d),
 2.
 § 4 Abs. 1, d),
@@ -1432,6 +1448,11 @@ Element
 § 4 Abs. 1, j), 3.
 § 7 Abs. 1, a),
 2.
+§ 5 Abs. 1, abis)
+§ 5 Abs. 1, b)
+§ 4 Abs. 1, l), 7.
+§ 7 Abs. 1, a),
+6.
 
 Änderung
 geändert
@@ -1481,6 +1502,16 @@ geändert
 GS 2012, 55
 GS 2012, 68
 
+eingefügt
+geändert
+aufgehoben
+eingefügt
+
+GS 2012, 87
+GS 2012, 87
+GS 2013, 13
+GS 2013, 13
+
 13
 
 122.218
@@ -1498,7 +1529,7 @@ Element
 § 4 Abs. 1, a),
 1.
 § 4 Abs. 1, a),
-1.bis
+1bis.
 § 4 Abs. 1, a),
 6.
 § 4 Abs. 1, c), 6.
@@ -1786,8 +1817,8 @@ Element
 § 4 Abs. 1, l), 5.
 § 4 Abs. 1, l), 6.
 § 4 Abs. 1, l), 7.
+§ 4 Abs. 1, l), 7.
 § 4 Abs. 1, m)
-§ 4 Abs. 1, n)
 
 Beschluss
 21.03.2011
@@ -1940,8 +1971,8 @@ GS 2011,6
 21.09.2010
 21.09.2010
 21.09.2010
+06.05.2013
 21.09.2010
-13.12.2011
 
 01.08.2006
 01.07.2011
@@ -1963,8 +1994,8 @@ GS 2011,6
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2012
 01.01.2011
-01.04.2012
 
 geändert
 geändert
@@ -1987,7 +2018,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-geändert
+aufgehoben
 
 GS 2011,6
 GS 2011,6
@@ -2003,12 +2034,14 @@ GS 2011,6
 GS 2011,6
 GS 2011,6
 GS 2011,12
-GS 2011, 66
+GS 2013, 13
+-
 
 15
 
 122.218
 Element
+§ 4 Abs. 1, n)
 § 4 Abs. 1, n),
 1.
 § 4 Abs. 1, o)
@@ -2022,6 +2055,8 @@ Element
 § 4 Abs. 1, q)
 § 4 Abs. 1, r)
 § 5 Abs. 1, a)
+§ 5 Abs. 1, abis)
+§ 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b),
 1.
@@ -2059,22 +2094,23 @@ Element
 3.
 § 6 Abs. 1, b)
 § 6 Abs. 1, c)
-§ 6 Abs. 1, d)
-§ 7 Abs. 1, a),
-1.
 
 16
 
 Beschluss
 13.12.2011
+13.12.2011
 
 Inkrafttreten
+01.04.2012
 01.04.2012
 
 Änderung
 geändert
+geändert
 
 GS Fundstelle
+GS 2011, 66
 GS 2011, 66
 
 17.01.2012
@@ -2111,23 +2147,31 @@ GS 2011,6
 21.03.2011
 21.03.2011
 01.04.2008
+18.12.2012
 06.06.2006
+18.12.2012
 21.03.2011
 
 01.07.2011
 01.07.2011
 01.08.2008
+01.04.2013
 01.08.2006
+01.04.2013
 01.07.2011
 
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+geändert
 geändert
 geändert
 
 GS 2011,6
 GS 2011,6
+GS 2012, 87
+GS 2012, 87
 GS 2011,6
 
 21.03.2011
@@ -2137,22 +2181,6 @@ GS 2011,6
 aufgehoben
 
 GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-aufgehoben
-
-GS 2011,6
-
-01.04.2008
-
-01.08.2008
-
-geändert
-
--
 
 21.03.2011
 
@@ -2166,6 +2194,22 @@ GS 2011,6
 
 01.08.2008
 
+geändert
+
+-
+
+21.03.2011
+
+01.07.2011
+
+aufgehoben
+
+GS 2011,6
+
+01.04.2008
+
+01.08.2008
+
 eingefügt
 
 -
@@ -2258,24 +2302,20 @@ GS 2011,6
 
 01.04.2008
 21.03.2011
-01.04.2008
-21.03.2011
 
-01.08.2008
-01.07.2011
 01.08.2008
 01.07.2011
 
 aufgehoben
 geändert
-geändert
-geändert
 
-GS 2011,6
 GS 2011,6
 
 122.218
 Element
+§ 6 Abs. 1, d)
+§ 7 Abs. 1, a),
+1.
 § 7 Abs. 1, a),
 2.
 § 7 Abs. 1, a),
@@ -2284,6 +2324,8 @@ Element
 5.
 § 7 Abs. 1, a),
 5.
+§ 7 Abs. 1, a),
+6.
 § 7 Abs. 1, b)
 § 7 Abs. 1, b)
 § 7 Abs. 1, b),
@@ -2300,15 +2342,26 @@ Titel 2.2.6.
 § 7bis Abs. 1, e)
 
 Beschluss
-25.09.2012
+01.04.2008
+21.03.2011
 
 Inkrafttreten
-01.01.2013
+01.08.2008
+01.07.2011
 
 Änderung
 geändert
+geändert
 
 GS Fundstelle
+GS 2011,6
+
+25.09.2012
+
+01.01.2013
+
+geändert
+
 GS 2012, 68
 
 21.03.2011
@@ -2334,6 +2387,14 @@ eingefügt
 geändert
 
 GS 2011, 25
+
+06.05.2013
+
+01.01.2012
+
+eingefügt
+
+GS 2013, 13
 
 06.06.2006
 21.03.2011
