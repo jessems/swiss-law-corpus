@@ -3,1160 +3,527 @@ jurisdiction: "SO"
 number: "212.477.1"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2004-05-01"
-source: "https://www.lexfind.ch/tolv/77308/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/77312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15510"
 format: "pdf"
 ---
 
 212.477.1
 Verordnung über die amtliche
-Vermessung
-Vom 27. September 1994 (Stand 1. Mai 2004)
+Vermessung (VaV-SO)
+Vom 18. Dezember 2012 (Stand 1. April 2013)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 250 und 266 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 19541) sowie auf die Verordnung des Bundesrates über die amtliche Vermessung (VAV) vom 18. November 19922)
+gestützt auf das Bundesgesetz über Geoinformation (Geoinformationsgesetz, GeoIG) vom 5. Oktober 2007 1), die Verordnung des Bundesrates über
+die amtliche Vermessung (VAV) vom 18. November 1992 2), die Verordnung
+des Bundesrates über Geoinformation (Geoinformationsverordnung,
+GeoIV) vom 21. Mai 2008 3), die Verordnung des Bundesrates über die geografischen Namen (GeoNV) vom 21. Mai 2008 4) sowie auf §§ 250 und 266
+des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches
+(EG ZGB) vom 4. April 19545)
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
-Grundlagen und Geltungsbereich
 1
-Die amtliche Vermessung wird nach den Bestimmungen des eidgenössischen und des kantonalen Rechts durchgeführt.
-2
-Diese Verordnung gilt auch für die vom Bund nicht oder nur provisorisch
-anerkannte Vermessung des kantonalen Rechts (kantonale Katastervermessung 1865-1880).
-§ 2
+Diese Verordnung führt die Bestimmungen des Bundes über die amtliche
+Vermessung und die geografischen Namen aus. Sie regelt Aufgaben der
+für die Umsetzung zuständigen kantonalen Behörden.
 
-Ersterhebung und Erneuerung
-1. Grundsatz (Art. 18 VAV)*
+2. Aufgaben
+2.1. Unterhalt der amtlichen Vermessung
+§ 2
+Fixpunkte Kategorie 2
 1
-Die kantonale Katastervermessung ist durch eine vom Bund anerkannte
-Erhebung nach neuer Ordnung (Ersterhebung) zu ersetzen.
+Das Amt für Geoinformation ist zuständig für die Verwaltung und Nachführung der Fixpunkte Kategorie 2
 2
-Die vom Bund definitiv anerkannte Vermessung alter Ordnung ist zu erneuern.
+Die Fixpunkte Kategorie 2 sind zu erhalten und auf Begehren des Amtes
+für Geoinformation im Grundbuch anzumerken.
 3
-Vor einer Ersterhebung sowie bei einer Erneuerung, in der die Informationsebene Liegenschaften neu vermessen wird, ist die Lage der Grenzpunkte zu überprüfen.*
-§ 3
-2. Vermessungsprogramm (Art. 3 VAV)
+Vor der Ausführung von Arbeiten in der Forst- und Landwirtschaft, durch
+welche Fixpunktzeichen Kategorie 2 beseitigt oder beschädigt werden
+könnten, ist das Amt für Geoinformation zu benachrichtigen. Es trifft die
+nötigen Vorkehren.
+1)
+2)
+3)
+4)
+5)
+
+SR 510.62.
+SR 211.432.2.
+SR 510.620.
+SR 510.625.
+BGS 211.1.
+
+GS 2012, 88
+
 1
-Der Regierungsrat vereinbart mit dem Bund ein Jahresprogramm und ein
-langfristiges Programm der Vermessungsvorhaben. Diese stützen sich auf
-das Konzept über die Realisierung der amtlichen Vermessung im Kanton.
+
+212.477.1
+Die Errichtung eines neuen Fixpunktzeichens ist den betroffenen Grundeigentümern oder Grundeigentümerinnen unter Hinweis auf § 266 EG ZGB
+anzuzeigen.
+4
+
+§ 3
+Fixpunkte Kategorie 3
+1
+Der Nachführungsgeometer oder die Nachführungsgeometerin hält
+die Fixpunkte Kategorie 3 instand.
+§ 4
+Vermarkung
+1
+Grenzzeichen sind zu schützen und zu erhalten.
+2
+Der Verursacher oder die Verursacherin und der Grundeigentümer oder
+die Grundeigentümerin müssen dem Nachführungsgeometer oder der
+Nachführungsgeometerin Beschädigungen, Versetzungen oder das Entfernen von Grenzzeichen melden.
+3
+Das Amt für Geoinformation sorgt für die Verwaltung und Nachführung
+der besonderen Landes- und Kantonsgrenzzeichen. Die besonderen Gemeindehoheitszeichen werden von den Gemeinden unterhalten.
+§ 5
+Datenlieferung
+1
+Der Nachführungsgeometer oder die Nachführungsgeometerin liefert die
+aktuellen Daten der amtlichen Vermessung gegen Entschädigung und gemäss Weisung des Amtes für Geoinformation an das kantonale Datenportal.
+§ 6
+Archivierung
+1
+Die Archivierung der Dokumente der amtlichen Vermessung richtet sich
+nach der Archivgesetzgebung1) 2).
+§ 7
+Historisierung
+1
+Das Amt für Geoinformation sorgt für die Historisierung der Daten der
+amtlichen Vermessung nach den Bundesvorschriften.
+2
+Die Historisierung der Mutationen im Datensatz der amtlichen Vermessung wird durch die Aufbewahrung der Mutationsakten beim Nachführungsgeometer oder bei der Nachführungsgeometerin gewährleistet.
+
+2.2. Laufende Nachführung der amtlichen Vermessung
+§ 8
+Gegenstand der laufenden Nachführung
+1
+Die Bestandteile der amtlichen Vermessung, für deren Nachführung ein
+Meldewesen organisiert ist, sind laufend nachzuführen.
 
 1)
 2)
 
-BGS 211.1.
-SR 211.432.2.
+2
 
-GS 93, 247
-
-1
+BGS 122.51.
+BGS 122.511.
 
 212.477.1
-2. Organisation
-§ 4
-Regierungsrat und Bau- und Justizdepartement1)
-1
-Der Regierungsrat überwacht die amtliche Vermessung. Das Bau- und Justizdepartement führt die Aufsicht.
-§ 5
-Kantonales Vermessungsamt (Art. 42 VAV)
-1
-Das Kantonale Vermessungsamt ist dem Bau- und Justizdepartement unterstellt und wird vom Kantonsgeometer geleitet.
-2
-Es ist zur Durchführung der amtlichen Vermessung zuständig, soweit
-nicht andere Behörden bezeichnet sind.
-3
-Dem Kantonalen Vermessungsamt obliegen die technische Leitung der
-amtlichen Vermessung, die Aufsicht und die Verifikation. Das Vermessungsamt bewilligt die Veröffentlichung und überwacht die Abgabe von
-Plänen, Daten und Akten der amtlichen Vermessung, und es ist dafür besorgt, dass andere Projekte zur Erhebung von raumbezogenen Daten mit
-der amtlichen Vermessung koordiniert werden. Es erlässt Weisungen im
-Rahmen der eidgenössischen Vorschriften (Technische Verordnung über
-die amtliche Vermessung des Eidgenössischen Justiz- und Polizei-Departementes, Richtlinien und Erläuterungen der Eidgenössischen Vermessungsdirektion usw.).
-§ 6
-Kantonale Flurnamenkommission
-1
-Der Regierungsrat wählt eine Flurnamenkommission. Ihr gehören an
-a)
-der Kantonsgeometer als Präsident;
-b)
-der Staatsarchivar und ein weiteres ständiges Mitglied;
-c)
-ein Mitglied pro Bezirk.
-2
-Die Flurnamenkommission bezeichnet nach Anhörung der Gemeinde die
-in die amtliche Vermessung aufzunehmenden Flurnamen; sie legt ihre
-Schreibweise und ihren Geltungsbereich fest.
-§ 7
-Gemeinden
-1
-Kommunale Vermessungsbehörde ist der Gemeinderat.
-2
-Der Gemeinderat kann die Aufgaben der kommunalen Vermessungsbehörde einer besonderen Vermessungskommission übertragen.
-§ 8
-Unternehmer (Art. 44 und 45 VAV)
-1
-Die Arbeiten zur Durchführung der amtlichen Vermessung dürfen je nach
-Informationsebene nur an patentierte Ingenieur-Geometer oder qualifizierte Vermessungsfachleute vergeben werden.
 § 9
-Nachführungsgeometer
+Meldepflichten
+1
+Dem Nachführungsgeometer oder der Nachführungsgeometerin werden
+folgende Daten übermittelt:
+a)
+durch die Amtschreibereien:
+1.
+im Grundbuch eingetragene Grenzänderungen, Teilungen,
+Vereinigungen und Neueröffnung von flächenmässig ausgeschiedenen Grundstücken;
+2.
+im Grundbuch eingetragene Handänderungen von Grundstücken in Gebieten von Landumlegungen;
+3.
+Grundbuchmutationen, die nach einer Frist von 11 Monaten
+nach Eingang der Mutationsurkunde und einer Mahnung unter Hinweis auf die Kostenfolgen einer Rückmutation, nicht
+verurkundet wurden.
+b)
+durch die Baubewilligungsbehörden: rechtskräftig erteilte sowie wegen Nichtbenutzung verfallene Bau- und Abbruchbewilligungen innerhalb von 2 Wochen.
+c)
+durch die Gemeinden: Änderungen von Gemeinde- und Ortschaftsnamen, Änderungen von Lokalisationen, Hausnummern, sowie Änderungen von Eidgenössischen Gebäudeidentifikatoren (EGID) oder
+Eingangsidentifikatoren (EDID).
+d)
+durch die Solothurnische Gebäudeversicherung: projektierte Neubauten, eingeschätzte Neubauten sowie Änderungen im Grundriss
+von versicherten Bauten.
+2
+Der Nachführungsgeometer oder die Nachführungsgeometerin liefert der
+Amtschreiberei, die von ihm oder ihr unterzeichneten Mutationspläne mit
+Mutationstabellen für Grenzänderungen, Vereinigungen, Teilungen Löschungen und die Neueröffnung von flächenmässig ausgeschiedenen
+Grundstücken
+§ 10
+Arbeitsausführung
+1
+Erhält der Nachführungsgeometer oder die Nachführungsgeometerin
+Kenntnis von Änderungen, welche die Nachführung der amtlichen Vermessung zur Folge haben, führt er oder sie diese von Amtes wegen nach.
+2
+Der Nachführungsgeometer oder die Nachführungsgeometerin hat Aufträge für Änderungen im Vermessungswerk innert folgender Fristen zu bearbeiten:
+a)
+Grenzmutationen: Lieferung des Mutationsplanes und Mutationstabelle so schnell wie möglich; Eintrag der rechtsgültigen Mutation innert Wochenfrist nach Eingang der Meldung der Amtschreiberei
+beim Nachführungsgeometer oder bei der Nachführungsgeometerin;
+b)
+Eintrag projektierter Gebäude: innert 2 Wochen nach Eingang der
+Meldung beim Nachführungsgeometer oder bei der Nachführungsgeometerin;
+c)
+Gebäudemutationen und Änderungen in anderen Informationsebenen: innert 6 Monaten nach Eingang der Meldung beim Nachführungsgeometer oder bei der Nachführungsgeometerin.
+
+3
+
+212.477.1
+§ 11
+
+Grenzfeststellung und Anbringen von Grenzzeichen (Art. 13 - 17
+VAV)
+1
+Die Lage neuer Grenzpunkte wird in der Regel an Ort und Stelle festge stellt.
+2
+Sind die neuen Grenzpunkte festgestellt, werden Grenzzeichen angebracht.
+3
+Bei Landumlegungen (Güterregulierung und Baulandumlegung) werden
+die Grenzzeichen, nach den Weisungen und Richtlinien des Amtes für Geoinformation, im Umlegungsverfahren angebracht.
+§ 12
+
+Verzicht auf Grenzfeststellungen und Anbringen von Grenzzeichen (Art. 17 VAV)
+1
+Auf das Anbringen von Grenzzeichen kann verzichtet werden:
+a)
+mit Bewilligung des Amtes für Geoinformation in zusammenlegungsbedürftigen Gebieten;
+b)
+bei Gefährdung bestehender Bausubstanz;
+c)
+in Ackerbaugebieten, wo die Grenzzeichen durch die landwirtschaftliche Nutzung dauernd gefährdet sind;
+d)
+entlang von Strassen und Wegen ausserhalb der Bauzone.
+2
+In den Fällen von Absatz 1 Buchstaben c bis d sind die Grenzzeichen, die
+an Gewässer, Waldränder, Strassen oder Wege aufstossen oder wenn diese
+für die Bewirtschaftung notwendig sind, immer anzubringen.
+3
+Der Grundeigentümer oder die Grundeigentümerin kann verlangen, dass
+an seinem oder ihrem Grundstück die Grenzzeichen vollständig angebracht
+werden. Er oder sie trägt dafür die Kosten.
+4
+Im Einverständnis der Grundeigentümerin oder des Grundeigentümers
+wird auf die Grenzfeststellung an Ort und Stelle und das Anbringen von
+Grenzzeichen vorläufig verzichtet, wenn die Grenzzeichen durch bevorstehende bauliche Massnahmen gefährdet sind (Vermarkung zurückgestellt).
+Ebenso kann mit dem Anbringen von Grenzzeichen vorläufig zugewartet
+werden, wenn durch die Bauausführung noch kleine Grenzanpassungen zu
+erwarten sind.
+5
+In den Fällen nach Absatz 4 werden die Grenzen vorläufig auf Grund von
+Berechnungen aus Projektplänen festgestellt (Projektmutation) und es
+wird auf dem Mutationsplan auf die fehlende Vermarkung und die Vermarkungspflicht hingewiesen.
+§ 13
+Rückmutation
+1
+Werden Änderungen, für die eine Mutationsurkunde erstellt worden ist,
+nicht innert 11 Monaten verurkundet, erlässt die Amtschreiberei eine Mahnung, in der sie die Rückmutation unter Hinweis auf die Kostenfolge androht. Die Frist von 11 Monaten beginnt, wenn die Mutationsurkunde bei
+der Amtschreiberei eingeht.
+2
+Bleibt die Mahnung innerhalb eines Monats unbeachtet, erstattet die
+Amtschreiberei dem Nachführungsgeometer oder der Nachführungsgeometerin Meldung. Diese oder diese macht die Mutation auf Kosten des
+Auftraggebers oder der Auftraggeberin rückgängig.
+
+4
+
+212.477.1
+§ 14
+
+Behebung von Fehlern und Widersprüchen in der Informationsebene Liegenschaften
+1
+Fehler und Widersprüche in der Informationsebene Liegenschaften sind
+nach Bekanntwerden von Amtes wegen durch den Nachführungsgeometer
+oder die Nachführungsgeometerin zu beheben.
+2
+Bei Widersprüchen zwischen der amtlichen Vermessung und der Wirklichkeit erstellt der Nachführungsgeometer oder die Nachführungsgeometerin
+einen Berichtigungsplan.
+§ 15
+Fehler in den übrigen Informationsebenen
+1
+Fehler in den übrigen Informationsebenen werden im Rahmen der laufenden Nachführung oder anlässlich der periodischen Nachführung behoben.
+
+2.3. Periodische Nachführung der amtlichen Vermessung
+§ 16
+Gegenstand der periodischen Nachführung
+1
+Daten, die nicht laufend nachgeführt werden, sind in der Regel alle sechs
+bis zwölf Jahre periodisch nachzuführen.
+
+2.4 Nutzung der amtlichen Vermessung
+§ 17
+Auszüge und Auswertungen (Art. 34 Abs. 2 VAV)
+1
+Auszüge und Auswertungen (Daten und Pläne) aus dem Vermessungswerk werden von den Nachführungsgeometerinnen oder den Nachführungsgeometern erstellt und abgegeben. Das Amt für Geoinformation
+kann weitere Stellen bezeichnen.
+§ 18
+Direkter Zugang (Art. 36 VAV)
+1
+Das Amt für Geoinformation und die Abgabestellen können den direkten
+Zugriff mit Informatikmitteln auf die Daten der amtlichen Vermessung anbieten. Dazu gehören Darstellungs- und Download-Dienste (Art. 2 Bst. i, j
+GeoIV).
+2
+Werden diese Dienste angeboten, ist die Aktualität der Informationen sicher zu stellen.
+3
+Die Daten der amtlichen Vermessung dürfen nur mit Angabe der Quelle
+(Art. 30 GeoIV) und dem Datum der letzten Aktualisierung wiedergegeben
+werden.
+§ 19
+Gewerbliche Nutzung (Art. 34 Abs. 2 VAV, Art. 30 GeoIV)
+1
+Daten und Pläne dürfen weiterverarbeitet und veröffentlicht werden.
+2
+Die Daten und Pläne der amtlichen Vermessung dürfen nur in verarbeiteter Form veräussert werden.
+§ 20
+Gebühren (Art. 15 GeoIG, Art. 38 VAV)
+1
+Die Abgabe von Auszügen, Auswertungen und Daten der amtlichen Vermessung erfolgt gegen Entgelt für den bei der Aufbereitung anfallenden
+Aufwand.
+5
+
+212.477.1
+Für die Beglaubigung wird zusätzlich eine vom Bund festgelegte Gebühr
+erhoben.
+3
+Im übrigen sind Zugang, Nutzung und Weitergabe der Daten der amtli chen Vermessung gebührenfrei.
+2
+
+3. Organisation
+§ 21
+Amt für Geoinformation
+1
+Das Amt für Geoinformation übt die kantonale Vermessungsaufsicht (Art.
+42 VAV) aus. Es ist die zuständige Fachstelle des Kantons für alle Belange
+der amtlichen Vermessung.
+2
+Es leitet, überwacht und verifiziert die Arbeiten der amtlichen Vermessung.
+3
+Es sorgt für die Koordination der amtlichen Vermessung mit anderen Vermessungsvorhaben und Geoinformationssystemen.
+§ 22
+Übertragung der Nachführungs- und Erneuerungsarbeiten
 1
 Der Regierungsrat unterteilt das Kantonsgebiet in Nachführungskreise.
 2
-Er bezeichnet nach öffentlicher Ausschreibung für jeden Nachführungskreis einen Nachführungsgeometer und schliesst mit diesem einen öffentlich-rechtlichen Vertrag ab.
-
-1)
-
-2
-
-Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-
-212.477.1
-Der Nachführungsgeometer muss zur Deckung von Schäden, die er in
-amtlicher Funktion verursacht, eine angemessene Haftpflichtversicherung
-abschliessen; die Versicherung unterliegt der Genehmigung des Bau- und
-Justizdepartementes.
+Er überträgt die laufende Nachführung der amtlichen Vermessung nach
+öffentlicher Ausschreibung patentierten und im Geometerregister eingetragenen Ingenieur-Geometerinnen und Ingenieur-Geometern (Nachführungsgeometer bzw. Nachführungsgeometerin).
+3
+Der Nachführungsgeometer oder die Nachführungsgeometerin ist alleine
+berechtigt, die Arbeiten der laufenden Nachführung auszuführen
 4
 Der Nachführungsvertrag wird auf bestimmte Zeit abgeschlossen; er kann
 verlängert werden. Aus wichtigem Grund kann der Regierungsrat den
 Nachführungsvertrag jederzeit fristlos beendigen.
-3
+§ 23
 
-§ 10
-Grundeigentümer
+Aufgaben der Nachführungsgeometerin oder des Nachführungsgeometers
 1
-Die Grundeigentümer haben ihre Grundstücke vermarken und vermessen
-zu lassen (§ 250 EG ZGB).
+Dem Nachführungsgeometer bzw. der Nachführungsgeometerin obliegt
+die laufende Nachführung der amtlichen Vermessung.
 2
-Sie müssen insbesondere
+Er oder sie ist für den originalen und massgeblichen Bestand der amtlichen Vermessung zuständig.
+3
+Er oder sie ist Vermessungsbehörde in seinem beziehungsweise ihrem
+Nachführungskreis.
+§ 24
+Gemeinden (Art. 8 Abs. 2, 21 Abs. 1, 26 Abs. 2 GeoNV)
+1
+Die Einwohnergemeinden sind zuständig für die geografischen Namen
+der amtlichen Vermessung, Namen der Informationsebene Nomenklatur,
+der Gewässer, von Ortschaften und Strassen sowie für die Gebäudeadressierung.
+§ 25
+Kantonale Nomenklaturkommission (Art. 9, GeoNV)
+1
+Der Regierungsrat wählt eine Nomenklaturkommission. Ihr gehören der
+Leiter oder die Leiterin der Vermessungsaufsicht als Präsident oder Präsidentin und zwei weitere ständige Mitglieder an.
+
+6
+
+212.477.1
+Sie kann Gewährspersonen aus der betroffenen Gemeinde oder Region
+zur Auskunftserteilung beiziehen.
+3
+Die Nomenklaturkommission überprüft die Namen der Informationsebene Nomenklatur und der Gewässer beim Erheben und Nachführen auf ihre
+sprachliche Richtigkeit und Übereinstimmung mit den Vollzugsregelungen
+nach Artikel 6 GeoNV und teilt der Gemeinde ihre Empfehlungen mit.
+4
+Will die Gemeinde den Empfehlungen der Nomenklaturkommission nicht
+folgen, so holt sie dazu eine Stellungnahme der Eidgenössischen Vermessungsdirektion ein (Art. 9 Abs. 4 GeoNV)
+2
+
+§ 26
+Grundeigentümer und Grundeigentümerinnen
+1
+Die Grundeigentümer und Grundeigentümerinnen haben ihre Grundstücke vermarken und vermessen zu lassen (§ 250 EG ZGB).
+2
+Sie müssen insbesondere:
 a)
-soweit erforderlich, bei der Feststellung der Grenzen mitwirken;
+auf Aufforderung des Nachführungsgeometers oder der Nachführungsgeometerin bei der Feststellung der Grenzpunkte und des
+Grenzverlaufs mitwirken;
 b)
 den mit der Durchführung der Vermessung beauftragten Personen
 Zutritt zu ihrem Grundstück gewähren;
 c)
-durch Vermessungsarbeiten verursachte, nicht vermeidbare Schäden
-entschädigungslos hinnehmen;
-d)
-die Errichtung, die Sicherung und den Unterhalt der Vermessungsfixpunktzeichen unentgeltlich dulden und diese unverändert bestehen
-lassen; erhebliche dauernde Schädigungen werden nach den Grundsätzen des Enteignungsrechts vergütet (§ 266 Abs. 1 EG ZGB);
-e)
-sämtliche der Nachführung unterliegenden Änderungen dem Nachführungsgeometer anzeigen.
+die Errichtung, die Sicherung und den Unterhalt der Vermessungszeichen unentgeltlich dulden und diese unverändert bestehen lassen.
 
-3. Inhalt der amtlichen Vermessung
-§ 11
-Mehranforderungen der Gemeinden (Art. 10 VAV)
-1
-Jede Gemeinde kann mit Bewilligung des Kantonalen Vermessungsamtes
-die Anforderungen bezüglich Inhalt und Genauigkeit der amtlichen Vermessung auf ihrem Gebiet erhöhen.
-2
-Mehrkosten, die daraus entstehen, trägt die Gemeinde.
-§ 12
-
-Informationsebenen der Gemeinden ausserhalb der amtlichen
-Vermessung
-1
-Die Gemeinden können zusätzliche Informationsebenen wie Baulinien,
-Zonengrenzen oder Werkleitungen erheben. Diese Daten sind nicht Bestandteil der amtlichen Vermessung.
-2
-Die Gemeinden tragen die daraus entstehenden Kosten und stellen die
-Nachführung sicher.
-
-4. Vermarkung
-§ 13
-Grundlagen
-1
-Grundlage für die Feststellung der Eigentumsgrenzen ist die kantonale
-Katastervermessung oder ein später erstelltes Vermessungswerk.
-
-3
-
-212.477.1
-§ 14* Grenzfeststellung (Art. 13 VAV)
-1
-Die Lage neuer Grenzpunkte wird in der Regel an Ort und Stelle festgestellt.
-2
-Mit Bewilligung des Kantonalen Vermessungsamtes kann die Feststellung
-der Lage neuer Grenzpunkte im Gelände unterbleiben in Landwirtschaftsund Forstwirtschaftsgebieten im Berggebiet gemäss Viehwirtschaftskataster, in Alp- und Weidegebieten sowie in unproduktiven Gebieten; in diesem Fall werden die Grenzen gestützt auf Luftbilder oder auf die Grundlagen nach § 13 festgestellt.
-3
-Die Lage bestehender Grenzpunkte wird gestützt auf die Grundlagen
-nach § 13 bestimmt (Berechnung aus vorhandenen Messungen oder Bestimmung aus dem rechtsgültigen Plan).
-4
-An Ort und Stelle wird die Lage bestehender Grenzpunkte nur auf Begehren des Grundeigentümers und auf seine Kosten festgestellt.
-§ 15
-
-Anbringen von Grenzzeichen für neue Grenzpunkte (Art. 15 – 17
-VAV)*
-1
-Sind die neuen Grenzpunkte festgestellt, werden Grenzzeichen angebracht.*
-2
-Bei Landumlegungen (Güterzusammenlegungen und Baulandumlegungen) werden die Grenzzeichen, nach den Weisungen und unter der Aufsicht des Kantonalen Vermessungsamtes, im Umlegungsverfahren angebracht.
-3
-Wenn die neuen Grenzpunkte gestützt auf ein anerkanntes Lagefixpunktnetz vermessen werden, so wird auf das Anbringen von Grenzzeichen verzichtet:*
-a)
-bei Grenzfeststellungen nach § 14 Absatz 2;
-b)
-mit Bewilligung des Kantonalen Vermessungsamtes in zusammenlegungsbedürftigen Gebieten;
-c)
-in Ackerbaugebieten, wo die Grenzzeichen durch die landwirtschaftliche Nutzung dauernd gefährdet sind;
-d)
-entlang von Kantonsstrassen im Berggebiet gemäss Viehwirtschaftskataster;
-e)
-entlang von anderen Strassen und Wegen ausserhalb der Bauzone.
-4
-In den Fällen von Absatz 3 Buchstaben c - e sind die Grenzzeichen für
-Grenzen, die an Strassen oder Wege aufstossen, immer anzubringen.*
-5
-Der Grundeigentümer kann verlangen, dass an seinem Grundstück die
-Grenzzeichen vollständig angebracht werden; er trägt dafür die Kosten.*
-§ 16* Anbringen von Grenzzeichen im übrigen (Art. 15 - 17 VAV)
-1
-Im übrigen, insbesondere vor einer Ersterhebung oder bei einer Erneuerung in Gebieten mit kantonaler Katastervermessung, werden Grenzzeichen nur auf Begehren und auf Kosten der Grundeigentümer angebracht.
-Vorbehalten ist § 41 Absatz 3.
-§ 17
-Regulierung von Gemeinde- und Kantonsgrenzen
-1
-Die Gemeindegrenzen sollen auf Grundstücksgrenzen gelegt werden.
-Kann dies nicht erreicht werden, sind die einzelnen Grundstücksabschnitte
-zu verselbständigen.
-
-4
-
-212.477.1
-Die Änderung von Gemeindegrenzen richtet sich nach Artikel 47 der Kantonsverfassung; Bereinigungen der Kantonsgrenze sind Sache des Regierungsrates.
-2
-
-§ 18
-Hoheitsgrenzen
-1
-An wichtigen Punkten der Kantonsgrenze und der Gemeindegrenzen sind
-besondere Grenzzeichen anzubringen.
-
-5. Ersterhebung und Erneuerung
-5.1. Allgemeine Bestimmungen (Art. 18-21 VAV)
-§ 19
-1
-Die Ersterhebung und die Erneuerung können in Etappen ausgeführt
-werden.
-2
-Der Regierungsrat bestimmt im Rahmen des mit dem Bund vereinbarten
-Programmes (§ 3), wann in den einzelnen Gemeinden die Ersterhebung
-oder die Erneuerung der einzelnen Informationsebenen durchgeführt wird
-(kantonales Vermessungsprogramm).*
-3
-Die Gemeinde kann verlangen, dass die Vermessung auf ihrem Gebiet
-früher, als im kantonalen Vermessungsprogramm vorgesehen, ausgeführt
-wird; das Begehren wird im Rahmen der vorhandenen Budgetkredite berücksichtigt.*
-
-5.2. Ersterhebung der Informationsebene
-Liegenschaften*
-§ 20* Orientierung der Grundeigentümer
-1
-Vor Beginn der Ersterhebung orientiert die kommunale Vermessungsbehörde die Grundeigentümer und fordert sie zur Freilegung der Grenzzeicchen auf.
-2
-Grenzpunkte, die nicht an Ort und Stelle festgestellt und vermessen werden können, werden aus vorhandenen Messungen berechnet; sind keine
-Messungen vorhanden, wird die Lage der Grenzpunkte aus dem rechtsgültigen Plan bestimmt. Die Lage der so berechneten oder bestimmten Grenzpunkte wird im Baugebiet an Ort und Stelle gekennzeichnet.
-§ 21
-Festlegung des Grenzverlaufs
-1
-Wo nötig, fordert der Unternehmer die Grundeigentümer zur Mitwirkung bei der Bestimmung des Grenzverlaufs auf.
-2
-Leisten die Grundeigentümer der Aufforderung, die mindestens 5 Tage
-im voraus ergehen muss, nicht Folge, so haften sie für die entstehenden
-Mehrkosten.
-
-5
-
-212.477.1
-§ 22
-Bereinigung der Grenzen (Art. 14 VAV)
-1
-Im Einvernehmen mit den Grundeigentümern und nach Rücksprache mit
-dem Grundbuchverwalter sind Verbesserungen anzustreben, wie insbesondere die Korrektur unzweckmässig verlaufender Grenzen durch Abtausch
-oder Abtretung von kleineren Grundstücksteilen, die Vereinigung von
-oder Grundstücken und die Ausscheidung zweckmässiger Feldwege.
-2
-Beurkundungen und Grundbucheintragungen, die deshalb nötig werden,
-sind unentgeltlich.
-§ 23*
-
-…
-
-§ 24*
-
-…
-
-5.3. Auflage- und Einspracheverfahren*
-§ 25
-
-1. Auflage (Art. 28 VAV)
-a) Öffentliche Auflage
-1
-Nach Abschluss einer Ersterhebung oder einer Erneuerung, bei denen
-Grundeigentümer in ihren Rechten berührt sind (Bearbeitung der Informationsebene Liegenschaften), legt die kommunale Vermessungsbehörde den
-Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz während 30 Tagen öffentlich auf. Der Unternehmer hat an 3 Tagen zur Auskunftserteilung anwesend zu sein; Ausnahmen bewilligt das Kantonale Vermessungsamt.
-2
-Beginn, Ort und Dauer der Auflage sowie die Zeit der Auskunftserteilung
-durch den Unternehmer sind im Publikationsorgan der Gemeinde zu veröffentlichen.
-§ 26
-b) Persönliche Zustellung
-1
-Den beteiligten Grundeigentümern werden von der kommunalen Vermessungsbehörde rechtzeitig mit eingeschriebenem Brief zugestellt:
-a)
-der Liegenschaftsbeschrieb ihrer Grundstücke;
-b)
-der Hinweis auf die Planauflage (§ 25);
-c)
-eine Rechtsmittelbelehrung, verbunden mit dem Hinweis, dass die
-Vermessung in Rechtskraft erwachse, wenn dagegen während der
-Auflagefrist nicht Einsprache erhoben wird.
-2
-Dem Grundeigentümer ist auf Verlangen unentgeltlich eine Ausschnittkopie des Plans über einzelne seiner Liegenschaften oder flächenmässig ausgeschiedener selbständiger und dauernder Rechte zuzustellen.
+4. Finanzierung
+4.1. Unterhalt
 § 27
-2. Einsprache
+Unterhalt und Wiederherstellung von Grenzzeichen
 1
-Gegen die Lage der Grenzpunkte und gegen die Vermessung kann der
-Grundeigentümer während der Auflagefrist schriftlich und begründet bei
-der kommunalen Vermessungsbehörde Einsprache erheben.*
-2
-Über Einsprachen gegen Flurnamen entscheidet die Flurnamenkommission nach Anhörung der Gemeinde.
-3
-Über die übrigen Einsprachen entscheidet nach Anhörung des Unternehmers die kommunale Vermessungsbehörde.*
-6
-
-212.477.1
+Die Kosten für Unterhalt und Wiederherstellung der Grenzzeichen tragen
+die Grundeigentümer oder Grundeigentümerinnen (§ 250 Abs. 2bis Bst. a
+EG ZGB). Sie können auf die Schadenverursacher oder Schadenverursacherinnen Rückgriff nehmen.
 § 28
-3. Genehmigung und Anerkennung (Art. 29 und 30 VAV)
+Unterhalt und Wiederherstellung von Hoheitsgrenzen
 1
-Gestützt auf den Verifikationsbericht des Kantonalen Vermessungsamtes
-und auf den Bericht der kommunalen Vermessungsbehörde über die
-Planauflage und über die Erledigung der Einsprachen genehmigt der Regierungsrat das Vermessungswerk. Mit der Genehmigung erhalten der
-Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz die Eigenschaft öffentlicher Urkunden.
-2
-Der Regierungsrat ersucht anschliessend das Eidgenössische Justiz- und
-Polizeidepartement um Anerkennung des Vermessungswerkes.
-
-6. Nachführung
-6.1. Grundsatz (Art. 22 und 25 VAV)
+Die Regulierung von Hoheitsgrenzen, der Unterhalt und das Anbringen
+besonderer Kantons- und Gemeindegrenzzeichen (§ 4) gehen zu Lasten
+der beteiligten Kantone beziehungsweise der beteiligten Gemeinden.
 § 29
-Nachführungspflicht
+Unterhalt Vermessungsfixpunkte
 1
-Die amtliche Vermessung wird nach den eidgenössischen und kantonalen
-Vorschriften nachgeführt.
-§ 30
-Mutationsurkunde
-1
-Der Grundbuchverwalter darf die Teilung oder Vereinigung von Liegenschaften und von flächenmässig ausgeschiedenen selbständigen und dauernden Rechten im Grundbuch nur vornehmen, wenn die vom Nachführungsgeometer unterzeichnete Mutationsurkunde vorgelegt wird (Art. 25
-Abs. 1 VAV).
+Die Kosten für den Unterhalt der Lagefixpunkte 3 gehen zu Lasten der
+Verursacher oder falls diese nicht feststellbar sind, des Kantons.
 2
-Die Mutationsurkunde wird aufgrund einer vorherigen Vermarkung und
-Vermessung der neuen Grenzpunkte erstellt. Vorbehalten bleibt § 33.
-
-6.2. Laufende Nachführung (Art. 23 VAV)
-§ 31
-Meldepflichten
-1
-Die Grundeigentümer haben dem Nachführungsgeometer alle Änderungen zu melden, die den Inhalt des Plans für das Grundbuch betreffen.
-2
-Es melden dem Nachführungsgeometer überdies
-a)
-die Solothurnische Gebäudeversicherung: Änderungen im Grundriss
-von versicherten Bauten;
-b)
-die Baubehörden: rechtskräftig erteilte sowie wegen Nichtbenützung verfallene Bau- und Abbruchbewilligungen; diese Verpflichtung gilt nur für Gemeinden, deren Vermessung nach der Verordnung des Bundesrates über die amtliche Vermessung vom 18. November 1992 erstellt worden ist;
-c)
-die Amtschreibereien:
-1.
-im Grundbuch eingetragene Grenzänderungen, Teilungen
-und Vereinigungen von Grundstücken;
+Die Kosten für die Höhefixpunkte Kategorie 3 tragen die Gemeinden.
+3
+Vorbehalten bleibt der Rückgriff auf den Schadenverursacher oder die
+Schadenverursacherin.
 
 7
 
 212.477.1
-2.
+4.2. Laufende Nachführung
+§ 30
 
-d)
-e)
-f)
-g)
-
-im Grundbuch eingetragene Handänderungen von Grundstücken in Gebieten, für die der Nachführungsgeometer den
-Eigentümer im Flächenverzeichnis einträgt. Die Gebiete werden vom Kantonalen Vermessungsamt bezeichnet;
-die Kreisforstämter: Änderungen im Waldwegnetz sowie Aufforstungen und Rodungen;
-das Meliorationsamt: ausserhalb von Güterzusammenlegungen ausgeführte subventionierte Wegbauten;
-das Amt für Wasserwirtschaft: bauliche Veränderungen an Gewässern sowie projektierte Zustände, soweit diese nach Bundesrecht in
-die Vermessung aufgenommen werden müssen;
-die Werkeigentümer: oberirdische Starkstromleitungen sowie Rohrleitungen nach Artikel 6 Absatz 2 VAV.
-
-§ 32
-Rechte und Pflichten des Nachführungsgeometers
+Kosten des Nachführungsgeometers oder der Nachführungsgeometerin
 1
-Dem Nachführungsgeometer (§ 9) obliegt die laufende Nachführung und
-die Erhaltung der amtlichen Vermessung. Er muss die ihm nach § 31 gemeldeten Änderungen nachtragen; nicht gemeldete Änderungen trägt er
-nach, wenn sie ihm zur Kenntnis gelangen.
+Die Kosten der Nachführung der amtlichen Vermessung und die Vermarkung neuer Grenzen trägt der Verursacher oder die Verursacherin
+(§ 250 Abs. 2bis Bst. b EG ZGB) oder, sofern dieser oder diese nicht festgestellt werden kann, der Grundeigentümer oder die Grundeigentümerin.
 2
-Der Nachführungsgeometer muss ausserdem
-a)
-die Fixpunktzeichen der Lagefixpunkte 3 (Polygonpunkte, § 266
-Abs. 2 EG ZGB) instandhalten;
-b)
-Rückmutationen ( § 36) ausführen.
+Die Kosten der zurückgestellten Vermarkung können zusammen mit den
+Mutationskosten in Rechnung gestellt werden. Der Nachführungsgeometer oder die Nachführungsgeometerin sorgt dafür, dass die Vermarkung zu
+einem späteren Zeitpunkt nachgeholt wird.
 3
-Werden Grundstückgrenzen, die zugleich Hoheitsgrenzen sind, geändert
-oder überbaut, so hat der Nachführungsgeometer den beteiligten Gemeinwesen eine Grenzregulierung vorzuschlagen.
-4
-Der Nachführungsgeometer ist alleine berechtigt, die Arbeiten der laufenden Nachführung in seinem Nachführungskreis auszuführen. Das Kantonale Vermessungsamt kann jedoch die Nachführung während grösserer
-Landumlegungen und während Ersterhebungen und Erneuerungen dem
-Unternehmer übertragen.
-§ 33* Grenzfeststellung
+Der Nachführungsgeometer oder die Nachführungsgeometerin stellt
+Rechnung. Er oder sie kann in begründeten Fällen Kostenvorschuss verlangen.
+§ 31
+Honorarordnung
 1
-Im Einverständnis des Grundeigentümers wird auf die Grenzfeststellung
-an Ort und Stelle (§ 14 Abs. 1) und das Anbringen von Grenzzeichen vorläufig verzichtet, wenn die Grenzzeichen durch bevorstehende bauliche
-Massnahmen gefährdet wären. In solchen Fällen werden die Grenzen vorläufig nach § 20 Absatz 2 festgestellt.
+Die Nachführungsarbeiten werden nach einer vom Regierungsrat festgelegten Honorarordnung berechnet. Sie stützt sich auf die mit der Branchenvertretung der Nachführungsgeometerinnen und der Nachführungsgeometer vereinbarten Honorarordnung
 2
-Für das spätere Anbringen von Grenzzeichen gilt § 15.
-§ 34
+Das Amt für Geoinformation prüft von sich aus oder auf Verlangen die
+Nachführungsrechnungen.
 
-Vermessungsfixpunkte 3
-(Polygonpunkte oder Gemeindenivellementspunkte)
+4.3. Erneuerung und periodische Nachführung
+§ 32
+Kostentragung durch den Kanton
 1
-Voraussehbare Beschädigungen von Fixpunbtzeichen 3 sind dem Nachführungsgeometer zu melden, bei ihm sind auch Gesuche um Versetzung
-einzureichen. § 39 Absätze 2 und 3 sind sinngemäss anwendbar.
-§ 35
-Behebung von Fehlern
+Die nach Abzug des Bundesbeitrages verbleibenden Kosten der Erneuerung und der periodischen Nachführung mit Einschluss der Kosten der
+Grenzfeststellung und der Verfahren trägt der Kanton.
+
+5. Verfahren
+5.1. Erneuerung, periodische Nachführung sowie
+Behebung von Fehlern und Widersprüchen
+§ 33
+Auflage (Art. 28 Abs. 1 VaV)
 1
-Der Nachführungsgeometer muss Fehler in der amtlichen Vermessung beheben.
+Nach Abschluss einer Erneuerung sowie bei der Behebung von Fehlern
+und Widersprüchen, bei denen Grundeigentümerinnen und Grundeigentümer in ihren dinglichen Rechten berührt sind (Bearbeitung der Informationsebene Liegenschaften), legt die Nachführungsgeometerin oder der
+Nachführungsgeometer den Plan für das Grundbuch und die weiteren zum
+Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz während 30 Tagen öffentlich auf.
 
 8
 
 212.477.1
-Bei Fehlern im Grenzverlauf erstellt er einen Berichtigungsplan und lässt
-ihn von den Grundeigentümern unterzeichnen. Wird die Unterschrift verweigert, kann ein richterliches Urteil im Sinne von Artikel 975 Absatz 1
-oder 976 Absatz 3 des Schweizerischen Zivilgesetzbuches erwirbt werden.
-2
-
-§ 36
-Rückmutation
-1
-Werden Änderungen, für die eine Mutationsurkunde erstellt worden ist
-(§ 30), nicht innert 6 Monaten unterzeichnet, erlässt die Amtschreiberei
-eine Mahnung, in der sie die Rückmutation unter Hinweis auf die Kostenfolge androht. Die Frist von 6 Monaten beginnt, wenn die Mutationsurkunde bei der Amtschreiberei eingeht.
-2
-Bleibt die Mahnung unbeachtet, erstattet die Amtschreiberei dem Nachführungsgeometer Meldung. Dieser macht die Mutation auf Kosten des
-Auftraggebers rückgängig.
-§ 37
-Landumlegungen
-1
-Nach der Vermarkung und Vermessung einer Landumlegung stellt die
-durchführende Behörde den beteiligten Grundeigentümern einen Ausschnitt aus dem nachgeführten Plan für das Grundbuch und einen Auszug
-aus dem Flächenverzeichnis zu. Sie verbindet damit den Hinweis, dass die
-Vermessung in Rechtskraft erwachse, wenn dagegen nicht innert 10 Tagen
-Einsprache erhoben wird.
-2
-Über Einsprachen entscheidet die durchführende Behörde.
-
-6.3. Periodische Nachführung (Art. 24 VAV)
-§ 38
-1
-Daten, die nicht laufend nachgeführt werden, sind periodisch nachzuführen.
-2
-Der Regierungsrat bestimmt den Zeitpunkt und das Gebiet der periodischen Nachführung. Er vergibt die Arbeiten nach den §§ 54 ff.
-
-7. Erhaltung und Unterhalt
-7.1. Vermessungsfixpunkte 2
-§ 39
-Erhaltung
-1
-Die Fixpunktzeichen 2 (kantonale Nivellementspunkte und Triangulationspunkte IV Ordnung, § 266 Abs. 2 EG ZGB) sind zu erhalten und auf Begehren des Kantonalen Vermessungsamtes im Grundbuch anzumerken.
-2
-Vor der Ausführung von Bauarbeiten oder von Arbeiten in der Forst- und
-Landwirtschaft, durch welche Fixpunktzeichen 2 beseitigt, verrückt oder
-beschädigt werden könnten, ist das Kantonale Vermessungsamt zu benachrichtigen. Es trifft die nötigen Vorkehren.
+Der Nachführungsgeometer oder die Nachführungsgeometerin steht
+während der Dauer der Auflage auf Vereinbarung hin für erläuternde Auskünfte zur Verfügung.
 3
-Wird der Meldepflicht nicht nachgekommen, so haftet der Bauherr für jeden Schaden.
+Beginn, Ort und Dauer der Auflage sind im Publikationsorgan der Gemeinde zu veröffentlichen.
+4
+Auf die Durchführung der öffentlichen Auflage kann verzichtet werden,
+wenn alle betroffenen Grundeigentümerinnen und Grundeigentümer sowie allfällige weitere an den Grundstücken dinglich berechtigten Personen
+der Erneuerung oder Behebung von Fehlern und Widersprüchen schriftlich
+zustimmen.
+2
+
+§ 34
+Persönliche Zustellung (Art. 28 Abs. 3 Bst. c VaV)
+1
+Den beteiligten Grundeigentümern und Grundeigentümerinnen werden
+rechtzeitig zugestellt:
+a)
+der Liegenschaftsbeschrieb ihrer Grundstücke;
+b)
+der Hinweis auf die Planauflage;
+c)
+der Hinweis auf Absatz zwei;
+d)
+eine Rechtsmittelbelehrung, verbunden mit dem Hinweis, dass die
+Vermessung in Rechtskraft erwachse, wenn dagegen während der
+Auflagefrist nicht Einsprache erhoben wird.
+2
+Dem Grundeigentümer oder der Grundeigentümerin ist auf Verlangen
+unentgeltlich eine Ausschnittskopie des Plans für das Grundbuch über seine oder ihre Liegenschaften oder flächenmässig ausgeschiedenen
+selbständigen und dauernden Rechte zuzustellen.
+§ 35
+Einsprache
+1
+Gegen die Lage der Grenzpunkte, den Grenzverlauf und gegen die Vermessung kann der Grundeigentümer oder die Grundeigentümerin während der Auflagefrist schriftlich und begründet beim Nachführungsgeometer oder der Nachführungsgeometerin Einsprache erheben.
+2
+Gegen die Festlegung geografischer Namen der amtlichen Vermessung,
+Namen von Ortschaften und Strassen sowie der Gebäudeadressierung kann
+beim Gemeinderat Einsprache erhoben werden.
+§ 36
+Beschwerden
+1
+Gegen Entscheide der Nachführungsgeometerin oder des Nachführungsgeometers bzw. des Gemeinderates kann innert zehn Tagen beim Bauund Justizdepartement, gegen dessen Entscheide kann innert zehn Tagen
+beim Verwaltungsgericht Beschwerde erhoben werden.
+2
+Abweichende Regelungen in Landumlegungsverfahren bleiben vorbehalten.
+§ 37
+
+Genehmigung und Anerkennung der Erneuerung und der periodischen Nachführung der amtlichen Vermessung
+1
+Gestützt auf den Verifikationsbericht des Amtes für Geoinformation und
+auf den Bericht der Nachführungsgeometerin oder des Nachführungsgeometers über die Planauflage und über die Erledigung der Einsprachen genehmigt das Bau- und Justizdepartement das erneuerte Vermessungswerk
+und entscheidet über Beschwerden.
+
 9
 
 212.477.1
-§ 40
-Unterhalt
-1
-Wer sich durch ein Fixpunktzeichen 2 erheblich und dauernd geschädigt
-glaubt, kann beim Kantonalen Vermessungsamt schriftlich um Versetzung
-des Zeichens nachsuchen.
-2
-Die Errichtung eines Fixpunktzeichens 2 ist den betroffenen Grundeigentümern unter Hinweis auf § 266 EG ZGB anzuzeigen.
+Mit der Genehmigung erhalten der Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem
+Grunddatensatz die Eigenschaft öffentlicher Urkunden.
 3
-Die anfallenden Arbeiten werden vom Kantonalen Vermessungsamt ausgeführt oder vergeben.
+Sind die Grundeigentümer und Grundeigentümerinnen in ihren dinglichen Rechten nicht berührt, wird das Vermessungswerk durch das Amt für
+Geoinformation genehmigt.
+4
+Das Amt für Geoinformation ersucht anschliessend die Eidgenössische
+Vermessungsdirektion um Anerkennung des Vermessungswerkes.
+2
 
-7.2. Vermarkung
-§ 41
-Erhaltung und Wiederherstellung
-1
-Grenzzeichen sind zu schützen und zu erhalten.
-2
-Der Verursacher und der Grundeigentümer müssen dem Nachführungsgeometer Beschädigungen, Versetzungen oder das Entfernen von Grenzzeichen melden. Der Nachführungsgeometer stellt das Grenzzeichen wieder her.
-3
-In Gebieten mit kantonaler Katastervermessung sind nicht gemeldete
-Mängel bei der Ausführung von Mutationsaufträgen zu beheben.*
-§ 42
-Grenzsteinvorrat
-1
-Die Gemeinden halten einen angemessenen Vorrat an Grenzsteinen.
-2
-Der Nachführungsgeometer kann mit den Gemeinden die Führung eines
-zentralen Depots vereinbaren.
-§ 43
-Hoheitszeichen
-1
-Das Kantonale Vermessungsamt sorgt für den Unterhalt der besonderen
-Kantonsgrenzzeichen. Die Gemeindehoheitszeichen werden von den Gemeinden unterhalten.
+5.2. Laufende Nachführung
+§ 38
 
-7.3. Vermessung
-§ 44
-Aufbewahrung
+Rechnungen der Nachführungsgeometerin oder des Nachführungsgeometers
 1
-Die Daten und Akten der amtlichen Vermessung werden vom Kantonalen
-Vermessungsamt, von den Amtschreibereien und vom Nachführungsgeometer aufbewahrt.
+Die Nachführungsgeometerin oder der Nachführungsgeometer kann die
+Rechnung für Kosten und Kostenvorschuss für gesetzlich vorgeschriebene
+Arbeiten als Verfügung erlassen.
 2
-Eine Kopie des rechtsgültigen Planes der kantonalen Katastervermessung
-ist von der Gemeinde aufzubewahren und nachführen zu lassen.
+Gegen die Verfügung kann innert zehn Tagen beim Bau- und Justizdepartement Beschwerde erhoben werden.
 3
-Nicht mehr benötigte Originalbestandteile sind dem Staatsarchiv abzuliefern.
-§ 45
-Übersichtsplan
+Die rechtskräftige Rechnung gilt als Rechtsöffnungstitel im Sinne von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs.
+Rechtskräftige Verfügungen des Nachführungsgeometers oder der Nachführungsgeometerin stehen vollstreckbaren gerichtlichen Urteilen gleich;
+der Nachführungsgeometer oder die Nachführungsgeometerin kann hierfür das gesetzliche Pfandrecht nach § 283 Buchstabe a EG ZGB geltend machen.
+
+6. Übergangsbestimmungen
+§ 39
+Übergangsbestimmungen
 1
-Das Kantonale Vermessungsamt sorgt im Rahmen von Artikel 55 Absatz 2
-VAV für die Erhaltung und Nachführung des Übersichtsplanes; es gibt Auszüge daraus ab.
+Ersterhebungen gemäss Artikel 18 Absatz 1 VAV1), welche zum Zeitpunkt
+der Inkraftsetzung dieser Verordnung noch nicht rechtskräftig sind, werden nach den Bestimmungen der kantonalen Verordnung über die amtliche Vermessung vom 27.09.1994 2) vollendet.
+RRB Nr. 2012/2559 vom 18. Dezember 2012.
+Die Einspruchsfrist ist am 8. März 2013 unbenutzt abgelaufen.
+Inkrafttreten am 1. April 2013.
+Publiziert im Amtsblatt vom 15. März 2013.
+
+1)
+2)
 
 10
 
-212.477.1
-§ 46
-Bestandteile der amtlichen Vermessung (Art. 31 VAV)
-1
-Der Nachführungsgeometer ist für die Erhaltung der Bestandteile der
-amtlichen Vermessung verantwortlich.
-2
-Kleinere Unterhaltsarbeiten führt er im Rahmen des Nachführungsvertrages (§ 9 Abs. 2) aus.
-3
-Grössere Unterhaltsarbeiten vergibt das Kantonale Vermessungsamt auf
-seine Meldung hin.
-§ 47
-Datenverwaltung und Datensicherheit
-1
-Das Kantonale Vermessungsamt erlässt Weisungen über die Datenverwaltung und Datensicherheit.
-§ 48
-Versicherung
-1
-Der Kanton versichert die Bestandteile der amtlichen Vermessung angemessen gegen Feuer- und Elementarschaden.
-
-8. Abgabe von Auszügen und Auswertungen
-der amtlichen Vermessung
-§ 49
-Einsicht und Abgabe (Art. 34 VAV)
-1
-Die Daten und Akten der amtlichen Vermessung können beim Kantonalen Vermessungsamt und beim Nachführungsgeometer eingesehen werden, der Plan für das Grundbuch zudem bei der Amtschreiberei.
-2
-Originalakten dürfen nicht herausgegeben werden. Ausnahmen bewilligt
-das Kantonale Vermessungsamt.
-§ 50
-Auszüge und Auswertungen (Art. 34 Abs. 3 VAV)
-1
-Auszüge und Auswertungen (Daten und Pläne) aus dem Vermessungswerk werden von den Nachführungsgeometern erstellt und abgegeben.
-Das Kantonale Vermessungsamt kann weitere Stellen bezeichnen.
-§ 51
-Direkter Zugriff (Art. 36 VAV)
-1
-Das Kantonale Vermessungsamt bewilligt mit Verfügung den direkten
-Zugriff mit Informatikhilfsmitteln auf die Daten der amtlichen Vermessung.
-§ 52
-Gebühren (Art. 38 VAV)
-1
-Die Gebühren für die Abgabe von Daten und Auswertungen der amtlichen Vermessung sowie für den direkten Zugriff auf diese richten sich nach
-einer besonderen Verordnung.
-
-11
-
-212.477.1
-9. Gewerbliche Nutzung (Art. 39 VAV)
-§ 53
-1
-Bewilligungsbehörde im Sinne der Verordnung des Bundesrates über die
-gewerbliche Nutzung der Daten der amtlichen Vermessung ist das Kantonale Vermessungsamt. Es erteilt die Bewilligungen in Form der Verfügung
-und bezieht die Gebühren.
-
-10. Vergebung von Arbeiten (Art. 45 VAV)
-§ 54
-
-1. Grundsatz
-a) Vertragsrecht
-1
-Arbeiten für die amtliche Vermessung werden den Grundsätzen des Vertragsrechtes vergeben.
-2
-Ein Rechtsanspruch auf Vergebung besteht nicht.
-§ 55*
-
-…
-
-§ 56* Vergabeverfahren
-1
-Vermessungsarbeiten, die nicht in den Aufgabenbereich des Nachführungsgeometers fallen (§ 32), werden im offenen oder im selektiven Verfahren vergeben, wenn ihr Gesamtwert (Schwellenwert) 250'000 Franken
-erreicht.*
-2
-Vor der Erteilung des Zuschlags werden die Gemeinden angehört.
-3
-Im übrigen gilt für die Vergebung solcher Vermessungsarbeiten die Submissionsverordnung.
-§ 57*
-§ 58*
-
-…
-
-§ 59*
-
-…
-
-§ 60*
-
-…
-
-§ 61*
-
-…
-
-§ 62*
-
-…
-
-§ 63*
-
-…
-
-§ 64*
-
-…
-
-§ 65*
-
-…
-
-§ 66*
-
-…
-
-12
-
-212.477.1
-§ 67*
-
-…
-
-11. Kosten (Art. 49 VAV)
-11.1. Vermarkung*
-§ 68* Kostentragung
-1
-Die Kosten der Vermarkung tragen die Grundeigentümer (§ 250 Abs. 2
-Bst. a EG ZGB).
-§ 69*
-
-…
-
-§ 70*
-
-…
-
-11.2. Ersterhebung und Erneuerung
-§ 71
-1
-Der Kanton leistet dem Unternehmer auf Verlangen im Rahmen der bewilligten Voranschlagskredite Teilzahlungen.
-2
-Die Kosten der Leitung und Prüfung der Ersterhebung und Erneuerung
-trägt der Kanton.
-3
-Die Kosten der Auflage- und Einspracheverfahren trägt die Gemeinde.
-4
-Die nach Abzug des Bundesbeitrages verbleibenden übrigen Kosten der
-Ersterhebung und Erneuerung, mit Einschluss der Kosten der Grenzfeststellung (§ 14), tragen der Kanton und die Gemeinde zu gleichen Teilen, wobei der Gemeindeanteil bis zu einem Drittel auf die Grundeigentümer
-überwälzt werden kann (§ 250 Abs. 2 Bst. b EG ZGB).*
-5
-Die Gemeinde leistet ihren Kostenanteil in 5 gleichen aufeinanderfolgenden jährlichen Raten, die im kantonalen Vermessungsprogramm (§ 19
-Abs. 2) festgelegt werden; die erste Rate ist mit dem Beginn der Arbeiten
-fällig. Das Kantonale Vermessungsamt kann die Raten aufgrund der Arbeitsvergabe anpassen.*
-
-11.3. Laufende Nachführung
-§ 72
-1. Grundsatz
-1
-Die einzelnen Arbeiten der Nachführung werden nach einer vom Regierungsrat festgelegten Honorarordnung berechnet. Sie stützt sich auf die
-mit der Gruppe der Freierwerbenden des Schweizerischen Vereins für Vermessung und Kulturtechnik (GF SVVK) vereinbarten Honorarordnung.
-2
-Die Kosten der Nachführung der amtlichen Vermessung trägt der Verursacher (§ 250 Abs. 2 Bst. c EG ZGB).
-3
-Wird die amtliche Vermessung im Anschluss an eine Landumlegung nachgeführt, so trägt das Umlegungsunternehmen die Kosten.
-13
-
-212.477.1
-Das Kantonale Vermessungsamt prüft von sich aus oder auf Verlangen
-die Nachführungsrechnungen.
-4
-
-§ 73
-2. Rechnung und Verfügung
-1
-Der Nachführungsgeometer stellt Rechnung. Er kann Kostenvorschuss verlangen.
-2
-Der Nachführungsgeometer kann die Rechnung für Kosten und Kostenvorschuss als Verfügung erlassen. Gegen die Verfügung kann innert 10 Tagen beim Bau- und Justizdepartement Beschwerde erhoben werden. Die
-rechtskräftige Rechnung gilt als Rechtsöffnungstitel im Sinne von Artikel
-80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs vom
-11. April 18891).
-§ 74
-3. Vermessungsfixpunkte 2 und 3
-1
-Die nach Abzug der Bundesbeiträge verbleibenden Kosten für Errichtung,
-Unterhalt und Nachführung der Vermessungsfixpunkte 2 trägt der Kanton,
-jene für die Vermessungsfixpunkte 3 tragen die Gemeinden. Vorbehalten
-bleibt der Rückgriff auf den Schadenverursacher (§ 41 Abs. 2).
-§ 75
-
-4. Vermarkung
-a) Grenzzeichen
-1
-Die Kosten für Unterhalt und Wiederherstellung der Grenzzeichen tragen
-die Grundeigentümer. Sie können auf die Schadenverursacher Rückgriff
-nehmen.
-2
-Für die Kosten der Vermarkung neuer Grenzen haben die Grundeigentümer oder die Unternehmen von Landumlegungen aufzukommen, welche
-die Grenzziehung verursacht haben.
-§ 76
-b) Hoheitsgrenzen
-1
-Die Regulierung von Hoheitsgrenzen, der Unterhalt und das Anbringen
-besonderer Kantons- und Gemeindegrenzzeichen (§ 18) gehen zu Lasten
-der beteiligten Kantone beziehungsweise der Gemeinden.
-§ 77
-
-5. Weitere Bestandteile der amtlichen Vermessung
-a) Gemeindepläne
-1
-Die Kosten der Nachführung und Erneuerung des Gemeindeplanes der
-kantonalen Katastervermessung (§ 44 Abs. 2) tragen die Gemeinden.
-§ 78
-b) Übersichtsplan
-1
-Die nach Abzug des Bundesbeitrages verbleibenden Kosten für die Nachführung und Erhaltung des Übersichtsplanes (§ 45) trägt der Kanton.
-
-11.4. Periodische Nachführung
-§ 79
-1
-Die nach dem Abzug des Bundesbeitrages verbleibenden Kosten der periodischen Nachführung tragen der Kanton und die Gemeinde je zur Hälfte.
-1)
-
-14
-
-SR 281.1.
-
-11.5. Unterhalt der Vermessung
-
-212.477.1
-
-§ 80
-Unterhalt der Vermessung
-1
-Die Kosten für Unterhaltsarbeiten im Sinne von § 46 Absatz 3 werden
-zwischen Kanton und Gemeinde angemessen verteilt. Im Konfliktfall entscheidet der Regierungsrat. Das Gleiche gilt für die Kosten der Behebung
-von Schäden sowie provisorische Numerisierungen nach § 19 Absatz 2, soweit nicht Dritte haften.
-
-12. Rechtspflege
-§ 81
-Beschwerde
-1
-Gegen Verfügungen und Entscheide der kommunalen Vermessungsbehörde, des Kantonalen Vermessungsamtes und der durchführenden Behörde nach § 37 Absatz 2 kann innert 10 Tagen beim Bau- und Justizdepartement, gegen dessen Verfügungen und Entscheide sowie gegen Entscheide
-der Kantonalen Flurnamenkommission kann innert 10 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
-2
-Abweichende Regelungen in Landumlegungsverfahren bleiben vorbehalten.
-
-13. Übergangs- und Schlussbestimmungen
-§ 82
-Aufhebung bisherigen Rechts
-1
-Die Verordnung über die Grundbuchvermessung vom 6. November 19791)
-wird aufgehoben.
-2
-Vorbehalten bleibt Artikel 52 VAV.
-§ 83
-Inkrafttreten
-1
-Diese Verordnung tritt nach der Publikation im Amtsblatt am 1. Januar
-1995 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
-
-1)
-
-GS 88, 228 (BGS 212.477.1 ).
-
-15
-
-212.477.1
-Änderungstabelle - Nach Beschluss
-Beschluss
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-08.09.1998
-
-Inkrafttreten
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-27.11.1998
-
-Element
-§ 55
-§ 56
-§ 57
-§ 58
-§ 59
-§ 60
-§ 61
-§ 62
-§ 63
-§ 64
-§ 65
-§ 66
-§ 67
-§2
-
-08.09.1998
-08.09.1998
-08.09.1998
-
-27.11.1998
-27.11.1998
-27.11.1998
-
-§ 2 Abs. 3
-§ 14
-§ 15
-
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-24.02.2004
-
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-01.05.2004
-
-§ 15 Abs. 1
-§ 15 Abs. 3
-§ 15 Abs. 4
-§ 15 Abs. 5
-§ 16
-§ 19 Abs. 2
-§ 19 Abs. 3
-Titel 5.2.
-§ 20
-§ 23
-§ 24
-Titel 5.3.
-§ 27 Abs. 1
-§ 27 Abs. 3
-§ 33
-§ 41 Abs. 3
-Titel 11.1.
-§ 68
-§ 69
-§ 70
-§ 71 Abs. 4
-§ 71 Abs. 5
-§ 56 Abs. 1
-
-16
-
-Änderung
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-
-GS Fundstelle
--
-
-212.477.1
-Änderungstabelle - Nach Artikel
-Element
-§2
-
-Beschluss
-08.09.1998
-
-Inkrafttreten
-27.11.1998
-
-§ 2 Abs. 3
-§ 14
-§ 15
-
-08.09.1998
-08.09.1998
-08.09.1998
-
-27.11.1998
-27.11.1998
-27.11.1998
-
-§ 15 Abs. 1
-§ 15 Abs. 3
-§ 15 Abs. 4
-§ 15 Abs. 5
-§ 16
-§ 19 Abs. 2
-§ 19 Abs. 3
-Titel 5.2.
-§ 20
-§ 23
-§ 24
-Titel 5.3.
-§ 27 Abs. 1
-§ 27 Abs. 3
-§ 33
-§ 41 Abs. 3
-§ 55
-§ 56
-§ 56 Abs. 1
-§ 57
-§ 58
-§ 59
-§ 60
-§ 61
-§ 62
-§ 63
-§ 64
-§ 65
-§ 66
-§ 67
-Titel 11.1.
-§ 68
-§ 69
-§ 70
-§ 71 Abs. 4
-§ 71 Abs. 5
-
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-17.12.1996
-17.12.1996
-24.02.2004
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-17.12.1996
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-08.09.1998
-
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-01.04.1997
-01.04.1997
-01.05.2004
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-01.04.1997
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-27.11.1998
-
-Änderung
-Sachüberschrift
-geändert
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-
-GS Fundstelle
--
-
-17
+SR 211.432.2.
+GS 93, 247 (BGS 212.477.1).
