@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Règlement d'exécution du 7 décembre 2006 de la convention sur le brevet européen (RE CBE 2000) (avec R relatif aux taxes)"
 short: "RE CBE 2000"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20120401-fr-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20130401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ de la convention sur le brevet européen
 Approuvé par le Conseil d’administration le 7 décembre 2006
 Entré en vigueur pour la Suisse le 13 décembre 2007
 
-(Etat le 1er avril 2012)
+(Etat le 1er avril 2013)
 
 Première partie
 Dispositions générales et institutionnelles
@@ -385,11 +385,6 @@ doit comporter le nom, les prénoms et l’adresse complète de l’inventeur, l
 l’inventeur.
 (3) Si le demandeur n’est pas l’inventeur ou l’unique inventeur, l’Office européen
 des brevets notifie à l’inventeur désigné les indications contenues dans la désignation et les indications suivantes:
-
-3
-
-8
-
 a)
 
 le numéro de la demande de brevet européen;
@@ -411,17 +406,20 @@ e)
 
 les Etats contractants désignés.
 
+(4) Le demandeur ou l’inventeur ne peuvent se prévaloir ni de l’omission de la
+notification visée au par. 3 ni des erreurs dont elle pourrait être entachée.
+3
+
+8
+
 Nouvelle teneur selon l’art. 1 par. 1 de la D du 21 oct. 2008, en vigueur depuis le
-1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
-présent texte.
+1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
 Conv. sur le brevet européen. R d’ex.
 
-0.232.142.21
-
-(4) Le demandeur ou l’inventeur ne peuvent se prévaloir ni de l’omission de la
-notification visée au par. 3 ni des erreurs dont elle pourrait être entachée.
 Règle 20
+
+0.232.142.21
 
 Publication de la désignation de l’inventeur
 
@@ -464,18 +462,16 @@ Inscription de licences et d’autres droits
 transfert d’une licence ainsi qu’à l’inscription de la constitution ou du transfert d’un
 droit réel sur une demande de brevet européen et de l’exécution forcée sur une telle
 demande.
-
-9
-
-0.232.142.21
-
-Propriété industrielle
-
 (2) Les inscriptions visées au par. 1 sont radiées sur requête accompagnée soit des
 documents prouvant que le droit s’est éteint, soit de la déclaration écrite du titulaire
 du droit par laquelle il consent à la radiation de l’inscription. La règle 22, par. 2, est
 applicable.
+9
+
+0.232.142.21
 Règle 24
+
+Propriété industrielle
 
 Mentions spéciales pour l’inscription d’une licence
 
@@ -528,17 +524,16 @@ sont appliquées et interprétées conformément aux prescriptions du présent c
 La directive 98/44/CE du 6 juillet 1998 relative à la protection juridique des inventions biotechnologiques constitue un moyen complémentaire d’interprétation.
 (2) Les «inventions biotechnologiques» sont des inventions qui portent sur un
 produit composé de matière biologique ou en contenant, ou sur un procédé permettant de produire, de traiter ou d’utiliser de la matière biologique.
-
+(3) On entend par «matière biologique» toute matière contenant des informations
+génétiques et qui est autoreproductible ou reproductible dans un système biologique.
+(4) On entend par «variété végétale» tout ensemble végétal d’un seul taxon botanique du rang le plus bas connu qui, qu’il réponde ou non pleinement aux conditions
+d’octroi d’une protection des obtentions végétales, peut:
 10
 
 Conv. sur le brevet européen. R d’ex.
 
 0.232.142.21
 
-(3) On entend par «matière biologique» toute matière contenant des informations
-génétiques et qui est autoreproductible ou reproductible dans un système biologique.
-(4) On entend par «variété végétale» tout ensemble végétal d’un seul taxon botanique du rang le plus bas connu qui, qu’il réponde ou non pleinement aux conditions
-d’octroi d’une protection des obtentions végétales, peut:
 a)
 
 être défini par l’expression des caractères résultant d’un certain génotype ou
@@ -606,17 +601,19 @@ des procédés de modification de l’identité génétique des animaux de natur
 provoquer chez eux des souffrances sans utilité médicale substantielle pour
 l’homme ou l’animal, ainsi que les animaux issus de tels procédés.
 
-11
-
-0.232.142.21
 Règle 29
-
-Propriété industrielle
 
 Le corps humain et ses éléments
 
 (1) Le corps humain, aux différents stades de sa constitution et de son développement, ainsi que la simple découverte d’un de ses éléments, y compris la séquence ou
 la séquence partielle d’un gène, ne peuvent constituer des inventions brevetables.
+
+11
+
+0.232.142.21
+
+Propriété industrielle
+
 (2) Un élément isolé du corps humain ou autrement produit par un procédé technique, y compris la séquence ou la séquence partielle d’un gène, peut constituer une
 invention brevetable, même si la structure de cet élément est identique à celle d’un
 élément naturel.
@@ -664,12 +661,6 @@ b)
 
 la demande telle que déposée contient les informations pertinentes dont dispose le demandeur sur les caractéristiques de la matière biologique;
 
-RS 0.232.145.1
-
-Conv. sur le brevet européen. R d’ex.
-
-0.232.142.21
-
 c)
 
 la demande comporte l’indication de l’autorité de dépôt et le numéro d’ordre
@@ -679,9 +670,16 @@ d)
 
 lorsque la matière biologique a été déposée par une personne autre que le
 demandeur, le nom et l’adresse du déposant sont mentionnés dans la
-demande et il est fourni à l’Office européen des brevets un document prouvant que le déposant a autorisé le demandeur à se référer dans la demande à
-la matière biologique déposée et a consenti sans réserve et de manière irrévocable à mettre la matière déposée à la disposition du public, conformément à la règle 33.
+demande et il est fourni à l’Office européen des brevets un document prou-
 
+RS 0.232.145.1
+
+Conv. sur le brevet européen. R d’ex.
+
+0.232.142.21
+
+vant que le déposant a autorisé le demandeur à se référer dans la demande à
+la matière biologique déposée et a consenti sans réserve et de manière irrévocable à mettre la matière déposée à la disposition du public, conformément à la règle 33.
 (2) Les indications mentionnées au par. 1 c) et d) peuvent être communiquées:
 a)
 
@@ -732,18 +730,18 @@ b)
 toute personne physique qui a la qualité d’expert agréé par le Président de
 l’Office européen des brevets.
 
-13
-
-0.232.142.21
-
-Propriété industrielle
-
 La désignation est accompagnée d’une déclaration de l’expert par laquelle il assume
 à l’égard du demandeur l’engagement visé à la règle 33, et ce, soit jusqu’à la date à
 laquelle le brevet européen s’éteint dans tous les Etats désignés, soit jusqu’à la date
 visée au par. 1 b), si la demande est rejetée, retirée ou réputée retirée, le requérant
 étant considéré comme un tiers.
+
+13
+
+0.232.142.21
 Règle 33
+
+Propriété industrielle
 
 Accès à une matière biologique
 
@@ -776,14 +774,7 @@ règle 32 a droit à la remise d’un échantillon de cette matière. La requêt
 demandeur ou au titulaire du brevet, une copie de la requête assortie de la certification prévue au par. 4.
 (6) L’Office européen des brevets publie au Journal officiel la liste des autorités de
 dépôt habilitées et des experts agréés aux fins de l’application des règles 31 à 34.
-
-14
-
-Conv. sur le brevet européen. R d’ex.
-
 Règle 34
-
-0.232.142.21
 
 Nouveau dépôt de matière biologique
 
@@ -791,6 +782,12 @@ Si de la matière biologique déposée conformément à la règle 31 cesse d’�
 réputée non avenue à condition qu’un nouveau dépôt de cette matière ait été effectué
 auprès d’une autorité de dépôt habilitée, dans les mêmes conditions que celles prévues par le Traité de Budapest sur la reconnaissance internationale du dépôt des
 micro-organismes aux fins de la procédure en matière de brevets du 28 avril 1977, et
+14
+
+Conv. sur le brevet européen. R d’ex.
+
+0.232.142.21
+
 qu’une copie du récépissé de ce nouveau dépôt délivré par l’autorité de dépôt,
 accompagnée de l’indication du numéro de la demande de brevet européen ou du
 brevet européen, ait été communiquée à l’Office européen des brevets dans un délai
@@ -826,16 +823,6 @@ Demandes divisionnaires européennes
 
 5
 
-Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
-26 oct. 2010 (RO 2010 5923). Voir aussi les disp. fin. de cette modification, à la fin du
-présent texte.
-
-15
-
-0.232.142.21
-
-Propriété industrielle
-
 a)
 
 la demande divisionnaire soit déposée avant l’expiration d’un délai de vingtquatre mois à compter de la première notification émise par la division
@@ -846,9 +833,18 @@ pour laquelle une notification a été émise; ou que
 b)
 
 la demande divisionnaire soit déposée avant l’expiration d’un délai de vingtquatre mois à compter de toute notification dans laquelle la division d’examen a objecté que la demande antérieure ne satisfait pas aux exigences de
+
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
+26 oct. 2010 (RO 2010 5923). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+
+15
+
+0.232.142.21
+
+Propriété industrielle
+
 l’art. 82, pour autant qu’elle ait soulevé cette objection particulière pour la
 première fois.
-
 (2)6 Une demande divisionnaire doit être déposée dans la langue de la procédure de
 la demande antérieure. Elle peut être déposée dans la langue de la demande antérieure si cette dernière n’a pas été rédigée dans une langue officielle de l’Office
 européen des brevets; une traduction doit être produite dans la langue de la procédure de la demande antérieure dans un délai de deux mois à compter du dépôt de la
@@ -869,13 +865,6 @@ Transmission des demandes de brevet européen
 demandes de brevet européen à l’Office européen des brevets dans le plus court
 délai compatible avec sa législation nationale relative à la mise au secret des inventions dans l’intérêt de l’Etat, et prend toutes mesures utiles pour s’assurer que ces
 demandes soient transmises:
-
-6
-
-7
-
-16
-
 a)
 
 dans un délai de six semaines à compter de leur dépôt, lorsque l’objet de ces
@@ -889,22 +878,26 @@ revendiquée, de quatorze mois à compter de la date de priorité, lorsqu’il y
 lieu d’examiner si l’objet de ces demandes est susceptible d’être mis au
 secret.
 
-Nouvelle teneur selon l’art. 1 par. 1 de la D du 25 mars 2009, en vigueur depuis le
-1er avril 2010 (RO 2010 471). Voir aussi les disp. fin. de cette modification, à la fin du
-présent texte.
-Nouvelle teneur selon l’art. 1 par. 2 de la D du 21 oct. 2008, en vigueur depuis le
-1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
-présent texte.
-
-Conv. sur le brevet européen. R d’ex.
-
-0.232.142.21
-
 (2) Une demande de brevet européen qui ne parvient pas à l’Office européen des
 brevets dans un délai de quatorze mois à compter de son dépôt ou, si une priorité a
 été revendiquée, à compter de la date de priorité, est réputée retirée. Les taxes
 acquittées pour cette demande sont remboursées.
+
+6
+7
+
+16
+
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 25 mars 2009, en vigueur depuis le
+1er avril 2010 (RO 2010 471). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+Nouvelle teneur selon l’art. 1 par. 2 de la D du 21 oct. 2008, en vigueur depuis le
+1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+
+Conv. sur le brevet européen. R d’ex.
+
 Règle 388
+
+0.232.142.21
 
 Taxe de dépôt et taxe de recherche
 
@@ -935,11 +928,6 @@ Date de dépôt
 
 (1) La date de dépôt d’une demande de brevet européen est celle à laquelle le
 demandeur a produit des documents qui contiennent:
-
-8
-
-9
-
 a)
 
 une indication selon laquelle un brevet européen est demandé;
@@ -953,19 +941,6 @@ c)
 
 une description ou un renvoi à une demande déposée antérieurement.
 
-Nouvelle teneur selon l’art. 1 par. 3 de la D du 21 oct. 2008, en vigueur depuis le
-1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
-présent texte.
-Nouvelle teneur selon l’art. 1 par. 4 de la D du 21 oct. 2008, en vigueur depuis le
-1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
-présent texte.
-
-17
-
-0.232.142.21
-
-Propriété industrielle
-
 (2) Un renvoi à une demande déposée antérieurement effectué conformément au
 par. 1 c) doit indiquer la date de dépôt et le numéro de cette demande, ainsi que
 l’office auprès duquel elle a été déposée. Un tel renvoi doit préciser qu’il remplace
@@ -974,6 +949,21 @@ la description et, le cas échéant, les dessins.
 conforme de la demande déposée antérieurement doit être produite dans un délai de
 deux mois à compter du dépôt de la demande. Si la demande déposée antérieurement
 n’est pas rédigée dans une langue officielle de l’Office européen des brevets, une
+
+8
+9
+
+Nouvelle teneur selon l’art. 1 par. 3 de la D du 21 oct. 2008, en vigueur depuis le
+1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+Nouvelle teneur selon l’art. 1 par. 4 de la D du 21 oct. 2008, en vigueur depuis le
+1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+
+17
+
+0.232.142.21
+
+Propriété industrielle
+
 traduction de la demande dans l’une de ces langues doit être produite dans ce délai.
 La règle 53, par. 2, est applicable.
 
@@ -985,9 +975,6 @@ Requête en délivrance
 
 (1) La requête en délivrance d’un brevet européen doit être présentée sur un formulaire établi par l’Office européen des brevets.
 (2) La requête doit:
-
-18
-
 a)
 
 contenir une demande en vue de la délivrance d’un brevet européen;
@@ -1029,10 +1016,6 @@ h)
 
 être revêtue de la signature du demandeur ou de celle de son mandataire;
 
-Conv. sur le brevet européen. R d’ex.
-
-0.232.142.21
-
 i)
 
 contenir la liste des pièces jointes à la requête. Cette liste doit également
@@ -1044,7 +1027,14 @@ comporter la désignation de l’inventeur, si celui-ci est le demandeur.
 
 (3) En cas de pluralité de demandeurs, la requête doit, de préférence, contenir la
 désignation d’un demandeur ou d’un mandataire comme représentant commun.
+
+18
+
+Conv. sur le brevet européen. R d’ex.
+
 Règle 42
+
+0.232.142.21
 
 Contenu de la description
 
@@ -1094,12 +1084,7 @@ a)
 
 un préambule mentionnant la désignation de l’objet de l’invention et les caractéristiques techniques qui sont nécessaires à la définition de l’objet revendiqué mais qui, combinées entre elles, font partie de l’état de la technique;
 
-19
-
-0.232.142.21
 b)
-
-Propriété industrielle
 
 une partie caractérisante introduite par l’expression «caractérisé en» ou
 «caractérisé par» et exposant les caractéristiques techniques pour lesquelles,
@@ -1115,9 +1100,13 @@ a)
 
 b)
 
-à différentes utilisations d’un produit ou d’un dispositif, ou
+à différentes utilisations d’un produit ou d’un dispositif; ou
+19
 
+0.232.142.21
 c)
+
+Propriété industrielle
 
 à des solutions alternatives à un problème particulier dans la mesure où ces
 solutions ne peuvent pas être couvertes de façon appropriée par une seule
@@ -1150,20 +1139,20 @@ Unité de l’invention
 européen, il n’est satisfait à l’exigence d’unité de l’invention prévue à l’art. 82 que
 s’il existe une relation technique entre ces inventions, portant sur un ou plusieurs
 éléments techniques particuliers identiques ou correspondants. L’expression «éléments techniques particuliers» s’entend des éléments techniques qui déterminent une
-
-20
-
-Conv. sur le brevet européen. R d’ex.
-
-0.232.142.21
-
 contribution de chacune des inventions revendiquées, considérée comme un tout, par
 rapport à l’état de la technique.
 (2) Pour déterminer si plusieurs inventions sont liées entre elles de telle sorte
 qu’elles ne forment qu’un seul concept inventif général, il est indifférent que les
 inventions fassent l’objet de revendications distinctes ou soient présentées comme
 des variantes dans le cadre d’une seule et même revendication.
+
+20
+
+Conv. sur le brevet européen. R d’ex.
+
 Règle 45
+
+0.232.142.21
 
 Revendications donnant lieu au paiement de taxes
 
@@ -1216,14 +1205,6 @@ d)
 
 Tous les chiffres, lettres et signes de référence figurant dans les dessins doivent être simples et clairs. L’utilisation de parenthèses, cercles ou guillemets, en combinaison avec des chiffres et des lettres, n’est pas autorisée.
 
-Nouvelle teneur selon l’art. 1 par. 1 de la D du 6 mars 2008 (RO 2008 1745).
-
-21
-
-0.232.142.21
-
-Propriété industrielle
-
 e)
 
 Toutes les lignes des dessins doivent en principe être tracées à l’aide
@@ -1232,6 +1213,14 @@ d’instruments de dessin technique.
 f)
 
 Les éléments d’une même figure doivent être proportionnés les uns par rapport aux autres, à moins qu’une différence de proportion ne soit indispensable pour la clarté de la figure.
+
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 6 mars 2008 (RO 2008 1745).
+
+21
+
+0.232.142.21
+
+Propriété industrielle
 
 g)
 
@@ -1278,13 +1267,6 @@ claire compréhension du problème technique, de l’essence de la solution de c
 problème par le moyen de l’invention et de l’usage principal ou des usages principaux de l’invention. L’abrégé comporte, le cas échéant, la formule chimique qui,
 parmi celles qui figurent dans la demande de brevet, caractérise le mieux l’invention. Il ne doit pas contenir de déclarations relatives aux avantages ou à la valeur
 allégués de l’invention ou à ses éventuelles applications.
-
-22
-
-Conv. sur le brevet européen. R d’ex.
-
-0.232.142.21
-
 (3) L’abrégé ne doit pas, de préférence, comporter plus de cent cinquante mots.
 (4) Si la demande de brevet européen comporte des dessins, le demandeur doit
 indiquer la figure du dessin ou, exceptionnellement, les figures des dessins qui
@@ -1292,6 +1274,12 @@ devraient être publiées avec l’abrégé. L’Office européen des brevets pe
 publier une ou plusieurs autres figures s’il estime qu’elles caractérisent mieux
 l’invention. Chacune des caractéristiques essentielles mentionnées dans l’abrégé et
 illustrées par le dessin doit être suivie d’un signe de référence entre parenthèses.
+22
+
+Conv. sur le brevet européen. R d’ex.
+
+0.232.142.21
+
 (5) L’abrégé doit être rédigé de façon à constituer un instrument efficace de sélection dans le domaine technique en cause. En particulier, il doit permettre d’apprécier
 s’il y a lieu de consulter la demande de brevet elle-même.
 Règle 48
@@ -1333,6 +1321,12 @@ en un nombre illimité d’exemplaires. Les feuilles ne doivent pas être déchi
 froissées ou pliées. Un seul côté des feuilles doit être utilisé.
 (3)11 Les pièces de la demande doivent être remises sur papier souple, fort, blanc,
 lisse, mat et durable, de format A4 (29,7 cm × 21 cm). Sous réserve du par. 9 et de la
+règle 46, par. 2 h), chaque feuille doit être utilisée de façon à ce que les petits côtés
+se trouvent en haut et en bas (sens vertical).
+(4) Chaque pièce de la demande (requête, description, revendications, dessins,
+abrégé) doit commencer sur une nouvelle feuille. Toutes les feuilles doivent être
+réunies de façon à pouvoir être facilement feuilletées et aisément séparées et réunies
+à nouveau.
 
 11
 
@@ -1345,12 +1339,6 @@ Nouvelle teneur selon l’art. 1 par. 5 de la D du 21 oct. 2008, en vigueur depu
 
 Propriété industrielle
 
-règle 46, par. 2 h), chaque feuille doit être utilisée de façon à ce que les petits côtés
-se trouvent en haut et en bas (sens vertical).
-(4) Chaque pièce de la demande (requête, description, revendications, dessins,
-abrégé) doit commencer sur une nouvelle feuille. Toutes les feuilles doivent être
-réunies de façon à pouvoir être facilement feuilletées et aisément séparées et réunies
-à nouveau.
 (5) Sous réserve de la règle 46, par. 1, les marges minimales doivent être les suivantes:
 marge du haut:
 marge de gauche:
@@ -1392,6 +1380,10 @@ l’intérêt. Les tableaux et les formules mathématiques ou chimiques peuvent 
 disposés horizontalement sur la feuille s’ils ne peuvent être présentés convenablement verticalement. Les tableaux ou les formules mathématiques ou chimiques
 présentés horizontalement doivent être disposés de telle sorte que les parties supérieures des tableaux ou des formules soient orientées du côté gauche de la feuille.
 (10)12 Les valeurs doivent être exprimées en unités conformes aux normes internationales, et, s’il y a lieu, selon le système métrique en utilisant les unités SI. Toute
+indication ne répondant pas à cette exigence doit en outre être exprimée en unités
+conformes aux normes internationales. Seuls les termes, formules, signes et symboles techniques généralement admis dans le domaine considéré doivent être utilisés.
+(11) La terminologie et les signes utilisés doivent être uniformes dans toute la
+demande de brevet européen.
 12
 
 24
@@ -1403,10 +1395,6 @@ Conv. sur le brevet européen. R d’ex.
 
 0.232.142.21
 
-indication ne répondant pas à cette exigence doit en outre être exprimée en unités
-conformes aux normes internationales. Seuls les termes, formules, signes et symboles techniques généralement admis dans le domaine considéré doivent être utilisés.
-(11) La terminologie et les signes utilisés doivent être uniformes dans toute la
-demande de brevet européen.
 (12) Aucune feuille ne doit être gommée plus qu’il n’est raisonnable ni comporter
 de corrections. Des dérogations à cette règle peuvent être autorisées si l’authenticité
 du contenu n’est pas en cause et si elles ne nuisent pas aux conditions nécessaires à
@@ -1441,6 +1429,8 @@ acquittée dans un délai de six mois à compter de l’échéance, sous réserv
 (3) Les taxes annuelles dues pour une demande antérieure à la date à laquelle
 une demande divisionnaire est déposée doivent également être acquittées pour la
 demande divisionnaire à la date de son dépôt. Ces taxes ainsi que toute taxe annuelle
+due dans un délai de quatre mois à compter du dépôt de la demande divisionnaire
+peuvent être acquittées sans surtaxe dans ce délai. Le par. 2 est applicable.
 
 13
 
@@ -1453,8 +1443,6 @@ Nouvelle teneur selon l’art. 1 par. 6 de la D du 21 oct. 2008, en vigueur depu
 
 Propriété industrielle
 
-due dans un délai de quatre mois à compter du dépôt de la demande divisionnaire
-peuvent être acquittées sans surtaxe dans ce délai. Le par. 2 est applicable.
 (4) Si l’inobservation d’un délai a eu pour conséquence qu’une demande de brevet
 européen a été rejetée ou était réputée retirée et si le demandeur a été rétabli dans ses
 droits en vertu de l’art. 122, une taxe annuelle:
@@ -1487,7 +1475,7 @@ incluse à laquelle est signifiée la décision de la Grande Chambre de recours
 relative à la réouverture de la procédure devant la chambre de recours, échoit
 à cette dernière date.Cette taxe ainsi que toute taxe annuelle due dans un
 délai de quatre mois à compter de cette dernière date peuvent encore être
-acquittées sans surtaxe dans un délai de quatre mois à compter de cette dernière date. Le par. 2 est applicable.
+acquittées sans surtaxe dans un délai de quatre mois à compter de cette dernière date. Le par. 2 est applicable;
 
 b)
 
@@ -1541,21 +1529,29 @@ certifiées par l’administration auprès de laquelle cette demande a été dé
 cette demande, qui est à la disposition de l’Office européen des brevets, doit être
 versée au dossier de la demande de brevet européen dans les conditions déterminées
 par le Président de l’Office européen des brevets.
-(3) Lorsque la demande antérieure n’est pas rédigée dans une langue officielle de
+(3)14 Lorsque la demande antérieure n’est pas rédigée dans une langue officielle de
 l’Office européen des brevets et que la validité de la revendication de priorité est
 pertinente pour établir si l’invention en cause est brevetable, l’Office européen des
 brevets invite le demandeur ou le titulaire du brevet européen à produire, dans un
 délai qu’il lui impartit, une traduction de cette demande dans l’une des langues
 officielles. Au lieu de cette traduction, une déclaration peut être présentée selon
 laquelle la demande de brevet européen est une traduction intégrale de la demande
-antérieure. Le par. 2 est applicable.
+antérieure. Le paragraphe 2 est applicable. Si la traduction requise d’une demande
+antérieure n’est pas produite dans les délais, le droit de priorité découlant de cette
+14
+
+Nouvelle teneur selon l’art. 1 de la D du 27 juin 2012, en vigueur depuis le
+1er avril 2013 (RO 2013 929). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 
 27
 
 0.232.142.21
-Règle 54
 
 Propriété industrielle
+
+demande est perdu pour la demande de brevet européen ou le brevet européen. Le
+demandeur ou le titulaire du brevet européen en est informé.
+Règle 54
 
 Délivrance de documents de priorité
 
@@ -1598,17 +1594,18 @@ déposés. L’Office européen des brevets en informe le demandeur.
 demande antérieure, la date de dépôt reste la date à laquelle il a été satisfait aux
 exigences de la règle 40, par. 1, sous réserve que les parties manquantes de la description ou les dessins manquants figurent intégralement dans la demande antérieure
 et que, dans le délai prévu au par. 2, le demandeur en fasse la demande et:
-a)
 
 28
-
-produise une copie de la demande antérieure, à moins qu’une telle copie ne
-soit à la disposition de l’Office européen des brevets en vertu de la règle 53,
-par. 2;
 
 Conv. sur le brevet européen. R d’ex.
 
 0.232.142.21
+
+a)
+
+produise une copie de la demande antérieure, à moins qu’une telle copie ne
+soit à la disposition de l’Office européen des brevets en vertu de la règle 53,
+par. 2;
 
 b)
 
@@ -1648,11 +1645,11 @@ Examen quant aux exigences de forme
 
 Si une date de dépôt a été accordée à une demande de brevet européen, l’Office
 européen des brevets examine, conformément à l’art. 90, par. 3:
-a)14 si la traduction de la demande requise en vertu de l’art. 14, par. 2, de la
+a)15 si la traduction de la demande requise en vertu de l’art. 14, par. 2, de la
 règle 36, par. 2, deuxième phrase, ou de la règle 40, par. 3, deuxième phrase,
 a été produite dans les délais;
 
-14
+15
 
 b)
 
@@ -1665,10 +1662,6 @@ si la demande contient une ou plusieurs revendications conformément à
 l’art. 78, par. 1 c), ou un renvoi à une demande déposée antérieurement
 conformément à la règle 40, par. 1 c), 2 et 3, précisant qu’il remplace également les revendications;
 
-d)
-
-si la demande contient un abrégé conformément à l’art. 78, par. 1 e);
-
 Nouvelle teneur selon l’art. 1 par. 2 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 471).
 
@@ -1677,6 +1670,10 @@ Nouvelle teneur selon l’art. 1 par. 2 de la D du 25 mars 2009, en vigueur depu
 0.232.142.21
 
 Propriété industrielle
+
+d)
+
+si la demande contient un abrégé conformément à l’art. 78, par. 1 e);
 
 e)
 
@@ -1702,7 +1699,7 @@ i)
 si la demande satisfait aux exigences de la règle 46 et de la règle 49, par. 1
 à 9 et 12;
 
-j)15 si la demande satisfait aux exigences de la règle 30.
+j)16 si la demande satisfait aux exigences de la règle 30.
 Règle 58
 
 Correction d’irrégularités dans les pièces de la demande
@@ -1735,7 +1732,7 @@ dans une demande divisionnaire ou une nouvelle demande déposée conformément �
 l’art. 61, par. 1 b), l’Office européen des brevets invite le demandeur à effectuer
 cette désignation dans un délai qu’il lui impartit.
 
-15
+16
 
 30
 
@@ -1776,7 +1773,7 @@ Rapport de recherche européenne élargi
 savoir si la demande et l’invention qui en fait l’objet semblent satisfaire aux exigences de la présente convention, à moins qu’une notification ne puisse être émise au
 titre de la règle 71, par. 1 ou 3.
 (2) L’avis visé au par. 1 n’est pas publié avec le rapport de recherche.
-Règle 62bis16
+Règle 62bis17
 
 Demandes contenant plusieurs revendications indépendantes
 
@@ -1788,15 +1785,15 @@ revendication de chaque catégorie.
 (2) La division d’examen invite le demandeur à limiter les revendications aux éléments qui ont fait l’objet de la recherche, à moins qu’elle ne constate que l’objection
 visée au par. 1 n’était pas justifiée.
 
-16
+17
 
 Introduite par l’art. 1 par. 1 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
-(RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
+(RO 2010 83). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
 31
 
 0.232.142.21
-Règle 6317
+Règle 6318
 
 Propriété industrielle
 
@@ -1823,7 +1820,7 @@ Règle 64
 Rapport de recherche européenne en cas d’absence d’unité
 d’invention
 
-(1)18 Si l’Office européen des brevets estime que la demande de brevet européen ne
+(1)19 Si l’Office européen des brevets estime que la demande de brevet européen ne
 satisfait pas à l’exigence d’unité d’invention, il établit un rapport partiel de recherche pour les parties de la demande qui se rapportent à l’invention, ou à la pluralité
 d’inventions au sens de l’art. 82, mentionnée en premier lieu dans les revendications.
 Il notifie au demandeur que si le rapport de recherche européenne doit couvrir les
@@ -1841,14 +1838,13 @@ Transmission du rapport de recherche européenne
 Dès qu’il est établi, le rapport de recherche européenne est transmis au demandeur
 avec les copies de tous les documents cités.
 
-17
-
 18
+19
 
 32
 
 Nouvelle teneur selon l’art. 1 par. 2 de la D du 25 mars 2009, en vigueur depuis le
-1er avril 2010 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
+1er avril 2010 (RO 2010 83). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 Nouvelle teneur selon l’art. 1 par. 3 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83).
 
@@ -1900,7 +1896,7 @@ figurent dans la publication en sus des revendications telles que déposées.
 33
 
 0.232.142.21
-Règle 6919
+Règle 6920
 
 Propriété industrielle
 
@@ -1930,7 +1926,7 @@ dessins.
 
 Chapitre IV
 Examen par la division d’examen
-Règle 70bis20
+Règle 70bis21
 
 Réponse au rapport de recherche européenne élargi
 
@@ -1938,15 +1934,15 @@ Réponse au rapport de recherche européenne élargi
 les dessins dans le délai prévu à la règle 70, par. 1.
 (2) Dans le cas visé à la règle 70, par. 2, ou si un rapport complémentaire de recherche européenne est établi pour une demande euro-PCT, l’Office européen des brevets donne la possibilité au demandeur de prendre position sur le rapport de recherche européenne élargi et, s’il y a lieu, l’invite à remédier aux irrégularités constatées
 dans l’avis qui accompagne le rapport de recherche européenne et à modifier la
-19
 20
+21
 
 34
 
 Nouvelle teneur selon l’art. 1 par. 4 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83).
 Introduite par l’art. 1 par. 5 de la D du 25 mars 2009, en vigueur depuis le 1er avril 2010
-(RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
+(RO 2010 83). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
 Conv. sur le brevet européen. R d’ex.
 
@@ -1957,7 +1953,7 @@ déclarer s’il souhaite maintenir sa demande.
 (3) Si le demandeur ne donne pas suite à une invitation émise conformément au
 par. 1 ou 2 ni ne prend position au sujet de cette invitation, la demande est réputée
 retirée.
-Règle 70ter21
+Règle 70ter22
 
 Demande de copie des résultats de la recherche
 
@@ -1978,28 +1974,25 @@ d’examen invite le demandeur, s’il y a lieu, à remédier aux irrégularité
 impartit.
 (2) La notification prévue à l’art. 94, par. 3, doit être motivée et indiquer, s’il y a
 lieu, l’ensemble des motifs qui s’opposent à la délivrance du brevet européen.
-(3)22 Avant de prendre la décision de délivrer le brevet européen, la division d’examen notifie au demandeur le texte dans lequel elle envisage de délivrer le brevet
+(3)23 Avant de prendre la décision de délivrer le brevet européen, la division d’examen notifie au demandeur le texte dans lequel elle envisage de délivrer le brevet
 européen, ainsi que les données bibliographiques pertinentes. Dans cette notification, la division d’examen invite le demandeur à acquitter la taxe de délivrance et de
 publication ainsi qu’à produire une traduction des revendications dans les deux
 langues officielles de l’Office européen des brevets autres que la langue de la procédure dans un délai de quatre mois.
-(4)23 Si le texte dans lequel il est envisagé de délivrer le brevet européen comporte
+(4)24 Si le texte dans lequel il est envisagé de délivrer le brevet européen comporte
 plus de quinze revendications, la division d’examen invite le demandeur à acquitter
 dans le délai prévu au par. 3 des taxes de revendication pour toutes les revendications à partir de la seizième, dans la mesure où ces taxes n’ont pas déjà été acquittées
 en vertu de la règle 45 ou de la règle 162.
 
-21
 22
-
 23
+24
 
 Introduite par l’art. 1 par. 2 de la D du 28 oct. 2009, en vigueur depuis le 1er janv. 2011
-(RO 2010 4443). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
+(RO 2010 4443). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
-1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du présent
-texte.
+1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
-1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du présent
-texte.
+1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
 35
 
@@ -2007,20 +2000,20 @@ texte.
 
 Propriété industrielle
 
-(5)24 Si, dans le délai prévu au par. 3, le demandeur acquitte les taxes visées au par.
+(5)25 Si, dans le délai prévu au par. 3, le demandeur acquitte les taxes visées au par.
 3 et, le cas échéant, au par. 4, et produit les traductions visées au par. 3, il est réputé
 avoir donné son accord sur le texte qui lui a été notifié conformément au par. 3 et
 avoir vérifié les données bibliographiques.
-(6)25 Si, dans le délai prévu au par. 3, le demandeur requiert des modifications ou
+(6)26 Si, dans le délai prévu au par. 3, le demandeur requiert des modifications ou
 des corrections motivées concernant le texte notifié ou maintient la dernière version
 du texte qu’il a soumise, la division d’examen émet une nouvelle notification
 conformément au par. 3 dans la mesure où elle approuve lesdites modifications ou
 corrections; dans le cas contraire, elle reprend la procédure d’examen.
-(7)26 Si la taxe de délivrance et de publication, ou les taxes de revendication ne sont
+(7)27 Si la taxe de délivrance et de publication, ou les taxes de revendication ne sont
 pas acquittées dans les délais, ou si les traductions ne sont pas produites dans les
 délais, la demande de brevet européen est réputée retirée.
-(8) à (11) …27
-Règle 71bis28
+(8) à (11) …28
+Règle 71bis29
 
 Conclusion de la procédure de délivrance
 
@@ -2039,41 +2032,33 @@ lorsque la taxe de désignation est acquittée. Le demandeur en est informé.
 par. 3, et avant la date la plus proche possible de publication de la mention de la
 délivrance du brevet européen, cette mention n’est publiée que lorsque la taxe
 annuelle est acquittée. Le demandeur en est informé.
-
-24
-
+(5) Si le demandeur a déjà acquitté la taxe de délivrance et de publication ou les
+taxes de revendication en réponse à une invitation émise conformément à la
+règle 71, par. 3, le montant payé est pris en considération si une telle invitation est
+émise une nouvelle fois.
 25
-
 26
-
 27
 28
+29
 
 36
 
 Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
-1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du présent
-texte.
+1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
-1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du présent
-texte.
+1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
-1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du présent
-texte.
+1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 Abrogés par l’art. 1 par. 1 de la D du 26 oct. 2010, avec effet au 1er avril 2012
 (RO 2011 3303).
 Introduite par l’art. 1 par. 2 de la D du 26 oct. 2010, en vigueur depuis le
-1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du présent
-texte
+1er avril 2012 (RO 2011 3303). Voir aussi les disp. fin. de cette mod. à la fin du texte
 
 Conv. sur le brevet européen. R d’ex.
 
 0.232.142.21
 
-(5) Si le demandeur a déjà acquitté la taxe de délivrance et de publication ou les
-taxes de revendication en réponse à une invitation émise conformément à la
-règle 71, par. 3, le montant payé est pris en considération si une telle invitation est
-émise une nouvelle fois.
 (6) Si la demande de brevet européen est rejetée, ou si elle est retirée ou réputée
 retirée avant la signification de la décision relative à la délivrance d’un brevet européen, la taxe de délivrance et de publication est remboursée.
 Règle 72
@@ -2116,6 +2101,7 @@ Renonciation au brevet ou extinction de celui-ci
 
 Une opposition peut être formée même s’il a été renoncé au brevet européen dans
 tous les Etats contractants désignés ou si le brevet s’est éteint dans tous ces Etats.
+
 37
 
 0.232.142.21
@@ -2231,7 +2217,7 @@ deux mois si elles ne sont pas d’accord avec ce texte.
 
 Propriété industrielle
 
-(2)29 Si une partie n’est pas d’accord avec le texte notifié par la division
+(2)30 Si une partie n’est pas d’accord avec le texte notifié par la division
 d’opposition, l’examen de l’opposition peut être poursuivi. Dans le cas contraire, la
 division d’opposition, à l’expiration du délai visé au par. 1, invite le titulaire du
 brevet européen à acquitter la taxe prescrite et à produire une traduction des revendications modifiées dans les langues officielles de l’Office européen des brevets autres
@@ -2273,7 +2259,7 @@ Documents produits au cours de la procédure d’opposition
 La troisième partie du règlement d’exécution s’applique aux documents produits au
 cours de la procédure d’opposition.
 
-29
+30
 
 40
 
@@ -2340,7 +2326,7 @@ Propriété industrielle
 
 Exigences auxquelles doit satisfaire la requête
 
-(1)30 La requête en limitation ou en révocation d’un brevet européen doit être présentée par écrit dans l’une des langues officielles de l’Office européen des brevets.
+(1)31 La requête en limitation ou en révocation d’un brevet européen doit être présentée par écrit dans l’une des langues officielles de l’Office européen des brevets.
 Elle peut également être présentée dans une langue officielle d’un État contractant, à
 condition qu’une traduction dans l’une des langues officielles de l’Office européen
 des brevets soit produite dans le délai prévu à la règle 6, par. 2. La troisième partie
@@ -2391,7 +2377,7 @@ Si la division d’examen constate que la requête en limitation ou en révocati
 brevet européen n’est pas conforme aux exigences de la règle 92, elle invite le
 requérant à remédier, dans un délai qu’elle lui impartit, aux irrégularités constatées.
 
-30
+31
 
 42
 
@@ -2417,7 +2403,7 @@ limitation, et si elles satisfont à l’art. 84 ainsi qu’à l’art. 123, par
 ne satisfait pas à ces exigences, la division d’examen donne au requérant une seule
 possibilité de remédier aux irrégularités constatées et de modifier les revendications
 ainsi que, s’il y a lieu, la description et les dessins, dans un délai qu’elle lui impartit.
-(3)31 S’il y a lieu de faire droit à la requête en limitation en vertu du par. 2, la division d’examen le notifie au requérant et l’invite à acquitter la taxe prescrite et à
+(3)32 S’il y a lieu de faire droit à la requête en limitation en vertu du par. 2, la division d’examen le notifie au requérant et l’invite à acquitter la taxe prescrite et à
 produire une traduction des revendications modifiées dans les langues officielles de
 l’Office européen des brevets autres que la langue de la procédure, dans un délai de
 trois mois; la règle 82, par. 3, première phrase, est applicable. Si le requérant accomplit ces actes dans les délais, la division d’examen limite le brevet.
@@ -2442,7 +2428,7 @@ Recours contre la répartition et la fixation des frais
 (1) Aucun recours ne peut avoir pour seul objet la répartition des frais de la procédure d’opposition.
 (2) Une décision fixant le montant des frais de la procédure d’opposition ne peut
 faire l’objet d’un recours que si le montant est supérieur à celui de la taxe de recours.
-31
+32
 
 Nouvelle teneur selon l’art. 1 par. 4 de la D du 26 oct. 2010, en vigueur depuis le
 1er avril 2012 (RO 2011 3303).
@@ -2562,7 +2548,7 @@ a)
 
 en cas de révision préjudicielle ou lorsque la chambre de recours fait droit au
 recours, si le remboursement est équitable en raison d’un vice substantiel de
-procédure, ou
+procédure; ou
 
 b)
 
@@ -2583,7 +2569,7 @@ lorsque la chambre de recours:
 a)
 
 n’a pas tenu, en violation de l’art. 116, une procédure orale requise par le
-requérant, ou
+requérant; ou
 
 b)
 
@@ -3156,7 +3142,7 @@ accompli doit l’être dans le délai de présentation de la requête.
 
 Propriété industrielle
 
-(2)32 Sont exclus de la poursuite de la procédure les délais visés à l’art. 121, par. 4,
+(2)33 Sont exclus de la poursuite de la procédure les délais visés à l’art. 121, par. 4,
 ainsi que les délais prévus à la règle 6, par. 1, à la règle 16, par. 1 a), à la règle 31,
 par. 2, à la règle 36, par. 1 a), 1 b) et 2, à la règle 40, par. 3, à la règle 51, par. 2 à 5,
 à la règle 52, par. 2 et 3, aux règles 55, 56, 58, 59, 62bis, 63, 64 et à la règle 112,
@@ -3185,7 +3171,7 @@ requête en restitutio in integrum.
 
 Chapitre VI
 Modifications et corrections
-Règle 13733
+Règle 13734
 
 Modification de la demande de brevet européen
 
@@ -3196,23 +3182,22 @@ reçu le rapport de recherche européenne.
 réponse aux notifications émises par l’Office européen des brevets au titre de la
 règle 70bis, par. 1 ou 2, ou de la règle 161, par. 1, le demandeur peut simultanément,
 de sa propre initiative, modifier la description, les revendications et les dessins.
-
-32
+(3) Toutes autres modifications sont subordonnées à l’autorisation de la division
+d’examen.
 33
+34
 
 56
 
 Nouvelle teneur selon l’art. 1 par. 6 de la D du 25 mars 2009, en vigueur depuis le
 1er avril 2010 (RO 2010 83).
 Nouvelle teneur selon l’art. 1 par. 7 de la D du 25 mars 2009, en vigueur depuis le
-1er avril 2010 (RO 2010 83). Voir aussi les disp. fin. de cette modification, à la fin du présent texte.
+1er avril 2010 (RO 2010 83). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
 Conv. sur le brevet européen. R d’ex.
 
 0.232.142.21
 
-(3) Toutes autres modifications sont subordonnées à l’autorisation de la division
-d’examen.
 (4) Lorsqu’il produit des modifications conformément aux par. 1 à 3, le demandeur
 identifie celles-ci et indique leur base dans la demande telle qu’elle a été déposée. Si
 la division d’examen constate qu’il n’est pas satisfait à l’une de ces deux exigences,
@@ -3251,17 +3236,19 @@ de transcription et les erreurs manifestes peuvent être rectifiées.
 
 Chapitre VII
 Informations sur l’état de la technique
-Règle 14134
+Règle 14135
 
 Informations sur l’état de la technique
 
 (1) Un demandeur qui revendique une priorité au sens de l’art. 87 doit produire une
 copie des résultats de toute recherche effectuée par l’administration auprès de
-34
+laquelle la demande antérieure a été déposée, conjointement à la demande de brevet
+européen, au moment de l’entrée dans la phase européenne s’il s’agit d’une demande
+euro-PCT, ou sans délai dès que ces résultats sont à sa disposition.
+35
 
 Nouvelle teneur selon l’art. 1 par. 1 de la D du 28 oct. 2009, en vigueur depuis le
-1er janv. 2011 (RO 2010 4443). Voir aussi les disp. fin. de cette modification, à la fin du
-présent texte.
+1er janv. 2011 (RO 2010 4443). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
 57
 
@@ -3269,9 +3256,6 @@ présent texte.
 
 Propriété industrielle
 
-laquelle la demande antérieure a été déposée, conjointement à la demande de brevet
-européen, au moment de l’entrée dans la phase européenne s’il s’agit d’une demande
-euro-PCT, ou sans délai dès que ces résultats sont à sa disposition.
 (2) La copie visée au par. 1 est réputée dûment produite si elle est à la disposition de
 l’Office européen des brevets et si elle doit être versée au dossier de la demande de
 brevet européen dans les conditions déterminées par le Président de l’Office européen des brevets.
@@ -3319,10 +3303,6 @@ titulaire du brevet que:
 
 58
 
-Conv. sur le brevet européen. R d’ex.
-
-0.232.142.21
-
 a)
 
 dans le cas visé à l’art. 133, par. 2, la demande de brevet européen est réputée retirée ou le brevet européen est révoqué, si l’avis n’est pas produit dans
@@ -3332,6 +3312,10 @@ b)
 
 dans les autres cas, la procédure est reprise avec le demandeur ou le titulaire
 du brevet à compter de la signification de cette notification.
+
+Conv. sur le brevet européen. R d’ex.
+
+0.232.142.21
 
 (4) Les délais en cours à la date d’interruption de la procédure, à l’exception des
 délais de présentation de la requête en examen et de paiement des taxes annuelles,
@@ -3399,12 +3383,7 @@ k)
 lorsqu’il s’agit d’une demande divisionnaire ou d’une nouvelle demande
 déposée conformément à l’art. 61, par. 1 b), les indications visées aux lettres a), b) et i) pour ce qui est de la demande antérieure;
 
-59
-
-0.232.142.21
 l)
-
-Propriété industrielle
 
 la date de la publication de la demande et, le cas échéant, la date de la publication du rapport de recherche européenne;
 
@@ -3416,8 +3395,12 @@ la date à laquelle la demande est rejetée, retirée ou réputée retirée;
 o)
 
 la date de la publication de la mention de la délivrance du brevet européen;
+59
 
+0.232.142.21
 p)
+
+Propriété industrielle
 
 la date de la déchéance du brevet européen dans un Etat contractant pendant
 le délai d’opposition et, le cas échéant, pendant la période ayant pour terme
@@ -3491,18 +3474,18 @@ c)
 les pièces concernant la désignation de l’inventeur s’il a renoncé au droit
 d’être mentionné en tant que tel, en vertu de la règle 20, par. 1;
 
-Conv. sur le brevet européen. R d’ex.
-
 d)
-
-0.232.142.21
 
 toute autre pièce exclue de l’inspection publique par le Président de l’Office
 européen des brevets au motif que sa consultation ne répondrait pas aux fins
 d’information du public en ce qui concerne la demande de brevet européen
 ou le brevet européen.
 
+Conv. sur le brevet européen. R d’ex.
+
 Règle 145
+
+0.232.142.21
 
 Modalités de l’inspection publique
 
@@ -3666,7 +3649,7 @@ contenu:
 a)
 
 du pouvoir déposé pour représenter une des personnes visées à l’art. 133,
-par. 2,
+par. 2;
 
 b)
 
@@ -3686,13 +3669,13 @@ européen des brevets, au décès du mandant.
 d’agir à tout mandataire qui peut prouver qu’il exerce au sein du groupement.
 Règle 153
 
-Protection du secret professionnel35
+Protection du secret professionnel36
 
-(1)36 Lorsqu’un mandataire agréé est consulté en cette qualité, nul ne peut être
+(1)37 Lorsqu’un mandataire agréé est consulté en cette qualité, nul ne peut être
 contraint, dans les procédures devant l’Office européen des brevets, de divulguer les
 communications échangées à ce propos entre ce mandataire et son mandant ou toute
-35
 36
+37
 
 64
 
@@ -3787,7 +3770,7 @@ Règle 157
 
 L’Office européen des brevets agissant en qualité d’office récepteur
 
-(1) L’Office européen des brevets est compétent pour agir en qualité d’office récepteur au sens du PCT37, lorsque le demandeur a la nationalité d’un Etat partie à la
+(1) L’Office européen des brevets est compétent pour agir en qualité d’office récepteur au sens du PCT38, lorsque le demandeur a la nationalité d’un Etat partie à la
 présente convention et au PCT ou y a son domicile ou son siège. Si le demandeur
 choisit l’Office européen des brevets en qualité d’office récepteur, la demande
 internationale doit, sans préjudice du par. 3, être déposée directement auprès de
@@ -3809,12 +3792,12 @@ L’Office européen des brevets agissant en qualité d’administration
 chargée de la recherche internationale ou d’administration chargée
 de l’examen préliminaire international
 
-(1) Dans le cas visé à l’art. 17, par. 3 a) PCT38, une taxe additionnelle de recherche
+(1) Dans le cas visé à l’art. 17, par. 3 a) PCT39, une taxe additionnelle de recherche
 internationale doit être acquittée pour chacune des autres inventions devant faire
 l’objet d’une recherche internationale.
 
-37
 38
+39
 
 66
 
@@ -3855,7 +3838,7 @@ c)
 
 payer la taxe de dépôt prévue à l’art. 78, par. 2;
 
-d)39 payer la taxe de désignation si le délai prévu à la règle 39, par. 1, a expiré
+d)40 payer la taxe de désignation si le délai prévu à la règle 39, par. 1, a expiré
 plus tôt;
 e)
 
@@ -3878,33 +3861,34 @@ produire, le cas échéant, l’attestation d’exposition visée à l’art. 55
 à la règle 25.
 
 (2) Les divisions d’examen sont compétentes pour prendre les décisions prévues à
-l’art. 25, par. 2 a) PCT40.
-
-39
-
-40
-
-Nouvelle teneur selon l’art. 1 par. 18 de la D du 21 oct. 2008, en vigueur depuis le
-1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
-présent texte.
-RS 0.232.141.1
-
-67
-
-0.232.142.21
-Règle 16041
-
-Propriété industrielle
+l’art. 25, par. 2 a) PCT41.
+Règle 16042
 
 Conséquences de l’inobservation de certaines conditions
 
 (1) Si la traduction de la demande internationale n’est pas produite dans les délais,
 si la requête en examen n’est pas présentée dans les délais, si la taxe de dépôt, la
+40
+41
+42
+
+Nouvelle teneur selon l’art. 1 par. 18 de la D du 21 oct. 2008, en vigueur depuis le
+1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+RS 0.232.141.1
+Nouvelle teneur selon l’art. 1 par. 19 de la D du 21 oct. 2008, en vigueur depuis le
+1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+
+67
+
+0.232.142.21
+
+Propriété industrielle
+
 taxe de recherche ou la taxe de désignation n’est pas acquittée dans les délais, la
 demande de brevet européen est réputée retirée.
 (2) Si l’Office européen des brevets constate que la demande est réputée retirée en
 vertu du par. 1, il le notifie au demandeur. La règle 112, par. 2, est applicable.
-Règle 16142
+Règle 16143
 
 Modification de la demande
 
@@ -3924,7 +3908,7 @@ réputée retirée.
 recherche européenne pour une demande euro-PCT, la demande peut être modifiée
 une seule fois, dans un délai de six mois à compter de la notification en informant le
 demandeur. La demande modifiée sert de base à la recherche européenne complémentaire.
-Règle 16243
+Règle 16244
 
 Revendications donnant lieu au paiement de taxes
 
@@ -3933,34 +3917,26 @@ doit se fonder comportent plus de quinze revendications, des taxes de revendicat
 doivent être acquittées pour toutes les revendications à partir de la seizième,
 conformément au règlement relatif aux taxes, dans le délai prévu à la règle 159,
 par. 1.
-41
-
-42
-
-43
-
-68
-
-Nouvelle teneur selon l’art. 1 par. 19 de la D du 21 oct. 2008, en vigueur depuis le
-1er avril 2009 (RO 2009 2539). Voir aussi les disp. fin. de cette modification, à la fin du
-présent texte.
-Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
-1er mai 2011 (RO 2011 1513). Voir aussi les disp. fin. de cette mod. à la fin du présent
-texte.
-Nouvelle teneur selon l’art. 1 par. 2 de la D du 26 oct. 2010, en vigueur depuis le
-1er mai 2011 (RO 2011 1513). Voir aussi les disp. fin. de cette mod. à la fin du présent
-texte.
-
-Conv. sur le brevet européen. R d’ex.
-
-0.232.142.21
-
 (2) Si les taxes de revendication ne sont pas acquittées dans les délais, elles peuvent
 encore l’être dans un délai de six mois à compter de la notification signalant que le
 délai n’a pas été observé. Si des revendications modifiées sont produites dans ce
 délai, les taxes de revendication exigibles sont calculées sur la base de ces revendications modifiées.
 (3) Les taxes de revendication acquittées dans le délai prévu au par. 1 en sus de
 celles exigibles conformément au par. 2, deuxième phrase, sont remboursées.
+43
+44
+
+68
+
+Nouvelle teneur selon l’art. 1 par. 1 de la D du 26 oct. 2010, en vigueur depuis le
+1er mai 2011 (RO 2011 1513). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+Nouvelle teneur selon l’art. 1 par. 2 de la D du 26 oct. 2010, en vigueur depuis le
+1er mai 2011 (RO 2011 1513). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+
+Conv. sur le brevet européen. R d’ex.
+
+0.232.142.21
+
 (4) Si une taxe de revendication n’est pas acquittée dans les délais, la revendication
 correspondante est réputée abandonnée.
 Règle 163
@@ -3971,7 +3947,7 @@ des brevets
 (1) Si la désignation de l’inventeur prévue à la règle 19, par. 1, n’a pas été effectuée
 dans le délai prévu à la règle 159, par. 1, l’Office européen des brevets invite le
 demandeur à effectuer cette désignation dans un délai de deux mois.
-(2)44 Si la priorité d’une demande antérieure est revendiquée et que le numéro de
+(2)45 Si la priorité d’une demande antérieure est revendiquée et que le numéro de
 dépôt ou la copie de la demande antérieure prévus à la règle 52, par. 1, et à la règle 53 n’ont pas encore été produits dans le délai prévu à la règle 159, par. 1,
 l’Office européen des brevets invite le demandeur à produire ce numéro ou cette
 copie dans un délai de deux mois. La règle 53, par. 2, est applicable.
@@ -3990,18 +3966,7 @@ constituer un mandataire agréé dans un délai de deux mois.
 (6) Lorsqu’il n’est pas remédié aux irrégularités constatées au titre des par. 1, 4 ou 5
 dans les délais, la demande de brevet européen est rejetée. Lorsqu’il n’est pas remédié à l’irrégularité constatée au titre du par. 2 dans les délais, le droit de priorité est
 perdu pour la demande.
-
-44
-
-Nouvelle teneur selon l’art. 1 par. 20 de la D du 21 oct. 2008, en vigueur depuis le
-1er avril 2009 (RO 2009 2539).
-
-69
-
-0.232.142.21
-Règle 16445
-
-Propriété industrielle
+Règle 16446
 
 Examen de l’unité par l’Office européen des brevets
 
@@ -4012,6 +3977,20 @@ d’inventions au sens de l’art. 82, mentionnée en premier lieu dans les reve
 (2) Si la division d’examen constate que les pièces de la demande sur lesquelles la
 procédure de délivrance européenne doit se fonder ne satisfont pas aux exigences
 d’unité d’invention, ou que la protection est demandée pour une invention qui n’est
+45
+46
+
+Nouvelle teneur selon l’art. 1 par. 20 de la D du 21 oct. 2008, en vigueur depuis le
+1er avril 2009 (RO 2009 2539).
+Nouvelle teneur selon l’art. 1 par. 2 de la D du 27 oct. 2009, en vigueur depuis le
+1er avril 2010 (RO 2010 1243).
+
+69
+
+0.232.142.21
+
+Propriété industrielle
+
 pas couverte par le rapport de recherche internationale ou, le cas échéant, par le
 rapport de recherche internationale supplémentaire ou le rapport complémentaire de
 recherche européenne, elle invite le demandeur à limiter la demande à une seule
@@ -4026,18 +4005,7 @@ Une demande euro-PCT est considérée comme comprise dans l’état de la techni
 au sens de l’art. 54, par. 3, si les conditions prévues à l’art. 153, par. 3 ou 4 sont
 remplies, et si la taxe de dépôt visée à la règle 159, par. 1 c) a été payée.
 
-45
-
-70
-
-Nouvelle teneur selon l’art. 1 par. 2 de la D du 27 oct. 2009, en vigueur depuis le
-1er avril 2010 (RO 2010 1243).
-
-Conv. sur le brevet européen. R d’ex.
-
-0.232.142.21
-
-Dispositions finales de la modification du 21 octobre 200846
+Dispositions finales de la modification du 21 octobre 200847
 (1) Les dispositions du règlement d’exécution visées et modifiées à l’art. 1, points 5
 à 8, 10 à 17 et 20 de la présente décision entrent en vigueur le 1er avril 2009.
 (2) Les dispositions du règlement d’exécution visées et modifiées à l’art. 1, points 1
@@ -4046,7 +4014,7 @@ s’appliquent aux demandes de brevet européen déposées à compter de cette d
 ainsi qu’aux demandes internationales entrant dans la phase régionale à compter de
 cette date.
 
-Dispositions finales de la modification du 25 mars 200947
+Dispositions finales de la modification du 25 mars 200948
 (1) Les dispositions visées à l’art. 1 de la présente décision entrent en vigueur le
 1er avril 2010.
 (2) La nouvelle règle 62bis, la règle 63 telle que modifiée par l’art. 1, point 2 de la
@@ -4057,27 +4025,61 @@ européen pour lesquelles le rapport de recherche européenne ou le rapport comp
 applicable aux demandes de brevet européen pour lesquelles aucune notification n’a
 été émise avant le 1er avril 2010 au titre de l’actuelle règle 161.
 
-Dispositions finales de la modification du 25 mars 200948
+47
+48
+
+70
+
+RO 2009 2539 art. 2
+RO 2010 83 art. 2
+
+Conv. sur le brevet européen. R d’ex.
+
+0.232.142.21
+
+Dispositions finales de la modification du 25 mars 200949
 (1) La présente décision entre en vigueur le 1er avril 2010.
 (2) La règle 36, par. 1 et 2, telle que modifiée par la présente décision, est applicable
 aux demandes divisionnaires déposées à compter de cette date.
 
-Dispositions finales de la modification du 28 octobre 200949
+Dispositions finales de la modification du 28 octobre 200950
 (1) Les dispositions figurant à l’art. 1 de la présente décision entrent en vigueur le
 1er janvier 2011.
 (2) La règle 141, telle que modifiée par l’art. 1, par. 1 de la présente décision, et la
 nouvelle règle 70ter introduite par la présente décision s’appliquent aux demandes de
 brevet européen et aux demandes internationales déposées à compter de cette date.
 
-46
-47
-48
-49
+Dispositions finales de la modification du 26 octobre 201051
+(1) La présente décision entre en vigueur le 26 octobre 2010.
+(2) Sans préjudice de l’art. 3 de la décision CA/D 2/09 du Conseil d’administration,
+la règle 36, par. 1, telle que modifiée par l’article premier de la présente décision
+s’applique aux demandes divisionnaires déposées à compter du 1er avril 2010.
 
-RO 2009 2539 art. 2
-RO 2010 83 art. 2
+Dispositions finales de la modification du 26 octobre 201052
+Les règles 161 et 162 CBE telles que modifiées par l’article premier de la présente
+décision s’appliquent aux demandes euro-PCT pour lesquelles aucune notification
+au titre des actuelles règles 161 et 162 CBE n’a été émise avant le 1er mai 2011.
+
+Dispositions finales de la modification du 26 octobre 201053
+(1) Les dispositions énoncées à l’article premier de la présente décision entrent en
+vigueur le 1er avril 2012.
+(2) La règle 71 CBE telle que modifiée et la règle 71bis CBE telle qu’insérée
+par l’article premier de la présente décision sont applicables aux demandes de
+brevet européen qui, d’ici la date d’entrée en vigueur de ces dispositions, n’auront
+pas encore donné lieu à l’envoi d’une notification en vertu du texte actuel de la
+règle 71, par. 3 CBE.
+
+49
+50
+51
+52
+53
+
 RO 2010 471 art. 2
 RO 2010 4443 art. 2
+RO 2010 5923 art. 2
+RO 2011 1513 art. 2
+RO 2011 3303 art. 2
 
 71
 
@@ -4085,36 +4087,19 @@ RO 2010 4443 art. 2
 
 Propriété industrielle
 
-Dispositions finales de la modification du 26 octobre 201050
-(1) La présente décision entre en vigueur le 26 octobre 2010.
-(2) Sans préjudice de l’art. 3 de la décision CA/D 2/09 du Conseil d’administration,
-la règle 36, par. 1, telle que modifiée par l’article premier de la présente décision
-s’applique aux demandes divisionnaires déposées à compter du 1er avril 2010.
+Dispositions finales de la modification du 27 juin 201254
+(1) La présente décision entre en vigueur le 1er avril 2013.
+(2) La règle 53 CBE telle que modifiée par l’article premier de la présente décision
+s’applique aux demandes européennes et aux demandes euro-PCT, ainsi qu’aux
+brevets européens pour lesquels il n’a pas encore été émis d’invitation au titre de la
+règle 53 (3) CBE à la date d’entrée en vigueur de la disposition modifiée.
 
-Dispositions finales de la modification du 26 octobre 201051
-Les règles 161 et 162 CBE telles que modifiées par l’article premier de la présente
-décision s’appliquent aux demandes euro-PCT pour lesquelles aucune notification
-au titre des actuelles règles 161 et 162 CBE n’a été émise avant le 1er mai 2011.
+Champ d’application du Règlement d’exécution55
 
-Dispositions finales de la modification du 26 octobre 201052
-(1) Les dispositions énoncées à l’article premier de la présente décision entrent en
-vigueur le 1er avril 2012.
-(1) La règle 71 CBE telle que modifiée et la règle 71bis CBE telle qu’insérée
-par l’article premier de la présente décision sont applicables aux demandes de
-brevet européen qui, d’ici la date d’entrée en vigueur de ces dispositions, n’auront
-pas encore donné lieu à l’envoi d’une notification en vertu du texte actuel de la
-règle 71, par. 3 CBE.
-
-Champ d’application du Règlement d’exécution53
-
-50
-51
-52
-53
+54
+55
 
 72
 
-RO 2010 5923 art. 2
-RO 2011 1513 art. 2
-RO 2011 3303 art. 2
+RO 2013 929 art. 2
 Voir le champ d’application de la conv. sur le brevet européen (RS 0.232.142.2).
