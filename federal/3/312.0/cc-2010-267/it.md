@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP)"
 short: "CPP"
 lang: "it"
-version: "2013-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20130312/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20130312-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Codice di diritto processuale penale svizzero
 312.0
 
 (Codice di procedura penale, CPP)
-del 5 ottobre 2007 (Stato 12 marzo 2013)
+del 5 ottobre 2007 (Stato 1° aprile 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 capoverso 1 della Costituzione federale1;
@@ -3460,9 +3460,10 @@ Per segreto professionale
 
 1 Gli ecclesiastici, gli avvocati, i difensori, i notai, i consulenti in brevetti, i medici, i
 
-dentisti, i farmacisti, le levatrici, come pure gli ausiliari di questi professionisti
-hanno facoltà di non deporre in merito a segreti loro confidati in virtù della loro
-professione o di cui sono venuti a conoscenza nell’esercizio della medesima.29
+dentisti, i chiropratici, i farmacisti, le levatrici, gli psicologi, come pure gli ausiliari
+di questi professionisti hanno facoltà di non deporre in merito a segreti loro confidati
+in virtù della loro professione o di cui sono venuti a conoscenza nell’esercizio della
+medesima.29
 2 Essi sono tenuti a deporre se:
 
 28
@@ -3479,8 +3480,8 @@ ai sensi dell’articolo 321 numero 2 CP30, sono stati liberati dal segreto dal
 titolare del segreto o, per scritto, dall’autorità competente.
 
 RS 311.0
-Nuovo testo giusta il n. 5 dell’all. alla LF del 20 mar. 2009 sui consulenti in brevetti, in
-vigore dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
+Nuovo testo giusta l’art. 48 n. 2 della LF del 18 mar. 2011 sulle professioni psicologiche,
+in vigore dal 1° apr. 2013 (RU 2012 1929, 2013 915 975; FF 2009 6005).
 RS 311.0
 
 49
@@ -3974,6 +3975,12 @@ eventi che possono rivestire importanza nel procedimento penale.
 
 giudice richiedono ad organi ufficiali e a privati informazioni relative ai suoi precedenti penali e alla sua reputazione, come pure altri rapporti utili.
 
+56
+
+312.0
+
+CPP
+
 Titolo quinto: Provvedimenti coercitivi
 Capitolo 1: Disposizioni generali
 Art. 196
@@ -3982,12 +3989,6 @@ Definizione
 
 I provvedimenti coercitivi sono atti procedurali delle autorità penali che incidono sui
 diritti fondamentali degli interessati e sono intesi a:
-56
-
-312.0
-
-CPP
-
 a.
 
 assicurare le prove;
