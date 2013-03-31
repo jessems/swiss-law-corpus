@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/119674/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/119677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 1
 
@@ -132,7 +132,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 3
 
@@ -161,12 +161,9 @@ nicht unterstützten minderjährigen20 Kindern wird nur deren Erwerbseinkommen b
 Soziales
 Existenzminimum
 
-§ 17.17 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
-der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in der
-Fassung der 4. überarbeiteten Ausgabe April 2005 mit den Ergänzungen
-12/05, 12/07, 12/08 und 12/10 (einschliesslich der in den Ergänzungen
-12/10* vorgesehenen Teuerungsanpassung für den Grundbedarf für den
-Lebensunterhalt auf den 1. Januar 2011). Vorbehalten bleiben begründete Abweichungen im Einzelfall.
+§ 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
+der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) vom
+April 2005 (4. überarbeitete Ausgabe) in der ab 1. Januar 2013 geltenden Fassung (einschliesslich der ab 1. Januar 2013 geltenden Teuerungsanpassung für den Grundbedarf für den Lebensunterhalt)*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.21
 2 Soweit in Abs. 1 nichts anderes geregelt wird, gelangt die in den
 SKOS-Richtlinien vorgesehene Teuerungsanpassung nicht zur Anwendung.
 3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung
@@ -221,7 +218,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 5
 
@@ -313,7 +310,7 @@ zuständige Behörde geltend gemacht.
 die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 7
 
@@ -325,8 +322,8 @@ Verordnung zum Sozialhilfegesetz (SHV)
 erforderlich.
 4 Vom Kanton zu übernehmende Kosten sind dem Kantonalen
 Sozialamt16 halbjährlich in Rechnung zu stellen. Das Kantonale Sozialamt16 kann dafür ein vereinfachtes Verfahren vorsehen. Für andere
-Kostenträger sind quartalsweise Rechnungen erforderlich. Innert 30
-Tagen nach Ablauf der jeweiligen Rechnungsperiode ist der zuständigen Behörde Rechnung zu stellen.9
+Kostenträger sind quartalsweise Rechnungen erforderlich. Innert 30 Tagen nach Ablauf der jeweiligen Rechnungsperiode ist der zuständigen
+Behörde Rechnung zu stellen.9
 
 b. Einsprache
 nach Bundesrecht
@@ -406,7 +403,7 @@ c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. N
 d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
 1978.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 9
 
@@ -436,17 +433,17 @@ der Verordnungsänderung an.
 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden für
 das Jahr 2011 werden gemäss bisherigem Recht nach dem Finanzkraftindex für das Jahr 2011 bemessen.
 
+Übergangsbestimmung zur Änderung vom 4. Dezember 2012
+(OS 68, 96)
+Die Gemeinden wenden die neuen Beträge gemäss Kapitel B.2.2
+der SKOS-Richtlinien spätestens nach vier Monaten ab Inkraftsetzung
+der Verordnungsänderung an.
+
 1
 
 OS 48, 255.
 LS 131.1.
 3 LS 173.1; heute: Bezirksverwaltungsgesetz (BezVG) vom 10. März 1985.
-4 LS 175.2.
-5 LS 851.1.
-6 SR 851.1.
-7 OS 33, 511; heute aufgehoben.
-8 Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit
-1. Januar 1991.
 2
 
 10
@@ -455,9 +452,15 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
-9
+4
 
-Fassung gemäss RRB vom 11. Februar 1998 (OS 54, 494). In Kraft seit 1. Januar 1998.
+LS 175.2.
+LS 851.1.
+6 SR 851.1.
+7 OS 33, 511; heute aufgehoben.
+8 Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit
+1. Januar 1991.
+9 Fassung gemäss RRB vom 11. Februar 1998 (OS 54, 494). In Kraft seit 1. Januar 1998.
 10 Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April
 2005.
 11 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
@@ -480,6 +483,10 @@ Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2012.
 20 Fassung gemäss RRB vom 7. November 2012 (OS 67, 619; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
-1. 1. 13 - 79
+21 Fassung gemäss RRB vom 4. Dezember 2012 (OS 68, 96; ABl 2012-12-14). In
+Kraft seit 1. April 2013.
+5
+
+1. 4. 13 - 80
 
 11
