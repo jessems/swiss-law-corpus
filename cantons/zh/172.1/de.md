@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122688/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/122690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "pdf"
 ---
@@ -35,15 +35,14 @@ Zielsetzung
 rung auf Ebene des Kantons.
 und Führung
 2 Er bestimmt die Ziele, Mittel und Massnahmen seiner Politik.
-3 Er trifft alle Vorkehren, um die Regierungstätigkeit jederzeit
-sicherzustellen.
+3 Er trifft alle Vorkehren, um die Regierungstätigkeit jederzeit sicherzustellen.
 4 Die Mitglieder des Regierungsrates räumen den Regierungsaufgaben Vorrang gegenüber der Führung der Verwaltung ein.
 § 3. 1 Zu Beginn einer Amtsdauer erstellt der Regierungsrat die Richtlinien der
 Richtlinien der Regierungspolitik und bringt sie dem Kantonsrat zur RegierungsKenntnis. Die Richtlinien geben Auskunft über die in der Amtsdauer politik
 angestrebten Ziele.
 2 Die rollende Planung gemäss dem Gesetz über Controlling und
 Rechnungslegung wird auf die Richtlinien der Regierungspolitik ausgerichtet.
-1. 1. 10 - 67
+1. 4. 13 - 80
 
 1
 
@@ -67,8 +66,9 @@ bleibt vorbehalten.
 2 Er legt dem Kantonsrat Entwürfe zu Verfassungsänderungen und
 Gesetzen vor und erlässt die Verordnungen im Rahmen und auf der
 Grundlage von Verfassung und Gesetz.
-3 Der Regierungsrat überprüft seine Rechtsetzungsarbeiten auf
-ihre Übereinstimmung mit den in den Richtlinien der Regierungspolitik und in der rollenden Planung vorgegebenen Gesetzgebungszielen.
+3 Der Regierungsrat überprüft seine Rechtsetzungsarbeiten auf ihre
+Übereinstimmung mit den in den Richtlinien der Regierungspolitik
+und in der rollenden Planung vorgegebenen Gesetzgebungszielen.
 
 Vollzug und
 Rechtspflege
@@ -77,32 +77,40 @@ Rechtspflege
 2 Er übt die Verwaltungsrechtspflege aus, soweit sie ihm durch die
 Gesetzgebung übertragen ist. Durch Verordnung kann er eine Rekurskommission einsetzen, die an seiner Stelle entscheidet.
 
-Internationale
-und interkantonale Verträge
+Interkantonale
+und internationale Zusammenarbeit
+a. Allgemeines
 
-§ 7. 1 Der Regierungsrat vertritt den Kanton gegen aussen.
+§ 7.12 1 Der Regierungsrat vertritt den Kanton gegen aussen.
 2 Er handelt die internationalen und interkantonalen Verträge aus.
 3 Der Regierungsrat schliesst im eigenen Namen ab:
-a. Verträge, die dem Kanton nur Rechte bringen,
-b. Abkommen über den Vollzug von Erlassen,
-c. Verträge, zu deren Abschluss er durch ein Gesetz oder den Kantonsrat ermächtigt ist,
-d. Verträge über Gegenstände, zu deren Regelung er im innerkantonalen Bereich allein zuständig wäre.
-4 Der Regierungsrat informiert den Kantonsrat über die Aussenbeziehungen.
+a. Abkommen über den Vollzug von Erlassen,
+b. Verträge, zu deren Abschluss er durch ein Gesetz oder den Kantonsrat ermächtigt ist,
+c. Verträge über Gegenstände, zu deren Regelung er im innerkantonalen Bereich allein zuständig wäre.
+4 Die Information und die Konsultation des Kantonsrates richten
+sich nach dem Kantonsratsgesetz vom 5. April 19814.
 
-Aufsicht
+b. Verhandlungsmandate
 
-§ 8. 1 Der Regierungsrat beaufsichtigt die Verwaltung. Er wird
-dabei durch die Staatskanzlei und die Finanzkontrolle unterstützt.
-2 Nach Massgabe der besonderen Gesetzesbestimmungen beaufsichtigt er:
-a. Organisationen des kantonalen öffentlichen Rechts,
-b. privatrechtlich organisierte Träger von Verwaltungsaufgaben, soweit
-es um Tätigkeiten im Zusammenhang mit der übertragenen Aufgabe geht.
+§ 7 a.11 Der Regierungsrat erteilt der zuständigen Direktion ein
+Verhandlungsmandat für:
+a. die Aufnahme von Verhandlungen zu interkantonalen oder internationalen Verträgen von besonderer Tragweite,
+b. die Mitwirkung in interkantonalen Konferenzen oder Gremien,
+soweit diese einen Entscheid von besonderer Tragweite zu treffen
+haben.
+
 2
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
 
+§ 8. 1 Der Regierungsrat beaufsichtigt die Verwaltung. Er wird Aufsicht
+dabei durch die Staatskanzlei und die Finanzkontrolle unterstützt.
+2 Nach Massgabe der besonderen Gesetzesbestimmungen beaufsichtigt er:
+a. Organisationen des kantonalen öffentlichen Rechts,
+b. privatrechtlich organisierte Träger von Verwaltungsaufgaben, soweit
+es um Tätigkeiten im Zusammenhang mit der übertragenen Aufgabe geht.
 § 9. 1 Der Regierungsrat pflegt die Beziehungen zur Öffentlich- Information und
 keit sowie zu den Behörden des Bundes, der anderen Kantone und der Kommunikation
 Gemeinden.
@@ -128,20 +136,21 @@ aus seiner Mitte eine Stellvertreterin oder einen Stellvertreter.
 2 Sind beide verhindert, bezeichnet der Regierungsrat aus seiner
 Mitte eine ausserordentliche Stellvertreterin oder einen ausserordentlichen Stellvertreter.
 
-IV. Verfahren
-§ 13. 1 Der Regierungsrat versammelt sich, so oft es der Geschäfts- Einberufung
-gang erfordert.
-2 Er wird im Auftrag der Regierungspräsidentin oder des Regierungspräsidenten durch die Staatsschreiberin oder den Staatsschreiber
-einberufen.
-3 Jedes Mitglied des Regierungsrates kann jederzeit die Durchführung einer Sitzung verlangen.
-
-1. 1. 10 - 67
+1. 4. 13 - 80
 
 3
 
 172.1
 
 Organisationsgesetz des Regierungsrates (OG RR)
+
+IV. Verfahren
+Einberufung
+
+§ 13. 1 Der Regierungsrat versammelt sich, so oft es der Geschäftsgang erfordert.
+2 Er wird im Auftrag der Regierungspräsidentin oder des Regierungspräsidenten durch die Staatsschreiberin oder den Staatsschreiber
+einberufen.
+3 Jedes Mitglied des Regierungsrates kann jederzeit die Durchführung einer Sitzung verlangen.
 
 Vorbereitung
 und Vorgaben
@@ -165,26 +174,19 @@ Verhandlungen
 Verfahren entscheidet. Jedes Mitglied kann die Beratung verlangen.
 3 Die Staatsschreiberin oder der Staatsschreiber hat beratende
 Stimme.
-4 Die Sitzungsergebnisse werden protokolliert. Eine Minderheit
-der Behörde ist berechtigt, ihre Stimmabgabe unter Anführung der
-von ihr geltend gemachten Gründe im Protokoll vermerken zu lassen.
+4 Die Sitzungsergebnisse werden protokolliert. Eine Minderheit der
+Behörde ist berechtigt, ihre Stimmabgabe unter Anführung der von ihr
+geltend gemachten Gründe im Protokoll vermerken zu lassen.
 
 Beschlussfähigkeit
 
-§ 17. 1 Der Regierungsrat kann beschliessen, wenn wenigstens
-vier Mitglieder anwesend sind.
+§ 17. 1 Der Regierungsrat kann beschliessen, wenn wenigstens vier
+Mitglieder anwesend sind.
 2 Sind wegen Krankheit, Ausstandsgründen oder anderen unabwendbaren Verhinderungen nur drei Mitglieder anwesend, können sie
 beschliessen, sofern sie das betreffende Geschäft einstimmig für dringlich erklären.
 3 Der Regierungsrat entscheidet mit Stimmenmehrheit. Sitzt er in
 ungerader Zahl, stimmt sein vorsitzendes Mitglied nur bei Stimmengleichheit mit. Für die übrigen Mitglieder herrscht Stimmzwang. Sitzt
 er in gerader Zahl, stimmt das vorsitzende Mitglied mit. Bei Stimmengleichheit zählt seine Stimme doppelt.
-
-Ausstandspflicht
-
-§ 18. 1 Mitglieder des Regierungsrates sowie die Staatsschreiberin oder der Staatsschreiber treten bei der Beratung und Beschlussfassung in den Ausstand, wenn Anordnungen der von ihnen geleiteten
-Direktionen, der Staatskanzlei oder von Gremien, in denen sie Einsitz
-haben, vor dem Regierungsrat angefochten werden.
-2 Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes7.
 
 4
 
@@ -192,6 +194,11 @@ Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
 
+§ 18. 1 Mitglieder des Regierungsrates sowie die Staatsschreibe- Ausstandsrin oder der Staatsschreiber treten bei der Beratung und Beschluss- pflicht
+fassung in den Ausstand, wenn Anordnungen der von ihnen geleiteten
+Direktionen, der Staatskanzlei oder von Gremien, in denen sie Einsitz
+haben, vor dem Regierungsrat angefochten werden.
+2 Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes7.
 § 19. Die Verhandlungen des Regierungsrates sind nicht öffent- Ausschluss der
 Öffentlichkeit
 lich.
@@ -211,23 +218,22 @@ a. sorgt dafür, dass der Regierungsrat seine Aufgaben rechtzeitig,
 zweckmässig und koordiniert an die Hand nimmt und abschliesst,
 b. bereitet die Verhandlungen des Regierungsrates vor und schlichtet
 in strittigen Fragen,
-c. wacht darüber, dass die Aufsicht des Regierungsrates über die
-kantonale Verwaltung zweckmässig organisiert und ausgeübt wird.
-3 Zur Erfüllung dieser Aufgaben kann die Präsidentin oder der
-Präsident Abklärungen und Massnahmen beantragen.
+c. wacht darüber, dass die Aufsicht des Regierungsrates über die kantonale Verwaltung zweckmässig organisiert und ausgeübt wird.
+3 Zur Erfüllung dieser Aufgaben kann die Präsidentin oder der Präsident Abklärungen und Massnahmen beantragen.
 § 23. 1 Ist die rechtzeitige Behandlung dringender Angelegenhei- Präsidialten im Regierungsrat nicht möglich, entscheidet die Präsidentin oder entscheide
 der Präsident an dessen Stelle.
 2 Diese Entscheide werden dem Regierungsrat zur Kenntnis gebracht.
-3 Der Regierungsrat kann die Präsidentin oder den Präsidenten
-sowie die Vizepräsidentin oder den Vizepräsidenten ermächtigen, Angelegenheiten von geringer Bedeutung selbst zu entscheiden.
 
-1. 1. 10 - 67
+1. 4. 13 - 80
 
 5
 
 172.1
 
 Organisationsgesetz des Regierungsrates (OG RR)
+
+3 Der Regierungsrat kann die Präsidentin oder den Präsidenten
+sowie die Vizepräsidentin oder den Vizepräsidenten ermächtigen, Angelegenheiten von geringer Bedeutung selbst zu entscheiden.
 
 C. Die Staatskanzlei
 Funktion und
@@ -263,23 +269,20 @@ f. Vertretung gegen aussen.
 3 Der Regierungsrat kann für die Informationsaufgaben der Staatskanzlei eine Regierungssprecherin oder einen Regierungssprecher
 bezeichnen.
 
-D. Ausschüsse und Kommissionen
-Ausschüsse des
-Regierungsrates
-
-§ 27. 1 Für bestimmte Geschäfte kann der Regierungsrat aus
-seiner Mitte Ausschüsse bestellen. Diese bestehen in der Regel aus
-drei Mitgliedern.
-2 Die Ausschüsse bereiten Beratungen und Entscheidungen des
-Regierungsrates vor oder führen für das Kollegium Verhandlungen
-mit andern Behörden oder mit Privaten.
-3 Die Ausschüsse werden durch die Staatskanzlei unterstützt.
 6
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
 
+D. Ausschüsse und Kommissionen
+§ 27. 1 Für bestimmte Geschäfte kann der Regierungsrat aus sei- Ausschüsse des
+ner Mitte Ausschüsse bestellen. Diese bestehen in der Regel aus drei Regierungsrates
+Mitgliedern.
+2 Die Ausschüsse bereiten Beratungen und Entscheidungen des
+Regierungsrates vor oder führen für das Kollegium Verhandlungen
+mit andern Behörden oder mit Privaten.
+3 Die Ausschüsse werden durch die Staatskanzlei unterstützt.
 § 28. Der Regierungsrat kann Kommissionen einsetzen, die
 a. Beratende
 Kommissionen
@@ -307,13 +310,7 @@ und Steuerung
 keit.
 der Verwaltung
 2 Er beachtet dabei die Grundsätze zeitgemässer Verwaltungsführung und insbesondere den Grundsatz der Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
-3 Er fördert die Leistungs- und Erneuerungsfähigkeit der Verwaltung.
-4 Er koordiniert die Verwaltungstätigkeit der Direktionen und
-passt die Organisation der Verwaltung veränderten Verhältnissen an.
-§ 33. 1 Die Verwaltung handelt nach Verfassung und Gesetz. Sie Handlungsbeachtet dabei die Grundsätze der Wirtschaftlichkeit, der Bürgernähe grundsätze
-und der Nachhaltigkeit.
-2 Sie richtet ihr Handeln nach Zielen und Prioritäten des Regierungsrates.
-1. 1. 10 - 67
+1. 4. 13 - 80
 
 7
 
@@ -321,6 +318,16 @@ und der Nachhaltigkeit.
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
+3 Er fördert die Leistungs- und Erneuerungsfähigkeit der Verwaltung.
+4 Er koordiniert die Verwaltungstätigkeit der Direktionen und
+passt die Organisation der Verwaltung veränderten Verhältnissen an.
+
+Handlungsgrundsätze
+
+§ 33. 1 Die Verwaltung handelt nach Verfassung und Gesetz. Sie
+beachtet dabei die Grundsätze der Wirtschaftlichkeit, der Bürgernähe
+und der Nachhaltigkeit.
+2 Sie richtet ihr Handeln nach Zielen und Prioritäten des Regierungsrates.
 3 Sie verfolgt wichtige Entwicklungen, prüft frühzeitig den Handlungsbedarf, schlägt dem Regierungsrat entsprechende Ziele, Mittel
 und Massnahmen vor und erarbeitet Umsetzungsmöglichkeiten.
 
@@ -352,53 +359,42 @@ Berichterstattung
 § 37. Der Regierungsrat berichtet dem Kantonsrat jährlich über
 seine Geschäftsführung.
 
-C. Organisation
-Aufgaben und
-Organisation
-der Direktionen
-
-§ 38. 1 Der Regierungsrat weist den Direktionen Zuständigkeitsbereiche und Aufgaben zu.
-2 Er regelt die Grundzüge der Organisation in einer Verordnung5.
-3 Er beachtet dabei insbesondere folgende Kriterien:
-a. Zusammenhang der Aufgaben,
-b. Zweckmässigkeit der Führung sowie Belastung der Direktionsvorsteherin oder des Direktionsvorstehers,
-c. sachliche und politische Ausgewogenheit unter den Direktionen.
-4 Der Regierungsrat legt fest, ob die nachgeordneten Verwaltungseinheiten im eigenen Namen oder im Namen der Direktion entscheiden.
 8
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
 
+C. Organisation
+§ 38. 1 Der Regierungsrat weist den Direktionen Zuständigkeits- Aufgaben und
+Organisation
+bereiche und Aufgaben zu.
+der Direktionen
+2 Er regelt die Grundzüge der Organisation in einer Verordnung5.
+3 Er beachtet dabei insbesondere folgende Kriterien:
+a. Zusammenhang der Aufgaben,
+b. Zweckmässigkeit der Führung sowie Belastung der Direktionsvorsteherin oder des Direktionsvorstehers,
+c. sachliche und politische Ausgewogenheit unter den Direktionen.
+4 Der Regierungsrat legt fest, ob die nachgeordneten Verwaltungseinheiten im eigenen Namen oder im Namen der Direktion entscheiden.
 § 39. 1 Der Regierungsrat teilt jedem seiner Mitglieder eine Direk- Direktionszuteilung
 tion zu.
 2 Die Mitglieder des Regierungsrates sind verpflichtet, die ihnen
 zugeteilte Direktion zu übernehmen.
-3 Kein Mitglied ist verpflichtet, länger als zwei aufeinander folgende Amtsdauern der gleichen Direktion vorzustehen.
+3 Kein Mitglied ist verpflichtet, länger als zwei aufeinander folgende
+Amtsdauern der gleichen Direktion vorzustehen.
 § 40. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Organisation
 bestimmt den Aufbau der Verwaltungseinheiten und legt die Geschäfts- der Verwalabläufe fest. Vorbehalten bleiben besondere Bestimmungen für ein- tungseinheiten
 und Selbsteinzelne Verwaltungseinheiten und durch die Gesetzgebung besonders tritt
 geregelte Zuständigkeiten.
 2 Im Rahmen der Verordnung5 nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das
 entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
-§ 41. 1 Das Generalsekretariat ist die Stabsstelle der Direktion. GeneralEs wird durch die Generalsekretärin oder den Generalsekretär geleitet. sekretariat
+§ 41. 1 Das Generalsekretariat ist die Stabsstelle der Direktion. GeneralEs wird durch die Generalsekretärin oder den Generalsekretär gelei- sekretariat
+tet.
 2 Das Generalsekretariat
 a. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Planung, Organisation und Koordination der Tätigkeiten der Direktion sowie bei der Entscheidvorbereitung,
 b. nimmt Aufsichtsfunktionen nach den Anordnungen der Direktionsvorsteherin oder des Direktionsvorstehers wahr,
-c. sorgt dafür, dass die Planungen und die Tätigkeiten der Direktion
-mit denjenigen des Regierungsrates, der anderen Direktionen und
-der Staatskanzlei koordiniert werden,
-d. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Vorbereitung der Geschäfte des Regierungsrates.
-3 Der Generalsekretärin oder dem Generalsekretär können auch
-andere als Stabsaufgaben übertragen werden.
-§ 42. Die Direktionsvorsteherin oder der Direktionsvorsteher Bevollmächtikann im eigenen Zuständigkeitsbereich einzelne Personen ermächti- gung
-gen, in ihrem oder seinem Namen zu unterzeichnen.
-§ 43. 1 Die Konferenz der Generalsekretärinnen und der Gene- Konferenz der
-ralsekretäre bearbeitet Aufgaben, welche die allgemeine Verwaltung Generalsekretärinnen und der
-betreffen.
-Generalsekretäre
 
-1. 1. 10 - 67
+1. 4. 13 - 80
 
 9
 
@@ -406,6 +402,23 @@ Generalsekretäre
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
+c. sorgt dafür, dass die Planungen und die Tätigkeiten der Direktion
+mit denjenigen des Regierungsrates, der anderen Direktionen und
+der Staatskanzlei koordiniert werden,
+d. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Vorbereitung der Geschäfte des Regierungsrates.
+3 Der Generalsekretärin oder dem Generalsekretär können auch
+andere als Stabsaufgaben übertragen werden.
+Bevollmächtigung
+
+§ 42. Die Direktionsvorsteherin oder der Direktionsvorsteher
+kann im eigenen Zuständigkeitsbereich einzelne Personen ermächtigen, in ihrem oder seinem Namen zu unterzeichnen.
+
+Konferenz der
+Generalsekretärinnen und der
+Generalsekretäre
+
+§ 43. 1 Die Konferenz der Generalsekretärinnen und der Generalsekretäre bearbeitet Aufgaben, welche die allgemeine Verwaltung
+betreffen.
 2 Sie sichert den Informationsfluss zwischen den Direktionen und
 unterstützt den Regierungsrat bei der Vorbereitung und Umsetzung
 von Beschlüssen.
@@ -428,27 +441,21 @@ c. festzustellen, ob es Daten über eine bestimmte Person bearbeitet,
 d. den Zugang zur Dokumentation zu erleichtern.
 3 Zu den Personendaten haben alle Stellen der kantonalen Verwaltung Zugang, soweit sie diese zur Erfüllung ihrer Aufgaben brauchen.
 
-D. Bezirksverwaltung
-§ 45. 1 Die Bezirksverwaltung steht unter der Leitung des Regierungsrates.
-2 Die Vorschriften dieses Gesetzes gelten sinngemäss für die
-Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung6
-keine abweichenden Bestimmungen enthält.
-
-Dritter Teil: Übergangs- und Schlussbestimmungen
-A. Übergangsbestimmungen
-Abweichende
-Organisationsbestimmungen
-
-§ 46. 1 Der Regierungsrat kann von Organisationsbestimmungen
-zur Verwaltung in anderen Gesetzen abweichen. Ausgenommen sind
-Bestimmungen, die seine Organisationskompetenz ausdrücklich einschränken.
-
 10
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
 
+D. Bezirksverwaltung
+§ 45. 1 Die Bezirksverwaltung steht unter der Leitung des Regierungsrates.
+2 Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung6 keine abweichenden Bestimmungen enthält.
+
+Dritter Teil: Übergangs- und Schlussbestimmungen
+A. Übergangsbestimmungen
+§ 46. 1 Der Regierungsrat kann von Organisationsbestimmungen Abweichende
+zur Verwaltung in anderen Gesetzen abweichen. Ausgenommen sind OrganisationsBestimmungen, die seine Organisationskompetenz ausdrücklich ein- bestimmungen
+schränken.
 2 Weicht der Regierungsrat von einer Gesetzesbestimmung ab, beantragt er dem Kantonsrat innert vier Jahren nach Inkrafttreten dieses
 Gesetzes die Anpassung des betreffenden Erlasses.
 
@@ -470,13 +477,29 @@ ABl 2004, 41.
 4 LS 171.1.
 5 LS 172.11.
 6 LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
-7 LS 175.2.
-8 LS 700.1.
+2
+
+1. 4. 13 - 80
+
+11
+
+172.1
+
+7
+
+Organisationsgesetz des Regierungsrates (OG RR)
+
+LS 175.2.
+LS 700.1.
 9 Text siehe OS 60, 334.
 10 Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-2
+11 Eingefügt durch G über den verstärkten Einbezug des Kantonsrates im Bereich
+der interkantonalen und internationalen Zusammenarbeit vom 10. September
+2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
+12 Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich
+der interkantonalen und internationalen Zusammenarbeit vom 10. September
+2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
+8
 
-1. 1. 10 - 67
-
-11
+12
