@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Ordonnance du 24 octobre 2007 sur l'intégration des étrangers (OIE)"
 short: "OIE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20080101-fr-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20130401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’intégration des étrangers
 142.205
 
 (OIE)
-du 24 octobre 2007 (Etat le 1er janvier 2008)
+du 24 octobre 2007 (Etat le 1er avril 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 55, al. 3, 58, al. 5 et 87, al. 1, let. a, de la loi fédérale du
@@ -77,7 +77,7 @@ RS 142.31
 
 142.205
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 3 Elle se réalise pour l’essentiel dans le cadre des structures dites ordinaires, à savoir
 
@@ -229,7 +229,7 @@ RS 142.201
 142.205
 Art. 9
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Service cantonal chargé des contacts avec l’ODM pour les questions
 d’intégration et coordination au sein des cantons
@@ -377,7 +377,7 @@ des priorités). Ce dernier est élaboré par l’ODM avec la participation de l
 
 142.205
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 2 Si le nombre de demandes présentées ou prévisibles excède les ressources disponi-
 
@@ -429,12 +429,13 @@ Forfait d’intégration
 unique de 6000 francs par réfugié reconnu et par personne admise à titre provisoire.
 Affecté à un projet précis, ce forfait sert notamment à encourager l’intégration
 professionnelle et l’acquisition d’une langue officielle.
-2 Les 80 % du forfait d’intégration sont versés en tant qu’indemnité de base tandis
+2 …5
 
-que les 20 % restants dépendent du résultat obtenu. Ce dernier sera mesuré notamment en fonction du taux d’activité des personnes aptes à travailler, compte tenu de
-la situation sur le marché du travail dans le canton.
+5
 
 6
+
+Abrogé par le ch. I de l’O du 7 déc. 2012 , avec effet au 1er avril 2013 (RO 2012 6947).
 
 Intégration des étrangers
 
@@ -498,7 +499,7 @@ La commission peut servir de médiateur entre les organisations s’occupant de 
 142.205
 Art. 24
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Rapport d’activités
 
@@ -536,7 +537,7 @@ Art. 28
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 13 septembre 2000 sur l’intégration des étrangers5 est abrogée.
+L’ordonnance du 13 septembre 2000 sur l’intégration des étrangers6 est abrogée.
 Art. 29
 
 Disposition transitoire
@@ -550,7 +551,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-5
+6
 
 8
 
