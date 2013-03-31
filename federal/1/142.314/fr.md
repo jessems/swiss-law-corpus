@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2012-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20120613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20120613-fr-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20130401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au traitement de données personnelles
 142.314
 
 (Ordonnance 3 sur l’asile, OA 3)
-du 11 août 1999 (Etat le 13 juin 2012)
+du 11 août 1999 (Etat le 1er avril 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -180,17 +180,18 @@ Banque de données Finasi
 forfaits conformément aux art. 20, 22, 24, 26, 28 et 31 de l’ordonnance 2 du 11 août
 1999 sur l’asile (OA 2)12 et à l’art. 18 de l’ordonnance du 24 octobre 2007 sur
 l’intégration des étrangers (OIE)13.
-2 Y figurent les données personnelles de réfugiés, de réfugiés admis à titre provisoire
+2 Y figurent les données personnelles de requérants d’asile, de personnes admises à
 
-et d’apatrides, à savoir leurs nom, prénom, date de naissance, nationalité, activité
-lucrative et numéro personnel.
+titre provisoire, de réfugiés et d’apatrides, à savoir leurs nom, prénom, date de
+naissance, nationalité, activité lucrative, numéro personnel, numéro d’assuré AVS et
+numéro OFS de leur commune de domicile.14
 3 Ces données sont conservées pendant trois ans à des fins de contrôle. Ensuite,
 
 lorsque les Archives fédérales les jugent sans valeur archivistique, elles sont effacées.
 4 Les collaborateurs de l’ODM chargés du versement des forfaits ont accès aux
 
 données.
-Art. 1f14
+Art. 1f15
 
 Banque de données sur les cas médicaux
 
@@ -200,7 +201,7 @@ sions concernant les cas médicaux. Elle permet la mise en place d’une procéd
 uniforme pour le traitement des cas médicaux.
 2 Les collaborateurs de l’ODM chargés des cas médicaux ont accès aux données.
 
-Art. 1g15
+Art. 1g16
 
 Banque de données Aide au retour individuelle
 
@@ -210,7 +211,7 @@ sommes versées aux requérants au titre de l’aide au retour individuelle.
 2 Les collaborateurs de l’ODM chargés de la surveillance en matière d’aide au retour
 
 individuelle et de son évaluation ont accès à cette banque de données.
-Art. 1h16
+Art. 1h17
 
 Banque de données LINGUA
 
@@ -218,9 +219,6 @@ Banque de données LINGUA
 
 d’asile pour lesquels une expertise LINGUA a été établie. Le contenu de l’expertise
 ne figure pas dans la banque de données.
-2 Ont accès à cette banque de données tous les collaborateurs de l’ODM travaillant
-
-au sein de l’unité LINGUA.
 
 11
 12
@@ -228,11 +226,14 @@ au sein de l’unité LINGUA.
 14
 15
 16
+17
 
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 RS 142.312
 RS 142.205
+Nouvelle teneur selon le ch. III de l’O du 7 déc. 2012, en vigueur depuis le 1er avril 2013
+(RO 2012 6951).
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
@@ -243,9 +244,13 @@ Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigue
 3
 
 142.314
-Art. 1i17
 
 Migration
+
+2 Ont accès à cette banque de données tous les collaborateurs de l’ODM travaillant
+
+au sein de l’unité LINGUA.
+Art. 1i18
 
 Système d’information MIDES
 (art. 99a, al. 3, 99b, 99c et 99d, al. 1, LAsi)
@@ -260,7 +265,7 @@ d’accès et les autorisations de traitement des données.
 tionnelles et techniques à prendre pour éviter le traitement non autorisé des données
 et règle la journalisation automatique du traitement des données et la sécurité des
 données.
-Art. 1j18
+Art. 1j19
 
 Banque de données DOPO
 
@@ -293,8 +298,8 @@ l’al. 1, let. c.
 
 vention:
 
-17
 18
+19
 
 4
 
@@ -317,7 +322,6 @@ les experts LINGUA; et
 e.
 
 les collaborateurs LINGUA chargés des auditions.
-
 Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5775).
 Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 13 juin 2012
@@ -339,7 +343,7 @@ b.
 le système d’information concernant le personnel de l’administration fédérale BV PLUS pour prélever les données nécessaires au versement des
 rémunérations conformément à l’al. 1, let. c.
 
-Art. 219
+Art. 220
 
 Interdiction de communiquer des données
 (art. 97, al. 1 et 2 LAsi)
@@ -358,16 +362,16 @@ de voyage
 S’il s’avère nécessaire de transmettre les empreintes digitales d’une personne à son
 Etat d’origine ou de provenance aux fins d’assurer l’exécution du renvoi, il ne doit
 pas transparaître que la personne concernée a déposé une demande d’asile en Suisse.
-Art. 420
+Art. 421
 
 Collaboration avec des autorités de poursuite pénale
 (art. 98a LAsi)
 
 Lorsqu’il y a de sérieuses raisons de soupçonner un crime aux termes de l’art. 1,
-par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés21,
+par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés22,
 l’ODM transmet aux autorités de poursuite pénale compétentes les informations et
 les moyens de preuve dont il dispose.
-Art. 522
+Art. 523
 
 Données biométriques
 (art. 98b LAsi)
@@ -377,10 +381,10 @@ Données biométriques
 tés compétentes peuvent relever les données biométriques suivantes:
 a.
 
-19
 20
 21
 22
+23
 
 empreintes digitales;
 
@@ -403,13 +407,13 @@ photographies.
 
 2 L’accès aux données énumérées à l’al. 1 est réglementé à l’annexe 1 de l’ordon-
 
-nance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)23. Les données biométriques sont enregistrées dans le Système
+nance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)24. Les données biométriques sont enregistrées dans le Système
 automatique d’identification des empreintes digitales (AFIS), lequel ne contient
 aucune donnée sur la personne.
-Art. 624
+Art. 625
 
 Relevé et traitement des données biométriques
-(art. 99 LAsi et art. 13, al. 2, LDEA25)
+(art. 99 LAsi et art. 13, al. 2, LDEA26)
 
 1 Aucune donnée biométrique concernant des enfants de moins de 14 ans accompa-
 
@@ -441,9 +445,9 @@ délits. Les services de police ne sont habilités à transmettre ces données �
 vertu de l’art. 97, al. 1, LAsi, s’il est licite de transmettre les résultats à des autorités
 étrangères.
 
-23
 24
 25
+26
 
 6
 
@@ -456,7 +460,7 @@ RS 142.51
 
 O 3 sur l’asile
 
-Art. 6a26
+Art. 6a27
 
 Communication de données personnelles à un Etat non lié
 par un des accords d’association à Dublin
@@ -510,7 +514,7 @@ k.
 
 la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière illicite.
 
-Art. 7 et 827
+Art. 7 et 828
 Art. 9
 
 Communication dans des cas particuliers
@@ -523,8 +527,8 @@ ration, des cantons et des communes ainsi qu’à des organisations privées, le
 particuliers. A titre exceptionnel, l’adresse d’une personne peut être communiquée
 lorsque la personne requérante est à même de prouver qu’elle en a besoin pour exercer des droits lui revenant ou pour défendre d’autres intérêts dignes de protection.
 
-26
 27
+28
 
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
@@ -547,7 +551,7 @@ l’objectif défini en la matière par la loi.
 2 La communication de listes comportant des données personnelles à des particuliers
 
 n’est pas autorisée.
-Art. 1128
+Art. 1129
 Art. 12
 
 Sécurité des données
@@ -556,12 +560,12 @@ Sécurité des données
 
 mément aux dispositions sur la protection des données pour prévenir la perte, la
 falsification, la destruction et le traitement non autorisé des données.
-2 …29
+2 …30
 3 Lors du transport ou de la transmission des données personnelles, il y a lieu de
 
 s’assurer qu’il n’est pas possible de les lire, de les copier, de les modifier ou de les
 effacer sans autorisation.
-4 et 5 …30
+4 et 5 …31
 
 Art. 13
 
@@ -572,7 +576,7 @@ Art. 14
 
 Statistiques, planification et recherche
 
-1 …31
+1 …32
 2 L’ODM peut communiquer aux autorités, aux universités et à leurs instituts ainsi
 
 qu’à des organisations privées des données personnelles à des fins relevant de la
@@ -580,10 +584,10 @@ recherche et de la planification. Le nom des personnes concernées ne doit pas �
 fourni, dans la mesure où le but du traitement le permet. Les résultats doivent être
 publiés de façon qu’il soit impossible de déterminer qui sont les personnes concernées. La transmission de ces données n’est licite qu’avec l’assentiment de l’ODM.
 
-28
 29
 30
 31
+32
 
 8
 
@@ -612,9 +616,9 @@ La présente ordonnance entre en vigueur le 1er octobre 1999.
 
 Migration
 
-Annexes 1 et 232
+Annexes 1 et 233
 
-32
+33
 
 10
 
@@ -627,9 +631,9 @@ O 3 sur l’asile
 Annexe 3
 
 Modification du droit en vigueur
-…33
+…34
 
-33
+34
 
 Les mod. peuvent être consultées au RO 1999 2351.
 
@@ -639,17 +643,17 @@ Les mod. peuvent être consultées au RO 1999 2351.
 
 Migration
 
-Annexe 434
+Annexe 435
 (art. 1, al. 2)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-34
 35
 36
 37
 38
+39
 
 12
 
@@ -658,7 +662,7 @@ a.
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)35;
+Etat membre ou en Suisse (AAD)36;
 
 b.
 
@@ -666,21 +670,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège36;
+d’asile introduite en Suisse, en Islande ou en Norvège37;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse37;
+présentée dans un Etat membre ou en Suisse38;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse38.
+Membre ou en Suisse39.
 
 Introduite par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
@@ -693,7 +697,7 @@ RS 0.142.395.141
 
 O 3 sur l’asile
 
-Annexe 539
+Annexe 540
 (art. 1i)
 
 Niveaux d’accès et autorisations de traitement des données
@@ -766,7 +770,7 @@ Sécurité:
 
 Collaborateurs externes du domaine Sécurité
 
-39
+40
 
 Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5775).
@@ -2247,8 +2251,8 @@ Encadrement
 
 AFIS
 
-Migration
+142.314
 
 22
 
-142.314
+Migration
