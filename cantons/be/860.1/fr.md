@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/102805/fr"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/102838/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -1264,7 +1264,7 @@ Art. 60 [Teneur du 1. 2. 2011]
 Mise sur pied
 1 Dans les limites des ressources disponibles et des directives stratégiques du Conseil-exécutif, la
 
-Direction de la santé publique et de la prévoyance socialemet sur pied les prestations nécessaires.
+Direction de la santé publique et de la prévoyance sociale met sur pied les prestations nécessaires.
 2 A cette fin,
 
 a
@@ -1353,7 +1353,7 @@ prévoyance sociale ou qui requièrent une autorisation communale.
 périodiquement si les fournisseurs de prestations remplissent les exigences légales requises pour
 l'exercice de leur activité et si leurs prestations sont de bonne qualité.
 Art. 66 [Teneur du 24. 1. 2011]
-Autorisation obligatoire [Teneur du 24. 1. 2011]
+Autorisation obligatoire
 1 Les fournisseurs de prestations qui exploitent une institution résidentielle offrant aux pensionnaires
 
 logement, nourriture, prise en charge et soins doivent disposer d'une autorisation d'exploiter du service
@@ -1411,7 +1411,7 @@ Art. 66d [Introduit le 24. 1. 2011]
 Mesures à l'encontre du ou de la titulaire d'une autorisation
 1 En cas de violation du devoir de diligence lié à l'entreprise, de non-respect des charges ou des
 
-conditions dont est assortie l'autorisation ou d'infraction à la présente loi ou à ses disposition d'exécution,
+conditions dont est assortie l'autorisation ou d'infraction à la présente loi ou à ses dispositions d'exécution,
 le service compétent de la Direction de la santé publique et de la prévoyance sociale peut prononcer à
 l'encontre du ou de la titulaire de l'autorisation d'exploiter les mesures suivantes:
 a
@@ -1581,7 +1581,12 @@ centres de désendettement,
 
 d
 
-foyers d'accueil pour femmes.
+foyers d'accueil pour femmes,
+
+e
+
+les services de conseil et d'assistance pour les personnes exerçant la prostitution. [Introduite le 7.
+6. 2012]
 
 Art. 71a [Introduit le 1. 2. 2011]
 2. Prestations assurées par les communes
@@ -1652,6 +1657,7 @@ sur le développement et la mise en œuvre de nouveaux modèles de prévention e
 d'incitation et modes de rétribution.
 4. Financement [Teneur du 1. 2. 2011]
 Art. 74
+
 Rétribution des prestations [Teneur du 1. 2. 2011]
 1 Les prestations sont rétribuées par le canton ou les communes sous forme de contributions allouées à
 
@@ -1724,7 +1730,6 @@ Financement des soins
 
 prestations pour les coûts des soins qui ne sont pas pris en charge par les assurances sociales et les
 bénéficiaires de prestations.
-
 2 Le Conseil-exécutif peut fixer des forfaits et règle par voie d'ordonnance la participation aux coûts des
 
 bénéficiaires de prestations.
@@ -2106,11 +2111,15 @@ de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur d
 591 du 21. 4. 2010; ROB 10–44]]
 
 24.1.2011 L
-ROB 11–104; en vigueur dès le 1. 1. 2012
+ROB 11–104; en vigueur dès le 1. 1. 2012 et le 1. 8. 2013 (art. 66 al. 2)
 Dispositions transitoires
 Les communes qui administrent un service social conjoint et qui n'avaient jusqu'ici pas d'autorité sociale
 unique adaptent leur organisation dans les trois ans suivant l'entrée en vigueur de la présente
 modification.
+ACE no 1778 du 26 octobre 2011:
+1. La modification de la loi sur l'aide sociale (LASoc), adoptée par le Grand Conseil le 24 janvier
+2011, entre en vigueur le 1er janvier 2012, sous réserve du chiffre 2.
+2. L'article 66, alinéa 2 entre en vigueur le 1er août 2013.
 1.2.2011 L
 ROB 11–105 (II.); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur dès
 le 1. 1. 2012
@@ -2118,3 +2127,5 @@ le 1. 1. 2012
 ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012
 1.2.2012 L
 ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
+7.6.2012 L
+ROB 13–1 (art. 29); L sur l'exercice de la prostitution (LEP); en vigueur dès le 1. 4. 2013

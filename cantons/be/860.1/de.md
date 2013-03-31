@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/102805/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/102838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -199,10 +199,9 @@ Absatz 5 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkur
 d
 
 die Kindes- und Erwachsenenschutzbehörden im Rahmen von Artikel 364 des Schweizerischen
-Strafgesetzbuches vom 21. Dezember 1937 (StGB) [BSG SR 311.0] , Artikel 443 des
-Schweizerischen Zivilgesetzbuches (ZGB) [SR 210] und Artikel 25 Absatz 2 des Gesetzes vom 1.
-Februar 2012 über den Kindes- und Erwachsenenschutz (KESG) [BSG 213.316], [Fassung vom 1.
-2. 2012]
+Strafgesetzbuches vom 21. Dezember 1937 (StGB) [SR 311.0], Artikel 443 des Schweizerischen
+Zivilgesetzbuches (ZGB) [SR 210] und Artikel 25 Absatz 2 des Gesetzes vom 1. Februar 2012
+über den Kindes- und Erwachsenenschutz (KESG) [BSG 213.316], [Fassung vom 1. 2. 2012]
 
 e
 
@@ -1559,13 +1558,18 @@ Schuldenberatung,
 
 d
 
-Frauenhäuser.
+Frauenhäuser,
+
+e
+
+Beratung und Betreuung für Menschen, welche die Prostitution ausüben. [Eingefügt am 7. 6. 2012]
 
 Art. 71a [Eingefügt am 1. 2. 2011]
 2. Bereitstellung durch die Gemeinden
 1 Die Gemeinden stellen die erforderlichen Angebote zur sozialen Integration insbesondere in den
 
 folgenden Bereichen bereit:
+
 a
 
 familienergänzende Kinderbetreuung, soweit sie nicht in der Volksschulgesetzgebung geregelt
@@ -1646,8 +1650,8 @@ Regierungsrat kann Vorschriften über die für die Beitragsgewährung anrechenba
 2 Die Gesundheits- und Fürsorgedirektion oder mit deren Ermächtigung die Gemeinden können
 
 Leistungserbringern Beiträge an die Kosten der Liquidation von institutionellen Leistungsangeboten sowie
-zur sozialverträglichen Ausgestaltung eines Stellenabbaus ausrichten.
 
+zur sozialverträglichen Ausgestaltung eines Stellenabbaus ausrichten.
 Art. 74b [Eingefügt am 1. 2. 2011]
 Beiträge an Leistungsempfänger
 1. Voraussetzungen
@@ -1711,8 +1715,8 @@ Beiträge der Gemeinden
 Die Gemeinden gewähren Beiträge an die Leistungserbringer, die in ihrem Auftrag Leistungen anbieten
 und erbringen.
 4a. Rechtsverhältnis [Eingefügt am 24. 1. 2011]
-Art. 77a [Eingefügt am 24. 1. 2011]
 
+Art. 77a [Eingefügt am 24. 1. 2011]
 Das Rechtsverhältnis zwischen den Leistungserbringern und den Leistungsempfängern wird mit einem
 öffentlich-rechtlichen Vertrag begründet.
 V. Lastenausgleich
@@ -1808,7 +1812,6 @@ Beweiserhebungen.
 2 Er kann für den Einbezug der Besoldungs- und Weiterbildungsaufwendungen in den Lastenausgleich
 
 Pauschalen festlegen oder leistungsorientierte Abgeltungsformen vorsehen.
-
 Art. 80b [Eingefügt am 1. 2. 2011]
 Ersatzabgabe
 1 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann eine Ersatzabgabe von Gemeinden
@@ -1875,6 +1878,7 @@ Art. 80f [Eingefügt am 1. 2. 2011]
 1 Der Bonus beträgt zehn Prozent des Betrags, um den die tatsächlichen Aufwendungen den auf die
 
 gesamte Einwohnerzahl hochgerechnete Vergleichswert unterschritten haben, jedoch maximal 20 Franken
+
 pro Einwohner.
 2 Der Malus beträgt zehn Prozent des Betrags, um den die tatsächlichen Aufwendungen den auf die
 
@@ -1953,6 +1957,7 @@ mit einbezogen. [Fassung vom 1. 2. 2011]
 
 Differenzbetrag von der Gesundheits- und Fürsorgedirektion vergütet. Ist der Lastenanteil einer Gemeinde
 grösser als ihr lastenausgleichsberechtigter Aufwand, hat sie den Differenzbetrag der Gesundheits- und
+
 Fürsorgedirektion zu vergüten. [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3]
 5 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion eröffnet den Gemeinden die Lastenanteile
 
@@ -2013,14 +2018,16 @@ Gemeinden die institutionellen Leistungsangebote nach den Bestimmungen dieses Ge
 bereitzustellen haben.
 Art. 88
 Änderung von Erlassen
-Folgende Erlasse werden geändert:
 
+Folgende Erlasse werden geändert:
 1. Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches (EG
 ZGB) [BSG 211.1]
 2. Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für
 Kinder [BSG 213.22]
 3. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
-Massnahmen der persönlichen Fürsorge (FFEG) [BSG 213.316]
+Massnahmen der persönlichen Fürsorge (FFEG) [Aufgehoben durch G vom 1. 2. 2012 über den
+Kindes- und Erwachsenenschutz , BSG 213.316]
+
 4. Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG) [Aufgehoben durch EG vom 11. 6. 2009
 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG 271.1]
 
@@ -2059,17 +2066,23 @@ BAG 06–39, in Kraft am 1. 1. 2007
 28.3.2006 G
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
 2010
-20.1.2009 EG
 
+20.1.2009 EG
 zum Ausländer- und zum Asylgesetz, BAG 09–78 (Art. 15), in Kraft am 1. 1. 2010
 11.6.2009 EG
 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
 97), [BAG 10–5], in Kraft am 1. 1. 2011
 24.1.2011 G
-BAG 11–104, in Kraft am 1. 1. 2012
+BAG 11–104, in Kraft am 1. 1. 2012 bzw. 1. 8. 2013 (Art. 66 Abs. 2)
 Übergangsbestimmungen
 Gemeinden mit einem gemeinsamen Sozialdienst ohne gemeinsame Sozialbehörde passen ihre
 Organisation bis spätestens drei Jahre nach Inkrafttreten dieser Änderung an.
+Inkrafttreten
+RRB Nr. 1778 vom 26. Oktober 2011
+1. Die vom Grossen Rat am 24. Januar 2011 beschlossene Änderung des Gesetzes über die
+öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) tritt vorbehältlich Ziffer 2 am 1. Januar 2012 in
+Kraft.
+2. Artikel 66 Absatz 2 tritt am 1. August 2013 in Kraft.
 1.2.2011 G
 über den Finanz- und Lastenausgleich, BAG 11–105 (II.), in Kraft am 1. 1. 2012
 Übergangsbestimmungen
@@ -2083,3 +2096,5 @@ betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (
 2012
 1.2.2012 G
 über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
+7.6.2012 G
+über das Prostitutionsgewerbe, BAG 13–1 (Art. 29), in Kraft am 1. 4. 2013
