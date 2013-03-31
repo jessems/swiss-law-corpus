@@ -5,199 +5,124 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/895"
 title: "Regolamento del 28 settembre 2011 del Tribunale federale dei brevetti concernente l'informazione (RInfo-TFB)"
 short: "RInfo-TFB"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/895/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-895-20120101-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/895/20130401/it/xml/fedlex-data-admin-ch-eli-cc-2011-895-20130401-it-xml-5.xml"
+format: "akn"
 ---
 
-Regolamento del Tribunale federale
-dei brevetti concernente l’informazione
-
 173.413.4
+
+Regolamento del Tribunale federale<br>dei brevetti concernente l’informazione
 
 (RInfo-TFB)
-del 28 settembre 2011 (Stato 1° gennaio 2012)
+
+del 28 settembre 2011 (Stato 1° aprile 2013)
 
 Il Tribunale federale dei brevetti,
-visto l’articolo 20 capoverso 3 lettera a della legge del 20 marzo 20091
-sul Tribunale federale dei brevetti (LTFB),
+
+visto l’articolo 20 capoverso 3 lettera a della legge del 20 marzo 2009[^1]<br>sul Tribunale federale dei brevetti (LTFB),
+
 adotta il seguente regolamento:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
-Il presente regolamento disciplina l’informazione al pubblico in merito all’attività
-del Tribunale federale dei brevetti (Tribunale).
-Art. 2
+Il presente regolamento disciplina l’informazione al pubblico in merito all’attività del Tribunale federale dei brevetti (Tribunale).
 
-Principio
+###### Art. 2 Principio
 
-1 Il Tribunale informa in modo aperto e trasparente.
-2 L’informazione è di competenza del presidente del Tribunale.
+<sup>1</sup> Il Tribunale informa in modo aperto e trasparente.
 
-Sezione 2: Informazione d’ufficio
-Art. 3
+<sup>2</sup> L’informazione è di competenza del presidente del Tribunale.
 
-Divulgazione e pubblicazione delle decisioni
+# Sezione 2: Informazione d’ufficio
 
-1 Il Tribunale pubblica su Internet le proprie decisioni 10 giorni dopo la loro notifica
+###### Art. 3 Divulgazione e pubblicazione delle decisioni
 
-alle parti. Le decisioni ordinatorie processuali possono essere pubblicate. Il Tribunale può rendere accessibili al pubblico le proprie decisioni anche su carta stampata.
-2 Le decisioni importanti sono precedute da regesti redatti nelle tre lingue ufficiali.
+<sup>1</sup> Il Tribunale pubblica su Internet le proprie decisioni 10 giorni dopo la loro notifica alle parti. Le decisioni ordinatorie processuali possono essere pubblicate. Il Tribunale può rendere accessibili al pubblico le proprie decisioni anche su carta stampata.
 
-Per le decisioni in romancio, si aggiunge un regesto anche in questa lingua.
-3 Il Tribunale pubblica le proprie decisioni in forma non anonimizzata, sempre che
+<sup>2</sup> Le decisioni importanti sono precedute da regesti redatti nelle tre lingue ufficiali. Per le decisioni in romancio, si aggiunge un regesto anche in questa lingua.
 
-un’anonimizzazione non s’imponga per proteggere interessi privati o pubblici. In
-caso di interessi privati si procede all’anonimizzazione se è stata richiesta e appare
-motivata.
+<sup>3</sup> Il Tribunale pubblica le proprie decisioni in forma non anonimizzata, a meno che l’anonimizzazione non s’imponga per proteggere interessi privati o pubblici. L’anonimizzazione può avvenire d’ufficio. In caso di interessi privati vi si procede se richiesto e se il motivo è giustificato.[^2]
 
-RU 2011 6427
-1
-RS 173.41
+# Sezione 3: Informazione su richiesta
 
-1
+###### Art. 4
 
-173.413.4
+Chi desidera un’informazione può rivolgere una richiesta al presidente. Il presidente rilascia l’informazione auspicata oppure trasmette la richiesta al servizio competente.
 
-Autorità giudiziarie federali
+# Sezione 4: Cronaca giudiziaria
 
-Sezione 3: Informazione su richiesta
-Art. 4
-Chi desidera un’informazione può rivolgere una richiesta al presidente. Il presidente
-rilascia l’informazione auspicata oppure trasmette la richiesta al servizio competente.
+###### Art. 5 Principio
 
-Sezione 4: Cronaca giudiziaria
-Art. 5
+Chi informa sulla giurisprudenza del Tribunale deve tener conto degli interessi degni di protezione delle parti.
 
-Principio
+###### Art. 6 Accreditamento
 
-Chi informa sulla giurisprudenza del Tribunale deve tener conto degli interessi degni
-di protezione delle parti.
-Art. 6
+<sup>1</sup> I giornalisti che vogliono riferire con regolarità sull’attività giudiziaria del Tribunale attraverso media pubblicati o con sede in Svizzera possono presentare al presidente una richiesta scritta di accreditamento.
 
-Accreditamento
+<sup>2</sup>
 
-1 I giornalisti che vogliono riferire con regolarità sull’attività giudiziaria del Tribu-
+L’accreditamento è concesso se il richiedente:
 
-nale attraverso media pubblicati o con sede in Svizzera possono presentare al presidente una richiesta scritta di accreditamento.
-2 L’accreditamento è concesso se il richiedente:
+- a. è già accreditato presso il Tribunale federale, il Tribunale penale federale o il Tribunale amministrativo federale; alla richiesta deve essere allegata un’attestazione del relativo accreditamento ed un curriculum vitae con fotografia;
+- b. vuole riferire con regolarità sull’attività giudiziaria del Tribunale e rispetta le condizioni per l’iscrizione nel registro professionale; alla richiesta devono essere allegati, oltre al *curriculum vitae* e a una fotografia, documenti quali la tessera di giornalista, un’attestazione del datore di lavoro o simili.
 
-a.
+<sup>3</sup> L’accreditamento può essere negato se sussistono seri dubbi quanto alla fidatezza del richiedente.
 
-è già accreditato presso il Tribunale federale, il Tribunale penale federale o
-il Tribunale amministrativo federale; alla richiesta deve essere allegata
-un’attestazione del relativo accreditamento ed un curriculum vitae con fotografia;
+###### Art. 7 Durata e revoca dell’accreditamento
 
-b.
+<sup>1</sup> L’accreditamento è concesso per un periodo di quattro anni, oppure nel corso di un tale periodo per il resto del quadriennio. I giornalisti devono presentare tempestivamente una domanda di rinnovo.
 
-vuole riferire con regolarità sull’attività giudiziaria del Tribunale e rispetta le
-condizioni per l’iscrizione nel registro professionale; alla richiesta devono
-essere allegati, oltre al curriculum vitae e a una fotografia, documenti quali
-la tessera di giornalista, un’attestazione del datore di lavoro o simili.
+<sup>2</sup> Il presidente revoca l’accreditamento quando i presupposti non sono più dati.
 
-3 L’accreditamento può essere negato se sussistono seri dubbi quanto alla fidatezza
+###### Art. 8 Tessera di legittimazione
 
-del richiedente.
-Art. 7
+<sup>1</sup> I giornalisti accreditati ricevono una tessera di legittimazione.
 
-Durata e revoca dell’accreditamento
+<sup>2</sup> La tessera deve essere riconsegnata subito dopo la scadenza o la revoca dell’accreditamento.
 
-1 L’accreditamento è concesso per un periodo di quattro anni, oppure nel corso di un
+###### Art. 9 Prestazioni del Tribunale
 
-tale periodo per il resto del quadriennio. I giornalisti devono presentare tempestivamente una domanda di rinnovo.
-2 Il presidente revoca l’accreditamento quando i presupposti non sono più dati.
+<sup>1</sup>
 
-Art. 8
+I giornalisti accreditati ricevono dal Tribunale le seguenti prestazioni:
 
-Tessera di legittimazione
+- a.[^3] la comunicazione delle date delle udienze pubbliche;
+- b. su richiesta, la comunicazione dei fatti relativi a cause per le quali è previsto un dibattimento pubblico;
+- c. l’invio delle decisioni pubblicate con i regesti;
+- d. l’invio delle decisioni che, secondo i giornalisti o il Tribunale, presentano un particolare interesse per il pubblico;
+- e. su richiesta, la comunicazione dello stadio in cui si trova la procedura, nella misura in cui il presidente ha dato il proprio accordo;
+- f. l’invio del rapporto di gestione prima della sua pubblicazione;
+- g. l’invio di comunicati stampa.
 
-1 I giornalisti accreditati ricevono una tessera di legittimazione.
-2 La tessera deve essere riconsegnata subito dopo la scadenza o la revoca dell’accre-
+<sup>2</sup> L’invio delle decisioni ai sensi del capoverso 1 lettera c avviene prima della loro pubblicazione in Internet; se necessario deve essere fissato un periodo di attesa.[^4]
 
-ditamento.
+<sup>3</sup> L’invio delle decisioni ai sensi del capoverso 1 lettera d avviene, di regola, contemporaneamente alla spedizione delle decisioni alle parti e mediante fissazione di un periodo di attesa.[^5]
 
-2
+###### Art. 10 Periodo di attesa
 
-Regolamento del Tribunale federale dei brevetti concernente l’informazione
+<sup>1</sup> Il Tribunale può prevedere un periodo di attesa per la cronaca giudiziaria.
 
-Art. 9
+<sup>2</sup> Il periodo di attesa per le sentenze termina, di regola, alle ore 12 del settimo giorno successivo all’invio alle parti; il giorno della spedizione non è computato.
 
-173.413.4
+<sup>3</sup> Il periodo di attesa decade se, prima che esso sia terminato, il pubblico ha già preso conoscenza del suo contenuto da un’altra fonte di informazione.
 
-Prestazioni del Tribunale
+###### Art. 11 Sanzioni
 
-1 I giornalisti accreditati ricevono dal Tribunale le seguenti prestazioni:
+<sup>1</sup> I giornalisti accreditati che violano colpevolmente il presente regolamento possono essere ammoniti.
 
-a.
+<sup>2</sup> In casi gravi, l’accreditamento può essere revocato temporaneamente o definitivamente.
 
-la comunicazione delle date delle pubbliche udienze;
+# Sezione 5: Disposizione finale
 
-b.
+###### Art. 12
 
-su richiesta, la comunicazione dei fatti relativi a cause per le quali è previsto
-un dibattimento pubblico;
-
-c.
-
-l’invio delle decisioni pubblicate con i regesti;
-
-d.
-
-l’invio delle decisioni che, secondo i giornalisti o il Tribunale, presentano un
-particolare interesse per il pubblico;
-
-e.
-
-su richiesta, la comunicazione dello stadio in cui si trova la procedura, nella
-misura in cui il presidente ha dato il proprio accordo;
-
-f.
-
-l’invio del rapporto di gestione prima della sua pubblicazione;
-
-g.
-
-l’invio di comunicati stampa.
-
-2 L’invio delle decisioni di cui al capoverso 1 lettera c avviene prima della loro
-
-pubblicazione in Internet; se del caso deve essere fissato un periodo di attesa.
-3 L’invio delle decisioni di cui al capoverso 1 lettera d avviene, di regola, con-
-
-temporaneamente alla spedizione delle decisioni alle parti e mediante fissazione di
-un periodo di attesa.
-Art. 10
-
-Periodo di attesa
-
-1 Il Tribunale può prevedere un periodo di attesa per la cronaca giudiziaria.
-2 Il periodo di attesa per le sentenze termina, di regola, alle ore 12 del settimo giorno
-successivo all’invio alle parti; il giorno della spedizione non è computato.
-3 Il periodo di attesa decade se, prima che esso sia terminato, il pubblico ha già preso
-
-conoscenza del suo contenuto da un’altra fonte di informazione.
-Art. 11
-
-Sanzioni
-
-1 I giornalisti accreditati che violano colpevolmente il presente regolamento possono
-
-essere ammoniti.
-2 In casi gravi, l’accreditamento può essere revocato temporaneamente o definiti-
-
-vamente.
-
-3
-
-173.413.4
-
-Sezioni 5: Disposizione finale
-Art. 12
 Il presente regolamento entra in vigore il 1° gennaio 2012.
 
-4
-
-Autorità giudiziarie federali
+[^1]: RS 173.41
+[^2]: Nuovo testo giusta il n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013 (RU 2013 677).
+[^3]: Nuovo testo giusta il n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013 (RU 2013 677).
+[^4]: Nuovo testo giusta il n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013 (RU 2013 677).
+[^5]: Nuovo testo giusta il n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013 (RU 2013 677).
