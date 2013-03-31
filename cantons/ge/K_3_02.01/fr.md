@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/178729/fr"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/178731/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -29,7 +29,8 @@ En application de l'article 71 de la loi, sont soumis au présent règlement, en
 féminin) :
 a) les personnes qui exercent les professions médicales universitaires de médecin, dentiste, chiropraticien, pharmacien et vétérinaire au sens de la loi fédérale sur les
 professions médicales universitaires, du 23 juin 2006;(4)
-b) les autres professionnels de la santé :
+b) les personnes qui exercent les professions de la psychologie au sens de la loi fédérale sur les professions relevant du domaine de la psychologie, du 18 mars 2011; (10)
+c) les autres professionnels de la santé :
 – ambulanciers,
 – assistants dentaires,
 – assistants en médecine dentaire,
@@ -46,16 +47,15 @@ b) les autres professionnels de la santé :
 – infirmiers,
 – logopédistes,
 – opticiens,
-– optométristes,(8)
+– optométristes,
 – ostéopathes,
 – physiothérapeutes,
 – podologues,
 – préparateurs en pharmacie,
-– psychologues,
 – sages-femmes,
 – techniciens ambulanciers,
 – techniciens en radiologie médicale,
-– thérapeutes en psychomotricité.(4)
+– thérapeutes en psychomotricité.(10)
 Art. 2 Autorités compétentes
 1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées à la direction générale de la santé. Celle-ci les adresse pour préavis :
 a) au pharmacien cantonal pour les professions de pharmacien, d'assistant-pharmacien, de droguiste, d'opticien, d'optométriste et de préparateur en pharmacie; (8)
@@ -225,6 +225,63 @@ e) de prescrire des traitements de physiothérapie et de masso-kinésithérapie.
 a) d'exécuter un acte chirurgical;
 b) de prescrire des médicaments par ordonnance, à l'exception de ceux autorisés par le droit fédéral.
 
+Titre IIA(10) Exercice des professions de la psychologie
+Art. 24G(10) Droits
+1 Sous réserve des dispositions de la loi et de ses règlements, les psychologues inscrits ont le droit :
+a) de mener des actions de prévention;
+b) de procéder à des évaluations à l’aide de tests psychologiques;
+c) de traiter les états de souffrance et les troubles psychiques par des méthodes psychologiques.
+2 Les psychologues inscrits n’ont pas le droit :
+a) de formuler un diagnostic médical;
+b) de prescrire, d’administrer ou de remettre des médicaments.
+Art. 24H(10) Psychologues spécialisés en psychothérapie
+1 Toute personne qui veut exercer la profession de psychologue spécialisé en psychothérapie à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire,
+au choix :
+a) d’un master en psychologie;
+b) d’une licence en psychologie;
+c) d’un diplôme en psychologie;
+d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
+2 Elle doit également être titulaire, au choix :
+a) d’un titre postgrade fédéral en psychothérapie;
+b) d’un titre postgrade étranger en psychothérapie reconnu en vertu du droit fédéral.
+3 Toute personne qui veut exercer la profession de psychologue à titre dépendant, sous la responsabilité d’un psychologue visé à l’alinéa 1 ou d’un psychiatre, doit être titulaire, au
+choix :
+a) d’un master en psychologie;
+b) d’une licence en psychologie;
+c) d’un diplôme en psychologie;
+d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
+Art. 24I(10) Psychologues spécialisés en psychologie clinique
+1 Toute personne qui veut exercer la profession de psychologue spécialisé en psychologie clinique à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être
+titulaire, au choix :
+a) d’un master en psychologie;
+b) d’une licence en psychologie;
+c) d’un diplôme en psychologie;
+d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
+2 Elle doit également être titulaire, au choix :
+a) d’un titre postgrade fédéral en psychologie clinique;
+b) d’un titre postgrade étranger en psychologie clinique reconnu en vertu du droit fédéral.
+3 Toute personne qui veut exercer la psychologie clinique à titre dépendant, sous la responsabilité d’un psychologue visé à l’alinéa 1, doit être titulaire, au choix :
+a) d’un master en psychologie;
+b) d’une licence en psychologie;
+c) d’un diplôme en psychologie;
+d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
+Art. 24J (10) Psychologues spécialisés en neuropsychologie
+1 Toute personne qui veut exercer la profession de psychologue spécialisé en neuropsychologie à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être
+
+titulaire, au choix :
+a) d’un master en psychologie;
+b) d’une licence en psychologie;
+c) d’un diplôme en psychologie;
+d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
+2 Elle doit également être titulaire, au choix :
+a) d’un titre postgrade fédéral en neuropsychologie;
+d’un titre postgrade étranger en neuropsychologie reconnu en vertu du droit fédéral.
+3 Toute personne qui veut exercer la neuropsychologie à titre dépendant, sous la responsabilité d’un psychologue visé à l’alinéa 1, doit être titulaire, au choix :
+a) d’un master en psychologie;
+b) d’une licence en psychologie;
+c) d’un diplôme en psychologie;
+d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
+
 Titre III Exercice des autres professions de la santé
 Chapitre I Ambulanciers
 Art. 25 Titre
@@ -261,7 +318,6 @@ Art. 29A(5) Titre
 l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.
 3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 Art. 29B(4) Droits
-
 1 La profession d'assistant-médecin ne peut être exercée qu’à titre dépendant, sous la responsabilité d'un médecin inscrit au sens de l’article 18, alinéa 1, et dans des établissements
 de formation reconnus.
 2 Dans les limites de leurs compétences, les assistants-médecins sont soumis à toutes les obligations que la loi et le présent règlement imposent aux médecins.
@@ -294,6 +350,7 @@ b) d’établir des plans de traitements complexes;
 c) d’interpréter des ordonnances et des diagnostics médicaux complexes.
 
 Chapitre V Assistants en soins et santé communautaire
+
 Art. 34 Titre
 L’exercice de la profession d'assistant en soins et santé communautaire est réservé aux titulaires des certificats de capacité d'assistant en soins et santé communautaire délivrés par
 une école suisse ou d'un titre étranger tel que prévu dans l'ordonnance fédérale sur la formation professionnelle, du 19 novembre 2003, et reconnu par l’autorité fédérale compétente.
@@ -340,7 +397,6 @@ Chapitre IX Diététiciens
 Art. 43 Titre
 L’exercice de la profession de diététicien est réservé aux titulaires des diplômes de diététicien délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale compétente.
 Art. 44 Droits
-
 1 Les diététiciens inscrits ont le droit de prendre en charge d’un point de vue nutritionnel des individus ou des groupes et de contribuer ainsi à la prévention des maladies, à
 l’amélioration de l’état de santé et à l’éducation à la santé.
 2 En cas de prescription médicale, les diététiciens déterminent par leurs propres évaluations les méthodes et moyens de traitement.
@@ -372,6 +428,7 @@ une expérience professionnelle d'au moins 2 ans ou un médecin spécialiste dan
 Chapitre XII Hygiénistes dentaires
 Art. 51 Titre
 L’exercice de la profession d'hygiéniste dentaire est réservé aux titulaires d’un diplôme d'hygiéniste dentaire ES (école supérieure) délivré par une école suisse ou étrangère, reconnu
+
 par l’autorité fédérale compétente.
 Art. 52 Droits
 1 Un hygiéniste dentaire ne peut exercer sous sa propre responsabilité qu’après avoir effectué 2 ans de pratique à plein temps à titre dépendant sous la responsabilité d’un dentiste. (4)
@@ -422,7 +479,6 @@ Art. 59(4) Lieu de pratique
 Les logopédistes inscrits ont le droit de pratiquer leur profession à titre indépendant, ou dans le cabinet d’un médecin, ou dans une institution de santé au sens de l’article 100 de la loi.
 
 Chapitre XV(8) Opticiens et optométristes
-
 Art. 60 Titre
 1 L'exercice de la profession d'opticien est réservé :
 a) pour les opticiens du groupe a, aux titulaires du diplôme fédéral d'opticien ou d'un titre étranger reconnu par l'autorité fédérale;
@@ -494,44 +550,8 @@ Art. 70 Droits
 2 Les préparateurs en pharmacie ont le droit d'assister les pharmaciens dans l'exécution des ordonnances, la préparation et la remise des médicaments sous l'entière responsabilité de
 ces derniers.
 
-Chapitre XX Psychologues
-Art. 71 Titre
-1 L’exercice de la profession de psychologue est réservé aux titulaires des diplômes de psychologue délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale
-compétente et qui ont suivi une formation postgraduée reconnue en psychologie clinique, en neuropsychologie ou en psychothérapie.
-2 Une commission, désignée par la direction générale de la santé, définit les titres et formations jugés équivalents, ainsi que les formations postgraduées exigées pour les
-spécialisations visées à l'alinéa 1. Cette commission émet des préavis non contraignants à l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.(5)
-3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (5)
-Art. 72 Droits
-1 Sous réserve des dispositions de la loi et de ses règlements, les psychologues inscrits ont le droit :
-a) de mener des actions de prévention;
-b) de procéder à des évaluations à l’aide de tests psychologiques;
-c) de traiter les états de souffrance et les troubles psychiques par des méthodes psychologiques.
-2 Les psychologues inscrits n’ont pas le droit :
-a) de formuler un diagnostic médical;
-
-b) de prescrire, d’administrer ou de remettre des médicaments.
-Art. 73 Psychologues spécialisés en psychothérapie
-1 Les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent et en possession d'un diplôme en psychologie sont autorisés à exercer à
-titre dépendant la psychothérapie sous la responsabilité d’un psychologue spécialisé en psychothérapie inscrit, pour autant :
-a) qu’ils aient effectué un stage d'un an à mi-temps au minimum dans une institution reconnue dans le domaine de la santé;
-b) qu’ils soient inscrits à un cursus de formation spécialisée dans le domaine de la psychothérapie. (4)
-2 Sont autorisés à exercer à titre indépendant la psychothérapie les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de travail
-personnel ou d’expérience sur soi, de supervision et de pratique, telles que définies dans les directives de la direction générale de la santé.
-Art. 74 Psychologues spécialisés en psychologie clinique
-1 Les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent et en possession d'un diplôme en psychologie sont autorisés à exercer à
-titre dépendant la psychologie clinique sous la responsabilité d’un psychologue spécialisé en psychologie clinique inscrit, pour autant :
-a) qu’ils aient effectué un stage d'un an à mi-temps au minimum dans une institution reconnue fournissant des prestations dans le domaine de l'évaluation, de la prévention et des
-soins psychologiques;
-b) qu’ils soient inscrits à des modules de formation spécialisés en psychologie clinique. (4)
-2 Sont autorisés à exercer à titre indépendant la psychologie clinique les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de
-supervision et de pratique, telles que définies dans les directives de la direction générale de la santé.
-Art. 75 Psychologues spécialisés en neuropsychologie
-1 Les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent et en possession d'un diplôme en psychologie sont autorisés à exercer à
-titre dépendant la neuropsychologie sous la responsabilité d’un psychologue spécialisé en neuropsychologie inscrit, pour autant :
-a) qu’ils aient effectué un stage d'un an à mi-temps au minimum dans une institution reconnue dans le domaine de la neuropsychologie;
-b) qu’ils soient inscrits à une formation reconnue dans le domaine de la neuropsychologie. (4)
-2 Sont autorisés à exercer à titre indépendant la neuropsychologie les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de
-supervision et de pratique, telles que définies dans les directives de la direction générale de la santé.
+Chapitre XX(10)
+[Art. 71, 72, 73, 74, 75] (10)
 
 Chapitre XXI Sages-femmes
 Art. 76 Titre
@@ -579,6 +599,7 @@ Art. 80 Droits
 a) d’assurer la conduite du véhicule d’intervention sanitaire;
 b) d’assumer de façon autonome la prise en charge de patients en situation stable;
 c) d’intervenir dans la prise en charge de patients, planifiée et réputée non urgente (priorité 3).
+
 3 En situation complexe et/ou exceptionnelle, ils interviennent en position d’assistance à l’ambulancier diplômé et au médecin pour les soins préhospitaliers.
 4 Les techniciens ambulanciers inscrits sont formés aux mesures de suppléance des fonctions vitales et peuvent appliquer les mesures immédiates pour sauver des vies.
 Art. 81 Devoirs
@@ -596,9 +617,7 @@ Art. 83 Droits
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur diplôme, les techniciens en radiologie médicale inscrits ont le
 droit :
 a) de documenter et de procurer aux médecins les informations nécessaires pour établir un diagnostic (images, acquisition de données anatomophysiologiques diverses);
-b) de réaliser de manière autonome ou en collaboration avec le médecin, les examens et les traitements en radiologie médicale (radiodiagnostic, médecine nucléaire, radio-
-
-oncologie);
+b) de réaliser de manière autonome ou en collaboration avec le médecin, les examens et les traitements en radiologie médicale (radiodiagnostic, médecine nucléaire, radiooncologie);
 c) de participer à la prise en charge efficace du patient, en s’adaptant aux diverses situations (urgences, milieu stérile, pédiatrie, radioprotection, etc.) afin de réaliser les examens
 et les traitements dans les meilleures conditions possibles.
 
@@ -635,6 +654,15 @@ leur formation.
 2 Les opticiens du groupe b qui ont été autorisés par le Conseil d'Etat à procéder à l'examen subjectif de la vue avant le 1 er janvier 1984 demeurent au bénéfice de ce droit. (3)
 3 Les personnes porteuses des titres de pédicure ou de pédicure-podologue peuvent en faire usage durant une période transitoire de 10 ans à compter de l'entrée en vigueur du
 présent règlement.(3)
+Modification du 27 février 2013
+
+4 Les personnes qui, avant l’entrée en vigueur de la loi fédérale sur les professions relevant du domaine de la psychologie, du 18 mars 2011, n’avaient pas besoin d’autorisation en
+vertu du droit cantonal pour exercer la psychothérapie devront être titulaires d’une autorisation valable au plus tard 5 ans après l’entrée en vigueur de ladite loi fédérale, soit d’ici au
+31 mars 2018.(10)
+5 Les autorisations d’exercer la profession de psychologue-psychothérapeute, neuropsychologue, psychologue en psychologie clinique, à titre indépendant ou à titre dépendant qui ont
+été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur du présent règlement conservent leur validité.(10)
+6 Une commission, désignée par la direction générale de la santé, évalue les formations en vue de l’octroi du droit de pratiquer en neuropsychologie et en psychologie clinique
+jusqu’aux premières accréditations fédérales des titres postgrades. (10)
 
 RSG
 
@@ -662,9 +690,12 @@ a. : 3/1e, 4/3, 7, 42, chap. XXV du titre III, 85A, 85B, 85C, 85D, 89
 5. n. : 71/3; n.t. : 29A, 30, 38, 40, 71/2
 6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 7. n.t. : 31
-8. n.t. : 1/b, 2/1a, chap. XV du titre III, 61, 62;
-n. : 60/2
+8. n. : 60/2;
+n.t. : 1/b, 2/1a, chap. XV du titre III, 61, 62
 9. a. : chap. III du titre I, 12
+10. n. : (d. : 1/b >> 1/c) 1/b, titre IIA, 24G, 24H, 24I, 24J, 88/4, 88/5, 88/6;
+n.t. : 1/c;
+a. : chap. XX du titre III, 71, 72, 73, 74, 75
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
@@ -676,3 +707,4 @@ n. : 60/2
 12.10.2011 20.10.2011
 25.04.2012 02.05.2012
 12.12.2012 01.01.2013
+27.02.2013 01.04.2013
