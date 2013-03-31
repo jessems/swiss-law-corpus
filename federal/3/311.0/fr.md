@@ -5,15 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 lang: "fr"
-version: "2013-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130319-fr-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 311.0
 
 Code pénal suisse
-du 21 décembre 1937 (Etat le 19 mars 2013)
+du 21 décembre 1937 (Etat le 1er avril 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123, al. 1 et 3, de la Constitution1,2
@@ -8470,11 +8470,13 @@ du secret
 professionnel
 
 1. Les ecclésiastiques, avocats, défenseurs en justice, notaires,
-conseils en brevets, contrôleurs astreints au secret professionnel en
-vertu du code des obligations290, médecins, dentistes, pharmaciens,
-sages-femmes, ainsi que leurs auxiliaires, qui auront révélé un secret à
-eux confié en vertu de leur profession ou dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur plainte, punis d’une peine
-privative de liberté de trois ans au plus ou d’une peine pécuniaire. 291
+conseils en brevet, contrôleurs astreints au secret professionnel en
+vertu du code des obligations290, médecins, dentistes, chiropraticiens,
+pharmaciens, sages-femmes, psychologues, ainsi que leurs auxiliaires,
+qui auront révélé un secret à eux confié en vertu de leur profession ou
+dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur
+plainte, punis d’une peine privative de liberté de trois ans au plus ou
+d’une peine pécuniaire.291
 Seront punis de la même peine les étudiants qui auront révélé un secret
 dont ils avaient eu connaissance à l’occasion de leurs études.
 La révélation demeure punissable alors même que le détenteur du
@@ -8485,33 +8487,31 @@ par écrit.
 3. Demeurent réservées les dispositions de la législation fédérale et
 cantonale statuant une obligation de renseigner une autorité ou de
 témoigner en justice.
-Art. 321bis 292
 
+290
+291
+
+128
+
+RS 220
+Nouvelle teneur selon l’art. 48 ch. 1 de la LF du 18 mars 2011 sur les professions de la
+psychologie, en vigueur depuis le 1er avril 2013 (RO 2012 1929, 2013 915 975;
+FF 2009 6235).
+
+311.0
+
+Code pénal suisse
+
+Art. 321bis 292
 Secret
 professionnel
 en matière
 de recherche
 médicale
 
-290
-291
-
 1 Celui qui, sans droit, aura révélé un secret professionnel dont il a eu
 
 connaissance dans le cadre de son activité pour la recherche dans les
-
-RS 220
-Nouvelle teneur selon le ch. 4 de l'annexe à la loi du 20 mars 2009 sur les conseils en
-brevets, en vigueur depuis le 1er juil. 2011 (RO 2011 2259; FF 2008 327).
-292 Introduit par le ch. 4 de l’annexe à la LF du 19 juin 1992 sur le protection des données,
-en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
-
-128
-
-311.0
-
-Code pénal suisse
-
 domaines de la médecine ou de la santé publique sera puni en vertu de
 l’art. 321.
 2 Un secret professionnel peut être levé à des fins de recherche dans
@@ -8561,14 +8561,12 @@ d’une peine pécuniaire.
 2 De même, celui qui aura déterminé par la tromperie une personne
 
 astreinte au secret en vertu de l’al. 1 à violer ce secret sera puni d’une
-peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-3 La violation du secret postal ou du secret des télécommunications
 
-demeure punissable après que l’emploi ou la charge ont pris fin.
+292
 
-293
-
-Introduit par le ch. 2 de l’annexe à la loi du 30 avril 1997 sur les télécommunications, en
+Introduit par le ch. 4 de l’annexe à la LF du 19 juin 1992 sur le protection des données,
+en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
+293 Introduit par le ch. 2 de l’annexe à la loi du 30 avril 1997 sur les télécommunications, en
 vigueur depuis le 1er janv. 1998 (RO 1997 2187; FF 1996 III 1361).
 
 129
@@ -8577,6 +8575,10 @@ vigueur depuis le 1er janv. 1998 (RO 1997 2187; FF 1996 III 1361).
 
 Code pénal suisse
 
+peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+3 La violation du secret postal ou du secret des télécommunications
+
+demeure punissable après que l’emploi ou la charge ont pris fin.
 4 La violation du secret postal ou du secret des télécommunications
 
 n’est pas punissable en tant qu’elle est requise pour déterminer l’ayant
@@ -8618,13 +8620,11 @@ infraction
 297
 298
 299
-300
 
 130
 
 La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication constituant une infraction298 sera punie d’une peine privative de
-liberté de trois ans au plus ou d’une peine pécuniaire299 si, intentionnellement, elle ne s’est pas opposée à la publication. Si elle a agi par
-négligence, la peine sera l’amende.300
+liberté de trois ans au plus ou d’une peine pécuniaire299 si, intention-
 
 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998
 (RO 1998 852; FF 1996 IV 533).
@@ -8638,12 +8638,13 @@ Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002,
 vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Nouvelle du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en
 vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-Nouvelle teneur de la phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur
-depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
 Code pénal suisse
 
 311.0
+
+nellement, elle ne s’est pas opposée à la publication. Si elle a agi par
+négligence, la peine sera l’amende.300
 
 Titre 19301 Corruption
 Art. 322ter
@@ -8691,15 +8692,12 @@ d’un avantage
 
 Celui qui, en tant que membre d’une autorité judiciaire ou autre, en
 tant que fonctionnaire, en tant qu’expert, traducteur ou interprète
-commis par une autorité, ou en tant qu’arbitre, aura sollicité, se sera
-fait promettre ou aura accepté un avantage indu pour accomplir les
-devoirs de sa charge
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une
-peine pécuniaire.
 
-301
+300
 
-Introduit par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption),
+Nouvelle teneur de la phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur
+depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+301 Introduit par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption),
 en vigueur depuis le 1er mai 2000 (RO 2000 1121; FF 1999 5045).
 
 131
@@ -8708,6 +8706,11 @@ en vigueur depuis le 1er mai 2000 (RO 2000 1121; FF 1999 5045).
 
 Code pénal suisse
 
+commis par une autorité, ou en tant qu’arbitre, aura sollicité, se sera
+fait promettre ou aura accepté un avantage indu pour accomplir les
+devoirs de sa charge
+sera puni d’une peine privative de liberté de trois ans au plus ou d’une
+peine pécuniaire.
 Art. 322septies
 2. Corruption
 d’agents publics
