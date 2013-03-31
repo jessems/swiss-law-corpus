@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20120801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20120801-fr-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20130401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.011
 
 (OD-DFF)
-du 4 avril 2007 (Etat le 1er août 2012)
+du 4 avril 2007 (Etat le 1er avril 2013)
 
 Le Département fédéral des finances (DFF),
 vu les art. 3, al. 5, 8, al. 1, let. b, 73, al. 2, 74, al. 4, 97, al. 3, de la loi
@@ -756,9 +756,8 @@ Légumes, frais ou congelés:
 en franchise
 3.70 par kg
 
-Mise à jour selon le ch. III de l’O du DFF du 3 mars 2008 (RO 2008 693), le ch. I de l’O
-du 24 sept. 2010 (RO 2010 4277) et le ch. II de l’O du DFF du 25 fév. 2011, en vigueur
-depuis le 1er avril 2011 (RO 2011 1073).
+Mise à jour selon le ch. III de l’O du DFF du 3 mars 2008 (RO 2008 693), le ch. II de l’O
+du DFF du 25 fév. 2011 (RO 2011 1073) et le ch. I de l’O du DFF du 4 mars 2013, en vigueur depuis le 1er avril 2013 (RO 2013 811).
 
 631.011
 
@@ -871,7 +870,7 @@ Tabacs manufacturés:
 – cigarettes
 
 18.— par kg
-157. —par kg
+165. —par kg
 11
 
 631.011
@@ -888,8 +887,8 @@ Taux forfaitaire en francs
 – tabac à coupe fine (tabac pour cigarettes)
 – tabac coupé (tabac pour la pipe)
 
-69.— par kg
-14.— par kg
+77.— par kg
+16.— par kg
 
 18
 
