@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/176423/fr"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/176425/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -249,7 +249,7 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 1,5
 1 pers.
 
-16%
+18%
 
 2 pers.
 
@@ -261,25 +261,25 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 3,5
 
+20%
+
+22%
+
+22%
+
+28%
+
+18%
+
 18%
 
 20%
 
-20%
-
-26%
-
-16%
-
-16%
+22%
 
 18%
 
-20%
-
-16%
-
-16%
+18%
 
 3 pers.
 4 pers.
@@ -288,17 +288,17 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 4,5
 
+22%
+
+28%
+
 20%
 
-26%
+22%
 
 18%
 
-20%
-
-16%
-
-16%
+18%
 
 5 pers.
 etc.
@@ -313,37 +313,37 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 3 pers.
 
-20%
+22%
 
-26%
+28%
 
 4 pers.
 
-18%
-
 20%
 
-20%
+22%
 
-26%
+22%
+
+28%
 
 5 pers.
 
-16%
-
-16%
+18%
 
 18%
 
 20%
+
+22%
 
 7
 
 7,5
 
-20%
+22%
 
-26%
+28%
 
 etc.
 
@@ -351,7 +351,7 @@ etc.
 2 pers.
 
 etc.
-Lorsque le barème de sortie est atteint, le taux d’effort est de 26% dans tous les cas.(14)
+Lorsque le barème de sortie est atteint, le taux d’effort est de 28% dans tous les cas.(31)
 Dérogation au barème d’entrée
 
 2 Si, pour un logement déterminé, le bailleur apporte la preuve que, malgré des recherches diligentes, notamment par voie
@@ -366,20 +366,13 @@ Art. 9(15) Période de calcul du revenu déterminant
 tout changement dans la composition du groupe de personnes occupant le logement, survenant en cours de bail.
 3 En cours de bail, à défaut d'annonce de modification de situation par le locataire, le service compétent peut tenir compte
 des revenus pris en considération pour l'impôt des années précédentes.
-Pensions alimentaires
+4 (31)
 
-4 Sur demande adressée au service compétent, auquel le locataire doit présenter tous les justificatifs requis, les pensions
-
-alimentaires versées par le locataire peuvent être déduites du revenu (au sens de l'art. 31C de la loi).
 Rente AVS, AI ou prestations complémentaires(20)
 5 Sur demande adressée au service compétent, auquel le locataire doit présenter tous les justificatifs requis, lorsqu'un
+
 locataire accueille dans son logement une personne au bénéfice d'une rente AVS, AI ou de prestations
 complémentaires(20), celles-ci peuvent alors être déduites du revenu (au sens de l'art. 31C de la loi).
-Cas particuliers
-
-6 Le service compétent peut tenir compte de prestations non taxables dont bénéficie le locataire, pour apprécier sa capacité
-financière réelle.
-
 Art. 9A(15) Prise en compte de la fortune
 Définition
 
@@ -398,14 +391,12 @@ dans un immeuble soumis à la loi.
 
 signature du bail une déclaration écrite :
 a) autorisant l’administration fiscale à communiquer en tout temps aux services compétents le montant de leur revenu
-
 et de leur fortune tels qu’ils ressortent du dossier fiscal;
 b) certifiant qu’ils ne sont titulaires d’aucun bail pour un logement situé dans le canton, autre que celui de leur domicile
 principal.(14)
-
 3 Lorsqu’un locataire, après en avoir été dûment requis, refuse ou omet de justifier qu’il remplit l’une ou l’autre des
-
 conditions, celle-ci est réputée n’être pas remplie et le bail peut être résilié.
+
 4 Lorsque le nombre d’habitants du logement n’est pas justifié par le locataire, les conditions de la sous-occupation sont
 
 réputées remplies.
@@ -477,12 +468,13 @@ Art. 20A(10) Mise en location
 1 Lors de la première mise en location des logements d’un immeuble de la catégorie 4 HM, les 60% des locataires doivent
 pouvoir bénéficier au moins de la moitié du montant maximum de la subvention personnalisée.
 2 En cas de relocation, la priorité est donnée à des locataires pouvant bénéficier au moins de la moitié du montant
-maximum de la subvention personnalisée lorsque le pourcentage visé à l’alinéa 1 n’est plus atteint.
 
+maximum de la subvention personnalisée lorsque le pourcentage visé à l’alinéa 1 n’est plus atteint.
 3 Il ne peut être versé de subvention personnalisée aux locataires ne répondant pas aux conditions du chapitre II du présent
 règlement.
 
 Art. 20B(10) Montant de la subvention personnalisée
+
 1 (14)
 2 La subvention personnalisée n’est pas versée lorsque son montant annuel n’atteint pas 300 F par pièce.(29)
 Art. 20C(10) Décision
@@ -534,19 +526,20 @@ Art. 20K(10) Dispositions générales applicables
 Pour le surplus, les dispositions de la section 1 sont applicables.
 
 Section 5(10) Allocation de logement
-Art. 21(14) Taux d’effort pour l’allocation
+Art. 21(31) Taux d’effort pour l’allocation
 1 Le loyer représente une charge manifestement trop lourde au sens de l’article 39A de la loi, lorsque le taux d’effort effectif
 du groupe de personnes occupant le logement est supérieur de plus de 30% aux taux d’effort fixés à l’article 30 de la loi,
 soit :
 a) pour une occupation d’une pièce de plus que le nombre de personnes
 
-23,4%
+26,0%
 
 b) pour une occupation supérieure à celle fixée à la lettre a
 
-20,8%
+23,4%
 
-c) pour une occupation inférieure à celle fixée à la lettre a, sans qu’il y ait sous-occupation 26,0%
+c) pour une occupation inférieure à celle fixée à la lettre a, sans qu’il y ait sous-occupation 28,6%
+
 Tableau des taux d’effort pour l’allocation
 
 2 En application de l’alinéa 1, les taux d’effort sont les suivants :
@@ -554,6 +547,9 @@ Nombre de personnes occupant le logement
 
 Grandeur du logement en nombre de pièces
 1,5
+
+1 pers.
+2 pers.
 
 2
 
@@ -565,33 +561,18 @@ Grandeur du logement en nombre de pièces
 
 4
 
+23,4% 26,0% 28,6% 28,6%
+23,4% 23,4% 26,0% 28,6% 28,6%
+
 4,5
-
-1 pers.
-
-20,8% 23,4%
-
-2 pers.
-
-26%
-
-26%
-
-20,8% 20,8% 23,4%
 
 3 pers.
 
-26%
-
-26%
-
-20,8% 20,8% 23,4%
+23,4% 23,4% 26,0% 28,6%
 
 4 pers.
 
-26%
-
-20,8% 20,8%
+23,4% 23,4%
 
 5 pers.
 etc.
@@ -601,10 +582,6 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 5,5
 
 6
-
-26%
-
-26%
 
 6,5
 
@@ -616,15 +593,15 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 2 pers.
 3 pers.
 
-26%
+28,6%
 
 4 pers.
 
-23,4%
+26,0% 28,6% 28,6%
 
 5 pers.
 
-20,8% 20,8% 23,4% 26% 26%
+23,4% 23,4% 26,0% 28,6% 28,6%
 
 etc.
 Art. 21A(15) Limite de fortune
@@ -646,17 +623,13 @@ a) qui, après en avoir été requis, ne justifient pas qu’un échange avec un
 sans inconvénients majeurs pour eux;
 b) qui ne respectent pas les conditions d’occupation du logement telles que fixées à l’article 31B de la loi, notamment
 ne respectent pas le taux d’occupation de leur logement fixé à l’article 7, alinéa 2, du présent règlement (sousoccupation) ou qui sous-louent tout ou partie de leur logement (conformément à l’article 5, alinéa 3);
-c) qui peuvent bénéficier ou bénéficient des prestations cantonales complémentaires à l'AVS/AI, prévues au titre II de la
-loi sur les prestations complémentaires cantonales, du 25 octobre 1968;(30)
-d) qui peuvent bénéficier ou bénéficient de l’aide prévue par la loi sur les prestations fédérales complémentaires à
-
-l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 14 octobre 1965;(16)
+c) (31)
+d) (31)
 e) qui peuvent bénéficier ou bénéficient d’une autre forme d’allocation personnalisée ou d’un loyer fixé en fonction de
 leur revenu. Demeurent exceptés les locataires d’immeubles soumis à la loi, qui bénéficient d’abaissements
 supplémentaires accordés en vertu de la loi fédérale encourageant la construction et l’accession à la propriété de
-logements, du 4 octobre 1974;(2)
+logements, du 4 octobre 1974.(2)
 
-f) dont le taux d’effort est manifestement insolite, eu égard à leur situation financière.
 2 Les locataires doivent en outre remplir les conditions énumérées à l’article 6, alinéa 1, lettres b à e.
 Art. 23 Dérogation
 
@@ -664,7 +637,7 @@ Sous-occupation consécutive à un décès
 
 1 Le bénéficiaire d’une allocation de logement, en sous-occupation, au sens de la loi, à la suite du décès d’un occupant du
 logement, conserve son droit à l’allocation jusqu’au terme de la période d’application suivant le décès.
-2 Le taux d’effort pour l’allocation tel que défini à l’article 21 est alors fixé à 33,8%.(14)
+2 Le taux d’effort pour l’allocation tel que défini à l’article 21 est alors fixé à 36,4%.(31)
 
 Art. 24(15) Montant de l’allocation
 1 Le montant de l'allocation correspond à la différence entre le loyer effectif et le loyer théorique pour l'allocation, selon les
@@ -766,21 +739,20 @@ Le service compétent peut requérir du locataire la restitution de surtaxes imp
 dans un délai de 5 ans.
 
 Section 7(15) Prêts à terme consentis aux coopérateurs
-Art. 34D(15) Taux d'effort pour les prêts à terme consentis aux coopérateurs
-
+Art. 34D(31) Taux d'effort pour les prêts à terme consentis aux coopérateurs
 1 L'acquisition des parts sociales représente une charge manifestement trop lourde au sens de l'article 39E de la loi, lorsque
 
 le taux d'effort effectif du groupe de personnes désirant occuper le logement est supérieur de plus de 30% aux taux d'effort
 fixés à l'article 30 de la loi, soit :
-a) pour une occupation d'une pièce de plus que le nombre de personnes
+a) pour une occupation d’une pièce de plus que le nombre de personnes
 
-23,4%
+26,0%
 
 b) pour une occupation supérieure à celle fixée à la lettre a
 
-20,8%
+23,4%
 
-c) pour une occupation inférieure à celle fixée à la lettre a, sans qu'il y ait sous-occupation 26,0%
+c) pour une occupation inférieure à celle fixée à la lettre a, sans qu’il y ait sous-occupation 28,6%
 
 Tableau des taux d’effort pour les prêts à terme consentis aux coopérateurs
 
@@ -794,39 +766,29 @@ Grandeur du logement en nombre de pièces
 
 2
 
-20,8% 23,4%
-
-2 pers.
-
 2,5
 
 3
-
-26%
-
-26%
-
-20,8% 20,8% 23,4%
-
-3 pers.
 
 3,5
 
 4
 
-26%
+4,5
 
-26%
+23,4% 26,0% 28,6% 28,6%
 
-20,8% 20,8% 23,4%
+2 pers.
+
+23,4% 23,4% 26,0% 28,6% 28,6%
+
+3 pers.
+
+23,4% 23,4% 26,0% 28,6%
 
 4 pers.
 
-4,5
-
-26%
-
-20,8% 20,8%
+23,4% 23,4%
 
 5 pers.
 etc.
@@ -836,10 +798,6 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 5,5
 
 6
-
-26%
-
-26%
 
 6,5
 
@@ -851,15 +809,15 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 2 pers.
 3 pers.
 
-26%
+28,6%
 
 4 pers.
 
-23,4%
+26,0% 28,6% 28,6%
 
 5 pers.
 
-20,8% 20,8% 23,4% 26% 26%
+23,4% 23,4% 26,0% 28,6% 28,6%
 
 etc.
 Art. 34E(15) Limite de fortune
@@ -897,7 +855,6 @@ Conformément à l’article 39A de la loi, la section 4 du chapitre II est appl
 loi, sous réserve des dispositions qui suivent.
 Art. 36 Procédure de demande d’homologation des logements(13)
 1 Le locataire d’un immeuble non soumis à la loi doit joindre à sa demande d’allocation :
-
 a) une copie du bail et de ses annexes;
 b) tous documents indiquant le montant du loyer actuel;
 c) un descriptif sommaire du logement, comportant notamment le nombre de pièces et la surface de celui-ci;
@@ -905,6 +862,7 @@ d) tous les autres documents utiles, sur demande du service compétent.
 Visite du logement
 
 2 Le locataire doit laisser visiter le logement, sur simple demande du service compétent, qui effectue la visite.
+
 Art. 37(15) Décision d’homologation
 1 En cas d'homologation du logement, le service compétent procède à l'examen de la demande d'allocation, conformément
 à la section 4 du chapitre II.
@@ -974,13 +932,13 @@ c) les intérêts moratoires et frais de poursuite éventuels, jusqu’à concur
 Art. 49 Clauses obligatoires
 Il doit être stipulé dans la convention de cautionnement :
 a) que le créancier doit veiller à la sauvegarde des intérêts de l’Etat, caution simple, comme s’il s’agissait de ses
-
 propres intérêts;
 b) que le créancier s’engage à aviser l’Etat de tout retard dans le paiement par le débiteur des intérêts et de
 l’amortissement;
 c) qu’aucune modification aux conditions de la convention de prêt hypothécaire ne peut intervenir sans l’assentiment
 préalable de l’Etat et qu’en cas de transfert de propriété de l’immeuble hypothéqué, l’Etat et le créancier doivent
 préalablement donner leur accord, le tout à peine d’exigibilité du prêt;
+
 d) que l’Etat ne peut être recherché qu’après la réalisation du gage par le créancier et toutes poursuites exercées
 préalablement contre le débiteur même si le débiteur a été déclaré en faillite ou a obtenu un sursis concordataire;
 e) que l’Etat n’est tenu, dans la limite du montant total maximum, que des sommes effectivement dues en capital,
@@ -1049,7 +1007,6 @@ Entretien
 
 a) l’obligation faite au propriétaire de maintenir l’immeuble en bon état d’entretien et de constituer les réserves pour
 frais d’entretien prévues à l’article 3, alinéa 5;
-
 Baux
 
 b) la défense qui lui est faite de louer des appartements, studios, chambres individuelles et locaux à des conditions
@@ -1133,11 +1090,12 @@ bénéficiaire sous réserve d’un réexamen de ses conditions.
 Caducité
 
 3 L’accord de principe devient de plein droit et sans avertissement caduc à son échéance ou en cas de violation de ses
-
 conditions ou des dispositions légales et réglementaires.
+
 Art. 70 Nature
 L’accord de principe est strictement personnel et incessible.
 Art. 71 Examen intermédiaire
+
 L’Etat peut faire examiner par un ou plusieurs agents ou mandataires de son choix, pendant la durée de l’accord de principe,
 le développement des travaux de construction et d’équipement.
 Art. 72 Cautionnement des crédits de construction – Naissance
@@ -1216,7 +1174,6 @@ Reste réservée la modification de l’état locatif visée à l’article 42 d
 Art. 79 Octroi des prestations
 1 La subvention, l'exonération fiscale de l'impôt immobilier complémentaire et le taux d'imposition réduit prennent naissance
 dans les termes et délais fixés par la décision définitive du département.(25)
-
 2 Les prêts consentis par l’Etat sont versés au requérant contre remise de garanties hypothécaires.
 3 Le cautionnement de l’Etat devient effectif dès la signature de la convention de cautionnement.
 
@@ -1293,11 +1250,11 @@ c) le règlement concernant les comptes de chauffage et d’eau chaude, du 29 ma
 Art. 87 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er octobre 1992.
-
 Art. 88 Dispositions transitoires
 Le présent règlement est applicable aux immeubles admis au bénéfice de la loi du 28 juin 1974 ainsi que l’une des lois
 abrogées en application de l’article 33 de ladite loi, sous réserve des dispositions particulières fixées par le Conseil d’Etat pour
 chacun de ces immeubles.
+
 Art. 89(13) Dispositions transitoires de la modification du 20 décembre 2000 portant sur les conditions relatives
 aux locataires
 1 Pour les locataires bénéficiant le 31 mars 2001 d’une surtaxe réduite en application des dispositions des articles 13 et 20,
@@ -1341,6 +1298,21 @@ Modification du 27 septembre 2004
 Pour les personnes au bénéfice d’une décision d’octroi d’allocation de logement ayant pris effet avant le 1er décembre 2004,
 l’ancien article 24, alinéa 2, dans sa teneur du 6 novembre 2002, s’applique jusqu’au 31 mars 2005, avec un montant
 annuel maximum de l’allocation de logement de 1 200 F.
+Art. 91(32) Dispositions transitoires relatives à la subvention personnalisée HM et à l'allocation de logement –
+Exceptions aux articles 23B, alinéa 4, et 39A, alinéa 4, de la loi
+Modification du 5 février 2014
+
+1 Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l'assurance-
+
+vieillesse, survivants et invalidité est, sur demande, possible jusqu'au 31 mars 2016 pour les locataires ayant pris à bail un
+appartement entre le 19 mai 2005 et le 1er avril 2013, et étant au bénéfice de prestations complémentaires fédérales et
+
+cantonales à l'assurance-vieillesse, survivants et invalidité lors de la conclusion du bail ainsi qu'au 31 mars 2013.
+2 Le cumul entre l'allocation de logement et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse,
+survivants et invalidité est, sur demande, possible jusqu'au 31 mars 2016 pour les locataires ayant pris à bail un
+appartement proposé par l'office du logement entre le 19 mai 2005 et le 1er avril 2013, et étant au bénéfice de prestations
+complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité ne couvrant pas l'intégralité de leur
+loyer lors de la conclusion du bail.
 Annexes :
 Annexe
 1
@@ -3073,3 +3045,16 @@ n.t. : 50/2, 55/a, 56/2, 57, 61/e, 78/1, 78/2, 79/1, 79/4, 80/3, 81/1, 82/3
 27.06.2012
 
 01.11.2012
+
+31. n.t. : 8/1, 21, 23/2, 34D;
+a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
+
+13.03.2013
+
+01.04.2013
+
+32. n. : 91
+
+05.02.2014
+
+01.04.2013
