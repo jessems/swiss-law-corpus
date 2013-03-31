@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/130455/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/130461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Erlasse.
 kommunalen Erlasse.
 3 Als ausführende Verfügungen gelten alle andern Gesetzesanwendungen.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 1
 
@@ -141,7 +141,7 @@ lagen und die Ziele der räumlichen Entwicklung ihres Gebietes und
 behandeln die Vorlagen zu den regionalen Richtplänen aufgrund von
 Initiativen, von Anträgen ihres Vorstandes oder von Aufträgen der
 zuständigen Direktion31.
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 3
 
@@ -228,7 +228,7 @@ b. Verkehrsplan,
 c. Versorgungsplan,
 d. Plan der öffentlichen Bauten und Anlagen.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 5
 
@@ -322,7 +322,7 @@ e. das Gesundheitswesen,
 f. die Erholung und den Sport.
 §§ 27−29.23
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 7
 
@@ -405,7 +405,7 @@ Staat heimzuschlagen.
 2 Beiden Parteien steht dabei das Ausdehnungsrecht nach dem
 Gesetz betreffend die Abtretung von Privatrechten8 zu.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 9
 
@@ -490,7 +490,7 @@ nicht von Waldareal erfasste Gemeindebann rechtsverbindlich in Bauzonen, Erholun
 3 Ferner können ergänzende Landwirtschaftszonen, namentlich im
 Siedlungsgebiet, festgesetzt werden.24
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 11
 
@@ -581,7 +581,7 @@ sowie die Stellung und die Höhenlage der Bauten sonst näher ordnen.
 Nutzungsziffern sind nur zulässig, soweit sie dem Zonenzweck nicht
 zuwiderlaufen.25
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 13
 
@@ -668,7 +668,7 @@ auszuscheiden, die für die Erholung der Bevölkerung nötig sind.
 die ein Natur- und Heimatschutzobjekt bewahren oder der Trennung
 und Gliederung der Bauzonen dienen.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 15
 
@@ -745,7 +745,7 @@ tet sein.
 2 Bei der Beurteilung sind insbesondere folgende Merkmale zu beachten: Beziehung zum Ortsbild sowie zur baulichen und landschaftlichen Umgebung; kubische Gliederung und architektonischer Ausdruck
 der Gebäude; Lage, Zweckbestimmung, Umfang und Gestaltung der
 Freiflächen; Wohnlichkeit und Wohnhygiene; Versorgungs- und Entsorgungslösung; Art und Grad der Ausrüstung.25
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 17
 
@@ -835,7 +835,7 @@ Gebrauch macht, noch entsprechende ernsthafte Bestrebungen nachgewiesen werden.
 Gebiete Zahl, Lage, äussere Abmessungen sowie die Nutzweise und
 Zweckbestimmung der Bauten bindend festgelegt. Dabei darf von den
 Bestimmungen über die Regelbauweise und von den kantonalen Mindestabständen abgewichen werden.
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 19
 
@@ -928,7 +928,7 @@ der massgebenden Etappe hin möglich wird.
 2 Bei Säumigkeit der zuständigen Planungsträger trifft die Baudirektion an deren Stelle die erforderlichen Massnahmen, wenn betroffene
 Grundeigentümer für sämtliche Kosten Vorschuss leisten. Nach Abschluss der Bauarbeiten haben die zuständigen Planungsträger die Kosten zurückzuerstatten.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 21
 
@@ -1011,7 +1011,7 @@ sichernden Nebenbestimmungen zur baurechtlichen Bewilligung ausgeschlossen wird,
 § 102. Für die mit den Baulinien verbundenen Eigentumsbeschrän- III. Entschädikungen ist eine Entschädigung nur geschuldet, wenn sie eine materielle gungspflicht
 Enteignung bewirken.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 23
 
@@ -1095,7 +1095,7 @@ Entschädigung
 Gemeinderat zuständig.
 2 Im Übrigen gelten für das Festsetzungs- und Genehmigungsverfahren sinngemäss die entsprechenden Vorschriften über die Bauund Niveaulinien.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 25
 
@@ -1187,7 +1187,7 @@ und enthält die dafür nötigen Anordnungen.
 2 Erfordern die Umstände keine umfassende Regelung, beschränkt
 sich der Quartierplan auf die nötigen Teilmassnahmen.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 27
 
@@ -1270,7 +1270,7 @@ Grundeigentümern, im amtlichen Verfahren vom Gemeinderat aufgestellt.
 § 137. 1 Die Bewertung des Landes erfolgt in der Regel nach A. Bewertungsmethode
 Flächen unter Berücksichtigung der Wertunterschiede.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 29
 
@@ -1353,7 +1353,7 @@ Gemeinwesen
 dem entsprechenden Werkträger zugeteilt.
 I. Verkehrsund Versorgungsflächen
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 31
 
@@ -1433,7 +1433,7 @@ wurf des Quartierplans erstellt.
 I. Erster
 Entwurf
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 33
 
@@ -1529,7 +1529,7 @@ für die Planausarbeitung gebunden. Der von ihnen aufgestellte Quartierplan beda
 ist auch deren Zustimmung nötig.
 4 Auf Begehren eines Beteiligten oder nach Ablauf einer angesetzten Frist führt der Gemeinderat das Verfahren unter Berücksichtigung
 der Vorarbeiten fort.
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 35
 
@@ -1623,7 +1623,7 @@ Baukosten von den Gesuchstellern vorgeschossen worden sind. Die
 Eigentümer überbauter Grundstücke sind für die entsprechende Fläche
 zur sofortigen Beteiligung an den Kosten verpflichtet.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 37
 
@@ -1712,7 +1712,7 @@ angemessene Abschlagszahlungen verlangen.
 3 Die Schlussabrechnung ist schriftlich mitzuteilen.
 4 Schuldner ist der jeweilige Eigentümer des Grundstücks.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 39
 
@@ -1803,7 +1803,7 @@ gelten die Bestimmungen über den Gestaltungsplan und über den amtlichen Quarti
 oder durch den Gemeinderat von Amtes wegen eingeleitet.
 § 191. 1 Die Gesamterneuerung bezweckt eine Neuüberbauung C. Gegenstand
 des erfassten Gebiets; sie kann nur angeordnet werden, wenn eine Teilerneuerung keine günstige Gesamtwirkung erwarten lässt.
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 41
 
@@ -1893,7 +1893,7 @@ werden, an der der Heimschlagende beteiligt ist.
 auf eine Auseinandersetzung über die Heimschlagsentschädigung in
 die Rechtsstellung des Heimschlagenden ein.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 43
 
@@ -1978,7 +1978,7 @@ wird.
 fahren und mit gleichen Rechtswirkungen auch ohne Inventarisierung Inventar
 angeordnet werden.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 45
 
@@ -2059,7 +2059,7 @@ Natur- und Heimatschutzes im Rahmen des Budgets.
 3 In besonderen Fällen kann der Regierungsrat Gemeinden zusätzlich Subventionen bis zu 30% der beitragsberechtigten Ausgaben
 gewähren.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 47
 
@@ -2150,7 +2150,7 @@ tungen und Betriebsflächen darf nicht in einer nach den Umständen
 übermässigen Weise auf die Umwelt eingewirkt werden.
 3 Schärfere oder mildere planungsrechtliche Vorschriften, insbesondere für industrielle und gewerbliche Betriebe, bleiben vorbehalten.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 49
 
@@ -2252,7 +2252,7 @@ liche Baureife nur noch geltend gemacht werden, soweit die rechtzeitig
 erlassene Festlegung wegen Rechtsmitteln noch nicht in Kraft gesetzt
 werden kann.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 51
 
@@ -2306,6 +2306,8 @@ Planungs- und Baugesetz
 Bewilligung verlangt werden, dass vorhandene Bäume bestehen bleiben, neue Bäume und Sträucher gepflanzt sowie Vorgärten und andere
 geeignete Teile des Gebäudeumschwungs als Grünfläche erhalten oder
 hergerichtet werden.25
+4 Sorgfältig in Dach- und Fassadenfläche integrierte Solaranlagen
+werden bewilligt, sofern nicht überwiegende öffentliche Interessen entgegenstehen.46
 
 § 239. 1 Bauten und Anlagen müssen nach Fundation, Konstruk- C. Sonstige
 tion und Material den anerkannten Regeln der Baukunde entspre- Beschaffenheit
@@ -2332,11 +2334,8 @@ Vorkehren zur Gewährleistung der Verkehrssicherheit angeordnet
 werden.
 3 Verkehrserschliessungen im Bereich wichtiger öffentlicher Strassen haben nach Möglichkeit rückwärtig oder durch Zusammenfassung
 mehrerer Ausfahrten zu erfolgen.
-§ 241. 1 Bei Strassen für den grossen Durchgangsverkehr kann der II. DurchgangsRegierungsrat, in den Städten Zürich und Winterthur für städtische strassen
-im Besonderen
-Strassen der Stadtrat, den seitlichen Zutritt allgemein untersagen.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 53
 
@@ -2344,6 +2343,12 @@ Strassen der Stadtrat, den seitlichen Zutritt allgemein untersagen.
 
 Planungs- und Baugesetz
 
+II. Durchgangsstrassen
+im Besonderen
+
+§ 241. 1 Bei Strassen für den grossen Durchgangsverkehr kann der
+Regierungsrat, in den Städten Zürich und Winterthur für städtische
+Strassen der Stadtrat, den seitlichen Zutritt allgemein untersagen.
 2 Das anordnende Gemeinwesen hat eine für die Grundstücknutzung unerlässliche Ersatzzufahrt zu schaffen, die in ihrer Benützbarkeit der bisherigen Zufahrt, jedoch höchstens der erlaubten Grundstücknutzung entsprechen muss; es steht ihm zu diesem Zweck das
 Enteignungsrecht zu.
 
@@ -2416,7 +2421,7 @@ die mutmasslichen Einnahmen des Gemeinwesens.
 4 Streitigkeiten über die Abgabepflicht werden im Verfahren nach
 dem Gesetz betreffend die Abtretung von Privatrechten8 entschieden.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 55
 
@@ -2483,21 +2488,19 @@ welche Dachformen gestattet sind und welche andern Regeln über die
 Erscheinung der Gebäude beachtet werden müssen.
 § 253. Die Vorschriften über die Nutzweise bestimmen, welchem Nutzweise
 Zweck Bauten dienen dürfen oder müssen.
+§ 253 a.46 1 An bestehenden Gebäuden dürfen Aussenwärmedäm- Aussenwärmemungen bis zu 35 cm Dicke unbesehen rechtlicher Abstandsvorschrif- dämmung
+ten, Längenmasse und Höhenmasse angebracht werden. Entgegenstehende überwiegende öffentliche Interessen bleiben vorbehalten.
+2 Bei der Berechnung der Baumassen-, Überbauungs- und Freiflächenziffer ist eine nachträglich angebrachte Aussenwärmedämmung
+unbeachtlich.
+3 Soweit mit einer nachträglich angebrachten Aussenwärmedämmung die Abstandsvorschriften unterschritten worden sind, wird dies
+bei der rechtlichen Beurteilung einer Baute oder Anlage auf dem
+Nachbargrundstück nicht berücksichtigt.
 
 II. Die Nutzungsziffern
 § 254. 1 Ausnützungsziffer, Überbauungsziffer und Freiflächen- A. Grundziffer geben das Verhältnis der anrechenbaren Fläche zur massgeb- ordnung
 lichen Grundfläche wieder.
-2 Die Baumassenziffer bestimmt, wie viele Kubikmeter anrechenbaren Raums auf den Quadratmeter Grundfläche entfallen dürfen.
-§ 255. 1 Für die Ausnützungsziffer anrechenbar sind alle dem Woh- B. Anrechennen, Arbeiten oder sonst dem dauernden Aufenthalt dienenden oder bare Flächen
-anrechenhiefür verwendbaren Räume in Vollgeschossen unter Einschluss der und
-barer Raum
-dazugehörigen Erschliessungsflächen und Sanitärräume samt inneren I. AusnützungsTrennwänden.25
-ziffer
-2 Entsprechende Flächen in Dach- und Untergeschossen sind anrechenbar, soweit sie je Geschoss die Fläche überschreiten, die sich bei
-gleichmässiger Aufteilung der gesamten zulässigen Ausnützung auf die
-zulässige Vollgeschosszahl ergäbe.25
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 57
 
@@ -2505,6 +2508,19 @@ zulässige Vollgeschosszahl ergäbe.25
 
 Planungs- und Baugesetz
 
+2 Die Baumassenziffer bestimmt, wie viele Kubikmeter anrechenbaren Raums auf den Quadratmeter Grundfläche entfallen dürfen.
+
+B. Anrechenbare Flächen
+und anrechenbarer Raum
+I. Ausnützungsziffer
+
+§ 255. 1 Für die Ausnützungsziffer anrechenbar sind alle dem Wohnen, Arbeiten oder sonst dem dauernden Aufenthalt dienenden oder
+hiefür verwendbaren Räume in Vollgeschossen unter Einschluss der
+dazugehörigen Erschliessungsflächen und Sanitärräume samt inneren
+Trennwänden.25
+2 Entsprechende Flächen in Dach- und Untergeschossen sind anrechenbar, soweit sie je Geschoss die Fläche überschreiten, die sich bei
+gleichmässiger Aufteilung der gesamten zulässigen Ausnützung auf die
+zulässige Vollgeschosszahl ergäbe.25
 3 Durch Verordnung können der Wohnlichkeit oder der Arbeitsplatzgestaltung dienende Nebenräume als nicht anrechenbar erklärt
 werden.
 
@@ -2516,6 +2532,7 @@ sich aus der senkrechten Projektion der grössten oberirdischen Gebäudeumfassun
 bis zu einer Tiefe von 1,5 m, oberirdische Vorsprünge wie Balkone bis
 zu einer Tiefe von 2 m, Erker und Laubengänge jedoch nur, soweit sie
 nicht mehr als ein Drittel der betreffenden Fassade messen.25
+3 Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.46
 
 III. Freiflächenziffer
 
@@ -2525,6 +2542,7 @@ Spiel- und Ruheplätze sowie Gärten anrechenbar.
 3 Durch Verordnung können sonst nicht anrechenbare Flächen, die
 dem Zweck der Freiflächenziffer entsprechen, als anrechenbar erklärt
 werden.
+4 Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.46
 
 IV. Baumassenziffer
 
@@ -2534,11 +2552,14 @@ Raum mit seinen Aussenmassen als anrechenbar.
 benützt werden oder sich innerhalb des Witterungsbereichs unter
 vorspringenden freitragenden Bauteilen befinden.
 
-C. Massgebliche
-Grundfläche
+58
 
-§ 259.25 1 Massgebliche Grundfläche ist die von der Baueingabe
-erfasste Fläche der baulich noch nicht ausgenützten Grundstücke oder
+Planungs- und Baugesetz
+
+700.1
+
+§ 259.25 1 Massgebliche Grundfläche ist die von der Baueingabe C. Massgebliche
+erfasste Fläche der baulich noch nicht ausgenützten Grundstücke oder Grundfläche
 Grundstückteile der Bauzone.
 2 Ausser Ansatz fallen Waldabstandsflächen, soweit sie mehr als
 15 m hinter der Waldabstandslinie liegen, Wald und offene Gewässer.
@@ -2546,18 +2567,9 @@ Grundstückteile der Bauzone.
 
 III. Die Abstände
 1. Gemeinsame Bestimmung
-Grenz- und
-Gebäudeabstand
-
-§ 260. 1 Der Grenzabstand bestimmt die nötige Entfernung zwischen Fassade und massgebender Grenzlinie, der Gebäudeabstand
+§ 260. 1 Der Grenzabstand bestimmt die nötige Entfernung zwi- Grenz- und
+schen Fassade und massgebender Grenzlinie, der Gebäudeabstand Gebäudeabstand
 diejenige zwischen zwei Gebäuden.
-
-58
-
-Planungs- und Baugesetz
-
-700.1
-
 2 Die Abstände der Bau- und Zonenordnung sind bei seitlich gegliederten Gebäuden für jeden Teil getrennt zu messen. Für Gebäudeteile,
 welche die für die Regelüberbauung zulässige Gebäudehöhe überschreiten, sind sie um das Mass der Mehrhöhe zu vergrössern.
 3 Einzelne Vorsprünge dürfen höchstens 2 m in den Abstandsbereich hineinragen, Erker, Balkone und dergleichen jedoch höchstens
@@ -2578,30 +2590,36 @@ Länge 2 m tief in den Abstandsbereich hineinragen.25
 das Forstpolizeirecht.25
 § 263.22
 
+1. 4. 13 - 80
+
 C. Gewässerabstand
-
-§ 264. 1 Der Abstand von Gebäuden gegenüber Verkehrsanlagen D. Abstand von
-wird in erster Linie durch die bestehenden oder voraussichtlich nöti- Verkehrsanlagen
-gen Verkehrsbaulinien bestimmt.
-I. Allgemein
-2 . . .23
-§ 265. 1 Fehlen Baulinien für öffentliche und private Strassen und II. Von Strassen
-Plätze sowie für öffentliche Wege und erscheint eine Festsetzung nicht im Besonderen
-nötig, so haben oberirdische Gebäude einen Abstand von 6 m gegen- 1. Bei fehlenden
-über Strassen und Plätzen und von 3,5 m gegenüber Wegen einzuhal- Baulinien
-ten, sofern die Bau- und Zonenordnung keine anderen Abstände vorschreibt.25
-2 . . .23
-3 Über den Abstand von Mauern, Einfriedigungen und Pflanzen
-erlässt der Regierungsrat Vorschriften. In den Städten Zürich und
-Winterthur liegt diese Zuständigkeit bei den Gemeinden.
-
-1. 1. 12 - 75
 
 59
 
 700.1
 
 Planungs- und Baugesetz
+
+D. Abstand von
+Verkehrsanlagen
+I. Allgemein
+
+§ 264. 1 Der Abstand von Gebäuden gegenüber Verkehrsanlagen
+wird in erster Linie durch die bestehenden oder voraussichtlich nötigen Verkehrsbaulinien bestimmt.
+2 . . .23
+
+II. Von Strassen
+im Besonderen
+1. Bei fehlenden
+Baulinien
+
+§ 265. 1 Fehlen Baulinien für öffentliche und private Strassen und
+Plätze sowie für öffentliche Wege und erscheint eine Festsetzung nicht
+nötig, so haben oberirdische Gebäude einen Abstand von 6 m gegenüber Strassen und Plätzen und von 3,5 m gegenüber Wegen einzuhalten, sofern die Bau- und Zonenordnung keine anderen Abstände vorschreibt.25
+2 . . .23
+3 Über den Abstand von Mauern, Einfriedigungen und Pflanzen
+erlässt der Regierungsrat Vorschriften. In den Städten Zürich und
+Winterthur liegt diese Zuständigkeit bei den Gemeinden.
 
 2. Vorplätze
 
@@ -2634,6 +2652,13 @@ Gebäude
 § 270. 1 Alle andern Gebäude dürfen, sofern nicht der Grenzbau
 vorgeschrieben oder erlaubt ist, die im Abstand von 3,5 m parallel zur
 Grenze verlaufende Linie nicht überschreiten.
+
+60
+
+Planungs- und Baugesetz
+
+700.1
+
 2 Der Abstand von 3,5 m gilt ohne Rücksicht auf Lage und Tiefe
 der beteiligten Grundstücke seitlich innerhalb von 20 m ab der Verkehrsbaulinie oder der sie ersetzenden Baubegrenzungslinie; ab 12 m
 über dem gewachsenen Boden vergrössert er sich weiter hinten und
@@ -2642,17 +2667,9 @@ rückwärtig um das Mass der Mehrhöhe, unter Vorbehalt der Bestimmungen für Ho
 Näherbaurecht begründet werden.24
 
 4. Gebäudeabstände
-A. Grundsatz
-
-§ 271. Der Abstand zwischen Gebäuden, die Grenzabstände einhalten müssen, hat ohne Rücksicht auf Grundstückgrenzen der Summe
+§ 271. Der Abstand zwischen Gebäuden, die Grenzabstände ein- A. Grundsatz
+halten müssen, hat ohne Rücksicht auf Grundstückgrenzen der Summe
 der beidseitig nötigen Grenzabstände zu entsprechen.
-
-60
-
-Planungs- und Baugesetz
-
-700.1
-
 § 272. Über den durch Verkehrsbaulinien oder sie ersetzenden B. Abstand über
 Baubegrenzungslinien gesicherten Raum wird kein Gebäudeabstand Verkehrsräume
 gemessen, ausser wenn eine Neubaute über die betreffende Linie
@@ -2669,21 +2686,7 @@ und dem kantonalrechtlichen Mindestgrenzabstand.
 Näherbaus selber einen grössern Grenzabstand werde einhalten müssen, oder wenn durch eine nachträgliche Grenzänderung ein vorher
 ausreichender Abstand ungenügend gemacht worden ist.
 
-IV. Geschosse, Gebäude- und Firsthöhen
-1. Geschosse
-§ 275. 1 Vollgeschosse sind horizontale Gebäudeabschnitte, die Begriffe
-über dem gewachsenen Boden und unter der Schnittlinie zwischen Fassade und Dachfläche liegen.
-2 Dachgeschosse sind horizontale Gebäudeabschnitte, die über der
-Schnittlinie zwischen Fassade und Dachfläche liegen. Gebäudeabschnitte
-mit einer Kniestockhöhe von höchstens 0,9 m, gemessen 0,4 m hinter
-der Fassade, gelten als Dachgeschosse. Bei vor dem 1. Juli 1978 bewilligten Gebäuden darf die bestehende Kniestockhöhe bis 1,3 m betragen.25
-3 Untergeschosse sind horizontale Gebäudeabschnitte, die ganz
-oder teilweise in den gewachsenen Boden hineinragen.
-§ 276.25 1 Als Geschosse zählen Vollgeschosse, Dach- und Unter- Anrechengeschosse mit Wohn-, Schlaf- oder Arbeitsräumen sowie andere Unter- barkeit
-geschosse, die mehrheitlich über dem gewachsenen Boden liegen.
-2 In allen Bauzonen können Vollgeschosse durch Dach- oder Untergeschosse ersetzt werden; zusammengerechnet dürfen sie jedoch
-die erlaubte Zahl der Vollgeschosse nicht überschreiten.
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 61
 
@@ -2691,6 +2694,24 @@ die erlaubte Zahl der Vollgeschosse nicht überschreiten.
 
 Planungs- und Baugesetz
 
+IV. Geschosse, Gebäude- und Firsthöhen
+1. Geschosse
+Begriffe
+
+§ 275. 1 Vollgeschosse sind horizontale Gebäudeabschnitte, die
+über dem gewachsenen Boden und unter der Schnittlinie zwischen Fassade und Dachfläche liegen.
+2 Dachgeschosse sind horizontale Gebäudeabschnitte, die über der
+Schnittlinie zwischen Fassade und Dachfläche liegen. Gebäudeabschnitte
+mit einer Kniestockhöhe von höchstens 0,9 m, gemessen 0,4 m hinter
+der Fassade, gelten als Dachgeschosse. Bei vor dem 1. Juli 1978 bewilligten Gebäuden darf die bestehende Kniestockhöhe bis 1,3 m betragen.25
+3 Untergeschosse sind horizontale Gebäudeabschnitte, die ganz
+oder teilweise in den gewachsenen Boden hineinragen.
+
+Anrechenbarkeit
+
+§ 276.25 1 Als Geschosse zählen Vollgeschosse, Dach- und Untergeschosse mit Wohn-, Schlaf- oder Arbeitsräumen sowie andere Untergeschosse, die mehrheitlich über dem gewachsenen Boden liegen.
+2 In allen Bauzonen können Vollgeschosse durch Dach- oder Untergeschosse ersetzt werden; zusammengerechnet dürfen sie jedoch
+die erlaubte Zahl der Vollgeschosse nicht überschreiten.
 § 277.23
 
 2. Gebäude- und Firsthöhen
@@ -2711,35 +2732,38 @@ ist für die Gebäudehöhe aufgrund der erlaubten Vollgeschosszahl mit
 einer Bruttogeschosshöhe von 3,3 m, in Zentrums- und Industriezonen
 von 4 m, und zusätzlich mit 1,5 m für die Erhebung des Erdgeschosses
 zu rechnen.25
-2 Die Gebäudehöhe aufgrund der Verkehrsbaulinien ergibt sich aus
-deren um einen Neuntel vergrösserten Abstand; sie kann um das Mass
-einer allfälligen Gebäuderückversetzung erhöht werden.
-3 Im Bereich unterschiedlicher Baulinienabstände ist bis auf eine
-Tiefe von 15 m der grössere Abstand massgebend.
-
-III. Messweise
-
-§ 280. 1 Die zulässige Gebäudehöhe wird von der jeweiligen
-Schnittlinie zwischen Fassade und Dachfläche auf den darunterliegenden gewachsenen Boden gemessen; durch einzelne, bis 1,5 m tiefe
-Rücksprünge bewirkte Mehrhöhen werden nicht beachtet.25
-2 Wenn Baulinien die Gebäudehöhe beeinflussen, wird diese auf
-die Niveaulinien gemessen.
-
-B. Firsthöhe
-
-§ 281.25 1 Der First eines Schrägdaches muss innerhalb von Ebenen liegen, die
-a. unter 45° an die Schnittlinie zwischen der Dachfläche und der zugehörigen Fassade angelegt werden,
-b. höchstens aber bis zu einer oberen Ebene ansteigen, die unter Vorbehalt abweichender Regelungen in der Bau- und Zonenordnung
-in 7 m Höhe parallel zur Verbindung zwischen den massgeblichen
-Schnittlinien verläuft.
-2 Ist eine Dachneigung steiler als 45°, ist die Gebäudehöhe auf die
-Ebene zu projizieren, die das Dach unter 45° berührt.
 
 62
 
 Planungs- und Baugesetz
 
 700.1
+
+2 Die Gebäudehöhe aufgrund der Verkehrsbaulinien ergibt sich aus
+deren um einen Neuntel vergrösserten Abstand; sie kann um das Mass
+einer allfälligen Gebäuderückversetzung erhöht werden.
+3 Im Bereich unterschiedlicher Baulinienabstände ist bis auf eine
+Tiefe von 15 m der grössere Abstand massgebend.
+
+§ 280. 1 Die zulässige Gebäudehöhe wird von der jeweiligen III. Messweise
+Schnittlinie zwischen Fassade und Dachfläche auf den darunterliegenden gewachsenen Boden gemessen; durch einzelne, bis 1,5 m tiefe
+Rücksprünge bewirkte Mehrhöhen werden nicht beachtet.25
+2 Wenn Baulinien die Gebäudehöhe beeinflussen, wird diese auf
+die Niveaulinien gemessen.
+3 Wird die Konstruktionsstärke der Wärmedämmung grösser als
+20 cm, so darf die zulässige Gebäudehöhe im entsprechenden Umfang,
+jedoch höchstens um 25 cm, überschritten werden.46
+§ 281.25 1 Der First eines Schrägdaches muss innerhalb von Ebe- B. Firsthöhe
+nen liegen, die
+a. unter 45° an die Schnittlinie zwischen der Dachfläche und der zugehörigen Fassade angelegt werden,
+b. höchstens aber bis zu einer oberen Ebene ansteigen, die unter Vorbehalt abweichender Regelungen in der Bau- und Zonenordnung
+in 7 m Höhe parallel zur Verbindung zwischen den massgeblichen
+Schnittlinien verläuft.
+2 Ist eine Dachneigung steiler als 45°, ist die Gebäudehöhe auf die
+Ebene zu projizieren, die das Dach unter 45° berührt.
+3 Wird die Konstruktionsstärke der Wärmedämmung grösser als
+20 cm, so darf die zulässige Firsthöhe im entsprechenden Umfang,
+jedoch höchstens um 25 cm, überschritten werden.46
 
 3. Hochhäuser
 § 282.25 Hochhäuser sind Gebäude mit einer Höhe von mehr als Begriff und
@@ -2749,35 +2773,8 @@ Planungs- und Baugesetz
 Überbauung ortsbaulich einen Gewinn bringen oder durch die Art
 und Zweckbestimmung des Gebäudes bedingt sein.
 2 Hochhäuser sind architektonisch besonders sorgfältig zu gestalten.
-3 Die Ausnützung darf nicht grösser als bei einer gewöhnlichen Überbauung sein; eine Ausnahme ist ausgeschlossen. Vorbehalten bleiben
-die Bestimmungen über Arealüberbauungen, Sonderbauvorschriften
-und Gestaltungspläne.
-4 Die Nachbarschaft darf nicht wesentlich beeinträchtigt werden,
-insbesondere nicht durch Schattenwurf in Wohnzonen oder gegenüber
-bewohnten Gebäuden.
-§ 285.29 Die baurechtliche Bewilligung bedarf der Genehmigung Genehmigung
-der Baudirektion.
 
-V. Die offene und die geschlossene Überbauung
-§ 286.25 1 Wo nichts anderes bestimmt ist, sind Gebäude in offener A. Grundordnung
-Überbauung zu erstellen.
-2 Die geschlossene Überbauung kann samt der dabei zulässigen
-Bautiefe und Gesamtlänge durch die Bau- und Zonenordnung, durch
-Sonderbauvorschriften und Gestaltungspläne, durch den Quartierplan
-oder durch den Baulinienplan vorgeschrieben oder erlaubt werden.
-§ 287. Der erlaubte Grenzbau setzt voraus,
-B. Grenzbau
-a. dass keine Verletzung kantonaler oder kommunaler Mindest- I. Voraus-25
-setzungen
-abstände eintritt;
-b. dass die nach der Bau- und Zonenordnung zulässige Bautiefe nicht
-überschritten wird, es sei denn, der betreffende Nachbar stimme
-schriftlich zu; ist nichts anderes bestimmt, beträgt die zustimmungsfreie Bautiefe in Zentrums- und Industriezonen 20 m, in den andern
-Zonen 14 m, im seitlichen Verhältnis gemessen ab Verkehrsbaulinie
-oder sie ersetzender Baubegrenzungslinie, im rückwärtigen unter
-Beachtung von lit. c;
-
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 63
 
@@ -2785,10 +2782,44 @@ Beachtung von lit. c;
 
 Planungs- und Baugesetz
 
+3 Die Ausnützung darf nicht grösser als bei einer gewöhnlichen Überbauung sein; eine Ausnahme ist ausgeschlossen. Vorbehalten bleiben
+die Bestimmungen über Arealüberbauungen, Sonderbauvorschriften
+und Gestaltungspläne.
+4 Die Nachbarschaft darf nicht wesentlich beeinträchtigt werden,
+insbesondere nicht durch Schattenwurf in Wohnzonen oder gegenüber
+bewohnten Gebäuden.
+
+Genehmigung
+
+§ 285.29 Die baurechtliche Bewilligung bedarf der Genehmigung
+der Baudirektion.
+
+V. Die offene und die geschlossene Überbauung
+A. Grundordnung
+
+§ 286.25 1 Wo nichts anderes bestimmt ist, sind Gebäude in offener
+Überbauung zu erstellen.
+2 Die geschlossene Überbauung kann samt der dabei zulässigen
+Bautiefe und Gesamtlänge durch die Bau- und Zonenordnung, durch
+Sonderbauvorschriften und Gestaltungspläne, durch den Quartierplan
+oder durch den Baulinienplan vorgeschrieben oder erlaubt werden.
+
+B. Grenzbau
+I. Voraussetzungen25
+
+§ 287. Der erlaubte Grenzbau setzt voraus,
+a. dass keine Verletzung kantonaler oder kommunaler Mindestabstände eintritt;
+b. dass die nach der Bau- und Zonenordnung zulässige Bautiefe nicht
+überschritten wird, es sei denn, der betreffende Nachbar stimme
+schriftlich zu; ist nichts anderes bestimmt, beträgt die zustimmungsfreie Bautiefe in Zentrums- und Industriezonen 20 m, in den andern
+Zonen 14 m, im seitlichen Verhältnis gemessen ab Verkehrsbaulinie
+oder sie ersetzender Baubegrenzungslinie, im rückwärtigen unter
+Beachtung von lit. c;
 c. dass beim rückwärtigen Grenzbau für den Nachbarn nach Lage,
 Beschaffenheit und Zonenzugehörigkeit seines Grundstücks der
 Anbau eines Hauptgebäudes möglich ist.
 § 288.23
+
 II. Öffnungen
 in Grenzfassaden25
 
@@ -2797,41 +2828,34 @@ Bewilligung der Baubehörde und der Zustimmung des Nachbarn.
 2 Der Nachbar kann mangels abweichender privatrechtlicher Regelung solche Öffnungen seinerseits verbauen, es sei denn, das bisherige
 Recht habe einen Anspruch auf deren Fortbestand gegeben.
 
-C. Brandmauern
-1. Baupflicht
-
-§ 290. 1 Werden Gebäude aneinandergebaut oder wird ein Gebäude an die Grenze gestellt, so ist eine Brandmauer zu errichten.
-2 Wo ein wirksamer Brandschutz es erfordert, sind Zwischenbrandmauern zu erstellen.
-3 Öffnungen in Brandmauern oder deren Weglassung in einzelnen
-Geschossen sind zulässig, wenn die Nutzungsart oder andere Verhältnisse es rechtfertigen und ein genügender Brandschutz gewährleistet
-bleibt.
-
-2. Nachbarliche
-Verträge
-
-§ 291. 1 Kommt zwischen Nachbarn kein privatrechtlicher Vertrag über die Erstellung einer gemeinsamen Brandmauer zustande, hat
-jeder auf eigenem Grund eine hinreichende Brandmauer zu errichten.
-2 Über eine gemeinsame Brandmauer darf mangels entgegenstehender privatrechtlicher Regelung jeder Beteiligte nach den anerkannten Regeln der Baukunde verfügen, insbesondere sie unterfangen, erhöhen, vertiefen oder verlängern, wenn dadurch die Zweckbestimmung
-der Mauer, Gebäude zu scheiden und zu sichern, nicht beeinträchtigt
-wird. Für das Verfahren gelten die Bestimmungen über die Inanspruchnahme von Nachbargrundstücken.
-
-VI. Weitere Bestimmungen über die Erscheinung von Gebäuden
-Dachaufbauten
-
-§ 292.25 Wo nichts anderes bestimmt ist, dürfen Dachaufbauten,
-ausgenommen Kamine, Anlagen zur Nutzung von Sonnenenergie und
-kleinere technisch bedingte Aufbauten, insgesamt nicht breiter als ein
-Drittel der betreffenden Fassadenlänge sein, sofern sie
-a. bei Schrägdächern über die tatsächliche Dachebene hinausragen,
-b. bei Flachdächern die für ein entsprechendes Schrägdach zulässigen
-Ebenen durchstossen.
-
 64
 
 Planungs- und Baugesetz
 
 700.1
 
+§ 290. 1 Werden Gebäude aneinandergebaut oder wird ein Ge- C. Brandmauern
+bäude an die Grenze gestellt, so ist eine Brandmauer zu errichten.
+2 Wo ein wirksamer Brandschutz es erfordert, sind Zwischenbrand- 1. Baupflicht
+mauern zu erstellen.
+3 Öffnungen in Brandmauern oder deren Weglassung in einzelnen
+Geschossen sind zulässig, wenn die Nutzungsart oder andere Verhältnisse es rechtfertigen und ein genügender Brandschutz gewährleistet
+bleibt.
+§ 291. 1 Kommt zwischen Nachbarn kein privatrechtlicher Ver- 2. Nachbarliche
+trag über die Erstellung einer gemeinsamen Brandmauer zustande, hat Verträge
+jeder auf eigenem Grund eine hinreichende Brandmauer zu errichten.
+2 Über eine gemeinsame Brandmauer darf mangels entgegenstehender privatrechtlicher Regelung jeder Beteiligte nach den anerkannten Regeln der Baukunde verfügen, insbesondere sie unterfangen, erhöhen, vertiefen oder verlängern, wenn dadurch die Zweckbestimmung
+der Mauer, Gebäude zu scheiden und zu sichern, nicht beeinträchtigt
+wird. Für das Verfahren gelten die Bestimmungen über die Inanspruchnahme von Nachbargrundstücken.
+
+VI. Weitere Bestimmungen über die Erscheinung von Gebäuden
+§ 292.25 Wo nichts anderes bestimmt ist, dürfen Dachaufbauten, Dachaufbauten
+ausgenommen Kamine, Anlagen zur Nutzung von Sonnenenergie und
+kleinere technisch bedingte Aufbauten, insgesamt nicht breiter als ein
+Drittel der betreffenden Fassadenlänge sein, sofern sie
+a. bei Schrägdächern über die tatsächliche Dachebene hinausragen,
+b. bei Flachdächern die für ein entsprechendes Schrägdach zulässigen
+Ebenen durchstossen.
 § 293. 1 Nicht anrechenbare Untergeschosse dürfen höchstens Untergeschosse
 1,5 m über dem gestalteten Boden in Erscheinung treten.20
 2 Von dieser Beschränkung ausgenommen sind Haus- und Kellerzugänge, Gartenausgänge sowie Ein- und Ausfahrten zu Einzel-, Doppel- oder Sammelgaragen.
@@ -2839,31 +2863,42 @@ Planungs- und Baugesetz
 4 Die Bau- und Zonenordnung kann die Freilegung von Untergeschossen näher regeln.24
 § 294.23
 
-D. Anforderungen an Gebäude und Räume
-I. Allgemeines
-§ 295.25 1 Werden Heizungen mit Brennstoffen betrieben, die Luft- Heizungen
-verschmutzungen bewirken, so sind die Überbauungen mit standortgerechten Heizzentralen auszurüsten, die auch Abwärme und Energie aus erneuerbaren Quellen nutzen können.
-2 Wenn eine öffentliche Fernwärmeversorgung lokale Abwärme
-oder erneuerbare Energien nutzt und die Wärme zu technisch und
-wirtschaftlich gleichwertigen Bedingungen wie aus konventionellen
-Anlagen anbietet, kann der Staat oder die Gemeinde Grundeigentümer verpflichten, ihr Gebäude innert angemessener Frist an das
-Leitungsnetz anzuschliessen und Durchleitungsrechte zu gewähren.27
-§ 296. Aufzüge, Rolltreppen und andere Beförderungsanlagen für BeförderungsPersonen und Waren müssen zweckgerecht sein; sie sind fachgemäss anlagen
-zu erstellen, zu betreiben, zu unterhalten und, wo die Sicherheit es verlangt, der technischen Entwicklung anzupassen.
-§ 297.25 In Wohnhäusern müssen ausreichende Nebenräume, wie Nebenräume
-Trockenräume und Einstellgelegenheiten für Vorräte, Hausrat und
-dergleichen, geschaffen werden.
-§ 298. Für Gebäude mit mehr als sechs anrechenbaren Geschos- Besondere
-sen kann der Regierungsrat hinsichtlich der Sicherheit der Bewohner Anforderungen
-und über die Ausrüstung strengere Bestimmungen erlassen.
-
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 65
 
 700.1
 
 Planungs- und Baugesetz
+
+D. Anforderungen an Gebäude und Räume
+I. Allgemeines
+Heizungen
+
+§ 295.25 1 Werden Heizungen mit Brennstoffen betrieben, die Luftverschmutzungen bewirken, so sind die Überbauungen mit standortgerechten Heizzentralen auszurüsten, die auch Abwärme und Energie aus erneuerbaren Quellen nutzen können.
+2 Wenn eine öffentliche Fernwärmeversorgung lokale Abwärme
+oder erneuerbare Energien nutzt und die Wärme zu technisch und
+wirtschaftlich gleichwertigen Bedingungen wie aus konventionellen
+Anlagen anbietet, kann der Staat oder die Gemeinde Grundeigentümer verpflichten, ihr Gebäude innert angemessener Frist an das
+Leitungsnetz anzuschliessen und Durchleitungsrechte zu gewähren.27
+
+Beförderungsanlagen
+
+§ 296. Aufzüge, Rolltreppen und andere Beförderungsanlagen für
+Personen und Waren müssen zweckgerecht sein; sie sind fachgemäss
+zu erstellen, zu betreiben, zu unterhalten und, wo die Sicherheit es verlangt, der technischen Entwicklung anzupassen.
+
+Nebenräume
+
+§ 297.25 In Wohnhäusern müssen ausreichende Nebenräume, wie
+Trockenräume und Einstellgelegenheiten für Vorräte, Hausrat und
+dergleichen, geschaffen werden.
+
+Besondere
+Anforderungen
+
+§ 298. Für Gebäude mit mehr als sechs anrechenbaren Geschossen kann der Regierungsrat hinsichtlich der Sicherheit der Bewohner
+und über die Ausrüstung strengere Bestimmungen erlassen.
 
 II. Zum Aufenthalt von Menschen bestimmte Räume
 Geltungsbereich
@@ -2879,19 +2914,20 @@ und Ausrüstung
 § 300. 1 Die Räume sind gegen innern und äussern Lärm, Erschütterungen, Feuchtigkeit, schädliche Temperatureinflüsse und Brandgefahr fachgerecht zu schützen.
 2 Die Räume und Raumgruppen müssen zweckentsprechend ausgerüstet sein, insbesondere auch mit sanitären Einrichtungen.
 
-Besonnung
+66
 
-§ 301.25 1 Wohnräume von Mehrzimmerwohnungen dürfen gesamthaft mit den gesetzlich nötigen Fenstern nicht mehrheitlich nach
+Planungs- und Baugesetz
+
+700.1
+
+§ 301.25 1 Wohnräume von Mehrzimmerwohnungen dürfen ge- Besonnung
+samthaft mit den gesetzlich nötigen Fenstern nicht mehrheitlich nach
 dem Sektor Nordost/Nordwest gerichtet sein.
 2 Abweichungen sind zulässig in Kern- und Zentrumszonen oder in
 Hotels sowie bei besonderen Verhältnissen, insbesondere zum Schutz
 vor übermässigen Einwirkungen öffentlicher Bauten und Anlagen.
-
-Belichtung
-und Belüftung
-
-§ 302. 1 Die Räume müssen genügend belichtet und lüftbar sein.
-2 Wohn- und Schlafräume sind mit Fenstern zu versehen, die über
+§ 302. 1 Die Räume müssen genügend belichtet und lüftbar sein. Belichtung
+2 Wohn- und Schlafräume sind mit Fenstern zu versehen, die über und Belüftung
 dem Erdreich liegen, ins Freie führen und in ausreichendem Masse geöffnet werden können; die Fensterfläche hat wenigstens einen Zehntel
 der Bodenfläche zu betragen.25
 3 Abweichungen sind bei besonderen Verhältnissen zulässig, insbesondere zum Schutz vor übermässigen Einwirkungen öffentlicher
@@ -2899,19 +2935,10 @@ Bauten und Anlagen, sowie bei einschränkenden Schutzbestimmungen für die Dachg
 Kernzonen.25
 4 Für die übrigen Räume genügt künstliche Belichtung und Belüftung, wenn besondere örtliche Verhältnisse oder die Zweckbestimmung
 der Räume es rechtfertigen und durch entsprechende technische Ausrüstungen einwandfreie Verhältnisse geschaffen werden.25
-
-Mindestfläche
-
-§ 303. 1 Die Mindestfläche von Räumen, ausser solchen in Einfamilienhäusern und bei vergleichbaren Wohnungsarten, beträgt 10 m2.25
+§ 303. 1 Die Mindestfläche von Räumen, ausser solchen in Einfa- Mindestfläche
+milienhäusern und bei vergleichbaren Wohnungsarten, beträgt 10 m2.25
 2 Für Küchen kann der Regierungsrat besondere Bestimmungen
 erlassen.
-
-66
-
-Planungs- und Baugesetz
-
-700.1
-
 § 304. 1 Die lichte Mindesthöhe von Räumen, ausser solchen in Raumhöhe
 Einfamilienhäusern und bei vergleichbaren Wohnungsarten, beträgt
 2,4 m; in Kernzonen genügen 2,3 m.25
@@ -2922,16 +2949,29 @@ unterschritten werden.
 Gänge, welche zu dauernd genutzten Räumen führen, ein solches von Erschliessungen
 1,2 m; in Einfamilienhäusern und bei vergleichbaren Wohnungsarten
 sowie Treppen im Wohnungsinnern genügen 0,9 m.25
+
+1. 4. 13 - 80
+
+67
+
+700.1
+
+Planungs- und Baugesetz
+
 2 Jedes Gebäude muss über Fluchtwege (Korridore, Treppenhäuser, Ausgänge) verfügen, die im Brandfall auf dem kürzesten Wege
 leicht und sicher ins Freie führen. Anzahl und Anordnung der Fluchtwege richten sich insbesondere nach Zweckbestimmung, Ausdehnung,
 Geschosszahl und Konstruktion des Gebäudes sowie nach der Lage
 der Räume, die für den Aufenthalt von Menschen bestimmt sind.
-§ 306. Küchen dürfen ohne Abtrennung mit Wohnräumen verbun- Küchen
-den sein, wenn sie den Erfordernissen eines wirksamen Brandschutzes
+
+Küchen
+
+§ 306. Küchen dürfen ohne Abtrennung mit Wohnräumen verbunden sein, wenn sie den Erfordernissen eines wirksamen Brandschutzes
 entsprechen und mit einwandfreien Lüftungsanlagen ausgerüstet sind.
 
 E. Wiederaufbau zerstörter Gebäude
-§ 307.25 1 Der Wiederaufbau von Gebäuden, welche durch Brand Brandstattrecht
+Brandstattrecht
+
+§ 307.25 1 Der Wiederaufbau von Gebäuden, welche durch Brand
 oder andere Katastrophen ganz oder teilweise zerstört worden sind, ist
 gestattet, wenn keine überwiegenden öffentlichen oder nachbarlichen
 Interessen entgegenstehen und das Baugesuch innert drei Jahren seit
@@ -2941,14 +2981,6 @@ nicht durch eine Änderung eine Verbesserung des bisherigen Zustandes herbeigef�
 2 Der Eigentümer kann innert drei Jahren nach der Zerstörung
 seines Gebäudes gegenüber Bauvorhaben Dritter Rechtsmittel ergreifen, wie wenn sein Gebäude noch stände, es sei denn, dessen Wiederaufbau sei rechtskräftig verweigert worden.
 § 308.23
-
-1. 1. 12 - 75
-
-67
-
-700.1
-
-Planungs- und Baugesetz
 
 2. Abschnitt: Das baurechtliche Verfahren
 A. Das Baugesuch
@@ -2961,7 +2993,16 @@ b. Nutzungsänderungen bei Räumlichkeiten und Flächen, denen
 baurechtliche Bedeutung zukommt,
 c.25 den Abbruch von Gebäuden in Kernzonen,
 d.25 Anlagen, Ausstattungen und Ausrüstungen,
-e. die Unterteilung von Grundstücken nach Erteilung einer baurechtlichen Bewilligung oder nach erfolgter Überbauung, ausgenommen bei Zwangsabtretung,
+
+68
+
+Planungs- und Baugesetz
+
+700.1
+
+e.
+
+die Unterteilung von Grundstücken nach Erteilung einer baurechtlichen Bewilligung oder nach erfolgter Überbauung, ausgenommen bei Zwangsabtretung,
 f.
 wesentliche Geländeänderungen, auch soweit sie der Gewinnung
 oder Ablagerung von Materialien dienen,
@@ -2983,54 +3024,55 @@ verbundenen notwendigen Anpassungen an privatem Grundeigentum.
 Die zuständige Direktion kann Vorhaben, die einer meliorationsrechtlichen Genehmigung oder einer wasserrechtlichen Konzession bedürfen, der örtlichen Baubehörde zum baurechtlichen Entscheid überweisen.29
 3 Massnahmen geringfügiger Bedeutung sind durch Verordnung
 von der Bewilligungspflicht zu befreien.
-
-Inhalt des
-Baugesuchs
-
-§ 310. 1 Baugesuche haben alle Unterlagen zu enthalten, welche
-für die Beurteilung des Vorhabens nötig sind; wird eine Ausnahme
+§ 310. 1 Baugesuche haben alle Unterlagen zu enthalten, welche Inhalt des
+für die Beurteilung des Vorhabens nötig sind; wird eine Ausnahme Baugesuchs
 beansprucht, ist die Begründung beizufügen.
-68
-
-Planungs- und Baugesetz
-
-700.1
-
 2 Wo die Art des Vorhabens oder die Lage des Baugrundstücks es
 rechtfertigt, können weitere Unterlagen, wie Fotomontagen, Modelle,
 statische Berechnungen, oder genauere Aussteckungen verlangt werden.
 3 Wer nicht Grundeigentümer ist, hat seine Berechtigung zur Einreichung des Baugesuchs nachzuweisen.
-
 § 311. 1 Vor der öffentlichen Bekanntmachung sind darstellbare Aussteckung
 Vorhaben auszustecken, Grenzveränderungen ausgenommen.
-2 Die Aussteckungen müssen mindestens während der ganzen Auflagefrist stehen; werden sie vor der rechtskräftigen Erledigung des
-Baugesuchs entfernt, kann in streitigen Fällen die Wiedererstellung
-angeordnet werden.
-§ 312.29 Baugesuche und Gesuche um Erteilung weiterer für die Ort der
-Ausführung des Bauvorhabens notwendiger Bewilligungen sind ohne GesuchsRücksicht auf die sachliche Zuständigkeit bei der örtlichen Baubehörde einreichung
-einzureichen.
-§ 313. 1 Die örtliche Baubehörde prüft vorweg, ob die Unterlagen Vorprüfung
-und die Aussteckungen den Vorschriften entsprechen und für den Entscheid ausreichen; andernfalls ordnet sie innert drei Wochen seit Einreichung des Gesuchs die Änderung oder Ergänzung an.
-2 Weigert sich der Gesuchsteller, die Unterlagen anzupassen, kann
-die örtliche Baubehörde die Anhandnahme des Baugesuchs ablehnen.
-3 Sinngemäss verfahren andere Instanzen, die für baurechtliche
-Bewilligungen zuständig sind.
-4 Die Änderung oder Ergänzung der Gesuchsunterlagen und Aussteckungen kann ausnahmsweise auch noch später verlangt werden.
-§ 314. 1 Die örtliche Baubehörde macht das Vorhaben nach der Bekanntmachung
-Vorprüfung öffentlich bekannt.
-2 Auf Begehren des Gesuchstellers erfolgt die Bekanntmachung
-sofort; nötige Aussteckungen müssen aber vorher erstellt sein.
-3 Die Bekanntmachung hat die nötigen Angaben über Ort und Art
-des Vorhabens sowie über den Gesuchsteller zu enthalten.
-4 Gleichzeitig mit der Bekanntmachung sind die Gesuchsunterlagen während 20 Tagen öffentlich aufzulegen.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 69
 
 700.1
 
 Planungs- und Baugesetz
+
+2 Die Aussteckungen müssen mindestens während der ganzen Auflagefrist stehen; werden sie vor der rechtskräftigen Erledigung des
+Baugesuchs entfernt, kann in streitigen Fällen die Wiedererstellung
+angeordnet werden.
+
+Ort der
+Gesuchseinreichung
+
+§ 312.29 Baugesuche und Gesuche um Erteilung weiterer für die
+Ausführung des Bauvorhabens notwendiger Bewilligungen sind ohne
+Rücksicht auf die sachliche Zuständigkeit bei der örtlichen Baubehörde
+einzureichen.
+
+Vorprüfung
+
+§ 313. 1 Die örtliche Baubehörde prüft vorweg, ob die Unterlagen
+und die Aussteckungen den Vorschriften entsprechen und für den Entscheid ausreichen; andernfalls ordnet sie innert drei Wochen seit Einreichung des Gesuchs die Änderung oder Ergänzung an.
+2 Weigert sich der Gesuchsteller, die Unterlagen anzupassen, kann
+die örtliche Baubehörde die Anhandnahme des Baugesuchs ablehnen.
+3 Sinngemäss verfahren andere Instanzen, die für baurechtliche
+Bewilligungen zuständig sind.
+4 Die Änderung oder Ergänzung der Gesuchsunterlagen und Aussteckungen kann ausnahmsweise auch noch später verlangt werden.
+
+Bekanntmachung
+
+§ 314. 1 Die örtliche Baubehörde macht das Vorhaben nach der
+Vorprüfung öffentlich bekannt.
+2 Auf Begehren des Gesuchstellers erfolgt die Bekanntmachung
+sofort; nötige Aussteckungen müssen aber vorher erstellt sein.
+3 Die Bekanntmachung hat die nötigen Angaben über Ort und Art
+des Vorhabens sowie über den Gesuchsteller zu enthalten.
+4 Gleichzeitig mit der Bekanntmachung sind die Gesuchsunterlagen während 20 Tagen öffentlich aufzulegen.
 
 B. Die Wahrung von Ansprüchen25
 A. Öffentliches
@@ -3044,28 +3086,25 @@ weiteren Instanzen, die eine baurechtliche Bewilligung zu erteilen
 haben, von solchen Begehren samt den darin vorgebrachten Einwendungen Kenntnis.
 3 Ein Einspracheverfahren wird nicht durchgeführt.28
 
-II. Verwirkung
+70
 
-§ 316. 1 Wer den baurechtlichen Entscheid nicht rechtzeitig verlangt, hat das Rekursrecht verwirkt.
+Planungs- und Baugesetz
+
+700.1
+
+§ 316. 1 Wer den baurechtlichen Entscheid nicht rechtzeitig ver- II. Verwirkung
+langt, hat das Rekursrecht verwirkt.
 2 Ist dagegen das Begehren rechtzeitig angebracht worden, sind
 dem Gesuchsteller alle baurechtlichen Entscheide über das Vorhaben
 zuzustellen, solange keine neue Aussteckung und Bekanntmachung
 erfolgt ist.
-
-B. Privatrecht
-
-§ 317. Die Wahrung anderer Ansprüche richtet sich inhaltlich
+§ 317. Die Wahrung anderer Ansprüche richtet sich inhaltlich B. Privatrecht
 nach dem Privatrecht und für das Verfahren nach dem Zivilprozessrecht11.
 
 C. Der baurechtliche Entscheid
-Zuständigkeit
-
-§ 318. Die örtliche Baubehörde entscheidet über Baugesuche,
+§ 318. Die örtliche Baubehörde entscheidet über Baugesuche, Zuständigkeit
 soweit durch Verordnung nichts anderes bestimmt ist.
-
-Verfahrensgang
-
-§ 319.29 1 Die kantonalen und kommunalen Behörden treffen ihre
+§ 319.29 1 Die kantonalen und kommunalen Behörden treffen ihre Verfahrensgang
 Entscheide innert zwei Monaten seit der Vorprüfung; für die erstmalige Beurteilung von Neubau- und grösseren Umbauvorhaben steht
 eine Zeitspanne von vier Monaten seit der Vorprüfung zur Verfügung.
 2 Die Verordnung regelt die Koordination bei Bauvorhaben, für die
@@ -3075,13 +3114,6 @@ von Bundesstellen erfordern, können längere Fristen festgelegt werden.
 3 Können die Behandlungsfristen nicht eingehalten werden, wird
 den Gesuchstellern unter Angabe der Gründe mitgeteilt, wann der
 Entscheid vorliegt.
-
-70
-
-Planungs- und Baugesetz
-
-700.1
-
 § 320. Die Bewilligung ist zu erteilen, wenn das Bauvorhaben den Bewilligung
 Vorschriften dieses Gesetzes und der ausführenden Verfügungen entspricht; Ausnahmebewilligungen sind zu begründen.
 § 321. 1 Können inhaltliche oder formale Mängel des Bauvorha- Nebenbens ohne besondere Schwierigkeiten behoben werden oder sind zur bestimmungen
@@ -3092,11 +3124,23 @@ nötig, so sind mit der Bewilligung die gebotenen Nebenbestimmungen
 Baubeginn im Grundbuch anzumerken; wo ein Bedürfnis besteht,
 kann die Anmerkung auch bei Eigentumsbeschränkungen angeordnet
 werden, deren Umfang und Tragweite sich unmittelbar aus den Bauvorschriften ergibt.
+
+1. 4. 13 - 80
+
+71
+
+700.1
+
+Planungs- und Baugesetz
+
 3 Für die richtige Erfüllung von Nebenbestimmungen in unmittelbarem Zusammenhang mit der Bauausführung kann Sicherstellung
 verlangt werden; sie ist in der Regel vor Baubeginn zu leisten.
-§ 322. 1 Baurechtliche Bewilligungen erlöschen nach drei Jahren, Gültigkeit der
-wenn nicht vorher mit der Ausführung begonnen worden ist; bei Neu- Bewilligung
-bauten gilt der Aushub oder, wo er vorausgesetzt ist, der Abbruch
+
+Gültigkeit der
+Bewilligung
+
+§ 322. 1 Baurechtliche Bewilligungen erlöschen nach drei Jahren,
+wenn nicht vorher mit der Ausführung begonnen worden ist; bei Neubauten gilt der Aushub oder, wo er vorausgesetzt ist, der Abbruch
 einer bestehenden Baute als Baubeginn.25
 2 Sind für das gleiche Vorhaben mehrere baurechtliche Bewilligungen nötig, ist die letzte Bewilligung für das Erlöschen der übrigen und
 für den Baubeginn massgeblich.
@@ -3105,18 +3149,14 @@ streitigen Fällen mit der Rechtskraft des öffentlich- oder zivilrechtlichen En
 ist die Frist mit dem Baubeginn bei einem Gebäude gewahrt.25
 4 Nebenbestimmungen zur Bewilligung beeinflussen den Fristenlauf nicht; Gleiches gilt, wenn Konzessionen oder andere als baurechtliche Bewilligungen erforderlich sind.
 D. Vorentscheide
-§ 323. 1 Über Fragen, die für die spätere Bewilligungsfähigkeit Anspruch
+
+Anspruch
+
+§ 323. 1 Über Fragen, die für die spätere Bewilligungsfähigkeit
 eines Bauvorhabens grundlegend sind, können Vorentscheide eingeholt werden.
 2 Mit dem Gesuch sind die Unterlagen einzureichen, die zur Beurteilung der gestellten Fragen nötig sind.
 
-1. 1. 12 - 75
-
-71
-
-700.1
 Rechtswirkung
-
-Planungs- und Baugesetz
 
 § 324. 1 Der Vorentscheid ist hinsichtlich der behandelten Fragen
 in gleicher Weise verbindlich, gültig und öffentlichrechtlich anfechtbar
@@ -3128,44 +3168,38 @@ während der Gültigkeit eines Vorentscheids gestellt, so kann die baurechtliche
 Fragen nur angefochten werden, wenn eine wesentliche Veränderung
 der tatsächlichen Verhältnisse nachgewiesen wird.25
 
-E. Vereinfachtes Verfahren
-Voraussetzung;
-Delegation
-
-§ 325.25 1 Für Vorhaben von untergeordneter Bedeutung oder für
-die Änderung bereits bewilligter Projekte kann durch die Verordnung
-das Bewilligungsverfahren vereinfacht oder durch ein Anzeigeverfahren ersetzt werden, wenn nach den Umständen keine Interessen von
-Nachbarn oder des Natur- und Heimatschutzes berührt werden können.
-2 Der Gemeinderat kann für Bewilligungen im vereinfachten oder
-im Anzeigeverfahren die Zuständigkeit an den Bauvorstand oder an
-einen sachkundigen Beamten delegieren und überdies für das Anzeigeverfahren ein Audienzverfahren einführen.
-
-F. Die Bauarbeiten
-Baubeginn
-
-§ 326. Mit der Ausführung eines Vorhabens darf ohne schriftliche
-Erlaubnis der zuständigen Behörden nicht begonnen werden, bevor
-alle nötigen baurechtlichen Bewilligungen rechtskräftig erteilt und alle
-auf den Baubeginn gestellten Nebenbestimmungen erfüllt sind.
-
-Meldepflicht
-und
-Baukontrolle
-
-§ 327. 1 Baubeginn, Bauvollendung und die wesentlichen Zwischenstände sind der örtlichen Baubehörde so rechtzeitig anzuzeigen,
-dass eine Überprüfung möglich ist; dies gilt sinngemäss für den Abbruch einer Baute ohne nachfolgenden Neubau.
-2 Die örtliche Baubehörde prüft in geeigneten Abständen, ob die
-Bauarbeiten den Vorschriften und Plänen entsprechen; gegebenenfalls
-trifft sie unverzüglich die nötigen Massnahmen.
-3 Verständigung und Beizug weiterer beteiligter Instanzen obliegen
-der örtlichen Baubehörde.
-
 72
 
 Planungs- und Baugesetz
 
 700.1
 
+E. Vereinfachtes Verfahren
+§ 325.25 1 Für Vorhaben von untergeordneter Bedeutung oder für Voraussetzung;
+die Änderung bereits bewilligter Projekte kann durch die Verordnung Delegation
+das Bewilligungsverfahren vereinfacht oder durch ein Anzeigeverfahren ersetzt werden, wenn nach den Umständen keine Interessen von
+Nachbarn oder des Natur- und Heimatschutzes berührt werden können.
+2 Der Gemeinderat kann für Bewilligungen im vereinfachten oder
+im Anzeigeverfahren die Zuständigkeit an den Bauvorstand oder an
+einen sachkundigen Beamten delegieren und überdies für das Anzeigeverfahren ein Audienzverfahren einführen.
+§ 325 a.46 Energetische Sanierungen der Gebäudehülle werden Energetische
+Sanierungen
+im Anzeigeverfahren beurteilt.
+
+F. Die Bauarbeiten
+§ 326. Mit der Ausführung eines Vorhabens darf ohne schriftliche Baubeginn
+Erlaubnis der zuständigen Behörden nicht begonnen werden, bevor
+alle nötigen baurechtlichen Bewilligungen rechtskräftig erteilt und alle
+auf den Baubeginn gestellten Nebenbestimmungen erfüllt sind.
+§ 327. 1 Baubeginn, Bauvollendung und die wesentlichen Zwi- Meldepflicht
+schenstände sind der örtlichen Baubehörde so rechtzeitig anzuzeigen, und
+dass eine Überprüfung möglich ist; dies gilt sinngemäss für den Ab- Baukontrolle
+bruch einer Baute ohne nachfolgenden Neubau.
+2 Die örtliche Baubehörde prüft in geeigneten Abständen, ob die
+Bauarbeiten den Vorschriften und Plänen entsprechen; gegebenenfalls
+trifft sie unverzüglich die nötigen Massnahmen.
+3 Verständigung und Beizug weiterer beteiligter Instanzen obliegen
+der örtlichen Baubehörde.
 § 328. 1 Werden die Bauarbeiten während längerer Zeit − bei Unterbruch der
 Arealüberbauungen länger als zwei Jahre − unterbrochen, kann ihre Bauarbeiten
 Beendigung innert nützlicher Frist befohlen werden.25
@@ -3173,16 +3207,29 @@ Beendigung innert nützlicher Frist befohlen werden.25
 a. die Fertigstellung durch Ersatzvornahme erfolge,
 b. die Bauarbeiten soweit durch die Gemeinde gefördert würden,
 als es die Sicherheit von Personen und Sachen oder der Naturund Heimatschutz erfordern,
-c. die bereits erstellten Bauteile eingeebnet und das Gelände in
+
+1. 4. 13 - 80
+
+73
+
+700.1
+
+Planungs- und Baugesetz
+
+c.
+
+die bereits erstellten Bauteile eingeebnet und das Gelände in
 ordentlichen Stand gebracht werde,
 d.24 bei Arealüberbauungen die Bewilligung nach zwei Jahren dahinfalle.
 3 Die Kosten derartiger Massnahmen trägt der Grundeigentümer.
 
 V. Titel: Der Rechtsschutz
-§ 329.44 1 Wo das Gesetz nichts anderes bestimmt, werden Streitig- A. Rekurs- und
-keiten in erster Instanz durch das Baurekursgericht (BRG) entschieden. Beschwerdeinstanzen
-2 An Stelle des Baurekursgerichts ist der Regierungsrat RekursI. Grundsatz
-instanz, sofern angefochten sind:
+A. Rekurs- und
+Beschwerdeinstanzen
+I. Grundsatz
+
+§ 329.44 1 Wo das Gesetz nichts anderes bestimmt, werden Streitigkeiten in erster Instanz durch das Baurekursgericht (BRG) entschieden.
+2 An Stelle des Baurekursgerichts ist der Regierungsrat Rekursinstanz, sofern angefochten sind:
 a. staatliche Anordnungen für Objekte des Natur- und Heimatschutzes,
 b. Anordnungen im Zusammenhang mit Sanierungen, die von staatlichen Behörden in Anwendung von Umweltschutz- oder Gewässerschutzrecht eingeleitet werden,
 c. Anordnungen von Direktionen in Anwendung dieses Gesetzes
@@ -3193,14 +3240,6 @@ der örtlichen Baubehörde verbunden sind.
 4 Vor der Behandlung von Beschwerden gegen Entscheide über
 Bau- und Zonenordnungen, Sonderbauvorschriften, Gestaltungspläne
 oder Erschliessungspläne veranlasst das Verwaltungsgericht die Baudirektion, für den Genehmigungsentscheid zu sorgen.
-
-1. 1. 12 - 75
-
-73
-
-700.1
-
-Planungs- und Baugesetz
 
 II. Abweichungen
 1. Baurekursgericht als
@@ -3220,88 +3259,96 @@ Instanz
 a. die Vergebung der Arbeiten und Lieferungen für den Bau von
 Erschliessungsanlagen, Ausstattungen und Ausrüstungen, welche
 im Quartierplanverfahren festgesetzt wurden,
-b. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen für im öffentlichen Interesse liegende nicht staatliche Einrichtungen von geringfügiger Einwirkung auf die Grundstücknutzung,
-c.28 die Einleitung von Quartierplanverfahren.
-
-3. Regierungsrat
-als einzige
-Instanz
-
-§ 332. Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
-a. die Pflicht der Baudirektion zur Festsetzung von Planungszonen,
-b. die Pflicht der Baudirektion zur Festsetzung von Bau- und Niveaulinien für andere als kommunale Anlagen,
-c. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen
-für im öffentlichen Interesse liegende staatliche Einrichtungen von
-geringfügiger Einwirkung auf die Grundstücknutzung.
-
-B. Baurekursgericht
-I. Sitz und
-Organisation
-
-§ 333.44 1 Der Kantonsrat bestimmt den Sitz des Baurekursgerichts.
-2 Das Baurekursgericht regelt im Rahmen der Konstituierung die
-Verteilung der Geschäfte auf die einzelnen Abteilungen.
-3 Landwirtschaftliche Streitigkeiten gemäss den §§ 68 ff. des Landwirtschaftsgesetzes vom 2. September 19799 werden stets derselben
-Abteilung zugewiesen. Die Abteilung wird hierfür mit den nach § 334
-Abs. 1 gewählten Fachleuten der Land- und Forstwirtschaft besetzt.
-
-II. Zusammensetzung und
-Wahl
-
-§ 334.44 1 Der Kantonsrat legt nach Anhörung des Verwaltungsgerichts die Zahl der Mitglieder und deren Beschäftigungsgrad sowie
-die Zahl der Ersatzmitglieder einschliesslich der Fachleute der Landund Forstwirtschaft fest.
-2 Er wählt die Abteilungspräsidenten, die weiteren Mitglieder und
-die Ersatzmitglieder. Für einen Drittel der Ersatzmitglieder steht dem
-Baurekursgericht ein Vorschlagsrecht zu.
 
 74
 
 Planungs- und Baugesetz
 
+b.
+
+c.28
+
 700.1
 
+die Inanspruchnahme privater Grundstücke, Bauten und Anlagen für im öffentlichen Interesse liegende nicht staatliche Einrichtungen von geringfügiger Einwirkung auf die Grundstücknutzung,
+die Einleitung von Quartierplanverfahren.
+
+§ 332. Der Regierungsrat entscheidet als einzige Instanz Streitig- 3. Regierungsrat
+als einzige
+keiten über
+Instanz
+a. die Pflicht der Baudirektion zur Festsetzung von Planungszonen,
+b. die Pflicht der Baudirektion zur Festsetzung von Bau- und Niveaulinien für andere als kommunale Anlagen,
+c. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen
+für im öffentlichen Interesse liegende staatliche Einrichtungen von
+geringfügiger Einwirkung auf die Grundstücknutzung.
+§ 333.44 1 Der Kantonsrat bestimmt den Sitz des Baurekursgerichts. B. Baurekurs2 Das Baurekursgericht regelt im Rahmen der Konstituierung die gericht
+I. Sitz und
+Verteilung der Geschäfte auf die einzelnen Abteilungen.
+Organisation
+3 Landwirtschaftliche Streitigkeiten gemäss den §§ 68 ff. des Landwirtschaftsgesetzes vom 2. September 19799 werden stets derselben
+Abteilung zugewiesen. Die Abteilung wird hierfür mit den nach § 334
+Abs. 1 gewählten Fachleuten der Land- und Forstwirtschaft besetzt.
+§ 334.44 1 Der Kantonsrat legt nach Anhörung des Verwaltungs- II. Zusammengerichts die Zahl der Mitglieder und deren Beschäftigungsgrad sowie setzung und
+die Zahl der Ersatzmitglieder einschliesslich der Fachleute der Land- Wahl
+und Forstwirtschaft fest.
+2 Er wählt die Abteilungspräsidenten, die weiteren Mitglieder und
+die Ersatzmitglieder. Für einen Drittel der Ersatzmitglieder steht dem
+Baurekursgericht ein Vorschlagsrecht zu.
 3 Als Mitglied oder Ersatzmitglied ist wählbar, wer im Kanton
 Zürich stimmberechtigt ist.
-
 § 334 a.43 1 Das Amt eines Mitglieds des Baurekursgerichts ist mit III. Unvereinder berufsmässigen Vertretung Dritter vor dem Baurekursgericht und barkeit; Offenlegung von
 dem Verwaltungsgericht unvereinbar.
 Interessen2 Für die Offenlegung von Interessenbindungen gilt § 7 des Geset- bindungen
 zes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 20106 sinngemäss.
 3 Der Ausstand richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 19595.
-§ 335.44 1 Das Baurekursgericht trifft seinen Entscheid in Dreier- IV. Besetzung
-besetzung.
-2 Der Einzelrichter entscheidet
-a. über Rekurse, die offensichtlich unzulässig, zurückgezogen oder
-sonstwie gegenstandslos geworden sind,
-b. in Fällen, in denen der Streitwert Fr. 20 000 nicht übersteigt.
-3 In Fällen von grundsätzlicher Bedeutung kann die Sache einer
-Dreierbesetzung zum Entscheid unterbreitet werden.
-§ 336.44 1 Das Baurekursgericht ist in seiner rechtsprechenden V. Unabhängigkeit und
-Tätigkeit unabhängig.
-Aufsicht
-2 Es ist administrativ dem Verwaltungsgericht unterstellt.
-§ 337.44 1 Das Verwaltungsgericht bestimmt nach Anhörung des VI. Juristisches
-Baurekursgerichts die Zahl der Stellen des juristischen und adminis- und administratives Personal
-trativen Personals.
-2 Das Baurekursgericht stellt das Personal an. Die Wahl des Kanzleichefs bedarf der Genehmigung durch das Verwaltungsgericht.
-§ 337 a.43 1 Das Verwaltungsgericht regelt nach Anhörung des VII. Verordnungen und GeBaurekursgerichts durch Verordnung
-schäftsordnung
-a. die Organisation und den Geschäftsgang,
-b. die Gebühren, Kosten und Entschädigungen.
-2 Das Baurekursgericht erlässt eine Geschäftsordnung. Diese bedarf
-der Genehmigung durch das Verwaltungsgericht.
-§ 338.44 1 Das Baurekursgericht legt die Gerichtsgebühr nach sei- VIII. Gebühren
-nem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem
-Streitwert oder dem tatsächlichen Streitinteresse fest.
-2 Die Gerichtsgebühr beträgt in der Regel Fr. 500 bis Fr. 50 000.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 75
 
 700.1
 
 Planungs- und Baugesetz
+
+IV. Besetzung
+
+§ 335.44 1 Das Baurekursgericht trifft seinen Entscheid in Dreierbesetzung.
+2 Der Einzelrichter entscheidet
+a. über Rekurse, die offensichtlich unzulässig, zurückgezogen oder
+sonstwie gegenstandslos geworden sind,
+b. in Fällen, in denen der Streitwert Fr. 20 000 nicht übersteigt.
+3 In Fällen von grundsätzlicher Bedeutung kann die Sache einer
+Dreierbesetzung zum Entscheid unterbreitet werden.
+
+V. Unabhängigkeit und
+Aufsicht
+
+§ 336.44 1 Das Baurekursgericht ist in seiner rechtsprechenden
+Tätigkeit unabhängig.
+2 Es ist administrativ dem Verwaltungsgericht unterstellt.
+
+VI. Juristisches
+und administratives Personal
+
+§ 337.44 1 Das Verwaltungsgericht bestimmt nach Anhörung des
+Baurekursgerichts die Zahl der Stellen des juristischen und administrativen Personals.
+2 Das Baurekursgericht stellt das Personal an. Die Wahl des Kanzleichefs bedarf der Genehmigung durch das Verwaltungsgericht.
+
+VII. Verordnungen und Geschäftsordnung
+
+§ 337 a.43 1 Das Verwaltungsgericht regelt nach Anhörung des
+Baurekursgerichts durch Verordnung
+a. die Organisation und den Geschäftsgang,
+b. die Gebühren, Kosten und Entschädigungen.
+2 Das Baurekursgericht erlässt eine Geschäftsordnung. Diese bedarf
+der Genehmigung durch das Verwaltungsgericht.
+
+VIII. Gebühren
+
+§ 338.44 1 Das Baurekursgericht legt die Gerichtsgebühr nach seinem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem
+Streitwert oder dem tatsächlichen Streitinteresse fest.
+2 Die Gerichtsgebühr beträgt in der Regel Fr. 500 bis Fr. 50 000.
 
 C. Rekurs- und
 Beschwerdelegitimation
@@ -3314,25 +3361,24 @@ Anfechtung von Erlassen.19
 Erlasse, soweit sie sich auf den III. Titel oder § 238 Abs. 2 stützen, sowie gegen Bewilligungen für Bauten und Anlagen ausserhalb der Bauzonen sind auch gesamtkantonal tätige Vereinigungen berechtigt, die
 sich seit wenigstens zehn Jahren im Kanton statutengemäss dem Naturund Heimatschutz oder verwandten, rein ideellen Zielen widmen. Die
 nämliche Befugnis steht diesen Vereinigungen zu gegen die Festsetzung von überkommunalen Gestaltungsplänen ausserhalb der Bauzonen.25
+76
 
-D. Aufschiebende Wirkung
+Planungs- und Baugesetz
 
-§ 339.25 1 Rechtsmittel gegen eine baurechtliche Bewilligung hindern den Baubeginn und den Baufortgang nur soweit, als der Ausgang
+700.1
+
+§ 339.25 1 Rechtsmittel gegen eine baurechtliche Bewilligung hin- D. Aufschiedern den Baubeginn und den Baufortgang nur soweit, als der Ausgang bende Wirkung
 des Verfahrens die Bauausführung beeinflussen kann.
 2 Über den Umfang der aufschiebenden Wirkung entscheidet auf
 Gesuch einer Partei oder von Amtes wegen der Präsident der Rekursoder Beschwerdeinstanz endgültig.
-
-E. Behandlungsfristen
-
-§ 339 a.39 1 Die kantonalen Behörden entscheiden über ein Rechtsmittel innert sechs Monaten nach dessen Eingang.
+§ 339 a.39 1 Die kantonalen Behörden entscheiden über ein Rechts- E. Behandlungsfristen
+mittel innert sechs Monaten nach dessen Eingang.
 2 Ist für das Bauvorhaben eine Umweltverträglichkeitsprüfung, ein
 Gutachten oder die Mitwirkung von Bundesstellen erforderlich, so
 entscheiden sie innert sieben Monaten.
 
 VI. Titel: Strafen und Zwangsanwendung
-Strafen
-
-§ 340. 1 Wer gegen dieses Gesetz oder ausführende Verfügungen
+§ 340. 1 Wer gegen dieses Gesetz oder ausführende Verfügungen Strafen
 vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts13
 mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.38
 2 Handelt der Täter fahrlässig, ist die Strafe Busse bis zu Fr. 5000.
@@ -3342,13 +3388,6 @@ mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe 
 sowie Inhaber von Einzelfirmen haften solidarisch für Bussen und
 Kosten, die ihren Organen oder Hilfspersonen auferlegt werden. Im
 Verfahren stehen ihnen die gleichen Rechte wie den Beschuldigten zu.
-
-76
-
-Planungs- und Baugesetz
-
-700.1
-
 § 341. Die zuständige Behörde hat ohne Rücksicht auf Straf- Herstellung des
 verfahren und Bestrafung den rechtmässigen Zustand herbeizuführen; rechtmässigen
 Zustands
@@ -3358,31 +3397,8 @@ VII. Titel: Einführungs- und Schlussbestimmungen
 1. Abschnitt: Einführungsbestimmungen
 § 342. 1 Nach Inkrafttreten dieses Gesetzes sind innert zwei Jahren A. Richtder kantonale Gesamtplan, innert vier Jahren die regionalen Gesamt- planungen
 pläne und innert fünf Jahren die kommunalen Gesamtpläne festzusetzen.
-2 Werden diese Fristen nicht eingehalten und wird ihre Erstreckung
-abgelehnt, so sind die ausstehenden Planungen durch Planungszonen
-zu sichern.
-§ 343. 1 Nach Erlass der Gesamtrichtpläne sind innert drei Jahren B. Nutzungsdie entsprechenden Nutzungsplanungen und Bauvorschriften zu erlas- planungen und
-des
-sen oder anzupassen, ausgenommen Bau- und Niveaulinienpläne und Inventare
-Natur- und
-Werkpläne.
-Heimatschutzes
-2 Soweit und sofern sie von übergeordneten Planungen unabhängig I. Frist
-sind, läuft die Frist ab Inkrafttreten der entsprechenden Bestimmungen dieses Gesetzes.
-3 Gleiches gilt für die Aufstellung der Inventare des Natur- und
-Heimatschutzes.
-§ 344. Die zuständige Direktion31 trifft die erforderlichen vor- II. Vorläufige
-läufigen Regelungen, wenn die kommunalen Nutzungsplanungen und Regelungen
-Bauvorschriften, die für den Vollzug dieses Gesetzes nötig sind, nicht
-fristgemäss erlassen werden.
-§ 345. Der Regierungsrat kann ausnahmsweise auf begründetes III. FristGesuch im Einzelfall die Fristen für die Richt- und Nutzungsplanun- erstreckung
-gen, den Quartierplan sowie die Bauvorschriften örtlich und sachlich
-vollumfänglich oder zum Teil erstrecken.
-§ 346. 1 Bis zum Erlass oder während der Revision von Gesamt- C. Planungsrichtplänen oder Nutzungsplänen können für genau bezeichnete Ge- zonen
-biete Planungszonen festgesetzt werden, innerhalb deren keine baulichen Veränderungen oder sonstigen Vorkehren getroffen werden
-dürfen, die der im Gange befindlichen Planung widersprechen.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 77
 
@@ -3390,6 +3406,41 @@ dürfen, die der im Gange befindlichen Planung widersprechen.
 
 Planungs- und Baugesetz
 
+2 Werden diese Fristen nicht eingehalten und wird ihre Erstreckung
+abgelehnt, so sind die ausstehenden Planungen durch Planungszonen
+zu sichern.
+
+B. Nutzungsplanungen und
+Inventare des
+Natur- und
+Heimatschutzes
+I. Frist
+
+§ 343. 1 Nach Erlass der Gesamtrichtpläne sind innert drei Jahren
+die entsprechenden Nutzungsplanungen und Bauvorschriften zu erlassen oder anzupassen, ausgenommen Bau- und Niveaulinienpläne und
+Werkpläne.
+2 Soweit und sofern sie von übergeordneten Planungen unabhängig
+sind, läuft die Frist ab Inkrafttreten der entsprechenden Bestimmungen dieses Gesetzes.
+3 Gleiches gilt für die Aufstellung der Inventare des Natur- und
+Heimatschutzes.
+
+II. Vorläufige
+Regelungen
+
+§ 344. Die zuständige Direktion31 trifft die erforderlichen vorläufigen Regelungen, wenn die kommunalen Nutzungsplanungen und
+Bauvorschriften, die für den Vollzug dieses Gesetzes nötig sind, nicht
+fristgemäss erlassen werden.
+
+III. Fristerstreckung
+
+§ 345. Der Regierungsrat kann ausnahmsweise auf begründetes
+Gesuch im Einzelfall die Fristen für die Richt- und Nutzungsplanungen, den Quartierplan sowie die Bauvorschriften örtlich und sachlich
+vollumfänglich oder zum Teil erstrecken.
+
+C. Planungszonen
+
+§ 346. 1 Bis zum Erlass oder während der Revision von Gesamtrichtplänen oder Nutzungsplänen können für genau bezeichnete Gebiete Planungszonen festgesetzt werden, innerhalb deren keine baulichen Veränderungen oder sonstigen Vorkehren getroffen werden
+dürfen, die der im Gange befindlichen Planung widersprechen.
 2 Für die Festsetzung von Planungszonen ist der Staat zuständig. Er
 hat begründeten Festsetzungsbegehren untergeordneter Planungsträger zu entsprechen.
 3 Planungszonen dürfen für längstens drei Jahre festgesetzt werden;
@@ -3398,51 +3449,40 @@ soweit nötig, kann die Frist um zwei Jahre verlängert werden.25
 Planungsmassnahme wegen Rechtsmitteln noch nicht in Kraft gesetzt
 werden kann.24
 
-2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
-A. Aufhebungen und
-Änderungen
-I. Grundsatz
-
-§ 347. Mit dem Inkrafttreten dieses Gesetzes werden alle ihm
-widersprechenden Vorschriften aufgehoben.
-
-II. Einzelne
-Gesetze
-1. Aufhebung
-
-§ 348. Das Baugesetz für Ortschaften mit städtischen Verhältnissen vom 23. April 1893 wird aufgehoben.
-
-2. Änderungen
-
-§ 349. Die nachstehenden Gesetze werden wie folgt geändert: . . .15
-
-B. Ausnahmen
-
-§ 350.23
-
-I. Allgemein
-Gemeinderecht
-
-§ 351. 1 Die Nutzungsplanungen und die Bauvorschriften der Gemeinden bleiben längstens bis zum Ablauf der Frist für die Einführung
-des neuen Rechts in Kraft.
-2 Der Regierungsrat kann jedoch in sich abgeschlossene und unmittelbar anwendbare Bestimmungen dieses Gesetzes allgemein oder im
-Einzelfall sofort verbindlich erklären.
-
-II. Massnahmen
-des Natur- und
-Heimatschutzes
-
-§ 352. Massnahmen des Natur- und Heimatschutzes bleiben auch
-dann in Kraft, wenn sie in einem diesem Gesetz widersprechenden
-Verfahren oder mit abweichender Zuständigkeit erlassen wurden; nach
-Massgabe der Interessen des Natur- und Heimatschutzes sind Lücken
-zu füllen und inhaltliche Abweichungen den neuen Vorschriften anzupassen.
-
 78
 
 Planungs- und Baugesetz
 
 700.1
+
+2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
+§ 347. Mit dem Inkrafttreten dieses Gesetzes werden alle ihm A. Aufhebungen und
+widersprechenden Vorschriften aufgehoben.
+Änderungen
+I. Grundsatz
+
+§ 348. Das Baugesetz für Ortschaften mit städtischen Verhältnis- II. Einzelne
+Gesetze
+sen vom 23. April 1893 wird aufgehoben.
+1. Aufhebung
+
+§ 349. Die nachstehenden Gesetze werden wie folgt geändert: . . .15 2. Änderungen
+§ 350.23
+
+B. Ausnahmen
+1
+
+§ 351.
+Die Nutzungsplanungen und die Bauvorschriften der Ge- I. Allgemein
+meinden bleiben längstens bis zum Ablauf der Frist für die Einführung Gemeinderecht
+des neuen Rechts in Kraft.
+2 Der Regierungsrat kann jedoch in sich abgeschlossene und unmittelbar anwendbare Bestimmungen dieses Gesetzes allgemein oder im
+Einzelfall sofort verbindlich erklären.
+§ 352. Massnahmen des Natur- und Heimatschutzes bleiben auch II. Massnahmen
+dann in Kraft, wenn sie in einem diesem Gesetz widersprechenden des Natur- und
+Verfahren oder mit abweichender Zuständigkeit erlassen wurden; nach Heimatschutzes
+Massgabe der Interessen des Natur- und Heimatschutzes sind Lücken
+zu füllen und inhaltliche Abweichungen den neuen Vorschriften anzupassen.
 
 3. Abschnitt: Übergangsbestimmungen
 § 353. Mit dem Inkrafttreten dieses Gesetzes sind alle bewilli- A. Grundsatz
@@ -3454,28 +3494,8 @@ Vorhaben
 tige Vorhaben unterliegen hinsichtlich Inhalt und Verfahren den neuen bewilligungsVorschriften, soweit dies nicht aufgrund des fortgeschrittenen Bausta- bedürftige
 Vorhaben
 diums unzumutbar ist.
-§ 355. 1 Eingeleitete Quartierplanverfahren können vom Ge- B. Quartiermeinderat hinsichtlich Inhalt und Verfahren auf begründetes Gesuch pläne
-eines Grundeigentümers oder von Amtes wegen dem neuen Recht
-unterstellt werden, sofern dadurch keine unverhältnismässigen Verzögerungen entstehen; ein solcher Beschluss ist den Beteiligten schriftlich mitzuteilen.
-2 Eingeleitete private Quartierplanverfahren sind unter Angabe
-des Verfahrensstands dem Gemeinderat zu melden.
-§ 356. 1 Die bei Inkrafttreten dieses Gesetzes bereits bei einer C. Rechtsmitteldanach unzuständigen Rechtsmittelinstanz hängigen Verfahren sind verfahren
-noch von dieser zu erledigen.
-2 Für den Weiterzug solcher Entscheide gilt die neue Zuständigkeitsordnung.
-§ 357. 1 Bestehende Bauten und Anlagen, die Bauvorschriften D. Änderungen
-widersprechen, dürfen umgebaut, erweitert und anderen Nutzungen an vorschriftsBauten
-zugeführt werden, sofern sie sich für eine zonengemässe Nutzung nicht widrigen
-und Anlagen
-eignen, wenn keine überwiegenden öffentlichen oder nachbarlichen I. Auf VerInteressen entgegenstehen. Für neue oder weiter gehende Abweichun- anlassung des
-gen von Vorschriften bleiben die erforderlichen Ausnahmebewilligun- Eigentümers
-gen vorbehalten.25
-2 . . .23
-3 . . .34
-4 Die baurechtliche Bewilligung kann verlangen, dass Verbesserungen gegenüber dem bestehenden Zustand vorgenommen werden, die
-im öffentlichen Interesse liegen und nach den Umständen zumutbar
-sind.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 79
 
@@ -3483,6 +3503,37 @@ sind.
 
 Planungs- und Baugesetz
 
+B. Quartierpläne
+
+§ 355. 1 Eingeleitete Quartierplanverfahren können vom Gemeinderat hinsichtlich Inhalt und Verfahren auf begründetes Gesuch
+eines Grundeigentümers oder von Amtes wegen dem neuen Recht
+unterstellt werden, sofern dadurch keine unverhältnismässigen Verzögerungen entstehen; ein solcher Beschluss ist den Beteiligten schriftlich mitzuteilen.
+2 Eingeleitete private Quartierplanverfahren sind unter Angabe
+des Verfahrensstands dem Gemeinderat zu melden.
+
+C. Rechtsmittelverfahren
+
+§ 356. 1 Die bei Inkrafttreten dieses Gesetzes bereits bei einer
+danach unzuständigen Rechtsmittelinstanz hängigen Verfahren sind
+noch von dieser zu erledigen.
+2 Für den Weiterzug solcher Entscheide gilt die neue Zuständigkeitsordnung.
+
+D. Änderungen
+an vorschriftswidrigen Bauten
+und Anlagen
+I. Auf Veranlassung des
+Eigentümers
+
+§ 357. 1 Bestehende Bauten und Anlagen, die Bauvorschriften
+widersprechen, dürfen umgebaut, erweitert und anderen Nutzungen
+zugeführt werden, sofern sie sich für eine zonengemässe Nutzung nicht
+eignen, wenn keine überwiegenden öffentlichen oder nachbarlichen
+Interessen entgegenstehen. Für neue oder weiter gehende Abweichungen von Vorschriften bleiben die erforderlichen Ausnahmebewilligungen vorbehalten.25
+2 . . .23
+3 . . .34
+4 Die baurechtliche Bewilligung kann verlangen, dass Verbesserungen gegenüber dem bestehenden Zustand vorgenommen werden, die
+im öffentlichen Interesse liegen und nach den Umständen zumutbar
+sind.
 5 Bauvorschriften, die eine zweckmässige Anpassung bestehender
 Bauten und Anlagen an Vorschriften im überwiegenden öffentlichen
 Interesse nicht zulassen, können durch Verordnung entsprechend gemildert werden. Nachbarn dürfen nicht unzumutbar benachteiligt werden.
@@ -3501,16 +3552,24 @@ der Bauzonen
 § 358 a.33 1 Ausserhalb der Bauzonen dürfen Bauten und Anlagen
 nach Massgabe des Bundesrechts errichtet, geändert, erweitert oder
 wieder aufgebaut werden.
-2 Unter den Bedingungen gemäss Art. 24 d RPG14 sind zulässig:
+
+80
+
+Planungs- und Baugesetz
+
+700.1
+
+2
+
+Unter den Bedingungen gemäss Art. 24 d RPG14 sind zulässig:
 a. landwirtschaftsfremde Wohnnutzungen in landwirtschaftlichen
 Wohnbauten,
 b. vollständige Zweckänderungen bei als schützenswert anerkannten
 Bauten und Anlagen.
 
 4. Abschnitt: Vollziehungsbestimmungen
-Verordnungen
-
-§ 359.44 1 Der Regierungsrat erlässt die erforderlichen Verordnungen, insbesondere über
+§ 359.44 1 Der Regierungsrat erlässt die erforderlichen Verordnun- Verordnungen
+gen, insbesondere über
 a. die einheitliche Darstellung der Richt- und Nutzungsplanungen,
 b. die Staatsbeiträge an nachgeordnete Planungen,
 c. die Einzelheiten der Quartierplangestaltung und des Quartierplanverfahrens,
@@ -3519,13 +3578,6 @@ e. die Verschärfung oder Milderung der Bauvorschriften für besondere Bauten un
 f. die Ausführung von Bauarbeiten,
 g. die Inanspruchnahme öffentlichen staatlichen Grundes für private
 Zwecke,
-
-80
-
-Planungs- und Baugesetz
-
-700.1
-
 h. die technischen und übrigen Anforderungen an Bauten, Anlagen,
 Ausstattungen und Ausrüstungen sowie die erforderliche Zahl von
 Fahrzeugabstellplätzen,
@@ -3543,22 +3595,24 @@ Normalien
 gesehenen Fällen Richtlinien und Normalien.
 2 Er kann Normalien auch für weitere planungs- und baurechtliche
 Bereiche technischer Natur aufstellen.
-3 Von Richtlinien und Normalien soll nur aus wichtigen Gründen
-abgewichen werden.
 
-5. Abschnitt: Inkraftsetzung
-§ 361. Dieses Gesetz tritt, sofern die Stimmberechtigten es anneh- Inkraftsetzung
-men, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses
-über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft2. Dabei ist der Regierungsrat befugt, die Bestimmungen
-des Gesetzes örtlich und sachlich stufenweise in Kraft zu setzen.
-
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 81
 
 700.1
 
 Planungs- und Baugesetz
+
+3 Von Richtlinien und Normalien soll nur aus wichtigen Gründen
+abgewichen werden.
+
+5. Abschnitt: Inkraftsetzung
+Inkraftsetzung
+
+§ 361. Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses
+über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft2. Dabei ist der Regierungsrat befugt, die Bestimmungen
+des Gesetzes örtlich und sachlich stufenweise in Kraft zu setzen.
 
 Übergangsbestimmungen
 G vom 1. September 1991 (OS 51, 817)
@@ -3577,15 +3631,15 @@ geschlossene Bauweise (§ 286) anwendbar. In begründeten Ausnahmefällen kann d
 vor der Volksabstimmung über diese Gesetzesänderung erstellten
 Gebäuden und allgemein hinsichtlich der Nichtanrechnung der Aussenwandquerschnitte sofort anwendbar.
 
-G vom 8. Juni 1997 (OS 54, 268)
-Art. XV Abs. 328
-Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittelverfahren bestimmt sich nach bisherigem Recht. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
-
 82
 
 Planungs- und Baugesetz
 
 700.1
+
+G vom 8. Juni 1997 (OS 54, 268)
+Art. XV Abs. 328
+Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittelverfahren bestimmt sich nach bisherigem Recht. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
 
 G über die Unterstellung der Steuerrekurskommissionen
 und der Baurekurskommissionen unter das Verwaltungsgericht
@@ -3614,7 +3668,18 @@ Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
 13 SR 311.0.
 14 SR 700.
 15 Text siehe OS 45, 643 ff. und OS 51, 848.
-16 Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit
+2
+
+1. 4. 13 - 80
+
+83
+
+700.1
+16
+
+Planungs- und Baugesetz
+
+Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit
 1. Januar 1984 (OS 48, 844).
 17 Fassung gemäss Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit
 1. Juli 1986 (OS 49, 589).
@@ -3624,18 +3689,7 @@ Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
 (OS 49, 193).
 20 Fassung gemäss G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985
 (OS 49, 193).
-2
-
-1. 1. 12 - 75
-
-83
-
-700.1
-21
-
-Planungs- und Baugesetz
-
-Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
+21 Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
 seit 1. Januar 1991 (OS 51, 350).
 22 Aufgehoben durch das Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707).
 In Kraft seit 1. Februar 1993 (OS 52, 255).
@@ -3667,7 +3721,16 @@ seit 1. März 2005 (OS 60, 63).
 37 Fassung gemäss Gesetz über die Organisation des Regierungsrates und der
 kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41).
 In Kraft seit 1. Januar 2006 (OS 60, 344).
-38 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
+
+84
+
+Planungs- und Baugesetz
+
+700.1
+
+38
+
+Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 39 Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In
@@ -3676,16 +3739,7 @@ Kraft seit 1. Juli 2009.
 2010.
 41 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-
-84
-
-Planungs- und Baugesetz
-
-700.1
-
-42
-
-Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+42 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
 43 Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und
@@ -3694,7 +3748,9 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 45 Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
 2009, 172). In Kraft seit 1. Januar 2012.
+46 Eingefügt durch G vom 26. März 2012 (OS 68, 123; ABl 2011, 2240). In Kraft
+seit 1. April 2013.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 85
