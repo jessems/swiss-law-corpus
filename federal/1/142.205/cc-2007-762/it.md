@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Ordinanza del 24 ottobre 2007 sull'integrazione degli stranieri (OIntS)"
 short: "OIntS"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20080101-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’integrazione degli stranieri
 142.205
 
 (OIntS)
-del 24 ottobre 2007 (Stato 1° gennaio 2008)
+del 24 ottobre 2007 (Stato 1° aprile 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 3, 58 capoverso 5 e 87 capoverso 1 lettera a della
@@ -75,7 +75,7 @@ RS 142.31
 
 142.205
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 di donne, bambini e giovani. Misure specifiche per stranieri sono adottate solo a
 titolo di sostegno complementare.
@@ -224,7 +224,7 @@ RS 142.201
 
 142.205
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 2 L’UFM
 
@@ -366,7 +366,7 @@ settori da promuovere.
 142.205
 Art. 14
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Programma prioritario
 
@@ -422,14 +422,10 @@ Integrazione degli stranieri
 
 142.205
 
-2 L’80 per cento della somma forfettaria a favore dell’integrazione è concesso come
-
-somma di base e il 20 per cento a seconda dell’efficacia. È considerato un indicatore
-per misurare l’efficacia segnatamente il tasso d’occupazione delle persone in età
-lavorativa, tenendo conto della situazione cantonale sul mercato del lavoro.
+2 ...5
 3 L’UFM versa la somma forfettaria di cui al capoverso 1 ai servizi cantonali che
-fungono da interlocutori per le questioni inerenti all’integrazione (art. 9). Essi
-vegliano a che le misure di promozione siano coordinate con i progetti e i programmi di cui agli articoli 11 e 12.
+fungono da interlocutori per le questioni inerenti all’integrazione (art. 9). Essi vegliano a che le misure di promozione siano coordinate con i progetti e i programmi di
+cui agli articoli 11 e 12.
 4 La somma forfettaria di cui al capoverso 1 si basa sull’indice nazionale dei prezzi
 
 al consumo al 31 ottobre 2007. Alla fine di ogni anno l’UFM adatta a tale indice la
@@ -474,12 +470,16 @@ Parere e raccomandazioni
 Il Consiglio federale e i dipartimenti possono chiedere il parere e le raccomandazioni della Commissione su questioni inerenti alla migrazione. Essi decidono della loro
 pubblicazione.
 
+5
+
+Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° apr. 2013 (RU 2012 6947).
+
 7
 
 142.205
 Art. 23
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Mediazione
 
@@ -520,7 +520,7 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 13 settembre 20005 sull’integrazione degli stranieri è abrogata.
+L’ordinanza del 13 settembre 20006 sull’integrazione degli stranieri è abrogata.
 Art. 29
 
 Disposizione transitoria
@@ -529,7 +529,7 @@ Nel 2008 l’UFM può concedere contributi finanziari nel quadro dei crediti sta
 in virtù dell’articolo 55 LStr, onde garantire il buon proseguimento di progetti già
 sostenuti sinora.
 
-5
+6
 
 8
 
@@ -551,4 +551,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 10
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
