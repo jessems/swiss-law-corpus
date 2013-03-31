@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4202/show_as_json"
+version: "2013-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4203/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.01.2013)
+Vom 25.05.2004 (Stand 01.04.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -173,7 +173,9 @@ beschliesst:
 <sup>1</sup> Namens des Departementes werden unterzeichnet:
 
 - a)\* …
-- b)\* vom Vorsteher oder von der Vorsteherin des Amtes für Volksschule und Kindergarten:
+- a<sup>bis</sup>)\* vom Departementssekretär oder von der Departementssekretärin:
+  -  Bewilligung des Besuchs von allgemein bildenden Schulen auf der Sekundarstufe II und von tertiären Bildungsgängen ausserhalb des Kantons.
+- b)\* vom Vorsteher oder von der Vorsteherin des Volksschulamtes:
   -  Befreiung von der Schulpflicht (§ 20 VSG);
   -  …
   -  …
@@ -396,6 +398,8 @@ GS 99, 156
 | 03.09.2012 | 01.01.2013 | § 4 Abs. 1, g), 11. | aufgehoben | GS 2012, 55 |
 | 03.09.2012 | 01.01.2013 | § 4 Abs. 1, j), 3. | aufgehoben | GS 2012, 55 |
 | 25.09.2012 | 01.01.2013 | § 7 Abs. 1, a), 2. | geändert | GS 2012, 68 |
+| 18.12.2012 | 01.04.2013 | § 5 Abs. 1, a<sup>bis</sup>) | eingefügt | GS 2012, 87 |
+| 18.12.2012 | 01.04.2013 | § 5 Abs. 1, b) | geändert | GS 2012, 87 |
 | 06.05.2013 | 01.01.2012 | § 4 Abs. 1, l), 7. | aufgehoben | GS 2013, 13 |
 | 06.05.2013 | 01.01.2012 | § 7 Abs. 1, a), 6. | eingefügt | GS 2013, 13 |
 
@@ -483,7 +487,9 @@ GS 99, 156
 | § 4 Abs. 1, q) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, r) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 5 Abs. 1, a) | 01.04.2008 | 01.08.2008 | aufgehoben | - |
+| § 5 Abs. 1, a<sup>bis</sup>) | 18.12.2012 | 01.04.2013 | eingefügt | GS 2012, 87 |
 | § 5 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
+| § 5 Abs. 1, b) | 18.12.2012 | 01.04.2013 | geändert | GS 2012, 87 |
 | § 5 Abs. 1, b), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 5 Abs. 1, b), 2. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 5 Abs. 1, b), 3. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
