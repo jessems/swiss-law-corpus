@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordinanza del DFF del 9 gennaio 2012 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130201-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 9 gennaio 2012 (Stato 1° febbraio 2013)
+del 9 gennaio 2012 (Stato 1° aprile 2013)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 6 capoversi 2–4 e 7 capoverso 1 dell’ordinanza del
@@ -149,13 +149,13 @@ MMP
 VMP
 BUT
 
-96.25
-250.45
-628.95
+85.45
+241.20
+626.55
 
-96.50
-290.65
-702.75
+89.60
+286.75
+706.30
 
 d 
 
@@ -176,13 +176,13 @@ tra la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-96.25
-250.45
-628.95
+85.45
+241.20
+626.55
 
-96.50
-290.65
-702.75
+89.60
+286.75
+706.30
 
 0.00
 0.00
@@ -195,8 +195,8 @@ Paesi + aiuto interno
 
 2
 
-Aggiornato dal n. I dell’O del DFF e del 1° feb. 2013, in vigore dal 1° feb. 2013
-(RU 2013 437).
+Aggiornato dai n. I delle O del DFF del 1° feb. 2013 (RU 2013 437) e del 17 apr. 2013, in
+vigore dal 1° apr. 2013 (RU 2013 1209).
 RS 632.10 all.
 
 Aliquote dei contributi all’esportazione dei prodotti agricoli di base
@@ -231,11 +231,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-699.50
+694.30
 
 =
 
-274.30
+242.70
 
 Altre esportazioni6
 
@@ -266,11 +266,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-855.00
+859.40
 
 =
 
-273.40
+253.20
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -299,11 +299,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-764.50
+762.00
 
 =
 
-206.70
+172.30
 Aliquota
 (fr./100 kg)
 
@@ -334,11 +334,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-853.70
+858.20
 
 =
 
-274.80
+254.40
 
 Fatto salvo l’art. 2 cpv. 2.
 Fatto salvo l’art. 2 cpv. 2.
@@ -411,24 +411,24 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-31.45a
-31.45a
-31.45a
-31.45a
-31.45a
-31.45a
-31.45a
-31.45a
+34.05a
+34.05a
+34.05a
+34.05a
+34.05a
+34.05a
+34.05a
+34.05a
 25.90c
 
-34.50b
-34.50b
-34.50b
-34.50b
-34.50b
-34.50b
-34.50b
-34.50b
+35.85b
+35.85b
+35.85b
+35.85b
+35.85b
+35.85b
+35.85b
+35.85b
 25.90c
 
 L’aliquota dei contributi all’esportazione è calcolata in base alla
