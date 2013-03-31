@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "426"
 title: "Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/53776/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/53777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10112"
 format: "pdf"
 ---
@@ -12,21 +12,22 @@ format: "pdf"
 Nr. 426
 Beschluss
 über die Gebühren für die Angebote der Berufsund Studienberatung
-vom 22. März 2005* (Stand 1. Januar 2007)
+vom 22. März 2005* (Stand 1. April 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1 sowie auf
 § 48 Absätze 5 und 6 des Gesetzes über die Berufsbildung und die Weiterbildung vom
-12. September 20052, 3
+12. September 2005 2, 3
 auf Antrag des Bildungs- und Kulturdepartementes,
 beschliesst:
 
 §1
 
 Grundsatz
-Erwachsene haben für Informations- und Beratungsgespräche der Berufs- und Studienberatung Gebühren zu entrichten.
 
 1
+
+Erwachsene haben für Informations- und Beratungsgespräche der Berufs- und Studienberatung Gebühren zu entrichten.
 
 2
 Für Kinder und Jugendliche, deren Erziehungsberechtigte, Bezügerinnen und Bezüger
@@ -53,18 +54,15 @@ Fassung des Ingresses gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem
 2
 2
 
+Nr. 426
 Die Gebühren für ein Beratungsgespräch betragen pro Stunde:
 – Normaltarif (inkl. MWSt.)
 – Erwachsene in der Erst- oder einer Vollzeitausbildung (inkl. MWSt.)
 
-Nr. 426
-
-Fr. 80.–
-Fr. 40.–4
-
 §3
 
 Inkrafttreten
+
 Der Beschluss tritt am 1. April 2005 in Kraft. Er ist zu veröffentlichen.
 
 Luzern, 22. März 2005
@@ -74,4 +72,7 @@ Der Staatsschreiber: Viktor Baumeler
 
 4
 
-Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 471).
+Fassung gemäss Änderung 15. Januar 2013, in Kraft seit dem 1. April 2013 (G 2013 32).
+
+Fr. 120.–
+Fr. 80.– 4
