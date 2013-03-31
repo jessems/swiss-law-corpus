@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/4"
 title: "Verordnung über die Vergütung von Inkonvenienzen bei der Kantonspolizei"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/4/versions/1004/show_as_json"
+version: "2013-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/4/versions/1005/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7544"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ V A/11/4
 
 Verordnung über die Vergütung von Inkonvenienzen bei der Kantonspolizei
 
-Vom 16.12.2008 (Stand 01.01.2009)
+Vom 16.12.2008 (Stand 01.04.2013)
 
 Der Regierungsrat,
 
@@ -26,6 +26,8 @@ verordnet:
 <sup>1</sup> Diese Verordnung regelt die Vergütungen, die der Kanton seinen Polizeifunktionären und Sicherheitsassistenten für besondere Leistungen zusätzlich zum Lohn ausbezahlt.
 
 <sup>2</sup> Polizeifunktionäre und Sicherheitsassistenten bei denen diese besonderen Leistungen im Lohn abgegolten werden, haben keinen Anspruch auf zusätzliche Vergütungen.
+
+<sup>3</sup> Bei regelmässiger und während einer gewissen Dauer erfolgten Abend- und Nachtarbeit sowie Arbeit an Sonn- und Feiertagen gemäss Artikel 2, Pikettdienst gemäss Artikel 3 sowie Schichtdienst auf der Einsatzzentrale gemäss Artikel 4 werden die Vergütungen anteilsmässig auch während den Ferien, bei Dienstleistungen in der Armee, sowie bei Krankheit, bei Unfall bis max. 14 Wochen und bei Mutterschaftsurlaub ausgerichtet. \*
 
 ###### Art. 2 Abend- und Nachtarbeit, Arbeit an Sonn- und Feiertagen
 
@@ -100,11 +102,13 @@ SBE XI/1 64
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | SBE XI/1 64 |
+| 23.04.2013 | 01.04.2013 | Art. 1 Abs. 3 | eingefügt | SBE 2013 14 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | SBE XI/1 64 |
+| Art. 1 Abs. 3 | 23.04.2013 | 01.04.2013 | eingefügt | SBE 2013 14 |
 
 [^1]: GS II C/1/1
