@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/173200/fr"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/173202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -39,13 +39,13 @@ construits avec l’aide de l’Etat au sens de l’alinéa 2, lettre b, sont so
 ceux visés à l’article 2 de la loi du 21 juin 1991 au bénéfice d’un capital de dotation fourni par l’Etat sont soumis à un contrôle permanent des loyers tant qu’ils sont propriété de l’Etat, de
 corporations de droit public ou d’un organisme visé à l’article 2 de la loi du 21 juin 1991. (16)
 
-Chapitre II Acquisition de terrains et de biens-fonds immobiliers(37)
+Chapitre II Acquisition de terrains et de biens-fonds immobiliers(38)
 Section 1 En général
-Art. 2 (37) Politique d’acquisition
+Art. 2 (38) Politique d’acquisition
 L'Etat et les communes, dans le cadre de leur politique générale d'acquisition de terrains et de biens-fonds immobiliers qui peuvent être affectés à la construction de logements,
 disposent, outre la possibilité d'achat de gré à gré, du droit de préemption légal et d'expropriation qui leur est conféré par la présente loi aux fins de construction de logements d'utilité
 publique.
-Art. 2A (37) Fonds propre affecté pour la construction de logements d'utilité publique
+Art. 2A (38) Fonds propre affecté pour la construction de logements d'utilité publique
 1 Un montant de 35 000 000 F est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et
 par la loi pour la construction de logements d'utilité publique, du 24 mai 2007.
 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du
@@ -204,7 +204,7 @@ qui ont pour but principal la construction, l’acquisition et l’exploitation 
 présent article.(31)
 3 Chaque fondation présente un rapport d’activités annuel au Conseil d’Etat.
 Art. 14B(28) Fortune
-1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes. (34)
+1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes. (35)
 2 La dotation peut consister dans l’octroi de crédits ou dans la donation d’immeubles.
 3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à l’article 80A de la constitution de la République et canton de Genève, du 24
 mai 1847.
@@ -289,7 +289,7 @@ Art. 15 Modalités de l’aide
 l’encouragement à la construction de logements d’utilité publique. Il peut octroyer chaque forme d’aide partiellement ou totalement, séparément ou cumulativement, avec une ou
 plusieurs autres, en tenant compte notamment de la catégorie de logements considérés.
 2 L’aide de l’Etat est subordonnée à des critères d’économie des coûts de production et d’exploitation, de qualité des logements et de leur environnement et en matière d’énergie, à des
-économies d’énergie et à une minimisation du recours aux énergies non renouvelables conformément aux exigences de la législation en la matière.(33)
+économies d’énergie et à une minimisation du recours aux énergies non renouvelables conformément aux exigences de la législation en la matière.(34)
 3 Les aides de l’Etat, telles que définies à l’article 1, alinéa 2, lettre b, sont destinées en priorité à des logements d’utilité publique construits par des collectivités publiques, des
 corporations de droit public, des coopératives d’habitations et des organismes à but non lucratif.(25)
 Art. 16(21) Catégories d’immeubles
@@ -364,6 +364,7 @@ durée ne pouvant excéder 25 ans, à compter de la mise en exploitation de l’
 2 Cette subvention personnalisée s’élève au maximum à 1 800 F la pièce par an, pendant une période de 20 ans à compter de la mise en exploitation de l’immeuble. Ce montant
 maximum est ensuite réduit chaque année de 100 F par pièce, de la 21e à la 25 e année. Dès la 26 e année, la subvention personnalisée est supprimée.
 3 Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu.
+4 Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu. (33)
 
 § 2 Régime fiscal (25)
 Art. 24(25) Impôt immobilier complémentaire
@@ -406,7 +407,7 @@ c) des immeubles comprenant des chambres individuelles lorsqu’ils sont exploit
 âgées ou d’infirmes;(25)
 d) (25)
 e) des immeubles dans le cadre desquels un bail associatif est conclu au profit d’une association sans but lucratif. (25)
-Art. 27(34) Plans techniques et financiers
+Art. 27(35) Plans techniques et financiers
 Les plans techniques et financiers, notamment les normes applicables à l’état locatif, doivent être préalablement agréés par le Conseil d’Etat, qui peut déléguer cette compétence à un
 département. Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel agrément.
 Art. 28 Entretien
@@ -431,23 +432,23 @@ Taux d’effort
 3 Les taux d’effort sont les suivants :
 a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes
 
-18%
+20%
 
 b) pour une occupation supérieure à celle visée à la lettre a
 
-16%
+18%
 
 c) pour une occupation inférieure à celle visée à la lettre a
 
-20%
+22%
 
 d) en cas de sous-occupation au sens de l’article 31C
 
-26%
+28%
 
 e) lorsque le barème de sortie est atteint
 
-26%(25)
+28%(33)
 
 Accès au logement
 
@@ -470,8 +471,8 @@ Surtaxe
 Dépassement du barème de sortie
 Surtaxe accrue, congé
 
-4 Dès que le revenu du locataire dépasse le barème de sortie, le taux d’effort est porté à 26% et le propriétaire de l’immeuble peut être requis par le département chargé d’appliquer la
-loi, ci-après le département, de résilier le bail.(25)
+4 Dès que le revenu du locataire dépasse le barème de sortie, le taux d’effort est porté à 28% et le propriétaire de l’immeuble peut être requis par le département chargé d’appliquer la
+loi, ci-après le département, de résilier le bail.(33)
 5 (18)
 Avis au locataire
 
@@ -493,18 +494,17 @@ revenu (barème de sortie), de non-paiement des surtaxes ou de défaut d’une a
 constitué son domicile civil et fiscal dans le canton.
 Fortune
 
-2 Les logements des immeubles visés à l’article 16, catégories 1, 2 et 4, sont destinés aux personnes dont la fortune n’est pas manifestement excessive. Les montants relatifs à la
-prévoyance professionnelle (2e et 3 e piliers) ne sont, en principe, pas pris en compte dans l’établissement de la fortune. (25)
+2 Les logements des immeubles visés à l’article 16, catégories 1, 2 et 4, sont destinés aux personnes dont la fortune n’est pas manifestement excessive. (33)
 3 Peuvent accéder à un logement soumis à la présente loi les personnes assujetties à l’impôt sur le revenu à Genève et ayant, en principe, résidé à Genève pendant deux années
 continues dans les cinq dernières années.(25)
 Art. 31C(6) Définitions
 1 Au sens de la présente loi, les termes ci-après ont la signification suivante :
-a) revenu : par revenu, il faut entendre le revenu déterminant, c'est-à-dire l'ensemble des ressources au sens des articles 17 et suivants de la loi sur l'imposition des personnes
-physiques, du 27 septembre 2009, du titulaire du bail, additionnées à celles des autres personnes occupant le logement, dont à déduire une somme de 10 000 F pour la première
-personne, de 7 500 F pour la deuxième personne et de 5 000 F par personne dès la troisième personne occupant le logement;(38)
+a) revenu : par revenu, il faut entendre le revenu déterminant résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, du titulaire
+du bail, additionné à celui des autres personnes occupant le logement, dont à déduire une somme de 10 000 F pour la première personne, de 7 500 F pour la deuxième personne
+et de 5 000 F par personne dès la troisième personne occupant le logement;(33)
 b) loyer effectif : le loyer effectif du logement équivaut au loyer autorisé, au sens des articles 27 et 42, à l’exclusion des frais de chauffage et d’eau chaude et du loyer du garage.
 Lorsque le loyer perçu est inférieur au loyer autorisé, il est tenu compte de celui-là;
-c) loyer théorique : le loyer théorique du logement s’obtient en multipliant le revenu par le taux d’effort visé à l’article 30;
+c) loyer théorique :le loyer théorique du logement s’obtient en multipliant le revenu par le taux d’effort visé à l’article 30;
 d) taux d’effort : le taux d’effort est le pourcentage minimum du revenu déterminant à consacrer au loyer; (18)
 e) sous-occupation : il y a sous-occupation lorsque le nombre de pièces du logement dépasse de plus de deux unités le nombre de personnes occupant le logement; (25)
 f) personnes occupant le logement : sont considérées comme occupant le logement, les personnes ayant un domicile légal, déclaré à l’office cantonal de la population, identique
@@ -541,9 +541,9 @@ mention en est faite au registre foncier.
 2 Les créances de l'Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d'une hypothèque légale assimilée à celle prévue à l'article 147, alinéa 1, lettre d,
 chiffre 3, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. Cette hypothèque prend naissance sans inscription dès l'exigibilité
 des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d'application de
-l'article 17, alinéa 3, de la valeur de l'immeuble, à dire d'expert. Elle peut être inscrite au registre foncier à titre déclaratif. (40)
+l'article 17, alinéa 3, de la valeur de l'immeuble, à dire d'expert. Elle peut être inscrite au registre foncier à titre déclaratif. (41)
 3 Le Conseil d’Etat peut renoncer à l’inscription de l’hypothèque légale visée à l’alinéa 2 pour des immeubles propriété de collectivités publiques. (25)
-Art. 36(35) Recouvrement
+Art. 36(36) Recouvrement
 Le recouvrement des impôts, subventions, créances et amendes prévus par l'article 34, s'effectue selon le mode fixé à l'article 36 de la loi relative à la perception et aux garanties des
 impôts des personnes physiques et des personnes morales, du 26 juin 2008.
 
@@ -578,6 +578,7 @@ Art. 39A(18) Principe
 2 Le locataire d’un immeuble non soumis à la présente loi peut également être mis au bénéfice d’une allocation de logement dans les mêmes conditions, pour autant que le logement
 qu’il occupe réponde aux normes fixées à l’article 39B.
 3 Le Conseil d’Etat détermine les conditions auxquelles le locataire a droit à une allocation, ainsi que le calcul de celle-ci. (23)
+4 Le cumul entre l'allocation de logement et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu. (33)
 
 Section 2(18) Conditions particulières dans les immeubles autres que les HBM, HLM et HCM
 Art. 39B(18) Conditions relatives au logement
@@ -628,7 +629,6 @@ b) les échanges et les transferts effectués dans le cadre d’opérations de r
 4° du 8 mai 1980, zone industrielle du Bois-de-Bay. (3)
 
 Chapitre VI Protection des locataires
-
 Section 1 En matière de loyers
 Art. 42 Modification de l’état locatif
 1 Pendant toute la durée du contrôle des loyers institué par l’article 1, alinéa 3, l’état locatif agréé de l’immeuble ne peut être modifié qu’en raison de la diminution légale des prestations
@@ -660,7 +660,7 @@ ou non intervenu.
 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7.
 4 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours.
 5 Si le bail porte sur des locaux commerciaux, les voies de droit sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 88 et suivants de la loi sur
-l’organisation judiciaire, du 26 septembre 2010.(39)
+l’organisation judiciaire, du 26 septembre 2010.(40)
 
 Section 2 Autres domaines de protection
 Art. 45(25) Application de la législation fédérale
@@ -668,7 +668,7 @@ Les locataires de logements ou de locaux soumis à la présente loi bénéficien
 le titre huitième du code des obligations (bail à loyer). Les articles 31 à 31C de la présente loi sont réservés.
 Art. 46 Procédure
 1 Les juridictions de protection des locataires et la procédure devant celles-ci sont réglées par la loi organisant la commission de conciliation en matière de baux et loyers, du 28
-novembre 2010, et par les articles 88 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.(39)
+novembre 2010, et par les articles 88 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.(40)
 2 Les réclamations adressées à l’administration et leur suite éventuelle ne privent pas leurs auteurs de leur droit à agir devant les autorités judiciaires compétentes.
 Art. 47 Bail type
 Le Conseil d’Etat, après consultation des milieux intéressés, établit un bail type obligatoire pour les logements et les locaux soumis au contrôle des loyers. A ce bail est jointe une notice
@@ -705,7 +705,7 @@ g) immeubles appartenant aux fondations de droit public créées en vertu :
 1° de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919,
 2° de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923,
 3° de la loi autorisant le Conseil d’Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948.
-3 (36)
+3 (37)
 4 Les immeubles construits en vertu de la loi concernant l’attribution de subventions pour la construction et la transformation de maisons d’accueil pour personnes âgées, du 30 juin
 1967, ne bénéficiant pas d’une autre aide de l’Etat en faveur du logement, ne sont pas soumis aux dispositions de la présente loi.
 Aide de l’Etat
@@ -713,6 +713,7 @@ Aide de l’Etat
 5 Toutefois, si l’aide de l’Etat consiste notamment dans l’octroi de subventions ou d’une exonération fiscale, le Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24 de la présente loi;
 b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
+
 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
 
 RSG
@@ -813,14 +814,16 @@ a. : section 5 du chap. II
 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5;
 n.t. : 14F/1
 32. n.t. : 4/3
-33. n.t. : 15/2
-34. n.t. : 14B/1, 27
-35. n.t. : 36
-36. a. : 51/2h, 51/3
-37. n. : 2A; n.t. : chap. II, 2
-38. n.t. : 31C/1a
-39. n.t. : 35/2, 44/5, 46/1
-40. n.t. : 35/2
+33. n. : 23B/4, 39A/4;
+n.t. : 30/3, 31/4, 31B/2, 31C/1a
+34. n.t. : 15/2
+35. n.t. : 14B/1, 27
+36. n.t. : 36
+37. a. : 51/2h, 51/3
+38. n. : 2A; n.t. : chap. II, 2
+39. n.t. : 31C/1a
+40. n.t. : 35/2, 44/5, 46/1
+41. n.t. : 35/2
 
 30.08.2001 27.10.2001
 
@@ -830,6 +833,7 @@ n.t. : 14F/1
 07.10.2005 10.12.2005
 17.02.2006 29.04.2006
 20.05.2007 19.06.2007
+20.05.2007 01.04.2013
 16.12.2007 29.01.2008
 14.03.2008 13.01.2009
 26.06.2008 01.01.2009
