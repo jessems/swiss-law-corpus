@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Ordinanza del 2 febbraio 2000 sugli impianti di trasporto in condotta (OITC)"
 short: "OITC"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20080701-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di trasporto in condotta
 746.11
 
 (OITC)
-del 2 febbraio 2000 (Stato 1° luglio 2008)
+del 2 febbraio 2000 (Stato 1° aprile 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 52 capoverso 2 della legge federale del 4 ottobre 19631 sugli impianti
@@ -91,7 +91,7 @@ Vigilanza tecnica
 1 La vigilanza tecnica degli impianti di trasporto in condotta compete all’Ispettorato
 
 federale degli oleo e gasdotti (Ispettorato).
-2 In merito a questioni tecniche decide l’Ufficio su richiesta dell’Ispettorato.
+2 In merito a questioni tecniche decide l’Ufficio federale su richiesta dell’Ispettorato.
 
 Sezione 2: Procedura di approvazione dei piani
 Art. 5
@@ -184,18 +184,10 @@ a.
 
 un rapporto relativo all’impatto dell’impianto sull’ambiente secondo l’ordinanza del 19 ottobre 19883 concernente l’esame dell’impatto sull’ambiente;
 
-b.
-
-una valutazione dell’entità dei danni che un incidente rilevante ai sensi
-dell’ordinanza del 27 febbraio 19914 sulla protezione contro gli incidenti rilevanti può provocare alla popolazione o all’ambiente;
-
-c.
-
-se necessario in base ai risultati della valutazione di cui all’articolo 6
-dell’ordinanza sulla protezione contro gli incidenti rilevanti un’analisi dei
-rischi ai sensi dell’allegato 4.1 dell’ordinanza sulla protezione contro gli
-incidenti rilevanti;
-
+b.4 un breve rapporto secondo l’articolo 5 capoverso 3 dell’ordinanza del
+27 febbraio 19915 sulla protezione contro gli incidenti rilevanti (OPIR);
+c.6 se necessario in base ai risultati della valutazione di cui all’articolo 6 OPIR,
+un’analisi dei rischi ai sensi dell’allegato 4.4 OPIR;
 d.
 
 una perizia idro-geologica circa le zone con presenza di acque sotterranee
@@ -206,7 +198,7 @@ cadute di pietre, valanghe o erosioni);
 e.
 
 cartografie di protezione del suolo conformemente alle direttive sulla protezione del suolo adottate dall’Ufficio federale dell’energia il 1° gennaio
-19975.
+19977.
 
 Art. 8
 
@@ -218,6 +210,8 @@ I piani del progetto comprendono:
 3
 4
 5
+6
+7
 
 a.
 
@@ -231,10 +225,14 @@ piani d’insieme in scala 1:5000 o 1:10 000;
 c.
 
 piani di situazione secondo l’articolo 10 in scala 1:1000 oppure 1:500;
-[RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l'O del 4 apr. 2007
+[RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l’O del 4 apr. 2007
 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (RS 746.12).
 RS 814.011
+Nuovo testo giusta il n. III dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013
+(RU 2013 749).
 RS 814.012
+Nuovo testo giusta il n. II dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013
+(RU 2013 749).
 Ottenibile presso l’Ufficio federale dell’energia, Monbijoustrasse 74, 3003 Berna.
 
 3
@@ -250,7 +248,7 @@ piani d’oggetto e piani-tipo;
 e.
 
 piani delle opere annesse, ivi compresi i fabbricati e le opere di genio civile,
-con piani di facciate e di configurazione dei dintorni e indicanti le zone protette secondo gli articoli 15 e 19 dell’ordinanza del 20 aprile 19836 sulle prescrizioni di sicurezza degli impianti di trasporto in condotta;
+con piani di facciate e di configurazione dei dintorni e indicanti le zone protette secondo gli articoli 15 e 19 dell’ordinanza del 20 aprile 19838 sulle prescrizioni di sicurezza degli impianti di trasporto in condotta;
 
 f.
 
@@ -279,8 +277,8 @@ Contenuto dei piani di situazione
 
 I piani di situazione comprendono:
 
-6
-7
+8
+9
 
 4
 
@@ -298,7 +296,7 @@ Comune, il nome e l’indirizzo del proprietario;
 
 c.
 
-le zone protette e l’indicazione delle distanze di sicurezza secondo gli articoli 10–19 dell’ordinanza del 20 aprile 19837 sulle prescrizioni di sicurezza
+le zone protette e l’indicazione delle distanze di sicurezza secondo gli articoli 10–19 dell’ordinanza del 20 aprile 19839 sulle prescrizioni di sicurezza
 degli impianti di trasporto in condotta;
 
 d.
@@ -314,9 +312,9 @@ f.
 
 la pressione massima di servizio;
 
-[RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l'O del 4 apr. 2007
+[RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l’O del 4 apr. 2007
 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (RS 746.12).
-[RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l'O del 4 apr. 2007
+[RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l’O del 4 apr. 2007
 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (RS 746.12).
 
 746.11
@@ -488,7 +486,7 @@ b.
 Ordinanza
 
 Sezione 3: Costruzione
-Art. 178
+Art. 1710
 
 Piani di costruzione
 
@@ -530,7 +528,7 @@ Domanda di permesso d’esercizio
 all’Ufficio federale una domanda di un nuovo permesso d’esercizio o di complemento del permesso già esistente.
 2 Alla domanda devono essere allegati:
 
-8
+10
 
 a.
 
@@ -545,7 +543,7 @@ c.
 la conferma che le piante d’insieme in scala 1:25 000 complete dei segnali di
 demarcazione richiesti sono state distribuite ai Comuni ed ai servizi di soccorso interessati.
 
-Nuovo testo giusta il n. 4 dell'all. all'O del 21 mag. 2008, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 4 dell’all. all’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2745).
 
 7
@@ -881,13 +879,13 @@ pressione d’esercizio superiore a 500 000 Pa (5 bar), è necessario il consens
 dell’ufficio cantonale competente. Le condizioni da soddisfare sono regolate
 dall’articolo 27.
 
-Sezione 7:9 …
-Art. 29 a 33
+Sezione 7: …
+Art. 29 a 3311
 
-9
+11
 
-Abrogata dal n. 4 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
-vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
+Abrogati dal n. 4 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
+vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
 
 11
 
@@ -965,7 +963,7 @@ Art. 37
 
 Abrogazione del diritto vigente
 
-L’ordinanza dell’11 settembre 196810 sugli impianti di trasporto in condotta è abrogata.
+L’ordinanza dell’11 settembre 196812 sugli impianti di trasporto in condotta è abrogata.
 Art. 38
 
 Disposizioni transitorie
@@ -984,7 +982,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-10
+12
 
 [RU 1968 1079, 1970 969, 1972 532, 1976 789, 1983 600, 1986 1436,
 1991 748 art. 24 n. 2, 1993 879 all. 3 n. 15 2609, 1996 2418]
