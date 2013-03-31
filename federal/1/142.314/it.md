@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2012-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20120613/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20120613-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa al trattamento di dati personali
 142.314
 
 (Ordinanza 3 sull’asilo, OAsi 3)
-dell’11 agosto 1999 (Stato 13 giugno 2012)
+dell’11 agosto 1999 (Stato 1° aprile 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -84,7 +84,7 @@ Nuovo testo giusta il n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vi
 12 dic. 2008 (RU 2008 5421).
 3
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo
-testo giusta il n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
 4
 LF del 20 giu. 2003 sul sistema d’informazione per il settore degli stranieri e dell’asilo
 (RS 142.51).
@@ -161,13 +161,13 @@ menti giuridici.
 2
 
 RS 142.281
-Introdotta dal n. I dell'O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic.
-2008 (RU 2008 5421).
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic.
-2008 (RU 2008 5421).
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic.
-2008 (RU 2008 5421).
+Introdotta dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 
 142.314
 
@@ -181,10 +181,11 @@ Banca dati Finasi
 
 somme forfettarie giusta gli articoli 20, 22, 24, 26, 28 e 31 dell’ordinanza 2
 dell’11 agosto 199912 sull’asilo (OAsi 2) e l’articolo 18 dell’ordinanza del 24 ottobre 200713 sull’integrazione degli stranieri (OIntS).
-2 La banca dati Finasi contiene i seguenti dati personali di rifugiati, rifugiati ammes-
+2 La banca dati Finasi contiene i seguenti dati personali di richiedenti l’asilo, persone
 
-si provvisoriamente e apolidi: cognome, nome, data di nascita, cittadinanza, attività
-lucrativa e numero personale.
+ammesse provvisoriamente, rifugiati e apolidi: cognome, nome, data di nascita,
+cittadinanza, attività lucrativa, numero personale, numero d’assicurato AVS e
+numero UST del Comune di domicilio.14
 3 I dati sono registrati per motivi di controllo nella banca dati Finasi per una durata
 
 di tre anni. Trascorso questo termine i documenti designati dall’Archivio federale
@@ -192,7 +193,7 @@ come non degni di essere archiviati sono cancellati.
 4 Hanno accesso ai dati i collaboratori dell’UFM che si occupano del versamento
 
 delle somme forfettarie.
-Art. 1f14
+Art. 1f15
 
 Banca dati sui casi medici
 
@@ -201,7 +202,7 @@ Banca dati sui casi medici
 è intesa ad agevolare una prassi unitaria riguardo ai casi medici.
 2 Hanno accesso ai dati i collaboratori dell’UFM che si occupano dei casi medici.
 
-Art. 1g15
+Art. 1g16
 
 Banca dati Aiuto individuale al ritorno
 
@@ -211,7 +212,7 @@ individuali al ritorno versati ai richiedenti l’asilo.
 2 Hanno accesso alla banca dati i collaboratori dell’UFM che si occupano del con-
 
 trollo e della valutazione dell’aiuto individuale al ritorno.
-Art. 1h16
+Art. 1h17
 
 Banca dati LINGUA
 
@@ -227,22 +228,25 @@ non figura nella banca dati.
 14
 15
 16
+17
 
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic.
-2008 (RU 2008 5421).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 RS 142.312
 RS 142.205
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic.
-2008 (RU 2008 5421).
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic.
-2008 (RU 2008 5421).
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic.
-2008 (RU 2008 5421).
+Nuovo testo giusta il n. III dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 
 3
 
 142.314
-Art. 1i17
+Art. 1i18
 
 Migrazione
 
@@ -259,7 +263,7 @@ portata dell’accesso e il diritto a trattare i dati.
 e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati e
 disciplina la verbalizzazione automatica del trattamento dei dati e la sicurezza dei
 dati.
-Art. 1j18
+Art. 1j19
 
 Banca dati DOPO
 
@@ -312,8 +316,8 @@ intervistatore LINGUA.
 
 a.
 
-17
 18
+19
 
 4
 
@@ -322,8 +326,8 @@ per la pianificazione dell’audizione, in particolare i numeri di riferimento, 
 nazionalità, la lingua nonché la data e il luogo in cui è stata depositata la
 domanda d’asilo;
 
-Introdotto dal n. I dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
-Introdotto dal n. I dell'O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
 
 142.314
 
@@ -333,7 +337,7 @@ b.
 
 con il sistema di gestione del personale BV PLUS, per trasferire i dati rilevanti per la retribuzione secondo il capoverso 1 lettera c.
 
-Art. 219
+Art. 220
 
 Divieto di comunicare i dati
 (art. 97 cpv. 1 e 2 LAsi)
@@ -353,14 +357,14 @@ Se per l’esecuzione di un allontanamento è necessario trasmettere al Paese d�
 o di provenienza le impronte digitali della persona interessata, da tale trasmissione
 non deve trasparire che la persona interessata ha presentato una domanda d’asilo in
 Svizzera.
-Art. 420
+Art. 421
 
 Collaborazione con le autorità preposte al perseguimento penale
 (art. 98a LAsi)
 
 L’UFM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato
-commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 195121 sullo statuto dei rifugiati.
-Art. 522
+commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 195122 sullo statuto dei rifugiati.
+Art. 523
 
 Dati biometrici
 (art. 98b LAsi)
@@ -378,14 +382,14 @@ fotografie.
 
 2 L’accesso ai dati di cui al capoverso 1 è retto dall’allegato 1 dell’ordinanza del
 
-12 aprile 200623 concernente il sistema d’informazione centrale sulla migrazione
+12 aprile 200624 concernente il sistema d’informazione centrale sulla migrazione
 (ordinanza SIMIC). I dati biometrici sono registrati nel sistema AFIS. Esso non
 contiene dati personali relativi agli interessati.
-19
 20
 21
 22
 23
+24
 
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5611).
@@ -399,12 +403,12 @@ RS 142.513
 5
 
 142.314
-Art. 624
+Art. 625
 
 Migrazione
 
 Esame dei dati biometrici
-(art. 99 LAsi e art. 13 cpv. 2 LSISA25)
+(art. 99 LAsi e art. 13 cpv. 2 LSISA26)
 
 1 Non sono rilevati i dati biometrici di fanciulli di età inferiore a 14 anni accompa-
 
@@ -433,7 +437,7 @@ organi di polizia ad autorità estere soltanto con il consenso dell’UFM.
 
 dell’UFM, quest’ultimo decide, giusta l’articolo 97 capoverso 1 della LAsi, circa
 l’ammissibilità della trasmissione del risultato alle autorità estere.
-Art. 6a26
+Art. 6a27
 
 Comunicazione di dati personali a uno Stato non vincolato
 da nessuno degli Accordi di associazione alla normativa di Dublino
@@ -443,9 +447,9 @@ da nessuno degli Accordi di associazione alla normativa di Dublino
 capoverso 3 LAsi se sono fornite garanzie sufficienti, risultanti segnatamente dalle
 clausole contrattuali, sui punti seguenti:
 
-24
 25
 26
+27
 
 6
 
@@ -472,8 +476,8 @@ la trasmissione dei dati ad altri Stati che non garantiscono un adeguato livello
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5611).
 RS 142.51
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic.
-2008 (RU 2008 5421).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 
 142.314
 
@@ -502,7 +506,7 @@ la sicurezza dei dati è garantita;
 k.
 la persona interessata ha il diritto di fare appello a un’autorità indipendente
 se ritiene che il trattamento dei suoi dati sia illecito.
-Art. 7 e 827
+Art. 7 e 828
 Art. 9
 
 Comunicazione in singoli casi
@@ -525,7 +529,7 @@ comunali nonché a organizzazioni private, se esse ne hanno bisogno per
 l’adempimento dei loro compiti legali e se il trattamento da parte dell’autorità richiedente è compatibile con lo scopo definito in materia dalla legge.
 2 La consegna di liste con dati personali a privati è vietata.
 
-Art. 1128
+Art. 1129
 Art. 12
 
 Sicurezza dei dati
@@ -535,11 +539,11 @@ Sicurezza dei dati
 prende i provvedimenti tecnici e organizzativi appropriati secondo le
 disposizioni di protezione dei dati per prevenire la perdita, la falsificazione, la distruzione e il trattamento non autorizzato dei dati.
 
-2 …29
+2 …30
 
-27
 28
 29
+30
 
 Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
@@ -557,7 +561,7 @@ Migrazione
 3 In caso di trasporto o di trasmissione di dati personali occorre garantire che non
 
 possano essere letti, copiati, modificati o cancellati senza autorizzazione.
-4 e 5 …30
+4 e 5 …31
 
 Art. 13
 
@@ -569,7 +573,7 @@ Art. 14
 
 Statistica, pianificazione e ricerca
 
-1 …31
+1 …32
 2 A scopo di ricerca o di pianificazione, l’UFM può comunicare dati personali ad
 
 autorità, a università e a loro istituti nonché a organizzazioni private. I dati devono
@@ -582,8 +586,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-30
 31
+32
 
 8
 
@@ -595,9 +599,9 @@ centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 O 3 sull’asilo
 
 142.314
-Allegati 1 e 232
+Allegati 1 e 233
 
-32
+33
 
 Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
@@ -611,58 +615,59 @@ Migrazione
 Allegato 3
 
 Modifica del diritto vigente
-…33
+…34
 
-33
+34
 
 10
 
 Le mod. possono essere consultate alla RU 1999 2351.
 
+142.314
+
 O 3 sull’asilo
 
-142.314
-Allegato 434
+Allegato 435
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Dublino
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-34
 35
 36
 37
 38
+39
 
 a.
 
-Accordo del 26 ottobre 200435 tra la Confederazione Svizzera e la Comunità
+Accordo del 26 ottobre 200436 tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 Stato competente per l’esame di una domanda di asilo introdotta in uno degli
 Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 200436 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200437 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 200837 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 200838 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 200838 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 200839 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
 stati membri o in Svizzera.
 
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic.
-2008 (RU 2008 5421).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 RS 0.142.392.68
 RS 0.362.32
 RS 0.142.393.141
@@ -674,7 +679,7 @@ RS 0.142.395.141
 
 Migrazione
 
-Allegato 539
+Allegato 540
 (art. 1i)
 
 Livelli d’accesso e autorizzazioni per il trattamento
@@ -750,11 +755,12 @@ Settore Acquisizione e gestione dei dati
 
 Settore Analisi linguistiche
 
-39
+40
 
 12
 
-Introdotto dal n. II dell'O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+Introdotto dal n. II dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5775).
 
 142.314
 

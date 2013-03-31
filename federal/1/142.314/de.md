@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2012-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20120613/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20120613-de-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20130401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3
 142.314
 
 (Asylverordnung 3, AsylV 3)
-vom 11. August 1999 (Stand am 13. Juni 2012)
+vom 11. August 1999 (Stand am 1. April 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -182,35 +182,33 @@ schalen nach den Artikeln 20, 22, 24, 26, 28 und 31 der Asylverordnung 2 vom
 11. August 199912 (AsylV 2) und Artikel 18 der Verordnung vom 24. Oktober
 200713 über die Integration von Ausländerinnen und Ausländern (VIntA) benötigt
 werden.
-2 Sie enthält folgende Personendaten von Flüchtlingen, vorläufig aufgenommenen
+2 Sie enthält folgende Personendaten von Asylsuchenden, vorläufig Aufgenomme-
 
-Flüchtlingen und Staatenlosen: Name, Vorname, Geburtsdatum, Staatsangehörigkeit, Erwerbstätigkeit und Personennummer.
+nen, Flüchtlingen und Staatenlosen: Name, Vorname, Geburtsdatum, Staatsangehörigkeit, Erwerbstätigkeit, Personennummer, AHV-Versichertennummer und BFSNummer ihrer Wohnsitzgemeinde.14
 3 Die Daten werden zu Kontrollzwecken drei Jahre in Finasi gespeichert. Danach
 
 werden die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten gelöscht.
 4 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die mit
 
 der Auszahlung der Pauschalen befasst sind.
-Art. 1f14
+Art. 1f15
 
 Datenbank Medizinalfälle
 
 1 In der Datenbank Medizinalfälle werden Sachverhalt und Entscheid bei Medizinal-
 
-fällen gesammelt. Dadurch soll ein einheitlicher Umgang mit Medizinalfällen erleichtert werden.
+fällen gesammelt. Dadurch soll ein einheitlicher Umgang mit Medizinalfällen
+erleichtert werden.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die mit
 Medizinalfällen befasst sind.
 
-Art. 1g15
+Art. 1g16
 
 Datenbank individuelle Rückkehrhilfe
 
 1 In der Datenbank individuelle Rückkehrhilfe werden die Abrechnungen der an
 
 Asylsuchende ausbezahlten individuellen Rückkehrhilfe erfasst.
-2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die mit
-
-der Kontrolle und der Auswertung der individuellen Rückkehrhilfe befasst sind.
 
 10
 11
@@ -218,6 +216,7 @@ der Kontrolle und der Auswertung der individuellen Rückkehrhilfe befasst sind.
 13
 14
 15
+16
 
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
@@ -225,6 +224,8 @@ Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kra
 12. Dez. 2008 (AS 2008 5421).
 SR 142.312
 SR 142.205
+Fassung gemäss Ziff. III der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
+(AS 2012 6951).
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
@@ -233,9 +234,13 @@ Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kra
 3
 
 142.314
-Art. 1h16
 
 Migration
+
+2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die mit
+der Kontrolle und der Auswertung der individuellen Rückkehrhilfe befasst sind.
+
+Art. 1h17
 
 Datenbank LINGUA
 
@@ -245,13 +250,13 @@ sowie der Asylsuchenden, von denen ein LINGUA-Gutachten erstellt wird, gespeiche
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des BFM, die in
 
 der Fachstelle LINGUA beschäftigt sind.
-Art. 1j17
+Art. 1j18
 
 Datenbank DOPO
 
-1 In der Datenbank DOPO werden von Personen, die
+1 In der Datenbank DOPO werden von Personen, die für die Planung und Durchfüh-
 
-für die Planung und Durchführung der Anhörung erforderlich sind, die folgenden Daten gespeichert:
+rung der Anhörung erforderlich sind, die folgenden Daten gespeichert:
 a.
 
 Personalien;
@@ -298,22 +303,16 @@ Interviewerin oder Interviewer LINGUA.
 
 4 Die Datenbank DOPO weist die folgenden Schnittstellen auf:
 
-16
+a.
+
 17
+18
 
 4
-
-a.
 
 zum System ZEMIS, um die Daten der Asylsuchenden, die zur Planung der
 Anhörung notwendig sind, abzurufen, insbesondere die Referenznummern,
 die Nationalität, die Sprache sowie Datum und Ort der Gesuchseinreichung;
-
-b.
-
-zum Personalinformationssystem BV PLUS, um die für die Entlöhnung nach
-Absatz 1 Buchstabe c relevanten Daten zu übernehmen.
-
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 13. Juni 2012
@@ -321,9 +320,14 @@ Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 13. Juni 2012
 
 Asylverordnung 3
 
-Art. 1i18
+b.
 
 142.314
+
+zum Personalinformationssystem BV PLUS, um die für die Entlöhnung nach
+Absatz 1 Buchstabe c relevanten Daten zu übernehmen.
+
+Art. 1i19
 
 Informationssystem MIDES
 (Art. 99a Abs. 3, 99b, 99c und 99d Abs. 1 AsylG)
@@ -338,7 +342,7 @@ und der Umfang des Zugriffs sowie die Berechtigung zur Datenbearbeitung festgele
 
 und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und regelt
 die automatische Protokollierung der Datenbearbeitung und die Datensicherheit.
-Art. 219
+Art. 220
 
 Verbot der Datenbekanntgabe
 (Art. 97 Abs. 1 und 2 AsylG)
@@ -356,20 +360,20 @@ Datenbekanntgabe zwecks Beschaffung von Reisepapieren
 Ist es für den Vollzug einer Wegweisung notwendig, dem Heimat- oder Herkunftsstaat die Fingerabdrücke der betroffenen Person weiterzugeben, so darf aus dieser
 Weitergabe nicht erkenntlich sein, dass die betroffene Person in der Schweiz ein
 Asylgesuch eingereicht hat.
-Art. 420
+Art. 421
 
 Zusammenarbeit mit Strafverfolgungsbehörden
 (Art. 98a AsylG)
 
 Das BFM übermittelt den zuständigen Strafverfolgungsbehörden Informationen und
 Beweismittel, wenn ernsthafte Gründe für den Verdacht auf ein Verbrechen nach
-Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 195121 über
+Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 195122 über
 die Rechtsstellung der Flüchtlinge bestehen.
 
-18
 19
 20
 21
+22
 
 Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5775).
@@ -382,7 +386,7 @@ SR 0.142.30
 5
 
 142.314
-Art. 522
+Art. 523
 
 Migration
 
@@ -402,12 +406,12 @@ Fotos.
 
 2 Der Zugriff auf die Daten nach Absatz 1 ist in Anhang 1 der Verordnung vom
 
-12. April 200623 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses
+12. April 200624 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses
 enthält keine Angaben zur Person der Betroffenen.
-Art. 624
+Art. 625
 
 Abnahme und Auswertung von biometrischen Daten
-(Art. 99 AsylG und Art. 13 Abs. 2 BGIAA25)
+(Art. 99 AsylG und Art. 13 Abs. 2 BGIAA26)
 
 1 Von Kindern unter 14 Jahren in Begleitung eines Elternteils werden keine bio-
 
@@ -438,10 +442,10 @@ dürfen von den Polizeistellen nur mit Zustimmung des BFM an ausländische Behö
 denjenigen des BFM überein, so entscheidet dieses nach Artikel 97 Absatz 1 des
 AsylG, ob die Weiterleitung der Ergebnisse an ausländische Behörden zulässig ist.
 
-22
 23
 24
 25
+26
 
 6
 
@@ -454,7 +458,7 @@ SR 142.51
 
 Asylverordnung 3
 
-Art. 6a26
+Art. 6a27
 
 142.314
 
@@ -462,8 +466,9 @@ Bekanntgabe von Personendaten an einen Staat, der durch
 keines der Dublin-Assoziierungsabkommen gebunden ist
 (Art. 102c Abs. 3 und 4 AsylG)
 
-Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102c Absatz 3 AsylG liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer
-Bearbeitung Folgendes gewährleisten:
+Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102c
+Absatz 3 AsylG liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und
+ihrer Bearbeitung Folgendes gewährleisten:
 a.
 
 Die Grundsätze der Rechtmässigkeit, von Treu und Glauben der Datenbearbeitung sowie der Richtigkeit der Daten werden beachtet.
@@ -511,7 +516,7 @@ k.
 Die betroffene Person hat das Recht, eine unabhängige Behörde anzurufen,
 wenn sie der Auffassung ist, die Bearbeitung ihrer Daten sei unzulässig.
 
-Art. 7 und 827
+Art. 7 und 828
 Art. 9
 
 Bekanntgabe im Einzelfall
@@ -526,8 +531,8 @@ nahmsweise kann die Adresse bekannt gegeben werden, wenn die um Auskunft
 ersuchende Person nachweist, dass sie diese zur Durchsetzung von bestehenden
 Rechtsansprüchen oder zur Wahrnehmung anderer schutzwürdiger Interessen benötigt.
 
-26
 27
+28
 
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
@@ -550,7 +555,7 @@ Erfüllung ihrer gesetzlichen Aufgaben benötigen und die Bearbeitung durch die
 ersuchende Behörde mit dem Bearbeitungszweck nach dem Gesetz vereinbar ist.
 2 Die Abgabe von Listen mit Personendaten an Privatpersonen ist nicht zulässig.
 
-Art. 1128
+Art. 1129
 Art. 12
 
 Datensicherheit
@@ -559,11 +564,11 @@ Datensicherheit
 
 organisatorischen und technischen Massnahmen gegen Verlust, Verfälschung,
 Zerstörung und unbefugtes Bearbeiten der Daten.
-2 …29
+2 …30
 3 Beim Transport oder bei der Weitergabe von Personendaten ist sicherzustellen,
 
 dass diese nicht unbefugt gelesen, kopiert, verändert oder gelöscht werden können.
-4–5 …30
+4–5 …31
 
 Art. 13
 
@@ -576,7 +581,7 @@ Art. 14
 
 Statistik, Planung und Forschung
 
-1 …31
+1 …32
 2 Das BFM kann Personendaten zu Forschungs- oder Planungszwecken Behörden,
 
 Universitäten und deren Instituten sowie privaten Organisationen bekannt geben.
@@ -589,10 +594,10 @@ Art. 15
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
-28
 29
 30
 31
+32
 
 8
 
@@ -609,9 +614,9 @@ Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
 
 Asylverordnung 3
 
-Anhänge 1 und 232
+Anhänge 1 und 233
 
-32
+33
 
 Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
 Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
@@ -625,51 +630,51 @@ Migration
 Anhang 3
 
 Änderung bisherigen Rechts
-…33
+…34
 
-33
+34
 
 10
 
-Die Änderungen können unter AS 1999 2351 konsultiert werden.
+Die Änderung kann unter AS 1999 2351 konsultiert werden.
 
 Asylverordnung 3
 
 142.314
-Anhang 434
+Anhang 435
 (Art. 1 Abs. 2)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-34
 35
 36
 37
 38
+39
 
 a.
 
-Abkommen vom 26. Oktober 200435 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 200436 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 200436 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200437 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 200837 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
+Protokoll vom 28. Februar 200838 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
 Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 200838 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
+Protokoll vom 28. Februar 200839 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
@@ -687,7 +692,7 @@ SR 0.142.395.141
 
 Migration
 
-Anhang 539
+Anhang 540
 (Art. 1i)
 
 Umfang des Zugriffs und Berechtigung zur Datenbearbeitung
@@ -763,7 +768,7 @@ Sicherheit:
 
 Externe Mitarbeitende Bereich Sicherheit
 
-39
+40
 
 12
 
