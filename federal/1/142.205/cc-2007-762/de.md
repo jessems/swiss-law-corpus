@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Verordnung vom 24. Oktober 2007 über die Integration von Ausländerinnen und Ausländern (VIntA)"
 short: "VIntA"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20080101-de-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20130401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Ausländern
 142.205
 
 (VIntA)
-vom 24. Oktober 2007 (Stand am 1. Januar 2008)
+vom 24. Oktober 2007 (Stand am 1. April 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 55 Absatz 3, 58 Absatz 5 und 87 Absatz 1 Buchstabe a
@@ -76,7 +76,7 @@ SR 142.31
 
 142.205
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Migration
 
 3 Sie hat in erster Linie über die Regelstrukturen zu erfolgen, namentlich über die
 
@@ -215,7 +215,7 @@ SR 142.201
 
 142.205
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Migration
 
 3. Kapitel: Aufgaben des Bundes und der Kantone
 Art. 8
@@ -294,9 +294,9 @@ Art. 11
 
 Beitragsgewährung
 
-1 Das BFM kann finanzielle Beiträge nach Artikel 55 AuG im Rahmen der bewillig-
+1 Das BFM kann finanzielle Beiträge nach Artikel 55 AuG im Rahmen der bewil-
 
-ten Kredite gewähren, um Projekte und kantonale Programme zu fördern.
+ligten Kredite gewähren, um Projekte und kantonale Programme zu fördern.
 2 Die finanziellen Beiträge für kantonale Programme werden vom BFM mit den
 
 Kantonen vertraglich vereinbart. Diese Vereinbarungen beinhalten namentlich die
@@ -363,7 +363,7 @@ von nationaler Bedeutung zu fördern und die den Erfahrungsaustausch zwischen de
 
 142.205
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Migration
 
 2 Das Eidgenössische Justiz- und Polizeidepartement (Departement) kann weitere
 
@@ -372,9 +372,9 @@ Art. 14
 
 Schwerpunktprogramm
 
-1 Das Departement erlässt auf Antrag des BFM ein Schwerpunktprogramm (Prioritä-
+1 Das Departement erlässt auf Antrag des BFM ein Schwerpunktprogramm (Priori-
 
-tenordnung). Dieses wird vom BFM unter Mitwirkung der Kommission erstellt.
+tätenordnung). Dieses wird vom BFM unter Mitwirkung der Kommission erstellt.
 2 Übersteigt die Zahl der eingereichten oder zu erwartenden Gesuche die verfüg-
 
 baren Mittel, werden die Gesuche aufgrund des Schwerpunktprogramms beurteilt.
@@ -432,10 +432,7 @@ pro vorläufig aufgenommene Person eine einmalige Integrationspauschale von
 6000 Franken. Diese ist zweckgebunden und dient namentlich der Förderung der
 beruflichen Integration und des Erwerbs einer Landessprache.
 
-2 80 % der Integrationspauschale werden als Basispauschale, die restlichen 20 %
-
-erfolgsorientiert ausgerichtet. Als Indikator für die Messung des Erfolgs gilt namentlich die Erwerbsquote der Erwerbsfähigen unter Berücksichtigung der kantonalen
-Arbeitsmarktsituation.
+2 …5
 3 Das BFM richtet die Pauschale nach Absatz 1 an die kantonalen Ansprechstellen
 
 für Integrationsfragen (Art. 9) aus. Sie sorgen dafür, dass die Förderungsmassnahmen mit den Projekten und Programmen nach den Artikeln 11 und 12 koordiniert
@@ -470,12 +467,17 @@ Tätigkeitsbereich
 derinnen und Ausländern, einschliesslich von Asylsuchenden, anerkannten Flüchtlingen und vorläufig aufgenommenen Personen, ergeben.
 2 Sie koordiniert ihre Tätigkeit mit weiteren Eidgenössischen Kommissionen.
 
+5
+
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. April 2013
+(AS 2012 6947).
+
 7
 
 142.205
 Art. 21
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Migration
 
 Information
 
@@ -536,7 +538,7 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 13. September 20005 über die Integration von Ausländerinnen
+Die Verordnung vom 13. September 20006 über die Integration von Ausländerinnen
 und Ausländern wird aufgehoben.
 Art. 29
 
@@ -549,7 +551,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-5
+6
 
 [AS 2000 2281, 2005 4769]
 
@@ -559,4 +561,4 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 10
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Migration
