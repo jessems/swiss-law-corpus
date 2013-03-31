@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.560"
 title: "Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.560/versions/1610/show_as_json"
+version: "2013-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.560/versions/3576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1513"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Entschädigung der nebenamtlichen Richterinnen und Richter
 
-Vom 21.09.2010 (Stand 01.01.2013)
+Vom 21.09.2010 (Stand 01.04.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -29,17 +29,22 @@ beschliesst:
 
 <sup>1</sup> Für die gestützt auf dieses Dekret entschädigten Personen sind weitergehende, im Dekret nicht erwähnte Ansprüche (wie namentlich Lohnfortzahlung bei Krankheit und Mutterschaft) ausgeschlossen.
 
-###### § 3 Friedensrichter- und Statthalteramt
+###### § 3 Friedensrichteramt \*
 
-<sup>1</sup> Die Friedensrichterinnen und Friedensrichter sowie Statthalterinnen und Statthalter werden pauschal pro erledigten Fall entschädigt.
+<sup>1</sup> Die Friedensrichterinnen und Friedensrichter werden pauschal pro erledigten Fall entschädigt. \*
 
 <sup>2</sup> Die Fallpauschale beträgt bei Erledigung
 
-- a) ohne durchgeführte Verhandlung
-- b) nach durchgeführter Verhandlung, ohne Urteil oder Urteilsvorschlag
-- c) nach durchgeführter Verhandlung, mit Urteil oder Urteilsvorschlag
+- a) \* ohne durchgeführte Verhandlung, ohne Entscheid, Vergleich oder Urteilsvorschlag
+- a<sup>bis</sup>) \* ohne durchgeführte Verhandlung, mit Entscheid, Vergleich oder Urteilsvorschlag
+- b) \* nach durchgeführter Verhandlung, ohne Entscheid, Vergleich oder Urteilsvorschlag
+- c) \* nach durchgeführter Verhandlung, mit Entscheid, Vergleich oder Urteilsvorschlag
 
-<sup>3</sup> Die Friedensrichterinnen und Friedensrichter sowie Statthalterinnen und Statthalter erhalten zudem pauschal einen Beitrag von Fr. 500.– pro Jahr zur Abgeltung nicht fallbezogener Auskunftserteilungen und zur Deckung ihrer Aufwendungen und Infrastrukturkosten.
+<sup>3</sup> Die Friedensrichterinnen und Friedensrichter erhalten zudem pauschal einen Beitrag von Fr. 700.– pro Jahr zur Abgeltung nicht fallbezogener Auskunftserteilungen und zur Deckung ihrer Aufwendungen und Infrastrukturkosten. \*
+
+<sup>4</sup> Sie erhalten zudem eine fallbezogene Auslagenpauschale. Die Höhe dieser Pauschale wird nach Anhörung des Verbands aargauischer Friedensrichterinnen und Friedensrichter durch die Justizleitung festgesetzt. \*
+
+<sup>5</sup> Die geschäftsführenden Friedensrichterinnen und Friedensrichter erhalten für jeden in ihrem Kreis registrierten Fall eine Entschädigung von Fr. 5.–. \*
 
 ###### § 4 Schlichterinnen und Schlichter der Schlichtungsbehörden für Miete und Pacht und der Schlichtungsstelle für Gleichstellungsfragen
 
@@ -165,6 +170,15 @@ i.V. Ommerli
 | 06.12.2011 | 01.01.2013 | § 18 Abs. 1 | geändert | 2012/6-05 |
 | 06.12.2011 | 01.01.2013 | § 20 Abs. 1 | geändert | 2012/6-05 |
 | 06.12.2011 | 01.01.2013 | § 20 Abs. 2 | geändert | 2012/6-05 |
+| 05.06.2012 | 01.04.2013 | § 3 | Titel geändert | 2013/1-11 |
+| 05.06.2012 | 01.04.2013 | § 3 Abs. 1 | geändert | 2013/1-11 |
+| 05.06.2012 | 01.04.2013 | § 3 Abs. 2, lit. a) | geändert | 2013/1-11 |
+| 05.06.2012 | 01.04.2013 | § 3 Abs. 2, lit. a<sup>bis</sup>) | eingefügt | 2013/1-11 |
+| 05.06.2012 | 01.04.2013 | § 3 Abs. 2, lit. b) | geändert | 2013/1-11 |
+| 05.06.2012 | 01.04.2013 | § 3 Abs. 2, lit. c) | geändert | 2013/1-11 |
+| 05.06.2012 | 01.04.2013 | § 3 Abs. 3 | geändert | 2013/1-11 |
+| 05.06.2012 | 01.04.2013 | § 3 Abs. 4 | eingefügt | 2013/1-11 |
+| 05.06.2012 | 01.04.2013 | § 3 Abs. 5 | eingefügt | 2013/1-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -172,6 +186,15 @@ i.V. Ommerli
 |---|---|---|---|---|
 | Erlass | 21.09.2010 | 01.01.2011 | Erstfassung | 2010/5-20 |
 | § 1 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| § 3 | 05.06.2012 | 01.04.2013 | Titel geändert | 2013/1-11 |
+| § 3 Abs. 1 | 05.06.2012 | 01.04.2013 | geändert | 2013/1-11 |
+| § 3 Abs. 2, lit. a) | 05.06.2012 | 01.04.2013 | geändert | 2013/1-11 |
+| § 3 Abs. 2, lit. a<sup>bis</sup>) | 05.06.2012 | 01.04.2013 | eingefügt | 2013/1-11 |
+| § 3 Abs. 2, lit. b) | 05.06.2012 | 01.04.2013 | geändert | 2013/1-11 |
+| § 3 Abs. 2, lit. c) | 05.06.2012 | 01.04.2013 | geändert | 2013/1-11 |
+| § 3 Abs. 3 | 05.06.2012 | 01.04.2013 | geändert | 2013/1-11 |
+| § 3 Abs. 4 | 05.06.2012 | 01.04.2013 | eingefügt | 2013/1-11 |
+| § 3 Abs. 5 | 05.06.2012 | 01.04.2013 | eingefügt | 2013/1-11 |
 | § 4 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 | § 5 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-05 |
 | § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
