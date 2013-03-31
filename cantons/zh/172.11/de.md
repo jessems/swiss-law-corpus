@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/123540/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/123545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ und der kantonalen Verwaltung (VOG RR)
 (vom 18. Juli 2007)1
 Der Regierungsrat,
 gestützt auf §§ 30 Abs. 2 und 38 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni
-2005 (OG RR)4,
+2005 (OG RR)5,
 beschliesst:
 
 1. Teil: Regierungsrat
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 5
 
@@ -279,9 +279,9 @@ Rückfragen zur Verfügung stehen und rasch verbindliche Abklärungen gewährlei
 c. Staatskanzlei
 
 § 22. 1 Die Staatskanzlei nimmt folgende Aufgaben wahr:
-a. Unterstützung der Mitglieder des Regierungsrates bei der Wahrnehmung ihrer Vertretungsaufgaben in Konferenzen und Gremien,
-die nicht in den Zuständigkeitsbereich einer Direktion fallen,
+Unterstützung der Mitglieder des Regierungsrates bei der Wahrnehmung ihrer Vertretungsaufgaben in Konferenzen und Gremien, die nicht in den Zuständigkeitsbereich einer Direktion fallen,
 b. Betreuung von Aussenbeziehungen, die nicht in den Zuständigkeitsbereich einer Direktion fallen,
+a.
 
 6
 
@@ -289,23 +289,21 @@ VOG RR
 
 172.11
 
-c. Unterstützung des Regierungsrates beim Controlling der Aussenbeziehungen.
+c.
+
+Unterstützung des Regierungsrates beim Controlling der Aussenbeziehungen,
+d.23 Antragstellung an den Regierungsrat für die Berichterstattung
+gemäss § 34 q Abs. 2 des Kantonsratsgesetzes vom 5. April 19814.
 2 Die Staatskanzlei kann die Erfüllung ihrer Aufgaben im Einzelfall
 dem Koordinationsgremium für Aussenbeziehungen (KAB) gemäss
 § 74 übertragen.
-§ 23. 1 Die zuständige Direktion lässt sich vom Regierungsrat ein Mandate
-Verhandlungsmandat erteilen:
-a. vor der Aufnahme von Verhandlungen für den Abschluss von interkantonalen oder internationalen Verträgen, die rechtsetzende oder
-anderweitige Inhalte von besonderer Tragweite umfassen,
-b. für die Mitwirkung in Konferenzen und Gremien, die zu Entscheiden von besonderer Tragweite führen.
-2 Das Mandat enthält insbesondere:
+§ 23.24 1 Die zuständige Direktion holt beim Regierungsrat in den VerhandlungsFällen von § 7 a OG RR5 ein Verhandlungsmandat ein. In weiteren mandate
+Fällen der Aufnahme von Vertragsverhandlungen oder der Mitwirkung in interkantonalen Konferenzen und Gremien kann sie ein Mandat einholen.
+2 Das Verhandlungsmandat enthält insbesondere:
 a. Vorgehens- und Terminplanung,
-b. Zuständigkeiten,
-c. inhaltliche Vorgaben,
-d. Berichterstattung,
-e. Abschluss und Genehmigung.
-3 In den übrigen Fällen kann sich die zuständige Direktion ein
-Mandat erteilen lassen.
+b. inhaltliche Vorgaben,
+c. Berichterstattung,
+d. Zuständigkeit für Abschluss und Genehmigung von Verträgen.
 § 24. Stellungnahmen des Regierungsrates, die eines seiner Mit- Stellungnahmen
 glieder in der Plenarversammlung der Konferenz der Kantonsregie- in der Konferenz
 Kantonsrungen abgibt, erfordern einen vorgängigen Beschluss des Regierungs- der
@@ -324,7 +322,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 7
 
@@ -336,7 +334,7 @@ VOG RR
 
 § 27. 1 Die Kommunikationsabteilung des Regierungsrates unterstützt diesen bei seinen Informations- und Kommunikationsaufgaben
 und nimmt die Informationsaufgaben gemäss § 26 Abs. 2 lit. d und e
-OG RR4 wahr.
+OG RR5 wahr.
 2 Sie erfüllt insbesondere folgende Aufgaben:
 a. Orientierung der Öffentlichkeit über aktuelle Geschäfte und Beschlüsse des Regierungsrates,
 b. Information der Stimmberechtigten im Vorfeld kantonaler Volksabstimmungen,
@@ -384,7 +382,7 @@ B. Geschäfte
 Geschäftsarten:
 a. Überblick
 a. Mitteilungen,
-b.11 Orientierung Aussenbeziehungen,
+b.12 Orientierung Aussenbeziehungen,
 c. Kenntnisnahmen,
 d. Termine,
 e. Informationen zum Kantonsrat,
@@ -414,7 +412,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 9
 
@@ -502,7 +500,7 @@ Verwaltungseinheit delegiert, gilt deren Eingabe als solche der Direktion.
 2 Die Eingaben werden den Akten beigelegt.
 3 Die Konferenz der Generalsekretärinnen und -sekretäre regelt
 die Einzelheiten.
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 11
 
@@ -569,12 +567,12 @@ VOG RR
 172.11
 
 D. Verhandlung und Beschlussfassung
-§ 47. 1 Wenn es die Umstände erfordern und keine Zeit für die AusserDurchführung einer Sitzung gemäss §§ 13 ff. OG RR4 zur Verfügung ordentliche
+§ 47. 1 Wenn es die Umstände erfordern und keine Zeit für die AusserDurchführung einer Sitzung gemäss §§ 13 ff. OG RR5 zur Verfügung ordentliche
 steht, kann die Regierungspräsidentin oder der Regierungspräsident Beschlussfassung
 einzelne Geschäfte schriftlich oder auf andere Weise verhandeln und
 beschliessen lassen.
 2 Diese Beschlüsse sind den in Sitzungen gefassten gleichgestellt.
-§ 48. 1 Das Begehren, einen Minderheitsantrag gemäss § 16 Abs. 4 MinderheitsOG RR4 im Protokoll vermerken zu lassen, ist unverzüglich nach der anträge
+§ 48. 1 Das Begehren, einen Minderheitsantrag gemäss § 16 Abs. 4 MinderheitsOG RR5 im Protokoll vermerken zu lassen, ist unverzüglich nach der anträge
 Beschlussfassung zu stellen und nachfolgend sobald als möglich zu
 begründen.
 2 Der Minderheitsantrag wird unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Er wird nicht veröffentlicht.
@@ -596,21 +594,19 @@ tragen die Namen der Regierungspräsidentin oder des Regierungspräsidenten und 
 oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern zugestellt werden.
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
+§ 51. Die Beschlüsse werden in der Regel durch Protokollauszug Eröffnung von
+Beschlüssen
+oder ausnahmsweise durch besondere Mitteilung eröffnet.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 13
 
 172.11
-Eröffnung von
-Beschlüssen
 
 VOG RR
 
-§ 51. Die Beschlüsse werden in der Regel durch Protokollauszug
-oder ausnahmsweise durch besondere Mitteilung eröffnet.
 F. Geschäftskontrolle und Datenbanken
-
 Geschäftskontrolle und
 Datenbanken
 
@@ -631,13 +627,13 @@ a. Herausgabe der amtlichen Publikationsorgane,
 b. Förderung und Koordination der Nutzung von elektronischen
 Mitteln zur Kommunikation und für den Geschäftsverkehr mit
 der Öffentlichkeit (e-Government),
-c.5 Koordination der Umsetzung des Gesetzes über die Information
+c.6 Koordination der Umsetzung des Gesetzes über die Information
 und den Datenschutz vom 12. Februar 2007 (IDG)2 durch die kantonale Verwaltung,
 d. Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbesondere Organisation von Anlässen,
 e. Postdienst und Weibeldienst,
 f.
 Beglaubigungen,
-g.21 Entgegennahme von Betreibungsurkunden, insbesondere Zahlungsbefehlen, und Erhebung des Rechtsvorschlags,
+g.22 Entgegennahme von Betreibungsurkunden, insbesondere Zahlungsbefehlen, und Erhebung des Rechtsvorschlags,
 h. weitere Aufgaben gemäss dieser Verordnung.
 
 Ausserordentliche
@@ -698,7 +694,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 15
 
@@ -727,7 +723,7 @@ b. die Unterstellung der Leitungen der Verwaltungseinheiten gemäss
 Anhang 2 dieser Verordnung,
 c. die Zuweisung der einzelnen Aufgabenbereiche,
 d. Vertretungsbefugnisse und Finanzkompetenzen,
-e.5 Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG2 erforderlichen
+e.6 Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG2 erforderlichen
 Regelungen.
 2 Vertretungsbefugnisse und Finanzkompetenzen werden schriftlich festgehalten.
 3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann ein
@@ -784,7 +780,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 17
 
@@ -870,7 +866,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 19
 
@@ -935,54 +931,68 @@ Inkrafttreten
 OS 62, 273; Begründung siehe ABl 2007, 1333.
 LS 170.4.
 3 LS 170.7.
-4 LS 172.1.
-5 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft
+4 LS 171.1.
+5 LS 172.1.
+6 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft
 seit 1. Oktober 2008.
-6 Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In
+7 Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In
 Kraft seit 1. Januar 2010.
-7 Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In
+8 Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In
 Kraft seit 1. Januar 2010.
-8 Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft
+9 Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft
 seit 1. Juli 2010.
-9 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft
+10 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft
 seit 1. Juli 2010.
-10 Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft
+11 Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft
 seit 1. Juli 2011.
-11 Eingefügt durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft
+12 Eingefügt durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft
 seit 1. August 2011.
-12 Fassung gemäss RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft
+13 Fassung gemäss RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft
 seit 1. August 2011.
-13 Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In
+14 Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In
 Kraft seit 1. August 2011.
-14 Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
+15 Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
 seit 1. August 2011.
-15 Eingefügt durch RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
+16 Eingefügt durch RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
 seit 1. Januar 2012.
-16 Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
+17 Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
 seit 1. Januar 2012.
-17 Fassung gemäss RRB vom 28. September 2011 (OS 66, 864; ABl 2011, 2945).
+18 Fassung gemäss RRB vom 28. September 2011 (OS 66, 864; ABl 2011, 2945).
 In Kraft seit 1. Januar 2012.
-18 Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In
-Kraft seit 1. November 2012.
-19 Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
-seit 1. Januar 2013.
-20 Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
-seit 1. Januar 2013.
-21 Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In
-Kraft seit 1. Januar 2013.
 2
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 21
 
 172.11
 
+19
+
 VOG RR
+
+Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In
+Kraft seit 1. November 2012.
+20 Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
+seit 1. Januar 2013.
+21 Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
+seit 1. Januar 2013.
+22 Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In
+Kraft seit 1. Januar 2013.
+23 Eingefügt durch RRB vom 12. Dezember 2012 (OS 68, 107; ABl 2012-12-21).
+In Kraft seit 1. April 2013.
+24 Fassung gemäss RRB vom 12. Dezember 2012 (OS 68, 107; ABl 2012-12-21).
+In Kraft seit 1. April 2013.
+
+22
+
+VOG RR
+
+172.11
 
 Anhang 1: Zuständigkeitsbereiche der Direktionen
 (§ 58)
-A. Direktion der Justiz und des Innern12, 14, 15, 17
+A. Direktion der Justiz und des Innern13, 15, 16, 18
 1.
 2.
 3.
@@ -1008,8 +1018,6 @@ A. Direktion der Justiz und des Innern12, 14, 15, 17
 22.
 23.
 24.
-
-22
 
 Justizvollzug einschliesslich Begnadigungen
 Strafverfolgung Erwachsene einschliesslich Rechtshilfe und Auslieferungen
@@ -1037,11 +1045,15 @@ Enteignungsrecht
 Rechtsetzungstechnik
 Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-VOG RR
+1. 4. 13 - 80
+
+23
 
 172.11
 
-B. Sicherheitsdirektion12, 14, 16
+VOG RR
+
+B. Sicherheitsdirektion13, 15, 17
 1.
 2.
 3.
@@ -1086,6 +1098,8 @@ C. Finanzdirektion
 11.
 12.
 
+24
+
 Finanz- und Rechnungswesen sowie Finanzcontrolling
 Vermögensverwaltung und Tresorerie
 Steuerwesen und Steuerverwaltung
@@ -1099,15 +1113,11 @@ Personalvorsorge
 Zentrale Beschaffung von Drucksachen und Material
 Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-1. 1. 13 - 79
-
-23
+VOG RR
 
 172.11
 
-VOG RR
-
-D. Volkswirtschaftsdirektion9
+D. Volkswirtschaftsdirektion10
 1.
 2.
 3.
@@ -1160,14 +1170,15 @@ E. Gesundheitsdirektion
 1.
 2.
 
-24
-
 Gesundheitswesen einschliesslich Prävention und Gesundheitsförderung,
 Aufsicht und Bewilligungen
 Somatische und Psychiatrische Versorgung
 
-VOG RR
+1. 4. 13 - 80
 
+25
+
+172.11
 3.
 4.
 5.
@@ -1176,7 +1187,7 @@ VOG RR
 8.
 9.
 
-172.11
+VOG RR
 
 Spitalwesen und -finanzierung
 Medizinisches und pharmazeutisches Berufswesen
@@ -1211,23 +1222,22 @@ Entwicklung, Produktion und Vertrieb von Lehrmitteln
 Aufsicht über die Lehrbetriebe
 
 G. Baudirektion
-1.9 Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb
+1.10 Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb
 und Unterhalt)
-2.12 Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen, ausgenommen strategische Vorentscheide im Bereich der Strassen
+2.13 Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen, ausgenommen strategische Vorentscheide im Bereich der Strassen
 3. Planung, Bau und Unterhalt von Hochbauten und technischen Anlagen, Planung und Steuerung des Bestandes und der Nutzung der Betriebsliegenschaften des Kantons sowie der Spezialfonds
 4. Bewirtschaftung der Betriebsliegenschaften des Kantons
-5.12 Liegenschaftengeschäfte
+5.13 Liegenschaftengeschäfte
 6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
 7. Öffentliches Baurecht
 
-1. 1. 13 - 79
-
-25
-
-172.11
-8.
+26
 
 VOG RR
+
+172.11
+
+8.
 
 Begutachtungen (zu baulichen Aspekten im Bereich Staats- und weiterer
 Beiträge)
@@ -1236,7 +1246,7 @@ Beiträge)
 11. Raumplanung
 12. Vermessungswesen und Kantonsgrenzen
 13. Geographisches Informationssystem (GIS)
-14.12 Datenlogistik
+14.13 Datenlogistik
 15. Energie und Lufthygiene
 16. Wasserbau, Gewässernutzung, Gewässerschutz
 17. Abfallwirtschaft
@@ -1250,52 +1260,55 @@ Beiträge)
 25. Fischerei und Jagd
 26. Lärmschutz
 
-26
+1. 4. 13 - 80
 
-VOG RR
+27
 
 172.11
+
+VOG RR
 
 Anhang 2: Gliederung der Direktionen
 (§ 59)
 1. Justiz und Inneres
 1.1 Verwaltungseinheiten mit Amtsstruktur
 a. Amt für Justizvollzug
-b.9 Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung
+b.10 Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung
 Erwachsene)
-c.12 Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
+c.13 Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
 d. Gemeindeamt
 e. Handelsregisteramt
 f. Amt für berufliche Vorsorge und Stiftungen
 g. Statistisches Amt
 h. Staatsarchiv
 1.2 Weitere Verwaltungseinheiten
-a.9 Fachstelle für Gleichstellung von Frau und Mann
+a.10 Fachstelle für Gleichstellung von Frau und Mann
 b. Fachstelle für Integrationsfragen
 c. Fachstelle Kultur
 d. Kantonale Opferhilfestelle
-1.3 Administrativ angegliederte Einheiten12
+1.3 Administrativ angegliederte Einheiten13
 a. Bezirksratskanzleien
-b.15 Statthalterämter
-2. Sicherheitsdirektion16
+b.16 Statthalterämter
+2. Sicherheitsdirektion17
 2.1 Verwaltungseinheiten mit Amtsstruktur
 a. Kantonspolizei
 b. Strassenverkehrsamt
 c. Migrationsamt
 d. Amt für Militär und Zivilschutz
 e. Sozialamt
-f.19 Sportamt
+f.20 Sportamt
 
-1. 1. 13 - 79
+28
 
-27
+VOG RR
 
 172.11
-2.2 Weitere Verwaltungseinheiten 20
+
+2.2 Weitere Verwaltungseinheiten 21
 a. Passbüro
-b.9 Eichämter
+b.10 Eichämter
 c. Gewerbebewilligungen und Beglaubigungen
-d.11 Rekursabteilung
+d.12 Rekursabteilung
 3. Finanzdirektion
 3.1 Verwaltungseinheiten mit Amtsstruktur
 a. Finanzverwaltung
@@ -1309,21 +1322,18 @@ c. Versicherungskasse für das Staatspersonal
 3.3 Administrativ angegliederte Einheiten
 a. KANTAG Liegenschaften AG
 4. Volkswirtschaftsdirektion
-4.1 Verwaltungseinheiten mit Amtsstruktur9
+4.1 Verwaltungseinheiten mit Amtsstruktur10
 a. Amt für Wirtschaft und Arbeit
 b. Amt für Verkehr
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-28
+1. 4. 13 - 80
 
-VOG RR
-
-VOG RR
+29
 
 172.11
-
-5. Gesundheitsdirektion9, 10
+5. Gesundheitsdirektion10, 11
 5.1 Verwaltungseinheiten mit Amtsstruktur
 a. Psychiatrische Universitätsklinik Zürich
 b. Integrierte Psychiatrie Winterthur
@@ -1332,7 +1342,7 @@ d. Kantonsapotheke
 e. Kantonale Heilmittelkontrolle
 f. Kantonales Laboratorium
 g. Veterinäramt
-5.2 Weitere Verwaltungseinheiten8
+5.2 Weitere Verwaltungseinheiten9
 a. Kantonsärztlicher Dienst
 b. Kantonszahnärztlicher Dienst
 6. Bildungsdirektion
@@ -1347,15 +1357,15 @@ e. Lehrmittelverlag
 a. Hochbauamt
 b. Tiefbauamt
 c. Immobilienamt
-d.12 Amt für Raumentwicklung
+d.13 Amt für Raumentwicklung
 e. Amt für Abfall, Wasser, Energie und Luft
 f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a. Bauverfahren und Koordination Umweltschutz
 
-1. 1. 13 - 79
+30
 
-29
+VOG RR
 
 172.11
 
@@ -1369,7 +1379,7 @@ Verwaltungseinheit
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 
-1. Direktion der Justiz und des Innern9
+1. Direktion der Justiz und des Innern10
 1.1 Gemeindeamt
 
 1.2 Handelsregisteramt
@@ -1387,7 +1397,7 @@ gestützt auf das Finanzausgleichsgesetz,
 e. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden.
 Ordnungsbussen gemäss Art. 943 OR.
 
-2. Sicherheitsdirektion20
+2. Sicherheitsdirektion21
 2.1 Kantonspolizei, Strassenverkehrsamt, Migrationsamt, Amt für Militär
 und Zivilschutz, Sozialamt, Sportamt
 2.2 Passbüro, Eichämter
@@ -1399,12 +1409,12 @@ Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
 Verordnungen
 
-4. Volkswirtschaftsdirektion9
+4. Volkswirtschaftsdirektion10
 4.1 Amt für Wirtschaft und Arbeit
 
 4.2 Amt für Verkehr
 
-30
+1. 4. 13 - 80
 
 Gesamter Aufgabenbereich, einschliesslich
 Anordnungen betreffend die Erwerbstätigkeit
@@ -1414,24 +1424,25 @@ beim Vollzug des Strassengesetzes,
 b. Alle Aufgaben der Volkswirtschaftsdirektion
 im Bereich Flughafen und Luftverkehr.
 
-172.11
+31
 
-VOG RR
+172.11
 Verwaltungseinheit
 
+VOG RR
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 
-5. Gesundheitsdirektion6, 10
-5.19
+5. Gesundheitsdirektion7, 11
+5.110
 5.2
 5.3
-5.49
+5.410
 5.5
 5.6
 5.7
-5.89
-5.98
+5.810
+5.99
 
 Veterinäramt
 Kantonales Laboratorium
@@ -1455,17 +1466,17 @@ Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
 
-6. Bildungsdirektion7
+6. Bildungsdirektion8
 6.1 Hochschulamt
 6.2 Mittelschul- und Berufsbildungsamt
 
 6.3 Volksschulamt
 
-1. 1. 13 - 79
+32
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
-und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.12
+und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.13
 a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1,
 10, 14 Abs. 2 und 20,
 b. Anordnungen beim Vollzug von § 12
@@ -1480,11 +1491,9 @@ f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestütz
 auf § 62 Abs. 3 VSG,
 g. Ausrichtung von Staatsbeiträgen an Sonderschulen gestützt auf § 65 Abs. 1 VSG.
 
-31
+VOG RR
 
 172.11
-
-VOG RR
 
 Verwaltungseinheit
 
@@ -1498,12 +1507,14 @@ Ausbildungsbeiträgen,
 b. Aufsicht über die Adoptionsvermittlung.
 
 7. Baudirektion
-7.113, 18 Amt für Landschaft und Natur
+7.114, 19 Amt für Landschaft und Natur
 
-32
+1. 4. 13 - 80
 
 a. Anordnungen im Bereich Bodenschutz,
 b. Anordnungen im Bereich Direktzahlungen,
 c. Anordnungen im Bereich des landwirtschaftlichen Pachtrechtes, ausgenommen
 Entscheide über Einsprachen gegen den
 Pachtzins für Grundstücke.
+
+33
