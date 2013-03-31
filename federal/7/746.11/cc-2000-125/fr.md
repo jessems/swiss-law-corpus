@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Ordonnance du 2 février 2000 sur les installations de transport par conduites (OITC)"
 short: "OITC"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20080701-fr-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20130401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de transport par conduites
 746.11
 
 (OITC)
-du 2 février 2000 (Etat le 1er juillet 2008)
+du 2 février 2000 (Etat le 1er avril 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 52, al. 2, de la loi fédérale du 4 octobre 1963 sur les installations
@@ -187,28 +187,23 @@ Art. 7
 Rapport relatif à l’impact sur l’environnement
 
 Le rapport relatif à l’impact sur l’environnement comprend:
+a.
+
+un rapport sur les effets de l’installation sur l’environnement conformément
+à l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement3;
+
+b.4 un rapport succinct selon l’art. 5, al. 3, de l’ordonnance du 27 février 1991
+sur les accidents majeurs (OPAM)5;
+c.6 une étude de risque selon l’annexe 4.4 de l’OPAM si l’évaluation des dommages effectuée en vertu de l’art. 6 de cette même ordonnance impose une
+telle étude;
 
 2
 
 3
 4
 5
-
-a.
-
-un rapport sur les effets de l’installation sur l’environnement conformément
-à l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement3;
-
-b.
-
-une évaluation de l’ampleur des dommages que pourraient subir la population ou l’environnement en cas d’accident, conformément à l’ordonnance du
-27 février 1991 sur les accidents majeurs4;
-
-c.
-
-une étude de risque selon l’annexe 4.1 de l’ordonnance sur les accidents
-majeurs si l’évaluation des dommages effectuée en vertu de l’art. 6 de cette
-même ordonnance impose une telle étude;
+6
+7
 
 d.
 
@@ -219,13 +214,16 @@ conditions de terrain (telles que glissements ou affaissements, chutes de pierre
 e.
 
 des cartes de la protection des sols selon les directives en la matière publiées
-par l’office le 1er janvier 19975.
-
+par l’office le 1er janvier 19977.
 [RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avril 2007
 concernant les prescriptions de sécurité pour les installations de transports par conduites
 (RS 746.12).
 RS 814.011
+Nouvelle teneur selon le ch. III de l’O du 13 fév. 2013, en vigueur depuis le
+1er avril 2013 (RO 2013 749).
 RS 814.012
+Nouvelle teneur selon le ch. III de l’O du 13 fév. 2013, en vigueur depuis le
+1er avril 2013 (RO 2013 749).
 A retirer auprès de l’Office fédéral de l’énergie, Monbijoustrasse 74, 3003 Berne
 
 3
@@ -262,7 +260,7 @@ des plans des installations annexes, y compris des bâtiments et des ouvrages
 de génie civil, avec des plans des façades et de l’aménagement des alentours
 indiquant les zones de protection selon les art. 15 et 19 de l’ordonnance du
 20 avril 1983 concernant les prescriptions de sécurité pour les installations
-de transport par conduites6;
+de transport par conduites8;
 
 f.
 
@@ -295,7 +293,7 @@ Contenu des plans de situation
 
 Les plans de situation comprennent:
 
-6
+8
 
 4
 
@@ -322,7 +320,7 @@ c.
 
 les zones de protection et l’indication des distances de sécurité selon les
 art. 10 à 19 de l’ordonnance du 20 avril 1983 concernant les prescriptions de
-sécurité pour les installations de transport par conduites7;
+sécurité pour les installations de transport par conduites9;
 
 d.
 
@@ -364,14 +362,15 @@ les mesures de protection des installations de transport par conduites;
 
 m. les éléments essentiels de la protection cathodique;
 n.
-
-les emplacements des marquages du tracé.
-
 Art. 11
 
+les emplacements des marquages du tracé.
 Documents techniques relatifs à la conduite
 
 Les documents suivants doivent être remis à l’inspection:
+
+9
+
 a.
 
 documents sur les dimensions et l’exécution des tubes, des pièces profilées
@@ -399,16 +398,6 @@ f.
 profils en long et calculs d’hydraulique, pour les conduites destinées aux
 produits liquides.
 
-Art. 12
-
-Piquetage
-
-1 Le piquetage des projets de transport par conduites doit respecter les conditions
-
-suivantes:
-
-7
-
 [RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avril 2007
 concernant les prescriptions de sécurité pour les installations de transports par conduites
 (RS 746.12).
@@ -419,6 +408,13 @@ concernant les prescriptions de sécurité pour les installations de transports 
 
 Installations de transport par conduites
 
+Art. 12
+
+Piquetage
+
+1 Le piquetage des projets de transport par conduites doit respecter les conditions
+
+suivantes:
 a.
 
 l’axe de la conduite doit être marqué d’une manière bien visible par des
@@ -488,18 +484,19 @@ l’objet de décisions distinctes.
 
 aux communes touchés par l’installation, aux autorités fédérales concernées ainsi
 qu’aux opposants, à moins que leur opposition ait fait l’objet d’une décision distincte.
-Art. 16
 
-Délais de traitement
-
-En règle générale, l’office traite les demandes d’approbation des plans dans les
-délais suivants:
 6
 
 746.11
 
 Ordonnance
 
+Art. 16
+
+Délais de traitement
+
+En règle générale, l’office traite les demandes d’approbation des plans dans les
+délais suivants:
 a.
 
 dix jours ouvrables entre la réception de la demande complète et sa transmission aux cantons et aux services fédéraux concernés;
@@ -512,7 +509,7 @@ Section 3
 
 Construction
 
-Art. 178
+Art. 1710
 
 Plans de construction
 
@@ -557,7 +554,16 @@ Demande de permis d’exploitation
 d’exploitation existant.
 2 La demande doit être accompagnée:
 
-8
+10
+
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 21 mai 2008, en vigueur depuis le
+1er juil. 2008 (RO 2008 2745).
+
+7
+
+746.11
+
+Installations de transport par conduites
 
 a.
 
@@ -567,15 +573,7 @@ b.
 
 d’une pièce attestant la conclusion d’une assurance responsabilité civile;
 
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 21 mai 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 2745).
-
-7
-
-746.11
 c.
-
-Installations de transport par conduites
 
 d’une confirmation que les cartes générales à l’échelle 1 : 25 000 sur lesquelles figurent les balises ont été distribuées aux communes et aux services
 de sauvetage concernés.
@@ -641,6 +639,9 @@ Contenu du règlement d’exploitation
 1 Le règlement d’exploitation comprend notamment les informations suivantes sur
 
 l’entreprise:
+
+8
+
 a.
 
 l’organigramme;
@@ -659,16 +660,13 @@ les rapports entre l’entreprise et les tiers pour lesquels l’installation es
 exploitée ou qui exploitent l’installation ou une partie de celle-ci pour
 l’entreprise.
 
-2 En ce qui concerne l’exploitation de l’installation, le règlement d’exploitation doit
-
-fournir des informations sur:
-
-8
-
 746.11
 
 Ordonnance
 
+2 En ce qui concerne l’exploitation de l’installation, le règlement d’exploitation doit
+
+fournir des informations sur:
 a.
 
 l’exploitation, l’occupation, les compétences et les responsabilités de chaque
@@ -766,16 +764,15 @@ les plans d’objets;
 e.
 
 les plans des bâtiments.
-
-3 Les documents destinés à l’inspection doivent comprendre, en plus, les plans et les
-
-schémas du tubage.
 9
 
 746.11
 
 Installations de transport par conduites
 
+3 Les documents destinés à l’inspection doivent comprendre, en plus, les plans et les
+
+schémas du tubage.
 Art. 24
 
 Surveillance de l’exploitation
@@ -852,13 +849,13 @@ Autorisation
 
 sens de l’art. 28 de la loi doivent demander l’autorisation de l’office suffisamment
 tôt avant le début des travaux.
-2 Sont réputés projets de construction au sens de l’art. 28 de la loi:
-
 10
 
 746.11
 
 Ordonnance
+
+2 Sont réputés projets de construction au sens de l’art. 28 de la loi:
 
 a.
 
@@ -916,11 +913,11 @@ doit être demandée au service cantonal compétent. Les conditions d’octroi d
 
 Installations de transport par conduites
 
-Section 79
+Section 7
 
 …
 
-Art. 29 à 33
+Art. 29 à 3311
 
 Section 8
 
@@ -973,7 +970,7 @@ Dispositions pénales
 Art. 36
 Est punissable au sens de l’art. 45 de la loi:
 
-9
+11
 
 12
 
@@ -987,7 +984,7 @@ celui qui ne fournit pas les informations exigées à l’art. 24, al. 4, ou qui
 fournit des informations inexactes ou incomplètes;
 
 Abrogée par le ch. 4 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
-avec effet au 1er janv. 2007 (RS 730.05).
+avec effet au 1er janv. 2007 (RO 2006 4889).
 
 746.11
 
@@ -1011,7 +1008,7 @@ Art. 37
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 11 septembre 1968 sur les installations de transport par conduites10
+L’ordonnance du 11 septembre 1968 sur les installations de transport par conduites12
 est abrogée.
 Art. 38
 
@@ -1033,7 +1030,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2000.
 
-10
+12
 
 [RO 1968 1162 1404, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24 ch. 2,
 1993 879 annexe 3 ch. 15 2609, 1996 2418]

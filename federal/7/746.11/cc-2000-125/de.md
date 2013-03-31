@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Rohrleitungsverordnung vom 2. Februar 2000 (RLV)"
 short: "RLV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20080701-de-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20130401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Rohrleitungsverordnung
 746.11
 
 (RLV)
-vom 2. Februar 2000 (Stand am 1. Juli 2008)
+vom 2. Februar 2000 (Stand am 1. April 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 52 Absatz 2 des Rohrleitungsgesetzes vom 4. Oktober 19631
@@ -60,8 +60,7 @@ Nicht unter das Gesetz fallende Anlagen
 
 a.
 
-Rohrleitungen, die Bestandteile einer Einrichtung zur Lagerung, zum
-Umschlag, zur Aufbereitung oder zur Verwertung von flüssigen Brenn- oder
+Rohrleitungen, die Bestandteile einer Einrichtung zur Lagerung, zum Umschlag, zur Aufbereitung oder zur Verwertung von flüssigen Brenn- oder
 Treibstoffen bilden und das Areal dieser Einrichtung um höchstens 100 m
 überschreiten;
 
@@ -154,13 +153,13 @@ e.
 
 die rohrleitungstechnischen Angaben;
 
-f.
-
-das Kathodenschutzkonzept;
-
 Rohrleitungsverordnung
 
 746.11
+
+f.
+
+das Kathodenschutzkonzept;
 
 g.
 
@@ -180,17 +179,10 @@ a.
 einen Bericht über die Auswirkungen der Anlage auf die Umwelt nach der
 Verordnung vom 19. Oktober 19883 über die Umweltverträglichkeitsprüfung;
 
-b.
-
-eine Einschätzung des Ausmasses der möglichen Schädigungen der Bevölkerung oder der Umwelt infolge von Störfällen nach der Störfallverordnung
-vom 27. Februar 19914;
-
-c.
-
-eine Risikoermittlung im Sinne von Anhang 4.1 der Störfallverordnung,
-wenn das aufgrund der Beurteilung nach Artikel 6 der Störfallverordnung
-notwendig ist;
-
+b.4 einen Kurzbericht nach Artikel 5 Absatz 3 der Störfallverordnung vom
+27. Februar 19915 (StFV);
+c.6 eine Risikoermittlung im Sinne von Anhang 4.4 StFV, wenn das aufgrund
+der Beurteilung nach Artikel 6 StFV notwendig ist;
 d.
 
 einen hydrologisch-geologischen Bericht über Gebiete mit nutzbaren
@@ -199,7 +191,7 @@ Rohrleitung (wie Rutschungen, Senkungen, Steinschlag, Lawinen oder Erosionen);
 
 e.
 
-Bodenschutzkartierungen nach den vom Bundesamt erlassenen Bodenschutzrichtlinien vom 1. Januar 19975.
+Bodenschutzkartierungen nach den vom Bundesamt erlassenen Bodenschutzrichtlinien vom 1. Januar 19977.
 
 Art. 8
 
@@ -211,6 +203,8 @@ Die Projektpläne umfassen:
 3
 4
 5
+6
+7
 
 a.
 
@@ -232,7 +226,11 @@ Objekt- und Normpläne;
 [AS 1983 579, 1996 2422. AS 2007 1823 Art. 62] Siehe heute: die V vom 4. April 2007
 über die Sicherheitsvorschriften für Rohrleitungsanlagen (SR 746.12).
 SR 814.011
+Fassung gemäss Ziff. III der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
+(AS 2013 749).
 SR 814.012
+Fassung gemäss Ziff. III der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
+(AS 2013 749).
 Zu beziehen beim Bundesamt für Energie, Monbijoustrasse 74, 3003 Bern.
 
 3
@@ -244,8 +242,7 @@ Rohrleitungsanlagen
 e.
 
 Pläne von Nebenanlagen, einschliesslich Hoch- und Tiefbauten, mit Fassaden- und Umgebungsgestaltungsplänen und eingetragenen Schutzzonen
-nach den Artikeln 15 und 19 der Verordnung vom 20. April 19836 über
-Sicherheitsvorschriften für Rohrleitungsanlagen;
+nach den Artikeln 15 und 19 der Verordnung vom 20. April 19838 über Sicherheitsvorschriften für Rohrleitungsanlagen;
 
 f.
 
@@ -275,16 +272,15 @@ Inhalt der Situationspläne
 
 Die Situationspläne umfassen:
 
-6
-7
+8
+9
 
 4
 
 a.
 
 massstäblich genaue Lage und Überdeckung der Rohrleitung und Nebenanlagen einschliesslich der Hochbauten, Dämme usw. in ihrem Verhältnis zu
-anderen Objekten bis zu einer Entfernung von 100 m beidseitig der Rohrleitung; auf weiter entfernte Objekte, die für die Plangenehmigung von
-Bedeutung sind, ist hinzuweisen;
+anderen Objekten bis zu einer Entfernung von 100 m beidseitig der Rohrleitung; auf weiter entfernte Objekte, die für die Plangenehmigung von Bedeutung sind, ist hinzuweisen;
 
 b.
 
@@ -293,7 +289,7 @@ Grenzen und Nummern der Parzellen, deren Gemeinde- und Kantonszugehörigkeit, Na
 c.
 
 Schutzzonen und Hinweise auf die Sicherheitsabstände nach den Artikeln 10
-bis 19 der Verordnung vom 20. April 19837 über Sicherheitsvorschriften für
+bis 19 der Verordnung vom 20. April 19839 über Sicherheitsvorschriften für
 Rohrleitungsanlagen;
 
 d.
@@ -469,23 +465,18 @@ zehn Arbeitstage vom Eingang des vollständigen Gesuches bis zur Übermittlung a
 b.
 
 30 Arbeitstage für die Ausfertigung des Entscheides nach Abschluss der
-Einspracheverhandlungen und dem Vorliegen der Stellungnahmen der
-Behörden.
+Einspracheverhandlungen und dem Vorliegen der Stellungnahmen der Behörden.
 
 3. Abschnitt: Bau
-Art. 178
+Art. 1710
 
 Baupläne
 
-1 Im
+1 Im Anschluss an die Plangenehmigung und in Ausführung derselben hat die Un-
 
-Anschluss an die Plangenehmigung und in Ausführung derselben hat die
-Unternehmung dem Bundesamt die Baupläne vorzulegen.
+ternehmung dem Bundesamt die Baupläne vorzulegen.
 
-2 Das Bundesamt prüft die Baupläne auf ihre Übereinstimmung mit der Plangeneh-
-
-migung.
-8
+10
 
 6
 
@@ -496,6 +487,9 @@ Rohrleitungsverordnung
 
 746.11
 
+2 Das Bundesamt prüft die Baupläne auf ihre Übereinstimmung mit der Plangeneh-
+
+migung.
 3 Es übermittelt nach erfolgter Prüfung einen Satz der Baupläne an die für die Auf-
 
 sicht über die amtliche Vermessung zuständige kantonale Stelle.
@@ -622,8 +616,7 @@ Schulung und Weiterbildung;
 d.
 
 Verhältnis der Unternehmung zu Dritten, für welche die Rohrleitungsanlage
-betrieben wird oder welche für die Unternehmung die Anlage oder Teile
-davon betreiben.
+betrieben wird oder welche für die Unternehmung die Anlage oder Teile davon betreiben.
 
 2 In Bezug auf den Betrieb der Anlage muss das Betriebsreglement Auskunft geben
 
@@ -646,8 +639,7 @@ Pflichtenhefte für Kontrolle und Unterhalt von Stationen und Leitungen;
 
 d.
 
-Konzept über die Information der betroffenen Grundeigentümer und
-Gemeinden;
+Konzept über die Information der betroffenen Grundeigentümer und Gemeinden;
 
 e.
 
@@ -699,8 +691,7 @@ Liste der gültigen Planunterlagen;
 
 d.
 
-Vorschriften über Kontrolle und Wartung von Leitungen, Trassee und
-Nebenanlagen;
+Vorschriften über Kontrolle und Wartung von Leitungen, Trassee und Nebenanlagen;
 
 e.
 
@@ -752,8 +743,7 @@ die Kontrolle der Unterlagen wie Betriebsreglement, Pläne, Schemas;
 
 b.
 
-Trasseekontrollen (Markierung, Geländeveränderungen, Bauten Dritter,
-Bepflanzung);
+Trasseekontrollen (Markierung, Geländeveränderungen, Bauten Dritter, Bepflanzung);
 
 c.
 
@@ -871,8 +861,8 @@ Bundesamt darüber.
 Buchstabe a zu einer Rohrleitungsanlage mit einem Betriebsdruck über 500 000 Pa
 (5 bar), ist die Zustimmung der zuständigen kantonalen Stelle einzuholen. Die Voraussetzungen für die Zustimmung richten sich nach Artikel 27.
 
-7. Abschnitt:9 …
-Art. 29-33
+7. Abschnitt: …
+Art. 29-3311
 
 8. Abschnitt: Organisation
 Art. 34
@@ -887,11 +877,11 @@ Vertrag zwischen dem Bundesamt und dem SVTI geregelt.
 
 verschiedenheiten entscheidet das Bundesamt.
 
-9
+11
 
-Aufgehoben durch Anhang 2 Ziff. 4 der V vom 22. Nov. 2006 Verordnung über die
-Gebühren und Aufsichtsabgaben des Bundesamtes für Energie,
-mit Wirkung seit 1. Jan. 2007 (SR 730.05).
+Aufgehoben durch Anhang 2 Ziff. 4 der V vom 22. Nov. 2006 V über die Gebühren und
+Aufsichtsabgaben des Bundesamtes für Energie, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4889).
 
 11
 
@@ -915,9 +905,8 @@ vorgelegten Fragen;
 
 b.
 
-verfolgt die Entwicklung der Wissenschaft und Technik in Bezug auf die
-Sicherheit der Rohrleitungsanlagen und unterbreitet dem Bundesamt und
-dem Inspektorat ihre Vorschläge;
+verfolgt die Entwicklung der Wissenschaft und Technik in Bezug auf die Sicherheit der Rohrleitungsanlagen und unterbreitet dem Bundesamt und dem
+Inspektorat ihre Vorschläge;
 
 c.
 
@@ -953,9 +942,9 @@ Art. 37
 
 Aufhebung bisherigen Rechts
 
-Die Rohrleitungsverordnung vom 11. September 196810 wird aufgehoben.
+Die Rohrleitungsverordnung vom 11. September 196812 wird aufgehoben.
 
-10
+12
 
 12
 
