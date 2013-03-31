@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Legge federale del 18 marzo 2011 sulle professioni psicologiche (LPPsi)"
 short: "LPPsi"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20120501-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle professioni psicologiche
 935.81
 
 (LPPsi)
-del 18 marzo 2011 (Stato 1° maggio 2012)
+del 18 marzo 2011 (Stato 1° aprile 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 97 capoverso 1 della Costituzione federale1;
@@ -149,7 +149,7 @@ specialistico della psicologia sotto la propria responsabilità. Tiene conto deg
 RS 414.20
 RS 414.71
 
-Professioni psicologiche
+Professioni psicologiche. LF
 
 935.81
 
@@ -217,16 +217,15 @@ psicologia riconosciuto conformemente alla presente legge.
 
 inoltre aver compiuto una formazione di base comprendente una prestazione di
 studio sufficiente in psicologia clinica e psicopatologia.
+3 L’ammissione non può essere subordinata all’appartenenza a un’associazione pro-
 
+fessionale.
 3
 
 935.81
 
 Servizi
 
-3 L’ammissione non può essere subordinata all’appartenenza a un’associazione pro-
-
-fessionale.
 4 Non sussiste alcun diritto a un posto di perfezionamento.
 
 Art. 8
@@ -298,9 +297,10 @@ professionale
 
 Il Consiglio federale disciplina il modo in cui il titolo federale di perfezionamento
 può essere utilizzato nella denominazione professionale. Sente dapprima la Commissione delle professioni psicologiche.
+
 4
 
-Professioni psicologiche
+Professioni psicologiche. LF
 
 935.81
 
@@ -429,7 +429,7 @@ imporre nuovi oneri.
 dei criteri di accreditamento, l’autorità di accreditamento può revocare l’accreditamento su proposta dell’organo di accreditamento.
 6
 
-Professioni psicologiche
+Professioni psicologiche. LF
 
 Art. 19
 
@@ -572,7 +572,7 @@ e.
 
 osservare il segreto professionale conformemente alle prescrizioni pertinenti;
 
-Professioni psicologiche
+Professioni psicologiche. LF
 
 f.
 
@@ -705,7 +705,7 @@ cicli di perfezionamento finalizzati all’ottenimento di un titolo federale di 
 
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
-Professioni psicologiche
+Professioni psicologiche. LF
 
 Art. 35
 
@@ -778,111 +778,8 @@ quanto necessario all’adempimento dei suoi compiti.
 
 Servizi
 
-Sezione 3: Registro
-Art. 38
-
-Competenza
-
-Il DFI tiene un registro:
-a.
-
-dei titolari di un titolo federale di perfezionamento o di un titolo estero di
-perfezionamento riconosciuto;
-
-b.
-
-dei titolari di un’autorizzazione di esercitare la psicoterapia nel settore privato;
-
-c.
-
-delle persone che si sono annunciate conformemente all’articolo 23.
-
-Art. 39
-
-Scopo
-
-1 Il registro ha lo scopo di:
-
-a.
-
-informare e tutelare i pazienti e i clienti;
-
-b.
-
-garantire la qualità;
-
-c.
-
-fornire dati statistici; e
-
-d.
-
-informare i servizi esteri.
-
-2 È inoltre inteso a semplificare le procedure necessarie per il rilascio dell’autoriz-
-
-zazione di esercitare la professione.
-Art. 40
-
-Contenuto
-
-1 Il registro contiene i dati necessari al conseguimento dello scopo. Vi rientrano
-
-anche dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c
-della legge federale del 19 giugno 19927 sulla protezione dei dati.
-2 Il Consiglio federale emana disposizioni dettagliate sui dati personali contenuti nel
-
-registro e sul loro trattamento.
-Art. 41
-
-Obbligo di notifica
-
-1 Le autorità cantonali competenti notificano senza indugio al DFI ogni rilascio,
-
-rifiuto o modifica di un’autorizzazione di esercitare la psicoterapia nel settore privato, segnatamente qualsiasi restrizione all’esercizio della professione, come pure
-qualsiasi misura disciplinare.
-2 Le
-
-organizzazioni responsabili di un ciclo di perfezionamento notificano ogni
-rilascio di titoli federali di perfezionamento.
-
-7
-
-12
-
-RS 235.1
-
-Professioni psicologiche
-
-Art. 42
-
-935.81
-
-Comunicazione dei dati
-
-1 I dati contenuti nel registro sono consultabili in rete.
-2 Di massima i dati sono accessibili al pubblico; i dati relativi a misure disciplinari, a
-
-restrizioni soppresse, come pure ai motivi di revoca o rifiuto di un’autorizzazione di
-cui all’articolo 26 sono a disposizione esclusivamente delle autorità competenti per
-il rilascio dell’autorizzazione di esercitare la professione.
-Art. 43
-
-Cancellazione ed eliminazione di iscrizioni nel registro
-
-1 L’iscrizione di una restrizione è eliminata dal registro cinque anni dopo la sua
-
-soppressione.
-2 L’iscrizione di avvertimenti, ammonimenti e multe è eliminata dal registro cinque
-
-anni dopo la pronuncia della misura.
-3 Il divieto temporaneo di esercitare la professione è annullato nel registro con la
-
-menzione «cancellato» dieci anni dopo la sua soppressione.
-4 Tutte le iscrizioni relative a una persona sono eliminate dal registro non appena
-
-quest’ultima ha compiuto l’80° anno di età o un’autorità ne annuncia il decesso. I
-dati, anonimizzati, possono in seguito essere utilizzati a fini statistici.
+Sezione 3: ...
+Art. 38 a 43
 
 Capitolo 7: Tutela giurisdizionale e disposizioni penali
 Art. 44
@@ -892,7 +789,7 @@ Tutela giurisdizionale
 1 Se non sono autorità cantonali, le organizzazioni responsabili di cicli di perfezio-
 
 namento accreditati prendono decisioni ai sensi della legge federale del 20 dicembre
-19688 sulla procedura amministrativa su:
+19687 sulla procedura amministrativa su:
 a.
 
 la computabilità delle prestazioni di formazione e dei periodi di perfezionamento;
@@ -919,17 +816,6 @@ Abuso di titoli e di denominazioni professionali
 1 È punito con la multa chi nei suoi documenti commerciali, nelle sue comunicazioni
 
 di ogni genere o in altri documenti destinati ai rapporti d’affari:
-
-8
-
-RS 172.021
-
-13
-
-935.81
-
-Servizi
-
 a.
 
 si definisce psicologo o psicologa oppure utilizza una denominazione professionale che può essere confusa con quella di psicologo, senza essere titolare di un diploma in psicologia riconosciuto conformemente alla presente
@@ -947,6 +833,16 @@ che egli abbia portato a termine un perfezionamento accreditato conformemente al
 
 2 Il perseguimento penale spetta ai Cantoni.
 
+7
+
+12
+
+RS 172.021
+
+Professioni psicologiche. LF
+
+935.81
+
 Capitolo 8: Disposizioni finali
 Art. 46
 
@@ -962,7 +858,7 @@ Art. 48
 
 Modifica del diritto vigente
 
-…9
+…8
 Art. 49
 
 Disposizioni transitorie
@@ -984,16 +880,6 @@ relativo Cantone.
 
 cantonale non necessitavano di un’autorizzazione per esercitare la psicoterapia nel
 settore privato sotto la propria responsabilità professionale sono tenute a disporre di
-9
-
-14
-
-Le mod. possono essere consultate alla RU 2012 1929
-
-Professioni psicologiche
-
-935.81
-
 un’autorizzazione valida entro cinque anni dall’entrata in vigore della presente
 legge.
 Art. 50
@@ -1003,18 +889,20 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:10
-art. 36 e 37: 1° maggio 2012,
-le rimanenti disposizioni entreranno in vigore in un secondo tempo
+Data dell'entrata in vigore:9 1° aprile 2013
+art. 36 e 37 sono entrati in vigore il 1° maggio 2012
+art. 38 a 43 entreranno in vigore in un secondo tempo
 
-10
+8
+9
 
-DCF del 18 apr. 2012
+Le mod. possono essere consultate alla RU 2012 1929.
+O del 15 mar. 2013 (RU 2013 915).
 
-15
+13
 
 935.81
 
-16
+14
 
 Servizi
