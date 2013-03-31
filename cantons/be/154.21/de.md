@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/124884/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/124890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -1581,7 +1581,8 @@ nach Zeitaufwand
 
 5.
 
-... [Aufgehoben am 21. 10. 1998]
+Abteilung Tierproduktion...
+[Aufgehoben am 21. 10. 1998]
 
 6.
 
@@ -1612,7 +1613,12 @@ von Subventionen
 
 7.
 
-... [Aufgehoben am 25. 10. 2006]
+Kantonaler MIBD (Analytik und
+Beratung)... [Aufgehoben am 25.
+
+50 bis 600
+
+10. 2006]
 
 7.1 – 7.5.1
 
@@ -1629,9 +1635,6 @@ von Subventionen
 8.
 
 Pflanzenschutz [Titel Fassung
-
-50 bis 600
-
 vom 9. 11. 2011]
 
 8.1
@@ -1796,13 +1799,13 @@ Fischgewässern
 
 Laichfischfangbewilligungen
 
-50 bis 250
-
-50 bis 200
-
 10.1.5
 
 ... [Aufgehoben am 9. 11. 2011]
+
+50 bis 250
+
+50 bis 200
 
 10.2
 
@@ -1944,11 +1947,11 @@ Arten, Rassen und Varietäten
 Bearbeiten von Gesuchen
 [Fassung vom 9. 11. 2011]
 
-100 bis 1000
-
 10.9
 
 Ausweise
+
+100 bis 1000
 
 10.9.1
 
@@ -2628,6 +2631,8 @@ Anerkennung der obligatorischen
 Grundausbildung [Fassung vom 27. 10.
 1999]
 
+Anhang II D
+
 –
 
 Anerkennung der gleichwertigen
@@ -2638,13 +2643,11 @@ praktischen Erfahrung
 Anerkennung nach absolviertem
 Kurs
 
-Anhang II D
-... [Aufgehoben am 22. 11. 2003]
-
 50
 
 gebührenfrei
 
+... [Aufgehoben am 22. 11. 2003]
 Anhang II E [Fassung vom 20. 10. 2004]
 Gebührentarif des Amtes für Berner Wirtschaft (beco)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
@@ -2755,16 +2758,16 @@ Wechsel der Stelle
 
 100
 
+140
+
+nach Zeitaufwand
+
 3.1.8
 
 Wechsel zur selbstständigen
 Erwerbstätigkeit
 
 300
-
-140
-
-nach Zeitaufwand
 
 3.2
 
@@ -9410,25 +9413,35 @@ gebührenfrei (Verordnung über
 den Betrieb von Waren- und
 Dienstleistungsautomaten)
 
+20 bis 400
+
 8.2
 
-... [Aufgehoben am 12. 5. 1999]
+Verfügungen um Erteilung,
+Verweigerung und Entzug von
+Bewilligungen sowie
+Verwarnungen von
+Bewilligungsinhaberinnen und
+Bewilligungsinhabern im Bereich
+der Prostitution [Eingefügt am 5.
+
+200 bis 1000
+
+12. 2012]
 
 8.3
 
 Spielsalons und Jetonsapparat in
 Gastgewerbebetrieben [Eingefügt
-
-20 bis 400
-
 am 20. 12. 1995]
 
 8.3.1
 
 Einrichtungsbewilligung
-[Eingefügt am 20. 12. 1995]
 
 200–400
+
+[Eingefügt am 20. 12. 1995]
 
 8.3.2
 
@@ -9750,6 +9763,7 @@ höchstens 3000 Taxpunkte.
 Bruchteile von mehr als 500 000
 Franken werden als ganze Million
 gerechnet.
+
 Für die Gebührenfestsetzung ist
 das Einzelvermögen der
 betreuten Person massgebend,
@@ -9758,7 +9772,6 @@ mehrerer betreuter Personen
 gemeinsam verwaltet werden und
 über die Vermögen gemeinsam
 Rechnung abgelegt wird.
-
 2.3.4
 
 Prüfung und Genehmigung des
@@ -9833,6 +9846,7 @@ BAG 95–48 (Art. 15), in Kraft am 1. 10. 1995
 über die Fischerei, BAG 95–63 (Art. 16), in Kraft am 1. 1. 1996
 18.10.1995 V
 BAG 95–86, in Kraft am 1. 1. 1996
+
 II.
 Diese Änderung tritt am 1. Januar 1996 in Kraft. Die neuen Gebührensätze (Ziffer 2.4) gelten für alle
 Teilungspläne ab Steuerjahr 1995, die zu diesem Zeitpunkt nicht bereits eröffnet worden sind.
@@ -9841,7 +9855,6 @@ betr. die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 95–
 1996
 25.10.1995 V
 über die Durchführung des Versicherungsobligatoriums und über die Verbilligung von Prämien in der
-
 obligatorischen Krankenpflegeversicherung, BAG 95–102 (Art. 30), in Kraft am 1. 1. 1996
 20.12.1995 V
 Spielapparateverordnung, BAG 96–11 (Art. 23), in Kraft am 1. 3. 1996
@@ -9886,6 +9899,7 @@ BAG 98–45, in Kraft am 1. 10. 1998
 Übergangsbestimmungen:
 Die jährliche Gebühr nach Ziffer 2.1 Buchstabe cAnhang VIII der Verordnung vom 22. Februar 1995 über
 die Gebühren der Kantonsverwaltung gilt auch für Verträge betreffend den Datenbezug im Abonnement,
+
 die vor dem Inkrafttreten dieser Änderung abgeschlossen worden sind.
 14.10.1998 V
 Kantonale Rohrleitungsverordnung, BAG 98–74 (Art. 15), in Kraft am 28. 12. 1998
@@ -9893,7 +9907,6 @@ Kantonale Rohrleitungsverordnung, BAG 98–74 (Art. 15), in Kraft am 28. 12. 199
 BAG 98–75, in Kraft:
 Diese Änderungen treten mit Ausnahme der Ziffer 1.6 des Anhanges IIB auf den 1. Januar 1999 in Kraft.
 Die Ziffer 1.6 des Anhanges IIB tritt auf den 1. April 1999 in Kraft.
-
 28.10.1998 V
 über die Besteuerung der Strassenfahrzeuge, BAG 98–77 (Art. 25), in Kraft am 1. 1. 1999
 18.11.1998 V
@@ -9937,6 +9950,7 @@ II.
 des Wintersemesters 2001/2002 die bis zum 31. Dezember 2001 gültige Regelung.
 2. Die Fachschulen 1 und 2 des mlz sind für Teilnehmende des Wintersemesters 2001/2002
 gebührenfrei.
+
 Inkrafttreten
 Diese Änderung tritt mit Ausnahme der Ziffern 1.1.1, 1.1.5 und 1.2.2 des Anhanges II B am 1. Januar 2002
 in Kraft. Die Ziffern 1.1.5 und 1.2.2 des Anhanges II B treten rückwirkend auf den 1. August 2001 in Kraft.
@@ -9945,7 +9959,6 @@ Die Ziffer 1.1.1 des Anhanges II B tritt rückwirkend auf den 1. Januar 2001 in 
 Gesundheitsverordnung, BAG 01–79 (Art. 90), in Kraft am 1. 1. 2002
 24.10.2001 V
 BAG 01–81, in Kraft am 1. 1. 2002
-
 19.6.2002 V
 BAG 02–40, in Kraft am 1. 9. 2002
 22.8.2002 V
@@ -9990,6 +10003,7 @@ BAG 04–24, in Kraft am 1. 7. 2004
 23.6.2004 V
 über die Aufnahmen und Promotionen an den kantonalen Fachmittelschulen mit Fachmaturität, BAG 04–
 54 (Art. 27), in Kraft am 1. 8. 2004
+
 16.6.2004 V
 BAG 04–53, in Kraft am 1. 10. 2004
 20.10.2004 V
@@ -9997,7 +10011,6 @@ BAG 04–77, in Kraft am 1. 1. 2005
 20.10.2004 V
 BAG 04–80, in Kraft am 1. 1. 2005
 20.10.2004 V
-
 Strassenverkehrsverordnung, BAG 04–84 (Art. 71), in Kraft am 1. 1. 2005
 20.10.2004 V
 BAG 04–86, in Kraft am 1. 1. 2005
@@ -10042,6 +10055,7 @@ BAG 06–114, in Kraft am 1. 11. 2006
 22.11.2006 V
 BAG 07–13, in Kraft am 1. 2. 2007
 23.5.2007 EV
+
 zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
 20.6.2007 V
 über das Grundstückdateninformationssystem, BAG 07–75 (II.), in Kraft am 1. 9. 2007
@@ -10051,7 +10065,6 @@ GRUDIS berechnet sich nach dieser Änderung, sofern dies für die Gemeinde güns
 berechnet sich die Jahresgebühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
 dem Inkrafttreten dieser Änderung erteilt worden ist.
 29.8.2007 V
-
 BAG 07–93, in Kraft am 1. 11. 2007
 17.10.2007 V
 BAG 07–108, in Kraft am 1. 1. 2008
@@ -10095,6 +10108,7 @@ BAG 09–91, in Kraft am 1. 11. 2009
 BAG 09–119, in Kraft am 1. 1. 2010
 21.10.2009 V
 Fleischkontrollverordnung, BAG 09–125 (II.), in Kraft am 1. 1. 2010
+
 21.10.2009 V
 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 09–127 (Art. 21), in Kraft am 1.
 1. 2010
@@ -10103,7 +10117,6 @@ BAG 10–10, in Kraft am 1. 3. 2010
 30.6.2010 V
 über die Harmonisierung amtlicher Register, BAG 10–60 (II.), in Kraft am 1. 9. 2010
 25.8.2010 V
-
 Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
 22.9.2010 V
 BAG 10–71, in Kraft am 1. 1. 2011
@@ -10146,5 +10159,8 @@ Fleischkontrollverordnung, BAG 12–60 (II.), in Kraft am 1. 1. 2013
 über den Tierschutz und die Hunde, BAG 12–92 (II.), in Kraft am 1. 1. 2013
 17.10.2012 V
 über das Grundstückdateninformationssystem, BAG 12–86 (II.), in Kraft am 1. 1. 2013
+
 24.10.2012 V
 über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
+5.12.2012 V
+über das Prostitutionsgewerbe, BAG 13–7 (Art. 10), in Kraft am 1. 4. 2013
