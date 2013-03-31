@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.11"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/121845/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/121847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22008"
 format: "pdf"
 ---
@@ -36,8 +36,11 @@ des Natur- und Heimatschutzes Fachstellen und beratende Kommissionen.
 2 Bei Vorhaben und Geschäften, die Objekte des Natur- und Heimatschutzes berühren, insbesondere bei Tätigkeiten gemäss § 1, lädt
 die verantwortliche Stelle die örtlich und sachlich zuständigen Fachstellen rechtzeitig zur Stellungnahme ein.
 3 Die Zusammensetzung, die Aufgabenzuweisung und die Geschäftsführung der beratenden Kommissionen werden durch den Regierungsrat bzw. den Gemeinderat in einem Reglement geordnet.
-
-1. 1. 12 - 75
+§ 2 a.13 1 Der Vollzug des Sachgebietes Naturschutz obliegt dem Zuständigkeit
+Amt für Landschaft und Natur (ALN), jener der Sachgebiete Landschaftsschutz, Denkmalpflege, Archäologie und Ortsbildschutz dem
+Amt für Raumentwicklung (ARE).
+2 Die Baudirektion ist zuständig für den Erlass von Schutzanordnungen für Objekte von überkommunaler Bedeutung.
+1. 4. 13 - 80
 
 1
 
@@ -52,13 +55,10 @@ Bundesinventare
 Natur- und Heimatschutz)3 beizuziehen.
 
 3. Inventare im Sinne von § 209 PBG2
-Zuständigkeiten
+Festsetzung
 
-§ 4.12 1 Die überkommunalen Inventare werden festgesetzt:
-a. für das Sachgebiet Naturschutz vom Amt für Landschaft und Natur
-(ALN),
-b. für die Sachgebiete Landschaftsschutz, Denkmalpflege, Archäologie und Ortsbildschutz vom Amt für Raumentwicklung (ARE).
-2 Die Gemeinden setzen die kommunalen Inventare fest.
+§ 4.14 Das ALN und das ARE setzen die überkommunalen, die
+Gemeinden setzen die kommunalen Inventare fest.
 
 Bedeutungsklassierung
 
@@ -90,18 +90,22 @@ e. Objekte des Ortsbildschutzes.
 
 Nachführung
 
+4. Schutzmassnahmen
+Allgemeines
+
+§ 9. 1 Schutzmassnahmen gemäss § 205 lit. b, c und d PBG2 sind
+anzuordnen, wenn oder soweit planungsrechtliche Massnahmen und die
+Bauvorschriften einen fachgerechten Schutz sowie Pflege und Unterhalt nicht sicherstellen.9
+
 2
 
 Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
 702.11
 
-4. Schutzmassnahmen
-§ 9. 1 Schutzmassnahmen gemäss § 205 lit. b, c und d PBG2 sind Allgemeines
-anzuordnen, wenn oder soweit planungsrechtliche Massnahmen und die
-Bauvorschriften einen fachgerechten Schutz sowie Pflege und Unterhalt nicht sicherstellen.9
 2 Können im Zeitpunkt der Unterschutzstellung Pflege und Unterhalt nicht oder nicht abschliessend geregelt werden, so sind derartige
 Massnahmen vorzubehalten.
+
 § 9 a.11
 § 10. 1 Die Schutzmassnahmen haben das Schutzobjekt abzugren- Inhalt
 zen oder zu umschreiben, Art und Umfang des Schutzes festzulegen
@@ -127,7 +131,7 @@ zuständige Amt, sofern das Schutzobjekt in einem überkommunalen
 Inventar enthalten ist. Ist das Objekt noch nicht inventarisiert, entscheidet der Gemeinderat nach Einholung der Zustimmung durch das
 zuständige Amt innert zweier Monate.12
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 3
 
@@ -212,7 +216,7 @@ werden.
 § 18 a.12 Das ALN kann zur Aufsicht in den Naturschutzgebieten Naturschutzgeeignete Personen als Naturschutzaufseher ausbilden. Sie sind für aufsicht
 ihre Tätigkeiten vom Statthalter ins Handgelübde zu nehmen.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 5
 
@@ -297,7 +301,7 @@ Hauszuleitungen, Liftaufbauten, Entlüftungen, Sonnenkollektoren,
 – Pflege und Unterhalt,
 – Restaurierung.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 7
 
@@ -385,8 +389,12 @@ LS 700.1.
 Kraft seit 15. Mai 2006.
 12 Fassung gemäss RRB vom 24. August 2011 (OS 66, 602; ABl 2011, 2320). In
 Kraft seit 1. November 2011.
+13 Eingefügt durch RRB vom 11. Juli 2012 (OS 68, 127; ABl 2012-07-20). In
+Kraft seit 1. April 2013.
+14 Fassung gemäss RRB vom 11. Juli 2012 (OS 68, 127; ABl 2012-07-20). In Kraft
+seit 1. April 2013.
 2
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 9
