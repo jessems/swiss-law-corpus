@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/80679/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/80681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 811.12
 Vollzugsverordnung zum
 Gesundheitsgesetz
-Vom 28. Juni 1999 (Stand 1. Januar 2013)
+Vom 28. Juni 1999 (Stand 1. April 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 26, 27, 28, 47, 50 und 68 des Gesundheitsgesetzes vom
@@ -255,83 +255,32 @@ für die Sicherstellung des Notfalldienstes verwendet werden. Dies beinhaltet au
 3
 Beschwerden gegen Verfügungen der Berufsverbände über die Ersatzabgabe werden vom Departement entschieden. Gegen Entscheide des Departements kann innert 10 Tagen beim Verwaltungsgericht Beschwerde eingereicht werden.
 
-2.2. Psychotherapeuten und Psychotherapeutinnen
-(§ 26 Gesundheitsgesetz)
-§ 18
-1. Begriff
-1
-Psychotherapie im Sinne dieser Verordnung ist die selbständige psychotherapeutische Berufsausübung durch Personen ohne medizinische Grundausbildung.
-§ 19
-2. Berufsausübung
-1
-Die Bewilligung berechtigt zur psychotherapeutischen Behandlung von
-psychischen Leidenszuständen, bei denen Psychotherapie fachlich angezeigt ist.
-2
-Die Bewilligung berechtigt nicht zur Verordnung und Abgabe von Medikamenten.
-3
-Die Bewilligungsinhaber und Bewilligungsinhaberinnen sind verpflichtet,
-den Patienten oder die Patientin zu einer ärztlichen Konsultation anzuhalten, wenn dessen oder deren Zustand eine ärztliche Abklärung oder Behandlung erfordert.
-§ 20
-3. Fachliche Voraussetzungen der Bewilligung
-1
-Die Bewilligung wird erteilt, wenn sich der Bewerber oder die Bewerberin
-ausweist über:
-a)
-ein abgeschlossenes Hochschulstudium in Psychologie einschliesslich
-Psychopathologie oder einen anderen Hochschulabschluss in einem
-humanwissenschaftlichen Hauptfach, sofern Psychologie und Psychopathologie als Nebenfächer oder als nachuniversitäre Ausbildung
-belegt wurden;
-b)
-eine praxisorientierte Weiterbildung von mindestens einem Jahr in
-einer Einrichtung der psychosozialen Grundversorgung, in der Personen mit psychischen Leiden und Krankheiten behandelt werden;
+2.2. …*
+§ 18*
 
-5
+…
 
-811.12
-c)
+§ 19*
 
-eine Spezialausbildung zum Psychotherapeuten oder zur Psychotherapeutin in einer oder mehreren wissenschaftlich anerkannten Psychotherapiemethode(n), deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Dabei muss ein Schwergewicht in einer
-der gewählten Methoden vorliegen. Die Ausbildung umfasst folgende Teilbereiche: Wissen/Können, Selbsterfahrung, Supervision und
-eigene therapeutische Tätigkeit. Das Departement verfügt Richtlinien für die Beurteilung dieser Spezialausbildung in qualitativer und
-quantitativer Hinsicht (Ausbildungsstätten und Mindeststundenzahlen).
+…
 
-§ 21
-4. Sonderbewilligung während der Ausbildung
-1
-Mit Sonderbewilligung ist den Absolventen oder Absolventinnen eines in
-§ 20 litera a) umschriebenen Studiums die fachlich kontrollierte psychotherapeutische Tätigkeit im Rahmen der speziellen Ausbildung zum Psychotherapeuten gemäss § 20 litera c) gestattet, sofern die theoretische Ausbildung und die Selbsterfahrung mindestens zur Hälfte absolviert sind.
-2
-Die Sonderbewilligungen sind auf maximal 6 Jahre befristet.
-§ 22
+§ 20*
 
-5. Übergangsrecht
-a) Gesuchseinreichung
-1
-Wer bei Inkrafttreten dieser Verordnung bereits im Kantonsgebiet als
-Psychotherapeut oder Psychotherapeutin selbständig tätig ist, hat innerhalb von 6 Monaten nach Inkrafttreten dieser Verordnung um eine Bewilligung nachzusuchen.
-§ 23
-b) Provisorische Bewilligungen
-1
-Wer die Voraussetzungen von § 20 nur teilweise erfüllt, kann eine befristete provisorische Bewilligung beantragen. Für die Umwandlung der provisorischen in eine definitive Bewilligung haben die Gesuchsteller oder Gesuchstellerinnen folgende Nachweise zu erbringen:
-a)
-Psychotherapeuten und Psychotherapeutinnen, die bei Inkrafttreten
-dieser Verordnung weniger als vier Jahre selbständig tätig waren,
-haben innerhalb von drei Jahren nach Erhalt der provisorischen Bewilligung die Voraussetzungen von § 20 litera b) und c) zu erfüllen.
-b)
-Psychotherapeuten und Psychotherapeutinnen, die bei Inkrafttreten
-dieser Verordnung mehr als vier Jahre hauptberuflich tätig waren,
-haben innerhalb von fünf Jahren nach Erhalt der provisorischen Bewilligung die Voraussetzungen von § 20 litera c) zu erfüllen, wobei
-für den Teilbereich Wissen/Können entsprechend der beruflichen Erfahrung Erleichterungen geschaffen werden können.
-2
-Wird der geforderte Nachweis innert der genannten Frist nicht erbracht,
-erlischt die provisorische Bewilligung.
+…
 
-6
+§ 21*
 
-811.12
+…
+
+§ 22*
+
+…
+
+§ 23*
+
+…
 
 2.3. Heilpraktiker und Heilpraktikerinnen (§ 27 Gesundheitsgesetz)
-
 § 24
 Berufsausübung
 1
@@ -345,6 +294,10 @@ b)
 Traditionelle Chinesische Medizin;
 c)
 Akupunktur.
+
+5
+
+811.12
 § 25
 Verbotene Tätigkeiten
 1
@@ -379,9 +332,6 @@ in qualitativer und quantitativer Hinsicht (Ausbildungsstätten und Mindeststund
 1
 Die §§ 24-26 gelten sinngemäss auch für Tierheilpraktiker- und -heilpraktikerinnen.
 
-7
-
-811.12
 2.4. Andere Berufe der Gesundheitspflege (§ 28 Gesundheitsgesetz)
 2.4.1. Augenoptiker und Augenoptikerinnen
 § 27
@@ -396,9 +346,13 @@ Fachliche Voraussetzungen für die Bewilligung
 Die A-Bewilligung setzt das Diplom über die höhere Fachprüfung als
 eidg. diplomierter Augenoptiker oder eidg. diplomierte Augenoptikerin
 voraus.
-2
+6
+
+811.12
 Die B-Bewilligung setzt den eidg. Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin sowie den Nachweis einer mindestens einjährigen unselbständigen Berufspraxis nach abgeschlossener
 Lehre voraus.
+2
+
 § 29
 Besondere Berufspflichten
 1
@@ -421,10 +375,6 @@ a)
 das Diplom einer anerkannten Ausbildungsstätte für Dentalhygiene;
 b)
 eine einjährige praktische unselbständige Tätigkeit nach Diplomabschluss.
-
-8
-
-811.12
 § 32
 Besondere Berufspflichten
 1
@@ -439,6 +389,10 @@ Fachliche Voraussetzungen für die Berufsausübungsbewilligung
 1
 Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin die
 eidgenössische höhere Fachprüfung für Drogisten und Drogistinnen nachweist.
+
+7
+
+811.12
 2.4.4. Ergotherapeuten und Ergotherapeutinnen
 § 35
 Berufsausübung
@@ -464,10 +418,6 @@ Die Ernährungsberatung umfasst auf ärztliche Anordnung hin oder in
 ärztlichem Auftrag die Beratung und Betreuung von Patienten und Patientinnen, bei denen Ernährungsberatung fachlich angezeigt ist.
 2
 Im Bereich der Gesundheitsvorsorge darf die Ernährungsberatung in eigener Kompetenz ausgeübt werden.
-
-9
-
-811.12
 § 38
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -493,6 +443,10 @@ sind.
 Die Verabreichung von Medikamenten ist nur nach ärztlicher Verordnung
 gestattet. Davon ausgenommen sind Vitaminpräparate, Schmerzmittel
 während der Geburt und Uterotonikas im Wochenbett.
+
+8
+
+811.12
 § 40
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -521,15 +475,9 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 den eidgenössischen Fähigkeitsausweis als gelernter Hörgeräteakustiker oder als gelernte Hörgeräteakustikerin;
-
-10
-
-811.12
 b)
-
 eine mindestens einjährige unselbständige praktische Tätigkeit nach
 abgeschlossener Lehre.
-
 § 44
 Besondere Berufspflichten
 1
@@ -547,6 +495,10 @@ Ausführung der Pflege sowie die Evaluierung deren Wirksamkeit. Sie umfasst insb
 Patientin, die vorübergehende oder dauernde Unterstützung bei der Ausübung der Lebensaktivitäten und Präventionsmassnahmen sowie die Information und Beratung.
 3
 Zum delegierten Aufgabenbereich gehört die Ausführung der schriftlichen Verordnungen der verantwortlichen Arztperson betreffend Prävention, medizinische Diagnose und Behandlung.
+
+9
+
+811.12
 § 46
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -554,7 +506,8 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Gesundheitsund Krankenpflege;
-b)* eine mindestens zweijährige unselbständige praktische Tätigkeit.
+b)*
+eine mindestens zweijährige unselbständige praktische Tätigkeit.
 2.4.9. Leiter und Leiterinnen eines medizinischen Labors
 § 47
 Berufsausübung
@@ -569,14 +522,6 @@ Fachliche Voraussetzungen für die Bewilligung
 1
 Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin die
 Voraussetzungen, die das Bundesrecht für die Betätigung für die Krankenversicherung verlangt, erfüllt1).
-
-1)
-
-SR 832.102.
-
-11
-
-811.12
 2.4.10. Klinische Logopäden und klinische Logopädinnen
 § 49
 Berufsausübung
@@ -600,9 +545,18 @@ Berufsausübung
 1
 Die medizinische Massage umfasst Massagen und Therapien an nicht gesunden Personen, die ausschliesslich auf Anordnung einer Medizinalperson
 erfolgen, und soweit die Behandlungsmethode keine ärztlichen, chiropraktischen oder physiotherapeutischen Fachkenntnisse voraussetzt.
-2
+
+1)
+
+10
+
+SR 832.102.
+
+811.12
 Die Planung der therapeutischen Massnahmen und die Auswahl der geeigneten Techniken und Mittel erfolgen aufgrund einer berufsbezogenen
 Befunderhebung gemäss der ärztlichen oder chiropraktorischen Zuweisung.
+2
+
 § 52
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -628,9 +582,6 @@ das eidgenössische Fähigkeitszeugnis als Orthopädist oder Orthopädistin;
 b)
 eine mindestens einjährige unselbständige praktische Tätigkeit nach
 der Lehrabschlussprüfung.
-12
-
-811.12
 2.4.13. Osteopathen und Osteopathinnen
 § 55
 Berufsausübung
@@ -650,6 +601,10 @@ angeordneten Therapieanwendungen an nicht gesunden Personen.
 2
 Die Planung der therapeutischen Massnahmen und die Auswahl der geeigneten Techniken und Mittel erfolgen aufgrund einer berufsbezogenen
 Befunderhebung gemäss der ärztlichen oder chiropraktorischen Zuweisung.
+
+11
+
+811.12
 § 58
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -657,7 +612,8 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Physiotherapie;
-b)* eine mindestens zweijährige unselbständige praktische Tätigkeit
+b)*
+eine mindestens zweijährige unselbständige praktische Tätigkeit
 nach Diplomabschluss.
 2.4.15. Podologen und Podologinnen
 § 59
@@ -675,10 +631,6 @@ a)
 das Diplom einer anerkannten Ausbildungsstätte für Podologie;
 b)
 eine mindestens einjährige unselbständige praktische Tätigkeit.
-
-13
-
-811.12
 2.4.16. Stillberaterinnen und Stillberater
 § 61
 Berufsausübung
@@ -704,6 +656,9 @@ den Ausweis über eine anerkannte abgeschlossene Spezialausbildung.
 
 …
 
+12
+
+811.12
 2.4.18. Zahntechniker und Zahntechnikerinnen
 § 65
 Berufsausübung
@@ -724,13 +679,8 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin das
 eidgenössische Fähigkeitszeugnis als Zahntechniker oder Zahntechnikerin
 nachweist.
 
-14
-
 3. Spitäler und andere Einrichtungen der
 Gesundheitspflege
-
-811.12
-
 3.1. Allgemeine Bestimmungen*
 § 67* Transplantation
 1
@@ -751,7 +701,9 @@ Die Ethikkommission erstellt jährlich einen Bericht zuhanden des Departementes.
 § 69*
 
 …
+13
 
+811.12
 § 70*
 
 …
@@ -785,9 +737,6 @@ Die Ethikkommission erstellt jährlich einen Bericht zuhanden des Departementes.
 
 …
 
-15
-
-811.12
 3.3. Private Spitäler und andere Einrichtungen der
 Gesundheitspflege (§§ 48 und 57 Gesundheitsgesetz)
 § 78
@@ -828,6 +777,10 @@ o)*
 Auszug aus dem Handelsregister;
 p)*
 Nachweis über den Abschluss einer Haftpflichtversicherung.
+
+14
+
+811.12
 § 79
 2. Andere Einrichtungen der Gesundheitspflege
 1
@@ -848,14 +801,9 @@ Die fachlich verantwortliche Person muss die fachgerechte Lagerung,
 Bei Abwesenheit hat die fachlich verantwortliche Person für eine Stellvertretung zu sorgen. Eine Stellvertretung ist nur durch Personen zulässig,
 welche die Voraussetzungen für eine selbständige Berufsausübung erfüllen.
 
-16
-
-811.12
-
 3.4. Besondere Patientenrechte und -pflichten für
 Spitäler und andere stationäre und teilstationäre
 Einrichtungen (§ 50 Gesundheitsgesetz)
-
 § 80
 1. Besuche
 1
@@ -887,7 +835,9 @@ Die stationären Einrichtungen informieren alle eintretenden Patienten
 und Patientinnen bzw. deren Vertreter oder Vertreterin und Angehörige
 in geeigneter und verständlicher Weise über den Betrieb, die Hausordnung
 sowie die Rechte und Pflichten der Patienten und Patientinnen.
+15
 
+811.12
 4. Schlussbestimmungen
 § 84
 1. Aufhebung bisherigen Rechts
@@ -904,39 +854,24 @@ Verordnung über die Chiropraktik vom 2. September 1958 3);
 d)
 Verordnung über die Gesundheitskommissionen der Gemeinden
 vom 16. Februar 18834);
-1)
-2)
-3)
-4)
-
-GS 74, 417 (BGS 811.12).
-GS 76, 361 (BGS 811.153).
-GS 81, 73 (BGS 811.262).
-GS 59, 223 (BGS 815.112).
-
-17
-
-811.12
 e)
+Regierungsratsbeschluss vom 7. September 1934 betreffend Schularztmusterreglement für die Gemeinden des Kantons Solothurn 5);
 f)
+Regierungsratsbeschluss vom 8. Mai 1973 betreffend Verbot von Seriendurchleuchtungen bei Kindern und Jugendlichen 6);
 g)
-h)
-i)
-j)
-k)
-
-Regierungsratsbeschluss vom 7. September 1934 betreffend Schularztmusterreglement für die Gemeinden des Kantons Solothurn 1);
-Regierungsratsbeschluss vom 8. Mai 1973 betreffend Verbot von Seriendurchleuchtungen bei Kindern und Jugendlichen 2);
 Verordnung über die Bekämpfung von ansteckenden Krankheiten
-vom 31. Dezember 19363);
+vom 31. Dezember 19367);
+h)
 Vollzugsverordnung zum Gesetz über die Tuberkulosebekämpfung
-vom 31. Juli 19514);
+vom 31. Juli 19518);
+i)
 Vollzugsverordnung zum Bundesgesetz über Massnahmen gegen
-die Tuberkulose vom 15. April 19395);
+die Tuberkulose vom 15. April 19399);
+j)
 Verordnung über die Organisation der Spitäler vom 14. November
-19956);
-Verordnung über den Psychiatrischen Dienst für Kinder und Jugendliche (PDKJ) des Kantons Solothurn vom 3. November 1981 7).
-
+199510);
+k)
+Verordnung über den Psychiatrischen Dienst für Kinder und Jugendliche (PDKJ) des Kantons Solothurn vom 3. November 1981 11).
 § 85
 2. Inkrafttreten
 1
@@ -952,9 +887,17 @@ Publiziert im Amtsblatt vom 24. September 1999.
 5)
 6)
 7)
+8)
+9)
+10)
+11)
 
-18
+16
 
+GS 74, 417 (BGS 811.12).
+GS 76, 361 (BGS 811.153).
+GS 81, 73 (BGS 811.262).
+GS 59, 223 (BGS 815.112).
 GS 73, 155 (BGS 815.122)
 GS 86, 142 (BGS 815.123).
 GS 73, 661 (BGS 816.112).
@@ -1020,6 +963,12 @@ Element
 18.09.2012
 18.09.2012
 18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
 
 01.04.2006
 01.04.2006
@@ -1057,7 +1006,13 @@ Element
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1098,10 +1053,16 @@ Titel 3.2.
 § 11 Abs. 2
 § 16 Abs. 4
 § 17ter
+Titel 2.2.
+§ 18
+§ 19
+§ 20
+§ 21
+§ 22
+§ 23
 § 78 Abs. 2, n)
 § 78 Abs. 2, o)
 § 78 Abs. 2, p)
-§ 79bis
 
 Änderung
 totalrevidiert
@@ -1144,8 +1105,14 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -1163,8 +1130,32 @@ GS 2012, 66
 GS 2012, 66
 GS 2012, 66
 GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
 
-19
+17
+
+811.12
+Beschluss
+18.09.2012
+
+18
+
+Inkrafttreten
+01.01.2013
+
+Element
+§ 79bis
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 2012, 66
 
 811.12
 * Änderungstabelle - Nach Artikel
@@ -1218,6 +1209,13 @@ Inkrafttreten
 
 § 17bis
 § 17ter
+Titel 2.2.
+§ 18
+§ 19
+§ 20
+§ 21
+§ 22
+§ 23
 § 24 Abs. 2
 § 26bis
 § 33
@@ -1244,40 +1242,52 @@ Titel 3.2.
 § 78 Abs. 2, n)
 § 78 Abs. 2, o)
 § 78 Abs. 2, p)
-§ 79bis
 
 12.12.2005
 18.09.2012
-27.03.2007
-12.12.2005
-27.03.2007
-12.12.2005
-12.12.2005
-12.12.2005
-12.12.2005
-12.12.2005
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
 18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+27.03.2007
+12.12.2005
+27.03.2007
+12.12.2005
+12.12.2005
+12.12.2005
+12.12.2005
+12.12.2005
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
 18.09.2012
 18.09.2012
 18.09.2012
 
 01.04.2006
 01.01.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
 01.07.2007
 01.04.2006
 01.07.2007
@@ -1304,9 +1314,6 @@ Titel 3.2.
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-
-20
 
 Änderung
 geändert
@@ -1326,22 +1333,6 @@ Sachüberschrift
 geändert
 eingefügt
 eingefügt
-geändert
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1351,6 +1342,28 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 eingefügt
 
@@ -1367,4 +1380,30 @@ GS 2012, 66
 GS 2012, 66
 GS 2012, 66
 GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+
+19
+
+811.12
+Element
+§ 79bis
+
+20
+
+Beschluss
+18.09.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+eingefügt
+
+GS Fundstelle
 GS 2012, 66
