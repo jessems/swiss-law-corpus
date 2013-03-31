@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 lang: "de"
-version: "2013-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130319/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130319-de-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20130401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
-vom 21. Dezember 1937 (Stand am 19. März 2013)
+vom 21. Dezember 1937 (Stand am 1. April 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 123 Absätze 1 und 3 der Bundesverfassung1,2
-nach Einsicht in eine Botschaft des Bundesrates vom 23. Juli 19183,
+gestützt auf Artikel 123 Absätze 1 und 3 der Bundesverfassung1,2 nach Einsicht in
+eine Botschaft des Bundesrates vom 23. Juli 19183,
 beschliesst:
 
 Erstes Buch:4 Allgemeine Bestimmungen
@@ -770,16 +770,17 @@ Vollzug
 
 von einem bis zu zwölf Monaten. Sie kann Ratenzahlung anordnen
 und auf Gesuch die Fristen verlängern.
-2 Besteht der begründete Verdacht, dass der Verurteilte sich der Voll-
 
-streckung der Geldstrafe entziehen wird, so kann die Vollzugsbehörde
-die sofortige Bezahlung oder eine Sicherheitsleistung verlangen.
 11
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
+2 Besteht der begründete Verdacht, dass der Verurteilte sich der Voll-
+
+streckung der Geldstrafe entziehen wird, so kann die Vollzugsbehörde
+die sofortige Bezahlung oder eine Sicherheitsleistung verlangen.
 3 Bezahlt der Verurteilte die Geldstrafe nicht fristgemäss, so ordnet die
 
 Vollzugsbehörde die Betreibung an, wenn davon ein Ergebnis zu erwarten ist.
@@ -833,20 +834,20 @@ anordnen.
 gemeinnützige Arbeit ist zu Gunsten sozialer Einrichtungen,
 Werken in öffentlichem Interesse oder hilfsbedürftiger Personen zu
 leisten. Sie ist unentgeltlich.
-Art. 38
-
-Vollzug
 
 12
-
-Die Vollzugsbehörde bestimmt dem Verurteilten eine Frist von höchstens zwei Jahren, innerhalb der er die gemeinnützige Arbeit zu leisten
-hat.
 
 Schweizerisches Strafgesetzbuch
 
 311.0
 
+Art. 38
+Vollzug
+
+Die Vollzugsbehörde bestimmt dem Verurteilten eine Frist von höchstens zwei Jahren, innerhalb der er die gemeinnützige Arbeit zu leisten
+hat.
 Art. 39
+
 Umwandlung
 
 1 Soweit der Verurteilte die gemeinnützige Arbeit trotz Mahnung nicht
@@ -895,12 +896,6 @@ ger Arbeit oder einer Freiheitsstrafe von mindestens sechs Monaten
 und höchstens zwei Jahren in der Regel auf, wenn eine unbedingte
 Strafe nicht notwendig erscheint, um den Täter von der Begehung
 weiterer Verbrechen oder Vergehen abzuhalten.
-2 Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat zu einer
-
-bedingten oder unbedingten Freiheitsstrafe von mindestens sechs
-Monaten oder zu einer Geldstrafe von mindestens 180 Tagessätzen
-verurteilt, so ist der Aufschub nur zulässig, wenn besonders günstige
-Umstände vorliegen.
 
 13
 
@@ -908,6 +903,12 @@ Umstände vorliegen.
 
 Schweizerisches Strafgesetzbuch
 
+2 Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat zu einer
+
+bedingten oder unbedingten Freiheitsstrafe von mindestens sechs
+Monaten oder zu einer Geldstrafe von mindestens 180 Tagessätzen
+verurteilt, so ist der Aufschub nur zulässig, wenn besonders günstige
+Umstände vorliegen.
 3 Die Gewährung des bedingten Strafvollzuges kann auch verweigert
 
 werden, wenn der Täter eine zumutbare Schadenbehebung unterlassen
@@ -954,20 +955,12 @@ der bedingten und der teilbedingten Strafe.
 Art. 45
 Bewährung
 
-Hat sich der Verurteilte bis zum Ablauf der Probezeit bewährt, so wird
-die aufgeschobene Strafe nicht mehr vollzogen.
-
-Nichtbewährung
-
-1 Begeht der Verurteilte während der Probezeit ein Verbrechen oder
-
-Art. 46
-Vergehen und ist deshalb zu erwarten, dass er weitere Straftaten verüben wird, so widerruft das Gericht die bedingte Strafe oder den
-bedingten Teil der Strafe. Es kann die Art der widerrufenen Strafe
-ändern, um mit der neuen Strafe in sinngemässer Anwendung von
-Artikel 49 eine Gesamtstrafe zu bilden. Dabei kann es auf eine unbe19
+19
 
 14
+
+Hat sich der Verurteilte bis zum Ablauf der Probezeit bewährt, so wird
+die aufgeschobene Strafe nicht mehr vollzogen.
 
 Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
 Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689).
@@ -976,7 +969,15 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
-dingte Freiheitsstrafe nur erkennen, wenn die Gesamtstrafe mindestens
+Art. 46
+Nichtbewährung
+
+1 Begeht der Verurteilte während der Probezeit ein Verbrechen oder
+
+Vergehen und ist deshalb zu erwarten, dass er weitere Straftaten verüben wird, so widerruft das Gericht die bedingte Strafe oder den
+bedingten Teil der Strafe. Es kann die Art der widerrufenen Strafe
+ändern, um mit der neuen Strafe in sinngemässer Anwendung von
+Artikel 49 eine Gesamtstrafe zu bilden. Dabei kann es auf eine unbedingte Freiheitsstrafe nur erkennen, wenn die Gesamtstrafe mindestens
 sechs Monate erreicht oder die Voraussetzungen nach Artikel 41
 erfüllt sind.
 2 Ist nicht zu erwarten, dass der Verurteilte weitere Straftaten begehen
@@ -1018,20 +1019,23 @@ a.
 der Täter gehandelt hat:
 1. aus achtenswerten Beweggründen,
 2. in schwerer Bedrängnis,
-3. unter dem Eindruck einer schweren Drohung,
-4. auf Veranlassung einer Person, der er Gehorsam schuldet
+15
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+3.
+4.
+
+unter dem Eindruck einer schweren Drohung,
+auf Veranlassung einer Person, der er Gehorsam schuldet
 oder von der er abhängig ist;
 
 b.
 
 der Täter durch das Verhalten der verletzten Person ernsthaft
 in Versuchung geführt worden ist;
-
-15
-
-311.0
-
-Schweizerisches Strafgesetzbuch
 
 c.
 
@@ -1081,23 +1085,22 @@ sie für sich allein beurteilt worden wären.
 Art. 50
 4. Begründungspflicht
 
+16
+
 Ist ein Urteil zu begründen, so hält das Gericht in der Begründung
 auch die für die Zumessung der Strafe erheblichen Umstände und
 deren Gewichtung fest.
-Art. 51
-
-5. Anrechnung
-der Untersuchungshaft
-
-16
-
-Das Gericht rechnet die Untersuchungshaft, die der Täter während
-dieses oder eines anderen Verfahrens ausgestanden hat, auf die Strafe
 
 Schweizerisches Strafgesetzbuch
 
 311.0
 
+Art. 51
+5. Anrechnung
+der Untersuchungshaft
+
+Das Gericht rechnet die Untersuchungshaft, die der Täter während
+dieses oder eines anderen Verfahrens ausgestanden hat, auf die Strafe
 an. Ein Tag Haft entspricht einem Tagessatz Geldstrafe oder
 vier Stunden gemeinnütziger Arbeit.
 
@@ -6292,8 +6295,6 @@ e.
 
 in der Absicht, eine Person für längere Zeit dem Schutz des
 Gesetzes zu entziehen:
-1. im Auftrag oder mit Billigung eines Staates oder einer
-politischen Organisation der Person die Freiheit entzieht,
 
 210
 
@@ -6310,13 +6311,14 @@ in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
 Schweizerisches Strafgesetzbuch
 
-2.
-
 311.0
 
-wobei in der Folge die Auskunft über ihr Schicksal oder
-ihren Verbleib verweigert wird, oder
-im Auftrag eines Staates oder einer politischen Organisation oder entgegen einer Rechtspflicht die Auskunft über
+1.
+
+im Auftrag oder mit Billigung eines Staates oder einer politischen Organisation der Person die Freiheit entzieht, wobei in
+der Folge die Auskunft über ihr Schicksal oder ihren Verbleib
+verweigert wird, oder
+2. im Auftrag eines Staates oder einer politischen Organisation oder entgegen einer Rechtspflicht die Auskunft über
 das Schicksal oder den Verbleib dieser Person verweigert;
 
 f. Folter
@@ -7522,13 +7524,8 @@ Handlung beschuldigt,
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. In besonders leichten Fällen kann der Richter von einer Bestrafung
 Umgang nehmen.
-Art. 305
 
-Begünstigung
-
-1 Wer jemanden der Strafverfolgung, dem Strafvollzug oder dem Voll-
-
-zug einer der in den Artikeln 59–61, 63 und 64 vorgesehenen Mass263
+263
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1; BBl 1949 1 1249).
@@ -7541,7 +7538,12 @@ in Kraft seit 1. Okt. 2002 (AS 2002 2986; BBl 2002 2673 1649).
 
 Schweizerisches Strafgesetzbuch
 
-nahmen entzieht,265 wird mit Freiheitsstrafe bis zu drei Jahren oder
+Art. 305
+Begünstigung
+
+1 Wer jemanden der Strafverfolgung, dem Strafvollzug oder dem Voll-
+
+zug einer der in den Artikeln 59–61, 63 und 64 vorgesehenen Massnahmen entzieht,265 wird mit Freiheitsstrafe bis zu drei Jahren oder
 Geldstrafe bestraft.
 1bis Ebenso wird bestraft, wer jemanden, der im Ausland wegen eines
 
@@ -7901,13 +7903,13 @@ Art. 321
 Verletzung des
 Berufsgeheimnisses
 
-1. Geistliche, Rechtsanwälte, Verteidiger, Notare, Patentanwälte, nach
-Obligationenrecht291 zur Verschwiegenheit verpflichtete Revisoren,
-Ärzte, Zahnärzte, Apotheker, Hebammen sowie ihre Hilfspersonen,
-die ein Geheimnis offenbaren, das ihnen infolge ihres Berufes anvertraut worden ist oder das sie in dessen Ausübung wahrgenommen
-
 289
 290
+
+1. Geistliche, Rechtsanwälte, Verteidiger, Notare, Patentanwälte, nach
+Obligationenrecht291 zur Verschwiegenheit verpflichtete Revisoren,
+Ärzte, Zahnärzte, Chiropraktoren, Apotheker, Hebammen, Psychologen sowie ihre Hilfspersonen, die ein Geheimnis offenbaren, das ihnen
+infolge ihres Berufes anvertraut worden ist oder das sie in dessen
 
 SR 312.2
 Eingefügt durch Anhang Ziff. 3 des BG vom 23. Dez. 2011 über den ausserprozessualen
@@ -7920,8 +7922,7 @@ Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6715; BBl 2011 1).
 
 Schweizerisches Strafgesetzbuch
 
-haben, werden, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder
-Geldstrafe bestraft.292
+Ausübung wahrgenommen haben, werden, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.292
 Ebenso werden Studierende bestraft, die ein Geheimnis offenbaren,
 das sie bei ihrem Studium wahrnehmen.
 Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung der
@@ -7967,8 +7968,8 @@ Vereinfachungen vorsehen.
 
 292
 
-Fassung gemäss Anhang Ziff. 4 des Patentanwaltsgesetzes vom 20. März 2009, in Kraft
-seit 1. Juli 2011 (AS 2011 2259; BBl 2008 407).
+Fassung gemäss Art. 48 Ziff. 1 des Psychologieberufegesetzes vom 18. März 2011, in
+Kraft seit 1. April 2013 (AS 2012 1929, 2013 915 975; BBl 2009 6897).
 293 Eingefügt durch Anhang Ziff. 4 des BG vom 19. Juni 1992 über den Datenschutz,
 in Kraft seit 1. Juli 1993 (AS 1993 1945; BBl 1988 II 413).
 
@@ -8786,11 +8787,11 @@ SR 0.362.2
 Schweizerisches Strafgesetzbuch
 
 Art. 355c352
-5bis. Zusammen-
-
-arbeit im Rahmen der Schengen Assoziierungsabkommen.
+5bis. Zusammenarbeit im
+Rah-men der
+Schen-gen
+Assoziierungsabkommen.
 Zuständigkeit
-
 5ter. …
 
 Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Schengen-Assoziierungsabkommen353 nach Massgabe des
@@ -8798,8 +8799,8 @@ innerstaatlichen Rechts.
 
 Art. 355d354
 Art. 355e355
-
-5quater. SIRENEBüro
+5quater.
+SIRENE-Büro
 
 1 Das
 
@@ -8883,8 +8884,8 @@ Bekanntgabe von
 Personendaten
 a. die Bekanntgabe zur Verhütung, Feststellung oder Verfolgung
 a. An einen
-Drittstaat oder
-einer Straftat oder zur Vollstreckung eines Strafentscheids erein internationaforderlich ist;
+einer Straftat oder zur Vollstreckung eines Strafentscheids erDrittstaat oder
+ein internationaforderlich ist;
 les Organ
 
 b.
