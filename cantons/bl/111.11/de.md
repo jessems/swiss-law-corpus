@@ -3,38 +3,11 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/13334/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/13337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
-
-Erlasstitel
-
-Anmeldungs- und Registerverordnung (ARV)
-
-SGS-Nr.
-
-111.11
-
-GS-Nr.
-
-36.0976
-
-Erlass-Datum
-
-17. März 2009
-
-In Kraft seit
-
-1. Januar 2009 (rw)
-
-Inkrafttreten der
-letzten Änderung
-
-1. Dezember 2010
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
 1
 
@@ -62,8 +35,8 @@ Das Statistische Amt ist die gemäss Artikel 9 des Registerharmonisierungsgesetz
 Erhebung der Daten der Eltern und der Kinder
 (§ 2 Abs. 3 Buchst. a ARG)
 1
-Die Gemeindeverwaltung erhebt die Daten der Eltern und der Kinder nur bei der
-Anmeldung.
+Die Gemeindeverwaltung erhebt die Daten der Eltern und der Kinder nur bei
+der Anmeldung.
 2
 Sie kann dabei auf die Erhebung des Geburtsdatums verzichten.
 §4
@@ -81,7 +54,7 @@ e. Pflegekindsverhältnis.
 GS 36.752, SGS 211
 SR 431.02
 
-86 - 1.1.2011
+91 - 1.9.2013
 
 2
 
@@ -90,22 +63,6 @@ SR 431.02
 B.
 
 Meldungen
-
-3
-
-111.11
-
-§ 91
-Datenmeldungen für den erstmaligen Datenbestand
-Die erste Datenmeldung der Einwohnergemeinden für den erstmaligen Datenbestand des kantonalen Personenregisters umfasst die Daten zu den Merkmalen
-gemäss Artikel 6 Buchstaben b, c, d, e (nur amtlicher Name), f, h (nur Geburtsdatum), j, k, l, m, n, q, r und u RHG 2 mit Stichtag vom 31. Dezember 2009
-zusätzlich aller nachfolgenden Aktualisierungen.
-2
-Die zweite Datenmeldung der Einwohnergemeinden für den erstmaligen Datenbestand des kantonalen Personenregisters umfasst die Daten zu allen Merkmalen des Einwohnerregisters. Das Statistische Amt legt zusammen mit der betroffenen Einwohnergemeinde den Zeitpunkt und den Stichtag der zweiten Datenmeldung fest.
-3
-Das Statistischen Amt legt zusammen mit dem betroffenen Grundbuchamt den
-Zeitpunkt und den Stichtag dessen Datenmeldung für den erstmaligen Datenbestand des kantonalen Personenregisters fest.
-1
 
 §5
 
@@ -119,20 +76,19 @@ Können sich die Zu- und die W egzugsgemeinde nicht einigen, entscheidet der
 Regierungsrat.
 §6
 Heimatscheine
+1
 Die Gemeindeverwaltung bewahrt hinterlegte Heimatscheine bis auf weiteres
 auf.
 2
 Sie gibt den Heimatschein der betroffenen Person auf Verlangen heraus.
-
-1
-
-§ 10
 §7
 Adressnachtragsmeldungen (§ 8 ARG)
-1
 Die Gemeindeverwaltung bietet Adressnachtragsmeldungen an folgende kantonalen Verwaltungsstellen an:
 a. Grundbuchamt,
 b. Handelsregisteramt.
+
+1
+
 2
 
 Die Sicherheitsdirektion stellt den Gemeindeverwaltungen Formulare für die
@@ -161,6 +117,23 @@ d. kontrolliert die Einhaltung der Abfrageberechtigungen durch Stichproben.
 
 Fassung vom 30. März 2010 (GS 37.54), rückwirkend in Kraft seit 1. Januar 2010.
 
+3
+
+111.11
+
+§ 91
+Datenmeldungen für den erstmaligen Datenbestand
+1
+Die erste Datenmeldung der Einwohnergemeinden für den erstmaligen Datenbestand des kantonalen Personenregisters umfasst die Daten zu den Merkmalen
+gemäss Artikel 6 Buchstaben b, c, d, e (nur amtlicher Name), f, h (nur Geburtsdatum), j, k, l, m, n, q, r und u RHG 2 mit Stichtag vom 31. Dezember 2009
+zusätzlich aller nachfolgenden Aktualisierungen.
+2
+Die zweite Datenmeldung der Einwohnergemeinden für den erstmaligen Datenbestand des kantonalen Personenregisters umfasst die Daten zu allen Merkmalen des Einwohnerregisters. Das Statistische Amt legt zusammen mit der betroffenen Einwohnergemeinde den Zeitpunkt und den Stichtag der zweiten Datenmeldung fest.
+3
+Das Statistischen Amt legt zusammen mit dem betroffenen Grundbuchamt den
+Zeitpunkt und den Stichtag dessen Datenmeldung für den erstmaligen Datenbestand des kantonalen Personenregisters fest.
+§ 10
+
 Datenmeldungen bei Personen mit Grundeigentum im Kanton
 (§ 11 Abs. 2 ARG)
 Die Daten gemäss § 10 Absätze 2 und 3 ARG 3 werden durch folgende Stellen an
@@ -175,30 +148,42 @@ RHV 4 .
 Bundesrechtlich verlangte Daten (§ 12 Abs. 2 ARG)
 Diejenigen Einwohnergemeinden, die noch nicht ans kantonale Personenregister
 angeschlossen sind, melden die bundesrechtlich verlangten Daten den Bundesstellen direkt.
-§ 12
+§ 126
 
 Abfrageberechtigungen der kantonalen Stellen
 (§ 14 Abs. 3 ARG)
-Der Regierungsrat bestimmt im Anhang zu gegebenem Zeitpunkt die abfrageberechtigten Untereinheiten der kantonalen Stellen und legt die Merkmale fest, die
-diese abfragen dürfen.
+1
+Die abfrageberechtigten kantonalen Stellen sind im Anhang II festgelegt.
+Gegebenenfalls sind sie nach gesetzlich unterschiedlichen Aufgabenbereichen
+differenziert.
 1
 2
 3
 4
 5
+6
 
 Fassung vom 30. März 2010 (GS 37.54), rückwirkend in Kraft seit 1. Januar 2010.
 SR 431.02
 GS 36.752, SGS 111
 SR 431.021
 Ergänzung vom 30. März 2010 (GS 37.54), rückwirkend in Kraft seit 1. Januar 2010.
+Fassung vom 26. März 2013 (GS 38.93), in Kraft seit 1. April 2013.
 
-86 - 1.1.2011
+91 - 1.9.2013
 
 4
 
 111.11
 
+2
+
+Für jede abfrageberechtigte Stelle oder jeden ihrer Aufgabenbereiche ist festgelegt:
+a. die dieser oder diesem zugänglichen Personenkategorien und -gruppen
+(kurz: zugängliche Datenbestände),
+b. die dieser oder diesem zugänglichen Daten nach aktuellem Stand sowie
+nach vorangegangenen Ständen (kurz: zugängliche Datenstände),
+c. die dieser oder diesem zugänglichen Daten nach Merkmalen (kurz: zugängliche Daten).
 § 13
 
 Abfrageberechtigungen der Einwohnergemeinden
@@ -220,6 +205,7 @@ Abfrageverbot
 Daten zu Personen mit Aufenthalt in Kollektivhaushalten gemäss Artikel 2 Buchstabe a Ziffern 5 und 6 RHV 1 dürfen in keinem Falle abgefragt werden.
 § 15
 Datenschutz- und -sicherheitskonzept (§ 16 Abs. 2 ARG)
+1
 Das Datenschutz- und -sicherheitskonzept für den Betrieb des kantonalen
 Personenregisters zeigt die konkreten rechtlichen, technischen und organisatorischen Schutz- und Sicherheitsaspekte und -massnahmen auf.
 2
@@ -229,33 +215,30 @@ Abrufverfahren;
 b. wie technisch und organisatorisch sichergestellt ist, dass die Rechte der
 betroffenen Personen, insbesondere das Recht auf Auskunft und Einsicht,
 der Anspruch auf Berichtigung sowie das Recht auf Sperrung der Datenbekanntgabe gewährleistet sind;
-c. wie technisch und organisatorisch sichergestellt ist, dass die Datenbearbeitungen rechtmässig und verhältnismässig erfolgen und durch Kontrollmassnahmen überprüfbar sind;
-d. wie technisch und organisatorisch sichergestellt ist, dass die aufgenommenen Daten in Bestand und Qualität langfristig erhalten bleiben;
-e. wie die Verantwortlichkeiten für den Datenschutz und die Datensicherheit
-unter der Direktion und der Fachstelle sowie unter den Datenlieferanten und
-den Datenbezügern geregelt sind.
 
 1
 
-3
-
-1
-
-Es ist permanent auf dem aktuellen Stand zu halten.
 SR 431.021
 
 5
 
 111.11
 
+c. wie technisch und organisatorisch sichergestellt ist, dass die Datenbearbeitungen rechtmässig und verhältnismässig erfolgen und durch Kontrollmassnahmen überprüfbar sind;
+d. wie technisch und organisatorisch sichergestellt ist, dass die aufgenommenen Daten in Bestand und Qualität langfristig erhalten bleiben;
+e. wie die Verantwortlichkeiten für den Datenschutz und die Datensicherheit
+unter der Direktion und der Fachstelle sowie unter den Datenlieferanten und
+den Datenbezügern geregelt sind.
+3
+
+Es ist permanent auf dem aktuellen Stand zu halten.
+
 § 16
 Kosten (§ 17 Abs. 2 ARG)
+1
 Die vom Kanton zu tragenden Kosten der Datenübermittlung umfassen:
 a. die Einrichtung und die W artung der Gemeindeschnittstellen zu Sedex,
 b. die Einrichtung und der Betrieb der Übermittlungsleitungen.
-
-1
-
 2
 
 Die Kosten gemäss Absatz 1 Buchstabe a werden den Einwohnergemeinden
@@ -267,6 +250,7 @@ gleichen Teilen,
 b. die Hälfte auf die nicht unter Absatz 4 genannten Einwohnergemeinden je
 anteilsmässig gemäss deren Einwohnerzahl per 31. Dezember 2009.
 4 3
+
 Die restlichen 68'726 Fr. werden aufgrund nachgewiesenen Mehraufwands
 wie folgt verteilt:
 a. 12'191 Fr. an die Einwohnergemeinde Aesch,
@@ -280,19 +264,47 @@ h. 10'039 Fr. an die Einwohnergemeinde W aldenburg,
 i. 10'755 Fr. an die Einwohnergemeinde Zwingen.
 5
 
+1
+2
+3
+4
+
 Die Auszahlung erfolgt bis zum 31. Dezember 2010.4
 
+Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
+Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
+Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
+Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
+
+91 - 1.9.2013
+
+6
 D.
 
+111.11
 Schlussbestimmungen
 
 § 17
 Änderung der Verordnung über die politischen Rechte
-Die Verordnung vom 17. Dezember 1991 5 zum Gesetz über die politischen Rechte wird wie folgt geändert: ...6
+Die Verordnung vom 17. Dezember 1991 1 zum Gesetz über die politischen
+Rechte wird wie folgt geändert: ...2
 § 18
 Änderung der Datenschutzverordnung
-Die Verordnung vom 13. August 1991 7 zum Datenschutzgesetz wird wie folgt
-geändert: ...8
+Die Verordnung vom 13. August 19913 zum Datenschutzgesetz wird wie folgt
+geändert: ...4
+§ 20
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+a. das Reglement vom 30. Oktober 1973 5 über Niederlassung und Aufenthalt,
+b. die Verordnung vom 8. Juni 19766 über Gebühren für Niederlassung und
+Aufenthalt.
+§ 20
+Inkrafttreten, Kenntnisgabe
+1
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2009 in Kraft.
+2
+Sie ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen7 .
+
 1
 2
 3
@@ -300,35 +312,14 @@ geändert: ...8
 5
 6
 7
-8
 
-Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
-Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
-Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
-Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
 GS 30.773, SGS 120.11
 GS 36.980
 GS 30.634, SGS 162.11
 GS 36.980
-
-86 - 1.1.2011
-
-6
-
-111.11
-
-§ 20
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. das Reglement vom 30. Oktober 1973 1 über Niederlassung und Aufenthalt,
-b. die Verordnung vom 8. Juni 1976 2 über Gebühren für Niederlassung und
-Aufenthalt.
-§ 20
-Inkrafttreten, Kenntnisgabe
-1
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2009 in Kraft.
-2
-Sie ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen3 .
+GS 25.303, SGS 111.11
+GS 26.111, SGS 111.12
+Von der Bundeskanzlei am 17. August 2009 genehmigt.
 
 7
 
@@ -360,14 +351,8 @@ a. Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 1946 
 b. Gemeindenummer des Bundesamtes und amtlicher Gemeindename;
 c. Gebäudeidentifikator nach dem eidgenössischen Gebäude- und W ohnungsregister (GW R) des Bundesamtes;
 d. W ohnungsidentifikator nach dem GW R, Haushaltszugehörigkeit und Haushaltsart;
-
-1
-2
-3
-
-GS 25.303, SGS 111.11
-GS 26.111, SGS 111.12
-Von der Bundeskanzlei am 17. August 2009 genehmigt.
+e. amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten
+Namen einer Person;
 
 1
 2
@@ -375,21 +360,27 @@ Von der Bundeskanzlei am 17. August 2009 genehmigt.
 SR 431.02
 SR 831.10
 
-86 - 1.1.2011
+91 - 1.9.2013
 
 8
 
 111.11
 
-e. amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten
-Namen einer Person;
-f. alle Vornamen in der richtigen Reihenfolge;
-g. W ohnadresse und Zustelladresse einschliesslich Postleitzahl und Ort;
-h. Geburtsdatum und Geburtsort;
-i. Heimatorte bei Schweizerinnen und Schweizern;
-j. Geschlecht;
-k. Zivilstand;
-l. Zugehörigkeit zu einer öffentlich-rechtlich oder auf andere W eise vom Kanton
+f.
+g.
+h.
+i.
+j.
+k.
+l.
+
+alle Vornamen in der richtigen Reihenfolge;
+W ohnadresse und Zustelladresse einschliesslich Postleitzahl und Ort;
+Geburtsdatum und Geburtsort;
+Heimatorte bei Schweizerinnen und Schweizern;
+Geschlecht;
+Zivilstand;
+Zugehörigkeit zu einer öffentlich-rechtlich oder auf andere W eise vom Kanton
 anerkannten Religionsgemeinschaft;
 m. Staatsangehörigkeit;
 n. bei Ausländerinnen und Ausländern die Art des Ausweises;
@@ -417,3 +408,118 @@ a. Kollektivhaushalte:
 1
 
 SR 431.021
+
+9
+
+111.11
+
+Anhang II1
+Abfragerechte
+A.
+Direktionen und ihre Dienststellen
+A.1
+Finanz- und Kirchendirektion
+A.1.1
+Generalsekretariat
+A.1.2
+Finanzkontrolle
+A.1.3
+Finanzverwaltung
+A.1.4
+Kantonales Sozialamt
+A.1.5
+Personalamt
+A.1.6
+Statistisches Amt
+A.1.7
+Steuerverwaltung
+A.1.7.1 Team Adresszentrale
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugänglicher Datenstand: der aktuelle
+Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, c, d, e, f, g, h,
+i, j, k, l, m, n, o, p, q, r, s und u RHG, Artikel 7 RHG (dabei nur die Merkmale
+"Datum der letzten Zivilstandsänderung" und "Datum der Trennung") sowie § 2
+Absatz 3 Buchstaben a und b ARG
+A.1.7.2
+Bereich Quellensteuer
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugänglicher Datenstand: der aktuelle
+Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, c, d, e, f, g, h,
+i, j, k, l, m, n, o, p, q, r, s und u RHG, Artikel 7 RHG (dabei nur die Merkmale
+"Datum der letzten Zivilstandsänderung" und "Datum der Trennung") sowie § 2
+Absatz 3 Buchstaben a und b ARG
+A.2
+A.3
+A.4
+A.5
+B.
+C.
+D.
+E.
+1
+
+Volkswirtschaft- und Gesundheitsdirektion
+Bau- und Umweltschutzdirektion
+Sicherheitsdirektion
+Bildungs-, Kultur- und Sportdirektion
+Landeskanzlei
+Gerichte
+Basellandschaftliche Gebäudeversicherung
+Sozialversicherungsanstalt Basel-Landschaft
+
+Ergänzung vom 26. März 2013 (GS 38.93), in Kraft seit 1. April 2013.
+
+91 - 1.9.2013
+
+10
+F.
+G.
+H.
+H bis .
+
+I.
+Ibis .
+J.
+
+111.11
+Basellandschaftliche Pensionskasse
+Geschäftsstelle des Tarifverbundes Nordwestschweiz
+Verwaltungen der Einwohnergemeinden
+Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckgemeinden der Einwohnergemeinden
+Verwaltungen der Bürgergemeinden
+Verwaltungen der Zweckverbände der Bürgergemeinden
+Verwaltungen der Kirchgemeinden der Landeskirchen
+
+11
+
+111.11
+
+Vademekum
+Erlasstitel
+
+Anmeldungs- und Registerverordnung (ARV)
+
+SGS-Nr.
+
+111.11
+
+GS-Nr.
+
+36.0976
+
+Erlass-Datum
+
+17. März 2009
+
+In Kraft seit
+
+1. Januar 2009 (rw)
+
+Inkrafttreten der
+letzten Änderung
+
+1. April 2013
+
+> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
+
+91 - 1.9.2013
