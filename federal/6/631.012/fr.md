@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130201-fr-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er février 2013)
+du 4 avril 2007 (Etat le 1er avril 2013)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -295,8 +295,10 @@ Marchandises exonérées des droits de douane
 1 Sont exonérées des droits de douane les marchandises visées dans:
 
 a.6 l’annexe 2 de l’ordonnance du 26 octobre 2011 sur les importations agricoles7, si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties de la mention «pour l’alimentation des animaux»;
-b.8 l’annexe 2, ch. 1, de l’ordonnance du DFE du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard9 si elles ont été taxées d’après les taux de droits de douane des lignes
-tarifaires assorties des mentions «pour l’alimentation humaine», «pour usages techniques» ou «pour la fabrication de denrées alimentaires».
+b.8 l’annexe 2, ch. 1, de l’ordonnance du DEFR9 du 7 décembre 1998 sur les
+régimes douaniers préférentiels, les valeurs de rendement et les recettes
+standard10 si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties des mentions «pour l’alimentation humaine», «pour
+usages techniques» ou «pour la fabrication de denrées alimentaires».
 2 Elles sont en franchise si elles sont destinées à l’alimentation:
 
 a.
@@ -336,12 +338,15 @@ moins que la DGD n’ait autorisé une période de décompte différente.
 7
 8
 9
+10
 
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
 Nouvelle teneur selon le ch. I de l’O du DFF du 4 août 2010, en vigueur depuis le
 1er sept. 2010 (RO 2010 3503).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1)
 RS 916.112.231
 
 5
@@ -437,7 +442,7 @@ Ordonnance sur les allégements douaniers
 3 Les documents de vente et de livraison des marchandises remises pour lesquelles
 
 un remboursement a été accordé ou sera accordé doivent être munis de la réserve
-d’emploi figurant dans l’annexe 2.10
+d’emploi figurant dans l’annexe 2.11
 Art. 18
 
 Contrôle de fabrication et statistique des ventes
@@ -502,7 +507,7 @@ Demande de remboursement
 chandise ne fasse l’objet d’un emploi différent et dans un délai de trois ans à compter de l’établissement de la décision de taxation.
 2 Le requérant doit prouver le droit au remboursement au sens de l’art. 19.
 
-10
+11
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 17 juil. 2009, en vigueur depuis le
 1er juil. 2009 (RO 2009 3731).
@@ -661,13 +666,13 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 20 septembre 1999 sur les allégements douaniers11;
+l’ordonnance du 20 septembre 1999 sur les allégements douaniers12;
 
 2.
 
 l’ordonnance du 20 mai 1996 concernant le remboursement de droits de
 douane sur les fourrages pour animaux de jardins zoologiques, de laboratoire
-et autres12.
+et autres13.
 
 Art. 29
 
@@ -675,9 +680,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2007.
 
-11
-
 12
+
+13
 
 10
 
@@ -691,11 +696,11 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 
 Ordonnance sur les allégements douaniers
 
-Annexe 113
+Annexe 114
 (art. 3)
 
 Allégements douaniers accordés selon l’emploi
-No du tarif14
+No du tarif15
 
 Désignation de la marchandise
 
@@ -728,9 +733,9 @@ Morceaux parés de la cuisse de boeuf,
 Morceaux parés de la cuisse de bœuf,
 30 99 désossés, congelés
 
-13
-
 14
+
+15
 
 Taux du droit
 Fr. par 100 kg
@@ -770,8 +775,9 @@ du 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
 (RO 2012 3135), du 26 juin 2012 (RO 2012 3779), du 27 juil. 2012 (RO 2012 4171), du
 27 août 2012 (RO 2012 4581), du DFF du 21 sept. 2012 (RO 2012 5273), de la DGD
 du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
-9 nov. 2012 (RO 2012 6289), de la DGD du 19 déc. 2012 (RO 2013 25) et du
-25 janv. 2013, en vigueur depuis le 1er fév. 2013 (RO 2013 393).
+9 nov. 2012 (RO 2012 6289), de la DGD du 19 déc. 2012 (RO 2013 25), du
+25 janv. 2013 (RO 2013 393) et du 25 mars 2013, en vigueur depuis le 1er avril 2013
+(RO 2013 941).
 RS 632.10 annexe
 
 11
@@ -2978,7 +2984,7 @@ l’ordonnance du 27 juin 1995 sur les
 droits de douane applicables aux
 marchandises dans le trafic avec les
 Etats ayant conclu des accords de
-libre-échange15: Fr. 4.80.
+libre-échange16: Fr. 4.80.
 2001.
 Cornichons, en récipients
 10 10 excédant 50 kg
@@ -2997,7 +3003,7 @@ d’eau, même additionnés de sel ou
 d’assaisonnement
 2002.
 
-15
+16
 
 32
 
@@ -3008,24 +3014,24 @@ RS 632.319
 
 Emploi
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 pour la fabrication de
 mannite, de sorbite, de
 leurs esters et d’acide
 gluconique
 
-Taux du droit
-Fr. par 100 kg
-brut
-
-exempt
+1.70
 
 pour le raffinage
 
-2.60
+7.10
 
 pour usages techniques
 
-2.40
+3.—
 
 utilisé comme substance
 nutritive pour les
@@ -3036,7 +3042,7 @@ pour la fabrication de
 corn flakes et produits
 similaires
 
-––.30
+––.40
 
 pour la mise en œuvre
 industrielle
@@ -4450,7 +4456,7 @@ Annexe 2
 
 Texte de la réserve d’emploi (art. 8, al. 1)
 La marchandise livrée a été importée à un taux de droits de douane réduit. Elle ne
-peut être utilisée que pour [16]. Toute modification de l’emploi doit être annoncée
+peut être utilisée que pour [17]. Toute modification de l’emploi doit être annoncée
 préalablement à la Direction générale des douanes, et la différence de droits de
 douane doit être acquittée a posteriori (art. 14 et 26 LD).
 
@@ -4464,7 +4470,7 @@ rente. Toute modification de l’emploi doit être annoncée préalablement à l
 Sont réputés animaux de rente les animaux des espèces chevaline, bovine, ovine,
 caprine et porcine, ainsi que les lapins et la volaille domestique.
 
-16
+17
 
 44
 

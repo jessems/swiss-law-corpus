@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130201-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,9 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° febbraio 2013)
+del 4 aprile 2007 (Stato 1° aprile 2013)
 
-Il Dipartimento federale delle finanze,
+Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
 dogane (LD);
 visto l’articolo 54 dell’ordinanza del 1° novembre 20062 sulle dogane (OD),
@@ -289,9 +289,8 @@ Merci ammesse in franchigia doganale
 
 a.6 l’allegato 2 all’ordinanza del 26 ottobre 20117 sulle importazioni agricole, se
 sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione di animali»;
-b.8 l’allegato 2 cifra 1 all’ordinanza del DFE del 7 dicembre 19989 concernente
-le agevolazioni doganali, i valori di resa e le ricette standard, se sono state
-tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione
+b.8 l’allegato 2 cifra 1 all’ordinanza del DEFR9 del 7 dicembre 199810 concernente le agevolazioni doganali, i valori di resa e le ricette standard, se sono
+state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione
 umana», «per usi tecnici» o «per la fabbricazione di derrate alimentari».
 2 Esse sono ammesse in franchigia doganale se sono destinate all’alimentazione di:
 
@@ -330,21 +329,22 @@ Domanda di restituzione
 1 La domanda di restituzione deve comprendere un mese civile o un trimestre civile,
 
 sempre che la DGD non abbia autorizzato un periodo di conteggio diverso.
-2 Essa deve essere inoltrata per scritto alla DGD il mese civile o il trimestre civile
-
-successivo al periodo di conteggio secondo il capoverso 1, unitamente ai seguenti
-documenti:
 
 6
 7
 8
 9
 
-Nuovo testo giusta il n. 2 dell'all. dell’all. 7 all’O del 26 ott. 2011 sulle importazioni
+10
+
+Nuovo testo giusta il n. 2 dell’all. dell’all. 7 all’O del 26 ott. 2011 sulle importazioni
 agricole, vigore dal 1° gen. 2012 (RU 2011 5325).
 RS 916.01
 Nuovo testo giusta il n. I dell’O del DFF del 4 ago. 2010, in vigore dal 1° set. 2010
 (RU 2010 3503).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
 RS 916.112.231
 
 5
@@ -353,6 +353,10 @@ RS 916.112.231
 
 Ordinamento generale
 
+2 Essa deve essere inoltrata per scritto alla DGD il mese civile o il trimestre civile
+
+successivo al periodo di conteggio secondo il capoverso 1, unitamente ai seguenti
+documenti:
 a.
 
 gli originali delle decisioni d’imposizione concernenti le singole materie
@@ -437,7 +441,7 @@ Ordinanza sulle agevolazioni doganali
 3 Per le merci consegnate per le quali è stata accordata o viene accordata una restitu-
 
 zione occorre apporre sui documenti di vendita e di fornitura la riserva d’impiego
-secondo l’allegato 2.10
+secondo l’allegato 2.11
 Art. 18
 
 Controllo della fabbricazione e statistica di vendita
@@ -501,7 +505,7 @@ venga utilizzata diversamente ed entro tre anni dall’emanazione della decision
 d’imposizione.
 2 Il richiedente deve comprovare il diritto alla restituzione secondo l’articolo 19.
 
-10
+11
 
 Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009
 (RU 2009 3731).
@@ -644,11 +648,11 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-Ordinanza del 20 settembre 199911 sulle agevolazioni doganali;
+Ordinanza del 20 settembre 199912 sulle agevolazioni doganali;
 
 2.
 
-Ordinanza del 20 maggio 199612 concernente la restituzione di dazi riscossi
+Ordinanza del 20 maggio 199613 concernente la restituzione di dazi riscossi
 sugli alimenti per animali di giardini zoologici, di laboratorio e altri.
 
 Art. 29
@@ -657,9 +661,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
-11
-
 12
+
+13
 
 10
 
@@ -673,11 +677,11 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 
 Ordinanza sulle agevolazioni doganali
 
-Allegato 113
+Allegato 114
 (art. 3)
 
 Agevolazioni doganali in base allo scopo d’impiego
-Voce di tariffa14 Designazione della merce
+Voce di tariffa15 Designazione della merce
 
 Impiego
 
@@ -699,9 +703,9 @@ Muscoli di manzo preparati, disossati,
 Muscoli di manzo preparati, disossati,
 30 99 congelati
 
-13
-
 14
+
+15
 
 per la fabbricazione di
 carne secca
@@ -748,8 +752,9 @@ dell’O del DFF del 27 apr. 2012 (RU 2012 2581), delle O della DGD dei 29 mag. 
 (RU 2012 3135), 26 giu. 2012 (RU 2012 3779), 27 lug. 2012 (RU 2012 4171), 27 ago.
 2012 (RU 2012 4581), dell’O del DFF del 21 set. 2012 (RU 2012 5273), delle O della
 DGD dei 26 set. 2012 (RU 2012 5419), 28 nov. 2012 (RU 2012 6799), dell’O del DFF
-del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013 25) e
-25 gen. 2013, in vigore dal 1° feb. 2013 (RU 2013 393).
+del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013 25), del
+25 gen. 2013 (RU 2013 393) e del 25 mar. 2013, in vigore dal 1° apr. 2013 (RU 2013
+941).
 RS 632.10 all.
 
 11
@@ -2916,9 +2921,8 @@ Carne di manzo, cotta e congelata, in
 50 99 cubi di una lunghezza laterale di circa
 2 cm o macinata
 1701.
-Zucchero cristallizzato, allo stato
-12 00 solido, non lavorato, senza aggiunta
-13 00 di aromatizzanti o di coloranti
+Zucchero cristallizzato, allo stato solido,
+12 00 non lavorato, senza aggiunta di aroma13 00 tizzanti o di coloranti
 14 00
 99 99
 1701.
@@ -2930,8 +2934,8 @@ Zuccheri greggi, allo stato solido, non
 Glucosio, allo stato solido,
 30 29 chimicamente puro o no
 30 38
-Sciroppo di glucosio
 1702.
+Sciroppo di glucosio
 30 48
 
 1904.
@@ -2942,7 +2946,7 @@ Merci nel traffico con la Comunità
 economica europea, con l’Associazione
 europea di libero scambio e con paesi
 che beneficiano di agevolazioni secondo
-l’ordinanza del 25 giugno 199515 sulle
+l’ordinanza del 25 giugno 199516 sulle
 aliquote di dazio per le merci nel
 traffico con gli Stati con cui esistono
 accordi di libero scambio: fr. 4.80.
@@ -2952,7 +2956,7 @@ Cipolle argentate, in recipienti
 2001.
 Cetriolini, in recipienti
 90 91 eccedenti 50 kg
-15
+16
 
 Impiego
 
@@ -2987,15 +2991,14 @@ loro esteri e di acido
 gluconico
 
 –.10
-esente
 
 per la raffinazione
 
-2.60
+7.10
 
 per usi tecnici
 
-2.40
+3.––
 
 utilizzato come sostanza nutritiva per i batteri
 nell’ambito della
@@ -3005,7 +3008,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-–.30
+––.40
 
 per l’ulteriore
 lavorazione industriale
@@ -3013,6 +3016,8 @@ per l’ulteriore
 lavorazione industriale
 
 3.—
+
+1.70
 
 6.—
 
@@ -4440,7 +4445,7 @@ Allegato 2
 
 Testo della riserva d’impiego (art. 8 cpv. 1)
 La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere
-utilizzata solo per [16]. Un’eventuale modifica dello scopo d’impiego deve essere
+utilizzata solo per [17]. Un’eventuale modifica dello scopo d’impiego deve essere
 previamente notificata alla Direzione generale delle dogane e la differenza dei tributi
 d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
 
@@ -4455,7 +4460,7 @@ devono essere pagati a posteriori (art. 14 e 26 LD).
 Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
 bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
 
-16
+17
 
 Inserire lo scopo d’impiego per il quale la merce è stata tassata.
 
