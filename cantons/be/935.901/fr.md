@@ -1,0 +1,397 @@
+---
+jurisdiction: "BE"
+number: "935.901"
+title: "Verordnung über das Prostitutionsgewerbe"
+lang: "fr"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/133478/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23789"
+format: "pdf"
+---
+
+1
+
+935.901
+
+Ordonnance
+sur l’exercice de la prostitution (OEP)
+du 05.12.2012 (état au 01.04.2013)
+
+Le Conseil-exécutif du canton de Berne,
+vu les articles 19 et 25 de la loi du 7 juin 2012 sur l’exercice de la prostitution
+(LEP)1),
+sur proposition de la Direction de la police et des affaires militaires,
+arrête:
+Art. 1
+Procédure de demande d’autorisation
+1
+Les personnes ayant l’intention d’exercer une activité visée à l’article 5, alinéa
+1 LEP sollicitent une autorisation au moyen du formulaire mis à disposition par
+l’autorité compétente pour l’autorisation, 60 jours au moins avant la date
+prévue de l’ouverture de l’établissement.
+2
+
+La demande d’autorisation est soumise au service compétent de la commune
+concernée. Cette dernière l’examine et la transmet munie de sa prise de
+position à l’autorité compétente pour l’autorisation.
+Art. 2
+Indications et documents à fournir
+1
+La demande d’autorisation est accompagnée des indications et documents
+suivants concernant le requérant ou la requérante ou la personne responsable
+au sens de l’article 7, alinéa 3 LEP:
+a
+b
+c
+d
+e
+f
+
+1)
+
+nom, prénom, sexe, date de naissance, adresse, lieu d’origine ou, pour
+les personnes étrangères, nationalité,
+copie lisible et en couleur d’une pièce d’identité officielle,
+pour les personnes étrangères, en plus, une attestation de la régularité du
+séjour (p.ex. copie du titre de séjour),
+attestation de capacité civile,
+extrait du casier judiciaire,
+extrait du registre des poursuites pour les cinq dernières années.
+
+RSB 935.90
+* Tableaux des modifications à la fin du document
+13-7
+
+935.901
+
+2
+
+2
+
+La demande est accompagnée des informations et documents suivants
+concernant les locaux visés à l’article 5, alinéa 1, lettre a LEP où se déroulera
+l’activité soumise à autorisation («salon»):
+a
+b
+
+nom et adresse du salon;
+numéro de téléphone et coordonnées du site internet du salon, le cas
+échéant;
+c
+horaires d’exploitation;
+d
+plans des locaux indiquant le nombre et la taille de toutes les pièces, avec
+mise en évidence de celles appartenant à l’établissement dans lesquelles
+la prostitution sera exercée et des installations sanitaires;
+e
+prix du loyer des pièces où la prostitution sera exercée, y compris les
+coûts accessoires, en particulier pour les linges de lit et de toilette, ainsi
+que pour le nettoyage des chambres;
+f
+nombre maximal de personnes exerçant la prostitution dans ces locaux;
+g
+copie d’autres autorisations nécessaires à l’exploitation des locaux,
+notamment celles relevant de la législation sur les constructions et sur
+l’hôtellerie et la restauration; si elles n’ont pas encore été octroyées, copie
+des demandes y relatives.
+3
+Les demandes portant sur une autorisation pour le service d’intermédiaire
+visé à l’article 5, alinéa 1, lettre b LEP («agence de services d’escortes»)
+contiennent en outre les indications suivantes:
+a
+b
+
+nom et adresse de l’agence de services d’escortes,
+numéro de téléphone et coordonnées du site internet, le cas échéant.
+4
+Les personnes morales fournissent en outre un extrait du registre du
+commerce et une attestation de l’office des poursuites et des faillites du lieu où
+elles ont siège portant sur les cinq dernières années.
+5
+
+Pour les personnes étrangères et les personnes morales dont le siège se
+trouve ou se trouvait à l’étranger, de même que si le requérant ou la requérante
+ou la personne responsable au sens de l’article 7, alinéa 3 LEP est ou a été
+domiciliée à l’étranger, des documents étrangers équivalents peuvent être
+exigés.
+6
+
+Les documents visés à l’alinéa 1, lettres d à f, et aux alinéas 4 et 5 ne doivent
+pas dater de plus de trois mois.
+
+3
+
+935.901
+
+Art. 3
+Procédure de renouvellement d’une autorisation
+1
+L’autorisation peut être renouvelée sur demande écrite, au plus tard 60 jours
+avant son échéance, auprès du service compétent de la commune concernée.
+Celui-ci examine la demande et la transmet munie de sa prise de position à
+l’autorité compétente pour l’autorisation.
+Art. 4
+Emolument
+1
+L’émolument perçu par l’autorité compétente pour l’autorisation en vertu de
+l’article 15 LEP est déterminé selon les prescriptions de l’ordonnance du 22
+février 1995 fixant les émoluments de l’administration cantonale (ordonnance
+sur les émoluments; OEmo)1).
+Art. 5
+
+Devoirs des titulaires d’une autorisation
+1. Tenue du registre
+1
+Le registre prévu à l’article 10 LEP contient les indications et documents
+suivants au sujet des personnes se trouvant dans la sphère de responsabilité
+de la personne titulaire d’une autorisation au sens de l’article 5, alinéa 1 LEP:
+a
+
+nom et prénom, pseudonyme, date de naissance, sexe, lieu de
+naissance, lieu d’origine ou, pour les personnes étrangères, nationalité,
+b
+copie lisible et en couleur d’une pièce d’identité officielle pourvue d’une
+photo,
+c
+pour les personnes étrangères, en plus, attestation de la régularité du
+séjour (p.ex. copie du titre de séjour) et justification de l’activité exercée,
+d
+dates de début et de fin de l’exercice de l’activité de prostitution.
+2
+Sont également indiquées les particularités des prestations fournies par la
+personne titulaire de l’autorisation (mise à disposition et utilisation des locaux,
+des installations sanitaires, des services de blanchisserie ou de publicité, etc.),
+et les indemnités versées en contrepartie par les personnes qui exercent la
+prostitution.
+3
+
+Le registre est tenu à jour. Les modifications des inscriptions au registre,
+notamment le début et la fin d’une activité de prostitution au sein de
+l’exploitation, y sont reportées sans délai.
+4
+
+L’autorité compétente pour l’autorisation peut poser des exigences quant à la
+forme du registre.
+
+1)
+
+RSB 154.21
+
+935.901
+
+4
+
+5
+
+La personne titulaire de l’autorisation protège le registre de tout accès par des
+tiers non autorisés. Elle le présente spontanément aux autorités qui effectuent
+des contrôles au sens de l’article 12 LEP.
+Art. 6
+2. Communication et information
+1
+Toute modification des conditions personnelles ou d’exploitation selon l’article
+8 LEP et l’article 2, alinéas 1 à 3 est communiquée dès qu’elle est connue à
+l’autorité compétente pour l’autorisation.
+2
+
+Dans les locaux accueillant l’activité soumise à autorisation au sens de
+l’article 5, alinéa 1, lettre a LEP, la personne titulaire de l’autorisation affiche, de
+façon bien visible et en plusieurs langues, les offres d’informations ainsi que
+les adresses et numéros de téléphones des fournisseurs de prestations définis
+à l’article 58, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 1) qui
+proposent les services prévus à l’article 71, lettre e LASoc. Elle indique de plus
+les numéros de téléphone de la Police cantonale et de l’autorité compétente
+pour l’autorisation.
+Art. 7
+
+3. Mesures dans les domaines de la sécurité, de la propreté et de
+l’hygiène
+1
+La personne titulaire de l’autorisation s’assure en particulier que
+a
+b
+c
+
+les locaux, le mobilier et la literie sont régulièrement nettoyés;
+les personnes exerçant la prostitution disposent d’un espace suffisant et
+d’installations sanitaires offrant la possibilité de se doucher;
+des préservatifs sont mis à disposition de ces personnes, gratuitement ou
+tout au plus à prix coûtant.
+
+Art. 8
+Commission sur l’exercice de la prostitution
+1
+La Commission sur l’exercice de la prostitution (ComEP) siège en tant
+qu’organe de conseil spécialisé pour le canton et les communes.
+2
+
+a
+b
+c
+d
+e
+f
+g
+1)
+
+Elle est composée de personnes représentant
+la Police cantonale,
+le Ministère public,
+les préfectures,
+l’Office de la population et des migrations,
+la Direction de la santé publique et de la prévoyance sociale,
+l’autorité du marché du travail de la Direction de l’économie publique,
+les communes concernées par l’activité de prostitution,
+RSB 860.1
+
+5
+h
+3
+
+935.901
+les fournisseurs de prestations définis à l’article 58, alinéa 2 LASoc.
+Elle
+
+a
+
+s’informe régulièrement des derniers développements dans le domaine de
+la prostitution;
+b
+encourage la coordination des activités des autorités compétentes et des
+fournisseurs de prestations définis à l’article 58, alinéa 2 LASoc;
+c
+fait des propositions à la Direction de la police et des affaires militaires en
+vue de modifications de la législation par le Conseil-exécutif;
+d
+évalue l’efficacité des mesures prises dans le domaine de l’exercice de la
+prostitution et présente un rapport annuel au Conseil-exécutif.
+4
+Elle siège au minimum une fois par année.
+5
+
+Le Conseil-exécutif en nomme les membres et désigne la présidence sur
+proposition de la Direction de la police et des affaires militaires. Pour le
+surplus, la commission se constitue elle-même.
+6
+
+La période de fonction des membres est de quatre ans et le mandat peut être
+renouvelé.
+Art. 9
+Collecte de données électroniques et protection des données
+1
+L’autorité compétente pour l’autorisation gère une base de données
+électronique contenant les informations suivantes:
+a
+b
+c
+d
+
+les indications visées à l’article 2, alinéa 1, lettre a,
+les indications visées à l’article 2, alinéa 2, lettres a à c et alinéa 3,
+la durée prévue, les modalités et les conditions relatives à l’autorisation,
+les indications relatives à des contrôles déjà effectués (date,
+manquements éventuels constatés, etc.),
+e
+les indications relatives à d’autres activités de la personne titulaire et
+soumises à autorisation en vertu de la LEP.
+2
+L’Office de gestion et de surveillance de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques est responsable de la protection
+des données, conformément à l’article 8, alinéa 2 de la loi du 19 février 1986
+sur la protection des données (LCPD)1).
+3
+
+Le droit d’obtenir des renseignements et de consulter des documents est
+soumis aux dispositions de la législation relative à la protection des données.
+
+1)
+
+RSB 152.04
+
+935.901
+
+6
+
+4
+
+L’autorité compétente pour l’autorisation supprime les données relatives à
+une personne titulaire de l’autorisation au plus tard dix ans après expiration de
+l’autorisation.
+Art. 10
+Modification d’actes législatifs
+1
+Les actes législatifs suivants sont modifiés:
+1.
+2.
+
+Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
+Direction de la police et des affaires militaires (Ordonnance d’organisation
+POM, OO POM):1)
+Ordonnance du 22 février 1995 fixant les émoluments de l’administration
+cantonale (Ordonnance sur les émoluments; OEmo):2)
+
+Art. 11
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er avril 2013.
+
+Berne, le 5 décembre 2012
+
+1)
+2)
+
+RSB 152.221.141
+RSB 154.21
+
+Au nom du Conseil-exécutif,
+le président: Rickenbacher
+le chancelier: Nuspliger
+
+7
+
+935.901
+
+Tableau des modifications par date de décision
+Décision
+05.12.2012
+
+Entrée en
+vigueur
+01.04.2013
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+
+première version
+
+13-7
+
+935.901
+
+8
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+
+05.12.2012
+
+Entrée en
+vigueur
+01.04.2013
+
+Modification
+
+Référence ROB
+
+première version
+
+13-7
