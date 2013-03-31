@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/172.1-067.html"
+version: "2013-04-01"
+source: "https://zh.odat.ch/cc/172.1-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -72,7 +72,7 @@ Der Regierungsrat prüft seine finanzwirksamen Beschlüsse auf ihre Wirtschaftli
 
 <sup>2</sup> Er übt die Verwaltungsrechtspflege aus, soweit sie ihm durch die Gesetzgebung übertragen ist. Durch Verordnung kann er eine Rekurskommission einsetzen, die an seiner Stelle entscheidet.
 
-###### § 7 Internationale und interkantonale Verträge
+###### § 7[^4] Interkantonale und internationale Zusammenarbeit – a. Allgemeines
 
 <sup>1</sup> Der Regierungsrat vertritt den Kanton gegen aussen.
 
@@ -80,12 +80,18 @@ Der Regierungsrat prüft seine finanzwirksamen Beschlüsse auf ihre Wirtschaftli
 
 <sup>3</sup> Der Regierungsrat schliesst im eigenen Namen ab:
 
-- a. Verträge, die dem Kanton nur Rechte bringen,
-- b. Abkommen über den Vollzug von Erlassen,
-- c. Verträge, zu deren Abschluss er durch ein Gesetz oder den Kantonsrat ermächtigt ist,
-- d. Verträge über Gegenstände, zu deren Regelung er im innerkantonalen Bereich allein zuständig wäre.
+- a. Abkommen über den Vollzug von Erlassen,
+- b. Verträge, zu deren Abschluss er durch ein Gesetz oder den Kantonsrat ermächtigt ist,
+- c. Verträge über Gegenstände, zu deren Regelung er im innerkantonalen Bereich allein zuständig wäre.
 
-<sup>4</sup> Der Regierungsrat informiert den Kantonsrat über die Aussenbeziehungen.
+<sup>4</sup> Die Information und die Konsultation des Kantonsrates richten sich nach dem Kantonsratsgesetz vom 5. April 1981[^5].
+
+###### § 7a[^6] b. Verhandlungsmandate
+
+Der Regierungsrat erteilt der zuständigen Direktion ein Verhandlungsmandat für:
+
+- a. die Aufnahme von Verhandlungen zu interkantonalen oder internationalen Verträgen von besonderer Tragweite,
+- b. die Mitwirkung in interkantonalen Konferenzen oder Gremien, soweit diese einen Entscheid von besonderer Tragweite zu treffen haben.
 
 ###### § 8 Aufsicht
 
@@ -108,9 +114,9 @@ Der Regierungsrat prüft seine finanzwirksamen Beschlüsse auf ihre Wirtschaftli
 
 <sup>1</sup> Die Mitglieder des Regierungsrates versammeln sich unmittelbar nach Ablegung des Amtsgelübdes zur konstituierenden Sitzung. Sie treten damit ihr Amt an.
 
-<sup>2</sup> Nach einer Erneuerungswahl konstituiert sich der Regierungsrat vorläufig, sobald vier Mitglieder rechtskräftig gewählt sind.[^4]
+<sup>2</sup> Nach einer Erneuerungswahl konstituiert sich der Regierungsrat vorläufig, sobald vier Mitglieder rechtskräftig gewählt sind.[^7]
 
-<sup>3</sup> Sind alle Mitglieder rechtskräftig gewählt, konstituiert sich der Regierungsrat definitiv.[^4]
+<sup>3</sup> Sind alle Mitglieder rechtskräftig gewählt, konstituiert sich der Regierungsrat definitiv.[^7]
 
 ###### § 11 Kollegium und Direktionen
 
@@ -170,7 +176,7 @@ Der Regierungsrat prüft seine finanzwirksamen Beschlüsse auf ihre Wirtschaftli
 
 <sup>1</sup> Mitglieder des Regierungsrates sowie die Staatsschreiberin oder der Staatsschreiber treten bei der Beratung und Beschlussfassung in den Ausstand, wenn Anordnungen der von ihnen geleiteten Direktionen, der Staatskanzlei oder von Gremien, in denen sie Einsitz haben, vor dem Regierungsrat angefochten werden.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^5].
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^8].
 
 ###### § 19 Ausschluss der Öffentlichkeit
 
@@ -328,7 +334,7 @@ Der Regierungsrat berichtet dem Kantonsrat jährlich über seine Geschäftsführ
 
 <sup>1</sup> Der Regierungsrat weist den Direktionen Zuständigkeitsbereiche und Aufgaben zu.
 
-<sup>2</sup> Er regelt die Grundzüge der Organisation in einer Verordnung[^6].
+<sup>2</sup> Er regelt die Grundzüge der Organisation in einer Verordnung[^9].
 
 <sup>3</sup> Er beachtet dabei insbesondere folgende Kriterien:
 
@@ -350,7 +356,7 @@ Der Regierungsrat berichtet dem Kantonsrat jährlich über seine Geschäftsführ
 
 <sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher bestimmt den Aufbau der Verwaltungseinheiten und legt die Geschäftsabläufe fest. Vorbehalten bleiben besondere Bestimmungen für einzelne Verwaltungseinheiten und durch die Gesetzgebung besonders geregelte Zuständigkeiten.
 
-<sup>2</sup> Im Rahmen der Verordnung[^6] nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
+<sup>2</sup> Im Rahmen der Verordnung[^9] nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
 
 ###### § 41 Generalsekretariat
 
@@ -396,7 +402,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann im eigenen Zuständi
 
 <sup>1</sup> Die Bezirksverwaltung steht unter der Leitung des Regierungsrates.
 
-<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^7] keine abweichenden Bestimmungen enthält.
+<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^10] keine abweichenden Bestimmungen enthält.
 
 # Dritter Teil: Übergangs- und Schlussbestimmungen
 
@@ -418,16 +424,18 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Organisation un
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Kantonsratsgesetz vom 5. April 1981[^8]: . . .[^9]
-- b. Das Planungs- und Baugesetz vom 7. September 1975[^10]: . . .[^9]
+- a. Das Kantonsratsgesetz vom 5. April 1981[^5]: . . .[^11]
+- b. Das Planungs- und Baugesetz vom 7. September 1975[^12]: . . .[^11]
 
 [^1]: OS 60, 334.
 [^2]: Inkrafttreten: 1. September 2007 (OS 62, 272). § 48 lit. b in Kraft seit 1. Januar 2006 (OS 60, 344).
 [^3]: ABl 2004, 41.
-[^4]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-[^5]: LS 175.2.
-[^6]: LS 172.11.
-[^7]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
-[^8]: LS 171.1.
-[^9]: Text siehe OS 60, 334.
-[^10]: LS 700.1.
+[^4]: Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
+[^5]: LS 171.1.
+[^6]: Eingefügt durch G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
+[^7]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^8]: LS 175.2.
+[^9]: LS 172.11.
+[^10]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
+[^11]: Text siehe OS 60, 334.
+[^12]: LS 700.1.
