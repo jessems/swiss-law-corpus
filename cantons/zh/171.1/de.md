@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/171.1-075.html"
+version: "2013-04-01"
+source: "https://zh.odat.ch/cc/171.1-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -415,8 +415,9 @@ Wird eine als dringlich bezeichnete Anfrage von 60 anwesenden Ratsmitgliedern un
 
 ###### § 34h[^24] c. Informationsrechte – 1. Allgemein
 
-<sup>1</sup> Die Untersuchungskommission kann a.[^6] Zeuginnen und Zeugen einvernehmen,
+<sup>1</sup> Die Untersuchungskommission kann
 
+- a. [^6] Zeuginnen und Zeugen einvernehmen,
 - b. von Privatpersonen, soweit sie der Zeugenpflicht unterstehen, die Herausgabe von Akten verlangen,
 - c. Auskunftspersonen befragen,
 - d. von Amtsstellen, Behördenmitgliedern, Personen aus der Verwaltung und Privatpersonen, soweit sie der Zeugenpflicht unterstehen, mündliche oder schriftliche Auskünfte einholen,
@@ -460,11 +461,48 @@ Personen aus der Verwaltung sind verpflichtet, der Untersuchungskommission über
 
 Nach Abschluss der Untersuchung unterbreitet die Untersuchungskommission dem Kantonsrat einen schriftlichen Bericht. Die Einstellung der Untersuchung und die Auflösung der Untersuchungskommission erfolgen durch Beschluss des Kantonsrates.
 
+## <sup>6</sup> b. Interkantonale und internationale Zusammenarbeit[^32]
+
+###### § 34o[^32] Mitwirkung des Kantonsrates
+
+<sup>1</sup> Der Kantonsrat verfolgt die Entwicklung der interkantonalen und internationalen Zusammenarbeit des Kantons und wirkt bei der Willensbildung zu Grundsatzfragen und bei politisch wichtigen Entscheiden mit.
+
+<sup>2</sup> Er kann mit anderen Parlamenten Verträge abschliessen, die der gemeinsamen und koordinierten Stellungnahme bei der Schaffung von interkantonalem Recht dienen.
+
+###### § 34p[^32] Mitwirkung der Sachkommissionen – a. Im Allgemeinen
+
+<sup>1</sup> Die Sachkommissionen verfolgen in ihrem Sachbereich die Entwicklung der interkantonalen und internationalen Zusammenarbeit des Kantons.
+
+<sup>2</sup> Sie wirken bei der Willensbildung mit, indem sie Stellungnahmen zuhanden des Regierungsrates beschliessen.
+
+###### § 34q[^32] b. Information
+
+<sup>1</sup> Der Regierungsrat informiert die zuständige Sachkommission laufend und umfassend über Vorhaben der interkantonalen und internationalen Zusammenarbeit.
+
+<sup>2</sup> Er erstellt zuhanden der Kommission zudem jeweils Anfang Mai und November einen Bericht, der die laufenden und geplanten Vorhaben auflistet.
+
+<sup>3</sup> Die Kommission erhält vom Regierungsrat auf Anfrage weitere Auskünfte.
+
+###### § 34r[^32] c. Konsultation
+
+<sup>1</sup> Vor der Erteilung eines Verhandlungsmandats für Verträge oder für die Mitwirkung in interkantonalen Gremien (§ 7 a Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^33]) konsultiert der Regierungsrat die zuständige Sachkommission des Kantonsrates, wenn
+
+- a. der Vertrag der Genehmigung des Kantonsrates unterliegt,
+- b. der Entscheid Verfassungs- oder Gesetzesrang oder den Rang einer gesetzesvertretenden Verordnung hat (Art. 32 lit. b und Art. 33 Abs. 1 lit. b KV[^18]).
+
+<sup>2</sup> Die Kommission kann eine Konsultation verlangen, wenn sie die Voraussetzungen von Abs. 1 als erfüllt betrachtet.
+
+<sup>3</sup> Nach der Konsultation informiert der Regierungsrat die Kommission laufend über den Verlauf der Verhandlungen.
+
+###### § 34s[^32] d. Amtsgeheimnis
+
+Die vom Regierungsrat erteilten Informationen, die Stellungnahmen der Sachkommissionen im Rahmen von § 34 r sowie die Protokolle und Unterlagen der Sitzungen der Sachkommissionen unterstehen dem Amtsgeheimnis. Die Akteneinsicht ist auf die Sitzungsteilnehmenden beschränkt.
+
 ## 7. Schadenersatzansprüche, Ermahnungen, Aufhebung der Immunität[^1]
 
-###### § 35[^32] Schadenersatzansprüche
+###### § 35[^34] Schadenersatzansprüche
 
-<sup>1</sup> Ein Mitglied des Kantonsrates hat seine Beanstandungen vorerst in einer Interpellation vorzubringen, wenn es den Rat veranlassen will, Schadenersatz- oder Rückgriffsansprüche gestützt auf das Haftungsgesetz vom 14. September 1969[^33], das Kantonalbankgesetz vom 28. September 1997[^34] oder das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 19. Juni 1983[^35] geltend zu machen.
+<sup>1</sup> Ein Mitglied des Kantonsrates hat seine Beanstandungen vorerst in einer Interpellation vorzubringen, wenn es den Rat veranlassen will, Schadenersatz- oder Rückgriffsansprüche gestützt auf das Haftungsgesetz vom 14. September 1969[^35], das Kantonalbankgesetz vom 28. September 1997[^36] oder das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 19. Juni 1983[^37] geltend zu machen.
 
 <sup>2</sup> Die Finanzkommission, die Geschäftsprüfungskommission, die Justizkommission, die zuständige Aufsichtskommission sowie Parlamentarische Untersuchungskommissionen können solche Anträge aufgrund ihrer Untersuchungen ohne vorgängige Interpellation zur Verhandlung bringen.
 
@@ -504,23 +542,21 @@ Die Bestimmungen des § 35 sind sinngemäss anwendbar, wenn ein Mitglied des Rat
 
 <sup>2</sup> Soll der Beleuchtende Bericht über Abstimmungsvorlagen durch die Geschäftsleitung des Kantonsrates statt durch den Regierungsrat abgefasst werden, beschliesst dies der Kantonsrat nach Verabschiedung der Vorlage.[^3]
 
-<sup>3</sup> ...[^36]
+<sup>3</sup> ...[^38]
 
-<sup>4</sup> ...[^36]
+<sup>4</sup> ...[^38]
 
 ###### § 40[^1] Kostenauflage
 
 Der Kantonsrat, die Geschäftsleitung oder die zuständige Aufsichtskommission können bei Erledigung von Aufsichtseingaben, Ermächtigungsgesuchen und Ausstandsbegehren eine Staatsgebühr von Fr. 100 bis Fr. 1000 und die Verfahrenskosten erheben.
 
-# III. Organe des Rates
-
-## 1. Geschäftsleitung[^6]
+# III. Organe des Rates 1. Geschäftsleitung22
 
 ###### § 41[^6] Zusammensetzung
 
 <sup>1</sup> Die Geschäftsleitung des Kantonsrates besteht aus 15 Mitgliedern, nämlich dem Präsidium, dem ersten und dem zweiten Vizepräsidium, den Mitgliedern des Sekretariats sowie den übrigen Mitgliedern.
 
-<sup>2</sup> Das Präsidium sowie das erste und das zweite Vizepräsidium bilden die Verwaltungskommission der Geschäftsleitung.[^37]
+<sup>2</sup> Das Präsidium sowie das erste und das zweite Vizepräsidium bilden die Verwaltungskommission der Geschäftsleitung.[^39]
 
 ###### § 42[^6] Wahl
 
@@ -548,7 +584,13 @@ Der Kantonsrat, die Geschäftsleitung oder die zuständige Aufsichtskommission k
 
 Der Geschäftsleitung obliegt die Planung der Ratsgeschäfte. Sie berücksichtigt dabei die politische Planung des Regierungsrates.
 
-###### § 44 c. Petitionen; Aufsichtseingaben; Ausstandsbegehren
+###### § 43b[^32] c. Zuweisung der Vorhaben der interkantonalen und internationalen Zusammenarbeit
+
+<sup>1</sup> Die Geschäftsleitung weist die Vorhaben der interkantonalen und internationalen Zusammenarbeit anhand des Berichts gemäss § 34 q den Sachkommissionen zu.
+
+<sup>2</sup> Sie bestimmt die Vertretungen des Kantonsrates in interkantonalen und internationalen Gremien.
+
+###### § 44 d. Petitionen; Aufsichtseingaben; Ausstandsbegehren
 
 <sup>1</sup> Die Geschäftsleitung nimmt an den Kantonsrat gerichtete Petitionen, Aufsichtseingaben über die kantonale Verwaltung und die Rechtspflege sowie Ausstandsbegehren gegen Mitglieder des Regierungsrates, des Verwaltungsgerichts und des Sozialversicherungsgerichts entgegen.[^10]
 
@@ -560,13 +602,13 @@ Der Geschäftsleitung obliegt die Planung der Ratsgeschäfte. Sie berücksichtig
 
 <sup>5</sup> Schuldet eine Person, die eine Eingabe an den Kantonsrat macht, aus früheren Verfahren Gebühren oder Kosten oder hat sie ihren Wohnsitz ausserhalb der Schweiz, so kann ihr der Rat oder die Geschäftsleitung einen Kostenvorschuss in Höhe der mutmasslichen Staatsgebühr und der Kosten auferlegen.
 
-###### § 44a[^38] d. Controlling und Rechnungslegung
+###### § 44a[^40] e. – Controlling und Rechnungslegung
 
-<sup>1</sup> Die Geschäftsleitung ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^39] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Geschäftsleitung ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^41] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 <sup>2</sup> Sie erarbeitet das Budget des Kantonsrates, eine Übersicht über die Entwicklung der Leistungen und Finanzen und erstellt eine Rechnung.
 
-<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^39] gelten sinngemäss.
+<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^41] gelten sinngemäss.
 
 ###### § 45[^6] Protokolle
 
@@ -580,7 +622,7 @@ Der Geschäftsleitung obliegt die Planung der Ratsgeschäfte. Sie berücksichtig
 
 <sup>3</sup> Die Verordnung bedarf der Genehmigung durch den Rat.
 
-<sup>4</sup> Anordnungen der Chefin oder des Chefs der Parlamentsdienste in personalrechtlichen oder administrativen Belangen können mit Rekurs bei der Verwaltungskommission der Geschäftsleitung angefochten werden.[^37]
+<sup>4</sup> Anordnungen der Chefin oder des Chefs der Parlamentsdienste in personalrechtlichen oder administrativen Belangen können mit Rekurs bei der Verwaltungskommission der Geschäftsleitung angefochten werden.[^39]
 
 ###### § 47[^6] Massgebliches Personalrecht
 
@@ -606,7 +648,7 @@ Der Regierungsrat stellt an den Sitzungen des Rates den Weibeldienst sicher.
 
 ###### § 49a Finanzkommission
 
-<sup>1</sup> Die Finanzkommission überwacht die Haushaltsführung der staatlichen Verwaltung und der Justizverwaltung nach Massgabe des Gesetzes über Controlling und Rechnungslegung. Sie prüft in Koordination mit den zuständigen Kommissionen die Auswirkungen der mittelfristigen Planung, das Budget, die Nachtragskredite, die Jahresrechnung und konsolidierte Rechnung, die Vorlage zur Festsetzung des Staatssteuerfusses, den Tätigkeitsbericht der Finanzkontrolle sowie weitere ihr zugewiesene Geschäfte.[^40]
+<sup>1</sup> Die Finanzkommission überwacht die Haushaltsführung der staatlichen Verwaltung und der Justizverwaltung nach Massgabe des Gesetzes über Controlling und Rechnungslegung. Sie prüft in Koordination mit den zuständigen Kommissionen die Auswirkungen der mittelfristigen Planung, das Budget, die Nachtragskredite, die Jahresrechnung und konsolidierte Rechnung, die Vorlage zur Festsetzung des Staatssteuerfusses, den Tätigkeitsbericht der Finanzkontrolle sowie weitere ihr zugewiesene Geschäfte.[^42]
 
 <sup>2</sup> Jede Kommission, die ein Geschäft mit erheblichen finanziellen Auswirkungen oder ein Globalbudget berät, informiert die Finanzkommission über das Ergebnis ihrer Beratungen.
 
@@ -629,7 +671,7 @@ Der Regierungsrat stellt an den Sitzungen des Rates den Weibeldienst sicher.
 
 <sup>2</sup> Sie prüft Aufsichtseingaben über die Justizverwaltung, die durch den Regierungsrat unterbreiteten Begnadigungsgesuche und weitere ihr zugewiesene Geschäfte.[^1]
 
-<sup>3</sup> Sie prüft die Richterkandidaturen der für das gesamte Kantonsgebiet zuständigen Gerichte gemäss Art. 75 Abs. 1 KV[^18].[^41]
+<sup>3</sup> Sie prüft die Richterkandidaturen der für das gesamte Kantonsgebiet zuständigen Gerichte gemäss Art. 75 Abs. 1 KV[^18].[^43]
 
 ###### § 49d[^6] Aufsichtskommissionen selbstständiger Anstalten
 
@@ -639,7 +681,7 @@ Der Regierungsrat stellt an den Sitzungen des Rates den Weibeldienst sicher.
 
 <sup>3</sup> Bei der Ausübung der Aufsicht verfügt die Kommission gegenüber der Anstalt über die gleichen Rechte wie die Aufsichtskommissionen des Kantonsrates im Rahmen der Oberaufsicht gegenüber Regierung und Verwaltung.
 
-###### § 49e[^42] Vorstösse
+###### § 49e[^44] Vorstösse
 
 Geschäftsleitung und ständige Kommissionen können zu Gegenständen ihres Aufgabenbereichs wie Mitglieder des Rates Motionen und Postulate sowie Anträge für Stellungnahmen zu grundlegenden Plänen staatlicher Tätigkeit einreichen. Ein solcher Beschluss bedarf der Mehrheit aller Kommissionsmitglieder.
 
@@ -647,7 +689,7 @@ Geschäftsleitung und ständige Kommissionen können zu Gegenständen ihres Aufg
 
 <sup>1</sup> Jede ständige Kommission verfügt im Rahmen des Voranschlags für den Kantonsrat über ein eigenes Budget. Seine Höhe richtet sich nach den Aufgaben der Kommission und wird auf ihren Antrag von der Geschäftsleitung festgelegt.
 
-<sup>2</sup> Ausgaben im Zusammenhang mit der Aufsichtstätigkeit über eine selbstständige Anstalt werden der Anstalt belastet. §§ 49 g–i.[^43]
+<sup>2</sup> Ausgaben im Zusammenhang mit der Aufsichtstätigkeit über eine selbstständige Anstalt werden der Anstalt belastet. §§ 49 g–i.[^45]
 
 ###### § 50 Spezialkommissionen
 
@@ -663,11 +705,11 @@ Geschäftsleitung und ständige Kommissionen können zu Gegenständen ihres Aufg
 
 Gelangt eine Kommission zu wichtigen Bemerkungen oder Anträgen, hat sie vor dem Abschluss ihrer Beratungen der zuständigen Behörde die Möglichkeit zur Stellungnahme zu bieten.
 
-###### § 52[^44] Vertretung des Regierungsrates
+###### § 52[^46] Vertretung des Regierungsrates
 
 <sup>1</sup> Der Regierungsrat hat das Recht, seine Vorlagen in den Kommissionen durch ein Mitglied vertreten zu lassen.
 
-<sup>2</sup> Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung heranziehen.22
+<sup>2</sup> Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung heranziehen.[^6]
 
 ###### § 53 Öffentlichkeit
 
@@ -701,7 +743,7 @@ Die Interfraktionelle Konferenz besteht aus zwei Mitgliedern jeder Fraktion.
 
 ###### § 58 Änderung bisherigen Rechts
 
-Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. September 1969[^33] wird wie folgt geändert: . . .[^45]
+Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. September 1969[^35] wird wie folgt geändert: . . .[^47]
 
 ###### § 59 Aufhebung bisherigen Rechts
 
@@ -715,7 +757,7 @@ Vor Inkrafttreten dieses Gesetzes eingereichte parlamentarische Vorstösse werde
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^46].
+<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^48].
 
 [^1]: Fassung gemäss G vom 19. März 2007 (OS 62, 186). In Kraft seit 20. Mai 2007.
 [^2]: OS 48, 158.
@@ -748,20 +790,22 @@ Vor Inkrafttreten dieses Gesetzes eingereichte parlamentarische Vorstösse werde
 [^29]: LS 175.2.
 [^30]: SR 311.0.
 [^31]: SR 272.
-[^32]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^33]: LS 170.1.
-[^34]: LS 951.1.
-[^35]: LS 732.1.
-[^36]: Aufgehoben durch G über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^37]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^38]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^39]: LS 611.
-[^40]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^41]: Eingefügt durch G vom 17. Januar 2011 (OS 66, 325; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
-[^42]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
-[^43]: Aufgehoben durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai 1999 (OS 55, 179).
-[^44]: Fassung gemäss G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli 1992 (OS 52, 159).
-[^45]: Text siehe OS 48, 158.
-[^46]: In Kraft seit 1. Oktober 1981 (OS 48, 181).
-[^47]: Obsolet.
-[^48]: Obsolet.
+[^32]: Eingefügt durch G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
+[^33]: LS 172.1.
+[^34]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^35]: LS 170.1.
+[^36]: LS 951.1.
+[^37]: LS 732.1.
+[^38]: Aufgehoben durch G über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^39]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^40]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^41]: LS 611.
+[^42]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^43]: Eingefügt durch G vom 17. Januar 2011 (OS 66, 325; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^44]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
+[^45]: Aufgehoben durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai 1999 (OS 55, 179).
+[^46]: Fassung gemäss G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli 1992 (OS 52, 159).
+[^47]: Text siehe OS 48, 158.
+[^48]: In Kraft seit 1. Oktober 1981 (OS 48, 181).
+[^49]: Obsolet.
+[^50]: Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
