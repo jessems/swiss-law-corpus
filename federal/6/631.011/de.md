@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20120801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20120801-de-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20130401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung des EFD
 631.011
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. August 2012)
+vom 4. April 2007 (Stand am 1. April 2013)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
@@ -316,7 +316,6 @@ in der Schweiz haben:8
 4
 5
 6
-
 7
 8
 
@@ -336,9 +335,8 @@ befindet.
 Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
 (AS 2011 1073).
 SR 641.207.1
-Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit 1. Aug.
-2012
-(AS 2012 3845).
+Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit
+1. Aug. 2012 (AS 2012 3845).
 Fassung gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
 (AS 2012 3845).
 Fassung gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
@@ -417,14 +415,14 @@ OR14).
 
 6
 
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1.
-Aug. 2012 (AS 2012 3845).
+Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
+1. Aug. 2012 (AS 2012 3845).
 SR 220
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1.
-Aug. 2012 (AS 2012 3845).
+Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
+1. Aug. 2012 (AS 2012 3845).
 SR 220
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1.
-Aug. 2012 (AS 2012 3845).
+Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
+1. Aug. 2012 (AS 2012 3845).
 SR 220
 
 Zollverordnung des EFD
@@ -482,12 +480,12 @@ Schweizerische Nationalbank.
 16
 17
 
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1.
-Aug. 2012 (AS 2012 3845).
-Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit 1. Aug.
-2012 (AS 2012 3845).
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1.
-Aug. 2012 (AS 2012 3845).
+Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
+1. Aug. 2012 (AS 2012 3845).
+Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit
+1. Aug. 2012 (AS 2012 3845).
+Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
+1. Aug. 2012 (AS 2012 3845).
 
 7
 
@@ -559,8 +557,8 @@ Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft
 1. April 2011 (AS 2011 1073).
 Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
 (AS 2011 1073).
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1.
-April 2011 (AS 2011 1073).
+Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit
+1. April 2011 (AS 2011 1073).
 
 Zollverordnung des EFD
 
@@ -713,9 +711,9 @@ Schnittblumen:
 zollfrei
 35.— je kg
 
-Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008 (AS 2008 693), Ziff. I der V
-des EFD vom 24. Sept. 2010 (AS 2010 4277) und Ziff. II der V des EFD vom
-25. Febr. 2011, in Kraft seit 1. April 2011 (AS 2011 1073).
+Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008 (AS 2008 693), Ziff. II der V
+des EFD vom 25. Febr. 2011 (AS 2011 1073) und Ziff. I der V des EFD vom 4. März
+2013, in Kraft seit 1. April 2013 (AS 2013 811).
 
 631.011
 
@@ -862,9 +860,9 @@ Pauschalansatz
 Franken
 
 18.— je kg
-157.— je kg
-69.— je kg
-14.— je kg
+165.— je kg
+77.— je kg
+16.— je kg
 –.75 je l
 zollfrei
 

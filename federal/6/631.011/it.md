@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20120801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20120801-it-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20130401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.011
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° agosto 2012)
+del 4 aprile 2007 (Stato 1° aprile 2013)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
@@ -726,9 +726,9 @@ Fiori recisi:
 esenti
 35.— il kg
 
-Aggiornato dal n. III dell’O del DFF del 3 mar. 2008 (RU 2008 693), dal n. I dell’O
-del 24 set. 2010 (RU 2010 4277) e dal n. II dell’O del DFF del 25 feb. 2011, in vigore dal
-1° apr. 2011 (RU 2011 1073).
+Aggiornato dal n. III dell’O del DFF del 3 mar. 2008 (RU 2008 693), dal n. II dell’O del
+DFF del 25 feb. 2011 (RU 2011 1073) e dal n. I dell’O del DFF del 4 mar. 2013, in vigore
+dal 1° apr. 2013 (RU 2013 811).
 
 631.011
 
@@ -864,9 +864,9 @@ Manufatti di tabacco:
 – tabacco trinciato (tabacco da pipa)
 
 18.— il kg
-157.— il kg
-69.— il kg
-14.— il kg
+165.— il kg
+77.— il kg
+16.— il kg
 
 18
 
