@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/60020/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/60021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
-vom 24. September 2002* (Stand 1. Januar 2013)
+vom 24. September 2002* (Stand 1. April 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81
@@ -234,7 +234,6 @@ a. durch eine vom Regierungsrat beschlossene generelle Lohnanpassung,
 b. durch strukturelle Lohnanpassungen und
 c. durch individuelle Lohnanpassungen.
 2
-
 Lohnerhöhungen werden im Rahmen der vom Regierungsrat bewilligten Mittel
 gewährt. Generelle und individuelle Lohnanpassungen treten mit Wirkung auf den
 1. März in Kraft.
@@ -305,7 +304,6 @@ Funktionszulage
 1
 
 Den Angestellten kann eine Funktionszulage zugesprochen werden, wenn ihnen Arbeiten übertragen werden, die nicht mit ihrer Stelle verbunden sind.
-
 2
 
 Die Höhe der Funktionszulage wird insbesondere durch den Wert der zusätzlichen
@@ -338,8 +336,8 @@ Leistungszulage
 Die Leistungszulage wird insbesondere ausgerichtet für
 a. besonders anforderungs- und erfolgreiche Projektarbeit,
 b. ausserordentlich gute Leistungen, die nicht bereits mit der individuellen Lohnanpassung abgegolten sind.
-2
 
+2
 Leistungszulagen gemäss Absatz 1a können jederzeit ausgerichtet werden. Diejenigen
 gemäss Absatz 1b werden jährlich zum Zeitpunkt der individuellen Lohnanpassung ausgerichtet. Sie sind Bestandteil der vom Regierungsrat für individuelle Lohnanpassungen
 gesprochenen Mittel.
@@ -397,6 +395,7 @@ Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie Pikettdienst
 1
 
 2
+
 Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen
 zusprechen.
 
@@ -459,6 +458,7 @@ Vergütungen für Pikettdienst
 
 Pikettdienst im Sinn von Erreichbarkeit, welche nur gelegentlich zu einem effektiven
 Arbeitseinsatz führt, wird pro Stunde mit 3 Franken vergütet.
+
 2
 
 Pikettdienst, welcher einen Einsatz am Arbeitsplatz innert 30 Minuten gewährleistet,
@@ -627,12 +627,14 @@ und die dazugehörende Infrastruktur zur Verfügung stellt. Anspruch hat, wer im
 nicht zu seiner Wohnung gehören. 26
 
 2
+
 Bei der Festsetzung der Höhe der Kanzleientschädigung ist der auf die Erfüllung der
 Dienstpflichten entfallende Teil der allgemeinen Geschäftsunkosten der Angestellten zu
 beachten. Insbesondere sind zu berücksichtigen:
 a. die Benützung von eigenen Geschäftsräumen,
 b. die Benützung von eigenen technischen Hilfsmitteln,
 c. die Erledigung von Sekretariatsarbeiten durch eigenes Personal. 27
+
 3
 
 Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte
@@ -6115,19 +6117,15 @@ Erstellung des Jahresberichts und die Teilnahme an Sitzungen
 nach dem Gesetz über soziale Einrichtungen
 – Mitglieder der Schlichtungsstelle nach dem Gesetz
 über soziale Einrichtungen
-– Mitglieder der Fachkommission gemäss Psychotherapeutenverordnung, die nebst dieser nicht vollamtlich und auch nicht
-in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind
-(für besondere Arbeiten ausserhalb der Sitzungen)
+– ... 2
 – Bieneninspektor oder -inspektorin für amtliche Tätigkeiten
 inklusive Sitzungen mit Ausnahme des Ausstellens von
 Verkehrsscheinen
 – Hilfskräfte des Bieneninspektors oder der Bieneninspektorin
-für Tätigkeiten nach der Kantonalen Tierseuchenverordnung 2
+für Tätigkeiten nach der Kantonalen Tierseuchenverordnung 3
 – Fürsorgearzt oder -ärztin der Sozialberatungszentren
 –
 –
-
-2
 
 Präsident oder Präsidentin der Beschwerdestelle
 zur Spitalaufnahme
@@ -6143,29 +6141,25 @@ Fr. 53.–/Std.
 Fr. 84.–/Std.
 Fr. 63.–/Std.
 
-Fr. 74.–/Std.
 Fr. 53.–/Std.
 Fr. 42.–/Std.
 gemäss geltendem Krankenkassentarif
-Fr. 100.–/Std. 3
-Fr. 80.–/Std. 4
+Fr. 100.–/Std. 4
+Fr. 80.–/Std. 5
 
+2
+Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013
+(G 2013 164).
+3
 SRL Nr. 845
-Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar
-2012 (G 2011 340).
 4
 Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar
 2012 (G 2011 340).
-3
+5
+Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar
+2012 (G 2011 340).
 
 Nr. 73a
-–
-
-Mitglieder der Kinderschutzgruppe, die nebst dieser nicht
-vollamtlich und auch nicht in regelmässiger Teilzeitarbeit
-beim Staat beschäftigt sind
-(für besondere Arbeiten ausserhalb der Sitzungen)
-
 Bau-, Umwelt- und Wirtschaftsdepartement
 – Präsident oder Präsidentin der Kostenverteilerkommission
 für Landzusammenlegungen
@@ -6197,8 +6191,6 @@ nach Enteignungsgesetz
 
 101
 
-Fr. 74.–/Std. 5
-
 Fr. 63.–/Std.
 Fr. 58.–/Std.
 Fr. 58.–/Std.
@@ -6218,10 +6210,6 @@ Fr. 68.–/Std.
 3. Generelle Anpassung
 Die Stundenansätze entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen
 der gewährten generellen Lohnanpassungen.
-
-5
-Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012
-(G 2012 318).
 
 102
 
