@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778"
 title: "Rheinschiffsuntersuchungsordnung vom 18. Mai 1994"
 short: "RheinSchUO"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20121001-de-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20130401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Rheinschiffsuntersuchungsordnung1
 
 747.224.131
 
-vom 18. Mai 1994 (Stand am 1. Oktober 2012)
+vom 18. Mai 1994 (Stand am 1. April 2013)
 
 In Kraft getreten am 1. Januar 1995
 
@@ -26,7 +26,7 @@ Bundespublikationen, 3003 Bern erhältlich (AS 1994 1778 Art. 1, 1995 3938, 1996
 1997 676, 1998 1475, 2000 2211 2213, 2001 2449 2481, 2002 3074 3075 3077,
 2003 381, 2004 1365 2969, 2005 4689, 2007 289 293 3455 3457, 2008 705 707 709 1633
 4085 4087 6003, 2009 1273 3563, 2010 591 1605 3405 3407, 2011 1117 1257 1259 1261
-3657 3659, 2013 745).
+3657 3659, 2013 745 747).
 
 1
 
