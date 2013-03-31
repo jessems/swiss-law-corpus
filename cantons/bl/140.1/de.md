@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/12998/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/12999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "pdf"
 ---
@@ -22,6 +22,7 @@ GS 28.448 – Vademekum dieses Erlasses
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 48 des Gesetzes vom
 6. Juni 1983 2 über die Organisation des Regierungsrates und der kantonalen
 Verwaltung (Verwaltungsorganisationsgesetz), beschliesst:3
+
 A.
 
 Aufgaben der Direktionen
@@ -37,14 +38,16 @@ d. den Vollzug sämtlicher Erlasse gewährleistet und wenn nötig Änderungen
 der Erlasse vorschlägt,
 e. den Regierungsrat laufend über alle wichtigen Vorgänge in der Direktion unterrichtet und die dem Regierungsrat zustehenden Entscheide vorbereitet,
 f. die Tätigkeiten der Dienststellen koordiniert.
+
 §2
 Verkehr mit anderen Behörden
-1
 Die Direktionsvorsteher sind befugt, mit sämtlichen Amtsstellen des Kantons,
 mit den Departementen und den Ämtern des Bundes, mit gleichgestellten Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten,
 soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
 2
 Sie können diese Befugnisse an ihre Dienststellen abtreten.
+
+1
 
 1
 2
@@ -54,7 +57,7 @@ Fassung vom 23. November 1988 (GS 29.750), in Kraft seit 1. Januar 1989.
 GS 28.436, SGS 140
 Fassung vom 31. Januar 1994 (GS 31.632), in Kraft seit 1. Mai 1994.
 
-89 - 1.9.2012
+91 - 1.9.2013
 
 2
 B.
@@ -80,11 +83,10 @@ Die Sicherheitsdirektion umfasst folgende Bereiche:
 – Zivilrecht
 § 46
 Dienststellen
-1
 Die Direktionen und die Landeskanzlei umfassen die folgenden Dienststellen:
 – Amt für Berufsbildung und Berufsberatung
 – Amt für industrielle Betriebe
-– Amt für Liegenschaftsverkehr
+– ...7
 – Amt für Kultur
 – Amt für Migration
 – Amt für Militär und Bevölkerungsschutz
@@ -96,12 +98,16 @@ Die Direktionen und die Landeskanzlei umfassen die folgenden Dienststellen:
 – Dienststelle Gymnasien
 – Fachstelle Erwachsenenbildung
 – Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe
+
+1
+
 1
 2
 3
 4
 5
 6
+7
 
 Fassung vom 13. Dezember 2007 (GS 36.449), in Kraft seit 1. Januar 2008.
 Fassung vom 23. November 1988 (GS 29.750), in Kraft seit 1. Januar 1989.
@@ -109,6 +115,7 @@ Fassung vom 10. Januar 2008 (GS 36.662), in Kraft seit 1. Juli 2008.
 Fassung vom 5. Juni 2003 (GS 34.1079), in Kraft seit 1. August 2003.
 Ergänzung vom 12. März 2009 (GS 37.208), in Kraft seit 1. September 2010.
 Letzte Änderung vom 17. November 2011 (GS 37.879), rückwirkend in Kraft seit 1. Januar 2012.
+Aufgehoben (Amt für Liegenschaftsverkehr) am 21. März 2013 (GS 38.96), mit Wirkung ab 1. April 2013.
 
 3
 –
@@ -162,7 +169,25 @@ Statistisches Amt
 Steuerverwaltung
 Tiefbauamt
 Amt für Geoinformation
+Ausserdem hat jede Direktion ein Generalsekretariat.1
 
+§5
+Anstalten und Vereinigungen
+Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen die
+Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom Regierungsrat zur Erledigung der administrativen Geschäfte einer Direktion oder einer
+Dienststelle zugeordnet.
+§6
+Organisation und Befugnisse der Dienststellen
+Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation
+und die Befugnisse der Dienststellen und ihrer Abteilungen.
+
+1
+
+Fassung vom 20. September 2001 (GS 34.257), in Kraft seit 1. Januar 2002.
+
+91 - 1.9.2013
+
+4
 C.
 
 140.1
@@ -186,32 +211,11 @@ Aufsicht
 Die Aufsicht über die Landeskanzlei übt der Regierungsratspräsident aus.
 § 10
 Dienstordnung
+1
 Der Landschreiber erlässt eine Dienstordnung für die Landeskanzlei. Sie bedarf
 der Genehmigung durch den Regierungsrat.
 2
 Der Regierungsrat bezeichnet die Beamten, die zur Vornahme von Beglaubigungen befugt sind.
-
-1
-
-Ausserdem hat jede Direktion ein Generalsekretariat.1
-
-§5
-Anstalten und Vereinigungen
-Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen die
-Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom Regierungsrat
-zur Erledigung der administrativen Geschäfte einer Direktion oder einer Dienststelle zugeordnet.
-§6
-Organisation und Befugnisse der Dienststellen
-Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation
-und die Befugnisse der Dienststellen und ihrer Abteilungen.
-
-1
-
-4
-
-Fassung vom 20. September 2001 (GS 34.257), in Kraft seit 1. Januar 2002.
-
-89 - 1.9.2012
 
 D.
 
@@ -220,8 +224,8 @@ Bezirksverw altung
 § 11
 Einteilung der Bezirksschreibereibezirke
 Der Bezirksschreibereibezirk Arlesheim mit Amtssitz in Arlesheim umfasst die
-Gemeinden Aesch, Arlesheim, Birsfelden, Münchenstein, Muttenz, Pfeffingen und
-Reinach.
+Gemeinden Aesch, Arlesheim, Birsfelden, Münchenstein, Muttenz, Pfeffingen
+und Reinach.
 2
 Der Bezirksschreibereibezirk Binningen mit Amtssitz in Binningen umfasst die
 Gemeinden Allschwil, Biel-Benken, Binningen, Bottmingen, Ettingen, Oberwil,
@@ -237,42 +241,15 @@ E.
 140.1
 Schlussbestimmungen
 
-Vademekum
-
 § 12
 Information bei Änderungen der Organisation
 Die Beamten und Angestellten sind bei Änderungen der Organisation frühzeitig
 zu benachrichtigen.
-
-Erlasstitel
-
-Dekret
-zum Verwaltungsorganisationsgesetz
-
-SGS-Nr.
-
-140.1
-
 § 12a 1
 Genehmigung von Gemeindereglementen
 Der Regierungsrat kann durch Verordnung die Befugnis zur Genehmigung von
 Gemeindereglementen den Direktionen übertragen.
-
-GS-Nr.
-
-28.448
-
-Erlass-Datum
-
-6. Juni 1983
-
-In Kraft seit
-
-1. Januar 1984
-
-2
-
-§ 12b
+§ 12b2
 Bei der Aufhebung des Amtes für Schulzahnpflege regelt der Regierungsrat, wo
 erforderlich, mit den Mitarbeitern und Mitarbeiterinnen das berufliche Fortkommen.
 § 13
@@ -300,7 +277,29 @@ GS 18.17, aufgehoben (GS 28.502).
 GS 23.468
 Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
 
-89 - 1.9.2012
+91 - 1.9.2013
+
+Vademekum
+Erlasstitel
+
+Dekret
+zum Verwaltungsorganisationsgesetz
+
+SGS-Nr.
+
+140.1
+
+GS-Nr.
+
+28.448
+
+Erlass-Datum
+
+6. Juni 1983
+
+In Kraft seit
+
+1. Januar 1984
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
@@ -314,6 +313,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+21.03.2013
+
+38.96
+
+01.04.2013
+
+wg. Reorganisation BUD
 
 17.11.2011
 
@@ -421,6 +428,6 @@ Im Zusammenhang mit dem Finanzkontrollgesetz
 
 7
 
-89 - 1.9.2012
+91 - 1.9.2013
 
 140.1
