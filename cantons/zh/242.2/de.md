@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242.2"
 title: "Verordnung des Obergerichtes über die Geschäftsführung der Notariate"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/242.2-071.html"
+version: "2013-04-01"
+source: "https://zh.odat.ch/cc/242.2-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21775"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -150,9 +150,9 @@ Auf Verlangen der Parteien ist die Beurkundung trotz Fehlens von Ausweisen vorzu
 
 Der Notar macht die Parteien auf die Straffolgen der Erschleichung einer falschen Beurkundung (Art. 253 StGB[^10]) aufmerksam, wenn er den Eindruck gewinnt, dass die von ihnen abgegebenen Willenserklärungen nicht ihrem wahren Willen entsprechen.
 
-###### § 22[^4] 2. Weitere Hinweise
+###### § 22[^11] 2. Weitere Hinweise
 
-Muss ein Rechtsgeschäft zur Verbindlichkeit oder vollen Wirksamkeit noch einer Behörde zur Genehmigung oder Eintragung vorgelegt werden, z. B. vormundschaftlichen Organen (Art. 421 Ziff. 1, Art. 404 Abs. 3 ZGB[^8]) oder dem Handelsregisteramt (z. B. Art. 52 Abs. 1 ZGB[^8]), so unterrichtet der Notar die Parteien darüber und hält dies durch einen Vermerk in der Urkunde fest.
+Muss ein Rechtsgeschäft zur Verbindlichkeit oder vollen Wirksamkeit noch einer Behörde zur Genehmigung oder Eintragung vorgelegt werden, z.B. der Kindes- und Erwachsenenschutzbehörde (Art. 416 Abs. 1 Ziff. 5, Art. 327c Abs. 2 ZGB[^8]) oder dem Handelsregisteramt (z.B. Art. 52 Abs. 1 ZGB[^8]), so unterrichtet der Notar die Parteien darüber und hält dies durch einen Vermerk in der Urkunde fest.
 
 ###### § 23 V. Blanko-Urkunden
 
@@ -311,7 +311,7 @@ Von Urkunden, deren Original beim Amte verbleibt (§§ 51, 52), kann jede Partei
 
 ###### § 51 I. Urkundenbuch A
 
-<sup>1</sup> Die öffentlichen Urkunden über die grundbuchlich zu vollziehenden Rechtsgeschäfte sind in das Urkundenbuch A einzureihen und bilden gemäss § 18 der kantonalen Grundbuchverordnung[^11] Bestandteil der Grundbuchakten.
+<sup>1</sup> Die öffentlichen Urkunden über die grundbuchlich zu vollziehenden Rechtsgeschäfte sind in das Urkundenbuch A einzureihen und bilden gemäss § 18 der kantonalen Grundbuchverordnung[^12] Bestandteil der Grundbuchakten.
 
 <sup>2</sup> Beurkundungen, die nicht sofort zur Eintragung im Grundbuch angemeldet werden, sind in einem Verzeichnis einzutragen, das für mehrere Urkundenbücher gemeinsam angelegt werden kann (§ 58).
 
@@ -321,7 +321,7 @@ Von Urkunden, deren Original beim Amte verbleibt (§§ 51, 52), kann jede Partei
 
 <sup>2</sup> Sie werden sicher aufbewahrt.[^3]
 
-<sup>3</sup> Von Originalurkunden, die nicht dauernd beim Amte bleiben (§§ 135–138), wird eine vom Notar beglaubigte Fotokopie in Normalformat A 4 oder wortgetreue Abschrift ins Urkundenbuch gelegt.
+<sup>3</sup> Von Originalurkunden, die nicht dauernd beim Amte bleiben (§§ 135–138, 164 d), wird eine vom Notar beglaubigte Fotokopie in Normalformat A4 oder wortgetreue Abschrift ins Urkundenbuch gelegt.[^11]
 
 <sup>4</sup> Zum Urkundenbuch B wird fortlaufend ein alphabetisches Register der Parteien geführt. Dabei ist die Art des Geschäftes kurz zu bezeichnen.
 
@@ -351,10 +351,10 @@ Alle beim Amt eingehenden Schriftstücke werden sofort mit dem Eingangsdatum ver
 
 Das Notariat führt folgende Register und Verzeichnisse:
 
-- 1. [^12]
+- 1. [^13]
 - 2. die Testamentskontrolle (§ 119),
 - 3. die Testatorenkartei (§ 120),
-- 4. das Geschäftsverzeichnis über Erbschaftssachen und andere Verwaltungsgeschäfte (§ 142),
+- 4. [^11] das Geschäftsverzeichnis über Erbschaftssachen und andere Verwaltungsgeschäfte (§§ 110, 142),
 - 5. das Depositenverzeichnis (§ 72),
 - 6. die Beglaubigungskontrolle (§ 174) mit dem Unterschriftenbuch (§ 176),
 - 7. die Wechselkontrolle (§ 165),
@@ -373,7 +373,7 @@ Die Akteneinbände und Aktenordner werden mit Rückenschildern versehen, die die
 
 ###### § 61 3. Kartenregister
 
-Für die Anlegung und Führung von Kartenregistern ist § 5 der kantonalen Grundbuchverordnung[^11] massgeblich.
+Für die Anlegung und Führung von Kartenregistern ist § 5 der kantonalen Grundbuchverordnung[^12] massgeblich.
 
 ###### § 62 4. Einschreibungen
 
@@ -405,7 +405,7 @@ Urkundenbücher dürfen an Amtsstellen, Gerichte und Strafuntersuchungsbehörden
 
 ###### § 68[^4] 4. Herausgabe von Archivalien
 
-Die Auslieferung archivierter Bücher und Akten richtet sich nach den Bestimmungen der Notariatsarchiv-Verordnung[^13].
+Die Auslieferung archivierter Bücher und Akten richtet sich nach den Bestimmungen der Notariatsarchiv-Verordnung[^14].
 
 ## F. Verwahrung und Verwaltung von Geld und Wertsachen
 
@@ -415,7 +415,7 @@ Depositen jeder Art (Barschaft, Wertpapiere und andere Wertsachen, Akten usw.) d
 
 ###### § 70 II. Verwahrung und Verwaltung – 1. Bargeld
 
-Für die Verbuchung und Verwahrung der Bargeldbeträge ist das Reglement des Obergerichtes über das Rechnungs- und Kassenwesen der Notariate, Grundbuch- und Konkursämter[^14] massgeblich.
+Für die Verbuchung und Verwahrung der Bargeldbeträge ist das Reglement des Obergerichtes über das Rechnungs- und Kassenwesen der Notariate, Grundbuch- und Konkursämter[^15] massgeblich.
 
 ###### § 71 2. Bank- und Postcheck-Guthaben
 
@@ -459,7 +459,7 @@ Der Verwandtschaftsgrad in der Seitenlinie «bis und mit dem dritten Grade» bez
 
 <sup>3</sup> Der Ausstandsgrund der Schwägerschaft dauert nach Auflösung der sie begründenden Ehe fort.
 
-###### § 77[^15] d. Personen in eingetragener Partnerschaft
+###### § 77[^16] d. Personen in eingetragener Partnerschaft
 
 Die Bestimmungen über die Auslegung der verwandtschaftlichen Ausstandsbestimmungen (§§ 74–76) gelten sinngemäss für Personen in eingetragener Partnerschaft.
 
@@ -563,7 +563,7 @@ Müssen nach dem Ausscheiden eines Amtsvorstehers noch Urkunden mit dem Datum au
 
 <sup>2</sup> Er hat jedoch zu prüfen, ob die Belege wenigstens ihrem äusseren Aussehen nach formell in Ordnung sind, sie die vom Gesetz verlangten Angaben enthalten und ob ihr Inhalt mit den von ihm zu beurkundenden Feststellungen der Gründer übereinstimmt. Ist das eine oder andere nicht der Fall, so hat er die Beurkundung, wenn es verlangt wird, trotzdem vorzunehmen, aber den von ihm festgestellten Mangel in der Urkunde ausdrücklich anzugeben.
 
-###### § 94[^12]
+###### § 94[^13]
 
 ###### § 95 4. Sacheinlage in Form von Grundstücken
 
@@ -593,11 +593,11 @@ Für die Beurkundung der Eheverträge (Art. 182–184 ZGB[^8]) gelten die Vorsch
 
 ###### § 99 2. Inhalt
 
-<sup>1</sup> Für die Güterstände sind die gesetzlichen Bezeichnungen zu verwenden, und bei einer allfälligen Umschreibung des Begriffes eines Güterstandes sollen nach Möglichkeit die Ausdrücke des Gesetzgebers benützt werden. . . .[^12]
+<sup>1</sup> Für die Güterstände sind die gesetzlichen Bezeichnungen zu verwenden, und bei einer allfälligen Umschreibung des Begriffes eines Güterstandes sollen nach Möglichkeit die Ausdrücke des Gesetzgebers benützt werden. . . .[^13]
 
 <sup>2</sup> Wollen die Parteien im Ehevertrag Bestimmungen aufnehmen, die nicht ausschliesslich güterrechtliche Verhältnisse regeln, sondern erbrechtlichen Charakter haben, so ist ihnen der Abschluss eines Ehe- und Erbvertrages in den Formen des Art. 512 ZGB[^8] nahezulegen und, falls sie es ablehnen, in der Ehevertragsurkunde ein entsprechender Vermerk anzubringen (§ 20 Abs. 3).
 
-<sup>3</sup> ...[^12]
+<sup>3</sup> ...[^13]
 
 ###### § 100[^4] 3. Ausschluss der Stellvertretung
 
@@ -615,11 +615,11 @@ Ehegatten, die ihre Ehe vor dem 1. Januar 1988 geschlossen haben, sind auf die �
 
 <sup>2</sup> Im Interesse der Beweiskraft des Inventars wirkt der Notar darauf hin, dass die Inventargegenstände, insbesondere der Hausrat, nicht nur mit Sammelbezeichnungen (Wäsche, Kücheneinrichtung, Möbel usw.), sondern möglichst genau nach Zahl, Art oder Wert der Gegenstände aufgeführt werden.
 
-§§ 103 und 104.[^12]
+§§ 103 und 104.[^13]
 
-###### § 105[^4] III. Rechtswahl
+###### § 105[^11] III. Rechtswahl
 
-Wählen Ehegatten mit früherem Wohnsitz im Ausland oder im Hinblick auf die Verlegung ihres Wohnsitzes ins Ausland einen Güterstand im Sinne von Art. 52 IPRG[^16] in der Form eines Ehevertrages, so ist in den Vertrag eine ausdrückliche Vereinbarung aufzunehmen (Art. 53 Abs. 1 IPRG[^16]).
+Wählen Ehegatten im Hinblick auf die Verlegung ihres Wohnsitzes ins Ausland einen Güterstand im Sinne von Art. 52 IPRG[^17] in der Form eines Ehevertrages, so ist in den Vertrag eine ausdrückliche Vereinbarung aufzunehmen (Art. 53 Abs. 1 IPRG[^17]).
 
 §§ 106–108.
 
@@ -627,15 +627,15 @@ Wählen Ehegatten mit früherem Wohnsitz im Ausland oder im Hinblick auf die Ver
 
 Die Beurkundung der Errichtung einer Familienstiftung (Art. 335 ZGB[^8]) und des Vertrages über die Begründung einer Gemeinderschaft (Art. 336 und 337 ZGB[^8]) erfolgen in den Formen der §§ 12–34 und 89–91.
 
-###### § 110 VI. Vormundschaftliches öffentliches Inventar
+###### § 110[^11] VI. Erwachsenenschutzrechtliches öffentliches Inventar
 
-<sup>1</sup> Die auf Anordnung des Bezirksrates (§ 100 EG zum ZGB[^6]) vom Notar durchzuführende Aufnahme des vormundschaftlichen öffentlichen Inventars gemäss Art. 398 Abs. 3 ZGB[^8] erfolgt nach den Vorschriften über das erbrechtliche öffentliche Inventar (§ 145 dieser Verordnung, Art. 580 ff. ZGB[^8], § 130 EG zum ZGB[^6]).
+<sup>1</sup> Die auf Anordnung der Erwachsenenschutzbehörde (§ 17 Abs. 4 EG KESR[^18]) vom Notar durchzuführende Aufnahme des erwachsenenschutzrechtlichen öffentlichen Inventars gemäss Art. 405 Abs. 3 ZGB[^8] erfolgt nach den Vorschriften über das erbrechtliche öffentliche Inventar (§ 145 dieser Verordnung, Art. 580 ff. ZGB[^8], § 130 EG zum ZGB[^6]).
 
-<sup>2</sup> Die zur Aufnahme des Inventars zugezogenen Personen sind auf die Bestimmungen der §§ 85–96 EG zum ZGB[^6] aufmerksam zu machen.
+<sup>2</sup> ...[^19]
 
-<sup>3</sup> Das Geschäft ist im Geschäftsverzeichnis (§§ 58 und 139) einzutragen.
+<sup>3</sup> Das Geschäft ist im Geschäftsverzeichnis (§ 58) einzutragen, und es sind Protokolle und Akten gemäss den §§ 54–56 anzulegen.
 
-<sup>4</sup> Inventar und Schlussbericht sind der Vormundschaftsbehörde zu übergeben.
+<sup>4</sup> Inventar und Schlussbericht sind der Erwachsenenschutzbehörde zu übergeben.
 
 ## C. Die erbrechtlichen Notariatsgeschäfte
 
@@ -658,7 +658,7 @@ Der Notar nimmt zur Aufbewahrung entgegen (§ 1 Abs. 1 lit. a Ziff. 3 NotG[^5]):
 
 <sup>2</sup> Wird sie unverschlossen zugesandt oder persönlich überbracht, so soll sich der Notar davon überzeugen, dass die Formvorschriften des Art. 505 ZGB[^8] erfüllt sind.
 
-###### § 114[^17] c. Meldungen
+###### § 114[^20] c. Meldungen
 
 <sup>1</sup> Erklärt sich der Testator damit einverstanden, teilt der Notar die Aufbewahrung der Einwohnerkontrolle der Gemeinde am Wohnsitz des Testators im Kanton Zürich mit und stellt die Einwohnerkontrolle gestützt auf die Mitteilung in ihrem Registersystem sicher, dass der Notar von der Abmeldung infolge Wegzugs des Testators aus der Gemeinde oder von dessen Ableben Kenntnis erhält.
 
@@ -744,7 +744,7 @@ Zu Lebzeiten des Testators darf die Verfügung nur ihm selbst oder einer von ihm
 
 Muss eine Urkunde, die mehrere Verfügungen enthält (z. B. bei Erbverträgen), zur Eröffnung einer derselben der Behörde ausgeliefert werden, so ist diese zu ersuchen, die Urkunde nachher zur weitern Aufbewahrung an das Notariat zurückzugeben. Sie ist alsdann unter Verweisung auf die alte Ordnungsnummer neu einzutragen.
 
-###### § 127[^17] 9. Testamentsrevisionen – a. Durchführung und Ausnahmen
+###### § 127[^20] 9. Testamentsrevisionen – a. Durchführung und Ausnahmen
 
 <sup>1</sup> Der Notar unterzieht die Testatorenkartei jedes Jahr einer eingehenden Durchsicht daraufhin, ob die Testatoren noch am Leben sind. Er macht hiefür nötigenfalls Erhebungen beim Zivilstandsamt des Heimatortes oder bei andern Ämtern und ausnahmsweise auch bei Privatpersonen.
 
@@ -752,9 +752,9 @@ Muss eine Urkunde, die mehrere Verfügungen enthält (z. B. bei Erbverträgen), 
 
 <sup>3</sup> Die jährliche Abklärung gemäss Abs. 1 entfällt für diejenigen Testatoren, die den Meldungen gemäss § 114 Abs. 1 zugestimmt haben.
 
-###### § 128[^18]
+###### § 128[^21]
 
-###### § 129[^17] b. Auslagen
+###### § 129[^20] b. Auslagen
 
 Die dem Notariat durch die Revisionen entstandenen Auslagen sind dem Testator periodisch, in der Regel alle vier Jahre, in Rechnung zu stellen. Bei Herausgabe der Verfügung von Todes wegen ist ein allfällig ausstehender Betrag vom Empfänger zu beziehen.
 
@@ -850,7 +850,7 @@ Bei Beginn jeder Erbschaftsverwaltung und bei Erbenvertretungen, in welchen Akti
 
 <sup>1</sup> Bei der Errichtung eines öffentlichen Inventars gemäss Art. 581–584 ZGB[^8] ist ein Einvernahmeprotokoll der Erben über die Vermögensverhältnisse des Erblassers zu erstellen und von den Erben zu unterzeichnen.
 
-<sup>2</sup> Die Erben sind hiebei auf ihre Verantwortlichkeit gemäss Art. 581 Abs. 2 und 3 ZGB[^8] und auf die Straffolgen unwahrer Aussagen oder der Beseitigung von Vermögensstücken hinzuweisen (§ 127 EG zum ZGB[^6], § 1 Abs. 1 und § 2 Ziff. 2 Ordnungsstrafengesetz[^19], Art. 253 StGB[^10]).
+<sup>2</sup> Die Erben sind hierbei auf ihre Verantwortlichkeit gemäss Art. 581 Abs. 2 und 3 ZGB[^8] und auf die Straffolgen unwahrer Aussagen oder der Beseitigung von Vermögensstücken hinzuweisen (§ 1 Abs. 1 und § 2 lit. c Ordnungsstrafengesetz[^22], Art. 253 StGB[^10]).[^11]
 
 <sup>3</sup> Der Notar legt das abgeschlossene Inventar den Beteiligten zur Einsicht auf und macht dies in geeigneter Weise durch Veröffentlichung oder besondere Anzeigen bekannt.
 
@@ -930,7 +930,7 @@ Auch bei den mit der Grundbuchführung zusammenhängenden weitern Geschäften, d
 
 <sup>2</sup> Der Notar lehnt die Beurkundung von Bürgschaften ab, die keinen zahlenmässig festgesetzten Höchstbetrag der Haftung des Bürgen enthalten oder sonst offensichtlich den gesetzlichen Vorschriften nicht entsprechen (Art. 492 ff., insbesondere 499 Abs. 1 OR[^9]).
 
-###### § 162[^17] 2. Bürgschaften von Ehegatten und Personen in eingetragener Partnerschaft
+###### § 162[^20] 2. Bürgschaften von Ehegatten und Personen in eingetragener Partnerschaft
 
 <sup>1</sup> Der Bürge ist zu veranlassen, sich über seinen Zivilstand auszusprechen. Wird seine Aussage nicht urkundenmässig nachgewiesen (§§ 36 und 37), so ist in der Beurkundung deutlich darzustellen, dass es sich um eine nicht nachgeprüfte Aussage des Bürgen handelt.
 
@@ -946,25 +946,33 @@ Auch bei den mit der Grundbuchführung zusammenhängenden weitern Geschäften, d
 
 Die öffentliche Urkunde über das Nutzniessungsinventar gemäss Art. 763 ZGB[^8] wird in den Formen der §§ 12–32 und 102 aufgenommen.
 
-###### § 164a[^15] IV. Vermögensvertrag bei eingetragener Partnerschaft
+###### § 164a[^16] IV. Vermögensvertrag bei eingetragener Partnerschaft
 
-<sup>1</sup> Für die Beurkundung eines Vermögensvertrages von Personen in eingetragener Partnerschaft (Art. 25 PartG[^20]) gelten die Vorschriften des Abschnittes B des ersten Teils (§§ 12–34).
+<sup>1</sup> Für die Beurkundung eines Vermögensvertrages von Personen in eingetragener Partnerschaft (Art. 25 PartG[^23]) gelten die Vorschriften des Abschnittes B des ersten Teils (§§ 12–34).
 
 <sup>2</sup> Für den Vermögensvertrag gilt § 99 Abs. 2 sinngemäss.
 
-###### § 164b[^15] V. Inventar bei eingetragener Partnerschaft
+###### § 164b[^16] V. Inventar bei eingetragener Partnerschaft
 
-Für das Inventar von Personen in eingetragener Partnerschaft (Art. 20 PartG[^20]) gilt § 102 sinngemäss.
+Für das Inventar von Personen in eingetragener Partnerschaft (Art. 20 PartG[^23]) gilt § 102 sinngemäss.
 
-###### § 164c[^21] VI. Vollstreckbare öffentliche Urkunde
+###### § 164c[^24] VI. Vollstreckbare öffentliche Urkunde
 
 Für die Beurkundung einer vollstreckbaren öffentlichen Urkunde wird die Willenserklärung der verpflichtenden Partei in den Formen der §§ 12–32 beurkundet.
+
+###### § 164d[^25] VII. Vorsorgeauftrag
+
+<sup>1</sup> Für die Beurkundung des Vorsorgeauftrages wird die Willenserklärung der verpflichteten Partei in den Formen der §§ 12–32 beurkundet.
+
+<sup>2</sup> Von der Originalurkunde ist eine beglaubigte Abschrift oder Fotokopie zum Urkundenbuch B zu legen (§ 52).
+
+<sup>3</sup> Bei Vorsorgeaufträgen darf sich der Notar nicht als beauftragte Person empfehlen.
 
 ## F. Wechselproteste
 
 ###### § 165 I. Verzeichnisse und Belege
 
-<sup>1</sup> Die zur Protesterhebung eingehenden Wechsel und andern protestfähigen Papiere sind sofort und mit Angabe des Eingangstages in der Wechselkontrolle ( § 58) einzutragen.
+<sup>1</sup> Die zur Protesterhebung eingehenden Wechsel und andern protestfähigen Papiere sind sofort und mit Angabe des Eingangstages in der Wechselkontrolle (§ 58) einzutragen.
 
 <sup>2</sup> Geht ein Wechsel erst kurz vor Ablauf der Protestierungsfrist oder verspätet ein, so ist auch die Stunde des Einganges zu vermerken und § 57 anzuwenden.
 
@@ -1076,7 +1084,7 @@ Bei der Ausstellung von Zeugnissen und Bescheinigungen, die nicht mit den Förml
 
 ###### § 184 II. Ursprungszeugnisse
 
-<sup>1</sup> Die Ausstellung von Ursprungszeugnissen zu zollamtlichen Zwecken ist (gemäss Art. 1 der Verordnung über die Ursprungszeugnisse der Handelsabteilung des EVD vom 2. Juni 1976[^22]) Sache der Handelskammer in Zürich, mit Ausnahme des Bezirkes Winterthur, für den die Kaufmännische Gesellschaft – Handelskammer – in Winterthur zuständig ist.
+<sup>1</sup> Die Ausstellung von Ursprungszeugnissen zu zollamtlichen Zwecken ist (gemäss Art. 1 der Verordnung über die Ursprungszeugnisse der Handelsabteilung des EVD vom 2. Juni 1976[^26]) Sache der Handelskammer in Zürich, mit Ausnahme des Bezirkes Winterthur, für den die Kaufmännische Gesellschaft – Handelskammer – in Winterthur zuständig ist.
 
 <sup>2</sup> Wird vom Notar zu andern Zwecken die Ausstellung von Herkunfts- oder Ursprungszeugnissen verlangt, so soll er (im Sinne der §§ 35–38) nur das bezeugen, was er durch eigene Wahrnehmung aus den ihm vorgelegten Büchern und Belegen und nötigenfalls durch Augenschein im Fabrikationsbetrieb hat feststellen können.
 
@@ -1110,15 +1118,19 @@ Die Verwaltungskommission des Obergerichts ist ermächtigt, über die Ausgestalt
 [^8]: SR 210.
 [^9]: SR 220.
 [^10]: SR 311.0.
-[^11]: LS 252.
-[^12]: Aufgehoben durch V des Obergerichts vom 24. Juni 1992 (OS 52, 181).
-[^13]: LS 244.
-[^14]: Aufgehoben; OS 39, 233 und GS II, 388.
-[^15]: Eingefügt durch B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
-[^16]: SR 291.
-[^17]: Fassung gemäss B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
-[^18]: Aufgehoben durch B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
-[^19]: LS 312.
-[^20]: SR 211.231.
-[^21]: Eingefügt durch B des Obergerichts vom 3. November 2010 (OS 65, 856; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
-[^22]: SR 946.311.
+[^11]: Fassung gemäss B des Obergerichts vom 5. Dezember 2012 (OS 68, 100; ABl 2012-12-14). In Kraft seit 1. April 2013.
+[^12]: LS 252.
+[^13]: Aufgehoben durch V des Obergerichts vom 24. Juni 1992 (OS 52, 181).
+[^14]: LS 244.
+[^15]: Aufgehoben. Heute: Rechnungswesenverordnung vom 25. Juni 2003 (LS 242.26).
+[^16]: Eingefügt durch B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
+[^17]: SR 291.
+[^18]: LS 232.3.
+[^19]: Aufgehoben durch B des Obergerichts vom 5. Dezember 2012 (OS 68, 100; ABl 2012-12-14). In Kraft seit 1. April 2013.
+[^20]: Fassung gemäss B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
+[^21]: Aufgehoben durch B des Obergerichts vom 13. Dezember 2006 (OS 61, 605). In Kraft seit 1. Januar 2007.
+[^22]: LS 312.
+[^23]: SR 211.231.
+[^24]: Eingefügt durch B des Obergerichts vom 3. November 2010 (OS 65, 856; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
+[^25]: Eingefügt durch B des Obergerichts vom 5. Dezember 2012 (OS 68, 100; ABl 2012-12-14). In Kraft seit 1. April 2013.
+[^26]: SR 946.311.
