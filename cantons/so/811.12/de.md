@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/4057/show_as_json"
+version: "2013-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/4150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesundheitsgesetz
 
-Vom 28.06.1999 (Stand 01.01.2013)
+Vom 28.06.1999 (Stand 01.04.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -170,46 +170,19 @@ beschliesst:
 
 <sup>3</sup> Beschwerden gegen Verfügungen der Berufsverbände über die Ersatzabgabe werden vom Departement entschieden. Gegen Entscheide des Departements kann innert 10 Tagen beim Verwaltungsgericht Beschwerde eingereicht werden.
 
-## 2.2. Psychotherapeuten und Psychotherapeutinnen (§ 26 Gesundheitsgesetz)
+## 2.2. …\*
 
-###### § 18 1. Begriff
+###### § 18\* …
 
-<sup>1</sup> Psychotherapie im Sinne dieser Verordnung ist die selbständige psychotherapeutische Berufsausübung durch Personen ohne medizinische Grundausbildung.
+###### § 19\* …
 
-###### § 19 2. Berufsausübung
+###### § 20\* …
 
-<sup>1</sup> Die Bewilligung berechtigt zur psychotherapeutischen Behandlung von psychischen Leidenszuständen, bei denen Psychotherapie fachlich angezeigt ist.
+###### § 21\* …
 
-<sup>2</sup> Die Bewilligung berechtigt nicht zur Verordnung und Abgabe von Medikamenten.
+###### § 22\* …
 
-<sup>3</sup> Die Bewilligungsinhaber und Bewilligungsinhaberinnen sind verpflichtet, den Patienten oder die Patientin zu einer ärztlichen Konsultation anzuhalten, wenn dessen oder deren Zustand eine ärztliche Abklärung oder Behandlung erfordert.
-
-###### § 20 3. Fachliche Voraussetzungen der Bewilligung
-
-<sup>1</sup> Die Bewilligung wird erteilt, wenn sich der Bewerber oder die Bewerberin ausweist über:
-
-- a) ein abgeschlossenes Hochschulstudium in Psychologie einschliesslich Psychopathologie oder einen anderen Hochschulabschluss in einem humanwissenschaftlichen Hauptfach, sofern Psychologie und Psychopathologie als Nebenfächer oder als nachuniversitäre Ausbildung belegt wurden;
-- b) eine praxisorientierte Weiterbildung von mindestens einem Jahr in einer Einrichtung der psychosozialen Grundversorgung, in der Personen mit psychischen Leiden und Krankheiten behandelt werden;
-- c) eine Spezialausbildung zum Psychotherapeuten oder zur Psychotherapeutin in einer oder mehreren wissenschaftlich anerkannten Psychotherapiemethode(n), deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Dabei muss ein Schwergewicht in einer der gewählten Methoden vorliegen. Die Ausbildung umfasst folgende Teilbereiche: Wissen/Können, Selbsterfahrung, Supervision und eigene therapeutische Tätigkeit. Das Departement verfügt Richtlinien für die Beurteilung dieser Spezialausbildung in qualitativer und quantitativer Hinsicht (Ausbildungsstätten und Mindeststundenzahlen).
-
-###### § 21 4. Sonderbewilligung während der Ausbildung
-
-<sup>1</sup> Mit Sonderbewilligung ist den Absolventen oder Absolventinnen eines in § 20 litera a) umschriebenen Studiums die fachlich kontrollierte psychotherapeutische Tätigkeit im Rahmen der speziellen Ausbildung zum Psychotherapeuten gemäss § 20 litera c) gestattet, sofern die theoretische Ausbildung und die Selbsterfahrung mindestens zur Hälfte absolviert sind.
-
-<sup>2</sup> Die Sonderbewilligungen sind auf maximal 6 Jahre befristet.
-
-###### § 22 5. Übergangsrecht a) Gesuchseinreichung
-
-<sup>1</sup> Wer bei Inkrafttreten dieser Verordnung bereits im Kantonsgebiet als Psychotherapeut oder Psychotherapeutin selbständig tätig ist, hat innerhalb von 6 Monaten nach Inkrafttreten dieser Verordnung um eine Bewilligung nachzusuchen.
-
-###### § 23 b) Provisorische Bewilligungen
-
-<sup>1</sup> Wer die Voraussetzungen von § 20 nur teilweise erfüllt, kann eine befristete provisorische Bewilligung beantragen. Für die Umwandlung der provisorischen in eine definitive Bewilligung haben die Gesuchsteller oder Gesuchstellerinnen folgende Nachweise zu erbringen:
-
-- a) Psychotherapeuten und Psychotherapeutinnen, die bei Inkrafttreten dieser Verordnung weniger als vier Jahre selbständig tätig waren, haben innerhalb von drei Jahren nach Erhalt der provisorischen Bewilligung die Voraussetzungen von § 20 litera b) und c) zu erfüllen.
-- b) Psychotherapeuten und Psychotherapeutinnen, die bei Inkrafttreten dieser Verordnung mehr als vier Jahre hauptberuflich tätig waren, haben innerhalb von fünf Jahren nach Erhalt der provisorischen Bewilligung die Voraussetzungen von § 20 litera c) zu erfüllen, wobei für den Teilbereich Wissen/Können entsprechend der beruflichen Erfahrung Erleichterungen geschaffen werden können.
-
-<sup>2</sup> Wird der geforderte Nachweis innert der genannten Frist nicht erbracht, erlischt die provisorische Bewilligung.
+###### § 23\* …
 
 ## 2.3. Heilpraktiker und Heilpraktikerinnen (§ 27 Gesundheitsgesetz)
 
@@ -685,6 +658,13 @@ GS 94, 823
 | 18.09.2012 | 01.01.2013 | § 11 Abs. 2 | eingefügt | GS 2012, 66 |
 | 18.09.2012 | 01.01.2013 | § 16 Abs. 4 | geändert | GS 2012, 66 |
 | 18.09.2012 | 01.01.2013 | § 17<sup>ter</sup> | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.04.2013 | Titel 2.2. | aufgehoben | GS 2012, 66 |
+| 18.09.2012 | 01.04.2013 | § 18 | aufgehoben | GS 2012, 66 |
+| 18.09.2012 | 01.04.2013 | § 19 | aufgehoben | GS 2012, 66 |
+| 18.09.2012 | 01.04.2013 | § 20 | aufgehoben | GS 2012, 66 |
+| 18.09.2012 | 01.04.2013 | § 21 | aufgehoben | GS 2012, 66 |
+| 18.09.2012 | 01.04.2013 | § 22 | aufgehoben | GS 2012, 66 |
+| 18.09.2012 | 01.04.2013 | § 23 | aufgehoben | GS 2012, 66 |
 | 18.09.2012 | 01.01.2013 | § 78 Abs. 2, n) | geändert | GS 2012, 66 |
 | 18.09.2012 | 01.01.2013 | § 78 Abs. 2, o) | eingefügt | GS 2012, 66 |
 | 18.09.2012 | 01.01.2013 | § 78 Abs. 2, p) | eingefügt | GS 2012, 66 |
@@ -711,6 +691,13 @@ GS 94, 823
 | § 17 | 12.12.2005 | 01.04.2006 | Sachüberschrift geändert | - |
 | § 17<sup>bis</sup> | 12.12.2005 | 01.04.2006 | eingefügt | - |
 | § 17<sup>ter</sup> | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
+| Titel 2.2. | 18.09.2012 | 01.04.2013 | aufgehoben | GS 2012, 66 |
+| § 18 | 18.09.2012 | 01.04.2013 | aufgehoben | GS 2012, 66 |
+| § 19 | 18.09.2012 | 01.04.2013 | aufgehoben | GS 2012, 66 |
+| § 20 | 18.09.2012 | 01.04.2013 | aufgehoben | GS 2012, 66 |
+| § 21 | 18.09.2012 | 01.04.2013 | aufgehoben | GS 2012, 66 |
+| § 22 | 18.09.2012 | 01.04.2013 | aufgehoben | GS 2012, 66 |
+| § 23 | 18.09.2012 | 01.04.2013 | aufgehoben | GS 2012, 66 |
 | § 24 Abs. 2 | 27.03.2007 | 01.07.2007 | geändert | - |
 | § 26<sup>bis</sup> | 12.12.2005 | 01.04.2006 | eingefügt | - |
 | § 33 | 27.03.2007 | 01.07.2007 | totalrevidiert | - |
