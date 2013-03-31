@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/700.1-075.html"
+version: "2013-04-01"
+source: "https://zh.odat.ch/cc/700.1-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -1699,13 +1699,15 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 <sup>3</sup> Wo die Verhältnisse es zulassen, kann mit der baurechtlichen Bewilligung verlangt werden, dass vorhandene Bäume bestehen bleiben, neue Bäume und Sträucher gepflanzt sowie Vorgärten und andere geeignete Teile des Gebäudeumschwungs als Grünfläche erhalten oder hergerichtet werden.[^3]
 
+<sup>4</sup> Sorgfältig in Dach- und Fassadenfläche integrierte Solaranlagen werden bewilligt, sofern nicht überwiegende öffentliche Interessen entgegenstehen.[^18]
+
 ###### § 239 C. Sonstige Beschaffenheit
 
 <sup>1</sup> Bauten und Anlagen müssen nach Fundation, Konstruktion und Material den anerkannten Regeln der Baukunde entsprechen. Sie dürfen weder bei ihrer Erstellung noch durch ihren Bestand Personen oder Sachen gefährden.
 
 <sup>2</sup> Die verwendeten Materialien dürfen zu keinen gesundheitlichen Beeinträchtigungen führen und müssen einwandfrei entsorgt werden können. Beim Abbruch von Bauten und Anlagen sind die Materialien im Hinblick auf eine einwandfreie Entsorgung zweckmässig zu trennen.[^16]
 
-<sup>3</sup> Bauten müssen nach aussen wie im Innern den Geboten der Wohn- und Arbeitshygiene sowie des Brandschutzes genügen. Im Hinblick auf einen möglichst geringen Energieverbrauch sind Bauten und Anlagen ausreichend zu isolieren sowie Ausstattungen und Ausrüstungen fachgerecht zu erstellen und zu betreiben.[^18]
+<sup>3</sup> Bauten müssen nach aussen wie im Innern den Geboten der Wohn- und Arbeitshygiene sowie des Brandschutzes genügen. Im Hinblick auf einen möglichst geringen Energieverbrauch sind Bauten und Anlagen ausreichend zu isolieren sowie Ausstattungen und Ausrüstungen fachgerecht zu erstellen und zu betreiben.[^19]
 
 <sup>4</sup> Bei Bauten und Anlagen, die dem Publikum zugänglich sind, bei denen nach ihrer Zweckbestimmung sonst ein Bedarf besteht oder die das Gemeinwesen durch Beiträge unterstützt, sind hinsichtlich Gestaltung und Ausrüstung die Bedürfnisse von Behinderten und Betagten zu berücksichtigen. In Wohnüberbauungen und Geschäftshäusern sind die Bedürfnisse von Behinderten und Betagten angemessen zu berücksichtigen.[^3]
 
@@ -1819,9 +1821,17 @@ Die Vorschriften über die Bauweise bestimmen, ob und unter welchen Voraussetzun
 
 Die Vorschriften über die Nutzweise bestimmen, welchem Zweck Bauten dienen dürfen oder müssen.
 
+###### § 253a[^18] Aussenwärmedämmung
+
+<sup>1</sup> An bestehenden Gebäuden dürfen Aussenwärmedämmungen bis zu 35 cm Dicke unbesehen rechtlicher Abstandsvorschriften, Längenmasse und Höhenmasse angebracht werden. Entgegenstehende überwiegende öffentliche Interessen bleiben vorbehalten.
+
+<sup>2</sup> Bei der Berechnung der Baumassen-, Überbauungs- und Freiflächenziffer ist eine nachträglich angebrachte Aussenwärmedämmung unbeachtlich.
+
+<sup>3</sup> Soweit mit einer nachträglich angebrachten Aussenwärmedämmung die Abstandsvorschriften unterschritten worden sind, wird dies bei der rechtlichen Beurteilung einer Baute oder Anlage auf dem Nachbargrundstück nicht berücksichtigt.
+
 #### II. Die Nutzungsziffern
 
-###### § 254 A. Grundordnung
+###### § 254 A. Grund-ordnung
 
 <sup>1</sup> Ausnützungsziffer, Überbauungsziffer und Freiflächenziffer geben das Verhältnis der anrechenbaren Fläche zur massgeblichen Grundfläche wieder.
 
@@ -1841,6 +1851,8 @@ Die Vorschriften über die Nutzweise bestimmen, welchem Zweck Bauten dienen dür
 
 <sup>2</sup> Ausser Ansatz fallen dabei oberirdische geschlossene Vorsprünge bis zu einer Tiefe von 1,5 m, oberirdische Vorsprünge wie Balkone bis zu einer Tiefe von 2 m, Erker und Laubengänge jedoch nur, soweit sie nicht mehr als ein Drittel der betreffenden Fassade messen.[^3]
 
+<sup>3</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^18]
+
 ###### § 257 III. Freiflächenziffer
 
 <sup>1</sup> Bei der Freiflächenziffer sind offene Flächen für dauernde Spiel- und Ruheplätze sowie Gärten anrechenbar.
@@ -1848,6 +1860,8 @@ Die Vorschriften über die Nutzweise bestimmen, welchem Zweck Bauten dienen dür
 <sup>2</sup> Ausser Ansatz fallen Flächen von Gebäuden, Wäldern und Gewässern.
 
 <sup>3</sup> Durch Verordnung können sonst nicht anrechenbare Flächen, die dem Zweck der Freiflächenziffer entsprechen, als anrechenbar erklärt werden.
+
+<sup>4</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^18]
 
 ###### § 258 IV. Baumassenziffer
 
@@ -1889,7 +1903,7 @@ Gebäude dürfen politische Grenzen nicht überstellen.
 
 <sup>3</sup> Für unterirdische Bauten und Anlagen im Abstandsbereich gilt das Forstpolizeirecht.[^3]
 
-###### § 263[^19] C. Gewässer-abstand
+###### § 263[^20] C. Gewässer-abstand
 
 ###### § 264 D. Abstand von Verkehrsanlagen – I. Allgemein
 
@@ -1901,7 +1915,7 @@ Gebäude dürfen politische Grenzen nicht überstellen.
 
 <sup>1</sup> Fehlen Baulinien für öffentliche und private Strassen und Plätze sowie für öffentliche Wege und erscheint eine Festsetzung nicht nötig, so haben oberirdische Gebäude einen Abstand von 6 m gegenüber Strassen und Plätzen und von 3,5 m gegenüber Wegen einzuhalten, sofern die Bau- und Zonenordnung keine anderen Abstände vorschreibt.[^3]
 
-<sup>2</sup> . . .[^5]
+<sup>2</sup> <sup>. . .23</sup>
 
 <sup>3</sup> Über den Abstand von Mauern, Einfriedigungen und Pflanzen erlässt der Regierungsrat Vorschriften. In den Städten Zürich und Winterthur liegt diese Zuständigkeit bei den Gemeinden.
 
@@ -1915,7 +1929,7 @@ Vorplätze von Garagen müssen ohne Rücksicht auf die Verkehrsbaulinien so lang
 
 <sup>2</sup> Ist eine Strasse noch nicht dem Planungsrecht entsprechend ausgebaut, ist die voraussichtliche spätere Strassengrenze massgebend.
 
-###### § 268[^3] E. Abstand bei Versorgungsleitungen und Anschluss-gleisen
+###### § 268[^3] E. Abstand bei Versorgungsleitungen und Anschlussgleisen
 
 Auf Baulinien für Versorgungsleitungen und Anschlussgleise darf nur gebaut werden, wenn es die Vorschriften über die Grenz- und Gebäudeabstände gegenüber Nachbargrundstücken erlauben.
 
@@ -1997,6 +2011,8 @@ Wo die Bau- und Zonenordnung nichts anderes bestimmt, dürfen Gebäude, die nich
 
 <sup>2</sup> Wenn Baulinien die Gebäudehöhe beeinflussen, wird diese auf die Niveaulinien gemessen.
 
+<sup>3</sup> Wird die Konstruktionsstärke der Wärmedämmung grösser als 20 cm, so darf die zulässige Gebäudehöhe im entsprechenden Umfang, jedoch höchstens um 25 cm, überschritten werden.[^18]
+
 ###### § 281[^3] B. Firsthöhe
 
 <sup>1</sup> Der First eines Schrägdaches muss innerhalb von Ebenen liegen, die
@@ -2005,6 +2021,8 @@ Wo die Bau- und Zonenordnung nichts anderes bestimmt, dürfen Gebäude, die nich
 - b. höchstens aber bis zu einer oberen Ebene ansteigen, die unter Vorbehalt abweichender Regelungen in der Bau- und Zonenordnung in 7 m Höhe parallel zur Verbindung zwischen den massgeblichen Schnittlinien verläuft.
 
 <sup>2</sup> Ist eine Dachneigung steiler als 45°, ist die Gebäudehöhe auf die Ebene zu projizieren, die das Dach unter 45° berührt.
+
+<sup>3</sup> Wird die Konstruktionsstärke der Wärmedämmung grösser als 20 cm, so darf die zulässige Firsthöhe im entsprechenden Umfang, jedoch höchstens um 25 cm, überschritten werden.[^18]
 
 ##### 3. Hochhäuser
 
@@ -2097,7 +2115,7 @@ Wo nichts anderes bestimmt ist, dürfen Dachaufbauten, ausgenommen Kamine, Anlag
 
 <sup>1</sup> Werden Heizungen mit Brennstoffen betrieben, die Luftverschmutzungen bewirken, so sind die Überbauungen mit standortgerechten Heizzentralen auszurüsten, die auch Abwärme und Energie aus erneuerbaren Quellen nutzen können.
 
-<sup>2</sup> Wenn eine öffentliche Fernwärmeversorgung lokale Abwärme oder erneuerbare Energien nutzt und die Wärme zu technisch und wirtschaftlich gleichwertigen Bedingungen wie aus konventionellen Anlagen anbietet, kann der Staat oder die Gemeinde Grundeigentümer verpflichten, ihr Gebäude innert angemessener Frist an das Leitungsnetz anzuschliessen und Durchleitungsrechte zu gewähren.[^20]
+<sup>2</sup> Wenn eine öffentliche Fernwärmeversorgung lokale Abwärme oder erneuerbare Energien nutzt und die Wärme zu technisch und wirtschaftlich gleichwertigen Bedingungen wie aus konventionellen Anlagen anbietet, kann der Staat oder die Gemeinde Grundeigentümer verpflichten, ihr Gebäude innert angemessener Frist an das Leitungsnetz anzuschliessen und Durchleitungsrechte zu gewähren.[^21]
 
 ###### § 296 Beförderungsanlagen
 
@@ -2247,7 +2265,7 @@ Baugesuche und Gesuche um Erteilung weiterer für die Ausführung des Bauvorhabe
 
 <sup>2</sup> Die örtliche Baubehörde gibt dem Bauherrn nach Fristablauf und weiteren Instanzen, die eine baurechtliche Bewilligung zu erteilen haben, von solchen Begehren samt den darin vorgebrachten Einwendungen Kenntnis.
 
-<sup>3</sup> Ein Einspracheverfahren wird nicht durchgeführt.[^21]
+<sup>3</sup> Ein Einspracheverfahren wird nicht durchgeführt.[^22]
 
 ###### § 316 II. Verwirkung
 
@@ -2257,7 +2275,7 @@ Baugesuche und Gesuche um Erteilung weiterer für die Ausführung des Bauvorhabe
 
 ###### § 317 B. Privatrecht
 
-Die Wahrung anderer Ansprüche richtet sich inhaltlich nach dem Privatrecht und für das Verfahren nach dem Zivilprozessrecht[^22].
+Die Wahrung anderer Ansprüche richtet sich inhaltlich nach dem Privatrecht und für das Verfahren nach dem Zivilprozessrecht[^23].
 
 ### C. Der baurechtliche Entscheid
 
@@ -2317,6 +2335,10 @@ Die Bewilligung ist zu erteilen, wenn das Bauvorhaben den Vorschriften dieses Ge
 
 <sup>2</sup> Der Gemeinderat kann für Bewilligungen im vereinfachten oder im Anzeigeverfahren die Zuständigkeit an den Bauvorstand oder an einen sachkundigen Beamten delegieren und überdies für das Anzeigeverfahren ein Audienzverfahren einführen.
 
+###### § 325a[^18] Energetische Sanierungen
+
+Energetische Sanierungen der Gebäudehülle werden im Anzeigeverfahren beurteilt.
+
 ### F. Die Bauarbeiten
 
 ###### § 326 Baubeginn
@@ -2346,7 +2368,7 @@ Mit der Ausführung eines Vorhabens darf ohne schriftliche Erlaubnis der zustän
 
 # V. Titel: Der Rechtsschutz
 
-###### § 329[^23] A. Rekurs- und Beschwerdeinstanzen – I. Grundsatz
+###### § 329[^24] A. Rekurs- und Beschwerdeinstanzen – I. Grundsatz
 
 <sup>1</sup> Wo das Gesetz nichts anderes bestimmt, werden Streitigkeiten in erster Instanz durch das Baurekursgericht (BRG) entschieden.
 
@@ -2360,7 +2382,7 @@ Mit der Ausführung eines Vorhabens darf ohne schriftliche Erlaubnis der zustän
 
 <sup>4</sup> Vor der Behandlung von Beschwerden gegen Entscheide über Bau- und Zonenordnungen, Sonderbauvorschriften, Gestaltungspläne oder Erschliessungspläne veranlasst das Verwaltungsgericht die Baudirektion, für den Genehmigungsentscheid zu sorgen.
 
-###### § 330[^23] II. Abweichungen – 1. Baurekursgericht als einzige Instanz
+###### § 330[^24] II. Abweichungen – 1. Baurekursgericht als einzige Instanz
 
 Das Baurekursgericht entscheidet als einzige Instanz Streitigkeiten über
 
@@ -2374,7 +2396,7 @@ Die Baudirektion entscheidet als einzige Instanz Streitigkeiten über
 
 - a. die Vergebung der Arbeiten und Lieferungen für den Bau von Erschliessungsanlagen, Ausstattungen und Ausrüstungen, welche im Quartierplanverfahren festgesetzt wurden,
 - b. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen für im öffentlichen Interesse liegende nicht staatliche Einrichtungen von geringfügiger Einwirkung auf die Grundstücknutzung,
-- c. [^21] die Einleitung von Quartierplanverfahren.
+- c. [^22] die Einleitung von Quartierplanverfahren.
 
 ###### § 332 3. Regierungsrat als einzige Instanz
 
@@ -2384,7 +2406,7 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 - b. die Pflicht der Baudirektion zur Festsetzung von Bau- und Niveaulinien für andere als kommunale Anlagen,
 - c. die Inanspruchnahme privater Grundstücke, Bauten und Anlagen für im öffentlichen Interesse liegende staatliche Einrichtungen von geringfügiger Einwirkung auf die Grundstücknutzung.
 
-###### § 333[^23] B. Baurekursgericht – I. Sitz und Organisation
+###### § 333[^24] B. Baurekursgericht – I. Sitz und Organisation
 
 <sup>1</sup> Der Kantonsrat bestimmt den Sitz des Baurekursgerichts.
 
@@ -2392,7 +2414,7 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 
 <sup>3</sup> Landwirtschaftliche Streitigkeiten gemäss den §§ 68 ff. des Landwirtschaftsgesetzes vom 2. September 1979[^11] werden stets derselben Abteilung zugewiesen. Die Abteilung wird hierfür mit den nach § 334 Abs. 1 gewählten Fachleuten der Land- und Forstwirtschaft besetzt.
 
-###### § 334[^23] II. Zusammensetzung und Wahl
+###### § 334[^24] II. Zusammensetzung und Wahl
 
 <sup>1</sup> Der Kantonsrat legt nach Anhörung des Verwaltungsgerichts die Zahl der Mitglieder und deren Beschäftigungsgrad sowie die Zahl der Ersatzmitglieder einschliesslich der Fachleute der Land- und Forstwirtschaft fest.
 
@@ -2400,15 +2422,15 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 
 <sup>3</sup> Als Mitglied oder Ersatzmitglied ist wählbar, wer im Kanton Zürich stimmberechtigt ist.
 
-###### § 334a[^24] III. Unvereinbarkeit; Offenlegung von Interessenbindungen
+###### § 334a[^25] III. Unvereinbarkeit; Offenlegung von Interessenbindungen
 
 <sup>1</sup> Das Amt eines Mitglieds des Baurekursgerichts ist mit der berufsmässigen Vertretung Dritter vor dem Baurekursgericht und dem Verwaltungsgericht unvereinbar.
 
-<sup>2</sup> Für die Offenlegung von Interessenbindungen gilt § 7 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^25] sinngemäss.
+<sup>2</sup> Für die Offenlegung von Interessenbindungen gilt § 7 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^26] sinngemäss.
 
-<sup>3</sup> Der Ausstand richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^26].
+<sup>3</sup> Der Ausstand richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^27].
 
-###### § 335[^23] IV. Besetzung
+###### § 335[^24] IV. Besetzung
 
 <sup>1</sup> Das Baurekursgericht trifft seinen Entscheid in Dreierbesetzung.
 
@@ -2419,19 +2441,19 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 
 <sup>3</sup> In Fällen von grundsätzlicher Bedeutung kann die Sache einer Dreierbesetzung zum Entscheid unterbreitet werden.
 
-###### § 336[^23] V. Unabhängigkeit und Aufsicht
+###### § 336[^24] V. Unabhängigkeit und Aufsicht
 
 <sup>1</sup> Das Baurekursgericht ist in seiner rechtsprechenden Tätigkeit unabhängig.
 
 <sup>2</sup> Es ist administrativ dem Verwaltungsgericht unterstellt.
 
-###### § 337[^23] VI. Juristisches und administratives Personal
+###### § 337[^24] VI. Juristisches und administratives Personal
 
 <sup>1</sup> Das Verwaltungsgericht bestimmt nach Anhörung des Baurekursgerichts die Zahl der Stellen des juristischen und administrativen Personals.
 
 <sup>2</sup> Das Baurekursgericht stellt das Personal an. Die Wahl des Kanzleichefs bedarf der Genehmigung durch das Verwaltungsgericht.
 
-###### § 337a[^24] VII. Verordnungen und Geschäftsordnung
+###### § 337a[^25] VII. Verordnungen und Geschäftsordnung
 
 <sup>1</sup> Das Verwaltungsgericht regelt nach Anhörung des Baurekursgerichts durch Verordnung
 
@@ -2440,7 +2462,7 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 
 <sup>2</sup> Das Baurekursgericht erlässt eine Geschäftsordnung. Diese bedarf der Genehmigung durch das Verwaltungsgericht.
 
-###### § 338[^23] VIII. Gebühren
+###### § 338[^24] VIII. Gebühren
 
 <sup>1</sup> Das Baurekursgericht legt die Gerichtsgebühr nach seinem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem Streitwert oder dem tatsächlichen Streitinteresse fest.
 
@@ -2448,7 +2470,7 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 
 ###### § 338a C. Rekurs- und Beschwerdelegitimation
 
-<sup>1</sup> Zum Rekurs und zur Beschwerde ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die Anfechtung von Erlassen.[^27]
+<sup>1</sup> Zum Rekurs und zur Beschwerde ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die Anfechtung von Erlassen.[^28]
 
 <sup>2</sup> Zum Rekurs und zur Beschwerde gegen Anordnungen und Erlasse, soweit sie sich auf den III. Titel oder § 238 Abs. 2 stützen, sowie gegen Bewilligungen für Bauten und Anlagen ausserhalb der Bauzonen sind auch gesamtkantonal tätige Vereinigungen berechtigt, die sich seit wenigstens zehn Jahren im Kanton statutengemäss dem Natur- und Heimatschutz oder verwandten, rein ideellen Zielen widmen. Die nämliche Befugnis steht diesen Vereinigungen zu gegen die Festsetzung von überkommunalen Gestaltungsplänen ausserhalb der Bauzonen.[^3]
 
@@ -2458,7 +2480,7 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 
 <sup>2</sup> Über den Umfang der aufschiebenden Wirkung entscheidet auf Gesuch einer Partei oder von Amtes wegen der Präsident der Rekurs- oder Beschwerdeinstanz endgültig.
 
-###### § 339a[^28] E. Behandlungsfristen
+###### § 339a[^29] E. Behandlungsfristen
 
 <sup>1</sup> Die kantonalen Behörden entscheiden über ein Rechtsmittel innert sechs Monaten nach dessen Eingang.
 
@@ -2468,7 +2490,7 @@ Der Regierungsrat entscheidet als einzige Instanz Streitigkeiten über
 
 ###### § 340 Strafen
 
-<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^29] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^30]
+<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^30] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^31]
 
 <sup>2</sup> Handelt der Täter fahrlässig, ist die Strafe Busse bis zu Fr. 5000.
 
@@ -2530,7 +2552,7 @@ Das Baugesetz für Ortschaften mit städtischen Verhältnissen vom 23. April 189
 
 ###### § 349 2. Änderungen
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^31]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^32]
 
 ###### § 350[^5] B. Ausnahmen
 
@@ -2570,9 +2592,9 @@ Nach den bisherigen Vorschriften nicht bewilligungsbedürftige Vorhaben unterlie
 
 <sup>1</sup> Bestehende Bauten und Anlagen, die Bauvorschriften widersprechen, dürfen umgebaut, erweitert und anderen Nutzungen zugeführt werden, sofern sie sich für eine zonengemässe Nutzung nicht eignen, wenn keine überwiegenden öffentlichen oder nachbarlichen Interessen entgegenstehen. Für neue oder weiter gehende Abweichungen von Vorschriften bleiben die erforderlichen Ausnahmebewilligungen vorbehalten.[^3]
 
-<sup>2</sup> . . .[^5]
+<sup>2</sup> <sup>. . .23</sup>
 
-<sup>3</sup> . . .[^32]
+<sup>3</sup> <sup>. . .34</sup>
 
 <sup>4</sup> Die baurechtliche Bewilligung kann verlangen, dass Verbesserungen gegenüber dem bestehenden Zustand vorgenommen werden, die im öffentlichen Interesse liegen und nach den Umständen zumutbar sind.
 
@@ -2593,7 +2615,7 @@ Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers 
 
 ## 4. Abschnitt: Vollziehungsbestimmungen
 
-###### § 359[^23] Verordnungen
+###### § 359[^24] Verordnungen
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Verordnungen, insbesondere über
 
@@ -2643,7 +2665,7 @@ Art. III[^10]
 
 ## G vom 8. Juni 1997 (OS 54, 268)
 
-Art. XV Abs. 3[^21]
+Art. XV Abs. 3[^22]
 
 Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittelverfahren bestimmt sich nach bisherigem Recht. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
 
@@ -2674,21 +2696,21 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^15]: Fassung gemäss G vom 15. März 2004 (OS 59, 488; ABl 2003, 1643). In Kraft seit 1. März 2005 (OS 60, 63).
 [^16]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
 [^17]: LS 700.5.
-[^18]: Fassung gemäss Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Juli 1986 (OS 49, 589).
-[^19]: Aufgehoben durch das Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Februar 1993 (OS 52, 255).
-[^20]: Eingefügt durch Energiegesetz vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
-[^21]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^22]: SR 272.
-[^23]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^24]: Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^25]: LS 211.1.
-[^26]: LS 175.2.
-[^27]: Eingefügt durch G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985 (OS 49, 193).
-[^28]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In Kraft seit 1. Juli 2009.
-[^29]: SR 311.0.
-[^30]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^31]: Text siehe OS 45, 643 ff. und OS 51, 848.
-[^32]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^18]: Eingefügt durch G vom 26. März 2012 (OS 68, 123; ABl 2011, 2240). In Kraft seit 1. April 2013.
+[^19]: Fassung gemäss Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Juli 1986 (OS 49, 589).
+[^20]: Aufgehoben durch das Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Februar 1993 (OS 52, 255).
+[^21]: Eingefügt durch Energiegesetz vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
+[^22]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^23]: SR 272.
+[^24]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^25]: Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^26]: LS 211.1.
+[^27]: LS 175.2.
+[^28]: Eingefügt durch G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985 (OS 49, 193).
+[^29]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In Kraft seit 1. Juli 2009.
+[^30]: SR 311.0.
+[^31]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^32]: Text siehe OS 45, 643 ff. und OS 51, 848.
 [^33]: Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Januar 1984 (OS 48, 844).
 [^34]: Eingefügt durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
 [^35]: Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
@@ -2697,8 +2719,9 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^38]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
 [^39]: Fassung gemäss G vom 28. September 1997 (OS 54, 372). In Kraft seit 1. Januar 1998 (OS 54, 417).
 [^40]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^41]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^42]: Fassung gemäss Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. Januar 2006 (OS 60, 344).
-[^43]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^44]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^45]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^41]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^42]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^43]: Fassung gemäss Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. Januar 2006 (OS 60, 344).
+[^44]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^45]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^46]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
