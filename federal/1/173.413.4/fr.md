@@ -5,217 +5,129 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/895"
 title: "Règlement du 28 septembre 2011 du Tribunal fédéral des brevets relatif à l'information (RInfo-TFB)"
 short: "RInfo-TFB"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/895/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-895-20120101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/895/20130401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-895-20130401-fr-xml-5.xml"
+format: "akn"
 ---
 
-Règlement du Tribunal fédéral
-des brevets relatif à l’information
-
 173.413.4
+
+Règlement du Tribunal fédéral<br>des brevets relatif à l’information
 
 (RInfo-TFB)
-du 28 septembre 2011 (Etat le 1er janvier 2012)
+
+du 28 septembre 2011 (État le 1<sup>er</sup> avril 2013)
 
 Le Tribunal fédéral des brevets,
-vu l’art. 20, al. 3, let. a, de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets
-(LTFB)1,
+
+vu l’art. 20, al. 3, let. a, de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets (LTFB)[^1],
+
 arrête le règlement suivant:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+Le présent règlement régit l’information du public sur l’activité du Tribunal fédéral des brevets (le Tribunal).
 
-Objet
+###### Art. 2 Principe
 
-Le présent règlement régit l’information du public sur l’activité du Tribunal fédéral
-des brevets (le Tribunal).
-Art. 2
+<sup>1</sup> Le Tribunal informe de manière ouverte et transparente.
 
-Principe
+<sup>2</sup> Le président du Tribunal est compétent pour l’information.
 
-1 Le Tribunal informe de manière ouverte et transparente.
-2 Le président du Tribunal est compétent pour l’information.
+# Section 2 Information d’office
 
-Section 2
+###### Art. 3 Prononcé et publication des décisions
 
-Information d’office
+<sup>1</sup> Le Tribunal publie ses décisions finales sur Internet dix jours après leur envoi aux parties. Les décisions d’instruction peuvent être publiées. Le Tribunal peut mettre ses décisions à la disposition du public sous forme imprimée.
 
-Art. 3
+<sup>2</sup> Les décisions importantes sont précédées d’un regeste dans les trois langues officielles. Si la décision est rendue en romanche, le regeste doit également être rédigé dans cette langue.[^2]
 
-Prononcé et publication des décisions
+<sup>3</sup> La publication est effectuée sous une forme non anonyme, à moins que la protection d’intérêts privés ou publics n’exige de la rendre anonyme. Elle peut être rendue anonyme d’office. S’agissant d’intérêts privés, les décisions sont rendues anonymes s’il en est fait la demande et si cela semble justifié.[^3]
 
-1 Le Tribunal publie ses décisions finales sur Internet dix jours après leur envoi aux
+# Section 3 Information sur demande
 
-parties. Les décisions d’instruction peuvent être publiées. Le Tribunal peut mettre
-ses décisions à la disposition du public sous forme imprimée.
-2 Les décisions importantes sont précédées d’un regeste dans les trois langues offi-
+###### Art. 4
 
-cielles. S’agissant de décisions rendues en romanche, le sommaire doit également
-être rédigé dans cette langue.
-3 La publication est effectuée sous forme non anonyme, à moins que la protection
+Quiconque souhaite un renseignement doit en faire la demande au président du Tribunal. Celui-ci répond directement ou transmet la demande à l’organe compétent.
 
-d’intérêts privés ou publics n’exige une anonymisation. S’agissant d’intérêts privés,
-les décisions sont rendues anonymes s’il en est fait la demande et si cela semble
-justifié.
+# Section 4 Chronique de l’activité judiciaire
 
-RO 2011 6427
-1
-RS 173.41
+###### Art. 5 Principe
 
-1
+Quiconque tient la chronique de l’activité judiciaire du Tribunal est tenu de prendre en considération les intérêts dignes de protection des participants à la procédure, en particulier leur sphère privée.
 
-173.413.4
+###### Art. 6 Accréditation
 
-Section 3
+<sup>1</sup> Les journalistes qui entendent tenir régulièrement la chronique de l’activité judiciaire du Tribunal pour les médias paraissant ou établis en Suisse peuvent demander leur accréditation par écrit au président.
 
-Autorités judiciaires fédérales
+<sup>2</sup>
 
-Information sur demande
+L’accréditation est accordée si:
 
-Art. 4
-Quiconque souhaite un renseignement doit en faire la demande au président du
-Tribunal. Celui-ci répond directement ou transmet la demande à l’organe compétent.
+- a. le requérant est déjà accrédité auprès du Tribunal fédéral, du Tribunal pénal fédéral ou du Tribunal administratif fédéral; la demande doit être accompagnée d’une attestation de cette accréditation, d’un curriculum vitae et d’une photographie;
+- b.[^4] le requérant entend tenir régulièrement la chronique de l’activité judiciaire du Tribunal fédéral des brevets et remplit les conditions d’inscription au registre professionnel; la demande doit être accompagnée d’un curriculum vitæ et d’une photographie, ainsi que d’un dossier contenant la carte de journaliste, une attestation de l’employeur ou tout autre document équivalent.
 
-Section 4
+<sup>3</sup> L’accréditation peut être refusée lorsqu’il existe des doutes fondés que celui qui la sollicite n’est pas digne de confiance.
 
-Chronique de l’activité judiciaire
+###### Art. 7 Durée et révocation de l’accréditation
 
-Art. 5
+<sup>1</sup> L’accréditation est accordée pour une période de quatre ans ou, si celle-ci a déjà commencé, pour la durée restante. Les journalistes doivent demander à temps le renouvellement de leur accréditation.
 
-Principe
+<sup>2</sup> Le président révoque l’accréditation lorsque les conditions de son octroi ne sont plus remplies.
 
-Quiconque tient la chronique de l’activité judiciaire du Tribunal est tenu de prendre
-en considération les intérêts dignes de protection des participants à la procédure, en
-particulier leur sphère privée.
-Art. 6
+###### Art. 8 Carte de légitimation
 
-Accréditation
+<sup>1</sup> Les journalistes accrédités reçoivent une carte de légitimation.
 
-1 Les journalistes qui entendent tenir régulièrement la chronique de l’activité judi-
+<sup>2</sup> La carte de légitimation doit être rendue immédiatement après la révocation ou l’expiration de l’accréditation.
 
-ciaire du Tribunal pour les médias paraissant ou établis en Suisse peuvent demander
-leur accréditation par écrit au président.
-2 L’accréditation est accordée si:
+###### Art. 9 Prestations du Tribunal[^5]
 
-a.
+<sup>1</sup>
 
-le requérant est déjà accrédité auprès du Tribunal fédéral, du Tribunal pénal
-fédéral ou du Tribunal administratif fédéral; la demande doit être accompagnée d’une attestation de cette accréditation, d’un curriculum vitae et d’une
-photographie;
+Le Tribunal fournit aux journalistes accrédités les prestations suivantes:[^6]
 
-b.
+- a. la communication des dates des audiences publiques;
+- b. sur demande, la communication des faits concernant des affaires pour lesquelles des débats publics sont inscrits à l’ordre du jour;
+- c. la remise des décisions publiées avec regestes;
+- d. la remise des décisions qui, du point de vue des journalistes ou du Tribunal, présentent un intérêt particulier pour le public;
+- e. sur demande, les renseignements sur l’avancement de la procédure, pour autant que le président ait donné son accord;
+- f. la remise du rapport de gestion avant sa publication;
+- g.[^7] la remise de communiqués de presse.
 
-le requérant remplit les conditions d’inscription au registre professionnel; la
-demande doit être accompagnée d’un curriculum vitae et d’une photographie, ainsi que d’un dossier contenant la carte de journaliste, une attestation
-de l’employeur ou tout autre document équivalent.
+<sup>2</sup> Les décisions prévues à l’al. 1, let. c sont remises avant leur publication sur Internet; le cas échéant, un embargo est imposé.[^8]
 
-3 L’accréditation peut être refusée lorsqu’il existe des doutes fondés que celui qui la
+<sup>3</sup> La remise de décisions prévue à l’al. 1, let. d a lieu en même temps que l’envoi des décisions aux parties; un embargo est imposé.[^9]
 
-sollicite n’est pas digne de confiance.
-Art. 7
+###### Art. 10 Embargo
 
-Durée et révocation de l’accréditation
+<sup>1</sup> Le tribunal peut imposer un embargo sur la chronique de l’activité judiciaire.[^10]
 
-1 L’accréditation est accordée pour une période de quatre ans ou, si celle-ci a déjà
+<sup>2</sup> En règle générale, l’embargo prend fin à midi le septième jour suivant l’envoi des décisions aux parties (jour de l’envoi non compris).
 
-commencé, pour la durée restante. Les journalistes doivent demander à temps le
-renouvellement de leur accréditation.
-2 Le président révoque l’accréditation lorsque les conditions de son octroi ne sont
-plus remplies.
+<sup>3</sup> L’embargo est caduc lorsque, avant son échéance, le public a déjà eu connaissance du contenu de la décision par une autre source d’information.
 
-Art. 8
+###### Art. 11 Sanctions
 
-Carte de légitimation
+<sup>1</sup> Les journalistes accrédités qui enfreignent les dispositions du présent règlement de manière fautive peuvent faire l’objet d’un avertissement.
 
-1 Les journalistes accrédités reçoivent une carte de légitimation.
-2 La carte de légitimation doit être rendue immédiatement après la révocation ou
+<sup>2</sup> Dans les cas graves, l’accréditation peut être provisoirement suspendue ou définitivement révoquée.
 
-l’expiration de l’accréditation.
-2
+# Section 5 Disposition finale
 
-Règlement du Tribunal fédéral des brevets relatif à l’information
+###### Art. 12
 
-Art. 9
+Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2012.
 
-173.413.4
-
-Prestations de service du Tribunal
-
-1 Le Tribunal fournit aux journalistes accrédités les prestations de service suivantes:
-
-a.
-
-la communication des dates des audiences publiques;
-
-b.
-
-sur demande, la communication des faits concernant des affaires pour lesquelles des débats publics sont inscrits à l’ordre du jour;
-
-c.
-
-la remise des décisions publiées avec regestes;
-
-d.
-
-la remise des décisions qui, du point de vue des journalistes ou du Tribunal,
-présentent un intérêt particulier pour le public;
-
-e.
-
-sur demande, les renseignements sur l’avancement de la procédure, pour
-autant que le président ait donné son accord;
-
-f.
-
-la remise du rapport de gestion avant sa publication;
-
-g.
-
-la remise des communiqués de presse.
-
-2 Les décisions prévues à l’al. 1, let. c, sont remises avant leur publication sur Inter-
-
-net; le cas échéant, un embargo est mis.
-3 La remise de décisions prévue à l’al. 1, let. d, a lieu en même temps que l’envoi
-
-des décisions aux parties; un embargo est mis.
-Art. 10
-
-Embargo
-
-1 Le Tribunal peut mettre un embargo sur la chronique de l’activité judiciaire.
-2 En règle générale, l’embargo prend fin à midi le septième jour suivant l’envoi des
-
-décisions aux parties (jour de l’envoi non compris).
-3 L’embargo est caduc lorsque, avant son échéance, le public a déjà eu connaissance
-
-du contenu de la décision par une autre source d’information.
-Art. 11
-
-Sanctions
-
-1 Les journalistes accrédités qui enfreignent les dispositions du présent règlement de
-
-manière fautive peuvent faire l’objet d’un avertissement.
-2 Dans les cas graves, l’accréditation peut être provisoirement suspendue ou définiti-
-
-vement révoquée.
-
-Section 5
-
-Disposition finale
-
-Art. 12
-Le présent règlement entre en vigueur le 1er janvier 2012.
-
-3
-
-173.413.4
-
-4
-
-Autorités judiciaires fédérales
+[^1]: RS 173.41
+[^2]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 677).
+[^3]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 677).
+[^4]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 675).
+[^5]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 675).
+[^6]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 675).
+[^7]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 675).
+[^8]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 675).
+[^9]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 675).
+[^10]: Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 675).

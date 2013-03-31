@@ -5,204 +5,121 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/895"
 title: "Informationsreglement vom 28. September 2011 für das Bundespatentgericht (IR-PatGer)"
 short: "IR-PatGer"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/895/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-895-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/895/20130401/de/xml/fedlex-data-admin-ch-eli-cc-2011-895-20130401-de-xml-5.xml"
+format: "akn"
 ---
 
-Informationsreglement
-für das Bundespatentgericht
-
 173.413.4
+
+Informationsreglement<br>für das Bundespatentgericht
 
 (IR-PatGer)
-vom 28. September 2011 (Stand am 1. Januar 2012)
 
-Das Bundespatentgericht,
-gestützt auf Artikel 20 Absatz 3 Buchstabe a des Patentgerichtsgesetzes
-vom 20. März 20091 (PatGG),
+vom 28. September 2011 (Stand am 1. April 2013)
+
+Das Bundespatentgericht (BPatGer),
+
+gestützt auf Artikel 20 Absatz 3 Buchstabe a des Patentgerichtsgesetzes <br>vom 20. März 2009[^1] (PatGG),
+
 erlässt folgendes Reglement:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Dieses Reglement regelt die Information der Öffentlichkeit über die Tätigkeit des
-Bundespatentgerichts.
-Art. 2
+Dieses Reglement regelt die Information der Öffentlichkeit über die Tätigkeit des Bundespatentgerichts.
 
-Grundsatz
+###### Art. 2 Grundsatz
 
-1 Das Bundespatentgericht informiert offen und transparent.
-2 Die Präsidentin oder der Präsident des Bundespatentgerichts ist für die Information
+<sup>1</sup> Das Bundespatentgericht informiert offen und transparent.
 
-zuständig.
+<sup>2</sup> Die Präsidentin oder der Präsident des Bundespatentgerichts ist für die Information zuständig.
 
-2. Abschnitt: Information von Amtes wegen
-Art. 3
+# 2. Abschnitt: Information von Amtes wegen
 
-Verkündung und Veröffentlichung von Entscheiden
+###### Art. 3 Verkündung und Veröffentlichung von Entscheiden
 
-1 Das Bundespatentgericht veröffentlicht seine Endentscheide 10 Tage nach dem
+<sup>1</sup> Das Bundespatentgericht veröffentlicht seine Endentscheide 10 Tage nach dem Versand an die Parteien im Internet. Prozessleitende Entscheide können veröffentlicht werden. Das Bundespatentgericht kann seine Entscheide auch in gedruckter Form öffentlich zugänglich machen.
 
-Versand an die Parteien im Internet. Prozessleitende Entscheide können veröffentlicht werden. Das Bundespatentgericht kann seine Entscheide auch in gedruckter
-Form öffentlich zugänglich machen.
-2 Wichtigen Entscheiden werden Regesten in den drei Amtssprachen vorangestellt.
+<sup>2</sup> Wichtigen Entscheiden werden Regesten in den drei Amtssprachen vorangestellt. Bei Entscheiden in rätoromanischer Sprache werden die Regesten zusätzlich in Rätoromanisch publiziert.
 
-Bei Entscheiden in rätoromanischer Sprache werden die Regesten zusätzlich in
-Rätoromanisch publiziert.
-3 Die Veröffentlichung erfolgt in nicht anonymisierter Form, es sei denn, der Schutz
+<sup>3</sup> Die Veröffentlichung erfolgt in nicht anonymisierter Form, es sei denn, der Schutz privater oder öffentlicher Interessen erfordert eine Anonymisierung. Diese kann von Amtes wegen vorgenommen werden. Bei privaten Interessen wird die Anonymisierung vorgenommen, wenn sie beantragt wird und begründet erscheint.[^2]
 
-privater oder öffentlicher Interessen erfordert eine Anonymisierung. Bei privaten
-Interessen wird die Anonymisierung vorgenommen, wenn sie beantragt wird und
-begründet erscheint.
-AS 2011 6427
-1
-SR 173.41
+# 3. Abschnitt: Information auf Anfrage
 
-1
+###### Art. 4
 
-173.413.4
+Wünscht eine Person eine Auskunft, so kann sie eine Anfrage an die Präsidentin oder den Präsidenten richten. Diese oder dieser erteilt die gewünschte Auskunft oder leitet die Anfrage an die zuständige Stelle weiter.
 
-Eidgenössische richterliche Behörden
+# 4. Abschnitt: Gerichtsberichterstattung
 
-3. Abschnitt: Information auf Anfrage
-Art. 4
-Wünscht eine Person eine Auskunft, so kann sie eine Anfrage an die Präsidentin
-oder den Präsidenten richten. Diese oder dieser erteilt die gewünschte Auskunft oder
-leitet die Anfrage an die zuständige Stelle weiter.
+###### Art. 5 Grundsatz
 
-4. Abschnitt: Gerichtsberichterstattung
-Art. 5
+Wer über die Rechtsprechung des Bundespatentgerichts Bericht erstattet, hat auf die schutzwürdigen Interessen der am Verfahren Beteiligten Rücksicht zu nehmen.
 
-Grundsatz
+###### Art. 6 Akkreditierung
 
-Wer über die Rechtsprechung des Bundespatentgerichts Bericht erstattet, hat auf die
-schutzwürdigen Interessen der am Verfahren Beteiligten Rücksicht zu nehmen.
-Art. 6
+<sup>1</sup> Journalistinnen und Journalisten, die regelmässig für in der Schweiz erscheinende oder niedergelassene Medien über die Rechtsprechung des Bundespatentgerichts Bericht erstatten wollen, können bei der Präsidentin oder beim Präsidenten ein schriftliches Gesuch um Akkreditierung einreichen.
 
-Akkreditierung
+<sup>2</sup>
 
-1 Journalistinnen und Journalisten, die regelmässig für in der Schweiz erscheinende
+Die Akkreditierung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
 
-oder niedergelassene Medien über die Rechtsprechung des Bundespatentgerichts
-Bericht erstatten wollen, können bei der Präsidentin oder beim Präsidenten ein
-schriftliches Gesuch um Akkreditierung einreichen.
-2 Die Akkreditierung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
+- a. bereits beim Bundesgericht, beim Bundesstrafgericht oder beim Bundesverwaltungsgericht akkreditiert ist; dem Gesuch sind eine Bestätigung der entsprechenden Akkreditierung und ein Lebenslauf mit Fotografie beizulegen;
+- b. regelmässig über die Rechtsprechung des Bundespatentgerichts Bericht erstatten will und die Voraussetzungen für die Eintragung in das Berufsregister erfüllt; dem Gesuch sind nebst Lebenslauf und Fotografie entsprechende Unterlagen wie Presseausweis, Bestätigung des Arbeitgebers oder dergleichen beizulegen.
 
-a.
+<sup>3</sup> Die Akkreditierung kann verweigert werden, wenn begründete Zweifel an der Vertrauenswürdigkeit der Gesuchstellerin oder des Gesuchstellers bestehen.
 
-bereits beim Bundesgericht, beim Bundesstrafgericht oder beim Bundesverwaltungsgericht akkreditiert ist; dem Gesuch sind eine Bestätigung der entsprechenden Akkreditierung und ein Lebenslauf mit Fotografie beizulegen;
+###### Art. 7 Dauer und Aufhebung der Akkreditierung
 
-b.
+<sup>1</sup> Die Akkreditierung erfolgt für eine Dauer von vier Jahren oder während einer laufenden Vierjahresperiode für deren Rest. Die Journalistinnen und Journalisten haben rechtzeitig um Erneuerung der Akkreditierung nachzusuchen.
 
-regelmässig über die Rechtsprechung des Bundespatentgerichts Bericht
-erstatten will und die Voraussetzungen für die Eintragung in das Berufsregister erfüllt; dem Gesuch sind nebst Lebenslauf und Fotografie entsprechende Unterlagen wie Presseausweis, Bestätigung des Arbeitgebers oder
-dergleichen beizulegen.
+<sup>2</sup> Die Präsidentin oder der Präsident hebt die Akkreditierung auf, wenn die Voraussetzungen für deren Erteilung nicht mehr gegeben sind.
 
-3 Die Akkreditierung kann verweigert werden, wenn begründete Zweifel an der
+###### Art. 8 Ausweis
 
-Vertrauenswürdigkeit der Gesuchstellerin oder des Gesuchstellers bestehen.
-Art. 7
+<sup>1</sup> Die akkreditierten Journalistinnen und Journalisten erhalten einen Ausweis.
 
-Dauer und Aufhebung der Akkreditierung
+<sup>2</sup> Der Ausweis ist unmittelbar nach dem Ablauf der Akkreditierung oder nach deren Aufhebung zurückzugeben.
 
-1 Die Akkreditierung erfolgt für eine Dauer von vier Jahren oder während einer
+###### Art. 9 Dienstleistungen des Bundespatentgerichts
 
-laufenden Vierjahresperiode für deren Rest. Die Journalistinnen und Journalisten
-haben rechtzeitig um Erneuerung der Akkreditierung nachzusuchen.
-2 Die Präsidentin oder der Präsident hebt die Akkreditierung auf, wenn die Voraus-
+<sup>1</sup>
 
-setzungen für deren Erteilung nicht mehr gegeben sind.
+Die akkreditierten Journalistinnen und Journalisten erhalten vom Bundespatentgericht die folgenden Dienstleistungen:
 
-2
+- a. die Mitteilung der Termine, an denen öffentliche Sitzungen stattfinden;
+- b. auf Anfrage: die Bekanntgabe des Sachverhalts von Geschäften, die für eine öffentliche Parteiverhandlung traktandiert sind;
+- c. die Zustellung der Entscheide, die mit Regesten veröffentlicht werden;
+- d. die Zustellung der Entscheide, die aus Sicht der Journalistinnen und Journalisten oder nach Auffassung des Bundespatentgerichts für die Öffentlichkeit von besonderem Interesse sind;
+- e. auf Anfrage: die Mitteilung über den Verfahrensstand, soweit die Präsidentin oder der Präsident das Einverständnis erteilt;
+- f. die Zustellung des Geschäftsberichts vor dessen Veröffentlichung;
+- g. die Zustellung von Pressemitteilungen.
 
-Informationsreglement für das Bundespatentgericht
+<sup>2</sup> Die Zustellung der Entscheide nach Absatz 1 Buchstabe c erfolgt vor der Veröffentlichung im Internet; gegebenenfalls ist eine Sperrfrist anzusetzen.
 
-Art. 8
+<sup>3</sup> Die Zustellung der Entscheide nach Absatz 1 Buchstabe d erfolgt in der Regel zusammen mit dem Versand an die Parteien und unter Ansetzung einer Sperrfrist.
 
-173.413.4
+###### Art. 10 Sperrfrist
 
-Ausweis
+<sup>1</sup> Das Bundespatentgericht kann für die Berichterstattung eine Sperrfrist vorsehen.
 
-1 Die akkreditierten Journalistinnen und Journalisten erhalten einen Ausweis.
-2 Der Ausweis ist unmittelbar nach dem Ablauf der Akkreditierung oder nach deren
+<sup>2</sup> Die Sperrfrist endet bei Entscheiden in der Regel um 12 Uhr des siebten Tages nach dem Versand an die Parteien; der Versandtag wird nicht mitgezählt.
 
-Aufhebung zurückzugeben.
-Art. 9
+<sup>3</sup> Die Sperrfrist fällt dahin, wenn die Öffentlichkeit schon vor deren Ablauf durch eine andere Informationsquelle Kenntnis vom Inhalt erhalten hat.
 
-Dienstleistungen des Bundespatentgerichts
+###### Art. 11 Sanktionen
 
-1 Die akkreditierten Journalistinnen und Journalisten erhalten vom Bundespatentge-
+<sup>1</sup> Akkreditierte Journalistinnen und Journalisten, die schuldhaft gegen Vorschriften dieses Reglements verstossen, können verwarnt werden.
 
-richt die folgenden Dienstleistungen:
-a.
+<sup>2</sup> In schweren Fällen kann die Akkreditierung vorübergehend oder für immer entzogen werden.
 
-die Mitteilung der Termine, an denen öffentliche Sitzungen stattfinden;
+# 5. Abschnitt: Schlussbestimmung
 
-b.
+###### Art. 12
 
-auf Anfrage: die Bekanntgabe des Sachverhalts von Geschäften, die für eine
-öffentliche Parteiverhandlung traktandiert sind;
-
-c.
-
-die Zustellung der Entscheide, die mit Regesten veröffentlicht werden;
-
-d.
-
-die Zustellung der Entscheide, die aus Sicht der Journalistinnen und Journalisten oder nach Auffassung des Bundespatentgerichts für die Öffentlichkeit
-von besonderem Interesse sind;
-
-e.
-
-auf Anfrage: die Mitteilung über den Verfahrensstand, soweit die Präsidentin oder der Präsident das Einverständnis erteilt;
-
-f.
-
-die Zustellung des Geschäftsberichts vor dessen Veröffentlichung;
-
-g.
-
-die Zustellung von Pressemitteilungen.
-
-2 Die Zustellung der Entscheide nach Absatz 1 Buchstabe c erfolgt vor der Veröf-
-
-fentlichung im Internet; gegebenenfalls ist eine Sperrfrist anzusetzen.
-3 Die Zustellung der Entscheide nach Absatz 1 Buchstabe d erfolgt in der Regel
-
-zusammen mit dem Versand an die Parteien und unter Ansetzung einer Sperrfrist.
-Art. 10
-
-Sperrfrist
-
-1 Das Bundespatentgericht kann für die Berichterstattung eine Sperrfrist vorsehen.
-2 Die Sperrfrist endet bei Entscheiden in der Regel um 12 Uhr des siebten Tages
-
-nach dem Versand an die Parteien; der Versandtag wird nicht mitgezählt.
-3 Die Sperrfrist fällt dahin, wenn die Öffentlichkeit schon vor deren Ablauf durch
-
-eine andere Informationsquelle Kenntnis vom Inhalt erhalten hat.
-Art. 11
-
-Sanktionen
-
-1 Akkreditierte Journalistinnen und Journalisten, die schuldhaft gegen Vorschriften
-
-dieses Reglements verstossen, können verwarnt werden.
-2 In schweren Fällen kann die Akkreditierung vorübergehend oder für immer entzo-
-
-gen werden.
-
-3
-
-173.413.4
-
-5. Abschnitt: Schlussbestimmung
-Art. 12
 Dieses Reglement tritt am 1. Januar 2012 in Kraft.
 
-4
-
-Eidgenössische richterliche Behörden
+[^1]: SR 173.41
+[^2]: Fassung gemäss Ziff. I der V des BPatGer vom 12. Dez. 2012, in Kraft seit 1. April 2013 (AS 2013 677).
