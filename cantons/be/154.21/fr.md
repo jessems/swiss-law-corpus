@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/124884/fr"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/124890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -9885,9 +9885,13 @@ et de prestations de services)
 
 20 à 400
 
-8.2
+8.2 [Teneur du 5. 12. 2012]
 
-... [Abrogé le 12. 5. 1999]
+Décisions d'octroi, de refus et de 200 à 1000
+retrait d'autorisations, et
+avertissement de personnes
+titulaires d'une autorisation dans
+le domaine de la prostitution
 
 8.3 [Introduit le 20. 12. 1995]
 
@@ -9969,6 +9973,7 @@ de plus de 600 000 francs à 700 380
 000 francs
 de plus de 700 000 francs à 800 430
 000 francs
+
 de plus de 800 000 francs à 900 485
 000 francs
 de plus de 900 000 francs à 1
@@ -10066,6 +10071,8 @@ procédure civile du 19 décembre
 Droit de l'adoption et de la
 filiation
 
+100 à 1500
+
 1.2.1
 
 Mesures prises et ordonnances
@@ -10075,8 +10082,6 @@ CCS), pour autant qu'elles ne
 soient pas exemptes
 d'émolument (art. 63, al. 3, lit. d
 LPEA)
-
-100 à 1500
 
 50 à 500
 
@@ -10193,7 +10198,6 @@ concurrence de 3000 points,
 toute fraction supérieure à 500
 000 francs étant arrondie à un
 million de francs.
-
 Lorsque les biens de plusieurs
 personnes sont gérés en
 commun et qu'ils ne font l'objet
@@ -10269,13 +10273,13 @@ pas le principe de
 proportionnalité.
 
 Appendice
+
+50 à 500
+
 22.2.1995 O
 ROB 95–24; en vigueur dès le 1. 5. 1995
 Modifications
 9.8.1995 O
-
-50 à 500
-
 ROB 95–48 (art. 15); O sur la formation du personnel enseignant et des spécialistes germanophones en
 sciences de l'éducation et de la formation; en vigueur dès le 1. 10. 1995
 20.9.1995 O
@@ -10322,13 +10326,13 @@ ROB 97–75 (art. 13); O sur le transport de personnes; en vigueur dès le 1. 1.
 ROB 97–76 (II.); O sur l'apprentissage; en vigueur dès le 1. 1. 1998
 29.10.1997 O
 ROB 97–103; en vigueur dès le 1. 1. 1998
+
 26.11.1997 O
 ROB 98–2; en vigueur dès le 1. 2. 1998
 21.1.1998 O
 ROB 98–7; en vigueur dès le 1. 4. 1998
 1.4.1998 O
 ROB 98–20; en vigueur dès le 1. 7. 1998
-
 17.6.1998 O
 ROB 98–44 (art.25); O concernant la recherche expérimentale sur l'homme; en vigueur dès le 1. 9. 1998
 24.6.1998 O
@@ -10375,13 +10379,13 @@ ROB 00–110 (art. 26); O cantonale sur l'assurance-maladie; en vigueur dès le 
 ROB 00–112 (art. 144); O sur la formation et l'orientation professionnelles; en vigueur dès le 1. 1. 2001
 25.10.2000 O
 ROB 00–114; en vigueur dès le 1. 1. 2001
+
 20.12.2000 O
 ROB 01–9; O sur l'adaptation de la législation aux nouvelles structures dans le domaine de compétence
 de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1. 2001
 24.1.2001 O
 ROB 01–16; en vigueur dès le 1. 2. 2001
 24.10.2001 O
-
 ROB 01–75; en vigueur dès le 1. 1. 2001, le 1. 8. 2001 et le 1. 1. 2002
 Dispositions transitoires
 1. La réglementation en vigueur jusqu'au 31 décembre 2001 reste applicable aux participants au
@@ -10429,12 +10433,12 @@ ROB 03–40; en vigueur dès le 1. 8. 2003
 25.6.2003 O
 ROB 03–68 (art. 31); O sur la formation et l'obtention du diplôme de conseiller ou de conseillère
 d'éducation — psychologue scolaire; en vigueur dès le 1. 8. 2003
+
 25.6.2003 O
 ROB 03–70 (II.); O sur les communes (OCo); en vigueur dès le 1. 9. 2003
 6.8.2003 O
 ROB 03–79 (II.); O sur les Archives de l'Etat de Berne; en vigueur dès le 1. 1. 2004
 17.9.2003 O
-
 ROB 03–88; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
@@ -10483,12 +10487,12 @@ relatives aux immeubles selon chiffre 2.6 sera exigible le 1er novembre 2005. En
 l'émolument annuel sera dû.
 19.10.2005 O
 ROB 05–120; en vigueur dès le 1. 1. 2006
+
 26.10.2005 O
 ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
 de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 9.11.2005 O
 ROB 05–136 (art. 151); O sur la formation professionnelle, la formation continue et l'orientation
-
 professionnelle (OFOP); en vigueur dès le 1. 1. 2006
 1.3.2006 O
 ROB 06–36 (art. 20); O sur la procédure de naturalisation et d'admission au droit de cité (O sur la
@@ -10537,12 +10541,12 @@ ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en 
 22.10.2008 O
 ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
 29.10.2008 O
+
 ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
 29.10.2008 O
 ROB 08–125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
 de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 26.11.2008 O
-
 ROB 09–2; en vigueur dès le 1. 2. 2009
 21.1.2009 O
 ROB 09–19 (art. 41); O cantonale sur la protection des animaux (OCPA); en vigueur dès le 1. 4. 2009
@@ -10590,12 +10594,12 @@ tribunaux; en vigueur dès le 1. 1. 2011
 24.11.2010 O
 ROB 10–104; en vigueur dès le 1. 2. 2011
 15.12.2010 O
+
 ROB 11–5 (II.); O sur la viticulture (OVit); en vigueur dès le 1. 3. 2011
 4.5.2011 O
 ROB 11–44; en vigueur dès le 1. 8. 2011
 29.6.2011 O
 ROB 11–63 (II.); O sur la production et la commercialisation dans l'agriculture (OPCA); en vigueur dès le
-
 1. 8. 2011
 21.9.2011 O
 ROB 11–111 (art. 17); O cantonale sur les médicaments vétérinaires (OCMédV); en vigueur dès le 1. 1.
@@ -10629,3 +10633,5 @@ ROB 12–86 (II.); O concernant le système d'information sur les données relat
 GRUDIS); en vigueur dès le 1. 1. 2013
 24.10.2012 O
 ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
+5.12.2012 O
+ROB 13–7 (art. 10); O sur l'exercice de la prostitution (OEP); en vigueur dès le 1. 4. 2013
