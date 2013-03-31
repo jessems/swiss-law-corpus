@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/38178/de"
+version: "2013-04-01"
+source: "https://www.lexfind.ch/tolv/38180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "pdf"
 ---
 
 II A/6/2
 Personalverordnung
-Vom 12. Dezember 2006 (Stand 1. Januar 2013)
+Vom 12. Dezember 2006 (Stand 1. April 2013)
 
 Der Regierungsrat,
 gestützt auf die Artikel 10, 19, 20, 24, 29 und 56 des Personalgesetzes vom
@@ -39,13 +39,12 @@ Sozialpartnerschaft, Mitsprache
 1
 
 Der Regierungsrat pflegt eine Sozialpartnerschaft.
+2
 Die Vorgesetzten beziehen die Mitarbeiterinnen und Mitarbeiter in die Gestaltung der eigenen Tätigkeit und des Arbeitsplatzes ein.
 3
 Die Mitarbeiterinnen und Mitarbeiter haben ein Mitspracherecht in den sie
 betreffenden Personalangelegenheiten. Sie nehmen dieses Recht durch die
 Personalverbände oder durch die Personalvertretung wahr.
-2
-
 Art. 3
 
 Personalvertretung
@@ -175,7 +174,6 @@ Anstellungsinstanzen
 1
 
 …… *
-2
 Der Landrat wählt die Staatsanwälte und die Jugendanwälte sowie den
 Leiter der Finanzkontrolle. Er bezeichnet den Ersten Staatsanwalt. *
 3
@@ -190,6 +188,7 @@ gesteuerten Verwaltungseinheiten sind für die Anstellung ihres Personals
 zuständig.
 5
 Die Verwaltungskommission der Gerichte wählt das Gerichtspersonal.
+2
 
 3
 
@@ -256,12 +255,13 @@ Arbeitszeit
 1
 
 Die wöchentliche Normalarbeitszeit beträgt 42 Stunden.
-2
 Soweit die Vorschriften des Arbeitszeitreglements 1) nicht angewendet werden oder aus betrieblichen Gründen keine besonderen Vorschriften zu beachten sind, gelten die folgenden Arbeitszeiten:
 a.
 Montag bis Donnerstag: 7.15–11.45 Uhr und 13.30–17.30 Uhr
 b.
 Freitag: 7.15–11.45 Uhr und 13.30–17.00 Uhr
+2
+
 1)
 
 4
@@ -308,16 +308,27 @@ Soweit die Vorschriften des Arbeitszeitreglements zu beachten sind, werden gelei
 4. Zusätzliche Entschädigungen, Spesen
 Art. 16 *
 
-Grundsatz
+……
 
-1
+Art. 17 *
 
-Bei dienstlichen Verrichtungen haben Mitarbeiterinnen und Mitarbeiter Anspruch auf Entschädigung der effektiven Reise-, Verpflegungs- und Übernachtungsspesen sowie auf Ersatz weiterer geschäftlich begründeter Auslagen. Für weitere geschäftlich begründete Auslagen (Geschenke bei Stellenantritt und bei Pensionierung) steht den Departementsvorstehern (inkl. Ratsschreiber und Obergerichtspräsident) ein jährlich zu budgetierender Betrag
-(übriger Personalaufwand) zur Verfügung.
-2
-Auslagen mit überwiegend nicht dienstlichem Charakter, wie Kosten für
-Geschenke (z. B. Geburtstag, Hochzeit, Niederkunft), Pausenverpflegung
-(z.B. Kaffee) und dergleichen, können nicht geltend gemacht werden.
+……
+
+Art. 18 *
+
+……
+
+Art. 19 *
+
+……
+
+Art. 20 *
+
+……
+
+Art. 21 *
+
+……
 
 1)
 
@@ -326,77 +337,19 @@ GS II C/2/1, ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
 5
 
 II A/6/2
-3
-
-Auslagen müssen grundsätzlich nachgewiesen werden; eine Vergütung
-kann nur geltend gemacht werden, wenn Kosten angefallen sind.
-Art. 17
-
-Verpflegungspauschale
-
-1
-
-Für jede auswärts eingenommene Hauptmahlzeit (Mittag- und/oder
-Nachtessen) kann eine Verpflegungspauschale von 25 Franken geltend gemacht werden.
-Art. 18
-
-Reiseentschädigung
-
-1
-
-Für Reisen werden die Fahrspesen für die Bahn 2. Klasse vergütet.
-2
-Kadermitarbeiterinnen und -mitarbeiter (Hauptabteilungs-/Abteilungsleiter)
-werden die Fahrspesen für die Bahn 1. Klasse vergütet; dies gilt auch bei
-Begleitung von Personen, die 1. Klasse reisen.
-3
-Es ist ein Halbtax-Abonnement zu lösen, wenn damit die gesamten Reiseentschädigungen reduziert werden können.
-4
-Ist die Reise mit den öffentlichen Verkehrsmitteln sehr umständlich oder
-reisen mehrere Personen zusammen, werden bei Benützung eines privaten
-Motorfahrzeugs 60 Rappen pro Kilometer vergütet.
-5
-Bei Benützung des privaten Motorfahrzeugs für berufliche Fahrten besteht
-eine Dienstfahrtenkasko.
-Art. 19
-
-Übernachtung
-
-1
-
-Für Übernachtungen inklusive Morgenessen werden die effektiven Auslagen vergütet, soweit sich diese in angemessenem Rahmen halten.
-Art. 20
-
-Auslandreise
-
-1
-
-Bei Reisen ins Ausland können die tatsächlichen Auslagen verrechnet werden, sofern nicht ein besonderer Tagesansatz festgelegt wird.
-Art. 21
-
-Spesenrechnung
-
-1
-
-Die Spesenrechnungen sind vierteljährlich auf einem besonderen Formular
-dem Personaldienst einzureichen.
-
 5. Arbeitsverhinderung, Lohnfortzahlung
 Art. 22
-1
 
 Arbeitsverhinderung
+
+1
 
 Krankheit, Unfall oder sonstige Arbeitsverhinderung ist der vorgesetzten
 Stelle zu melden. Bei Abwesenheit von mehr als drei Tagen infolge Krankheit, Unfalls oder Schwangerschaft ist der vorgesetzten Stelle unaufgefordert ein Arztzeugnis zuzustellen.
 2
 Das Arztzeugnis soll sich zur Ursache (Krankheit oder Unfall), zum Grad
 und zur voraussichtlichen Dauer der Arbeitsunfähigkeit äussern.
-6
-
-II A/6/2
 3
-
 Die vorgesetzte Stelle ist fortlaufend über die voraussichtliche Wiederaufnahme der Arbeit zu orientieren und über die definitive Arbeitsaufnahme in
 Kenntnis zu setzen. Sie sorgt dafür, dass die Meldekarte für den Erwerbser satz oder der Unfallschein an den Personaldienst weitergeleitet wird.
 4
@@ -420,10 +373,9 @@ Monats ausgerichtet.
 Bei wechselndem Beschäftigungsgrad ist für die Berechnung der in den
 letzten sechs Monaten bezogene Lohn massgebend.
 Art. 24
+1
 
 Lohnfortzahlung bei Mutterschaft
-
-1
 
 Bei Mutterschaft wird, sofern das Arbeitsverhältnis bei der Niederkunft
 noch besteht und solange es andauert, ab der Niederkunft folgender bezahlter Urlaub gewährt:
@@ -433,6 +385,10 @@ b.
 ab dem zweiten Dienstjahr 14 Wochen.
 2
 Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
+
+6
+
+II A/6/2
 Art. 25
 
 Lohnfortzahlung bei Militärdienst und anderweitigen Dienstpflichten
@@ -452,14 +408,11 @@ b.
 bei Beförderungsdiensten,
 2.
 bei zivilem Ersatzdienst,
-7
-
-II A/6/2
+3.
 bei gleichwertigen Einsätzen im Dienste der Allgemeinheit, insbesondere bei Rettungs- und Hilfsdiensten (auch im Ausland),
 während längstens vier Wochen pro Jahr.
 3
 Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
-3.
 
 6. Ferien, Urlaub und Feiertage
 Art. 26
@@ -491,7 +444,15 @@ Die Ferien sollen im Kalenderjahr, in dem sie anfallen, bezogen werden. Ist
 dies aus zwingenden Gründen nicht möglich, können sie im Einverständnis
 mit der vorgesetzten Stelle in den ersten drei Monaten des folgenden Jahres
 nachbezogen werden.
+1)
+
+Ab 2014: 25 Arbeitstage, vgl. SBE XII/5
+
+7
+
+II A/6/2
 4
+
 Ein späterer Nachbezug ist nur ausnahmsweise und mit Einwilligung der
 folgenden Instanzen möglich:
 a.
@@ -505,13 +466,6 @@ schwer verunfallen, können die Ferien nachbeziehen, sofern ein Arztzeugnis
 vorliegt.
 6
 Bei Feiertagen und arbeitsfreien Tagen erfolgt ein Unterbruch des Ferien bezugs.
-1)
-
-8
-
-Ab 2014: 25 Arbeitstage, vgl. SBE XII/5
-
-II A/6/2
 Art. 28
 
 Kürzung des Ferienanspruchs
@@ -534,10 +488,9 @@ Staatsdienst nicht mehr bezogen werden können. Endet das Arbeitsverhältnis inf
 2
 Der Ferienanspruch ist mit der Lohnzahlung bei Krankheit oder Unfall vollumfänglich abgegolten, wenn im Anschluss an die Lohnfortzahlung das Arbeitsverhältnis aus diesen Gründen endet.
 Art. 30
+1
 
 Bezahlter Urlaub
-
-1
 
 Den Mitarbeiterinnen und Mitarbeitern wird in den folgenden Fällen bezahlter Urlaub gewährt:
 a.
@@ -563,6 +516,9 @@ bis 10 Tage pro Jahr
 h.
 anerkannte Leiterkurse im Rahmen von «Jugend und Sport»: bis 5 Tage
 pro Jahr
+8
+
+II A/6/2
 i.
 militärische Rekrutierung:
 bis 3 Tage
@@ -575,10 +531,6 @@ zuständige Behörde die Gewährung eines weitergehenden bezahlten Urlaubs bewil
 3
 Die Gewährung eines weitergehenden bezahlten Urlaubs kann mit der Vereinbarung einer Verpflichtungsdauer gemäss Artikel 39 dieser Verordnung
 verbunden werden.
-
-9
-
-II A/6/2
 Art. 31
 
 Feiertage
@@ -613,22 +565,24 @@ Personalführung
 Die Vorgesetzten nehmen ihre Führungsaufgaben im Rahmen der Personalführung wahr. Sie besitzen das dienstliche und fachliche Weisungsrecht
 gegenüber ihren Mitarbeiterinnen und Mitarbeitern.
 Art. 34
-1
 
 Mitarbeitergespräch
+
+1
 
 Das Mitarbeitergespräch dient der Standortbestimmung, der Aufgabenerfüllung, der Vereinbarung der Ziele, der Förderung der Zusammenarbeit und
 der beruflichen Entwicklung sowie der Beurteilung von Leistung und Verhalten. Bei Führungskräften ist zusätzlich die Führungsfähigkeit zu beurteilen.
 2
 Ein Mitarbeitergespräch ist vor Beendigung der Probezeit und anschliessend vor jeder individuellen Lohnänderung oder mindestens ein Mal im Jahr
 zu führen.
-3
-Sind Mitarbeiterinnen und Mitarbeiter mit dem Gespräch oder mit einzelnen Aussagen zu den in Absatz 1 aufgeführten Punkten nicht einverstanden,
-können sie ein Gespräch mit der nächsthöheren vorgesetzten Stelle verlangen. Für ein Vermittlungsgespräch kann der Personaldienst beigezogen werden.
 
-10
+9
 
 II A/6/2
+3
+
+Sind Mitarbeiterinnen und Mitarbeiter mit dem Gespräch oder mit einzelnen Aussagen zu den in Absatz 1 aufgeführten Punkten nicht einverstanden,
+können sie ein Gespräch mit der nächsthöheren vorgesetzten Stelle verlangen. Für ein Vermittlungsgespräch kann der Personaldienst beigezogen werden.
 Art. 35
 
 Ungenügende Leistungen, unbefriedigendes Verhalten
@@ -660,10 +614,9 @@ beantragt wird.
 
 8. Aus- und Weiterbildung, Personalentwicklung
 Art. 37
+1
 
 Förderung der Aus- und Weiterbildung
-
-1
 
 Die Aus- und Weiterbildung der Mitarbeiterinnen und Mitarbeiter und des
 Lernpersonals wird gefördert.
@@ -677,6 +630,10 @@ bedarf der Bewilligung durch die vorgesetzte Stelle.
 Bei Besuch von Weiterbildungsveranstaltungen, die auch im Interesse des
 Arbeitgebers sind, wird die effektiv benötigte Zeit (im Maximum 8,4 Stunden
 pro Tag) als Arbeitszeit angerechnet.
+
+10
+
+II A/6/2
 Art. 38
 
 Kostenübernahme
@@ -689,15 +646,11 @@ a.
 Interessengrad 1: Weiterbildung im überwiegenden Interesse des Arbeitgebers;
 b.
 Interessengrad 2: Weiterbildung im beiderseitigen Interesse von Arbeitgeber und Mitarbeiterin oder Mitarbeiter;
-11
-
-II A/6/2
+c.
 Interessengrad 3: Weiterbildung im vorwiegenden oder ausschliesslich
 privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
 2
 Die Übernahme der Kosten wird nach folgendem Schema berechnet:
-c.
-
 Kosten
 Kurskosten
 Kosten für Reise,
@@ -748,9 +701,10 @@ Ausbildungsvereinbarung
 Entsteht eine Verpflichtungsdauer, sind die Einzelheiten der Weiterbildung,
 die Gewährung von Urlaub, die Kostenbeteilung sowie eine allfällige Rückzahlungspflicht in einer Ausbildungsvereinbarung zu regeln.
 Art. 41
-1
 
 Rückzahlungspflicht
+
+1
 
 Wird das Arbeitsverhältnis vor Ablauf der Verpflichtungsdauer seitens des
 Arbeitnehmers aufgelöst, besteht eine Rückzahlungspflicht.
@@ -758,16 +712,17 @@ Arbeitnehmers aufgelöst, besteht eine Rückzahlungspflicht.
 Der rückzahlbare Betrag entspricht den Leistungen des Arbeitgebers (ohne
 Lohnanteil für die entgangene Arbeitszeit) und wird unter Berücksichtigung
 der Verpflichtungsdauer anteilsmässig reduziert.
+11
+
+II A/6/2
 3
+
 Wird die Weiterbildungsveranstaltung abgebrochen oder nicht erfolgreich
 abgeschlossen, kann der Arbeitgeber die geleisteten Kosten zurückfordern,
 sofern keine stichhaltigen Gründe vorliegen.
 4
 Die Rückzahlung kann mit Lohnguthaben verrechnet werden.
 
-12
-
-II A/6/2
 9. Beendigung der Arbeitsverhältnisse
 Art. 42
 
@@ -803,10 +758,9 @@ Zwischenzeugnis verlangt werden.
 
 10. Übergangs- und Schlussbestimmungen
 Art. 45
+1
 
 Aufhebung bisherigen Rechts
-
-1
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 a.
@@ -821,12 +775,13 @@ das Reglement vom 21. Februar 1994 über die Entschädigung von
 Überstundenarbeit;
 e.
 das Reglement vom 14. November 1989 über die dienstliche Benützung privater Motorfahrzeuge;
-f.
-das Reglement vom 14. November 1989 über die Anstellungsbedingungen der von den Direktionsvorstehern direkt angestellten Mitarbeiter.
-
-13
+12
 
 II A/6/2
+f.
+
+das Reglement vom 14. November 1989 über die Anstellungsbedingungen der von den Direktionsvorstehern direkt angestellten Mitarbeiter.
+
 Art. 46
 1
 
@@ -834,7 +789,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-14
+13
 
 II A/6/2
 
@@ -929,7 +884,67 @@ geändert
 
 SBE XII/5
 
-15
+19.03.2013
+
+01.04.2013
+
+Art. 16
+
+aufgehoben
+
+SBE 2013 10
+
+19.03.2013
+
+01.04.2013
+
+Art. 17
+
+aufgehoben
+
+SBE 2013 10
+
+19.03.2013
+
+01.04.2013
+
+Art. 18
+
+aufgehoben
+
+SBE 2013 10
+
+19.03.2013
+
+01.04.2013
+
+Art. 19
+
+aufgehoben
+
+SBE 2013 10
+
+19.03.2013
+
+01.04.2013
+
+Art. 20
+
+aufgehoben
+
+SBE 2013 10
+
+19.03.2013
+
+01.04.2013
+
+Art. 21
+
+aufgehoben
+
+SBE 2013 10
+
+14
 
 II A/6/2
 
@@ -984,6 +999,66 @@ totalrevidiert
 
 SBE XI/7 469
 
+Art. 16
+
+19.03.2013
+
+01.04.2013
+
+aufgehoben
+
+SBE 2013 10
+
+Art. 17
+
+19.03.2013
+
+01.04.2013
+
+aufgehoben
+
+SBE 2013 10
+
+Art. 18
+
+19.03.2013
+
+01.04.2013
+
+aufgehoben
+
+SBE 2013 10
+
+Art. 19
+
+19.03.2013
+
+01.04.2013
+
+aufgehoben
+
+SBE 2013 10
+
+Art. 20
+
+19.03.2013
+
+01.04.2013
+
+aufgehoben
+
+SBE 2013 10
+
+Art. 21
+
+19.03.2013
+
+01.04.2013
+
+aufgehoben
+
+SBE 2013 10
+
 Art. 26 Abs. 1, b.
 
 28.08.2012
@@ -1024,4 +1099,4 @@ geändert
 
 SBE XII/5
 
-16
+15
