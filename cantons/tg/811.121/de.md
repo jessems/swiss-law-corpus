@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.121"
 title: "Verordnung des Regierungsrates über Berufe des Gesundheitswesens"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/811.121/versions/599/show_as_json"
+version: "2013-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/811.121/versions/648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über Berufe des Gesundheitswesens
 
-vom 17.08.2004 (Stand 01.01.2013)
+vom 17.08.2004 (Stand 01.04.2013)
 
 # 1. Gemeinsame Bestimmungen
 
@@ -436,12 +436,7 @@ vom 17.08.2004 (Stand 01.01.2013)
 
 ###### § 58 Fachkenntnisse
 
-<sup>1</sup> Der Psychotherapeut oder die Psychotherapeutin hat sich auszuweisen über:
-
-- 1. einen Studienabschluss in Psychologie als Hauptfach oder in einer entsprechenden Fächerverbindung;
-- 2. ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
-- 3. eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände erfassende Weiterbildung in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen und Erwachsenen;
-- 4. eine Ausbildung zum Psychotherapeuten oder zur Psychotherapeutin, die auf einer wissenschaftlich anerkannten Psychotherapiemethode beruht, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Die Ausbildung hat die vertiefte Anwendung der gewählten Methoden auf die eigene Person sowie auf andere Personen unter fachlicher Kontrolle zu umfassen.
+<sup>1</sup> Eine Bewilligung als Psychotherapeut oder Psychotherapeutin erhält, wer die in den Bestimmungen des Bundesgesetzes über die Psychologieberufe[^7] genannten Voraussetzungen erfüllt. \*
 
 ###### § 59 Besondere Berufsausübungsbestimmungen
 
@@ -451,13 +446,7 @@ vom 17.08.2004 (Stand 01.01.2013)
 
 <sup>3</sup> Der Psychotherapeut oder die Psychotherapeutin ist nicht berechtigt, Heilmittel zu verordnen oder abzugeben.
 
-###### § 60 Fachkommission
-
-<sup>1</sup> Gesuche um Erteilung einer Berufsausübungsbewilligung werden einer Fachkommission zur Begutachtung unterbreitet.
-
-<sup>2</sup> Die Fachkommission besteht aus mindestens drei Mitgliedern und wird vom Departement ernannt. Es gehören ihr mindestens ein Vertreter oder eine Vertreterin des Departements und je ein Spezialarzt oder eine Spezialärztin für Psychiatrie und Psychotherapie sowie ein Psychotherapeut oder eine Psychotherapeutin an.
-
-<sup>3</sup> Die Fachkommission nimmt zu Fragen der Berufsausübung der Psychotherapeuten und Psychotherapeutinnen Stellung.
+###### § 60 \* …
 
 ## 2.16. Rettungssanitäter, Rettungssanitäterin
 
@@ -535,7 +524,7 @@ vom 17.08.2004 (Stand 01.01.2013)
 
 <sup>1</sup> Bestehende Rettungsdienste ohne Anerkennung des Interverbandes für Rettungswesen haben dem Departement die nachträglich eingeholte Anerkennung innert zwölf Monaten nach Inkrafttreten dieser Verordnung einzureichen.
 
-###### § 70 ...[^7]
+###### § 70 ...[^8]
 
 ###### § 71 Inkrafttreten
 
@@ -583,6 +572,12 @@ ABl. 34/2004
 | § 49 Abs. 1, 1. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
 | § 49 Abs. 1, 2. | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
 | § 51 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 58 Abs. 1 | 23.04.2013 | 01.04.2013 | geändert | 17/2013 |
+| § 58 Abs. 1, 1. | 23.04.2013 | 01.04.2013 | aufgehoben | 17/2013 |
+| § 58 Abs. 1, 2. | 23.04.2013 | 01.04.2013 | aufgehoben | 17/2013 |
+| § 58 Abs. 1, 3. | 23.04.2013 | 01.04.2013 | aufgehoben | 17/2013 |
+| § 58 Abs. 1, 4. | 23.04.2013 | 01.04.2013 | aufgehoben | 17/2013 |
+| § 60 | 23.04.2013 | 01.04.2013 | aufgehoben | 17/2013 |
 | § 64 | 15.09.2009 | 01.10.2009 | geändert | 38/2009 |
 | § 64 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
 | § 64 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | 50/2012 |
@@ -599,4 +594,5 @@ ABl. 34/2004
 [^4]: SR 832.112.31
 [^5]: SR 832.102
 [^6]: SR 832.102
-[^7]: Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite 2395.
+[^7]: SR 935.81
+[^8]: Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite 2395.
