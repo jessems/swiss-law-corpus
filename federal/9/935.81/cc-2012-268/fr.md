@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Loi fédérale du 18 mars 2011 sur les professions relevant du domaine de la psychologie (Loi sur les professions de la psychologie, LPsy)"
 short: "LPsy"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20120501-fr-pdf-a.pdf"
+version: "2013-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la psychologie*
 935.81
 
 (Loi sur les professions de la psychologie, LPsy)
-du 18 mars 2011 (Etat le 1er mai 2012)
+du 18 mars 2011 (Etat le 1er avril 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 97, al. 1, de la Constitution1,
@@ -105,10 +105,11 @@ Art. 3
 
 Reconnaissance de diplômes étrangers
 
-1 Un diplôme en psychologie étranger est reconnu si son équivalence avec un diplô-
+1 Un
 
-me d’une haute école suisse reconnu en vertu de la présente loi est établie selon l’un
-des critères suivants:
+diplôme en psychologie étranger est reconnu si son équivalence avec un
+diplôme d’une haute école suisse reconnu en vertu de la présente loi est établie selon
+l’un des critères suivants:
 a.
 
 elle est prévue dans un traité sur la reconnaissance réciproque conclu avec
@@ -172,8 +173,9 @@ utiliser les dernières connaissances, méthodes et techniques scientifiques;
 
 b.
 
-réfléchir avec méthode à l’activité professionnelle et aux effets qu’elle engendre, notamment sur la base des connaissances appropriées concernant les
-conditions spécifiques, les limites professionnelles et les sources d’erreur
+réfléchir avec méthode à l’activité professionnelle et aux effets qu’elle
+engendre, notamment sur la base des connaissances appropriées concernant
+les conditions spécifiques, les limites professionnelles et les sources d’erreur
 d’ordre méthodologique;
 
 c.
@@ -816,111 +818,9 @@ Services
 
 Section 3
 
-Registre
+...
 
-Art. 38
-
-Compétence
-
-Le DFI tient un registre dans lequel figurent:
-a.
-
-les titulaires d’un titre postgrade fédéral ou d’un titre postgrade étranger reconnu;
-
-b.
-
-les titulaires d’une autorisation d’exercer la psychothérapie à titre d’activité
-économique privée;
-
-c.
-
-les personnes qui ont déclaré leur activité conformément à l’art. 23.
-
-Art. 39
-
-Buts
-
-1 Les buts du registre sont les suivants:
-
-a.
-
-information et protection des patients et des clients;
-
-b.
-
-assurance qualité;
-
-c.
-
-établissement de statistiques;
-
-d.
-
-information de services étrangers.
-
-2 Le registre vise par ailleurs à simplifier les procédures nécessaires à l’octroi des
-
-autorisations de pratiquer.
-Art. 40
-
-Contenu
-
-1 Le registre contient les données nécessaires à la poursuite des buts fixés. Les
-
-données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la
-protection des données6 en font partie.
-2 Le Conseil fédéral édicte des dispositions sur les données personnelles contenues
-
-dans le registre et sur les modalités de leur traitement.
-Art. 41
-
-Obligation d’annoncer
-
-1 Les autorités cantonales compétentes annoncent sans retard au DFI tout octroi ou
-
-refus d’une autorisation d’exercer la psychothérapie à titre d’activité économique
-privée ainsi que toute modification de l’autorisation, notamment toute restriction à
-l’exercice de la profession et toute mesure disciplinaire.
-2 Les organisations responsables d’une filière de formation postgrade annoncent tout
-
-octroi d’un titre postgrade fédéral.
-
-6
-
-12
-
-RS 235.1
-
-Loi sur les professions de la psychologie
-
-Art. 42
-
-935.81
-
-Communication de données
-
-1 Les données contenues dans le registre peuvent être consultées en ligne.
-2 Les données du registre sont publiques, à l’exception des données relatives aux
-
-mesures disciplinaires et aux restrictions levées ainsi qu’aux motifs du retrait ou du
-refus de l’autorisation visés à l’art. 26, qui ne peuvent être consultées que par les
-autorités chargées de l’octroi des autorisations de pratiquer.
-Art. 43
-
-Radiation et élimination d’inscriptions
-
-1 Les restrictions sont éliminées du registre cinq ans après leur levée.
-2 Les avertissements, blâmes et amendes sont éliminées du registre cinq ans après le
-
-prononcé de la mesure disciplinaire concernée.
-3 L’inscription dans le registre d’une interdiction temporaire de pratiquer est com-
-
-plétée, dix ans après la levée de la mesure disciplinaire en question, par la mention
-«radié».
-4 Toutes les inscriptions relatives à une personne sont éliminées du registre dès que
-
-celle-ci atteint l’âge de 80 ans ou qu’une autorité annonce son décès. Les données
-peuvent ensuite être utilisées à des fins statistiques sous une forme anonyme.
+Art. 38 à 43
 
 Chapitre 7
 
@@ -933,7 +833,7 @@ Voies de droit
 1 Pour autant qu’elles ne soient pas des autorités cantonales, les organisations res-
 
 ponsables des filières de formation postgrade accréditées, se conformant à la loi
-fédérale du 20 décembre 1968 sur la procédure administrative7, prennent des décisions portant sur les points suivants:
+fédérale du 20 décembre 1968 sur la procédure administrative6, prennent des décisions portant sur les points suivants:
 a.
 
 la validation d’acquis et de périodes de formation postgrade;
@@ -960,17 +860,6 @@ Usurpation de titres et de dénominations
 
 dans des annonces de quelque nature que ce soit ou dans tout autre document destiné
 à ses relations d’affaires usurpe un titre ou une dénomination comme suit:
-
-7
-
-RS 172.021
-
-13
-
-935.81
-
-Services
-
 a.
 
 se dit psychologue ou utilise une autre dénomination faisant croire à tort
@@ -997,7 +886,18 @@ Art. 46
 Surveillance
 
 Le Conseil fédéral surveille l’exécution de la présente loi.
+
+6
+
+12
+
+RS 172.021
+
+Loi sur les professions de la psychologie
+
 Art. 47
+
+935.81
 
 Exécution
 
@@ -1006,7 +906,8 @@ Art. 48
 
 Modification du droit en vigueur
 
-...8
+Les actes mentionnés ci-après sont modifiés comme suit:
+…7
 Art. 49
 
 Dispositions transitoires
@@ -1031,36 +932,27 @@ présente loi conservent leur validité dans le canton en question.
 d’autorisation, en vertu du droit cantonal, pour exercer la psychothérapie à titre
 d’activité économique privée sous leur propre responsabilité professionelle devront
 être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en vigueur de la présente loi.
-
-8
-
-14
-
-Les mod. peuvent être consultées au RO 2012 1929.
-
-Loi sur les professions de la psychologie
-
 Art. 50
-
-935.81
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur:9
+Date de l’entrée en vigueur:8 1er avril 2013
 Art. 36 et 37: 1er mai 2012.
-Les autres dispositions entrent en vigueur ultérieurement.
+Art. 38 à 43 entrent en vigueur ultérieurement.
 
-9
+7
+8
 
-ACF du 18.04.2012
+Les mod. peuvent être consultées au RO 2012 1929.
+O du 15 mars 2013 (RO 2013 915)
 
-15
+13
 
 935.81
 
-16
+14
 
 Services
