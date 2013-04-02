@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Ordonnance de l'OFAG du 12 janvier 2000 sur la fixation des périodes et des délais ainsi que sur l'autorisation de parties de contingent tarifaire de légumes frais, de fruits frais et de fleurs coupées fraîches (Ordonnance sur l'autorisation des importations relative à l'OIELFP)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20120101-fr-pdf-a.pdf"
+version: "2013-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20130403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20130403-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -46,7 +46,7 @@ Autorisation de parties de contingent tarifaire
 let. b, OIELFP, est fixée dans l’annexe 2.
 2 L’autorisation de parties de contingent tarifaire aux termes de l’art. 12, al. 3, et le
 
-barème d’attribution visé à l’art. 14, let. b, OIELFP sont fixés dans l’annexe 3.4
+barème d’attribution visé à l’art. 14, al. 4, let. b, OIELFP sont fixés dans l’annexe 3.4
 
 RO 2000 394
 1
