@@ -4,8 +4,8 @@ sr: "0.810.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/136"
 title: "Protocollo aggiuntivo del 24 gennaio 2002 alla Convenzione sui diritti dell'uomo e la biomedicina, relativo al trapianto di organi e di tessuti di origine umana"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20100301-it-pdf-a.pdf"
+version: "2013-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20130403/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20130403-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall'Assemblea federale il 12 giugno 20092
 Strumento di ratifica depositato dalla Svizzera il 10 novembre 2009
 Entrato in vigore per la Svizzera il 1° marzo 2010
 
-(Stato 1° marzo 2010)
+(Stato 3 aprile 2013)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa,
@@ -499,7 +499,7 @@ Stato invitato ad aderire alla Convenzione e alla Comunità europea.
 
 Medicina e dignità dell'essere umano
 
-Campo d'applicazione il 3 febbraio 2010
+Campo d’applicazione il 3 aprile 20134
 Stati partecipanti
 
 Ratifica
@@ -512,6 +512,7 @@ Georgia
 Islanda
 Macedonia
 Moldova
+Montenegro
 Slovenia
 Svizzera*
 Ungheria
@@ -524,6 +525,7 @@ Ungheria
 12 ottobre
 3 settembre
 5 febbraio
+19 marzo
 19 gennaio
 10 novembre
 30 novembre
@@ -540,6 +542,7 @@ Entrata in vigore
 2004
 2009
 2008
+2010
 2006
 2009
 2006
@@ -552,6 +555,7 @@ Entrata in vigore
 1° maggio
 1° gennaio
 1° giugno
+1° luglio
 1° maggio
 1° marzo
 1° marzo
@@ -564,6 +568,7 @@ Entrata in vigore
 2006
 2010
 2008
+2010
 2006
 2010
 2007
@@ -571,9 +576,9 @@ Entrata in vigore
 Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
-Svizzera4
+Svizzera5
 Riserve concernenti gli articoli 9, 10 e 14 del Protocollo aggiuntivo:
-1. L’articolo 9 si applica con riserva dell'articolo 12 della legge dell'8 ottobre 20045
+1. L’articolo 9 si applica con riserva dell'articolo 12 della legge dell'8 ottobre 20046
 sui trapianti, il quale non prevede il principio della sussidiarietà del donatore
 vivente.
 2. L’articolo 10 si applica con riserva dell'articolo 12 della legge dell'8 ottobre 2004
@@ -583,9 +588,14 @@ organismo indipendente.
 o un figlio del donatore.
 
 4
+
 5
+6
 
 10
 
+Completa quello in RU 2010 867 e 2013 1087.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 Art. 1 cpv. 3 del DF del 12 giu. 2009 (RU 2010 863).
 RS 810.21
