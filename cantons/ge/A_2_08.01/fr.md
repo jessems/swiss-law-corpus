@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2013-03-20"
-source: "https://www.lexfind.ch/tolv/179972/fr"
+version: "2013-04-03"
+source: "https://www.lexfind.ch/tolv/179973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -356,6 +356,35 @@ Art. 22 Mesures de substitution (art. 50, al. 3, de la loi)
 Le délai de mise en demeure après lequel le Conseil d’Etat, après préavis du préposé cantonal, peut prescrire des mesures de substitution est adapté à l’ampleur des lacunes à
 combler, à la taille de l’institution concernée et à la complexité du processus décisionnel interne nécessaire à la prise de prescriptions autonomes appropriées; il n’excède en principe
 pas une année.
+Art. 22A(3) Modalités de l'élection du préposé (art. 53, al. 2, de la loi)
+Appel à candidatures
+
+1 La chancellerie d’Etat fait paraître durant l'année qui précède l'échéance du mandat électif du préposé cantonal et de son suppléant un appel à candidatures en vue de repourvoir ces
+postes. Le délai de postulation est au moins d'un mois.
+2 L'appel à candidatures est diffusé simultanément dans le bulletin des places vacantes de l'Etat de Genève, dans la Feuille d'avis officielle et dans la presse. La chancellerie d’Etat
+peut prolonger ou renouveler l'appel à candidatures par toute voie utile si aucune candidature ne répondant aux exigences légales ne lui parvient dans le délai prescrit.
+3 Les titulaires des postes en fonction sont en parallèle interpellés formellement par écrit par le Conseil d'Etat sur leur souhait d'être candidat ou non à leur réélection et invités à postuler
+formellement à ces fins dans le même délai que celui prévu par l'appel à candidatures et selon les mêmes modalités.
+Comité de sélection
+
+4 Avant l'échéance du délai de postulation, le Conseil d'Etat désigne un comité de sélection ad hoc composé de 4 personnes, dont 2 nommées sur proposition du bureau du Grand
+Conseil.
+5 La chancellerie d’Etat procède à une première sélection des dossiers et soumet l'intégralité de ceux-ci ainsi que ses propositions d'auditions au comité de sélection.
+6 Le comité de sélection délibère sur les candidats à auditionner et délègue 2 de ses membres pour les auditions. Il peut procéder à plusieurs auditions successives et solliciter des
+candidats tout éclaircissement complémentaire ainsi que la production de toute pièce utile.
+7 A l'issue des auditions, le comité de sélection dresse un tableau récapitulatif de l'ensemble des candidatures répondant aux exigences légales et parvenues dans les délais; après en
+avoir délibéré, il dresse une liste des dossiers pour lesquels une audition a eu lieu, puis procède pour chaque poste à un classement des candidatures en lice en indiquant les critères
+pertinents retenus par le comité de sélection. En cas de divergence, le comité de sélection vote. Le classement est arrêté à la majorité.
+8 Sur la base du classement opéré en application de l'alinéa 7, le comité de sélection écrit au moins 6 mois avant l'échéance au Conseil d'Etat en lui recommandant une candidature
+pour chacun des 2 postes au concours et en lui fournissant le tableau récapitulatif des candidatures retenues pour le classement final ainsi que leurs dossiers.
+Proposition de candidats au Grand Conseil
+
+9 Le Conseil d'Etat arrête, après en avoir délibéré, son choix quant aux personnes à proposer au Grand Conseil pour l'élection aux postes de préposé titulaire et de suppléant en
+retenant une seule candidature pour chacun des postes.
+10 Il communique sa proposition à la présidence du Grand Conseil au moins 5 mois avant l'échéance du mandat à repourvoir.
+11 Le Grand Conseil procède à l'élection du préposé et de son suppléant au moins 3 mois avant l'échéance du mandat à repourvoir.
+12 L'absence d'élection dans le délai prescrit à l'alinéa 11 pour l'un ou l'autre poste à repourvoir n'a pas pour effet de prolonger d'office la fin du mandat électif correspondant en cours
+ni de retarder d'autant le début du nouveau.
 Art. 23 Compétences du préposé cantonal (art. 56 de la loi)
 Renseignement au public
 
@@ -385,6 +414,7 @@ Remise de copies de documents (art. 28, al. 7, de la loi)
 a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F
 supplémentaire par page à partir de la 21e page;
 b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demiheure supplémentaire;
+
 c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
@@ -414,9 +444,13 @@ b) le règlement relatif aux taxes perçues par l'office cantonal de la populati
 Art. 26 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 27 Dispositions transitoires
-
 1 Les départements disposent d’un délai de 6 mois pour la mise en œuvre des articles 3, alinéas 3 à 5, 4, alinéas 1 et 2, 5, 12, 13, alinéa 3, 14, alinéa 3, du présent règlement.
 2 Les statistiques qui doivent être tenues en vertu de l’article 16, alinéas 10 à 12, ne portent que sur la période postérieure à l’entrée en vigueur du présent règlement.
+Modifications du 27 mars 2013
+
+3 Les délais de 6 mois, 5 mois et 3 mois prévus aux alinéas 8, 10 et 11 de l'article 22A sont réduits à respectivement 4 mois, 3 mois et 1 mois pour l'élection devant survenir en 2013.
+
+(3)
 
 RSG
 
@@ -437,10 +471,13 @@ données personnelles
 
 03.09.2012
 13.03.2013
+27.03.2013
 
 03.09.2012
 20.03.2013
+03.04.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
 2. n.t. : 16/5, 16/7, 16/11
+3. n. : 22A, 27/3
