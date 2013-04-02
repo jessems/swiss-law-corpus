@@ -4,8 +4,8 @@ sr: "0.810.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/136"
 title: "Zusatzprotokoll vom 24. Januar 2002 über die Transplantation menschlicher Organe und Gewebe zum Übereinkommen über Menschenrechte und Biomedizin"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20100301-de-pdf-a.pdf"
+version: "2013-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20130403/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20130403-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 10. November 2009
 In Kraft getreten für die Schweiz am 1. März 2010
 
-(Stand am 1. März 2010)
+(Stand am 3. April 2013)
 
 Präambel
 Die Mitgliedstaaten des Europarats,
@@ -507,7 +507,7 @@ eingeladenen Staaten und der Europäischen Gemeinschaft beglaubigte Abschriften.
 
 Transplantation menschlicher Organe und Gewebe. Zusatzprot.
 
-Geltungsbereich am 3. Februar 2010
+Geltungsbereich am 3. April 20134
 Vertragsstaaten
 
 Ratifikation
@@ -522,6 +522,7 @@ Island
 Kroatien
 Mazedonien
 Moldau
+Montenegro
 Schweiz*
 Slowenien
 Ungarn
@@ -537,6 +538,8 @@ Ungarn
 3. September 2009
 5. Februar
 2008
+19. März
+2010
 10. November 2009
 19. Januar
 2006
@@ -550,6 +553,7 @@ Ungarn
 1. Mai
 1. Januar
 1. Juni
+1. Juli
 1. März
 1. Mai
 1. März
@@ -565,15 +569,16 @@ Ungarn
 2010
 2008
 2010
+2010
 2006
 2007
 
 Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärungen
-Schweiz4
+Schweiz5
 Vorbehalte zu den Artikeln 9, 10 und 14 des Zusatzprotokolls:
-1. Die Anwendung von Artikel 9 erfolgt unter Vorbehalt von Artikel 12 des Transplantationsgesetzes vom 8. Oktober 20045, der das Prinzip der Subsidiarität der
+1. Die Anwendung von Artikel 9 erfolgt unter Vorbehalt von Artikel 12 des Transplantationsgesetzes vom 8. Oktober 20046, der das Prinzip der Subsidiarität der
 Lebendspende nicht vorsieht.
 2. Die Anwendung von Artikel 10 erfolgt unter Vorbehalt von Artikel 12 des Transplantationsgesetzes vom 8. Oktober 2004, der das Erfordernis der engen persönlichen Beziehung zwischen Spenderin oder Spender und Empfängerin oder Empfänger oder, falls keine solche Beziehung vorliegt, der Zustimmung einer unabhängigen
 Instanz nicht vorsieht.
@@ -583,7 +588,10 @@ der die Entnahme regenerierbarer Gewebe oder Zellen ausnahmsweise auch zugunsten
 
 4
 5
+6
 
+AS 2010 867, 2013 1087. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 Art. 1 Abs. 1 des BB vom 12. Juni 2009 (AS 2010 863).
 SR 810.21
 

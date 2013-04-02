@@ -4,8 +4,8 @@ sr: "0.810.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/136"
 title: "Protocole additionnel du 24 janvier 2002 à la Convention sur les Droits de l'Homme et la biomédecine relatif à la transplantation d'organes et de tissus d'origine humaine"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20100301-fr-pdf-a.pdf"
+version: "2013-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20130403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20130403-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20091
 Instrument de ratification déposé par la Suisse le 10 novembre 2009
 Entré en vigueur pour la Suisse le 1er mars 2010
 
-(Etat le 1er mars 2010)
+(Etat le 3 avril 2013)
 
 Préambule
 Les Etats membres du Conseil de l’Europe,
@@ -531,7 +531,7 @@ non membres qui ont participé à l’élaboration du présent Protocole, à tou
 
 Transplantation d’organes et de tissus d’origine humaine. Prot. add.
 
-Champ d’application le 3 février 2010
+Champ d’application le 3 avril 20133
 Etats parties
 
 Ratification
@@ -545,6 +545,7 @@ Hongrie
 Islande
 Macédoine
 Moldova
+Monténégro
 Slovénie
 Suisse*
 
@@ -557,6 +558,7 @@ Suisse*
 12 octobre
 3 septembre
 5 février
+19 mars
 19 janvier
 10 novembre
 
@@ -573,6 +575,7 @@ Entrée en vigueur
 2004
 2009
 2008
+2010
 2006
 2009
 
@@ -585,6 +588,7 @@ Entrée en vigueur
 1er mai
 1er janvier
 1er juin
+1er juillet
 1er mai
 1er mars
 
@@ -597,16 +601,17 @@ Entrée en vigueur
 2006
 2010
 2008
+2010
 2006
 2010
 
 Réserves et déclarations, voir ci-après.
 
 Réserve et déclarations
-Suisse3
+Suisse4
 Réserves portant sur les art. 9, 10 et 14 du Protocole additionnel:
 1. L’art. 9 s’applique sous réserve de l’art. 12 de la loi du 8 octobre 2004 sur la
-transplantation4, lequel ne prévoit pas le principe de la subsidiarité du donneur
+transplantation5, lequel ne prévoit pas le principe de la subsidiarité du donneur
 vivant.
 2. L’art. 10 s’applique sous réserve de l’art. 12 de la loi du 8 octobre 2004 sur la
 transplantation, lequel ne prévoit pas l’exigence d’une relation personnelle étroite
@@ -617,8 +622,13 @@ d’une instance indépendante.
 est le père, la mère ou un enfant du donneur.
 
 3
-4
 
+4
+5
+
+RO 2010 867, 2013 1087.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 Art. 1 al. 3 de l’AF du 12 juin 2009 (RO 2010 863).
 RS 810.21
 
