@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/21242/de"
+version: "2013-04-05"
+source: "https://www.lexfind.ch/tolv/21244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4845"
 format: "pdf"
 ---
@@ -289,6 +289,9 @@ Nr.
 179
 181
 
+199
+201
+
 1)
 
 Seite
@@ -321,6 +324,13 @@ Beschluss des Gemeinderates betreffend Erlass des Bebauungsplans Liegenschaften 
 Vom 17. April 2007 ...............................................................
 Beschluss des Einwohnerrats Riehen betreffend Bebauungsplan Bosenhaldenweg, Steingrubenweg.
 Vom 23. Mai 2007 .................................................................
+Beschluss des Einwohnerrates Riehen betreffend Areal
+an der S-Bahn-Haltestelle Niederholz.................................
+Beschluss des Einwohnerrats Riehen betreffend die
+Zonenänderung und den Bebauungsplan für die Parzelle
+RD 770 und 2095 am Kohlistieg, am Rüchligweg, an der
+Rauracherstrasse (Planfestsetzungsbeschluss)
+Vom 29. November 2012 ......................................................
 
 38
 
@@ -337,6 +347,9 @@ Vom 23. Mai 2007 ...............................................................
 51
 
 53
+57
+
+58
 
 Titel gekürzt.
 V
@@ -653,6 +666,7 @@ Rauracherstrasse .............................................................
 Kleinriehen-Promenade / Bäumlihofareal / Äussere
 Baselstrasse / Bäumlihofstrasse ......................................
 Kohlistieg / Bluttrainweg / Römerfeldstrasse / Schäferstrasse ...............................................................................
+Kohlistieg / Rüchligweg / Rauracherstrasse .....................
 Kornfeldstrasse / Tiefweg / Roggenstrasse / Morystrasse / Wasserstelzenweg / Vierjuchartenweg ....................
 Lamperstalweg / Lärchenweg / Finsterbodenweg / Am
 Ausserberg .......................................................................
@@ -672,8 +686,6 @@ dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg / Sch
 Mohrhaldenstrasse / Chrischonaweg / Schlossgasse / Im
 Moos / Mooswegli / Moosweg / Rheintalweg / Dinkelbergstrasse ...................................................................
 Mohrhaldenstrasse / Im Wenkenberg ...............................
-Mohrhaldenstrasse / Sandreuterweg / Untere Weid /
-Obere Weid / Gehrhalde ................................................
 
 RiE 730.150
 Nr.
@@ -687,6 +699,7 @@ Nr.
 28
 161
 126
+201
 127
 76
 82a
@@ -700,11 +713,12 @@ Nr.
 117
 86
 71
-152
 XI
 
 RiE 730.150
 Riehen
+Mohrhaldenstrasse / Sandreuterweg / Untere Weid /
+Obere Weid / Gehrhalde ................................................
 Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg
 / Sandreuterweg / Wenkenstrasse / Bettingerstrasse /
 Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain /
@@ -733,15 +747,15 @@ dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg / Sch
 Nägeliweg / Heissensteinweg / Petrisweg / Im Schlipf /
 Weilstrasse / Eglingerweg / Lampiweg / Schlipfweg /
 Ritterweg ..........................................................................
+Niederholz / S-Bahn-Haltestelle.........................................
 Niederholzstrasse / Äussere Baselstrasse / Bäumlihofstrasse / In den Neumatten / Rauracherstrasse /
 Keltenweg / Im Hirshalm ................................................
-Obere Weid / Gehrhalde / Mohrhaldenstrasse /
-Sandreuterweg / UntereWeid .........................................
-
 XII
 
 Hochbauten
 Nr.
+
+152
 
 117
 86
@@ -753,12 +767,14 @@ Nr.
 
 117
 82a
+199
 28
-152
 
 Bebauungspläne: Alphabetisches Register Riehen
 
 Riehen
+Obere Weid / Gehrhalde / Mohrhaldenstrasse /
+Sandreuterweg / UntereWeid .........................................
 Obere Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf WackernagelStrasse / Hellring / Rütiring / Höhenstrasse / Am
 Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf dem Mühlestieg /
 Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg / Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse /
@@ -770,6 +786,7 @@ Lampiweg / Schlipfweg / Ritterweg / Nägeliweg /
 Heissensteinweg ..............................................................
 Rauracherstrasse / Keltenweg / Im Hirshalm / Niederholzstrasse / Äussere Baselstrasse / Bäumlihofstrasse
 / In den Neumatten ..........................................................
+Rauracherstrasse / Kohlistieg / Rüchligweg .....................
 Rebenstrasse / Äussere Baselstrasse / Bettingerstrasse /
 Burgstrasse .......................................................................
 Reservoir, altes (Areal) / Wenkenmattweg / Hellring ....
@@ -783,21 +800,23 @@ Roggenstrasse / Morystrasse / Wasserstelzenweg / Vierjuchartenweg / Kornfeldstra
 Römerfeldstrasse / Schäferstrasse / Kohlistieg / Bluttrainweg .............................................................................
 Rössligasse / Baselstrasse / Inzlingerstrasse / Im Singeisenhof / Gartengasse .......................................................
 Rüchligweg / Hupfer-Areal ...............................................
+Rüchligweg / Kohlistieg / Rauracherstrasse .....................
 Rudolf Wackernagel-Strasse .............................................
 Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf
 dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg / Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martinsrain / Unterm Schellenberg / Grenzacherweg /
 Untere Wenkenhofstrasse / Obere Wenkenhofstrasse
 / Sonneggstrasse / Hackbergstrasse / Dörnliweg ..........
-Rudolf Wackernagel-Strasse: Nordwestliche Seite /
-Oberer Kreuzenweg / Hackbergstrasse .........................
 
 RiE 730.150
 Nr.
+
+152
 
 117
 59
 82a
 28
+201
 141
 159
 86
@@ -806,15 +825,16 @@ Nr.
 126
 158
 163
+201
 166
 
 117
-59
-
 XIII
 
 RiE 730.150
 Riehen
+Rudolf Wackernagel-Strasse: Nordwestliche Seite /
+Oberer Kreuzenweg / Hackbergstrasse .........................
 Rütiring / Höhenstrasse / Am Hang / Im Baumgarten /
 Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf dem Mühlestieg / Äusserer Hackberg /
 Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg / Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martinsrain / Unterm Schellenberg /
@@ -830,6 +850,7 @@ Martinsrain / Unterm Schellenberg / Grenzacherweg /
 Untere Wenkenhofstrasse / Obere Wenkenhofstrasse
 / Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf
 dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg ..................
+S-Bahn-Haltestelle / Niederholz.........................................
 Schäferstrasse / Kohlistieg / Bluttrainweg / Römerfeldstrasse .........................................................................
 Schlipfweg / Ritterweg / Nägeliweg / Heissensteinweg /
 Petrisweg / Im Schlipf / Weilstrasse / Eglingerweg /
@@ -852,11 +873,14 @@ XIV
 Hochbauten
 Nr.
 
+59
+
 117
 152
 153
 
 117
+199
 126
 82a
 93
@@ -3185,6 +3209,241 @@ Wirksam seit 24. 9. 2007.
 
 RiE 730.150
 
+Hochbauten
+
+199
+Riehen
+Areal an der S-Bahn-Haltestelle Niederholz
+Einwohnerratsbeschluss vom 2. November 2011 1 )
+
+Der Einwohnerrat Riehen beschliesst auf Antrag des Gemeinderats und der Sachkommission Siedlung und Landschaft (SSL) sowie
+gestützt auf §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG)
+vom 17. November 1999 2 ) sowie die Lärmschutzverordnung (LSV)
+vom 15. Dezember 1986 3 ):
+1. Die Zonenänderung gemäss Plan Nr. 105.02.002 vom 26. Oktober 2010 wird festgesetzt.
+2. Die Zuordnung der Lärmempfindlichkeitsstufe gemäss Plan Nr.
+105.02.004 vom 26. Oktober 2010 wird festgesetzt.
+3. Der Bebauungsplan Plan Nr. 105.02.005 wird festgesetzt und es
+werden dazu folgende Bebauungsplanvorschriften erlassen:
+Nutzung und Bebauung
+a)
+b)
+
+c)
+d)
+
+e)
+f)
+
+g)
+
+1)
+
+Die maximal zulässige Bruttogeschossfläche beträgt 6'100 m2.
+Im Teilbereich A ist innerhalb des Baufelds A ein Gebäude
+mit vier oberirdischen Geschossen zulässig. Es sind ein öffentlicher Saal, Schulungsräume, Dienstleistungsräume oder
+Wohnnutzungen zulässig, wobei im Erdgeschoss vorrangig öffentlich zugängliche Nutzungen angeordnet werden sollen.
+Im Teilbereich B ist innerhalb des Baufelds B ein Wohngebäude mit vier oberirdischen Geschossen zulässig.
+Eingeschossige Nebenbauten für Veloabstellplätze oder Abfallentsorgung bis maximal 3,50 m Firsthöhe dürfen ausserhalb der beiden Baufelder A und B errichtet werden.
+Bei der Materialwahl und Farbgebung ist die Gesamtkonzeption zu berücksichtigen.
+Die im Bebauungsplan definierten Gebäudehöhen dürfen
+durch Sonnenenergieanlagen sowie durch Bauteile wie Kamine, Oberlichtanlagen und Liftaufbauten, die aus technischen
+Gründen über dem Dach liegen müssen, überschritten werden.
+Die Begrünung des Flachdachs der Hauptgebäude ist mit einer Stärke von 0,20 m bis 0,25 m zu erstellen. Im Bereich von
+Photovoltaikanlagen ist eine reduzierte Dachbegrünungsstärke zulässig.
+
+Vom Bau- und Verkehrsdepartement genehmigt am 28. 12. 2012.
+SG 730.100.
+3)
+SR 814.41.
+2)
+
 56
 
+Spezielle Bauvorschriften / Bebauungspläne
+
+RiE 730.150
+
+Aussenraum
+h)
+
+i)
+
+j)
+k)
+l)
+
+Die Gestaltung des öffentlichen Aussenraums im Teilbereich
+A sowie des privaten Aussenraums im Teilbereich B hat erhöhten Anforderungen zu genügen. Mit dem Baubegehren ist
+ein Umgebungsgestaltungs- und Bepflanzungsplan, der auch
+die zu begrünenden Dachflächen beinhaltet, zur Bewilligung
+einzureichen.
+Der private Aussenraum im Teilbereich B ist mindestens zu
+zwei Dritteln als Grünfläche anzulegen. Der öffentliche Aussenraum im Teilbereich A ist mindestens zu einem Drittel als
+Grünfläche anzulegen. Der Bereich zwischen Zentrumsbebauung zur Rauracherstrasse, zur S-Bahn-Haltestelle und zur
+Gotenstrasse ist als öffentlicher Vorplatz zu gestalten.
+Die Bebauung ist an das Fernwärmenetz der Gemeinde anzuschliessen.
+Die Bebauung hat den Minergie-P-Standard oder einen vergleichbaren Standard einzuhalten.
+Die Hochwasserkote von 258,50 m.ü.M darf zum Schutz des
+Grundwassers nicht unterschritten werden. Punktuelle, geringfügige Ausnahmen für Lifte sind mit Zustimmung der für
+den Grundwasserschutz zuständigen kantonalen Behörde
+möglich.
+
+Parking
+m)
+
+n)
+
+Von der Gotenstrasse her ist eine Autoeinstellhalle zu erschliessen, welche maximal 85 Autoabstellplätze aufweist. Bei
+der Ein- und Ausfahrt der Einstellhalle sind durch geeignete
+Massnahmen Störungen angrenzender Wohnungen möglichst
+gering zu halten.
+Oberirdische Kurzzeitparkplätze sind nur entlang der Rauracherstrasse vorzusehen.
+
+Ermächtigung an den Gemeinderat
+Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption und das
+Siedlungsbild nicht beeinträchtigt werden.
+Dieser Beschluss wird publiziert; er unterliegt dem Referendum und
+der Genehmigung durch das Bau- und Verkehrsdepartement. Der
+Gemeinderat stellt nach Eintritt der Rechtskraft die Wirksamkeit
+fest. 4 )
+
+4)
+
+Wirksam seit 29. 1. 2012.
+57
+
+RiE 730.150
+
 Hochbauten
+
+201
+Riehen
+Kohlistieg / Rüchligweg / Rauracherstrasse (Parzellen RD 770 und
+2095)
+Einwohnerratsbeschluss vom 29. November 2012 1 )
+Der Einwohnerrat beschliesst auf Antrag des Gemeinderats und
+der Sachkommission Siedlung und Landschaft (SSL) sowie gestützt
+auf §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17.
+November 1999 2 :
+1. Die Zonenänderung gemäss Plan Nr. 105.03.002 vom 10. Januar
+2012 wird festgesetzt.
+2. Der Bebauungsplan Plan Nr. 105.03.003 vom 22. Oktober 2012
+wird festgesetzt und es werden dazu folgende Bebauungsplanvorschriften erlassen:
+2.1. Nutzung und Bebauung
+a)
+b)
+c)
+
+d)
+
+e)
+
+f)
+
+1)
+2)
+
+58
+
+Im Baufeld A ist der Bau eines Alters- und Pflegeheims mit
+einer Bruttogeschossfläche (BGF) von 8'600 m2 zulässig.
+Im Baufeld B ist eine Wohnbaute mit einer BGF von 1'500 m2
+zulässig.
+Innerhalb der Baufeldgrenze C sind 3 Wohnbauten mit einer
+BGF von insgesamt 5'700 m2 zulässig. Die Wohnbauten C1,
+C2 und C3 haben eine BGF von minimal 1'600 m2 und maximal 2'000 m2 aufzuweisen.
+Innerhalb der Baufeldgrenze D sind 4 Wohnbauten mit einer
+BGF von insgesamt 4'700 m2 zulässig. Die Wohnbauten D1,
+D2, D3 und D4 haben eine BGF von minimal 1'000 m2 und
+maximal 1'300 m2 aufzuweisen.
+Wärmedämmschichten, die über das in der Energiegesetzgebung vorgeschriebene Mass hinausgehen, werden der BGF
+nicht angerechnet.
+In Baufeld A und B sind 4 oberirdische Vollgeschosse zulässig. In Baufeld A darf im Bereich der Kreuzung Rauracherstrasse / Rüchligweg das Untergeschoss als Sockelgeschoss in
+Erscheinung treten.
+
+Vom Bau- und Verkehrsdepartement genehmigt am 14. 3. 2013.
+SG 730.100
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+g)
+
+h)
+
+i)
+
+j)
+k)
+
+RiE 730.150
+
+In den Baufeldern C und D sind jeweils 3 Vollgeschosse und
+ein teilweise zurückgesetztes Dachgeschoss zulässig. Die
+Dachgeschosse in C1–3 weisen maximal eine Fläche von 60%
+der BGF des obersten Vollgeschosses auf, die Dachgeschosse
+in den Baufeldern D1–4 maximal 50%.
+Die maximalen Gebäudehöhen sind in den im Bebauungsplan
+pro Baufeld dargestellten Profilen 1 bis 9 in Metern über
+Meer definiert. Die maximalen Höhen dürfen durch Solaranlagen, Liftausgang sowie Zugang zu einer Dachterrasse und
+andere notwendige technische Installationen überschritten
+werden.
+Eingeschossige Nebenbauten wie Pavillons, Schopf für Gartengeräte, Kleintierstallungen, Pergolen, Velounterstände
+oder Unterstände für Abfallentsorgung bis maximal 3,5 m
+Firsthöhe dürfen ausserhalb der bezeichneten Baufelder errichtet werden.
+Die Baufeldgrenzen gelten für unterirdische Geschosse nicht,
+soweit diese nicht in Erscheinung treten.
+Bei der Material- und Farbgebung ist die Gesamtkonzeption
+zu berücksichtigen.
+
+2.2. Aussenraum
+l)
+
+m)
+n)
+
+Mit den Baubegehren ist jeweils ein Umgebungsgestaltungsund Bepflanzungsplan, der auch Aussagen über die Terraingestaltung beinhaltet, zur Bewilligung einzureichen. Die Aussenräume haben eine qualitativ hochwertige Gestaltung aufzuweisen. Im Sinne des ökologischen Ausgleichs sind überwiegend standortheimische und landschaftstypische Pflanzen
+zu verwenden.
+Die im Bebauungsplan bezeichnete Baumgruppe ist mehrheitlich zu erhalten.
+Es ist ein Fusswegnetz zu realisieren, welches Alters- und
+Pflegeheim, Wohnbauten und Freizeitzentrum Landauer miteinander verbindet. Im Bebauungsplan sind die Fusswegverbindungen nur schematisch dargestellt.
+
+2.3. Erschliessung, Ver- und Entsorgung
+o)
+
+Die Ein- und Ausfahrten der Tiefgaragen bei den Baufeldern
+B, D1, D2 und D3 sind in den im Bebauungsplan bezeichneten Bereichen vorzusehen.
+
+59
+
+RiE 730.150
+p)
+
+q)
+
+r)
+
+Hochbauten
+
+Die Vorfahrt des Alters- und Pflegeheims und die oberirdischen Besucherparkplätze sind nur in den im Bebauungsplan
+dargestellten Bereichen zulässig. Die Gestaltung der Vorfahrt
+und der oberirdischen Besucherparkplatzanlagen hat erhöhten Ansprüchen zu genügen. Die Anlagen sollen insbesondere
+gegenüber dem öffentlichen Raum zurückhaltend in Erscheinung treten. Die genaue Lage der Parkplätze und deren Zuund Wegfahrten werden im Baubewilligungsverfahren bestimmt.
+Die Wohnbauten haben den Minergie©-P-Standard zu erfüllen. Das Alters- und Pflegeheim hat den Minergie-Standard
+oder einen gleichwertigen Standard zu erfüllen. Das Erreichen des Standards muss nicht zertifiziert werden.
+Das Alters- und Pflegeheim und die Wohnüberbauung sind an
+das Fernwärmenetz anzuschliessen.
+
+2.4. Geringfügige Abweichungen, Ausnahmen
+Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption und das
+Siedlungsbild nicht beeinträchtigt werden.
+Dieser Beschluss wird publiziert; er unterliegt dem Referendum und
+der Genehmigung durch das Bau- und Verkehrsdepartement. Der
+Gemeinderat stellt nach Eintritt der Rechtskraft die Wirksamkeit
+fest. 3 )
+
+3)
+
+60
+
+Wirksam seit 5. 4. 2013.
