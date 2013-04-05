@@ -4,8 +4,8 @@ sr: "0.672.936.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/20"
 title: "Accord du 6 octobre 2011 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord concernant la coopération en matière de fiscalité (avec annexe, déclaration e procès-verbal)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20130101-fr-pdf-a.pdf"
+version: "2013-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20130406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20130406-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Protocole de modification du 20 mars 20121
 Approuvé par l’Assemblée fédérale le 15 juin 20122
 Entré en vigueur par échange de notes le 1er janvier 2013
 
-(Etat le 1er janvier 2013)
+(Etat le 6 avril 2013)
 
 La Confédération suisse
 et
@@ -936,22 +936,22 @@ Art. 19
 Prélèvement par les agents payeurs suisses d’un impôt à la source
 à effet libératoire
 
-1. Sous réserve des dispositions de l’art. 21, les agents payeurs suisses prélèvent un
+1.9 Sous réserve des dispositions de l’art. 21, les agents payeurs suisses prélèvent un
 impôt à la source à effet libératoire (ci-après dénommé «impôt») sur les revenus
 générés et les gains réalisés sur les avoirs de personnes concernées, aux taux suivants:
 a)
 
 revenus d’intérêts au sens de l’art. 25, pour autant qu’ils ne fassent pas
 l’objet d’une retenue d’impôt ou d’une divulgation volontaire conformément
-à l’accord sur la fiscalité de l’épargne: 48 %;
+à l’accord sur la fiscalité de l’épargne: 43 %;
 
 b)
 
-revenus de dividendes au sens de l’art. 26: 40 %;
+revenus de dividendes au sens de l’art. 26: 35 %;
 
 c)
 
-autres revenus au sens de l’art. 27: 48 %;
+autres revenus au sens de l’art. 27: 43 %;
 
 d)
 
@@ -975,44 +975,42 @@ une forme imposable, ou les montants que la personne concernée a déclarés
 L’al. 5 ne s’applique pas aux transferts ou paiements autres que ceux prévus à la
 let. b qui constituent ou sont réputés constituer un rapatriement en vertu du droit du
 Royaume-Uni.
-3. Lorsqu’une personne concernée a transmis sa déclaration d’intention conformément à l’art. 4, al. 4, mais que son statut de personne physique non domiciliée
-au Royaume-Uni n’est pas attesté à la date mentionnée dans ledit alinéa, l’agent
+
+9
+
+Nouvelle teneur selon le prot. du 6 avril 2013, en vigueur depuis le 6 avril 2013
+(RO 2013 1033).
+
 17
 
 0.672.936.74
 
 Double imposition
 
-payeur suisse n’assimile pas la personne concernée à une personne physique non
-domiciliée au Royaume-Uni et, par conséquent, prélève l’impôt selon l’al. 1 à compter du début de l’année fiscale concernée. En dérogation à l’al. 1, les taux d’imposition s’élèvent à:
+3.10 Lorsqu’une personne concernée a transmis sa déclaration d’intention conformément à l’art. 4, al. 4, mais que son statut de personne physique non domiciliée au
+Royaume-Uni n’est pas attesté à la date mentionnée dans ledit alinéa, l’agent payeur
+suisse n’assimile pas la personne concernée à une personne physique non domiciliée
+au Royaume-Uni et, par conséquent, prélève l’impôt selon l’al. 1 à compter du début
+de l’année fiscale concernée. En dérogation à l’al. 1, les taux d’imposition s’élèvent
+à:
 a)
 
 revenus d’intérêts au sens de l’art. 25, pour autant qu’ils ne fassent pas
 l’objet d’une retenue d’impôt ou d’une divulgation volontaire conformément
-à l’accord sur la fiscalité de l’épargne: 50 %;
+à l’accord sur la fiscalité de l’épargne: 45 %;
 
 b)
 
-revenus de dividendes au sens de l’art. 26: 42,5 %;
+revenus de dividendes au sens de l’art. 26: 37,5 %;
 
 c)
 
-autres revenus au sens de l’art. 27: 50 %;
+autres revenus au sens de l’art. 27: 45 %;
 
 d)
 
 gains en capital au sens de l’art. 28: 28 %.
 
-L’impôt prélevé en vertu des al. 1 et 2 est imputé dans son intégralité sur l’impôt
-prélevé en vertu du présent alinéa, même si l’imputation est supérieure au montant
-dudit impôt.
-Si une personne concernée qui a choisi de remédier à l’insuffisance de liquidités
-dans un délai de huit semaines à compter du 31 mars suivant la fin de l’année fiscale
-concernée ne le fait pas, l’agent payeur suisse doit déclarer la personne concernée
-conformément à l’art. 22, comme si celle-ci avait autorisé par écrit l’agent payeur
-suisse à le faire.
-Afin de garantir la mise en œuvre correcte de cet impôt différé, l’agent payeur suisse
-calcule régulièrement l’impôt selon l’al. 1.
 4. La partie assujettie à l’impôt est la personne concernée. Les revenus et les gains
 en capital réalisés sur les avoirs détenus par un agent payeur suisse en qualité
 d’agent fiduciaire sont traités comme si les avoirs sous-jacents étaient détenus par la
@@ -1037,16 +1035,22 @@ taux des impôts prélevés selon la présente partie doivent être modifiés si
 pour autant que l’autorité compétente suisse n’ait pas informé par écrit, dans un
 délai de 30 jours après réception de la communication de l’autorité compétente du
 Royaume-Uni selon l’al. 1, que la modification de taux ne sera pas exécutée dans le
-18
-
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
-
-0.672.936.74
-
 cadre de l’application de la présente partie. L’autorité compétente suisse publie sans
 délai toute modification des taux des impôts prélevés selon la présente partie et
 veille à ce que les agents payeurs suisses en soient informés.
+
+10
+
+18
+
+Nouvelle teneur selon le prot. du 6 avril 2013, en vigueur depuis le 6 avril 2013
+(RO 2013 1033).
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+
 Art. 21
+
+0.672.936.74
 
 Relation avec d’autres impôts prélevés à la source
 
@@ -1100,12 +1104,7 @@ d)
 le numéro de client du titulaire du compte ou du dépôt (numéro de client, de
 compte ou de dépôt, code IBAN);
 
-19
-
-0.672.936.74
 e)
-
-Double imposition
 
 l’année fiscale concernée;
 
@@ -1114,8 +1113,12 @@ Royaume-Uni:
 f)
 
 le montant total des revenus définis à l’art. 19, al. 1;
+19
 
+0.672.936.74
 g)
+
+Double imposition
 
 le montant total des gains et des pertes en capital réalisés, calculés selon les
 art. 24 et 28;
@@ -1167,25 +1170,26 @@ c)
 dans le cas de revenus d’intérêts au sens de l’art. 25, al. 1, let. c: sur le montant des intérêts visés à cette lettre.
 
 3. L’impôt sur les revenus de dividendes doit être prélevé de la manière suivante:
-a)
 
 20
 
+a)
+
 dans le cas de dividendes au sens de l’art. 26, al. 1, let. a: sur le montant brut
 des dividendes payés ou crédités, ou, si les dividendes ne sont jamais payés
-
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
-
-0.672.936.74
-
 ou crédités, sur la valeur vénale des dividendes en nature au moment de la
 comptabilisation;
+
 b)
 
 dans le cas de dividendes au sens de l’art. 26, al. 1, let. b: sur le montant des
 dividendes visés à cette lettre;
 
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+
 c)
+
+0.672.936.74
 
 dans le cas de dividendes au sens de l’art. 26, al. 1, let. c: sur le montant des
 revenus visés à cette lettre.
@@ -1243,12 +1247,7 @@ compte détenu auprès d’un autre agent payeur suisse.
 8. Aucun autre dégrèvement ou allégement ne peut être déduit de gains en capital,
 ni servir à augmenter des pertes en capital découlant de la cession d’avoirs.
 
-21
-
-0.672.936.74
 Art. 25
-
-Double imposition
 
 Définition des revenus d’intérêts
 
@@ -1257,12 +1256,17 @@ a)
 
 les intérêts versés ou crédités sur un compte qui se rapportent à des créances
 de toute nature, assorties ou non de garanties hypothécaires ou d’une clause
-de participation aux bénéfices du débiteur. Cela inclut notamment les revenus des fonds publics et des obligations d’emprunts, y compris les primes
+de participation aux bénéfices du débiteur. Cela inclut notamment les reve21
+
+0.672.936.74
+
+Double imposition
+
+nus des fonds publics et des obligations d’emprunts, y compris les primes
 et lots attachés à ceux-ci, mais exclut les intérêts de prêts entre personnes
 physiques n’agissant pas dans le cadre de leur activité professionnelle. Les
 intérêts moratoires pour paiement tardif ne sont pas considérés comme des
 revenus d’intérêts;
-
 b)
 
 les intérêts courus ou capitalisés lors de la cession, du remboursement ou du
@@ -1303,25 +1307,29 @@ Art. 26
 Définition des revenus de dividendes
 
 Aux fins de la présente partie, on entend par «revenus de dividendes»:
-a)
 
 22
 
+a)
+
 les dividendes versés ou crédités sur un compte, les revenus provenant
 d’actions, actions ou bons de jouissance, parts de mine, parts de fondateur ou
+autres parts bénéficiaires à l’exception des créances, ainsi que les revenus
+d’autres parts sociales soumis au même régime fiscal que les revenus
+d’actions par la législation de l’Etat ou du territoire dont la société distributrice est un résident;
+
+b)
+
+les revenus de dividendes directs ou générés par l’intermédiaire d’une entité
+visée à l’art. 4, al. 2, de la directive, distribués ou thésaurisés par:
 
 Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
 
-autres parts bénéficiaires à l’exception des créances, ainsi que les revenus
-d’autres parts sociales soumis au même régime fiscal que les revenus
-d’actions par la législation de l’Etat ou du territoire dont la société distributrice est un résident;
-b)
+(i)
 
-les revenus de dividendes directs ou générés par l’intermédiaire d’une entité
-visée à l’art. 4, al. 2, de la directive, distribués ou thésaurisés par:
-(i) des organismes de placement collectif domiciliés dans un Etat membre
+des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
 ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
@@ -1329,8 +1337,9 @@ informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) fonds de placement suisses;
-
 c)
+
+Art. 27
 
 les revenus réalisés lors de la cession, du remboursement ou du rachat de
 parts ou d’unités dans les organismes et entités suivants:
@@ -1342,9 +1351,6 @@ informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
-
-Art. 27
-
 Définition des autres revenus
 
 Aux fins de la présente partie, on entend par «autres revenus»:
@@ -1368,25 +1374,28 @@ informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses;
-23
 
-0.672.936.74
 c)
-
-Art. 28
-
-Double imposition
 
 les revenus réalisés lors de la cession, du remboursement ou du rachat de
 parts ou d’unités dans les organismes et entités suivants:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
+
+23
+
+0.672.936.74
+
+Double imposition
+
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
 ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
 informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
+Art. 28
+
 Définition des gains en capital
 
 Aux fins de la présente partie, on entend par «gains en capital»:
@@ -1429,16 +1438,16 @@ Dispositions administratives
 réalisation du gain et transfèrent le montant total de l’impôt prélevé à l’autorité
 compétente suisse dans les deux mois qui suivent la fin de l’année civile. En même
 temps que le transfert, les agents payeurs suisses déclarent à l’autorité compétente
+suisse la répartition des montants d’impôt prélevés selon la présente partie entre les
+différentes catégories de revenus et de gains en capital.
+2. L’impôt est calculé, prélevé et transféré en livres sterling à l’autorité compétente
+suisse par les agents payeurs suisses. Si le compte ou le dépôt n’est pas géré dans
 24
 
 Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
 
-suisse la répartition des montants d’impôt prélevés selon la présente partie entre les
-différentes catégories de revenus et de gains en capital.
-2. L’impôt est calculé, prélevé et transféré en livres sterling à l’autorité compétente
-suisse par les agents payeurs suisses. Si le compte ou le dépôt n’est pas géré dans
 cette monnaie, l’agent payeur suisse convertit le montant en livres sterling en se
 référant au cours fixe des devises publié par SIX Telekurs SA à la date correspondante.
 3. L’autorité compétente suisse transfère l’impôt à l’autorité compétente du
@@ -1480,16 +1489,16 @@ L’agent payeur suisse lève le gel des avoirs s’il reçoit en temps utile un
 établie par un avocat, un comptable ou un conseiller fiscal membre d’une organisation professionnelle reconnue, qui confirme que la personne décédée n’était pas
 domiciliée au Royaume-Uni et qu’elle n’était pas considérée comme une personne
 réputée domiciliée aux fins d’imposition en matière de succession selon le droit
-25
+fiscal du Royaume-Uni. Dans ce cas, il n’y a ni prélèvement d’impôt selon l’al. 2 ni
+déclaration selon l’al. 3.
+2. Une personne autorisée peut, dans un délai d’une année à compter de la date du
+décès de la personne concernée, autoriser par écrit l’agent payeur suisse à transmet25
 
 0.672.936.74
 
 Double imposition
 
-fiscal du Royaume-Uni. Dans ce cas, il n’y a ni prélèvement d’impôt selon l’al. 2 ni
-déclaration selon l’al. 3.
-2. Une personne autorisée peut, dans un délai d’une année à compter de la date du
-décès de la personne concernée, autoriser par écrit l’agent payeur suisse à transmettre les renseignements selon l’al. 3. En l’absence d’une telle autorisation, une fois le
+tre les renseignements selon l’al. 3. En l’absence d’une telle autorisation, une fois le
 délai échu ou s’il apprend après coup le décès de la personne concernée, l’agent
 payeur suisse prélève un montant correspondant à 40 % des avoirs existants à la date
 du décès de la personne concernée. L’agent payeur suisse transfère sans délai
@@ -1540,15 +1549,16 @@ autorisée. Dans ce cas, l’al. 8 ne s’applique pas.
 les successions du Royaume-Uni en rapport avec les avoirs existants à la date du
 décès de la personne concernée, y compris les intérêts et les pénalités. Les autres
 obligations fiscales de la personne décédée envers le Royaume-Uni ne sont pas
+affectées par le présent alinéa, y compris celles en lien avec des revenus ou des
+gains.
+
 26
 
 Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
-0.672.936.74
-
-affectées par le présent alinéa, y compris celles en lien avec des revenus ou des
-gains.
 Art. 33
+
+0.672.936.74
 
 Mesures d’accompagnement destinées à protéger le but de l’accord
 
@@ -1592,15 +1602,14 @@ lorsque le contribuable britannique n’a pas de compte ni de dépôt;
 b)
 
 au sujet de comptes ou de dépôts de contribuables britanniques, lorsque:
+(i) après la date de référence 2, il n’y a eu aucun changement du bénéficiaire effectif; tout changement du bénéficiaire suite à une succession
+
 27
 
 0.672.936.74
 
 Double imposition
 
-(i)
-
-après la date de référence 2, il n’y a eu aucun changement du bénéficiaire effectif; tout changement du bénéficiaire suite à une succession
 est considéré comme un changement du bénéficiaire effectif aux fins du
 présent sous-alinéa,
 (ii) le paiement unique selon l’art. 9, al. 2, a été effectué sur tous les avoirs
@@ -1631,25 +1640,26 @@ demandes effectuées trois ans auparavant. Le premier réexamen a lieu début 20
 Si, durant l’année concernée, les demandes de renseignements de l’autorité compétente du Royaume-Uni représentent moins de 20 % du nombre maximum de demandes autorisées selon le présent article, le nombre maximum de demandes par année
 civile n’est pas adapté. En revanche, si les demandes de l’autorité compétente du
 Royaume-Uni pour l’année concernée représentent 20 % ou plus du nombre maximum de demandes autorisées selon cet article, les règles suivantes sont applicables:
-a)
 
 28
+
+a)
 
 les demandes qui permettent uniquement d’identifier des comptes ou des dépôts visés à l’art. 8, let. b, ne sont pas prises en compte pour déterminer le
 nombre de demandes ayant abouti et le nombre total des demandes déposées
 selon les lettres b et c;
 
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
-
-0.672.936.74
-
 b)
 
 si, compte tenu de la let. a, plus des deux tiers du nombre total des demandes
 permettent d’identifier, directement ou indirectement, des obligations fiscales envers le Royaume-Uni s’élevant au minimum à 10 000 livres sterling, le
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+
+0.672.936.74
+
 nombre maximum de demandes par année civile est augmenté de 15 % pour
 l’année concernée;
-
 c)
 
 si, compte tenu de la let. a, moins d’un tiers du nombre total des demandes
@@ -1693,6 +1703,7 @@ Déduction de frais
 L’autorité compétente suisse déduit une commission de perception à hauteur de
 0,1 % sur les montants transférés à l’autorité compétente du Royaume-Uni selon le
 présent accord.
+
 29
 
 0.672.936.74
@@ -1864,7 +1875,7 @@ David Cameron
 Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
-Annexe 19
+Annexe 111
 
 Calcul du montant du paiement unique selon l’art. 9, al. 2
  2 
@@ -1954,7 +1965,7 @@ Le paiement unique augmenté P' est calculé comme suit:
 Si cf ≥ 0,34 (c.-à-d. 34 %), et:
 si 1 mio ≤ Cd < 2 mio,
 si 2 mio ≤ Cd < 3 mio,
-9
+11
 
 cf' est égale à 0,35
 cf' est égale à 0,36
@@ -2029,24 +2040,29 @@ Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
 
-Déclaration commune relative à un paiement libératoire
+Déclaration commune relative à un paiement libératoire12
 Conformément à la politique de la Suisse visant à ne pas attirer de capitaux non
 déclarés et au souhait du Royaume-Uni d’accorder un effet libératoire aux contribuables du Royaume-Uni qui se sont vu prélever une retenue d’impôt selon l’accord
 sur la fiscalité de l’épargne, la Suisse et le Royaume-Uni sont convenus de ce qui
 suit:
 Les contribuables du Royaume-Uni qui ont acquitté à la fois la retenue d’impôt
-prévue par l’accord sur la fiscalité de l’épargne et un paiement libératoire de 13 %
-sur leurs revenus d’intérêts sont libérés, pour l’année fiscale concernée, de tout
-impôt du Royaume-Uni sur ces paiements d’intérêts, y compris les intérêts, les
-pénalités et les suppléments.
+prévue par l’accord sur la fiscalité de l’épargne et un paiement libératoire de 8 % sur
+leurs revenus d’intérêts sont libérés, pour l’année fiscale concernée, de tout impôt du
+Royaume-Uni sur ces paiements d’intérêts, y compris les intérêts, les pénalités et les
+suppléments.
 En optant pour la retenue d’impôt sur les revenus d’intérêts selon l’accord sur la
-fiscalité de l’épargne, le contribuable du Royaume-Uni autorise également le paiement de 13 % sur le montant de ces intérêts. Les agents payeurs suisses établissent à
+fiscalité de l’épargne, le contribuable du Royaume-Uni autorise également le paiement de 8 % sur le montant de ces intérêts. Les agents payeurs suisses établissent à
 l’intention des contribuables du Royaume-Uni une attestation prouvant que le paiement libératoire a été effectué. Les recettes générées par ce paiement sont transférées
 à l’autorité compétente du Royaume-Uni par l’intermédiaire de l’autorité compétente suisse.
 En cas de modification du taux d’imposition applicable aux revenus d’intérêts selon
 l’accord entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et
 d’Irlande du Nord concernant la coopération en matière de fiscalité, le paiement
 libératoire sera modifié en conséquence.
+
+12
+
+Nouvelle teneur selon le prot. du 6 avril 2013, en vigueur depuis le 6 avril 2013
+(RO 2013 1033).
 
 35
 
