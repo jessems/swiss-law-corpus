@@ -4,8 +4,8 @@ sr: "0.672.936.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/20"
 title: "Abkommen vom 6. Oktober 2011 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Zusammenarbeit im Steuerbereich (mit Anhang, Erkl. und Prot.)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20130101-de-pdf-a.pdf"
+version: "2013-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20130406/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20130406-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen am 6. Oktober 2011
 Von der Bundesversammlung genehmigt am 15. Juni 20123
 In Kraft getreten durch Notenaustausch am 1. Januar 2013
 
-(Stand am 1. Januar 2013)
+(Stand am 6. April 2013)
 
 Die Schweizerische Eidgenossenschaft
 und
@@ -914,20 +914,20 @@ Art. 19
 Erhebung einer Quellensteuer mit abgeltender Wirkung
 durch schweizerische Zahlstellen
 
-1. Unter Vorbehalt der Bestimmungen von Artikel 21 erhebt die schweizerische
+1.10 Unter Vorbehalt der Bestimmungen von Artikel 21 erhebt die schweizerische
 Zahlstelle auf Erträgen und Gewinnen der betroffenen Personen aus Vermögenswerten eine Quellensteuer mit abgeltender Wirkung (nachstehend «Quellensteuer»
 genannt) zu den folgenden Sätzen:
 a)
 
-Zinsertrag nach Artikel 25, soweit darauf nicht in Anwendung des Zinsbesteuerungsabkommens ein Steuerrückbehalt erhoben worden oder eine freiwillige Offenlegung erfolgt ist: 48 Prozent;
+Zinsertrag nach Artikel 25, soweit darauf nicht in Anwendung des Zinsbesteuerungsabkommens ein Steuerrückbehalt erhoben worden oder eine freiwillige Offenlegung erfolgt ist: 43 Prozent;
 
 b)
 
-Dividendenertrag nach Artikel 26: 40 Prozent;
+Dividendenertrag nach Artikel 26: 35 Prozent;
 
 c)
 
-sonstige Einkünfte nach Artikel 27: 48 Prozent;
+sonstige Einkünfte nach Artikel 27: 43 Prozent;
 
 d)
 
@@ -935,6 +935,8 @@ Veräusserungsgewinn nach Artikel 28: 27 Prozent.
 
 2. Ein «non-UK domiciled individual» schuldet die Steuer für die in Absatz 1
 aufgeführten Erträge und Gewinne nur dann, wenn:
+
+10
 
 18
 
@@ -948,46 +950,40 @@ b)
 die Beträge aus den Erträgen und Gewinnen aus einer Quelle ausserhalb des
 Vereinigten Königreichs an das Vereinigte Königreich überwiesen werden.
 Einzig für die Zwecke dieses Abkommens gelten Beträge als «überwiesen»,
-wenn sie unmittelbar an einen Zahlungsempfänger im Vereinigten Königreich transferiert werden, es sei denn, die betroffene Person gibt der schwei-
+
+Fassung gemäss Prot. vom 6. April 2013, in Kraft seit 6. April 2013 (AS 2013 1033).
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-zerischen Zahlstelle an, dass ein Betrag nicht in steuerbarer Form überwiesen wurde, oder die betroffene Person deklariert der schweizerischen Zahlstelle die Beträge als Überweisung («remittance»).
+wenn sie unmittelbar an einen Zahlungsempfänger im Vereinigten Königreich transferiert werden, es sei denn, die betroffene Person gibt der schweizerischen Zahlstelle an, dass ein Betrag nicht in steuerbarer Form überwiesen wurde, oder die betroffene Person deklariert der schweizerischen
+Zahlstelle die Beträge als Überweisung («remittance»).
 Absatz 5 ist nicht anwendbar auf andere als in Buchstabe b erwähnte Transfers und
 Zahlungen, die Überweisungen («remittances») darstellen oder nach dem Recht des
 Vereinigten Königreichs als solche gelten.
-3. Hat eine betroffene Person eine Absichtserklärung nach Artikel 4 Absatz 4 abgegeben, wurde aber ihr Status als «non-UK domiciled individual» bis zu dem in der
-erwähnten Bestimmung festgelegten Zeitpunkt nicht bescheinigt, so behandelt die
-schweizerische Zahlstelle die betroffene Person nicht als «non-UK domiciled individual», sondern erhebt ab Beginn des massgebenden Steuerjahres die Steuer nach
-Absatz 1. Anders als in Absatz 1 betragen die in einem solchen Fall anwendbaren
-Steuersätze:
+3.11 Hat eine betroffene Person eine Absichtserklärung nach Artikel 4 Absatz 4
+abgegeben, wurde aber ihr Status als «non-UK domiciled individual» bis zu dem in
+der erwähnten Bestimmung festgelegten Zeitpunkt nicht bescheinigt, so behandelt
+die schweizerische Zahlstelle die betroffene Person nicht als «non-UK domiciled
+individual», sondern erhebt ab Beginn des massgebenden Steuerjahres die Steuer
+nach Absatz 1. Anders als in Absatz 1 betragen die in einem solchen Fall anwendbaren Steuersätze:
 a)
 
-Zinsertrag nach Artikel 25, soweit darauf nicht in Anwendung des Zinsbesteuerungsabkommens ein Steuerrückbehalt erhoben worden oder eine freiwillige Offenlegung erfolgt ist: 50 Prozent;
+Zinsertrag nach Artikel 25, soweit darauf nicht in Anwendung des Zinsbesteuerungsabkommens ein Steuerrückbehalt erhoben worden oder eine freiwillige Offenlegung erfolgt ist: 45 Prozent;
 
 b)
 
-Dividendenertrag nach Artikel 26: 42,5 Prozent;
+Dividendenertrag nach Artikel 26: 37,5 Prozent;
 
 c)
 
-sonstige Einkünfte nach Artikel 27: 50 Prozent;
+sonstige Einkünfte nach Artikel 27: 45 Prozent;
 
 d)
 
 Veräusserungsgewinn nach Artikel 28: 28 Prozent.
 
-Die nach den Absätzen 1 und 2 erhobene Steuer wird umfassend an die nach diesem
-Absatz erhobene Steuer angerechnet. Dies gilt auch, wenn die Anrechnung den
-Betrag der nach diesem Absatz erhobenen Steuer übersteigt.
-Hat sich eine betroffene Person entschieden, fehlende Beträge innerhalb einer Frist
-von acht Wochen ab dem 31. März nach dem Ende des massgebenden Steuerjahres
-zu bezahlen, dies aber unterlassen, so meldet die schweizerische Zahlstelle diese
-betroffene Person nach Artikel 22, wie wenn die betroffene Person die schweizerische Zahlstelle schriftlich zur Meldung ermächtigt hätte.
-Zur korrekten Ausführung der aufgeschobenen Steuer berechnet die schweizerische
-Zahlstelle laufend die nach Absatz 1 geschuldete Steuer.
 4. Die betroffene Person ist die steuerpflichtige Person. Erträge und Gewinne aus
 Vermögenswerten, die eine schweizerische Zahlstelle zugunsten der betroffenen
 Person auf Treuhandkonten hält, werden wie von der betroffenen Person gehaltene
@@ -998,13 +994,7 @@ Zinsen, Bussen und Strafgebühren, die auf den Erträgen und Gewinnen nach Absat
 1 oder 2 anfallen. Sonstige Steuerschulden der betroffenen Person gegenüber dem
 Vereinigten Königreich, einschliesslich Steuerpflichten betreffend Erträgen oder
 Gewinnen, sind von diesem Absatz nicht betroffen.
-
-19
-
-0.672.936.74
 Art. 20
-
-Doppelbesteuerung
 
 Steuersatzänderungen
 
@@ -1014,6 +1004,16 @@ und Gewinne nach diesem Abkommen und Erbschaftsfälle betreffen.
 2. Werden die Höchststeuersätze auf Erträgen, Gewinnen oder Erbschaftsfällen im
 Recht des Vereinigten Königreichs nach Unterzeichnung dieses Abkommens geändert, so werden die Sätze der nach diesem Teil des Abkommens erhobenen Steuern
 zeitgleich und um die Anzahl Prozentpunkte angepasst, um welche die ordentlichen
+11
+
+Fassung gemäss Prot. vom 6. April 2013, in Kraft seit 6. April 2013 (AS 2013 1033).
+
+19
+
+0.672.936.74
+
+Doppelbesteuerung
+
 Steuersätze geändert werden, sofern die zuständige schweizerische Behörde innerhalb von 30 Tagen, nachdem sie die Mitteilung nach Absatz 1 von der zuständigen
 Behörde des Vereinigten Königreichs erhalten hat, nicht schriftlich informiert, dass
 die Steuersatzänderungen bei der Anwendung dieses Teils nicht nachvollzogen
@@ -1046,15 +1046,16 @@ ist, eine schweizerische Zahlstelle ausdrücklich, der zuständigen Behörde des
 melden, so nimmt die schweizerische Zahlstelle anstelle der Erhebung der Steuer
 eine Meldung dieser Erträge und Gewinne vor.
 2. Ermächtigt eine betroffene Person, die eine «non-UK domiciled individual» ist,
-die schweizerische Zahlstelle ausdrücklich, der zuständigen Behörde des Vereinig20
+die schweizerische Zahlstelle ausdrücklich, der zuständigen Behörde des Vereinigten Königreichs die Erträge und Kapitalgewinne aus einer Quelle im Vereinigten
+Königreich und die Überweisung («remittance») von Vermögenswerten von einem
+Konto oder Depot ins Vereinigte Königreich zu melden, so nimmt die schweizerische Zahlstelle anstelle der Erhebung der Steuer eine Meldung der Erträge, Kapitalgewinne und Überweisungen («remittances») vor.
+
+20
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-ten Königreichs die Erträge und Kapitalgewinne aus einer Quelle im Vereinigten
-Königreich und die Überweisung («remittance») von Vermögenswerten von einem
-Konto oder Depot ins Vereinigte Königreich zu melden, so nimmt die schweizerische Zahlstelle anstelle der Erhebung der Steuer eine Meldung der Erträge, Kapitalgewinne und Überweisungen («remittances») vor.
 3. Die Meldung umfasst folgende Angaben:
 a)
 
@@ -1112,18 +1113,19 @@ Verfahren nach Absatz 1 erst nach Anrechnung dieser Steuern und Rückbehalte zur
 Anwendung.
 3. Die Absätze 1 und 2 sind nicht anwendbar, wenn die in Absatz 2 beschriebenen
 Steuern und Rückbehalte gestützt auf Artikel 21 angerechnet wurden.
-
-21
-
-0.672.936.74
 Art. 24
-
-Doppelbesteuerung
 
 Bemessungsgrundlage
 
 1. Der Betrag, auf dem die Steuer erhoben wird, ist der Betrag ohne jeden Abzug.
 2. Die Steuer wird auf Zinserträgen wie folgt erhoben:
+
+21
+
+0.672.936.74
+
+Doppelbesteuerung
+
 a)
 
 im Falle eines Zinsertrags nach Artikel 25 Absatz 1 Buchstabe a: auf dem
@@ -1199,13 +1201,13 @@ d)
 
 Überträgt eine betroffene Person Vermögenswerte auf ein Konto oder das
 Depot eines Dritten, so stellt dies eine Veräusserung dar. In diesem Fall gilt
+der Veräusserungserlös als Verkehrswert des Vermögenswertes. Keine Veräusserung stellen Übertragungen zwischen Ehegatten oder Partnern einer
+eingetragenen Partnerschaft vor.
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-der Veräusserungserlös als Verkehrswert des Vermögenswertes. Keine Veräusserung stellen Übertragungen zwischen Ehegatten oder Partnern einer
-eingetragenen Partnerschaft vor.
 6. Verluste aus der Veräusserung von in der Schweiz verbuchten Vermögenswerten
 können mit künftig anfallenden Gewinnen aus der Veräusserung von bei derselben
 schweizerischen Zahlstelle gehaltenen, in der Schweiz verbuchten Vermögenswerten verrechnet werden.
@@ -1250,15 +1252,14 @@ d)
 
 diesbezügliche Erträge, die bei Verkauf, Rückzahlung oder Einlösung von
 Aktien oder Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
+(i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
+
 23
 
 0.672.936.74
 
 Doppelbesteuerung
 
-(i)
-
-in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
@@ -1305,15 +1306,15 @@ Aktien oder Anteilen an den nachstehend aufgeführten Einrichtungen realisiert w
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
-0.672.936.74
-
 (iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
 errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
 Art. 27
+
+0.672.936.74
 
 Definition der sonstigen Einkünfte
 
@@ -1358,24 +1359,26 @@ a)
 sämtliche aus der Veräusserung von Vermögenswerten realisierten Gewinne,
 es sei denn, es handelt sich um Zinserträge, Dividendenerträge oder sonstige
 Einkünfte nach den Artikeln 25 bis 27;
+
+b)
+
+direkte oder über eine Einrichtung nach Artikel 4 Absatz 2 der Richtlinie erzielte Veräusserungsgewinne, die ausgeschüttet oder thesauriert werden von:
+(i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
 25
 
 0.672.936.74
 
 Doppelbesteuerung
 
-b)
-
-direkte oder über eine Einrichtung nach Artikel 4 Absatz 2 der Richtlinie erzielte Veräusserungsgewinne, die ausgeschüttet oder thesauriert werden von:
-(i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach 4 Absatz 3 der Richtlinie
 Gebrauch gemacht haben und die schweizerische Zahlstelle hiervon
 unterrichten,
 (iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
 errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds;
-
 c)
+
+Art. 29
 
 diesbezügliche Erträge, die bei Verkauf, Rückzahlung oder Einlösung von
 Aktien oder Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
@@ -1386,9 +1389,6 @@ unterrichten,
 (iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
 errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
-
-Art. 29
-
 Administrative Bestimmungen
 
 1. Die schweizerischen Zahlstellen erheben die Steuer bei Gutschrift des Ertrages
@@ -1406,15 +1406,16 @@ Monaten nach dem Ende des Kalenderjahres in einer Zahlung in Pfund Sterling an
 die zuständige Behörde des Vereinigten Königreichs weiter.
 4. In Fällen der freiwilligen Meldung nach Artikel 22 übermitteln die schweizerischen Zahlstellen die Angaben nach Artikel 22 Absatz 3 jeweils spätestens drei
 Monate nach dem Ende des Steuerjahres an die zuständige schweizerische Behörde
+weiter. Diese leitet die Angaben automatisch einmal pro Jahr innerhalb von sechs
+Monaten nach dem Ende des Steuerjahres an die zuständige Behörde des Vereinigten Königreichs weiter.
+
 26
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
-0.672.936.74
-
-weiter. Diese leitet die Angaben automatisch einmal pro Jahr innerhalb von sechs
-Monaten nach dem Ende des Steuerjahres an die zuständige Behörde des Vereinigten Königreichs weiter.
 Art. 30
+
+0.672.936.74
 
 Bescheinigung der schweizerischen Zahlstelle
 
@@ -1450,14 +1451,15 @@ oder zum Zeitpunkt des späteren Bekanntwerdens des Todes der betroffenen Person
 einen Betrag in der Höhe von 40 Prozent der im Todeszeitpunkt der betroffenen
 Person bei ihr verbuchten Vermögenswerte. Die schweizerische Zahlstelle überweist
 die erhobene Steuer umgehend an die zuständige schweizerische Behörde. Artikel 29 Absatz 2 ist für den nach diesem Absatz erhobenen Betrag anwendbar.
+3. Im Falle der schriftlichen Ermächtigung durch die ermächtigte Person nimmt die
+schweizerische Zahlstelle umgehend die Meldung folgender Angaben an die zuständige schweizerische Behörde vor:
+
 27
 
 0.672.936.74
 
 Doppelbesteuerung
 
-3. Im Falle der schriftlichen Ermächtigung durch die ermächtigte Person nimmt die
-schweizerische Zahlstelle umgehend die Meldung folgender Angaben an die zuständige schweizerische Behörde vor:
 a)
 
 Identität (Name, Vorname, Geburtsdatum und, soweit bekannt, Todesdatum)
@@ -1511,14 +1513,15 @@ Vereinigten Königreichs die Schweiz um Informationen ersuchen kann, erteilt die
 zuständige schweizerische Behörde zur Sicherung des Zwecks dieses Abkommens
 der zuständigen Behörde des Vereinigten Königreichs Auskünfte auf der Grundlage
 von Ersuchen, die unter Angabe der Identität einer im Vereinigten Königreich
+steuerpflichtigen Person und eines plausiblen Anlasses gestellt werden. Die Angabe
+der schweizerischen Zahlstelle ist im Auskunftsersuchen nicht erforderlich.
+
 28
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-steuerpflichtigen Person und eines plausiblen Anlasses gestellt werden. Die Angabe
-der schweizerischen Zahlstelle ist im Auskunftsersuchen nicht erforderlich.
 2. Zur Identifizierung der im Vereinigten Königreich steuerpflichtigen Person übermittelt die zuständige Behörde des Vereinigten Königreichs den Namen, die Adresse
 und, soweit bekannt, das Geburtsdatum und die ausgeübte Tätigkeit sowie weitere
 der Identifizierung dieser Person dienende Informationen.
@@ -1555,6 +1558,7 @@ in Bezug auf Konten oder Depots von im Vereinigten Königreich steuerpflichtigen
 (i) nach dem Stichtag 2 keine Änderung in der Nutzungsberechtigung
 stattgefunden hat, wobei eine Änderung in der Nutzungsberechtigung
 infolge eines Erbgangs für die Zwecke dieses Unterabsatzes als Änderung der Nutzungsberechtigung gilt,
+
 29
 
 0.672.936.74
@@ -1831,7 +1835,7 @@ David Cameron
 
 Doppelbesteuerung
 
-Anhang I10
+Anhang I12
 
 Berechnungsmethode für die Einmalzahlung nach Artikel 9
 Absatz 2
@@ -1912,7 +1916,7 @@ n
 
 Der erhöhte Steuerbetrag SB' errechnet sich wie folgt:
 Falls sl ≥ 0.34 (d.h. 34 %) und:
-10
+12
 
 36
 
@@ -1989,23 +1993,28 @@ kompensieren
 
 Doppelbesteuerung
 
-Gemeinsame Erklärung über eine Abgeltungszahlung
+Gemeinsame Erklärung über eine Abgeltungszahlung13
 Entsprechend der Schweizer Politik, keine unversteuerten Gelder anzuziehen, und
 dem Wunsch des Vereinigten Königreichs, den im Vereinigten Königreich steuerpflichtigen Personen, bei denen ein Steuerrückbehalt nach dem Zinsbesteuerungsabkommen erhoben worden ist, eine Abgeltungszahlung zu gewähren, haben die
 Schweiz und das Vereinigte Königreich Folgendes vereinbart:
 Im Vereinigten Königreich steuerpflichtige Personen, die auf Zinserträgen den
-Steuerrückbehalt nach dem Zinsbesteuerungsabkommen und eine Abgeltungszahlung in der Höhe von 13 Prozent bezahlt haben, sind in Bezug auf diese Zinserträge
+Steuerrückbehalt nach dem Zinsbesteuerungsabkommen und eine Abgeltungszahlung in der Höhe von 8 Prozent bezahlt haben, sind in Bezug auf diese Zinserträge
 für das massgebende Steuerjahr von sämtlichen Steuern des Vereinigten Königreichs
 inklusive Zinsen, Bussen und Strafgebühren befreit.
 Indem eine im Vereinigten Königreich steuerpflichtige Person den Steuerrückbehalt
 auf Zinserträgen nach dem Zinsbesteuerungsabkommen wählt, stimmt sie auch der
-Abgeltungszahlung in der Höhe von 13 Prozent auf diesen Zinsen zu. Die schweizerischen Zahlstellen stellen den im Vereinigten Königreich steuerpflichtigen Personen eine Bescheinigung aus, dass die Abgeltungszahlung vorgenommen wurde. Die
+Abgeltungszahlung in der Höhe von 8 Prozent auf diesen Zinsen zu. Die schweizerischen Zahlstellen stellen den im Vereinigten Königreich steuerpflichtigen Personen
+eine Bescheinigung aus, dass die Abgeltungszahlung vorgenommen wurde. Die
 durch diese Zahlung generierten Erträge werden von der zuständigen schweizerischen Behörde an die zuständige Behörde des Vereinigten Königreichs überwiesen.
 Bei einer Änderung des anwendbaren Steuersatzes für Zinserträge nach dem
 Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten
 Königreich von Grossbritannien und Nordirland über die Zusammenarbeit im Steuerbereich wird die Abgeltungszahlung entsprechend angepasst.
 
+13
+
 38
+
+Fassung gemäss Prot. vom 6. April 2013, in Kraft seit 6. April 2013 (AS 2013 1033).
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 

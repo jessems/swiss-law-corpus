@@ -4,8 +4,8 @@ sr: "0.672.936.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/20"
 title: "Convenzione del 6 ottobre 2011 tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord concernente la collaborazione in ambito fiscale (con all., dichiarazione e verbale)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20130101-it-pdf-a.pdf"
+version: "2013-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20130406/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20130406-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Protocollo di modifica del 20 marzo 20122
 Approvata dall’Assemblea federale il 15 giugno 20123
 Entrata in vigore mediante scambio di note il 1° gennaio 2013
 
-(Stato 1° gennaio 2013)
+(Stato 6 aprile 2013)
 
 La Confederazione Svizzera
 e
@@ -936,24 +936,27 @@ Art. 19
 Riscossione da parte degli agenti pagatori svizzera di un’imposta
 alla fonte con effetto liberatorio
 
-1. Fatte salve le disposizioni dell’articolo 21, l’agente pagatore svizzero riscuote
-un’imposta alla fonte con effetto liberatorio (di seguito «imposta alla fonte») su
+1.10 Fatte salve le disposizioni dell’articolo 21, gli agenti pagatori svizzeri riscuotono un’imposta alla fonte con effetto liberatorio (di seguito «imposta alla fonte») su
 redditi e utili da valori patrimoniali, alle aliquote seguenti:
 a)
 
+10
+
 redditi derivanti da pagamenti di interessi secondo l’articolo 25, per quanto
-non sono oggetto di ritenuta d’imposta o di divulgazione volontaria conformemente all’Accordo sulla fiscalità del risparmio: 48 per cento;
+non sono oggetto di ritenuta d’imposta o di divulgazione volontaria conformemente all’Accordo sulla fiscalità del risparmio: 43 per cento;
 
-b)
-
-redditi su dividendi secondo l’articolo 26: 40 per cento;
+Nuovo testo giusta il Prot. del 6 apr. 2013, in vigore dal 6 apr. 2013 (RU 2013 1033).
 
 17
 
 0.672.936.74
+b)
+
+redditi su dividendi secondo l’articolo 26: 35 per cento;
+
 c)
 
-altri redditi secondo l’articolo 27: 48 per cento;
+altri redditi secondo l’articolo 27: 43 per cento;
 
 d)
 
@@ -976,7 +979,7 @@ che la persona interessata a dichiarato all’agente pagatore svizzero sono cons
 
 Il paragrafo 5 si applica esclusivamente a trasferimenti e pagamenti di cui alla lettera
 b, considerati come un ritorno («remittance») secondo il diritto del Regno Unito.
-3. Se la persona interessata ha trasmesso la sua dichiarazione d’intenti conformemente al paragrafo 4 dell’articolo 4, ma il suo statuto di persona non domiciliata nel
+3.11 Se la persona interessata ha trasmesso la sua dichiarazione d’intenti conformemente al paragrafo 4 dell’articolo 4, ma il suo statuto di persona non domiciliata nel
 Regno Unito non è stato attestato alla data menzionata nella disposizione di cui
 sopra, l’agente pagatore svizzero considera la persona interessata come domiciliata
 nel Regno Unito e, dall’inizio dell’anno fiscale interessato, effettua una riscossione
@@ -985,41 +988,40 @@ applicate le aliquote seguenti:
 a)
 
 redditi derivanti da pagamenti di interessi secondo l’articolo 25, per quanto
-non sono oggetto di ritenuta d’imposta o di divulgazione volontaria conformemente all’Accordo sulla fiscalità del risparmio: 50 per cento;
+non sono oggetto di ritenuta d’imposta o di divulgazione volontaria conformemente all’Accordo sulla fiscalità del risparmio: 45 per cento;
 
 b)
 
-redditi su dividendi secondo l’articolo 26: 42,5 per cento;
+redditi su dividendi secondo l’articolo 26: 37,5 per cento;
 
 c)
 
-altri redditi secondo l’articolo 27: 50 per cento;
+altri redditi secondo l’articolo 27: 45 per cento;
 
 d)
 
 utili da alienazione secondo l’articolo 28: 28 per cento.
 
-L’imposta prelevata secondo i paragrafi 1 e 2 è integralmente computata sull’imposta prelevata secondo il presente paragrafo anche se il computo è superiore all’importo dell’imposta prelevata.
-Se la persona interessata ha deciso di pagare gli importi mancanti entro otto settimane a contare dal 31 marzo successivo all’anno fiscale interessato e non lo fa,
-l’agente pagatore svizzero deve dichiarare la persona interessata secondo l’articolo 22, come se quest’ultima avesse esplicitamente autorizzato per scritto l’agente
-pagatore svizzero a trasmettere le informazioni.
-Per garantire l’esecuzione corretta di questa imposta differita, l’agente pagatore svizzero calcola regolarmente l’imposta dovuta secondo il paragrafo 1.
 4. La persona interessata è la parte contribuente. Redditi e utili realizzati su valori
 patrimoniali detenuti da agenti pagatori svizzeri a favore della persona interessata in
 qualità agente fiduciario sono considerati come valori patrimoniali della persona
 interessata.
-
-18
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
 5. Fatto salvo l’articolo 23, per quanto venga prelevata un’imposta secondo questo
 articolo, le imposte del Regno Unito della persona interessata si estinguono compresi gli interessi, le multe e le penalità considerati per i redditi e gli utili di cui al
 paragrafo 1 e 2. Gli altri debiti fiscali della persona interessata nei confronti del
 Regno Unito, compresi gli obblighi fiscali relativi a redditi o utili, non sono contemplati in questo paragrafo.
+
+11
+
+18
+
+Nuovo testo giusta il Prot. del 6 apr. 2013, in vigore dal 6 apr. 2013 (RU 2013 1033).
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
 Art. 20
+
+0.672.936.74
 
 Modifica delle aliquote d’imposta
 
@@ -1051,13 +1053,7 @@ questa imposta nell’imposta secondo la presente Convenzione, a meno che una
 convenzione per evitare le doppie imposizioni tra il Regno Unito e questo Stato o
 Territorio terzo escluda il rimborso di questa imposta in tale Stato o Territorio.
 Questo computo non può tuttavia superare l’importo dell’imposta secondo la presente Convenzione.
-
-19
-
-0.672.936.74
 Art. 22
-
-Doppia imposizione
 
 Comunicazione volontaria
 
@@ -1068,6 +1064,12 @@ luogo della riscossione dell’imposta.
 2. Se la persona interessata che è una persona fisica non domiciliata nel Regno
 Unito autorizza esplicitamente un agente pagatore svizzero a comunicare all’autorità
 competente britannica i redditi e gli utili da capitale di un conto o deposito la cui
+19
+
+0.672.936.74
+
+Doppia imposizione
+
 fonte si trova nel Regno Unito e il ritorno («remittance») di valori patrimoniali in un
 conto o deposito nel Regno Unito, l’agente pagatore svizzero effettua la comunicazione dei redditi e degli utili da capitale e dei ritorni («remittances») in luogo della
 riscossione dell’imposta.
@@ -1124,17 +1126,18 @@ imposte del Regno Unito o di altri debiti fiscali della persona interessata (in 
 2. Se il pagamento ricevuto da una persona interessata è oggetto di altre imposte e
 ritenute di quelle previste nella presente Convenzione e, secondo il diritto interno o
 nella convenzione per evitare le doppie imposizioni, il Regno Unito accorda per
-20
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
 queste imposte e ritenute un credito d’imposta, la procedura di cui al paragrafo 1 si
 applica dopo il computo di queste imposte e ritenute.
 3. I paragrafi 1 e 2 non si applicano nel caso in cui le imposte e le ritenute descritte
 al paragrafo 2 sono state computate sulla base dell’articolo 21.
+
+20
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
 Art. 24
+
+0.672.936.74
 
 Base di calcolo
 
@@ -1197,11 +1200,6 @@ regole seguenti:
 a)
 
 in tutti i casi i costi di acquisizione corrispondono al prezzo di acquisto effettivo tranne che in casi eccezionali in cui non è più disponibile una documentazione accurata;
-21
-
-0.672.936.74
-
-Doppia imposizione
 
 b)
 
@@ -1209,6 +1207,12 @@ se non è disponibile una documentazione accurata, i costi di acquisizione
 corrispondono al valore venale del valore patrimoniale al 31 marzo 1982 o,
 se il valore patrimoniale non esisteva a tale data, il valore venale al momento
 della nascita del valore patrimoniale;
+
+21
+
+0.672.936.74
+
+Doppia imposizione
 
 c)
 
@@ -1260,15 +1264,15 @@ distribuiti o capitalizzati da:
 dell’Unione Europea,
 (ii) entità domiciliate in uno Stato membro dell’Unione Europea che esercitano l’opzione di cui al paragrafo 3 dell’articolo 4 della direttiva e ne
 informano l’agente pagatore svizzero,
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
 (iii) organismi di investimento collettivo stabiliti al di fuori del territorio
 dell’Unione Europea e della Svizzera,
 (iv) fondi di investimento svizzeri;
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
 d)
+
+0.672.936.74
 
 i redditi corrispondenti realizzati alla cessione, al rimborso o al riscatto di
 partecipazioni o quote nei seguenti organismi ed entità:
@@ -1313,16 +1317,16 @@ partecipazioni o quote nei seguenti organismi ed entità:
 dell’Unione Europea,
 (ii) entità domiciliate in uno Stato membro dell’Unione Europea che esercitano l’opzione di cui al paragrafo 3 dell’articolo 4 della direttiva e ne
 informano l’agente pagatore svizzero,
-23
-
-0.672.936.74
-
-Doppia imposizione
-
 (iii) organismi di investimento collettivo stabiliti al di fuori del territorio
 dell’Unione Europea e della Svizzera,
 (iv) fondi di investimento svizzeri.
+
+23
+
+0.672.936.74
 Art. 27
+
+Doppia imposizione
 
 Definizione degli altri redditi
 
@@ -1378,13 +1382,13 @@ gli utili da alienazione conseguiti direttamente o tramite un’entità di cui a
 paragrafo 2 dell’articolo 4 della direttiva, distribuiti o capitalizzati da:
 (i) organismi di investimento collettivo domiciliati in uno Stato membro
 dell’Unione Europea,
+(ii) entità domiciliate in uno Stato membro dell’Unione Europea che esercitano l’opzione di cui al paragrafo 3 dell’articolo 4 della direttiva e che
+ne informano l’agente pagatore svizzero,
 
 Collaborazione in ambito fiscale. Conv. con il Regno Unito
 
 0.672.936.74
 
-(ii) entità domiciliate in uno Stato membro dell’Unione Europea che esercitano l’opzione di cui al paragrafo 3 dell’articolo 4 della direttiva e che
-ne informano l’agente pagatore svizzero,
 (iii) organismi di investimento collettivo stabiliti al di fuori del territorio
 dell’Unione Europea e della Svizzera,
 (iv) fondi di investimento svizzeri;
@@ -1425,17 +1429,16 @@ Certificazione dell’agente pagatore svizzero
 1. Alla fine di ogni anno fiscale e in caso di scioglimento della relazione bancaria,
 l’agente pagatore svizzero allestisce, a destinazione della persona interessata, una
 certificazione secondo la forma prestabilita.
+2. L’autorità competente britannica accetta la certificazione dell’agente pagatore
+svizzero come prova sufficiente per il pagamento dell’imposta secondo la presente
+Parte.
 
 25
 
 0.672.936.74
+Art. 31
 
 Doppia imposizione
-
-2. L’autorità competente britannica accetta la certificazione dell’agente pagatore
-svizzero come prova sufficiente per il pagamento dell’imposta secondo la presente
-Parte.
-Art. 31
 
 Trasferimento di valori patrimoniali
 
@@ -1468,9 +1471,6 @@ secondo il presente paragrafo.
 3. Se la persona autorizzata fornisce all’agente pagatore svizzero un’autorizzazione
 scritta, quest’ultimo trasmette senza indugio le seguenti informazioni all’autorità
 competente svizzera:
-
-26
-
 a)
 
 identità (cognome, nome e data di nascita e, se nota, la data del decesso) e
@@ -1485,10 +1485,6 @@ c)
 numero di cliente del titolare del conto o del deposito (numero di cliente, di
 conto o di deposito, codice IBAN);
 
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
 d)
 
 se noti, nome e indirizzo della persona autorizzata;
@@ -1499,7 +1495,13 @@ stato del conto e dello stato dei valori patrimoniali alla data del decesso.
 
 4. Se, a seguito di liquidità insufficiente, l’agente pagatore svizzero non è in grado
 di riscuotere l’importo totale secondo il paragrafo 2, esso trasmette le informazioni
-elencate al paragrafo 3 come se la persona autorizzata gli avesse conferito l’autorizzazione scritta, per quanto la persona autorizzata non abbia messo a disposizione
+elencate al paragrafo 3 come se la persona autorizzata gli avesse conferito l’autoriz26
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
+0.672.936.74
+
+zazione scritta, per quanto la persona autorizzata non abbia messo a disposizione
 l’importo necessario nei termini fissati dall’agente pagatore svizzero che non devono
 superare le otto settimane.
 5. L’autorità competente svizzera trasferisce senza indugio l’imposta prelevata
@@ -1533,18 +1535,18 @@ altre informazioni per l’identificazione di detta persona.
 ha identificato nel singolo caso un rischio fiscale in relazione con il contribuente nel
 Regno Unito e ha ragioni plausibili e non arbitrarie per verificare i rapporti fiscali di
 tale persona. L’autorità si basa in particolare sull’analisi di un certo numero di
-informazioni, segnatamente le dichiarazioni d’imposta precedenti, la situazione red27
-
-0.672.936.74
-
-Doppia imposizione
-
-dituale, le informazioni di terzi e sulle persone che collaborano alla dichiarazione
+informazioni, segnatamente le dichiarazioni d’imposta precedenti, la situazione reddituale, le informazioni di terzi e sulle persone che collaborano alla dichiarazione
 d’imposta. Le richieste senza fondamento («fishing expeditions») sono escluse.
 4. L’autorità competente britannica informa previamente il contribuente nel Regno
 Unito in merito alla prevista richiesta di informazioni, a meno che non abbia motivo
 ragionevole di presupporre che la tassazione o la riscossione dell’imposta possano
 essere seriamente compromessi.
+27
+
+0.672.936.74
+
+Doppia imposizione
+
 5. L’autorità competente britannica conferma nella sua nella richiesta di informazioni che le condizioni per la richiesta sono soddisfatte e indica il periodo, nei dieci
 anni che precedono la richiesta, per il quale sono necessarie le informazioni. Sulla
 base di questa richiesta l’autorità competente svizzera chiarisce se esistono conti o
@@ -1581,18 +1583,17 @@ valori patrimoniali di cui al paragrafo 12 dell’articolo 9, non sono considera
 
 9. L’autorità competente britannica può in ogni caso domandare assistenza amministrativa o giudiziaria sulla base delle pertinenti disposizioni di legge in vigore in
 Svizzera.
-
+10. L’autorità competente svizzera informa previamente il contribuente nel Regno
+Unito sulla prevista comunicazione delle informazioni. La persona interessata può
+ricorrere contro la prevista comunicazione delle informazioni sulla base delle pertinenti disposizioni di legge in vigore in Svizzera.
+11. Dopo l’entrata in vigore della presente Convenzione, il comitato congiunto determina di comune accordo il numero massimo di richieste ammesse per anno civile
+secondo il presente articolo. Il numero massimo di richieste deve essere adeguato al
 28
 
 Collaborazione in ambito fiscale. Conv. con il Regno Unito
 
 0.672.936.74
 
-10. L’autorità competente svizzera informa previamente il contribuente nel Regno
-Unito sulla prevista comunicazione delle informazioni. La persona interessata può
-ricorrere contro la prevista comunicazione delle informazioni sulla base delle pertinenti disposizioni di legge in vigore in Svizzera.
-11. Dopo l’entrata in vigore della presente Convenzione, il comitato congiunto determina di comune accordo il numero massimo di richieste ammesse per anno civile
-secondo il presente articolo. Il numero massimo di richieste deve essere adeguato al
 rischio valutato del mancato rispetto da parte degli investitori; nei primi tre anni
 questo numero non eccede le 500 domande all’anno. Nessuna richiesta può essere
 depositata secondo il presente articolo prima che il comitato congiunto non abbia
@@ -1631,13 +1632,6 @@ Norma sugli abusi
 
 1. Gli Stati contraenti convengono che una persona interessata può investire il suo
 patrimonio in uno Stato o Territorio di sua libera scelta.
-
-29
-
-0.672.936.74
-
-Doppia imposizione
-
 2. L’agente pagatore svizzero non amministra né sostiene l’impiego di strutture
 artificiali di cui sa che l’unico o il principale scopo è eludere l’imposizione dei
 valori patrimoniali secondo le disposizioni della presente Convenzione.
@@ -1647,6 +1641,12 @@ contrasto con il paragrafo 2 è tenuto a versare all’autorità competente sviz
 importo pari all’imposta elusa. L’autorità competente svizzera trasmette tale importo
 all’autorità competente britannica. L’autorità competente svizzera può rivalersi sulla
 persona interessata coinvolta in una tale struttura.
+29
+
+0.672.936.74
+
+Doppia imposizione
+
 In nessun caso il Regno Unito trattiene importi pagati in doppio in relazione a valori
 patrimoniali. Se vi sono importi pagati in doppio, l’autorità competente britannica
 restituisce all’autorità competente svizzera l’importo pagato in eccesso.
@@ -1681,13 +1681,6 @@ modo confidenziale e possono essere impiegate senza il consenso della persona in
 perseguimento penale, della decisione di ricorrere a rimedi giuridici o della vigilanza
 relativi alle imposte oggetto della presente Convenzione. Gli Stati contraenti impiegano le informazioni solo per questi fini. Essi possono divulgare le informazioni
 nell’ambito di un procedimento giudiziario pubblico o di una decisione giudiziaria.
-
-30
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
 2. Uno Stato contraente può impiegare per altri fini le informazioni ottenute se ciò è
 consentito dal diritto dei due Stati contraenti e l’autorità competente dello Stato
 contraente che ha trasmesso le informazioni vi ha acconsentito.
@@ -1701,7 +1694,13 @@ Applicazione
 
 Gli Stati contraenti emanano e attuano tutte le misure necessarie per l’effettiva
 applicazione della presente Convenzione.
+30
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
 Art. 39
+
+0.672.936.74
 
 Controlli
 
@@ -1730,13 +1729,7 @@ informazioni su eventuali accordi sulla stessa materia conclusi tra uno Stato co
 dell’articolo 21.
 4. La forma dei certificati previsti nella presente Convenzione è definita in comune
 dalle autorità competenti.
-
-31
-
-0.672.936.74
 Art. 41
-
-Doppia imposizione
 
 Comitato congiunto
 
@@ -1757,7 +1750,12 @@ c)
 emanazione di raccomandazioni destinate agli Stati contraenti sulla modifica
 o sulla revisione della presente Convenzione.
 
+31
+
+0.672.936.74
 Art. 42
+
+Doppia imposizione
 
 Circostanze straordinarie
 
@@ -1790,13 +1788,6 @@ anni.
 Convenzione, l’altro Stato contraente può denunciare la stessa, mediante notifica,
 con un preavviso di sei mesi. Prima della notifica esso informa il comitato congiunto
 e fornisce le relative prove.
-
-32
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
 4. Se, in virtù del paragrafo 2 dell’articolo 20, l’autorità competente svizzera comunica all’autorità competente britannica che la Svizzera non adegua le aliquote
 d’imposta, il Regno Unito può denunciare la presente Convenzione secondo il paragrafo 3.
 5. In caso di denuncia della presente Convenzione:
@@ -1812,6 +1803,13 @@ del periodo di applicazione della presente Convenzione ed effettua un pagamento 
 
 In fede di che, i sottoscritti, debitamente autorizzati dai rispettivi Governi, hanno
 firmato la presente Convenzione.
+
+32
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
+0.672.936.74
+
 Fatto a Londra, il 6 ottobre 2011, in due esemplari in lingua francese e inglese,
 ciascun testo facente egualmente fede.
 
@@ -1832,7 +1830,7 @@ David Cameron
 
 Doppia imposizione
 
-Allegato I10
+Allegato I12
 
 Calcolo dell’importo del pagamento unico secondo
 il paragrafo 2 dell’articolo 9
@@ -1911,7 +1909,7 @@ se C  n  C  0 , questa grandezza è considerata uguale a zero.
 d
 8
 
-10
+12
 
 34
 
@@ -1994,19 +1992,18 @@ degli anni da 1 a 8
 
 Doppia imposizione
 
-Dichiarazione congiunta relativa al pagamento liberatorio
+Dichiarazione congiunta relativa al pagamento liberatorio13
 Conformemente alla politica Svizzera volta a non attirare capitali non dichiarati e al
 desiderio del Regno Unito di accordare un effetto liberatorio ai residenti del Regno
 Unito cui è stata riscossa una ritenuta d’imposta secondo l’Accordo sulla fiscalità
 del risparmio, la Svizzera e il Regno Unito hanno convenuto quanto segue:
 I contribuenti del Regno Unito che hanno pagato la ritenuta d’imposta prevista
-dall’Accordo sulla fiscalità del risparmio e un pagamento liberatorio del 13 per
-cento sui loro redditi derivanti da pagamenti di interessi sono esentati, per l’anno
-fiscale interessato, da qualsiasi imposta su questi pagamenti di interessi, compresi gli
-interessi, le multe e gli utili.
+dall’Accordo sulla fiscalità del risparmio e un pagamento liberatorio dell’8 per cento
+sui loro redditi derivanti da pagamenti di interessi sono esentati, per l’anno fiscale
+interessato, da qualsiasi imposta su questi pagamenti di interessi, compresi gli interessi, le multe e gli utili.
 Scegliendo la ritenuta d’imposta sui redditi derivanti da pagamenti di interessi
 secondo l’Accordo sulla fiscalità del risparmio, il contribuente del Regno Unito
-autorizza parimenti il pagamento del 13 per cento sull’ammontare di questi interessi.
+autorizza parimenti il pagamento dell’8 per cento sull’ammontare di questi interessi.
 Gli agenti pagatori svizzeri allestiscono a destinazione dei contribuenti del Regno
 Unito una certificazione che attesta l’effettuato pagamento liberatorio. L’autorità
 competente svizzera trasferisce il gettito generato da questo pagamento all’autorità
@@ -2016,7 +2013,11 @@ dell’aliquota d’imposta applicabile ai redditi derivanti da pagamenti di int
 secondo la Convenzione tra la Confederazione Svizzera e il Regno Unito della Gran
 Bretagna e dell’Irlanda del Nord concernente la collaborazione in ambito fiscale.
 
+13
+
 36
+
+Nuovo testo giusta il Prot. del 6 apr. 2013, in vigore dal 6 apr. 2013 (RU 2013 1033).
 
 0.672.936.74
 
