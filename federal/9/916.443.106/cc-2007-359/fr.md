@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130328-fr-pdf-a.pdf"
+version: "2013-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130406-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 28 mars 2013)
+du 16 mai 2007 (Etat le 6 avril 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -29,6 +29,7 @@ de pays tiers (OITPA)4,
 vu l’art. 5 de l’ordonnance du 18 avril 2007 concernant l’importation d’animaux
 de compagnie5,6
 arrête:
+
 Art. 1
 
 Objet
@@ -51,7 +52,6 @@ Art. 2
 Définitions
 
 Les termes utilisés dans la présente ordonnance sont définis dans l’OITE.
-
 RO 2007 2717
 1
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
@@ -75,15 +75,17 @@ Introduite par le ch. I de l’O du DFI du 8 avril 2009, en vigueur depuis le 1e
 1
 
 916.443.106
-Art. 38
 
 Agriculture
 
 Conditions d’importation et de transit
 
+Art. 38
+
 1 Les actes de l’Union européenne (UE) relatifs aux conditions d’importation et de
 
 transit figurent à l’annexe 1.
+
 2 En l’absence de réglementations de l’UE, l’office vétérinaire fédéral fixe les condi-
 
 tions d’importation et de transit. Il les fixe en accord avec l’office fédéral de la santé
@@ -205,6 +207,7 @@ Annexe 118
 (art. 3, al. 1)
 
 Actes de l’UE relatifs aux conditions d’importation et de transit
+
 1. Pays tiers et régions de pays tiers autorisés
 Catégorie
 
@@ -237,7 +240,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2012/302/UE, JO L 152 du 13. 6.2012, p. 42.
+2013/161/UE, JO L 90 du 28.3.2013, p. 99.
 
 2. produits à base de viande;
 estomacs, vessies et boyaux
@@ -265,8 +268,8 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 du 31 oct. 2012 (RO 2012 6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov.
 2012 (RO 2012 6439 6883), du 20 nov. 2012 (RO 2012 6603), du 12 déc. 2012
 (RO 2012 7179), le ch. I al. 1 de l’O de l’OVF du 5 fév. 2013 (RO 2013 681), le ch. I des
-O de l’OVF du 28 fév. 2013 (RO 2013 801) et du 26 mars 2013, en vigueur depuis le
-28 mars 2013 (RO 2013 1061).
+O de l’OVF du 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061) et du
+4 avril 2013, en vigueur depuis le 6 avril 2013 (RO 2013 1065).
 
 Ordonnance sur les contrôles OITE
 
@@ -284,10 +287,10 @@ modifiée en dernier lieu par la décision d’exécution
 2012/489/UE, JO L 231 du 28.8.2012, p. 13.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
-conformément à l’article 29 de la directive 96/23/CE du
-Conseil, JO L 70 du 17.3.2011, p. 40;
+conformément à l’art. 29 de la directive 96/23/CE du Conseil,
+JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2012/302/UE, JO L 152 du 13.6.2012, p. 42.
+2013/161/UE, JO L 90 du 28.3.2013, p. 99.
 3. équidés; sperme, ovules et
 embryons de l’espèce équine
 
@@ -327,7 +330,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2012/302/UE, JO L 152 du 13.6.2012, p. 42.
+2013/161/UE, JO L 90 du 28.3.2013, p. 99.
 
 5. embryons d’animaux
 de l’espèce bovine
@@ -421,7 +424,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2012/302/UE, JO L 152 du 13.6.2012, p. 42.
+2013/161/UE, JO L 90 du 28.3.2013, p. 99.
 
 6
 
@@ -450,7 +453,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2012/302/UE, JO L 152 du 13.6.2012, p. 42.
+2013/161/UE, JO L 90 du 28.3.2013, p. 99.
 
 13. oiseaux, à l’exclusion
 des volailles
@@ -479,13 +482,13 @@ vétérinaire pour l’introduction dans l’Union européenne de lait
 cru et de produits laitiers destinés à la consommation humaine,
 JO L 175 du 10.7.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 957/2012, JO L 287 du 18.10.2012, p. 5.
+no 300/2013, JO L 90 du 28.3.2013, p. 71.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2012/302/UE, JO L 152 du 13.6.2012, p. 42.
+2013/161/UE, JO L 90 du 28.3.2013, p. 99.
 
 15. poissons, mollusques,
 crustacés d’aquaculture,
@@ -522,7 +525,7 @@ relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
-2012/302/UE, JO L 152 du 13.6.2012, p. 42.
+2013/161/UE, JO L 90 du 28.3.2013, p. 99.
 16. produits de la pêche,
 mollusques bivalves,
 échinodermes, tuniciers,
@@ -1015,7 +1018,7 @@ vétérinaire pour l’introduction dans l’Union européenne de lait
 cru et de produits laitiers destinés à la consommation humaine,
 JO L 175 du 10.7.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 957/2012, JO L 287 du 18.10.2012, p. 5.
+no 300/2013, JO L 90 du 28.3.2013, p. 71.
 
 20. boyaux d’animaux pour
 enveloppes à saucisses
@@ -1761,8 +1764,8 @@ d’un tel produit;
 
 k.
 
-bouillons et soupes conditionnés pour la vente au consommateur final,
-contenant des extraits de viande, des concentrés de viande, des graisses animales ou des huiles, des poudres ou des extraits de poisson;
+bouillons et soupes conditionnés pour la vente au consommateur final, contenant des extraits de viande, des concentrés de viande, des graisses animales
+ou des huiles, des poudres ou des extraits de poisson;
 
 l.
 
@@ -1786,12 +1789,13 @@ Produits
 
 Origine
 
-Conditions
-
-a. Lait en poudre pour nourrissons, aliments pour nourrissons et denrées alimentaires spéciales requises pour
+a. Lait en poudre pour nourrissons, aliCroatie, îles Féroé,
+ments pour nourrissons et denrées ali- Groenland, Islande
+mentaires spéciales requises pour
 des raisons médicales pour l’homme
 et l’animal, à condition:
 1. que ces produits se conservent
+autres pays tiers
 à température ambiante;
 2. qu’il s’agisse de produits conditionnés de marque déposée destinés à
 la vente directe au consommateur
@@ -1800,32 +1804,27 @@ final;
 à moins que le produit ne soit en
 cours d’utilisation.
 b. Poissons frais éviscérés et produits à
+tous les pays tiers,
 base de poisson
+excepté les îles Féroé
+et l’Islande
 
-Croatie, îles Féroé,
-Groenland, Islande
+26
+
+Conditions
 
 au maximum 10 kg
 par personne ou par
 animal emporté avec soi
-
-autres pays tiers
-
 au maximum 2 kg
 par personne ou par
 animal emporté avec soi
-
-tous les pays tiers,
-excepté les îles Féroé
-et l’Islande
 
 au maximum 20 kg par
 personne ou un poisson
 entier éviscéré sans
 limitation de poids par
 personne
-
-26
 
 916.443.106
 
@@ -1839,11 +1838,13 @@ c. Denrées alimentaires non mentionnées Croatie, îles Féroé,
 sous les ch. I, II ou III, let. a et b, telles Groenland, Islande
 que œufs et miel
 autres pays tiers
-Croatie, îles Féroé,
 d. Denrées alimentaires mentionnées
-sous le ch. I, let. b. et sous-produits ani- Groenland, Islande
-maux destinés à l’alimentation
+sous le ch. I, let. b. et sous-produits
+animaux destinés à l’alimentation
 des animaux de compagnie
+
+Croatie, îles Féroé,
+Groenland, Islande
 
 Conditions
 
