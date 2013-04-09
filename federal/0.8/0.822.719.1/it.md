@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Convenzione n. 81 dell'11 luglio 1947 concernente l'ispezione del lavoro nell'industria e nel commercio"
 lang: "it"
-version: "2008-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20080109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20080109-it-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20130410/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20130410-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 16 giugno 19492
 Strumenti di ratifica depositati dalla Svizzera il 13 luglio 1949
 Entrata in vigore per la Svizzera il 13 luglio 19503
 
-(Stato 17 agosto 2008)
+(Stato 10 aprile 2013)
 
 Parte I
 Ispezione del Lavoro nell’Industria
@@ -104,7 +104,7 @@ idonei ad esercitare le loro funzioni.
 
 2
 
-Ispezione del lavoro nell’industria e nel commercio - Convenzione
+Ispezione del lavoro nell’industria e nel commercio. Conv.
 
 0.822.719.1
 
@@ -207,7 +207,7 @@ adire l’autorità competente perché ingiunga che siano prese o faccia essa st
 prendere misure immediatamente eseguibili.
 4
 
-Ispezione del lavoro nell’industria e nel commercio - Convenzione
+Ispezione del lavoro nell’industria e nel commercio. Conv.
 
 0.822.719.1
 
@@ -230,9 +230,9 @@ avuto notizia nell’esercizio delle loro funzioni;
 c.
 
 dovranno considerare come assolutamente confidenziale la fonte di qualsiasi
-lagnanza che segnali loro un difetto nell’impianto o una contravvenzione alle
-disposizioni legali, e dovranno astenersi dal rivelare al datore di lavoro o al
-suo rappresentante d’aver proceduto ad un’ispezione in seguito ad una
+lagnanza che segnali loro un difetto nell’impianto o una contravvenzione
+alle disposizioni legali, e dovranno astenersi dal rivelare al datore di lavoro o
+al suo rappresentante d’aver proceduto ad un’ispezione in seguito ad una
 lagnanza.
 
 Art. 16
@@ -310,7 +310,7 @@ gli altri rientrino nel controllo di detta autorità centrale.
 
 6
 
-Ispezione del lavoro nell’industria e nel commercio - Convenzione
+Ispezione del lavoro nell’industria e nel commercio. Conv.
 
 0.822.719.1
 
@@ -372,8 +372,9 @@ convenzione, detta autorità può esonerare queste regioni dall’applicazione d
 convenzione, tanto in maniera generale quanto con le eccezioni che reputa adeguate
 in confronto di certi stabilimenti o di certi lavori.
 2. Ogni Membro deve indicare, nel suo primo rapporto annuale sull’applicazione
-della presente convenzione, da presentare conformemente all’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro6, qualsiasi regione per la
-quale si propone di ricorrere alle disposizioni del presente articolo, dando i motivi
+della presente convenzione, da presentare conformemente all’articolo 22 della
+Costituzione dell’Organizzazione internazionale del Lavoro6, qualsiasi regione per
+la quale si propone di ricorrere alle disposizioni del presente articolo, dando i motivi
 che giustificano siffatto modo di procedere. In seguito, nessun Membro potrà far
 capo alle disposizioni del presente articolo, salvo che per le regioni che avrà in tal
 modo indicato.
@@ -383,11 +384,12 @@ tali disposizioni.
 Art. 30
 1. Per quanto concerne i territori menzionati nell’articolo 35 della Costituzione
 dell’Organizzazione internazionale del Lavoro7, nel testo emendato dall’Istrumento
-d’emendamento alla Costituzione dell’Organizzazione internazionale del Lavoro, del
-1946, esclusi i territori contemplati nei capoversi quarto e quinto di detto articolo in
-tal modo emendato, ogni Membro dell’Organizzazione che ratifica la presente
+d’emendamento alla Costituzione dell’Organizzazione internazionale del Lavoro,
+del 1946, esclusi i territori contemplati nei capoversi quarto e quinto di detto articolo
+in tal modo emendato, ogni Membro dell’Organizzazione che ratifica la presente
 convenzione deve comunicare al Direttore generale dell’Ufficio internazionale del
-Lavoro, il più presto possibile dopo la sua ratificazione, una dichiarazione che designi:
+Lavoro, il più presto possibile dopo la sua ratificazione, una dichiarazione che
+designi:
 
 5
 6
@@ -399,7 +401,7 @@ RS 0.820.1
 RS 0.820.1
 RS 0.820.1
 
-Ispezione del lavoro nell’industria e nel commercio - Convenzione
+Ispezione del lavoro nell’industria e nel commercio. Conv.
 
 0.822.719.1
 
@@ -493,7 +495,7 @@ dopo la sua registrazione.
 
 10
 
-Ispezione del lavoro nell’industria e nel commercio - Convenzione
+Ispezione del lavoro nell’industria e nel commercio. Conv.
 
 0.822.719.1
 
@@ -529,8 +531,9 @@ comporterebbe, di pieno diritto e nonostante l’articolo 34 che precede, la
 disdetta immediata della presente convenzione, con riserva che la convenzione riveduta sia entrata in vigore;
 
 RS 0.120
-Nuovo testo giusta l’art. 1 della Conv. n. 116 del 26 giu. 1961, approvato dall’Ass. fed. il
-2 ott. 1962 ed entrato in vigore per la Svizzera dal 5 nov. 1962 (RS 0.822.721.6).
+Nuovo testo giusta l’art. 1 della Conv. n. 116 del 26 giu. 1961, approvato dall’AF il
+2 ott. 1962 ed entrato in vigore per la Svizzera dal 5 nov. 1962 (RU 1962 1413;
+FF 1962 947).
 
 11
 
@@ -549,11 +552,11 @@ I testi francese e inglese della presente convenzione fanno parimente fede.
 
 12
 
-Ispezione del lavoro nell’industria e nel commercio - Convenzione
-
 0.822.719.1
 
-Campo d’applicazione il 17 agosto 200811
+Ispezione del lavoro nell’industria e nel commercio. Conv.
+
+Campo d’applicazione il 10 aprile 201311
 Stati partecipanti
 
 Ratifica
@@ -564,17 +567,17 @@ successione (S)
 Albania
 Algeria
 Angola
-Antigua e Barbuda a
+Antigua e Barbudaa
 Arabia Saudita
 Argentina
 Armenia
-Australia a b
+Australiaa b
 Austria
 Azerbaigian
 Bahamas
 Bahrein
 Bangladesh
-Barbados a
+Barbadosa
 Belarus
 Belgio
 Belize
@@ -585,20 +588,19 @@ Brasile
 Bulgaria
 Burkina Faso
 Burundi
-Camerun a
+Cameruna
 Capo Verde
+Ceca, Repubblica
 Ciad
-Cina (Taiwan) a
 Cina
 Hong Kongc
 Macaod
 Cipro
-Colombia a
+Colombiaa
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Croazia
 
 18 agosto
 19 ottobre
@@ -624,10 +626,10 @@ Croazia
 29 dicembre
 21 maggio
 30 luglio
-25 maggio
+3 settembre
 16 ottobre
+16 marzo
 30 novembre
-13 febbraio
 
 2004
 1962 S
@@ -653,10 +655,10 @@ Croazia
 1949
 1974
 1971
-1970
-1979 S
-1965
 1962
+1979 S
+2011
+1965
 
 18 agosto
 19 ottobre
@@ -682,10 +684,10 @@ Croazia
 29 dicembre
 21 maggio
 30 luglio
-25 maggio
+3 settembre
 16 ottobre
+16 marzo
 30 novembre
-13 febbraio
 
 2005
 1962
@@ -711,10 +713,10 @@ Croazia
 1950
 1975
 1972
-1970
-1979
-1966
 1963
+1979
+2012
+1966
 
 6 giugno
 13 luglio
@@ -724,7 +726,6 @@ Croazia
 26 novembre
 19 aprile
 2 giugno
-8 ottobre
 
 1997
 1999
@@ -734,7 +735,6 @@ Croazia
 1999
 1968
 1960
-1991 S
 
 1° luglio
 20 dicembre
@@ -744,7 +744,6 @@ Croazia
 26 novembre
 19 aprile
 2 giugno
-8 ottobre
 
 1997
 1999
@@ -754,14 +753,15 @@ Croazia
 2000
 1969
 1961
-1991
 
 11
 
 Entrata in vigore
 
+RU 1972 717, 1973 1673, 1975 2498, 1982 834, 1983 612, 1985 288, 1987 1418, 1992
+723, 2005 1745, 2008 637 e 2013 1243.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 13
 
@@ -776,10 +776,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Cuba
+Croazia
 Côte d’Ivoire
+Cuba
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -791,46 +793,45 @@ Francia
 Guadalupa
 Guayana francese
 Martinica
-Nuova Caledonia e
+Nuova Caledoniae
 Polinesia francese
 Riunione
 St. Pierre e Miquelon
 Gabon
 Germania
 Ghana
-Giamaica a
+Giamaicaa
 Giappone
 Gibuti
 Giordania
 Grecia
-Grenada a
+Grenadaa
 Guatemala
 Guinea
 Guinea-Bissau
-Guyana a
+Guyanaa
 Haiti
 Honduras
-India a
+Indiaa
 Indonesia
 Iraq
 Irlanda
+Islanda
 Israele
 Italia
-Kazakstan
-Kenya
-Kirghizistan
-Kuwait
 
-7 settembre
+8 ottobre
 5 giugno
+7 settembre
 6 agosto
 28 febbraio
+22 settembre
 26 agosto
 11 ottobre
 15 giugno
 27 maggio
 1° febbraio
-19 aprile
+28 maggio
 20 gennaio
 16 dicembre
 27 aprile
@@ -859,27 +860,26 @@ Kuwait
 29 gennaio
 13 gennaio
 16 giugno
+24 marzo
 7 giugno
 22 ottobre
-6 luglio
-13 gennaio
-26 luglio
-23 novembre
 
 14
 
 Entrata in vigore
 
-1954
+1991 S
 1987
+1954
 1958
 1983
+1953
 1975
 1956
 1995
 1982
 2005
-1974 S
+2008
 1950
 1950
 1954 A
@@ -900,7 +900,7 @@ Entrata in vigore
 1979 S
 1952
 1959
-1977
+1977 S
 1966 S
 1952
 1983
@@ -908,23 +908,22 @@ Entrata in vigore
 2004
 1951
 1951
+2009
 1955
 1952
-2001
-1964 S
-2000
-1964
 
-7 settembre
+8 ottobre
 5 giugno
+7 settembre
 6 agosto
 28 febbraio
+22 settembre
 26 agosto
 11 ottobre
 15 giugno
 27 maggio
 1° febbraio
-19 aprile
+28 maggio
 20 gennaio
 16 dicembre
 27 aprile
@@ -953,23 +952,22 @@ Entrata in vigore
 29 gennaio
 13 gennaio
 16 giugno
+24 marzo
 7 giugno
 22 ottobre
-6 luglio
-13 gennaio
-26 luglio
-23 novembre
 
-1955
+1991
 1988
+1955
 1959
 1984
+1954
 1976
 1957
 1996
 1983
 2006
-1974
+2009
 1951
 1951
 1955
@@ -998,14 +996,13 @@ Entrata in vigore
 2005
 1952
 1952
+2010
 1956
 1953
-2002
-1964
-2001
-1965
 
-Ispezione del lavoro nell’industria e nel commercio - Convenzione
+0.822.719.1
+
+Ispezione del lavoro nell’industria e nel commercio. Conv.
 
 Stati partecipanti
 
@@ -1014,6 +1011,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Kazakstan
+Kenya
+Kirghizistan
+Kuwait
 Lesotho
 Lettonia
 Libano
@@ -1026,7 +1029,7 @@ Madagascar
 Malawi
 Malaysia
 Mali
-Malta a
+Maltaa
 Marocco
 Mauritania
 Maurizio
@@ -1034,12 +1037,15 @@ Moldova
 Montenegro
 Mozambico
 Niger
-Nigeria a
+Nigeriaa
 Norvegia
-Nuova Zelanda a
+Nuova Zelandaa
 Paesi Bassi
-Antille olandesi
-Aruba f
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Paraguay
@@ -1047,18 +1053,14 @@ Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito a *
+Regno Unitoa *
 Gibilterra
 Rep. Centrafricana
-Repubblica Dominicana
-Romania
-Ruanda
-Russia
-Saint Vincent e Grenadine
-Salomone, Isole
-Senegal
-Seicelle
 
+6 luglio
+13 gennaio
+26 luglio
+23 novembre
 14 giugno
 25 luglio
 26 luglio
@@ -1084,30 +1086,12 @@ Seicelle
 30 novembre
 15 settembre
 15 settembre
-1° gennaio
-10 ottobre
-3 giugno
-28 agosto
-1° febbraio
-2 giugno
-12 dicembre
-18 agosto
-28 giugno
-22 marzo
-9 giugno
-22 settembre
-6 giugno
-2 dicembre
-2 luglio
-21 ottobre
-6 agosto
-22 ottobre
-28 ottobre
+15 settembre
 
-0.822.719.1
-
-Entrata in vigore
-
+2001
+1964 S
+2000
+1964
 2001
 1994
 1962
@@ -1133,26 +1117,12 @@ Entrata in vigore
 1959
 1951
 1951
-1986
-1953
-1958
-1967
-1960
-1995
-1962
-1976
-1949
-1958 A
-1964
-1953
-1973
-1980
-1998
-1998 S
-1985 S
-1962
-2005
+1951
 
+6 luglio
+13 gennaio
+26 luglio
+23 novembre
 14 giugno
 25 luglio
 26 luglio
@@ -1178,26 +1148,12 @@ Entrata in vigore
 30 novembre
 15 settembre
 15 settembre
-1° gennaio
-10 ottobre
-3 giugno
-28 agosto
-1° febbraio
-2 giugno
-2 febbraio
-18 agosto
-28 giugno
-22 marzo
-9 giugno
-22 settembre
-6 giugno
-2 dicembre
-2 luglio
-21 ottobre
-6 agosto
-22 ottobre
-28 ottobre
+15 settembre
 
+2002
+1964
+2001
+1965
 2002
 1995
 1963
@@ -1223,7 +1179,49 @@ Entrata in vigore
 1960
 1952
 1952
-1986
+1952
+
+15 settembre
+15 settembre
+10 ottobre
+3 giugno
+28 agosto
+1° febbraio
+2 giugno
+12 dicembre
+18 agosto
+28 giugno
+22 marzo
+9 giugno
+
+1951
+1951
+1953
+1958
+1967
+1960
+1995
+1962
+1976
+1949
+1958 A
+1964
+
+15 settembre
+15 settembre
+10 ottobre
+3 giugno
+28 agosto
+1° febbraio
+2 giugno
+2 febbraio
+18 agosto
+28 giugno
+22 marzo
+9 giugno
+
+1952
+1952
 1954
 1959
 1968
@@ -1234,14 +1232,7 @@ Entrata in vigore
 1950
 1959
 1965
-1954
-1974
-1981
-1999
-1998
-1985
-1963
-2006
+
 15
 
 0.822.719.1
@@ -1255,10 +1246,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Romania
+Ruanda
+Russia
+Saint Vincent e Grenadine
+Salomone, Isole
+São Tomé e Príncipe
+Seicelle
+Senegal
 Serbia
-Sierra Leone a
+Sierra Leonea
 Singapore
 Siria
+Slovacchia
 Slovenia
 Spagna
 Sri Lanka
@@ -1267,13 +1267,15 @@ Suriname
 Svezia
 Svizzera
 Swaziland
-São Tomé e Príncipe
-Tanzania a
+Tagikistan
+Taipei cinese (Taiwan)a
+Tanzaniaa
+Togo
 Trinidad e Tobago
 Tunisia
 Turchia
 Ucraina
-Uganda a
+Ugandaa
 Ungheria
 Uruguay
 Venezuela
@@ -1281,10 +1283,19 @@ Vietnam
 Yemen
 Zimbabwe
 
+6 giugno
+2 dicembre
+2 luglio
+21 ottobre
+6 agosto
+1° giugno
+28 ottobre
+22 ottobre
 24 novembre
 13 giugno
 25 ottobre
 26 luglio
+17 settembre
 29 maggio
 30 maggio
 3 aprile
@@ -1293,8 +1304,10 @@ Zimbabwe
 25 novembre
 13 luglio
 5 giugno
-1° giugno
+21 ottobre
+13 febbraio
 30 gennaio
+30 marzo
 17 agosto
 15 maggio
 5 marzo
@@ -1307,12 +1320,34 @@ Zimbabwe
 29 luglio
 16 settembre
 
+*
+
+Riserve e dichiarazioni, vedi qui appresso.
+
+a
+
+Questo Stato è parte alla Conv. esclusa la parte II.
+La Conv. non è applicabile a Norfolk.
+
+b
+
+16
+
 Entrata in vigore
 
+1973
+1980
+1998
+1998 S
+1985 S
+1982 S
+2005
+1962
 2000 S
 1961 S
 1965 S
 1960
+2009
 1992 S
 1960
 1956
@@ -1321,8 +1356,10 @@ Entrata in vigore
 1949
 1949
 1981
-1982 S
+2009
+1962
 1962 S
+2012
 2007
 1957
 1951
@@ -1335,10 +1372,19 @@ Entrata in vigore
 1976
 1993
 
+6 giugno
+2 dicembre
+2 luglio
+21 ottobre
+6 agosto
+1° giugno
+28 ottobre
+22 ottobre
 18 agosto
 13 giugno
 25 ottobre
 26 luglio
+17 settembre
 29 maggio
 30 maggio
 3 aprile
@@ -1347,8 +1393,10 @@ Entrata in vigore
 25 novembre
 13 luglio
 5 giugno
-1° giugno
+21 ottobre
+13 febbraio
 30 gennaio
+30 marzo
 17 agosto
 15 maggio
 5 marzo
@@ -1361,10 +1409,19 @@ Entrata in vigore
 29 luglio
 16 settembre
 
+1974
+1981
+1999
+1998
+1985
+1982
+2006
+1963
 1956
 1961
 1965
 1961
+2010
 1992
 1961
 1957
@@ -1373,12 +1430,14 @@ Entrata in vigore
 1950
 1950
 1982
-1982
+2010
+1963
 1962
+2013
 2008
 1958
 1952
-2004
+2005
 1963
 1995
 1974
@@ -1387,36 +1446,31 @@ Entrata in vigore
 1977
 1994
 
-*
+Ispezione del lavoro nell’industria e nel commercio. Conv.
 
-Riserve e dichiarazioni, vedi qui appresso.
+Stati partecipanti
 
-a
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
 
-Questo Stato è parte alla Conv. esclusa la parte II.
-La conv. non è applicabile a Norfolk.
+0.822.719.1
+
+Entrata in vigore
+
+c
+
 Dal 22 mar. 1959 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong
 Kong dal 1° lug. 1997.
-In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Convenzione è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
-La Conv. è applicabile alla Nouva-Caledonia senza modifica, dal 5 apr. 2000.
-Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
-sulle relazioni di diritto costituzionale interne al Regno.
-
-b
-c
-
 d
+In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Conv. è
+applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
 e
-f
-
-16
-
-Ispezione del lavoro nell’industria e nel commercio - Convenzione
-
-0.822.719.1
+La Conv. è applicabile alla Nouva-Caledonia senza modifica, dal 5 apr. 2000.
 
 Riserve e dichiarazioni
 Regno Unito
