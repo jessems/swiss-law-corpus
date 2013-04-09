@@ -4,14 +4,14 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Wiener Übereinkommen vom 24. April 1963 über konsularische Beziehungen"
 lang: "de"
-version: "2010-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20100408/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20100408-de-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20130410/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20130410-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.191.02
-
 Übersetzung1
+
+0.191.02
 
 Wiener Übereinkommen
 über konsularische Beziehungen
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 19642
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 1965
 In Kraft getreten für die Schweiz am 19. März 1967
 
-(Stand am 8. April 2010)
+(Stand am 10. April 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk dessen, dass zwischen den Völkern von alters her konsularische Beziehungen aufgenommen worden sind,
@@ -36,16 +36,6 @@ wirksame Wahrnehmung ihrer Aufgaben im Namen ihres Staates zu gewährleisten,
 unter Bekräftigung des Grundsatzes, dass die Regeln des Völkergewohnheitsrechts
 auch weiterhin für alle Fragen gelten, die nicht ausdrücklich in diesem Übereinkommen geregelt sind,
 haben folgendes vereinbart:
-Art. 1
-
-Begriffsbestimmungen
-
-1. Im Sinne dieses Übereinkommens haben die nachstehenden Ausdrücke folgende
-Bedeutung:
-a.
-
-der Ausdruck «konsularischer Posten» bezeichnet jedes Generalkonsulat,
-Konsulat, Vizekonsulat und jede Konsularagentur;
 
 AS 1968 887; BBl 1964 II 457
 1
@@ -59,8 +49,18 @@ SR 0.191.01
 1
 
 0.191.02
+Art. 1
 
 Konsularische Beziehungen
+
+Begriffsbestimmungen
+
+1. Im Sinne dieses Übereinkommens haben die nachstehenden Ausdrücke folgende
+Bedeutung:
+a.
+
+der Ausdruck «konsularischer Posten» bezeichnet jedes Generalkonsulat,
+Konsulat, Vizekonsulat und jede Konsularagentur;
 
 b.
 
@@ -165,8 +165,8 @@ Konsularische Aufgaben
 Die konsularischen Aufgaben bestehen darin,
 a.
 
-die Interessen des Entsendestaates sowie seiner Angehörigen, und zwar
-sowohl natürlicher als auch juristischer Personen, im Empfangsstaat innerhalb der völkerrechtlich zulässigen’ Grenzen zu schützen;
+die Interessen des Entsendestaates sowie seiner Angehörigen, und zwar sowohl natürlicher als auch juristischer Personen, im Empfangsstaat innerhalb
+der völkerrechtlich zulässigen’ Grenzen zu schützen;
 
 3
 
@@ -185,8 +185,8 @@ wissenschaftlicher Beziehungen zwischen dem Entsendestaat und dem Empfangsstaat 
 c.
 
 sich mit allen rechtmässigen Mitteln über Verhältnisse und Entwicklungen
-im kommerziellen, wirtschaftlichen, kulturellen und wissenschaftlichen
-Leben des Empfangsstaats zu unterrichten, an die Regierung des Entsendestaats darüber zu berichten und interessierten Personen Auskünfte zu erteilen;
+im kommerziellen, wirtschaftlichen, kulturellen und wissenschaftlichen Leben des Empfangsstaats zu unterrichten, an die Regierung des Entsendestaats
+darüber zu berichten und interessierten Personen Auskünfte zu erteilen;
 
 d.
 
@@ -200,9 +200,7 @@ juristischen Personen, Hilfe und Beistand zu leisten;
 
 f.
 
-notarielle, zivilstandsamtliche und ähnliche Befugnisse auszuüben sowie
-bestimmte Verwaltungsaufgaben wahrzunehmen, soweit die Gesetze und
-sonstigen Rechtsvorschriften des Empfangsstaats dem nicht entgegenstehen;
+notarielle, zivilstandsamtliche und ähnliche Befugnisse auszuüben sowie bestimmte Verwaltungsaufgaben wahrzunehmen, soweit die Gesetze und sonstigen Rechtsvorschriften des Empfangsstaats dem nicht entgegenstehen;
 
 g.
 
@@ -217,11 +215,9 @@ Vormundschaft oder Beistandschaft erforderlich ist;
 
 i.
 
-vorbehaltlich der im Empfangsstaat geltenden Gepflogenheiten und Verfahren die Angehörigen des Entsendestaats vor den Gerichten und anderen
-Behörden des Empfangsstaats zu vertreten oder für ihre angemessene Vertretung zu sorgen, um entsprechend den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaats vorläufige Massnahmen zur Wahrung der
+vorbehaltlich der im Empfangsstaat geltenden Gepflogenheiten und Verfahren die Angehörigen des Entsendestaats vor den Gerichten und anderen Behörden des Empfangsstaats zu vertreten oder für ihre angemessene Vertretung zu sorgen, um entsprechend den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaats vorläufige Massnahmen zur Wahrung der
 Rechte und Interessen dieser Staatsangehörigen zu erwirken, wenn diese
-wegen Abwesenheit oder aus irgendeinem andern Grund ihre Rechte und
-Interessen nicht selbst rechtzeitig verteidigen können;
+wegen Abwesenheit oder aus irgendeinem andern Grund ihre Rechte und Interessen nicht selbst rechtzeitig verteidigen können;
 
 j.
 
@@ -434,9 +430,6 @@ des konsularischen Personals nach freiem Ermessen.
 2. Namen und Vornamen, Kategorie und Klasse aller Konsularbeamten, die nicht
 Chefs eines konsularischen Postens sind, notifiziert der Entsendestaat dem Empfangsstaat so rechtzeitig, dass dieser, falls er es wünscht, die ihm in Artikel 23
 Ziffer 3 gewährten Rechte ausüben kann.
-3. Der Entsendestaat kann, wenn es seine Gesetze und sonstigen Rechtsvorschriften
-erfordern, vom Empfangsstaat verlangen, einem Konsularbeamten, der nicht Chef
-eines konsularischen Posten ist, ein Exequatur zu erteilen.
 
 8
 
@@ -444,6 +437,9 @@ Wiener Übereink.
 
 0.191.02
 
+3. Der Entsendestaat kann, wenn es seine Gesetze und sonstigen Rechtsvorschriften
+erfordern, vom Empfangsstaat verlangen, einem Konsularbeamten, der nicht Chef
+eines konsularischen Posten ist, ein Exequatur zu erteilen.
 4. Der Empfangsstaat kann, wenn es seine Gesetze und sonstigen Rechtsvorschriften erfordern, einem Konsularbeamten, der nicht Chef eines konsularischen Postens
 ist, ein Exequatur erteilen.
 Art. 20
@@ -481,16 +477,15 @@ der Empfangsstaat entweder der betreffenden Person das Exequatur entziehen oder
 sie nicht weiterhin als Mitglied des konsularischen Personals betrachten.
 3. Eine zum Mitglied eines konsularischen Postens ernannte Person kann als nicht
 genehm erklärt werden, bevor sie im Hoheitsgebiet des Empfangsstaats eintrifft
-oder, wenn sie sich bereits dort befindet, bevor sie ihr Amt auf dem konsularischen
-Posten antritt. In diesen Fällen hat der Entsendestaat die Ernennung rückgängig zu
-machen.
-
 9
 
 0.191.02
 
 Konsularische Beziehungen
 
+oder, wenn sie sich bereits dort befindet, bevor sie ihr Amt auf dem konsularischen
+Posten antritt. In diesen Fällen hat der Entsendestaat die Ernennung rückgängig zu
+machen.
 4. In den Ziffern 1 und 3 genannten Fällen ist der Empfangsstaat nicht verpflichtet,
 dem Entsendestaat die Gründe für seine Entscheidung mitzuteilen.
 Art. 24
@@ -534,6 +529,9 @@ konsularischen Postens
 
 Die dienstliche Tätigkeit eines Mitglieds eines konsularischen Postens wird unter
 anderem dadurch beendet,
+
+10
+
 a.
 
 dass der Entsendestaat dem Empfangsstaat die Beendigung seiner dienstlichen Tätigkeit notifiziert,
@@ -546,18 +544,16 @@ c.
 
 dass der Empfangsstaat dem Entsendestaat notifiziert, er betrachte die betreffende Person nicht mehr als Mitglied des konsularischen Personals.
 
+Wiener Übereink.
+
 Art. 26
+
+0.191.02
 
 Abreise aus dem Hoheitsgebiet des Empfangsstaats
 
 Der Empfangsstaat gewährt, auch im Fall eines bewaffneten Konflikts, den Mitgliedern des konsularischen Postens und den Mitgliedern des Privatpersonals, die nicht
-seine Staatsangehörigen sind, sowie den mit ihnen im gemeinsamen Haushalt leben10
-
-Wiener Übereink.
-
-0.191.02
-
-den Familienmitgliedern, ungeachtet ihrer Staatsangehörigkeit, die Zeit und die
+seine Staatsangehörigen sind, sowie den mit ihnen im gemeinsamen Haushalt lebenden Familienmitgliedern, ungeachtet ihrer Staatsangehörigkeit, die Zeit und die
 Erleichterungen, die erforderlich sind, damit sie ihre Abreise vorbereiten und sein
 Hoheitsgebiet so bald wie möglich nach Beendigung ihrer dienstlichen Tätigkeit
 verlassen können. Insbesondere stellt er ihnen im Bedarfsfall die benötigten Beförderungsmittel für sie selbst und ihre Vermögensgegenstände mit Ausnahme derjenigen zur Verfügung, die im Empfangsstaat erworben worden sind und deren Ausfuhr
@@ -592,8 +588,7 @@ Besitzt der Entsendestaat, obwohl er im Empfangsstaat nicht durch eine diplomati
 konsularischen Posten, so kann diesem die Obhut der Räumlichkeiten des
 geschlossenen konsularischen Postens, des darin befindlichen Vermögens
 und der konsularischen Archive sowie mit Zustimmung des Empfangsstaats
-die Wahrnehmung der konsularischen Aufgaben im Amtsbezirk des
-geschlossenen konsularischen Postens übertragen werden;
+die Wahrnehmung der konsularischen Aufgaben im Amtsbezirk des geschlossenen konsularischen Postens übertragen werden;
 
 b.
 
@@ -702,9 +697,8 @@ Postens für alle amtlichen Zwecke. Der konsularische Posten kann sich im Verkeh
 mit der Regierung, den diplomatischen Missionen und den anderen konsularischen
 Posten des Entsendestaats, wo immer sie sich befinden, aller geeigneten Mittel
 einschliesslich diplomatischer oder konsularischer Kuriere, diplomatischen oder
-konsularischen Kuriergepäcks und verschlüsselter Nachrichten bedienen. Das
-Errichten und Betreiben einer Funksendeanlage ist dem konsularischen Posten
-jedoch nur mit Zustimmung des Empfangsstaats gestattet.
+konsularischen Kuriergepäcks und verschlüsselter Nachrichten bedienen. Das Errichten und Betreiben einer Funksendeanlage ist dem konsularischen Posten jedoch
+nur mit Zustimmung des Empfangsstaats gestattet.
 
 13
 
@@ -716,8 +710,7 @@ Konsularische Beziehungen
 «amtliche Korrespondenz» gilt die gesamte Korrespondenz, welche den konsularischen Posten und seine Aufgaben betrifft.
 3. Das konsularische Kuriergepäck darf weder geöffnet noch zurückgehalten werden. Haben jedoch die zuständigen Behörden des Empfangsstaats triftige Gründe für
 die Annahme, dass das Gepäck etwas anderes als Korrespondenz, Schriftstücke und
-Gegenstände im Sinne von Ziffer 4 enthält, so können sie verlangen, dass ein
-ermächtigter Vertreter des Entsendestaates es in ihrer Gegenwart öffnet. Lehnen die
+Gegenstände im Sinne von Ziffer 4 enthält, so können sie verlangen, dass ein ermächtigter Vertreter des Entsendestaates es in ihrer Gegenwart öffnet. Lehnen die
 Behörden des Entsendestaats dieses Verlangen ab, so wird das Gepäck an seinen
 Ursprungsort zurückbefördert.
 4. Gepäckstücke, die das konsularische Kuriergepäck bilden, müssen äusserlich
@@ -775,13 +768,11 @@ c.
 
 Konsularbeamte sind berechtigt, einen Angehörigen des Entsendestaats, der
 inhaftiert oder in Untersuchungshaft genommen oder dem anderweitig die
-Freiheit entzogen ist, aufzusuchen, mit ihm zu sprechen und zu korrespondieren sowie für seine Vertretung vor Gericht zu sorgen. Sie sind ferner
-berechtigt, einen Angehörigen des Entsendestaats aufzusuchen, der in ihrem
+Freiheit entzogen ist, aufzusuchen, mit ihm zu sprechen und zu korrespondieren sowie für seine Vertretung vor Gericht zu sorgen. Sie sind ferner berechtigt, einen Angehörigen des Entsendestaats aufzusuchen, der in ihrem
 Konsularbezirk auf Grund einer Verurteilung inhaftiert oder dem dort auf
 Grund einer Verurteilung anderweitig die Freiheit entzogen ist. Jedoch dürfen Konsularbeamte nicht für einen Staatsangehörigen, der inhaftiert oder in
 Untersuchungshaft genommen oder dem anderweitig die Freiheit entzogen
-ist, tätig werden, wenn der Betroffene ausdrücklich Einspruch dagegen
-erhebt.
+ist, tätig werden, wenn der Betroffene ausdrücklich Einspruch dagegen erhebt.
 
 2. Die in Ziffer 1 genannten Rechte sind nach Massgabe der Gesetze und sonstigen
 Rechtsvorschriften des Empfangsstaats auszuüben; hierbei wird jedoch vorausgesetzt, dass diese Gesetze und sonstigen Rechtsvorschriften es ermöglichen, die
@@ -799,9 +790,8 @@ beim Tod eines Angehörigen des Entsendestaats unverzüglich den konsularischen 
 
 b.
 
-den zuständigen konsularischen Posten unverzüglich von allen Fällen zu
-benachrichtigen, in denen die Bestellung eines Vormundes oder Beistandes
-im Interesse eines minderjährigen oder anderen nicht voll handlungsfähigen
+den zuständigen konsularischen Posten unverzüglich von allen Fällen zu benachrichtigen, in denen die Bestellung eines Vormundes oder Beistandes im
+Interesse eines minderjährigen oder anderen nicht voll handlungsfähigen
 Angehörigen des Entsendestaats angebracht erscheint. Die Anwendung der
 Gesetze und sonstigen Rechtsvorschriften des Empfangsstaats bleibt jedoch
 hinsichtlich der Bestellung dieses Vormundes oder Beistandes unberührt;
@@ -916,8 +906,7 @@ ihn nicht bei der Wahrnehmung seiner konsularischen Aufgaben behindern. Sie
 kann, soweit möglich, seine Aussage in seiner Wohnung oder in den Räumlichkeiten
 des konsularischen Postens oder eine schriftliche Erklärung von ihm entgegennehmen.
 3. Mitglieder eines konsularischen Postens sind nicht verpflichtet, Zeugenaussagen
-über Angelegenheiten zu machen, die mit der Wahrnehmung ihrer Aufgaben
-zusammenhängen, oder die darauf bezüglichen amtlichen Korrespondenzen und
+über Angelegenheiten zu machen, die mit der Wahrnehmung ihrer Aufgaben zusammenhängen, oder die darauf bezüglichen amtlichen Korrespondenzen und
 Schriftstücke vorzulegen. Sie sind auch berechtigt, die Aussage als Sachverständige
 über das Recht des Entsendestaats zu verweigern.
 
@@ -971,14 +960,15 @@ Befreiung vom System der sozialen Sicherheit
 1. Vorbehaltlich der Ziffer 3 sind die Mitglieder des konsularischen Postens in
 Bezug auf ihre Dienste für den Entsendestaat und die mit ihnen im gemeinsamen
 Haushalt lebenden Familienangehörigen von den im Empfangsstaat geltenden Vorschriften über soziale Sicherheit befreit.
-2. Die in Ziffer 1 vorgesehene Befreiung gilt auch für die Mitglieder des Privatpersonals, die ausschliesslich bei Mitgliedern des konsularischen Postens beschäftigt
-sind, sofern sie
+
 18
 
 Wiener Übereink.
 
 0.191.02
 
+2. Die in Ziffer 1 vorgesehene Befreiung gilt auch für die Mitglieder des Privatpersonals, die ausschliesslich bei Mitgliedern des konsularischen Postens beschäftigt
+sind, sofern sie
 a.
 
 weder Angehörige des Empfangsstaats noch dort ständig ansässig sind und
@@ -1055,8 +1045,8 @@ Gegenstände für den persönlichen Gebrauch des Konsularbeamten und der
 mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder, einschliesslich der für seine Einrichtung vorgesehenen Gegenstände. Die zum
 Verbrauch bestimmten Gegenstände dürfen die für die unmittelbare Verwendung durch die Beteiligten erforderlichen Mengen nicht überschreiten.
 
-2. Konsularangestellte geniessen die in Ziffer 1 vorgesehenen Vorrechte und
-Befreiungen in Bezug auf Gegenstände, die anlässlich ihrer Ersteinrichtung eingeführt werden.
+2. Konsularangestellte geniessen die in Ziffer 1 vorgesehenen Vorrechte und Befreiungen in Bezug auf Gegenstände, die anlässlich ihrer Ersteinrichtung eingeführt
+werden.
 3. Konsularbeamte und die mit ihnen im gemeinsamen Haushalt lebenden Familienmitglieder geniessen Befreiung von der Zollkontrolle ihres mitgeführten persönlichen Gepäcks. Es darf nur kontrolliert werden, wenn triftige Gründe für die Vermutung vorliegen, dass es Gegenstände enthält, die in Ziffer 1 Buchstabe b nicht
 bezeichnet sind oder deren Ein- oder Ausfuhr nach den Gesetzen und sonstigen
 Rechtsvorschriften des Empfangsstaats verboten ist oder die dessen Gesetzen und
@@ -1115,8 +1105,7 @@ Familie oder des Privatpersonals in das Hoheitsgebiet des Empfangstaates einreis
 oder in dem sie Mitglied der Familie oder Privatpersonals werden, je nachdem,
 welcher Zeitpunkt am spätestens liegt.
 3. Ist die dienstliche Tätigkeit eines Mitglieds eines konsularischen Postens beendet,
-so werden seine Vorrechte und Immunitäten sowie diejenigen der mit ihm im
-gemeinsamen Haushalt lebenden Familienangehörigen und der Mitglieder seines
+so werden seine Vorrechte und Immunitäten sowie diejenigen der mit ihm im gemeinsamen Haushalt lebenden Familienangehörigen und der Mitglieder seines
 Privatpersonals normalerweise im Zeitpunkt der Ausreise des Betreffenden aus dem
 Empfangsstaat oder nach Ablauf einer hierfür gewährten angemessenen Frist hinfällig, je nachdem, welcher Zeitpunkt früher liegt; bis zu diesem Zeitpunkt bleiben sie
 bestehen, und zwar auch im Fall eines bewaffneten Konflikts. Die Vorrechte und
@@ -1181,19 +1170,19 @@ Haftpflichtversicherung
 
 Die Mitglieder des konsularischen Postens haben allen Verpflichtungen nachzukommen, die in den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaats
 in Bezug auf die Haftpflichtversicherung für die von ihnen benützten Land-, Wasseroder Luftfahrzeuge vorgesehen sind.
-Art. 57
-
-Sonderbestimmungen über private Erwerbstätigkeit
-
-1. Berufs-Konsularbeamte dürfen im Empfangsstaat keinen freien Beruf und keine
-gewerbliche Tätigkeit ausüben, die auf persönlichen Gewinn gerichtet sind.
 
 22
 
 Wiener Übereink.
 
+Art. 57
+
 0.191.02
 
+Sonderbestimmungen über private Erwerbstätigkeit
+
+1. Berufs-Konsularbeamte dürfen im Empfangsstaat keinen freien Beruf und keine
+gewerbliche Tätigkeit ausüben, die auf persönlichen Gewinn gerichtet sind.
 2. Die in diesem Kapitel vorgesehenen Vorrechte und Immunitäten werden folgenden Personen nicht gewährt:
 a.
 
@@ -1202,8 +1191,7 @@ im Empfangsstaat eine private Erwerbstätigkeit ausüben;
 
 b.
 
-Mitgliedern der Familie oder des Privatpersonals der unter Buchstabe a
-bezeichneten Personen;
+Mitgliedern der Familie oder des Privatpersonals der unter Buchstabe a bezeichneten Personen;
 
 c.
 
@@ -1221,9 +1209,7 @@ Immunitäten
 1. Die Artikel 28, 29, 30, 34, 35, 36, 37, 38 und 39, Artikel 54 Ziffer 3 und Artikel 55 Ziffern 2 und 3 gelten für konsularische Posten, die von Honorar-Konsularbeamten geleitet werden. Ausserdem bestimmen sich die Erleichterungen, Vorrechte
 und Immunitäten dieser konsularischen Posten nach den Artikeln 59, 60, 61 und 62.
 2. Die Artikel 42 und 43, Artikel 44 Ziffer 3, die Artikel 45 und 53 und Artikel 55
-Ziffer 1 gelten für Honorar-Konsularbeamte. Ausserdem bestimmen sich die
-Erleichterungen, Vorrechte und Immunitäten dieser Konsularbeamten nach den
-Artikeln 63, 64, 65, 66 und 67.
+Ziffer 1 gelten für Honorar-Konsularbeamte. Ausserdem bestimmen sich die Erleichterungen, Vorrechte und Immunitäten dieser Konsularbeamten nach den Artikeln 63, 64, 65, 66 und 67.
 3. Die in diesem Übereinkommen vorgesehenen Vorrechte und Immunitäten gelten
 nicht für Familienmitglieder eines Honorar-Konsularbeamten oder eines Konsularangestellten, der auf einem Honorar-Konsularbeamten geleiteten konsularischen
 Posten beschäftigt ist.
@@ -1237,19 +1223,18 @@ Der Empfangsstaat trifft alle erforderlichen Massnahmen, um die konsularischen
 Räumlichkeiten eines von einem Honorar-Konsularbeamten geleiteten konsularischen Postens vor jedem Eindringen und jeder Beschädigung zu schützen und um zu
 verhindern, dass der Friede des konsularischen Postens gestört oder seine Würde
 beeinträchtigt wird.
+
+23
+
+0.191.02
 Art. 60
+
+Konsularische Beziehungen
 
 Befreiung der konsularischen Räumlichkeiten von der Besteuerung
 
 1. Die konsularischen Räumlichkeiten eines von einem Honorar-Konsularbeamten
 geleiteten konsularischen Postens, die im Eigentum des Entsendestaats stehen oder
-
-23
-
-0.191.02
-
-Konsularische Beziehungen
-
 von diesem gemietet oder gepachtet sind, geniessen Befreiung von allen staatlichen,
 regionalen und kommunalen Steuern oder sonstigen Abgaben, soweit diese nicht als
 Vergütung für bestimmte Dienstleistungen erhoben werden.
@@ -1303,7 +1288,8 @@ Art. 65
 
 0.191.02
 
-Befreiung von der Anmeldepflicht für Ausländer und der Aufenthaltsbewilligung
+Befreiung von der Anmeldepflicht für Ausländer und der
+Aufenthaltsbewilligung
 
 Honorar-Konsularbeamte mit Ausnahme jener, die im Empfangsstaat einen freien
 Beruf oder eine gewerbliche Tätigkeit ausüben, welche auf persönlichen Gewinn
@@ -1410,8 +1396,7 @@ einschränkend anwendet, weil sie im Entsendestaat auf seine eigenen konsularisc
 b.
 
 wenn Staaten auf Grund von Gewohnheit oder Vereinbarung einander eine
-günstigere Behandlung gewähren, als es nach diesem Übereinkommen
-erforderlich ist.
+günstigere Behandlung gewähren, als es nach diesem Übereinkommen erforderlich ist.
 
 Art. 73
 
@@ -1472,8 +1457,7 @@ Der Generalsekretär der Vereinten Nationen notifiziert allen Staaten, die einer
 Artikel 74 bezeichneten vier Kategorien angehören,
 a.
 
-die Unterzeichnungen dieses Übereinkommens und die Hinterlegung der
-Ratifikations- oder Beitrittsurkunden gemäss den Artikeln 74,75 und 76;
+die Unterzeichnungen dieses Übereinkommens und die Hinterlegung der Ratifikations- oder Beitrittsurkunden gemäss den Artikeln 74,75 und 76;
 
 b.
 
@@ -1498,13 +1482,12 @@ Geschehen zu Wien am vierundzwanzigsten April neunzehnhundertdreiundsechzig.
 
 Wiener Übereink.
 
-Geltungsbereich des Übereinkommens am 8. April 20105
+Geltungsbereich am 10. April 20135
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1544,9 +1527,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Eritrea
-Estland
-Fidschi*
 
 21. Juni
 1965 B
@@ -1609,12 +1589,6 @@ Fidschi*
 1965
 19. Januar
 1973 B
-14. Januar
-1997 B
-21. Oktober
-1991 B
-28. April
-1972 B
 
 19. März
 1967
@@ -1679,16 +1653,13 @@ Fidschi*
 1967
 18. Februar
 1973
-13. Februar
-1997
-20. November 1991
-28. Mai
-1972
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1974 1275, 1976 1464, 1977 1410, 1979 559, 1980 328, 1981 2062, 1982 2076,
+1984 196 421, 1985 370, 1987 466, 1988 1636, 1990 323, 1993 2348, 2004 1377,
+2006 3321, 2010 1621 und 2013 1237. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 29
 
@@ -1700,14 +1671,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Eritrea
+Estland
+Fidschi*
 Finnland* **
 Frankreich**
 Gabun
+Gambia
 Georgien
 Ghana
 Grenada
@@ -1745,14 +1719,20 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
-Laos
-Lesotho*
 
+14. Januar
+1997 B
+21. Oktober
+1991 B
+28. April
+1972 B
 2. Juli
 1980
 31. Dezember 1970
 23. Februar
 1965
+28. März
+2013 B
 12. Juli
 1993 B
 4. Oktober
@@ -1822,17 +1802,20 @@ Lesotho*
 1965
 31. Juli
 1975
-9. August
-1973 B
-26. Juli
-1972 B
 
+13. Februar
+1997
+20. November 1991
+28. Mai
+1972
 1. August
 1980
 30. Januar
 1971
 19. März
 1967
+27. April
+2013
 11. August
 1993
 19. März
@@ -1900,9 +1883,6 @@ Lesotho*
 1967
 30. August
 1975
-8. September 1973
-25. August
-1972
 
 30
 
@@ -1914,11 +1894,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Laos
+Lesotho*
 Lettland
 Libanon
 Liberia
@@ -1946,22 +1927,26 @@ Montenegro
 Mosambik
 Myanmar*
 Namibia
+Nauru
 Nepal
 Neuseelanda
 Nicaragua
 Niederlandeb* **
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen*
 Oman
 Österreich
-Pakistan
-Panama
-Papua-Neuguinea
-Paraguay
 
+9. August
+1973 B
+26. Juli
+1972 B
 13. Februar
 1992 B
 20. März
@@ -2013,32 +1998,18 @@ Paraguay
 2. Januar
 1997 B
 14. September 1992 B
+14. Dezember 2012 B
 28. September 1965 B
 10. September 1974 B
 31. Oktober
 1975 B
 17. Dezember 1985 B
-17. Februar
-1985 B
-17. Februar
-1985 B
-26. April
-1966
-22. Januar
-1968 B
-13. Februar
-1980
-31. Mai
-1974 B
-12. Juni
-1969
-14. April
-1969 B
-28. August
-1967
-4. Dezember 1975 N
-23. Dezember 1969 B
+17. Dezember 1985 B
+17. Dezember 1985 B
 
+8. September 1973
+25. August
+1972
 14. März
 1992
 19. April
@@ -2089,6 +2060,8 @@ Paraguay
 1997
 14. Oktober
 1992
+13. Januar
+2013
 19. März
 1967
 10. Oktober
@@ -2100,23 +2073,35 @@ Paraguay
 1986
 16. Januar
 1986
-19. März
-1967
-21. Februar
-1968
-14. März
-1980
-30. Juni
-1974
-12. Juli
-1969
-14. Mai
-1969
-27. September 1967
-16. September 1975
-22. Januar
-1970
 
+17. Dezember 1985 B
+17. Dezember 1985 B
+26. April
+1966
+22. Januar
+1968 B
+13. Februar
+1980
+31. Mai
+1974 B
+12. Juni
+1969
+
+16. Januar
+16. Januar
+19. März
+21. Februar
+14. März
+30. Juni
+12. Juli
+
+1986
+1986
+1967
+1968
+1980
+1974
+1969
 31
 
 0.191.02
@@ -2127,11 +2112,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Pakistan
+Panama
+Papua-Neuguinea
+Paraguay
 Peru
 Philippinen
 Polen
@@ -2139,8 +2127,6 @@ Portugal*
 Ruanda
 Rumänien
 Russland
-St. Lucia
-St. Vincent und die Grenadinen
 Samoa
 São Tomé und Príncipe
 Saudi-Arabien*
@@ -2156,6 +2142,9 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
@@ -2170,11 +2159,13 @@ Trinidad und Tobago
 Tschechische Republik*
 Tunesien
 Türkei
-Turkmenistan
-Tuvalu
-Ukraine
-Ungarn
 
+14. April
+1969 B
+28. August
+1967
+4. Dezember 1975 N
+23. Dezember 1969 B
 17. Februar
 1978
 15. November 1965
@@ -2187,10 +2178,6 @@ Ungarn
 1972 B
 15. März
 1989 B
-27. August
-1986 N
-27. April
-1999 N
 26. Oktober
 1987 B
 3. Mai
@@ -2221,6 +2208,12 @@ Ungarn
 1970 B
 4. Mai
 2006 B
+6. Juli
+2010 B
+27. August
+1986 N
+27. April
+1999 N
 21. August
 1989 B
 23. März
@@ -2247,13 +2240,13 @@ Ungarn
 1964 B
 19. Februar
 1976 B
-25. September 1996 B
-15. September 1982 N
-27. April
-1989 B
-19. Juni
-1987 B
 
+14. Mai
+1969
+27. September 1967
+16. September 1975
+22. Januar
+1970
 19. März
 1978
 19. März
@@ -2267,10 +2260,6 @@ Ungarn
 1972
 14. April
 1989
-22. Februar
-1979
-27. Oktober
-1979
 25. November 1987
 2. Juni
 1983
@@ -2300,6 +2289,12 @@ Ungarn
 1970
 3. Juni
 2006
+5. August
+2010
+22. Februar
+1979
+27. Oktober
+1979
 20. September 1989
 22. April
 1995
@@ -2326,14 +2321,6 @@ Ungarn
 1967
 20. März
 1976
-25. Oktober
-1996
-23. Oktober
-1978
-27. Mai
-1989
-19. Juli
-1987
 
 32
 
@@ -2345,11 +2332,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Turkmenistan
+Tuvalu
+Ukraine
+Ungarn
 Uruguay
 Usbekistan
 Vanuatu
@@ -2360,6 +2350,12 @@ Vereinigtes Königreich*
 Vietnam*
 Zypern
 
+25. September 1996 B
+15. September 1982 N
+27. April
+1989 B
+19. Juni
+1987 B
 10. März
 1970
 2. März
@@ -2377,6 +2373,14 @@ Zypern
 14. April
 1976 B
 
+25. Oktober
+1996
+23. Oktober
+1978
+27. Mai
+1989
+19. Juli
+1987
 9. April
 1970
 1. April

@@ -4,8 +4,8 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Convention de Vienne du 24 avril 1963 sur les relations consulaires"
 lang: "fr"
-version: "2010-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20100408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20100408-fr-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20130410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20130410-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 18 décembre 19641
 Instrument de ratification déposé par la Suisse le 3 mai 1965
 Entrée en vigueur pour la Suisse le 19 mars 1967
 
-(Etat le 8 avril 2010)
+(Etat le 10
+
+avril 2013)
 
 Les Etats parties à la présente Convention,
 Rappelant que, depuis une époque reculée, des relations consulaires se sont établies
@@ -1490,7 +1492,7 @@ Fait à Vienne, le vingt-quatre avril mil neuf cent soixante-trois.
 
 Relations consulaires
 
-Champ d’application le 8 avril 20105
+Champ d’application le 10 avril 20135
 Etats parties
 
 Ratification
@@ -1534,9 +1536,6 @@ Chili
 Chine
 Chypre
 Colombie
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
 
 21 août
 4 octobre
@@ -1574,9 +1573,6 @@ Corée (Sud)
 2 juillet
 14 avril
 6 septembre
-15 juillet
-8 août
-7 mars
 
 5
 
@@ -1620,9 +1616,6 @@ Entrée en vigueur
 1979 A
 1976 A
 1972
-1976
-1984 A
-1977 A
 
 20 septembre
 3 novembre
@@ -1660,9 +1653,6 @@ Entrée en vigueur
 1er août
 14 mai
 6 octobre
-14 août
-7 septembre
-6 avril
 
 1989
 1991
@@ -1700,12 +1690,12 @@ Entrée en vigueur
 1979
 1976
 1972
-1976
-1984
-1977
 
+RO 1974 1275, 1976 1464, 1977 1410, 1979 559, 1980 328, 1981 2062, 1982 2076, 1984
+196 421, 1985 370, 1987 466, 1988 1636, 1990 323, 1993 2348, 2004 1377, 2006 3321,
+2010 1621, 2013 1237.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.191.02
 
@@ -1718,6 +1708,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)
 Costa Rica
 Croatie
 Cuba
@@ -1736,6 +1729,7 @@ Fidji*
 Finlande* **
 France**
 Gabon
+Gambie
 Ghana
 Grèce
 Grenade
@@ -1758,11 +1752,10 @@ Jamaïque
 Japon
 Jordanie
 Kazakhstan
-Kenya
-Kirghizistan
-Kiribati
-Koweït
 
+15 juillet
+8 août
+7 mars
 29 décembre
 12 octobre
 15 octobre
@@ -1781,6 +1774,7 @@ Koweït
 2 juillet
 31 décembre
 23 février
+28 mars
 4 octobre
 14 octobre
 2 septembre
@@ -1803,13 +1797,12 @@ Koweït
 3 octobre
 7 mars
 5 janvier
-1er juillet
-7 octobre
-2 avril
-31 juillet
 
 Entrée en vigueur
 
+1976
+1984 A
+1977 A
 1966
 1992 S
 1965
@@ -1828,6 +1821,7 @@ Entrée en vigueur
 1980
 1970
 1965
+2013 A
 1963
 1975 A
 1992 A
@@ -1850,11 +1844,10 @@ Entrée en vigueur
 1983 A
 1973 A
 1994 A
-1965 A
-1994 A
-1982 S
-1975
 
+14 août
+7 septembre
+6 avril
 19 mars
 8 octobre
 19 mars
@@ -1873,6 +1866,7 @@ Entrée en vigueur
 1er août
 30 janvier
 19 mars
+27 avril
 19 mars
 13 novembre
 2 octobre
@@ -1895,11 +1889,10 @@ Entrée en vigueur
 2 novembre
 6 avril
 4 février
-19 mars
-6 novembre
-12 juillet
-30 août
 
+1976
+1984
+1977
 1967
 1991
 1967
@@ -1918,6 +1911,7 @@ Entrée en vigueur
 1980
 1971
 1967
+2013
 1967
 1975
 1992
@@ -1940,10 +1934,6 @@ Entrée en vigueur
 1983
 1973
 1994
-1967
-1994
-1979
-1975
 29
 
 0.191.02
@@ -1957,6 +1947,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kenya
+Kirghizistan
+Kiribati
+Koweït
 Laos
 Lesotho*
 Lettonie
@@ -1986,22 +1980,22 @@ Monténégro
 Mozambique
 Myanmar*
 Namibie
+Nauru
 Népal
 Nicaragua
 Niger
 Nigéria
 Norvège*
-Nouvelle-Zélande
+Nouvelle-Zélande a
 Oman
 Ouzbékistan
 Pakistan
 Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas* **
-Antilles néerlandaises
-Aruba
 
+1er juillet
+7 octobre
+2 avril
+31 juillet
 9 août
 26 juillet
 13 février
@@ -2031,6 +2025,7 @@ Aruba
 18 avril
 2 janvier
 14 septembre
+14 décembre
 28 septembre
 31 octobre
 26 avril
@@ -2041,16 +2036,15 @@ Aruba
 2 mars
 14 avril
 28 août
-4 décembre
-23 décembre
-17 décembre
-17 février
-17 février
 
 30
 
 Entrée en vigueur
 
+1965 A
+1994 A
+1982 S
+1975
 1973 A
 1972 A
 1992 A
@@ -2080,6 +2074,7 @@ Entrée en vigueur
 1983 A
 1997 A
 1992 A
+2012 A
 1965 A
 1975 A
 1966
@@ -2090,12 +2085,11 @@ Entrée en vigueur
 1992 A
 1969 A
 1967
-1975 S
-1969 A
-1985 A
-1985 A
-1985 A
 
+19 mars
+6 novembre
+12 juillet
+30 août
 8 septembre
 25 août
 14 mars
@@ -2125,6 +2119,7 @@ Entrée en vigueur
 18 mai
 1er février
 14 octobre
+13 janvier
 19 mars
 30 novembre
 19 mars
@@ -2135,12 +2130,11 @@ Entrée en vigueur
 1er avril
 14 mai
 27 septembre
-16 septembre
-22 janvier
-16 janvier
-16 janvier
-16 janvier
 
+1967
+1994
+1979
+1975
 1973
 1972
 1992
@@ -2170,6 +2164,7 @@ Entrée en vigueur
 1983
 1997
 1992
+2013
 1967
 1975
 1967
@@ -2180,11 +2175,6 @@ Entrée en vigueur
 1992
 1969
 1967
-1975
-1970
-1986
-1986
-1986
 
 0.191.02
 
@@ -2197,6 +2187,23 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Papouasie-Nouvelle-Guinée
+4 décembre
+Paraguay
+23 décembre
+Pays-Bas* ** b
+17 décembre
+Antilles néerlandaises
+17 février
+Aruba
+17 décembre
+Curaçaoa
+17 décembre
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+17 décembre
+Sint Maarten
+17 décembre
 Pérou
 17 février
 Philippines
@@ -2226,6 +2233,8 @@ Russie
 15 mars
 Rwanda
 31 mai
+Saint-Kitts-et-Nevis
+6 juillet
 Saint-Siège
 8 octobre
 Saint-Vincent-et-les Grenadines
@@ -2262,29 +2271,32 @@ Suriname
 11 septembre
 Syrie*
 13 octobre
-Tadjikistan
-6 mai
-Tanzanie
-18 avril
-Thaïlande*
-15 avril
-Timor-Leste
-30 janvier
-Togo
-26 septembre
-Tonga
-7 janvier
-Trinité-et-Tobago
-19 octobre
-Tunisie
-8 juillet
-Turkménistan
-25 septembre
-Turquie
-19 février
 
 Entrée en vigueur
 
+1975 S
+1969 A
+1985 A
+1985 A
+1985 A
+1985 A
+
+16 septembre
+22 janvier
+16 janvier
+16 janvier
+16 janvier
+16 janvier
+
+1975
+1970
+1986
+1986
+1986
+1986
+
+1985 A
+1985 A
 1978
 1965
 1981
@@ -2296,6 +2308,8 @@ Entrée en vigueur
 1972
 1972
 
+16 janvier
+16 janvier
 19 mars
 19 mars
 12 novembre
@@ -2307,6 +2321,8 @@ Entrée en vigueur
 8 juin
 8 juin
 
+1986
+1986
 1978
 1967
 1981
@@ -2327,6 +2343,7 @@ Entrée en vigueur
 1972
 1989 A
 1974 A
+2010 A
 1970
 1999 S
 1986 S
@@ -2345,20 +2362,11 @@ Entrée en vigueur
 1965
 1980 A
 1978 A
-1996 A
-1977 A
-1999 A
-2004 A
-1983 A
-1972 A
-1965 A
-1964 A
-1996 A
-1976 A
 
 8 juin
 14 avril
 30 juin
+5 août
 7 novembre
 27 octobre
 22 février
@@ -2377,20 +2385,11 @@ Entrée en vigueur
 19 mars
 11 octobre
 12 novembre
-5 juin
-18 mai
-15 mai
-29 février
-26 octobre
-6 février
-19 mars
-19 mars
-25 octobre
-20 mars
 
 1972
 1989
 1974
+2010
 1970
 1979
 1979
@@ -2409,16 +2408,6 @@ Entrée en vigueur
 1967
 1980
 1978
-1996
-1977
-1999
-2004
-1983
-1972
-1967
-1967
-1996
-1976
 31
 
 0.191.02
@@ -2432,6 +2421,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tadjikistan
+Tanzanie
+Thaïlande*
+Timor-Leste
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
 Tuvalu
 Ukraine
 Uruguay
@@ -2441,6 +2440,16 @@ Vietnam*
 Yémen*
 Zimbabwe
 
+6 mai
+18 avril
+15 avril
+30 janvier
+26 septembre
+7 janvier
+19 octobre
+8 juillet
+25 septembre
+19 février
 15 septembre
 27 avril
 10 mars
@@ -2453,10 +2462,23 @@ Zimbabwe
 *
 **
 
+a
+b
+
 32
 
 Entrée en vigueur
 
+1996 A
+1977 A
+1999 A
+2004 A
+1983 A
+1972 A
+1965 A
+1964 A
+1996 A
+1976 A
 1982 S
 1989 A
 1970
@@ -2466,6 +2488,16 @@ Entrée en vigueur
 1986 A
 1991 A
 
+5 juin
+18 mai
+15 mai
+29 février
+26 octobre
+6 février
+19 mars
+19 mars
+25 octobre
+20 mars
 23 octobre
 27 mai
 9 avril
@@ -2475,6 +2507,16 @@ Entrée en vigueur
 10 mai
 12 juin
 
+1996
+1977
+1999
+2004
+1983
+1972
+1967
+1967
+1996
+1976
 1978
 1989
 1970
@@ -2487,6 +2529,8 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+La Conv. ne s’applique pas aux Tokelau
+Pour le Royaume en Europe
