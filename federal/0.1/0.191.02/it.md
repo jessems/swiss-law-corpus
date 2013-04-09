@@ -4,8 +4,8 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Convenzione di Vienna del 24 aprile 1963 sulle relazioni consolari"
 lang: "it"
-version: "2010-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20100408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20100408-it-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20130410/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20130410-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,21 +19,21 @@ Approvata dall’Assemblea federale il 18 dicembre 19642
 Istrumento di ratificazione depositato dalla Svizzera il 3 maggio 1965
 Entrata in vigore per la Svizzera il 19 marzo 1967
 
-(Stato 8 aprile 2010)
+(Stato 10 aprile 2013)
 
 Gli Stati parti alla presente Convenzione,
-memori che, da un tempo remoto, si sono stabilite relazioni consolari tra i popoli,
+memori che, da un tempo remoto, si sono stabilite relazioni consolari tra i popoli;
 coscienti degli Scopi e dei Principi della Carta delle Nazioni Unite3 concernenti
 l’uguaglianza sovrana degli Stati, la conservazione della pace e della sicurezza
-internazionale e lo sviluppo delle relazioni amichevoli tra le nazioni,
+internazionale e lo sviluppo delle relazioni amichevoli tra le nazioni;
 considerato che la Conferenza delle Nazioni Unite sulle relazioni e immunità diplomatiche4 ha approvato la Convenzione di Vienna sulle relazioni diplomatiche, aperta
-alla firma il 18 aprile 1961,
+alla firma il 18 aprile 1961;
 persuasi che una convenzione internazionale su le relazioni, i privilegi e le immunità
 consolari contribuirebbe del pari a favorire le relazioni amichevoli tra i paesi, quale
-che sia la diversità dei loro ordinamenti costituzionali e sociali,
+che sia la diversità dei loro ordinamenti costituzionali e sociali;
 convinti che questi privilegi e immunità non tendono ad avvantaggiare singole
 persone, ma ad assicurare l’adempimento efficace delle funzioni da parte dei posti
-consolari in nome dei loro Stati,
+consolari in nome dei loro Stati;
 affermato che le regole del diritto internazionale consuetudinario devono rimanere
 applicabili alle questioni che non sono regolate espressamente nelle disposizioni
 della presente Convenzione,
@@ -1487,7 +1487,7 @@ Fatto a Vienna, il ventiquattro aprile milienovecentosessantatre.
 
 Convenzione di Vienna
 
-Campo d’applicazione l'8 maggio 20106
+Campo d’applicazione il 10 aprile 20136
 Stati partecipanti
 
 Ratifica
@@ -1530,8 +1530,6 @@ Cile
 Cina
 Cipro
 Colombia
-Congo (Kinshasa)
-Corea (Nord)
 
 4 ottobre
 14 aprile
@@ -1568,8 +1566,6 @@ Corea (Nord)
 2 luglio
 14 aprile
 6 settembre
-15 luglio
-8 agosto
 
 6
 
@@ -1610,8 +1606,6 @@ Entrata in vigore
 1979 A
 1976 A
 1972
-1976
-1984 A
 
 3 novembre 1991
 19 marzo
@@ -1677,12 +1671,12 @@ Entrata in vigore
 1976
 6 ottobre
 1972
-14 agosto
-1976
-7 settembre 1984
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1974 1275, 1976 1464, 1977 1409, 1979 559, 1980 328, 1981 2062, 1982 2076, 1984
+196 421, 1985 370, 1987 466, 1988 1636, 1990 323, 1993 2348, 2004 1377, 2006 3321,
+2010 1621 e 2013 1237.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 27
 
@@ -1697,6 +1691,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
 Croazia
@@ -1714,6 +1710,7 @@ Filippine
 Finlandia* **
 Francia**
 Gabon
+Gambia
 Georgia
 Germania* **
 Ghana
@@ -1737,11 +1734,9 @@ Irlanda
 Islanda*
 Isole Marshall
 Italia*
-Kazakstan
-Kenya
-Kirghizistan
-Kiribati
 
+15 luglio
+8 agosto
 7 marzo
 29 dicembre
 12 ottobre
@@ -1759,6 +1754,7 @@ Kiribati
 2 luglio
 31 dicembre
 23 febbraio
+28 marzo
 12 luglio
 7 settembre
 4 ottobre
@@ -1782,15 +1778,13 @@ Kiribati
 1° giugno
 9 agosto
 25 giugno
-5 gennaio
-1° luglio
-7 ottobre
-2 aprile
 
 28
 
 Entrata in vigore
 
+1976
+1984 A
 1977 A
 1966
 1992 S
@@ -1808,6 +1802,7 @@ Entrata in vigore
 1980
 1970
 1965
+2013 A
 1993 A
 1971
 1963
@@ -1831,11 +1826,9 @@ Entrata in vigore
 1978 A
 1991 A
 1969
-1994 A
-1965 A
-1994 A
-1982 S
 
+14 agosto
+7 settembre
 6 aprile
 19 marzo
 8 ottobre
@@ -1853,6 +1846,7 @@ Entrata in vigore
 1° agosto
 30 gennaio
 19 marzo
+27 aprile
 11 agosto
 7 ottobre
 19 marzo
@@ -1876,11 +1870,9 @@ Entrata in vigore
 1° luglio
 8 settembre
 25 luglio
-4 febbraio
-19 marzo
-6 novembre
-12 luglio
 
+1976
+1984
 1977
 1967
 1991
@@ -1898,6 +1890,7 @@ Entrata in vigore
 1980
 1971
 1967
+2013
 1993
 1971
 1967
@@ -1921,10 +1914,6 @@ Entrata in vigore
 1978
 1991
 1969
-1994
-1967
-1994
-1979
 
 0.191.02
 
@@ -1937,6 +1926,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kazakstan
+Kenya
+Kirghizistan
+Kiribati
 Kuwait
 Laos
 Lesotho*
@@ -1966,6 +1959,7 @@ Montenegro
 Mozambico
 Myanmar*
 Namibia
+Nauru
 Nepal
 Nicaragua
 Niger
@@ -1973,15 +1967,11 @@ Nigeria
 Norvegia*
 Nuova Zelandaa
 Oman
-Paesi Bassi* ** b
-Antille olandesi
-Aruba
-Pakistan
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
 
+5 gennaio
+1° luglio
+7 ottobre
+2 aprile
 31 luglio
 9 agosto
 26 luglio
@@ -2011,6 +2001,7 @@ Perù
 18 aprile
 2 gennaio
 14 settembre
+14 dicembre
 28 settembre
 31 ottobre
 26 aprile
@@ -2018,17 +2009,13 @@ Perù
 13 febbraio
 10 settembre
 31 maggio
-17 dicembre
-17 febbraio
-17 febbraio
-14 aprile
-28 agosto
-4 dicembre
-23 dicembre
-17 febbraio
 
 Entrata in vigore
 
+1994 A
+1965 A
+1994 A
+1982 S
 1975
 1973 A
 1972 A
@@ -2058,6 +2045,7 @@ Entrata in vigore
 1983 A
 1997 A
 1992 A
+2012 A
 1965 A
 1975 A
 1966
@@ -2065,15 +2053,11 @@ Entrata in vigore
 1980
 1974 A
 1974 A
-1985 A
-1985 A
-1985 A
-1969 A
-1967
-1975 S
-1969 A
-1978
 
+4 febbraio
+19 marzo
+6 novembre
+12 luglio
 30 agosto
 8 settembre
 25 agosto
@@ -2103,6 +2087,7 @@ Entrata in vigore
 18 maggio
 1° febbraio
 14 ottobre
+13 gennaio
 19 marzo
 30 novembre
 19 marzo
@@ -2110,15 +2095,11 @@ Entrata in vigore
 14 marzo
 10 ottobre
 30 giugno
-16 gennaio
-16 gennaio
-16 gennaio
-14 maggio
-27 settembre
-16 settembre
-22 gennaio
-19 marzo
 
+1994
+1967
+1994
+1979
 1975
 1973
 1972
@@ -2148,6 +2129,7 @@ Entrata in vigore
 1983
 1997
 1992
+2013
 1967
 1975
 1967
@@ -2155,14 +2137,7 @@ Entrata in vigore
 1980
 1974
 1974
-1986
-1986
-1986
-1969
-1967
-1975
-1970
-1978
+
 29
 
 0.191.02
@@ -2176,6 +2151,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paesi Bassi* ** b
+Antille olandesi
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
 Polonia
 Portogallo*
 Qatar*
@@ -2184,6 +2171,7 @@ Repubblica Dominicana
 Romania
 Ruanda
 Russia
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
@@ -2206,21 +2194,34 @@ Suriname
 Svezia* **
 Svizzera
 Tagikistan
-Tanzania
-Thailandia*
-Timor-Leste
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Tuvalu
-Ucraina
-Ungheria
-Uruguay
-Uzbekistan
 
+17 dicembre
+17 febbraio
+17 dicembre
+17 dicembre
+
+1985 A
+1985 A
+1985 A
+1985 A
+
+16 gennaio
+16 gennaio
+16 gennaio
+16 gennaio
+
+1986
+1986
+1986
+1986
+
+17 dicembre
+17 dicembre
+14 aprile
+28 agosto
+4 dicembre
+23 dicembre
+17 febbraio
 13 ottobre
 13 settembre
 4 novembre
@@ -2229,6 +2230,7 @@ Uzbekistan
 24 febbraio
 31 maggio
 15 marzo
+6 luglio
 27 agosto
 27 aprile
 26 ottobre
@@ -2251,25 +2253,14 @@ Uzbekistan
 19 marzo
 3 maggio
 6 maggio
-18 aprile
-15 aprile
-30 gennaio
-26 settembre
-7 gennaio
-19 ottobre
-8 luglio
-19 febbraio
-25 settembre
-15 settembre
-27 aprile
-19 giugno
-10 marzo
-2 marzo
 
-30
-
-Entrata in vigore
-
+1985 A
+1985 A
+1969 A
+1967
+1975 S
+1969 A
+1978
 1981
 1972 A
 1998 A
@@ -2278,6 +2269,7 @@ Entrata in vigore
 1972 A
 1974 A
 1989 A
+2010 A
 1986 S
 1999 S
 1987 A
@@ -2300,21 +2292,14 @@ Entrata in vigore
 1974
 1965
 1996 A
-1977 A
-1999 A
-2004 A
-1983 A
-1972 A
-1965 A
-1964 A
-1976 A
-1996 A
-1982 S
-1989 A
-1987 A
-1970
-1992 A
 
+16 gennaio
+16 gennaio
+14 maggio
+27 settembre
+16 settembre
+22 gennaio
+19 marzo
 12 novembre
 13 ottobre
 4 dicembre
@@ -2323,6 +2308,7 @@ Entrata in vigore
 25 marzo
 30 giugno
 14 aprile
+5 agosto
 22 febbraio
 27 ottobre
 25 novembre
@@ -2345,21 +2331,14 @@ Entrata in vigore
 18 aprile
 19 marzo
 5 giugno
-18 maggio
-15 maggio
-29 febbraio
-26 ottobre
-6 febbraio
-19 marzo
-19 marzo
-20 marzo
-25 ottobre
-23 ottobre
-27 maggio
-19 luglio
-9 aprile
-1° aprile
 
+1986
+1986
+1969
+1967
+1975
+1970
+1978
 1981
 1972
 1998
@@ -2368,6 +2347,7 @@ Entrata in vigore
 1972
 1974
 1989
+2010
 1979
 1979
 1987
@@ -2390,20 +2370,10 @@ Entrata in vigore
 1974
 1967
 1996
-1977
-1999
-2004
-1983
-1972
-1967
-1967
-1976
-1996
-1978
-1989
-1987
-1970
-1992
+
+30
+
+Entrata in vigore
 
 0.191.02
 
@@ -2416,12 +2386,40 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tanzania
+Thailandia*
+Timor-Leste
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Ungheria
+Uruguay
+Uzbekistan
 Vanuatu
 Venezuela
 Vietnam*
 Yemen*
 Zimbabwe
 
+18 aprile
+15 aprile
+30 gennaio
+26 settembre
+7 gennaio
+19 ottobre
+8 luglio
+19 febbraio
+25 settembre
+15 settembre
+27 aprile
+19 giugno
+10 marzo
+2 marzo
 18 agosto
 27 ottobre
 8 settembre
@@ -2436,18 +2434,60 @@ b
 
 Entrata in vigore
 
+1977 A
+1999 A
+2004 A
+1983 A
+1972 A
+1965 A
+1964 A
+1976 A
+1996 A
+1982 S
+1989 A
+1987 A
+1970
+1992 A
 1987 A
 1965
 1992 A
 1986 A
 1991 A
 
+18 maggio
+15 maggio
+29 febbraio
+26 ottobre
+6 febbraio
+19 marzo
+19 marzo
+20 marzo
+25 ottobre
+23 ottobre
+27 maggio
+19 luglio
+9 aprile
+1° aprile
 17 settembre
 19 marzo
 8 ottobre
 10 maggio
 12 giugno
 
+1977
+1999
+2004
+1983
+1972
+1967
+1967
+1976
+1996
+1978
+1989
+1987
+1970
+1992
 1987
 1967
 1992
@@ -2459,7 +2499,7 @@ Obiezioni.
 Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
 possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
 Sezione trattati internazionali, 3003 Berna.
-La Conv. non s'applica alle Tokelau.
+La Conv. non si applica a Tokelau.
 Al Regno in Europa.
 
 31
