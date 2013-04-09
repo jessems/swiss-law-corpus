@@ -4,8 +4,8 @@ sr: "0.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/412"
 title: "Europäische Charta der kommunalen Selbstverwaltung vom 15. Oktober 1985"
 lang: "de"
-version: "2010-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20100205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20100205-de-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20130410/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20130410-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 20042
 Ratifikationsurkunde von der Schweiz hinterlegt am 17. Februar 2005
 In Kraft getreten für die Schweiz am 1. Juni 2005
 
-(Stand am 5. Februar 2010)
+(Stand am 10. April 2013)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die diese Charta unterzeichnen,
@@ -38,12 +38,6 @@ Verwaltung ermöglicht;
 im Bewusstsein, dass der Schutz und die Stärkung der kommunalen Selbstverwaltung in den verschiedenen europäischen Ländern einen wichtigen Beitrag zum
 Aufbau eines Europas darstellen, das auf den Grundsätzen der Demokratie und der
 Dezentralisierung der Macht gründet;
-in Bekräftigung ihrer Auffassung, dass es hierzu des Bestehens kommunaler
-Gebietskörperschaften bedarf, die über demokratisch bestellte Entscheidungsorgane
-verfügen und weitgehende Selbstständigkeit hinsichtlich ihrer Kompetenzen, der Art
-und Weise, in der sie diese Kompetenzen ausüben, und der zur Erfüllung ihres
-Auftrags erforderlichen Mittel besitzen,
-sind wie folgt übereingekommen:
 
 AS 2005 2393; BBl 2004 79
 1
@@ -57,6 +51,11 @@ AS 2005 2391
 
 Menschenrechte und Grundfreiheiten
 
+in Bekräftigung ihrer Auffassung, dass es hierzu des Bestehens kommunaler Gebietskörperschaften bedarf, die über demokratisch bestellte Entscheidungsorgane
+verfügen und weitgehende Selbstständigkeit hinsichtlich ihrer Kompetenzen, der Art
+und Weise, in der sie diese Kompetenzen ausüben, und der zur Erfüllung ihres
+Auftrags erforderlichen Mittel besitzen,
+sind wie folgt übereingekommen:
 Art. 1
 Die Vertragsparteien verpflichten sich, die folgenden Artikel, nach Massgabe von
 Artikel 12 dieser Charta, als für sich bindend anzusehen.
@@ -92,18 +91,17 @@ Gesetz Kompetenzen zu besonderen Zwecken übertragen werden.
 Recht, sich mit jeder Angelegenheit zu befassen, die nicht von ihrem Kompetenzbereich ausgeschlossen oder einer anderen Behörde übertragen ist.
 3. Die Wahrnehmung öffentlicher Aufgaben obliegt im Allgemeinen vorzugsweise
 denjenigen Behörden, die den Bürgern am nächsten sind. Bei der Aufgabenzuweisung an andere Behörden sollte dem Umfang und der Art der Aufgabe sowie den
-Erfordernissen der Wirksamkeit und der Wirtschaftlichkeit Rechnung getragen
-werden.
-4. Die den kommunalen Gebietskörperschaften übertragenen Kompetenzen sind in
-der Regel vollständig und umfassend. Sie dürfen von einer anderen zentralen oder
-regionalen Behörde nur im gesetzlichen Rahmen in Frage gestellt oder eingeschränkt werden.
-
 2
 
 Europäische Charta der kommunalen Selbstverwaltung
 
 0.102
 
+Erfordernissen der Wirksamkeit und der Wirtschaftlichkeit Rechnung getragen
+werden.
+4. Die den kommunalen Gebietskörperschaften übertragenen Kompetenzen sind in
+der Regel vollständig und umfassend. Sie dürfen von einer anderen zentralen oder
+regionalen Behörde nur im gesetzlichen Rahmen in Frage gestellt oder eingeschränkt werden.
 5. Werden den kommunalen Gebietskörperschaften von einer zentralen oder regionalen Behörde Befugnisse übertragen, so muss es ihnen so weit wie möglich freigestellt werden, deren Ausübung den örtlichen Gegebenheiten anzupassen.
 6. Die kommunalen Gebietskörperschaften werden so weit wie möglich bei Planungs- und Entscheidungsprozessen für alle Angelegenheiten, die sie direkt betreffen, rechtzeitig und in geeigneter Weise angehört.
 Art. 5
@@ -135,7 +133,13 @@ Amtsausübung entstehen, und gegebenenfalls eine Entschädigung für Verdienstau
 ermöglichen.
 3. Ämter und Tätigkeiten, die mit dem Amt eines gewählten Kommunalvertreters
 unvereinbar sind, dürfen nur durch Gesetz oder durch grundlegende Rechtsprinzipien bestimmt werden.
+
+3
+
+0.102
 Art. 8
+
+Menschenrechte und Grundfreiheiten
 
 Verwaltungsaufsicht über die Tätigkeit der kommunalen
 Gebietskörperschaften
@@ -143,13 +147,7 @@ Gebietskörperschaften
 1. Jede Verwaltungsaufsicht über die kommunalen Gebietskörperschaften darf nur
 in der Weise und in den Fällen ausgeübt werden, die durch die Verfassung oder
 durch Gesetz vorgesehen sind.
-2. Jede Verwaltungsaufsicht über die Tätigkeit der kommunalen Gebietskörperschaften darf in der Regel nur bezwecken, die Einhaltung der Gesetze und der Ver3
-
-0.102
-
-Menschenrechte und Grundfreiheiten
-
-fassungsgrundsätze sicherzustellen. Die Verwaltungsaufsicht kann jedoch bei Aufgaben, deren Durchführung den kommunalen Gebietskörperschaften übertragen
+2. Jede Verwaltungsaufsicht über die Tätigkeit der kommunalen Gebietskörperschaften darf in der Regel nur bezwecken, die Einhaltung der Gesetze und der Verfassungsgrundsätze sicherzustellen. Die Verwaltungsaufsicht kann jedoch bei Aufgaben, deren Durchführung den kommunalen Gebietskörperschaften übertragen
 worden ist, eine Kontrolle der Zweckmässigkeit durch übergeordnete Behörden
 umfassen.
 3. Die Verwaltungsaufsicht über die kommunalen Gebietskörperschaften muss so
@@ -160,8 +158,7 @@ Finanzmittel der kommunalen Gebietskörperschaften
 
 1. Die kommunalen Gebietskörperschaften haben im Rahmen der nationalen Wirtschaftspolitik Anspruch auf ausreichende Eigenmittel, über die sie bei der Ausübung
 ihrer Kompetenzen frei verfügen können.
-2. Die Finanzmittel der kommunalen Gebietskörperschaften müssen in einem
-angemessenen Verhältnis zu ihren Kompetenzen stehen, wie sie in der Verfassung
+2. Die Finanzmittel der kommunalen Gebietskörperschaften müssen in einem angemessenen Verhältnis zu ihren Kompetenzen stehen, wie sie in der Verfassung
 oder im Gesetz vorgesehen sind.
 3. Die Finanzmittel der kommunalen Gebietskörperschaften müssen zumindest
 teilweise aus kommunalen Steuern und Abgaben stammen, deren Satz die Gebietskörperschaften im gesetzlichen Rahmen selbst festlegen können.
@@ -174,19 +171,19 @@ erfordert die Einführung von Finanzausgleichsverfahren oder gleichwertigen Mass
 Massnahmen dürfen die Entscheidungsfreiheit der kommunalen Gebietskörperschaften in ihrem eigenen Verantwortungsbereich nicht beeinträchtigen.
 6. Die kommunalen Gebietskörperschaften müssen in geeigneter Form zu der Frage,
 in welcher Weise ihnen umverteilte Mittel zugeteilt werden sollen, angehört werden.
-7. Soweit möglich dürfen Subventionen, die den kommunalen Gebietskörperschaften gewährt werden, nicht zur Finanzierung bestimmter Vorhaben bestimmt sein.
-Die Gewährung von Subventionen darf die grundlegende Freiheit der kommunalen
-Gebietskörperschaften, die Politik in ihrem eigenen Kompetenzbereich zu bestimmen, nicht beeinträchtigen.
-8. Zur Finanzierung ihrer Investitionsausgaben müssen die kommunalen Gebietskörperschaften im Einklang mit dem Gesetz Zugang zum nationalen Kapitalmarkt
-haben.
 
 4
 
 Europäische Charta der kommunalen Selbstverwaltung
 
-Art. 10
-
 0.102
+
+7. Soweit möglich dürfen Subventionen, die den kommunalen Gebietskörperschaften gewährt werden, nicht zur Finanzierung bestimmter Vorhaben bestimmt sein.
+Die Gewährung von Subventionen darf die grundlegende Freiheit der kommunalen
+Gebietskörperschaften, die Politik in ihrem eigenen Kompetenzbereich zu bestimmen, nicht beeinträchtigen.
+8. Zur Finanzierung ihrer Investitionsausgaben müssen die kommunalen Gebietskörperschaften im Einklang mit dem Gesetz Zugang zum nationalen Kapitalmarkt
+haben.
+Art. 10
 
 Vereinigungsrecht der kommunalen Gebietskörperschaften
 
@@ -238,6 +235,11 @@ Artikel 7 Absatz 1,
 –
 
 Artikel 8 Absatz 2,
+5
+
+0.102
+
+Menschenrechte und Grundfreiheiten
 
 –
 
@@ -251,19 +253,11 @@ Artikel 10 Absatz 1,
 
 Artikel 11.
 
-2. Jeder Vertragsstaat notifiziert bei der Hinterlegung seiner Ratifikations-,
-Annahme- oder Genehmigungsurkunde dem Generalsekretär des Europarats die
-nach Absatz 1 ausgewählten Absätze.
+2. Jeder Vertragsstaat notifiziert bei der Hinterlegung seiner Ratifikations-, Annahme- oder Genehmigungsurkunde dem Generalsekretär des Europarats die nach
+Absatz 1 ausgewählten Absätze.
 3. Jede Vertragspartei kann jederzeit danach dem Generalsekretär notifizieren, dass
 sie weitere Absätze dieser Charta für sich als bindend ansieht, die sie noch nicht
-5
-
-0.102
-
-Menschenrechte und Grundfreiheiten
-
-nach Absatz 1 angenommen hatte. Diese späteren Verpflichtungen gelten als
-Bestandteil der Ratifikation, Annahme oder Genehmigung durch die notifizierende
+nach Absatz 1 angenommen hatte. Diese späteren Verpflichtungen gelten als Bestandteil der Ratifikation, Annahme oder Genehmigung durch die notifizierende
 Vertragspartei und haben dieselbe Wirkung vom ersten Tag des Monats an, der auf
 einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
 Art. 13
@@ -288,28 +282,28 @@ Art. 15
 Unterzeichnung, Ratifikation, Inkrafttreten
 
 1. Diese Charta liegt für die Mitgliedstaaten des Europarats zur Unterzeichnung auf.
-Sie bedarf der Ratifikation, Annahme oder Genehmigung. Die Ratifikations-,
-Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
+Sie bedarf der Ratifikation, Annahme oder Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats
+hinterlegt.
 2. Diese Charta tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
 von drei Monaten nach dem Tag folgt, an dem vier Mitgliedstaaten des Europarats
 nach Absatz 1 ihre Zustimmung ausgedrückt haben, durch die Charta gebunden zu
 sein.
-3. Für jeden anderen Mitgliedstaat, der später seine Zustimmung ausdrückt, durch
-die Charta gebunden zu sein, tritt diese am ersten Tag des Monats in Kraft, der auf
-einen Zeitabschnitt von drei Monaten nach Hinterlegung der Ratifikations-,
-Annahme- oder Genehmigungsurkunde folgt.
-Art. 16
 
-Gebietsklausel
-
-1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
-Hoheitsgebiete bezeichnen, auf die diese Charta Anwendung findet.
 6
 
 Europäische Charta der kommunalen Selbstverwaltung
 
 0.102
 
+3. Für jeden anderen Mitgliedstaat, der später seine Zustimmung ausdrückt, durch
+die Charta gebunden zu sein, tritt diese am ersten Tag des Monats in Kraft, der auf
+einen Zeitabschnitt von drei Monaten nach Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
+Art. 16
+
+Gebietsklausel
+
+1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
+Hoheitsgebiete bezeichnen, auf die diese Charta Anwendung findet.
 2. Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieser Charta auf jedes weitere in der
 Erklärung bezeichnete Hoheitsgebiet erstrecken. Die Charta tritt für dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei
 Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
@@ -342,6 +336,12 @@ b.
 
 jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
 
+7
+
+0.102
+
+Menschenrechte und Grundfreiheiten
+
 c.
 
 jeden Zeitpunkt des Inkrafttretens dieser Charta nach Artikel 15;
@@ -359,12 +359,6 @@ f.
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 dieser Charta.
 
-7
-
-0.102
-
-Menschenrechte und Grundfreiheiten
-
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten diese Charta
 unterschrieben.
 Geschehen zu Strassburg, am 15. Oktober 1985 in französischer und englischer
@@ -378,12 +372,13 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Europäische Charta der kommunalen Selbstverwaltung
 
-Geltungsbereich am 5. Februar 20103
+Geltungsbereich am 10. April 20133
 Vertragsstaaten
 
 Ratifikation
 
 Albanien
+Andorra*
 Armenien*
 Aserbaidschan*
 Belgien*
@@ -406,8 +401,9 @@ Litauen
 Luxemburg
 Malta*
 Mazedonien
-Montenegro
 Moldau
+Monaco*
+Montenegro
 Niederlande* b
 Norwegen
 Österreich*
@@ -421,11 +417,9 @@ Serbien*
 Slowakei*
 Slowenien*
 Spanien*
-Tschechische Republik*
-Türkei*
-Ukraine
 
 4. April
+23. März
 25. Januar
 15. April
 25. August
@@ -448,8 +442,9 @@ Ukraine
 15. Mai
 6. September
 6. Juni
-12. September
 2. Oktober
+10. Januar
+12. September
 20. März
 26. Mai
 23. September
@@ -463,15 +458,13 @@ Ukraine
 1. Februar
 15. November
 8. November
-7. Mai
-9. Dezember
-11. September
 
 3
 
 Inkrafttreten
 
 2000
+2011
 2002
 2002
 2004
@@ -494,8 +487,9 @@ Inkrafttreten
 1987
 1993
 1997
-2008
 1997
+2013
+2008
 1991
 1989
 1987
@@ -509,11 +503,9 @@ Inkrafttreten
 2000
 1996
 1988
-1999
-1992
-1997
 
 1. August
+1. Juli
 1. Mai
 1. August
 1. Dezember
@@ -536,8 +528,9 @@ Inkrafttreten
 1. September
 1. Januar
 1. Oktober
-1. Januar
 1. Februar
+1. Mai
+1. Januar
 1. Juli
 1. September
 1. September
@@ -551,11 +544,9 @@ Inkrafttreten
 1. Juni
 1. März
 1. März
-1. September
-1. April
-1. Januar
 
 2000
+2011
 2002
 2002
 2004
@@ -578,8 +569,9 @@ Inkrafttreten
 1988
 1994
 1997
-2009
 1998
+2013
+2009
 1991
 1989
 1988
@@ -593,12 +585,8 @@ Inkrafttreten
 2000
 1997
 1989
-1999
-1993
-1998
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2005 2393, 2010 709 und 2013 1231. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 9
 
@@ -610,10 +598,16 @@ Vertragsstaaten
 
 Ratifikation
 
+Tschechische Republik*
+Türkei*
+Ukraine
 Ungarn
 Vereinigtes Königreich*
 Zypern*
 
+7. Mai
+9. Dezember
+11. September
 21. März
 24. April
 16. Mai
@@ -625,14 +619,23 @@ b
 
 Inkrafttreten
 
+1999
+1992
+1997
 1994
 1998
 1988
 
+1. September
+1. April
+1. Januar
 1. Juli
 1. August
 1. September
 
+1999
+1993
+1998
 1994
 1998
 1988
@@ -640,8 +643,7 @@ Inkrafttreten
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Die Charta findet keine Anwendung auf Grönland und die Färöer.
 Für das Königreich in Europa.
 

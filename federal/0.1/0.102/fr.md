@@ -4,8 +4,8 @@ sr: "0.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/412"
 title: "Charte européenne de l'autonomie locale du 15 octobre 1985"
 lang: "fr"
-version: "2010-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20100205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20100205-fr-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20130410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20130410-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 15 décembre 20041
 Instrument de ratification déposé par la Suisse le 17 février 2005
 Entrée en vigueur pour la Suisse le 1er juin 2005
 
-(Etat le 5
+(Etat le 10
 
-février 2010)
+avril 2013)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Charte,
@@ -55,7 +55,7 @@ RO 2005 2391
 
 0.102
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Art. 1
 Les Parties s’engagent à se considérer comme liées par les articles suivants de la
@@ -99,7 +99,7 @@ décision pour toutes les questions qui les concernent directement.
 
 2
 
-Charte européenne de l'autonomie locale
+Charte européenne de l’autonomie locale
 
 Art. 5
 
@@ -157,7 +157,7 @@ dans l’exercice de leurs compétences.
 
 0.102
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 2. Les ressources financières des collectivités locales doivent être proportionnées
 aux compétences prévues par la Constitution ou la loi.
@@ -198,7 +198,7 @@ d’assurer le libre exercice de leurs compétences et le respect des principes 
 
 4
 
-Charte européenne de l'autonomie locale
+Charte européenne de l’autonomie locale
 
 Partie II
 
@@ -280,7 +280,7 @@ prises dans le but de se conformer aux termes de la présente Charte.
 
 0.102
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Partie III
 Art. 15
@@ -324,7 +324,7 @@ quatre.
 
 6
 
-Charte européenne de l'autonomie locale
+Charte européenne de l’autonomie locale
 
 0.102
 
@@ -376,15 +376,16 @@ Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en comm
 
 0.102
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
-Champ d’application le 5 février 20102
+Champ d’application le 10 avril 20132
 Etats parties
 
 Ratification
 
 Albanie
 Allemagne*
+Andorre*
 Arménie*
 Autriche*
 Azerbaïdjan*
@@ -411,6 +412,7 @@ Luxembourg
 Macédoine
 Malte*
 Moldova
+Monaco*
 Monténégro
 Norvège
 Pays-Bas* b
@@ -421,12 +423,10 @@ Roumanie*
 Royaume-Uni*
 Russie
 Serbie*
-Slovaquie*
-Slovénie*
-Suède*
 
 4 avril
 17 mai
+23 mars
 25 janvier
 23 septembre
 15 avril
@@ -453,6 +453,7 @@ Suède*
 6 juin
 6 septembre
 2 octobre
+10 janvier
 12 septembre
 26 mai
 20 mars
@@ -463,9 +464,6 @@ Suède*
 24 avril
 5 mai
 6 septembre
-1er février
-15 novembre
-29 août
 
 2
 
@@ -475,6 +473,7 @@ Entrée en vigueur
 
 2000
 1988
+2011
 2002
 1987
 2002
@@ -501,6 +500,7 @@ Entrée en vigueur
 1997
 1993
 1997
+2013
 2008
 1989
 1991
@@ -511,12 +511,10 @@ Entrée en vigueur
 1998
 1998
 2007
-2000
-1996
-1989
 
 1er août
 1er septembre
+1er juillet
 1er mai
 1er septembre
 1er août
@@ -543,6 +541,7 @@ Entrée en vigueur
 1er octobre
 1er janvier
 1er février
+1er mai
 1er janvier
 1er septembre
 1er juillet
@@ -553,12 +552,10 @@ Entrée en vigueur
 1er août
 1er septembre
 1er janvier
-1er juin
-1er mars
-1er décembre
 
 2000
 1988
+2011
 2002
 1988
 2002
@@ -585,6 +582,7 @@ Entrée en vigueur
 1997
 1994
 1998
+2013
 2009
 1989
 1991
@@ -595,25 +593,29 @@ Entrée en vigueur
 1998
 1998
 2008
-2000
-1997
-1989
 
+RO 2005 2393, 2010 709, 2013 1231.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.102
 
-Charte européenne de l'autonomie locale
+Charte européenne de l’autonomie locale
 
 Etats parties
 
 Ratification
 
+Slovaquie*
+Slovénie*
+Suède*
 Suisse*
 Turquie*
 Ukraine
 
+1er février
+15 novembre
+29 août
 17 février
 9 décembre
 11 septembre
@@ -625,21 +627,30 @@ b
 
 Entrée en vigueur
 
+2000
+1996
+1989
 2005
 1992
 1997
 
 1er juin
+1er mars
+1er décembre
+1er juin
 1er avril
 1er janvier
 
+2000
+1997
+1989
 2005
 1993
 1998
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 La Charte ne s’applique pas au Groenland et aux Iles Féroé.
@@ -673,4 +684,4 @@ Art. 1 al. 2 de l’AF du 15 déc. 2004 (RO 2005 2391).
 
 10
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
