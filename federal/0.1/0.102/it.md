@@ -4,8 +4,8 @@ sr: "0.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/412"
 title: "Carta europea dell'autonomia locale del 15 ottobre 1985"
 lang: "it"
-version: "2010-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20100205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20100205-it-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20130410/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20130410-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 15 dicembre 20042
 Strumento di ratifica depositato dalla Svizzera il 17 febbraio 2005
 Entrata in vigore per la Svizzera il 1° giugno 2005
 
-(Stato 5 febbraio 2010)
+(Stato 10 aprile 2013)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Carta,
@@ -58,7 +58,7 @@ RU 2005 2391
 
 0.102
 
-Diritto dell'uomo e libertà fondamentali
+Diritto dell’uomo e libertà fondamentali
 
 Art. 1
 Le Parti s’impegnano a considerarsi vincolate dagli articoli seguenti, nella maniera e
@@ -107,7 +107,7 @@ per tutte le questioni che le riguardano direttamente.
 
 2
 
-Carta europea dell'autonomia locale
+Carta europea dell’autonomia locale
 
 Art. 5
 
@@ -166,7 +166,7 @@ loro competenze.
 
 0.102
 
-Diritto dell'uomo e libertà fondamentali
+Diritto dell’uomo e libertà fondamentali
 
 2. Le risorse finanziarie delle collettività locali devono essere proporzionate alle
 competenze previste dalla Costituzione o dalla legge.
@@ -210,7 +210,7 @@ garantire il libero esercizio delle loro competenze ed il rispetto dei principi 
 
 4
 
-Carta europea dell'autonomia locale
+Carta europea dell’autonomia locale
 
 0.102
 
@@ -291,7 +291,7 @@ scopo di adeguarsi ai termini della presente Carta.
 
 0.102
 
-Diritto dell'uomo e libertà fondamentali
+Diritto dell’uomo e libertà fondamentali
 
 Parte III
 Art. 15
@@ -342,7 +342,7 @@ alle disposizioni dell’articolo 12, paragrafo 1. Ciascuna Parte che, a seguito
 
 6
 
-Carta europea dell'autonomia locale
+Carta europea dell’autonomia locale
 
 0.102
 
@@ -389,14 +389,15 @@ autenticata conforme a ciascuno degli Stati membri del Consiglio d’Europa.
 
 0.102
 
-Diritto dell'uomo e libertà fondamentali
+Diritto dell’uomo e libertà fondamentali
 
-Campo di applicazione il 5 febbraio 20103
+Campo d’applicazione il 10 aprile 20133
 Stati partecipanti
 
 Ratifica
 
 Albania
+Andorra*
 Armenia*
 Austria*
 Azerbaigian*
@@ -423,6 +424,7 @@ Lussemburgo
 Macedonia
 Malta*
 Moldova
+Monaco*
 Montenegro
 Norvegia
 Paesi Bassi* b
@@ -434,11 +436,9 @@ Russia
 Serbia*
 Slovacchia*
 Slovenia*
-Spagna*
-Svezia*
-Svizzera*
 
 4 aprile
+23 marzo
 25 gennaio
 23 settembre
 15 aprile
@@ -465,6 +465,7 @@ Svizzera*
 6 giugno
 6 settembre
 2 ottobre
+10 gennaio
 12 settembre
 26 maggio
 20 marzo
@@ -476,9 +477,6 @@ Svizzera*
 6 settembre
 1° febbraio
 15 novembre
-8 novembre
-29 agosto
-17 febbraio
 
 3
 
@@ -487,6 +485,7 @@ Svizzera*
 Entrata in vigore
 
 2000
+2011
 2002
 1987
 2002
@@ -513,6 +512,7 @@ Entrata in vigore
 1997
 1993
 1997
+2013
 2008
 1989
 1991
@@ -524,12 +524,11 @@ Entrata in vigore
 2007
 2000
 1996
-1988
-1989
-2005
 
 1° agosto
 2000
+1° luglio
+2011
 1° maggio
 2002
 1° settembre 1988
@@ -566,8 +565,9 @@ Entrata in vigore
 1997
 1° gennaio 1994
 1° febbraio 1998
-1° gennaio
-2009
+1° maggio
+2013
+1° gennaio 2009
 1° settembre 1989
 1° luglio
 1991
@@ -580,55 +580,66 @@ Entrata in vigore
 1° maggio
 1998
 1° settembre 1998
-1° gennaio
-2008
+1° gennaio 2008
 1° giugno
 2000
 1° marzo
 1997
-1° marzo
-1989
-1° dicembre 1989
-1° giugno
-2005
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2005 2393, 2010 709, 2013 1231.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 0.102
 
-Carta europea dell'autonomia locale
+Carta europea dell’autonomia locale
 
 Stati partecipanti
 
 Ratifica
 
+Spagna*
+Svezia*
+Svizzera*
 Turchia*
 Ucraina
 Ungheria
 
+8 novembre
+29 agosto
+17 febbraio
 9 dicembre
 11 settembre
 21 marzo
 
 Entrata in vigore
 
+1988
+1989
+2005
 1992
 1997
 1994
 
+1° marzo
+1° dicembre
+1° giugno
 1° aprile
 1° gennaio
 1° luglio
 
+1989
+1989
+2005
 1993
 1998
 1994
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU, eccetto quelle della Svizzera.Il testo, in francese e inglese, può essere consultare sul sito
-Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Carta non s’applica né alla Groenlandia né alle isole Faeröer.
 b Per il Regno in Europa.
 
@@ -658,4 +669,4 @@ Art. 1 cpv. 2 del DF del 15 dic. 2004 (RU 2005 2391).
 
 10
 
-Diritto dell'uomo e libertà fondamentali
+Diritto dell’uomo e libertà fondamentali
