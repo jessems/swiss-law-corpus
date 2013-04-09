@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Internationales Übereinkommen Nr. 81 vom 11. Juli 1947 über die Arbeitsaufsicht in Gewerbe und Handel"
 lang: "de"
-version: "2008-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20080109/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20080109-de-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20130410/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20130410-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Genehmigt von der Bundesversammlung am 16. Juni 19492
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Juli 1949
 In Kraft getreten für die Schweiz am 13. Juli 19503
 
-(Stand am 17. August 2008)
+(Stand am 10. April 2013)
 
 Teil I
 Die Arbeitsaufsicht im Gewerbe
@@ -45,8 +45,8 @@ dieser Vorschriften betraut sind,
 AS 1950 II 737; BBl 1949 I 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-Unter Ausschluss des II. Teils, der mit BB vom 8. März 1971 genehmigt wurde (AS 1950
-II 735, 1971 1135).
+Unter Ausschluss des II. Teils, der mit BB vom 8. März 1971 genehmigt wurde
+(AS 1950 II 735, 1971 1135).
 3
 Unter Ausschluss des II. Teils, der am 1. Juli 1972 in Kraft getreten ist.
 1
@@ -519,7 +519,7 @@ Der englische und der französische Wortlaut dieses Übereinkommens sind in glei
 10
 
 SR 0.120
-Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
+Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers genehmigt am 2. Okt. 1962 (AS 1962 1359).
 
 11
 
@@ -527,13 +527,12 @@ Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers g
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 17. August 200811
+Geltungsbereich am 10. April 201311
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -541,15 +540,15 @@ Inkrafttreten
 Albanien
 Algerien
 Angola
-Antigua und Barbuda*
+Antigua und Barbudaa
 Argentinien
 Armenien
 Aserbaidschan
-Australien*
+Australiena b
 Bahamas
 Bahrain
 Bangladesch
-Barbados*
+Barbadosa
 Belarus
 Belgien
 Belize
@@ -561,10 +560,10 @@ Bulgarien
 Burkina Faso
 Burundi
 China
-Hongkonga
-Macaub
+Hongkongc
+Macaud
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
@@ -683,8 +682,8 @@ Finnland
 1995
 1. Februar
 2005
-19. April
-1974 N
+28. Mai
+2008
 20. Januar
 1950
 
@@ -710,8 +709,8 @@ Finnland
 1996
 1. Februar
 2006
-19. April
-1974
+28. Mai
+2009
 20. Januar
 1951
 
@@ -719,8 +718,8 @@ Finnland
 
 12
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1972 785, 1973 1673, 1975 2498, 1982 834, 1983 612, 1985 288, 1987 1418,
+1992 723, 2005 1745, 2008 637 und 2013 1243. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.822.719.1
 
@@ -730,8 +729,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -740,36 +738,37 @@ Französisch Guyana
 Französisch Polynesien
 Guadeloupe
 Martinique
-Neukaledonienc
+Neukaledoniene
 Réunion
 St. Pierre und Miquelon
 Gabun
 Ghana
-Grenada*
+Grenadaa
 Griechenland
 Guatemala
 Guinea
 Guinea-Bissau
-Guyana*
+Guyanaa
 Haiti
 Honduras
-Indien*
+Indiena
 Indonesien
 Irak
 Irland
+Island
 Israel
 Italien
-Jamaika*
+Jamaikaa
 Japan
 Jemen
 Jordanien
-Kamerun*
+Kameruna
 Kap Verde
 Kasachstan
 Katar
 Kenia
 Kirgisistan
-Kolumbien*
+Kolumbiena
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
@@ -778,7 +777,6 @@ Kuba
 Kuwait
 Lesotho
 Lettland
-Libanon
 
 16. Dezember 1950
 27. April
@@ -805,7 +803,7 @@ Libanon
 26. März
 1959
 21. Februar
-1977
+1977 N
 8. Juni
 1966 N
 31. März
@@ -820,6 +818,8 @@ Libanon
 1951
 16. Juni
 1951
+24. März
+2009
 7. Juni
 1955
 22. Oktober
@@ -831,8 +831,7 @@ Libanon
 1976
 27. März
 1969
-25. Mai
-1970
+3. September 1962
 16. Oktober
 1979 N
 6. Juli
@@ -857,8 +856,6 @@ Libanon
 2001
 25. Juli
 1994
-26. Juli
-1962
 
 16. Dezember 1951
 27. April
@@ -900,6 +897,8 @@ Libanon
 1952
 16. Juni
 1952
+24. März
+2010
 7. Juni
 1956
 22. Oktober
@@ -911,8 +910,7 @@ Libanon
 1977
 27. März
 1970
-25. Mai
-1970
+3. September 1963
 16. Oktober
 1979
 6. Juli
@@ -937,8 +935,6 @@ Libanon
 2002
 25. Juli
 1995
-26. Juli
-1963
 13
 
 0.822.719.1
@@ -949,11 +945,11 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Libanon
 Liberia
 Libyen
 Litauen
@@ -962,7 +958,7 @@ Madagaskar
 Malawi
 Malaysia
 Mali
-Malta*
+Maltaa
 Marokko
 Mauretanien
 Mauritius
@@ -970,12 +966,15 @@ Mazedonien
 Moldau
 Montenegro
 Mosambik
-Neuseeland*
+Neuseelanda
 Niederlande
-Arubad
-Niederländische Antillen
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
-Nigeria*
+Nigeriaa
 Norwegen
 Österreich
 Pakistan
@@ -994,11 +993,9 @@ Schweden
 Schweiz
 Senegal
 Serbien
-Seychellen
-Sierra Leone*
-Simbabwe
-Singapur
 
+26. Juli
+1962
 25. März
 2003
 27. Mai
@@ -1028,8 +1025,44 @@ Singapur
 1977
 30. November 1959
 15. September 1951
-1. Januar
-1986
+15. September 1951
+15. September 1951
+
+26. Juli
+1963
+25. März
+2004
+27. Mai
+1972
+26. September 1995
+3. März
+1959
+21. Dezember 1972
+22. März
+1966
+3. März
+1964
+2. März
+1965
+4. Januar
+1965
+14. März
+1959
+8. November 1964
+2. Dezember 1969
+17. November 1991
+12. August
+1997
+3. Juni
+2007
+6. Juni
+1978
+30. November 1960
+15. September 1952
+15. September 1952
+15. September 1952
+
+15. September 1951
 15. September 1951
 9. Januar
 1979
@@ -1068,45 +1101,8 @@ Singapur
 22. Oktober
 1962
 24. November 2000 N
-28. Oktober
-2005
-13. Juni
-1961 N
-16. September 1993
-25. Oktober
-1965 N
 
-25. März
-2004
-27. Mai
-1972
-26. September 1995
-3. März
-1959
-21. Dezember 1972
-22. März
-1966
-3. März
-1964
-2. März
-1965
-4. Januar
-1965
-14. März
-1959
-8. November 1964
-2. Dezember 1969
-17. November 1991
-12. August
-1997
-3. Juni
-2007
-6. Juni
-1978
-30. November 1960
 15. September 1952
-1. Januar
-1986
 15. September 1952
 9. Januar
 1980
@@ -1146,13 +1142,6 @@ Singapur
 1963
 18. August
 1956
-28. Oktober
-2006
-13. Juni
-1961
-16. September 1994
-25. Oktober
-1965
 
 14
 
@@ -1164,11 +1153,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Seychellen
+Sierra Leonea
+Simbabwe
+Singapur
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
@@ -1177,24 +1170,35 @@ Sudan
 Suriname
 Swasiland
 Syrien
-Taiwan (Chinesisches Taipei)*
-Tansania*
+Tadschikistan
+Taiwan (Chinesisches Taipei)a
+Tansaniaa
+Togo
 Trinidad und Tobago
 Tschad
+Tschechische Republik
 Tunesien
 Türkei
-Uganda*
+Ugandaa
 Ukraine
 Ungarn
 Uruguay
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigtes Königreich* **
+Vereinigtes Königreicha *
 Gibraltar
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+28. Oktober
+2005
+13. Juni
+1961 N
+16. September 1993
+25. Oktober
+1965 N
+17. September 2009
 29. Mai
 1992 N
 30. Mai
@@ -1211,13 +1215,19 @@ Zypern
 1981
 26. Juli
 1960
+21. Oktober
+2009
 13. Februar
 1962
 30. Januar
 1962 N
+30. März
+2012
 17. August
 2007
 30. November 1965
+16. März
+2011
 15. Mai
 1957
 5. März
@@ -1243,6 +1253,14 @@ Zypern
 1964
 23. September 1960
 
+28. Oktober
+2006
+13. Juni
+1961
+16. September 1994
+25. Oktober
+1965
+17. September 2010
 29. Mai
 1992
 30. Mai
@@ -1259,20 +1277,26 @@ Zypern
 1982
 26. Juli
 1961
+21. Oktober
+2010
 13. Februar
 1963
 30. Januar
 1962
+30. März
+2013
 17. August
 2008
 30. November 1966
+16. März
+2012
 15. Mai
 1958
 5. März
 1952
 4. Juni
 1963
-10. November 2004
+10. November 2005
 4. Januar
 1995
 28. Juni
@@ -1293,17 +1317,16 @@ Zypern
 1960
 
 *
-**
 a
 b
-
 c
 
 d
+
 e
 
-Dieser Staat ist an das Übereinkommen gebunden unter Ausschluss des Teils II.
 Vorbehalte und Erklärungen siehe hiernach.
+Dieser Staat ist an das Übereinkommen gebunden unter Ausschluss des Teils II.
 Das Übereinkommen ist nicht auf die Insel Norfolk anwendbar.
 Vom 22. März 1959 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
@@ -1311,10 +1334,6 @@ Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit d
 Auf Grund einer Erklärung der Volksrepublik China vom 13. Juli 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion (SAR)
 Macau anwendbar.
 Seit dem 5. April 2000 ist die Konvention ohne Änderung auf Neukaledonien anwendbar.
-Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen
-war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
-betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
-der Niederlande.
 
 15
 
@@ -1332,7 +1351,8 @@ erklärt, dass:
 1)
 
 sie die Bestimmungen des Übereinkommens insofern anwenden wird als sie
-die Industrie, inbegriffen die Bergbaubetriebe und die Werkstätten der Verkehrsbetriebe sowie die Vorgänge beim Ein- und Ausladen der Schiffe betreffen;
+die Industrie, inbegriffen die Bergbaubetriebe und die Werkstätten der Verkehrsbetriebe sowie die Vorgänge beim Ein- und Ausladen der Schiffe
+betreffen;
 
 2)
 
