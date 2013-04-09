@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Übereinkommen vom 5. Oktober 1961 zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung (mit Anlage und Verzeichnissen)"
 lang: "de"
-version: "2011-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20111010/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20111010-de-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20130410/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20130410-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 1973
 In Kraft getreten für die Schweiz am 11. März 1973
 
-(Stand am 10. Oktober 2011)
+(Stand am 10. April 2013)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 vom Wunsche geleitet, ausländische öffentliche Urkunden von der diplomatischen
@@ -317,8 +317,8 @@ Kanton Bern
 Kanton Luzern
 Kanton Uri
 Kanton Schwyz
-Kanton Unterwalden ob dem Wald
-Kanton Unterwalden nid dem Wald
+Kanton Obwalden3
+Kanton Nidwalden4
 Kanton Glarus
 Kanton Zug
 Kanton Freiburg
@@ -345,8 +345,8 @@ Die Staatskanzlei
 Die Standeskanzlei
 Die Staatskanzlei
 Die Staatskanzlei
-Die Standeskanzlei
-Die Regierungskanzlei
+Die Staatskanzlei5
+Die Staatskanzlei6
 Die Staatskanzlei
 La Chancellerie d’Etat (Die Staatskanzlei)
 Die Staatskanzlei
@@ -368,6 +368,18 @@ Le Département des Institutions
 La Chancellerie d’Etat (Die Staatskanzlei)
 
 AS 1973 356, 1982 155, 2003 2401, 2008 85, 2009 1657
+3
+Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+4
+Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+5
+Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+6
+Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
 
 7
 
@@ -377,9 +389,9 @@ Beglaubigung
 
 Übersicht über die ausländischen Behörden, die in den einzelnen
 Vertragsstaaten zuständig sind, die Apostille nach Artikel 3 Absatz 1
-des Übereinkommens auszustellen3
+des Übereinkommens auszustellen7
 
-3
+7
 
 8
 
@@ -393,7 +405,7 @@ bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
 
 Befreiung ausländischer öffentlicher Urkunden
 
-Geltungsbereich am 10. Oktober 20114
+Geltungsbereich am 10. April 20138
 Vertragsstaaten
 
 Ratifikation
@@ -422,6 +434,7 @@ China
 Hongkongc *
 Macaud
 Cook-Inseln
+Costa Rica
 Dänemarke
 Deutschland
 Dominica
@@ -500,6 +513,8 @@ Martinique
 10. Dezember 1999
 13. Juli
 2004 B
+6. April
+2011 B
 30. Oktober
 2006
 15. Dezember 1965
@@ -526,6 +541,7 @@ Martinique
 20. Dezember 1999
 30. April
 2005
+14. Dezember 2011
 29. Dezember 2006
 13. Februar
 1966
@@ -554,12 +570,12 @@ Martinique
 24. Januar
 1965
 
-4
+8
 
-AS 1973 354, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175,
+AS 1973 348, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175,
 1986 175, 1987 317, 1988 1177, 1993 973, 1998 2318, 2003 2401, 2006 619, 2007 3345,
-2010 783 und 2011 4609. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+2010 783, 2011 4609 und 2013 1235. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 9
 
@@ -766,8 +782,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
 Namibia
 Neuseeland*
+Nicaragua
 Niederlande
 Aruba
 Curaçao
@@ -776,6 +795,7 @@ Sint Eustatius und Saba)
 Sint Maarten
 Niue
 Norwegen
+Oman
 Österreich
 Panama
 Perun
@@ -806,27 +826,26 @@ Tschechische Republik
 Türkei
 Ukraine
 Ungarn*
-Vanuatu
-Venezuela
-Vereinigte Staaten*
+Uruguay
+Usbekistano
 
 25. April
-7. Februar
-9. August
-1. März
-1. März
-
-Inkrafttreten
-
 2000 B
+7. Februar
 2001 B
+7. September 2012 B
+9. August
 1965
+1. März
 1967 B
+1. März
 1967 B
 
 30. Januar
 2001
 22. November 2001
+14. Mai
+2013
 8. Oktober
 1965
 30. April
@@ -842,6 +861,8 @@ Inkrafttreten
 1998 B
 30. Mai
 1983
+12. Mai
+2011 B
 14. November 1967
 30. Oktober
 1990 B
@@ -895,11 +916,10 @@ Inkrafttreten
 2003 B
 18. April
 1972 B
-1. August
-2008 N
-1. Juli
-1998 B
-24. Dezember 1980 B
+9. Februar
+2012 B
+25. Juli
+2011 B
 
 30. April
 1967
@@ -909,6 +929,8 @@ Inkrafttreten
 1999
 29. Juli
 1983
+30. Januar
+2012
 13. Januar
 1968
 4. August
@@ -959,13 +981,10 @@ Inkrafttreten
 22. Dezember 2003
 18. Januar
 1973
-30. Juli
-1980
-16. März
-1999
-15. Oktober
-1981
-
+14. Oktober
+2012
+15. April
+2012
 11
 
 0.172.030.4
@@ -978,6 +997,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Vanuatu
+Venezuela
+Vereinigte Staaten*
 Vereinigtes Königreich
 Anguilla
 Bermudas
@@ -986,7 +1010,7 @@ Britische Salomon-Inselng
 Britisches Antarktis-Territorium
 Britisch-Guayanag
 Falklandinseln
-Gibraltaro
+Gibraltarp
 Gilbert- und Ellice-Inselng
 Guernsey
 Insel Man
@@ -1003,38 +1027,45 @@ Süd-Rhodesieng
 Turks- und Caicosinseln
 Zypern
 
+1. August
+2008 N
+1. Juli
+1998 B
+24. Dezember 1980 B
 21. August
-24. Februar
-24. Februar
-24. Februar
-24. Februar
-24. Februar
-24. Februar
-24. Februar
-24. Februar
-24. Februar
-21. August
-21. August
-21. August
-24. Februar
-24. Februar
-
 1964
+24. Februar
 1965 B
+24. Februar
 1965 B
+24. Februar
 1965 B
+24. Februar
 1965 B
+24. Februar
 1965 B
+24. Februar
 1965 B
+24. Februar
 1965 B
+24. Februar
 1965 B
+24. Februar
 1965 B
+21. August
 1964 B
+21. August
 1964 B
+21. August
 1964 B
+24. Februar
 1965 B
+24. Februar
 1965 B
 
+30. Juli
+16. März
+15. Oktober
 24. Januar
 25. April
 25. April
@@ -1051,6 +1082,9 @@ Zypern
 25. April
 25. April
 
+1980
+1999
+1981
 1965
 1965
 1965
@@ -1104,11 +1138,8 @@ c
 d
 
 e
-f
 
 12
-
-Inkrafttreten
 
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -1129,8 +1160,6 @@ bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
 Grund der chinesischen Erklärung vom 10. Dezember 1999 ist das Übereinkommen seit
 dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 Das Übereinkommen gilt nicht für die Färöer-Insel und Grönland.
-Der Beitritt der Dominikanischen Republik wurde durch Belgien, Deutschland, den
-Niederlanden und Österreich nicht angenommen.
 
 0.172.030.4
 
@@ -1138,6 +1167,7 @@ Befreiung ausländischer öffentlicher Urkunden
 
 Vertragsstaaten
 
+f
 g
 
 h
@@ -1148,6 +1178,7 @@ l
 m
 n
 o
+p
 
 Ratifikation
 Beitritt (B)
@@ -1155,6 +1186,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Der Beitritt der Dominikanischen Republik wurde durch Belgien, Deutschland, den
+Niederlanden und Österreich nicht angenommen.
 Dieses Land ist unabhängig geworden. Es wurde keine Erklärung zu der Frage abgegeben,
 ob das Übereinkommen auch weiterhin in Kraft bleibt. Datum der Unabhängigkeitserklärung: Britisch-Guyana wurde zur Republik Guyana (26. Mai 1966); die britischen
 Salomon-Inseln wurden zu den Salomon-Inseln (7. Juli 1978); die Gilbert- und ElliceInseln wurden zur Republik Kiribati (12. Juli 1979) beziehungsweise zu Tuvalu
@@ -1171,6 +1204,8 @@ Der Beitritt Moldaus wurde durch Deutschland nicht angenommen.
 Der Beitritt der Mongolei wurde durch Österreich, Belgien, Deutschland, Finnland und
 Griechenland nicht angenommen.
 Der Beitritt Perus wurde durch Deutschland und Griechenland nicht angenommen.
+Der Beitritt Usbekistans wurde durch Belgien, Deutschland, Österreich und Griechenland
+nicht angenommen.
 Der Beitritt Gibraltars wurde durch Spanien nicht angenommen.
 
 13

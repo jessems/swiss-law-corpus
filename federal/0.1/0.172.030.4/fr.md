@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2011-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20111010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20111010-fr-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20130410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20130410-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 10 janvier 1973
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 10 octobre 2011)
+(Etat le 10 avril 2013)
 
 Les Etats signataires de la présente Convention,
 Désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des
@@ -297,8 +297,8 @@ Canton de Berne:
 Canton de Lucerne:
 Canton d’Uri:
 Canton de Schwyz:
-Canton d’Unterwald-le-Haut:
-Canton d’Unterwald-le-Bas:
+Canton d’Obwald2:
+Canton de Nidwald3:
 Canton de Glaris:
 Canton de Zoug:
 Canton de Fribourg:
@@ -325,8 +325,8 @@ Die Staatskanzlei
 Die Standeskanzlei
 Die Staatskanzlei
 Die Staatskanzlei
-Die Standeskanzlei
-Die Regierungskanzlei
+Die Staatskanzlei4
+Die Staatskanzlei5
 Die Staatskanzlei
 La Chancellerie d’Etat (Die Staatskanzlei)
 Die Staatskanzlei
@@ -348,6 +348,18 @@ Le Département des Institutions
 La Chancellerie d’Etat
 
 RO 1973 354, 1982 155, 2003 2401, 2008 85, 2009 1657
+2
+La désignation a été adaptée en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur
+les publications officielles (RS 170.512).
+3
+La désignation a été adaptée en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur
+les publications officielles (RS 170.512).
+4
+La désignation a été adaptée en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur
+les publications officielles (RS 170.512).
+5
+La désignation a été adaptée en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur
+les publications officielles (RS 170.512).
 
 7
 
@@ -356,9 +368,9 @@ RO 1973 354, 1982 155, 2003 2401, 2008 85, 2009 1657
 Légalisation
 
 Liste des autorités étrangères compétentes pour délivrer l’apostille
-en vertu de l’art. 3, al. 1, de la Convention2
+en vertu de l’art. 3, al. 1, de la Convention6
 
-2
+6
 
 8
 
@@ -372,7 +384,7 @@ Direction du droit international public (DDIP), Section des traités internation
 
 Suppression pour les actes publics étrangers
 
-Champ d’application le 10 octobre 20113
+Champ d’application le 10 avril 20137
 Etats parties
 
 Ratification
@@ -387,7 +399,7 @@ Andorre
 Antigua-et-Barbuda
 Argentine*
 Arménie
-Australie
+Australie*
 Autriche
 Azerbaïdjan b
 Bahamas
@@ -406,6 +418,7 @@ Macao d
 Chypre
 Colombie*
 Corée (Sud)
+Costa Rica
 Croatie
 Danemark e
 Dominique
@@ -415,7 +428,6 @@ Espagne*
 Estonie
 Etats-Unis*
 Fidji
-Finlande
 
 3 août
 3 septembre
@@ -506,6 +518,7 @@ Finlande
 26 juillet
 27 avril
 25 octobre
+6 avril
 23 avril
 30 octobre
 22 octobre
@@ -515,13 +528,13 @@ Finlande
 11 décembre
 24 décembre
 29 mars
-27 juin
 
 1985
 1999
 1972 A
 2000 A
 2006 A
+2011 A
 1993 S
 2006
 2002 S
@@ -531,13 +544,13 @@ Finlande
 2000 A
 1980 A
 1971 S
-1985
 
 1er juillet
 20 décembre
 30 avril
 30 janvier
 14 juillet
+14 décembre
 7 octobre
 29 décembre
 3 novembre
@@ -547,13 +560,13 @@ Finlande
 30 septembre
 15 octobre
 10 octobre
-26 août
 
 1997
 1999
 1973
 2001
 2007
+2011
 1991
 2006
 1978
@@ -563,15 +576,14 @@ Finlande
 2001
 1981
 1970
-1985
 
-3
+7
 
 Entrée en vigueur
 
 RO 1973 352, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175, 1986
 175, 1987 317, 1988 1177, 1993 973, 1998 2318, 2003 2401, 2006 619, 2007 3345,
-2010 4609, 2010 783 et 2011 4609.
+2010 4609, 2010 783, 2011 4609, 2013 1235.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -588,6 +600,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Finlande
+27 juin
 France
 25 novembre
 Comores f
@@ -669,12 +683,11 @@ Maurice
 20 décembre
 Mexique
 1er décembre
-Moldova k
-19 juin
 10
 
 Entrée en vigueur
 
+1985
 1964
 1964
 1964
@@ -683,6 +696,7 @@ Entrée en vigueur
 1964
 1964
 
+26 août
 24 janvier
 24 janvier
 24 janvier
@@ -691,6 +705,7 @@ Entrée en vigueur
 24 janvier
 24 janvier
 
+1985
 1965
 1965
 1965
@@ -741,7 +756,6 @@ Entrée en vigueur
 1967 A
 1968 S
 1994 A
-2006 A
 
 24 janvier
 14 mai
@@ -770,7 +784,6 @@ Entrée en vigueur
 3 mars
 12 mars
 14 août
-16 mars
 
 1965
 2007
@@ -799,7 +812,6 @@ Entrée en vigueur
 1968
 1968
 1995
-2007
 
 0.172.030.4
 
@@ -814,13 +826,17 @@ succession (S)
 
 Entrée en vigueur
 
+Moldova k
 Monaco
 Mongolie l
 Monténégro
 Namibie
+Nicaragua
 Nioué
 Norvège
 Nouvelle-Zélande*
+Oman
+Ouzbékistan m
 Panama
 Pays-Bas
 Aruba
@@ -828,17 +844,17 @@ Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
-Pérou m
+Pérou n
 Pologne
 Portugal
 Territoires portugais
-République dominicaine n
+République dominicaine o
 République tchèque
 Roumanie
 Royaume-Uni
 Anguilla
 Bermudes
-Gibraltar o
+Gibraltar p
 Guernesey
 Guyane britannique f
 Ile de Man
@@ -854,54 +870,66 @@ Nouvelles-Hébrides f
 (condominium
 franco-britannique)
 Rhodésie du Sud f
-Sainte-Hélène et dépendances
-(Ascension et Tristan da Cunha)
-Territoire antarctique
-britannique
 
+19 juin
 24 avril
 2 avril
 30 janvier
 25 avril
+7 septembre
 10 juin
 30 mai
 7 février
+12 mai
+25 juillet
 30 octobre
 9 août
 1er mars
 1er mars
 
+2006 A
 2002 A
 2009 A
 2007 S
 2000 A
+2012 A
 1998 A
 1983
 2001 A
+2011 A
+2011 A
 1990 A
 1965
 1967 A
 1967 A
 
+16 mars
 1er novembre
 31 décembre
 3 juin
 30 janvier
+14 mai
 2 mars
 29 juillet
 22 novembre
+30 janvier
+15 avril
 4 août
 8 octobre
 30 avril
 30 avril
 
+2007
 2002
 2009
 2006
 2001
+2013
 1999
 1983
 2001
+2012
+2012
 1991
 1965
 1967
@@ -1018,35 +1046,16 @@ britannique
 
 1965
 1965
-
-24 février
-
-1965 A
-
-25 avril
-
-1965
-
-24 février
-
-1965 A
-
-25 avril
-
-1965
 11
 
 0.172.030.4
 
-Légalisation
-
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
+Sainte-Hélène et dépendances
+(Ascension et Tristan da Cunha)
+Territoire antarctique
+britannique
 Russie
 Saint-Kitts-et-Nevis
 Saint-Marin
@@ -1066,9 +1075,37 @@ Tonga*
 Trinité-et-Tobago
 Turquie
 Ukraine
+Uruguay
 Vanuatu
 Venezuela
+*
 
+a
+b
+c
+
+d
+
+12
+
+Légalisation
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+24 février
+
+1965 A
+
+25 avril
+
+1965
+
+24 février
 4 septembre
 26 février
 26 mai
@@ -1088,23 +1125,11 @@ Venezuela
 28 octobre
 31 juillet
 2 avril
+9 février
 1er août
 1er juillet
 
-*
-
-a
-b
-c
-
-d
-
-e
-
-12
-
-Entrée en vigueur
-
+1965 A
 1991 A
 1994 A
 1994 A
@@ -1124,9 +1149,11 @@ Entrée en vigueur
 1999 A
 1985
 2003 A
+2012 A
 2008 S
 1998 A
 
+25 avril
 31 mai
 14 décembre
 13 février
@@ -1146,9 +1173,11 @@ Entrée en vigueur
 14 juillet
 29 septembre
 22 décembre
+14 octobre
 30 juillet
 16 mars
 
+1965
 1992
 1994
 1995
@@ -1168,12 +1197,13 @@ Entrée en vigueur
 2000
 1985
 2003
+2012
 1980
 1999
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
+anglais peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
 http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
 L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne et
@@ -1190,12 +1220,12 @@ Macao est devenue une Régio administrative spéciale (RAS) de la République po
 de Chine. En vertu d’une déclaration de la République populaire de Chine du 10 déc.
 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à
 partir du 20 déc. 1999.
-La Convention ne s’applique pas au Groeland ni aux Iles Féroé.
 
 Suppression pour les actes publics étrangers
 
 Etats parties
 
+e
 f
 
 g
@@ -1207,6 +1237,7 @@ l
 m
 n
 o
+p
 
 Ratification
 Adhésion (A)
@@ -1217,6 +1248,7 @@ succession (S)
 
 Entrée en vigueur
 
+La Convention ne s’applique pas au Groeland ni aux Iles Féroé.
 Ce pays est devenu indépendant. Aucune déclaration n’a été faite sur le maintien en
 vigueur de la Convention. Date de l’indépendance: la Guyane britannique est devenue la
 République du Guyana (26 mai 1966); les Iles Salomon britanniques sont devenues les
@@ -1233,6 +1265,8 @@ Etats-Unis.
 L’adhésion de la Moldova n’a pas été acceptée par l’Allemagne.
 L’adhésion de la Mongolie n’a pas été acceptée par l’Allemagne, l’Autriche, la Belgique,
 la Finlande et la Grèce.
+L’adhésion de l’Ouzbékistan n’a pas été acceptée par la Belgique, l’Allemagne,
+l’Autriche et la Grèce.
 L’adhésion du Pérou n’a pas été acceptée par l’Allemagne et la Grèce.
 L’adhésion de la République dominicaine n’a pas été acceptée par l’Allemagne,
 l’Autriche, la Belgique et les Pays-Bas.
