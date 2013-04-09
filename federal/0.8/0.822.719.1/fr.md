@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Convention internationale n<sup>o</sup> 81 du 11 juillet 1947 sur l'inspection du travail dans l'industrie et le commerce"
 lang: "fr"
-version: "2008-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20080109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20080109-fr-pdf-a.pdf"
+version: "2013-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20130410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20130410-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 16 juin 19491
 Instrument de ratification déposé par la Suisse le 13 juillet 1949
 Entrée en vigueur pour la Suisse le 13 juillet 19502
 
-(Etat le 17 août 2008)
+(Etat le 10 avril 2013)
 
 Partie I
 Inspection du travail dans l’industrie
@@ -56,7 +56,7 @@ RO 1950 761; FF 1949 I 1
 A l’exception de la partie II qui a été approuvée par l’AF du 8 mars 1971 (RO 1950 759,
 1971 1135).
 2
-A l’exception de la partie II qui est entrée en vigueur le 1er juillet 1972.
+A l’exception de la partie II qui est entrée en vigueur le 1er juil. 1972.
 
 1
 
@@ -185,10 +185,8 @@ la tenue est prescrite par la législation relative aux conditions de travail,
 en vue d’en vérifier la conformité avec les dispositions légales et de les
 copier ou d’en établir des extraits;
 iii) à exiger l’affichage des avis dont l’apposition est prévue par les dispositions légales;
-iv) à prélever et à emporter aux fins d’analyse des échantillons des matières
-et substances utilisées ou manipulées, pourvu que l’employeur ou son
-représentant soit averti que des matières ou substances ont été prélevées
-et emportées à cette fin.
+iv) à prélever et à emporter aux fins d’analyse des échantillons des matières et substances utilisées ou manipulées, pourvu que l’employeur ou
+son représentant soit averti que des matières ou substances ont été prélevées et emportées à cette fin.
 
 2. A l’occasion d’une visite d’inspection, l’inspecteur devra informer de sa présence
 l’employeur ou son représentant, à moins qu’il n’estime qu’un tel avis risque de
@@ -230,8 +228,8 @@ Art. 15
 Sous réserve des exceptions que la législation nationale pourrait prévoir, les inspecteurs du travail:
 a.
 
-N’auront pas le droit d’avoir un intérêt quelconque direct ou indirect dans les
-entreprises placées sous leur contrôle;
+N’auront pas le droit d’avoir un intérêt quelconque direct ou indirect dans
+les entreprises placées sous leur contrôle;
 
 b.
 
@@ -405,7 +403,8 @@ a.
 
 8
 
-Les territoires pour lesquels il s’engage à ce que les dispositions de la convention soient appliquées sans modification;
+Les territoires pour lesquels il s’engage à ce que les dispositions de la
+convention soient appliquées sans modification;
 
 RS 0.820.1
 RS 0.820.1
@@ -453,8 +452,8 @@ sous leur autorité conjointe;
 
 b.
 
-Par toute autorité internationale responsable de l’administration d’un territoire en vertu des dispositions de la Charte des Nations Unies7 ou de toute
-autre disposition en vigueur, à l’égard de ce territoire.
+Par toute autorité internationale responsable de l’administration d’un territoire en vertu des dispositions de la Charte des Nations Unies7 ou de toute autre
+disposition en vigueur, à l’égard de ce territoire.
 
 3. Les déclarations communiquées au Directeur général du Bureau international du
 Travail conformément aux dispositions des paragraphes précédents du présent article
@@ -518,9 +517,8 @@ ratification qui lui aura été communiquée, le Directeur général appellera l
 des Membres de l’Organisation sur la date à laquelle la présente convention entrera
 en vigueur.
 Art. 36
-Le Directeur général du Bureau international du Travail communiquera au Secrétaire
-général des Nations Unies aux fins d’enregistrement, conformément à l’article 102
-de la Charte des Nations Unies8, des renseignements complets au sujet de toutes
+Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies aux fins d’enregistrement, conformément à l’article
+102 de la Charte des Nations Unies8, des renseignements complets au sujet de toutes
 ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
 Art. 379
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
@@ -552,7 +550,7 @@ foi.
 
 RS 0.120
 Nouvelle teneur selon l’art. 1 de la conv. n° 116 du 26 juin 1961, approuvée par l’Ass.
-féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.822.721.6).
+féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RO 1962 1404).
 
 11
 
@@ -560,7 +558,7 @@ féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.82
 
 Protection des travailleurs
 
-Champ d'application le 17 août 200810
+Champ d’application le 10 avril 201310
 Etats parties
 
 Ratification
@@ -576,7 +574,7 @@ Antigua-et-Barbuda a
 Arabie Saoudite
 Argentine
 Arménie
-Australie* a b
+Australie a b
 Autriche
 Azerbaïdjan
 Bahamas
@@ -604,8 +602,7 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Côte d'Ivoire
-Croatie
+Côte d’Ivoire
 
 18 août
 19 octobre
@@ -632,7 +629,7 @@ Croatie
 29 décembre
 21 mai
 30 juillet
-25 mai
+3 septembre
 16 octobre
 
 2004
@@ -660,7 +657,7 @@ Croatie
 1949
 1974
 1971
-1970
+1962
 1979 S
 
 18 août
@@ -688,7 +685,7 @@ Croatie
 29 décembre
 21 mai
 30 juillet
-25 mai
+3 septembre
 16 octobre
 
 2005
@@ -716,7 +713,7 @@ Croatie
 1950
 1975
 1972
-1970
+1963
 1979
 
 6 juin
@@ -728,7 +725,6 @@ Croatie
 19 avril
 2 juin
 5 juin
-8 octobre
 
 1997
 1999
@@ -739,7 +735,6 @@ Croatie
 1968
 1960
 1987
-1991 S
 
 1er juillet
 20 décembre
@@ -750,7 +745,6 @@ Croatie
 19 avril
 2 juin
 5 juin
-8 octobre
 
 1997
 1999
@@ -761,7 +755,6 @@ Croatie
 1969
 1961
 1988
-1991
 
 10
 
@@ -769,8 +762,10 @@ Croatie
 
 Entrée en vigueur
 
+RO 1972 793, 1973 1673, 1975 2498, 1982 834, 1983 612, 1985 288, 1987 1418, 1992
+723, 2005 1745, 2008 637, 2013 1243.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.822.719.1
 
@@ -783,6 +778,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Croatie
 Cuba
 Danemark
 Djibouti
@@ -818,16 +814,15 @@ Inde a
 Indonésie
 Iraq
 Irlande
+Islande
 Israël
 Italie
 Jamaïque a
 Japon
 Jordanie
 Kazakhstan
-Kenya
-Kirghizistan
-Koweït
 
+8 octobre
 7 septembre
 6 août
 3 août
@@ -838,7 +833,7 @@ Koweït
 26 août
 30 mai
 1er février
-19 avril
+28 mai
 20 janvier
 16 décembre
 27 avril
@@ -863,18 +858,17 @@ Koweït
 29 janvier
 13 janvier
 16 juin
+24 mars
 7 juin
 22 octobre
 26 décembre
 20 octobre
 27 mars
 6 juillet
-13 janvier
-26 juillet
-23 novembre
 
 Entrée en vigueur
 
+1991 S
 1954
 1958
 1978 S
@@ -885,7 +879,7 @@ Entrée en vigueur
 1975
 1960
 2005
-1974 S
+2008
 1950
 1950
 1954 A
@@ -901,7 +895,7 @@ Entrée en vigueur
 1979 S
 1952
 1959
-1977
+1977 S
 1966 S
 1952
 1983
@@ -910,16 +904,15 @@ Entrée en vigueur
 2004
 1951
 1951
+2009
 1955
 1952
 1962 S
 1953
 1969
 2001
-1964 S
-2000
-1964
 
+8 octobre
 7 septembre
 6 août
 3 août
@@ -930,7 +923,7 @@ Entrée en vigueur
 26 août
 30 mai
 1er février
-19 avril
+28 mai
 20 janvier
 16 décembre
 27 avril
@@ -955,16 +948,15 @@ Entrée en vigueur
 29 janvier
 13 janvier
 16 juin
+24 mars
 7 juin
 22 octobre
 26 décembre
 20 octobre
 27 mars
 6 juillet
-13 janvier
-26 juillet
-23 novembre
 
+1991
 1955
 1959
 1978
@@ -975,7 +967,7 @@ Entrée en vigueur
 1976
 1961
 2006
-1974
+2009
 1951
 1951
 1955
@@ -1000,15 +992,14 @@ Entrée en vigueur
 2005
 1952
 1952
+2010
 1956
 1953
 1962
 1954
 1970
 2002
-1964
-2001
-1965
+
 13
 
 0.822.719.1
@@ -1022,6 +1013,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kenya
+Kirghizistan
+Koweït
 Lesotho
 Lettonie
 Liban
@@ -1051,22 +1045,21 @@ Panama
 Paraguay
 Pays-Bas
 Antilles néerlandaises
-Aruba f
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Pologne
 Portugal
 Qatar
 République centrafricaine
 République dominicaine
-Roumanie
-Royaume-Uni* a
-Gibraltar*
-Russie
-Rwanda
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Sao Tomé-et-Principe
 
+13 janvier
+26 juillet
+23 novembre
 14 juin
 25 juillet
 26 juillet
@@ -1096,26 +1089,12 @@ Sao Tomé-et-Principe
 28 août
 15 septembre
 15 septembre
-1er janvier
-1er février
-2 juin
-12 février
-18 août
-9 juin
-22 septembre
-6 juin
-28 juin
-22 mars
-2 juillet
-2 décembre
-21 octobre
-6 août
-1er juin
+15 septembre
+15 septembre
 
-14
-
-Entrée en vigueur
-
+1964 S
+2000
+1964
 2001
 1994
 1962
@@ -1145,22 +1124,12 @@ Entrée en vigueur
 1967
 1951
 1951
-1986
-1960
-1995
-1962
-1976
-1964
-1953
-1973
-1949
-1958 A
-1998
-1980
-1998 S
-1985 S
-1982 S
+1951
+1951
 
+13 janvier
+26 juillet
+23 novembre
 14 juin
 25 juillet
 26 juillet
@@ -1190,22 +1159,12 @@ Entrée en vigueur
 28 août
 15 septembre
 15 septembre
-1er janvier
-1er février
-2 juin
-12 février
-18 août
-9 juin
-22 septembre
-6 juin
-28 juin
-22 mars
-2 juillet
-2 décembre
-21 octobre
-6 août
-1er juin
+15 septembre
+15 septembre
 
+1964
+2001
+1965
 2002
 1995
 1963
@@ -1235,21 +1194,48 @@ Entrée en vigueur
 1968
 1952
 1952
-1986
+1952
+1952
+
+15 septembre
+15 septembre
+1er février
+2 juin
+12 février
+18 août
+9 juin
+22 septembre
+
+1951
+1951
+1960
+1995
+1962
+1976
+1964
+1953
+
+15 septembre
+15 septembre
+1er février
+2 juin
+12 février
+18 août
+9 juin
+22 septembre
+
+1952
+1952
 1961
 1996
 1963
 1977
 1965
 1954
-1974
-1950
-1959
-1999
-1981
-1998
-1985
-1982
+
+14
+
+Entrée en vigueur
 
 0.822.719.1
 
@@ -1262,11 +1248,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République tchèque
+Roumanie
+Royaume-Uni* a
+Gibraltar
+Russie
+Rwanda
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
 Sierra Leone a
 Singapour
+Slovaquie
 Slovénie
 Soudan
 Sri Lanka
@@ -1275,9 +1271,11 @@ Suisse
 Suriname
 Swaziland
 Syrie
+Tadjikistan
 Taïwan (Taipei chinois)
 Tanzanie a
 Tchad
+Togo
 Trinité-et-Tobago
 Tunisie
 Turquie
@@ -1288,11 +1286,21 @@ Vietnam
 Yémen
 Zimbabwe
 
+16 mars
+6 juin
+28 juin
+22 mars
+2 juillet
+2 décembre
+21 octobre
+6 août
+1er juin
 22 octobre
 24 novembre
 28 octobre
 13 juin
 25 octobre
+17 septembre
 29 mai
 22 octobre
 3 avril
@@ -1301,9 +1309,11 @@ Zimbabwe
 15 juin
 5 juin
 26 juillet
+21 octobre
 13 février
 30 janvier
 30 novembre
+30 mars
 17 août
 15 mai
 5 mars
@@ -1319,18 +1329,23 @@ a
 b
 c
 
-d
-
-e
-f
-
 Entrée en vigueur
 
+2011
+1973
+1949
+1958 A
+1998
+1980
+1998 S
+1985 S
+1982 S
 1962
 2000 S
 2005
 1961 S
 1965 S
+2009
 1992 S
 1970
 1956
@@ -1339,9 +1354,11 @@ Entrée en vigueur
 1976 S
 1981
 1960
+2009
 1962
 1962 S
 1965
+2012
 2007
 1957
 1951
@@ -1352,11 +1369,21 @@ Entrée en vigueur
 1976
 1993
 
+16 mars
+6 juin
+28 juin
+22 mars
+2 juillet
+2 décembre
+21 octobre
+6 août
+1er juin
 22 octobre
 18 août
 28 octobre
 13 juin
 25 octobre
+17 septembre
 29 mai
 22 octobre
 3 avril
@@ -1365,9 +1392,11 @@ Entrée en vigueur
 15 juin
 5 juin
 26 juillet
+21 octobre
 13 février
 30 janvier
 30 novembre
+30 mars
 17 août
 15 mai
 5 mars
@@ -1378,11 +1407,21 @@ Entrée en vigueur
 29 juillet
 16 septembre
 
+2012
+1974
+1950
+1959
+1999
+1981
+1998
+1985
+1982
 1963
 1956
 2006
 1961
 1965
+2010
 1992
 1971
 1957
@@ -1391,13 +1430,15 @@ Entrée en vigueur
 1976
 1982
 1961
+2010
 1963
 1962
 1966
+2013
 2008
 1958
 1952
-2004
+2005
 1974
 1968
 1995
@@ -1411,21 +1452,32 @@ Du 22 mars 1959 au 30 juin 1997, la conv. était applicable à Hong Kong sur la 
 déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est
+
+15
+
+0.822.719.1
+
+Etats parties
+
+d
+
+e
+
+Protection des travailleurs
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999, la
 conv. est applicable à la Région administrative spéciale (RAS) de Macao à partir du
 20 déc. 1999.
 La conv. est applicable sans modification à la Nouvelle-Calédonie avec effet le
 5 avril 2000.
-Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume.
-
-15
-
-0.822.719.1
-
-Protection des travailleurs
 
 Réserves et déclarations
 Royaume-Uni
