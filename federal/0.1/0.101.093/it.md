@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocollo n. 13 del 3 maggio 2002 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle liberta fondamentali, relativo all'abolizione della pena di morte in qualsiasi circostanza"
 lang: "it"
-version: "2010-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20100122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20100122-it-pdf-a.pdf"
+version: "2013-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20130411/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20130411-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Vilnius il 3 maggio 2002
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 3 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2003
 
-(Stato 22 gennaio 2010)
+(Stato 11 aprile 2013)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 convinti che il diritto di qualsiasi persona alla vita è un valore fondamentale in una
@@ -151,7 +151,7 @@ certificata conforme a ciascuno degli Stati Membri del Consiglio d’Europa.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 22 gennaio 20104
+Campo d’applicazione l’11 aprile 20134
 Stati partecipanti
 
 Ratifica
@@ -181,6 +181,7 @@ Grecia
 Irlanda
 Islanda
 Italia
+Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
@@ -191,13 +192,12 @@ Monaco
 Montenegro
 Norvegia
 Paesi Bassia
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Portogallo
-Regno Unito
-Akrotiri e Dhekelia
-Anguilla
-Bermuda
 
 6 febbraio
 2007
@@ -236,6 +236,8 @@ Bermuda
 10 novembre 2004
 3 marzo
 2009
+26 gennaio
+2012
 5 dicembre 2002
 29 gennaio
 2004
@@ -258,16 +260,6 @@ Bermuda
 2006
 10 febbraio
 2006
-3 ottobre
-2003
-10 ottobre
-2003
-1° aprile
-2004
-30 gennaio
-2007
-30 gennaio
-2007
 
 1° giugno
 2007
@@ -305,6 +297,8 @@ Bermuda
 2005
 1° luglio
 2009
+1° maggio
+2012
 1° luglio
 2003
 1° maggio
@@ -326,21 +320,30 @@ Bermuda
 2006
 1° giugno
 2006
-1° febbraio 2004
-1° febbraio 2004
-1° agosto
+
+10 febbraio
+10 febbraio
+3 ottobre
+
+1° giugno
+1° giugno
+1° febbraio
+
+4
+
+4
+
+2006
+2006
+2003
+
+2006
+2006
 2004
-1° maggio
-2007
-1° maggio
-2007
 
-4
-
-4
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2003 2577, 2004 3577, 2005 1901, 2006 2013, 2007 1321, 2010 565 e 2013 1227.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.101.093
 
@@ -353,6 +356,14 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Regno Unito
+10 ottobre
+Akrotiri e Dhekelia
+1° aprile
+Anguilla
+30 gennaio
+Bermuda
+30 gennaio
 Georgia del Sud e Isole Sandwich
 del Sud
 30 gennaio
@@ -370,8 +381,8 @@ Jersey
 16 aprile
 Montserrat
 30 gennaio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-30 gennaio
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha) 30 gennaio
 Romania
 7 aprile
 San Marino
@@ -399,6 +410,21 @@ Ungheria
 a
 
 Entrata in vigore
+
+2003
+2004
+2007
+2007
+
+1° febbraio
+1° agosto
+1° maggio
+1° maggio
+
+2004
+2004
+2007
+2007
 
 2007
 2007
@@ -463,11 +489,11 @@ Entrata in vigore
 2003
 1° novembre 2003
 
-Dichiarazioni.
-Le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
-consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure
-ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+Riseve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 Al Regno in Europa.
 
 5

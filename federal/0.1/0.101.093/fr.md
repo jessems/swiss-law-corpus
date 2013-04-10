@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocole n<sup>o</sup> 13 du 3 mai 2002 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, relatif à l'abolition de la peine de mort en toutes circonstances"
 lang: "fr"
-version: "2010-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20100122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20100122-fr-pdf-a.pdf"
+version: "2013-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20130411/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20130411-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Conclu à Vilnius le 3 mai 2002
 Instrument de ratification déposé par la Suisse le 3 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2003
 
-(Etat le 22
+(Etat le 11
 
-janvier 2010)
+avril 2013)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 convaincus que le droit de toute personne à la vie est une valeur fondamentale dans
@@ -113,7 +113,7 @@ ratification, d’acceptation ou d’approbation.
 
 2
 
-Abolition de la peine de mort en toutes circonstances – prot. no 13
+Abolition de la peine de mort en toutes circonstances. Prot. no 13
 
 Art. 8
 
@@ -151,7 +151,7 @@ l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera co
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 22 janvier 20103
+Champ d’application le 11 avril 20133
 Etats parties
 
 Ratification
@@ -178,6 +178,7 @@ Hongrie
 Irlande
 Islande
 Italie
+Lettonie
 Liechtenstein
 Lituanie
 Luxembourg
@@ -190,13 +191,11 @@ Norvège
 Pays-Basa
 Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Portugal
-République tchèque
-Roumanie
-Royaume-Uni
-Akrotiri et Dhekelia
-Anguilla
-Bermudes
 
 6 février
 11 octobre
@@ -220,6 +219,7 @@ Bermudes
 3 mai
 10 novembre
 3 mars
+26 janvier
 5 décembre
 29 janvier
 21 mars
@@ -232,19 +232,7 @@ Bermudes
 10 février
 10 février
 10 février
-3 octobre
-2 juillet
-7 avril
-10 octobre
-1er avril
-30 janvier
-30 janvier
-
-3
-
-4
-
-Entrée en vigueur
+10 février
 
 2007
 2004
@@ -268,6 +256,7 @@ Entrée en vigueur
 2002
 2004
 2009
+2012
 2002
 2004
 2006
@@ -280,13 +269,7 @@ Entrée en vigueur
 2006
 2006
 2006
-2003
-2004
-2003
-2003
-2004
-2007
-2007
+2006
 
 1er juin
 1er février
@@ -310,6 +293,7 @@ Entrée en vigueur
 1er juillet
 1er mars
 1er juillet
+1er mai
 1er juillet
 1er mai
 1er juillet
@@ -322,13 +306,7 @@ Entrée en vigueur
 1er juin
 1er juin
 1er juin
-1er février
-1er novembre
-1er août
-1er février
-1er août
-1er mai
-1er mai
+1er juin
 
 2007
 2005
@@ -352,6 +330,7 @@ Entrée en vigueur
 2003
 2005
 2009
+2012
 2003
 2004
 2006
@@ -364,25 +343,54 @@ Entrée en vigueur
 2006
 2006
 2006
-2004
-2004
-2003
-2004
-2004
-2007
-2007
+2006
 
+10 février
+10 février
+3 octobre
+
+2006
+2006
+2003
+
+1er juin
+1er juin
+1er février
+
+2006
+2006
+2004
+
+3
+
+4
+
+Entrée en vigueur
+
+RO 2003 2577, 2004 3577, 2005 1901, 2006 2013, 2007 1321, 2010 565, 2013 1227.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.101.093
 
-Abolition de la peine de mort en toutes circonstances – prot. no 13
+Abolition de la peine de mort en toutes circonstances. Prot. no 13
 
 Etats parties
 
 Ratification
 
+République tchèque
+2 juillet
+Roumanie
+7 avril
+Royaume-Uni
+10 octobre
+Akrotiri et Dhekelia
+1er avril
+Anguilla
+30 janvier
+Bermudes
+30 janvier
 Géorgie du Sud et Iles Sandwich
 du Sud
 30 janvier
@@ -425,6 +433,27 @@ Ukraine
 a
 
 Entrée en vigueur
+
+2004
+2003
+2003
+2004
+2007
+2007
+
+1er novembre
+1er août
+1er février
+1er août
+1er mai
+1er mai
+
+2004
+2003
+2004
+2004
+2007
+2007
 
 2007
 2007
@@ -485,7 +514,7 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe

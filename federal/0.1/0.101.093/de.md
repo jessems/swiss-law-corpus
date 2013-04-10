@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protokoll Nr. 13 vom 3. Mai 2002 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die vollständige Abschaffung der Todesstrafe"
 lang: "de"
-version: "2010-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20100122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20100122-de-pdf-a.pdf"
+version: "2013-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20130411/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20130411-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Wilna am 3. Mai 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 2002
 In Kraft getreten für die Schweiz am 1. Juli 2003
 
-(Stand am 22. Januar 2010)
+(Stand am 11. April 2013)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 in der Überzeugung, dass in einer demokratischen Gesellschaft das Recht jedes
@@ -108,7 +108,7 @@ Zeitabschnitt von drei Monaten nach der Hinterlegung der Ratifikations-, Annahme
 
 2
 
-Vollständige Abschaffung der Todesstrafe – Protokoll Nr. 13
+Vollständige Abschaffung der Todesstrafe. Protokoll Nr. 13
 
 Art. 8
 
@@ -147,7 +147,7 @@ Mitgliedstaaten des Europarats beglaubigte Abschriften.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 22. Januar 20104
+Geltungsbereich am 11. April 20134
 Vertragsstaaten
 
 Ratifikation
@@ -174,6 +174,7 @@ Island
 Italien
 Kroatien
 Liechtenstein
+Lettland
 Litauen
 Luxemburg
 Malta
@@ -183,16 +184,16 @@ Monaco
 Montenegro
 Niederlandea
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Österreich
 Portugal
 Rumänien
 San Marino
 Schweden
-Schweiz
-Serbien
-Slowakei
 
 6. Februar
 2007
@@ -227,6 +228,8 @@ Slowakei
 3. Februar
 2003
 5. Dezember 2002
+26. Januar
+2012
 29. Januar
 2004
 21. März
@@ -246,24 +249,6 @@ Slowakei
 2006
 10. Februar
 2006
-16. August
-2005
-12. Januar
-2004
-3. Oktober
-2003
-7. April
-2003
-25. April
-2003
-22. April
-2003
-3. Mai
-2002
-3. März
-2004
-18. August
-2005
 
 1. Juni
 1. Juli
@@ -285,6 +270,7 @@ Slowakei
 1. Juli
 1. Juli
 1. Mai
+1. Mai
 1. Juli
 1. Juli
 1. November
@@ -294,22 +280,6 @@ Slowakei
 1. Juni
 1. Juni
 1. Juni
-1. Dezember
-1. Mai
-1. Februar
-1. August
-1. August
-1. August
-1. Juli
-1. Juli
-1. Dezember
-
-4
-
-4
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
 
 2007
 2003
@@ -330,6 +300,7 @@ des EDA (http://www.eda.admin.ch/vertraege).
 2009
 2003
 2003
+2012
 2004
 2006
 2003
@@ -340,19 +311,54 @@ des EDA (http://www.eda.admin.ch/vertraege).
 2006
 2006
 2006
+
+10. Februar
+10. Februar
+16. August
+12. Januar
+3. Oktober
+7. April
+25. April
+22. April
+
+1. Juni
+1. Juni
+1. Dezember
+1. Mai
+1. Februar
+1. August
+1. August
+1. August
+
+2006
+2006
 2005
 2004
 2004
 2003
 2003
 2003
-2003
-2004
+
+4
+
+4
+
+2006
+2006
 2005
+2004
+2003
+2003
+2003
+2003
+
+AS 2003 2577, 2004 3577, 2005 1901, 2006 2013, 2007 1321, 2010 565, 2013 1227.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.101.093
 
-Vollständige Abschaffung der Todesstrafe – Protokoll Nr. 13
+Vollständige Abschaffung der Todesstrafe. Protokoll Nr. 13
 
 Inkrafttreten
 
@@ -361,6 +367,9 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Schweiz
+Serbien
+Slowakei
 Slowenien
 Spanien*
 Tschechische Republik
@@ -385,6 +394,9 @@ Sandwichinseln
 Turks- und Caicosinseln
 Zypern
 
+3. Mai
+3. März
+18. August
 4. Dezember
 16. Dezember
 2. Juli
@@ -402,6 +414,9 @@ Zypern
 16. April
 30. Januar
 
+2002
+2004
+2005
 2003
 2009
 2004
@@ -419,6 +434,9 @@ Zypern
 2004
 2007
 
+1. Juli
+1. Juli
+1. Dezember
 1. April
 1. April
 1. November
@@ -436,6 +454,9 @@ Zypern
 1. August
 1. Mai
 
+2003
+2004
+2005
 2004
 2010
 2004
@@ -484,8 +505,7 @@ a
 Vorbehalte und Erklärungen.
 Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
 Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
 
 5
