@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Accordo europeo del 5 marzo 1996 concernente le persone partecipanti alle procedure davanti alla Corte europea dei diritti dell'uomo"
 lang: "it"
-version: "2009-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20090303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20090303-it-pdf-a.pdf"
+version: "2013-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20130412/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20130412-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,10 +20,9 @@ Concluso a Strasburgo il 5 marzo 1996
 Firmato dalla Svizzera il 27 agosto 1998 2
 Entrato in vigore per la Svizzera il 1° gennaio 1999
 
-(Stato 3 marzo 2009)
+(Stato 12 aprile 2013)
 
-Gli Stati membri del Consiglio d’Europa,
-firmatari del presente Accordo,
+Gli Stati membri del Consiglio d’Europa, firmatari del presente Accordo,
 vista la Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali3, firmata a Roma il 4 novembre 1950 (chiamata in seguito «la Convenzione»);
 visto l’Accordo europeo concernente le persone partecipanti alle procedure penali
 davanti alla Commissione e alla Corte europee dei diritti dell’uomo4, firmata a Londra il 6 maggio 1969;
@@ -41,6 +40,7 @@ Art. 1
 (a) ogni persona che partecipa alla procedura davanti alla Corte, sia in quanto
 parte, sia come rappresentante o consulente di una parte;
 (b) i testimoni, i periti chiamati dalla Corte, e le altre persone invitate dal Presidente della Corte a partecipare alla procedura.
+
 RU 2000 1664
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -58,7 +58,7 @@ RS 0.101.09
 
 0.101.3
 
-Diritto dell'uomo e libertà fondamentali
+Diritto dell’uomo e libertà fondamentali
 
 2. Per l’applicazione del presente Accordo, la parola «Corte» designa i comitati, le
 camere, il collegio della Grande Camera, la Grande Camera e i giudici. L’espressione «partecipare alla procedura» designa inoltre ogni comunicazione preliminare
@@ -96,7 +96,7 @@ liberamente per assistere alla procedura davanti alla Corte e di ritornarne.
 se non quelle, previste dalla legge, costituenti misure necessarie, in una so2
 
 Persone partecipanti alle procedure davanti alla Corte europea
-dei diritti dell'uomo. Acc. europeo
+dei diritti dell’uomo. Acc. europeo
 
 0.101.3
 
@@ -134,7 +134,7 @@ contro la sicurezza nazionale, la Corte deve levare l’immunità nella misura s
 
 0.101.3
 
-Diritto dell'uomo e libertà fondamentali
+Diritto dell’uomo e libertà fondamentali
 
 4. Ove sia scoperto un fatto che eserciti un influsso decisivo e che all’epoca della
 decisione negante la levata dell’immunità era sconosciuto all’autore della richiesta,
@@ -170,7 +170,7 @@ all’articolo 10 del presente Accordo.
 4
 
 Persone partecipanti alle procedure davanti alla Corte europea
-dei diritti dell'uomo. Acc. europeo
+dei diritti dell’uomo. Acc. europeo
 
 0.101.3
 
@@ -199,9 +199,9 @@ Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa comunicher
 
 0.101.3
 
-Diritto dell'uomo e libertà fondamentali
+Diritto dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 3 marzo 20096
+Campo d’applicazione il 12 aprile 20136
 Stati partecipanti
 
 Ratifica
@@ -217,6 +217,7 @@ Ceca, Repubblica*
 Cipro
 Croazia*
 Danimarca
+Estonia*
 Finlandia
 Francia*
 Georgia*
@@ -233,8 +234,12 @@ Moldova*
 Monaco*
 Norvegia
 Paesi Bassi* a
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachioe Saba)
+Sint Maarten
+Polonia*
 Regno Unito
 Isola di Man
 Romania
@@ -242,8 +247,6 @@ Slovacchia*
 Slovenia
 Spagna*
 Svezia
-Svizzera*
-Turchia*
 
 26 febbraio
 24 novembre
@@ -254,6 +257,7 @@ Turchia*
 9 febbraio
 2 dicembre
 28 agosto
+9 gennaio
 23 dicembre
 17 novembre
 10 maggio
@@ -272,21 +276,6 @@ Turchia*
 21 gennaio
 21 gennaio
 21 gennaio
-9 novembre
-2 ottobre
-9 aprile
-21 maggio
-29 novembre
-19 gennaio
-30 settembre
-27 agosto
-6 ottobre
-
-6
-
-6
-
-Entrata in vigore
 
 2003
 1998
@@ -297,6 +286,7 @@ Entrata in vigore
 2000
 1999
 1998
+2012
 1998
 1998
 2001 F
@@ -315,15 +305,6 @@ Entrata in vigore
 1997
 1997
 1997
-2001
-2003
-1999
-2003
-2001
-2001
-1998
-1998 F
-2004
 
 1° aprile
 2003
@@ -339,6 +320,8 @@ Entrata in vigore
 2000
 1° febbraio 2000
 1° gennaio 1999
+1° marzo
+2012
 1° febbraio 1999
 1° gennaio 1999
 1° luglio
@@ -364,6 +347,32 @@ Entrata in vigore
 1° gennaio 1999
 1° gennaio 1999
 1° gennaio 1999
+
+21 gennaio
+21 gennaio
+6 dicembre
+9 novembre
+2 ottobre
+9 aprile
+21 maggio
+29 novembre
+19 gennaio
+30 settembre
+
+1997
+1997
+2012
+2001
+2003
+1999
+2003
+2001
+2001
+1998
+
+1° gennaio 1999
+1° gennaio 1999
+1° febbraio 2013
 1° gennaio 2002
 1° novembre 2003
 1° giugno
@@ -374,16 +383,21 @@ Entrata in vigore
 1° marzo
 2001
 1° gennaio 1999
-1° gennaio 1999
-1° dicembre 2004
 
+6
+
+6
+
+Entrata in vigore
+
+RU 2000 1664, 2003 2225, 2005 1905, 2009 1129 e 2013 1229.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.101.3
 
 Persone partecipanti alle procedure davanti alla Corte europea
-dei diritti dell'uomo. Acc. europeo
+dei diritti dell’uomo. Acc. europeo
 
 Stati partecipanti
 
@@ -391,29 +405,40 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Svizzera*
+Turchia*
 Ucraina
 Ungheria*
 
+27 agosto
+6 ottobre
 4 novembre
 1° aprile
 
+*
+
 Entrata in vigore
 
+1998 F
+2004
 2004
 1998
 
 1° gennaio
+1° dicembre
+1° gennaio
 1° gennaio
 
+1999
+2004
 2005
 1999
 
-* Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultare sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Al Regno in Europa.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera
@@ -428,4 +453,4 @@ del Paese.»
 
 8
 
-Diritto dell'uomo e libertà fondamentali
+Diritto dell’uomo e libertà fondamentali
