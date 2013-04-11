@@ -4,8 +4,8 @@ sr: "0.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/150_150_150"
 title: "Convention européenne du 26 novembre 1987 pour la prévention de la torture et des peines ou traitements inhumains ou dégradants (avec annexe)"
 lang: "fr"
-version: "2010-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20100209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20100209-fr-pdf-a.pdf"
+version: "2013-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20130412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20130412-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 5 octobre 19881
 Instrument de ratification déposé par la Suisse le 7 octobre 1988
 Entrée en vigueur pour la Suisse le 1er février 1989
 
-(Etat le 9
+(Etat le 12
 
-février 2010)
+avril 2013)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 vu les dispositions de la Convention de sauvegarde des Droits de l’Homme et des
@@ -420,7 +420,7 @@ l’immunité peut être levée sans nuire au but pour lequel elle est accordée
 
 Droits de l’homme et libertés fondamentales
 
-Champ d'application le 9 février 201017
+Champ d’application le 12 avril 201317
 Etats parties
 
 Ratification
@@ -465,8 +465,7 @@ Norvège
 Pays-Basb
 Antilles néerlandaises
 Aruba
-Pologne
-Portugal
+Curaçao
 
 2 octobre
 21 février
@@ -503,8 +502,7 @@ Portugal
 12 octobre
 12 octobre
 12 octobre
-10 octobre
-29 mars
+12 octobre
 
 17
 
@@ -547,8 +545,7 @@ Entrée en vigueur
 1988
 1988
 1988
-1994
-1990
+1988
 
 1er février
 1er juin
@@ -586,7 +583,6 @@ Entrée en vigueur
 1er février
 1er février
 1er février
-1er juillet
 
 1997
 1990
@@ -623,23 +619,21 @@ Entrée en vigueur
 1989
 1989
 1989
-1995
-1990
+1989
 
+RO 1989 150 2342, 1991 814, 1992 804, 2003 370, 2006 2969, 2010 781, 2013 1233.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Prévention de la torture et des peines ou traitements inhumains ou dégradants
 
 Etats parties
 
-Ratification
-Signature sans
-réserve de ratification
-(Si)
-Déclaration de
-succession (S)
-
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pologne
+Portugal
 République tchèque
 Roumanie
 Royaume-Uni
@@ -656,7 +650,21 @@ Suède
 Suisse
 Turquie
 Ukraine
+*
+a
+b
 
+Ratification
+Signature sans
+réserve de ratification
+(Si)
+Déclaration de
+succession (S)
+
+12 octobre
+12 octobre
+10 octobre
+29 mars
 7 septembre
 4 octobre
 24 juin
@@ -674,14 +682,14 @@ Ukraine
 26 février
 5 mai
 
-*
-a
-b
-
 0.106
 
 Entrée en vigueur
 
+1988
+1988
+1994
+1990
 1995
 1994
 1988
@@ -699,6 +707,10 @@ Entrée en vigueur
 1988
 1997
 
+1er février
+1er février
+1er février
+1er juillet
 1er janvier
 1er février
 1er février
@@ -716,6 +728,10 @@ Entrée en vigueur
 1er février
 1er septembre
 
+1989
+1989
+1995
+1990
 1996
 1995
 1989
@@ -747,8 +763,6 @@ La Géorgie déclare qu’elle ne sera pas responsable des violations des dispos
 la Convention et de la sécurité des membres du Comité européen pour la prévention
 de la torture et des peines ou traitements inhumains ou dégradants sur les territoires
 de l’Abkhazie et de la région Tskhinval jusqu’à ce que l’intégrité territoriale de la
-Géorgie soit restaurée et que le contrôle entier et effectif de ces territoires soit exercé
-par les autorités légitimes.
 
 11
 
@@ -756,6 +770,8 @@ par les autorités légitimes.
 
 Droits de l’homme et libertés fondamentales
 
+Géorgie soit restaurée et que le contrôle entier et effectif de ces territoires soit exercé
+par les autorités légitimes.
 Italie
 Le Gouvernement italien déclare que le par. 2 (a) de l’Annexe sur les Privilèges et
 Immunités ne pourrait être interprété comme excluant tout contrôle de police ou de
