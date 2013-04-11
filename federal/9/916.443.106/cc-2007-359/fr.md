@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130406-fr-pdf-a.pdf"
+version: "2013-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130412-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 6 avril 2013)
+du 16 mai 2007 (Etat le 12 avril 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -29,7 +29,6 @@ de pays tiers (OITPA)4,
 vu l’art. 5 de l’ordonnance du 18 avril 2007 concernant l’importation d’animaux
 de compagnie5,6
 arrête:
-
 Art. 1
 
 Objet
@@ -52,6 +51,7 @@ Art. 2
 Définitions
 
 Les termes utilisés dans la présente ordonnance sont définis dans l’OITE.
+
 RO 2007 2717
 1
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
@@ -75,17 +75,15 @@ Introduite par le ch. I de l’O du DFI du 8 avril 2009, en vigueur depuis le 1e
 1
 
 916.443.106
+Art. 38
 
 Agriculture
 
 Conditions d’importation et de transit
 
-Art. 38
-
 1 Les actes de l’Union européenne (UE) relatifs aux conditions d’importation et de
 
 transit figurent à l’annexe 1.
-
 2 En l’absence de réglementations de l’UE, l’office vétérinaire fédéral fixe les condi-
 
 tions d’importation et de transit. Il les fixe en accord avec l’office fédéral de la santé
@@ -207,7 +205,6 @@ Annexe 118
 (art. 3, al. 1)
 
 Actes de l’UE relatifs aux conditions d’importation et de transit
-
 1. Pays tiers et régions de pays tiers autorisés
 Catégorie
 
@@ -264,12 +261,12 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 à jour selon le ch. I des O de l’OVF du 3 août 2011 (RO 2011 3729), du 29 déc. 2011
 (RO 2012 375), du 16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFI du 13 fév. 2012
 (RO 2012 807), le ch. I des O de l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai
-2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du 4 oct. 2012 (RO 2012 5429),
-du 31 oct. 2012 (RO 2012 6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov.
-2012 (RO 2012 6439 6883), du 20 nov. 2012 (RO 2012 6603), du 12 déc. 2012
-(RO 2012 7179), le ch. I al. 1 de l’O de l’OVF du 5 fév. 2013 (RO 2013 681), le ch. I des
-O de l’OVF du 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061) et du
-4 avril 2013, en vigueur depuis le 6 avril 2013 (RO 2013 1065).
+2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du 31 oct. 2012 (RO 2012
+6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov. 2012 (RO 2012 6439 6883),
+du 20 nov. 2012 (RO 2012 6603), du 12 déc. 2012 (RO 2012 7179), le ch. I al. 1 de l’O
+de l’OVF du 5 fév. 2013 (RO 2013 681), le ch. I des O de l’OVF du 28 fév. 2013 (RO
+2013 801), du 26 mars 2013 (RO 2013 1061), du 4 avril 2013 (RO 2013 1065) et du 10
+avril 2013, en vigueur depuis le 12 avril 2013 (RO 2013 1101).
 
 Ordonnance sur les contrôles OITE
 
@@ -301,7 +298,7 @@ les importations d’équidés vivants et de sperme, d’ovules et
 d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2012/532/UE, JO L 264 du 29.9.2012, p. 15.
+2013/167/UE, JO L 95 du 5.4.2013, p. 19.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -1764,8 +1761,8 @@ d’un tel produit;
 
 k.
 
-bouillons et soupes conditionnés pour la vente au consommateur final, contenant des extraits de viande, des concentrés de viande, des graisses animales
-ou des huiles, des poudres ou des extraits de poisson;
+bouillons et soupes conditionnés pour la vente au consommateur final,
+contenant des extraits de viande, des concentrés de viande, des graisses animales ou des huiles, des poudres ou des extraits de poisson;
 
 l.
 
@@ -1789,13 +1786,12 @@ Produits
 
 Origine
 
-a. Lait en poudre pour nourrissons, aliCroatie, îles Féroé,
-ments pour nourrissons et denrées ali- Groenland, Islande
-mentaires spéciales requises pour
+Conditions
+
+a. Lait en poudre pour nourrissons, aliments pour nourrissons et denrées alimentaires spéciales requises pour
 des raisons médicales pour l’homme
 et l’animal, à condition:
 1. que ces produits se conservent
-autres pays tiers
 à température ambiante;
 2. qu’il s’agisse de produits conditionnés de marque déposée destinés à
 la vente directe au consommateur
@@ -1804,27 +1800,32 @@ final;
 à moins que le produit ne soit en
 cours d’utilisation.
 b. Poissons frais éviscérés et produits à
-tous les pays tiers,
 base de poisson
-excepté les îles Féroé
-et l’Islande
 
-26
-
-Conditions
+Croatie, îles Féroé,
+Groenland, Islande
 
 au maximum 10 kg
 par personne ou par
 animal emporté avec soi
+
+autres pays tiers
+
 au maximum 2 kg
 par personne ou par
 animal emporté avec soi
+
+tous les pays tiers,
+excepté les îles Féroé
+et l’Islande
 
 au maximum 20 kg par
 personne ou un poisson
 entier éviscéré sans
 limitation de poids par
 personne
+
+26
 
 916.443.106
 
@@ -1838,13 +1839,11 @@ c. Denrées alimentaires non mentionnées Croatie, îles Féroé,
 sous les ch. I, II ou III, let. a et b, telles Groenland, Islande
 que œufs et miel
 autres pays tiers
-d. Denrées alimentaires mentionnées
-sous le ch. I, let. b. et sous-produits
-animaux destinés à l’alimentation
-des animaux de compagnie
-
 Croatie, îles Féroé,
-Groenland, Islande
+d. Denrées alimentaires mentionnées
+sous le ch. I, let. b. et sous-produits ani- Groenland, Islande
+maux destinés à l’alimentation
+des animaux de compagnie
 
 Conditions
 
