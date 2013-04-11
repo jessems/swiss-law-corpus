@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Europäisches Übereinkommen vom 5. März 1996 über Personen, welche an Verfahren vor dem europäischen Gerichtshof für Menschenrechte teilnehmen"
 lang: "de"
-version: "2009-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20090303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20090303-de-pdf-a.pdf"
+version: "2013-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20130412/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20130412-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Strassburg am 5. März 1996
 Von der Schweiz unterzeichnet am 27. August 19982
 In Kraft getreten für die Schweiz am 1. Januar 1999
 
-(Stand am 3. März 2009)
+(Stand am 12. April 2013)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Übereinkommen unterzeichnen,
@@ -241,7 +241,14 @@ wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
 Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 3. März 20096
+6
+
+0.101.3
+
+Personen, welche an Verfahren vor dem europäischen Gerichtshof
+für Menschenrechte teilnehmen - Europäisches Übereinkommen
+
+Geltungsbereich am 12. April 20136
 Vertragsstaaten
 
 Ratifikation
@@ -256,6 +263,7 @@ Belgien
 Bulgarien*
 Dänemark
 Deutschland
+Estland*
 Finnland
 Frankreich*
 Georgien*
@@ -272,9 +280,19 @@ Moldau*
 Monaco*
 Niederlande*
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Österreich
+Polen*
+Rumänien
+Schweden
+Schweiz*
+Slowakei*
+Slowenien
+Spanien*
 
 26. Februar
 2003
@@ -286,6 +304,8 @@ Norwegen
 28. August
 1998
 11. September 2001
+9. Januar
+2012
 23. Dezember 1998
 17. November 1998
 10. Mai
@@ -315,93 +335,65 @@ Norwegen
 1997
 21. Januar
 1997
+
+1. April
+1. Januar
+1. August
+1. Juli
+1. Januar
+1. November
+1. März
+1. Februar
+1. Januar
+1. Juli
+1. April
+1. Juli
+1. Januar
+1. Januar
+1. Februar
+1. September
+1. März
+1. April
+1. Mai
+1. Januar
+1. Mai
+1. Januar
+1. Januar
+1. Januar
+
+2003
+1999
+2000
+2001
+1999
+2001
+2012
+1999
+1999
+2001
+2005
+1999
+1999
+1999
+2000
+2006
+1999
+2003
+1999
+2002
+2007
+1999
+1999
+1999
+
+21. Januar
+1997
+21. Januar
+1997
 12. Dezember 2001 U
 10. Januar
 2001
-
-1. April
-2003
-1. Januar
-1999
-1. August
-2000
-1. Juli
-2001
-1. Januar
-1999
-1. November 2001
-1. Februar
-1999
-1. Januar
-1999
-1. Juli
-2001
-1. April
-2005
-1. Juli
-1999
-1. Januar
-1999
-1. Januar
-1999
-1. Februar
-2000
-1. September 2006
-1. März
-1999
-1. April
-2003
-1. Mai
-1999
-1. Januar
-2002
-1. Mai
-2007
-1. Januar
-1999
-1. Januar
-1999
-1. Januar
-1999
-1. Februar
-2002
-1. März
-2001
-
-6
-
-6
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
-
-0.101.3
-
-Personen, welche an Verfahren vor dem europäischen Gerichtshof
-für Menschenrechte teilnehmen - Europäisches Übereinkommen
-
-Vertragsstaaten
-
-Ratifikation
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-Inkrafttreten
-
-Rumänien
-Schweden
-Schweiz*
-Slowakei*
-Slowenien
-Spanien*
-Tschechische Republik*
-Türkei*
-Ukraine
-Ungarn*
-Vereinigtes Königreich
-Insel Man
-Zypern
-
+6. Dezember 2012
 9. April
 1999
 30. September 1998
@@ -412,6 +404,59 @@ Zypern
 29. November 2001
 19. Januar
 2001
+
+1. Januar
+1. Januar
+1. Februar
+1. März
+1. Februar
+1. Juni
+1. Januar
+1. Januar
+1. Juli
+1. Januar
+1. März
+
+1999
+1999
+2002
+2001
+2013
+1999
+1999
+1999
+2003
+2002
+2001
+
+6
+
+AS 2000 1664, 2003 2225, 2005 1905, 2009 1129 und 2013 1229.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+7
+
+0.101.3
+
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+Tschechische Republik*
+Türkei*
+Ukraine
+Ungarn*
+Vereinigtes Königreich
+Insel Man
+Zypern
+
 24. Juni
 1998
 6. Oktober
@@ -425,38 +470,28 @@ Zypern
 9. Februar
 2000
 
-1. Juni
-1999
 1. Januar
-1999
+1. Dezember
 1. Januar
-1999
-1. Juli
-2003
 1. Januar
-2002
-1. März
-2001
 1. Januar
-1999
-1. Dezember 2004
-1. Januar
-2005
-1. Januar
-1999
-1. Januar
-2002
-1. November 2003
+1. November
 1. April
-2000
 
 *
 
+1999
+2004
+2005
+1999
+2002
+2003
+2000
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz
@@ -468,10 +503,4 @@ finden keine Anwendung auf Schweizer Staatsangehörige, die in der Schweiz wegen
 eines schweren Verbrechens gegen den Staat, die Landesverteidigung oder die
 Verteidigungskraft des Landes verfolgt werden oder verurteilt wurden».
 
-7
-
-0.101.3
-
 8
-
-Menschenrechte und Grundfreiheiten
