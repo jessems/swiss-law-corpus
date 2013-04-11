@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Accord européen du 5 mars 1996 concernant les personnes participant aux procédures devant la Cour européenne des droits de l'homme"
 lang: "fr"
-version: "2009-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20090303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20090303-fr-pdf-a.pdf"
+version: "2013-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20130412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20130412-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à Strasbourg le 5 mars 1996
 Signé par la Suisse le 27 août 19981
 Entré en vigueur pour la Suisse le 1er janvier 1999
 
-(Etat le 3 mars 2009)
+(Etat le 12 avril 2013)
 
 Les Etats membres du Conseil de l’Europe,
 signataires du présent Accord,
@@ -119,7 +119,7 @@ au maintien de l’ordre public, à la prévention des infractions pénales, à 
 2
 
 Personnes participant aux procédures devant la Cour européenne
-des droits de l'homme - ac. européen
+des droits de l'homme. Ac. européen
 
 0.101.3
 
@@ -220,7 +220,7 @@ tout territoire désigné dans cette déclaration, aux conditions prévues selon
 4
 
 Personnes participant aux procédures devant la Cour européenne
-des droits de l'homme - ac. européen
+des droits de l'homme. Ac. européen
 
 0.101.3
 
@@ -263,7 +263,7 @@ l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera co
 
 Droits de l'homme et libertés fondamentales
 
-Champ d'application le 3 mars 20095
+Champ d’application le 12 avril 20135
 Etats parties
 
 Ratification
@@ -281,6 +281,7 @@ Chypre
 Croatie*
 Danemark
 Espagne*
+Estonie*
 Finlande
 France*
 Géorgie*
@@ -299,14 +300,14 @@ Norvège
 Pays-Bas* a
 Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pologne*
 République tchèque*
 Roumanie
 Royaume-Uni
-Ile de Man
-Slovaquie*
-Slovénie
-Suède
-Suisse*
 
 26 février
 11 septembre
@@ -318,6 +319,7 @@ Suisse*
 2 décembre
 28 août
 19 janvier
+9 janvier
 23 décembre
 17 novembre
 10 mai
@@ -336,20 +338,7 @@ Suisse*
 21 janvier
 21 janvier
 21 janvier
-24 juin
-9 avril
-9 novembre
-2 octobre
-21 mai
-29 novembre
-30 septembre
-27 août
-
-5
-
-6
-
-Entrée en vigueur
+21 janvier
 
 2003
 2001
@@ -361,6 +350,7 @@ Entrée en vigueur
 1999
 1998
 2001
+2012
 1998
 1998
 2001 Si
@@ -379,14 +369,7 @@ Entrée en vigueur
 1997
 1997
 1997
-1998
-1999
-2001
-2003
-2003
-2001
-1998
-1998 Si
+1997
 
 1er avril
 2003
@@ -395,8 +378,8 @@ Entrée en vigueur
 1999
 1er mars
 2001
-2000
 1er août
+2000
 1er juillet
 2001
 1er avril
@@ -407,8 +390,10 @@ Entrée en vigueur
 1999
 1er mars
 2001
-1999
+1er mars
+2012
 1er février
+1999
 1er janvier
 1999
 1er juillet
@@ -419,8 +404,8 @@ Entrée en vigueur
 1999
 1er juillet
 1999
-1999
 1er janvier
+1999
 1er janvier
 1999
 1er septembre 2006
@@ -444,27 +429,49 @@ Entrée en vigueur
 1999
 1er janvier
 1999
-1er juin
-1999
-1er janvier
-2002
-1er novembre 2003
-1er juillet
-2003
-1er janvier
-2002
-1999
-1er janvier
-1er janvier
-1999
 
+21 janvier
+21 janvier
+6 décembre
+24 juin
+9 avril
+9 novembre
+
+1997
+1997
+2012
+1998
+1999
+2001
+
+1er janvier
+1er janvier
+1er février
+1er janvier
+1er juin
+1er janvier
+
+5
+
+6
+
+Entrée en vigueur
+
+1999
+1999
+2013
+1999
+1999
+2002
+
+RO 2000 1664, 2003 2225, 2005 1905, 2009 1129, 2013 1229.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.101.3
 
 Personnes participant aux procédures devant la Cour européenne
-des droits de l'homme - ac. européen
+des droits de l'homme. Ac. européen
 
 Etats parties
 
@@ -473,28 +480,52 @@ Signature sans
 réserve de ratification
 (Si)
 
-Entrée en vigueur
-
+Ile de Man
+Slovaquie*
+Slovénie
+Suède
+Suisse*
 Turquie*
 Ukraine
 
+2 octobre
+21 mai
+29 novembre
+30 septembre
+27 août
 6 octobre
 4 novembre
-
-1er décembre 2004
-1er janvier
-2005
 
 *
 
 a
 
+Entrée en vigueur
+
+2003
+2003
+2001
+1998
+1998 Si
 2004
 2004
 
+1er novembre 2003
+1er juillet
+2003
+1er janvier
+2002
+1er janvier
+1999
+1er janvier
+1999
+1er décembre 2004
+1er janvier
+2005
+
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
