@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130406/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130406-it-pdf-a.pdf"
+version: "2013-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130412/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130412-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 6 aprile 2013)
+del 16 maggio 2007 (Stato 12 aprile 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -30,7 +30,6 @@ animali provenienti da Paesi terzi (OITPA);
 visto l’articolo 5 dell’ordinanza del 18 aprile 20075 concernente l’importazione di
 animali da compagnia,6
 ordina:
-
 Art. 1
 
 Oggetto
@@ -47,7 +46,11 @@ quali animali e prodotti animali sono soggetti al controllo veterinario di confi
 
 c.7 quali condizioni di importazione per prodotti animali provenienti da Paesi
 terzi valgono nel traffico turistico.
+Art. 2
 
+Definizioni
+
+I termini utilizzati nella presente ordinanza sono definiti nell’OITE.
 RU 2007 2717
 1
 La designazione dell’unità amministrativa è stata adattata in applicazione
@@ -71,16 +74,11 @@ Introdotta dal n. I dell’O del DFI dell’8 apr. 2009, in vigore dal 1° mag. 
 1
 
 916.443.106
-Art. 2
+Art. 38
 
 Agricoltura
 
-Definizioni
-
-I termini utilizzati nella presente ordinanza sono definiti nell’OITE.
 Condizioni di importazione e transito
-
-Art. 38
 
 1 I testi normativi dell’Unione europea (UE) concernenti le condizioni di importa-
 
@@ -127,12 +125,15 @@ Controllo da parte del servizio veterinario di confine
 
 L’obbligo di controllo da parte del servizio veterinario di confine per le partite
 provenienti da Paesi terzi e importate per via aerea è disciplinato dalla decisione
+2007/275/CE della Commissione, del 17 aprile 200713, relativa agli elenchi di animali e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma
+delle direttive del Consiglio 91/496/CEE e 97/78/CE.
 
 8
 9
 10
 11
 12
+13
 
 2
 
@@ -144,14 +145,14 @@ Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2012, in vigore dal 1° 
 www.bvet.admin.ch/ein_ausfuhr/?lang=it
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2012, in vigore dal 1° mar. 2012
 (RU 2012 807).
+GU L 116 del 4.5.2007, pag. 9; modificata in ultimo dalla decisione di esecuzione
+2012/31/UE, GU L 21 del 24.1.2012, pag. 1.
 
 Ordinanza sui controlli OITE
 
-916.443.106
-
-2007/275/CE della Commissione, del 17 aprile 200713, relativa agli elenchi di animali e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma
-delle direttive del Consiglio 91/496/CEE e 97/78/CE.
 Art. 5a14
+
+916.443.106
 
 Importazione e transito soggetti a oneri particolari
 
@@ -164,11 +165,9 @@ Importazione nel traffico turistico
 1 L’importazione nel traffico turistico di prodotti animali provenienti da Paesi terzi è
 
 disciplinata dalle disposizioni dell’allegato 4.
-
 2 I prodotti importati possono essere utilizzati esclusivamente per il consumo priva-
 
 to.
-
 Art. 6
 
 Modifica del diritto vigente
@@ -182,14 +181,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-13
 14
 15
 16
 17
 
-GU L 116 del 4.5.2007, pag. 9; modificata in ultimo dalla decisione di esecuzione
-2012/31/UE, GU L 21 del 24.1.2012, pag. 1.
 Introdotto dal n. I dell’O del DFI del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4443).
 Introdotto dal n. I dell’O del DFI dell’8 apr. 2009, in vigore dal 1° mag. 2009
@@ -209,7 +205,6 @@ Allegato 118
 
 Testi normativi dell’UE concernenti le condizioni di
 importazione e transito
-
 1. Paesi terzi e regioni di Paesi terzi autorizzati
 Categoria
 
@@ -262,11 +257,11 @@ Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5
 Aggiornato dai n. I delle O dell’UFV del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
 (RU 2012 461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O
 dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
-giu. 2012 (RU 2012 3469), del 4 ott. 2012 (RU 2012 5429), del 31 ott. 2012 (RU 2012
-6011), del 19 nov. 2012 (RU 2012 6435), del 16 nov. 2012 (RU 2012 6439), del 20 nov.
-2012 (RU 2012 6603), del 29 nov. 2012 (RU 2012 6883), del 12 dic. 2012 (RU 2012
-7179), del 5 feb. 2013 (RU 2013 681), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013
-(RU 2013 1061) e del 4 apr. 2013, in vigore dal 6 apr. 2013 (RU 2013 1065).
+giu. 2012 (RU 2012 3469), del 31 ott. 2012 (RU 2012 6011), del 19 nov. 2012 (RU 2012
+6435), del 16 nov. 2012 (RU 2012 6439), del 20 nov. 2012 (RU 2012 6603), del 29 nov.
+2012 (RU 2012 6883), del 12 dic. 2012 (RU 2012 7179), del 5 feb. 2013 (RU 2013 681),
+del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 4 apr. 2013
+(RU 2013 1065) e del 10 apr. 2013, in vigore dal 12 apr. 2013 (RU 2013 1101).
 
 916.443.106
 
@@ -298,7 +293,7 @@ parti di territorio dei paesi terzi da cui gli Stati membri autorizzano le impor
 embrioni della specie equina e che modifica le decisioni
 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
 modificata in ultimo dalla decisione di esecuzione
-2012/532/UE, GU L 264 del 29.9.2012, pag. 15.
+2013/167/UE, GU L 95 del 5.4.2013, pag. 19.
 
 4. pollame; pulcini di un
 giorno; uova da cova; uova
@@ -1742,6 +1737,7 @@ l.
 
 pesce e prodotti a base di pesce provenienti dalle Isole Faeröer e
 dall’Islanda;
+
 25
 
 916.443.106
@@ -1761,33 +1757,60 @@ Prodotto
 
 Provenienza
 
-a. Latte in polvere per neonati, alimenti Croazia, Isole
+Condizioni
+
+a. Latte in polvere per neonati, alimenti
 per la prima infanzia e alimenti
-Faeröer,
 destinati a fini medici speciali per
-Groenlandia,
 l’uomo e gli animali, se:
-Islanda
 1. i prodotti sono conservabili a
 temperatura ambiente;
-2. si tratta di prodotti di marca confeAltri Paesi terzi
-zionati destinati alla vendita
+2. si tratta di prodotti di marca confezionati destinati alla vendita
 diretta al consumatore finale; e
 3. la confezione è integra, a meno
 che non venga già utilizzata.
 b. Pesci freschi, sventrati, e prodotti a
-Tutti i Paesi terzi,
 base di pesce.
+
+Croazia, Isole
+Faeröer,
+Groenlandia,
+Islanda
+
+al massimo 10 kg per persona
+risp. per animale preso con sé
+
+Altri Paesi terzi
+
+al massimo 2 kg per persona
+risp. per animale preso con sé
+
+Tutti i Paesi terzi,
 ad eccezione delle
 Isole Faeröer e
 dell’Islanda
-c. Derrate alimentari non elencate al
 Croazia, Isole
-numero I, II o III lettere a e b,
 Faeröer,
-come uova e miele.
 Groenlandia,
 Islanda
+
+al massimo 20 kg per persona
+o un pesce intero, sventrato,
+senza limitazione di peso per
+persona
+al massimo 10 kg per persona
+
+Altri Paesi terzi
+Croazia, Isole
+Faeröer,
+Groenlandia,
+Islanda
+
+al massimo 2 kg per persona
+
+c. Derrate alimentari non elencate al
+numero I, II o III lettere a e b,
+come uova e miele.
 
 d. Derrate alimentari elencate al
 numero I lettera b e sottoprodotti
@@ -1797,25 +1820,4 @@ da compagnia.
 
 26
 
-Altri Paesi terzi
-Croazia, Isole
-Faeröer,
-Groenlandia,
-Islanda
-
-Condizioni
-
-al massimo 10 kg per persona
-risp. per animale preso con sé
-
-al massimo 2 kg per persona
-risp. per animale preso con sé
-
-al massimo 20 kg per persona
-o un pesce intero, sventrato,
-senza limitazione di peso per
-persona
-al massimo 10 kg per persona
-
-al massimo 2 kg per persona
 al massimo 10 kg per persona
