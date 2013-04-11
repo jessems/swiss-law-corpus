@@ -4,8 +4,8 @@ sr: "0.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/150_150_150"
 title: "Convenzione europea del 26 novembre 1987 per la prevenzione della tortura e delle pene o trattamenti inumani o degradanti (con All.)"
 lang: "it"
-version: "2010-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20100209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20100209-it-pdf-a.pdf"
+version: "2013-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20130412/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20130412-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 5 ottobre 19882
 Istrumento di ratificazione depositato dalla Svizzera il 7 ottobre 1988
 Entrata in vigore per la Svizzera il 1° febbraio 1989
 
-(Stato 9 febbraio 2010)
+(Stato 12 aprile 2013)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 viste le disposizioni della Convenzione per la salvaguardia dei Diritti dell’Uomo e
@@ -421,12 +421,12 @@ alle finalità per le quali essa è accordata.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo di applicazione il 9 febbraio 201018
+Campo d’applicazione il 12 aprile 201318
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva
-di ratificazione (F)
+Dichiarazione di
+successione (S)
 
 Albania
 Andorra
@@ -460,47 +460,143 @@ Monacoa
 Montenegroa
 Norvegia
 Paesi Bassib
-Antille olandesi
 Aruba
-Polonia
-Portogallo
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 
 2 ottobre
-13 luglio
+6 gennaio
 18 giugno
-30 aprile
+6 gennaio
 15 aprile
-12 settembre
+23 luglio
 12 luglio
-27 ottobre
+3 maggio
 7 settembre
-10 settembre
-4 novembre
-26 aprile
+3 aprile
+11 ottobre
+2 maggio
 6 novembre
-4 novembre
-14 agosto
+20 dicembre
+9 gennaio
 20 giugno
-13 dicembre
-29 giugno
-10 aprile
-29 giugno
-8 marzo
+21 febbraio
+2 agosto
+14 marzo
+19 giugno
+29 dicembre
 10 febbraio
-5 maggio
+12 settembre
 26 novembre
-20 luglio
+6 settembre
 6 giugno
-4 novembre
+7 marzo
 2 ottobre
 30 novembre
 6 giugno
-4 novembre
-23 febbraio
-23 febbraio
-23 febbraio
-24 marzo
-3 febbraio
+21 aprile
+12 ottobre
+12 ottobre
+12 ottobre
+
+1996
+1997
+2002
+1989
+2002
+1971
+2002
+1994
+1995
+1989
+1997
+1989
+1996
+1990
+1989
+2000
+1990
+1991
+1988
+1990
+1988
+1998
+1991
+1998
+1988
+1997
+1988
+1997
+2005
+2006 S
+1989
+1988
+1988
+1988
+
+1° febbraio 1997
+1° maggio
+1997
+1° ottobre
+2002
+1° maggio
+1989
+1° agosto
+2002
+1° novembre 1991
+1° novembre 2002
+1° settembre 1994
+1° gennaio 1996
+1° agosto
+1989
+1° febbraio 1998
+1° settembre 1989
+1° marzo
+1997
+1° aprile
+1991
+1° maggio
+1989
+1° marzo
+2000
+1° giugno
+1990
+1° dicembre 1991
+1° febbraio 1989
+1° ottobre
+1990
+1° aprile
+1989
+1° giugno
+1998
+1° gennaio 1992
+1° marzo
+1999
+1° febbraio 1989
+1° ottobre
+1997
+1° febbraio 1989
+1° febbraio 1998
+1° marzo
+2006
+6 giugno
+2006
+1° agosto
+1989
+1° febbraio 1989
+1° febbraio 1989
+1° febbraio 1989
+
+12 ottobre
+12 ottobre
+
+1988
+1988
+
+1° febbraio
+1° febbraio
 
 18
 
@@ -508,116 +604,12 @@ Portogallo
 
 Entrata in vigore
 
-1996
-2000
-2002
-1996
-2002
-1996
-2002
-1997
-1995
-1997
-2000
-1994
-1996
-1993 F
-1996
-2000
-1996
-1994
-1996 F
-1995
-1999
-1998
-1995
-1998
-1995
-1997
-1993 F
-1997
-2005
-2006 S
-1993 F
-1995
-1995
-1995
-1995
-2000
+1989
+1989
 
-1° marzo
-2002
-1° marzo
-2002
-1° ottobre
-2002
-1° marzo
-2002
-1° agosto
-2002
-1° marzo
-2002
-1° novembre 2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° dicembre 1991
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2006
-6 giugno
-2006
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1989 150 2342, 1991 814, 1992 804, 2003 370, 2006 2969, 2010 781 e 2013 1233.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.106
 
@@ -626,9 +618,11 @@ Prevenzione della tortura e delle pene o trattamenti inumani o degradanti
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva
-di ratificazione (F)
+Dichiarazione di
+successione (S)
 
+Polonia
+Portogallo
 Regno Unito
 Gibilterra
 Guernesey
@@ -647,82 +641,90 @@ Turchia
 Ucraina
 Ungheria
 
-11 aprile
-11 aprile
-11 aprile
-11 aprile
-11 aprile
+10 ottobre
+29 marzo
+24 giugno
+5 settembre
+8 novembre
+24 giugno
+24 giugno
 4 ottobre
 5 maggio
-5 dicembre
+1° gennaio
 3 marzo
 11 maggio
-16 febbraio
-8 giugno
-7 marzo
-9 marzo
-17 settembre
-7 novembre
+2 febbraio
+2 maggio
+26 giugno
+7 ottobre
+26 febbraio
+5 maggio
 4 novembre
 
 Entrata in vigore
 
-1996
-1996
-1996
-1996
-1996
+1994
+1990
+1988
+1988
+1994
+1988
+1988
 1994
 1998
-1996
+1990
 2004
 1994
-1995
-1995
-1994 F
-1994 F
+1994
+1989
+1988
+1988
+1988
 1997
-2001
-1993 F
+1993
 
-1° marzo
-1° marzo
-1° marzo
-1° marzo
-1° marzo
-1° marzo
-1° marzo
-1° marzo
+1° febbraio
 1° luglio
+1° febbraio
+1° febbraio
 1° marzo
-1° marzo
-1° marzo
-1° marzo
-1° marzo
-1° marzo
-1° marzo
+1° febbraio
+1° febbraio
+1° febbraio
+1° settembre
+1° maggio
+1° luglio
+1° settembre
+1° giugno
+1° settembre
+1° febbraio
+1° febbraio
+1° gennaio
+1° settembre
 1° marzo
 
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
+1995
+1990
+1989
+1989
+1995
+1989
+1989
+1995
+1998
+1990
 2004
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
+1994
+1994
+1989
+1989
+1989
+1989
+1997
+1994
 
 * Riserve e dichiarazioni, vedi qui appresso.
-a La ratifica vale per la Conv. come emendata dai Prot. No. 1 e 2.
+a La ratifica vale per la Conv. come emendata dai Prot. n. 1 e 2.
 b Al Regno in Europa.
 
 Dichiarazioni
@@ -736,10 +738,6 @@ tortura e delle pene o trattamenti inumani o degradanti nei territori dell’Abk
 nella regione di Tskhinvali fino a quando l’integrità territoriale della Georgia non
 sarà ripristinata e le autorità legittime non eserciteranno il controllo illimitato ed
 efficace su tali territori.
-Italia
-Il Governo italiano dichiara che il paragrafo 2 (a) dell’Allegato sui privilegi ed
-immunità non può essere interpretato come escludente qualsiasi controllo di polizia
-o doganale del bagaglio dei Membri del Comitato, purché detto controllo venga
 
 11
 
@@ -747,6 +745,10 @@ o doganale del bagaglio dei Membri del Comitato, purché detto controllo venga
 
 Diritti dell’uomo e libertà fondamentali
 
+Italia
+Il Governo italiano dichiara che il paragrafo 2 (a) dell’Allegato sui privilegi ed
+immunità non può essere interpretato come escludente qualsiasi controllo di polizia
+o doganale del bagaglio dei Membri del Comitato, purché detto controllo venga
 effettuato nel rispetto delle norme di riservatezza previste nell’articolo 11 della
 Convenzione.
 

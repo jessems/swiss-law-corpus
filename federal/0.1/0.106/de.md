@@ -4,8 +4,8 @@ sr: "0.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/150_150_150"
 title: "Europäisches Übereinkommen vom 26. November 1987 zur Verhütung von Folter und unmenschlicher oder erniedrigender Behandlung oder Strafe (mit Anlage)"
 lang: "de"
-version: "2010-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20100209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20100209-de-pdf-a.pdf"
+version: "2013-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20130412/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20130412-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Oktober 1988
 in Kraft getreten für die Schweiz am 1. Februar 1989
 
-(Stand am 9. Februar 2010)
+(Stand am 12. April 2013)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 in Anbetracht der Bestimmungen der Konvention zum Schutze der Menschenrechte
@@ -432,8 +432,11 @@ gewährt wird, aufgehoben werden kann.
 Verhütung von Folter und unmenschlicher oder erniedrigender
 Behandlung oder Strafe
 
-Geltungsbereich am 9. Februar 201018
+Geltungsbereich am 12. April 201318
 Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
 
 Albanien
 Andorra
@@ -442,8 +445,8 @@ Aserbaidschan* a
 Belgien
 Bosnien und Herzegowinaa
 Bulgarien
-Deutschland
 Dänemark
+Deutschland
 Estland
 Finnland
 Frankreich
@@ -464,90 +467,75 @@ Monacoa
 Montenegroa
 Niederlandeb
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Österreich
 Polen
 Portugal
-Rumänien
-Russland
-San Marino
-Schweden
-18
-
-Ratifikation
-Nachfolgeerklärung (N)
-
-Inkrafttreten
 
 2. Oktober
-1996
 6. Januar
-1997
 18. Juni
-2002
 15. April
-2002
 23. Juli
-1991
 12. Juli
-2002
 3. Mai
-1994
-21. Februar
-1990
 2. Mai
-1989
-6. November 1996
-20. Dezember 1990
+21. Februar
+6. November
+20. Dezember
 9. Januar
-1989
 20. Juni
-2000
 2. August
-1991
 14. März
-1988
 19. Juni
-1990
-29. Dezember 1988
+29. Dezember
 11. Oktober
-1997
 10. Februar
-1998
-12. September 1991
-26. November 1998
-6. September 1988
+12. September
+26. November
+6. September
 7. März
-1988
 6. Juni
-1997
 2. Oktober
-1997
-30. November 2005
+30. November
 6. Juni
-2006 N
 12. Oktober
-1988
 12. Oktober
-1988
 12. Oktober
-1988
-21. April
-1989
-6. Januar
-1989
-10. Oktober
+
+1996
+1997
+2002
+2002
+1991
+2002
 1994
-29. März
+1989
 1990
-4. Oktober
-1994
-5. Mai
+1996
+1990
+1989
+2000
+1991
+1988
+1990
+1988
+1997
 1998
-31. Januar
-1990
-21. Juni
+1991
+1998
+1988
+1988
+1997
+1997
+2005
+2006 N
+1988
+1988
 1988
 
 1. Februar
@@ -561,9 +549,9 @@ Inkrafttreten
 1. November 1991
 1. November 2002
 1. September 1994
+1. September 1989
 1. Juni
 1990
-1. September 1989
 1. März
 1997
 1. April
@@ -605,31 +593,58 @@ Inkrafttreten
 1989
 1. Februar
 1989
-1. August
-1989
-1. Mai
-1989
-1. Februar
-1995
-1. Juli
-1990
-1. Februar
-1995
-1. September 1998
-1. Mai
-1990
-1. Februar
-1989
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+12. Oktober
+12. Oktober
+21. April
+6. Januar
+10. Oktober
+29. März
+
+1988
+1988
+1989
+1989
+1994
+1990
+
+1. Februar
+1. Februar
+1. August
+1. Mai
+1. Februar
+1. Juli
+
+18
+
+Inkrafttreten
+
+1989
+1989
+1989
+1989
+1995
+1990
+
+AS 1989 150 2342, 1991 814, 1992 804, 2003 370, 2006 2969, 2010 781 und 2013 1233.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 11
 
 0.106
 
+Menschenrechte und Grundfreiheiten
+
 Vertragsstaaten
 
+Ratifikation
+Nachfolgeerklärung (N)
+
+Rumänien
+Russland
+San Marino
+Schweden
 Schweiz
 Serbiena
 Slowakei
@@ -645,43 +660,60 @@ Guernsey
 Insel Man
 Jersey
 Zypern
+
+4. Oktober
+5. Mai
+31. Januar
+21. Juni
+7. Oktober
+3. März
+11. Mai
+2. Februar
+2. Mai
+7. September
+26. Februar
+5. Mai
+4. November
+24. Juni
+5. September
+8. November
+5. September
+24. Juni
+3. April
+
 *
 a
 b
 
-Menschenrechte und Grundfreiheiten
-
-Ratifikation
-Nachfolgeerklärung (N)
-
 Inkrafttreten
 
-7. Oktober
+1994
+1998
+1990
 1988
-3. März
+1988
 2004
-11. Mai
 1994
-2. Februar
 1994
-2. Mai
 1989
-7. September 1995
-26. Februar
+1995
 1988
-5. Mai
 1997
-4. November 1993
-24. Juni
+1993
 1988
-5. September 1988
-8. November 1994
-5. September 1988
-24. Juni
 1988
-3. April
+1994
+1988
+1988
 1989
 
+1. Februar
+1995
+1. September 1998
+1. Mai
+1990
+1. Februar
+1989
 1. Februar
 1989
 1. Juli
@@ -728,7 +760,20 @@ wirksame Kontrolle über diese Gebiete ausüben.
 Italien
 Die italienische Regierung erklärt, dass der Absatz 2 Buchstabe a der Anlage über
 Vorrechte und Immunitäten nicht so interpretiert werden kann, dass dadurch jede
-Polizei- oder Zollkontrolle des Gepäcks der Mitglieder des Ausschusses ausgeschlossen würde, soweit die Kontrolle die in Artikel 11 enthaltenen Bestimmungen
+Polizei- oder Zollkontrolle des Gepäcks der Mitglieder des Ausschusses ausge12
+
+Verhütung von Folter und unmenschlicher oder erniedrigender
+Behandlung oder Strafe
+
+0.106
+
+schlossen würde, soweit die Kontrolle die in Artikel 11 enthaltenen Bestimmungen
 über die Vertraulichkeit wahrt.
 
-12
+13
+
+0.106
+
+14
+
+Menschenrechte und Grundfreiheiten
