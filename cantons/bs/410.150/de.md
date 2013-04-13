@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.150"
 title: "Übergangsverordnung betreffend den Übergang von der bisherigen Schullaufbahn zur neuen harmonisierten Schullaufbahn"
 lang: "de"
-version: "2012-02-05"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.150/versions/2124/show_as_json"
+version: "2013-04-14"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.150/versions/2578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ format: "lexwork"
 
 (Übergangsverordnung Schulharmonisierung)
 
-Vom 31. Januar 2012 (Stand 5. Februar 2012)
+Vom 31. Januar 2012 (Stand 14. April 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -75,6 +75,20 @@ beschliesst:
 
 <sup>1</sup> Schülerinnen und Schüler, die in den Schuljahren 2011/12 bis 2019/20 ein Schuljahr überspringen oder während des Schuljahres in eine nächsthöhere Klasse oder Schulstufe wechseln, wechseln in die Schullaufbahn der Schülerinnen und Schüler des vorangehenden Jahrgangs.
 
+# 3a. Übertritt von der Primarschule in die Sekundarschule im Schuljahr 2015/16 \*
+
+###### § 6a \* Berechtigung für den Übertritt in den E-Zug
+
+<sup>1</sup> In den E-Zug (sowie den A-Zug) können im Schuljahr 2015/16 die Schülerinnen und Schüler übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches Gestalten, textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt mindestens den Wert 67,5 (3\*D+3\*M+3\*GN/Gs+1,5\*F+1,5\*E+BG/TexG/TechG+Mu+Sp≥ 67,5).
+
+<sup>2</sup> In das Zeugnis wird «Berechtigung für den Übertritt in den E-Zug und den A-Zug» eingetragen.
+
+###### § 6b \* Berechtigung für den Übertritt in den P-Zug
+
+<sup>1</sup> In den P-Zug (sowie den E-Zug und den A-Zug) können im Schuljahr 2015/16 die Schülerinnen und Schüler übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches Gestalten, textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt mindestens den Wert 78,75 (3\*D+3\*M+3\*GN/Gs+1,5\*F+1,5\*E+BG/TexG/TechG+Mu+Sp≥ 78,75).
+
+<sup>2</sup> In das Zeugnis wird «Berechtigung für den Übertritt in den P-, den E- und den A-Zug» eingetragen.
+
 # 4. Änderung anderer Erlasse
 
 ###### § 7
@@ -99,12 +113,18 @@ KB 04.02.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 31.01.2012 | 05.02.2012 | Erlass | Erstfassung | KB 04.02.2012 |
+| 09.04.2013 | 14.04.2013 | Titel 3a. | eingefügt | - |
+| 09.04.2013 | 14.04.2013 | § 6a | eingefügt | - |
+| 09.04.2013 | 14.04.2013 | § 6b | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.01.2012 | 05.02.2012 | Erstfassung | KB 04.02.2012 |
+| Titel 3a. | 09.04.2013 | 14.04.2013 | eingefügt | - |
+| § 6a | 09.04.2013 | 14.04.2013 | eingefügt | - |
+| § 6b | 09.04.2013 | 14.04.2013 | eingefügt | - |
 
 [^1]: SG 410.100. Anhang Ziff. 10
 [^2]: § 7: Die Änderungen werden hier nicht abgedruckt.
