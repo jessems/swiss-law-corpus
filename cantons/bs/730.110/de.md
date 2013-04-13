@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/17094/de"
+version: "2013-04-14"
+source: "https://www.lexfind.ch/tolv/17096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bau- und Planungsverordnung
 730.110
 
 Bau- und Planungsverordnung 1) (BPV)
-Vom 19. Dezember 2000 (Stand 1. Februar 2012)
+Vom 19. Dezember 2000 (Stand 14. April 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November 1999 2),
 beschliesst:
@@ -343,7 +343,8 @@ Hochbauten
 (3.)III. Lüftung (§ 65 BPG)
 § 21.
 Die Abluft aus Lüftungsanlagen muss nach den Vorschriften über
-die Luftreinhaltung über Dach ausgestossen werden. Die Bewilligungsbehörde kann Ausnahmen zulassen, wenn übermässige Immissionen mit anderen Mitteln vermieden werden oder wegen der Zusammensetzung der Abluft oder der Lage der Abluftkanäle wenig
+die Luftreinhaltung über Dach ausgestossen werden. Die Bewilligungsbehörde kann Ausnahmen zulassen, wenn übermässige Immissionen mit anderen Mitteln vermieden werden oder wegen der
+Zusammensetzung der Abluft oder der Lage der Abluftkanäle wenig
 wahrscheinlich sind.
 1
 
@@ -556,7 +557,11 @@ Bewilligungsverfahren für Bauten und Anlagen auf der Allmend, die
 nicht bereits im Verfahren der Nutzungsplanung genehmigt worden
 sind. Die Zuständigkeit in den Fällen, in welchen durch die Baute
 oder Anlage sowohl die Allmend als auch Privatparzellen betroffen
-sind, wird in den Ausführungsbestimmungen gemäss § 67 geregelt. 31)
+sind, wird in den Ausführungsbestimmungen gemäss § 67 geregelt.
+Der Regierungsrat kann dem Tiefbauamt überdies die Leitung für das
+Bewilligungsverfahren für Bauten und Anlagen auf Privatparzellen
+im Eigentum des Kantons oder der Einwohnergemeinde, welche wie
+Allmend genutzt werden, übertragen. 31)
 1
 
 Titel vor § 32 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
@@ -572,7 +577,7 @@ Titel: Jetzt: Bau- und Gastgewerbeinspektorat.
 Abs. 1–3 zu Abs. 2–4 wurden) in der Fassung des RRB vom 16. 5. 2006
 (wirksam seit 21. 5. 2006).
 31)
-§ 34 Abs. 2 in der Fassung des RRB vom 4. 8. 2009 (wirksam seit 1. 9. 2009).
+§ 34 Abs. 2 in der Fassung des RRB vom 9. 4. 2013 (wirksam seit 14. 4. 2013).
 26)
 
 12
@@ -1285,7 +1290,9 @@ und Anlagen zusammengestellt.
 
 Hochbauten
 
-Die Teilpläne werden vom Hochbau- und Planungsamt in Zusammenarbeit mit den Gemeinden und den fachlich zuständigen Behörden erarbeitet.
+Die Teilpläne werden vom Hochbau- und Planungsamt in
+Zusammenarbeit mit den Gemeinden und den fachlich zuständigen
+Behörden erarbeitet.
 3
 Die Zusammenstellung der Unterlagen besorgen in Zusammenarbeit mit den Gemeinden und den übrigen beteiligten Ämtern:
 a)
