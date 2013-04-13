@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.150"
 title: "Übergangsverordnung betreffend den Übergang von der bisherigen Schullaufbahn zur neuen harmonisierten Schullaufbahn"
 lang: "de"
-version: "2012-02-05"
-source: "https://www.lexfind.ch/tolv/20985/de"
+version: "2013-04-14"
+source: "https://www.lexfind.ch/tolv/20986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4796"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Schulharmonisierung: Übergangsverordnung
 Übergangsverordnung betreffend den Übergang von der
 bisherigen Schullaufbahn zur neuen harmonisierten
 Schullaufbahn (Übergangsverordnung Schulharmonisierung)
-Vom 31. Januar 2012 (Stand 5. Februar 2012)
+Vom 31. Januar 2012 (Stand 14. April 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die Übergangsgsbestimmung zur Änderung des Schulgesetzes vom 19. Mai 2010 1),
 beschliesst:
@@ -38,14 +38,14 @@ ba)
 die WBS und die SBA, FMS, IMS, WMS oder BMS
 besuchen, schliessen die Schullaufbahn nach bisherigem Recht ab;
 bb)
-das Gymnasium besuchen, besuchen nach der 2. Klasse des Gymnasiums einen normalen vierjährigen Klassenzug (normaler Zug) oder einen beschleunigten
-dreijährigen Klassenzug (beschleunigter Zug) (siehe
-§ 8).
+das Gymnasium besuchen, besuchen nach der 2.
+Klasse des Gymnasiums einen normalen vierjährigen
+Klassenzug (normaler Zug) oder einen beschleunigten dreijährigen Klassenzug (beschleunigter Zug)
+(siehe § 8).
 c)
 Die Schülerinnen und Schüler, die Ende des Schuljahres
-2011/12 die 1. oder 2. Klasse des Kindergartens oder eine 1.–3.
-Klasse der Primarschule erfolgreich besucht haben, besuchen
-die Bildungsgänge nach neuem Recht.
+2011/12 die 1. oder 2. Klasse des Kindergartens oder eine 1.–
+3. Klasse der Primarschule erfolgreich besucht haben, besuchen die Bildungsgänge nach neuem Recht.
 1
 
 1)
@@ -98,8 +98,9 @@ die 1.–4. Klasse der FMS, IMS, WMS oder die BMS in der
 entsprechenden Klasse des nachfolgenden Jahrgangs nach
 neuem Recht;
 k)
-die 3.–6. Klasse im normalen Zug des Gymnasiums in der entsprechenden Klasse des nachfolgenden Jahrgangs nach neuem
-Recht;
+die 3.–6. Klasse im normalen Zug des Gymnasiums in der
+entsprechenden Klasse des nachfolgenden Jahrgangs nach
+neuem Recht;
 l)
 die 3.–5. Klasse im beschleunigten Zug des Gymnasiums in
 der entsprechenden Klasse des normalen Zugs des gleichen
@@ -123,8 +124,8 @@ a)
 Schülerinnen und Schüler im normalen Zug wiederholen das
 Schuljahr im normalen Zug des nachfolgenden Jahrgangs;
 b)
-Schülerinnen und Schüler im beschleunigten Zug wiederholen
-das Schuljahr im beschleunigten Zug des nachfolgenden Jahrgangs.
+Schülerinnen und Schüler im beschleunigten Zug wiederholen das Schuljahr im beschleunigten Zug des nachfolgenden
+Jahrgangs.
 1
 
 § 5.
@@ -144,43 +145,95 @@ Schullaufbahn der Schülerinnen und Schüler des vorangehenden
 Jahrgangs.
 1
 
-4. Änderung anderer Erlasse
-§ 7.
-1
-
-Die nachfolgenden Erlasse werden wie folgt geändert: 2)
-1.
-Verordnung über die Aufnahmebedingungen der Gymnasien
-(Aufnahmeverordnung Gymnasien) vom 9. Dezember 2003 3):
-2.
-Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien Basel-Stadt
-(Lernbeurteilungsverordnung Gymnasien) vom 23. Januar
-1996 4):
-
-§ 7: Die Änderungen werden hier nicht abgedruckt.
-SG 413.800.
-4)
-SG 413.810.
-2)
-3)
-
 3
 
 410.150
 
 Schulen
 
+3a. Übertritt von der Primarschule in die Sekundarschule im
+Schuljahr 2015/16 2)
+§ 6a. 3)
+
+Berechtigung für den Übertritt in den E-Zug
+
+In den E-Zug (sowie den A-Zug) können im Schuljahr 2015/16 die
+Schülerinnen und Schüler übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik
+und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und
+der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches Gestalten,
+textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt mindestens
+den
+Wert
+67,5
+(3*D+3*M+3*GN/Gs+1,5*F+1,5*E+BG/TexG/TechG+Mu+Sp≥
+67,5).
+2
+In das Zeugnis wird «Berechtigung für den Übertritt in den E-Zug
+und den A-Zug» eingetragen.
+1
+
+§ 6b. 4)
+
+Berechtigung für den Übertritt in den P-Zug
+
+In den P-Zug (sowie den E-Zug und den A-Zug) können im Schuljahr 2015/16 die Schülerinnen und Schüler übertreten, die im Zeugnis
+des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe
+der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und
+Mathematik und den dreifach gezählten gerundeten Durchschnitt aus
+den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches
+Gestalten, textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt
+mindestens
+den
+Wert
+78,75
+(3*D+3*M+3*GN/Gs+1,5*F+1,5*E+BG/TexG/TechG+Mu+Sp≥
+78,75).
+2
+In das Zeugnis wird «Berechtigung für den Übertritt in den P-, den
+E- und den A-Zug» eingetragen.
+1
+
+Titel 3a eingefügt durch RRB vom 9. 4. 2013 (wirksam seit 14. 4. 2013).
+§ 6a eingefügt durch RRB vom 9. 4. 2013 (wirksam seit 14. 4. 2013).
+4)
+§ 6b beigefügt durch RRB vom 9. 4. 2013 (wirksam seit 14. 4. 2013).
+2)
+3)
+
+4
+
+Schulharmonisierung: Übergangsverordnung
+
+410.150
+
+4. Änderung anderer Erlasse
+§ 7.
+1
+
+Die nachfolgenden Erlasse werden wie folgt geändert: 5)
+1.
+Verordnung über die Aufnahmebedingungen der Gymnasien
+(Aufnahmeverordnung Gymnasien) vom 9. Dezember
+2003 6):
+2.
+Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien BaselStadt (Lernbeurteilungsverordnung Gymnasien) vom 23. Januar 1996 7):
+
 5. Schlussbestimmung
 
-¹ Diese Verordnung ist zu publizieren; sie wird sofort wirskam. 5)
+¹ Diese Verordnung ist zu publizieren; sie wird sofort wirskam. 8)
 ² Die Änderung der Aufnahmeverordnung Gymnasien wird am 1. Januar 2014 wirksam.
 ³ Die Änderung der Lernbeurteilungsverordnung Gymnasien wird auf
 Beginn des Schuljahres 2013/14 am 12. August 2013 wirksam. Für
 Schülerinnen und Schüler, die die Maturität in regulärer Schulzeit bis
 zum Jahr 2016 erreichen können, gilt die bisherige Regelung.
 
-5)
-
-4
-
+§ 7: Die Änderungen werden hier nicht abgedruckt.
+SG 413.800.
+SG 413.810.
+8)
 Wirksam seit 5. 2. 2012.
+5)
+6)
+7)
+
+5
