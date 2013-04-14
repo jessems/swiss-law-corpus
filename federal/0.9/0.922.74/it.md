@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena (con All.)"
 lang: "it"
-version: "2012-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20120809/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20120809-it-pdf-a.pdf"
+version: "2013-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20130415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20130415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,31 +20,31 @@ Approvata dall’Assemblea federale il 4 marzo 19802
 Adesione svizzera notificata il 29 maggio 1980
 Entrata in vigore per la Svizzera il 29 maggio 1980
 
-(Stato 9 agosto 2012)
+(Stato 15 aprile 2013)
 
 I Governi, i cui rappresentanti debitamente autorizzati hanno firmato la presente
 Convenzione,
-Riconoscendo che le nazioni del mondo hanno interesse a salvaguardare, per le
+riconoscendo che le nazioni del mondo hanno interesse a salvaguardare, per le
 generazioni future, le grandi risorse naturali costituite dalle specie di balene;
-Considerando che, sin dall’inizio, la caccia alla balena s’è tradotta in uno sfruttamento eccessivo di una zona dopo l’altra e nella distruzione indiscriminata di una
-specie dopo l’altra, al punto da rendere essenziale la protezione di tutte le specie di
-balene contro il dilagare d’abusi di tale genere;
-Riconoscendo che un regolamento appropriato della caccia alla balena varrebbe ad
+considerando che, sin dall’inizio, la caccia alla balena s’è tradotta in uno sfruttamento eccessivo di una zona dopo l’altra e nella distruzione indiscriminata di una specie
+dopo l’altra, al punto da rendere essenziale la protezione di tutte le specie di balene
+contro il dilagare d’abusi di tale genere;
+riconoscendo che un regolamento appropriato della caccia alla balena varrebbe ad
 assicurare un incremento naturale di questi cetacei, così da permettere un aumento
 del numero delle balene catturabili senza pertanto comprometterne le risorse naturali;
-Riconoscendo che, nell’interesse generale, la popolazione delle balene deve
+riconoscendo che, nell’interesse generale, la popolazione delle balene deve
 raggiungere un livello ottimale il più rapidamente possibile senza peraltro cagionare
 una penuria più o meno generalizzata sul piano economico-alimentare;
-Riconoscendo che, per raggiungere questi obiettivi, occorre circoscrivere le operazioni di caccia alle specie meglio in grado di sopportare uno sfruttamento, onde dare
+riconoscendo che, per raggiungere questi obiettivi, occorre circoscrivere le operazioni di caccia alle specie meglio in grado di sopportare uno sfruttamento, onde dare
 a quelle in via di estinzione il tempo di ricostituirsi;
-Desiderando istituire un sistema di regolamento internazionale della caccia alla
+desiderando istituire un sistema di regolamento internazionale della caccia alla
 balena tale da assicurare in maniera appropriata ed efficace la conservazione e
 l’accrescimento dì questi cetacei, sulla base dei principi contemplati nelle disposizioni dell’Accordo internazionale che regola la caccia alla balena, firmato a Londra
 il 18 giugno 1937, e dei protocolli del medesimo, firmati a Londra il 24 giugno 1938
-e il 26 novembre 1945 e,
-Avendo deciso di conchiudere una convenzione destinata ad assicurare la conservazione appropriata delle popolazioni di balene e desiderando offrire all’industria
+e il 26 novembre 1945; e
+avendo deciso di conchiudere una convenzione destinata ad assicurare la conservazione appropriata delle popolazioni di balene e desiderando offrire all’industria
 baleniera la possibilità di svilupparsi in maniera metodica,
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 RU 1980 1072; FF 1979 III 603
 1
 Traduzione dal testo originale inglese.
@@ -107,7 +107,7 @@ balena.
 Modificato dal Prot. del 19 nov. 1956 alla Conv. internazionale che regola la caccia alla
 balena.
 
-Regolamentazione della caccia alla balena. Conv. internaz.
+Regolamentazione della caccia alla balena. Conv. internazionale
 
 0.922.74
 
@@ -250,7 +250,7 @@ obiezioni o revoche d’obiezioni.
 4. Nessuna modificazione entrerà in vigore innanzi il 1° luglio 1949.
 4
 
-Regolamentazione della caccia alla balena. Conv. internaz.
+Regolamentazione della caccia alla balena. Conv. internazionale
 
 0.922.74
 
@@ -336,7 +336,7 @@ La presente Convenzione recherà la data nella quale essa è aperta alla firma, 
 
 6
 
-Regolamentazione della caccia alla balena. Conv. internaz.
+Regolamentazione della caccia alla balena. Conv. internazionale
 
 0.922.74
 
@@ -360,16 +360,16 @@ Allegato6
 
 8
 
-La versione riveduta dell’all. alla Conv., modificata nell’estate 1981, il
-14 ott. 2002 ed il 14 lug. 2011, non è pubblicata nella RS. Il testo originale inglese può
-essere ottenuto all’Ufficio veterinario federale, 3000 Berna 6 (RU 1980 1072, 1982 168,
-2003 3831, 2011 833 e 2012 4547).
+La versione riveduta dell’all. alla Conv., modificata nell’estate 1981, il 14 ott. 2002,
+il 14 lug. 2011 ed il 6 lug. 2012, non è pubblicata nella RS. Il testo originale inglese può
+essere ottenuto all’Ufficio veterinario federale, 3000 Berna (RU 1980 1072, 1982 168,
+2003 3831, 2011 833, 2012 4547 e 2013 1245).
 
 0.922.74
 
-Regolamentazione della caccia alla balena. Conv. internaz.
+Regolamentazione della caccia alla balena. Conv. internazionale
 
-Campo d’applicazione il 9 agosto 20127
+Campo d’applicazione il 15 aprile 20137
 Stati partecipanti
 
 Ratifica
@@ -410,9 +410,9 @@ Gambia
 Germania**
 Ghana
 Giappone
-Grecia
 Grenada
 Guatemala
+Guinea
 
 21 luglio
 18 maggio
@@ -449,9 +449,9 @@ Guatemala
 2 luglio
 17 luglio
 21 aprile
-16 maggio
 7 aprile
 16 maggio
+21 giugno
 
 7
 
@@ -492,9 +492,9 @@ Entrata in vigore
 1982 A
 2009 A
 1951 A
-2007 A
 1993 A
 2006 A
+2000 A
 
 21 luglio
 18 maggio
@@ -531,9 +531,9 @@ Entrata in vigore
 2 luglio
 17 luglio
 21 aprile
-16 maggio
 7 aprile
 16 maggio
+21 giugno
 
 1982
 1960
@@ -570,12 +570,12 @@ Entrata in vigore
 1982
 2009
 1951
-2007
 1993
 2006
+2000
 
 RU 1980 1072, 1982 168 1872, 1984 610, 1985 1862, 1989 1573, 1992 940, 2003 3831,
-2009 695 5387 e 2012 4547.
+2009 695 5387, 2012 4547 e 2013 1245.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -590,7 +590,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Guinea
 Guinea-Bissau
 India
 Irlanda
@@ -635,8 +634,8 @@ Salomone, Isole
 San Marino**
 Senegal
 Slovacchia
+Slovenia
 
-21 giugno
 29 maggio
 9 marzo
 2 gennaio
@@ -664,7 +663,6 @@ Slovacchia
 9 gennaio
 14 giugno
 
-2000 A
 2007 A
 1981 A
 1985 A
@@ -692,7 +690,6 @@ Slovacchia
 1986
 1977 A
 
-21 giugno
 29 maggio
 9 marzo
 2 gennaio
@@ -720,7 +717,6 @@ Slovacchia
 1° gennaio
 14 giugno
 
-2000
 2007
 1981
 1985
@@ -765,6 +761,7 @@ Slovacchia
 16 aprile
 15 luglio
 22 marzo
+20 settembre
 
 1977 A
 1977 A
@@ -783,6 +780,7 @@ Slovacchia
 2002 A
 1982 A
 2005 A
+2006 A
 
 14 giugno
 14 giugno
@@ -801,6 +799,7 @@ Slovacchia
 16 aprile
 15 luglio
 22 marzo
+20 settembre
 
 1977
 1977
@@ -819,6 +818,7 @@ Slovacchia
 2002
 1982
 2005
+2006
 
 10
 
@@ -826,14 +826,13 @@ Entrata in vigore
 
 0.922.74
 
-Regolamentazione della caccia alla balena. Conv. internaz.
+Regolamentazione della caccia alla balena. Conv. internazionale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Slovenia
 Spagna**
 Stati Uniti
 Sudafrica
@@ -846,7 +845,6 @@ Tuvalu
 Ungheria
 Uruguay
 
-20 settembre
 6 luglio
 18 luglio
 5 maggio
@@ -864,7 +862,6 @@ Uruguay
 
 Entrata in vigore
 
-2006 A
 1979 A
 1947
 1948
@@ -877,7 +874,6 @@ Entrata in vigore
 2004 A
 2007 A
 
-20 settembre
 6 luglio
 10 novembre
 10 novembre
@@ -890,7 +886,6 @@ Entrata in vigore
 1° giugno
 27 settembre
 
-2006
 1979
 1948
 1948
