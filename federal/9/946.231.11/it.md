@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20130101-it-pdf-a.pdf"
+version: "2013-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20130415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20130415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 1° gennaio 2013)
+del 29 novembre 2002 (Stato 15 aprile 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -247,6 +247,7 @@ Bangladesh
 Belarus
 Botswana
 Brasile
+Cambogia
 Camerun
 Canada
 Cina
@@ -259,17 +260,19 @@ Guyana
 India
 Indonesia
 Israele
+Kazakistan
 Laos
 Lesotho
 Libano
 Liberia
 Malaysia
-Mauritius
 
+Mauritius
 Messico
 Namibia
 Norvegia
 Nuova Zelanda
+Panama
 Repubblica del Centrafrica
 Repubblica del Congo
 Repubblica democratica del Congo
@@ -303,6 +306,6 @@ Aggiornato dai n. I delle O del DEFR del 28 ago. 2003 (RU 2003 3260), del 22 set
 del 4 mag. 2004 (RU 2004 2415), del 30 giu. 2004 (RU 2004 3387), del 13 lug. 2004
 (RU 2004 3449), del 15 ago. 2005 (RU 2005 4389), del 28 set. 2005 (RU 2005 4699),
 del 28 nov. 2006 (RU 2006 4865), del 19 feb. 2007 (RU 2007 509), del 24 mag. 2007
-(RU 2007 2423), del 28 ago. 2007 (RU 2007 4155), dell’11 dic. 2007 (RU 2007 6877)
-e del 27 gen. 2009 (RU 2009 489), del 30 gen. 2012 (RU 2012 613) e del 26 ott. 2012, in
-vigore dal 12 nov. 2012 (RU 2012 5853).
+(RU 2007 2423), del 28 ago. 2007 (RU 2007 4155), dell’11 dic. 2007 (RU 2007 6877),
+del 27 gen. 2009 (RU 2009 489), del 30 gen. 2012 (RU 2012 613), del 26 ott. 2012
+(RU 2012 5853) e del 25 mar. 2013, in vigore dal 15 apr. 2013 (RU 2013 951).
