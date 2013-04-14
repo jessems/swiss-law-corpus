@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine (avec annexe)"
 lang: "fr"
-version: "2012-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20120809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20120809-fr-pdf-a.pdf"
+version: "2013-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20130415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20130415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19802
 Adhésion de la Suisse notifiée le 29 mai 1980
 Entrée en vigueur pour la Suisse le 29 mai 1980
 
-(Etat le 9 août 2012)
+(Etat le 15 avril 2013)
 
 Les Gouvernements dont les représentants dûment autorisés ont signé la présente
 Convention,
@@ -53,7 +53,7 @@ Art. 1er de l’AF du 4 mars 1980 (RO 1980 1071)
 
 Chasse
 
-Sont convenus des dispositions suivantes:
+sont convenus des dispositions suivantes:
 Art. I
 1. La présente Convention comprend l’annexe jointe, qui en fait partie intégrante.
 Toutes mentions de la «Convention» viseront également ladite annexe, soit dans sa
@@ -101,7 +101,7 @@ séances de la Commission.
 Modifié par le Protocole du 19 novembre 1956 à la Convention internationale pour la
 réglementation de la chasse à la baleine.
 
-Réglementation de la chasse à la baleine – Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internat.
 
 0.922.74
 
@@ -234,7 +234,7 @@ objection contre la modification, à tout moment avant l’expiration de ce
 Modifié par le Protocole du 19 novembre 1956 à la Convention internationale pour la
 réglementation de la chasse à la baleine.
 
-Réglementation de la chasse à la baleine – Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internat.
 
 0.922.74
 
@@ -307,7 +307,7 @@ de Grande-Bretagne et d’Irlande du Nord et des Etats-Unis d’Amérique, auron
 
 6
 
-Réglementation de la chasse à la baleine – Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internat.
 
 0.922.74
 
@@ -348,13 +348,14 @@ Annexe5
 
 Non publiées au RO, cette annexe et ses modifications ne figurent pas dans le présent
 recueil. On peut en obtenir le texte original anglais auprès de l’Office vétérinaire fédéral,
-3003 Berne. (Voir RO 1980 1072, 1982 168, 2003 3831, 2011 833, 2012 4547).
+3003 Berne. (Voir RO 1980 1072, 1982 168, 2003 3831, 2011 833, 2012 4547, 2013
+1245).
 
-Réglementation de la chasse à la baleine – Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internat.
 
 0.922.74
 
-Champ d’application le 9 août 20126
+Champ d’application le 15 avril 20136
 Etats parties
 
 Ratification
@@ -397,9 +398,9 @@ France**
 Gabon
 Gambie
 Ghana
-Grèce
 Grenade
 Guatemala
+Guinée
 
 5 mai
 1948
@@ -467,12 +468,12 @@ Guatemala
 2005 A
 17 juillet
 2009 A
-16 mai
-2007 A
 7 avril
 1993 A
 16 mai
 2006 A
+21 juin
+2000 A
 
 10 novembre
 2 juillet
@@ -509,9 +510,9 @@ Guatemala
 8 mai
 17 mai
 17 juillet
-16 mai
 7 avril
 16 mai
+21 juin
 
 6
 
@@ -550,12 +551,12 @@ Guatemala
 2002
 2005
 2009
-2007
 1993
 2006
+2000
 
 RO 1980 1072, 1982 168 1872, 1984 610, 1985 1862, 1989 1573, 1992 940, 2003 3831,
-2009 695 5387 et 2012 4547.
+2009 695 5387, 2012 4547, 2013 1245.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -570,7 +571,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Guinée
 Guinée-Bissau
 Hongrie
 Iles Marshall
@@ -601,10 +601,10 @@ Panama
 Pays-Bas**
 Antilles néerlandaises
 Aruba
-Curaçaoa
+Curaçao
 Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)a
-Sint Maartena
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou* **
 Pologne
 Portugal
@@ -615,8 +615,8 @@ Royaume-Uni* **
 Russie
 Saint-Kitts-et-Nevis
 Sainte-Lucie
+Saint-Marin**
 
-21 juin
 29 mai
 1er juin
 1er juin
@@ -649,7 +649,6 @@ Sainte-Lucie
 9 janvier
 14 juin
 
-2000 A
 2007 A
 2004 A
 2006 A
@@ -682,7 +681,6 @@ Sainte-Lucie
 1986
 1977 A
 
-21 juin
 29 mai
 1er juin
 1er juin
@@ -715,7 +713,6 @@ Sainte-Lucie
 1er janvier
 14 juin
 
-2000
 2007
 2004
 2006
@@ -760,6 +757,7 @@ Sainte-Lucie
 11 septembre
 24 juin
 29 juin
+16 avril
 
 1977 A
 1977 A
@@ -773,6 +771,7 @@ Sainte-Lucie
 1948
 1992 A
 1981 A
+2002 A
 
 14 juin
 14 juin
@@ -786,6 +785,7 @@ Sainte-Lucie
 10 novembre
 24 juin
 29 juin
+16 avril
 
 1977
 1977
@@ -799,6 +799,7 @@ Sainte-Lucie
 1948
 1992
 1981
+2002
 
 10
 
@@ -806,14 +807,13 @@ Entrée en vigueur
 
 0.922.74
 
-Réglementation de la chasse à la baleine – Conv. internat.
+Réglementation de la chasse à la baleine. Conv. internat.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Saint-Marin**
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Sénégal
@@ -827,7 +827,6 @@ Togo
 Tuvalu
 Uruguay
 
-16 avril
 22 juillet
 10 mai
 15 juillet
@@ -846,7 +845,6 @@ Uruguay
 
 Entrée en vigueur
 
-2002 A
 1981 A
 1993 A
 1982 A
@@ -860,7 +858,6 @@ Entrée en vigueur
 2004 A
 2007 A
 
-16 avril
 22 juillet
 10 mai
 15 juillet
@@ -874,7 +871,6 @@ Entrée en vigueur
 30 juin
 27 septembre
 
-2002
 1981
 1993
 1982
