@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20130101-fr-pdf-a.pdf"
+version: "2013-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20130415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20130415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 1er janvier 2013)
+du 29 novembre 2002 (Etat le 15 avril 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -249,6 +249,7 @@ Bélarus
 Botswana
 Brésil
 Canada
+Cambodge
 Cameroun
 Chine
 Congo
@@ -263,9 +264,10 @@ Inde
 Indonésie
 Israël
 Japon
+Kazakhstan
 Laos
-Lesotho
 
+Lesotho
 Liban
 Libéria
 Malaisie
@@ -274,6 +276,7 @@ Mexique
 Namibie
 Norvège
 Nouvelle-Zélande
+Panama
 République centrafricaine
 République démocratique du Congo
 Russie
@@ -297,13 +300,13 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
 Nouvelle teneur selon le ch. I de l’O du DEFR du 20 mai 2003 (RO 2003 1200). Mise à
 jour selon le ch. I des O du DEFR du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
-(RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075),
-du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juil. 2004
-(RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699),
-du 28 nov. 2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509), du 24 mai 2007
-(RO 2007 2423), du 28 août 2007 (RO 2007 4155), du 11 déc. 2007 (RO 2007 6877), du
-27 janv. 2009 (RO 2009 489), du 30 janv. 2012 (RO 2012 613) et du 26 oct. 2012, en
-vigueur depuis le 12 nov. 2012 (RO 2012 5835).
+(RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075), du 4
+mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juil. 2004 (RO 2004
+3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699), du 28 nov.
+2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509), du 24 mai 2007 (RO 2007 2423),
+du 28 août 2007 (RO 2007 4155), du 11 déc. 2007 (RO 2007 6877), du 27 janv. 2009
+(RO 2009 489), du 30 janv. 2012 (RO 2012 613), du 26 oct. 2012 (RO 2012 5835) et du
+25 mars 2013, en vigueur depuis le 15 avril 2013 (RO 2013 951).
 
 5
 
