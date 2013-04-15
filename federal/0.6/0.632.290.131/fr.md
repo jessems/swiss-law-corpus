@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2012-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20120221/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20120221-fr-pdf-a.pdf"
+version: "2013-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20130416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20130416-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 21 février 2012)
+(Etat le 16 avril 2013)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -33,7 +33,7 @@ suisse et la Communauté économique européenne ainsi que ses Etats membres a �
 signé à Genève le 30 juin 19672,
 considérant qu’il importe pour le bon fonctionnement de cet Accord de prendre des
 dispositions complémentaires,
-considérant l’Ordonnance du Conseil fédéral suisse du 23 décembre 19713 réglant
+considérant l’Ordonnance du Conseil fédéral suisse du 23 décembre 1971 3 réglant
 l’utilisation du nom «Suisse» pour les montres,
 considérant l’étroite coopération industrielle dans le domaine horloger entre la
 Suisse et la Communauté économique européenne,
@@ -97,14 +97,16 @@ Chambre Suisse de l’Horlogerie par les organisations horlogères communautaire
 c.
 
 Dans le cas où les exigences du contrôle technique légal en Suisse ne seraient pas satisfaisantes, la Chambre Suisse de l’Horlogerie peut demander la
-radiation des calibres d’ébauches concernés figurant sur la liste et notifie cette demande à la partie intéressée. En cas de désaccord, la partie intéressée
+radiation des calibres d’ébauches concernés figurant sur la liste et notifie
+cette demande à la partie intéressée. En cas de désaccord, la partie intéressée
 peut recourir à la procédure prévue au par. 3 du présent article dans un délai
 de deux mois.
 
 d.
 
 Toute demande portant sur la modification de la liste selon les let. a, b et c
-ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre Suisse de l’Horlogerie.
+ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre
+Suisse de l’Horlogerie.
 
 RS 232.119
 
@@ -151,7 +153,7 @@ RS 0.632.290.13
 Tarifs douaniers
 
 Le présent Accord entre en vigueur le 1er janvier 1973 à condition que les instruments de ratification des Parties Contractantes aient été échangés avant cette date.
-Au cas où l’échange des instruments de ratification a lieu entre le 1er janvier et le
+Au cas où l’échange des instruments de ratification a lieu entre le 1 er janvier et le
 30 novembre 1973, l’Accord entre en vigueur le premier jour du deuxième mois
 suivant cet échange.
 Fait à Bruxelles le 20 juillet 1972 en double exemplaire.
@@ -229,7 +231,6 @@ France ébauches
 51/2–63/4 FE 5120
 51/2–63/4 FE 5124
 51/2–63/4 FE 5130
-51/2–63/4 FE 5180
 7
 
 Ancre, sans seconde, 21 600 A/h
@@ -256,20 +257,21 @@ Quartz analogique, sans seconde
 Quartz analogique, sans seconde
 Quartz analogique, sans minute, sans seconde, heure sur 24 h
 Quartz analogique, seconde au centre
-Quartz analogique, sans seconde, mise à l’heure électrique
 
 Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 mai 1994
 (RO 1994 3149). Mise à jour selon les mod. de 1996 (RO 1996 2866), 1999
-(RO 1999 1405), du 1er juillet 1999 (RO 2000 82), de 2002 (RO 2002 81 454), du
+(RO 1999 1405), du 1er juil. 1999 (RO 2000 82), de 2002 (RO 2002 81 454), du
 30 août 2005 (RO 2005 4391), du 4 oct. 2005 (RO 2005 4683) et les mod. entrées en
 vigueur le 11 oct. 2005 (RO 2005 4701), le 30 août 2007 (RO 2007 4123), le 15 janv.
 2008 (RO 2008 93), le 25 nov. 2008 (RO 2008 5397 6259), le 4 août 2009 (RO 2009
 3881), le 27 oct. 2009 (RO 2009 5289), le 3 nov. 2009 (RO 2009 5381), le 2 mars 2010
-(RO 2010 791), le 3 août 2010 (RO 2010 3431) et le 21 février 2012 (RO 2012 821).
+(RO 2010 791), le 3 août 2010 (RO 2010 3431) le 21 février 2012 (RO 2012 821) et le
+16 avril 2013 (RO 2013 1081).
 
 5
 
 0.632.290.131
+51/2–63/4 FE 5180
 51/2–63/4 FE 5184
 51/2–63/4 FE 6820
 63/4–8 FE 6120
@@ -325,12 +327,12 @@ vigueur le 11 oct. 2005 (RO 2005 4701), le 30 août 2007 (RO 2007 4123), le 15 j
 111/2 FE 11021
 111/2 FE 11030
 111/2 FE 11031
-111/2 FE 11032
 
 6
 
 Tarifs douaniers
 
+Quartz analogique, sans seconde, mise à l’heure électrique
 Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
 Quartz analogique, sans seconde
@@ -389,10 +391,10 @@ l’heure (12 et 24)
 Quartz analogique, sans seconde, date
 Quartz analogique, seconde au centre
 Quartz analogique, seconde au centre, date
-Quartz analogique, seconde au centre, jour et date
 
 Produits horlogers. Ac. complémentaire avec la CEE
 
+111/2 FE 11032
 111/2 FE 11522
 111/2 FE 11536
 111/2 FE 11539
@@ -422,6 +424,7 @@ ISA 138/103 8¾’’’
 
 0.632.290.131
 
+Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour, date et mois
 Quartz analogique, seconde au centre, jour, date et phases de lune
@@ -528,13 +531,11 @@ Quartz analogique, 2 aiguilles
 222-130
 7¾
 Quartz analogique, 2 aiguilles
-222-1332
-7¾
-Quartz analogique, 2 aiguilles, date
 
 7
 
 0.632.290.131
+222-1332
 128/1331
 138/101
 228-130
@@ -567,6 +568,7 @@ J320/103
 8155
 8154/220
 
+7¾
 8¾
 8¾
 8¾
@@ -647,18 +649,17 @@ J320/103
 8271
 8272
 J321/103
-1198-105
 
 11½
 11½
 11½
 11½
-13
 
 8
 
 Tarifs douaniers
 
+Quartz analogique, 2 aiguilles, date
 Quartz analogique, 2 aiguilles date
 Quartz analogique, 3 aiguilles
 Quartz analogique, 2 aiguilles
@@ -717,12 +718,13 @@ Chronographe quartz analogique, régate, date, alarme
 Chronographe quartz analogique football, date
 Chronographe quartz analogique marée, date
 Quartz analogique, 3 aiguilles date
-Quartz analogique, 3 aiguilles, date, jour
 
 Produits horlogers. Ac. complémentaire avec la CEE
 
+1198-105
 9230/0005
 
+13
 13¼
 
 9239/0005
@@ -808,11 +810,30 @@ Produits horlogers. Ac. complémentaire avec la CEE
 14'''
 
 2334/1035
+9516-3030
 
 14¾
+14'"
+
+9500-2240
+
+11 ½'"
+
+9500-1010
+
+11 ½'"
+
+9500-1210
+
+11 ½'"
+
+9500-2250
+
+11 ½'"
 
 0.632.290.131
 
+Quartz analogique, 3 aiguilles, date, jour
 Quartz, multifonction, 3 aiguilles, jour par aiguille, date par fenêtre, dual time, 24h
 Quartz, multifonction, 3 aiguilles, date par aiguille, dual time, 24h
 Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
@@ -855,6 +876,52 @@ Quartz, anadigit, multifonction, 2 aiguilles indépendantes, alarme,
 chronographe, 2 time zones, date, boussole
 Quartz, anadigit, multifonction, 2 aiguilles indépendantes, worldtimer 24 fuseaux horaires, alarme, jour/date, chronographe, timer
 Quartz analogique, grande date
+Quartz, anadigit, multifonction, 2 aiguilles dépendantes à 2 sens de
+rotation plus petit compteur, Moteur pas à pas bi-rotor breveté,
+alarme, chronographe, 2 time zones, day date.
+Quartz, 3 aiguilles indépendantes, Moteur pas à pas bi-rotor
+breveté, Trotteuse centrale, quatre pas par seconde. Fonction
+chrono minute (1 pas toutes les 15 secondes).
+Quartz, 3 aiguilles indépendantes, Moteur pas à pas bi-rotor
+breveté, Trotteuse centrale, quatre pas par seconde.
+Quartz, Multifonction, 3 aiguilles indépendantes, Moteur pas à pas
+bi-rotor breveté, Trotteuse centrale: Date par aiguille.
+Quartz, Multifonction, 3 aiguilles indépendantes, Moteur pas à pas
+bi-rotor breveté, Trotteuse centrale: indication phases de lune.
+
+9
+
+0.632.290.131
+9500-2260
+
+11 ½'"
+
+9500-2270
+
+11 ½'"
+
+9500-2310
+
+11 ½'"
+
+9500-1980
+
+11 ½'"
+
+Tarifs douaniers
+
+Quartz, 3 aiguilles indépendantes, Moteur pas à pas bi-rotor
+breveté, Trotteuse centrale: indication de l’état de la marée, semi
+diurne.
+Quartz, Multifonction, 3 aiguilles indépendantes, Moteur pas à pas
+bi-rotor breveté, Trotteuse centrale: Second fuseau horaire sur
+24 h.
+Quartz, 3 aiguilles indépendantes, Moteur pas à pas bi-rotor
+breveté, Trotteuse centrale: mode «sautant» un pas par seconde.
+Fonction chrono ¼ seconde.
+Quartz, 3 aiguilles indépendantes, Moteur pas à pas bi-rotor
+breveté, Trotteuse centrale, quatre pas par seconde: Effet hologe de
+gare CFF
 
 Société Parrenin
 51/2–63/4 HP 6553
@@ -865,22 +932,6 @@ Société Parrenin
 83/4 HP 6871
 101/2 HP 6881
 101/2 HP 6884
-
-Quartz analogique, 3 aiguilles, épaisseur 2,85 mm
-Quartz analogique, sans seconde
-Quartz analogique, sans seconde, épaisseur 2,75 mm
-Quartz analogique, 3 aiguilles, épaisseur 2,85
-Quartz analogique, seconde au centre
-Quartz analogique, seconde au centre, date
-Quartz analogique, 3 aiguilles
-Quartz analogique, 3 aiguilles, phase de lune
-
-9
-
-0.632.290.131
-
-Tarifs douaniers
-
 111/2 HP 6640 B
 111/2 HP 6641 B
 111/2 HP 6641 B
@@ -894,6 +945,14 @@ Tarifs douaniers
 131/2 HP 3640 D
 131/2 HP 3641 D
 
+Quartz analogique, 3 aiguilles, épaisseur 2,85 mm
+Quartz analogique, sans seconde
+Quartz analogique, sans seconde, épaisseur 2,75 mm
+Quartz analogique, 3 aiguilles, épaisseur 2,85
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, date
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles, phase de lune
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles et date
@@ -945,6 +1004,16 @@ PUW
 51/2×8 PUW 111
 51/2 PUW 500
 51/2 PUW 510
+
+10
+
+Quartz analog., ohne Sekunde, Höhe 1,90 mm
+Quartz analog., ohne Sekunde, Höhe 1,20 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Höhe 2,50 mm
+
+Produits horlogers. Ac. complémentaire avec la CEE
+
 63/4×8 PUW 900
 63/4×8 PUW 910
 63/4×8 PUW 300
@@ -967,12 +1036,8 @@ PUW
 111/2 PUW 258
 111/2 PUW 259
 
-10
+0.632.290.131
 
-Quartz analog., ohne Sekunde, Höhe 1,90 mm
-Quartz analog., ohne Sekunde, Höhe 1,20 mm
-Quartz analog., Mittelsekunde, Höhe 2,50 mm
-Quartz analog., ohne Sekunde, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Höhe 2,50 mm
 Quartz analog., ohne Sekunde, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Höhe 2,75 mm
@@ -995,10 +1060,6 @@ Quartz analog., kl. Sekunde Multifunktion, Höhe 3,50 mm
 Quartz analog., kl. Sekunde Multifunktion, Höhe 3,50 mm
 Quartz analog., Mittelsekunde, Multifunktion, Höhe 3,50 mm
 
-Produits horlogers. Ac. complémentaire avec la CEE
-
-0.632.290.131
-
 Glashütte
 111/2 1–10–30
 
@@ -1006,6 +1067,12 @@ Ancre automatique, hauteur 4,2 mm, 22 rubis.
 
 Société Comexhor Feba
 63/4×8" 6235
+63/4×8" 62351
+73/4" 2721
+83/4" 2831
+83/4" 2821
+101/2" 2021
+111/2" 2121
 
 quartz analogique avec seconde au centre entraînée
 à 120 pas/min. avec couple renforcé
@@ -1016,13 +1083,6 @@ quartz analogique avec seconde et avec date
 quartz analogique sans seconde et avec date
 quartz analogique sans seconde et avec date
 quartz analogique sans seconde et avec date
-
-63/4×8" 62351
-73/4" 2721
-83/4" 2831
-83/4" 2821
-101/2" 2021
-111/2" 2121
 
 Société TECHNOTIME
 TT 5820–51/2 x 63/4
@@ -1041,10 +1101,6 @@ TT 7599–111/2
 TT 7334–13
 TT 7331–13
 TT 73310–13
-TT 7335–13
-TT 73350–13
-TT 731–131/4
-TT 741–131/4
 
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre, date, deuxième fuseau par
@@ -1066,6 +1122,14 @@ Quartz analogique, seconde au centre, deuxième fuseau et
 convertisseur
 Quartz analogique, seconde au centre, grande date à 12h
 Quartz analogique, petite seconde, grande date à 12h
+
+11
+
+0.632.290.131
+TT 7335–13
+
+Tarifs douaniers
+
 Quartz analogique, seconde au centre, jour, date, grand semainier
 à 12h
 Quartz analogique, petite seconde, jour, date, grand semainier à 12h
@@ -1073,6 +1137,10 @@ Mouvement à ancre mécanique, double barillet, remontage
 automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
+
+TT 73350–13
+TT 731–131/4
+TT 741–131/4
 
 Société FRALSEN
 131/2
@@ -1084,21 +1152,6 @@ M.918 EL
 M.919 EL
 M.301 EL
 M.322-52
-
-Quartz 3 aiguilles, date, calendrier perpétuel
-Quartz 3 aiguilles, date et jour, calendrier
-Quartz 4 aiguilles, date et boussole
-Quartz 6 aiguilles, avec affichage des heures, minutes,
-secondes, date à guichet, chronographe avec «retour à
-la volée», boussole électronique avec compensation
-automatique de la déclinaison et
-2e fuseau horaire, cadran électroluminescent
-
-11
-
-0.632.290.131
-
-Tarifs douaniers
 
 141/4
 
@@ -1132,6 +1185,14 @@ M323-01
 
 M324-00
 
+Quartz 3 aiguilles, date, calendrier perpétuel
+Quartz 3 aiguilles, date et jour, calendrier
+Quartz 4 aiguilles, date et boussole
+Quartz 6 aiguilles, avec affichage des heures, minutes,
+secondes, date à guichet, chronographe avec «retour à
+la volée», boussole électronique avec compensation
+automatique de la déclinaison et
+2e fuseau horaire, cadran électroluminescent
 Quartz 6 aiguilles, calendrier perpétuel avec affichage
 des heures, minutes, secondes, date, mois et jours
 Quartz 6 aiguilles, avec affichage des heures, minutes,
@@ -1171,6 +1232,23 @@ FW97SQ
 16 1/2
 
 FW98AUTO 16 1/2
+
+12
+
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
+heure/minute centrale, petite seconde à 6 h, indicateur de réserve
+de marche à 11 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
+heure/minute centrale, petite seconde à 6h, indicateur de réserve
+de marche à 11 h, phase de lune sous la seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm,
+heure/minute centrale, découpe squelette intégrale du mouvement
+Mouvement mécanique automatique à masse centrale 17 rubis,
+37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde
+à6h
+
+Produits horlogers. Ac. complémentaire avec la CEE
+
 FW98 RETRO 16 1/2
 FW98 REGUL 16 1/2
 FW98WT
@@ -1184,16 +1262,8 @@ FW98-SAT
 FW98-GD31 16 1/2
 FW98S&24H 16 1/2
 
-12
+0.632.290.131
 
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde à 6 h, indicateur de réserve
-de marche à 11 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde à 6h, indicateur de réserve
-de marche à 11 h, phase de lune sous la seconde à 6 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm, heure/minute centrale, découpe squelette intégrale du mouvement
-Mouvement mécanique automatique à masse centrale 17 rubis,
-37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde
-à6h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.80 mm,
 heure centrale, minute rétrograde à 12 h, petite seconde à 6 h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
@@ -1208,3 +1278,11 @@ tige 3 heures, indication heure/minute centrale, petite seconde
 Mouvement mécanique 17 rubis, 37.20 mm, H. 4.50 mm,
 tige 3 heures, indication de l'heure/minute centrale, petite seconde
 à 6 heures, version soignée et indication 12 et 24 heures
+
+13
+
+0.632.290.131
+
+14
+
+Tarifs douaniers
