@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Emendamento del 21 dicembre 2001 all'articolo 1 della Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "2009-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20090714/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20090714-it-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20130417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20130417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 15 dicembre 20032
 Ratificato con strumenti depositati dalla Svizzera il 19 gennaio 2004
 Entrato in vigore per la Svizzera il 19 luglio 2004
 
-(Stato 14 luglio 2009)
+(Stato 17 aprile 2013)
 
 Durante la loro seconda Conferenza d’esame, svoltasi dall’11 al 21 dicembre 2001,
 gli Stati Parte alla Convenzione hanno deciso di modificare come segue l’articolo 1
@@ -83,9 +83,9 @@ di modificarli.
 0.515.091.3
 
 Divieto e limitazione dell’impiego di talune armi classiche.
-Emendamento dell'art. 1 della Conv. del 10 ottobre 1980
+Emendamento dell’art. 1 della Conv. del 10 ott.1980
 
-Campo d'applicazione il 14 luglio 20096
+Campo d’applicazione il 17 aprile 20136
 Stati partecipanti
 
 Ratifica
@@ -100,6 +100,7 @@ Austria
 Belarus
 Belgio
 Bosnia e Erzegovina
+Brasile
 Bulgaria
 Burkina Faso
 Canada
@@ -114,6 +115,7 @@ Costa Rica
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Estonia
@@ -126,11 +128,6 @@ Giappone
 Grecia
 Guatemala
 Guinea-Bissau
-India
-Irlanda
-Islanda
-Italia
-Lettonia
 
 12 maggio
 25 febbraio
@@ -139,6 +136,7 @@ Lettonia
 27 marzo
 12 febbraio
 17 marzo
+30 novembre
 28 febbraio
 26 novembre
 22 luglio
@@ -153,6 +151,7 @@ Lettonia
 27 maggio
 17 ottobre
 15 settembre
+21 giugno
 10 marzo
 13 settembre
 12 maggio
@@ -165,11 +164,6 @@ Lettonia
 26 novembre
 13 febbraio
 6 agosto
-18 maggio
-8 novembre
-22 agosto
-1° settembre
-23 aprile
 
 6
 
@@ -182,6 +176,7 @@ Entrata in vigore
 2008
 2004
 2008 A
+2010 A
 2003
 2003 A
 2002
@@ -196,6 +191,7 @@ Entrata in vigore
 2003
 2007
 2004
+2010 A
 2009
 2007 A
 2003
@@ -208,11 +204,6 @@ Entrata in vigore
 2004
 2009 A
 2008 A
-2005 A
-2006
-2008
-2004
-2003 A
 
 12 novembre
 25 agosto
@@ -221,6 +212,7 @@ Entrata in vigore
 27 settembre
 12 agosto
 17 settembre
+30 maggio
 18 maggio
 26 maggio
 18 maggio
@@ -235,6 +227,7 @@ Entrata in vigore
 18 maggio
 17 aprile
 15 marzo
+21 dicembre
 10 settembre
 13 marzo
 18 maggio
@@ -247,11 +240,6 @@ Entrata in vigore
 26 maggio
 13 agosto
 6 febbraio
-18 novembre
-8 maggio
-22 febbraio
-1° marzo
-18 maggio
 
 2006
 2004
@@ -260,6 +248,7 @@ Entrata in vigore
 2008
 2004
 2008
+2011
 2004
 2004
 2004
@@ -274,6 +263,7 @@ Entrata in vigore
 2004
 2008
 2005
+2010
 2009
 2008
 2004
@@ -286,14 +276,10 @@ Entrata in vigore
 2005
 2009
 2009
-2005
-2007
-2009
-2005
-2004
 
+RU 2004 3953, 2006 815, 2007 3753, 2008 663, 2009 3879, 2013 1273.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 3
 
@@ -308,6 +294,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+India
+Irlanda
+Islanda
+Italia
+Lettonia
 Liberia
 Liechtenstein
 Lituania
@@ -320,6 +311,7 @@ Montenegro
 Nicaragua
 Niger
 Norvegia
+Nuova Zelanda
 Paesi Bassia
 Panama
 Paraguay
@@ -337,14 +329,18 @@ Slovenia
 Spagna
 Sri Lanka
 Stati Uniti
+Sudafrica
 Svezia
 Svizzera
 Tunisia
 Turchia
 Ucraina
-Ungheria
-Uruguay
 
+18 maggio
+8 novembre
+22 agosto
+1° settembre
+23 aprile
 16 settembre
 18 giugno
 12 maggio
@@ -357,6 +353,7 @@ Uruguay
 6 settembre
 18 settembre
 18 novembre
+21 agosto
 19 maggio
 16 agosto
 3 dicembre
@@ -374,16 +371,22 @@ Uruguay
 9 febbraio
 24 settembre
 21 gennaio
+24 gennaio
 3 dicembre
 19 gennaio
 11 marzo
 2 marzo
 29 giugno
-27 dicembre
-7 agosto
+
+4
 
 Entrata in vigore
 
+2005 A
+2006
+2008
+2004
+2003 A
 2005 A
 2004
 2003
@@ -396,6 +399,7 @@ Entrata in vigore
 2007
 2007
 2003
+2007
 2004
 2004 A
 2008 A
@@ -413,14 +417,18 @@ Entrata in vigore
 2004
 2004 A
 2009
+2012 A
 2002
 2004
 2009 A
 2005
 2005
-2002
-2007 A
 
+18 novembre
+8 maggio
+22 febbraio
+1° marzo
+18 maggio
 16 marzo
 18 dicembre
 18 maggio
@@ -433,6 +441,7 @@ Entrata in vigore
 6 marzo
 18 marzo
 18 maggio
+21 febbraio
 19 novembre
 16 febbraio
 3 giugno
@@ -450,48 +459,81 @@ Entrata in vigore
 9 agosto
 24 marzo
 21 luglio
+24 luglio
 18 maggio
 19 luglio
 11 settembre
 2 settembre
 29 dicembre
+
+2005
+2007
+2009
+2005
+2004
+2006
+2004
+2004
+2005
+2008
+2005
+2004
+2005
+2006
+2008
+2008
+2004
+2008
+2004
+2005
+2009
+2005
+2007
+2008
+2004
+2004
+2007
+2004
+2004
+2005
+2004
+2008
+2004
+2005
+2009
+2012
+2004
+2004
+2009
+2005
+2005
+
+0.515.091.3
+
+Divieto e limitazione dell’impiego di talune armi classiche.
+Emendamento dell’art. 1 della Conv. del 10 ott.1980
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ungheria
+Uruguay
+
+27 dicembre
+7 agosto
+
+Entrata in vigore
+
+2002
+2007 A
+
 18 maggio
 7 febbraio
 
-2006
-2004
-2004
-2005
-2008
-2005
-2004
-2005
-2006
-2008
-2008
-2004
-2004
-2005
-2009
-2005
-2007
-2008
-2004
-2004
-2007
-2004
-2004
-2005
-2004
-2008
-2004
-2005
-2009
-2004
-2004
-2009
-2005
-2005
 2004
 2008
 
@@ -503,4 +545,10 @@ http://untreaty.un.org/ od ottenuti presso la Direzione del diritto internaziona
 a L’emendamento s’applica al Regno in Europa.
 *
 
-4
+5
+
+0.515.091.3
+
+6
+
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
