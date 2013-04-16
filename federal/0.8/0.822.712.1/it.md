@@ -4,8 +4,8 @@ sr: "0.822.712.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/954_999_1257"
 title: "Convenzione n. 11 del 12 novembre 1921 concernente il diritto d'associazione e di coalizione dei lavoratori agricoli"
 lang: "it"
-version: "2010-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20100521/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20100521-it-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20130417/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20130417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,21 +22,22 @@ Strumenti di ratifica depositati dalla Svizzera il 23 maggio 1940
 Entrata in vigore per la Svizzera il 23 maggio 1940
 Emendata dalle Convenzioni n. 804 e 1165
 
-(Stato 21 maggio 2010)
+(Stato 17 aprile 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
-Lavoro, ed ivi riunitasi il 25 ottobre 1921, nella sua terza sessione,
+Lavoro, ed ivi riunitasi il 25 ottobre 1921, nella sua terza sessione;
 dopo aver deciso di adottare varie proposte concernenti il diritto di associazione e di
 coalizione dei lavoratori agricoli, questione compresa nel quarto punto dell’ordine
-del giorno della sessione, e
-dopo aver deciso che le proposte assumerebbero la forma di Convenzione internazionale,
+del giorno della sessione; e
+dopo aver deciso che le proposte assumerebbero la forma di Convenzione internazionale;
 adotta la Convenzione seguente, che sarà denominata Convenzione sul diritto
 d’associazione (agricoltura), 1921, da ratificarsi dagli Stati membri dell’Organizzazione internazionale del Lavoro, conformemente alle disposizioni della Costituzione
 dell’Organizzazione internazionale del Lavoro6:
 Art. 1
 Ciascun membro dell’Organizzazione internazionale del Lavoro che ratifica la
 presente Convenzione s’impegna ad assicurare a tutte le persone occupate nell’agricoltura gli stessi diritti d’associazione e di coalizione dei lavoratori dell’industria, e
+
 RU 56 1257 e CS 14 36; FF 1939 I 749 ediz. ted. e 1939 I 761 ediz. franc.
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -50,8 +51,8 @@ In seguito allo scioglimento della Società delle Nazioni e all’emendamento de
 Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie
 alcune modificazioni alla presente Conv. allo scopo di garantire l’esercizio delle funzioni
 di cancelleria affidate al Segretario generale della Società delle Nazioni. Nel presente
-testo si è tenuto conto di queste modificazioni, introdotte dalla Conv. 9 ott. 1946
-(RS 0.822.719.0).
+testo si è tenuto conto di queste modificazioni, introdotte dalla Conv. del
+9 ott. 1946 (RS 0.822.719.0).
 3
 RU 56 1256
 4
@@ -98,24 +99,24 @@ Ciascun membro che abbia ratificato la presente Convenzione può disdirla allo
 spirare di un periodo di dieci anni dopo la data dell’entrata in vigore iniziale della
 Convenzione, mediante un atto comunicato al Direttore generale dell’Ufficio inter2
 
-Diritto d’associazione e di coalizione dei lavoratori agricoli –
-Convenzione
+Diritto d’associazione e di coalizione dei lavoratori agricoli.
+Conv.
 
 0.822.712.1
 
 nazionale del Lavoro e da questi registrato. La disdetta avrà effetto un anno dopo la
 registrazione all’Ufficio internazionale del Lavoro.
 Art. 87
-«Il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla
+Il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla
 Conferenza generale, ogni qualvolta lo reputi necessario, un rapporto sull’applicazione della presente convenzione ed esamina se occorre porre all’ordine del giorno
-della conferenza la questione della sua revisione totale o parziale.»
+della conferenza la questione della sua revisione totale o parziale.
 Art. 9
 I testi francese ed inglese della presente Convenzione fanno parimente stato.
 
 7
 
-Nuovo testo giusta l’art. 1 della conv. n. 116 del 26 giu. 1961, approvato dall’Ass. fed. il
-2 ott. 1962 e entrato in vigore per la Svizzera dal 5 nov. 1962 (RS 0.822.721.6).
+Nuovo testo giusta l’art. 1 della Conv. n. 116 del 26 giu. 1961, approvato dall’AF il 2 ott.
+1962 e entrato in vigore per la Svizzera il 5 nov. 1962 (RU 1962 1413; FF 1962 947).
 
 3
 
@@ -123,7 +124,7 @@ Nuovo testo giusta l’art. 1 della conv. n. 116 del 26 giu. 1961, approvato dal
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 21 maggio 20108
+Campo d’applicazione il 17 aprile 20138
 Stati partecipanti
 
 Ratifica
@@ -150,6 +151,7 @@ Bulgaria
 Burkina Faso
 Burundi
 Camerun
+Ceca, Repubblica
 Ciad
 Cile
 Cina
@@ -167,8 +169,6 @@ Côte d’Ivoire
 Danimarca
 Groenlandia
 Isole Faeröer
-Dominica
-Ecuador
 
 3 giugno
 19 ottobre
@@ -190,6 +190,7 @@ Ecuador
 21 novembre
 11 marzo
 7 giugno
+1° gennaio
 10 novembre
 15 settembre
 
@@ -213,6 +214,7 @@ Ecuador
 1960 S
 1963 S
 1960 S
+1993 S
 1960 S
 1925
 
@@ -236,6 +238,7 @@ Ecuador
 21 novembre
 11 marzo
 7 giugno
+1° gennaio
 10 novembre
 15 settembre
 
@@ -259,6 +262,7 @@ Ecuador
 1960
 1963
 1960
+1993
 1960
 1925
 
@@ -276,8 +280,6 @@ Ecuador
 20 giugno
 31 maggio
 28 settembre
-28 febbraio
-10 marzo
 
 1997
 1999
@@ -293,8 +295,6 @@ Ecuador
 1930
 1954
 1960
-1983 S
-1969
 
 1° luglio
 20 dicembre
@@ -310,8 +310,6 @@ Ecuador
 20 giugno
 31 maggio
 28 settembre
-28 febbraio
-10 marzo
 
 1997
 1999
@@ -327,8 +325,6 @@ Ecuador
 1930
 1954
 1960
-1983
-1969
 
 8
 
@@ -336,12 +332,13 @@ Ecuador
 
 Entrata in vigore
 
-RU 1973 1634, 1975 2484, 1982 305, 1985 285, 1987 1414, 2005 1765 e 2010 3257.
+RU 1973 1634, 1975 2484, 1982 305, 1985 285, 1987 1414, 2005 1765, 2010 3257 e
+2013 1291.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
-Diritto d’associazione e di coalizione dei lavoratori agricoli –
-Convenzione
+Diritto d’associazione e di coalizione dei lavoratori agricoli.
+Conv.
 
 0.822.712.1
 
@@ -353,6 +350,8 @@ successione (S)
 
 Entrata in vigore
 
+Dominica
+Ecuador
 Egitto
 Estonia
 Etiopia
@@ -394,9 +393,11 @@ Mali
 Malta
 Marocco
 Mauritania
-Maurizio
-Messico
 
+28 febbraio
+1983 S
+10 marzo
+1969
 3 luglio
 1954
 8 settembre 1922
@@ -469,10 +470,9 @@ Messico
 1957
 20 giugno
 1961 S
-2 dicembre 1969 S
-20 maggio
-1937
 
+28 febbraio
+10 marzo
 3 luglio
 8 settembre
 4 giugno
@@ -514,9 +514,9 @@ Messico
 4 gennaio
 20 maggio
 20 giugno
-2 dicembre
-20 maggio
 
+1983
+1969
 1954
 1922
 1963
@@ -558,8 +558,6 @@ Messico
 1965
 1957
 1961
-1969
-1937
 5
 
 0.822.712.1
@@ -572,6 +570,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Maurizio
+Messico
 Moldova
 Montenegro
 Mozambico
@@ -584,8 +584,10 @@ Nuova Zelanda
 Isole Cook
 Niue
 Paesi Bassi
-Antille olandesi
-Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -601,7 +603,6 @@ Isole Vergini britanniche
 Montserrat
 Sant’Elena
 Rep. Centrafricana
-Repubblica Ceca
 Romania
 Ruanda
 Russia
@@ -613,10 +614,9 @@ Senegal
 Serbia
 Singapore
 Siria
-Slovacchia
-Slovenia
-Spagna
 
+2 dicembre
+20 maggio
 4 aprile
 3 giugno
 6 giugno
@@ -629,6 +629,56 @@ Spagna
 26 ottobre
 26 ottobre
 20 agosto
+15 dicembre
+
+1969 S
+1937
+2003
+2006
+1977
+1923
+1934
+1961 S
+1961
+1929
+1938
+1951
+1951
+1926
+1955
+
+2 dicembre
+20 maggio
+4 aprile
+3 giugno
+6 giugno
+11 maggio
+12 aprile
+27 febbraio
+16 giugno
+11 giugno
+29 marzo
+26 ottobre
+26 ottobre
+20 agosto
+15 dicembre
+
+1969
+1937
+2003
+2006
+1977
+1924
+1934
+1961
+1961
+1929
+1938
+1951
+1951
+1926
+1955
+
 15 dicembre
 15 dicembre
 11 maggio
@@ -646,7 +696,6 @@ Spagna
 4 giugno
 5 ottobre
 27 ottobre
-1° gennaio
 10 novembre
 18 settembre
 10 agosto
@@ -658,26 +707,7 @@ Spagna
 24 novembre
 25 ottobre
 26 luglio
-1° gennaio
-29 maggio
-29 agosto
 
-6
-
-Entrata in vigore
-
-2003
-2006
-1977
-1923
-1934
-1961 S
-1961
-1929
-1938
-1951
-1951
-1926
 1955
 1955
 1923
@@ -695,7 +725,6 @@ Entrata in vigore
 1962
 1962
 1960 S
-1993 S
 1930
 1962 S
 1956
@@ -707,22 +736,7 @@ Entrata in vigore
 2000 S
 1965 S
 1960 S
-1993 S
-1992 S
-1932
 
-4 aprile
-3 giugno
-6 giugno
-11 maggio
-12 aprile
-27 febbraio
-16 giugno
-11 giugno
-29 marzo
-26 ottobre
-26 ottobre
-20 agosto
 15 dicembre
 15 dicembre
 11 maggio
@@ -740,7 +754,6 @@ Entrata in vigore
 4 giugno
 5 ottobre
 27 ottobre
-1° gennaio
 10 novembre
 18 settembre
 10 agosto
@@ -752,22 +765,7 @@ Entrata in vigore
 24 novembre
 25 ottobre
 26 luglio
-1° gennaio
-29 maggio
-29 agosto
 
-2003
-2006
-1977
-1924
-1934
-1961
-1961
-1929
-1938
-1951
-1951
-1926
 1955
 1955
 1923
@@ -785,7 +783,6 @@ Entrata in vigore
 1962
 1962
 1960
-1993
 1930
 1962
 1956
@@ -797,12 +794,13 @@ Entrata in vigore
 2000
 1965
 1960
-1993
-1992
-1932
 
-Diritto d’associazione e di coalizione dei lavoratori agricoli –
-Convenzione
+6
+
+Entrata in vigore
+
+Diritto d’associazione e di coalizione dei lavoratori agricoli.
+Conv.
 
 Stati partecipanti
 
@@ -810,6 +808,9 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Slovacchia
+Slovenia
+Spagna
 Sri Lanka
 Suriname
 Svezia
@@ -826,6 +827,9 @@ Uruguay
 Venezuela
 Zambia
 
+1° gennaio
+29 maggio
+29 agosto
 25 agosto
 15 giugno
 27 novembre
@@ -849,6 +853,9 @@ b
 
 Entrata in vigore
 
+1993 S
+1992 S
+1932
 1952
 1976 S
 1923
@@ -865,6 +872,9 @@ Entrata in vigore
 1944
 1964 S
 
+1° gennaio
+29 maggio
+29 agosto
 25 agosto
 15 giugno
 27 novembre
@@ -881,6 +891,9 @@ Entrata in vigore
 20 novembre
 2 dicembre
 
+1993
+1992
+1932
 1952
 1976
 1923
