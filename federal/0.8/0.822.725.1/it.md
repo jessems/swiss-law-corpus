@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Convenzione n. 151 del 27 giugno 1978 concernente la protezione del diritto d'associazione e le procedure di determinazione delle condizioni d'impiego nella funzione pubblica"
 lang: "it"
-version: "2010-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20100726/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20100726-it-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20130417/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20130417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 16 dicembre 19802
 Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981
 Entrata in vigore per la Svizzera il 3 marzo 1982
 
-(Stato 26 luglio 2010)
+(Stato 17 aprile 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -68,7 +68,7 @@ Avendo deciso di adottare diverse proposte relative alla libertà sindacale e al
 procedure di determinazione delle condizioni d’impiego nella funzione pubblica,
 tema che si configura come quinto punto dell’ordine del giorno della sessione;
 Avendo deciso di dare a dette proposte la forma di una convenzione internazionale,
-adotta, questo ventisette giugno 1978, la seguente convenzione, chiamata Convenzione sulle relazioni di lavoro nella funzione pubblica, 1978.
+adotta, questo ventisette giugno 1978, la seguente convenzione, chiamata Convenzione sulle relazioni di lavoro nella funzione pubblica, 1978:
 
 Parte I
 Campo d’applicazione e definizioni
@@ -236,7 +236,7 @@ delle condizioni d’impiego nella funzione pubblica
 
 0.822.725.1
 
-Campo d'applicazione il 26 luglio 20106
+Campo d’applicazione il 17 aprile 20136
 Stati partecipanti
 
 Ratifica
@@ -252,6 +252,7 @@ Belarus
 Belgio
 Belize
 Botswana
+Brasile
 Ciad
 Cile
 Cina
@@ -288,6 +289,7 @@ Portogallo
 21 maggio
 22 giugno
 22 dicembre
+15 giugno
 7 gennaio
 17 luglio
 
@@ -300,6 +302,7 @@ Portogallo
 1991
 1999
 1997
+2010
 1998
 2000
 
@@ -312,6 +315,7 @@ Portogallo
 21 maggio
 22 giugno
 22 dicembre
+15 giugno
 7 gennaio
 17 luglio
 
@@ -324,6 +328,7 @@ Portogallo
 1992
 2000
 1998
+2011
 1999
 2001
 
@@ -427,9 +432,10 @@ Portogallo
 
 Entrata in vigore
 
-RU 1982 340, 1983 620, 1985 305, 1986 1194, 1989 1423, 2005 1775 e 2010 3541.
+RU 1982 334, 1983 620, 1985 305, 1986 1194, 1989 1423, 2005 1775, 2010 3541 e 2013
+1293.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
@@ -452,6 +458,7 @@ San Marino
 São Tomé e Príncipe
 Seicelle
 Slovacchia
+Slovenia
 Spagna
 Suriname
 Svezia
@@ -470,6 +477,7 @@ Zambia
 4 maggio
 23 novembre
 22 febbraio
+20 settembre
 18 settembre
 29 settembre
 11 giugno
@@ -494,6 +502,7 @@ Entrata in vigore
 2005
 1999
 2010
+2010
 1984
 1981
 1979
@@ -512,6 +521,7 @@ Entrata in vigore
 4 maggio
 23 novembre
 22 febbraio
+20 settembre
 18 settembre
 29 settembre
 25 febbraio
@@ -529,6 +539,7 @@ Entrata in vigore
 1989
 2006
 2000
+2011
 2011
 1985
 1982
