@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convenzione del 31 ottobre 2003 delle Nazioni Unite contro la corruzione"
 lang: "it"
-version: "2012-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20120208/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20120208-it-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20130417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20130417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 20 marzo 20092
 Strumento di ratifica depositato dalla Svizzera il 24 settembre 2009
 Entrata in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 8 febbraio 2012)
+(Stato 17 aprile 2013)
 
 Preambolo
 Gli Stati Parte alla presente Convenzione,
@@ -2556,7 +2556,7 @@ governi, hanno firmato la presente Convenzione.
 
 Conv. delle Nazioni Unite contro la corruzione
 
-Campo d’applicazione l'8 febbraio 20129
+Campo d’applicazione il 17 aprile 20139
 Stati Parte
 
 Ratifica
@@ -2600,8 +2600,10 @@ Hong Kong
 Macao
 Cipro
 Colombia*
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Cook, Isole
 
 25 agosto
 2008
@@ -2663,9 +2665,13 @@ Congo (Kinshasa)
 2009
 27 ottobre
 2006
+11 ottobre
+2012
 13 luglio
 2006 A
 23 settembre 2010 A
+17 ottobre
+2011
 
 24 settembre 2008
 24 giugno
@@ -2721,14 +2727,16 @@ Congo (Kinshasa)
 25 marzo
 2009
 26 novembre 2006
+10 novembre 2012
 12 agosto
 2006
 23 ottobre
 2010
+16 novembre 2011
 
 9
 
-RU 2009 5513, 2010 87 e 2012 903.
+RU 2009 5467, 2010 87, 2012 903 e 2013 1269.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -2745,8 +2753,8 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
-Cook, Isole
 Corea (Sud)
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
@@ -2786,9 +2794,11 @@ Kazakistan*
 Kenya
 Kirghizistan
 Kuwait*
+Laos
+Lesotho
 
-17 ottobre
 27 marzo
+25 ottobre
 21 marzo
 24 aprile
 9 febbraio
@@ -2818,7 +2828,7 @@ Kuwait*
 23 maggio
 9 maggio
 19 settembre
-20 maggio
+20 aprile
 17 marzo
 9 novembre
 1° marzo
@@ -2828,13 +2838,15 @@ Kuwait*
 9 dicembre
 16 settembre
 16 febbraio
+25 settembre
+16 settembre
 
 48
 
 Entrata in vigore
 
-2011
 2008
+2012
 2007
 2005
 2007
@@ -2874,9 +2886,11 @@ Entrata in vigore
 2003
 2005
 2007
+2009
+2005
 
-16 novembre
 26 aprile
+24 novembre
 20 aprile
 14 dicembre
 11 marzo
@@ -2916,9 +2930,11 @@ Entrata in vigore
 14 dicembre
 14 dicembre
 18 marzo
+25 ottobre
+15 dicembre
 
-2011
 2008
+2012
 2007
 2005
 2007
@@ -2958,6 +2974,8 @@ Entrata in vigore
 2005
 2005
 2007
+2009
+2005
 
 0.311.56
 
@@ -2972,8 +2990,6 @@ di successione (S)
 
 Entrata in vigore
 
-Laos
-Lesotho
 Lettonia
 Libano
 Liberia
@@ -2993,11 +3009,14 @@ Marshall, Isole
 Mauritania
 Maurizio
 Messico
+Micronesia
 Moldova*
 Mongolia
 Montenegro
 Mozambico*
+Myanmar
 Namibia
+Nauru
 Nepal*
 Nicaragua
 Niger
@@ -3013,9 +3032,8 @@ Papuasia-Nuova Guinea
 Paraguay*
 Perù
 Polonia
+Portogallo
 
-25 settembre
-16 settembre
 4 gennaio
 22 aprile
 16 settembre
@@ -3035,11 +3053,14 @@ Polonia
 25 ottobre
 15 dicembre
 20 luglio
+21 marzo
 1° ottobre
 11 gennaio
 23 ottobre
 9 aprile
+20 dicembre
 3 agosto
+12 luglio
 29 marzo
 15 febbraio
 11 agosto
@@ -3047,8 +3068,6 @@ Polonia
 29 giugno
 31 ottobre
 
-2009
-2005
 2006
 2009 A
 2005 A
@@ -3068,11 +3087,14 @@ Polonia
 2006 A
 2004
 2004
+2012 A
 2007
 2006
 2006 S
 2008
+2012
 2004
+2012 A
 2011
 2006
 2008 A
@@ -3080,8 +3102,6 @@ Polonia
 2006
 2006
 
-25 ottobre
-15 dicembre
 3 febbraio
 22 maggio
 16 ottobre
@@ -3101,11 +3121,14 @@ Polonia
 24 novembre
 14 dicembre
 14 dicembre
+20 aprile
 31 ottobre
 10 febbraio
 3 giugno
 9 maggio
+19 gennaio
 14 dicembre
+11 agosto
 28 aprile
 17 marzo
 10 settembre
@@ -3113,8 +3136,6 @@ Polonia
 29 luglio
 30 novembre
 
-2009
-2005
 2006
 2009
 2005
@@ -3134,11 +3155,14 @@ Polonia
 2006
 2005
 2005
+2012
 2007
 2006
 2006
 2008
+2013
 2005
+2012
 2011
 2006
 2008
@@ -3154,6 +3178,7 @@ Polonia
 1° giugno
 16 novembre
 15 settembre
+28 settembre
 
 2010
 2007
@@ -3163,6 +3188,7 @@ Polonia
 2005
 2004
 2006
+2007
 
 10 ottobre
 30 settembre
@@ -3172,6 +3198,7 @@ Polonia
 14 dicembre
 14 dicembre
 15 ottobre
+28 ottobre
 
 2010
 2007
@@ -3181,6 +3208,7 @@ Polonia
 2005
 2005
 2006
+2007
 
 49
 
@@ -3195,7 +3223,6 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
-Portogallo
 Qatar*
 Regno Unito**
 Guernesey
@@ -3207,6 +3234,7 @@ Repubblica Dominicana
 Romania
 Ruanda
 Russia*
+Salomone, Isole
 Santa Lucia
 Sao Tomé e Principe
 Seicelle
@@ -3222,6 +3250,7 @@ Stati Uniti*
 Sudafrica*
 Svezia
 Svizzera
+Swaziland
 Tagikistan
 Tanzania
 Thailandia*
@@ -3236,8 +3265,8 @@ Uganda
 Ungheria
 Unione europea*
 Uruguay
+Uzbekistan*
 
-28 settembre
 30 gennaio
 9 febbraio
 9 novembre
@@ -3249,6 +3278,7 @@ Uruguay
 2 novembre
 4 ottobre
 9 maggio
+6 gennaio
 18 novembre
 12 aprile
 16 marzo
@@ -3264,6 +3294,7 @@ Uruguay
 22 novembre
 25 settembre
 24 settembre
+24 settembre
 25 settembre
 25 maggio
 1° marzo
@@ -3278,12 +3309,12 @@ Uruguay
 19 aprile
 12 novembre
 10 gennaio
+29 luglio
 
 50
 
 Entrata in vigore
 
-2007
 2007
 2006
 2009
@@ -3295,6 +3326,7 @@ Entrata in vigore
 2004
 2006
 2006
+2012 A
 2011 A
 2006
 2006
@@ -3310,6 +3342,7 @@ Entrata in vigore
 2004
 2007
 2009
+2012
 2006 A
 2005
 2011
@@ -3324,8 +3357,8 @@ Entrata in vigore
 2005
 2008
 2007
+2008 A
 
-28 ottobre
 1° marzo
 11 marzo
 9 novembre
@@ -3337,6 +3370,7 @@ Entrata in vigore
 14 dicembre
 3 novembre
 8 giugno
+5 febbraio
 18 dicembre
 12 maggio
 15 aprile
@@ -3352,6 +3386,7 @@ Entrata in vigore
 14 dicembre
 25 ottobre
 24 ottobre
+24 ottobre
 25 ottobre
 14 dicembre
 31 marzo
@@ -3366,8 +3401,8 @@ Entrata in vigore
 14 dicembre
 12 dicembre
 9 febbraio
+28 agosto
 
-2007
 2007
 2006
 2009
@@ -3379,6 +3414,7 @@ Entrata in vigore
 2005
 2006
 2006
+2012
 2011
 2006
 2006
@@ -3394,6 +3430,7 @@ Entrata in vigore
 2005
 2007
 2009
+2012
 2006
 2005
 2011
@@ -3408,6 +3445,7 @@ Entrata in vigore
 2005
 2008
 2007
+2008
 
 0.311.56
 
@@ -3420,7 +3458,6 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
-Uzbekistan*
 Vanuatu
 Venezuela*
 Vietnam*
@@ -3428,7 +3465,6 @@ Yemen*
 Zambia
 Zimbabwe
 
-29 luglio
 12 luglio
 2 febbraio
 19 agosto
@@ -3444,7 +3480,6 @@ b
 
 Entrata in vigore
 
-2008 A
 2011 A
 2009
 2009
@@ -3452,7 +3487,6 @@ Entrata in vigore
 2007
 2007
 
-28 agosto
 11 agosto
 4 marzo
 18 settembre
@@ -3460,7 +3494,6 @@ Entrata in vigore
 6 gennaio
 7 aprile
 
-2008
 2011
 2009
 2009
