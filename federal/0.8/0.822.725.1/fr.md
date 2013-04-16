@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Convention n<sup>o</sup> 151 du 27 juin 1978 concernant la protection du droit d'organisation et les procédures de détermination des conditions d'emploi dans la fonction publique"
 lang: "fr"
-version: "2010-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20100726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20100726-fr-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20130417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20130417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 16 décembre 19801
 Instrument de ratification déposé par la Suisse le 3 mars 1981
 Entrée en vigueur pour la Suisse le 3 mars 1982
 
-(Etat le 26 juillet 2010)
+(Etat le 17 avril 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -246,12 +246,12 @@ foi.
 
 6
 
-0.822.725.1
-
 Protection du droit d’organisation et procédures de détermination
 des conditions d’emploi dans la fonction publique
 
-Champ d’application le 26 juillet 20105
+0.822.725.1
+
+Champ d’application le 17 avril 20135
 Etats parties
 
 Ratification
@@ -267,6 +267,7 @@ Bélarus
 Belgique
 Belize
 Botswana
+Brésil
 Chili
 Chine
 Hong Kong a
@@ -294,8 +295,6 @@ Pays-Bas
 Pérou
 Pologne
 Portugal
-Royaume-Uni
-Gibraltar
 
 30 juin
 16 septembre
@@ -306,6 +305,7 @@ Gibraltar
 21 mai
 22 juin
 22 décembre
+15 juin
 17 juillet
 
 1999
@@ -317,6 +317,7 @@ Gibraltar
 1991
 1999
 1997
+2010
 2000
 
 30 juin
@@ -328,6 +329,7 @@ Gibraltar
 21 mai
 22 juin
 22 décembre
+15 juin
 17 juillet
 
 2000
@@ -339,6 +341,7 @@ Gibraltar
 1992
 2000
 1998
+2011
 2001
 
 6 juin
@@ -445,34 +448,23 @@ Gibraltar
 1983
 1982
 
-11 août
-
-1980
-
-11 août
-
-1980
-
 5
 
 Entrée en vigueur
 
-RO 1982 340, 1983 620, 1985 305, 1986 1194, 1989 1423, 2005 1775 et 2010 3541.
+RO 1982 334, 1983 620, 1985 305, 1986 1194, 1989 1423, 2005 1775, 2010 3541,
+2013 1293.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 7
 
 0.822.725.1
 
-Protection des travailleurs
-
 Etats parties
 
-Ratification
-Déclaration de
-succession (S)
-
+Royaume-Uni
+Gibraltar
 Guernesey
 Ile de Man
 Sainte-Hélène
@@ -480,6 +472,7 @@ Saint-Marin
 Sao Tomé-et-Principe
 Seychelles
 Slovaquie
+Slovénie
 Suède
 Suisse
 Suriname
@@ -487,7 +480,17 @@ Tchad
 Turquie
 Uruguay
 Zambie
+a
 
+8
+
+Protection des travailleurs
+
+Ratification
+Déclaration de
+succession (S)
+
+11 août
 12 mai
 18 février
 11 août
@@ -495,6 +498,7 @@ Zambie
 4 mai
 23 novembre
 22 février
+20 septembre
 11 juin
 3 mars
 29 septembre
@@ -503,18 +507,16 @@ Zambie
 19 juin
 19 août
 
-a
-
-8
-
 Entrée en vigueur
 
+1980
 1981
 1997
 1980
 1988
 2005
 1999
+2010
 2010
 1979
 1981
@@ -524,6 +526,7 @@ Entrée en vigueur
 1989
 1980
 
+11 août
 12 mai
 18 février
 11 août
@@ -531,6 +534,7 @@ Entrée en vigueur
 4 mai
 23 novembre
 22 février
+20 septembre
 25 février
 3 mars
 29 septembre
@@ -539,12 +543,14 @@ Entrée en vigueur
 19 juin
 19 août
 
+1980
 1981
 1997
 1980
 1989
 2006
 2000
+2011
 2011
 1981
 1982
