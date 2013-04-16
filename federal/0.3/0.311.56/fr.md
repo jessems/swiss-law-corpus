@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convention des Nations Unies du 31 octobre 2003 contre la corruption"
 lang: "fr"
-version: "2012-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20120208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20120208-fr-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20130417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20130417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 20091
 Instrument de ratification déposé par la Suisse le 24 septembre 2009
 Entrée en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 8 février 2012)
+(Etat le 17 avril 2013)
 
 Préambule
 Les Etats Parties à la présente Convention,
@@ -2559,7 +2559,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Conv. des Nations Unies contre la corruption
 
-Champ d’application le 8 février 20128
+Champ d’application le 17 avril 20138
 Etats parties
 
 Ratification
@@ -2602,9 +2602,9 @@ Hong Kong
 Macao
 Chypre
 Colombie*
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Sud)
 
 25 août
 22 novembre
@@ -2641,9 +2641,9 @@ Corée (Sud)
 13 janvier
 23 février
 27 octobre
+11 octobre
 13 juillet
 23 septembre
-27 mars
 
 8
 
@@ -2684,9 +2684,9 @@ Entrée en vigueur
 2006
 2009
 2006
+2012
 2006 A
 2010 A
-2008
 
 24 septembre
 14 décembre
@@ -2723,9 +2723,9 @@ Entrée en vigueur
 12 février
 25 mars
 26 novembre
+10 novembre
 12 août
 23 octobre
-26 avril
 
 2008
 2005
@@ -2762,11 +2762,11 @@ Entrée en vigueur
 2006
 2009
 2006
+2012
 2006
 2010
-2008
 
-RO 2009 5513, 2010 87 et 2012 903.
+RO 2009 5467, 2010 87, 2012 903, 2013 1269.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2783,7 +2783,9 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemarka
@@ -2824,10 +2826,10 @@ Jamaïque
 Jordanie
 Kazakhstan*
 Kenya
-Kirghizistan
-Koweït*
 
+27 mars
 21 mars
+25 octobre
 24 avril
 9 février
 26 décembre
@@ -2858,7 +2860,7 @@ Koweït*
 17 novembre
 9 mai
 19 septembre
-20 mai
+20 avril
 17 mars
 9 novembre
 1er mars
@@ -2868,14 +2870,14 @@ Koweït*
 24 février
 18 juin
 9 décembre
-16 septembre
-16 février
 
 48
 
 Entrée en vigueur
 
+2008
 2007
+2012
 2005
 2007
 2006
@@ -2916,10 +2918,10 @@ Entrée en vigueur
 2005
 2008 A
 2003
-2005
-2007
 
+26 avril
 20 avril
+24 novembre
 14 décembre
 11 mars
 25 janvier
@@ -2960,10 +2962,10 @@ Entrée en vigueur
 14 décembre
 17 juillet
 14 décembre
-14 décembre
-18 mars
 
+2008
 2007
+2012
 2005
 2007
 2007
@@ -3004,8 +3006,6 @@ Entrée en vigueur
 2005
 2008
 2005
-2005
-2007
 
 0.311.56
 
@@ -3018,8 +3018,8 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
-Entrée en vigueur
-
+Kirghizistan
+Koweït*
 Laos*
 Lesotho
 Lettonie
@@ -3040,11 +3040,14 @@ Maroc
 Maurice
 Mauritanie
 Mexique
+Micronésie
 Moldova*
 Mongolie
 Monténégro
 Mozambique*
+Myanmar
 Namibie
+Nauru
 Népal*
 Nicaragua
 Niger
@@ -3058,12 +3061,9 @@ Panama*
 Papouasie-Nouvelle-Guinée
 Paraguay*
 Pays-Bas** b
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-Pérou
-Philippines
-Pologne
 
+16 septembre
+16 février
 25 septembre
 16 septembre
 4 janvier
@@ -3084,11 +3084,14 @@ Pologne
 15 décembre
 25 octobre
 20 juillet
+21 mars
 1er octobre
 11 janvier
 23 octobre
 9 avril
+20 décembre
 3 août
+12 juillet
 29 mars
 15 février
 11 août
@@ -3103,6 +3106,10 @@ Pologne
 1er juin
 31 octobre
 
+Entrée en vigueur
+
+2005
+2007
 2009
 2005
 2006
@@ -3123,11 +3130,14 @@ Pologne
 2004
 2006 A
 2004
+2012 A
 2007
 2006
 2006 S
 2008
+2012
 2004
+2012 A
 2011
 2006
 2008 A
@@ -3142,6 +3152,8 @@ Pologne
 2005
 2006
 
+14 décembre
+18 mars
 25 octobre
 15 décembre
 3 février
@@ -3162,11 +3174,14 @@ Pologne
 14 décembre
 24 novembre
 14 décembre
+20 avril
 31 octobre
 10 février
 3 juin
 9 mai
+19 janvier
 14 décembre
+11 août
 28 avril
 17 mars
 10 septembre
@@ -3181,6 +3196,8 @@ Pologne
 14 décembre
 30 novembre
 
+2005
+2007
 2009
 2005
 2006
@@ -3201,11 +3218,14 @@ Pologne
 2005
 2006
 2005
+2012
 2007
 2006
 2006
 2008
+2013
 2005
+2012
 2011
 2006
 2008
@@ -3220,39 +3240,17 @@ Pologne
 2005
 2006
 
-10 octobre
-16 novembre
-8 novembre
-15 septembre
-
-2010
-2004
-2006
-2006
-
-10 octobre
-14 décembre
-8 décembre
-15 octobre
-
-2010
-2005
-2006
-2006
-
 49
 
 0.311.56
 
-Répression de certains délits
-
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration
-de succession (S)
-
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Pérou
+Philippines
+Pologne
 Portugal
 Qatar*
 République centrafricaine
@@ -3266,6 +3264,7 @@ Jersey
 Russie*
 Rwanda
 Sainte-Lucie
+Salomon, Iles
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -3277,6 +3276,7 @@ Slovénie
 Sri Lanka
 Suède
 Suisse
+Swaziland
 Tadjikistan
 Tanzanie
 Thaïlande*
@@ -3289,13 +3289,20 @@ Turquie
 Ukraine
 Union européenne*
 Uruguay
-Vanuatu
-Venezuela*
-Vietnam*
-Yémen*
-Zambie
-Zimbabwe
 
+50
+
+Répression de certains délits
+
+Ratification
+Adhésion (A)
+Déclaration
+de succession (S)
+
+10 octobre
+16 novembre
+8 novembre
+15 septembre
 28 septembre
 30 janvier
 6 octobre
@@ -3309,6 +3316,7 @@ Zimbabwe
 9 mai
 4 octobre
 18 novembre
+6 janvier
 12 avril
 16 novembre
 20 décembre
@@ -3319,6 +3327,7 @@ Zimbabwe
 1er avril
 31 mars
 25 septembre
+24 septembre
 24 septembre
 25 septembre
 25 mai
@@ -3332,17 +3341,13 @@ Zimbabwe
 2 décembre
 12 novembre
 10 janvier
-12 juillet
-2 février
-19 août
-7 novembre
-7 décembre
-8 mars
-
-50
 
 Entrée en vigueur
 
+2010
+2004
+2006
+2006
 2007
 2007
 2006
@@ -3356,6 +3361,7 @@ Entrée en vigueur
 2006
 2006
 2011 A
+2012 A
 2006
 2005
 2005
@@ -3367,6 +3373,7 @@ Entrée en vigueur
 2004
 2007
 2009
+2012
 2006 A
 2005
 2011
@@ -3379,13 +3386,11 @@ Entrée en vigueur
 2009
 2008
 2007
-2011 A
-2009
-2009
-2005
-2007
-2007
 
+10 octobre
+14 décembre
+8 décembre
+15 octobre
 28 octobre
 1er mars
 5 novembre
@@ -3399,6 +3404,7 @@ Entrée en vigueur
 8 juin
 3 novembre
 18 décembre
+5 février
 12 mai
 16 décembre
 19 janvier
@@ -3409,6 +3415,7 @@ Entrée en vigueur
 1er mai
 14 décembre
 25 octobre
+24 octobre
 24 octobre
 25 octobre
 14 décembre
@@ -3422,13 +3429,11 @@ Entrée en vigueur
 1er janvier
 12 décembre
 9 février
-11 août
-4 mars
-18 septembre
-14 décembre
-6 janvier
-7 avril
 
+2010
+2005
+2006
+2006
 2007
 2007
 2006
@@ -3442,6 +3447,7 @@ Entrée en vigueur
 2006
 2006
 2011
+2012
 2006
 2005
 2006
@@ -3453,6 +3459,7 @@ Entrée en vigueur
 2005
 2007
 2009
+2012
 2006
 2005
 2011
@@ -3465,16 +3472,31 @@ Entrée en vigueur
 2010
 2008
 2007
-2011
-2009
-2009
-2005
-2008
-2007
+
+0.311.56
 
 Conv. des Nations Unies contre la corruption
 
 Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration
+de succession (S)
+
+Vanuatu
+Venezuela*
+Vietnam*
+Yémen*
+Zambie
+Zimbabwe
+
+12 juillet
+2 février
+19 août
+7 novembre
+7 décembre
+8 mars
 
 *
 **
@@ -3482,14 +3504,28 @@ Etats parties
 a
 b
 
-Ratification
-Adhésion (A)
-Déclaration
-de succession (S)
-
-0.311.56
-
 Entrée en vigueur
+
+2011 A
+2009
+2009
+2005
+2007
+2007
+
+11 août
+4 mars
+18 septembre
+14 décembre
+6 janvier
+7 avril
+
+2011
+2009
+2009
+2005
+2008
+2007
 
 Réserves et déclarations
 (les * du champ d’application ci-dessus ne comprennent pas les déclarations des Etats
