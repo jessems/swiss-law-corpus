@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accordo internazionale del 2006 sui legni tropicali del 27 gennaio 2006 (con all.)"
 lang: "it"
-version: "2011-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20111207/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20111207-it-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20130417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20130417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 12 marzo 20072
 Ratificato dalla Svizzera con strumento depositato il 27 aprile 2007
 Entrato in vigore per la Svizzera il 7 dicembre 2011
 
-(Stato 7 dicembre 2011)
+(Stato 17 aprile 2013)
 
 Preambolo
 Le parti contraenti del presente accordo,
@@ -1652,28 +1652,25 @@ Foreste
 
 Acc. internazionale del 2006 sui legni tropicali
 
-Campo d’applicazione il 12 gennaio 2012
+Campo d’applicazione il 17 aprile 20139
 Stati partecipanti
 
 Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
-Entrata in vigore
-
 Albania
 Australia
 Austria
-Belgioa
 Benin
 Bulgaria
 Cambogia
 Camerun
-Canada
 Ceca, Repubblica
 Cinab
 Macao
 Cipro
+Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
@@ -1701,34 +1698,19 @@ Lettonia
 Liberia
 Lituania
 Lussemburgo
-Malaysia
-Mali
 
 26 ottobre
 24 settembre
 3 febbraio
-
-2011 F
-2008
-2010
-
-7 dicembre
-7 dicembre
-7 dicembre
-
-2011
-2011
-2011
-
 7 dicembre
 17 dicembre
 15 luglio
 21 agosto
-19 novembre
 17 dicembre
 14 dicembre
 14 dicembre
 9 luglio
+15 marzo
 2 dicembre
 21 luglio
 3 febbraio
@@ -1756,9 +1738,14 @@ Mali
 3 novembre
 17 dicembre
 7 luglio
-28 settembre
-25 ottobre
 
+9
+
+Entrata in vigore
+
+2011 F
+2008
+2010
 2011 F
 2009
 2009
@@ -1766,8 +1753,8 @@ Mali
 2009
 2009
 2009
-2009
 2010
+2013
 2010
 2010
 2009 F
@@ -1795,8 +1782,6 @@ Mali
 2008
 2009
 2010
-2007
-2010
 
 7 dicembre
 7 dicembre
@@ -1809,6 +1794,7 @@ Mali
 7 dicembre
 7 dicembre
 7 dicembre
+15 marzo
 7 dicembre
 7 dicembre
 7 dicembre
@@ -1848,6 +1834,7 @@ Mali
 2011
 2011
 2011
+2013
 2011
 2011
 2011
@@ -1875,6 +1862,11 @@ Mali
 2011
 2011
 2011
+
+RU 2012 551 e 2013 1301.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 31
 
 0.921.11
@@ -1887,8 +1879,11 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Malaysia
+Mali
 Malta
 Messico
+Mozambico
 Myanmar
 Norvegia
 Nuova Zelandad
@@ -1906,11 +1901,15 @@ Spagna
 Stati Uniti
 Svezia
 Svizzera
-Togo
-Unione europeaa
+Trinidad e Tobago
+Ungheria
+Unione europea*
 
+28 settembre
+25 ottobre
 18 novembre
 6 marzo
+5 novembre
 12 settembre
 3 settembre
 13 ottobre
@@ -1928,7 +1927,11 @@ Unione europeaa
 27 aprile
 28 ottobre
 27 aprile
-16 novembre
+5 novembre
+28 marzo
+28 marzo
+
+*
 
 a
 b
@@ -1940,8 +1943,11 @@ e
 
 Entrata in vigore
 
+2007
+2010
 2010 F
 2008
+2012 A
 2011
 2008
 2008
@@ -1959,52 +1965,69 @@ Entrata in vigore
 2007 F
 2008
 2007
-2009
+2012 A
+2012
+2012
 
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+5 novembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
+5 gennaio
+28 marzo
+28 marzo
+
+2011
+2011
+2011
+2011
+2012
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2012
+2012
+2012
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dichiarazione d’applicazione provvisoria dal 7 dic. 2011.
 L’Acc. non vale per Hong Kong.
 L’Acc. non vale per le isole Faeroe e per la Groenlandia.
 L’Acc. non vale per Tokelau.
 Per il Regno in Europa.
-
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
