@@ -4,8 +4,8 @@ sr: "0.822.712.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/954_999_1257"
 title: "Übereinkommen Nr. 11 vom 12. November 1921 über das Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer"
 lang: "de"
-version: "2010-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20100521/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20100521-de-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20130417/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20130417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1940
 In Kraft getreten für die Schweiz am 23. Mai 1940
 Geändert durch die Übereinkommen Nr. 804 und 1165
 
-(Stand am 21. Mai 2010)
+(Stand am 17. April 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation, die vom Verwaltungsrate des Internationalen Arbeitsamtes in Genf einberufen wurde und am
 25. Oktober 1921 zu ihrer dritten Tagung zusammengetreten ist,
@@ -117,7 +117,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers.
 genehmigt am 2. Okt. 1962, in Kraft getreten für die Schweiz am 5. Nov. 1962
-(SR 0.822.721.6).
+(AS 1962 1359; BBl 1962 I 1365).
 
 3
 
@@ -125,7 +125,7 @@ genehmigt am 2. Okt. 1962, in Kraft getreten für die Schweiz am 5. Nov. 1962
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 21. Mai 20109
+Geltungsbereich am 17. April 20139
 Vertragsstaaten
 
 Ratifikation
@@ -298,20 +298,15 @@ Finnland
 
 4
 
-AS 1973 1634, 1975 2484, 1982 305, 1985 285, 1987 1414, 2005 1765 und 2010 3257.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1973 1634, 1975 2484, 1982 305, 1985 285, 1987 1414, 2005 1765, 2010 3257 und
+2013 1291. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer
-
-0.822.712.1
 
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung (N)
-
-Inkrafttreten
 
 Frankreich
 Französisch Polynesien
@@ -356,84 +351,98 @@ Mauretanien
 Mauritius
 Mazedonien
 Mexiko
-Moldau
 
 23. März
-1929
 8. Juli
-1958
-9. Dezember 1933
-9. Dezember 1933
+9. Dezember
+9. Dezember
 8. Juli
-1958
-9. Dezember 1933
+9. Dezember
 8. Juli
-1958
 14. Oktober
-1960 N
 14. März
-1968
 9. Juli
-1979 N
 13. Juni
-1952
 14. Juni
-1988
 21. Januar
-1959 N
 8. Juni
-1966 N
 11. Mai
-1923
 1. April
-1985
 17. Juni
-1924
 21. August
-1956
-8. September 1924
+8. September
 8. Juli
-1963
 7. Juni
-1960 N
 13. Januar
-1964 N
 31. März
-1992 N
 20. Juni
-1933
 23. Oktober
-1978 N
-10. November 1960 N
-20. September 1960 N
+10. November
+20. September
 8. Oktober
-1991 N
 22. August
-1935
 31. Oktober
-1966 N
-9. September 1924
-26. September 1994
+9. September
+26. September
 16. April
-1928
-1. November 1960 N
+1. November
 22. März
-1965 N
 3. März
-1964 N
-22. September 1960 N
+22. September
 4. Januar
-1965 N
 20. Mai
-1957
 20. Juni
-1961 N
-2. Dezember 1969 N
-17. November 1991 N
+2. Dezember
+17. November
 20. Mai
+
+0.822.712.1
+
+Inkrafttreten
+
+1929
+1958
+1933
+1933
+1958
+1933
+1958
+1960 N
+1968
+1979 N
+1952
+1988
+1959 N
+1966 N
+1923
+1985
+1924
+1956
+1924
+1963
+1960 N
+1964 N
+1992 N
+1933
+1978 N
+1960 N
+1960 N
+1991 N
+1935
+1966 N
+1924
+1994
+1928
+1960 N
+1965 N
+1964 N
+1960 N
+1965 N
+1957
+1961 N
+1969 N
+1991 N
 1937
-4. April
-2003
 
 23. März
 1929
@@ -510,8 +519,7 @@ Moldau
 17. November 1991
 20. Mai
 1937
-4. April
-2003
+
 5
 
 0.822.712.1
@@ -523,8 +531,7 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Moldau
 Montenegro
 Mosambik
 Myanmar
@@ -533,8 +540,10 @@ Cook-Inseln
 Niue
 Nicaragua
 Niederlande
-Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -566,16 +575,41 @@ St. Vincent und die Grenadinen
 Suriname
 Swasiland
 Syrien
-Tadschikistan
-Tansania
-Togo
 
+4. April
+3. Juni
+6. Juni
+18. Mai
+29. März
+26. Oktober
+26. Oktober
+12. April
+20. August
+15. Dezember
+
+6
+
+Inkrafttreten
+
+2003
+2006
+1977
+1948 N
+1938
+1951
+1951
+1934
+1926
+1955
+
+4. April
+2003
 3. Juni
 2006
 6. Juni
 1977
-18. Mai
-1948 N
+1. April
+1937
 29. März
 1938
 26. Oktober
@@ -586,6 +620,8 @@ Togo
 1934
 20. August
 1926
+15. Dezember 1955
+
 15. Dezember 1955
 15. Dezember 1955
 27. Februar
@@ -641,28 +677,7 @@ Togo
 1978 N
 30. Oktober
 1961 N
-26. November 1993 N
-22. Juni
-1964 N
-7. Juni
-1960 N
 
-3. Juni
-2006
-6. Juni
-1977
-1. April
-1937
-29. März
-1938
-26. Oktober
-1951
-26. Oktober
-1951
-12. April
-1934
-20. August
-1926
 15. Dezember 1955
 15. Dezember 1955
 27. Februar
@@ -719,25 +734,17 @@ Togo
 1978
 30. Oktober
 1961
-26. November 1993
-22. Juni
-1964
-7. Juni
-1960
-
-6
 
 Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer
-
-0.822.712.1
 
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Tadschikistan
+Tansania
+Togo
 Tschad
 Tschechische Republik
 Tunesien
@@ -756,38 +763,61 @@ St. Helena
 Zentralafrikanische Republik
 Zypern
 
-10. November 1960 N
+26. November
+22. Juni
+7. Juni
+10. November
 1. Januar
-1993 N
 15. Mai
-1957
 29. März
-1961
 4. Juni
-1963 N
-14. September 1956
+14. September
 6. Juni
-1933
-20. November 1944
+20. November
 6. August
-1923
 4. Juni
-1962
 5. Oktober
-1962
 4. Juni
-1962
 4. Juni
-1962
 4. Juni
-1962
 5. Oktober
-1962
 27. Oktober
-1960 N
 8. Oktober
+
+a
+
+b
+
+0.822.712.1
+
+Inkrafttreten
+
+1993 N
+1964 N
+1960 N
+1960 N
+1993 N
+1957
+1961
+1963 N
+1956
+1933
+1944
+1923
+1962
+1962
+1962
+1962
+1962
+1962
+1960 N
 1965
 
+26. November 1993
+22. Juni
+1964
+7. Juni
+1960
 10. November 1960
 1. Januar
 1993
@@ -819,10 +849,6 @@ Zypern
 1960
 8. Oktober
 1965
-
-a
-
-b
 
 Auf Grund einer Erklärung der Volksrepublik China vom 6. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong

@@ -4,8 +4,8 @@ sr: "0.822.712.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/954_999_1257"
 title: "Convention n<sup>o</sup> 11 du 12 novembre 1921 concernant les droits d'association et de coalition des travailleurs agricoles"
 lang: "fr"
-version: "2010-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20100521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20100521-fr-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20130417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20130417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Instrument de ratification déposé par la Suisse le 23 mai 1940
 Entrée en vigueur pour la Suisse le 23 mai 1940
 Amendée par les Conventions nos 803 et 1164
 
-(Etat le 21 mai 2010)
+(Etat le 17 avril 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -108,7 +108,8 @@ Les textes français et anglais de la présente convention feront foi l’un et 
 6
 
 Nouvelle teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par l’ass. féd.
-le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.822.721.6).
+le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RO 1962 1404;
+FF 1962 I 1412).
 
 3
 
@@ -116,7 +117,7 @@ le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.822.721.
 
 Protection des travailleurs
 
-Champ d’application le 21 mai 20107
+Champ d’application le 17 avril 20137
 Etats parties
 
 Ratification
@@ -161,7 +162,6 @@ Danemark
 Groenland
 Iles Féroé
 Djibouti
-Dominique
 
 3 juin
 19 octobre
@@ -201,7 +201,6 @@ Dominique
 31 mai
 28 septembre
 3 août
-28 février
 
 7
 
@@ -247,7 +246,6 @@ Entrée en vigueur
 1954
 1960
 1978 S
-1983 S
 
 3 juin
 19 octobre
@@ -287,7 +285,6 @@ Entrée en vigueur
 31 mai
 28 septembre
 3 août
-28 février
 
 1957
 1962
@@ -327,11 +324,11 @@ Entrée en vigueur
 1954
 1960
 1978
-1983
 
-RO 1973 1634, 1975 2484, 1982 305, 1985 285, 1987 1414, 2005 1765 et 2010 3257.
+RO 1973 1634, 1975 2484, 1982 305, 1985 285, 1987 1414, 2005 1765, 2010 3257,
+2013 1291.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Droits d’association et de coalition des travailleurs agricoles
 
@@ -341,6 +338,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Dominique
 Egypte
 Equateur
 Espagne
@@ -384,8 +382,8 @@ Maroc
 Maurice
 Mauritanie
 Mexique
-Moldova
 
+28 février
 3 juillet
 10 mars
 29 août
@@ -429,12 +427,12 @@ Moldova
 2 décembre
 20 juin
 20 mai
-4 avril
 
 0.822.712.1
 
 Entrée en vigueur
 
+1983 S
 1954
 1969
 1932
@@ -478,8 +476,8 @@ Entrée en vigueur
 1969 S
 1961 S
 1937
-2003
 
+28 février
 3 juillet
 10 mars
 29 août
@@ -523,8 +521,8 @@ Entrée en vigueur
 2 décembre
 20 juin
 20 mai
-4 avril
 
+1983
 1954
 1969
 1932
@@ -568,7 +566,6 @@ Entrée en vigueur
 1969
 1961
 1937
-2003
 5
 
 0.822.712.1
@@ -581,6 +578,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Moldova
 Monténégro
 Mozambique
 Myanmar
@@ -597,8 +595,10 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
-Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Pologne
 Portugal
@@ -622,10 +622,8 @@ Serbie
 Seychelles
 Singapour
 Slovaquie
-Slovénie
-Sri Lanka
-Suède
 
+4 avril
 3 juin
 6 juin
 11 mai
@@ -642,6 +640,65 @@ Suède
 1er mai
 16 mai
 20 août
+15 décembre
+
+2003
+2006
+1977
+1923
+1934
+1961 S
+1961
+1929
+1938
+1951
+1951
+1963 S
+1923
+1970
+1976 S
+1968
+1926
+1955
+
+4 avril
+3 juin
+6 juin
+11 mai
+12 avril
+27 février
+16 juin
+11 juin
+29 mars
+26 octobre
+26 octobre
+4 juin
+11 mai
+19 juin
+1er mai
+16 mai
+20 août
+15 décembre
+
+2003
+2006
+1977
+1923
+1934
+1961
+1961
+1929
+1938
+1951
+1951
+1963
+1923
+1970
+1976
+1968
+1926
+1955
+
 15 décembre
 15 décembre
 8 novembre
@@ -667,30 +724,7 @@ Suède
 6 février
 25 octobre
 1er janvier
-29 mai
-25 août
-27 novembre
 
-6
-
-Entrée en vigueur
-
-2006
-1977
-1923
-1934
-1961 S
-1961
-1929
-1938
-1951
-1951
-1963 S
-1923
-1970
-1976 S
-1968
-1926
 1955
 1955
 1945
@@ -716,26 +750,7 @@ Entrée en vigueur
 1978 S
 1965 S
 1993 S
-1992 S
-1952
-1923
 
-3 juin
-6 juin
-11 mai
-12 avril
-27 février
-16 juin
-11 juin
-29 mars
-26 octobre
-26 octobre
-4 juin
-11 mai
-19 juin
-1er mai
-16 mai
-20 août
 15 décembre
 15 décembre
 8 novembre
@@ -761,26 +776,7 @@ Entrée en vigueur
 6 février
 25 octobre
 1er janvier
-29 mai
-25 août
-27 novembre
 
-2006
-1977
-1923
-1934
-1961
-1961
-1929
-1938
-1951
-1951
-1963
-1923
-1970
-1976
-1968
-1926
 1955
 1955
 1945
@@ -806,9 +802,10 @@ Entrée en vigueur
 1978
 1965
 1993
-1992
-1952
-1923
+
+6
+
+Entrée en vigueur
 
 Droits d’association et de coalition des travailleurs agricoles
 
@@ -818,6 +815,9 @@ Ratification
 Déclaration de
 succession (S)
 
+Slovénie
+Sri Lanka
+Suède
 Suisse
 Suriname
 Swaziland
@@ -833,6 +833,9 @@ Uruguay
 Venezuela
 Zambie
 
+29 mai
+25 août
+27 novembre
 23 mai
 15 juin
 26 avril
@@ -856,6 +859,9 @@ b
 
 Entrée en vigueur
 
+1992 S
+1952
+1923
 1940
 1976 S
 1978 S
@@ -871,6 +877,9 @@ Entrée en vigueur
 1944
 1964 S
 
+29 mai
+25 août
+27 novembre
 23 mai
 15 juin
 26 avril
@@ -886,6 +895,9 @@ Entrée en vigueur
 20 novembre
 2 décembre
 
+1992
+1952
+1923
 1940
 1976
 1978
