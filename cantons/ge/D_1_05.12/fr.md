@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.12"
 title: "Règlement sur le contentieux pécuniaire de l'administration cantonale"
 lang: "fr"
-version: "2010-12-09"
-source: "https://www.lexfind.ch/tolv/179836/fr"
+version: "2013-04-17"
+source: "https://www.lexfind.ch/tolv/179837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31866"
 format: "pdf"
 ---
@@ -118,8 +118,11 @@ du marché.
 comme suit, sous réserve de l'article 71C de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, relatif aux compétences du Conseil d'Etat et de la
 commission des finances du Grand Conseil :
 a) la direction générale des finances de l'Etat doit avaliser les décisions du responsable du service du contentieux pour conclure de nouvelles conventions de paiement ou
-modifier des conventions existantes. Dans tous les cas, la durée de la nouvelle convention n'excédera pas 5 ans. La commission des finances du Grand Conseil en est informée;
-b) les autres décisions sont du ressort du responsable du service du contentieux.
+modifier des conventions existantes. En règle générale, la durée des nouvelles conventions ne peut pas excéder 5 ans. La commission des finances du Grand Conseil en est
+informée; (1)
+b) le Conseil d'Etat doit avaliser les nouvelles conventions prévues à la lettre a lorsque leur durée dépasse 5 ans; celle-ci ne peut pas excéder 10 ans. La commission des
+finances du Grand Conseil en est informée;(1)
+c) les autres décisions sont du ressort du responsable du service du contentieux. (1)
 Art. 10 Directives
 En application de l'article 71, lettre a, de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, le département des finances édicte des directives à
 caractère obligatoire, applicables aux services émetteurs, portant notamment sur :
@@ -137,10 +140,17 @@ D 1 05.12
 
 R sur le contentieux pécuniaire de l'administration cantonale
 
-Modification : néant
-
 Date d'adoption
-01.12.2010
 
 Entrée en vigueur
+
+01.12.2010
+
 09.12.2010
+
+10.04.2013
+
+17.04.2013
+
+Modifications :
+1. n. : (d. : 9/2b >> 9/2c) 9/2b; n.t. : 9/2a
