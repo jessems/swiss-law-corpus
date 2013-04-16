@@ -4,8 +4,8 @@ sr: "0.822.725.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/334_334_334"
 title: "Übereinkommen Nr. 151 vom 27. Juni 1978 über den Schutz des Vereinigungsrechtes und über Verfahren zur Festsetzung der Beschäftigungsbedingungen im öffentlichen Dienst"
 lang: "de"
-version: "2010-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20100726/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20100726-de-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/334_334_334/20130417/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-334_334_334-20130417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 19802
 Schweizerische Ratifikationsurkunde hinterlegt am 3. März 1981
 In Kraft getreten für die Schweiz am 3. März 1982
 
-(Stand am 26. Juli 2010)
+(Stand am 17. April 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -258,7 +258,7 @@ SR 0.120
 Schutz des Vereinigungsrechtes und über Verfahren zur Festsetzung
 der Beschäftigungsbedingungen im öffentlichen Dienst
 
-Geltungsbereich am 26. Juli 20106
+Geltungsbereich am 17. April 20136
 Vertragsstaaten
 
 Ratifikation
@@ -275,6 +275,7 @@ Belarus
 Belgien
 Belize
 Botsuana
+Brasilien
 Chile
 China
 Hongkonga
@@ -303,7 +304,6 @@ Sambia
 San Marino
 São Tomé und Príncipe
 Schweden
-Schweiz
 
 30. Juni
 1999
@@ -320,6 +320,8 @@ Schweiz
 22. Juni
 1999
 22. Dezember 1997
+15. Juni
+2010
 17. Juli
 2000
 
@@ -338,6 +340,8 @@ Schweiz
 22. Juni
 2000
 22. Dezember 1998
+15. Juni
+2011
 17. Juli
 2001
 
@@ -389,8 +393,6 @@ Schweiz
 2005
 11. Juni
 1979
-3. März
-1981
 
 1. Juli
 1997
@@ -440,14 +442,11 @@ Schweiz
 2006
 25. Februar
 1981
-3. März
-1982
 
 6
 
-AS 1982 340, 1983 620, 1985 305, 1986 1194, 1989 1423, 2005 1775 und 2010 3541.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1982 340, 1983 620, 1985 305, 1986 1194, 1989 1423, 2005 1775, 2010 3541 und
+2013 1293. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -462,8 +461,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Schweiz
 Seychellen
 Slowakei
+Slowenien
 Spanien
 Suriname
 Tschad
@@ -477,9 +478,12 @@ Insel Man
 St. Helena
 Zypern
 
+3. März
+1981
 23. November 1999
 22. Februar
 2010
+20. September 2010
 18. September 1984
 29. September 1981
 7. Januar
@@ -503,9 +507,12 @@ Zypern
 6. Juli
 1981
 
+3. März
+1982
 23. November 2000
 22. Februar
 2011
+20. September 2011
 18. September 1985
 29. September 1982
 7. Januar
