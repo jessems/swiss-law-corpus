@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Convention n<sup>o</sup> 159 du 20 juin 1983 concernant la réadaptation professionnelle et l'emploi des personnes handicapées"
 lang: "fr"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20100826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20100826-fr-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20130417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20130417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 21 mars 19851
 Instrument de ratification déposé par la Suisse le 20 juin 1985
 Entrée en vigueur pour la Suisse le 20 juin 1986
 
-(Etat le 26 août 2010)
+(Etat le 17 avril 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -207,7 +207,7 @@ RS 0.120
 
 Protection des travailleurs
 
-Champ d’application le 26 août 20103
+Champ d’application le 17 avril 20133
 Etats parties
 
 Ratification
@@ -249,9 +249,6 @@ Hongrie
 Irlande
 Islande
 Italie
-Japon
-Jordanie
-Kirghizistan
 
 7 avril
 14 novembre
@@ -288,9 +285,6 @@ Kirghizistan
 6 juin
 22 juin
 7 juin
-12 juin
-13 mai
-31 mars
 
 3
 
@@ -333,9 +327,6 @@ Entrée en vigueur
 1986
 1990
 2000
-1992
-2003
-1992 S
 
 7 avril
 14 novembre
@@ -372,9 +363,6 @@ Entrée en vigueur
 6 juin
 22 juin
 7 juin
-12 juin
-13 mai
-31 mars
 
 2011
 1990
@@ -411,14 +399,11 @@ Entrée en vigueur
 1987
 1991
 2001
-1993
-2004
-1992
 
-RO 1986 972, 1987 1460, 1989 1424, 1990 1608, 1992 725, 2002 2757, 2005 4449 et
-2010 4233.
+RO 1986 972, 1987 1460, 1989 1424, 1990 1608, 1992 725, 2002 2757, 2005 4449,
+2010 4233, 2013 1295.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Réadaptation professionnelle et emploi des personnes handicapées
 
@@ -428,6 +413,9 @@ Ratification
 Déclaration de
 succession (S)
 
+Japon
+Jordanie
+Kirghizistan
 Koweït
 Liban
 Lituanie
@@ -441,6 +429,7 @@ Maurice
 Mexique
 Mongolie
 Monténégro
+Nigéria
 Norvège
 Ouganda
 Pakistan
@@ -465,13 +454,10 @@ Tadjikistan
 Thaïlande
 Trinité-et-Tobago
 Tunisie
-Turquie
-Ukraine
-Uruguay
-Yémen
-Zambie
-Zimbabwe
 
+12 juin
+13 mai
+31 mars
 26 juin
 23 février
 26 septembre
@@ -485,6 +471,7 @@ Zimbabwe
 5 avril
 3 février
 3 juin
+26 août
 13 août
 27 mars
 25 octobre
@@ -509,17 +496,14 @@ Zimbabwe
 11 octobre
 3 juin
 5 septembre
-26 juin
-15 mai
-13 janvier
-18 novembre
-5 janvier
-27 août
 
 0.822.725.9
 
 Entrée en vigueur
 
+1992
+2003
+1992 S
 1998
 2000
 1994
@@ -533,6 +517,7 @@ Entrée en vigueur
 2001
 1998
 2006 S
+2010
 1984
 1990
 1994
@@ -557,13 +542,10 @@ Entrée en vigueur
 2007
 1999
 1989
-2000
-2003
-1988
-1991
-1989
-1998
 
+12 juin
+13 mai
+31 mars
 26 juin
 23 février
 26 septembre
@@ -577,6 +559,7 @@ Entrée en vigueur
 5 avril
 3 février
 3 juin
+26 août
 13 août
 27 mars
 25 octobre
@@ -601,13 +584,10 @@ Entrée en vigueur
 11 octobre
 3 juin
 5 septembre
-26 juin
-15 mai
-13 janvier
-18 novembre
-5 janvier
-27 août
 
+1993
+2004
+1992
 1999
 2001
 1995
@@ -621,6 +601,7 @@ Entrée en vigueur
 2002
 1999
 2006
+2011
 1985
 1991
 1995
@@ -645,17 +626,54 @@ Entrée en vigueur
 2008
 2000
 1990
+
+7
+
+0.822.725.9
+
+Protection des travailleurs
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Turquie
+Ukraine
+Uruguay
+Yémen
+Zambie
+Zimbabwe
+
+26 juin
+15 mai
+13 janvier
+18 novembre
+5 janvier
+27 août
+
+8
+
+Entrée en vigueur
+
+2000
+2003
+1988
+1991
+1989
+1998
+
+26 juin
+15 mai
+13 janvier
+18 novembre
+5 janvier
+27 août
+
 2001
 2004
 1989
 1992
 1990
 1999
-
-7
-
-0.822.725.9
-
-8
-
-Protection des travailleurs
