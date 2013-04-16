@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accord international de 2006 sur les bois tropicaux, du 27 janvier 2006 (avec annexes)"
 lang: "fr"
-version: "2011-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20111207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20111207-fr-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20130417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20130417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 12 mars 20071
 Instrument de ratification suisse déposé le 27 avril 2007
 Entré en vigueur pour la Suisse le 7 décembre 2011
 
-(Etat le 7 décembre 2011)
+(Etat le 17 avril 2013)
 
 Préambule
 Les Parties au présent Accord,
@@ -1704,7 +1704,7 @@ Suisse*
 
 Membre de l’Accord international de 1994 sur les bois tropicaux
 
-Champ d’application le 12 janvier 2012
+Champ d’application le 17 avril 20138
 Etats parties
 
 Ratification
@@ -1717,16 +1717,15 @@ Entrée en vigueur
 Albanie
 Allemagne
 Australie
-Autriche
 Belgiquea
 Bulgarie
 Bénin
 Cambodge
 Cameroun
-Canada
 Chineb
 Macao
 Chypre
+Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
@@ -1745,21 +1744,19 @@ Grèce
 Guatemala
 Guyana
 Honduras
-Inde
 
 26 octobre
 17 décembre
 24 septembre
-3 février
 25 avril
 17 décembre
 7 décembre
 15 juillet
 21 août
-19 novembre
 14 décembre
 14 décembre
 9 juillet
+15 mars
 2 décembre
 21 juillet
 3 février
@@ -1778,9 +1775,7 @@ Inde
 3 février
 2 décembre
 14 novembre
-25 juillet
 
-7 décembre
 7 décembre
 7 décembre
 7 décembre
@@ -1792,8 +1787,7 @@ Inde
 7 décembre
 7 décembre
 7 décembre
-7 décembre
-7 décembre
+15 mars
 7 décembre
 7 décembre
 7 décembre
@@ -1813,12 +1807,15 @@ Inde
 7 décembre
 7 décembre
 
+8
+
 30
+
+RO 2012 551, 2013 1301.
 
 2011 Si
 2009
 2008
-2010
 2008 Si
 2009
 2011 Si
@@ -1826,8 +1823,8 @@ Inde
 2009
 2009
 2009
-2009
 2010
+2013
 2010
 2010
 2009 Si
@@ -1846,9 +1843,7 @@ Inde
 2011
 2008 Si
 2011
-2008
 
-2011
 2011
 2011
 2011
@@ -1860,8 +1855,7 @@ Inde
 2011
 2011
 2011
-2011
-2011
+2013
 2011
 2011
 2011
@@ -1894,6 +1888,8 @@ réserve de ratification
 
 Entrée en vigueur
 
+Hongrie
+Inde
 Indonésie
 Irlande
 Italie
@@ -1906,6 +1902,7 @@ Malaisie
 Mali
 Malte
 Mexique
+Mozambique
 Myanmar
 Norvège
 Nouvelle-Zélanded
@@ -1923,9 +1920,11 @@ Slovaquie
 Slovénie
 Suisse
 Suède
-Togo
-Union européennea
+Trinité-et-Tobago
+Union européenne*
 
+28 mars
+25 juillet
 31 mars
 17 décembre
 23 septembre
@@ -1938,6 +1937,7 @@ Union européennea
 25 octobre
 18 novembre
 6 mars
+5 novembre
 12 septembre
 3 septembre
 13 octobre
@@ -1955,9 +1955,24 @@ Union européennea
 17 décembre
 27 avril
 28 octobre
-16 novembre
-2 novembre
+5 novembre
+28 mars
 
+28 mars
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+5 novembre
 7 décembre
 7 décembre
 7 décembre
@@ -1975,20 +1990,8 @@ Union européennea
 7 décembre
 7 décembre
 7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-1er janvier
+5 janvier
+28 mars
 
 a
 b
@@ -1996,6 +1999,8 @@ c
 d
 e
 
+2012
+2008
 2009
 2009
 2009
@@ -2008,6 +2013,7 @@ e
 2010
 2010 Si
 2008
+2012 A
 2011
 2008
 2008
@@ -2025,9 +2031,24 @@ e
 2009
 2007
 2008
-2009
-2007 Si
+2012 A
+2012
 
+2012
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2012
 2011
 2011
 2011
@@ -2045,20 +2066,8 @@ e
 2011
 2011
 2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-1000
+2012
+2012
 
 Déclaration d’application provisoire à partir du 7 décembre 2011.
 L’accord ne s’applique pas à Hong Kong.

@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Internationales Tropenholz-Übereinkommen von 2006 vom 27. Januar 2006 (mit Anlagen)"
 lang: "de"
-version: "2011-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20111207/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20111207-de-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20130417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20130417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 12. März 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 27. April 2007
 Für die Schweiz in Kraft getreten am 7. Dezember 2011
 
-(Stand am 7. Dezember 2011)
+(Stand am 17. April 2013)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens,
@@ -1618,7 +1618,7 @@ Mitglieder des Internationalen Tropenholz-Übereinkommens von 1994
 
 Forstwesen
 
-Geltungsbereich am 12. Januar 201210
+Geltungsbereich am 17. April 201310
 Vertragsstaaten
 
 Ratifikation
@@ -1639,7 +1639,7 @@ Deutschland
 Dänemarkc
 Ecuador
 Estland
-Europäische Uniona
+Europäische Union*
 Fidschi
 Finnland
 Frankreich
@@ -1656,7 +1656,7 @@ Italien
 Japan
 Kambodscha
 Kamerun
-Kanada
+Kolumbien*
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
@@ -1664,6 +1664,8 @@ Lettland
 Liberia
 Litauen
 Luxemburg
+Malaysia
+Mali
 
 26. Oktober
 2011 U
@@ -1683,17 +1685,8 @@ Luxemburg
 5. November 2008
 9. August
 2011
-
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-
+28. März
+2012
 23. April
 2010
 17. Dezember 2009
@@ -1720,7 +1713,8 @@ Luxemburg
 2009
 21. August
 2009
-19. November 2009
+15. März
+2013
 2. Dezember 2010
 21. Juli
 2010
@@ -1730,6 +1724,9 @@ Luxemburg
 3. November 2008
 17. Dezember 2009
 7. Juli
+2010
+28. September 2007
+25. Oktober
 2010
 
 7. Dezember 2011
@@ -1741,12 +1738,26 @@ Luxemburg
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
+28. März
+2012
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+15. März
+2013
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
@@ -1761,8 +1772,8 @@ Luxemburg
 
 32
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2012 551 und 2013 1301. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.921.11
 
@@ -1776,15 +1787,13 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Malaysia
-Mali
 Malta
+Mosambik
 Mexiko
 Myanmar
 Neuseelandd
 Niederlandee
 Norwegen
-Österreich
 Panama
 Papua-Neuguinea
 Peru
@@ -1797,16 +1806,15 @@ Schweiz
 Slowakei
 Slowenien
 Spanien
-Togo
+Trinidad und Tobago
 Tschechische Republik
+Ungarn
 Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
-28. September 2007
-25. Oktober
-2010
 18. November 2010 U
+5. November 2012 B
 6. März
 2008
 12. September 2011
@@ -1814,8 +1822,6 @@ Zypern
 2008
 30. September 2009
 3. September 2008
-3. Februar
-2010
 14. Februar
 2008
 16. Dezember 2010
@@ -1833,8 +1839,10 @@ Zypern
 17. Dezember 2009
 17. Dezember 2009
 17. Dezember 2009
-16. November 2009
+5. November 2012 B
 17. Dezember 2009
+28. März
+2012
 27. April
 2007 U
 5. März
@@ -1843,6 +1851,7 @@ Zypern
 2010
 
 7. Dezember 2011
+5. November 2012
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
@@ -1860,14 +1869,16 @@ Zypern
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
+5. Januar
+2012
+7. Dezember 2011
+28. März
+2012
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
+
+*
 
 a
 b
@@ -1875,6 +1886,10 @@ c
 d
 e
 
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Erklärung über die vorläufige Anwendung ab dem 7. Dezember 2011.
 Das Übereinkommen gilt nicht für Hong Kong.
 Das Übereinkommen gilt nicht für die Färöer und Grönland.
