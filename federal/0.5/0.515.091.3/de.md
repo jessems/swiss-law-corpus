@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Änderung vom 21. Dezember 2001 von Artikel 1 des Übereinkommens vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können"
 lang: "de"
-version: "2009-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20090714/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20090714-de-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20130417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20130417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. Januar 2004
 In Kraft getreten für die Schweiz am 19. Juli 2004
 
-(Stand am 14. Juli 2009)
+(Stand am 17. April 2013)
 
 Die Vertragsstaaten des Übereinkommens haben an der zweiten Überprüfungskonferenz, welche vom 11. bis 21. Dezember 2001 statt fand, entschieden, den Artikel 1
 des Übereinkommens3 wie folgt zu ändern, um seinen Anwendungsbereich auf nicht
@@ -87,7 +87,7 @@ Zusatzprotokolle, die hinsichtlich ihres Anwendungsbereichs die Absätze 2–6 �
 Verbot oder Beschränkung des Einsatzes bestimmter
 konventioneller Waffen. Änderung von Art. 1 des Übereink.
 
-Geltungsbereich am 14. Juli 20096
+Geltungsbereich am 17. April 20136
 Vertragsstaaten
 
 Ratifikation
@@ -101,6 +101,7 @@ Australien
 Belarus
 Belgien
 Bosnien und Herzegowina
+Brasilien
 Bulgarien
 Burkina Faso
 Chile
@@ -110,6 +111,7 @@ Macau
 Costa Rica
 Dänemark
 Deutschland
+Dominikanische Republik
 Ecuador
 El Salvador
 Estland
@@ -126,14 +128,6 @@ Island
 Italien
 Jamaika
 Japan
-Kanada
-Kolumbien
-Korea (Süd-)
-Kroatien
-Kuba
-Lettland
-Liberia
-Liechtenstein
 
 12. Mai
 2006 B
@@ -146,6 +140,7 @@ Liechtenstein
 2004
 17. März
 2008 B
+30. November 2010 B
 28. Februar
 2003
 26. November 2003 B
@@ -161,6 +156,8 @@ Liechtenstein
 15. September 2004
 26. Januar
 2005
+21. Juni
+2010 B
 10. März
 2009
 13. September 2007 B
@@ -186,21 +183,6 @@ Liechtenstein
 25. September 2008 B
 10. Juli
 2003
-22. Juli
-2002
-20. Mai
-2009 B
-13. Februar
-2003
-27. Mai
-2003
-17. Oktober
-2007
-23. April
-2003 B
-16. September 2005 B
-18. Juni
-2004
 
 12. November 2006
 25. August
@@ -211,6 +193,8 @@ Liechtenstein
 12. August
 2004
 17. September 2008
+30. Mai
+2011
 18. Mai
 2004
 26. Mai
@@ -228,6 +212,7 @@ Liechtenstein
 2005
 26. Juli
 2005
+21. Dezember 2010
 10. September 2009
 13. März
 2008
@@ -256,25 +241,12 @@ Liechtenstein
 2009
 18. Mai
 2004
-18. Mai
-2004
-20. November 2009
-18. Mai
-2004
-18. Mai
-2004
-17. April
-2008
-18. Mai
-2004
-16. März
-2006
-18. Dezember 2004
 
 6
 
+AS 2004 3953, 2006 815, 2007 3753, 2008 663, 2009 3879 und 2013 1273.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 3
 
@@ -289,6 +261,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kanada
+Kolumbien
+Korea (Süd-)
+Kroatien
+Kuba
+Lettland
+Liberia
+Liechtenstein
 Litauen
 Luxemburg
 Malta
@@ -296,6 +276,7 @@ Mazedonien
 Mexiko*
 Moldau
 Montenegro
+Neuseeland
 Nicaragua
 Niederlandea
 Niger
@@ -316,15 +297,29 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+Südafrika
 Tschechische Republik
 Tunesien
 Türkei
 Ukraine
 Ungarn
 Uruguay
-Vereinigtes Königreich
-Vereinigte Staaten
 
+22. Juli
+2002
+20. Mai
+2009 B
+13. Februar
+2003
+27. Mai
+2003
+17. Oktober
+2007
+23. April
+2003 B
+16. September 2005 B
+18. Juni
+2004
 12. Mai
 2003
 13. Juni
@@ -338,6 +333,8 @@ Vereinigte Staaten
 2005 B
 23. Oktober
 2006 N
+21. August
+2007
 6. September 2007
 19. Mai
 2004
@@ -368,6 +365,8 @@ Vereinigte Staaten
 9. Februar
 2004
 24. September 2004 B
+24. Januar
+2012 B
 6. Juni
 2006
 11. März
@@ -379,11 +378,21 @@ Vereinigte Staaten
 27. Dezember 2002
 7. August
 2007 B
-25. Juli
-2002
-21. Januar
-2009
 
+18. Mai
+2004
+20. November 2009
+18. Mai
+2004
+18. Mai
+2004
+17. April
+2008
+18. Mai
+2004
+16. März
+2006
+18. Dezember 2004
 18. Mai
 2004
 13. Dezember 2005
@@ -397,6 +406,8 @@ Vereinigte Staaten
 2005
 3. Juni
 2006
+21. Februar
+2008
 6. März
 2008
 19. November 2004
@@ -436,6 +447,8 @@ Vereinigte Staaten
 2004
 24. März
 2005
+24. Juli
+2012
 6. Dezember 2006
 11. September 2009
 2. September 2005
@@ -444,19 +457,50 @@ Vereinigte Staaten
 2004
 7. Februar
 2008
-18. Mai
-2004
-21. Juli
-2009
+
+4
+
+0.515.091.3
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Änderung von Art. 1 des Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigtes Königreich
+Vereinigte Staaten
+
+25. Juli
+21. Januar
 
 *
 
 a
 
-4
+Inkrafttreten
+
+2002
+2009
+
+18. Mai
+21. Juli
+
+2004
+2009
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
+
+5
+
+0.515.091.3
+
+6
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität

@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Amendement du 21 décembre 2001 de l'article 1 de la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2009-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20090714/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20090714-fr-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20130417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20130417-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,9 +23,9 @@ Approuvé par l’Assemblée fédérale le 15 décembre 20031
 Instrument de ratification déposé par la Suisse le 19 janvier 2004
 Entré en vigueur pour la Suisse le 19 juillet 2004
 
-(Etat le 14
+(Etat le 17
 
-juillet 2009)
+avril 2013)
 
 A leur deuxième Conférence d’examen, tenue du 11 au 21 décembre 2001, les Etats
 parties à la convention ont décidé de modifier comme suit l’art. 1 de la convention2,
@@ -79,14 +79,13 @@ Interdiction ou limitation de l'emploi de certaines armes classiques Amendement 
 
 0.515.091.3
 
-Champ d’application le 14 juillet 20095
+Champ d’application le 17 avril 20135
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Afrique du Sud
 Albanie
 Allemagne
 Argentine
@@ -95,6 +94,7 @@ Autriche
 Bélarus
 Belgique
 Bosnie et Herzégovine
+Brésil
 Bulgarie
 Burkina Faso
 Canada
@@ -120,80 +120,84 @@ Grèce
 Guatemala
 Guinée-Bissau
 Hongrie
-Inde
-Irlande
-Islande
-Italie
-Jamaïque
-Japon
 
+24 janvier
 12 mai
-2006 A
 26 janvier
-2005
 25 février
-2004 A
-3 décembre 2002
-25 septembre 2003
+3 décembre
+25 septembre
 27 mars
-2008
 12 février
-2004
 17 mars
-2008 A
+30 novembre
 28 février
-2003
-26 novembre 2003 A
+26 novembre
 22 juillet
-2002
-27 septembre 2007
+27 septembre
 11 août
-2003
 11 août
-2003
 11 août
-2003
 20 mai
-2009 A
 13 février
-2003
 3 juin
-2009
 27 mai
-2003
 17 octobre
-2007
-15 septembre 2004
-13 septembre 2007 A
+15 septembre
+13 septembre
 10 mars
-2009
 9 février
-2004
 12 mai
-2003
 21 janvier
-2009
 22 juin
-2004
-10 décembre 2002
+10 décembre
 8 juin
-2009 A
-26 novembre 2004
+26 novembre
 13 février
-2009 A
 6 août
-2008 A
-27 décembre 2002
-18 mai
-2005 A
-8 novembre 2006
-22 août
-2008
-1er septembre 2004
-25 septembre 2008 A
-10 juillet
-2003
+27 décembre
 
+5
+
+Entrée en vigueur
+
+2012 A
+2006 A
+2005
+2004 A
+2002
+2003
+2008
+2004
+2008 A
+2010 A
+2003
+2003 A
+2002
+2007
+2003
+2003
+2003
+2009 A
+2003
+2009
+2003
+2007
+2004
+2007 A
+2009
+2004
+2003
+2009
+2004
+2002
+2009 A
+2004
+2009 A
+2008 A
+2002
+
+24 juillet
 12 novembre
 26 juillet
 25 août
@@ -202,6 +206,7 @@ Japon
 27 septembre
 12 août
 17 septembre
+30 mai
 18 mai
 26 mai
 18 mai
@@ -227,15 +232,8 @@ Japon
 13 août
 6 février
 18 mai
-18 novembre
-8 mai
-22 février
-1er mars
-25 mars
-18 mai
 
-5
-
+2012
 2006
 2005
 2004
@@ -244,6 +242,7 @@ Japon
 2008
 2004
 2008
+2011
 2004
 2004
 2004
@@ -267,17 +266,12 @@ Japon
 2009
 2005
 2009
-2009
-2004
-2005
-2007
-2009
-2005
 2009
 2004
 
+RO 2004 3953, 2006 815, 2007 3753, 2008 663, 2009 3879, 2013 1273.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 3
 
@@ -290,6 +284,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Inde
+Irlande
+Islande
+Italie
+Jamaïque
+Japon
 Lettonie
 Libéria
 Liechtenstein
@@ -303,12 +305,14 @@ Monténégro
 Nicaragua
 Niger
 Norvège
+Nouvelle-Zélande
 Panama
 Paraguay
 Pays-Basa
 Pérou
 Pologne
 Portugal
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -323,89 +327,81 @@ Suède
 Suisse
 Tunisie
 Turquie
-Ukraine
-Uruguay
 
+18 mai
+2005 A
+8 novembre 2006
+22 août
+2008
+1er septembre 2004
+25 septembre 2008 A
+10 juillet
+2003
 23 avril
-16 septembre
+2003 A
+16 septembre 2005 A
 18 juin
+2004
 12 mai
+2003
 13 juin
+2005
 11 juillet
-24 septembre
+2007 A
+24 septembre 2004 A
 22 mai
+2003
 5 janvier
+2005 A
 23 octobre
-6 septembre
-18 septembre
-18 novembre
-16 août
-3 décembre
-19 mai
-14 février
-15 septembre
-22 février
-6 juin
-25 août
-25 juillet
-24 janvier
-9 décembre
-11 novembre
-30 septembre
-11 février
-7 février
-24 septembre
-3 décembre
-19 janvier
-11 mars
-2 mars
-29 juin
-7 août
-
-*
-
-a
-
-4
-
-Entrée en vigueur
-
-2003 A
-2005 A
-2004
-2003
-2005
-2007 A
-2004 A
-2003
-2005 A
 2006 S
+6 septembre 2007
+18 septembre 2007
+18 novembre 2003
+21 août
 2007
-2007
-2003
+16 août
 2004 A
-2008 A
+3 décembre 2008 A
+19 mai
 2004
+14 février
 2005
-2006
+15 septembre 2006
+22 février
 2008
+21 juin
+2010 A
+6 juin
 2006
+25 août
 2003 A
+25 juillet
 2002
+24 janvier
 2007
-2002
-2003
+9 décembre 2002
+11 novembre 2003
+30 septembre 2004
+11 février
 2004
-2004
+7 février
 2008
-2004 A
-2002
+24 septembre 2004 A
+3 décembre 2002
+19 janvier
 2004
+11 mars
 2009 A
+2 mars
 2005
-2005
-2007 A
 
+18 novembre
+8 mai
+22 février
+1er mars
+25 mars
+18 mai
 18 mai
 16 mars
 18 décembre
@@ -419,12 +415,14 @@ Entrée en vigueur
 6 mars
 18 mars
 18 mai
+21 février
 16 février
 3 juin
 19 novembre
 14 août
 15 mars
 22 août
+21 décembre
 6 décembre
 18 mai
 18 mai
@@ -439,8 +437,80 @@ Entrée en vigueur
 19 juillet
 11 septembre
 2 septembre
+
+4
+
+2005
+2007
+2009
+2005
+2009
+2004
+2004
+2006
+2004
+2004
+2005
+2008
+2005
+2004
+2005
+2006
+2008
+2008
+2004
+2008
+2005
+2009
+2004
+2005
+2007
+2008
+2010
+2006
+2004
+2004
+2007
+2004
+2004
+2005
+2004
+2008
+2005
+2004
+2004
+2009
+2005
+
+Interdiction ou limitation de l'emploi de certaines armes classiques Amendement de l'art. 1 de la conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Ukraine
+Uruguay
+
+29 juin
+7 août
+
+*
+
+a
+
+0.515.091.3
+
+Entrée en vigueur
+
+2005
+2007 A
+
 29 décembre
 7 février
+
+2005
+2008
 
 Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -449,38 +519,10 @@ http://untreaty.un.org/ ou obtenus à la Direction du droit international public
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
-2004
-2006
-2004
-2004
-2005
-2008
-2005
-2004
-2005
-2006
-2008
-2008
-2004
-2005
-2009
-2004
-2005
-2007
-2008
-2006
-2004
-2004
-2007
-2004
-2004
-2005
-2004
-2008
-2005
-2004
-2004
-2009
-2005
-2005
-2008
+5
+
+0.515.091.3
+
+6
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
