@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Convenzione n. 159 del 20 giugno 1983 concernente la riabilitazione professionale e l'impiego delle persone andicappate"
 lang: "it"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20100826/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20100826-it-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20130417/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20130417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Traduzione1
 Convenzione n. 159
 concernente la riabilitazione professionale
 e l’impiego delle persone andicappate
-Conchiusa a Ginevra il 20 luglio 1983
+Conchiusa a Ginevra il 20 giugno 1983
 Approvata dall’Assemblea federale il 21 marzo 19852
 Ratificata con strumenti depositati dalla Svizzera il 20 giugno 1985
 Entrata in vigore per la Svizzera il 20 giugno 1986
 
-(Stato 26 agosto 2010)
+(Stato 17 aprile 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio di Amministrazione dell’Ufficio internazionale
@@ -215,7 +215,7 @@ I due testi francese ed inglese della presente Convenzione fanno ugualmente fede
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 26 agosto 20104
+Campo d'applicazione il 17 aprile 20134
 Stati partecipanti
 
 Ratifica
@@ -258,8 +258,6 @@ Grecia
 Guatemala
 Guinea
 Irlanda
-Islanda
-Italia
 
 7 aprile
 13 aprile
@@ -297,8 +295,6 @@ Italia
 5 aprile
 16 ottobre
 6 giugno
-22 giugno
-7 giugno
 
 4
 
@@ -342,8 +338,6 @@ Entrata in vigore
 1994
 1995
 1986
-1990
-2000
 
 7 aprile
 13 aprile
@@ -381,8 +375,6 @@ Entrata in vigore
 5 aprile
 16 ottobre
 6 giugno
-22 giugno
-7 giugno
 
 2011
 1988
@@ -420,13 +412,11 @@ Entrata in vigore
 1995
 1996
 1987
-1991
-2001
 
-RU 1986 972, 1987 1460, 1989 1424, 1990 1608, 1992 725, 2002 2757, 2005 4449 e 2010
-4233.
+RU 1986 967, 1987 1460, 1989 1424, 1990 1608, 1992 725, 2002 2757, 2005 4449, 2010
+4233 e 2013 1295.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 Riabilitazione professionale e impiego delle personne andicappate
 
@@ -436,6 +426,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Islanda
+Italia
 Kirghizistan
 Kuwait
 Libano
@@ -450,6 +442,7 @@ Maurizio
 Messico
 Mongolia
 Montenegro
+Nigeria
 Norvegia
 Paesi Bassi
 Pakistan
@@ -460,8 +453,8 @@ Polonia
 Portogallo
 Russia
 San Marino
-Serbia
 São Tomé e Príncipe
+Serbia
 Slovacchia
 Slovenia
 Spagna
@@ -475,11 +468,9 @@ Turchia
 Ucraina
 Uganda
 Ungheria
-Uruguay
-Yemen
-Zambia
-Zimbabwe
 
+22 giugno
+7 giugno
 31 marzo
 26 giugno
 23 febbraio
@@ -494,6 +485,7 @@ Zimbabwe
 5 aprile
 3 febbraio
 3 giugno
+26 agosto
 13 agosto
 15 febbraio
 25 ottobre
@@ -504,8 +496,8 @@ Zimbabwe
 3 maggio
 3 giugno
 23 maggio
-24 novembre
 17 giugno
+24 novembre
 1° gennaio
 29 maggio
 2 agosto
@@ -519,15 +511,13 @@ Zimbabwe
 15 maggio
 27 marzo
 20 giugno
-13 gennaio
-18 novembre
-5 gennaio
-27 agosto
 
 0.822.725.9
 
 Entrata in vigore
 
+1990
+2000
 1992 S
 1998
 2000
@@ -542,6 +532,7 @@ Entrata in vigore
 2001
 1998
 2006 S
+2010
 1984
 1988
 1994
@@ -552,8 +543,8 @@ Entrata in vigore
 1999
 1988
 1985
-2000 S
 1992
+2000 S
 1993 S
 1992 S
 1990
@@ -567,11 +558,9 @@ Entrata in vigore
 2003
 1990
 1984
-1988
-1991
-1989
-1998
 
+22 giugno
+7 giugno
 31 marzo
 26 giugno
 23 febbraio
@@ -586,6 +575,7 @@ Entrata in vigore
 5 aprile
 3 febbraio
 3 giugno
+26 agosto
 13 agosto
 15 febbraio
 25 ottobre
@@ -596,8 +586,8 @@ Entrata in vigore
 3 maggio
 3 giugno
 23 maggio
-20 gennaio
 17 giugno
+20 gennaio
 1° gennaio
 29 maggio
 2 agosto
@@ -611,11 +601,9 @@ Entrata in vigore
 15 maggio
 27 marzo
 20 giugno
-13 gennaio
-18 novembre
-5 gennaio
-27 agosto
 
+1991
+2001
 1992
 1999
 2001
@@ -630,6 +618,7 @@ Entrata in vigore
 2002
 1999
 2006
+2011
 1985
 1989
 1995
@@ -640,8 +629,8 @@ Entrata in vigore
 2000
 1989
 1986
-1985
 1993
+1985
 1993
 1992
 1991
@@ -655,15 +644,44 @@ Entrata in vigore
 2004
 1991
 1985
-1989
-1992
-1990
-1999
 
 7
 
 0.822.725.9
 
+Tutela dei lavoratori
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Uruguay
+Yemen
+Zambia
+Zimbabwe
+
+13 gennaio
+18 novembre
+5 gennaio
+27 agosto
+
 8
 
-Tutela dei lavoratori
+Entrata in vigore
+
+1988
+1991
+1989
+1998
+
+13 gennaio
+18 novembre
+5 gennaio
+27 agosto
+
+1989
+1992
+1990
+1999

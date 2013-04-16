@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Übereinkommen Nr. 159 vom 20. Juni 1983 über die berufliche Rehabilitation und die Beschäftigung der Behinderten"
 lang: "de"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20100826/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20100826-de-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20130417/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20130417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. März 19852
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1985
 In Kraft getreten für die Schweiz am 20. Juni 1986
 
-(Stand am 26. August 2010)
+(Stand am 17. April 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -212,7 +212,7 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 26. August 20104
+Geltungsbereich am 17. April 20134
 Vertragsstaaten
 
 Ratifikation
@@ -257,7 +257,6 @@ Kolumbien
 Korea (Süd-)
 Kroatien
 Kuba
-Kuwait
 
 7. April
 2010
@@ -282,8 +281,8 @@ Kuwait
 1989
 14. Oktober
 1994
-1988
 2. Februar
+1988
 23. Juli
 1991
 22. Oktober
@@ -324,10 +323,8 @@ Kuwait
 15. November 1999
 8. Oktober
 1991 N
-1996
 3. Oktober
-26. Juni
-1998
+1996
 
 7. April
 2011
@@ -396,15 +393,14 @@ Kuwait
 1991
 3. Oktober
 1997
-26. Juni
-1999
 
 4
 
 6
 
-AS 1986 972, 1987 1460, 1989 1424, 1990 1608, 1992 725, 2002 2757, 2005 4449 und
-2010 4233. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1986 972, 1987 1460, 1989 1424, 1990 1608, 1992 725, 2002 2757, 2005 4449, 2010
+4233 und 2013 1295. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.822.725.9
 
@@ -417,6 +413,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kuwait
 Libanon
 Litauen
 Luxemburg
@@ -430,6 +427,7 @@ Mexiko
 Mongolei
 Montenegro
 Niederlande
+Nigeria
 Norwegen
 Pakistan
 Panama
@@ -457,10 +455,9 @@ Tunesien
 Türkei
 Uganda
 Ukraine
-Ungarn
-Uruguay
-Zypern
 
+26. Juni
+1998
 23. Februar
 2000
 26. September 1994
@@ -479,18 +476,20 @@ Zypern
 17. November 1991 N
 5. April
 2001
-1998
 3. Februar
+1998
 3. Juni
 2006 N
 15. Februar
 1988
+26. August
+2010
 13. August
 1984
 25. Oktober
 1994
-1994
 28. Januar
+1994
 2. Mai
 1991
 16. Juni
@@ -535,13 +534,9 @@ Zypern
 1990
 15. Mai
 2003
-20. Juni
-1984
-13. Januar
-1988
-13. April
-1987
 
+26. Juni
+1999
 23. Februar
 2001
 26. September 1995
@@ -566,6 +561,8 @@ Zypern
 2006
 15. Februar
 1989
+26. August
+2011
 13. August
 1985
 25. Oktober
@@ -617,17 +614,38 @@ Zypern
 1991
 15. Mai
 2004
-20. Juni
-1985
-13. Januar
-1989
-13. April
-1988
 
 7
 
 0.822.725.9
 
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Ungarn
+Uruguay
+Zypern
+
+20. Juni
+13. Januar
+13. April
+
 8
 
-Arbeitnehmerschutz
+Inkrafttreten
+
+1984
+1988
+1987
+
+20. Juni
+13. Januar
+13. April
+
+1985
+1989
+1988
