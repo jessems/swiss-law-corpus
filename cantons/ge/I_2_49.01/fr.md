@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2013-03-13"
-source: "https://www.lexfind.ch/tolv/179711/fr"
+version: "2013-04-17"
+source: "https://www.lexfind.ch/tolv/179712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Art. 2 Police cantonale
 a) procéder au contrôle de la prostitution sur le domaine public et des salons et agences d'escorte;
 b) dénoncer au département toutes les infractions à la loi susceptibles de faire l'objet de mesures et sanctions administratives ainsi que d'amendes administratives.
 2 La police cantonale, soit pour elle la brigade des mœurs, est compétente pour :
-a) recevoir les personnes qui se prostituent et procéder à leur enregistrement;
+a) recevoir les personnes qui se prostituent et procéder à leur enregistrement ainsi qu'à leur inscription dans le fichier des personnes qui se prostituent; (5)
 b) recevoir les annonces des personnes qui cessent toute activité liée à la prostitution;
 c) recevoir les personnes responsables de salons et d'agences d'escorte et procéder à leur enregistrement;
 d) recevoir les communications et informations des personnes responsables de salons et d'agences d'escorte ainsi que les alertes en cas de constat d'infractions.
@@ -55,12 +55,13 @@ b) prendre les mesures sanitaires relevant de sa compétence.
 
 Chapitre II Recensement
 Art. 5 Procédure d'annonce
-1 Toute personne qui se prostitue doit s'annoncer préalablement et se présenter personnellement à la brigade des mœurs où elle sera enregistrée après avoir rempli le formulaire
-adéquat et avoir été photographiée.
+1 Toute personne qui se prostitue est tenue, préalablement au début de son activité, de se présenter personnellement à la brigade des mœurs où elle sera enregistrée après avoir été
+photographiée. (5)
 2 La brigade des mœurs :
-a) s'assure que la personne qui se prostitue a bien compris les différentes rubriques du formulaire et l'informe que ses coordonnées seront transmises à la caisse cantonale
-genevoise de chômage, à l'Hospice général, à l'office cantonal de la population et à l'administration fiscale cantonale;
-b) lui donne des informations circonstanciées et lui remet toute documentation utile concernant les structures d'accueil et de soutien.
+a) l'informe que ses coordonnées seront transmises d'office à l'administration fiscale cantonale et à l'office cantonal de la population et qu'elles peuvent également être transmises,
+sur demande écrite et motivée, à l'Hospice général, à la caisse cantonale genevoise de chômage, à l'office cantonal de l'inspection et des relations du travail, ainsi qu'à l’office
+cantonal des assurances sociales;
+b) lui donne systématiquement des informations circonstanciées et lui remet toute documentation utile concernant les structures d'accueil et de soutien. (5)
 3 La procédure est gratuite.
 Art. 6 Procédure en cas de cessation d'activité
 1 La personne qui cesse toute activité liée à la prostitution est tenue d'en informer par écrit la brigade des mœurs.
@@ -85,7 +86,8 @@ a) une copie d'une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats membres de l'Union européenne ou de l'Association européenne de libreéchange, et une copie du permis d'établissement pour les ressortissants d'autres Etats étrangers;
 c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant; (4)
 d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office des poursuites et de l'office des faillites datant de moins de 3 mois;
-e) (1)
+e) un modèle des quittances détaillées qui doivent être remises aux personnes qui se prostituent, avec indication des montants encaissés pour le loyer, les frais de publicité, les
+fournitures diverses, et toute autre prestation, conformément à l'article 12, lettre a, de la loi; (5)
 f) la liste des personnes qui exercent la prostitution, avec leur identité complète.
 3 La brigade des mœurs contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable du salon répond aux conditions prévues à l'article
 10, lettres c et e, de la loi.
@@ -93,9 +95,10 @@ f) la liste des personnes qui exercent la prostitution, avec leur identité comp
 Art. 10 Communications et informations à l'autorité
 1 La personne responsable d'un salon est tenue de communiquer immédiatement et par écrit à la brigade des mœurs tout changement de personnes exerçant la prostitution et toute
 modification des conditions personnelles intervenues depuis l'annonce initiale.
-2 Elle est également tenue d'alerter immédiatement et par écrit la brigade des mœurs si elle constate des infractions dans le cadre des obligations qui lui incombent.
-Art. 11 Contrôles
 
+2 Elle est également tenue d'alerter immédiatement et par écrit la brigade des mœurs si elle constate des infractions dans le cadre des obligations qui lui incombent.
+3 Elle doit également tenir à disposition de l'autorité une copie des quittances délivrées conformément à l'article 12, lettre a, de la loi. (5)
+Art. 11 Contrôles
 1 La police cantonale peut en tout temps et au besoin par la contrainte procéder à des contrôles à l'intérieur des salons ou de leurs locaux annexes, et notamment contrôler l'identité
 des responsables et des personnes qui s'y trouvent.
 2 Les services en charge de l'hygiène, et notamment la direction générale de la santé ainsi que le médecin cantonal, peuvent également procéder à des contrôles dans le cadre de leurs
@@ -110,7 +113,8 @@ a) une copie d’une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats membres de l'Union européenne ou de l'Association européenne de libreéchange, et une copie du permis d'établissement pour les ressortissants d'autres Etats étrangers;
 c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant; (4)
 d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office des poursuites et de l'office des faillites datant de moins de 3 mois;
-e) (1)
+e) un modèle des quittances détaillées qui doivent être remises aux personnes qui se prostituent, avec indication des montants encaissés pour le loyer, les frais de publicité, les
+fournitures diverses, et toute autre prestation, conformément à l'article 19, lettre a, de la loi; (5)
 f) la liste des personnes qui exercent la prostitution par son intermédiaire, avec leur identité complète.
 3 La brigade des mœurs contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable de l'agence d'escorte répond aux conditions prévues
 à l'article 17, lettres c et e, de la loi.
@@ -120,6 +124,7 @@ Art. 13 Communications et informations à l'autorité
 1 La personne responsable d'une agence d'escorte est tenue de communiquer immédiatement et par écrit à la brigade des mœurs tout changement de personnes exerçant la
 prostitution par son intermédiaire et toute modification des conditions personnelles intervenues depuis l'annonce initiale.
 2 Elle est également tenue d'alerter immédiatement et par écrit la brigade des mœurs si elle constate des infractions dans le cadre des obligations qui lui incombent.
+3 Elle doit également tenir à disposition de l'autorité une copie des quittances délivrées conformément à l'article 19, lettre a, de la loi. (5)
 Art. 14 Contrôles
 1 La police cantonale peut en tout temps et au besoin par la contrainte procéder à des contrôles à l'intérieur des agences d'escorte, et notamment contrôler l'identité des responsables
 et des personnes qui s'y trouvent.
@@ -162,14 +167,18 @@ Entrée en vigueur
 03.09.2012
 04.03.2013
 06.03.2013
+10.04.2013
 
 07.07.2011
 03.09.2012
 04.03.2013
 13.03.2013
+17.04.2013
 
 Modifications :
 1. a. : 9/2e, 12/2e
 2. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (15/2)
 4. n.t. : 9/2c, 12/2c
+5. n. : 9/2e, 10/3, 12/2e, 13/3;
+n.t. : 2/2a, 5/1, 5/2
