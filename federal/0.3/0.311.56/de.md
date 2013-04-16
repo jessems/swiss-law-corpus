@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption"
 lang: "de"
-version: "2012-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20120208/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20120208-de-pdf-a.pdf"
+version: "2013-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20130417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20130417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 8. Februar 2012)
+(Stand am 17. April 2013)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -2594,7 +2594,7 @@ Deutschland, Österreich: Verwahrer
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 8. Februar 201235
+Geltungsbereich am 17. April 201335
 Vertragsstaaten
 
 Ratifikation
@@ -2634,14 +2634,11 @@ Hongkong
 Macau
 Cook-Inseln
 Costa Rica
+Côte d’Ivoire
 Dänemarka
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
-El Salvador*
-Estland
-Europäische Union*
 
 25. August
 2008
@@ -2697,6 +2694,8 @@ Europäische Union*
 2011
 21. März
 2007
+25. Oktober
+2012
 26. Dezember 2006
 28. Mai
 2010 B
@@ -2704,12 +2703,6 @@ Europäische Union*
 2006
 20. April
 2005
-15. September 2005
-1. Juli
-2004
-12. April
-2010 B
-12. November 2008
 
 24. September 2008
 14. Dezember 2005
@@ -2759,24 +2752,19 @@ Europäische Union*
 16. November 2011
 20. April
 2007
+24. November 2012
 25. Januar
 2007
 27. Juni
 2010
 25. November 2006
 14. Dezember 2005
-14. Dezember 2005
-14. Dezember 2005
-12. Mai
-2010
-12. Dezember 2008
 
 35
 
 52
 
-AS 2009 5517, 2010 87 und 2012 903. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 5467, 2010 87, 2012 903 und 2013 1269. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.311.56
 
@@ -2790,6 +2778,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ecuador
+El Salvador*
+Estland
+Europäische Union*
 Fidschi
 Finnland
 Frankreich
@@ -2822,18 +2814,20 @@ Katar*
 Kenia
 Kirgisistan
 Kolumbien*
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait*
-Laos*
-Lesotho
-Lettland
-Libanon
-Liberia
 
+15. September 2005
+1. Juli
+2004
+12. April
+2010 B
+12. November 2008
 14. Mai
 2008 B
 20. Juni
@@ -2858,7 +2852,7 @@ Liberia
 19. September 2006
 17. März
 2008 B
-20. Mai
+20. April
 2009
 9. November 2011
 1. März
@@ -2887,6 +2881,8 @@ Liberia
 16. September 2005
 27. Oktober
 2006
+11. Oktober
+2012
 13. Juli
 2006 B
 23. September 2010 B
@@ -2898,14 +2894,12 @@ Liberia
 2007
 16. Februar
 2007
-25. September 2009
-16. September 2005
-4. Januar
-2006
-22. April
-2009 B
-16. September 2005 B
 
+14. Dezember 2005
+14. Dezember 2005
+12. Mai
+2010
+12. Dezember 2008
 13. Juni
 2008
 20. Juli
@@ -2958,6 +2952,7 @@ Liberia
 14. Dezember 2005
 14. Dezember 2005
 26. November 2006
+10. November 2012
 12. August
 2006
 23. Oktober
@@ -2969,15 +2964,6 @@ Liberia
 2007
 18. März
 2007
-25. Oktober
-2009
-15. Dezember 2005
-3. Februar
-2006
-22. Mai
-2009
-16. Oktober
-2005
 
 53
 
@@ -2993,6 +2979,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Laos*
+Lesotho
+Lettland
+Libanon
+Liberia
 Libyen
 Liechtenstein
 Litauen
@@ -3009,11 +3000,14 @@ Mauretanien
 Mauritius
 Mazedonien
 Mexiko
+Mikronesien
 Moldau*
 Mongolei
 Montenegro
 Mosambik*
+Myanmar
 Namibia
+Nauru
 Nepal*
 Nicaragua
 Niederlande** b
@@ -3028,14 +3022,14 @@ Palau
 Panama*
 Papua-Neuguinea
 Paraguay*
-Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland*
 
+25. September 2009
+16. September 2005
+4. Januar
+2006
+22. April
+2009 B
+16. September 2005 B
 7. Juni
 2005
 8. Juli
@@ -3061,6 +3055,8 @@ Russland*
 2007
 20. Juli
 2004
+21. März
+2012 B
 1. Oktober
 2007
 11. Januar
@@ -3069,8 +3065,11 @@ Russland*
 2006 N
 9. April
 2008
+20. Dezember 2012
 3. August
 2004
+12. Juli
+2012 B
 29. März
 2011
 15. Februar
@@ -3078,6 +3077,15 @@ Russland*
 31. Oktober
 2006
 
+25. Oktober
+2009
+15. Dezember 2005
+3. Februar
+2006
+22. Mai
+2009
+16. Oktober
+2005
 14. Dezember 2005
 7. August
 2010
@@ -3103,6 +3111,8 @@ Russland*
 13. Mai
 2007
 14. Dezember 2005
+20. April
+2012
 31. Oktober
 2007
 10. Februar
@@ -3111,7 +3121,11 @@ Russland*
 2006
 9. Mai
 2008
+19. Januar
+2013
 14. Dezember 2005
+11. August
+2012
 28. April
 2011
 17. März
@@ -3136,15 +3150,6 @@ Russland*
 2007
 1. Juni
 2005
-16. November 2004
-8. November 2006
-15. September 2006
-28. September 2007
-4. Oktober
-2006
-2. November 2004
-9. Mai
-2006
 
 10. Oktober
 2010
@@ -3161,16 +3166,6 @@ Russland*
 15. August
 2007
 14. Dezember 2005
-14. Dezember 2005
-8. Dezember 2006
-15. Oktober
-2006
-28. Oktober
-2007
-3. November 2006
-14. Dezember 2005
-8. Juni
-2006
 
 54
 
@@ -3186,6 +3181,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland*
+Salomoninseln
 Sambia
 São Tomé und Príncipe
 Schweden
@@ -3202,6 +3205,7 @@ Spanien*
 Sri Lanka
 St. Lucia
 Südafrika*
+Swasiland
 Tadschikistan
 Tansania
 Thailand*
@@ -3220,13 +3224,18 @@ Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten*
-Vereinigtes Königreich**
-Britische Jungferninseln
-Guernsey
-Insel Man
-Jersey
-Vietnam*
 
+16. November 2004
+8. November 2006
+15. September 2006
+28. September 2007
+4. Oktober
+2006
+2. November 2004
+9. Mai
+2006
+6. Januar
+2012 B
 7. Dezember 2007
 12. April
 2006
@@ -3250,6 +3259,7 @@ Vietnam*
 2004
 18. November 2011 B
 22. November 2004
+24. September 2012
 25. September 2006 B
 25. Mai
 2005
@@ -3281,16 +3291,19 @@ Vietnam*
 2006
 30. Oktober
 2006
-9. Februar
-2006
-12. Oktober
-2006
-9. November 2009
-9. November 2009
-9. November 2009
-19. August
-2009
 
+14. Dezember 2005
+8. Dezember 2006
+15. Oktober
+2006
+28. Oktober
+2007
+3. November 2006
+14. Dezember 2005
+8. Juni
+2006
+5. Februar
+2012
 6. Januar
 2008
 12. Mai
@@ -3317,6 +3330,8 @@ Vietnam*
 14. Dezember 2005
 18. Dezember 2011
 14. Dezember 2005
+24. Oktober
+2012
 25. Oktober
 2006
 14. Dezember 2005
@@ -3346,14 +3361,6 @@ Vietnam*
 24. März
 2006
 30. November 2006
-11. März
-2006
-12. Oktober
-2006
-9. November 2009
-9. November 2009
-9. November 2009
-18. September 2009
 
 55
 
@@ -3367,26 +3374,48 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Vereinigtes Königreich**
+Britische Jungferninseln
+Guernsey
+Insel Man
+Jersey
+Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+9. Februar
+2006
+12. Oktober
+2006
+9. November 2009
+9. November 2009
+9. November 2009
+19. August
+2009
 6. Oktober
+2006
 23. Februar
+2009
+
+11. März
+2006
+12. Oktober
+2006
+9. November 2009
+9. November 2009
+9. November 2009
+18. September 2009
+5. November 2006
+25. März
+2009
 
 *
 **
 
 a
 b
-
-Inkrafttreten
-
-2006
-2009
-
-5. November 2006
-25. März
-2009
 
 Vorbehalte und Erklärungen
 (Die Erklärungen der Vertragsstaaten gemäss Art. 6 Abs. 3, 44 Abs. 6 Bst. a und 46
