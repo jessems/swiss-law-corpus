@@ -4,14 +4,13 @@ sr: "0.822.726.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/887_887_887"
 title: "Convenzione n. 160 del 25 giugno 1985 concernente le statistiche del lavoro"
 lang: "it"
-version: "2008-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20080708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20080708-it-pdf-a.pdf"
+version: "2013-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20130418/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20130418-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.822.726.0
+Traduzione1
 
 Convenzione n. 160
 concernente le statistiche del lavoro
@@ -20,7 +19,7 @@ Approvata dall’Assemblea federale il 17 dicembre 19862
 Ratificata con strumento depositato dalla Svizzera il 7 maggio 1987
 Entrata in vigore per la Svizzera il 7 maggio 1988
 
-(Stato 8 luglio 2008)
+(Stato 18 aprile 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio di amministrazione dell’Ufficio internazionale
@@ -52,10 +51,6 @@ i guadagni medi e la durata media del lavoro (ore realmente prestate od ore
 rimunerate) e, qualora risulti adeguato, i tassi del salario per unità di tempo e
 la durata normale del lavoro;
 
-d)
-
-la struttura e la ripartizione dei salari;
-
 RU 1988 887; FF 1986 II 732
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
@@ -70,6 +65,10 @@ RU 1988 886
 0.822.726.0
 
 Tutela dei lavoratori
+
+d)
+
+la struttura e la ripartizione dei salari;
 
 e)
 
@@ -99,9 +98,10 @@ metodologia utilizzati per la raccolta, la compilazione e la pubblicazione delle
 considerazione le norme e le direttive più recenti stabilite sotto gli auspici dell’Organizzazione internazionale del lavoro.
 Art. 3
 All’atto dell’elaborazione o della revisione dei concetti, delle definizioni e della
-metodologia utilizzati per la raccolta, la compilazione e la pubblicazione delle statistiche richieste in virtù della presente convenzione, le organizzazioni rappresentative
-dei datori di lavoro e dei lavoratori, se esistono, devono essere consultate affinché i
-loro bisogni siano presi in considerazione e la loro collaborazione sia assicurata.
+metodologia utilizzati per la raccolta, la compilazione e la pubblicazione delle
+statistiche richieste in virtù della presente convenzione, le organizzazioni rappresentative dei datori di lavoro e dei lavoratori, se esistono, devono essere consultate
+affinché i loro bisogni siano presi in considerazione e la loro collaborazione sia
+assicurata.
 Art. 4
 Niente nella presente convenzione impone l’obbligo di pubblicare o di rivelare dati
 che comportassero, in qualsiasi modo, la divulgazione di informazioni concernenti
@@ -117,15 +117,15 @@ in particolare:
 a)
 
 le informazioni adeguate ai mezzi di divulgazione utilizzati (titoli e numeri
-di riferimento nei casi di pubblicazioni stampate o descrizioni equivalenti nel
-caso di dati divulgati sotto qualsiasi altra forma);
+di riferimento nei casi di pubblicazioni stampate o descrizioni equivalenti
+nel caso di dati divulgati sotto qualsiasi altra forma);
 
 b)
 
 le date o i periodi più recenti per i quali le diverse specie di statistiche sono
 disponibili e le date della loro pubblicazione o divulgazione.
 
-Statistiche del lavoro - Convenzione n.160
+Statistiche del lavoro. Conv. n.160
 
 0.822.726.0
 
@@ -168,8 +168,8 @@ Devono essere compilate statistiche sulla struttura e la ripartizione dei salari
 rami d’attività economica importanti.
 Art. 11
 Devono essere compilate statistiche sul costo della manodopera per i rami d’attività
-economica importanti. Queste statistiche devono, se possibile, essere compatibili con
-i dati sull’occupazione e la durata del lavoro (ore effettivamente prestate o ore
+economica importanti. Queste statistiche devono, se possibile, essere compatibili
+con i dati sull’occupazione e la durata del lavoro (ore effettivamente prestate o ore
 rimunerate) coprenti lo stesso campo.
 
 3
@@ -211,7 +211,7 @@ avranno forza di ratifica a partire dalla data della loro comunicazione.
 
 4
 
-Statistiche del lavoro - Convenzione n.160
+Statistiche del lavoro. Conv. n.160
 
 0.822.726.0
 
@@ -298,7 +298,7 @@ condizioni previste dal presente articolo.
 
 6
 
-Statistiche del lavoro - Convenzione n.160
+Statistiche del lavoro. Conv. n.160
 
 0.822.726.0
 
@@ -352,9 +352,9 @@ I testi francese e inglese della presente convenzione fanno parimente fede.
 
 0.822.726.0
 
-Statistiche del lavoro - Convenzione n.160
+Statistiche del lavoro. Conv. n.160
 
-Campo d’applicazione l’8 luglio 20087
+Campo d’applicazione il 18 aprile 20137
 Stati partecipanti
 
 Ratifica
@@ -385,21 +385,20 @@ Greciab
 Guatemalab
 Indiai
 Irlandaj
+Israeleb
 Italiab
 Kirghizistanc
 Lettoniaa
 Lituaniab
 Mauriziok
 Messicol
+Moldovam
 Norvegiab
 Nuova Zelandab
 Paesi Bassib
 Panamak
 Poloniad
 Portogallob
-Regno Unitob
-Gibilterra
-Isola di Manm
 
 29 aprile
 15 maggio
@@ -458,21 +457,20 @@ Isola di Manm
 7 aprile
 1° aprile
 27 ottobre
+21 gennaio
 8 novembre
 31 marzo
 10 giugno
 10 giugno
 14 giugno
 18 aprile
+10 febbraio
 6 agosto
 6 novembre
 5 ottobre
 3 aprile
 24 aprile
 8 dicembre
-27 maggio
-7 luglio
-25 maggio
 
 1997
 1987
@@ -487,20 +485,19 @@ Isola di Manm
 1993
 1992
 1995
+2010
 1989
 1992 S
 1994
 1999
 1994
 1988
+2012
 1987
 2001
 1990
 1996
 1991
-1993
-1987
-1988
 1993
 
 1° luglio
@@ -516,21 +513,20 @@ Isola di Manm
 7 aprile
 1° aprile
 27 ottobre
+21 gennaio
 8 novembre
 31 marzo
 10 giugno
 10 giugno
 14 giugno
 18 aprile
+10 febbraio
 6 agosto
 6 novembre
 5 ottobre
 3 aprile
 24 aprile
 8 dicembre
-27 maggio
-7 luglio
-25 maggio
 
 1997
 1988
@@ -545,28 +541,28 @@ Isola di Manm
 1994
 1993
 1996
+2011
 1990
 1992
 1995
 2000
 1995
 1989
+2013
 1988
 2002
 1991
 1997
 1992
 1994
-1988
-1988
-1993
 
 7
 
 Entrata in vigore
 
+RU 1988 887, 1989 1425, 1991 627, 2005 2243, 2008 4215 e 2013 1297.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 9
 
@@ -580,19 +576,26 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Repubblica Cecan
+Regno Unitob
+Gibilterra
+Isola di Mann
+Repubblica Cecao
 Russiac
 San Marinob
 Slovacchian
-Spagnao
-Sri Lankap
+Spagnap
+Sri Lankaq
 Stati Unitib
-Sveziaq
+Sveziar
 Svizzeraq
-Swazilandr
+Swazilands
 Tagikistanc
 Ucrainac
+Ungheriab
 
+27 maggio
+7 luglio
+25 maggio
 1° gennaio
 27 agosto
 1° luglio
@@ -605,6 +608,7 @@ Ucrainac
 22 settembre
 26 novembre
 15 agosto
+9 aprile
 
 a
 b
@@ -624,11 +628,15 @@ o
 p
 q
 r
+s
 
 10
 
 Entrata in vigore
 
+1987
+1988
+1993
 1993 S
 1990
 1988
@@ -641,7 +649,11 @@ Entrata in vigore
 1992
 1993 S
 1991
+2010
 
+27 maggio
+7 luglio
+25 maggio
 1° gennaio
 27 agosto
 1° luglio
@@ -654,6 +666,7 @@ Entrata in vigore
 22 settembre
 26 novembre
 15 agosto
+9 aprile
 
 Questo Stato ha accettato gli art. 7, 12 e 13 della parte II.
 Questo Stato ha accettato tutti gli art. della parte II.
@@ -667,6 +680,7 @@ Questo Stato ha accettato l’art. 8 della parte II.
 Questo Stato ha accettato gli art. 7–9 e 11–15 della parte II.
 Questo Stato ha accettato gli art. 7–10 e 12–15 della parte II.
 Questo Stato ha accettato gli art. 7, 8, 9, 11, 12, 14 e 15 della parte II.
+Questo Stato ha accettato gli articoli 7–13 e 14 paragrafo 1 della parte II.
 Questo Stato ha accettato gli art. 8–10 e 12–15 della parte II.
 Questo Stato ha accettato gli art. 7–10 e 12–14 della parte II.
 Questo Stato ha accettato gli art. 7–9 e 12–15 della parte II.
@@ -674,6 +688,9 @@ Questo Stato ha accettato gli art. 7, 8, 10, 12, 13 e 15 della parte II.
 Questo Stato ha accettato tutti gli articoli della parte II, escluso l’art. 11.
 Questo Stato ha accettato gli art. 7, 8, 10 e 12–15 della parte II.
 
+1988
+1988
+1993
 1993
 1991
 1989
@@ -686,3 +703,4 @@ Questo Stato ha accettato gli art. 7, 8, 10 e 12–15 della parte II.
 1993
 1993
 1992
+2011
