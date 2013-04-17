@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Übereinkommen Nr. 102 vom 28. Juni 1952 über die Mindestnormen der Sozialen Sicherheit (mit Anhang)"
 lang: "de"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20100901-de-pdf-a.pdf"
+version: "2013-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20130418/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20130418-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 19772
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Oktober 1977
 In Kraft getreten für die Schweiz am 18. Oktober 1978
 
-(Stand am 1. September 2010)
+(Stand am 18. April 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -1592,7 +1592,6 @@ Landwirtschaft und Tierzucht
 Forstwirtschaft und Waldnutzung
 Jagd, Fallenstellerei und Wildhege
 Fischerei
-Abteilung 1. Industrien zur Gewinnung von Rohstoffen:
 
 11.
 12.
@@ -1606,8 +1605,10 @@ Erdöl- und Erdgasgewinnung
 Stein-, Ton- und Sandgewinnung
 Gewinnung nichtmetallischer Mineralien, die nicht anderweitig eingereiht
 sind.
-Abteilungen 2–3. Verarbeitende Industrien:
 
+Abteilung 1. Industrien zur Gewinnung von Rohstoffen:
+
+Abteilungen 2–3. Verarbeitende Industrien:
 20.
 21.
 22.
@@ -1714,7 +1715,7 @@ Ungenügend umschriebene Tätigkeiten
 
 Alters- und Hinterlassenenversicherung
 
-Geltungsbereich am 1. September 20109
+Geltungsbereich am 18. April 20139
 Vertragsstaaten
 
 Ratifikation
@@ -1735,6 +1736,7 @@ Deutschland
 Ecuador
 Frankreich
 Griechenland
+Honduras
 Irland
 Island
 Israel
@@ -1766,8 +1768,8 @@ Serbien
 11. Juli
 1972
 26. November 1959
-1977
 31. Januar
+1977
 2. Juni
 1993 N
 15. Juni
@@ -1786,6 +1788,7 @@ Serbien
 1974
 16. Juni
 1955
+1. November 2012
 17. Juni
 1968
 20. Februar
@@ -1806,8 +1809,8 @@ Serbien
 15. Juli
 1968
 17. November 1991 N
-1961
 12. Oktober
+1961
 3. Juni
 2006 N
 11. Oktober
@@ -1827,8 +1830,8 @@ Serbien
 1953
 18. Oktober
 1977
-1962
 22. Oktober
+1962
 24. November 2000 N
 
 18. Januar
@@ -1856,6 +1859,7 @@ Serbien
 1975
 16. Juni
 1956
+1. November 2013
 17. Juni
 1969
 20. Februar
@@ -1905,7 +1909,7 @@ Serbien
 
 34
 
-AS 1978 1657, 1985 307, 1989 1480, 2002 2661, 2006 2983 und 2010 4241.
+AS 1978 1657, 1985 307, 1989 1480, 2002 2661, 2006 2983, 2010 4241 und 2013 1299.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
@@ -1925,6 +1929,7 @@ Slowenien
 Spanien
 Tschechische Republik
 Türkei
+Uruguay
 Venezuela
 Vereinigtes Königreich
 Insel Man
@@ -1940,6 +1945,8 @@ Zypern
 1993 N
 29. Januar
 1975
+14. Oktober
+2010
 5. November 1982
 27. April
 1954
@@ -1956,6 +1963,8 @@ Zypern
 1993
 29. Januar
 1976
+14. Oktober
+2011
 5. November 1983
 27. April
 1955

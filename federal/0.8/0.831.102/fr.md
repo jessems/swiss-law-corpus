@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convention n<sup>o</sup> 102 du 28 juin 1952 concernant la norme minimum de la sécurité sociale (avec annexe)"
 lang: "fr"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20100901-fr-pdf-a.pdf"
+version: "2013-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20130418/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20130418-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 23 juin 19771
 Instrument de ratification déposé par la Suisse le 18 octobre 1977
 Entrée en vigueur pour la Suisse le 18 octobre 1978
 
-(Etat le 1er septembre 2010)
+(Etat le 18 avril 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -1699,7 +1699,6 @@ Branche 7. Transports, entrepôts et communications:
 Transports
 Entrepôts et magasins
 Communications
-Branche 8. Services:
 
 81.
 82.
@@ -1710,19 +1709,22 @@ Services gouvernementaux
 Services fournis au public et aux entreprises
 Services des loisirs
 Services personnels
-Branche 9. Activités mal désignées:
 
 90.
 
-32
-
 Activités mal désignées
+
+Branche 8. Services:
+
+Branche 9. Activités mal désignées:
+
+32
 
 0.831.102
 
 Norme minimum de la sécurité sociale
 
-Champ d’application le 1er septembre 201013
+Champ d’application le 18 avril 201313
 Etats parties
 
 Ratification
@@ -1747,6 +1749,7 @@ Equateur
 Espagne
 France
 Grèce
+Honduras
 Irlande
 Islande
 Israël
@@ -1767,7 +1770,6 @@ Portugal
 République tchèque
 Royaume-Uni
 Ile de Man
-Roumanie
 
 18 janvier
 21 février
@@ -1787,6 +1789,7 @@ Roumanie
 29 juin
 14 juin
 16 juin
+1er novembre
 17 juin
 20 février
 16 décembre
@@ -1807,7 +1810,6 @@ Roumanie
 1er janvier
 27 avril
 22 septembre
-15 octobre
 
 13
 
@@ -1831,6 +1833,7 @@ Entrée en vigueur
 1988
 1974
 1955
+2012
 1968
 1961
 1955
@@ -1851,7 +1854,6 @@ Entrée en vigueur
 1993 S
 1954
 1960
-2009
 
 18 janvier
 21 février
@@ -1871,6 +1873,7 @@ Entrée en vigueur
 29 juin
 14 juin
 16 juin
+1er novembre
 17 juin
 20 février
 16 décembre
@@ -1891,7 +1894,6 @@ Entrée en vigueur
 1er janvier
 27 avril
 22 septembre
-15 octobre
 
 2007
 1959
@@ -1911,6 +1913,7 @@ Entrée en vigueur
 1989
 1975
 1956
+2013
 1969
 1962
 1956
@@ -1931,11 +1934,10 @@ Entrée en vigueur
 1993
 1955
 1960
-2010
 
-RO 1978 1657, 1985 307, 1989 1480, 2002 2661, 2006 2983 et 2010 4241.
+RO 1978 1657, 1985 307, 1989 1480, 2002 2661, 2006 2983, 2010 4241, 2013 1299.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 33
 
@@ -1949,6 +1951,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Roumanie
 Sénégal
 Serbie
 Slovaquie
@@ -1956,8 +1959,10 @@ Slovénie
 Suède
 Suisse*
 Turquie
+Uruguay
 Venezuela
 
+15 octobre
 22 octobre
 24 novembre
 1er janvier
@@ -1965,12 +1970,14 @@ Venezuela
 12 août
 18 octobre
 29 janvier
+14 octobre
 5 novembre
 
 *
 
 Entrée en vigueur
 
+2009
 1962
 2000 S
 1993 S
@@ -1978,8 +1985,10 @@ Entrée en vigueur
 1953
 1977
 1975
+2010
 1982
 
+15 octobre
 22 octobre
 20 décembre
 1er janvier
@@ -1987,8 +1996,10 @@ Entrée en vigueur
 27 avril
 18 octobre
 29 janvier
+14 octobre
 5 novembre
 
+2010
 1963
 1955
 1993
@@ -1996,6 +2007,7 @@ Entrée en vigueur
 1955
 1978
 1976
+2011
 1983
 
 Réserves et déclarations, voir ci-après.
