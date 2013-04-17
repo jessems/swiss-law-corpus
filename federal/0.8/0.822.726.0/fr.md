@@ -4,8 +4,8 @@ sr: "0.822.726.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/887_887_887"
 title: "Convention n<sup>o</sup> 160 du 25 juin 1985 concernant les statistiques du travail"
 lang: "fr"
-version: "2008-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20080708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20080708-fr-pdf-a.pdf"
+version: "2013-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20130418/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20130418-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 17 décembre 19861
 Instrument de ratification déposé par la Suisse le 7 mai 1987
 Entrée en vigueur pour la Suisse le 7 mai 1988
 
-(Etat le 8 juillet 2008)
+(Etat le 18
+
+avril 2013)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -337,7 +339,7 @@ foi
 
 Statistiques du travail
 
-Champ d’application le 8 juillet 20088
+Champ d’application le 18 avril 20138
 Etats parties
 
 Ratification
@@ -368,20 +370,19 @@ Etats-Unisa
 Finlandea
 Grècea
 Guatemalaa
+Hongriea
 Indej
 Irlandek
+Israëla
 Italiea
 Kirghizistanc
 Lettonieb
 Lituaniea
 Mauricel
 Mexiquem
+Moldovan
 Norvègea
 Nouvelle-Zélandea
-Panamal
-Pays-Basa
-Pologned
-Portugala
 
 25 avril
 29 avril
@@ -433,10 +434,14 @@ Entrée en vigueur
 1993
 7 avril
 1993
+9 avril
+2010
 1er avril
 1992
 27 octobre
 1995
+21 janvier
+2010
 8 novembre 1989
 31 mars
 1992 S
@@ -448,16 +453,11 @@ Entrée en vigueur
 1994
 18 avril
 1988
+10 février
+2012
 6 août
 1987
 6 novembre 2001
-3 avril
-1996
-5 octobre
-1990
-24 avril
-1991
-8 décembre 1993
 
 25 avril
 29 avril
@@ -505,10 +505,14 @@ Entrée en vigueur
 1994
 7 avril
 1994
+9 avril
+2011
 1er avril
 1993
 27 octobre
 1996
+21 janvier
+2011
 8 novembre 1990
 31 mars
 1992
@@ -520,19 +524,15 @@ Entrée en vigueur
 1995
 18 avril
 1989
+10 février
+2013
 6 août
 1988
 6 novembre 2002
-3 avril
-1997
-5 octobre
-1991
-24 avril
-1992
-8 décembre 1994
 
+RO 1988 887, 1989 1425, 1991 627, 2005 2243, 2008 4215, 2013 1297.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 9
 
@@ -548,26 +548,46 @@ succession (S)
 
 Entrée en vigueur
 
-République tchèquen
-Royaume-Uni a
+Panamal
+Pays-Basa
+Pologned
+Portugala
+République tchèqueo
+Royaume-Unia
 Gibraltar
-Ile de Mano
+Ile de Manp
 Russiec
 Saint-Marina
-Slovaquien
-Sri Lankap
-Suèdeq
-Suisseq
-Swazilandr
+Slovaquieo
+Sri Lankaq
+Suèder
+Suisser
+Swazilands
 Tadjikistanc
 Ukrainec
 
+3 avril
+5 octobre
+24 avril
+8 décembre
 1er janvier
 
+1996
+1990
+1991
+1993
 1993 S
 
+3 avril
+5 octobre
+24 avril
+8 décembre
 1er janvier
 
+1997
+1991
+1992
+1994
 1993
 
 7 juillet
@@ -631,10 +651,11 @@ j Cet Etat a accepté l’art. 8 de la partie II.
 k Cet Etat a accepté les art. 7 à 9 et 11 à 15 de la partie II.
 l Cet Etat a accepté les art. 7 à 10 et 12 à 15 de la partie II.
 m Cet Etat a accepté les art. 7, 8, 9, 11, 12, 14 et 15 de la partie II
-n Cet Etat a accepté les art. 7 à 10 et 12 à 14 de la partie II.
-o Cet Etat a accepté les art. 8 à 10 et 12 à 15 de la partie II
-p Cet Etat a accepté les art. 7, 8, 10, 12, 13 et 15 de la partie II.
-q Cet Etat a accepté tous les articles de la partie II, excepté l’art. 11.
-r Cet Etat a accepté les art. 7, 8, 10 et 12 à 15 de la partie II.
+n Cet Etat a accepté les art. 7 à 13 et 14 par. 1 de la partie II.
+o Cet Etat a accepté les art. 7 à 10 et 12 à 14 de la partie II.
+p Cet Etat a accepté les art. 8 à 10 et 12 à 15 de la partie II
+q Cet Etat a accepté les art. 7, 8, 10, 12, 13 et 15 de la partie II.
+r Cet Etat a accepté tous les articles de la partie II, excepté l’art. 11.
+s Cet Etat a accepté les art. 7, 8, 10 et 12 à 15 de la partie II.
 
 10
