@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convenzione n. 102 del 28 giugno 1952 concernente le norme minime della sicurezza sociale (con All.)"
 lang: "it"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20100901-it-pdf-a.pdf"
+version: "2013-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20130418/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20130418-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 19772
 Ratificata dalla Svizzera con strumento depositato il 18 ottobre 1977
 Entrata in vigore per la Svizzera il 18 ottobre 1978
 
-(Stato 1° settembre 2010)
+(Stato 18 aprile 2013)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -1671,12 +1671,14 @@ Attività non descritta adeguatamente
 
 Assicurazione per la vecchiaia e i superstiti
 
-Campo d'applicazione il 1° settembre 20109
+Campo d’applicazione il 18 aprile 20139
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Albania
 Austria
@@ -1697,6 +1699,7 @@ Francia
 Germania
 Giappone
 Grecia
+Honduras
 Irlanda
 Islanda
 Israele
@@ -1715,173 +1718,148 @@ Polonia
 Portogallo
 Regno Unito
 Isola di Man
-Romania
 
 18 gennaio
-4 novembre
+2006
+4 novembre 1969
 11 luglio
-26 novembre
+1972
+26 novembre 1959
 31 gennaio
+1977
 2 giugno
+1993 S
 15 giugno
+2009
 14 luglio
-1° gennaio
-3 settembre
+2008
+1° gennaio 1993 S
+3 settembre 1991
 3 aprile
+1987
 16 marzo
+1972
 8 ottobre
+1991 S
 15 agosto
+1955
 25 ottobre
+1974
 14 giugno
+1974
 21 febbraio
+1958
 2 febbraio
+1976
 16 giugno
+1955
+1° novembre 2012
 17 giugno
+1968
 20 febbraio
-16 dicembre
+1961
+16 dicembre 1955
 8 giugno
+1956
 19 giugno
+1975
 31 agosto
-17 novembre
+1964
+17 novembre 1991 S
 15 luglio
+1968
 12 ottobre
+1961
 3 giugno
+2006 S
 9 agosto
-30 settembre
+1966
+30 settembre 1954
 11 ottobre
+1962
 23 agosto
-3 dicembre
+1961
+3 dicembre 2003
 17 marzo
+1994
 27 aprile
-22 settembre
-15 ottobre
+1954
+22 settembre 1960
+
+18 gennaio
+2007
+4 novembre 1970
+11 luglio
+1973
+26 novembre 1960
+31 gennaio
+1978
+2 giugno
+1993
+15 giugno
+2010
+14 luglio
+2009
+1° gennaio 1993
+3 settembre 1992
+3 aprile
+1988
+16 marzo
+1973
+8 ottobre
+1991
+15 agosto
+1956
+25 ottobre
+1975
+14 giugno
+1975
+21 febbraio
+1959
+2 febbraio
+1977
+16 giugno
+1956
+1° novembre 2013
+17 giugno
+1969
+20 febbraio
+1962
+16 dicembre 1956
+8 giugno
+1957
+19 giugno
+1976
+31 agosto
+1965
+17 novembre 1991
+15 luglio
+1969
+12 ottobre
+1962
+3 giugno
+2006
+9 agosto
+1967
+30 settembre 1955
+11 ottobre
+1963
+23 agosto
+1962
+3 dicembre 2004
+17 marzo
+1995
+27 aprile
+1955
+22 settembre 1960
 
 9
 
 32
 
-Entrata in vigore
-
-2006
-1969
-1972
-1959
-1977
-1993 S
-2009
-2008
-1993 S
-1991
-1987
-1972
-1991 S
-1955
-1974
-1974
-1958
-1976
-1955
-1968
-1961
-1955
-1956
-1975
-1964
-1991 S
-1968
-1961
-2006 S
-1966
-1954
-1962
-1961
-2003
-1994
-1954
-1960
-2009
-
-18 gennaio
-4 novembre
-11 luglio
-26 novembre
-31 gennaio
-2 giugno
-15 giugno
-14 luglio
-1° gennaio
-3 settembre
-3 aprile
-16 marzo
-8 ottobre
-15 agosto
-25 ottobre
-14 giugno
-21 febbraio
-2 febbraio
-16 giugno
-17 giugno
-20 febbraio
-16 dicembre
-8 giugno
-19 giugno
-31 agosto
-17 novembre
-15 luglio
-12 ottobre
-3 giugno
-9 agosto
-30 settembre
-11 ottobre
-23 agosto
-3 dicembre
-17 marzo
-27 aprile
-22 settembre
-15 ottobre
-
-RU 1978 1657, 1985 307, 1989 1480, 2002 2661, 2006 2983 e 2010 4241.
+RU 1978 1626, 1985 307, 1989 1480, 2002 2661, 2006 2983, 2010 4241 e 2013 1299.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-2007
-1970
-1973
-1960
-1978
-1993
-2010
-2009
-1993
-1992
-1988
-1973
-1991
-1956
-1975
-1975
-1959
-1977
-1956
-1969
-1962
-1956
-1957
-1976
-1965
-1991
-1969
-1962
-2006
-1967
-1955
-1963
-1962
-2004
-1995
-1955
-1960
-2010
+DFAE (www.dfae.admin.ch/trattati).
 
 0.831.102
 
@@ -1893,16 +1871,19 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Romania
 Senegal
 Serbia
 Slovacchia
 Slovenia
 Spagna
 Svezia
-Svizzera
-Turchia*
+Svizzera*
+Turchia
+Uruguay
 Venezuela
 
+15 ottobre
 22 ottobre
 24 novembre
 1° gennaio
@@ -1911,12 +1892,14 @@ Venezuela
 12 agosto
 18 ottobre
 29 gennaio
+14 ottobre
 5 novembre
 
 *
 
 Entrata in vigore
 
+2009
 1962
 2000 S
 1993 S
@@ -1925,8 +1908,10 @@ Entrata in vigore
 1953
 1977
 1975
+2010
 1982
 
+15 ottobre
 22 ottobre
 20 dicembre
 1° gennaio
@@ -1935,8 +1920,10 @@ Entrata in vigore
 27 aprile
 18 ottobre
 29 gennaio
+14 ottobre
 5 novembre
 
+2010
 1963
 1955
 1993
@@ -1945,6 +1932,7 @@ Entrata in vigore
 1955
 1978
 1976
+2011
 1983
 
 Riserve e dichiarazioni, vedi qui appresso.
