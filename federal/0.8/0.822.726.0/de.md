@@ -4,8 +4,8 @@ sr: "0.822.726.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/887_887_887"
 title: "Übereinkommen Nr. 160 vom 25. Juni 1985 über Arbeitsstatistiken"
 lang: "de"
-version: "2008-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20080708/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20080708-de-pdf-a.pdf"
+version: "2013-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20130418/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20130418-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 1987
 In Kraft getreten für die Schweiz am 7. Mai 1988
 
-(Stand am 8. Juli 2008)
+(Stand am 18. April 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -124,7 +124,8 @@ werden);
 b)
 
 die neuesten Daten oder Zeiträume, für welche die verschiedenen Arten von
-Statistiken verfügbar sind, sowie die Daten ihrer Veröffentlichung oder Verbreitung.
+Statistiken verfügbar sind, sowie die Daten ihrer Veröffentlichung oder
+Verbreitung.
 
 Arbeitsstatistiken
 
@@ -322,9 +323,7 @@ kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr ratifiziert w
 2. Indessen bleibt das vorliegende Übereinkommen nach Form und Inhalt jedenfalls
 in Kraft für die Mitglieder, die dieses, aber nicht das neugefasste Übereinkommen
 ratifiziert haben.
-Art. 26
-Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
-(Es folgen die Unterschriften)
+
 7
 
 SR 0.120
@@ -335,7 +334,17 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 8. Juli 20088
+Art. 26
+Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
+(Es folgen die Unterschriften)
+
+8
+
+0.822.726.0
+
+Arbeitsstatistiken
+
+Geltungsbereich am 18. April 20138
 Vertragsstaaten
 
 Ratifikation
@@ -363,6 +372,7 @@ Griechenlandc
 Guatemalac
 Indieng
 Irlandh
+Israelc
 Italienc
 Kanadai
 Kirgisistanb
@@ -372,6 +382,7 @@ Lettlanda
 Litauenc
 Mauritiusk
 Mexikol
+Moldau
 Neuseelandc
 Niederlandec
 Norwegenc
@@ -380,9 +391,6 @@ Panamak
 Polend
 Portugalc
 Russlandb
-San Marinoc
-Schwedenm
-Schweizm
 
 29. April
 2005
@@ -436,6 +444,8 @@ Schweizm
 1992
 27. Oktober
 1995
+21. Januar
+2010
 8. November 1989
 22. November 1995
 31. März
@@ -451,6 +461,8 @@ Schweizm
 1994
 18. April
 1988
+10. Februar
+2012
 6. November 2001
 5. Oktober
 1990
@@ -465,11 +477,6 @@ Schweizm
 8. Dezember 1993
 27. August
 1990
-1. Juli
-1988
-22. September 1986
-7. Mai
-1987
 
 1. Juli
 1997
@@ -491,6 +498,8 @@ Schweizm
 1993
 27. Oktober
 1996
+21. Januar
+2011
 8. November 1990
 22. November 1996
 31. März
@@ -506,6 +515,8 @@ Schweizm
 1995
 18. April
 1989
+10. Februar
+2013
 6. November 2002
 5. Oktober
 1991
@@ -520,23 +531,18 @@ Schweizm
 8. Dezember 1994
 27. August
 1991
-1. Juli
-1989
-24. April
-1988
-7. Mai
-1988
 
 8
 
-8
-
+AS 1988 887, 1989 1425, 1991 627, 2005 2243, 2008 4215 und 2013 1297.
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+(www.eda.admin.ch/vertraege).
+
+9
 
 0.822.726.0
 
-Arbeitsstatistiken
+Arbeitnehmerschutz
 
 Vertragsstaaten
 
@@ -546,19 +552,28 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
-Slowakein
-Spanieno
-Sri Lankap
-Swasilandq
+San Marinoc
+Schwedenn
+Schweizn
+Slowakeio
+Spanienp
+Sri Lankaq
+Swasilandr
 Tadschikistanb
-Tschechische Republikn
+Tschechische Republiko
+Ungarnc
 Ukraineb
 Vereinigte Staatenc
 Vereinigtes Königreichc
 Gibraltar
-Insel Manr
-Zypernv
+Insel Mans
+Zypernc
 
+1. Juli
+1988
+22. September 1986
+7. Mai
+1987
 1. Januar
 1993 N
 3. Oktober
@@ -569,6 +584,8 @@ Zypernv
 26. November 1993 N
 1. Januar
 1993 N
+9. April
+2010
 15. August
 1991
 11. Juni
@@ -581,6 +598,12 @@ Zypernv
 1993
 1. Dezember 1987
 
+1. Juli
+1989
+24. April
+1988
+7. Mai
+1988
 1. Januar
 1993
 3. Oktober
@@ -591,6 +614,8 @@ Zypernv
 26. November 1993
 1. Januar
 1993
+9. April
+2011
 15. August
 1992
 11. Juni
@@ -621,6 +646,9 @@ o
 p
 q
 r
+s
+
+10
 
 Dieser Staat hat die Art. 7, 12 und 13 von Teil II angenommen.
 Dieser Staat hat die Art. 7–10 von Teil II angenommen.
@@ -634,17 +662,10 @@ Dieser Staat hat die Art. 7, 8, 9 (1) und 10–15 von Teil II angenommen.
 Dieser Staat hat die Art. 7, 8 und 10-15 von Teil II angenommen.
 Dieser Staat hat die Art. 7–10 und 12–15 von Teil II angenommen.
 Dieser Staat hat die Art. 7, 8, 9, 11, 12, 14 und 15 von Teil II angenommen.
+Dieser Staat hat die Artikel 7–13 und 14 Absatz 1 von Teil II angenommen.
 Dieser Staat hat alle Art. von Teil II angenommen, ausgenommen Art. 11.
 Dieser Staat hat die Art. 7–10 und 12–14 von Teil II angenommen.
 Dieser Staat hat die Art. 7-9 und 12-15 von Teil II angenommen.
 Dieser Staat hat die Art. 7, 8, 10, 12, 13 und 15 von Teil II angenommen.
 Dieser Staat hat die Art. 7, 8, 10 und 12–15 von Teil II angenommen.
 Dieser Staat hat die Art. 8–10 und 12–15 von Teil II angenommen.
-
-9
-
-0.822.726.0
-
-10
-
-Arbeitnehmerschutz
