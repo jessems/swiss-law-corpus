@@ -4,8 +4,8 @@ sr: "946.231.138.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/374"
 title: "Ordonnance du 1<sup>er</sup> juin 2012 instituant des mesures à l'encontre de la Guinée-Bissau"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20130201-fr-pdf-a.pdf"
+version: "2013-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20130419/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20130419-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la Guinée-Bissau
 
 946.231.138.3
 
-du 1er juin 2012 (Etat le 1er février 2013)
+du 1er juin 2012 (Etat le 19 avril 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -238,8 +238,8 @@ par les sanctions financières
 
 7
 
-Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+Non publiée au RO (voir RO 2013 255 1221). Le texte de l’annexe peut être commandé
+au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 5
@@ -259,6 +259,6 @@ par les sanctions financières
 
 6
 
-Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+Non publiée au RO (voir RO 2013 255 1221). Le texte de l’annexe peut être commandé
+au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
