@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20130301-de-pdf-a.pdf"
+version: "2013-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20130419/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20130419-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 1. März 2013)
+vom 19. März 2002 (Stand am 19. April 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
@@ -377,9 +377,10 @@ richten
 
 14
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 757). Der Inhalt des Anhangs kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder
-unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 757 1219). Der Inhalt des Anhangs
+kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden
+oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos
+eingesehen werden.
 
 7
 
