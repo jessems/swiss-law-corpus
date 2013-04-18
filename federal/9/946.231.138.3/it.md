@@ -4,8 +4,8 @@ sr: "946.231.138.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/374"
 title: "Ordinanza del 1° giugno 2012 che istituisce provvedimenti nei confronti della Guinea-Bissau"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20130201-it-pdf-a.pdf"
+version: "2013-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20130419/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20130419-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Guinea-Bissau
 
 946.231.138.3
 
-del 1° giugno 2012 (Stato 1° febbraio 2013)
+del 1° giugno 2012 (Stato 19 aprile 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -225,10 +225,10 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 4
 
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni / Embarghi
+Non pubblicato nella RU (vedi RU 2013 255 e 1221). È possibile ordinare il contenuto
+degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+economica esterna > Sanzioni / Embarghi.
 
 946.231.138.3
 
@@ -243,10 +243,10 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 8
 
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni / Embarghi
+Non pubblicato nella RU (vedi RU 2013 255 e 1221). È possibile ordinare il contenuto
+degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+economica esterna > Sanzioni / Embarghi.
 
 5
 

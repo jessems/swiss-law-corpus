@@ -4,8 +4,8 @@ sr: "946.231.138.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/374"
 title: "Verordnung vom 1. Juni 2012 über Massnahmen gegenüber Guinea-Bissau"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20130201-de-pdf-a.pdf"
+version: "2013-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20130419/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20130419-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.138.3
 
-vom 1. Juni 2012 (Stand am 1. Februar 2013)
+vom 1. Juni 2012 (Stand am 19. April 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -215,10 +215,8 @@ Finanzsanktionen richten
 
 4
 
-In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
-www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
-werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 1221). Der Inhalt des Anhangs kann
+beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 Massnahmen gegenüber Guinea-Bissau
 
@@ -233,10 +231,8 @@ Finanzsanktionen richten
 
 8
 
-In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
-www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
-werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 1221). Der Inhalt des Anhangs kann
+beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 5
 
