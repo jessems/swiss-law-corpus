@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/171187/fr"
+version: "2013-04-20"
+source: "https://www.lexfind.ch/tolv/171189/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -136,7 +136,28 @@ c) lorsque des raisons de sécurité le justifient. (54)
 Art. 21(28) Personne dangereuse pour elle-même ou pour autrui ou perturbant l’ordre public
 Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, elle peut être placée dans les locaux de la police sur ordre d’un officier, pour la durée la plus brève
 possible. Lorsqu’elle présente un danger, pour elle-même ou pour autrui, elle est examinée sans délai par un médecin.
-Art. 22(47)
+Art. 21A(64) Observation préventive
+1 Avant l’ouverture d’une procédure pénale et afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut observer secrètement des
+personnes et des choses dans des lieux librement accessibles aux conditions suivantes :
+a) il existe des indices sérieux qu’une infraction pourrait être commise;
+b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+2 Lors de l’observation, la police peut avoir recours à des enregistrements audio ou vidéo ou à d’autres moyens techniques.
+3 Au-delà de 30 jours, l’autorisation du procureur de permanence est requise pour que l’observation se poursuive.
+Art. 21B(64) Recherches préventives secrètes
+Afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut engager un de ses membres, dont l’identité et la fonction ne sont pas décelables,
+au cours d’interventions brèves et sans utilisation d’une identité d’emprunt, aux conditions suivantes :
+a) il existe des indices sérieux qu’une infraction pourrait être commise;
+b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+Art. 22(64) Enquête sous couverture
+1 Avant l’ouverture d’une instruction pénale et afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut mener des enquêtes sous
+couverture aux conditions suivantes :
+a) il existe des indices sérieux qu’une infraction pourrait être commise;
+b) la gravité ou la particularité de l’infraction considérée le justifie;
+c) d’autres mesures d’enquête n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+2 Seul un membre de la police peut procéder à des actes d’enquête sous couverture.
+3 Le chef de la police peut doter l’agent infiltré d’une identité d’emprunt.
+4 La mise en œuvre d’actes d’enquête sous couverture est soumise à l’autorisation du chef du département.
+5 L’article 151 du code de procédure pénale suisse, du 5 octobre 2007, s’applique par analogie.
 
 Section 2(54) Mesures d’éloignement
 Art. 22A(51) Motifs
@@ -151,6 +172,7 @@ Art. 22B(51) Décision
 bureau de police pour lui notifier une décision écrite.
 3 La décision écrite, prononcée par un officier de police, doit mentionner :
 a) la durée de la mesure d’éloignement, qui ne peut excéder 3 mois;
+
 b) la désignation exacte du lieu ou du périmètre interdit;
 c) une description sommaire du comportement justifiant la décision;
 d) le fait que la décision est signifiée sous la menace des peines de l’article 292 du code pénal;
@@ -169,7 +191,6 @@ Chapitre V(28) Rétention policière
 Art. 23(28) Registre des violons
 Toute personne placée aux violons est inscrite dans un registre sur lequel figurent les dates et heures d’entrée et de sortie, le motif de la rétention et un inventaire des objets
 personnels.
-
 Art. 24(28) Equipement des cellules
 1 Chaque cellule est équipée d’un dispositif d’appel, d’un matelas et de couvertures.
 2 Les violons comprennent des installations sanitaires adéquates.
@@ -228,6 +249,7 @@ Art. 27(39) Promotions
 3 Les agents de la police de la sécurité internationale qui possèdent les aptitudes et les qualifications requises sont promus :
 – dès la 6 e année : appointé;
 – dès la 12e année : caporal.
+
 4 Jusqu'à sous-brigadier dans la gendarmerie, inspecteur principal dans la police judiciaire et caporal dans la police de la sécurité internationale, un refus de promotion peut faire l'objet
 d'un recours à la chambre administrative de la Cour de justice(60).(48)
 5 Pour tous les grades supérieurs, le Conseil d'Etat statue en dernier ressort dans les limites de l'alinéa 6, compte tenu des compétences, qualités, états de service, ancienneté des
@@ -248,7 +270,6 @@ Activité hors service
 
 2 Ils ne peuvent, sans l’autorisation du Conseil d’Etat, exercer une activité étrangère à leur service.
 Mutations
-
 3 Le commandant de la gendarmerie, le chef de la police judiciaire et le chef de la police de la sécurité internationale décident de l'affectation de leurs collaborateurs selon leurs
 aptitudes et les besoins. La durée de l'affectation à un poste de travail dépend des exigences du service.(39)
 Art. 30A(36) Heures supplémentaires
@@ -306,6 +327,7 @@ se faire assister d'un représentant de son association professionnelle.(44)
 2 Sauf les cas de crime ou de délit, la réduction du traitement pour une durée déterminée, la dégradation et la révocation ne peuvent être prononcées sans qu'une enquête
 administrative, dont l'intéressé est immédiatement informé, ait été ordonnée par le chef du département et sans qu'il ait été entendu par ce magistrat. (44) Les résultats de l'enquête et la
 sanction proposée sont communiqués à l'intéressé afin qu'il puisse faire valoir ses observations éventuelles.(39)
+
 3 Si la révocation est envisagée, le fonctionnaire de police a le droit de demander à être entendu par une délégation de 3 membres du Conseil d’Etat.
 4 Dans les cas visés aux alinéas 2 et 3, l’intéressé est informé dès l’ouverture de l’enquête qu’il peut se faire assister d’un représentant de son association professionnelle ou d’un
 avocat.
@@ -328,7 +350,6 @@ Art. 39(28) Suspension provisoire
 1 Dans l’attente du résultat de l’enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement
 le fonctionnaire de police auquel il est reproché un manquement incompatible avec les devoirs d’un agent assermenté, ou susceptible de nuire à son autorité.
 2 Cette décision est notifiée par lettre motivée.
-
 3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat.
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine.
 5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance de l'Etat de Genève sont réservés. (63)
@@ -388,6 +409,7 @@ Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelle
 Art. 46(39)
 Art. 47(57) Indemnité pour risques inhérents à la fonction
 Les fonctionnaires de police reçoivent une indemnité pour les risques inhérents à leur fonction.
+
 Art. 48(57) Equipement
 L'Etat fournit aux membres du corps de police l'équipement nécessaire à l'accomplissement de leurs missions.
 Art. 49(57) Autres prestations
@@ -407,7 +429,6 @@ dans les limites prévues à l’article 62 de la loi sur l’assurance-maladie 
 caisses-maladie, du 18 septembre 1992, et prend dans ce cadre à sa charge la franchise ainsi que la participation de 10% sur les frais ambulatoires et pharmaceutiques. Pour les
 fonctionnaires de police exerçant une activité à temps partiel, seules les cotisations sont payées par l’Etat proportionnellement au taux d’activité de ces derniers.
 3 Les personnes mentionnées à l’alinéa 1 qui cessent leur activité pour des raisons d’âge, de maladie et d’invalidité ou qui sont transférées dans une autre administration en application
-
 de l’article 42, alinéa 2, de la présente loi peuvent demeurer assurées dans le contrat mentionné à l’alinéa 2. Elles sont alors personnellement redevables des cotisations, la prise en
 charge de l’Etat se limitant au remboursement de la franchise et de la participation de 10% sur les frais ambulatoires et pharmaceutiques pour les cas de maladie et d’accident
 survenus dans l’accomplissement de leur activité professionnelle.
@@ -555,8 +576,8 @@ n.t. : 36/1, 45/a, 45/e
 36. n. : 30A; n.t. : 30/1
 37. n. : 5A; a. : 4/10
 38. n.t. : 33
-39. n. : 26A, chap. VIA, 43A-43D,
-n.t. : 6, 7, 8, 13/1, 14/1, 25A/2, 25A/5, 27, 28/1, 30/1, 30/3, 30A/3, 31/2, 36, 37/2, 39/5, 40/1-2, 44, 45,
+39. n. : 26A, chap. VIA, 43A-43D:
+n.t. : 6, 7, 8, 13/1, 14/1, 25A/2, 25A/5, 27, 28/1, 30/1, 30/3, 30A/3, 31/2, 36, 37/2, 39/5, 40/1-2, 44, 45;
 a. : 26/4, 46
 40. n. : 4/5bis; n.t. : 4/5d
 41. n.t. : 38
@@ -696,6 +717,7 @@ n.t. : 28
 61. n.t. : 28/1
 62. n.t. : rectification selon 7C/1, B 2 05 (1, 22D/3)
 63. n.t. : 36/4, 39/5, 43D/1
+64. n. : 21A, 21B, 22
 
 18.05.2010
 31.08.2010
@@ -703,6 +725,7 @@ n.t. : 28
 15.04.2011
 03.09.2012
 14.09.2012
+21.02.2013
 
 01.01.2011
 18.05.2010
@@ -711,3 +734,4 @@ n.t. : 28
 01.07.2011
 03.09.2012
 23.03.2013
+20.04.2013
