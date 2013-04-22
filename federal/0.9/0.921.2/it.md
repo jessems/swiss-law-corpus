@@ -4,8 +4,8 @@ sr: "0.921.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/245"
 title: "Convenzione del 28 agosto 2003 sull'Istituto forestale europeo"
 lang: "it"
-version: "2011-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20110507/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20110507-it-pdf-a.pdf"
+version: "2013-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20130423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20130423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -41,6 +41,7 @@ forestale in un quadro internazionale;
 auspicando di perseguire, a livello internazionale, la cooperazione in materia di
 silvicoltura e di ricerca forestale, evitando in tal modo la duplicazione dei lavori;
 hanno convenuto quanto segue:
+
 Art. 1
 
 L’Istituto
@@ -51,11 +52,9 @@ Art. 2
 Scopo e funzioni
 
 1. Lo scopo dell’Istituto è di garantire la ricerca a livello pan-europeo tenendo
-presente la politica forestale, con i suoi aspetti ambientali, l’ecologia, i suoi molteplici usi, la ricerca e il benessere delle foreste europee, l’approvvigionamento e il
-
-RU 2011 1619; FF 2010 289
+presente la politica forestale, con i suoi aspetti ambientali, l’ecologia, i suoi molteRU 2011 1619; FF 2010 289
 1
-Traduzione dal testo originale inglese.
+Dal testo originale inglese.
 2
 RU 2011 1617
 
@@ -65,6 +64,7 @@ RU 2011 1617
 
 Foreste
 
+plici usi, la ricerca e il benessere delle foreste europee, l’approvvigionamento e il
 mercato di legname ed altri prodotti forestali in modo da promuovere la conservazione e la gestione sostenibile delle foreste in Europa.
 2. Per poter conseguire il suo fine l’Istituto:
 a)
@@ -115,6 +115,8 @@ Organi
 Gli organi dell’istituto sono:
 –
 
+2
+
 il Consiglio;
 
 –
@@ -129,19 +131,17 @@ il Comitato direttivo; e
 
 il Segretariato, presieduto dal Direttore.
 
+Istituto forestale europeo. Conv.
+
 Art. 6
+
+0.921.2
 
 Il Consiglio
 
 1. Il Consiglio è composto dai rappresentanti dei Membri e si riunisce in sessioni
 ordinarie da tenersi ogni tre anni. Una sessione straordinaria può essere tenuta a
 richiesta di un Membro o del Comitato direttivo, quando la richiesta abbia l’approvazione della maggioranza semplice dei Membri.
-2
-
-Istituto forestale europeo
-
-0.921.2
-
 2. Il Consiglio:
 a)
 
@@ -212,20 +212,18 @@ g)
 
 approva ed emenda le sue Norme statutarie.
 
+3
+
+0.921.2
 Art. 8
+
+Foreste
 
 Il Comitato direttivo
 
 1. Il Comitato direttivo è composto da otto persone con specifiche competenze nel
 campo di attività dell’Istituto. I membri del Comitato direttivo possono restare in
 carica per non più di due mandati consecutivi.
-
-3
-
-0.921.2
-
-Foreste
-
 2. a)
 
 Quattro membri del Comitato direttivo sono nominati dal Consiglio per un
@@ -293,14 +291,18 @@ Il Segretariato
 1. Il Segretariato è presieduto dal Direttore e composto dal personale dell’Istituto.
 2. Il Direttore, in osservanza delle disposizioni generali del Consiglio, della Conferenza e del Comitato direttivo, assume il personale necessario per i fini dell’Istituto e
 per corrispondere agli adempimenti che lui stesso può determinare.
+
+4
+
+Istituto forestale europeo. Conv.
+
 Art. 10
+
+0.921.2
 
 Risorse finanziarie
 
 Le risorse finanziarie necessarie per il funzionamento dell’Istituto sono fornite da:
-
-4
-
 a)
 
 Membri associati e Membri affiliati, per mezzo delle quote partecipative;
@@ -313,11 +315,7 @@ c)
 
 ogni altra possibile fonte.
 
-Istituto forestale europeo
-
 Art. 11
-
-0.921.2
 
 Budget e resoconti
 
@@ -354,7 +352,13 @@ sottoscritta. Gli strumenti di adesione sono depositati presso il depositario.
 4. Ai fini della presente Convenzione, per Stato europeo si intende uno Stato che è
 chiamato a far parte della Commissione economica per l’Europa delle Nazioni
 Unite, come Stato europeo.
+
+5
+
+0.921.2
 Art. 15
+
+Foreste
 
 Entrata in vigore
 
@@ -366,12 +370,7 @@ ratifica, accetta, approva o aderisce alla presente Convenzione successivamente 
 deposito dell’ottavo strumento di ratifica, accettazione, approvazione o adesione, la
 Convenzione entra in vigore dal sessantesimo giorno a decorrere dalla data del
 deposito, da parte di tale Stato o organizzazione di integrazione economica regionale, del suo strumento di ratifica, accettazione, approvazione o adesione.
-5
-
-0.921.2
 Art. 16
-
-Foreste
 
 Disposizioni transitorie
 
@@ -407,19 +406,18 @@ Recesso
 Ciascuna Parte contraente può recedere dalla Convenzione mediante comunicazione
 scritta trasmessa al depositario. Il recesso ha effetto a partire dall’anno successivo al
 ricevimento della comunicazione da parte del depositario.
+6
+
+Istituto forestale europeo. Conv.
+
 Art. 19
+
+0.921.2
 
 Estinzione
 
 La presente Convenzione cessa se in qualunque momento successivo alla sua entrata
 in vigore le Parti contraenti diventano di numero inferiore ad otto.
-
-6
-
-Istituto forestale europeo
-
-0.921.2
-
 In fede di che, i sottoscritti, a ciò debitamente autorizzati dai rispettivi governi,
 hanno sottoscritto la presente Convenzione.
 Fatta in lingua inglese a Joensuu, il 28 agosto 2003.
