@@ -4,23 +4,23 @@ sr: "0.921.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/245"
 title: "Übereinkommen vom 28. August 2003 über das Europäische Forstinstitut"
 lang: "de"
-version: "2011-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20110507/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20110507-de-pdf-a.pdf"
+version: "2013-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20130423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20130423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.921.2
+Authentifizierter Text
 
-Übersetzung1
+0.921.2
 
 Übereinkommen
 über das Europäische Forstinstitut
 Abgeschlossen in Joensuu am 28. August 2003
-Von der Bundesversammlung genehmigt am 1. Oktober 20102
+Von der Bundesversammlung genehmigt am 1. Oktober 20101
 Schweizerische Ratifikationsurkunde hinterlegt am 8. März 2011
 In Kraft getreten für die Schweiz am 7. Mai 2011
 
-(Stand am 7. Mai 2011)
+(Stand am 23. April 2013)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Folgenden als «Vertragsparteien» bezeichnet,
@@ -41,6 +41,7 @@ von dem Wunsch geleitet, in der Forstwirtschaft und in der Waldforschung auf
 internationaler Grundlage zusammenzuarbeiten und gleichzeitig Doppelarbeit zu
 vermeiden,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Das Institut
@@ -50,8 +51,6 @@ als internationale Organisation errichtet. Es hat seinen Sitz in Joensuu, Finnla
 
 AS 2011 1619; BBl 2010 333
 1
-Übersetzung des englischen Originaltextes.
-2
 AS 2011 1617
 
 1
@@ -113,7 +112,7 @@ nicht am Beschlussverfahren des Instituts teil.
 
 2
 
-Europäisches Forstinstitut
+Europäisches Forstinstitut. Übereink.
 
 Art. 5
 
@@ -284,7 +283,7 @@ i)
 
 die in Artikel 7 Absatz 1 genannten Vorschriften festzulegen.
 
-Europäisches Forstinstitut
+Europäisches Forstinstitut. Übereink.
 
 Art. 9
 
@@ -393,7 +392,7 @@ Voraus verteilt. Bei einem schriftlichen Verfahren legt der Verwahrer die Frist 
 die Antworten fest.
 6
 
-Europäisches Forstinstitut
+Europäisches Forstinstitut. Übereink.
 
 0.921.2
 
@@ -425,7 +424,7 @@ Geschehen zu Joensuu am 28. August 2003 in englischer Sprache.
 
 Forstwesen
 
-Geltungsbereich am 28. März 20113
+Geltungsbereich am 28. März 20112
 Vertragsstaaten
 
 Ratifikation
@@ -534,9 +533,9 @@ Vereinigtes Königreich
 15. Januar
 2008
 
-3
+2
 
 8
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
