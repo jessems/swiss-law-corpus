@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Convention internationale du 15 décembre 1997 pour la répression des attentats terroristes à l'explosif"
 lang: "fr"
-version: "2010-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20100720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20100720-fr-pdf-a.pdf"
+version: "2013-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20130423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20130423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 20
+(Etat le 23
 
-juillet 2010)
+avril 2013)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -483,7 +483,7 @@ respectifs, ont signé la présente Convention, qui a été ouverte à la signat
 de l’Organisation des Nations Unies à New York, le 12 janvier 1998.
 (Suivent les signatures)
 
-Champ d’application le 20 juillet 20103
+Champ d’application le 23 avril 20133
 Etats parties
 
 Ratification
@@ -648,9 +648,10 @@ Entrée en vigueur
 2006
 2005
 
-RO 2004 2531, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603 et 2010 3459.
+RO 2004 2531, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603, 2010 3459,
+2013 1321.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 11
 
@@ -799,7 +800,7 @@ Entrée en vigueur
 2007 A
 2003 A
 2001
-2003
+2003 A
 1999
 2006 A
 2005
@@ -1132,8 +1133,11 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* ** c
-Antilles néerlandaises*
 Aruba*
+Curaçao*
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)*
+Sint Maarten*
 Pérou
 Philippines
 Pologne**
@@ -1144,11 +1148,14 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni**
+Ile de Man
+Jersey
 Russie
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Sainte-Lucie*
 Salomon, Iles
 Sao Tomé-et-Principe
 Sénégal
@@ -1165,21 +1172,39 @@ Suisse
 Swaziland
 Tadjikistan
 Tanzanie
-Thaïlande
+Thaïlande*
 Togo
-Tonga
-Trinité-et-Tobago
-Tunisie*
-Turkménistan
-Turquie*
-Ukraine*
 
 5 mars
 30 septembre
 22 septembre
 7 février
-22 mars
 8 février
+22 mars
+
+1999
+2003 A
+2004 A
+2002
+2005
+2010
+
+23 mai
+30 octobre
+22 octobre
+9 mars
+8 février
+22 mars
+
+2001
+2003
+2004
+2003
+2005
+2010
+
+22 mars
+22 mars
 10 novembre
 7 janvier
 3 février
@@ -1190,11 +1215,14 @@ Ukraine*
 6 septembre
 29 juillet
 7 mars
+1er juin
+16 avril
 8 mai
 13 mai
 16 novembre
 12 mars
 15 septembre
+17 octobre
 24 septembre
 12 avril
 27 octobre
@@ -1213,23 +1241,9 @@ Ukraine*
 22 janvier
 12 juin
 10 mars
-9 décembre
-2 avril
-22 avril
-25 juin
-30 mai
-26 mars
 
-14
-
-Entrée en vigueur
-
-1999
-2003 A
-2004 A
-2002
 2010
-2005
+2010
 2001 A
 2004
 2004
@@ -1240,11 +1254,14 @@ Entrée en vigueur
 2000
 2004
 2001
+2012
+2013
 2001
 2002 A
 2001 A
 2002 A
 2005 A
+2012 A
 2009 A
 2006 A
 2003 A
@@ -1263,19 +1280,9 @@ Entrée en vigueur
 2003 A
 2007 A
 2003
-2002 A
-2001 A
-2005 A
-1999
-2002
-2002 A
 
-23 mai
-30 octobre
-22 octobre
-9 mars
 22 mars
-8 février
+22 mars
 10 décembre
 6 février
 4 mars
@@ -1284,13 +1291,16 @@ Entrée en vigueur
 20 mars
 20 novembre
 23 mai
-28 septembre
+28 août
 23 mai
+1er juillet
+16 mai
 7 juin
 12 juin
 16 décembre
 11 avril
 15 octobre
+16 novembre
 24 octobre
 12 mai
 26 novembre
@@ -1309,19 +1319,9 @@ Entrée en vigueur
 21 février
 12 juillet
 9 avril
-8 janvier
-23 mai
-22 mai
-23 mai
-29 juin
-25 avril
 
-2001
-2003
-2004
-2003
 2010
-2005
+2010
 2001
 2004
 2004
@@ -1332,11 +1332,14 @@ Entrée en vigueur
 2001
 2004
 2001
+2012
+2013
 2001
 2002
 2001
 2002
 2005
+2012
 2009
 2006
 2003
@@ -1355,36 +1358,39 @@ Entrée en vigueur
 2003
 2007
 2003
-2003
-2001
-2005
-2001
-2002
-2002
 
-Répression des attentats terroristes à l'explosif
+14
+
+Entrée en vigueur
 
 0.353.21
+
+Répression des attentats terroristes à l'explosif
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Tonga
+Trinité-et-Tobago
+Tunisie*
+Turkménistan
+Turquie*
+Ukraine*
 Uruguay*
 Venezuela*
 Yémen
 
-10 novembre 2001
-23 septembre 2003
+9 décembre
+2 avril
+22 avril
+25 juin
+30 mai
+26 mars
+10 novembre
+23 septembre
 23 avril
-2001 A
-
-10 décembre
-23 octobre
-23 mai
 
 *
 **
@@ -1393,6 +1399,34 @@ a
 b
 c
 
+Entrée en vigueur
+
+2002 A
+2001 A
+2005 A
+1999
+2002
+2002 A
+2001
+2003
+2001 A
+
+8 janvier
+23 mai
+22 mai
+23 mai
+29 juin
+25 avril
+10 décembre
+23 octobre
+23 mai
+
+2003
+2001
+2005
+2001
+2002
+2002
 2001
 2003
 2001
@@ -1400,7 +1434,7 @@ c
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas aux îles Féroé et au Groenland.
