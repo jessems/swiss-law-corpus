@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Regionales Übereinkommen vom 15. Juni 2011 über Pan-Europa-Mittelmeer-Präferenzursprungsregeln (mit Anlagen)"
 lang: "de"
-version: "2012-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20120629/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20120629-de-pdf-a.pdf"
+version: "2013-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20130423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20130423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -53,7 +53,6 @@ das Königreich Dänemark für die Färöer Inseln,
 nachstehend «die Färöer-Inseln» genannt,
 nachstehend gemeinsam «Vertragsparteien» genannt,
 in der Erwägung,
-
 AS 2012 117
 1
 Übersetzung des englischen Originaltextes.
@@ -598,11 +597,7 @@ werden.
 
 2. Absatz 1 Buchstabe c gilt nur, wenn zwischen der einführenden Vertragspartei
 und den EWR-Staaten Freihandelsabkommen anwendbar sind.
-Art. 3
 
-Ursprungskumulierung
-
-1. Unbeschadet des Artikels 2 Absatz 1 gelten als Ursprungserzeugnisse der ausführenden Vertragspartei Erzeugnisse, die in eine andere Vertragspartei ausgeführt
 5
 6
 
@@ -613,9 +608,13 @@ Ursprung in Liechtenstein als Produkte mit Ursprung in der Schweiz.
 11
 
 0.946.31
+Art. 3
 
 Aussenhandel
 
+Ursprungskumulierung
+
+1. Unbeschadet des Artikels 2 Absatz 1 gelten als Ursprungserzeugnisse der ausführenden Vertragspartei Erzeugnisse, die in eine andere Vertragspartei ausgeführt
 werden und dort unter Verwendung von Vormaterialien mit Ursprung in der
 Schweiz (einschliesslich Liechtensteins)7, Island, Norwegen, der Türkei oder in der
 Europäischen Union gewonnen oder hergestellt worden sind, sofern die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung über die in Artikel 6 genannte Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in
@@ -656,19 +655,19 @@ b)
 die Vormaterialien und Erzeugnisse die Ursprungseigenschaft aufgrund von
 Ursprungsregeln erworben haben, die mit den Regeln dieses Übereinkommens identisch sind, und
 
-c)
-
-Bekanntmachungen über die Erfüllung der Voraussetzungen, die für die
-Anwendung der Kumulierung erforderlich sind, im Amtsblatt der Europäischen Union (Reihe C) und im Gebiet der Vertragsparteien, mit denen die
-jeweiligen Abkommen geschlossen wurden, nach deren eigenen Verfahren
-veröffentlicht worden sind.
-
 Das Fürstentum Liechtenstein bildet mit der Schweiz eine Zollunion und ist Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum.
 SR 0.632.21
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
+c)
+
 0.946.31
+
+Bekanntmachungen über die Erfüllung der Voraussetzungen, die für die
+Anwendung der Kumulierung erforderlich sind, im Amtsblatt der Europäischen Union (Reihe C) und im Gebiet der Vertragsparteien, mit denen die
+jeweiligen Abkommen geschlossen wurden, nach deren eigenen Verfahren
+veröffentlicht worden sind.
 
 Die Kumulierung nach diesem Artikel ist ab dem Tag zulässig, der in der Bekanntmachung im Amtsblatt der Europäischen Union (Reihe C) angegeben ist.
 Die Vertragsparteien teilen den anderen Vertragsparteien, mit denen die jeweiligen
@@ -738,6 +737,11 @@ a)
 
 die in der ausführenden Vertragspartei ins Schiffsregister eingetragen oder
 dort angemeldet sind;
+13
+
+0.946.31
+
+Aussenhandel
 
 b)
 
@@ -747,16 +751,11 @@ c)
 
 die mindestens zur Hälfte Eigentum von Staatsangehörigen der ausführenden Vertragspartei oder einer Gesellschaft sind, die ihren Hauptsitz in der
 ausführenden Vertragspartei hat, bei der der oder die Geschäftsführer, der
-13
-
-0.946.31
-
-Aussenhandel
-
 Vorsitzende des Vorstands oder Aufsichtsrats und die Mehrheit der Mitglieder dieser Organe Staatsangehörige der ausführenden Vertragspartei sind
 und bei der – im Fall von Personengesellschaften oder Gesellschaften mit
 beschränkter Haftung – ausserdem das Geschäftskapital mindestens zur
 Hälfte der ausführenden Vertragspartei oder öffentlich-rechtlichen Körperschaften oder Staatsangehörigen der genannten Vertragspartei gehört;
+
 d)
 
 deren Kapitän und Offiziere Staatsangehörige der ausführenden Vertragspartei sind, und
@@ -801,7 +800,6 @@ dieses Absatzes nicht überschritten werden.
 Dieser Absatz gilt nicht für Erzeugnisse der Kapitel 50–63 des Harmonisierten
 Systems.
 3. Die Absätze 1 und 2 gelten vorbehaltlich des Artikels 6.
-
 14
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
