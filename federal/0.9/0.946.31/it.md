@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Convenzione regionale del 15 giugno 2011 sulle norme di origine preferenziali paneuromediterranee (con all.)"
 lang: "it"
-version: "2012-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20120629/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20120629-it-pdf-a.pdf"
+version: "2013-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20130423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20130423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
