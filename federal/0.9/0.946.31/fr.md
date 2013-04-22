@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Convention régionale du 15 juin 2011 sur les règles d'origine préférentielles paneuroméditerranéennes (avec annexes)"
 lang: "fr"
-version: "2012-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20120629/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20120629-fr-pdf-a.pdf"
+version: "2013-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20130423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20130423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à Bruxelles le 15 juin 2011
 Instrument d’acceptation déposé par la Suisse le 28 novembre 2011
 Entrée en vigueur pour la Suisse le 1er janvier 2012
 
-(Etat le 29 juin 2012)
+(Etat le 23 avril 2013)
 
 L’Union européenne,
 l’Islande,
@@ -884,10 +884,7 @@ l)
 l’apposition ou l’impression sur les produits ou sur leurs emballages de marques, d’étiquettes, de logos et d’autres signes distinctifs similaires;
 
 m) le simple mélange de produits, même d’espèces différentes;
-n)
-
-le mélange de sucre et de toute autre matière;
-
+n)9 le mélange de sucre à toute matière;
 o)
 
 le simple assemblage de parties en vue de constituer un produit complet ou
@@ -915,8 +912,12 @@ fondée sur la nomenclature du système harmonisé.
 Il s’ensuit que:
 a)
 
+9
+
 lorsqu’un produit composé d’un groupe ou assemblage d’articles est classé
 dans une seule position aux termes du système harmonisé, l’ensemble constitue l’unité à prendre en considération;
+
+RO 2013 1207
 
 15
 
@@ -5131,8 +5132,8 @@ Tranchage, rabotage, ponçage ou collage par assemblage en bout
 Ponçage ou collage par assemblage en bout
 Transformation sous forme de baguettes ou de
 moulures
-Baguettes et moulures en bois pour meubles,
 Transformation sous forme de baguettes ou de
+Baguettes et moulures en bois pour meubles,
 cadres, décors intérieurs, conduites électriques et moulures
 similaires
 Caisses, caissettes, cageots, cylindres et emballa- Fabrication à partir de planches non coupées à
