@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Internationales Übereinkommen vom 15. Dezember 1997 zur Bekämpfung terroristischer Bombenanschläge"
 lang: "de"
-version: "2010-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20100720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20100720-de-pdf-a.pdf"
+version: "2013-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20130423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20130423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 23. September 2003
 In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 20. Juli 2010)
+(Stand am 23. April 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend
@@ -501,7 +501,7 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Auslieferung
 
-Geltungsbereich am 20. Juli 20104
+Geltungsbereich am 23. April 20134
 Vertragsstaaten
 
 Ratifikation
@@ -679,9 +679,8 @@ Dschibuti
 
 12
 
-AS 2004 2531, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603 und 2010 3459.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 2531, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603, 2010 3459 und
+2013 1321. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.353.21
 
@@ -737,8 +736,6 @@ Kuwait*
 Laos*
 Lesotho
 Lettland
-Liberia
-Libyen
 
 15. Mai
 2003 B
@@ -812,9 +809,6 @@ Libyen
 2002 B
 12. November 2001 B
 25. November 2002 B
-5. März
-2003 B
-22. September 2000 B
 
 14. Juni
 2003
@@ -893,10 +887,7 @@ Libyen
 21. September 2002
 12. Dezember 2001
 25. Dezember 2002
-4. April
-2003
-23. Mai
-2001
+
 13
 
 0.353.21
@@ -910,6 +901,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Liberia
+Libyen
 Liechtenstein
 Litauen
 Luxemburg
@@ -937,7 +930,10 @@ Neuseeland** b
 Nicaragua
 Niederlande* ** c
 Aruba*
-Niederländische Antillen*
+Curaçao*
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba*
+Sint Maarten*
 Niger
 Niue
 Norwegen
@@ -948,13 +944,10 @@ Panama
 Papua-Neuguinea
 Paraguay
 Peru
-Philippinen
-Polen**
-Portugal*
-Ruanda
-Rumänien
-Russland
 
+5. März
+2003 B
+22. September 2000 B
 26. November 2002 B
 17. März
 2004
@@ -971,7 +964,7 @@ Russland
 9. Mai
 2007 B
 27. Januar
-2003
+2003 B
 30. April
 2003 B
 24. Januar
@@ -1001,32 +994,11 @@ Russland
 2005
 22. März
 2010
-26. Oktober
-2004 B
-22. Juni
-2009 B
-20. September 1999
-6. September 2000
-13. August
-2002 B
-14. November 2001 B
-5. März
-1999
-30. September 2003 B
-22. September 2004 B
-10. November 2001 B
-7. Januar
-2004
-3. Februar
-2004
-10. November 2001
-13. Mai
-2002 B
-29. Juli
-2004
-8. Mai
-2001
 
+4. April
+2003
+23. Mai
+2001
 26. Dezember 2002
 16. April
 2004
@@ -1075,6 +1047,30 @@ Russland
 2005
 22. März
 2010
+
+22. März
+2010
+22. März
+2010
+26. Oktober
+2004 B
+22. Juni
+2009 B
+20. September 1999
+6. September 2000
+13. August
+2002 B
+14. November 2001 B
+5. März
+1999
+30. September 2003 B
+22. September 2004 B
+10. November 2001 B
+
+22. März
+2010
+22. März
+2010
 25. November 2004
 22. Juli
 2009
@@ -1091,16 +1087,6 @@ Russland
 22. Oktober
 2004
 10. Dezember 2001
-6. Februar
-2004
-4. März
-2004
-10. Dezember 2001
-12. Juni
-2002
-28. September 2004
-7. Juni
-2001
 
 14
 
@@ -1115,6 +1101,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Philippinen
+Polen**
+Portugal*
+Ruanda
+Rumänien
+Russland
 Salomoninseln
 San Marino
 São Tomé und Príncipe
@@ -1131,13 +1123,14 @@ Slowenien
 Spanien* **
 Sri Lanka
 St. Kitts und Nevis
+St. Lucia*
 St. Vincent und die Grenadinen
 Südafrika
 Sudan*
 Swasiland
 Tadschikistan
 Tansania
-Thailand
+Thailand*
 Togo
 Tonga
 Trinidad und Tobago
@@ -1153,8 +1146,18 @@ Usbekistan
 Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten* **
-Vereinigtes Königreich**
 
+7. Januar
+2004
+3. Februar
+2004
+10. November 2001
+13. Mai
+2002 B
+29. Juli
+2004
+8. Mai
+2001
 24. September 2009 B
 12. März
 2002 B
@@ -1179,6 +1182,8 @@ Vereinigtes Königreich**
 23. März
 1999
 16. November 2001 B
+17. Oktober
+2012 B
 15. September 2005 B
 1. Mai
 2003
@@ -1213,9 +1218,18 @@ Vereinigtes Königreich**
 23. September 2005 B
 26. Juni
 2002
-7. März
-2001
 
+6. Februar
+2004
+4. März
+2004
+10. Dezember 2001
+12. Juni
+2002
+28. August
+2004
+7. Juni
+2001
 24. Oktober
 2009
 11. April
@@ -1244,6 +1258,7 @@ Vereinigtes Königreich**
 23. Mai
 2001
 16. Dezember 2001
+16. November 2012
 15. Oktober
 2005
 31. Mai
@@ -1285,9 +1300,6 @@ Vereinigtes Königreich**
 2005
 26. Juli
 2002
-23. Mai
-2001
-
 15
 
 0.353.21
@@ -1299,9 +1311,15 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Vereinigtes Königreich**
+Insel Man
+Jersey
 Zentralafrikanische Republik
 Zypern*
 
+7. März
+1. Juni
+16. April
 19. Februar
 24. Januar
 
@@ -1316,32 +1334,29 @@ c
 
 Inkrafttreten
 
+2001
+2012
+2013
 2008 B
 2001
 
+23. Mai
+1. Juli
+16. Mai
 20. März
 23. Mai
 
+2001
+2012
+2013
 2008
 2001
 
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
-
-Bekämpfung terroristischer Bombenanschläge
-
-0.353.21
-
-17
-
-0.353.21
-
-18
-
-Auslieferung

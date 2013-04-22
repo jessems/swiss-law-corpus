@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Convenzione internazionale del 15 dicembre 1997 per la repressione degli attentati terroristici con esplosivo"
 lang: "it"
-version: "2010-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20100720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20100720-it-pdf-a.pdf"
+version: "2013-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20130423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20130423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,32 +20,32 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 20 luglio 2010)
+(Stato 23 aprile 2013)
 
 Gli Stati Parte della presente Convenzione,
 avendo presenti gli obiettivi e i principi della Carta delle Nazioni Unite3 relativi al
 mantenimento della pace e della sicurezza internazionali nonché allo sviluppo di
-relazioni di buon vicinato, di amicizia e di cooperazione tra gli Stati,
-profondamente preoccupati dal moltiplicarsi, in tutto il mondo, degli atti di terrorismo in ogni sua forma e manifestazione,
+relazioni di buon vicinato, di amicizia e di cooperazione tra gli Stati;
+profondamente preoccupati dal moltiplicarsi, in tutto il mondo, degli atti di terrorismo in ogni sua forma e manifestazione;
 ricordando la Dichiarazione del cinquantesimo anniversario dell’Organizzazione
-delle Nazioni Unite, in data 24 ottobre 1995,
+delle Nazioni Unite, in data 24 ottobre 1995;
 ricordando altresì la Dichiarazione sulle misure finalizzate ad eliminare il terrorismo
 internazionale annessa alla risoluzione 49/60 che l’Assemblea generale delle Nazioni Unite ha adottato il 9 dicembre 1994, in cui gli «Stati Membri dell’Organizzazione delle Nazioni Unite ribadiscono solennemente la loro condanna categorica,
 in quanto criminali e ingiustificabili, di tutti gli atti, di tutti i metodi e di tutte le
 pratiche terroristiche, ovunque essi siano compiuti e chiunque ne sia l’autore, in
 particolare di quelli che compromettono i rapporti amichevoli tra gli Stati e i popoli
-e minacciano l’integrità territoriale e la sicurezza degli Stati»,
+e minacciano l’integrità territoriale e la sicurezza degli Stati»;
 tenendo presente che d’altra parte la Dichiarazione invita gli Stati «a esaminare
 urgentemente la portata delle disposizioni giuridiche internazionali vigenti relative
 alla prevenzione, alla repressione e all’eliminazione del terrorismo in ogni sua forma
 e manifestazione, al fine di accertarsi dell’esistenza di un ambito giuridico generale
-che includa tutti gli aspetti della questione»,
+che includa tutti gli aspetti della questione»;
 ricordando inoltre la risoluzione 51/210 del 17 dicembre 1996 e la Dichiarazione
 integrativa della Dichiarazione del 1994 sulle misure finalizzate ad eliminare il
-terrorismo internazionale annessa a quest’ultima,
+terrorismo internazionale annessa a quest’ultima;
 notando che gli attentati terroristici perpetrati per mezzo di ordigni esplosivi o di
-altri ordigni micidiali sono sempre più diffusi,
-notando inoltre che gli strumenti giuridici multilaterali esistenti non trattano adeguatamente questo tipo di attentato,
+altri ordigni micidiali sono sempre più diffusi;
+notando inoltre che gli strumenti giuridici multilaterali esistenti non trattano adeguatamente questo tipo di attentato;
 
 RU 2004 2521; FF 2002 4815
 1
@@ -64,9 +64,9 @@ Estradizione
 
 convinti della necessità urgente di sviluppare una cooperazione internazionale tra gli
 Stati per l’elaborazione e l’adozione di misure efficaci destinate a prevenire questo
-tipo di atti terroristici e a perseguire e punire i loro autori,
+tipo di atti terroristici e a perseguire e punire i loro autori;
 considerando che tali attentati sono motivo di viva preoccupazione per l’intera
-comunità internazionale,
+comunità internazionale;
 notando che le attività delle forze armate degli Stati sono disciplinate da norme di
 diritto internazionale che esulano dall’ambito della presente Convenzione e che
 l’esclusione di alcuni atti dal campo di applicazione della Convenzione non giustifica né legittima atti peraltro illeciti e non impedisce l’esercizio di azioni giudiziarie in
@@ -507,7 +507,7 @@ York il 12 gennaio 1998.
 
 Repressione degli attentati terroristici con esplosivo
 
-Campo d'applicazione il 20 luglio 20104
+Campo d’applicazione il 23 aprile 20134
 Stati partecipanti
 
 Ratifica
@@ -550,7 +550,6 @@ Cile*
 Cina*
 Hong Kong
 Macao
-Cipro*
 
 24 settembre
 22 gennaio
@@ -587,7 +586,6 @@ Cipro*
 13 novembre
 13 novembre
 13 novembre
-24 gennaio
 
 4
 
@@ -628,7 +626,6 @@ Entrata in vigore
 2001 A
 2001
 2001
-2001
 
 24 ottobre
 21 febbraio
@@ -665,7 +662,6 @@ Entrata in vigore
 13 dicembre
 13 dicembre
 13 dicembre
-23 maggio
 
 2003
 2002
@@ -702,11 +698,11 @@ Entrata in vigore
 2001
 2001
 2001
-2001
 
-RU 2004 2531, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603 e 2010 3459. Una
-versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+RU 2004 2521, 2005 2331, 2006 781, 2007 1389, 2008 2167 4603, 2010 3459 e
+2013 1321.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -721,6 +717,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro*
 Colombia*
 Comore
 Congo (Kinshasa)
@@ -760,9 +757,8 @@ India* **
 Indonesia*
 Irlanda**
 Islanda*
-Isole Marshall
-Israele* **
 
+24 gennaio
 14 settembre
 25 settembre
 27 giugno
@@ -802,13 +798,12 @@ Israele* **
 29 giugno
 30 giugno
 15 aprile
-27 gennaio
-10 febbraio
 
 12
 
 Entrata in vigore
 
+2001
 2004 A
 2003
 2008 A
@@ -848,9 +843,8 @@ Entrata in vigore
 2006 A
 2005
 2002
-2003
-2003
 
+23 maggio
 14 ottobre
 25 ottobre
 27 luglio
@@ -890,9 +884,8 @@ Entrata in vigore
 29 luglio
 30 luglio
 15 maggio
-26 febbraio
-12 marzo
 
+2001
 2004
 2003
 2008
@@ -932,8 +925,6 @@ Entrata in vigore
 2006
 2005
 2002
-2003
-2003
 
 0.353.21
 
@@ -946,8 +937,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Israele* **
 Italia**
 Kazakstan
 Kenya
@@ -970,6 +960,7 @@ Maldive
 Mali
 Malta
 Marocco
+Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -986,10 +977,8 @@ Niger
 Niue
 Norvegia
 Nuova Zelanda** b
-Paesi Bassic
-Antille olandesi*
-Aruba*
 
+10 febbraio
 16 aprile
 6 novembre
 16 novembre
@@ -1012,6 +1001,7 @@ Aruba*
 28 marzo
 11 novembre
 9 maggio
+27 gennaio
 30 aprile
 24 gennaio
 20 gennaio
@@ -1029,6 +1019,9 @@ Aruba*
 20 settembre
 4 novembre
 
+Entrata in vigore
+
+2003
 2003
 2002 A
 2001 A
@@ -1054,6 +1047,7 @@ Aruba*
 2003 A
 2003 A
 2003 A
+2003 A
 2002 A
 2002 A
 2001
@@ -1068,12 +1062,7 @@ Aruba*
 1999
 2002 A
 
-22 marzo
-8 febbraio
-
-2010
-2005
-
+12 marzo
 16 maggio
 6 dicembre
 16 dicembre
@@ -1096,6 +1085,7 @@ Aruba*
 27 aprile
 11 dicembre
 8 giugno
+26 febbraio
 30 maggio
 23 febbraio
 19 febbraio
@@ -1112,10 +1102,8 @@ Aruba*
 22 luglio
 23 maggio
 4 dicembre
-1° gennaio
-22 marzo
-8 febbraio
 
+2003
 2003
 2002
 2001
@@ -1141,6 +1129,7 @@ Aruba*
 2003
 2003
 2003
+2003
 2002
 2002
 2001
@@ -1154,9 +1143,6 @@ Aruba*
 2009
 2001
 2002
-1999
-2010
-2005
 
 13
 
@@ -1171,6 +1157,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paesi Bassic
+Aruba
+Curaçao*
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)*
+Sint Maarten*
 Pakistan*
 Palau
 Panama
@@ -1181,6 +1173,8 @@ Polonia**
 Portogallo*
 Qatar*
 Regno Unito**
+Jersey
+Man, Isola di
 Rep. Centrafricana
 Romania
 Ruanda
@@ -1189,6 +1183,7 @@ Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Salomone, Isole
 San Marino
+Santa Lucia*
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -1203,16 +1198,25 @@ Stati Uniti* **
 Sudafrica
 Sudan*
 Svezia**
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia*
 
+7 febbraio
+8 febbraio
+22 marzo
+
+2002
+2005
+2010
+
+9 marzo
+8 febbraio
+22 marzo
+
+2002
+2005
+2010
+
+22 marzo
+22 marzo
 13 agosto
 14 novembre
 5 marzo
@@ -1223,6 +1227,8 @@ Tunisia*
 10 novembre
 27 giugno
 7 marzo
+16 aprile
+1° giugno
 19 febbraio
 29 luglio
 13 maggio
@@ -1231,6 +1237,7 @@ Tunisia*
 15 settembre
 24 settembre
 12 marzo
+17 ottobre
 12 aprile
 22 agosto
 27 ottobre
@@ -1245,20 +1252,9 @@ Tunisia*
 1° maggio
 8 settembre
 6 settembre
-23 settembre
-4 aprile
-29 luglio
-22 gennaio
-12 giugno
-10 marzo
-9 dicembre
-2 aprile
-22 aprile
 
-14
-
-Entrata in vigore
-
+2010
+2010
 2002 A
 2001 A
 1999
@@ -1269,6 +1265,8 @@ Entrata in vigore
 2001
 2008 A
 2001
+2013
+2012
 2008 A
 2004
 2002 A
@@ -1277,6 +1275,7 @@ Entrata in vigore
 2005 A
 2009 A
 2002 A
+2012 A
 2006 A
 2003 A
 2003 A
@@ -1291,16 +1290,9 @@ Entrata in vigore
 2003
 2000
 2001
-2003 A
-2003 A
-2002 A
-2003 A
-2007 A
-2003
-2002 A
-2001 A
-2005 A
 
+22 marzo
+22 marzo
 12 settembre
 14 dicembre
 23 maggio
@@ -1311,14 +1303,17 @@ Entrata in vigore
 10 dicembre
 27 luglio
 23 maggio
+16 maggio
+1° luglio
 20 marzo
-28 settembre
+28 agosto
 12 giugno
 7 giugno
 16 dicembre
 15 ottobre
 24 ottobre
 11 aprile
+16 novembre
 12 maggio
 21 settembre
 26 novembre
@@ -1333,16 +1328,9 @@ Entrata in vigore
 31 maggio
 23 maggio
 6 ottobre
-23 ottobre
-4 maggio
-28 agosto
-21 febbraio
-12 luglio
-9 aprile
-8 gennaio
-23 maggio
-22 maggio
 
+2010
+2010
 2002
 2001
 2001
@@ -1353,6 +1341,8 @@ Entrata in vigore
 2001
 2008
 2001
+2013
+2012
 2008
 2004
 2002
@@ -1361,6 +1351,7 @@ Entrata in vigore
 2005
 2009
 2002
+2012
 2006
 2003
 2003
@@ -1375,15 +1366,10 @@ Entrata in vigore
 2003
 2001
 2001
-2003
-2003
-2002
-2003
-2007
-2003
-2003
-2001
-2005
+
+14
+
+Entrata in vigore
 
 0.353.21
 
@@ -1396,6 +1382,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia*
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia*
 Turchia*
 Turkmenistan
 Ucraina*
@@ -1406,6 +1401,15 @@ Uzbekistan
 Venezuela*
 Yemen
 
+23 settembre
+4 aprile
+29 luglio
+22 gennaio
+12 giugno
+10 marzo
+9 dicembre
+2 aprile
+22 aprile
 30 maggio
 25 giugno
 26 marzo
@@ -1425,6 +1429,15 @@ c
 
 Entrata in vigore
 
+2003 A
+2003 A
+2002 A
+2003 A
+2007 A
+2003
+2002 A
+2001 A
+2005 A
 2002
 1999
 2002 A
@@ -1435,6 +1448,15 @@ Entrata in vigore
 2003
 2001 A
 
+23 ottobre
+4 maggio
+28 agosto
+21 febbraio
+12 luglio
+9 aprile
+8 gennaio
+23 maggio
+22 maggio
 29 giugno
 23 maggio
 25 aprile
@@ -1445,6 +1467,15 @@ Entrata in vigore
 23 ottobre
 23 maggio
 
+2003
+2003
+2002
+2003
+2007
+2003
+2003
+2001
+2005
 2002
 2001
 2002
@@ -1457,9 +1488,9 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 La Conv. non s’applica né alle isole Faröe, né alla Groenlandia.
 La Conv. non vale per Tokelau.
 Per il Regno in Europa.
