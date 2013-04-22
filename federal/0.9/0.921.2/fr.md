@@ -4,14 +4,14 @@ sr: "0.921.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/245"
 title: "Convention du 28 août 2003 sur l'Institut européen des forêts"
 lang: "fr"
-version: "2011-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20110507/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20110507-fr-pdf-a.pdf"
+version: "2013-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20130423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20130423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.921.2
+Texte authentifié1
 
-Traduction1
+0.921.2
 
 Convention
 sur l’Institut européen des forêts
@@ -20,34 +20,38 @@ Approuvée par l’Assemblée fédérale le 1er octobre 20102
 Instrument de ratification déposé par la Suisse le 8 mars 2011
 Entrée en vigueur pour la Suisse le 7 mai 2011
 
-(Etat le 7 mai 2011)
+(Etat le 23 avril 2013)
 
-Les Parties à la présente Convention
-(ci-après Parties contractantes),
+Les Parties à la présente Convention,
+ci-après dénommées les Parties contractantes,
 rappelant les décisions en matière forestière adoptées lors de la Conférence des
-Nations Unies sur l’environnement et le développement en 1992, les propositions
-d’action faites par le Groupe intergouvernemental sur les forêts et le Forum intergouvernemental sur les forêts, le programme de travail élargi sur la diversité biologique des forêts de la Convention sur la diversité biologique ainsi que les résultats
-du Sommet mondial sur le développement durable,
-reconnaissant les progrès et les résultats obtenus dans la mise en œuvre des engagements des conférences ministérielles sur la protection des forêts en Europe,
-conscientes de l’évolution des forêts européennes et des questions forestières, des
-préoccupations de la société et de la nécessité de produire des données scientifiques
-qui permettent une meilleure prise de décisions;
-considérant que l’Institut européen des forêts a été créé sous la forme d’une association de droit finlandais en 1993 pour contribuer à l’étude de la sylviculture, des
-forêts et de la conservation des forêts à l’échelle européenne,
-attentives à l’intérêt que représente le fait d’inscrire la sylviculture et la recherche
+Nations Unies sur l’Environnement et le Développement en 1992, les Propositions
+d’Action faites par le Groupe intergouvernemental spécial sur les forêts et le Forum
+intergouvernemental sur les Forêts, le Programme de travail élargi sur la Diversité
+biologique des forêts de la Convention sur la Diversité biologique ainsi que les
+résultats du Sommet mondial sur le Développement durable,
+reconnaissant les progrès et les résultats obtenus dans la mise en oeuvre des engagements des Conférences ministérielles sur la protection des forêts en Europe,
+conscientes de la nature changeante de la forêt européenne et des questions forestières ainsi que des inquiétudes de la société et de la nécessité de générer des données
+scientifiques pertinentes en vue d’une bonne prise de décisions,
+considérant que l’Institut européen de la forêt a été créé sous la forme d’une association de droit finlandais en 1993 pour contribuer à l’étude de la sylviculture, des
+forêts et de la conservation des forêts au niveau européen,
+conscientes de l’intérêt que représente le fait d’inscrire la sylviculture et la recherche
 forestière dans un cadre international,
-désireuses de poursuivre, sur une base internationale, leur coopération en matière de
-sylviculture et de recherche forestière tout en évitant les redondances,
+désireuses de poursuivre leur coopération en matière de sylviculture et de recherche
+forestière sur une base internationale tout en évitant les doubles emplois,
 sont convenues de ce qui suit:
+
 Art. 1
 
-Forme juridique et siège
+L’Institut
 
-L’Institut européen des forêts (ci-après Institut) est créé sous la forme d’une organisation internationale. Son siège est à Joensuu, en Finlande.
+L’Institut européen de la forêt (ci-après dénommé l’Institut) est établi par la présente
+Convention sous la forme d’une organisation internationale. Il a son siège à Joensuu,
+Finlande.
 
-RO 2011 1619; FF 2010 305
+RO 2013 1199; FF 2010 305
 1
-Traduction du texte original anglais.
+Ce texte remplace celui publié au RO 2011 1619.
 2
 RO 2011 1617
 
@@ -58,18 +62,19 @@ Art. 2
 
 Forêts
 
-But et fonctions
+Objet et fonctions
 
-1. L’Institut a pour but de réaliser des recherches au niveau paneuropéen sur la
-politique forestière, notamment ses aspects environnementaux, sur l’écologie, l’utilisation multiple, les ressources et la santé des forêts européennes ainsi que sur l’offre
-et la demande de bois, d’autres produits forestiers et d’autres services fournis par la
-forêt afin de promouvoir la conservation et la gestion durable des forêts en Europe.
+1. L’Institut a pour objet de réaliser des recherches au niveau paneuropéen sur la
+politique forestière, notamment ses aspects environnementaux, sur l’écologie,
+l’utilisation multiple, les ressources et la santé des forêts européennes et sur l’offre
+et la demande de bois et d’autres produits et services forestiers afin de promouvoir la
+conservation et la gestion durable des forêts en Europe.
 2. Afin d’atteindre son but, l’Institut:
 a)
 
-fournit des informations pertinentes à l’économie forestière et à l’industrie
-du bois des pays européens pour l’élaboration de leurs politiques et la prise
-de leurs décisions;
+fournit des informations pertinentes pour l’élaboration de la politique et la
+prise de décisions dans les pays européens en ce qui concerne le secteur
+forestier et de l’industrie forestière;
 
 b)
 
@@ -81,52 +86,39 @@ développe des méthodes de recherche;
 
 d)
 
-organise des réunions scientifiques et participe à de telles réunions; et
+organise des réunions scientifiques et y participe, et
 
 e)
 
-organise et assure la diffusion de ses travaux et des résultats obtenus.
+organise et diffuse l’information sur ses travaux et leurs résultats.
 
 Art. 3
 
 Information
 
-Les Parties contractantes soutiennent le travail de l’Institut à la demande de celui-ci
-en fournissant des informations sur les forêts, à condition que ces informations ne
-soient pas fournies par d’autres organismes chargés de collecter des données et dans
-la mesure où elles sont disponibles. Pour éviter les redondances, l’Institut entend
-assurer une coordination adéquate avec d’autres organismes internationaux, y compris ceux qui collectent des données.
+Les Parties contractantes soutiennent le travail de l’Institut en fournissant des informations sur les forêts sur demande spécifique, à condition que celles-ci ne soient pas
+disponibles auprès d’autres organismes de collecte de données et qu’elles puissent
+être raisonnablement fournies. Pour éviter le double emploi, l’Institut entend assurer
+une coordination adéquate avec d’autres organismes internationaux, notamment avec
+ceux qui collectent des données.
 Art. 4
 
-Membres, membres associés et affiliés
+Membres, membres associés et affiliés de l’Institut
 
 1. Les Parties contractantes sont membres de l’Institut.
 2. Peuvent être membres associés de l’Institut les instituts de recherche, les établissements d’enseignement, les organisations commerciales, les autorités forestières,
 les organisations non gouvernementales et les institutions de même nature des Etats
-européens (ci-après membres associés). Peuvent être membres affiliés les institutions de même nature d’Etats non européens (ci-après membres affiliés). Les membres affiliés ne participent pas au processus de prise de décision de l’Institut.
+européens (ci-après dénommés membres associés). Peuvent être membres affiliés les
+institutions de même nature d’Etats non européens (ci-après dénommés membres
+affiliés). Les membres affiliés ne prennent pas part au processus de prise de décisions de l’Institut.
 Art. 5
 
 Organes
 
-L’Institut est composé des organes suivants:
+Les organes de l’Institut sont le Conseil, la Conférence, le Conseil d’administration
+et le Secrétariat avec à sa tête le Directeur.
 
 2
-
-–
-
-un Conseil supérieur;
-
-–
-
-une Conférence;
-
-–
-
-un Conseil d’administration;
-
-–
-
-un Secrétariat et son Directeur.
 
 Institut européen des forêts
 
@@ -134,44 +126,43 @@ Art. 6
 
 0.921.2
 
-Le Conseil supérieur
+Le Conseil
 
-1. Le Conseil supérieur est composé de représentants des membres et se réunit en
-session ordinaire tous les trois ans. Une session extraordinaire peut être convoquée
-par un des membres ou par le Conseil d’administration avec l’approbation de la
-majorité simple des membres.
-2. Le Conseil supérieur:
+1. Le Conseil est composé de représentants des membres et se réunit en session
+ordinaire tous les trois ans. Une session extraordinaire peut être tenue à la demande
+d’un des membres ou du Conseil d’administration, avec l’accord de la majorité
+simple des membres.
+2. Le Conseil:
 a)
 
-désigne les membres du Conseil d’administration conformément à l’art. 8,
-par. 2, let. a, c et d;
+désigne les membres du Conseil d’administration conformément aux al. a),
+c) et d) du par. 2 de l’art. 8;
 
 b)
 
-donne son accord pour la nomination du Directeur conformément à l’art. 8,
-par. 4, let. d;
+donne son accord pour la nomination du Directeur conformément à l’al. d)
+du par. 4 de l’art. 8;
 
 c)
 
-détermine le cadre général dans lequel doit s’inscrire le travail de l’Institut;
+détermine le cadre d’action dans lequel doit s’inscrire le travail de l’Institut;
 
 d)
 
-prend des décisions sur les questions générales d’ordre technique, financier
+prend les décisions sur les questions générales d’ordre technique, financier
 ou administratif soumises par les membres, la Conférence ou le Conseil
 d’administration;
 
 e)
 
-approuve à la majorité simple les orientations nécessaires au fonctionnement
-de l’Institut et de ses organes; et
+approuve, à la majorité simple, les orientations nécessaires au fonctionnement de l’Institut et de ses organes, et
 
 f)
 
 approuve et modifie, à la majorité simple, son règlement intérieur.
 
-3. Chaque membre dispose d’une voix. Les décisions sont prises par consensus sauf
-disposition contraire de la présente Convention.
+3. Chaque membre dispose d’une voix. Les décisions sont prises par consensus,
+sauf disposition contraire de la Convention.
 Art. 7
 
 La Conférence
@@ -186,8 +177,8 @@ d’administration.
 2. La Conférence, entre autres attributions:
 a)
 
-nomme les membres du Conseil d’administration conformément à l’art. 8,
-par. 2, let. b, c et d;
+nomme les membres du Conseil d’administration conformément aux al. b),
+c) et d) du par. 2 de l’art. 8;
 
 b)
 
@@ -195,21 +186,20 @@ fixe le montant des cotisations pour les membres associés et affiliés;
 
 c)
 
-émet des recommandations pour initier des activités visant à atteindre les
-buts de l’Institut;
+fait des recommandations pour lancer des activités en vue d’atteindre les objectifs de l’Institut;
 
 d)
 
-approuve l’état des comptes après vérification;
+approuve l’état vérifié des comptes;
 
 e)
 
-approuve le programme de travail pour l’année suivante, soumis par le
+approuve le programme de travail pour l’année suivante soumis par le
 Conseil d’administration;
 
 f)
 
-examine et adopte le rapport annuel sur les activités de l’Institut; et
+examine et adopte le rapport annuel sur les activités de l’Institut, et
 
 g)
 
@@ -225,39 +215,39 @@ Forêts
 Le Conseil d’administration
 
 1. Le Conseil d’administration est composé de huit personnes dont la compétence
-est reconnue dans le domaine d’activités de l’Institut. Les membres du Conseil
-d’administration ne peuvent exercer plus de deux mandats consécutifs.
+est reconnue dans le domaine d’activités de l’Institut. Ces membres du Conseil
+d’administration peuvent exercer leurs fonctions pendant un maximum de deux
+mandats consécutifs.
 2. a)
 
-Le Conseil supérieur nomme quatre membres du Conseil d’administration
-pour trois ans.
+Quatre membres du Conseil d’administration sont nommés pour trois ans par
+le Conseil.
 
 b)
 
-La Conférence nomme quatre membres du Conseil d’administration pour
-trois ans.
+Quatre membres du Conseil d’administration sont nommés pour trois ans par
+la Conférence.
 
 c)
 
-Le Conseil supérieur et la Conférence adoptent les règles s’appliquant à la
-nomination et à la rotation des membres nommés par eux.
+Le Conseil et la Conférence adoptent les règles relatives au processus de
+nomination et de roulement des membres nommés par eux.
 
 d)
 
-Les sièges vacants à titre provisoire sont pourvus au travers d’une procédure
-écrite par le Conseil supérieur ou la Conférence.
+Les sièges devenant vacants sont pourvus en vertu d’une procédure écrite,
+respectivement par le Conseil ou la Conférence.
 
 3. Le Conseil d’administration se réunit au moins une fois par an et prend ses décisions à la majorité simple.
 4. Le Conseil d’administration:
 a)
 
-établit et contrôle le programme de travail de l’Institut dans ses aspects administratifs et scientifiques, dans le respect du cadre général défini par le
-Conseil supérieur;
+dans le cadre d’action défini par le Conseil, établit et contrôle de manière
+constante le programme de travail de l’Institut dans les domaines administratif et de la recherche;
 
 b)
 
-adopte les règlements internes nécessaires conformément aux orientations
-données par le Conseil supérieur;
+conformément aux orientations données par le Conseil, adopte les règlements internes nécessaires;
 
 c)
 
@@ -265,7 +255,7 @@ approuve le budget et les comptes;
 
 d)
 
-nomme le directeur avec l’accord du Conseil supérieur;
+nomme le Directeur, avec l’accord du Conseil;
 
 e)
 
@@ -273,30 +263,28 @@ approuve l’admission et l’exclusion des membres associés et affiliés;
 
 f)
 
-fait rapport au Conseil supérieur et à la Conférence;
+fait rapport au Conseil et à la Conférence;
 
 g)
 
-approuve l’accord visé à l’art. 12 conformément aux orientations données
-par le Conseil supérieur;
+conformément aux orientations données par le Conseil approuve l’accord
+visé à l’art. 12;
 
 h)
 
-approuve et modifie son règlement intérieur; et
+approuve et modifie son règlement intérieur, et
 
 i)
 
-établit les règles visées à l’art. 7, par. 1.
+établit les règles visées au par. 1 de l’art. 7.
 
 Art. 9
 
 Le Secrétariat
 
-1. Le Secrétariat se compose d’un directeur et du personnel de l’Institut.
-2. Le Directeur nomme le personnel supplémentaire nécessaire pour atteindre les
-buts de l’Institut selon les conditions qu’il a fixées et pour accomplir les tâches qu’il
-a définies, conformément aux instructions générales du Conseil supérieur, de la
-Conférence et du Conseil d’administration.
+1. Le Secrétariat, avec à sa tête le Directeur, est composé du personnel de l’Institut.
+2. Conformément aux instructions générales du Conseil, de la Conférence et du
+Conseil d’administration, le Directeur nomme le personnel complémentaire nécessaire pour répondre aux besoins de l’Institut dans les conditions fixées et pour exercer les fonctions définies par le Directeur.
 
 4
 
@@ -312,15 +300,15 @@ Les ressources financières nécessaires au fonctionnement de l’Institut sont 
 par:
 a)
 
-les cotisations des membres associés et affiliés;
+les membres associés et affiliés, grâce aux cotisations;
 
 b)
 
-les contributions volontaires des membres; et
+les membres, au moyen de contributions volontaires, s’ils le souhaitent, et
 
 c)
 
-toutes autres sources éventuelles.
+toutes autres sources pouvant se présenter.
 
 Art. 11
 
@@ -332,34 +320,34 @@ Art. 12
 
 Personnalité juridique, privilèges et immunités
 
-L’Institut est doté de la personnalité juridique interne et internationale. Sur le territoire finlandais, il jouit des privilèges et immunités nécessaires à l’exercice de ses
-fonctions. Ces privilèges et immunités sont définis dans un accord établi entre
+L’Institut est doté de la personnalité juridique internationale et nationale. Sur le
+territoire finlandais, il bénéficie des privilèges et immunités nécessaires à l’exercice
+de ses fonctions. Ces privilèges et immunités sont définis dans un accord entre
 l’Institut et le Gouvernement finlandais.
 Art. 13
 
 Règlement des différends
 
-Tout différend relatif à l’interprétation ou à l’application de la présente Convention
-qui n’a pu être réglé par voie de négociation ou par les bons offices du Conseil
-d’administration peut, avec l’accord des parties, être soumis à la conciliation en
-vertu du Règlement facultatif de conciliation de la Cour permanente d’arbitrage.
+Tout différend concernant l’interprétation ou l’application de la présente Convention
+qui n’est pas réglé par la négociation ou par les bons offices du Conseil d’administration peut, par accord mutuel entre les parties au différend, être soumis à conciliation en vertu du Règlement facultatif de conciliation de la Cour permanente
+d’arbitrage.
 Art. 14
 
 Signature et consentement à être lié
 
-1. La présente Convention est ouverte à la signature des Etats européens et des
-organisations européennes d’intégration économique régionale le 28 août 2003 à
-Joensuu. Elle reste ouverte à la signature jusqu’au 28 novembre 2003, au Ministère
-des Affaires étrangères finlandais, à Helsinki.
-2. La présente Convention est soumise à la ratification, à l’acceptation ou à
-l’approbation des Etats et des organisations européennes d’intégration économique
-régionale signataires. Les instruments de ratification, d’acceptation ou d’approbation
-sont déposés auprès du gouvernement finlandais.
+1. La présente Convention sera ouverte à la signature des Etats européens et des
+organisations européennes d’intégration économique régionale à Joensuu le 28 août
+2003. Ensuite, elle restera ouverte à la signature à Helsinki au Ministère finlandais
+des Affaires étrangères jusqu’au 28 novembre 2003.
+2. La présente Convention est soumise à ratification, acceptation ou approbation par
+les Etats et les organisations d’intégration économique régionale signataires. Les
+instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du
+Gouvernement finlandais qui en sera le dépositaire.
 3. La présente Convention reste ouverte à l’adhésion des Etats européens et des
-organisations européennes d’intégration économique régionale qui ne l’ont pas
-signée. Les instruments d’adhésion sont déposés auprès du dépositaire.
-4. Aux fins de la présente Convention, un Etat européen est un Etat éligible à la
-Commission économique des Nations Unies pour l’Europe en tant qu’Etat européen.
+organisations européennes d’intégration économique régionale qui ne l’auront pas
+signée. Les instruments d’adhésion seront déposés auprès du Dépositaire.
+4. Aux fins de la présente Convention, un Etat européen est un Etat pouvant prétendre à devenir membre de la Commission économique des Nations Unies pour
+l’Europe en tant qu’Etat européen.
 
 5
 
@@ -370,44 +358,46 @@ Forêts
 
 Entrée en vigueur
 
-1. La présente Convention entre en vigueur le 60e jour suivant la date du dépôt du
-8e instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-2. La présente Convention entre en vigueur le 60e jour suivant la date du dépôt des
-instruments de ratification, d’acceptation, d’approbation ou d’adhésion par les Etats
-et les organisations européennes d’intégration économique régionale qui l’ont ratifiée, acceptée, approuvée ou qui y ont adhérée après le dépôt du 8e instrument de
+1. La présente Convention entrera en vigueur le soixantième jour suivant la date du
+dépôt du huitième instrument de ratification, d’acceptation, d’approbation ou
+d’adhésion.
+2. Pour chaque Etat et organisation d’intégration économique régionale ratifiant,
+acceptant, approuvant la présente Convention ou y adhérant après le dépôt du huitième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la
+Convention entrera en vigueur le soixantième jour après la date du dépôt, par cet
+Etat ou cette organisation d’intégration économique régionale, de son instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion.
 Art. 16
 
 Dispositions transitoires
 
 1. Lors de l’entrée en vigueur de la présente Convention, les instituts de recherche,
-les établissements d’enseignement, les organisations commerciales, les autorités
-forestières, les organisations non gouvernementales et les institutions de même
-nature d’Etats européens qui sont membres ou membres associés de l’Institut européen des forêts créé en 1993 sous la forme d’une association de droit finlandais et
-qui, à cette date, n’ont pas démissionné conformément aux statuts dudit Institut
-européen des forêts deviennent membres associés de l’Institut. Les institutions de
-même nature d’Etats non européens qui sont membres associés dudit Institut européen des forêts deviennent également membres affiliés de l’Institut, en l’absence de
-toute lettre de démission.
-2. Après l’entrée en vigueur de la présente Convention, l’Institut entame des négociations avec l’Institut européen des forêts créé en 1993 sous la forme d’une association de droit finlandais sur le transfert des activités, des fonds, des avoirs et des
-dettes de celui-ci à l’Institut.
+établissements d’enseignement, organisations commerciales, autorités forestières,
+organisations non gouvernementales et institutions de même nature d’Etats européens membres ou membres associés de l’Institut européen de la forêt établi en 1993
+sous la forme d’une association de droit finlandais et qui, à cette date, n’auraient pas,
+en vertu de ses statuts, signifié leur intention de se retirer, deviendront membres
+associés de l’Institut. Les institutions de même nature d’Etats non européens qui sont
+membres associés dudit Institut européen de la forêt deviendront de même, en
+l’absence d’avis de retrait, membres affiliés de l’Institut.
+2. Après l’entrée en vigueur de la présente Convention, l’Institut entamera des
+négociations avec l’Institut européen de la forêt, créé en 1993 sous la forme d’une
+association de droit finlandais, sur le transfert des activités, fonds, avoirs et engagements de celui-ci à l’Institut.
 Art. 17
 
 Amendements
 
-1. La présente Convention peut être amendée à l’unanimité lors d’une réunion du
-Conseil supérieur ou au travers d’une procédure écrite. Toute proposition d’amendement est communiquée par le dépositaire huit semaines au moins avant la réunion.
-En cas de procédure écrite, le dépositaire doit fixer le délai de réponse.
-2. L’amendement entre en vigueur le 60e jour suivant la date à laquelle toutes les
-Parties contractantes ont notifié au dépositaire qu’elles ont rempli les formalités
-requises par la législation nationale relative à l’amendement.
+1. La présente Convention peut être amendée par vote unanime des membres présents lors d’une réunion du Conseil ou en vertu d’une procédure écrite. Toute proposition d’amendement est communiquée par le Dépositaire au moins huit semaines à
+l’avance. En cas de procédure écrite, le Dépositaire fixe le délai de réponse.
+2. L’amendement entrera en vigueur le soixantième jour après la date à laquelle
+toutes les Parties contractantes auront notifié au Dépositaire l’accomplissement des
+formalités requises par leur législation nationale en ce qui concerne l’amendement.
 3. Sauf accord de la Conférence, les amendements ne modifient pas le statut institutionnel des membres associés ou affiliés.
 Art. 18
 
 Retrait
 
-Toute Partie contractante peut se retirer de la présente Convention en notifiant son
-retrait par écrit au dépositaire. Le retrait prend effet un an après que le dépositaire en
-a reçu notification.
+Une Partie contractante peut se retirer de la présente Convention en notifiant son
+retrait par écrit au Dépositaire. Le retrait prend effet un an après réception de l’avis
+de retrait par le Dépositaire.
 
 6
 
@@ -419,9 +409,9 @@ Art. 19
 
 Extinction
 
-Si, après l’entrée en vigueur de la présente Convention, le nombre des Parties
-contractantes se trouve ramené à moins de huit, la présente Convention prend fin.
-En foi de quoi, les soussignés, dûment autorisés par leurs gouvernements respectifs,
+La présente Convention prend fin si, à tout moment après son entrée en vigueur, il y
+a moins de huit Parties contractantes.
+En foi de quoi, les soussignés, dûment autorisés par leur Gouvernement respectif,
 ont signé la présente Convention.
 Fait en langue anglaise, à Joensuu, le 28 août 2003.
 (Suivent les signatures)
