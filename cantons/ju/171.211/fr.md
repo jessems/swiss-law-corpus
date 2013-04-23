@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.211"
 title: "Règlement du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/45853/fr"
+version: "2013-04-24"
+source: "https://www.lexfind.ch/tolv/45854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8565"
 format: "pdf"
 ---
@@ -620,6 +620,11 @@ de dépenses pour autant qu’une autre commission n’ait pas été
 désignée à cet effet;
 b) de veiller à ce que les crédits votés reçoivent l’emploi voulu et ne soient
 pas dépassés.
+3bis
+
+La commission est compétente pour autoriser l'utilisation anticipée de
+tout ou partie d'un crédit supplémentaire urgent au sens de l'article 57,
+alinéa 3, de la loi sur les finances cantonales10).9)
 4
 
 En accord avec le Bureau, le Gouvernement peut lui confier d’autres
@@ -655,14 +660,15 @@ fait ses propositions au plénum du Parlement.3)
 Les affaires qui ne concernent que des mesures de financement sont
 traitées par la commission de gestion et des finances, qui fait ses
 propositions au Parlement.
-Commission de
-la justice
-
-Art. 40 1 La commission de la justice se compose de sept membres.3)
 
 11
 
 171.211
+
+Commission de
+la justice
+
+Art. 40 1 La commission de la justice se compose de sept membres.3)
 2
 
 Elle vérifie la gestion des tribunaux. Elle préavise, à l’intention du plénum,
@@ -717,14 +723,15 @@ Art. 42 1 La commission de l’économie se compose de sept membres.
 Elle examine les affaires dont le Parlement doit connaître et qui ont trait à
 l’économie publique et à la fiscalité. Elle fait ses propositions au plénum du
 Parlement.3)
-Commission
-de la santé
-
-Art. 43 1 La commission de la santé se compose de sept membres.
 
 12
 
 171.211
+
+Commission
+de la santé
+
+Art. 43 1 La commission de la santé se compose de sept membres.
 2
 
 Elle examine les affaires dont le Parlement doit connaître et qui ont trait à
@@ -1244,36 +1251,38 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : André Henzelin
 Le vice-chancelier : Jean-Claude Montavon
 
-21
-
-171.211
-
 1)
 2)
 3)
-
-4)
-
-5)
-6)
-
-7)
-
-8)
 
 RSJU 171.21
 RSJU 101
 Nouvelle teneur selon le ch. l du règlement du 13 décembre 2006, en vigueur depuis le
 1er mars 2007
+
+21
+
+171.211
+
+4)
+
 Introduit par le ch. l du règlement du 13 décembre 2006, en vigueur depuis le 1er mars
 2007
+5)
 Nouvelle teneur selon le ch. l du règlement du 17 novembre 2010
+6)
 Abrogé par l'article 17 de la loi du 17 novembre 2010 concernant l'usage de la langue
 française, en vigueur depuis le 1er février 2011 (RSJU 170.61)
+7)
 Nouvelle teneur selon le ch. l du règlement du 28 mars 2012, en vigueur depuis le
 1er mai 2012
+8)
 Introduit(e) par le ch. l du règlement du 28 mars 2012, en vigueur depuis le 1er mai
 2012
+9)
+Introduit par le ch. l du règlement du 24 avril 2013
+10)
+RSJU 611
 
 22
 
