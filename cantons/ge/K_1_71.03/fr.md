@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 71.03"
 title: "Règlement fixant les émoluments pour les prestations du service de géologie, sols et déchets liées à la gestion du cadastre des sites pollués"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177901/fr"
+version: "2013-04-24"
+source: "https://www.lexfind.ch/tolv/177903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31652"
 format: "pdf"
 ---
@@ -101,14 +101,13 @@ remboursement de tout ou partie des frais encourus.
 Chapitre III Exemption d’émoluments
 Art. 12 Cas spéciaux, mandats
 Le service peut réduire ou remettre les émoluments si un particulier, une haute école ou une université a besoin de prestations pour exécuter une tâche qui lui a été confiée :
-a) par le Conseil d’Etat ou avec l’accord du Conseil d’Etat,
-b) par l’administration cantonale,
+a) par le Conseil d’Etat ou avec l’accord du Conseil d’Etat;
+b) par l’administration cantonale;
 c) par les administrations communales.
 
 Chapitre IV Voies de recours
-Art. 13 Recours
-1 Les décisions relatives aux émoluments peuvent être déférées par l’assujetti dans les 30 jours au département chargé de l’environnement (3).
-2 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
+Art. 13(4) Recours
+Les décisions prises en vertu du présent règlement peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance.
 
 Chapitre V Dispositions finales et transitoires
 Art. 14 Entrée en vigueur
@@ -132,12 +131,15 @@ du cadastre des sites pollués
 28.02.2006
 16.01.2008
 18.05.2010
+17.04.2013
 
 28.02.2006
 01.01.2008
 18.05.2010
+24.04.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (13)
 2. n.t. : intitulé du règlement, 1
 3. n.t. : rectification selon 7C/1, B 2 05 (13/1)
+4. n.t. : 13
