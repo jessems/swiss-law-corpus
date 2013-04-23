@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.12"
 title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/171637/fr"
+version: "2013-04-24"
+source: "https://www.lexfind.ch/tolv/171638/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
@@ -57,8 +57,9 @@ Art. 7 Mesures, sanctions et voie de recours
 1 Les autorités visées à l'article 1 sont compétentes pour prendre les mesures prévues à l'article 42 de la loi sur les produits chimiques.
 2 Le pharmacien cantonal est l'autorité compétente pour prendre les sanctions prévues à l'article 11 de l'ordonnance fédérale.
 3 Les décisions prises par les autorités en application du présent règlement ainsi que les refus d'autorisations mentionnées à l'article 2 peuvent faire l'objet d'un recours auprès de la
-chambre administrative de la Cour de justice(3). Le recours est régi par l’article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (3), et par la loi sur la procédure
-administrative, du 12 septembre 1985.
+chambre administrative de la Cour de justice, à l'exception de celles prises par le service de toxicologie de l'environnement bâti et par la direction générale de la nature et du paysage,
+qui peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance. Le recours auprès de la chambre administrative de la Cour de justice est régi par l'article 132
+de la loi sur l'organisation judiciaire, du 26 septembre 2010, et par la loi sur la procédure administrative, du 12 septembre 1985.(6)
 
 Chapitre II Dispositions finales et transitoires
 Art. 8 Clause abrogatoire
@@ -87,12 +88,14 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 04.03.2013
+17.04.2013
 
 01.01.2008
 11.11.2008
 01.01.2011
 03.09.2012
 04.03.2013
+24.04.2013
 
 Modifications :
 1. n.t. : 1/3
@@ -100,3 +103,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (7/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/2a)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/2b)
+6. n.t. : 7/3
