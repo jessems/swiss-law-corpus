@@ -4,14 +4,13 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Deuxième Protocole additionnel du 8 novembre 2001 à la Convention européenne d'entraide judiciaire en matière pénale"
 lang: "fr"
-version: "2010-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20100406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20100406-fr-pdf-a.pdf"
+version: "2013-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20130424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20130424-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.351.12
+Texte original
 
 Deuxième Protocole additionnel
 à la Convention européenne d’entraide judiciaire
@@ -21,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 4 octobre 2004
 Entré en vigueur pour la Suisse le 1er février 2005
 
-(Etat le 6 avril 2010)
+(Etat le 24 avril 2013)
 
 Les Etats membres du Conseil de l’Europe,
 signataires du présent Protocole,
@@ -106,7 +105,7 @@ Le transfèrement pourra être refusé:
 (c) si son transfèrement est susceptible de prolonger sa détention, ou
 2
 
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
 
 0.351.12
 
@@ -191,7 +190,7 @@ ainsi que leurs frais de déplacement dans la Partie requise sont remboursés pa
 
 4
 
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
 
 0.351.12
 
@@ -286,7 +285,7 @@ Partie requérante.
 des experts sont entendus sur son territoire, conformément au présent article, et refusent de témoigner alors qu’ils sont tenus de le faire, ou font de fausses dépositions,
 6
 
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
 
 0.351.12
 
@@ -376,7 +375,7 @@ délai dans lequel elle doit être renvoyée sur le territoire de la Partie requ
 
 8
 
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
 
 0.351.12
 
@@ -466,7 +465,7 @@ de la frontière.
 article et au droit de la Partie sur le territoire de laquelle ils opèrent; ils doivent obtempérer aux injonctions des autorités localement compétentes.
 10
 
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
 
 0.351.12
 
@@ -595,7 +594,7 @@ sa déclaration.
 
 12
 
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
 
 Art. 20
 
@@ -680,7 +679,7 @@ instrument juridique applicable entre elles le permettent, des arrangements peuv
 
 14
 
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
 
 0.351.12
 
@@ -779,7 +778,7 @@ cette dernière aux fins visées au par. 1 qu’avec son accord préalable.
 
 16
 
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
 
 Art. 27
 
@@ -874,7 +873,7 @@ reçu notification.
 présent Protocole.
 18
 
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
 
 Art. 35
 
@@ -903,89 +902,123 @@ ainsi qu’à tout Etat non membre ayant adhéré à la Convention.
 
 Entraide judiciaire
 
-Champ d’application le 6 avril 20107
+Champ d’application le 24 avril 20137
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
+Arménie*
 Belgique*
 Bosnie et Herzégovine*
 Bulgarie*
+Chili*
 Croatie*
 Danemark*
 Estonie*
+France*
+Irlande*
 Israël*
 Lettonie*
 Lituanie*
 Macédoine*
+Malte*
 Monténégro*
+Norvège*
+Pays-Bas*
 Pologne*
 Portugal*
 République tchèque*
 Roumanie*
+Royaume-Uni*
 Serbie*
 Slovaquie*
+Slovénie*
 Suisse*
+Ukraine*
 
 20 juin
+8 décembre
 9 mars
 7 novembre
 11 mai
+30 mai
 28 mars
 15 janvier
 9 septembre
+6 février
+26 juillet
 20 mars
 30 mars
 6 avril
 16 décembre
+12 avril
 20 octobre
+6 novembre
+20 décembre
 9 octobre
 16 janvier
 1er mars
 29 novembre
+30 juin
 26 avril
 11 janvier
+26 mars
 4 octobre
-
-*
+14 septembre
 
 Entrée en vigueur
 
 2002
+2010
 2009
 2007
 2004
+2011 A
 2007
 2003
 2004
+2012
+2011
 2006 A
 2004
 2004
 2008
+2012
 2008
+2012
+2010
 2003
 2007
 2006
 2004
+2010
 2007
 2005
+2013
 2004
+2011
 
 1er février
 2004
+1er avril
+2011
 1er juillet
 2009
 1er mars
 2008
 1er septembre 2004
+1er septembre 2011
 1er juillet
 2007
 1er février
 2004
 1er janvier
 2005
+1er juin
+2012
+1er novembre 2011
 1er juillet
 2006
 1er juillet
@@ -994,8 +1027,14 @@ Entrée en vigueur
 2004
 1er avril
 2009
+1er août
+2012
 1er février
 2009
+1er mars
+2013
+1er avril
+2011
 1er février
 2004
 1er mai
@@ -1004,18 +1043,37 @@ Entrée en vigueur
 2006
 1er mars
 2005
+1er octobre 2010
 1er août
 2007
 1er mai
 2005
+1er juillet
+2013
 1er février
 2005
+1er janvier
+2012
+
+*
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction du droit
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+7
+
+RO 2005 352, 2007 1377, 2010 3119, 2013 1319.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+20
+
+Convention européenne d'entraide judiciaire en matière pénale. Prot. add.
+
+0.351.12
 
 Réserves et déclarations
 Suisse
@@ -1023,11 +1081,6 @@ Art. 4 (Voies de communication)
 La Suisse déclare que l’Office fédéral de la justice du Département fédéral de justice
 et police, à Berne, est l’autorité centrale compétente, au sens de l’art. 4 (et 15 de la
 Convention), pour adresser et recevoir:
-
-7
-
-20
-
 –
 
 les demandes d’entraide judiciaire, sauf si la demande est présentée directement à l’autorité compétente de l’Etat requis selon l’art. 4, par. 1, 3 et 4;
@@ -1036,15 +1089,8 @@ les demandes d’entraide judiciaire, sauf si la demande est présentée directe
 
 les demandes de transfèrement temporaire de personnes détenues selon
 l’art. 4, par. 2;
-RO 2005 352, 2007 1377, 2010 3119.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
 
 –
-
-0.351.12
 
 les demandes d’extraits du casier judiciaire, selon l’art. 4, par. 5.
 
@@ -1093,6 +1139,12 @@ l’Office fédéral de la police, à Berne;
 
 les commandements de la police des cantons.
 
+21
+
+0.351.12
+
+Entraide judiciaire
+
 Les demandes présentées à la Suisse au titre de l’art. 17, par. 1 et 2, doivent être
 adressées:
 –
@@ -1109,13 +1161,6 @@ l’art. 17, par. 2, à l’Office fédéral de la police, à Berne.
 Art. 18, par. 4 (Livraison surveillée)
 La Suisse déclare que les autorités suivantes sont compétentes pour exécuter les
 demandes au titre de l’art. 18:
-
-21
-
-0.351.12
-
-Entraide judiciaire
-
 –
 
 les autorités de poursuite pénale de la Confédération;
