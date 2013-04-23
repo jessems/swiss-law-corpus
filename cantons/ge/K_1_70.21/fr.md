@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.21"
 title: "Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection contre le bruit, les vibrations et les rayonnements non ionisants"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/179052/fr"
+version: "2013-04-24"
+source: "https://www.lexfind.ch/tolv/179053/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31761"
 format: "pdf"
 ---
@@ -95,13 +95,12 @@ Lorsqu’une expertise technique demande l’engagement ou l'immobilisation d'in
 période prolongée, le tarif est de 150 F par jour.
 
 Chapitre III Voies de recours
-Art. 15 Recours
-1 Les décisions prises en vertu du présent règlement peuvent faire l’objet d'un recours auprès de la chambre administrative de la Cour de justice (2).
-2 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
+Art. 15(4) Recours
+Les décisions prises en vertu du présent règlement peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance.
 
 Chapitre IV Dispositions finales et transitoires
-
 Art. 16 Clause abrogatoire
+
 Le règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal, du 30 mars 1994, est abrogé.
 Art. 17 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
@@ -133,8 +132,13 @@ vigueur
 01.01.2011
 14.11.2012
 
+17.04.2013
+
+24.04.2013
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1)
 2. n.t. : rectification selon 7C/1, B 2 05 (15/1)
 3. n.t. : intitulé du règlement;
 Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non ionisants » : 1
+4. n.t. : 15
