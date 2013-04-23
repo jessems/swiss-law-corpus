@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.20"
 title: "Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection de l'air"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/179039/fr"
+version: "2013-04-24"
+source: "https://www.lexfind.ch/tolv/179040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31760"
 format: "pdf"
 ---
@@ -111,9 +111,8 @@ Lorsqu’une expertise technique demande l’engagement ou l'immobilisation d'in
 contrôle ou à l’enregistrement continu, un émolument peut être perçu pour la location de ces instruments selon devis établi par le service.
 
 Chapitre III Voies de recours
-Art. 18 Recours
-1 Les décisions prises en vertu du présent règlement peuvent faire l’objet d'un recours auprès de la chambre administrative de la Cour de justice (2).
-2 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
+Art. 18(5) Recours
+Les décisions prises en vertu du présent règlement peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 19 Entrée en vigueur
@@ -146,9 +145,14 @@ protection de l'air
 29.02.2012
 14.11.2012
 
+17.04.2013
+
+24.04.2013
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1)
 2. n.t. : rectification selon 7C/1, B 2 05 (18/1)
 3. n.t. : 3°cons., 3 phr. 1, 3/a
 4. n.t. : intitulé du règlement;
 Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1
+5. n.t. : 18
