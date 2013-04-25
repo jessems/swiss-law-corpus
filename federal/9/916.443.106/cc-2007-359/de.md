@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130412/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130412-de-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 12. April 2013)
+vom 16. Mai 2007 (Stand am 26. April 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -255,7 +255,8 @@ vom 11. Juni 2012 (AS 2012 3469), vom 31. Okt. 2012 (AS 2012 6011), vom 19. Nov.
 6883), vom 20. Nov. 2012 (AS 2012 6603), vom 12. Dez. 2012 (AS 2012 7179), Ziff. I
 Abs. 1 der V des BVET vom 5. Febr. 2013 (AS 2013 681), Ziff. I der V des BVET vom
 28. Febr. 2013 (AS 2013 801), vom 26. März 2013 (AS 2013 1061), vom 4. April 2013
-(AS 2013 1065) und vom 10. April 2013, in Kraft seit 12. April 2013 (AS 2013 1101).
+(AS 2013 1065), vom 10. April 2013 (AS 2013 1101) und Ziff. I Abs. 1 der V des BVET
+vom 22. April 2013, in Kraft seit 26. April 2013 (AS 2013 1263).
 
 916.443.106
 
@@ -289,7 +290,8 @@ zuletzt geändert durch Durchführungsbeschluss 2013/167/EU,
 ABl. L 95 vom 5.4.2013, S. 19.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
+Bruteier; spezifiziert
+pathogenfreie Eier; Fleisch,
 Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
@@ -299,9 +301,8 @@ Verordnung (EG) Nr. 798/2008 der Kommission vom
 8. August 2008 zur Erstellung einer Liste von Drittländern,
 Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr
 von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
-und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
-zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
-ABl. L 226 vom 23.8.2008, S. 1;
+und ihre Durchfuhr durch die Gemeinschaft zugelassen ist,
+und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 191/2013, ABl. L 62 vom 6.3.2013, S. 22.
 Entscheidung 2009/494/EG der Kommission vom
@@ -452,8 +453,8 @@ der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
 gemäss der genannten Richtlinie von Veterinärkontrollen an
 der Grenze befreiter Proben und Waren, ABl. L 54 vom
 26.2.2011, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 1063/2012,
-ABl. L 314 vom 14.11.2012, S. 5.
+zuletzt geändert durch Verordnung (EU) Nr. 294/2013,
+ABl. L 98 vom 6.4.2013, S. 1.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -648,8 +649,8 @@ der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
 gemäss der genannten Richtlinie von Veterinärkontrollen an der
 Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011,
 S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 1063/2012,
-ABl. L 314 vom 14.11.2012, S. 5.
+zuletzt geändert durch Verordnung (EU) Nr. 294/2013,
+ABl. L 98 vom 6.4.2013, S. 1.
 
 9. Tiere der Aquakultur
 
@@ -1013,8 +1014,8 @@ mit Hygienevorschriften für nicht für den menschlichen
 Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich
 bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L
 54 vom 26.2.2011, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 1063/2012,
-ABl. L 314 vom 14.11.2012, S. 5.
+zuletzt geändert durch Verordnung (EU) Nr. 294/2013,
+ABl. L 98 vom 6.4.2013, S. 1.
 
 22. Fische, Weichtiere und
 Krebstiere der Aquakultur
@@ -1341,9 +1342,8 @@ Anhang 320
 (Art. 5a)
 
 Tierprodukte, für deren Einfuhr besondere Auflagen gelten
-Tierprodukte, für deren Einfuhr die besonderen Auflagen nach Artikel 8 Absätze 2–
-4 EDTpV gelten, sind Tierprodukte, für die eine der folgenden Bescheinigungen
-erforderlich ist:
+Tierprodukte, für deren Einfuhr die besonderen Auflagen nach Artikel 8 Absätze 2–4
+EDTpV gelten, sind Tierprodukte, für die eine der folgenden Bescheinigungen erforderlich ist:
 Fundstelle
 
 1. Bescheinigung 3(D) für die Einfuhr oder Durchfuhr von rohem
@@ -1368,8 +1368,9 @@ Verordnung (EU) Nr. 142/2011.
 6. Bescheinigung 14(B) für die Einfuhr oder Durchfuhr von nicht
 zum menschlichen Verzehr bestimmten Fettderivaten zur Verwendung als Futtermittel oder ausserhalb der Futtermittelkette
 nach Anhang XV der Verordnung (EU) Nr. 142/2011.
-
-20
+7. Mustererklärung 16 zur Erklärung des Einführers oder der
+Einführerin von Knochen und Knochenprodukten (ausgenommen Knochenmehl), Hörnern und Hornprodukten (ausgenommen Hornmehl) sowie Hufen und Hufprodukten (ausgenommen
+Hufmehl), die nicht zur Verwendung als Futtermittel-Ausgangs20
 
 21
 
@@ -1389,16 +1390,18 @@ gültig bis
 
 4.3.2011
 
+4.3.2011
+
 Eingefügt gemäss Ziff. II der V des EDI vom 27. Aug. 2008 (AS 2008 4443). Fassung
-gemäss Ziff. I Abs. 2 der V des BVET vom 5. Febr. 2013, in Kraft seit 15. Febr. 2013
-(AS 2013 681).
+gemäss Ziff. I Abs. 2 der V des BVET vom 22. April 2013, in Kraft seit 26. April 2013
+(AS 2013 1263).
 Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Febr. 2011 zur Durchführung
 der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
 Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische
 Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich
 bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze
 befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch
-Verordnung (EU) Nr. 1063/2012, ABl. L 314 vom 14.11.2012, S. 5.
+Verordnung (EU) Nr. 294/2013, ABl. L 98 vom 6.4.2013, S. 1.
 
 21
 
@@ -1406,10 +1409,8 @@ Verordnung (EU) Nr. 1063/2012, ABl. L 314 vom 14.11.2012, S. 5.
 
 Fundstelle
 
-7. Mustererklärung 16 zur Erklärung des Einführers oder der
-Einführerin von Knochen und Knochenprodukten (ausgenommen Knochenmehl), Hörnern und Hornprodukten (ausgenommen Hornmehl) sowie Hufen und Hufprodukten (ausgenommen
-Hufmehl), die nicht zur Verwendung als Futtermittel-Ausgangserzeugnisse, organische Düngemittel oder Bodenverbesserungsmittel bestimmt sind, nach Anhang XV der Verordnung
-(EU) Nr. 142/2011.
+erzeugnisse, organische Düngemittel oder Bodenverbesserungsmittel bestimmt sind, nach Anhang XV der Verordnung (EU)
+Nr. 142/2011.
 8. Bescheinigung 18 für die Einfuhr oder Durchfuhr von Hörnern
 und Hornprodukten (ausser Hornmehl) sowie Hufen und Hufprodukten (ausser Hufmehl), die zur Herstellung von organischen Düngemitteln oder Bodenverbesserungsmitteln bestimmt
 sind, nach Anhang XV der Verordnung (EU) Nr. 142/2011.
@@ -1419,8 +1420,6 @@ sind, nach Anhang XV der Verordnung (EU) Nr. 142/2011.
 Landwirtschaft
 
 gültig ab
-
-4.3.2011
 
 4.3.2011
 
