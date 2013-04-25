@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convenzione del 23 giugno 1979 sulla conservazione delle specie migratrici della fauna selvatica (con. All.)"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20080401-it-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20130426/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20130426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19942
 Strumento d’adesione depositato dalla Svizzera il 7 aprile 1995
 Entrata in vigore per la Svizzera il 1° luglio 1995
 
-(Stato 1° aprile 2008)
+(Stato 26 aprile 2013)
 
 Le Parti contraenti,
 Riconoscendo che la fauna selvatica, nelle sue innumerevoli forme, costituisce un
@@ -1236,7 +1236,7 @@ Danaus plexippus
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 1° aprile 20088
+Campo d’applicazione il 26 aprile 20138
 Stati partecipanti
 
 Ratifica
@@ -1267,7 +1267,6 @@ Cile
 Cina*
 Hong Kong
 Cipro
-Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
@@ -1275,8 +1274,8 @@ Côte d’Ivoire
 Croazia
 Cuba
 Danimarca a *
+Ecuador
 Egitto
-Equador
 Eritrea
 Filippine
 Finlandia
@@ -1357,7 +1356,6 @@ Georgia
 
 4 giugno
 2 agosto
-1° agosto
 4 ottobre
 22 giugno
 25 maggio
@@ -1365,8 +1363,8 @@ Georgia
 17 luglio
 6 novembre
 5 agosto
-11 febbraio
 21 novembre
+11 febbraio
 24 novembre
 15 novembre
 3 ottobre
@@ -1376,7 +1374,6 @@ Georgia
 
 1997
 2001
-1983 S
 1999 A
 1990 A
 2007 A
@@ -1384,8 +1381,8 @@ Georgia
 2000 A
 2007 A
 1982
-1982
 2003
+1982
 2004 A
 1993
 1988 A
@@ -1396,7 +1393,6 @@ Georgia
 1° luglio
 1997
 1° novembre 2001
-1° novembre 1983
 1° gennaio 2000
 1° settembre 1990
 1° agosto
@@ -1407,8 +1403,8 @@ Georgia
 2000
 1° febbraio 2008
 1° novembre 1983
-1° novembre 1983
 1° febbraio 2004
+1° novembre 1983
 1° febbraio 2005
 1° febbraio 1994
 1° gennaio 1989
@@ -1425,8 +1421,9 @@ Georgia
 
 Entrata in vigore
 
+RU 1996 2354, 2003 3265, 2004 1039, 2007 4395, 2008 2177 e 2013 1271.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.451.46
 
@@ -1439,12 +1436,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
 Germania
 Ghana
 Gibuti
 Giordania
 Grecia
 Guinea
+Guinea Equatoriale
 Guinea-Bissau
 Honduras
 India
@@ -1470,19 +1470,18 @@ Maurizio
 Moldova
 Monaco
 Mongolia
+Montenegro
+Mozambico
 Niger
 Nigeria
-Norvegia*
+Norvegia
 Nuova Zelanda
 Paesi Bassi*
-Antille olandesi
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
-Palau
-Panama
-Paraguay
-Perù
-Polonia
-Portogallo
 
 31 luglio
 19 gennaio
@@ -1490,6 +1489,7 @@ Portogallo
 30 ottobre
 29 luglio
 21 maggio
+19 maggio
 19 giugno
 9 gennaio
 4 maggio
@@ -1515,21 +1515,14 @@ Portogallo
 28 febbraio
 1° marzo
 29 luglio
+9 dicembre
+18 maggio
 3 luglio
 15 ottobre
 30 maggio
 7 luglio
 5 giugno
 5 giugno
-22 settembre
-20 novembre
-20 febbraio
-23 ottobre
-20 marzo
-1° febbraio
-21 gennaio
-
-Entrata in vigore
 
 1984
 1988 A
@@ -1537,6 +1530,7 @@ Entrata in vigore
 2000
 1999
 1993 A
+2010
 1995 A
 2007 A
 1982
@@ -1562,18 +1556,13 @@ Entrata in vigore
 2001
 1993 A
 1999 A
+2008 A
+2009 A
 1980
 1986 A
 1985
 2000 A
 1981
-1981
-1987 A
-2007 A
-1989 A
-1998
-1997 A
-1996 A
 1981
 
 1° ottobre
@@ -1587,6 +1576,8 @@ Entrata in vigore
 1999
 1° agosto
 1993
+1° agosto
+2010
 1° settembre 1995
 1° aprile
 2007
@@ -1623,6 +1614,10 @@ Entrata in vigore
 1° giugno
 1993
 1° novembre 1999
+1° marzo
+2009
+1° agosto
+2009
 1° novembre 1983
 1° gennaio 1987
 1° agosto
@@ -1631,16 +1626,18 @@ Entrata in vigore
 2000
 1° novembre 1983
 1° novembre 1983
-1° dicembre 1987
-1° febbraio 2008
-1° maggio
-1989
-1° gennaio 1999
-1° giugno
-1997
-1° maggio
-1996
+
+5 giugno
+5 giugno
+22 settembre
+
+1981
+1981
+1987 A
+
 1° novembre 1983
+1° novembre 1983
+1° dicembre 1987
 23
 
 0.451.46
@@ -1654,6 +1651,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Palau
+Panama
+Paraguay
+Perù
+Polonia
+Portogallo
 Regno Unito*
 Isola di Man
 Romania
@@ -1672,6 +1675,7 @@ Sri Lanka
 Sudafrica
 Svezia
 Svizzera
+Swaziland
 Tagikistan
 Tanzania
 Togo
@@ -1679,9 +1683,16 @@ Tunisia
 Ucraina
 Uganda
 Ungheria
+Unione europea
 Uruguay
 Uzbekistan
 
+20 novembre
+20 febbraio
+23 ottobre
+20 marzo
+1° febbraio
+21 gennaio
 23 luglio
 20 agosto
 14 aprile
@@ -1700,6 +1711,7 @@ Uzbekistan
 27 settembre
 9 giugno
 7 aprile
+22 ottobre
 13 novembre
 23 aprile
 9 novembre
@@ -1707,6 +1719,7 @@ Uzbekistan
 2 agosto
 16 maggio
 12 luglio
+1° agosto
 1° febbraio
 12 giugno
 
@@ -1718,6 +1731,12 @@ a
 
 Entrata in vigore
 
+2007 A
+1989 A
+1998
+1997 A
+1996 A
+1981
 1985
 1992
 1998 A
@@ -1736,6 +1755,7 @@ Entrata in vigore
 1991 A
 1983
 1995 A
+2012 A
 2000 A
 1999 A
 1995
@@ -1743,9 +1763,19 @@ Entrata in vigore
 1999 A
 2000
 1983 A
+1983 S
 1990 A
 1998 A
 
+1° febbraio 2008
+1° maggio
+1989
+1° gennaio 1999
+1° giugno
+1997
+1° maggio
+1996
+1° novembre 1983
 1° ottobre
 1985
 1° novembre 1992
@@ -1774,6 +1804,7 @@ Entrata in vigore
 1° novembre 1983
 1° luglio
 1995
+1° gennaio 2013
 1° febbraio 2001
 1° luglio
 1999
@@ -1783,6 +1814,7 @@ Entrata in vigore
 1° novembre 1999
 1° agosto
 2000
+1° novembre 1983
 1° novembre 1983
 1° maggio
 1990

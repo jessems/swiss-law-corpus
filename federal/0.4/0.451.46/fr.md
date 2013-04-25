@@ -4,14 +4,13 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convention du 23 juin 1979 sur la conservation des espèces migratrices appartenant à la faune sauvage (avec annexes)"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20080401-fr-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20130426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20130426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.451.46
+Texte original
 
 Convention
 sur la conservation des espèces migratrices
@@ -21,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19941
 Instrument d’adhésion déposé par la Suisse le 7 avril 1995
 Entrée en vigueur pour la Suisse le 1er juillet 1995
 
-(Etat le 1er avril 2008)
+(Etat le 26
+
+avril 2013)
 
 Les Parties contractantes,
 Reconnaissant que la faune sauvage, dans ses formes innombrables, constitue un
@@ -1290,7 +1291,7 @@ Danaidae
 
 Danaus plexippus
 
-Champ d’application le 1er avril 200811
+Champ d’application le 26 avril 201311
 Etats parties
 
 Ratification
@@ -1321,14 +1322,13 @@ Chili
 Chine*
 Hong Kong
 Chypre
-Communauté européenne
-(CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa-Rica
 Côte d’Ivoire
 Croatie
 Cuba
+Danemark* a
 
 27 septembre
 25 mai
@@ -1383,8 +1383,8 @@ Cuba
 1er janvier
 1992
 1er septembre 1991
-2005
 1er juillet
+2005
 1er décembre 2005
 1er septembre 2003
 1er octobre 1990
@@ -1402,31 +1402,27 @@ Cuba
 
 4 juin
 2 août
-
-1997
-2001
-
-1er juillet
-1997
-1er novembre 2001
-
-1er août
 4 octobre
 22 juin
 25 mai
 7 janvier
 17 juillet
 6 novembre
+5 août
 
-1983 S
+1997
+2001
 1999 A
 1990 A
 2007 A
 2003
 2000 A
 2007 A
+1982
 
-1er novembre 1983
+1er juillet
+1997
+1er novembre 2001
 1er janvier
 2000
 1er septembre 1990
@@ -1437,6 +1433,7 @@ Cuba
 1er octobre 2000
 1er février
 2008
+1er novembre 1983
 
 11
 
@@ -1444,8 +1441,9 @@ Cuba
 
 Entrée en vigueur
 
+RO 1996 2354, 2003 3265, 2004 1039, 2007 4395, 2008 2177, 2013 1271.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Conservation des espèces migratrices appartenant à la faune sauvage
 
@@ -1456,7 +1454,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Danemark* a
 Djibouti
 Egypte
 Equateur
@@ -1470,6 +1467,7 @@ Ghana
 Grèce
 Guinée
 Guinée-Bissau
+Guinée équatoriale
 Honduras
 Hongrie
 Iles Cook
@@ -1496,12 +1494,11 @@ Mauritanie
 Moldova
 Monaco
 Mongolie
+Monténégro
+Mozambique
 Niger
 Nigéria
-Norvège*
-Nouvelle-Zélande
 
-5 août
 6 décembre
 11 février
 21 novembre
@@ -1515,6 +1512,7 @@ Nouvelle-Zélande
 29 juillet
 21 mai
 19 juin
+19 mai
 9 janvier
 12 juillet
 8 mai
@@ -1541,16 +1539,15 @@ Nouvelle-Zélande
 28 février
 1er mars
 29 juillet
+9 décembre
+18 mai
 3 juillet
 15 octobre
-30 mai
-7 juillet
 
 0.451.46
 
 Entrée en vigueur
 
-1982
 2003 A
 1982
 2003
@@ -1564,6 +1561,7 @@ Entrée en vigueur
 1999
 1993 A
 1995 A
+2010
 2007 A
 1983 A
 2006 A
@@ -1590,42 +1588,43 @@ Entrée en vigueur
 2001
 1993 A
 1999 A
+2008 A
+2009 A
 1980
 1986 A
-1985
-2000 A
 
-1er novembre 1983
 1er novembre 2004
 1er novembre 1983
-2004
 1er février
+2004
 1er février
 2005
 1er mai
 1985
-1989
 1er janvier
+1989
 1er juillet
 1990
 1er août
 2001
-2000
 1er juin
+2000
 1er avril
 1988
 1er octobre 1999
-1993
 1er août
+1993
 1er septembre 1995
+1er août
+2010
 1er avril
 2007
 1er novembre 1983
 1er août
 2006
 1er novembre 1983
-2008
 1er février
+2008
 1er novembre 1983
 1er novembre 1983
 1er novembre 1983
@@ -1650,19 +1649,20 @@ Entrée en vigueur
 1er novembre 1993
 1er juin
 2004
-1998
 1er juillet
+1998
 1er avril
 2001
 1er juin
 1993
 1er novembre 1999
+1er mars
+2009
+1er août
+2009
 1er novembre 1983
 1er janvier
 1987
-1er août
-1985
-1er octobre 2000
 23
 
 0.451.46
@@ -1676,6 +1676,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Norvège
+Nouvelle-Zélande
 Ouganda
 Ouzbékistan
 Pakistan
@@ -1684,6 +1686,10 @@ Panama
 Paraguay
 Pays-Bas*
 Antilles néerlandaises
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -1704,6 +1710,7 @@ Somalie
 Sri Lanka
 Suède
 Suisse
+Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
@@ -1711,14 +1718,48 @@ Tchad
 Togo
 Tunisie
 Ukraine
-Uruguay
 
+30 mai
+7 juillet
 16 mai
 12 juin
 22 septembre
 20 novembre
 20 février
 23 octobre
+5 juin
+5 juin
+5 juin
+
+1985
+2000 A
+2000
+1998 A
+1987 A
+2007 A
+1989 A
+1998
+1981
+1981
+1981
+
+1er août
+1985
+1er octobre 2000
+1er août
+2000
+1er septembre 1998
+1er décembre 1987
+1er février
+2008
+1er mai
+1989
+1er janvier
+1999
+1er novembre 1983
+1er novembre 1983
+1er novembre 1983
+
 5 juin
 5 juin
 20 mars
@@ -1741,6 +1782,7 @@ Uruguay
 6 juin
 9 juin
 7 avril
+22 octobre
 31 mars
 13 novembre
 23 avril
@@ -1748,21 +1790,7 @@ Uruguay
 9 novembre
 27 mai
 2 août
-1er février
 
-*
-a
-
-24
-
-Entrée en vigueur
-
-2000
-1998 A
-1987 A
-2007 A
-1989 A
-1998
 1981
 1981
 1997 A
@@ -1785,6 +1813,7 @@ Entrée en vigueur
 1990
 1983
 1995 A
+2012 A
 2003
 2000 A
 1999 A
@@ -1792,29 +1821,18 @@ Entrée en vigueur
 1995
 1987 A
 1999 A
-1990 A
 
-1er août
-2000
-1er septembre 1998
-1er décembre 1987
-2008
-1er février
-1er mai
-1989
-1er janvier
-1999
 1er novembre 1983
 1er novembre 1983
 1er juin
 1997
-1994
 1er février
+1994
 1er mai
 1996
 1er novembre 1983
-1994
 1er mai
+1994
 1er juillet
 1998
 1er octobre 1985
@@ -1827,8 +1845,8 @@ Entrée en vigueur
 1988
 1er mars
 2008
-2005
 1er août
+2005
 1er mars
 1995
 1er février
@@ -1839,6 +1857,8 @@ Entrée en vigueur
 1er novembre 1983
 1er juillet
 1995
+1er janvier
+2013
 1er juillet
 2003
 1er février
@@ -1851,10 +1871,49 @@ Entrée en vigueur
 1er août
 1987
 1er novembre 1999
+
+24
+
+Entrée en vigueur
+
+Conservation des espèces migratrices appartenant à la faune sauvage
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Union européenne
+Uruguay
+
+1er août
+1er février
+
+*
+a
+
+0.451.46
+
+Entrée en vigueur
+
+1983 S
+1990 A
+
+1er novembre 1983
 1er mai
 1990
 
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être obtenus à la Direction du droit international public (DDIP),
+en anglais peuvent être obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 La Convention n’est pas applicable au Groenland et aux îles Feroé
+
+25
+
+0.451.46
+
+26
+
+Protection de la nature et du paysage
