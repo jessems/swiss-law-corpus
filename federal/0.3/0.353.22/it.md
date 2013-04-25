@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convenzione internazionale del 9 dicembre 1999 per la repressione del finanziamento del terrorismo (con all.)"
 lang: "it"
-version: "2011-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20111011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20111011-it-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20130426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20130426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 11 ottobre 2011)
+(Stato 26 aprile 2013)
 
 Preambolo
 Gli Stati Parte della presente Convenzione,
@@ -725,7 +725,7 @@ RS 0.353.21
 
 Repressione del finanziamento del terrorismo
 
-Campo d’applicazione l’11 ottobre 201113
+Campo d’applicazione il 26 aprile 201313
 Stati partecipanti
 
 Ratifica
@@ -763,12 +763,11 @@ Cambogia
 Camerun
 Canada**
 Capo Verde
-Ceca, Repubblica**a
+Ceca, Repubblica**
 Cile*
 Cina*
 Hong Kong*
 Macao*
-Cipro*
 
 24 settembre
 10 aprile
@@ -807,7 +806,6 @@ Cipro*
 19 aprile
 19 aprile
 19 aprile
-30 novembre
 
 13
 
@@ -850,7 +848,6 @@ Entrata in vigore
 2006
 2006
 2006
-2001
 
 24 ottobre
 10 maggio
@@ -889,7 +886,6 @@ Entrata in vigore
 19 maggio
 19 maggio
 19 maggio
-10 aprile
 
 2003
 2002
@@ -928,12 +924,11 @@ Entrata in vigore
 2006
 2006
 2006
-2002
 
-RU 2004 2549, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665 e
-2011 4611
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665, 2011 4611
+e 2013 1323.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 15
 
@@ -946,6 +941,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Cipro*
 Colombia*
 Comore
 Congo (Brazzaville)
@@ -963,6 +959,7 @@ Egitto*
 El Salvador*
 Emirati Arabi Uniti*
 Estonia**
+Etiopia*
 Figi
 Filippine*
 Finlandia**
@@ -986,12 +983,9 @@ Haiti
 Honduras
 India
 Indonesia*
-Irlanda**
-Islanda*
-Isole Cook*
-Isole Marshall
-Israele*
+Iraq
 
+30 novembre
 14 settembre
 25 settembre
 20 aprile
@@ -1009,6 +1003,7 @@ Israele*
 15 maggio
 23 settembre
 22 maggio
+20 marzo
 15 maggio
 7 gennaio
 28 giugno
@@ -1032,16 +1027,13 @@ Israele*
 25 marzo
 22 aprile
 29 giugno
-30 giugno
-15 aprile
-4 marzo
-27 gennaio
-10 febbraio
+16 novembre
 
 16
 
 Entrata in vigore
 
+2001
 2004
 2003
 2007
@@ -1059,6 +1051,7 @@ Entrata in vigore
 2003 A
 2005 A
 2002
+2012 A
 2008 A
 2004
 2002
@@ -1082,12 +1075,9 @@ Entrata in vigore
 2003
 2003
 2006
-2005
-2002
-2004
-2003 A
-2003
+2012 A
 
+10 aprile
 14 ottobre
 25 ottobre
 20 maggio
@@ -1105,6 +1095,7 @@ Entrata in vigore
 14 giugno
 23 ottobre
 21 giugno
+19 aprile
 14 giugno
 6 febbraio
 28 luglio
@@ -1128,12 +1119,9 @@ Entrata in vigore
 24 aprile
 22 maggio
 29 luglio
-30 luglio
-15 maggio
-3 aprile
-26 febbraio
-12 marzo
+16 dicembre
 
+2002
 2004
 2003
 2007
@@ -1151,6 +1139,7 @@ Entrata in vigore
 2003
 2005
 2002
+2012
 2008
 2004
 2002
@@ -1174,11 +1163,7 @@ Entrata in vigore
 2003
 2003
 2006
-2005
-2002
-2004
-2003
-2003
+2012
 
 0.353.22
 
@@ -1189,8 +1174,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Irlanda**
+Islanda*
+Isole Cook*
+Isole Marshall
+Israele*
 Italia**
 Kazakstan*
 Kenya
@@ -1222,21 +1210,19 @@ Mongolia
 Montenegro
 Mozambico*
 Myanmar*
+Namibia*
 Nauru
+Nepal*
 Nicaragua*
 Niger
 Nigeria
 Niue
-Norvegia* **
-Nuova Zelanda* b
-Paesi Bassi c
-Curaçao*
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)*
-Sint Maarten*
-Pakistan*
-Palau
 
+30 giugno
+15 aprile
+4 marzo
+27 gennaio
+10 febbraio
 27 marzo
 24 febbraio
 27 giugno
@@ -1268,14 +1254,21 @@ Palau
 23 ottobre
 14 gennaio
 16 agosto
+18 ottobre
 24 maggio
+23 dicembre
 14 novembre
 30 settembre
 16 giugno
 22 giugno
-15 luglio
-4 novembre
 
+Entrata in vigore
+
+2005
+2002
+2004
+2003 A
+2003
 2003
 2003 A
 2003
@@ -1307,14 +1300,19 @@ Palau
 2006 S
 2003
 2006
+2012
 2005
+2011 A
 2002
 2004 A
 2003
 2009 A
-2002
-2002
 
+30 luglio
+15 maggio
+3 aprile
+26 febbraio
+12 marzo
 26 aprile
 26 marzo
 27 luglio
@@ -1333,7 +1331,7 @@ Palau
 10 settembre
 28 giugno
 20 maggio
-27 marzo
+27 aprile
 10 aprile
 19 ottobre
 30 maggio
@@ -1346,14 +1344,19 @@ Palau
 3 giugno
 13 febbraio
 15 settembre
+17 novembre
 23 giugno
+22 gennaio
 14 dicembre
 30 ottobre
 16 luglio
 22 luglio
-14 agosto
-4 dicembre
 
+2005
+2002
+2004
+2003
+2003
 2003
 2003
 2003
@@ -1385,41 +1388,14 @@ Palau
 2006
 2003
 2006
+2012
 2005
+2012
 2002
 2004
 2003
 2009
-2002
-2002
 
-22 marzo
-
-2010
-
-22 marzo
-
-2010
-
-22 marzo
-22 marzo
-17 giugno
-14 novembre
-
-2010
-2010
-2009 A
-2001 A
-
-22 marzo
-22 marzo
-17 luglio
-10 aprile
-
-2010
-2010
-2009
-2002
 17
 
 0.353.22
@@ -1431,6 +1407,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Norvegia* **
+Nuova Zelanda* b
+Oman*
+Paesi Bassi* ** c
+Aruba*
+Curaçao*
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)*
+Sint Maarten*
+Pakistan*
+Palau
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -1440,8 +1427,9 @@ Portogallo**
 Qatar*
 Regno Unito**
 Guernesey
-Jersey
 Isola di Man
+Jersey
+Vergini Britanniche, Isole
 Repubblica Centrafricana
 Romania*
 Ruanda
@@ -1451,6 +1439,8 @@ Saint Vincent e Grenadine*
 Salomone, Isole
 Samoa
 San Marino
+Santa Lucia*
+Santa Sede*
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -1460,6 +1450,196 @@ Singapore*
 Siria*
 Slovacchia* **a
 Slovenia
+
+15 luglio
+4 novembre
+10 novembre
+7 febbraio
+23 marzo
+22 marzo
+
+2002
+2002
+2011 A
+2002
+2005
+2010
+
+14 agosto
+4 dicembre
+10 dicembre
+10 aprile
+23 marzo
+22 marzo
+
+2002
+2002
+2011
+2002
+2005
+2010
+
+22 marzo
+22 marzo
+17 giugno
+14 novembre
+3 luglio
+30 settembre
+30 novembre
+10 novembre
+26 settembre
+18 ottobre
+27 giugno
+7 marzo
+25 settembre
+25 settembre
+25 settembre
+17 maggio
+19 febbraio
+9 gennaio
+13 maggio
+27 novembre
+16 novembre
+28 marzo
+24 settembre
+27 settembre
+12 marzo
+18 novembre
+25 gennaio
+12 aprile
+30 marzo
+24 settembre
+10 ottobre
+26 settembre
+30 dicembre
+24 aprile
+13 settembre
+23 settembre
+
+2010
+2010
+2009 A
+2001 A
+2002
+2003 A
+2004
+2001
+2003
+2002
+2008 A
+2001
+2008
+2008
+2008
+2012
+2008
+2003
+2002
+2002
+2001
+2002
+2009 A
+2002
+2002
+2011 A
+2012 A
+2006 A
+2004
+2004 A
+2002
+2003
+2002
+2005 A
+2002
+2004
+
+22 marzo
+22 marzo
+17 luglio
+10 aprile
+2 agosto
+30 ottobre
+30 dicembre
+10 aprile
+26 ottobre
+17 novembre
+27 luglio
+10 aprile
+25 settembre
+25 settembre
+25 settembre
+16 giugno
+20 marzo
+8 febbraio
+12 giugno
+27 dicembre
+10 aprile
+27 aprile
+24 ottobre
+27 ottobre
+11 aprile
+18 dicembre
+24 febbraio
+12 maggio
+29 aprile
+24 ottobre
+9 novembre
+26 ottobre
+29 gennaio
+24 maggio
+13 ottobre
+23 ottobre
+
+2010
+2010
+2009
+2002
+2002
+2003
+2004
+2002
+2003
+2002
+2008
+2002
+2008
+2008
+2008
+2012
+2008
+2003
+2002
+2002
+2002
+2002
+2009
+2002
+2002
+2011
+2012
+2006
+2004
+2004
+2002
+2003
+2003
+2005
+2002
+2004
+
+18
+
+Entrata in vigore
+
+0.353.22
+
+Repressione del finanziamento del terrorismo
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Spagna* **
 Sri Lanka
 Stati Uniti* **
@@ -1476,36 +1656,18 @@ Tonga
 Trinidad e Tobago*
 Tunisia*
 Turchia*
+Turkmenistan
+Ucraina
+Uganda
+Ungheria* **
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela*
+Vietnam*
+Yemen*
+Zimbabwe*
 
-3 luglio
-30 settembre
-30 novembre
-10 novembre
-26 settembre
-18 ottobre
-27 giugno
-7 marzo
-25 settembre
-25 settembre
-25 settembre
-19 febbraio
-9 gennaio
-13 maggio
-27 novembre
-16 novembre
-28 marzo
-24 settembre
-27 settembre
-12 marzo
-12 aprile
-30 marzo
-24 settembre
-10 ottobre
-26 settembre
-30 dicembre
-24 aprile
-13 settembre
-23 settembre
 9 aprile
 8 settembre
 26 giugno
@@ -1522,40 +1684,20 @@ Turchia*
 23 settembre
 10 giugno
 28 giugno
-
-18
+7 gennaio
+6 dicembre
+5 novembre
+14 ottobre
+8 gennaio
+9 luglio
+31 ottobre
+23 settembre
+25 settembre
+3 marzo
+30 gennaio
 
 Entrata in vigore
 
-2002
-2003 A
-2004
-2001
-2003
-2002
-2008 A
-2001
-2008
-2008
-2008
-2008
-2003
-2002
-2002
-2001
-2002
-2009 A
-2002
-2002
-2006 A
-2004
-2004 A
-2002
-2003
-2002
-2005 A
-2002
-2004
 2002
 2000
 2002
@@ -1572,36 +1714,18 @@ Entrata in vigore
 2009 A
 2003
 2002
+2005 A
+2002
+2003
+2002
+2004
+2001
+2005 A
+2003
+2002 A
+2010 A
+2013 A
 
-2 agosto
-30 ottobre
-30 dicembre
-10 aprile
-26 ottobre
-17 novembre
-27 luglio
-10 aprile
-25 settembre
-25 settembre
-25 settembre
-20 marzo
-8 febbraio
-12 giugno
-27 dicembre
-10 aprile
-27 aprile
-24 ottobre
-27 ottobre
-11 aprile
-12 maggio
-29 aprile
-24 ottobre
-9 novembre
-26 ottobre
-29 gennaio
-24 maggio
-13 ottobre
-23 ottobre
 9 maggio
 10 aprile
 26 luglio
@@ -1618,97 +1742,6 @@ Entrata in vigore
 23 ottobre
 10 luglio
 28 luglio
-
-2002
-2003
-2004
-2002
-2003
-2002
-2008
-2002
-2008
-2008
-2008
-2008
-2003
-2002
-2002
-2002
-2002
-2009
-2002
-2002
-2006
-2004
-2004
-2002
-2003
-2003
-2005
-2002
-2004
-2002
-2002
-2002
-2003
-2003
-2002
-2003
-2003
-2004
-2003
-2004
-2003
-2003
-2009
-2003
-2002
-
-0.353.22
-
-Repressione del finanziamento del terrorismo
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Turkmenistan
-Ucraina
-Uganda
-Ungheria* **
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela*
-Vietnam*
-Yemen*
-
-7 gennaio
-6 dicembre
-5 novembre
-14 ottobre
-8 gennaio
-9 luglio
-31 ottobre
-23 settembre
-25 settembre
-3 marzo
-
-Entrata in vigore
-
-2005 A
-2002
-2003
-2002
-2004
-2001
-2005 A
-2003
-2002 A
-2010 A
-
 6 febbraio
 5 gennaio
 5 dicembre
@@ -1719,7 +1752,24 @@ Entrata in vigore
 23 ottobre
 25 ottobre
 2 aprile
+1° marzo
 
+2002
+2002
+2002
+2003
+2003
+2002
+2003
+2003
+2004
+2003
+2004
+2003
+2003
+2009
+2003
+2002
 2005
 2003
 2003
@@ -1730,13 +1780,14 @@ Entrata in vigore
 2003
 2002
 2010
+2013
 
 * Riserve e dichiarazioni.
 ** Obiezioni
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, in francese
-e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a
 La Conv. non s’applica né alle Isole Faeröer né alla Groenlandia.
 b
