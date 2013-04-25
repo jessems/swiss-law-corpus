@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130412-fr-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 12 avril 2013)
+du 16 mai 2007 (Etat le 26 avril 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -259,14 +259,15 @@ modifiée en dernier lieu par la décision d’exécution
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097). Mise
 à jour selon le ch. I des O de l’OVF du 3 août 2011 (RO 2011 3729), du 29 déc. 2011
-(RO 2012 375), du 16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFI du 13 fév. 2012
-(RO 2012 807), le ch. I des O de l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai
-2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du 31 oct. 2012 (RO 2012
-6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov. 2012 (RO 2012 6439 6883),
-du 20 nov. 2012 (RO 2012 6603), du 12 déc. 2012 (RO 2012 7179), le ch. I al. 1 de l’O
-de l’OVF du 5 fév. 2013 (RO 2013 681), le ch. I des O de l’OVF du 28 fév. 2013 (RO
-2013 801), du 26 mars 2013 (RO 2013 1061), du 4 avril 2013 (RO 2013 1065) et du 10
-avril 2013, en vigueur depuis le 12 avril 2013 (RO 2013 1101).
+(RO 2012 375), du 16 janv. 2012 (RO 2012 461), du 5 févr. 2013 (RO 2013 681), le ch. II
+de l’O du DFI du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du 29 mars 2012
+(RO 2012 1607), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du
+31 oct. 2012 (RO 2012 6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov. 2012
+(RO 2012 6439 6883), du 20 nov. 2012 (RO 2012 6603), du 12 déc. 2012 (RO 2012
+7179), le ch. I des O de l’OVF du 28 fév. 2013 (RO 2013 801), du 26 mars 2013
+(RO 2013 1061), du 4 avril 2013 (RO 2013 1065), du 10 avril 2013 (RO 2013 1101) et le
+ch. I al. 1 de l’O de l’OVF du 22 avril 2013, en vigueur depuis le 26 avril 2013
+(RO 2013 1263).
 
 Ordonnance sur les contrôles OITE
 
@@ -452,23 +453,32 @@ JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2013/161/UE, JO L 90 du 28.3.2013, p. 99.
 
-13. oiseaux, à l’exclusion
-des volailles
+13. sous-produits animaux
 
-Règlement (CE) no 318/2007 de la Commission du
-23 mars 2007 fixant les conditions de police sanitaire
-applicables aux importations de certains oiseaux dans la
-Communauté et les conditions de quarantaine qui leur sont
-applicables, JO L 84 du 24.3.2007, p. 7;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 390/2012, JO L 121 du 8.5.2012, p. 18.
-Décision 2007/25/CE de la Commission du 22 décembre 2006
-relative à certaines mesures de protection en relation avec
-l’influenza aviaire hautement pathogène et l’introduction dans
-la Communauté d’oiseaux de compagnie accompagnant leur
-propriétaire, JO L 8 du 13.1.2007, p. 29;
+Règlement (CE) no 1069/2009 du Parlement européen et du
+Conseil du 21 octobre 2009 établissant des règles sanitaires
+applicables aux sous-produits animaux et produits dérivés non
+destinés à la consommation humaine et abrogeant le règlement
+(CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1;
+modifié en dernier lieu par la directive 2010/63/UE, JO L 276
+du 20.10.2010, p. 33.
+Règlement (UE) no 142/2011 de la Commission du
+25 février 2011 portant application du règlement (CE)
+no 1069/2009 du Parlement européen et du Conseil établissant
+des règles sanitaires applicables aux sous-produits animaux et
+produits dérivés non destinés à la consommation humaine et
+portant application de la directive 97/78/CE du Conseil en ce
+qui concerne certains échantillons et articles exemptés des
+contrôles vétérinaires effectués aux frontières en vertu de cette
+directive, JO L 54 du 26.2.2011, p. 1;
+modifié en dernier lieu par le règlement (UE) no 294/2013,
+JO L 98 du 6.4.2013, p. 1.
+Décision 2007/453/CE de la Commission du 29 juin 2007
+déterminant le statut au regard de l’ESB des États membres ou
+des pays tiers, ou de leurs régions, en fonction de leur risque
+d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision d’exécution
-2012/248/UE, JO L 123 du 9.5.2012, p. 42.
+2012/489/UE, JO L 231 du 28.8.2012, p. 13.
 
 14. lait et produits laitiers
 
@@ -484,9 +494,19 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
+
+7
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif de l’UE
+
 modifiée en dernier lieu par la décision d’exécution
 2013/161/UE, JO L 90 du 28.3.2013, p. 99.
-
 15. poissons, mollusques,
 crustacés d’aquaculture,
 produits de ces animaux et
@@ -499,17 +519,6 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-
-7
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif de l’UE
-
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1012/2012, JO L 306 du 6.11.2012, p. 1.
 Décision 2008/946/CE de la Commission du
@@ -523,6 +532,7 @@ conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2013/161/UE, JO L 90 du 28.3.2013, p. 99.
+
 16. produits de la pêche,
 mollusques bivalves,
 échinodermes, tuniciers,
@@ -661,8 +671,8 @@ portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des
 contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1;
-modifié en dernier lieu par le règlement (UE) no 1063/2012,
-JO L 314 du 14.11.2012, p. 5.
+modifié en dernier lieu par le règlement (UE) no 294/2013,
+JO L 98 du 6.4.2013, p. 1.
 
 9. animaux d’aquaculture
 
@@ -1067,8 +1077,8 @@ portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des
 contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1;
-modifié en dernier lieu par le règlement (UE) no 1063/2012,
-JO L 314 du 14.11.2012, p. 5.
+modifié en dernier lieu par le règlement (UE) no 294/2013,
+JO L 98 du 6.4.2013, p. 1.
 22. poissons, mollusques
 crustacés d’aquaculture et
 produits de ces animaux et
@@ -1406,15 +1416,15 @@ Source
 familiers destinés à la vente directe ou pour les sous-produits
 animaux devant servir à l’alimentation des animaux à fourrure,
 destinés à être expédiés ou à transiter selon l’annexe XV du
-règlement (UE) no 142/201121
+règlement (UE) no 142/201121,
 2. Certificat sanitaire 3(F) pour les sous-produits animaux devant
 servir à la fabrication d’aliments pour animaux familiers et
 destinés à être expédiés ou à transiter selon l’annexe XV du
-règlement (UE) no 142/2011
+règlement (UE) no 142/2011,
 3. Certificat sanitaire 8 pour les sous-produits animaux à utiliser en
 dehors de la chaîne alimentaire animale ou comme échantillons
 commerciaux, destinés à être expédiés ou à transiter selon
-l’annexe XV du règlement (UE) no 142/2011
+l’annexe XV du règlement (UE) no 142/2011,
 4. Certificat sanitaire 10(B) pour les graisses fondues non destinées
 à la consommation humaine, à utiliser en dehors de la chaîne
 alimentaire animale et destinées à être expédiées ou à transiter
@@ -1453,14 +1463,15 @@ jusqu’au
 4.3.2011
 
 Introduite par le ch. II de l’O du DFI du 27 août 2008 (RO 2008 4443). Nouvelle teneur
-selon le ch. I al. 2 de l’O de l’OVF du 5 fév. 2013, en vigueur depuis le 15 fév. 2013
-(RO 2013 681).
-R (UE) no 142/2011 de la Commission du 25 février 2011 portant application du R (CE)
-no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation
-humaine et portant application de la directive 97/78/CE du Conseil en ce qui concerne
-certains échantillons et articles exemptés des contrôles vétérinaires effectués aux
-frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu
-par le R (UE) no 1063/2012, JO L 314 du 14.11.2012, p. 5.
+selon le ch. I al. 2 de l’O de l’OVF du 22 avril 2013, en vigueur depuis le 26 avril 2013
+(RO 2013 1263).
+Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du
+Règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles
+sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la
+consommation humaine et portant application de la directive 97/78/CE du Conseil en ce
+qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués
+aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier
+lieu par le règlement (UE) no 294/2013, JO L 98 du 6.4.2013, p. 1.
 
 916.443.106
 
@@ -1480,7 +1491,7 @@ l’annexe XV du règlement (UE) no 142/2011,
 produits à base d’onglons (à l’exclusion de la farine d’onglon)
 devant servir à la production d’engrais organiques ou
 d’amendements et destinés à être expédiés ou à transiter selon
-l’annexe XV du règlement (UE) no 142/2011,
+l’annexe XV du règlement (UE) no 142/2011.
 
 valable à
 partir du
