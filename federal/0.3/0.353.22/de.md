@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2011-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20111011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20111011-de-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20130426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20130426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 11. Oktober 2011)
+(Stand am 26. April 2013)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -720,7 +720,7 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 11. Oktober 201113
+Geltungsbereich am 26. April 201313
 Vertragsstaaten
 
 Ratifikation
@@ -730,6 +730,7 @@ Inkrafttreten
 
 Afghanistan
 Ägypten*
+Äthiopien*
 Albanien
 Algerien*
 Andorra*
@@ -770,6 +771,8 @@ Dominica
 24. September 2003 B
 1. März
 2005
+20. März
+2012 B
 10. April
 2002
 8. November 2001
@@ -836,6 +839,8 @@ Dominica
 2003
 31. März
 2005
+19. April
+2012
 10. Mai
 2002
 10. April
@@ -905,8 +910,8 @@ Dominica
 
 16
 
-AS 2004 2550, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665 und
-2011 4611. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 2550, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665, 2011 4611
+und 2013 1323. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.353.22
 
@@ -937,9 +942,11 @@ Guinea
 Guinea-Bissau
 Guyana
 Haiti
+Heiliger Stuhl*
 Honduras
 Indien
 Indonesien*
+Irak
 Irland**
 Island*
 Israel*
@@ -962,8 +969,6 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
-Kroatien*
-Kuba*
 
 4. September 2008
 13. März
@@ -994,12 +999,15 @@ Kuba*
 12. September 2007 B
 13. Januar
 2010 B
+25. Januar
+2012 B
 25. März
 2003
 22. April
 2003
 29. Juni
 2006
+16. November 2012 B
 30. Juni
 2005
 15. April
@@ -1039,8 +1047,6 @@ Kuba*
 2005
 17. Februar
 2004
-1. Dezember 2003
-15. November 2001
 
 4. Oktober
 2008
@@ -1078,12 +1084,15 @@ Kuba*
 2007
 12. Februar
 2010
+24. Februar
+2012
 24. April
 2003
 22. Mai
 2003
 29. Juli
 2006
+16. Dezember 2012
 30. Juli
 2005
 15. Mai
@@ -1125,9 +1134,6 @@ Kuba*
 27. November 2005
 18. März
 2004
-31. Dezember 2003
-10. April
-2002
 17
 
 0.353.22
@@ -1141,6 +1147,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kroatien*
+Kuba*
 Laos
 Lesotho
 Lettland* **
@@ -1168,11 +1176,13 @@ Mongolei
 Montenegro
 Mosambik*
 Myanmar*
+Namibia*
 Nauru
+Nepal*
 Neuseeland* b
 Nicaragua*
 Niederlande* ** c
-Aruba
+Aruba*
 Curaçao*
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)*
@@ -1181,12 +1191,10 @@ Niger
 Nigeria
 Niue
 Norwegen* **
-Österreich**
-Pakistan*
-Palau
-Panama
-Papua-Neuguinea
+Oman*
 
+1. Dezember 2003
+15. November 2001
 29. September 2008 B
 12. November 2001
 14. November 2002
@@ -1231,8 +1239,11 @@ Papua-Neuguinea
 2003
 16. August
 2006
+18. Oktober
+2012
 24. Mai
 2005
+23. Dezember 2011 B
 4. November 2002
 14. November 2002
 7. Februar
@@ -1242,6 +1253,9 @@ Papua-Neuguinea
 22. März
 2010
 
+31. Dezember 2003
+10. April
+2002
 29. Oktober
 2008
 10. April
@@ -1263,7 +1277,7 @@ Papua-Neuguinea
 2007
 20. Mai
 2004
-27. März
+27. April
 2002
 10. April
 2002
@@ -1290,8 +1304,11 @@ Papua-Neuguinea
 13. Februar
 2003
 15. September 2006
+17. November 2012
 23. Juni
 2005
+22. Januar
+2012
 4. Dezember 2002
 14. Dezember 2002
 10. April
@@ -1312,40 +1329,23 @@ Papua-Neuguinea
 2009 B
 15. Juli
 2002
-15. April
-2002
-17. Juni
-2009 B
-14. November 2001 B
-3. Juli
-2002
-30. September 2003 B
+10. November 2011 B
 
 22. März
+2010
 22. März
+2010
 30. Oktober
+2004
 16. Juli
+2003
 22. Juli
+2009
 14. August
-15. Mai
-17. Juli
-10. April
-2. August
-30. Oktober
+2002
+10. Dezember 2011
 
 18
-
-2010
-2010
-2004
-2003
-2009
-2002
-2002
-2009
-2002
-2002
-2003
 
 0.353.22
 
@@ -1358,6 +1358,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Österreich**
+Pakistan*
+Palau
+Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen*
@@ -1377,12 +1382,14 @@ Senegal
 Serbien
 Seychellen
 Sierra Leone
+Simbabwe*
 Singapur*
 Slowakei* **
 Slowenien
 Spanien* **
 Sri Lanka
 St. Kitts und Nevis
+St. Lucia*
 St. Vincent und die Grenadinen*
 Südafrika
 Sudan
@@ -1396,14 +1403,15 @@ Tonga
 Trinidad und Tobago*
 Tschechische Republik**
 Tunesien*
-Türkei*
-Turkmenistan
-Uganda
-Ukraine
-Ungarn* **
-Uruguay
-Usbekistan
 
+15. April
+2002
+17. Juni
+2009 B
+14. November 2001 B
+3. Juli
+2002
+30. September 2003 B
 30. November 2004
 10. November 2001
 7. Januar
@@ -1433,6 +1441,8 @@ Usbekistan
 30. März
 2004
 26. September 2003
+30. Januar
+2013 B
 30. Dezember 2002
 13. September 2002
 23. September 2004
@@ -1440,6 +1450,7 @@ Usbekistan
 2002
 8. September 2000
 16. November 2001
+18. November 2011 B
 28. März
 2002
 1. Mai
@@ -1462,19 +1473,17 @@ Usbekistan
 27. Dezember 2005
 10. Juni
 2003
-28. Juni
-2002
-7. Januar
-2005 B
-5. November 2003
-6. Dezember 2002
-14. Oktober
-2002
-8. Januar
-2004
-9. Juli
-2001
 
+15. Mai
+2002
+17. Juli
+2009
+10. April
+2002
+2. August
+2002
+30. Oktober
+2003
 30. Dezember 2004
 10. April
 2002
@@ -1508,6 +1517,8 @@ Usbekistan
 2004
 26. Oktober
 2003
+1. März
+2013
 29. Januar
 2003
 13. Oktober
@@ -1520,6 +1531,7 @@ Usbekistan
 2002
 10. April
 2002
+18. Dezember 2011
 27. April
 2002
 31. Mai
@@ -1546,18 +1558,6 @@ Usbekistan
 2006
 10. Juli
 2003
-28. Juli
-2002
-6. Februar
-2005
-5. Dezember 2003
-5. Januar
-2003
-13. November 2002
-7. Februar
-2004
-10. April
-2002
 19
 
 0.353.22
@@ -1571,11 +1571,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Türkei*
+Turkmenistan
+Uganda
+Ukraine
+Ungarn* **
+Uruguay
+Usbekistan
 Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten* **
 Vereinigtes Königreich**
+Britische Jungferninseln
 Guernsey
 Insel Man
 Jersey
@@ -1583,6 +1591,18 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+28. Juni
+2002
+7. Januar
+2005 B
+5. November 2003
+6. Dezember 2002
+14. Oktober
+2002
+8. Januar
+2004
+9. Juli
+2001
 31. Oktober
 2005 B
 23. September 2003
@@ -1591,6 +1611,8 @@ Zypern*
 2002
 7. März
 2001
+17. Mai
+2012
 25. September 2008
 25. September 2008
 25. September 2008
@@ -1599,6 +1621,18 @@ Zypern*
 2008
 30. November 2001
 
+28. Juli
+2002
+6. Februar
+2005
+5. Dezember 2003
+5. Januar
+2003
+13. November 2002
+7. Februar
+2004
+10. April
+2002
 30. November 2005
 23. Oktober
 2003
@@ -1608,6 +1642,8 @@ Zypern*
 2002
 10. April
 2002
+16. Juni
+2012
 25. September 2008
 25. September 2008
 25. September 2008
@@ -1631,8 +1667,7 @@ Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Färöer und für Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.

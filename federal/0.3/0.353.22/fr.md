@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2011-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20111011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20111011-fr-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20130426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20130426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 11 octobre 2011)
+(Etat le 26
+
+avril 2013)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -703,7 +705,7 @@ RS 0.353.21
 
 Extradition
 
-Champ d’application le 11 octobre 201112
+Champ d’application le 26 avril 201312
 Etats parties
 
 Ratification
@@ -887,8 +889,8 @@ Macao*
 
 16
 
-RO 2004 2549, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665 et
-2011 4611.
+RO 2004 2549, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665,
+2011 4611, 2013 1323.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -921,6 +923,7 @@ Equateur*
 Espagne* **
 Estonie **
 Etats-Unis* **
+Ethiopie*
 Fidji
 Finlande**
 France* **
@@ -941,11 +944,10 @@ Iles Cook*
 Iles Marshall
 Inde
 Indonésie*
+Iraq
 Irlande**
 Islande*
 Israël*
-Italie**
-Jamaïque
 
 30 novembre
 14 septembre
@@ -967,6 +969,7 @@ Jamaïque
 9 avril
 22 mai
 26 juin
+20 mars
 15 mai
 28 juin
 7 janvier
@@ -987,11 +990,10 @@ Jamaïque
 27 janvier
 22 avril
 29 juin
+16 novembre
 30 juin
 15 avril
 10 février
-27 mars
-16 septembre
 
 Entrée en vigueur
 
@@ -1015,6 +1017,7 @@ Entrée en vigueur
 2002
 2002
 2002
+2012 A
 2008 A
 2002
 2002
@@ -1035,11 +1038,10 @@ Entrée en vigueur
 2003 A
 2003
 2006
+2012 A
 2005
 2002
 2003
-2003
-2005
 
 10 avril
 14 octobre
@@ -1061,6 +1063,7 @@ Entrée en vigueur
 9 mai
 21 juin
 26 juillet
+19 avril
 14 juin
 28 juillet
 10 avril
@@ -1081,11 +1084,10 @@ Entrée en vigueur
 26 février
 22 mai
 29 juillet
+16 décembre
 30 juillet
 15 mai
 12 mars
-26 avril
-16 octobre
 
 2002
 2004
@@ -1107,6 +1109,7 @@ Entrée en vigueur
 2002
 2002
 2002
+2012
 2008
 2002
 2002
@@ -1127,11 +1130,10 @@ Entrée en vigueur
 2003
 2003
 2006
+2012
 2005
 2002
 2003
-2003
-2005
 17
 
 0.353.22
@@ -1143,6 +1145,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Italie**
+Jamaïque
 Japon* **
 Jordanie*
 Kazakhstan*
@@ -1175,20 +1179,20 @@ Mongolie
 Monténégro
 Mozambique*
 Myanmar*
+Namibie*
 Nauru
+Népal*
 Nicaragua*
 Niger
 Nigéria
 Nioué
 Norvège* **
 Nouvelle-Zélande* b
+Oman*
 Ouganda
-Ouzbékistan
-Pakistan*
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
 
+27 mars
+16 septembre
 11 juin
 28 août
 24 février
@@ -1221,24 +1225,24 @@ Papouasie-Nouvelle-Guinée
 23 octobre
 14 janvier
 16 août
+18 octobre
 24 mai
+23 décembre
 14 novembre
 30 septembre
 16 juin
 22 juin
 15 juillet
 4 novembre
+10 novembre
 5 novembre
-9 juillet
-17 juin
-14 novembre
-3 juillet
-30 septembre
 
 18
 
 Entrée en vigueur
 
+2003
+2005
 2002
 2003
 2003 A
@@ -1271,20 +1275,22 @@ Entrée en vigueur
 2006 S
 2003
 2006
+2012
 2005
+2011 A
 2002
 2004 A
 2003
 2009 A
 2002
 2002
+2011 A
 2003
-2001
-2009 A
-2001 A
-2002
-2003 A
 
+26 avril
+2003
+16 octobre
+2005
 11 juillet
 2002
 27 septembre 2003
@@ -1317,7 +1323,7 @@ Entrée en vigueur
 10 septembre 2003
 20 mai
 2004
-27 mars
+27 avril
 2002
 10 avril
 2002
@@ -1341,8 +1347,11 @@ Entrée en vigueur
 13 février
 2003
 15 septembre 2006
+17 novembre 2012
 23 juin
 2005
+22 janvier
+2012
 14 décembre 2002
 30 octobre
 2004
@@ -1353,17 +1362,8 @@ Entrée en vigueur
 14 août
 2002
 4 décembre 2002
+10 décembre 2011
 5 décembre 2003
-10 avril
-2002
-17 juillet
-2009
-10 avril
-2002
-2 août
-2002
-30 octobre
-2003
 
 0.353.22
 
@@ -1376,9 +1376,14 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Ouzbékistan
+Pakistan*
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* ** c
-Aruba
+Aruba*
 Curaçao*
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)*
@@ -1395,12 +1400,15 @@ Roumanie*
 Royaume-Uni**
 Guernesey
 Ile de Man
+Iles Vierges britanniques
 Jersey
 Russie*
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
+Saint-Siège*
 Saint-Vincent-et-les Grenadines*
+Sainte-Lucie*
 Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
@@ -1413,30 +1421,42 @@ Slovaquie* **
 Slovénie
 Soudan
 Sri Lanka
-Suède**
-Suisse
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie
-Thaïlande*
-Togo
 
+9 juillet
+17 juin
+14 novembre
+3 juillet
+30 septembre
 30 novembre
 07 février
 23 mars
 22 mars
 
+2001
+2009 A
+2001 A
+2002
+2003 A
 2004
 2002
 2005
 2010
 
+10 avril
+17 juillet
+10 avril
+2 août
+30 octobre
 30 décembre
 10 avril
 23 mars
 22 mars
 
+2002
+2009
+2002
+2002
+2003
 2004
 2002
 2005
@@ -1456,12 +1476,15 @@ Togo
 7 mars
 25 septembre
 25 septembre
+17 mai
 25 septembre
 27 novembre
 13 mai
 16 novembre
 12 mars
+25 janvier
 28 mars
+18 novembre
 24 septembre
 27 septembre
 12 avril
@@ -1474,14 +1497,6 @@ Togo
 23 septembre
 5 mai
 8 septembre
-6 juin
-23 septembre
-4 avril
-24 avril
-16 juillet
-22 janvier
-29 septembre
-10 mars
 
 2010
 2010
@@ -1497,12 +1512,15 @@ Togo
 2001
 2008
 2008
+2012
 2008
 2002
 2002
 2001
 2002
+2012 A
 2002
+2011 A
 2009 A
 2002
 2006 A
@@ -1515,14 +1533,6 @@ Togo
 2004
 2003
 2000
-2002
-2003
-2003 A
-2005 A
-2004
-2003 A
-2004
-2003
 
 22 mars
 22 mars
@@ -1538,12 +1548,15 @@ Togo
 10 avril
 25 septembre
 25 septembre
+16 juin
 25 septembre
 27 décembre
 12 juin
 10 avril
 11 avril
+24 février
 27 avril
+18 décembre
 24 octobre
 27 octobre
 12 mai
@@ -1556,14 +1569,6 @@ Togo
 23 octobre
 4 juin
 10 avril
-6 juillet
-23 octobre
-4 mai
-24 mai
-15 août
-21 février
-29 octobre
-9 avril
 
 2010
 2010
@@ -1579,12 +1584,15 @@ Togo
 2002
 2008
 2008
+2012
 2008
 2002
 2002
 2002
 2002
+2012
 2002
+2011
 2009
 2002
 2006
@@ -1597,14 +1605,6 @@ Togo
 2004
 2003
 2002
-2002
-2003
-2003
-2005
-2004
-2003
-2004
-2003
 19
 
 0.353.22
@@ -1616,6 +1616,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suède**
+Suisse
+Swaziland
+Syrie*
+Tadjikistan
+Tanzanie
+Thaïlande*
+Togo
 Tonga
 Trinité-et-Tobago*
 Tunisie*
@@ -1627,7 +1635,16 @@ Vanuatu
 Venezuela*
 Vietnam*
 Yémen*
+Zimbabwe*
 
+6 juin
+23 septembre
+4 avril
+24 avril
+16 juillet
+22 janvier
+29 septembre
+10 mars
 9 décembre
 23 septembre
 10 juin
@@ -1639,6 +1656,7 @@ Yémen*
 23 septembre
 25 septembre
 3 mars
+30 janvier
 
 *
 **
@@ -1651,6 +1669,14 @@ c
 
 Entrée en vigueur
 
+2002
+2003
+2003 A
+2005 A
+2004
+2003 A
+2004
+2003
 2002 A
 2009 A
 2003
@@ -1662,7 +1688,16 @@ Entrée en vigueur
 2003
 2002 A
 2010 A
+2013 A
 
+6 juillet
+23 octobre
+4 mai
+24 mai
+15 août
+21 février
+29 octobre
+9 avril
 8 janvier
 23 octobre
 10 juillet
@@ -1674,7 +1709,16 @@ Entrée en vigueur
 23 octobre
 25 octobre
 2 avril
+1er mars
 
+2002
+2003
+2003
+2005
+2004
+2003
+2004
+2003
 2003
 2009
 2003
@@ -1686,13 +1730,14 @@ Entrée en vigueur
 2003
 2002
 2010
+2013
 
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas aux îles Féroé et au Groenland.
 La convention ne s’applique pas aux Tokélau.
-Pour le Royaume en Europe.
+Pour le royaume en Europe.
