@@ -4,8 +4,8 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protocollo del 25 settembre 1950 relativo alla Commissione internazionale dello Stato civile (con Protocollo add.)"
 lang: "it"
-version: "2009-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20090416/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20090416-it-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20130426/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20130426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ dello stato civile
 Concluso a Berna il 25 settembre 1950
 Entrato in vigore per la Svizzera il 1° ottobre 1950
 
-(Stato 16 aprile 2009)
+(Stato 26 aprile 2013)
 
 Le Alte Parti Contraenti,
 considerando che, mediante scambio di lettere, il Belgio, la Francia, il Lussemburgo,
@@ -71,7 +71,7 @@ Fatto a Berna, il 25 settembre 1950.
 
 Commissione internazionale dello stato civile
 
-Campo di applicazione del Protocollo il 16 aprile 20092
+Campo d’applicazione il 26 aprile 20132
 Stati partecipanti
 
 Ratifica
@@ -79,21 +79,21 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
-Belgioa
+Belgio
 Croazia
-Franciaa
+Francia
 Germania
 Grecia
 Italia
-Lussemburgoa
-Paesi Bassia
+Lussemburgo
+Messico
+Paesi Bassi
 Polonia
 Portogallo
 Regno Unito
 Spagna
-Svizzeraa
+Svizzera
 Turchia
-Ungheria
 
 25 settembre
 25 marzo
@@ -102,6 +102,7 @@ Ungheria
 3 settembre
 4 settembre
 25 settembre
+15 settembre
 25 settembre
 9 settembre
 13 settembre
@@ -109,7 +110,8 @@ Ungheria
 13 settembre
 25 settembre
 24 settembre
-15 settembre
+
+2
 
 Entrata in vigore
 
@@ -120,6 +122,7 @@ Entrata in vigore
 1959 A
 1958 A
 1950 F
+2010 A
 1950 F
 1998 A
 1973 A
@@ -127,7 +130,6 @@ Entrata in vigore
 1974 A
 1950 F
 1953 A
-1999 A
 
 1° ottobre
 24 aprile
@@ -136,6 +138,7 @@ Entrata in vigore
 3 ottobre
 4 ottobre
 1° ottobre
+15 ottobre
 1° ottobre
 9 ottobre
 13 ottobre
@@ -143,7 +146,6 @@ Entrata in vigore
 13 ottobre
 1° ottobre
 23 dicembre
-15 ottobre
 
 1950
 1999
@@ -152,6 +154,7 @@ Entrata in vigore
 1959
 1958
 1950
+2010
 1950
 1998
 1973
@@ -159,14 +162,10 @@ Entrata in vigore
 1974
 1950
 1953
-1999
 
-a Firma senza riserva di ratifica.
-
-2
-
+RU 1974 1385, 1976 1942, 2001 2516, 2009 2651 e 2013 1317.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 3
 
@@ -185,7 +184,7 @@ Internazionale dello Stato Civile,
 considerato che lo sviluppo dei lavori di detta Commissione faccia prevedere
 l’adesione di nuovi Stati,
 hanno convenuto le disposizioni seguenti:
-Art. unico
+Articolo unico
 1. Gli Stati non firmatari del Protocollo di Berna del 25 settembre 1950 relativo alla
 Commissione Internazionale dello Stato Civile possono essere ammessi ad aderirvi.
 2. La loro domanda d’adesione implica l’accettazione dei regolamenti della Commissione e l’obbligo di sottoscrivere l’importo dei contributo risultante dall’articolo

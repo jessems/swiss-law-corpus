@@ -4,8 +4,8 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protocole du 25 septembre 1950 relatif à la Commission internationale de l'état civil (avec prot. add.)"
 lang: "fr"
-version: "2009-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20090416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20090416-fr-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20130426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20130426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ de l’état civil
 Conclu à Berne le 25 septembre 1950
 Entré en vigueur pour la Suisse le 1er octobre 1950
 
-(Etat le 16 avril 2009)
+(Etat le 26 avril 2013)
 
 Les Hautes Parties Contractantes,
 Considérant que, par échange de lettres, la Belgique, la France, le Luxembourg, les
@@ -65,7 +65,7 @@ Fait à Berne, le 25 septembre 1950.
 
 Comission internationale de l'état civil
 
-Champ d’application le 16 avril 20091
+Champ d’application le 26 avril 20131
 Etats parties
 
 Ratification
@@ -81,9 +81,9 @@ Croatie
 Espagne
 France
 Grèce
-Hongrie
 Italie
 Luxembourg
+Mexique
 Pays-Bas
 Pologne
 Portugal
@@ -97,9 +97,9 @@ Turquie
 13 septembre
 25 septembre
 3 septembre
-15 septembre
 4 septembre
 25 septembre
+15 septembre
 25 septembre
 9 septembre
 13 septembre
@@ -113,9 +113,9 @@ Turquie
 13 octobre
 1er octobre
 3 octobre
-15 octobre
 4 octobre
 1er octobre
+15 octobre
 1er octobre
 9 octobre
 13 octobre
@@ -131,9 +131,9 @@ Turquie
 1974 A
 1950 Si
 1959 A
-1999 A
 1958 A
 1950 Si
+2010 A
 1950 Si
 1998 A
 1973 A
@@ -147,9 +147,9 @@ Turquie
 1974
 1950
 1959
-1999
 1958
 1950
+2010
 1950
 1998
 1973
@@ -157,8 +157,9 @@ Turquie
 1950
 1953
 
+RO 1974 1385, 1976 1942, 2001 2516, 2009 2651, 2013 1317.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 3
 
