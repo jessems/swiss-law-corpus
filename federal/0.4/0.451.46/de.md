@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Übereinkommen vom 23. Juni 1979 zur Erhaltung der wandernden wildlebenden Tierarten (mit Anhängen)"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20080401-de-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20130426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20130426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19941
 Schweizerische Beitrittsurkunde hinterlegt am 7. April 1995
 In Kraft getreten für die Schweiz am 1. Juli 1995
 
-(Stand am 1. April 2008)
+(Stand am 26. April 2013)
 
 Die Vertragsparteien –
 in der Erkenntnis, dass wildlebende Tiere in ihren zahlreichen Erscheinungsformen
@@ -30,8 +30,7 @@ der Menschheit erhalten werden muss;
 in dem Bewusstsein, dass jede Menschengeneration die Naturgüter der Erde für die
 kommenden Generationen verwaltet und verpflichtet, ist sicherzustellen, dass dieses
 Vermächtnis bewahrt und dort, wo es genutzt wird, umsichtig genutzt wird;
-eingedenk des immer grösser werdenden Wertes der wildlebenden Tiere aus
-umweltbezogener, ökologischer, genetischer, wissenschaftlicher, ästhetischer, freizeitbezogener, kultureller, erzieherischer, sozialer und wirtschaftlicher Sicht;
+eingedenk des immer grösser werdenden Wertes der wildlebenden Tiere aus umweltbezogener, ökologischer, genetischer, wissenschaftlicher, ästhetischer, freizeitbezogener, kultureller, erzieherischer, sozialer und wirtschaftlicher Sicht;
 in Sorge insbesondere um diejenigen Arten wildlebender Tiere, die Wanderungen
 über die nationalen Zuständigkeitsgrenzen hinweg oder ausserhalb derselben unternehmen;
 in der Erkenntnis, dass die Staaten die Beschützer der wandernden Arten wildlebender Tiere sind und sein müssen, die in ihrem nationalen Zuständigkeitsbereich leben
@@ -66,8 +65,7 @@ Begriffsbestimmungen
 
 a)
 
-bedeutet «wandernde Art» die Gesamtpopulation oder eine geographisch
-abgegrenzte Teilpopulation jeder Art oder jedes niedrigeren Taxon wildlebender Tiere, von denen ein bedeutender Anteil zyklisch und vorhersehbar
+bedeutet «wandernde Art» die Gesamtpopulation oder eine geographisch abgegrenzte Teilpopulation jeder Art oder jedes niedrigeren Taxon wildlebender Tiere, von denen ein bedeutender Anteil zyklisch und vorhersehbar
 eine oder mehrere nationale Zuständigkeitsgrenzen überquert;
 
 b)
@@ -82,8 +80,7 @@ gilt die «Erhaltungssituation» als «günstig», wenn
 behauptet,
 2. das Verbreitungsgebiet der wandernden Art weder derzeitig eingeschränkt wird noch auf lange Sicht eingeschränkt zu werden droht;
 3. sowohl gegenwärtig als auch in absehbarer Zukunft genügend Habitat
-vorhanden ist, um die Population der wandernden Art langfristig zu
-erhalten, und
+vorhanden ist, um die Population der wandernden Art langfristig zu erhalten, und
 4. die Verbreitung und Populationsgrösse der wandernden Art den historischen Verhältnissen nach Ausdehnung und Umfang in einem Masse
 nahekommen, in dem potentiell geeignete Ökosysteme vorhanden sind
 und das mit einem umsichtigen Management2 vereinbar ist;
@@ -130,11 +127,8 @@ oder mehrerer wandernder Arten nach den Artikeln IV und V, und
 
 k)
 
-bedeutet «Vertragspartei» einen Staat oder jede aus souveränen Staaten
-bestehende Organisation der regionalen Wirtschaftsintegration, die über
-Befugnisse für die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte in Angelegenheiten, die diesem Übereinkommen
-unterliegen, verfügt, soweit das Übereinkommen für den Staat oder die
-Organisation in Kraft ist.
+bedeutet «Vertragspartei» einen Staat oder jede aus souveränen Staaten bestehende Organisation der regionalen Wirtschaftsintegration, die über Befugnisse für die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte in Angelegenheiten, die diesem Übereinkommen
+unterliegen, verfügt, soweit das Übereinkommen für den Staat oder die Organisation in Kraft ist.
 
 (2) In den in ihre Zuständigkeit fallenden Angelegenheiten nehmen die Organisationen der regionalen Wirtschaftsintegration, die Vertragsparteien dieses Übereinkommens sind, im eigenen Namen die Rechte und Pflichten wahr, die dieses Übereinkommen ihren Mitgliedstaaten zuweist. In diesen Fällen können diese Mitgliedstaaten diese Rechte nicht einzeln ausüben.
 (3) Wo dieses Übereinkommen vorsieht, dass ein Beschluss von den «anwesenden
@@ -191,22 +185,19 @@ und
 
 b)
 
-die Art wahrscheinlich nicht neuerlich gefährdet wird, wenn der Schutz
-infolge der Streichung aus Anhang 1 entfällt.
+die Art wahrscheinlich nicht neuerlich gefährdet wird, wenn der Schutz infolge der Streichung aus Anhang 1 entfällt.
 
 (4) Vertragsparteien, die Arealstaaten einer in Anhang 1 aufgeführten wandernden
 Art sind, bemühen sich,
 a)
 
-diejenigen Habitate der Art zu erhalten und, soweit durchführbar und angebracht, wiederherzustellen, die von Bedeutung sind, um die Art vor der
-Gefahr des Aussterbens zu bewahren;
+diejenigen Habitate der Art zu erhalten und, soweit durchführbar und angebracht, wiederherzustellen, die von Bedeutung sind, um die Art vor der Gefahr des Aussterbens zu bewahren;
 
 b)
 
 die nachteiligen Auswirkungen von Tätigkeiten oder Hindernissen, welche
 die Wanderung der Art ernstlich erschweren oder verhindern, auszuschalten,
-zu beseitigen, auszugleichen beziehungsweise auf ein Mindestmass zu
-beschränken;
+zu beseitigen, auszugleichen beziehungsweise auf ein Mindestmass zu beschränken;
 
 c)
 
@@ -340,8 +331,7 @@ Wanderungen;
 
 d)
 
-den Austausch von Informationen über die betreffende wandernde Art,
-wobei dem Austausch von Forschungsergebnissen und entsprechenden Statistiken besondere Beachtung geschenkt wird;
+den Austausch von Informationen über die betreffende wandernde Art, wobei dem Austausch von Forschungsergebnissen und entsprechenden Statistiken besondere Beachtung geschenkt wird;
 
 e)
 
@@ -370,14 +360,12 @@ solcher Tätigkeiten und Hindernisse;
 
 i)
 
-die Verhütung, Beschränkung oder Überwachung und Begrenzung der Freisetzung von Stoffen, die für die wandernde Art schädlich sind, in deren
-Habitaten,
+die Verhütung, Beschränkung oder Überwachung und Begrenzung der Freisetzung von Stoffen, die für die wandernde Art schädlich sind, in deren Habitaten,
 
 j)
 
 auf vernünftigen ökologischen Grundsätzen beruhende Massnahmen zur
-Überwachung und Regelung der Entnahme der wandernden Art aus der
-Natur;
+Überwachung und Regelung der Entnahme der wandernden Art aus der Natur;
 
 k)
 
@@ -427,16 +415,16 @@ mindestens einem Drittel der Vertragsparteien jederzeit ausserordentliche Tagung
 der Konferenz der Vertragsparteien ein.
 (4) Die Konferenz der Vertragsparteien legt Finanzbestimmungen für dieses Übereinkommen fest und überprüft sie laufend. Auf jeder ihrer ordentlichen Tagungen
 verabschiedet die Konferenz der Vertragsparteien den Haushalt für die folgende
-Haushaltsperiode. Jede Vertragspartei zahlt einen Beitrag zu diesem Haushalt
-gemäss einem von der Konferenz vereinbarten Beitragsschlüssel. Die Finanzbestimmungen, zu denen die Bestimmungen über den Haushalt und den Beitragsschlüssel sowie deren Änderung gehören, werden durch einstimmigen Beschluss der
+Haushaltsperiode. Jede Vertragspartei zahlt einen Beitrag zu diesem Haushalt gemäss einem von der Konferenz vereinbarten Beitragsschlüssel. Die Finanzbestimmungen, zu denen die Bestimmungen über den Haushalt und den Beitragsschlüssel sowie deren Änderung gehören, werden durch einstimmigen Beschluss der
 anwesenden und abstimmenden Vertragsparteien angenommen.
-(5) Auf jeder Tagung überprüft die Konferenz der Vertragsparteien die Durchführung dieses Übereinkommens; sie kann insbesondere
+
 7
 
 0.451.46
 
 Natur- und Heimatschutz
 
+(5) Auf jeder Tagung überprüft die Konferenz der Vertragsparteien die Durchführung dieses Übereinkommens; sie kann insbesondere
 a)
 
 die Erhaltungssituation wandernder Arten überprüfen und feststellen;
@@ -489,18 +477,19 @@ Tagungen der Konferenz der Vertragsparteien teilnehmen.
 Schutz, die Erhaltung und das Management wandernder Arten fachlich qualifiziert
 sind und die dem Sekretariat ihren Wunsch mitgeteilt haben, auf den Tagungen der
 Konferenz der Vertragsparteien durch Beobachter vertreten zu sein, werden zugelassen, sofern sich nicht mindestens ein Drittel der anwesenden Vertragsparteien dagegen ausspricht:
-a)
 
 8
+
+Erhaltung der wandernden wildlebenden Tierarten
+
+0.451.46
+
+a)
 
 internationale staatliche oder nichtstaatliche Organisationen oder Gremien
 und nationale staatliche Organisationen und Gremien sowie
 
-Erhaltung der wandernden wildlebenden Tierarten
-
 b)
-
-0.451.46
 
 nationale nichtstaatliche Organisationen oder Gremien, denen der Staat, in
 dem sie ihren Sitz haben, dazu seine Zustimmung gegeben hat.
@@ -527,21 +516,18 @@ eingesetzt worden ist, oder jeder Vertragspartei;
 
 b)
 
-Empfehlungen für Forschungsarbeiten über wandernde Arten und ihre
-Koordinierung, Auswertung der Ergebnisse dieser Forschungsarbeiten, um
-die Erhaltungssituation wandernder Arten festzustellen, und Berichte an die
+Empfehlungen für Forschungsarbeiten über wandernde Arten und ihre Koordinierung, Auswertung der Ergebnisse dieser Forschungsarbeiten, um die
+Erhaltungssituation wandernder Arten festzustellen, und Berichte an die
 Konferenz der Vertragsparteien über diese Situation und über Massnahmen
 zu ihrer Verbesserung;
 
 c)
 
-Empfehlungen an die Konferenz der Vertragsparteien darüber, welche wandernden Arten in die Anhänge 1 und 11 aufgenommen werden sollten,
-zusammen mit Angaben über das Verbreitungsgebiet dieser Arten;
+Empfehlungen an die Konferenz der Vertragsparteien darüber, welche wandernden Arten in die Anhänge 1 und 11 aufgenommen werden sollten, zusammen mit Angaben über das Verbreitungsgebiet dieser Arten;
 
 d)
 
-Empfehlungen an die Konferenz der Vertragsparteien darüber, welche
-bestimmten Erhaltungs- und Managementmassnahmen in Abkommen über
+Empfehlungen an die Konferenz der Vertragsparteien darüber, welche bestimmten Erhaltungs- und Managementmassnahmen in Abkommen über
 wandernde Arten aufzunehmen sind, und
 
 e)
@@ -584,8 +570,7 @@ ii) des Wissenschaftlichen Rates;
 b)
 
 es hält Verbindung mit und fördert die Verbindung zwischen den Vertragsparteien, den im Rahmen von Abkommen eingesetzten ständigen Gremien
-und anderen internationalen Organisationen, die mit wandernden Arten
-befasst sind;
+und anderen internationalen Organisationen, die mit wandernden Arten befasst sind;
 
 c)
 
@@ -633,8 +618,7 @@ Erhaltung der wandernden wildlebenden Tierarten
 
 j)
 
-es unterrichtet die Öffentlichkeit über dieses Übereinkommen und seine
-Ziele, und
+es unterrichtet die Öffentlichkeit über dieses Übereinkommen und seine Ziele, und
 
 k)
 
@@ -756,9 +740,10 @@ Inkrafttreten
 
 (1) Dieses Übereinkommen tritt am ersten Tag des dritten Monats nach Hinterlegung der fünfzehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Verwahrer in Kraft.
 (2) Für jeden Staat oder jede Organisation der regionalen Wirtschaftsintegration, die
-dieses Übereinkommen nach der Hinterlegung der fünfzehnten Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde ratifizieren, annehmen, genehmigen oder ihm beitreten, tritt das Übereinkommen am ersten Tag des dritten Monats
-nach Hinterlegung der Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde durch den Staat oder die Organisation in Kraft.
+dieses Übereinkommen nach der Hinterlegung der fünfzehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde ratifizieren, annehmen, genehmigen
+oder ihm beitreten, tritt das Übereinkommen am ersten Tag des dritten Monats nach
+Hinterlegung der Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde
+durch den Staat oder die Organisation in Kraft.
 Art. XIX
 
 Kündigung
@@ -814,8 +799,7 @@ mit dem Namen der Art oder Unterart oder
 
 b)
 
-als Gesamtheit der wandernden Arten eines höheren Taxon oder eines
-bestimmten Teils dieses Taxon.
+als Gesamtheit der wandernden Arten eines höheren Taxon oder eines bestimmten Teils dieses Taxon.
 
 2. Sonstige Bezugnahmen auf höhere Taxa als Arten dienen nur der Information
 oder Klassifikation.
@@ -1010,8 +994,7 @@ mit dem Namen der Art oder Unterart oder
 
 b)
 
-als Gesamtheit der wandernden Arten eines höheren Taxon oder eines
-bestimmten Teils dieses Taxon.
+als Gesamtheit der wandernden Arten eines höheren Taxon oder eines bestimmten Teils dieses Taxon.
 
 Wo auf ein höheres Taxon als das der Art Bezug genommen wird, bedeutet dies,
 wenn nichts anderes gesagt ist, dass der Abschluss von Abkommen allen wandernden Arten zu erheblichem Vorteil gereichen könnte.
@@ -1251,13 +1234,12 @@ Danaus plexippus
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 1. April 200811
+Geltungsbereich am 26. April 201311
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1266,6 +1248,7 @@ Albanien
 Algerien
 Angola
 Antigua und Barbuda
+Äquatorialguinea
 Argentinien*
 Australien
 Bangladesch
@@ -1286,8 +1269,7 @@ Deutschland
 Dschibuti
 Ecuador
 Eritrea
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Finnland
 Frankreich*
 Gambia
@@ -1297,8 +1279,6 @@ Griechenland
 Guinea
 Guinea-Bissau
 Honduras
-Indien
-Iran
 
 11. Februar
 1982
@@ -1310,6 +1290,8 @@ Iran
 2006 B
 4. Juli
 2007 B
+19. Mai
+2010
 10. Oktober
 1991 B
 26. Juni
@@ -1335,6 +1317,8 @@ Iran
 1. Dezember 2006
 1. Oktober
 2007
+1. August
+2010
 1. Januar
 1992
 1. September 1991
@@ -1366,24 +1350,6 @@ Iran
 6. Dezember 2003 B
 21. November 2003
 24. November 2004 B
-
-1. Juli
-1997
-1. August
-2006
-1. August
-2007
-1. Juli
-2003
-1. November 1983
-1. Oktober
-1984
-1. November 2004
-1. Februar
-2004
-1. Februar
-2005
-
 1. August
 1983 N
 3. Oktober
@@ -1403,10 +1369,23 @@ Iran
 1995 B
 9. Januar
 2007 B
-4. Mai
-1982
-13. November 2007 B
 
+1. Juli
+1997
+1. August
+2006
+1. August
+2007
+1. Juli
+2003
+1. November 1983
+1. Oktober
+1984
+1. November 2004
+1. Februar
+2004
+1. Februar
+2005
 1. November 1983
 1. Januar
 1989
@@ -1425,16 +1404,14 @@ Iran
 1. September 1995
 1. April
 2007
-1. November 1983
-1. Februar
-2008
 
 11
 
 22
 
+AS 1996 2354, 2003 3265, 2004 1039, 2007 4395, 2008 2177 und 2013 1271.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http:// http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.451.46
 
@@ -1444,11 +1421,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Indien
+Iran
 Irland
 Israel
 Italien
@@ -1476,24 +1454,25 @@ Mazedonien
 Moldau
 Monaco
 Mongolei
+Montenegro
+Mosambik
 Neuseeland
 Niederlande*
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
-Norwegen*
+Norwegen
 Österreich
 Pakistan
 Palau
 Panama
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
 
+4. Mai
+1982
+13. November 2007 B
 5. August
 1983
 17. Mai
@@ -1544,38 +1523,19 @@ Rumänien
 1993 B
 29. Juli
 1999 B
+9. Dezember 2008 B
+18. Mai
+2009 B
 7. Juli
 2000 B
 5. Juni
 1981
 5. Juni
 1981
-3. Juli
-1980
-15. Oktober
-1986 B
-30. Mai
-1985
-28. März
-2005 B
-22. September 1987 B
-20. November 2007 B
-20. Februar
-1989 B
-23. Oktober
-1998
-20. März
-1997 B
-15. November 1993
-1. Februar
-1996 B
-21. Januar
-1981
-18. Oktober
-2004 B
-14. April
-1998 B
 
+1. November 1983
+1. Februar
+2008
 1. November 1983
 1. November 1983
 1. November 1983
@@ -1618,8 +1578,32 @@ Rumänien
 1. Juni
 1993
 1. November 1999
+1. März
+2009
+1. August
+2009
 1. Oktober
 2000
+1. November 1983
+1. November 1983
+
+5. Juni
+1981
+5. Juni
+1981
+3. Juli
+1980
+15. Oktober
+1986 B
+30. Mai
+1985
+28. März
+2005 B
+22. September 1987 B
+20. November 2007 B
+20. Februar
+1989 B
+
 1. November 1983
 1. November 1983
 1. November 1983
@@ -1634,19 +1618,6 @@ Rumänien
 2008
 1. Mai
 1989
-1. Januar
-1999
-1. Juni
-1997
-1. Februar
-1994
-1. Mai
-1996
-1. November 1983
-1. Juni
-2005
-1. Juli
-1998
 23
 
 0.451.46
@@ -1657,11 +1628,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
 Samoa
 São Tomé und Príncipe
 Saudi-Arabien
@@ -1676,6 +1653,7 @@ Somalia
 Spanien
 Sri Lanka
 Südafrika
+Swasiland
 Syrien*
 Tadschikistan
 Tansania
@@ -1692,6 +1670,19 @@ Vereinigtes Königreich*
 Insel Man
 Zypern
 
+23. Oktober
+1998
+20. März
+1997 B
+15. November 1993
+1. Februar
+1996 B
+21. Januar
+1981
+18. Oktober
+2004 B
+14. April
+1998 B
 31. August
 2005 B
 22. Juli
@@ -1714,6 +1705,8 @@ Zypern
 6. Juni
 1990
 27. September 1991 B
+22. Oktober
+2012 B
 31. März
 2003
 13. November 2000 B
@@ -1743,6 +1736,19 @@ Zypern
 2. August
 2001
 
+1. Januar
+1999
+1. Juni
+1997
+1. Februar
+1994
+1. Mai
+1996
+1. November 1983
+1. Juni
+2005
+1. Juli
+1998
 1. November 2005
 1. Dezember 2001
 1. März
@@ -1766,6 +1772,8 @@ Zypern
 1985
 1. September 1990
 1. Dezember 1991
+1. Januar
+2013
 1. Juli
 2003
 1. Februar
@@ -1791,14 +1799,10 @@ Zypern
 1. November 1992
 1. November 2001
 
-*
-
-a
-
-24
-
-Vorbehalte und Erklärungen
+* Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für Grönland und Färöer.
+a Das Übereinkommen gilt nicht für Grönland und Färöer.
+
+24
