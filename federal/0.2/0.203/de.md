@@ -4,8 +4,8 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protokoll vom 25. September 1950 über die Internationale Kommission für das Zivilstandswesen (mit Zusatzprotokoll)"
 lang: "de"
-version: "2009-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20090416/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20090416-de-pdf-a.pdf"
+version: "2013-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20130426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20130426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ das Zivilstandswesen
 Abgeschlossen in Bern am 25. September 1950
 In Kraft getreten für die Schweiz am 1. Oktober 1950
 
-(Stand am 16. April 2009)
+(Stand am 26. April 2013)
 
 Die Hohen Vertragsparteien,
 in der Erwägung, dass Belgien, Frankreich, Luxemburg, die Niederlande und die
@@ -64,7 +64,7 @@ Geschehen zu Bern am 25. September 1950.
 
 Internationale Kommission für das Zivilstandswesen
 
-Geltungsbereich des Übereinkommens am 16. April 20092
+Geltungsbereich am 26. April 20132
 Vertragsstaaten
 
 Ratifikation
@@ -81,13 +81,13 @@ Griechenland
 Italien
 Kroatien
 Luxemburg
+Mexiko
 Niederlande
 Polen
 Portugal
 Schweiz
 Spanien
 Türkei
-Ungarn
 Vereinigtes Königreich
 
 25. September 1950 U
@@ -98,13 +98,13 @@ Vereinigtes Königreich
 25. März
 1999 B
 25. September 1950 U
+15. September 2010 B
 25. September 1950 U
 9. September 1998 B
 13. September 1973 B
 25. September 1950 U
 13. September 1974 B
 24. September 1953 B
-15. September 1999 B
 11. September 1996 B
 
 1. Oktober
@@ -121,6 +121,8 @@ Vereinigtes Königreich
 1999
 1. Oktober
 1950
+15. Oktober
+2010
 1. Oktober
 1950
 9. Oktober
@@ -132,15 +134,14 @@ Vereinigtes Königreich
 13. Oktober
 1974
 23. Dezember 1953
-15. Oktober
-1999
 11. Oktober
 1996
 
 2
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1974 1385, 1976 1942, 2001 2516, 2009 2651 und 2013 1317. Eine aktualisierte
+Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 3
 
@@ -169,10 +170,7 @@ zu richten und wird von dieser jedem Unterzeichnerstaat und beitretendem Staat s
 Protokolls vom 25. September 1950 ermächtigten Delegierten gefasst werden muss.
 Die Zulassung wird dreissig Tage nach dem Tag wirksam, an dem der Beschluss
 gefasst wurde; sie wird jedem Unterzeichnerstaat und beitretendem Staat mitgeteilt.
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses
-Zusatzprotokoll, das im Archiv des Grossherzogtums Luxemburg hinterlegt wird,
-unterschrieben; jeder Hohen Vertragspartei wird auf diplomatischem Weg eine
-beglaubigte Abschrift übermittelt.
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Zusatzprotokoll, das im Archiv des Grossherzogtums Luxemburg hinterlegt wird, unterschrieben; jeder Hohen Vertragspartei wird auf diplomatischem Weg eine beglaubigte Abschrift übermittelt.
 Geschehen zu Luxemburg am 25. September 1952.
 (Es folgen die Unterschriften)
 
