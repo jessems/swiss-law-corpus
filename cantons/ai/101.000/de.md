@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2012-04-29"
-source: "https://www.lexfind.ch/tolv/4211/de"
+version: "2013-04-28"
+source: "https://www.lexfind.ch/tolv/4213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
@@ -85,7 +85,7 @@ der Gesetze und nimmt die der Landsgemeinde zustehenden Wahlen vor.
 Bei allen Volks- und Ratsabstimmungen entscheidet die absolute Mehrheit der
 Stimmenden. Den Bezirken und Gemeinden steht es frei, die offene Abstimmung
 an der Gemeindeversammlung durch geheime Abstimmung an der Urne zu ersetzen. Der Entscheid über die Einführung der Urnenabstimmung hat im geheimen
-Verfahren zu erfolgen. Der Grosse Rat regelt das Erfordernis durch Verordnung.
+Verfahren zu erfolgen. Der Grosse Rat regelt das Erforderliche durch Verordnung.
 Art. 22
 1
 
@@ -99,17 +99,17 @@ Die Freiheit des Handels, des Verkehrs und der Gewerbe ist nach Inhalt der einsc
 
 28. April 2002 (Art. 7ter Abs. 1), Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887);
 27. April 2003 (Art. 11 Abs. 2 und formelle Bereinigung), Gewährleistungsbeschlüsse vom 10. März
-2004 (Art. 11) (BBI 2004 1393) und 14. März 2005 (Bereinigung) BBl 2005 2355);
+2004 (Art. 11) (BBI 2004 1393) und 14. März 2005 (Bereinigung) (BBl 2005 2355);
 25. April 2004 (Art. 12 Abs. 1, Art. 47 Abs. 2), Gewährleistungsbeschluss vom 14. März 2005 (BBl
 2005 2355);
 24. April 2005 (Art. 29bis, 33, 39 und Üb.), Gewährleistungsbeschluss vom 12 Juni 2006 (BBl 2006
 6127);
 30. April 2006 (Art. 30 Abs. 9), Gewährleistungsbeschluss vom 18. Juni 2007 (BBI 2007 4933);
 29. April 2007 (Art. 19 Abs. 3, Art. 27 Abs. 2, Art. 30 Abs. 9, Art. 33 Abs. 8 und Art. 46 Abs. 3). Gewährleistungsbeschluss vom 6. März 2008 (BBI 2008 2493);
-27. April 2008 (Art. 46 Abs. 6), Gewährleistungsbeschluss vom 28. Mai 2009 (BBI 2009 4801).
-25. April 2010 (Art. 30 Abs. 3), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617)
-01. Mai 2011 (Art. 22 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617)
-29. April 2012 (Art. 33 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619)
+27. April 2008 (Art. 46 Abs. 6), Gewährleistungsbeschluss vom 28. Mai 2009 (BBI 2009 4801);
+25. April 2010 (Art. 30 Abs. 3), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617);
+01. Mai 2011 (Art. 22 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617);
+29. April 2012 (Art. 33 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619);
 28. April 2013 (Art. 1, 27 und 29).
 1 Abgeändert durch LdsgB vom 24. April 1966 (Abs. 3) und LdsgB vom 28. April 2013 (Abs. 3).
 2 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2000.
