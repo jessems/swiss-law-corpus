@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.100"
 title: "Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.100/versions/2150/show_as_json"
+version: "2013-04-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.100/versions/3189/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3050"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Ka
 
 (Organisationsgesetz, OG)
 
-Vom 22. April 1976 (Stand 1. April 2012)
+Vom 22. April 1976 (Stand 28. April 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -140,7 +140,7 @@ erlässt folgendes Gesetz:
 
 ###### § 14 Sitzungen, Einberufung
 
-<sup>1</sup> Der Regierungsrat versammelt sich, sooft es die Geschäfte erfordern, jedoch mindestens einmal pro Woche.
+<sup>1</sup> Der Regierungsrat versammelt sich, so oft es die Geschäfte erfordern, jedoch mindestens einmal pro Woche.
 
 <sup>2</sup> Der Regierungspräsident lädt von sich aus oder auf Begehren zweier Mitglieder des Regierungsrates zu den Sitzungen ein.
 
@@ -250,7 +250,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Der Departementsvorsteher organisiert und leitet sein Departement nach den Grundsätzen einer rechtmässigen, sachgerechten und rationellen Verwaltungsführung im Rahmen der vom Regierungsrat beschlossenen Zielsetzungen.
 
-###### § 31 Leitungsaufgaben im einzelnen
+###### § 31 Leitungsaufgaben im Einzelnen
 
 <sup>1</sup> Der Departementsvorsteher nimmt seine Aufgabe wahr, indem er insbesondere:
 
@@ -347,7 +347,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Wird eine Verfügung nicht durch besondere Vorschrift als endgültig bezeichnet, kann sie angefochten werden.
 
-<sup>2</sup> Vorbehältlich abweichender Vorschriften können Verfügungen von Verwaltungseinheiten bei der nächsthöheren Behörde, Verfügungen des Regierungsrates und der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen beim Verwaltungsgericht angefochten werden.
+<sup>2</sup> Vorbehältlich abweichender Vorschriften können Verfügungen von Verwaltungseinheiten bei der nächsthöheren Behörde, Verfügungen des Regierungsrates und der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen bzw. des Büros des Grossen Rates beim Verwaltungsgericht angefochten werden. \*
 
 <sup>3</sup> Ist das Verwaltungsgericht sachlich unzuständig, so beurteilt der Regierungsrat, vorbehältlich abweichender besonderer Vorschriften, auch Rekurse gegen Verfügungen der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen.
 
@@ -508,6 +508,7 @@ KB 24.04.1976
 | 14.10.2009 | 29.11.2009 | § 38a | eingefügt | - |
 | 09.06.2010 | 01.01.2012 | § 8 | totalrevidiert | - |
 | 14.03.2012 | 01.04.2012 | § 3a Abs. 1 | geändert | - |
+| 13.03.2013 | 28.04.2013 | § 41 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -538,6 +539,7 @@ KB 24.04.1976
 | § 33 Abs. 3 | 10.12.2008 | 01.01.2009 | geändert | - |
 | § 34 Abs. 1 | 10.12.2008 | 01.01.2009 | geändert | - |
 | § 38a | 14.10.2009 | 29.11.2009 | eingefügt | - |
+| § 41 Abs. 2 | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 42 | 20.11.1996 | 01.02.1997 | totalrevidiert | - |
 
 [^1]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
