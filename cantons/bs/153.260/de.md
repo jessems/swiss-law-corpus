@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/180722/de"
+version: "2013-04-28"
+source: "https://www.lexfind.ch/tolv/180724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Informations- und Datenschutzgesetz
 
 Gesetz über die Information und den Datenschutz
 (Informations- und Datenschutzgesetz, IDG)
-Vom 9. Juni 2010 (Stand 1. Januar 2012)
+Vom 9. Juni 2010 (Stand 28. April 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr. 08.0637.01 vom 10. Februar 2009 sowie in den Bericht der Justiz-,
@@ -31,9 +31,8 @@ Dieses Gesetz regelt den Umgang der öffentlichen Organe mit Informationen.
 2
 Es bezweckt,
 a)
-das Handeln der öffentlichen Organe transparent zu gestalten
-und damit die freie Meinungsbildung und die Wahrnehmung
-der demokratischen Rechte zu fördern, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen, und
+das Handeln der öffentlichen Organe transparent zu gestalten und damit die freie Meinungsbildung und die Wahrnehmung der demokratischen Rechte zu fördern, soweit nicht
+überwiegende öffentliche oder private Interessen entgegenstehen, und
 b)
 die Grundrechte von Personen zu schützen, über welche die
 öffentlichen Organe Personendaten bearbeiten.
@@ -47,8 +46,7 @@ Dieses Gesetz gilt für alle öffentlichen Organe gemäss § 3 Abs. 1.
 2
 Es findet keine Anwendung:
 a)
-soweit ein öffentliches Organ am wirtschaftlichen Wettbewerb
-teilnimmt und dabei privatrechtlich handelt;
+soweit ein öffentliches Organ am wirtschaftlichen Wettbewerb teilnimmt und dabei privatrechtlich handelt;
 b)
 in hängigen Verfahren der Zivil- und Strafrechtspflege;
 c)
@@ -58,11 +56,16 @@ Abweichende und ergänzende Bestimmungen in anderen Gesetzen
 bleiben vorbehalten, sofern sie den Schutz der Grundrechte von Personen, über welche die öffentlichen Organe Personendaten bearbeiten, im Sinne dieses Gesetzes sicherstellen.
 4
 Der Regierungsrat sorgt dafür, dass interkantonale Institutionen mit
-baselstädtischer Beteiligung einen gleichwertigen Datenschutz gewährleisten.
+baselstädtischer Beteiligung einen gleichwertigen Datenschutz
+gewährleisten.
 1
 
-§ 3.
 1
+
+153.260
+§ 3.
+
+Regierung und Verwaltung / Verwaltungsgebühren
 
 Begriffe
 
@@ -70,17 +73,10 @@ Begriffe
 a)
 die Organisationseinheiten des Kantons und der Gemeinden,
 die eine öffentliche Aufgabe erfüllen;
-
-1
-
-153.260
-
-Regierung und Verwaltung / Verwaltungsgebühren
-
 b)
-
 die Organisationseinheiten der juristischen Personen des
-kantonalen und kommunalen öffentlichen Rechts, die eine öffentliche Aufgabe erfüllen;
+kantonalen und kommunalen öffentlichen Rechts, die eine
+öffentliche Aufgabe erfüllen;
 c)
 Private, soweit ihnen von Kanton oder Gemeinden die Erfüllung öffentlicher Aufgaben übertragen ist.
 2
@@ -92,18 +88,17 @@ bestimmbare natürliche oder juristische Person beziehen.
 4
 Besondere Personendaten sind:
 a)
-Personendaten, bei deren Bearbeitung eine besondere Gefahr
-der Grundrechtsverletzung besteht, insbesondere Angaben
-über:
+Personendaten, bei deren Bearbeitung eine besondere Gefahr der Grundrechtsverletzung besteht, insbesondere Angaben über:
 1.
-die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen Ansichten oder Tätigkeiten,
+die religiösen, weltanschaulichen, politischen oder
+gewerkschaftlichen Ansichten oder Tätigkeiten,
 2.
 die Gesundheit, das Erbgut, die persönliche Geheimsphäre oder die ethnische Herkunft,
 3.
 Massnahmen der sozialen Hilfe und
 4.
-administrative oder strafrechtliche Verfolgungen und
-Sanktionen.
+administrative oder strafrechtliche Verfolgungen
+und Sanktionen.
 b)
 Zusammenstellungen von Informationen, die eine Beurteilung wesentlicher Aspekte der Persönlichkeit einer natürlichen Person erlauben (Persönlichkeitsprofil).
 5
@@ -112,6 +107,7 @@ Aufbewahren, Verwenden, Verändern, Bekanntgeben oder Vernichten, unabhängig vo
 6
 Bekanntgeben ist jedes Zugänglichmachen von Informationen wie
 das Einsichtgewähren, Weitergeben oder Veröffentlichen.
+1
 
 II. Allgemeine Grundsätze für den Umgang mit Informationen
 § 4.
@@ -129,7 +125,13 @@ Informationsverwaltung
 Das öffentliche Organ verwaltet seine Informationen nach den Vorschriften über die Aktenführung gemäss dem Archivgesetz.
 1
 
+2
+
+Informations- und Datenschutzgesetz
+
 § 6.
+
+153.260
 
 Verantwortung
 
@@ -138,13 +140,7 @@ Die Verantwortung für den Umgang mit Informationen trägt dasjenige öffentlich
 Bearbeiten mehrere öffentliche Organe einen gemeinsamen Informationsbestand, regeln sie die Verantwortung.
 1
 
-2
-
-Informations- und Datenschutzgesetz
-
 § 7.
-
-153.260
 
 Bearbeiten im Auftrag
 
@@ -180,7 +176,7 @@ e)
 Veränderungen von Informationen müssen erkennbar und
 nachvollziehbar sein (Nachvollziehbarkeit).
 3
-Die zu treffenden Massnahmen richten sich nach der Art der Information, nach Art und Zweck der Verwendung und nach dem jeweili gen Stand der Technik.
+Die zu treffenden Massnahmen richten sich nach der Art der Information, nach Art und Zweck der Verwendung und nach dem jeweiligen Stand der Technik.
 4
 Der Regierungsrat regelt das Nähere für die kantonale Verwaltung,
 der Gemeinderat für die kommunale Verwaltung.
@@ -201,19 +197,21 @@ Besondere Personendaten dürfen bearbeitet werden, wenn
 a)
 ein Gesetz dazu ausdrücklich ermächtigt oder verpflichtet
 oder
-b)
-es für eine in einem Gesetz klar umschriebene Aufgabe zwingend notwendig ist.
-3
-Das Bearbeiten von Personendaten hat nach Treu und Glauben zu
-erfolgen und muss verhältnismässig sein.
 1
 
 3
 
 153.260
-§ 10.
 
 Regierung und Verwaltung / Verwaltungsgebühren
+
+b)
+
+es für eine in einem Gesetz klar umschriebene Aufgabe zwingend notwendig ist.
+3
+Das Bearbeiten von Personendaten hat nach Treu und Glauben zu
+erfolgen und muss verhältnismässig sein.
+§ 10.
 
 Voraussetzungen für das Bearbeiten von Personendaten
 zu einem nicht personenbezogenen Zweck
@@ -224,8 +222,8 @@ a)
 diese Daten nicht mehr für einen personenbezogenen Zweck
 verwendet oder weitergibt und
 b)
-diese Daten anonymisiert oder pseudonymisiert, sobald es der
-Bearbeitungszweck erlaubt, und
+diese Daten anonymisiert oder pseudonymisiert, sobald es
+der Bearbeitungszweck erlaubt, und
 c)
 die Ergebnisse der Bearbeitung nur so bekannt gibt, dass keine Rückschlüsse auf betroffene Personen möglich sind.
 2
@@ -268,11 +266,6 @@ Datenvermeidung und Datensparsamkeit bei IT-Systemen
 
 Das öffentliche Organ gestaltet informationstechnologische Systeme
 so, dass keine oder möglichst wenig personenbezogene und personenbeziehbare Daten anfallen.
-2
-Insbesondere ist von den Möglichkeiten der Anonymisierung und
-Pseudonymisierung Gebrauch zu machen, soweit dies möglich ist und
-der Aufwand in einem angemessenen Verhältnis zu dem angestrebten
-Schutzzweck steht.
 1
 
 1)
@@ -283,9 +276,15 @@ SR 831.10.
 
 Informations- und Datenschutzgesetz
 
-§ 15.
-
 153.260
+
+Insbesondere ist von den Möglichkeiten der Anonymisierung und
+Pseudonymisierung Gebrauch zu machen, soweit dies möglich ist und
+der Aufwand in einem angemessenen Verhältnis zu dem angestrebten
+Schutzzweck steht.
+2
+
+§ 15.
 
 Erkennbarkeit der Beschaffung
 
@@ -333,7 +332,12 @@ Vorbehalten bleibt die Verwendung für ein straf- oder zivilrechtliches Verfahre
 mit der Anzeige oder der Klage den zuständigen Behörden zu übergeben.
 1
 
+5
+
+153.260
 § 18.
+
+Regierung und Verwaltung / Verwaltungsgebühren
 
 Reglement für das Videoüberwachungssystem
 
@@ -344,23 +348,14 @@ Zuständig für den Erlass der Reglemente sind:
 a)
 die Departemente bei Systemen im Verantwortungsbereich
 kantonaler öffentlicher Organe;
-1
-
-5
-
-153.260
-
-Regierung und Verwaltung / Verwaltungsgebühren
-
 b)
-
 der Gemeinderat bei Systemen im Verantwortungsbereich
 kommunaler öffentlicher Organe;
 c)
 das Appellationsgericht bei Systemen im Verantwortungsbereich von Gerichten;
 d)
-die Direktion selbständiger Anstalten und Körperschaften des
-öffentlichen Rechts bei Systemen in ihrem Verantwortungsbereich.
+die Direktion selbständiger Anstalten und Körperschaften
+des öffentlichen Rechts bei Systemen in ihrem Verantwortungsbereich.
 3
 Das Reglement ist jeweils auf eine Dauer von maximal vier Jahren
 zu befristen. Vor einer allfälligen Verlängerung ist die Wirksamkeit
@@ -372,6 +367,8 @@ vorzulegen.
 Der Regierungsrat regelt das Nähere für die kantonale Verwaltung.
 Für die Gerichte, die Gemeinden und die selbständigen Anstalten
 und Körperschaften gilt die Regelung des Kantons sinngemäss.
+1
+
 § 19.
 
 Qualitätssicherung
@@ -397,8 +394,13 @@ Der Regierungsrat regelt die Informationstätigkeit für die kantonale
 Verwaltung, der Gemeinderat für die kommunale Verwaltung.
 1
 
+6
+
+Informations- und Datenschutzgesetz
+
 § 21.
-1
+
+153.260
 
 Bekanntgabe von Personendaten
 
@@ -411,16 +413,8 @@ oder
 c)
 im Einzelfall die betroffene Person ausdrücklich zugestimmt
 hat oder, falls sie dazu nicht in der Lage ist, die Bekanntgabe
-in ihrem Interesse liegt und ihre Zustimmung in guten Treuen
-vorausgesetzt werden darf.
-
-6
-
-Informations- und Datenschutzgesetz
+in ihrem Interesse liegt und ihre Zustimmung in guten Treuen vorausgesetzt werden darf.
 2
-
-153.260
-
 Besondere Personendaten gibt das öffentliche Organ bekannt, wenn
 a)
 ein Gesetz dazu ausdrücklich verpflichtet oder ermächtigt
@@ -431,8 +425,8 @@ Aufgabe zwingend notwendig ist oder
 c)
 im Einzelfall die betroffene Person ausdrücklich zugestimmt
 hat oder, falls sie dazu nicht in der Lage ist, die Bekanntgabe
-in ihrem Interesse liegt und ihre Zustimmung in guten Treuen
-vorausgesetzt werden darf.
+in ihrem Interesse liegt und ihre Zustimmung in guten Treuen vorausgesetzt werden darf.
+1
 
 § 22.
 
@@ -458,28 +452,27 @@ für Zwecke der Wissenschaft und Forschung bekannt geben, sofern
 dies nicht durch eine besondere Geheimhaltungsbestimmung ausgeschlossen ist und sich die Empfängerin oder der Empfänger zusätzlich
 zu den Anforderungen von Abs. 2 verpflichtet,
 a)
-die Personendaten nicht für andere Zwecke zu bearbeiten und
+die Personendaten nicht für andere Zwecke zu bearbeiten
+und
 b)
 die Personendaten nicht an Dritte weiterzugeben und
 c)
 für die Informationssicherheit zu sorgen.
-5
-Unter den gleichen Voraussetzungen kann die richterliche Behörde
-den in einem kantonalen Anwaltsregister nach dem Anwaltsgesetz
-des Bundes 2) eingetragenen Advokatinnen und Advokaten zum
-Zweck der Berufsausübung Urteile mit Personendaten bekannt geben.
 1
-
-2)
-
-SR 935.61.
 
 7
 
 153.260
-§ 23.
 
 Regierung und Verwaltung / Verwaltungsgebühren
+
+Unter den gleichen Voraussetzungen kann die richterliche Behörde
+den in einem kantonalen Anwaltsregister nach dem Anwaltsgesetz
+des Bundes 2) eingetragenen Advokatinnen und Advokaten zum
+Zweck der Berufsausübung Urteile mit Personendaten bekannt geben.
+5
+
+§ 23.
 
 Grenzüberschreitende Bekanntgabe von Personendaten
 
@@ -498,8 +491,7 @@ unerlässlich ist oder
 d)
 im Einzelfall die betroffene Person ausdrücklich zugestimmt
 hat oder, falls sie dazu nicht in der Lage ist, die Bekanntgabe
-in ihrem Interesse liegt und ihre Zustimmung in guten Treuen
-vorausgesetzt werden darf.
+in ihrem Interesse liegt und ihre Zustimmung in guten Treuen vorausgesetzt werden darf.
 1
 
 § 24.
@@ -526,20 +518,24 @@ In hängigen Verwaltungs- und Verwaltungsrekursverfahren richtet
 sich der Anspruch auf Zugang zu Informationen nach dem massgeblichen Verfahrensrecht.
 1
 
+2)
+
+8
+
+SR 935.61.
+
+Informations- und Datenschutzgesetz
+
 § 26.
+
+153.260
 
 Zugang zu den eigenen Personendaten
 
 Jede Person hat Anspruch darauf zu wissen, ob bei einem öffentlichen Organ Personendaten über sie vorhanden sind, und gegebenenfalls auf Zugang zu diesen eigenen Personendaten.
 1
 
-8
-
-Informations- und Datenschutzgesetz
-
 § 27.
-
-153.260
 
 Schutz der eigenen Personendaten
 
@@ -569,21 +565,29 @@ aufmerksam.
 3
 Die Bekanntgabe ist trotz Sperrung zulässig, wenn:
 a)
-das öffentliche Organ zur Bekanntgabe gesetzlich verpflichtet
-ist oder
+das öffentliche Organ zur Bekanntgabe gesetzlich verpflichtet ist oder
 b)
 die Bekanntgabe zur Erfüllung einer gesetzlichen Aufgabe
 zwingend notwendig ist oder
 c)
-die um Bekanntgabe ersuchende Person glaubhaft macht, dass
-die Personendaten zur Durchsetzung ihrer Rechtsansprüche
-erforderlich sind.
+die um Bekanntgabe ersuchende Person glaubhaft macht,
+dass die Personendaten zur Durchsetzung ihrer Rechtsansprüche erforderlich sind.
 4
 Ist ein Gesuch nach Abs. 3 3) lit. c nicht von vornherein abzuweisen,
 gibt das öffentliche Organ der betroffenen Person Gelegenheit zur
 Stellungnahme innert angemessener Frist. Den Entscheid eröffnet es
 in Form einer anfechtbaren Verfügung, wenn es die betroffene Person oder die Gesuch stellende Person verlangt.
 1
+
+3)
+
+§ 28 Abs. 4: Verweis redaktionell berichtigt.
+
+9
+
+153.260
+
+Regierung und Verwaltung / Verwaltungsgebühren
 
 VI. Einschränkungen bei der Bekanntgabe von und beim Zugang
 zu Informationen
@@ -602,20 +606,7 @@ die Sicherheit des Staates oder die öffentliche Sicherheit gefährdet oder
 b)
 die Beziehungen zu einem anderen Kanton, zum Bund oder
 zum Ausland beeinträchtigt oder
-1
-
-3)
-
-§ 28 Abs. 4: Verweis redaktionell berichtigt.
-
-9
-
-153.260
-
-Regierung und Verwaltung / Verwaltungsgebühren
-
 c)
-
 den freien Meinungs- und Willensbildungsprozess der öffentlichen Organe beeinträchtigt oder
 d)
 die Position in Verhandlungen beeinträchtigt oder
@@ -638,6 +629,8 @@ Organs die betroffene Person zu stark belasten, kann er einer Person
 ihres Vertrauens gewährt werden. Sofern die betroffene Person es
 ausdrücklich wünscht, ist ihr direkt und umfassend Zugang zu ihren
 Personendaten zu gewähren.
+1
+
 § 30.
 
 Anonymisierung von Personendaten
@@ -649,6 +642,12 @@ teilweise zu verweigern, so sind diese Personendaten vor der Zugangsgewährung z
 Der Zugang zu nicht anonymisierten Personendaten über Drittpersonen richtet sich nach den Bestimmungen für die Bekanntgabe von
 Personendaten.
 1
+
+10
+
+Informations- und Datenschutzgesetz
+
+153.260
 
 VII. Verfahren auf Zugang zu Informationen
 § 31.
@@ -668,19 +667,12 @@ Prüfung
 
 Bezieht sich ein Gesuch ausschliesslich auf Informationen, die bereits öffentlich sind und auf angemessene Weise zur Verfügung stehen, so tritt das öffentliche Organ unter Verweis auf die Quelle nicht
 auf das Gesuch ein.
-1
-
-10
-
-Informations- und Datenschutzgesetz
-
-153.260
-
+2
 Sind Interessen von Drittpersonen oder von anderen öffentlichen
 Organen im Sinne von § 29 betroffen, gibt das öffentliche Organ diesen Personen oder Organen Gelegenheit zur Stellungnahme innert
 angemessener Frist, ausser wenn es auch ohne deren Stellungnahme
 klar ist, dass der Zugang ganz oder teilweise verweigert werden muss.
-2
+1
 
 § 33.
 
@@ -710,14 +702,19 @@ a)
 die Informationen schriftlich, in Form von Kopien oder auf
 Datenträgern aushändigt oder
 b)
-mit dem Einverständnis der gesuchstellenden Person die Informationen mündlich mitteilt oder ihr vor Ort Einsicht in die
-Informationen gewährt.
+mit dem Einverständnis der gesuchstellenden Person die Informationen mündlich mitteilt oder ihr vor Ort Einsicht in
+die Informationen gewährt.
 2
 Auf ein mündlich gestelltes Zugangsgesuch hin kann das öffentliche
 Organ der gesuchstellenden Person die Informationen mündlich mitteilen.
 1
 
+11
+
+153.260
 § 35.
+
+Regierung und Verwaltung / Verwaltungsgebühren
 
 Fristen
 
@@ -737,14 +734,7 @@ wird.
 Gebühren
 
 Für das Verfahren auf Zugang zu Informationen werden in der Regel keine Gebühren erhoben.
-1
-
-11
-
-153.260
-
-Regierung und Verwaltung / Verwaltungsgebühren
-
+2
 Eine angemessene Gebühr nach Aufwand kann erhoben werden, in
 keinem Fall jedoch für den Zugang zu den eigenen Personendaten:
 a)
@@ -760,7 +750,7 @@ Eignen sich Informationen für eine gewerbliche Nutzung, kann ein
 Entgelt erhoben werden, das sich nach dem Markt richtet.
 5
 Der Regierungsrat erlässt einen Gebührentarif.
-2
+1
 
 VIII. Die oder der Datenschutzbeauftragte
 § 37.
@@ -789,7 +779,13 @@ b)
 der Regierungsrat als Behörde.
 1
 
+12
+
+Informations- und Datenschutzgesetz
+
 § 39.
+
+153.260
 
 Leitung
 
@@ -804,13 +800,7 @@ Das Amt der oder des Beauftragten kann auf zwei Personen mit maximal 100 Stellen
 Die oder der Beauftragte kann bei schwerwiegender Amtspflichtverletzung oder bei fachlichem Ungenügen vom Grossen Rat mit Zweidrittelsmehrheit vor Ablauf der Amtsdauer abgewählt werden.
 1
 
-12
-
-Informations- und Datenschutzgesetz
-
 § 40.
-
-153.260
 
 Unvereinbarkeit
 
@@ -823,24 +813,40 @@ Versieht die oder der Beauftragte ein Teilpensum der Aufsichtsstelle, so darf si
 nicht, wenn wichtige Gründe entgegenstehen.
 1
 
-§ 41.
+§ 41. 4)
 
 Personal
 
-Das Personalrecht ist auf die Beauftragte oder den Beauftragten und
-die weiteren Mitarbeitenden anwendbar, soweit dieses Gesetz nichts
-anderes vorsieht.
+Das Personalrecht des Kantons ist auf die Beauftragte oder den Beauftragten und die weiteren Mitarbeitenden anwendbar, soweit dieses
+Gesetz nichts anderes vorsieht.
 2
-Die oder der Beauftragte ist im Rahmen des vom Grossen Rat genehmigten Budgets für Anstellungen der weiteren Mitarbeitenden
-der Aufsichtsstelle zuständig.
+Die oder der Beauftragte ist im Rahmen des vom Grossen Rat genehmigten Budgets für die Personalgeschäfte der weiteren Mitarbeitenden der Aufsichtsstelle und für personalrechtliche Massnahmen
+zuständig. Das Rechtsmittelverfahren richtet sich nach §§ 40ff. Personalgesetz.
+3
+Das Büro des Grossen Rates entscheidet über die Einreihung des
+Personals nach Anhörung des Zentralen Personaldienstes. Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung.
+4
+Verfügungen, welche Einreihungen betreffen, sowie die Ablehnung,
+ein Verfahren betr. Einreihung durchzuführen, können innert 30 Tagen von der Stelleninhaberin oder dem Stelleninhaber mit Einsprache
+beim Büro des Grossen Rates angefochten werden. Dieses entscheidet nach Anhörung der Begutachtungskommission.
 1
 
-§ 42.
+4)
+
+§ 41 in der Fassung von Abschn. II Ziff. 3 des GRB vom 13. 3. 2013 (wirksam
+seit 28. 4. 2013; Geschäftsnr. 12.1046).
+
+13
+
+153.260
+§ 42. 5)
 1
+
+Regierung und Verwaltung / Verwaltungsgebühren
 
 Budget
 
-Die Aufsichtsstelle hat ihr eigenes Budget.
+Die Aufsichtsstelle erstellt ihr Budget selbständig.
 
 § 43.
 
@@ -866,8 +872,7 @@ Aufgaben
 
 Die oder der Datenschutzbeauftragte
 a)
-kontrolliert nach einem autonom aufzustellenden Prüfprogramm die Anwendung der Bestimmungen über den Umgang
-mit Informationen;
+kontrolliert nach einem autonom aufzustellenden Prüfprogramm die Anwendung der Bestimmungen über den Umgang mit Informationen;
 b)
 kontrolliert vorab Bearbeitungen von Personendaten gemäss
 § 13;
@@ -878,17 +883,11 @@ berät die betroffenen Personen über ihre Rechte;
 e)
 vermittelt zwischen betroffenen Personen und öffentlichen
 Organen;
-
-13
-
-153.260
 f)
+nimmt Stellung zu Erlassen, die für den Umgang mit Informationen oder den Datenschutz erheblich sind.
 
 § 45.
 
-Regierung und Verwaltung / Verwaltungsgebühren
-
-nimmt Stellung zu Erlassen, die für den Umgang mit Informationen oder den Datenschutz erheblich sind.
 Kontrollbefugnisse
 
 Die oder der Datenschutzbeauftragte kann bei öffentlichen Organen
@@ -899,6 +898,22 @@ und sich Bearbeitungen vorführen lassen.
 Die öffentlichen Organe und die beauftragten Dritten sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen. Sie wirken insbesondere an der Feststellung des Sachverhaltes
 mit.
 1
+
+5)
+
+§ 42 in der Fassung von Abschn. II Ziff. 3 des GRB vom 13. 3. 2013 (wirksam
+seit 28. 4. 2013; Geschäftsnr. 12.1046).
+
+14
+
+Informations- und Datenschutzgesetz
+
+153.260
+
+Die Berichte, welche die oder der Datenschutzbeauftragte im Rahmen der Kontrolltätigkeit erstellt, und die ihnen zugrunde liegenden
+Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs.
+1. 6)
+3
 
 § 46.
 
@@ -938,13 +953,7 @@ Das öffentliche Organ, an welches die Weisung gerichtet ist, kann sie
 mit einem Rekurs nach den allgemeinen Vorschriften beim Appellationsgericht anfechten.
 1
 
-14
-
-Informations- und Datenschutzgesetz
-
 § 48.
-
-153.260
 
 Zusammenarbeit
 
@@ -960,9 +969,21 @@ Verschwiegenheit
 
 Die oder der Beauftragte und die Mitarbeitenden unterstehen bezüglich der Informationen, die sie bei ihrer Tätigkeit zur Kenntnis
 nehmen, der gleichen Pflicht zur Verschwiegenheit wie das bearbeitende öffentliche Organ.
-2
-Die Pflicht zur Verschwiegenheit gilt über die Beendigung der Funktion hinaus.
 1
+
+6)
+
+§ 45 Abs. 3 beigefügt durch Abschn. II Ziff. 3 des GRB vom 13. 3. 2013
+(wirksam seit 28. 4. 2013; Geschäftsnr. 12.1046).
+
+15
+
+153.260
+
+Regierung und Verwaltung / Verwaltungsgebühren
+
+Die Pflicht zur Verschwiegenheit gilt über die Beendigung der Funktion hinaus.
+2
 
 § 50.
 
@@ -992,39 +1013,44 @@ mit Busse bestraft.
 X. Änderung und Aufhebung bisherigen Rechts
 § 52.
 
-Änderung bisherigen Rechts 4)
+Änderung bisherigen Rechts 7)
 
 1
 
 1. Aufenthaltsgesetz
 Das Gesetz über das Aufenthaltswesen (Aufenthaltsgesetz) vom 16.
-September 1998 5) wird wie folgt geändert:
+September 1998 8) wird wie folgt geändert:
 2. Organisationsgesetz
-4)
-5)
-
+Das Gesetz betreffend die Organisation des Regierungsrates und der
+Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22.
+April 1976 9) wird wie folgt geändert:
+3. Archivgesetz
+Das Gesetz über das Archivwesen (Archivgesetz) vom 11. September
+1996 10) wird wie folgt geändert:
+4. Personalgesetz
+Das Personalgesetz vom 17. November 1999 11) wird wie folgt geändert:
+5. Steuergesetz
 § 52: Die Änderungen werden hier nicht abgedruckt.
 SG 122.200.
+SG 153.100.
+10)
+SG 153.600.
+11)
+SG 162.100.
+7)
+8)
+9)
 
-15
+16
+
+Informations- und Datenschutzgesetz
 
 153.260
 
-Regierung und Verwaltung / Verwaltungsgebühren
-
-Das Gesetz betreffend die Organisation des Regierungsrates und der
-Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22.
-April 1976 6) wird wie folgt geändert:
-3. Archivgesetz
-Das Gesetz über das Archivwesen (Archivgesetz) vom 11. September
-1996 7) wird wie folgt geändert:
-4. Personalgesetz
-Das Personalgesetz vom 17. November 1999 8) wird wie folgt geändert:
-5. Steuergesetz
 Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April
-2000 9) wird wie folgt geändert:
+2000 12) wird wie folgt geändert:
 6. Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt
-Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt vom 19. Januar 1994 10) wird wie
+Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt vom 19. Januar 1994 13) wird wie
 folgt geändert:
 § 53.
 
@@ -1052,20 +1078,14 @@ ein Jahr verlängern.
 Wirksamkeit
 
 Dieses Gesetz ist zu publizieren. Der Regierungsrat bestimmt nach
-Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 11)
+Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 14)
 1
 
-SG 153.100.
-SG 153.600.
-SG 162.100.
-9)
 SG 640.100.
-10)
 SG 832.500.
-11)
+14)
 Wirksam seit 1. 1. 2012.
-6)
-7)
-8)
+12)
+13)
 
-16
+17
