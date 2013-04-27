@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/2387/show_as_json"
+version: "2013-04-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/2546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 1. Februar 2013)
+Vom 29. Juni 2006 (Stand 28. April 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -160,7 +160,7 @@ erlässt folgendes Gesetz:
 
 ###### § 18 Aufgaben des Ratsbüros
 
-<sup>1</sup> Das Ratsbüro besorgt die organisatorischen und administrativen Aufgaben, die der Grosse Rat als Gesamtbehörde nicht erledigen kann.
+<sup>1</sup> Das Ratsbüro besorgt die organisatorischen und administrativen Aufgaben, die der Grosse Rat als Gesamtbehörde nicht erledigen kann, und nimmt die Kompetenzen des Grossen Rates gemäss § 49 des Finanzhaushaltgesetzes vom 14. März 2012 wahr, die ihm bezüglich der ihm unterstellten und zugeordneten Dienste zustehen. \*
 
 <sup>2</sup> Es hat neben den sonst in diesem Gesetz genannten insbesondere die folgenden Aufgaben:
 
@@ -169,9 +169,10 @@ erlässt folgendes Gesetz:
 - c) es stellt dem Grossen Rat Antrag zur Zuweisung der eingehenden Geschäfte an die hierfür sachlich zuständigen Kommissionen,
 - d) es koordiniert die Arbeit der Kommissionen,
 - e) es wacht über die Einhaltung von Terminen, die für die Behandlung von Geschäften vom Regierungsrat, von Kommissionen und vom Parlamentsdienst zu wahren sind,
-- f) es bereitet das Budget für die Ausgaben des Grossen Rats und seines Parlamentsdienstes vor,
+- f) \* es bereitet das Budget für die Ausgaben des Grossen Rates und seines Parlamentsdienstes vor und leitet dieses sowie die von ihm genehmigten Budgets der dem Grossen Rat zugeordneten Dienste dem Regierungsrat weiter, der sie unverändert in das kantonale Budget übernimmt,
 - g) es schlägt dem Grossen Rat die Leiterin oder den Leiter des Parlamentsdienstes vor und wählt dessen übrige Mitarbeiterinnen und Mitarbeiter,
-- h) es koordiniert die Öffentlichkeitsarbeit des Grossen Rates und seiner Organe.
+- h) es koordiniert die Öffentlichkeitsarbeit des Grossen Rates und seiner Organe,
+- i) \* es entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen der dem Grossen Rat unterstellten oder zugeordneten Dienste.
 
 ###### § 19 Parlamentsdienst
 
@@ -756,6 +757,9 @@ KB 05.07.2006
 | 17.10.2012 | 01.02.2013 | Titel (4.)IV. | geändert | - |
 | 17.10.2012 | 01.02.2013 | § 85 | totalrevidiert | - |
 | 17.10.2012 | 01.02.2013 | § 88 | aufgehoben | - |
+| 13.03.2013 | 28.04.2013 | § 18 Abs. 1 | geändert | - |
+| 13.03.2013 | 28.04.2013 | § 18 Abs. 2, lit. f) | geändert | - |
+| 13.03.2013 | 28.04.2013 | § 18 Abs. 2, lit. i) | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -771,6 +775,9 @@ KB 05.07.2006
 | § 14 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 14 Abs. 2 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
 | § 14 Abs. 3 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
+| § 18 Abs. 1 | 13.03.2013 | 28.04.2013 | geändert | - |
+| § 18 Abs. 2, lit. f) | 13.03.2013 | 28.04.2013 | geändert | - |
+| § 18 Abs. 2, lit. i) | 13.03.2013 | 28.04.2013 | eingefügt | - |
 | § 23 | 07.12.2011 | 06.06.2012 | Titel geändert | - |
 | § 23 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 29 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
@@ -805,5 +812,5 @@ KB 05.07.2006
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
 [^3]: § 41: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Begnadigungsgesetz vom 13. 12. 2007 (SG 258.100).
 [^4]: § 74: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Begnadigungsgesetz vom 13. 12. 2007 (SG 258.100).
-[^5]: § 80 Abs. 2: Diese O ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
+[^5]: § 80 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
 [^6]: § 87: Diese Änderung wird hier nicht abgedruckt.
