@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.200"
 title: "Finanz- und Verwaltungskontrollgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/2201/show_as_json"
+version: "2013-04-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/2552/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32089"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanz- und Verwaltungskontrollgesetz \*
 
 (FVKG)
 
-Vom 17. September 2003 (Stand 1. Januar 2013)
+Vom 17. September 2003 (Stand 28. April 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -68,7 +68,9 @@ beschliesst folgendes Gesetz:
 
 <sup>1</sup> Die Finanzkontrolle wird von einer in Finanzaufsichtsfragen ausgewiesenen Fachperson geleitet. Die Besoldung erfolgt analog den Zivilgerichtspräsidentinnen und Zivilgerichtspräsidenten des Kantons Basel-Stadt.
 
-<sup>2</sup> Der Grosse Rat wählt die Leiterin oder den Leiter der Finanzkontrolle auf Antrag des Büros des Grossen Rates und nach Anhörung des Regierungsrates auf eine Amtsdauer von vier Jahren. Die Wahl erfolgt jeweils in der Mitte der Legislaturperiode des Grossen Rates. Wiederwahl ist möglich.
+<sup>2</sup> Der Grosse Rat wählt die Leiterin oder den Leiter der Finanzkontrolle auf Antrag der Wahlvorbereitungskommission des Grossen Rates und nach Anhörung des Regierungsrates auf eine Amtsdauer von sechs Jahren. Der Wahlvorschlag ist dem Regierungsrat zur Stellungnahme vorzulegen. Wiederwahl ist möglich. \*
+
+<sup>2<sup>bis</sup></sup> Das Amt der Leiterin oder des Leiters der Finanzkontrolle kann auf zwei Personen mit insgesamt maximal 100 Stellenprozenten aufgeteilt werden. \*
 
 <sup>3</sup> Die Leiterin oder der Leiter kann bei schwerwiegender Amtspflichtverletzung oder bei fachlichem Ungenügen vom Parlament mit Zweidrittelsmehrheit vor Ablauf der Amtsdauer abgewählt werden.
 
@@ -76,7 +78,13 @@ beschliesst folgendes Gesetz:
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Leiterin oder den Leiter sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die Bestimmungen dieses Gesetzes.
 
-<sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist im Rahmen des vom Grossen Rat genehmigten Budgets für die Personalgeschäfte der Finanzkontrolle zuständig. Einstellungen, Beförderungen und Entlassungen erfolgen durch das Büro des Grossen Rates auf Antrag der Leiterin oder des Leiters der Finanzkontrolle. \*
+<sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist im Rahmen des vom Grossen Rat genehmigten Budgets für die Personalgeschäfte der Finanzkontrolle zuständig. \*
+
+<sup>3</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für personalrechtliche Massnahmen gegenüber seinen Mitarbeitenden zuständig. Das Rechtsmittelverfahren richtet sich nach §§ 40ff. Personalgesetz. \*
+
+<sup>4</sup> Das Büro des Grossen Rates entscheidet über die Einreihung des Personals nach Anhörung des Zentralen Personaldienstes. Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung. \*
+
+<sup>5</sup> Verfügungen, welche Einreihungen betreffen, sowie die Ablehnung, ein Verfahren betr. Einreihung durchzuführen, können innert 30 Tagen von der Stelleninhaberin oder dem Stelleninhaber mit Einsprache beim Büro des Grossen Rates angefochten werden. Dieses entscheidet nach Anhörung der Begutachtungskommission. \*
 
 ###### § 6 Zusammenarbeit mit Dritten
 
@@ -84,17 +92,11 @@ beschliesst folgendes Gesetz:
 
 <sup>2</sup> Die Finanzkontrolle kann zur gemeinsamen Lösung von Aufgaben mit privaten oder öffentlichen Institutionen zusammenarbeiten.
 
-###### § 7 Haushaltsführung
-
-<sup>1</sup> Für die Haushaltsführung der Finanzkontrolle gilt die Finanzhaushaltsgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
-
-<sup>2</sup> Ein Nachtragskredit gemäss § 16 FHG wird vom Grossen Rat auf Antrag der Finanzkommission beschlossen; der Regierungsrat kann zum Antrag Stellung nehmen. \*
-
-<sup>3</sup> Ist die Ausgabe dringlich gemäss § 27 FHG, so entscheidet die Finanzkommission nach Anhörung des Regierungsrates und legt den Beschluss samt Stellungnahme des Regierungsrates dem Grossen Rat an dessen nächsten Sitzung zur Kenntnis vor. \*
+###### § 7 \* …
 
 ###### § 8 Budget
 
-<sup>1</sup> Die Finanzkontrolle erstellt ihr Budget selbständig. Der Regierungsrat übernimmt es unverändert ins Staatsbudget.
+<sup>1</sup> Die Finanzkontrolle erstellt ihr Budget selbständig. \*
 
 ###### § 9 Verrechnung der Leistungen
 
@@ -162,6 +164,8 @@ beschliesst folgendes Gesetz:
 
 <sup>4</sup> Bei der Prüfung von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die Ergebnisse der Prüfung sowohl diesen als auch den für den Verkehr mit den geprüften Organisationen und Personen zuständigen Stellen der kantonalen Verwaltung, dem Finanzdepartement und der Finanzkommission des Grossen Rates mitgeteilt.
 
+<sup>5</sup> Die Berichte der Finanzkontrolle und die ihnen zugrunde liegenden Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs. 1 des Informations- und Datenschutzgesetzes[^1] \*
+
 ###### § 17 Beanstandungen
 
 <sup>1</sup> Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften Stelle eine Frist von 30 Tagen, damit diese auf dem Dienstweg schriftlich dazu Stellung nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen erteilen kann. In begründeten Fällen kann die Finanzkontrolle die Frist verlängern.
@@ -204,7 +208,7 @@ beschliesst folgendes Gesetz:
 
 ###### § 25 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 1997[^1] wird wie folgt geändert:[^2]
+<sup>1</sup> Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 1997[^2] wird wie folgt geändert:[^3]
 
 ###### § 26 Übergangsbestimmung
 
@@ -212,7 +216,7 @@ beschliesst folgendes Gesetz:
 
 ###### § 27 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird mit Eintritt der Rechtskraft wirksam.[^3]
+<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird mit Eintritt der Rechtskraft wirksam.[^4]
 
 KB 20.09.2003
 
@@ -221,7 +225,6 @@ KB 20.09.2003
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 17.09.2003 | 02.11.2003 | Erlass | Erstfassung | KB 20.09.2003 |
-| 12.01.2005 | 27.02.2005 | § 5 Abs. 2 | geändert | - |
 | 16.04.2008 | 01.06.2008 | Erlasstitel | geändert | - |
 | 16.04.2008 | 01.06.2008 | § 1 | totalrevidiert | - |
 | 16.04.2008 | 01.06.2008 | § 2 Abs. 4 | geändert | - |
@@ -235,6 +238,15 @@ KB 20.09.2003
 | 14.03.2012 | 01.04.2012 | § 7 Abs. 3 | geändert | - |
 | 14.03.2012 | 01.04.2012 | § 14 Abs. 1, lit. a) | geändert | - |
 | 14.03.2012 | 01.04.2012 | § 16 Abs. 2 | geändert | - |
+| 13.03.2013 | 28.04.2013 | § 4 Abs. 2 | geändert | - |
+| 13.03.2013 | 28.04.2013 | § 4 Abs. 2<sup>bis</sup> | eingefügt | - |
+| 13.03.2013 | 28.04.2013 | § 5 Abs. 2 | geändert | - |
+| 13.03.2013 | 28.04.2013 | § 5 Abs. 3 | eingefügt | - |
+| 13.03.2013 | 28.04.2013 | § 5 Abs. 4 | eingefügt | - |
+| 13.03.2013 | 28.04.2013 | § 5 Abs. 5 | eingefügt | - |
+| 13.03.2013 | 28.04.2013 | § 7 | aufgehoben | - |
+| 13.03.2013 | 28.04.2013 | § 8 Abs. 1 | geändert | - |
+| 13.03.2013 | 28.04.2013 | § 16 Abs. 5 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -244,9 +256,16 @@ KB 20.09.2003
 | Erlasstitel | 16.04.2008 | 01.06.2008 | geändert | - |
 | § 1 | 16.04.2008 | 01.06.2008 | totalrevidiert | - |
 | § 2 Abs. 4 | 16.04.2008 | 01.06.2008 | geändert | - |
-| § 5 Abs. 2 | 12.01.2005 | 27.02.2005 | geändert | - |
+| § 4 Abs. 2 | 13.03.2013 | 28.04.2013 | geändert | - |
+| § 4 Abs. 2<sup>bis</sup> | 13.03.2013 | 28.04.2013 | eingefügt | - |
+| § 5 Abs. 2 | 13.03.2013 | 28.04.2013 | geändert | - |
+| § 5 Abs. 3 | 13.03.2013 | 28.04.2013 | eingefügt | - |
+| § 5 Abs. 4 | 13.03.2013 | 28.04.2013 | eingefügt | - |
+| § 5 Abs. 5 | 13.03.2013 | 28.04.2013 | eingefügt | - |
+| § 7 | 13.03.2013 | 28.04.2013 | aufgehoben | - |
 | § 7 Abs. 2 | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 7 Abs. 3 | 14.03.2012 | 01.04.2012 | geändert | - |
+| § 8 Abs. 1 | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 11 Abs. 2 | 16.04.2008 | 01.06.2008 | geändert | - |
 | § 14 Abs. 1, lit. a) | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 15 Abs. 1 | 16.04.2008 | 01.06.2008 | geändert | - |
@@ -254,8 +273,10 @@ KB 20.09.2003
 | § 15 Abs. 3 | 16.04.2008 | 01.06.2008 | geändert | - |
 | § 16 Abs. 1 | 16.04.2008 | 01.06.2008 | geändert | - |
 | § 16 Abs. 2 | 14.03.2012 | 01.04.2012 | geändert | - |
+| § 16 Abs. 5 | 13.03.2013 | 28.04.2013 | eingefügt | - |
 | § 19 | 16.04.2008 | 01.06.2008 | totalrevidiert | - |
 
-[^1]: SG 610.100.
-[^2]: § 25: Die Änderungen werden hier nicht abgedruckt.
-[^3]: Wirksam seit 2. 11. 2003.
+[^1]: SG 153.260.
+[^2]: SG 610.100.
+[^3]: § 25: Die Änderungen werden hier nicht abgedruckt.
+[^4]: Wirksam seit 2. 11. 2003.
