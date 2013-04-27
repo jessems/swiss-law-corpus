@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.100/versions/2189/show_as_json"
+version: "2013-04-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.100/versions/2551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den kantonalen Finanzhaushalt
 
 (Finanzhaushaltgesetz)
 
-Vom 14. März 2012 (Stand 1. April 2012)
+Vom 14. März 2012 (Stand 28. April 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -425,7 +425,7 @@ beschliesst:
 
 # V. Besondere Kompetenzen
 
-###### § 49 Ausgabenbewilligung für direkt dem Grossen Rat unterstellte Behörden und Abteilungen
+###### § 49 Kompetenzen betreffend die direkt dem Grossen Rat unterstellten oder zugeordneten Behörden und Abteilungen \*
 
 <sup>1</sup> Für die direkt dem Grossen Rat unterstellten oder zugeordneten Behörden und Abteilungen entsprechen die Kompetenzen des Grossen Rates denjenigen des Regierungsrates.
 
@@ -521,12 +521,14 @@ KB 17.03.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.03.2012 | 01.04.2012 | Erlass | Erstfassung | KB 17.03.2012 |
+| 13.03.2013 | 28.04.2013 | § 49 | Titel geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.03.2012 | 01.04.2012 | Erstfassung | KB 17.03.2012 |
+| § 49 | 13.03.2013 | 28.04.2013 | Titel geändert | - |
 
 [^1]: § 58: Die Änderungen werden hier nicht abgedruckt.
 [^2]: SG 152.100.
