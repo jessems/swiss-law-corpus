@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/11715/de"
+version: "2013-04-28"
+source: "https://www.lexfind.ch/tolv/11716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltgesetz
 
 Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltgesetz)
-Vom 14. März 2012 (Stand 1. April 2012)
+Vom 14. März 2012 (Stand 28. April 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
 11.1273.01 vom 20. September 2011 sowie in den Bericht der Finanz kommission Nr. 11.1273.02 vom 9. Februar 2012,
@@ -296,8 +296,8 @@ den Bericht des Regierungsrates über seine Geschäftstätigkeit
 b)
 die Berichte der Dienststellen
 c)
-die Rechenschaftsberichte über die erbrachten Leistungen bei
-Globalkrediten
+die Rechenschaftsberichte über die erbrachten Leistungen
+bei Globalkrediten
 d)
 die Jahresrechnung
 e)
@@ -411,18 +411,16 @@ Ausgabenbewilligung
 Die Ausgabenbewilligung erfolgt
 a)
 bei Vorhaben mit neuen Ausgaben über CHF 300'000 durch
-einen Beschluss des Grossen Rates über den gesamten Betrag
-des Vorhabens;
+einen Beschluss des Grossen Rates über den gesamten Betrag des Vorhabens;
 b)
 bei neuen Ausgaben bis CHF 300'000 und bei gebundenen
 Ausgaben durch Beschluss des Regierungsrates;
 c)
 bei dringlichen Vorhaben mit neuen Ausgaben über
-CHF 300'000 durch Beschluss der Finanzkommission, solange
-die Grenze für das fakultative Referendum gemäss § 29 Abs. 1
-nicht erreicht ist. Die Finanzkommission legt ihren Beschluss
-dem Grossen Rat an dessen nächster Sitzung zur Kenntnis
-vor. Bei höheren Ausgaben ist das ordentliche Verfahren einzuhalten.
+CHF 300'000 durch Beschluss der Finanzkommission, solange die Grenze für das fakultative Referendum gemäss § 29
+Abs. 1 nicht erreicht ist. Die Finanzkommission legt ihren
+Beschluss dem Grossen Rat an dessen nächster Sitzung zur
+Kenntnis vor. Bei höheren Ausgaben ist das ordentliche Verfahren einzuhalten.
 
 6
 
@@ -630,7 +628,8 @@ a)
 benennt die für die Rechnungslegung angewandten Normen
 und begründet Abweichungen;
 b)
-fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, zusammen;
+fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze,
+zusammen;
 c)
 bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten;
 d)
@@ -685,8 +684,7 @@ Verpflichtungen werden passiviert, wenn
 a)
 ihr Ursprung in einem Ereignis der Vergangenheit liegt;
 b)
-ein Mittelabfluss zu ihrer Erfüllung sicher oder wahrscheinlich
-ist und
+ein Mittelabfluss zu ihrer Erfüllung sicher oder wahrscheinlich ist und
 c)
 dessen Höhe zuverlässig ermittelt werden kann.
 1
@@ -700,24 +698,25 @@ Positionen des Finanzvermögens werden zum Verkehrswert bilanziert.
 Positionen des Verwaltungsvermögens werden zum Anschaffungswert abzüglich Abschreibungen oder, wenn tiefer liegend, zum Verkehrswert bilanziert.
 1
 
-10
-
-Finanzhaushaltgesetz
-
 § 45.
-
-610.100
 
 Abschreibungen und Wertminderungen
 
 Die Entwertung des Verwaltungsvermögens durch Nutzung wird
 durch planmässige Abschreibung über die angenommene Nutzungsdauer berücksichtigt.
-2
+1
+
+10
+
+Finanzhaushaltgesetz
+
+610.100
+
 Die angenommenen Nutzungsdauern und die Abschreibungsmethoden werden periodisch überprüft.
 3
 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
-1
+2
 
 4. Konsolidierte Rechnung
 § 46.
@@ -764,11 +763,16 @@ Der Regierungsrat kann für konsolidierte Organisationen Vorschriften für die E
 V. Besondere Kompetenzen
 § 49.
 
-Ausgabenbewilligung für direkt dem Grossen Rat unterstellte Behörden und Abteilungen
+Kompetenzen betreffend die direkt dem Grossen Rat unterstellten oder zugeordneten Behörden und Abteilungen 1)
 
 Für die direkt dem Grossen Rat unterstellten oder zugeordneten Behörden und Abteilungen entsprechen die Kompetenzen des Grossen
 Rates denjenigen des Regierungsrates.
 1
+
+1)
+
+§ 49 Titel in der Fassung von Abschn. II Ziff. 6 des GRB vom 13. 3. 2013
+(wirksam seit 28. 4. 2013; Geschäftsnr. 12.1046).
 
 11
 
@@ -876,28 +880,28 @@ Der Regierungsrat kann, auch wenn es nicht ausdrücklich vorgesehen ist, notwend
 
 § 58.
 
-Änderung und Aufhebung bisherigen Rechts 1)
+Änderung und Aufhebung bisherigen Rechts 2)
 
 1. Gesetz über die Geschäftsordnung des Grossen Rates
 Das Gesetz über die Geschäftsordnung des Grossen Rates (GO) vom
-29. Juni 2006 2) wird wie folgt geändert:
+29. Juni 2006 3) wird wie folgt geändert:
 2. Organisationsgesetz
 Das Gesetz betreffend die Organisation des Regierungsrates und der
 Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom
-22. April 1976 3) wird wie folgt geändert:
+22. April 1976 4) wird wie folgt geändert:
 3. Finanz- und Verwaltungskontrollgesetz
-Das Finanz- und Verwaltungskontrollgesetz (FVKG) vom 17. September 2003 4) wird wie folgt geändert:
+Das Finanz- und Verwaltungskontrollgesetz (FVKG) vom 17. September 2003 5) wird wie folgt geändert:
 4. Energiegesetz
 1
 
 § 58: Die Änderungen werden hier nicht abgedruckt.
 SG 152.100.
 SG 153.100.
-4)
+5)
 SG 610.200.
-1)
 2)
 3)
+4)
 
 13
 
@@ -905,7 +909,7 @@ SG 610.200.
 
 Finanzordnung
 
-Das Energiegesetz (EnG) vom 9. September 1998 5) wird wie folgt geändert:
+Das Energiegesetz (EnG) vom 9. September 1998 6) wird wie folgt geändert:
 5. Finanzhaushaltgesetz
 Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 1997 wird aufgehoben.
 § 59.
@@ -921,7 +925,7 @@ Publikation und Wirksamkeit
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 wird nach Eintritt der Rechtskraft auf den 1. April 2012 wirksam.
 
-5)
+6)
 
 SG 772.100.
 
