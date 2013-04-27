@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "270.100"
 title: "Gesetz über die Verfassungs- und Verwaltungsrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/10199/de"
+version: "2013-04-28"
+source: "https://www.lexfind.ch/tolv/10204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2785"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verwaltungsrechtspflegegesetz
 
 Gesetz über die Verfassungs- und Verwaltungsrechtspflege 1)
 (VRPG)
-Vom 14. Juni 1928 (Stand 1. Januar 2013)
+Vom 14. Juni 1928 (Stand 28. April 2013)
 Der Grosse Rat des Kantons Basel-Stadt
 erlässt folgendes Gesetz:
 
@@ -39,15 +39,22 @@ Das Verwaltungsgericht entscheidet endgültig über seine Zuständigkeit.
 1
 
 § 3.
-Wenn nach der Entscheidung einer Verwaltungsstreitsache durch
-das Verwaltungsgericht in derselben Sache eine straf- oder polizeigerichtliche Beurteilung eintritt, so ist für diese in bezug auf die verwaltungsrechtlichen Gesichtspunkte der Sache das Urteil des Verwaltungsgerichts massgebend.
+Wenn nach der Entscheidung einer Verwaltungsstreitsache durch das
+Verwaltungsgericht in derselben Sache eine straf- oder polizeigerichtliche Beurteilung eintritt, so ist für diese in bezug auf die verwaltungsrechtlichen Gesichtspunkte der Sache das Urteil des Verwaltungsgerichts massgebend.
+1
+
+§ 4.
+Ansprüche auf Schadenersatz gegen Beamte und Staat nach Massgabe von § 9 der Kantonsverfassung 3) sind auf dem Wege des Zivilprozesses geltend zu machen.
 1
 
 Titel in der Fassung von Abschn. II, Ziff. 1 des GRB vom 17. 10. 2007 (wirk sam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
 Nr. 07.0135.02).
 2)
-§ 1 in der Fassung von Abschn. II, Ziff. 1 des GRB vom 17. 10. 2007 (wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
-Nr. 07.0135.02).
+§ 1 in der Fassung von Abschn. II, Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
+seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
+3)
+§ 4: Diese Verfassung ist aufgehoben. Massgebend ist jetzt die Verfassung des
+Kantons Basel-Stadt vom 23. 3. 2005, §§ 77f. (SG 111.100).
 1)
 
 1
@@ -56,14 +63,12 @@ Nr. 07.0135.02).
 
 Verwaltungsgerichtsbarkeit
 
-§ 4.
-Ansprüche auf Schadenersatz gegen Beamte und Staat nach Massgabe von § 9 der Kantonsverfassung 3) sind auf dem Wege des Zivilprozesses geltend zu machen.
-1
-
 § 5.
 Sonstige im öffentlichen Rechte begründete vermögensrechtliche
 Verbindlichkeiten des Staates, der Gemeinden und anderer öffentlicher Körperschaften, für deren Geltendmachung die Gesetze kein
-Verfahren anordnen, sind unter Vorbehalt von § 6 beim Regierungsrat schriftlich geltend zu machen. Durch die Einreichung der Forderung beim Regierungsrat wird die Verjährung unterbrochen.
+Verfahren anordnen, sind unter Vorbehalt von § 6 beim Regierungsrat
+schriftlich geltend zu machen. Durch die Einreichung der Forderung
+beim Regierungsrat wird die Verjährung unterbrochen.
 2
 Der Regierungsrat entscheidet, welche Behörde zur Behandlung der
 Eingabe zuständig sei und stellt die Eingabe dieser Behörde zu;
@@ -82,28 +87,24 @@ Die Entscheidung ist in angemessener Frist zu treffen.
 
 § 6.
 Ansprüche auf Rückerstattung einer nicht geschuldeten oder zuviel
-entrichteten öffentlich-rechtlichen Vermögensleistung sind binnen einem Jahr nach Ablauf des Kalenderjahres, in dem die Leistung entrichtet worden ist, bei der Amtsstelle geltend zu machen, die sie entgegengenommen hat, oder bei einer vorgesetzten Behörde. Ist der
-Anspruch binnen dieser Frist nicht geltend gemacht worden, so erlischt er. Die Rückerstattung hat zu erfolgen, wenn der Ansprecher
-nachweist, dass er sich über die Existenz oder den Umfang seiner
-Schuldpflicht in einem entschuldbaren Irrtum befunden habe. § 5
-Abs. 3 und 5 finden Anwendung.
+entrichteten öffentlich-rechtlichen Vermögensleistung sind binnen einem Jahr nach Ablauf des Kalenderjahres, in dem die Leistung entrichtet worden ist, bei der Amtsstelle geltend zu machen, die sie entgegengenommen hat, oder bei einer vorgesetzten Behörde. Ist der Anspruch binnen dieser Frist nicht geltend gemacht worden, so erlischt
+er. Die Rückerstattung hat zu erfolgen, wenn der Ansprecher nachweist, dass er sich über die Existenz oder den Umfang seiner Schuldpflicht in einem entschuldbaren Irrtum befunden habe. § 5 Abs. 3 und
+5 finden Anwendung.
 1
 
 § 7.
 Über die in den §§ 5 und 6 bezeichneten Ansprüche urteilt nach ihrer Erledigung durch die Verwaltungsbehörden das Verwaltungsgericht gemäss den Vorschriften dieses Gesetzes.
 1
 
-§ 4: Diese Verfassung ist aufgehoben. Massgebend ist jetzt die Verfassung
-des Kantons Basel-Stadt vom 23. 3. 2005, §§ 77f. (SG 111.100).
-§ 5 Abs. 3 teilweise gestrichen durch V vom 11. 9. 1979 (gestützt auf § 54 des
-Organisationsgesetzes).
-5)
-§ 5 Abs. 4 eingefügt durch V vom 11. 9. 1979 (gestützt auf § 54 des Organisa tionsgesetzes); dadurch wurde der bisherige Abs. 4 zu Abs. 5.
-3)
-
 4)
 
+5)
+
 2
+
+§ 5 Abs. 3 teilweise gestrichen durch V vom 11. 9. 1979 (gestützt auf § 54 des
+Organisationsgesetzes).
+§ 5 Abs. 4 eingefügt durch V vom 11. 9. 1979 (gestützt auf § 54 des Organisationsgesetzes); dadurch wurde der bisherige Abs. 4 zu Abs. 5.
 
 Verwaltungsrechtspflegegesetz
 
@@ -112,31 +113,29 @@ Verwaltungsrechtspflegegesetz
 B. Die Anrufung des Verwaltungsgerichtes und die Parteien
 B.I. Gerichtsbarkeit des Verwaltungsgerichts 6)
 § 8. 7)
-Das Verwaltungsgericht ist zum Entscheide darüber zuständig, ob
-die Verwaltung in den Streitsachen, in denen das Gericht angerufen
-ist, öffentliches Recht nicht oder nicht richtig angewendet, den Tatbestand unrichtig festgestellt, wesentliche Form- oder Verfahrensvorschriften verletzt, oder eine ihr vorgeschriebene Verfügung grundlos
+Das Verwaltungsgericht ist zum Entscheide darüber zuständig, ob die
+Verwaltung in den Streitsachen, in denen das Gericht angerufen ist,
+öffentliches Recht nicht oder nicht richtig angewendet, den Tatbestand unrichtig festgestellt, wesentliche Form- oder Verfahrensvorschriften verletzt, oder eine ihr vorgeschriebene Verfügung grundlos
 verzögert habe.
 2
-Wenn das Verwaltungsgericht über eine Beschwerde gegen eine
-Verfügung entscheidet, überprüft es vorfrageweise Erlasse des
-Kantons, der Gemeinden und der öffentlichrechtlich anerkannten
-Kirchen und Religionsgemeinschaften auf deren Übereinstimmung
-mit der Bundesverfassung, mit den Staatsverträgen und mit der
-Kantonsverfassung.
+Wenn das Verwaltungsgericht über eine Beschwerde gegen eine Verfügung entscheidet, überprüft es vorfrageweise Erlasse des Kantons,
+der Gemeinden und der öffentlichrechtlich anerkannten Kirchen und
+Religionsgemeinschaften auf deren Übereinstimmung mit der Bundesverfassung, mit den Staatsverträgen und mit der Kantonsverfassung.
 3
 Zivilrechtliche und strafrechtliche Vorfragen beurteilt das Verwaltungsgericht selbständig.
 4
-Soweit eine polizeiliche Verfügung im freien Ermessen der Verwaltung steht oder eine gesetzliche Vermögensleistung nach dem Ermessen der Verwaltung durch Schätzung zu bestimmen ist, entscheidet
-das Verwaltungsgericht nach Prüfung des Tatbestandes, ob die rechtlichen Grenzen des freien Ermessens verletzt sind oder ob von diesem
-Ermessen ein willkürlicher Gebrauch gemacht worden ist.
+Soweit eine polizeiliche Verfügung im freien Ermessen der Verwaltung steht oder eine gesetzliche Vermögensleistung nach dem Ermessen der Verwaltung durch Schätzung zu bestimmen ist, entscheidet das
+Verwaltungsgericht nach Prüfung des Tatbestandes, ob die rechtlichen
+Grenzen des freien Ermessens verletzt sind oder ob von diesem Ermessen ein willkürlicher Gebrauch gemacht worden ist.
 5
 Über die Angemessenheit einer Verfügung entscheidet es dann,
 wenn diese eine Strafe verhängt oder wenn es dazu durch besondere
 gesetzliche Vorschrift berufen ist.
 6
 Das Verwaltungsgericht überprüft letztinstanzliche Entscheide der
-öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften auf die Übereinstimmung mit deren eigenem Recht nur, wenn
-dieses Recht das vorsieht.
+öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften
+auf die Übereinstimmung mit deren eigenem Recht nur, wenn dieses
+Recht das vorsieht.
 1
 
 § 9.
@@ -151,8 +150,8 @@ nicht aus den in § 8 Abs. 3 bestimmten Gründen anficht.
 
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 -ziffern.
-§ 8 in der Fassung von Abschn. II, Ziff. 1 des GRB vom 17. 10. 2007 (wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
-Nr. 07.0135.02).
+§ 8 in der Fassung von Abschn. II, Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
+seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
 
 3
 
@@ -162,15 +161,16 @@ Verwaltungsgerichtsbarkeit
 
 § 10.
 Der Beurteilung des Verwaltungsgerichts unterliegen, vorbehältlich
-abweichender Vorschriften, die Verfügungen des Regierungsrates
-und der vom Grossen Rat oder Regierungsrat gewählten Kommissionen. 8)
+abweichender Vorschriften, die Verfügungen des Regierungsrates, der
+vom Grossen Rat oder Regierungsrat gewählten Kommissionen und
+des Büros des Grossen Rates. 8)
 2
 Zwischenverfügungen unterliegen nur dann selbständig der Beurteilung durch das Verwaltungsgericht, wenn sie einen nicht wieder gutzumachenden Nachteil bewirken können. 9)
 3
 Ferner unterliegen seiner Beurteilung die Verfügungen, welche die
 dem Appellationsgericht unterstellten richterlichen Behörden als
-Wahlbehörden von Beamten und Angestellten über deren Rechte
-und Pflichten getroffen haben. 10)
+Wahlbehörden von Beamten und Angestellten über deren Rechte und
+Pflichten getroffen haben. 10)
 1
 
 § 11. 11)
@@ -182,15 +182,21 @@ eine Überweisung durch ihn oder das zuständige Departement.
 B.II. Parteien
 § 13. 13)
 Zum Rekurs ist berechtigt, wer durch die angefochtene Verfügung
-berührt ist und ein schutzwürdiges Interesse an deren Aufhebung
-oder Änderung hat, ferner wer durch besondere Vorschriften zum
-Rekurs ermächtigt wird.
+berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder
+Änderung hat, ferner wer durch besondere Vorschriften zum Rekurs
+ermächtigt wird.
 2
 Verfügungen der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen können vom Regierungsrat, dem zuständigen Departementsvorsteher oder einer durch besondere Vorschrift hiezu ermächtigten Verwaltungseinheit angefochten werden.
 1
 
-§ 10 Abs. 1 in der Fassung des GRB vom 14. 10. 2009 (wirksam seit 29. 11.
-2009; Ratschlag Nr. 08.2094.01).
+§ 14.
+Wer am Entscheide über den Rekurs unmittelbar beteiligt ist, kann
+von Amtes wegen oder auf seinen Antrag zu dem Verfahren beigeladen werden.
+1
+
+§ 10 Abs. 1 in der Fassung von Abschn. II Ziff. 5 des GRB vom 13. 3. 2013
+(wirksam seit 28. 4. 2013; Geschäftsnr. 12.1046).
+9)
 § 10 Abs. 2 in der Fassung von § 53 Ziff. 1 des Organisationsgesetzes vom 22.
 4. 1976.
 10)
@@ -199,13 +205,10 @@ Verfügungen der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen 
 11)
 § 11 aufgehoben durch GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
 12)
-§ 12 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Rat schlag Nr. 9347, Kommissionsbericht Nr. 9421).
+§ 12 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
 13)
-§ 13 in der Fassung von § 53 Ziff. 1 des Organisationsgesetzes vom 22. 4.
-1976.
+§ 13 in der Fassung von § 53 Ziff. 1 des Organisationsgesetzes vom 22. 4. 1976.
 8)
-
-9)
 
 4
 
@@ -213,10 +216,6 @@ Verwaltungsrechtspflegegesetz
 
 270.100
 
-§ 14.
-Wer am Entscheide über den Rekurs unmittelbar beteiligt ist, kann
-von Amtes wegen oder auf seinen Antrag zu dem Verfahren beigeladen werden.
-2
 Diese Beiladung muss immer dann erfolgen, wenn der Rekurs nur
 von einer Seite erhoben wurde und im Streite stehen:
 a)
@@ -228,7 +227,7 @@ gegenseitige öffentliche Rechte und Pflichten von Privaten.
 Ferner ist die von der angefochtenen Verfügung betroffene Person
 beizuladen, wenn eine Verfügung gemäss § 13 Abs. 2 angefochten
 wird. 14)
-1
+2
 
 § 15.
 Der Beigeladene hat die Rechte und Pflichten einer Partei. Die Anträge der übrigen Parteien sind ihm unter Ansetzung einer Frist für
@@ -240,8 +239,7 @@ B.III. Rekurserhebung
 § 16.
 Der Rekurs ist binnen zehn Tagen nach der Zustellung der Verfügung schriftlich beim Verwaltungsgericht anzumelden. Gegen Verfügungen, die dem Betroffenen nicht persönlich zugestellt werden, läuft
 die Rekursfrist vom Tage der Bekanntmachung an; ausserdem kann
-der Rekurs gegen eine solche Verfügung binnen zehn Tagen nach
-Abweisung eines Begehrens um Rücknahme der Verfügung erhoben
+der Rekurs gegen eine solche Verfügung binnen zehn Tagen nach Abweisung eines Begehrens um Rücknahme der Verfügung erhoben
 werden. 15)
 2
 Spätestens binnen 30 Tagen, vom gleichen Zeitpunkt an gerechnet,
@@ -251,6 +249,10 @@ gewähren. 16)
 3
 Wird die Rekursbegründung nicht oder nicht rechtzeitig eingereicht,
 so erklärt das Gericht den Rekurs als dahingefallen.
+4
+Diese Vorschriften gelten entsprechend auch für die Anfechtung
+nach § 9. Der Präsident teilt die der Anfechtung unterliegende Erklärung dem Rekurrenten mit; vom Tage dieser Mitteilung an läuft die
+Frist zur Anfechtung.
 1
 
 § 14 Abs. 3 in der Fassung von § 53 Ziff. 1 des Organisationsgesetzes vom 22.
@@ -270,12 +272,9 @@ so erklärt das Gericht den Rekurs als dahingefallen.
 
 Verwaltungsgerichtsbarkeit
 
-Diese Vorschriften gelten entsprechend auch für die Anfechtung
-nach § 9. Der Präsident teilt die der Anfechtung unterliegende Erklärung dem Rekurrenten mit; vom Tage dieser Mitteilung an läuft die
-Frist zur Anfechtung.
+Die besondern Vorschriften über Rekursfrist und Rekursbegründung
+in Versorgungssachen und bei Rechtsverzögerung bleiben vorbehalten.
 5
-Die besondern Vorschriften über Rekursfrist und Rekursbegründung in Versorgungssachen und bei Rechtsverzögerung bleiben vorbehalten.
-4
 
 § 17.
 Die Einreichung des Rekurses hemmt die Vollstreckung der angefochtenen Verfügung nicht, es sei denn, dass der Präsident dies ausdrücklich anordnet (§ 24).
@@ -291,11 +290,11 @@ C.I. Allgemeine Grundsätze
 § 18.
 Das Verwaltungsgericht hat bei der Beurteilung der Rekurse, auch
 wenn die Parteien keine Beweisanträge gestellt haben, die materielle
-Wahrheit von Amtes wegen zu erforschen, soweit nicht nach besonderer Vorschrift den Parteien der Beweis für die ihre Ansprüche begründenden Tatsachen obliegt. Den Beweisanträgen der Parteien hat
-es Folge zu geben, wenn sie zur Feststellung des Sachverhaltes dienlich erscheinen. Die von den Parteien anerkannten Tatsachen dürfen
-als wahr angenommen werden; im Zweifel bleibt dem Gerichte die
-Beweiserhebung vorbehalten. Als anerkannt gelten auch die in der
-angefochtenen Verfügung ausdrücklich festgestellten Tatsachen, welche der Rekurrent und die Beigeladenen nicht bestritten haben.
+Wahrheit von Amtes wegen zu erforschen, soweit nicht nach besonderer Vorschrift den Parteien der Beweis für die ihre Ansprüche begründenden Tatsachen obliegt. Den Beweisanträgen der Parteien hat es
+Folge zu geben, wenn sie zur Feststellung des Sachverhaltes dienlich
+erscheinen. Die von den Parteien anerkannten Tatsachen dürfen als
+wahr angenommen werden; im Zweifel bleibt dem Gerichte die Beweiserhebung vorbehalten. Als anerkannt gelten auch die in der angefochtenen Verfügung ausdrücklich festgestellten Tatsachen, welche
+der Rekurrent und die Beigeladenen nicht bestritten haben.
 1
 
 § 19.
@@ -319,9 +318,9 @@ Verwaltungsrechtspflegegesetz
 
 270.100
 
-Wird eine Verfügung ausschliesslich wegen Verletzung von Formund Verfahrensvorschriften angefochten, so tritt das Verwaltungsgericht nicht auf die Beurteilung ihres materiellen Inhaltes ein. § 20
-Abs. 4 bleibt vorbehalten. Wird eine Verfügung wegen unrechtmässigen Gebrauches des freien Ermessens oder wegen Unangemessenheit
-angefochten, so hat das Gericht nur zu prüfen, ob die in der Rekursbegründung ausdrücklich angeführten Tatsachen und rechtlichen Erwägungen die Anfechtung rechtfertigen.
+Wird eine Verfügung ausschliesslich wegen Verletzung von Formund Verfahrensvorschriften angefochten, so tritt das Verwaltungsgericht nicht auf die Beurteilung ihres materiellen Inhaltes ein. § 20 Abs.
+4 bleibt vorbehalten. Wird eine Verfügung wegen unrechtmässigen
+Gebrauches des freien Ermessens oder wegen Unangemessenheit angefochten, so hat das Gericht nur zu prüfen, ob die in der Rekursbegründung ausdrücklich angeführten Tatsachen und rechtlichen Erwägungen die Anfechtung rechtfertigen.
 2
 
 § 20.
@@ -340,16 +339,18 @@ wenn für die Erledigung einer Sache verschiedene Verfügungen zur Wahl stehen;
 b)
 wenn eine Beschwerde wegen Rechtsverzögerung oder wegen Missachtung wesentlicher Form- oder Verfahrensvorschriften für begründet erachtet worden ist;
 c)
-wenn ein Rekurs, den der Regierungsrat dem Verwaltungsgericht zur Entscheidung überwiesen hat, Anträge enthält,
-die nach den §§ 8, 9 und 11 vom Gerichte nicht beurteilt werden können.
+wenn ein Rekurs, den der Regierungsrat dem Verwaltungsgericht zur Entscheidung überwiesen hat, Anträge enthält, die
+nach den §§ 8, 9 und 11 vom Gerichte nicht beurteilt werden
+können.
 4
 Doch kann das Verwaltungsgericht in den Fällen a und b auf Antrag
 der Verwaltungsbehörde ebenfalls ein materielles Urteil erlassen.
 1
 
 § 21.
-Für die Verhandlung und das Verfahren vor dem Verwaltungsgericht gelten ergänzend die Vorschriften des Gesetzes betreffend Wahl
-und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG). 19)
+Für die Verhandlung und das Verfahren vor dem Verwaltungsgericht
+gelten ergänzend die Vorschriften des Gesetzes betreffend Wahl und
+Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG). 19)
 2
 Für die Verwaltungsrechtspflege gelten keine Gerichtsferien.
 1
@@ -371,12 +372,15 @@ Der Präsident prüft die Rekurseingaben und weist unklare oder vorschriftswidri
 1
 
 § 23. 20)
-Vom Eingang der Rekurserklärung gibt der Präsident der Vorinstanz sowie den in § 14 Abs. 2 genannten Beteiligten Kenntnis; die
-Anzeige gilt in diesen Fällen als Beiladung. Er ordnet allfällige weitere Beiladungen an. Gegen die Abweisung eines Antrages auf Beiladung steht dem Antragsteller binnen zehn Tagen der Rekurs an das
-Gericht zu.
+Vom Eingang der Rekurserklärung gibt der Präsident der Vorinstanz
+sowie den in § 14 Abs. 2 genannten Beteiligten Kenntnis; die Anzeige
+gilt in diesen Fällen als Beiladung. Er ordnet allfällige weitere Beiladungen an. Gegen die Abweisung eines Antrages auf Beiladung steht
+dem Antragsteller binnen zehn Tagen der Rekurs an das Gericht zu.
 2
-Erweist sich der Rekurs nicht als offensichtlich unzulässig oder unbegründet, so setzt der Präsident der Vorinstanz und den Beigeladenen eine Frist zur schriftlichen Vernehmlassung. Die Vorinstanz hat,
-auch wenn sie keine Anträge stellt, die Akten des Verwaltungsverfahrens vorzulegen.
+Erweist sich der Rekurs nicht als offensichtlich unzulässig oder unbegründet, so setzt der Präsident der Vorinstanz und den Beigeladenen
+eine Frist zur schriftlichen Vernehmlassung. Die Vorinstanz hat, auch
+wenn sie keine Anträge stellt, die Akten des Verwaltungsverfahrens
+vorzulegen.
 3
 Der Präsident bestimmt, ob und in welchem Umfang die ursprünglich verfügende Behörde am Verfahren zu beteiligen ist.
 1
@@ -398,10 +402,10 @@ bloss eine Gerichtsberatung anordnen oder den Entscheid mittels Zirkulationsbesc
 1
 2
 
-§ 23 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Rat schlag Nr. 9347, Kommissionsbericht Nr. 9421).
-§ 24 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Rat schlagNr. 9347, KommissionsberichtNr. 9421).
+§ 23 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
+§ 24 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; RatschlagNr. 9347, KommissionsberichtNr. 9421).
 22)
-§ 25 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Rat schlag Nr. 9347, Kommissionsbericht Nr. 9421).
+§ 25 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
 20)
 
 21)
@@ -436,7 +440,8 @@ Fällen gewährleistet.
 Die Beratungen des Gerichts finden in keinem Fall öffentlich statt.
 3
 Das Urteil wird im Anschluss an die Beratung gegenüber der in der
-Verhandlung zugelassenen Öffentlichkeit vom Vorsitzenden mündlich verkündet und kurz begründet.
+Verhandlung zugelassenen Öffentlichkeit vom Vorsitzenden mündlich
+verkündet und kurz begründet.
 1
 
 § 29. 25)
@@ -451,10 +456,10 @@ das Bundesgericht ist die Zustellung der schriftlichen Urteilsbegründung oder, 
 massgebend.
 1
 
-§ 26 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Rat schlag Nr. 9347, Kommissionsbericht Nr. 9421).
-§ 28 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Rat schlag Nr. 9347, Kommissionsbericht Nr. 9421).
+§ 26 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
+§ 28 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
 25)
-§ 29 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Rat schlag Nr. 9347, Kommissionsbericht Nr. 9421).
+§ 29 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
 23)
 
 24)
@@ -500,18 +505,18 @@ ihrem eigenen, höherrangigen Recht, wenn dieses eine solche Überprüfung vorsi
 
 Verfahrensbestimmungen
 
-Für das Verfahren vor Verfassungsgericht gelten sinngemäss die
-Vorschriften über das verwaltungsgerichtliche Verfahren, soweit dieses Gesetz keine abweichenden Bestimmungen enthält. 30)
+Für das Verfahren vor Verfassungsgericht gelten sinngemäss die Vorschriften über das verwaltungsgerichtliche Verfahren, soweit dieses
+Gesetz keine abweichenden Bestimmungen enthält. 30)
 1
 
-§ 30 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Rat schlag Nr. 9347, Kommissionsbericht Nr. 9421).
+§ 30 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
 Abschn. D eingefügt durch Abschn. II, Ziff. 1 des GRB vom 17. 10. 2007
 (wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
 Nr. 07.0135.02); dadurch wurden die bisherigen Abschnitte D. und E. zu
 Abschnitten E. und F.
 28)
-Titel I eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
-Nr. 07.0135.02).
+Titel I eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
+seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
 29)
 § 30a eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
 seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
@@ -538,8 +543,8 @@ Die Beschwerde wegen Verletzung verfassungsmässiger Rechte ist
 nur zulässig, soweit diese Rüge nicht mit einem anderen Rechtsmittel
 erhoben werden kann.
 2
-Soweit eine Verfügung der Beschwerde an das Sozialversicherungsgericht unterliegt, so beurteilt es auch die Rüge der Verletzung verfassungsmässiger Rechte. Eine Beschwerde an das Verfassungsgericht
-ist ausgeschlossen.
+Soweit eine Verfügung der Beschwerde an das Sozialversicherungsgericht unterliegt, so beurteilt es auch die Rüge der Verletzung verfassungsmässiger Rechte. Eine Beschwerde an das Verfassungsgericht ist
+ausgeschlossen.
 3
 Die Beschwerde ist zulässig gegen Beschlüsse des Grossen Rates.
 4
@@ -582,8 +587,8 @@ Erlasse anderer Träger öffentlicher Aufgaben
 d)
 Erlasse der öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften
 
-Titel II eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirk sam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
-Nr. 07.0135.02).
+Titel II eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
+seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
 32)
 § 30c eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
 seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
@@ -591,7 +596,7 @@ seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
 § 30d eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
 seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
 34)
-Titel III eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirk sam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
+Titel III eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
 Nr. 07.0135.02).
 35)
 § 30e eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
@@ -629,7 +634,8 @@ a)
 jede Person, auf die der angefochtene Erlass künftig einmal
 angewendet werden könnte;
 b)
-die obersten Verwaltungsbehörden des Kantons und der Gemeinden, anderer Träger öffentlicher Aufgaben und der öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften, wenn der Vollzug des Erlasses in ihre Zuständigkeit
+die obersten Verwaltungsbehörden des Kantons und der
+Gemeinden, anderer Träger öffentlicher Aufgaben und der öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften, wenn der Vollzug des Erlasses in ihre Zuständigkeit
 fällt oder ihre schutzwürdigen Interessen beeinträchtigen
 könnte.
 
@@ -648,11 +654,10 @@ der Publikation der Genehmigung im Kantonsblatt einzureichen. Gemäss § 30b gel
 
 Aufschiebende Wirkung
 
-Die Beschwerde hemmt die Wirksamkeit des angefochtenen Erlasses nicht, es sei denn, dass der Präsident dies ausdrücklich anordnet.
+Die Beschwerde hemmt die Wirksamkeit des angefochtenen Erlasses
+nicht, es sei denn, dass der Präsident dies ausdrücklich anordnet.
 2
-Der Präsident veröffentlicht die Anordnung der aufschiebenden
-Wirkung im Kantonsblatt. Er ist befugt, in besonderen Fällen die Anordnung auf eine andere Art zu veröffentlichen. Die angefochtenen
-Bestimmungen verlieren mit der Veröffentlichung der Anordnung die
+Der Präsident veröffentlicht die Anordnung der aufschiebenden Wirkung im Kantonsblatt. Er ist befugt, in besonderen Fällen die Anordnung auf eine andere Art zu veröffentlichen. Die angefochtenen Bestimmungen verlieren mit der Veröffentlichung der Anordnung die
 Wirksamkeit.
 1
 
@@ -694,8 +699,8 @@ Beschwerde erhoben werden. Gerügt werden kann insbesondere:
 a)
 die Verletzung des Stimmrechts
 b)
-die mangelhafte Vorbereitung und Durchführung von
-Wahlen und Abstimmungen
+die mangelhafte Vorbereitung und Durchführung von Wahlen
+und Abstimmungen
 c)
 die Missachtung von unformulierten Initiativen durch den
 Grossen Rat
@@ -732,7 +737,7 @@ rechtliche Zulässigkeit von Volks- und Gemeindeinitiativen.
 § 30i eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
 seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
 40)
-Titel IV eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirk sam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
+Titel IV eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
 Nr. 07.0135.02).
 41)
 § 30k eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
@@ -754,9 +759,8 @@ Beschwerdebefugnis
 Zur Beschwerde ist jede stimmberechtigte Person befugt, und, falls
 es um eine Gemeindeinitiative geht, auch die betreffende Einwohnergemeinde.
 2
-Zur Anfechtung von Verfügungen der Staatskanzlei über dieVorprüfung einer Volksinitiative ist die Mehrheit des Initiativkomitees
-befugt. Zur Anfechtung von Verfügungen der Staatskanzlei über das
-Zustandekommen von Volksinitiativen ist jede stimmberechtigte Person befugt.
+Zur Anfechtung von Verfügungen der Staatskanzlei über die Vorprüfung einer Volksinitiative ist die Mehrheit des Initiativkomitees befugt. Zur Anfechtung von Verfügungen der Staatskanzlei über das Zustandekommen von Volksinitiativen ist jede stimmberechtigte Person
+befugt.
 1
 
 § 30n. 44)
@@ -787,16 +791,17 @@ der Gemeinde berechtigt.
 
 § 30m eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
 seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
-44)
 § 30n eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
 seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
 45)
-Titel V eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirk sam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
-Nr. 07.0135.02).
+Titel V eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
+seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
 46)
 § 30o eingefügt durch Abschn. II Ziff. 1 des GRB vom 17. 10. 2007 (wirksam
 seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht Nr. 07.0135.02).
 43)
+
+44)
 
 14
 
@@ -817,24 +822,29 @@ E.III. Rekurserhebung in Versorgungssachen
 § 35. 52)
 § 36. 53)
 § 37. 54)
-Ganzer Abschnitt E aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
+
+Ganzer Abschnitt E aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Er wachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
 212.400; Geschäftsnr. 11.0811).
 48)
-§ 31 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenen schutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+§ 31 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 49)
-§ 32 aufgehoben durch § 53 Ziff. 1 des Organisationsgesetzes vom 22. 4.
-1976.
+§ 32 aufgehoben durch § 53 Ziff. 1 des Organisationsgesetzes vom 22. 4. 1976.
 50)
-§ 33 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenen schutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+§ 33 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 51)
-§ 34 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenen schutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+§ 34 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 52)
 § 35 aufgehoben durch § 46 des Psychiatriegesetzes vom 18. 9. 1996 (wirksam
 seit 1. 5. 1997).
 53)
-§ 36 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenen schutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+§ 36 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 54)
-§ 37 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenen schutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+§ 37 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 47)
 
 15
@@ -853,8 +863,9 @@ E.IV. Verfahren in Versorgungssachen
 F. Besondere Vorschriften über den Rekurs wegen
 Rechtsverzögerung 60)
 § 43.
-Für den Rekurs wegen grundloser Verzögerung eines der Verwaltung vorgeschriebenen Entscheides gelten die Vorschriften von
-Abschnitt C dieses Gesetzes mit folgenden Abweichungen:
+Für den Rekurs wegen grundloser Verzögerung eines der Verwaltung
+vorgeschriebenen Entscheides gelten die Vorschriften von Abschnitt
+C dieses Gesetzes mit folgenden Abweichungen:
 1.
 Der Rekurs ist an keine Frist gebunden; er wird durch eine
 begründete Rekurseingabe erhoben.
@@ -862,25 +873,28 @@ begründete Rekurseingabe erhoben.
 Erscheint ein Rekurs als offenbar unbegründet, so weist ihn
 der Präsident, wenn nötig nach Einholung eines Berichtes der
 Behörde, unter Angabe der Gründe zurück und setzt dem
-Rekurrenten eine Frist, binnen deren er zu erklären hat, ob
-er auf einer Beurteilung beharre; wird dieses Verlangen nicht
-innert der Frist gestellt, so erklärt das Gericht den Rekurs als
+Rekurrenten eine Frist, binnen deren er zu erklären hat, ob er
+auf einer Beurteilung beharre; wird dieses Verlangen nicht innert der Frist gestellt, so erklärt das Gericht den Rekurs als
 dahingefallen.
 1
 
-§ 38 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenen schutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+§ 38 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 56)
-§ 39 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenen schutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+§ 39 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 57)
-§ 40 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenen schutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+§ 40 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 58)
 § 41 aufgehoben durch § 46 des Psychiatriegesetzes vom 18. 9. 1996 (wirksam
 seit 1. 5. 1997).
 59)
-§ 42 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenen schutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+§ 42 aufgehoben durch § 27 Abs. 2 lit. h des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr.
+11.0811).
 60)
-Abschnittstitel F eingefügt durch Abschn. II, Ziff. 1 des GRB vom 17. 10.
-2007 (wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
+Abschnittstitel F eingefügt durch Abschn. II, Ziff. 1 des GRB vom 17. 10. 2007
+(wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
 Nr. 07.0135.02); dadurch wurden die bisherigen Abschnitte D. und E. zu
 Abschnitten E. und F.
 55)
