@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/2171/show_as_json"
+version: "2013-04-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/2549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Information und den Datenschutz
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 9. Juni 2010 (Stand 1. Januar 2012)
+Vom 9. Juni 2010 (Stand 28. April 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -423,15 +423,19 @@ beschliesst:
 
 <sup>2</sup> Versieht die oder der Beauftragte ein Teilpensum der Aufsichtsstelle, so darf sie oder er mit Zustimmung der Wahlvorbereitungskommission eine andere Erwerbstätigkeit ausüben oder eine solche aufnehmen. Die Wahlvorbereitungskommission erteilt ihre Zustimmung nicht, wenn wichtige Gründe entgegenstehen.
 
-###### § 41 Personal
+###### § 41 \* Personal
 
-<sup>1</sup> Das Personalrecht ist auf die Beauftragte oder den Beauftragten und die weiteren Mitarbeitenden anwendbar, soweit dieses Gesetz nichts anderes vorsieht.
+<sup>1</sup> Das Personalrecht des Kantons ist auf die Beauftragte oder den Beauftragten und die weiteren Mitarbeitenden anwendbar, soweit dieses Gesetz nichts anderes vorsieht.
 
-<sup>2</sup> Die oder der Beauftragte ist im Rahmen des vom Grossen Rat genehmigten Budgets für Anstellungen der weiteren Mitarbeitenden der Aufsichtsstelle zuständig.
+<sup>2</sup> Die oder der Beauftragte ist im Rahmen des vom Grossen Rat genehmigten Budgets für die Personalgeschäfte der weiteren Mitarbeitenden der Aufsichtsstelle und für personalrechtliche Massnahmen zuständig. Das Rechtsmittelverfahren richtet sich nach §§ 40ff. Personalgesetz.
 
-###### § 42 Budget
+<sup>3</sup> Das Büro des Grossen Rates entscheidet über die Einreihung des Personals nach Anhörung des Zentralen Personaldienstes. Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung.
 
-<sup>1</sup> Die Aufsichtsstelle hat ihr eigenes Budget.
+<sup>4</sup> Verfügungen, welche Einreihungen betreffen, sowie die Ablehnung, ein Verfahren betr. Einreihung durchzuführen, können innert 30 Tagen von der Stelleninhaberin oder dem Stelleninhaber mit Einsprache beim Büro des Grossen Rates angefochten werden. Dieses entscheidet nach Anhörung der Begutachtungskommission.
+
+###### § 42 \* Budget
+
+<sup>1</sup> Die Aufsichtsstelle erstellt ihr Budget selbständig.
 
 ###### § 43 Kommunale Aufsichtsstelle
 
@@ -459,6 +463,8 @@ beschliesst:
 <sup>1</sup> Die oder der Datenschutzbeauftragte kann bei öffentlichen Organen und bei Drittpersonen, die von einem öffentlichen Organ mit dem Bearbeiten von Personendaten beauftragt sind oder von ihm Personendaten erhalten haben, ungeachtet allfälliger Geheimhaltungspflichten, schriftlich oder mündlich Auskunft über Datenbearbeitungen einholen, Einsicht in alle Unterlagen nehmen, Besichtigungen durchführen und sich Bearbeitungen vorführen lassen.
 
 <sup>2</sup> Die öffentlichen Organe und die beauftragten Dritten sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen. Sie wirken insbesondere an der Feststellung des Sachverhaltes mit.
+
+<sup>3</sup> Die Berichte, welche die oder der Datenschutzbeauftragte im Rahmen der Kontrolltätigkeit erstellt, und die ihnen zugrunde liegenden Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs. 1. \*
 
 ###### § 46 Empfehlungen
 
@@ -558,12 +564,18 @@ KB 12.06.2010
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 09.06.2010 | 01.01.2012 | Erlass | Erstfassung | KB 12.06.2010 |
+| 13.03.2013 | 28.04.2013 | § 41 | totalrevidiert | - |
+| 13.03.2013 | 28.04.2013 | § 42 | totalrevidiert | - |
+| 13.03.2013 | 28.04.2013 | § 45 Abs. 3 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.06.2010 | 01.01.2012 | Erstfassung | KB 12.06.2010 |
+| § 41 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
+| § 42 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
+| § 45 Abs. 3 | 13.03.2013 | 28.04.2013 | eingefügt | - |
 
 [^1]: SR 831.10.
 [^2]: SR 935.61.
