@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "995.150"
 title: "Dekret über die Beteiligung von Kanton und Gemeinden an den Kosten des öffentlichen Verkehrs"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/995.150/versions/1405/show_as_json"
+version: "2013-04-29"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/995.150/versions/1800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/709"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Beteiligung von Kanton und Gemeinden an den Kosten des öffe
 
 (ÖVD)
 
-Vom 11.03.1997 (Stand 01.01.2010)
+Vom 11.03.1997 (Stand 29.04.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -97,7 +97,7 @@ Verteilzahl (V) = Bedienungsfaktor (A) × Einwohnerfaktor (Y)
 
 ###### § 12a \* Beitragsregelung bei Gemeindezusammenschlüssen
 
-<sup>1</sup> Der Beitrag zusammengeschlossener Gemeinden ergibt sich in den ersten vier Jahren nach dem Zusammenschluss aus der Summe der für die zusammengeschlossenen Gemeinden errechneten Beiträge.
+<sup>1</sup> Der Beitrag zusammengeschlossener Gemeinden ergibt sich in den ersten acht Jahren nach dem Zusammenschluss aus der Summe der für die zusammengeschlossenen Gemeinden errechneten Beiträge. \*
 
 ###### § 13 \* …
 
@@ -153,7 +153,7 @@ Verteilzahl (V) = Bedienungsfaktor (A) × Einwohnerfaktor (Y)
 
 <sup>1</sup> Dieses Dekret ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt das Inkrafttreten.
 
-<sup>2</sup> Der Regierungsrat überprüft dieses Dekret spätestens im Jahre 2010 und erstattet dem Grossen Rat Bericht. \*
+<sup>2</sup> … \*
 
 Aarau, 11. März 1997
 
@@ -206,6 +206,8 @@ Pfirter
 | 28.06.2005 | 01.01.2006 | § 20 | aufgehoben | 2005 S. 617 |
 | 28.06.2005 | 01.01.2006 | § 21 Abs. 2 | geändert | 2005 S. 617 |
 | 17.03.2009 | 01.01.2010 | § 12a | eingefügt | 2009 S. 280 |
+| 05.03.2013 | 29.04.2013 | § 12a Abs. 1 | geändert | 2013/2-03 |
+| 05.03.2013 | 29.04.2013 | § 21 Abs. 2 | aufgehoben | 2013/2-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -231,6 +233,7 @@ Pfirter
 | § 12 | 28.06.2005 | 01.01.2006 | Titel geändert | 2005 S. 617 |
 | § 12 Abs. 2 | 28.06.2005 | 01.01.2006 | aufgehoben | 2005 S. 617 |
 | § 12a | 17.03.2009 | 01.01.2010 | eingefügt | 2009 S. 280 |
+| § 12a Abs. 1 | 05.03.2013 | 29.04.2013 | geändert | 2013/2-03 |
 | § 13 | 28.06.2005 | 01.01.2006 | aufgehoben | 2005 S. 617 |
 | Titel 3<sup>ter</sup>. | 28.06.2005 | 01.01.2006 | geändert | 2005 S. 617 |
 | § 14 Abs. 1 | 28.06.2005 | 01.01.2006 | geändert | 2005 S. 617 |
@@ -244,6 +247,7 @@ Pfirter
 | § 18 | 28.06.2005 | 01.01.2006 | aufgehoben | 2005 S. 617 |
 | § 20 | 28.06.2005 | 01.01.2006 | aufgehoben | 2005 S. 617 |
 | § 21 Abs. 2 | 28.06.2005 | 01.01.2006 | geändert | 2005 S. 617 |
+| § 21 Abs. 2 | 05.03.2013 | 29.04.2013 | aufgehoben | 2013/2-03 |
 
 [^1]: SAR 995.100
 [^2]: Eisenbahngesetz vom 20. Dezember 1957 (SR 742.101); Verordnung über Abgeltungen, Darlehen und Finanzhilfen nach Eisenbahngesetz vom 18. Dezember 1995 (AS 1996 443; aufgehoben (AS 2009 5981))
