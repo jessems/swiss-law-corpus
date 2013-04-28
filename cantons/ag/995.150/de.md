@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "995.150"
 title: "Dekret über die Beteiligung von Kanton und Gemeinden an den Kosten des öffentlichen Verkehrs"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/1890/de"
+version: "2013-04-29"
+source: "https://www.lexfind.ch/tolv/1892/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/709"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Beteiligung von Kanton und Gemeinden an den
 Kosten des öffentlichen Verkehrs * (ÖVD)
-Vom 11. März 1997 (Stand 1. Januar 2010)
+Vom 11. März 1997 (Stand 29. April 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 12 Abs. 1 lit. a des Gesetzes über den öffentlichen Verkehr (ÖVG)
@@ -137,8 +137,9 @@ Gemeinden ergibt den Beitragssatz einer Gemeinde.
 1
 
 § 12a * Beitragsregelung bei Gemeindezusammenschlüssen
-Der Beitrag zusammengeschlossener Gemeinden ergibt sich in den ersten vier
-Jahren nach dem Zusammenschluss aus der Summe der für die zusammengeschlossenen Gemeinden errechneten Beiträge.
+Der Beitrag zusammengeschlossener Gemeinden ergibt sich in den ersten acht
+Jahren nach dem Zusammenschluss aus der Summe der für die zusammengeschlossenen Gemeinden errechneten Beiträge. *
+
 1
 
 § 13 *
@@ -227,8 +228,7 @@ Inkrafttreten
 1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt das Inkrafttreten.
 2
-Der Regierungsrat überprüft dieses Dekret spätestens im Jahre 2010 und erstattet
-dem Grossen Rat Bericht. *
+…*
 
 Aarau, 11. März 1997
 
@@ -281,6 +281,8 @@ Beschluss
 28.06.2005
 28.06.2005
 17.03.2009
+05.03.2013
+05.03.2013
 
 6
 
@@ -317,6 +319,8 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2010
+29.04.2013
+29.04.2013
 
 Element
 Erlasstitel
@@ -351,6 +355,8 @@ Titel 3ter.
 § 20
 § 21 Abs. 2
 § 12a
+§ 12a Abs. 1
+§ 21 Abs. 2
 
 Änderung
 geändert
@@ -385,6 +391,8 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2005 S. 617
@@ -419,6 +427,8 @@ AGS 2005 S. 617
 AGS 2005 S. 617
 AGS 2005 S. 617
 AGS 2009 S. 280
+AGS 2013/2-3
+AGS 2013/2-3
 
 995.150
 
@@ -443,6 +453,7 @@ Titel 3bis.
 § 12
 § 12 Abs. 2
 § 12a
+§ 12a Abs. 1
 § 13
 Titel 3ter.
 § 14 Abs. 1
@@ -455,6 +466,7 @@ Titel 3ter.
 § 17 Abs. 4
 § 18
 § 20
+§ 21 Abs. 2
 § 21 Abs. 2
 
 Beschluss
@@ -477,6 +489,7 @@ Beschluss
 28.06.2005
 28.06.2005
 17.03.2009
+05.03.2013
 28.06.2005
 28.06.2005
 28.06.2005
@@ -490,6 +503,7 @@ Beschluss
 28.06.2005
 28.06.2005
 28.06.2005
+05.03.2013
 
 Inkrafttreten
 01.01.2006
@@ -511,6 +525,7 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2010
+29.04.2013
 01.01.2006
 01.01.2006
 01.01.2006
@@ -524,6 +539,7 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
+29.04.2013
 
 Änderung
 geändert
@@ -545,6 +561,7 @@ geändert
 Titel geändert
 aufgehoben
 eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -558,6 +575,7 @@ eingefügt
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2005 S. 617
@@ -579,6 +597,7 @@ AGS 2005 S. 617
 AGS 2005 S. 617
 AGS 2005 S. 617
 AGS 2009 S. 280
+AGS 2013/2-3
 AGS 2005 S. 617
 AGS 2005 S. 617
 AGS 2005 S. 617
@@ -592,5 +611,6 @@ AGS 2005 S. 617
 AGS 2005 S. 617
 AGS 2005 S. 617
 AGS 2005 S. 617
+AGS 2013/2-3
 
 7
