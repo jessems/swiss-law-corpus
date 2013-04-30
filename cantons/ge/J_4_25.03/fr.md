@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.03"
 title: "Règlement relatif aux prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180101/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/180102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31912"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ Chapitre I Conditions pour bénéficier des prestations
 Art. 1 Résidence et placement
 1 Le bénéficiaire qui séjourne hors du canton plus de 3 mois au total par année perd son droit aux prestations à moins qu’il ne s’agisse d’une hospitalisation ou d’un placement dans un
 home ou dans un établissement médico-social pour personnes âgées ou invalides.
-2 Sont notamment considérées comme autorités compétentes pour le placement de l’intéressé hors canton : les Hôpitaux universitaires de Genève, le service des tutelles d’adultes (7),
-le service de protection des mineurs(7), Pro Infirmis.
+2 Sont notamment considérés comme autorités compétentes pour le placement de l’intéressé hors canton : les Hôpitaux universitaires de Genève, le service de protection de
+l'adulte(19), le service de protection des mineurs (7), Pro Infirmis.
 3 Exceptionnellement, des prestations peuvent être versées à un orphelin ou un invalide placé hors du canton par ses propres parents ou représentants légaux. L’opportunité du
 placement peut être soumise à l’appréciation a posteriori des autorités mentionnées à l’alinéa 2. Les prestations sont calculées de façon à ne pas assurer au bénéficiaire une situation
 économique réelle plus aisée que s’il avait été placé dans le canton.
@@ -210,6 +210,7 @@ l’assurance-invalidité
 27.06.2012
 01.11.2012
 14.11.2012
+24.04.2013
 
 01.01.2005
 01.01.2007
@@ -227,6 +228,7 @@ l’assurance-invalidité
 01.11.2012
 01.11.2012
 01.01.2013
+01.05.2013
 
 Modifications et commentaire :
 1. n.t. : 3/1, 4/1, 13
@@ -250,3 +252,4 @@ n.t. : 9/4, 14, chap. IV
 17. n.t. : intitulé du règlement, 1°cons.
 a. changement de la référence du règlement (anc. J 7 15.01)
 18. n.t. : 2°cons., 3/1
+19. n.t. : Remplacement de « service des tutelles d'adultes » par « service de protection de l’adulte » : 1/2
