@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/122755/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/122757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -161,7 +161,7 @@ Körperschaften und der von der Verfassung anerkannten jüdischen Gemeinden,
 4. der Ombudsperson und der Finanzkontrolle,
 5. der Organe der antragsberechtigten selbstständigen Anstalten,
 c.27 Erwahrung des Ergebnisses der Kantonsratswahl,
-d.42 Volksinitiativen, Referenden mit Gegenvorschlag von Stimmberechtigten, Einzelinitiativen und Behördeninitiativen,
+d.51 Volksinitiativen, Einzelinitiativen und Behördeninitiativen,
 e. Parlamentarische Vorstösse (Motionen und Postulate, Parlamentarische Initiativen und Interpellationen),
 f.
 Petitionen,
@@ -1025,6 +1025,10 @@ Kantonsratsgesetz (KRG)
 
 Inkrafttreten
 
+Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 133)
+Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine
+Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
+
 1
 
 OS 48, 158.
@@ -1051,7 +1055,17 @@ LS 101.
 20 Fassung gemäss G vom 27. September 1998 (OS 54, 793). In Kraft seit 1. Januar 1999 (OS 54, 904).
 21 Eingefügt durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
 1999 (OS 55, 179).
-22 Fassung gemäss G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
+2
+
+24
+
+Kantonsratsgesetz (KRG)
+
+171.1
+
+22
+
+Fassung gemäss G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
 1999 (OS 55, 179).
 23 Aufgehoben durch G vom 29. November 1998 (OS 55, 77). In Kraft seit
 31. Mai 1999 (OS 55, 179).
@@ -1062,17 +1076,7 @@ Kraft seit 1. Juli 2001 (OS 56, 500).
 26 Fassung gemäss G vom 19. Mai 2003 (OS 58, 195). In Kraft seit 1. August 2003.
 27 Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58,
 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-2
-
-24
-
-Kantonsratsgesetz (KRG)
-
-171.1
-
-28
-
-Aufgehoben durch G über die politischen Rechte vom 1. September 2003
+28 Aufgehoben durch G über die politischen Rechte vom 1. September 2003
 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
 29 Fassung gemäss G vom 19. März 2007 (OS 62, 186). In Kraft seit 20. Mai 2007.
 30 Eingefügt durch G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit
@@ -1102,7 +1106,17 @@ In Kraft seit 1. Januar 2010 (OS 63, 152).
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 43 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-44 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+
+1. 4. 13 - 80
+
+25
+
+171.1
+44
+
+Kantonsratsgesetz (KRG)
+
+Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
 45 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 570; ABl 2009, 1489).
@@ -1111,21 +1125,14 @@ In Kraft seit 1. Januar 2011.
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 47 Eingefügt durch G vom 17. Januar 2011 (OS 66, 325; ABl 2010, 2348). In Kraft
 seit 1. Mai 2011.
-1. 4. 13 - 80
-
-25
-
-171.1
-48
-
-Kantonsratsgesetz (KRG)
-
-Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
+48 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
 49 Eingefügt durch G über den verstärkten Einbezug des Kantonsrates im Bereich
 der interkantonalen und internationalen Zusammenarbeit vom 10. September
 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
 50 Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich
 der interkantonalen und internationalen Zusammenarbeit vom 10. September
 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
+51 Fassung gemäss Gesetz über die politischen Rechte vom 23. April 2012 (OS 68,
+133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
 
 26
