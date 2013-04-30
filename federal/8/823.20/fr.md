@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Loi fédérale du 8 octobre 1999 sur les mesures d'accompagnement applicables aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail (Loi sur les travailleurs détachés, LDét)"
 short: "LDét"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20130101-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ minimaux prévus par les contrats-types de travail
 823.20
 
 (Loi sur les travailleurs détachés, LDét)1
-du 8 octobre 1999 (Etat le 1er janvier 2013)
+du 8 octobre 1999 (Etat le 1er mai 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 110, al. 1, let. a et b, de la Constitution2,
@@ -336,22 +336,14 @@ Annonce
 
 canton en vertu de l’art. 7, al. 1, let. d, par écrit et dans la langue officielle du lieu de
 la mission, les indications nécessaires à l’exécution du contrôle, notamment:
+a.19 l’identité et le salaire des personnes détachées en Suisse;
 
 17
 
 18
 
-a.
+19
 
-l’identité des personnes détachées en Suisse;
-
-b.
-
-l’activité déployée en Suisse;
-
-c.
-
-le lieu où les travaux seront exécutés.
 Nouvelle teneur selon le ch. I 2 de la LF du 15 juin 2012 portant modification des mesures d’accompagnement à la libre circulation des personnes, en vigueur depuis le
 1er janv. 2013 (RO 2012 6703; FF 2012 3161).
 Nouvelle teneur selon l’art. 2 ch. 5 de l’AF du 17 déc. 2004 portant approbation et mise
@@ -360,12 +352,22 @@ Etats membres, d’autre part, sur la libre circulation des personnes aux nouvea
 membres de la CE et portant approbation de la révision des mesures d’accompagnement
 concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006
 (RO 2006 979; FF 2004 5523 6187).
+Nouvelle teneur selon le ch. I 2 de la LF du 15 juin 2012 portant modification des mesures d’accompagnement à la libre circulation des personnes, en vigueur depuis le
+1er mai 2013 (RO 2012 6703; FF 2012 3161).
 
 5
 
 823.20
 
 Marché du travail et possibilité de travail
+
+b.
+
+l’activité déployée en Suisse;
+
+c.
+
+le lieu où les travaux seront exécutés.
 
 2 L’employeur joint aux renseignements mentionnés à l’al. 1 une attestation par
 
@@ -402,7 +404,7 @@ pour les dispositions prévues par une convention collective de travail étendue
 b.
 
 pour les dispositions relatives aux salaires minimaux au sens de l’art. 360a
-CO19 prévues par un contrat-type de travail: aux commissions tripartites instituées par les cantons ou la Confédération (art. 360b CO);
+CO20 prévues par un contrat-type de travail: aux commissions tripartites instituées par les cantons ou la Confédération (art. 360b CO);
 
 c.
 
@@ -416,7 +418,7 @@ pour les autres dispositions: aux autorités désignées par les cantons.
 2 Sur demande, l’employeur remet aux organes visés à l’al. 1 tous les documents
 
 attestant que les conditions de travail et de salaire des travailleurs sont respectées.
-Ces documents doivent être présentés dans une langue officielle.20
+Ces documents doivent être présentés dans une langue officielle.21
 3 Si les documents nécessaires ne sont pas ou plus disponibles, l’employeur doit éta-
 
 blir le respect des dispositions légales à moins qu’il ne puisse démontrer qu’il n’a
@@ -426,12 +428,11 @@ commis aucune faute dans la perte des pièces justificatives.
 lieu de travail et aux locaux administratifs.
 4bis Si les conventions collectives de travail étendues règlent la prise en charge des
 
-frais de contrôle21, lesdites dispositions sont également applicables aux employeurs
-
-19
+frais de contrôle22, lesdites dispositions sont également applicables aux employeurs
 20
-
 21
+
+22
 
 6
 
@@ -445,17 +446,17 @@ Travailleurs détachés. LF
 823.20
 
 qui détachent des travailleurs en Suisse. Dans ce cas précis, l’art. 9, al. 2, let. c, ne
-s’applique pas.22
+s’applique pas.23
 5 Le Conseil fédéral et les cantons règlent les indemnités à verser aux organes char-
 
 gés du contrôle de l’application de la loi.
-Art. 7a23
+Art. 7a24
 
 Inspecteurs
 
 1 Les cantons doivent disposer d’un nombre suffisant d’inspecteurs pour l’exécution
 
-des tâches de contrôle au sens de l’art. 7, al. 1, let. b, ainsi que des tâches d’observation des commissions tripartites au sens de l’art. 360b, al. 3 à 5, CO24. Ils peuvent
+des tâches de contrôle au sens de l’art. 7, al. 1, let. b, ainsi que des tâches d’observation des commissions tripartites au sens de l’art. 360b, al. 3 à 5, CO25. Ils peuvent
 également prévoir une collaboration avec les organes paritaires pour l’exécution de
 contrôles au sens de l’art. 7, al. 1, let. a.
 2 Le nombre d’inspecteurs au sens de l’al. 1 se détermine notamment en fonction de
@@ -464,7 +465,7 @@ la taille et de la structure du marché du travail concerné. Dans la mesure du 
 la collaboration avec d’autres inspecteurs du marché du travail est exploitée.
 3 La Confédération prend en charge 50 % des coûts salariaux engendrés. Le Dépar-
 
-tement fédéral de l’économie, de la formation et de la recherche25 ou l’office désigné par celui-ci peut conclure des accords de prestations avec les cantons.
+tement fédéral de l’économie, de la formation et de la recherche26 ou l’office désigné par celui-ci peut conclure des accords de prestations avec les cantons.
 4 Le Conseil fédéral règle les modalités.
 
 Art. 8
@@ -481,15 +482,15 @@ d’échanger des informations sur l’occupation transfrontalière de travaille
 permettent d’éviter des infractions à la présente loi.
 4 Les caisses de chômage informent les commissions tripartites cantonales instituées
 
-en vertu de l’art. 360b CO26 et les organes paritaires chargés de l’application d’une
+en vertu de l’art. 360b CO27 et les organes paritaires chargés de l’application d’une
 convention collective de travail étendue lorsque, dans le cadre de leurs activités,
-22
-
 23
 
 24
+
 25
 26
+27
 
 Introduit par l’art. 2 ch. 5 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 du Prot. relatif à l’extension de l’Ac. entre la Suisse, d’une part, et la CE et ses Etats
@@ -515,7 +516,7 @@ RS 220
 Marché du travail et possibilité de travail
 
 elles relèvent des indices qui laissent présumer que les salaires et les conditions de
-travail ne sont pas conformes aux usages professionnels et locaux. 27
+travail ne sont pas conformes aux usages professionnels et locaux. 28
 Art. 9
 
 Sanctions
@@ -529,7 +530,7 @@ a.
 
 en cas d’infraction à l’art 1a, al. 2, en cas d’infraction de peu de gravité à
 l’art. 2 et en cas d’infraction aux art. 3 ou 6, prononcer une sanction administrative prévoyant le paiement d’un montant de 5000 francs au plus;
-l’art. 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif28
+l’art. 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif29
 est applicable;
 
 b.
@@ -542,7 +543,7 @@ concernée d’offrir ses services en Suisse pour une période d’un à cinq an
 c.
 
 en cas d’infraction aux dispositions relatives au salaire minimal d’un
-contrat-type de travail au sens de l’art. 360a CO29 par l’employeur qui
+contrat-type de travail au sens de l’art. 360a CO30 par l’employeur qui
 engage des travailleurs en Suisse, prononcer une sanction administrative
 prévoyant le paiement d’un montant de 5000 francs au plus; l’art. 7 de la loi
 fédérale du 22 mars 1974 sur le droit pénal administratif est applicable;
@@ -550,20 +551,20 @@ fédérale du 22 mars 1974 sur le droit pénal administratif est applicable;
 d.
 
 mettre tout ou partie des frais du contrôle à la charge de l’entreprise ou de la
-personne fautive.30
+personne fautive.31
 
 3 L’autorité qui prononce une sanction communique une copie de sa décision au
 
 Secrétariat d’Etat à l’économie ainsi qu’à l’organe de contrôle compétent en vertu de
 l’art. 7, al. 1, let. a. Le Secrétariat d’Etat à l’économie établit une liste des entreprises et des personnes ayant fait l’objet d’une sanction entrée en force. Cette liste
-est publique.31
+est publique.32
 
-27
 28
 29
 30
-
 31
+
+32
 
 8
 
@@ -580,7 +581,7 @@ Travailleurs détachés. LF
 
 823.20
 
-Art. 1032
+Art. 1033
 Art. 11
 
 Droit d’action
@@ -593,7 +594,7 @@ Dispositions pénales
 
 1 Sera puni d’une amende de 40 000 francs au plus, à moins qu’il s’agisse d’un délit
 
-pour lequel le code pénal33 prévoit une peine plus lourde:
+pour lequel le code pénal34 prévoit une peine plus lourde:
 a.
 
 quiconque, en violation de l’obligation de renseigner, aura donné sciemment
@@ -604,16 +605,16 @@ b.
 quiconque se sera opposé à un contrôle de l’autorité compétente ou l’aura
 rendu impossible de toute autre manière;
 
-c.34 quiconque n’aura pas respecté une interdiction exécutoire d’offrir des services selon l’art. 9, al. 2, let. b;
-d.35 quiconque engage des travailleurs engagés en Suisse et aura contrevenu de
+c.35 quiconque n’aura pas respecté une interdiction exécutoire d’offrir des services selon l’art. 9, al. 2, let. b;
+d.36 quiconque engage des travailleurs engagés en Suisse et aura contrevenu de
 façon systématique et dans un esprit de lucre aux dispositions relatives au
-salaire minimal d’un contrat-type de travail au sens de l’art. 360a CO36.
+salaire minimal d’un contrat-type de travail au sens de l’art. 360a CO37.
 2 Dans les cas de peu de gravité, l’autorité peut renoncer à la poursuite pénale.
 3 Sera puni d’une amende de 1 000 000 de francs au plus, à moins qu’il s’agisse d’un
 
 crime ou d’un délit pour lequel le code pénal prévoit une peine plus lourde, quiconque de façon systématique et dans un esprit de lucre, en sa qualité d’employeur,
 n’aura pas garanti à un travailleur les conditions minimales prévues à l’art. 2.
-4 Les art. 70 à 72 du code pénal sont applicables.37
+4 Les art. 70 à 72 du code pénal sont applicables.38
 
 Art. 13
 
@@ -621,14 +622,14 @@ Autorités de poursuite et de jugement
 
 La poursuite et le jugement des infractions à la présente loi incombent aux cantons.
 
-32
 33
 34
-
 35
 
 36
+
 37
+38
 
 Abrogé par le ch. 102 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
@@ -646,7 +647,7 @@ Nouvelle teneur selon l'art. 334 du code pénal (RS 311.0), dans la teneur de la
 9
 
 823.20
-Art. 1438
+Art. 1439
 
 Marché du travail et possibilité de travail
 
@@ -662,15 +663,15 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi; celle-ci a
 
 effet aussi longtemps que l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses Etats membres, sur la
-libre circulation des personnes39.
-Date de l’entrée en vigueur:40
+libre circulation des personnes40.
+Date de l’entrée en vigueur:41
 annexe ch. 2 (art. 360b et 360c CO) le 1er juin 2003
 toutes les autres dispositions le 1er juin 2004.
 
-38
-
 39
+
 40
+41
 
 10
 
@@ -685,9 +686,9 @@ Travailleurs détachés. LF
 Annexe
 
 Modification du droit en vigueur
-...41
+...42
 
-41
+42
 
 Les mod. peuvent être consultées au RO 2003 1370.
 
