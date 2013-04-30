@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 25.01"
 title: "Règlement sur l'accueil et le placement d'enfants hors du foyer familial"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/179119/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/179120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31768"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Chapitre I Principe
 Art. 1 Compétence
-1 L’office de la jeunesse (ci-après : l’office) exerce les compétences attribuées au département de l’instruction publique, de la culture et du sport (1) par la loi sur l’accueil et le
-placement d'enfants hors du foyer familial, du 27 janvier 1989.
+1 L’office de l’enfance et de la jeunesse (3) (ci-après : l’office) exerce les compétences attribuées au département de l’instruction publique, de la culture et du sport (1) par la loi sur
+l’accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989.
 2 Sont réservées les compétences du service de l’enseignement privé pour les écoles et institutions d'enseignement privées, conformément au règlement relatif à l’enseignement privé,
 du 28 juillet 1971, et celles de la direction générale de l’enseignement primaire.
 
@@ -81,10 +81,13 @@ Entrée en vigueur
 
 18.05.2010
 06.04.2011
+24.04.2013
 
 18.05.2010
 14.04.2011
+01.05.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 2. n.t. : 7/2
+3. n.t. : Remplacement de « office de la jeunesse » par « office de l'enfance et de la jeunesse » : 1/1
