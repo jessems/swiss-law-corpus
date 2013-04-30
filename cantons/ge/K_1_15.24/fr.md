@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.24"
 title: "Règlement relatif au contrôle sanitaire des piscines et bains publics"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/172403/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/172404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31142"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ Après chaque contrôle, le service adresse au responsable de l'établissement u
 Art. 7 Résultats des analyses
 1 Si le contrôle physico-chimique et bactériologique donne lieu à des constatations défavorables, compte tenu des exigences, un nouveau contrôle physico-chimique et bactériologique
 est effectué par le service, après notification du rapport dont une copie est alors transmise au médecin cantonal.(6)
-2 S’il s’agit d’une piscine d’école (bassin d’enseignement), notification du rapport est également faite au service de santé de la jeunesse.
+2 S’il s’agit d’une piscine d’école (bassin d’enseignement), notification du rapport est également faite au service de santé de l’enfance et de la jeunesse (7).
 Art. 8 Interdiction de baignade et fermeture des piscines (6)
 1 Le médecin cantonal peut interdire la baignade dans les piscines ne répondant pas aux conditions que commandent l’hygiène en général et la prophylaxie.
 2 Le service est habilité à signifier à l'autorité communale ou au propriétaire la fermeture d'une piscine pour une durée n'excédant pas 3 jours lorsque les conditions suivantes indiquent
@@ -102,7 +102,12 @@ de 7,3 à 7,7
 
 de 7,7 à 8,0
 
-Chlore actif libre de 0,2 à 0,5 mg/l de 0,3 à 0,5 mg/l
+Chlore actif libre
+
+de 0,2 à 0,5 mg/l
+
+de 0,3 à 0,5 mg/l
+
 Dans les piscines de plein air, le matin de bonne heure, une teneur de chlore allant jusqu’à 0,8 mg/l de chlore actif libre est admissible si les conditions météorologiques et
 l’affluence probable de baigneurs le justifient.
 Dans les bassins chauffés au-delà de 30°C et équipés de systèmes de massage, la teneur en chlore libre doit être comprise entre 0,7 mg/l et 1,0 mg/l.
@@ -149,13 +154,23 @@ K 1 15.24
 
 R relatif au contrôle sanitaire des piscines et bains publics
 
+24.01.1990
+
 Date d'adoption
+
+01.04.1990
 
 Entrée en vigueur
 
-24.01.1990
-
-01.04.1990
+1. n.t. : dénomination du département (2)
+2. n.t. : rectification selon 7C/1, B 2 05 (2)
+3. n.t. : 16
+4. n.t. : 3, 4, 5/1, 5/3, 6, 7/1, 8/2, 8/4, 9/2, 12/1, 13
+5. n.t. : rectification selon 7C/1, B 2 05 (2)
+6. n. : (d. : 8/2d >> 8/2e) 8/2d;
+n.t. : 1°cons., 2°cons., 1/4f, 1/4g, 3, 4, 5/1, 5/2, 6, 7/1, 8 (note), 8/2 phr. 1, 9, 16/2;
+a. : 17
+7. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 7/2
 
 22.12.1993
 28.02.2006
@@ -171,12 +186,8 @@ Entrée en vigueur
 18.05.2010
 01.01.2012
 
+24.04.2013
+
+01.05.2013
+
 Modifications :
-1. n.t. : dénomination du département (2)
-2. n.t. : rectification selon 7C/1, B 2 05 (2)
-3. n.t. : 16
-4. n.t. : 3, 4, 5/1, 5/3, 6, 7/1, 8/2, 8/4, 9/2, 12/1, 13
-5. n.t. : rectification selon 7C/1, B 2 05 (2)
-6. n. : (d. : 8/2d >> 8/2e) 8/2d;
-n.t. : 1°cons., 2°cons., 1/4f, 1/4g, 3, 4, 5/1, 5/2, 6, 7/1, 8 (note), 8/2 phr. 1, 9, 16/2;
-a. : 17
