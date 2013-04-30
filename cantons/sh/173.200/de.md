@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "173.200"
 title: "Justizgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/74708/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/74709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14810"
 format: "pdf"
 ---
@@ -1641,7 +1641,7 @@ Das zuständige Departement kann der kostenpflichtigen Person
 die Bezahlung der auferlegten Kosten bei dauernder Mittellosigkeit
 ganz oder teilweise erlassen. Die Kosten können nachträglich einSchaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 31
 
@@ -1668,51 +1668,69 @@ Anstalten treffen und Private mit Vollzugsaufgaben betrauen.
 er die zuständigen Vollzugsbehörden und erlässt die weiteren Vorschriften zur Gewährleistung des Vollzugs, insbesondere die näheren Vorschriften über die Rechte und Pflichten der eingewiesenen
 Personen, die Disziplinarmassnahmen sowie über die Aufsicht.
 
+Art. 95
+Sicherheitshaft
+
+bis 32)
+
+1 Die Vollzugsbehörde kann in folgenden Fällen Sicherheitshaft anordnen:
+a) zur Rückversetzung einer bedingt entlassenen Person in den
+Straf- oder Massnahmenvollzug;
+b) bei Aufhebung einer Massnahme, sofern die Freiheitsstrafe
+noch nicht verbüsst ist oder die Vollzugsbehörde eine andere
+Massnahme als angezeigt erachtet;
+c) bei vorübergehender Undurchführbarkeit einer freiheitsentziehenden Massnahme.
+2 Die Sicherheitshaft muss im überwiegenden öffentlichen Interesse
+liegen. Sie darf in den Fällen von Abs. 1 lit. a und b für längstens
+48 Stunden angeordnet werden. Im Fall von Abs. 1 lit. c darf sie für
+längstens 5 Tage angeordnet werden.
+3 Über die Fortdauer der Sicherheitshaft entscheidet das Gericht
+(Art. 363 ff. und Art. 440 StPO).
+
 Art. 96
 Bewährungshilfe und soziale
 Betreuung
 
-Der Regierungsrat regelt die Bewährungshilfe sowie die soziale
-Betreuung für die Dauer des Strafverfahrens und des Vollzugs.
-Art. 97
-
-Vollzugskosten
-
-1 Die verurteilte Person wird nach Art. 380 Abs. 2 des Schweizeri7)
-schen Strafgesetzbuchs an den Vollzugskosten beteiligt.
-2 Der Regierungsrat regelt das Inkasso und bestimmt die zuständigen Behörden.
-
-Art. 98
-Verfahren
-
 32
 
-Das Verfahren bei Vollzugsanordnungen der Verwaltungsbehör6)
-den richtet sich nach dem Verwaltungsrechtspflegegesetz .
-2 Die Erste Staatsanwältin oder der Erste Staatsanwalt kann gegen
-Justizvollzugsentscheide von Verwaltungsbehörden Rechtsmittel
-ergreifen.
-1
+Der Regierungsrat regelt die Bewährungshilfe sowie die soziale
+Betreuung für die Dauer des Strafverfahrens und des Vollzugs.
 
 Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
-B.
-
 173.200
+
+Art. 97
+1
+Die verurteilte Person wird nach Art. 380 Abs. 2 des Schweizeri- Vollzugskosten
+7)
+schen Strafgesetzbuchs an den Vollzugskosten beteiligt.
+2 Der Regierungsrat regelt das Inkasso und bestimmt die zuständigen Behörden.
+
+Art. 98
+1 Das Verfahren bei Vollzugsanordnungen der VerwaltungsbehörVerfahren
+6)
+den richtet sich nach dem Verwaltungsrechtspflegegesetz .
+2 Die Erste Staatsanwältin oder der Erste Staatsanwalt kann gegen
+Justizvollzugsentscheide von Verwaltungsbehörden Rechtsmittel
+ergreifen.
+
+B.
 
 Begnadigung
 
 Art. 99
-1 Der Kantonsrat kann durch Begnadigung alle rechtskräftig ausGegenstand der
+Der Kantonsrat kann durch Begnadigung alle rechtskräftig aus- Gegenstand der
 gesprochenen Strafen ganz oder teilweise erlassen oder in mildere Begnadigung
 Strafarten umwandeln.
 2 Strafrechtliche Massnahmen sowie Entscheide über Zivilansprüche und Verfahrenskosten sind nicht Gegenstand der Begnadigung.
 3 Ein Rechtsanspruch auf Begnadigung besteht nicht.
+1
 
 Art. 100
-1 Das Begnadigungsgesuch ist schriftlich und begründet dem KanVerfahren
+Das Begnadigungsgesuch ist schriftlich und begründet dem Kan- Verfahren
 tonsrat einzureichen. Es hat keine aufschiebende Wirkung, sofern
 nicht die zuständige Vollzugsbehörde etwas anderes verfügt.
 2 Das zuständige Organ des Kantonsrats zieht die Strafakten bei.
@@ -1721,11 +1739,25 @@ der urteilenden Behörde sowie weitere Berichte zur verurteilten
 Person einholen.
 3 Der Entscheid des Kantonsrats wird der gesuchstellenden Person, der urteilenden Behörde und der Vollzugsbehörde mit kurzer
 schriftlicher Begründung mitgeteilt.
+1
 
 Art. 101
 1
-Die Begnadigung kann auch bedingt ausgesprochen werden; der Bedingte BeKantonsrat setzt dabei der verurteilten Person eine Probezeit. Mit gnadigung, Wider bedingten Begnadigung können Bewährungshilfe und Weisun- derruf
-gen verbunden werden.
+Die Begnadigung kann auch bedingt ausgesprochen werden; der Bedingte BeKantonsrat setzt dabei der verurteilten Person eine Probezeit. Mit gnadigung, Wi-
+
+derruf
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+33
+
+173.200
+
+Justizgesetz
+
+der bedingten Begnadigung können Bewährungshilfe und Weisungen verbunden werden.
 2 Begeht die bedingt begnadigte Person während der Probezeit ein
 Verbrechen oder ein Vergehen, handelt sie trotz förmlicher Mahnung durch die Vollzugsbehörde einer ihr erteilten Weisung zuwider oder entzieht sie sich beharrlich der Bewährungshilfe, so kann
 der Kantonsrat die Begnadigung widerrufen.
@@ -1735,29 +1767,24 @@ C.
 Strafregister
 
 Art. 102
-Der Regierungsrat erlässt die Bestimmungen über das Strafregis- Zuständigkeit
-ter.
+Zuständigkeit
 
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-33
-
-173.200
-
-Justizgesetz
+Der Regierungsrat erlässt die Bestimmungen über das Strafregister.
 
 IX. Teil: Betreibungs- und Konkurswesen
 Art. 103
 Betreibungsämter
 
-1
-Der Kanton Schaffhausen besteht aus höchstens vier Betreibungskreisen mit je einem Betreibungsamt. Dieses hat seinen Sitz
+Konkursamt
+
+34
+
+1 Der Kanton Schaffhausen besteht aus höchstens vier Betreibungskreisen mit je einem Betreibungsamt. Dieses hat seinen Sitz
 am Kreishauptort.
 2 Der Regierungsrat setzt nach Anhörung des Obergerichts die
 Kreise fest, bestimmt deren Hauptorte und weist ihnen die einzelnen Gemeinden zu.
-3 Die Betreibungsämter bestehen aus einer Betreibungsbeamtin
+3
+Die Betreibungsämter bestehen aus einer Betreibungsbeamtin
 oder einem Betreibungsbeamten und dem erforderlichen weiteren
 Personal. Die Stellvertretung der Betreibungsbeamtin oder des
 Betreibungsbeamten kann einer amtsinternen Mitarbeiterin bzw.
@@ -1768,53 +1795,44 @@ stellen sowie auf ihre Kosten für das nötige Mobiliar und für Heizung und Bel
 und das Büromaterial.
 
 Art. 104
-Konkursamt
-
-Für das ganze Kantonsgebiet besteht ein Konkursamt.
-Es besteht aus einer Konkursbeamtin oder einem Konkursbeamten, einer Stellvertretung und dem erforderlichen weiteren Personal.
-1
+1 Für das ganze Kantonsgebiet besteht ein Konkursamt.
 2
-
-Art. 105
-Unvereinbarkeit
-
-Die Mitarbeitenden der Betreibungsämter und des Konkursamts
-dürfen weder Inhaber noch Angestellte einer Geschäftsagentur
-oder eines Geldgeschäfts noch Mitglieder des Vorstands oder Verwaltungsrats von Geldinstituten sein.
-Art. 106
-
-Haftung
-
-34
-
-10)
-
-Soweit das Bundesgesetz über Schuldbetreibung und Konkurs
-nichts anderes bestimmt, richtet sich die Haftung für die Tätigkeit
-der in dessen Art. 5 genannten Organe nach dem kantonalen Haf18)
-tungsgesetz .
+Es besteht aus einer Konkursbeamtin oder einem Konkursbeamten, einer Stellvertretung und dem erforderlichen weiteren Personal.
 
 Schaffhauser Rechtsbuch 1997
 
-Justizgesetz
-
 173.200
 
+Justizgesetz
+
+Art. 105
+Die Mitarbeitenden der Betreibungsämter und des Konkursamts Unvereinbarkeit
+dürfen weder Inhaber noch Angestellte einer Geschäftsagentur
+oder eines Geldgeschäfts noch Mitglieder des Vorstands oder Verwaltungsrats von Geldinstituten sein.
+Art. 106
+10)
+
+Soweit das Bundesgesetz über Schuldbetreibung und Konkurs
+Haftung
+nichts anderes bestimmt, richtet sich die Haftung für die Tätigkeit
+der in dessen Art. 5 genannten Organe nach dem kantonalen Haf18)
+tungsgesetz .
 Art. 107
-1
 Die gewerbsmässige Vertretung der Beteiligten in Schuldbetrei- Gewerbsmässige Vertretung
 bungs- und Konkurssachen bedarf keiner Bewilligung.
 2 Das Obergericht kann einer Person die Vertretungstätigkeit verbieten, wenn ihr die berufliche Fähigkeit oder Ehrenhaftigkeit abgeht, insbesondere wegen:
 a) strafrechtlicher Verurteilung für Handlungen, die mit der Vertretungstätigkeit nicht zu vereinbaren sind;
 b) fruchtloser Pfändungen oder Konkurses;
 c) wiederholter mutwilliger oder leichtfertiger Beschwerdeführung.
-3 Die Bestimmungen über die Vertretung im gerichtlichen Verfahren
+3
+Die Bestimmungen über die Vertretung im gerichtlichen Verfahren
 bleiben vorbehalten.
+1
 
 Art. 108
 Depositenanstalt im Sinn von Art. 24 des Bundesgesetzes über Depositen10)
-Schuldbetreibung und Konkurs
 ist die Schaffhauser Kantonal- anstalt
+Schuldbetreibung und Konkurs
 bank.
 
 X. Teil: Schlussbestimmungen
@@ -1826,26 +1844,26 @@ gen
 Art. 110
 Für das Beurkundungs- und Verwaltungsverfahren gelten die Art. Übergangs3)
 404–407 der Schweizerischen Zivilprozessordnung sinngemäss. bestimmungen
-Art. 111
-Dieses Gesetz untersteht dem Referendum.
-Inkrafttreten
-27)
-2
-Der Regierungsrat bestimmt das Inkrafttreten .
-3 Das Gesetz ist im Amtsblatt zu veröffentlichen 28) und in die kantonale Gesetzessammlung aufzunehmen.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 35
 
 173.200
 
+Inkrafttreten
+
 36
 
 Justizgesetz
+
+Art. 111
+Dieses Gesetz untersteht dem Referendum.
+2 Der Regierungsrat bestimmt das Inkrafttreten 27).
+3 Das Gesetz ist im Amtsblatt zu veröffentlichen 28) und in die kantonale Gesetzessammlung aufzunehmen.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -2333,7 +2351,7 @@ Beschwerde können alle Mängel des Verfahrens und des angefochtenen Entscheids 
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 47
 
@@ -2351,69 +2369,83 @@ innert 20 Tagen Rekurs an die Kommission für Enteignungen, Gebäudeversicherung
 Angemessenheit des Entscheids überprüfen.
 
 Fussnoten:
-1) SR 312.0.
-2) SR 312.1.
-3) SR 272.
-4) Art. 200 Abs. 2 ZPO, SR 272.
-5) SHR 311.100.
-6) SHR 172.200.
-7) SR 311.0.
-8) SR 142.20.
-9) SR 312.5.
-10) SR 281.1.
-11) SHR 711.100.
-12) SHR 922.100.
-13) SHR 173.800.
-14) SHR 910.100.
-15) SHR 171.100.
-16) SR 291.
-17) SR 0.277.12.
-18) SHR 170.300.
-19) SHR 173.200.
-20) SR 830.1.
-21) SHR 641.100.
-22) SR 642.11.
-23) SR 210.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+22)
+23)
+24)
+25)
+26)
 
 48
 
+SR 312.0.
+SR 312.1.
+SR 272.
+Art. 200 Abs. 2 ZPO, SR 272.
+SHR 311.100.
+SHR 172.200.
+SR 311.0.
+SR 142.20.
+SR 312.5.
+SR 281.1.
+SHR 711.100.
+SHR 922.100.
+SHR 173.800.
+SHR 910.100.
+SHR 171.100.
+SR 291.
+SR 0.277.12.
+SHR 170.300.
+SHR 173.200.
+SR 830.1.
+SHR 641.100.
+SR 642.11.
+SR 210.
+SR 220.
+SR 211.231.
+SR 221.411.
 Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
-24)
-25)
-26)
-27)
-
-28)
-29)
-
-30)
-
-31)
-
 173.200
 
-SR 220.
-SR 211.231.
-SR 221.411.
-In Kraft getreten am 1. Januar 2011; mit Ausnahme von Art.
-2, 3 und 16 Abs. 2 Satz 2, welche auf den 1. Mai 2010 in
-Kraft getreten sind (Amtsblatt 2010, S. 546).
-Amtsblatt 2010, S. 549.
-Eingefügt durch G vom 21. November 2011, in Kraft getreten
-am 1. März 2012 (Amtsblatt 2011, S. 1591, Amtsblatt 2012,
-S. 320).
-Fassung gemäss G vom 21. November 2011, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2011, S. 1591, Amtsblatt
-2012, S. 320).
-Eingefügt durch G vom 21. November 2011, in Kraft getreten
-am 1. Januar 2013 (Amtsblatt 2011, S. 1591, Amtsblatt 2012,
-S. 320).
+27) In Kraft getreten am 1. Januar 2011; mit Ausnahme von Art. 2, 3 und
+16 Abs. 2 Satz 2, welche auf den 1. Mai 2010 in Kraft getreten sind
+(Amtsblatt 2010, S. 546).
+28) Amtsblatt 2010, S. 549.
+29) Eingefügt durch G vom 21. November 2011, in Kraft getreten am
+1. März 2012 (Amtsblatt 2011, S. 1591, 2012, S. 320).
+30) Fassung gemäss G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591, 2012, S. 320).
+31) Eingefügt durch G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591, 2012, S. 320).
+32) Eingefügt durch G vom 10. Dezember 2012, in Kraft getreten am
+1. Mai 2013 (Amtsblatt 2012, S. 1875, 2013, S. 536).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 49
 
