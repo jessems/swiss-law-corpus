@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies)"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172479/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/172481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31147"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ Art. 8 Analyses microbiologiques et sérologiques
 Les analyses microbiologiques et sérologiques prévues à l’article 13 de la loi fédérale sont exécutées par le service de microbiologie médicale de l’institut d’hygiène et par les
 laboratoires privés reconnus.
 Art. 9 (6) Reconnaissance des laboratoires
-Le médecin cantonal est l’autorité compétente pour présenter à l’office fédéral de la santé publique les propositions de reconnaissance visées à l’article 5, alinéa 1, de la loi fédérale, et
+Le médecin cantonal est l’autorité compétente pour présenter à l’Office fédéral de la santé publique les propositions de reconnaissance visées à l’article 5, alinéa 1, de la loi fédérale, et
 à l’article premier, alinéa 1, de l’ordonnance sur les laboratoires d’analyses microbiologiques et sérologiques, du 17 juin 1974.
 
 Chapitre III Entreprises privées de désinfection et de désinfestation
@@ -71,22 +71,22 @@ désinfestation, du 4 novembre 1981, section 4, articles 14 à 22.(2)
 Chapitre IV Vaccinations
 Art. 11 Vaccinations
 1 L’organisation des vaccinations contre les maladies transmissibles qui présentent un danger considérable pour la population est du ressort du médecin cantonal. Ce dernier peut
-requérir la collaboration d’autres organismes officiels, en particulier la policlinique de pédiatrie et le service de santé de la jeunesse (département de l’instruction publique, de la culture
-et du sport(11)), ainsi que des médecins-chirurgiens autorisés.
+requérir la collaboration d’autres organismes officiels, en particulier la policlinique de pédiatrie et le service de santé de l’enfance et de la jeunesse(13) (département de l’instruction
+publique, de la culture et du sport(11)), ainsi que des médecins-chirurgiens autorisés.
 2 Conformément aux dispositions de l’article 23, alinéa 2, de la loi fédérale, un règlement du Conseil d’Etat détermine les vaccinations obligatoires et les vaccinations facultatives.
 
 Chapitre V Dispositions particulières relatives à la lutte contre la tuberculose
 Art. 12 Vaccination, radiophotographie, contrôle et tâches cliniques
 1 Un centre de vaccination contre la tuberculose dit centre de vaccination BCG est rattaché au service médical et prophylactique de l’institut d’hygiène (médecin cantonal).
-2 Le service de santé de la jeunesse (département de l’instruction publique, de la culture et du sport (11)) collabore avec le centre de vaccination BCG pour tout ce qui concerne la
-vaccination contre la tuberculose.
+2 Le service de santé de l’enfance et de la jeunesse (13) (département de l’instruction publique, de la culture et du sport (11)) collabore avec le centre de vaccination BCG pour tout ce
+qui concerne la vaccination contre la tuberculose.
 3 Un service cantonal de radiophotographie est rattaché à la policlinique de médecine de l’hôpital cantonal universitaire, de même que le centre antituberculeux pour les tâches
 cliniques et de contrôle.(1)
 Art. 13 Activités coordonnées
-1 D’une manière générale, le service médical et prophylactique et son centre de vaccination BCG, le service de santé de la jeunesse, le centre antituberculeux et le service cantonal de
-radiophotographie coordonnent leurs activités en vue de l’exécution des dispositions de l’article 6 de la loi fédérale sur la lutte contre la tuberculose, du 13 juin 1928, et des mesures
-prescrites aux chapitres V et VII de l’ordonnance d’exécution de ladite loi, du 20 juin 1930, à savoir notamment les mesures à prendre dans les écoles, établissements et institutions
-destinés à l’enfance et à la jeunesse.
+1 D’une manière générale, le service médical et prophylactique et son centre de vaccination BCG, le service de santé de l’enfance et de la jeunesse (13), le centre antituberculeux et le
+service cantonal de radiophotographie coordonnent leurs activités en vue de l’exécution des dispositions de l’article 6 de la loi fédérale sur la lutte contre la tuberculose, du 13 juin
+1928, et des mesures prescrites aux chapitres V et VII de l’ordonnance d’exécution de ladite loi, du 20 juin 1930, à savoir notamment les mesures à prendre dans les écoles,
+établissements et institutions destinés à l’enfance et à la jeunesse.
 2 Les médecins autorisés peuvent être associés aux activités et aux mesures de coordination énoncées à l’alinéa 1. (5)
 Art. 14(3) Personnel des établissements médicaux et pour personnes âgées (4)
 1 Les mesures visées à l’article 13 s’appliquent également, sous le contrôle du médecin cantonal, à l’ensemble du personnel des établissements hospitaliers, des cliniques, des
@@ -150,6 +150,7 @@ l’homme (loi sur les épidémies)
 28.02.2006
 18.05.2010
 03.09.2012
+24.04.2013
 
 29.01.1981
 25.03.1982
@@ -163,6 +164,7 @@ l’homme (loi sur les épidémies)
 28.02.2006
 18.05.2010
 03.09.2012
+01.05.2013
 
 Modifications :
 1. n.t. : 12/3
@@ -177,3 +179,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 17)
 11. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 11/1, 12/2)
 12. n.t. : rectification selon 7C/1, B 2 05 (17)
+13. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 11/1, 12/2, 13/1
