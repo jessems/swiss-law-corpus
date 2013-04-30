@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20120501-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Union1 und deren Mitgliedstaaten sowie unter den
 Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 1. Mai 2012)
+vom 22. Mai 2002 (Stand am 1. Mai 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20052 über die Ausländerinnen
@@ -337,8 +337,7 @@ beitsort zuständigen Behörde zu melden.
 
 aufhalten, haben sich bei der an ihrem Aufenthaltsort zuständigen Behörde anzumelden. Absatz 1 gilt sinngemäss.
 
-4. Abschnitt:
-Aufenthalt mit Erwerbstätigkeit (Bulgarien und Rumänien)43
+4. Abschnitt: Aufenthalt mit Erwerbstätigkeit43
 Art. 1044
 
 Anrechnung an die Höchstzahlen
@@ -380,7 +379,8 @@ vorgesehenen Ausnahmen sinngemäss.50
 
 6
 
-Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Juni 2007 (AS 2007 2231).
+Fassung gemäss Ziff. I der V vom 24. April 2013 (Aufrechterhaltung Kontingente
+B-Bewilligungen EU-8), in Kraft seit 1. Mai 2013 (AS 2013 1247).
 Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Juni 2007 (AS 2007 2231).
 Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 2391).
@@ -829,7 +829,7 @@ vom 27. Mai 2008 über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien
 6 In Anwendung von Artikel 10 Absatz 4a erster Satz des Freizügigkeitsabkommens
 
 wird die Höchstzahl der neuen Aufenthaltsbewilligungen EU/EFTA für Arbeitnehmerinnen und Arbeitnehmer sowie Selbstständige der EU-Mitgliedstaaten nach
-Artikel 3 Absatz 2 bis am 30. April 2013 auf 2180 festgesetzt.90
+Artikel 3 Absatz 2 bis am 30. April 2014 auf 2180 festgesetzt.90
 
 17. Abschnitt: Inkrafttreten
 Art. 39
@@ -848,5 +848,6 @@ Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäs
 der V vom 30. März 2011, in Kraft seit 1. Juni 2011 (AS 2011 1371).
 Eingefügt durch Ziff. I der V vom 30. März 2011, in Kraft seit 1. Juni 2011
 (AS 2011 1371).
-Eingefügt durch Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
-(AS 2012 2391).
+Eingefügt durch Ziff. I der V vom 25. April 2012 (AS 2012 2391). Fassung gemäss Ziff. I
+der V vom 24. April 2013 (Aufrechterhaltung Kontingente B-Bewilligungen EU-8), in
+Kraft seit 1. Mai 2013 (AS 2012 1247).
