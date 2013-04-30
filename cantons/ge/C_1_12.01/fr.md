@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2011-11-17"
-source: "https://www.lexfind.ch/tolv/180021/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/180023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -49,15 +49,15 @@ Bureau cantonal de liaison
 
 6 La directrice ou le directeur pédagogique de l’office médico-pédagogique est le bureau cantonal de liaison auprès de la Conférence suisse des directeurs cantonaux de l’instruction
 publique, au sens de l'article 10 de l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée, du 25 octobre 2007.
-Art. 4 Office de la jeunesse
-La direction générale de l'office de la jeunesse est l'autorité compétente pour accréditer les prestataires de pédagogie spécialisée soumis à accréditation.
+Art. 4 Office de l’enfance et de la jeunesse (2)
+La direction générale de l'office de l’enfance et de la jeunesse (2) est l'autorité compétente pour accréditer les prestataires de pédagogie spécialisée soumis à accréditation.
 Art. 5 Secrétariat à la pédagogie spécialisée
 1 Le secrétariat à la pédagogie spécialisée est l'autorité compétente pour l'octroi des mesures individuelles renforcées en pédagogie spécialisée et pour leur financement, hormis celui
 de l'enseignement spécialisé dispensé en école privée non subventionnée ou à domicile. Il est également compétent pour la reconnaissance des structures d'évaluation des besoins
 individuels des enfants et des jeunes et pour l'évaluation périodique des institutions accréditées.
 2 Il comporte une unité clinique pluridisciplinaire composée de professionnels en exercice, spécialistes des domaines concernés, dont une directrice ou un directeur en scolarité
 spécialisée et une ou un pédopsychiatre référent en exercice.
-3 Le secrétariat à la pédagogie spécialisée est rattaché à l'office de la jeunesse.
+3 Le secrétariat à la pédagogie spécialisée est rattaché à l'office de l’enfance et de la jeunesse (2).
 Art. 6 Structures d'évaluation des besoins individuels
 1 Les structures d'évaluation des besoins individuels de pédagogie spécialisée reconnues au sens de l'article 5, alinéa 3, de la loi sur l'intégration des enfants et des jeunes à besoins
 particuliers ou handicapés, du 14 novembre 2008, sont les suivantes :
@@ -79,8 +79,9 @@ Chapitre II Principe d'intégration des enfants et des jeunes à besoins éducat
 Art. 7 En institution de la petite enfance ordinaire
 1 Tout enfant à besoins éducatifs particuliers ou handicapé en âge préscolaire peut avoir accès aux institutions préscolaires ordinaires de la petite enfance.
 2 L'intégration peut être totale, partielle ou non indiquée, en fonction de l'évaluation des besoins de l'enfant. L'évaluation tient compte des besoins des autres enfants de l'institution.
-3 Le service de psychiatrie de l'enfant et de l'adolescent des Hôpitaux universitaires de Genève, le service éducatif itinérant et le service de santé de la jeunesse de l'office de la
-jeunesse offrent sur demande aux institutions ordinaires de la petite enfance le soutien et les conseils spécifiques nécessaires en vue de favoriser l'intégration de l'enfant.
+3 Le service de psychiatrie de l'enfant et de l'adolescent des Hôpitaux universitaires de Genève, le service éducatif itinérant et le service de santé de l’enfance et de la jeunesse (2) de
+l'office de l’enfance et de la jeunesse (2) offrent sur demande aux institutions ordinaires de la petite enfance le soutien et les conseils spécifiques nécessaires en vue de favoriser
+l'intégration de l'enfant.
 Art. 8 En enseignement ordinaire
 1 Les enfants ou jeunes à besoins éducatifs particuliers ou handicapés, en âge de scolarité obligatoire ou postobligatoire, sont inscrits dans l'école publique ordinaire qui correspond à
 leur secteur de recrutement.
@@ -97,6 +98,7 @@ handicapés.
 
 Chapitre III Pédagogie spécialisée
 Art. 10 Offre
+
 1 L'offre en matière de pédagogie spécialisée couvre les prestations énoncées ci-après.
 Conseil et soutien
 
@@ -195,9 +197,9 @@ direction de l’institution le signale aux responsables légaux et les oriente 
 3 Lorsque l’école pressent chez un élève ou un jeune un besoin susceptible de faire l’objet d’une mesure individuelle renforcée en pédagogie spécialisée, elle le signale aux
 représentants légaux et leur propose sa collaboration pour le dépôt de la demande.
 4 Le secrétariat à la pédagogie spécialisée transmet à l'office médico-pédagogique une copie des demandes relatives à une mesure d'enseignement spécialisé déposées par les
+
 représentants légaux, afin de permettre à cet office d'anticiper les besoins dans ce domaine.
 5 A défaut de dépôt de demande relative à une mesure d'enseignement spécialisé par les représentants légaux, la direction de l'établissement scolaire signale la situation à l'office
-
 médico-pédagogique et en informe par écrit les représentants légaux. Sur la base de l'évaluation scolaire de l'élève et si nécessaire, l'office médico-pédagogique signale la situation au
 secrétariat à la pédagogie spécialisée et décide des mesures de scolarisation transitoires nécessaires.
 Art. 20 Evaluation des besoins
@@ -265,28 +267,28 @@ domaine de la pédagogie spécialisée », adoptés par la Conférence suisse de
 l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée, dans son état au jour de l'entrée en vigueur du présent règlement.
 2 Les institutions à caractère résidentiel doivent en outre répondre aux conditions de l'ordonnance fédérale réglant le placement d'enfants à des fins d'entretien et en vue d'adoption, du
 19 octobre 1977.
-3 La demande d'accréditation est adressée par écrit à la direction générale de l'office de la jeunesse par le responsable ou la responsable de l'école ou de l'institution.
-4 La direction générale de l'office de la jeunesse délivre l'accréditation au responsable ou à la responsable de l'école ou de l'institution.
+3 La demande d'accréditation est adressée par écrit à la direction générale de l'office de l’enfance et de la jeunesse (2) par le responsable ou la responsable de l'école ou de l'institution.
+4 La direction générale de l'office de l’enfance et de la jeunesse (2) délivre l'accréditation au responsable ou à la responsable de l'école ou de l'institution.
 Art. 29 Evaluation périodique
 1 Le secrétariat à la pédagogie spécialisée s'assure régulièrement que les conditions dont dépend l'accréditation des structures d'enseignement spécialisé sont respectées, notamment
 au moyen de visites périodiques.
-2 Il signale à la direction générale de l'office de la jeunesse les institutions qui ne répondent pas ou plus aux conditions d'accréditation.
+2 Il signale à la direction générale de l'office de l’enfance et de la jeunesse (2) les institutions qui ne répondent pas ou plus aux conditions d'accréditation.
 Art. 30 Retrait de l'accréditation
-La direction générale de l'office de la jeunesse peut suspendre, retirer ou modifier l'accréditation pour des motifs d'intérêt public, notamment lorsque les conditions de sa délivrance ne
-sont plus réalisées.
+La direction générale de l'office de l’enfance et de la jeunesse (2) peut suspendre, retirer ou modifier l'accréditation pour des motifs d'intérêt public, notamment lorsque les conditions de
+sa délivrance ne sont plus réalisées.
 
 Section 3 Logopédistes et thérapeutes en psychomotricité exerçant à titre indépendant
 Art. 31 Conditions et procédure
+
 1 Pour être accrédités, les logopédistes et les thérapeutes en psychomotricité exerçant à titre indépendant doivent répondre aux conditions cumulatives suivantes :
 a) être en possession d'un diplôme reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique;
-
 b) être au bénéfice d'une autorisation de pratique délivrée par le département chargé de la santé;
 c) avoir une pratique de 2 ans au taux minimal de 50% ou une supervision par un prestataire accrédité ou par l'une des structures d'évaluation reconnues figurant à l'article 6,
 lettres a à d, qui démontre l'aptitude à travailler dans le domaine.
-2 La demande d'accréditation est adressée à la direction générale de l'office de la jeunesse par la prestataire ou le prestataire concerné.
+2 La demande d'accréditation est adressée à la direction générale de l'office de l’enfance et de la jeunesse (2) par la prestataire ou le prestataire concerné.
 Art. 32 Retrait de l'accréditation
-La direction générale de l'office de la jeunesse peut suspendre, retirer ou modifier l'accréditation pour des motifs d'intérêtpublic, notamment lorsque les conditions de sa délivrance ne
-sont plus réalisées.
+La direction générale de l'office de l’enfance et de la jeunesse (2) peut suspendre, retirer ou modifier l'accréditation pour des motifs d'intérêt public, notamment lorsque les conditions de
+sa délivrance ne sont plus réalisées.
 
 Chapitre VII Dispositions financières
 Section 1 Participation financière du secrétariat à la pédagogie spécialisée
@@ -405,10 +407,10 @@ séance de 60 minutes, par enfant
 45 F
 
 séance exceptionnelle de 75 minutes, par enfant
-groupe de 4 enfants
 
 56,25 F
 
+groupe de 4 enfants
 séance de 45 minutes, par enfant
 
 26,25 F
@@ -506,8 +508,8 @@ handicapés.(1)
 Chapitre IX Voies de recours
 Art. 41 Décisions des autorités
 Les décisions prises en application du présent règlement par les autorités scolaires de l'enseignement ordinaire, l'office médico-pédagogique, le secrétariat à la pédagogie spécialisée,
-la direction générale de l'office de la jeunesse peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice, dans un délai de 30 jours à compter de leur
-notification.
+la direction générale de l'office de l’enfance et de la jeunesse(2) peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice, dans un délai de 30 jours à
+compter de leur notification.
 
 Chapitre X Dispositions finales et transitoires
 Art. 42 Clause abrogatoire
@@ -521,7 +523,6 @@ Allocation pour impotent
 2 Jusqu'au 31 décembre 2011, lorsque l'enfant ou le jeune à besoins éducatifs particuliers ou handicapé est pris en charge dans une structure à caractère résidentiel, accréditée et
 subventionnée par le département, et qu'il perçoit une allocation pour impotent, complétée par une contribution aux frais de pension, versée par l'assurance-invalidité, cette structure en
 refacture la moitié aux représentants légaux pour les jours passés dans l'institution.
-
 Art. 44 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -623,12 +624,12 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Cantalamessa-Baldini-Ambrosi
 – Syndrome de Caratalo-Cilio-Pessagno
 – Syndrome de Carpenter-Waziri
+
 – Syndrome de Cayler (Q 38.6)
 – Syndrome de Christian
 – Syndrome de Christianson
 – Syndrome de Chudley-Lowry
 – Syndrome de Chudley-Rozdilsky
-
 – Syndrome de Cockayne (Q 87.1)
 – Syndrome de Coffin-Lowry (F 78.8)
 – Syndrome de Coffin-Siris (Q 87.1)
@@ -733,12 +734,12 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de MEHMO
 – Syndrome de Menkes (E 83.0)
 – Syndrome de Mietens
+
 – Syndrome de Miller-Dieker (Q 04.3
 – Syndrome de Mirhosseini-Holmes-Walton
 – Syndrome de Mollica-Pavone-Antener
 – Syndrome de Morillo-Cucci-Passarge
 – Syndrome de Mowat-Wilson (Q 43.1)
-
 – Syndrome de Moynahan
 – Syndrome de Mutchinick (F 78)
 – Syndrome de Myhre
@@ -843,12 +844,12 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome Ohaha (G 11.1)
 – Syndrome PEHO
 – Syndrome PIBIDS (Q 80.8)
+
 – Syndrome SCARF
 – Syndrome SeSAME
 – Syndrome SIBIDS
 – Syndrome XLAG
 – Tetrasomie (Q 99.8)
-
 – Toxoplasmose congénitale (P 37.1)
 – Triploïdie (Q 92.7)
 – Turricéphalie ou oxycéphalie
@@ -975,13 +976,13 @@ d)
 Troubles de la tonalité
 
 R 49.2 : Hypernasalité et hyponasalité
+
 e)
 
 Symptômes et signes relatifs au langage et à la voix
 
 R 47.0 : Dysphasie et aphasie (inclure : agrammatisme)
 R 47.1 : Dysarthrie et anarthrie
-
 R 48.0 : Dyslexie et alexie (inclure : anorthographie)
 R 48.1 : Agnosie auditive, verbale
 R 49.0 : Dysphonie
@@ -1045,9 +1046,10 @@ C 71 :
 
 Tumeur maligne de l'encéphale
 
-F 06 à F
-09 :
+F 06 à F 09 :
+
 Troubles mentaux organiques
+
 F 82 :
 
 Trouble spécifique du développement moteur
@@ -1063,8 +1065,8 @@ Troubles envahissants du développement
 F 90 :
 
 Trouble hyperkinétiques (accepté sous condition)
-Le diagnostic F 90 peut être pris en considération pour autant que les traitements princeps du trouble hyperkinétique (suivi psychothérapeutique et/ou pharmacothérapie)
-ont été mis en place auparavant et qu'il reste une indication, dans la description clinique, à une prise en charge en psychomotricité.
+Le diagnostic F 90 peut être pris en considération pour autant que les traitements princeps du trouble hyperkinétique (suivi psychothérapeutique et/ou
+pharmacothérapie) ont été mis en place auparavant et qu'il reste une indication, dans la description clinique, à une prise en charge en psychomotricité.
 
 G 10 :
 
@@ -1082,8 +1084,7 @@ G 13 :
 
 Affections dégénératives systémiques affectant principalement le système nerveux central
 
-G 20 à
-26 :
+G 20 à 26 :
 
 Syndromes extrapyramidaux et trouble de la motricité
 
@@ -1091,8 +1092,7 @@ G 40 :
 
 Epilepsie
 
-G 80 à
-G 83 :
+G 80 à G 83 :
 
 Paralysie cérébrale et autres syndromes paralytiques
 
@@ -1104,9 +1104,10 @@ G 93.0 :
 
 Kyste arachnoïdien
 
-Q 01 à Q
-07 :
+Q 01 à Q 07 :
+
 Malformations congénitales du système nerveux
+
 Ces diagnostics CIM-10 peuvent être reliés aux codes OIC suivants :
 C 71
 
@@ -1114,39 +1115,44 @@ C 71
 OIC
 384 : Médulloblastome, épendymome, gliome
 
-F 06 à →
-F 09 OIC
+F 06 à F 09
+
+→
+OIC
 404 : Troubles cérébraux congénitaux
+
 F 84
 
 →
 OIC
 401 : Psychose primaire et autisme infantile
 
-G 10 /
-G 11 /
-G 12 /
-G 13 /
-G 90.1 →
-/
+G 10 / G 11 / G 12 →
+/ G 13 / G 90.1 /
 OIC
-F 84.2 383 : Affections hérédo-dégénératives du SNC
+F 84.2
+383 : Affections hérédo-dégénératives du SNC
+G 80 à G 83
 
-G 80 à →
-G 83 OIC
+→
+OIC
 390 : Paralysies cérébrales congénitales
+
 →
 OIC
 397 : Paralysies et parésies congénitales
-G 93.0
-/ Q 01
-/ Q 05 →
-/ Q 06 OIC
-(2/4/9) 381 :
+G 93.0 / Q 01 /
+Q 05 / Q 06
+(2/4/9)
+
+→
+OIC
+381 :
 Malformation du système nerveux et de ses enveloppes
 →
 OIC
 386 : Hydrocéphalie congénitale
+
 Commentaire :
 Afin de faciliter la transition de la codification OIC à la codification obligatoire CIM, les codes OIC peuvent être utilisés conjointement aux codes CIM jusqu'au 30.12.2013.
 
@@ -1154,21 +1160,23 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 C 1 12.01
 
 R sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés
 
-Date d'adoption
+21.09.2011 29.09.2011
 
-Entrée en vigueur
+1. n. : (d. : 40/2-5 >> 40/3-6) 40/2; n.t. : 24/5
+2. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de l'enfance
+et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
 
-21.09.2011
-
-29.09.2011
-
-09.11.2011
-
-17.11.2011
+09.11.2011 17.11.2011
+24.04.2013 01.05.2013
 
 Modifications :
-1. n. : (d. : 40/2-5 >> 40/3-6) 40/2; n.t. : 24/5
