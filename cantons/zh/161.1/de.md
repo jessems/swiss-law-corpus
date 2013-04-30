@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/123711/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/123714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ c. weitere Personen mit politischem Wohnsitz in der Gemeinde, die
 gemäss dem Recht der anerkannten kirchlichen Körperschaften
 stimm- und wahlberechtigt sind.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 1
 
@@ -132,7 +132,7 @@ Stimmabgabe
 den Bestimmungen dieser Verordnung abgewichen werden.
 2 Der Regierungsrat regelt das Erforderliche.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 3
 
@@ -223,7 +223,7 @@ gemäss § 15 Abs. 3 GPR täglich im Urnenrapport fest, wie viele Stimmrechtsaus
 2 Die Stimmrechtsausweise werden sicher verwahrt und zusammen
 mit dem Urnenrapport dem Wahlbüro übergeben.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 5
 
@@ -351,7 +351,7 @@ a. die Vorgeschlagenen wahlfähig sind und die Angaben gemäss § 24
 Abs. 1 lit. a, b, d und e mit jenen im Stimmregister übereinstimmen,
 b. die Unterzeichnenden stimmberechtigt sind.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 7
 
@@ -442,7 +442,7 @@ Wahl- oder Abstimmungstag einen neuen Stimmrechtsausweis zu.
 2 Der Stimmrechtsausweis enthält folgende Angaben:
 a. Name, Vorname, Geschlecht, Geburtsjahr, Adresse,
 b. Stimmkreis,
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 9
 
@@ -522,7 +522,7 @@ es in die Urne.
 unterschriebenen Stimmrechtsausweise sowie der in die Urne gelegten
 Antwortkuverts fest.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 11
 
@@ -626,7 +626,7 @@ a. die Zahl der Stimmberechtigten; Auslandschweizerinnen und
 Auslandschweizer werden separat ausgewiesen,
 12
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 13
 
@@ -705,7 +705,7 @@ Mehrs.
 § 47 dieser Verordnung und die Ergebnisse der Wahl oder Abstimmung (§ 80 GPR) in einem einzigen Protokoll festgehalten werden.
 2 Es gelten die Formvorschriften von § 74 Abs. 2 GPR.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 15
 
@@ -803,7 +803,7 @@ d. die Namen der gewählten Mitglieder des Kantonsrates.
 10. Weitere Wahlen
 § 59.14
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 17
 
@@ -895,7 +895,7 @@ tion teilt der Staatskanzlei mit, welche Form die Initiative aufweist
 (Art. 25 Abs. 1 KV2).
 2 Die Direktion der Justiz und des Innern teilt der Staatskanzlei die
 Einreichung der Unterschriftenlisten für eine Volksinitiative mit.
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 19
 
@@ -932,12 +932,10 @@ Kanton stimmberechtigt ist.
 2 Für die Begründung von Einzel- und Behördeninitiativen im Kantonsrat gilt § 138 b GPR sinngemäss.12
 
 IV. Teil: Kantonales Referendum
-§ 68.12 1 Für Volksreferenden gelten die §§ 64 und 65 sinngemäss.
+§ 68.16 1 Für Volksreferenden gelten die §§ 64 und 65 sinngemäss.
 2 Ist gegen eine Vorlage das Kantonsratsreferendum zustande gekommen oder ist die Referendumsfrist unbenützt abgelaufen, teilt dies
 die Geschäftsleitung des Kantonsrates der Direktion mit.
-3 Wird ein Referendum mit Gegenvorschlag von Stimmberechtigten eingereicht, teilt dies die Direktion der Justiz und des Innern sowohl der Staatskanzlei als auch der zuständigen Direktion mit. § 65 c
-Abs. 3 gilt sinngemäss.
-4 Referenden mit oder ohne Gegenvorschlag können nicht zurückgezogen werden.
+3 Referenden können nicht zurückgezogen werden.
 
 20
 
@@ -980,8 +978,10 @@ In Kraft seit 1. Januar 2010.
 In Kraft seit 1. Januar 2011.
 15 Fassung gemäss RRB vom 7. November 2012 (OS 67, 598; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
+16 Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In
+Kraft seit 1. Mai 2013.
 2
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 21
