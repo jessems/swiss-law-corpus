@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs mobilières (Loi sur les bourses, LBVM)"
 short: "LBVM"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20130101-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur les bourses et le commerce des valeurs mobilières
 954.1
 
 (Loi sur les bourses, LBVM)
-du 24 mars 1995 (Etat le 1er janvier 2013)
+du 24 mars 1995 (Etat le 1er mai 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 31bis, 31quater, 64 et 64bis de la constitution1,
-vu le message du Conseil fédéral du 24 février 19932,
+vu les art. 95, al. 1, 98, al. 1, et 122 de la Constitution1,2
+vu le message du Conseil fédéral du 24 février 19933,
 arrête:
 
 Section 1
@@ -44,7 +44,7 @@ a.
 valeurs mobilières: les papiers-valeurs standardisés, susceptibles d’être diffusés en grand nombre sur le marché, les droits ayant la même fonction
 (droits-valeurs) et les dérivés;
 
-b.3 bourse: toute organisation de commerce de valeurs mobilières qui vise
+b.4 bourse: toute organisation de commerce de valeurs mobilières qui vise
 l’échange simultané d’offres entre plusieurs négociants ainsi que la conclusion d’opérations; sont également considérés comme bourses les systèmes de
 négoce visant à l’échange d’électricité;
 c.
@@ -55,15 +55,16 @@ d.
 
 négociant en valeurs mobilières (négociant): toute personne physique ou morale ou société de personnes qui, pour son compte, en vue d’une revente à
 court terme, ou pour le compte de tiers, achète et vend à titre professionnel
-des valeurs mobilières sur le marché secondaire, qui les offre au public sur le
-marché primaire ou qui crée elle-même et offre au public des dérivés;
 
 RO 1997 68
 1
-[RS 1 3; RO 1980 380, 1996 2502]
+RS 101
 2
-FF 1993 I 1269
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
 3
+FF 1993 I 1269
+4
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 23 mars 2007 sur
 l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2008 (RO 2007 3425;
 FF 2005 1493).
@@ -74,13 +75,20 @@ FF 2005 1493).
 
 Bourses et commerce des valeurs mobilières
 
+des valeurs mobilières sur le marché secondaire, qui les offre au public sur le
+marché primaire ou qui crée elle-même et offre au public des dérivés;
 e.
 
 offre publique d’acquisition: toute offre d’achat ou d’échange présentée publiquement aux détenteurs d’actions, de bons de participation, de bons de
 jouissance ou d’autres titres de participation (titres) de sociétés suisses dont
-une partie au moins des titres sont cotés auprès d’une bourse en Suisse.
+une partie au moins des titres sont cotés auprès d’une bourse en Suisse;
 
-Art. 2a4
+f.5
+
+information d’initié: information confidentielle dont la divulgation est susceptible d’influencer notablement le cours de valeurs mobilières admises au
+négoce d’une bourse ou d’une organisation analogue à une bourse en Suisse.
+
+Art. 2a6
 
 Négoce d’électricité en bourse
 
@@ -90,7 +98,7 @@ tricité en bourse.
 2 Il
 
 peut autoriser l’Autorité fédérale de surveillance des marchés financiers
-(FINMA)5 à édicter, d’entente avec la Commission de l’électricité, des dispositions
+(FINMA)7 à édicter, d’entente avec la Commission de l’électricité, des dispositions
 dans des domaines de portée restreinte, notamment dans des domaines techniques.
 
 Section 2
@@ -101,7 +109,7 @@ Art. 3
 
 Autorisation
 
-1 Quiconque veut exploiter une bourse doit obtenir une autorisation de la FINMA.6
+1 Quiconque veut exploiter une bourse doit obtenir une autorisation de la FINMA.8
 2 L’autorisation est délivrée lorsque:
 
 a.
@@ -120,20 +128,17 @@ fixer.
 3 Le Conseil fédéral règle les conditions d’octroi de l’autorisation aux bourses étran-
 
 gères qui veulent opérer en Suisse mais n’ont pas de siège en Suisse.
-4 Si le but de la loi le justifie, le Conseil fédéral peut soumettre, intégralement ou
 
-partiellement, les organisations analogues à des bourses aux dispositions de la présente loi ou renoncer à le faire pour certaines bourses ou organisations analogues.
-5 En cas de modification ultérieure des conditions d’octroi, la poursuite de l’exploi-
-
-tation doit être soumise à l’approbation de la FINMA.
-
-4
 5
-
 6
+7
+
+8
 
 2
 
+Introduite par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 1103; FF 2011 6329).
 Introduit par le ch. 4 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2008 (RO 2007 3425; FF 2005 1493).
 Nouvelle expression selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la
@@ -145,9 +150,15 @@ FF 2006 2741).
 
 Loi sur les bourses
 
-Art. 4
-
 954.1
+
+4 Si le but de la loi le justifie, le Conseil fédéral peut soumettre, intégralement ou
+
+partiellement, les organisations analogues à des bourses aux dispositions de la présente loi ou renoncer à le faire pour certaines bourses ou organisations analogues.
+5 En cas de modification ultérieure des conditions d’octroi, la poursuite de l’exploi-
+
+tation doit être soumise à l’approbation de la FINMA.
+Art. 4
 
 Autorégulation
 
@@ -194,11 +205,6 @@ Admission des valeurs mobilières
 1 La bourse édicte un règlement fixant les conditions d’admission des valeurs mobi-
 
 lières au négoce.
-2 Le règlement comprend des prescriptions sur la négociabilité des valeurs mobiliè-
-
-res et les informations à fournir aux investisseurs pour leur permettre d’apprécier les
-caractéristiques des valeurs mobilières et la qualité de l’émetteur.
-3 Il prend en compte les standards internationaux reconnus.
 
 3
 
@@ -206,9 +212,14 @@ caractéristiques des valeurs mobilières et la qualité de l’émetteur.
 
 Bourses et commerce des valeurs mobilières
 
+2 Le règlement comprend des prescriptions sur la négociabilité des valeurs mobiliè-
+
+res et les informations à fournir aux investisseurs pour leur permettre d’apprécier les
+caractéristiques des valeurs mobilières et la qualité de l’émetteur.
+3 Il prend en compte les standards internationaux reconnus.
 3bis Il subordonne l’admission au négoce de titres de participation et d’emprunt par
 obligations à la condition que les art. 7 et 8 de la loi du 16 décembre 2005 sur la
-surveillance de la révision7 sont respectés.8
+surveillance de la révision9 sont respectés.10
 4 La bourse admet au négoce les valeurs mobilières remplissant les conditions fixées
 
 par le règlement.
@@ -262,13 +273,8 @@ présentent toutes garanties d’une activité irréprochable.
 3 Le Conseil fédéral fixe les exigences minimales pour l’octroi de l’autorisation. Il
 
 détermine notamment le montant du capital minimum requis pour les personnes
-morales et la garantie exigée pour les personnes physiques et les sociétés de personnes.
-4 Il fixe les conditions d’octroi de l’autorisation d’exercer en Suisse l’activité de
-
-négociant sans siège ni succursale en Suisse.
-
-7
-8
+9
+10
 
 4
 
@@ -280,10 +286,14 @@ Loi sur les bourses
 
 954.1
 
+morales et la garantie exigée pour les personnes physiques et les sociétés de personnes.
+4 Il fixe les conditions d’octroi de l’autorisation d’exercer en Suisse l’activité de
+
+négociant sans siège ni succursale en Suisse.
 5 Lorsqu’un négociant fait partie d’un groupe financier ou d’un conglomérat finan-
 
 cier, les conditions d’autorisation de la loi fédérale du 8 novembre 1934 sur les
-banques et les caisses d’épargne (loi sur les banques)9 en matière de groupes financiers et de conglomérats financiers s’appliquent par analogie.10
+banques et les caisses d’épargne (loi sur les banques)11 en matière de groupes financiers et de conglomérats financiers s’appliquent par analogie.12
 6 En cas de modification ultérieure des conditions d’octroi, la poursuite de l’activité
 
 de négociant doit être soumise à l’approbation de la FINMA.
@@ -292,14 +302,14 @@ de négociant doit être soumise à l’approbation de la FINMA.
 titulaires d’une autorisation de la FINMA attestant leur qualité de négociants en
 valeurs mobilières peuvent faire figurer l’expression de «négociant en valeurs mobilières» dans leur raison sociale ou dans la désignation de leur but social ou s’en
 servir à des fins publicitaires.
-Art. 10bis 11
+Art. 10bis 13
 
 Systèmes de paiement et systèmes de règlement des opérations
 sur titres
 
 1 La FINMA peut soumettre à la présente loi les exploitants des systèmes visés à
 
-l’art. 19 de la loi du 3 octobre 2003 sur la Banque nationale12 et leur délivrer une
+l’art. 19 de la loi du 3 octobre 2003 sur la Banque nationale14 et leur délivrer une
 autorisation d’agir en tant que négociants en valeurs mobilières.
 2 Elle ne délivre une autorisation d’agir en tant que négociant en valeurs mobilières
 
@@ -316,6 +326,11 @@ Règles de conduite
 
 1 Le négociant a envers ses clients:
 
+11
+12
+13
+14
+
 a.
 
 un devoir d’information; il les informe en particulier sur les risques liés à un
@@ -324,19 +339,6 @@ type de transactions donné;
 b.
 
 un devoir de diligence; il assure en particulier la meilleure exécution possible de leurs ordres et veille à ce qu’ils puissent la reconstituer;
-
-c.
-
-un devoir de loyauté; il veille en particulier à ce qu’ils ne soient pas lésés en
-raison d’éventuels conflits d’intérêts.
-
-2 Dans l’accomplissement de ces devoirs, il sera tenu compte de l’expérience des
-
-clients et de l’état de leurs connaissances dans les domaines concernés.
-9
-10
-11
-12
 
 RS 952.0
 Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
@@ -348,13 +350,22 @@ RS 951.11
 5
 
 954.1
-Art. 11a13
 
 Bourses et commerce des valeurs mobilières
 
+c.
+
+un devoir de loyauté; il veille en particulier à ce qu’ils ne soient pas lésés en
+raison d’éventuels conflits d’intérêts.
+
+2 Dans l’accomplissement de ces devoirs, il sera tenu compte de l’expérience des
+
+clients et de l’état de leurs connaissances dans les domaines concernés.
+Art. 11a15
+
 Contrats de nantissement
 
-L’art. 1714 de la loi sur les banques15 est applicable par analogie.
+L’art. 1716 de la loi sur les banques17 est applicable par analogie.
 Art. 12
 
 Fonds propres
@@ -373,11 +384,11 @@ Répartition des risques
 
 pres supplémentaires nécessaires à la couverture des risques et détermine dans quelle
 mesure ceux-là sont applicables aux banques.
-Art. 1416
+Art. 1418
 
 Consolidation
 
-Les dispositions de la loi sur les banques17 en matière de groupes financiers et de
+Les dispositions de la loi sur les banques19 en matière de groupes financiers et de
 conglomérats financiers s’appliquent par analogie.
 Art. 15
 
@@ -393,17 +404,13 @@ chés.
 3 La FINMA détermine le genre de ces informations, leur destinataire et leur mode
 
 de communication.
-4 Si le but de la loi l’exige, le Conseil fédéral peut soumettre à l’obligation de com-
 
-muniquer des informations selon l’al. 2 les personnes et les sociétés qui achètent et
-vendent des valeurs mobilières à titre professionnel sans le concours d’un négociant.
-
-13
-
-14
 15
+
 16
 17
+18
+19
 
 6
 
@@ -421,25 +428,29 @@ Loi sur les bourses
 
 954.1
 
-Les sociétés doivent charger une société d’audit18 autorisée de contrôler le respect
+4 Si le but de la loi l’exige, le Conseil fédéral peut soumettre à l’obligation de com-
+
+muniquer des informations selon l’al. 2 les personnes et les sociétés qui achètent et
+vendent des valeurs mobilières à titre professionnel sans le concours d’un négociant.
+Les sociétés doivent charger une société d’audit20 autorisée de contrôler le respect
 de cette obligation et sont tenues d’informer la FINMA.
-Art. 1619
+Art. 1621
 
 Etablissement et présentation des comptes
 
-1 Les dispositions de la loi du 8 novembre 1934 sur les banques20 relatives à l’éta-
+1 Les dispositions de la loi du 8 novembre 1934 sur les banques22 relatives à l’éta-
 
 blissement et à la présentation des comptes des banques s’appliquent par analogie au
 négociant.
 2 Le Conseil fédéral peut déroger à l’al. 1 si les particularités du commerce des
 
 valeurs mobilières le justifient.
-Art. 1721
+Art. 1723
 
 Audit
 
-Les art. 18 et 23 de la loi sur les banques22 sont applicables par analogie.
-Art. 18 et 1923
+Les art. 18 et 23 de la loi sur les banques24 sont applicables par analogie.
+Art. 18 et 1925
 
 Section 4
 
@@ -449,28 +460,24 @@ Art. 20
 
 Obligation de déclarer
 
-1 Quiconque directement, indirectement ou de concert avec des tiers, acquiert ou
+1 Quiconque, directement, indirectement ou de concert avec des tiers, acquiert ou
 
 aliène pour son propre compte des titres ou des droits concernant l’acquisition ou
 l’aliénation de titres d’une société ayant son siège en Suisse et dont au moins une
-partie des titres sont cotés en Suisse, et dont la participation, à la suite de cette
-opération, atteint, dépasse ou descend en dessous des seuils de 3, 5, 10, 15, 20, 25,
-33⅓, 50 ou 66⅔ % des droits de vote, qu’il soit habilité à en faire usage ou non, doit
-le déclarer à la société et aux bourses où les titres sont cotés.24
-2 La conversion de bons de participation ou de bons de jouissance en actions et
-
-l’exercice des droits d’échange ou d’acquisition sont assimilés à une acquisition.
-L’exercice des droits d’aliénation est assimilé à une aliénation.25
-18
-
-19
+partie des titres sont cotés en Suisse ou d’une société ayant son siège à l’étranger
+dont au moins une partie des titres sont cotés en Suisse à titre principal, et dont la
+participation, à la suite de cette opération, atteint ou franchit, vers le haut ou vers le
+bas, les seuils de 3, 5, 10, 15, 20, 25, 33⅓, 50 ou 66⅔ % des droits de vote, exerçables ou non, doit le déclarer à la société et aux bourses auprès desquelles les titres
+sont cotés.26
 20
-21
 
+21
 22
 23
+
 24
 25
+26
 
 Nouvelle expression selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la
 surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207
@@ -484,10 +491,8 @@ marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 
 RS 952.0
 Abrogés par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5291; FF 2006 2741).
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5291; FF 2006 2741).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
 
 7
 
@@ -495,10 +500,14 @@ Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1e
 
 Bourses et commerce des valeurs mobilières
 
+2 La conversion de bons de participation ou de bons de jouissance en actions et
+
+l’exercice des droits d’échange ou d’acquisition sont assimilés à une acquisition.
+L’exercice des droits d’aliénation est assimilé à une aliénation.27
 2bis Par acquisition indirecte, on entend notamment les opérations portant sur des
 
 instruments financiers qui offrent la possibilité économique d’acquérir des titres en
-vue d’une offre publique d’acquisition.26
+vue d’une offre publique d’acquisition.28
 3 Les groupes organisés sur la base d’une convention ou d’une autre manière sont
 
 soumis à l’obligation de déclarer, en tant que groupe, conformément à l’al. 1 et
@@ -522,20 +531,14 @@ les représentants du groupe.
 4 Si la société ou les bourses ont des raisons de penser qu’un actionnaire n’a pas res-
 
 pecté son obligation de déclarer, elles en informent la FINMA.
-4bis Sur demande de la FINMA, de la société ou de l’un de ses actionnaires, le juge
-
-peut ordonner la suspension pour cinq ans au plus du droit de vote d’une personne
-ayant acquis ou aliéné des titres en violation de l’obligation de déclarer. Si une
-personne a acquis ces titres en violation de l’obligation de déclarer, en vue de procéder à une offre publique d’acquisition (section 5), la commission (art. 23), la société
-visée ou l’un de ses actionnaires peut demander au juge d’ordonner la suspension de
-son droit de vote.27
+4bis …29
 5 La FINMA édicte les dispositions relatives à l’étendue de l’obligation de déclarer,
 
 au traitement des droits d’acquisition et d’aliénation, au calcul des droits de vote, au
 délai de déclaration et au délai imparti aux sociétés pour publier les modifications de
 l’actionnariat au sens de l’al. 1. La commission est habilitée à présenter des propositions. En s’appuyant sur des standards internationaux, la FINMA peut prévoir que
 les banques et les négociants en valeurs mobilières puissent déroger à l’obligation de
-déclarer et de publier.28
+déclarer et de publier.30
 6 Quiconque entend acquérir des valeurs mobilières peut demander à la FINMA de
 
 statuer sur son obligation de déclarer.
@@ -545,16 +548,21 @@ Devoir d’information de la société
 
 La société doit publier les informations reçues relatives aux modifications du pourcentage des droits de vote.
 
-26
 27
 28
+29
+
+30
 
 8
 
-Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er déc. 2007
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 5291; FF 2006 2741).
 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 5291; FF 2006 2741).
+Introduit par le ch. I de la LF du 22 juin 2007 (RO 2007 5291; FF 2006 2741). Abrogé par
+le ch. I de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103;
+FF 2011 6329).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 5291; FF 2006 2741).
 
@@ -570,10 +578,31 @@ Champ d’application
 
 954.1
 
-1 Les dispositions de la section 5 (art. 22 à 33) et les art. 52 et 53 s’appliquent aux
+1 Les dispositions de la présente section et les art. 52 et 53 s’appliquent aux offres
 
-offres publiques d’acquisition portant sur les titres de sociétés suisses dont au moins
-une partie des titres sont cotés en Suisse (sociétés visées).
+publiques d’acquisition portant sur les titres de sociétés (sociétés visées):
+a.
+
+ayant leur siège en Suisse et dont au moins une partie des titres sont cotés en
+Suisse;
+
+b.
+
+ayant leur siège à l’étranger et dont au moins une partie des titres de participation sont cotés à titre principal en Suisse.31
+
+1bis Dans la mesure où le droit suisse et le droit étranger s’appliquent simultanément
+à une offre publique d’acquisition, il est possible de ne pas appliquer les dispositions
+du droit suisse si les conditions suivantes sont remplies:
+
+a.
+
+le droit suisse entre en conflit avec le droit étranger;
+
+b.
+
+le droit étranger garantit une protection des investisseurs équivalente à celle
+qui est offerte par le droit suisse.32
+
 2 Avant que leurs titres ne soient cotés en bourse selon les conditions prévues à
 
 l’al. 1, les sociétés peuvent prévoir dans leurs statuts qu’un offrant n’est pas tenu de
@@ -581,7 +610,7 @@ présenter une offre publique d’acquisition conformément aux art. 32 et 52.
 3 Une société peut prévoir en tout temps dans ses statuts une disposition correspon-
 
 dant à l’al. 2, pour autant qu’il n’en résulte pas pour les actionnaires un préjudice au
-sens de l’art. 706 du code des obligations29.
+sens de l’art. 706 du code des obligations33.
 Art. 23
 
 Commission des offres publiques d’acquisition
@@ -596,10 +625,32 @@ FINMA.
 être soumises à l’approbation de la FINMA.
 3 La commission veille au respect des dispositions applicables aux offres publiques
 
-d’acquisition (OPA).30
-4 Elle fait rapport sur son activité une fois par année à la FINMA.31
+d’acquisition (OPA).34
+4 Elle fait rapport sur son activité une fois par année à la FINMA.35
+
+31
+32
+33
+34
+
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 1103; FF 2011 6329).
+RS 220
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+
+9
+
+954.1
+
+Bourses et commerce des valeurs mobilières
+
 5 Les bourses supportent les frais de la commission. Celle-ci peut percevoir des
-émoluments auprès des offrants et des sociétés visées.
+émoluments auprès des offrants, des sociétés visées et des actionnaires ayant qualité
+de partie à la procédure.36
 
 Art. 24
 
@@ -614,26 +665,6 @@ rie.
 3 Les obligations de l’offrant s’étendent à toute personne agissant de concert avec
 
 lui.
-
-29
-30
-
-31
-
-RS 220
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-
-9
-
-954.1
-
-Bourses et commerce des valeurs mobilières
-
 Art. 25
 
 Contrôle de l’offre
@@ -663,6 +694,13 @@ Art. 28
 Dispositions additionnelles
 
 La commission édicte des dispositions additionnelles sur:
+
+35
+
+36
+
+10
+
 a.
 
 l’annonce d’une offre avant sa publication;
@@ -680,6 +718,16 @@ d.
 
 le contrôle de l’offre par une société d’audit ou un négociant;
 
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
+
+Loi sur les bourses
+
+954.1
+
 e.
 
 le délai de l’offre et sa prolongation, les conditions de sa révocation et de sa
@@ -689,7 +737,7 @@ f.
 
 l’action de concert avec des tiers;
 
-g.32 sa procédure.
+g.37 sa procédure.
 Art. 29
 
 Obligations de la société visée
@@ -699,19 +747,6 @@ Obligations de la société visée
 taires de titres un rapport dans lequel il prend position sur l’offre. Les informations
 données par la société visée doivent être exactes et complètes. Le rapport doit être
 publié.
-
-32
-
-10
-
-Introduite par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-
-Loi sur les bourses
-
-954.1
-
 2 De la publication de l’offre à celle de son résultat, le conseil d’administration de la
 
 société visée ne peut prendre de décisions sur des actes juridiques qui auraient pour
@@ -739,11 +774,28 @@ Obligation de déclarer
 tiers, détient une participation d’au moins 3 % des droits de vote, pouvant être
 exercés ou non, de la société visée, ou, le cas échéant, d’une autre société dont les
 titres sont offerts en échange doit déclarer à la commission et aux bourses où les
-titres sont cotés, dès la publication de l’offre et jusqu’à son expiration, toute acquisition ou vente de titres de cette société.33
+titres sont cotés, dès la publication de l’offre et jusqu’à son expiration, toute acquisition ou vente de titres de cette société.38
 2 Les groupes organisés sur la base d’une convention ou d’une autre manière sont
 
 soumis à l’obligation de déclarer conformément à l’al. 1 uniquement en tant que
 groupe.
+
+37
+
+38
+
+Introduite par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 5291; FF 2006 2741).
+
+11
+
+954.1
+
+Bourses et commerce des valeurs mobilières
+
 3 La commission peut soumettre à la même obligation quiconque qui, dès la publication de l’offre et jusqu’à son expiration, acquiert ou vend, directement, indirectement ou de concert avec des tiers, un certain pourcentage de titres de la société
 visée, ou d’une autre société dont les actions sont offertes en échange.
 4 Si la société ou les bourses ont des raisons de penser qu’un propriétaire de titres
@@ -760,23 +812,11 @@ Obligation de présenter une offre
 
 titres qui, ajoutés à ceux qu’il détient, lui permettent de dépasser le seuil de 33 1/3 %
 des droits de vote de la société visée, qu’il soit habilité à en faire usage ou non, doit
-
-33
-
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5291; FF 2006 2741).
-
-11
-
-954.1
-
-Bourses et commerce des valeurs mobilières
-
 présenter une offre portant sur tous les titres cotés de cette société. Les sociétés
 visées peuvent relever dans leurs statuts le seuil jusqu’à 49 % des droits de vote.
 2 La commission peut, dans des cas justifiés, accorder une dérogation à l’obligation
 
-de présenter une offre, notamment:34
+de présenter une offre, notamment:39
 a.
 
 lorsque les droits de vote sont transférés au sein d’un groupe organisé sur la
@@ -805,20 +845,54 @@ lorsque les titres sont acquis à des fins d’assainissement.
 
 acquis par donation, succession, partage successoral, en vertu du régime matrimonial
 ou dans une procédure d’exécution forcée.
-4 Le prix offert doit être au moins égal au cours de bourse et ne doit pas être infé-
+4 Le prix offert doit être au moins égal au plus élevé des montants suivants:
 
-rieur de plus de 25 % au prix le plus élevé payé par l’offrant pour des titres de la
-société visée dans les douze derniers mois.
+a.
+
+le cours de bourse;
+
+b.
+
+le prix le plus élevé payé par l’offrant pour des titres de la société visée dans
+les douze derniers mois.40
+
 5 Si la société a émis plusieurs catégories de titres, le rapport entre les prix offerts
 
 pour ces différentes catégories doit être raisonnable.
+
+39
+
+40
+
+12
+
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
+
+Loi sur les bourses
+
+954.1
+
 6 La FINMA édicte des dispositions sur l’obligation de présenter une offre. La
 
 commission est habilitée à présenter des propositions.
-7 A la demande de la commission, de la société visée ou de l’un de ses actionnaires,
+7 Lorsque des indices suffisants laissent supposer qu’une personne ne respecte pas
 
-le juge peut suspendre l’exercice du droit de vote de quiconque ne respecte pas
-l’obligation de présenter une offre.35
+son obligation de présenter une offre, la commission peut prendre les mesures suivantes jusqu’à ce que la situation ait été clarifiée et, le cas échéant, jusqu’à ce que la
+personne ait remplit son obligation:
+a.
+
+suspendre son droit de vote et les droits qui en découlent;
+
+b.
+
+lui interdire d’acquérir directement, indirectement ou de concert avec des
+tiers, des titres ou des droits concernant l’acquisition ou l’aliénation de titres
+de la société visée.41
+
 Art. 33
 
 Annulation des titres restants
@@ -832,25 +906,7 @@ autres actionnaires peuvent participer à la procédure.
 
 montant de l’offre ou exécution de l’offre d’échange, en faveur des propriétaires des
 titres annulés.
-
-34
-
-35
-
-12
-
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-
-Loi sur les bourses
-
-Art. 33a36
-
-954.1
+Art. 33a42
 
 Tâches de la commission
 
@@ -873,11 +929,26 @@ et à la suppression des irrégularités.
 
 des infractions à la présente loi ont été commis, elle en informe les autorités de
 poursuite pénale compétentes.
-Art. 33b37
+
+41
+42
+
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
+Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+
+13
+
+954.1
+
+Bourses et commerce des valeurs mobilières
+
+Art. 33b43
 
 Procédure devant la commission
 
-1 La loi fédérale du 20 décembre 1968 sur la procédure administrative38 s’appliquent
+1 La loi fédérale du 20 décembre 1968 sur la procédure administrative44 s’appliquent
 
 à la procédure devant la commission, sous réserve des exceptions ci-après.
 2 Ont qualité de parties à la procédure en matière d’OPA:
@@ -894,10 +965,10 @@ c.
 
 la société visée.
 
-3 Les actionnaires détenant au minimum 2 % des droits de vote, exerçables ou non,
+3 Les actionnaires détenant au moins 3 % des droits de vote, exerçables ou non, de la
 
-de la société visée ont également qualité de partie à la procédure s’ils la requièrent
-devant la commission.
+société visée ont également qualité de partie à la procédure s’ils le requièrent devant
+la commission.45
 4 Les dispositions légales concernant les féries ne s’appliquent pas aux procédures
 
 en matière d’OPA devant la commission.
@@ -905,25 +976,7 @@ en matière d’OPA devant la commission.
 
 autorisé dans la correspondance avec la commission et reconnu en ce qui concerne le
 respect des délais.
-
-36
-
-37
-38
-
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-RS 172.021
-
-13
-
-954.1
-Art. 33c39
-
-Bourses et commerce des valeurs mobilières
+Art. 33c46
 
 Procédure de recours devant la FINMA
 
@@ -935,26 +988,145 @@ FINMA dans un délai de cinq jours de bourse.
 2 Le recours auprès de la FINMA se fait par écrit et doit être motivé. La commission
 
 transmet alors ses dossiers à la FINMA.
-3 L’art. 33b s’applique à la procédure de recours devant la FINMA.
+3 L’art. 33b, al. 1, 4 et 5, s’applique à la procédure de recours devant la FINMA.47
 
-Art. 33d40
+Art. 33d48
 
 Procédure de recours devant le Tribunal administratif fédéral
 
 1 Les décisions de la FINMA en matière d’OPA peuvent faire l’objet d’un recours
 
 devant le Tribunal administratif fédéral conformément à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral41.
+Tribunal administratif fédéral49.
 2 Le recours doit être déposé dans les dix jours qui suivent la notification de la
 
 décision. Il n’a pas d’effet suspensif.
+43
+44
+45
+46
+
+47
+48
+
+49
+
+14
+
+Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
+Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
+Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+RS 173.32
+
+Loi sur les bourses
+
+954.1
+
+3 Les dispositions légales concernant les féries ne s’appliquent pas aux procédures
+
+en matière d’OPA devant le Tribunal administratif fédéral.50
+
+Section 5a51 Comportements interdits par le droit de la surveillance
+Art. 33e
+
+Exploitation d’informations d’initiés
+
+1 Agit de manière illicite toute personne qui, détenant une information dont elle sait
+
+ou doit savoir qu’il s’agit d’une information d’initié:
+a.
+
+l’exploite pour acquérir ou aliéner des valeurs mobilières admises au négoce
+d’une bourse ou d’une organisation analogue à une bourse en Suisse, ou
+pour utiliser des instruments dérivés relatifs à ces valeurs;
+
+b.
+
+la divulgue à un tiers;
+
+c.
+
+l’exploite pour recommander à un tiers l’achat ou la vente de valeurs mobilières admises au négoce d’une bourse ou d’une organisation analogue à une
+bourse en Suisse ou l’utilisation d’instruments dérivés relatifs à ces valeurs.
+
+2 Le Conseil fédéral édicte des dispositions concernant l’utilisation licite d’informa-
+
+tions d’initiés, notamment en rapport avec les éléments suivants:
+a.
+
+les opérations sur titres destinées à préparer une offre publique d’acquisition;
+
+b.
+
+le statut juridique particulier du destinataire de l’information.
+
+Art. 33f
+
+Manipulation du marché
+
+1 Agit de manière illicite toute personne qui:
+
+a.
+
+diffuse publiquement des informations dont elle sait ou doit savoir qu’elles
+donnent des signaux inadéquats ou trompeurs sur l’offre, la demande ou le
+cours de valeurs mobilières admises au négoce d’une bourse ou d’une organisation analogue à une bourse en Suisse;
+
+b.
+
+exécute des opérations ou des ordres d’achat ou de vente dont elle sait ou
+doit savoir qu’ils donnent des signaux inadéquats ou trompeurs sur l’offre, la
+demande ou le cours de valeurs mobilières admises au négoce d’une bourse
+ou d’une organisation analogue à une bourse en Suisse.
+
+2 Le Conseil fédéral édicte des dispositions concernant les comportements licites,
+
+notamment en rapport avec les éléments suivants:
+
+50
+51
+
+a.
+
+les opérations sur titres destinées à soutenir les cours et stabiliser les prix;
+
+b.
+
+les programmes de rachat de valeurs mobilières propres.
+
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 1103; FF 2011 6329).
+Introduite par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 1103; FF 2011 6329).
+
+15
+
+954.1
+
+Bourses et commerce des valeurs mobilières
 
 Section 6
 
-Surveillance42
+Surveillance52
 
-Art. 3443
-Art. 34bis 44
+Art. 3453
+
+Instruments de surveillance
+
+Les instruments de surveillance prévus aux art. 29, al. 1, 30, 32, 34, et 35 de la loi du
+22 juin 2007 sur la surveillance des marchés financiers54 sont applicables à toute
+personne qui viole les art. 20, 21, 33e ou 33f.
+Art. 34a55
 
 Coopération avec d’autres autorités de surveillance et
 avec la Banque nationale suisse
@@ -968,54 +1140,68 @@ s’acquitter de leurs tâches.
 règlement des opérations sur titres qui sont soumis à la présente loi, la FINMA
 collabore avec la Banque nationale. Elle coordonne ses activités avec celles de la
 Banque nationale et consulte celle-ci avant de rendre une décision.
+Art. 34b56
 
-39
+Suspension du droit de vote et interdiction d’achat
 
-40
+Lorsque des indices suffisants laissent supposer qu’une personne ne respecte pas son
+obligation de déclarer au sens de l’art. 20, la FINMA peut prendre les mesures
+suivantes jusqu’à ce que la situation ait été clarifiée et, le cas échéant, jusqu’à ce que
+la personne ait remplit son obligation:
+a.
 
-41
-42
+suspendre son droit de vote et les droits qui en découlent;
 
-43
-44
+b.
 
-14
+lui interdire d’acquérir directement, indirectement ou de concert avec des
+tiers, des titres ou des droits concernant l’acquisition ou l’aliénation de titres
+de la société concernée.
 
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-RS 173.32
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Abrogé par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-Introduit par le ch. II 6 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale,
-en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
-
-Loi sur les bourses
-
-Art. 3545
-
-954.1
+Art. 3557
 
 Obligation de renseigner
 
 Les personnes soumises à une obligation de déclarer en vertu de l’art. 31 ou qui
 peuvent avoir qualité de partie en vertu de l’art. 33b, al. 2 et 3, ont l’obligation de
+52
+
+53
+54
+55
+56
+57
+
+16
+
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
+RS 956.1
+Anciennement art. 34bis. Introduit par le ch. II 6 de l’annexe à la loi du 3 oct. 2003 sur la
+Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 1103; FF 2011 6329).
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+
+Loi sur les bourses
+
+954.1
+
 fournir à la FINMA tous les renseignements et documents nécessaires à l’exécution
 de sa tâche.
-Art. 35a46
+Art. 35a58
 
 Interdiction de pratiquer
 
 La FINMA peut interdire, provisoirement ou pour une durée indéterminée, de pratiquer le commerce des valeurs mobilières aux collaborateurs responsables d’un
 négociant qui ont violé gravement la présente loi, les dispositions d’exécution ou les
 règlements internes de l’entreprise.
-Art. 3647
+Art. 3659
 
 Conséquences du retrait de l’autorisation
 
@@ -1023,14 +1209,14 @@ En cas de retrait de leur autorisation d’exploitation par la FINMA, les person
 morales, les sociétés en nom collectif et les sociétés en commandite sont dissoutes et
 les raisons individuelles, radiées du registre du commerce. La FINMA désigne le
 liquidateur et surveille son activité. Elle peut renoncer à prononcer la dissolution des
-négociants qui sont également soumis à la loi sur les banques48, pour autant que
+négociants qui sont également soumis à la loi sur les banques60, pour autant que
 l’autorisation de pratiquer une activité bancaire ne doive pas également leur être
 retirée.
-Art. 36a49
+Art. 36a61
 
 Application des dispositions relatives à l’insolvabilité bancaire
 
-Les art. 25 à 37l de la loi sur les banques50 sont applicables par analogie.
+Les art. 25 à 37l de la loi sur les banques62 sont applicables par analogie.
 
 Section 7
 
@@ -1042,20 +1228,16 @@ Admission des bourses et des négociants étrangers
 
 L’autorisation peut être refusée à une bourse étrangère ou à une bourse dominée par
 des ressortissants étrangers si l’Etat où se trouve le siège de la bourse ou le domicile
+des personnes qui dominent la bourse ne garantit pas aux bourses suisses un véritable accès au marché ni les mêmes conditions de concurrence qu’aux bourses nationales. L’octroi d’autorisations à des négociants est soumis aux mêmes conditions.
 
-45
+58
+59
 
-46
-47
+60
+61
 
-48
-49
+62
 
-50
-
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
 Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
@@ -1066,14 +1248,13 @@ Introduit par le ch. II 2 de la LF du 3 oct. 2003 (RO 2004 2767; FF 2002 7476). 
 teneur selon le ch. 4 de l’annexe à la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
 RS 952.0
 
-15
+17
 
 954.1
 
 Bourses et commerce des valeurs mobilières
 
-des personnes qui dominent la bourse ne garantit pas aux bourses suisses un véritable accès au marché ni les mêmes conditions de concurrence qu’aux bourses nationales. L’octroi d’autorisations à des négociants est soumis aux mêmes conditions.
-Art. 3851
+Art. 3863
 
 Assistance administrative
 
@@ -1099,7 +1280,7 @@ les autorités requérantes sont liées par le secret de fonction ou le secret p
 l’information du public sur de telles procédures étant réservées.
 
 3 Lorsque les informations que doit transmettre la FINMA concernent des clients de
-négociants, la loi fédérale du 20 décembre 1968 sur la procédure administrative52 est
+négociants, la loi fédérale du 20 décembre 1968 sur la procédure administrative64 est
 applicable, sous réserve des al. 4 et 5.
 4 La procédure d’assistance administrative est menée avec diligence. La FINMA
 
@@ -1109,18 +1290,26 @@ l’objet d’une enquête est exclue.
 
 surveillance des marchés financiers peut, dans un délai de dix jours, faire l’objet
 d’un recours devant le Tribunal administratif fédéral. L’art. 22a de la loi du
-20 décembre 1968 sur la procédure administrative fédérale n’est pas applicable.53
+20 décembre 1968 sur la procédure administrative fédérale n’est pas applicable.65
 6 La FINMA peut autoriser, en accord avec l’Office fédéral de la justice, la retrans-
 
 mission des informations à des autorités pénales à d’autres fins que celles mentionnées à l’al. 2, let. a, à condition que l’entraide judiciaire en matière pénale ne soit
 pas exclue. La loi fédérale du 20 décembre 1968 sur la procédure administrative est
 applicable.
+Art. 38a66
 
-51
-52
-53
+Contrôles hors du pays d’origine
 
-16
+1 Si une autorité étrangère de surveillance des bourses ou des négociants souhaite,
+
+lors de contrôles directs en Suisse, avoir accès à des informations qui concernent des
+63
+64
+65
+
+66
+
+18
 
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er fév. 2006
 (RO 2006 197; FF 2004 6341).
@@ -1128,23 +1317,20 @@ RS 172.021
 Nouvelle teneur selon le ch. I 17 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
 l’adaptation d’actes législatifs aux disp. de la loi sur le TF et de la loi sur le TAF,
 en vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
-
-954.1
+Introduit par l’annexe à la LF du 22 avril 1999 (RO 1999 2405; FF 1998 3349). Nouvelle
+teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
 
 Loi sur les bourses
 
-Art. 38a54
+954.1
 
-Contrôles hors du pays d’origine
-
-1 Si une autorité étrangère de surveillance des bourses ou des négociants souhaite,
-
-lors de contrôles directs en Suisse, avoir accès à des informations qui concernent des
 clients de négociants, la FINMA recueille elle-même les informations et les transmet
 à l’autorité requérante.
 2 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative55.
+administrative67.
 3 La transmission d’informations sur des personnes qui, de manière évidente, ne sont
 
 pas impliquées dans l’affaire qui fait l’objet de l’enquête est interdite.
@@ -1153,67 +1339,145 @@ Section 8
 
 …
 
-Art. 3956
+Art. 3968
 
 Section 9
 
 Dispositions pénales
 
-Art. 4057
-Art. 41
+Art. 4069
 
-Violation des obligations de déclarer
+Exploitation d’informations d’initiés
 
-1 Est puni de l’amende quiconque, intentionnellement:58
+1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-a.59 omet de déclarer sa participation qualifiée dans une société cotée en bourse
-(art. 20 et 51);
+niaire quiconque, en qualité d’organe ou de membre d’un organe de direction ou de
+surveillance d’un émetteur ou d’une société contrôlant l’émetteur ou contrôlée par
+celui-ci, ou en tant que personne qui a accès à des informations d’initiés en raison de
+sa participation ou de son activité, obtient pour lui-même ou pour un tiers un avantage pécuniaire en utilisant une information d’initié comme suit:
+a.
+
+en l’exploitant pour acquérir ou aliéner des valeurs mobilières admises au
+négoce d’une bourse ou d’une organisation analogue à une bourse en Suisse,
+ou pour utiliser des instruments dérivés relatifs à ces valeurs;
+
 b.
 
-omet de déclarer l’acquisition ou la vente de titres d’une société visée, en
-tant que propriétaire d’une participation qualifiée dans cette société (art. 31).
+en la divulguant à un tiers;
 
-2 L’amende ne peut dépasser le double du prix des acquisitions et des ventes. Elle se
+c.
 
-calcule selon l’écart entre les parts nouvelles dont dispose la personne tenue de les
-déclarer et le dernier seuil qu’elle avait déclaré.
+en l’exploitant pour recommander à un tiers l’achat ou la vente de valeurs
+mobilières admises au négoce d’une bourse ou d’une organisation analogue
+à une bourse en Suisse ou l’utilisation d’instruments dérivés relatifs à ces
+valeurs.
 
-54
+2 Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécu-
 
-55
-56
-57
-58
+niaire quiconque obtient un avantage pécuniaire de plus de 1 million de francs en
+commettant un acte visé à l’al. 1.
+3 Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire
 
-59
+quiconque obtient pour lui-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié que lui a communiquée une des personnes visées à
+l’al. 1, ou qu’il a obtenue par un crime ou un délit, afin d’acquérir ou d’aliéner des
 
-Introduit par l’annexe à la LF du 22 avril 1999 (RO 1999 2405; FF 1998 3349). Nouvelle
-teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
+67
+68
+69
+
 RS 172.021
 Abrogé par le ch. 145 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Abrogé par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-RO 2008 6257
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
 
-17
+19
 
 954.1
 
 Bourses et commerce des valeurs mobilières
 
+valeurs mobilières admises au négoce d’une bourse ou d’une organisation analogue
+à une bourse en Suisse, ou d’utiliser des instruments dérivés relatifs à ces valeurs.
+4 Est punie d’une amende toute personne qui, n’étant pas visée aux al. 1 à 3, obtient
+
+pour elle-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié afin d’acquérir ou d’aliéner des valeurs mobilières admises au négoce
+d’une bourse ou d’une organisation analogue à une bourse en Suisse, ou d’utiliser
+des instruments dérivés relatifs à ces valeurs.
+Art. 40a70
+
+Manipulation de cours
+
+1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
+
+niaire quiconque, dans le but d’influencer notablement le cours de valeurs mobilières admises au négoce d’une bourse ou d’une organisation analogue à une bourse en
+Suisse afin d’obtenir pour lui-même ou pour un tiers un avantage pécuniaire:
+a.
+
+diffuse sciemment des informations fausses ou trompeuses;
+
+b.
+
+effectue des achats et des ventes de ces valeurs mobilières, imputés directement ou indirectement à la même personne ou à des personnes liées dans ce
+but.
+
+2 Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécu-
+
+niaire quiconque en retire un avantage pécuniaire de plus de 1 million de francs.
+Art. 41
+
+Violation des obligations de déclarer
+
+1 Est puni d’une amende de 10 millions de francs au plus quiconque, intentionnelle-
+
+ment:
+a.
+
+omet de déclarer sa participation qualifiée dans une société cotée en bourse
+(art. 20);
+
+b.
+
+omet de déclarer l’acquisition ou la vente de titres d’une société visée, en
+tant que propriétaire d’une participation qualifiée dans cette société
+(art. 31).71
+
+2 …72
 3 Si l’auteur agit par négligence, il est puni d’une amende de 1 000 000 de francs au
 
-plus.60
+plus.73
 4 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
 
-l’amende est de 10 000 francs au moins.61
-Art. 4262
+l’amende est de 10 000 francs au moins.74
+
+70
+71
+72
+73
+
+20
+
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 1103; FF 2011 6329).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
+Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103;
+FF 2011 6329).
+Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+
+Loi sur les bourses
+
+Art. 41a75
+
+954.1
+
+Violation de l’obligation de présenter une offre
+
+Est puni d’une amende de 10 millions de francs au plus quiconque, intentionnellement, ne se soumet pas à une décision exécutoire en constatation de l’obligation de
+présenter une offre (art. 32).
+Art. 4276
 
 Violation des obligations de la société visée
 
@@ -1232,7 +1496,7 @@ donne dans cet avis des indications fausses ou incomplètes (art. 29, al. 1).
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
 
 l’amende est de 10 000 francs au moins.
-Art. 42a63
+Art. 42a77
 
 Violation des obligations des négociants
 
@@ -1252,26 +1516,29 @@ enfreint les obligations de déclarer imposées à l’art. 15.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
 
 l’amende est de 10 000 francs au moins.
-Art. 4364
+Art. 4378
 
 Violation du secret professionnel
 
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
 niaire celui qui, intentionnellement:
+a.
+74
 
-60
+75
+76
 
-61
+77
 
-62
+78
 
-63
-
-64
-
-18
-
+en sa qualité de membre d’un organe, d’employé, de mandataire ou de liquidateur d’une bourse ou d’un négociant ou encore de membre d’un organe ou
+Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 1103; FF 2011 6329).
 Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
@@ -1281,23 +1548,15 @@ FF 2006 2741).
 Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
 
-Loi sur les bourses
+21
 
 954.1
 
-a.
+Bourses et commerce des valeurs mobilières
 
-en sa qualité de membre d’un organe, d’employé, de mandataire ou de liquidateur d’une bourse ou d’un négociant ou encore de membre d’un organe ou
 d’employé d’une société d’audit, révèle un secret à lui confié ou dont il a eu
 connaissance dans le cadre de ses fonctions;
-
 b.
 
 incite autrui à violer le secret professionnel.
@@ -1312,8 +1571,15 @@ l’emploi ou l’exercice de la profession a pris fin.
 5 Les dispositions de la législation fédérale et cantonale sur l’obligation de renseigner l’autorité et de témoigner en justice sont réservées.
 6 La poursuite et le jugement des infractions réprimées par la présente disposition
 
-incombent aux cantons. Les dispositions générales du code pénal65 sont applicables.
-Art. 4466
+incombent aux cantons. Les dispositions générales du code pénal79 sont applicables.
+Art. 4480
+
+Compétence
+
+1 La poursuite et le jugement des auteurs des actes cités aux art. 40 et 40a sont
+
+soumis à la juridiction fédérale.
+2 La délégation de cette compétence aux autorités cantonales est exclue.
 
 Section 10
 
@@ -1326,11 +1592,11 @@ Dispositions d’exécution
 Le Conseil fédéral édicte les dispositions d’exécution de la présente loi.
 Art. 46
 
-Modification du code pénal67
+Modification du code pénal81
 
 Art. 47
 
-Modification de la loi sur les banques68
+Modification de la loi sur les banques82
 
 Art. 48
 
@@ -1343,26 +1609,28 @@ abrogées dès l’entrée en vigueur de la présente loi.
 
 sont plus applicables aux bourses et aux négociants qui ont obtenu l’autorisation
 prévue par la présente loi.
+
+79
+80
+81
+82
+
+22
+
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
+La mod. peut être consultée au RO 1997 68
+La mod. peut être consultée au RO 1997 68
+
+Loi sur les bourses
+
+954.1
+
 3 Les dispositions de droit cantonal relatives aux bourses sont abrogées un an, celles
 
 relatives aux négociants sont abrogées trois ans après l’entrée en vigueur de la présente loi.
-65
-66
-67
-68
-
-RS 311.0
-Abrogé par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-La mod. peut être consultée au RO 1997 68
-La mod. peut être consultée au RO 1997 68
-
-19
-
-954.1
 Art. 49
-
-Bourses et commerce des valeurs mobilières
 
 Dispositions transitoires pour les bourses
 
@@ -1388,14 +1656,7 @@ ans dès l’entrée en vigueur de la présente loi.
 
 ciant étranger ou sous le contrôle de personnes domiciliées à l’étranger, n’est pas
 tenu de remplir la condition de réciprocité au sens de l’art. 37.
-Art. 51
-
-Publicité des participations dans les sociétés cotées
-
-Quiconque, à l’entrée en vigueur de la présente loi, détient une participation d’au
-moins 5 % des droits de vote d’une société anonyme ayant son siège en Suisse et
-dont les titres sont cotés en bourse doit l’annoncer, dans un délai de trois ans, à la
-société et aux bourses où les titres sont traités.
+Art. 5183
 Art. 52
 
 Obligation de présenter une offre
@@ -1405,32 +1666,34 @@ indirectement ou de concert avec des tiers, des titres qui lui confèrent plus d
 33 1/3 %, mais moins de 50 % des droits de vote d’une société visée, doit, si cette
 personne acquiert des titres lui faisant dépasser le seuil de 50 % des droits de vote,
 présenter une offre portant sur tous les titres cotés de cette société.
-Art. 53
+Art. 5384
 
-Obligation de présenter une offre pour les sociétés déjà cotées
+Dispositions transitoires de la modification du 28 septembre 2012
 
-Les sociétés cotées peuvent, dans l’intervalle de deux ans à compter de l’entrée en
-vigueur de la présente loi, inscrire dans leurs statuts une disposition correspondant à
-l’art. 22, al. 2. L’art. 22, al. 3, ne s’applique pas en l’occurrence.
-Art. 54
+1 Toute personne qui, à l’entrée en vigueur de la modification du 28 septembre 2012,
 
-Annulation des titres restants
+détient une participation régie pour la première fois par l’art. 20, a l’obligation de
+déclarer sa participation dans un délai d’un an.
+2 L’art. 52 s’applique également aux participations qui, à l’entrée en vigueur de la
 
-1 Quiconque, à l’entrée en vigueur de la présente loi, détient, à la suite d’une offre
+modification du 28 septembre 2012, n’étaient pas régies par la section 5 (Offres
+publiques d’acquisition).
 
-publique d’acquisition antérieure, plus de 98 % des droits de vote d’une société,
-peut, dans un délai de six mois à partir de l’entrée en vigueur, demander l’annulation
-des titres restants, en vertu de l’art. 33.
+83
+84
 
-20
+Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103;
+FF 2011 6329).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 1103; FF 2011 6329).
 
-Loi sur les bourses
+23
 
 954.1
 
-2 Le propriétaire des titres annulés a droit à un prix équitable qui sera établi sur la
+Bourses et commerce des valeurs mobilières
 
-base d’un rapport de la société d’audit.
+Art. 5485
 Art. 55
 
 Référendum et entrée en vigueur
@@ -1438,21 +1701,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 199769
+Date de l’entrée en vigueur: 1er février 199786
 Art. 2, let. e, 20, al. 1 à 4 et 6, 21, 22, 23, al. 3 à 5, 24 à 27, 29, al. 1 et 2, 30, al. 1,
 31, al. 1 à 4, 32, al. 1 à 5 et 7, 33, 35, al. 2, let. d et e, 41, al. 1, let. a et b et 2, 42 et 51 à 54:
-1er janvier 199870
+1er janvier 199887
 
-69
-70
+85
+86
+87
 
+24
+
+Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103;
+FF 2011 6329).
 ACF du 2 déc. 1996
 Art. 1 de l’O du 13 août 1997 (RO 1997 2044)
-
-21
-
-954.1
-
-22
-
-Bourses et commerce des valeurs mobilières
