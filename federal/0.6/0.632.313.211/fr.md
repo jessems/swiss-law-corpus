@@ -4,8 +4,8 @@ sr: "0.632.313.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/645"
 title: "Accord de libre-échange du 27 janvier 2007 entre les États de l'AELE et la République arabe d'Égypte (avec annexes et prot.)"
 lang: "fr"
-version: "2012-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20120713/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20120713-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Appliqué provisoirement par la Suisse depuis le 1er août 2007
 Approuvé par l'Assemblée fédérale le 29 mai 20082
 Entré en vigueur le 1er septembre 20083
 
-(Etat le 13 juillet 2012)
+(Etat le 1er mai 2013)
 
 Préambule
 La République d’Islande, la Principauté du Liechtenstein, le Royaume de Norvège,
@@ -982,9 +982,10 @@ Rules of Procedure of the Joint Egypt-EFTA Committee
 
 20
 
-Ces documents et leurs mod. ne sont publiés ni au RO ni au RS (RO 2012 4099 4481). Ils
-ne sont disponibles qu’en anglais et peuvent être consultés sur le site Internet de l’AELE,
-à l’adresse suivante: www.efta.int/free-trade/free-trade-agreements/egypt.aspx
+Ces documents et leurs mod. ne sont publiés ni au RO ni au RS (RO 2012 4099 4481,
+2013 1329). Ils peuvent être obtenus en anglais auprès de l’Office fédéral des constructions et de la logistique, Diffusions publications, 3003 Berne, et sont disponibles sur le
+site Internet du Secrétariat de l’AELE:
+www.efta.int/free-trade/free-trade-agreements/egypt.aspx
 
 0.632.313.211
 
