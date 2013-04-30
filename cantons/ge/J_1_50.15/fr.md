@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.15"
 title: "Contrat-type de travail des jeunes gens au pair mineurs"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/177586/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/177588/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31617"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 13 décembre 2011 (a)
 (Entrée en vigueur : 1 er janvier 2012)
 
-Etat au 1 er janvier 2013
+Etat au 1 er janvier 2014
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -54,7 +54,7 @@ e) les principales tâches et activités du travailleur;
 f) la participation de l’employeur au paiement des cours.
 Art. 6 Certificat médical
 1 Le travailleur, même occupé à temps partiel, doit être en possession d’un certificat médical établi moins de 3 mois avant son placement et le reconnaissant apte à occuper l’emploi.
-2 A défaut, il se soumet à une visite médicale au service de santé de la jeunesse dans les 3 mois après la prise d’emploi.
+2 A défaut, il se soumet à une visite médicale au service de santé de l’enfance et de la jeunesse (2) dans les 3 mois après la prise d’emploi.
 
 Chapitre III Obligations du travailleur
 Art. 7 Durée du travail (art. 321c CO)
@@ -222,11 +222,14 @@ CTT des jeunes gens au pair mineurs
 01.01.2012
 
 18.12.2012
+24.04.2013
 
 01.01.2013
+01.05.2013
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 19/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification :
+Modifications :
 1. n.t. : 15/1
+2. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 6/2
