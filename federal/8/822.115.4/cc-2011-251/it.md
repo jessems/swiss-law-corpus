@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordinanza del DEFR del 21 aprile 2011 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130101-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DEFR
 sulle deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
-del 21 aprile 2011 (Stato 1° gennaio 2013)
+del 21 aprile 2011 (Stato 1° maggio 2013)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visto l’articolo 14 dell’ordinanza del 28 settembre 20072 sulla protezione
@@ -65,11 +65,31 @@ h.
 
 addetta di cucina CFP/addetto di cucina CFP;
 
-i.
+i.3
 
-impiegata di commercio qualificata/impiegato di commercio qualificato
-(formazione di base, formazione estesa) nel ramo di formazione e d’esame
-settore alberghiero-gastronomia-turismo.
+impiegata di commercio AFC/impiegato di commercio AFC (formazione di
+base e formazione estesa) nel ramo di formazione e d’esame settore alberghiero-gastronomia-turismo;
+
+RU 2011 1661
+1
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+2
+RS 822.115
+3
+Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013
+(RU 2013 1057).
+
+1
+
+822.115.4
+j.4
+
+Tutela dei lavoratori
+
+impiegata di gastronomia standardizzata AFC/impiegato di gastronomia
+standardizzata AFC.
 
 2 Per l’occupazione notturna di persone in formazione a partire dai 16 anni compiuti
 
@@ -79,20 +99,7 @@ a.
 le persone in formazione sono autorizzate a lavorare fino alle 23.00 e al
 massimo 10 notti all’anno fino alle 01.00;
 
-RU 2011 1661
-1
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-2
-RS 822.115
-
-1
-
-822.115.4
 b.
-
-Tutela dei lavoratori
 
 nei giorni precedenti i corsi della scuola professionale o i corsi interaziendali
 le persone in formazione sono autorizzate a lavorare al massimo fino alle
@@ -144,6 +151,11 @@ a partire dai 17 anni compiuti: al massimo cinque notti alla settimana a partire
 3 Le persone in formazione sono autorizzate a lavorare di domenica entro i seguenti
 
 limiti:
+
+4
+
+2
+
 a.
 
 a partire dai 16 anni compiuti: al massimo una domenica al mese;
@@ -152,13 +164,19 @@ b.
 
 a partire dai 17 anni compiuti: al massimo due domeniche al mese.
 
+Introdotta dal n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013
+(RU 2013 1057).
+
+Deroghe al divieto del lavoro notturno e domenicale
+durante la formazione professionale di base
+
 Art. 4
+
+822.115.4
 
 Commercio al dettaglio di panetteria, pasticceria e confetteria
 
 1 Le disposizioni si applicano alle seguenti formazioni professionali di base:
-
-2
 
 a.
 
@@ -168,11 +186,6 @@ b.
 
 assistente del commercio al dettaglio CFP nel ramo di formazione e d’esame
 panetteria, pasticceria e confetteria.
-
-Deroghe al divieto del lavoro notturno e domenicale
-durante la formazione professionale di base
-
-822.115.4
 
 2 Le persone in formazione sono autorizzate a lavorare di domenica entro i seguenti
 
@@ -223,17 +236,29 @@ Tecnologia alimentare
 
 1 Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
-a.
-
-tecnica alimentarista qualificata/tecnico alimentarista qualificato;
-
+a.5 tecnica alimentarista AFC/tecnico alimentarista AFC;
 b.
 
 addetta alimentarista CFP/addetto alimentarista CFP.
 
-2 Per l’occupazione notturna di persone in formazione nell’indirizzo di approfondi-
+2 Per l’occupazione notturna di persone in formazione nell’orientamento prodotti da
 
-mento della tecniche per la produzione di articoli di panetteria si applicano le seguenti disposizioni:
+forno si applicano le seguenti disposizioni:6
+
+5
+6
+
+Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013
+(RU 2013 1057).
+Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013
+(RU 2013 1057).
+
+3
+
+822.115.4
+
+Tutela dei lavoratori
+
 a.
 
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
@@ -257,15 +282,9 @@ d.
 un periodo di lavoro notturno deve essere seguito da un periodo di lavoro
 diurno di durata almeno equivalente.
 
-3
+3 Per l’occupazione notturna di persone in formazione negli altri orientamenti si
 
-822.115.4
-
-Tutela dei lavoratori
-
-3 Per l’occupazione notturna di persone in formazione degli altri indirizzi di appro-
-
-fondimento si applicano le seguenti disposizioni:
+applicano le seguenti disposizioni:7
 a.
 
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
@@ -296,6 +315,11 @@ Settore delle linee di produzione e di imballaggio
 Per l’occupazione di persone che seguono la formazione professionale di base di
 operatrice di linee di produzione AFC/operatore di linee di produzione AFC si
 applicano le seguenti disposizioni:
+
+7
+
+4
+
 a.
 
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
@@ -311,8 +335,15 @@ all’anno;
 c.
 
 una settimana di lavoro notturno deve essere seguita da almeno una settimana di lavoro diurno.
+Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013
+(RU 2013 1057).
+
+Deroghe al divieto del lavoro notturno e domenicale
+durante la formazione professionale di base
 
 Art. 8
+
+822.115.4
 
 Macelleria-salumeria
 
@@ -337,13 +368,8 @@ Detenzione e cura degli animali
 
 a.
 
-4
-
 professionista del cavallo AFC (cure, monta classica, cavalli d’andatura,
 corse, monta western);
-
-Deroghe al divieto del lavoro notturno e domenicale
-durante la formazione professionale di base
 
 b.
 
@@ -352,8 +378,6 @@ custode di cavalli CFP;
 c.
 
 guardiana di animali AFC/guardiano di animali AFC.
-
-822.115.4
 
 2 Le persone in formazione a partire dai 16 anni compiuti sono autorizzate a lavorare
 
@@ -373,10 +397,7 @@ b.
 
 operatrice socioassistenziale AFC/operatore socioassistenziale AFC;
 
-c.
-
-assistente di cura;
-
+c.8 ...
 d.
 
 assistente di studio medico AFC;
@@ -385,7 +406,7 @@ e.
 
 assistente di studio veterinario AFC;
 
-f.3
+f.9
 
 addetta alle cure sociosanitarie CFP/addetto alle cure sociosanitarie CFP.
 
@@ -396,15 +417,26 @@ al massimo due notti alla settimana e al massimo 10 notti all’anno.
 
 al massimo una domenica al mese o un giorno festivo equiparato alla domenica al
 mese, ma al massimo due giorni festivi all’anno che non cadono di domenica.
+
+8
+9
+
+Abrogata dal n. I dell’O del DEFR del 26 mar. 2013, con effetto dal 1° mag. 2013
+(RU 2013 1057).
+Introdotta dal n. I dell’O del DEFR del 3 feb. 2012, in vigore dal 1° apr. 2012
+(RU 2012 927).
+
+5
+
+822.115.4
 Art. 11
+
+Tutela dei lavoratori
 
 Costruzione di binari
 
 Per l’occupazione di persone che seguono la formazione professionale di base di
 costruttrice di binari AFC/costruttore di binari AFC (campo professionale Costruzione delle vie di traffico) si applicano le seguenti disposizioni:
-
-3
-
 a.
 
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
@@ -421,15 +453,7 @@ c.
 
 una settimana di lavoro notturno deve essere seguita da almeno una settimana di lavoro diurno.
 
-Introdotta dal n. I dell'O del DEFR del 3 feb. 2012, in vigore dal 1° apr. 2012
-(RU 2012 927).
-
-5
-
-822.115.4
 Art. 12
-
-Tutela dei lavoratori
 
 Tecnica di palcoscenico
 
@@ -470,16 +494,30 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DEFR del 29 maggio 20084 sulle deroghe al divieto del lavoro
+L’ordinanza del DEFR del 29 maggio 200810 sulle deroghe al divieto del lavoro
 notturno e domenicale durante la formazione professionale di base è abrogata.
+
+10
+
+6
+
+[RU 2008 2473, 2009 1613, 2010 533 1507]
+
+Deroghe al divieto del lavoro notturno e domenicale
+durante la formazione professionale di base
+
 Art. 14
+
+822.115.4
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
 
-4
+7
 
-6
+822.115.4
 
-[RU 2008 2473, 2009 1613, 2010 533 1507]
+8
+
+Tutela dei lavoratori
