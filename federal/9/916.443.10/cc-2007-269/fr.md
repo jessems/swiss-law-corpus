@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE)"
 short: "OITE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20130101-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation, le transit
 et l’exportation d’animaux et de produits animaux
 (OITE)
-du 18 avril 2007 (Etat le 1er janvier 2013)
+du 18 avril 2007 (Etat le 1er mai 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 14 et 15 de la loi du 16 décembre 2005 sur la protection des animaux1,
@@ -867,7 +867,7 @@ Art. 24
 
 Les œufs à couver et les emballages utilisés pour l’expédition de ces œufs vers les
 Etats membres de l’Union européenne doivent être munis d’un code de provenance
-composé des lettres CH-... et du numéro de l’exploitation d’origine.
+composé des lettres CH-… et du numéro de l’exploitation d’origine.
 Art. 2559
 
 Sous-produits animaux
@@ -1390,10 +1390,7 @@ tions d’importation ou de transit fixées. Le vétérinaire officiel confirme 
 d’un lot provenant d’un pays tiers par une inscription dans le DVCE.
 2 Si nécessaire, le vétérinaire officiel décide, en l’inscrivant dans le DVCE:
 
-a.
-
-...76
-
+a.76 …
 b.
 
 le transport dans des conditions de sécurité spéciales; ou
@@ -1556,8 +1553,7 @@ Voies de droit
 1 La personne assujettie à l’obligation de déclarer et le propriétaire des animaux ou
 
 des produits animaux contestés peuvent former opposition auprès de l’OVF contre la
-décision du Service vétérinaire de frontière dans les cinq jours et par écrit. L’opposition n’a pas d’effet suspensif; ce dernier peut être accordé par l’OVF sur
-demande.86
+décision du Service vétérinaire de frontière dans les dix jours et par écrit. L’opposition n’a pas d’effet suspensif; ce dernier peut être accordé par l’OVF sur demande.86
 2 Les recours et oppositions relevant du champ d’application de la loi du 9 octobre
 
 1992 sur les denrées alimentaires sont régis par les art. 52 et 55 de ladite loi.
@@ -1589,8 +1585,8 @@ Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4157).
 RS 172.021
-Nouvelle teneur selon le ch. II 3 de l’O du 14 mai 2008, en vigueur depuis le
-1er juin 2008 (RO 2008 2275).
+Nouvelle teneur selon le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er mai 2013
+(RO 2013 949).
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4157).
 
@@ -1720,7 +1716,7 @@ ordonnance, exercent la fonction de vétérinaire de frontière visée à l’ar
 let. b et c, peuvent rattraper la formation définie à l’art. 35, al. 1, d’ici au 30 juin
 2012 au plus tard. L’OVF peut délier de l’obligation de formation les personnes qui
 ont 57 ans révolus le 1er octobre 2008.
-2 ...95
+2 …95
 
 92
 93
@@ -2025,8 +2021,7 @@ Annexe 3
 (art. 51)
 
 Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...99
+…99
 
 99
 
