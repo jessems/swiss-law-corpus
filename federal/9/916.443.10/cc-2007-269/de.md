@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV)"
 short: "EDAV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20130101-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Tierprodukten
 916.443.10
 
 (EDAV)
-vom 18. April 2007 (Stand am 1. Januar 2013)
+vom 18. April 2007 (Stand am 1. Mai 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 und 15 des Tierschutzgesetzes vom 16. Dezember 20051,
@@ -1492,8 +1492,9 @@ Rechtsmittel
 1 Die anmeldepflichtige Person sowie die Eigentümerin oder der Eigentümer bean-
 
 standeter Tiere und beanstandeter Tierprodukte können gegen eine Verfügung des
-grenztierärztlichen Dienstes innerhalb von fünf Tagen beim BVET schriftlich Einsprache erheben. Die Einsprache hat keine aufschiebende Wirkung; diese kann vom
-BVET auf Gesuch hin gewährt werden.84
+grenztierärztlichen Dienstes innerhalb von zehn Tagen beim BVET schriftlich
+Einsprache erheben. Die Einsprache hat keine aufschiebende Wirkung; diese kann
+vom BVET auf Gesuch hin gewährt werden.84
 2 Beschwerden und Einsprachen im Geltungsbereich des Lebensmittelgesetzes vom
 
 9. Oktober 1992 richten sich nach den Artikeln 52 und 55 des Lebensmittelgesetzes.
@@ -1533,8 +1534,8 @@ bei Tieren: Untersuchung, Quarantäne, Rückweisung oder Tötung, wobei das
 Wohlergehen des Tieres zu berücksichtigen ist;
 
 SR 172.021
-Fassung gemäss Ziff. II 3 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
-(AS 2008 2275).
+Fassung gemäss Ziff. I der V vom 15. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 949).
 Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4157).
 
