@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Regolamento del 20 novembre 2006 del Tribunale federale (RTF)"
 short: "RTF"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130101-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale federale
 173.110.131
 
 (RTF)
-del 20 novembre 2006 (Stato 1° gennaio 2013)
+del 20 novembre 2006 (Stato 1° maggio 2013)
 
 il Tribunale federale,
 fondandosi sull’articolo 13 e sull’articolo 15 capoverso 1 lettera a
@@ -584,10 +584,7 @@ f.
 
 diritto di cittadinanza.
 
-g.
-
-... 11
-
+g.11 ...
 2 Nella misura in cui non è possibile collegare la vertenza ad un altro campo del
 
 diritto, la prima Corte di diritto pubblico tratta i ricorsi in materia di diritto pubblico
@@ -689,7 +686,7 @@ pianificazione, l’espropriazione o la costruzione di impianti),
 18. lotterie e giochi d’azzardo,
 19. vigilanza sulle banche, sulle assicurazioni, sulle borse, sui cartelli e
 sorveglianza dei prezzi,
-20. commercio con l’estero,
+
 Nuovo testo giusta il n. I del R del TF dell’8 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6977).
 
@@ -697,6 +694,7 @@ Nuovo testo giusta il n. I del R del TF dell’8 ott. 2012, in vigore dal 1° ge
 
 R del TF
 
+20. commercio con l’estero,
 21. libere professioni.
 2 Nella misura in cui non è possibile collegare la vertenza ad un altro campo del
 
@@ -774,15 +772,12 @@ diritti immateriali;
 g.16 arbitrato internazionale;
 h.
 
-tenuta dei registri e decisioni sul riconoscimento e l’esecuzione di decisioni
-nonché sull’assistenza giudiziaria in materia civile ai sensi dell’art. 72 capoverso 2 lettera b n. 1 e 2 LTF nei campi secondo le lettere a–g.
-
-2 La prima Corte di diritto civile tratta su azione le controversie di diritto civile tra la
-Confederazione e i Cantoni o tra Cantoni (art. 120 cpv. 1 lett. b LTF), nonché, nel
-suo campo di competenza per materia, i ricorsi in materia di diritto pubblico contro
 14
 15
 16
+
+tenuta dei registri e decisioni sul riconoscimento e l’esecuzione di decisioni
+nonché sull’assistenza giudiziaria in materia civile ai sensi dell’art. 72 capoverso 2 lettera b n. 1 e 2 LTF nei campi secondo le lettere a–g.
 
 RS 101
 RS 170.32
@@ -795,7 +790,11 @@ Nuovo testo giusta il n. I del R del TF del 9 dic. 2010, in vigore dal 1° gen. 
 
 Autorità giudiziarie federali
 
+2 La prima Corte di diritto civile tratta su azione le controversie di diritto civile tra la
+Confederazione e i Cantoni o tra Cantoni (art. 120 cpv. 1 lett. b LTF), nonché, nel
+suo campo di competenza per materia, i ricorsi in materia di diritto pubblico contro
 atti normativi cantonali (art. 82 lett. b LTF) e i ricorsi contro i lodi giusta l’articolo 389 del Codice di procedura civile17 (CPC).18
+
 Art. 32
 
 Seconda Corte di diritto civile
@@ -838,6 +837,15 @@ Corte di diritto penale
 La Corte di diritto penale tratta i ricorsi in materia penale, i ricorsi in materia di
 diritto pubblico e i ricorsi sussidiari in materia costituzionale inerenti al diritto
 penale che concernono i seguenti campi:21
+
+17
+18
+19
+20
+21
+
+12
+
 a.
 
 diritto penale materiale (inclusa l’esecuzione delle pene e delle misure);
@@ -847,17 +855,6 @@ b.
 procedura penale (senza i ricorsi contro decisioni incidentali della procedura
 penale);
 
-c.22 ricorsi contro decisioni finali di procedura penale (compresi i decreti di non
-luogo a procedere e di abbandono del procedimento).
-17
-18
-19
-20
-21
-22
-
-12
-
 RS 272
 Nuovo testo giusta il n. I del R del TF del 9 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6387).
@@ -866,13 +863,13 @@ Nuovo testo giusta il n. I del R del TF del 9 dic. 2010, in vigore dal 1° gen. 
 (RU 2010 6387).
 Nuovo testo giusta il n. I del R del TF del 9 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6387).
-Nuovo testo giusta il n. I del R del TF dell’8 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6977).
 
 173.110.131
 
 R del TF
 
+c.22 ricorsi contro decisioni finali di procedura penale (compresi i decreti di non
+luogo a procedere e di abbandono del procedimento).
 Art. 34
 
 Prima Corte di diritto sociale
@@ -884,10 +881,7 @@ a.
 
 assicurazione per l’invalidità;
 
-b.23
-
-assicurazione contro gli infortuni;
-
+b.23 assicurazione contro gli infortuni;
 c.24 assicurazione contro la disoccupazione;
 d.25 assicurazione sociale cantonale;
 e.26 assegni familiari;
@@ -901,6 +895,17 @@ Seconda Corte di diritto sociale
 
 La seconda Corte di diritto sociale tratta i ricorsi in materia di diritto pubblico e i
 ricorsi sussidiari in materia costituzionale che concernono i seguenti campi:
+
+22
+23
+24
+25
+26
+27
+28
+29
+30
+
 a.
 
 assicurazione per la vecchiaia e per i superstiti;
@@ -917,23 +922,8 @@ d.
 
 assicurazione malattie;
 
-e.
-
-previdenza professionale (art. 73 e 74 della LF del 25 giu. 198231 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità);
-
-f.32 prestazioni complementari.
-
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-
+Nuovo testo giusta il n. I del R del TF dell’8 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6977).
 Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6415).
 Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
@@ -949,15 +939,18 @@ Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen.
 (RU 2008 6415).
 Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6415).
-RS 831.40
-Introdotta dal n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6415).
 
 13
 
 173.110.131
 
 Autorità giudiziarie federali
+
+previdenza professionale (art. 73 e 74 della LF del 25 giu. 198231 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità);
+
+e.
+
+f.32 prestazioni complementari.
 
 Capo 3: Delimitazioni e collaborazione
 Art. 36
@@ -1001,14 +994,26 @@ Posizione e compiti
 1 Ogni giudice ordinario ha diritto a che un cancelliere gli sia attribuito personal-
 
 mente.
+31
+32
+33
+
+14
+
+RS 831.40
+Introdotta dal n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6415).
+Abrogato dal n. I del R del TF del 24 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6415).
+
+173.110.131
+
+R del TF
+
 2 I cancellieri prestano, davanti alla corte, il giuramento di adempiere fedelmente il
 
 loro dovere. Il giuramento può essere sostituito da una promessa solenne.
 3 Essi svolgono i seguenti compiti:
-
-33
-
-14
 
 a.
 
@@ -1021,13 +1026,6 @@ Elaborano rapporti sotto la responsabilità di un giudice.
 c.
 
 Allestiscono il verbale delle udienze e delle sedute.
-
-Abrogato dal n. I del R del TF del 24 nov. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6415).
-
-173.110.131
-
-R del TF
 
 d.
 
@@ -1088,6 +1086,11 @@ a.
 
 equilibrio del carico di lavoro dei giudici; a tal proposito prende in considerazione il carico di lavoro causato da altre funzioni (per esempio presidenza
 del Tribunale federale);
+15
+
+173.110.131
+
+Autorità giudiziarie federali
 
 b.
 
@@ -1105,27 +1108,21 @@ conoscenze specifiche in un determinato campo;
 e.
 
 partecipazione a precedenti decisioni nella medesima materia;
-15
 
-173.110.131
 f.
-
-Autorità giudiziarie federali
 
 assenze, in particolare malattia, vacanze, ecc.
 
-3 Il presidente designa contemporaneamente al relatore gli altri giudici che compon-
-
-gono il collegio giudicante.
+3 ...34
 4 Cause connesse vengono di regola decise dal medesimo collegio giudicante.
 5 Se
 
 un membro di una corte deve sedere con un’altra corte, il presidente di
 quest’ultima designa tale membro dopo averlo sentito e con l’accordo del presidente
 della corte a cui appartiene.
-Art. 4134
+Art. 4135
 
-Art. 4235
+Art. 4236
 
 Trasparenza e controllo della composizione dei collegi giudicanti
 (art. 13 LTF)
@@ -1153,6 +1150,23 @@ della seduta.
 3 Gli inserti degli affari da trattare debbono essere messi a disposizione dei giudici al
 
 più tardi dal momento della convocazione.
+34
+35
+36
+
+16
+
+Abrogato dal n. I del R del TF del 4 mar. 2013, con effetto dal 1° mag. 2013
+(RU 2013 1043).
+Abrogato dal n. I del R del TF del 24 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6415).
+Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6415).
+
+173.110.131
+
+R del TF
+
 Art. 44
 
 Ordine dei posti e deliberazione
@@ -1162,20 +1176,6 @@ Ordine dei posti e deliberazione
 
 sedute i giudici prendono posto a destra ed a sinistra del presidente,
 nell’ordine della loro anzianità di servizio; quelli eletti contemporaneamente, secondo la loro età.
-
-34
-35
-
-16
-
-Abrogata dal n. I del R del TF del 24 nov. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6415).
-Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6415).
-
-173.110.131
-
-R del TF
 
 2 Durante la deliberazione il presidente dà per primo la parola al relatore, poi agli
 altri giudici. Egli stesso prende la parola per ultimo.
@@ -1227,18 +1227,11 @@ dal cancelliere.
 3 I dispositivi vengono firmati dal cancelliere.
 4 In caso di notifica elettronica di sentenze e dispositivi nonché di decreti controfir-
 
-mati dal cancelliere, questi ne firma la versione elettronica.36
-5 Gli altri decreti e la corrispondenza possono essere firmati manualmente ed elet-
-
-tronicamente dal personale di cancelleria su mandato della presidenza di corte o del
-giudice dell’istruzione.37
-
-36
+mati dal cancelliere, questi ne firma la versione elettronica.37
 37
 
 Introdotto dal n. I del R del TF del 9 dic. 2010 (RU 2010 6387). Nuovo testo giusta il n. I
 del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012 (RU 2012 3945).
-Introdotto dal n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012 (RU 2012 3945).
 
 17
 
@@ -1246,9 +1239,13 @@ Introdotto dal n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012 (RU 
 
 Autorità giudiziarie federali
 
+5 Gli altri decreti e la corrispondenza possono essere firmati manualmente ed elet-
+
+tronicamente dal personale di cancelleria su mandato della presidenza di corte o del
+giudice dell’istruzione.38
 6 In caso di impedimento firmano il membro del collegio giudicante con la maggiore
 
-anzianità di servizio e il cancelliere con diritto di rappresentanza.38
+anzianità di servizio e il cancelliere con diritto di rappresentanza.39
 Art. 48
 
 Tenuta
@@ -1268,6 +1265,12 @@ Segretario generale
 
 scientifici.
 2 Rientrano segnatamente nella sua competenza:
+
+38
+39
+40
+
+18
 
 a.
 
@@ -1298,7 +1301,7 @@ base al regolamento sulle informazioni nonché l’organizzazione di manifestazi
 g.
 
 l’emanazione di decisioni relative al personale secondo l’ordinanza del
-27 agosto 200139 sul personale del Tribunale federale e la preparazione delle
+27 agosto 200140 sul personale del Tribunale federale e la preparazione delle
 decisioni relative al personale di competenza della Commissione amministrativa;
 
 h.
@@ -1306,23 +1309,19 @@ h.
 l’autenticazione di firme, di sentenze e di copie nonché di estratti da verbali
 e atti;
 
-i.
-
-tutti gli altri affari che gli vengono attribuiti mediante ordinanza o regolamento o assegnati dagli organi direttivi.
-
-3 Può delegare singole incombenze o settori ai quadri.
-
-38
-39
-
-18
-
+Introdotto dal n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012 (RU 2012 3945).
 Originario cpv. 4.
 RS 172.220.114
 
 173.110.131
 
 R del TF
+
+i.
+
+tutti gli altri affari che gli vengono attribuiti mediante ordinanza o regolamento o assegnati dagli organi direttivi.
+
+3 Può delegare singole incombenze o settori ai quadri.
 
 Art. 50
 
@@ -1362,40 +1361,36 @@ Capitolo 2: Commissione di ricorso
 Art. 54
 
 Composizione
-(art. 35 cpv. 1 LPers40, art. 28 cpv. 2 LTF)
+(art. 35 cpv. 1 LPers41, art. 28 cpv. 2 LTF)
 
 1 La Commissione di ricorso è composta di tre giudici ordinari.
 2 Con riferimento ai ricorsi previsti all’articolo 81 dell’ordinanza del 27 agosto
 
-200141 sul personale del Tribunale federale la Commissione di ricorso è composta di
+200142 sul personale del Tribunale federale la Commissione di ricorso è composta di
 tre giudici e di due rappresentanti nominati dal personale.
 3 È presieduta dal giudice con la maggiore anzianità di servizio.
 
-Art. 55
-
-Competenza
-(art. 35 cpv. 1 LPers42, art. 13, 28 cpv. 2 LTF)
-
-La Commissione di ricorso decide sulle controversie previste dalle seguenti norme:
-a.
-
-40
 41
 42
-43
 
-articolo 81 dell’ordinanza del 27 agosto 200143 sul personale del Tribunale
-federale;
-L del 24 mar. 2000 sul personale federale (RS 172.220.1).
-RS 172.220.114
 L del 24 mar. 2000 sul personale federale (RS 172.220.1).
 RS 172.220.114
 
 19
 
 173.110.131
+Art. 55
 
 Autorità giudiziarie federali
+
+Competenza
+(art. 35 cpv. 1 LPers43, art. 13, 28 cpv. 2 LTF)
+
+La Commissione di ricorso decide sulle controversie previste dalle seguenti norme:
+a.
+
+articolo 81 dell’ordinanza del 27 agosto 200144 sul personale del Tribunale
+federale;
 
 b.
 
@@ -1404,12 +1399,12 @@ della trasparenza nell’amministrazione;
 
 c.
 
-articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 199744
+articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 199745
 relativa all’applicazione della legge sull’archiviazione;
 
 d.
 
-articolo 1545 delle direttive del 6 novembre 200646 concernenti la cronaca
+articolo 1546 delle direttive del 6 novembre 200647 concernenti la cronaca
 giudiziaria presso il Tribunale federale.
 
 Art. 56
@@ -1417,7 +1412,7 @@ Art. 56
 Procedura
 (art. 13 LTF)
 
-La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 196847 sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
+La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 196848 sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
 
 Titolo 4: Informazione
 Art. 57
@@ -1445,25 +1440,25 @@ d.
 
 comunicazioni ai media.
 
-2 Informa i media in modo appropriato sugli affari correnti e su avvenimenti partico-
+2 Informa i media in modo appropriato sugli affari correnti e su avvenimenti particolari.
 
-lari.
 Art. 58
 
 Raccolta ufficiale
 (art. 27 LTF)
 
 1 Sentenze di importanza fondamentale vengono pubblicate nella raccolta ufficiale.
-2 La corte competente decide la pubblicazione nella raccolta ufficiale.
-3 La raccolta ufficiale viene resa accessibile con un repertorio.
-
+43
 44
 45
 46
 47
+48
 
 20
 
+L del 24 mar. 2000 sul personale federale (RS 172.220.1).
+RS 172.220.114
 RS 152.21
 Il rimando è stata adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004
 sulle pubblicazioni ufficiali (RS 170.512.1).
@@ -1473,6 +1468,9 @@ RS 172.021
 173.110.131
 
 R del TF
+
+2 La corte competente decide la pubblicazione nella raccolta ufficiale.
+3 La raccolta ufficiale viene resa accessibile con un repertorio.
 
 Art. 59
 
@@ -1546,7 +1544,7 @@ Principio di trasparenza
 1 Il servizio competente per l’emanazione di un documento ufficiale amministrativo
 
 può garantire l’accesso al medesimo conformemente alla legge del 17 dicembre
-200448 sulla trasparenza.
+200449 sulla trasparenza.
 2 Di regola viene risposto oralmente a domande orali e per iscritto a domande scritte.
 3 Se l’accesso a un documento dev’essere limitato, differito o negato, la domanda è
 
@@ -1555,16 +1553,16 @@ trasmessa senza indugio al segretariato generale.
 5 Il segretariato generale prende posizione sulle domande scritte tramite una deci-
 
 sione impugnabile ai sensi dell’articolo 5 della legge federale del 20 dicembre
-196849 sulla procedura amministrativa.
+196850 sulla procedura amministrativa.
 6 Autorità di ricorso è la Commissione di ricorso del Tribunale federale. La sua
 
 decisione è definitiva.
 7 Consulente e responsabile per l’esecuzione della legge 17 dicembre 2004 sulla
 
-trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 200650 sulla
+trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 200651 sulla
 trasparenza è la persona incaricata della protezione dei dati del Tribunale federale. È
 pure di sua competenza la redazione del rapporto.
-8 La riscossione degli emolumenti è retta dal regolamento del 31 marzo 200651 sulle
+8 La riscossione degli emolumenti è retta dal regolamento del 31 marzo 200652 sulle
 tasse amministrative del Tribunale federale. Nella misura in cui quest’ultima non
 preveda alcuna disposizione, gli emolumenti vengono fissati secondo la tariffa degli
 emolumenti nell’allegato 1 dell’ordinanza 24 maggio 2006 sulla trasparenza.
@@ -1577,27 +1575,27 @@ Abrogazione del diritto previgente
 
 I seguenti regolamenti sono abrogati:
 
-48
 49
 50
 51
 52
 53
 54
+55
 
 22
 
 1.
 
-Regolamento del 14 dicembre 197852 del Tribunale federale;
+Regolamento del 14 dicembre 197853 del Tribunale federale;
 
 2.
 
-Regolamento del 16 novembre 199953 del Tribunale federale delle assicurazioni;
+Regolamento del 16 novembre 199954 del Tribunale federale delle assicurazioni;
 
 3.
 
-Regolamento del 22 febbraio 199354 delle attività accessorie dei membri del
+Regolamento del 22 febbraio 199355 delle attività accessorie dei membri del
 Tribunale federale;
 
 RS 152.3
@@ -1617,7 +1615,7 @@ R del TF
 
 Art. 66
 
-Regolamento del 16 marzo 199355 delle attività accessorie dei membri del
+Regolamento del 16 marzo 199356 delle attività accessorie dei membri del
 Tribunale federale delle assicurazioni.
 Disposizioni transitorie
 
@@ -1635,7 +1633,7 @@ Entrata in vigore
 
 Questo regolamento entra in vigore il 1° gennaio 2007.
 
-55
+56
 
 [RU 1993 1355]
 
