@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "341.101"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/72632/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/72634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14375"
 format: "pdf"
 ---
@@ -272,7 +272,7 @@ Vollzugsöffnungen und -phasen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2014
 
 5
 
@@ -320,8 +320,8 @@ Zuständigkeit
 
 Die Vollzugsbehörde entscheidet über die Bewilligung von Ausgang und Urlaub. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
 2 Einer eingewiesenen Person im vorzeitigen Strafvollzug kann
-Ausgang oder Urlaub nur bewilligt werden, wenn die zuständige
-Strafverfolgungsbehörde zustimmt.
+Ausgang oder Urlaub nur bewilligt werden, wenn die Staatsanwalt8)
+schaft zustimmt beziehungsweise keinen Einspruch erhebt.
 3
 Die Bewilligung kann mit Bedingungen und Auflagen verbunden
 werden. Insbesondere können eine Begleitung während des Ausgangs oder Urlaubs angeordnet oder die Einhaltung eines Urlaubs1
@@ -1883,22 +1883,56 @@ hat und soweit nicht die eingewiesene Person selbst, ihre Angehörigen, die Sozi
 übernehmen haben. Bei einem Massnahmeabbruch oder einer
 Entweichung wird die Tagespauschale für maximal sieben nachfolgende Tage übernommen.
 
+E.
+
+Sicherheitshaft 9)
+
+§ 113a
+
+9)
+
+1 Das überwiegende öffentliche Interesse für die Anordnung von Sicherheitshaft
+Sicherheitshaft gemäss Art. 95bis Justizgesetz liegt insbesondere
+dann vor, wenn
+a) die Öffentlichkeit erheblich gefährdet ist;
+b) die Erfüllung des Massnahmenzwecks nicht anders gewährleistet werden kann;
+c) Fluchtgefahr vorliegt.
+2
+Die Anordnung in den Fällen gemäss Art. 95bis Abs. 1 lit. a und b
+erfolgt vor oder mit der Einleitung eines Verfahrens auf Erlass eines nachträglichen Entscheids gemäss Art. 363 ff. StPO. Erfährt
+die Vollzugsbehörde nach der Einleitung eines solchen Verfahrens
+von Gründen gemäss § 113a Abs. 1, kann sie die Verfahrensleitung informieren.
+3 Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+37
+
+341.101
+
+Justizvollzugsverordnung (JVV)
+
 IV.
 
 Bewährungshilfe, Weisungen und soziale
 Betreuung
 
 § 114
-1 Die Bewährungshilfe im Erwachsenenstrafrecht wird durch den Bewährungsdienst
+Bewährungsdienst
+
+1 Die Bewährungshilfe im Erwachsenenstrafrecht wird durch den
 Bewährungsdienst wahrgenommen.
 2 Er ist ebenso zuständig für die soziale Betreuung (Art. 96 StGB).
 Zudem unterstützt er die Vollzugsbehörde im Bereich der gemeinnützigen Arbeit.
 3 In besonderen Fällen kann er Sozialberatungs- und Suchtberatungsstellen, Privatpersonen und private Organisationen beiziehen.
 
 § 115
-Die Aufgaben des Bewährungsdienstes können bei bedingten Ent- Aufgaben des
-Bewährungslassungen folgende Bereiche beinhalten:
-dienstes
+Aufgaben des
+Bewährungsdienstes
+
+Die Aufgaben des Bewährungsdienstes können bei bedingten Entlassungen folgende Bereiche beinhalten:
 –
 Persönliche Beratung;
 –
@@ -1913,31 +1947,20 @@ Unterstützung, Vermittlung im Kontakt zwischen Behörden
 und der entlassenen Person;
 –
 Beratung und Unterstützung bei finanziellen Angelegenheiten;
-Schaffhauser Rechtsbuch 1997
-
-1/2007
-
-37
-
-341.101
-
-Justizvollzugsverordnung (JVV)
-
 –
-–
-–
-–
-–
-
 Schuldenbearbeitung und Durchführen von Schuldensanierungen;
+–
 Beratung bei Suchtproblemen, Vermitteln entsprechender
 Fachhilfe;
+–
 Beratung und Unterstützung bei Versicherungsfragen (z.B.
 Sozialversicherung);
+–
 Vermitteln von spezieller Fachhilfe in den Bereichen Gesundheit, therapeutischer Hilfe, Beziehung, Rechtsfragen;
+–
 Beratung bei der Freizeitgestaltung.
-
 § 116
+
 Mögliche
 Gründe für die
 Anordnung von
@@ -1945,15 +1968,23 @@ Bewährungshilfe
 
 38
 
-Wird von einem erhöhten Rückfallrisiko ausgegangen, soll Bewährungshilfe angeordnet werden.
+1 Wird von einem erhöhten Rückfallrisiko ausgegangen, soll Bewährungshilfe angeordnet werden.
 2 Von einem erhöhten Rückfallrisiko ist auszugehen, wenn
 –
 die zu entlassende Person wegen gleichartiger Delikte vorbestraft ist;
+
+Schaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
+
+341.101
+
 –
+–
+–
+
 die Vollzugszeit ein Jahr oder länger dauerte;
-–
 die Einsicht für das Unrecht der Tat fehlt;
-–
 während dem Vollzug keine deliktorientierte Behandlung erfolgte oder die Behandlung nicht erfolgreich war beziehungsweise die persönlichen Fortschritte bei der zu entlassenden
 Person ungenügend sind;
 –
@@ -1979,18 +2010,8 @@ die Wohnsituation unbefriedigend ist;
 eine nennenswerte Verschuldung besteht und eine Schuldenbearbeitung nötig ist;
 –
 mangelnde soziale Kompetenzen festgestellt werden;
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
 –
-
-341.101
-
 Beratung/Unterstützung bei lebenspraktischen Fragen benötigt wird.
-
 § 117
 1 Auf die Anordnung von Bewährungshilfe kann verzichtet werden, Verzicht auf die
 von
@@ -2005,6 +2026,16 @@ tet gegenüber dem Bewährungsdienst Bericht.
 § 118
 Bewährungshilfe wird in der Regel für die Dauer der Probezeit, je- Dauer der
 doch mindestens für ein Jahr und in der Regel höchstens für zwei Bewährungshilfe
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+39
+
+341.101
+
+Justizvollzugsverordnung (JVV)
+
 Jahre angeordnet. Ausnahmsweise soll sie für mehr als zwei Jahre
 angeordnet werden bei:
 –
@@ -2022,27 +2053,21 @@ Straftäterinnen und Straftätern, die schwerwiegende Delikte
 verübt haben und deren Aufarbeitung während des Vollzugs
 nicht abgeschlossen werden konnte.
 § 119
-Die Vollzugsbehörde des Urteilskantons beauftragt stets die in ih- Zusammenzwischen
-rem Kanton zuständige Stelle mit der Bewährungshilfe und der arbeit
-VollzugsWeisungskontrolle. Wohnt die entlassene Person nicht im Urteils- behörde und
-kanton, überträgt diese Stelle den Auftrag an die zuständige Stelle Bewährungsdienst
+Zusammenarbeit zwischen
+Vollzugsbehörde und
+Bewährungsdienst
+
+Die Vollzugsbehörde des Urteilskantons beauftragt stets die in ihrem Kanton zuständige Stelle mit der Bewährungshilfe und der
+Weisungskontrolle. Wohnt die entlassene Person nicht im Urteilskanton, überträgt diese Stelle den Auftrag an die zuständige Stelle
 des Wohnsitzkantons. Der Wohnsitz richtet sich nach Art. 23 ff.
 ZGB.
-2 Die Bewährungshilfe und die Weisungskontrolle können an einen
+2
+Die Bewährungshilfe und die Weisungskontrolle können an einen
 anderen als den Wohnsitzkanton übertragen werden, wenn der
 Auftrag so besser erfüllt werden kann, beispielsweise bei geregeltem Wochenaufenthalt der zu betreuenden beziehungsweise kontrollierenden Person.
 1
 
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-39
-
-341.101
-
-Justizvollzugsverordnung (JVV)
-
+§ 120
 Weisungen und
 Kontrollen
 
@@ -2053,8 +2078,6 @@ wird.
 der angeordneten Weisung ermahnt, wenn sie die Weisung missachtet. Hält die entlassene Person trotz Mahnung die Weisung
 nicht ein, erstattet die mit der Kontrolle beauftragte Behörde oder
 private Vereinigung der Vollzugsbehörde schriftlich Bericht.
-
-§ 120
 1
 
 V. Kosten und Inkasso
@@ -2063,25 +2086,25 @@ Rückforderung
 von
 Vollzugskosten
 
+40
+
 Das Amt für Justiz und Gemeinden entscheidet, ob die dem Staat
-aus dem Vollzug der Freiheitsstrafe oder der Massnahme erwachsenen Kosten von der verurteilten beziehungsweise von der von
+aus dem Vollzug der Freiheitsstrafe oder der Massnahme erwachSchaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
+
+341.101
+
+senen Kosten von der verurteilten beziehungsweise von der von
 einer Massnahme betroffenen Person und bei Minderjährigen von
 deren Eltern zurückzufordern sind. Dabei prüft es die finanziellen
 Verhältnisse des bzw. der Ersatzpflichtigen.
 § 122
-
-Erlass von
-Verfahrenskosten
-
-Über den Erlass von Verfahrenskosten entscheidet das Finanzdepartement nach Anhörung der Finanzverwaltung.
+Über den Erlass von Verfahrenskosten entscheidet das Finanzde- Erlass von
+Verfahrenspartement nach Anhörung der Finanzverwaltung.
+kosten
 § 123
-
-Rechnungsstellung
-
-40
-
-1 Geldstrafen, Bussen, Ersatzforderungen und Verfahrenskosten
-werden in der Regel von der entscheidenden Behörde in Rechnung
+1 Geldstrafen, Bussen, Ersatzforderungen und Verfahrenskosten Rechnungswerden in der Regel von der entscheidenden Behörde in Rechnung stellung
 gestellt. Geldstrafen oder Bussen, die im Auftrag einer Bundesbehörde oder anderen gerichtlichen Instanz einzuziehen sind, werden
 von der Finanzverwaltung eingezogen, sofern keine spezielle Regelung gilt.
 2 Die Finanzverwaltung überwacht den Zahlungseingang. Sie erhält
@@ -2093,16 +2116,11 @@ Ersatzfreiheitsstrafe sowie den weiteren Möglichkeiten bezüglich
 Art. 36 Abs. 3 StGB.
 4 Die Finanzverwaltung informiert die rechnungsstellende Behörde,
 wenn Geldstrafe und Busse trotz Mahnung nicht beglichen werden
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
-
 und die Betreibung erfolglos war, oder wenn infolge Aussichtslosigkeit auf eine Betreibung verzichtet wird.
+
 § 124
-1 In bar oder in Wertschriften geleistete Sicherheiten sind bei der SicherheitsFinanzverwaltung einzubezahlen beziehungsweise zu hinterlegen. leistungen
+1
+In bar oder in Wertschriften geleistete Sicherheiten sind bei der SicherheitsFinanzverwaltung einzubezahlen beziehungsweise zu hinterlegen. leistungen
 Hierüber und über die mittels Bankgarantie geleisteten Sicherheiten führt die Finanzverwaltung eine Kontrolle.
 2 Die Finanzverwaltung zeigt der zuständigen Stelle den Eingang
 der Sicherheitsleistung unverzüglich an.
@@ -2112,15 +2130,27 @@ Zu Lasten der Staatskasse rechtskräftig zugesprochene Entschä- Ausrichtung von
 digungen an die Parteien werden auf Anweisung der zusprechen- Entschädigungen
 den Stelle durch die Finanzverwaltung ausbezahlt.
 
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+41
+
+341.101
+
+Justizvollzugsverordnung (JVV)
+
 VI.
+
+Änderung des
+bisherigen
+Rechts
 
 Schlussbestimmungen
 
 § 126
 1 Die nachstehenden Verordnungen werden aufgehoben:
-Änderung des
-a) Verordnung über die verdeckte Ermittlung vom 25. Januar bisherigen
-Rechts
+a) Verordnung über die verdeckte Ermittlung vom 25. Januar
 2005;
 b) Verordnung über das Inkasso von Bussen und Verfahrenskosten und die Auszahlung von Entschädigungen im Strafverfahren (Inkassoverordnung) vom 27. September 1988;
 c)
@@ -2134,16 +2164,6 @@ f)
 Verordnung betreffend das kantonale Gefängnis vom 23. August 1988.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-Schaffhauser Rechtsbuch 1997
-
-1/2007
-
-41
-
-341.101
-
-Justizvollzugsverordnung (JVV)
-
 a) Verordnung über die Organisation der kantonalen
 Verwaltung (Organisationsverordnung) vom 6. Mai
 1986:
@@ -2156,15 +2176,28 @@ Orientierungsschulen vom 31. März 1988:
 § 18
 Liegt das Verschulden oder ein Mitverschulden für eine unentschuldigte Absenz bei den Erziehungsberechtigten, so trifft die
 Schulbehörde je nach den Umständen und der Schwere des Verschuldens eine der folgenden Massnahmen:
-a) Ordnungsbusse von Fr. 50.-- für jeden unentschuldigten
+
+42
+
+Schaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
+
+a)
+b)
+
+341.101
+
+Ordnungsbusse von Fr. 50.-- für jeden unentschuldigten
 Schulhalbtag;
-b) in schweren Fällen: Antrag an das Erziehungsdepartement
+in schweren Fällen: Antrag an das Erziehungsdepartement
 auf Bestrafung mit Busse gemäss Art. 25 Abs. 3 des Schulgesetzes.
 
 c) Verordnung über den Naturschutz
 (Naturschutzverordnung) vom 6. März 1979:
 § 26 Abs. 1
-1 Widerhandlungen gegen diese Verordnung werden von der zuständigen kantonalen Behörde mit Busse bis zu Fr. 5'000.-- bestraft.
+Widerhandlungen gegen diese Verordnung werden von der zuständigen kantonalen Behörde mit Busse bis zu Fr. 5'000.-- bestraft.
+1
 
 d) Verordnung über den Schutz von Pilzen in den
 Gemeinden Buchberg und Rüdlingen vom 15.
@@ -2172,13 +2205,6 @@ September 1987:
 §5
 Widerhandlungen gegen diese Einschränkungen werden mit Busse
 bis zu Fr. 5000.-- bestraft.
-42
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
 
 e) Verordnung über die Rechte und Pflichten der
 Patientinnen und Patienten
@@ -2200,33 +2226,51 @@ Betäubungsmittel vom 3. Oktober 1951
 
 § 16 Abs. 2
 Aufgehoben
-§ 127
-1 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-Inkrafttreten
-1)
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-Fussnoten:
-1) Amtsblatt 2006, S. 1851.
-2) Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
-3) Eingefügt durch RRB vom 21. Dezember 2010, in Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
-4) Aufgehoben durch RRB vom 21. Dezember 2010, in Kraft
-getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
-5) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1817).
-6) Heute Richtlinie der Ostschweizer Strafvollzugskommission
-über den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen bei potentiell gefährlichen Straftätern und
-Straftäterinnen vom 26. Oktober 2012.
-7) Heute Richtlinie der Ostschweizerischen Strafvollzugskommission über den Vollzug von stationären Suchttherapien
-vom 8. April 2011.
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 43
 
 341.101
 
+Inkrafttreten
+
 Justizvollzugsverordnung (JVV)
+
+§ 127
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+1
+
+Fussnoten:
+1) Amtsblatt 2006, S. 1851.
+2) Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1881).
+3) Eingefügt durch RRB vom 21. Dezember 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1881).
+4) Aufgehoben durch RRB vom 21. Dezember 2010, in Kraft getreten
+am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
+5) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2012, S. 1817).
+6) Heute Richtlinie der Ostschweizer Strafvollzugskommission über den
+Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen
+bei potentiell gefährlichen Straftätern und Straftäterinnen vom 26.
+Oktober 2012.
+7) Heute Richtlinie der Ostschweizerischen Strafvollzugskommission
+über den Vollzug von stationären Suchttherapien vom 8. April 2011.
+8) Fassung gemäss RRB vom 9. April 2013, in Kraft getreten am 1. Mai
+2013 (Amtsblatt 2013, S. 537).
+9) Eingefügt durch RRB vom 9. April 2013, in Kraft getreten am 1. Mai
+2013 (Amtsblatt 2013, S. 537).
+
+44
+
+Schaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
+
+341.101
 
 Anhang
 Nachfolgende Richtlinien können beim Amt für Justiz und Gemeinden des Kantons Schaffhausen bezogen werden:
@@ -2252,6 +2296,16 @@ Richtlinie der Ostschweizerischen Strafvollzugskommission
 7)
 2006.
 
-44
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+45
+
+341.101
+
+46
+
+Justizvollzugsverordnung (JVV)
 
 Schaffhauser Rechtsbuch 1997
