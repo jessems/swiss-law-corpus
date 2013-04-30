@@ -4,8 +4,8 @@ sr: "0.632.313.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/645"
 title: "Accordo di libero scambio del 27 gennaio 2007 tra gli Stati dell'AELS e la Repubblica araba d'Egitto (con all. e prot.)"
 lang: "it"
-version: "2012-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20120713/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20120713-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Applicato provvisoriamente dalla Svizzera dal 1° agosto 2007
 Approva dall'Assemblea federale il 29 maggio 20082
 Entrato in vigore il 1° settembre 20083
 
-(Stato 13 luglio 2012)
+(Stato 1° maggio 2013)
 
 Preambolo
 La Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e
@@ -973,9 +973,10 @@ Rules of Procedure of the Joint Egypt-EFTA Committee
 20
 
 Questi doc., e le relative mod., non sono pubblicati né nella RU né nella RS (vedi anche
-RU 2012 4099 4481). Disponibili soltanto in inglese, possono essere ottenute presso
-l’Ufficio federale delle costruzioni e della logistica, Distribuzione pubblicazioni, 3003
-Berna, o consultata sul sito Internet del Segretariato dell’AELS: www.efta.int/freetrade/free-trade-agreements/egypt.aspx.
+RU 2012 4099 4481, 2013 1329). Disponibili soltanto in inglese, possono essere ottenute
+presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003
+Berna. E inoltre sono disponibili in Internet sul sito del Segretariato dell’AELS:
+www.efta.int/free-trade/free-trade-agreements/egypt.aspx
 
 0.632.313.211
 
