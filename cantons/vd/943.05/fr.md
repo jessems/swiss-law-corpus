@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "943.05"
 title: "LOI sur l'exercice de la prostitution"
 lang: "fr"
-version: "2004-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ffbe2a8b-3441-444a-a71e-03199262e09d/html"
+version: "2013-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0d859e02-8d0b-4841-9e44-5d2bb2cdedfd/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32160"
 format: "portal-html"
 ---
@@ -52,6 +52,8 @@ décrète
 ###### Art. 4 Principe[^5]
 
 <sup>1</sup> La police cantonale procède à un recensement des personnes exerçant la prostitution. L'annonce volontaire et personnelle est possible en tout temps.
+
+<sup>2</sup> Si la personne est mineure, la Police cantonale informe le détenteur de l'autorité parentale, et si les conditions de l'article 26, alinéa 2 de la loi sur la protection des mineurs sont remplies, le service en charge de la protection de la jeunesse.
 
 ###### Art. 5 Modalités
 
