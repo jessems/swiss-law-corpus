@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20120501-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ format: "pdf"
 Ordinanza
 
 concernente l’introduzione graduale della libera circolazione
-delle persone tra la Confederazione Svizzera e l'Unione europea1
+delle persone tra la Confederazione Svizzera e l’Unione europea1
 e i suoi Stati membri nonché gli Stati membri dell’Associazione europea
 di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 1° maggio 2012)
+del 22 maggio 2002 (Stato 1° maggio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20052 sugli stranieri (LStr);
@@ -347,8 +347,7 @@ Cittadinanza. Domicilio. Dimora
 
 presso l’autorità competente nel luogo di dimora. Il capoverso 1 si applica per analogia.
 
-Sezione 4: Dimora con attività lucrativa
-(Bulgaria e Romania)44
+Sezione 4: Dimora con attività lucrativa44
 Art. 1045
 
 Computo sui contingenti massimi
@@ -387,6 +386,7 @@ dalla LStr e dall’OASA50 si applicano per analogia.51
 menzionati all’articolo 3 capoverso 2 e a cittadini di Bulgaria e Romania in virtù
 
 44
+
 45
 46
 47
@@ -397,8 +397,9 @@ menzionati all’articolo 3 capoverso 2 e a cittadini di Bulgaria e Romania in v
 
 6
 
-Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
-(RU 2007 2231).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2013 (Mantenimento dei contingenti di
+permessi B nei confronti degli Stati dell’UE-8), in vigore dal 1° mag. 2013 (RU 2013
+1247).
 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
 (RU 2007 2231).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
@@ -847,7 +848,7 @@ soltanto durante i primi sette anni dopo l’entrata in vigore del Protocollo de
 persone alla Bulgaria e alla Romania.89
 6 In applicazione dell’articolo 10 paragrafo 4a, primo periodo, dell’Accordo sulla
 libera circolazione delle persone, il contingente massimo per nuovi permessi di
-dimora UE/AELS rilasciati fino al 30 aprile 2013 ai lavoratori, salariati o indipendenti, degli Stati membri dell’UE menzionati all’articolo 3 capoverso 2 è fissato a
+dimora UE/AELS rilasciati fino al 30 aprile 2014 ai lavoratori, salariati o indipendenti, degli Stati membri dell’UE menzionati all’articolo 3 capoverso 2 è fissato a
 2180 unità.90
 
 Sezione 17: Entrata in vigore
@@ -856,11 +857,16 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 
 88
 89
+
 90
 
 14
 
 Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta il n. I
 dell’O del 30 mar. 2011, in vigore dal 1° giu. 2011 (RU 2011 1371).
-Introdotto dal n. I dell’O del 30 mar. 2011, in vigore dal 1° giu. 2011 (RU 2011 1371).
-Introdotto dal n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 2391).
+Introdotto dal n. I dell’O del 30 mar. 2011 (RU 2011 1371). Nuovo testo giusta il n. I
+dell’O del 24 apr. 2013 (Mantenimento dei contingenti di permessi B nei confronti degli
+Stati dell’UE-8), in vigore dal 1° mag. 2013 (RU 2013 1247).
+Introdotto dal n. I dell’O del 25 apr. 2012 (RU 2012 2391). Nuovo testo giusta il n. I
+dell’O del 24 apr. 2013 (Mantenimento dei contingenti di permessi B nei confronti degli
+Stati dell’UE-8), in vigore dal 1° mag. 2013 (RU 2013 1247).
