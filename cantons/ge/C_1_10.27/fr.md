@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.27"
 title: "Règlement du cycle d'orientation 2001"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/173350/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/173351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31231"
 format: "pdf"
 ---
@@ -130,8 +130,8 @@ de leurs parents et des autres partenaires de l’école. Ses prestations sont d
 4 La ou le psychologue conseiller d’orientation scolaire et professionnelle détaché par l’office pour l’orientation, la formation professionnelle et continue assure la fonction d’aide à
 l’élaboration des projets d’études ou de formation professionnelle auprès des élèves, de leurs parents et des autres partenaires de l’école. Ses prestations sont définies par un accord
 entre le cycle d’orientation et l’office.(2)
-5 L’infirmière ou l’infirmier du service de santé de la jeunesse répond à toutes les questions concernant la santé, organise des visites de santé et assure le suivi des élèves, en relation
-avec les parents, la direction de l’école et la ou le médecin traitant.
+5 L’infirmière ou l’infirmier du service de santé de l’enfance et de la jeunesse (11) répond à toutes les questions concernant la santé, organise des visites de santé et assure le suivi des
+élèves, en relation avec les parents, la direction de l’école et la ou le médecin traitant.
 
 Chapitre V Participation des élèves et des parents
 Art. 14 Collaboration
@@ -360,7 +360,7 @@ Art. 46A(7) Eloignement momentané
 3 Il est assorti en principe :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux, ou, le cas échéant, au sein du collège;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique. Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée.
-4 La direction du collège peut demander la contribution des services de l'office de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.
+4 La direction du collège peut demander la contribution des services de l'office de l’enfance et de la jeunesse (11), de l'office médico-pédagogique ou d'autres institutions.
 Art. 47 Obligation de suivre les cours
 1 Les élèves sont tenus de suivre tous les cours prévus à leur horaire, sauf dispense accordée par la direction du collège.
 2 En cas de modification exceptionnelle et/ou temporaire et prévisible de l'horaire de l'élève, la direction du collège prend les mesures nécessaires pour informer les parents ou les
@@ -411,7 +411,8 @@ générale du cycle d’orientation, ou par le conseil de discipline.
 Art. 54A(7) Sanctions disciplinaires – Dispositions générales
 1 Toute exclusion d'un ou de plusieurs cours ou de l'école est assortie d'un travail scolaire à effectuer par l'élève à l'école ou à domicile sous la responsabilité des parents.
 2 Les parents ou les représentants légaux sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève.
-3 Toute sanction peut, au besoin, être assortie d'un accompagnement éducatif ou d'un soutien psychologique de l'élève. Les services de l'office de la jeunesse, l'office médicopédagogique ou d'autres institutions peuvent être sollicités à cet effet.
+3 Toute sanction peut, au besoin, être assortie d'un accompagnement éducatif ou d'un soutien psychologique de l'élève. Les services de l'office de l’enfance et de la jeunesse (11),
+l'office médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet.
 4 Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée.
 5 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
 Art. 54B(7) Direction du collège
@@ -440,8 +441,8 @@ du prononcé d'une sanction disciplinaire.
 3 Elle est assortie :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux ou le cas échéant au sein du collège;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique.
-4 Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée. La direction du collège peut demander la contribution des services de l'office de la
-jeunesse, de l'office médico-pédagogique ou d'autres institutions.
+4 Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée. La direction du collège peut demander la contribution des services de l'office de
+l’enfance et de la jeunesse(11), de l'office médico‑pédagogique ou d'autres institutions.
 
 Chapitre XIII Voies de recours
 Art. 55(7) Recours hiérarchique
@@ -472,13 +473,15 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 C 1 10.27
 
 R du cycle d'orientation 2001
-
-Date d'adoption
-
-Entrée en vigueur
 
 10.10.2001
 
@@ -505,10 +508,12 @@ Entrée en vigueur
 31.08.2010
 01.01.2011
 21.12.2011
+24.04.2013
 
 31.08.2010
 01.01.2011
 29.12.2011
+01.05.2013
 
 Modifications :
 1. n.t. : 6/1
@@ -523,3 +528,5 @@ n.t. : 30/2, 30/5, 46, 47/2, 49, 50/2, 51/2, 52, 53, 54, 55
 8. n.t. : rectification selon 7C/1, B 2 05 (6/1)
 9. n.t. : rectification selon 7C/1, B 2 05 (55A (note), 55A/1)
 10. n.t. : 20
+11. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de
+l'enfance et de la jeunesse » : 13/5, 46A/4, 54A/3, 54E/4
