@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordinanza del 2 dicembre 1996 sulle borse e il commercio di valori mobiliari (Ordinanza sulle borse, OBVM)"
 short: "OBVM"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20130101-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle borse e il commercio di valori mobiliari
 954.11
 
 (Ordinanza sulle borse, OBVM)
-del 2 dicembre 1996 (Stato 1° gennaio 2013)
+del 2 dicembre 1996 (Stato 1° maggio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 24 marzo 19951 sulle borse e il commercio di valori mobiliari (LBVM, detta qui di seguito legge),
@@ -621,10 +621,6 @@ concluse o in corso.
 2 Per le persone che possiedono partecipazioni determinanti la richiesta di autoriz-
 
 zazione contiene inoltre:
-
-15
-16
-
 a.
 
 le quote di partecipazione;
@@ -632,6 +628,17 @@ le quote di partecipazione;
 b.
 
 la dichiarazione di cui all’articolo 28 capoverso 2.
+
+3 Sono collaboratori responsabili del commerciante ai sensi dell’articolo 10 capo-
+
+verso 2 lettera d della legge:
+a.
+
+15
+16
+
+i membri dell’organo supremo di direzione, di sorveglianza e di controllo,
+nonché della direzione;
 
 RS 952.03
 Nuovo testo giusta il n. 3 dell’all. 6 all’O del 1° giu. 2012 sui fondi propri, in vigore dal
@@ -642,14 +649,6 @@ Nuovo testo giusta il n. 3 dell’all. 6 all’O del 1° giu. 2012 sui fondi pro
 954.11
 
 Borse e commercio di valori mobiliari
-
-3 Sono collaboratori responsabili del commerciante ai sensi dell’articolo 10 capo-
-
-verso 2 lettera d della legge:
-a.
-
-i membri dell’organo supremo di direzione, di sorveglianza e di controllo,
-nonché della direzione;
 
 b.17 capo dell’organo di revisione interno.
 4 Sono persone che possiedono partecipazioni determinanti (qualificate) ai sensi del-
@@ -761,8 +760,7 @@ FINMA non ne disponga già in virtù di una precedente notifica.
 
 Nuovo testo giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
 in vigore dal 1° gen. 2009 (RU 2008 5363).
-Questo art. è abrogato. Vedi oggi la LF del 3 ott. 2008 sui titoli contabili
-(RS 957.1).
+Questo art. è abrogato. Vedi oggi la LF del 3 ott. 2008 sui titoli contabili (RS 957.1).
 RS 952.02
 
 11
@@ -815,10 +813,10 @@ Art. 29a27
 Garanzia dei depositi
 (art. 17, 19 e 36a LBVM)
 
-1 L’articolo 19 dell’ordinanza del 17 maggio 197228 sulle banche è applicabile ai
+1 L’articolo 1928 dell’ordinanza del 17 maggio 197229 sulle banche è applicabile ai
 
 commercianti di valori mobiliari che devono garantire delle liquidità supplementari
-secondo l’articolo 37h capoverso 3 della legge dell’8 novembre 193429 sulle banche.
+secondo l’articolo 37h capoverso 3 della legge dell’8 novembre 193430 sulle banche.
 
 21
 
@@ -830,6 +828,7 @@ secondo l’articolo 37h capoverso 3 della legge dell’8 novembre 193429 sulle 
 27
 28
 29
+30
 
 12
 
@@ -843,6 +842,8 @@ RS 952.03
 Nuovo testo giusta il n. 3 all’all. 6 dell’O del 1° giu. 2012 sui fondi propri, in vigore dal
 1° gen. 2013 (RU 2012 5441).
 Introdotto dal n. III dell’O del 30 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4849).
+Questo art. è abrogato. Vedi oggi l’art. 18 dell’O del 30 nov. 2012 sulla liquidità
+(RS 952.06).
 RS 952.02
 RS 952.0
 
@@ -851,9 +852,9 @@ Borse e commercio di valori mobiliari. O
 954.11
 
 2 Nell’ambito della sua attività di verifica, la società di audit esamina se sono presenti le liquidità supplementari necessarie e indica il risultato di tale esame nel suo
-rapporto di audit.30
+rapporto di audit.31
 
-Art. 30 a 3731
+Art. 30 a 3732
 
 Capitolo 4: Commercianti esteri
 Sezione 1: Disposizioni generali
@@ -890,8 +891,8 @@ Obbligo di autorizzazione
 
 1 Il commerciante estero necessita dell’autorizzazione della FINMA se:
 
-30
 31
+32
 
 a.
 
@@ -1019,7 +1020,7 @@ FINMA.
 
 2 Le succursali devono adempiere in comune le condizioni della legge e della pre-
 
-sente ordinanza. Un solo rapporto di audit32 è sufficiente.
+sente ordinanza. Un solo rapporto di audit33 è sufficiente.
 Art. 44
 
 Garanzie
@@ -1039,7 +1040,7 @@ do le prescrizioni applicabili al commerciante estero, sempre che soddisfino gli
 standard internazionali in materia di rendiconto.
 2 Devono essere allibrati separatamente i crediti e gli impegni:
 
-32
+33
 
 a.
 
@@ -1075,7 +1076,7 @@ disposizione della stampa o di qualsiasi interessato il rapporto di gestione del
 2 Il rapporto di gestione del commerciante estero deve essere redatto in una lingua
 
 ufficiale svizzera o in inglese.
-Art. 4733
+Art. 4734
 Art. 48
 
 Dissoluzione di una succursale
@@ -1111,7 +1112,7 @@ i dirigenti che ne sono responsabili offrono la garanzia di un’attività di ra
 
 commercianti esteri.
 
-33
+34
 
 16
 
@@ -1154,7 +1155,7 @@ Il commerciante estero notifica alla FINMA la dissoluzione della rappresentanza.
 Sezione 4: Membri esteri di una borsa
 Art. 53
 
-Commercianti esteri34
+Commercianti esteri35
 (art. 10 cpv. 4, nonché art. 37 LBVM)
 
 1 La FINMA concede l’autorizzazione al commerciante estero che intende affiliarsi
@@ -1177,7 +1178,7 @@ le competenti autorità estere di sorveglianza sono in grado di fornire assisten
 3 Gli articoli 12 a 14, 16 e 17 della legge non sono applicabili ai membri esteri delle
 
 borse.
-Art. 53a35
+Art. 53a36
 
 Commercianti per conto proprio esteri non sottoposti a sorveglianza
 (art. 10 cpv. 4 e 37 LBVM)
@@ -1186,8 +1187,8 @@ Commercianti per conto proprio esteri non sottoposti a sorveglianza
 
 merciante per conto proprio estero che nello Stato di sede non sottostà ad
 un’adeguata sorveglianza, se egli adempie le condizioni di cui all’articolo 10 capoverso 2 della legge.
-34
 35
+36
 
 Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3461).
 Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3461).
@@ -1206,6 +1207,21 @@ informazioni e i documenti necessari per l’adempimento della loro attività di
 
 articoli 12–14, 16 e 17 della legge, se è tenuto conto in altro modo dell’obiettivo di
 protezione di tali disposizioni.
+
+Capitolo 4a:37 Quotazione principale
+Art. 53b
+(art. 20 cpv. 1 e 22 cpv. 1 LBVM)
+1 I titoli di partecipazione di una società con sede all’estero sono considerati quotati
+
+principalmente in Svizzera se la società è tenuta ad adempiere almeno gli stessi
+obblighi delle società con sede in Svizzera per quanto riguarda la quotazione e il
+mantenimento della quotazione presso una borsa in Svizzera.
+2 La borsa pubblica i titoli di partecipazione di società con sede all’estero quotati
+
+principalmente in Svizzera.
+3 Le società con sede all’estero i cui titoli di partecipazione sono quotati principal-
+
+mente in Svizzera pubblicano il numero complessivo attuale dei titoli di partecipazione emessi e i relativi diritti di voto.
 
 Capitolo 5:
 Offerte pubbliche di acquisto: annullamento dei titoli restanti
@@ -1234,6 +1250,17 @@ Procedura
 1 Se l’offerente intenta contro la società un’azione in vista dell’annullamento dei
 
 titoli restanti, il giudice ne informa il pubblico e comunica agli altri azionisti che
+
+37
+
+18
+
+Introdotto dal n. I dell’O del 10 apr. 2013, in vigore dal 1° mag. 2013 (RU 2013 1111).
+
+Borse e commercio di valori mobiliari. O
+
+954.11
+
 possono partecipare alla procedura. A tale scopo il giudice fissa un termine minimo
 di tre mesi a contare del giorno della prima pubblicazione.
 2 La pubblicazione prevista dal capoverso 1 viene effettuata tre volte nel Foglio
@@ -1248,6 +1275,282 @@ mente dalla società convenuta.
 è pubblicato immediatamente del Foglio ufficiale svizzero di
 commercio o altrove, su apprezzamento del giudice.
 
+Capitolo 5a:38
+Deroghe al divieto di abuso di informazioni privilegiate e di
+manipolazione del mercato
+(art. 33e cpv. 2 e 33f cpv. 2 LBVM)
+
+Art. 55a
+
+Oggetto
+
+Le disposizioni del presente capitolo stabiliscono i casi in cui i comportamenti che
+rientrano nel campo d’applicazione degli articoli 33e capoverso 1 e 33f capoverso 1
+della legge sono ammessi.
+Art. 55b
+
+Riacquisto di titoli di partecipazione propri
+
+1 Fatto salvo l’articolo 55c, il riacquisto di titoli di partecipazione propri al prezzo di
+
+mercato nell’ambito di un’offerta pubblica di riacquisto (programma di riacquisto)
+che rientra nel campo d’applicazione degli articoli 33e capoverso 1 lettera a e 33f
+capoverso 1 della legge è ammesso se:
+
+38
+
+a.
+
+il programma di riacquisto dura al massimo tre anni;
+
+b.
+
+il volume complessivo dei riacquisti non supera il 10 per cento del capitale e
+dei diritti di voto e il 20 per cento della quota liberamente negoziabile dei
+titoli di partecipazione;
+
+c.
+
+il volume dei riacquisti non supera al giorno il 25 per cento del volume giornaliero medio trattato sulla linea ordinaria di negoziazione nei trenta giorni
+precedenti la pubblicazione del programma di riacquisto;
+
+d.
+
+il prezzo di acquisto non supera:
+1. l’ultimo prezzo di chiusura realizzato indipendentemente sulla linea
+ordinaria di negoziazione, o
+2. il miglior prezzo corrente offerto indipendentemente sulla linea ordinaria di negoziazione, per quanto quest’ultimo sia inferiore al prezzo di
+cui al numero 1;
+
+Introdotto dal n. I dell’O del 10 apr. 2013, in vigore dal 1° mag. 2013 (RU 2013 1111).
+
+19
+
+954.11
+
+Borse e commercio di valori mobiliari
+
+e.
+
+durante le interruzioni della negoziazione e all’asta di apertura e di chiusura
+non vengono fissati corsi;
+
+f.
+
+le vendite di titoli di partecipazione propri durante il programma di riacquisto sono effettuate esclusivamente per adempiere i programmi di partecipazione dei collaboratori oppure soddisfano le seguenti condizioni:
+1. sono annunciate alla borsa il giorno di borsa successivo alla loro esecuzione,
+2. sono pubblicate dall’emittente al più tardi il quinto giorno di borsa successivo alla loro esecuzione, e
+3. non superano al giorno il 5 per cento del volume giornaliero medio trattato sulla linea ordinaria di negoziazione nei trenta giorni precedenti la
+pubblicazione del programma di riacquisto;
+
+g.
+
+il contenuto essenziale del programma di riacquisto è pubblicato mediante
+un'inserzione di riacquisto prima dell’inizio del programma e rimane accessibile al pubblico per tutta la durata del programma; e
+
+h.
+
+i singoli riacquisti sono annunciati alla borsa quale parte del programma di
+riacquisto e pubblicati dall’emittente al più tardi il quinto giorno di borsa
+successivo al riacquisto.
+
+2 Fatto salvo l’articolo 55c, il riacquisto di titoli di partecipazione propri, al prezzo
+fisso o mediante emissione di opzioni put, nell’ambito di un’offerta pubblica
+(programma di riacquisto) che rientra nel campo d’applicazione degli articoli 33e
+capoverso 1 lettera a e 33f capoverso 1 della legge è ammesso se:
+
+a.
+
+il programma di riacquisto dura almeno dieci giorni di borsa;
+
+b.
+
+il volume complessivo dei riacquisti non supera il 10 per cento del capitale e
+dei diritti di voto e il 20 per cento della quota liberamente negoziabile dei
+titoli di partecipazione;
+
+c.
+
+il contenuto essenziale del programma di riacquisto è pubblicato mediante
+un'inserzione di riacquisto prima dell’inizio del programma e rimane accessibile al pubblico per tutta la durata del programma; e
+
+d.
+
+i singoli riacquisti sono pubblicati dall’emittente al più tardi il giorno di
+borsa successivo al termine del programma di riacquisto.
+
+3 La Commissione delle offerte pubbliche di acquisto può, in singoli casi, autoriz-
+
+zare riacquisti di un volume superiore a quello previsto dai capoversi 1 lettere b e c e
+2 lettera b, se ciò è conciliabile con gli interessi degli investitori.
+4 Si presume che gli articoli 33e capoverso 1 lettera a e 33f capoverso 1 della legge
+
+non siano violati se il prezzo di acquisto pagato su una linea separata di negoziazione supera al massimo del 2 per cento:
+
+20
+
+a.
+
+l’ultimo prezzo di chiusura realizzato sulla linea ordinaria di negoziazione; o
+
+b.
+
+il miglior prezzo corrente offerto sulla linea ordinaria di negoziazione, per
+quanto quest’ultimo sia inferiore al prezzo di cui alla lettera a.
+
+Borse e commercio di valori mobiliari. O
+
+Art. 55c
+
+954.11
+
+Periodi di blackout
+
+1
+
+L’articolo 55b capoversi 1 e 2 non si applica al riacquisto di titoli di partecipazione
+propri, se il programma di riacquisto è annunciato o se il riacquisto di titoli di partecipazione propri è effettuato:
+a.
+
+mentre l’emittente rinvia la notifica di un fatto che potrebbe influenzare i
+corsi secondo le disposizioni della borsa;
+
+b.
+
+durante dieci giorni di borsa prima della notifica dei risultati finanziari; o
+
+c.
+
+più di nove mesi dopo il giorno di riferimento dell’ultima chiusura consolidata pubblicata.
+
+2 È fatto salvo il riacquisto al prezzo di mercato effettuato da:
+
+a.
+
+un commerciante di valori mobiliari incaricato prima dell’apertura del programma di riacquisto e che prende le sue decisioni, nel quadro dei parametri
+fissati dall’emittente, senza essere influenzato da quest’ultima;
+
+b.
+
+un’unità di negoziazione protetta da barriere informative, per quanto
+l’emittente sia un commerciante di valori mobiliari.
+
+3 I parametri di cui al capoverso 2 lettera a devono essere stati fissati prima della
+pubblicazione dell’offerta di riacquisto e possono essere adeguati una volta al mese
+durante il programma di riacquisto. Se i parametri sono fissati o adeguati entro uno
+dei termini di cui al capoverso 1, il riacquisto può essere effettuato soltanto dopo un
+termine di attesa di 90 giorni.
+
+Art. 55d
+
+Contenuto dell’inserzione di riacquisto
+
+L’inserzione di riacquisto ai sensi dell’articolo 55b capoversi 1 lettera g e 2 lettera c
+deve contenere almeno le seguenti indicazioni:
+a.
+
+informazioni sull’emittente, in particolare:
+1. la sua identità,
+2. il capitale emesso,
+3. la sua partecipazione al capitale proprio,
+4. le partecipazioni degli azionisti ai sensi dell’articolo 20 della legge;
+
+b.
+
+il tipo, lo scopo e l’oggetto del programma di riacquisto;
+
+c.
+
+il calendario.
+
+Art. 55e
+
+Stabilizzazione dei prezzi dopo il collocamento pubblico di valori
+mobiliari
+
+Le operazioni su valori mobiliari volte a stabilizzare il corso di un valore mobiliare
+ammesso al commercio in una borsa o in un’istituzione analoga alla borsa in Svizzera e che rientrano nel campo d’applicazione degli articoli 33e capoverso 1 lettera a
+e 33f capoverso 1 della legge sono ammesse se:
+a.
+
+sono effettuate entro 30 giorni dal collocamento pubblico dei valori mobiliari da stabilizzare;
+21
+
+954.11
+
+Borse e commercio di valori mobiliari
+
+b.
+
+sono effettuate al massimo al prezzo di emissione oppure, in caso di commercio con diritti preferenziali o di conversione, al massimo al prezzo di
+mercato;
+
+c.
+
+il periodo massimo durante il quale le operazioni su valori mobiliari possono
+essere eseguite e il nome del commerciante di valori immobiliari competente
+per la loro esecuzione sono pubblicati prima dell’inizio del commercio dei
+valori mobiliari da stabilizzare;
+
+d.
+
+durante le interruzioni della negoziazione e nell’asta di apertura o di chiusura
+non vengono fissati corsi;
+
+e.
+
+sono annunciate alla borsa al più tardi il quinto giorno di borsa successivo
+all’esecuzione e pubblicate dall’emittente al più tardi il quinto giorno di borsa successivo alla scadenza del termine di cui al capoverso 1; e
+
+f.
+
+l’emittente informa il pubblico al più tardi il quinto giorno di borsa successivo all’esercizio di un’opzione di sovrallocazione sul momento dell’esercizio nonché sul numero e il tipo dei valori mobiliari interessati.
+
+Art. 55f
+
+Altre operazioni ammesse su valori mobiliari
+
+Le seguenti operazioni su valori mobiliari sono ammesse anche se rientrano nel
+campo d’applicazione degli articoli 33e capoverso 1 lettera a e 33f capoverso 1 della
+legge:
+a.
+
+operazioni su valori mobiliari per attuare la propria decisione di effettuare
+un’operazione su valori mobiliari, in particolare l’acquisto da parte dell’offerente potenziale di valori mobiliari della società mirata in vista della pubblicazione di un’offerta pubblica di acquisto, a condizione che la decisione
+non sia stata presa sulla base di un’informazione privilegiata;
+
+b.
+
+le operazioni su valori mobiliari della Confederazione, dei Cantoni, dei
+Comuni e della Banca nazionale svizzera (BNS) nell’ambito dei loro compiti
+pubblici, a condizione che non siano effettuate a scopo d’investimento.
+
+Art. 55g
+
+Comunicazione ammessa di informazioni privilegiate
+
+La comunicazione di un’informazione privilegiata a una persona non rientra nel
+campo d’applicazione dell’articolo 33e capoverso 1 lettera b della legge se:
+
+22
+
+a.
+
+questa persona necessita dell’informazione privilegiata per adempiere i suoi
+obblighi legali o contrattuali; o
+
+b.
+
+la comunicazione è indispensabile in vista della conclusione di un contratto e
+il detentore dell’informazione:
+1. avverte il destinatario che non è consentito sfruttare l’informazione
+privilegiata, e
+2. documenta la trasmissione dell’informazione privilegiata e l’avvertimento ai sensi del numero 1.
+
+Borse e commercio di valori mobiliari. O
+
+954.11
+
 Capitolo 6: Relazioni con l’estero
 Art. 56
 
@@ -1257,12 +1560,6 @@ Dominazione estera
 1 Le borse e i commercianti organizzati secondo il diritto svizzero sono ritenuti
 
 dominati dall’estero se persone straniere che possiedono partecipazioni determinanti
-18
-
-Borse e commercio di valori mobiliari. O
-
-954.11
-
 vi partecipano direttamente o indirettamente con oltre la metà dei diritti di voto o vi
 esercitano altrimenti un influsso determinante.
 2 Si considerano persone straniere:
@@ -1287,15 +1584,45 @@ comunicano alla FINMA tutti i fatti che lasciano presupporre una dominazione
 estera della borsa o del commerciante o un cambiamento delle persone straniere che
 possiedono partecipazioni determinanti.
 5 Alle banche sotto dominazione estera si applicano esclusivamente le prescrizioni
-della legge federale dell’8 novembre 193436 su le banche e le casse di risparmio.
+della legge federale dell’8 novembre 193439 su le banche e le casse di risparmio.
 
 Capitolo 7: Disposizioni finali
 Art. 57
 
 Modificazione del diritto vigente
 
-…37
-Art. 5838
+…40
+Art. 5841
+
+Disposizione transitoria della modifica del 10 aprile 2013
+
+1 Fatto salvo l’articolo 55c, il riacquisto di titoli di partecipazione propri al prezzo di
+
+mercato nell’ambito di un programma di riacquisto in corso al momento dell’entrata
+in vigore della modifica del 10 aprile 2013 è ammesso, se le condizioni di cui
+all’articolo 55b capoverso 1 lettere c–h sono rispettate dall’entrata in vigore. L’articolo 55b capoversi 3 e 4 è applicabile.
+
+39
+40
+41
+
+RS 952.0
+Le mod. possono essere consultate alla RU 1997 85.
+Nuovo testo giusta il n. I dell’O del 10 apr. 2013, in vigore dal 1° mag. 2013
+(RU 2013 1111).
+
+23
+
+954.11
+
+Borse e commercio di valori mobiliari
+
+2 Fatto salvo l’articolo 55c, il riacquisto di titoli di partecipazione propri al prezzo
+
+fisso o mediante emissione di opzioni put nell’ambito di un programma di riacquisto
+in corso al momento dell’entrata in vigore della modifica del 10 aprile 2013 è
+ammesso, se le condizioni di cui all’articolo 55b capoverso 2 lettere c e d sono
+rispettate dall’entrata in vigore. L’articolo 55b capoversi 3 e 4 è applicabile.
 Art. 59
 
 Entrata in vigore
@@ -1305,24 +1632,11 @@ Entrata in vigore
 so 2.
 2 L’entrata in vigore degli articoli 54 e 55, nonché dell’articolo 58 capoversi 8 a 11
 
-sarà stabilita ulteriormente.39
+sarà stabilita ulteriormente.42
 
-36
-37
-38
-39
+42
 
-RS 952.0
-Le mod. possono essere consultate alla RU 1997 85.
-Abrogato dal n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5363).
+24
+
 L’entrata in vigore è stata fissata al 1° gen. 1998 dall’art. 2 dell’O del 13 ago. 1997
 (RU 1997 2044).
-
-19
-
-954.11
-
-20
-
-Borse e commercio di valori mobiliari
