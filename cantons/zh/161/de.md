@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/161-079.html"
+version: "2013-05-01"
+source: "https://zh.odat.ch/cc/161-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -415,7 +415,7 @@ Die Stimmberechtigten wählen an der Urne:
 - b. die Mitglieder und die Präsidentin oder der Präsident des Gemeinderates und der Schulpflege,
 - c. die Friedensrichterinnen und Friedensrichter.
 
-<sup>2</sup> Soweit vorhanden und nicht aus Mitgliedern des Gemeinderates bestehend werden die in § 40 Abs. 1 lit. b und c genannten Organe durch den Grossen Gemeinderat gewählt. Die Gemeindeordnung kann die Urnenwahl vorschreiben.
+<sup>2</sup> Soweit vorhanden und nicht aus Mitgliedern des Gemeinderates bestehend, werden die in § 40 Abs. 1 lit. b und c genannten Organe durch den Grossen Gemeinderat gewählt. Die Gemeindeordnung kann die Urnenwahl vorschreiben.
 
 <sup>3</sup> § 40 Abs. 2 ist auch in Gemeinden mit Grossem Gemeinderat anwendbar.
 
@@ -567,8 +567,8 @@ Die Verordnung regelt, durch welche Angaben die Namen auf den Wahlvorschlägen u
 <sup>1</sup> Der Regierungsrat legt das Datum einer Volksabstimmung so fest, dass sie innert sieben Monaten durchgeführt wird
 
 - a. ab endgültiger Verabschiedung einer Vorlage durch den Kantonsrat, wenn diese dem obligatorischen Referendum untersteht,
-- b. ab Feststellung des Zustandekommens eines fakultativen Referendums,
-- c. ab Stellungnahme des Kantonsrates zu einem Volksreferendum mit Gegenvorschlag von Stimmberechtigten.
+- b. ab Feststellung des Zustandekommens eines fakultativen Referendums.
+- c. ... 31
 
 <sup>2</sup> Die Fristvorgaben der §§ 132 und 137 sowie von Art. 37 Abs. 2 KV[^19] bleiben vorbehalten.
 
@@ -628,7 +628,7 @@ Die Verordnung regelt, durch welche Angaben die Namen auf den Wahlvorschlägen u
 
 <sup>2</sup> In Gemeinden ohne Grossen Gemeinderat werden neben den Angaben gemäss Abs. 1 lit. a und c die wesentlichen Vor- und Nachteile der Vorlage sowie die Anträge des Gemeinderates und der Rechnungsprüfungskommission in den Beleuchtenden Bericht aufgenommen.
 
-<sup>3</sup> Der Beleuchtende Bericht wird in der Regel von der Exekutive verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1 lit. b oder mit der Stellungnahme zu einem Referendum mit Gegenvorschlag von Stimmberechtigten beauftragen.[^7]
+<sup>3</sup> Der Beleuchtende Bericht wird in der Regel von der Exekutive verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1 lit. b beauftragen.[^20]
 
 <sup>4</sup> Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
 
@@ -842,7 +842,7 @@ Kreiswahlvorsteherschaft ist
 - XV. das Wahlbüro der Gemeinde Elgg,
 - d. in den übrigen Wahlkreisen das Wahlbüro des Bezirkshauptortes.
 
-###### § 88[^20] c. Sitzzuteilung
+###### § 88[^21] c. Sitzzuteilung
 
 <sup>1</sup> Die Zahl der Personen, die in einem Wahlkreis wohnhaft sind, wird durch den Zuteilungs-Divisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze, die im betreffenden Wahlkreis zu vergeben sind.
 
@@ -886,7 +886,7 @@ Kreiswahlvorsteherschaft ist
 
 <sup>5</sup> Die Direktion teilt den Vertreterinnen und Vertretern der Wahlvorschläge die Listennummer bis zum achten Freitag vor der Wahl mit.
 
-###### § 93[^20] b. Listenverbindung
+###### § 93[^21] b. Listenverbindung
 
 Listenverbindungen sind ausgeschlossen.
 
@@ -939,9 +939,9 @@ Neben den in § 71 lit. a und b genannten Werten ermittelt das Wahlbüro zusätz
 
 <sup>2</sup> Ergeben sich bei der Oberzuteilung oder der Unterzuteilung mehrere Lösungen, welche die in den §§ 103 und 104 genannten Bedingungen gleichermassen erfüllen, so zieht die Vorsteherin oder der Vorsteher der Direktion das Los.
 
-###### § 101a[^21]
+###### § 101a[^22]
 
-###### § 102[^20] b. Listengruppen
+###### § 102[^21] b. Listengruppen
 
 <sup>1</sup> Die Listen mit gleicher Bezeichnung bilden im Kanton eine Listengruppe.
 
@@ -949,7 +949,7 @@ Neben den in § 71 lit. a und b genannten Werten ermittelt das Wahlbüro zusätz
 
 <sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn wenigstens eine ihrer Listen mindestens 5 Prozent aller Parteistimmen des betreffenden Wahlkreises erhalten hat.
 
-###### § 103[^20] c. Oberzuteilung auf die Listengruppen
+###### § 103[^21] c. Oberzuteilung auf die Listengruppen
 
 <sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis heisst Wählerzahl der Liste.
 
@@ -957,7 +957,7 @@ Neben den in § 71 lit. a und b genannten Werten ermittelt das Wahlbüro zusätz
 
 <sup>3</sup> Die Direktion legt den Kantons-Wahlschlüssel so fest, dass 180 Sitze vergeben werden, wenn gemäss Abs. 2 vorgegangen wird.
 
-###### § 104[^20] d. Unterzuteilung auf die Listen
+###### § 104[^21] d. Unterzuteilung auf die Listen
 
 <sup>1</sup> Die Parteistimmenzahl einer Liste wird durch den Wahlkreis-Divisor und den Listengruppen-Divisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze dieser Liste.
 
@@ -994,7 +994,7 @@ Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Be
 
 ###### § 109[^7] Ständerat
 
-<sup>1</sup> Für die Beteiligung von Auslandschweizerinnen und Auslandschweizern an den Ständeratswahlen gelten die Bestimmungen des Bundesgesetzes über die politischen Rechte der Auslandschweizer vom 19. Dezember 1975[^22] sinngemäss.
+<sup>1</sup> Für die Beteiligung von Auslandschweizerinnen und Auslandschweizern an den Ständeratswahlen gelten die Bestimmungen des Bundesgesetzes über die politischen Rechte der Auslandschweizer vom 19. Dezember 1975[^23] sinngemäss.
 
 <sup>2</sup> Nach Erneuerungswahlen nehmen neu Gewählte erst dann Einsitz im Ständerat, wenn beide Mitglieder rechtskräftig gewählt sind.
 
@@ -1020,7 +1020,7 @@ Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Be
 
 Bei Neuwahlen und Bestätigungswahlen der Pfarrer beziehungsweise Pfarrerinnen ist die Kirchenpflege die wahlleitende Behörde.
 
-###### § 114[^23]
+###### § 114[^24]
 
 ###### § 115[^10] b. Unvereinbarkeit und vorzeitige Entlassung
 
@@ -1062,7 +1062,7 @@ Die kantonalen kirchlichen Körperschaften regeln die Unvereinbarkeit und die vo
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### § 119[^21]
+###### § 119[^22]
 
 ###### § 120 Gegenstand, Urheberschaft und Form
 
@@ -1097,7 +1097,7 @@ Die kantonalen kirchlichen Körperschaften regeln die Unvereinbarkeit und die vo
 - c. das Datum der Veröffentlichung im Amtsblatt,
 - d. eine vorbehaltlose Rückzugsklausel,
 - e. die Namen und Adressen der Mitglieder des Initiativkomitees,
-- f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^24]).
+- f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^25]).
 
 <sup>2</sup> Der Titel und die Begründung der Initiative dürfen nicht irreführend, ehrverletzend oder übermässig lang sein, keine kommerzielle oder persönliche Werbung enthalten und zu keinen Verwechslungen Anlass geben.
 
@@ -1290,21 +1290,21 @@ Liegt eine ausformulierte Initiative vor und hat der Kantonsrat dazu einen dem f
 
 # IV. Teil: Kantonales Referendum
 
-###### § 140[^7] Gegenstand, Urheberschaft, Fristen
+###### § 140[^20] Gegenstand, Urheberschaft, Fristen
 
-Gegenstand, Urheberschaft und Fristen des Referendums bestimmen sich nach Art. 32, 33 und 35 KV[^19].
+Gegenstand, Urheberschaft und Fristen des Referendums bestimmen sich nach Art. 32 und 33 KV[^19].
 
 ###### § 141[^7] Dringliche Inkraftsetzung
 
 Unter den Voraussetzungen von Art. 37 Abs. 1 KV[^19] kann der Kantonsrat ein Gesetz sofort oder auf ein späteres Datum in Kraft setzen.
 
-###### § 142[^7] Einfaches Volksreferendum – a. Unterschriften
+###### § 142 Volksreferendum – a. Unterschriften
 
-<sup>1</sup> Die Unterschriftenlisten für ein einfaches Volksreferendum enthalten folgende Angaben:
+<sup>1</sup> Die Unterschriftenlisten für ein Volksreferendum enthalten folgende Angaben:[^20]
 
 - a. die Gemeinde, in der die unterzeichnenden Personen ihren politischen Wohnsitz haben,
 - b. die Bezeichnung und das Datum des Beschlusses, über den die Volksabstimmung verlangt wird,
-- c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^24]).
+- c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^25]).
 
 <sup>2</sup> Die Unterzeichnung der Unterschriftenliste richtet sich nach den entsprechenden Bestimmungen über die Volksinitiative.
 
@@ -1312,53 +1312,17 @@ Unter den Voraussetzungen von Art. 37 Abs. 1 KV[^19] kann der Kantonsrat ein Ges
 
 <sup>4</sup> Das Referendumskomitee bezeichnet eine Vertreterin oder einen Vertreter.
 
-###### § 143[^7] b. Zustandekommen
+###### § 143[^20] b. Zustandekommen
 
-<sup>1</sup> Die Prüfung der Unterzeichnungen und das Zustandekommen eines einfachen Volksreferendums richten sich nach den entsprechenden Bestimmungen über die Volksinitiative.
+<sup>1</sup> Die Prüfung der Unterzeichnungen und das Zustandekommen eines Volksreferendums richten sich nach den entsprechenden Bestimmungen über die Volksinitiative.
 
 <sup>2</sup> Die Direktion stellt innert drei Monaten nach Einreichung der Unterschriftenlisten fest, ob das Referendum zustande gekommen ist. Der Entscheid wird veröffentlicht.
 
-<sup>3</sup> Das Zustandekommen eines einfachen Volksreferendums wird nicht geprüft, wenn gegen die betreffende Vorlage ein Kantonsratsreferendum, ein Gemeindereferendum oder ein Referendum mit Gegenvorschlag von Stimmberechtigten zustande gekommen ist.
+<sup>3</sup> Das Zustandekommen eines Volksreferendums wird nicht geprüft, wenn gegen die betreffende Vorlage ein Kantonsratsreferendum oder ein Gemeindereferendum zustande gekommen ist.
 
-###### § 143a[^18] Referendum mit Gegenvorschlag – a. Allgemeines
+§§ 143 a–143 d.[^26]
 
-<sup>1</sup> Das Referendum mit Gegenvorschlag von Stimmberechtigten gemäss Art. 35 KV[^19] kann gegen Vorlagen des Kantonsrates ergriffen werden, die dem fakultativen Referendum unterstehen. Es ist ausgeschlossen bei Gegenvorschlägen des Kantonsrates zu Volksinitiativen, wenn diese nur bedingt zurückgezogen worden sind.
-
-<sup>2</sup> Die Bestimmungen über das einfache Volksreferendum gelten auch für das Referendum mit Gegenvorschlag, soweit nichts Abweichendes geregelt ist.
-
-<sup>3</sup> Für die rechtsetzungstechnische Bereinigung des Gegenvorschlags gilt § 129 sinngemäss.
-
-###### § 143b[^18] b. Listen
-
-<sup>1</sup> Die Unterschriftenlisten enthalten die Angaben gemäss § 142 Abs. 1, ferner
-
-- a. einen Titel,
-- b. den Wortlaut der anders zu fassenden Bestimmungen sowie die Bezeichnung der Bestimmungen der Vorlage des Kantonsrates, die unverändert bleiben oder aufgehoben werden sollen,
-- c. eine kurze Begründung.
-
-<sup>2</sup> Spätestens zu Beginn der Unterschriftensammlung reicht das Referendumskomitee der Direktion eine Unterschriftenliste ein.
-
-<sup>3</sup> Das Referendumskomitee kann der Direktion die Unterschriftenliste zur Vorprüfung im Sinne von § 124 einreichen. Das Ergebnis der Vorprüfung bindet später entscheidende Instanzen nicht.
-
-###### § 143c[^18] c. Zustandekommen und Gültigkeit
-
-<sup>1</sup> Eine stimmberechtigte Person kann verschiedene Referenden mit Gegenvorschlag wie auch ein einfaches Referendum unterzeichnen.
-
-<sup>2</sup> Die Unterschriftenzahlen der einzelnen Referenden werden nicht zusammengezählt.
-
-<sup>3</sup> Für die Gültigkeit eines Referendums mit Gegenvorschlag gelten im Übrigen die Bestimmungen über Volksinitiativen sinngemäss.
-
-###### § 143d[^18] d. Stellungnahme
-
-<sup>1</sup> Der Regierungsrat erstattet dem Kantonsrat innert vier Monaten nach Einreichung des Referendums mit Gegenvorschlag Bericht und Antrag über dessen Gültigkeit und Inhalt.
-
-<sup>2</sup> Der Kantonsrat entscheidet innert weiteren drei Monaten über die Gültigkeit des Referendums und beschliesst eine Abstimmungsempfehlung zuhanden der Stimmberechtigten.
-
-<sup>3</sup> Hält er den Gegenvorschlag für vollständig ungültig, gilt das Begehren als einfaches Volksreferendum.
-
-<sup>4</sup> Der Kantonsrat kann auf die von ihm verabschiedete Vorlage nicht zurückkommen.
-
-###### § 143e[^18] Gemeindereferendum
+###### § 143a[^18][^27] Gemeindereferendum
 
 Die Direktion stellt innert einem Monat nach Einreichung eines Gemeindereferendums fest, ob es zustande gekommen ist, und veröffentlicht den Entscheid.
 
@@ -1390,7 +1354,7 @@ Ist das Referendum nicht ergriffen worden oder nicht zustande gekommen, stellt d
 
 <sup>2</sup> Der Schutz der politischen Rechte des Bundes richtet sich nach Bundesrecht.
 
-§§ 147–152.[^25]
+§§ 147–152.[^28]
 
 ###### § 153 Strafbestimmungen
 
@@ -1430,19 +1394,25 @@ Mit Inkrafttreten dieses Gesetzes werden das Wahlgesetz vom 4. September 1983 un
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-- a. Das Gemeindegesetz vom 6. Juni 1926: . . .[^26]
-- b. Das Kantonsratsgesetz vom 5. April 1981: . . .[^26]
-- c. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^26]
-- d. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^26]
-- e. Das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963: . . .[^26]
-- f. Das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^26]
-- g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^26]
+- a. Das Gemeindegesetz vom 6. Juni 1926: . . .[^29]
+- b. Das Kantonsratsgesetz vom 5. April 1981: . . .[^29]
+- c. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^29]
+- d. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^29]
+- e. Das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963: . . .[^29]
+- f. Das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^29]
+- g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^29]
 
 # Übergangsbestimmung zur Änderung vom 9. Juli 2007
 
 (OS 62, 429)
 
 Üben Personen am Datum des Inkrafttretens dieser Gesetzesänderung Ämter aus, die aufgrund dieser Gesetzesänderung unvereinbar sind, so dürfen sie diese weiterhin bekleiden, längstens bis zum Ablauf der ordentlichen Amtsdauer eines der beiden Ämter.
+
+# Übergangsbestimmung zur Änderung vom 23. April 2012
+
+(OS 68, 133)
+
+Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 58, 289.
@@ -1463,13 +1433,16 @@ Die nachfolgenden Erlasse werden wie folgt geändert:
 [^17]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 [^18]: Eingefügt durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 [^19]: LS 101.
-[^20]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^21]: Aufgehoben durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-[^22]: SR 161.5.
-[^23]: Aufgehoben durch Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^24]: SR 311.0.
-[^25]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^26]: Text siehe OS 58, 289.
-[^27]: LS 182.1.
-[^28]: SR 101.
-[^29]: Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^20]: Fassung gemäss G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
+[^21]: Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^22]: Aufgehoben durch G vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^23]: SR 161.5.
+[^24]: Aufgehoben durch Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^25]: SR 311.0.
+[^26]: Aufgehoben durch G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
+[^27]: Nummerierung gemäss G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
+[^28]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^29]: Text siehe OS 58, 289.
+[^30]: LS 182.1.
+[^31]: SR 101.
+[^32]: Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
