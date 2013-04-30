@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 35.01"
 title: "Règlement d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177484/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/177485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31609"
 format: "pdf"
 ---
@@ -39,12 +39,12 @@ des subventions.
 Coordination
 
 3 Le département coordonne les activités de toutes les institutions privées ou publiques, subventionnées ou non.
-Art. 3 Secrétariat aux institutions
-1 L’office de la jeunesse est chargé de l’application de la loi et du présent règlement.
-2 Le secrétariat aux institutions (ci-après : secrétariat) est chargé du contrôle et de la coordination des institutions tant sur le plan qualitatif, au sens de l’article 7, lettre b, de la loi, que
-sur le plan de la gestion financière.
-3 Le secrétariat collabore principalement avec les institutions et les services officiels de placement ainsi qu’avec l’ensemble des partenaires concernés.
-4 Le secrétariat exécute les tâches de l’office de liaison au sens de l’article 11, alinéa 5, de l’ordonnance sur les prestations de la Confédération dans le domaine de l’exécution des
+Art. 3 Service d'autorisation et de surveillance des lieux de placement (6)
+1 L’office de l’enfance et de la jeunesse (6) est chargé de l’application de la loi et du présent règlement.
+2 Le service d'autorisation et de surveillance des lieux de placement (6) (ci‑après : service (6)) est chargé du contrôle et de la coordination des institutions tant sur le plan qualitatif, au
+sens de l’article 7, lettre b, de la loi, que sur le plan de la gestion financière.
+3 Le service (6) collabore principalement avec les institutions et les services officiels de placement ainsi qu’avec l’ensemble des partenaires concernés.
+4 Le service (6) exécute les tâches de l’office de liaison au sens de l’article 11, alinéa 5, de l’ordonnance sur les prestations de la Confédération dans le domaine de l’exécution des
 peines et mesures, du 29 octobre 1986.
 
 Chapitre II Contrôle et subventions
@@ -68,14 +68,14 @@ rééducation,
 Section 2 Octroi des subventions à l’exploitation
 Art. 5 Demande
 1 Les institutions qui désirent être subventionnées pour leur fonctionnement préparent une demande écrite.
-2 La demande doit être déposée auprès du secrétariat.
+2 La demande doit être déposée auprès du service (6).
 Art. 6 Directives
 1 Le département édicte des directives quant aux pièces et renseignements à fournir afin que l’autorité ait une vision complète de l’activité et du financement de l’institution et de son
 coût.
 2 Les directives déterminent en outre les délais à tenir et donnent notamment des instructions pour la tenue et la présentation du budget et des comptes ainsi que pour une gestion
 économique et efficace des ressources mises à disposition.
 Art. 7 Examen
-1 Le secrétariat examine, sur la base des informations fournies dans la demande, la pertinence du projet de fonctionnement, notamment la dotation en personnel, en fonction de la
+1 Le service (6) examine, sur la base des informations fournies dans la demande, la pertinence du projet de fonctionnement, notamment la dotation en personnel, en fonction de la
 réalisation des conditions et charges prévues.
 2 Il peut solliciter un complément d’information et auditionner les personnes à l’origine de la demande.
 3 Son examen donne lieu à un préavis sur le principe, la durée et le montant des subventions à porter au budget par le Conseil d’Etat.
@@ -157,7 +157,7 @@ subventionnées ou non.
 2 La commission examine les diverses méthodes d’éducation spécialisée et fait des propositions en la matière.
 3 Elle s’entoure de tous les renseignements nécessaires. Elle est habilitée à demander aux services de l’administration les informations nécessaires à l’accomplissement de sa mission.
 4 Elle fournit des éléments pouvant servir de base aux décisions du département.
-5 Elle préavise l’ouverture, la fermeture ou la modification des institutions en fonction des besoins recensés par le secrétariat.
+5 Elle préavise l’ouverture, la fermeture ou la modification des institutions en fonction des besoins recensés par le service (6).
 6 Elle propose toute investigation ou recherche d’information qui lui paraît utile.
 
 Chapitre IV Dispositions finales et transitoires
@@ -171,30 +171,13 @@ Intitulé
 
 J 6 35.01
 
-R d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions
-genevoises d’éducation spécialisée pour mineurs et jeunes adultes
+R d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises
+d’éducation spécialisée pour mineurs et jeunes adultes
 
 Date
-d'adoption
-
 Entrée en
-vigueur
-
-02.11.1994
-
-10.11.1994
-
-28.02.2006
-10.03.2010
-18.05.2010
-01.01.2011
-03.09.2012
-
-28.02.2006
-01.06.2010
-18.05.2010
-01.01.2011
-03.09.2012
+d'adoption vigueur
+02.11.1994 10.11.1994
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/1b, 9/3, 10/1b, 10/3, 10/4)
@@ -202,3 +185,12 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1, 17/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (14)
 5. n.t. : rectification selon 7C/1, B 2 05 (9/1b, 9/3, 10/1b, 10/3, 10/4)
+6. n.t. : Remplacement de « office de la jeunesse », « secrétariat aux institutions » et « secrétariat » par « office de l’enfance et de la jeunesse », « service d'autorisation et
+de surveillance des lieux de placement » et « service » : 3 (note), 3/1, 3/2, 3/3, 3/4, 5/2, 7/1, 21/5
+
+28.02.2006 28.02.2006
+10.03.2010 01.06.2010
+18.05.2010 18.05.2010
+01.01.2011 01.01.2011
+03.09.2012 03.09.2012
+24.04.2013 01.05.2013
