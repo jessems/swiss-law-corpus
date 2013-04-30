@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/126677/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/126683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ im betreffenden Gemeinwesen politischen Wohnsitz hat,
 von der Ausübung der politischen Rechte auf Bundesebene nicht
 ausgeschlossen ist.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 1
 
@@ -150,7 +150,7 @@ welche Aufgaben des Regierungsrates durch die Direktion wahrgenommen werden.
 § 13.18 Bei der Wahl des Kantonsrates unterstützen die Kreiswahl- Kreiswahlvorsteherschaft
 vorsteherschaften die wahlleitende Behörde.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 3
 
@@ -245,7 +245,7 @@ e. die erforderlichen statistischen Auswertungen vornimmt.
 Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und
 -abstimmungen auf der Ebene des Kantons und der Bezirke zu verwenden.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 5
 
@@ -324,7 +324,7 @@ d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem
 Amt und jeder andern Anstellung auf der Ebene des Kantons oder
 eines Bezirks.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 7
 
@@ -412,7 +412,7 @@ mit der Konstituierung des neu gewählten Organs, bei Organen mit
 einem Mitglied mit dem Amtsantritt.
 3 Die Amtsdauer endet mit dem Beginn der Amtsdauer des erneuerten Organs.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 9
 
@@ -516,7 +516,7 @@ Gemeindeversammlung vorsieht:
 2. Gesundheitsbehörde (Mitglieder),
 3. Gemeindeammänner und Betreibungsbeamte,
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 11
 
@@ -548,7 +548,7 @@ a. die Mitglieder des Grossen Gemeinderates,
 b. die Mitglieder und die Präsidentin oder der Präsident des Gemeinderates und der Schulpflege,
 c. die Friedensrichterinnen und Friedensrichter.
 2 Soweit vorhanden und nicht aus Mitgliedern des Gemeinderates
-bestehend werden die in § 40 Abs. 1 lit. b und c genannten Organe
+bestehend, werden die in § 40 Abs. 1 lit. b und c genannten Organe
 durch den Grossen Gemeinderat gewählt. Die Gemeindeordnung
 kann die Urnenwahl vorschreiben.
 3 § 40 Abs. 2 ist auch in Gemeinden mit Grossem Gemeinderat
@@ -613,7 +613,7 @@ bare Personen genannt sein, als Stellen zu besetzen sind.
 2 Jede Person darf höchstens auf einem der Wahlvorschläge und
 dort höchstens einmal genannt sein.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 13
 
@@ -700,7 +700,7 @@ einen Sonntag zwischen dem Weihnachts- und dem Berchtoldstag.
 2 Die Wahl- und Abstimmungstage werden, soweit möglich, mit
 jenen des Bundes zusammengelegt.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 15
 
@@ -720,9 +720,8 @@ Abstimmungen
 
 § 59.21 1 Der Regierungsrat legt das Datum einer Volksabstimmung so fest, dass sie innert sieben Monaten durchgeführt wird
 a. ab endgültiger Verabschiedung einer Vorlage durch den Kantonsrat, wenn diese dem obligatorischen Referendum untersteht,
-b. ab Feststellung des Zustandekommens eines fakultativen Referendums,
-c. ab Stellungnahme des Kantonsrates zu einem Volksreferendum
-mit Gegenvorschlag von Stimmberechtigten.
+b. ab Feststellung des Zustandekommens eines fakultativen Referendums.
+c. . . .31
 2 Die Fristvorgaben der §§ 132 und 137 sowie von Art. 37 Abs. 2
 KV5 bleiben vorbehalten.
 3 Liegen zwei einander ausschliessende Vorlagen vor, bringt sie der
@@ -786,7 +785,7 @@ Abstimmungsempfehlung des Parlaments und die Abstimmungsempfehlung des Exekutivo
 2 In Gemeinden ohne Grossen Gemeinderat werden neben den
 Angaben gemäss Abs. 1 lit. a und c die wesentlichen Vor- und Nachteile der Vorlage sowie die Anträge des Gemeinderates und der Rechnungsprüfungskommission in den Beleuchtenden Bericht aufgenommen.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 17
 
@@ -797,7 +796,7 @@ Gesetz über die politischen Rechte (GPR)
 3 Der Beleuchtende Bericht wird in der Regel von der Exekutive
 verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen
 oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1
-lit. b oder mit der Stellungnahme zu einem Referendum mit Gegenvorschlag von Stimmberechtigten beauftragen.21
+lit. b beauftragen.30
 4 Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange
 Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
 
@@ -881,7 +880,7 @@ d.21 unter den massgebenden Stimmen bei Abstimmungen:
 e. unter den massgebenden Stimmen bei Wahlen: die Zahl der Stimmen, die jede kandidierende Person erhalten hat.
 21
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 19
 
@@ -972,7 +971,7 @@ Protokoll festgehalten, das von der Präsidentin oder dem Präsidenten
 und von der Sekretärin oder dem Sekretär der wahlleitenden Behörde
 unterzeichnet wird.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 21
 
@@ -1083,7 +1082,7 @@ kreise und dort höchstens zweimal genannt sein.
 a. Inhalt
 2 Die vorgeschlagene Person muss schriftlich bestätigen, die Kandidatur anzunehmen.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 23
 
@@ -1175,7 +1174,7 @@ kandidierende Person erhalten hat (Kandidatenstimmen), und die
 Zahl der Zusatzstimmen jeder Liste,
 c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 25
 
@@ -1275,7 +1274,7 @@ ihrer Vereidigung.
 sind die Wahlvorschläge bis spätestens am elften Donnerstag vor dem
 Wahltag (73. Tag) der Direktion einzureichen.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 27
 
@@ -1371,7 +1370,7 @@ allen Teilen konkret formulierter Beschlussentwurf in seiner endgültigen, vollz
 3 Eine Initiative in der Form der allgemeinen Anregung umschreibt
 das Begehren, ohne den Konkretisierungsgrad gemäss Abs. 2 zu erreichen.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 29
 
@@ -1459,7 +1458,7 @@ Anliegen der Initiative enthält und noch ein sinnvolles Ganzes ergibt.
 Bereinigung des Initiativtextes beschliessen, sofern die Mehrheit der
 Mitglieder des Initiativkomitees den Änderungen zustimmt.
 2 Der bereinigte Text wird dem Initiativkomitee zugestellt und veröffentlicht.
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 31
 
@@ -1544,7 +1543,7 @@ und einen Gegenvorschlag, findet eine Volksabstimmung über die beiden Vorlagen 
 der Kantonsrat den Gegenvorschlag vorziehe.
 4 Der Kantonsrat beschliesst innert der in der Verordnung bezeichneten Frist.
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 33
 
@@ -1637,7 +1636,7 @@ Entscheid des
 a. bei Initiativen in der Form des ausgearbeiteten Entwurfs: Zustim- Kantonsrates
 mung oder Ablehnung der Initiative,
 
-1. 1. 13 - 79
+1. 4. 13 - 80
 
 35
 
@@ -1661,7 +1660,8 @@ Gegenstand,
 Urheberschaft,
 Fristen
 
-§ 140.21 Gegenstand, Urheberschaft und Fristen des Referendums bestimmen sich nach Art. 32, 33 und 35 KV5.
+§ 140.30 Gegenstand, Urheberschaft und Fristen des Referendums
+bestimmen sich nach Art. 32 und 33 KV5.
 
 Dringliche
 Inkraftsetzung
@@ -1670,11 +1670,10 @@ Inkraftsetzung
 der Kantonsrat ein Gesetz sofort oder auf ein späteres Datum in Kraft
 setzen.
 
-Einfaches
-Volksreferendum21
+Volksreferendum
 a. Unterschriften
 
-§ 142.21 1 Die Unterschriftenlisten für ein einfaches Volksreferendum enthalten folgende Angaben:
+§ 142. 1 Die Unterschriftenlisten für ein Volksreferendum enthalten folgende Angaben:30
 a. die Gemeinde, in der die unterzeichnenden Personen ihren politischen Wohnsitz haben,
 b. die Bezeichnung und das Datum des Beschlusses, über den die
 Volksabstimmung verlangt wird,
@@ -1687,48 +1686,46 @@ Gemeinden sortiert einzureichen.
 4 Das Referendumskomitee bezeichnet eine Vertreterin oder einen
 Vertreter.
 
+b. Zustandekommen
+
+§ 143.30 1 Die Prüfung der Unterzeichnungen und das Zustandekommen eines Volksreferendums richten sich nach den entsprechenden Bestimmungen über die Volksinitiative.
 36
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
-§ 143.21 1 Die Prüfung der Unterzeichnungen und das Zustande- b. Zustandekommen eines einfachen Volksreferendums richten sich nach den ent- kommen
-sprechenden Bestimmungen über die Volksinitiative.
 2 Die Direktion stellt innert drei Monaten nach Einreichung der
 Unterschriftenlisten fest, ob das Referendum zustande gekommen ist.
 Der Entscheid wird veröffentlicht.
-3 Das Zustandekommen eines einfachen Volksreferendums wird
-nicht geprüft, wenn gegen die betreffende Vorlage ein Kantonsratsreferendum, ein Gemeindereferendum oder ein Referendum mit
-Gegenvorschlag von Stimmberechtigten zustande gekommen ist.
-§ 143 a.20 1 Das Referendum mit Gegenvorschlag von Stimmbe- Referendum mit
-rechtigten gemäss Art. 35 KV5 kann gegen Vorlagen des Kantonsrates Gegenvorschlag
-ergriffen werden, die dem fakultativen Referendum unterstehen. Es ist a. Allgemeines
-ausgeschlossen bei Gegenvorschlägen des Kantonsrates zu Volksinitiativen, wenn diese nur bedingt zurückgezogen worden sind.
-2 Die Bestimmungen über das einfache Volksreferendum gelten
-auch für das Referendum mit Gegenvorschlag, soweit nichts Abweichendes geregelt ist.
-3 Für die rechtsetzungstechnische Bereinigung des Gegenvorschlags
-gilt § 129 sinngemäss.
-§ 143 b.20 1 Die Unterschriftenlisten enthalten die Angaben gemäss b. Listen
-§ 142 Abs. 1, ferner
-a. einen Titel,
-b. den Wortlaut der anders zu fassenden Bestimmungen sowie die
-Bezeichnung der Bestimmungen der Vorlage des Kantonsrates, die
-unverändert bleiben oder aufgehoben werden sollen,
-c. eine kurze Begründung.
-2 Spätestens zu Beginn der Unterschriftensammlung reicht das
-Referendumskomitee der Direktion eine Unterschriftenliste ein.
-3 Das Referendumskomitee kann der Direktion die Unterschriftenliste zur Vorprüfung im Sinne von § 124 einreichen. Das Ergebnis
-der Vorprüfung bindet später entscheidende Instanzen nicht.
-§ 143 c.20 1 Eine stimmberechtigte Person kann verschiedene Re- c. Zustandeferenden mit Gegenvorschlag wie auch ein einfaches Referendum kommen und
-Gültigkeit
-unterzeichnen.
-2 Die Unterschriftenzahlen der einzelnen Referenden werden nicht
-zusammengezählt.
-3 Für die Gültigkeit eines Referendums mit Gegenvorschlag gelten
-im Übrigen die Bestimmungen über Volksinitiativen sinngemäss.
+3 Das Zustandekommen eines Volksreferendums wird nicht geprüft, wenn gegen die betreffende Vorlage ein Kantonsratsreferendum
+oder ein Gemeindereferendum zustande gekommen ist.
 
-1. 1. 13 - 79
+§§ 143 a–143 d.31
+§ 143 a.20, 32 Die Direktion stellt innert einem Monat nach Einrei- Gemeindechung eines Gemeindereferendums fest, ob es zustande gekommen ist, referendum
+und veröffentlicht den Entscheid.
+§ 144.21 1 Die Unterschriftenliste für das Kantonsratsreferendum Kantonsratsnennt die Bezeichnung und das Datum des Beschlusses, über den die referendum
+Volksabstimmung verlangt wird.
+2 Für die Unterzeichnung genügt die Angabe des Namens und die
+Unterschrift.
+3 Die Geschäftsleitung des Kantonsrates stellt das Zustandekommen fest und veröffentlicht den Entscheid.
+§ 144 a.20 Hat der Kantonsrat eine Teil- oder eine Varianten- Teil- und
+abstimmung nach Art. 34 Abs. 1 KV5 beschlossen, wird den Stimm- Variantenabstimmung
+berechtigten im Fall einer Volksabstimmung unterbreitet:
+a. die Hauptvorlage,
+b. die Hauptvorlage ohne die umstrittenen Bestimmungen (Teilabstimmung) bzw. mit den umstrittenen Bestimmungen in der Variantenfassung,
+c. die Stichfrage.
+§ 145.21 Ist das Referendum nicht ergriffen worden oder nicht Rechtskraft
+zustande gekommen, stellt die Direktion die Rechtskraft des Kantonsratsbeschlusses fest und veröffentlicht dies.
+
+V. Teil: Rechtsschutz und Strafbestimmungen
+§ 146. 1 Der Schutz der politischen Rechte des kantonalen und Anwendbares
+kommunalen Rechts richtet sich nach dem Verwaltungsrechtspflege- Recht
+gesetz vom 24. Mai 19597.23
+2 Der Schutz der politischen Rechte des Bundes richtet sich nach
+Bundesrecht.
+
+1. 4. 13 - 80
 
 37
 
@@ -1736,62 +1733,11 @@ im Übrigen die Bestimmungen über Volksinitiativen sinngemäss.
 
 Gesetz über die politischen Rechte (GPR)
 
-d. Stellungnahme
-
-§ 143 d.20 1 Der Regierungsrat erstattet dem Kantonsrat innert
-vier Monaten nach Einreichung des Referendums mit Gegenvorschlag
-Bericht und Antrag über dessen Gültigkeit und Inhalt.
-2 Der Kantonsrat entscheidet innert weiteren drei Monaten über
-die Gültigkeit des Referendums und beschliesst eine Abstimmungsempfehlung zuhanden der Stimmberechtigten.
-3 Hält er den Gegenvorschlag für vollständig ungültig, gilt das
-Begehren als einfaches Volksreferendum.
-4 Der Kantonsrat kann auf die von ihm verabschiedete Vorlage
-nicht zurückkommen.
-
-Gemeindereferendum
-
-§ 143 e.20 Die Direktion stellt innert einem Monat nach Einreichung eines Gemeindereferendums fest, ob es zustande gekommen ist,
-und veröffentlicht den Entscheid.
-
-Kantonsratsreferendum
-
-§ 144.21 1 Die Unterschriftenliste für das Kantonsratsreferendum
-nennt die Bezeichnung und das Datum des Beschlusses, über den die
-Volksabstimmung verlangt wird.
-2 Für die Unterzeichnung genügt die Angabe des Namens und die
-Unterschrift.
-3 Die Geschäftsleitung des Kantonsrates stellt das Zustandekommen fest und veröffentlicht den Entscheid.
-
-Teil- und
-Variantenabstimmung
-
-§ 144 a.20 Hat der Kantonsrat eine Teil- oder eine Variantenabstimmung nach Art. 34 Abs. 1 KV5 beschlossen, wird den Stimmberechtigten im Fall einer Volksabstimmung unterbreitet:
-a. die Hauptvorlage,
-b. die Hauptvorlage ohne die umstrittenen Bestimmungen (Teilabstimmung) bzw. mit den umstrittenen Bestimmungen in der Variantenfassung,
-c. die Stichfrage.
-
-Rechtskraft
-
-§ 145.21 Ist das Referendum nicht ergriffen worden oder nicht
-zustande gekommen, stellt die Direktion die Rechtskraft des Kantonsratsbeschlusses fest und veröffentlicht dies.
-
-V. Teil: Rechtsschutz und Strafbestimmungen
-Anwendbares
-Recht
-
-§ 146. 1 Der Schutz der politischen Rechte des kantonalen und
-kommunalen Rechts richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 19597.23
-2 Der Schutz der politischen Rechte des Bundes richtet sich nach
-Bundesrecht.
-38
-
-Gesetz über die politischen Rechte (GPR)
-
-161
-
 §§ 147–152.24
+Strafbestimmungen
+
 § 153. Mit Busse bis zu 500 Franken wird bestraft,
-Strafa. wer unbefugt eine Wahlurne oder ein verschlossenes Stimmkuvert bestimmungen
+a. wer unbefugt eine Wahlurne oder ein verschlossenes Stimmkuvert
 öffnet,
 b. wer als Mitglied oder Hilfsperson des Wahlbüros vorsätzlich seine
 Pflichten verletzt,
@@ -1800,12 +1746,16 @@ d. wer den Anordnungen der verantwortlichen Organe des Wahlbüros zwecks Wahrung
 Abstimmungslokalitäten keine Folge leistet.
 
 VI. Teil: Übergangs- und Schlussbestimmungen
-§ 154. 1 Dieses Gesetz gilt auch für hängige Verfahren.
 Übergangsrecht
+
+§ 154. 1 Dieses Gesetz gilt auch für hängige Verfahren.
 2 Soweit ein Organ oder eine Verwaltungsstelle mit einer Angelegenheit bereits befasst ist, bleibt ihre Zuständigkeit bestehen.
-§ 155. In folgenden Gesetzen wird der Ausdruck «Wahlgesetz» Anpassung von
-oder «Gesetz über die Wahlen und Abstimmungen» durch den Aus- Bezeichnungen
-druck «Gesetz über die politischen Rechte» ersetzt:
+
+Anpassung von
+Bezeichnungen
+
+§ 155. In folgenden Gesetzen wird der Ausdruck «Wahlgesetz»
+oder «Gesetz über die Wahlen und Abstimmungen» durch den Ausdruck «Gesetz über die politischen Rechte» ersetzt:
 a. Gemeindegesetz: §§ 41 Abs. 4, 60 Abs. 1,
 b. Verwaltungsrechtspflegegesetz: § 34 Abs. 4,
 c. Gesetz über die evangelisch-reformierte Landeskirche: §§ 15 Abs. 2
@@ -1815,20 +1765,21 @@ e. Gerichtsverfassungsgesetz: § 1,
 f. Gesetz über das Sozialversicherungsgericht: § 5 b Abs. 4,
 g. Planungs- und Baugesetz: § 334 Abs. 4,
 h. Gesetz über die Zürcher Kantonalbank: § 14 Abs. 3.
-§ 156. Mit Inkrafttreten dieses Gesetzes werden das Wahlgesetz Aufhebung bisvom 4. September 1983 und das Initiativgesetz vom 1. Juni 1969 auf- herigen Rechts
-gehoben.
 
-1. 1. 13 - 79
+Aufhebung bisherigen Rechts
 
-39
+§ 156. Mit Inkrafttreten dieses Gesetzes werden das Wahlgesetz
+vom 4. September 1983 und das Initiativgesetz vom 1. Juni 1969 aufgehoben.
 
-161
-Anpassung
-anderer Erlasse
+38
 
 Gesetz über die politischen Rechte (GPR)
 
+161
+
 § 157. Die nachfolgenden Erlasse werden wie folgt geändert:
+Anpassung
+anderer Erlasse
 a. Das Gemeindegesetz vom 6. Juni 1926: . . .13
 b. Das Kantonsratsgesetz vom 5. April 1981: . . .13
 c. Das Gesetz betreffend die Organisation und Geschäftsordnung des
@@ -1842,6 +1793,10 @@ g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .13
 Üben Personen am Datum des Inkrafttretens dieser Gesetzesänderung Ämter aus, die aufgrund dieser Gesetzesänderung unvereinbar sind, so dürfen sie diese weiterhin bekleiden, längstens bis zum
 Ablauf der ordentlichen Amtsdauer eines der beiden Ämter.
 
+Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 133)
+Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine
+Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
+
 1
 
 OS 58, 289.
@@ -1852,8 +1807,19 @@ In Kraft seit 1. Januar 2005 (OS 59, 194). Vom Bund genehmigt am 5. Dezember 200
 6 LS 131.1.
 7 LS 175.2.
 8 LS 182.1.
-9 SR 101.
-10 SR 161.1.
+2
+
+1. 4. 13 - 80
+
+39
+
+161
+9
+
+Gesetz über die politischen Rechte (GPR)
+
+SR 101.
+SR 161.1.
 11 SR 161.5.
 12 SR 311.0.
 13 Text siehe OS 58, 289.
@@ -1861,17 +1827,7 @@ In Kraft seit 1. Januar 2005 (OS 59, 194). Vom Bund genehmigt am 5. Dezember 200
 2005 (OS 59, 194).
 15 Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar
 2005 (OS 59, 194).
-2
-
-40
-
-Gesetz über die politischen Rechte (GPR)
-
-161
-
-16
-
-Fassung gemäss G vom 25. Oktober 2004 (OS 60, 68). In Kraft seit 1. April
+16 Fassung gemäss G vom 25. Oktober 2004 (OS 60, 68). In Kraft seit 1. April
 2005 (OS 60, 70).
 17 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
@@ -1901,6 +1857,23 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 29 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-1. 1. 13 - 79
+10
+
+40
+
+Gesetz über die politischen Rechte (GPR)
+
+161
+
+30
+
+Fassung gemäss G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In Kraft
+seit 1. Mai 2013.
+31 Aufgehoben durch G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In
+Kraft seit 1. Mai 2013.
+32 Nummerierung gemäss G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In
+Kraft seit 1. Mai 2013.
+
+1. 4. 13 - 80
 
 41
