@@ -4,8 +4,8 @@ sr: "0.632.313.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/645"
 title: "Freihandelsabkommen vom 27. Januar 2007 zwischen den EFTA-Staaten und der Arabischen Republik Ägypten (mit Anhängen und Prot.)"
 lang: "de"
-version: "2012-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20120713/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20120713-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Schweiz provisorisch angewendet ab 1. August 2007
 Von der Bundesversammlung genehmigt am 29. Mai 20082
 In Kraft getreten am 1. September 20083
 
-(Stand am 13. Juli 2012)
+(Stand am 1. Mai 2013)
 
 Präambel
 Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen und
@@ -966,8 +966,7 @@ Rules of Procedure of the Joint Egypt-EFTA Committee
 
 16
 
-Diese Dokumente und ihre Änderungen werden weder in der AS noch der SR veröffentlicht (AS 2012 4099 4481). Sie sind nur in englischer Originalsprache verfügbar
-und können eingesehen werden auf folgender Internetseite der EFTA:
+Diese Dokumente und ihre Änderungen werden weder in der AS noch der SR veröffentlicht (AS 2012 4099 4481, 2013 1329). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf folgender Internetseite der EFTA:
 www.efta.int/free-trade/free-trade-agreements/egypt/annexes-protocols.aspx
 
 21
