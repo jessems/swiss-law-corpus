@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120033/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/120044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Macht beruhen auf dem Grundsatz der Gewaltenteilung.
 ausüben.
 Art. 4 Der Kanton arbeitet mit den Gemeinden, den anderen ZusammenKantonen, dem Bund und, in seinem Zuständigkeitsbereich, mit dem arbeit
 Ausland zusammen.
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 1
 
@@ -149,7 +149,7 @@ mit Rechtsmittelbelehrung.
 Art. 19 1 Die Sozialziele der Bundesverfassung4 sind auch Sozial- Sozialziele
 ziele des Kantons und der Gemeinden.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 3
 
@@ -230,7 +230,7 @@ allgemeine Anregung behandelt.
 4 Hat sie die Form der allgemeinen Anregung, so bestimmt der
 Kantonsrat, in welcher Rechtsform sie umgesetzt wird.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 5
 
@@ -274,7 +274,7 @@ Gegenvorschlag
 bei Volksinitiativen
 
 Art. 30 1 Der Kantonsrat kann einer Initiative oder der Vorlage,
-die er auf Grund einer Volksinitiative ausgearbeitet hat, in der Volksabstimmung einen Gegenvorschlag gegenüberstellen. Dieser muss die
+die er aufgrund einer Volksinitiative ausgearbeitet hat, in der Volksabstimmung einen Gegenvorschlag gegenüberstellen. Dieser muss die
 gleiche Rechtsform haben wie die Hauptvorlage.
 2 Arbeitet der Kantonsrat einen Gegenvorschlag aus, so findet die
 Volksabstimmung innert 36 Monaten nach Einreichung der Initiative
@@ -285,7 +285,7 @@ Behörden- und
 Einzelinitiativen
 
 Art. 31 1 Unterstützen 60 Mitglieder des Kantonsrates eine Behörden- oder eine Einzelinitiative vorläufig, so wird sie dem Regierungsrat zu Bericht und Antrag überwiesen.
-2 Kommt die vorläufige Unterstützung nicht zu Stande oder findet
+2 Kommt die vorläufige Unterstützung nicht zustande oder findet
 die Initiative in der Beratung über den Antrag der Regierung keine
 Mehrheit im Kantonsrat, so ist die Initiative gescheitert.
 
@@ -331,7 +331,7 @@ a. 3000 Stimmberechtigte (Volksreferendum);
 b. 12 politische Gemeinden, die Stadt Zürich oder die Stadt Winterthur (Gemeindereferendum);
 c. 45 Mitglieder des Kantonsrates (Kantonsratsreferendum).
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 7
 
@@ -356,14 +356,7 @@ b. zusätzlich zur ganzen Vorlage auch über einzelne Bestimmungen
 abstimmen zu lassen.
 2 Findet keine Volksabstimmung statt, so gilt die vom Kantonsrat
 verabschiedete Hauptvorlage.
-
-Referendum mit
-Gegenvorschlag
-von Stimmberechtigten
-
-Art. 35 1 3000 Stimmberechtigte können das Referendum ergreifen, indem sie zu einer Vorlage innert 60 Tagen nach ihrer amtlichen
-Veröffentlichung einen ausformulierten Gegenvorschlag einreichen.
-2 Der Kantonsrat nimmt zu diesem Gegenvorschlag Stellung.
+Art. 356
 
 Konkurrierende
 Vorlagen
@@ -386,6 +379,7 @@ Art. 38 1 Alle wichtigen Rechtssätze des kantonalen Rechts werden in der Form d
 wesentlichen Bestimmungen über:
 a. die Ausübung der Volksrechte;
 b. die Einschränkung verfassungsmässiger Rechte;
+c. Organisation und Aufgaben der Behörden;
 
 8
 
@@ -393,7 +387,6 @@ Kantonsverfassung
 
 101
 
-c. Organisation und Aufgaben der Behörden;
 d. Voraussetzungen und Bemessungsgrundlagen von Steuern und
 anderen Abgaben, mit Ausnahme von Gebühren in geringer Höhe;
 e. Zweck, Art und Umfang staatlicher Leistungen;
@@ -426,7 +419,7 @@ Art. 41 1 Die Amtsdauer der Behördenmitglieder beträgt vier Amtsdauer
 Jahre.
 2 Für die Richterinnen und Richter beträgt sie sechs Jahre.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 9
 
@@ -540,7 +533,7 @@ die Genehmigung der Staatsrechnung;
 die Veräusserung von Vermögenswerten über 3 Millionen Franken,
 die öffentlichen Zwecken dienen.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 11
 
@@ -623,8 +616,8 @@ behörde.
 Beschlüsse werden auf Direktionen verteilt.
 3 Jeder Direktion steht ein Mitglied des Regierungsrates vor.
 4 Der Regierungsrat kann den Direktionen und den ihnen unterstellten Verwaltungseinheiten Geschäfte zur selbstständigen Erledigung übertragen.
-Art. 66 1 Der Regierungsrat bestimmt auf Grund einer langfris- Planung
-tigen Betrachtung die Ziele und die Mittel seiner Regierungspolitik.
+Art. 66 1 Der Regierungsrat bestimmt aufgrund einer langfristi- Planung
+gen Betrachtung die Ziele und die Mittel seiner Regierungspolitik.
 2 Er bringt diese zu Beginn jeder Amtsperiode dem Kantonsrat zur
 Kenntnis.
 Art. 67 1 Der Regierungsrat leitet in der Regel das Vorverfahren Aufgaben bei
@@ -634,7 +627,7 @@ der Rechtsetzung. Er weist in seinen Berichten auf die langfristigen der Rechtse
 Art. 68 1 Der Regierungsrat erarbeitet den Budgetentwurf und Finanzbefugnisse
 die Staatsrechnung.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 13
 
@@ -732,7 +725,7 @@ sieht in begründeten Fällen Ausnahmen vor.
 2 In besonderen Fällen kann das Gesetz vorsehen, dass öffentlichrechtliche Ansprüche in einem gerichtlichen Verfahren geltend gemacht
 werden müssen.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 15
 
@@ -822,7 +815,7 @@ Art. 86 1 Das Gesetz regelt die Volksrechte in der Gemeinde. Es Volksrechte in
 sieht insbesondere ein Initiativrecht, ein Referendumsrecht und ein der Gemeinde
 Anfragerecht vor.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 17
 
@@ -916,7 +909,7 @@ Art. 96 1 Zur dezentralen Erfüllung kantonaler Aufgaben ist der Dezentrale Aufg
 Kanton in Bezirke eingeteilt. Das Gesetz bezeichnet ihre Gebiete.
 2 Das Gesetz kann aus wichtigen Gründen für einzelne Aufgaben
 eine andere Gebietseinteilung vorsehen.
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 19
 
@@ -1006,7 +999,7 @@ bedingungen für eine vielseitige, wettbewerbsfähige, soziale und Arbeit
 freiheitliche Wirtschaft. Sie berücksichtigen dabei insbesondere die
 Entwicklung kleiner und mittlerer Unternehmen sowie die Sozialpartnerschaft.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 21
 
@@ -1118,7 +1111,7 @@ Art. 123 1 Kanton und Gemeinden gleichen ihre Finanzhaushalte Haushaltsmittelfri
 Ausgleich vorsehen.
 2 Bilanzfehlbeträge werden innerhalb von fünf Jahren getilgt.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 23
 
@@ -1208,7 +1201,7 @@ c. die staatlichen Leistungen;
 d. die Zuständigkeit und das Verfahren für die Wahl der Pfarrerinnen
 und Pfarrer sowie deren Amtsdauer.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 25
 
@@ -1247,7 +1240,7 @@ Einheit der Materie gewahrt werden.
 
 Totalrevision
 
-Art. 134 1 Das Volk entscheidet auf Grund einer Volksinitiative
+Art. 134 1 Das Volk entscheidet aufgrund einer Volksinitiative
 oder eines Beschlusses des Kantonsrates, ob eine Totalrevision der
 Verfassung einzuleiten sei.
 2 Es entscheidet gleichzeitig, ob der Kantonsrat oder ein vom Volk
@@ -1305,7 +1298,7 @@ und werden nach dessen Vorschriften innert vier Jahren nach Inkrafttreten dieser
 2 Die Gemeinden legen innert vier Jahren nach Inkrafttreten dieser
 Verfassung fest, ab welchem Betrag ein Ausgabenbeschluss der
 Urnenabstimmung unterliegt (Art. 86 Abs. 2).
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 27
 
@@ -1326,6 +1319,11 @@ gesetzlichen Neuregelung garantiert. Die Neuregelung dieser Leistungen orientier
 Zusammenschluss und die Auflösung von Kirchgemeinden gelten die
 Bestimmungen des Gemeindegesetzes3.
 
+Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 131)
+Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung
+eine Vorlage beschlossen, so gilt für das Referendum das bisherige
+Recht.
+
 1
 
 OS 60, 185.
@@ -1336,6 +1334,9 @@ Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005
 5 Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In
 Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss
 vom 29. September 2011 (BBl 2011, 7619).
+6 Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157).
+In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss
+vom 24. September 2014 (BBl 2014, 7859).
 2
 
 28
