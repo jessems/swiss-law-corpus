@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/178969/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/178971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -132,9 +132,9 @@ c) 150 F par mois pour une activité égale ou supérieure à 80% (139 heures d'
 Frais de garde
 
 6 Les frais de garde effectifs et justifiés par pièces concernant les enfants de moins de 13 ans (crèche, garderie, maman de jour) sont pris en charge à concurrence du montant fixé par
-le service d'évaluation des lieux de placement de l'office de la jeunesse, lorsque le parent, respectivement les deux parents, peuvent démontrer qu'ils sont dans l'impossibilité d'assurer
-la garde de leur(s) enfant(s) en raison de l'exercice d'une activité lucrative salariée. Il en va de même pendant le stage d'évaluation à l'emploi et les mesures professionnelles, telles que
-les stages en entreprise ou les périodes de formation.(7)
+le service d'autorisation et de surveillance de l'accueil de jour de l'office de l'enfance et de la jeunesse (15), lorsque le parent, respectivement les deux parents, peuvent démontrer qu'ils
+sont dans l'impossibilité d'assurer la garde de leur(s) enfant(s) en raison de l'exercice d'une activité lucrative salariée. Il en va de même pendant le stage d'évaluation à l'emploi et les
+mesures professionnelles, telles que les stages en entreprise ou les périodes de formation. (7)
 
 Section 3 Prestations à caractère incitatif
 Art. 6 (3) Définition et principes
@@ -697,7 +697,7 @@ Entrée en vigueur différée du dispositif d'insertion – Modification du 25 j
 
 2 Afin d'assurer une entrée en vigueur progressive du dispositif d'insertion, l'accès au stage d'évaluation à l'emploi est accordé en fonction des places disponibles et selon l'ordre de
 priorité suivant :
-a) d'abord, les personnes venant d'épuiser leurs droits en matière d'assurance chômage fédérale ou cantonale;
+a) d'abord, les personnes venant d'épuiser leurs droits en matière d'assurance-chômage fédérale ou cantonale;
 b) ensuite, les personnes déjà à l'aide sociale au 1 er février 2012, en commençant par les moins de 25 ans, puis par âge croissant;
 c) enfin, les personnes bénéficiaires des prestations transitoires au sens de l'article 60, alinéa 3 et suivants, de la loi.
 Cumul de prestations
@@ -746,6 +746,8 @@ a. : 21
 12. n.t. : 23F/3
 13. n.t. : rectification selon 7C/1, B 2 05 (9/17)
 14. n.t. : rectification selon 7C/1, B 2 05 (5/3)
+15. n.t. : Remplacement de « service d'évaluation des lieux de placement de l'office de la jeunesse » par « service d'autorisation et de surveillance de l'accueil de jour de
+l'office de l'enfance et de la jeunesse » : 5/6
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -762,3 +764,4 @@ a. : 21
 25.07.2012 01.08.2012
 03.09.2012 03.09.2012
 01.01.2013 01.01.2013
+24.04.2013 01.05.2013
