@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "721.54"
 title: "Gesetz über öffentliche Beschaffungen"
 lang: "de"
-version: "2004-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/721.54/versions/3466/show_as_json"
+version: "2013-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/721.54/versions/4165/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15742"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über öffentliche Beschaffungen
 
 (Submissionsgesetz)
 
-Vom 22.09.1996 (Stand 01.05.2004)
+Vom 22.09.1996 (Stand 01.05.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -299,7 +299,7 @@ beschliesst:
 
 ###### § 31 Beschwerdeinstanz
 
-<sup>1</sup> Beschwerdeinstanz ist die Kantonale Schätzungskommission.
+<sup>1</sup> Beschwerdeinstanz ist das Verwaltungsgericht.\*
 
 ###### § 32 Frist und Form
 
@@ -416,6 +416,7 @@ GS 93, 1110
 | 03.09.2003 | 01.05.2004 | § 26 Abs. 2, m) | eingefügt | - |
 | 03.09.2003 | 01.05.2004 | § 30 Abs. 2, a) | geändert | - |
 | 03.09.2003 | 01.05.2004 | § 43<sup>bis</sup> | eingefügt | - |
+| 12.12.2012 | 01.05.2013 | § 31 Abs. 1 | geändert | GS 2012, 84 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -433,6 +434,7 @@ GS 93, 1110
 | § 16 Abs. 4 | 03.09.2003 | 01.05.2004 | eingefügt | - |
 | § 26 Abs. 2, m) | 03.09.2003 | 01.05.2004 | eingefügt | - |
 | § 30 Abs. 2, a) | 03.09.2003 | 01.05.2004 | geändert | - |
+| § 31 Abs. 1 | 12.12.2012 | 01.05.2013 | geändert | GS 2012, 84 |
 | § 43<sup>bis</sup> | 03.09.2003 | 01.05.2004 | eingefügt | - |
 
 [^1]: BGS 125.12.
