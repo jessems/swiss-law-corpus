@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/77429/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/77430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 125.12
 Gesetz über die Gerichtsorganisation
 (GO)
-Vom 13. März 1977 (Stand 1. Januar 2013)
+Vom 13. März 1977 (Stand 1. Mai 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 41 der Kantonsverfassung vom 23. Oktober 1887 1)
@@ -747,9 +747,11 @@ Das Kantonale Steuergericht ordnet seine Geschäftsführung in einem Reglement.
 § 58
 1. Bestand, Wahlart und Stellvertretung
 1
-Die Kantonale Schätzungskommission besteht aus 3 Mitgliedern und 3 Ersatzmitgliedern.
+Die Kantonale Schätzungskommission besteht aus 3 Mitgliedern und 3
+Ersatzmitgliedern.
 2
-Der Kantonsrat wählt den Präsidenten, die übrigen Mitglieder und die Ersatzmitglieder.
+Der Kantonsrat wählt den Präsidenten, die übrigen Mitglieder und die
+Ersatzmitglieder.
 § 59
 2. Kompetenzen
 1
@@ -758,9 +760,8 @@ a)
 Entschädigungen für Enteignungen und öffentlich-rechtliche Eigentumsbeschränkungen;
 b)
 Beiträge und Gebühren der Grundeigentümer an öffentliche Anlagen;
-c)
-Beschwerden betreffend öffentliche Beschaffungen; diese Urteile
-sind endgültig;
+c)*
+…
 d)
 Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29.
 Januar 19951);
@@ -1560,6 +1561,12 @@ Beschwerdeverfahren, die bei Inkrafttreten dieses Gesetzes beim Regierungsrat h�
 mehr zuständig und die Beschwerde ans Verwaltungsgericht nicht ausgeschlossen ist.
 2
 
+§ 122quater* 6quater. Übergangsbestimmung zur Gesetzesänderung vom 12.
+Dezember 2012 (Anpassungen bei den Spezialverwaltungsgerichten [Steuergericht und Schätzungskommission])
+1
+Beschwerden betreffend öffentliche Beschaffungen, die bei Inkrafttreten
+dieses Gesetzes bei der Kantonalen Schätzungskommission hängig sind,
+werden an das Verwaltungsgericht zur Weiterbehandlung überwiesen.
 § 123 7. Anstände
 1
 Das Obergericht hat allfällige Anstände über die Anwendung des alten
@@ -2554,9 +2561,13 @@ Inkrafttreten
 
 24.08.2011
 25.01.2012
+12.12.2012
+12.12.2012
 
 01.01.2012
 01.01.2013
+01.05.2013
+01.05.2013
 
 Element
 Titel 3.9ter.
@@ -2594,6 +2605,8 @@ Titel 9.4.
 1, g)
 § 30 Abs. 1, f)
 § 92 Abs. 1, f)
+§ 59 Abs. 1, c)
+§ 122quater
 
 Änderung
 eingefügt
@@ -2637,9 +2650,13 @@ GS 9, 2011
 
 eingefügt
 geändert
+aufgehoben
+eingefügt
 
 GS 2011, 19
 GS 2012, 8
+GS 2012, 84
+GS 2012, 84
 
 35
 
@@ -3106,6 +3123,7 @@ a)
 § 56 Abs. 2
 § 57
 § 59 Abs. 1
+§ 59 Abs. 1, c)
 Titel 3.16.
 § 59bis
 § 59ter
@@ -3147,7 +3165,6 @@ Titel 4.8.
 Titel 5.
 Titel 5.1.
 § 71
-§ 72
 
 38
 
@@ -3178,6 +3195,7 @@ GS Fundstelle
 05.04.1981
 24.09.1989
 04.05.1997
+12.12.2012
 23.06.2004
 23.06.2004
 23.06.2004
@@ -3197,6 +3215,7 @@ GS Fundstelle
 01.01.1982
 01.01.1990
 01.07.1997
+01.05.2013
 01.08.2005
 01.08.2005
 01.08.2005
@@ -3217,6 +3236,7 @@ aufgehoben
 totalrevidiert
 geändert
 aufgehoben
+aufgehoben
 totalrevidiert
 aufgehoben
 aufgehoben
@@ -3229,6 +3249,7 @@ eingefügt
 geändert
 eingefügt
 
+GS 2012, 84
 GS 9, 2011
 GS 9, 2011
 
@@ -3257,7 +3278,6 @@ GS 9, 2011
 23.06.2004
 23.06.2004
 23.06.2004
-05.11.2003
 05.11.2003
 05.11.2003
 05.11.2003
@@ -3290,7 +3310,6 @@ GS 9, 2011
 01.08.2005
 01.08.2005
 01.08.2005
-01.08.2005
 
 eingefügt
 eingefügt
@@ -3319,13 +3338,13 @@ totalrevidiert
 aufgehoben
 geändert
 geändert
-totalrevidiert
 totalrevidiert
 
 -
 
 125.12
 Element
+§ 72
 § 73
 Titel 5.2.
 § 74
@@ -3363,6 +3382,7 @@ Beschluss
 05.11.2003
 05.11.2003
 05.11.2003
+05.11.2003
 16.05.2006
 05.11.2003
 10.03.2010
@@ -3394,6 +3414,7 @@ Beschluss
 23.06.2004
 
 Inkrafttreten
+01.08.2005
 01.08.2005
 01.08.2005
 01.08.2005
@@ -3446,8 +3467,6 @@ Titel 9.2.
 § 93 Abs. 1
 Titel 9.3.
 § 98 Abs. 1, b)
-§ 98 Abs. 1,
-bbis)
 
 05.11.2003
 05.11.2003
@@ -3465,7 +3484,6 @@ bbis)
 28.06.2006
 05.11.2003
 25.01.2012
-10.03.2010
 10.03.2010
 10.03.2010
 10.03.2010
@@ -3489,9 +3507,9 @@ bbis)
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
 
 Änderung
+totalrevidiert
 totalrevidiert
 eingefügt
 totalrevidiert
@@ -3544,7 +3562,6 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
 
 GS Fundstelle
 GS 2012, 8
@@ -3554,6 +3571,8 @@ GS 2012, 8
 
 125.12
 Element
+§ 98 Abs. 1,
+bbis)
 § 98 Abs. 1, c)
 § 98 Abs. 1, d)
 § 98 Abs. 1, e)
@@ -3589,10 +3608,22 @@ Titel 11.4.
 § 122 Abs. 3
 § 122bis
 § 122ter
+§ 122quater
 
 40
 
 Beschluss
+10.03.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+aufgehoben
+
+GS Fundstelle
+-
+
 10.03.2010
 02.12.1990
 10.03.2010
@@ -3628,8 +3659,8 @@ Beschluss
 05.11.2003
 23.06.2004
 29.10.2008
+12.12.2012
 
-Inkrafttreten
 01.01.2011
 01.04.1991
 01.01.2011
@@ -3665,8 +3696,8 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.01.2009
+01.05.2013
 
-Änderung
 geändert
 geändert
 aufgehoben
@@ -3699,9 +3730,9 @@ geändert
 geändert
 eingefügt
 totalrevidiert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 
-GS Fundstelle
--
+GS 2012, 84
