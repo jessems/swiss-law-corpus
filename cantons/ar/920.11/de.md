@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "920.11"
 title: "Pflanzenschutzverordnung"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/6548/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/6551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1766"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.11
 
 Pflanzenschutzverordnung
-vom 1. Dezember 1998 (Stand 1. Januar 1999)
+vom 1. Dezember 1998 (Stand 1. Mai 2013)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 178 des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft 1), auf die Verordnung vom 5. März 1962 über Pflanzenschutz 2)
@@ -39,24 +39,23 @@ Sie trifft nach den Vorschriften des Bundes und des Kantons alle Massnahmen, die
 angezeigt erscheinen, um das Auftreten und die Ausdehnung von Pflanzenkrankheiten zu verhindern.
 3
 
-Sie unterhält einen Pflanzenschutz-Beratungsdienst5).
-
 1)
+
+Sie unterhält einen Pflanzenschutz-Beratungsdienst5).
 
 LwG (SR 910.1)
 Pflanzenschutzverordnung (PSV; SR 916.20
-3)
 bGS 920.1
 4)
 Art. 150 LwG; Art. 1 PSV, Art. 2 V über die Bekämpfung der San-José-Schildlaus,
 des Feuerbrandes und der gemeingefährlichen Obstvirosen (SR 916.22), im folgenden kurz Bekämpfungsverordnung
 5)
 Art. 4 PSV
-2)
-
-699
-
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 699
 1
+2)
+3)
 
 920.11
 Art. 3
@@ -95,7 +94,8 @@ Wirtspflanzen anordnen, wenn dies die Befallslage erfordert4).
 3
 
 Die Gemeinden unterstützen die von der Zentralstelle für Pflanzenschutz
-angeordneten Bekämpfungsmassnahmen. Sie stellen im Rahmen ihrer Möglichkeiten Personal, Material und Anlagen zur Verfügung5).
+angeordneten Bekämpfungsmassnahmen. Sie stellen im Rahmen ihrer
+Möglichkeiten Personal, Material und Anlagen zur Verfügung5).
 4
 
 Der Kanton vergütet die im Auftrag der Zentralstelle für Pflanzenschutz
@@ -121,7 +121,7 @@ Art. 5
 
 920.11
 
-Pflanzverbot für Wirtspflanzen1)
+Pflanzverbot für Wirtspflanzen2)
 
 1
 
@@ -135,7 +135,7 @@ Pflanzen, Pflanzenteile (Stecklinge, Edelreiser, Unterlagen usw.) dieser Gattung
 Mutationen.
 Art. 6
 
-Massnahmen gegen die Verschleppung durch Bienen2)
+Massnahmen gegen die Verschleppung durch Bienen3)
 
 1
 
@@ -143,7 +143,7 @@ Die Zentralstelle für Pflanzenschutz trifft Massnahmen zur Verhinderung
 der Verschleppung von Pflanzenkrankheiten durch Bienen. Sie kann insbesondere verbieten, dass Bienen während bestimmten Jahreszeiten aus Befallsgebieten in befallsfreie Zonen verstellt werden. Dabei handelt sie in Absprache mit dem Veterinäramt und den Bieneninspektorinnen und Bieneninspektoren.
 Art. 7
 
-Abfindungen3)
+Abfindungen4)
 
 1
 
@@ -160,9 +160,9 @@ Verfahren.
 Keine Abfindungen werden ausgerichtet, wenn die Vernichtung von Pflanzen, Pflanzenerzeugnissen oder Gegenständen notwendig geworden ist,
 weil die Betroffenen oder ihre Rechtsvorgänger Vorschriften oder Anordnungen nicht befolgt haben.
 
-1)
 2)
 3)
+4)
 
 Art. 17 Abs. 2 kantonales Landwirtschaftsgesetz
 Art. 15a Bekämpfungsverordnung
@@ -205,19 +205,67 @@ bGS 925.11
 
 4
 
+Ausserrhodische Gesetzessammlung
+
+920.11
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+16.04.2013
+
+Inkrafttreten
+01.05.2013
+
+Element
+Anhang 1
+
+Änderung
+Name und Inhalt geändert
+
+Lf. Nr. / Abl.
+1251 / 2013, S. 468
+
+5
+
+920.11
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Anhang 1
+
+6
+
+Beschluss
+16.04.2013
+
+Inkrafttreten
+01.05.2013
+
+Änderung
+Name und Inhalt geändert
+
+Lf. Nr. / Abl.
+1251 / 2013, S. 468
+
 Anhang
 
 920.11
 
 Anhang
-Liste der Wirtspflanzen des Feuerbrandes (Erwinia amylovora [Burril] Winslow), die dem Pflanzverbot gemäss Art. 5 der Pflanzenschutzverordnung
-unterstehen.
+Liste der Wirtspflanzen des Feuerbrandes (Erwinia amylovora [Burril]
+Winslow), die dem Pflanzverbot gemäss Art. 5 der Pflanzenschutzverordnung unterstehen.
 1. Cotoneaster – Felsenmispel
 (Alle zu dieser Gattung zählenden Pflanzen)
-1. Crataegus – Weissdorn
-(Alle zu dieser Gattung zählenden Pflanzen)
+1
+2. (aufgehoben)
 NB. Dem Pflanzverbot unterstehen Pflanzen, Pflanzenteile (Stecklinge,
 Edelreiser, Unterlagen usw.) dieser Gattungen oder Arten sowie die davon
 abgeleiteten Formen wie Hybriden oder Mutationen (vgl. Art. 5 Abs. 2 Pflanzenschutzverordnung).
+
+1
+
+Geändert am 16. April 2013 (lf. Nr. 1251; Abl. 2013, S. 468)
 
 1
