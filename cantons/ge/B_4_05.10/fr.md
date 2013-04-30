@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2013-01-30"
-source: "https://www.lexfind.ch/tolv/169782/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/169783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -38,12 +38,12 @@ Art. 2 (3) Chancellerie d’Etat (CHA)
 a) le secrétariat général, qui comprend :
 1° le service administratif et ressources humaines,
 2° la direction du support et des opérations de vote, qui comprend :
-– le service des finances,
-– le service de la logistique,
 – le service organisation et systèmes d’information,
 – le service des votations et élections,
 – le dépouillement centralisé,
-3° le contrôle interne;
+3° le contrôle interne,
+4° le service des finances,
+5° le service de la logistique; (24)
 b) le service communication et information, qui comprend :
 – le centre de documentation et publications;
 c) la direction des affaires juridiques, qui comprend :
@@ -55,7 +55,8 @@ e) le service du protocole;
 f) le service des affaires fédérales et intercantonales. (14)
 2 Sont rattachés administrativement à la chancellerie d’Etat :
 a) le groupe de confiance;
-b) le préposé à la protection des données et à la transparence.
+b) le préposé à la protection des données et à la transparence;
+c) le gestionnaire risques Etat. (24)
 Art. 3 Finances (DF)
 1 Le département des finances comprend :
 a) le secrétariat général, qui comprend :
@@ -102,65 +103,63 @@ d) la caisse publique de prêts sur gages. (16)
 a) le personnel du secrétariat général du Grand Conseil sur délégation du bureau du Grand Conseil;
 b) les magistrats et le personnel du pouvoir judiciaire sur délégation de la commission de gestion du pouvoir judiciaire;
 c) les magistrats et le personnel de la Cour des comptes sur délégation de la Cour des comptes.
-Art. 4 Instruction publique, culture et sport (DIP)
+Art. 4 (24) Instruction publique, culture et sport (DIP)
 1 Le département de l'instruction publique, de la culture et du sport comprend :
-a) l'unité de l'enseignement supérieur confié à l'Université de Genève, à l'Institut de hautes études internationales et du développement (IHEID) et à la HES-SO Genève, qui
-dépend directement du conseiller d'Etat chargé du département;
 
+a) l’unité d’enseignement supérieur qui dépend directement du conseiller d’Etat chargé du département;
 b) le secrétariat général, qui comprend :
-1° le contrôle interne,
-2° les finances,
-3° les ressources humaines,
-4° les systèmes d'information administratifs et pédagogiques, service écoles-médias,
-5° la logistique, qui comprend :
-– le service technique,
-– le service de la restauration scolaire,
-6° le service de la recherche en éducation,
-7° le service cantonal de la culture,
-8° le service Le Point,
-9° le service de l'enseignement privé,
-10° le service cantonal du sport; (10)
-c) la direction générale de l'office de la jeunesse, qui comprend :
-1° le service de protection des mineurs,
-2° le service de santé de la jeunesse,
-3° la clinique dentaire de la jeunesse,
-4° le service des loisirs,
-5° le secrétariat aux institutions,
-6° le service d'évaluation des lieux de placement;
-d) la direction générale de l’office médico-pédagogique ,
+1° la direction des finances,
+2° la direction des ressources humaines,
+3° la direction du contrôle interne et de la gestion des risques,
+4° la direction des systèmes d’information administratifs et pédagogiques,
+5° la direction de la logistique,
+6° la direction des affaires juridiques,
+7° le service de médiation scolaire « Le Point »,
+8° le service de l’enseignement privé;
+c) le service de la recherche en éducation;
+d) le service écoles-médias;
+e) le service cantonal de la culture;
+f) le service cantonal du sport;
+g) la direction générale de l'office de l'enfance et de la jeunesse, qui comprend :
+1° la direction de la promotion de la santé et de la prévention pour la jeunesse, qui comprend :
+– le service de santé de l'enfance et de la jeunesse,
+– le service dentaire scolaire,
+– le service des loisirs éducatifs,
+2° la direction de la protection de l'enfance et de la jeunesse, qui comprend :
+– le service de protection des mineurs,
+3° la direction de la coordination des prestations déléguées et de la surveillance, qui comprend :
+– le secrétariat à la pédagogie spécialisée,
+– le service d'autorisation et de surveillance de l'accueil de jour,
+– le service d'autorisation et de surveillance des lieux de placement;
+h) la direction générale de l’office médico-pédagogique,
 1° qui comprend :
 – l’enseignement spécialisé,
 – la consultation médico-psychologique,
 2° dont dépend :
 – l’unité d’enseignement et de recherche;
-e) la direction générale de l'enseignement primaire, qui comprend :
-– les 79 établissements scolaires; (16)
-f) la direction générale du cycle d'orientation (secondaire I), qui comprend :
-– les 20 établissements scolaires; (2)
-g) la direction générale de l'enseignement post-obligatoire (secondaire II et tertiaire non HES), qui comprend :
+i) la direction générale de l'enseignement primaire, qui comprend :
+– les 79 établissements scolaires;
+j) la direction générale du cycle d'orientation (secondaire I), qui comprend :
+– les 20 établissements scolaires;
+k) la direction générale de l’enseignement postobligatoire, qui comprend :
 1° les 12 établissements du collège de Genève y compris le collège pour adultes,
 2° les 3 établissements de l'école de culture générale y compris l'école de culture générale pour adultes,
-3° le service des classes d'accueil et d’insertion scolaire et professionnelle,
-4° les 7 centres de formation professionnelle :
-– arts appliqués,
-– commerce, composé de 6 établissements scolaires ou sites de formation,
-– construction,
-– nature et environnement,
-– santé-social,
-– services et hôtellerie / restauration,
-– technique;
-h) la direction générale de l'office pour l'orientation, la formation professionnelle et continue, qui comprend :
+3° le service d’accueil du postobligatoire,
+4° le centre de transition professionnelle,
+5° les 7 centres de formation professionnelle;
+l) la direction générale de l'office pour l'orientation, la formation professionnelle et continue, qui comprend :
 1° le service d'information scolaire et professionnelle,
 2° le service d'orientation scolaire et professionnelle,
 3° le service de la formation professionnelle,
 4° le service de la formation continue,
-5° le service des bourses et prêts d’études (15).
+5° le service des bourses et prêts d’études.
 2 Les organismes suivants sont placés sous la surveillance du département :
-a) soit pour lui du secrétariat général :
-– les institutions et écoles chargées de l'enseignement de base dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre;
-b) soit pour lui de l'office de la jeunesse :
-1° la Fondation genevoise pour l'animation socioculturelle,
-2° la Fondation officielle de la jeunesse.
+a) l’Université de Genève;
+b) la Haute école spécialisée HES-SO Genève;
+c) l’Institut de hautes études internationales et du développement (IHEID);
+d) les institutions et écoles accréditées chargées de l’enseignement de base dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre;
+e) la Fondation genevoise pour l'animation socioculturelle;
+f) la Fondation officielle de la jeunesse.
 Art. 5 Sécurité (DS) (16)
 1 Le département de la sécurité comprend : (16)
 a) le secrétariat général, qui comprend :
@@ -208,8 +207,8 @@ e) l'office cantonal de la population, qui comprend :
 6° le service cantonal des naturalisations; (17)
 f) (21)
 g) l'office cantonal de l'énergie; (21)
-
 h) (21)
+
 i) (21)
 j) (21)
 k) l'office cantonal de la protection de la population et des affaires militaires; (21)
@@ -305,9 +304,9 @@ f) la direction générale de l'eau, qui comprend :
 1° le service de la planification de l'eau,
 2° le service de l'écologie de l'eau,
 3° le service de la renaturation des cours d'eau;
-
 g) la direction générale de la nature et du paysage, qui comprend :
 1° la direction de la biodiversité,
+
 2° la direction des espaces naturels,
 3° la direction du paysage;
 h) la direction générale de l'agriculture, qui comprend :
@@ -331,7 +330,7 @@ b) la direction générale de l'action sociale, qui comprend :
 1° le service des prestations complémentaires,
 2° le service de l'assurance-maladie,
 3° le service cantonal d'avance et de recouvrement des pensions alimentaires,
-4° le service des tutelles d'adultes;
+4° le service de protection de l'adulte; (24)
 c) l'office cantonal de l'emploi, qui comprend :
 1° le service de l'office régional de placement,
 2° le service des mesures pour l'emploi,
@@ -345,7 +344,7 @@ a) soit pour lui du secrétariat général :
 1° l'Aéroport international de Genève,
 2° Palexpo SA,
 3° les Ports Francs et Entrepôts de Genève SA,
-4° la Fondation mixte pour la création d’une salle polyvalente de spectacles,
+4° (24)
 5° la Société d’exploitation et de gérance de la salle polyvalente de spectacles de Genève-Cointrin SA;
 b) soit pour lui de la direction générale de l'action sociale :
 1° l'office cantonal des assurances sociales, comprenant :
@@ -462,9 +461,11 @@ Entrée en vigueur
 
 01.01.2013
 23.01.2013
+24.04.2013
 
 01.01.2013
 30.01.2013
+01.05.2013
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -497,3 +498,4 @@ n.t. : 5/1c, 5/1d, 5/1g, 5/1k;
 a. : 5/1f, 5/1h, 5/1i, 5/1j, 5/1m
 22. n.t. : rectification selon 7C/1, B 2 05 (9/2f)
 23. n.t. : 3/1b
+24. n. : 2/2c; n.t. : 2/1a, 4, 8/1b 4°; a. : 8/2a 4°
