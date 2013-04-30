@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2013-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20130114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20130114-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 14. Januar 2013)
+(Stand am 1. Mai 2013)
 
 Art. 1
 
@@ -190,7 +190,7 @@ Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
 
 0.814.021.4
 
-Geltungsbereich am 14. Januar 20134
+Geltungsbereich am 1. Mai 20134
 Vertragsstaaten
 
 Ratifikation
@@ -221,6 +221,7 @@ Belize
 Benin
 Bhutan
 Bosnien und Herzegowina
+Botsuana
 Brasilien
 Brunei
 Bulgarien
@@ -236,7 +237,6 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
-Dominikanische Republik
 
 17. Juni
 2004 B
@@ -278,6 +278,8 @@ Dominikanische Republik
 2004 B
 11. Oktober
 2011 B
+21. Februar
+2013 B
 30. Juni
 2004
 3. März
@@ -304,8 +306,6 @@ Dominikanische Republik
 2002
 7. März
 2006 B
-1. Oktober
-2009
 
 15. September 2004
 4. Juni
@@ -342,6 +342,8 @@ Dominikanische Republik
 21. November 2004
 9. Januar
 2012
+22. Mai
+2013
 28. September 2004
 1. Juni
 2009
@@ -369,12 +371,11 @@ Dominikanische Republik
 2003
 5. Juni
 2006
-30. Dezember 2009
 
 4
 
 AS 2003 3294, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010
-1465, 2011 831, 2012 1569 und 2013 405. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+1465, 2011 831, 2012 1569, 2013 405 und 1331. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -390,6 +391,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador
 Eritrea
 Estland
@@ -412,6 +416,7 @@ Honduras
 Indien
 Indonesien
 Irak
+Iran
 Irland
 Island
 Israel
@@ -429,11 +434,13 @@ Kirgisistan
 Kiribati
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
 
+1. Oktober
+2009
+6. Februar
+2013
+31. Januar
+2013 B
 13. November 2007 B
 5. Juli
 2005 B
@@ -473,6 +480,8 @@ Korea (Süd-)
 2006
 25. Juni
 2008 B
+14. Februar
+2013
 6. Oktober
 2005
 31. März
@@ -503,14 +512,12 @@ Korea (Süd-)
 2004 B
 15. September 2006 B
 2. Dezember 2002 B
-19. Oktober
-2001 B
-23. März
-2005 B
-13. Dezember 2001 B
-9. Januar
-2004
 
+30. Dezember 2009
+7. Mai
+2013
+1. Mai
+2013
 11. Februar
 2008
 3. Oktober
@@ -552,6 +559,8 @@ Korea (Süd-)
 26. April
 2006
 23. September 2008
+15. Mai
+2013
 4. Januar
 2006
 29. Juni
@@ -581,14 +590,6 @@ Korea (Süd-)
 14. Dezember 2006
 2. März
 2003
-25. Februar
-2002
-21. Juni
-2005
-13. März
-2002
-8. April
-2004
 
 6
 
@@ -604,6 +605,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
@@ -643,10 +648,14 @@ Niederlande* a
 Niger
 Nigeria
 Niue
-Norwegen
-Oman
-Österreich
 
+19. Oktober
+2001 B
+23. März
+2005 B
+13. Dezember 2001 B
+9. Januar
+2004
 25. April
 2002
 12. September 2005
@@ -710,11 +719,15 @@ Oman
 24. Mai
 2004
 22. Dezember 2003 B
-29. November 2001
-19. Januar
-2005
-23. September 2004
 
+25. Februar
+2002
+21. Juni
+2005
+13. März
+2002
+8. April
+2004
 24. Juli
 2002
 11. Dezember 2005
@@ -784,11 +797,6 @@ Oman
 2004
 21. März
 2004
-27. Februar
-2002
-19. April
-2005
-22. Dezember 2004
 
 7
 
@@ -804,6 +812,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Norwegen
+Oman
+Österreich
 Pakistan
 Palau
 Panama
@@ -844,10 +855,11 @@ Swasiland
 Syrien
 Tadschikistan
 Tansania
-Thailand
-Timor-Leste
-Togo
 
+29. November 2001
+19. Januar
+2005
+23. September 2004
 2. September 2005
 29. Mai
 2001 B
@@ -916,10 +928,12 @@ Togo
 7. Mai
 2009 B
 6. Dezember 2002
-14. November 2006
-16. September 2009 B
-26. November 2001
 
+27. Februar
+2002
+19. April
+2005
+22. Dezember 2004
 1. Dezember 2005
 25. Februar
 2002
@@ -995,11 +1009,6 @@ Togo
 2009
 6. März
 2003
-12. Februar
-2007
-15. Dezember 2009
-25. Februar
-2002
 
 8
 
@@ -1015,8 +1024,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Thailand
+Timor-Leste
+Togo
 Tonga
 Trinidad und Tobago
+Tschad
 Tschechische Republik
 Tunesien
 Türkei
@@ -1036,9 +1049,14 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+14. November 2006
+16. September 2009 B
+26. November 2001
 26. November 2003
 29. Oktober
 2003
+2. Januar
+2013
 9. Mai
 2001
 16. Mai
@@ -1072,10 +1090,17 @@ Zypern
 2008
 2. September 2004
 
+12. Februar
+2007
+15. Dezember 2009
+25. Februar
+2002
 24. Februar
 2004
 27. Januar
 2004
+2. April
+2013
 25. Februar
 2002
 14. August
@@ -1118,7 +1143,7 @@ Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
 
 9
