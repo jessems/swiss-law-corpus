@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche"
 lang: "de"
-version: "2011-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20110217/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20110217-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. März 19652
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1965
 In Kraft getreten für die Schweiz am 30. August 1965
 
-(Stand am 17. Februar 2011)
+(Stand am 1. Mai 2013)
 
 Art. I
 1. Dieses Übereinkommen ist auf die Anerkennung und Vollstreckung von Schiedssprüchen anzuwenden, die in Rechtsstreitigkeiten zwischen natürlichen oder juristischen Personen in dem Hoheitsgebiet eines anderen Staates als desjenigen ergangen
@@ -45,8 +45,7 @@ bestimmten Rechtsverhältnis, sei es vertraglicher oder nichtvertraglicher Art, 
 entstanden sind oder etwa künftig entstehen, einem schiedsrichterlichen Verfahren
 zu unterwerfen, sofern der Gegenstand des Streites auf schiedsrichterlichem Wege
 geregelt werden kann.
-2. Unter einer «schriftlichen Vereinbarung» ist eine Schiedsklausel in einem Vertrag
-oder eine Schiedsabrede zu verstehen, sofern der Vertrag oder die Schiedsabrede
+
 AS 1965 795; BBl 1964 II 605
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -60,6 +59,8 @@ AS 1965 793
 
 Zivilrechtspflege
 
+2. Unter einer «schriftlichen Vereinbarung» ist eine Schiedsklausel in einem Vertrag
+oder eine Schiedsabrede zu verstehen, sofern der Vertrag oder die Schiedsabrede
 von den Parteien unterzeichnet oder in Briefen oder Telegrammen enthalten ist, die
 sie gewechselt haben.
 3. Wird ein Gericht eines Vertragsstaates wegen eines Streitgegenstandes angerufen,
@@ -93,20 +94,21 @@ Art. V
 1. Die Anerkennung und Vollstreckung des Schiedsspruches darf auf Antrag der
 Partei, gegen die er geltend gemacht wird, nur versagt werden, wenn diese Partei der
 zuständigen Behörde des Landes, in dem die Anerkennung und Vollstreckung nachgesucht wird, den Beweis erbringt.
-a.
 
 2
-
-dass die Parteien, die eine Vereinbarung im Sinne des Artikels II geschlossen haben, nach dem Recht, das für sie persönlich massgebend ist, in irgendeiner Hinsicht hierzu nicht fähig waren, oder dass die Vereinbarung nach
-dem Recht, dem die Parteien sie unterstellt haben, oder, falls die Parteien
 
 Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 Übereinkommen von New York
 
 0.277.12
 
+a.
+
+dass die Parteien, die eine Vereinbarung im Sinne des Artikels II geschlossen haben, nach dem Recht, das für sie persönlich massgebend ist, in irgendeiner Hinsicht hierzu nicht fähig waren, oder dass die Vereinbarung nach
+dem Recht, dem die Parteien sie unterstellt haben, oder, falls die Parteien
 hierüber nichts bestimmt haben, nach dem Recht des Landes, in dem der
 Schiedsspruch ergangen ist, ungültig ist, oder
+
 b.
 
 dass die Partei, gegen die der Schiedsspruch geltend gemacht wird, von der
@@ -156,7 +158,6 @@ ein Antrag gestellt worden, den Schiedsspruch aufzuheben oder ihn in seinen Wirk
 über den Antrag, die Vollstreckung zuzulassen, aussetzen; sie kann aber auch auf
 Antrag der Partei, welche die Vollstreckung des Schiedsspruches begehrt, der andern
 Partei auferlegen, angemessene Sicherheit zu leisten.
-
 3
 
 0.277.12
@@ -289,7 +290,7 @@ Vereinten Nationen hinterlegt.
 Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 Übereinkommen von New York
 
-Geltungsbereich am 17. Februar 20116
+Geltungsbereich am 1. Mai 20136
 Vertragsstaaten
 
 Ratifikation
@@ -327,12 +328,13 @@ Hongkong
 Macau
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark*
 Färöer
 Grönland
 Deutschland* **
 Dominica
+Dominikanische Republik
 
 30. November 2004 B
 9. März
@@ -394,6 +396,8 @@ Dominica
 1961
 28. Oktober
 1988 B
+11. April
+2002 B
 
 28. Februar
 2005
@@ -460,152 +464,90 @@ Dominica
 28. September 1961
 26. Januar
 1989
+10. Juli
+2002
 
 6
 
-AS 1976 617, 1977 152, 1978 72, 1979 720, 1980 377, 1982 258 1940, 1983 1192,
-1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889,
-2007 13, 2008 4053 und 2011 875. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1965 795, 1976 617, 1977 152, 1978 72, 1979 720, 1980 377, 1982 258 1940,
+1983 1192, 1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439,
+2004 3889, 2007 13, 2008 4053, 2011 875 und 2013 1479.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 7
 
 0.277.12
 
-Vertragsstaaten
-
 Zivilrechtspflege
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Dominikanische Republik
-11. April
-2002 B
-Dschibuti
-14. Juni
-1983 N
-Ecuador*
-3. Januar
-1962
-El Salvador
-26. Februar
-1998
-Estland
-30. August
-1993 B
-Fidschi
-27. September 2010 B
-Finnland
-19. Januar
-1962
-Frankreich*
-26. Juni
-1959
-Alle Hoheitsgebiete der Französischen Republik
-26. Juni
-1959
-Gabun
-15. Dezember 2006 B
-Georgien
-2. Juni
-1994 B
-Ghana
-9. April
-1968 B
-Griechenland*
-16. Juli
-1962 B
-Guatemala*
-21. März
-1984 B
-Guinea
-23. Januar
-1991 B
-Haiti
-5. Dezember 1983 B
-Heiliger Stuhl*
-14. Mai
-1975 B
-Honduras
-3. Oktober
-2000 B
-Indien*
-13. Juli
-1960
-Indonesien*
-7. Oktober
-1981 B
-Iran*
-15. Oktober
-2001 B
-Irland*
-12. Mai
-1981 B
-Island
-24. Januar
-2002 B
-Israel
-5. Januar
-1959
-Italien
-31. Januar
-1969 B
-Jamaika*
-10. Juli
-2002 B
-Japan*
-20. Juni
-1961 B
-Jordanien*
-15. November 1979
-Kambodscha
-5. Januar
-1960 B
-Kamerun
-19. Februar
-1988 B
-Kanada*
-12. Mai
-1986 B
-Kasachstan
-20. November 1995 B
-Katar
-30. Dezember 2002 B
-Kenia*
-10. Februar
-1989 B
-Kirgisistan
-18. Dezember 1996 B
-Kolumbien
-25. September 1979 B
-Korea (Süd-)*
-8. Februar
-1973 B
-Kroatien
-26. Juli
-1993 N
-Kuba*
-30. Dezember 1974 B
-Kuwait*
-28. April
-1978 B
-Laos
-17. Juni
-1998 B
-Lesotho
-13. Juni
-1989 B
-Lettland
-14. April
-1992 B
-8
-
 Inkrafttreten
 
-10. Juli
-2002
+Dschibuti
+Ecuador*
+El Salvador
+Estland
+Fidschi
+Finnland
+Frankreich*
+Alle Hoheitsgebiete der
+Französischen Republik
+Gabun
+Georgien
+Ghana
+Griechenland*
+Guatemala*
+Guinea
+Haiti
+Heiliger Stuhl*
+Honduras
+Indien*
+Indonesien*
+Iran*
+Irland*
+Island
+Israel
+Italien
+Jamaika*
+Japan*
+Jordanien*
+Kambodscha
+Kamerun
+Kanada*
+Kasachstan
+Katar
+Kenia*
+Kirgisistan
+Kolumbien
+Korea (Süd-)*
+Kroatien
+Kuba*
+Kuwait*
+Laos
+Lesotho
+Lettland
+Libanon*
+
+14. Juni
+1983 N
+3. Januar
+1962
+26. Februar
+1998
+30. August
+1993 B
+27. September 2010 B
+19. Januar
+1962
+26. Juni
+1959
+
 27. Juni
 1977
 3. April
@@ -617,6 +559,72 @@ Inkrafttreten
 19. April
 1962
 24. September 1959
+
+26. Juni
+1959
+15. Dezember 2006 B
+2. Juni
+1994 B
+9. April
+1968 B
+16. Juli
+1962 B
+21. März
+1984 B
+23. Januar
+1991 B
+5. Dezember 1983 B
+14. Mai
+1975 B
+3. Oktober
+2000 B
+13. Juli
+1960
+7. Oktober
+1981 B
+15. Oktober
+2001 B
+12. Mai
+1981 B
+24. Januar
+2002 B
+5. Januar
+1959
+31. Januar
+1969 B
+10. Juli
+2002 B
+20. Juni
+1961 B
+15. November 1979
+5. Januar
+1960 B
+19. Februar
+1988 B
+12. Mai
+1986 B
+20. November 1995 B
+30. Dezember 2002 B
+10. Februar
+1989 B
+18. Dezember 1996 B
+25. September 1979 B
+8. Februar
+1973 B
+26. Juli
+1993 N
+30. Dezember 1974 B
+28. April
+1978 B
+17. Juni
+1998 B
+13. Juni
+1989 B
+14. April
+1992 B
+11. August
+1998 B
+
 24. September 1959
 15. März
 2007
@@ -682,6 +690,9 @@ Inkrafttreten
 11. September 1989
 13. Juli
 1992
+9. November 1998
+
+8
 
 0.277.12
 
@@ -696,8 +707,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Libanon*
 Liberia
+Liechtenstein*
 Litauen*
 Luxemburg*
 Madagaskar*
@@ -715,13 +726,15 @@ Monaco*
 Mongolei*
 Montenegro*
 Mosambik*
+Myanmar
 Nepal*
 Neuseeland*
 Nicaragua
 Niederlande*
 Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Sint Maarten
-Suriname
 Niger
 Nigeria*
 Norwegen*
@@ -738,9 +751,9 @@ Ruanda
 Rumänien*
 Russland*
 
-11. August
-1998 B
 16. September 2005 B
+7. Juli
+2011 B
 14. März
 1995 B
 9. September 1983
@@ -770,6 +783,8 @@ Russland*
 2006 N
 11. Juni
 1998 B
+16. April
+2013 B
 4. März
 1998 B
 6. Januar
@@ -779,6 +794,49 @@ Russland*
 1964
 24. April
 1964
+
+15. Dezember 2005
+5. Oktober
+2011
+12. Juni
+1995
+8. Dezember 1983
+14. Oktober
+1962
+3. Februar
+1986
+7. Dezember 1994
+20. September 2000
+7. Juni
+1959
+21. März
+2007
+30. April
+1997
+17. September 1996
+17. November 1991
+13. Juli
+1971
+17. Dezember 1998
+31. August
+1982
+22. Januar
+1995
+3. Juni
+2006
+9. September 1998
+15. Juli
+2013
+2. Juni
+1998
+6. April
+1983
+23. Dezember 2003
+23. Juli
+1964
+23. Juli
+1964
+
 24. April
 1964
 24. April
@@ -813,45 +871,7 @@ Russland*
 24. August
 1960
 
-9. November 1998
-15. Dezember 2005
-12. Juni
-1995
-8. Dezember 1983
-14. Oktober
-1962
-3. Februar
-1986
-7. Dezember 1994
-20. September 2000
-7. Juni
-1959
-21. März
-2007
-30. April
-1997
-17. September 1996
-17. November 1991
-13. Juli
-1971
-17. Dezember 1998
-31. August
-1982
-22. Januar
-1995
-3. Juni
-2006
-9. September 1998
-2. Juni
-1998
-6. April
-1983
-23. Dezember 2003
 23. Juli
-1964
-23. Juni
-1964
-23. Juni
 1964
 23. Juli
 1964
@@ -883,7 +903,6 @@ Russland*
 2009
 12. Dezember 1961
 22. November 1960
-
 9
 
 0.277.12
@@ -902,6 +921,8 @@ Sambia
 San Marino
 17. Mai
 1979 B
+São Tomé und Príncipe
+20. November 2012 B
 Saudi-Arabien*
 19. April
 1994 B
@@ -942,6 +963,9 @@ Südafrika
 Syrien
 9. März
 1959 B
+Tadschikistan*
+14. August
+2012 B
 Tansania*
 13. Oktober
 1964 B
@@ -1003,7 +1027,9 @@ Kaimaninseln*
 26. November 1980 B
 Vietnam*
 12. September 1995 B
-
+Zentralafrikanische Republik*
+15. Oktober
+1962 B
 10
 
 Inkrafttreten
@@ -1012,6 +1038,8 @@ Inkrafttreten
 2002
 15. August
 1979
+18. Februar
+2013
 18. Juli
 1994
 27. April
@@ -1037,6 +1065,7 @@ Inkrafttreten
 1976
 7. Juni
 1959
+12. November 2012
 11. Januar
 1965
 20. März
@@ -1077,6 +1106,8 @@ Inkrafttreten
 24. Februar
 1981
 11. Dezember 1995
+13. Januar
+1963
 
 0.277.12
 
@@ -1091,28 +1122,22 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Zentralafrikanische Republik*
 Zypern*
 
-15. Oktober
-1962 B
 29. Dezember 1980 B
 
-13. Januar
 29. März
 
 *
 **
 
-1963
 1981
 
 Vorbehalte und Erklärungen
 Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 11
 
