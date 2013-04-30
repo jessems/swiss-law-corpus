@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères"
 lang: "fr"
-version: "2011-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20110217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20110217-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 mars 19651
 Instrument de ratification déposé par la Suisse le 1er juin 1965
 Entrée en vigueur pour la Suisse le 30 août 1965
 
-(Etat le 17 février 2011)
+(Etat le 1er mai 2013)
 
 Art. I
 1. La présente Convention s’applique à la reconnaissance et à l’exécution des sentences arbitrales rendues sur le territoire d’un Etat autre que celui où la reconnaissance et l’exécution des sentences sont demandées, et issues de différends entre personnes physiques ou morales. Elle s’applique également aux sentences arbitrales qui
@@ -284,7 +284,7 @@ Reconnaissance et exécution des sentences arbitrales
 
 0.277.12
 
-Champ d’application le 17 février 20115
+Champ d’application le 1er mai 20135
 Etats parties
 
 Ratification
@@ -327,6 +327,7 @@ Chili
 Chine*
 Hong Kong
 Macao
+Chypre*
 
 30 novembre 2004 A
 3 mai
@@ -387,6 +388,7 @@ Macao
 1997
 19 juillet
 2005
+29 décembre 1980 A
 
 28 février
 1er août
@@ -421,6 +423,7 @@ Macao
 22 avril
 1er juillet
 19 juillet
+29 mars
 
 5
 
@@ -457,12 +460,14 @@ Macao
 1987
 1997
 2005
+1981
 
 La présente publication complète celles qui figurent au RO 1976 617, 1977 151, 1978 71,
 1979 720, 1980 377, 1982 258 1940, 1983 1192, 1984 309, 1985 173, 1986 337,
-1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889, 2007 13, 2008 4053 et 2011 875.
+1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889, 2007 13, 2008 4053, 2011 875,
+2013 1479.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 7
 
@@ -477,7 +482,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Chypre*
 Colombie
 Corée (Sud)*
 Costa Rica
@@ -520,8 +524,9 @@ Indonésie*
 Iran*
 Irlande*
 Islande
+Israël
+Italie
 
-29 décembre
 25 septembre
 8 février
 26 octobre
@@ -541,7 +546,6 @@ Islande
 30 août
 30 septembre
 
-1980 A
 1979 A
 1973 A
 1987
@@ -561,7 +565,6 @@ Islande
 1993 A
 1970 A
 
-29 mars
 24 décembre
 9 mai
 24 janvier
@@ -581,7 +584,6 @@ Islande
 28 novembre
 29 décembre
 
-1981
 1979
 1973
 1988
@@ -641,6 +643,8 @@ Islande
 15 octobre
 12 mai
 24 janvier
+5 janvier
+31 janvier
 
 1959
 2006 A
@@ -658,6 +662,8 @@ Islande
 2001 A
 1981 A
 2002 A
+1959
+1969 A
 
 24 septembre
 15 mars
@@ -675,6 +681,8 @@ Islande
 13 janvier
 10 août
 24 avril
+7 juin
+1er mai
 
 1959
 2007
@@ -692,6 +700,8 @@ Islande
 2002
 1981
 2002
+1959
+1969
 
 8
 
@@ -709,8 +719,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Israël
-Italie
 Jamaïque*
 Japon*
 Jordanie*
@@ -723,6 +731,7 @@ Lesotho
 Lettonie
 Liban*
 Libéria
+Liechtenstein*
 Lituanie*
 Luxembourg*
 Macédoine
@@ -739,6 +748,7 @@ Monaco*
 Mongolie*
 Monténégro*
 Mozambique*
+Myanmar
 Népal*
 Nicaragua
 Niger
@@ -752,8 +762,6 @@ Pakistan*
 Panama
 Paraguay
 
-5 janvier
-31 janvier
 10 juillet
 20 juin
 15 novembre
@@ -766,6 +774,7 @@ Paraguay
 14 avril
 11 août
 16 septembre
+7 juillet
 14 mars
 9 septembre
 10 mars
@@ -782,6 +791,7 @@ Paraguay
 24 octobre
 23 octobre
 11 juin
+16 avril
 4 mars
 24 septembre
 14 octobre
@@ -797,8 +807,6 @@ Paraguay
 
 Entrée en vigueur
 
-1959
-1969 A
 2002 A
 1961 A
 1979
@@ -811,6 +819,7 @@ Entrée en vigueur
 1992 A
 1998 A
 2005 A
+2011 A
 1995 A
 1983
 1994 S
@@ -827,6 +836,7 @@ Entrée en vigueur
 1994 A
 2006 S
 1998 A
+2013 A
 1998 A
 2003 A
 1964 A
@@ -840,8 +850,6 @@ Entrée en vigueur
 1984 A
 1997 A
 
-7 juin
-1er mai
 8 octobre
 18 septembre
 13 février
@@ -854,6 +862,7 @@ Entrée en vigueur
 13 juillet
 9 novembre
 15 décembre
+5 octobre
 12 juin
 8 décembre
 17 novembre
@@ -870,6 +879,7 @@ Entrée en vigueur
 22 janvier
 3 juin
 9 septembre
+15 juillet
 2 juin
 23 décembre
 12 janvier
@@ -883,8 +893,6 @@ Entrée en vigueur
 8 janvier
 6 janvier
 
-1959
-1969
 2002
 1961
 1980
@@ -897,6 +905,7 @@ Entrée en vigueur
 1992
 1998
 2005
+2011
 1995
 1983
 1991
@@ -913,6 +922,7 @@ Entrée en vigueur
 1995
 2006
 1998
+2013
 1998
 2003
 1965
@@ -941,8 +951,9 @@ succession (S)
 
 Pays-Bas*
 Curaçao
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
 Sint Maarten
-Suriname
 Pérou
 Philippines*
 Pologne*
@@ -964,6 +975,7 @@ Russie*
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines*
+Sao Tomé-et-Principe
 Sénégal
 Serbie*
 Singapour*
@@ -973,6 +985,7 @@ Sri Lanka
 Suède
 Suisse
 Syrie
+Tadjikistan*
 Tanzanie*
 Thaïlande
 Trinité-et-Tobago*
@@ -983,6 +996,16 @@ Uruguay
 
 24 avril
 24 avril
+
+1964
+1964
+
+23 juillet
+23 juillet
+
+1964
+1964
+
 24 avril
 24 avril
 7 juillet
@@ -1006,6 +1029,7 @@ Uruguay
 17 mai
 14 mai
 12 septembre
+20 novembre
 17 octobre
 12 mars
 21 août
@@ -1015,6 +1039,7 @@ Uruguay
 28 janvier
 1er juin
 9 mars
+14 août
 13 octobre
 21 décembre
 14 février
@@ -1023,12 +1048,6 @@ Uruguay
 10 octobre
 30 mars
 
-10
-
-Entrée en vigueur
-
-1964
-1964
 1964
 1964
 1988 A
@@ -1052,6 +1071,7 @@ Entrée en vigueur
 1979 A
 1975 A
 2000 A
+2012 A
 1994 A
 2001 S
 1986 A
@@ -1061,6 +1081,7 @@ Entrée en vigueur
 1972
 1965
 1959 A
+2012 A
 1964 A
 1959 A
 1966 A
@@ -1070,8 +1091,6 @@ Entrée en vigueur
 1983 A
 
 23 juillet
-23 juin
-23 juin
 23 juillet
 5 octobre
 4 octobre
@@ -1094,6 +1113,7 @@ Entrée en vigueur
 15 août
 12 août
 11 décembre
+18 février
 15 janvier
 27 avril
 19 novembre
@@ -1103,6 +1123,7 @@ Entrée en vigueur
 27 avril
 30 août
 7 juin
+12 novembre
 11 janvier
 20 mars
 15 mai
@@ -1111,8 +1132,6 @@ Entrée en vigueur
 8 janvier
 28 juin
 
-1964
-1964
 1964
 1964
 1988
@@ -1136,6 +1155,7 @@ Entrée en vigueur
 1979
 1975
 2000
+2013
 1995
 1992
 1986
@@ -1145,6 +1165,7 @@ Entrée en vigueur
 1972
 1965
 1959
+2012
 1965
 1960
 1966
@@ -1152,6 +1173,10 @@ Entrée en vigueur
 1992
 1961
 1983
+
+10
+
+Entrée en vigueur
 
 0.277.12
 
@@ -1198,7 +1223,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
