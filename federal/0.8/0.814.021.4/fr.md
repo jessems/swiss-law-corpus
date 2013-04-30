@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2013-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20130114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20130114-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 14 janvier 2013)
+(Etat le 1er mai 2013)
 
 Art. 1
 
@@ -195,7 +195,7 @@ RO 2004 1567
 Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d’application le 14 janvier 20135
+Champ d’application le 1er mai 20135
 Etats parties
 
 Ratification
@@ -223,6 +223,7 @@ Belize
 Bénin
 Bhoutan
 Bosnie et Herzégovine
+Botswana
 Brésil
 Brunéi
 Bulgarie
@@ -236,7 +237,6 @@ Chili
 Chine
 Hong Kong
 Macao
-Chypre
 
 17 juin
 11 novembre
@@ -260,6 +260,7 @@ Chypre
 16 novembre
 23 août
 11 octobre
+21 février
 30 juin
 3 mars
 15 avril
@@ -273,7 +274,6 @@ Chypre
 19 mai
 19 mai
 19 mai
-2 septembre
 
 5
 
@@ -301,6 +301,7 @@ Entrée en vigueur
 2007
 2004 A
 2011 A
+2013 A
 2004
 2009 A
 2002 A
@@ -314,7 +315,6 @@ Entrée en vigueur
 2010
 2010
 2010
-2004
 
 15 septembre
 9 février
@@ -338,6 +338,7 @@ Entrée en vigueur
 14 février
 21 novembre
 9 janvier
+22 mai
 28 septembre
 1er juin
 14 juillet
@@ -351,7 +352,6 @@ Entrée en vigueur
 17 août
 17 août
 17 août
-1er décembre
 
 2004
 2005
@@ -375,6 +375,7 @@ Entrée en vigueur
 2008
 2004
 2012
+2013
 2004
 2009
 2002
@@ -388,10 +389,9 @@ Entrée en vigueur
 2010
 2010
 2010
-2004
 
 RO 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010
-1465, 2011 831, 2012 1569 et 2013 405.
+1465, 2011 831, 2012 1569, 2013 405 1331.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -406,6 +406,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -417,10 +418,12 @@ Côte d’Ivoire
 Croatie
 Cuba
 Danemark
+Djibouti
 Dominique
 Egypte
 El Salvador
 Emirats arabes unis
+Equateur
 Erythrée
 Espagne
 Estonie
@@ -446,12 +449,10 @@ Iles Cook
 Iles Marshall
 Inde
 Indonésie
+Iran
 Iraq
-Irlande
-Islande
-Israël
-Italie
 
+2 septembre
 15 septembre
 2 décembre
 19 octobre
@@ -463,10 +464,12 @@ Italie
 25 avril
 12 septembre
 24 septembre
+6 février
 7 mars
 6 mars
 13 novembre
 16 février
+31 janvier
 5 juillet
 19 février
 22 décembre
@@ -492,16 +495,14 @@ Italie
 19 mai
 3 mars
 26 janvier
+14 février
 25 juin
-6 octobre
-31 mars
-15 avril
-22 octobre
 
 6
 
 Entrée en vigueur
 
+2004
 2006 A
 2002 A
 2001 A
@@ -513,10 +514,12 @@ Entrée en vigueur
 2002
 2005
 2003
+2013
 2006 A
 2009
 2007 A
 2005 A
+2013 A
 2005 A
 2002
 2003
@@ -542,12 +545,10 @@ Entrée en vigueur
 2004 A
 2003 A
 2006
+2013
 2008 A
-2005
-2004
-2004
-2004
 
+1er décembre
 14 décembre
 2 mars
 25 février
@@ -559,10 +560,12 @@ Entrée en vigueur
 24 juillet
 11 décembre
 23 décembre
+7 mai
 5 juin
 4 juin
 11 février
 17 mai
+1er mai
 3 octobre
 20 mai
 21 mars
@@ -588,12 +591,10 @@ Entrée en vigueur
 17 août
 1er juin
 26 avril
+15 mai
 23 septembre
-4 janvier
-29 juin
-14 juillet
-20 janvier
 
+2004
 2006
 2003
 2002
@@ -605,10 +606,12 @@ Entrée en vigueur
 2002
 2005
 2003
+2013
 2006
 2009
 2008
 2005
+2013
 2005
 2002
 2004
@@ -634,11 +637,8 @@ Entrée en vigueur
 2004
 2003
 2006
+2013
 2008
-2006
-2004
-2004
-2005
 
 0.814.021.4
 
@@ -650,6 +650,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Irlande
+Islande
+Israël
+Italie
 Jamaïque
 Japon
 Jordanie
@@ -690,11 +694,11 @@ Nigéria
 Nioué
 Norvège
 Nouvelle-Zélande
-Tokelau
-Oman
-Ouganda
-Ouzbékistan
 
+6 octobre
+31 mars
+15 avril
+22 octobre
 24 septembre
 30 août
 1er février
@@ -735,13 +739,13 @@ Ouzbékistan
 22 décembre
 29 novembre
 8 juin
-8 juin
-19 janvier
-27 juillet
-31 octobre
 
 Entrée en vigueur
 
+2005
+2004
+2004
+2004
 2003 A
 2002
 2001
@@ -782,11 +786,11 @@ Entrée en vigueur
 2003 A
 2001
 2001
-2001
-2005
-2007 A
-2006
 
+4 janvier
+29 juin
+14 juillet
+20 janvier
 23 décembre
 28 novembre
 25 février
@@ -827,11 +831,11 @@ Entrée en vigueur
 21 mars
 27 février
 25 février
-25 février
-19 avril
-25 octobre
-29 janvier
 
+2006
+2004
+2004
+2005
 2003
 2002
 2002
@@ -872,10 +876,6 @@ Entrée en vigueur
 2004
 2002
 2002
-2002
-2005
-2007
-2007
 7
 
 0.814.021.4
@@ -887,6 +887,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Tokelau
+Oman
+Ouganda
+Ouzbékistan
 Pakistan
 Palaos
 Panama
@@ -928,11 +932,11 @@ Suisse
 Suriname
 Swaziland
 Syrie
-Tadjikistan
-Tanzanie
-Thaïlande
-Timor-Leste
 
+8 juin
+19 janvier
+27 juillet
+31 octobre
 2 septembre
 29 mai
 5 décembre
@@ -974,15 +978,15 @@ Timor-Leste
 29 mars
 16 décembre
 11 mai
-7 mai
-6 décembre
-14 novembre
-16 septembre
 
 8
 
 Entrée en vigueur
 
+2001
+2005
+2007 A
+2006
 2005
 2001 A
 2001
@@ -1024,11 +1028,11 @@ Entrée en vigueur
 2006 A
 2005 A
 2012 A
-2009 A
-2002
-2006
-2009 A
 
+25 février
+19 avril
+25 octobre
+29 janvier
 1er décembre
 25 février
 5 mars
@@ -1070,11 +1074,11 @@ Entrée en vigueur
 27 juin
 16 mars
 9 août
-5 août
-6 mars
-12 février
-15 décembre
 
+2002
+2005
+2007
+2007
 2005
 2002
 2002
@@ -1116,10 +1120,6 @@ Entrée en vigueur
 2006
 2006
 2012
-2009
-2003
-2007
-2009
 
 0.814.021.4
 
@@ -1131,6 +1131,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Timor-Leste
 Togo
 Tonga
 Trinité-et-Tobago
@@ -1148,6 +1153,11 @@ Yémen
 Zambie
 Zimbabwe
 
+7 mai
+6 décembre
+2 janvier
+14 novembre
+16 septembre
 26 novembre
 26 novembre
 29 octobre
@@ -1171,6 +1181,11 @@ a
 
 Entrée en vigueur
 
+2009 A
+2002
+2013
+2006
+2009 A
 2001
 2003
 2003
@@ -1188,6 +1203,11 @@ Entrée en vigueur
 2007 A
 2012 A
 
+5 août
+6 mars
+2 avril
+12 février
+15 décembre
 25 février
 24 février
 27 janvier
@@ -1205,6 +1225,11 @@ Entrée en vigueur
 9 janvier
 30 mai
 
+2009
+2003
+2013
+2007
+2009
 2002
 2004
 2004
