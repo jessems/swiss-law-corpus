@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2011-10-20"
-source: "https://www.lexfind.ch/tolv/172719/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/172720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -53,8 +53,8 @@ les milieux universitaires, le monde économique et social et les associations d
 connaissance de cause.(7)
 2 Les élèves peuvent bénéficier de diverses mesures d’assistance pédagogique, telles que des classes d’appui, de rattrapage et de dépannage journalier, ainsi que des études
 surveillées.
-3 Une assistance sociale appropriée est mise à disposition des élèves et de leurs parents, soit par les écoles, soit par les services spécialisés de l’office de la jeunesse, dont les
-activités sont définies par la loi sur l’office de la jeunesse, du 28 juin 1958.
+3 Une assistance sociale appropriée est mise à disposition des élèves et de leurs parents, soit par les écoles, soit par les services spécialisés de l’office de l'enfance et de la
+jeunesse(17), dont les activités sont définies par la loi sur l’office de la jeunesse, du 28 juin 1958.
 
 Chapitre II Direction de l’enseignement secondaire
 Art. 3 Direction
@@ -83,8 +83,9 @@ respectives, les directeurs se tiennent mutuellement au courant et travaillent e
 l’orientation et à la réussite des élèves. Il veille notamment à faire prendre en temps utile les mesures d’appui ayant pour but d’épargner aux élèves des transferts dus à des difficultés
 momentanées ou accidentelles. En collaboration avec leurs parents, leurs maîtres, et avec l’aide des divers services spécialisés, il recherche les solutions permettant d’assurer la
 continuité de la formation scolaire ou professionnelle des élèves pour lesquels un changement est nécessaire.
-6 Il collabore avec les services spécialisés de l’office de la jeunesse dans les domaines qui ressortissent à leurs compétences respectives et avec l’office pour l’orientation, la formation
-professionnelle et continue et l’université en vue de l’aide à apporter aux élèves pour leur permettre de choisir judicieusement leur voie scolaire et professionnelle.(7)
+6 Il collabore avec les services spécialisés de l’office de l'enfance et de la jeunesse (17) dans les domaines qui ressortissent à leurs compétences respectives et avec l’office pour
+l’orientation, la formation professionnelle et continue et l’université en vue de l’aide à apporter aux élèves pour leur permettre de choisir judicieusement leur voie scolaire et
+professionnelle.(7)
 7 Il s’efforce d’ouvrir le plus largement possible l’établissement scolaire qu’il dirige aux diverses initiatives relevant de la formation continue ou favorisant le retour aux études.
 8 Il établit les prévisions budgétaires de l’école et il a la responsabilité de la gestion des crédits alloués. Dans toute la mesure du possible, il tient compte des avis et des voeux du corps
 enseignant et du personnel administratif; il les informe de l’utilisation des crédits.
@@ -97,7 +98,6 @@ conseil de direction.
 2 Les tâches du doyen sont définies dans un cahier des charges.
 
 Chapitre III Corps enseignant
-
 Art. 7 Mission du maître
 1 Le maître doit participer à l’éducation des élèves. Il est responsable de l’enseignement qui lui est confié. A cette fin, il reçoit des autorités scolaires les moyens nécessaires pour
 approfondir ses connaissances. Il applique les prescriptions légales et réglementaires.
@@ -187,8 +187,8 @@ Réserves
 
 2 Demeurent réservées les dispositions concernant :
 a) les apprentis au bénéfice d’un contrat d’apprentissage dans une entreprise qui ont l’obligation de fréquenter l’enseignement professionnel obligatoire;
-b) les conventions entre la République et canton de Genève et les autres cantons suisses relatives à l’admission dans leurs écoles publiques respectives d’élèves domiciliés sur
 
+b) les conventions entre la République et canton de Genève et les autres cantons suisses relatives à l’admission dans leurs écoles publiques respectives d’élèves domiciliés sur
 le territoire de l’autre canton;(8)
 c) les élèves dont l’un des répondants au moins jouit du statut de frontalier, assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée qu’il exerce de manière permanente
 dans le canton;
@@ -367,7 +367,7 @@ a) l'exclusion d'un établissement, d'une école ou d'un centre, de plus de 30 j
 b) l'exclusion, pour 1 année au plus, de toute filière à plein temps d'une école ou d'un centre de formation professionnelle;
 c) l’exclusion d'une filière à plein temps, pour 3 ans au plus.
 6 L'exclusion d'un élève peut être au besoin assortie d'une mesure d'accompagnement éducatif ou de soutien psychologique, après consultation des parents ou des représentants
-légaux des élèves mineurs. Les services de l'office de la jeunesse, l'office médico-pédagogique, ou d'autres institutions peuvent être sollicités à cet effet.
+légaux des élèves mineurs. Les services de l’office de l'enfance et de la jeunesse (17), l'office médico-pédagogique, ou d'autres institutions peuvent être sollicités à cet effet.
 7 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
 Art. 34C(14) Conseil de discipline
 1 Le conseil de discipline est saisi par la secrétaire générale ou le secrétaire général du département ou par sa représentante ou son représentant, au plus tard 5 jours scolaires après
@@ -379,13 +379,13 @@ Art. 34D(14) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction de l'établissement ou de l'école, à compter du jour où elle apprend
 les faits, dans l'attente d'une sanction disciplinaire.
 2 La suspension provisoire ne peut excéder 2 semaines scolaires d'affilée. Elle peut être assortie au besoin d'une mesure d'accompagnement éducatif ou de soutien psychologique,
-après consultation des parents ou des représentants légaux. Les services de l'office de la jeunesse, l'office médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet
-par la direction.
+après consultation des parents ou des représentants légaux. Les services de l’office de l'enfance et de la jeunesse(17), l'office médico-pédagogique ou d'autres institutions peuvent être
+sollicités à cet effet par la direction.
 Art. 34E (14) Voies de droit
 Recours hiérarchique
 
-1 Les décisions de la direction d'un établissement, d'une école ou d'un centre prises en application des articles 34B et 34D peuvent faire l’objet d’un recours en première instance auprès
-de la direction générale de l'enseignement secondaire postobligatoire, dans un délai de 10 jours dès leur communication.
+1 Les décisions de la direction d'un établissement, d'une école ou d'un centre prises en application des articles 34B et 34D peuvent faire l’objet d’un recours en première instance
+auprès de la direction générale de l'enseignement secondaire postobligatoire, dans un délai de 10 jours dès leur communication.
 2 La direction générale de l'enseignement secondaire postobligatoire statue dans un délai de 10 jours dès réception du recours.
 3 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
 Recours à la chambre administrative de la Cour de justice (15)
@@ -551,9 +551,11 @@ Entrée en vigueur
 
 01.01.2011
 12.10.2011
+24.04.2013
 
 01.01.2011
 20.10.2011
+01.05.2013
 
 Modifications :
 1. n.t. : 29-30, 33/6-7
@@ -575,3 +577,4 @@ a. :16/5-6
 n.t. : 20, 28/1, 29, 30, 31, 32/2, 32/3, 33, 34
 15. n.t. : rectification selon 7C/1, B 2 05 (30 (note), 30, 34E/4)
 16. n. : 22/3, 24/3, 24/4
+17. n.t. : Remplacement de « office de la jeunesse » par « office de l'enfance et de la jeunesse » : 2/3, 5/6, 34B/6, 34D/2
