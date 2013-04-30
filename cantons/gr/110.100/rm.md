@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/50682/rm"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/50683/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Constituziun dal chantun Grischun
-acceptada dal pievel ils 18 da matg 2003 / ils 14 da settember 2003 1)
+Acceptada dal pievel ils 18 da matg 2003 / ils 14 da settember 2003 1)
 Nus, il pievel dal chantun Grischun,
 conscients da nossa responsabladad avant Dieu sco er envers ils conumans e la natira,
 cun l'intenziun da proteger la libertad, la pasch e la dignitad umana,
@@ -57,7 +57,7 @@ per mantegnair e per promover la lingua rumantscha e taliana. Els promovan la co
 
 e 464 e 690 (segunda lectura); garanzia dals 15 da zercladur 2004, fegl uffizial
 federal 2004 3643
-1-1-2013
+1-5-2013
 
 1
 
@@ -139,7 +139,7 @@ Art. 9
 Il dretg da votar e d'eleger han tut las burgaisas svizras e tut ils burgais
 svizzers che han cumplenì il 18avel onn e ch'abitan en il chantun.
 
-1-1-2013
+1-5-2013
 
 Constituziun chantunala
 
@@ -186,8 +186,9 @@ norma da la legislaziun;
 1) versiun tenor il conclus dal pievel dals 11 da mars 2012; M dals 20 da settember
 
 2011, 1009; PCG 2011/2012, 480; mess en vigur cun CR dals 11 da december
-2012 per il 1. da schaner 2013
-1-1-2013
+2012 per il 1. da schaner 2013; garanzia dals 11 da mars 2013, fegl uffizial
+federal 2013 2620
+1-5-2013
 
 3
 
@@ -250,7 +251,7 @@ Las votaziuns davart l'iniziativa e davart la cuntraproposta han lieu il
 medem mument.
 1
 
-1-1-2013
+1-5-2013
 
 Constituziun chantunala
 
@@ -272,7 +273,7 @@ grond u las qualas el confrunta cun ina cuntraproposta;
 che surpassan 1 milliun francs;
 5. conclus dal cussegl grond davart dumondas da princip tenor l'artitgel
 19 alinea 1;
-6. fatschentas ch'il cussegl grond vul sez suttametter a la votaziun.
+6. ... 1)
 Art. 17
 1
 Sche 1 500 persunas cun dretg da votar u in dieschavel da las vischnan- Referendum
@@ -296,8 +297,11 @@ Leschas che na supportan betg in retard da lur entrada en vigur, pon ve- Dretg d
 gnir messas en vigur immediatamain, sch'il cussegl grond concluda l'urgenza cun ina maioritad da dus terzs da las commembras e dals commembers.
 2
 Ellas èn suttamessas al referendum facultativ posteriur.
+1) abolì tras il conclus dal pievel dals 3 da mars 2013; M dal 1. da matg 2012, 5;
 
-1-1-2013
+PCG 2012/2013, 248; mess en vigur cun CR dals 16 d'avrigl 2013 per il 1. da
+matg 2012
+1-5-2013
 
 5
 
@@ -371,7 +375,7 @@ federal 2008 2493
 
 6
 
-1-1-2013
+1-5-2013
 
 Constituziun chantunala
 
@@ -419,7 +423,7 @@ da servetsch.
 La lescha po prevair excepziuns sco er ina responsabladad da duaivladad
 per donns chaschunads tras in agir legal.
 
-1-1-2013
+1-5-2013
 
 7
 
@@ -491,7 +495,7 @@ calculaziun da las taxas, uschenavant che quellas n'èn betg da natira
 irrelevanta;
 3. l'intent, il cuntegn e la dimensiun da prestaziuns statalas impurtantas;
 
-1-1-2013
+1-5-2013
 
 Constituziun chantunala
 
@@ -551,7 +555,7 @@ ed approva il quint dal stadi. La lescha po prevair excepziuns.
 
 2004, 93; PCG 2004/2005, 137; mess en vigur cun CR dals 14 da december
 2004 per il 1. da schaner 2005; garanzia dals 6 d'october 2005, fegl uffizial federal 2005 5995
-1-1-2013
+1-5-2013
 
 9
 
@@ -620,7 +624,7 @@ Art. 41
 A las commembras ed als commembers da la regenza è scumandada
 tutta occupaziun accessorica.
 2
-La represchentanza dal chantun en organs d'interpresas u d'organisaziuns, a las qualas il chantun è participà u las qualas el sustegna, è per1-1-2013
+La represchentanza dal chantun en organs d'interpresas u d'organisaziuns, a las qualas il chantun è participà u las qualas el sustegna, è per1-5-2013
 
 Constituziun chantunala
 
@@ -672,7 +676,7 @@ Art. 46
 La regenza fa il plan da finanzas e deliberescha il preventiv sco er il quint Finanzas
 dal stadi per mauns dal cussegl grond.
 
-1-1-2013
+1-5-2013
 
 11
 
@@ -742,7 +746,7 @@ mars 2006, 1989; PCG 2005/2006, 1299; mess en vigur cun CR dals 12 da december 2
 
 12
 
-1-1-2013
+1-5-2013
 
 Constituziun chantunala
 
@@ -802,7 +806,7 @@ giudizialas
 
 matg 2006, 457; PCG 2006/2007, 205; mess en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007; garanzia dals 6 da mars 2008, fegl uffizial
 federal 2008 2493
-1-1-2013
+1-5-2013
 
 13
 
@@ -868,7 +872,7 @@ federal 2008 2493
 
 14
 
-1-1-2013
+1-5-2013
 
 Constituziun chantunala
 
@@ -930,7 +934,7 @@ gnir obligadas da collavurar.
 2
 La lescha regla la collavuraziun intercommunala sco er la delegaziun
 d'incumbensas e garantescha ils dretgs politics da cundecisiun.
-1-1-2013
+1-5-2013
 
 15
 
@@ -1003,7 +1007,7 @@ Divisiun dal territori chantunal
 Art. 68
 1
 Il chantun è dividì en ils sequents districts e circuls:
-1-1-2013
+1-5-2013
 
 Constituziun chantunala
 
@@ -1067,7 +1071,7 @@ cun atgna persunalitad giuridica.
 2
 Ellas adempleschan las incumbensas che las vegnan surdadas dal chantun, dals circuls u da las vischnancas.
 
-1-1-2013
+1-5-2013
 
 17
 
@@ -1134,7 +1138,7 @@ Art. 76
 Il chantun e las vischnancas adempleschan incumbensas ch'èn d'interess
 public, uschenavant che la purschida privata na tanscha betg. Las incumbensas sa drizzan tenor la constituziun e tenor las leschas.
 
-1-1-2013
+1-5-2013
 
 Constituziun chantunala
 
@@ -1192,7 +1196,7 @@ Il chantun e las vischnancas procuran per il mantegniment e per la protecziun da
 Els prendan mesiras per mantegnair e per proteger cuntradas e maletgs
 da vitgs, lieus istorics sco er objects natirals e bains culturals da valur.
 
-1-1-2013
+1-5-2013
 
 19
 
@@ -1231,8 +1235,6 @@ economica
 Regals e
 monopols
 
-20
-
 ECONOMIA
 
 Art. 84
@@ -1244,28 +1246,39 @@ Els promovan las stentas da l'economia en vista a la creaziun ed al mantegniment
 3
 Els sustegnan mesiras per la rescolaziun professiunala, per la furmaziun
 supplementara e per la reintegraziun sco er per la cumpatibilitad da professiun e da famiglia.
+4 1)
+Els prendan mesiras per limitar tant sco pussaivel il dumber da regulaziuns e la chargia administrativa per interpresas, en spezial per las interpresas pitschnas e mesaunas (IPM).
 Art. 85
-1
 Ils dretgs da regals dal chantun èn:
 1. il regal da sal;
 2. il regal da chatscha;
 3. il regal da pestga.
-2
+1
+
+1) integraziun tenor il conclus dal pievel dals 29 da schaner 2012; M dal 1. da mars
+
+2011, 779; PCG 2010/2011, 869; garanzia dals 11 da mars 2013, fegl uffizial
+federal 2013 2620
+
+20
+
+1-5-2013
+
+Constituziun chantunala
+
+110.100
+
 Il regal da minieras è in dretg da regal da las vischnancas.
-3
 Ils dretgs da regals dattan il dretg exclusiv d'utilisaziun. Il chantun respectivamain las vischnancas pon profitar sezs da quests dretgs u als surdar a terzas persunas.
 4
 Tras la lescha po il chantun fundar u pratitgar monopols, sche l'interess
 da la publicitad pretenda quai.
 5
 Dretgs privats existents restan resalvads.
-1-1-2013
-
-Constituziun chantunala
+2
+3
 
 5.
-
-110.100
 
 FATGS SOCIALS, SANADAD E FAMIGLIA
 
@@ -1305,29 +1318,27 @@ L'instrucziun a las scolas publicas ha ina basa cristiana umanistica. Ella Furma
 è confessiunalmain e politicamain neutrala ed è marcada da toleranza.
 2
 Il chantun e las vischnancas procuran ch'ils uffants e ch'ils giuvenils survegnian ina instrucziun da scola elementara che correspunda a lur capacitads. Cun ina purschida da furmaziun adequata promovan els la reintegraziun en la societad d'uffants cun impediments.
-3
-Il chantun procura per l'instrucziun da scola media, per la scolaziun e per
-la furmaziun supplementara professiunala sco er per l'access a scolas spezialisadas superiuras ed a scolas autas. Per quest intent po el manar u sustegnair scolas. El fa attenziun d'avair ina purschida decentrala da scolas
-medias e professiunalas e promova scolas spezialisadas superiuras e scolas autas en il chantun.
-
-1-1-2013
+1-5-2013
 
 21
 
 110.100
 
 Constituziun chantunala
+Il chantun procura per l'instrucziun da scola media, per la scolaziun e per
+la furmaziun supplementara professiunala sco er per l'access a scolas spezialisadas superiuras ed a scolas autas. Per quest intent po el manar u sustegnair scolas. El fa attenziun d'avair ina purschida decentrala da scolas
+medias e professiunalas e promova scolas spezialisadas superiuras e scolas autas en il chantun.
+3
 
 Cultura e
 perscrutaziun
 
-Art. 90
-Il chantun e las vischnancas promovan la lavur artistica, culturala e scientifica sco er il barat cultural. Per quest intent resguardan els la varietad
-linguistica e las particularitads regiunalas dal chantun.
-
 Organisaziun dal
 temp liber e sport
 
+Art. 90
+Il chantun e las vischnancas promovan la lavur artistica, culturala e scientifica sco er il barat cultural. Per quest intent resguardan els la varietad
+linguistica e las particularitads regiunalas dal chantun.
 Art. 91
 Il chantun e las vischnancas sustegnan l'organisaziun raschunaivla dal
 temp liber, la lavur da giuventetgna ed il sport.
@@ -1348,10 +1359,6 @@ Princips
 
 Cumpetenzas
 fiscalas
-
-Princips da
-l'imposiziun
-da taglia
 
 22
 
@@ -1378,24 +1385,23 @@ Las cumpetenzas fiscalas da las baselgias chantunalas e dals cumins-baselgia sa 
 baselgias.
 1
 
+1-5-2013
+
+Constituziun chantunala
+
+110.100
+
 Art. 95
 1
-Uschenavant ch'il gener da la taglia permetta, ston vegnir resguardads ils
-princips da la generalitad, da l'egualitad e da la capacitad economica per
+Uschenavant ch'il gener da la taglia permetta, ston vegnir resguardads ils Princips da
+princips da la generalitad, da l'egualitad e da la capacitad economica per l'imposiziun
+da taglia
 concepir las taglias.
 2
 Las taglias ston vegnir fixadas uschia, che persunas economicamain flaivlas vegnan schanegiadas, che la voluntad da prestar resta, che l'atgna
 prevenziun vegn promovida e che la capacitad da concurrer vegn mantegnida.
-1-1-2013
-
-Constituziun chantunala
-
 3
-
-110.100
-
 L'imposiziun dubla da taglia intercommunala è scumandada.
-
 Art. 96
 1
 Gulivaziun
@@ -1433,25 +1439,26 @@ independentamain en il rom dal dretg chantunal.
 Ellas èn autorisadas d'incassar taglias da lur commembras e da lur commembers tenor ils princips valaivels per las vischnancas.
 3
 Ils cumins-baselgia han il dretg da tscherner e da relaschar lur spirituals.
-4
-Il chantun ha la surveglianza suprema da l'utilisaziun legala dals meds
-finanzials e da l'observaziun da l'urden giuridic.
-5
-Tras la lescha po el incassar da persunas giuridicas ina taglia da cult.
-Art. 100
-Las ulteriuras cuminanzas religiusas èn suttamessas al dretg privat.
 
-1-1-2013
-
-Cuminanzas
-religiusas dal
-dretg privat
+1-5-2013
 
 23
 
 110.100
 
 Constituziun chantunala
+Il chantun ha la surveglianza suprema da l'utilisaziun legala dals meds
+finanzials e da l'observaziun da l'urden giuridic.
+5
+Tras la lescha po el incassar da persunas giuridicas ina taglia da cult.
+4
+
+Cuminanzas
+religiusas dal
+dretg privat
+
+Art. 100
+Las ulteriuras cuminanzas religiusas èn suttamessas al dretg privat.
 
 IX.
 Revisiun totala
@@ -1499,24 +1506,24 @@ La midada da quests decrets sa drizza tenor questa constituziun.
 3
 Fin che las disposiziuns legalas correspundentas entran en vigur, valan
 vinavant las suandantas disposiziuns da la constituziun per il chantun Grischun dals 2 d'october 1892:
-1. Art. 27 al. 1 e 2:
-1
-Als departaments vegn dada ina cumissiun mintgamai elegida da la
-regenza per tractar tuttas dumondas impurtantas dals fatgs d'educaziun resp. da sanitad.
-2
-La cumissiun d'educaziun consista da nov commembers, la cumissiun da sanitad da tschintg commembers. Il schef dal departament respectiv è ex officio president da la cumissiun. Ils ulteriurs commem-
-
 1) vDG 1 e midadas tenor il register tar la CUL
 
 24
 
-1-1-2013
+1-5-2013
 
 Constituziun chantunala
 
 110.100
 
-bers da la cumissiun vegnan elegids per quatter onns ed èn reelegibels.
+1.
+
+Art. 27 al. 1 e 2:
+1
+Als departaments vegn dada ina cumissiun mintgamai elegida da la
+regenza per tractar tuttas dumondas impurtantas dals fatgs d'educaziun resp. da sanitad.
+2
+La cumissiun d'educaziun consista da nov commembers, la cumissiun da sanitad da tschintg commembers. Il schef dal departament respectiv è ex officio president da la cumissiun. Ils ulteriurs commembers da la cumissiun vegnan elegids per quatter onns ed èn reelegibels.
 2. Art. 39 al. 4:
 Il cussegl cirquital sa cumpona dal president dal circul, da ses substitut ed, uschenavant che la constituziun cirquitala na prevesa betg
 in'autra cumposiziun, dals presidents communals da las vischnancas
@@ -1546,25 +1553,32 @@ dament da questa constituziun, sto quai succeder senza retard.
 La regenza suttametta al cussegl grond entaifer trais onns dapi l'entrada
 en vigur da questa constituziun propostas per l'adattaziun necessaria da la
 legislaziun.
-Art. 105
-1
-Cun resalva da las suandantas excepziuns restan las commembras ed ils Autoritads
-commembers da las autoritads e da las dretgiras en uffizi fin a la scadenza e dretgiras
-da la perioda d'uffizi tenor il dretg vertent:
-1. La perioda d'uffizi da las commembras e dals commembers dal cussegl grond sco er da lur suppleantas e suppleants vegn prolungada fin
-ils 31 da fanadur 2006.
-2. La perioda d'uffizi da las presidentas cirquitalas e dals presidents cirquitals sco er da lur substitutas e da lur substituts vegn prolungada fin
-ils 31 da fanadur 2006.
-1-1-2013
+
+1-5-2013
 
 25
 
 110.100
 
-Constituziun chantunala
-3.
+Autoritads
+e dretgiras
 
-La perioda d'uffizi da las commembras grischunas e dals commembers grischuns dal cussegl dals chantuns vegn prolungada fin ils 25
+Dretgs politics
+
+26
+
+Constituziun chantunala
+
+Art. 105
+1
+Cun resalva da las suandantas excepziuns restan las commembras ed ils
+commembers da las autoritads e da las dretgiras en uffizi fin a la scadenza
+da la perioda d'uffizi tenor il dretg vertent:
+1. La perioda d'uffizi da las commembras e dals commembers dal cussegl grond sco er da lur suppleantas e suppleants vegn prolungada fin
+ils 31 da fanadur 2006.
+2. La perioda d'uffizi da las presidentas cirquitalas e dals presidents cirquitals sco er da lur substitutas e da lur substituts vegn prolungada fin
+ils 31 da fanadur 2006.
+3. La perioda d'uffizi da las commembras grischunas e dals commembers grischuns dal cussegl dals chantuns vegn prolungada fin ils 25
 da november 2007.
 2
 Per novas elecziuns e per elecziuns cumplementaras valan las disposiziuns da questa constituziun.
@@ -1578,14 +1592,6 @@ restan applitgablas.
 4
 Per la procedura da dretg constituziunal vegnan applitgadas confurm al
 senn las prescripziuns davart la procedura davant la dretgira administrativa fin al decret da las disposiziuns legalas correspundentas.
-
-Dretgs politics
-
-Corporaziuns
-regiunalas
-
-26
-
 Art. 106
 1
 La reussida e la valaivladad d'iniziativas dal pievel e da referendums annunziads a la chanzlia chantunala avant l'acceptaziun da questa constituziun, vegnan giuditgads tenor il dretg vertent.
@@ -1596,14 +1602,23 @@ vertent.
 Iniziativas dal pievel per ina revisiun parziala da la constituziun vertenta
 che vegnan inoltradas fin a l'acceptaziun da la nova constituziun, transfurma il cussegl grond en projects per ina revisiun parziala da la nova
 constituziun.
+
+1-5-2013
+
+Constituziun chantunala
+
+110.100
+
 Art. 107
 1
-Organisaziuns regiunalas da la collavuraziun intercommunala che n'èn
-anc naginas corporaziuns regiunalas il mument da l'entrada en vigur da la
+Organisaziuns regiunalas da la collavuraziun intercommunala che n'èn Corporaziuns
+anc naginas corporaziuns regiunalas il mument da l'entrada en vigur da la regiunalas
 nova constituziun, vegnan tractadas fin ils 31 da december 2006 sco corporaziuns regiunalas.
 2
 A la suprastanza da las corporaziuns regiunalas cumpeti da far propostas
 a las vischnancas ed als organs cumpetents fin ils 31 da december 2004
 per la futura concepziun d'ina corporaziun regiunala.
 
-1-1-2013
+1-5-2013
+
+27

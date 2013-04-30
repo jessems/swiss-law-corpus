@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/50682/it"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/50683/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ promuovono la comprensione e gli scambi fra le comunità linguistiche.
 1) M del 15 gen. 2002, 479; PGC 2002/2003; 216 e 346 (1a lettura) e 464 e 690 (2a
 
 lettura); garanzia del 15 giu. 2004, FF 2004, 3241
-1.1.2013
+1.5.2013
 
 1
 
@@ -138,7 +138,7 @@ Il diritto di voto e di elezione spetta a tutte le persone di cittadinanza
 svizzera che hanno compiuto il diciottesimo anno di età e che abitano nel
 Cantone.
 
-1.1.2013
+1.5.2013
 
 Costituzione del Cantone dei Grigioni
 
@@ -188,8 +188,8 @@ d'elezione
 1) Testo giusta decisione popolare dell'11 marzo 2012; M del 20 settembre 2011,
 
 1009; PGC 2011/2012, 480; posto in vigore il 1° gennaio 2013 con DG dell'11
-dicembre 2012
-1.1.2013
+dicembre 2012; garanzia dell'11 marzo 2013, FF 2013, 2252.
+1.5.2013
 
 3
 
@@ -212,11 +212,11 @@ INIZIATIVA POPOLARE
 
 Art. 12
 1
-4 000 aventi diritto di voto o un settimo dei comuni possono chiedere,
+4000 aventi diritto di voto o un settimo dei comuni possono chiedere,
 mediante un'iniziativa, la revisione totale o parziale della Costituzione
 cantonale.
 2
-3 000 aventi diritto di voto o un ottavo dei comuni possono chiedere,
+3000 aventi diritto di voto o un ottavo dei comuni possono chiedere,
 mediante un'iniziativa:
 1. l'emanazione, la modifica o l'abrogazione di una legge o di un decreto
 sottoposto a votazione popolare ai sensi della Costituzione cantonale;
@@ -255,7 +255,7 @@ Il Gran Consiglio può opporre un controprogetto a ogni iniziativa.
 3
 L'iniziativa e il controprogetto sono posti in votazione contemporaneamente.
 
-1.1.2013
+1.5.2013
 
 Costituzione del Cantone dei Grigioni
 
@@ -279,10 +279,8 @@ dieci milioni di franchi e a nuove spese annualmente ricorrenti di
 oltre un milione di franchi;
 5. i decreti del Gran Consiglio concernenti le questioni di principio ai
 sensi dell'articolo 19 capoverso 1;
-6. gli affari che il Gran Consiglio intende di sua iniziativa sottoporre a
-votazione.
+6. ... 1)
 Art. 17
-1
 Su richiesta di 1500 aventi diritto di voto o di un decimo dei comuni Referendum
 facoltativo
 sono sottoposti al voto del Popolo:
@@ -299,6 +297,8 @@ elezioni non possono essere sottoposti a referendum.
 3
 La domanda di svolgimento della votazione popolare dev'essere inoltrata
 entro 90 giorni dalla pubblicazione ufficiale del decreto.
+1
+
 Art. 18
 Le leggi, la cui entrata in vigore non può essere ritardata, possono essere Diritto d'urgenza
 dichiarate immediatamente in vigore, se il Gran Consiglio ne decreta l'urgenza con una maggioranza di due terzi dei suoi membri.
@@ -306,30 +306,33 @@ dichiarate immediatamente in vigore, se il Gran Consiglio ne decreta l'urgenza c
 Esse sottostanno al referendum facoltativo susseguente.
 1
 
-Art. 19
-1
-Il Gran Consiglio può decretare votazioni popolari su questioni di
-principio.
-1.1.2013
+1) Abrogazione giusta decisione popolare del 3 marzo 2013; M del 1° maggio
+
+2012, 5; PGC 2012/2013, 248; posta in vigore il 1° maggio 2013 con DG del
+16 aprile 2013
+1.5.2013
 
 5
 
 110.100
 
 Costituzione del Cantone dei Grigioni
+
+Art. 19
+1
+Il Gran Consiglio può decretare votazioni popolari su questioni di
+principio.
+2
 Può proporre una variante ad un progetto sottoposto al referendum obbligatorio o facoltativo.
 3
 Se la votazione popolare ha luogo, devono essere sottoposte alle e agli
 aventi diritto di voto, oltre al progetto principale, anche la variante. La
 variante decade, qualora la votazione popolare non abbia luogo.
-2
 
 4.
 Funzione
 
 Eleggibilità
-
-Incompatibilità
 
 PARTITI POLITICI
 
@@ -360,10 +363,6 @@ le condizioni di assunzione del personale statale sono disciplinati tramite
 legge.
 3 2)
 La legge disciplina la sospensione e la destituzione di membri di autorità e tribunali.
-Art. 22
-1
-Nessuno può rivestire una carica in seno alla propria diretta autorità di
-vigilanza.
 
 1) Testo giusta decisione popolare del 26 nov. 2006; M del 30 mag. 2006, 457,
 
@@ -375,12 +374,16 @@ garanzia del 6 mar. 2008, FF 2008, 2171
 
 6
 
-1.1.2013
+1.5.2013
 
 Costituzione del Cantone dei Grigioni
 
 110.100
 
+Art. 22
+1
+Nessuno può rivestire una carica in seno alla propria diretta autorità di Incompatibilità
+vigilanza.
 2
 I membri del Governo e delle autorità giudiziarie nonché il personale
 cantonale impiegato a tempo pieno e a titolo principale non possono
@@ -392,7 +395,6 @@ I membri del Governo e i membri a tempo pieno di un'autorità giudiziaria non po
 federale.
 5
 La legge disciplina altri casi di incompatibilità relativi a cariche e compiti, regola l'esclusione per legami di parentela nonché le eccezioni.
-
 Art. 23
 I membri del Gran Consiglio, del Governo, dei tribunali e del Consiglio Durata del
 mandato
@@ -417,6 +419,25 @@ hanno illecitamente causato nell'esercizio delle attività connesse al servizio.
 La legge può prevedere deroghe come pure una responsabilità fondata
 sull'equità per danni causati da un atto lecito.
 
+1.5.2013
+
+7
+
+110.100
+
+Composizione ed
+elezione
+
+Statuto dei
+membri del Gran
+Consiglio
+
+Carattere
+pubblico delle
+sedute
+
+Costituzione del Cantone dei Grigioni
+
 2.
 
 IL GRAN CONSIGLIO
@@ -430,32 +451,13 @@ Art. 27
 Il Gran Consiglio è composto di 120 membri.
 2
 L'elezione avviene secondo il sistema maggioritario.
-1.1.2013
-
-Composizione ed
-elezione
-
-7
-
-110.100
-
-Costituzione del Cantone dei Grigioni
+3
 I circondari formano i circondari elettorali.
+4
 I seggi sono ripartiti tra i circondari elettorali in proporzione alla
 popolazione svizzera ivi residente.
 5
 La legge disciplina la designazione delle e dei supplenti.
-3
-4
-
-Statuto dei
-membri del Gran
-Consiglio
-
-Carattere
-pubblico delle
-sedute
-
 Art. 28
 1
 I membri del Gran Consiglio deliberano e votano senza istruzioni.
@@ -492,19 +494,21 @@ tributi, per quanto essi non siano di natura irrisoria;
 4. i principi della suddivisione dei compiti tra Cantone e comuni;
 5. i principi relativi all'organizzazione e ai compiti delle autorità e dei
 tribunali;
-6. il tipo e l'ampiezza della delega di compiti derivanti dalla sovranità e
-di altri importanti compiti pubblici a enti esterni all'Amministrazione
-cantonale.
-3
-La validità delle leggi può essere limitata. Prima di essere prorogate, le
-leggi vanno esaminate circa la loro efficacia.
 
-1.1.2013
+1.5.2013
 
 Costituzione del Cantone dei Grigioni
 
 110.100
 
+6.
+
+il tipo e l'ampiezza della delega di compiti derivanti dalla sovranità e
+di altri importanti compiti pubblici a enti esterni all'Amministrazione
+cantonale.
+3
+La validità delle leggi può essere limitata. Prima di essere prorogate, le
+leggi vanno esaminate circa la loro efficacia.
 Art. 32
 1
 Qualora non sia prescritto un atto legislativo sotto forma di legge, il Ulteriori
@@ -546,30 +550,29 @@ Decide in via definitiva in merito a nuove spese uniche fino a un milione
 di franchi e a nuove spese annualmente ricorrenti fino a 300 000 franchi.
 1 1)
 
-Art. 36
-Il Gran Consiglio elegge:
-1. i suoi organi e le sue commissioni;
-2. la presidenza del Governo;
-3. i membri del Tribunale cantonale e del Tribunale amministrativo;
-4. altre e altri titolari di mandati, a norma di legge.
-
-Elezioni
-
 1) Testo giusta decisione popolare del 26 set. 2004; M del 2 mar. 2004, 93; PGC
 
 2004/05, 137; posto in vigore il 1° gen. 2005 con DG del 14 dic. 2004.;
 garanzia del 6 ott. 2005, FF 2005, 5337
-1.1.2013
+1.5.2013
 
 9
 
 110.100
+
+Elezioni
 
 Domande di
 grazia
 
 Costituzione del Cantone dei Grigioni
 
+Art. 36
+Il Gran Consiglio elegge:
+1. i suoi organi e le sue commissioni;
+2. la presidenza del Governo;
+3. i membri del Tribunale cantonale e del Tribunale amministrativo;
+4. altre e altri titolari di mandati, a norma di legge.
 Art. 37
 Il Gran Consiglio delibera sulle domande di grazia. La legge può demandare al Governo questa competenza.
 
@@ -600,6 +603,8 @@ accessoria e
 rappresentanza
 degli interessi
 
+10
+
 Art. 39
 Il Governo è eletto secondo il sistema maggioritario.
 2
@@ -617,18 +622,20 @@ accessoria.
 2
 Previa approvazione del Governo è ammessa la rappresentanza del Cantone all'interno di organi di società o di organizzazioni sostenute dal Cantone o a cui esso partecipa. La legge può prevedere ulteriori deroghe.
 
-B.
-Compiti del
-Governo
+1.5.2013
 
-10
+Costituzione del Cantone dei Grigioni
+
+B.
+
+110.100
 
 Compiti
 
 Art. 42
 1
-Riservate le competenze delle e degli aventi diritto di voto e del Gran
-Consiglio, il Governo pianifica, fissa e coordina gli obiettivi e l'impiego
+Riservate le competenze delle e degli aventi diritto di voto e del Gran Compiti del
+Consiglio, il Governo pianifica, fissa e coordina gli obiettivi e l'impiego Governo
 dei mezzi per l'attività dello Stato.
 2
 Allestisce regolarmente un programma di Governo.
@@ -637,13 +644,6 @@ Cura l'esecuzione delle leggi, delle ordinanze e dei decreti del Gran
 Consiglio.
 4
 Rappresenta il Cantone dentro e fuori i suoi confini.
-
-1.1.2013
-
-Costituzione del Cantone dei Grigioni
-
-110.100
-
 Art. 43
 1
 Il Governo è preposto all'Amministrazione cantonale.
@@ -679,26 +679,27 @@ Ulteriori compiti del Governo sono segnatamente:
 nonché con le nazioni limitrofe, tenendo conto di eventuali prese di
 posizione del Gran Consiglio;
 2. le nomine che non sono state delegate ad altre autorità;
-3. il resoconto annuale, all'attenzione del Gran Consiglio, sull'attività
-del Governo e dell'Amministrazione;
-4. la tutela dell'ordine e della sicurezza pubblici;
-5. la vigilanza sulle corporazioni di diritto pubblico nonché su altri enti
-che svolgono compiti pubblici di carattere cantonale.
-Art. 48
-1
-Il Governo può, senza base legale, emanare ordinanze o decreti per far Situazioni
-fronte a gravi turbamenti della sicurezza pubblica, già esistenti o immi- straordinarie
-nenti, come pure a situazioni d'emergenza sociale.
-2
-Tali ordinanze e decreti devono essere approvati dal Gran Consiglio e
-perdono di validità al più tardi entro un anno dalla loro entrata in vigore.
-1.1.2013
+1.5.2013
 
 11
 
 110.100
 
 Costituzione del Cantone dei Grigioni
+3.
+4.
+5.
+
+Situazioni
+straordinarie
+
+Art. 48
+1
+Il Governo può, senza base legale, emanare ordinanze o decreti per far
+fronte a gravi turbamenti della sicurezza pubblica, già esistenti o imminenti, come pure a situazioni d'emergenza sociale.
+2
+Tali ordinanze e decreti devono essere approvati dal Gran Consiglio e
+perdono di validità al più tardi entro un anno dalla loro entrata in vigore.
 
 C.
 Dipartimenti e
@@ -708,6 +709,8 @@ Stato
 Altri enti che
 svolgono compiti
 pubblici
+
+Amministrazione
 
 Art. 49
 1
@@ -730,12 +733,11 @@ nella misura in cui vi siano espressamente autorizzati dalla legge.
 Indipendenza e
 imparzialità
 
-Finanze,
-cooperazione in
-Gran Consiglio e
-legislazione
-
-Amministrazione
+il resoconto annuale, all'attenzione del Gran Consiglio, sull'attività
+del Governo e dell'Amministrazione;
+la tutela dell'ordine e della sicurezza pubblici;
+la vigilanza sulle corporazioni di diritto pubblico nonché su altri enti
+che svolgono compiti pubblici di carattere cantonale.
 
 TRIBUNALI
 
@@ -743,7 +745,20 @@ Art. 51
 1
 Sono garantite l'indipendenza e l'imparzialità dei tribunali. Nella loro
 giurisprudenza i tribunali sono vincolati unicamente al diritto.
-2
+
+1) Introduzione giusta decisione popolare del 24 set. 2006; M del 7 mar. 2006,
+
+1989; PGC 2005/2006, 1299; posta in vigore il 1° gen. 2007 con DG del 12 dic.
+2006; garanzia del 6 mar. 2008, FF 2008, 2171
+
+12
+
+1.5.2013
+
+Costituzione del Cantone dei Grigioni
+
+110.100
+
 Riservata la competenza del Gran Consiglio, l'amministrazione della
 giustizia compete ai tribunali.
 3
@@ -752,36 +767,23 @@ parti coinvolte in procedure contenziose.
 4
 Ai membri di un'autorità giudiziaria impiegati a tempo pieno è vietato
 esercitare un'attività accessoria. La legge può prevedere delle deroghe.
-Art. 51a 2)
+2
+
+Art. 51a 1)
 1
-Il Tribunale cantonale e il Tribunale amministrativo sottopongono al
-Gran Consiglio per approvazione il progetto di preventivo, nonché il
+Il Tribunale cantonale e il Tribunale amministrativo sottopongono al Finanze,
+in
+Gran Consiglio per approvazione il progetto di preventivo, nonché il cooperazione
+Gran Consiglio e
 conto annuale e il rapporto annuale.
-
-1) Introduzione giusta decisione popolare del 24 set. 2006; M del 7 mar. 2006,
-
-1989; PGC 2005/2006, 1299; posta in vigore il 1° gen. 2007 con DG del 12 dic.
-2006; garanzia del 6 mar. 2008, FF 2008, 2171
-2) Introduzione giusta decisione popolare del 26 nov. 2006; M del 30 mag. 2006,
-457, PGC 2006/2007, 205; posta in vigore il 1° gen. 2007 con DG del 12 dic.
-2006; garanzia del 6 mar. 2008, FF 2008, 2171
-
-12
-
-1.1.2013
-
-Costituzione del Cantone dei Grigioni
-
-110.100
-
+legislazione
+2
 Le e i presidenti prendono parte alle sedute del Gran Consiglio sul preventivo, sul conto annuale e sui rapporti annuali dei tribunali. Essi hanno
 voto consultivo e possono presentare proposte.
 3
 Qualora non sia prescritta la forma di legge, il Tribunale cantonale e il
 Tribunale amministrativo possono emanare ordinanze nell'ambito dell'amministrazione della giustizia e della vigilanza sulla giustizia, se sono
 espressamente autorizzati dalla legge a farlo.
-2
-
 Art. 52
 1
 Il Tribunale cantonale esercita la vigilanza su tutti i settori della giustizia Vigilanza sulla
@@ -802,51 +804,48 @@ Art. 54
 La giurisdizione civile e penale è esercitata:
 1. dal Tribunale cantonale;
 2. dai tribunali distrettuali;
-3. ... 1)
 
 tribunale
 
 Giurisdizione
 civile e penale
 
-Art. 55
-Il giudizio in ultima istanza di controversie di diritto pubblico spetta al Giurisdizione
-costituzionale e
-Tribunale amministrativo, per quanto la legge non disponga altrimenti.
-amministrativa
-2)
-2
-In veste di corte costituzionale, il Tribunale amministrativo giudica:
-1. i ricorsi per violazione di diritti costituzionali e politici nonché per
-violazione del principio della preminenza del diritto di rango superiore;
-1
+1) Introduzione giusta decisione popolare del 26 nov. 2006; M del 30 mag. 2006,
 
-1) Abrogazione giusta decreto popolare del 17 maggio 2009; M del 19 agosto 2008,
-
-453; PGC 2008/2009, 547; posta in vigore il 1° gennaio 2011 con DG del 21
-dicembre 2010; garanzia dell'8 giugno 2010, FF 2010, 3839
-2) Testo giusta decisione popolare del 26 nov. 2006; M del 30 mag. 2006, 457,
-PGC 2006/2007, 205; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006;
-garanzia del 6 mar. 2008, FF 2008, 2171
-1.1.2013
+457, PGC 2006/2007, 205; posta in vigore il 1° gen. 2007 con DG del 12 dic.
+2006; garanzia del 6 mar. 2008, FF 2008, 2171
+1.5.2013
 
 13
 
 110.100
 
 Costituzione del Cantone dei Grigioni
-2.
 
-i ricorsi per violazione dell'autonomia dei comuni, dei circoli e di
+3.
+
+Giurisdizione
+costituzionale e
+amministrativa
+
+Ulteriori autorità
+giudiziarie e
+extragiudiziarie
+
+Art. 55
+Il giudizio in ultima istanza di controversie di diritto pubblico spetta al
+Tribunale amministrativo, per quanto la legge non disponga altrimenti.
+2 2)
+In veste di corte costituzionale, il Tribunale amministrativo giudica:
+1. i ricorsi per violazione di diritti costituzionali e politici nonché per
+violazione del principio della preminenza del diritto di rango superiore;
+2. i ricorsi per violazione dell'autonomia dei comuni, dei circoli e di
 altri enti di diritto pubblico, nonché delle Chiese riconosciute dallo
 Stato.
 3
 Nelle pratiche di diritto costituzionale le leggi e le ordinanze possono
 essere sia impugnate direttamente sia esaminate in caso di applicazione.
-
-Ulteriori autorità
-giudiziarie e
-extragiudiziarie
+1
 
 Art. 56
 Tramite legge possono essere istituite ulteriori autorità giudiziarie e extragiudiziarie.
@@ -861,9 +860,7 @@ cantonale
 Iniziativa
 cantonale
 
-Comuni politici
-
-14
+... 1)
 
 ESERCIZIO DI DIRITTI DI COOPERAZIONE NELLA
 CONFEDERAZIONE
@@ -882,9 +879,25 @@ Art. 59
 1
 Il Gran Consiglio o il Governo possono, a nome del Cantone, inoltrare
 all'Assemblea federale un'iniziativa cantonale.
-2
+1) Abrogazione giusta decreto popolare del 17 maggio 2009; M del 19 agosto 2008,
+
+453; PGC 2008/2009, 547; posta in vigore il 1° gennaio 2011 con DG del 21
+dicembre 2010; garanzia dell'8 giugno 2010, FF 2010, 3839
+2) Testo giusta decisione popolare del 26 nov. 2006; M del 30 mag. 2006, 457,
+PGC 2006/2007, 205; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006;
+garanzia del 6 mar. 2008, FF 2008, 2171
+
+14
+
+1.5.2013
+
+Costituzione del Cantone dei Grigioni
+
+110.100
+
 L'inoltro di un'iniziativa cantonale può essere chiesto anche mediante
 un'iniziativa popolare.
+2
 
 V.
 
@@ -900,21 +913,12 @@ Tipi di comune
 
 Art. 60
 1
-I comuni politici sono corporazioni del diritto pubblico cantonale con
+I comuni politici sono corporazioni del diritto pubblico cantonale con Comuni politici
 personalità giuridica propria. Sono costituiti dall'insieme delle persone
 domiciliate nel proprio territorio.
-
-1.1.2013
-
-Costituzione del Cantone dei Grigioni
-
-110.100
-
+2
 Sono competenti per tutte le questioni locali che non spettano ai comuni
 patriziali.
-
-2
-
 Art. 61
 I comuni patriziali sono costituiti dalle cittadine e dai cittadini originari Comuni patriziali
 del comune e ivi domiciliati.
@@ -943,25 +947,28 @@ Aggregazione
 Art. 64
 Il Cantone promuove la collaborazione e l'aggregazione fra comuni per Incentivazione
 della collaboragarantire l'assolvimento appropriato ed economico dei loro compiti.
-zione e dell'ag-
+zione e dell'aggregazione fra
+comuni
+
+1.5.2013
+
+15
+
+110.100
+
+Costituzione del Cantone dei Grigioni
 
 C.
-
-Stato giuridico e organizzazione
-
-gregazione fra
-comuni
+Autonomia
+comunale
 
 Art. 65
 1
-L'autonomia dei comuni è garantita. Il diritto cantonale ne fissa i limiti. Autonomia
-comunale
+L'autonomia dei comuni è garantita. Il diritto cantonale ne fissa i limiti.
 2
 I comuni sono in particolare legittimati a definire la propria organizzazione, a istituire le proprie autorità e la propria amministrazione come
 pure a regolare in modo autonomo il proprio assetto finanziario.
 Art. 66
-1
-Organi
 Organi obbligatori dei comuni politici sono:
 1. l'insieme delle e degli aventi diritto di voto che esercitano i loro diritti politici nell'assemblea comunale o con la votazione per urna;
 2. l'autorità esecutiva;
@@ -970,23 +977,21 @@ Organi obbligatori dei comuni politici sono:
 I comuni possono prevedere che l'assemblea comunale sia sostituita o
 affiancata da una forma di parlamento comunale.
 
-1.1.2013
+Organi
 
-15
-
-110.100
+1
 
 Vigilanza
 
+1
+
 Distretti e circoli
 
-Corporazioni
-regionali
+16
 
-Costituzione del Cantone dei Grigioni
+Stato giuridico e organizzazione
 
 Art. 67
-1
 Il Governo esercita la vigilanza sui comuni e sugli organi responsabili
 della collaborazione fra comuni.
 2
@@ -1015,6 +1020,13 @@ Thusis);
 7. Maloja (Circoli di Bregaglia e Engadina Alta);
 8. Moesa (Circoli di Calanca, Mesocco e Roveredo);
 9. Plessur (Circoli di Coira, Churwalden e Schanfigg);
+
+1.5.2013
+
+Costituzione del Cantone dei Grigioni
+
+110.100
+
 10. Prettigovia/Davos (Circoli di Davos, Jenaz, Klosters, Küblis, Luzein,
 Schiers e Seewis);
 11. Surselva (Circoli di Disentis, Ilanz, Lumnezia/Lugnez, Ruis e
@@ -1023,36 +1035,27 @@ Safien).
 Con l'approvazione del Gran Consiglio, i circoli di un medesimo distretto possono aggregarsi fra loro.
 Art. 69
 1
-Per assolvere compiti regionali, i comuni si aggregano costituendo
+Per assolvere compiti regionali, i comuni si aggregano costituendo Corporazioni
+regionali
 corporazioni regionali.
 2
 Le corporazioni regionali vanno delimitate in modo che siano in grado di
 assolvere i loro compiti in maniera opportuna ed economica.
 
 B.
-Circoli
-
-16
 
 Stato giuridico e compiti
 
 Art. 70
 1
-I circoli sono corporazioni del diritto pubblico cantonale con personalità
+I circoli sono corporazioni del diritto pubblico cantonale con personalità Circoli
 giuridica propria.
-1.1.2013
-
-Costituzione del Cantone dei Grigioni
-
-110.100
-
+2
 Assolvono i compiti loro assegnati dal Cantone o dai comuni.
+3
 Formano i circondari elettorali per le elezioni del Gran Consiglio.
 4
 Il Cantone promuove l'aggregazione di circoli.
-2
-3
-
 Art. 71
 1
 I distretti costituiscono le circoscrizioni giudiziarie per la giurisdizione Distretti
@@ -1078,25 +1081,22 @@ Organi obbligatori dei circoli e delle corporazioni regionali sono:
 1. l'insieme delle e degli aventi diritto di voto che esercitano i loro diritti politici tramite votazione per urna o votazione per alzata di mano
 nell'assemblea popolare dei cittadini;
 2. il consiglio del circolo rispettivamente le o i delegati della corporazione regionale;
-3. la o il presidente del circolo rispettivamente della corporazione regionale;
-4. altri organi a norma di legge.
-2
-La legge provvede affinché i circoli e le unioni di comuni garantiscano
-l'esercizio dei diritti politici.
-Art. 74
-1
-Il Governo esercita, nei limiti previsti dal diritto cantonale, la vigilanza Vigilanza
-sui circoli, sui distretti e sulle corporazioni regionali. Fa eccezione la vigilanza sulla giustizia.
-2
-Per quanto attiene ai compiti che i comuni hanno delegato ai circoli e
-alle corporazioni regionali, la vigilanza si limita al controllo della legalità,
-salvo diversa disposizione di legge.
-
-1.1.2013
+1.5.2013
 
 17
 
 110.100
+
+Costituzione del Cantone dei Grigioni
+3.
+
+la o il presidente del circolo rispettivamente della corporazione regionale;
+4. altri organi a norma di legge.
+2
+La legge provvede affinché i circoli e le unioni di comuni garantiscano
+l'esercizio dei diritti politici.
+
+Vigilanza
 
 Principi
 
@@ -1107,10 +1107,16 @@ Adempimento
 decentralizzato
 dei compiti
 
-Esame dei
-compiti
+18
 
-Costituzione del Cantone dei Grigioni
+Art. 74
+1
+Il Governo esercita, nei limiti previsti dal diritto cantonale, la vigilanza
+sui circoli, sui distretti e sulle corporazioni regionali. Fa eccezione la vigilanza sulla giustizia.
+2
+Per quanto attiene ai compiti che i comuni hanno delegato ai circoli e
+alle corporazioni regionali, la vigilanza si limita al controllo della legalità,
+salvo diversa disposizione di legge.
 
 VI.
 
@@ -1145,8 +1151,16 @@ Art. 77
 Il Cantone adempie ai compiti pubblici in maniera decentralizzata, se lo
 consentono in particolare il tipo di compiti, l'impiego economico delle
 risorse o l'assolvimento efficace dei compiti.
+
+1.5.2013
+
+Costituzione del Cantone dei Grigioni
+
+110.100
+
 Art. 78
-I compiti pubblici devono essere periodicamente esaminati in base ai
+I compiti pubblici devono essere periodicamente esaminati in base ai Esame dei
+compiti
 criteri della necessità, dell'efficacia e della possibilità di finanziamento.
 
 2.
@@ -1154,22 +1168,16 @@ criteri della necessità, dell'efficacia e della possibilità di finanziamento.
 GARANZIA DELL'ORDINE PUBBLICO
 
 Art. 79
-Ordine pubblico e 1 Il Cantone e i comuni garantiscono l'ordine e la sicurezza pubblici.
+1
+Ordine pubblico e
+Il Cantone e i comuni garantiscono l'ordine e la sicurezza pubblici.
 sicurezza
 2
 Adottano misure per la protezione della popolazione da catastrofi e per il
 mantenimento delle funzioni importanti dello Stato in situazioni di
 emergenza.
 
-18
-
-1.1.2013
-
-Costituzione del Cantone dei Grigioni
-
 3.
-
-110.100
 
 PIANIFICAZIONE TERRITORIALE, AMBIENTE,
 ENERGIA, TRASPORTI E TELECOMUNICAZIONI
@@ -1207,40 +1215,43 @@ ai bisogni, rispettosa dell'ambiente ed economica e promuovono i trasporti
 pubblici.
 4
 Il Cantone promuove la collaborazione fra i comuni e le regioni e garantisce la perequazione finanziaria.
-Art. 83
-1
-Il Cantone esercita la vigilanza sulle acque pubblice e private. Disciplina Acque
-lo sfruttamento delle acque nonché della forza idrica.
-2
-La sovranità sulle acque pubbliche spetta ai comuni.
-
-4.
-
-ECONOMIA
-
-Art. 84
-1
-Il Cantone e i comuni creano condizioni quadro favorevoli ad un'econo- Politica
-economica
-mia efficiente e sostenibile. Promuovono attivamente l'economia.
-
-1.1.2013
+1.5.2013
 
 19
 
 110.100
 
+Acque
+
 Costituzione del Cantone dei Grigioni
+
+Art. 83
+1
+Il Cantone esercita la vigilanza sulle acque pubblice e private. Disciplina
+lo sfruttamento delle acque nonché della forza idrica.
+2
+La sovranità sulle acque pubbliche spetta ai comuni.
+
+4.
+Politica
+economica
+
+Regalie e
+monopoli
+
+Art. 84
+1
+Il Cantone e i comuni creano condizioni quadro favorevoli ad un'economia efficiente e sostenibile. Promuovono attivamente l'economia.
+2
 Promuovono gli sforzi dell'economia in vista della creazione e del mantenimento di posti di lavoro.
 3
 Sostengono misure a favore della riqualificazione, del prefezionamento e
 del reinserimento professionale nonché della conciliabilità di lavoro e
 famiglia.
-2
-
-Regalie e
-monopoli
-
+4 1)
+Essi adottano misure per mantenere al livello più basso possibile la
+densità normativa e l'onere amministrativo per le imprese, in particolare
+per le piccole e medie imprese (PMI).
 Art. 85
 1
 I diritti di regalia del Cantone sono:
@@ -1261,18 +1272,26 @@ Restano riservati diritti privati preesistenti.
 5.
 Integrazione
 
-Salute
-
-Famiglia
-
-20
+ECONOMIA
 
 AFFARI SOCIALI, SALUTE E FAMIGLIA
 
 Art. 86
 1
 Il Cantone e i comuni provvedono a una sufficiente assistenza, un sostegno e ad una reintegrazione di persone bisognose di aiuto.
-2
+
+1) Introduzione giusta decreto popolare del 29 gennaio 2012; M del 1° marzo
+
+2011, 779; PGC 2010/2011, 869; garanzia dell'11 marzo 2013, FF 2013, 2252
+
+20
+
+1.5.2013
+
+Costituzione del Cantone dei Grigioni
+
+110.100
+
 Promuovono l'integrazione sociale e professionale di persone svantaggiate a causa di un handicap, di una malattia o per altri motivi.
 3
 S'impegnano a favore dell'opportuna considerazione degli handicap,
@@ -1280,7 +1299,10 @@ nella misura di quanto economicamente accettabile.
 4
 Provvedono, nella misura delle loro possibilità, a rendere edifici ed
 impianti pubblici accessibili ai portatori di handicap.
+2
+
 Art. 87
+Salute
 Il Cantone disciplina la sanità pubblica.
 2
 Il Cantone e i comuni provvedono ad un'adeguata, economica e sufficiente assistenza e cure mediche.
@@ -1291,13 +1313,9 @@ Promuovono e sostengono la prevenzione sanitaria e delle tossicodipendenze.
 Art. 88
 Il Cantone e i comuni creano condizioni quadro favorevoli alle famiglie.
 
-1.1.2013
-
-Costituzione del Cantone dei Grigioni
-
 6.
 
-110.100
+Famiglia
 
 ISTRUZIONE, CULTURA E TEMPO LIBERO
 
@@ -1327,9 +1345,18 @@ Il Cantone e i comuni sostengono le attività ricreative ragionevoli, le atti- A
 e sport
 vità giovanili e lo sport.
 
-7.
+1.5.2013
 
-COLLABORAZIONE INTERNAZIONALE
+21
+
+110.100
+
+Costituzione del Cantone dei Grigioni
+
+7.
+Collaborazione
+transfrontaliera e
+aiuto umanitario
 
 Art. 92
 1
@@ -1338,16 +1365,16 @@ Il Cantone sostiene e promuove la collaborazione transfrontaliera.
 Sostiene l'aiuto umanitario a favore di persone e popolazioni bisognose.
 
 VII.
+Principi
 
-Collaborazione
-transfrontaliera e
-aiuto umanitario
+Competenze in
+materia fiscale
 
 Ordinamento finanziario
 
 Art. 93
 1
-Le risorse pubbliche devono essere impiegate in modo parsimonioso, Principi
+Le risorse pubbliche devono essere impiegate in modo parsimonioso,
 economico ed efficace.
 2
 A media scadenza deve essere garantita una gestione finanziaria equilibrata tenendo conto dello sviluppo economico.
@@ -1356,17 +1383,6 @@ Ogni uscita presuppone una base legale, un decreto di concessione del
 credito e un'autorizzazione al pagamento.
 4
 In linea di principio le spese devono essere assunte da chi le ha causate.
-1.1.2013
-
-21
-
-110.100
-
-Competenze in
-materia fiscale
-
-Costituzione del Cantone dei Grigioni
-
 Art. 94
 1
 Le competenze del Cantone e dei comuni per la riscossione delle
@@ -1393,8 +1409,9 @@ finanziaria
 
 1
 
-Vigilanza sulle
-finanze
+22
+
+COLLABORAZIONE INTERNAZIONALE
 
 Art. 96
 Il Cantone attua la perequazione finanziaria.
@@ -1404,40 +1421,35 @@ dell'onere fiscale e delle prestazioni dei comuni e delle regioni.
 3
 La legge può prevedere contributi supplementari per ridurre gli squilibri
 regionali, per consentire a un comune o a una regione di svolgere particolari funzioni o per promuovere determinati compiti.
+
+1.5.2013
+
+Costituzione del Cantone dei Grigioni
+
+110.100
+
 Art. 97
-Il Gran Consiglio esercita la vigilanza sulle finanze. In questo suo
+Il Gran Consiglio esercita la vigilanza sulle finanze. In questo suo Vigilanza sulle
+finanze
 compito viene coadiuvato da un organo di controllo indipendente.
 
 VIII. Stato e Chiese
-Chiese
-riconosciute dallo
-Stato e comuni
-parrocchiali
-
-Autonomia
-
-22
-
 Art. 98
 1
-La Chiesa evangelica-riformata e la Chiesa cattolica-romana sono corporazioni riconosciute dal diritto pubblico.
+La Chiesa evangelica-riformata e la Chiesa cattolica-romana sono cor- Chiese
+riconosciute dallo
+porazioni riconosciute dal diritto pubblico.
+Stato e comuni
 2
-La Chiesa evangelica-riformata di Stato e i loro comuni parrocchiali
+La Chiesa evangelica-riformata di Stato e i loro comuni parrocchiali parrocchiali
 nonché la Chiesa cattolica di Stato sono corporazioni di diritto pubblico.
 3
 La legge può conferire lo statuto di diritto pubblico ad altre comunità
 religiose.
 Art. 99
 1
-Le Chiese riconosciute dallo Stato e i loro comuni parrocchiali sono
+Le Chiese riconosciute dallo Stato e i loro comuni parrocchiali sono Autonomia
 autonomi nella loro gestione nei limiti del diritto cantonale.
-
-1.1.2013
-
-Costituzione del Cantone dei Grigioni
-
-110.100
-
 2
 Sono legittimate a riscuotere imposte di culto dai loro membri in conformità ai principi vigenti per i comuni.
 3
@@ -1449,7 +1461,6 @@ finanziarie e sul rispetto dell'ordinamento giuridico.
 5
 A norma di legge esso può riscuotere un'imposta di culto dalle persone
 giuridiche.
-
 Art. 100
 Le altre comunità religiose sottostanno al diritto privato.
 
@@ -1472,18 +1483,31 @@ disposizioni tra loro materialmente connesse.
 3
 L'avvio di una revisione totale della Costituzione cantonale è deciso dal
 Popolo a seguito di un'iniziativa popolare o di un decreto del Gran Consiglio.
-4
+
+1.5.2013
+
+23
+
+110.100
+
+Costituzione del Cantone dei Grigioni
 In caso di una revisione totale il progetto costituzionale può contenere, al
 posto di una variante giusta l'articolo 19, una o più varianti sulle quali va
 votato in modo separato, precedentemente o contemporaneamente.
 
+4
+
 X.
+Entrata in vigore
+
+Validità limitata
+del diritto
+previgente
 
 Disposizioni finali
 
 Art. 102
 1
-Entrata in vigore
 La presente Costituzione cantonale entra in vigore il 1° gennaio 2004.
 2
 Da questa data la Costituzione del Cantone dei Grigioni del 2 ottobre
@@ -1493,23 +1517,6 @@ Le modifiche della Costituzione cantonale del 2 ottobre 1892, che intervengono t
 Costituzione cantonale e la sua entrata in vigore, vengono integrate dal
 Gran Consiglio nella nuova Costituzione cantonale. Il relativo decreto non
 sottostà a referendum.
-
-1) aRB 1 e modifiche secondo l’indice della AGS
-
-1.1.2013
-
-23
-
-110.100
-
-Validità limitata
-del diritto
-previgente
-
-24
-
-Costituzione del Cantone dei Grigioni
-
 Art. 103
 1
 Gli atti normativi decretati da un'autorità non più competente o in una
@@ -1539,6 +1546,16 @@ composizione, dai presidenti dei comuni facenti parte del circolo.
 5
 Sussidiariamente si potranno esigere imposte comunali secondo
 equi e giusti principi. La riscossione di un'imposta alla fonte nonché
+1) aRB 1 e modifiche secondo l’indice della AGS
+
+24
+
+1.5.2013
+
+Costituzione del Cantone dei Grigioni
+
+110.100
+
 la tassazione della sostanza e del reddito delle persone giuridiche
 spetta solo al Cantone.
 6
@@ -1557,13 +1574,6 @@ d'amministrazione. La riscossione di un'imposta alla fonte spetta
 unicamente al Cantone. Eventuali imposte progressive non possono
 eccedere le norme di progressione stabilite dalla vigente legge
 tributaria cantonale.
-
-1.1.2013
-
-Costituzione del Cantone dei Grigioni
-
-110.100
-
 Art. 104
 1
 Se in base alla presente Costituzione cantonale vanno emanate nuove Adeguamento
@@ -1593,6 +1603,13 @@ della Commissione di giustizia del Gran Consiglio per l'esercizio di
 un'attività accessoria. Queste attività non devono pregiudicare l'adempimento illimitato dei doveri d'ufficio, l'indipendenza e la reputazione del
 Tribunale. La Commissione di giustizia può stabilire una riduzione
 adeguata del volume d'impiego o un obbligo di consegnare la retribuzione
+1.5.2013
+
+25
+
+110.100
+
+Costituzione del Cantone dei Grigioni
 percepita per l'esercizio di un'attività accessoria. Le disposizioni per i
 membri impiegati a tempo pieno di un'autorità giudiziaria rimangono
 applicabili.
@@ -1600,31 +1617,25 @@ applicabili.
 Fino all'emanazione delle relative disposizioni legali, per la procedura di
 diritto costituzionale vengono applicate per analogia le norme concernenti
 la procedura dinanzi al Tribunale amministrativo.
-Art. 106
-1
-La riuscita e la validità di iniziative popolari e di referendum, notificati Diritti politici
-alla Cancelleria dello Stato prima dell'accettazione della presente Costituzione cantonale, vengono giudicate secondo il diritto previgente.
-2
-I progetti già approvati dal Gran Consiglio al momento dell'entrata in
-vigore della presente Costituzione cantonale sottostanno a votazione popolare secondo il diritto previgente.
-3
-Le iniziative popolari per una revisione parziale della Costituzione cantonale previgente, inoltrate fino al momento dell'accettazione della nuova
-1.1.2013
 
-25
-
-110.100
-
-Costituzione del Cantone dei Grigioni
-Costituzione cantonale, vengono trasformate dal Gran Consiglio in progetti di revisione parziale della nuova Costituzione cantonale.
+Diritti politici
 
 Corporazioni
 regionali
 
 26
 
-Art. 107
+Art. 106
 1
+La riuscita e la validità di iniziative popolari e di referendum, notificati
+alla Cancelleria dello Stato prima dell'accettazione della presente Costituzione cantonale, vengono giudicate secondo il diritto previgente.
+2
+I progetti già approvati dal Gran Consiglio al momento dell'entrata in
+vigore della presente Costituzione cantonale sottostanno a votazione popolare secondo il diritto previgente.
+3
+Le iniziative popolari per una revisione parziale della Costituzione cantonale previgente, inoltrate fino al momento dell'accettazione della nuova
+Costituzione cantonale, vengono trasformate dal Gran Consiglio in progetti di revisione parziale della nuova Costituzione cantonale.
+Art. 107
 Le organizzazioni regionali di collaborazione fra comuni che al
 momento dell'entrata in vigore della nuova Costituzione non sono ancora
 corporazioni regionali ai sensi della presente Costituzione, saranno trattati
@@ -1633,5 +1644,6 @@ fino al 31 dicembre 2006 come corporazioni regionali.
 Il consiglio di direzione delle corporazioni regionali ha il compito di
 presentare agli organi e ai comuni competenti entro il 31 dicembre 2004
 proposte per la futura configurazione di una corporazione regionale.
+1
 
-1.1.2013
+1.5.2013
