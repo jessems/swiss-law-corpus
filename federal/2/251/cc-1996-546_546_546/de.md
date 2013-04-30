@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20130101-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Wettbewerbsbeschränkungen
 251
 
 (Kartellgesetz, KG)
-vom 6. Oktober 1995 (Stand am 1. Januar 2013)
+vom 6. Oktober 1995 (Stand am 1. Mai 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 27 Absatz 1, 961, 97 Absatz 2 und 1222
@@ -123,8 +123,7 @@ die Fusion von zwei oder mehr bisher voneinander unabhängigen Unternehmen;
 
 b.
 
-jeder Vorgang, wie namentlich der Erwerb einer Beteiligung oder der
-Abschluss eines Vertrages, durch den ein oder mehrere Unternehmen unmittelbar oder mittelbar die Kontrolle über ein oder mehrere bisher unabhängige
+jeder Vorgang, wie namentlich der Erwerb einer Beteiligung oder der Abschluss eines Vertrages, durch den ein oder mehrere Unternehmen unmittelbar oder mittelbar die Kontrolle über ein oder mehrere bisher unabhängige
 Unternehmen oder Teile von solchen erlangen.
 
 Satz eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
@@ -250,13 +249,11 @@ die Verweigerung von Geschäftsbeziehungen (z. B. die Liefer- oder Bezugssperre)
 
 b.
 
-die Diskriminierung von Handelspartnern bei Preisen oder sonstigen
-Geschäftsbedingungen;
+die Diskriminierung von Handelspartnern bei Preisen oder sonstigen Geschäftsbedingungen;
 
 c.
 
-die Erzwingung unangemessener Preise oder sonstiger unangemessener
-Geschäftsbedingungen;
+die Erzwingung unangemessener Preise oder sonstiger unangemessener Geschäftsbedingungen;
 
 d.
 
@@ -294,8 +291,7 @@ Meldung von Zusammenschlussvorhaben
 
 1 Vorhaben über Zusammenschlüsse von Unternehmen sind vor ihrem Vollzug der
 
-Wettbewerbskommission zu melden, sofern im letzten Geschäftsjahr vor dem
-Zusammenschluss:
+Wettbewerbskommission zu melden, sofern im letzten Geschäftsjahr vor dem Zusammenschluss:
 a.
 
 die beteiligten Unternehmen einen Umsatz von insgesamt mindestens
@@ -418,13 +414,11 @@ Schadenersatz und Genugtuung nach Massgabe des Obligationenrechts17;
 
 c.
 
-Herausgabe eines unrechtmässig erzielten Gewinns nach Massgabe der
-Bestimmungen über die Geschäftsführung ohne Auftrag.
+Herausgabe eines unrechtmässig erzielten Gewinns nach Massgabe der Bestimmungen über die Geschäftsführung ohne Auftrag.
 
 2 Als
 
-Wettbewerbsbehinderung fallen insbesondere die Verweigerung von
-Geschäftsbeziehungen sowie Diskriminierungsmassnahmen in Betracht.
+Wettbewerbsbehinderung fallen insbesondere die Verweigerung von Geschäftsbeziehungen sowie Diskriminierungsmassnahmen in Betracht.
 
 3 Die in Absatz 1 genannten Ansprüche hat auch, wer durch eine zulässige Wett-
 
@@ -875,8 +869,7 @@ Auskunftspflicht
 
 Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren
 Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden
-vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16
-des Verwaltungsverfahrensgesetzes vom 20. Dezember 196830.
+vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach den Artikeln 16 und 17 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196830 31.
 Art. 41
 
 Amtshilfe
@@ -884,21 +877,21 @@ Amtshilfe
 Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der
 Wettbewerbsbehörden mitzuwirken und die notwendigen Unterlagen zur Verfügung
 zu stellen.
-Art. 4231
+Art. 4232
 
 Untersuchungsmassnahmen
 
 1 Die Wettbewerbsbehörden können Dritte als Zeugen einvernehmen und die von
 
 einer Untersuchung Betroffenen zur Beweisaussage verpflichten. Artikel 64 des
-Bundesgesetzes vom 4. Dezember 194732 über den Bundeszivilprozess ist sinngemäss anwendbar.
+Bundesgesetzes vom 4. Dezember 194733 über den Bundeszivilprozess ist sinngemäss anwendbar.
 2 Die Wettbewerbsbehörden können Hausdurchsuchungen anordnen und Beweis-
 
 gegenstände sicherstellen. Für diese Zwangsmassnahmen sind die Artikel 45–50 des
-Bundesgesetzes vom 22. März 197433 über das Verwaltungsstrafrecht sinngemäss
+Bundesgesetzes vom 22. März 197434 über das Verwaltungsstrafrecht sinngemäss
 anwendbar. Hausdurchsuchungen und Beschlagnahmen werden auf Grund eines
 Antrages des Sekretariats von einem Mitglied des Präsidiums angeordnet.
-Art. 42a34
+Art. 42a35
 
 Untersuchungen in Verfahren nach dem Luftverkehrsabkommen
 Schweiz–EG
@@ -906,7 +899,7 @@ Schweiz–EG
 1 Die Wettbewerbskommission ist die schweizerische Behörde, die für die Zusam-
 
 menarbeit mit den Organen der Europäischen Gemeinschaft nach Artikel 11 des
-Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 21. Juni 199935 über den Luftverkehr zuständig ist.
+Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 21. Juni 199936 über den Luftverkehr zuständig ist.
 2 Widersetzt sich ein Unternehmen in einem auf Artikel 11 des Abkommens gestütz-
 
 ten Verfahren der Nachprüfung, so können auf Ersuchen der Kommission der Europäischen Gemeinschaft Untersuchungsmassnahmen nach Artikel 42 vorgenommen
@@ -914,14 +907,18 @@ werden; Artikel 44 ist anwendbar.
 
 30
 31
+
 32
 33
 34
 35
+36
 
 14
 
 SR 172.021
+Fassung des zweiten Satzes gemäss Ziff. I 3 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in
+Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1385; BBl 2002 2022 5506).
 SR 273
@@ -962,7 +959,7 @@ Organisationen von nationaler oder regionaler Bedeutung, die sich statutengemäs
 
 Beteiligten mit gleichen Interessen eine gemeinsame Vertretung bestellen, falls die
 Untersuchung sonst übermässig erschwert würde. Es kann in jedem Fall die Beteiligung auf eine Anhörung beschränken; vorbehalten bleiben die Parteirechte nach dem
-Verwaltungsverfahrensgesetz vom 20. Dezember 196836.
+Verwaltungsverfahrensgesetz vom 20. Dezember 196837.
 3 Die Absätze 1 und 2 gelten sinngemäss auch im Verfahren der ausnahmsweisen
 
 Zulassung einer unzulässigen Wettbewerbsbeschränkung durch den Bundesrat
@@ -970,7 +967,7 @@ Zulassung einer unzulässigen Wettbewerbsbeschränkung durch den Bundesrat
 4 Im Verfahren der Prüfung von Unternehmenszusammenschlüssen haben nur die
 
 beteiligten Unternehmen Parteirechte.
-Art. 4437
+Art. 4438
 
 5. Abschnitt:
 Übrige Aufgaben und Befugnisse der Wettbewerbsbehörden
@@ -983,8 +980,8 @@ Empfehlungen an Behörden
 
 unterbreiten, insbesondere hinsichtlich der Schaffung und Handhabung wirtschaftsrechtlicher Vorschriften.
 
-36
 37
+38
 
 SR 172.021
 Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -1016,7 +1013,7 @@ Gutachten
 
 bewerbsfragen von grundsätzlicher Bedeutung. Sie kann das Sekretariat in Fällen
 von untergeordneter Bedeutung beauftragen, an ihrer Stelle Gutachten zu erstatten.
-2 …38
+2 …39
 
 Art. 48
 
@@ -1038,19 +1035,18 @@ Informationspflichten
 
 bericht.
 
-6. Abschnitt: Verwaltungssanktionen39
-Art. 49a40
+6. Abschnitt: Verwaltungssanktionen40
+Art. 49a41
 
 Sanktion bei unzulässigen Wettbewerbsbeschränkungen
 
 1 Ein Unternehmen, das an einer unzulässigen Abrede nach Artikel 5 Absätze 3 und
 
 4 beteiligt ist oder sich nach Artikel 7 unzulässig verhält, wird mit einem Betrag bis
-zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten
-Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Der Betrag bemisst
-sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mut38
-39
+zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Der Betrag bemisst
+sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mut39
 40
+41
 
 16
 
@@ -1087,7 +1083,7 @@ c.
 
 der Bundesrat eine Wettbewerbsbeschränkung nach Artikel 8 zugelassen hat.
 
-Art. 5041
+Art. 5042
 
 Verstösse gegen einvernehmliche Regelungen und
 behördliche Anordnungen
@@ -1118,7 +1114,7 @@ Andere Verstösse
 Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von
 Urkunden nicht oder nicht richtig erfüllt, wird mit einem Betrag bis zu 100 000
 Franken belastet.
-41
+42
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1385; BBl 2002 2022 5506).
@@ -1131,14 +1127,14 @@ Kartelle
 
 Art. 53
 
-Verfahren42
+Verfahren43
 
 1 Verstösse werden vom Sekretariat im Einvernehmen mit einem Mitglied des Prä-
 
 sidiums untersucht. Sie werden von der Wettbewerbskommission beurteilt.
-2 …43
+2 …44
 
-7. Abschnitt:44 Gebühren
+7. Abschnitt:45 Gebühren
 Art. 53a
 1 Die Wettbewerbsbehörden erheben Gebühren für:
 
@@ -1177,9 +1173,9 @@ Andere Widerhandlungen
 Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftspflicht (Art. 40) nicht oder nicht richtig befolgt, einen meldepflichtigen Zusammenschluss ohne Meldung vollzieht oder Verfügungen im Zusammenhang mit Unternehmenszusammenschlüssen zuwiderhandelt, wird mit Busse bis zu 20 000 Franken
 bestraft.
 
-42
 43
 44
+45
 
 18
 
@@ -1212,7 +1208,7 @@ Verfahren und Rechtsmittel
 
 1 Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundes-
 
-gesetz über das Verwaltungsstrafrecht vom 22. März 197445.
+gesetz über das Verwaltungsstrafrecht vom 22. März 197446.
 2 Verfolgende Behörde ist das Sekretariat im Einvernehmen mit einem Mitglied des
 
 Präsidiums. Urteilende Behörde ist die Wettbewerbskommission.
@@ -1243,7 +1239,7 @@ Unvereinbarkeit vorschlagen.
 Schweiz von der Vertragspartei Schutzmassnahmen, so kann das WBF im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die
 Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
 
-45
+46
 
 SR 313.0
 
@@ -1253,7 +1249,7 @@ SR 313.0
 
 Kartelle
 
-6a. Kapitel:46 Evaluation
+6a. Kapitel:47 Evaluation
 Art. 59a
 1 Der Bundesrat sorgt für die Evaluation der Wirksamkeit der Massnahmen und des
 
@@ -1273,7 +1269,7 @@ Art. 61
 
 Aufhebung bisherigen Rechts
 
-Das Kartellgesetz vom 20. Dezember 198547 wird aufgehoben.
+Das Kartellgesetz vom 20. Dezember 198548 wird aufgehoben.
 Art. 62
 
 Übergangsbestimmungen
@@ -1288,7 +1284,7 @@ frühestens sechs Monate nach Inkrafttreten des Gesetzes eingeleitet werden, es 
 denn, mögliche Verfügungsadressaten verlangten eine frühere Untersuchung. Vorabklärungen sind jederzeit möglich.
 3 Rechtskräftige Verfügungen und angenommene Empfehlungen nach dem Kartell-
 
-gesetz vom 20. Dezember 198548 unterstehen auch bezüglich der Sanktionen dem
+gesetz vom 20. Dezember 198549 unterstehen auch bezüglich der Sanktionen dem
 bisherigen Recht.
 Art. 63
 
@@ -1297,9 +1293,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-46
 47
 48
+49
 
 20
 
@@ -1312,16 +1308,16 @@ Kartellgesetz
 
 251
 
-Schlussbestimmung zur Änderung vom 20. Juni 200349
+Schlussbestimmung zur Änderung vom 20. Juni 200350
 Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttreten von Artikel 49a gemeldet oder aufgelöst, so entfällt eine Belastung nach
 dieser Bestimmung.
 Datum des Inkrafttretens:
-Artikel 18–25 am 1. Februar 199650
-alle übrigen Bestimmungen am 1. Juli 199651
+Artikel 18–25 am 1. Februar 199651
+alle übrigen Bestimmungen am 1. Juli 199652
 
-49
 50
 51
+52
 
 AS 2004 1385; BBl 2002 2022 5506
 BRB vom 24. Jan. 1996
@@ -1336,9 +1332,9 @@ Kartelle
 Anhang
 
 Änderung von Bundesgesetzen
-…52
+…53
 
-52
+53
 
 22
 
