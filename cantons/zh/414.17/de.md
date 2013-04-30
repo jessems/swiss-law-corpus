@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.17"
 title: "Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte"
 lang: "de"
-version: "2004-08-16"
-source: "https://zh.odat.ch/cc/414.17-045.html"
+version: "2013-05-01"
+source: "https://zh.odat.ch/cc/414.17-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22055"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,12 +16,12 @@ Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarun
 
 Der Regierungsrat,
 
-gestützt auf § 14 Abs. 2 des Schulleistungsgesetzes vom 2. Februar 1919[^2] und § 34 des Mittelschulgesetzes vom 13. Juni 1999[^3] sowie § 36 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 21. Juni 1987[^4],
+gestützt auf § 34 des Mittelschulgesetzes vom 13. Juni 1999[^2][^3]
 
 beschliesst:
 
 - I. Der Kanton Zürich tritt der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003 bei.
-- II. Für Ausbildungsangebote des Kantons Zürich gelten die Ansätze gemäss Art. 7 des Regionalen Schulabkommens NW EDK (RSA 2000[^5]).
+- II. Für Ausbildungsangebote des Kantons Zürich gelten die Ansätze gemäss dem jeweils geltenden Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen der Nordwestschweizerischen Erziehungsdirektorenkonferenz NW EDK.[^3]
 - III. Die Bildungsdirektion bezeichnet die Schulen mit Standort im Kanton Zürich, die dem Abkommen unterstellt werden, und die Studiengänge der Vereinbarungskantone, für die das Schulgeld übernommen wird.
 - IV. Veröffentlichung in der Gesetzessammlung.
 
@@ -82,7 +82,7 @@ Zahlende Kantone
 
 <sup>1</sup> Zahlender Kanton ist der Wohnsitzkanton. Die interne Aufteilung oder Weiterverrechnung der Kosten richtet sich nach dem jeweiligen kantonalen Recht.
 
-<sup>2</sup> Der Kanton kann seine Zahlungsbereitschaft von Bedingungen abhängig machen (z. B. Kostengutsprache).
+<sup>2</sup> Der Kanton kann seine Zahlungsbereitschaft von Bedingungen abhängig machen (z.B. Kostengutsprache).
 
 ###### Art. 6
 
@@ -227,7 +227,5 @@ Fürstentum Liechtenstein
 Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflichten der anderen Vereinbarungspartner zu.
 
 [^1]: OS 58, 251. In Kraft seit 16. August 2004.
-[^2]: Aufgehoben seit 31. Dezember 2007 (OS 61, 220).
-[^3]: LS 413.21.
-[^4]: LS 413.31.
-[^5]: LS 414.16.
+[^2]: LS 413.21.
+[^3]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 148; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
