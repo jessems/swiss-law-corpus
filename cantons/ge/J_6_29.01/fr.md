@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/178570/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/178571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -31,10 +31,10 @@ de l'ordonnance fédérale réglant le placement d'enfants à des fins d'entreti
 structures d'accueil de la petite enfance et sur l'accueil familial de jour, du 14 novembre 2003;(7)
 b) la mission de la commission cantonale et de l’observatoire de la petite enfance. (3)
 Art. 2 Autorité d'application et d'exécution
-1 Le département de l'instruction publique, de la culture et du sport (6) (ci‑après : département), soit pour lui la direction générale de l’office de la jeunesse, agit en tant qu’autorité de
-surveillance au sens de l’ordonnance fédérale et est chargé de l’exécution de la loi cantonale et du présent règlement.
-2 Par ailleurs, le service de santé de la jeunesse est compétent s'agissant de l'hygiène et de la santé des mineurs dans le secteur de la petite enfance, conformément à l’article 8 de la
-loi sur l’office de la jeunesse, du 28 juin 1958.
+1 Le département de l'instruction publique, de la culture et du sport (6) (ci‑après : département), soit pour lui la direction générale de l’office de l’enfance et de la jeunesse (9), agit en tant
+qu’autorité de surveillance au sens de l’ordonnance fédérale et est chargé de l’exécution de la loi cantonale et du présent règlement.
+2 Par ailleurs, le service de santé de l’enfance et de la jeunesse (9) est compétent s'agissant de l'hygiène et de la santé des mineurs dans le secteur de la petite enfance, conformément
+à l’article 8 de la loi sur l’office de la jeunesse, du 28 juin 1958.
 
 Chapitre II Procédure d’autorisation et de surveillance des structures d’accueil
 Art. 3 Requête d'autorisation
@@ -181,22 +181,22 @@ Art. 23 Compétences et mission
 3 Elle publie annuellement un rapport sur le développement du secteur de la petite enfance dans le canton.
 
 Art. 24 Fonctionnement
-1 La commission est rattachée administrativement à la direction générale de l’office de la jeunesse qui en assure la présidence et le secrétariat.
+1 La commission est rattachée administrativement à la direction générale de l’office de l’enfance et de la jeunesse (9) qui en assure la présidence et le secrétariat.
 2 (5)
-3 Le budget de fonctionnement de la commission est inscrit au budget de la direction générale de l’office de la jeunesse.
+3 Le budget de fonctionnement de la commission est inscrit au budget de la direction générale de l’office de l’enfance et de la jeunesse (9).
 4 La commission peut créer des groupes de travail ayant une mission limitée dans le temps et peut faire appel à des spécialistes extérieurs.
 5 La commission se réunit au moins trois fois l’an.
 Art. 25 Composition
 1 La commission cantonale de la petite enfance est composée de 20 membres, soit : (5)
 a) de 2 représentants de l’Etat, à savoir :
-1° la directrice ou le directeur général de l’office de la jeunesse ou son représentant,
+1° la directrice ou le directeur général de l’office de l’enfance et de la jeunesse (9) ou son représentant,
 2° la directrice ou le directeur du bureau de la promotion de l’égalité entre femmes et hommes (8) ou son représentant; (5)
 b) de 3 représentants des communes, à savoir :
 1° 2 représentants de l’Association des communes genevoises,
 2° 1 représentant de la Ville de Genève;
 c) de 4 représentants des services spécialisés du département de l’instruction publique, de la culture et du sport (6), à savoir :
-1° 1 représentant du service d’évaluation des lieux de placement (2),
-2° 1 représentant de la division petite enfance du service de santé de la jeunesse,
+1° 1 représentant du service d'autorisation et de surveillance de l'accueil de jour (9),
+2° 1 représentant de la division petite enfance du service de santé de l’enfance et de la jeunesse (9),
 3° 1 représentant du service de la recherche en éducation,
 4° 1 représentant de l’école d’éducatrices et éducateurs du jeune enfant;
 d) de 6 représentants des associations ou employeurs privés actifs dans le secteur de la petite enfance, à savoir :
@@ -214,16 +214,16 @@ f) 1 représentant d’associations de parents usagers. (5)
 
 Chapitre VII Observatoire cantonal de la petite enfance
 Art. 26 Analyse des besoins et planification
-La direction générale de l’office de la jeunesse et le service de la recherche en éducation constituent l’observatoire cantonal prévu par la loi et établissent, en étroite collaboration avec
-l’Association des communes genevoises, les éléments de planification et d’identification des besoins pour l’ensemble du canton.
-Art. 27 Rôle de l’office de la jeunesse
-1 La direction générale de l’office de la jeunesse, en tant qu’autorité de surveillance, tient à jour :
+La direction générale de l’office de l’enfance et de la jeunesse (9) et le service de la recherche en éducation constituent l’observatoire cantonal prévu par la loi et établissent, en étroite
+collaboration avec l’Association des communes genevoises, les éléments de planification et d’identification des besoins pour l’ensemble du canton.
+Art. 27 Rôle de l’office de l’enfance et de la jeunesse (9)
+1 La direction générale de l’office de l’enfance et de la jeunesse (9), en tant qu’autorité de surveillance, tient à jour :
 a) le répertoire des structures d’accueil de la petite enfance et des structures de coordination de l’accueil familial de jour autorisées et soumises à surveillance; (7)
 b) le répertoire des familles d’accueil de jour autorisées; (7)
 c) le répertoire des projets d’ouverture de nouvelles structures d’accueil ou d’augmentation de la capacité d’accueil.
 2 Elle transmet régulièrement au service de la recherche en éducation les données statistiques résultant de l’activité administrative de ses services.
 Art. 28 Rôle du service de la recherche en éducation
-1 Le service de la recherche en éducation anime, en collaboration avec la direction générale de l’office de la jeunesse, un observatoire cantonal de la petite enfance.
+1 Le service de la recherche en éducation anime, en collaboration avec la direction générale de l’office de l’enfance et de la jeunesse (9), un observatoire cantonal de la petite enfance.
 2 Dans ce cadre, le service de la recherche en éducation :
 a) assure le traitement statistique des données rassemblées par les services de l’administration cantonale et auprès des communes;
 b) produit et tient à jour un ensemble d’indicateurs sur l’accueil de la petite enfance et les pratiques familiales;
@@ -267,8 +267,8 @@ Tableau historiqueVu l'article 10, alinéa 9, de la loi sur les structures d'acc
 le Conseil d'Etat édicte le présent modèle de contrat applicable aux personnes pratiquant l'accueil familial de jour à titre dépendant.
 
 Chapitre I Champ d’application
-Art. 1 Accueillante familiale et employeur
 
+Art. 1 Accueillante familiale et employeur
 1 Est considérée comme accueillante familialePour faciliter la lecture du document, le féminin est utilisé pour désigner les deux sexes. la personne autorisée, au sens de la loi, soit celle
 qui, publiquement s'offre à accueillir régulièrement dans son cadre familial, à la journée et contre rémunération, des enfants de moins de 12 ans.
 2 Pour pouvoir pratiquer l’accueil familial de jour au sens de la loi, l'accueillante familiale doit être au bénéfice d’une autorisation officielle du département de l’instruction publique, de la
@@ -350,8 +350,8 @@ salaire horaire. pour l’accueil d'enfants d'âge préscolaire et de …….. F
 horaire. pour l’accueil d'enfants d'âge scolaire. En sus, le montant du salaire comprend une indemnité afférente aux vacances correspondant à 10,64% de la rémunération horaire.
 2 L’employeur, sur la base de la convention de placement, définit le nombre d’heures fixes d’accueil journalier de l’enfant.
 3 Le salaire est versé mensuellement sur le compte de l’accueillante familiale, sauf pour l’indemnité afférente aux vacances qui est versée à l’issue des périodes de vacances
-proportionnellement à celle-ci.
 
+proportionnellement à celle-ci.
 4 En cas de maladie ou d'absence de l'enfant, l'accueillante familiale reçoit le salaire horaire pendant les 30 premiers jours d'absence de l'enfant. Pendant l'absence de l'enfant,
 l'employeur peut proposer l'accueil d'un autre enfant durant les heures de travail correspondantes.
 5 Les heures supplémentaires effectuées en dehors de l'horaire d'accueil fixé dans l'annexe prévue par l'article 9, alinéa 4, font l'objet d'une majoration de 25%.
@@ -491,41 +491,15 @@ RSG
 
 Intitulé
 
+Date
+Entrée en
+d'adoption vigueur
+
 J 6 29.01
 
 R sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour
 
-Date d'adoption
-
-Entrée en vigueur
-
-21.12.2005
-
-29.12.2005
-
-20.02.2007
-11.11.2008
-18.12.2008
-
-20.02.2007
-11.11.2008
-01.01.2009
-
-16.12.2009
-10.03.2010
-
-24.12.2009
-01.06.2010
-
-18.05.2010
-27.07.2011
-
-18.05.2010
-01.09.2011
-
-04.03.2013
-
-04.03.2013
+21.12.2005 29.12.2005
 
 Modifications :
 1. n.t.: rectification selon 7C/1, B 2 05 (25/1a 2°)
@@ -539,3 +513,16 @@ a. : 24/2
 7. n. : 13A, 30/5, annexe;
 n.t. : intitulé du règlement, cons., 1/a, chap. III, 10, 11, 12, 16, 25/1d 2°, 27/1a, 27/1b, 28/2d, 29/1
 8. n.t. : rectification selon 7C/1, B 2 05 (25/1a 2°)
+9. n.t. : Remplacement de « office de la jeunesse », « service de santé de la jeunesse » et « service d’évaluation des lieux de placement » par « office de l’enfance et de la
+jeunesse », « service de santé de l'enfance et de la jeunesse » et « service d'autorisation et de surveillance de l'accueil de jour » : 2/1, 2/2, 24/1, 24/3, 25/1a 1°, 25/1c 1°,
+25/1c 2°, 26, 27 (note), 27/1 phr. 1, 28/1
+
+20.02.2007 20.02.2007
+11.11.2008 11.11.2008
+18.12.2008 01.01.2009
+16.12.2009 24.12.2009
+10.03.2010 01.06.2010
+18.05.2010 18.05.2010
+27.07.2011 01.09.2011
+04.03.2013 04.03.2013
+24.04.2013 01.05.2013
