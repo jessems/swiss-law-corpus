@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "721.54"
 title: "Gesetz über öffentliche Beschaffungen"
 lang: "de"
-version: "2004-05-01"
-source: "https://www.lexfind.ch/tolv/78445/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/78447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15742"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.54
 Gesetz über öffentliche Beschaffungen
 (Submissionsgesetz)
-Vom 22. September 1996 (Stand 1. Mai 2004)
+Vom 22. September 1996 (Stand 1. Mai 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 der Kantonsverfassung vom 8. Juni 1986, in Ausführung des GATT-Übereinkommens vom 15. April 1994 über das öffentliche
@@ -28,14 +28,16 @@ Auftraggeberinnen
 1
 Diesem Gesetz unterstehen als Auftraggeberinnen:
 a)*
-die kantonale Verwaltung und die selbständigen Anstalten des kantonalen Rechts;
+die kantonale Verwaltung und die selbständigen Anstalten des
+kantonalen Rechts;
 b)* die Gemeinden, ihre Anstalten und die öffentlich-rechtlichen Körperschaften, an denen sie beteiligt sind;
 c)
 Unternehmungen und Organisationen, die in den Bereichen der
 Wasser-, der Energie- und der Verkehrsversorgung sowie der Telekommunikation tätig sind, soweit diese völkerrechtlichen Verträgen
 oder interkantonalen Vereinbarungen unterstehen;
 d)
-andere öffentliche und private Organisationen für Objekte und Aufträge, an welche die öffentliche Hand Beiträge ausrichtet, die zusammen mehr als die Hälfte der anrechenbaren Kosten betragen.
+andere öffentliche und private Organisationen für Objekte und Aufträge, an welche die öffentliche Hand Beiträge ausrichtet, die
+zusammen mehr als die Hälfte der anrechenbaren Kosten betragen.
 § 2*
 
 …
@@ -187,7 +189,7 @@ von 10’070’000 Franken, so dürfen einzelne Bauaufträge nur soweit in einem
 werden, als ihr Wert zusammengerechnet einen bestimmten Teil des Gesamtwertes des Bauwerks nicht übersteigt, der Regierungsrat legt den
 massgebenden Teil des Gesamtwertes durch Verordnung fest.
 4
-Ein Bauwerk ist das Ergebnis der Gesamtheit von Hoch- und Tiefbauarbeiten nach § 4 Absatz 1 Buchstabe c.
+Ein Bauwerk ist das Ergebnis der Gesamtheit von Hoch- und Tiefbauarbei ten nach § 4 Absatz 1 Buchstabe c.
 5
 Der Regierungsrat kann die Schwellenwerte nach Absatz 1 durch Verordnung verändern.
 2
@@ -440,7 +442,7 @@ in ein Verzeichnis nach § 10 sowie Streichung aus dem Verzeichnis.
 § 31
 Beschwerdeinstanz
 1
-Beschwerdeinstanz ist die Kantonale Schätzungskommission.
+Beschwerdeinstanz ist das Verwaltungsgericht.*
 § 32
 Frist und Form
 1
@@ -577,7 +579,7 @@ Inkrafttreten am 1. April 1997.
 GS 88, 583 (BGS 721.55).
 
 721.54
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 03.09.2003
 03.09.2003
@@ -591,6 +593,7 @@ Beschluss
 03.09.2003
 03.09.2003
 03.09.2003
+12.12.2012
 
 Inkrafttreten
 01.05.2004
@@ -605,6 +608,7 @@ Inkrafttreten
 01.05.2004
 01.05.2004
 01.05.2004
+01.05.2013
 
 Element
 § 1 Abs. 1, a)
@@ -619,6 +623,7 @@ Element
 § 26 Abs. 2, m)
 § 30 Abs. 2, a)
 § 43bis
+§ 31 Abs. 1
 
 Änderung
 geändert
@@ -633,14 +638,15 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
--
+GS 2012, 84
 
 11
 
 721.54
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 1, a)
 § 1 Abs. 1, b)
@@ -653,6 +659,7 @@ Element
 § 16 Abs. 4
 § 26 Abs. 2, m)
 § 30 Abs. 2, a)
+§ 31 Abs. 1
 § 43bis
 
 12
@@ -669,6 +676,7 @@ Beschluss
 03.09.2003
 03.09.2003
 03.09.2003
+12.12.2012
 03.09.2003
 
 Inkrafttreten
@@ -683,6 +691,7 @@ Inkrafttreten
 01.05.2004
 01.05.2004
 01.05.2004
+01.05.2013
 01.05.2004
 
 Änderung
@@ -697,7 +706,9 @@ totalrevidiert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 
 GS Fundstelle
+GS 2012, 84
 -
