@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Règlement du 20 novembre 2006 du Tribunal fédéral (RTF)"
 short: "RTF"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130101-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal fédéral
 173.110.131
 
 (RTF)
-du 20 novembre 2006 (Etat le 1er janvier 2013)
+du 20 novembre 2006 (Etat le 1er mai 2013)
 
 Le Tribunal fédéral,
 vu les art. 13 et 15, al. 1, let. a de la loi du 17 juin 2005 sur le Tribunal fédéral
@@ -422,10 +422,9 @@ l’activité accessoire ainsi que sur le temps prévisible qu’elle nécessite
 
 6
 
-Message du Conseil fédéral du 8 déc. 2006 relatif à l’O de l’Ass. féd. concernant les
-indemnités journalières des juges suppléants du Tribunal fédéral et les indemnités de
-déplacement des juges ordinaires et des juges suppléants du Tribunal fédéral
-(FF 2007 189).
+Message du CF du 8 déc. 2006 relatif à l’O de l’Ass. féd. concernant les indemnités
+journalières des juges suppléants du Tribunal fédéral et les indemnités de déplacement
+des juges ordinaires et des juges suppléants du Tribunal fédéral (FF 2007 189).
 
 Règlement du Tribunal fédéral
 
@@ -1002,7 +1001,7 @@ concernées se mettent d’accord.
 3 En cas de divergences de vues entre les cours, le président du Tribunal fédéral
 
 tranche.
-4 ...35.
+4 ...35
 
 Art. 37
 
@@ -1162,16 +1161,14 @@ f.
 
 absences dues notamment à la maladie, aux vacances, etc.
 
-3 Le président désigne en même temps que le juge rapporteur les autres juges appe-
-
-lés à statuer.
+3 …36
 4 En règle générale, la cour appelée à statuer tranche les affaires connexes.
 5 Si un membre d’une cour doit siéger dans une autre cour, le président de celle-ci le
 
 désigne après l’avoir entendu, cela en accord avec le président de la cour à laquelle
 il appartient.
-Art. 4136
-Art. 4237
+Art. 4137
+Art. 4238
 
 Transparence et contrôle de la composition de la cour appelée
 à statuer
@@ -1203,9 +1200,12 @@ séance.
 
 36
 37
+38
 
 16
 
+Abrogé par le ch. I de l’O du TF du 4 mars 2013, avec effet au 1er mai 2013
+(RO 2013 1043).
 Abrogé par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
 (RO 2008 6415).
 Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
@@ -1283,14 +1283,14 @@ Autorités judiciaires fédérales
 
 4
 
-En cas de notification électronique, les arrêts et les dispositifs ainsi que les ordonnances qui sont cosignés par le greffier portent la signature électronique du greffier.38
+En cas de notification électronique, les arrêts et les dispositifs ainsi que les ordonnances qui sont cosignés par le greffier portent la signature électronique du greffier.39
 
 5 Les autres ordonnances et la correspondance adressées sur mandat du président de
 
 la cour ou du juge instructeur peuvent porter la signature manuscrite et électronique
-du personnel de la chancellerie.39
+du personnel de la chancellerie.40
 6 En cas d’empêchement d’un juge, le doyen de fonction de la cour qui est présent
-signe; en cas d’empêchement du greffier, son remplaçant signe.40
+signe; en cas d’empêchement du greffier, son remplaçant signe.41
 
 Art. 48
 
@@ -1316,10 +1316,10 @@ Secrétaire général
 scientifiques.
 2 Relèvent notamment de sa compétence:
 
-38
 39
 40
 41
+42
 
 18
 
@@ -1352,12 +1352,12 @@ les publications du Tribunal, l’information et les relations avec le public se
 g.
 
 les décisions relatives au personnel prévues dans l’ordonnance du 27 août
-2001 sur le personnel du Tribunal fédéral41, ainsi que la préparation des dé-
+2001 sur le personnel du Tribunal fédéral42, ainsi que la préparation des dé-
 
 Introduit par le ch. I de l’O du TF du 9 déc. 2010 (RO 2010 6387). Nouvelle teneur selon
 le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
-Introduit par le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012
-3945).
+Introduit par le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012
+(RO 2012 3945).
 Anciennement al. 4.
 RS 172.220.114
 
@@ -1420,15 +1420,15 @@ Art. 54
 Commission de recours
 Composition
 
-(art. 35, al. 1, LPers42; art. 28, al. 2, LTF)
+(art. 35, al. 1, LPers43; art. 28, al. 2, LTF)
 
 1 La Commission de recours se compose de trois juges ordinaires.
 2 Pour les recours prévus à l’art. 81 de l’ordonnance du 27 août 2001 sur le person-
 
-nel du Tribunal fédéral43, la Commission de recours se compose de trois juges et de
+nel du Tribunal fédéral44, la Commission de recours se compose de trois juges et de
 deux représentants nommés par le personnel.
-42
 43
+44
 
 Loi du 24 mars 2000 sur le personnel de la Confédération (RS 172.220.1)
 RS 172.220.114
@@ -1445,12 +1445,12 @@ Art. 55
 
 Compétence
 
-(art. 35, al. 1, LPers44; art. 13 et 28, al. 2, LTF)
+(art. 35, al. 1, LPers45; art. 13 et 28, al. 2, LTF)
 
 La Commission de recours statue sur les litiges prévus aux dispositions suivantes:
 a.
 
-art. 81 de l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral45;
+art. 81 de l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral46;
 
 b.
 
@@ -1460,19 +1460,19 @@ l’administration;
 c.
 
 art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant
-application de la loi fédérale sur l’archivage46;
+application de la loi fédérale sur l’archivage47;
 
 d.
 
-art. 1547 des directives du 6 novembre 2006 concernant la chronique de
-l’activité judiciaire du Tribunal fédéral48.
+art. 1548 des directives du 6 novembre 2006 concernant la chronique de
+l’activité judiciaire du Tribunal fédéral49.
 
 Art. 56
 
 Procédure
 (art. 13 LTF)
 
-La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative49 (art. 1, al. 2, let. b, et 44 ss).
+La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative50 (art. 1, al. 2, let. b, et 44 ss).
 
 Titre 4
 
@@ -1505,12 +1505,12 @@ communications aux médias.
 
 manière appropriée.
 
-44
 45
 46
 47
 48
 49
+50
 
 20
 
@@ -1606,7 +1606,7 @@ Principe de la transparence
 
 1 Le service compétent pour établir un document officiel administratif peut en auto-
 
-riser l’accès conformément à la loi du 17 décembre 2004 sur la transparence50.
+riser l’accès conformément à la loi du 17 décembre 2004 sur la transparence51.
 2 En règle générale, il est répondu oralement aux demandes orales et par écrit aux
 
 demandes écrites.
@@ -1617,17 +1617,17 @@ transmise sans délai au secrétariat général.
 5 Le secrétariat général se prononce sur une demande écrite par une décision sou-
 
 mise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative51.
+procédure administrative52.
 6 L’autorité de recours est la Commission de recours du Tribunal fédéral. Sa déci-
 
 sion est définitive.
 7 Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transpa-
 
-rence52 est la personne chargée de la protection des données du Tribunal fédéral.
+rence53 est la personne chargée de la protection des données du Tribunal fédéral.
 Elle est également compétente pour la rédaction du rapport.
 8 Les émoluments sont fixés conformément au règlement du 31 mars 2006 du Tribu-
 
-nal fédéral sur les émoluments administratifs53. Lorsque celui-ci ne contient pas de
+nal fédéral sur les émoluments administratifs54. Lorsque celui-ci ne contient pas de
 dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de
 l’annexe 1 de l’ordonnance sur la transparence.
 9 Pour le surplus, l’ordonnance du 24 mai 2006 sur la transparence est applicable par
@@ -1645,15 +1645,15 @@ Abrogation du droit en vigueur
 Les règlements suivants sont abrogés:
 1.
 
-50
 51
 52
 53
 54
+55
 
 22
 
-Règlement du 14 décembre 1978 du Tribunal fédéral54;
+Règlement du 14 décembre 1978 du Tribunal fédéral55;
 
 RS 152.3
 RS 172.021
@@ -1668,17 +1668,17 @@ Règlement du Tribunal fédéral
 
 2.
 
-Règlement du 16 novembre 1999 du Tribunal fédéral des assurances55;
+Règlement du 16 novembre 1999 du Tribunal fédéral des assurances56;
 
 3.
 
 Règlement du 22 février 1993 sur les activités accessoires des membres du
-Tribunal fédéral56;
+Tribunal fédéral57;
 
 4.
 
 Règlement du 16 mars 1993 sur les activités accessoires des membres du
-Tribunal fédéral des assurances57.
+Tribunal fédéral des assurances58.
 
 Art. 66
 
@@ -1696,9 +1696,9 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2007.
 
-55
 56
 57
+58
 
 [RO 1999 3019, 2001 965 3287 art. 13]
 [RO 1993 1352]
