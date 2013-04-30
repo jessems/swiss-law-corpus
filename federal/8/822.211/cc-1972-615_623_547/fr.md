@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Ordonnance du 26 janvier 1972 sur le travail dans les entreprises de transports publics (Ordonnance relative à la loi sur la durée du travail, OLDT)"
 short: "OLDT"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130101-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de transports publics
 822.211
 
 (Ordonnance relative à la loi sur la durée du travail, OLDT)1
-du 26 janvier 1972 (Etat le 1er janvier 2013)
+du 26 janvier 1972 (Etat le 1er mai 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 21 et 23 de la loi fédérale du 8 octobre 1971 sur le travail
@@ -952,13 +952,12 @@ entre deux jours de repos, au moins deux dimanches de repos dans une période de
 
 tanément les dimanches de repos et, si possible, les autres jours de repos qui leur
 sont accordés.
-5 Lorsque le trafic est important en raison de la saison, les chemins de fer à crémaillère a caractère expressément touristique, les funiculaires, les téléphériques, les
-téléskis et les entreprises d’automobiles concessionnaires (sans les entreprises de
-transport local et de banlieue) peuvent exceptionnellement ne pas atteindre les
-chiffres minimaux fixés à l’al. 1, mais le mois civil doit comprendre au moins trois
-jours de repos. Lorsque le trafic est important en raison de la saison, ces entreprises
-et les entreprises de navigation peuvent, à titre exceptionnel, prolonger de sept jours
-les périodes fixées à l’al. 2.59
+5 Lorsque le trafic est important à certaines saisons, les entreprises d’automobiles
+
+concessionnaires (sauf les entreprises de transport local et de banlieue) peuvent
+exceptionnellement réduire le nombre de jours de repos à trois jours, dont un
+dimanche de repos. Lorsque le trafic est important à certaines saisons, ces entreprises et les entreprises de navigation peuvent en outre, à titre exceptionnel, prolonger
+de sept jours les intervalles fixés à l’al. 2.59
 6 Dans les entreprises de chemins de fer, il est aussi admis, avec l’assentiment des
 
 travailleurs ou de leurs représentants, de prolonger de sept jours l’intervalle entre
@@ -976,7 +975,10 @@ Déplacement de jours de repos
 
 de repos fixés, à condition que les dispositions de l’art. 15, al. 1, 2, 5 et 6, soient
 respectées.
+2 Si, pour des raisons de service impérieuses, il n’est pas possible d’accorder des
 
+jours de repos fixés, ceux-ci seront remplacés conformément aux dispositions de
+l’art. 15, al. 1, 2, 5 et 6, et, si possible, compte tenu des désirs du travailleur.
 57
 58
 59
@@ -987,18 +989,14 @@ Introduit par le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 
 (RO 2009 6077).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le
 1er oct. 2004 (RO 2004 4175).
-Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er déc. 2005
-(RO 2005 5039).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2013, en vigueur depuis le 1er mai 2013
+(RO 2013 1031).
 
 Durée du travail dans les entreprises de transports publics. O
 
-822.211
-
-2 Si, pour des raisons de service impérieuses, il n’est pas possible d’accorder des
-
-jours de repos fixés, ceux-ci seront remplacés conformément aux dispositions de
-l’art. 15, al. 1, 2, 5 et 6, et, si possible, compte tenu des désirs du travailleur.
 Art. 17
+
+822.211
 
 Jours de repos en cas de changement des rapports de service
 
@@ -1047,9 +1045,6 @@ dehors.
 
 que service, un tableau de répartition des services selon l’annexe B (répartition
 annuelle) à disposition de tous les travailleurs. Il doit en ressortir:
-
-60
-
 a.
 
 nom et fonction du travailleur;
@@ -1062,15 +1057,7 @@ c.
 
 nombre des jours de repos répartis en jours de semaine et dimanches;
 
-Abrogé par le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de
-fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
-
-15
-
-822.211
 d.
-
-Protection des travailleurs
 
 si possible, le service à accomplir.
 
@@ -1078,6 +1065,17 @@ si possible, le service à accomplir.
 
 tition annuelle selon l’al. 2, on établira une répartition mensuelle selon l’annexe C.
 Dans ces cas, on communiquera à chaque travailleur, avant le début de l’année
+60
+
+Abrogé par le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de
+fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
+
+15
+
+822.211
+
+Protection des travailleurs
+
 civile, la date des vacances et le nombre des jours de repos et des dimanches de
 repos pour toute l’année.
 4 La date des vacances sera communiquée à chaque travailleur si possible plus tôt
@@ -1132,6 +1130,7 @@ c.
 
 six semaines à partir du début de l’année civile dans laquelle il a 60 ans
 révolus.62
+
 RS 822.11
 Nouvelle teneur selon le ch. I de l’O du 24 sept. 1984, en vigueur depuis le
 1er juil. 1984 (RO 1984 1045).
@@ -1347,17 +1346,66 @@ de cinq heures au plus pour le temps de travail maximal d’un tour de service
 conformément à l’art. 4, al. 3, LDT; le temps de travail ne doit toutefois pas
 dépasser 72 heures sur sept jours consécutifs.
 
-Art. 30
+Art. 3083
 
-Funiculaires et téléphériques
+Chemins de fer à crémaillère à caractère expressément touristique,
+téléphériques et funiculaires
 
-Pour les travailleurs des funiculaires et des téléphériques, il est admissible, en raison
-de circonstances extraordinaires, de faire des exceptions aux prescriptions de la LDT
-relatives à la durée moyenne maximum du travail dans une période de sept jours ouvrables consécutifs (art. 4, al. 3), ainsi qu’aux dispositions de la présente ordonnance
-qui concernent la fixation de dimanches de repos (art. 15, al. 1 et 5). Ces exceptions
-doivent recevoir l’assentiment des travailleurs en cause ou de leurs représentants;
-elles doivent être approuvées au préalable par l’autorité de surveillance.
-Art. 3183
+1 La durée maximale de travail ininterrompue fixée à l’art. 11, al. 4, peut être portée
+
+à cinq heures et demie au plus moyennant l’accord des travailleurs ou de leurs
+représentants.
+2 Lorsque le trafic est important à certaines saisons, il est possible, à titre exception-
+
+nel:
+a.
+
+de réduire à trois jours, dont un dimanche de repos, le nombre de jours de
+repos par mois civil prévu à l’art. 15, al. 1;
+
+b.
+
+de prolonger de sept jours l’intervalle entre deux jours de repos prévu à
+l’art. 15, al. 2;
+
+c.
+
+de prolonger de sept jours l’intervalle entre deux dimanches de repos prévu à
+l’art. 15, al. 2.
+
+3 Pendant la saison estivale (du 1er mai au 31 octobre) ou la saison hivernale (du
+
+1er novembre au 30 avril), le tour de service peut être prolongé à quinze heures, la
+durée maximale du travail au cours d’un tour de service pouvant être de treize
+heures au plus. La prolongation doit être conclue au préalable et par écrit avec les
+représentants des travailleurs. Cette réglementation exceptionnelle ne peut pas être
+appliquée deux saisons de suite au personnel concerné par la convention. L’al. 1 et
+l’art. 11, al. 1, ne sont pas applicables au tour de service concerné; l’al. 2, let. a et b,
+n’est pas applicable à la saison concernée. La durée maximale du travail ne doit pas
+dépasser 72 heures pendant sept jours de travail consécutifs.
+81
+82
+83
+
+20
+
+Nouvelle teneur selon le ch. 1 de l’O du 19 oct. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 4743).
+RS 745.2
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2013, en vigueur depuis le 1er mai 2013
+(RO 2013 1031).
+
+Durée du travail dans les entreprises de transports publics. O
+
+822.211
+
+4 Afin de faire face à des conditions extraordinaires, des dérogations aux disposi-
+
+tions de la LDT et de la présente ordonnance concernant la durée du travail, les tours
+de service, les tours de repos et l’attribution des dimanches de repos sont admissibles pour huit jours de travail au plus par an. Elles doivent être soumises à
+l’approbation préalable de l’autorité de surveillance et requièrent l’accord des représentants des travailleurs. La durée maximale du travail ne doit pas être supérieure à
+quinze heures par jour.
+Art. 3184
 
 Entreprises de navigation
 
@@ -1374,23 +1422,6 @@ Entreprises de wagons-lits
 1 Les prescriptions de la LDT qui concernent la durée maximum du travail (art. 4,
 
 al. 3) et le tour de service (art. 6) ne s’appliquent pas au personnel d’accompagnement des wagons-lits et des voitures-couchettes.
-
-81
-82
-83
-
-20
-
-Nouvelle teneur selon le ch. 1 de l’O du 19 oct. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 4743).
-RS 745.2
-Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er déc. 2005
-(RO 2005 5039).
-
-Durée du travail dans les entreprises de transports publics. O
-
-822.211
-
 2 Les tableaux de service de ce personnel sont établis par l’entreprise sur la base du
 
 programme de circulation de ces voitures et doivent être acceptés par la majorité des
@@ -1415,14 +1446,26 @@ dans les trains
 1 Pour le personnel roulant (personnel de cuisine, du service et auxiliaire), la durée
 
 maximum du travail quotidien peut être portée à treize heures, à condition que la
+
+84
+
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er déc. 2005
+(RO 2005 5039).
+
+21
+
+822.211
+
+Protection des travailleurs
+
 durée quotidienne moyenne selon l’art. 4 de la LDT, calculée sur toute l’année, soit
-respectée.84
+respectée.85
 2 Pour le personnel roulant, le tour de service peut être porté à 17 heures, à condition
 que la durée moyenne de douze heures, calculée sur toute l’année, soit respectée.
 L’art. 10, al. 1, est applicable.
 
 VIII. Commission fédérale de la loi sur la durée du travail
-Art. 3485
+Art. 3486
 
 Commission fédérale de la loi sur la durée du travail
 
@@ -1433,14 +1476,34 @@ représentants des autres entreprises assujetties à la LDT, ainsi que six repr�
 des employés.
 2 Le président et les douze membres sont nommés par le Conseil fédéral. Ce dernier
 
-nomme en même temps un suppléant pour chaque membre. La période administrative est régie par l’art. 14 de l’ordonnance du 3 juin 1996 sur les commissions86.
+nomme en même temps un suppléant pour chaque membre. La période administrative est régie par l’art. 14 de l’ordonnance du 3 juin 1996 sur les commissions87.
 3 La Commission fédérale de la loi sur la durée du travail est convoquée par le
 
 président lorsque les circonstances l’exigent. Elle doit être convoquée si trois de ses
 membres au moins le demandent. Les membres doivent être avisés d’une telle
-84
+demande. L’Office fédéral des transports présente à la commission un mémoire
+lorsque les autorités fédérales demandent l’étude d’une affaire.88
+4 La Commission fédérale de la loi sur la durée du travail édicte un règlement relatif
+
+à son activité.89
+
+IX. Dispositions transitoires et finales
+Art. 3590
+Art. 36
+
+Abrogation de dispositions antérieures
+
+1 Dès l’entrée en vigueur de la présente ordonnance, toutes les dispositions contrai-
+
+res sont abrogées, notamment les ordonnances I91 et II92 du 12 août 1921 concernant
 85
 86
+87
+88
+89
+90
+
+22
 
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
@@ -1448,67 +1511,41 @@ Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er
 (RO 2002 4228).
 [RO 1996 1651, 2000 1157, 2008 5949. RO 2009 6137 ch. II 1]. Voir actuellement l’O du
 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4175).
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4175).
+Abrogé par le ch. I de l’O du 27 oct. 1993, avec effet au 1er janv. 1994 (RO 1993 2918).
 
-21
+Durée du travail dans les entreprises de transports publics. O
 
 822.211
 
-Protection des travailleurs
-
-demande. L’Office fédéral des transports présente à la commission un mémoire
-lorsque les autorités fédérales demandent l’étude d’une affaire.87
-4 La Commission fédérale de la loi sur la durée du travail édicte un règlement relatif
-
-à son activité.88
-
-IX. Dispositions transitoires et finales
-Art. 3589
-Art. 36
-
-Abrogation de dispositions antérieures
-
-1 Dès l’entrée en vigueur de la présente ordonnance, toutes les dispositions contrai-
-
-res sont abrogées, notamment les ordonnances I90 et II91 du 12 août 1921 concernant
-la loi sur la durée du travail dans l’exploitation des chemins de fer et autres entreprises de transport et de communications et l’ordonnance du 5 juillet 1923 concernant l’emploi de jeunes gens dans les entreprises de transport92.
+la loi sur la durée du travail dans l’exploitation des chemins de fer et autres entreprises de transport et de communications et l’ordonnance du 5 juillet 1923 concernant l’emploi de jeunes gens dans les entreprises de transport93.
 2 Dés l’entrée en vigueur de la présente ordonnance, l’art. 13 de l’ordonnance II du 3
 
-décembre 1917 sur l’assurance-accidents93 cesse d’être applicable aux entreprises
+décembre 1917 sur l’assurance-accidents94 cesse d’être applicable aux entreprises
 soumises à la LDT.
 Art. 37
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 28 mai 1972.
-2 et 3 …94
+2 et 3 …95
 
-87
-88
-89
-90
 91
 92
 93
 94
+95
 
-22
-
-Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4175).
-Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4175).
-Abrogé par le ch. I de l’O du 27 oct. 1993, avec effet au 1er janv. 1994 (RO 1993 2918).
 [RS 8 161; RO 1951 1049, 1956 1339, 1957 176]
 [RS 8 182; RO 1951 1051, 1956 1341]
 [RS 8 214]
 [RS 8 368; RO 1974 273, 1975 1456. RO 1983 38 art. 141 let. b]
 Abrogés par le ch. I de l’O du 12 août 1981, avec effet au 1er janv. 1983 (RO 1981 1122).
 
-Durée du travail dans les entreprises de transports publics. O
-
 23
-
-822.211
 
 Protection des travailleurs
 
@@ -1516,19 +1553,21 @@ Protection des travailleurs
 
 822.211
 
-822.211
-
 Durée du travail dans les entreprises de transports publics. O
-
-∪
 
 25
 
-Protection des travailleurs
-
-26
+822.211
 
 822.211
+
+Protection des travailleurs
+
+Annexe B
+
+∪
+
+26
 
 Durée du travail dans les entreprises de transports publics. O
 
@@ -1536,8 +1575,8 @@ Durée du travail dans les entreprises de transports publics. O
 
 822.211
 
-822.211
+Protection des travailleurs
 
 28
 
-Protection des travailleurs
+822.211

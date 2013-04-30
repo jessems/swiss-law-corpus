@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Verordnung vom 26. Januar 1972 über die Arbeit in Unternehmen des öffentlichen Verkehrs (Verordnung zum Arbeitszeitgesetz, AZGV)"
 short: "AZGV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130101-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des öffentlichen Verkehrs
 822.211
 
 (Verordnung zum Arbeitszeitgesetz, AZGV)1
-vom 26. Januar 1972 (Stand am 1. Januar 2013)
+vom 26. Januar 1972 (Stand am 1. Mai 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 und 23 des Bundesgesetzes vom 8. Oktober 19712
@@ -921,13 +921,13 @@ zwischen Ruhesonntagen können bei städtischen Verkehrsbetrieben und Eisenbahne
 die im gleichen Unternehmen arbeiten, sind auf ihren Wunsch die
 Ruhesonntage und wenn möglich auch die übrigen Ruhetage gleichzeitig zu gewähren.
 
-5 In den Zeiten saisonbedingten starken Verkehrs dürfen Zahnradbahnen mit ausge-
+5 In
 
-sprochen touristischem Charakter, Standseilbahnen, Luftseilbahnen, Skilifte und
-konzessionierte Automobilunternehmen (ohne Nah- und Vorortsverkehrsbetriebe)
-ausnahmsweise die in Absatz 1 festgelegten Mindestzahlen unterschreiten, wobei im
-Kalendermonat mindestens drei Ruhetage zuzuteilen sind. In den Zeiten saisonbedingten starken Verkehrs dürfen diese Unternehmen sowie Schifffahrtsunternehmen zudem ausnahmsweise die in Absatz 2 vorgeschriebenen Abstände um sieben
+den Zeiten saisonbedingten starken Verkehrs dürfen konzessionierte Automobilunternehmen (ohne Nah- und Vorortsverkehrsbetriebe) die Anzahl Ruhetage
+ausnahmsweise auf drei Ruhetage, wovon ein Ruhesonntag, herabsetzen. In den
+Zeiten saisonbedingten starken Verkehrs dürfen diese Unternehmen sowie Schifffahrtsunternehmen zudem die Abstände nach Absatz 2 ausnahmsweise um sieben
 Tage verlängern.59
+
 6 Bei Eisenbahnunternehmen ist die Verlängerung des Abstandes zwischen Ruhe-
 
 sonntagen um sieben Tage mit Zustimmung der Arbeitnehmer oder ihrer Vertreter
@@ -937,6 +937,7 @@ auch dann zulässig, wenn die Voraussetzungen von Absatz 5 nicht erfüllt sind.
 tätigen Arbeitnehmer der in Artikel 10 Absatz 2 AZG genannten Unternehmen
 sowie für Arbeitnehmer der Nebenbetriebe die Zahl der Ruhesonntage bis auf 16, in
 ganz besonderen Fällen bis auf 12 herabgesetzt werden.
+
 56
 57
 58
@@ -950,8 +951,8 @@ Eingefügt durch Ziff. I der V vom 11. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6077).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit
 1. Okt. 2004 (AS 2004 4175).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
-(AS 2005 5039).
+Fassung gemäss Ziff. I der V vom 8. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1031).
 
 822.211
 
@@ -1308,24 +1309,33 @@ die Höchstarbeitszeit innerhalb einer einzelnen Dienstschicht nach Artikel 4
 Absatz 3 AZG um höchstens fünf Stunden; sie darf jedoch innerhalb von
 sieben aufeinanderfolgenden Arbeitstagen 72 Stunden nicht überschreiten.
 
-Art. 30
+Art. 3081
 
-Seilbahnen
+Zahnradbahnen mit ausgesprochen touristischem Charakter,
+Luftseilbahnen und Standseilbahnen
 
-Für Arbeitnehmer der Standseilbahnen und Luftseilbahnen sind zur Berücksichtigung aussergewöhnlicher Verhältnisse Ausnahmen von den Vorschriften des AZG
-über die Höchstarbeitszeit im Durchschnitt von sieben aufeinanderfolgenden Arbeitstagen (Art. 4 Abs. 3) sowie von den Bestimmungen dieser Verordnung über die
-Zuteilung von Ruhesonntagen (Art. 15 Abs. 1 und 5) zulässig. Diese Ausnahmen
-bedürfen der Zustimmung der beteiligten Arbeitnehmer oder ihrer Vertreter; sie sind
-von der Aufsichtsbehörde im voraus zu genehmigen.
-Art. 3181
+1 Mit Zustimmung der beteiligten Arbeitnehmer oder von deren Vertretern kann die
 
-Schifffahrtsunternehmen
+in Artikel 11 Absatz 4 vorgeschriebene Höchstdauer der ununterbrochenen Arbeitszeit auf höchstens fünfeinhalb Stunden erhöht werden.
+2 In den Zeiten saisonbedingten starken Verkehrs darf ausnahmsweise:
 
-Zur Berücksichtigung aussergewöhnlicher Verhältnisse sind an höchstens acht
-Arbeitstagen pro Jahr Ausnahmen von den Vorschriften des AZG und dieser Verordnung über die Arbeitszeit, die Dienstschicht, die Ruheschicht und die Zuteilung
-von Ruhesonntagen zulässig. Die Ausnahmen bedürfen der Zustimmung der Arbeitnehmervertreter; sie sind von der Aufsichtsbehörde im Voraus zu genehmigen. Die
-Höchstarbeitszeit darf in keinem Fall 15 Stunden pro Tag überschreiten.
+a.
 
+die in Artikel 15 Absatz 1 vorgeschriebene Anzahl Ruhetage im Kalendermonat auf drei Ruhetage, wovon ein Ruhesonntag, herabgesetzt werden;
+
+b.
+
+der in Artikel 15 Absatz 2 vorgeschriebene Abstand zwischen zwei Ruhetagen um sieben Tage verlängert werden;
+
+c.
+
+der in Artikel 15 Absatz 2 vorgeschriebene Abstand zwischen zwei Ruhesonntagen um sieben Tage verlängert werden.
+
+3 Die Dienstschicht darf während der Sommersaison (1. Mai bis 31. Oktober) oder
+
+der Wintersaison (1. November bis 30. April) bis auf 15 Stunden verlängert werden,
+wobei die Höchstarbeitszeit innerhalb einer Dienstschicht höchstens 13 Stunden
+betragen darf. Die Verlängerung muss mit den Arbeitnehmervertretern vorgängig
 79
 80
 81
@@ -1335,13 +1345,33 @@ Höchstarbeitszeit darf in keinem Fall 15 Stunden pro Tag überschreiten.
 Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Dez. 2011
 (AS 2011 4743).
 SR 745.2
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
-(AS 2005 5039).
+Fassung gemäss Ziff. I der V vom 8. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1031).
 
 822.211
 
 Arbeitszeit. V
 
+schriftlich vereinbart werden. Das von der Vereinbarung betroffene Personal darf
+nicht während zwei aufeinanderfolgenden Saisons der Ausnahmeregelung unterstellt
+werden. Nicht anwendbar sind für die betreffende Dienstschicht Absatz 1 sowie
+Artikel 11 Absatz 1 und für die betreffende Saison Absatz 2 Buchstaben a und b. Die
+Höchstarbeitszeit innerhalb von sieben aufeinanderfolgenden Arbeitstagen darf nicht
+mehr als 72 Stunden betragen.
+4 Zur Bewältigung aussergewöhnlicher Verhältnisse sind Ausnahmen von den Vor-
+
+schriften des AZG und dieser Verordnung über die Arbeitszeit, die Dienstschicht,
+die Ruheschicht und die Zuteilung von Ruhesonntagen an höchstens acht Arbeitstagen pro Jahr zulässig. Sie sind von der Aufsichtsbehörde im Voraus zu genehmigen
+und bedürfen der Zustimmung der Arbeitnehmervertreter. Die Höchstarbeitszeit pro
+Arbeitstag darf nicht mehr als 15 Stunden betragen.
+Art. 3182
+
+Schifffahrtsunternehmen
+
+Zur Berücksichtigung aussergewöhnlicher Verhältnisse sind an höchstens acht
+Arbeitstagen pro Jahr Ausnahmen von den Vorschriften des AZG und dieser Verordnung über die Arbeitszeit, die Dienstschicht, die Ruheschicht und die Zuteilung
+von Ruhesonntagen zulässig. Die Ausnahmen bedürfen der Zustimmung der Arbeitnehmervertreter; sie sind von der Aufsichtsbehörde im Voraus zu genehmigen. Die
+Höchstarbeitszeit darf in keinem Fall 15 Stunden pro Tag überschreiten.
 Art. 32
 
 Schlafwagenbetriebe
@@ -1363,19 +1393,30 @@ tag zu gewähren.
 5 Mit Zustimmung der beteiligten Arbeitnehmer kann in Ausnahmefällen (Krank-
 
 heit, Unfall, grosser Reiseverkehr usw.) von der Bestimmung in Absatz 4 abgewichen werden.
+
+82
+
+Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
+(AS 2005 5039).
+
+21
+
+822.211
 Art. 33
+
+Arbeitnehmerschutz
 
 Speisewagenbetriebe und ambulanter Verpflegungsdienst in Zügen
 
 1 Für das fahrende Personal (Koch-, Servier- und Hilfspersonal) kann die tägliche
 
-Höchstarbeitszeit bis auf 13 Stunden verlängert werden, doch ist die durchschnittliche Arbeitszeit gemäss Artikel 4 AZG im Jahresdurchschnitt einzuhalten.82
+Höchstarbeitszeit bis auf 13 Stunden verlängert werden, doch ist die durchschnittliche Arbeitszeit gemäss Artikel 4 AZG im Jahresdurchschnitt einzuhalten.83
 2 Für das fahrende Personal kann die Dienstschicht bis auf 17 Stunden ausgedehnt
 
 werden, doch darf sie 12 Stunden im Jahresdurchschnitt nicht überschreiten. Artikel 10 Absatz 1 ist anwendbar.
 
 VIII. Arbeitszeitgesetzkommission
-Art. 3483
+Art. 3484
 
 Arbeitszeitgesetzkommission
 
@@ -1389,11 +1430,23 @@ sowie sechs Vertretern der Arbeitnehmer.
 2 Der Präsident und die 12 Mitglieder werden vom Bundesrat gewählt. Gleichzeitig
 
 bestimmt der Bundesrat für jedes Mitglied ein Ersatzmitglied. Die Amtsdauer richtet
-sich nach Artikel 14 der Kommissionenverordnung vom 3. Juni 199684.
+sich nach Artikel 14 der Kommissionenverordnung vom 3. Juni 199685.
+3 Die Arbeitszeitgesetzkommission wird vom Präsidenten nach Bedarf einberufen.
 
-82
+Sie muss einberufen werden, falls mindestens drei Mitglieder es verlangen. Den
+Mitgliedern ist von einem solchen Begehren Kenntnis zu geben. Das Bundesamt für
+Verkehr unterbreitet der Kommission einen schriftlichen Bericht, wenn die Bundesbehörden die Begutachtung eines Geschäftes verlangen.86
+4 Die Arbeitszeitgesetzkommission erlässt für ihre Geschäftsführung eine Geschäfts-
+
+ordnung.87
+
 83
 84
+85
+86
+87
+
+22
 
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
@@ -1401,59 +1454,44 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4228).
 [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die
 Art. 8a ff. RVOV (SR 172.010.1).
-
-21
+Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4175).
+Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4175).
 
 822.211
 
-Arbeitnehmerschutz
-
-3 Die Arbeitszeitgesetzkommission wird vom Präsidenten nach Bedarf einberufen.
-
-Sie muss einberufen werden, falls mindestens drei Mitglieder es verlangen. Den
-Mitgliedern ist von einem solchen Begehren Kenntnis zu geben. Das Bundesamt für
-Verkehr unterbreitet der Kommission einen schriftlichen Bericht, wenn die Bundesbehörden die Begutachtung eines Geschäftes verlangen.85
-4 Die Arbeitszeitgesetzkommission erlässt für ihre Geschäftsführung eine Geschäfts-
-
-ordnung.86
+Arbeitszeit. V
 
 IX. Schluss- und Übergangsbestimmungen
-Art. 3587
+Art. 3588
 Art. 36
 
 Aufhebung früherer Bestimmungen
 
 1 Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Be-
 
-stimmungen aufgehoben, insbesondere die Vollziehungsverordnungen I88 und II89
+stimmungen aufgehoben, insbesondere die Vollziehungsverordnungen I89 und II90
 vom 12. August 1921 zum Bundesgesetz betreffend die Arbeitszeit beim Betriebe
 der Eisenbahnen und anderer Verkehrsanstalten und die Verordnung vom 5. Juli
-192390 betreffend die Beschäftigung jugendlicher Personen bei den Transportanstalten.
-2 Artikel 13 der Verordnung II vom 3. Dezember 191791 über die Unfallversicherung
-
+192391 betreffend die Beschäftigung jugendlicher Personen bei den Transportanstalten.
+2 Artikel 13 der Verordnung II vom 3. Dezember 191792 über die Unfallversicherung
 wird mit dem Inkrafttreten dieser Verordnung für die dem AZG unterstellten Unternehmen aufgehoben.
+
 Art. 37
 
 Inkrafttreten
 
 1 Diese Verordnung tritt am 28. Mai 1972 in Kraft.
-2–3 …92
+2–3 …93
 
-85
-86
-87
 88
 89
 90
 91
 92
+93
 
-22
-
-Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4175).
-Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4175).
 Aufgehoben durch Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 2918).
 [BS 8 161; AS 1951 1048, 1956 1249]
@@ -1463,11 +1501,7 @@ Aufgehoben durch Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
 Aufgehoben durch Ziff. I der V vom 12. Aug. 1981, mit Wirkung seit 1. Jan. 1983
 (AS 1981 1122).
 
-Arbeitszeit. V
-
 23
-
-822.211
 
 822.211
 
@@ -1475,19 +1509,19 @@ Arbeitszeit. V
 
 Arbeitnehmerschutz
 
-822.211
-
 Arbeitszeit. V
-
-∪
 
 25
 
 822.211
 
-26
+822.211
 
 Arbeitnehmerschutz
+
+∪
+
+26
 
 Arbeitszeit. V
 
@@ -1498,5 +1532,17 @@ Arbeitszeit. V
 822.211
 
 28
+
+Arbeitnehmerschutz
+
+Arbeitszeit. V
+
+822.211
+
+29
+
+822.211
+
+30
 
 Arbeitnehmerschutz
