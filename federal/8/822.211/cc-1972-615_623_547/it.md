@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Ordinanza del 26 gennaio 1972 sul lavoro nelle imprese di trasporti pubblici (Ordinanza concernente la legge sulla durata del lavoro, OLDL)"
 short: "OLDL"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130101-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul lavoro nelle imprese di trasporti pubblici
 822.211
 
 (Ordinanza concernente la legge sulla durata del lavoro, OLDL)1
-del 26 gennaio 1972 (Stato 1° gennaio 2013)
+del 26 gennaio 1972 (Stato 1° maggio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 e 23 della legge federale dell’8 ottobre 19712
@@ -150,7 +150,7 @@ in tutto il presente testo.
 Nuovo testo giusta il n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 
-Durata del lavoro. OLDL
+Ordinanza concernente la legge sulla durata del lavoro
 
 822.211
 
@@ -295,7 +295,7 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 198
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987 (RU 1987 738).
 Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6077).
 
-Durata del lavoro. OLDL
+Ordinanza concernente la legge sulla durata del lavoro
 
 822.211
 
@@ -444,7 +444,7 @@ Nuovo testo giusta il n. I dell’O del 27 ott. 1993, in vigore dal 1° gen. 199
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 
-Durata del lavoro. OLDL
+Ordinanza concernente la legge sulla durata del lavoro
 
 822.211
 
@@ -564,15 +564,15 @@ b.
 
 per svolgere compiti straordinari o passeggeri;
 
-c.
+c.41
 
-…41
+…
 
 2bis Se necessario per far fronte al traffico stagionale estivo dal 1° maggio al 31 ottobre
+
 e se a tal fine è stato concluso un accordo scritto tra l’impresa e i rappresentanti dei
 lavoratori, nelle imprese di navigazione il turno di servizio può essere prolungato fino
 a 15 ore.42
-
 36
 37
 38
@@ -593,7 +593,7 @@ Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005
 Abrogata dal n. I dell’O del 2 nov. 2005, con effetto dal 1° dic. 2005 (RU 2005 5039).
 Introdotto dal n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
 
-Durata del lavoro. OLDL
+Ordinanza concernente la legge sulla durata del lavoro
 
 822.211
 
@@ -616,10 +616,7 @@ occupano più di 3 lavoratori, durante tutto l’anno, nel servizio del moviment
 d.45 per i lavoratori occupati nelle agenzie postali, al fine di assicurare, con lo
 stesso personale, l’afflusso degli oggetti postali al mattino e la loro spedizione
 alla sera, purché lo esiga la struttura dell’orario;
-e.
-
-…46
-
+e.46 …
 3bis Previo assenso dei lavoratori interessati o dei loro rappresentanti, nelle imprese
 
 d’autoservizi in concessione, ad eccezione dei servizi di trasporto locali e suburbani, e
@@ -731,7 +728,7 @@ in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6077).
 
-Durata del lavoro. OLDL
+Ordinanza concernente la legge sulla durata del lavoro
 
 Art. 12
 
@@ -874,7 +871,7 @@ Nuovo testo giusta il n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 201
 Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6077).
 Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6077).
 
-Durata del lavoro. OLDL
+Ordinanza concernente la legge sulla durata del lavoro
 
 Art. 15
 
@@ -898,13 +895,10 @@ riposo domenicali e, se possibile, pure gli altri giorni di riposo devono essere
 contemporaneamente.
 5 Nei
 
-periodi d’intenso traffico stagionale, le ferrovie a dentiera spiccatamente
-turistiche, le funicolari, teleferiche, sciovie e imprese d’autoservizi in concessione
-(esclusi i servizi di trasporto locali e suburbani) possono eccezionalmente non raggiungere il numero minimo di giorni di riposo stabilito nel capoverso 1; nondimeno,
-per ogni mese civile, devono essere assegnati almeno 3 giorni di riposo. Nei periodi
-d’intenso traffico stagionale queste imprese e le imprese di navigazione possono
-inoltre prolungare eccezionalmente di 7 giorni gli intervalli prescritti nel capoverso
-2.62
+periodi d’intenso traffico stagionale, imprese d’autoservizi in concessione
+(esclusi i servizi di trasporto locali e suburbani) possono eccezionalmente ridurre il
+numero di giorni di riposo a tre giorni, di cui uno domenicale. Nei periodi d’intenso
+traffico stagionale queste imprese e le imprese di navigazione possono inoltre prolungare eccezionalmente di sette giorni gli intervalli prescritti nel capoverso 2.62
 
 6 Nelle imprese ferroviarie, il prolungamento di 7 giorni dell’intervallo tra i giorni di
 
@@ -927,26 +921,28 @@ dell’articolo 15 capoversi 1, 2, 5 e 6.
 
 imperativi, devono essere compensati giusta le disposizioni dell’articolo 15 capoversi
 1, 2, 5 e 6 e, se possibile, secondo il desiderio del lavoratore.
-
-61
-62
-
-Nuovo testo del per. giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004
-(RU 2004 4175).
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
-
-13
-
-822.211
 Art. 17
-
-Tutela dei lavoratori
 
 Giorni di riposo in caso di mutamento dei rapporti di servizio
 
 1 Per i lavoratori che iniziano o lasciano il servizio nel corso dell’anno civile, il diritto
 
 ai giorni di riposo è disciplinato come segue:
+
+61
+62
+
+Nuovo testo del per. giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004
+(RU 2004 4175).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2013, in vigore dal 1° mag. 2013
+(RU 2013 1031).
+
+13
+
+822.211
+
+Tutela dei lavoratori
+
 a.
 
 il numero dei giorni di riposo è ridotto proporzionatamente al periodo di servizio, oppure
@@ -1005,9 +1001,11 @@ d.
 se possibile, il servizio da svolgere.
 
 3 Qualora, per motivi di servizio, non sia possibile una ripartizione annuale secondo il
-
 capoverso 2, può essere compilata una ripartizione giusta l’allegato C (ripartizione
 mensile). In tal caso, si provvederà ad indicare a ciascun lavoratore, prima dell’inizio
+dell’anno civile, la data delle vacanze, il numero dei giorni di riposo e dei giorni di
+riposo domenicali per tutto l’anno.
+
 63
 
 14
@@ -1015,12 +1013,10 @@ mensile). In tal caso, si provvederà ad indicare a ciascun lavoratore, prima de
 Abrogato dal n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
 con effetto dal 1° gen. 2010 (RU 2009 5959).
 
-Durata del lavoro. OLDL
+Ordinanza concernente la legge sulla durata del lavoro
 
 822.211
 
-dell’anno civile, la data delle vacanze, il numero dei giorni di riposo e dei giorni di
-riposo domenicali per tutto l’anno.
 4 La data delle vacanze dev’essere possibilmente comunicata al lavoratore prima del
 
 termine previsto nei capoversi 2 e 3, ma al più tardi 3 mesi innanzi l’inizio delle
@@ -1078,6 +1074,7 @@ stagioni. Il lavoratore dev’essere consultato prima dell’assegnazione delle 
 possibilmente, dev’essere tenuto conto dei suoi desideri. Durante i periodi di traffico
 intenso, egli può però far valere il diritto alle vacanze soltanto nella misura in cui il
 servizio lo consente.
+
 64
 65
 
@@ -1153,7 +1150,7 @@ RS 822.113
 Introdotta dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 RS 822.111
 
-Durata del lavoro. OLDL
+Ordinanza concernente la legge sulla durata del lavoro
 
 822.211
 
@@ -1286,19 +1283,54 @@ Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° dic. 201
 (RU 2011 4743).
 RS 745.2
 
-Durata del lavoro. OLDL
+Ordinanza concernente la legge sulla durata del lavoro
 
-Art. 30
+Art. 3084
 
 822.211
 
-Funivie
+Ferrovie a dentiera spiccatamente turistiche,
+teleferiche e funicolari
 
-Per i lavoratori di funicolari e teleferiche, onde tener conto di circostanze straordinarie, sono ammesse eccezioni alle prescrizioni della LDL sulla durata massima del
-lavoro nella media di 7 giorni di lavoro consecutivi (art. 4 cpv. 3), come anche alle disposizioni della presente ordinanza sull’assegnazione dei giorni di riposo domenicali
-(art. 15 cpv. 1 e 5). Per tali eccezioni occorre l’assenso dei lavoratori interessati o dei
-loro rappresentanti; esse vanno previamente approvate dall’autorità di vigilanza.
-Art. 3184
+1 Con l’assenso dei lavoratori interessati o dei loro rappresentanti, la durata massima
+
+ininterrotta del lavoro prescritta nell’articolo 11 capoverso 4 può essere prolungata a
+cinque ore e mezza al massimo.
+2 Nei periodi d’intenso traffico stagionale è possibile eccezionalmente:
+
+a.
+
+ridurre il numero di giorni di riposo per mese civile prescritti nell’articolo 15
+capoverso 1 a tre giorni, di cui uno domenicale;
+
+b.
+
+prolungare di sette giorni l’intervallo tra due giorni di riposo prescritto
+nell’articolo 15 capoverso 2;
+
+c.
+
+prolungare di sette giorni l’intervallo tra due giorni di riposo domenicali
+prescritto nell’articolo 15 capoverso 2.
+
+3 Durante la stagione estiva (1° maggio–31 ottobre) o quella invernale (1° novem-
+
+bre–30 aprile) il turno di servizio può essere prolungato fino a 15 ore, ma la durata
+massima di lavoro ammessa in un turno di servizio non può superare le 13 ore. Il
+prolungamento deve essere previamente convenuto con i rappresentanti dei lavoratori
+in un accordo scritto. Il personale interessato dall’accordo non può sottostare alla
+deroga per due stagioni consecutive. Il capoverso 1 e l’articolo 11 capoverso 1 non si
+applicano al turno di servizio in questione e il capoverso 2 lettere a e b alla stagione in
+questione. La durata massima di lavoro ammessa in sette giorni di lavoro consecutivi
+non deve eccedere le 72 ore.
+4 Per far fronte a circostanze straordinarie sono ammesse eccezioni alle disposizioni
+della LDL e della presente ordinanza in materia di durata del lavoro, turni di servizio,
+turni di riposo e ripartizione dei giorni di riposo domenicali al massimo in otto giorni
+di lavoro all’anno. Esse vanno previamente approvate dall’autorità di vigilanza e
+necessitano dell’assenso dei rappresentanti dei lavoratori. In nessun caso la durata
+massima del lavoro può eccedere le 15 ore al giorno.
+
+Art. 3185
 
 Imprese di navigazione
 
@@ -1307,7 +1339,20 @@ servizio, turni di riposo e ripartizione dei giorni di riposo domenicali al mass
 8 giorni di lavoro all’anno. Per tali eccezioni occorre l’assenso dei rappresentanti dei
 lavoratori; esse vanno previamente approvate dall’autorità di vigilanza. In nessun
 caso la durata massima del lavoro può eccedere le 15 ore al giorno.
+
+84
+85
+
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2013, in vigore dal 1° mag. 2013
+(RU 2013 1031).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
+
+19
+
+822.211
 Art. 32
+
+Tutela dei lavoratori
 
 Imprese di carrozze letti
 
@@ -1336,25 +1381,13 @@ Imprese di carrozze ristorante e servizi ambulanti di ristoro nei treni
 1 Per il personale viaggiante (cuochi, camerieri e personale ausiliario), la durata
 
 giornaliera massima del lavoro può essere aumentata a 13 ore, purché la durata
-giornaliera media secondo l’articolo 4 LDL sia osservata nella media annuale.85
+giornaliera media secondo l’articolo 4 LDL sia osservata nella media annuale.86
 2 Per il personale viaggiante, il turno di servizio può essere aumentato fino a 17 ore,
 
 purché non superi 12 ore nella media annuale. È applicabile l’articolo 10 capoverso 1.
 
-84
-85
-
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
-Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987 (RU 1987 738).
-
-19
-
-822.211
-
-Tutela dei lavoratori
-
 VIII. Commissione della legge sulla durata del lavoro
-Art. 3486
+Art. 3487
 
 Commissione della legge sulla durata del lavoro
 
@@ -1364,48 +1397,63 @@ tante della Posta Svizzera e da uno delle Ferrovie federali svizzere, da quattro
 lavoratori.
 2 Il presidente e i 12 membri sono nominati dal Consiglio federale. Quest’ultimo
 
-nomina nel contempo un supplente per ogni membro. La durata del periodo amministrativo è fissata conformemente all’articolo 14 dell’ordinanza del 3 giugno 199687
+nomina nel contempo un supplente per ogni membro. La durata del periodo amministrativo è fissata conformemente all’articolo 14 dell’ordinanza del 3 giugno 199688
 sulle commissioni.
 3 La Commissione della legge sulla durata del lavoro è convocata dal presidente
 
 quando le circostanze lo esigono. Essa va convocata quando almeno 3 membri lo
 domandano. La presentazione d’una siffatta domanda dev’essere comunicata ai
-membri. L’Ufficio federale dei trasporti presenta un rapporto scritto alla Commissione quando le autorità federali esigono una perizia su un determinato oggetto.88
+86
+87
+88
+
+20
+
+Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987 (RU 1987 738).
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
+[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l’O del 25 nov.
+1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
+
+Ordinanza concernente la legge sulla durata del lavoro
+
+822.211
+
+membri. L’Ufficio federale dei trasporti presenta un rapporto scritto alla Commissione quando le autorità federali esigono una perizia su un determinato oggetto.89
 4 La Commissione della legge sulla durata del lavoro emana un regolamento ammi-
 
-nistrativo concernente la sua gestione.89
+nistrativo concernente la sua gestione.90
 
 IX. Disposizioni finali e transitorie
-Art. 3590
+Art. 3591
 Art. 36
 
 Abrogazione di disposizioni anteriori
 
 1 Con l’entrata in vigore della presente ordinanza, sono abrogate tutte le disposizioni
 
-ad essa contrarie, segnatamente le ordinanze I91 e II92 del 12 agosto 1921 per l’esecuzione della legge federale sulla durata del lavoro nell’esercizio delle strade ferrate
+ad essa contrarie, segnatamente le ordinanze I92 e II93 del 12 agosto 1921 per l’esecuzione della legge federale sulla durata del lavoro nell’esercizio delle strade ferrate
 ed altre imprese di trasporto e di comunicazione, come anche l’ordinanza del 5 luglio
-192393 concernente l’impiego di adolescenti nelle imprese di trasporto.
+192394 concernente l’impiego di adolescenti nelle imprese di trasporto.
 2 Con l’entrata in vigore della presente ordinanza è abrogato, per le imprese sottoposte
 
-alla LDL, l’articolo 13 dell’ordinanza II del 3 dicembre 191794 sull’assicurazione
+alla LDL, l’articolo 13 dell’ordinanza II del 3 dicembre 191795 sull’assicurazione
 contro gli infortuni.
+Art. 37
 
-86
-87
-88
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 28 maggio 1972.
+2 e 3 …96
+
 89
 90
 91
 92
 93
 94
+95
+96
 
-20
-
-Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
-[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l’O del 25 nov.
-1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
 Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
 Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
 Abrogato dal n. I dell’O del 27 ott. 1993, con effetto dal 1° gen. 1994 (RU 1993 2918).
@@ -1413,20 +1461,6 @@ Abrogato dal n. I dell’O del 27 ott. 1993, con effetto dal 1° gen. 1994 (RU 1
 [CS 8 175; RU 1951 1077, 1956 1353]
 [CS 8 207]
 [CS 8 356; RU 1974 273, 1975 1456. RU 1983 38 art. 141 lett. b]
-
-Durata del lavoro. OLDL
-
-Art. 37
-
-822.211
-
-Entrata in vigore
-
-1 La presente ordinanza entra in vigore il 28 maggio 1972.
-2 e 3 …95
-
-95
-
 Abrogati dal n. I dell’O del 12 ago. 1981, con effetto dal 1° gen. 1983 (RU 1981 1122).
 
 21
