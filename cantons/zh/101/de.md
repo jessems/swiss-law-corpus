@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/101-075.html"
+version: "2013-05-01"
+source: "https://zh.odat.ch/cc/101-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -237,7 +237,7 @@ Die Volksinitiative kommt zustande, wenn sie innert sechs Monaten nach Abschluss
 
 ###### Art. 30 Gegenvorschlag bei Volksinitiativen
 
-<sup>1</sup> Der Kantonsrat kann einer Initiative oder der Vorlage, die er auf Grund einer Volksinitiative ausgearbeitet hat, in der Volksabstimmung einen Gegenvorschlag gegenüberstellen. Dieser muss die gleiche Rechtsform haben wie die Hauptvorlage.
+<sup>1</sup> Der Kantonsrat kann einer Initiative oder der Vorlage, die er aufgrund einer Volksinitiative ausgearbeitet hat, in der Volksabstimmung einen Gegenvorschlag gegenüberstellen. Dieser muss die gleiche Rechtsform haben wie die Hauptvorlage.
 
 <sup>2</sup> Arbeitet der Kantonsrat einen Gegenvorschlag aus, so findet die Volksabstimmung innert 36 Monaten nach Einreichung der Initiative statt.
 
@@ -245,7 +245,7 @@ Die Volksinitiative kommt zustande, wenn sie innert sechs Monaten nach Abschluss
 
 <sup>1</sup> Unterstützen 60 Mitglieder des Kantonsrates eine Behörden- oder eine Einzelinitiative vorläufig, so wird sie dem Regierungsrat zu Bericht und Antrag überwiesen.
 
-<sup>2</sup> Kommt die vorläufige Unterstützung nicht zu Stande oder findet die Initiative in der Beratung über den Antrag der Regierung keine Mehrheit im Kantonsrat, so ist die Initiative gescheitert.
+<sup>2</sup> Kommt die vorläufige Unterstützung nicht zustande oder findet die Initiative in der Beratung über den Antrag der Regierung keine Mehrheit im Kantonsrat, so ist die Initiative gescheitert.
 
 ## C. Volksabstimmungen
 
@@ -292,11 +292,7 @@ Dem Volk werden zur Abstimmung unterbreitet:
 
 <sup>2</sup> Findet keine Volksabstimmung statt, so gilt die vom Kantonsrat verabschiedete Hauptvorlage.
 
-###### Art. 35 Referendum mit Gegenvorschlag von Stimmberechtigten
-
-<sup>1</sup> 3000 Stimmberechtigte können das Referendum ergreifen, indem sie zu einer Vorlage innert 60 Tagen nach ihrer amtlichen Veröffentlichung einen ausformulierten Gegenvorschlag einreichen.
-
-<sup>2</sup> Der Kantonsrat nimmt zu diesem Gegenvorschlag Stellung.
+###### Art. 35[^4]
 
 ###### Art. 36 Konkurrierende Vorlagen
 
@@ -537,7 +533,7 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 ###### Art. 66 Planung
 
-<sup>1</sup> Der Regierungsrat bestimmt auf Grund einer langfristigen Betrachtung die Ziele und die Mittel seiner Regierungspolitik.
+<sup>1</sup> Der Regierungsrat bestimmt aufgrund einer langfristigen Betrachtung die Ziele und die Mittel seiner Regierungspolitik.
 
 <sup>2</sup> Er bringt diese zu Beginn jeder Amtsperiode dem Kantonsrat zur Kenntnis.
 
@@ -603,7 +599,7 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 <sup>3</sup> Unter der Leitung der obersten kantonalen Gerichte verwalten die Gerichte sich selbst. Das Gesetz sieht hierzu gemeinsame Organe der obersten kantonalen Gerichte vor.
 
-###### Art. 74[^4] Grundsätze der Gerichtsorganisation
+###### Art. 74[^5] Grundsätze der Gerichtsorganisation
 
 <sup>1</sup> Die Gerichtsorganisation und das Verfahren gewährleisten eine verlässliche und rasche Rechtsprechung.
 
@@ -615,7 +611,7 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 <sup>2</sup> Die Mitglieder der übrigen Gerichte werden vom Volk, die Ersatzmitglieder von der übergeordneten Gerichtsinstanz gewählt.
 
-###### Art. 76[^4] Zivil- und Strafrechtspflege
+###### Art. 76[^5] Zivil- und Strafrechtspflege
 
 <sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor. Das Gesetz sieht in begründeten Fällen Ausnahmen vor, wenn das Bundesrecht die Beurteilung durch eine einzige kantonale Instanz zulässt.
 
@@ -1093,7 +1089,7 @@ Bei einer teilweisen Änderung der Verfassung muss die Einheit der Materie gewah
 
 ###### Art. 134 Totalrevision
 
-<sup>1</sup> Das Volk entscheidet auf Grund einer Volksinitiative oder eines Beschlusses des Kantonsrates, ob eine Totalrevision der Verfassung einzuleiten sei.
+<sup>1</sup> Das Volk entscheidet aufgrund einer Volksinitiative oder eines Beschlusses des Kantonsrates, ob eine Totalrevision der Verfassung einzuleiten sei.
 
 <sup>2</sup> Es entscheidet gleichzeitig, ob der Kantonsrat oder ein vom Volk gewählter Verfassungsrat die Vorlage ausarbeiten soll.
 
@@ -1160,10 +1156,17 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 
 <sup>2</sup> Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten die Bestimmungen des kantonalen Rechts.
 
-<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^5].
+<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^6].
+
+# Übergangsbestimmung zur Änderung vom 23. April 2012
+
+(OS 68, 131)
+
+Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
 
 [^1]: OS 60, 185.
 [^2]: Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005 (BBl 2006, 341; OS 61, 11).
 [^3]: SR 101.
-[^4]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
-[^5]: LS 131.1.
+[^4]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
+[^5]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
+[^6]: LS 131.1.
