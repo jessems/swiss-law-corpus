@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Verordnung des WBF vom 21. April 2011 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130101-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des WBF
 über die Ausnahmen vom Verbot von Nacht- und
 Sonntagsarbeit während der beruflichen Grundbildung
-vom 21. April 2011 (Stand am 1. Januar 2013)
+vom 21. April 2011 (Stand am 1. Mai 2013)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 14 der Jugendarbeitsschutzverordnung vom
@@ -64,13 +64,36 @@ h.
 
 Küchenangestellte EBA/Küchenangestellter EBA;
 
-i.
+i.3
 
-gelernte Kauffrau/gelernter Kaufmann (erweiterte Grundbildung, Basisbildung) in der Ausbildungs- und Prüfungsbranche Hotel-Gastro-Tourismus.
+Kauffrau EFZ/Kaufmann EFZ (Basis-Grundbildung und erweiterte Grundbildung) in der Ausbildungs- und Prüfungsbranche Hotel-Gastro-Tourismus;
+
+j.4
+
+Systemgastronomiefachfrau EFZ/Systemgastronomiefachmann EFZ.
 
 2 Für den Einsatz von Lernenden ab dem vollendeten 16. Altersjahr in der Nacht
 
 gelten folgende Bestimmungen:
+AS 2011 1661
+1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+2
+SR 822.115
+3
+Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1057).
+4
+Eingefügt durch Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1057).
+
+1
+
+822.115.4
+
+Arbeitnehmerschutz
+
 a.
 
 Lernende dürfen bis 23 Uhr und höchstens 10 Nächte pro Jahr bis 1 Uhr arbeiten.
@@ -78,19 +101,6 @@ Lernende dürfen bis 23 Uhr und höchstens 10 Nächte pro Jahr bis 1 Uhr arbeite
 b.
 
 An Tagen vor Besuchen der Berufsfachschule oder vor Besuchen von überbetrieblichen Kursen dürfen sie höchstens bis 20 Uhr arbeiten.
-
-AS 2011 1661
-1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-2
-SR 822.115
-
-1
-
-822.115.4
-
-Arbeitnehmerschutz
 
 3 Für den Einsatz von Lernenden ab dem vollendeten 16. Altersjahr an Sonntagen
 
@@ -161,6 +171,8 @@ Detailhandelsassistentin EBA/Detailhandelsassistent EBA in der Ausbildungs- und 
 
 2 Lernende dürfen wie folgt an Sonntagen arbeiten:
 
+2
+
 a.
 
 ab dem vollendeten 16. Altersjahr: höchstens einen Sonntag pro Monat;
@@ -169,7 +181,12 @@ b.
 
 ab dem vollendeten 17. Altersjahr: höchstens 2 Sonntage pro Monat.
 
+Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
+während der beruflichen Grundbildung
+
 Art. 5
+
+822.115.4
 
 Milchtechnologiebranche
 
@@ -177,16 +194,9 @@ Milchtechnologiebranche
 
 a.
 
-2
-
 Milchtechnologin EFZ/Milchtechnologe EFZ;
 
-Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
-während der beruflichen Grundbildung
-
 b.
-
-822.115.4
 
 Milchpraktikerin EBA/Milchpraktiker EBA.
 
@@ -212,17 +222,14 @@ Lebensmitteltechnologiebranche
 
 1 Die Bestimmungen gelten für folgende berufliche Grundbildungen:
 
-a.
-
-gelernte Lebensmitteltechnologin/gelernter Lebensmitteltechnologe;
-
+a.5 Lebensmitteltechnologin EFZ/Lebensmitteltechnologe EFZ;
 b.
 
 Lebensmittelpraktikerin EBA/Lebensmittelpraktiker EBA.
 
-2 Für den Einsatz von Lernenden der Vertiefungsrichtung Backwarentechnologie in
+2 Für den Einsatz von Lernenden des Schwerpunkts Backwaren in der Nacht gelten
 
-der Nacht gelten folgende Bestimmungen:
+folgende Bestimmungen:6
 a.
 
 Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 5 Nächte pro
@@ -241,9 +248,14 @@ d.
 
 Auf Nachtarbeit folgt Tagesarbeit von mindestens gleicher Dauer.
 
-3 Für den Einsatz von Lernenden der übrigen Vertiefungsrichtungen in der Nacht
+3 Für den Einsatz von Lernenden der übrigen Schwerpunkte in der Nacht gelten
 
-gelten folgende Bestimmungen:
+folgende Bestimmungen:7
+
+5
+6
+7
+
 a.
 
 Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 5 Nächte pro
@@ -253,6 +265,19 @@ b.
 
 Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 5 Nächte pro
 Woche und höchstens 60 Nächte pro Jahr arbeiten, wovon 15 Nächte spätestens bis 1 Uhr und 15 Nächte frühestens ab 3 Uhr.
+
+Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1057).
+Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1057).
+Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1057).
+
+3
+
+822.115.4
+
+Arbeitnehmerschutz
 
 c.
 
@@ -266,17 +291,11 @@ Art. 7
 
 Bereich Produktions- und Verpackungsanlagen
 
-Für den Einsatz von Lernenden in der beruflichen Grundbildung Anlageführerin
-EFZ/Anlageführer EFZ gelten folgende Bestimmungen:
+Für den Einsatz von Lernenden in der beruflichen Grundbildung Anlagenführerin EFZ/Anlagenführer EFZ gelten folgende Bestimmungen:8
 a.
 
 Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 5 Nächte pro
 Woche und höchstens 30 Nächte pro Jahr arbeiten.
-3
-
-822.115.4
-
-Arbeitnehmerschutz
 
 b.
 
@@ -335,6 +354,11 @@ Gesundheitswesen
 
 a.
 
+8
+9
+
+4
+
 Fachfrau Gesundheit EFZ/Fachmann Gesundheit EFZ;
 
 b.
@@ -343,7 +367,16 @@ Fachfrau Betreuung EFZ/Fachmann Betreuung EFZ;
 
 c.
 
-Pflegeassistentin/Pflegeassistent;
+…9
+Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1057).
+Aufgehoben durch Ziff. I der V des WBF vom 26. März 2013, mit Wirkung seit
+1. Mai 2013 (AS 2013 1057).
+
+Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
+während der beruflichen Grundbildung
+
+822.115.4
 
 d.
 
@@ -353,7 +386,7 @@ e.
 
 tiermedizinische Praxisassistentin EFZ/tiermedizinischer Praxisassistent EFZ;
 
-f.3
+f.10
 
 Assistentin Gesundheit und Soziales EBA/Assistent Gesundheit und Soziales EBA.
 
@@ -364,20 +397,7 @@ und höchstens 10 Nächte pro Jahr arbeiten.
 
 einen den Sonntagen gleichgestellten Feiertag pro Monat arbeiten, jedoch höchstens
 2 Feiertage pro Jahr, die nicht auf einen Sonntag fallen.
-
-3
-
-4
-
-Eingefügt durch Ziff. I der V des WBF vom 3. Febr. 2012, in Kraft seit 1. April 2012
-(AS 2012 927).
-
-Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
-während der beruflichen Grundbildung
-
 Art. 11
-
-822.115.4
 
 Gleisbau
 
@@ -425,35 +445,38 @@ Auf eine Woche mit Nachtarbeit folgt mindestens eine Woche ohne Nachtarbeit.
 Feiertagen gelten folgende Bestimmungen:
 a.
 
+10
+
 Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens einen Sonnoder Feiertag pro Monat arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die
 nicht auf einen Sonntag fallen;
 
+Eingefügt durch Ziff. I der V des WBF vom 3. Febr. 2012, in Kraft seit 1. April 2012
+(AS 2012 927).
+
+5
+
+822.115.4
 b.
+
+Art. 13
+
+Arbeitnehmerschutz
 
 Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Sonn- oder
 Feiertage pro Monat arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die
 nicht auf einen Sonntag fallen.
-
-Art. 13
-
 Aufhebung bisherigen Rechts
 
-Die Verordnung des WBF vom 29. Mai 20084 über die Ausnahmen vom Verbot von
-Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
+Die Verordnung des WBF vom 29. Mai 200811 über die Ausnahmen vom Verbot
+von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
 Art. 14
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
-4
-
-[AS 2008 2473, 2009 1613, 2010 533 1507]
-
-5
-
-822.115.4
+11
 
 6
 
-Arbeitnehmerschutz
+[AS 2008 2473, 2009 1613, 2010 533 1507]
