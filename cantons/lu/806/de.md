@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806"
 title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/59032/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/59033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 im Gesundheitswesen und über die
 bewilligungspflichtigen Betriebe mit solchen
 Berufsleuten
-vom 28. April 2009* (Stand 1. April 2012)
+vom 28. April 2009* (Stand 1. Mai 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1,
@@ -78,7 +78,6 @@ Melde- und Hinweispflichten
 Eröffnung, Verlegung und Aufgabe der Praxis oder des Betriebes sind der zuständigen
 Behörde gemäss § 11 rechtzeitig zu melden.
 2
-
 Berufsleute gemäss § 11 haben übertragbare Krankheiten im Sinn des Bundesgesetzes
 über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember
 1970 6 und von Seuchen nach dem Tierseuchengesetz vom 1. Juli 1966 7 sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
@@ -290,18 +289,16 @@ Nr. 806
 4
 Der Inhaber oder die Inhaberin der Bewilligung darf nicht mehr als ein Augenoptikergeschäft in verantwortlicher Leitung führen.
 
-§ 15
+§ 15 12
+
 Ausbildungspraktikum
-Augenoptikerinnen und Augenoptiker, die das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder ein Fähigkeitszeugnis als
-eidgenössisch diplomierter Orthoptist HF oder als eidgenössisch diplomierte Orthoptistin HF erwerben wollen, dürfen unter der Verantwortung von Augenoptikerinnen und
-Augenoptikern mit einer Bewilligung gemäss § 13 Absatz 1b Brillengläser bestimmen
-und Kontaktlinsen anpassen.
+Augenoptikerinnen und Augenoptiker, die das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder als Optometrist FH oder
+Optometristin FH erwerben wollen, dürfen unter der Verantwortung von Augenoptikerinnen und Augenoptikern mit einer Bewilligung gemäss § 13 Absatz 1b Brillengläser
+bestimmen und Kontaktlinsen anpassen.
 
 3. Dentalhygieniker oder -hygienikerin
 § 16
-
 Bewilligungsvoraussetzungen
-
 Eine Bewilligung als Dentalhygieniker oder -hygienikerin erhält, wer
 a. den eidgenössischen Fähigkeitsausweis als diplomierter Dentalhygieniker HF oder
 als diplomierte Dentalhygienikerin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
@@ -310,7 +307,6 @@ von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
 c. eine zweijährige unselbständige praktische Tätigkeit als Dentalhygieniker oder
 -hygienikerin bei einem zugelassenen Zahnarzt oder einer zugelassenen Zahnärztin
 in der Schweiz nachweist.
-
 § 17
 
 Tätigkeitsbereich
@@ -318,18 +314,20 @@ Die Bewilligung berechtigt dazu,
 a. Zahnreinigungen und Zahnsteinentfernungen sowie lokale Fluoridierungen vorzunehmen,
 b. Patientinnen und Patienten über Mundhygiene und Prophylaxe zu beraten und anzuleiten,
 c. im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der
-Dienststelle Gesundheit 12 bezeichnet werden.
+Dienststelle Gesundheit 13 bezeichnet werden.
 1
 
 2
-
 Dentalhygienische Leistungen, welche über den Tätigkeitsbereich von Absatz 1
 hinausgehen, insbesondere paradontaltherapeutische Leistungen, dürfen vom Dentalhygieniker oder von der Dentalhygienikerin nur auf Verordnung eines zugelassenen
 12
 
+Fassung gemäss Änderung vom 16. April 2013, in Kraft seit dem 1. Mai 2013 (G 2013 162).
 Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in
 den §§ 17, 20, 22 und 43 die Bezeichnung «Kantonsapotheker oder Kantonsapothekerin» durch
 «Dienststelle Gesundheit» ersetzt.
+
+13
 
 Nr. 806
 
@@ -362,9 +360,11 @@ b. Hausspezialitäten herzustellen und an das Publikum abzugeben,
 c. Medizinprodukte vorrätig zu halten und an das Publikum abzugeben,
 d. Chemikalien und Gifte vorrätig zu halten und an das Publikum abzugeben,
 e. im Rahmen der Abgabekompetenz ärztliche Verordnungen auszuführen.
+
 1
 
 2
+
 Die Drogistinnen und Drogisten haben bei ihrer Tätigkeit insbesondere die Heilmittelund Chemikaliengesetzgebung zu beachten.
 
 § 20
@@ -397,7 +397,7 @@ Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
 c. eine zweijährige praktische Tätigkeit bei einem Entbindungshelfer oder einer
-Hebamme, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995 13 zugelassen ist, in der geburtshilflichen Abteilung
+Hebamme, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995 14 zugelassen ist, in der geburtshilflichen Abteilung
 eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Entbindungshelfers oder einer Hebamme nachweist.
 1
 
@@ -405,7 +405,7 @@ eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Entbi
 
 Hebammen und Entbindungshelfern, die ihren Beruf während dreier Jahre nicht mehr
 ausgeübt haben, wird die selbständige Berufsausübung erst nach einer Fortbildung
-bewilligt, die von der Dienststelle Gesundheit 14 festgelegt wird.
+bewilligt, die von der Dienststelle Gesundheit 15 festgelegt wird.
 3
 
 Die Dienststelle Gesundheit kann die Bewilligung auf die Betreuung während der
@@ -429,16 +429,16 @@ Dienststelle Gesundheit bezeichnet werden.
 Hebammen und Entbindungshelfer haben
 a. bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbetts einen Arzt oder eine Ärztin beizuziehen,
 b. Patientinnen und Patienten in Notfällen in ein Spital einzuweisen,
-c. der Dienststelle Gesundheit jährlich die betreuten Geburten zu melden 15.
+c. der Dienststelle Gesundheit jährlich die betreuten Geburten zu melden 16.
 
-13
+14
 
 SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in
 den §§ 21, 23 und 24 die Bezeichnung «Kantonsarzt oder Kantonsärztin» durch «Dienststelle Gesundheit» ersetzt.
-15
+16
 Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
-14
+15
 
 Nr. 806
 
@@ -454,7 +454,7 @@ besuchen.
 
 Befreiung vom Berufsgeheimnis
 
-Zuständig für die Befreiung der Hebammen und Entbindungshelfer vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches 16 ist die
+Zuständig für die Befreiung der Hebammen und Entbindungshelfer vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches 17 ist die
 Dienststelle Gesundheit.
 
 6. Ergotherapeut oder -therapeutin und Organisationen der Ergotherapie
@@ -493,7 +493,7 @@ erhalten.
 
 Die Behandlung wird in der Regel nach ärztlicher Anordnung ausgeführt.
 
-16
+17
 
 SR 311.0
 
@@ -520,7 +520,7 @@ Tätigkeitsbereich
 
 Die Bewilligung berechtigt, nach ärztlicher Anordnung Patientinnen und Patienten mit
 Krankheiten gemäss Artikel 9b der eidgenössischen Verordnung über Leistungen in der
-obligatorischen Krankenpflegeversicherung vom 29. September 1995 17 zu beraten.
+obligatorischen Krankenpflegeversicherung vom 29. September 1995 18 zu beraten.
 
 8. Leiter oder Leiterin eines Laboratoriums
 § 29
@@ -534,7 +534,7 @@ Verordnung über die Krankenversicherung erfüllt.
 Bewilligungsvoraussetzungen
 Eine Bewilligung als Logopäde oder Logopädin erhält, wer die Voraussetzungen von
 Artikel 50 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
-17
+18
 
 SR 832.112.31
 
@@ -549,7 +549,7 @@ Die Bewilligung berechtigt zur Behandlung von Störungen der sprachlichen Kommun
 Artikulation, der Stimme, des Schluckvorganges und des Redeflusses.
 
 10. Medizinischer Masseur oder medizinische Masseurin
-§ 32 18
+§ 32 19
 
 Bewilligungsvoraussetzungen
 Eine Bewilligung als medizinischer Masseur oder als medizinische Masseurin erhält,
@@ -568,7 +568,7 @@ physiotherapeutischen Fachkenntnisse voraussetzt.
 Bewilligungsvoraussetzungen
 Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale Diplom
 gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und
-Osteopathen in der Schweiz vom 23. November 2006 19 erworben hat.
+Osteopathen in der Schweiz vom 23. November 2006 20 erworben hat.
 § 35
 
 Tätigkeitsbereich
@@ -576,8 +576,8 @@ Tätigkeitsbereich
 Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu
 behandeln.
 
-18
 19
+20
 
 Fassung gemäss Änderung vom 13. März 2012, in Kraft seit dem 1. April 2012 (G 2012 81).
 vgl. www.gdk-cds.ch in der Rubrik «Bildung»
@@ -595,7 +595,7 @@ Bewilligungsvoraussetzungen
 1
 
 Eine Bewilligung als Pflegefachmann oder -fachfrau erhält, wer
-a. einen nach dem Bundesgesetz über die Berufsbildung vom 13. September 2002 20
+a. einen nach dem Bundesgesetz über die Berufsbildung vom 13. September 2002 21
 anerkannten Fähigkeitsausweis, das Diplom einer vom Schweizerischen Roten
 Kreuz anerkannten Schule für Gesundheits- und Krankenpflege oder ein von dieser
 Stelle als gleichwertig anerkanntes Diplom erworben hat und
@@ -628,7 +628,7 @@ Die Pflegefachleute sorgen für die Gesundheits- und Krankenpflege zu Hause.
 2
 Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen.
 
-20
+21
 
 SR 412.10
 
@@ -661,7 +661,7 @@ Tätigkeitsbereich
 Die Bewilligung berechtigt dazu, Massnahmen gemäss Artikel 5 der eidgenössischen
 Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung durchzuführen.
 2
-Die Dienststelle Gesundheit kann Physiotherapeutinnen und -therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. 21
+Die Dienststelle Gesundheit kann Physiotherapeutinnen und -therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. 22
 
 14. Podologe oder Podologin
 § 40
@@ -678,7 +678,7 @@ Tätigkeitsbereich
 Die Bewilligung berechtigt zu Arbeiten am Fuss, insbesondere an dessen Epidermis, an
 den Zehen und den Zehennägeln. Dabei können Massnahmen zum Schutz, zur Aufrechterhaltung und zur Verbesserung der Bewegungsfähigkeit der Patientinnen und
 Patienten durchgeführt werden.
-21
+22
 
 Eingefügt durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 398).
 
@@ -709,12 +709,14 @@ a. den eidgenössischen Fähigkeitsausweis als diplomierter Rettungssanitäter H
 als diplomierte Rettungssanitäterin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat.
+
 2
 
 Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen zur Anerkennung
-von Rettungsdiensten 22 erfüllen.
+von Rettungsdiensten 23 erfüllen.
 
 § 43
+
 Tätigkeitsbereich
 Die Bewilligung berechtigt dazu,
 a. unter Aufsicht und Verantwortung eines Arztes oder einer Ärztin an Notfallpatientinnen und -patienten präklinische nichtärztliche und ärztlich delegierte Rettungsmassnahmen durchzuführen,
@@ -727,7 +729,7 @@ Dienststelle Gesundheit bezeichnet werden.
 Bewilligungsvoraussetzungen
 
 Eine Bewilligung als Zahntechniker oder -technikerin erhält, wer
-22
+23
 
 vgl. www.ivr.ch
 
@@ -777,7 +779,6 @@ Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absa
 
 Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben in Kraft,
 soweit die Gesetzgebung nichts anderes vorsieht.
-
 2
 Rettungsorganisationen, die bereits vor dem Inkrafttreten dieser Verordnung im Kanton Luzern tätig waren, haben die Voraussetzungen von § 42 Absatz 2 innert fünf Jahren
 seit Inkrafttreten dieser Verordnung zu erfüllen.
@@ -790,11 +791,11 @@ Nr. 806
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
-a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985 23,
+a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985 24,
 b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom
-27. Februar 1970 24,
+27. Februar 1970 25,
 c. Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember
-2008 25.
+2008 26.
 
 § 49
 
@@ -807,9 +808,9 @@ Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
 
-23
 24
 25
+26
 
 G 1985 203 (SRL Nr. 806)
 V XVII 840 (SRL Nr. 813)
