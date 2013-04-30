@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20130101-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Schweizerische Zivilprozessordnung
 272
 
 (Zivilprozessordnung, ZPO)
-vom 19. Dezember 2008 (Stand am 1. Januar 2013)
+vom 19. Dezember 2008 (Stand am 1. Mai 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 122 Absatz 1 der Bundesverfassung1,
@@ -648,12 +648,7 @@ Gesellschaftsrecht
 
 Für Klagen aus gesellschaftsrechtlicher Verantwortlichkeit ist das Gericht am
 Wohnsitz oder Sitz der beklagten Partei oder am Sitz der Gesellschaft zuständig.
-Art. 41
-
-Stimmrechtssuspendierungsklagen
-
-Für Stimmrechtssuspendierungsklagen nach dem Börsengesetz vom 24. März
-199515 ist das Gericht am Sitz der Zielgesellschaft zuständig.
+Art. 4115
 Art. 42
 
 Fusionen, Spaltungen, Umwandlungen und
@@ -696,7 +691,8 @@ zuständig.
 
 10
 
-SR 954.1
+Aufgehoben durch Ziff. II 1 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013
+(AS 2013 1103; BBl 2011 6875).
 SR 221.301
 SR 220
 
@@ -2468,31 +2464,28 @@ Mitwirkungspflicht
 1 Die Parteien und Dritte sind zur Mitwirkung bei der Beweiserhebung verpflichtet.
 
 Insbesondere haben sie:
+
+35
+
+36
+
 a.
 
 als Partei, als Zeugin oder als Zeuge wahrheitsgemäss auszusagen;
 
-b.
+b.35
 
-Urkunden herauszugeben; ausgenommen ist die anwaltliche Korrespondenz,
-soweit sie die berufsmässige Vertretung einer Partei oder einer Drittperson
-betrifft;
+Urkunden herauszugeben; ausgenommen sind Unterlagen aus dem Verkehr
+einer Partei oder einer Drittperson mit einer Anwältin oder einem Anwalt,
+die oder der zur berufsmässigen Vertretung berechtigt ist, oder mit einer Patentanwältin oder einem Patentanwalt im Sinne von Artikel 2 des Patentanwaltsgesetzes vom 20. März 200936;
 
 c.
 
 einen Augenschein an Person oder Eigentum durch Sachverständige zu dulden.
 
-2 Über die Mitwirkungspflicht einer minderjährigen Person entscheidet das Gericht
-
-nach seinem Ermessen.35 Es berücksichtigt dabei das Kindeswohl.
-3 Dritte, die zur Mitwirkung verpflichtet sind, haben Anspruch auf eine angemessene
-
-Entschädigung.
-
-35
-
-Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739;
-BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013
+(AS 2013 847; BBl 2011 8181).
+SR 935.62
 
 35
 
@@ -2500,6 +2493,12 @@ BBl 2006 7221; AS 2011 725; BBl 2006 7001).
 
 Zivilrechtspflege
 
+2 Über die Mitwirkungspflicht einer minderjährigen Person entscheidet das Gericht
+
+nach seinem Ermessen.37 Es berücksichtigt dabei das Kindeswohl.
+3 Dritte, die zur Mitwirkung verpflichtet sind, haben Anspruch auf eine angemessene
+
+Entschädigung.
 Art. 161
 
 Aufklärung
@@ -2532,7 +2531,7 @@ würde;
 
 b.
 
-sich wegen Verletzung eines Geheimnisses nach Artikel 321 des Strafgesetzbuchs36 (StGB) strafbar machen würde; ausgenommen sind die Revisorinnen und Revisoren; Artikel 166 Absatz 1 Buchstabe b dritter Teilsatz gilt
+sich wegen Verletzung eines Geheimnisses nach Artikel 321 des Strafgesetzbuchs38 (StGB) strafbar machen würde; ausgenommen sind die Revisorinnen und Revisoren; Artikel 166 Absatz 1 Buchstabe b dritter Teilsatz gilt
 sinngemäss.
 
 2 Die Trägerinnen und Träger anderer gesetzlich geschützter Geheimnisse können
@@ -2545,16 +2544,25 @@ Unberechtigte Verweigerung
 Verweigert eine Partei die Mitwirkung unberechtigterweise, so berücksichtigt dies
 das Gericht bei der Beweiswürdigung.
 
+37
+38
+
+36
+
+Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739;
+BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+SR 311.0
+
+Zivilprozessordnung
+
+272
+
 3. Abschnitt: Verweigerungsrecht Dritter
 Art. 165
 
 Umfassendes Verweigerungsrecht
 
 1 Jede Mitwirkung können verweigern:
-
-36
-
-36
 
 a.
 
@@ -2563,12 +2571,6 @@ wer mit einer Partei verheiratet ist oder war oder eine faktische Lebensgemeinsc
 b.
 
 wer mit einer Partei gemeinsame Kinder hat;
-
-SR 311.0
-
-Zivilprozessordnung
-
-272
 
 c.
 
@@ -2579,8 +2581,11 @@ d.
 
 die Pflegeeltern, die Pflegekinder und die Pflegegeschwister einer Partei;
 
-e.37 die für eine Partei zur Vormundschaft oder zur Beistandschaft eingesetzte
+e.39
+
+die für eine Partei zur Vormundschaft oder zur Beistandschaft eingesetzte
 Person.
+
 2 Die eingetragene Partnerschaft ist der Ehe gleichgestellt.
 3 Die Stiefgeschwister sind den Geschwistern gleichgestellt.
 
@@ -2590,6 +2595,10 @@ Beschränktes Verweigerungsrecht
 
 1 Eine dritte Person kann die Mitwirkung verweigern:
 
+39
+40
+41
+
 a.
 
 zur Feststellung von Tatsachen, die sie oder eine ihr im Sinne von Artikel 165 nahestehende Person der Gefahr strafrechtlicher Verfolgung oder zivilrechtlicher Verantwortlichkeit aussetzen würde;
@@ -2597,20 +2606,31 @@ zur Feststellung von Tatsachen, die sie oder eine ihr im Sinne von Artikel 165 n
 b.
 
 soweit sie sich wegen Verletzung eines Geheimnisses nach Artikel 321
-StGB38 strafbar machen würde; ausgenommen sind die Revisorinnen und
+StGB40 strafbar machen würde; ausgenommen sind die Revisorinnen und
 Revisoren; mit Ausnahme der Anwältinnen und Anwälte sowie der Geistlichen haben Dritte jedoch mitzuwirken, wenn sie einer Anzeigepflicht unterliegen oder wenn sie von der Geheimhaltungspflicht entbunden worden sind,
 es sei denn, sie machen glaubhaft, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt;
 
 c.
 
 zur Feststellung von Tatsachen, die ihr als Beamtin oder Beamter im Sinne
-von Artikel 110 Absatz 339 StGB oder als Behördenmitglied in ihrer amtlichen Eigenschaft anvertraut worden sind oder die sie bei Ausübung ihres
+von Artikel 110 Absatz 341 StGB oder als Behördenmitglied in ihrer amtlichen Eigenschaft anvertraut worden sind oder die sie bei Ausübung ihres
 Amtes wahrgenommen hat; sie hat auszusagen, wenn sie einer Anzeigepflicht unterliegt oder wenn sie von ihrer vorgesetzten Behörde zur Aussage
 ermächtigt worden ist;
 
 d.
 
 wenn sie als Ombudsperson, Mediatorin oder Mediator über Tatsachen aussagen müsste, die sie im Rahmen der betreffenden Tätigkeit wahrgenommen hat;
+
+Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739;
+BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+SR 311.0
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG ‒ SR 171.10).
+
+37
+
+272
+
+Zivilrechtspflege
 
 e.
 
@@ -2625,22 +2645,6 @@ die Mitwirkung verweigern, wenn sie glaubhaft machen, dass das Geheimhaltungsint
 3 Vorbehalten bleiben die besonderen Bestimmungen des Sozialversicherungsrechts
 
 über die Datenbekanntgabe.
-
-37
-38
-39
-
-Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739;
-BBl 2006 7221; AS 2011 725; BBl 2006 7001).
-SR 311.0
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG ‒ SR 171.10).
-
-37
-
-272
-
-Zivilrechtspflege
-
 Art. 167
 
 Unberechtigte Verweigerung
@@ -2654,7 +2658,7 @@ eine Ordnungsbusse bis zu 1000 Franken anordnen;
 
 b.
 
-die Strafdrohung nach Artikel 292 StGB40 aussprechen;
+die Strafdrohung nach Artikel 292 StGB42 aussprechen;
 
 c.
 
@@ -2702,14 +2706,7 @@ Parteibefragung und Beweisaussage.
 
 Angelegenheiten.
 
-2. Abschnitt: Zeugnis
-Art. 169
-
-Gegenstand
-
-Wer nicht Partei ist, kann über Tatsachen Zeugnis ablegen, die er oder sie unmittelbar wahrgenommen hat.
-
-40
+42
 
 38
 
@@ -2717,9 +2714,15 @@ SR 311.0
 
 Zivilprozessordnung
 
-Art. 170
-
 272
+
+2. Abschnitt: Zeugnis
+Art. 169
+
+Gegenstand
+
+Wer nicht Partei ist, kann über Tatsachen Zeugnis ablegen, die er oder sie unmittelbar wahrgenommen hat.
+Art. 170
 
 Vorladung
 
@@ -2736,7 +2739,7 @@ Form der Einvernahme
 1 Die Zeugin oder der Zeuge wird vor der Einvernahme zur Wahrheit ermahnt; nach
 
 Vollendung des 14. Altersjahres wird die Zeugin oder der Zeuge zudem auf die
-strafrechtlichen Folgen des falschen Zeugnisses (Art. 307 StGB41) hingewiesen.
+strafrechtlichen Folgen des falschen Zeugnisses (Art. 307 StGB43) hingewiesen.
 2 Das Gericht befragt jede Zeugin und jeden Zeugen einzeln und in Abwesenheit der
 
 andern; vorbehalten bleibt die Konfrontation.
@@ -2774,33 +2777,40 @@ Art. 174
 Konfrontation
 
 Zeuginnen und Zeugen können einander und den Parteien gegenübergestellt werden.
-Art. 175
-
-Zeugnis einer sachverständigen Person
-
-Das Gericht kann einer sachverständigen Zeugin oder einem sachverständigen
-Zeugen auch Fragen zur Würdigung des Sachverhaltes stellen.
-
-41
+43
 
 SR 311.0
 
 39
 
 272
-Art. 176
 
 Zivilrechtspflege
 
+Art. 175
+
+Zeugnis einer sachverständigen Person
+
+Das Gericht kann einer sachverständigen Zeugin oder einem sachverständigen
+Zeugen auch Fragen zur Würdigung des Sachverhaltes stellen.
+Art. 176
+
 Protokoll
 
-1 Die Aussagen werden in ihrem wesentlichen Inhalt zu Protokoll genommen und
+1 Die Aussagen werden in ihrem wesentlichen Inhalt zu Protokoll genommen, der
 
-von der Zeugin oder dem Zeugen unterzeichnet. Zu Protokoll genommen werden
-auch abgelehnte Ergänzungsfragen der Parteien, wenn dies eine Partei verlangt.
+Zeugin oder dem Zeugen vorgelesen oder zum Lesen vorgelegt und von der Zeugin
+oder dem Zeugen unterzeichnet. Zu Protokoll genommen werden auch abgelehnte
+Ergänzungsfragen der Parteien, wenn dies eine Partei verlangt.44
 2 Die Aussagen können zusätzlich auf Tonband, auf Video oder mit anderen geeig-
 
 neten technischen Hilfsmitteln aufgezeichnet werden.
+3 Werden die Aussagen während einer Verhandlung mit technischen Hilfsmitteln
+
+nach Absatz 2 aufgezeichnet, so kann das Gericht oder das einvernehmende
+Gerichtsmitglied darauf verzichten, der Zeugin oder dem Zeugen das Protokoll
+vorzulesen oder zum Lesen vorzulegen und von der Zeugin oder dem Zeugen unterzeichnen zu lassen. Die Aufzeichnungen werden zu den Akten genommen und
+zusammen mit dem Protokoll aufbewahrt.45
 
 3. Abschnitt: Urkunde
 Art. 177
@@ -2824,7 +2834,22 @@ Beweiskraft öffentlicher Register und Urkunden
 Öffentliche Register und öffentliche Urkunden erbringen für die durch sie bezeugten
 Tatsachen vollen Beweis, solange nicht die Unrichtigkeit ihres Inhalts nachgewiesen
 ist.
+
+44
+45
+
+40
+
+Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
+Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
+Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+
+Zivilprozessordnung
+
 Art. 180
+
+272
 
 Einreichung
 
@@ -2845,13 +2870,6 @@ Durchführung
 
 ren Verständnis des Sachverhaltes auf Antrag einer Partei oder von Amtes wegen
 einen Augenschein durchführen.
-
-40
-
-Zivilprozessordnung
-
-272
-
 2 Es kann Zeuginnen und Zeugen sowie sachverständige Personen zum Augenschein
 
 beiziehen.
@@ -2887,9 +2905,16 @@ Rechte und Pflichten der sachverständigen Person
 1 Die sachverständige Person ist zur Wahrheit verpflichtet und hat ihr Gutachten
 
 fristgerecht abzuliefern.
+
+41
+
+272
+
+Zivilrechtspflege
+
 2 Das Gericht weist sie auf die Strafbarkeit eines falschen Gutachtens nach Arti-
 
-kel 307 StGB42 und der Verletzung des Amtsgeheimnisses nach Artikel 320 StGB
+kel 307 StGB46 und der Verletzung des Amtsgeheimnisses nach Artikel 320 StGB
 sowie auf die Folgen von Säumnis und mangelhafter Auftragserfüllung hin.
 3 Die
 
@@ -2908,17 +2933,6 @@ rungs- oder Ergänzungsanträge zu stellen.
 3 Es stellt der sachverständigen Person die notwendigen Akten zur Verfügung und
 
 bestimmt eine Frist für die Erstattung des Gutachtens.
-
-42
-
-SR 311.0
-
-41
-
-272
-
-Zivilrechtspflege
-
 Art. 186
 
 Abklärungen der sachverständigen Person
@@ -2957,7 +2971,18 @@ Gericht den Auftrag widerrufen und eine andere sachverständige Person beauftrag
 
 Gutachten auf Antrag einer Partei oder von Amtes wegen ergänzen und erläutern
 lassen oder eine andere sachverständige Person beiziehen.
+
+46
+
+42
+
+SR 311.0
+
+Zivilprozessordnung
+
 Art. 189
+
+272
 
 Schiedsgutachten
 
@@ -2969,9 +2994,6 @@ einzuholen.
 
 Schiedsgutachten bindet das Gericht hinsichtlich der darin festgestellten
 Tatsachen, wenn:
-
-42
-
 a.
 
 die Parteien über das Rechtsverhältnis frei verfügen können;
@@ -2984,10 +3006,6 @@ c.
 
 das Schiedsgutachten ohne Bevorzugung einer Partei erstellt wurde und
 nicht offensichtlich unrichtig ist.
-
-Zivilprozessordnung
-
-272
 
 6. Abschnitt: Schriftliche Auskunft
 Art. 190
@@ -3016,12 +3034,21 @@ Beweisaussage
 unter Strafdrohung verpflichten.
 2 Die Parteien werden vor der Beweisaussage zur Wahrheit ermahnt und auf die
 
-Straffolgen einer Falschaussage hingewiesen (Art. 306 StGB43).
+Straffolgen einer Falschaussage hingewiesen (Art. 306 StGB47).
 Art. 193
 
 Protokoll
 
 Für das Protokoll der Parteibefragung und der Beweisaussage gilt Artikel 176 sinngemäss.
+47
+
+SR 311.0
+
+43
+
+272
+
+Zivilrechtspflege
 
 11. Titel: Rechtshilfe zwischen schweizerischen Gerichten
 Art. 194
@@ -3029,20 +3056,7 @@ Art. 194
 Grundsatz
 
 1 Die Gerichte sind gegenseitig zur Rechtshilfe verpflichtet.
-2 Sie verkehren direkt miteinander44.
-
-43
-44
-
-SR 311.0
-Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über
-folgende Internetseite ermittelt werden: www.elorge.admin.ch
-
-43
-
-272
-
-Zivilrechtspflege
+2 Sie verkehren direkt miteinander48.
 
 Art. 195
 
@@ -3077,7 +3091,8 @@ Ausnahmen
 
 Das Schlichtungsverfahren entfällt:
 
-45
+48
+49
 
 44
 
@@ -3099,21 +3114,32 @@ im Verfahren zur Auflösung der eingetragenen Partnerschaft;
 
 e.
 
-bei folgenden Klagen aus dem SchKG45:
+bei folgenden Klagen aus dem SchKG49:
 1. Aberkennungsklage (Art. 83 Abs. 2 SchKG),
-2. Feststellungsklage (Art. 85a SchKG),
-3. Widerspruchsklage (Art. 106–109 SchKG),
-4. Anschlussklage (Art. 111 SchKG),
-5. Aussonderungs- und Admassierungsklage (Art. 242 SchKG),
-6. Kollokationsklage (Art. 148 und 250 SchKG),
-7. Klage auf Feststellung neuen Vermögens (Art. 265a SchKG),
-8. Klage auf Rückschaffung von Retentionsgegenständen (Art. 284
-SchKG);
+Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über
+folgende Internetseite ermittelt werden: www.elorge.admin.ch
 SR 281.1
 
 Zivilprozessordnung
 
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
 272
+
+Feststellungsklage (Art. 85a SchKG),
+Widerspruchsklage (Art. 106–109 SchKG),
+Anschlussklage (Art. 111 SchKG),
+Aussonderungs- und Admassierungsklage (Art. 242 SchKG),
+Kollokationsklage (Art. 148 und 250 SchKG),
+Klage auf Feststellung neuen Vermögens (Art. 265a SchKG),
+Klage auf Rückschaffung von Retentionsgegenständen (Art. 284
+SchKG);
 
 f.
 
@@ -3152,7 +3178,7 @@ der Aufenthaltsort der beklagten Partei unbekannt ist;
 
 c.
 
-in Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199546.
+in Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199550.
 
 Art. 200
 
@@ -3161,7 +3187,7 @@ Paritätische Schlichtungsbehörden
 1 Bei Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen besteht
 
 die Schlichtungsbehörde aus einer vorsitzenden Person und einer paritätischen Vertretung.
-2 Bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199547 besteht
+2 Bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199551 besteht
 die Schlichtungsbehörde aus einer vorsitzenden Person und einer paritätischen
 Vertretung der Arbeitgeber- und Arbeitnehmerseite und des öffentlichen und privaten Bereichs; die Geschlechter müssen paritätisch vertreten sein.
 
@@ -3176,13 +3202,8 @@ versöhnen. Dient es der Beilegung des Streites, so können in einen Vergleich a
 ausserhalb des Verfahrens liegende Streitfragen zwischen den Parteien einbezogen
 werden.
 
-2 In
-
-den Angelegenheiten nach Artikel 200 ist die Schlichtungsbehörde auch
-Rechtsberatungsstelle.
-
-46
-47
+50
+51
 
 SR 151.1
 SR 151.1
@@ -3192,6 +3213,11 @@ SR 151.1
 272
 
 Zivilrechtspflege
+
+2 In
+
+den Angelegenheiten nach Artikel 200 ist die Schlichtungsbehörde auch
+Rechtsberatungsstelle.
 
 2. Kapitel: Schlichtungsverfahren
 Art. 202
@@ -3240,6 +3266,8 @@ Persönliches Erscheinen
 trauensperson begleiten lassen.
 3 Nicht persönlich erscheinen muss und sich vertreten lassen kann, wer:
 
+46
+
 a.
 
 ausserkantonalen oder ausländischen Wohnsitz hat;
@@ -3248,19 +3276,17 @@ b.
 
 wegen Krankheit, Alter oder anderen wichtigen Gründen verhindert ist;
 
+Zivilprozessordnung
+
 c.
+
+272
 
 in Streitigkeiten nach Artikel 243 als Arbeitgeber beziehungsweise als Versicherer eine angestellte Person oder als Vermieter die Liegenschaftsverwaltung delegiert, sofern diese zum Abschluss eines Vergleichs schriftlich ermächtigt sind.
 
 4 Die Gegenpartei ist über die Vertretung vorgängig zu orientieren.
 
-46
-
-Zivilprozessordnung
-
 Art. 205
-
-272
 
 Vertraulichkeit des Verfahrens
 
@@ -3322,6 +3348,12 @@ Klagebewilligung
 1 Kommt es zu keiner Einigung, so hält die Schlichtungsbehörde dies im Protokoll
 
 fest und erteilt die Klagebewilligung:
+47
+
+272
+
+Zivilrechtspflege
+
 a.
 
 bei der Anfechtung von Miet- und Pachtzinserhöhungen: dem Vermieter
@@ -3336,11 +3368,6 @@ in den übrigen Fällen: der klagenden Partei.
 a.
 
 die Namen und Adressen der Parteien und allfälliger Vertretungen;
-47
-
-272
-
-Zivilrechtspflege
 
 b.
 
@@ -3381,7 +3408,7 @@ Urteilsvorschlag
 
 a.
 
-Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199548;
+Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199552;
 
 b.
 
@@ -3408,14 +3435,20 @@ Wirkungen
 
 kräftigen Entscheids, wenn ihn keine Partei innert 20 Tagen seit der schriftlichen
 Eröffnung ablehnt. Die Ablehnung bedarf keiner Begründung.
+
+52
+
+48
+
+SR 151.1
+
+Zivilprozessordnung
+
+272
+
 2 Nach Eingang der Ablehnung stellt die Schlichtungsbehörde die Klagebewilligung
 
 zu:
-
-48
-
-48
-
 a.
 
 in den Angelegenheiten nach Artikel 210 Absatz 1 Buchstabe b: der ablehnenden Partei;
@@ -3423,12 +3456,6 @@ in den Angelegenheiten nach Artikel 210 Absatz 1 Buchstabe b: der ablehnenden Pa
 b.
 
 in den übrigen Fällen: der klagenden Partei.
-
-SR 151.1
-
-Zivilprozessordnung
-
-272
 
 3 Wird die Klage in den Angelegenheiten nach Artikel 210 Absatz 1 Buchstabe b
 
@@ -3481,16 +3508,15 @@ Verhältnis zum gerichtlichen Verfahren
 1 Die Mediation ist von der Schlichtungsbehörde und vom Gericht unabhängig und
 
 vertraulich.
-2 Die Aussagen der Parteien dürfen im gerichtlichen Verfahren nicht verwendet
-
-werden.
-
 49
 
 272
 
 Zivilrechtspflege
 
+2 Die Aussagen der Parteien dürfen im gerichtlichen Verfahren nicht verwendet
+
+werden.
 Art. 217
 
 Genehmigung einer Vereinbarung
@@ -3533,6 +3559,8 @@ Klage
 
 1 Die Klage enthält:
 
+50
+
 a.
 
 die Bezeichnung der Parteien und allfälliger Vertreterinnen und Vertreter;
@@ -3557,19 +3585,17 @@ f.
 
 das Datum und die Unterschrift.
 
+Zivilprozessordnung
+
+272
+
 2 Mit der Klage sind folgende Beilagen einzureichen:
 
 a.
 
-50
-
 eine Vollmacht bei Vertretung;
 
-Zivilprozessordnung
-
 b.
-
-272
 
 gegebenenfalls die Klagebewilligung oder die Erklärung, dass auf das
 Schlichtungsverfahren verzichtet werde;
@@ -3633,11 +3659,6 @@ Zweiter Schriftenwechsel
 
 Erfordern es die Verhältnisse, so kann das Gericht einen zweiten Schriftenwechsel
 anordnen.
-Art. 226
-
-Instruktionsverhandlung
-
-1 Das Gericht kann jederzeit Instruktionsverhandlungen durchführen.
 
 51
 
@@ -3645,6 +3666,11 @@ Instruktionsverhandlung
 
 Zivilrechtspflege
 
+Art. 226
+
+Instruktionsverhandlung
+
+1 Das Gericht kann jederzeit Instruktionsverhandlungen durchführen.
 2 Die Instruktionsverhandlung dient der freien Erörterung des Streitgegenstandes,
 
 der Ergänzung des Sachverhaltes, dem Versuch einer Einigung und der Vorbereitung der Hauptverhandlung.
@@ -3704,17 +3730,17 @@ vorher vorgebracht werden konnten (unechte Noven).
 2 Hat weder ein zweiter Schriftenwechsel noch eine Instruktionsverhandlung statt-
 
 gefunden, so können neue Tatsachen und Beweismittel zu Beginn der Hauptverhandlung unbeschränkt vorgebracht werden.
-3 Hat das Gericht den Sachverhalt von Amtes wegen abzuklären, so berücksichtigt
-
-es neue Tatsachen und Beweismittel bis zur Urteilsberatung.
 
 52
 
 Zivilprozessordnung
 
-Art. 230
-
 272
+
+3 Hat das Gericht den Sachverhalt von Amtes wegen abzuklären, so berücksichtigt
+
+es neue Tatsachen und Beweismittel bis zur Urteilsberatung.
+Art. 230
 
 Klageänderung
 
@@ -3777,6 +3803,12 @@ b.
 
 die Zusammensetzung des Gerichts;
 
+53
+
+272
+
+Zivilrechtspflege
+
 c.
 
 die Anwesenheit der Parteien und ihrer Vertretungen;
@@ -3788,12 +3820,8 @@ die Rechtsbegehren, Anträge und Prozesserklärungen der Parteien;
 e.
 
 die Verfügungen des Gerichts;
-53
 
-272
 f.
-
-Zivilrechtspflege
 
 die Unterschrift der protokollführenden Person.
 
@@ -3896,7 +3924,7 @@ oder Beschwerde.
 
 3 Vorbehalten bleiben die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni
 
-200549 über die Eröffnung von Entscheiden, die an das Bundesgericht weitergezogen werden können.
+200553 über die Eröffnung von Entscheiden, die an das Bundesgericht weitergezogen werden können.
 Art. 240
 
 Mitteilung und Veröffentlichung des Entscheides
@@ -3933,7 +3961,7 @@ Geltungsbereich
 vereinfachte Verfahren gilt für vermögensrechtliche Streitigkeiten bis zu
 einem Streitwert von 30 000 Franken.
 
-49
+53
 
 SR 173.110
 
@@ -3947,11 +3975,11 @@ Zivilrechtspflege
 
 a.
 
-nach dem Gleichstellungsgesetz vom 24. März 199550;
+nach dem Gleichstellungsgesetz vom 24. März 199554;
 
 b.
 
-wegen Gewalt, Drohung oder Nachstellungen nach Artikel 28b ZGB51;
+wegen Gewalt, Drohung oder Nachstellungen nach Artikel 28b ZGB55;
 
 c.
 
@@ -3962,15 +3990,15 @@ oder die Erstreckung des Miet- oder Pachtverhältnisses betroffen ist;
 d.
 
 zur Durchsetzung des Auskunftsrechts nach dem Bundesgesetz vom 19. Juni
-199252 über den Datenschutz;
+199256 über den Datenschutz;
 
 e.
 
-nach dem Mitwirkungsgesetz vom 17. Dezember 199353;
+nach dem Mitwirkungsgesetz vom 17. Dezember 199357;
 
 f.
 
-aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 199454 über die Krankenversicherung.
+aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 199458 über die Krankenversicherung.
 
 3 Es findet keine Anwendung in Streitigkeiten vor der einzigen kantonalen Instanz
 
@@ -4025,11 +4053,11 @@ Vorladung zur Verhandlung und Stellungnahme
 
 zu und lädt die Parteien zugleich zur Verhandlung vor.
 
-50
-51
-52
-53
 54
+55
+56
+57
+58
 
 56
 
@@ -4107,9 +4135,9 @@ Art. 249
 Zivilgesetzbuch
 
 Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
-a.55 Personenrecht:
+a.59 Personenrecht:
 
-55
+59
 
 Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739;
 BBl 2006 7221; AS 2011 725; BBl 2006 7001).
@@ -4125,9 +4153,9 @@ Zivilrechtspflege
 3.
 4.
 
-56
-57
-58
+60
+61
+62
 
 58
 
@@ -4139,7 +4167,7 @@ Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB);
 
 b.
 
-…56
+…60
 
 c.
 
@@ -4168,9 +4196,9 @@ Ersitzung (Art. 662 ZGB),
 (Art. 766 ZGB),
 8. Massnahmen zu Gunsten des Pfandgläubigers zur Sicherung des
 Grundpfands (Art. 808 Abs. 1 und 2 sowie Art. 809–811 ZGB),
-9.57 Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3
+9.61 Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3
 ZGB),
-10.58Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
+10.62Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
 11. Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Streitfall (Art. 960 Abs. 1 Ziff. 1, 961 Abs. 1 Ziff. 1 und 966
 Abs. 2 ZGB).
 
@@ -4191,20 +4219,20 @@ Obligationenrecht
 
 Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 
-59
-60
+63
+64
 
 a.
 
 Allgemeiner Teil:
 1. gerichtliche Hinterlegung einer erloschenen Vollmacht (Art. 36 Abs. 1
-OR59),
+OR63),
 2. Ansetzung einer angemessenen Frist zur Sicherstellung (Art. 83 Abs. 2
 OR),
 3. Hinterlegung und Verkauf der geschuldeten Sache bei Gläubigerverzug
 (Art. 92 Abs. 2 und 93 Abs. 2 OR),
 4. Ermächtigung zur Ersatzvornahme (Art. 98 OR),
-5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 160 OR),
+5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 164 OR),
 6. Hinterlegung eines streitigen Betrages (Art. 168 Abs. 1 OR);
 
 b.
@@ -4307,7 +4335,7 @@ Zivilprozessordnung
 b.
 
 Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 Abs. 3
-SchKG61) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181
+SchKG65) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181
 SchKG);
 
 c.
@@ -4377,7 +4405,7 @@ Entscheid
 
 grund der Akten entscheiden, sofern das Gesetz nichts anderes bestimmt.
 
-61
+65
 
 SR 281.1
 
@@ -4580,23 +4608,23 @@ Vorbehalt
 
 Vorbehalten bleiben die Bestimmungen:
 
-62
-63
-64
+66
+67
+68
 
 64
 
 a.
 
-des SchKG62 über sichernde Massnahmen bei der Vollstreckung von Geldforderungen;
+des SchKG66 über sichernde Massnahmen bei der Vollstreckung von Geldforderungen;
 
 b.
 
-des ZGB63 über die erbrechtlichen Sicherungsmassregeln;
+des ZGB67 über die erbrechtlichen Sicherungsmassregeln;
 
 c.
 
-des Patentgesetzes vom 25. Juni 195464 über die Klage auf Lizenzerteilung.
+des Patentgesetzes vom 25. Juni 195468 über die Klage auf Lizenzerteilung.
 
 SR 281.1
 SR 210
@@ -4610,8 +4638,8 @@ Zivilprozessordnung
 Art. 270
 1 Wer Grund zur Annahme hat, dass gegen ihn ohne vorgängige Anhörung die
 
-Anordnung einer superprovisorischen Massnahme, eines Arrests nach den Artikeln 271–281 SchKG65 oder einer anderen Massnahme beantragt wird, kann seinen
-Standpunkt vorsorglich in einer Schutzschrift darlegen.66
+Anordnung einer superprovisorischen Massnahme, eines Arrests nach den Artikeln 271–281 SchKG69 oder einer anderen Massnahme beantragt wird, kann seinen
+Standpunkt vorsorglich in einer Schutzschrift darlegen.70
 2 Die Schutzschrift wird der Gegenpartei nur mitgeteilt, wenn diese das entspre-
 
 chende Verfahren einleitet.
@@ -4626,13 +4654,13 @@ Geltungsbereich
 Das summarische Verfahren ist unter Vorbehalt der Artikel 272 und 273 anwendbar
 für Massnahmen zum Schutz der ehelichen Gemeinschaft, insbesondere für:
 
-65
-66
-67
+69
+70
+71
 
 a.
 
-die Massnahmen nach den Artikeln 172–179 ZGB67;
+die Massnahmen nach den Artikeln 172–179 ZGB71;
 
 b.
 
@@ -4801,9 +4829,9 @@ Fehlende Einigung über die Teilung der Austrittsleistungen
 
 1 Kommt keine Vereinbarung zustande, stehen jedoch die massgeblichen Austritts-
 
-leistungen fest, so entscheidet das Gericht nach den Vorschriften des ZGB68 über
+leistungen fest, so entscheidet das Gericht nach den Vorschriften des ZGB72 über
 das Teilungsverhältnis (Art. 122 und 123 ZGB in Verbindung mit den Art. 22 und
-68
+72
 
 SR 210
 
@@ -4813,7 +4841,7 @@ SR 210
 
 Zivilrechtspflege
 
-22a des Freizügigkeitsgesetzes vom 17. Dez. 199369), legt den zu überweisenden
+22a des Freizügigkeitsgesetzes vom 17. Dez. 199373), legt den zu überweisenden
 Betrag fest und holt bei den beteiligten Einrichtungen der beruflichen Vorsorge
 unter Ansetzung einer Frist die Bestätigung über die Durchführbarkeit der in Aussicht genommenen Regelung ein.
 2 Artikel 280 Absatz 2 gilt sinngemäss.
@@ -4874,7 +4902,7 @@ Einheit des Entscheids
 
 rates Verfahren verwiesen werden.
 
-69
+73
 
 68
 
@@ -4891,7 +4919,7 @@ Art. 284
 1 Die
 
 Voraussetzungen und die sachliche Zuständigkeit für eine Änderung des
-Entscheids richten sich nach den Artikeln 129 und 134 ZGB70.
+Entscheids richten sich nach den Artikeln 129 und 134 ZGB74.
 
 2 Nicht streitige Änderungen können die Parteien in einfacher Schriftlichkeit verein-
 
@@ -4944,17 +4972,17 @@ dungsfolgen beurteilt, über die sie sich nicht einig sind.
 len.
 3 Im Übrigen gilt Artikel 285 sinngemäss.
 
-Art. 28771
+Art. 28775
 
 Anhörung der Parteien
 
 Ist die Eingabe vollständig, so lädt das Gericht die Parteien zur Anhörung vor. Diese
-richtet sich nach den Bestimmungen des ZGB72.
+richtet sich nach den Bestimmungen des ZGB76.
 
-70
-71
+74
+75
 
-72
+76
 
 SR 210
 Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren
@@ -4977,11 +5005,11 @@ Fortsetzung des Verfahrens und Entscheid
 so spricht das Gericht die Scheidung aus und genehmigt die Vereinbarung.
 2 Sind Scheidungsfolgen streitig geblieben, so wird das Verfahren in Bezug auf
 
-diese kontradiktorisch fortgesetzt.73 Das Gericht kann die Parteirollen verteilen.
+diese kontradiktorisch fortgesetzt.77 Das Gericht kann die Parteirollen verteilen.
 3 Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht
 
 erfüllt, so weist das Gericht das gemeinsame Scheidungsbegehren ab und setzt
-gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.74
+gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.78
 Das Verfahren bleibt während dieser Frist rechtshängig und allfällige vorsorgliche
 Massnahmen gelten weiter.
 Art. 289
@@ -5006,7 +5034,7 @@ Vertreterinnen und Vertreter;
 b.
 
 das Rechtsbegehren, die Ehe sei zu scheiden sowie die Bezeichnung des
-Scheidungsgrunds (Art. 114 oder 115 ZGB75);
+Scheidungsgrunds (Art. 114 oder 115 ZGB79);
 
 c.
 
@@ -5031,11 +5059,11 @@ Einigungsverhandlung
 1 Das Gericht lädt die Ehegatten zu einer Verhandlung vor und klärt ab, ob der
 
 Scheidungsgrund gegeben ist.
-73
+77
 
-74
+78
 
-75
+79
 
 70
 
@@ -5154,10 +5182,10 @@ a.
 
 die Eltern bezüglich der Zuteilung der elterlichen Obhut oder Sorge oder bezüglich wichtiger Fragen des persönlichen Verkehrs unterschiedliche Anträge stellen;
 
-b.76 die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
+b.80 die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
 c.
 
-76
+80
 
 72
 
@@ -5221,15 +5249,15 @@ Geltungsbereich
 
 a.
 
-Entscheide nach dem Haager Übereinkommen vom 25. Oktober 198077 über
+Entscheide nach dem Haager Übereinkommen vom 25. Oktober 198081 über
 die zivilrechtlichen Aspekte internationaler Kindesentführung und nach dem
-Europäischen Übereinkommen vom 20. Mai 198078 über die Anerkennung
+Europäischen Übereinkommen vom 20. Mai 198082 über die Anerkennung
 und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und
 die Wiederherstellung des Sorgerechts;
 
 b.
 
-die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB79);
+die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB83);
 
 c.
 
@@ -5237,14 +5265,14 @@ die Anweisung an die Schuldner und die Sicherstellung des Kinderunterhalts
 ausserhalb eines Prozesses über die Unterhaltspflicht der Eltern (Art. 291
 und 292 ZGB).
 
-2 Die Bestimmungen des Bundesgesetzes vom 21. Dezember 200780 über internatio-
+2 Die Bestimmungen des Bundesgesetzes vom 21. Dezember 200784 über internatio-
 
 nale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern
 und Erwachsenen sind vorbehalten.
-77
-78
-79
-80
+81
+82
+83
+84
 
 SR 0.211.230.02
 SR 0.211.230.01
@@ -5295,14 +5323,14 @@ Geltungsbereich
 
 Das summarische Verfahren ist anwendbar für:
 
-81
+85
 
 74
 
 a.
 
 die Festsetzung von Geldbeiträgen an den Unterhalt und Anweisung an die
-Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 200481, PartG);
+Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 200485, PartG);
 
 b.
 
@@ -5382,7 +5410,7 @@ Ausnahmen
 
 Die Berufung ist unzulässig:
 
-82
+86
 
 a.
 
@@ -5390,7 +5418,7 @@ gegen Entscheide des Vollstreckungsgerichts;
 
 b.
 
-in den folgenden Angelegenheiten des SchKG82:
+in den folgenden Angelegenheiten des SchKG86:
 1. Aufhebung des Rechtsstillstandes (Art. 57d SchKG),
 2. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 SchKG),
 3. Rechtsöffnung (Art. 80–84 SchKG),
@@ -5409,8 +5437,8 @@ Zivilrechtspflege
 Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
 Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 185
 SchKG),
-6.83 Arrest (Art. 272 und 278 SchKG),
-7.84 Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder
+6.87 Arrest (Art. 272 und 278 SchKG),
+7.88 Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder
 des Nachlassgerichts fallen.
 Art. 310
 
@@ -5455,8 +5483,8 @@ Anschlussberufung
 1 Die Gegenpartei kann in der Berufungsantwort Anschlussberufung erheben.
 2 Die Anschlussberufung fällt dahin, wenn:
 
-83
-84
+87
+88
 
 76
 
@@ -5712,18 +5740,18 @@ dung.
 
 Zivilrechtspflege
 
-Art. 327a85
+Art. 327a89
 
 Vollstreckbarerklärung nach Lugano-Übereinkommen
 
 1 Richtet sich die Beschwerde gegen einen Entscheid des Vollstreckungsgerichts
 
-nach den Artikeln 38–52 des Übereinkommens vom 30. Oktober 200786 über die
+nach den Artikeln 38–52 des Übereinkommens vom 30. Oktober 200790 über die
 gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen), so prüft die
 Rechtsmittelinstanz die im Lugano-Übereinkommen vorgesehenen Verweigerungsgründe mit voller Kognition.
 2 Die Beschwerde hat aufschiebende Wirkung. Sichernde Massnahmen, insbeson-
 
-dere der Arrest nach Artikel 271 Absatz 1 Ziffer 6 SchKG87, sind vorbehalten.
+dere der Arrest nach Artikel 271 Absatz 1 Ziffer 6 SchKG91, sind vorbehalten.
 3 Die Frist für die Beschwerde gegen die Vollstreckbarerklärung richtet sich nach
 
 Artikel 43 Absatz 5 des Lugano-Übereinkommens.
@@ -5753,12 +5781,12 @@ der gerichtliche Vergleich unwirksam ist.
 
 2 Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom
 
-4. November 195088 (EMRK) kann verlangt werden, wenn:
+4. November 195092 (EMRK) kann verlangt werden, wenn:
 
-85
-86
-87
-88
+89
+90
+91
+92
 
 80
 
@@ -5855,11 +5883,11 @@ Geltungsbereich
 1 Die Entscheide werden nach den Bestimmungen dieses Kapitels vollstreckt.
 2 Lautet der Entscheid auf eine Geldzahlung oder eine Sicherheitsleistung, so wird er
 
-nach den Bestimmungen des SchKG89 vollstreckt.
+nach den Bestimmungen des SchKG93 vollstreckt.
 3 Die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Ent-
 
 scheide richten sich nach diesem Kapitel, soweit weder ein Staatsvertrag noch das
-IPRG90 etwas anderes bestimmen.
+IPRG94 etwas anderes bestimmen.
 Art. 336
 
 Vollstreckbarkeit
@@ -5908,8 +5936,8 @@ Zuständigkeit und Verfahren
 
 Einstellung der Vollstreckung ist das Gericht:
 a.
-89
-90
+93
+94
 
 82
 
@@ -5931,7 +5959,7 @@ am Ort, wo der zu vollstreckende Entscheid gefällt worden ist.
 
 2 Das Gericht entscheidet im summarischen Verfahren.
 
-Art. 34091
+Art. 34095
 
 Sichernde Massnahmen
 
@@ -5967,7 +5995,7 @@ Verpflichtung zu einem Tun, Unterlassen oder Dulden
 den, so kann das Vollstreckungsgericht anordnen:
 a.
 
-eine Strafdrohung nach Artikel 292 StGB92;
+eine Strafdrohung nach Artikel 292 StGB96;
 
 b.
 
@@ -5989,8 +6017,8 @@ eine Ersatzvornahme.
 
 und die notwendigen Durchsuchungen zu dulden.
 
-91
-92
+95
+96
 
 Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
 des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
@@ -6076,7 +6104,7 @@ Ausnahmen
 Nicht direkt vollstreckbar sind Urkunden über Leistungen:
 a.
 
-nach dem Gleichstellungsgesetz vom 24. März 199593;
+nach dem Gleichstellungsgesetz vom 24. März 199597;
 
 b.
 
@@ -6084,12 +6112,12 @@ aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlich
 
 c.
 
-nach dem Mitwirkungsgesetz vom 17. Dezember 199394;
+nach dem Mitwirkungsgesetz vom 17. Dezember 199398;
 
 d.
 
 aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom
-6. Oktober 198995;
+6. Oktober 198999;
 
 e.
 
@@ -6099,7 +6127,7 @@ Art. 349
 
 Urkunde über eine Geldleistung
 
-Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG96.
+Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG100.
 Art. 350
 
 Urkunde über eine andere Leistung
@@ -6129,10 +6157,10 @@ Gerichtliche Beurteilung
 Die gerichtliche Beurteilung der geschuldeten Leistung bleibt in jedem Fall vorbehalten. Insbesondere kann die verpflichtete Partei jederzeit auf Feststellung klagen,
 dass der Anspruch nicht oder nicht mehr besteht oder gestundet ist.
 
-93
-94
-95
-96
+97
+98
+99
+100
 
 SR 151.1
 SR 822.14
@@ -6153,7 +6181,7 @@ Geltungsbereich
 
 1 Die Bestimmungen dieses Teils gelten für Verfahren vor Schiedsgerichten mit Sitz
 
-in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG97
+in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG101
 anwendbar sind.
 2 Die Parteien können die Geltung dieses Teils durch eine ausdrückliche Erklärung
 
@@ -6202,7 +6230,7 @@ die Entgegennahme des Schiedsspruchs zur Hinterlegung und die Bescheinigung der 
 
 ist als einzige Instanz zuständig für:
 a.
-97
+101
 
 86
 
@@ -6795,7 +6823,8 @@ Beschwerde an das Bundesgericht
 2 Für
 
 das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom
-17. Juni 200598, soweit dieses Kapitel nichts anderes bestimmt.
+17. Juni 2005102, soweit dieses Kapitel nichts anderes bestimmt.
+
 Art. 390
 
 Beschwerde an das kantonale Gericht
@@ -6831,7 +6860,7 @@ Beschwerdegründe
 
 Ein Schiedsspruch kann nur angefochten werden, wenn:
 
-98
+102
 
 a.
 
@@ -6925,7 +6954,7 @@ Zivilprozessordnung
 
 272
 
-2 Die Revision wegen Verletzung der EMRK99 kann verlangt werden, wenn:
+2 Die Revision wegen Verletzung der EMRK103 kann verlangt werden, wenn:
 
 a.
 
@@ -6978,16 +7007,17 @@ Formulare für die Parteieingaben sind so zu gestalten, dass sie auch von einer 
 
 für Justiz übertragen.
 
-99
+103
 
 SR 0.101
 
 97
 
 272
-Art. 401
 
 Zivilrechtspflege
+
+Art. 401
 
 Pilotprojekte
 
@@ -7010,6 +7040,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in
 Anhang 2 geregelt.
 
 3. Titel: Übergangsbestimmungen
+1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008104
 Art. 404
 
 Weitergelten des bisherigen Rechts
@@ -7036,7 +7067,19 @@ Gerichtsstandsvereinbarung
 
 Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach dem Recht, das
 zur Zeit ihres Abschlusses gegolten hat.
+
+104
+
+98
+
+Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
+Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+
+Zivilprozessordnung
+
 Art. 407
+
+272
 
 Schiedsgerichtsbarkeit
 
@@ -7047,12 +7090,6 @@ geschlossen wurden, beurteilt sich nach dem für sie günstigeren Recht.
 
 das bisherige Recht. Die Parteien können jedoch die Anwendung des neuen Rechts
 vereinbaren.
-98
-
-Zivilprozessordnung
-
-272
-
 3 Für die Rechtsmittel gilt das Recht, das bei der Eröffnung des Schiedsspruches in
 
 Kraft ist.
@@ -7060,16 +7097,25 @@ Kraft ist.
 
 Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das bisherige Recht.
 
+2. Kapitel:105
+Übergangsbestimmung zur Änderung vom 28. September 2012
+Art. 407a
+In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses
+Gesetzes rechtshängig sind, gilt für Verfahrenshandlungen ab dem Zeitpunkt des
+Inkrafttretens das neue Recht.
+
 4. Titel: Referendum und Inkrafttreten
 Art. 408
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttreten: 1. Januar 2011100
+Datum des Inkrafttreten: 1. Januar 2011106
 
-100
+105
 
-BRB vom 31. März 2010
+Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
+Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+106 BRB vom 31. März 2010
 
 99
 
@@ -7082,17 +7128,17 @@ Anhang 1
 
 Aufhebung und Änderung bisherigen Rechts
 I. Aufhebung bisherigen Rechts
-Das Gerichtsstandsgesetz vom 24. März 2000101 wird aufgehoben.
+Das Gerichtsstandsgesetz vom 24. März 2000107 wird aufgehoben.
 
 II. Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…102
+…108
 
-101
+107
 
 [AS 2000 2355, 2004 2617 Anhang Ziff. 3, 2005 5685 Anhang Ziff. 14, 2006 5379
 Anhang Ziff. II 2]
-102 Die Änderungen können unter AS 2010 1739 konsultiert werden.
+108 Die Änderungen können unter AS 2010 1739 konsultiert werden.
 
 100
 
@@ -7106,7 +7152,7 @@ Anhang 2
 Koordinationsbestimmungen
 1. Koordination der Zivilprozessordnung mit dem neuen
 Kernenergiehaftpflichtgesetz
-Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008103
+Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008109
 (neues KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in
 Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei
 gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:
@@ -7116,7 +7162,7 @@ Art. 5 Abs. 1 Bst. e
 zuständig ist für:
 e.
 
-Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008104;
+Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008110;
 
 Art. 38a
 
@@ -7133,13 +7179,13 @@ des Kantons zuständig, der die engste Verbindung zum Ereignis aufweist und am
 meisten von seinen Auswirkungen betroffen ist.
 
 2. Koordination von Ziffer 19 des Anhangs 1 mit dem neuen KHG
-Unabhängig davon, ob das neue KHG105 oder die ZPO zuerst in Kraft tritt, wird mit
+Unabhängig davon, ob das neue KHG111 oder die ZPO zuerst in Kraft tritt, wird mit
 Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird
 gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.
 
-103
-104
-105
+109
+110
+111
 
 SR 732.44; BBl 2008 5341
 SR 732.44; BBl 2008 5341
@@ -7153,12 +7199,12 @@ Zivilrechtspflege
 
 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB
 (Erwachsenenschutz, Personenrecht und Kindesrecht)
-Unabhängig davon, ob die Änderung vom 19. Dezember 2008106 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt,
+Unabhängig davon, ob die Änderung vom 19. Dezember 2008112 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt,
 wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:
-…107
+…113
 
-106
-107
+112
+113
 
 102
 
@@ -7239,7 +7285,7 @@ Adhäsionsklage ................................................................
 
 8. Abschnitt: Handelsrecht
 Gesellschaftsrecht ........................................................................ Art. 40
-Stimmrechtssuspendierungsklagen .............................................. Art. 41
+Aufgehoben .................................................................................. Art. 41
 Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen .............................................................................. Art. 42
 Kraftloserklärung von Wertpapieren und Versicherungspolicen; Zahlungsverbot .............................................................. Art. 43
 Anleihensobligationen ................................................................. Art. 44
@@ -7912,10 +7958,16 @@ Zivilprozessordnung
 272
 
 3. Titel: Übergangsbestimmungen
+1. Kapitel: Übergangsbestimmungen vom
+19. Dezember 2008
 Weitergelten des bisherigen Rechts............................................Art. 404
 Rechtsmittel ................................................................................Art. 405
 Gerichtsstandsvereinbarung .......................................................Art. 406
 Schiedsgerichtsbarkeit ................................................................Art. 407
+
+2. Kapitel: Übergangsbestimmung zur Änderung vom
+28. September 2012
+..................................................................................................Art. 407a
 
 4. Titel: Referendum und Inkrafttreten
 ....................................................................................................Art. 408
