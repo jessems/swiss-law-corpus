@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20120301-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 1° marzo 2012)
+del 9 dicembre 1997 (Stato 1° maggio 2013)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -39,7 +39,8 @@ RS 784.101.1
 3
 RS 784.104
 4
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 989).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 989).
 
 1
 
@@ -68,7 +69,7 @@ Prescrizioni tecniche e amministrative relative alla qualità del servizio unive
 
 3.
 
-Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (11a edizione)
+Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (12a edizione)
 
 4.
 
@@ -96,9 +97,9 @@ chiamante (2a edizione)
 
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né
 nella RS. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne
-o consultabile all’indirizzo www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi
-d’esecuzione > Telecomunicazione. (vedi RU 2001 3130, 2002 2673 4226, 2003 3246
-4769, 2005 673 2327 5033, 2007 989, 2009 715 5831 e 2012 369).
+o consultabile all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi legali >
+Prassi d’esecuzione > Telecomunicazione. (vedi RU 2001 3130, 2002 2673 4226, 2003
+3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369 e 2013 1095).
 
 Servizi di telecomunicazione e elementi d’indirizzo
 
@@ -140,7 +141,7 @@ comunicazione (6a edizione)
 8.
 
 Prescrizioni tecniche e amministrative relative alla ripartizione dei numeri
-E.164 (13a edizione)
+E.164 (14a edizione)
 
 9.
 
@@ -156,7 +157,7 @@ di nomi di dominio di secondo livello che dipendono dal dominio «.ch» (6a
 edizione)
 14. Prescrizioni tecniche e amministrative relative alla ripartizione del piano di
 numerazione Telex F.69 (2a edizione)
-15. Prescrizioni tecniche e amministrative relative all’utilizzazione degli elementi d’indirizzo senza attribuzione formale (1a edizione)
+15. Prescrizioni tecniche e amministrative relative all’utilizzazione degli elementi d’indirizzo senza attribuzione formale (2a edizione)
 
 6
 
@@ -164,12 +165,12 @@ numerazione Telex F.69 (2a edizione)
 8
 9
 
-Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
-non è pubblicato né nella RU né nella RS. È ottenibile presso l’UFCOM, rue de l’Avenir
-44, casella postale, 2501 Bienne o consultabile all’indirizzo www.ufcom.admin.ch >
-L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione. (vedi RU 1999 600
-2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368
-3246, 2004 1031, 2005 673 4625 5033, 2006 4907, 2007 989, 2009 5831).
+Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né
+nella RS. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne
+o consultabile all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi legali >
+Prassi d’esecuzione > Telecomunicazione. (vedi RU 1999 600 2470 3589, 2000 1056
+2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368 3246, 2004 1031, 2005
+673 4625 5033, 2006 4907, 2007 989, 2009 5831 e 2013 1095).
 Approvato dalla Commissione federale delle comunicazioni il 29 ott. 2009.
 Approvato dalla Commissione federale delle comunicazioni il 28 feb. 2007.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
