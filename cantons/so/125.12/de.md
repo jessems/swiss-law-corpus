@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4073/show_as_json"
+version: "2013-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4166/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.01.2013)
+Vom 13.03.1977 (Stand 01.05.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -507,7 +507,7 @@ beschliesst:
 
 - a) Entschädigungen für Enteignungen und öffentlich-rechtliche Eigentumsbeschränkungen;
 - b) Beiträge und Gebühren der Grundeigentümer an öffentliche Anlagen;
-- c) Beschwerden betreffend öffentliche Beschaffungen; diese Urteile sind endgültig;
+- c)\* …
 - d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^12];
 - e) weitere durch Gesetz oder Beschluss des Kantonsrates bezeichnete Gegenstände.
 
@@ -1084,6 +1084,10 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 
 <sup>2</sup> Beschwerdeverfahren, die bei Inkrafttreten dieses Gesetzes beim Regierungsrat hängig sind, werden an das Verwaltungsgericht zur Weiterbehandlung überwiesen, wenn nach neuem Recht der Regierungsrat nicht mehr zuständig und die Beschwerde ans Verwaltungsgericht nicht ausgeschlossen ist.
 
+###### § 122<sup>quater</sup>\* 6<sup>quater</sup>. Übergangsbestimmung zur Gesetzesänderung vom 12. Dezember 2012 (Anpassungen bei den Spezialverwaltungsgerichten [Steuergericht und Schätzungskommission])
+
+<sup>1</sup> Beschwerden betreffend öffentliche Beschaffungen, die bei Inkrafttreten dieses Gesetzes bei der Kantonalen Schätzungskommission hängig sind, werden an das Verwaltungsgericht zur Weiterbehandlung überwiesen.
+
 ###### § 123 7. Anstände
 
 <sup>1</sup> Das Obergericht hat allfällige Anstände über die Anwendung des alten oder neuen Rechts zu entscheiden.
@@ -1348,6 +1352,8 @@ GS 87, 195
 | 22.03.2011 | 01.09.2011 | § 60<sup>quater</sup> Abs. 1, g) | eingefügt | GS 9, 2011 |
 | 24.08.2011 | 01.01.2012 | § 30 Abs. 1, f) | eingefügt | GS 2011, 19 |
 | 25.01.2012 | 01.01.2013 | § 92 Abs. 1, f) | geändert | GS 2012, 8 |
+| 12.12.2012 | 01.05.2013 | § 59 Abs. 1, c) | aufgehoben | GS 2012, 84 |
+| 12.12.2012 | 01.05.2013 | § 122<sup>quater</sup> | eingefügt | GS 2012, 84 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1463,6 +1469,7 @@ GS 87, 195
 | § 56 Abs. 2 | 05.04.1981 | 01.01.1982 | aufgehoben | - |
 | § 57 | 24.09.1989 | 01.01.1990 | totalrevidiert | - |
 | § 59 Abs. 1 | 04.05.1997 | 01.07.1997 | geändert | - |
+| § 59 Abs. 1, c) | 12.12.2012 | 01.05.2013 | aufgehoben | GS 2012, 84 |
 | Titel 3.16. | 23.06.2004 | 01.08.2005 | aufgehoben | - |
 | § 59<sup>bis</sup> | 23.06.2004 | 01.08.2005 | totalrevidiert | - |
 | § 59<sup>ter</sup> | 23.06.2004 | 01.08.2005 | aufgehoben | - |
@@ -1591,6 +1598,7 @@ GS 87, 195
 | § 122 Abs. 3 | 05.11.2003 | 01.08.2005 | eingefügt | - |
 | § 122<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 122<sup>ter</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
+| § 122<sup>quater</sup> | 12.12.2012 | 01.05.2013 | eingefügt | GS 2012, 84 |
 
 [^1]: Aufgehoben. Es gilt die KV vom 8. Juni 1986.
 [^2]: SR 272.
