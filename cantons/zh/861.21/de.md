@@ -3,18 +3,18 @@ jurisdiction: "ZH"
 number: "861.21"
 title: "Verordnung über die Subventionen der Gebäudeversicherungsanstalt an den Brandschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/120492/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/120497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21811"
 format: "pdf"
 ---
 
-V – Subventionen der Gebäudeversicherungsanstalt
+VSGB
 
 861.21
 
 Verordnung
-über die Subventionen der Gebäudeversicherungsanstalt an den Brandschutz5
+über die Subventionen der Gebäudeversicherungsanstalt an den Brandschutz (VSGB)12
 (vom 18. September 1991)1
 Der Regierungsrat,
 gestützt auf §§ 13 und 31 des Gesetzes über die Feuerpolizei und das
@@ -30,30 +30,28 @@ versichert ist.
 § 2. 1 Subventionsberechtigt sind insbesondere die Errichtung Subventionsvon Brandmauern, Brandunterteilungen und Fluchtwegen sowie der berechtigung
 und -ansätze
 Einbau von Brandmelde- und automatischen Löschanlagen.
-2 Die Subventionen betragen bei Brandmeldeanlagen 20%, bei
-baulichen Verbesserungen und automatischen Löschanlagen 30% der
-Erstellungskosten. Sie können in besonderen Fällen um 10% erhöht
-werden, namentlich wenn die Verbesserung den Eigentümer unverhältnismässig belastet.
+2 Die Subventionen betragen 40% der Erstellungskosten.12
 3 Die Gebäudeversicherungsanstalt setzt die weiteren Bedingungen der Subventionsleistung fest.5
 § 3. Die Gebäudeversicherungsanstalt trägt die Kosten für die Ausbildung,
 Ausbildung der Gemeindefeuerpolizei und die Brandschutzaufklä- Aufklärung
 rung, soweit sie dabei mitwirkt. Sie kann die Ausbildung im Brandschutz allgemein unterstützen.
 
-1. 1. 12 - 75
+II. Subventionen an die Brandbekämpfung5
+1. Feuerwehrwesen
+§ 4.11 1 Die Gebäudeversicherungsanstalt gewährt den Gemein- Subventionsden an die anrechenbaren Kosten Subventionen von 50% für Anschaf- empfänger
+und -ansätze
+fungen und von 10% für Bauten.
+
+a. Gemeinden
+
+1. 4. 13 - 80
 
 1
 
 861.21
 
-V – Subventionen der Gebäudeversicherungsanstalt
+VSGB
 
-II. Subventionen an die Brandbekämpfung5
-1. Feuerwehrwesen
-Subventionsempfänger
-und -ansätze
-a. Gemeinden
-
-§ 4.11 1 Die Gebäudeversicherungsanstalt gewährt den Gemeinden an die anrechenbaren Kosten Subventionen von 50% für Anschaffungen und von 10% für Bauten.
 2 Die Gebäudeversicherungsanstalt setzt die weiteren Bedingungen der Subventionsleistung fest.
 
 b. Betriebsfeuerwehren,
@@ -84,15 +82,14 @@ besorgt.
 3 Der Unterhalt der Hydranten erfolgt durch die Gemeinden.
 4 Auf Antrag der Hydranteneigentümer kann die Kontrollwartung
 oder der Unterhalt an Dritte übertragen werden.
+§ 10.10
+§§ 11–13.8
 
 2
 
-V – Subventionen der Gebäudeversicherungsanstalt
+VSGB
 
 861.21
-
-§ 10.10
-§§ 11–13.8
 
 III. Gemeinsame Bestimmungen
 § 14.5 Das Verfahren zur Ausrichtung von Subventionen richtet Gesuchstellung
@@ -123,13 +120,13 @@ Kosten
 § 20 a.4 Im Übrigen sind die Verfahrensbestimmungen des Staats- Verweisung
 beitragsgesetzes vom 1. April 19902 sinngemäss anwendbar.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 3
 
 861.21
 
-V – Subventionen der Gebäudeversicherungsanstalt
+VSGB
 
 IV. Schlussbestimmung
 Inkrafttreten
@@ -160,6 +157,8 @@ seit 1. Juni 2009.
 Kraft seit 1. Juni 2009.
 11 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 907; ABl 2011, 2886). In
 Kraft seit 1. Januar 2012.
+12 Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 147; ABl 2013-02-08). In
+Kraft seit 1. Mai 2013.
 2
 
 4
