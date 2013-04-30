@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130401-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. April 2013)
+vom 26. Oktober 2011 (Stand am 1. Mai 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -7964,6 +7964,7 @@ Futtermittel und Ölsaaten
 Tarifnummer
 
 0505.9011
+0505.9011
 0511.9919
 0713.1011
 0713.1092
@@ -8004,7 +8005,6 @@ Tarifnummer
 1008.3031
 1008.4031
 1008.5031
-1008.6020
 19
 
 58
@@ -8015,6 +8015,7 @@ brutto
 (CHF)
 [1]
 
+4.70
 4.70
 3.70
 0.00
@@ -8042,8 +8043,8 @@ brutto
 3.00
 28.35
 51.50
-0.00
-0.00
+0.70 *
+0.45 *
 45.90
 43.00
 3.00
@@ -8056,8 +8057,8 @@ brutto
 3.00
 3.00
 3.00
-28.35
 
+0508.0091
 0508.0091
 0708.9010
 0713.1012
@@ -8099,7 +8100,6 @@ brutto
 1008.3039
 1008.4039
 1008.5039
-1008.6041
 
 Zollansatz Tarifnummer
 je 100 kg
@@ -8107,6 +8107,7 @@ brutto
 (CHF)
 [1]
 
+4.70
 4.70
 0.00
 0.00
@@ -8138,7 +8139,7 @@ brutto
 42.00
 3.00
 0.85
-3.00
+2.00 *
 0.00
 3.35
 3.00
@@ -8148,8 +8149,8 @@ brutto
 3.00
 0.00
 0.00
-3.00
 
+0511.9110
 0511.9110
 0709.9991
 0713.1013
@@ -8191,7 +8192,6 @@ brutto
 1008.3040
 1008.4040
 1008.5040
-1008.6049
 
 Zollansatz Tarifnummer
 je 100 kg
@@ -8200,7 +8200,8 @@ brutto
 [1]
 
 0.00
-3.00
+0.00
+2.00 *
 1.25
 0.00
 0.00
@@ -8224,13 +8225,13 @@ brutto
 3.35
 40.00
 0.00
-0.00
-0.00
+1.00 *
+1.50 *
 3.00
 0.95
 0.00
-0.75
-0.30
+0.50 *
+0.20 *
 0.95
 3.00
 0.00
@@ -8240,8 +8241,8 @@ brutto
 0.10
 0.00
 0.00
-0.00
 
+0511.9911
 0511.9911
 0712.9070
 0713.1091
@@ -8283,7 +8284,6 @@ brutto
 1008.4010
 1008.5010
 1008.6010
-1008.6050
 
 Zollansatz
 je 100 kg
@@ -8292,7 +8292,8 @@ brutto
 [1]
 
 3.70
-3.00
+3.70
+2.00 *
 0.00
 0.35
 0.00
@@ -8316,9 +8317,9 @@ brutto
 3.00
 28.35
 55.00
-0.00
-0.00
-0.00
+0.10 *
+0.10 *
+3.00 *
 0.00
 0.00
 45.90
@@ -8332,10 +8333,9 @@ brutto
 0.95
 0.95
 57.00
-0.00
 
-Fassung gemäss Ziff. I der V des BLW vom 18. März 2013, in Kraft seit 1. April 2013
-(AS 2013 903).
+Fassung gemäss Ziff. I der V des BLW vom 22. April 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1213).
 
 916.01
 
@@ -8343,6 +8343,7 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
+1008.6020
 1008.9010
 1101.0051
 1102.9045
@@ -8396,7 +8397,6 @@ Tarifnummer
 1207.9923
 1207.9981
 1207.9986
-1209.1010
 
 Zollansatz Tarifnummer
 je 100 kg
@@ -8404,9 +8404,10 @@ brutto
 (CHF)
 [1]
 
+28.35
 0.95
-4.00 *
-4.00 *
+4.00
+6.00 *
 4.85
 4.85
 10.35
@@ -8457,8 +8458,8 @@ brutto
 50.05
 10.70
 0.10
-2.70
 
+1008.6041
 1008.9035
 1101.0059
 1102.9046
@@ -8512,7 +8513,6 @@ brutto
 1207.9924
 1207.9983
 1207.9987
-1209.2911
 
 Zollansatz Tarifnummer
 je 100 kg
@@ -8521,18 +8521,19 @@ brutto
 [1]
 
 3.00
-1.00 *
-2.00 *
+3.00
+1.00
 4.00 *
-8.00
+4.00
+7.00 *
 7.70
-6.00 *
-5.00 *
+6.00
+7.00 *
 10.70
-8.00
+11.00 *
 10.70
-3.00 *
-8.00
+3.00
+11.00 *
 2.70
 10.70
 0.00
@@ -8573,8 +8574,8 @@ brutto
 42.90
 0.10
 0.10
-6.70
 
+1008.6049
 1008.9037
 1102.2020
 1102.9052
@@ -8628,7 +8629,6 @@ brutto
 1207.9925
 1207.9984
 1208.1010
-1209.2912
 
 Zollansatz Tarifnummer
 je 100 kg
@@ -8636,8 +8636,9 @@ brutto
 (CHF)
 [1]
 
+2.00 *
 0.00
-5.00
+4.00 *
 1.70
 38.00
 38.00
@@ -8689,8 +8690,8 @@ brutto
 0.10
 71.85
 0.00
-0.65
 
+1008.6050
 1008.9040
 1102.9013
 1102.9062
@@ -8744,7 +8745,6 @@ brutto
 1207.9926
 1207.9985
 1208.9010
-1209.9911
 
 Zollansatz
 je 100 kg
@@ -8752,19 +8752,20 @@ brutto
 (CHF)
 [1]
 
+0.20 *
 0.00
-3.00 *
-4.00 *
-4.00 *
 5.00 *
+4.00
+4.00
+7.00 *
 0.00
-4.00 *
-6.00 *
-4.00 *
-10.00 *
+4.00
+6.00
+4.00
+10.00
 9.70
 0.70
-9.00 *
+9.00
 0.00
 0.00
 0.00
@@ -8805,7 +8806,6 @@ brutto
 0.10
 64.65
 0.00
-13.70
 
 59
 
@@ -8813,6 +8813,7 @@ brutto
 
 Tarifnummer
 
+1209.1010
 1209.9912
 1212.9291
 1213.0091
@@ -8858,6 +8859,7 @@ brutto
 (CHF)
 [1]
 
+2.70
 1.35
 0.00
 0.00
@@ -8867,16 +8869,16 @@ brutto
 0.00
 0.00
 0.00
-0.00 *
 0.00
 0.00
-0.00 *
-0.00 *
-0.00 *
-0.00 *
-0.00 *
 0.00
-0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 1.70
@@ -8892,6 +8894,7 @@ brutto
 0.00
 0.00
 
+1209.2911
 1209.9991
 1212.9310
 1213.0099
@@ -8932,24 +8935,25 @@ brutto
 (CHF)
 [1]
 
+6.70
 14.70
 0.00
 0.00
 0.00
 0.00
 0.00
-0.00 *
-0.00
-0.00 *
-0.00
-0.00 *
 0.00
 0.00
 0.00
 0.00
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -8966,6 +8970,7 @@ brutto
 0.00
 3.70
 
+1209.2912
 1212.2910
 1212.9410
 1214.1010
@@ -9006,6 +9011,7 @@ brutto
 (CHF)
 [1]
 
+0.65
 2.70
 9.70
 0.00
@@ -9013,18 +9019,18 @@ brutto
 0.00
 0.00
 0.00
-0.00 *
-0.00
-0.00 *
 0.00
 0.00
-0.00 *
 0.00
 0.00
-0.00 *
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -9036,10 +9042,11 @@ brutto
 0.00
 0.00
 8.70
-160.40 *
+160.40
 11.70
 0.00
 
+1209.9911
 1212.9110
 1212.9920
 1214.9011
@@ -9079,24 +9086,25 @@ brutto
 (CHF)
 [1]
 
+13.70
 5.70
 0.00
 4.00
 0.00
-0.00 *
 0.00
 0.00
 0.00
-0.00 *
-0.00 *
-0.00
-0.00 *
-0.00
-0.00 *
 0.00
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -9190,12 +9198,10 @@ Umfang des Zollkontingents (Stück)
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
 
 20
-
 21
 
-Bereinigt gemäss Ziff. I der V des BLW vom 23. April 2012 (AS 2012 2337), der V vom
-23. Mai 2012 (AS 2012 3437) und der V des BLW vom 19. Okt. 2012, in Kraft seit
-6. Nov. 2012 (AS 2012 5679).
+Bereinigt gemäss Ziff. I der V des BLW vom 23. Mai 2012 (AS 2012 3437) und vom
+12. April 2013, in Kraft seit 1. Mai 2013 (AS 2013 1099).
 gültig ab 1. Juli 2012
 
 61
@@ -9518,14 +9524,11 @@ Kartoffeln, inklusive Saatkartoffeln,
 sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 Vorübergehende Erhöhung des Zollkontingents
-für 201222
-Vorübergehende Erhöhung des Zollkontingents
-für 201223
+für 201322
 Kartoffelprodukte
 
 14.1
 14.1.1
-14.1.2
 14.2
 
 [1]
@@ -9535,8 +9538,7 @@ Umfang des Zollkontingents (Tonnen)
 
 22 250
 18 250
-3 000
-500
+6 000
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
@@ -9577,14 +9579,12 @@ Erzeugnis
 Tiefkühlgemüse
 
 22
-23
 
 Umfang des Zollkontingents (Tonnen)
 
 4500
 
-gültig ab 8. Mai 2012
-gültig ab 6. Nov. 2012
+gültig ab 6. Mai 2013
 
 65
 
@@ -9912,9 +9912,9 @@ Anhang 7
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…24
+…23
 
-24
+23
 
 Die Änderungen können unter AS 2011 5325 konsultiert werden.
 

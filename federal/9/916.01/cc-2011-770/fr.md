@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130401-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er avril 2013)
+du 26 octobre 2011 (Etat le 1er mai 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7942,6 +7942,7 @@ Numéro
 tarifaire
 
 0505.9011
+0505.9011
 0511.9919
 0713.1011
 0713.1092
@@ -7982,7 +7983,6 @@ tarifaire
 1008.3031
 1008.4031
 1008.5031
-1008.6020
 19
 
 Droit de Numéro
@@ -7991,6 +7991,7 @@ douane par tarifaire
 (CHF)
 [1]
 
+4.70
 4.70
 3.70
 0.00
@@ -8018,8 +8019,8 @@ douane par tarifaire
 3.00
 28.35
 51.50
-0.00
-0.00
+0.70 *
+0.45 *
 45.90
 43.00
 3.00
@@ -8032,8 +8033,8 @@ douane par tarifaire
 3.00
 3.00
 3.00
-28.35
 
+0508.0091
 0508.0091
 0708.9010
 0713.1012
@@ -8075,7 +8076,6 @@ douane par tarifaire
 1008.3039
 1008.4039
 1008.5039
-1008.6041
 
 Droit de Numéro
 douane par tarifaire
@@ -8083,6 +8083,7 @@ douane par tarifaire
 (CHF)
 [1]
 
+4.70
 4.70
 0.00
 0.00
@@ -8114,7 +8115,7 @@ douane par tarifaire
 42.00
 3.00
 0.85
-3.00
+2.00 *
 0.00
 3.35
 3.00
@@ -8124,8 +8125,8 @@ douane par tarifaire
 3.00
 0.00
 0.00
-3.00
 
+0511.9110
 0511.9110
 0709.9991
 0713.1013
@@ -8167,7 +8168,6 @@ douane par tarifaire
 1008.3040
 1008.4040
 1008.5040
-1008.6049
 
 Droit de Numéro
 douane par tarifaire
@@ -8176,7 +8176,8 @@ douane par tarifaire
 [1]
 
 0.00
-3.00
+0.00
+2.00 *
 1.25
 0.00
 0.00
@@ -8200,13 +8201,13 @@ douane par tarifaire
 3.35
 40.00
 0.00
-0.00
-0.00
+1.00 *
+1.50 *
 3.00
 0.95
 0.00
-0.75
-0.30
+0.50 *
+0.20 *
 0.95
 3.00
 0.00
@@ -8216,8 +8217,8 @@ douane par tarifaire
 0.10
 0.00
 0.00
-0.00
 
+0511.9911
 0511.9911
 0712.9070
 0713.1091
@@ -8259,7 +8260,6 @@ douane par tarifaire
 1008.4010
 1008.5010
 1008.6010
-1008.6050
 
 Droit de
 douane par
@@ -8268,7 +8268,8 @@ douane par
 [1]
 
 3.70
-3.00
+3.70
+2.00 *
 0.00
 0.35
 0.00
@@ -8292,9 +8293,9 @@ douane par
 3.00
 28.35
 55.00
-0.00
-0.00
-0.00
+0.10 *
+0.10 *
+3.00 *
 0.00
 0.00
 45.90
@@ -8308,10 +8309,9 @@ douane par
 0.95
 0.95
 57.00
-0.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 mars 2013, en vigueur depuis le
-1er avril 2013 (RO 2013 903).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 avril 2013, en vigueur depuis le
+1er mai 2013 (RO 2013 1213).
 
 59
 
@@ -8320,6 +8320,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 mars 2013, en vigueur 
 Numéro
 tarifaire
 
+1008.6020
 1008.9010
 1101.0051
 1102.9045
@@ -8372,7 +8373,6 @@ tarifaire
 1207.9116
 1207.9923
 1207.9981
-1207.9986
 
 60
 
@@ -8384,9 +8384,10 @@ douane par tarifaire
 (CHF)
 [1]
 
+28.35
 0.95
-4.00 *
-4.00 *
+4.00
+6.00 *
 4.85
 4.85
 10.35
@@ -8436,8 +8437,8 @@ douane par tarifaire
 0.10
 50.05
 10.70
-0.10
 
+1008.6041
 1008.9035
 1101.0059
 1102.9046
@@ -8490,7 +8491,6 @@ douane par tarifaire
 1207.9117
 1207.9924
 1207.9983
-1207.9987
 
 Droit de Numéro
 douane par tarifaire
@@ -8498,122 +8498,69 @@ douane par tarifaire
 (CHF)
 [1]
 
-3.00
-1.00 *
+3.00 1008.6049
+3.00 1008.9037
+1.00 1102.2020
+4.00 * 1102.9052
+4.00 1103.1191
+7.00 * 1103.1911
+7.70 1103.1931
+6.00 1103.2011
+7.00 * 1103.2091
+10.70 1104.1911
+11.00 * 1104.1991
+10.70 1104.2310
+3.00 1104.2921
+11.00 * 1104.2991
+2.70 1104.3091
+10.70 1106.1010
+0.00 1107.1013
+0.00 1107.2013
+10.35 1108.1120
+6.35 1108.1320
+6.35 1108.1912
+10.35 1108.2020
+24.35 1201.9024
+0.00 1202.4110
+43.75 1202.4126
+0.10 1202.4223
+0.10 1203.0010
+77.15 1203.0026
+0.10 1204.0023
+0.10 1205.1010
+45.75 1205.1026
+0.10 1205.1053
+0.10 1205.9010
+45.75 1205.9026
+0.10 1205.9053
+0.10 1206.0010
+49.55 1206.0026
+0.10 1206.0053
+0.10 1207.1010
+53.20 1207.1026
+0.10 1207.2923
+0.10 1207.3010
+57.15 1207.3026
+0.10 1207.4023
+0.10 1207.5010
+21.50 1207.5026
+0.10 1207.6023
+0.10 1207.7010
+64.65 1207.7026
+0.10 1207.9114
+0.10 1207.9921
+42.90 1207.9925
+0.10 1207.9984
+
+Droit de Numéro
+douane par tarifaire
+100 kg brut
+(CHF)
+[1]
+
 2.00 *
+0.00
 4.00 *
-8.00
-7.70
-6.00 *
-5.00 *
-10.70
-8.00
-10.70
-3.00 *
-8.00
-2.70
-10.70
-0.00
-0.00
-10.35
-6.35
-6.35
-10.35
-24.35
-0.00
-43.75
-0.10
-0.10
-77.15
-0.10
-0.10
-45.75
-0.10
-0.10
-45.75
-0.10
-0.10
-49.55
-0.10
-0.10
-53.20
-0.10
-0.10
-57.15
-0.10
-0.10
-21.50
-0.10
-0.10
-64.65
-0.10
-0.10
-42.90
-0.10
-0.10
-
-1008.9037
-1102.2020
-1102.9052
-1103.1191
-1103.1911
-1103.1931
-1103.2011
-1103.2091
-1104.1911
-1104.1991
-1104.2310
-1104.2921
-1104.2991
-1104.3091
-1106.1010
-1107.1013
-1107.2013
-1108.1120
-1108.1320
-1108.1912
-1108.2020
-1201.9024
-1202.4110
-1202.4126
-1202.4223
-1203.0010
-1203.0026
-1204.0023
-1205.1010
-1205.1026
-1205.1053
-1205.9010
-1205.9026
-1205.9053
-1206.0010
-1206.0026
-1206.0053
-1207.1010
-1207.1026
-1207.2923
-1207.3010
-1207.3026
-1207.4023
-1207.5010
-1207.5026
-1207.6023
-1207.7010
-1207.7026
-1207.9114
-1207.9921
-1207.9925
-1207.9984
-1208.1010
-
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
-0.00
-5.00
 1.70
 38.00
 38.00
@@ -8664,8 +8611,8 @@ douane par tarifaire
 4.70
 0.10
 71.85
-0.00
 
+1008.6050
 1008.9040
 1102.9013
 1102.9062
@@ -8718,7 +8665,6 @@ douane par tarifaire
 1207.9922
 1207.9926
 1207.9985
-1208.9010
 
 Droit de
 douane par
@@ -8726,19 +8672,20 @@ douane par
 (CHF)
 [1]
 
+0.20 *
 0.00
-3.00 *
-4.00 *
-4.00 *
 5.00 *
+4.00
+4.00
+7.00 *
 0.00
-4.00 *
-6.00 *
-4.00 *
-10.00 *
+4.00
+6.00
+4.00
+10.00
 9.70
 0.70
-9.00 *
+9.00
 0.00
 0.00
 0.00
@@ -8778,7 +8725,6 @@ douane par
 0.10
 0.10
 64.65
-0.00
 
 916.01
 
@@ -8787,6 +8733,7 @@ Ordonnance sur les importations agricoles
 Numéro
 tarifaire
 
+1207.9986
 1209.1010
 1209.9912
 1212.9291
@@ -8829,6 +8776,7 @@ douane par tarifaire
 (CHF)
 [1]
 
+0.10
 2.70
 1.35
 0.00
@@ -8839,16 +8787,16 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00 *
 0.00
 0.00
-0.00 *
-0.00 *
-0.00 *
-0.00 *
-0.00 *
 0.00
-0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 1.70
@@ -8864,6 +8812,7 @@ douane par tarifaire
 0.00
 0.00
 
+1207.9987
 1209.2911
 1209.9991
 1212.9310
@@ -8905,6 +8854,7 @@ douane par tarifaire
 (CHF)
 [1]
 
+0.10
 6.70
 14.70
 0.00
@@ -8912,18 +8862,18 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00 *
-0.00
-0.00 *
-0.00
-0.00 *
 0.00
 0.00
 0.00
 0.00
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -8940,6 +8890,7 @@ douane par tarifaire
 0.00
 3.70
 
+1208.1010
 1209.2912
 1212.2910
 1212.9410
@@ -8981,6 +8932,7 @@ douane par tarifaire
 (CHF)
 [1]
 
+0.00
 0.65
 2.70
 9.70
@@ -8989,18 +8941,18 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00 *
-0.00
-0.00 *
 0.00
 0.00
-0.00 *
 0.00
 0.00
-0.00 *
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -9012,10 +8964,11 @@ douane par tarifaire
 0.00
 0.00
 8.70
-160.40 *
+160.40
 11.70
 0.00
 
+1208.9010
 1209.9911
 1212.9110
 1212.9920
@@ -9056,25 +9009,26 @@ douane par
 (CHF)
 [1]
 
+0.00
 13.70
 5.70
 0.00
 4.00
 0.00
-0.00 *
 0.00
 0.00
 0.00
-0.00 *
-0.00 *
-0.00
-0.00 *
-0.00
-0.00 *
 0.00
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -9170,14 +9124,12 @@ Semences de taureaux (doses ou unités d’utilisation)
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
 20
-
 21
 
 62
 
-Mise à jour selon le ch. I de l’O de l’OFAG du 23 avril 2012 (RO 2012 2337), le ch. I de
-l’O du 23 mai 2012 (RO 2012 3437) et le ch. I de l’O de l’OFAG du 19 oct. 2012, en
-vigueur depuis le 6 nov. 2012 (RO 2012 5679).
+Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437) et le ch. I de l’O de
+l’OFAG du 12 avril 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1099).
 Applicable à partir du 1er juil. 2012
 
 Ordonnance sur les importations agricoles
@@ -9490,7 +9442,6 @@ Numéro du contingent tarifaire
 14
 14.1
 14.1.1
-14.1.2
 14.2
 
 Désignation de la marchandise
@@ -9500,9 +9451,7 @@ Pommes de terre, y compris pommes de terre de
 semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
 Augmentation temporaire du contingent tarifaire
-pour 201222
-Augmentation temporaire du contingent tarifaire
-pour 201223
+pour 201322
 Produits à base de pommes de terre
 
 Contingent tarifaire
@@ -9511,8 +9460,7 @@ Contingent tarifaire
 
 22 250
 18 250
-3 000
-500
+6 000
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9551,13 +9499,13 @@ Désignation de la marchandise
 
 Légumes congelés
 
+10. Marché des fruits frais
+
 22
-23
 
 66
 
-valable du 8 mai 2012
-valable du 6 nov. 2012
+Applicable à partir du 6 mai 2013
 
 Contingent tarifaire
 (en tonnes)
@@ -9566,9 +9514,6 @@ Contingent tarifaire
 
 Ordonnance sur les importations agricoles
 
-916.01
-
-10. Marché des fruits frais
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
@@ -9585,6 +9530,8 @@ Abricots, cerises, prunes et prunelles
 19
 
 Autres fruits, frais
+
+916.01
 
 Contingent tarifaire
 (en tonnes)
@@ -9639,14 +9586,14 @@ Contingent tarifaire
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
+12. Marchés du blé dur, du blé panifiable et des
+céréales secondaires destinés à l’alimentation humaine
 67
 
 916.01
 
 Agriculture
 
-12. Marchés du blé dur, du blé panifiable et des
-céréales secondaires destinés à l’alimentation humaine
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
@@ -9894,9 +9841,9 @@ Annexe 7
 (art. 53)
 
 Modification du droit en vigueur
-…24
+…23
 
-24
+23
 
 72
 
