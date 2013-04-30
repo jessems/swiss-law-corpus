@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 37.01"
 title: "Règlement d'exécution de la convention intercantonale relative aux institutions sociales"
 lang: "fr"
-version: "2011-09-29"
-source: "https://www.lexfind.ch/tolv/179213/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/179214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31780"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ Art. 1 Désignation de l'office de liaison
 La direction générale de l'action sociale du département de la solidarité et de l'emploi est désignée comme office de liaison au sens de l'article 10 de la convention.
 Art. 2 Organisation interne
 1 En tant qu'office de liaison, la direction générale de l’action sociale exerce les compétences prévues par l'article 11 de la convention.
-2 Certaines tâches relevant des domaines A et D au sens de l'article 2, alinéa 1, de la convention, sont toutefois déléguées au secrétariat aux institutions de l'office de la jeunesse du
-département de l'instruction publique, de la culture et du sport (1).
-3 La direction générale de l’action sociale et le secrétariat aux institutions définissent à cette fin leurs modalités de collaboration.
+2 Certaines tâches relevant des domaines A et D au sens de l'article 2, alinéa 1, de la convention, sont toutefois déléguées au service d'autorisation et de surveillance des lieux de
+placement de l'office de l'enfance et de la jeunesse(3) du département de l'instruction publique, de la culture et du sport (1).
+3 La direction générale de l’action sociale et le service d'autorisation et de surveillance des lieux de placement (3) définissent à cette fin leurs modalités de collaboration.
 Art. 3 Liste des prix
 1 L'office de liaison communique les prix des institutions genevoises aux autres cantons.
 2 Les listes de prix sont actualisées chaque année sur la base des données comptables et budgétaires les plus récentes. Elles comprennent au minimum les informations suivantes :
@@ -42,20 +42,21 @@ d) charges à l'unité;
 e) recettes à l'unité;
 f) prix à l'unité;
 g) mode de calcul (forfait/couverture du déficit).
-3 Les prix des institutions pour mineurs, relevant des domaines A et D de la convention, sont calculés et validés par le secrétariat aux institutions avant d'être communiqués à l'office de
-liaison.
+3 Les prix des institutions pour mineurs, relevant des domaines A et D de la convention, sont calculés et validés par le service d'autorisation et de surveillance des lieux de placement (3)
+avant d'être communiqués à l'office de liaison.
 Art. 4 Garanties de prise en charge des frais et décomptes finaux
 1 L'office de liaison réceptionne et traite les demandes de garantie de prise en charge des frais (ci-après : garantie financière) ainsi que les décomptes finaux pour le séjour de résidants
 genevois dans des institutions extra-cantonales.
 2 Il transmet aux offices de liaison des autres cantons les demandes de garantie financière ainsi que les décomptes finaux concernant le séjour de résidants extra-cantonaux dans des
 institutions genevoises.
-3 Les garanties financières, demandes de garantie financière et décomptes finaux relevant des domaines A et D de la convention sont préalablement traités et validés par le secrétariat
-aux institutions.
-4 Le secrétariat aux institutions tient son propre registre des garanties financières et procède au règlement de ses propres décomptes finaux.
+3 Les garanties financières, demandes de garantie financière et décomptes finaux relevant des domaines A et D de la convention sont préalablement traités et validés par le service
+d'autorisation et de surveillance des lieux de placement(3).
+4 Le service d'autorisation et de surveillance des lieux de placement (3) tient son propre registre des garanties financières et procède au règlement de ses propres décomptes finaux.
 Art. 5 Représentation
 1 Les relations de l'Etat de Genève avec la conférence de la convention et avec la conférence suisse des directeurs des affaires sociales sont du ressort du département de la
 solidarité et de l’emploi.
-2 Le secrétariat aux institutions et la direction générale de l’action sociale participent conjointement à la conférence régionale des offices de liaison.
+2 Le service d'autorisation et de surveillance des lieux de placement (3) et la direction générale de l’action sociale participent conjointement à la conférence régionale des offices de
+liaison.
 
 Chapitre II Soumission des institutions à la convention
 Art. 6 Procédure
@@ -72,8 +73,8 @@ cantonale.
 3 Le département de la solidarité et de l’emploi et le département de l’instruction publique, de la culture et du sport (1), chacun dans son domaine de compétence, sont chargés
 d'assurer le respect des exigences posées par les articles 33 et 34 de la convention.
 Art. 8 Conditions spécifiques au domaine A – institutions résidentielles pour enfants et adolescents
-1 Les institutions pour mineurs placés sur indication des services officiels compétents doivent être au bénéfice d'une autorisation délivrée par l'office de la jeunesse en vertu de la loi sur
-l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989.
+1 Les institutions pour mineurs placés sur indication des services officiels compétents doivent être au bénéfice d'une autorisation délivrée par l'office de l’enfance et de la jeunesse (3) en
+vertu de la loi sur l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989.
 2 Elles doivent, en outre, se conformer aux conditions de reconnaissance et de surveillance ainsi qu'aux critères de qualité et de financement fixés par la loi sur la coordination, le
 contrôle et l'octroi de subventions aux institutions genevoises d'éducation spécialisée pour mineurs et jeunes adultes, du 16 juin 1994, et par son règlement d'application, du 2 novembre
 1994.
@@ -87,17 +88,18 @@ Art. 10 Conditions spécifiques au domaine C – institutions résidentielles de
 des chapitres IV, section 2, VIII et IX de la loi sur l’intégration des personnes handicapées, du 16 mai 2003.
 2 Les institutions du domaine C appliquent en outre le système qualité « QuaThéDA » (Qualité Thérapie Drogue Alcool) de l'Office fédéral de la santé publique.
 Art. 11(2) Conditions spécifiques au domaine D – institutions de formation scolaire spéciale en externat
-Les institutions fournissant des prestations de formation scolaire en externat sont autorisées par l'office de la jeunesse en vertu du règlement sur l'intégration des enfants et des jeunes
-à besoins éducatifs particuliers ou handicapés, du 21 septembre 2011.
+Les institutions fournissant des prestations de formation scolaire en externat sont autorisées par l'office de l’enfance et de la jeunesse (3) en vertu du règlement sur l'intégration des
+enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 21 septembre 2011.
 Art. 12 Contrôle et sanction
 1 Le département de la solidarité et de l’emploi et le département de l’instruction publique, de la culture et du sport (1) vérifient régulièrement, chacun dans son domaine de
 compétence, le respect des conditions posées par les articles 7 à 11.
+
 2 Si une institution ne respecte que partiellement les exigences relatives à la convention, le département concerné lui impartit un délai pour se mettre en conformité. L'office de liaison
 en informe le secrétariat général de la conférence suisse des directeurs des affaires sociales.
-
 3 L'institution qui ne se met pas en conformité dans le délai imposé est retirée de la liste des institutions soumises à la convention.
 Art. 13 Liste des institutions soumises à la convention
-1 Le secrétariat aux institutions et la direction générale de l’action sociale tiennent à jour, chacun dans son domaine de compétence, la liste des institutions soumises à la convention.
+1 Le service d'autorisation et de surveillance des lieux de placement (3) et la direction générale de l’action sociale tiennent à jour, chacun dans son domaine de compétence, la liste des
+institutions soumises à la convention.
 2 Conformément à l'article 32 de la convention, la liste des institutions est classée en fonction des domaines (A, B, C ou D) et des méthodes de compensation des coûts (forfait ou
 déficit).
 3 En plus de ces éléments, la liste mentionne également, par institution :
@@ -126,24 +128,21 @@ RSG
 
 Intitulé
 
+Date
+Entrée en
+d'adoption vigueur
+
 K 1 37.01
 
 R d’exécution de la convention intercantonale relative aux institutions sociales
 
-Date d'adoption
-
-Entrée en vigueur
-
-06.02.2008
-
-14.02.2008
-
-18.05.2010
-21.09.2011
-
-18.05.2010
-29.09.2011
+06.02.2008 14.02.2008
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/2, 6/1b, 7/3, 12/1)
+18.05.2010 18.05.2010
 2. n.t. : 11
+21.09.2011 29.09.2011
+3. n.t. : Remplacement de « office de la jeunesse », « secrétariat aux institutions de l’office de la jeunesse » et « secrétariat aux institutions » par « office de l’enfance et de la 24.04.2013 01.05.2013
+jeunesse », « service d'autorisation et de surveillance des lieux de placement de l’office de l’enfance et de la jeunesse » et « service d'autorisation et de surveillance des lieux
+de placement » : 2/2, 2/3, 3/3, 4/3, 4/4, 5/2, 8/1, 11, 13/1
