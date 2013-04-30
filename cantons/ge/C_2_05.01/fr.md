@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/173017/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/173018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -661,7 +661,7 @@ a) de 2 personnes représentant le bureau du conseil interprofessionnel, désign
 d'employeuses ainsi que les associations professionnelles de travailleurs et de travailleuses;
 b) d'une personne représentant la direction générale de l'office;
 c) d'une personne représentant la direction générale de l'enseignement post-obligatoire;
-d) d'une personne représentant la direction générale de l'office de la jeunesse;
+d) d'une personne représentant la direction générale de l'office de l’enfance et de la jeunesse (8);
 e) d'une personne représentant la direction générale de l'office cantonal de l'emploi;
 f) d'une personne représentant la direction générale de l'Hospice général;
 g) d'une personne représentant la Fondation genevoise pour l'animation socioculturelle;
@@ -763,3 +763,5 @@ Remplacement de « fonds » par « fondation » : 21/3, 23/2, 23/3, 24/1, 24/2, 
 n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
 7. n.t. : rectification selon 7C/1, B 2 05 (16/2, 16/3, 16/4, 16/8, 18/1b)
 04.03.2013 04.03.2013
+8. n.t. : Remplacement de « office de la jeunesse » par « office de l'enfance et de la jeunesse » : 86C/2d
+24.04.2013 01.05.2013
