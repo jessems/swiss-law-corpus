@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/889"
 title: "Ordonnance du 25 octobre 2008 de l'Autorité fédérale de surveillance des marchés financiers sur les bourses et le commerce des valeurs mobilières (Ordonnance de la FINMA sur les bourses, OBVM-FINMA)"
 short: "OBVM-FINMA"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20120601-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des valeurs mobilières
 954.193
 
 (Ordonnance de la FINMA sur les bourses, OBVM-FINMA)
-du 25 octobre 2008 (Etat le 1er juin 2012)
+du 25 octobre 2008 (Etat le 1er mai 2013)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu les art. 15, al. 3, 20, al. 5, et 32, al. 2 et 6, de la loi du 24 mars 1995
@@ -411,7 +411,10 @@ pas naître l’obligation.
 
 augmentation, d’une réduction ou d’une restructuration du capital social, l’obligation
 de déclarer naît à la date de la publication de l’événement dans la Feuille officielle
-suisse du commerce.
+suisse du commerce pour les sociétés sises en Suisse. L’obligation de déclarer des
+sociétés ayant leur siège à l’étranger et dont les titres sont cotés à titre principal en
+Suisse, partiellement ou entièrement, naît à la date de la publication d’après
+l’art. 53b, al. 3, de l’ordonnance du 2 décembre 1996 sur les bourses3.4
 Art. 12
 
 Calcul des seuils
@@ -448,7 +451,20 @@ Usufruit
 
 La constitution ou la fin d’un usufruit est assimilée à l’acquisition ou à l’aliénation
 de titres de participation pour l’obligation de déclarer.
+3
+4
+
+6
+
+RS 954.11
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 21 mars 2013, en vigueur depuis le
+1er mai 2013 (RO 2013 1117).
+
+Ordonnance de la FINMA sur les bourses
+
 Art. 14
+
+954.193
 
 Prêts de valeurs mobilières et opérations analogues
 (art. 20, al. 1 et 5, LBVM)
@@ -457,12 +473,6 @@ Prêts de valeurs mobilières et opérations analogues
 
 mobilières avec obligation de rachat (pension de titres) ou les cessions à titre de
 garantie avec transfert de propriété, doivent être déclarées.
-6
-
-Ordonnance de la FINMA sur les bourses
-
-954.193
-
 2 L’obligation de déclarer incombe uniquement à la partie contractante qui, dans le
 
 cadre de telles opérations, détient temporairement les valeurs mobilières soit:
@@ -520,7 +530,13 @@ titres de participation représentant plus de 15 % des droits de vote.
 
 rés à nouveau si, en raison de leur exercice ou de leur non-exercice, la participation
 atteint un seuil ou le franchit, à la hausse ou à la baisse.
+
+7
+
+954.193
 Art. 16
+
+Bourses et commerce des valeurs mobilières
 
 Autres obligations de déclarer
 (art. 20, al. 1 et 5, LBVM)
@@ -531,32 +547,20 @@ a.
 lorsqu’une participation atteint un seuil ou le franchit, à la hausse ou à la
 baisse:
 1. parce qu’une société augmente, réduit ou restructure son capital,
-
-7
-
-954.193
-2.
-3.
-
-4.
-
-5.
-b.
-
-Bourses et commerce des valeurs mobilières
-
-parce qu’une société procède à l’acquisition ou à l’aliénation de ses
+2. parce qu’une société procède à l’acquisition ou à l’aliénation de ses
 propres titres de participation,
-parce que des titres de participation sont achetés ou vendus pour des
+3. parce que des titres de participation sont achetés ou vendus pour des
 portefeuilles collectifs internes des banques au sens de l’art. 4 de la loi
-du 23 juin 2006 sur les placements collectifs de capitaux (LPCC)3, ces
+du 23 juin 2006 sur les placements collectifs de capitaux (LPCC)5, ces
 titres devant être ajoutés aux titres détenus par la banque ou par le négociant en valeurs mobilières pour son propre compte,
-par les seuls droits de vote relatifs aux actions, que l’actionnaire soit
+4. par les seuls droits de vote relatifs aux actions, que l’actionnaire soit
 habilité à en faire usage ou non, indépendamment du fait que
 l’ensemble des droits de vote relatifs aux instruments financiers au sens
 de l’art. 15 atteigne, dépasse ou descende sous un seuil,
-en raison d’un transfert de titres de participation en vertu de la LBVM
+5. en raison d’un transfert de titres de participation en vertu de la LBVM
 ou d’une décision judiciaire ou administrative;
+
+b.
 
 en cas de changements dans la relation entre acquéreur direct, acquéreur indirect et ayant droit économique.
 
@@ -565,10 +569,15 @@ Art. 17
 Placements collectifs de capitaux
 (art. 20, al. 1, 3 et 5, LBVM)
 
-1 Les titulaires d’une autorisation (art. 13, al. 2, let. a à d, LPCC4 et art. 15 en rela-
+1 Les titulaires d’une autorisation (art. 13, al. 2, let. a à d, LPCC6 et art. 15 en rela-
 
 tion avec l’art. 120, al. 1, LPCC) sont tenus de déclarer les participations des placements collectifs de capitaux autorisés en vertu de la LPCC.
 2 Les règles suivantes s’appliquent à l’obligation de déclarer:
+
+5
+6
+
+8
 
 a.
 
@@ -588,19 +597,6 @@ d.
 
 chaque compartiment d’un placement collectif ouvert divisé en compartiments constitue un placement collectif de capitaux au sens de l’al. 1.
 
-3 Pour les placements collectifs de capitaux étrangers non autorisés à la distribution,
-
-la direction du fonds ou la société peut remplir son obligation de déclarer selon les
-al. 1 et 2 dans la mesure où elle n’est pas dépendante d’un groupe. La direction du
-fonds ou la société est réputée indépendante lorsqu’elle peut exercer librement les
-droits de vote liés aux titres de participation qu’elle administre, ce qui suppose
-notamment:
-
-3
-4
-
-8
-
 RS 951.31
 RS 951.31
 
@@ -608,6 +604,13 @@ Ordonnance de la FINMA sur les bourses
 
 954.193
 
+3 Pour les placements collectifs de capitaux étrangers non autorisés à la distribution,
+
+la direction du fonds ou la société peut remplir son obligation de déclarer selon les
+al. 1 et 2 dans la mesure où elle n’est pas dépendante d’un groupe. La direction du
+fonds ou la société est réputée indépendante lorsqu’elle peut exercer librement les
+droits de vote liés aux titres de participation qu’elle administre, ce qui suppose
+notamment:
 a.
 
 l’indépendance personnelle: les personnes de la direction du fonds ou de la
@@ -625,7 +628,7 @@ la société, et
 2. qu’aucune information pouvant avoir une incidence sur l’exercice des
 droits de vote n’est échangée ou ne circule entre la direction du fonds
 ou la société et la société-mère du groupe ou d’autres sociétés qu’elle
-domine.5
+domine.7
 
 3bis Dans les cas prévus à l’al. 3, le groupe doit remettre les documents suivants à
 l’instance pour la publicité des participations compétente:
@@ -638,10 +641,10 @@ modification de la liste doit être signalée;
 b.
 
 une déclaration attestant que les conditions d’indépendance selon l’al. 3 sont
-remplies et respectées.6
+remplies et respectées.8
 
 3ter Dans les cas prévus à l’al. 3, l’instance pour la publicité des participations compétente peut demander en tout temps d’autres pièces attestant que les conditions de
-l’indépendance sont remplies et respectées.7
+l’indépendance sont remplies et respectées.9
 4 Aucune indication sur l’identité des investisseurs n’est requise.
 
 Art. 18
@@ -654,9 +657,22 @@ Banques et négociants en valeurs mobilières
 prennent pas en considération, pour le calcul des positions d’acquisition (art. 12,
 al. 1, let. a) et des positions d’aliénation (art. 12, al. 1, let. b), les titres de participation et les instruments financiers suivants:
 
-5
-6
 7
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6285).
+Introduit par le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6285).
+Introduit par le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6285).
+
+9
+
+954.193
+
+Bourses et commerce des valeurs mobilières
 
 a.
 
@@ -672,18 +688,6 @@ n’atteigne pas 5 %;
 c.
 
 ceux détenus aux seules fins de la compensation ou du règlement de transactions et pour une durée maximale de trois jours de bourse.
-Nouvelle teneur selon le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6285).
-Introduit par le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6285).
-Introduit par le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6285).
-
-9
-
-954.193
-
-Bourses et commerce des valeurs mobilières
 
 2 Le calcul au sens de l’al. 1 est autorisé s’il n’existe aucune intention d’exercer les
 
@@ -699,7 +703,9 @@ Procédure d’offre publique d’acquisition
 
 1 Pendant la durée de la procédure d’offre publique d’acquisition (art. 31 LBVM;
 
-art. 38 de l’O du 21 août 2008 sur les OPA (OOPA)8, l’auteur de l’offre et les personnes agissant de concert avec lui ou sous forme de groupe organisé ne sont soumises qu’aux obligations de déclarer au sens du chap. 8 OOPA.
+art. 38 de l’O du 21 août 2008 sur les OPA (OOPA)10, l’auteur de l’offre et les
+personnes agissant de concert avec lui ou sous forme de groupe organisé ne sont
+soumises qu’aux obligations de déclarer au sens du chap. 8 OOPA.
 2 A l’issue de la procédure d’offre publique d’acquisition, les personnes tenues de
 
 déclarer en vertu de l’al. 1 doivent déclarer à nouveau leurs positions aux instances
@@ -729,32 +735,31 @@ Contenu de la déclaration
 
 1 La déclaration contient les indications suivantes:
 
-8
+a.
 
 10
 
-a.
+10
 
 le pourcentage des droits de vote, le type et le nombre de tous les titres de
 participation ou instruments financiers au sens de l’art. 15 détenus par les
-personnes concernées et les droits de vote qu’ils confèrent; lorsque la participation descend sous le seuil de 3 %, il suffit de déclarer que le seuil est
-franchi, sans indiquer le pourcentage des droits de vote;
-
-b.
-
-les faits qui déclenchent l’obligation de déclarer, comme l’acquisition,
-l’aliénation, le prêt de valeurs mobilières et opérations analogues au sens de
-l’art. 14, l’exercice ou le non-exercice d’instruments financiers au sens de
-
 RS 954.195.1
 
 Ordonnance de la FINMA sur les bourses
 
 954.193
 
+personnes concernées et les droits de vote qu’ils confèrent; lorsque la participation descend sous le seuil de 3 %, il suffit de déclarer que le seuil est
+franchi, sans indiquer le pourcentage des droits de vote;
+b.
+
+les faits qui déclenchent l’obligation de déclarer, comme l’acquisition,
+l’aliénation, le prêt de valeurs mobilières et opérations analogues au sens de
+l’art. 14, l’exercice ou le non-exercice d’instruments financiers au sens de
 l’art. 15, la modification du capital de la société, les décisions des tribunaux
 ou des autorités, la constitution d’un groupe organisé ou la modification du
 cercle des personnes au sein d’un groupe;
+
 c.
 
 le moment (date) de l’acquisition, de l’aliénation ou de la concertation par
@@ -804,30 +809,29 @@ s’agissant des instruments financiers au sens de l’art. 15 qui ne sont pas a
 2. le sous-jacent,
 3. les conditions d’exercice,
 4. le prix d’exercice,
-5. la durée d’exercice,
-6. le genre d’exercice;
+11
 
+954.193
+5.
+6.
 e.
+
+Bourses et commerce des valeurs mobilières
+
+la durée d’exercice,
+le genre d’exercice;
 
 s’agissant des instruments financiers au sens de l’art. 15, al. 2: un renvoi à
 l’application de cette norme;
 
-11
-
-954.193
-f.9
-
-Bourses et commerce des valeurs mobilières
-
-s’agissant des placements collectifs de capitaux selon l’art. 17, al. 3: l’indication que les conditions de l’art. 17, al. 3bis, sont remplies.
-
+f.11 s’agissant des placements collectifs de capitaux selon l’art. 17, al. 3: l’indication que les conditions de l’art. 17, al. 3bis, sont remplies.
 3 Pour l’acquisition ou l’aliénation indirectes (art. 9), la déclaration contient des
 indications complètes concernant tant l’acquéreur ou l’aliénateur direct qu’indirect.
 Elle doit permettre de constater les rapports entre l’ayant droit économique et
 l’acquéreur ou l’aliénateur direct.
 4 Toute modification concernant les indications déclarées doit être notifiée dans les
 quatre jours de bourse suivant la naissance de l’obligation de déclarer à l’instance
-pour la publicité des participations compétente et à la société.10
+pour la publicité des participations compétente et à la société.12
 
 Art. 22
 
@@ -852,21 +856,16 @@ Publication
 
 1 La société publie la déclaration prévue à l’art. 21 sur une plate-forme électronique
 publique exploitée par l’instance pour la publicité des participations compétente.
-Elle doit renvoyer à la publication précédente de la même personne tenue de déclarer.11
+Elle doit renvoyer à la publication précédente de la même personne tenue de déclarer.13
 2 Si l’instance pour la publicité des participations compétente n’exploite pas de
 
 plate-forme électronique publique, la société publie cette déclaration dans la Feuille
 officielle suisse du commerce (FOSC) et dans au moins un des médias électroniques
 importants qui diffusent des informations boursières.
-3 Si la publication est effectuée conformément à l’al. 2, le moment de la communica-
 
-tion de la déclaration aux médias électroniques est déterminant pour le respect du
-délai de l’art. 22, al. 2. La publication doit être transmise simultanément à l’instance
-pour la publicité des participations compétente.
-
-9
-10
 11
+12
+13
 
 12
 
@@ -881,6 +880,11 @@ Ordonnance de la FINMA sur les bourses
 
 954.193
 
+3 Si la publication est effectuée conformément à l’al. 2, le moment de la communica-
+
+tion de la déclaration aux médias électroniques est déterminant pour le respect du
+délai de l’art. 22, al. 2. La publication doit être transmise simultanément à l’instance
+pour la publicité des participations compétente.
 4 Dès lors qu’une société omet une publication ou procède à une publication erronée
 
 ou incomplète, les instances pour la publicité des participations peuvent publier
@@ -936,16 +940,18 @@ FINMA pour approbation.
 de leur pratique. Elles peuvent émettre des communications et des règlements et
 publier, par les moyens appropriés, les informations nécessaires à la réalisation des
 objectifs de la LBVM. Les recommandations doivent, en règle générale, être publiées sous une forme anonyme.
-4 Les instances pour la publication des participations peuvent demander un dédommagement équitable pour l’exécution des tâches qui leur sont confiées par la
-FINMA et pour le traitement des demandes. Les tarifs sont soumis à la FINMA pour
-approbation.
 
 13
 
 954.193
-Art. 26
 
 Bourses et commerce des valeurs mobilières
+
+4 Les instances pour la publication des participations peuvent demander un dédommagement équitable pour l’exécution des tâches qui leur sont confiées par la
+FINMA et pour le traitement des demandes. Les tarifs sont soumis à la FINMA pour
+approbation.
+
+Art. 26
 
 Procédure
 (art. 20, al. 5 et 6, et. 21 LBVM)
@@ -984,10 +990,10 @@ de bourse.
 6 S’il rejette une recommandation, le requérant doit le motiver par écrit dans un délai
 
 de cinq jours de bourse auprès de la FINMA. Sur demande, celle-ci peut prolonger
-ce délai.12
+ce délai.14
 7 Dans les cas selon l’al. 4, la FINMA ouvre immédiatement une procédure et en
 
-informe l’instance pour la publicité des participations ainsi que les parties concernées. Parallèlement, elle demande à cette instance de lui remettre ses dossiers.13
+informe l’instance pour la publicité des participations ainsi que les parties concernées. Parallèlement, elle demande à cette instance de lui remettre ses dossiers.15
 Art. 27
 
 Enquêtes
@@ -996,8 +1002,8 @@ Enquêtes
 La FINMA peut ordonner aux instances pour la publicité des participations ou aux
 sociétés d’audit de procéder à des enquêtes.
 
-12
-13
+14
+15
 
 14
 
@@ -1327,7 +1333,7 @@ Art. 47
 
 Abrogation du droit en vigueur
 
-L’ordonnance de la CFB du 25 juin 1997 sur les bourses (OBVM-CFB)14 est abrogée.
+L’ordonnance de la CFB du 25 juin 1997 sur les bourses (OBVM-CFB)16 est abrogée.
 Art. 48
 
 Disposition transitoire
@@ -1335,9 +1341,9 @@ Disposition transitoire
 1 Les déclarations effectuées en vertu de l’ancien droit restent valables.
 2 Les faits survenus après l’entrée en vigueur de la présente ordonnance peuvent être
 
-déclarés conformément à l’ancien droit (art. 9 à 23 OBVM-CFB15) jusqu’au 30 juin
+déclarés conformément à l’ancien droit (art. 9 à 23 OBVM-CFB17) jusqu’au 30 juin
 2009, à condition de contenir une mention correspondante.
-Art. 48a16
+Art. 48a18
 
 Disposition transitoire de la modification du
 23 novembre 2011
@@ -1351,9 +1357,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-14
-15
 16
+17
+18
 
 20
 
