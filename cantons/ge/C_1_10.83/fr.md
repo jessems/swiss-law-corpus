@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/175478/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/175480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -29,15 +29,15 @@ Art. 1 Champ d’application et définitions
 1 Le présent titre s’applique aux écoles privées, quelles que soient la nature de l’enseignement et la façon dont il est dispensé.
 Ecole
 
-2 Est considérée comme une école au sens du présent titre, la structure qui répond aux conditions cumulatives suivantes :
+2 Est considérée comme une école au sens du présent titre la structure qui répond aux conditions cumulatives suivantes :
 a) située dans le canton, elle comprend une direction, un corps enseignant ainsi qu’un ou plusieurs programmes d’enseignement qui assurent l’instruction obligatoire, préparent à
 un certificat, un diplôme ou une attestation;
 b) l’enseignement dispensé constitue le but principal de la structure et la part prépondérante de son activité dans le canton;
 c) l’enseignement ne s’adresse pas à un cercle fermé de personnes;
-d) l’enseignement est permanent et collectif et est dispensé à un groupe d’au moins six élèves.
+d) l’enseignement est permanent et collectif et est dispensé à un groupe d’au moins 6 élèves.
 Enseignement
 
-3 Est considéré comme un enseignement au sens du présent titre la transmission de connaissances théoriques et/ou pratiques, organisée de manière systématique et selon un
+3 Est considérée comme un enseignement au sens du présent titre la transmission de connaissances théoriques et/ou pratiques, organisée de manière systématique et selon un
 programme.
 4 Ne constitue pas une école au sens du présent titre :
 a) un enseignement individuel ou en petit groupe, de type atelier, dispensé par une personne seule;
@@ -48,8 +48,8 @@ Accueil d’enfants de moins de 4 ans
 
 5 Les écoles privées, au sens du présent titre, qui accueillent des enfants de moins de 4 ans sont soumises aux dispositions de la loi sur l’accueil et le placement d’enfants hors du
 foyer familial, du 27 janvier 1989, au terme d’un délai de 3 ans à dater de l’entrée en vigueur du présent règlement. Les compétences attribuées au département de l’instruction
-publique, de la culture et du sport(2) (ci-après : département) par la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, sont exercées par l’office de la
-jeunesse.
+publique, de la culture et du sport(2) (ci-après : département) par la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, sont exercées par l’office de
+l’enfance et de la jeunesse(5).
 Art. 2 Principes généraux
 1 L’enseignement ne doit rien comporter de contraire à l’ordre public, en particulier à la bonne foi dans les affaires, à la sécurité, à la santé et à la morale publiques. Les mineurs ont
 droit à une protection particulière de leur intégrité et à l’encouragement de leur développement.
@@ -85,8 +85,8 @@ Art. 5 Locaux
 (crèches, garderies, jardins d’enfants et tous lieux où des cours sont donnés).
 Art. 6 Mesures médicales
 Les écoles privées sont soumises à la loi fédérale sur la lutte contre la tuberculose, du 13 juin 1928; des examens médicaux sont exigés des enseignants et de toute personne en
-contact avec les enfants. Les élèves doivent également être soumis aux prescriptions médicales que le service de santé de la jeunesse communique à la direction de l’école et au
-médecin-répondant engagé par celle-ci.
+contact avec les enfants. Les élèves doivent également être soumis aux prescriptions médicales que le service de santé de l’enfance et de la jeunesse(5) communique à la direction de
+l’école et au médecin-répondant engagé par celle-ci.
 
 Chapitre II Autorisation d’exploiter une école privée
 Art. 7 Demande d’autorisation d’exploiter une école privée
@@ -202,13 +202,15 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 C 1 10.83
 
 R relatif à l’enseignement privé
-
-Date d'adoption
-
-Entrée en vigueur
 
 27.08.2008
 
@@ -218,14 +220,18 @@ Entrée en vigueur
 18.05.2010
 09.06.2010
 03.11.2010
+24.04.2013
 
 01.06.2010
 18.05.2010
 30.08.2010
 11.11.2010
+01.05.2013
 
 Modifications :
 1. n. : 13/3
 2. n.t. : rectification selon 7C/1, B 2 05 (1/5, 13/1a)
 3. n.t. : 15/1b
 4. n. : 10/3; n.t. : 10/1, 11/d, 12/1e
+5. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de
+l'enfance et de la jeunesse » : 1/5, 6
