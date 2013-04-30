@@ -4,14 +4,13 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convenzione del 10 giugno 1958 concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere"
 lang: "it"
-version: "2011-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20110217/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20110217-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.277.12
+Traduzione1
 
 Convenzione
 concernente il riconoscimento e l’esecuzione
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 2 marzo 19652
 Istrumento di ratificazione depositato dalla Svizzera il l° giugno 1965
 Entrata in vigore per la Svizzera il 30 agosto 1965
 
-(Stato 17 febbraio 2011)
+(Stato 1° maggio 2013)
 
 Art. I
 1. La presente Convenzione si applica al riconoscimento e all’esecuzione delle sentenze arbitrali emesse, sul territorio di uno Stato diverso da quello dove sono domandati il riconoscimento e l’esecuzione, in controversie tra persone fisiche e giuridiche. Essa è parimente applicabile alle sentenze arbitrali non considerate nazionali
@@ -42,7 +41,6 @@ arbitrale.
 2. Per «convenzione scritta» s’intende una clausola compromissoria inserita in un
 contratto, o un compromesso3, firmati dalle parti oppure contenuti in uno scambio di
 lettere o di telegrammi.
-
 RU 1965 793; FF 1964 II 1741
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -255,15 +253,14 @@ b.
 
 le adesioni, di cui all’articolo IX;
 
+c.
+
+le dichiarazioni e le notificazioni, di cui agli articoli I, X e XI;
 5
 
 0.277.12
 
 Procedura civile
-
-c.
-
-le dichiarazioni e le notificazioni, di cui agli articoli I, X e XI;
 
 d.
 
@@ -288,7 +285,7 @@ Stati, di cui all’articolo VIII, una copia, certificata conforme, della presen
 Esecuzione delle sentenze artibrali estere.
 Conv. di Nuova York
 
-Campo d’applicazione il 17 febbraio 20117
+Campo d’applicazione il 1° maggio 20137
 Stati partecipanti
 
 Ratifica
@@ -475,11 +472,11 @@ Entrata in vigore
 1981
 1979
 
-RU 1976 617, 1977 152, 1978 71, 1979 720, 1980 377, 1982 258 1940, 1983 1192, 1984
-309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889, 2007
-13, 2008 4053 e 2011 875.
+RU 1965 793, 1976 617, 1977 152, 1978 71, 1979 720, 1980 377, 1982 258 1940, 1983
+1192, 1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439, 2004
+3889, 2007 13, 2008 4053, 2011 875 2013 1479.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
@@ -725,6 +722,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
 Italia
 Kazakstan
 Kenya*
@@ -735,6 +734,7 @@ Lesotho
 Lettonia
 Libano*
 Liberia
+Liechtenstein*
 Lituania*
 Lussemburgo*
 Macedonia
@@ -751,6 +751,7 @@ Monaco*
 Mongolia*
 Montenegro*
 Mozambico*
+Myanmar
 Nepal*
 Nicaragua
 Niger
@@ -760,12 +761,10 @@ Nuova Zelanda*
 Oman
 Paesi Bassi*
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
-Suriname
 Pakistan*
-Panama
-Paraguay
-Perù
 
 31 gennaio
 20 novembre
@@ -777,6 +776,7 @@ Perù
 14 aprile
 11 agosto
 16 settembre
+7 luglio
 14 marzo
 9 settembre
 10 marzo
@@ -793,6 +793,7 @@ Perù
 24 ottobre
 23 ottobre
 11 giugno
+16 aprile
 4 marzo
 24 settembre
 14 ottobre
@@ -802,14 +803,6 @@ Perù
 25 febbraio
 24 aprile
 24 aprile
-24 aprile
-24 aprile
-14 luglio
-10 ottobre
-8 ottobre
-7 luglio
-
-Entrata in vigore
 
 1969 A
 1995 A
@@ -821,6 +814,7 @@ Entrata in vigore
 1992 A
 1998 A
 2005 A
+2011 A
 1995 A
 1983
 1994 S
@@ -837,6 +831,7 @@ Entrata in vigore
 1994 A
 2006 S
 1998 A
+2013 A
 1998 A
 2003 A
 1964 A
@@ -846,12 +841,6 @@ Entrata in vigore
 1999 A
 1964
 1964
-1964
-1964
-2005
-1984 A
-1997 A
-1988 A
 
 1° maggio
 18 febbraio
@@ -863,6 +852,7 @@ Entrata in vigore
 13 luglio
 9 novembre
 15 dicembre
+5 ottobre
 12 giugno
 8 dicembre
 17 novembre
@@ -879,6 +869,7 @@ Entrata in vigore
 22 gennaio
 3 giugno
 9 settembre
+15 luglio
 2 giugno
 23 dicembre
 12 gennaio
@@ -887,13 +878,7 @@ Entrata in vigore
 6 aprile
 26 maggio
 23 luglio
-23 giugno
-23 giugno
 23 luglio
-12 ottobre
-8 gennaio
-6 gennaio
-5 ottobre
 
 1969
 1996
@@ -905,6 +890,7 @@ Entrata in vigore
 1992
 1998
 2005
+2011
 1995
 1983
 1991
@@ -921,6 +907,7 @@ Entrata in vigore
 1995
 2006
 1998
+2013
 1998
 2003
 1965
@@ -930,113 +917,113 @@ Entrata in vigore
 1999
 1964
 1964
+
+24 aprile
+24 aprile
+14 luglio
+
 1964
 1964
 2005
-1985
-1998
-1988
+
+23 luglio
+23 luglio
+12 ottobre
+
+1964
+1964
+2005
 
 9
 
 0.277.12
 
-Stati partecipanti
-
 Procedura civile
+
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Panama
+Paraguay
+Perù
 Polonia*
-3 ottobre
 Portogallo*
-18 ottobre
 Qatar
-30 dicembre
 Regno Unito*
-24 settembre
 Bermuda*
-14 novembre
 Gibilterra*
-24 settembre
 Guernesey*
-19 aprile
 Isola di Man*
-22 febbraio
 Isole Caimane*
-26 novembre
 Jersey
-28 maggio
 Rep. Centrafricana*
-15 ottobre
 Romania*
-13 settembre
 Ruanda
-31 ottobre
 Russia*
-24 agosto
 Saint Vincent e Grenadine*
-12 settembre
 San Marino
-17 maggio
 Santa Sede*
-14 maggio
+São Tomé e Príncipe
 Senegal
-17 ottobre
 Serbia*
-12 marzo
 Singapore*
-21 agosto
 Siria
-9 marzo
 Slovacchia*
-28 maggio
 Slovenia
-6 luglio
 Spagna
-12 maggio
 Sri Lanka
-9 aprile
 Stati Uniti*
-30 settembre
 Tutti i territori di cui gli Stati
 Uniti garantiscono le relazioni
 internazionali
-3 novembre
 Sudafrica
-3 maggio
 Svezia
-28 gennaio
 Svizzera
-1° giugno
+Tagikistan*
 Tanzania*
-13 ottobre
 Thailandia
-21 dicembre
 Trinidad e Tobago*
-14 febbraio
 Tunisia*
-17 luglio
 Turchia*
-2 luglio
-Ucraina*
+
 10 ottobre
-Uganda*
-12 febbraio
-Ungheria*
-5 marzo
-Uruguay
-30 marzo
-Uzbekistan
-7 febbraio
+8 ottobre
+7 luglio
+3 ottobre
+18 ottobre
+30 dicembre
+24 settembre
+14 novembre
+24 settembre
+19 aprile
+22 febbraio
+26 novembre
+28 maggio
+15 ottobre
+13 settembre
+31 ottobre
+24 agosto
+12 settembre
+17 maggio
+14 maggio
+20 novembre
+17 ottobre
+12 marzo
+21 agosto
+9 marzo
+28 maggio
+6 luglio
+12 maggio
+9 aprile
+30 settembre
 
-10
-
-Entrata in vigore
-
+1984 A
+1997 A
+1988 A
 1961
 1994 A
 2002 A
@@ -1054,6 +1041,7 @@ Entrata in vigore
 2000 A
 1979 A
 1975 A
+2012 A
 1994 A
 2001 S
 1986 A
@@ -1064,6 +1052,9 @@ Entrata in vigore
 1962
 1970 A
 
+8 gennaio
+6 gennaio
+5 ottobre
 1° gennaio
 16 gennaio
 30 marzo
@@ -1081,6 +1072,7 @@ Entrata in vigore
 11 dicembre
 15 agosto
 12 agosto
+18 febbraio
 15 gennaio
 27 aprile
 19 novembre
@@ -1091,6 +1083,9 @@ Entrata in vigore
 8 luglio
 29 dicembre
 
+1985
+1998
+1988
 1962
 1995
 2003
@@ -1108,6 +1103,7 @@ Entrata in vigore
 2000
 1979
 1975
+2013
 1995
 1992
 1986
@@ -1118,50 +1114,53 @@ Entrata in vigore
 1962
 1970
 
+3 novembre
+3 maggio
+28 gennaio
+1° giugno
+14 agosto
+13 ottobre
+21 dicembre
+14 febbraio
+17 luglio
+2 luglio
+
 1970 A
 1976 A
 1972
 1965
+2012 A
 1964 A
 1959 A
 1966 A
 1967 A
 1992 A
-1960
-1992 A
-1962 A
-1983 A
-1996 A
 
 1° febbraio
 1° agosto
 27 aprile
 30 agosto
+12 novembre
 11 gennaio
 20 marzo
 15 maggio
 15 ottobre
 30 settembre
-8 gennaio
-12 maggio
-3 giugno
-28 giugno
-7 maggio
 
 1971
 1976
 1972
 1965
+2012
 1965
 1960
 1966
 1967
 1992
-1961
-1992
-1962
-1983
-1996
+
+10
+
+Entrata in vigore
 
 0.277.12
 
@@ -1175,11 +1174,21 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ucraina*
+Uganda*
+Ungheria*
+Uruguay
+Uzbekistan
 Venezuela*
 Vietnam*
 Zambia
 Zimbabwe
 
+10 ottobre
+12 febbraio
+5 marzo
+30 marzo
+7 febbraio
 8 febbraio
 12 settembre
 14 marzo
@@ -1190,16 +1199,31 @@ Zimbabwe
 
 Entrata in vigore
 
+1960
+1992 A
+1962 A
+1983 A
+1996 A
 1995 A
 1995 A
 2002 A
 1994 A
 
+8 gennaio
+12 maggio
+3 giugno
+28 giugno
+7 maggio
 9 maggio
 11 dicembre
 12 giugno
 28 dicembre
 
+1961
+1992
+1962
+1983
+1996
 1995
 1995
 2002
@@ -1207,10 +1231,10 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e
-inglesi si possono consultare sul sito Internet dell’Organizzazione della Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 11
 
