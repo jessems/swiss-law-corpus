@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/745"
 title: "Ordinanza commissionale del 21 agosto 2008 sulle offerte pubbliche di acquisto (Ordinanza commissionale OPA, O-COPA)"
 short: "O-COPA"
 lang: "it"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-745-20100601-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-745-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle offerte pubbliche di acquisto
 954.195.1
 
 (Ordinanza commissionale OPA, O-COPA)
-del 21 agosto 2008 (Stato 1° giugno 2010)
+del 21 agosto 2008 (Stato 1° maggio 2013)
 Approvata il 24 settembre 2008 dalla Commissione federale delle banche1
 
 La Commissione delle offerte pubbliche di acquisto (Commissione),
@@ -126,34 +126,77 @@ f.
 
 le eventuali condizioni cui è subordinata l’offerta.
 
-Art. 6
+Art. 64
 
-Pubblicazione
-(art. 28 lett. a LBVM)
+Lingue
+(art. 28 lett. a e b LBVM)
 
-1 L’annuncio preliminare deve essere redatto in lingua tedesca e francese e diffuso a
+1 L’annuncio preliminare deve essere redatto in lingua tedesca e francese.
+2 Se l’annuncio preliminare è pubblicato o fatto circolare tra gli investitori in un’altra
 
-livello nazionale, pubblicandolo in almeno un giornale di lingua tedesca e in uno di
-lingua francese.
-2 L’annuncio preliminare deve essere trasmesso alla Commissione e ad almeno due
+lingua, questa versione deve corrispondere al testo in lingua tedesca e francese e
+anche tutti gli altri documenti dell’offerta devono essere redatti in questa lingua. I
+documenti dell’offerta in quest’altra lingua devono essere pubblicati in forma
+elettronica secondo l’articolo 6a.
+3 L’offerente è responsabile della corrispondenza tra le varie versioni linguistiche.
 
-dei principali media elettronici che diffondono informazioni borsistiche (fornitore di
-informazioni).
-3 L’annuncio preliminare deve essere trasmesso almeno 90 minuti prima dell’inizio
-delle contrattazioni o dopo la fine delle contrattazioni della borsa presso la quale
-sono quotati i titoli di partecipazione della società mirata.
-4 La Commissione pubblica l’annuncio preliminare sul suo sito Internet.
+4
 
 2
 
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
 Ordinanza commissionale OPA
+
+Art. 6a5
 
 954.195.1
 
+Pubblicazione elettronica
+(art. 28 lett. a e b LBVM)
+
+1 L’annuncio preliminare è diffuso mediante:
+
+a.
+
+pubblicazione sul sito Internet dell’offerente o su un sito Internet dedicato
+all’offerta pubblica;
+
+b.
+
+trasmissione ad almeno due dei principali media elettronici che diffondono
+informazioni borsistiche (fornitori di informazioni); e
+
+c.
+
+trasmissione alla Commissione.
+
+2 L’annuncio preliminare deve essere pubblicato almeno 90 minuti prima dell’inizio
+
+o dopo la fine delle negoziazioni della borsa presso la quale sono quotati i titoli di
+partecipazione della società mirata.
+3 I destinatari dell’offerta devono poter accedere all’annuncio preliminare sul sito
+
+Internet dell’offerente o su un sito Internet dedicato all’offerta pubblica fino
+all’esecuzione dell’offerta.
+4 La Commissione riproduce l’annuncio preliminare sul suo sito Internet.
 5 Unitamente
 
 all’annuncio preliminare bisogna comunicare alla Commissione il
 nome del rappresentante della società in Svizzera.
+
+6 Sono fatte salve le disposizioni sulla pubblicità ad hoc.
+
+Art. 6b6
+
+Pubblicazione nei giornali
+(art. 28 lett. a e b LBVM)
+
+Al più tardi il terzo giorno di borsa che segue la pubblicazione elettronica,
+l’annuncio preliminare è pubblicato contemporaneamente in almeno un giornale di
+lingua tedesca e in uno di lingua francese in modo tale da raggiungere una diffusione
+nazionale.
 Art. 7
 
 Effetti
@@ -169,6 +212,20 @@ un’autorità, in particolare da un’autorità in materia di concorrenza.
 solo se le modifiche sono nel complesso favorevoli ai destinatari (ad es. aumento del
 prezzo dell’offerta, soppressione di condizioni).
 3 Il momento dell’annuncio preliminare è determinante per:
+
+5
+6
+
+Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
+FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
+FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+3
+
+954.195.1
+
+Borse e commercio di valori mobiliari
 
 a.
 
@@ -190,7 +247,11 @@ l’obbligo dell’offerente di osservare il Best Price Rule (art. 10);
 
 e.
 
-il calcolo del termine secondo l’articolo 19 capoverso 1 lettera g.
+il calcolo del termine secondo l’articolo 19 capoverso 1 lettera g.;
+
+f.7
+
+l’obbligo di offrire un’alternativa in contanti (art. 9a).
 
 Art. 8
 
@@ -200,9 +261,10 @@ Momento determinante
 1 L’annuncio preliminare esplica gli effetti giuridici di cui all’articolo 7 di principio
 
 al momento della sua pubblicazione nei giornali.
-2 L’annuncio preliminare esplica questi effetti giuridici già al momento della sua
+2 L’annuncio preliminare esplica questi effetti giuridici al momento della sua pub-
 
-notificazione alla Commissione e al fornitore di informazioni, se la sua pubblicazione nei giornali avviene nei tre giorni di borsa successivi.
+blicazione elettronica, se la sua pubblicazione nei giornali avviene entro il termine di
+cui all’articolo 6b.8
 
 Capitolo 3: Offerta
 Art. 9
@@ -218,12 +280,6 @@ partecipazione e a tutti gli strumenti finanziari cui l’offerta si riferisce.
 società mirata. Se l’offerta si estende inoltre a titoli di partecipazione non quotati
 della società mirata o a strumenti finanziari, il principio della parità di trattamento si
 applica anche ad essi.
-3
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
 3 L’offerente deve badare che sia garantito un adeguato rapporto tra i prezzi offerti
 
 per i differenti titoli di partecipazione e strumenti finanziari.
@@ -234,14 +290,51 @@ finanziari fino alla fine del termine suppletivo (art. 14 cpv. 5), ma non necess
 
 di sottoporre un’offerta, l’offerente può fissare liberamente il prezzo dell’offerta. Al
 riguardo deve badare che sia garantito un adeguato rapporto tra i prezzi offerti per i
+7
+8
+
+4
+
+Introdotta dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
+FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+Ordinanza commissionale OPA
+
+954.195.1
+
 differenti titoli di partecipazione e strumenti finanziari. Se non può soddisfare tutte
 le dichiarazioni di accettazione, l’offerente le deve prendere in considerazione
 proporzionalmente.
-6 Se riguarda i titoli di partecipazione il cui acquisto esigerebbe l’obbligo di sotto-
+6 Se riguarda titoli di partecipazione il cui acquisto esigerebbe l’obbligo di sotto-
 
-porre un’offerta, l’offerta deve estendersi a tutti i titoli di partecipazione quotati
-della società mirata. Il prezzo dell’offerta deve essere conforme alle regole
-sull’offerta obbligatoria.
+porre un’offerta (offerta di cambiamento di controllo), l’offerta deve estendersi a
+tutti i titoli di partecipazione quotati della società mirata. Il prezzo dell’offerta deve
+essere conforme alle regole sull’offerta obbligatoria, ad eccezione dell’articolo 43
+capoverso 2 OBVM-FINMA9.10
+Art. 9a11
+
+Offerte di permuta volontarie
+(art. 24 cpv. 2, 28 lett. c LBVM)
+
+1 Per le offerte volontarie il cui prezzo è costituito interamente o parzialmente da
+
+valori mobiliari, l’offerente deve offrire agli azionisti un pagamento integrale in
+contanti (alternativa in contanti), se tra la pubblicazione dell’offerta e la sua esecuzione acquista, pagandoli in contanti, titoli di partecipazione della società mirata.
+2 Per le offerte di cambiamento di controllo il cui prezzo è costituito interamente o
+
+parzialmente da valori mobiliari, l’offerente deve offrire agli azionisti un’alternativa
+in contanti, se nei 12 mesi precedenti la pubblicazione dell’offerta ha acquistato,
+pagandoli in contanti, titoli di partecipazione della società mirata che rappresentano
+il 10 per cento o più del capitale azionario o di partecipazione della società mirata.
+Art. 9b12
+
+Valore dell’alternativa in contanti
+(art. 24 cpv. 2, 28 lett. c LBVM)
+
+Per tutte le offerte di permuta i valori mobiliari e l’alternativa in contanti offerti
+possono avere un valore distinto.
 Art. 10
 
 Best Price Rule
@@ -255,14 +348,33 @@ dell’offerta (Best Price Rule).
 2 Il Best Price Rule si applica anche all’acquisto di strumenti finanziari e a offerte
 
 riguardanti strumenti finanziari.
+
+9
+10
+11
+12
+
+RS 954.193
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
+FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
+FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+5
+
+954.195.1
 Art. 11
+
+Borse e commercio di valori mobiliari
 
 Operazioni effettuate d’intesa o come gruppi organizzati
 (art. 24 cpv. 3 e 28 lett. f LBVM)
 
 1 Alle persone che, in vista di un’offerta, agiscono d’intesa o come gruppo organiz-
 
-zato con l’offerente si applica per analogia l’articolo 10 capoversi 1 e 2 OBVMFINMA4.
+zato con l’offerente si applica per analogia l’articolo 10 capoversi 1 e 2 OBVMFINMA13.
 2 Non si presume che il rappresentante dell’offerente agisca d’intesa o in un gruppo
 
 organizzato con l’offerente.
@@ -274,26 +386,12 @@ Obblighi delle persone che collaborano con l’offerente
 1 Le persone che collaborano con l’offerente conformemente all’articolo 11 devono
 
 rispettare:
-
-4
-
-4
-
 a.
 
 le norme in materia di trasparenza (art. 23);
 
-b.
-
-le norme concernenti la parità di trattamento, in particolare il Best Price Rule
-(art. 10);
-
-RS 954.193
-
-Ordinanza commissionale OPA
-
-954.195.1
-
+b.14 le norme concernenti la parità di trattamento, in particolare l’obbligo di
+offrire un’alternativa in contanti e il Best Price Rule (art. 9a e 10);
 c.
 
 le norme di lealtà (art. 13 cpv. 1);
@@ -316,7 +414,7 @@ Condizioni dell’offerta
 
 1 In caso di interesse giustificato da parte dell’offerente, l’offerta può essere subor-
 
-dinata a condizioni. Alle offerte obbligatorie si applica l’articolo 36 OBVMFINMA5.
+dinata a condizioni. Alle offerte obbligatorie si applica l’articolo 36 OBVMFINMA15.
 2 In linea di massima, l’offerta può essere subordinata solo a condizioni sulla cui
 
 realizzazione l’offerente stesso non può esercitare un’influenza determinante.
@@ -326,9 +424,25 @@ deve prendere tutte le misure ragionevoli affinché le condizioni si realizzino.
 4 L’offerente può rinunciare, in ogni momento, a singole o a tutte le condizioni.
 
 L’esecuzione dell’offerta comporta la rinuncia a tutte le condizioni ancora in sospeso.
-5 In linea di massima, al momento della pubblicazione dell’esito intermedio (art. 44
 
-cpv. 2), l’offerente deve constatare:
+13
+14
+15
+
+6
+
+RS 954.193
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+RS 954.193
+
+Ordinanza commissionale OPA
+
+954.195.1
+
+5 In linea di massima, con l’annuncio definitivo dell’esito intermedio (art. 44 cpv. 2),
+
+l’offerente deve constatare:16
 a.
 
 che le condizioni dell’offerta sono adempiute; o
@@ -354,20 +468,10 @@ Durata dell’offerta
 (art. 27 cpv. 2 e 28 lett. e LBVM)
 
 1 L’offerta può essere accettata solo dopo un termine di carenza.
-2 Di regola il termine di carenza è di dieci giorni di borsa a decorrere dalla pubblica-
+2 Di regola il termine di carenza è di dieci giorni di borsa a decorrere dalla pubbli-
 
-zione del prospetto dell’offerta e può essere prolungato o ridotto dalla Commissione.
-
-5
-
-RS 954.193
-
-5
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
+cazione del prospetto dell’offerta nei giornali. Esso può essere prolungato o ridotto
+dalla Commissione.17
 3 L’offerta deve restare aperta almeno 20 giorni di borsa. Su richiesta dell’offerente
 
 questo termine è ridotto fino a dieci giorni di borsa se:
@@ -389,15 +493,32 @@ necessaria l’approvazione della Commissione. La Commissione può adeguare lo
 scadenzario di un’offerta, se interessi preponderanti lo giustificano.
 5 Se l’offerta ha un esito positivo, l’offerente deve concedere il diritto di accettarla
 
-successivamente durante dieci giorni di borsa dopo la pubblicazione dell’esito
-intermedio (termine suppletivo). Ciò vale anche in caso di offerta incondizionata.
+successivamente durante dieci giorni di borsa dopo l’annuncio definitivo dell’esito
+intermedio (termine suppletivo). Ciò vale anche in caso di offerta incondizionata.18
 6 Di regola l’esecuzione dell’offerta deve avere luogo al più tardi il decimo giorno di
 
 borsa dopo lo spirare del termine suppletivo. Se l’offerta rimane subordinata a
 condizioni (art. 13 cpv. 5), previa approvazione della Commissione, l’offerta può
 essere sospesa. Il momento dell’esecuzione dell’offerta deve essere indicato nel
 prospetto dell’offerta.
+
+16
+17
+18
+
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+7
+
+954.195.1
 Art. 15
+
+Borse e commercio di valori mobiliari
 
 Modifica dell’offerta
 (art. 28 lett. e LBVM)
@@ -406,11 +527,7 @@ Modifica dell’offerta
 
 favorevole ai destinatari (ad es. aumento del prezzo dell’offerta, soppressione di
 condizioni).
-2 L’articolo
-
-18 capoversi 1 e 3 si applica alla pubblicazione della modifica
-
-dell’offerta.
+2 Alla pubblicazione della modifica dell’offerta si applica l’articolo 18.19
 3 La modifica deve essere pubblicata al più tardi l’ultimo giorno di borsa del termine
 
 dell’offerta che precede l’apertura della borsa.
@@ -419,6 +536,8 @@ dell’offerta che precede l’apertura della borsa.
 spirare dell’offerta, il termine dell’offerta è prolungato in modo che dal momento
 della pubblicazione della modifica l’offerta resti aperta ancora dieci giorni di borsa.
 Entrambi i termini vengono ridotti a cinque giorni di borsa, se il rapporto del consiglio di amministrazione della società mirata è pubblicato con la modifica.
+5 Per il rispetto dei termini è determinante la pubblicazione elettronica.20
+
 Art. 16
 
 Termine di recesso in caso di offerta vietata
@@ -426,12 +545,6 @@ Termine di recesso in caso di offerta vietata
 
 Se un’offerta è vietata, il destinatario dell’offerta può, entro il termine di un anno dal
 momento in cui la decisione è cresciuta in giudicato, recedere per scritto dal contratto o annullare una vendita già eseguita.
-
-6
-
-Ordinanza commissionale OPA
-
-954.195.1
 
 Capitolo 4: Prospetto dell’offerta
 Sezione 1: In generale
@@ -449,18 +562,29 @@ natari dell’offerta, l’offerente deve completare il prospetto dell’offerta
 3 L’offerente deve sottoporre il prospetto ed eventuali aggiunte alla verifica della
 
 Commissione al più tardi il giorno della pubblicazione.
-Art. 18
 
-Pubblicazione dell’offerta
-(art. 24 cpv. 1 e 28 lett. b LBVM)
+19
+20
 
-1 Il prospetto dell’offerta nonché eventuali aggiunte devono essere redatti in lingua
+8
 
-tedesca e francese e diffusi a livello nazionale, pubblicandoli in almeno un giornale
-di lingua tedesca e in uno di lingua francese.
-2 In luogo del prospetto integrale dell’offerta, l’offerente può pubblicare un annuncio
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
+FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
 
-in almeno un giornale di lingua tedesca e in uno di lingua francese, purché contenga:
+Ordinanza commissionale OPA
+
+Art. 1821
+
+954.195.1
+
+Pubblicazione del prospetto dell’offerta
+
+1 Al prospetto dell’offerta si applicano gli articoli 6–6b.
+2 In luogo del prospetto integrale dell’offerta, l’offerente può pubblicare nei giornali
+un annuncio, che contenga:
+
 a.
 
 le indicazioni secondo l’articolo 5 capoverso 2;
@@ -471,7 +595,7 @@ le indicazioni secondo l’articolo 30 capoverso 3, purché il rapporto del cons
 
 c.
 
-l’indirizzo esatto del sito Internet attraverso cui è possibile accedere gratuitamente al prospetto integrale dell’offerta in lingua tedesca e francese nonché il luogo in cui è disponibile rapidamente e gratuitamente;
+l’indirizzo esatto del sito Internet attraverso cui è possibile accedere gratuitamente al prospetto integrale dell’offerta nonché il luogo in cui è disponibile rapidamente e gratuitamente;
 
 d.
 
@@ -485,21 +609,6 @@ f.
 
 ulteriori indicazioni richieste dalla Commissione.
 
-3 Il prospetto dell’offerta, l’annuncio dell’offerta e le eventuali aggiunte al prospetto
-
-dell’offerta devono inoltre essere trasmessi alla Commissione nonché ad almeno due
-fornitori d’informazioni. La loro notifica deve avvenire almeno 90 minuti prima o
-dopo l’inizio o la fine delle negoziazioni della borsa presso la quale sono quotati i
-titoli di partecipazione della società mirata. La Commissione pubblica il prospetto
-dell’offerta, l’annuncio dell’offerta nonché le eventuali aggiunte al prospetto
-dell’offerta sul suo sito Internet.
-
-7
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
 Sezione 2: Contenuto
 Art. 19
 
@@ -507,6 +616,8 @@ Informazioni sull’offerente
 (art. 24 cpv. 1 e 28 lett. b LBVM)
 
 1 Il prospetto dell’offerta contiene le seguenti informazioni:
+
+21
 
 a.
 
@@ -540,10 +651,23 @@ g.
 il numero dei titoli di partecipazione della società mirata e degli strumenti finanziari riferiti a tali titoli acquistati o venduti dall’offerente nei dodici mesi
 precedenti l’offerta, con indicazione del prezzo più elevato degli acquisti.
 
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+9
+
+954.195.1
+
+Borse e commercio di valori mobiliari
+
 2 Per le indicazioni di cui al capoverso 1 lettere f e g, gli strumenti finanziari e le
 
-indicazioni secondo l’articolo 21 capoversi 2 e 3 OBVM-FINMA6 devono essere
+indicazioni secondo l’articolo 21 capoversi 2 e 3 OBVM-FINMA22 devono essere
 presentati separatamente.
+3 Per le offerte di permuta, le informazioni secondo il capoverso 1 lettera g devono
+
+essere indicate separatamente per i titoli di partecipazione acquistati in contanti e
+quelli acquistati in cambio di valori mobiliari.23
 Art. 20
 
 Informazioni sul finanziamento dell’offerta
@@ -570,16 +694,6 @@ Informazioni sull’oggetto e sul prezzo dell’offerta
 indica i titoli di partecipazione nonché gli strumenti finanziari che sono oggetto
 dell’offerta; in caso di offerta parziale, esso indica anche il numero massimo di titoli
 di partecipazione e strumenti finanziari che dovrebbero essere acquistati.
-6
-
-8
-
-RS 954.193
-
-Ordinanza commissionale OPA
-
-954.195.1
-
 2 Il prospetto indica il prezzo offerto per titolo di partecipazione e strumento finan-
 
 ziario, oppure, in caso di un’offerta pubblica di permuta, il tasso di conversione.
@@ -602,6 +716,11 @@ Informazioni sulla società mirata
 
 1 Il prospetto dell’offerta contiene indicazioni su:
 
+22
+23
+
+10
+
 a.
 
 le intenzioni di principio dell’offerente in merito alla società mirata;
@@ -609,6 +728,14 @@ le intenzioni di principio dell’offerente in merito alla società mirata;
 b.
 
 gli accordi tra l’offerente e la società mirata, i suoi organi e i suoi azionisti.
+
+RS 954.193
+Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
+FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+Ordinanza commissionale OPA
+
+954.195.1
 
 2 L’offerente deve confermare nel prospetto dell’offerta che la società mirata non gli
 
@@ -656,13 +783,6 @@ tre anni.
 
 mente gli ultimi tre rapporti annuali della società, i cui valori mobiliari sono offerti
 in permuta, nonché l’ultimo rapporto intermedio.
-
-9
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
 4 Il prospetto dell’offerta contiene inoltre indicazioni su cambiamenti importanti
 
 della situazione patrimoniale, finanziaria e reddituale nonché delle prospettive
@@ -675,12 +795,22 @@ valori mobiliari sono offerti in permuta.
 6 In caso di offerta di permuta di valori mobiliari non quotati in borsa o il cui merca-
 
 to è illiquido, il prospetto dell’offerta deve contenere una valutazione dei valori
-mobiliari offerti in permuta (art. 44 OBVM-FINMA7).
+mobiliari offerti in permuta (art. 44 OBVM-FINMA24).
 7 I valori mobiliari offerti in permuta quotati in una borsa estera, sono considerati
 
 «quotati in borsa» ai sensi del presente articolo solo se le condizioni per la quotazione nella borsa estera sono equivalenti a quelle per la quotazione in una borsa
 svizzera.
+
+24
+
+RS 954.193
+
+11
+
+954.195.1
 Art. 25
+
+Borse e commercio di valori mobiliari
 
 Ulteriori informazioni
 (art. 24 cpv. 1 e 28 lett. b LBVM)
@@ -690,8 +820,8 @@ Ulteriori informazioni
 ne il dispositivo della decisione della Commissione.
 2 Se del caso, il prospetto dell’offerta indica entro quale termine e a quali condizioni
 
-un azionista che dimostra di detenere una partecipazione di almeno il 2 per cento dei
-diritti di voto della società, esercitabili o no:
+un azionista che dimostra di detenere una partecipazione di almeno il 3 per cento dei
+diritti di voto della società mirata, esercitabili o no:25
 a.
 
 può chiedere la qualità di parte;
@@ -712,24 +842,12 @@ Controllore
 
 1 I commercianti di valori mobiliari e le società di revisione abilitate a controllare i
 
-commercianti di valori mobiliari (art. 26 della LF del 22 giu. 20078 sulla vigilanza
+commercianti di valori mobiliari (art. 26 della LF del 22 giu. 200726 sulla vigilanza
 dei mercati finanziari, LFINMA) sono autorizzati a verificare le offerte.
 2 Il controllore deve essere indipendente dall’offerente, dalla società mirata e dalle
 persone che agiscono d’intesa con essi.
 
-7
-8
-
-10
-
-RS 954.193
-RS 956.1
-
-Ordinanza commissionale OPA
-
 Art. 27
-
-954.195.1
 
 Compiti del controllore prima della pubblicazione dell’offerta
 (art. 25 e 28 lett. d LBVM)
@@ -764,7 +882,20 @@ rapporto nel prospetto dell’offerta.
 
 cpv. 2), il controllore allestisce anche in questo caso un breve rapporto. Questo
 rapporto deve essere pubblicato con le aggiunte o le modifiche.
+25
+26
+
+12
+
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+RS 956.1
+
+Ordinanza commissionale OPA
+
 Art. 28
+
+954.195.1
 
 Compiti del controllore dopo la pubblicazione dell’offerta
 (art. 25 e 28 lett. d LBVM)
@@ -786,10 +917,9 @@ c.
 
 se l’offerta con esito positivo si è svolta correttamente;
 
-d.
+d.27
 
-il rispetto del Best Price Rule (art. 10) dal momento della pubblicazione
-dell’offerta e durante i sei mesi successivi allo spirare del termine suppletivo.
+il rispetto degli articoli 9a e 10.
 
 2
 
@@ -812,12 +942,6 @@ presenta un rapporto speciale.
 
 presentargli un pertinente rapporto.
 
-11
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
 Capitolo 6:
 Rapporto del consiglio di amministrazione della società mirata
 Art. 30
@@ -836,18 +960,31 @@ le ripercussioni dell’offerta sulla società mirata e sui suoi azionisti. In c
 
 zioni concrete sui risultati attesi della società mirata, il rapporto deve presentare le
 basi di queste informazioni e le ipotesi più importanti su cui si fondano le previsioni.
+
+27
+
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+13
+
+954.195.1
+
+Borse e commercio di valori mobiliari
+
 3 Il rapporto può raccomandare di accettare o di respingere l’offerta; può tuttavia
 
 anche presentare i vantaggi e gli svantaggi dell’offerta, senza formulare raccomandazioni.
 4 Il rapporto comprende una motivazione chiara e indica tutti gli elementi essenziali
 
 che hanno influenzato la presa di posizione. Esso indica il rapporto dei voti.
-5 Se la raccomandazione del consiglio di amministrazione della società mirata si
+5 Se la raccomandazione del consiglio di amministrazione si fonda su una valuta-
 
-fonda su una valutazione di terzi (fairness opinion), questa costituirà parte integrante
-del rapporto. Le basi e il metodo di valutazione nonché i parametri applicati dovranno essere resi noti. Il rapporto contiene un riferimento all’indirizzo esatto del sito
-Internet attraverso cui è possibile accedere gratuitamente alla fairness opinion in
-lingua tedesca e francese nonché il luogo in cui è disponibile rapidamente e gratuitamente.
+zione di terzi (fairness opinion), questa costituirà parte integrante del rapporto. Le
+basi e il metodo di valutazione nonché i parametri applicati dovranno essere resi
+noti. Il rapporto contiene l’indirizzo esatto del sito Internet attraverso cui è possibile
+accedere gratuitamente alla fairness opinion nonché il luogo in cui è disponibile
+rapidamente e gratuitamente.28
 6 I terzi incaricati di allestire una fairness opinion devono essere particolarmente
 
 qualificati e indipendenti dall’offerente, dalla società mirata e dalle persone che
@@ -869,14 +1006,7 @@ dall’assemblea generale in applicazione dell’articolo 29 capoverso 2 LBVM.
 
 se il revisore legale della società mirata attesta che interessi societari manifestamente
 preponderanti giustificano questa omissione e descrive questi interessi.
-
-12
-
-Ordinanza commissionale OPA
-
 Art. 32
-
-954.195.1
 
 Conflitti di interessi
 (art. 29 cpv. 1 e 3 LBVM)
@@ -885,6 +1015,10 @@ Conflitti di interessi
 
 zione generale sussistano eventuali conflitti di interessi.
 2 In particolare deve indicare se i singoli membri del consiglio di amministrazione:
+
+28
+
+14
 
 a.
 
@@ -906,27 +1040,33 @@ e.
 
 esercitano il loro mandato secondo le istruzioni dell’offerente.
 
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+Ordinanza commissionale OPA
+
+954.195.1
+
 3 Il rapporto indica pure le conseguenze dell’offerta per i singoli membri del consi-
 
 glio di amministrazione e della direzione generale, in particolare riguardo all’indennizzo in caso di continuazione o cessazione della loro attività.
 4 In caso di conflitti di interessi, il rapporto indica le misure che la società mirata ha
 
 adottato per impedire che questi conflitti pregiudichino i destinatari dell’offerta.
-Art. 33
+Art. 3329
 
 Pubblicazione del rapporto
-(art. 29 cpv. 1 e 3 LBVM)
 
 1 Il rapporto può essere pubblicato nel prospetto dell’offerta.
-2 Se non è già pubblicato nel prospetto dell’offerta, il rapporto deve essere pubblica-
+2 Se non è pubblicato nel prospetto dell’offerta, il rapporto deve essere pubblicato al
 
-to in lingua tedesca e francese al più tardi il quindicesimo giorno di borsa che segue
-la pubblicazione del prospetto dell’offerta in almeno due dei giornali nei quali
-l’offerta è stata pubblicata in modo tale da raggiungere una diffusione nazionale.
-3 In luogo del rapporto integrale può essere pubblicato un rapporto in forma abbre-
+più tardi il quindicesimo giorno di borsa che segue la pubblicazione elettronica del
+prospetto dell’offerta. Al rapporto si applicano gli articoli 6–6b. La società mirata
+pubblica il rapporto negli stessi giornali in cui è stata pubblicata l’offerta. Per il
+rispetto dei termini è determinante la pubblicazione elettronica.
+3 In luogo del rapporto integrale può essere pubblicato, negli stessi giornali in cui è
 
-viata in almeno un giornale di lingua tedesca e in uno di lingua francese nei quali
-l’offerta è stata pubblicata, purché contenga le indicazioni seguenti:
+stata pubblicata l’offerta, un rapporto in forma abbreviata, che contenga le indicazioni seguenti:
 a.
 
 la ragione sociale e la sede dell’offerente e della società mirata;
@@ -937,26 +1077,11 @@ le indicazioni secondo l’articolo 30 capoverso 3;
 
 c.
 
-l’indirizzo esatto del sito Internet attraverso cui è possibile accedere gratuitamente al rapporto integrale in lingua tedesca e francese nonché il luogo in
-cui è disponibile rapidamente e gratuitamente.
+l’indirizzo esatto del sito Internet attraverso cui è possibile accedere gratuitamente al rapporto integrale nonché il luogo in cui è disponibile rapidamente e gratuitamente.
 
-4 Il rapporto e l’eventuale rapporto in forma abbreviata devono inoltre essere tra-
+4 Alla pubblicazione delle aggiunte al rapporto si applicano i capoversi 1 e 2.
 
-smessi alla Commissione e ad almeno due fornitori d’informazioni. La loro notifica
-deve avvenire almeno 90 minuti prima o dopo l’inizio o la fine delle negoziazioni
-della borsa presso la quale sono quotati i titoli di partecipazione della società mirata.
-La Commissione pubblica il rapporto e l’eventuale rapporto in forma abbreviata sul
-suo sito Internet.
-5 I capoversi 1, 2 e 4 si applicano per analogia alla pubblicazione delle aggiunte al
-
-rapporto.
-
-13
-
-954.195.1
 Art. 34
-
-Borse e commercio di valori mobiliari
 
 Modifica dell’offerta
 (art. 29 cpv. 1 e 3 LBVM)
@@ -974,7 +1099,18 @@ Obbligo di notifica
 (art. 29 cpv. 2 e 3 LBVM)
 
 Dal momento in cui un’offerta viene pubblicata, la società mirata notifica preventivamente alla Commissione tutti i provvedimenti di difesa che intende prendere.
+
+29
+
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+15
+
+954.195.1
 Art. 36
+
+Borse e commercio di valori mobiliari
 
 Provvedimenti di difesa illeciti
 (art. 29 cpv. 2 LBVM)
@@ -986,9 +1122,6 @@ importanti.
 2 La società mirata agisce in modo illecito, quando in assenza di una deliberazione
 
 dell’assemblea generale:
-
-14
-
 a.
 
 vende o acquista beni il cui valore o prezzo corrisponde a oltre il 10 per cento della somma di bilancio o beni che contribuiscono per oltre il 10 per cento
@@ -1012,10 +1145,6 @@ emette azioni sulla base del capitale autorizzato senza diritto di opzione degli
 azioni nel caso di un’offerta. Questa disposizione si applica pure
 all’emissione di obbligazioni con diritti di conversione o d’opzione sulla base di un capitale condizionale, senza diritto di sottoscrizione prioritario degli
 azionisti;
-
-Ordinanza commissionale OPA
-
-954.195.1
 
 e.
 
@@ -1045,6 +1174,12 @@ Provvedimenti di difesa inammissibili
 
 I provvedimenti di difesa che violano in modo manifesto il diritto societario costituiscono provvedimenti inammissibili ai sensi dell’articolo 29 capoverso 3 LBVM.
 
+16
+
+Ordinanza commissionale OPA
+
+954.195.1
+
 Capitolo 8: Dichiarazione delle transazioni
 Art. 38
 
@@ -1072,11 +1207,7 @@ Art. 39
 Obbligo di dichiarazione degli azionisti principali
 (art. 31 cpv. 1- 3 e 5 LBVM)
 
-La Commissione può ordinare che sottostà all’obbligo di dichiarazione ai sensi del
-presente capitolo anche:
-
-9
-
+Sottostanno all’obbligo di dichiarazione anche:30
 a.
 
 chiunque detiene direttamente o indirettamente una partecipazione di almeno
@@ -1085,23 +1216,16 @@ società, i cui valori mobiliari sono offerti in permuta;
 
 b.
 
-chiunque agisce d’intesa con terzi ai sensi dell’articolo 10 OBVM-FINMA9
+chiunque agisce d’intesa con terzi ai sensi dell’articolo 10 OBVM-FINMA31
 e detiene quindi una partecipazione di almeno il 3 per cento ai sensi della
 lettera a.
 
-RS 954.193
-
-15
-
-954.195.1
 Art. 40
-
-Borse e commercio di valori mobiliari
 
 Applicazione dell’OBVM-FINMA sulle borse
 (art. 31 LBVM)
 
-Gli articoli 9–18 OBVM-FINMA10 si applicano per analogia all’obbligo di dichiarazione previsto nel presente capitolo.
+Gli articoli 9–18 OBVM-FINMA32 si applicano per analogia all’obbligo di dichiarazione previsto nel presente capitolo.
 Art. 41
 
 Contenuto della dichiarazione
@@ -1109,15 +1233,33 @@ Contenuto della dichiarazione
 
 La dichiarazione deve essere fatta quotidianamente e per ogni transazione contiene
 le indicazioni seguenti:
+
+30
+31
+32
+33
+
 a.
 
 oggetto della transazione (titoli di partecipazione o strumenti finanziari con
-le indicazioni di cui all’art. 21 cpv. 2 e 3 OBVM-FINMA11);
+le indicazioni di cui all’art. 21 cpv. 2 e 3 OBVM-FINMA33);
 
 b.
 
 genere della transazione (acquisto, alienazione, prestiti su titoli e operazioni
 simili di cui all’art. 14 OBVM-FINMA, esercizio di strumenti finanziari ecc.);
+
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+RS 954.193
+RS 954.193
+RS 954.193
+
+17
+
+954.195.1
+
+Borse e commercio di valori mobiliari
 
 c.
 
@@ -1156,28 +1298,21 @@ Art. 44
 Pubblicazione dell’esito intermedio
 (art. 27 e 28 lett. c LBVM)
 
-1 L’offerente comunica l’esito intermedio provvisorio dell’offerta il primo giorno di
+1 Il primo giorno di borsa che segue lo spirare dell’offerta l’offerente ne comunica
 
-borsa che segue lo spirare dell’offerta nel modo più esatto possibile, all’organo per
-la pubblicità, alla Commissione e ad almeno due fornitori di informazioni. La Commissione riproduce l’esito intermedio provvisorio sul suo sito Internet.
-10
-11
+nel modo più esatto possibile l’esito intermedio all’organo per la pubblicità e lo
+pubblica secondo l’articolo 6a (annuncio provvisorio dell’esito intermedio). La
+Commissione riproduce l’annuncio provvisorio dell’esito intermedio sul suo sito
+Internet.34
+2 L’annuncio definitivo dell’esito intermedio deve essere pubblicato secondo l’arti-
 
-16
-
-RS 954.193
-RS 954.193
-
-Ordinanza commissionale OPA
-
-954.195.1
-
-2 L’esito intermedio esatto deve essere pubblicato negli stessi giornali sui quali è
-
-stata pubblicata l’offerta al più tardi il quarto giorno di borsa dopo lo spirare
-dell’offerta. La Commissione riproduce l’esito intermedio definitivo sul suo sito
-Internet.
+colo 6b al più tardi il quarto giorno di borsa dopo lo spirare dell’offerta. La Commissione riproduce l’annuncio definitivo dell’esito intermedio sul suo sito Internet.35
 3 L’annuncio dell’esito intermedio deve indicare:
+
+34
+35
+
+18
 
 a.
 
@@ -1191,27 +1326,40 @@ la partecipazione globale dell’offerente alla società mirata allo spirare
 dell’offerta (diritti di voto – esercitabili o no – e capitale) in percento di tutti
 i titoli di partecipazione della società mirata (tasso di partecipazione).
 
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+Ordinanza commissionale OPA
+
+954.195.1
+
 4 Queste indicazioni devono essere pubblicate per ogni categoria di titoli di parteci-
 
 pazione e ogni strumento finanziario cui si estende l’offerta nonché per il capitale
 globale.
-Art. 45
+5 L’articolo 6 si applica alla pubblicazione dell’esito intermedio.36
+
+Art. 4537
 
 Offerta condizionale
 (art. 27 e 28 lett. c LBVM)
 
-In caso di offerta condizionale, la notifica dell’esito intermedio definitivo e
-dell’esito finale deve indicare di volta in volta se le condizioni sono adempiute.
-Art. 46
+In caso di offerta condizionale, nell’annuncio definitivo dell’esito intermedio e
+dell’esito finale occorre indicare di volta in volta se le condizioni sono adempiute.
+Art. 4638
 
 Termine suppletivo
 (art. 27 cpv. 2 e 28 lett. c LBVM)
 
-1 Se l’offerta ha esito positivo, la notifica deve menzionare il diritto di accettare
-successivamente l’offerta entro dieci giorni di borsa (art. 14 cpv. 5).
-2 Tale termine suppletivo di dieci giorni di borsa decorre dalla pubblicazione della
+1 Se l’offerta ha esito positivo, l’annuncio deve menzionare il diritto di accettare
 
-notifica dell’esito intermedio definitivo.
+successivamente l’offerta entro dieci giorni di borsa (art. 14 cpv. 5).
+2 Tale
+
+termine suppletivo di dieci giorni di borsa decorre dalla pubblicazione
+dell’annuncio definitivo dell’esito intermedio.
 Art. 47
 
 Pubblicazione dell’esito finale
@@ -1230,12 +1378,6 @@ genere e quantità dei titoli di partecipazione detenuti.
 
 2 Per il resto si applica l’articolo 44.
 
-17
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
 Capitolo 10: Offerte concorrenti
 Art. 48
 
@@ -1248,6 +1390,23 @@ l’ultima offerta è denominata «offerta concorrente» e l’offerta precedent
 2 Salvo eccezioni previste nel presente capitolo, l’offerta concorrente è sottoposta a
 
 tutte le disposizioni applicabili alle offerte pubbliche di acquisto.
+36
+37
+38
+
+Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
+FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+19
+
+954.195.1
+
+Borse e commercio di valori mobiliari
+
 3 Se le disposizioni relative al prezzo minimo si applicano all’offerta concorrente, il
 
 corso della borsa secondo l’articolo 32 capoverso 4 LBVM corrisponde al corso
@@ -1294,16 +1453,12 @@ iniziale.
 
 dell’offerta deve essere pubblicato al più tardi il quinto giorno di borsa successivo.
 La Commissione può prorogare il termine per motivi importanti.
+2bis Sono applicabili gli articoli 6–6b. Per il rispetto dei termini è determinante la
+pubblicazione elettronica.39
 3 L’offerta concorrente dura quanto l’offerta iniziale, ma almeno dieci giorni di
 borsa.
 
-18
-
-Ordinanza commissionale OPA
-
 Art. 51
-
-954.195.1
 
 Effetti
 (art. 30 LBVM)
@@ -1312,6 +1467,17 @@ Effetti
 
 prorogata senz’altro fino allo spirare dell’offerta concorrente. Ciò vale anche quando
 l’offerta iniziale spira dopo l’offerta concorrente.
+39
+
+20
+
+Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
+FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+Ordinanza commissionale OPA
+
+954.195.1
+
 2 In caso di pubblicazione di un’offerta concorrente, i destinatari possono revocare le
 
 loro dichiarazioni di accettazione dell’offerta iniziale fino al suo spirare.
@@ -1366,7 +1532,8 @@ non rispetta l’obbligo della Commissione di cui al capoverso 1;
 b.
 
 non rispetta la sua dichiarazione di cui al capoverso 1 lettera b.
-19
+
+21
 
 954.195.1
 
@@ -1422,10 +1589,15 @@ Parti
 
 mirata hanno qualità di parti nella procedura.
 2 In caso di diverse offerte, ogni offerente ha qualità di parte nella procedura.
-3 L’azionista che dimostra di detenere una partecipazione di almeno il 2 per cento
+3 L’azionista che dimostra di detenere una partecipazione di almeno il 3 per cento
 
-dei diritti di voto, esercitabili o no (azionista qualificato), della società mirata, ha
-qualità di parte se:
+dei diritti di voto della società mirata, esercitabili o no (azionista qualificato), ha
+qualità di parte se:40
+
+40
+
+22
+
 a.
 
 ne fa richiesta alla Commissione conformemente all’articolo 57; oppure
@@ -1434,68 +1606,89 @@ b.
 
 fa opposizione conformemente all’articolo 58.
 
-4 La partecipazione secondo il capoverso 3 deve essere detenuta:
-
-20
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
 
 Ordinanza commissionale OPA
 
 954.195.1
 
+4 La partecipazione secondo il capoverso 3 deve essere detenuta:
+
 a.
 
-nella procedura concernente la verifica dell’offerta (art. 59 e 60): dal momento della pubblicazione dell’annuncio preliminare o, se non è stata pubblicato nessun annuncio preliminare, dal momento della pubblicazione del
-prospetto dell’offerta;
+nella procedura concernente la verifica dell’offerta (art. 59 e 60): dal
+momento della pubblicazione elettronica dell’annuncio preliminare o, se non
+è stato pubblicato nessun annuncio preliminare, dal momento della pubblicazione elettronica del prospetto dell’offerta;
 
 b.
 
 nella procedura concernente l’obbligo di presentare un’offerta (art. 61): dal
-momento della pubblicazione della presa di posizione del consiglio di amministrazione.
+momento della pubblicazione elettronica della presa di posizione del consiglio di amministrazione.41
 
 Art. 57
 
 Richiesta di un azionista qualificato
 (art. 33b cpv. 3 LBVM)
 
-1 La richiesta di un azionista qualificato per ottenere la qualità di parte deve essere
+1 La richiesta di un azionista qualificato di ottenere la qualità di parte deve essere
 
 presentata alla Commissione entro cinque giorni di borsa:
 a.
 
-dalla pubblicazione del prospetto dell’offerta o, se l’offerta è oggetto di una prima decisione della Commissione pubblicata prima del prospetto
-dell’offerta, dalla pubblicazione di questa decisione; oppure
+dalla pubblicazione del prospetto dell’offerta nei giornali o, se l’offerta è
+oggetto di una prima decisione della Commissione pubblicata prima del prospetto dell’offerta, dalla pubblicazione del dispositivo della decisione nei
+giornali; oppure
 
 b.
 
 dalla pubblicazione della presa di posizione del consiglio di amministrazione
-della società mirata nella procedura riguardante l’obbligo di presentare
-un’offerta (art. 61).
+della società mirata nei giornali nella procedura concernente l’obbligo di
+presentare un’offerta (art. 61).42
 
 2 Con la richiesta deve essere fornita la prova della partecipazione del richiedente.
 3 La Commissione può esigere ad ogni momento dall’azionista la prova che detiene
 
-sempre almeno il 2 per cento dei diritti di voto della società mirata, esercitabili o no.
+sempre almeno il 3 per cento dei diritti di voto della società mirata, esercitabili o
+no.43
 4 La qualità di parte sussiste anche per altre eventuali decisioni in relazione alla
-
 relativa offerta, purché sia data la partecipazione di cui all’articolo 56 capoverso 3.
+
 Art. 58
 
 Opposizione di un azionista qualificato
 (art. 23 cpv. 1 e 5, 28 lett. g LBVM)
 
-1 Un azionista qualificato che sinora non ha preso parte alla procedura, può fare
+1 Un azionista qualificato che sinora non ha preso parte alla procedura può fare
 
 opposizione presso la Commissione:
+
+41
+42
+43
+
 a.
 
-contro la prima decisione della Commissione relativa all’offerta, purché sia
-pubblicata prima del prospetto dell’offerta o contemporaneamente allo stesso: entro un termine di cinque giorni di borsa dalla sua pubblicazione;
+contro la prima decisione della Commissione relativa all’offerta: entro cinque giorni di borsa dalla pubblicazione del suo dispositivo nei giornali;
 
 b.
 
 contro una decisione relativa all’obbligo di presentare un’offerta (art. 61):
-entro cinque giorni di borsa dalla pubblicazione della presa di posizione del
-consiglio di amministrazione della società mirata.
+entro cinque giorni di borsa dalla pubblicazione del suo dispositivo nei
+giornali.44
+
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+23
+
+954.195.1
+
+Borse e commercio di valori mobiliari
 
 2 Un azionista qualificato, che ha richiesto tempestivamente la qualità di parte ma
 
@@ -1507,19 +1700,12 @@ la prova della partecipazione di cui all’articolo 56 capoversi 3 e 4.
 4 Se si entra nel merito dell’opposizione, la Commissione emana una decisione dopo
 
 aver sentito le parti.
-
-21
-
-954.195.1
 Art. 59
-
-Borse e commercio di valori mobiliari
 
 Verifica preliminare dell’offerta
 (art. 23 cpv. 1 e 5, 28 lett. g LBVM)
 
 1 L’offerente può sottoporre per verifica alla Commissione il progetto dell’annuncio
-
 preliminare o il prospetto dell’offerta prima della pubblicazione.
 2 La Commissione avvia una procedura e invita la società mirata a prendere posi-
 
@@ -1540,16 +1726,21 @@ Art. 61
 
 Procedura concernente l’obbligo di presentare un’offerta
 
-(art. 28 lett. g, 32 cpv. 2 LBVM; art. 39 OBVM-FINMA12)
+(art. 28 lett. g, 32 cpv. 2 LBVM; art. 39 OBVM-FINMA45)
 
 1 Qualora venga inoltrata alla Commissione una richiesta di concessione di una
 
 deroga all’obbligo di presentare un’offerta o alla constatazione di non esistenza di
 tale obbligo, la Commissione avvia una procedura e invita le parti a prendere posizione.
 2 La Commissione emana una decisione e la pubblica sul suo sito Internet.
-3 Se constata che non sussiste alcun obbligo di presentare un’offerta o garantisce una
+3 La società mirata pubblica:46
 
-particolare deroga, la Commissione obbliga la società mirata a pubblicare:
+44
+45
+46
+
+24
+
 a.
 
 la presa di posizione del suo consiglio di amministrazione (presa di posizione);
@@ -1561,38 +1752,30 @@ il dispositivo della decisione della Commissione; e
 c.
 
 entro quale termine e a quali condizioni un azionista qualificato può fare opposizione contro la decisione della Commissione.
-
-4 La presa di posizione deve essere redatta in lingua tedesca e francese e, per rag-
-
-giungere una diffusione nazionale, deve essere pubblicata in almeno un giornale di
-lingua tedesca e in uno di lingua francese.
-5 In luogo di una presa di posizione integrale può essere pubblicata una presa di
-
-posizione in forma abbreviata in almeno un giornale di lingua tedesca e in uno di
-lingua francese, purché contenga le seguenti informazioni:
-a.
-
-12
-
-22
-
-la ragione sociale e la sede della società mirata nonché le indicazioni sui richiedenti;
-
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
 RS 954.193
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
 
 Ordinanza commissionale OPA
 
 954.195.1
 
+4 Gli articoli 6–6b si applicano alla presa di posizione.47
+5 In luogo di una presa di posizione integrale può essere pubblicata nei giornali una
+
+presa di posizione in forma abbreviata, che contenga le seguenti indicazioni:48
+a.
+
+la ragione sociale e la sede della società mirata nonché le indicazioni sui richiedenti;
+
 b.
 
 l’oggetto della richiesta e la relativa decisione del consiglio di amministrazione;
 
-c.
-
-l’indirizzo esatto del sito Internet attraverso cui è possibile accedere alla presa di posizione integrale in lingua tedesca e francese nonché il luogo in cui
-essa è disponibile rapidamente e gratuitamente;
-
+c.49 l’indirizzo esatto del sito Internet attraverso cui è possibile accedere gratuitamente alla presa di posizione integrale nonché il luogo in cui è disponibile
+rapidamente e gratuitamente;
 d.
 
 il dispositivo della decisione della Commissione;
@@ -1630,27 +1813,35 @@ emanate le decisioni.
 3 La delegazione o il presidente della Commissione informa le parti sullo svolgimen-
 
 to della procedura.
+
+47
+48
+49
+
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+
+25
+
+954.195.1
+
+Borse e commercio di valori mobiliari
+
 4 Il presidente della Commissione o il presidente della delegazione può convocare le
 
 parti e il controllore dell’offerta, che verifica l’offerta, ai fini di una trattativa. È
 tenuto un verbale della trattativa. Esso è trasmesso alle parti.
-5 L’articolo 33b capoverso 5 LBVM e l’articolo 7 OBVM-FINMA13 si applicano
+5 L’articolo 33b capoverso 5 LBVM e l’articolo 7 OBVM-FINMA50 si applicano
 alle particolarità dello scambio di lettere.
 6 Le disposizioni legali concernenti la sospensione dei termini non sono applicabili.
 7 I dibattiti della Commissione e delle sue delegazioni non sono aperti né al pubblico
 
 né alle parti.
-
-13
-
-RS 954.193
-
-23
-
-954.195.1
 Art. 64
-
-Borse e commercio di valori mobiliari
 
 Segreto d’ufficio
 (art. 23 cpv. 1 e 5, 28 lett. g LBVM)
@@ -1680,7 +1871,7 @@ Art. 67
 Termini
 (art. 23 cpv. 1 e 28 lett. g LBVM)
 
-1 Per il calcolo dei termini si applica l’articolo 8 OBVM-FINMA14.
+1 Per il calcolo dei termini si applica l’articolo 8 OBVM-FINMA51.
 2 La negoziazione avviene per tempo se è stata effettuata prima delle ore 24.00, ora
 
 svizzera, dell’ultimo giorno del termine.
@@ -1692,7 +1883,20 @@ Impugnabilità delle decisioni
 Le decisioni della Commissione possono essere impugnate mediante ricorso dinanzi
 all’Autorità federale di vigilanza sui mercati finanziari (FINMA) conformemente
 all’articolo 33c LBVM.
+
+50
+51
+
+26
+
+RS 954.193
+RS 954.193
+
+Ordinanza commissionale OPA
+
 Art. 69
+
+954.195.1
 
 Emolumenti
 (art. 23 cpv. 1 e 5, 28 lett. g LBVM)
@@ -1700,12 +1904,7 @@ Emolumenti
 1 Per la verifica dell’offerta al momento della sua sottomissione la Commissione
 
 preleva emolumenti da ogni offerente.
-2 L’emolumento è calcolato proporzionalmente all’importo complessivo dell’offerta:
-
-14
-15
-
-24
+2 L’emolumento è calcolato proporzionalmente al valore della transazione:52
 
 a.
 
@@ -1717,18 +1916,10 @@ b.
 
 c
 
-0,1 per mille dell’importo che supera 625 milioni di franchi.15
+0,1 per mille dell’importo che supera 625 milioni di franchi.53
 
-RS 954.193
-Nuovo testo giusta il n. I dell'O della Commissione delle OPA del 26 feb. 2010,
-approvata dalla FINMA il 22 aprile 2010, in vigore dal 1° giu. 2010 (RU 2010 2105).
-
-Ordinanza commissionale OPA
-
-954.195.1
-
-3 L’emolumento ammonta al minimo a 25 000 franchi e al massimo a 250 000
-franchi. In casi particolari, a seconda dell’entità e della complessità della transazione, l’emolumento può essere ridotto o aumentato del 50 per cento al massimo.16
+3 L’emolumento ammonta al minimo a 50 000 franchi e al massimo a 250 000
+franchi. In casi particolari, a seconda dell’entità e della complessità della transazione, l’emolumento può essere ridotto o aumentato del 50 per cento al massimo.54
 4 Se vengono offerti valori mobiliari in permuta che sono quotati in una borsa,
 
 l’importo complessivo dell’offerta è determinato sulla base del corso medio ponderato in funzione del volume delle chiusure borsistiche degli ultimi 60 giorni che
@@ -1744,7 +1935,7 @@ dall’offerente.
 
 particolare in merito all’obbligo di presentare un’offerta. Può essere riscosso un
 emolumento anche per la verifica di richieste di informazione. A seconda dell’entità
-e della complessità del caso, tale emolumento ammonta fino a 50 000 franchi. Qualora il richiedente presenti un’offerta dopo che la delegazione ha deciso, la Commissione può detrarre questo emolumento da quello previsto nei capoversi 1–4.17
+e della complessità del caso, tale emolumento ammonta fino a 50 000 franchi. Qualora il richiedente presenti un’offerta dopo che la delegazione ha deciso, la Commissione può detrarre questo emolumento da quello previsto nei capoversi 1–4.55
 7 La Commissione può esigere dalle parti un anticipo dell’emolumento previsto.
 
 Art. 70
@@ -1755,35 +1946,44 @@ Regolamento
 La Commissione emana il proprio regolamento e lo sottopone per approvazione alla
 FINMA.
 
+52
+53
+54
+55
+
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 26 feb. 2010,
+approvata dalla FINMA il 22 aprile 2010, in vigore dal 1° giu. 2010 (RU 2010 2105).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
+approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 26 feb. 2010,
+approvata dalla FINMA il 22 aprile 2010, in vigore dal 1° giu. 2010 (RU 2010 2105).
+
+27
+
+954.195.1
+
+Borse e commercio di valori mobiliari
+
 Capitolo 13: Entrata in vigore
 Art. 71
 
 Diritto previgente: abrogazione
 (art. 23 cpv. 1 e 28 lett. g LBVM)
 
-L’ordinanza commissionale del 21 luglio 199718 sulle offerte pubbliche di acquisto è
+L’ordinanza commissionale del 21 luglio 199756 sulle offerte pubbliche di acquisto è
 abrogata.
 
-16
-17
-18
-
-Nuovo testo giusta il n. I dell'O della Commissione delle OPA del 26 feb. 2010,
-approvata dalla FINMA il 22 aprile 2010, in vigore dal 1° giu. 2010 (RU 2010 2105).
-Nuovo testo giusta il n. I dell'O della Commissione delle OPA del 26 feb. 2010,
-approvata dalla FINMA il 22 aprile 2010, in vigore dal 1° giu. 2010 (RU 2010 2105).
-[RU 1997 2061, 1998 1541]
-
-25
-
-954.195.1
 Art. 72
-
-Borse e commercio di valori mobiliari
 
 Entrata in vigore
 (art. 23 cpv. 1 e 28 lett. g LBVM)
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-26
+56
+
+28
+
+[RU 1997 2061, 1998 1541]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/745"
 title: "Verordnung der Übernahmekommission vom 21. August 2008 über öffentliche Kaufangebote (Übernahmeverordnung, UEV)"
 short: "UEV"
 lang: "de"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-745-20100601-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-745-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der Übernahmekommission
 954.195.1
 
 (Übernahmeverordnung, UEV)
-vom 21. August 2008 (Stand am 1. Juni 2010)
+vom 21. August 2008 (Stand am 1. Mai 2013)
 Von der Eidgenössischen Bankenkommission1 genehmigt am 24. September 2008
 
 Die Kommission für öffentliche Kaufangebote (Übernahmekommission),
@@ -125,39 +125,77 @@ f.
 
 allfällige Bedingungen des Angebotes.
 
-Art. 6
+Art. 65
 
-Veröffentlichung
-(Art. 28 Bst. a BEHG)
+Sprachen
+(Art. 28 Bst. a und b BEHG)
 
-1 Die Voranmeldung muss auf Deutsch und Französisch verfasst und landesweit
+1 Die Voranmeldung muss auf Deutsch und Französisch verfasst werden.
+2 Falls die Voranmeldung in einer weiteren Sprache veröffentlicht oder bei Investo-
 
-bekannt gemacht werden, indem sie in mindestens je einer deutsch- und französischsprachigen Zeitung veröffentlicht wird.
-2 Sie
-
-muss der Übernahmekommission sowie mindestens zwei der bedeutenden
-elektronischen Medien, welche Börseninformationen verbreiten (Informationsdienstleister), zugestellt werden.
+ren in Umlauf gebracht wird, muss diese Version mit dem deutschen und französischen Text übereinstimmen und sämtliche weiteren Angebotsdokumente sind
 
 4
+5
 
 2
 
 Weil es sich bei den Anbietern überwiegend um juristische Personen handelt, wird hier
 auf die sprachliche Gleichbehandlung verzichtet.
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
 
 Übernahmeverordnung
 
 954.195.1
 
-3 Die Zustellung erfolgt mindestens 90 Minuten vor Handelsbeginn oder nach Han-
+ebenfalls in dieser Sprache zu verfassen. Die Angebotsdokumente in dieser weiteren
+Sprache sind elektronisch gemäss Artikel 6a zu veröffentlichen.
+3 Der
 
-delsschluss der Börse, an welcher die Beteiligungspapiere der Zielgesellschaft
+Anbieter ist für die Übereinstimmung der verschiedenen Sprachversionen
+verantwortlich.
+Art. 6a6
+
+Elektronische Veröffentlichung
+(Art. 28 Bst. a und b BEHG)
+
+1 Die Voranmeldung wird verbreitet durch:
+
+a.
+
+Veröffentlichung auf der Webseite des Anbieters oder auf einer für das öffentliche Angebot bestimmten Webseite;
+
+b.
+
+Zustellung an mindestens zwei der bedeutenden elektronischen Medien, welche Börseninformationen verbreiten (Informationsdienstleister); und
+
+c.
+
+Zustellung an die Übernahmekommission.
+
+2 Diese Veröffentlichung erfolgt mindestens 90 Minuten vor Handelsbeginn oder
+
+nach Handelsschluss der Börse, an der die Beteiligungspapiere der Zielgesellschaft
 kotiert sind.
+3 Die Voranmeldung muss den Angebotsempfängern bis zum Vollzug des Angebo-
+
+tes auf der Webseite des Anbieters oder auf einer für das öffentliche Angebot bestimmten Webseite zugänglich sein.
 4 Die Übernahmekommission gibt die Voranmeldung auf ihrer Webseite wieder.
 5 Zusammen
 
 mit der Voranmeldung muss der Übernahmekommission mitgeteilt
 werden, wer die Gesellschaft in der Schweiz vertritt.
+
+6 Die Vorschriften über die Ad-hoc-Publizität bleiben vorbehalten.
+
+Art. 6b7
+
+Veröffentlichung in den Zeitungen
+(Art. 28 Bst. a und b BEHG)
+
+Spätestens am dritten Börsentag nach der elektronischen Veröffentlichung muss die
+Voranmeldung landesweit bekannt gemacht werden, indem sie gleichzeitig in mindestens je einer deutsch- und französischsprachigen Zeitung veröffentlicht wird.
 Art. 7
 
 Wirkungen
@@ -167,6 +205,21 @@ Wirkungen
 
 Angebotsprospekt veröffentlichen, der den Konditionen der Voranmeldung entspricht. Die Übernahmekommission kann diese Frist verlängern, wenn dies durch
 überwiegende Interessen gerechtfertigt ist, namentlich wenn der Anbieter eine
+
+6
+7
+
+Eingefügt durch Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Eingefügt durch Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+3
+
+954.195.1
+
+Börsen und Effektenhandel
+
 Bewilligung einer Behörde, insbesondere einer Wettbewerbsbehörde, einholen
 muss.
 2 Im Angebotsprospekt dürfen Änderungen im Vergleich zur Voranmeldung nur
@@ -196,7 +249,11 @@ die dem Anbieter obliegende Pflicht zur Einhaltung der Best Price Rule
 
 e.
 
-die Berechnung der Frist gemäss Artikel 19 Absatz 1 Buchstabe g.
+die Berechnung der Frist gemäss Artikel 19 Absatz 1 Buchstabe g;
+
+f.8
+
+die Pflicht, eine Baralternative anzubieten (Art. 9a).
 
 Art. 8
 
@@ -206,16 +263,10 @@ Massgeblicher Zeitpunkt
 1 Die Voranmeldung entfaltet die in Artikel 7 genannten Rechtswirkungen grund-
 
 sätzlich im Zeitpunkt ihrer Veröffentlichung in den Zeitungen.
-2 Sie entfaltet diese Rechtswirkungen bereits im Zeitpunkt ihrer Zustellung an die
+2 Sie entfaltet diese Rechtswirkungen im Zeitpunkt ihrer elektronischen Veröffentli-
 
-Übernahmekommission und an die Informationsdienstleister, wenn sie innerhalb von
-drei Börsentagen in den Zeitungen veröffentlicht wird.
-
-3
-
-954.195.1
-
-Börsen und Effektenhandel
+chung, wenn sie innert Frist gemäss Artikel 6b in den Zeitungen veröffentlicht
+wird.9
 
 3. Kapitel: Angebot
 Art. 9
@@ -231,6 +282,20 @@ und für alle Finanzinstrumente, auf die sich das Angebot bezieht.
 Zielgesellschaft erstrecken. Erstreckt sich das Angebot zudem auf nicht kotierte
 Beteiligungspapiere der Zielgesellschaft oder auf Finanzinstrumente, so gilt der
 Gleichbehandlungsgrundsatz auch für diese.
+8
+9
+
+4
+
+Eingefügt durch Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+Übernahmeverordnung
+
+954.195.1
+
 3 Der Anbieter achtet darauf, dass ein angemessenes Verhältnis zwischen den für die
 
 verschiedenen Beteiligungspapiere und Finanzinstrumente angebotenen Preisen
@@ -244,20 +309,63 @@ breitung eines Angebotes auslösen würde, so kann der Anbieter den Preis des An
 angebotenen Preisen gewahrt bleibt. Falls der Anbieter nicht alle Annahmeerklärungen erfüllen kann, muss er diese anteilsmässig berücksichtigen.
 6 Umfasst das Angebot Beteiligungspapiere, deren Erwerb die Pflicht zur Unter-
 
-breitung eines Angebotes auslösen würde, so muss sich das Angebot auf alle kotierten Beteiligungspapiere der Zielgesellschaft erstrecken. Der Preis des Angebotes
-muss den Bestimmungen über Pflichtangebote entsprechen.
+breitung eines Angebotes auslösen würde (Kontrollwechsel-Angebot), so muss sich
+das Angebot auf alle kotierten Beteiligungspapiere der Zielgesellschaft erstrecken.
+Der Preis des Angebotes muss den Bestimmungen über Pflichtangebote entsprechen,
+mit Ausnahme von Artikel 43 Absatz 2 BEHV-FINMA10.11
+Art. 9a12
+
+Freiwillige Tauschangebote
+(Art. 24 Abs. 2, 28 Bst. c BEHG)
+
+1 Bei freiwilligen Angeboten, deren Angebotspreis ganz oder teilweise aus Effekten
+
+besteht, muss der Anbieter den Aktionären eine vollständige Barzahlung anbieten
+(Baralternative), falls er in der Zeit zwischen der Veröffentlichung des Angebotes
+und dessen Vollzug Beteiligungspapiere der Zielgesellschaft gegen bar erwirbt.
+2 Sofern bei einem Kontrollwechsel-Angebot der Angebotspreis ganz oder teilweise
+
+aus Effekten besteht, muss der Anbieter den Aktionären eine Baralternative anbieten, falls er in den zwölf Monaten vor der Veröffentlichung des Angebotes Beteiligungspapiere der Zielgesellschaft gegen bar erworben hat, welche 10 Prozent oder
+mehr des Aktien- oder Partizipationskapitals der Zielgesellschaft ausmachen.
+Art. 9b13
+
+Wert der Baralternative
+(Art. 24 Abs. 2, 28 Bst. c BEHG)
+
+Bei allen Tauschangeboten können die angebotenen Effekten und die Baralternative
+einen unterschiedlichen Wert aufweisen.
+
+10
+11
+12
+13
+
+SR 954.193
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Eingefügt durch Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Eingefügt durch Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+5
+
+954.195.1
 Art. 10
+
+Börsen und Effektenhandel
 
 Best Price Rule
 (Art. 24 Abs. 2 und 28 Bst. c BEHG)
 
 1 Erwirbt der Anbieter von der Veröffentlichung des Angebotes bis sechs Monate
+
 nach Ablauf der Nachfrist Beteiligungspapiere der Zielgesellschaft zu einem über
 dem Angebotspreis liegenden Preis, so muss er diesen Preis allen Empfängerinnen
 und Empfängern des Angebotes anbieten (Best Price Rule).
 2 Die Best Price Rule ist auch auf den Erwerb von Finanzinstrumenten und auf die
-
 Angebote, die sich auf solche beziehen, anwendbar.
+
 Art. 11
 
 Handeln in gemeinsamer Absprache oder als organisierte Gruppe
@@ -266,17 +374,7 @@ Handeln in gemeinsamer Absprache oder als organisierte Gruppe
 1 Für Personen, die im Hinblick auf ein Angebot in gemeinsamer Absprache oder als
 
 organisierte Gruppe mit dem Anbieter handeln, gilt Artikel 10 Absätze 1 und 2
-BEHV-FINMA5 sinngemäss.
-5
-
-4
-
-SR 954.193
-
-Übernahmeverordnung
-
-954.195.1
-
+BEHV-FINMA14 sinngemäss.
 2 Von der Vertreterin oder dem Vertreter des Anbieters wird nicht vermutet, dass sie
 
 oder er in gemeinsamer Absprache oder in einer organisierten Gruppe mit dem
@@ -293,11 +391,7 @@ a.
 
 die Regeln über die Transparenz (Art. 23);
 
-b.
-
-die Regeln über die Gleichbehandlung, insbesondere die Best Price Rule
-(Art. 10);
-
+b.15 die Regeln über die Gleichbehandlung, insbesondere die Pflicht, eine Baralternative anzubieten und die Best Price Rule (Art. 9a und 10);
 c.
 
 die Regeln der Lauterkeit (Art. 13 Abs. 1);
@@ -321,7 +415,22 @@ Bedingungen des Angebotes
 
 1 Hat der Anbieter ein begründetes Interesse, so kann das Angebot an Bedingungen
 
-geknüpft werden. Für Pflichtangebote gilt Artikel 36 BEHV-FINMA6.
+geknüpft werden. Für Pflichtangebote gilt Artikel 36 BEHV-FINMA16.
+14
+15
+16
+
+6
+
+SR 954.193
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+SR 954.193
+
+Übernahmeverordnung
+
+954.195.1
+
 2 Das
 
 Angebot darf grundsätzlich nur an Bedingungen geknüpft werden, deren
@@ -335,12 +444,9 @@ Bedingungen eintreten.
 
 Vollzug des Angebotes hat den Verzicht auf alle noch ausstehenden Bedingungen
 zur Folge.
-5 In der Regel muss der Anbieter im Zeitpunkt der Veröffentlichung des definitiven
+5 In der Regel muss der Anbieter mit der definitiven Meldung des Zwischenergeb-
 
-Zwischenergebnisses (Art. 44 Abs. 2) feststellen, dass:
-
-6
-
+nisses (Art. 44 Abs. 2) feststellen, dass:17
 a.
 
 die Bedingungen des Angebotes erfüllt sind; oder
@@ -348,14 +454,6 @@ die Bedingungen des Angebotes erfüllt sind; oder
 b.
 
 er auf eine oder mehrere Bedingungen verzichtet.
-
-SR 954.193
-
-5
-
-954.195.1
-
-Börsen und Effektenhandel
 
 6 Er kann diese Feststellung bis zum Vollzug des Angebotes aufschieben, sofern:
 
@@ -375,8 +473,8 @@ Dauer des Angebotes
 1 Das Angebot kann erst nach Ablauf einer Karenzfrist angenommen werden.
 2 Diese Karenzfrist dauert in der Regel zehn Börsentage ab Veröffentlichung des
 
-Angebotsprospektes und kann von der Übernahmekommission verlängert oder
-verkürzt werden.
+Angebotsprospekts in den Zeitungen. Sie kann von der Übernahmekommission
+verlängert oder verkürzt werden.18
 3 Das Angebot muss mindestens 20 Börsentage offen bleiben. Diese Frist kann auf
 
 Gesuch des Anbieters bis auf zehn Börsentage verkürzt werden, wenn:
@@ -395,12 +493,27 @@ veröffentlicht wird.
 Angebotsfrist darf auf 40 Börsentage verlängert werden, wenn der Anbieter sich dies
 im Angebot vorbehalten hat. Eine Verlängerung über 40 Börsentage hinaus bedarf
 der Zustimmung der Übernahmekommission. Die Übernahmekommission kann den
-Zeitplan eines Angebotes anpassen, wenn dies durch überwiegende Interessen
-gerechtfertigt ist.
+Zeitplan eines Angebotes anpassen, wenn dies durch überwiegende Interessen gerechtfertigt ist.
 5 Kommt das Angebot zustande, so muss der Anbieter während zehn Börsentagen ab
 
-der Veröffentlichung des definitiven Zwischenergebnisses ein Recht zur nachträglichen Annahme des Angebotes einräumen (Nachfrist). Dies gilt auch bei einem
-unbedingten Angebot.
+der Veröffentlichung der definitiven Meldung des Zwischenergebnisses ein Recht
+
+17
+18
+
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+7
+
+954.195.1
+
+Börsen und Effektenhandel
+
+zur nachträglichen Annahme des Angebotes einräumen (Nachfrist). Dies gilt auch
+bei einem unbedingten Angebot.19
 6 In der Regel muss das Angebot spätestens am zehnten Börsentag nach Ende der
 
 Nachfrist vollzogen sein. Bleibt das Angebot an Bedingungen geknüpft (Art. 13
@@ -415,24 +528,18 @@ Art. 15
 
 gesehen zugunsten der Empfängerinnen und Empfänger auswirkt (z.B. Erhöhung
 des Angebotspreises, Streichung von Bedingungen).
-2 Für die Veröffentlichung der Änderung des Angebotes gilt Artikel 18 Absätze 1
-
-und 3.
+2 Für die Veröffentlichung der Änderung des Angebotes gilt Artikel 18.20
 3 Die Veröffentlichung der Änderung hat spätestens am letzten Börsentag der Ange-
 
 botsfrist vor Beginn des Börsenhandels zu erfolgen.
-
-6
-
-Übernahmeverordnung
-
-954.195.1
-
 4 Wird eine Änderung jedoch weniger als zehn Börsentage vor Ablauf des Angebo-
 
 tes veröffentlicht, so wird die Angebotsfrist derart verlängert, dass das Angebot ab
 Veröffentlichung der Änderung noch mindestens zehn Börsentage offen bleibt.
 Beide Fristen werden auf fünf Börsentage verkürzt, wenn der Bericht des Verwaltungsrates der Zielgesellschaft zusammen mit der Änderung veröffentlicht wird.
+5 Die elektronische Veröffentlichung ist für die Einhaltung der Fristen massgeb-
+
+lich.21
 Art. 16
 
 Rücktrittsfrist bei untersagtem Angebot
@@ -441,6 +548,23 @@ Rücktrittsfrist bei untersagtem Angebot
 Wird ein Angebot untersagt, so kann jede Empfängerin und jeder Empfänger des
 Angebotes innerhalb eines Jahres, nachdem der Entscheid rechtskräftig wurde,
 schriftlich vom Vertrag zurücktreten oder einen bereits vollzogenen Verkauf rückgängig machen.
+
+19
+20
+21
+
+8
+
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Eingefügt durch Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+Übernahmeverordnung
+
+954.195.1
 
 4. Kapitel: Angebotsprospekt
 1. Abschnitt: Allgemeines
@@ -460,19 +584,14 @@ muss er den Angebotsprospekt ergänzen.
 3 Er muss den Angebotsprospekt sowie allfällige Ergänzungen der Übernahmekom-
 
 mission spätestens am Tag der Veröffentlichung zur Prüfung vorlegen.
-Art. 18
+Art. 1822
 
-Veröffentlichung des Angebotes
-(Art. 24 Abs. 1 und 28 Bst. b BEHG)
+Veröffentlichung des Angebotsprospektes
 
-1 Der Angebotsprospekt sowie allfällige Ergänzungen desselben müssen auf Deutsch
+1 Die Artikel 6–6b sind auf den Angebotsprospekt anwendbar.
+2 Anstelle des vollständigen Angebotsprospektes kann der Anbieter in den Zeitungen
 
-und Französisch verfasst werden und landesweit bekannt gemacht werden, indem sie
-in mindestens je einer deutsch- und französischsprachigen Zeitung veröffentlicht
-werden.
-2 Anstelle des vollständigen Angebotsprospektes kann der Anbieter ein Angebots-
-
-inserat in mindestens je einer deutsch- und französischsprachigen Zeitung veröffentlichen, wenn dieses die folgenden Angaben enthält:
+ein Angebotsinserat veröffentlichen, das die folgenden Angaben enthält:
 a.
 
 die Angaben gemäss Artikel 5 Absatz 2;
@@ -481,17 +600,11 @@ b.
 
 die Angaben gemäss Artikel 30 Absatz 3, sofern der Bericht des Verwaltungsrates im Angebotsprospekt enthalten ist;
 
-7
-
-954.195.1
-
-Börsen und Effektenhandel
-
 c.
 
 die genaue Internetadresse, auf welcher der vollständige Angebotsprospekt
-in Deutsch und Französisch kostenlos zugänglich ist, sowie den Hinweis, wo
-dieser rasch und kostenlos bezogen werden kann;
+kostenlos zugänglich ist, sowie den Hinweis, wo dieser rasch und kostenlos
+bezogen werden kann;
 
 d.
 
@@ -505,14 +618,6 @@ f.
 
 zusätzliche von der Übernahmekommission verlangte Angaben.
 
-3 Der
-
-Angebotsprospekt, das Angebotsinserat sowie allfällige Ergänzungen des
-Angebotsprospektes müssen zudem der Übernahmekommission sowie mindestens
-zwei Informationsdienstleistern zugestellt werden. Die Zustellung erfolgt mindestens 90 Minuten vor Handelsbeginn oder nach Handelsschluss der Börse, an welcher
-die Beteiligungspapiere der Zielgesellschaft kotiert sind. Die Übernahmekommission gibt den Angebotsprospekt, das Angebotsinserat sowie allfällige Ergänzungen
-des Angebotsprospektes auf ihrer Webseite wieder.
-
 2. Abschnitt: Inhalt
 Art. 19
 
@@ -523,7 +628,18 @@ Angaben über den Anbieter
 
 a.
 
+22
+
 Firma, Sitz, Kapital und hauptsächliche Geschäftstätigkeit des Anbieters;
+
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+9
+
+954.195.1
+
+Börsen und Effektenhandel
 
 b.
 
@@ -557,18 +673,11 @@ der Käufe.
 
 2 Bei Angaben nach Absatz 1 Buchstaben f und g sind die Finanzinstrumente geson-
 
-dert aufzuführen sowie die Angaben gemäss Artikel 21 Absätze 2 und 3 BEHVFINMA7 offenzulegen.
-7
+dert aufzuführen sowie die Angaben gemäss Artikel 21 Absätze 2 und 3 BEHVFINMA23 offenzulegen.
+3 Bei Tauschangeboten sind die Informationen nach Absatz 1 Buchstabe g separat
 
-8
-
-SR 954.193
-
-Übernahmeverordnung
-
+für die gegen bar und die gegen Effekten erworbenen Beteiligungspapiere anzugeben.24
 Art. 20
-
-954.195.1
 
 Angaben über die Finanzierung des Angebotes
 (Art. 24 Abs. 1 und 28 Bst. b BEHG)
@@ -590,6 +699,20 @@ Angaben über Gegenstand und Preis des Angebotes
 1 Der Angebotsprospekt enthält Angaben über das Kapital der Zielgesellschaft und
 
 bezeichnet die Beteiligungspapiere und Finanzinstrumente, die das Angebot umfasst; im Fall eines Teilangebotes bezeichnet er auch die Höchstzahl der Beteiligungspapiere und Finanzinstrumente, die erworben werden sollen.
+
+23
+24
+
+10
+
+SR 954.193
+Eingefügt durch Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+Übernahmeverordnung
+
+954.195.1
+
 2 Er bezeichnet den je Beteiligungspapier und Finanzinstrument angebotenen Preis
 
 oder, im Fall eines öffentlichen Tauschangebotes, das Umtauschverhältnis.
@@ -623,13 +746,7 @@ Organen und Aktionärinnen und Aktionären.
 2 Der Anbieter hat im Angebotsprospekt zu bestätigen, dass er weder direkt noch
 
 indirekt von der Zielgesellschaft nicht öffentliche Informationen über die Zielgesellschaft erhalten hat, die die Entscheidung der Empfängerinnen und Empfänger massgeblich beeinflussen könnten.
-
-9
-
-954.195.1
 Art. 24
-
-Börsen und Effektenhandel
 
 Zusätzliche Angaben im Fall öffentlicher Tauschangebote
 (Art. 24 Abs. 1 und 28 Bst. b BEHG)
@@ -671,6 +788,12 @@ Darstellung der Kursentwicklung der letzten drei Jahre der zum Tausch angebotene
 
 deren Effekten zum Umtausch angeboten werden, sowie der letzte Zwischenbericht
 rasch und kostenlos bezogen werden können.
+11
+
+954.195.1
+
+Börsen und Effektenhandel
+
 4 Der Angebotsprospekt enthält zudem Angaben über bedeutende Veränderungen
 
 der Vermögens-, Finanz- und Ertragslage sowie der Geschäftsaussichten der Gesellschaft, deren Effekten zum Umtausch angeboten werden, die seit dem letzten Jahresoder Zwischenbericht eingetreten sind. Sind keine solchen Veränderungen eingetreten, so ist dies im Angebotsprospekt zu bestätigen.
@@ -680,24 +803,13 @@ erfolgreichen Angebotes auf die Vermögens-, Finanz- und Ertragslage der Gesells
 6 Bei einem Tauschangebot gegen Effekten, die nicht an einer Börse kotiert sind
 
 oder deren Markt illiquid ist, hat der Angebotsprospekt eine Bewertung der zum
-Tausch angebotenen Effekten zu enthalten (Art. 44 BEHV-FINMA8).
+Tausch angebotenen Effekten zu enthalten (Art. 44 BEHV-FINMA25).
 7 An einer Börse im Ausland kotierte Effekten, die zum Umtausch angeboten wer-
 
 den, gelten nur dann im Sinne dieses Artikels als «an einer Börse kotiert», wenn die
 Voraussetzungen der Kotierung an der ausländischen Börse mit denen an einer
 schweizerischen Börse gleichwertig sind.
-
-8
-
-10
-
-SR 954.193
-
-Übernahmeverordnung
-
 Art. 25
-
-954.195.1
 
 Weitere Angaben
 (Art. 24 Abs. 1 und 28 Bst. b BEHG)
@@ -707,8 +819,8 @@ Weitere Angaben
 Dispositiv der Verfügung der Übernahmekommission.
 2 Gegebenenfalls enthält der Angebotsprospekt den Hinweis, innert welcher Frist
 
-und zu welchen Bedingungen eine Aktionärin oder ein Aktionär, welche oder welcher den Nachweis einer Beteiligung von mindestens 2 Prozent der Stimmrechte an
-der Zielgesellschaft, ob ausübbar oder nicht, erbringt:
+und zu welchen Bedingungen eine Aktionärin oder ein Aktionär, welche oder welcher den Nachweis einer Beteiligung von mindestens 3 Prozent der Stimmrechte an
+der Zielgesellschaft, ob ausübbar oder nicht, erbringt:26
 a.
 
 Parteistellung beanspruchen kann;
@@ -730,8 +842,24 @@ Prüfstelle
 
 1 Effektenhändler sowie Prüfgesellschaften, die zur Prüfung von Effektenhändlern
 
-zugelassen sind (Art. 26 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20079), sind
-zur Prüfung von Angeboten zugelassen.
+zugelassen sind (Art. 26 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200727),
+sind zur Prüfung von Angeboten zugelassen.
+
+25
+26
+27
+
+12
+
+SR 954.193
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+SR 956.1
+
+Übernahmeverordnung
+
+954.195.1
+
 2 Die Prüfstelle muss vom Anbieter, der Zielgesellschaft und den mit diesen in
 
 gemeinsamer Absprache handelnden Personen unabhängig sein.
@@ -764,17 +892,6 @@ die Verfügbarkeit allfällig zum Tausch angebotener Effekten.
 2 Die Prüfstelle erstellt einen kurzen Bericht. Der Anbieter muss diesen Bericht im
 
 Angebotsprospekt veröffentlichen.
-
-9
-
-SR 956.1
-
-11
-
-954.195.1
-
-Börsen und Effektenhandel
-
 3 Ändert der Anbieter das Angebot oder ergänzt er den Angebotsprospekt (Art. 15
 
 und 17 Abs. 2), so erstellt die Prüfstelle auch hierzu einen kurzen Bericht. Dieser
@@ -801,10 +918,7 @@ c.
 
 ob das zustande gekommene Angebot ordnungsgemäss vollzogen wurde;
 
-d.
-
-die Einhaltung der Best Price Rule (Art. 10) ab Veröffentlichung des Angebotes und während den sechs Monaten nach Ablauf der Nachfrist.
-
+d.28 die Einhaltung der Artikel 9a und 10.
 2 Die Prüfstelle legt der Übernahmekommission einen abschliessenden Bericht vor;
 
 sie bezeichnet die Grundlagen, auf die sie sich bei ihrer Prüfung gestützt hat.
@@ -816,6 +930,18 @@ Kooperation mit der Übernahmekommission
 1 Die Prüfstelle übermittelt der Übernahmekommission alle Informationen, welche
 
 diese zur Erfüllung ihrer Aufgaben verlangt.
+
+28
+
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+13
+
+954.195.1
+
+Börsen und Effektenhandel
+
 2 Hat die Prüfstelle Grund zur Annahme, dass das BEHG, die Verordnungen oder
 
 die im Zusammenhang mit dem Angebot erlassenen Verfügungen der Übernahmekommission nach der Veröffentlichung des Angebotes verletzt worden sind, so teilt
@@ -834,13 +960,6 @@ Grundsätze
 1 Der Bericht des Verwaltungsrates der Zielgesellschaft (Bericht) enthält alle Infor-
 
 mationen, die notwendig sind, damit die Empfängerinnen und Empfänger des Angebotes ihre Entscheidung in Kenntnis der Sachlage treffen können. Er erläutert insbesondere die Auswirkungen des Angebotes auf die Zielgesellschaft und ihre Aktionärinnen und Aktionäre. Er ist bei wesentlichen Entwicklungen zu ergänzen.
-
-12
-
-Übernahmeverordnung
-
-954.195.1
-
 2 Die veröffentlichten Informationen müssen wahr und vollständig sein. Beinhaltet
 
 der Bericht konkrete Angaben über zu erwartende Ergebnisse der Zielgesellschaft,
@@ -850,16 +969,32 @@ so sind die Grundlagen für diese Angaben und die wesentlichen Annahmen darzuleg
 kann aber auch die Vor- und Nachteile des Angebotes darlegen, ohne eine Empfehlung abzugeben.
 4 Der Bericht enthält eine klare Begründung und legt alle wesentlichen Elemente dar,
 welche die Stellungnahme beeinflusst haben. Er gibt das Abstimmungsverhältnis an.
-5 Stützt sich die Empfehlung des Verwaltungsrates der Zielgesellschaft auf eine
-Beurteilung Dritter (Fairness Opinion), so wird diese integrierender Bestandteil des
-Berichtes. Die Bewertungsgrundlagen, die Bewertungsmethode und die angewandten Parameter sind offenzulegen. Der Bericht enthält einen Hinweis auf die genaue
-Internetadresse, wo die Fairness Opinion auf Deutsch und Französisch kostenlos
-zugänglich ist, sowie den Ort, wo diese rasch und kostenlos bezogen werden kann.
+5 Stützt
+
+sich die Empfehlung des Verwaltungsrates auf eine Beurteilung Dritter
+(Fairness Opinion), so wird diese integrierender Bestandteil des Berichtes. Die
+Bewertungsgrundlagen, die Bewertungsmethode und die angewandten Parameter
+sind offenzulegen. Der Bericht enthält den Hinweis auf die genaue Internetadresse,
+auf welcher die Fairness Opinion kostenlos zugänglich ist, sowie den Hinweis, wo
+diese rasch und kostenlos bezogen werden kann.29
+
 6 Der mit der Erstellung einer Fairness Opinion beauftragte Dritte muss besonders
 
 befähigt und vom Anbieter, von der Zielgesellschaft und von den mit diesen in
 gemeinsamer Absprache handelnden Personen unabhängig sein.
+
+29
+
+14
+
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+Übernahmeverordnung
+
 Art. 31
+
+954.195.1
 
 Besondere Informationen
 (Art. 29 Abs. 1 und 3 BEHG)
@@ -897,12 +1032,6 @@ b.
 
 auf Antrag des Anbieters gewählt wurden;
 
-13
-
-954.195.1
-
-Börsen und Effektenhandel
-
 c.
 
 wiedergewählt werden sollen;
@@ -923,20 +1052,31 @@ Mitglieder des Verwaltungsrates und der obersten Geschäftsleitung hat, insbeson
 
 nahmen, welche die Zielgesellschaft getroffen hat, um zu vermeiden, dass sich diese
 Interessenkonflikte zum Nachteil der Empfängerinnen und Empfänger des Angebotes auswirken.
-Art. 33
+Art. 3330
 
 Veröffentlichung des Berichtes
-(Art. 29 Abs. 1 und 3 BEHG)
 
 1 Der Bericht kann im Angebotsprospekt veröffentlicht werden.
-2 Wird der Bericht nicht bereits im Angebotsprospekt veröffentlicht, so muss er
 
-spätestens am 15. Börsentag nach Veröffentlichung des Angebotsprospektes landesweit bekannt gemacht werden, indem er in mindestens zwei Zeitungen, in denen
-das Angebot publiziert wurde, auf Deutsch und Französisch veröffentlicht wird.
-3 Anstelle des vollständigen Berichts kann ein verkürzter Bericht in mindestens je
+30
 
-einer deutsch- und französischsprachigen Zeitung, in denen das Angebot publiziert
-wurde, veröffentlicht werden, wenn dieser mindestens die folgenden Angaben
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+15
+
+954.195.1
+
+Börsen und Effektenhandel
+
+2 Wird der Bericht nicht im Angebotsprospekt veröffentlicht, so muss er spätestens
+
+am 15. Börsentag nach der elektronischen Veröffentlichung des Angebotsprospektes
+veröffentlicht werden. Artikel 6–6b sind auf den Bericht anwendbar. Die Zielgesellschaft veröffentlicht den Bericht in den gleichen Zeitungen wie das Angebot. Die
+elektronische Veröffentlichung ist für die Einhaltung der Frist massgebend.
+3 Anstelle des vollständigen Berichtes kann ein verkürzter Bericht in den gleichen
+
+Zeitungen wie das Angebot veröffentlicht werden, der die folgenden Angaben
 enthält:
 a.
 
@@ -948,19 +1088,13 @@ die Angaben gemäss Artikel 30 Absatz 3;
 
 c.
 
-die genaue Internetadresse, auf welcher der vollständige Bericht in Deutsch
-und Französisch rasch und kostenlos zugänglich ist, und den Hinweis, wo er
-rasch und kostenlos bezogen werden kann.
+die genaue Internetadresse, auf welcher der vollständige Bericht kostenlos
+zugänglich ist, und den Hinweis, wo er rasch und kostenlos bezogen werden
+kann.
 
-4 Der Bericht und der allfällige verkürzte Bericht müssen zudem der Übernahme-
+4 Die Absätze 1 und 2 finden auf die Veröffentlichung der Nachführungen des
 
-kommission und mindestens zwei Informationsdienstleistern zugestellt werden. Die
-Zustellung erfolgt mindestens 90 Minuten vor Handelsbeginn oder nach Handelsschluss der Börse, an welcher die Beteiligungspapiere der Zielgesellschaft kotiert
-sind. Die Übernahmekommission gibt den Bericht und den allfälligen verkürzten
-Bericht auf ihrer Webseite wieder.
-5 Die Absätze 1, 2 und 4 finden auf die Veröffentlichung der Nachführungen des
-
-Berichtes sinngemäss Anwendung.
+Berichtes Anwendung.
 Art. 34
 
 Änderung des Angebotes
@@ -969,12 +1103,6 @@ Art. 34
 1 Nach jeder Änderung des Angebotes ist ein neuer Bericht des Verwaltungsrates zu
 
 veröffentlichen. Dieser kann kurz gefasst sein.
-14
-
-Übernahmeverordnung
-
-954.195.1
-
 2 Der neue Bericht kann mit dem geänderten Angebot veröffentlicht werden.
 3 Wird der Bericht nicht mit dem geänderten Angebot veröffentlicht, so verkürzt
 
@@ -1002,9 +1130,16 @@ Verpflichtungen mit sich bringen.
 eines Beschlusses der Generalversammlung:
 a.
 
-Vermögenswerte verkauft oder erwirbt, deren Wert oder Preis mehr als
-10 Prozent der Bilanzsumme entspricht oder die mehr als 10 Prozent zur Ertragskraft beitragen (jeweils auf der Basis des letzten, gegebenenfalls konsolidierten Jahres- oder Zwischenabschlusses);
+16
 
+Vermögenswerte verkauft oder erwirbt, deren Wert oder Preis mehr als
+10 Prozent der Bilanzsumme entspricht oder die mehr als 10 Prozent zur Er-
+
+Übernahmeverordnung
+
+954.195.1
+
+tragskraft beitragen (jeweils auf der Basis des letzten, gegebenenfalls konsolidierten Jahres- oder Zwischenabschlusses);
 b.
 
 Betriebsteile oder immaterielle Werte, die zum Hauptgegenstand des Angebotes zählen und vom Anbieter als solche bezeichnet wurden, verkauft oder
@@ -1029,12 +1164,6 @@ zum Tausch angeboten werden, sowie sich auf sie beziehende Finanzinstrumente kau
 f.
 
 Rechte zum Erwerb von eigenen Beteiligungspapieren, namentlich Wandeloder Optionsrechte, ausgibt oder einräumt.
-
-15
-
-954.195.1
-
-Börsen und Effektenhandel
 
 3 Transaktionen gemäss Absatz 2 Buchstaben e und f sind zulässig, wenn sie erfol-
 
@@ -1069,7 +1198,12 @@ a.
 
 alle von ihnen getätigten Transaktionen in Beteiligungspapieren der Zielgesellschaft und in den sich auf sie beziehenden Finanzinstrumenten;
 
+17
+
+954.195.1
 b.
+
+Börsen und Effektenhandel
 
 im Fall eines öffentlichen Tauschangebotes: zusätzlich alle Transaktionen in
 den zum Tausch angebotenen Effekten und in den sich auf sie beziehenden
@@ -1083,13 +1217,7 @@ Art. 39
 Meldepflicht der bedeutenden Aktionärinnen und Aktionäre
 (Art. 31 Abs. 1-3 und 5 BEHG)
 
-Die Übernahmekommission kann anordnen, dass der Meldepflicht nach diesem
-Kapitel auch unterliegt:
-
-10
-
-16
-
+Der Meldepflicht unterliegen auch:31
 a.
 
 wer direkt oder indirekt über eine Beteiligung von mindestens 3 Prozent der
@@ -1097,31 +1225,33 @@ Stimmrechte, ob ausübbar oder nicht, der Zielgesellschaft oder der Gesellschaft
 
 b.
 
-wer in gemeinsamer Absprache mit Dritten nach Artikel 10 BEHVFINMA10 handelt und so über eine Beteiligung von mindestens 3 Prozent
+wer in gemeinsamer Absprache mit Dritten nach Artikel 10 BEHVFINMA32 handelt und so über eine Beteiligung von mindestens 3 Prozent
 gemäss Buchstabe a verfügt.
 
-SR 954.193
-
-Übernahmeverordnung
-
 Art. 40
-
-954.195.1
 
 Anwendung der BEHV-FINMA
 (Art. 31 BEHG)
 
-Die Artikel 9–18 BEHV-FINMA11 sind auf die Meldepflicht dieses Kapitels sinngemäss anwendbar.
+Die Artikel 9–18 BEHV-FINMA33 sind auf die Meldepflicht dieses Kapitels sinngemäss anwendbar.
 Art. 41
 
 Inhalt der Meldung
 (Art. 31 Abs. 5 BEHG)
 
 Die Meldung ist täglich zu erstatten und enthält für jede Transaktion folgende Angaben:
+
+31
+32
+33
+34
+
+18
+
 a.
 
 Gegenstand der Transaktion (Beteiligungspapiere oder Finanzinstrumente
-mit Angaben gemäss Art. 21 Abs. 2 und 3 BEHV-FINMA12);
+mit Angaben gemäss Art. 21 Abs. 2 und 3 BEHV-FINMA34);
 
 b.
 
@@ -1144,8 +1274,17 @@ f.
 Art und Anzahl sämtlicher Beteiligungspapiere oder Finanzinstrumente und
 der mit diesen verbundenen Stimmrechte, die der Meldepflichtige am Ende
 des Tages hält.
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+SR 954.193
+SR 954.193
+SR 954.193
+
+Übernahmeverordnung
 
 Art. 42
+
+954.195.1
 
 Meldezeitpunkt
 (Art. 31 Abs. 5 BEHG)
@@ -1160,34 +1299,25 @@ Veröffentlichung
 Die Übernahmekommission veröffentlicht die gemeldeten Transaktionen auf ihrer
 Webseite.
 
-11
-12
-
-SR 954.193
-SR 954.193
-
-17
-
-954.195.1
-
-Börsen und Effektenhandel
-
 9. Kapitel: Veröffentlichung des Ergebnisses
 Art. 44
 
 Veröffentlichung des Zwischenergebnisses
 (Art. 27 und 28 Bst. c BEHG)
 
-1 Der Anbieter gibt das provisorische Zwischenergebnis des Angebotes am ersten
+1 Der Anbieter gibt der Offenlegungsstelle das Zwischenergebnis des Angebotes so
+genau als möglich am ersten Börsentag nach Ablauf der Angebotsfrist bekannt und
+veröffentlicht es gemäss Artikel 6a (provisorische Meldung des Zwischenergebnisses). Die Übernahmekommission gibt die provisorische Meldung des Zwischenergebnisses auf ihrer Webseite wieder.35
+2 Spätestens am vierten Börsentag nach Ablauf des Angebotes muss die definitive
 
-Börsentag nach Ablauf der Angebotsfrist der Offenlegungsstelle, der Übernahmekommission und mindestens zwei Informationsdienstleistern so genau als möglich
-bekannt. Die Übernahmekommission gibt das provisorische Zwischenergebnis auf
-ihrer Webseite wieder.
-2 Spätestens am vierten Börsentag nach Ablauf des Angebotes muss das definitive
+Meldung des Zwischenergebnisses gemäss Artikel 6b veröffentlicht werden. Die
+Übernahmekommission gibt die definitive Meldung des Zwischenergebnisses auf
+ihrer Webseite wieder.36
+3 Die Meldung des Zwischenergebnisses hat zu enthalten:
 
-Zwischenergebnis durch Anzeige in denselben Zeitungen veröffentlicht werden, in
-welchen das Angebot publiziert wurde. Die Übernahmekommission gibt das definitive Zwischenergebnis auf ihrer Webseite wieder.
-3 Die Anzeige des Zwischenergebnisses hat zu enthalten:
+35
+36
+37
 
 a.
 
@@ -1196,37 +1326,46 @@ die Anzahl der im Rahmen des Angebotes dem Anbieter angedienten Beteiligungspapi
 b.
 
 die gesamte Beteiligung des Anbieters an der Zielgesellschaft im Zeitpunkt
-des Ablaufes des Angebotes (Stimmrechte, ob ausübbar oder nicht, und Kapital) in Prozenten aller Beteiligungspapiere der Zielgesellschaft (Beteiligungsquote).
+des Ablaufes des Angebotes (Stimmrechte, ob ausübbar oder nicht, und Kapital) in Prozenten aller Beteiligungspapiere der Zielgesellschaft (Beteiligungsquote).37
+
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+19
+
+954.195.1
+
+Börsen und Effektenhandel
 
 4 Diese Angaben müssen für jede Kategorie von Beteiligungspapieren und jedes
 
 Finanzinstrument veröffentlicht werden, auf die sich das Angebot erstreckt, sowie
 für das Gesamtkapital.
-Art. 45
+5 Artikel 6 ist auf die Veröffentlichung des Zwischenergebnisses anwendbar.38
+
+Art. 4539
 
 Bedingtes Angebot
 (Art. 27 und 28 Bst. c BEHG)
 
-Bei einem bedingten Angebot hat die Anzeige des definitiven Zwischen- und Endergebnisses jeweils anzugeben, ob die Bedingungen erfüllt sind.
-Art. 46
+Bei einem bedingten Angebot ist in der definitiven Meldung des Zwischen- und des
+Endergebnisses jeweils anzugeben, ob die Bedingungen erfüllt sind.
+Art. 4640
 
 Nachfrist
 (Art. 27 Abs. 2 und 28 Bst. c BEHG)
 
-1 Ist das Angebot zustande gekommen, so muss die Anzeige auf das Recht zur
+1 Ist das Angebot zustande gekommen, so muss die Meldung auf das Recht zur
 
 nachträglichen Annahme innert zehn Börsentagen hinweisen (Art. 14 Abs. 5).
-2 Diese Nachfrist von zehn Börsentagen beginnt mit der Veröffentlichung der An-
+2 Diese Nachfrist von zehn Börsentagen beginnt mit der Veröffentlichung der defi-
 
-zeige des definitiven Zwischenergebnisses zu laufen.
-
-18
-
-Übernahmeverordnung
-
+nitiven Meldung des Zwischenergebnisses zu laufen.
 Art. 47
-
-954.195.1
 
 Veröffentlichung des Endergebnisses
 (Art. 27 und 28 Bst. c BEHG)
@@ -1260,6 +1399,23 @@ Angebot als «das vorhergehende Angebot» bezeichnet.
 2 Sofern in diesem Kapitel nicht Ausnahmen vorgesehen werden, unterliegt das
 
 konkurrierende Angebot allen Bestimmungen über die öffentlichen Kaufangebote.
+38
+39
+40
+
+20
+
+Eingefügt durch Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+Übernahmeverordnung
+
+954.195.1
+
 3 Sind die Mindestpreisbestimmungen auf das konkurrierende Angebot anwendbar,
 
 so gilt für die Ermittlung des Börsenkurses gemäss Artikel 32 Absatz 4 BEHG der
@@ -1292,13 +1448,7 @@ Anbietern; insbesondere stellt sie allen die gleichen Informationen zur Verfügu
 2 Eine Ungleichbehandlung einzelner Anbieter ist nur mit der vorgängigen Zustim-
 
 mung der Übernahmekommission möglich, wenn die Zielgesellschaft ein überwiegendes Gesellschaftsinteresse nachweist.
-
-19
-
-954.195.1
 Art. 50
-
-Börsen und Effektenhandel
 
 Veröffentlichung
 (Art. 30 BEHG)
@@ -1309,6 +1459,8 @@ frist des vorhergehenden Angebotes mit der Voranmeldung oder dem Angebotsprospek
 2 Wird ein konkurrierendes Angebot mittels Voranmeldung publiziert, so ist spätes-
 
 tens nach fünf Börsentagen der Angebotsprospekt zu veröffentlichen. Die Übernahmekommission kann diese Frist aus wichtigen Gründen verlängern.
+2bis Die Artikel 6–6b sind anwendbar. Die elektronische Veröffentlichung ist für die
+Einhaltung der Fristen massgebend.41
 3 Das konkurrierende Angebot dauert gleich lang wie das vorhergehende Angebot,
 mindestens jedoch zehn Börsentage.
 
@@ -1319,7 +1471,18 @@ Auswirkungen
 
 1 Läuft das konkurrierende Angebot nach dem vorhergehenden Angebot ab, so wird
 
-die Frist dieses Angebots ohne Weiteres bis zum Ablauf der Frist des konkurrierenden Angebotes verlängert. Umgekehrt gilt dies auch, wenn die Frist für das vorhergehende Angebot nach derjenigen für das konkurrierende Angebot abläuft.
+die Frist dieses Angebots ohne Weiteres bis zum Ablauf der Frist des konkurrieren41
+
+Eingefügt durch Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+21
+
+954.195.1
+
+Börsen und Effektenhandel
+
+den Angebotes verlängert. Umgekehrt gilt dies auch, wenn die Frist für das vorhergehende Angebot nach derjenigen für das konkurrierende Angebot abläuft.
 2 Bei Veröffentlichung eines konkurrierenden Angebotes können die Empfängerin-
 
 nen und Empfänger ihre Annahmeerklärungen bezüglich des vorhergehenden Angebotes bis zu dessen Ablauf widerrufen.
@@ -1347,12 +1510,6 @@ Art. 53
 
 öffentliches Angebot zu unterbreiten (potenzieller Anbieter), so kann die Übernahmekommission diese Person verpflichten, innerhalb einer bestimmten Frist,
 entweder:
-20
-
-Übernahmeverordnung
-
-954.195.1
-
 a.
 
 ein Angebot für die Zielgesellschaft zu veröffentlichen; oder
@@ -1376,6 +1533,13 @@ befreien, namentlich wenn ein Dritter ein Angebot für die Zielgesellschaft unte
 auswirkt, gilt ein vom potenziellen Anbieter später publiziertes Angebot als im
 Zeitpunkt der Bekanntgabe gemäss Absatz 1 vorangemeldet, wenn der potenzielle
 Anbieter:
+
+22
+
+Übernahmeverordnung
+
+954.195.1
+
 a.
 
 sich nicht an die von der Übernahmekommission auferlegte Pflicht gemäss
@@ -1418,12 +1582,6 @@ Antrag und vollzieht ihre Entscheide. Es verkehrt mit Beteiligten, Dritten und B
 Übernahmekommission kann das Sekretariat mit der Prüfung zusätzlicher
 Geschäfte betrauen.
 
-21
-
-954.195.1
-
-Börsen und Effektenhandel
-
 4 Das Sekretariat kann Auskünfte über die Auslegung des BEHG und der Verord-
 
 nungsbestimmungen, die den Bereich der öffentlichen Kaufangebote regeln, erteilen,
@@ -1446,10 +1604,17 @@ Parteien
 1 Der Anbieter, die Personen, die mit ihm in gemeinsamer Absprache handeln
 (Art. 11) und die Zielgesellschaft haben im Verfahren Parteistellung.
 2 Bei mehreren Angeboten hat jeder Anbieter Parteistellung.
+
+23
+
+954.195.1
+
+Börsen und Effektenhandel
+
 3 Eine Aktionärin oder ein Aktionär, welche oder welcher eine Beteiligung von
 
-mindestens 2 Prozent der Stimmrechte an der Zielgesellschaft, ob ausübbar oder
-nicht (qualifizierte Aktionärin oder qualifizierter Aktionär), nachweist, erhält Parteistellung, wenn sie oder er:
+mindestens 3 Prozent der Stimmrechte an der Zielgesellschaft, ob ausübbar oder
+nicht (qualifizierte Aktionärin oder qualifizierter Aktionär), nachweist, erhält Parteistellung, wenn sie oder er:42
 a.
 
 diese bei der Übernahmekommission gemäss Artikel 57 beantragt; oder
@@ -1462,12 +1627,15 @@ eine Einsprache gemäss Artikel 58 einreicht.
 
 a.
 
-in den Verfahren betreffend Prüfung des Angebotes (Art. 59 und 60): ab der
-Veröffentlichung der Voranmeldung oder, wenn keine Voranmeldung veröffentlicht wurde, ab der Veröffentlichung des Angebotsprospektes;
+in den Verfahren betreffend die Prüfung des Angebotes (Art. 59 und 60): ab
+der elektronischen Veröffentlichung der Voranmeldung oder, wenn keine
+Voranmeldung veröffentlicht wurde, ab der elektronischen Veröffentlichung
+des Angebotsprospektes;
 
 b.
 
-im Verfahren betreffend die Angebotspflicht (Art. 61): ab der Veröffentlichung der Stellungnahme des Verwaltungsrates.
+im Verfahren betreffend die Angebotspflicht (Art. 61): ab der elektronischen
+Veröffentlichung der Stellungnahme des Verwaltungsrates.43
 
 Art. 57
 
@@ -1478,15 +1646,18 @@ Aktionärs
 1 Der Antrag einer qualifizierten Aktionärin oder eines qualifizierten Aktionärs um
 
 Erhalt der Parteistellung muss bei der Übernahmekommission eingehen innerhalb
-von fünf Börsentagen nach:
+von fünf Börsentagen:
 a.
 
-der Veröffentlichung des Angebotsprospektes oder, sofern eine erste Verfügung der Übernahmekommmission zum Angebot vor dem Angebotsprospekt
-veröffentlicht wird, nach Veröffentlichung dieser Verfügung; oder
+nach der Veröffentlichung des Angebotsprospektes in den Zeitungen oder,
+sofern eine erste Verfügung der Übernahmekommission zum Angebot vor
+dem Angebotsprospekt veröffentlicht wird, nach Veröffentlichung des
+Dispositivs der Verfügung in den Zeitungen; oder
 
 b.
 
-der Veröffentlichung der Stellungnahme des Verwaltungsrates der Zielgesellschaft im Verfahren betreffend die Angebotspflicht (Art. 61).
+nach der Veröffentlichung der Stellungnahme des Verwaltungsrates der
+Zielgesellschaft in den Zeitungen im Verfahren betreffend die Angebotspflicht (Art. 61).44
 
 2 Gleichzeitig mit dem Antrag ist der Nachweis der Beteiligung der Antragstellerin
 
@@ -1494,19 +1665,33 @@ oder des Antragstellers zu erbringen.
 3 Die
 
 Übernahmekommission kann jederzeit den Nachweis verlangen, dass die
-Aktionärin oder der Aktionär weiterhin mindestens 2 Prozent der Stimmrechte an
-der Zielgesellschaft, ob ausübbar oder nicht, hält.
-
-22
-
-Übernahmeverordnung
-
-954.195.1
+Aktionärin oder der Aktionär weiterhin mindestens 3 Prozent der Stimmrechte an
+der Zielgesellschaft, ob ausübbar oder nicht, hält.45
 
 4 Die Parteistellung bleibt auch für allfällige weitere, im Zusammenhang mit dem
 
 jeweiligen Angebot ergehende Verfügungen bestehen, sofern die Beteiligung gemäss Artikel 56 Absatz 3 weiterhin besteht.
+42
+43
+44
+45
+
+24
+
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+Übernahmeverordnung
+
 Art. 58
+
+954.195.1
 
 Einsprache einer qualifizierten Aktionärin oder eines qualifizierten
 Aktionärs
@@ -1518,13 +1703,14 @@ Verfahren bisher nicht teilgenommen hat, kann bei der Übernahmekommission
 Einsprache erheben:
 a.
 
-gegen die erste zum Angebot erlassene Verfügung der Übernahmekommission, sofern diese vor oder gleichzeitig mit der Veröffentlichung des Angebotsprospektes veröffentlicht wird: innerhalb einer Frist von fünf Börsentagen nach der Veröffentlichung derselben;
+gegen die erste zum Angebot erlassene Verfügung der Übernahmekommission: innerhalb von fünf Börsentagen nach der Veröffentlichung ihres
+Dispositivs in den Zeitungen;
 
 b.
 
 gegen eine Verfügung betreffend die Angebotspflicht (Art. 61): innerhalb
-von fünf Börsentagen nach der Veröffentlichung der Stellungnahme des
-Verwaltungsrates der Zielgesellschaft.
+von fünf Börsentagen nach der Veröffentlichung ihres Dispositivs in den
+Zeitungen.46
 
 2 Eine qualifizierte Aktionärin oder ein qualifizierter Aktionär, die oder der die
 
@@ -1564,7 +1750,12 @@ Parteien zur Stellungnahme ein.
 
 und veröffentlicht sie auf ihrer Webseite.
 
-23
+46
+
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+
+25
 
 954.195.1
 Art. 61
@@ -1573,7 +1764,7 @@ Börsen und Effektenhandel
 
 Verfahren betreffend die Angebotspflicht
 
-(Art. 28 Bst. g und 32 Abs. 2 BEHG; Art. 39 BEHV-FINMA13)
+(Art. 28 Bst. g und 32 Abs. 2 BEHG; Art. 39 BEHV-FINMA47)
 
 1 Wird der Übernahmekommission ein Gesuch um Gewährung einer Ausnahme von
 
@@ -1583,30 +1774,24 @@ Stellungnahme ein.
 2 Die Übernahmekommission erlässt eine Verfügung und veröffentlicht sie auf ihrer
 
 Webseite.
-3 Stellt die Übernahmekommission fest, dass keine Angebotspflicht besteht, oder
+3 Die Zielgesellschaft veröffentlicht:48
 
-gewährt sie eine besondere Ausnahme, so verpflichtet sie die Zielgesellschaft zur
-Veröffentlichung:
 a.
 
-der Stellungnahme ihres Verwaltungsrates (Stellungnahme);
+die Stellungnahme ihres Verwaltungsrates (Stellungnahme);
 
 b.
 
-des Dispositivs der Verfügung der Übernahmekommission; und
+das Dispositiv der Verfügung der Übernahmekommission; und
 
 c.
 
-des Hinweises, innert welcher Frist und zu welchen Bedingungen eine qualifizierte Aktionärin oder ein qualifizierter Aktionär Einsprache gegen die
-Verfügung der Übernahmekommission erheben kann.
+den Hinweis, innert welcher Frist und zu welchen Bedingungen eine qualifizierte Aktionärin oder ein qualifizierter Aktionär Einsprache gegen die Verfügung der Übernahmekommission erheben kann.
 
-4 Die Stellungnahme muss auf Deutsch und Französisch verfasst und landesweit
-
-bekannt gemacht werden, indem sie in mindestens je einer deutsch- und französischsprachigen Zeitung veröffentlicht wird.
+4 Die Artikel 6–6b sind auf die Stellungnahme anwendbar.49
 5 Anstelle der vollständigen Stellungnahme kann eine verkürzte Stellungnahme in
 
-mindestens je einer deutsch- und französischsprachigen Zeitung veröffentlicht
-werden, wenn diese mindestens die folgenden Angaben enthält:
+den Zeitungen veröffentlicht werden, die die folgenden Angaben enthält:50
 a.
 
 Firma und Sitz der Zielgesellschaft sowie Angaben zu den Gesuchstellerinnen und Gesuchstellern;
@@ -1615,12 +1800,7 @@ b.
 
 den Gegenstand des Gesuchs und den diesbezüglichen Entscheid des Verwaltungsrates;
 
-c.
-
-die genaue Internetadresse, auf welcher die vollständige Stellungnahme in
-Deutsch und Französisch zugänglich ist, und den Hinweis, wo diese rasch
-und kostenlos bezogen werden kann;
-
+c.51 die genaue Internetadresse, auf welcher die vollständige Stellungnahme kostenlos zugänglich ist, und den Hinweis, wo diese rasch und kostenlos bezogen werden kann;
 d.
 
 das Dispositiv der Verfügung der Übernahmekommission;
@@ -1632,19 +1812,31 @@ den Hinweis, innert welcher Frist und zu welchen Bedingungen eine qualifizierte 
 6 Die vollständige sowie eine allfällige verkürzte Stellungnahme müssen zudem
 mindestens zwei Informationsdienstleistern zugestellt werden. Die Zustellung erfolgt mindestens 90 Minuten vor Handelsbeginn oder nach Handelsschluss der
 Börse, an welcher die Beteiligungspapiere der Zielgesellschaft kotiert sind. Die
-Übernahmekommission gibt die vollständige und allenfalls die verkürzte Stellungnahme auf ihrer Webseite wieder.
 
-13
+47
+48
+49
+50
+51
 
-24
+26
 
 SR 954.193
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
 
 Übernahmeverordnung
 
-Art. 62
-
 954.195.1
+
+Übernahmekommission gibt die vollständige und allenfalls die verkürzte Stellungnahme auf ihrer Webseite wieder.
+Art. 62
 
 Anzeige
 (Art. 23 Abs. 1 und 28 Bst. g BEHG)
@@ -1675,7 +1867,7 @@ prüft, zu einer Verhandlung einberufen. Über die Verhandlung wird ein Protokol
 geführt. Es wird den Parteien zugestellt.
 5 Für die Besonderheiten im Schriftverkehr gelten Artikel 33b Absatz 5 BEHG und
 
-Artikel 7 BEHV-FINMA14.
+Artikel 7 BEHV-FINMA52.
 6 Die gesetzlichen Bestimmungen über den Stillstand der Fristen sind nicht anwend-
 
 bar.
@@ -1698,12 +1890,11 @@ Veröffentlichungen
 2 Sie kann bei Bedarf Rundschreiben, Mitteilungen und Stellungnahmen veröffent-
 
 lichen.
-
-14
+52
 
 SR 954.193
 
-25
+27
 
 954.195.1
 Art. 66
@@ -1724,7 +1915,7 @@ Art. 67
 Fristen
 (Art. 23 Abs. 1 und 28 Bst. g BEHG)
 
-1 Für die Berechnung von Fristen gilt Artikel 8 BEHV-FINMA15.
+1 Für die Berechnung von Fristen gilt Artikel 8 BEHV-FINMA53.
 2 Eine Handlung erfolgt rechtzeitig, wenn sie vor 24.00 Uhr Schweizer Zeit des
 
 letzten Tages der Frist vorgenommen wurde.
@@ -1743,7 +1934,7 @@ Gebühren
 1 Die Übernahmekommission erhebt bei Unterbreitung des Angebotes von jedem
 
 Anbieter eine Gebühr für die Prüfung des Angebotes.
-2 Die Gebühr wird im Verhältnis zum Gesamtbetrag des Angebotes berechnet:
+2 Die Gebühr wird im Verhältnis zum Wert der Transaktion berechnet:54
 
 a.
 
@@ -1755,34 +1946,37 @@ b.
 
 c.
 
-0,1 Promille des Betrages über 625 Millionen Franken.16
+0,1 Promille des Betrages über 625 Millionen Franken.55
 
-3 Die Gebühr beträgt mindestens 25 000 Franken und höchstens 250 000 Franken. In
+3 Die Gebühr beträgt mindestens 50 000 Franken und höchstens 250 000 Franken. In
 
-besonderen Fällen kann die Gebühr je nach Umfang und Schwierigkeit der Transaktion um bis zu 50 Prozent vermindert oder erhöht werden.17
+besonderen Fällen kann die Gebühr, je nach Umfang und Schwierigkeit der Transaktion, um bis zu 50 Prozent vermindert oder erhöht werden.56
 4 Werden Effekten zum Tausch angeboten, die an einer Börse kotiert sind, so wird
 
 der Gesamtbetrag des Angebotes aufgrund des volumengewichteten Durchschnittskurses der börslichen Abschlüsse der letzten 60 Börsentage vor der Unterbreitung
 des Angebotes beziehungsweise der Voranmeldung an die Übernahmekommission
-ermittelt. Für nicht liquide oder nicht kotierte Effekten wird die Gebühr aufgrund der
-Bewertung durch die Prüfstelle ermittelt.
 
-15
-16
-17
+53
+54
+55
+56
 
-26
+28
 
 SR 954.193
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
 Fassung gemäss Ziff. I der V der Übernahmekommission vom 26. Febr. 2010, von der
 FINMA genehmigt am 22. April 2010 und in Kraft seit 1. Juni 2010 (AS 2010 2105).
-Fassung gemäss Ziff. I der V der Übernahmekommission vom 26. Febr. 2010, von der
-FINMA genehmigt am 22. April 2010 und in Kraft seit 1. Juni 2010 (AS 2010 2105).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 28. Jan. 2013, von der
+FINMA genehmigt am 25. Febr. 2013 und in Kraft seit 1. Mai 2013 (AS 2013 1119).
 
 Übernahmeverordnung
 
 954.195.1
 
+ermittelt. Für nicht liquide oder nicht kotierte Effekten wird die Gebühr aufgrund der
+Bewertung durch die Prüfstelle ermittelt.
 5 In besonderen Fällen, namentlich wenn die Zielgesellschaft oder eine qualifizierte
 
 Aktionärin oder ein qualifizierter Aktionär der Übernahmekommission besondere
@@ -1797,7 +1991,7 @@ von Auskunftsersuchen kann ebenfalls eine Gebühr erhoben werden. Die Gebühr
 beträgt je nach Umfang und Schwierigkeit des Falles bis zu 50 000 Franken. Falls
 die Gesuchstellerin oder der Gesuchsteller ein Angebot unterbreitet, nachdem ein
 Ausschuss entschieden hat, so kann die Übernahmekommission diese Gebühr von
-der in den Absätzen 1–4 vorgesehenen Gebühr in Abzug bringen.18
+der in den Absätzen 1–4 vorgesehenen Gebühr in Abzug bringen.57
 7 Die Übernahmekommission kann von jeder Partei einen Vorschuss in der Höhe der
 
 voraussichtlichen Gebühr verlangen.
@@ -1815,7 +2009,7 @@ Art. 71
 Aufhebung bisherigen Rechts
 (Art. 23 Abs. 1 und 28 Bst. g BEHG)
 
-Die Verordnung der Übernahmekommission vom 21. Juli 199719 über öffentliche
+Die Verordnung der Übernahmekommission vom 21. Juli 199758 über öffentliche
 Kaufangebote wird aufgehoben.
 Art. 72
 
@@ -1824,17 +2018,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-18
-19
+57
+58
 
 Fassung gemäss Ziff. I der V der Übernahmekommission vom 26. Febr. 2010, von der
 FINMA genehmigt am 22. April 2010 und in Kraft seit 1. Juni 2010 (AS 2010 2105).
 [AS 1997 2061, 1998 1541]
 
-27
+29
 
 954.195.1
 
-28
+30
 
 Börsen und Effektenhandel
