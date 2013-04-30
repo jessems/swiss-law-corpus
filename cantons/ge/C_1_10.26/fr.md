@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/179810/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/179812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -103,7 +103,7 @@ représentants de discipline du collège.
 3 La présidence de groupe réunit les représentantes et les représentants de discipline du collège ou des commissions désignées dans ce groupe, ou l'ensemble des maîtresses et
 maîtres de la discipline pour discuter des questions qui lui sont soumises par la direction générale ou pour étudier spontanément toute question touchant à la discipline concernée.
 4 Les groupes peuvent être appelés à préaviser des questions touchant à l'enseignement, aux plans d'études, aux méthodes et aux moyens d'enseignement. En collaboration avec la
-direction générale, les groupes sontchargés de définir les modalités de l'évaluation commune dans les disciplines concernées et de l'élaboration des tests et des épreuves.
+direction générale, les groupes sont chargés de définir les modalités de l'évaluation commune dans les disciplines concernées et de l'élaboration des tests et des épreuves.
 5 Les présidences de groupe peuvent se réunir en conférence pour examiner les problèmes concernant une ou plusieurs disciplines.
 6 Le mode de désignation et le cahier des charges de la présidence de la conférence, des présidences de groupe et des représentantes et représentants de discipline du collège sont
 définis dans le règlement interne du cycle d'orientation.
@@ -406,7 +406,7 @@ a) placement temporaire dans un dispositif relais interne ou externe à l'établ
 être pris en charge de manière temporaire dans des dispositifs relais. Ces modalités ne constituent pas une orientation, mais doivent viser au maintien de l’élève dans un
 processus de scolarisation ou sa prise en charge ultérieure par d'autres structures;
 b) dans certains cas exceptionnels, scolarisation individuelle, partiellement ou totalement à domicile pendant la recherche de solutions de prise en charge, d’accompagnement ou
-de placement durables, en concertation étroite avec les services de l’office médico-pédagogique ou de l'office de la jeunesse;
+de placement durables, en concertation étroite avec les services de l’office médico-pédagogique ou de l’office de l’enfance et de la jeunesse(4);
 c) transfert de l’élève dans une structure de prise en charge adéquate de l'office médico-pédagogique. Une directive commune de cet office et de la direction générale précise les
 modalités de mise en place d’un tel projet et le rôle des acteurs.
 3 Pour toutes ces situations, les parents ou représentants légaux sont associés et tenus de collaborer aux démarches de l’école pour assurer le meilleur encadrement possible et sont
@@ -431,8 +431,8 @@ difficultés de comportement.
 sont soumises, qu'elles soient d'ordre social, scolaire, personnel ou familial.
 5 La ou le psychologue détaché par l'office médico-pédagogique assure notamment les fonctions d'assistance psychologique et psychothérapeutique et d'aide à l'orientation auprès des
 élèves ou de groupes d'élèves, de leurs parents et des autres partenaires de l'école. Ses prestations sont définies par un accord entre le cycle d'orientation et l'office.
-6 L'infirmière ou l'infirmier du service de santé de la jeunesse répond à toutes les questions concernant la santé, organise des visites de santé et assure le suivi des élèves, en relation
-avec les parents, la direction de l'école et la ou le médecin traitant.
+6 L'infirmière ou l'infirmier du service de santé de l’enfance et de la jeunesse (4) répond à toutes les questions concernant la santé, organise des visites de santé et assure le suivi des
+élèves, en relation avec les parents, la direction de l'école et la ou le médecin traitant.
 7 Le rôle des conseillères et conseillers d'orientation scolaire et professionnelle détachés dans les établissements par l'office pour l'orientation, la formation professionnelle et continue
 est décrit à l'article 42, alinéa 4.
 8 La répartition des professionnels qualifiés peut varier d'un établissement à l'autre. Elle est assurée par la direction générale ou effectuée avec son accord lorsque les professionnels
@@ -526,7 +526,7 @@ Art. 62(1) Eloignement momentané
 3 Il est assorti en principe :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux, ou, le cas échéant, au sein du collège;
 b) et/ou au besoin d'un accompagnement éducatif ou d’un soutien psychologique. Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée.
-4 La direction du collège peut demander la contribution des services de l'office de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.
+4 La direction du collège peut demander la contribution des services de l’office de l’enfance et de la jeunesse (4), de l’office médico-pédagogique ou d’autres institutions.
 Art. 63(1) Obligation de suivre les cours
 1 Les élèves sont tenus de suivre tous les cours prévus à leur horaire, sauf dispense accordée par la direction du collège.
 2 En cas de modification exceptionnelle et/ou temporaire et prévisible de l'horaire de l'élève, la direction du collège prend les mesures nécessaires pour informer les parents ou les
@@ -579,7 +579,8 @@ générale du cycle d’orientation, ou par le conseil de discipline.
 Art. 71(1) Sanctions disciplinaires – Dispositions générales
 1 Toute exclusion d'un ou de plusieurs cours ou de l'école est assortie d'un travail scolaire à effectuer par l'élève à l'école ou à domicile sous la responsabilité des parents.
 2 Les parents ou les représentants légaux sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève.
-3 Toute sanction peut, au besoin, être assortie d'un accompagnement éducatif ou d'un soutien psychologique de l'élève. Les services de l'office de la jeunesse, l'office médicopédagogique ou d'autres institutions peuvent être sollicités à cet effet.
+3 Toute sanction peut, au besoin, être assortie d'un accompagnement éducatif ou d'un soutien psychologique de l'élève. Les services de l'office de l’enfance et de la jeunesse (4),
+l'office médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet.
 4 Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée.
 5 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
 Art. 72(1) Direction du collège
@@ -607,8 +608,8 @@ du prononcé d'une sanction disciplinaire.
 3 Elle est assortie :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux ou le cas échéant au sein du collège;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique.
-4 Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée. La direction du collège peut demander la contribution des services de l'office de la
-jeunesse, de l'office médico-pédagogique ou d'autres institutions.
+4 Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée. La direction du collège peut demander la contribution des services de l'office de
+l’enfance et de la jeunesse(4), de l'office médico‑pédagogique ou d'autres institutions.
 
 Chapitre XIII Voies de recours
 Art. 76(1) Recours hiérarchique
@@ -642,13 +643,15 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 C 1 10.26
 
 R du cycle d’orientation
-
-Date d'adoption
-
-Entrée en vigueur
 
 09.06.2010
 
@@ -660,9 +663,11 @@ Entrée en vigueur
 
 01.01.2011
 21.12.2011
+24.04.2013
 
 01.01.2011
 29.12.2011
+01.05.2013
 
 Modifications :
 1. n. : (d. : 62-66 >> 63-67) 62, (d. : 70-74 >> 76-80) 70, 71, 72, 73, 74, 75;
@@ -670,3 +675,5 @@ n.t. : 36/4, 61, 63/2, 65, 66/2, 67/2, 68, 69, 76, 77;
 a. : 67
 2. n.t. : rectification selon 7C/1, B 2 05 (77 (note), 77/1)
 3. n.t. : 19
+4. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de l'enfance
+et de la jeunesse » : 50/2b, 52/6, 62/4, 71/3, 75/4
