@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE)"
 short: "OITE"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20130101-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali
 (OITE)
-del 18 aprile 2007 (Stato 1° gennaio 2013)
+del 18 aprile 2007 (Stato 1° maggio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 e 15 della legge federale del 16 dicembre 20051 sulla protezione
@@ -77,7 +77,7 @@ RS 812.21
 5
 RS 0.916.026.81
 6
-Nuovo testo giusta il n. II 1 dell’all. 6 dell’O del 23 apr. 2008 sulla protezione degli
+Nuovo testo giusta il n. II 1 dell’all. 6 all’O del 23 apr. 2008 sulla protezione degli
 animali, in vigore dal 1° set. 2008 (RU 2008 2985).
 
 1
@@ -172,7 +172,7 @@ RS 631.0
 Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2855).
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
@@ -310,7 +310,7 @@ Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 Art. 6
 
@@ -468,7 +468,7 @@ RS 916.443.12
 (RS 916.443.13).
 RS 817.190
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
@@ -612,7 +612,7 @@ dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699)
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
@@ -748,7 +748,7 @@ RS 916.443.12
 RS 916.443.14
 Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
@@ -885,7 +885,7 @@ dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699)
 RS 916.441.22
 V. nota relativa all’art. 14 cpv. 2 lett. b.
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
@@ -1027,7 +1027,7 @@ Introdotto dal n. I dell’O dell’8 apr. 2009, in vigore dal 1° mag. 2009 (RU
 RS 817.02
 RS 812.21
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 Art. 3267
 
@@ -1199,7 +1199,7 @@ pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
@@ -1316,10 +1316,7 @@ condizioni di importazione o di transito. Il veterinario ufficiale conferma il r
 di una partita proveniente da un Paese terzo mediante un’annotazione nel DVCE.
 2 Se necessario, il veterinario ufficiale decide e annota nel DVCE:
 
-a.
-
-…75
-
+a.75 …
 b.
 
 il trasporto nel rispetto di determinate condizioni di sicurezza; o
@@ -1343,7 +1340,7 @@ non regolamentari.
 RS 632.10, all.
 Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 1° ott. 2008 (RU 2008 4157).
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
@@ -1476,7 +1473,7 @@ Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 200
 (RU 2008 4157).
 RS 172.021
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 Art. 45
 
@@ -1484,11 +1481,13 @@ Art. 45
 
 Rimedi giuridici
 
-1 Contro le decisioni del servizio veterinario di confine la persona soggetta all’ob-
+1 Contro
 
-bligo di dichiarazione e il proprietario degli animali o dei prodotti animali contestati
-possono fare opposizione per iscritto presso l’UFV entro cinque giorni. L’opposizione non ha effetto sospensivo; quest’ultimo può essere accordato dall’UFV su
-domanda.85
+le decisioni del servizio veterinario di confine la persona soggetta
+all’obbligo di dichiarazione e il proprietario degli animali o dei prodotti animali
+contestati possono fare opposizione per iscritto presso l’UFV entro dieci giorni.
+L’opposizione non ha effetto sospensivo; quest’ultimo può essere accordato dall’UFV su domanda.85
+
 2I
 
 ricorsi e le opposizioni rientranti nel campo d’applicazione della legge del
@@ -1538,8 +1537,8 @@ a.
 
 dall’Amministrazione delle dogane, se sono violate anche le disposizioni
 doganali;
-Nuovo testo giusta il n. II 3 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008
-(RU 2008 2275).
+Nuovo testo giusta il n. I dell’O del 15 mar. 2013, in vigore dal 1° mag. 2013
+(RU 2013 949).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 RS 916.441.22
@@ -1619,7 +1618,7 @@ animali, in vigore dal 1° set. 2008 (RU 2008 2985).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 Art. 50
 
@@ -1728,7 +1727,7 @@ aggiungendo la firma e il timbro della persona che rilascia il certificato.
 Il certificato deve essere rilasciato prima che la partita cui si riferisce esca
 dal controllo dell’autorità competente del Paese di spedizione.
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.10
 Allegato 296
@@ -1868,7 +1867,7 @@ f.
 locali e attrezzature adeguate per il prelievo e il trattamento dei campioni per
 i controlli di routine che soddisfino i requisiti igienici, in particolare il rispetto delle norme microbiologiche;
 
-Importazione, il transito ed esportazione di animali e prodotti animali
+Importazione, transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
