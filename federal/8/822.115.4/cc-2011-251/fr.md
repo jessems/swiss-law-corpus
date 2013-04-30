@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130101-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la formation professionnelle initiale
 
 822.115.4
 
-du 21 avril 2011 (Etat le 1er janvier 2013)
+du 21 avril 2011 (Etat le 1er mai 2013)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection
@@ -68,15 +68,11 @@ h.
 
 employée de cuisine AFP/employé de cuisine AFP;
 
-i.
+i.3
 
-employée de commerce qualifiée/employé de commerce qualifié (formation
-de base et formation élargie) dans la branche de formation et d’examen
-hôtellerie-gastronomie-tourisme.
-
-2 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
-
-formation âgées d’au moins 16 ans révolus:
+employée de commerce CFC/employé de commerce CFC (formation initiale
+de base et formation initiale élargie) dans la branche de formation et
+d’examen hôtellerie-gastronomie-tourisme;
 
 RO 2011 1661
 1
@@ -85,13 +81,22 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 été tenu compte de cette mod. dans tout le texte.
 2
 RS 822.115
+3
+Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le
+1er mai 2013 (RO 2013 1057).
 
 1
 
 822.115.4
+j.4
 
 Protection des travailleurs
 
+spécialiste en restauration de système CFC.
+
+2 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
+
+formation âgées d’au moins 16 ans révolus:
 a.
 
 les personnes en formation sont autorisées à travailler jusqu’à 23 heures et,
@@ -148,6 +153,11 @@ dès 17 ans révolus: au maximum cinq nuits par semaine à partir de 3 heures
 3 Les personnes en formation sont autorisées à travailler le dimanche dans les limites
 
 ci-dessous:
+
+4
+
+2
+
 a.
 
 dès 16 ans révolus: au maximum un dimanche par mois;
@@ -156,13 +166,19 @@ b.
 
 dès 17 ans révolus: au maximum deux dimanches par mois.
 
+Introduite par le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013
+(RO 2013 1057).
+
+Dérogations à l’interdiction du travail de nuit et du dimanche pendant
+la formation professionnelle initiale
+
 Art. 4
+
+822.115.4
 
 Commerce de détail dans la boulangerie, la pâtisserie et la confiserie
 
 1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
-
-2
 
 a.
 
@@ -173,11 +189,6 @@ b.
 
 assistante du commerce de détail AFP/assistant du commerce de détail AFP
 dans la branche de formation et d’examen boulangerie/pâtisserie/confiserie.
-
-Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale
-
-822.115.4
 
 2 Les personnes en formation sont autorisées à travailler le dimanche dans les limites
 
@@ -228,10 +239,7 @@ Branche de la technologie des denrées alimentaires
 
 1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-a.
-
-technologue en denrées alimentaires qualifiée/technologue en denrées alimentaires qualifié;
-
+a.5 technologue en denrées alimentaires CFC;
 b.
 
 praticienne en denrées alimentaires AFP/praticien en denrées alimentaires
@@ -239,12 +247,25 @@ AFP.
 
 2 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
 
-formation dans la spécialisation produits de boulangerie:
+formation dans le domaine spécifique produits de boulangerie:6
 a.
+
+5
+6
 
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
 travailler au maximum cinq nuits par semaine et au maximum 90 nuits par
 an, dont 25 nuits jusqu’à 1 heure et 25 nuits à partir de 3 heures;
+Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis
+le 1er mai 2013 (RO 2013 1057).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis
+le 1er mai 2013 (RO 2013 1057).
+
+3
+
+822.115.4
+
+Protection des travailleurs
 
 b.
 
@@ -264,14 +285,7 @@ d’une durée au moins égale.
 
 3 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
 
-formation dans les autres spécialisations:
-
-3
-
-822.115.4
-
-Protection des travailleurs
-
+formation dans les autres domaines spécifiques:7
 a.
 
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
@@ -323,6 +337,10 @@ Branche de la boucherie-charcuterie
 
 1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
+7
+
+4
+
 a.
 
 bouchère-charcutière CFC/boucher-charcutier CFC;
@@ -330,6 +348,14 @@ bouchère-charcutière CFC/boucher-charcutier CFC;
 b.
 
 assistante en boucherie et charcuterie AFP/assistant en boucherie et charcuterie AFP.
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis
+le 1er mai 2013 (RO 2013 1057).
+
+Dérogations à l’interdiction du travail de nuit et du dimanche pendant
+la formation professionnelle initiale
+
+822.115.4
 
 2 Les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
 
@@ -340,8 +366,6 @@ Art. 9
 Garde d’animaux et soins aux animaux
 
 1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
-
-4
 
 a.
 
@@ -354,11 +378,6 @@ gardienne de cheval AFP/gardien de cheval AFP;
 c.
 
 gardienne d’animaux CFC/gardien d’animaux CFC.
-
-Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale
-
-822.115.4
 
 2 Les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
 
@@ -379,10 +398,7 @@ b.
 
 assistante socio-éducative CFC/assistant socio-éducatif CFC;
 
-c.
-
-aide-soignante/aide-soignant;
-
+c.8 …
 d.
 
 assistante médicale CFC/assistant médical CFC;
@@ -392,7 +408,7 @@ e.
 assistante en médecine vétérinaire CFC/assistant en médecine vétérinaire
 CFC;
 
-f.3
+f.9
 
 aide en soins et accompagnement AFP.
 
@@ -409,6 +425,21 @@ Construction de voies ferrées
 
 Les dispositions suivantes s’appliquent aux personnes en formation dans la formation professionnelle initiale de constructrice de voies ferrées CFC/constructeur de
 voies ferrées CFC (champ professionnel construction de voies de communication):
+
+8
+9
+
+Abrogée par le ch. I de l’O du DEFR du 26 mars 2013, avec effet au 1er mai 2013
+(RO 2013 1057).
+Introduit par le ch. I de l’O du DEFR du 3 fév. 2012, en vigueur depuis le 1er avril 2012
+(RO 2012 927)
+
+5
+
+822.115.4
+
+Protection des travailleurs
+
 a.
 
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
@@ -433,18 +464,6 @@ Technique de la scène
 1 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
 
 formation dans la formation professionnelle initiale de techniscéniste CFC:
-
-3
-
-Introduit par le ch. I de l’O du DEFR du 3 fév. 2012, en vigueur depuis le 1er avril 2012
-(RO 2012 927)
-
-5
-
-822.115.4
-
-Protection des travailleurs
-
 a.
 
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
@@ -481,7 +500,7 @@ Art. 13
 Abrogation du droit en vigueur
 
 L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction
-du travail de nuit et du dimanche pendant la formation professionnelle initiale4 est
+du travail de nuit et du dimanche pendant la formation professionnelle initiale10 est
 abrogée.
 Art. 14
 
@@ -489,7 +508,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 mai 2011.
 
-4
+10
 
 6
 
