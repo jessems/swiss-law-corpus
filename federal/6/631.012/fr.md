@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130401-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er avril 2013)
+du 4 avril 2007 (Etat le 1er mai 2013)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -776,8 +776,8 @@ du 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
 27 août 2012 (RO 2012 4581), du DFF du 21 sept. 2012 (RO 2012 5273), de la DGD
 du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 9 nov. 2012 (RO 2012 6289), de la DGD du 19 déc. 2012 (RO 2013 25), du
-25 janv. 2013 (RO 2013 393) et du 25 mars 2013, en vigueur depuis le 1er avril 2013
-(RO 2013 941).
+25 janv. 2013 (RO 2013 393), du 25 mars 2013 (RO 2013 941) et du 24 avril 2013, en
+vigueur depuis le 1er mai 2013 (RO 2013 1251).
 RS 632.10 annexe
 
 11
@@ -1425,7 +1425,7 @@ exempt
 
 exempt
 
-exempt
+1.—
 
 exempt
 
@@ -1663,7 +1663,7 @@ pour usages techniques
 —.20
 
 10.—
-4.80
+6.60
 
 10.—
 10.—
@@ -1824,9 +1824,6 @@ et la fabrication
 industrielle de produits
 du numéro du tarif
 2103.9000
-
-—.10
-
 pour la filature ou la
 fabrication de papier,
 d’explosifs, de
@@ -1836,9 +1833,35 @@ cellulose ou de viscose
 pour la fabrication de
 graisses alimentaires
 
-3.—
+—.10
 
-1213.
+auxiliaire pour la
+production de jambon
+pour usages techniques
+
+20.—
+
+pour la fabrication de
+graisses alimentaires
+
+15.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.––
+
 1404.
 
 1501.
@@ -1849,7 +1872,6 @@ graisses alimentaires
 00 24
 00 53
 00 54
-00 99
 
 Linters de coton, blanchis et dégrais20 90 sés
 
@@ -1901,34 +1923,9 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-20.—
-
-auxiliaire pour la
-production de jambon
-pour usages techniques
+3.—
 
 20.—
-
-pour la fabrication de
-graisses alimentaires
-
-15.—
-
-pour usages techniques
-
-1.—
-
-pour usages techniques
-
-1.—
-
-pour usages techniques
-
-1.—
-
-pour usages techniques
-
-1.––
 
 1.—
 
