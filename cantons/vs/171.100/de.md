@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/95897/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/95898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -1770,7 +1770,7 @@ dem Präsidium des Grossen Rates übermittelt werden. Die ordentlichen
 Vorstösse müssen während der Session eingereicht werden. Die
 Dringlichkeiten und die Fragen für die Fragestunde müssen dem Präsidium
 vom Freitag vor der Session bis um 10 Uhr des ersten Sessionstags
-zukommen. 5
+zukommen. 6
 2
 Sobald das Präsidium sie formell als zulässig erklärt, werden die Vorstösse,
 die begründet und mit einem den Inhalt zusammenfassenden Titel versehen
@@ -2110,6 +2110,8 @@ GS/VS 2009, 276
 11.02.2009
 1.01.2011
 17.03.2011
+1.05.2013
+1.05.2013
 
 Änderung vom 9.10.2008
 2
@@ -2119,10 +2121,13 @@ GS/VS 2009, 276
 4
 Änderung vom 17.03.2011
 5
-Änderung der Februar-Session 2013
+Änderung vom 14.06.2012
+6
+Änderung vom 15.02.2013
 
 Abl. Nr. 13/2009
 Abl. Nr. 14/2011
+Abl. Nr. 9/2013
 
 171.100
 - 36 -
@@ -2184,15 +2189,12 @@ Sitzung hält, gehen die ordentlichen Kosten, d.h. die Kosten der Mahlzeiten,
 die Tafelgetränke mit Ausschluss aller Getränke ausserhalb der Mahlzeiten,
 und wenn der Abgeordnete nicht an seinen Wohnort zurückkehren kann, die
 Kosten der Hotelzimmer zu Lasten des Voranschlags des Grossen Rates.
-Fraktionsentschädigung
+Fraktionsentschädigung 5
 Jede parlamentarische Fraktion erhält einen jährlichen Beitrag von 6000
-Franken. Zusätzlich wird ihr ein Beitrag von 3000 Franken für jeden
-Abgeordneten der Fraktion bezahlt. Abgeordnete, die keiner
-parlamentarischen Fraktion angehören, erhalten nur den Minimalbeitrag von
-3000 Franken pro Abgeordneten.
-Im Weiteren wird auf die Bestimmungen des Reglements vom 20. Dezember
-1972 betreffend die Hilfe an die im Grossen Rat vertretenen Fraktionen
-verwiesen.
+Franken. Zusätzlich wird ihr ein Beitrag von 5000 Franken für jeden
+Abgeordneten der Fraktion bezahlt. Der Abgeordnete, der keiner
+parlamentarischen Fraktion angehört, erhält nur den Minimalbeitrag von 5000
+Franken.
 
 171.100
 - 38 -

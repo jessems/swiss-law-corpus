@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/95897/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/95898/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -1662,7 +1662,7 @@ Toutes les interventions ordinaires doivent être rédigées sur un formulaire
 interventions ordinaires doivent être déposées pendant la session. Les
 urgences et les questions pour l’heure des questions doivent parvenir à la
 présidence dès le vendredi d’avant session jusqu’à 10 heures le premier jour de
-la session. 5
+la session. 6
 2
 Motivées et munies d'un titre qui résume la matière, elles sont portées à la
 connaissance du Grand Conseil et du Conseil d'Etat dès que la présidence les a
@@ -1978,13 +1978,16 @@ Modification du 11.02.2009
 4
 Modification du 17.03.2011
 5
-Modification de la session de février 2013
+Modification 14.06.2012
+6
+Modification du 15.02.2013
 
 Publication
 RO/VS 2001, 216
 RO/VS 2009, 236
 BO No 13/2009
 BO No 14/2011
+BO No 9/2013
 
 Entrée en
 vigueur
@@ -1993,6 +1996,8 @@ vigueur
 11.02.2009
 1.01.2011
 17.03.2011
+1.05.2013
+1.05.2013
 
 171.100
 - 34 -
@@ -2053,15 +2058,11 @@ usuels, c'est-à-dire les frais de repas, de boissons de table, à l'exclusion d
 toutes boissons en dehors des repas au cas où le député ne peut rejoindre son
 domicile, les frais de chambre d'hôtel sont pris en charge par le budget du
 Grand Conseil.
-Indemnités de groupe
+Indemnités de groupe 5
 Chaque groupe parlementaire reçoit une indemnité annuelle de 6000 francs.
-De plus, il est versé une indemnité supplémentaire de 3000 francs pour chaque
+De plus, il est versé une indemnité supplémentaire de 5000 francs pour chaque
 député du groupement. Le député qui n'appartient à aucun groupe
-parlementaire ne bénéficie que de la contribution minimale de 3000 francs par
-député.
-Pour le surplus, il est renvoyé aux dispositions du règlement du 20 décembre
-1972 relatif à l'aide financière aux groupements politiques représentés au
-Grand Conseil.
+parlementaire ne bénéficie que de la contribution minimale de 5000 francs.
 
 171.100
 - 36 -
