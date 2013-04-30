@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/161.1-079.html"
+version: "2013-05-01"
+source: "https://zh.odat.ch/cc/161.1-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -675,15 +675,13 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 # IV. Teil: Kantonales Referendum
 
-###### § 68[^6]
+###### § 68[^13]
 
 <sup>1</sup> Für Volksreferenden gelten die §§ 64 und 65 sinngemäss.
 
 <sup>2</sup> Ist gegen eine Vorlage das Kantonsratsreferendum zustande gekommen oder ist die Referendumsfrist unbenützt abgelaufen, teilt dies die Geschäftsleitung des Kantonsrates der Direktion mit.
 
-<sup>3</sup> Wird ein Referendum mit Gegenvorschlag von Stimmberechtigten eingereicht, teilt dies die Direktion der Justiz und des Innern sowohl der Staatskanzlei als auch der zuständigen Direktion mit. § 65 c Abs. 3 gilt sinngemäss.
-
-<sup>4</sup> Referenden mit oder ohne Gegenvorschlag können nicht zurückgezogen werden.
+<sup>3</sup> Referenden können nicht zurückgezogen werden.
 
 # V. Teil: Straf- und Schlussbestimmungen[^6]
 
@@ -713,6 +711,7 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^10]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 767; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^11]: LS 101.
 [^12]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^13]: SR 210.
-[^14]: SR 311.0.
-[^15]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
+[^13]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
+[^14]: SR 210.
+[^15]: SR 311.0.
+[^16]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
