@@ -5,489 +5,260 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Bundesgesetz vom 26. Juni 1998 über die Archivierung (Archivierungsgesetz, BGA)"
 short: "BGA"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20080801-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20130501/de/xml/fedlex-data-admin-ch-eli-cc-1999-354-20130501-de-xml-2.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Archivierung
-
 152.1
+
+Bundesgesetz<br>über die Archivierung
 
 (Archivierungsgesetz, BGA)
-vom 26. Juni 1998 (Stand am 1. August 2008)
+
+vom 26. Juni 1998 (Stand am 1. Mai 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 26. Februar 19972,
+
+gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung[^1],
+
+nach Einsicht in die Botschaft des Bundesrates vom 26. Februar 1997[^2],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Zweck und Geltungsbereich
+###### Art. 1 Zweck und Geltungsbereich
 
-1 Dieses Gesetz regelt die Archivierung von Unterlagen:
+<sup>1</sup>
 
-a.
+Dieses Gesetz regelt die Archivierung von Unterlagen:
 
-der Bundesversammlung;
+- a. der Bundesversammlung;
+- b. des Bundesrates, der Bundesverwaltung nach Artikel 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3] und der Formationen der Armee;
+- c. der schweizerischen diplomatischen und konsularischen Vertretungen im Ausland;
+- d.[^4] des Bundesstrafgerichts, des Bundesverwaltungsgerichts, des Bundespatentgerichts und der eidgenössischen Rekurs- und Schiedskommissionen;
+- e. der autonomen Anstalten des Bundes;
+- f. der Schweizerischen Nationalbank;
+- g. der ausserparlamentarischen Kommissionen;
+- h. weiterer Personen des öffentlichen oder privaten Rechts, soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen, mit Ausnahme der Kantone;
+- i. aufgelöster Bundesstellen.
 
-b.
+<sup>2</sup> Dieses Gesetz gilt ferner für die Benutzung von Archivgut des Bundes durch Organe des Bundes und durch Dritte.
 
-des Bundesrates, der Bundesverwaltung nach Artikel 2 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19973 und der Formationen der Armee;
+<sup>3</sup> Das Bundesgericht regelt die Archivierung seiner Unterlagen nach den Grundsätzen dieses Gesetzes und nach Anhörung des Schweizerischen Bundesarchivs (Bundesarchiv).[^5]
 
-c.
+###### Art. 2 Grundsatz
 
-der schweizerischen diplomatischen und konsularischen Vertretungen im
-Ausland;
+<sup>1</sup> Rechtlich, politisch, wirtschaftlich, historisch, sozial oder kulturell wertvolle Unterlagen des Bundes werden archiviert.
 
-d.4 des Bundesstrafgerichts, des Bundesverwaltungsgerichts und der eidgenössischen Rekurs- und Schiedskommissionen;
-e.
+<sup>2</sup> Die Archivierung leistet einen Beitrag zur Rechtssicherheit sowie zur kontinuierlichen und rationellen Verwaltungsführung. Sie schafft insbesondere Voraussetzungen für die historische und sozialwissenschaftliche Forschung.
 
-der autonomen Anstalten des Bundes;
+###### Art. 3 Begriffe
 
-f.
+<sup>1</sup> Unterlagen im Sinne dieses Gesetzes sind alle aufgezeichneten Informationen, unabhängig vom Informationsträger, welche bei der Erfüllung öffentlicher Aufgaben des Bundes empfangen oder erstellt worden sind, sowie alle Hilfsmittel und ergänzenden Daten, die für das Verständnis dieser Informationen und deren Nutzung notwendig sind.
 
-der Schweizerischen Nationalbank;
+<sup>2</sup> Als Archivgut gelten Unterlagen, die vom Bundesarchiv zur Aufbewahrung übernommen worden sind oder von anderen Stellen nach den Grundsätzen dieses Gesetzes selbständig archiviert werden.
 
-g.
+<sup>3</sup> Archivwürdig sind Unterlagen, die von juristischer oder administrativer Bedeutung sind oder einen grossen Informationswert haben.
 
-der ausserparlamentarischen Kommissionen;
+# 2. Abschnitt: Sicherung der Unterlagen
 
-h.
+###### Art. 4 Zuständigkeiten für die Archivierung
 
-weiterer Personen des öffentlichen oder privaten Rechts, soweit sie ihnen
-übertragene Vollzugsaufgaben des Bundes erfüllen, mit Ausnahme der Kantone;
+<sup>1</sup> Das Bundesarchiv archiviert die Unterlagen des Bundes.
 
-i.
+<sup>2</sup> Die Archivierung von Unterlagen der Kantone, welche beim Vollzug von Bundesaufgaben entstehen, liegt in der Zuständigkeit der Kantone, soweit ein Bundesgesetz nichts anderes vorschreibt.
 
-aufgelöster Bundesstellen.
+<sup>3</sup> Die Schweizerische Nationalbank sowie die vom Bundesrat bezeichneten autonomen Anstalten sorgen selber für eine Archivierung ihrer Unterlagen nach den Grundsätzen dieses Gesetzes.
 
-2 Dieses Gesetz gilt ferner für die Benutzung von Archivgut des Bundes durch
+<sup>4</sup> Das Bundesstrafgericht, das Bundesverwaltungsgericht, das Bundespatentgericht und die eidgenössischen Rekurs- und Schiedskommissionen bieten ihre Unterlagen dem Bundesarchiv zur Übernahme an, sofern sie nicht selbstständig nach den Grundsätzen dieses Gesetzes für die Archivierung sorgen können.[^6]
 
-Organe des Bundes und durch Dritte.
+<sup>5</sup> Weitere Personen des öffentlichen oder privaten Rechts sorgen, soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen, selbständig für die Archivierung ihrer diesbezüglichen Unterlagen nach den Grundsätzen dieses Gesetzes oder bieten diese dem Bundesarchiv zur Übernahme an. Der Bundesrat erlässt eine entsprechende Verordnung.
 
-AS 1999 2243
-1
-SR 101
-2
-BBl 1997 II 941
-3
-SR 172.010
-4
-Fassung gemäss Ziff. II 3 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+###### Art. 5 Informationsverwaltung und Aktenführung
 
-1
+<sup>1</sup> Das Bundesarchiv berät die anbietepflichtigen Stellen bei der Organisation, Verwaltung, Aufbewahrung und Ablieferung ihrer Unterlagen. Es kann diese Dienste auch anderen Stellen anbieten.
 
-152.1
+<sup>2</sup> Es ist befugt, Registraturen oder Informationsverwaltungsstellen der anbietepflichtigen Stellen zu besichtigen und Erhebungen über den Zustand der dort verwahrten Unterlagen zu machen.
 
-Grundrechte
+<sup>3</sup>
 
-3 Das Bundesgericht regelt die Archivierung seiner Unterlagen nach den Grundsät-
+Es erlässt gegenüber den anbietepflichtigen Stellen Weisungen über:
 
-zen dieses Gesetzes und nach Anhörung des Schweizerischen Bundesarchivs (Bundesarchiv).5
-Art. 2
+- a. die Verwaltung, Aufbewahrung und Ablieferung von Unterlagen;
+- b. die Bildung und Führung von Parallelarchiven.
 
-Grundsatz
+###### Art. 6 Anbietepflicht
 
-1 Rechtlich,
+Die in Artikel 1 Absatz 1 bezeichneten Stellen oder Personen müssen alle Unterlagen, die sie nicht mehr ständig benötigen, dem Bundesarchiv zur Übernahme anbieten, soweit sie nicht selbst für deren Archivierung zuständig sind.
 
-politisch, wirtschaftlich, historisch, sozial oder kulturell wertvolle
-Unterlagen des Bundes werden archiviert.
+###### Art. 7 Ermittlung der Archivwürdigkeit und Übernahme von Unterlagen
 
-2 Die Archivierung leistet einen Beitrag zur Rechtssicherheit sowie zur kontinuier-
+<sup>1</sup> Das Bundesarchiv legt in Zusammenarbeit mit den in Artikel 1 Absatz 1 genannten Stellen fest, ob Unterlagen archivwürdig sind.
 
-lichen und rationellen Verwaltungsführung. Sie schafft insbesondere Voraussetzungen für die historische und sozialwissenschaftliche Forschung.
-Art. 3
+<sup>2</sup> Unterlagen, die als archivwürdig bezeichnet werden, sind von den anbietepflichtigen Stellen dem Bundesarchiv abzuliefern. Nicht anbietepflichtige Stellen sorgen selbst für die Archivierung.
 
-Begriffe
+<sup>3</sup> Das Bundesarchiv kann Unterlagen, die als nichtarchivwürdig bezeichnet werden, vorübergehend aufbewahren, wenn diese Aufbewahrung vom Bundesrecht vorgeschrieben wird.
 
-1 Unterlagen
+###### Art. 8 Vernichtung von Unterlagen
 
-im Sinne dieses Gesetzes sind alle aufgezeichneten Informationen,
-unabhängig vom Informationsträger, welche bei der Erfüllung öffentlicher Aufgaben
-des Bundes empfangen oder erstellt worden sind, sowie alle Hilfsmittel und ergänzenden Daten, die für das Verständnis dieser Informationen und deren Nutzung
-notwendig sind.
+<sup>1</sup> Unterlagen, die unter die Anbietepflicht fallen, dürfen ohne Zustimmung des Bundesarchivs nicht vernichtet werden.
 
-2 Als Archivgut gelten Unterlagen, die vom Bundesarchiv zur Aufbewahrung übernommen worden sind oder von anderen Stellen nach den Grundsätzen dieses Gesetzes selbständig archiviert werden.
-3 Archivwürdig sind Unterlagen, die von juristischer oder administrativer Bedeutung
+<sup>2</sup> Das Bundesarchiv vernichtet keine Unterlagen ohne Zustimmung der abliefernden Stelle.
 
-sind oder einen grossen Informationswert haben.
+# 3. Abschnitt: Zugänglichkeit des Archivguts
 
-2. Abschnitt: Sicherung der Unterlagen
-Art. 4
+###### Art. 9 Grundsatz der freien Einsichtnahme und Schutzfrist
 
-Zuständigkeiten für die Archivierung
+<sup>1</sup> Das Archivgut des Bundes steht der Öffentlichkeit nach Ablauf einer Schutzfrist von 30 Jahren unter Vorbehalt der Artikel 11 und 12 unentgeltlich zur Einsichtnahme zur Verfügung.
 
-1 Das Bundesarchiv archiviert die Unterlagen des Bundes.
-2 Die Archivierung von Unterlagen der Kantone, welche beim Vollzug von Bundes-
+<sup>2</sup> Unterlagen, welche bereits vor ihrer Ablieferung an das Bundesarchiv öffentlich zugänglich waren, bleiben auch weiterhin öffentlich zugänglich.
 
-aufgaben entstehen, liegt in der Zuständigkeit der Kantone, soweit ein Bundesgesetz
-nichts anderes vorschreibt.
-3 Die Schweizerische Nationalbank sowie die vom Bundesrat bezeichneten autono-
+###### Art. 10 Berechnung der Schutzfrist
 
-men Anstalten sorgen selber für eine Archivierung ihrer Unterlagen nach den
-Grundsätzen dieses Gesetzes.
-4 Das Bundesstrafgericht, das Bundesverwaltungsgericht und die eidgenössischen
+Die Schutzfrist beginnt in der Regel mit dem Datum des jüngsten Dokuments eines Geschäftes oder eines Dossiers zu laufen.
 
-Rekurs- und Schiedskommissionen bieten ihre Unterlagen dem Bundesarchiv zur
-Übernahme an, sofern sie nicht selbstständig nach den Grundsätzen dieses Gesetzes
-für die Archivierung sorgen können.6
-5
-6
+###### Art. 11 Verlängerte Schutzfrist für Personendaten
 
-2
+<sup>1</sup> Archivgut, das nach Personennamen erschlossen ist und besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthält, unterliegt einer Schutzfrist von 50 Jahren, es sei denn, die betroffene Person habe einer Einsichtnahme zugestimmt.
 
-Fassung gemäss Ziff. II 3 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-Fassung gemäss Ziff. II 3 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+<sup>2</sup> Die verlängerte Schutzfrist endet drei Jahre nach dem Tod der betroffenen Person. Vorbehalten bleibt Artikel 12.
 
-Archivierungsgesetz
+<sup>3</sup> Für nicht-personenbezogene Nachforschungen kann die Einsichtnahme während der verlängerten Schutzfrist vom zuständigen Departement gestattet und durch Auflagen beschränkt werden.
 
-152.1
+###### Art. 12 Weitere Beschränkungen der Einsichtnahme
 
-5 Weitere Personen des öffentlichen oder privaten Rechts sorgen, soweit sie ihnen
+<sup>1</sup> Besteht bei bestimmten Kategorien von Archivgut ein überwiegendes schutzwürdiges öffentliches oder privates Interesse gegen die Einsichtnahme durch Dritte, so kann der Bundesrat in einer Verordnung zeitlich befristet die Einsichtnahme nach Ablauf der Schutzfrist beschränken oder untersagen.
 
-übertragene Vollzugsaufgaben des Bundes erfüllen, selbständig für die Archivierung
-ihrer diesbezüglichen Unterlagen nach den Grundsätzen dieses Gesetzes oder bieten
-diese dem Bundesarchiv zur Übernahme an. Der Bundesrat erlässt eine entsprechende Verordnung.
-Art. 5
+<sup>2</sup> Besteht im Einzelfall bei Archivgut ein überwiegendes schutzwürdiges öffentliches oder privates Interesse gegen die Einsichtnahme durch Dritte, so kann die abliefernde Stelle oder das Bundesarchiv eine Einsichtnahme nach Ablauf der Schutzfrist zeitlich befristet beschränken oder untersagen.
 
-Informationsverwaltung und Aktenführung
+###### Art. 13 Einsichtnahme während der Schutzfrist
 
-1 Das Bundesarchiv berät die anbietepflichtigen Stellen bei der Organisation, Ver-
+<sup>1</sup>
 
-waltung, Aufbewahrung und Ablieferung ihrer Unterlagen. Es kann diese Dienste
-auch anderen Stellen anbieten.
-2 Es ist befugt, Registraturen oder Informationsverwaltungsstellen der anbietepflichtigen Stellen zu besichtigen und Erhebungen über den Zustand der dort verwahrten
-Unterlagen zu machen.
-3 Es erlässt gegenüber den anbietepflichtigen Stellen Weisungen über:
+Die abliefernden Stellen können auf Antrag des Bundesarchivs Archivgut bereits vor Ablauf der in Artikel 9, 11 oder 12 Absatz 1 festgelegten Schutzfristen für die Öffentlichkeit freigeben oder einzelnen Personen die Einsichtnahme gewähren, wenn:
 
-a.
+- a. keine gesetzlichen Vorschriften entgegenstehen; und
+- b. keine überwiegenden schutzwürdigen öffentlichen oder privaten Interessen entgegenstehen.
 
-die Verwaltung, Aufbewahrung und Ablieferung von Unterlagen;
+<sup>2</sup> Solche Bewilligungen gelten unter gleichen Bedingungen für alle Gesuchstellerinnen und Gesuchsteller.
 
-b.
+<sup>3</sup> In der Bewilligung wird der Umfang der Einsichtnahme bestimmt. Die Einsichtnahme kann mit Auflagen und Bedingungen verknüpft werden; insbesondere kann die Anonymisierung von Personendaten verlangt werden.
 
-die Bildung und Führung von Parallelarchiven.
+<sup>4</sup> Der Bundesrat regelt die Einzelheiten des Bewilligungsverfahrens und die Bedingungen der Einsichtnahme, soweit nicht die allgemeinen Bestimmungen des Verwaltungsverfahrensrechts anwendbar sind.
 
-Art. 6
+###### Art. 14 Einsichtnahme durch die abliefernden Stellen
 
-Anbietepflicht
+<sup>1</sup> Die abliefernden Stellen können auch während der Schutzfrist in die von ihnen abgelieferten Unterlagen Einsicht nehmen.
 
-Die in Artikel 1 Absatz 1 bezeichneten Stellen oder Personen müssen alle Unterlagen, die sie nicht mehr ständig benötigen, dem Bundesarchiv zur Übernahme
-anbieten, soweit sie nicht selbst für deren Archivierung zuständig sind.
-Art. 7
+<sup>2</sup>
 
-Ermittlung der Archivwürdigkeit und Übernahme von Unterlagen
+Bei Personendaten können die abliefernden Stellen während der Schutzfrist in die von ihnen abgelieferten Unterlagen Einsicht nehmen, wenn sie diese benötigen:
 
-1 Das Bundesarchiv legt in Zusammenarbeit mit den in Artikel 1 Absatz 1 genannten
+- a. als Beweismittel;
+- b. für Gesetzgebung oder Rechtsprechung;
+- c. für die Auswertung zu statistischen Zwecken; oder
+- d. für einen Entscheid über die Gewährung, Beschränkung oder Verweigerung des Einsichts- oder Auskunftsrechtes der betroffenen Person.
 
-Stellen fest, ob Unterlagen archivwürdig sind.
-2 Unterlagen, die als archivwürdig bezeichnet werden, sind von den anbietepflichti-
+<sup>3</sup> Einschränkungen aufgrund anderer gesetzlicher Regelungen bleiben vorbehalten.
 
-gen Stellen dem Bundesarchiv abzuliefern. Nicht anbietepflichtige Stellen sorgen
-selbst für die Archivierung.
-3 Das Bundesarchiv kann Unterlagen, die als nichtarchivwürdig bezeichnet werden,
+<sup>4</sup> Das Archivgut darf nicht mehr verändert werden.
 
-vorübergehend aufbewahren, wenn diese Aufbewahrung vom Bundesrecht vorgeschrieben wird.
-Art. 8
+###### Art. 15 Auskunft an betroffene Personen; Bestreitungsvermerk
 
-Vernichtung von Unterlagen
+<sup>1</sup> Die Auskunfterteilung und Einsichtgewährung an die betroffenen Personen richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^7] über den Datenschutz. Auskunftverweigerungen werden durch die abliefernden Stellen verfügt.
 
-1 Unterlagen, die unter die Anbietepflicht fallen, dürfen ohne Zustimmung des Bun-
+<sup>2</sup> Das Bundesarchiv kann zudem die Auskunfterteilung aufschieben oder einschränken, wenn sie mit einer rationellen Verwaltungsführung nicht vereinbar ist.
 
-desarchivs nicht vernichtet werden.
-2 Das Bundesarchiv vernichtet keine Unterlagen ohne Zustimmung der abliefernden
+<sup>3</sup> Die betroffenen Personen können keine Vernichtung oder Berichtigung von Daten verlangen, sondern lediglich deren strittigen oder unrichtigen Charakter vermerken lassen.
 
-Stelle.
+###### Art. 16 Einsichtnahme in Nachlässe und Depositen
 
-3
+<sup>1</sup> Die Einsichtnahme in Nachlässe oder Depositen von natürlichen oder juristischen Personen richtet sich nach den Bestimmungen der Übernahmeverträge.
 
-152.1
+<sup>2</sup> Fehlen solche Bestimmungen, so gelten diejenigen für das Archivgut des Bundes.
 
-Grundrechte
+# 4. Abschnitt: Organisation und Benutzung
 
-3. Abschnitt: Zugänglichkeit des Archivguts
-Art. 9
+###### Art. 17 Weitere Aufgaben des Bundesarchivs
 
-Grundsatz der freien Einsichtnahme und Schutzfrist
+<sup>1</sup> Das Bundesarchiv verwahrt die historischen Archive der Helvetik, der Mediation und der Tagsatzungsperiode.
 
-1 Das Archivgut des Bundes steht der Öffentlichkeit nach Ablauf einer Schutzfrist
+<sup>2</sup> Es setzt sich ein für die Sicherung von Archiven und Nachlässen von Personen des privaten oder öffentlichen Rechts von gesamtschweizerischer Bedeutung. Es kann zur Übernahme solcher Archive Verträge abschliessen.
 
-von 30 Jahren unter Vorbehalt der Artikel 11 und 12 unentgeltlich zur Einsichtnahme zur Verfügung.
-2 Unterlagen, welche bereits vor ihrer Ablieferung an das Bundesarchiv öffentlich
+<sup>3</sup> Es sorgt für die sichere und sachgemässe Aufbewahrung, Erschliessung und Vermittlung des Archivguts und beteiligt sich an dessen Auswertung.
 
-zugänglich waren, bleiben auch weiterhin öffentlich zugänglich.
-Art. 10
+<sup>4</sup> Das Bundesarchiv arbeitet mit den Dienststellen des Bundes, den Kantonen und mit Privaten zusammen. Es setzt sich ein für die Förderung des Archivwesens. Es arbeitet mit nationalen und internationalen Archiv-Organisationen zusammen.
 
-Berechnung der Schutzfrist
+###### Art. 18 Besondere Dienstleistungen
 
-Die Schutzfrist beginnt in der Regel mit dem Datum des jüngsten Dokuments eines
-Geschäftes oder eines Dossiers zu laufen.
-Art. 11
+<sup>1</sup> Der Bundesrat kann das Bundesarchiv im Rahmen eines Leistungsauftrages ermächtigen, in seinem Aufgabenbereich einzelne besondere Dienstleistungen, insbesondere Restaurierungs- und Konservierungsarbeiten sowie Beratungen im Bereich der Informationsverwaltung an Dritte zu erbringen. Diese Dienstleistungen werden privatrechtlich vereinbart.
 
-Verlängerte Schutzfrist für Personendaten
+<sup>2</sup> Solche Dienstleistungen dürfen als Nebentätigkeiten bei der Erfüllung der gesetzlichen Aufgaben erbracht und nicht unter den Gestehungskosten angeboten werden.
 
-1 Archivgut, das nach Personennamen erschlossen ist und besonders schützenswerte
+###### Art. 19 Gewerbliche Nutzung des Archivguts
 
-Personendaten oder Persönlichkeitsprofile enthält, unterliegt einer Schutzfrist von
-50 Jahren, es sei denn, die betroffene Person habe einer Einsichtnahme zugestimmt.
-2 Die verlängerte Schutzfrist endet drei Jahre nach dem Tod der betroffenen Person.
+<sup>1</sup> Die Nutzung des Archivguts zu gewerblichen Zwecken bedarf einer Bewilligung.
 
-Vorbehalten bleibt Artikel 12.
-3 Für nicht-personenbezogene Nachforschungen kann die Einsichtnahme während
+<sup>2</sup> Die Bewilligung kann von einer vertraglichen Regelung des Nutzungsumfanges und der allfälligen Gewinnbeteiligung des Bundes abhängig gemacht werden.
 
-der verlängerten Schutzfrist vom zuständigen Departement gestattet und durch Auflagen beschränkt werden.
-Art. 12
+<sup>3</sup> Der Bundesrat regelt Voraussetzungen, Verfahren und Zuständigkeiten für Bewilligung und Vertragsschliessung zur gewerblichen Nutzung des Archivguts.
 
-Weitere Beschränkungen der Einsichtnahme
+###### Art. 20 Unveräusserlichkeit und Unersitzbarkeit
 
-1 Besteht bei bestimmten Kategorien von Archivgut ein überwiegendes schutzwür-
+<sup>1</sup> Das Archivgut des Bundes ist unveräusserlich. Der Bundesrat kann durch Verordnung Ausnahmen vorsehen.
 
-diges öffentliches oder privates Interesse gegen die Einsichtnahme durch Dritte, so
-kann der Bundesrat in einer Verordnung zeitlich befristet die Einsichtnahme nach
-Ablauf der Schutzfrist beschränken oder untersagen.
-2 Besteht im Einzelfall bei Archivgut ein überwiegendes schutzwürdiges öffentliches
+<sup>2</sup> Dritte können das Archivgut auch durch Ersitzung nicht erwerben.
 
-oder privates Interesse gegen die Einsichtnahme durch Dritte, so kann die abliefernde Stelle oder das Bundesarchiv eine Einsichtnahme nach Ablauf der Schutzfrist
-zeitlich befristet beschränken oder untersagen.
-Art. 13
+###### Art. 21 Benutzungsordnung; administrative Massnahmen
 
-Einsichtnahme während der Schutzfrist
+Das Bundesarchiv erlässt eine Benutzungsordnung. Darin kann es insbesondere vorsehen, dass Personen, die in schwerwiegender Weise gegen die Bestimmungen dieses Gesetzes oder gegen die Benutzungsordnung verstossen haben, der Zugang zum Bundesarchiv verweigert wird.
 
-1 Die abliefernden Stellen können auf Antrag des Bundesarchivs Archivgut bereits
+###### Art. 22 Belegexemplare
 
-vor Ablauf der in Artikel 9, 11 oder 12 Absatz 1 festgelegten Schutzfristen für die
-Öffentlichkeit freigeben oder einzelnen Personen die Einsichtnahme gewähren,
-wenn:
+Von allen Arbeiten und Publikationen, die ganz oder teilweise auf Archivgut des Bundesarchivs beruhen, ist diesem unentgeltlich ein Belegexemplar abzugeben.
 
-4
+# 5. Abschnitt: Strafbestimmung
 
-a.
+###### Art. 23
 
-keine gesetzlichen Vorschriften entgegenstehen; und
+Wer Informationen aus Archivgut offenbart, das der Schutzfrist unterliegt oder auf andere Weise ausdrücklich der Veröffentlichung entzogen ist, wird mit Busse bestraft, sofern nicht ein schwererer Straftatbestand erfüllt ist.[^8]
 
-b.
+# 6. Abschnitt: Schlussbestimmungen
 
-keine überwiegenden schutzwürdigen öffentlichen oder privaten Interessen
-entgegenstehen.
+###### Art. 24 Vollzug
 
-Archivierungsgesetz
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-152.1
+<sup>2</sup> Er regelt die Ablieferung und Archivierung von Dienstakten von Personen, die zum Bund in einem privatrechtlichen Auftragsverhältnis stehen.
 
-2 Solche Bewilligungen gelten unter gleichen Bedingungen für alle Gesuchstellerin-
+###### Art. 25 Änderung bisherigen Rechts
 
-nen und Gesuchsteller.
-3 In der Bewilligung wird der Umfang der Einsichtnahme bestimmt. Die Einsicht-
+…*[^9]*
 
-nahme kann mit Auflagen und Bedingungen verknüpft werden; insbesondere kann
-die Anonymisierung von Personendaten verlangt werden.
-4 Der Bundesrat regelt die Einzelheiten des Bewilligungsverfahrens und die Bedin-
+###### Art. 26 Übergangsbestimmung
 
-gungen der Einsichtnahme, soweit nicht die allgemeinen Bestimmungen des Verwaltungsverfahrensrechts anwendbar sind.
-Art. 14
+<sup>1</sup> Nach Ablauf der Geltungsdauer des Bundesbeschlusses vom 9. Oktober 1992[^10] über die Einsicht in Akten der Bundesanwaltschaft finden für dessen Geltungsbereich die Bestimmungen dieses Gesetzes Anwendung.
 
-Einsichtnahme durch die abliefernden Stellen
+<sup>2</sup> Die Unterlagen gemäss dem Bundesbeschluss bleiben während 50 Jahren ab dem Datum des jüngsten Dokuments eines Geschäftes oder eines Dossiers für die Einsichtnahme durch die Verwaltung gesperrt.
 
-1 Die abliefernden Stellen können auch während der Schutzfrist in die von ihnen
+###### Art. 27 Referendum und Inkrafttreten
 
-abgelieferten Unterlagen Einsicht nehmen.
-2 Bei Personendaten können die abliefernden Stellen während der Schutzfrist in die
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-von ihnen abgelieferten Unterlagen Einsicht nehmen, wenn sie diese benötigen:
-a.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-als Beweismittel;
+Datum des Inkrafttretens: 1. Oktober 1999[^11]
 
-b.
-
-für Gesetzgebung oder Rechtsprechung;
-
-c.
-
-für die Auswertung zu statistischen Zwecken; oder
-
-d.
-
-für einen Entscheid über die Gewährung, Beschränkung oder Verweigerung
-des Einsichts- oder Auskunftsrechtes der betroffenen Person.
-
-3 Einschränkungen aufgrund anderer gesetzlicher Regelungen bleiben vorbehalten.
-4 Das Archivgut darf nicht mehr verändert werden.
-
-Art. 15
-
-Auskunft an betroffene Personen; Bestreitungsvermerk
-
-1 Die Auskunfterteilung und Einsichtgewährung an die betroffenen Personen richten
-
-sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 19927 über den
-Datenschutz. Auskunftverweigerungen werden durch die abliefernden Stellen verfügt.
-2 Das Bundesarchiv kann zudem die Auskunfterteilung aufschieben oder einschrän-
-
-ken, wenn sie mit einer rationellen Verwaltungsführung nicht vereinbar ist.
-3 Die betroffenen Personen können keine Vernichtung oder Berichtigung von Daten
-
-verlangen, sondern lediglich deren strittigen oder unrichtigen Charakter vermerken
-lassen.
-Art. 16
-
-Einsichtnahme in Nachlässe und Depositen
-
-1 Die Einsichtnahme in Nachlässe oder Depositen von natürlichen oder juristischen
-
-Personen richtet sich nach den Bestimmungen der Übernahmeverträge.
-2 Fehlen solche Bestimmungen, so gelten diejenigen für das Archivgut des Bundes.
-
-7
-
-SR 235.1
-
-5
-
-152.1
-
-Grundrechte
-
-4. Abschnitt: Organisation und Benutzung
-Art. 17
-
-Weitere Aufgaben des Bundesarchivs
-
-1 Das Bundesarchiv verwahrt die historischen Archive der Helvetik, der Mediation
-
-und der Tagsatzungsperiode.
-2 Es setzt sich ein für die Sicherung von Archiven und Nachlässen von Personen des
-
-privaten oder öffentlichen Rechts von gesamtschweizerischer Bedeutung. Es kann
-zur Übernahme solcher Archive Verträge abschliessen.
-3 Es sorgt für die sichere und sachgemässe Aufbewahrung, Erschliessung und Ver-
-
-mittlung des Archivguts und beteiligt sich an dessen Auswertung.
-4 Das Bundesarchiv arbeitet mit den Dienststellen des Bundes, den Kantonen und
-
-mit Privaten zusammen. Es setzt sich ein für die Förderung des Archivwesens. Es
-arbeitet mit nationalen und internationalen Archiv-Organisationen zusammen.
-Art. 18
-
-Besondere Dienstleistungen
-
-1 Der
-
-Bundesrat kann das Bundesarchiv im Rahmen eines Leistungsauftrages
-ermächtigen, in seinem Aufgabenbereich einzelne besondere Dienstleistungen,
-insbesondere Restaurierungs- und Konservierungsarbeiten sowie Beratungen im
-Bereich der Informationsverwaltung an Dritte zu erbringen. Diese Dienstleistungen
-werden privatrechtlich vereinbart.
-
-2 Solche Dienstleistungen dürfen als Nebentätigkeiten bei der Erfüllung der gesetz-
-
-lichen Aufgaben erbracht und nicht unter den Gestehungskosten angeboten werden.
-Art. 19
-
-Gewerbliche Nutzung des Archivguts
-
-1 Die Nutzung des Archivguts zu gewerblichen Zwecken bedarf einer Bewilligung.
-2 Die Bewilligung kann von einer vertraglichen Regelung des Nutzungsumfanges
-
-und der allfälligen Gewinnbeteiligung des Bundes abhängig gemacht werden.
-3 Der Bundesrat regelt Voraussetzungen, Verfahren und Zuständigkeiten für Bewil-
-
-ligung und Vertragsschliessung zur gewerblichen Nutzung des Archivguts.
-Art. 20
-
-Unveräusserlichkeit und Unersitzbarkeit
-
-1 Das Archivgut des Bundes ist unveräusserlich. Der Bundesrat kann durch Verord-
-
-nung Ausnahmen vorsehen.
-2 Dritte können das Archivgut auch durch Ersitzung nicht erwerben.
-
-Art. 21
-
-Benutzungsordnung; administrative Massnahmen
-
-Das Bundesarchiv erlässt eine Benutzungsordnung. Darin kann es insbesondere vorsehen, dass Personen, die in schwerwiegender Weise gegen die Bestimmungen dieses Gesetzes oder gegen die Benutzungsordnung verstossen haben, der Zugang zum
-Bundesarchiv verweigert wird.
-6
-
-Archivierungsgesetz
-
-Art. 22
-
-152.1
-
-Belegexemplare
-
-Von allen Arbeiten und Publikationen, die ganz oder teilweise auf Archivgut des
-Bundesarchivs beruhen, ist diesem unentgeltlich ein Belegexemplar abzugeben.
-
-5. Abschnitt: Strafbestimmung
-Art. 23
-Wer Informationen aus Archivgut offenbart, das der Schutzfrist unterliegt oder auf
-andere Weise ausdrücklich der Veröffentlichung entzogen ist, wird mit Busse
-bestraft, sofern nicht ein schwererer Straftatbestand erfüllt ist.8
-
-6. Abschnitt: Schlussbestimmungen
-Art. 24
-
-Vollzug
-
-1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 Er regelt die Ablieferung und Archivierung von Dienstakten von Personen, die
-
-zum Bund in einem privatrechtlichen Auftragsverhältnis stehen.
-Art. 25
-
-Änderung bisherigen Rechts
-
-Das Bundesgesetz vom 19. Juni 19929 über den Datenschutz wird wie folgt
-geändert:
-Art. 36 Abs. 2
-Aufgehoben
-Art. 26
-
-Übergangsbestimmung
-
-1 Nach Ablauf der Geltungsdauer des Bundesbeschlusses vom 9. Oktober 199210
-
-über die Einsicht in Akten der Bundesanwaltschaft finden für dessen Geltungsbereich die Bestimmungen dieses Gesetzes Anwendung.
-2 Die Unterlagen gemäss dem Bundesbeschluss bleiben während 50 Jahren ab dem
-
-Datum des jüngsten Dokuments eines Geschäftes oder eines Dossiers für die Einsichtnahme durch die Verwaltung gesperrt.
-
-8
-9
-10
-
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-SR 235.1
-[AS 1993 375, 1995 4093 Anhang Ziff. 3. AS 2001 189 Art. 1]
-
-7
-
-152.1
-Art. 27
-
-Grundrechte
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Oktober 199911
-
-11
-
-8
-
-BRB vom 8. Sept. 1999 (AS 1999 2250)
+[^1]: [BS 1 3]. Dieser Bestimmung entspricht Art. 173 Abs. 2 der Bundesverfassung vom 18. April 1999 (SR 101).
+[^2]: BBl 1997 II 941
+[^3]: SR 172.010
+[^4]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
+[^5]: Fassung gemäss Ziff. II 3 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^6]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
+[^7]: SR 235.1
+[^8]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^9]: Die Änderung kann unter AS 1999 2243 konsultiert werden.
+[^10]: [AS 1993 375, 1995 4093 Anhang Ziff. 3. AS 2001 189 Art. 1]
+[^11]: BRB vom 8. Sept. 1999
