@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/111078/de"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/111092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -187,13 +187,42 @@ Art. 19
 
 Änderungen von Kontengruppen und die Eröffnung neuer Konten werden auf Antrag der Direktionen und der Staatskanzlei durch
 Finanzverwaltung bewilligt, sofern aus gesamtstaatlicher Sicht dafür eine Notwendigkeit besteht.
-Art. 20
-Interne Verrechnungen
-1 Interne Verrechnungen in der Finanzbuchhaltung sind nur im Einvernehmen mit der Finanzverwaltung zulässig, wenn sie zum
+Art. 20 [Fassung vom 20. 2. 2013]
+Interne Verrechnungen und Leistungsverrechnungen
+1 Interne Verrechnungen und Leistungsverrechnungen gemäss Artikel 41 FLG werden vorgenommen, wenn
 
-Ausweis von Aufwand und Ertrag gegenüber Dritten oder Spezialfinanzierungen erforderlich sind.
-2 Interne Verrechnungen setzen eine Ausgabenbewilligung gemäss Artikel 139 ff. voraus.
+a
 
+sie durch die Gesetzgebung vorgeschrieben sind,
+
+b
+
+sie zwischen rechnungsführenden Organisationseinheiten vereinbart werden,
+
+c
+
+oder wenn die Leistungen ganz oder teilweise an Dritte verrechnet werden.
+
+2 Interne Verrechnungen und Leistungsverrechnungen gemäss Artikel 41 FLG widerspiegeln sämtliche kantonsinternen
+
+Geschäftsvorfälle. Sie müssen gesondert ausgewiesen werden.
+
+3 Die einzelnen Geschäftsvorfälle werden in der Finanz- und in der Betriebsbuchhaltung den sachlich richtigen Konti zugeordnet,
+
+periodengerecht verrechnet und verbucht.
+
+4 Die Ausgabenbewilligungen für interne Verrechnungen und Leistungsverrechnungen werden gemäss Artikel 140 Absatz 1 Buch
+
+i erteilt.
+
+5 Interne Verrechnungen und Leistungsverrechnungen sind auf der Grundlage des gesamtstaatlichen Leistungskatalogs einheitli
+
+vorzunehmen.
+6 Pagatorische Verrechnungen sind nicht zulässig.
+
+7 Die Finanzverwaltung kann für gewisse Fälle Abweichungen von den Bestimmungen dieses Artikels anordnen oder solche auf
+
+Ersuchen einer Organisationseinheit bewilligen.
 2.2 Verwaltungsrechnung
 2.2.1 Laufende Rechnung
 Art. 21
@@ -208,7 +237,6 @@ Spezialfinanzierungen und internen Verrechnungen.
 3 Der Ertrag setzt sich zusammen aus Steuern, Einnahmen aus Regalien und Konzessionen, Vermögenserträgen, Entgelten, An
 
 und Beiträgen ohne Zweckbindung, Rückerstattungen von Gemeinwesen, Beiträgen für eigene Rechnung, durchlaufenden Beiträ
-
 Entnahmen aus Spezialfinanzierungen sowie internen Verrechnungen.
 Art. 22
 Rückstellungen: Grundsatz
@@ -268,7 +296,6 @@ Die Investitionsrechnung enthält die Ausgaben und Einnahmen zur Schaffung oder 
 Art. 29
 Investitionsausgaben
 Als Investitionsausgaben gelten insbesondere:
-
 a
 
 der Erwerb, die Erstellung sowie die Verbesserung von Vermögenswerten im Verwaltungsvermögen, die eine mehrjährige
@@ -338,6 +365,7 @@ Spezialfinanzierungen und dem Bilanzfehlbetrag.
 3 Die Passiven setzen sich zusammen aus laufenden Verpflichtungen, kurz-, mittel- und langfristigen Schulden, Verpflichtungen f
 
 Sonderrechnungen, Rückstellungen, transitorischen Passiven, Verpflichtungen für Spezialfinanzierungen und dem Eigenkapital.
+
 Art. 34
 Anlagen des Finanzvermögens
 
@@ -353,7 +381,6 @@ erbracht worden sind.
 2 Transitorische Aktiven und Passiven sind nur zu bilden, wenn die einzelnen Rechnungen für Lieferungen und Leistungen den B
 
 von 1000 Franken voraussichtlich übersteigen.
-
 3 Die Bildung von transitorischen Aktiven und Passiven ist ab 100 000 Franken pro Einzelereignis von der Finanzverwaltung zu
 
 bewilligen.
@@ -403,6 +430,7 @@ Neuverschuldung und setzt die Konditionen fest.
 
 2.5 Spezialfinanzierungen
 Art. 41
+
 Zuordnung
 1 Die Spezialfinanzierungen gemäss Artikel 14 FLG [BSG 620.0] bilden einen integrierenden Bestandteil des kantonalen Finanz-
 
@@ -418,7 +446,6 @@ Die Einlagen in die Spezialfinanzierungen und die Entnahmen daraus werden in der
 verbucht. Sie verändern das Kapital der Spezialfinanzierung (Verpflichtung des Kantons gegenüber der Spezialfinanzierung) und
 bewirken den erforderlichen Ausgleich der Laufenden Rechnung der Spezialfinanzierung.
 Art. 43
-
 Vorschüsse
 
 Vorschüsse aus der Laufenden Rechnung gemäss Artikel 14 Absatz 4 FLG [BSG 620.0] sind durch zukünftige Ertragsüberschüs
@@ -519,7 +546,6 @@ Weisungen
 Die Finanzdirektion kann weiter gehende Weisungen über die Inventarisierung erlassen.
 2.8 Vermögensschutz
 Art. 64
-
 Für die Sicherstellung des Vermögensschutzes sind die Direktionen bzw. die Staatskanzlei verantwortlich.
 3. Betriebsbuchhaltung
 3.1 Allgemeines
@@ -584,6 +610,7 @@ Art. 68
 Kosten
 Die Kosten entsprechen dem objektiven Wert aller verbrauchten bzw. in Anspruch genommenen Güter und Dienstleistungen für
 Erstellung der betrieblichen Leistungen.
+
 Art. 69
 Erlöse
 
@@ -596,7 +623,6 @@ Saldo
 Der Saldo der betrieblichen Erfolgsrechnung verändert das Eigenkapital oder den Bilanzfehlbetrag der betrieblichen Bilanz.
 3.3 Betriebliche Bilanz
 Art. 72
-
 Die betriebliche Bilanz enthält die betrieblichen Aktiven und betrieblichen Passiven.
 3.4 Bewertungsgrundsätze in der Betriebsbuchhaltung
 Art. 73
@@ -644,6 +670,7 @@ Materielle Enteignungen
 Die materiellen Enteignungen werden höchstens zum Anschaffungs- oder Herstellungswert bewertet.
 Art. 78
 Liegenschaften
+
 Liegenschaften werden höchstens zum Verkehrswert bewertet.
 Art. 79
 Immaterielle Anlagewerte
@@ -757,6 +784,7 @@ Deckungsbeitragsrechnung ausgewiesen.
 2 Die Kosten- und Erlösrechnung setzt sich zusammen aus der Kostenartenrechnung, der Kostenstellenrechnung und der
 
 Kostenträgerrechnung.
+
 3.6.1 Kostenartenrechnung
 Art. 82
 Begriff
@@ -881,6 +909,7 @@ Nutzen ziehen.
 
 an.
 Art. 98
+
 Aktivierbare und nicht aktivierbare Aufträge (Projekte)
 
 1 Aktivierbare Aufträge werden zum Zeitpunkt ihrer Fertigstellung in die betriebliche Bilanz und, falls dies für die Finanzbuchhaltu
@@ -898,7 +927,6 @@ Spezialfinanzierungen
 Spezialfinanzierungen sind in der Regel als Kostenträger zu führen. Die rechnungsführenden Organisationseinheiten können in
 begründeten Fällen mit Bewilligung der Finanzverwaltung Spezialfinanzierungen als Hauptkostenstellen führen.
 3.6.3 Kostenträgerrechnung
-
 Art. 100
 Begriff
 In der Kostenträgerrechnung werden die Einzelkosten und die Gemeinkosten sowie die Erlöse den Kostenträgern zugerechnet.
@@ -944,6 +972,7 @@ direkt auf die Produktgruppen zuteilbare Nettoinvestitionen.
 
 Art. 105
 Fiskalische Erlöse und Bussen
+
 1 Die fiskalischen Erlöse und Bussen sind auf der Deckungsbeitragsstufe IV auszuweisen.
 2 Fiskalische Erlöse sind
 
@@ -972,7 +1001,6 @@ Staatsbeiträge
 1 Die Staatsbeiträge des Kantons gemäss Artikel 3 des Staatsbeitragsgesetzes vom 16. September 1992 (StBG [BSG 641.1]
 
 deren allfällige Rückerstattung sind auf der Deckungsbeitragsstufe IV auszuweisen.
-
 2 Als Rahmenwerte der Staatsbeiträge gemäss Artikel 62 Absatz 4 FLG [BSG 620.0] werden die Kosten und Erlöse sämtlicher
 
 Staatsbeiträge je Produktgruppe bezeichnet. Kosten und Erlöse aus der Bewirtschaftung der Staatsbeiträge gehören nicht dazu.
@@ -1035,6 +1063,7 @@ gemäss Artikel 18 (Anhang 1) zugeordnet, mit Ausnahme von Eventualguthaben und 
 Art. 110
 Zuordnung von Anlagegütern
 1 Jedes Anlagegut wird eindeutig einer Anlageklasse zugeordnet.
+
 2 Es ist durch die rechnungsführende Organisationseinheit einer Kostenstelle oder einem Kostenträger zuzuordnen.
 
 Art. 111
@@ -1049,7 +1078,6 @@ Gebühren und Preise
 3 Die Direktionen und die Staatskanzlei überprüfen periodisch, ob es die in ihrem Zuständigkeitsbereich anwendbaren Tarife zula
 
 die Gebühren und Preise nach den Vorgaben der Absätze 1 und 2 festzusetzen.
-
 Art. 113
 Inkasso
 
@@ -1111,7 +1139,6 @@ Verbuchungsprüfung vorgenommen hat, unterzeichnen darf. Die Finanzkontrolle kan
 der Finanzkontrolle.
 Art. 121
 Bargeldbestände
-
 Für jede Kasse bezeichnet die rechnungsführende Organisationseinheit eine verantwortliche Person und deren Stellvertretung.
 Art. 122
 Aufbewahrung und Sicherung
@@ -1159,6 +1186,7 @@ Legates oder der unselbstständigen Stiftung.
 4 Nicht genau zuteilbare Kosten werden über Pauschalen abgegolten. Diese werden alle fünf Jahre vom Regierungsrat überprüft
 
 6. Besondere Rechnung
+
 Art. 128
 1 Dem Regierungsrat wird zuhanden des Grossen Rates die Führung einer Besonderen Rechnung von jener Direktion bzw. der
 
@@ -1360,6 +1388,7 @@ II. Ausgaben, Ausgabenbewilligungen
 1. Allgemeines
 1.1 Grundsätze
 Art. 136
+
 Eingehen von Verpflichtungen
 
 Verpflichtungen, die Ausgaben nach sich ziehen, dürfen erst eingegangen werden, wenn eine Ausgabenbewilligung des dazu be
@@ -1373,7 +1402,6 @@ Rechtsgrundlagen im Sinne von Artikel 44 FLG [BSG 620.0] bestehen.
 
 2 Bedeutende Ausgaben sowie neue, wiederkehrende Ausgaben bedürfen in jedem Fall einer Rechtsgrundlage in einem Gesetz.
 
-1.2 Ausgabenbewilligung
 Art. 138
 Zustimmung der Finanzdirektion
 1 Die Zustimmung der Finanzdirektion ist bei den folgenden Geschäften erforderlich:
@@ -1405,6 +1433,7 @@ Pacht oder dingliche Belastung von Grundstücken sowie Abschluss von Miet- und P
 2 Können sich die beteiligten Direktionen oder die Staatskanzlei nicht mit der Bau-, Verkehrs- und Energiedirektion einigen, entsc
 
 der Regierungsrat.
+1.2 Ausgabenbewilligung
 Art. 139
 Inhalt
 1 Eine Ausgabenbewilligung muss folgende Angaben enthalten:
@@ -1453,6 +1482,7 @@ Ausnahmen
 1 Die Unterzeichnung des Rechnungsbelegs durch die berechtigte Person gemäss Artikel 162 gilt in folgenden Fällen als
 
 Ausgabenbewilligung:
+
 a
 
 Ausgaben bis zum Betrag von 10 000 Franken,
@@ -1487,13 +1517,12 @@ Kapitalrückzahlungen und Zahlungen von Zinsen,
 
 i
 
-interne nicht pagatorische Verrechnungen gemäss Artikel 20.
+interne Verrechnungen und Leistungsverrechnungen gemäss Artikel 20. [Fassung vom 20. 2. 2013]
 
 2 Die Finanzdirektion kann durch den Erlass von Weisungen weitere Ausnahmen vorsehen.
 
 1.3 Massgebliche Kreditsumme
 Art. 141
-
 Berechnung der Kreditsumme
 
 1 Die antragstellende Organisationseinheit ist für die sorgfältige Berechnung der Kreditsumme auf dem letztbekannten Preisstand
@@ -1570,6 +1599,7 @@ Ausgabenbefugnis für den eigentlichen Realisierungskredit sind die Projektierun
 3 Vorstudien und Wettbewerbskosten bilden ebenfalls Gegenstand einer besonderen Ausgabenbewilligung. Sie werden zur
 
 Bestimmung der Ausgabenbefugnis für den eigentlichen Realisierungskredit nicht dazugerechnet.
+
 Art. 144
 Projektierungskosten
 
@@ -1595,7 +1625,6 @@ zusätzlich ergeben.
 3 Folgekosten sind separat zu bewilligen. Sie werden bei der Bestimmung der Ausgabenbefugnis nicht aufgerechnet, müssen ab
 
 der Ausgabenbewilligung aufgeführt werden.
-
 2. Arten von Ausgaben und Ausgabenbewilligungen
 Art. 146
 Wiederkehrende Ausgaben
@@ -1734,7 +1763,6 @@ Zeitliche Bindung
 Nicht verwendete Voranschlagskredite verfallen am Ende des Rechnungsjahrs, sofern nicht eine Kreditübertragung nach Artikel
 FLG [BSG 620.0] bewilligt worden ist.
 Art. 159
-
 Kreditübertragung
 1 Die Direktionen und die Staatskanzlei unterbreiten dem Regierungsrat für die Kreditübertragungen gemäss Artikel 56 FLG
 
@@ -1877,6 +1905,7 @@ Finanzverwaltung stellt den Vollzug sicher und erlässt die nötigen Weisungen. 
 Verhältnisse eine Trennung der Prozessschritte nicht gestatten.
 III. Steuerungsinstrumente und Steuerung
 1. Allgemeines
+
 Art. 168
 1 Aufgaben und Ressourcen werden koordiniert gesteuert.
 2 Die zu erbringenden Leistungen bestimmen den Einsatz der verfügbaren finanziellen Mittel.
@@ -1941,6 +1970,7 @@ Verabschiedung des Voranschlags und des Aufgaben- und Finanzplans
 Der Regierungsrat verabschiedet den Voranschlag und den Aufgaben- und Finanzplan bis spätestens im September des Vorjahr
 zuhanden des Grossen Rates.
 3. Hochrechnungsprozess
+
 Art. 175
 Vorbereitung der Hochrechnung
 
@@ -1959,7 +1989,6 @@ Massnahmen
 Der Regierungsrat beschliesst allfällige Massnahmen und bringt die Ergebnisse der Hochrechnung der Finanzkommission des G
 Rates zur Kenntnis.
 4. Abschlussprozess (Geschäftsbericht)
-
 Art. 178
 Vorbereitung des Abschlussprozesses
 
@@ -1993,6 +2022,7 @@ Steuerungsmassnahmen
 Der Regierungsrat beschliesst über die erforderlichen Steuerungsmassnahmen sowohl bezüglich der Leistungen als auch der
 verfügbaren Mittel.
 Art. 184
+
 Controlling der Direktionen, der Staatskanzlei und der Ämter
 
 Die Direktionen, die Staatskanzlei sowie die Ämter und die rechnungsführenden Organisationseinheiten sind verpflichtet, ihr Con
@@ -2171,7 +2201,6 @@ Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (G
 folgt geändert:
 Art. 198
 Aufhebung eines Erlasses
-
 Die Verordnung vom 24. August 1994 über den Finanzhaushalt (FHV) (BSG 621.1) wird aufgehoben.
 Art. 199
 Inkrafttreten
@@ -2191,6 +2220,7 @@ Anhang Ausgabenbefugnisse
 
 Anhang 2
 zu Artikel 104
+
 Deckungsbeitragsausweis
 Erlöse
 Direkte Personalkosten
@@ -2208,7 +2238,6 @@ Deckungsbeitrag IV
 STATISTISCHER NACHWEIS
 Durchlaufende Beiträge
 Kosten
-
 Erlöse
 Direkt zuteilbare Investitionen
 Ausgaben
@@ -2356,3 +2385,6 @@ Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
 BAG 09–53, in Kraft am 1. 8. 2009
 27.10.2010 V
 BAG 10–108, in Kraft am 1. 1. 2011
+
+20.2.2013 V
+BAG 13–16, in Kraft am 1. 5. 2013

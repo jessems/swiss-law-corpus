@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/111078/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/111092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -173,13 +173,39 @@ Art. 19
 Modifications du plan comptable général
 Sur proposition de la Direction concernée ou de la Chancellerie d'Etat, l'Administration des finances autorise les modifications
 des groupes de comptes et l'ouverture de nouveaux comptes pour autant qu’elles soient nécessaires du point de vue cantonal.
-Art. 20
-Imputations internes
-1 Les imputations internes dans la comptabilité financière ne sont admises que d’entente avec l’Administration des finances,
+Art. 20 [Teneur du 20. 2. 2013]
+Imputations internes et facturation des prestations [Teneur du 20. 2. 2013]
+1 Les imputations internes et la facturation des prestations au sens de l'article 41 LFP sont réalisées
 
-lorsqu’elles sont nécessaires à la présentation des charges et des revenus vis-à-vis des tiers ou des financements spéciaux.
-2 Les imputations internes nécessitent une autorisation de dépenses conformément aux articles 139 ss.
+a
 
+si elles sont prescrites par la législation;
+
+b
+
+si elles sont convenues entre des unités comptables;
+
+c
+
+ou si les prestations sont en totalité ou en partie refacturées à des tiers.
+
+2 Les imputations internes et la facturation des prestations au sens de l'article 41 LFP reflètent toutes les opérations internes du
+
+canton. Elles doivent être comptabilisées séparément.
+3 Les différentes opérations sont imputées aux comptes matériellement appropriés de la comptabilité financière et de la
+
+comptabilité analytique d'exploitation, facturées et comptabilisées selon la période.
+4 Les autorisations de dépenses pour les imputations internes et la facturation des prestations sont délivrées conformément à
+
+l'article 140, alinéa 1, lettre i.
+5 Les imputations internes et la facturation des prestations sont réalisées de manière uniforme sur la base du catalogue
+
+cantonal des prestations.
+6 Les imputations assorties de flux monétaires ne sont pas autorisées.
+
+7 L'Administration des finances peut, dans certains cas, prévoir des dérogations à cet article ou en autoriser à la demande d'une
+
+unité administrative.
 2.2 Compte administratif
 2.2.1 Compte de fonctionnement
 Art. 21
@@ -232,6 +258,7 @@ Les amortissements non planifiés sur le patrimoine financier et sur le patrimoi
 l’Administration des finances lorsque leur montant excède 100 000 francs.
 Art. 27
 Intérêts internes
+
 1 Les intérêts internes sont les intérêts servis dans les relations financières entre divisions administratives. Ils sont enregistrés
 
 dans la comptabilité financière.
@@ -247,8 +274,8 @@ Définition
 Le compte des investissements comprend les dépenses et les recettes concernant la création ou la liquidation de biens du
 patrimoine administratif.
 Art. 29
-
-Sont en particulier considérés comme dépenses d’investissement:
+Dépenses d'investissement
+Sont en particulier considérés comme dépenses d'investissement:
 a
 
 l'achat, la construction et l'amélioration de biens du patrimoine administratif offrant une nouvelle utilisation de plusieurs
@@ -265,7 +292,7 @@ transferts du patrimoine financier au patrimoine administratif,
 
 d
 
-le versement de subventions d’investissement à la création ou à l'amélioration de biens du patrimoine administratif,
+le versement de subventions d'investissement à la création ou à l'amélioration de biens du patrimoine administratif,
 
 e
 
@@ -310,6 +337,7 @@ prévu qu'elles rapportent un revenu.
 Art. 33
 Définitions
 1 Le bilan est conçu comme un bilan provisoire. Il contient les actifs et les passifs du canton.
+
 2 Les actifs comprennent les disponibilités, les avoirs, les immobilisations du patrimoine financier, les actifs transitoires ainsi que
 
 les biens d'investissement, les prêts et participations permanentes, les subventions d’investissement et les autres dépenses à
@@ -325,7 +353,6 @@ biens-fonds et le matériel que le canton a acquis pour faire fructifier ses cap
 être aliénés sans nuire à l'exécution des tâches publiques.
 Art. 35
 Différence d’incorporation liée à la période considérée
-
 1 Seules les livraisons et prestations réalisées au cours de l’exercice comptable peuvent être débitées ou créditées sur le crédit
 
 budgétaire.
@@ -388,7 +415,6 @@ cantonales.
 présenté au moyen d’un segment propre.
 Art. 42
 Versements et prélèvements
-
 Les versements et les prélèvements effectués sur les financements spéciaux sont inscrits au compte de fonctionnement des
 financements spéciaux. Ils modifient le capital des financements spéciaux (engagement du canton envers les financements
 spéciaux) et réalisent l'équilibre nécessaire du compte de fonctionnement des financements spéciaux.
@@ -423,6 +449,7 @@ sont inférieurs.
 
 participation, celle-ci ne doit pas, en règle générale, être évaluée à un montant excédant l’ancienne valeur comptable des actifs.
 Toute évaluation supérieure à cette valeur donne lieu à une rectification correspondante dans les comptes annuels.
+
 Art. 50
 Prêts
 Les prêts sont évalués au maximum à la valeur nominale.
@@ -434,7 +461,6 @@ Art. 52
 Expropriations matérielles
 Les expropriations sont évaluées au maximum au montant net du paiement.
 Art. 53
-
 Subventions d’investissement
 Les subventions d’investissement sont évaluées au maximum au montant net du paiement.
 Art. 54
@@ -470,6 +496,7 @@ Art. 60
 Stocks
 L’inventaire des stocks est dressé selon les principes commerciaux prévus au Code des obligations (CO) [RS 220].
 L’Administration des finances peut édicter des instructions complémentaires.
+
 Art. 61
 Titres et participations
 L’Administration des finances tient l’inventaire de tous les titres et participations du canton, y compris ceux des financements
@@ -485,7 +512,6 @@ d'entretien ainsi que celui des constructions situées sur les rives des eaux ap
 
 du Jura appartenant au canton.
 Art. 63
-
 Instructions
 La Direction des finances peut édicter des instructions complémentaires sur l’inventaire.
 2.8 Protection du patrimoine
@@ -547,6 +573,7 @@ provisions dans le bilan d’exploitation.
 3.2 Compte de résultats
 Art. 67
 Définition
+
 Le compte de résultats met périodiquement en parallèle les coûts et les rentrées financières d’une unité comptable.
 Art. 68
 Coûts
@@ -560,7 +587,6 @@ Art. 70
 Classification
 Le compte de résultats classe les coûts et les rentrées financières selon leur nature.
 Art. 71
-
 Solde
 Le solde du compte de résultats modifie la fortune nette ou le découvert du bilan d’exploitation.
 3.3 Bilan d'exploitation
@@ -607,6 +633,7 @@ l’Administration des finances.
 Art. 76
 Titres et participations
 Les titres et participations sont évalués au maximum au cours ou à la valeur du marché.
+
 Art. 77
 Expropriations matérielles
 Les expropriations matérielles sont évaluées au maximum à la valeur d’acquisition ou de fabrication.
@@ -621,7 +648,6 @@ avantages quantifiables sur plusieurs années.
 2 Les immobilisations incorporelles créées par le canton ne peuvent être inscrites à l’actif que si elles remplissent de façon
 
 cumulative les conditions suivantes au moment de leur inscription au bilan:
-
 a
 
 la valeur incorporelle est identifiable,
@@ -643,15 +669,15 @@ incorporelle sont disponibles ou mis à disposition.
 
 3.5 Conciliation des opérations financières
 Art. 80
-1 La conciliation des opérations financières permet d’établir les écarts d’une part entre le compte de fonctionnement et le
+1 La conciliation des opérations financières permet d'établir les écarts d'une part entre le compte de fonctionnement et le
 
-compte de résultats et d’autre part entre le bilan et le bilan d’exploitation. Elle est réalisée par les unités comptables.
+compte de résultats et d'autre part entre le bilan et le bilan d'exploitation. Elle est réalisée par les unités comptables.
 2 La conciliation des opérations financières entre le compte de fonctionnement et le compte de résultats porte notamment sur
 
 les éléments suivants:
 a
 
-les charges et les revenus non nécessaires à l’exploitation,
+les charges et les revenus non nécessaires à l'exploitation,
 
 b
 
@@ -659,7 +685,7 @@ les charges et les revenus exceptionnels,
 
 c
 
-les différences d’incorporation matérielle ordinaires,
+les différences d'incorporation matérielle ordinaires,
 
 d
 
@@ -675,17 +701,17 @@ les écarts résultant de la différence de traitement des financements spéciau
 
 g
 
-les charges et les revenus des comptes spéciaux sans la comptabilité analytique d’exploitation,
+les charges et les revenus des comptes spéciaux sans la comptabilité analytique d'exploitation,
 
 h
 
 les éventuelles différences provenant des comptes spéciaux.
 
-3 La conciliation des opérations financières entre le bilan et le bilan d’exploitation porte notamment sur les éléments suivants:
+3 La conciliation des opérations financières entre le bilan et le bilan d'exploitation porte notamment sur les éléments suivants:
 
 a
 
-les postes d’actifs et de passifs non nécessaires à l’exploitation,
+les postes d'actifs et de passifs non nécessaires à l'exploitation,
 
 b
 
@@ -693,23 +719,23 @@ les différences provenant des provisions,
 
 c
 
-les différences issues des prestations propres inscrites à l’actif,
+les différences issues des prestations propres inscrites à l'actif,
 
 d
 
-les différences d’évaluation entre comptabilité financière et comptabilité analytique d’exploitation,
+les différences d'évaluation entre comptabilité financière et comptabilité analytique d'exploitation,
 
 e
 
-les différences d’amortissement entre comptabilité financière et comptabilité analytique d’exploitation,
+les différences d'amortissement entre comptabilité financière et comptabilité analytique d'exploitation,
 
 f
 
-es différences d’amortissement des financements spéciaux,
+les différences d'amortissement des financements spéciaux,
 
 g
 
-les postes d’actifs et de passifs des comptes spéciaux sans la comptabilité analytique d’exploitation,
+les postes d'actifs et de passifs des comptes spéciaux sans la comptabilité analytique d'exploitation,
 
 h
 
@@ -730,7 +756,6 @@ Définition
 Le calcul des charges par nature constitue le fondement du calcul des coûts, des prestations et des rentrées financières. Il sert
 à enregistrer et à structurer tous les coûts et les rentrées financières générés pendant une période de décompte.
 Art. 83
-
 Plan comptable général
 L’Administration des finances fixe de manière impérative les coûts et les rentrées financières par nature dans le plan comptable
 général pour toutes les unités comptables.
@@ -773,6 +798,7 @@ durée d’utilisation prévue. L’Administration des finances fixe la durée d
 4 En principe, aucun amortissement ne doit excéder la valeur d’acquisition. Exceptionnellement, l’Administration des finances
 
 peut accorder l’autorisation de réévaluer l’immobilisation à sa valeur actuelle et de réaliser l’amortissement sur la durée
+
 d’utilisation prolongée.
 5 Les bénéfices de réévaluation doivent figurer en tant que rentrées financières dans la marge contributive I.
 
@@ -789,7 +815,6 @@ comptabilisés sur un centre de coûts prédéfini pour l’ensemble du canton.
 
 peuvent être imputés sur un centre de coûts.
 Art. 90
-
 Coûts indirects
 
 Les coûts indirects sont imputés aux centres de coûts qui les génèrent, puis attribués avec les coûts secondaires aux centres de
@@ -799,7 +824,7 @@ Affectation directe des rentrées financières aux unités d’imputation
 1 Les rentrées financières sont directement affectées aux unités d’imputation.
 2 Les diminutions de coûts indirects sont allouées aux centres de coûts. Elles sont comptabilisées selon leur montant brut.
 
-3.6.2 Calcul des coûts par centre de couûts
+3.6.2 Calcul des coûts par centre de coûts
 Art. 92
 Définition
 Le calcul des coûts par centre de coûts indique quelle unité administrative a généré quels coûts.
@@ -825,6 +850,7 @@ comptable.
 2 Les tarifs de facturation interne sont calculés sur la base des coûts par centre de coûts.
 
 Art. 97
+
 Répartitions
 1 Si la facturation intra-unité n’est pas possible, les coûts des centres de coûts sont attribués aux centres de coûts et aux unités
 
@@ -845,7 +871,6 @@ bilan si cela est pertinent pour la comptabilité financière.
 3 Les mandats non activables (projets) doivent être imputés en fin d’exécution ou au plus tard en fin de période comptable aux
 
 centres de coûts ou aux unités d’imputation pour lesquels ils ont été exécutés.
-
 Art. 99
 Financements spéciaux
 Les financements spéciaux sont tenus en règle générale comme des unités d’imputation. Les unités comptables peuvent, avec
@@ -880,6 +905,7 @@ Définition
 Art. 104
 Structure du calcul des marges contributives
 1 Le calcul des marges contributives doit être établi selon la structure figurant à l’annexe 2 de la présente ordonnance.
+
 2 Le solde du niveau de marge contributive III par groupe de produits est pertinent en tant que paramètre de pilotage au sens de
 
 l’article 55, alinéa 1, lettre b LFP [RSB 620.0].
@@ -993,7 +1019,6 @@ engagements conditionnels conformément à l’alinéa 2.
 Art. 110
 Affectation des immobilisations
 1 Chaque immobilisation est affectée de manière univoque à une classe d’immobilisations.
-
 2 Elle doit être affectée à un centre de coûts ou à une unité d’imputation par l’unité administrative tenant sa propre
 
 comptabilisation.
@@ -1031,6 +1056,7 @@ Instructions
 La Direction des finances édicte des instructions en matière de recouvrement.
 Art. 116
 Disponibilités
+
 1 Les disponibilités du canton sont conservées et gérées par les services compétents de l’Administration des finances et de
 
 l’Intendance des impôts.
@@ -1049,7 +1075,6 @@ Formes de paiement
 L’Administration des finances peut instituer de manière centralisée des formes de paiement telles que les opérations bancaires
 électroniques. A la demande des Directions ou de la Chancellerie d’Etat, elle peut autoriser l’utilisation décentralisée des
 opérations bancaires électroniques pour certaines unités comptables.
-
 Art. 119
 Cartes de crédit ou de débit
 1 L’Administration des finances autorise une unité comptable à accepter les paiements par carte de crédit ou de débit, à la
@@ -1164,6 +1189,7 @@ rentrées financières (CCPR).
 Art. 130
 Produit
 1 Un produit correspond à une prestation fournie par le canton à un client externe ou définie comme prestation transversale.
+
 2 Un produit est déterminé par les éléments suivants:
 
 a
@@ -1199,7 +1225,6 @@ le volume des prestations (indications sur la quantité, le nombre ou le nombre 
 peuvent être modifiés uniquement lors du processus de planification suivant.
 Art. 131
 Sous-produit
-
 1 Les unités comptables peuvent subdiviser les produits en sous-produits.
 2 Les sous-produits comprennent uniquement les éléments obligatoires suivants:
 
@@ -1273,6 +1298,7 @@ prestations relatives à la procédure et à la juridiction administrative inter
 
 du processus de planification suivant.
 Art. 134
+
 Contrats de prestations
 1 Les contrats de prestations au sens de l’article 22 LOCA [RSB 152.01] décrivent les prestations qu’un office ou une unité
 
@@ -1355,6 +1381,7 @@ Accord de la Direction des travaux publics, des transports et de l'énergie
 1 L'accord de la Direction des travaux publics, des transports et de l'énergie est requis pour toutes les affaires immobilières
 
 telles que l'achat, la vente, l'affermage ou la création de droits réels sur des immeubles, ainsi que la conclusion de contrats de
+
 bail à ferme ou à loyer.
 2 Si les Directions concernées ou la Chancellerie d'Etat ne parviennent pas à s'entendre avec la Direction des travaux publics,
 
@@ -1405,12 +1432,12 @@ une présentation aussi exhaustive que possible des éventuels coûts induits au
 supplémentaire ou un report de crédit, et s’ils sont inscrits dans le plan financier.
 Art. 140
 Exceptions
-1 La signature de la pièce comptable par la personne habilitée, au sens de l’article 162, vaut comme autorisation de dépenses
+1 La signature de la pièce comptable par la personne habilitée, au sens de l'article 162, vaut comme autorisation de dépenses
 
 dans les cas suivants:
 a
 
-dépenses d’un montant inférieur ou égal à 10 000 francs,
+dépenses d'un montant inférieur ou égal à 10 000 francs,
 
 b
 
@@ -1422,8 +1449,8 @@ redevances et émoluments prescrits par la législation,
 
 d
 
-factures de téléphone (excepté les frais d’installations téléphoniques et les paiements d’émoluments) et
-d’affranchissement,
+factures de téléphone (excepté les frais d'installations téléphoniques et les paiements d'émoluments) et
+d'affranchissement,
 
 e
 
@@ -1431,22 +1458,22 @@ e
 
 f
 
-factures d’eau et d’électricité,
+factures d'eau et d'électricité,
 
 g
 
-paiements résultant de jugements d’autorités judiciaires indépendantes de l’administration au sens de l’article 97
+paiements résultant de jugements d'autorités judiciaires indépendantes de l'administration au sens de l'article 97
 ConstC [RSB 101.1],
 
 h
 
-remboursements de capitaux et paiement d’intérêts,
+remboursements de capitaux et paiement d'intérêts,
 
 i
 
-imputations internes sans flux monétaire au sens de l’article 20.
+imputations internes et facturation de prestations au sens de l'article 20. [Teneur du 20. 2. 2013]
 
-2 La Direction des finances peut édicter des instructions prévoyant d’autres exceptions.
+2 La Direction des finances peut édicter des instructions prévoyant d'autres exceptions.
 
 1.3 Montant déterminant du crédit
 Art. 141
@@ -1458,6 +1485,7 @@ dernier niveau des prix connu.
 
 Art. 142
 Principe du montant net
+
 1 La compétence en matière d’autorisation de dépenses est déterminée d’après les montants nets lorsque des contributions de
 
 tiers sont promises de manière contraignante et qu’elles sont économiquement assurées.
@@ -1491,7 +1519,6 @@ c
 assurées par une garantie bancaire.
 
 Art. 143
-
 Montant du crédit pour les projets de construction
 1 Pour les projets de construction, il convient de prendre en compte en particulier les dépenses suivantes:
 
@@ -1554,6 +1581,7 @@ Dépenses périodiques
 1 Les dépenses servant à l’exécution d’une tâche permanente au sens de l’article 47 LFP [RSB 620.0] ne sont pas clairement
 
 délimitées dans le temps. Il s’agit par exemple du financement des frais d’exploitation des unités cantonales ou des contributions
+
 régulièrement versées aux institutions subventionnées.
 2 Elles sont autorisées pour un ou plusieurs exercices comptables.
 
@@ -1570,7 +1598,6 @@ Crédit d’objet
 L’approbation d’un crédit d’objet autorise à la fois le projet concerné et le crédit correspondant pour engager des dépenses
 jusqu’à concurrence du montant demandé.
 Art. 149
-
 Crédit-cadre
 1 Le crédit-cadre est libéré avec les arrêtés d’exécution.
 2 La libération incombe au service mentionné dans le crédit-cadre correspondant (art. 53, al. 2, lit. a LFP [RSB 620.0] ).
@@ -1650,7 +1677,6 @@ dépenses.
 
 dépenses d'un organe qui leur est subordonné ou les lui retirer.
 Art. 154
-
 Autorisations de dépenses au sens de l’article 48, alinéa 3 LFP
 La Chancellerie d’Etat transmet pour information à la Commission des finances du Grand Conseil, au Contrôle des finances et à
 la Direction des finances les autorisations de dépenses du Conseil-exécutif concernant des dépenses liées au sens de l’article
@@ -1687,6 +1713,7 @@ Tout crédit budgétaire qui n'a pas été utilisé pendant l'exercice comptable
 crédit a été approuvé conformément à l'article 56 LFP [RSB 620.0].
 Art. 159
 Report de crédit
+
 1 Les Directions et la Chancellerie d’Etat soumettent chaque année au Conseil-exécutif une demande groupée de reports de
 
 crédit au sens de l’article 56 LFP [RSB 620.0]. Les reports de crédits doivent être présentés et motivés pour chaque projet.
@@ -1764,6 +1791,7 @@ règles.
 autres.
 Art. 164
 Vérification de la comptabilisation
+
 1 La vérification de la comptabilisation porte en principe sur les points suivants:
 
 a
@@ -1796,7 +1824,6 @@ de la vérification comptable.
 4 L’Administration des finances peut exclure certaines opérations de la vérification de la comptabilisation.
 
 Art. 165
-
 Libération de la proposition de règlement
 Une personne désignée par l’unité comptable effectue un contrôle de plausibilité des postes de la proposition de règlement et
 libère celle-ci afin que l’Administration des finances puisse l’exécuter.
@@ -1852,7 +1879,6 @@ produits et en déduisent le personnel et les investissements nécessaires.
 vérifie que les consignes sont respectées et soumet au Conseil-exécutif une proposition pour corriger les écarts constatés,
 accompagnée des prises de position précédemment recueillies auprès des Directions et de la Chancellerie d’Etat.
 Art. 172
-
 Structure du budget et du plan intégré «mission-financement»
 1 Le budget et le plan intégré «mission-financement» comportent les subdivisions principales suivantes:
 
@@ -1896,6 +1922,7 @@ Agrégation de l’extrapolation
 La Direction des finances procède à l’agrégation de l’extrapolation et présente un rapport au Conseil-exécutif sur le résultat
 prévu de l’exercice.
 Art. 177
+
 Mesures
 Le Conseil-exécutif arrête des mesures éventuelles et communique les résultats de l’extrapolation à la Commission des
 finances du Grand Conseil.
@@ -1911,7 +1938,6 @@ Elaboration du rapport de gestion
 
 gestion.
 2 Elles attestent de l’exhaustivité des données de clôture.
-
 3 La Direction des finances se charge de l’agrégation des comptes annuels et de la préparation des parties supérieures du
 
 rapport de gestion.
@@ -1945,6 +1971,7 @@ Compétences
 2 Tout collaborateur et toute collaboratrice peut faire valoir par écrit à l’antenne ses préoccupations au sens de l’article 24,
 
 alinéa 3 LOCA.
+
 3 Les collaborateurs et les collaboratrices soumettent leurs préoccupations à l’antenne seulement lorsque les entretiens avec
 
 leurs supérieurs hiérarchiques et les propositions d’amélioration n’ont abouti à aucun résultat.
@@ -1963,7 +1990,6 @@ Art. 187
 Contenu de l’assurance-qualité
 L’assurance-qualité au sens de l’article 48a LOCA [RSB 152.01] doit suivre les principes de l’accent mis sur la direction
 stratégique, sur les prestations, sur les effets ainsi que sur les coûts et les rentrées financières.
-
 Art. 188
 Cas de certification
 1 Les cas de certification dûment motivés au sens de l’article 48a LOCA [RSB 152.01] sont en particulier ceux où
@@ -2100,6 +2126,7 @@ rapport spécial.
 
 réforme de l’administration et de préparer les comptes rendus.
 V. Dispositions finales
+
 Art. 197
 Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
@@ -2114,7 +2141,6 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur [1. 1. 2005] en même temps que la loi du 26 mars 2002 sur le pilotage des finances et
 des prestations [RSB 620.0].
 Berne, le 3 décembre 2003
-
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
@@ -2309,3 +2335,5 @@ ROB 09–53, en vigueur dès le 1. 8. 2009
 27.10.2010 O
 ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des tribunaux; en vigueur
 dès le 1. 1. 2011
+20.2.2013 O
+ROB 13–16; en vigueur dès le 1. 5. 2013
