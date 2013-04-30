@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Legge federale dell' 8 ottobre 1999 concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro (Legge sui lavoratori distaccati, LDist)"
 short: "LDist"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20130101-it-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20130501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le misure collaterali per i lavoratori distaccati
 e il controllo dei salari minimi previsti nei contratti normali
 di lavoro
 (Legge sui lavoratori distaccati, LDist)1
-dell’8 ottobre 1999 (Stato 1° gennaio 2013)
+dell’8 ottobre 1999 (Stato 1° maggio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 110 capoverso 1 lettere a e b della Costituzione federale2;
@@ -328,10 +328,7 @@ Notifica
 gnata dal Cantone in virtù dell’articolo 7 capoverso 1 lettera d, per scritto e nella
 lingua ufficiale del luogo d’impiego, le indicazioni necessarie per l’esecuzione dei
 controlli, in particolare:
-a.
-
-l’identità delle persone distaccate in Svizzera;
-
+a.19 l’identità e il salario delle persone distaccate in Svizzera;
 b.
 
 l’attività svolta in Svizzera;
@@ -352,23 +349,29 @@ lavoro di obbligatorietà generale del ramo interessato.
 5 Il Consiglio federale precisa le indicazioni che devono figurare nella notifica.
 
 Definisce i casi:
-a.
 18
 
-in cui è possibile prescindere dalla notifica;
+19
 
 Nuovo testo giusta l’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
 nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5203
 5863).
+Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera
+circolazione delle persone), in vigore dal 1° mag. 2013 (RU 2012 6703; FF 2012 3017).
 
 5
 
 823.20
-b.
 
 Mercato del lavoro e occasioni di lavoro
+
+a.
+
+in cui è possibile prescindere dalla notifica;
+
+b.
 
 in cui si può derogare al termine di otto giorni concernente l’inizio del
 lavoro.
@@ -389,7 +392,7 @@ generale: dagli organi paritetici incaricati dell’esecuzione del contratto col
 b.
 
 per quanto riguarda le disposizioni di un contratto normale di lavoro sui
-salari minimi ai sensi dell’articolo 360a CO19: dalle Commissioni tripartite
+salari minimi ai sensi dell’articolo 360a CO20: dalle Commissioni tripartite
 istituite dai Cantoni o dalla Confederazione (art. 360b CO);
 
 c.
@@ -404,7 +407,7 @@ per quanto riguarda le altre disposizioni: dalle autorità designate dai Cantoni
 
 capoverso 1, su richiesta, tutti i documenti che provano l’osservanza delle condizioni
 lavorative e salariali dei lavoratori. I documenti devono essere presentati in una
-lingua ufficiale.20
+lingua ufficiale.21
 3 Se i documenti necessari non ci sono o non sono più disponibili, il datore di lavoro
 
 deve dimostrare l’osservanza delle disposizioni legali, in quanto non possa fornire la
@@ -415,14 +418,14 @@ accesso al posto di lavoro e ai locali amministrativi.
 4bis Se i contratti collettivi di lavoro di obbligatorietà generale prevedono una disci-
 
 plina per quanto concerne l’addossamento delle spese dei controlli, le pertinenti
-disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera. In tal caso, l’articolo 9 capoverso 2 lettera c non è applicabile.21
+disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera. In tal caso, l’articolo 9 capoverso 2 lettera c non è applicabile.22
 5 Il Consiglio federale e i Cantoni disciplinano le indennità da versare agli organi
 
 incaricati del controllo dell’applicazione della legge.
 
-19
 20
 21
+22
 
 6
 
@@ -437,7 +440,7 @@ nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5
 
 Legge sui lavoratori distaccati
 
-Art. 7a22
+Art. 7a23
 
 823.20
 
@@ -447,14 +450,14 @@ Ispettori
 
 dei compiti di controllo di cui all’articolo 7 capoverso 1 lettera b e dei compiti di
 osservazione delle Commissioni tripartite di cui all’articolo 360b capoversi 3–5
-CO23. Per i controlli di cui all’articolo 7 capoverso 1 lettera a possono prevedere una
+CO24. Per i controlli di cui all’articolo 7 capoverso 1 lettera a possono prevedere una
 collaborazione con gli organi paritetici.
 2 Il numero degli ispettori di cui al capoverso 1 è determinato segnatamente in base
 
 alle dimensioni e alla struttura del mercato del lavoro interessato. Per quanto possibile, tali ispettori collaborano con altri ispettori del mercato del lavoro.
 3 La Confederazione assume il 50 per cento delle spese salariali occasionate dagli
 
-ispettori. Il Dipartimento federale dell’economia, della formazione e della ricerca24 o
+ispettori. Il Dipartimento federale dell’economia, della formazione e della ricerca25 o
 l’ufficio federale da esso designato può concludere con i Cantoni convenzioni sulle
 prestazioni.
 4 Il Consiglio federale disciplina i dettagli.
@@ -473,10 +476,10 @@ biando informazioni sull’occupazione transfrontaliera di lavoratori destinate 
 evitare infrazioni alla presente legge
 4 Le casse di disoccupazione pubbliche e private informano le Commissioni triparti-
 
-te cantonali di cui all’articolo 360b CO25 e gli organi paritetici incaricati
+te cantonali di cui all’articolo 360b CO26 e gli organi paritetici incaricati
 dell’esecuzione di un contratto collettivo di lavoro di obbligatorietà generale se,
 nell’ambito della loro attività, rilevano indizi di una violazione delle condizioni
-salariali e lavorative usuali nel luogo e nella professione.26
+salariali e lavorative usuali nel luogo e nella professione.27
 Art. 9
 
 Sanzioni
@@ -485,12 +488,12 @@ Sanzioni
 
 tente autorità cantonale.
 
-22
-
 23
+
 24
 25
 26
+27
 
 Introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
@@ -516,7 +519,7 @@ a.
 per infrazioni all’articolo 1a capoverso 2, per infrazioni di lieve entità
 all’articolo 2 e per infrazioni agli articoli 3 e 6, pronunciare una sanzione
 amministrativa che preveda il pagamento di un importo sino a 5000 franchi;
-è applicabile l’articolo 7 della legge federale del 22 marzo 197427 sul diritto
+è applicabile l’articolo 7 della legge federale del 22 marzo 197428 sul diritto
 penale amministrativo;
 
 b.
@@ -529,7 +532,7 @@ per un periodo da uno a cinque anni;
 c.
 
 per infrazioni alle disposizioni sui salari minimi prescritte in un contratto
-normale di lavoro ai sensi dell’articolo 360a CO28 commesse da datori di
+normale di lavoro ai sensi dell’articolo 360a CO29 commesse da datori di
 lavoro che impiegano lavoratori in Svizzera, pronunciare una sanzione
 amministrativa che preveda il pagamento di un importo sino a 5000 franchi;
 è applicabile l’articolo 7 della legge federale del 22 marzo 1974 sul diritto
@@ -537,15 +540,15 @@ penale amministrativo;
 
 d.
 
-addossare totalmente o parzialmente alle imprese o alle persone inadempienti i costi dei controlli.29
+addossare totalmente o parzialmente alle imprese o alle persone inadempienti i costi dei controlli.30
 
 3 L’autorità che pronuncia una sanzione notifica una copia della sua decisione alla
 
 Segreteria di Stato dell’economia e all’organo di controllo competente ai sensi
 dell’articolo 7 capoverso 1 lettera a. La Segreteria di Stato dell’economia tiene un
 elenco delle imprese e delle persone che sono state oggetto di una sanzione passata
-in giudicato. L’elenco è pubblico.30
-Art. 1031
+in giudicato. L’elenco è pubblico.31
+Art. 1032
 Art. 11
 
 Diritto di denuncia
@@ -553,11 +556,11 @@ Diritto di denuncia
 Le organizzazioni che in virtù dei loro statuti tutelano gli interessi sociali ed economici dei lavoratori sono legittimate a chiedere l’accertamento di una violazione della
 presente legge.
 
-27
 28
 29
 30
 31
+32
 
 8
 
@@ -589,20 +592,20 @@ b.
 
 si oppone al controllo dell’autorità competente o lo impedisce in altro modo;
 
-c.32 non si attiene a un divieto di offrire servizi passato in giudicato secondo
+c.33 non si attiene a un divieto di offrire servizi passato in giudicato secondo
 l’articolo 9 capoverso 2 lettera b;
-d.33 impiega lavoratori in Svizzera e viola sistematicamente e per fine di lucro le
+d.34 impiega lavoratori in Svizzera e viola sistematicamente e per fine di lucro le
 disposizioni sui salari minimi prescritte in un contratto normale di lavoro ai
-sensi dell’articolo 360a CO34;
+sensi dell’articolo 360a CO35;
 è punito con una multa sino a 40 000 franchi, sempre che non sia stato commesso un
-delitto per il quale il Codice penale35 commina una pena più grave.
+delitto per il quale il Codice penale36 commina una pena più grave.
 2 In casi di lieve entità, l’autorità può prescindere dal perseguimento penale.
 3 Chiunque, nella sua veste di datore di lavoro, non garantisce ai suoi lavoratori
 
 sistematicamente e per fine di lucro le condizioni minime menzionate nell’articolo 2,
 è punito con una multa sino a 1 000 000 di franchi, sempre che non sia stato commesso un crimine o delitto per il quale il Codice penale commina una pena più
 grave.
-4 Sono applicabili gli articoli 70–72 del Codice penale36.37
+4 Sono applicabili gli articoli 70–72 del Codice penale37.38
 
 Art. 13
 
@@ -613,16 +616,16 @@ Art. 14
 
 Vigilanza sull’esecuzione
 
-La Segreteria di Stato dell’economia vigila sull’esecuzione della presente legge.38
+La Segreteria di Stato dell’economia vigila sull’esecuzione della presente legge.39
 Essa può impartire istruzioni agli organi di controllo secondo l’articolo 7.
 
-32
 33
 34
 35
 36
 37
 38
+39
 
 Introdotta dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione
 delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
@@ -648,13 +651,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore; essa si applica finché rimane
 
-in vigore l’Accordo del 21 giugno 199939 tra la Confederazione Svizzera, da una
+in vigore l’Accordo del 21 giugno 199940 tra la Confederazione Svizzera, da una
 parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
-Data dell’entrata in vigore:40 1° luglio 2004
+Data dell’entrata in vigore:41 1° luglio 2004
 art. 360b e 360c CO dell’allegato n. 2: 1° giugno 2003
 
-39
 40
+41
 
 10
 
@@ -667,9 +670,9 @@ Legge sui lavoratori distaccati
 Allegato
 
 Modifica del diritto vigente
-...41
+...42
 
-41
+42
 
 Le mod. possono essere consultate alla RU 2003 1370.
 
