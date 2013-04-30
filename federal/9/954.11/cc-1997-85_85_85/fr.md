@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordonnance du 2 décembre 1996 sur les bourses et le commerce des valeurs mobilières (Ordonnance sur les bourses, OBVM)"
 short: "OBVM"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20130101-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les bourses et le commerce des valeurs mobilières
 954.11
 
 (Ordonnance sur les bourses, OBVM)
-du 2 décembre 1996 (Etat le 1er janvier 2013)
+du 2 décembre 1996 (Etat le 1er mai 2013)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs
@@ -883,15 +883,14 @@ Art. 29a27
 Garantie des dépôts
 (art. 17, 19 et 36a LBVM)
 
-1 L’art. 19 de l’ordonnance du 17 mai 1972 sur les banques28 est applicable aux
+1 L’art. 1928 de l’ordonnance du 17 mai 1972 sur les banques29 est applicable aux
 
 négociants en valeurs mobilières qui doivent garantir des liquidités complémentaires
-selon l’art. 37h al. 3 de la loi sur les banques29.
+selon l’art. 37h al. 3 de la loi sur les banques30.
 2 La société d’audit examine, dans le cadre de son activité d’audit, si les liquidités
 
-complémentaires nécessaires sont disponibles et elle expose le résultat de cet examen dans son rapport d’audit. 30
-
-Art. 30 à 3731
+complémentaires nécessaires sont disponibles et elle expose le résultat de cet examen dans son rapport d’audit. 31
+Art. 30 à 3732
 
 Chapitre 4
 Section 1
@@ -932,11 +931,14 @@ légales applicables aux négociants suisses.
 29
 30
 31
+32
 
 14
 
 Introduit par le ch. III de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 4849).
+Cet article est abrogé. Voir actuellement: l’art 18 de l’O du 30 nov. 2012 sur les liquidités
+(RS 952.06).
 RS 952.02
 RS 952.0
 Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
@@ -1070,7 +1072,7 @@ désigner la succursale responsable des contacts avec la FINMA.
 
 2 Les succursales doivent respecter collectivement les prescriptions de la loi et de la
 
-présente ordonnance. Un seul rapport d’audit32 suffit.
+présente ordonnance. Un seul rapport d’audit33 suffit.
 Art. 44
 
 Sûretés
@@ -1079,7 +1081,7 @@ Sûretés
 La FINMA peut exiger d’une succursale qu’elle fournisse des sûretés lorsque la
 protection des investisseurs l’exige.
 
-32
+33
 
 16
 
@@ -1131,7 +1133,7 @@ de gestion du négociant étranger et en remet un exemplaire à la FINMA.
 2 Le rapport de gestion du négociant étranger doit être rédigé dans une langue offi-
 
 cielle suisse ou en anglais.
-Art. 4733
+Art. 4734
 Art. 48
 
 Dissolution d’une succursale
@@ -1140,7 +1142,7 @@ Dissolution d’une succursale
 Le négociant étranger qui souhaite dissoudre une succursale demande préalablement
 l’autorisation de la FINMA.
 
-33
+34
 
 Abrogé par selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
@@ -1218,7 +1220,7 @@ Art. 53
 954.11
 
 Membres étrangers d’une bourse
-Négociants étrangers34
+Négociants étrangers35
 (art. 10, al. 4, et 37, LBVM)
 
 1 La FINMA autorise un négociant étranger à s’affilier à une bourse ayant son siège
@@ -1240,7 +1242,7 @@ les autorités de surveillance étrangères compétentes sont en mesure de fourn
 3 Les art. 12 à 14, 16 et 17 de la loi ne sont pas applicables aux membres étrangers
 
 d’une bourse.
-Art. 53a35
+Art. 53a36
 
 Négociants étrangers pour compte propre non soumis
 à une surveillance
@@ -1260,8 +1262,8 @@ activité de surveillance.
 
 ter les art. 12 à 14, 16 et 17 de la loi si l’objectif de protection visé par ces dispositions est atteint d’une autre manière.
 
-34
 35
+36
 
 Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011
 (RO 2011 3461).
@@ -1273,6 +1275,25 @@ Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 
 954.11
 
 Bourses et commerce des valeurs mobilières
+
+Chapitre 4a37
+
+Cotation à titre principal
+
+Art. 53b
+(art. 20, al. 1 et art. 22, al. 1, LBVM)
+1 Les titres d’une société ayant son siège à l’étranger sont considérés comme cotés à
+
+titre principal en Suisse si ladite société remplit au moins les mêmes obligations que
+les sociétés ayant leur siège en Suisse en ce qui concerne la cotation et le maintien
+de la cotation auprès d’une bourse en Suisse.
+2 La bourse publie les titres de sociétés ayant leur siège à l’étranger qui sont cotés en
+
+Suisse à titre principal.
+3 Les sociétés ayant leur siège à l’étranger dont les titres sont cotés à titre principal
+
+en Suisse publient le nombre actuel des titres qu’elles ont émis et les droits de vote
+correspondants.
 
 Chapitre 5
 Offres publiques d’acquisition: annulation des titres restants
@@ -1308,9 +1329,297 @@ qui lui paraissent adéquates.
 3 Lorsque d’autres actionnaires participent à la procédure, ils sont libres d’agir indé-
 
 pendamment de la société défenderesse.
+
+37
+
+20
+
+Introduit par le ch. I de l’O du 10 avril 2013, en vigueur depuis le 1er mai 2013
+(RO 2013 1111).
+
+Ordonnance sur les bourses
+
+954.11
+
 4 L’annulation est immédiatement publiée dans la Feuille officielle suisse du com-
 
 merce et par d’autres voies qui paraissent adéquates au juge.
+
+Chapitre 5a38
+Exceptions à l’interdiction du délit d’initiés et de
+manipulation de marché
+(art. 33e, al. 2 et 33f, al. 2, LBVM)
+
+Art. 55a
+
+Objet
+
+Les dispositions du présent chapitre définissent les cas dans lesquels les comportements relevant des art. 33e, al. 1, et 33f, al. 1, de la loi sont autorisés.
+Art. 55b
+
+Rachat de titres propres
+
+1 Sous réserve de l’art. 55c, le rachat de titres propres au prix du marché dans le
+
+cadre d’une offre publique de rachat (programme de rachat) qui est soumis aux
+art. 33e, al. 1, let. a, et 33f, al. 1, de la loi est autorisé:
+
+38
+
+a.
+
+si le programme de rachat dure au plus trois ans;
+
+b.
+
+si le volume total des rachats ne dépasse pas 10 % du capital et des droits de
+vote et 20 % de la part librement négociable des titres de participation;
+
+c.
+
+si le volume journalier des rachats ne dépasse pas 25 % du volume journalier
+moyen négocié sur la ligne de négoce ordinaire pendant les 30 jours précédant la publication du programme de rachat;
+
+d.
+
+si le prix d’acquisition ne dépasse pas:
+1. le dernier prix payé par une personne indépendante de l’offrant sur la
+ligne de négoce ordinaire, ou
+2. le meilleur prix offert par une personne indépendante de l’offrant sur la
+ligne de négoce ordinaire, pour autant que celui-ci soit inférieur au prix
+selon le ch. 1;
+
+e.
+
+si aucun cours n’est fixé pendant les interruptions de négoce et les fixings
+d’ouverture et de clôture;
+
+f.
+
+si les ventes de titres propres pendant le programme de rachat sont exécutées
+uniquement pour répondre aux plans de participation des collaborateurs ou
+remplissent les conditions suivantes:
+1. elles sont annoncées à la bourse le jour de bourse suivant leur exécution,
+
+Introduit par le ch. I de l’O du 10 avril 2013, en vigueur depuis le 1er mai 2013
+(RO 2013 1111).
+
+21
+
+954.11
+
+Bourses et commerce des valeurs mobilières
+
+2.
+3.
+
+elles sont publiées par l’émetteur au plus tard le cinquième jour de
+bourse suivant leur exécution, et
+elles ne dépassent pas 5 % du volume journalier moyen négocié sur la
+ligne de négoce ordinaire pendant les 30 jours précédant la publication
+de ce programme;
+
+g.
+
+si les éléments essentiels du programme de rachat sont publiés au moyen
+d’une annonce avant le début du programme et restent accessibles au public
+pendant toute la durée du programme, et
+
+h.
+
+si les rachats individuels sont déclarés à la bourse en tant que partie du programme de rachat et publiés par l’émetteur au plus tard le cinquième jour de
+bourse suivant le rachat.
+
+2 Sous réserve de l’art. 55c, le rachat de titres propres à un prix fixe ou par émission
+d’options de vente dans le cadre d’une offre publique de rachat (programme de
+rachat) qui est soumis aux art. 33e, al. 1, let. a, et 33f, al. 1, de la loi est autorisé:
+
+a.
+
+si le programme de rachat dure au moins dix jours de bourse;
+
+b.
+
+si le volume total des rachats ne dépasse pas 10 % du capital et des droits de
+vote et 20 % de la part librement négociable des titres de participation;
+
+c.
+
+si les éléments essentiels du programme de rachat sont publiés au moyen
+d’une annonce avant le début du programme et restent accessibles au public
+pendant toute la durée du programme, et
+
+d.
+
+si les rachats individuels sont publiés par l’émetteur au plus tard un jour de
+bourse après la fin du programme de rachat.
+
+3 La Commission des offres publiques d’acquisition peut, dans certains cas, approu-
+
+ver des rachats d’un volume plus important que prévu aux al. 1, let. b et c, et 2,
+let. b, si cela est compatible avec les intérêts des investisseurs.
+4 Les art. 33e, al. 1, let. a, et 33f, al. 1, de la loi sont réputés respectés si le prix
+d’acquisition payé sur une ligne de négoce séparée dépasse de 2 % au plus:
+
+a.
+
+le dernier cours atteint sur la ligne de négoce ordinaire; ou
+
+b.
+
+le meilleur prix offert sur la ligne de négoce ordinaire, pour autant que celuici soit inférieur au prix selon la let. a.
+
+Art. 55c
+
+Périodes de blocage
+
+1 L’art. 55b, al. 1 et 2, ne s’applique pas au rachat de titres propres lorsque le pro-
+
+gramme de rachat est annoncé ou le rachat de titres propres est en cours:
+
+22
+
+a.
+
+aussi longtemps que l’émetteur reporte l’annonce d’un fait susceptible
+d’influencer les cours selon les dispositions de la bourse;
+
+b.
+
+pendant les dix jours de bourse précédant la publication de résultats financiers; ou
+
+c.
+
+lorsque les derniers comptes consolidés publiés ont été arrêtés à une date qui
+remonte à plus de neuf mois.
+
+Ordonnance sur les bourses
+
+954.11
+
+2 Est réservé le rachat au prix du marché par:
+
+a.
+
+un négociant en valeurs mobilières qui a été mandaté avant l’ouverture du
+programme de rachat et qui, dans le cadre des paramètres fixés par l’émetteur, prend ses décisions sans être influencé par ce dernier;
+
+b.
+
+une unité de négoce protégée par des barrières à l’information, dans la
+mesure où l’émetteur est un négociant en valeurs mobilières.
+
+3 Les paramètres selon l’al. 2, let. a, doivent être fixés avant la publication de l’offre
+
+de rachat et peuvent être adaptés une fois par mois pendant la durée du programme
+de rachat. Si les paramètres sont fixés ou adaptés dans un des délais mentionnés à
+l’al. 1, le rachat ne peut être entrepris qu’après un délai d’attente de 90 jours.
+Art. 55d
+
+Contenu de l’annonce de rachat
+
+L’annonce de rachat selon l’art. 55b, al. 1, let. g, et 2, let. c, doit comprendre au
+moins les données suivantes:
+a.
+
+des informations concernant l’émetteur, notamment:
+1. son identité,
+2. le capital émis,
+3. sa participation au capital propre,
+4. les participations des actionnaires selon l’art. 20 de la loi;
+
+b.
+
+le type, le but et l’objet du programme de rachat;
+
+c.
+
+le calendrier.
+
+Art. 55e
+
+Stabilisation du prix après un placement public de valeurs
+mobilières
+
+Les opérations sur valeurs mobilières visant à stabiliser le cours d’une valeur mobilière dont le négoce est autorisé auprès d’une bourse ou d’une organisation analogue
+à une bourse en Suisse et soumises aux art. 33e, al. 1, let. a, et 33f, al. 1, de la loi
+sont autorisées:
+a.
+
+si elles sont effectuées dans un délai de 30 jours après le placement public de
+la valeur mobilière à stabiliser;
+
+b.
+
+si elles sont effectuées au maximum au prix d’émission ou, en cas de négoce
+assorti de droits de souscription ou de conversion, au maximum au prix du
+marché;
+
+c.
+
+si la durée maximale pendant laquelle elles peuvent être effectuées ainsi que
+les noms des négociants responsables de leur exécution sont publiés avant le
+lancement du négoce de la valeur mobilière à stabiliser;
+
+d.
+
+si aucun cours n’est fixé pendant les interruptions de négoce et les fixings
+d’ouverture et de clôture;
+
+e.
+
+si elles sont annoncées à la bourse au plus tard le cinquième jour de bourse
+suivant leur exécution et publiées par l’émetteur au plus tard le cinquième
+jour de bourse suivant l’échéance du délai indiqué à l’al. 1; et
+23
+
+954.11
+f.
+
+Bourses et commerce des valeurs mobilières
+
+si l’émetteur informe le public au plus tard le cinquième jour de bourse après
+l’exercice d’une option de surallocation du moment de l’exercice ainsi que
+du nombre et du type de valeurs mobilières concernées.
+
+Art. 55f
+
+Autres opérations licites sur valeurs mobilières
+
+Les opérations sur valeurs mobilières suivantes sont autorisées même si elles sont
+soumises aux art. 33e, al. 1, let. a, et 33f, al. 1, de la loi:
+a.
+
+les opérations sur valeurs mobilières concernant la mise en œuvre d’une
+décision propre d’effectuer une opération sur valeurs mobilières, notamment
+l’acquisition de valeurs mobilières de la société visée par un offrant potentiel
+en vue de la publication d’une offre publique d’acquisition, pour autant que
+la décision n’ait pas été prise sur la base d’une information d’initiés;
+
+b.
+
+les opérations sur valeurs mobilières de la Confédération, des cantons, des
+communes et de la Banque nationale suisse (BNS) effectuées dans le cadre
+de leurs tâches publiques, pour autant que ces opérations ne soient pas effectuées à des fins de placement.
+
+Art. 55g
+
+Communication licite d’informations d’initiés
+
+La communication à une personne d’une information d’initiés n’est pas soumise à
+l’art. 33e, al. 1, let. b, de la loi:
+a.
+
+si cette personne a besoin de connaître l’information d’initiés pour remplir
+ses obligations légales ou contractuelles; ou
+
+b.
+
+si la communication en vue de la conclusion d’un contrat est indispensable et
+le détenteur de l’information:
+1. précise à son destinataire que l’information d’initiés ne doit pas être
+utilisée, et
+2. documente sa transmission et l’indication selon le ch. 1.
 
 Chapitre 6
 
@@ -1329,10 +1638,16 @@ exercent d’une autre manière une influence dominante.
 
 a.
 
+24
+
 les personnes physiques qui ne sont ni de nationalité suisse ni titulaires d’un
 permis d’établissement;
 
+Ordonnance sur les bourses
+
 b.
+
+954.11
 
 les personnes morales et les sociétés de personnes qui ont leur siège à
 l’étranger ou qui, si elles ont leur siège en Suisse, sont dans les mains de ressortissants étrangers au sens de la let. a.
@@ -1340,12 +1655,6 @@ l’étranger ou qui, si elles ont leur siège en Suisse, sont dans les mains de
 3 Les bourses et les négociants qui passent en mains étrangères doivent solliciter
 
 l’autorisation de la FINMA. Il en va de même en cas de changement des personnes
-20
-
-Ordonnance sur les bourses
-
-954.11
-
 étrangères détenant une participation prépondérante dans le capital d’une bourse ou
 d’un négociant sous domination étrangère.
 4 Les membres de l’administration et de la direction de la bourse ou du négociant
@@ -1354,7 +1663,7 @@ communiquent à la FINMA tout fait permettant de conclure que le négociant ou l
 bourse sont sous domination étrangère ou qu’un changement des personnes étrangères détenant une participation prépondérante s’est produit.
 5 Les banques sous domination étrangère sont régies exclusivement par les prescrip-
 
-tions de la loi du 8 novembre 1934 sur les banques36.
+tions de la loi du 8 novembre 1934 sur les banques39.
 
 Chapitre 7
 
@@ -1364,30 +1673,46 @@ Art. 57
 
 Modification du droit en vigueur
 
-…37
-Art. 5838
+…40
+Art. 5841
+
+Disposition transitoire de la modification du 10 avril 2013
+
+1 Sous réserve de l’art. 55c, le rachat de titres propres au prix du marché dans le
+
+cadre d’un programme de rachat en cours lors de l’entrée en vigueur de la modification du 10 avril 2013 est autorisé si les conditions énoncées à l’art. 55b, al. 1, let. c à
+h, sont respectées dès l’entrée en vigueur. L’art. 55b, al. 3 et 4, est applicable.
+2 Sous réserve de l’art. 55c, le rachat de titres propres à un prix fixe ou par émission
+d’options de vente dans le cadre d’un programme de rachat en cours lors de l’entrée
+en vigueur de la modification du 10 avril 2013 est autorisé si les conditions énoncées
+à l’art. 55b, al. 2, let. c et d, sont respectées dès l’entrée en vigueur. L’art. 55b, al. 3
+et 4, est applicable.
+
 Art. 59
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er février 1997, sous réserve de l’al. 2.
-2 La date de l’entrée en vigueur des art. 54, 55 et 58, al. 8 à 11, sera fixée ultérieurement.39
+2 La date de l’entrée en vigueur des art. 54, 55 et 58, al. 8 à 11, sera fixée ultérieurement.42
 
-36
-37
-38
 39
+40
+41
 
 RS 952.0
-Les modifications peuvent être consultées au RO 1997 85.
-Abrogé par le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-L’entrée en vigueur a été fixée au 1er janv. 1998 par l’art. 2 de l’O du 13 août 1997
-(RO 1997 2044).
+Les mod. peuvent être consultées au RO 1997 85.
+Nouvelle teneur selon le ch. I de l’O du 10 avril 2013, en vigueur depuis le 1er mai 2013
+(RO 2013 1111).
 
-21
+25
 
 954.11
 
-22
+42
+
+26
 
 Bourses et commerce des valeurs mobilières
+
+L’entrée en vigueur a été fixée au 1er janv. 1998 par l’art. 2 de l’O du 13 août 1997
+(RO 1997 2044).

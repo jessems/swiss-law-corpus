@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV)"
 short: "BEHV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20130101-de-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20130501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 954.11
 
 (Börsenverordnung, BEHV)
-vom 2. Dezember 1996 (Stand am 1. Januar 2013)
+vom 2. Dezember 1996 (Stand am 1. Mai 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 19951 über die Börsen
@@ -798,8 +798,8 @@ Erleichterungen gewähren;
 
 b.
 
-Verschärfungen in Bezug auf die Eigenmittel und die Risikoverteilungsvorschriften anordnen, insbesondere kann sie verlangen, dass der Effektenhändler Eigenmittelausweise nach Artikel 13 der Eigenmittelverordnung vom
-29. September 2006 in kürzeren zeitlichen Abständen erstellt.
+Verschärfungen in Bezug auf die Eigenmittel und die Risikoverteilungsvorschriften anordnen, insbesondere kann sie verlangen, dass der Effektenhändler Eigenmittelausweise nach Artikel 13 der Eigenmittelverordnung
+vom 29. September 2006 in kürzeren zeitlichen Abständen erstellt.
 
 3 Bei nicht dem Bankengesetz vom 8. November 193423 unterstellten Effektenhänd-
 
@@ -823,11 +823,11 @@ Einlagensicherung
 
 1 Für Effektenhändler, die Zusatzliquidität nach Artikel 37h Absatz 3 des Banken-
 
-gesetzes vom 8. November 193427 sicherzustellen haben, gilt Artikel 19 der Bankenverordnung vom 17. Mai 197228.
+gesetzes vom 8. November 193427 sicherzustellen haben, gilt Artikel 1928 der Bankenverordnung vom 17. Mai 197229.
 2 Die Prüfgesellschaft prüft im Rahmen ihrer Prüftätigkeit, ob die notwendige Zu-
 
-satzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Prüfbericht fest.29
-Art. 30–3730
+satzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Prüfbericht fest.30
+Art. 30–3731
 
 23
 24
@@ -837,6 +837,7 @@ Art. 30–3730
 28
 29
 30
+31
 
 12
 
@@ -847,6 +848,8 @@ seit 1. Jan. 2013 (AS 2012 5441).
 Eingefügt durch Ziff. III der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 4849).
 SR 952.0
+Dieser Artikel ist aufgehoben. Siehe heute: Art. 18 der Liquiditätsverordnung vom
+30. Nov. 2012 (SR 952.06).
 SR 952.02
 Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 5363).
@@ -934,9 +937,9 @@ Art. 41
 Bewilligungsvoraussetzungen
 (Art. 10 Abs. 3 und 4, und Art. 37 BEHG)
 
-1 Die FINMA erteilt dem ausländischen Effektenhändler die Bewilligung zur Errich-
+1 Die FINMA erteilt dem ausländischen Effektenhändler die Bewilligung zur Er-
 
-tung einer Zweigniederlassung, wenn:
+richtung einer Zweigniederlassung, wenn:
 a.
 
 der ausländische Effektenhändler hinreichend organisiert ist und über genügend finanzielle Mittel und qualifiziertes Personal verfügt, um in der
@@ -1018,7 +1021,7 @@ unter ihnen eine bezeichnen, die für die Beziehungen zur FINMA verantwortlich i
 
 2 Diese Zweigniederlassungen müssen die Voraussetzungen des Gesetzes und dieser
 
-Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht31.
+Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht32.
 Art. 44
 
 Sicherheiten
@@ -1039,7 +1042,7 @@ nach den Vorschriften erstellen, die auf den ausländischen Effektenhändler Anw
 
 2 Separat auszuweisen sind die Forderungen und Verpflichtungen:
 
-31
+32
 
 a.
 
@@ -1079,7 +1082,7 @@ allen, die es verlangen, zur Verfügung und sendet der FINMA ein Exemplar.
 2 Der Geschäftsbericht des ausländischen Effektenhändlers muss in einer schweizeri-
 
 schen Amtssprache oder in Englisch verfasst sein.
-Art. 4732
+Art. 4733
 Art. 48
 
 Aufhebung einer Zweigniederlassung
@@ -1094,9 +1097,9 @@ Art. 49
 Bewilligungsvoraussetzungen
 (Art. 10 Abs. 4 und Art. 37 BEHG)
 
-1 Die FINMA erteilt dem ausländischen Effektenhändler die Bewilligung zur Errich-
+1 Die FINMA erteilt dem ausländischen Effektenhändler die Bewilligung zur Er-
 
-tung einer Vertretung, wenn:
+richtung einer Vertretung, wenn:
 a.
 
 der ausländische Effektenhändler einer angemessenen Aufsicht untersteht;
@@ -1115,7 +1118,7 @@ die mit ihrer Leitung betrauten Personen Gewähr für eine einwandfreie Vertretu
 
 Effektenhändler nicht anwendbar.
 
-32
+33
 
 16
 
@@ -1158,9 +1161,9 @@ mit.
 4. Abschnitt: Ausländische Börsenmitglieder
 Art. 53
 
-Ausländische Effektenhändler33
-
+Ausländische Effektenhändler34
 (Art. 10 Abs. 4 und Art. 37 BEHG)
+
 1 Die FINMA erteilt dem ausländischen Effektenhändler, der Mitglied einer Börse
 
 mit Sitz in der Schweiz werden will, eine Bewilligung, wenn:
@@ -1183,7 +1186,7 @@ FINMA Amtshilfe zu leisten.
 
 nicht anwendbar.
 
-33
+34
 
 Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3461).
@@ -1191,10 +1194,9 @@ Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011
 17
 
 954.11
+Art. 53a35
 
 Kredit
-
-Art. 53a34
 
 Nichtbeaufsichtigte ausländische Eigenhändler
 (Art. 10 Abs. 4 und 37 BEHG)
@@ -1212,6 +1214,21 @@ zu erteilen und Unterlagen herauszugeben, die sie zur Erfüllung ihrer Aufsichts
 17 des Gesetzes befreien, wenn dem Schutzzweck dieser Bestimmungen auf andere
 Weise Rechnung getragen wird.
 
+4a. Kapitel:36 Hauptkotierung
+Art. 53b
+(Art. 20 Abs. 1 und 22 Abs. 1 BEHG)
+1 Die Beteiligungspapiere einer Gesellschaft mit Sitz im Ausland gelten als in der
+
+Schweiz hauptkotiert, wenn die Gesellschaft mindestens dieselben Pflichten für die
+Kotierung und die Aufrechterhaltung der Kotierung an einer Börse in der Schweiz
+zu erfüllen hat wie Gesellschaften mit Sitz in der Schweiz.
+2 Die Börse veröffentlicht, welche Beteiligungspapiere von Gesellschaften mit Sitz
+
+im Ausland in der Schweiz hauptkotiert sind.
+3 Gesellschaften mit Sitz im Ausland, deren Beteiligungspapiere in der Schweiz
+
+hauptkotiert sind, haben die aktuelle Gesamtzahl der ausgegebenen Beteiligungspapiere und die damit verbundenen Stimmrechte zu veröffentlichen.
+
 5. Kapitel:
 Öffentliche Kaufangebote: Kraftloserklärung der restlichen
 Beteiligungspapiere
@@ -1223,6 +1240,21 @@ Berechnung der Stimmrechte
 Zur Feststellung, ob der Grenzwert von 98 Prozent nach Artikel 33 Absatz 1 des
 Gesetzes überschritten ist oder nicht, werden neben den direkt gehaltenen Aktien
 auch die Aktien berücksichtigt:
+
+35
+36
+
+18
+
+Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. August 2011
+(AS 2011 3461).
+Eingefügt durch Ziff. I der V vom 10. April 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1111).
+
+Börsenverordnung
+
+954.11
+
 a.
 
 deren Stimmrechte ruhen;
@@ -1245,24 +1277,276 @@ beitreten können. Die Richterin oder der Richter setzt dafür eine Frist von mi
 
 blatt zu veröffentlichen. In besonderen Fällen kann die Richterin oder der Richter
 noch in anderer Weise für angemessene Veröffentlichung sorgen.
-
-34
-
-18
-
-Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. August 2011
-(AS 2011 3461).
-
-Börsenverordnung
-
-954.11
-
 3 Treten Aktionäre dem Verfahren bei, so sind sie in ihren Prozesshandlungen von
 
 der beklagten Gesellschaft unabhängig.
 4 Die Kraftloserklärung ist sofort im Schweizerischen Handelsamtsblatt, nach Er-
 
 messen der Richterin oder des Richters auch anderweitig, zu veröffentlichen.
+
+5a. Kapitel:37
+Ausnahmen vom Verbot des Insiderhandels und
+der Marktmanipulation
+(Art. 33e Abs. 2 und 33f Abs. 2 BEHG)
+
+Art. 55a
+
+Gegenstand
+
+Die Bestimmungen dieses Kapitels legen fest, in welchen Fällen Verhaltensweisen
+zulässig sind, die unter die Artikel 33e Absatz 1 und 33f Absatz 1 des Gesetzes
+fallen.
+Art. 55b
+
+Rückkauf eigener Beteiligungspapiere
+
+1 Der Rückkauf eigener Beteiligungspapiere im Rahmen eines öffentlichen Rück-
+
+kaufangebots (Rückkaufprogramm) zum Marktpreis, der unter die Artikel 33e Absatz 1 Buchstabe a und 33f Absatz 1 des Gesetzes fällt, ist unter Vorbehalt von
+Artikel 55c zulässig, wenn:
+
+37
+
+a.
+
+das Rückkaufprogramm höchstens drei Jahre dauert;
+
+b.
+
+der Umfang der Rückkäufe gesamthaft 10 Prozent des Kapitals und der
+Stimmrechte und 20 Prozent des frei handelbaren Anteils der Beteiligungspapiere nicht übersteigt;
+
+Eingefügt durch Ziff. I der V vom 10. April 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1111).
+
+19
+
+954.11
+
+Kredit
+
+c.
+
+der Umfang der Rückkäufe pro Tag 25 Prozent des Tagesvolumens nicht
+übersteigt, das während dreissig Tagen vor der Veröffentlichung des Rückkaufprogramms auf der ordentlichen Handelslinie durchschnittlich gehandelt
+wurde;
+
+d.
+
+der Kaufpreis nicht höher ist als:
+1. der letzte unabhängig erzielte Abschlusspreis auf der ordentlichen Handelslinie, oder
+2. der gegenwärtig beste unabhängige Angebotspreis auf der ordentlichen
+Handelslinie, sofern dieser unter dem Preis nach Ziffer 1 liegt;
+
+e.
+
+während Handelsunterbrüchen sowie der Eröffnungs- oder der Schlussauktion keine Kurse gestellt werden;
+
+f.
+
+Verkäufe eigener Beteiligungspapiere während des Rückkaufprogramms
+ausschliesslich zur Erfüllung von Mitarbeiterbeteiligungsprogrammen erfolgen oder die folgenden Bedingungen erfüllen:
+1. sie werden am Börsentag nach deren Vornahme der Börse gemeldet,
+2. sie werden spätestens am fünften Börsentag nach deren Vornahme von
+der Emittentin veröffentlicht, und
+3. sie übersteigen pro Tag den Umfang von 5 Prozent des Tagesvolumens
+nicht, das während dreissig Tagen vor der Veröffentlichung des Rückkaufprogramms auf der ordentlichen Handelslinie durchschnittlich gehandelt wurde;
+
+g.
+
+der wesentliche Inhalt des Rückkaufprogramms mittels Rückkaufinserat
+vor Beginn des Rückkaufprogramms veröffentlicht wird und während der
+gesamten Dauer des Rückkaufprogramms öffentlich zugänglich bleibt; und
+
+h.
+
+die einzelnen Rückkäufe der Börse als Teil des Rückkaufprogramms spätestens am fünften Börsentag nach dem Rückkauf gemeldet und von der Emittentin veröffentlicht werden.
+
+2 Der Rückkauf eigener Beteiligungspapiere im Rahmen eines öffentlichen Rück-
+
+kaufangebots (Rückkaufprogramm) zum Festpreis oder durch die Ausgabe von PutOptionen, der unter die Artikel 33e Absatz 1 Buchstabe a und 33f Absatz 1 des
+Gesetzes fällt, ist unter Vorbehalt von Artikel 55c zulässig, wenn:
+
+20
+
+a.
+
+das Rückkaufprogramm mindestens zehn Börsentage dauert;
+
+b.
+
+der Umfang der Rückkäufe gesamthaft 10 Prozent des Kapitals und der
+Stimmrechte und 20 Prozent des frei handelbaren Anteils der Beteiligungspapiere nicht übersteigt;
+
+c.
+
+der wesentliche Inhalt des Rückkaufprogramms mittels Rückkaufinserat vor
+Beginn des Rückkaufprogramms veröffentlicht wird und während der gesamten Dauer des Rückkaufprogramms öffentlich zugänglich bleibt; und
+
+d.
+
+die einzelnen Rückkäufe spätestens einen Börsentag nach Ende des Rückkaufprogramms von der Emittentin veröffentlicht werden.
+
+Börsenverordnung
+
+954.11
+
+3 Die Übernahmekommission kann im Einzelfall Rückkäufe in einem grösseren Um-
+
+fang als nach den Absätzen 1 Buchstaben b und c und 2 Buchstabe b vorgesehen bewilligen, wenn dies mit den Interessen der Anlegerinnen und Anleger vereinbar ist.
+4 Es wird vermutet, dass die Artikel 33e Absatz 1 Buchstabe a und Artikel 33f Absatz 1 des Gesetzes nicht verletzt sind, wenn der auf einer separaten Handelslinie
+bezahlte Kaufpreis maximal 2 Prozent höher ist als:
+
+a.
+
+der letzte erzielte Abschlusspreis auf der ordentlichen Handelslinie; oder
+
+b.
+
+der gegenwärtig beste Angebotspreis auf der ordentlichen Handelslinie, sofern dieser unter dem Preis nach Buchstabe a liegt.
+
+Art. 55c
+
+Black-out-Perioden
+
+1 Artikel 55b Absätze 1 und 2 finden keine Anwendung auf den Rückkauf eigener
+
+Beteiligungspapiere, wenn das Rückkaufprogramm angekündigt oder der Rückkauf
+eigener Beteiligungspapiere vorgenommen wird:
+a.
+
+während die Emittentin die Bekanntgabe einer kursrelevanten Tatsache gemäss den Bestimmungen der Börse aufschiebt;
+
+b.
+
+während zehn Börsentagen vor der öffentlichen Bekanntgabe von Finanzergebnissen; oder
+
+c.
+
+mehr als neun Monate nach dem Stichtag des letzten veröffentlichten konsolidierten Abschlusses.
+
+2 Vorbehalten bleibt der Rückkauf zum Marktpreis durch:
+
+a.
+
+eine Effektenhändlerin, die vor der Eröffnung des Rückkaufprogramms beauftragt wurde und ihre Entscheide ohne Beeinflussung durch die Emittentin
+innerhalb der von dieser vorgegebenen Parameter trifft;
+
+b.
+
+eine Handelseinheit, die mit Informationsbarrieren geschützt wird, sofern es
+sich bei der Emittentin um eine Effektenhändlerin handelt.
+
+3 Die Parameter gemäss Absatz 2 Buchstabe a müssen vor der Veröffentlichung des
+
+Rückkaufangebots festgelegt worden sein und können während der Dauer des Rückkaufprogramms einmal im Monat angepasst werden. Werden die Parameter innerhalb einer der Fristen nach Absatz 1 festgelegt oder angepasst, so darf der Rückkauf
+erst nach einer Wartefrist von 90 Tagen vorgenommen werden.
+Art. 55d
+
+Inhalt des Rückkaufinserats
+
+Das Rückkaufinserat nach Artikel 55b Absatz 1 Buchstabe g und Absatz 2 Buchstabe c muss mindestens folgende Angaben enthalten:
+a.
+
+Informationen zur Emittentin, insbesondere zu:
+1. ihrer Identität,
+2. dem ausgegebenen Kapital,
+3. ihrer Beteiligung am eigenen Kapital,
+4. den Aktionärsbeteiligungen nach Artikel 20 des Gesetzes;
+
+21
+
+954.11
+
+Kredit
+
+b.
+
+Art, Zweck und Gegenstand des Rückkaufprogramms;
+
+c.
+
+den Zeitplan.
+
+Art. 55e
+
+Preisstabilisierung nach öffentlicher Effektenplatzierung
+
+Effektengeschäfte, die bezwecken, den Kurs einer Effekte, die an einer Börse oder
+einer börsenähnlichen Einrichtung in der Schweiz zum Handel zugelassen ist, zu
+stabilisieren und unter die Artikel 33e Absatz 1 Buchstabe a und 33f Absatz 1 des
+Gesetzes fallen, sind zulässig, wenn:
+a.
+
+sie innerhalb von 30 Tagen nach der öffentlichen Platzierung der zu stabilisierenden Effekte erfolgen;
+
+b.
+
+sie höchstens zum Emissionspreis oder beim Handel mit Bezugs- oder Wandelrechten höchstens zum Marktpreis erfolgen;
+
+c.
+
+die Dauer, während der die Effektengeschäfte längstens vorgenommen werden können, und der für ihre Vornahme zuständige Effektenhändler vor
+Aufnahme des Handels mit der zu stabilisierenden Effekte veröffentlicht
+werden;
+
+d.
+
+während Handelsunterbrüchen sowie der Eröffnungs- oder der Schlussauktion keine Kurse gestellt werden;
+
+e.
+
+sie der Börse spätestens am fünften Börsentag nach der Vornahme gemeldet
+und von der Emittentin spätestens am fünften Börsentag nach Ablauf der
+Frist gemäss Absatz 1 veröffentlicht werden; und
+
+f.
+
+die Emittentin die Öffentlichkeit spätestens am fünften Börsentag nach der
+Ausübung einer Mehrzuteilungsoption über den Zeitpunkt der Ausübung
+sowie die Anzahl und die Art der betroffenen Effekten informiert.
+
+Art. 55f
+
+Übrige zulässige Effektengeschäfte
+
+Folgende Effektengeschäfte sind auch dann zulässig, wenn sie unter die Artikel 33e
+Absatz 1 Buchstabe a und 33f Absatz 1 des Gesetzes fallen:
+a.
+
+Effektengeschäfte zur Umsetzung des eigenen Entschlusses, ein Effektengeschäft zu tätigen, insbesondere der Erwerb von Effekten der Zielgesellschaft
+durch die potenzielle Anbieterin im Hinblick auf die Veröffentlichung eines
+öffentlichen Kaufangebots, vorausgesetzt der Entschluss wurde nicht aufgrund einer Insiderinformation gefasst;
+
+b.
+
+Effektengeschäfte von Bund, Kantonen, Gemeinden und der schweizerischen Nationalbank (SNB) im Rahmen ihrer öffentlichen Aufgaben, vorausgesetzt sie erfolgen nicht zu Anlagezwecken.
+
+Art. 55g
+
+Zulässige Mitteilung von Insiderinformationen
+
+Die Mitteilung einer Insiderinformation an eine Person fällt nicht unter Artikel 33e
+Absatz 1 Buchstabe b des Gesetzes, wenn:
+
+22
+
+Börsenverordnung
+
+954.11
+
+a.
+
+diese Person zur Erfüllung ihrer gesetzlichen oder vertraglichen Pflichten auf
+die Kenntnis der Insiderinformation angewiesen ist; oder
+
+b.
+
+die Mitteilung im Hinblick auf den Abschluss eines Vertrages unerlässlich
+ist und der Informationsinhaber:
+1. den Informationsempfänger darauf hinweist, dass die Insiderinformation nicht ausgenützt werden darf, und
+2. die Weitergabe der Insiderinformation und den Hinweis nach Ziffer 1
+dokumentiert.
 
 6. Kapitel: Verhältnis zum Ausland
 Art. 56
@@ -1299,41 +1583,54 @@ ausländischen Personen mit massgebenden Beteiligungen schliessen lassen.
 
 5 Für ausländisch beherrschte Banken gelten ausschliesslich die Vorschriften des
 
-Bankengesetzes vom 8. November 193435.
+Bankengesetzes vom 8. November 193438.
+
+38
+
+SR 952.0
+
+23
+
+954.11
+
+Kredit
 
 7. Kapitel: Schlussbestimmungen
 Art. 57
 
 Änderung bisherigen Rechts
 
-…36
+…39
+Art. 5840
 
-35
-36
+Übergangsbestimmung zur Änderung vom 10. April 2013
 
-SR 952.0
-Die Änderungen können unter AS 1997 85 konsultiert werden.
+1 Der Rückkauf eigener Beteiligungspapiere zum Marktpreis im Rahmen eines bei
 
-19
+Inkrafttreten der Änderung vom 10. April 2013 laufenden Rückkaufprogramms ist
+unter Vorbehalt von Artikel 55c zulässig, wenn ab Inkrafttreten die Voraussetzungen
+gemäss Artikel 55b Absatz 1 Buchstaben c–h eingehalten werden. Artikel 55b
+Absätze 3 und 4 sind anwendbar.
+2 Der Rückkauf eigener Beteiligungspapiere zum Festpreis oder durch die Ausgabe
 
-954.11
-
-Kredit
-
-Art. 5837
+von Put-Optionen im Rahmen eines bei Inkrafttreten der Änderung vom 10. April
+2013 laufenden Rückkaufprogramms ist unter Vorbehalt von Artikel 55c zulässig,
+wenn ab Inkrafttreten die Voraussetzungen gemäss Artikel 55b Absatz 2 Buchstaben c und d eingehalten werden. Artikel 55b Absätze 3 und 4 sind anwendbar.
 Art. 59
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Februar 1997 in Kraft.
-2 Das Inkrafttreten der Artikel 54, 55 und 58 Absätze 8–11 wird später festgelegt.38
+2 Das Inkrafttreten der Artikel 54, 55 und 58 Absätze 8–11 wird später festgelegt.41
 
-37
-38
+39
+40
+41
 
-20
+24
 
-Aufgehoben durch Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+Die Änderungen können unter AS 1997 85 konsultiert werden.
+Fassung gemäss Ziff. I der V vom 10. April 2013, in Kraft seit 1. Mai 2013
+(AS 2013 1111).
 Diese Bestimmungen wurden durch Art. 2 der V vom 13. Aug. 1997 (AS 1997 2044) auf
 den 1. Jan. 1998 in Kraft gesetzt.
