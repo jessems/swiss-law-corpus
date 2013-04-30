@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2012-06-06"
-source: "https://www.lexfind.ch/tolv/174873/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/174874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -214,7 +214,7 @@ Art. 19 Principes généraux
 programme général établi par le département.
 2 Les parents doivent donner à leur enfant, en particulier à celui qui rencontre des difficultés importantes d’adaptation à la vie scolaire et sociale, une formation appropriée,
 correspondant notamment à ses aptitudes. Ils s’efforcent en outre de placer les enfants dans des conditions les plus favorables à leur développement.
-3 A cet effet, ils sont tenus de collaborer avec l’école et, lorsque les circonstances l’exigent, avec les services de l’office de la jeunesse.
+3 A cet effet, ils sont tenus de collaborer avec l’école et, lorsque les circonstances l’exigent, avec les services de l’office de l'enfance et de la jeunesse (25).
 4 Hors de l’école, les enfants sont notamment soumis au règlement sur la surveillance des mineurs, du 25 mai 1945.
 Art. 20(21) Présence obligatoire à l’école
 Les parents ne peuvent garder leurs enfants à la maison que s'ils y sont expressément autorisés par la directrice ou le directeur d'établissement scolaire.
@@ -225,7 +225,7 @@ d'affilée, ni excéder 3 semaines au cours de la même année scolaire.
 3 Il est assorti en principe :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux ou, le cas échéant, au sein de l'établissement;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d'un soutien psychologique, avec l'accord des parents ou des représentants légaux.
-4 La direction de l'établissement peut demander la contribution des services de l'office de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.
+4 La direction de l'établissement peut demander la contribution des services de l’office de l'enfance et de la jeunesse (25), de l'office médico-pédagogique ou d'autres institutions.
 
 Section 2 Inscriptions
 Art. 21(23) Inscriptions
@@ -300,7 +300,7 @@ Art. 31 Absence pour motifs religieux
 Le département peut accorder des congés pour des motifs religieux.
 Art. 32 Dispenses de certaines leçons
 1 Pour des motifs reconnus valables, la direction d’établissement peut accorder des dispenses de certaines leçons. (21)
-2 Le département peut exiger des attestations médicales et, le cas échéant, le service de santé de la jeunesse (15) peut ordonner des examens complémentaires.
+2 Le département peut exiger des attestations médicales et, le cas échéant, le service de santé de l'enfance et de la jeunesse (25) peut ordonner des examens complémentaires.
 
 Section 5 Assurances et réparation de dommages causés par les enfants
 Art. 33 Assurances
@@ -378,7 +378,7 @@ b) le renvoi temporaire de l'établissement scolaire d'une durée maximale d'une
 assorti d'un encadrement adéquat.
 2 Toute sanction est assortie d'un travail scolaire à effectuer par l'élève, selon les cas à l'école ou à domicile sous la responsabilité de ses parents ou de ses représentants légaux.
 3 Toute sanction peut au besoin être assortie d'un accompagnement éducatif ou d'un soutien psychologique de l'élève avec l'accord des parents ou des représentants légaux. Les
-services de l'office de la jeunesse, l'office médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet.
+services de l’office de l'enfance et de la jeunesse(25), l'office médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet.
 4 Les parents ou les représentants légaux sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève.
 Art. 38C(18) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction de l'établissement scolaire, à compter du jour où elle apprend les
@@ -387,7 +387,8 @@ faits, dans l'attente du prononcé d'une sanction disciplinaire.
 3 Elle est assortie :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux ou, le cas échéant, au sein de l'établissement scolaire;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique avec l'accord des parents ou des représentants légaux.
-4 La direction de l'établissement scolaire peut demander la contribution des services de l'office de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.
+4 La direction de l'établissement scolaire peut demander la contribution des services de l’office de l'enfance et de la jeunesse (25), de l'office médico‑pédagogique ou d'autres
+institutions.
 
 Chapitre VI Evaluation scolaire
 Section 1(10) Principes
@@ -464,9 +465,9 @@ Disciplines notées
 
 8 Dès la 5 e année primaire, les disciplines suivantes font l'objet de notes durant le trimestre : français I (production orale et écrite, lecture et compréhension orale), français II
 (grammaire, conjugaison, vocabulaire, orthographe) et mathématiques, auxquelles s'ajoutent l'allemand, dès la 6e année primaire, puis les sciences de la nature dès la 7 e année
-primaire et enfin les sciences humaines et sociales dès la 8e année primaire. (21)
 
-9 Les autres disciplines font l'objet d’appréciations une fois par année, en lien avec les connaissances et compétences requises. (21)
+primaire et enfin les sciences humaines et sociales dès la 8e année primaire. (21)
+9 Les autres disciplines font l'objet d’appréciationsune fois par année, en lien avec les connaissances et compétences requises. (21)
 Bilan certificatif annuel
 
 10 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les appréciations dans les autres disciplines, et les résultats aux épreuves
@@ -547,8 +548,8 @@ b) le résultat aux épreuves cantonales pour les élèves de 4 e , 6 e et 8 e p
 c) le bilan pédagogique de l'enseignante ou de l'enseignant titulaire de classe, incluant le dossier d'évaluation, et assorti de son préavis ainsi que celui de l'équipe enseignante;
 d) l'issue de la consultation des parents;
 e) si nécessaire, une évaluation pédagogique complémentaire de l'élève concerné. (12)
-3 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement.
 
+3 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement.
 Art. 53(10) Passage au cycle d'orientation
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I (production orale et écrite, lecture et compréhension orale), français II
 (grammaire, vocabulaire, conjugaison, orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont il remplit les conditions définies par
@@ -596,15 +597,15 @@ Art. 59B(18) Recours à la chambre administrative de la Cour de justice (20)
 d'un recours à la chambre administrative de la Cour de justice. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.(21)
 2 L’article 59A, alinéa 4, est applicable.
 
-Chapitre VIII(21) Prestations des services de l’office de la jeunesse et de l'office médico-pédagogique
+Chapitre VIII(21) Prestations des services de l’office de l'enfance et de la jeunesse(25) et de l'office médicopédagogique
 Art. 60(21) Signalement
-1 Le corps enseignant signale au service de l’office de la jeunesse compétent ou à l'office médico-pédagogique un élève dont les difficultés familiales, sociales ou médicales ne peuvent
-être résolues dans le cadre scolaire.
+1 Le corps enseignant signale au service de l’office de l'enfance et de la jeunesse (25) compétent ou à l'office médico-pédagogique un élève dont les difficultés familiales, sociales ou
+médicales ne peuvent être résolues dans le cadre scolaire.
 Prestations
 
-2 Les services de l'office de la jeunesse ou de l'office médico-pédagogique, alertés par un enfant, ses parents, le corps enseignant, répondent sans délai. Après examen du cas, ils
-prennent les mesures appropriées : conseils, orientation ou prise en charge en collaboration avec la directrice ou le directeur d'établissement scolaire, le corps enseignant et les autres
-services de l'office de la jeunesse concernés ou de l'office médico-pédagogique.
+2 Les services de l’office de l'enfance et de la jeunesse (25) ou de l'office médico-pédagogique, alertés par un enfant, ses parents, le corps enseignant, répondent sans délai. Après
+examen du cas, ils prennent les mesures appropriées : conseils, orientation ou prise en charge en collaboration avec la directrice ou le directeur d'établissement scolaire, le corps
+enseignant et les autres services de l’office de l'enfance et de la jeunesse (25) concernés ou de l'office médico-pédagogique.
 Art. 61 Service de protection des mineurs (12)
 1 Le service de protection des mineurs intervient sur demande de la directrice ou du directeur d'établissement scolaire, des membres du corps enseignant, des parents ou d'autres
 instances pour les enfants souffrant de difficultés sur le plan familial ou social.(12)
@@ -612,9 +613,9 @@ instances pour les enfants souffrant de difficultés sur le plan familial ou soc
 3 La directrice ou le directeur d'établissement scolaire et le corps enseignant collaborent avec le service de protection des mineurs dans les situations où l'élève fait l'objet d'un mandat
 tutélaire officiel, le service de protection des mineurs se substituant aux parents dans les cas de tutelle.(12)
 Art. 62(12)
-Art. 63(10) Service des loisirs
-1 Le service des loisirs (15) organise les séjours prévus sur le temps scolaire en collaboration avec les enseignants et avec l'accord de la directrice ou du directeur d'établissement
-scolaire ou de l'inspectrice ou de l'inspecteur spécialisé.(12)
+Art. 63(10) Service des loisirs éducatifs(25)
+1 Le service des loisirs éducatifs (25) organise les séjours prévus sur le temps scolaire en collaboration avec les enseignants et avec l'accord de la directrice ou du directeur
+d'établissement scolaire ou de l'inspectrice ou de l'inspecteur spécialisé. (12)
 2 Il organise en outre des activités sportives, artistiques, culturelles et de loisirs lors du congé hebdomadaire ainsi que des camps et autres activités durant les vacances scolaires.
 3 Il informe sur les diverses activités périscolaires organisées à l’intention des jeunes.
 Art. 64(10) Office médico-pédagogique(21)
@@ -623,34 +624,38 @@ directeur d'établissement scolaire, de l'inspectrice ou de l'inspecteur spécia
 particulières de comportement, de relation, de compréhension, d'acquisition ou tout autre problème de développement psychosensoriel.(21)
 2 Après examen de la situation, il propose les mesures appropriées :
 a) mesures thérapeutiques individuelles ou collectives;
+
 b) mesures pédagogiques sous forme de conseil, d’appui ou de placement dans les classes ou institutions spécialisées.
 3 Il participe à la direction, à l’organisation, à la gestion et à l’animation des structures scolaires spécialisées qui sont définies par des dispositions internes.
-
-Art. 65(10) Service de santé de la jeunesse
-1 Le service de santé de la jeunesse est compétent pour toutes les questions relatives à l’hygiène et à la santé des mineurs, sous réserve de celles relevant de l'office médicopédagogique. Il surveille et contrôle l’état sanitaire des écoliers. Il encourage toute mesure propre à développer ou à entretenir un bon état de santé dans la population scolaire.(21)
-2 Le service de santé de la jeunesse peut déléguer une partie des tâches de dépistage et de promotion de la santé au corps enseignant auquel il aura donné une information adéquate.
+Art. 65(10) Service de santé de l'enfance et de la jeunesse (25)
+1 Le service de santé de l'enfance et de la jeunesse (25) est compétent pour toutes les questions relatives à l’hygiène et à la santé des mineurs, sous réserve de celles relevant de
+l'office médico-pédagogique. Il surveille et contrôle l’état sanitaire des écoliers. Il encourage toute mesure propre à développer ou à entretenir un bon état de santé dans la population
+scolaire.(21)
+2 Le service de santé de l'enfance et de la jeunesse (25) peut déléguer une partie des tâches de dépistage et de promotion de la santé au corps enseignant auquel il aura donné une
+information adéquate.
 Art. 66(10) Bilan de santé
-Un premier bilan de santé obligatoire individuel a lieu pendant la première année de scolarité par les soins des médecins du service de santé de la jeunesse. A la demande des parents,
-ce bilan peut être effectué par un pédiatre privé qui transmettra ses observations au service de santé de la jeunesse.
+Un premier bilan de santé obligatoire individuel a lieu pendant la première année de scolarité par les soins des médecins du service de santé de l'enfance et de la jeunesse (25). A la
+demande des parents, ce bilan peut être effectué par un pédiatre privé qui transmettra ses observations au service de santé de l'enfance et de la jeunesse(25).
 Art. 67(10) Vaccinations
-Le service de santé de la jeunesse conseille aux parents toute vaccination ou revaccination, indiquée soit dans un cas particulier, soit pour l’ensemble de la population scolaire.
+Le service de santé de l'enfance et de la jeunesse (25) conseille aux parents toute vaccination ou revaccination, indiquée soit dans un cas particulier, soit pour l’ensemble de la
+population scolaire.
 Art. 68(10) Infirmière scolaire
-1 L’infirmière du service de santé de la jeunesse affectée à chaque école remplit une tâche de dépistage polyvalent, de conseil et de suivi en relation étroite avec les enseignants et les
-parents.
+1 L’infirmière du service de santé de l'enfance et de la jeunesse (25) affectée à chaque école remplit une tâche de dépistage polyvalent, de conseil et de suivi en relation étroite avec les
+enseignants et les parents.
 2 Elle effectue des contrôles périodiques obligatoires d’hygiène corporelle et de santé de chaque élève.
 3 Elle favorise l’éducation à la santé par des interventions directes ou en collaboration avec les enseignants.
 Art. 69(10) Information sexuelle
-Les éducateurs du service de santé de la jeunesse donnent une information en matière d’éducation sexuelle, en cours de scolarité.
+Les éducateurs du service de santé de l'enfance et de la jeunesse (25) donnent une information en matière d’éducation sexuelle, en cours de scolarité.
 Art. 70(10) Prescriptions sanitaires
-1 Le service de santé de la jeunesse édicte les prescriptions sanitaires indispensables. En ce qui concerne les maladies transmissibles, il fixe les modalités d’information, de durée de
-renvoi et de retour en classe de l’enfant.
+1 Le service de santé de l'enfance et de la jeunesse (25) édicte les prescriptions sanitaires indispensables. En ce qui concerne les maladies transmissibles, il fixe les modalités
+d’information, de durée de renvoi et de retour en classe de l’enfant.
 2 Il préconise les mesures à prendre en cas d’accident ou de malaise.
-Art. 71(10) Clinique dentaire de la jeunesse – Mesures préventives, dépistage
-1 La clinique dentaire de la jeunesse est compétente dans le domaine de la santé bucco-dentaire des mineurs. Elle organise, en collaboration avec le corps enseignant, les mesures
+Art. 71(10) Service dentaire scolaire (25) – Mesures préventives, dépistage
+1 Le service dentaire scolaire (25) est compétent dans le domaine de la santé bucco-dentaire des mineurs. Il organise, en collaboration avec le corps enseignant, les mesures
 préventives collectives auprès des élèves : cours théoriques et pratiques, contrôles et dépistages périodiques.
 Soins
 
-2 Sur demande, la clinique dentaire de la jeunesse fournit des soins aux enfants. Les critères d’admission ainsi que les tarifs sont établis par le département (16).
+2 Sur demande, le service dentaire scolaire (25) fournit des soins aux enfants. Les critères d’admission ainsi que les tarifs sont établis par le département (16).
 
 Chapitre IX(18) Rôle et charges des communes
 Art. 72(10) Rôle et charges
@@ -677,8 +682,8 @@ Concierges
 e) elles nomment les concierges d’écoles, les rétribuent et fixent leurs devoirs dans un cahier des charges;
 Prophylaxie et hygiène
 
-f) en cas de maladie épidémique, elles prennent les mesures de prophylaxie et de désinfection qui leur sont demandées par le médecin directeur du service de santé de la
-jeunesse;
+f) en cas de maladie épidémique, elles prennent les mesures de prophylaxie et de désinfection qui leur sont demandées par le médecin directeur du service de santé de l'enfance
+et de la jeunesse(25);
 Excursions scolaires
 
 g) elles allouent une subvention pour les excursions, camps et promenades scolaires. Dans un souci d’harmonisation, ces subventions sont proposées par la direction générale
@@ -791,3 +796,7 @@ a. : 4, 5, 6, 7/2, 7/3, 15, 21/3 ( d. : 21/4 >> 21/3), 42/11
 21.12.2011 29.12.2011
 24. n.t. : 23/1, 41/2, 41/3, 41/4, 42/2, 42/3, 47/2
 30.05.2012 06.06.2012
+25. n.t. : Remplacement de « office de la jeunesse », « service de santé de la jeunesse », « clinique dentaire de la jeunesse » et « service des loisirs » par « office de
+24.04.2013 01.05.2013
+l’enfance et de la jeunesse », « service de santé de l'enfance et de la jeunesse », « service dentaire scolaire » et « service des loisirs éducatifs » : 19/3, 20A/4, 32/2, 38B/3,
+38C/4, chap. VIII, 60/1, 60/2, 63 (note), 63/1, 65 (note), 65/1, 65/2, 66, 67, 68/1, 69, 70/1, 71 (note), 71/1, 71/2, 72/f
