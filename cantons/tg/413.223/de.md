@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.223"
 title: "Verordnung des Regierungsrates über die Aufnahme in die Maturitätsschulen sowie in die Fach- und Handelsmittelschule"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.223/versions/520/show_as_json"
+version: "2013-05-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.223/versions/2376/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17872"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Aufnahme in die Maturitätsschulen sowie in die Fach- und Handelsmittelschule \*
 
-vom 05.02.2002 (Stand 01.08.2005)
+vom 05.02.2002 (Stand 01.05.2013)
 
 ###### § 1 Zulassung
 
@@ -27,15 +27,15 @@ vom 05.02.2002 (Stand 01.08.2005)
 
 ###### § 3 Prüfungszeitpunkt
 
-<sup>1</sup> Die Aufnahmeprüfung an die Maturitätsschulen sowie an die Fach- und Handelsmittelschule wird in der Regel in der 2. Klasse der Sekundarstufe I abgelegt. \*
+<sup>1</sup> Die Aufnahmeprüfung an die Maturitätsschulen sowie an die Fach- und Handelsmittelschule wird in der Regel in der 2. Klasse der Sekundarstufe I abgelegt. Sie kann auch in der 3. Klasse der Sekundarstufe I abgelegt werden. \*
 
-<sup>2</sup> Die Aufnahmeprüfung an die Maturitätsschulen sowie an die Fach- und Handelsmittelschule kann auch in der 3. Klasse der Sekundarstufe I abgelegt werden. Sie beinhaltet den Schulstoff der 3. Klasse der Sekundarstufe I. \*
+<sup>2</sup> … \*
 
-###### § 4 Eintritt in die Maturitätsabteilung der Kantonsschulen
+###### § 4 Eintritt in die Maturitätsschule der Kantonsschulen
 
-<sup>1</sup> Die Aufnahme in die 1. Klasse der Maturitätsabteilung der Kantonsschulen erfolgt in der Regel im Anschluss an die 2. Klasse der Sekundarstufe I.
+<sup>1</sup> Die Aufnahme in die 1. Klasse der Maturitätsschule der Kantonsschulen erfolgt in der Regel im Anschluss an die 2. Klasse der Sekundarstufe I. \*
 
-<sup>2</sup> Die bestandene Aufnahmeprüfung an die Maturitätsschulen berechtigt zum Eintritt in die Maturitätsabteilung der Kantonsschulen im Prüfungsjahr.
+<sup>2</sup> Die bestandene Aufnahmeprüfung an die Maturitätsschule berechtigt zum Eintritt in die Maturitätsschule der Kantonsschulen im Prüfungsjahr. \*
 
 <sup>3</sup> Über Ausnahmen entscheidet der Konvent der aufnehmenden Schule. Er setzt die Bedingungen fest.
 
@@ -43,7 +43,7 @@ vom 05.02.2002 (Stand 01.08.2005)
 
 <sup>1</sup> Die Aufnahme in die 1. Klasse der Pädagogischen Maturitätsschule erfolgt im Anschluss an die 3. Klasse der Sekundarstufe I.
 
-<sup>2</sup> Die bestandene Aufnahmeprüfung an die Maturitätsschulen aus der 2. Klasse der Sekundarstufe I berechtigt zum Eintritt in die 1. Klasse der Pädagogischen Maturitätsschule, wenn das folgende Schuljahr an der 3. Klasse der Sekundarstufe I absolviert wird. Dabei müssen mindestens 5 Lektionen naturwissenschaftliche und 5 Lektionen musische Fächer belegt werden.
+<sup>2</sup> Die bestandene Aufnahmeprüfung an die Maturitätsschule aus der 2. Klasse der Sekundarstufe I berechtigt zum Eintritt in die 1. Klasse der Pädagogischen Maturitätsschule, wenn das folgende Schuljahr an der 3. Klasse der Sekundarstufe I absolviert wird. \*
 
 <sup>3</sup> Über Ausnahmen entscheidet der Konvent der aufnehmenden Schule. Er setzt die Bedingungen fest.
 
@@ -51,7 +51,7 @@ vom 05.02.2002 (Stand 01.08.2005)
 
 <sup>1</sup> Die Aufnahme in die 1. Klasse der Fach- und Handelsmittelschule erfolgt im Anschluss an die 3. Klasse der Sekundarstufe I.
 
-<sup>2</sup> Die bestandene Aufnahmeprüfung an die Fach- und Handelsmittelschule aus der 2. Klasse der Sekundarstufe I berechtigt zum Eintritt in die 1. Klasse der Fach- und Handelsmittelschule, wenn das folgende Schuljahr an der 3. Klasse der Sekundarstufe I absolviert wird. Dabei müssen mindestens 5 Lektionen naturwissenschaftliche und 5 Lektionen musische Fächer belegt werden. \*
+<sup>2</sup> Die bestandene Aufnahmeprüfung an die Fach- und Handelsmittelschule aus der 2. Klasse der Sekundarstufe I berechtigt zum Eintritt in die 1. Klasse der Fach- und Handelsmittelschule, wenn das folgende Schuljahr an der 3. Klasse der Sekundarstufe I absolviert wird. \*
 
 <sup>3</sup> Die bestandene Aufnahmeprüfung an die Maturitätsschulen berechtigt nach der 3. Klasse der Sekundarstufe I auch zum prüfungsfreien Eintritt in die 1. Klasse der Fach- oder Handelsmittelschule. \*
 
@@ -59,13 +59,13 @@ vom 05.02.2002 (Stand 01.08.2005)
 
 ###### § 7 Übertritt
 
-<sup>1</sup> Schülerinnen und Schüler der Kantonsschulen, welche in der 2. Klasse der Maturitätsabteilung am Ende des 1. Semesters definitiv promoviert worden sind, können im darauffolgenden Schuljahr prüfungsfrei provisorisch in die 2. Klasse der Pädagogischen Maturitätsschule übertreten.
+<sup>1</sup> Schülerinnen und Schüler der Kantonsschulen, welche in der 2. Klasse der Maturitätsschule am Ende des 1. Semesters definitiv promoviert worden sind, können im darauffolgenden Schuljahr prüfungsfrei provisorisch in die 2. Klasse der Pädagogischen Maturitätsschule übertreten. \*
 
-<sup>2</sup> Schülerinnen und Schüler der Pädagogischen Maturitätsschule, welche am Ende des 1. Semesters der 1. Klasse definitiv promoviert worden sind, können im darauffolgenden Schuljahr prüfungsfrei provisorisch in die 3. Klasse der Maturitätsabteilung oder in die 2. Klasse der Diplomabteilungen an den Kantonsschulen übertreten.
+<sup>2</sup> Schülerinnen und Schüler der Pädagogischen Maturitätsschule, welche am Ende des 1. Semesters der 1. Klasse definitiv promoviert worden sind, können im darauffolgenden Schuljahr prüfungsfrei provisorisch in die 3. Klasse der Maturitätsschule oder in die 2. Klasse der Fach- oder Handelsmittelschule an den Kantonsschulen übertreten. \*
 
 ###### § 8 Empfehlung
 
-<sup>1</sup> Die Lehrkräfte der von der Kandidatin oder vom Kandidaten zuletzt besuchten Schule geben mit der Anmeldung eine der folgenden Empfehlungen ab:
+<sup>1</sup> Die Lehrpersonen der von der Kandidatin oder vom Kandidaten zuletzt besuchten Schule geben mit der Anmeldung eine der folgenden Empfehlungen ab: \*
 
 - 1. Empfehlung A: vorbehaltlos empfohlen
 - 2. Empfehlung B: empfohlen
@@ -76,7 +76,7 @@ vom 05.02.2002 (Stand 01.08.2005)
 
 <sup>3</sup> Das Departement kann Empfehlungen privater Schulen für wirksam erklären. \*
 
-###### § 9 Aufnahmeprüfung
+###### § 9 Aufnahmeprüfung und Prüfungsstoff
 
 <sup>1</sup> An den Aufnahmeprüfungen wird in den folgenden Fächern geprüft:
 
@@ -84,7 +84,7 @@ vom 05.02.2002 (Stand 01.08.2005)
 - 2. Französisch
 - 3. Mathematik
 
-<sup>2</sup> Es wird jener Stoff geprüft, der bis zum Prüfungszeitpunkt in der Sekundarstufe I zu erarbeiten ist.
+<sup>2</sup> Der Prüfungsstoff wird rechtzeitig in geeigneter Form publiziert. Es wird jener Stoff geprüft, der bis zum Prüfungszeitpunkt in der Sekundarstufe I zu erarbeiten ist. \*
 
 ###### § 10 \* Prüfungsart
 
@@ -92,10 +92,7 @@ vom 05.02.2002 (Stand 01.08.2005)
 
 <sup>2</sup> Wer in der schriftlichen Prüfung einen Notendurchschnitt von unter 3,0 erreicht, hat die Prüfung nicht bestanden und wird zur mündlichen Prüfung nicht mehr zugelassen.
 
-<sup>3</sup> Eine mündliche Prüfung hat abzulegen, wer in der schriftlichen Prüfung
-
-- 1. einen Notendurchschnitt von mindestens 3,0 und weniger als 4,0 erreicht hat und eine Empfehlung A oder B hat oder
-- 2. einen Notendurchschnitt von mindestens 3,0 erreicht hat und entweder die Sekundarstufe I in einer Privatschule ohne wirksame Empfehlung besucht hat oder das freiwillige zehnte Schuljahr absolviert hat oder eine Empfehlung C oder D hat.
+<sup>3</sup> Eine mündliche Prüfung hat abzulegen, wer in der schriftlichen Prüfung einen Notendurchschnitt von mindestens 3,0 und weniger als 4,0 erreicht hat. \*
 
 <sup>4</sup> Bei den Prüfungen für Maturitätsschulen werden die Resultate der Fächer Deutsch und Französisch zu je drei Zehnteln und Mathematik zu vier Zehnteln gewichtet, bei den Prüfungen für die übrigen Schulen jedes Fach zu einem Drittel.
 
@@ -116,16 +113,16 @@ vom 05.02.2002 (Stand 01.08.2005)
 
 <sup>1</sup> Die Aufnahmeprüfung hat bestanden:
 
-- 1. Wer in der schriftlichen Prüfung einen Notendurchschnitt von mindestens 4,00 erreicht und eine Empfehlung A oder B erhalten hat;
-- 2. wer aus der schriftlichen und mündlichen Prüfung mindestens einen Notendurchschnitt von 4,00 erreicht hat.
+- 1. \* Wer in der schriftlichen Prüfung einen Notendurchschnitt von mindestens 4,0 erreicht;
+- 2. \* wer aus der schriftlichen und mündlichen Prüfung mindestens einen Notendurchschnitt von 4,0 erreicht.
 
 <sup>2</sup> Die Aufnahmeprüfung gilt auch als bestanden, wenn eine Kandidatin oder ein Kandidat mit Empfehlung A einen Notendurchschnitt aus schriftlicher und mündlicher Prüfung von mindestens 3,67 beziehungsweise mit Empfehlung B einen Notendurchschnitt aus schriftlicher und mündlicher Prüfung von mindestens 3,83 erreicht hat (Bonus).
 
-<sup>3</sup> Der Konvent kann ausnahmsweise eine Kandidatin oder einen Kandidaten trotz nicht bestandener Aufnahmeprüfung aufnehmen, wenn auf Grund der Zeugnisse, des Urteils der Lehrkräfte der abgebenden Schule sowie der Examinationsberichte angenommen werden kann, dass die Schülerin oder der Schüler fähig ist, die gewünschte Abteilung zu durchlaufen.
+<sup>3</sup> Der Konvent kann ausnahmsweise eine Kandidatin oder einen Kandidaten trotz nicht bestandener Aufnahmeprüfung aufnehmen, wenn auf Grund der Zeugnisse, des Urteils der Lehrpersonen der abgebenden Schule sowie der Examinationsberichte angenommen werden kann, dass die Schülerin oder der Schüler fähig ist, die gewünschte Schule zu durchlaufen. \*
 
 ###### § 13 Probezeit
 
-<sup>1</sup> Die Aufnahme in die Maturitätsabteilung der Kantonsschulen sowie in die Fach- und Handelsmittelschule erfolgt auf Probe. Definitiv aufgenommen wird, wer am Ende des 1. Semesters gemäss den Promotionsbestimmungen für die betreffende Abteilung definitiv promoviert werden kann. \*
+<sup>1</sup> Die Aufnahme in die Maturitätsschule der Kantonsschulen sowie in die Fach- und Handelsmittelschule erfolgt auf Probe. Definitiv aufgenommen wird, wer am Ende des 1. Semesters gemäss den Promotionsbestimmungen für die betreffende Schule definitiv promoviert werden kann. \*
 
 ###### § 14 Hospitantinnen und Hospitanten
 
@@ -151,12 +148,29 @@ ABl. 7/2002
 | Erlasstitel | 25.01.2005 | 01.08.2005 | geändert | 4/2005 |
 | § 2 Abs. 1 | 25.01.2005 | 01.08.2005 | geändert | 4/2005 |
 | § 3 Abs. 1 | 25.01.2005 | 01.08.2005 | geändert | 4/2005 |
+| § 3 Abs. 1 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
 | § 3 Abs. 2 | 25.01.2005 | 01.08.2005 | geändert | 4/2005 |
+| § 3 Abs. 2 | 05.03.2013 | 01.05.2013 | aufgehoben | 10/2013 |
+| § 4 Abs. 1 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
+| § 4 Abs. 2 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
+| § 5 Abs. 2 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
 | § 6 Abs. 2 | 25.01.2005 | 01.08.2005 | geändert | 4/2005 |
 | § 6 Abs. 2 | 25.01.2005 | 01.08.2005 | geändert | 4/2005 |
 | § 6 Abs. 2 | 25.01.2005 | 01.08.2005 | geändert | 4/2005 |
+| § 6 Abs. 2 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
 | § 6 Abs. 3 | 25.01.2005 | 01.08.2005 | geändert | 4/2005 |
+| § 7 Abs. 1 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
+| § 7 Abs. 2 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
+| § 8 Abs. 1 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
 | § 8 Abs. 2 | 03.08.2004 | 07.08.2004 | geändert | 31/2004 |
 | § 8 Abs. 3 | 03.08.2004 | 07.08.2004 | eingefügt | 31/2004 |
+| § 9 Abs. 2 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
 | § 10 | 03.08.2004 | 07.08.2004 | geändert | 31/2004 |
+| § 10 Abs. 3 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
+| § 10 Abs. 3, 1. | 05.03.2013 | 01.05.2013 | aufgehoben | 10/2013 |
+| § 10 Abs. 3, 2. | 05.03.2013 | 01.05.2013 | aufgehoben | 10/2013 |
+| § 12 Abs. 1, 1. | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
+| § 12 Abs. 1, 2. | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
+| § 12 Abs. 3 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
 | § 13 Abs. 1 | 25.01.2005 | 01.08.2005 | geändert | 4/2005 |
+| § 13 Abs. 1 | 05.03.2013 | 01.05.2013 | geändert | 10/2013 |
