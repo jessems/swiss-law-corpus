@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.11"
 title: "Ausführungsverordnung zum Gesetz über die Nutztierversicherung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19718/fr"
+version: "2013-05-01"
+source: "https://www.lexfind.ch/tolv/19719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4557"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 3 novembre 2003
 
 d’exécution de la loi sur l’assurance des animaux de rente
 (OAAR)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 13 février 2003 sur l’assurance des animaux de rente (LAAR) ;
 Sur la proposition de la Direction des institutions, de l’agriculture et des
@@ -26,11 +25,15 @@ CHAPITRE PREMIER
 Sanima
 1. Assurance des animaux de rente
 Art. 1
+
 Extension de la couverture d’assurance (art. 8 al. 2 LAAR)
-1 L’Etablissement d’assurance des animaux de rente (ci-après : Sanima)
+
+L’Etablissement d’assurance des animaux de rente (ci-après : Sanima)
 prend en charge les frais de diagnostic pour les épizooties citées ci-dessous,
 s’ils sont prescrits, dans des cas fondés, par l’organe compétent en matière
 de police des épizooties, selon les modalités suivantes :
+1
+
 a) Paratuberculose (bovins, ovins, caprins)
 Frais de prélèvement et d’analyse en laboratoire ;
 b) Campylobactériose (volaille, bovins, ovins, caprins, porcins)
@@ -89,11 +92,8 @@ Organe de contrôle (art. 18 LAAR)
 
 Le Conseil d’Etat nomme un organe de contrôle externe.
 Art. 5
-
 Participation financière de l’Etat (art. 21 al. 2 LAAR)
-
 1 La participation financière de l’Etat aux frais de lutte contre les épizooties
-
 se calcule sur les indemnités dues aux détenteurs et détentrices, aux
 vétérinaires, aux inspecteurs et inspectrices des ruchers et aux experts et
 2
@@ -117,11 +117,8 @@ Tous les détenteurs et détentrices d'animaux des espèces bovine, chevaline,
 porcine, ovine ou caprine ainsi que de volaille domestique, de poissons en
 pisciculture et de colonies d’abeilles sont soumis au recensement.
 Art. 7
-
 b) Compétences
-
 1 Le recensement a lieu annuellement dans le cadre des relevés agricoles.
-
 La Direction des institutions, de l’agriculture et des forêts (ci-après : la
 Direction) fixe les modalités du recensement.
 2 Si le détenteur ou la détentrice s’oppose au recensement, il y est procédé
@@ -137,39 +134,42 @@ a) Pour l’espèce bovine :
 1. les animaux jusqu’à 4 mois ;
 2. les animaux de 4 mois à 2 ans ;
 3. les animaux de 2 ans et plus.
-b) Tous les animaux de l’espèce chevaline.
+b) Pour l’espèce chevaline :
+1. les équidés jusqu’à 30 mois ainsi que les poneys, les petits chevaux
+et les ânes ;
+2. les chevaux, mulets et bardots âgés de plus de 30 mois.
 c) Pour l’espèce porcine :
 1. les truies (y compris les porcelets non sevrés) ;
 2. les porcelets sevrés (9 à 25 kg) ;
 3. les autres animaux de l’espèce porcine.
-d) Tous les animaux des espèces caprine et ovine.
-e) Pour la volaille :
-1. les dindes de tout âge ;
 3
 
 Assurance des animaux de rente – O
 
 914.20.11
 
+d) Pour l’espèce ovine :
+1. les agneaux de moins de 1 an ;
+2. les brebis et béliers de plus de 1 an.
+e) Pour l’espèce caprine :
+1. les chevreaux de moins de 1 an et les chèvres naines ;
+2. les chèvres et boucs de plus de 1 an.
+f) Pour la volaille :
+1. les dindes de tout âge ;
 2. les poulettes, jeunes coqs et poussins (sans les poulets de chair) ;
 3. les poules pondeuses, poules et coqs d’élevage (souche de ponte et
 de chair) ;
 4. les poulets de chair de tout âge ;
 5. les cailles.
-f) Toutes les quantités de poissons en pisciculture recensées.
-g) Toutes les colonies d’abeilles.
+g) Toutes les quantités de poissons en pisciculture recensées.
+h) Toutes les colonies d’abeilles.
 Art. 9
-
 Période d’assurance (art. 25 LAAR)
-
 La période d’assurance est d’une année et commence au jour de référence
 du recensement.
 Art. 10
-
 Primes (art. 26 LAAR)
-
 1 Sanima calcule et facture la prime annuelle des détenteurs et détentrices
-
 d’animaux soumis à l’assurance obligatoire. Sanima calcule et facture aussi
 la prime annuelle due par les marchands et marchandes de bétail sur
 l’effectif moyen qu’ils possèdent habituellement.
@@ -179,8 +179,16 @@ effectuent en moyenne annuellement. Elle verse le produit de ces factures à
 Sanima, après déduction des frais de traitement facturés.
 3 Sanima peut facturer à chaque détenteur et détentrice une prime minimale.
 4 Sanima peut demander des frais de rappel et un intérêt moratoire de 5 %
+
 aux détenteurs et détentrices d’animaux qui ne versent pas leurs primes
 dans le délai fixé.
+
+4
+
+Assurance des animaux de rente – O
+
+914.20.11
+
 2. Laboratoire agro-alimentaire fribourgeois, unité vétérinaire
 Art. 11 à 15
 …
@@ -190,21 +198,12 @@ Art. 16
 
 Statuts (art. 41 LAAR)
 
-1
-
 Les caisses locales sont régies par leurs statuts, sous réserve des
 prescriptions de la loi et de la présente ordonnance.
-
-4
-
-Assurance des animaux de rente – O
-
-914.20.11
-
-2
-
-Les statuts sont remis en trois exemplaires à la Direction pour
+2 Les statuts sont remis en trois exemplaires à la Direction pour
 approbation.
+1
+
 Art. 17
 
 Comptes (art. 43 LAAR)
@@ -220,7 +219,9 @@ comptes doivent pouvoir être consultés à l’endroit désigné par le comité
 CHAPITRE 3
 Réassurance auprès de Sanima
 Art. 18
+
 Droit
+
 Les caisses locales peuvent se réassurer auprès de Sanima contre le risque
 de viande impropre à la consommation pour tous les animaux de l’espèce
 bovine qu’elles assurent, cela pour une durée d’un an au moins.
@@ -236,29 +237,22 @@ d’assurance.
 à Sanima, au plus tard dans les trente jours suivant le jour de référence du
 recensement, une liste complète des détenteurs et détentrices qu’elle assure,
 avec indication du nombre d’animaux assurés par détenteur ou détentrice.
-Art. 20
-
-Période d’assurance
-
-La période d’assurance correspond à celle qui est prévue à l’article 9 de la
-présente ordonnance.
-Art. 21
-
-Primes
-
-1
-
-Sanima calcule et facture les primes annuelles des caisses locales
-réassurées.
-2 Sanima peut demander des frais de rappel et un intérêt moratoire de 5 %
-aux caisses locales qui ne versent pas la prime annuelle dans le délai fixé.
-
 5
 
 Assurance des animaux de rente – O
 
 914.20.11
 
+Art. 20
+Période d’assurance
+La période d’assurance correspond à celle qui est prévue à l’article 9 de la
+présente ordonnance.
+Art. 21
+Primes
+1 Sanima calcule et facture les primes annuelles des caisses locales
+réassurées.
+2 Sanima peut demander des frais de rappel et un intérêt moratoire de 5 %
+aux caisses locales qui ne versent pas la prime annuelle dans le délai fixé.
 Art. 22
 
 Indemnité forfaitaire (art. 38 LAAR)
@@ -294,11 +288,6 @@ Dénonciation du contrat de réassurance
 
 écrit, en observant un délai de trente jours avant la fin de la période
 d’assurance.
-2 En cas de faute grave au sens de l’article 23 al. 3, Sanima peut dénoncer
-le contrat de réassurance par écrit, en observant un délai de trente jours
-avant la fin de la période d’assurance.
-3 Le contrat qui n’est pas dénoncé par écrit dans le délai prescrit est
-prolongé tacitement pour la durée d’une année.
 
 6
 
@@ -306,10 +295,18 @@ Assurance des animaux de rente – O
 
 914.20.11
 
+2 En cas de faute grave au sens de l’article 23 al. 3, Sanima peut dénoncer
+
+le contrat de réassurance par écrit, en observant un délai de trente jours
+avant la fin de la période d’assurance.
+3 Le contrat qui n’est pas dénoncé par écrit dans le délai prescrit est
+prolongé tacitement pour la durée d’une année.
 CHAPITRE 4
 Dispositions finales
 Art. 25
+
 Abrogations
+
 Sont abrogés :
 a) l’arrêté du 1er décembre 1987 d’exécution de la loi sur l’assurance du
 bétail (RSF 914.20.11) ;
@@ -336,22 +333,21 @@ j) l’arrêté du 21 décembre 1976 ordonnant certaines mesures à prendre
 dans la lutte contre la rage (914.15.12) ;
 k) l’ordonnance du 17 juillet 1991 concernant la lutte contre la rage (RSF
 914.15.121) ;
-l) l’arrêté du 15 octobre 1991 concernant la prise en charge des frais de
-prévention et de lutte contre les autres maladies (RSF 914.20.21).
-Art. 26
 
-Modification
-
-L’arrêté du 28 novembre 1983 sur les indemnités dues aux membres des
-commissions de l’Etat (RSF 122.8.41) est modifié comme il suit :
-…
 7
 
 Assurance des animaux de rente – O
 
-Art. 27
-
 914.20.11
+
+l) l’arrêté du 15 octobre 1991 concernant la prise en charge des frais de
+prévention et de lutte contre les autres maladies (RSF 914.20.21).
+Art. 26
+Modification
+L’arrêté du 28 novembre 1983 sur les indemnités dues aux membres des
+commissions de l’Etat (RSF 122.8.41) est modifié comme il suit :
+…
+Art. 27
 
 Entrée en vigueur
 
