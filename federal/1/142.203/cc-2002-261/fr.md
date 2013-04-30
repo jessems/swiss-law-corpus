@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20120501-fr-pdf-a.pdf"
+version: "2013-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20130501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ ainsi qu’entre les Etats membres de l’Association européenne
 de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 1er mai 2012)
+du 22 mai 2002 (Etat le 1er mai 2013)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)2,
@@ -364,8 +364,9 @@ pétente de leur lieu de travail.
 à l’autorité compétente de leur lieu de résidence. L’al. 1 est applicable par analogie.
 
 Section 4
-Séjour avec exercice d’une activité lucrative
-(Bulgarie et Roumanie)43
+
+Séjour avec exercice d’une activité lucrative43
+
 Art. 1044
 
 Imputation sur les nombres maximums
@@ -399,6 +400,9 @@ Exceptions aux nombres maximums
 
 aux nombres maximums pour les ressortissants des Etats membres de l’UE cités à
 l’art. 3, al. 2, et ceux de Bulgarie et Roumanie.50
+2 Les autorisations de séjour UE/AELE qui sont délivrées aux ressortissants des
+
+Etats membres de l’UE cités à l’art. 3, al. 2, et ceux de Bulgarie et de Roumanie, en
 
 43
 44
@@ -411,8 +415,8 @@ l’art. 3, al. 2, et ceux de Bulgarie et Roumanie.50
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007
-(RO 2007 2231).
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2013 (Maintien du contingent de permis
+B UE-8), en vigueur depuis le 1er mai 2013 (RO 2013 1247).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007
 (RO 2007 2231).
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2012, en vigueur depuis le 1er mai 2012
@@ -431,9 +435,6 @@ Introduction de la libre circulation des personnes
 
 142.203
 
-2 Les autorisations de séjour UE/AELE qui sont délivrées aux ressortissants des
-
-Etats membres de l’UE cités à l’art. 3, al. 2, et ceux de Bulgarie et de Roumanie, en
 vertu de l’art. 27, par. 3, let. a, de l’annexe I de l’accord sur la libre circulation des
 personnes ne sont pas imputées sur les nombres maximums.51
 3 Les ressortissants des Etats membres de l’UE cités à l’art. 3, al. 2, et ceux de
@@ -464,6 +465,13 @@ n’ont pas besoin d’une autorisation de séjour de courte durée UE/AELE si l
 séjour n’excède pas 90 jours ouvrables par année civile. Si la prestation de services
 dépasse 90 jours ouvrables, elles obtiennent une autorisation de séjour de courte
 durée ou de séjour UE/AELE pour la durée de la prestation de services.
+Art. 1458
+
+Prestations de services de 90 jours ouvrables au maximum
+
+1 En l’absence d’accord sur les services, les ressortissants de l’UE/AELE et les
+
+prestataires de services n’ont pas besoin, pour fournir des services transfrontaliers,
 
 51
 52
@@ -472,6 +480,7 @@ durée ou de séjour UE/AELE pour la durée de la prestation de services.
 55
 56
 57
+58
 
 Nouvelle teneur selon le ch. I de l’O du 25 avril 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 2391).
@@ -487,19 +496,15 @@ Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1
 (RO 2004 1569).
 Etats membres au moment de la signature de l’ac. du 21 juin 1999 sur la libre circulation
 des personnes.
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 923).
 
 7
 
 142.203
-Art. 1458
 
 Droit de cité. Etablissement. Séjour
 
-Prestations de services de 90 jours ouvrables au maximum
-
-1 En l’absence d’accord sur les services, les ressortissants de l’UE/AELE et les
-
-prestataires de services n’ont pas besoin, pour fournir des services transfrontaliers,
 d’une autorisation de séjour de courte durée UE/AELE, si leur séjour n’excède pas
 90 jours ouvrables par année civile.
 2 Les ressortissants de Bulgarie et de Roumanie ainsi que les travailleurs détachés
@@ -537,18 +542,18 @@ de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)
 
 1 Les moyens financiers des ressortissants de l’UE et de l’AELE ainsi que des membres de leur famille sont réputés suffisants s’ils dépassent les prestations d’assistance
 qui seraient allouées en fonction des directives «Aide sociale: concepts et normes de
+calcul» (directives CSIAS)64, à un ressortissant suisse, éventuellement aux membres
+de sa famille, suite à la demande de l’intéressé et compte tenu de sa situation personnelle.
 
-58
 59
 60
 61
 62
 63
+64
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 923).
 Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011
 (RO 2011 1371).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le
@@ -558,13 +563,13 @@ Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1e
 RS 142.201
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5533).
+Disponibles auprès de la Conférence suisse des institutions d’action sociale (CSIAS),
+Mühlenplatz 3, 3000 Berne 13.
 
 Introduction de la libre circulation des personnes
 
 142.203
 
-calcul» (directives CSIAS)64, à un ressortissant suisse, éventuellement aux membres
-de sa famille, suite à la demande de l’intéressé et compte tenu de sa situation personnelle.
 2 Les moyens financiers d’un ayant droit à une rente, ressortissant de l’UE ou de
 
 l’AELE ainsi que les membres de sa famille, sont réputés suffisants s’ils dépassent
@@ -607,12 +612,16 @@ services n’ont pas besoin d’autorisation si leur séjour n’excède pas tro
 2 Ils reçoivent une autorisation de séjour de courte durée ou de séjour UE/AELE si la
 
 prestation de services est d’une durée supérieure à trois mois.
+Art. 20
 
-64
+Autorisation de séjour délivrée pour des motifs importants
+
+Si les conditions d’admission sans activité lucrative ne sont pas remplies au sens de
+l’accord sur la libre circulation des personnes ou au sens de la Convention instituant
+l’AELE, une autorisation de séjour UE/AELE peut être délivrée lorsque des motifs
+importants l’exigent.
 65
 
-Disponibles auprès de la Conférence suisse des institutions d’action sociale (CSIAS),
-Mühlenplatz 3, 3000 Berne 13.
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6
 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
@@ -622,16 +631,8 @@ complémentaires (RS 831.30).
 9
 
 142.203
-Art. 20
 
 Droit de cité. Etablissement. Séjour
-
-Autorisation de séjour délivrée pour des motifs importants
-
-Si les conditions d’admission sans activité lucrative ne sont pas remplies au sens de
-l’accord sur la libre circulation des personnes ou au sens de la Convention instituant
-l’AELE, une autorisation de séjour UE/AELE peut être délivrée lorsque des motifs
-importants l’exigent.
 
 Section 7
 Exercice d’une activité lucrative par un membre de la famille66
@@ -670,9 +671,11 @@ délivrance ne sont plus remplies.
 2 L’art. 63 LEtr est applicable lors de la délivrance d’une autorisation d’établisse-
 
 ment UE/AELE.69
+
 66
 67
 68
+69
 
 10
 
@@ -682,6 +685,8 @@ Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1e
 (RO 2011 1371).
 Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011
 (RO 2011 1371).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 
 Introduction de la libre circulation des personnes
 
@@ -733,16 +738,16 @@ Art. 29
 Compétence de l’ODM
 
 L’ODM est compétent pour:
+a.
 
-69
 70
 71
 72
 73
 74
 
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5533).
+décider des exceptions aux mesures de limitation prévues à l’art. 12, al. 1;
+
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5533).
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
@@ -758,10 +763,6 @@ RS 142.201
 142.203
 
 Droit de cité. Etablissement. Séjour
-
-a.
-
-décider des exceptions aux mesures de limitation prévues à l’art. 12, al. 1;
 
 b.
 
@@ -899,9 +900,9 @@ la Roumanie.87
 sur la libre circulation des personnes à l’égard des frontaliers ressortissants de Bulgarie et de Roumanie qui exercent une activité lucrative indépendante sur le territoire suisse s’appliquent au plus durant les sept premières années qui suivent l’entrée
 en vigueur du protocole du 27 mai 2008 relatif à l’extension de l’accord sur la libre
 circulation des personnes à la Bulgarie et la Roumanie.88
-6 En application de l’art. 10, par. 4a, 1re phrase de l’accord sur la libre circulation
+6 En application de l’art. 10, par. 4a, 1ère phrase de l’accord sur la libre circulation
 des personnes, le nombre maximum de nouvelles autorisations de séjour UE/AELE
-délivrées jusqu’au 30 avril 2013 aux travailleurs (salariés et indépendants) des Etats
+délivrées jusqu’au 30 avril 2014 aux travailleurs (salariés et indépendants) des Etats
 membres de l’UE cités à l’art. 3, al. 2, est fixé à 2180.89
 
 Section 17
@@ -926,5 +927,6 @@ Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur 
 ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1371).
 Introduit par le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1371).
-Introduit par le ch. I de l’O du 25 avril 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 2391).
+Introduit par le ch. I de l’O du 25 avril 2012 (RO 2012 2391). Nouvelle teneur selon le
+ch. I de l’O du 24 avril 2013 (Maintien du contingent de permis B UE-8), en vigueur
+depuis le 1er mai 2013 (RO 2013 1247).
