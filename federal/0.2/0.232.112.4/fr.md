@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocole du 27 juin 1989 relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2011-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20110608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20110608-fr-pdf-a.pdf"
+version: "2013-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20130503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20130503-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 1er octobre 19961
 Instrument de ratification déposé par la Suisse le 1er février 1997
 Entré en vigueur pour la Suisse le 1er mai 1997
 
-(Etat le 8
+(Etat le 3
 
-juin 2011)
+mai 2013)
 
 Liste des articles du Protocole
 Art. 1
@@ -954,7 +954,7 @@ notification de dénonciation et toute déclaration prévue dans le présent Pro
 
 Propriété industrielle
 
-Champ d’application le 8 juin 201113
+Champ d’application le 3 mai 201313
 Etats parties
 
 Ratification
@@ -978,6 +978,7 @@ Botswana
 Bulgarie*
 Chine* a
 Chypre
+Colombie*
 Corée (Nord)
 Corée (Sud)*
 Croatie
@@ -993,13 +994,11 @@ Géorgie*
 Ghana*
 Grèce*
 Hongrie
+Inde*
 Iran
 Irlande*
 Islande*
 Israël*
-Italie*
-Japon*
-Kazakhstan
 
 30 avril
 20 décembre
@@ -1017,6 +1016,7 @@ Kazakhstan
 2 juillet
 1er septembre
 4 août
+29 mai
 3 juillet
 10 janvier
 23 octobre
@@ -1032,13 +1032,11 @@ Kazakhstan
 16 juin
 10 mai
 3 juillet
+8 avril
 25 septembre
 19 juillet
 15 janvier
 31 mai
-17 janvier
-14 décembre
-8 septembre
 
 13
 
@@ -1062,6 +1060,7 @@ Entrée en vigueur
 2001 A
 1995 A
 2003 A
+2012 A
 1996
 2003 A
 2003 A
@@ -1077,12 +1076,10 @@ Entrée en vigueur
 2008 A
 2000 A
 1997
+2013 A
 2003 A
 2001
 1997 A
-2010 A
-2000
-1999 A
 2010 A
 
 30 juillet
@@ -1101,6 +1098,7 @@ Entrée en vigueur
 2 octobre
 1er décembre
 4 novembre
+29 août
 3 octobre
 10 avril
 23 janvier
@@ -1116,13 +1114,11 @@ Entrée en vigueur
 16 septembre
 10 août
 3 octobre
+8 juillet
 25 décembre
 19 octobre
 15 avril
 1er septembre
-17 avril
-14 mars
-8 décembre
 
 2003
 1996
@@ -1140,6 +1136,7 @@ Entrée en vigueur
 2001
 1995
 2003
+2012
 1996
 2003
 2004
@@ -1155,17 +1152,16 @@ Entrée en vigueur
 2008
 2000
 1997
+2013
 2003
 2001
 1997
 2010
-2000
-2000
-2010
 
-RO 1997 2366, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519 et 2011 3299.
+RO 1997 2366, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299,
+2013 1471.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.232.112.4
 
@@ -1178,6 +1174,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Italie*
+Japon*
+Kazakhstan
 Kenya*
 Kirghizistan*
 Lesotho
@@ -1189,6 +1190,7 @@ Luxembourg*
 Macédoine
 Madagascar*
 Maroc
+Mexique*
 Moldova*
 Monaco
 Mongolie
@@ -1196,12 +1198,16 @@ Monténégro
 Mozambique
 Namibie*
 Norvège*
+Nouvelle-Zélande*
 Oman
 Ouzbékistan*
 Pays-Bas*
 Antilles néerlandaises
 Curaçao
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
 Sint Maarten
+Philippines*
 Pologne*
 Portugal
 République tchèque
@@ -1214,15 +1220,10 @@ Sao Tomé-et-Principe
 Serbie
 Sierra Leone
 Singapour*
-Slovaquie*
-Slovénie
-Soudan
-Suède*
-Suisse*
-Swaziland
-Syrie*
-Tadjikistan*
 
+17 janvier
+14 décembre
+8 septembre
 26 mars
 17 mars
 12 novembre
@@ -1234,6 +1235,7 @@ Tadjikistan*
 30 mai
 28 janvier
 8 juillet
+19 novembre
 1er septembre
 27 juin
 16 mars
@@ -1241,12 +1243,103 @@ Tadjikistan*
 7 juillet
 31 mars
 29 décembre
+10 septembre
 16 juillet
 27 septembre
 28 novembre
 28 janvier
 28 janvier
+
+2000
+1999 A
+2010 A
+1998 A
+2004 A
+1998 A
+1999 A
+2009 A
+1997
+1997 A
+1998
+2002 A
+2008 A
+1999
+2012 A
+1997 A
+1996
+2001
+2006 S
+1998 A
+2004 A
+1995 A
+2012 A
+2007 A
+2006 A
+1997
+2003
+2003
+
+17 avril
+14 mars
+8 décembre
+26 juin
+17 juin
+12 février
+5 janvier
+11 décembre
+17 mars
+15 novembre
+1er avril
+30 août
+28 avril
+8 octobre
+19 février
+1er décembre
+27 septembre
+16 juin
+3 juin
+7 octobre
+30 juin
+29 mars
+10 décembre
+16 octobre
+27 décembre
+1er avril
+28 avril
+28 avril
+
+2000
+2000
+2010
+1998
+2004
+1999
+2000
+2009
+1998
+1997
+1998
+2002
+2008
+1999
+2013
+1997
+1996
+2001
+2006
+1998
+2004
+1996
+2012
+2007
+2006
+1998
+2003
+2003
+
 28 janvier
+28 janvier
+25 avril
 4 décembre
 20 décembre
 25 juin
@@ -1259,41 +1352,10 @@ Tadjikistan*
 17 novembre
 28 septembre
 31 juillet
-13 juin
-12 décembre
-16 novembre
-30 décembre
-1er février
-14 septembre
-5 mai
-31 mars
 
-Entrée en vigueur
-
-1998 A
-2004 A
-1998 A
-1999 A
-2009 A
-1997
-1997 A
-1998
-2002 A
-2008 A
-1999
-1997 A
-1996
-2001
-2006 S
-1998 A
-2004 A
-1995 A
-2007 A
-2006 A
-1997
 2003
 2003
-2003
+2012 A
 1996 A
 1996
 1996 A
@@ -1306,39 +1368,10 @@ Entrée en vigueur
 1997
 1999 A
 2000 A
-1997 A
-1997 A
-2009 A
-1994
-1997
-1998 A
-2004 A
-2011 A
 
-26 juin
-17 juin
-12 février
-5 janvier
-11 décembre
-17 mars
-15 novembre
-1er avril
-30 août
-28 avril
-8 octobre
-1er décembre
-27 septembre
-16 juin
-3 juin
-7 octobre
-30 juin
-29 mars
-16 octobre
-27 décembre
-1er avril
 28 avril
 28 avril
-28 avril
+25 juillet
 4 mars
 20 mars
 25 septembre
@@ -1351,39 +1384,10 @@ Entrée en vigueur
 17 février
 28 décembre
 31 octobre
-13 septembre
-12 mars
-16 février
-1er décembre
-1er mai
-14 décembre
-5 août
-30 juin
 
-1998
-2004
-1999
-2000
-2009
-1998
-1997
-1998
-2002
-2008
-1999
-1997
-1996
-2001
-2006
-1998
-2004
-1996
-2007
-2006
-1998
 2003
 2003
-2003
+2012
 1997
 1997
 1996
@@ -1396,14 +1400,6 @@ Entrée en vigueur
 1998
 1999
 2000
-1997
-1998
-2010
-1995
-1997
-1998
-2004
-2011
 19
 
 0.232.112.4
@@ -1417,6 +1413,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovaquie*
+Slovénie
+Soudan
+Suède*
+Suisse*
+Swaziland
+Syrie*
+Tadjikistan*
 Turkménistan*
 Turquie*
 Ukraine*
@@ -1424,6 +1428,14 @@ Union européenne*
 Vietnam*
 Zambie
 
+13 juin
+12 décembre
+16 novembre
+30 décembre
+1er février
+14 septembre
+5 mai
+31 mars
 28 juin
 1er octobre
 29 septembre
@@ -1439,6 +1451,14 @@ c
 
 Entrée en vigueur
 
+1997 A
+1997 A
+2009 A
+1994
+1997
+1998 A
+2004 A
+2011 A
 1999 A
 1998 A
 2000 A
@@ -1446,6 +1466,14 @@ Entrée en vigueur
 2006 A
 2001 A
 
+13 septembre
+12 mars
+16 février
+1er décembre
+1er mai
+14 décembre
+5 août
+30 juin
 28 septembre
 1er janvier
 29 décembre
@@ -1453,6 +1481,14 @@ Entrée en vigueur
 11 juillet
 15 novembre
 
+1997
+1998
+2010
+1995
+1997
+1998
+2004
+2011
 1999
 1999
 2000
@@ -1462,14 +1498,14 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de l’Organisation mondiale de la propriété intellectuelle: http://www.wipo.int/treaties/fr
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/treaties/fr ou
+obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 Non applicable à la région administrative spéciale de Hong Kong et à la région
 administrative spéciale de Macao.
 Non applicable aux Iles Féroé.
-Applicable aux départements et territoires d'outre-mer.
+Applicable aux départements et territoires d’outre-mer.
 
 Réserves et déclarations
 Suisse
