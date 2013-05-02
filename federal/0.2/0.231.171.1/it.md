@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Trattato OMPI del 20 dicembre 1996 sulle interpretazioni ed esecuzioni e sui fonogrammi (WPPT) (con dich.)"
 short: "WPPT"
 lang: "it"
-version: "2010-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20100310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20100310-it-pdf-a.pdf"
+version: "2013-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20130503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20130503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 5 ottobre 20072
 Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 10 marzo 2010)
+(Stato 3 maggio 2013)
 
 Le Parti contraenti,
 desiderose di proteggere nel modo più efficace e uniforme possibile i diritti degli
@@ -60,7 +60,7 @@ RS 0.231.171
 
 0.231.171.1
 
-Diritto d'autore
+Diritto d’autore
 
 2. La protezione prevista dal presente trattato lascia intatta la protezione del diritto
 d’autore sulle opere letterarie e artistiche e non influisce in alcun modo su di essa.
@@ -174,7 +174,7 @@ mantenuti dopo la morte dell’artista.
 0.231.171.1
 Art. 6
 
-Diritto d'autore
+Diritto d’autore
 
 Diritti patrimoniali sulle esecuzioni non fissate
 
@@ -282,7 +282,7 @@ compenso equo e unico.
 
 0.231.171.1
 
-Diritto d'autore
+Diritto d’autore
 
 2. Le Parti contraenti hanno la facoltà di stabilire, con la propria legislazione nazionale, se il diritto a un compenso equo e unico da parte dell’utilizzatore spetti agli
 artisti interpreti o esecutori o ai produttori di fonogrammi, ovvero a entrambi. La
@@ -395,7 +395,7 @@ RS 0.231.12/.15
 
 0.231.171.1
 
-Diritto d'autore
+Diritto d’autore
 
 2. Le Parti contraenti garantiscono che le loro legislazioni prevedano adeguate
 procedure di applicazione in modo da consentire l’adozione di provvedimenti efficaci contro qualsiasi violazione dei diritti contemplati dal presente trattato, ivi compresi rimedi rapidi per impedire violazioni e rimedi che costituiscano un deterrente
@@ -519,7 +519,7 @@ del suo strumento di ratifica o di adesione.
 0.231.171.1
 Art. 31
 
-Diritto d'autore
+Diritto d’autore
 
 Denuncia
 
@@ -584,7 +584,7 @@ supporto elettronico di esecuzioni o fonogrammi protetti in formato digitale cos
 
 0.231.171.1
 
-Diritto d'autore
+Diritto d’autore
 
 In merito all’art. 15
 Resta inteso che l’articolo 15 non rappresenta la soluzione definitiva circa il livello
@@ -612,7 +612,7 @@ gestione dei diritti) del presente trattato.
 
 Interpretazioni, esecuzioni e fonogrammi. Trattato OMPI
 
-Campo d'applicazione il 10 marzo 20105
+Campo d’applicazione il 3 maggio 20135
 Stati partecipanti
 
 Ratifica
@@ -653,11 +653,10 @@ Francia*
 Gabon
 Georgia
 Germania*
+Ghana
 Giamaica
 Giappone*
 Giordania
-Grecia
-Guatemala
 
 17 maggio
 19 novembre
@@ -694,11 +693,10 @@ Guatemala
 6 dicembre
 4 luglio
 14 dicembre
+16 novembre
 12 marzo
 9 luglio
 24 febbraio
-14 dicembre
-8 ottobre
 
 5
 
@@ -739,11 +737,10 @@ Entrata in vigore
 2001 A
 2001 A
 2009
+2012
 2002 A
 2002 A
 2004 A
-2009
-2002 A
 
 20 maggio
 20 maggio
@@ -780,11 +777,10 @@ Entrata in vigore
 20 maggio
 20 maggio
 14 marzo
+16 febbraio
 12 giugno
 9 ottobre
 24 maggio
-14 marzo
-8 gennaio
 
 2002
 2002
@@ -821,26 +817,28 @@ Entrata in vigore
 2002
 2002
 2010
+2013
 2002
 2002
 2004
-2010
-2003
 
-Una versione del aggiornata campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 2008 2515, 2009 2503, 2010 1457 e 2013 1373.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 13
 
 0.231.171.1
 
-Diritto d'autore
+Diritto d’autore
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Grecia
+Guatemala
 Guinea
 Honduras
 Indonesia
@@ -853,8 +851,10 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia*
+Malaysia
 Mali
 Malta
+Marocco
 Messico
 Moldova
 Mongolia
@@ -872,6 +872,7 @@ Regno Unito
 Romania
 Russia*
 Saint Lucia
+Saint Vincent e Grenadine
 Senegal
 Serbia
 Singapore*
@@ -881,12 +882,9 @@ Spagna
 Stati Uniti
 Svezia*
 Svizzera*
-Togo
-Trinidad e Tobago
-Turchia
-Ucraina
-Ungheria
 
+14 dicembre
+8 ottobre
 25 febbraio
 20 febbraio
 15 novembre
@@ -899,12 +897,14 @@ Ungheria
 26 gennaio
 14 dicembre
 20 dicembre
+27 settembre
 22 ottobre
 14 dicembre
+20 aprile
 17 novembre
 13 marzo
 25 luglio
-13 marzo
+4 dicembre
 6 dicembre
 20 giugno
 14 dicembre
@@ -918,6 +918,7 @@ Ungheria
 1° febbraio
 5 novembre
 24 novembre
+12 novembre
 18 febbraio
 13 marzo
 17 gennaio
@@ -927,16 +928,13 @@ Ungheria
 14 settembre
 14 dicembre
 31 marzo
-21 febbraio
-28 agosto
-28 agosto
-29 novembre
-27 novembre
 
 14
 
 Entrata in vigore
 
+2009
+2002 A
 2002 A
 2002 A
 2004
@@ -949,12 +947,14 @@ Entrata in vigore
 2001 A
 2009
 2004 A
+2012 A
 2001 A
 2009 A
+2011 A
 1999
 1998
 2002
-2003 A
+2006 S
 2002 A
 2005 A
 2009
@@ -968,6 +968,7 @@ Entrata in vigore
 2001
 2008 A
 1999 A
+2010 A
 2002
 2003 A
 2005 A
@@ -977,12 +978,9 @@ Entrata in vigore
 1999
 2009
 2008
-2003
-2008 A
-2008 A
-2001 A
-1998
 
+14 marzo
+8 gennaio
 25 maggio
 20 maggio
 15 febbraio
@@ -995,8 +993,10 @@ Entrata in vigore
 20 maggio
 14 marzo
 20 marzo
+27 dicembre
 20 maggio
 14 marzo
+20 luglio
 20 maggio
 20 maggio
 25 ottobre
@@ -1014,6 +1014,7 @@ Entrata in vigore
 20 maggio
 5 febbraio
 20 maggio
+12 febbraio
 20 maggio
 13 giugno
 17 aprile
@@ -1023,12 +1024,9 @@ Entrata in vigore
 20 maggio
 14 marzo
 1° luglio
-21 maggio
-28 novembre
-28 novembre
-20 maggio
-20 maggio
 
+2010
+2003
 2002
 2002
 2005
@@ -1041,8 +1039,10 @@ Entrata in vigore
 2002
 2010
 2005
+2012
 2002
 2010
+2011
 2002
 2002
 2002
@@ -1060,6 +1060,7 @@ Entrata in vigore
 2002
 2009
 2002
+2011
 2002
 2003
 2005
@@ -1069,11 +1070,6 @@ Entrata in vigore
 2002
 2010
 2008
-2003
-2008
-2008
-2002
-2002
 
 0.231.171.1
 
@@ -1084,28 +1080,58 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tagikistan
+Togo
+Trinidad e Tobago
+Turchia
+Ucraina
+Ungheria
 Unione europea
 Uruguay
 
+24 maggio
+21 febbraio
+28 agosto
+28 agosto
+29 novembre
+27 novembre
 14 dicembre
 28 maggio
 
 Entrata in vigore
 
+2011 A
+2003
+2008 A
+2008 A
+2001 A
+1998
 2009
 2008
 
+24 agosto
+21 maggio
+28 novembre
+28 novembre
+20 maggio
+20 maggio
 14 marzo
 28 agosto
 
+2011
+2003
+2008
+2008
+2002
+2002
 2010
 2008
 
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+mondiale della proprietà intellettuale: www.wipo.int/treaties/fr/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
 Berna.
 a Il Trattato non si applica a Macao.
 
@@ -1122,4 +1148,4 @@ criterio della prima pubblicazione.
 
 16
 
-Diritto d'autore
+Diritto d’autore

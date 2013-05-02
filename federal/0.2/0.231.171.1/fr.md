@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Traité de l'OMPI du 20 décembre 1996 sur les interprétations et exécutions et les phonogrammes (WPPT) (avec décl.)"
 short: "WPPT"
 lang: "fr"
-version: "2010-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20100310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20100310-fr-pdf-a.pdf"
+version: "2013-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20130503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20130503-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 10 mars 2010)
+(Etat le 3 mai 2013)
 
 Les Parties contractantes,
 désireuses de développer et d’assurer la protection des droits des artistes interprètes
@@ -636,7 +636,7 @@ Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
 
 0.231.171.1
 
-Champ d’application le 10 mars 20104
+Champ d’application le 3 mai 20134
 Etats parties
 
 Ratification
@@ -676,12 +676,11 @@ Finlande*
 France*
 Gabon
 Géorgie
+Ghana
 Grèce
 Guatemala
 Guinée
 Honduras
-Hongrie
-Indonésie
 
 17 mai
 14 décembre
@@ -717,12 +716,11 @@ Indonésie
 14 décembre
 6 décembre
 4 juillet
+16 novembre
 14 décembre
 8 octobre
 25 février
 20 février
-27 novembre
-15 novembre
 
 4
 
@@ -762,12 +760,11 @@ Entrée en vigueur
 2009
 2001 A
 2001 A
+2012
 2009
 2002 A
 2002 A
 2002 A
-1998
-2004
 
 20 mai
 14 mars
@@ -803,12 +800,11 @@ Entrée en vigueur
 14 mars
 20 mai
 20 mai
+16 février
 14 mars
 8 janvier
 25 mai
 20 mai
-20 mai
-15 février
 
 2002
 2010
@@ -844,15 +840,15 @@ Entrée en vigueur
 2010
 2002
 2002
+2013
 2010
 2003
 2002
 2002
-2002
-2005
 
+RO 2008 2515, 2009 2503, 2010 1457, 2013 1373.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 13
 
@@ -865,6 +861,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Hongrie
+Indonésie
 Irlande
 Italie
 Jamaïque
@@ -877,8 +875,10 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine*
+Malaisie
 Mali
 Malte
+Maroc
 Mexique
 Moldova
 Mongolie
@@ -898,6 +898,7 @@ République tchèque
 Roumanie
 Royaume-Uni
 Russie*
+Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Sénégal
 Serbie
@@ -905,11 +906,9 @@ Singapour*
 Slovaquie
 Slovénie
 Suède*
-Suisse*
-Togo
-Trinité-et-Tobago
-Turquie
 
+27 novembre
+15 novembre
 14 décembre
 14 décembre
 12 mars
@@ -922,12 +921,14 @@ Turquie
 26 janvier
 14 décembre
 20 décembre
+27 septembre
 22 octobre
 14 décembre
+20 avril
 17 novembre
 13 mars
 25 juillet
-13 mars
+4 décembre
 6 décembre
 20 juin
 17 mars
@@ -943,6 +944,7 @@ Turquie
 1er février
 14 décembre
 5 novembre
+12 novembre
 24 novembre
 18 février
 13 mars
@@ -950,15 +952,13 @@ Turquie
 14 janvier
 19 novembre
 14 décembre
-31 mars
-21 février
-28 août
-28 août
 
 14
 
 Entrée en vigueur
 
+1998
+2004
 2009
 2009
 2002 A
@@ -971,12 +971,14 @@ Entrée en vigueur
 2001 A
 2009
 2004 A
+2012 A
 2001 A
 2009 A
+2011 A
 1999
 1998
 2002
-2003 A
+2006 S
 2002 A
 2005 A
 1999
@@ -992,6 +994,7 @@ Entrée en vigueur
 2001
 2009
 2008 A
+2010 A
 1999 A
 2002
 2003 A
@@ -999,11 +1002,9 @@ Entrée en vigueur
 2000
 1999
 2009
-2008
-2003
-2008 A
-2008 A
 
+20 mai
+15 février
 14 mars
 14 mars
 12 juin
@@ -1016,8 +1017,10 @@ Entrée en vigueur
 20 mai
 14 mars
 20 mars
+27 décembre
 20 mai
 14 mars
+20 juillet
 20 mai
 20 mai
 25 octobre
@@ -1037,6 +1040,7 @@ Entrée en vigueur
 20 mai
 14 mars
 5 février
+12 février
 20 mai
 20 mai
 13 juin
@@ -1044,11 +1048,9 @@ Entrée en vigueur
 20 mai
 20 mai
 14 mars
-1er juillet
-21 mai
-28 novembre
-28 novembre
 
+2002
+2005
 2010
 2010
 2002
@@ -1061,8 +1063,10 @@ Entrée en vigueur
 2002
 2010
 2005
+2012
 2002
 2010
+2011
 2002
 2002
 2002
@@ -1082,6 +1086,7 @@ Entrée en vigueur
 2002
 2010
 2009
+2011
 2002
 2002
 2003
@@ -1089,12 +1094,6 @@ Entrée en vigueur
 2002
 2002
 2010
-2008
-2003
-2008
-2008
-
-0.231.171.1
 
 Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
 
@@ -1103,10 +1102,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suisse*
+Tadjikistan
+Togo
+Trinité-et-Tobago
+Turquie
 Ukraine
 Union européenne
 Uruguay
 
+31 mars
+24 mai
+21 février
+28 août
+28 août
 29 novembre
 14 décembre
 28 mai
@@ -1115,26 +1124,43 @@ Uruguay
 
 a
 
+0.231.171.1
+
 Entrée en vigueur
 
+2008
+2011 A
+2003
+2008 A
+2008 A
 2001 A
 2009
 2008
 
+1er juillet
+24 août
+21 mai
+28 novembre
+28 novembre
 20 mai
 14 mars
 28 août
 
+2008
+2011
+2003
+2008
+2008
 2002
 2010
 2008
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 de l’Organisation mondiale de la propriété intellectuelle :
-http://www.wipo.int/treaties/fr ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne
+www.wipo.int/treaties/fr ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne
 Le traité ne s’applique pas à Macao.
 
 Réserves et déclarations
