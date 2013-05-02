@@ -4,1137 +4,363 @@ sr: "0.232.143.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814"
 title: "Arrangement de Strasbourg du 24 mars 1971 concernant la classification internationale des brevets"
 lang: "fr"
-version: "2009-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20090915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20090915-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20130503/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20130503-fr-xml-1.xml"
+format: "akn"
 ---
+
+0.232.143.1
+
+RO **1975** 1814; FF **1972** I 705
 
 Texte original
 
-0.232.143.1
+Arrangement de Strasbourg<br>concernant la classification internationale<br>des brevets
 
-Arrangement de Strasbourg
-concernant la classification internationale
-des brevets
-Conclu à Strasbourg le 24 mars 1971
-Approuvé par l’Assemblée fédérale le 3 octobre 19721
-Instrument de ratification déposé par la Suisse le 20 décembre 1972
-Entré en vigueur pour la Suisse le 7 octobre 1975
+Conclu à Strasbourg le 24 mars 1971<br>Approuvé par l’Assemblée fédérale le 3 octobre 1972[^1]<br>Instrument de ratification déposé par la Suisse le 20 décembre 1972<br>Entré en vigueur pour la Suisse le 7 octobre 1975
 
-(Etat le 15
-
-septembre 2009)
+(Etat le 3 mai 2013)
 
 Les Parties Contractantes,
-Considérant que l’adoption, sur le plan mondial, d’un système uniforme pour la classification des brevets, des certificats d’auteur d’invention, des modèles d’utilité et
-des certificats d’utilité répond à l’intérêt général et est de nature à établir une coopération internationale plus étroite et à favoriser l’harmonisation des systèmes juridiques dans le domaine de la propriété industrielle,
-Reconnaissant l’importance de la Convention européenne sur la classification internationale des brevets d’invention, du 19 décembre 19542, par laquelle le Conseil de
-l’Europe a institué la classification internationale des brevets d’invention,
-Eu égard à la valeur universelle de cette classification et à l’importance qu’elle présente pour tous les pays parties à la Convention de Paris pour la protection de la propriété industrielle3,
-Conscientes de l’importance que cette classification présente pour les pays en voie
-de développement, en leur facilitant l’accès au volume toujours croissant de la technologie moderne,
-Vu l’article 19 de la Convention de Paris pour la protection de la propriété industrielle du 20 mars 18834, telle qu’elle a été revisée à Bruxelles le 14 décembre
-19005, à Washington le 2 juin 19116, à La Haye le 6 novembre 19257, à Londres le
-2 juin 19348, à Lisbonne le 31 octobre 19589 et à Stockholm le 14 juillet 196710,
+
+Considérant que l’adoption, sur le plan mondial, d’un système uniforme pour la classification des brevets, des certificats d’auteur d’invention, des modèles d’utilité et des certificats d’utilité répond à l’intérêt général et est de nature à établir une coopération internationale plus étroite et à favoriser l’harmonisation des systèmes juridiques dans le domaine de la propriété industrielle,
+
+Reconnaissant l’importance de la Convention européenne sur la classification internationale des brevets d’invention, du 19 décembre 1954[^2], par laquelle le Conseil de l’Europe a institué la classification internationale des brevets d’invention,
+
+Eu égard à la valeur universelle de cette classification et à l’importance qu’elle présente pour tous les pays parties à la Convention de Paris pour la protection de la propriété industrielle[^3],
+
+Conscientes de l’importance que cette classification présente pour les pays en voie de développement, en leur facilitant l’accès au volume toujours croissant de la technologie moderne,
+
+Vu l’article 19 de la Convention de Paris pour la protection de la propriété industrielle du 20 mars 1883[^4], telle qu’elle a été revisée à Bruxelles le 14 décembre 1900[^5], à Washington le 2 juin 1911[^6], à La Haye le 6 novembre 1925[^7], à Londres le 2 juin 1934[^8], à Lisbonne le 31 octobre 1958[^9] et à Stockholm le 14 juillet 1967[^10],
+
 Sont convenues de ce qui suit:
 
-RO 1975 1814; FF 1972 I 705
-1
-RO 1975 1813
-2
-[RO 1967 908, 1968 1403. RO 1975 1830]
-3
-RS 0.232.01/.04
-4
-[RO 7 469, 16 353]
-5
-[RO 19 214]
-6
-[RS 11 913]
-7
-RS 0.232.01
-8
-RS 0.232.02
-9
-RS 0.232.03
-10
-RS 0.232.04
+###### Art. 1 Constitution d’une Union particulière; Adoption d’une classification internationale
 
-1
+Les pays auxquels s’applique le présent arrangement sont constitués à l’état d’Union particulière et adoptent une classification commune, appelée «classification internationale des brevets» (dénommée ci‑après «classification»), pour les brevets d’invention, les certificats d’auteur d’invention, les modèles d’utilité et les certificats d’utilité.
 
-0.232.143.1
-Art. 1
+###### Art. 2 Définition de la classification
 
-Propriété industrielle
+- 1) a)
+  La classification est constituée par:
+  - i) le texte qui a été établi conformément aux dispositions de la Convention européenne sur la classification internationale des brevets d’invention, du 19 décembre 1954[^11] (dénommé ci‑après «Convention européenne»), et qui est entré en vigueur et a été publié par le Secrétaire général du Conseil de l’Europe le 1<sup>er</sup> septembre 1968;
+  - ii) les modifications qui sont entrées en vigueur en vertu de l’art. 2.2) de la Convention européenne avant l’entrée en vigueur du présent arrangement;
+  - iii) les modifications apportées par la suite en vertu de l’art. 5 et qui entrent en vigueur conformément à l’art. 6.
+- b) Le guide d’utilisation et les notes qui sont contenues dans le texte de la classification font partie intégrante de celle‑ci.
+- 2) a) Le texte visé à l’al. 1) a) i) est contenu dans deux exemplaires authentiques, en langues anglaise et française, déposés, au moment où le présent arrangement est ouvert à la signature, l’un auprès du Secrétaire général du Conseil de l’Europe et l’autre auprès du Directeur général de l’Organisation Mondiale de la Propriété Intellectuelle (dénommés respectivement ci‑après «Directeur général» et «Organisation») instituée par la Convention du 14 juillet 1967[^12].
+- b) Les modifications visées à l’al. 1) a) ii) sont déposées en deux exemplaires authentiques, en langues anglaise et française, l’un auprès du Secrétaire général du Conseil de l’Europe et l’autre auprès du Directeur général.
+- c) Les modifications visées à l’al. 1) a) iii) sont déposées en un seul exemplaire authentique, en langues anglaise et française, auprès du Directeur général.
 
-Constitution d’une Union particulière; Adoption d’une classification
-internationale
+###### Art. 3 Langues de la classification
 
-Les pays auxquels s’applique le présent arrangement sont constitués à l’état d’Union
-particulière et adoptent une classification commune, appelée «classification internationale des brevets» (dénommée ci-après «classification»), pour les brevets
-d’invention, les certificats d’auteur d’invention, les modèles d’utilité et les certificats
-d’utilité.
-Art. 2
+1) La classification est établie dans les langues anglaise et française, les deux textes faisant également foi.
 
-Définition de la classification
+2) Le Bureau international de l’Organisation (dénommé ci‑après «Bureau international») établit, en consultation avec les gouvernements intéressés, soit sur la base d’une traduction proposée par ces gouvernements, soit en ayant recours à tout autre moyen qui n’aurait aucune incidence financière sur le budget de l’Union particulière ou pour l’Organisation, des textes officiels de la classification dans les langues allemande, espagnole, japonaise, portugaise, russe et dans les autres langues que pourra désigner l’Assemblée visée à l’art. 7.
 
-1) a)
-
-La classification est constituée par:
-i) le texte qui a été établi conformément aux dispositions de la Convention
-européenne sur la classification internationale des brevets d’invention,
-du 19 décembre 195411 (dénommé ci-après «Convention européenne»),
-et qui est entré en vigueur et a été publié par le Secrétaire général du
-Conseil de l’Europe le 1er septembre 1968;
-ii) les modifications qui sont entrées en vigueur en vertu de l’art. 2.2) de la
-Convention européenne avant l’entrée en vigueur du présent arrangement;
-iii) les modifications apportées par la suite en vertu de l’art. 5 et qui entrent
-en vigueur conformément à l’art. 6.
-
-b)
-
-Le guide d’utilisation et les notes qui sont contenues dans le texte de la classification font partie intégrante de celle-ci.
-
-2) a)
-
-Le texte visé à l’al. 1) a) i) est contenu dans deux exemplaires authentiques,
-en langues anglaise et française, déposés, au moment où le présent arrangement est ouvert à la signature, l’un auprès du Secrétaire général du Conseil
-de l’Europe et l’autre auprès du Directeur général de l’Organisation Mondiale de la Propriété Intellectuelle (dénommés respectivement ci-après
-«Directeur général» et «Organisation») instituée par la Convention du
-14 juillet 196712.
-
-b)
-
-Les modifications visées à l’al. 1) a) ii) sont déposées en deux exemplaires
-authentiques, en langues anglaise et française, l’un auprès du Secrétaire
-général du Conseil de l’Europe et l’autre auprès du Directeur général.
-
-c)
-
-Les modifications visées à l’al. 1) a) iii) sont déposées en un seul exemplaire
-authentique, en langues anglaise et française, auprès du Directeur général.
-
-Art. 3
-
-Langues de la classification
-
-1) La classification est établie dans les langues anglaise et française, les deux textes
-faisant également foi.
-
-11
-12
-
-2
-
-[RO 1967 908, 1968 1403. RO 1975 1830]
-RS 0.230
-
-Classification internationale des brevets –
-Ar. de Strasbourg
-
-0.232.143.1
-
-2) Le Bureau international de l’Organisation (dénommé ci-après «Bureau international») établit, en consultation avec les gouvernements intéressés, soit sur la base
-d’une traduction proposée par ces gouvernements, soit en ayant recours à tout autre
-moyen qui n’aurait aucune incidence financière sur le budget de l’Union particulière
-ou pour l’Organisation, des textes officiels de la classification dans les langues allemande, espagnole, japonaise, portugaise, russe et dans les autres langues que pourra
-désigner l’Assemblée visée à l’art. 7.
-Art. 4
-
-Application de la classification
+###### Art. 4 Application de la classification
 
 1) La classification n’a qu’un caractère administratif.
-2) Chacun des pays de l’Union particulière a la faculté d’appliquer la classification
-à titre de système principal ou de système auxiliaire.
+
+2) Chacun des pays de l’Union particulière a la faculté d’appliquer la classification à titre de système principal ou de système auxiliaire.
+
 3) Les administrations compétentes des pays de l’Union particulière feront figurer
-i)
 
-dans les brevets, certificats d’auteur d’invention, modèles d’utilité et certificats d’utilité qu’elles délivrent, ainsi que dans les demandes de tels titres,
-qu’elles les publient ou les mettent seulement à la disposition du public pour
-inspection,
+- i) dans les brevets, certificats d’auteur d’invention, modèles d’utilité et certificats d’utilité qu’elles délivrent, ainsi que dans les demandes de tels titres, qu’elles les publient ou les mettent seulement à la disposition du public pour inspection,
+- ii) dans les communications par lesquelles des périodiques officiels font connaître la publication ou la mise à la disposition du public des documents mentionnés au sous‑alinéa i),
 
-ii)
+les symboles complets de la classification donnés à l’invention qui est l’objet du document mentionné au sous‑alinéa i).
 
-dans les communications par lesquelles des périodiques officiels font connaître la publication ou la mise à la disposition du public des documents
-mentionnés au sous-alinéa i),
+4) Au moment de la signature du présent arrangement ou du dépôt de l’instrument de ratification ou d’adhésion:
 
-les symboles complets de la classification donnés à l’invention qui est l’objet du
-document mentionné au sous-alinéa i).
-4) Au moment de la signature du présent arrangement ou du dépôt de l’instrument
-de ratification ou d’adhésion:
-i)
+- i) tout pays peut déclarer qu’il se réserve de ne pas faire figurer les symboles relatifs aux groupes ou sous‑groupes de la classification dans les demandes visées à l’al. 3) qui sont seulement mises à la disposition du public pour inspection et dans les communications y relatives;
+- ii) tout pays qui ne procède pas à l’examen de la nouveauté des inventions, qu’il soit immédiat ou différé, et dont la procédure de délivrance des brevets ou des autres titres de protection ne prévoit pas une recherche sur l’état de la technique peut déclarer qu’il se réserve de ne pas faire figurer les symboles relatifs aux groupes et sous‑groupes de la classification dans les documents et les communications visés à l’al. 3). Si ces conditions n’existent que pour certaines catégories de titres de protection ou certains domaines de la technique, le pays en cause ne peut faire usage de la réserve que dans cette mesure.
 
-tout pays peut déclarer qu’il se réserve de ne pas faire figurer les symboles
-relatifs aux groupes ou sous-groupes de la classification dans les demandes
-visées à l’al. 3) qui sont seulement mises à la disposition du public pour inspection et dans les communications y relatives;
+5) Les symboles de la classification, précédés de la mention «classification internationale des brevets» ou d’une abréviation arrêtée par le Comité d’experts visé à l’art. 5, seront imprimés, en caractère gras ou d’une autre façon bien visible, en tête de chaque document visé à l’al. 3) i) dans lequel ils doivent figurer.
 
-ii)
+6) Si un pays de l’Union particulière confie la délivrance des brevets à une administration intergouvernementale, il prend toutes mesures en son pouvoir pour que cette administration applique la classification conformément au présent article.
 
-tout pays qui ne procède pas à l’examen de la nouveauté des inventions,
-qu’il soit immédiat ou différé, et dont la procédure de délivrance des brevets
-ou des autres titres de protection ne prévoit pas une recherche sur l’état de la
-technique peut déclarer qu’il se réserve de ne pas faire figurer les symboles
-relatifs aux groupes et sous-groupes de la classification dans les documents
-et les communications visés à l’al. 3). Si ces conditions n’existent que pour
-certaines catégories de titres de protection ou certains domaines de la technique, le pays en cause ne peut faire usage de la réserve que dans cette mesure.
-
-5) Les symboles de la classification, précédés de la mention «classification internationale des brevets» ou d’une abréviation arrêtée par le Comité d’experts visé à
-l’art. 5, seront imprimés, en caractère gras ou d’une autre façon bien visible, en tête
-de chaque document visé à l’al. 3) i) dans lequel ils doivent figurer.
-
-3
-
-0.232.143.1
-
-Propriété industrielle
-
-6) Si un pays de l’Union particulière confie la délivrance des brevets à une administration intergouvernementale, il prend toutes mesures en son pouvoir pour que
-cette administration applique la classification conformément au présent article.
-Art. 5
-
-Comité d’experts
+###### Art. 5 Comité d’experts
 
 1) Il est institué un Comité d’experts dans lequel chacun des pays de l’Union particulière est représenté.
-2) a)
 
-Le Directeur général invite les organisations intergouvernementales spécialisées dans le domaine des brevets et dont un au moins des pays membres est
-partie au présent arrangement à se faire représenter par des observateurs aux
-réunions du Comité d’experts.
-
-b)
-
-Le Directeur général peut, et, à la demande du Comité d’experts, doit inviter
-des représentants d’autres organisations intergouvernementales et internationales non gouvernementales à prendre part aux discussions qui les intéressent.
+- 2) a) Le Directeur général invite les organisations intergouvernementales spécialisées dans le domaine des brevets et dont un au moins des pays membres est partie au présent arrangement à se faire représenter par des observateurs aux réunions du Comité d’experts.
+- b) Le Directeur général peut, et, à la demande du Comité d’experts, doit inviter des représentants d’autres organisations intergouvernementales et internationales non gouvernementales à prendre part aux discussions qui les intéressent.
 
 3) Le Comité d’experts:
-i)
 
-modifie la classification;
+- i) modifie la classification;
+- ii) adresse aux pays de l’Union particulière des recommandations tendant à faciliter l’utilisation de la classification et à en promouvoir l’application uniforme;
+- iii) prête son concours en vue de promouvoir la coopération internationale dans la reclassification de la documentation servant à l’examen des inventions, en prenant notamment en considération les besoins des pays en voie de développement,
+- iv) prend toutes autres mesures, qui sans avoir d’incidences financières sur le budget de l’Union particulière ou pour l’Organisation, sont de nature à faciliter l’application de la classification par les pays en voie de développement,
+- v) est habilité à instituer des sous‑comités et des groupes de travail.
 
-ii)
+4) Le Comité d’experts adopte son règlement intérieur. Ce dernier donne aux organisations intergouvernementales mentionnées à l’al. 2) a) qui peuvent apporter une contribution substantielle au développement de la classification la possibilité de prendre part aux réunions des sous‑comités et groupes de travail du Comité d’experts.
 
-adresse aux pays de l’Union particulière des recommandations tendant à
-faciliter l’utilisation de la classification et à en promouvoir l’application uniforme;
+5) Les propositions de modifications de la classification peuvent être faites par l’administration compétente de tout pays de l’Union particulière, le Bureau international, les organisations intergouvernementales représentées au Comité d’experts en vertu de l’al. 2) a) et toutes autres organisations spécialement invitées par le Comité d’experts à formuler de telles propositions. Les propositions sont communiquées au Bureau international, qui les soumet aux membres du Comité d’experts et aux observateurs au plus tard deux mois avant la session du Comité d’experts au cours de laquelle elles seront examinées.
 
-iii) prête son concours en vue de promouvoir la coopération internationale dans
-la reclassification de la documentation servant à l’examen des inventions, en
-prenant notamment en considération les besoins des pays en voie de développement,
-iv) prend toutes autres mesures, qui sans avoir d’incidences financières sur le
-budget de l’Union particulière ou pour l’Organisation, sont de nature à faciliter l’application de la classification par les pays en voie de développement,
-v)
+- 6) a) Chaque pays membre du Comité d’experts dispose d’une voix.
+- b) Le Comité d’experts prend ses décisions à la majorité simple des pays représentés et votants.
+- c) Toute décision qu’un cinquième des pays représentés et votants considèrent comme impliquant une transformation de la structure fondamentale de la classification ou comme entraînant un important travail de reclassification doit être prise à la majorité des trois quarts des pays représentés et votants.
+- d) L’abstention n’est pas considérée comme un vote.
 
-est habilité à instituer des sous-comités et des groupes de travail.
+###### Art. 6 Notification, entrée en vigueur et publication des modifications et des autres décisions
 
-4) Le Comité d’experts adopte son règlement intérieur. Ce dernier donne aux organisations intergouvernementales mentionnées à l’al. 2) a) qui peuvent apporter une
-contribution substantielle au développement de la classification la possibilité de
-prendre part aux réunions des sous-comités et groupes de travail du Comité
-d’experts.
-5) Les propositions de modifications de la classification peuvent être faites par
-l’administration compétente de tout pays de l’Union particulière, le Bureau international, les organisations intergouvernementales représentées au Comité d’experts
-en vertu de l’al. 2) a) et toutes autres organisations spécialement invitées par le
-Comité d’experts à formuler de telles propositions. Les propositions sont communiquées au Bureau international, qui les soumet aux membres du Comité d’experts et
-aux observateurs au plus tard deux mois avant la session du Comité d’experts au
-cours de laquelle elles seront examinées.
+1) Toutes les décisions du Comité d’experts relatives à des modifications apportées à la classification, de même que les recommandations du Comité d’experts, sont notifiées par le Bureau international aux administrations compétentes des pays de l’Union particulière. Les modifications entrent en vigueur six mois après la date de l’envoi des notifications.
 
-4
+2) Le Bureau international incorpore dans la classification les modifications entrées en vigueur. Les modifications font l’objet d’avis publiés dans les périodiques désignés par l’Assemblée visée à l’art. 7.
 
-Classification internationale des brevets –
-Ar. de Strasbourg
+###### Art. 7 Assemblée de l’Union particulière
 
-6) a)
-
-0.232.143.1
-
-Chaque pays membre du Comité d’experts dispose d’une voix.
-
-b)
-
-Le Comité d’experts prend ses décisions à la majorité simple des pays représentés et votants.
-
-c)
-
-Toute décision qu’un cinquième des pays représentés et votants considèrent
-comme impliquant une transformation de la structure fondamentale de la
-classification ou comme entraînant un important travail de reclassification
-doit être prise à la majorité des trois quarts des pays représentés et votants.
-
-d)
-
-L’abstention n’est pas considérée comme un vote.
-
-Art. 6
-
-Notification, entrée en vigueur et publication des modifications et
-des autres décisions
-
-1) Toutes les décisions du Comité d’experts relatives à des modifications apportées
-à la classification, de même que les recommandations du Comité d’experts, sont
-notifiées par le Bureau international aux administrations compétentes des pays de
-l’Union particulière. Les modifications entrent en vigueur six mois après la date de
-l’envoi des notifications.
-2) Le Bureau international incorpore dans la classification les modifications entrées
-en vigueur. Les modifications font l’objet d’avis publiés dans les périodiques désignés par l’Assemblée visée à l’art. 7.
-Art. 7
-
-Assemblée de l’Union particulière
-
-1) a)
-
-L’Union particulière a une Assemblée composée des pays de l’Union particulière.
-
-b)
-
-Le gouvernement de chaque pays de l’Union particulière est représenté par
-un délégué, qui peut être assisté de suppléants, de conseillers et d’experts.
-
-c)
-
-Toute organisation intergouvernementale visée à l’art. 5.2) a) peut se faire
-représenter par un observateur aux réunions de l’Assemblée et, si cette dernière en décide ainsi, à celles des comités et groupes de travail institués par
-l’Assemblée.
-
-d)
-
-Les dépenses de chaque délégation sont supportées par le gouvernement qui
-l’a désignée.
-
-2) a)
-
-Sous réserve des dispositions de l’art. 5, l’Assemblée:
-i) traite de toutes les questions concernant le maintien et le développement de l’Union particulière et l’application du présent arrangement,
-ii) donne au Bureau international des directives concernant la préparation
-des conférences de révision;
-iii) examine et approuve les rapports et les activités du Directeur général
-relatifs à l’Union particulière et lui donne toutes directives utiles concernant les questions de la compétence de l’Union particulière,
-
-5
-
-0.232.143.1
-
-Propriété industrielle
-
-iv) arrête le programme, adopte le budget biennal13 de l’Union particulière
-et approuve ses comptes de clôture,
-v) adopte le règlement financier de l’Union particulière;
-vi) décide de l’établissement des textes officiels de la classification en
-d’autres langues que l’anglais, le français et celle énumérées à
-l’art. 3.2);
-vii) crée les comités et groupes de travail qu’elle juge utiles à la réalisation
-des objectifs de l’Union particulière;
-viii) décide, sous réserve de l’al. 1) c), quels sont les pays non membres de
-l’Union particulière et quelles sont les organisations intergouvernementales et internationales non gouvernementales qui peuvent être
-admis comme observateurs à ses réunions et à celles des comités et
-groupes de travail créés par elle;
-ix) entreprend toute autre action appropriée en vue d’atteindre les objectifs
-de l’Union particulière;
-x) s’acquitte de toutes autres tâches qu’implique le présent arrangement.
-b)
-
-3) a)
-
-Sur les questions qui intéressent également d’autres Unions administrées par
-l’Organisation, l’Assemblée statue, connaissance prise de l’avis du Comité
-de coordination de l’Organisation.
-Chaque pays membre de l’Assemblée dispose d’une voix.
-
-b)
-
-La moitié des pays membres de l’Assemblée constitue le quorum.
-
-c)
-
-Si ce quorum n’est pas atteint, l’Assemblée peut prendre des décisions; toutefois, les décisions de l’Assemblée, à l’exception de celles qui concernent
-sa procédure, ne deviennent exécutoires que lorsque les conditions énoncées
-ci-après sont remplies. Le Bureau international communique lesdites décisions aux pays membres de l’Assemblée qui n’étaient pas représentés, en les
-invitant à exprimer par écrit, dans un délai de trois mois à compter de la date
-de cette communication, leur vote ou leur abstention. Si, à l’expiration de ce
-délai, le nombre des pays ayant ainsi exprimé leur vote ou leur abstention est
-au moins égal au nombre de pays qui faisait défaut pour que le quorum fût
-atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu
-qu’en même temps la majorité nécessaire reste acquise.
-
-d)
-
-Sous réserve des dispositions de l’art. 11.2), les décisions de l’Assemblée
-sont prises à la majorité des deux tiers des votes exprimés.
-
-e)
-
-L’abstention n’est pas considérée comme un vote.
-
-f)
-
-Un délégué ne peut représenter qu’un seul pays et ne peut voter qu’au nom
-de celui-ci.
-
-4) a)
-
-L’Assemblée se réunit une fois tous les deux ans14) en session ordinaire, sur
-convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et au même lieu que l’Assemblée générale de l’Organisation.
-
-13
-
-6
-
-Nouvelle teneur selon les amendements du 2 oct. 1979, en vigueur pour la Suisse depuis
-le 25 fév. 1982 (RO 1983 1093).
-
-Classification internationale des brevets –
-Ar. de Strasbourg
-
-0.232.143.1
-
-b)
-
-L’Assemblée se réunit en session extraordinaire, sur convocation adressée
-par le Directeur général, à la demande d’un quart des pays membres de
-l’Assemblée.
-
-c)
-
-L’ordre du jour de chaque session est préparé par le Directeur général.
+- 1) a) L’Union particulière a une Assemblée composée des pays de l’Union particulière.
+- b) Le gouvernement de chaque pays de l’Union particulière est représenté par un délégué, qui peut être assisté de suppléants, de conseillers et d’experts.
+- c) Toute organisation intergouvernementale visée à l’art. 5.2) a) peut se faire représenter par un observateur aux réunions de l’Assemblée et, si cette dernière en décide ainsi, à celles des comités et groupes de travail institués par l’Assemblée.
+- d) Les dépenses de chaque délégation sont supportées par le gouvernement qui l’a désignée.
+- 2) a)
+  Sous réserve des dispositions de l’art. 5, l’Assemblée:
+  - i) traite de toutes les questions concernant le maintien et le développement de l’Union particulière et l’application du présent arrangement,
+  - ii) donne au Bureau international des directives concernant la préparation des conférences de révision;
+  - iii) examine et approuve les rapports et les activités du Directeur général relatifs à l’Union particulière et lui donne toutes directives utiles concernant les questions de la compétence de l’Union particulière,
+  - iv) arrête le programme, adopte le budget biennal[^13] de l’Union particulière et approuve ses comptes de clôture,
+  - v) adopte le règlement financier de l’Union particulière;
+  - vi) décide de l’établissement des textes officiels de la classification en d’autres langues que l’anglais, le français et celle énumérées à l’art. 3.2);
+  - vii) crée les comités et groupes de travail qu’elle juge utiles à la réalisation des objectifs de l’Union particulière;
+  - viii) décide, sous réserve de l’al. 1) c), quels sont les pays non membres de l’Union particulière et quelles sont les organisations intergouvernementales et internationales non gouvernementales qui peuvent être admis comme observateurs à ses réunions et à celles des comités et groupes de travail créés par elle;
+  - ix) entreprend toute autre action appropriée en vue d’atteindre les objectifs de l’Union particulière;
+  - x) s’acquitte de toutes autres tâches qu’implique le présent arrangement.
+- b) Sur les questions qui intéressent également d’autres Unions administrées par l’Organisation, l’Assemblée statue, connaissance prise de l’avis du Comité de coordination de l’Organisation.
+- 3) a) Chaque pays membre de l’Assemblée dispose d’une voix.
+- b) La moitié des pays membres de l’Assemblée constitue le quorum.
+- c) Si ce quorum n’est pas atteint, l’Assemblée peut prendre des décisions; toutefois, les décisions de l’Assemblée, à l’exception de celles qui concernent sa procédure, ne deviennent exécutoires que lorsque les conditions énoncées ci‑après sont remplies. Le Bureau international communique lesdites décisions aux pays membres de l’Assemblée qui n’étaient pas représentés, en les invitant à exprimer par écrit, dans un délai de trois mois à compter de la date de cette communication, leur vote ou leur abstention. Si, à l’expiration de ce délai, le nombre des pays ayant ainsi exprimé leur vote ou leur abstention est au moins égal au nombre de pays qui faisait défaut pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
+- d) Sous réserve des dispositions de l’art. 11.2), les décisions de l’Assemblée sont prises à la majorité des deux tiers des votes exprimés.
+- e) L’abstention n’est pas considérée comme un vote.
+- f) Un délégué ne peut représenter qu’un seul pays et ne peut voter qu’au nom de celui‑ci.
+- 4) a) L’Assemblée se réunit une fois tous les deux ans[^14]) en session ordinaire, sur convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et au même lieu que l’Assemblée générale de l’Organisation.
+- b) L’Assemblée se réunit en session extraordinaire, sur convocation adressée par le Directeur général, à la demande d’un quart des pays membres de l’Assemblée.
+- c) L’ordre du jour de chaque session est préparé par le Directeur général.
 
 5) L’Assemblée adopte son règlement intérieur.
-Art. 8
 
-Bureau international
+###### Art. 8 Bureau international
 
-1) a)
+- 1) a) Les tâches administratives incombant à l’Union particulière sont assurées par le Bureau international.
+- b) En particulier, le Bureau international prépare les réunions et assure le secrétariat de l’Assemblée, du Comité d’experts et de tout autre comité ou groupe de travail que l’Assemblée ou le Comité d’experts peuvent créer.
+- c) Le Directeur général est le plus haut fonctionnaire de l’Union particulière et la représente.
 
-Les tâches administratives incombant à l’Union particulière sont assurées
-par le Bureau international.
+2) Le Directeur général et tout membre du personnel désigné par lui prennent part, sans droit de vote, à toutes les réunions de l’Assemblée, du Comité d’experts et de tout autre comité ou groupe de travail que l’Assemblée ou le Comité d’experts peuvent créer. Le Directeur général ou un membre du personnel désigné par lui est d’office secrétaire de ces organes.
 
-b)
+- 3) a) Le Bureau international prépare les conférences de révision selon les directives de l’Assemblée.
+- b) Le Bureau international peut consulter des organisations intergouvernementales et internationales non gouvernementales sur la préparation des conférences de révision.
+- c) Le Directeur général et les personnes désignées par lui prennent part, sans droit de vote, aux délibérations des conférences de révision.
 
-En particulier, le Bureau international prépare les réunions et assure le
-secrétariat de l’Assemblée, du Comité d’experts et de tout autre comité ou
-groupe de travail que l’Assemblée ou le Comité d’experts peuvent créer.
+4) Le Bureau international exécute toutes autres tâches qui lui sont attribuées.
 
-c)
+###### Art. 9 Finances
 
-Le Directeur général est le plus haut fonctionnaire de l’Union particulière et
-la représente.
+- 1) a) L’Union particulière a un budget.
+- b) Le budget de l’Union particulière comprend les recettes et les dépenses propres à l’Union particulière, sa contribution au budget des dépenses communes aux Unions, ainsi que, le cas échéant, la somme mise à la disposition du budget de la Conférence de l’Organisation.
+- c) Sont considérées comme dépenses communes aux Unions les dépenses qui ne sont pas attribuées exclusivement à l’Union particulière mais également à une ou plusieurs autres Unions administrées par l’Organisation. La part de l’Union particulière dans ces dépenses communes est proportionnelle à l’intérêt que ces dépenses présentent pour elle.
 
-2) Le Directeur général et tout membre du personnel désigné par lui prennent part,
-sans droit de vote, à toutes les réunions de l’Assemblée, du Comité d’experts et de
-tout autre comité ou groupe de travail que l’Assemblée ou le Comité d’experts peuvent créer. Le Directeur général ou un membre du personnel désigné par lui est
-d’office secrétaire de ces organes.
-3) a)
-
-Le Bureau international prépare les conférences de révision selon les directives de l’Assemblée.
-
-b)
-
-Le Bureau international peut consulter des organisations intergouvernementales et internationales non gouvernementales sur la préparation des conférences de révision.
-
-c)
-
-Le Directeur général et les personnes désignées par lui prennent part, sans
-droit de vote, aux délibérations des conférences de révision.
-
-4) Le Bureau international exécute toutes autres tâches qui lui sont attribuées.
-Art. 9
-1) a)
-
-14
-
-Finances
-L’Union particulière a un budget.
-
-b)
-
-Le budget de l’Union particulière comprend les recettes et les dépenses propres à l’Union particulière, sa contribution au budget des dépenses communes aux Unions, ainsi que, le cas échéant, la somme mise à la disposition du
-budget de la Conférence de l’Organisation.
-
-c)
-
-Sont considérées comme dépenses communes aux Unions les dépenses qui
-ne sont pas attribuées exclusivement à l’Union particulière mais également à
-une ou plusieurs autres Unions administrées par l’Organisation. La part de
-
-Nouvelle teneur selon les amendements du 2 oct. 1979, en vigueur pour la Suisse depuis
-le 25 fév. 1982 (RO 1983 1093).
-
-7
-
-0.232.143.1
-
-Propriété industrielle
-
-l’Union particulière dans ces dépenses communes est proportionnelle à
-l’intérêt que ces dépenses présentent pour elle.
 2) Le budget de l’Union particulière est arrêté compte tenu des exigences de coordination avec les budgets des autres Unions administrées par l’Organisation.
+
 3) Le budget de l’Union particulière est financé par les ressources suivantes:
-i)
 
-les contributions des pays de l’Union particulière;
+- i) les contributions des pays de l’Union particulière;
+- ii) les taxes et sommes dues pour les services rendus par le Bureau international au titre de l’Union particulière;
+- iii) le produit de la vente des publications du Bureau international concernant l’Union particulière et les droits afférents à ces publications,
+- iv) les dons, legs et subventions;
+- v) les loyers, intérêts et autres revenus divers.
+- 4) a) Pour déterminer sa part contributive au sens de l’al. 3) i), chaque pays de l’Union particulière appartient à la classe dans laquelle il est rangé pour ce qui concerne l’Union de Paris pour la protection de la propriété industrielle, et paie sa contribution annuelle sur la base du nombre d’unités déterminé pour cette classe dans cette Union.
+- b) La contribution annuelle de chaque pays de l’Union particulière consiste en un montant dont le rapport à la somme totale des contributions annuelles au budget de l’Union particulière de tous les pays est le même que le rapport entre le nombre des unités de la classe dans laquelle il est rangé et le nombre des unités de l’ensemble des pays.
+- c) Les contributions sont dues au premier janvier de chaque année.
+- d) Un pays en retard dans le paiement de ses contributions ne peut exercer son droit de vote dans aucun des organes de l’Union particulière si le montant de son arriéré est égal ou supérieur à celui des contributions dont il est redevable pour les deux années complètes écoulées. Cependant, un tel pays peut être autorisé à conserver l’exercice de son droit de vote au sein dudit organe aussi longtemps que ce dernier estime que le retard résulte de circonstances exceptionnelles et inévitables.
+- e) Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
 
-ii)
+5) Le montant des taxes et sommes dues pour les services rendus par le Bureau international au titre de l’Union particulière est fixé par le Directeur général, qui fait rapport à l’Assemblée.
 
-les taxes et sommes dues pour les services rendus par le Bureau international
-au titre de l’Union particulière;
-
-iii) le produit de la vente des publications du Bureau international concernant
-l’Union particulière et les droits afférents à ces publications,
-iv) les dons, legs et subventions;
-v)
-
-les loyers, intérêts et autres revenus divers.
-
-4) a)
-
-Pour déterminer sa part contributive au sens de l’al. 3) i), chaque pays de
-l’Union particulière appartient à la classe dans laquelle il est rangé pour ce
-qui concerne l’Union de Paris pour la protection de la propriété industrielle,
-et paie sa contribution annuelle sur la base du nombre d’unités déterminé
-pour cette classe dans cette Union.
-
-b)
-
-La contribution annuelle de chaque pays de l’Union particulière consiste en
-un montant dont le rapport à la somme totale des contributions annuelles au
-budget de l’Union particulière de tous les pays est le même que le rapport
-entre le nombre des unités de la classe dans laquelle il est rangé et le nombre
-des unités de l’ensemble des pays.
-
-c)
-
-Les contributions sont dues au premier janvier de chaque année.
-
-d)
-
-Un pays en retard dans le paiement de ses contributions ne peut exercer son
-droit de vote dans aucun des organes de l’Union particulière si le montant de
-son arriéré est égal ou supérieur à celui des contributions dont il est redevable pour les deux années complètes écoulées. Cependant, un tel pays peut
-être autorisé à conserver l’exercice de son droit de vote au sein dudit organe
-aussi longtemps que ce dernier estime que le retard résulte de circonstances
-exceptionnelles et inévitables.
-
-e)
-
-Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
-
-5) Le montant des taxes et sommes dues pour les services rendus par le Bureau
-international au titre de l’Union particulière est fixé par le Directeur général, qui fait
-rapport à l’Assemblée.
-6) a)
-
-8
-
-L’Union particulière possède un fonds de roulement constitué par un versement unique effectué par chaque pays de l’Union particulière. Si le fonds
-devient insuffisant, l’Assemblée décide de son augmentation.
-
-Classification internationale des brevets –
-Ar. de Strasbourg
-
-0.232.143.1
-
-b)
-
-Le montant du versement initial de chaque pays au fonds précité ou de sa
-participation à l’augmentation de celui-ci est proportionnel à la contribution
-de ce pays pour l’année au cours de laquelle le fonds est constitué ou
-l’augmentation décidée.
-
-c)
-
-La proportion et les modalités de versement sont arrêtées par l’Assemblée,
-sur proposition du Directeur général et après avis du Comité de coordination
-de l’Organisation.
-
-7) a)
-
-L’accord de siège conclu avec le pays sur le territoire duquel l’Organisation
-a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
-entre le pays en cause et l’Organisation.
-
-b)
-
-Le pays visé au sous-alinéa a) et l’Organisation ont chacun le droit de
-dénoncer l’engagement d’accorder des avances, moyennant notification par
-écrit. La dénonciation prend effet trois ans après la fin de l’année au cours de
-laquelle elle a été notifiée.
+- 6) a) L’Union particulière possède un fonds de roulement constitué par un versement unique effectué par chaque pays de l’Union particulière. Si le fonds devient insuffisant, l’Assemblée décide de son augmentation.
+- b) Le montant du versement initial de chaque pays au fonds précité ou de sa participation à l’augmentation de celui‑ci est proportionnel à la contribution de ce pays pour l’année au cours de laquelle le fonds est constitué ou l’augmentation décidée.
+- c) La proportion et les modalités de versement sont arrêtées par l’Assemblée, sur proposition du Directeur général et après avis du Comité de coordination de l’Organisation.
+- 7) a) L’accord de siège conclu avec le pays sur le territoire duquel l’Organisation a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés entre le pays en cause et l’Organisation.
+- b) Le pays visé au sous‑alinéa a) et l’Organisation ont chacun le droit de dénoncer l’engagement d’accorder des avances, moyennant notification par écrit. La dénonciation prend effet trois ans après la fin de l’année au cours de laquelle elle a été notifiée.
 
 8) La vérification des comptes est assurée, selon les modalités prévues par le règlement financier, par un ou plusieurs pays de l’Union particulière ou par des contrôleurs extérieurs, qui sont, avec leur consentement, désignés par l’Assemblée.
-Art. 10
 
-Révision de l’arrangement
+###### Art. 10 Révision de l’arrangement
 
 1) Le présent arrangement peut être révisé périodiquement par des conférences spéciales des pays de l’Union particulière.
+
 2) La convocation des conférences de révision est décidée par l’Assemblée.
-3) Les art. 7, 8, 9 et 11 peuvent être modifiés soit par des conférences de révision,
-soit d’après les dispositions de l’art. 11.
-Art. 11
 
-Modification de certaines dispositions de l’arrangement
+3) Les art. 7, 8, 9 et 11 peuvent être modifiés soit par des conférences de révision, soit d’après les dispositions de l’art. 11.
 
-1) Des propositions de modifications des art. 7, 8, 9 et du présent article peuvent
-être présentées par tout pays de l’Union particulière ou par le Directeur général. Ces
-propositions sont communiquées par ce dernier aux pays de l’Union particulière six
-mois au moins avant d’être soumises à l’examen de l’Assemblée.
-2) Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
-L’adoption requiert les trois quarts des votes exprimés; toutefois, toute modification
-de l’article 7 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
-3) a)
+###### Art. 11 Modification de certaines dispositions de l’arrangement
 
-Toute modification des articles visés à l’al. 1) entre en vigueur un mois après
-la réception par le Directeur général des notifications écrites d’acceptation,
-effectuées en conformité de leurs règles constitutionnelles respectives, de la
-part des trois quarts des pays qui étaient membres de l’Union particulière au
-moment où la modification a été adoptée.
+1) Des propositions de modifications des art. 7, 8, 9 et du présent article peuvent être présentées par tout pays de l’Union particulière ou par le Directeur général. Ces propositions sont communiquées par ce dernier aux pays de l’Union particulière six mois au moins avant d’être soumises à l’examen de l’Assemblée.
 
-9
+2) Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée. L’adoption requiert les trois quarts des votes exprimés; toutefois, toute modification de l’article 7 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
 
-0.232.143.1
+- 3) a) Toute modification des articles visés à l’al. 1) entre en vigueur un mois après la réception par le Directeur général des notifications écrites d’acceptation, effectuées en conformité de leurs règles constitutionnelles respectives, de la part des trois quarts des pays qui étaient membres de l’Union particulière au moment où la modification a été adoptée.
+- b) Toute modification desdits articles ainsi acceptée lie tous les pays qui sont membres de l’Union particulière au moment où la modification entre en vigueur; toutefois, toute modification qui augmente les obligations financières des pays de l’Union particulière ne lie que ceux qui ont notifié leur acceptation de ladite modification.
+- c) Toute modification acceptée conformément au sous‑alinéa a) lie tous les pays qui deviennent membres de l’Union particulière après la date à laquelle la modification est entrée en vigueur conformément au sous-alinéa a).
 
-Propriété industrielle
+###### Art. 12 Modalités selon lesquelles les pays peuvent devenir parties<br>à l’arrangement
 
-b)
+1) Tout pays partie à la Convention de Paris pour la protection de la propriété industrielle peut devenir partie au présent arrangement par:
 
-Toute modification desdits articles ainsi acceptée lie tous les pays qui sont
-membres de l’Union particulière au moment où la modification entre en
-vigueur; toutefois, toute modification qui augmente les obligations financières des pays de l’Union particulière ne lie que ceux qui ont notifié leur
-acceptation de ladite modification.
+- i) sa signature suivie du dépôt d’un instrument de ratification, ou
+- ii) le dépôt d’un instrument d’adhésion.
 
-c)
+2) Les instruments de ratification ou d’adhésion sont déposés auprès du Directeur général.
 
-Toute modification acceptée conformément au sous-alinéa a) lie tous les
-pays qui deviennent membres de l’Union particulière après la date à laquelle
-la modification est entrée en vigueur conformément au sous-alinéa a).
+3) Les dispositions de l’art. 24 de l’Acte de Stockholm de la Convention de Paris pour la protection de la propriété industrielle s’appliquent au présent arrangement.
 
-Art. 12
+4) L’al. 3) ne saurait en aucun cas être interprété comme impliquant la reconnaissance ou l’acceptation tacite par l’un quelconque des pays de l’Union particulière de la situation de fait de tout territoire auquel le présent arrangement est rendu applicable par un autre pays en vertu dudit alinéa.
 
-Modalités selon lesquelles les pays peuvent devenir parties
-à l’arrangement
+###### Art. 13 Entrée en vigueur de l’arrangement
 
-1) Tout pays partie à la Convention de Paris pour la protection de la propriété
-industrielle peut devenir partie au présent arrangement par:
-i)
+- 1) a) Le présent arrangement entre en vigueur une année après le dépôt des instruments de ratification ou d’adhésion
+  - i) des deux tiers des pays qui, à la date d’ouverture du présent arrangement à la signature, sont parties à la Convention européenne, et
+  - ii) de trois pays parties à la Convention de Paris pour la protection de la propriété industrielle mais non parties à la Convention européenne, l’un au moins devant être un pays où, d’après les plus récentes statistiques annuelles publiées par le Bureau international au moment du dépôt de son instrument de ratification ou d’adhésion, plus de 40 000 demandes de brevets ou de certificats d’auteur d’invention ont été déposées.
+- b) A l’égard de tous pays autre que ceux pour lesquels l’arrangement est entré en vigueur selon le sous‑alinéa a), le présent arrangement entre en vigueur une année après la date à laquelle la ratification ou l’adhésion de ce pays a été notifiée par le Directeur général, à moins qu’une date postérieure n’ait été indiquée dans l’instrument de ratification ou d’adhésion. Dans ce dernier cas, le présent arrangement entre en vigueur, à l’égard de ce pays, à la date ainsi indiquée.
+- c) Les pays parties à la Convention européenne qui ratifient le présent arrangement ou qui y adhèrent sont tenus de dénoncer cette Convention au plus tard avec effet à partir du jour où le présent arrangement entrera en vigueur à leur égard.
 
-sa signature suivie du dépôt d’un instrument de ratification, ou
+2) La ratification ou l’adhésion emporte de plein droit accession à toutes les clauses et admission à tous les avantages stipulés par le présent arrangement.
 
-ii)
-
-le dépôt d’un instrument d’adhésion.
-
-2) Les instruments de ratification ou d’adhésion sont déposés auprès du Directeur
-général.
-3) Les dispositions de l’art. 24 de l’Acte de Stockholm de la Convention de Paris
-pour la protection de la propriété industrielle s’appliquent au présent arrangement.
-4) L’al. 3) ne saurait en aucun cas être interprété comme impliquant la reconnaissance ou l’acceptation tacite par l’un quelconque des pays de l’Union particulière de la situation de fait de tout territoire auquel le présent arrangement est rendu
-applicable par un autre pays en vertu dudit alinéa.
-Art. 13
-
-Entrée en vigueur de l’arrangement
-
-1) a)
-
-Le présent arrangement entre en vigueur une année après le dépôt des instruments de ratification ou d’adhésion
-i) des deux tiers des pays qui, à la date d’ouverture du présent arrangement à la signature, sont parties à la Convention européenne, et
-ii) de trois pays parties à la Convention de Paris pour la protection de la
-propriété industrielle mais non parties à la Convention européenne, l’un
-au moins devant être un pays où, d’après les plus récentes statistiques
-annuelles publiées par le Bureau international au moment du dépôt de
-son instrument de ratification ou d’adhésion, plus de 40 000 demandes
-de brevets ou de certificats d’auteur d’invention ont été déposées.
-
-b)
-
-A l’égard de tous pays autre que ceux pour lesquels l’arrangement est entré
-en vigueur selon le sous-alinéa a), le présent arrangement entre en vigueur
-une année après la date à laquelle la ratification ou l’adhésion de ce pays a
-été notifiée par le Directeur général, à moins qu’une date postérieure n’ait
-été indiquée dans l’instrument de ratification ou d’adhésion. Dans ce dernier
-cas, le présent arrangement entre en vigueur, à l’égard de ce pays, à la date
-ainsi indiquée.
-
-10
-
-Classification internationale des brevets –
-Ar. de Strasbourg
-
-c)
-
-0.232.143.1
-
-Les pays parties à la Convention européenne qui ratifient le présent arrangement ou qui y adhèrent sont tenus de dénoncer cette Convention au plus
-tard avec effet à partir du jour où le présent arrangement entrera en vigueur à
-leur égard.
-
-2) La ratification ou l’adhésion emporte de plein droit accession à toutes les clauses
-et admission à tous les avantages stipulés par le présent arrangement.
-Art. 14
-
-Durée de l’arrangement
+###### Art. 14 Durée de l’arrangement
 
 Le présent arrangement a la même durée que la Convention de Paris pour la protection de la propriété industrielle.
-Art. 15
 
-Dénonciation
+###### Art. 15 Dénonciation
 
 1) Tout pays de l’Union particulière peut dénoncer le présent arrangement par notification adressée au Directeur général.
-2) La dénonciation prend effet un an après le jour où le Directeur général a reçu la
-notification.
-3) La faculté de dénonciation prévue par le présent article ne peut être exercée par
-un pays avant l’expiration d’un délai de cinq ans à compter de la date à laquelle il est
-devenu membre de l’Union particulière.
-Art. 16
 
-Signature, langues, notifications, fonctions de dépositaire
+2) La dénonciation prend effet un an après le jour où le Directeur général a reçu la notification.
 
-1) a)
+3) La faculté de dénonciation prévue par le présent article ne peut être exercée par un pays avant l’expiration d’un délai de cinq ans à compter de la date à laquelle il est devenu membre de l’Union particulière.
 
-Le présent arrangement est signé en un seul exemplaire original, en langues
-anglaise et française, les deux textes faisant également foi.
+###### Art. 16 Signature, langues, notifications, fonctions de dépositaire
 
-b)
+- 1) a) Le présent arrangement est signé en un seul exemplaire original, en langues anglaise et française, les deux textes faisant également foi.
+- b) Le présent arrangement reste ouvert à la signature à Strasbourg jusqu’au 30 septembre 1971.
+- c) L’exemplaire original du présent arrangement, lorsqu’il n’est plus ouvert à la signature, est déposé auprès du Directeur général.
 
-Le présent arrangement reste ouvert à la signature à Strasbourg jusqu’au
-30 septembre 1971.
+2) Des textes officiels sont établis par le Directeur général, après consultation des gouvernements intéressés, dans les langues allemande, espagnole, japonaise, portugaise, russe et dans les autres langues que l’Assemblée pourra désigner.
 
-c)
+- 3) a) Le Directeur général certifie et transmet deux copies du texte signé du présent arrangement aux gouvernements des pays qui l’ont signé et, sur demande, au gouvernement de tout autre pays. En outre, il certifie et transmet une copie au Secrétaire général du Conseil de l’Europe.
+- b) Le Directeur général certifie et transmet deux copies de toute modification du présent arrangement aux gouvernements de tous les pays de l’Union particulière et, sur demande, au gouvernement de tout autre pays. En outre, il certifie et transmet une copie au Secrétaire général du Conseil de l’Europe.
+- c) Le Directeur général remet sur demande au gouvernement de tout pays qui a signé le présent arrangement ou qui y adhère un exemplaire, certifié conforme, de la classification dans les langues anglaise ou française.
 
-L’exemplaire original du présent arrangement, lorsqu’il n’est plus ouvert à la
-signature, est déposé auprès du Directeur général.
+4) Le Directeur général fait enregistrer le présent arrangement auprès du Secrétariat de l’Organisation des Nations Unies.
 
-2) Des textes officiels sont établis par le Directeur général, après consultation des
-gouvernements intéressés, dans les langues allemande, espagnole, japonaise, portugaise, russe et dans les autres langues que l’Assemblée pourra désigner.
-3) a)
+5) Le Directeur général notifie aux gouvernements de tous les pays parties à la Convention de Paris pour la protection de la propriété industrielle et au Secrétaire général du Conseil de l’Europe:
 
-Le Directeur général certifie et transmet deux copies du texte signé du présent arrangement aux gouvernements des pays qui l’ont signé et, sur
-demande, au gouvernement de tout autre pays. En outre, il certifie et transmet une copie au Secrétaire général du Conseil de l’Europe.
+- i) les signatures;
+- ii) le dépôt d’instruments de ratification ou d’adhésion;
+- iii) la date d’entrée en vigueur du présent arrangement;
+- iv) les réserves concernant l’application de la classification;
+- v) les acceptations des modifications du présent arrangement;
+- vi) les dates auxquelles ces modifications entrent en vigueur;
+- vii) les dénonciations reçues.
 
-b)
+###### Art. 17 Dispositions transitoires
 
-Le Directeur général certifie et transmet deux copies de toute modification
-du présent arrangement aux gouvernements de tous les pays de l’Union particulière et, sur demande, au gouvernement de tout autre pays. En outre, il
-certifie et transmet une copie au Secrétaire général du Conseil de l’Europe.
+1) Durant les deux années suivant l’entrée en vigueur du présent arrangement, les pays qui sont parties à la Convention européenne mais ne sont pas encore membres de l’Union particulière peuvent, s’ils le désirent, exercer dans le Comité d’experts les mêmes droits que s’ils étaient membres de l’Union particulière.
 
-c)
+2) Durant les trois années suivant l’expiration du délai prévu à l’al. 1), les pays visés audit alinéa peuvent se faire représenter par des observateurs aux sessions du Comité d’experts et, s’il en décide ainsi, à celle des sous‑comités et groupes de travail institués par lui. Durant le même délai, ils peuvent présenter des propositions de modifications de la classification en vertu de l’art. 5.5) et reçoivent notification des décisions et recommandations du Comité d’experts en vertu de l’art. 6.1).
 
-Le Directeur général remet sur demande au gouvernement de tout pays qui a
-signé le présent arrangement ou qui y adhère un exemplaire, certifié conforme, de la classification dans les langues anglaise ou française.
-11
+3) Durant les cinq années suivant l’entrée en vigueur du présent arrangement, les pays qui sont parties à la Convention européenne mais ne sont pas encore membres de l’Union particulière peuvent se faire représenter par des observateurs aux réunions de l’Assemblée et, si elle en décide ainsi, à celles des comités et groupes de travail institués par elle.
 
-0.232.143.1
+*En foi de quoi,* les soussignés dûment autorisés à cet effet, ont signé le présent arrangement.
 
-Propriété industrielle
-
-4) Le Directeur général fait enregistrer le présent arrangement auprès du Secrétariat
-de l’Organisation des Nations Unies.
-5) Le Directeur général notifie aux gouvernements de tous les pays parties à la
-Convention de Paris pour la protection de la propriété industrielle et au Secrétaire
-général du Conseil de l’Europe:
-i)
-
-les signatures;
-
-ii)
-
-le dépôt d’instruments de ratification ou d’adhésion;
-
-iii) la date d’entrée en vigueur du présent arrangement;
-iv) les réserves concernant l’application de la classification;
-v)
-
-les acceptations des modifications du présent arrangement;
-
-vi) les dates auxquelles ces modifications entrent en vigueur;
-vii) les dénonciations reçues.
-Art. 17
-
-Dispositions transitoires
-
-1) Durant les deux années suivant l’entrée en vigueur du présent arrangement, les
-pays qui sont parties à la Convention européenne mais ne sont pas encore membres
-de l’Union particulière peuvent, s’ils le désirent, exercer dans le Comité d’experts
-les mêmes droits que s’ils étaient membres de l’Union particulière.
-2) Durant les trois années suivant l’expiration du délai prévu à l’al. 1), les pays visés
-audit alinéa peuvent se faire représenter par des observateurs aux sessions du Comité
-d’experts et, s’il en décide ainsi, à celle des sous-comités et groupes de travail institués par lui. Durant le même délai, ils peuvent présenter des propositions de modifications de la classification en vertu de l’art. 5.5) et reçoivent notification des décisions et recommandations du Comité d’experts en vertu de l’art. 6.1).
-3) Durant les cinq années suivant l’entrée en vigueur du présent arrangement, les
-pays qui sont parties à la Convention européenne mais ne sont pas encore membres
-de l’Union particulière peuvent se faire représenter par des observateurs aux
-réunions de l’Assemblée et, si elle en décide ainsi, à celles des comités et groupes de
-travail institués par elle.
-En foi de quoi, les soussignés dûment autorisés à cet effet, ont signé le présent
-arrangement.
 Fait à Strasbourg, le 24 mars 1971.
+
 (Suivent les signatures)
 
-12
+Champ d’application le 3 mai 2013
 
-0.232.143.1
+| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Albanie | 24 juillet | 2006 A | 24 juillet | 2007 |
+| Allemagne | 13 juillet | 1973 | 7 octobre | 1975 |
+| Argentine | 13 septembre | 2007 A | 13 septembre | 2008 |
+| Arménie | 6 décembre | 2004 A | 6 décembre | 2005 |
+| Australie* | 7 novembre | 1974 A | 12 novembre | 1975 |
+| Autriche | 3 juillet | 1974 | 7 octobre | 1975 |
+| Azerbaïdjan | 14 juillet | 2003 A | 14 juillet | 2004 |
+| Bélarus | 12 mars | 1998 A | 12 mars | 1999 |
+| Belgique* | 30 juin | 1975 | 4 juillet | 1976 |
+| Bosnie et Herzégovine | 27 octobre | 2008 A | 27 octobre | 2009 |
+| Brésil | 3 octobre | 1974 | 7 octobre | 1975 |
+| Bulgarie | 27 novembre | 2000 A | 27 novembre | 2001 |
+| Canada | 11 janvier | 1995 A | 11 janvier | 1996 |
+| Chine* | 17 juin | 1996 A | 19 juin | 1997 |
+| Corée (Nord) | 21 novembre | 2001 A | 21 novembre | 2002 |
+| Corée (Sud) | 8 octobre | 1998 A | 8 octobre | 1999 |
+| Croatie | 25 novembre | 1999 A | 25 novembre | 2000 |
+| Cuba | 9 novembre | 1995 A | 9 novembre | 1996 |
+| Danemark | 9 janvier | 1973 | 7 octobre | 1975 |
+| Egypte | 8 octobre | 1974 A | 17 octobre | 1975 |
+| Espagne* | 26 novembre | 1974 | 29 novembre | 1975 |
+| Estonie | 24 février | 1996 A | 27 février | 1997 |
+| Etats-Unis | 21 décembre | 1973 | 7 octobre | 1975 |
+| Finlande* | 14 mai | 1975 | 16 mai | 1976 |
+| France* | 16 novembre | 1972 | 7 octobre | 1975 |
+| Grèce | 21 octobre | 1996 | 21 octobre | 1997 |
+| Guinée* | 5 août | 1996 A | 5 août | 1997 |
+| Irlande* | 19 avril | 1972 A | 7 octobre | 1975 |
+| Israël | 7 octobre | 1974 A | 7 octobre | 1975 |
+| Italie* | 28 mars | 1979 | 30 mars | 1980 |
+| Japon | 16 août | 1976 | 18 août | 1977 |
+| Kazakhstan | 24 janvier | 2002 A | 24 janvier | 2003 |
+| Kirghizistan | 10 septembre | 1998 A | 10 septembre | 1999 |
+| Luxembourg* | 6 avril | 1976 | 9 avril | 1977 |
+| Macédoine | 30 mai | 2002 A | 30 mai | 2003 |
+| Malawi | 24 juillet | 1995 A | 24 juillet | 1996 |
+| Mexique | 26 octobre | 2000 A | 26 octobre | 2001 |
+| Moldova | 1<sup>er</sup> septembre | 1997 A | 1<sup>er</sup> septembre | 1998 |
+| Monaco* | 10 juin | 1975 | 13 juin | 1976 |
+| Mongolie | 16 mars | 2001 A | 16 mars | 2002 |
+| Monténégro | 6 janvier | 2012 A | 6 janvier | 2013 |
+| Norvège* | 30 janvier | 1973 | 7 octobre | 1975 |
+| Ouzbékistan | 12 octobre | 2001 A | 12 octobre | 2002 |
+| Pays-Bas | 13 septembre | 1974 | 7 octobre | 1975 |
+| [tab] Antilles néerlandaises | 13 septembre | 1974 | 7 octobre | 1975 |
+| Aruba | 13 septembre | 1974 | 7 octobre | 1975 |
+| Curaçao | 13 septembre | 1974 | 7 octobre | 1975 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 13 septembre | 1974 | 7 octobre | 1975 |
+| Sint Maarten | 13 septembre | 1974 | 7 octobre | 1975 |
+| Pologne | 4 décembre | 1996 A | 4 décembre | 1997 |
+| Portugal | 28 avril | 1978 A | 1<sup>er</sup> mai | 1979 |
+| République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
+| Roumanie | 31 mars | 1998 A | 31 mars | 1999 |
+| Royaume-Uni* | 26 mai | 1972 | 7 octobre | 1975 |
+| Russie | 30 septembre | 1975 A | 3 octobre | 1976 |
+| Serbie | 15 juillet | 2009 | 15 juillet | 2010 |
+| Slovaquie | 30 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
+| Slovénie | 10 mai | 2001 A | 10 mai | 2002 |
+| Suède | 17 mai | 1973 | 7 octobre | 1975 |
+| Suisse | 20 décembre | 1972 | 7 octobre | 1975 |
+| Suriname | 16 novembre | 1976 S | 25 novembre | 1975 |
+| Tadjikistan | 14 février | 1994 S | 25 décembre | 1991 |
+| Trinité-et-Tobago | 20 décembre | 1995 A | 20 décembre | 1996 |
+| Turkménistan | 7 mars | 2006 A | 7 mars | 2007 |
+| Turquie | 1<sup>er</sup> octobre | 1995 A | 1<sup>er</sup> octobre | 1996 |
+| Ukraine | 7 avril | 2009 A | 7 avril | 2010 |
+| Uruguay | 19 octobre | 1999 A | 19 octobre | 2000 |
+| * | Réserves et déclarations. |  |  |  |
+|  | Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle : www.wipo.int/wipolex/fr ou obtenus à la Direction <br>du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
 
-Classification internationale des brevets –
-Ar. de Strasbourg
-
-Champ d’application le 15 septembre 200915
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Albanie
-Allemagne
-Argentine
-Arménie
-Australie*
-Autriche
-Azerbaïdjan
-Bélarus
-Belgique*
-Bosnie et Herzégovine
-Brésil
-Bulgarie
-Canada
-Chine*
-Corée (Nord)
-Corée (Sud)
-Croatie
-Cuba
-Danemark
-Egypte
-Espagne*
-Estonie
-Etats-Unis
-Finlande*
-France*
-Grèce
-Guinée*
-Irlande*
-Israël
-Italie*
-Japon
-Kazakhstan
-Kirghizistan
-Luxembourg*
-Macédoine
-Malawi
-Mexique
-Moldova
-
-24 juillet
-13 juillet
-13 septembre
-6 décembre
-7 novembre
-3 juillet
-14 juillet
-12 mars
-30 juin
-27 octobre
-3 octobre
-27 novembre
-11 janvier
-17 juin
-21 novembre
-8 octobre
-25 novembre
-9 novembre
-9 janvier
-8 octobre
-26 novembre
-24 février
-21 décembre
-14 mai
-16 novembre
-21 octobre
-5 août
-19 avril
-7 octobre
-28 mars
-16 août
-24 janvier
-10 septembre
-6 avril
-30 mai
-24 juillet
-26 octobre
-1er septembre
-
-15
-
-Entrée en vigueur
-
-2006 A
-1973
-2007 A
-2004 A
-1974 A
-1974
-2003 A
-1998 A
-1975
-2008 A
-1974
-2000 A
-1995 A
-1996 A
-2001 A
-1998 A
-1999 A
-1995 A
-1973
-1974 A
-1974
-1996 A
-1973
-1975
-1972
-1996
-1996 A
-1972 A
-1974 A
-1979
-1976
-2002 A
-1998 A
-1976
-2002 A
-1995 A
-2000 A
-1997 A
-
-24 juillet
-7 octobre
-13 septembre
-6 décembre
-12 novembre
-7 octobre
-14 juillet
-12 mars
-4 juillet
-27 octobre
-7 octobre
-27 novembre
-11 janvier
-19 juin
-21 novembre
-8 octobre
-25 novembre
-9 novembre
-7 octobre
-17 octobre
-29 novembre
-27 février
-7 octobre
-16 mai
-7 octobre
-21 octobre
-5 août
-7 octobre
-7 octobre
-30 mars
-18 août
-24 janvier
-10 septembre
-9 avril
-30 mai
-24 juillet
-26 octobre
-1er septembre
-
-2007
-1975
-2008
-2005
-1975
-1975
-2004
-1999
-1976
-2009
-1975
-2001
-1996
-1997
-2002
-1999
-2000
-1996
-1975
-1975
-1975
-1997
-1975
-1976
-1975
-1997
-1997
-1975
-1975
-1980
-1977
-2003
-1999
-1977
-2003
-1996
-2001
-1998
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-13
-
-0.232.143.1
-
-Propriété industrielle
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Monaco*
-Mongolie
-Norvège*
-Ouzbékistan
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pologne
-Portugal
-République tchèque
-Roumanie
-Royaume-Uni*
-Russiea
-Serbie
-Slovaquie
-Slovénie
-Suède
-Suisse
-Suriname
-Tadjikistan
-Trinité-et-Tobago
-Turkménistan
-Turquie
-Ukraine
-Uruguay
-
-10 juin
-16 mars
-30 janvier
-12 octobre
-13 septembre
-13 septembre
-
-1975
-2001 A
-1973
-2001 A
-1974
-1974
-
-4 décembre
-28 avril
-18 décembre
-31 mars
-26 mai
-30 septembre
-15 juillet
-30 décembre
-10 mai
-17 mai
-20 décembre
-16 novembre
-14 février
-20 décembre
-7 mars
-1er octobre
-7 avril
-19 octobre
-
-1996 A
-1978 A
-1992 S
-1998 A
-1972
-1975 A
-2009
-1992 S
-2001 A
-1973
-1972
-1976 S
-1994 S
-1995 A
-2006 A
-1995 A
-2009 A
-1999 A
-
-*
-
-a
-
-14
-
-Entrée en vigueur
-
-13 juin
-16 mars
-7 octobre
-12 octobre
-7 octobre
-7 octobre
-1er janvier
-4 décembre
-1er mai
-1er janvier
-31 mars
-7 octobre
-3 octobre
-15 juillet
-1er janvier
-10 mai
-7 octobre
-7 octobre
-25 novembre
-25 décembre
-20 décembre
-7 mars
-1er octobre
-7 avril
-19 octobre
-
-1976
-2002
-1975
-2002
-1975
-1975
-1986
-1997
-1979
-1993
-1999
-1975
-1976
-2010
-1993
-2002
-1975
-1975
-1975
-1991
-1996
-2007
-1996
-2010
-2000
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
-la propriété intellectuelle :
-www.ompi.org/treaties/index-fr.html ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-30.09.1975: adhésion de l’Union soviétique, continuée par la Fédération de Russie,
-à compter du 25 déc. 1991.
+[^1]: RO 1975 1813
+[^2]: [RO 1967 908, 1968 1403. RO 1975 1830]
+[^3]: RS 0.232.01/.04
+[^4]: [RO 7 469, 16 353]
+[^5]: [RO 19 214]
+[^6]: [RS 11 913]
+[^7]: RS 0.232.01
+[^8]: RS 0.232.02
+[^9]: RS 0.232.03
+[^10]: RS 0.232.04
+[^11]: [RO 1967 908, 1968 1403. RO 1975 1830]
+[^12]: RS 0.230
+[^13]: Nouvelle teneur selon les amendements du 2 oct. 1979, en vigueur pour la Suisse depuis le 25 fév. 1982 (RO 1983 1093).
+[^14]: Nouvelle teneur selon les amendements du 2 oct. 1979, en vigueur pour la Suisse depuis le 25 fév. 1982 (RO 1983 1093).
