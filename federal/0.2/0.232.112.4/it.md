@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocollo del 27 giugno 1989 relativo all'Accordo di Madrid per la registrazione internazionale dei marchi"
 lang: "it"
-version: "2011-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20110608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20110608-it-pdf-a.pdf"
+version: "2013-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20130503/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20130503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 1° ottobre 19962
 Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 8 giugno 2011)
+(Stato 3 maggio 2013)
 
 Elenco degli articoli del Protocollo
 Articolo 1:
@@ -951,7 +951,7 @@ ogni notificazione di denuncia e dichiarazione prevista nel presente Protocollo.
 
 Proprietà industriale
 
-Campo di applicazione l’8 giugno 201113
+Campo d’applicazione il 3 maggio 201313
 Stati partecipanti
 
 Ratifica
@@ -974,6 +974,7 @@ Bulgaria*
 Ceca, Repubblica
 Cinaa *
 Cipro
+Colombia*
 Corea (Nord)
 Corea (Sud)*
 Croazia
@@ -982,6 +983,7 @@ Danimarca* b
 Groenlandia
 Egitto
 Estonia*
+Filippine*
 Finlandia*
 Franciac
 Georgia*
@@ -989,14 +991,11 @@ Germania
 Ghana*
 Giappone*
 Grecia*
+India*
 Iran
 Irlanda*
 Islanda*
 Israele*
-Italia*
-Kazakistan
-Kenya*
-Kirghizistan*
 
 30 aprile
 17 dicembre
@@ -1014,6 +1013,7 @@ Kirghizistan*
 25 giugno
 1° settembre
 4 agosto
+29 maggio
 3 luglio
 10 gennaio
 23 ottobre
@@ -1022,6 +1022,7 @@ Kirghizistan*
 11 ottobre
 3 giugno
 18 agosto
+25 aprile
 29 dicembre
 7 agosto
 20 maggio
@@ -1029,14 +1030,11 @@ Kirghizistan*
 16 giugno
 14 dicembre
 10 maggio
+8 aprile
 25 settembre
 19 luglio
 15 gennaio
 31 maggio
-17 gennaio
-8 settembre
-26 marzo
-17 marzo
 
 13
 
@@ -1060,6 +1058,7 @@ Entrata in vigore
 1996 A
 1995 A
 2003 A
+2012 A
 1996
 2003 A
 2003 A
@@ -1068,6 +1067,7 @@ Entrata in vigore
 2010
 2009
 1998 A
+2012 A
 1995
 1997
 1998 A
@@ -1075,14 +1075,11 @@ Entrata in vigore
 2008 A
 1999 A
 2000 A
+2013 A
 2003 A
 2001
 1997 A
 2010 A
-2000
-2010 A
-1998 A
-2004 A
 
 30 luglio
 17 marzo
@@ -1100,6 +1097,7 @@ Entrata in vigore
 25 settembre
 1° dicembre
 4 novembre
+29 agosto
 3 ottobre
 10 aprile
 23 gennaio
@@ -1108,6 +1106,7 @@ Entrata in vigore
 11 gennaio
 3 settembre
 18 novembre
+25 luglio
 1° aprile
 7 novembre
 20 agosto
@@ -1115,14 +1114,11 @@ Entrata in vigore
 16 settembre
 14 marzo
 10 agosto
+8 luglio
 25 dicembre
 19 ottobre
 15 aprile
 1° settembre
-17 aprile
-8 dicembre
-26 giugno
-17 giugno
 
 2003
 2000
@@ -1140,6 +1136,7 @@ Entrata in vigore
 1996
 1995
 2003
+2012
 1996
 2003
 2004
@@ -1148,6 +1145,7 @@ Entrata in vigore
 2011
 2009
 1998
+2012
 1996
 1997
 1998
@@ -1155,20 +1153,20 @@ Entrata in vigore
 2008
 2000
 2000
+2013
 2003
 2001
 1997
 2010
-2000
-2010
-1998
-2004
 
-RU 1997 2366, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519 e 2011 3299.
+RU 1997 2350, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299 e
+2013 1471.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
+
+0.232.112.4
 
 Stati partecipanti
 
@@ -1176,6 +1174,12 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Entrata in vigore
+
+Italia*
+Kazakistan
+Kenya*
+Kirghizistan*
 Lesotho
 Lettonia
 Liberia
@@ -1185,6 +1189,7 @@ Lussemburgo*
 Macedonia
 Madagascar*
 Marocco
+Messico*
 Moldova*
 Monaco
 Mongolia
@@ -1192,9 +1197,12 @@ Montenegro
 Mozambico
 Namibia*
 Norvegia*
+Nuova Zelanda*
 Oman
 Paesi Bassi*
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Polonia*
 Portogallo
@@ -1212,15 +1220,11 @@ Slovacchia*
 Slovenia
 Spagna
 Stati Uniti*
-Sudan
-Svezia*
-Svizzera*
-Swaziland
-Tagikistan*
-Turchia*
-Turkmenistan*
-Ucraina*
 
+17 gennaio
+8 settembre
+26 marzo
+17 marzo
 12 novembre
 5 ottobre
 11 settembre
@@ -1230,6 +1234,7 @@ Ucraina*
 30 maggio
 28 gennaio
 8 luglio
+19 novembre
 1° settembre
 27 giugno
 16 marzo
@@ -1237,8 +1242,89 @@ Ucraina*
 7 luglio
 31 marzo
 29 dicembre
+10 settembre
 16 luglio
 28 novembre
+28 gennaio
+
+2000
+2010 A
+1998 A
+2004 A
+1998 A
+1999 A
+2009 A
+1997
+1997 A
+1998
+2002 A
+2008 A
+1999
+2012 A
+1997 A
+1996
+2001
+2006 S
+1998 A
+2004 A
+1995 A
+2012 A
+2007 A
+1997
+2003
+
+17 aprile
+8 dicembre
+26 giugno
+17 giugno
+12 febbraio
+5 gennaio
+11 dicembre
+17 marzo
+15 novembre
+1° aprile
+30 agosto
+28 aprile
+8 ottobre
+19 febbraio
+1° dicembre
+27 settembre
+16 giugno
+3 giugno
+7 ottobre
+30 giugno
+29 marzo
+10 dicembre
+16 ottobre
+1° aprile
+28 aprile
+
+2000
+2010
+1998
+2004
+1999
+2000
+2009
+1998
+1997
+1998
+2002
+2008
+1999
+2013
+1997
+1996
+2001
+2006
+1998
+2004
+1996
+2012
+2007
+1998
+2003
+
 28 gennaio
 28 gennaio
 4 dicembre
@@ -1257,37 +1343,7 @@ Ucraina*
 12 dicembre
 17 aprile
 2 agosto
-16 novembre
-30 dicembre
-1° febbraio
-14 settembre
-31 marzo
-1° ottobre
-28 giugno
-29 settembre
 
-0.232.112.4
-
-Entrata in vigore
-
-1998 A
-1999 A
-2009 A
-1997
-1997 A
-1998
-2002 A
-2008 A
-1999
-1997 A
-1996
-2001
-2006 S
-1998 A
-2004 A
-1995 A
-2007 A
-1997
 2003
 2003
 1996 A
@@ -1306,33 +1362,7 @@ Entrata in vigore
 1997 A
 1991
 2003 A
-2009 A
-1994
-1997
-1998 A
-2011 A
-1998 A
-1999 A
-2000 A
 
-12 febbraio
-5 gennaio
-11 dicembre
-17 marzo
-15 novembre
-1° aprile
-30 agosto
-28 aprile
-8 ottobre
-1° dicembre
-27 settembre
-16 giugno
-3 giugno
-7 ottobre
-30 giugno
-29 marzo
-16 ottobre
-1° aprile
 28 aprile
 28 aprile
 4 marzo
@@ -1351,33 +1381,7 @@ Entrata in vigore
 12 marzo
 1° dicembre
 2 novembre
-16 febbraio
-1° dicembre
-1° maggio
-14 dicembre
-30 giugno
-1° gennaio
-28 settembre
-29 dicembre
 
-1999
-2000
-2009
-1998
-1997
-1998
-2002
-2008
-1999
-1997
-1996
-2001
-2006
-1998
-2004
-1996
-2007
-1998
 2003
 2003
 1997
@@ -1396,14 +1400,6 @@ Entrata in vigore
 1998
 1995
 2003
-2010
-1995
-1997
-1998
-2011
-1999
-1999
-2000
 19
 
 0.232.112.4
@@ -1416,12 +1412,28 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Sudan
+Svezia*
+Svizzera*
+Swaziland
+Tagikistan*
+Turchia*
+Turkmenistan*
+Ucraina*
 Ungheria
 Unione euroepa*
 Uzbekistan*
 Vietnam*
 Zambia
 
+16 novembre
+30 dicembre
+1° febbraio
+14 settembre
+31 marzo
+1° ottobre
+28 giugno
+29 settembre
 3 luglio
 1° luglio
 27 settembre
@@ -1430,18 +1442,42 @@ Zambia
 
 Entrata in vigore
 
+2009 A
+1994
+1997
+1998 A
+2011 A
+1998 A
+1999 A
+2000 A
 1997
 2004
 2006 A
 2006 A
 2001 A
 
+16 febbraio
+1° dicembre
+1° maggio
+14 dicembre
+30 giugno
+1° gennaio
+28 settembre
+29 dicembre
 3 ottobre
 1° ottobre
 27 dicembre
 11 luglio
 15 novembre
 
+2010
+1995
+1997
+1998
+2011
+1999
+1999
+2000
 1997
 2004
 2006
@@ -1450,12 +1486,13 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
-a Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione amministrativa speciale di Macao.
+Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
+RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+mondiale della proprietà intellettuale: www.wipo.int/treaties/fr/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
+a Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione
+amministrativa speciale di Macao.
 b Non applicabile né alle Isole Faeröer.
 c Applicabile ai dipartimenti e territori d'oltremare.
 
