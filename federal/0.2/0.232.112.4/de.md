@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2011-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20110608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20110608-de-pdf-a.pdf"
+version: "2013-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20130503/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20130503-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997
 In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 8. Juni 2011)
+(Stand am 3. Mai 2013)
 
 Verzeichnis der Artikel des Protokolls
 Artikel 1:
@@ -919,7 +919,7 @@ Notifikation einer Kündigung und jede in dem Protokoll vorgesehene Erklärung.
 
 Internationale Registrierung von Marken. Protokoll
 
-Geltungsbereich am 8. Juni 201114
+Geltungsbereich am 3. Mai 201314
 Vertragsstaaten
 
 Ratifikation
@@ -952,6 +952,7 @@ Frankreichc
 Georgien*
 Ghana*
 Griechenland*
+Indien*
 Iran
 Irland*
 Island*
@@ -960,11 +961,10 @@ Italien*
 Japan*
 Kasachstan
 Kenia*
+Kolumbien*
 Kirgisistan*
 Korea (Nord-)
 Korea (Süd-)*
-Kroatien
-Kuba
 
 3. Juni
 2009
@@ -1006,6 +1006,8 @@ Kuba
 2008 B
 10. Mai
 2000 B
+8. April
+2013 B
 25. September 2003 B
 19. Juli
 2001
@@ -1019,15 +1021,14 @@ Kuba
 8. September 2010 B
 26. März
 1998 B
+29. Mai
+2012 B
 17. März
 2004 B
 3. Juli
 1996
 10. Januar
 2003 B
-23. Oktober
-2003 B
-26. September 1995 B
 
 3. September 2009
 30. Juli
@@ -1070,6 +1071,8 @@ Kuba
 16. September 2008
 10. August
 2000
+8. Juli
+2013
 25. Dezember 2003
 19. Oktober
 2001
@@ -1083,21 +1086,19 @@ Kuba
 8. Dezember 2010
 26. Juni
 1998
+29. August
+2012
 17. Juni
 2004
 3. Oktober
 1996
 10. April
 2003
-23. Januar
-2004
-26. Dezember 1995
 
 14
 
-AS 1997 2366, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519 und 2011 3299.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1997 2350, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299 und
+2013 1471. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 19
 
@@ -1113,6 +1114,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kroatien
+Kuba
 Lesotho
 Lettland
 Liberia
@@ -1122,18 +1125,23 @@ Luxemburg*
 Madagaskar*
 Marokko
 Mazedonien
+Mexiko*
 Moldau*
 Monaco
 Mongolei
 Montenegro
 Mosambik
 Namibia*
+Neuseeland*
 Niederlande*
 Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Sint Maarten
 Norwegen*
 Oman
 Österreich
+Philippinen*
 Polen*
 Portugal
 Rumänien
@@ -1150,13 +1158,10 @@ Slowakei*
 Slowenien
 Spanien
 Sudan
-Swasiland
-Syrien*
-Tadschikistan*
-Tschechische Republik
-Türkei*
-Turkmenistan*
 
+23. Oktober
+2003 B
+26. September 1995 B
 12. November 1998 B
 5. Oktober
 1999 B
@@ -1172,6 +1177,7 @@ Turkmenistan*
 1999
 30. Mai
 2002 B
+19. November 2012 B
 1. September 1997 B
 27. Juni
 1996
@@ -1182,7 +1188,48 @@ Turkmenistan*
 1998 B
 31. März
 2004 B
+10. September 2012 B
 28. November 1997
+28. Januar
+2003
+
+23. Januar
+2004
+26. Dezember 1995
+12. Februar
+1999
+5. Januar
+2000
+11. Dezember 2009
+17. März
+1998
+15. November 1997
+1. April
+1998
+28. April
+2008
+8. Oktober
+1999
+30. August
+2002
+19. Februar
+2013
+1. Dezember 1997
+27. September 1996
+16. Juni
+2001
+3. Juni
+2006
+7. Oktober
+1998
+30. Juni
+2004
+10. Dezember 2012
+1. April
+1998
+28. April
+2003
+
 28. Januar
 2003
 28. Januar
@@ -1192,6 +1239,8 @@ Turkmenistan*
 2007 B
 13. Januar
 1999
+25. April
+2012 B
 4. Dezember 1996 B
 20. Dezember 1996
 28. April
@@ -1216,46 +1265,7 @@ Turkmenistan*
 17. April
 1991
 16. November 2009 B
-14. September 1998 B
-5. Mai
-2004 B
-31. März
-2011 B
-25. Juni
-1996 B
-1. Oktober
-1998 B
-28. Juni
-1999 B
 
-12. Februar
-1999
-5. Januar
-2000
-11. Dezember 2009
-17. März
-1998
-15. November 1997
-1. April
-1998
-28. April
-2008
-8. Oktober
-1999
-30. August
-2002
-1. Dezember 1997
-27. September 1996
-16. Juni
-2001
-3. Juni
-2006
-7. Oktober
-1998
-30. Juni
-2004
-1. April
-1998
 28. April
 2003
 28. April
@@ -1266,6 +1276,8 @@ Turkmenistan*
 2007
 13. April
 1999
+25. Juli
+2012
 4. März
 1997
 20. März
@@ -1291,15 +1303,6 @@ Turkmenistan*
 1. Dezember 1995
 16. Februar
 2010
-14. Dezember 1998
-5. August
-2004
-30. Juni
-2011
-25. September 1996
-1. Januar
-1999
-28. September 1999
 
 20
 
@@ -1315,6 +1318,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Swasiland
+Syrien*
+Tadschikistan*
+Tschechische Republik
+Türkei*
+Turkmenistan*
 Ukraine*
 Ungarn
 Usbekistan*
@@ -1324,6 +1333,17 @@ Insel Man*
 Vietnam*
 Zypern
 
+14. September 1998 B
+5. Mai
+2004 B
+31. März
+2011 B
+25. Juni
+1996 B
+1. Oktober
+1998 B
+28. Juni
+1999 B
 29. September 2000 B
 3. Juli
 1997
@@ -1339,6 +1359,15 @@ Zypern
 4. August
 2003 B
 
+14. Dezember 1998
+5. August
+2004
+30. Juni
+2011
+25. September 1996
+1. Januar
+1999
+28. September 1999
 29. Dezember 2000
 3. Oktober
 1997
@@ -1356,12 +1385,11 @@ a
 b
 c
 
-Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+der Weltorganisation für geistiges Eigentum: www.wipo.int/treaties/fr eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao.
 Nicht anwendbar auf die Färöer.
 Anwendbar auf die Überseedepartemente und -territorien.
