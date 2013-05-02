@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "WIPO-Vertrag vom 20. Dezember 1996 über Darbietungen und Tonträger (WPPT) (mit Erkl.)"
 short: "WPPT"
 lang: "de"
-version: "2010-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20100310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20100310-de-pdf-a.pdf"
+version: "2013-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20130503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20130503-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 10. März 2010)
+(Stand am 3. Mai 2013)
 
 Die Vertragsparteien,
 in dem Wunsch, den Rechtsschutz für ausübende Künstler und Hersteller von Tonträgern in möglichst wirksamer und gleichmässiger Weise fortzuentwickeln und
@@ -271,8 +271,7 @@ Art. 14
 Recht auf Zugänglichmachung von Tonträgern
 
 Die Hersteller von Tonträgern haben das ausschliessliche Recht zu erlauben, dass
-ihre Tonträger drahtgebunden oder drahtlos in einer Weise der Öffentlichkeit
-zugänglich gemacht werden, dass sie Mitgliedern der Öffentlichkeit an Orten und zu
+ihre Tonträger drahtgebunden oder drahtlos in einer Weise der Öffentlichkeit zugänglich gemacht werden, dass sie Mitgliedern der Öffentlichkeit an Orten und zu
 Zeiten ihrer Wahl zugänglich sind.
 
 5
@@ -354,8 +353,7 @@ der Rechte
 
 1. Die Vertragsparteien sehen hinreichende und wirksame Rechtsbehelfe gegen
 Personen vor, die wissentlich eine der nachstehenden Handlungen vornehmen,
-obwohl ihnen bekannt ist oder in Bezug auf zivilrechtliche Rechtsbehelfe den
-Umständen nach bekannt sein muss, dass diese Handlung die Verletzung eines unter
+obwohl ihnen bekannt ist oder in Bezug auf zivilrechtliche Rechtsbehelfe den Umständen nach bekannt sein muss, dass diese Handlung die Verletzung eines unter
 diesen Vertrag fallenden Rechts herbeiführen, ermöglichen, erleichtern oder verbergen wird:
 i.
 
@@ -427,8 +425,7 @@ Jede Vertragspartei wird durch einen Delegierten vertreten, der von Stellvertret
 c.
 
 Die Kosten jeder Delegation werden von der Vertragspartei getragen, die sie
-entsandt hat. Die Versammlung kann die WIPO um finanzielle Unterstützung bitten, um die Teilnahme von Delegationen von Vertragsparteien zu
-erleichtern, die nach der bestehenden Übung der Generalversammlung der
+entsandt hat. Die Versammlung kann die WIPO um finanzielle Unterstützung bitten, um die Teilnahme von Delegationen von Vertragsparteien zu erleichtern, die nach der bestehenden Übung der Generalversammlung der
 Vereinten Nationen als Entwicklungsländer angesehen werden oder die Länder im Übergang zur Marktwirtschaft sind.
 
 2. a.
@@ -448,8 +445,7 @@ WIPO-Vertrag über Darbietungen und Tonträger
 
 b.
 
-Die Versammlung nimmt in Bezug auf die Zulassung bestimmter zwischenstaatlicher Organisationen als Vertragspartei die ihr nach Artikel 26
-Absatz 2 übertragene Aufgabe wahr.
+Die Versammlung nimmt in Bezug auf die Zulassung bestimmter zwischenstaatlicher Organisationen als Vertragspartei die ihr nach Artikel 26 Absatz 2 übertragene Aufgabe wahr.
 
 c.
 
@@ -463,11 +459,9 @@ nur in ihrem Namen ab.
 
 b.
 
-Eine Vertragspartei, die eine zwischenstaatliche Organisation ist, kann
-anstelle ihrer Mitgliedstaaten an der Abstimmung teilnehmen und verfügt
-über eine Anzahl von Stimmen, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragspartei dieses Vertrags sind. Eine zwischenstaatliche
-Organisation kann nicht an der Abstimmung teilnehmen, wenn einer ihrer
-Mitgliedstaaten sein Stimmrecht ausübt und umgekehrt.
+Eine Vertragspartei, die eine zwischenstaatliche Organisation ist, kann anstelle ihrer Mitgliedstaaten an der Abstimmung teilnehmen und verfügt über
+eine Anzahl von Stimmen, die der Anzahl ihrer Mitgliedstaaten entspricht,
+die Vertragspartei dieses Vertrags sind. Eine zwischenstaatliche Organisation kann nicht an der Abstimmung teilnehmen, wenn einer ihrer Mitgliedstaaten sein Stimmrecht ausübt und umgekehrt.
 
 4. Die Versammlung tritt nach Einberufung durch den Generaldirektor der WIPO
 alle zwei Jahre einmal zu einer ordentlichen Tagung zusammen.
@@ -611,9 +605,7 @@ Interpreten der Volkskunst und den Tonträgerherstellern, die Volkskunst aufzeic
 worden sind.
 Zu Art. 16
 Die vereinbarte Erklärung zu Artikel 10 (Beschränkungen und Ausnahmen) des
-WIPO-Urheberrechtsvertrags gilt mutatis mutandis ebenfalls für Artikel 16
-(Beschränkungen und Ausnahmen) des WIPO-Vertrags über Darbietungen und
-Tonträger.
+WIPO-Urheberrechtsvertrags gilt mutatis mutandis ebenfalls für Artikel 16 (Beschränkungen und Ausnahmen) des WIPO-Vertrags über Darbietungen und Tonträger.
 Zu Art. 19
 Die vereinbarte Erklärung zu Artikel 12 (Pflichten in Bezug auf Informationen für
 die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags gilt mutatis mutandis ebenfalls für Artikel 19 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Vertrags über Darbietungen und Tonträger.
@@ -624,11 +616,12 @@ die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags gilt mutatis mutandis
 
 WIPO-Vertrag über Darbietungen und Tonträger
 
-Geltungsbereich am 10. März 20105
+Geltungsbereich am 3. Mai 20135
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -660,6 +653,7 @@ Finnland*
 Frankreich*
 Gabun
 Georgien
+Ghana
 Griechenland
 Guatemala
 Guinea
@@ -667,11 +661,6 @@ Honduras
 Indonesien
 Irland
 Italien
-Jamaika
-Japan*
-Jordanien
-Kasachstan
-Katar
 
 17. Mai
 2001 B
@@ -719,6 +708,7 @@ Katar
 6. Dezember 2001 B
 4. Juli
 2001 B
+16. November 2012
 14. Dezember 2009
 8. Oktober
 2002 B
@@ -729,16 +719,6 @@ Katar
 15. November 2004
 14. Dezember 2009
 14. Dezember 2009
-12. März
-2002 B
-9. Juli
-2002 B
-24. Februar
-2004 B
-12. August
-2004
-28. Juli
-2005 B
 
 20. Mai
 2002
@@ -794,6 +774,8 @@ Katar
 2002
 20. Mai
 2002
+16. Februar
+2013
 14. März
 2010
 8. Januar
@@ -808,20 +790,12 @@ Katar
 2010
 14. März
 2010
-12. Juni
-2002
-9. Oktober
-2002
-24. Mai
-2004
-12. November 2004
-28. Oktober
-2005
 
 5
 
+AS 2008 2515, 2009 2503, 2010 1457 und 2013 1373.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -833,9 +807,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Jamaika
+Japan*
+Jordanien
+Kasachstan
+Katar
 Kirgisistan
 Kolumbien
 Korea (Süd-)*
@@ -844,8 +824,10 @@ Lettland
 Liechtenstein
 Litauen
 Luxemburg
+Malaysia
 Mali
 Malta
+Marokko
 Mazedonien*
 Mexiko
 Moldau
@@ -871,17 +853,17 @@ Singapur*
 Slowakei
 Slowenien
 Spanien
-St. Lucia
-Togo
-Trinidad und Tobago
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
-Uruguay
-Vereinigte Arabische Emirate
-Vereinigte Staaten
 
+12. März
+2002 B
+9. Juli
+2002 B
+24. Februar
+2004 B
+12. August
+2004
+28. Juli
+2005 B
 15. Mai
 2002 B
 29. November 2000
@@ -895,17 +877,19 @@ Vereinigte Staaten
 26. Januar
 2001 B
 14. Dezember 2009
+27. September 2012 B
 22. Oktober
 2001 B
 14. Dezember 2009 B
+20. April
+2011 B
 20. Dezember 2004 B
 17. November 1999
 13. März
 1998
 25. Juli
 2002
-13. März
-2003 B
+4. Dezember 2006 N
 6. Dezember 2002 B
 14. Dezember 2009
 20. Juni
@@ -937,23 +921,16 @@ Vereinigte Staaten
 2000
 19. November 1999
 14. Dezember 2009
-24. November 1999 B
-21. Februar
-2003
-28. August
-2008 B
-10. Oktober
-2001 B
-28. August
-2008 B
-29. November 2001 B
-27. November 1998
-28. Mai
-2008
-9. März
-2005 B
-14. September 1999
 
+12. Juni
+2002
+9. Oktober
+2002
+24. Mai
+2004
+12. November 2004
+28. Oktober
+2005
 15. August
 2002
 20. Mai
@@ -970,10 +947,13 @@ Vereinigte Staaten
 2002
 14. März
 2010
+27. Dezember 2012
 20. Mai
 2002
 14. März
 2010
+20. Juli
+2011
 20. März
 2005
 20. Mai
@@ -1023,8 +1003,64 @@ Vereinigte Staaten
 2002
 14. März
 2010
+
+14
+
+0.231.171.1
+
+WIPO-Vertrag über Darbietungen und Tonträger
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+St. Lucia
+St. Vincent und die Grenadinen
+Tadschikistan
+Togo
+Trinidad und Tobago
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Zypern
+
+24. November 1999 B
+12. November 2010 B
+24. Mai
+2011 B
+21. Februar
+2003
+28. August
+2008 B
+10. Oktober
+2001 B
+28. August
+2008 B
+29. November 2001 B
+27. November 1998
+28. Mai
+2008
+9. März
+2005 B
+14. September 1999
+14. Dezember 2009
+2. September 2005 B
+
 20. Mai
 2002
+12. Februar
+2011
+24. August
+2011
 21. Mai
 2003
 28. November 2008
@@ -1041,26 +1077,6 @@ Vereinigte Staaten
 2005
 20. Mai
 2002
-
-14
-
-0.231.171.1
-
-WIPO-Vertrag über Darbietungen und Tonträger
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Vereinigtes Königreich
-Zypern
-
-14. Dezember 2009
-2. September 2005 B
-
 14. März
 2010
 2. Dezember 2005
