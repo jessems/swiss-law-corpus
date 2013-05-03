@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1095/show_as_json"
+version: "2013-05-04"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ämterzuteilung
 
-Vom 9. Dezember 1998 (Stand 1. Januar 2013)
+Vom 9. Dezember 1998 (Stand 4. Mai 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -66,7 +66,7 @@ beschliesst:
 - 10. Amt für öffentlichen Verkehr
 - 11. Handelsregisteramt
 - 12. Amt für wirtschaftliche Landesversorgung
-- 13. \* Berufsschule für Gesundheits- und Krankenpflege
+- 13. \* …
 - 14. \* Amt für Brückenangebote
 
 <sup>2</sup> Administrativ zugeteilt sind der Volkswirtschaftsdirektion das Konkursamt, die Ausgleichskasse Zug und die IV-Stelle des Kantons Zug.
@@ -169,6 +169,7 @@ GS 26, 251
 | 08.03.2011 | 01.01.2012 | § 2 Abs. 1, 7. | geändert | GS 31, 71 |
 | 08.03.2011 | 01.01.2012 | § 2 Abs. 1, 8. | aufgehoben | GS 31, 71 |
 | 27.11.2012 | 01.01.2013 | § 2 Abs. 1, 9. | eingefügt | GS 31, 687 |
+| 30.04.2013 | 04.05.2013 | § 4 Abs. 1, 13. | aufgehoben | GS 2013/014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -185,6 +186,7 @@ GS 26, 251
 | § 4 Abs. 1, 5. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
 | § 4 Abs. 1, 6. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
 | § 4 Abs. 1, 13. | 08.06.2004 | 01.01.2004 | geändert | GS 28, 107 |
+| § 4 Abs. 1, 13. | 30.04.2013 | 04.05.2013 | aufgehoben | GS 2013/014 |
 | § 4 Abs. 1, 14. | 26.08.2008 | 01.08.2009 | geändert | GS 29, 899 |
 | § 6 Abs. 1, 2. | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
 | § 6 Abs. 1, 3. | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
