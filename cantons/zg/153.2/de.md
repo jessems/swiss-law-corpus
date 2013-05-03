@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/108345/de"
+version: "2013-05-04"
+source: "https://www.lexfind.ch/tolv/108350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
+
+Kanton Zug
 
 153.2
 
 Verordnung
 über die Ämterzuteilung
-Vom 9. Dezember 1998 (Stand 1. Januar 2013)
+Vom 9. Dezember 1998 (Stand 4. Mai 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19981),
@@ -88,7 +90,7 @@ Amt für Wohnungswesen
 10. Amt für öffentlichen Verkehr
 11. Handelsregisteramt
 12. Amt für wirtschaftliche Landesversorgung
-13. * Berufsschule für Gesundheits- und Krankenpflege
+13. * …
 14. * Amt für Brückenangebote
 2
 Administrativ zugeteilt sind der Volkswirtschaftsdirektion das Konkursamt, die Ausgleichskasse Zug und die IV-Stelle des Kantons Zug.
@@ -181,6 +183,7 @@ Diese Verordnung tritt gleichzeitig mit dem Organisationsgesetz am 1. Januar 199
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+09.12.1998
 17.12.2002
 17.12.2002
 17.12.2002
@@ -206,10 +209,12 @@ Beschluss
 08.03.2011
 08.03.2011
 27.11.2012
+30.04.2013
 
 4
 
 Inkrafttreten
+01.01.1999
 01.01.2003
 01.01.2003
 01.01.2003
@@ -235,8 +240,10 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+04.05.2013
 
 Element
+Erlass
 § 4 Abs. 1, 5.
 § 4 Abs. 1, 6.
 § 6 Abs. 1, 5.
@@ -262,8 +269,10 @@ Element
 § 2 Abs. 1, 7.
 § 2 Abs. 1, 8.
 § 2 Abs. 1, 9.
+§ 4 Abs. 1, 13.
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -289,8 +298,10 @@ geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 
 GS Fundstelle
+GS 26, 251
 GS 27, 611
 GS 27, 611
 GS 27, 611
@@ -316,11 +327,13 @@ GS 30, 795
 GS 31, 71
 GS 31, 71
 GS 31, 687
+GS 2013/014
 
 153.2
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 § 2 Abs. 1, 2.
 § 2 Abs. 1, 3.
 § 2 Abs. 1, 4.
@@ -330,6 +343,7 @@ Element
 §3
 § 4 Abs. 1, 5.
 § 4 Abs. 1, 6.
+§ 4 Abs. 1, 13.
 § 4 Abs. 1, 13.
 § 4 Abs. 1, 14.
 § 6 Abs. 1, 2.
@@ -348,6 +362,7 @@ Element
 § 8 Abs. 2
 
 Beschluss
+09.12.1998
 14.11.2005
 29.08.2006
 29.08.2006
@@ -358,6 +373,7 @@ Beschluss
 17.12.2002
 17.12.2002
 08.06.2004
+30.04.2013
 26.08.2008
 11.12.2007
 11.12.2007
@@ -375,6 +391,7 @@ Beschluss
 24.06.2008
 
 Inkrafttreten
+01.01.1999
 01.01.2006
 01.01.2007
 01.01.2007
@@ -385,6 +402,7 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2004
+04.05.2013
 01.08.2009
 01.01.2008
 01.01.2008
@@ -402,6 +420,7 @@ Inkrafttreten
 01.01.2008
 
 Änderung
+Erstfassung
 aufgehoben
 geändert
 aufgehoben
@@ -412,6 +431,7 @@ totalrevidiert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -429,6 +449,7 @@ geändert
 geändert
 
 GS Fundstelle
+GS 26, 251
 GS 28, 519
 GS 28, 771
 GS 28, 771
@@ -439,6 +460,7 @@ GS 29, 279
 GS 27, 611
 GS 27, 611
 GS 28, 107
+GS 2013/014
 GS 29, 899
 GS 29, 557
 GS 29, 557
