@@ -3,11 +3,13 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/116006/de"
+version: "2013-05-04"
+source: "https://www.lexfind.ch/tolv/116019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "pdf"
 ---
+
+Kanton Zug
 
 251.12
 
@@ -16,13 +18,14 @@ zum Einführungsgesetz zum Bundesgesetz über die
 Harmonisierung der Einwohnerregister und anderer
 amtlicher Personenregister
 (Verordnung zum EG RHG)
-Vom 3. März 2009 (Stand 1. Januar 2013)
+Vom 3. März 2009 (Stand 4. Mai 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf die §§ 9 Abs. 2 und 12 des Einführungsgesetzes zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher
 Personenregister (Einführungsgesetz Registerharmonisierungsgesetz, EG
 RHG) vom 30. Oktober 20081) sowie gestützt auf die §§ 57b Abs. 2 und
-57e Abs. 3 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz; GG) vom 4. September 19802),
+57e Abs. 3 des Gesetzes über die Organisation und die Verwaltung der
+Gemeinden (Gemeindegesetz; GG) vom 4. September 19802),
 beschliesst:
 
 1. Amtliche Register mit Zentralen
@@ -51,12 +54,9 @@ GS 30, 81
 1
 
 251.12
-g)
-
-die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug
+g) * die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug
 (KBZ), des Gymnasiums Kantonsschule Zug (KSZ), des Kantonalen
-Gymnasiums Menzingen (kgm), der Berufsschule für Gesundheitsund Krankenpflege Zug (GKP).
-
+Gymnasiums Menzingen (kgm).
 § 2
 Gemeindliche Register
 1
@@ -107,7 +107,9 @@ Meldepflichten von Kollektivhaushalten
 Kollektivhaushalte sind Haushalte im Sinne der Bestimmungen der RHV.
 2
 Die Daten der Patientinnen und Patienten von Spitälern, Heilstätten und
-ähnlichen Institutionen im Gesundheitsbereich, Bewohnerinnen und Bewohner von Institutionen des Straf- und Massnahmenvollzugs und von Gemeinschaftsunterkünften für Asylsuchende, sofern es sich um Durchgangszentren handelt, sind in den Einwohnerregistern separat zu führen und besonders zu schützen.
+ähnlichen Institutionen im Gesundheitsbereich, Bewohnerinnen und Bewohner von Institutionen des Straf- und Massnahmenvollzugs und von
+Gemeinschaftsunterkünften für Asylsuchende, sofern es sich um Durchgangszentren handelt, sind in den Einwohnerregistern separat zu führen und
+besonders zu schützen.
 
 4. Einwohnerkontrolle
 § 7
@@ -172,8 +174,7 @@ BGS 211.1
 Unbekannter Aufenthalt
 1
 Personen, deren Aufenthalt seit mehr als drei Monaten unbekannt ist, sind
-von Amtes wegen abzumelden. Ihr Heimatschein ist während mindestens
-einem Jahr nach der Abmeldung aufzubewahren.
+von Amtes wegen abzumelden. Ihr Heimatschein ist während mindestens einem Jahr nach der Abmeldung aufzubewahren.
 § 13
 Fahrende
 1
@@ -199,51 +200,63 @@ Die Verordnung tritt rückwirkend am 1. Januar 2009 in Kraft.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+03.03.2009
 27.11.2012
 27.11.2012
 27.11.2012
 27.11.2012
 27.11.2012
 27.11.2012
+30.04.2013
 
 6
 
 Inkrafttreten
+01.01.2009
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+04.05.2013
 
 Element
+Erlass
 § 9 Abs. 1, d)
 § 9 Abs. 1, e)
 § 9 Abs. 1, f)
 § 9 Abs. 1, g)
 § 10
 § 10 Abs. 1
+§ 1 Abs. 1, g)
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
+geändert
 
 GS Fundstelle
+GS 30, 81
 GS 31, 687
 GS 31, 687
 GS 31, 687
 GS 31, 687
 GS 31, 687
 GS 31, 687
+GS 2013/016
 
 251.12
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
+§ 1 Abs. 1, g)
 § 9 Abs. 1, d)
 § 9 Abs. 1, e)
 § 9 Abs. 1, f)
@@ -252,6 +265,8 @@ Element
 § 10 Abs. 1
 
 Beschluss
+03.03.2009
+30.04.2013
 27.11.2012
 27.11.2012
 27.11.2012
@@ -260,6 +275,8 @@ Beschluss
 27.11.2012
 
 Inkrafttreten
+01.01.2009
+04.05.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -268,6 +285,8 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -276,6 +295,8 @@ Titel geändert
 geändert
 
 GS Fundstelle
+GS 30, 81
+GS 2013/016
 GS 31, 687
 GS 31, 687
 GS 31, 687
