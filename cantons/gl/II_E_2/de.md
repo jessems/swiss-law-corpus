@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "II E/2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/36326/de"
+version: "2013-05-05"
+source: "https://www.lexfind.ch/tolv/36328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7249"
 format: "pdf"
 ---
 
 II E/2
 Gemeindegesetz
-Vom 3. Mai 1992 (Stand 1. Januar 2013)
+Vom 3. Mai 1992 (Stand 5. Mai 2013)
 
 Die Landsgemeinde,
 gestützt auf die Artikel 115–134 und 145 der Kantonsverfassung1), *
@@ -68,9 +68,7 @@ Aufgaben der Gemeinden und Zweckverbände
 Die Gemeinden und die Zweckverbände erfüllen die Aufgaben, die ihnen
 durch Verfassung und Gesetz übertragen werden, sowie die Aufgaben, die
 sie von sich aus im öffentlichen Interesse wahrnehmen.
-2
-Sie besorgen namentlich alle örtlichen Angelegenheiten, für die weder der
-Bund noch der Kanton zuständig sind.
+
 1)
 
 GS I A/1/1
@@ -80,6 +78,10 @@ SBE V/3 134
 1
 
 II E/2
+2
+
+Sie besorgen namentlich alle örtlichen Angelegenheiten, für die weder der
+Bund noch der Kanton zuständig sind.
 Art. 6
 
 Zusammenarbeit
@@ -134,10 +136,6 @@ Landsgemeinde.
 2
 Bei Kirchgemeinden sowie bei Grenzänderungen genügt die Genehmigung
 durch den Landrat.
-3
-Für die Rückgängigmachung solcher Änderungen gilt das entsprechende
-Verfahren.
-
 1)
 
 2
@@ -145,6 +143,10 @@ Verfahren.
 GS II A/2/3
 
 II E/2
+3
+
+Für die Rückgängigmachung solcher Änderungen gilt das entsprechende
+Verfahren.
 Art. 9 *
 
 ……
@@ -196,22 +198,20 @@ Die Grenzänderung ist für Kirchgemeinden verbindlich, soweit deren Gebiet durc
 Will der Kanton mit einem benachbarten Kanton eine Grenzänderung
 durchführen, muss er vorgängig die Zustimmung der betroffenen glarnerischen Gemeinde einholen.
 Art. 13
+1
 
 Name und Wappen der Gemeinde
 
-1
-
 Die Gemeinde bestimmt ihren Namen und ihr Wappen. *
-2
-Name oder Wappen der Gemeinde können durch Beschluss der Stimmberechtigten geändert werden, unter Vorbehalt der Genehmigung durch den
-Regierungsrat.
 3
 
 II E/2
+2
+
+Name oder Wappen der Gemeinde können durch Beschluss der Stimmberechtigten geändert werden, unter Vorbehalt der Genehmigung durch den
+Regierungsrat.
 3
-
 Die Kirchgemeinden können ein Wappen bestimmen. *
-
 Art. 14
 
 Öffentlich-rechtliche Korporationen
@@ -267,12 +267,13 @@ Die Kirchgemeinde umfasst die im Kirchgemeindegebiet wohnhaften Angehörigen der
 2
 Sie besorgt in den Schranken des staatlichen Rechts nach der Verfassung
 und den anderen Bestimmungen ihrer Kirche die Angelegenheiten ihrer Konfession für das Kirchgemeindegebiet.
-3
-Für die kommunalen Organisationen anderer Religionsgemeinschaften, die
-als öffentlich-rechtliche Körperschaften anerkannt sind, gelten die Vorschriften über die Kirchgemeinden sinngemäss.
 4
 
 II E/2
+3
+
+Für die kommunalen Organisationen anderer Religionsgemeinschaften, die
+als öffentlich-rechtliche Körperschaften anerkannt sind, gelten die Vorschriften über die Kirchgemeinden sinngemäss.
 Art. 20
 
 Geltung des Gesetzes für die Kirchgemeinden
@@ -322,7 +323,6 @@ Stimmrecht in der Kirchgemeinde
 1
 
 Das Stimmrecht in kirchlichen Angelegenheiten richtet sich nach der Kirchenverfassung.
-
 1)
 2)
 
@@ -505,8 +505,8 @@ Unvereinbarkeiten
 Die Mitglieder des Gemeinderates, der Schulkommission und weiterer exekutiver Behörden, die Gemeindeschreiberin oder der Gemeindeschreiber,
 die Finanzverwalterin oder der Finanzverwalter und weitere leitende Gemeindeangestellte können nicht dem Gemeindeparlament angehören.
 2
-Die Angestellten der Gemeinden, Zweckverbände, Betriebe und Anstalten
-können nicht ihrer Vorsteherschaft angehören.
+Die Angestellten und die Lehrpersonen der Gemeinden, Zweckverbände,
+Betriebe und Anstalten können nicht ihrer Vorsteherschaft angehören. *
 3
 Eltern und Kinder, Geschwister, Ehegatten, Personen in eingetragener
 Partnerschaft, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen
@@ -1171,11 +1171,10 @@ Rechtswidrige Anträge
 1
 
 Über rechtswidrige Anträge darf nicht abgestimmt werden.
+2
 Wird von einer stimmberechtigten Person behauptet, eine Vorlage oder ein
 Antrag sei rechtswidrig, so ist Gelegenheit zur Diskussion zu geben. Der
 Entscheid steht dem oder der Vorsitzenden zu.
-2
-
 Art. 72
 1
 
@@ -1400,8 +1399,7 @@ Alle wichtigen und grundsätzlichen Entscheide trifft das Kollegium in jedem Fal
 a.
 die Vorprüfung einzelner Geschäfte oder die Ausführung von Beschlüssen den Mitgliedern übertragen;
 b.
-den Mitgliedern, Ausschüssen oder Kommissionen oder einzelnen Verwaltungsstellen Geschäfte von untergeordneter Bedeutung zur
-selbstständigen Erledigung übertragen.
+den Mitgliedern, Ausschüssen oder Kommissionen oder einzelnen Verwaltungsstellen Geschäfte von untergeordneter Bedeutung zur selbstständigen Erledigung übertragen.
 2
 
 Art. 86
@@ -2444,16 +2442,18 @@ Die Aufsichtsbehörde bestätigt den Empfang der Anzeige, prüft diese und
 trifft wenn nötig Massnahmen. Sie erteilt der anzeigenden Person auf jeden
 Fall einen Bescheid, ausser die Anzeige wäre haltlos oder mutwillig.
 Art. 146
+1
 
 Rechtsschutz der Körperschaft
-
-1
 
 Eine Gemeinde, ein Zweckverband, eine öffentlich-rechtliche Korporation
 oder eine selbstständige öffentlich-rechtliche kommunale Anstalt kann gegen aufsichtsrechtliche Anordnungen kantonaler Behörden nach dem Verwaltungsrechtspflegegesetz Beschwerde erheben.
 2
 Zuständigkeitskonflikte unter Gemeindebehörden, unter kommunalen Körperschaften und Anstalten oder Zuständigkeitskonflikte zwischen kommunalen Behörden und kantonalen Verwaltungsbehörden entscheidet nach Artikel 12 Verwaltungsrechtspflegegesetz das Verwaltungsgericht.
 
+42
+
+II E/2
 9. Schlussbestimmungen
 9.1. Übergangsordnung zu den Änderungen vom 4. Mai 2008 *
 Art. 147 * Erlass der Gemeindevorschriften
@@ -2463,13 +2463,8 @@ Die Stimmberechtigten der zusammengelegten Gemeinden (Art. 148 Abs. 1
 KV) beschliessen bis spätestens am 30. Juni 2009 an einer ausserordentlichen Gemeindeversammlung über die Gemeindeordnung, die Personal- und
 Besoldungsvorschriften sowie, unter Vorbehalt von Artikel 148, über Namen
 und Wappen der zusammengelegten Gemeinde.
-42
-
-II E/2
 2
-
 Sie können an dieser Versammlung weitere Vorschriften erlassen.
-
 Art. 147a * ……
 Art. 148 * Vorbereitung der Beschlussfassungen
 1
@@ -2497,6 +2492,9 @@ Diese können die neuen Gemeinden rechtsverbindlich verpflichten und namentlich 
 3
 Sie können den Stimmberechtigten der zusammengelegten Gemeinden
 weitere Geschäfte unterbreiten.
+43
+
+II E/2
 Art. 151 * Anstellung und Aufgaben der neuen Behördenmitglieder
 1
 
@@ -2505,10 +2503,6 @@ Massgabe der Gemeindeordnungen frühestens per 1. Januar 2010 anzustellen.
 2
 Sie übernehmen die bisherigen Gemeinden per 1. Juli 2010 und überführen
 diese in die neue Struktur.
-
-43
-
-II E/2
 Art. 152 * Weitere Beschlussfassungen der neuen Gemeinden
 1
 
@@ -2543,15 +2537,19 @@ Art. 156 * Aufhebung und Änderung bisherigen Rechts
 1
 
 Das Gesetz vom 6. Mai 1956 über das Gemeinwesen wird aufgehoben.
-Geltende Gesetzesbestimmungen werden gemäss besonderer Vorlage angepasst.
+
+44
+
+II E/2
 2
 
+Geltende Gesetzesbestimmungen werden gemäss besonderer Vorlage angepasst.
 Art. 157 * Inkrafttreten
 1
 
 Dieses Gesetz tritt auf den 1. Juli 1994 in Kraft.
 
-44
+45
 
 II E/2
 
@@ -2936,7 +2934,7 @@ geändert
 
 SBE X/5 314
 
-45
+46
 
 II E/2
 Beschluss
@@ -3359,7 +3357,7 @@ totalrevidiert
 
 SBE X/7 497
 
-46
+47
 
 II E/2
 Beschluss
@@ -3782,7 +3780,7 @@ eingefügt
 
 SBE X/7 497
 
-47
+48
 
 II E/2
 Beschluss
@@ -3905,7 +3903,17 @@ geändert
 
 SBE XII/4 282
 
-48
+05.05.2013
+
+05.05.2013
+
+Art. 34 Abs. 2
+
+geändert
+
+SBE 2013 21
+
+49
 
 II E/2
 
@@ -4290,7 +4298,7 @@ totalrevidiert
 
 SBE X/7 497
 
-49
+50
 
 II E/2
 Element
@@ -4392,6 +4400,16 @@ Art. 34
 totalrevidiert
 
 SBE X/7 497
+
+Art. 34 Abs. 2
+
+05.05.2013
+
+05.05.2013
+
+geändert
+
+SBE 2013 21
 
 Art. 41 Abs. 2
 
@@ -4703,17 +4721,7 @@ geändert
 
 SBE X/7 497
 
-Art. 81 Abs. 7
-
-05.05.2002
-
-01.07.2002
-
-eingefügt
-
-SBE VIII/4 258
-
-50
+51
 
 II E/2
 Element
@@ -4725,6 +4733,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 81 Abs. 7
+
+05.05.2002
+
+01.07.2002
+
+eingefügt
+
+SBE VIII/4 258
 
 Art. 81 Abs. 7
 
@@ -5126,17 +5144,7 @@ eingefügt
 
 SBE VIII/4 258
 
-Art. 147a
-
-04.05.2008
-
-04.05.2008
-
-aufgehoben
-
-SBE X/7 497
-
-51
+52
 
 II E/2
 Element
@@ -5148,6 +5156,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 147a
+
+04.05.2008
+
+04.05.2008
+
+aufgehoben
+
+SBE X/7 497
 
 Art. 148
 
@@ -5259,4 +5277,4 @@ eingefügt
 
 SBE X/7 497
 
-52
+53
