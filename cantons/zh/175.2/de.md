@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2012-09-26"
-source: "https://www.lexfind.ch/tolv/122635/de"
+version: "2013-05-06"
+source: "https://www.lexfind.ch/tolv/122638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit34
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 1
 
@@ -131,7 +131,7 @@ net.
 2 Erlasse, ausgenommen die Kantonsverfassung3 und kantonale
 Gesetze, werden mit einer Rechtsmittelbelehrung veröffentlicht.
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 3
 
@@ -217,7 +217,7 @@ a. VerfahrensGebühren in einer Verordnung19.
 kosten und
 Kostenauflage
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 5
 
@@ -306,7 +306,7 @@ d. Erlasse, ausgenommen die Kantonsverfassung und kantonale Gesetze.
 a. des Regierungsrates,
 b. des Kantonsrates, seiner Geschäftsleitung und der Verwaltungskommission der Geschäftsleitung.
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 7
 
@@ -395,7 +395,7 @@ b. In Stimma. die Stimmberechtigten des betreffenden Wahl- oder Abstimmungs- rec
 kreises und die Kandidierenden,
 b. politische Parteien und Gruppierungen, die im betreffenden Wahloder Abstimmungskreis tätig sind,
 c. betroffene Gemeindebehörden.
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 9
 
@@ -490,7 +490,7 @@ vorbehalten.
 mung wird nur dann angeordnet, wenn Gründe für die Annahme be- und -abstimstehen, dass die Unregelmässigkeit den Ausgang der Wahl oder Ab- mungen
 stimmung mit einer gewissen Wahrscheinlichkeit beeinflusst hat.
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 11
 
@@ -579,7 +579,7 @@ der. Mit der Wahl der teilamtlichen Mitglieder legt er deren Beschäfti- Verwalt
 Gericht ein Vorschlagsrecht zu.50
 2 Die Amtsdauer beträgt sechs Jahre.
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 13
 
@@ -682,7 +682,7 @@ Kantonsrates.
 § 40 a.40 Soweit gesetzlich nichts anderes vorgesehen ist, richtet Wahl- und
 sich das Verfahren für Wahlen und Abstimmungen bei Geschäften der AbstimmungsJustizverwaltung nach den entsprechenden Bestimmungen für die verfahren
 Gemeindebehörden.
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 15
 
@@ -778,7 +778,7 @@ lit. a und b sowie Abs. 2 erhoben werden.
 2 Die Rüge der Unangemessenheit ist nur zulässig, wenn ein Gesetz
 dies vorsieht.
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 17
 
@@ -883,7 +883,7 @@ Bei offensichtlich unzulässigen, gegenstandslos gewordenen, offen- Mitteilung d
 sichtlich unbegründeten oder offensichtlich begründeten Rechtsmitteln Entscheids
 kann der Entscheid summarisch begründet werden.
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 19
 
@@ -984,7 +984,7 @@ träge in tatsächlicher und rechtlicher Hinsicht frei.
 Vorschriften
 verfahren vor Verwaltungsgericht sinngemäss anwendbar.
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 21
 
@@ -1029,7 +1029,7 @@ ihre Ersatzleute für eine Amtsdauer von vier Jahren.35 Er bestimmt die
 Zahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson35
 und die Entschädigung der Ersatzleute.
 2 Ersatzleute amten nur, wenn die Ombudsperson35 ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
-3 . . .46
+3 Die Ombudsperson ist unabhängig. Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.46, 56
 
 22
 
@@ -1074,7 +1074,7 @@ b. die Behörden mit richterlicher Unabhängigkeit, soweit sie nicht
 im Bereich der Justizverwaltung tätig sind;
 48
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 23
 
@@ -1170,7 +1170,7 @@ Gesetz über die Erbschafts- und Schenkungssteuer vom 26. April 1936
 sowie das Gesetz über die Billettsteuer vom 16. Dezember 1934 werden dahin abgeändert, dass anstelle der Oberrekurskommission das
 Verwaltungsgericht tritt.
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 25
 
@@ -1259,7 +1259,7 @@ Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 30 Text siehe OS 40, 566 ff.
 2
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 27
 
@@ -1330,7 +1330,9 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 55 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September
 2012.
+56 Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl
+2012, 189). In Kraft seit 6. Mai 2013.
 
-1. 10. 12 - 78
+1. 7. 13 - 81
 
 29
