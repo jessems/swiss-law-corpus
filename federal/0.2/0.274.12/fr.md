@@ -4,8 +4,8 @@ sr: "0.274.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/467_467_485"
 title: "Convention du 1<sup>er</sup> mars 1954 relative à la procédure civile"
 lang: "fr"
-version: "2009-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20090615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20090615-fr-pdf-a.pdf"
+version: "2013-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20130506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20130506-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 5 mars 19572
 Instrument de ratification déposé par la Suisse le 6 mai 1957
 Entrée en vigueur pour la Suisse le 5 juillet 1957
 
-(Etat le 31 juillet 2009)
+(Etat le 6 mai 2013)
 
 Les Etats signataires de la présente convention,
 désirant apporter à la convention du 17 juillet 19053, relative à la procédure civile,
@@ -402,7 +402,7 @@ remise, par la voie diplomatique, à chacun des Etats représentés à la septi�
 
 Convention de 1954
 
-Champ d’application le 31 juillet 20096
+Champ d’application le 6 mai 20136
 Etats parties
 
 Ratification
@@ -410,6 +410,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Albanie
 Allemagne
 Argentine*
 Arménie
@@ -446,10 +447,8 @@ Lituanie
 Luxembourg
 Macédoine
 Maroc
-Moldova
-Monténégro
-Norvège
 
+8 avril
 2 novembre
 23 septembre
 6 mai
@@ -458,6 +457,7 @@ Norvège
 24 avril
 1er octobre
 
+2010 A
 1959
 1987 A
 1996 A
@@ -466,6 +466,7 @@ Norvège
 1958
 1993 S
 
+13 décembre
 1er janvier
 9 juillet
 29 janvier
@@ -474,6 +475,7 @@ Norvège
 23 juin
 6 mars
 
+2010
 1960
 1988
 1997
@@ -510,9 +512,6 @@ Norvège
 3 juillet
 20 mars
 17 juillet
-4 février
-1er mars
-21 mai
 
 1999
 2000 A
@@ -542,9 +541,6 @@ Norvège
 1956
 1996 S
 1972 A
-1993 A
-2007 S
-1958
 
 20 décembre
 1er mars
@@ -574,9 +570,6 @@ Norvège
 12 avril
 17 septembre
 14 septembre
-3 novembre
-3 juin
-20 juillet
 
 1999
 2001
@@ -606,16 +599,15 @@ Norvège
 1957
 1991
 1972
-1993
-2006
-1958
 
 6
 
 Entrée en vigueur
 
+RO 1968 1767, 1971 710, 1972 2827, 1973 2251, 1977 40, 1979 624, 1984 982, 1988
+2071, 1998 1851, 2003 3263, 2006 3331, 2009 3637, 2013 1477.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 11
 
@@ -630,10 +622,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Moldova
+Monténégro
+Norvège
 Ouzbékistan
 Pays-Bas
 Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pologne*
 Portugal*
 Territoires portugais
@@ -650,31 +649,59 @@ Suriname
 Turquie*
 Ukraine*
 
+4 février
+1er mars
+21 mai
 5 mars
 28 avril
 8 septembre
-29 janvier
-12 janvier
-3 juillet
+8 septembre
+8 septembre
 
+1993 A
+2007 S
+1958
 1996 A
 1959
 1967
-1986
-1963 A
+1967
 1967
 
+3 novembre
+3 juin
+20 juillet
 2 décembre
 27 juin
 2 avril
-1er janvier
-13 mars
-31 août
+2 avril
+2 avril
 
+1993
+2006
+1958
 1996
 1959
 1968
-1986
+1968
+1968
+
+8 septembre
+8 septembre
+12 janvier
+3 juillet
+
+1967
+1967
+1963 A
+1967
+
+2 avril
+2 avril
+13 mars
+31 août
+
+1968
+1968
 1963
 1967
 
@@ -738,6 +765,6 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
+anglais peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
+www.hcch.net/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
