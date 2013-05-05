@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2012-05-01"
-source: "https://zh.odat.ch/cc/611-077.html"
+version: "2013-05-06"
+source: "https://zh.odat.ch/cc/611-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -179,6 +179,10 @@ Der Regierungsrat erstellt den Budgetentwurf und legt ihn dem Kantonsrat vor.
 
 <sup>2</sup> Liegt am 1. Januar kein Budget vor, ist der Regierungsrat ermächtigt, die für die ordentliche und wirtschaftliche Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
 
+<sup>3</sup> Weist der Kantonsrat den Budgetentwurf zurück, so hat der Regierungsrat dem Kantonsrat einen überarbeiteten Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^6]
+
+<sup>4</sup> Lehnt der Kantonsrat das Budget in der Schlussabstimmung ab, so hat der Regierungsrat dem Kantonsrat einen neuen Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^6]
+
 ### 3. Nachtragskredite und Kreditüberschreitungen
 
 ###### § 20[^3] Grundsatz
@@ -338,7 +342,7 @@ Die Ausgabenbewilligung erfolgt
 
 - a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwingend erforderlich ist und namentlich der Beschaffung und Erneuerung der für die Verwaltungstätigkeit erforderlichen personellen und sachlichen Mittel dient,
 - b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen Bausubstanz nötig ist,
-- c. [^6] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
+- c. [^7] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
 - d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens betrifft.
 
 ###### § 38[^3] Verpflichtungskredit – a. Zweck
@@ -538,7 +542,7 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 - c. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens,
 - d. die Erstellung der Staatsfinanzstatistik.
 
-<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^7]
+<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^8]
 
 # F. Schlussbestimmungen
 
@@ -570,12 +574,12 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^8]: . . .[^9]
-- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^10]: . . .[^9]
-- c. [^11] Das Kantonsratsgesetz vom 5. April 1981[^12]: . . .[^9]
-- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^13]: . . .[^9]
-- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^14]: . . .[^9]
-- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^15]: . . .[^9]
+- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^9]: . . .[^10]
+- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^11]: . . .[^10]
+- c. [^12] Das Kantonsratsgesetz vom 5. April 1981[^13]: . . .[^10]
+- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^14]: . . .[^10]
+- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^15]: . . .[^10]
+- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^16]: . . .[^10]
 
 # Übergangsbestimmungen zum Inkraftsetzungsbeschluss vom 12. März 2008
 
@@ -596,13 +600,14 @@ Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK
 [^3]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^4]: Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
 [^5]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
-[^6]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
-[^7]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-[^8]: LS 131.1.
-[^9]: Text siehe OS 62, 354.
-[^10]: LS 132.2.
-[^11]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
-[^12]: LS 171.1.
-[^13]: LS 175.2.
-[^14]: LS 211.1.
-[^15]: LS 614.
+[^6]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
+[^7]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
+[^8]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
+[^9]: LS 131.1.
+[^10]: Text siehe OS 62, 354.
+[^11]: LS 132.2.
+[^12]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
+[^13]: LS 171.1.
+[^14]: LS 175.2.
+[^15]: LS 211.1.
+[^16]: LS 614.
