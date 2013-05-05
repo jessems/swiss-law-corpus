@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/131709/de"
+version: "2013-05-06"
+source: "https://www.lexfind.ch/tolv/131716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ b. Behörden und Verwaltungen des Kantons und der Gemeinden,
 c. Organisationen und Personen des öffentlichen und privaten Rechts,
 soweit sie mit der Erfüllung öffentlicher Aufgaben betraut sind.
 
-1. 1. 11 - 71
+1. 1. 14 - 83
 
 1
 
@@ -117,7 +117,7 @@ jeweiligen Stand der Technik.
 und erforderlich ist.
 2 Das Bearbeiten besonderer Personendaten bedarf einer hinreichend bestimmten Regelung in einem formellen Gesetz.
 
-1. 1. 11 - 71
+1. 1. 14 - 83
 
 3
 
@@ -217,7 +217,7 @@ tung für nicht personenbezogene Zwecke bekannt geben, sofern dies personenbezog
 nicht durch eine rechtliche Bestimmung ausgeschlossen ist.
 Zwecke
 
-1. 1. 11 - 71
+1. 1. 14 - 83
 
 5
 
@@ -303,7 +303,7 @@ ren und betrifft das Gesuch Personendaten oder als vertraulich klas- betroffener
 sifizierte Informationen, gibt das öffentliche Organ den betroffenen Dritter
 Dritten Gelegenheit zur Stellungnahme innert angemessener Frist.
 
-1. 1. 11 - 71
+1. 1. 14 - 83
 
 7
 
@@ -348,8 +348,9 @@ VII. Beauftragte oder Beauftragter für Datenschutz
 Stellung und
 Lohn
 
-§ 30.4, 19 1 Der Regierungsrat wählt eine Beauftragte oder einen
-Beauftragten für den Datenschutz auf eine Amtsdauer von vier Jahren. Die Wahl bedarf der Genehmigung durch den Kantonsrat.
+§ 30.21 1 Der Kantonsrat wählt auf Antrag des Regierungsrates
+eine Beauftragte oder einen Beauftragten für den Datenschutz auf
+eine Amtsdauer von vier Jahren.
 2 Der Lohn der oder des Beauftragten für den Datenschutz entspricht 83% des Höchstbetrags der obersten Lohnklasse der kantonalen Angestellten.
 8
 
@@ -357,15 +358,14 @@ Gesetz über die Information und den Datenschutz (IDG)
 
 170.4
 
-3 Die oder der Beauftragte für den Datenschutz ist administrativ
-der Geschäftsleitung des Kantonsrates zugeordnet. Sie oder er ist
-unabhängig.
+3 Die oder der Beauftragte für den Datenschutz ist unabhängig. Sie
+oder er ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.
 
 § 31.4 1 Das Personalrecht des Kantons findet auf die Beauftragte Personal
 oder den Beauftragten und sein Personal Anwendung. Die Bestimmungen dieses Gesetzes bleiben vorbehalten.
 2 Die oder der Beauftragte ist für die Einstellungen und Beförderungen seines Personals im Rahmen des vom Kantonsrat genehmigten
 Budgets zuständig.17
-3 Aufsichtsbehörde über die oder den Beauftragten ist die Geschäftsleitung des Kantonsrates.
+3 . . .22
 § 32.17 1 Die oder der Beauftragte ist dem Gesetz über Controlling Haushaltund Rechnungslegung (CRG)12 und den Ausführungserlassen des Regie- führung,
 Controlling und
 rungsrates zu diesem Gesetz unterstellt.
@@ -387,8 +387,10 @@ a. unterstützt und berät die öffentlichen Organe in Fragen des Datenschutzes,
 b. berät Privatpersonen über ihre Rechte,
 c. überwacht die Anwendung der Vorschriften über den Datenschutz,
 d. vermittelt zwischen betroffenen Personen und öffentlichen Organen bei Streitigkeiten betreffend den Datenschutz,
-
-1. 1. 11 - 71
+e. informiert die Öffentlichkeit über Anliegen des Datenschutzes,
+f. beurteilt Erlasse und Vorhaben, die den Datenschutz betreffen,
+g. bietet Aus- und Weiterbildungen in Fragen des Datenschutzes an.
+1. 1. 14 - 83
 
 9
 
@@ -396,9 +398,6 @@ d. vermittelt zwischen betroffenen Personen und öffentlichen Organen bei Streit
 
 Gesetz über die Information und den Datenschutz (IDG)
 
-e. informiert die Öffentlichkeit über Anliegen des Datenschutzes,
-f. beurteilt Erlasse und Vorhaben, die den Datenschutz betreffen,
-g. bietet Aus- und Weiterbildungen in Fragen des Datenschutzes an.
 Kontrollbefugnisse
 
 § 35. 1 Die oder der Beauftragte kann bei öffentlichen Organen
@@ -414,7 +413,7 @@ und Einwirkungsbefugnisse
 sind.
 2 Will das öffentliche Organ einer Empfehlung nicht folgen, erlässt
 es eine Verfügung.
-3 Die oder der Beauftragte ist berechtigt, die Verfügung nach Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 19598 anzufechten.
+3 Die oder der Beauftragte ist berechtigt, die Verfügung nach Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 19599 anzufechten.
 
 Zusammenarbeit
 
@@ -438,7 +437,8 @@ Rechtsschutz
 § 39 a.18 1 Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs
 erhoben werden.
 2 Die Schweigepflicht gemäss § 38 gilt auch für die Rechtsmittelinstanzen.
-3 Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 19598.
+3 Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 19599.
+
 10
 
 Gesetz über die Information und den Datenschutz (IDG)
@@ -462,12 +462,12 @@ bzw. § 17 Abs. 1 lit. a erfüllt sind.
 schutzgesetz» oder «Gesetz über den Schutz der Personendaten» Bezeichnungen
 ersetzt durch den Ausdruck «Gesetz über die Information und den
 Datenschutz»:
-a. Gesetz über die Auslagerung von Informatikdienstleistungen7: § 3
+a. Gesetz über die Auslagerung von Informatikdienstleistungen8: § 3
 Abs. 1 und 2,
 b. Steuergesetz14: § 122 Abs. 2.
 2 In den folgenden Gesetzen wird der Ausdruck «besonders schützenswerte Personendaten» oder «besonders schützenswerte Daten»
 ersetzt durch den Ausdruck «besondere Personendaten»:
-a. Gesetz über die Auslagerung von Informatikdienstleistungen7: § 3
+a. Gesetz über die Auslagerung von Informatikdienstleistungen8: § 3
 Abs. 1,
 b. Finanzkontrollgesetz13: § 25 Abs. 2.
 § 43. Mit Inkrafttreten dieses Gesetzes wird das Datenschutz- Aufhebung bisherigen Rechts
@@ -476,10 +476,10 @@ gesetz vom 6. Juni 1993 aufgehoben.
 Anpassung
 a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni anderer Erlasse
 19265: . . .16
-b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 19816: . . .16
-c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19598: . . .16
+b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 19817: . . .16
+c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19599: . . .16
 
-1. 1. 11 - 71
+1. 1. 14 - 83
 
 11
 
@@ -487,10 +487,10 @@ c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegege
 
 Gesetz über die Information und den Datenschutz (IDG)
 
-d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 19989: . . .16
+d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 199810: . . .16
 e. Gesetz über die Versicherungskasse für das Staatspersonal vom
-6. Juni 199310: . . .16
-f. Archivgesetz vom 24. September 199511: . . .16
+6. Juni 199311: . . .16
+f. Archivgesetz vom 24. September 19956: . . .16
 g. Gesetz über den öffentlichen Personenverkehr vom 6. März
 198815: . . .16
 h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 200612: . . .16
@@ -502,26 +502,40 @@ Inkrafttreten: 1. Oktober 2008 (OS 63, 317).
 3 ABl 2005, 1283.
 4 §§ 30–33 in Kraft seit 1. Juni 2007 (OS 62, 136).
 5 LS 131.1.
-6 LS 171.1.
-7 LS 172.71.
-8 LS 175.2.
-9 LS 177.10.
-10 LS 177.201.
-11 LS 432.11.
+6 LS 170.6.
+7 LS 171.1.
+8 LS 172.71.
+9 LS 175.2.
+10 LS 177.10.
+11 LS 177.201.
 12 LS 611.
 13 LS 614.
 14 LS 631.1.
 15 LS 740.1.
 16 Text siehe OS 62, 121.
-17 Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit
+2
+
+12
+
+Gesetz über die Information und den Datenschutz (IDG)
+
+170.4
+
+17
+
+Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit
 1. Oktober 2008 (OS 63, 317).
 18 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
 19 Fassung gemäss G vom 12. April 2010 (OS 65, 518; ABl 2009, 2315). In Kraft
 seit 1. September 2010.
 20 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
-und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 570; ABl 2009, 1489).
-In Kraft seit 1. Januar 2011.
-2
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 570; ABl 2009, 1489;
+ABl 2010, 513). In Kraft seit 1. Januar 2011.
+21 Fassung gemäss Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl
+2012, 189). In Kraft seit 6. Mai 2013.
+22 Aufgehoben durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149;
+ABl 2012, 189). In Kraft seit 6. Mai 2013.
+1. 1. 14 - 83
 
-12
+13
