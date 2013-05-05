@@ -4,8 +4,8 @@ sr: "0.211.231.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/181_191_191"
 title: "Übereinkommen vom 5. Oktober 1961 über die Zuständigkeit der Behörden und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20090701-de-pdf-a.pdf"
+version: "2013-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20130506/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20130506-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 27. September 19663
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Dezember 1966
 In Kraft getreten für die Schweiz am 4. Februar 1969
 
-(Stand am 1. Juli 2009)
+(Stand am 6. Mai 2013)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 vom Wunsche geleitet, gemeinsame Bestimmungen über die Zuständigkeit der
@@ -103,8 +103,7 @@ anderen Staate als im Staat, in dem sie getroffen worden sind, so bestimmen sich
 ihre Anerkennung und Vollstreckung entweder nach dem innerstaatlichen Recht des
 Staates, in dem die Vollstreckung beantragt wird, oder nach internationalen Übereinkünften.
 Art. 8
-Unbeschadet der Bestimmungen der Artikel 3, 4 und 5 Absatz 3 dieses Übereinkommens können die Behörden des Staates, in dem der Minderjährige seinen
-gewöhnlichen Aufenthalt hat, Schutzmassnahmen ergreifen, wenn der Minderjährige
+Unbeschadet der Bestimmungen der Artikel 3, 4 und 5 Absatz 3 dieses Übereinkommens können die Behörden des Staates, in dem der Minderjährige seinen gewöhnlichen Aufenthalt hat, Schutzmassnahmen ergreifen, wenn der Minderjährige
 in seiner Person oder in seinem Vermögen ernsthaft gefährdet ist.
 Die Behörden der anderen Vertragsstaaten sind nicht verpflichtet, diese Massnahmen anzuerkennen.
 Art. 9
@@ -186,8 +185,7 @@ sechzigsten Tage nach Hinterlegung seiner Ratifikationsurkunde in Kraft.
 Art. 21
 Jeder Staat, der auf der Neunten Tagung der Haager Konferenz für internationales
 Privatrecht nicht vertreten war, kann diesem Übereinkommen beitreten, nachdem es
-gemäss Artikel 20 Absatz 1 in Kraft getreten ist. Die Beitrittsurkunde ist beim
-Ministerium für Auswärtige Angelegenheiten der Niederlande zu hinterlegen.
+gemäss Artikel 20 Absatz 1 in Kraft getreten ist. Die Beitrittsurkunde ist beim Ministerium für Auswärtige Angelegenheiten der Niederlande zu hinterlegen.
 Der Beitritt wirkt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die erklärt haben, diesen Beitritt anzunehmen. Die Annahmeerklärung
 ist dem Ministerium für Auswärtige Angelegenheiten der Niederlande zu notifizieren.
 Das Übereinkommen tritt zwischen dem beitretenden Staat und dem Staat, der
@@ -213,8 +211,7 @@ ausgedehnt werden.
 Wird die Erklärung über die Ausdehnung durch einen Staat abgegeben, der das
 Übereinkommen unterzeichnet und ratifiziert hat, so tritt das Übereinkommen für
 die in Betracht kommenden Gebiete gemäss Artikel 20 in Kraft. Wird die Erklärung
-über die Ausdehnung durch einen Staat abgegeben, der dem Übereinkommen beigetreten ist, so tritt das Übereinkommen für die in Betracht kommenden Gebiete
-gemäss Artikel 21 in Kraft.
+über die Ausdehnung durch einen Staat abgegeben, der dem Übereinkommen beigetreten ist, so tritt das Übereinkommen für die in Betracht kommenden Gebiete gemäss Artikel 21 in Kraft.
 Art. 23
 Jeder Staat kann spätestens bei der Ratifizierung oder beim Beitritt die in den Artikeln 13 Absatz 3 und 15 Absatz 1 dieses Übereinkommens vorgesehenen Vorbehalte
 machen. Andere Vorbehalte sind nicht zulässig.
@@ -290,7 +287,7 @@ beglaubigte Abschrift auf diplomatischem Wege übermittelt wird.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 20. September 20055
+Geltungsbereich am 6. Mai 20135
 Vertragsstaaten
 
 China
@@ -302,8 +299,11 @@ Lettland
 Litauen*
 Luxemburg*
 Niederlande
-Arubab
-Niederländische Antillen
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Österreich
 Polen*
 Portugal
@@ -340,8 +340,27 @@ Inkrafttreten
 1967
 20. Juli
 1971
-29. Januar
-1986
+20. Juli
+1971
+20. Juli
+1971
+
+20. Dezember 1999
+17. September 1971
+10. November 1972
+23. April
+1995
+25. März
+2001
+22. Dezember 2001
+4. Februar
+1969
+18. September 1971
+18. September 1971
+18. September 1971
+
+20. Juli
+1971
 20. Juli
 1971
 12. März
@@ -357,19 +376,7 @@ Inkrafttreten
 25. August
 1983 B
 
-20. Dezember 1999
-17. September 1971
-10. November 1972
-23. April
-1995
-25. März
-2001
-22. Dezember 2001
-4. Februar
-1969
 18. September 1971
-1. Januar
-1986
 18. September 1971
 11. Mai
 1975
@@ -389,8 +396,8 @@ Inkrafttreten
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Haager Konferenz:
-http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 Vom 4. Febr. 1969 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
 Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
@@ -401,5 +408,6 @@ die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. bet
 die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
 Niederlande.
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1976 1844, 1982 1074, 1984 990, 1986 1817, 1988 2024, 1991 906, 1995 1191,
+2005 4759 und 2013 1469. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).

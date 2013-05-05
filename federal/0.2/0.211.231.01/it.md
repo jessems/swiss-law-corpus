@@ -4,8 +4,8 @@ sr: "0.211.231.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/181_191_191"
 title: "Convenzione del 5 ottobre 1961 concernente la competenza delle autorità e la legge applicabile in materia di protezione di minorenni"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20090701-it-pdf-a.pdf"
+version: "2013-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20130506/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20130506-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 27 settembre 19664
 Istrumento di ratificazione depositato dalla Svizzera il 9 dicembre 1966
 Entrata in vigore per la Svizzera il 4 febbraio 1969
 
-(Stato 1° luglio 2009)
+(Stato 6 maggio 2013)
 
 Gli Stati firmatari della presente Convenzione,
 animati dal desiderio di stabilire delle disposizioni comuni circa la competenza delle
@@ -49,7 +49,7 @@ Raccolta.
 2
 Nel suo campo d’applicazione per materia la Conv. del 25 ott. 1980 sugli aspetti civili del
 rapimento internazionale di minori prevale sulla presente convenzione fra gli Stati Parti
-alle due convenzioni (RS 0.211.230.02 art. 34).
+alle due Conv. (RS 0.211.230.02 art. 34).
 3
 La presente Conv. s'applica solo a quegli Stati non parti della Conv. del 19 ott. 1996
 (RS 0.211.231.011 art. 51).
@@ -261,7 +261,7 @@ Conferenza dell’Aia di diritto internazionale privato.
 Competenza delle autorità e L applicabile
 in materia di protezione dei minorenni
 
-Campo d’applicazione il 20 settembre 2005
+Campo d’applicazione il 6 maggio 20136
 Stati partecipanti
 
 Ratifica
@@ -277,8 +277,11 @@ Lettonia
 Lituania*
 Lussemburgo*
 Paesi Bassi
-Antille olandesi
-Arubab
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia*
 Portogallo
 Territori portoghesi
@@ -303,13 +306,7 @@ Turchia*
 13 ottobre
 20 luglio
 20 luglio
-29 gennaio
-26 maggio
-6 dicembre
-31 gennaio
-22 maggio
-9 dicembre
-25 agosto
+20 luglio
 
 1999
 1972
@@ -320,13 +317,7 @@ Turchia*
 1967
 1971
 1971
-1986
-1993 A
-1968
-1969 A
-1987
-1966
-1983 A
+1971
 
 20 dicembre
 10 novembre
@@ -337,13 +328,7 @@ Turchia*
 4 febbraio
 18 settembre
 18 settembre
-1° gennaio
-25 luglio
-4 febbraio
-1° aprile
-21 luglio
-4 febbraio
-24 ottobre
+18 settembre
 
 1999
 1972
@@ -354,7 +339,37 @@ Turchia*
 1969
 1971
 1971
-1986
+1971
+
+20 luglio
+20 luglio
+26 maggio
+6 dicembre
+31 gennaio
+22 maggio
+9 dicembre
+25 agosto
+
+1971
+1971
+1993 A
+1968
+1969 A
+1987
+1966
+1983 A
+
+18 settembre
+18 settembre
+25 luglio
+4 febbraio
+1° aprile
+21 luglio
+4 febbraio
+24 ottobre
+
+1971
+1971
 1993
 1969
 1969
@@ -366,21 +381,24 @@ Turchia*
 
 a
 
-b
+6
 
 Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazione non sono pubblicate nella RU. I testi francesi, ed inglesi, si
 possono consultare sul Sito Internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+www.hcch.net/index_fr.php od ottenere presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 Dal 4 feb. 1969 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 30 set. 1999, la Conv. è applicabile anche alla RAS Macao dal
 20 dic. 1999.
-Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
-unicamente sulle relazioni di diritto costituzionale interne al Regno
+
+RU 1976 1844, 1982 1074, 1984 990, 1986 1817, 1988 2024, 1991 906, 1995 1191, 2005
+4759 e 2013 1469.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
