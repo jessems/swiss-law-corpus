@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/128404/de"
+version: "2013-05-06"
+source: "https://www.lexfind.ch/tolv/128407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 7. 12 - 77
+1. 7. 13 - 81
 
 1
 
@@ -146,7 +146,7 @@ die Leistungen vergleichbarer Leistungserbringer, soweit dies zweckmässig und m
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 7. 12 - 77
+1. 7. 13 - 81
 
 3
 
@@ -219,6 +219,11 @@ Bei Nachträgen für Investitionsausgaben gilt Abs. 2 sinngemäss.
 § 19.12 1 Der Kantonsrat setzt das Budget bis 31. Dezember fest. Beschluss
 2 Liegt am 1. Januar kein Budget vor, ist der Regierungsrat ermächtigt, die für die ordentliche und wirtschaftliche Verwaltungstätigkeit
 unerlässlichen Ausgaben zu tätigen.
+3 Weist der Kantonsrat den Budgetentwurf zurück, so hat der Regierungsrat dem Kantonsrat einen überarbeiteten Budgetentwurf innert
+sieben Kalenderwochen zu unterbreiten.16
+4 Lehnt der Kantonsrat das Budget in der Schlussabstimmung ab,
+so hat der Regierungsrat dem Kantonsrat einen neuen Budgetentwurf
+innert sieben Kalenderwochen zu unterbreiten.16
 3. Nachtragskredite und Kreditüberschreitungen
 § 20.12
 werden.
@@ -234,13 +239,8 @@ schreitungen bewilligen:
 a. bei dringlichen Vorhaben, wenn der Aufschub für den Kanton nachteilige Folgen hätte,
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
-d. für durchlaufende Beiträge,
-e. für Abschreibungen sowie Wertberichtigungen.
-2 Kreditüberschreitungen sind nur zulässig, falls die Kompensation
-innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen
-hätte.
 
-1. 7. 12 - 77
+1. 7. 13 - 81
 
 5
 
@@ -248,6 +248,11 @@ hätte.
 
 Gesetz über Controlling und Rechnungslegung (CRG)
 
+d. für durchlaufende Beiträge,
+e. für Abschreibungen sowie Wertberichtigungen.
+2 Kreditüberschreitungen sind nur zulässig, falls die Kompensation
+innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen
+hätte.
 3 Die vom Regierungsrat bewilligten Kreditüberschreitungen werden dem Kantonsrat in den Zwischenberichten und im Geschäftsbericht zur Kenntnis gebracht.
 
 IV. Rücklagen und Kreditübertragung
@@ -316,7 +321,7 @@ gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 7. 12 - 77
+1. 7. 13 - 81
 
 7
 
@@ -404,7 +409,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 7. 12 - 77
+1. 7. 13 - 81
 
 9
 
@@ -498,7 +503,7 @@ veräussert werden können. Das Verwaltungsvermögen umfasst jene
 Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung
 dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 7. 12 - 77
+1. 7. 13 - 81
 
 11
 
@@ -583,7 +588,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 7. 12 - 77
+1. 7. 13 - 81
 
 13
 
@@ -670,7 +675,7 @@ für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung
 2008 durch den Kantonsrat weiter.
 Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung
 entfernt.
-1. 7. 12 - 77
+1. 7. 13 - 81
 
 15
 
@@ -704,6 +709,8 @@ Kraft seit 1. April 2009.
 Kraft seit 1. April 2009.
 15 Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In
 Kraft seit 1. Mai 2012.
+16 Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl
+2012, 189). In Kraft seit 6. Mai 2013.
 2
 
 16
