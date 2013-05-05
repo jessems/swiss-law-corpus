@@ -4,13 +4,14 @@ sr: "0.274.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/467_467_485"
 title: "Convenzione del 1<sup>o</sup> marzo 1954 relativa alla procedura civile"
 lang: "it"
-version: "2009-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20090615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20090615-it-pdf-a.pdf"
+version: "2013-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20130506/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20130506-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.274.12
 Traduzione1
+
+0.274.12
 
 Convenzione relativa alla procedura civile2
 Conchiusa all’Aia il 1° marzo 1954
@@ -18,7 +19,7 @@ Approvata dall’Assemblea federale il 5 marzo 19573
 Istrumento di ratificazione depositato dalla Svizzera il 6 maggio 1957
 Entrata in vigore per la Svizzera il 5 luglio 1957
 
-(Stato 31 luglio 2009)
+(Stato 6 maggio 2013)
 
 Gli Stati firmatari della presente convenzione,
 animati dal desiderio di apportare alla convenzione del 17 luglio 19054 relativa alla
@@ -46,7 +47,7 @@ RU 1957 485; FF 1956 II 285 ediz. ted. 289 ediz. franc.
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Le modificazioni rispetto alla conv. del 1905 sono stampate in carattere corsivo.
+Le mod. rispetto alla Conv. del 1905 sono stampate in carattere corsivo.
 3
 RU 1957 483
 4
@@ -401,7 +402,7 @@ sarà trasmessa, per via diplomatica, a ciascuno degli Stati rappresentati alla 
 
 Conv. del 1954
 
-Campo d'applicazione il 31 luglio 20097
+Campo d’applicazione il 6 maggio 20137
 Stati partecipanti
 
 Ratifica
@@ -409,6 +410,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Argentina*
 Armenia
 Austria
@@ -445,9 +447,8 @@ Lussemburgo
 Macedonia
 Marocco
 Moldova
-Montenegro
-Norvegia
 
+8 aprile
 23 settembre
 6 maggio
 1° marzo
@@ -456,6 +457,7 @@ Norvegia
 1° ottobre
 28 gennaio
 
+2010 A
 1987 A
 1996 A
 1956
@@ -464,6 +466,7 @@ Norvegia
 1993 S
 1993 S
 
+13 dicembre
 9 luglio
 29 gennaio
 12 aprile
@@ -472,6 +475,7 @@ Norvegia
 6 marzo
 1° gennaio
 
+2010
 1988
 1997
 1957
@@ -508,8 +512,6 @@ Norvegia
 20 marzo
 17 luglio
 4 febbraio
-1° marzo
-21 maggio
 
 1999
 2000 A
@@ -539,8 +541,6 @@ Norvegia
 1996 S
 1972 A
 1993 A
-2007 S
-1958
 
 20 dicembre
 1° marzo
@@ -570,8 +570,6 @@ Norvegia
 17 settembre
 14 settembre
 3 novembre
-3 giugno
-20 luglio
 
 1999
 2001
@@ -601,15 +599,15 @@ Norvegia
 1991
 1972
 1993
-2006
-1958
 
 7
 
 Entrata in vigore
 
+RU 1968 1692, 1971 710, 1972 2607, 1973 2251, 1977 40, 1979 624, 1984 982, 1988
+2071, 1998 1851, 2003 3263, 2006 3331, 2009 3637 e 2013 1477.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -624,9 +622,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Montenegro
+Norvegia
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia*
 Portogallo*
 Territori portoghesi d'oltremare
@@ -644,9 +647,32 @@ Ucraina*
 Ungheria
 Uzbekistan
 
+1° marzo
+21 maggio
 28 aprile
 8 settembre
-29 gennaio
+8 settembre
+
+2007 S
+1958
+1959
+1967
+1967
+
+3 giugno
+20 luglio
+27 giugno
+2 aprile
+2 aprile
+
+2006
+1958
+1959
+1968
+1968
+
+8 settembre
+8 settembre
 12 gennaio
 3 luglio
 25 settembre
@@ -664,15 +690,8 @@ Uzbekistan
 21 dicembre
 5 marzo
 
-*
-
-12
-
-Entrata in vigore
-
-1959
 1967
-1986
+1967
 1963 A
 1967
 1967
@@ -690,9 +709,8 @@ Entrata in vigore
 1965 A
 1996 A
 
-27 giugno
 2 aprile
-1° gennaio
+2 aprile
 13 marzo
 31 agosto
 23 aprile
@@ -710,9 +728,8 @@ Entrata in vigore
 18 febbraio
 2 dicembre
 
-1959
 1968
-1986
+1968
 1963
 1967
 1968
@@ -730,8 +747,14 @@ Entrata in vigore
 1966
 1996
 
+*
+
+12
+
+Entrata in vigore
+
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+dell’Aja: www.hcch.net/index_fr.php oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
