@@ -4,8 +4,8 @@ sr: "0.211.231.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/181_191_191"
 title: "Convention du 5 octobre 1961 concernant la compétence des autorités et la loi applicable en matière de protection des mineurs"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20090701-fr-pdf-a.pdf"
+version: "2013-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20130506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20130506-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 septembre 19663
 Instrument de ratification déposé par la Suisse le 9 décembre 1966
 Entrée en vigueur pour la Suisse le 4 février 1969
 
-(Etat le 1er juillet 2009)
+(Etat le 6 mai 2013)
 
 Les Etats signataires de la présente Convention,
 Désirant établir des dispositions communes concernant la compétence des autorités
@@ -48,7 +48,7 @@ Dans les matières auxquelles elle s’applique, la conv. du 25 oct. 1980 sur le
 civils de l’enlèvement international d’enfants prévaut sur la présente convention, entre les
 Etats Parties aux deux conventions (art. 34 de ladite convention RS 0.211.230.02).
 2
-Ne s'applique qu'aux Etats qui ne sont pas parties à la conv. du 19 oct. 1996
+Ne s’applique qu’aux Etats qui ne sont pas parties à la conv. du 19 oct. 1996
 (RS 0.211.231.011 art. 51).
 3
 RO 1969 190
@@ -287,7 +287,7 @@ remise, par la voie diplomatique, à chacun des Etats représentés à la Neuvi�
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d’application le 20 septembre 2005
+Champ d’application le 6 mai 20135
 Etats parties
 
 Ratification
@@ -305,7 +305,11 @@ Lituanie*
 Luxembourg*
 Pays-Bas
 Antilles néerlandaises
-Arubab
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pologne*
 Portugal
 Territoires portugais
@@ -331,12 +335,8 @@ Turquie*
 13 octobre
 20 juillet
 20 juillet
-29 janvier
-26 mai
-6 décembre
-31 janvier
-9 décembre
-25 août
+20 juillet
+20 juillet
 
 1999
 1987
@@ -347,12 +347,8 @@ Turquie*
 1967
 1971
 1971
-1986
-1993 A
-1968
-1969 A
-1966
-1983 A
+1971
+1971
 
 20 décembre
 21 juillet
@@ -363,22 +359,8 @@ Turquie*
 4 février
 18 septembre
 18 septembre
-1er janvier
-25 juillet
-4 février
-1er avril
-4 février
-24 octobre
-
-*
-
-a
-
-b
-
-8
-
-Entrée en vigueur
+18 septembre
+18 septembre
 
 1999
 1987
@@ -389,23 +371,63 @@ Entrée en vigueur
 1969
 1971
 1971
-1986
+1971
+1971
+
+20 juillet
+20 juillet
+26 mai
+6 décembre
+31 janvier
+9 décembre
+25 août
+
+1971
+1971
+1993 A
+1968
+1969 A
+1966
+1983 A
+
+18 septembre
+18 septembre
+25 juillet
+4 février
+1er avril
+4 février
+24 octobre
+
+1971
+1971
 1993
 1969
 1969
 1969
 1983
 
+*
+
+a
+
+5
+
+8
+
+Entrée en vigueur
+
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
+anglais peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
+www.hcch.net/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
 Du 4 février 1969 au 19 déc. 1999, la Convention était applicable à Macao sur la base
 d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
 est devenue une Région administrative spéciale (RAS) de la République populaire de
 Chine. En vertu de la déclaration chinoise du 30 sept. 1999, la Convention est également
 applicable à la RAS Macao à partir du 20 déc. 1999.
-Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume.
+
+RO 1976 1844, 1982 1074, 1984 990, 1986 1817, 1988 2024, 1991 906, 1995 1191,
+2005 4759, 2013 1469.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
