@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2012-12-12"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4152/show_as_json"
+version: "2013-05-07"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4155/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsgesetz
 
-Vom 24.09.1989 (Stand 12.12.2012)
+Vom 24.09.1989 (Stand 07.05.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -103,6 +103,7 @@ beschliesst:
 - f) genehmigt die Verhandlungsprotokolle des Rates;
 - g) erledigt weitere ihm vom Rat übertragene Aufgaben;
 - h)\* entscheidet über die Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom 27. September 1992.
+- i)\* ist ermächtigt, Verträge im Sinne von § 45<sup>quater</sup> Absatz 2 abzuschliessen.
 
 <sup>2</sup> Die Ratsleitung ist ermächtigt, Vernehmlassungen zu Beschwerden in öffentlich-rechtlichen Angelegenheiten bzw. zu subsidiären Verfassungsbeschwerden gegen kantonsrätliche Erlasse oder Beschlüsse an das Bundesgericht zu richten oder dem Regierungsrat hierfür Auftrag und Vollmacht zu erteilen.\*
 
@@ -127,7 +128,8 @@ beschliesst:
 - a) Kanzleidienst;
 - b) Weibeldienst in den Ratssitzungen;
 - c) Protokolldienst;
-- d) Rechtsberatungs- und Dokumentationsdienst.
+- d)\* Rechtsberatungs- und Dokumentationsdienst;
+- e)\* Fachdienst wirkungsorientierte Verwaltungsführung (WoV-Fachdienst).
 
 ###### § 14 4. Fraktionen
 
@@ -258,7 +260,8 @@ beschliesst:
 - a) Akten, auf welche die Beratungsunterlagen des Regierungsrates Bezug nehmen;
 - b) Akten, die bei der Vorbereitung von Rechtsetzungs- oder Finanzvorlagen in der kantonalen Verwaltung erstellt worden sind;
 - c) Gutachten, statistische Erhebungen und verwaltungsinterne Untersuchungen über generelle Fragen des Vollzugs in einem bestimmten Aufgabenbereich;
-- d) generelle Weisungen über den Vollzug bestimmter Erlasse.
+- d)\* generelle Weisungen über den Vollzug bestimmter Erlasse;
+- e)\* öffentliche Regierungsratsbeschlüsse; bei nicht öffentlichen Regierungsratsbeschlüssen entscheidet die Staatskanzlei, ob der Entscheid durch Abdecken, Anonymisierung oder Weglassen gewisser Stellen öffentlich gemacht werden kann.
 
 <sup>2</sup> Vom Einsichtsrecht ausgeschlossen sind Akten, aus denen die Stellungnahme der einzelnen Departementsvorsteher zu einem bestimmten Geschäft unmittelbar hervorgehen.
 
@@ -280,29 +283,26 @@ beschliesst:
 - a) vom Regierungsrat oder vom zuständigen Departementsvorsteher zu einem Beratungsgegenstand Berichte und Unterlagen verlangen;
 - b) im Einverständnis mit dem zuständigen Departementsvorsteher Sachbearbeiter der Verwaltung zum Geschäft befragen;
 - c) Besichtigungen vornehmen;
-- d) im Einvernehmen mit der Ratsleitung aussenstehende Sachverständige beiziehen.
+- d)\* im Einvernehmen mit der Ratsleitung aussenstehende Sachverständige beiziehen;
+- e)\* in alle Regierungsratsbeschlüsse Einsicht nehmen, die ihren Sachbereich betreffen.
 
 <sup>2</sup> Die Aufsichtskommissionen (§§ 46 ff.) und parlamentarische Untersuchungskommissionen (§§ 52 ff.) erhalten alle Auskünfte und Akten, die sie zur Erfüllung ihres Auftrages benötigen.
 
+<sup>2<sup>bis</sup></sup> Die Präsidenten der Aufsichtskommissionen und der parlamentarischen Untersuchungskommissionen können alle Regierungsratsbeschlüsse zu Themen, die sie in der Kommission zur Sprache bringen wollen, verlangen. Sie müssen die gewünschten Regierungsratsbeschlüsse zumindest dem Gegenstand nach bezeichnen. Allgemein formulierte Sammelanfragen sind nicht zulässig.\*
+
 <sup>3</sup> Der Departementsvorsteher kann an der Befragung von Beamten seines Departementes und von Sachverständigen teilnehmen, Fragen stellen und ergänzende Auskünfte erteilen.
 
-###### § 32 b) Befreiung vom Amtsgeheimnis im Allgemeinen
+###### § 32\* …
 
-<sup>1</sup> Die Befreiung vom Amtsgeheimnis richtet sich nach der Staatspersonalgesetzgebung.\*
+###### § 33\* …
 
-<sup>2</sup> Die Behörde darf am Amtsgeheimnis nur festhalten, soweit die Geheimhaltung zur Wahrung überwiegender öffentlicher Interessen, zum Schutz der Persönlichkeit von Privaten oder aus Rücksicht auf ein hängiges Verfahren geboten ist.
+###### § 34\* c) Amtsgeheimnis\*
 
-<sup>3</sup> Wenn die Behörde am Amtsgeheimnis festhält, begründet sie ihren Entscheid zuhanden der Kommission. Sie kann anstelle der Erteilung von Auskünften oder der Herausgabe von Akten einen besonderen Bericht erstatten.
+<sup>1</sup> Kommissionsmitglieder, andere Teilnehmer an Kommissionssitzungen oder von der Kommission beauftragte Sachverständige sind an das Amtsgeheimnis gebunden, soweit sie Kenntnis von Äusserungen oder Akten erhalten, die dem Amtsgeheimnis unterstehen.\*
 
-<sup>4</sup> Hält eine Aufsichtskommission nach dem Entscheid der Behörde gemäss Absatz 3 an einem Akteneinsichtsbegehren fest, sind ihr die Akten zu überweisen.
+<sup>2</sup> Für die Erteilung von Auskünften an parlamentarische Kommissionen im Rahmen dieses Gesetzes müssen Behördemitglieder und Staatsbedienstete nicht vom Amtsgeheimnis entbunden werden.\*
 
-###### § 33 gegenüber parlamentarischen Untersuchungskommissionen
-
-<sup>1</sup> Für die Erteilung von Auskünften an parlamentarische Untersuchungskommissionen (§ 52 ff.) müssen Behördemitglieder und Staatsangestellte nicht vom Amtsgeheimnis entbunden werden.
-
-###### § 34\* c) Wahrung des Amtsgeheimnisses
-
-<sup>1</sup> Kommissionsmitglieder, andere Teilnehmer an Kommissionssitzungen oder von der Kommission beauftragte Sachverständige sind an das Amtsgeheimnis gebunden, soweit sie Kenntnis von Äusserungen oder Akten erhalten, die dem Amtsgeheimnis unterstehen..
+<sup>3</sup> Behördemitglieder und Staatsbedienstete teilen den Kommissionsmitgliedern mit, welche Informationen dem Amtsgeheimnis unterstehen.\*
 
 # 6. Verhandlungsgegenstände
 
@@ -320,7 +320,15 @@ beschliesst:
 
 <sup>1</sup> Die Interpellation ist die Aufforderung an den Regierungsrat, über einen kantonale Interessen betreffenden Gegenstand Auskunft zu erteilen.
 
-<sup>2</sup> Interpellationen sind in der Regel in der nächsten Session zu behandeln. Zwei Drittel der anwesenden Mitglieder können die sofortige Behandlung beschliessen.
+<sup>2</sup> Interpellationen sind vom Regierungsrat bis zur nächsten Session schriftlich zu beantworten und werden in der Regel in dieser Session traktandiert.\*
+
+###### § 37<sup>bis</sup>\* Dringliche Vorstösse
+
+<sup>1</sup> Auf Antrag des Urhebers kann der Kantonsrat mit Zustimmung von zwei Dritteln der anwesenden Mitglieder einen Vorstoss dringlich erklären.
+
+<sup>2</sup> Dringlich erklärte Aufträge werden in der nächsten auf die Einreichung und Begründung folgenden Session behandelt.
+
+<sup>3</sup> Dringlich erklärte Interpellationen werden in der gleichen Session behandelt, in der sie eingereicht werden.
 
 ###### § 38 Kleine Anfrage
 
@@ -398,7 +406,7 @@ beschliesst:
 
 <sup>1</sup> Hat der Regierungsrat eine Verordnung oder Verordnungsänderung beschlossen, stellt er den Text den Ratsmitgliedern zu.
 
-<sup>2</sup> Innert 60 Tagen seit dem Versand kann jedes Ratsmitglied gegen die Verordnung oder Verordnungsänderung schriftlich Einspruch erheben. Der Einspruch ist nach Möglichkeit kurz zu begründen.
+<sup>2</sup> Innert 60 Tagen seit Beschlussdatum kann jedes Ratsmitglied gegen die Verordnung oder Verordnungsänderung schriftlich Einspruch erheben. Findet in dieser Zeit keine Session statt, verlängert sich die Einspruchsfrist bis zum letzten Tag der nächsten Session. Der Einspruch ist kurz zu begründen.\*
 
 <sup>3</sup> Erheben mindestens 17 Ratsmitglieder Einspruch, entscheidet der Rat über die Bestätigung des Einspruchs in der Regel in der nächsten Session.\*
 
@@ -428,6 +436,49 @@ beschliesst:
 - f) Geschäftsbericht
 
 gelten die Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsführung.
+
+# 6<sup>bis</sup> Planung und Steuerung\*
+
+###### § 45<sup>ter</sup>\* Rollende Vorlagenplanung
+
+<sup>1</sup> Der Regierungsrat informiert die Ratsleitung semesterweise jeweils per 1. April und 1. Oktober über alle laufenden und geplanten Rechtsetzungsprojekte.
+
+<sup>2</sup> Die Information umfasst die Termine der wichtigsten Verfahrensschritte sowie Erläuterungen zu allfälligen Verzögerungen.
+
+# 6<sup>ter</sup> Grenzüberschreitende Zusammenarbeit und Staatsverträge\*
+
+###### § 45<sup>quater</sup>\* Grenzüberschreitende Zusammenarbeit
+
+<sup>1</sup> Der Kantonsrat verfolgt die Entwicklung der interkantonalen und internationalen Zusammenarbeit des Kantons und wirkt bei der Willensbildung zu Grundsatzfragen und bei politisch wichtigen Entscheiden mit.
+
+<sup>2</sup> Er kann mit anderen Parlamenten Verträge abschliessen, die der gemeinsamen Interessenvertretung oder koordinierten Stellungnahme bei der Schaffung von interkantonalem Recht dienen.
+
+###### § 45<sup>quinquies</sup>\* Rolle der Kommissionen
+
+<sup>1</sup> Die Kommissionen verfolgen in ihren Sachbereichen die Entwicklung der interkantonalen und internationalen Zusammenarbeit des Kantons.
+
+<sup>2</sup> Sie wirken bei der Willensbildung mit, indem sie Stellungnahmen zuhanden des Regierungsrates beschliessen.
+
+###### § 45<sup>sexies</sup>\* Information der Kommissionen über Staatsverträge
+
+<sup>1</sup> Der Regierungsrat informiert die zuständige Kommission laufend über Vorhaben der interkantonalen und internationalen Zusammenarbeit.
+
+<sup>2</sup> Die Kommission erhält vom Regierungsrat auf Anfrage weitere Auskünfte und kann Einsicht nehmen in die Protokolle und Vertragsentwürfe.
+
+###### § 45<sup>septies</sup>\* Konsultation des Kantonsrates
+
+<sup>1</sup> Ab Aufnahme von Verhandlungen über den Abschluss von interkantonalen Verträgen oder die Mitwirkung in interkantonalen Gremien konsultiert der Regierungsrat die zuständige Kommission des Kantonsrates, wenn
+
+- a) der Vertrag der Genehmigung des Kantonsrates unterliegt,
+- b) der Entscheid Verfassungs- oder Gesetzesrang oder den Rang einer gesetzesvertretenden Verordnung hat.
+
+<sup>2</sup> Die Kommission kann eine Konsultation verlangen, wenn sie die Voraussetzungen von Absatz 1 als erfüllt betrachtet.
+
+<sup>3</sup> Nach der Konsultation informiert der Regierungsrat die Kommission laufend über den Verlauf der Verhandlungen und hört sie vor wichtigen Verhandlungsschritten an.
+
+###### § 45<sup>octies</sup>\* Amtsgeheimnis
+
+<sup>1</sup> Konsultation und Information gemäss den Bestimmungen dieses Kapitels unterstehen dem Amtsgeheimnis; § 34 ist anwendbar.
 
 # 7. Oberaufsicht
 
@@ -621,6 +672,31 @@ GS 91, 464
 | 12.12.2012 | 12.12.2012 | § 7 Abs. 1 | geändert | GS 2012, 83 |
 | 12.12.2012 | 12.12.2012 | § 7 Abs. 2 | geändert | GS 2012, 83 |
 | 12.12.2012 | 12.12.2012 | § 7<sup>bis</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 10 Abs. 1, i) | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 13 Abs. 1, d) | geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 13 Abs. 1, e) | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 29 Abs. 1, d) | geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 29 Abs. 1, e) | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 31 Abs. 1, d) | geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 31 Abs. 1, e) | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 31 Abs. 2<sup>bis</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 32 | aufgehoben | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 33 | aufgehoben | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 34 | Sachüberschrift geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 34 Abs. 1 | geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 34 Abs. 2 | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 34 Abs. 3 | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 37 Abs. 2 | geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 37<sup>bis</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 44 Abs. 2 | geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | Titel 6<sup>bis</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 45<sup>ter</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | Titel 6<sup>ter</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 45<sup>quater</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 45<sup>quinquies</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 45<sup>sexies</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 45<sup>septies</sup> | eingefügt | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 45<sup>octies</sup> | eingefügt | GS 2012, 83 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -636,7 +712,10 @@ GS 91, 464
 | § 7<sup>bis</sup> | 12.12.2012 | 12.12.2012 | eingefügt | GS 2012, 83 |
 | § 10 Abs. 1, b) | 19.06.2002 | 03.05.2005 | geändert | - |
 | § 10 Abs. 1, h) | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
+| § 10 Abs. 1, i) | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 10 Abs. 2 | 24.01.2012 | 18.05.2012 | geändert | GS 2012, 6 |
+| § 13 Abs. 1, d) | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
+| § 13 Abs. 1, e) | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 17 Abs. 2 | 21.02.2001 | 01.01.2003 | geändert | - |
 | § 18 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
 | § 25 Abs. 1, e) | 21.02.2001 | 01.01.2003 | geändert | - |
@@ -646,10 +725,23 @@ GS 91, 464
 | § 28 Abs. 1 | 04.12.2007 | 01.01.2008 | geändert | - |
 | § 28 Abs. 2 | 19.06.2002 | 03.05.2005 | geändert | - |
 | § 28 Abs. 3 | 19.06.2002 | 03.05.2005 | geändert | - |
+| § 29 Abs. 1, d) | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
+| § 29 Abs. 1, e) | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 31 Abs. 1, d) | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
+| § 31 Abs. 1, e) | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 31 Abs. 2<sup>bis</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 32 | 12.12.2012 | 07.05.2013 | aufgehoben | GS 2012, 83 |
 | § 32 Abs. 1 | 21.02.2001 | 01.01.2003 | geändert | - |
+| § 33 | 12.12.2012 | 07.05.2013 | aufgehoben | GS 2012, 83 |
 | § 34 | 03.09.2003 | 01.01.2005 | totalrevidiert | - |
+| § 34 | 12.12.2012 | 07.05.2013 | Sachüberschrift geändert | GS 2012, 83 |
+| § 34 Abs. 1 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
+| § 34 Abs. 2 | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 34 Abs. 3 | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 35 | 03.09.2003 | 01.01.2005 | totalrevidiert | - |
 | § 36 | 03.09.2003 | 01.01.2005 | aufgehoben | - |
+| § 37 Abs. 2 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
+| § 37<sup>bis</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 38<sup>bis</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
 | § 38<sup>ter</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
 | § 38<sup>quater</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
@@ -657,8 +749,17 @@ GS 91, 464
 | § 40 | 03.09.2003 | 01.01.2005 | Sachüberschrift geändert | - |
 | § 40<sup>bis</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
 | § 43 | 03.09.2003 | 01.01.2005 | totalrevidiert | - |
+| § 44 Abs. 2 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 44 Abs. 3 | 19.06.2002 | 03.05.2005 | geändert | - |
 | § 45<sup>bis</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
+| Titel 6<sup>bis</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 45<sup>ter</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| Titel 6<sup>ter</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 45<sup>quater</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 45<sup>quinquies</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 45<sup>sexies</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 45<sup>septies</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 45<sup>octies</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 47<sup>bis</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
 | § 48 | 03.09.2003 | 01.01.2005 | totalrevidiert | - |
 | § 50 Abs. 4 | 03.09.2003 | 01.01.2005 | eingefügt | - |
