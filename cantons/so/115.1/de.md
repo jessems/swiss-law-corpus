@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/3885/show_as_json"
+version: "2013-05-07"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-G)
 
-Vom 03.09.2003 (Stand 01.01.2012)
+Vom 03.09.2003 (Stand 07.05.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -154,7 +154,7 @@ beschliesst:
 
 <sup>1</sup> Der Legislaturplan umschreibt die politischen Schwerpunkte der Amtsperiode. Er gibt insbesondere Auskunft darüber, welche politischen Ziele mit welchen Verwaltungsleistungen und Ressourcen innerhalb welcher Frist erreicht werden sollen. Er enthält eine Prioritätenordnung für die geplanten Massnahmen und die Planung der Gesetzgebung.
 
-<sup>2</sup> Der Regierungsrat erstellt den Legislaturplan und legt ihn dem Kantonsrat bis Mitte August des Wahljahres zur Kenntnisnahme vor.
+<sup>2</sup> Der Regierungsrat erstellt den Legislaturplan und legt ihn dem Kantonsrat bis Ende Oktober des Wahljahres zur Kenntnisnahme vor.\*
 
 ###### § 16 Integrierter Aufgaben- und Finanzplan
 
@@ -180,9 +180,9 @@ beschliesst:
 
 ###### § 18 Budgetstruktur
 
-<sup>1</sup> Die Budgetstruktur bestimmt, für welche Aufgaben Globalbudgets und Produktegruppen beschlossen werden.
+<sup>1</sup> Auf Antrag des Regierungsrates bestimmt der Kantonsrat die Aufgaben, zu welchen Globalbudgets erstellt werden, und umschreibt die Produktegruppen.\*
 
-<sup>2</sup> Auf Antrag des Regierungsrates bestimmt der Kantonsrat mit Wirkung für vier Jahre die Aufgaben, zu welchen die Globalbudgets erstellt werden und umschreibt die Produktegruppen.
+<sup>2</sup> Der Regierungsrat erstellt die Budgetstruktur aufgrund der Beschlüsse des Kantonsrates.\*
 
 ###### § 19 Kompetenzaufteilung
 
@@ -192,7 +192,7 @@ beschliesst:
 
 ###### § 20 Mehrjährige Globalbudgets
 
-<sup>1</sup> Der Kantonsrat beschliesst für jede Aufgabe, für welche die Budgetstruktur ein Globalbudget vorsieht, die mehrjährigen Ziele der Produktegruppen und den Verpflichtungskredit oder die Ertragsüberschussvorgabe.
+<sup>1</sup> Der Kantonsrat beschliesst für jedes Globalbudget die mehrjährigen Ziele der Produktegruppen und den Verpflichtungskredit oder die Ertragsüberschussvorgabe.\*
 
 ###### § 21 Rahmenglobalbudget
 
@@ -875,6 +875,10 @@ GS 98, 185
 | 22.03.2011 | 01.01.2012 | § 59 Abs. 1, c) | aufgehoben | GS 2011, 10 |
 | 22.03.2011 | 01.01.2012 | § 59 Abs. 4, d) | aufgehoben | GS 2011, 10 |
 | 22.03.2011 | 01.01.2012 | § 59 Abs. 5 | geändert | GS 2011, 10 |
+| 12.12.2012 | 07.05.2013 | § 15 Abs. 2 | geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 18 Abs. 1 | geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 18 Abs. 2 | geändert | GS 2012, 83 |
+| 12.12.2012 | 07.05.2013 | § 20 Abs. 1 | geändert | GS 2012, 83 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -885,7 +889,11 @@ GS 98, 185
 | § 12 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 13 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 13 Abs. 2 | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
+| § 15 Abs. 2 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
+| § 18 Abs. 1 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
+| § 18 Abs. 2 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 19 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 20 Abs. 1 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 23<sup>bis</sup> | 29.08.2007 | 01.01.2008 | eingefügt | - |
 | § 33<sup>bis</sup> | 30.10.2007 | 01.01.2008 | eingefügt | - |
 | § 37 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
