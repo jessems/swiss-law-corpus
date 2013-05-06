@@ -4,8 +4,8 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Convenzione del 3 marzo 1973 sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (con All. 1-4)"
 lang: "it"
-version: "2012-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20120925/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20120925-it-pdf-a.pdf"
+version: "2013-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20130507/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20130507-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale l’11 giugno 19742
 Istrumento di ratificazione depositato dalla Svizzera il 9 luglio 1974
 Entrata in vigore per la Svizzera il 1° luglio 1975
 
-(Stato 25 settembre 2012)
+(Stato 7 maggio 2013)
 
 Gli Stati contraenti
 Riconoscendo che la fauna e la flora selvatiche rappresentano per la loro stessa bellezza e varietà un elemento insostituibile dei sistemi naturali, il quale deve essere
@@ -31,8 +31,8 @@ culturale, ricreativo ed economico della fauna e della flora selvatiche;
 Riconoscendo che i popoli e gli Stati sono e dovrebbero essere i migliori protettori
 della loro fauna e della loro flora selvatiche;
 Riconoscendo inoltre che la cooperazione internazionale è essenziale per la protezione di alcune specie di fauna e di flora selvatiche contro uno sfruttamento eccessivo dovuto al commercio internazionale;
-Convinti che debbono venir prese misure d’emergenza a questo riguardo;
-Hanno convenuto quanto segue:
+Convinti che debbono venir prese misure d’emergenza a questo riguardo,
+hanno convenuto quanto segue:
 Art. I
 
 Definizioni
@@ -1004,7 +1004,7 @@ RS 0.120
 
 Protezione della natura e del paesaggio
 
-Allegati I, II e III6
+Allegati I–III 6
 Spiegazioni
 1. Le specie figuranti nei presenti Allegati sono indicate:
 a.
@@ -1053,7 +1053,7 @@ madagascariensis e di Neodypsis decaryi esportati dal Madagascar;
 18
 
 Nuovo testo giusta la mod. entrata in vigore il 24 giu. 2010 (RU 2010 3639). Aggiornato
-dalle mod. entrate in vigore tra il 14 ott. e il 25 set. 2012 (RU 2012 5607).
+dalle mod. entrate in vigore tra il 14 ott. 2010 e il 25 set. 2012 (RU 2012 5607).
 
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione. Conv.
@@ -4972,7 +4972,7 @@ permesso, che va consegnato all’organo di gestione.
 Commercio internazionale delle specie di fauna
 e di flora selvatiche minacciate di estinzione. Conv.
 
-Campo d’applicazione della Convenzione il 15 maggio 200945
+Campo d’applicazione della Convenzione il 7 maggio 201345
 Stati partecipanti
 
 Ratifica
@@ -4991,6 +4991,7 @@ Australia
 Austria*
 Azerbaigian
 Bahamas
+Bahrein
 Bangladesh
 Barbados
 Belarus
@@ -5008,16 +5009,9 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada
+Canada*
 Capo Verde
 Ceca Repubblica*
-Ciad
-Cile
-Cina
-Hong Konga
-Macaob
-Cipro
-Colombia
 
 30 ottobre
 27 giugno
@@ -5030,6 +5024,7 @@ Colombia
 27 gennaio
 23 novembre
 20 giugno
+19 agosto
 20 novembre
 9 dicembre
 10 agosto
@@ -5050,13 +5045,6 @@ Colombia
 10 aprile
 10 agosto
 14 aprile
-2 febbraio
-14 febbraio
-8 gennaio
-9 giugno
-6 dicembre
-18 ottobre
-31 agosto
 
 45
 
@@ -5073,6 +5061,7 @@ Entrata in vigore
 1982 A
 1998 A
 1979 A
+2012 A
 1981
 1992 A
 1995 A
@@ -5093,13 +5082,6 @@ Entrata in vigore
 1975
 2005 A
 1993 S
-1989 A
-1975
-1981
-1997
-1999
-1974
-1981
 
 28 gennaio
 25 settembre
@@ -5112,6 +5094,7 @@ Entrata in vigore
 27 aprile
 21 febbraio
 18 settembre
+17 novembre
 18 febbraio
 9 marzo
 8 novembre
@@ -5132,13 +5115,6 @@ Entrata in vigore
 9 luglio
 8 novembre
 1° gennaio
-3 maggio
-1° luglio
-8 aprile
-1° luglio
-20 dicembre
-1° luglio
-29 novembre
 
 1986
 2003
@@ -5151,6 +5127,7 @@ Entrata in vigore
 1982
 1999
 1979
+2012
 1982
 1993
 1995
@@ -5171,16 +5148,13 @@ Entrata in vigore
 1975
 2005
 1993
-1989
-1975
-1981
-1997
-1999
-1975
-1981
 
+RU 1975 1136, 1976 1428, 1977 978, 1978 1413, 1979 1188, 1981 951 1352, 1982 27
+1313, 1983 144 1094, 1984 362, 1985 174 1383, 1986 515 1827, 1987 319 1106 1504,
+1988 1061, 1989 1111, 1990 395 1370, 1991 818 2096, 1992 2127, 1993 1278, 1995
+3612, 2004 3715, 2005 2617, 2006 5455, 2009 2655 e 2013 1487.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (www.dfae.admin.ch/trattati).
 
 161
 
@@ -5195,6 +5169,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ciad
+Cile
+Cina*
+Hong Konga
+Macaob
+Cipro
+Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -5213,7 +5194,7 @@ Egitto
 El Salvador
 Emirati Arabi Uniti*
 Eritrea
-Estonia
+Estonia*
 Etiopia
 Figi
 Filippine*
@@ -5230,16 +5211,14 @@ Gibuti
 Giordania
 Grecia*
 Grenada
-Guatemala
-Guinea
-Guinea equatoriale
-Guinea-Bissau
-Guyana
-Honduras
-India
-Indonesia*
-Iran
 
+2 febbraio
+14 febbraio
+8 gennaio
+9 giugno
+6 dicembre
+18 ottobre
+31 agosto
 23 novembre
 31 gennaio
 20 luglio
@@ -5275,20 +5254,18 @@ Iran
 14 dicembre
 8 ottobre
 30 agosto
-7 novembre
-21 settembre
-10 marzo
-16 maggio
-27 maggio
-15 marzo
-20 luglio
-28 dicembre
-3 agosto
 
 162
 
 Entrata in vigore
 
+1989 A
+1975
+1981 A
+1997
+1999
+1974
+1981
 1994 A
 1983 A
 1976 A
@@ -5324,16 +5301,14 @@ Entrata in vigore
 1978 A
 1992 A
 1999 A
-1979
-1981 A
-1992 A
-1990 A
-1977 A
-1985 A
-1976
-1978 A
-1976
 
+3 maggio
+1° luglio
+8 aprile
+1° luglio
+20 dicembre
+1° luglio
+29 novembre
 21 febbraio
 1° maggio
 18 ottobre
@@ -5369,16 +5344,14 @@ Entrata in vigore
 14 marzo
 6 gennaio
 28 novembre
-5 febbraio
-20 dicembre
-8 giugno
-14 agosto
-25 agosto
-13 giugno
-18 ottobre
-28 marzo
-1° novembre
 
+1989
+1975
+1981
+1997
+1999
+1975
+1981
 1995
 1983
 1976
@@ -5414,15 +5387,6 @@ Entrata in vigore
 1979
 1993
 1999
-1980
-1981
-1992
-1990
-1977
-1985
-1976
-1979
-1976
 
 0.453
 
@@ -5436,8 +5400,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Guatemala
+Guinea
+Guinea equatoriale
+Guinea-Bissau
+Guyana
+Honduras
+India
+Indonesia*
+Iran
 Irlanda*
 Islanda*
 Israele
@@ -5448,7 +5419,8 @@ Kirghizistan
 Kuwait*
 Laos
 Lesotho
-Lettonia
+Lettonia*
+Libano
 Liberia
 Libia
 Liechtenstein*
@@ -5458,8 +5430,9 @@ Macedonia*
 Madagascar
 Malawi*
 Malaysia
+Maldive
 Mali
-Malta
+Malta*
 Marocco
 Mauritania
 Maurizio
@@ -5468,20 +5441,16 @@ Moldova
 Monaco
 Mongolia
 Montenegro
-Mozambico
-Myanmar
-Namibia*
-Nepal
-Nicaragua
-Niger
-Nigeria
-Norvegia*
-Nuova Zelanda* c
-Oman
-Paesi Bassi*
-Antille olandesi
-Aruba
 
+7 novembre
+21 settembre
+10 marzo
+16 maggio
+27 maggio
+15 marzo
+20 luglio
+28 dicembre
+3 agosto
 8 gennaio
 3 gennaio
 18 dicembre
@@ -5493,6 +5462,7 @@ Aruba
 1° marzo
 1° ottobre
 11 febbraio
+25 febbraio
 11 marzo
 28 gennaio
 30 novembre
@@ -5502,6 +5472,7 @@ Aruba
 20 agosto
 5 febbraio
 20 ottobre
+12 dicembre
 18 luglio
 17 aprile
 16 ottobre
@@ -5512,17 +5483,18 @@ Aruba
 19 aprile
 5 gennaio
 26 marzo
-25 marzo
-13 giugno
-18 dicembre
-18 giugno
-6 agosto
-8 settembre
-9 maggio
-27 luglio
-10 maggio
-19 marzo
 
+Entrata in vigore
+
+1979
+1981 A
+1992 A
+1990 A
+1977 A
+1985 A
+1976
+1978 A
+1976
 2002
 2000 A
 1979
@@ -5534,6 +5506,7 @@ Aruba
 2004 A
 2003
 1997 A
+2013
 1981 A
 2003 A
 1979 A
@@ -5543,6 +5516,7 @@ Aruba
 1975
 1982 A
 1977 A
+2012 A
 1994 A
 1989 A
 1975
@@ -5553,6 +5527,153 @@ Aruba
 1978 A
 1996 A
 2007 S
+
+5 febbraio
+1980
+20 dicembre 1981
+8 giugno
+1992
+14 agosto
+1990
+25 agosto
+1977
+13 giugno
+1985
+18 ottobre
+1976
+28 marzo
+1979
+1° novembre 1976
+8 aprile
+2002
+2 aprile
+2000
+17 marzo
+1980
+31 dicembre 1979
+19 aprile
+2000
+13 marzo
+1979
+2 settembre 2007
+10 novembre 2002
+30 maggio
+2004
+30 dicembre 2003
+12 maggio
+1997
+26 maggio
+2013
+9 giugno
+1981
+28 aprile
+2003
+28 febbraio
+1980
+9 marzo
+2002
+12 marzo
+1984
+2 ottobre
+2000
+18 novembre 1975
+6 maggio
+1982
+18 gennaio
+1978
+12 marzo
+2013
+16 ottobre
+1994
+16 luglio
+1989
+14 gennaio
+1976
+11 giugno
+1998
+27 luglio
+1975
+30 settembre 1991
+27 giugno
+2001
+18 luglio
+1978
+4 aprile
+1996
+3 giugno
+2006
+
+163
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Mozambico
+Myanmar
+Namibia*
+Nepal
+Nicaragua
+Niger
+Nigeria
+Norvegia*
+Nuova Zelanda* c
+Oman
+Paesi Bassi*
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Palau*
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo*
+Qatar*
+Regno Unito*
+Bermuda
+Gibilterra
+Guernesey
+Isola di Man
+Isole Caimane
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
+Isole Vergini britanniche
+Jersey
+Montserrat
+Sant’Elena e dipendenze
+(Ascension e Tristan da Cunha)
+Territorio britannico
+dell’Oceano Indiano
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+
+25 marzo
+13 giugno
+18 dicembre
+18 giugno
+6 agosto
+8 settembre
+9 maggio
+27 luglio
+10 maggio
+19 marzo
+19 aprile
+29 dicembre
+7 aprile
+
 1981 A
 1997 A
 1990 A
@@ -5563,37 +5684,10 @@ Aruba
 1976
 1989 A
 2008 A
+1984
+1994
+1999
 
-8 aprile
-2 aprile
-17 marzo
-31 dicembre
-19 aprile
-13 marzo
-2 settembre
-10 novembre
-30 maggio
-30 dicembre
-12 maggio
-9 giugno
-28 aprile
-28 febbraio
-9 marzo
-12 marzo
-2 ottobre
-18 novembre
-6 maggio
-18 gennaio
-16 ottobre
-16 luglio
-14 gennaio
-11 giugno
-27 luglio
-30 settembre
-27 giugno
-18 luglio
-4 aprile
-3 giugno
 23 giugno
 11 settembre
 18 marzo
@@ -5604,37 +5698,10 @@ Aruba
 25 ottobre
 8 agosto
 17 giugno
+18 luglio
+29 marzo
+6 giugno
 
-2002
-2000
-1980
-1979
-2000
-1979
-2007
-2002
-2004
-2003
-1997
-1981
-2003
-1980
-2002
-1984
-2000
-1975
-1982
-1978
-1994
-1989
-1976
-1998
-1975
-1991
-2001
-1978
-1996
-2006
 1981
 1997
 1991
@@ -5645,117 +5712,30 @@ Aruba
 1976
 1989
 2008
+1984
+1995
+1999
 
 7 aprile
-29 dicembre
-
-1999
-1994
-
-6 giugno
-29 marzo
-
-1999
-1995
-163
-
-0.453
-
-Stati partecipanti
-
-Protezione della natura e del paesaggio
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Pakistan
+7 aprile
 20 aprile
-Palau*
 16 aprile
-Panama
 17 agosto
-Papua Nuova Guinea
 12 dicembre
-Paraguay
 15 novembre
-Perù
 27 giugno
-Polonia
 12 dicembre
-Portogallo*
 11 dicembre
-Qatar*
 8 maggio
-Regno Unito*
 2 agosto
-Bermuda
 2 agosto
-Gibilterra
 2 agosto
-Guernesey
 2 agosto
-Isola di Man
 2 agosto
-Isole Caimane
 7 febbraio
-Isole Falkland e dipendenze
-(Georgia del Sud e Isole
-Sandwich del Sud)
-2 agosto
-Isole Vergini britanniche
-2 agosto
-Jersey
-2 agosto
-Montserrat
-2 agosto
-Sant’Elena e dipendenze
-(Ascension e Tristan da Cunha) 2 agosto
-Territorio britannico
-dell’Oceano Indiano
-2 agosto
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-2 agosto
-Rep. Centrafricana
-27 agosto
-Romania
-18 agosto
-Russia*
-9 settembre
-Ruanda
-20 ottobre
-Saint Kitts e Nevis
-14 febbraio
-Saint Lucia
-15 dicembre
-Saint Vincent e Grenadine*
-30 novembre
-Salomone, Isole
-26 marzo
-Samoa
-9 novembre
-San Marino
-22 luglio
-Seicelle
-8 febbraio
-Senegal
-5 agosto
-Serbia
-27 febbraio
-Sierra Leone
-28 ottobre
-Singapore
-30 novembre
-Siria*
-30 aprile
-Slovacchia*
-2 marzo
-164
 
-Entrata in vigore
-
+1999
+1999
 1976 A
 2004 A
 1978
@@ -5772,6 +5752,8 @@ Entrata in vigore
 1976 A
 1979 A
 
+6 giugno
+6 giugno
 19 luglio
 15 luglio
 15 novembre
@@ -5788,6 +5770,8 @@ Entrata in vigore
 31 ottobre
 8 maggio
 
+1999
+1999
 1976
 2004
 1978
@@ -5804,6 +5788,11 @@ Entrata in vigore
 1976
 1979
 
+2 agosto
+2 agosto
+2 agosto
+2 agosto
+
 1976 A
 1976 A
 1976 A
@@ -5819,11 +5808,7 @@ Entrata in vigore
 1976
 1976
 
-1976 A
-
-31 ottobre
-
-1976
+2 agosto
 
 1976 A
 
@@ -5831,62 +5816,25 @@ Entrata in vigore
 
 1976
 
+2 agosto
+
 1976 A
-1980 A
-1994 A
-1976
-1980 A
-1994 A
-1982 A
-1988 A
-2007 A
-2004 A
-2005 A
-1977 A
-1977 A
-2002 A
-1994 A
-1986 A
-2003 A
-1993 S
 
 31 ottobre
-25 novembre
-16 novembre
-8 dicembre
-18 gennaio
-15 maggio
-15 marzo
-28 febbraio
-24 giugno
-7 febbraio
-20 ottobre
-9 maggio
-3 novembre
-28 maggio
-26 gennaio
-28 febbraio
-29 luglio
-1° gennaio
 
 1976
-1980
-1994
+
+2 agosto
+
+1976 A
+
+31 ottobre
+
 1976
-1981
-1994
-1983
-1989
-2007
-2005
-2005
-1977
-1977
-2002
-1995
-1987
-2003
-1993
+
+164
+
+Entrata in vigore
 
 0.453
 
@@ -5900,6 +5848,24 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Rep. Centrafricana
+Romania
+Russia*
+Ruanda
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine*
+Salomone, Isole
+Samoa
+San Marino
+Seicelle
+Senegal
+São Tomé e Príncipe
+Serbia
+Sierra Leone
+Singapore
+Siria*
+Slovacchia*
 Slovenia
 Somalia
 Spagna*
@@ -5911,7 +5877,6 @@ Suriname*
 Svezia*
 Svizzera*
 Swaziland
-São Tomé e Príncipe
 Tanzania
 Thailandia
 Togo
@@ -5920,16 +5885,29 @@ Tunisia
 Turchia
 Ucraina
 Uganda
-Ungheria
+Ungheria*
 Uruguay
 Uzbekistan
 Vanuatu
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+27 agosto
+18 agosto
+9 settembre
+20 ottobre
+14 febbraio
+15 dicembre
+30 novembre
+26 marzo
+9 novembre
+22 luglio
+8 febbraio
+5 agosto
+9 agosto
+27 febbraio
+28 ottobre
+30 novembre
+30 aprile
+2 marzo
 24 gennaio
 2 dicembre
 30 maggio
@@ -5941,7 +5919,6 @@ Zimbabwe
 20 agosto
 9 luglio
 26 febbraio
-9 agosto
 29 novembre
 21 gennaio
 23 ottobre
@@ -5954,6 +5931,154 @@ Zimbabwe
 2 aprile
 10 luglio
 17 luglio
+
+Entrata in vigore
+
+1980 A
+1994 A
+1976
+1980 A
+1994 A
+1982 A
+1988 A
+2007 A
+2004 A
+2005 A
+1977 A
+1977 A
+2001 A
+2002 A
+1994 A
+1986 A
+2003 A
+1993 S
+2000 A
+1985 A
+1986 A
+1979 A
+1974
+1975
+1982
+1980 A
+1974
+1974
+1997 A
+1979
+1983
+1978
+1984 A
+1974
+1996 A
+1999 A
+1991 A
+1985 A
+1975
+1997 A
+1989 A
+
+25 novembre
+16 novembre
+8 dicembre
+18 gennaio
+15 maggio
+15 marzo
+28 febbraio
+24 giugno
+7 febbraio
+20 ottobre
+9 maggio
+3 novembre
+7 novembre
+28 maggio
+26 gennaio
+28 febbraio
+29 luglio
+1° gennaio
+23 aprile
+2 marzo
+28 agosto
+2 agosto
+1° luglio
+13 ottobre
+24 gennaio
+15 febbraio
+1° luglio
+1° luglio
+27 maggio
+27 febbraio
+21 aprile
+21 gennaio
+18 aprile
+1° luglio
+22 dicembre
+29 marzo
+16 ottobre
+27 agosto
+1° luglio
+8 ottobre
+15 ottobre
+
+1980
+1994
+1976
+1981
+1994
+1983
+1989
+2007
+2005
+2005
+1977
+1977
+2001
+2002
+1995
+1987
+2003
+1993
+2000
+1986
+1986
+1979
+1975
+1975
+1983
+1981
+1975
+1975
+1997
+1980
+1983
+1979
+1984
+1975
+1996
+2000
+1991
+1985
+1975
+1997
+1989
+
+165
+
+0.453
+
+Protezione della natura e del paesaggio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
 24 ottobre
 20 gennaio
 5 maggio
@@ -5968,92 +6093,22 @@ b
 
 c
 
+166
+
 Entrata in vigore
 
-2000 A
-1985 A
-1986 A
-1979 A
-1974
-1975
-1982
-1980 A
-1974
-1974
-1997 A
-2001 A
-1979
-1983
-1978
-1984 A
-1974
-1996 A
-1999 A
-1991 A
-1985 A
-1975
-1997 A
-1989 A
 1977
 1994 A
 1997 A
 1980 A
 1981 A
 
-23 aprile
-2 marzo
-28 agosto
-2 agosto
-1° luglio
-13 ottobre
-24 gennaio
-15 febbraio
-1° luglio
-1° luglio
-27 maggio
-7 novembre
-27 febbraio
-21 aprile
-21 gennaio
-18 aprile
-1° luglio
-22 dicembre
-29 marzo
-16 ottobre
-27 agosto
-1° luglio
-8 ottobre
-15 ottobre
 22 gennaio
 20 aprile
 3 agosto
 22 febbraio
 17 agosto
 
-2000
-1986
-1986
-1979
-1975
-1975
-1983
-1981
-1975
-1975
-1997
-2001
-1980
-1983
-1979
-1984
-1975
-1996
-2000
-1991
-1985
-1975
-1997
-1989
 1978
 1994
 1997
@@ -6061,10 +6116,10 @@ Entrata in vigore
 1981
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi possono essere consultati sul sito internet della CITES:
-http:// www.cites.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della CITES:
+www.cites.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 31 ott. 1976 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
@@ -6077,11 +6132,10 @@ della dichiarazione cinese del 22 nov. 1999, la Convenzione è applicabile anche
 Macao dal 20 dic. 1999.
 La Conv. non si applica a Tokelau.
 
-165
-
 0.453
 
-Protezione della natura e del paesaggio
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione. Conv.
 
 Campo d’applicazione dell’Emendamento il 15 maggio 2009
 Stati partecipanti
@@ -6131,7 +6185,6 @@ Egitto
 El Salvador
 Emirati arabi uniti
 Eritrea
-Estonia
 
 1° ottobre
 27 giugno
@@ -6176,9 +6229,6 @@ Estonia
 30 aprile
 8 febbraio
 24 ottobrre
-22 luglio
-
-166
 
 Entrata in vigore
 
@@ -6225,7 +6275,6 @@ Entrata in vigore
 1987
 1990
 1994
-1992
 
 13 aprile
 25 settembre
@@ -6270,7 +6319,6 @@ Entrata in vigore
 29 luglio
 9 maggio
 22 gennaio
-20 ottobre
 
 1987
 2003
@@ -6315,17 +6363,17 @@ Entrata in vigore
 1987
 1990
 1995
-1992
+167
 
 0.453
 
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione. Conv.
+Protezione della natura e del paesaggio
 
 Stati partecipanti
 
 Ratificazione
 
+Estonia
 Etiopia
 Figi
 Finlandia
@@ -6372,6 +6420,7 @@ Mongolia
 Montenegro
 Myanmar
 
+22 luglio
 5 aprile
 30 settembre
 5 aprile
@@ -6418,8 +6467,11 @@ Myanmar
 26 marzo
 13 giugno
 
+168
+
 Entrata in vigore
 
+1992
 1989
 1997
 1983
@@ -6466,6 +6518,7 @@ Entrata in vigore
 2007 S
 1997
 
+20 ottobre
 4 luglio
 29 dicembre
 13 aprile
@@ -6512,6 +6565,7 @@ Entrata in vigore
 3 giugno
 11 settembre
 
+1992
 1989
 1997
 1987
@@ -6557,15 +6611,17 @@ Entrata in vigore
 1996
 2006
 1997
-167
 
 0.453
 
-Protezione della natura e del paesaggio
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione. Conv.
 
 Stati partecipanti
 
 Ratificazione
+
+Entrata in vigore
 
 Namibia
 Nepal
@@ -6575,9 +6631,12 @@ Norvegia
 Nuova Zelanda
 Olanda
 Oman
-Paesi Bassi
-Antille olandesi
+Paesi Bassi*
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Palau
 Panama
@@ -6609,10 +6668,6 @@ Stati Uniti
 Suriname
 Svezia
 Svizzera
-Swaziland
-Togo
-Trinidad e Tobago
-Tunisia
 
 18 dicembre
 2 ottobre
@@ -6622,6 +6677,9 @@ Tunisia
 10 maggio
 19 aprile
 19 marzo
+19 aprile
+29 dicembre
+7 aprile
 
 1990
 1982
@@ -6631,6 +6689,9 @@ Tunisia
 1989
 1984
 2008
+1984
+1994
+1999
 
 18 marzo
 13 aprile
@@ -6640,6 +6701,9 @@ Tunisia
 8 agosto
 13 aprile
 17 giugno
+18 luglio
+29 marzo
+6 giugno
 
 1991
 1987
@@ -6649,9 +6713,12 @@ Tunisia
 1989
 1987
 2008
+1984
+1995
+1999
 
 7 aprile
-29 dicembre
+7 aprile
 2 luglio
 16 aprile
 28 ottobre
@@ -6683,13 +6750,9 @@ Tunisia
 17 agosto
 25 febbraio
 23 febbraio
-26 febbraio
-5 gennaio
-17 maggio
-23 novembre
 
 1999
-1994
+1999
 1981
 2004
 1983
@@ -6721,13 +6784,9 @@ Tunisia
 1981
 1980
 1981
-1997
-1981
-1984
-1982
 
 6 giugno
-29 marzo
+6 giugno
 13 aprile
 15 luglio
 13 aprile
@@ -6759,13 +6818,9 @@ Tunisia
 13 aprile
 13 aprile
 13 aprile
-27 maggio
-13 aprile
-13 aprile
-13 aprile
 
 1999
-1995
+1999
 1987
 2004
 1987
@@ -6797,24 +6852,20 @@ Tunisia
 1987
 1987
 1987
-1997
-1987
-1987
-1987
-
-168
-
-Entrata in vigore
+169
 
 0.453
 
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione. Conv.
+Protezione della natura e del paesaggio
 
 Stati partecipanti
 
 Ratificazione
 
+Swaziland
+Togo
+Trinidad e Tobago
+Tunisia
 Turchia
 Ucraina
 Uganda
@@ -6826,6 +6877,10 @@ Vietnam
 Yemen
 Zimbabwe
 
+26 febbraio
+5 gennaio
+17 maggio
+23 novembre
 23 settembre
 30 dicembre
 18 luglio
@@ -6837,8 +6892,14 @@ Zimbabwe
 5 maggio
 14 luglio
 
+170
+
 Entrata in vigore
 
+1997
+1981
+1984
+1982
 1996
 1999
 1991 A
@@ -6850,6 +6911,10 @@ Entrata in vigore
 1997
 1981
 
+27 maggio
+13 aprile
+13 aprile
+13 aprile
 22 dicembre
 29 marzo
 16 ottobre
@@ -6861,6 +6926,10 @@ Entrata in vigore
 3 agosto
 13 aprile
 
+1997
+1987
+1987
+1987
 1996
 2000
 1991
@@ -6872,11 +6941,10 @@ Entrata in vigore
 1997
 1987
 
-169
-
 0.453
 
-Protezione della natura e del paesaggio
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione. Conv.
 
 Allegato I
 
@@ -6962,17 +7030,16 @@ Microbylidae
 FLORA
 CACTACEA
 
-170
+171
 
 0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione. Conv.
 
 ORCHIDACEAE
 
 *
 **
+
+Protezione della natura e del paesaggio
 
 Renanthera imschootiana*
 Vanda coerulea*
@@ -6983,13 +7050,14 @@ Svizzera
 Il pertinente grado tassonomico è trattato sul fondamento dell’Allegato II.
 Questa riserva non vale tuttavia per la specie Discocactus horstii.
 
-171
+Allegato II
+
+172
 
 0.453
 
-Protezione della natura e del paesaggio
-
-Allegato II
+Commercio internazionale delle specie di fauna
+e di flora selvatiche minacciate di estinzione. Conv.
 
 Svizzera
 Mediante scritto del 23 dicembre 2004 la Svizzera ha formulato una riserva nei
@@ -7061,26 +7129,12 @@ Trochilidae
 Reptilia
 SAURIA
 Lacertidae
-
 Amphibia
 ANURA
 Denrobatidae
 Pisces
 CYPRINIFORMES
 Cyprinidae
-172
-
-0.453
-
-Commercio internazionale delle specie di fauna
-e di flora selvatiche minacciate di estinzione. Conv.
-
-FLORA
-Taxaceae
-
-Taxus wallichiana = 436  8
-
-Svizzera
 
 173
 
@@ -7088,6 +7142,12 @@ Svizzera
 
 Protezione della natura e del paesaggio
 
+FLORA
+Taxaceae
+
+Taxus wallichiana = 436  8
+
+Svizzera
 Allegato III
 
 Svizzera

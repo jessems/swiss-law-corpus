@@ -4,8 +4,8 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction (avec annexes I à IV)"
 lang: "fr"
-version: "2012-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20120925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20120925-fr-pdf-a.pdf"
+version: "2013-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20130507/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20130507-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 11 juin 19741
 Instrument de ratification déposé par la Suisse le 9 juillet 1974
 Entrée en vigueur pour la Suisse le 1er juillet 1975
 
-(Etat le 25 septembre 2012)
+(Etat le 7 mai 2013)
 
 Les Etats contractants
 Reconnaissant que la faune et la flore sauvages constituent de par leur beauté et leur
@@ -45,11 +45,11 @@ a)
 b)
 
 «Spécimen»:
-i) tout animal ou toute plante, vivant ou mort;
+i) tout animal ou toute plante, vivant ou mort,
 ii) dans le cas d’un animal: pour les espèces inscrites aux Annexes I et II,
 toute partie ou tout produit obtenu à partir de l’animal, facilement identifiable, et, pour les espèces inscrites à l’Annexe III, toute partie ou tout
 produit obtenu à partir de l’animal, facilement identifiable, lorsqu’ils
-sont mentionnés à ladite Annexe;
+sont mentionnés à ladite Annexe,
 
 RO 1975 1136; FF 1973 II 1005
 1
@@ -381,8 +381,8 @@ b)
 s’il s’agit de spécimens d’une espèce inscrite à l’Annexe II,
 i) lorsqu’ils ont été acquis par leur propriétaire, lors d’un séjour hors de
 son Etat de résidence habituelle, dans un Etat dans le milieu sauvage
-duquel a eu lieu la capture ou la récolte;
-ii) lorsqu’ils sont importés dans l’Etat de résidence habituelle du propriétaire;
+duquel a eu lieu la capture ou la récolte,
+ii) lorsqu’ils sont importés dans l’Etat de résidence habituelle du propriétaire,
 iii) et lorsque l’Etat dans lequel a eu lieu la capture ou la récolte exige la
 délivrance préalable d’un permis d’exportation;
 
@@ -1012,7 +1012,7 @@ RS 0.120
 
 Protection de la nature et du paysage
 
-Annexes I, II et III4
+Annexes I–III4
 Interprétation
 1. Les espèces figurant aux présentes Annexes sont indiquées:
 a.
@@ -5808,7 +5808,7 @@ remis à l’organe de gestion
 
 Protection de la nature et du paysage
 
-Champ d’application de la convention le 15 mai 200943
+Champ d’application de la convention le 7 mai 201343
 Etats parties
 
 Ratification
@@ -5829,6 +5829,7 @@ Australie
 Autriche*
 Azerbaïdjan
 Bahamas
+Bahreïn
 Bangladesh
 Barbade
 Bélarus
@@ -5846,13 +5847,10 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
+Canada*
 Cap-Vert
 Chili
-Chine
-Hong Konga
-Macaob
-Chypre
+Chine*
 
 30 octobre
 15 juillet
@@ -5867,6 +5865,7 @@ Chypre
 27 janvier
 23 novembre
 20 juin
+19 août
 20 novembre
 9 décembre
 10 août
@@ -5888,9 +5887,6 @@ Chypre
 10 août
 14 février
 8 janvier
-9 juin
-6 décembre
-18 octobre
 
 43
 
@@ -5911,6 +5907,7 @@ Entrée en vigueur
 1982 A
 1998 A
 1979 A
+2012 A
 1981
 1992 A
 1995 A
@@ -5932,9 +5929,6 @@ Entrée en vigueur
 2005 A
 1975
 1981 A
-1997
-1999
-1974
 
 28 janvier
 13 octobre
@@ -5949,6 +5943,7 @@ Entrée en vigueur
 27 avril
 21 février
 18 septembre
+17 novembre
 18 février
 9 mars
 8 novembre
@@ -5970,12 +5965,6 @@ Entrée en vigueur
 8 novembre
 1er juillet
 8 avril
-1er juillet
-20 décembre
-1er juillet
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 1986
 1975
@@ -5990,6 +5979,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 1982
 1999
 1979
+2012
 1982
 1993
 1995
@@ -6011,9 +6001,13 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 2005
 1975
 1981
-1997
-1999
-1975
+
+RO 1975 1136, 1976 1416, 1977 933, 1978 1412, 1979 1188, 1981 947 1295, 1982 27
+1313, 1983 144 1094, 1984 362, 1985 174 1383, 1986 515 1827, 1987 319 1009 1504,
+1988 1061, 1989 1107, 1990 395 1370, 1991 818 2095, 1992 2127, 1993 1277, 1995
+3560, 2004 3715, 2005 2617, 2006 5455, 2009 2655, 2013 1487.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.453
 
@@ -6027,6 +6021,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Hong Konga
+Macaob
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -6047,7 +6044,7 @@ Emirats arabes unis*
 Equateur
 Erythrée
 Espagne*
-Estonie
+Estonie*
 Etats-Unis*
 Ethiopie
 Fidji
@@ -6065,10 +6062,12 @@ Guinée-Bissau
 Guinée équatoriale
 Guyana
 Honduras
-Hongrie
+Hongrie*
 Inde
-Indonésie*
 
+9 juin
+6 décembre
+18 octobre
 31 août
 23 novembre
 31 janvier
@@ -6109,10 +6108,12 @@ Indonésie*
 15 mars
 29 mai
 20 juillet
-28 décembre
 
 Entrée en vigueur
 
+1997
+1999
+1974
 1981
 1994 A
 1983 A
@@ -6153,8 +6154,10 @@ Entrée en vigueur
 1985 A
 1985 A
 1976
-1978 A
 
+1er juillet
+20 décembre
+1er juillet
 29 novembre
 21 février
 1er mai
@@ -6195,8 +6198,10 @@ Entrée en vigueur
 13 juin
 27 août
 18 octobre
-28 mars
 
+1997
+1999
+1975
 1981
 1995
 1983
@@ -6237,8 +6242,6 @@ Entrée en vigueur
 1985
 1985
 1976
-1979
-
 157
 
 0.453
@@ -6252,6 +6255,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Indonésie*
 Iran
 Irlande*
 Islande*
@@ -6266,7 +6270,8 @@ Kirghizistan
 Koweït*
 Laos
 Lesotho
-Lettonie
+Lettonie*
+Liban
 Libéria
 Libye
 Liechtenstein*
@@ -6276,8 +6281,9 @@ Macédoine*
 Madagascar
 Malaisie
 Malawi*
+Maldives
 Mali
-Malte
+Malte*
 Maroc
 Maurice
 Mauritanie
@@ -6293,8 +6299,8 @@ Népal
 Nicaragua
 Niger
 Nigéria
-Norvège*
 
+28 décembre
 3 août
 8 janvier
 3 janvier
@@ -6310,6 +6316,7 @@ Norvège*
 1er mars
 1er octobre
 11 février
+25 février
 11 mars
 28 janvier
 30 novembre
@@ -6319,6 +6326,7 @@ Norvège*
 20 août
 20 octobre
 5 février
+12 décembre
 18 juillet
 17 avril
 16 octobre
@@ -6336,12 +6344,12 @@ Norvège*
 6 août
 8 septembre
 9 mai
-27 juillet
 
 158
 
 Entrée en vigueur
 
+1978 A
 1976
 2002
 2000 A
@@ -6357,6 +6365,7 @@ Entrée en vigueur
 2004 A
 2003
 1997 A
+2013
 1981 A
 2003 A
 1979 A
@@ -6366,6 +6375,7 @@ Entrée en vigueur
 1975
 1977 A
 1982 A
+2012 A
 1994 A
 1989 A
 1975
@@ -6383,8 +6393,8 @@ Entrée en vigueur
 1977 A
 1975
 1974
-1976
 
+28 mars
 1er novembre
 8 avril
 2 avril
@@ -6400,6 +6410,7 @@ Entrée en vigueur
 30 mai
 30 décembre
 12 mai
+26 mai
 9 juin
 28 avril
 28 février
@@ -6409,6 +6420,7 @@ Entrée en vigueur
 18 novembre
 18 janvier
 6 mai
+12 mars
 16 octobre
 16 juillet
 14 janvier
@@ -6426,8 +6438,8 @@ Entrée en vigueur
 4 novembre
 7 décembre
 1er juillet
-25 octobre
 
+1979
 1976
 2002
 2000
@@ -6443,6 +6455,7 @@ Entrée en vigueur
 2004
 2003
 1997
+2013
 1981
 2003
 1980
@@ -6452,6 +6465,7 @@ Entrée en vigueur
 1975
 1978
 1982
+2013
 1994
 1989
 1976
@@ -6469,7 +6483,6 @@ Entrée en vigueur
 1977
 1975
 1975
-1976
 
 0.453
 
@@ -6485,6 +6498,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Norvège*
+27 juillet
 Nouvelle-Zélandec
 10 mai
 Oman
@@ -6504,10 +6519,16 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 15 novembre
 Pays-Bas*
-Antilles néerlandaises
-7 avril
+19 avril
 Aruba
 29 décembre
+Curaçao
+7 avril
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+7 avril
+Sint Maarten
+7 avril
 Pérou
 27 juin
 Philippines*
@@ -6553,12 +6574,8 @@ Montserrat
 Sainte-Hélène et dépendances (Ascension et Tristan
 da Cunha)
 2 août
-Territoire britannique de
-l’Océan Indien
-2 août
-Russie*
-9 septembre
 
+1976
 1989 A
 2008 A
 1991 A
@@ -6568,7 +6585,11 @@ Russie*
 1978
 1975 A
 1976
+1984
+1994
+1999
 
+25 octobre
 8 août
 17 juin
 16 octobre
@@ -6578,7 +6599,11 @@ Russie*
 15 novembre
 11 mars
 13 février
+13 avril
+29 mars
+6 juin
 
+1976
 1989
 2008
 1991
@@ -6588,9 +6613,12 @@ Russie*
 1978
 1976
 1977
+1987
+1995
+1999
 
 1999
-1994
+1999
 1975
 1981
 1989
@@ -6602,7 +6630,7 @@ Russie*
 1994 A
 
 6 juin
-29 mars
+6 juin
 25 septembre
 16 novembre
 12 mars
@@ -6614,7 +6642,7 @@ Russie*
 16 novembre
 
 1999
-1995
+1999
 1975
 1981
 1990
@@ -6670,28 +6698,15 @@ Russie*
 
 1976
 
-1976 A
-1976
-
-31 octobre
-9 décembre
-
-1976
-1976
-
 159
 
 0.453
 
-Protection de la nature et du paysage
-
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
+Territoire britannique de
+l’Océan Indien
+Russie*
 Rwanda
 Saint-Kitts-et-Nevis
 Sainte-Lucie
@@ -6729,21 +6744,40 @@ Vanuatu
 Venezuela
 Vietnam
 
+160
+
+Protection de la nature et du paysage
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+2 août
+9 septembre
 20 octobre
 14 février
 15 décembre
 22 juillet
 
+1976 A
+1976
 1980 A
 1994 A
 1982 A
 2005 A
 
+31 octobre
+9 décembre
 18 janvier
 15 mai
 15 mars
 20 octobre
 
+1976
+1976
 1981
 1994
 1983
@@ -6877,10 +6911,6 @@ Vietnam
 1978
 1994
 
-160
-
-Entrée en vigueur
-
 0.453
 
 Commerce international des espèces de faune
@@ -6925,9 +6955,9 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de la CITES: http://www.cites.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+de la CITES: www.cites.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 Du 31 oct. 1976 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
@@ -6946,8 +6976,7 @@ La convention n’est pas applicable à Tokelau.
 
 Protection de la nature et du paysage
 
-Champ d’application de l’amendement à la convention
-le 15 mai 2009
+Champ d’application de l’amendement à la convention le 15 mai 2009
 Etats parties
 
 Ratification
@@ -6995,6 +7024,7 @@ Danemark
 Djibouti
 Dominique
 Egypte
+El Salvador
 
 1er octobre
 27 juin
@@ -7036,6 +7066,7 @@ Egypte
 7 février
 4 août
 28 mars
+30 avril
 
 162
 
@@ -7081,6 +7112,7 @@ Entrée en vigueur
 1992
 1995
 1983
+1987
 
 13 avril
 25 septembre
@@ -7122,6 +7154,7 @@ Entrée en vigueur
 7 mai
 2 novembre
 13 avril
+29 juillet
 
 1987
 2003
@@ -7163,6 +7196,7 @@ Entrée en vigueur
 1992
 1995
 1987
+1987
 
 0.453
 
@@ -7176,7 +7210,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-El Salvador
 Emirats arabes unis
 Equateur
 Erythrée
@@ -7219,8 +7252,8 @@ Madagascar
 Mali
 Malte.
 Maroc
+Maurice
 
-30 avril
 8 février
 13 mai
 24 octobre
@@ -7263,10 +7296,10 @@ Maroc
 18 juillet
 17 avril
 3 février
+23 septembre
 
 Entrée en vigueur
 
-1987
 1990
 1988
 1994
@@ -7309,8 +7342,8 @@ Entrée en vigueur
 1994
 1989
 1987
+1980
 
-29 juillet
 9 mai
 12 juillet
 22 janvier
@@ -7353,8 +7386,8 @@ Entrée en vigueur
 16 octobre
 16 juillet
 13 avril
+13 avril
 
-1987
 1990
 1988
 1995
@@ -7397,6 +7430,7 @@ Entrée en vigueur
 1994
 1989
 1987
+1987
 163
 
 0.453
@@ -7410,7 +7444,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Maurice
 Mauritanie
 Mexique
 Moldova
@@ -7434,7 +7467,10 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Aruba
-Antilles néerlandaises
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Pologne
 Qatar
@@ -7452,10 +7488,7 @@ Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
-Seychelles
-Sierra Leone
 
-23 septembre
 13 mars
 2 juillet
 29 mars
@@ -7480,31 +7513,7 @@ Sierra Leone
 19 avril
 29 décembre
 7 avril
-6 octobre
-12 décembre
-8 mai
-14 avril
-18 août
-28 novembre
-5 juin
-25 juin
-14 février
-9 février
-22 juillet
-30 novembre
-26 mars
-9 novembre
-9 août
-29 janvier
-27 février
-18 novembre
-28 octobre
 
-164
-
-Entrée en vigueur
-
-1980
 1998
 1991
 2001
@@ -7529,27 +7538,7 @@ Entrée en vigueur
 1984
 1994
 1999
-1982
-1989
-2001
-1993 S
-1994
-1980
-1990
-1987
-1994
-1999
-2005
-1988
-2007
-2004
-2001
-1987
-2002
-1982
-1994
 
-13 avril
 11 juin
 30 septembre
 27 juin
@@ -7574,27 +7563,7 @@ Entrée en vigueur
 13 avril
 29 mars
 6 juin
-13 avril
-12 mars
-6 août
-1er janvier
-16 novembre
-13 avril
-1er janvier
-24 août
-15 mai
-10 avril
-20 octobre
-28 février
-24 juin
-7 février
-7 novembre
-13 avril
-28 mai
-13 avril
-26 janvier
 
-1987
 1998
 1991
 2001
@@ -7619,6 +7588,69 @@ Entrée en vigueur
 1987
 1995
 1999
+
+7 avril
+7 avril
+6 octobre
+12 décembre
+8 mai
+14 avril
+18 août
+28 novembre
+5 juin
+25 juin
+14 février
+9 février
+22 juillet
+30 novembre
+26 mars
+9 novembre
+9 août
+29 janvier
+27 février
+
+1999
+1999
+1982
+1989
+2001
+1993 S
+1994
+1980
+1990
+1987
+1994
+1999
+2005
+1988
+2007
+2004
+2001
+1987
+2002
+
+6 juin
+6 juin
+13 avril
+12 mars
+6 août
+1er janvier
+16 novembre
+13 avril
+1er janvier
+24 août
+15 mai
+10 avril
+20 octobre
+28 février
+24 juin
+7 février
+7 novembre
+13 avril
+28 mai
+
+1999
+1999
 1987
 1990
 2001
@@ -7636,8 +7668,10 @@ Entrée en vigueur
 2001
 1987
 2002
-1987
-1995
+
+164
+
+Entrée en vigueur
 
 0.453
 
@@ -7651,6 +7685,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Seychelles
+Sierra Leone
 Slovaquie
 Slovénie
 Suède
@@ -7670,6 +7706,8 @@ Vietnam
 Yémen
 Zimbabwe
 
+18 novembre
+28 octobre
 2 mars
 24 janvier
 25 février
@@ -7691,6 +7729,8 @@ Zimbabwe
 
 Entrée en vigueur
 
+1982
+1994
 1993 S
 2000
 1980
@@ -7710,6 +7750,8 @@ Entrée en vigueur
 1997
 1981
 
+13 avril
+26 janvier
 1er janvier
 23 avril
 13 avril
@@ -7731,6 +7773,8 @@ Entrée en vigueur
 
 Réserves
 
+1987
+1995
 1993
 2000
 1987
@@ -7788,15 +7832,7 @@ Pantholops hodgsoni1
 
 Suisse
 
-Chlamydotis undulata1
-
-Suisse
-
 ARTIODACTYLA
-
-Aves
-GRUIFORMES
-Otididae
 
 165
 
@@ -7804,8 +7840,13 @@ Otididae
 
 Protection de la nature et du paysage
 
-COLUMBIFORMES
-Columbidae
+Aves
+GRUIFORMES
+Otididae
+
+Chlamydotis undulata1
+
+Suisse
 
 Caloenas nicobarica
 
@@ -7823,6 +7864,8 @@ Dyscophus antongilii
 
 Suisse
 
+COLUMBIFORMES
+Columbidae
 PSITTACIFORMES
 Psittacidae
 Reptilia
@@ -7863,21 +7906,20 @@ Suisse
 
 2
 
+166
+
 Le taxon concerné est traité selon l’annexe II.
 Cette réserve ne vaut cependant pas pour l’espèce Discocactus horstii.
-
-Annexe II
-Suisse
-Par lettre du 23 décembre 2004, la Suisse a formulé une réserve à l’égard de l’espèce
-Hoodia spp.
-
-166
 
 0.453
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction. Conv.
 
+Annexe II
+Suisse
+Par lettre du 23 décembre 2004, la Suisse a formulé une réserve à l’égard de l’espèce
+Hoodia spp.
 FAUNA
 Mammalia
 Aves
@@ -7929,6 +7971,23 @@ Podarcis pityusensis
 Suisse
 Suisse
 
+Suisse
+
+APODIFORMES
+Trochilidae
+Reptilia
+SAURIA
+Lacertidae
+Amphibia
+ANURA
+167
+
+0.453
+
+Dendrobatidae
+
+Protection de la nature et du paysage
+
 Dendrobates spp.
 Phyllobates spp.
 
@@ -7939,34 +7998,17 @@ Caecobarbus geertsi
 
 Suisse
 
-Suisse
-
-APODIFORMES
-Trochilidae
-Reptilia
-SAURIA
-Lacertidae
-Amphibia
-ANURA
-Dendrobatidae
-Pisces
-CYPRINIFORMES
-Cyprinidae
-
-167
-
-0.453
-
-Protection de la nature et du paysage
-
-Flora
-Taxaceae
-
 Taxus wallichiana = 436 # 8
 
 Suisse
-Annexe III
 
+Pisces
+CYPRINIFORMES
+Cyprinidae
+FLORA
+Taxaceae
+
+Annexe III
 Suisse
 Par note du 26 février 1987, la Suisse a formulé une réserve à l’égard de l’espèce
 Psittacula krameri (Annexe III/Ghana). Cette réserve a pris effet le 20 mars 1987.
