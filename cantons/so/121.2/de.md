@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.2"
 title: "Geschäftsreglement des Kantonsrates von Solothurn"
 lang: "de"
-version: "2012-12-12"
-source: "https://www.lexfind.ch/tolv/78333/de"
+version: "2013-05-07"
+source: "https://www.lexfind.ch/tolv/78337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15713"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 121.2
 Geschäftsreglement des Kantonsrates
 von Solothurn
-Vom 10. September 1991 (Stand 12. Dezember 2012)
+Vom 10. September 1991 (Stand 7. Mai 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 55 des Kantonsratsgesetzes vom 24. September 1989 1)
@@ -267,11 +267,12 @@ Die Kommissionsbeschlüsse sind wörtlich, die Voten zusammengefasst
 wiederzugeben.
 1bis
 Über die Sitzungen der Kommissionsausschüsse werden Aktennotizen
-erstellt, die dem Kommissionsprotokoll als Anhang angeheftet werden. Bei
-Bedarf können über Sitzungen von Ausschüssen von Aufsichtskommissionen im Rahmen ihrer Aufsichtsfunktion Votenprotokolle erstellt werden.*
+erstellt, die dem gleichen Verteiler wie die Kommissionsprotokolle unterliegen. Bei Bedarf können über Sitzungen von Ausschüssen von Aufsichtskommissionen im Rahmen ihrer Aufsichtsfunktion Votenprotokolle erstellt
+werden.*
 1ter
 Die Aktennotiz enthält kurz zusammengefasst die zentralen Argumente
-sowie allfällige Abmachungen und dient dem Sprecher und den Ausschussmitgliedern als Gedächtnisstütze für die Berichterstattung vor der Gesamtkommission. Die Aktennotiz wird in der Regel von einem Mitglied des Ausschusses erstellt.*
+sowie allfällige Abmachungen und dient dem Sprecher und den Ausschussmitgliedern als Gedächtnisstütze für die Berichterstattung vor der Gesamtkommission. Die Aktennotiz wird in der Regel von einem Mitarbeiter des
+Departementes oder von den Parlamentsdiensten erstellt.*
 2
 Für die Protokollierung können die Verhandlungen auf Tonband aufgenommen werden. Wenn die Kommission das Protokoll genehmigt hat, sind
 diese Aufnahmen zu löschen.
@@ -287,15 +288,15 @@ Protokolle über Kommissionsverhandlungen, die nicht dem Amtsgeheimnis unterlieg
 zur Einsicht offen. Eine Kopie dieser Protokolle erhalten:
 a)
 die Sitzungsteilnehmer;
-b)
-der Ratspräsident und der Ratssekretär;
 5
 
 121.2
+b)
 c)
 d)
 e)
 
+der Ratspräsident und der Ratssekretär;
 der Regierungsrat und der Staatsschreiber;
 die Fraktionspräsidenten;
 weitere interessierte Ratsmitglieder sowie die in der Sache betroffenen Dienststellen;
@@ -305,8 +306,9 @@ auf Gesuch hin rechtsanwendende Behörden, sobald die betreffende Vorlage in Kra
 Hat eine Kommission eine Sitzung in öffentlicher Beratung abgehalten,
 kann jedermann in das Protokoll Einsicht nehmen.
 3
-Protokolle über Kommissionsverhandlungen, die dem Amtsgeheimnis unterliegen, erhalten nur die Kommissionsmitglieder, der Regierungsrat und
-der Ratssekretär sowie die kantonale Finanzkontrolle, soweit deren Aufgabenkreis betroffen ist. Andere Ratsmitglieder und Dritte erhalten keine
+Protokolle über Kommissionsverhandlungen, welche Amtsgeheimnisse
+enthalten oder von der Kommission aus Datenschutzgründen als vertraulich bezeichnet werden, erhalten nur die Kommissionsmitglieder, der Regierungsrat, der Staatsschreiber und der Ratssekretär sowie die kantonale
+Finanzkontrolle und der Chef des Amts für Finanzen, soweit deren Aufgabenkreis betroffen ist. Andere Ratsmitglieder und Dritte erhalten keine
 Einsicht in diese Protokolle.*
 4
 Nach Abschluss der Verhandlungen des Kantonsrates stehen die Kommissionsprotokolle für wissenschaftliche Zwecke zur Einsicht offen. Protokolle,
@@ -352,18 +354,16 @@ Allgemeine Zuständigkeiten*
 1
 Die Zuständigkeiten der ständigen Kommissionen sind in der Tabelle im
 Anhang aufgeführt. Die Ratsleitung kann für die Kommissionen Pflichtenhefte erlassen.*
-
 6
 
 121.2
 Die ständigen Kommissionen orientieren sich periodisch über die Planungen oder die Vorarbeiten zu Vorlagen in ihrem Zuständigkeitsbereich und
-über das Ergebnis von Vernehmlassungsverfahren. Sie können dem zuständigen Departementsvorsteher jederzeit Anregungen zur Gesetzgebung
-oder zum Gesetzesvollzug unterbreiten.
+über das Ergebnis von Vernehmlassungsverfahren. Sie erhalten die Informationen des Regierungsrates gemäss § 45ter Absatz 1 des Kantonsratsgesetzes vom 24. September 19891) zur Information. Sie können dem zuständigen Departementsvorsteher jederzeit Anregungen zur Gesetzgebung oder zum Gesetzesvollzug unterbreiten.*
 2
 
 § 30bis* Zuständigkeiten im Rahmen der wirkungsorientierten Verwaltungsführung
 1
-Die Sachkommissionen haben folgende Aufgaben:1)
+Die Sachkommissionen haben folgende Aufgaben:2)
 a)
 Prüfung der Globalbudgets der ihnen zugewiesenen Dienststellen
 zuhanden der Finanzkommission; auf der Leistungsseite ist insbesondere die Definition der Ziele der Produktegruppen zu beantragen.
@@ -403,16 +403,20 @@ welcher Hinsicht sie aus finanziellen oder wirtschaftlichen Gründen zu ändern 
 3
 Halten die Kommission oder der Regierungsrat an ihren Anträgen fest,
 entscheidet der Kantonsrat.
-§ 31bis* Koordination mit der Finanzkommission bei Globalbudgets
-1
-Die zuständige Sachkommission berät die Globalbudgets als Erstkommission und stellt der Finanzkommission Antrag.
-1)
 
+1)
+2)
+
+BGS 121.1.
 Die Aufzählungen wurden gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 
 7
 
 121.2
+§ 31bis* Koordination mit der Finanzkommission bei Globalbudgets
+1
+Die zuständige Sachkommission berät die Globalbudgets als Erstkommission und stellt der Finanzkommission Antrag.
+2
 Kann sich die Finanzkommission dem Antrag der Sachkommission anschliessen, geht die Vorlage mit einem gemeinsamen Antrag an den Rat.
 3
 Kann die Finanzkommission den Anträgen der Sachkommission nicht zustimmen, weist sie die Vorlage an diese zurück und legt dar, in welcher
@@ -425,8 +429,6 @@ der Finanzkommission.
 5
 Kann sich die Finanzkommission nach Anhören der Sachkommission deren Antrag anschliessen, geht die Vorlage mit einem gemeinsamen Antrag
 an den Rat. Andernfalls stellt sie einen eigenen Antrag zuhanden des Rats.
-2
-
 § 32
 Koordination mit der Redaktionskommission
 1
@@ -453,16 +455,15 @@ Präsidialentschädigung*
 § 34bis* Grundentschädigung
 1
 Mit der Grundentschädigung werden die Aufwendungen für Aktenstudium und private Infrastruktur etc. abgegolten.
-2
-Die Grundentschädigung beträgt für jedes Ratsmitglied 3000 Franken pro
-Jahr.
-
 8
 
 121.2
+Die Grundentschädigung beträgt für jedes Ratsmitglied 3000 Franken pro
+Jahr.
+3
 Ratsmitglieder, die im Verlaufe des Jahres aus dem Rat ausscheiden oder
 neu eintreten, erhalten die Grundentschädigung pro rata ausbezahlt.
-3
+2
 
 § 35
 Sitzungsgelder
@@ -517,7 +518,6 @@ die Reiseentschädigung nur einmal ausgerichtet.
 3
 Pro Sitzungstag des Kantonsrates und seiner Gremien wird eine Verpflegungsentschädigung für eine Hauptmahlzeit ausgerichtet. Diese bemisst
 sich nach den für das Staatspersonal geltenden Ansätzen.*
-
 9
 
 121.2
@@ -1116,9 +1116,7 @@ Der Urheber kann den Auftrag bei der Einreichung für unabänderlich erklären; 
 Unabänderliche Aufträge können den Regierungsrat nicht beauftragen,
 eine Massnahme in seinem eigenen Geschäftsbereich zu treffen.
 3
-Auf Antrag des Urhebers kann der Rat mit Zustimmung von zwei Dritteln
-der anwesenden Mitglieder beschliessen, dass ein Auftrag in der nächsten
-auf die Einreichung und Begründung folgenden Session behandelt wird.
+…*
 § 82*
 
 …
@@ -1142,6 +1140,8 @@ Vorlage die Abschreibung von Aufträgen.
 Auf Antrag der Geschäftsprüfungskommission beschliesst der Rat bei der
 Behandlung des Geschäftsberichtes, ob ein Auftrag aufrechterhalten bleibt
 oder abgeschrieben wird.
+3
+Der Rat kann mit der Erheblicherklärung eines Auftrags dessen gleichzeitige Abschreibung beschliessen.*
 20
 
 6.2. Sachvorlagen
@@ -1214,13 +1214,16 @@ schriftlich einzureichen.
 2
 Die zuständige Sachkommission und der Regierungsrat nehmen schriftlich
 zu solchen Anträgen zuhanden des Kantonsrats Stellung.
-§ 88quinquies* Budgetstruktur
+§ 88quinquies* Struktur der Globalbudgets*
 1
-Spätestens ein Jahr vor Ablauf der Amtsdauer beschliesst der Kantonsrat
-die Budgetstruktur für die nächste Amtsdauer.
+Der Regierungsrat unterbreitet den zuständigen Sachkommissionen spätestens Ende Februar die Struktur der neuen oder zu erneuernden Globalbudgets.*
+1bis
+Die Sachkommissionen beschliessen die Struktur der neuen oder zu erneuernden Globalbudgets bis spätestens Ende Mai. Die Beschlüsse der
+Kommissionen sind für die Erarbeitung der Globalbudgetvorlagen durch
+Regierung und Verwaltung verbindlich.*
 2
-Mehrjährige Globalbudgets laufen nach alter Budgetstruktur aus, wenn
-der Kantonsrat nicht anders entscheidet.
+Mehrjährige Globalbudgets laufen nach alter Struktur aus, wenn der
+Kantonsrat nicht anders entscheidet.*
 § 88sexies*
 Planungsbeschluss
 1
@@ -1237,14 +1240,14 @@ Berichte
 1
 Der Geschäftsbericht wird von der Geschäftsprüfungskommission vorberaten. Die übrigen ständigen Kommissionen orientieren die Geschäftsprüfungskommission über Feststellungen in ihren Bereichen. Zum Finanzteil
 stellt auch die Finanzkommission Antrag.
-2
-Die Jahres- und Semesterberichte werden von den ständigen Kommissionen im Rahmen ihrer Zuständigkeiten beraten.
-3
-Weitere Zwischenberichte können auf Verlangen eingesehen werden.
-
 22
 
 121.2
+Die Jahres- und Semesterberichte werden von den ständigen Kommissionen im Rahmen ihrer Zuständigkeiten beraten.
+3
+Weitere Zwischenberichte können auf Verlangen eingesehen werden.
+2
+
 § 89
 Erklärungen des Regierungsrates
 1
@@ -1295,7 +1298,6 @@ einer kurzen Begründung an den Antragsteller zurück.
 3
 Beschliesst der Rat, eine Expertenkommission einzusetzen, schlägt die
 Ratsleitung die Kommissionsmitglieder dem Rat zur Wahl vor.*
-
 1)
 
 BGS 124.11.
@@ -1639,8 +1641,19 @@ Inkrafttreten
 12.12.2012
 12.12.2012
 12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
 
 12.12.2012
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
 12.12.2012
 12.12.2012
 12.12.2012
@@ -1654,6 +1667,21 @@ Inkrafttreten
 12.12.2012
 12.12.2012
 12.12.2012
+07.05.2013
+07.05.2013
+07.05.2013
+
+12.12.2012
+
+07.05.2013
+
+12.12.2012
+
+07.05.2013
+
+12.12.2012
+
+07.05.2013
 
 26
 
@@ -1684,6 +1712,10 @@ a)
 § 95bis Abs. 3,
 b)
 § 9 Abs. 2
+§ 26 Abs. 1bis
+§ 26 Abs. 1ter
+§ 27 Abs. 3
+§ 30 Abs. 2
 § 40 Abs. 1
 § 41 Abs. 1
 § 61 Abs. 1
@@ -1697,6 +1729,9 @@ b)
 § 76 Abs. 1
 § 76 Abs. 4
 § 77 Abs. 2
+§ 81ter Abs. 3
+§ 85 Abs. 3
+§ 88quinquies
 
 Änderung
 eingefügt
@@ -1737,6 +1772,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1745,7 +1784,29 @@ aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+quinquies
+§ 88
+Abs. geändert
+1
+§ 88quinquies Abs. eingefügt
+1bis
+§ 88quinquies Abs. geändert
+2
 
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
@@ -1807,8 +1868,11 @@ Inkrafttreten
 § 22 Abs. 3
 § 25 Abs. 1
 § 26 Abs. 1bis
+§ 26 Abs. 1bis
+§ 26 Abs. 1ter
 § 26 Abs. 1ter
 § 26 Abs. 4
+§ 27 Abs. 3
 § 27 Abs. 3
 § 28
 § 28bis
@@ -1821,9 +1885,12 @@ Inkrafttreten
 19.06.2002
 21.02.2001
 19.05.2010
+12.12.2012
+19.05.2010
+12.12.2012
 19.05.2010
 19.05.2010
-19.05.2010
+12.12.2012
 19.06.2002
 19.06.2002
 19.06.2002
@@ -1835,9 +1902,12 @@ Inkrafttreten
 03.05.2005
 01.01.2003
 03.09.2010
+07.05.2013
+03.09.2010
+07.05.2013
 03.09.2010
 03.09.2010
-03.09.2010
+07.05.2013
 03.05.2005
 03.05.2005
 03.05.2005
@@ -1845,6 +1915,7 @@ Inkrafttreten
 01.01.2005
 
 § 30 Abs. 1
+§ 30 Abs. 2
 § 30bis
 § 31bis
 Titel 4.1.
@@ -1864,12 +1935,9 @@ Titel 4.1.
 § 61 Abs. 2
 § 61 Abs. 2
 § 61 Abs. 3
-§ 61 Abs. 3
-§ 61 Abs. 4
-§ 61bis
-§ 61ter
 
 03.09.2003
+12.12.2012
 03.09.2003
 03.09.2003
 04.12.2007
@@ -1889,12 +1957,9 @@ Titel 4.1.
 19.06.2002
 12.12.2012
 19.06.2002
-12.12.2012
-12.12.2012
-12.12.2012
-12.12.2012
 
 01.01.2005
+07.05.2013
 01.07.2004
 01.07.2004
 01.01.2008
@@ -1914,10 +1979,6 @@ Titel 4.1.
 03.05.2005
 12.12.2012
 03.05.2005
-12.12.2012
-12.12.2012
-12.12.2012
-12.12.2012
 
 Änderung
 geändert
@@ -1937,8 +1998,11 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 geändert
 totalrevidiert
 eingefügt
@@ -1947,6 +2011,7 @@ aufgehoben
 Sachüberschrift
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1966,10 +2031,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 GS Fundstelle
 GS 2012, 83
@@ -1981,11 +2042,16 @@ GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
+-
 
 27
 
 121.2
 Element
+§ 61 Abs. 3
+§ 61 Abs. 4
+§ 61bis
+§ 61ter
 § 61quater
 § 65 Abs. 1
 § 70 Abs. 1
@@ -2002,33 +2068,24 @@ Element
 § 81 Abs. 1bis
 § 81bis
 § 81ter
+§ 81ter Abs. 3
 § 82
 § 84
 § 85
+§ 85 Abs. 3
 § 87bis
 § 88
 § 88bis
 § 88ter
 § 88quater
 § 88quinquies
-§ 88sexies
-§ 88septies
-§ 88octies
-§ 95 Abs. 3
-Titel 6bis
-§ 95bis
-§ 95bis Abs. 2,
-a)
-§ 95bis Abs. 3
-§ 95bis Abs. 3,
-a)
-§ 95bis Abs. 3,
-b)
-§ 98
-
-28
+§ 88quinquies
 
 Beschluss
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
 12.12.2012
 03.09.2003
 03.09.2003
@@ -2045,24 +2102,24 @@ Beschluss
 19.06.2002
 03.09.2003
 03.09.2003
+12.12.2012
+03.09.2003
+03.09.2003
+03.09.2003
+12.12.2012
 03.09.2003
 03.09.2003
 03.09.2003
 03.09.2003
 03.09.2003
 03.09.2003
-03.09.2003
-03.09.2003
-03.09.2003
-03.09.2003
-03.09.2003
-03.09.2003
-20.02.2001
-22.01.2002
-22.01.2002
-19.06.2003
+12.12.2012
 
 Inkrafttreten
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
 12.12.2012
 01.01.2005
 01.01.2005
@@ -2079,15 +2136,121 @@ Inkrafttreten
 03.05.2005
 01.01.2005
 01.01.2005
+07.05.2013
+01.01.2005
+01.01.2005
+01.01.2005
+07.05.2013
 01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
+07.05.2013
+
+§ 88quinquies Abs.
+1
+§ 88quinquies Abs.
+1bis
+§ 88quinquies Abs.
+2
+§ 88sexies
+§ 88septies
+§ 88octies
+§ 95 Abs. 3
+Titel 6bis
+§ 95bis
+§ 95bis Abs. 2,
+a)
+§ 95bis Abs. 3
+§ 95bis Abs. 3,
+a)
+§ 95bis Abs. 3,
+b)
+§ 98
+
+12.12.2012
+
+28
+
+GS Fundstelle
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 7
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+
+07.05.2013
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+
+12.12.2012
+
+07.05.2013
+
+eingefügt
+
+GS 2012, 83
+
+12.12.2012
+
+07.05.2013
+
+geändert
+
+GS 2012, 83
+
+03.09.2003
+03.09.2003
+03.09.2003
+20.02.2001
+22.01.2002
+22.01.2002
+19.06.2003
+
 01.01.2005
 01.01.2005
 01.01.2005
@@ -2096,32 +2259,6 @@ Inkrafttreten
 10.05.2002
 03.05.2005
 
-Änderung
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2130,13 +2267,6 @@ eingefügt
 eingefügt
 geändert
 
-GS Fundstelle
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 83
-GS 2012, 7
 -
 
 24.01.2012
@@ -2167,91 +2297,73 @@ eingefügt
 
 -
 
+GS 2012, 83
+
 121.2
 
-Anhang
+29
 
+121.2
+Anhang
 Ständige Kommissionen nach §§ 28 ff. des Geschäftsreglementes
 Bildungs- und
 Kulturkommission
 
-Sozial- und Gesund­
-heitskommission
+Sozial- und Gesundheitskommission
 
-Umwelt-, Bau- und Wirt­
-schaftskommission
+Umwelt-, Bau- und
+Wirtschaftskommission
 
 Sachgeschäfte:
 Schulen inkl. Schul- und
-Sportbauten, Bildung, Kul­
-tur, Sport, Jugendfragen
+Sportbauten, Bildung,
+Kultur, Sport, Jugendfragen
 
 Sachgeschäfte:
-Gemeinde- und Sozial­
-wesen, öffentliche Fürsor­
-ge, Gesundheit, Heimwe­
-sen, Heim- und Spitalbau­
-ten
+Gemeinde- und Sozialwesen, öffentliche Fürsorge, Gesundheit, Heimwesen, Heim- und Spitalbauten
 
 Sachgeschäfte:
 Umweltschutz, Natur- und
 Heimatschutz, Verkehr,
-Energie, Bau inkl. Tief- und
-Verwaltungsbauten,
-Raumplanung, Volkswirt­
-schaft, insbesondere Ar­
-beit, Industrie, Gewerbe,
+Energie, Bau inkl. Tiefund Verwaltungsbauten,
+Raumplanung, Volkswirtschaft, insbesondere Arbeit, Industrie, Gewerbe,
 Handel, Dienstleistungen,
 Regionalentwicklung,
-Landwirtschaft, Forstwirt­
-schaft, Tourismus, Wirt­
-schaftsförderung
+Landwirtschaft, Forstwirtschaft, Tourismus, Wirtschaftsförderung
 
 Finanzkommission
 
-Geschäftsprüfungskom­ Justizkommission
-mission
+Geschäftsprüfungskommission
+
+Justizkommission
 
 Sachgeschäfte:
-Finanzen, Personal, Orga­
-nisation, Besoldungen,
+Finanzen, Personal, Organisation, Besoldungen,
 Steuern, Abgaben
 
 Sachgeschäfte:
 -----
 
-Wahlgeschäfte: Chef Fi­
-nanzkontrolle
+Sachgeschäfte:
+Begnadigungen, Beschwerden, Petitionen,
+Justiz, Polizei, Gesamtverteidigung, Katastrophenvorsorge
+
+Wahlgeschäfte:
+Chef Finanzkontrolle
 Aufsichtsbereich:
-wie Finanzkontrolle (ge­
-samte Verwaltung und an­
-dere Träger öffentlicher
-Aufgaben nach § 47 Fi­
-nanzhaushaltsverordnung
-[BGS 611.22])
+wie Finanzkontrolle (gesamte Verwaltung und
+andere Träger öffentlicher Aufgaben nach § 47
+Finanzhaushaltsverordnung [BGS 611.22])
 
 Aufsichtsbereich:
 gesamte Verwaltung inkl.
-andere Träger öffentlicher
-Aufgab en
+andere Träger öffentlicher Aufgab en
 
-Sachgeschäfte:
-Begnadigungen, Beschwer­
-den, Petitionen, Justiz, Po­
-lizei, Gesamtverteidigung,
-Katastrophenvorsorge
 Wahlgeschäfte:
-Oberstaatsanwalt
-und
-Stellvertreter, Staatsanwäl­
-te, Leitender Jugendan­
-walt, Jugendanwälte, Lei­
-tender
-Haftrichter,
-Haftrichter,
-Jugendge­
-richtspräsident und Stell­
-vertreter1)
+Oberstaatsanwalt und
+Stellvertreter, Staatsanwälte, Leitender Jugendanwalt, Jugendanwälte,
+Leitender Haftrichter,
+Haftrichter, Jugendgerichtspräsident und Stellvertreter1)
 Aufsichtsbereich:
 Alle Justizorgane und
 Amtschreibereien
@@ -2259,26 +2371,23 @@ Amtschreibereien
 Redaktionskommission
 Sachgeschäfte:
 Sprachliche, stilistische
-und systematische Bereini­
-gung rechtsetzender Erlas­
-se
+und systematische Bereinigung rechtsetzender
+Erlasse
 
 1
 
 )
 
-Wahlgeschäfte Justizkommission Fassung vom 5. November 2003
-Reform der Strafverfolgung.
+Wahlgeschäfte Justizkommission Fassung vom 5. November 2003 Reform der
+Strafverfolgung.
 
 1
 
 121.2
-
 Gelöbnisformel
 "Gelobt vor eurem Gewissen, die Verfassung und die Gesetze des Bundes
 und des Kantons zu beachten, die Pflichten eures Amtes treu zu erfüllen
-und alles zu unterlassen, was den Bestand und die Ehre des Landes gefähr­
-den könnte."
+und alles zu unterlassen, was den Bestand und die Ehre des Landes gefährden könnte."
 Sprechen Sie die Worte: "Ich gelobe".
 
 2
