@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2012-12-12"
-source: "https://www.lexfind.ch/tolv/75592/de"
+version: "2013-05-07"
+source: "https://www.lexfind.ch/tolv/75594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "pdf"
 ---
 
 121.1
 Kantonsratsgesetz
-Vom 24. September 1989 (Stand 12. Dezember 2012)
+Vom 24. September 1989 (Stand 7. Mai 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 69 der Kantonsverfassung vom 8. Juni 1986 nach
@@ -143,6 +143,8 @@ g)
 erledigt weitere ihm vom Rat übertragene Aufgaben;
 h)* entscheidet über die Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom
 27. September 1992.
+i)*
+ist ermächtigt, Verträge im Sinne von § 45quater Absatz 2 abzuschliessen.
 2
 Die Ratsleitung ist ermächtigt, Vernehmlassungen zu Beschwerden in öffentlich-rechtlichen Angelegenheiten bzw. zu subsidiären Verfassungsbeschwerden gegen kantonsrätliche Erlasse oder Beschlüsse an das Bundesgericht zu richten oder dem Regierungsrat hierfür Auftrag und Vollmacht zu
 erteilen.*
@@ -170,10 +172,6 @@ b) Übrige Dienste
 Dem Kantonsrat und seinen Organen stehen zur Verfügung:
 a)
 Kanzleidienst;
-b)
-Weibeldienst in den Ratssitzungen;
-c)
-Protokolldienst;
 1)
 
 Bezeichnung im ganzen Erlass gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
@@ -181,9 +179,15 @@ Bezeichnung im ganzen Erlass gemäss Beschluss vom 19. Juni 2002 Parlamentsrefor
 3
 
 121.1
-d)
+b)
+c)
+d)*
+e)*
 
-Rechtsberatungs- und Dokumentationsdienst.
+Weibeldienst in den Ratssitzungen;
+Protokolldienst;
+Rechtsberatungs- und Dokumentationsdienst;
+Fachdienst wirkungsorientierte Verwaltungsführung (WoV-Fachdienst).
 
 § 14
 4. Fraktionen
@@ -234,15 +238,16 @@ Amtsgeheimnisses in den Fraktionen und im Kantonsrat über die Kommissionsverhan
 § 18* Information der Bevölkerung
 1
 Die Kommissionen informieren die Bevölkerung über die Beratungsergebnisse, die von allgemeinem Interesse sind.
+
+4
+
+121.1
 § 19
 b) ständige Kommissionen
 1
 Der Kantonsrat kann für bestimmte Aufgaben ständige Kommissionen
 einsetzen. Das Geschäftsreglement bestimmt ihre Mitgliederzahl und ihr
 Pflichtenheft.
-4
-
-121.1
 § 20
 c) Aufsichtskommissionen
 1
@@ -301,18 +306,17 @@ die Tätigkeit in Führungs- oder Aufsichtsgremien von wirtschaftlichen Unterneh
 und Stiftungen des privaten und des öffentlichen Rechts;
 c)
 dauernde Leitungs- und Beratungsfunktionen für wichtige Interessengruppen und Verbände;
+5
+
+121.1
 d)
+
 die Mitwirkung in ständigen Kommissionen und andern Organen
 des Kantons und des Bundes;
 e)*
 die Tätigkeit als Gemeindepräsident, Gemeindeverwalter oder Gemeindeschreiber.
-5
-
-121.1
 2
-
 Änderungen sind zu Beginn jedes Kalenderjahres anzugeben.
-
 § 26
 Sammlung der Angaben
 1
@@ -352,10 +356,6 @@ Die Ratsmitglieder erhalten eine jährliche Grundentschädigung. Für die
 Teilnahme an den Sitzungen des Kantonsrates und seiner Organe erhalten
 die Ratsmitglieder überdies ein Taggeld sowie Spesenvergütungen. Der
 Kantonsratspräsident, die Kommissionspräsidenten und die Fraktionspräsidenten erhalten eine Zulage.*
-2
-Ratsmitgliedern, die besondere Aufgaben erfüllen, kann die Ratsleitung
-eine Sonderentschädigung ausrichten.*
-
 1)
 
 6
@@ -363,10 +363,13 @@ eine Sonderentschädigung ausrichten.*
 Bezeichnung im ganzen Erlass vom 3. September 2003 WoV-Kommission.
 
 121.1
+Ratsmitgliedern, die besondere Aufgaben erfüllen, kann die Ratsleitung
+eine Sonderentschädigung ausrichten.*
+3
 Ratsmitglieder, welchen wegen des Kantonsratsmandates regelmässige finanzielle Einbussen oder Aufwendungen erwachsen, erhalten eine angemessene Entschädigung. Die Ratsleitung entscheidet endgültig über entsprechende Anträge.*
 4
 Das Geschäftsreglement regelt die Einzelheiten.
-3
+2
 
 5. Informationsrechte
 § 29
@@ -382,8 +385,11 @@ Akten, die bei der Vorbereitung von Rechtsetzungs- oder Finanzvorlagen in der ka
 c)
 Gutachten, statistische Erhebungen und verwaltungsinterne Untersuchungen über generelle Fragen des Vollzugs in einem bestimmten
 Aufgabenbereich;
-d)
-generelle Weisungen über den Vollzug bestimmter Erlasse.
+d)* generelle Weisungen über den Vollzug bestimmter Erlasse;
+e)*
+öffentliche Regierungsratsbeschlüsse; bei nicht öffentlichen Regierungsratsbeschlüssen entscheidet die Staatskanzlei, ob der Entscheid
+durch Abdecken, Anonymisierung oder Weglassen gewisser Stellen
+öffentlich gemacht werden kann.
 2
 Vom Einsichtsrecht ausgeschlossen sind Akten, aus denen die Stellungnahme der einzelnen Departementsvorsteher zu einem bestimmten Geschäft unmittelbar hervorgehen.
 3
@@ -410,47 +416,51 @@ die Kommissionen:
 a)
 vom Regierungsrat oder vom zuständigen Departementsvorsteher
 zu einem Beratungsgegenstand Berichte und Unterlagen verlangen;
-b)
-im Einverständnis mit dem zuständigen Departementsvorsteher
-Sachbearbeiter der Verwaltung zum Geschäft befragen;
-c)
-Besichtigungen vornehmen;
-d)
-im Einvernehmen mit der Ratsleitung aussenstehende Sachverständige beiziehen.
 
 7
 
 121.1
+b)
+
+im Einverständnis mit dem zuständigen Departementsvorsteher
+Sachbearbeiter der Verwaltung zum Geschäft befragen;
+c)
+Besichtigungen vornehmen;
+d)*
+im Einvernehmen mit der Ratsleitung aussenstehende Sachverständige beiziehen;
+e)*
+in alle Regierungsratsbeschlüsse Einsicht nehmen, die ihren Sachbereich betreffen.
+2
 Die Aufsichtskommissionen (§§ 46 ff.) und parlamentarische Untersuchungskommissionen (§§ 52 ff.) erhalten alle Auskünfte und Akten, die sie
 zur Erfüllung ihres Auftrages benötigen.
+2bis
+Die Präsidenten der Aufsichtskommissionen und der parlamentarischen
+Untersuchungskommissionen können alle Regierungsratsbeschlüsse zu
+Themen, die sie in der Kommission zur Sprache bringen wollen, verlangen.
+Sie müssen die gewünschten Regierungsratsbeschlüsse zumindest dem Gegenstand nach bezeichnen. Allgemein formulierte Sammelanfragen sind
+nicht zulässig.*
 3
 Der Departementsvorsteher kann an der Befragung von Beamten seines
 Departementes und von Sachverständigen teilnehmen, Fragen stellen und
 ergänzende Auskünfte erteilen.
-2
+§ 32*
 
-§ 32
-b) Befreiung vom Amtsgeheimnis im Allgemeinen
-1
-Die Befreiung vom Amtsgeheimnis richtet sich nach der Staatspersonalgesetzgebung.*
-2
-Die Behörde darf am Amtsgeheimnis nur festhalten, soweit die Geheimhaltung zur Wahrung überwiegender öffentlicher Interessen, zum Schutz
-der Persönlichkeit von Privaten oder aus Rücksicht auf ein hängiges Verfahren geboten ist.
-3
-Wenn die Behörde am Amtsgeheimnis festhält, begründet sie ihren Entscheid zuhanden der Kommission. Sie kann anstelle der Erteilung von Auskünften oder der Herausgabe von Akten einen besonderen Bericht erstatten.
-4
-Hält eine Aufsichtskommission nach dem Entscheid der Behörde gemäss
-Absatz 3 an einem Akteneinsichtsbegehren fest, sind ihr die Akten zu
-überweisen.
-§ 33
-gegenüber parlamentarischen Untersuchungskommissionen
-1
-Für die Erteilung von Auskünften an parlamentarische Untersuchungskommissionen (§ 52 ff.) müssen Behördemitglieder und Staatsangestellte
-nicht vom Amtsgeheimnis entbunden werden.
-§ 34* c) Wahrung des Amtsgeheimnisses
+…
+
+§ 33*
+
+…
+
+§ 34* c) Amtsgeheimnis*
 1
 Kommissionsmitglieder, andere Teilnehmer an Kommissionssitzungen
-oder von der Kommission beauftragte Sachverständige sind an das Amtsgeheimnis gebunden, soweit sie Kenntnis von Äusserungen oder Akten erhalten, die dem Amtsgeheimnis unterstehen..
+oder von der Kommission beauftragte Sachverständige sind an das Amtsgeheimnis gebunden, soweit sie Kenntnis von Äusserungen oder Akten erhalten, die dem Amtsgeheimnis unterstehen.*
+2
+Für die Erteilung von Auskünften an parlamentarische Kommissionen im
+Rahmen dieses Gesetzes müssen Behördemitglieder und Staatsbedienstete
+nicht vom Amtsgeheimnis entbunden werden.*
+3
+Behördemitglieder und Staatsbedienstete teilen den Kommissionsmitgliedern mit, welche Informationen dem Amtsgeheimnis unterstehen.*
 
 6. Verhandlungsgegenstände
 § 35*
@@ -463,13 +473,14 @@ der Ausübung seiner Befugnisse zu unterstützen. In ratseigenen Angelegenheiten
 2
 Im Auftrag können Erfüllungsfristen gesetzt werden. Wird keine Frist gesetzt, ist der Auftrag innerhalb eines Jahres seit Erheblicherklärung zu erfüllen. Aufträge, welche den Voranschlag betreffen, sind mit der Botschaft
 zum nächsten Voranschlag zu erfüllen, wenn sie vor Ende März überwiesen worden sind.
-3
-Bei Massnahmen, die in seinem eigenen Zuständigkeitsbereich liegen,
-kann der Regierungsrat in begründeten Fällen vom Auftrag abweichen.
 
 8
 
 121.1
+Bei Massnahmen, die in seinem eigenen Zuständigkeitsbereich liegen,
+kann der Regierungsrat in begründeten Fällen vom Auftrag abweichen.
+3
+
 § 36*
 
 …
@@ -480,9 +491,16 @@ Interpellation
 Die Interpellation ist die Aufforderung an den Regierungsrat, über einen
 kantonale Interessen betreffenden Gegenstand Auskunft zu erteilen.
 2
-Interpellationen sind in der Regel in der nächsten Session zu behandeln.
-Zwei Drittel der anwesenden Mitglieder können die sofortige Behandlung
-beschliessen.
+Interpellationen sind vom Regierungsrat bis zur nächsten Session schriftlich zu beantworten und werden in der Regel in dieser Session traktandiert.*
+§ 37bis* Dringliche Vorstösse
+1
+Auf Antrag des Urhebers kann der Kantonsrat mit Zustimmung von zwei
+Dritteln der anwesenden Mitglieder einen Vorstoss dringlich erklären.
+2
+Dringlich erklärte Aufträge werden in der nächsten auf die Einreichung
+und Begründung folgenden Session behandelt.
+3
+Dringlich erklärte Interpellationen werden in der gleichen Session behandelt, in der sie eingereicht werden.
 § 38
 Kleine Anfrage
 1
@@ -512,6 +530,9 @@ Wird ein Auftrag, der mit dem Voranschlag eines bestimmten Jahres zu
 erfüllen ist, auch mit der Botschaft für das darauffolgende Jahr nicht er füllt, so kann der Kantonsrat für einzelne Produkte eine Saldovorgabe beschliessen und Leistungsaufträge erteilen.
 2
 Die erhöhte Detaillierung gilt nur für die Geltungsdauer des betreffenden Voranschlages.
+9
+
+121.1
 § 39*
 
 …
@@ -520,10 +541,6 @@ Die erhöhte Detaillierung gilt nur für die Geltungsdauer des betreffenden Vora
 2. Sachvorlagen, Gesetzesentwürfe*
 1
 Der Kantonsrat kann beschliessen, einen Gesetzesentwurf zweimal zu beraten.
-
-9
-
-121.1
 § 40bis* Beschlüsse über nicht gebundene Ausgaben
 1
 Beschlüssen über nicht gebundene Ausgaben (Verpflichtungs- und Voranschlagskredite) muss die Mehrheit der Mitglieder des Kantonsrates zustimmen. Wird beim Ausgabenbeschluss das nötige Quorum nicht erreicht, gilt
@@ -574,31 +591,33 @@ einen zulässigen Inhalt hat. Erachtet die Ratsleitung den Volksauftrag
 nicht als offensichtlich unzulässig, überweist sie ihn in der Regel dem Regierungsrat zur Stellungnahme. Offensichtlich unzulässige Volksaufträge
 unterbreitet die Ratsleitung direkt dem Kantonsrat mit dem Antrag, sie
 ungültig zu erklären.
-2
+
+10
+
+121.1
 Jeder Volksauftrag wird den Ratsmitgliedern samt der Begründung und
 gegebenenfalls der Stellungnahme des Regierungsrates schriftlich unterbreitet. Eine mündliche Begründung des Volksauftrages findet nicht statt.
 Die Stellungnahme des Regierungsrates wird auch dem Erstunterzeichner
 schriftlich mitgeteilt.
 3
 In der Regel wird über einen Volksauftrag in einer der vier auf die Einreichung folgenden Sessionen beraten.
-10
-
-121.1
+4
 Bis zum Beginn der Beratung im Kantonsrat kann der Erstunterzeichner
 den Volksauftrag jederzeit zurückziehen.
 5
 Der Wortlaut eines Volksauftrages kann auf Antrag des Regierungsrates
 oder der Mehrheit einer Kommission geändert werden, wenn die Zielsetzung gewahrt bleibt. Im Übrigen sind die Bestimmungen über den Auftrag
 sinngemäss anwendbar.
-4
+2
 
 § 44
 4. Verordnungsveto
 1
 Hat der Regierungsrat eine Verordnung oder Verordnungsänderung beschlossen, stellt er den Text den Ratsmitgliedern zu.
 2
-Innert 60 Tagen seit dem Versand kann jedes Ratsmitglied gegen die Verordnung oder Verordnungsänderung schriftlich Einspruch erheben. Der
-Einspruch ist nach Möglichkeit kurz zu begründen.
+Innert 60 Tagen seit Beschlussdatum kann jedes Ratsmitglied gegen die
+Verordnung oder Verordnungsänderung schriftlich Einspruch erheben. Findet in dieser Zeit keine Session statt, verlängert sich die Einspruchsfrist bis
+zum letzten Tag der nächsten Session. Der Einspruch ist kurz zu begründen.*
 3
 Erheben mindestens 17 Ratsmitglieder Einspruch, entscheidet der Rat
 über die Bestätigung des Einspruchs in der Regel in der nächsten Session.*
@@ -636,22 +655,75 @@ f)
 Geschäftsbericht
 gelten die Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsführung.
 
+11
+
+121.1
+6bis Planung und Steuerung*
+§ 45ter* Rollende Vorlagenplanung
+1
+Der Regierungsrat informiert die Ratsleitung semesterweise jeweils per 1.
+April und 1. Oktober über alle laufenden und geplanten Rechtsetzungsprojekte.
+2
+Die Information umfasst die Termine der wichtigsten Verfahrensschritte
+sowie Erläuterungen zu allfälligen Verzögerungen.
+
+6ter Grenzüberschreitende Zusammenarbeit und
+Staatsverträge*
+§ 45quater* Grenzüberschreitende Zusammenarbeit
+1
+Der Kantonsrat verfolgt die Entwicklung der interkantonalen und internationalen Zusammenarbeit des Kantons und wirkt bei der Willensbildung
+zu Grundsatzfragen und bei politisch wichtigen Entscheiden mit.
+2
+Er kann mit anderen Parlamenten Verträge abschliessen, die der gemeinsamen Interessenvertretung oder koordinierten Stellungnahme bei der
+Schaffung von interkantonalem Recht dienen.
+§ 45quinquies* Rolle der Kommissionen
+1
+Die Kommissionen verfolgen in ihren Sachbereichen die Entwicklung der
+interkantonalen und internationalen Zusammenarbeit des Kantons.
+2
+Sie wirken bei der Willensbildung mit, indem sie Stellungnahmen zuhanden des Regierungsrates beschliessen.
+§ 45sexies*
+Information der Kommissionen über Staatsverträge
+1
+Der Regierungsrat informiert die zuständige Kommission laufend über
+Vorhaben der interkantonalen und internationalen Zusammenarbeit.
+2
+Die Kommission erhält vom Regierungsrat auf Anfrage weitere Auskünfte
+und kann Einsicht nehmen in die Protokolle und Vertragsentwürfe.
+§ 45septies* Konsultation des Kantonsrates
+1
+Ab Aufnahme von Verhandlungen über den Abschluss von interkantonalen Verträgen oder die Mitwirkung in interkantonalen Gremien konsultiert
+der Regierungsrat die zuständige Kommission des Kantonsrates, wenn
+a)
+der Vertrag der Genehmigung des Kantonsrates unterliegt,
+b)
+der Entscheid Verfassungs- oder Gesetzesrang oder den Rang einer
+gesetzesvertretenden Verordnung hat.
+2
+Die Kommission kann eine Konsultation verlangen, wenn sie die Voraussetzungen von Absatz 1 als erfüllt betrachtet.
+3
+Nach der Konsultation informiert der Regierungsrat die Kommission laufend über den Verlauf der Verhandlungen und hört sie vor wichtigen Verhandlungsschritten an.
+
+12
+
+121.1
+§ 45octies*
+Amtsgeheimnis
+1
+Konsultation und Information gemäss den Bestimmungen dieses Kapitels
+unterstehen dem Amtsgeheimnis; § 34 ist anwendbar.
+
 7. Oberaufsicht
 § 46
 1. Geschäftsprüfungskommission
 1
 Die Geschäftsprüfungskommission überwacht die Geschäftsführung der
 gesamten Verwaltung, einschliesslich der andern Träger öffentlicher Aufgaben nach Artikel 85 der Kantonsverfassung. Sie prüft deren Geschäftsberichte, erstattet dem Kantonsrat darüber Bericht und stellt Antrag.
-
-11
-
-121.1
+2
 Die Geschäftsprüfungskommission führt in den Dienststellen, die ihrer
 Oberaufsicht unterstehen, regelmässig Inspektionen durch (§ 50). sie kann
 dazu Ausschüsse bilden. Sie kann dem Kantonsrat über ihre Feststellungen
 jederzeit Bericht erstatten und Antrag stellen.
-2
-
 § 47
 2. Finanzaufsicht, Finanzkommission
 1
@@ -684,7 +756,9 @@ Sie kann dem Kantonsrat über ihre Feststellungen jederzeit Bericht erstatten un
 4. Gemeinsame Bestimmungen, Inspektionen
 1
 Die Aufsichtskommissionen können zur Erfüllung ihrer Aufgaben Inspektionen durchführen. Eine Inspektion ist dem zuständigen Departementsvorsteher in der Regel anzukündigen.
-2
+13
+
+121.1
 Stellt eine Aufsichtskommission Mängel in der Geschäftsführung fest oder
 will sie Empfehlungen abgeben, bietet sie vor Abschluss ihrer Beratungen
 dem Departementsvorsteher Gelegenheit zur Stellungnahme.
@@ -695,10 +769,8 @@ und ihre Empfehlungen verwirklicht worden sind.
 Die Aufsichtskommission kann Teile einer Inspektion an Sachverständige
 übertragen. Soweit zur Erfüllung des Auftrags erforderlich, kann die Aufsichtskommission den Sachverständigen jene Informationsrechte gewähren, die der Kommission selber zustehen. Die Berichte der Sachverständigen sind dem Regierungsrat und, soweit deren Aufgabenkreis betroffen
 ist, der Finanzkontrolle zuzustellen.*
+2
 
-12
-
-121.1
 § 51
 Gegenseitige Orientierung
 1
@@ -733,9 +805,13 @@ a)
 den Befragungen von Auskunftspersonen und Zeugen beizuwohnen;
 b)
 Ergänzungsfragen zu stellen;
+14
+
+121.1
 c)
-Beweismittel zu beantragen;
 d)
+
+Beweismittel zu beantragen;
 in die Akten und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen;
 e)
 sich durch einen Berater begleiten zu lassen.
@@ -745,13 +821,9 @@ laufenden Untersuchung oder zum Schutz anderer Personen unerlässlich
 ist. Auf die betreffenden Beweismittel darf nur dann abgestellt werden,
 wenn ihr wesentlicher Inhalt den betroffenen Personen eröffnet und ihnen
 Gelegenheit geboten worden ist, sich dazu zu äussern.
-
-13
-
-121.1
 § 53bis* Auskunftspersonen und Zeugen
 1
-Vor jeder Befragung ist festzustellen, ob sich die Person als Auskunftsper son, Zeuge oder Sachverständiger zu äussern hat.
+Vor jeder Befragung ist festzustellen, ob sich die Person als Auskunftsperson, Zeuge oder Sachverständiger zu äussern hat.
 2
 Wer als Auskunftsperson oder als Zeuge vor die Kommission geladen
 wird, hat persönlich zu erscheinen. Auskunftspersonen sind zu wahrheitsgemässer Aussage anzuhalten.
@@ -788,25 +860,25 @@ Er kann sich vor Abschluss der Untersuchung in einem Bericht zuhanden
 der Kommission äussern.
 3
 Er kann sich in einem Bericht zuhanden des Kantonsrates zu den Ergebnissen der Untersuchung äussern.
-4
+15
+
+121.1
 Er bezeichnet ein Mitglied aus seiner Mitte als Vertreter gegenüber der
 Untersuchungskommission. Dieses kann seinerseits für die Teilnahme an
 Befragungen und für die Akteneinsicht eine geeignete Verbindungsperson
 beauftragen.
+4
+
 § 54ter* 6. Disziplinaruntersuchungen
 1
 Der Kantonsrat kann auf Antrag seiner Ratsleitung beschliessen, ein Disziplinarverfahren zu eröffnen.
-
-14
-
-121.1
+2
 Beschliesst der Rat, das Disziplinarverfahren sei zu eröffnen, setzt er zur
 Untersuchung der Vorfälle eine Spezialkommission ein. Diese setzt sich aus
 Vertretern aller Fraktionen oder aus unabhängigen Experten zusammen.
 3
 Die Kommission hat dem Kantonsrat Bericht zu erstatten und Anträge zu
 unterbreiten. Das Verfahren richtet sich nach §§ 22 ff. des Verantwortlichkeitsgesetzes.
-2
 
 8. Schlussbestimmungen
 § 55
@@ -832,7 +904,7 @@ Dieses Gesetz unterliegt dem obligatorischen Referendum. Der Kantonsrat bestimmt
 Inkrafttreten am 1. Januar 1990, § 28, § 56 lit. b bezüglich § 45 StPG und §
 56 lit. f am 1. Januar 1992.
 
-15
+16
 
 121.1
 * Änderungstabelle - Nach Beschluss
@@ -945,6 +1017,10 @@ Element
 12.12.2012
 12.12.2012
 12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
 
 01.01.2005
 01.01.2005
@@ -962,6 +1038,10 @@ Element
 12.12.2012
 12.12.2012
 12.12.2012
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
 
 § 43
 § 45bis
@@ -979,8 +1059,10 @@ Element
 § 7 Abs. 1
 § 7 Abs. 2
 § 7bis
-
-16
+§ 10 Abs. 1, i)
+§ 13 Abs. 1, d)
+§ 13 Abs. 1, e)
+§ 29 Abs. 1, d)
 
 Änderung
 geändert
@@ -1029,10 +1111,142 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 9, 2011
 GS 2012, 6
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+
+17
+
+121.1
+Beschluss
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+
+Inkrafttreten
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+
+Element
+§ 29 Abs. 1, e)
+§ 31 Abs. 1, d)
+§ 31 Abs. 1, e)
+§ 31 Abs. 2bis
+§ 32
+§ 33
+§ 34
+
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 3
+§ 37 Abs. 2
+§ 37bis
+§ 44 Abs. 2
+Titel 6bis
+§ 45ter
+Titel 6ter
+§ 45quater
+§ 45quinquies
+§ 45sexies
+§ 45septies
+§ 45octies
+
+18
+
+Änderung
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
@@ -1049,7 +1263,10 @@ Element
 § 7bis
 § 10 Abs. 1, b)
 § 10 Abs. 1, h)
+§ 10 Abs. 1, i)
 § 10 Abs. 2
+§ 13 Abs. 1, d)
+§ 13 Abs. 1, e)
 § 17 Abs. 2
 § 18
 § 25 Abs. 1, e)
@@ -1059,15 +1276,16 @@ Element
 § 28 Abs. 1
 § 28 Abs. 2
 § 28 Abs. 3
+§ 29 Abs. 1, d)
+§ 29 Abs. 1, e)
+§ 31 Abs. 1, d)
+§ 31 Abs. 1, e)
+§ 31 Abs. 2bis
+§ 32
 § 32 Abs. 1
+§ 33
 § 34
-§ 35
-§ 36
-§ 38bis
-§ 38ter
-§ 38quater
-§ 39
-§ 40
+§ 34
 
 Beschluss
 02.02.2005
@@ -1079,7 +1297,10 @@ Beschluss
 12.12.2012
 19.06.2002
 22.03.2011
+12.12.2012
 24.01.2012
+12.12.2012
+12.12.2012
 21.02.2001
 21.02.2001
 21.02.2001
@@ -1089,15 +1310,16 @@ Beschluss
 04.12.2007
 19.06.2002
 19.06.2002
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
 21.02.2001
+12.12.2012
 03.09.2003
-03.09.2003
-03.09.2003
-03.09.2003
-03.09.2003
-03.09.2003
-03.09.2003
-03.09.2003
+12.12.2012
 
 Inkrafttreten
 01.05.2005
@@ -1109,7 +1331,10 @@ Inkrafttreten
 12.12.2012
 03.05.2005
 01.09.2011
+07.05.2013
 18.05.2012
+07.05.2013
+07.05.2013
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1119,10 +1344,50 @@ Inkrafttreten
 01.01.2008
 03.05.2005
 03.05.2005
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
 01.01.2003
+07.05.2013
+01.01.2005
+07.05.2013
+
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 3
+§ 35
+§ 36
+§ 37 Abs. 2
+§ 37bis
+§ 38bis
+§ 38ter
+§ 38quater
+§ 39
+§ 40
+
+12.12.2012
+12.12.2012
+12.12.2012
+03.09.2003
+03.09.2003
+12.12.2012
+12.12.2012
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+
+07.05.2013
+07.05.2013
+07.05.2013
 01.01.2005
 01.01.2005
-01.01.2005
+07.05.2013
+07.05.2013
 01.01.2005
 01.01.2005
 01.01.2005
@@ -1131,8 +1396,109 @@ Inkrafttreten
 
 § 40bis
 § 43
+§ 44 Abs. 2
 § 44 Abs. 3
+
+29.10.2008
+03.09.2003
+12.12.2012
+19.06.2002
+
+01.01.2009
+01.01.2005
+07.05.2013
+03.05.2005
+
+Änderung
+aufgehoben
+totalrevidiert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Sachüberschrift
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+
+GS Fundstelle
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 9, 2011
+GS 2012, 83
+GS 2012, 6
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+-
+
+19
+
+121.1
+Element
 § 45bis
+Titel 6bis
+§ 45ter
+Titel 6ter
+§ 45quater
+§ 45quinquies
+§ 45sexies
+§ 45septies
+§ 45octies
 § 47bis
 § 48
 § 50 Abs. 4
@@ -1147,10 +1513,18 @@ Inkrafttreten
 § 54bis
 § 54ter
 
-29.10.2008
+20
+
+Beschluss
 03.09.2003
-19.06.2002
-03.09.2003
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
 03.09.2003
 03.09.2003
 03.09.2003
@@ -1165,10 +1539,16 @@ Inkrafttreten
 20.02.2001
 20.02.2001
 
-01.01.2009
+Inkrafttreten
 01.01.2005
-03.05.2005
-01.01.2005
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
 01.01.2005
 01.01.2005
 01.01.2005
@@ -1184,38 +1564,14 @@ Inkrafttreten
 15.06.2001
 
 Änderung
-aufgehoben
-totalrevidiert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
-Sachüberschrift
-geändert
 eingefügt
-totalrevidiert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 totalrevidiert
@@ -1235,8 +1591,9 @@ GS Fundstelle
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
-GS 9, 2011
-GS 2012, 6
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
 -
-
-17
