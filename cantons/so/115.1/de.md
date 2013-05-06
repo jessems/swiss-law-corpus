@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/78780/de"
+version: "2013-05-07"
+source: "https://www.lexfind.ch/tolv/78783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 115.1
 Gesetz über die wirkungsorientierte
 Verwaltungsführung (WoV-G)
-Vom 3. September 2003 (Stand 1. Januar 2012)
+Vom 3. September 2003 (Stand 7. Mai 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 73, 74, 78 und 81 Absatz 1 der Kantonsverfassung 1)
@@ -212,7 +212,7 @@ Der Legislaturplan umschreibt die politischen Schwerpunkte der Amtsperiode. Er g
 welchen Verwaltungsleistungen und Ressourcen innerhalb welcher Frist erreicht werden sollen. Er enthält eine Prioritätenordnung für die geplanten
 Massnahmen und die Planung der Gesetzgebung.
 2
-Der Regierungsrat erstellt den Legislaturplan und legt ihn dem Kantonsrat bis Mitte August des Wahljahres zur Kenntnisnahme vor.
+Der Regierungsrat erstellt den Legislaturplan und legt ihn dem Kantonsrat bis Ende Oktober des Wahljahres zur Kenntnisnahme vor.*
 § 16
 Integrierter Aufgaben- und Finanzplan
 1
@@ -250,12 +250,11 @@ Das Verfahren richtet sich nach dem Geschäftsreglement des Kantonsrates1).
 § 18
 Budgetstruktur
 1
-Die Budgetstruktur bestimmt, für welche Aufgaben Globalbudgets und
-Produktegruppen beschlossen werden.
+Auf Antrag des Regierungsrates bestimmt der Kantonsrat die Aufgaben,
+zu welchen Globalbudgets erstellt werden, und umschreibt die Produktegruppen.*
 2
-Auf Antrag des Regierungsrates bestimmt der Kantonsrat mit Wirkung
-für vier Jahre die Aufgaben, zu welchen die Globalbudgets erstellt werden
-und umschreibt die Produktegruppen.
+Der Regierungsrat erstellt die Budgetstruktur aufgrund der Beschlüsse
+des Kantonsrates.*
 § 19
 Kompetenzaufteilung
 1
@@ -267,7 +266,8 @@ in seiner Botschaft.
 § 20
 Mehrjährige Globalbudgets
 1
-Der Kantonsrat beschliesst für jede Aufgabe, für welche die Budgetstruktur ein Globalbudget vorsieht, die mehrjährigen Ziele der Produktegruppen und den Verpflichtungskredit oder die Ertragsüberschussvorgabe.
+Der Kantonsrat beschliesst für jedes Globalbudget die mehrjährigen Ziele
+der Produktegruppen und den Verpflichtungskredit oder die Ertragsüberschussvorgabe.*
 § 21
 Rahmenglobalbudget
 1
@@ -495,7 +495,8 @@ zu privaten Anbietern, so berechnet sie die Preise marktgerecht und auf
 der Grundlage sämtlicher anrechenbarer Kosten.
 § 33bis* Abschluss von Programmvereinbarungen
 1
-Der Regierungsrat kann in den vom Bundesrecht bezeichneten Sachgebieten Programmvereinbarungen mit dem Bund abschliessen unter Vorbehalt der Genehmigung des Kredites durch den Kantonsrat.
+Der Regierungsrat kann in den vom Bundesrecht bezeichneten Sachgebieten Programmvereinbarungen mit dem Bund abschliessen unter Vorbehalt
+der Genehmigung des Kredites durch den Kantonsrat.
 2
 Der Kantonsrat bewilligt Ausgaben im Zusammenhang mit Programmvereinbarungen abschliessend.
 
@@ -623,7 +624,7 @@ Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Z
 § 43
 Spezialfinanzierungen
 1
-Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe. Sie sind zeitlich zu befristen und periodisch auf ihre Notwendigkeit zu überprüfen.
+Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe. Sie sind zeitlich zu befristen und peri odisch auf ihre Notwendigkeit zu überprüfen.
 2
 Sämtliche durch die Verwaltung der Spezialfinanzierung verursachten
 Kosten werden der Spezialfinanzierung belastet.
@@ -751,7 +752,8 @@ Gesamtausgabe für den gleichen Gegenstand.
 Ausgaben, die sich gegenseitig bedingen, müssen zusammengerechnet
 werden. In die Ausgabenbewilligung sind diejenigen Ausgaben aufzunehmen, die in einem sachlichen und zeitlichen Zusammenhang stehen.
 3
-Zeitlich gestaffelte Ausgaben, die einem Zweck dienen, der in einem bestimmten, absehbaren Zeitraum definitiv erreicht sein wird, sind zusammenzurechnen.
+Zeitlich gestaffelte Ausgaben, die einem Zweck dienen, der in einem bestimmten, absehbaren Zeitraum definitiv erreicht sein wird, sind
+zusammenzurechnen.
 4
 Für die Bestimmung der Ausgabenbefugnis wird auf die Nettoausgabe
 abgestellt.
@@ -928,7 +930,7 @@ b)
 den Regierungsrat, die Departemente, die Gerichtsverwaltungskommission und die selbständigen öffentlich-rechtlichen Anstalten bei
 der Ausübung der Dienstaufsicht über die Verwaltungen.
 3
-Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in ih rer Revisionstätigkeit nur Verfassung und Gesetz verpflichtet.
+Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in ihrer Revisionstätigkeit nur Verfassung und Gesetz verpflichtet.
 4
 Sie legt jährlich ein Revisionsprogramm fest und bringt dieses der Finanzkommission, dem Regierungsrat sowie auszugsweise der Gerichtsverwaltungskommission und den obersten Organen der selbständigen öffentlichrechtlichen Anstalten zur Kenntnis. Sie kann darüber hinaus unangemeldete Revisionen durchführen.
 5
@@ -1244,7 +1246,7 @@ Die Referendumsfrist ist am 27. Dezember 2003 unbenutzt abgelaufen.
 Inkfrafttreten am 1. Januar 2005.
 Die §§ 18 - 23 treten am 1. Juli 2004 in Kraft. Für die Ausgestaltung und
 Vorbereitung des Voranschlages 2005 gelten die Vorschriften des neuen
-Gesetzes. Für die Gerichte, die Strafverfolgungsbehörden und die Gerichtsverwaltung wird die Inkraftsetzung von Artikel 74 Absatz 2 der Kantonsverfassung und des WoV-Gesetzes vorläufig aufgeschoben2), soweit sie die
+Gesetzes. Für die Gerichte, die Strafverfolgungsbehörden und die Gerichtsverwaltung wird die Inkraftsetzung von Artikel 74 Absatz 2 der Kantonsverfassung und des WoV-Gesetzes vorläufig aufgeschoben 2), soweit sie die
 wirkungsorientierte Steuerung im Rahmen von Globalbudgets betreffen.
 Publiziert im Amtsblatt vom 11. Juni 2004.
 
@@ -1360,6 +1362,10 @@ Element
 22.03.2011
 22.03.2011
 22.03.2011
+12.12.2012
+12.12.2012
+12.12.2012
+12.12.2012
 
 01.01.2012
 01.01.2012
@@ -1369,6 +1375,10 @@ Element
 01.01.2012
 01.01.2012
 01.01.2012
+07.05.2013
+07.05.2013
+07.05.2013
+07.05.2013
 
 § 47 Abs. 1
 § 47 Abs. 2
@@ -1378,6 +1388,10 @@ Element
 § 59 Abs. 1, c)
 § 59 Abs. 4, d)
 § 59 Abs. 5
+§ 15 Abs. 2
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 20 Abs. 1
 
 24
 
@@ -1420,6 +1434,10 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2011, 10
@@ -1456,6 +1474,10 @@ GS 2011, 10
 GS 2011, 10
 GS 2011, 10
 GS 2011, 10
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
 
 115.1
 * Änderungstabelle - Nach Artikel
@@ -1464,7 +1486,11 @@ Element
 § 12 Abs. 3
 § 13 Abs. 1
 § 13 Abs. 2
+§ 15 Abs. 2
+§ 18 Abs. 1
+§ 18 Abs. 2
 § 19 Abs. 1
+§ 20 Abs. 1
 § 23bis
 § 33bis
 § 37 Abs. 1
@@ -1489,7 +1515,11 @@ Beschluss
 22.03.2011
 22.03.2011
 22.03.2011
+12.12.2012
+12.12.2012
+12.12.2012
 22.03.2011
+12.12.2012
 29.08.2007
 30.10.2007
 22.03.2011
@@ -1514,7 +1544,11 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+07.05.2013
+07.05.2013
+07.05.2013
 01.01.2012
+07.05.2013
 01.01.2008
 01.01.2008
 01.01.2012
@@ -1585,6 +1619,10 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1624,7 +1662,11 @@ GS 2011, 10
 GS 2011, 10
 GS 2011, 10
 GS 2011, 10
+GS 2012, 83
+GS 2012, 83
+GS 2012, 83
 GS 2011, 10
+GS 2012, 83
 GS 2011, 10
 GS 2011, 10
 GS 2011, 10
