@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.301"
 title: "Règlement d'exécution de la loi concernant le traitement des déchets"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/55659/fr"
+version: "2013-05-08"
+source: "https://www.lexfind.ch/tolv/55660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10487"
 format: "pdf"
 ---
@@ -19,11 +19,10 @@ d'exécution de la loi concernant le traitement des déchets
 (RLTD)
 
 Etat au
-er
-1 janvier 2012
+8 mai 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi concernant le traitement des déchets (LTD), du 13 octobre 19861);
+vu la loi concernant le traitement des déchets (LTD), du 13 octobre 1986 1);
 vu la loi portant modification de la loi concernant le traitement des déchets
 (LTD), du 29 septembre 2010;
 vu le préavis de la Commission cantonale de gestion des déchets;
@@ -38,6 +37,20 @@ But
 Article premier Le présent règlement fixe les conditions d'application de la loi
 concernant le traitement des déchets.
 
+Compétences
+
+Art. 1a2) 1Le Département de la gestion du territoire (ci-après: le département)
+veille à l'application de la loi et de ses dispositions d'exécution, sous réserve
+des compétences du Conseil d'Etat et de celles des communes.
+2
+
+Le service de l'énergie et de l'environnement (ci-après: le service) est l'organe
+d'exécution du département. Il édicte des prescriptions sous forme de
+directives.
+3
+
+Les communes veillent à l'application des directives du service.
+
 Principe
 
 Art. 2 1Toute personne dépose ses déchets urbains incinérables dans sa
@@ -51,6 +64,17 @@ domicile.
 
 Les accords entre communes sont réservés.
 
+o
+
+FO 2011 N 23
+1)
+RSN 805.30
+2)
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+
+1
+
+805.301
 CHAPITRE 2
 Définitions
 Déchets
@@ -62,19 +86,7 @@ b) les déchets encombrants: déchets urbains, qui en raison de leur forme,
 volume, poids, ne peuvent pas être contenus dans des sacs poubelles
 officiels acceptés dans la commune;
 c) les déchets spéciaux selon les définitions de l'ordonnance fédérale sur les
-mouvements de déchets (OMoD), du 22 juin 20052);
-
-o
-
-FO 2011 N 23
-1)
-RSN 805.30
-2)
-RS 814.610
-
-1
-
-805.301
+mouvements de déchets (OMoD), du 22 juin 20053);
 d) les déchets spéciaux des ménages: déchets spéciaux produits en petite
 quantité par les ménages;
 e) les déchets de chantier: déchets générés dans le cadre des activités de
@@ -89,9 +101,8 @@ CHAPITRE 3
 Traitement des déchets
 Déchets polluants
 
-Art. 4 1Les déchets qui présentent un risque pour la santé publique ou
-l'environnement ne peuvent être traités sans autorisation préalable du service
-cantonal de l'énergie et de l'environnement (ci-après: le service).
+Art. 44) 1Les déchets qui présentent un risque pour la santé publique ou
+l'environnement ne peuvent être traités sans autorisation préalable du service.
 2
 
 Le service peut autoriser, avant l'élimination par des moyens appropriés, des
@@ -114,9 +125,7 @@ protection de l'environnement et être agréés par le service.
 
 Élimination
 
-Art. 6
-
-1L'élimination peut se faire par:
+Art. 65)
 
 a) compostage
 
@@ -128,10 +137,31 @@ b) méthanisation
 
 c) incinération
 
-– brûlage dans des installations appropriées,
+– brûlage
+
+3)
+4)
+5)
+
+2
+
+1L'élimination peut se faire par:
+
+dans
+
+des
+
+installations
+
+RS 814.610
+Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+
+appropriées,
+
+805.301
 adaptées aux exigences de la protection de
 l'environnement;
-
 d) décharges
 
 – décharges
@@ -144,17 +174,14 @@ e) autres systèmes
 
 – agréés par le Conseil d'Etat.
 
-2
-
 réalisés
 
-Dans tous les cas, l'élimination se fera conformément à la législation fédérale,
-aux directives publiées par l'Office fédéral de l'environnement (OFEV) et aux
-décisions du Département de la gestion du territoire (ci-après: le département).
-
 2
 
-805.301
+Dans tous les cas, l'élimination se fera conformément à la législation fédérale,
+aux directives publiées par l'Office fédéral de l'environnement (OFEV), aux
+décisions du département et aux directives édictées par le service.
+
 CHAPITRE 4
 Installations de traitement
 Autorisation
@@ -167,7 +194,7 @@ législation sur la protection de l'environnement sont remplies.
 
 requête, ainsi qu'un rapport sur l'organisation et le mode d'exploitation
 projetés, sont joints à la demande de permis de construire exigé par la loi sur
-les constructions (LConstr.), du 25 mars 19963).
+les constructions (LConstr.), du 25 mars 19966).
 3Toutes
 
 les communes doivent détenir cette autorisation pour octroyer le
@@ -185,11 +212,35 @@ soumise à l'autorisation du département qui en fixe les conditions.
 sont pas observées ou si l'exploitant n'exécute pas, dans le
 délai qui lui est imparti, les travaux ou modifications demandés, le département
 peut retirer l'autorisation d'exploiter, sans allouer d'indemnités.
+Art. 8a7) L’exploitant de l'usine d'incinération veille à l'identification de la
+provenance des déchets en vue d'assurer une facturation précise et correcte
+de la taxe.
+Identificateurs des
+conteneurs
+
+Art. 8b8) 1L’exploitant de l'usine d'incinération est responsable du système
+d'identification des conteneurs et de la gestion de la base de données des
+pesées.
+2
+
+Il peut exiger une caution de 30 francs, lors de la fourniture des identificateurs
+aux communes.
 Accès
 
 Art. 9 1Les accès aux installations de traitement des déchets doivent garantir
 la sécurité du trafic. La jonction du chemin d'accès au réseau routier cantonal
 ou communal doit être exécutée selon les règles de l'art.
+6)
+7)
+8)
+
+RSN 720.0
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+
+3
+
+805.301
 2
 
 Les frais et l'entretien de ces aménagements incombent aux propriétaires des
@@ -224,13 +275,6 @@ fermeture définitive et aux interventions ultérieures.
 
 La caution est une garantie bancaire établie au nom du département.
 
-3)
-
-RSN 720.0
-
-3
-
-805.301
 4
 
 La part attribuée aux interventions ultérieures est constituée pour une durée
@@ -261,10 +305,22 @@ Fr.
 35 litres ....................................................................................................... 2.00
 60 litres ....................................................................................................... 3.40
 110 litres ..................................................................................................... 6.30
+
+4
+
+805.301
 2
 
 Les communes déterminent les volumes des sacs officiels admis sur leur
 territoire.
+Restitution de la
+taxe au volume
+
+Art. 13b9) La restitution aux communes de la taxe au volume se base sur le
+poids moyen du sac, calculé annuellement selon la procédure définie par
+l'Office de la statistique et en tenant compte d'un taux de fraude estimé chaque
+année.
+
 Taxe proportionnelle au poids
 
 Art. 14 La taxe proportionnelle au poids est fixée, TVA comprise, à
@@ -284,12 +340,12 @@ des bases de calcul.
 Taxe de base
 par logement
 
-Art. 16 1Si la taxe de base pour les personnes physiques est fixée selon le
-critère du logement, elle est facturée annuellement aux propriétaires.
+Art. 1610) 1Si la taxe de base pour les personnes physiques est fixée selon le
+critère du logement, elle est facturée soit aux propriétaires soit aux locataires.
 2
 
-Ces derniers la reportent sur leur(s) locataire(s) au prorata du temps
-d'occupation de l'objet pendant l'année.
+Si la taxe est facturée aux propriétaires, ces derniers la reportent sur leurs
+locataires au prorata du temps d’occupation de l’objet pendant l’année.
 Taxe de base
 entreprises
 
@@ -298,10 +354,6 @@ sur la base d'un ou des critères suivants:
 a) le secteur économique: primaire, secondaire ou tertiaire;
 b) la taille et l'impact économique: petite, moyenne ou grande;
 c) le genre et la quantité de déchets produits.
-
-4
-
-805.301
 2
 
 Pour les entreprises locataires de leurs locaux d'exploitation, la taxe de base
@@ -312,8 +364,15 @@ l'objet pendant l'année.
 
 Les entreprises qui éliminent la totalité de leurs déchets urbains à leurs frais
 ne sont pas astreintes à payer la taxe de base.
+Liste des
+Art. 17a11)
+entreprises
+taxe.
+soumises à la taxe
 Perception de la
 taxe de base
+
+Chaque commune tient une liste des entreprises soumises à la
 
 Art. 18 1La taxe de base des personnes physiques et des entreprises est
 facturée et perçue par les communes.
@@ -327,6 +386,17 @@ taxe à la quantité
 Art. 19 1La taxe au sac est facturée et perçue par l'entreprise spécialisée
 conventionnellement chargée par le Conseil d'Etat de produire et distribuer les
 sacs poubelles.
+9)
+
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+11)
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+10)
+
+5
+
+805.301
 2
 
 La taxe au poids est facturée et perçue par les communes ou sous leur
@@ -377,23 +447,20 @@ CHAPITRE 7
 Compétences
 Canton
 
-Art. 23 1Le département organise et gère la filière d'élimination des déchets
+Art. 2312) 1Le département organise et gère la filière d'élimination des déchets
 spéciaux des ménages (DSM).
-5
-
-805.301
 2
 
 Les frais de collecte et d'élimination des DSM sont facturés aux communes en
-début d'année au prorata du nombre d'habitants.
+fin d'année au prorata du nombre d'habitants.
 3
 
-Les factures sont établies sur la base des coûts et des statistiques cantonales
-de l'année précédente.
+Les factures sont établies sur la base des coûts de l'année écoulée et des
+statistiques cantonales de l'année précédente.
 Communes
 
-Art. 24 1Les communes veillent au respect de l'utilisation des sacs officiels et
-de leur dépôt aux lieux de collectes prévus à cet effet sur leur territoire.
+Art. 2413) 1Les communes veillent au respect de l'utilisation des sacs officiels
+et de leur dépôt aux lieux de collectes prévus à cet effet sur leur territoire.
 2
 
 Elles procèdent à des contrôles réguliers.
@@ -402,10 +469,23 @@ Elles procèdent à des contrôles réguliers.
 
 Elles sont compétentes pour sanctionner les contrevenants selon l'arrêté
 concernant les infractions pouvant être sanctionnées selon un tarif.
+
+12)
+13)
+
+6
+
+Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+
+805.301
 4
 
-Elles dénoncent au Ministère public les contrevenants ainsi que toute
-élimination illégale de déchets sur leur territoire.
+Elles dénoncent au Ministère public toutes les autres infractions à la loi et à
+son règlement.
+
+CHAPITRE 7A14)
+Prestataire de collecte des déchets soumis à la taxe
 Déchets de
 manifestations
 
@@ -422,12 +502,37 @@ ses obligations légales ou contractuelles dans un délai convenable.
 
 A l'expiration du délai, le département intervient aux frais de la commune.
 
+Équipements de
+pesage et de
+transferts de
+données de
+pesage
+
+Art. 26a15) 1Le prestataire de collecte doit équiper son véhicule de collecte
+avec des équipements de pesage et de transfert de données compatibles avec
+les spécifications définies par l’exploitant de l'usine d'incinération.
+2
+
+Le prestataire de collecte est tenu de s’assurer que les équipements de
+pesage et de transfert des données de pesage fonctionnent conformément aux
+exigences de l'exploitant de l'usine d'incinération.
+3
+
+Le prestataire de collecte applique les prescriptions figurant dans la directive à
+l'attention des transporteurs, prestataires de collecte.
+Données de
+pesage
+
+Art. 26b16) A l’entrée de l'usine d'incinération, le prestataire de collecte est
+tenu de transférer les données de pesage relevées par le véhicule de collecte
+selon le protocole défini par l’exploitant de l'usine.
+
 CHAPITRE 8
 Dispositions finales
 Abrogation
 
 Art. 27 Le règlement d'exécution de la loi concernant le traitement des
-déchets solides, du 16 juillet 19804) est abrogé.
+déchets solides, du 16 juillet 198017) est abrogé.
 
 Exécution
 
@@ -448,8 +553,14 @@ Le présent règlement entre en vigueur au 1er janvier 2012.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
+14)
 
-6
-
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+16)
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+17)
 RLN VII 785
+15)
+
+7
