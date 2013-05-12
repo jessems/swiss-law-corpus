@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/95898/de"
+version: "2013-05-13"
+source: "https://www.lexfind.ch/tolv/95905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -2111,7 +2111,7 @@ GS/VS 2009, 276
 1.01.2011
 17.03.2011
 1.05.2013
-1.05.2013
+13.05.2013
 
 Änderung vom 9.10.2008
 2
@@ -2128,6 +2128,7 @@ GS/VS 2009, 276
 Abl. Nr. 13/2009
 Abl. Nr. 14/2011
 Abl. Nr. 9/2013
+Abl. Nr. 10/2013
 
 171.100
 - 36 -

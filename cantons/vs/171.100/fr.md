@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/95898/fr"
+version: "2013-05-13"
+source: "https://www.lexfind.ch/tolv/95905/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -1984,10 +1984,11 @@ Modification du 15.02.2013
 
 Publication
 RO/VS 2001, 216
-RO/VS 2009, 236
+RO/VS 2009, 263
 BO No 13/2009
 BO No 14/2011
 BO No 9/2013
+BO No 10/2013
 
 Entrée en
 vigueur
@@ -1997,7 +1998,7 @@ vigueur
 1.01.2011
 17.03.2011
 1.05.2013
-1.05.2013
+13.05.2013
 
 171.100
 - 34 -
@@ -2014,8 +2015,8 @@ Une indemnité annuelle de 7’000 francs.
 Une indemnité de 200 francs par demi-journée de session.2
 Une indemnité de 250 francs par représentation officielle, y compris les frais
 de chauffeur, mais pour un maximum de 500 francs par jour.
-Premier vice-président du Grand Conseil
-Une indemnité annuelle de 7’000 francs.
+Deuxième vice-président du Grand Conseil
+Une indemnité annuelle de 4’000 francs.
 Une indemnité de 200 francs par demi-journée de session.2
 Une indemnité de 250 francs par représentation officielle, y compris les frais
 de chauffeur, mais pour un maximum de 500 francs par jour.
