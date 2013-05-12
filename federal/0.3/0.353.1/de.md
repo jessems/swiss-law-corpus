@@ -4,8 +4,8 @@ sr: "0.353.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/814_854_850"
 title: "Europäisches Auslieferungsübereinkommen vom 13. Dezember 1957"
 lang: "de"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20070309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20070309-de-pdf-a.pdf"
+version: "2013-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20130513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20130513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 27. September 19663
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966
 In Kraft getreten für die Schweiz am 20. März 1967
 
-(Stand am 9. März 2007)
+(Stand am 13. Mai 2013)
 
 Die unterzeichneten Regierungen, Mitglieder des Europarats,
 in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
@@ -596,7 +596,7 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär übermittelt den unt
 
 Auslieferung
 
-Geltungsbereich am 9. März 200711
+Geltungsbereich am 13. Mai 201311
 Vertragsstaaten
 
 Ratifikation
@@ -615,13 +615,14 @@ Dänemark* a
 Deutschland* ** a
 Estland*
 Finnland* a
-Frankreich* a b
+Frankreich* a
 Georgien*
 Griechenland* a
 Irland* a
 Island*
 Israel*
 Italien* a
+Korea (Süd-)*
 Kroatien*
 Lettland* a
 Liechtenstein*
@@ -630,20 +631,18 @@ Luxemburg* a
 Malta* a
 Mazedonien*
 Moldau*
+Monaco*
 Montenegro
 Niederlande* a
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen*
 Österreich* ** a
 Polen* a
 Portugal* a
-Rumänien*
-Russland* **
-Schweden* a
-Schweiz*
-Serbien *
-Slowakei* a
-Slowenien* a
-Spanien* a
 
 19. Mai
 1998
@@ -679,6 +678,7 @@ Spanien* a
 27. September 1967
 6. August
 1963
+29. September 2011 B
 25. Januar
 1995 B
 2. Mai
@@ -694,30 +694,16 @@ Spanien* a
 1999
 2. Oktober
 1997
+30. Januar
+2009
 6. Juni
 2006 N
 14. Februar
 1969
-19. Januar
-1960
-21. Mai
+14. Februar
 1969
-15. Juni
-1993
-25. Januar
-1990
-10. September 1997
-10. Dezember 1999
-22. Januar
-1959
-20. Dezember 1966
-30. September 2002 B
-15. April
-1992
-16. Februar
-1995
-7. Mai
-1982
+14. Februar
+1969
 
 17. August
 1998
@@ -747,6 +733,7 @@ Spanien* a
 18. September 1984
 26. Dezember 1967
 4. November 1963
+29. Dezember 2011
 25. April
 1995
 31. Juli
@@ -761,8 +748,26 @@ Spanien* a
 26. Oktober
 1999
 31. Dezember 1997
+1. Mai
+2009
 6. Juni
 2006
+15. Mai
+1969
+15. Mai
+1969
+15. Mai
+1969
+
+14. Februar
+14. Februar
+19. Januar
+21. Mai
+15. Juni
+25. Januar
+
+15. Mai
+1969
 15. Mai
 1969
 18. April
@@ -772,9 +777,90 @@ Spanien* a
 13. September 1993
 25. April
 1990
+
+11
+
+12
+
+1969
+1969
+1960
+1969
+1993
+1990
+
+AS 1967 814 1120, 1968 1476, 1970 101, 1971 1356, 1977 911 1657, 1982 889 2263,
+1983 165, 1985 492, 1986 322 338 921, 1989 175, 1990 1171, 1991 1367, 1995 1117
+1118, 2004 3949, 2007 1383 und 2013 1481. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+0.353.1
+
+Europäisches Übereinkommen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Rumänien*
+Russland* **
+San Marino*
+Schweden* a
+Schweiz*
+Serbien *
+Slowakei* a
+Slowenien* a
+Spanien* a
+Südafrika*
+Tschechische Republik* a
+Türkei* **
+Ukraine*
+Ungarn* a
+Vereinigtes Königreich*
+Insel Man
+Kanalinseln
+Zypern* a
+
+10. September 1997
+10. Dezember 1999
+18. März
+2009
+22. Januar
+1959
+20. Dezember 1966
+30. September 2002 B
+15. April
+1992
+16. Februar
+1995
+7. Mai
+1982
+12. Februar
+2003 B
+15. April
+1992
+7. Januar
+1960
+11. März
+1998
+13. Juli
+1993
+13. Februar
+1991
+13. Februar
+1991
+13. Februar
+1991
+22. Januar
+1971
+
 9. Dezember 1997
 9. März
 2000
+16. Juni
+2009
 18. April
 1960
 20. März
@@ -786,93 +872,39 @@ Spanien* a
 1995
 5. August
 1982
-
-11
-
-12
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-0.353.1
-
-Europäisches Übereinkommen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Südafrika*
-Tschechische Republik* a
-Türkei* **
-Ukraine*
-Ungarn* a
-Vereinigtes Königreich* b
-Insel Man
-Kanalinseln
-Zypern* a
-
-12. Februar
-15. April
-7. Januar
-11. März
-13. Juli
-13. Februar
-13. Februar
-13. Februar
-22. Januar
+13. Mai
+2003
+1. Januar
+1993
+18. April
+1960
+9. Juni
+1998
+11. Oktober
+1993
+14. Mai
+1991
+14. Mai
+1991
+14. Mai
+1991
+22. April
+1971
 
 *
 **
-
-Inkrafttreten
-
-2003 B
-1992
-1960
-1998
-1993
-1991
-1991
-1991
-1971
-
-13. Mai
-1. Januar
-18. April
-9. Juni
-11. Oktober
-14. Mai
-14. Mai
-14. Mai
-22. April
-
-2003
-1993
-1960
-1998
-1993
-1991
-1991
-1991
-1971
 
 Vorbehalte und Erklärungen
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite des Europarates: http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Erklärung gemäss Artikel 28 Absatz 3 (Anwendung des Rahmenbeschlusses vom
 13. Juni 2002 über den Europäischen Haftbefehl und die Übergabeverfahren vom
 13.6.2002 zwischen den EU-Mitgliedstaaten).
-Siehe auch Fussn. zu Art. 27 Ziff. 4.
 
 a
-
-b
 
 Vorbehalte und Erklärungen
 Schweiz12
@@ -882,11 +914,20 @@ nicht vor ein Ausnahmegericht gestellt werden darf. Demzufolge behält sich die
 Schweiz das Recht vor, die Auslieferung abzulehnen,
 a.
 
+12
+
 wenn die Möglichkeit besteht, dass der Verfolgte im Falle seiner Auslieferung vor ein Ausnahmegericht gestellt würde, und der ersuchende Staat nicht
 eine als ausreichend erachtete Zusicherung abgibt, dass die Beurteilung
 durch ein Gericht erfolgt, das nach den Vorschriften der Gerichtsorganisation allgemein für die Rechtsprechung in Strafsachen zuständig ist;
+Art. 2 des BB vom 27. Sept. 1966 (AS 1967 805), Art. 1 des BB vom 21. Juni 1979
+(AS 1982 889), AS 1983 165 und AS 2004 3949.
 
+13
+
+0.353.1
 b.
+
+Auslieferung
 
 wenn sie der Vollstreckung einer von einem Ausnahmegericht verhängten
 Strafe dienen soll.
@@ -895,17 +936,6 @@ Artikel 2 Ziffer 2. Der Schweizerische Bundesrat erklärt, dass die Schweiz eine
 wegen eines Delikts, für das das schweizerische Recht die Auslieferung zulässt, zu
 bewilligende oder bereits bewilligte Auslieferung auf jede andere Handlung ausdehnen kann, die nach einer gemeinrechtlichen Bestimmung des schweizerischen
 Rechts strafbar ist.
-12
-
-Art. 2 des BB vom 27. Sept. 1966 (AS 1967 805), Art. 1 des BB vom 21. Juni 1979
-(AS 1982 889), AS 1983 165 und AS 2004 3949.
-
-13
-
-0.353.1
-
-Auslieferung
-
 Artikel 3 Ziffer 3. Die Schweiz behält sich das Recht vor, abweichend von Artikel 3
 Ziffer 3 des Übereinkommens die Auslieferung gemäss Artikel 3 Ziffer 1 auch dann
 abzulehnen, wenn sie verlangt wird wegen eines Angriffs auf das Leben eines
@@ -937,11 +967,6 @@ wenn besondere gesetzliche Bestimmungen es für bestimmte Straftaten vorsehen (A
 Andere von einem Schweizer Bürger im Ausland begangene strafbare Handlungen
 können aufgrund des Rechtshilfegesetzes in der Schweiz auf Ersuchen des Tatortstaats geahndet werden, wenn sich der Verfolgte in der Schweiz befindet und sich
 hier wegen schwerer wiegender Taten ohnehin zu verantworten hat, und wenn der
-Freispruch oder der Strafvollzug in der Schweiz seine weitere Verfolgung wegen der
-gleichen Tat im ersuchenden Staat ausschliessen.
-Artikel 9.
-a.
-
 13
 14
 15
@@ -954,9 +979,6 @@ a.
 22
 
 14
-
-Die Schweiz behält sich das Recht vor, abweichend von Artikel 9 die Auslieferung des Verfolgten auch dann abzulehnen, wenn die nach dieser
-Bestimmung die Ablehnung der Auslieferung begründenden Entscheidungen
 
 SR 351.1
 SR 311.0. Heute: Art. 7
@@ -973,8 +995,16 @@ Europäisches Übereinkommen
 
 0.353.1
 
+Freispruch oder der Strafvollzug in der Schweiz seine weitere Verfolgung wegen der
+gleichen Tat im ersuchenden Staat ausschliessen.
+Artikel 9.
+a.
+
+Die Schweiz behält sich das Recht vor, abweichend von Artikel 9 die Auslieferung des Verfolgten auch dann abzulehnen, wenn die nach dieser
+Bestimmung die Ablehnung der Auslieferung begründenden Entscheidungen
 in einem dritten Staat ergangen sind und es sich dabei um den Staat handelt,
 auf dessen Hoheitsgebiet die strafbare Handlung begangen worden ist.
+
 b.
 
 Die Schweiz behält sich ferner das Recht vor, entgegen Artikel 9 Satz 1 des
@@ -1007,17 +1037,18 @@ deren Unterlagen, soweit sie nicht in deutscher, französischer oder italienisch
 Sprache abgefasst sind, mit einer Übersetzung in eine dieser Sprachen zu versehen
 sind.
 Am 21. August 1991 hat die Schweiz dem Generalsekretär folgendes mitgeteilt:
-In Bezug auf den Vorbehalt, den Portugal zu Artikel 1 des Europäischen Auslieferungsübereinkommens einlegte (unter Bst. c), schliesst sich die Schweiz der Erklärung Deutschlands vom 4. Februar 1991 und der Erklärung Österreichs vom 4. Juni
-1991 an.
-Dieser Vorbehalt ist nur dann mit Sinn und Zweck des Übereinkommens vereinbar,
-wenn er sich nicht schlechthin gegen die Auslieferung in Fällen richtet, in denen
-eine lebenslängliche Freiheitsstrafe verhängt oder eine sichernde Massnahme ange15
+
+15
 
 0.353.1
 
 Auslieferung
 
-ordnet werden kann. Die Schweiz versteht den Vorbehalt ebenfalls dahingehend,
+In Bezug auf den Vorbehalt, den Portugal zu Artikel 1 des Europäischen Auslieferungsübereinkommens einlegte (unter Bst. c), schliesst sich die Schweiz der Erklärung Deutschlands vom 4. Februar 1991 und der Erklärung Österreichs vom 4. Juni
+1991 an.
+Dieser Vorbehalt ist nur dann mit Sinn und Zweck des Übereinkommens vereinbar,
+wenn er sich nicht schlechthin gegen die Auslieferung in Fällen richtet, in denen
+eine lebenslängliche Freiheitsstrafe verhängt oder eine sichernde Massnahme angeordnet werden kann. Die Schweiz versteht den Vorbehalt ebenfalls dahingehend,
 dass die Auslieferung nur verweigert wird, wenn die zu einer lebenslänglichen
 Freiheitsstrafe verurteilte Person nach dem Recht des ersuchenden Staates keine
 Möglichkeit hat, nach Verbüssung eines bestimmten Teils der Strafe oder Massnahme eine gerichtliche Prüfung der Aussetzung des Rests zur Bewährung herbeizuführen. Inkrafttreten: 22. August 1991.
