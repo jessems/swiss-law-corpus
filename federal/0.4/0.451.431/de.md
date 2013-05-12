@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2011-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20111017/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20111017-de-pdf-a.pdf"
+version: "2013-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20130513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20130513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
 In Kraft getreten für die Schweiz am 11. September 2003
 
-(Stand am 17. Oktober 2011)
+(Stand am 13. Mai 2013)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens vom 5. Juni 19923 über die biologische
@@ -1359,7 +1359,7 @@ klimatischen und ökologischen Merkmale, einschliesslich einschlägiger Angaben 
 
 Biologische Sicherheit. Prot.
 
-Geltungsbereich am 17. Oktober 20114
+Geltungsbereich am 13. Mai 20134
 Vertragsstaaten
 
 Ratifikation
@@ -1368,6 +1368,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -1377,6 +1378,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Bahamas
+Bahrain
 Bangladesch
 Barbados
 Belarus
@@ -1403,8 +1405,9 @@ Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Union*
 
+20. Februar
+2013 B
 23. Dezember 2003
 8. Februar
 2005 B
@@ -1421,6 +1424,8 @@ Europäische Union*
 2003
 15. Januar
 2004
+7. Februar
+2012 B
 5. Februar
 2004
 6. September 2002 B
@@ -1469,9 +1474,9 @@ Europäische Union*
 2005 B
 24. März
 2004
-27. August
-2002
 
+21. Mai
+2013
 22. März
 2004
 9. Mai
@@ -1488,6 +1493,8 @@ Europäische Union*
 2004
 14. April
 2004
+7. Mai
+2012
 5. Mai
 2004
 11. September 2003
@@ -1525,12 +1532,12 @@ Europäische Union*
 2005
 22. Juni
 2004
-11. September 2003
 
 4
 
-AS 2004 607 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17 und
-2011 4887. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2004 607 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17,
+2011 4887 und 2013 1485. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 29
 
@@ -1546,6 +1553,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Europäische Union*
 Fidschi
 Finnland
 Frankreich
@@ -1565,6 +1573,7 @@ Indonesien
 Iran
 Irland
 Italien
+Jamaika
 Japan
 Jemen
 Jordanien
@@ -1586,8 +1595,9 @@ Kroatien
 Kuba
 Laos
 Lesotho
-Lettland
 
+27. August
+2002
 5. Juni
 2001
 9. Juli
@@ -1620,6 +1630,7 @@ Lettland
 14. November 2003
 24. März
 2004
+25. September 2012
 21. November 2003 B
 1. Dezember 2005 B
 11. November 2003
@@ -1658,6 +1669,7 @@ Lettland
 2004 B
 
 11. September 2003
+11. September 2003
 7. Oktober
 2004
 11. September 2003
@@ -1690,6 +1702,7 @@ Lettland
 2004
 22. Juni
 2004
+24. Dezember 2012
 19. Februar
 2004
 1. März
@@ -1734,12 +1747,8 @@ Biologische Sicherheit. Prot.
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
+Lettland
+Libanon
 Liberia
 Libyen
 Litauen
@@ -1780,8 +1789,15 @@ Paraguay
 Peru
 Philippinen
 Polen
-Portugal
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+6. Februar
+2013 B
 15. Februar
 2002 B
 14. Juni
@@ -1855,8 +1871,9 @@ Portugal
 5. Oktober
 2006
 10. Dezember 2003
-30. September 2004
 
+7. Mai
+2013
 11. September 2003
 12. September 2005
 5. Februar
@@ -1915,7 +1932,6 @@ Portugal
 2007
 9. März
 2004
-29. Dezember 2004
 
 31
 
@@ -1931,6 +1947,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Portugal
 Ruanda
 Rumänien
 Salomoninseln
@@ -1970,10 +1987,10 @@ Türkei
 Uganda
 Ukraine
 Ungarn
+Uruguay
 Venezuela
-Vereinigtes Königreich
-Vietnam
 
+30. September 2004
 22. Juli
 2004
 30. Juni
@@ -2045,12 +2062,11 @@ Vietnam
 6. Dezember 2002 B
 13. Januar
 2004
+2. November 2011
 13. Mai
 2002
-19. November 2003
-21. Januar
-2004 B
 
+29. Dezember 2004
 20. Oktober
 2004
 28. September 2003
@@ -2108,11 +2124,9 @@ Vietnam
 11. September 2003
 12. April
 2004
+31. Januar
+2012
 11. September 2003
-17. Februar
-2004
-20. April
-2004
 
 32
 
@@ -2128,12 +2142,19 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Vereinigtes Königreich
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+19. November 2003
+21. Januar
+2004 B
 18. November 2008
 5. Dezember 2003 B
 
+17. Februar
+20. April
 16. Februar
 4. März
 
@@ -2143,14 +2164,14 @@ a
 b
 c
 
+2004
+2004
 2009
 2004
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Protokoll gilt nicht für Macau und Hongkong, besonderen Verwaltungsregionen der
 Volkrepublik China.
 Das Protokoll gilt nicht für die Färöer-Inseln und Grönland.
