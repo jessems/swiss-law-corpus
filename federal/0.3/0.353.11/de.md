@@ -4,8 +4,8 @@ sr: "0.353.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/719_719_719"
 title: "Zusatzprotokoll vom 15. Oktober 1975 zum Europäischen Auslieferungsübereinkommen"
 lang: "de"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20070309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20070309-de-pdf-a.pdf"
+version: "2013-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20130513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20130513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19842
 Schweizerische Ratifikationsurkunde hinterlegt am 11. März 1985
 In Kraft getreten für die Schweiz am 9. Juni 1985
 
-(Stand am 9. März 2007)
+(Stand am 13. Mai 2013)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 im Hinblick auf die Bestimmungen des am 13. Dezember 19573 in Paris zur Unterzeichnung aufgelegten Europäischen Auslieferungsübereinkommens (im folgenden
@@ -200,11 +200,12 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Auslieferung
 
-Geltungsbereich am 9. März 20078
+Geltungsbereich am 13. Mai 20138
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Albanien
 Andorra
@@ -217,6 +218,7 @@ Dänemark*
 Estland
 Georgien*
 Island*
+Korea (Süd-)
 Kroatien
 Lettland
 Liechtenstein
@@ -225,10 +227,14 @@ Luxemburg*
 Malta*
 Mazedonien
 Moldau
+Monaco
 Montenegro
 Niederlande*
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen*
 Polen
 Portugal
@@ -239,9 +245,6 @@ Schweiz
 Serbien
 Slowakei
 Slowenien
-Spanien
-Südafrika
-Tschechische Republik
 
 19. Mai
 13. Oktober
@@ -254,6 +257,7 @@ Tschechische Republik
 28. April
 15. Juni
 20. Juni
+29. September
 25. Januar
 2. Mai
 4. Februar
@@ -262,29 +266,11 @@ Tschechische Republik
 20. November
 28. Juli
 27. Juni
+30. Januar
 6. Juni
 12. Januar
 12. Januar
 12. Januar
-11. Dezember
-15. Juni
-25. Januar
-10. September
-10. Dezember
-2. Februar
-11. März
-23. Juni
-23. September
-16. Februar
-11. März
-12. Februar
-19. November
-
-8
-
-6
-
-Inkrafttreten
 
 1998
 2000
@@ -297,6 +283,7 @@ Inkrafttreten
 1997
 2001
 1984
+2011 B
 1995 B
 1997
 2004
@@ -305,23 +292,11 @@ Inkrafttreten
 2000
 1999
 2001
+2009
 2006 N
 1982
 1984
 1982
-1986
-1993
-1990
-1997
-1999
-1976
-1985
-2003 B
-1996
-1995
-1985
-2003 B
-1996
 
 17. August
 11. Januar
@@ -334,6 +309,7 @@ Inkrafttreten
 27. Juli
 13. September
 18. September
+29. Dezember
 25. April
 31. Juli
 4. Mai
@@ -342,26 +318,11 @@ Inkrafttreten
 18. Februar
 26. Oktober
 25. September
+1. Mai
 6. Juni
 12. April
 12. April
 12. April
-11. März
-13. September
-25. April
-9. Dezember
-9. März
-20. August
-9. Juni
-21. September
-22. Dezember
-17. Mai
-9. Juni
-13. Mai
-17. Februar
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 1998
 2001
@@ -374,6 +335,7 @@ EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 1997
 2001
 1984
+2011
 1995
 1997
 2004
@@ -382,8 +344,51 @@ EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 2001
 1999
 2001
+2009
 2006
 1982
+1982
+1982
+
+12. Januar
+12. Januar
+11. Dezember
+15. Juni
+25. Januar
+10. September
+10. Dezember
+2. Februar
+11. März
+23. Juni
+23. September
+16. Februar
+
+1982
+1982
+1986
+1993
+1990
+1997
+1999
+1976
+1985
+2003 B
+1996
+1995
+
+12. April
+12. April
+11. März
+13. September
+25. April
+9. Dezember
+9. März
+20. August
+9. Juni
+21. September
+22. Dezember
+17. Mai
+
 1982
 1982
 1987
@@ -396,9 +401,16 @@ EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 2003
 1996
 1995
-1985
-2003
-1997
+
+8
+
+6
+
+Inkrafttreten
+
+AS 1985 719, 1987 773, 1990 1173, 1995 1122, 2004 4983, 2007 1385 und 2013 1551.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.353.11
 
@@ -408,11 +420,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
+Spanien
+Südafrika
+Tschechische Republik
 Ukraine*
 Ungarn*
 Zypern
 
+11. März
+12. Februar
+19. November
 11. März
 13. Juli
 22. Mai
@@ -421,23 +440,32 @@ Zypern
 
 Inkrafttreten
 
+1985
+2003 B
+1996
 1998
 1993
 1979
 
 9. Juni
+13. Mai
+17. Februar
+9. Juni
 11. Oktober
 20. August
 
+1985
+2003
+1997
 1998
 1993
 1979
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 
 7
 

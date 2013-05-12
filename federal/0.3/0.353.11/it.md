@@ -4,8 +4,8 @@ sr: "0.353.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/719_719_719"
 title: "Protocollo addizionale del 15 ottobre 1975 alla Convenzione europea di estradizione"
 lang: "it"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20070309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20070309-it-pdf-a.pdf"
+version: "2013-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20130513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20130513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19842
 Istrumento di ratificazione depositato dalla Svizzera l’11 marzo 1985
 Entrato in vigore per la Svizzera il 9 giugno 1985
 
-(Stato 9 marzo 2007)
+(Stato 13 maggio 2013)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 viste le disposizioni della Convenzione europea di estradizione aperta alla firma a
@@ -113,7 +113,7 @@ suo territorio.
 Le disposizioni dei paragrafi 2 e 3 non pregiudicano l’applicazione di disposizioni nazionali più estese concernenti l’effetto ne bis in idem conferito alle
 decisioni giudiziarie pronunciate all’estero.»
 
-Protocollo addizionale
+Prot. addizionale
 
 0.353.11
 
@@ -209,7 +209,7 @@ g.
 ogni notificazione ricevuta in applicazione delle disposizioni dell’articolo 8 e
 la data alla quale la denunzia produrrà effetto.
 
-Protocollo addizionale
+Prot. addizionale
 
 0.353.11
 
@@ -227,88 +227,88 @@ conforme a ognuno degli Stati firmatari e aderenti.
 
 Estradizione
 
-Campo d'applicazione il 9 marzo 20078
+Campo d’applicazione il 13 maggio 20138
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Albania
-Andorra
-Armenia
-Azerbaigian*
-Belgio
-Bosnia e Erzegovina
-Bulgaria
-Ceca, Repubblica
-Cipro
-Croazia
-Danimarca*
-Estonia
-Georgia*
-Islanda*
-Lettonia
-Liechtenstein
-Lituania
-Lussemburgo*
-Macedonia
-Malta*
-Moldova
-Montenegro
-Norvegia*
-Paesi Bassi*
-Antille olandesi
-Aruba
-Polonia
-Portogallo
-Romania
-Russia*
-Serbia
-Slovacchia
-Slovenia
-Spagna
-Sudafrica
-Svezia*
-Svizzera
-
 19 maggio
+Andorra
 13 ottobre
+Armenia
 18 dicembre
+Azerbaigian*
 28 giugno
+Belgio
 18 novembre
+Bosnia e Erzegovina
 25 aprile
+Bulgaria
 17 giugno
+Ceca, Repubblica
 19 novembre
+Cipro
 22 maggio
+Corea del Sud
+29 settembre
+Croazia
 25 gennaio
+Danimarca*
 13 settembre
+Estonia
 28 aprile
+Georgia*
 15 giugno
+Islanda*
 20 giugno
+Lettonia
 2 maggio
+Liechtenstein
 4 febbraio
+Lituania
 20 giugno
+Lussemburgo*
 12 settembre
+Macedonia
 28 luglio
+Malta*
 20 novembre
+Moldova
 27 giugno
+Monaco
+30 gennaio
+Montenegro
 6 giugno
+Norvegia*
 11 dicembre
+Paesi Bassi*
 12 gennaio
+Antille olandesi
 12 gennaio
+Aruba
 12 gennaio
+Aruba
+12 gennaio
+Curaçao
+12 gennaio
+Parte caraibica
+(Bonaire, Sant’Eustachio e Saba) 12 gennaio
+Sint Maarten
+12 gennaio
+Polonia
 15 giugno
+Portogallo
 25 gennaio
+Romania
 10 settembre
+Russia*
 10 dicembre
+Serbia
 23 giugno
-23 settembre
-16 febbraio
-11 marzo
-12 febbraio
-2 febbraio
-11 marzo
-
 8
 
 6
@@ -324,6 +324,7 @@ Entrata in vigore
 1994
 1996
 1979
+2011 A
 1995 A
 1978
 1997
@@ -336,22 +337,14 @@ Entrata in vigore
 1999
 2000
 2001
+2009
 2006 S
 1986
 1982
 1982
 1984
-1993
-1990
-1997
-1999
-2003 A
-1996
-1995
-1985
-2003 A
-1976
-1985
+1984
+1982
 
 17 agosto
 11 gennaio
@@ -362,6 +355,7 @@ Entrata in vigore
 14 settembre
 17 febbraio
 20 agosto
+29 dicembre
 25 aprile
 20 agosto
 27 luglio
@@ -374,22 +368,14 @@ Entrata in vigore
 26 ottobre
 18 febbraio
 25 settembre
+1° maggio
 6 giugno
 11 marzo
 12 aprile
 12 aprile
 12 aprile
-13 settembre
-25 aprile
-9 dicembre
-9 marzo
-21 settembre
-22 dicembre
-17 maggio
-9 giugno
-13 maggio
-20 agosto
-9 giugno
+12 aprile
+12 aprile
 
 1998
 2001
@@ -400,6 +386,7 @@ Entrata in vigore
 1994
 1997
 1979
+2011
 1995
 1979
 1997
@@ -412,9 +399,31 @@ Entrata in vigore
 1999
 2001
 2001
+2009
 2006
 1987
 1982
+1982
+1982
+1982
+1982
+
+1982
+1982
+1993
+1990
+1997
+1999
+2003 A
+
+12 aprile
+12 aprile
+13 settembre
+25 aprile
+9 dicembre
+9 marzo
+21 settembre
+
 1982
 1982
 1993
@@ -422,28 +431,37 @@ Entrata in vigore
 1997
 2000
 2003
-1996
-1995
-1985
-2003
-1979
-1985
 
+RU 1985 719, 1987 773, 1990 1173, 1995 1122, 2004 4983, 2007 1385, 2013 1551.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/trattati).
 
 0.353.11
 
-Protocollo addizionale
+Prot. addizionale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Slovacchia
+Slovenia
+Spagna
+Sudafrica
+Svezia*
+Svizzera
 Ucraina*
 Ungheria*
 
+23 settembre
+16 febbraio
+11 marzo
+12 febbraio
+2 febbraio
+11 marzo
 11 marzo
 13 luglio
 
@@ -451,20 +469,38 @@ Ungheria*
 
 Entrata in vigore
 
+1996
+1995
+1985
+2003 A
+1976
+1985
 1998
 1993
 
+22 dicembre
+17 maggio
+9 giugno
+13 maggio
+20 agosto
+9 giugno
 9 giugno
 11 ottobre
 
+1996
+1995
+1985
+2003
+1979
+1985
 1998
 1993
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+consultare sul Sito Internet del Consiglio d’Europa: http://conventions.coe.int od ottenere
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
 
 7
 
