@@ -4,8 +4,8 @@ sr: "0.353.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/814_854_850"
 title: "Convenzione europea di estradizione del 13 dicembre 1957"
 lang: "it"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20070309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20070309-it-pdf-a.pdf"
+version: "2013-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20130513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20130513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,15 +19,15 @@ Approvata dall’Assemblea federale il 27 settembre 19663
 Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966
 Entrata in vigore per la Svizzera il 20 marzo 1967
 
-(Stato 9 marzo 2007)
+(Stato 13 maggio 2013)
 
 I Governi firmatari, Membri del Consiglio d’Europa,
 considerato che lo scopo del Consiglio d’Europa è di attuare una unione più stretta fra
-i suoi Membri,
+i suoi Membri;
 considerato che questo obiettivo può essere conseguito mediante la conclusione di
 accordi o un’azione comune nel settore del diritto;
 convinti che l’accettazione di regole uniformi in materia di estradizione è tale da far
-progredire siffatta opera di unificazione;
+progredire siffatta opera di unificazione,
 hanno convenuto quanto segue:
 Art. 1
 
@@ -79,8 +79,7 @@ reati per i quali l’estradizione è autorizzata o un elenco dei reati per i qu
 dall’estradizione altri reati, tale Parte notificherà l’esclusione al Segretario Generale
 del Consiglio, che ne informerà gli altri firmatari. La notificazione avrà effetto
 soltanto alla scadenza di un termine di tre mesi dalla data del suo ricevimento da parte
-del
-Segretario Generale.
+del Segretario Generale.
 6. Ciascuna Parte, che avrà usato della facoltà prevista nei paragrafi 4 e 5 del presente
 articolo, potrà, in qualsiasi momento, sottoporre all’applicazione della presente
 Convenzione i reati che sono stati esclusi. Essa notificherà le modificazioni al
@@ -206,12 +205,13 @@ Art. 12
 
 Domanda e atti a sostegno
 
-1. La domanda sarà espressa per iscritto e presentata per iscritto diplomatica. Un’altra
-via potrà essere convenuta mediante accordo diretto fra due o più Parti.8
+1.8 La domanda sarà espressa per iscritto e presentata per via diplomatica. Un’altra
+via potrà essere convenuta mediante accordo diretto fra due o più Parti.9
 2. A sostegno della domanda sarà prodotto:
 
 7
 8
+9
 
 4
 
@@ -234,6 +234,7 @@ determinare la sua identità e la sua cittadinanza.
 
 Per gli Stati partecipanti al Prot. add. del 15 ott. 1975 vedi nondimeno l’art. 2 di detto Prot.
 (RS 0.353.11).
+RU 2010 5753
 Per gli Stati partecipanti al Secondo Prot. add. del 17 mar. 1978 vedi anche l’art. 5 di detto
 Prot. (RS 0.353.12).
 
@@ -362,7 +363,7 @@ Consegna di oggetti
 misura consentita dalla sua legislazione, gli oggetti:
 a.
 
-che possono servire da mezzi di prova o
+che possono servire da mezzi di prova; o
 
 b.
 
@@ -468,7 +469,7 @@ Art. 27
 Campo di applicazione territoriale
 
 1. La presente Convenzione si applicherà ai territori metropolitani delle Parti contraenti.
-2. Essa è parimente applicabile, per quanto concerne la Francia, all’Algeria9 e ai
+2. Essa è parimente applicabile, per quanto concerne la Francia, all’Algeria10 e ai
 dipartimenti d’oltremare, e per quanto concerne il Regno Unito di Gran Bretagna e
 dell’Irlanda del nord, alle isole del canale e all’isola di Man.
 3. La Repubblica Federale di Germania potrà estendere l’applicazione della presente
@@ -476,7 +477,7 @@ Convenzione al Land di Berlino mediante una dichiarazione trasmessa al Segretari
 Generale del Consiglio d’Europa. Questo la notificherà alle altre Parti.
 4. Mediante accordo diretto fra due o più Parti Contraenti, il campo di applicazione
 della presente Convenzione potrà essere esteso, alle condizioni stipulate in tale
-accordo, a qualsiasi territorio di una di queste Parti altro che quelli indicati nei paragrafi 1, 2 e 3 del presente articolo e di cui una delle Parti assicura le relazioni internazionali. 10 11
+accordo, a qualsiasi territorio di una di queste Parti altro che quelli indicati nei paragrafi 1, 2 e 3 del presente articolo e di cui una delle Parti assicura le relazioni internazionali. 11 12
 Art. 28
 
 Relazioni fra la presente Convenzione e gli accordi bilaterali
@@ -487,10 +488,10 @@ Contraenti, reggono la materia dell’estradizione.
 2. Le Parti Contraenti potranno concludere fra esse accordi bilaterali o multilaterali
 soltanto per completare le disposizioni della presente Convenzione o per agevolare
 l’applicazione dei principi contenuti in essa.
-9
 10
-
 11
+
+12
 
 L’Algeria è ora uno Stato indipendente.
 Vedi anche lo Scambio di note del 24 feb./11 mar. 1993 fra la Svizzera e la Francia
@@ -598,89 +599,87 @@ governi firmatari.
 
 Estradizione
 
-Campo d’applicazione il 9 marzo 200712
+Campo d’applicazione il 13 maggio 201313
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania*
-Andorra*
-Armenia*
-Austria* ** a
-Azerbaigian*
-Belgio* a
-Bosnia e Erzegovina
-Bulgaria*
-Ceca, Repubblica* a
-Cipro* a
-Croazia*
-Danimarca* a
-Estonia*
-Finlandia* a
-Francia* a b
-Georgia*
-Germania* ** a
-Grecia* a
-Irlanda* a
-Islanda*
-Israele*
-Italia* a
-Lettonia* a
-Liechtenstein*
-Lituania* a
-Lussemburgo* a
-Macedonia*
-Malta* a
-Moldova*
-Montenegro
-Norvegia*
-Paesi Bassi* a
-Polonia* a
-Portogallo* a
-Regno Unito* b
-Isola di Man
-Isole del Canale
-
 19 maggio
+Andorra*
 13 ottobre
+Armenia*
 25 gennaio
+Austria* ** a
 21 maggio
+Azerbaigian*
 28 giugno
+Belgio* a
 29 agosto
+Bosnia e Erzegovina
 25 aprile
+Bulgaria*
 17 giugno
+Ceca, Repubblica* a
 15 aprile
+Cipro* a
 22 gennaio
+Corea (Sud)*
+29 settembre
+Croazia*
 25 gennaio
+Danimarca* a
 13 settembre
+Estonia*
 28 aprile
+Finlandia* a
 12 maggio
+Francia* a
 10 febbraio
+Georgia*
 15 giugno
+Germania* ** a
 2 ottobre
+Grecia* a
 29 maggio
+Irlanda* a
 2 maggio
+Islanda*
 20 giugno
+Israele*
 27 settembre
+Italia* a
 6 agosto
+Lettonia* a
 2 maggio
+Liechtenstein*
 28 ottobre
+Lituania* a
 20 giugno
+Lussemburgo* a
 18 novembre
+Macedonia*
 28 luglio
+Malta* a
 19 marzo
+Moldova*
 2 ottobre
+Monaco*
+30 gennaio
+Montenegro
 6 giugno
+Norvegia*
 19 gennaio
+Paesi Bassi* a
 14 febbraio
-15 giugno
-25 gennaio
-13 febbraio
-13 febbraio
-13 febbraio
-
-12
+Aruba
+14 febbraio
+Curaçao
+14 febbraio
+Parte caraibica
+(Bonaire, Sant’Eustachio e Saba) 14 febbraio
+13
 
 12
 
@@ -696,6 +695,7 @@ Entrata in vigore
 1994
 1992
 1971
+2011 A
 1995 A
 1962
 1997
@@ -715,14 +715,12 @@ Entrata in vigore
 1999
 1996
 1997
+2009
 2006 S
 1960
 1969
-1993
-1990
-1991
-1991
-1991
+1969
+1969
 
 17 agosto
 11 gennaio
@@ -734,6 +732,7 @@ Entrata in vigore
 14 settembre
 1° gennaio
 22 aprile
+29 dicembre
 25 aprile
 12 dicembre
 27 luglio
@@ -753,14 +752,12 @@ Entrata in vigore
 26 ottobre
 17 giugno
 31 dicembre
+1° maggio
 6 giugno
 18 aprile
 15 maggio
-13 settembre
-25 aprile
-14 maggio
-14 maggio
-14 maggio
+15 maggio
+15 maggio
 
 1998
 2001
@@ -772,6 +769,7 @@ Entrata in vigore
 1994
 1993
 1971
+2011
 1995
 1962
 1997
@@ -791,17 +789,24 @@ Entrata in vigore
 1999
 1996
 1997
+2009
 2006
 1960
 1969
-1993
-1990
-1991
-1991
-1991
+1969
+1969
 
+1969
+
+15 maggio
+
+1969
+
+RU 1967 850 1154, 1968 1445, 1970 105, 1971 1351, 1977 911 1657, 1982 889 2263, 1983
+165, 1985 492, 1986 322 338 921, 1989 175, 1990 1171, 1991 1367, 1995 1117 1118, 2004
+3949, 2007 1383 e 2013 1481.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/trattati).
 
 0.353.1
 
@@ -812,21 +817,35 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Sint Maarten
+Polonia* a
+Portogallo* a
+Regno Unito*
+Isola di Man
+Isole del Canale
 Romania*
 Russia* **
+San Marino*
 Serbia*
 Slovacchia* a
 Slovenia* a
 Spagna* a
 Sudafrica*
 Svezia* a
-Svizzera* **
+Svizzera*
 Turchia* **
 Ucraina*
 Ungheria* a
 
+14 febbraio
+15 giugno
+25 gennaio
+13 febbraio
+13 febbraio
+13 febbraio
 10 settembre
 10 dicembre
+18 marzo
 30 settembre
 15 aprile
 16 febbraio
@@ -843,8 +862,15 @@ Ungheria* a
 
 Entrata in vigore
 
+1969
+1993
+1990
+1991
+1991
+1991
 1997
 1999
+2009
 2002 A
 1992
 1995
@@ -856,8 +882,15 @@ Entrata in vigore
 1998
 1993
 
+15 maggio
+13 settembre
+25 aprile
+14 maggio
+14 maggio
+14 maggio
 9 dicembre
 9 marzo
+16 giugno
 29 dicembre
 1° gennaio
 17 maggio
@@ -869,8 +902,15 @@ Entrata in vigore
 9 giugno
 11 ottobre
 
+1969
+1993
+1990
+1991
+1991
+1991
 1997
 2000
+2009
 2002
 1993
 1995
@@ -884,41 +924,29 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione di quelle
-della Svizzera. I testi francese e inglese possono essere consultati sul sito Internet del
-Consiglio d’Europa: http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dichiarazione in virtù dell’art. 28 par. 3. (applicazione della D quadro del 13 giu. 2002
 relativa al mandato d’arresto europeo e alle procedure di estradizione tra gli Stati membri
 del UE).
-Vedi anche la nota all'art. 27 paragrafo 4.
 
 a
 
-b
-
 Riserve e dichiarazioni
-Svizzera13
+Svizzera14
 Riserve
 Articolo 1. Il Consiglio federale svizzero dichiara che qualsiasi estradizione accordata
 dalla Svizzera soggiace alla condizione che il prevenuto non sia deferito a un tribunale
 d’eccezione. Di conseguenza, esso si riserva il diritto di rifiutare l’estradizione:
-
-13
-
 a.
+
+14
 
 se vi è la possibilità che il prevenuto, in caso di estradizione, sia deferito a un
 tribunale di eccezione e se lo Stato richiedente non dia assicurazioni, ritenute
-sufficienti, che la sentenza sarà pronunciata da un tribunale, al quale le prescrizioni d’organizzazione giudiziaria attribuiscono in modo generale la
-competenza di pronunciarsi in materia penale;
-
-b.
-
-se l’estradizione deve servire all’esecuzione di una pena pronunciata da un tribunale di eccezione.
-
-Art. 2 del DF del 27 set. 1966 (RU 1967 839), art. 1 del DF del 21 giu. 1979 (RU 1982 889),
+sufficienti, che la sentenza sarà pronunciata da un tribunale, al quale le preArt. 2 del DF del 27 set. 1966 (RU 1967 839), art. 1 del DF del 21 giu. 1979 (RU 1982 889),
 e RU 1983 165, 2004 3949.
 
 13
@@ -926,6 +954,12 @@ e RU 1983 165, 2004 3949.
 0.353.1
 
 Estradizione
+
+scrizioni d’organizzazione giudiziaria attribuiscono in modo generale la
+competenza di pronunciarsi in materia penale;
+b.
+
+se l’estradizione deve servire all’esecuzione di una pena pronunciata da un tribunale di eccezione.
 
 Articolo 2 paragrafo 2. Il Consiglio federale dichiara che, se una estradizione è o è
 stata accordata per un reato passibile d’estradizione secondo il diritto svizzero, la
@@ -936,40 +970,11 @@ Stato o di un membro della sua famiglia.
 Ad articolo 6
 Il Consiglio federale svizzero dichiara che il diritto svizzero autorizza l’estradizione
 di cittadini svizzeri soltanto alle condizioni restrittive previste nell’articolo 7 della
-legge federale del 20 marzo 198114 sull’assistenza internazionale in materia penale. I
+legge federale del 20 marzo 198115 sull’assistenza internazionale in materia penale. I
 reati commessi fuori della Svizzera e repressi secondo la legge svizzera come crimini
 o delitti possono essere perseguiti e giudicati dalle autorità svizzere se le condizioni
-legali sono adempiute,
-–
+legali sono adempiute:
 
-quando essi sono stati commessi contro uno svizzero (art. 5 del Codice penale
-svizzero15;
-
-–
-
-quando, secondo il diritto svizzero, essi potrebbero dar luogo a estradizione e
-sono stati commessi da uno svizzero (art. 616 del CP);
-
-–
-
-quando essi sono stati commessi a bordo di una nave svizzera o di un aeromobile svizzero (art. 4 della LF del 23 set. 195317 sulla navigazione marittima
-sotto bandiera svizzera; art. 97 della LF del 21 dic. 194818 sulla navigazione
-aerea);
-
-–
-
-quando speciali disposizioni legali lo prevedano per certi reati (art. 20219 e
-240 del CP; art. 19 della LF del 3 ott. 195120 sugli stupefacenti; art. 101 della
-LF del 19 dic. 195821 sulla circolazione stradale; art. 16 della LF del 14 mar.
-195822 su la responsabilità della Confederazione, dei membri delle autorità
-federali e dei funzionari federali; art. 12 della LF del 26 set. 195823 concernente la garanzia dei rischi delle esportazioni).
-
-Conformemente alla legge del 20 marzo 1981 24 sull’assistenza internazionale in
-materia penale, altri reati commessi all’estero da uno svizzero possono essere repressi
-in Svizzera a domanda dello Stato in cui essi sono stati commessi, qualora la persona
-perseguita si trovi in Svizzera e debba quivi rispondere di infrazioni più gravi e la sua
-
-14
 15
 16
 17
@@ -983,9 +988,33 @@ perseguita si trovi in Svizzera e debba quivi rispondere di infrazioni più grav
 
 14
 
+–
+
+quando essi sono stati commessi contro uno svizzero (art. 5 del Codice penale
+svizzero16;
+
+–
+
+quando, secondo il diritto svizzero, essi potrebbero dar luogo a estradizione e
+sono stati commessi da uno svizzero (art. 617 del CP);
+
+–
+
+quando essi sono stati commessi a bordo di una nave svizzera o di un aeromobile svizzero (art. 4 della LF del 23 set. 195318 sulla navigazione marittima
+sotto bandiera svizzera; art. 97 della LF del 21 dic. 194819 sulla navigazione
+aerea);
+
+–
+
+quando speciali disposizioni legali lo prevedano per certi reati (art. 20220 e
+240 del CP; art. 19 della LF del 3 ott. 195121 sugli stupefacenti; art. 101 della
+LF del 19 dic. 195822 sulla circolazione stradale; art. 16 della LF del 14 mar.
+195823 su la responsabilità della Confederazione, dei membri delle autorità
+federali e dei funzionari federali; art. 12 della LF del 26 set. 195824 concernente la garanzia dei rischi delle esportazioni).
+
 RS 351.1
-RS 311.0. Vedi ora l'art. 7.
-Ora: l'art. 7.
+RS 311.0. Vedi ora l’art. 7.
+Ora: l’art. 7.
 RS 747.30
 RS 748.0
 Ora: l’art. 196.
@@ -993,20 +1022,23 @@ RS 812.121
 RS 741.01
 RS 170.32
 RS 946.11
-RS 351.1
 
 Conv. europea
 
 0.353.1
 
+Conformemente alla legge del 20 marzo 1981 25 sull’assistenza internazionale in
+materia penale, altri reati commessi all’estero da uno svizzero possono essere repressi
+in Svizzera a domanda dello Stato in cui essi sono stati commessi, qualora la persona
+perseguita si trovi in Svizzera e debba quivi rispondere di infrazioni più gravi e la sua
 assoluzione o l’esecuzione penale in Svizzera escluda il suo ulteriore perseguimento
 per lo stesso atto nello Stato richiedente.
-Articolo 9.
+Articolo 9
 a.
 
 La Svizzera si riserva il diritto di rifiutare parimente l’estradizione, in derogazione all’articolo 9, se le decisioni motivanti il rifiuto dell’estradizione in
 virtù di tale articolo sono state pronunciate in uno Stato terzo sul cui territorio
-il reato è stato commesso;
+il reato è stato commesso.
 
 b.
 
@@ -1040,6 +1072,9 @@ merci o istituenti un ordinamento del mercato.
 Articolo 23. La Svizzera chiede che le domande in materia di estradizione trasmesse
 alle sue autorità e i loro allegati siano corredati di una traduzione in lingua tedesca,
 francese o italiana, se esse non sono redatte in una di queste lingue.
+25
+
+RS 351.1
 
 15
 
@@ -1072,7 +1107,7 @@ Estensione della Convenzione
 Accordo previsto all’articolo 27 paragrafo 4 della Convenzione,
 relativo all’estensione della Convenzione alle Antille olandesi
 e ad Aruba
-L’accordo è stato concluso con scambio di note tra i Paesi Bassi 25 ed i seguenti Stati:
+L’accordo è stato concluso con scambio di note tra i Paesi Bassi 26 ed i seguenti Stati:
 Stati
 
 Scambio di note del
@@ -1099,7 +1134,7 @@ Turchia
 20/28 ottobre
 19 gennaio/3 febbraio
 
-25
+26
 
 Entrata in vigore
 
