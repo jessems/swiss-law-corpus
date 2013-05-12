@@ -4,8 +4,8 @@ sr: "0.353.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/719_719_719"
 title: "Protocole additionnel du 15 octobre 1975 à la Convention européenne d'extradition"
 lang: "fr"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20070309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20070309-fr-pdf-a.pdf"
+version: "2013-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20130513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20130513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19841
 Instrument de ratification déposé par la Suisse le 11 mars 1985
 Entré en vigueur pour la Suisse le 9 juin 1985
 
-(Etat le 9 mars 2007)
+(Etat le 13 mai 2013)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 Vu les dispositions de la Convention européenne d’extradition ouverte à la signature
@@ -158,7 +158,8 @@ Art. 8
 3. La dénonciation de la Convention entraîne automatiquement la dénonciation du
 présent Protocole.
 Art. 9
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la Convention
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
+Conseil et à tout Etat ayant adhéré à la Convention
 a.
 
 toute signature;
@@ -188,8 +189,7 @@ le retrait de toute déclaration effectué en application des dispositions du pa
 
 g.
 
-toute notification reçue en application des dispositions de l’article 8 et la
-date à laquelle la dénonciation prendra effet.
+toute notification reçue en application des dispositions de l’article 8 et la date à laquelle la dénonciation prendra effet.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
 
@@ -203,11 +203,13 @@ Fait à Strasbourg, le 15 octobre 1975, en français et en anglais, les deux tex
 Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats signataires et adhérents.
 (Suivent les signatures)
 
-Champ d'application le 9 mars 20077
+Champ d’application le 13 mai 20137
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Afrique du Sud
 Albanie
@@ -218,6 +220,7 @@ Belgique
 Bosnie et Herzégovine
 Bulgarie
 Chypre
+Corée (Sud)
 Croatie
 Danemark*
 Espagne
@@ -232,13 +235,10 @@ Luxembourg*
 Macédoine
 Malte*
 Moldova
+Monaco
 Monténégro
 Norvège*
 Pays-Bas*
-Antilles néerlandaises
-Aruba
-Pologne
-Portugal
 
 12 février
 19 mai
@@ -249,6 +249,7 @@ Portugal
 25 avril
 17 juin
 22 mai
+29 septembre
 25 janvier
 13 septembre
 11 mars
@@ -263,13 +264,10 @@ Portugal
 28 juillet
 20 novembre
 27 juin
+30 janvier
 6 juin
 11 décembre
 12 janvier
-12 janvier
-12 janvier
-15 juin
-25 janvier
 
 7
 
@@ -284,6 +282,7 @@ Entrée en vigueur
 2005
 1994
 1979
+2011 A
 1995 A
 1978
 1985
@@ -298,13 +297,10 @@ Entrée en vigueur
 1999
 2000
 2001
+2009
 2006 S
 1986
 1982
-1982
-1984
-1993
-1990
 
 13 mai
 17 août
@@ -315,6 +311,7 @@ Entrée en vigueur
 24 juillet
 14 septembre
 20 août
+29 décembre
 25 avril
 20 août
 9 juin
@@ -329,13 +326,10 @@ Entrée en vigueur
 26 octobre
 18 février
 25 septembre
+1er mai
 6 juin
 11 mars
 12 avril
-12 avril
-12 avril
-13 septembre
-25 avril
 
 2003
 1998
@@ -346,6 +340,7 @@ Entrée en vigueur
 2005
 1994
 1979
+2011
 1995
 1979
 1985
@@ -360,16 +355,14 @@ Entrée en vigueur
 1999
 2001
 2001
+2009
 2006
 1987
 1982
-1982
-1982
-1993
-1990
 
+RO 1985 719, 1987 773, 1990 1173, 1995 1122, 2004 4983, 2007 1385, 2013 1551.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 5
 
@@ -381,7 +374,16 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pologne
+Portugal
 République tchèque
 Roumanie
 Russie*
@@ -392,6 +394,22 @@ Suède*
 Suisse
 Ukraine*
 
+12 janvier
+12 janvier
+
+1984
+1982
+
+12 avril
+12 avril
+
+1982
+1982
+
+12 janvier
+12 janvier
+15 juin
+25 janvier
 19 novembre
 10 septembre
 10 décembre
@@ -402,12 +420,10 @@ Ukraine*
 11 mars
 11 mars
 
-*
-
-6
-
-Entrée en vigueur
-
+1982
+1982
+1993
+1990
 1996
 1997
 1999
@@ -418,6 +434,10 @@ Entrée en vigueur
 1985
 1998
 
+12 avril
+12 avril
+13 septembre
+25 avril
 17 février
 9 décembre
 9 mars
@@ -428,12 +448,10 @@ Entrée en vigueur
 9 juin
 9 juin
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-
+1982
+1982
+1993
+1990
 1997
 1997
 2000
@@ -443,3 +461,27 @@ du droit international public (DDIP), Section des traités internationaux, 3003 
 1979
 1985
 1998
+
+*
+
+6
+
+Entrée en vigueur
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+Protocole additionnel
+
+0.353.11
+
+7
+
+0.353.11
+
+8
+
+Extradition
