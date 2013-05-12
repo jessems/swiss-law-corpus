@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2011-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20111017/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20111017-it-pdf-a.pdf"
+version: "2013-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20130513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20130513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 17 ottobre 2011)
+(Stato 13 maggio 2013)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -1369,12 +1369,13 @@ all’interno dell’ambiente stesso.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 17 ottobre 20114
+Campo d’applicazione il 13 maggio 20134
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
 Algeria
 Angola
@@ -1384,6 +1385,7 @@ Armenia
 Austria
 Azerbaigian
 Bahamas
+Bahrein
 Bangladesh
 Barbados
 Belarus
@@ -1409,11 +1411,8 @@ Hong Kong
 Cipro
 Colombia
 Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
 
+20 febbraio
 8 febbraio
 5 agosto
 27 febbraio
@@ -1423,6 +1422,7 @@ Corea (Sud)
 27 agosto
 1° aprile
 15 gennaio
+7 febbraio
 5 febbraio
 6 settembre
 26 agosto
@@ -1448,10 +1448,6 @@ Corea (Sud)
 5 dicembre
 20 maggio
 25 marzo
-13 luglio
-23 marzo
-29 luglio
-3 ottobre
 
 4
 
@@ -1459,6 +1455,7 @@ Corea (Sud)
 
 Entrata in vigore
 
+2013 A
 2005 A
 2004
 2009 A
@@ -1468,6 +1465,7 @@ Entrata in vigore
 2002
 2005 A
 2004
+2012 A
 2004
 2002 A
 2002 A
@@ -1493,11 +1491,8 @@ Entrata in vigore
 2003 A
 2003
 2009 A
-2006
-2005 A
-2003
-2007
 
+21 maggio
 9 maggio
 3 novembre
 28 maggio
@@ -1507,6 +1502,7 @@ Entrata in vigore
 11 settembre
 30 giugno
 14 aprile
+7 maggio
 5 maggio
 11 settembre
 11 settembre
@@ -1532,11 +1528,8 @@ Entrata in vigore
 4 marzo
 11 settembre
 23 giugno
-11 ottobre
-21 giugno
-27 ottobre
-1° gennaio
 
+2013
 2005
 2004
 2009
@@ -1546,6 +1539,7 @@ Entrata in vigore
 2003
 2005
 2004
+2012
 2004
 2003
 2003
@@ -1563,6 +1557,7 @@ Entrata in vigore
 2003
 2003
 2006
+2003
 2009
 2007
 2005
@@ -1570,13 +1565,9 @@ Entrata in vigore
 2004
 2003
 2009
-2006
-2005
-2003
-2008
 
-RU 2004 604 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17 e 2011
-4887.
+RU 2004 579 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17 e 2011
+4887 e 2013 1485.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1589,6 +1580,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
 Costa Rica
 Croazia
 Cuba
@@ -1610,6 +1605,7 @@ Gambia
 Georgia
 Germania
 Ghana
+Giamaica
 Giappone
 Gibuti
 Giordania
@@ -1627,14 +1623,11 @@ Irlanda
 Isole Marshall
 Italia
 Kazakistan
-Kenya
-Kirghizistan
-Kiribati
-Laos
-Lesotho
-Lettonia
-Liberia
 
+13 luglio
+23 marzo
+29 luglio
+3 ottobre
 6 febbraio
 29 agosto
 17 settembre
@@ -1656,6 +1649,7 @@ Liberia
 4 novembre
 20 novembre
 30 maggio
+25 settembre
 21 novembre
 8 aprile
 11 novembre
@@ -1673,16 +1667,13 @@ Liberia
 27 gennaio
 24 marzo
 8 settembre
-24 gennaio
-5 ottobre
-20 aprile
-3 agosto
-20 settembre
-13 febbraio
-15 febbraio
 
 Entrata in vigore
 
+2006
+2005 A
+2003
+2007
 2007
 2002
 2002
@@ -1704,6 +1695,7 @@ Entrata in vigore
 2008 A
 2003
 2003 A
+2012
 2003 A
 2002 A
 2003
@@ -1721,14 +1713,11 @@ Entrata in vigore
 2003 A
 2004
 2008 A
-2002
-2005 A
-2004
-2004 A
-2001 A
-2004 A
-2002 A
 
+11 ottobre
+21 giugno
+27 ottobre
+1° gennaio
 7 maggio
 11 settembre
 11 settembre
@@ -1750,6 +1739,7 @@ Entrata in vigore
 2 febbraio
 18 febbraio
 11 settembre
+24 dicembre
 19 febbraio
 11 settembre
 9 febbraio
@@ -1767,14 +1757,11 @@ Entrata in vigore
 11 settembre
 22 giugno
 7 dicembre
-11 settembre
-3 gennaio
-19 luglio
-1° novembre
-11 settembre
-13 maggio
-11 settembre
 
+2006
+2005
+2003
+2008
 2007
 2003
 2003
@@ -1796,6 +1783,7 @@ Entrata in vigore
 2009
 2004
 2003
+2012
 2004
 2003
 2004
@@ -1813,13 +1801,7 @@ Entrata in vigore
 2003
 2004
 2008
-2003
-2006
-2004
-2004
-2003
-2004
-2003
+
 27
 
 0.451.431
@@ -1831,6 +1813,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kenya
+Kirghizistan
+Kiribati
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
 Libia
 Lituania
 Lussemburgo
@@ -1866,17 +1856,15 @@ Panama
 Papua Nuova Guinea
 Paraguay
 Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
-Romania
-Ruanda
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
 
+24 gennaio
+5 ottobre
+20 aprile
+3 agosto
+20 settembre
+13 febbraio
+6 febbraio
+15 febbraio
 14 giugno
 7 novembre
 28 agosto
@@ -1912,21 +1900,19 @@ Salomone, Isole
 14 ottobre
 10 marzo
 14 aprile
-10 dicembre
-30 settembre
-14 marzo
-19 novembre
-30 giugno
-22 luglio
-23 maggio
-16 giugno
-27 agosto
-28 luglio
 
 28
 
 Entrata in vigore
 
+2002
+2005 A
+2004
+2004 A
+2001 A
+2004 A
+2013 A
+2002 A
 2005 A
 2003
 2002
@@ -1962,17 +1948,15 @@ Entrata in vigore
 2005 A
 2004
 2004
-2003
-2004
-2007 A
-2003
-2003
-2004
-2001 A
-2005 A
-2003 A
-2004 A
 
+11 settembre
+3 gennaio
+19 luglio
+1° novembre
+11 settembre
+13 maggio
+7 maggio
+11 settembre
 12 settembre
 5 febbraio
 11 settembre
@@ -2008,17 +1992,15 @@ Entrata in vigore
 12 gennaio
 8 giugno
 13 luglio
-9 marzo
-29 dicembre
-12 giugno
-17 febbraio
-28 settembre
-20 ottobre
-11 settembre
-14 settembre
-25 novembre
-26 ottobre
 
+2003
+2006
+2004
+2004
+2003
+2004
+2013
+2003
 2005
 2004
 2003
@@ -2054,16 +2036,6 @@ Entrata in vigore
 2006
 2004
 2004
-2004
-2004
-2007
-2004
-2003
-2004
-2003
-2005
-2003
-2004
 
 0.451.431
 
@@ -2074,6 +2046,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Romania
+Ruanda
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
 Samoa
 Seicelle
 Senegal
@@ -2087,7 +2069,6 @@ Sri Lanka
 Sudafrica
 Sudan
 Suriname
-Unione europea
 Svezia
 Svizzera
 Swaziland
@@ -2103,12 +2084,22 @@ Turkmenistan
 Ucraina
 Uganda
 Ungheria
+Unione europea
+Uruguay
 Venezuela
 Vietnam
 Yemen
-Zambia
-Zimbabwe
 
+10 dicembre
+30 settembre
+14 marzo
+19 novembre
+30 giugno
+22 luglio
+23 maggio
+16 giugno
+27 agosto
+28 luglio
 30 maggio
 13 maggio
 8 ottobre
@@ -2122,7 +2113,6 @@ Zimbabwe
 14 agosto
 13 giugno
 27 marzo
-27 agosto
 8 agosto
 26 marzo
 13 gennaio
@@ -2138,14 +2128,24 @@ Zimbabwe
 6 dicembre
 30 novembre
 13 gennaio
+27 agosto
+2 novembre
 13 maggio
 21 gennaio
 1° dicembre
-27 aprile
-25 febbraio
 
 Entrata in vigore
 
+2003
+2004
+2007 A
+2003
+2003
+2004
+2001 A
+2005 A
+2003 A
+2004 A
 2002
 2004
 2003
@@ -2159,7 +2159,6 @@ Entrata in vigore
 2003 A
 2005 A
 2008 A
-2002
 2002
 2002
 2006 A
@@ -2176,11 +2175,21 @@ Entrata in vigore
 2001
 2004
 2002
+2011
+2002
 2004 A
 2005 A
-2004 A
-2005
 
+9 marzo
+29 dicembre
+12 giugno
+17 febbraio
+28 settembre
+20 ottobre
+11 settembre
+14 settembre
+25 novembre
+26 ottobre
 11 settembre
 11 agosto
 6 gennaio
@@ -2194,7 +2203,6 @@ Entrata in vigore
 12 novembre
 11 settembre
 25 giugno
-11 settembre
 11 settembre
 11 settembre
 13 aprile
@@ -2211,11 +2219,21 @@ Entrata in vigore
 11 settembre
 12 aprile
 11 settembre
+31 gennaio
+11 settembre
 20 aprile
 1° marzo
-25 luglio
-26 maggio
 
+2004
+2004
+2007
+2004
+2003
+2004
+2003
+2005
+2003
+2004
 2003
 2004
 2004
@@ -2231,7 +2249,6 @@ Entrata in vigore
 2008
 2003
 2003
-2003
 2006
 2004
 2003
@@ -2246,8 +2263,36 @@ Entrata in vigore
 2003
 2004
 2003
+2012
+2003
 2004
 2006
+
+29
+
+0.451.431
+
+Protezione della natura e del paesaggio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Zambia
+Zimbabwe
+
+27 aprile
+25 febbraio
+
+Entrata in vigore
+
+2004 A
+2005
+
+25 luglio
+26 maggio
+
 2004
 2005
 
@@ -2256,15 +2301,9 @@ Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e ingl
 essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Il Prot. non s’applica a Macao e Hong Kong, Regioni amministrative speciali della
+a Il Prot. non si applica a Macao e Hong Kong, Regioni amministrative speciali della
 Repubblica popolare di Cina.
-b Il Prot. non s'applica alle Isole Faroer né alla Groenlandia.
-c Il Prot. non s’applica a Tokelau.
-
-29
-
-0.451.431
+b Il Prot. non si applica né alle Isole Faroer né alla Groenlandia.
+c Il Prot. non si applica a Tokelau.
 
 30
-
-Protezione della natura e del paesaggio
