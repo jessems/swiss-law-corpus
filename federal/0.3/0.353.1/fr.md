@@ -4,8 +4,8 @@ sr: "0.353.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/814_854_850"
 title: "Convention européenne d'extradition du 13 décembre 1957"
 lang: "fr"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20070309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20070309-fr-pdf-a.pdf"
+version: "2013-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20130513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20130513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 27 septembre 19662
 Instrument de ratification déposé par la Suisse le 20 décembre 1966
 Entrée en vigueur pour la Suisse le 20 mars 1967
 
-(Etat le 9 mars 2007)
+(Etat le 13 mai 2013)
 
 Les Gouvernements signataires Membres du Conseil de l’Europe,
 Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
@@ -106,7 +106,7 @@ de caractère multilatéral.
 
 2
 
-Pour les Etats parties au prot. add. du 15 oct. 1975, voir aussi l’art. 1 dudit protocole
+Pour les Etats parties au prot. add. du 15 oct. 1975, voir aussi l’art. 1 dudit prot.
 (RS 0.353.11).
 
 Convention européenne
@@ -163,7 +163,7 @@ commise hors de son territoire ou n’autorise pas l’extradition pour l’infr
 5
 
 Pour les Etats parties au deuxième prot. add. du 17 mars 1978, voir toutefois l’art. 2 dudit
-protocole (RS 0.353.12).
+prot. (RS 0.353.12).
 
 3
 
@@ -217,8 +217,7 @@ Parties.7
 a.
 
 L’original ou l’expédition authentique soit d’une décision de condamnation
-exécutoire, soit d’un mandat d’arrêt ou de tout autre acte ayant la même
-force, délivré dans les formes prescrites par la loi de la Partie requérante;
+exécutoire, soit d’un mandat d’arrêt ou de tout autre acte ayant la même force, délivré dans les formes prescrites par la loi de la Partie requérante;
 
 b.
 
@@ -226,10 +225,10 @@ Un exposé des faits pour lesquels l’extradition est demandée. Le temps et le
 lieu de leur perpétration, leur qualification légale et les références aux dispositions légales qui leur sont applicables seront indiqués le plus exactement
 possible; et
 
-Pour les Etats parties au prot. add. du 15 oct. 1975, voir toutefois l’art. 2 dudit protocole
-(RS 0.353.11).
+Pour les Etats parties au prot. add. du 15 oct. 1975, voir toutefois l’art. 2 dudit prot. (RS
+0.353.11).
 Pour les Etats parties au deuxième prot. add. du 17 mars 1978, voir toutefois l’art. 5 dudit
-protocole (RS 0.353.12).
+prot. (RS 0.353.12).
 
 Convention européenne
 
@@ -603,7 +602,7 @@ gouvernements signataires.
 
 Extradition
 
-Champ d’application le 9 mars 200711
+Champ d’application le 13 mai 201311
 Etats parties
 
 Ratification
@@ -620,12 +619,13 @@ Belgique* a
 Bosnie et Herzégovine
 Bulgarie*
 Chypre* a
+Corée (Sud)*
 Croatie*
 Danemark* a
 Espagne* a
 Estonie*
 Finlande* a
-France* a b
+France* a
 Géorgie*
 Grèce* a
 Hongrie* a
@@ -640,13 +640,11 @@ Luxembourg* a
 Macédoine*
 Malte* a
 Moldova*
+Monaco*
 Monténégro*
 Norvège*
 Pays-Bas* a
-Pologne* a
-Portugal* a
-République tchèque* a
-Roumanie*
+Aruba
 
 12 février
 19 mai
@@ -659,6 +657,7 @@ Roumanie*
 25 avril
 17 juin
 22 janvier
+29 septembre
 25 janvier
 13 septembre
 7 mai
@@ -679,13 +678,11 @@ Roumanie*
 28 juillet
 19 mars
 2 octobre
+30 janvier
 6 juin
 19 janvier
 14 février
-15 juin
-25 janvier
-15 avril
-10 septembre
+14 février
 
 11
 
@@ -704,6 +701,7 @@ Entrée en vigueur
 2005
 1994
 1971
+2011 A
 1995 A
 1962
 1982
@@ -724,13 +722,11 @@ Entrée en vigueur
 1999
 1996
 1997
+2009
 2006 S
 1960
 1969
-1993
-1990
-1992
-1997
+1969
 
 13 mai
 17 août
@@ -743,6 +739,7 @@ Entrée en vigueur
 24 juillet
 14 septembre
 22 avril
+29 décembre
 25 avril
 12 décembre
 5 août
@@ -763,13 +760,11 @@ Entrée en vigueur
 26 octobre
 17 juin
 31 décembre
+1er mai
 6 juin
 18 avril
 15 mai
-13 septembre
-25 avril
-1er janvier
-9 décembre
+15 mai
 
 2003
 1998
@@ -782,6 +777,7 @@ Entrée en vigueur
 2005
 1994
 1971
+2011
 1995
 1962
 1982
@@ -802,16 +798,17 @@ Entrée en vigueur
 1999
 1996
 1997
+2009
 2006
 1960
 1969
-1993
-1990
-1993
-1997
+1969
 
+RO 1967 854 1160, 1968 1524, 1970 105, 1971 1351, 1977 911 1657, 1982 889 2263,
+1983 165, 1985 492, 1986 322 338 921, 1989 175, 1990 1171, 1991 1367, 1995 1117
+1118, 2004 3949, 2007 1383, 2013 1481.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 0.353.1
 
@@ -822,7 +819,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Royaume-Uni* b
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Saint-Marin*
+Pologne* a
+Portugal* a
+République tchèque* a
+Roumanie*
+Royaume-Uni*
 Ile de Man
 Iles de la Manche
 Russie* **
@@ -834,6 +840,21 @@ Suisse*
 Turquie* **
 Ukraine*
 
+14 février
+
+1969
+
+15 mai
+
+1969
+
+14 février
+14 février
+18 mars
+15 juin
+25 janvier
+15 avril
+10 septembre
 13 février
 13 février
 13 février
@@ -846,11 +867,13 @@ Ukraine*
 7 janvier
 11 mars
 
-*
-**
-
-Entrée en vigueur
-
+1969
+1969
+2009
+1993
+1990
+1992
+1997
 1991
 1991
 1991
@@ -863,6 +886,13 @@ Entrée en vigueur
 1960
 1998
 
+15 mai
+15 mai
+16 juin
+13 septembre
+25 avril
+1er janvier
+9 décembre
 14 mai
 14 mai
 14 mai
@@ -875,6 +905,13 @@ Entrée en vigueur
 18 avril
 9 juin
 
+1969
+1969
+2009
+1993
+1990
+1993
+1997
 1991
 1991
 1991
@@ -887,21 +924,22 @@ Entrée en vigueur
 1960
 1998
 
+*
+**
+
+Entrée en vigueur
+
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet du Conseil de l’Europe:
-http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp ou obtenus à la Direction du droit
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 Déclaration selon art. 28, par. 3. (Application de la Décision-cadre du 13 juin 2002
 relative au mandat d’arrêt européen et aux procédures de remise entre Etats membres de
 l’Union européenne).
-Voir aussi la note à l’art. 27 ch. 4.
 
 a
-
-b
 
 Réserves et déclarations
 Suisse12
@@ -911,19 +949,10 @@ est soumise à la condition que le prévenu ne soit pas déféré à un tribunal
 d’exception. En conséquence, il se réserve le droit de refuser l’extradition:
 a.
 
-Si la possibilité existe que le prévenu, en cas d’extradition, soit déféré à un
-tribunal d’exception et si l’Etat requérant ne donne pas des assurances estimées suffisantes que le jugement sera rendu par un tribunal auquel les prescriptions d’organisation judiciaire attribuent d’une manière générale la compétence de prononcer en matière pénale;
-
-b.
-
-Si elle doit servir à l’exécution d’une peine prononcée par un tribunal
-d’exception.
-
-Art. 2, par. 2. Le Conseil fédéral déclare que, si une extradition est ou a été accordée
-pour une infraction à raison de laquelle l’extradition est autorisée par le droit suisse,
 12
 
-Art. 2 de l’AF du 27 sept. 1966 (RO 1967 845), art. 1 de l’AF du 21 juin 1979
+Si la possibilité existe que le prévenu, en cas d’extradition, soit déféré à un
+tribunal d’exception et si l’Etat requérant ne donne pas des assurances estimées suffisantes que le jugement sera rendu par un tribunal auquel les presArt. 2 de l’AF du 27 sept. 1966 (RO 1967 845), art. 1 de l’AF du 21 juin 1979
 (RO 1982 889) et RO 1983 165, 2004 3949.
 
 13
@@ -932,6 +961,14 @@ Art. 2 de l’AF du 27 sept. 1966 (RO 1967 845), art. 1 de l’AF du 21 juin 197
 
 Extradition
 
+criptions d’organisation judiciaire attribuent d’une manière générale la compétence de prononcer en matière pénale;
+b.
+
+Si elle doit servir à l’exécution d’une peine prononcée par un tribunal
+d’exception.
+
+Art. 2, par. 2. Le Conseil fédéral déclare que, si une extradition est ou a été accordée
+pour une infraction à raison de laquelle l’extradition est autorisée par le droit suisse,
 la Suisse peut en étendre les effets à tout autre fait punissable selon une disposition
 de droit commun de la législation suisse.
 Art. 3, par. 3. En dérogation à l’art. 3, par. 3, de la convention, la Suisse se réserve le
@@ -945,8 +982,7 @@ crimes ou délits peuvent être poursuivies et jugées par les autorités suisse
 conditions légales sont remplies,
 –
 
-lorsqu’elles ont été commises contre des Suisses (art. 5 du code pénal
-suisse14);
+lorsqu’elles ont été commises contre des Suisses (art. 5 du code pénal suisse14);
 
 –
 
@@ -955,8 +991,8 @@ qu’elles ont été commises par un Suisse (art. 615 du code pénal suisse);
 
 –
 
-lorsqu’elles ont été commises à bord d’un navire suisse ou d’un aéronef
-suisse (art. 4 de la LF du 23 sept. 1953 sur la navigation maritime sous pavillon suisse16; art. 97 de la LF du 21 déc. 1948 sur la navigation aérienne17);
+lorsqu’elles ont été commises à bord d’un navire suisse ou d’un aéronef suisse (art. 4 de la LF du 23 sept. 1953 sur la navigation maritime sous pavillon
+suisse16; art. 97 de la LF du 21 déc. 1948 sur la navigation aérienne17);
 
 –
 
@@ -970,11 +1006,6 @@ l’exportation22).
 Conformément à la loi du 20 mars 1981 sur l’entraide internationale en matière
 pénale, d’autres infractions commises à l’étranger par un ressortissant suisse peuvent
 être réprimées en Suisse à la demande de l’Etat où ces infractions ont été commises,
-lorsque la personne poursuivie se trouve en Suisse et doit y répondre d’autres infractions plus graves et que son acquittement ou l’exécution d’une sanction en Suisse
-exclut toute autre poursuite pour le même acte dans l’Etat requérant
-Art. 9.
-a.
-
 13
 14
 15
@@ -988,7 +1019,6 @@ a.
 
 14
 
-La Suisse se réserve le droit de refuser également l’extradition, en dérogation à l’art. 9, lorsque les décisions motivant le refus de l’extradition en
 RS 351.1
 RS 311.0. Actuellement «art. 7».
 Actuellement «art. 7».
@@ -1005,8 +1035,15 @@ Convention européenne
 
 0.353.1
 
+lorsque la personne poursuivie se trouve en Suisse et doit y répondre d’autres infractions plus graves et que son acquittement ou l’exécution d’une sanction en Suisse
+exclut toute autre poursuite pour le même acte dans l’Etat requérant
+Art. 9.
+a.
+
+La Suisse se réserve le droit de refuser également l’extradition, en dérogation à l’art. 9, lorsque les décisions motivant le refus de l’extradition en
 vertu de cette disposition ont été rendues dans un Etat tiers sur le territoire
 duquel l’infraction a été commise;
+
 b.
 
 La Suisse se réserve en outre le droit d’accorder l’extradition, contrairement
@@ -1040,19 +1077,21 @@ autorités ainsi que leurs annexes soient munies d’une traduction en langue al
 Déclaration
 Le 21 août 1991, la Suisse a notifié au Secrétaire général ce qui suit:
 Se référant à la réserve formulée par le Portugal au sujet de l’art. 1, al. c, de la
-Convention européenne d’extradition, la Suisse se rallie à la déclaration de l’Allemagne du 4 février 1991 y relative, ainsi qu’à la déclaration de l’Autriche du 4 juin
-1991.
-La réserve susmentionnée n’est compatible avec le sens et l’objet de la Convention
-que si elle ne s’oppose pas sans distinction à l’extradition dans tous les cas où une
-peine privative de liberté à perpétuité peut être prononcée ou une mesure de sûreté
-ordonnée. La Suisse comprend également la réserve en ce sens que l’extradition ne
-sera refusée que si, conformément au droit de l’Etat requérant, la personne condamnée à une peine privative de liberté à perpétuité ne dispose d’aucun moyen lui per15
+Convention européenne d’extradition, la Suisse se rallie à la déclaration de
+
+15
 
 0.353.1
 
 Extradition
 
-mettant d’obtenir, après avoir subi une partie déterminée de la peine ou de la mesure,
+l’Allemagne du 4 février 1991 y relative, ainsi qu’à la déclaration de l’Autriche du 4
+juin 1991.
+La réserve susmentionnée n’est compatible avec le sens et l’objet de la Convention
+que si elle ne s’oppose pas sans distinction à l’extradition dans tous les cas où une
+peine privative de liberté à perpétuité peut être prononcée ou une mesure de sûreté
+ordonnée. La Suisse comprend également la réserve en ce sens que l’extradition ne
+sera refusée que si, conformément au droit de l’Etat requérant, la personne condamnée à une peine privative de liberté à perpétuité ne dispose d’aucun moyen lui permettant d’obtenir, après avoir subi une partie déterminée de la peine ou de la mesure,
 l’examen par un tribunal d’un éventuel sursis avec mise à l’épreuve pour le reste de
 la sanction. Prise d’effet: 22 août 1991.
 
