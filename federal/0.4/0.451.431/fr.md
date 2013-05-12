@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2011-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20111017/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20111017-fr-pdf-a.pdf"
+version: "2013-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20130513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20130513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 17 octobre 2011)
+(Etat le 13 mai 2013)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -96,7 +96,7 @@ et en accord avec les autres obligations imposées à cette Partie par le droit 
 5. Les Parties sont encouragées à tenir compte, de manière appropriée, des compétences disponibles, des instruments existants et des travaux entrepris par les instances internationales compétentes s’agissant des risques pour la santé humaine.
 2
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 Art. 3
 
@@ -208,7 +208,7 @@ cause prévue aux art. 8, 9, 10 et 12 s’applique avant le premier mouvement tr
 
 4
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 0.451.431
 
@@ -321,7 +321,7 @@ les Parties importatrices à prendre une décision.
 
 6
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 Art. 11
 
@@ -422,7 +422,7 @@ l’avance au Centre d’échange pour la prévention des risques biotechnologiq
 
 8
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 0.451.431
 
@@ -519,7 +519,7 @@ pour ce qui la concerne, les coordonnées de la personne habilitée à recevoir 
 
 10
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 0.451.431
 
@@ -623,7 +623,7 @@ par le biais du Centre d’échange pour la prévention des risques biotechnolog
 
 12
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 Art. 20
 
@@ -744,7 +744,7 @@ les Parties à économie en transition, y compris par l’intermédiaire des ins
 
 14
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 0.451.431
 
@@ -838,7 +838,7 @@ ans.
 
 16
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 Art. 28
 
@@ -936,7 +936,7 @@ appuyée par un tiers au moins des Parties dans les six mois suivant sa communic
 ou tout observateur auprès desdites organisations qui n’est pas Partie à la Convention, peuvent être représentés en qualité d’observateur aux réunions de la Conférence des Parties siégeant en tant que Réunion des Parties au Protocole. Tout organe
 ou institution, à caractère national ou international, gouvernemental ou non gouvernemental, compétent dans des domaines visés par le présent Protocole et ayant in18
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 0.451.431
 
@@ -1037,7 +1037,7 @@ Aucune réserve ne peut être faite au présent Protocole.
 
 20
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 Art. 39
 
@@ -1142,7 +1142,7 @@ o.
 
 Déclaration selon laquelle les informations ci-dessus sont exactes.
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 0.451.431
 Annexe II
@@ -1240,7 +1240,7 @@ dans certains cas.
 
 24
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 0.451.431
 
@@ -1324,12 +1324,13 @@ h.
 le milieu récepteur: Information sur l’emplacement et les caractéristiques
 géographiques, climatiques et écologiques du milieu récepteur potentiel probable, y compris information pertinente sur la diversité biologique et les centres d’origine qui s’y trouvent.
 
-Champ d’application le 17 octobre 20113
+Champ d’application le 13 mai 20133
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
@@ -1341,6 +1342,7 @@ Arménie
 Autriche
 Azerbaïdjan
 Bahamas
+Bahreïn
 Bangladesh
 Barbade
 Bélarus
@@ -1355,9 +1357,8 @@ Brésil
 Bulgarie
 Burkina Faso
 Burundi
-Cambodge
-Cameroun
 
+20 février
 14 août
 8 février
 5 août
@@ -1369,6 +1370,7 @@ Cameroun
 27 août
 1er avril
 15 janvier
+7 février
 5 février
 6 septembre
 26 août
@@ -1383,8 +1385,6 @@ Cameroun
 13 octobre
 4 août
 2 octobre
-17 septembre
-20 février
 
 3
 
@@ -1392,6 +1392,7 @@ Cameroun
 
 Entrée en vigueur
 
+2013 A
 2003 A
 2005 A
 2004
@@ -1403,6 +1404,7 @@ Entrée en vigueur
 2002
 2005 A
 2004
+2012 A
 2004
 2002 A
 2002 A
@@ -1417,9 +1419,8 @@ Entrée en vigueur
 2000
 2003
 2008 A
-2003 A
-2003
 
+21 mai
 12 novembre
 9 mai
 3 novembre
@@ -1431,6 +1432,7 @@ Entrée en vigueur
 11 septembre
 30 juin
 14 avril
+7 mai
 5 mai
 11 septembre
 11 septembre
@@ -1445,9 +1447,8 @@ Entrée en vigueur
 11 septembre
 2 novembre
 31 décembre
-16 décembre
-11 septembre
 
+2013
 2003
 2005
 2004
@@ -1459,6 +1460,7 @@ Entrée en vigueur
 2003
 2005
 2004
+2012
 2004
 2003
 2003
@@ -1473,15 +1475,13 @@ Entrée en vigueur
 2003
 2003
 2008
-2003
-2003
 
-RO 2004 606 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17 et 2011
-4887.
+RO 2004 606 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17, 2011
+4887, 2013 1485.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 0.451.431
 
@@ -1492,6 +1492,8 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Cambodge
+Cameroun
 Cap-Vert
 Chinea
 Hong Kong
@@ -1535,9 +1537,10 @@ Inde
 Indonésie
 Iran
 Irlande
-Italie
-Japon
 
+17 septembre 2003 A
+20 février
+2003
 1er novembre 2005 A
 8 juin
 2005
@@ -1613,10 +1616,9 @@ Japon
 3 décembre 2004
 20 novembre 2003
 14 novembre 2003
-24 mars
-2004
-21 novembre 2003 A
 
+16 décembre
+11 septembre
 30 janvier
 6 septembre
 9 mai
@@ -1660,9 +1662,9 @@ Japon
 3 mars
 18 février
 12 février
-22 juin
-19 février
 
+2003
+2003
 2006
 2005
 2011
@@ -1706,8 +1708,6 @@ Japon
 2005
 2004
 2004
-2004
-2004
 27
 
 0.451.431
@@ -1719,6 +1719,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Italie
+Jamaïque
+Japon
 Jordanie
 Kazakhstan
 Kenya
@@ -1727,6 +1730,7 @@ Kiribati
 Laos
 Lesotho
 Lettonie
+Liban
 Libéria
 Libye
 Lituanie
@@ -1760,11 +1764,10 @@ Ouganda
 Pakistan
 Palaos
 Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
 
+24 mars
+25 septembre
+21 novembre
 11 novembre
 8 septembre
 24 janvier
@@ -1773,6 +1776,7 @@ Pérou
 3 août
 20 septembre
 13 février
+6 février
 15 février
 14 juin
 7 novembre
@@ -1806,15 +1810,14 @@ Pérou
 2 mars
 13 juin
 1er mai
-14 octobre
-10 mars
-8 janvier
-14 avril
 
 28
 
 Entrée en vigueur
 
+2004
+2012
+2003 A
 2003
 2008 A
 2002
@@ -1823,6 +1826,7 @@ Entrée en vigueur
 2004 A
 2001 A
 2004 A
+2013 A
 2002 A
 2005 A
 2003
@@ -1856,11 +1860,12 @@ Entrée en vigueur
 2009
 2003
 2002
-2005 A
-2004
-2002
-2004
 
+22 juin
+2004
+24 décembre 2012
+19 février
+2004
 9 février
 2004
 7 décembre 2008
@@ -1873,6 +1878,8 @@ Entrée en vigueur
 11 septembre 2003
 13 mai
 2004
+7 mai
+2013
 11 septembre 2003
 12 septembre 2005
 5 février
@@ -1919,23 +1926,20 @@ Entrée en vigueur
 2009
 11 septembre 2003
 11 septembre 2003
-12 janvier
-2006
-8 juin
-2004
-11 septembre 2003
-13 juillet
-2004
 
 0.451.431
 
-Prévention des risques biotechnologiques - Prot.
+Prévention des risques biotechnologiques. Prot.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
 Philippines
 Pologne
 Portugal
@@ -1976,11 +1980,12 @@ Turkménistan
 Turquie
 Ukraine
 Union européenne*
-Venezuela
-Vietnam
-Yémen
-Zambie
+Uruguay
 
+14 octobre
+10 mars
+8 janvier
+14 avril
 5 octobre
 10 décembre
 30 septembre
@@ -2021,13 +2026,14 @@ Zambie
 24 octobre
 6 décembre
 27 août
-13 mai
-21 janvier
-1er décembre
-27 avril
+2 novembre
 
 Entrée en vigueur
 
+2005 A
+2004
+2002
+2004
 2006
 2003
 2004
@@ -2068,11 +2074,12 @@ Entrée en vigueur
 2003
 2002 A
 2002
-2002
-2004 A
-2005 A
-2004 A
+2011
 
+12 janvier
+8 juin
+11 septembre
+13 juillet
 3 janvier
 9 mars
 29 décembre
@@ -2113,11 +2120,12 @@ Entrée en vigueur
 24 janvier
 11 septembre
 11 septembre
-11 septembre
-20 avril
-1er mars
-25 juillet
+31 janvier
 
+2006
+2004
+2003
+2004
 2007
 2004
 2004
@@ -2158,11 +2166,7 @@ Entrée en vigueur
 2004
 2003
 2003
-2003
-2004
-2006
-2004
-
+2012
 29
 
 0.451.431
@@ -2174,26 +2178,46 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Venezuela
+Vietnam
+Yémen
+Zambie
 Zimbabwe
 
+13 mai
+21 janvier
+1er décembre
+27 avril
 25 février
 
 Entrée en vigueur
 
+2002
+2004 A
+2005 A
+2004 A
 2005
 
+11 septembre
+20 avril
+1er mars
+25 juillet
 26 mai
 
+2003
+2004
+2006
+2004
 2005
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 a La Chine déclare le 8 juin 2005 que le Protocole ne s’applique pas aux Régions
 administratives spéciales de Hong Kong et Macao.
-b Exclusion territoriale à l’égard des îles Féroés et Groenland
+b Exclusion territoriale à l’égard des îles Féroés et Groenland.
 c Le Protocole ne s’applique pas aux Tokélaou.
 
 30
