@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2012-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20120619/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20120619-de-pdf-a.pdf"
+version: "2013-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20130514/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20130514-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 19. Juni 2012)
+(Stand am 14. Mai 2013)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -338,7 +338,7 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 19. Juni 20129
+Geltungsbereich am 14. Mai 20139
 Vertragsstaaten
 
 Ratifikation
@@ -520,9 +520,9 @@ Monaco
 
 8
 
-AS 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681 und 2012 3811.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681, 2012 3811 und 2013
+2095. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.518.523
 
@@ -535,6 +535,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nauru
 Nicaragua
 Niederlandea
 Aruba
@@ -544,6 +545,7 @@ Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Norwegen
 Österreich
+Panama
 Paraguay
 Philippinen
 Polen
@@ -554,11 +556,13 @@ Spanien
 Singapur
 Slowakei
 Slowenien
+Südsudan
 Timor-Leste
 Tschechische Republik
 Uganda
 Ukraine
 Ungarn
+Uruguay
 Vereinigte Staaten
 Vereinigtes Königreich
 Akrotiri und Dhekelia
@@ -571,14 +575,11 @@ Indischen Ozean
 Falklandinseln
 Guernsey
 Insel Man
+Jersey
 Kaimaninseln
 Montserrat
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
 
+4. Dezember 2012
 2. April
 2009
 13. Dezember 2006
@@ -586,6 +587,7 @@ Cunha)
 13. Dezember 2006
 13. Dezember 2006
 
+4. Juni
 2. Oktober
 13. Juni
 13. Juni
@@ -597,6 +599,8 @@ Cunha)
 2006
 3. Juni
 2009
+30. April
+2012
 13. Oktober
 2008
 22. August
@@ -616,6 +620,8 @@ Cunha)
 2007
 10. März
 2008
+25. Januar
+2013 B
 29. Juli
 2011
 23. Mai
@@ -625,6 +631,8 @@ Cunha)
 19. Januar
 2010
 15. November 2006
+19. Oktober
+2012
 8. März
 2007
 
@@ -633,6 +641,8 @@ Cunha)
 14. Januar
 2007
 3. Dezember 2009
+30. Oktober
+2012
 13. April
 2009
 22. Februar
@@ -650,6 +660,8 @@ Cunha)
 2009
 30. November 2007
 10. September 2008
+25. Januar
+2013
 29. Januar
 2012
 23. November 2007
@@ -658,6 +670,8 @@ Cunha)
 2010
 15. Mai
 2007
+19. April
+2013
 8. September 2007
 
 15. Juni
@@ -682,6 +696,7 @@ Cunha)
 15. Juni
 15. Juni
 15. Juni
+7. Januar
 15. Juni
 15. Juni
 
@@ -689,6 +704,7 @@ Cunha)
 2011
 2011
 2011
+2013
 2011
 2011
 
@@ -696,21 +712,12 @@ Cunha)
 15. Dezember 2011
 15. Dezember 2011
 15. Dezember 2011
+7. Juli
+2013
 15. Dezember 2011
 15. Dezember 2011
 
-15. Juni
-
-2011
-
-15. Dezember 2011
-
-15. Juni
-
-2011
-
-15. Dezember 2011
-
+2013
 2009
 2007
 2007
@@ -723,6 +730,11 @@ Cunha)
 
 Vertragsstaaten
 
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
 Südgeorgien und Südliche
 Sandwichinseln
 Turks- und Caicosinseln
@@ -741,6 +753,18 @@ Beitritt (B)
 Inkrafttreten
 
 15. Juni
+
+2011
+
+15. Dezember 2011
+
+15. Juni
+
+2011
+
+15. Dezember 2011
+
+15. Juni
 2011
 15. Juni
 2011
@@ -754,5 +778,5 @@ Inkrafttreten
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können
 auf der Internetseite des Depositars www.eda.admin.ch/depositar eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
