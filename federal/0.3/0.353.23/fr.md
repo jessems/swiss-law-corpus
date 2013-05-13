@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convention internationale du 13 avril 2005 pour la répression des actes de terrorisme nucléaire"
 lang: "fr"
-version: "2011-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20111012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20111012-fr-pdf-a.pdf"
+version: "2013-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20130514/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20130514-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20082
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entrée en vigueur pour la Suisse le 14 novembre 2008
 
-(Etat le 12 octobre 2011)
+(Etat le 14 mai 2013)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -701,18 +701,20 @@ Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-Champ d’application le 12 octobre 20114
+Champ d’application le 14 mai 20134
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Algérie*
 Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite*
 Arménie**
+Australie
 Autriche
 Azerbaïdjan*
 Bahreïn*
@@ -727,6 +729,8 @@ Macao
 Chypre
 Comores
 Congo (Kinshasa)
+Costa Rica*
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemarka
@@ -741,18 +745,16 @@ Guinée-Bissau
 Hongrie
 Iles Salomon
 Inde*
-Japon
-Kazakhstan
-Kenya
-Kirghizistan
-Kiribati
+Iraq
 
+25 mars
 9 mai
 3 mars
 8 février
 1er décembre
 7 décembre
 22 septembre
+16 mars
 14 septembre
 28 janvier
 4 mai
@@ -767,6 +769,8 @@ Kiribati
 28 janvier
 12 mars
 23 septembre
+21 février
+12 mars
 30 mai
 17 juin
 20 mars
@@ -781,22 +785,20 @@ Kiribati
 12 avril
 24 septembre
 1er décembre
-3 août
-31 juillet
-13 avril
-2 octobre
-26 septembre
+13 mai
 
 4
 
 Entrée en vigueur
 
+2013
 2007
 2011 A
 2008
 2009 A
 2007
 2010
+2012
 2006
 2009
 2010 A
@@ -811,6 +813,8 @@ Entrée en vigueur
 2008
 2007 A
 2010 A
+2013
+2012 A
 2007
 2009 A
 2007
@@ -825,18 +829,16 @@ Entrée en vigueur
 2007
 2009 A
 2006
-2007
-2008
-2006
-2007
-2008
+2013 A
 
+24 avril
 7 juillet
 2 avril
 9 mars
 31 décembre
 6 janvier
 22 octobre
+15 avril
 7 juillet
 27 février
 3 juin
@@ -851,6 +853,8 @@ Entrée en vigueur
 27 février
 7 juillet
 23 octobre
+23 mars
+11 avril
 7 juillet
 17 juillet
 7 juillet
@@ -865,18 +869,16 @@ Entrée en vigueur
 7 juillet
 24 octobre
 7 juillet
-2 septembre
-30 août
-7 juillet
-1er novembre
-26 octobre
+12 juin
 
+2013
 2007
 2011
 2008
 2009
 2008
 2010
+2012
 2007
 2009
 2010
@@ -891,6 +893,8 @@ Entrée en vigueur
 2008
 2007
 2010
+2013
+2012
 2007
 2009
 2007
@@ -905,13 +909,9 @@ Entrée en vigueur
 2007
 2009
 2007
-2007
-2008
-2007
-2007
-2008
+2013
 
-RO 2009 507, 2009 5667, 2010 3525 et 2011 4613.
+RO 2009 507, 2009 5667, 2010 3525, 2011 4613, 2013 1483.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -926,6 +926,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Japon
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
 Lesotho
 Lettonie
 Liban
@@ -936,6 +941,7 @@ Luxembourg
 Macédoine
 Malawi
 Mali
+Malte*
 Maroc*
 Mauritanie
 Mexique
@@ -944,6 +950,7 @@ Mongolie
 Nauru
 Nicaragua
 Niger
+Nigéria
 Ouzbékistan*
 Panama
 Paraguay
@@ -957,6 +964,7 @@ Roumanie
 Royaume-Uni
 Russie*
 Saint-Vincent-et-les Grenadines*
+Sainte-Lucie*
 Serbie
 Slovaquie
 Slovénie
@@ -964,6 +972,11 @@ Sri Lanka
 Suisse
 Tunisie
 
+3 août
+31 juillet
+13 avril
+2 octobre
+26 septembre
 22 septembre
 25 juillet
 13 novembre
@@ -974,6 +987,7 @@ Tunisie
 19 mars
 7 octobre
 5 novembre
+26 septembre
 31 mars
 28 avril
 27 juin
@@ -982,6 +996,7 @@ Tunisie
 24 août
 25 février
 2 juillet
+25 septembre
 29 avril
 21 juin
 29 janvier
@@ -995,6 +1010,7 @@ Tunisie
 24 septembre
 29 janvier
 8 juillet
+12 novembre
 26 septembre
 23 mars
 17 décembre
@@ -1006,6 +1022,11 @@ Tunisie
 
 Entrée en vigueur
 
+2007
+2008
+2006
+2007
+2008
 2010
 2006
 2006
@@ -1016,6 +1037,7 @@ Entrée en vigueur
 2007
 2009 A
 2009 A
+2012
 2010
 2008 A
 2006
@@ -1024,6 +1046,7 @@ Entrée en vigueur
 2010 A
 2009
 2008 A
+2012 A
 2008 A
 2007
 2009
@@ -1037,6 +1060,7 @@ Entrée en vigueur
 2009
 2007
 2010 A
+2012 A
 2006
 2006
 2009
@@ -1044,6 +1068,11 @@ Entrée en vigueur
 2008
 2010 A
 
+2 septembre
+30 août
+7 juillet
+1er novembre
+26 octobre
 22 octobre
 7 juillet
 7 juillet
@@ -1054,6 +1083,7 @@ Entrée en vigueur
 7 juillet
 6 novembre
 5 décembre
+26 octobre
 30 avril
 28 mai
 7 juillet
@@ -1062,6 +1092,7 @@ Entrée en vigueur
 23 septembre
 27 mars
 1er août
+25 octobre
 29 mai
 21 juillet
 28 février
@@ -1075,6 +1106,7 @@ Entrée en vigueur
 24 octobre
 7 juillet
 7 août
+12 décembre
 7 juillet
 7 juillet
 16 janvier
@@ -1082,6 +1114,11 @@ Entrée en vigueur
 14 novembre
 28 octobre
 
+2007
+2008
+2007
+2007
+2008
 2010
 2007
 2007
@@ -1092,6 +1129,7 @@ Entrée en vigueur
 2007
 2009
 2009
+2012
 2010
 2008
 2007
@@ -1100,6 +1138,7 @@ Entrée en vigueur
 2010
 2009
 2008
+2012
 2008
 2007
 2009
@@ -1113,6 +1152,7 @@ Entrée en vigueur
 2009
 2007
 2010
+2012
 2007
 2007
 2010
@@ -1132,13 +1172,16 @@ Adhésion (A)
 Entrée en vigueur
 
 Turkménistan
+Turquie*
 Ukraine
 
 28 mars
 2008 A
+24 septembre 2012
 25 septembre 2007
 
 27 avril
+24 octobre
 25 octobre
 
 *
@@ -1148,6 +1191,7 @@ a
 b
 
 2008
+2012
 2007
 
 Réserves et déclarations
@@ -1158,10 +1202,10 @@ compétents chargés de communiquer et de recevoir les informations visées dans
 Les * du champ d’application ci-dessus ne comprennent pas non plus les déclarations de
 tous les Etats parties (voir art. 9, par. 3) concernant la compétence que chaque Etat partie
 a établie en vertu de sa législation nationale conformément à l’art. 9, par. 2.
-Les réserves, déclarations et objections, à l'exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
-site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 La Convention ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
 

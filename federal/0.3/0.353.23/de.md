@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen"
 lang: "de"
-version: "2011-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20111012/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20111012-de-pdf-a.pdf"
+version: "2013-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20130514/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20130514-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20083
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 14. November 2008
 
-(Stand am 12. Oktober 2011)
+(Stand am 14. Mai 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta4 der Vereinten Nationen5 betreffend
@@ -740,7 +740,7 @@ A, D: hier und im ganzen Artikel «Verwahrer».
 
 Auslieferung
 
-Geltungsbereich am 12. Oktober 201121
+Geltungsbereich am 14. Mai 201321
 Vertragsstaaten
 
 Ratifikation
@@ -748,10 +748,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Afghanistan
 Algerien*
 Antigua und Barbuda
 Armenien**
 Aserbaidschan*
+Australien
 Bahrain*
 Bangladesch*
 Belarus
@@ -761,6 +763,8 @@ Burundi
 Chile
 China*
 Macau
+Costa Rica*
+Côte d’Ivoire
 Dänemarka
 Deutschland
 Dominikanische Republik
@@ -771,6 +775,7 @@ Gabun
 Georgien*
 Guinea-Bissau
 Indien*
+Irak
 Japan
 Kasachstan
 Kenia
@@ -780,13 +785,19 @@ Komoren
 Kongo (Kinshasa)
 Kroatien
 Kuba*
+Lesotho
+Lettland
 
+25. März
+2013
 3. März
 2011 B
 1. Dezember 2009 B
 22. September 2010
 28. Januar
 2009
+16. März
+2012
 4. Mai
 2010 B
 7. Juni
@@ -799,6 +810,10 @@ Kuba*
 27. September 2010
 8. November 2010
 8. November 2010
+21. Februar
+2013
+12. März
+2012 B
 20. März
 2007
 8. Februar
@@ -816,6 +831,8 @@ Kuba*
 6. August
 2008 B
 1. Dezember 2006
+13. Mai
+2013 B
 3. August
 2007
 31. Juli
@@ -831,13 +848,20 @@ Kuba*
 2007
 17. Juni
 2009 B
+22. September 2010
+25. Juli
+2006
 
+24. April
+2013
 2. April
 2011
 31. Dezember 2009
 22. Oktober 2010
 27. Februar
 2009
+15. April
+2012
 3. Juni
 2010
 7. Juli
@@ -850,6 +874,10 @@ Kuba*
 27. Oktober 2010
 8. Dezember 2010
 8. Dezember 2010
+23. März
+2013
+11. April
+2012
 7. Juli
 2007
 9. März
@@ -868,6 +896,8 @@ Kuba*
 5. September 2008
 7. Juli
 2007
+12. Juni
+2013
 2. September 2007
 30. August
 2008
@@ -882,14 +912,17 @@ Kuba*
 2007
 17. Juli
 2009
+22. Oktober 2010
+7. Juli
+2007
 
 21
 
 16
 
-AS 2009 508, 2009 5667, 2010 3525 und 2011 4613.
+AS 2009 508, 2009 5667, 2010 3525, 2011 4613 und 2013 1483.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
@@ -902,8 +935,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Lesotho
-Lettland
 Libanon
 Libyen
 Liechtenstein
@@ -911,6 +942,7 @@ Litauen
 Luxemburg
 Malawi
 Mali
+Malta*
 Marokko*
 Mauretanien
 Mazedonien
@@ -921,6 +953,7 @@ Nauru
 Nicaragua
 Niederlandeb
 Niger
+Nigeria
 Österreich
 Panama
 Paraguay
@@ -936,18 +969,17 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Lucia*
 St. Vincent und die Grenadinen*
 Südafrika
 Tschechische Republik
 Tunesien
 Turkmenistan
+Türkei*
 Ukraine
 Ungarn
 Usbekistan*
 
-22. September 2010
-25. Juli
-2006
 13. November 2006
 22. Dezember 2008
 25. September 2009
@@ -956,6 +988,7 @@ Usbekistan*
 2. Oktober 2008
 7. Oktober 2009 B
 5. November 2009 B
+26. September 2012
 31. März
 2010
 28. April
@@ -975,6 +1008,7 @@ Usbekistan*
 2010
 2. Juli
 2008 B
+25. September 2012 B
 14. September 2006
 21. Juni
 2007
@@ -998,6 +1032,7 @@ Usbekistan*
 22. Februar
 2007
 27. September 2007
+12. November 2012 B
 8. Juli
 2010 B
 9. Mai
@@ -1007,15 +1042,13 @@ Usbekistan*
 28. September 2010 B
 28. März
 2008 B
+24. September 2012
 25. September 2007
 12. April
 2007
 29. April
 2008 B
 
-22. Oktober 2010
-7. Juli
-2007
 7. Juli
 2007
 21. Januar
@@ -1026,6 +1059,8 @@ Usbekistan*
 1. November 2008
 6. November 2009
 5. Dezember 2009
+26. Oktober
+2012
 30. April
 2010
 28. Mai
@@ -1045,6 +1080,8 @@ Usbekistan*
 2010
 1. August
 2008
+25. Oktober
+2012
 7. Juli
 2007
 21. Juli
@@ -1072,6 +1109,7 @@ Usbekistan*
 7. Juli
 2007
 27. Oktober 2007
+12. Dezember 2012
 7. August
 2010
 7. Juli
@@ -1081,6 +1119,8 @@ Usbekistan*
 28. Oktober 2010
 27. April
 2008
+24. Oktober
+2012
 25. Oktober 2007
 7. Juli
 2007
