@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocollo aggiuntivo dell' 8 dicembre 2005 alle Convenzioni di Ginevra del 12 agosto 1949 relativo all'adozione di un segno distintivo addizionale (Protocollo III)"
 lang: "it"
-version: "2012-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20120619/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20120619-it-pdf-a.pdf"
+version: "2013-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20130514/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20130514-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Strumento di ratifica depositato dalla Svizzera il 14 luglio 2006
 Entrato in vigore per la Svizzera il 14 gennaio 2007
 
-(Stato 19 giugno 2012)
+(Stato 14 maggio 2013)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -335,7 +335,7 @@ Incorporazione secondo l’art. 3
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 19 giugno 20129
+Campo d’applicazione il 14 maggio 20139
 Stati partecipanti
 
 Ratifica
@@ -378,6 +378,7 @@ Kazakistan
 Lettonia
 Liechtenstein
 Lituania
+Macedonia
 
 6 febbraio
 16 marzo
@@ -416,6 +417,7 @@ Lituania
 2 aprile
 24 agosto
 28 novembre
+14 ottobre
 
 9
 
@@ -460,6 +462,7 @@ Entrata in vigore
 2007
 2006
 2007
+2008
 
 6 agosto
 16 settembre
@@ -498,48 +501,51 @@ Entrata in vigore
 2 ottobre
 24 febbraio
 28 maggio
+14 aprile
 
-RU 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681 e 2012 3811.
+2008
+2011
+2012
+2010
+2009
+2007
+2011
+2010
+2007
+2008
+2007
+2010
+2008
+2012
+2008
+2007
+2007
+2009
+2008
+2008
+2009
+2007
+2009
+2010
+2007
+2009
+2010
+2008
+2010
+2007
+2007
+2008
+2009
+2009
+2007
+2007
+2008
+2009
+
+RU 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681, 2012 3811 e 2013
+2095.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
-
-2008
-2011
-2012
-2010
-2009
-2007
-2011
-2010
-2007
-2008
-2007
-2010
-2008
-2012
-2008
-2007
-2007
-2009
-2008
-2008
-2009
-2007
-2009
-2010
-2007
-2009
-2010
-2008
-2010
-2007
-2007
-2008
-2009
-2009
-2007
-2007
-2008
 
 0.518.523
 
@@ -550,22 +556,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Macedonia
-14 ottobre
 Messico
 7 luglio
 Moldova*
 19 agosto
 Monaco
 12 marzo
+Nauru
+4 dicembre
 Nicaragua
 2 aprile
 Norvegia
 13 giugno
-Polonia
-26 ottobre
 Paesi Bassia
 13 dicembre
+Polonia
+26 ottobre
 Aruba
 13 dicembre
 Curaçao
@@ -575,6 +581,8 @@ Sant’Eustachio e Saba)
 13 dicembre
 Sint Maarten
 13 dicembre
+Panama
+30 aprile
 Paraguay
 13 ottobre
 Regno Unito
@@ -594,6 +602,8 @@ Sandwich Australi, Isole
 15 giugno
 Guernesey
 15 giugno
+Jersey
+7 gennaio
 Man, Isola di
 15 giugno
 Montserrat
@@ -625,48 +635,49 @@ Spagna
 10 dicembre
 Stati Uniti
 8 marzo
+Sudan del Sud
+25 gennaio
 Svizzera
 14 luglio
-Timor Est
-29 luglio
 
 Entrata in vigore
 
 2008
 2008
-2008
 2007
+2012
 2009
 2006
-2009
 2006
+2009
 2006
 2006
 
-14 aprile
 7 gennaio
 19 febbraio
 12 settembre
+4 giugno
 2 ottobre
 14 gennaio
-26 aprile
 13 giugno
+26 aprile
 13 giugno
 13 giugno
 
 2009
 2009
+2007
+2013
 2009
 2007
-2009
 2007
 2010
 2007
 2007
-2007
 
 2006
 2006
+2012
 2008
 2006
 2011
@@ -677,6 +688,7 @@ Entrata in vigore
 
 13 giugno
 13 giugno
+30 ottobre
 13 aprile
 13 giugno
 15 dicembre
@@ -687,6 +699,7 @@ Entrata in vigore
 
 2007
 2007
+2012
 2009
 2007
 2011
@@ -697,16 +710,19 @@ Entrata in vigore
 
 2011
 2011
+2013
 2011
 2011
 
 15 dicembre
 15 dicembre
+7 luglio
 15 dicembre
 15 dicembre
 
 2011
 2011
+2013
 2011
 2011
 
@@ -735,8 +751,8 @@ Entrata in vigore
 2008
 2010
 2007
+2013 A
 2006
-2011
 
 15 dicembre
 15 dicembre
@@ -748,8 +764,8 @@ Entrata in vigore
 10 settembre
 10 giugno
 8 settembre
+25 gennaio
 14 gennaio
-29 gennaio
 
 2011
 2011
@@ -761,9 +777,8 @@ Entrata in vigore
 2008
 2011
 2007
+2013
 2007
-2012
-
 9
 
 0.518.523
@@ -775,13 +790,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Timor Est
 Ucraina
 Uganda
 Ungheria
+Uruguay
 
+29 luglio
 19 gennaio
 21 maggio
 15 novembre
+19 ottobre
 
 *
 
@@ -791,17 +810,23 @@ a
 
 Entrata in vigore
 
+2011
 2010
 2008 A
 2006
+2012
 
+29 gennaio
 19 luglio
 21 novembre
 15 maggio
+19 aprile
 
+2012
 2010
 2008
 2007
+2013
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo può essere consultato

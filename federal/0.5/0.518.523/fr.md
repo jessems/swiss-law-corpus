@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2012-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20120619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20120619-fr-pdf-a.pdf"
+version: "2013-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20130514/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20130514-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 19 juin 2012)
+(Etat le 14 mai 2013)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -338,10 +338,11 @@ Incorporation selon l’art. 3
 
 Protection des victimes de la guerre
 
-Champ d’application le 19 juin 20128
+Champ d’application le 14 mai 20138
 Etats parties
 
 Ratification
+Adhésions (A)
 
 Albanie
 Allemagne
@@ -381,8 +382,6 @@ Lettonie
 Liechtenstein
 Lituanie
 Macédoine
-Mexique
-Moldova*
 
 6 février
 17 juin
@@ -422,8 +421,6 @@ Moldova*
 24 août
 28 novembre
 14 octobre
-7 juillet
-19 août
 
 8
 
@@ -469,8 +466,6 @@ Entrée en vigueur
 2006
 2007
 2008
-2008
-2008
 
 6 août
 17 décembre
@@ -510,8 +505,6 @@ Entrée en vigueur
 24 février
 28 mai
 14 avril
-7 janvier
-19 février
 
 2008
 2009
@@ -551,10 +544,9 @@ Entrée en vigueur
 2007
 2008
 2009
-2009
-2009
 
-RO 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681 et 2012 3811.
+RO 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681, 2012 3811,
+2013 2095.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -565,15 +557,24 @@ Adoption d'un signe distinctif additionnel. Prot. III
 Etats parties
 
 Ratification
+Adhésions (A)
 
+Mexique
+7 juillet
+Moldova*
+19 août
 Monaco
 12 mars
+Nauru
+4 décembre
 Nicaragua
 2 avril
 Norvège
 13 juin
 Ouganda
 21 mai
+Panama
+30 avril
 Paraguay
 13 octobre
 Pays-Bas a
@@ -621,6 +622,8 @@ Iles Turques et Caïques
 15 juin
 Iles Vierges britanniques
 15 juin
+Jersey
+7 janvier
 Montserrat
 15 juin
 Sainte-Hélène et dépendances
@@ -642,28 +645,40 @@ Slovaquie
 
 Entrée en vigueur
 
+2008
+2008
 2007
+2012
 2009
 2006
 2008 A
+2012
 2008
 2006
 2006
 2006
 
+7 janvier
+19 février
 12 septembre
+4 juin
 2 octobre
 14 janvier
 21 novembre
+30 octobre
 13 avril
 13 juin
 13 juin
 13 juin
 
+2009
+2009
 2007
+2013
 2009
 2007
 2008
+2012
 2009
 2007
 2007
@@ -723,16 +738,19 @@ Entrée en vigueur
 2011
 2011
 2011
+2013
 2011
 
 15 décembre
 15 décembre
 15 décembre
+7 juillet
 15 décembre
 
 2011
 2011
 2011
+2013
 2011
 
 2011
@@ -761,7 +779,6 @@ Entrée en vigueur
 2011
 2009
 2007
-
 9
 
 0.518.523
@@ -771,16 +788,21 @@ Protection des victimes de la guerre
 Etats parties
 
 Ratification
+Adhésions (A)
 
 Slovénie
+Soudan du Sud
 Suisse
 Timor-Leste
 Ukraine
+Uruguay
 
 10 mars
+25 janvier
 14 juillet
 29 juillet
 19 janvier
+19 octobre
 
 *
 
@@ -791,22 +813,28 @@ a
 Entrée en vigueur
 
 2008
+2013 A
 2006
 2011
 2010
+2012
 
 10 septembre
+25 janvier
 14 janvier
 29 janvier
 19 juillet
+19 avril
 
 2008
+2013
 2007
 2012
 2010
+2013
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes pourront être consultés
+Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés
 à l’adresse du site web du dépositaire www.dfae.admin.ch/depositaire ou obtenus auprès
 de la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
