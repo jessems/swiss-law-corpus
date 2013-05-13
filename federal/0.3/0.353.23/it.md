@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convenzione internazionale del 13 aprile 2005 per la repressione degli atti di terrorismo nucleare"
 lang: "it"
-version: "2011-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20111012/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20111012-it-pdf-a.pdf"
+version: "2013-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20130514/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20130514-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20083
 Strumenti di ratificazione depositati dalla Svizzera il 15 ottobre 2008
 Entrata in vigore per la Svizzera il 14 novembre 2008
 
-(Stato 12 ottobre 2011)
+(Stato 14 maggio 2013)
 
 Gli Stati Parte alla presente Convenzione,
 avendo presenti gli obiettivi e i principi dello Statuto delle Nazioni Unite4 relativi al
@@ -669,16 +669,18 @@ la sede dell’Organizzazione delle Nazioni Unite a New York, il 14 settembre 20
 
 Repressione degli atti di terrorismo nucleare. Conv. internazionale
 
-Campo d'applicazione il 12 ottobre 20115
+Campo d’applicazione il 14 maggio 20135
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Algeria*
 Antigua e Barbuda
 Arabia Saudita*
 Armenia**
+Australia
 Austria
 Azerbaigian*
 Bahrein*
@@ -694,6 +696,8 @@ Macao
 Cipro
 Comore
 Congo (Kinshasa)
+Costa d’Avorio
+Costa Rica*
 Croazia
 Cuba*
 Danimarcaa
@@ -708,15 +712,15 @@ Germania
 Giappone
 Guinea-Bissau
 India*
+Iraq
 Kazakstan
-Kenya
-Kirghizistan
-Kiribati
 
+25 marzo
 3 marzo
 1° dicembre
 7 dicembre
 22 settembre
+16 marzo
 14 settembre
 28 gennaio
 4 maggio
@@ -732,6 +736,8 @@ Kiribati
 28 gennaio
 12 marzo
 23 settembre
+12 marzo
+21 febbraio
 30 maggio
 17 giugno
 20 marzo
@@ -746,19 +752,19 @@ Kiribati
 3 agosto
 6 agosto
 1° dicembre
+13 maggio
 31 luglio
-13 aprile
-2 ottobre
-26 settembre
 
 5
 
 Entrata in vigore
 
+2013
 2011 A
 2009 A
 2007
 2010
+2012
 2006
 2009
 2010 A
@@ -774,6 +780,8 @@ Entrata in vigore
 2008
 2007 A
 2010 A
+2012 A
+2013
 2007
 2009 A
 2007
@@ -788,11 +796,11 @@ Entrata in vigore
 2007
 2008 A
 2006
-2008
-2006
-2007
+2013 A
 2008
 
+24 aprile
+2013
 2 aprile
 2011
 31 dicembre 2009
@@ -800,6 +808,8 @@ Entrata in vigore
 2008
 22 ottobre
 2010
+15 aprile
+2012
 7 luglio
 2007
 27 febbraio
@@ -827,6 +837,10 @@ Entrata in vigore
 2007
 23 ottobre
 2010
+11 aprile
+2012
+23 marzo
+2013
 7 luglio
 2007
 17 luglio
@@ -853,17 +867,14 @@ Entrata in vigore
 5 settembre 2008
 7 luglio
 2007
+12 giugno
+2013
 30 agosto
 2008
-7 luglio
-2007
-1° novembre 2007
-26 ottobre
-2008
 
-RU 2009 507 5667, 2010 3525 e 2011 4613.
+RU 2009 493 5667, 2010 3525, 2011 4613 e 2013 1483.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 15
 
@@ -876,6 +887,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kenya
+Kirghizistan
+Kiribati
 Lesotho
 Lettonia
 Libano
@@ -886,6 +900,7 @@ Lussemburgo
 Macedonia
 Malawi
 Mali
+Malta*
 Marocco*
 Mauritania
 Messico
@@ -894,6 +909,7 @@ Mongolia
 Nauru
 Nicaragua
 Niger
+Nigeria
 Paesi Bassib
 Panama
 Paraguay
@@ -905,6 +921,7 @@ Romania
 Russia*
 Saint Vincent e Grenadine*
 Salomone, Isole
+Santa Lucia*
 Serbia
 Slovacchia
 Slovenia
@@ -913,9 +930,12 @@ Sri Lanka
 Sudafrica
 Svizzera
 Tunisia
+Turchia*
 Turkmenistan
-Ukraina
 
+13 aprile
+2 ottobre
+26 settembre
 22 settembre
 25 luglio
 13 novembre
@@ -926,6 +946,7 @@ Ukraina
 19 marzo
 7 ottobre
 5 novembre
+26 settembre
 31 marzo
 28 aprile
 27 giugno
@@ -934,6 +955,7 @@ Ukraina
 24 agosto
 25 febbraio
 2 luglio
+25 settembre
 30 giugno
 21 giugno
 29 gennaio
@@ -945,6 +967,7 @@ Ukraina
 29 gennaio
 8 luglio
 24 settembre
+12 novembre
 26 settembre
 23 marzo
 17 dicembre
@@ -953,13 +976,16 @@ Ukraina
 9 maggio
 15 ottobre
 28 settembre
+24 settembre
 28 marzo
-25 settembre
 
 16
 
 Entrata in vigore
 
+2006
+2007
+2008
 2010
 2006
 2006
@@ -970,6 +996,7 @@ Entrata in vigore
 2007
 2009 A
 2009 A
+2012
 2010
 2008 A
 2006
@@ -978,6 +1005,7 @@ Entrata in vigore
 2010 A
 2009
 2008 A
+2012 A
 2010
 2007
 2009
@@ -989,6 +1017,7 @@ Entrata in vigore
 2007
 2010 A
 2009 A
+2012 A
 2006
 2006
 2009
@@ -997,9 +1026,14 @@ Entrata in vigore
 2007
 2008
 2010 A
+2012
 2008 A
-2007
 
+7 luglio
+2007
+1° novembre 2007
+26 ottobre
+2008
 22 ottobre
 2010
 7 luglio
@@ -1017,6 +1051,8 @@ Entrata in vigore
 2007
 6 novembre 2009
 5 dicembre 2009
+26 ottobre
+2012
 30 aprile
 2010
 28 maggio
@@ -1032,6 +1068,8 @@ Entrata in vigore
 2009
 1° agosto
 2008
+25 ottobre
+2012
 30 luglio
 2010
 21 luglio
@@ -1054,6 +1092,7 @@ Entrata in vigore
 2010
 24 ottobre
 2009
+12 dicembre 2012
 7 luglio
 2007
 7 luglio
@@ -1069,10 +1108,10 @@ Entrata in vigore
 14 novembre 2008
 28 ottobre
 2010
+24 ottobre
+2012
 27 aprile
 2008
-25 ottobre
-2007
 
 0.353.23
 
@@ -1083,9 +1122,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Ukraina
 Ungheria
 Uzbekistan*
 
+25 settembre
 12 aprile
 29 aprile
 
@@ -1098,26 +1139,29 @@ b
 Entrata in vigore
 
 2007
+2007
 2008 A
 
+25 ottobre
 7 luglio
 29 maggio
 
+2007
 2007
 2008
 
 Riserve e dichiarazioni.
 Obiezioni.
-Gli * del campo d’applicazione non comprendono le dichiarazioni di tutti gli Stati parte
+(Gli * del campo di applicazione non comprendono le dichiarazioni di tutti gli Stati parte
 (v. art. 7 par. 4) concernenti il nome dei loro organi e i centri di collegamento competenti
 incaricati di comunicare e ricevere le informazioni di cui all’articolo 7.
-Gli * del campo d’applicazione non comprendono nemmeno le dichiarazioni di tutti gli
+Gli * del campo di applicazione non comprendono nemmeno le dichiarazioni di tutti gli
 Stati parte (v. art. 9 par. 3) concernenti la competenza che ogni Stato parte ha stabilito
-sulla base della sua legislazione nazionale, conformemente all’articolo 9 paragrafo 2.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo,
-in francese e inglese, può essere consultato sul sito Internet delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+sulla base della sua legislazione nazionale, conformemente all’articolo 9 paragrafo 2).
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 La Conv. non si applica alle Isole Färöer e alla Groenlandia.
 Per il Regno in Europa.
 
