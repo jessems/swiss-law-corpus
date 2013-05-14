@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Verordnung vom 12. April 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20130101-de-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20130515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20130515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 142.513
 
 (ZEMIS-Verordnung)
-vom 12. April 2006 (Stand am 1. Januar 2013)
+vom 12. April 2006 (Stand am 15. Mai 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 20. Juni 20031 über das Informationssystem
@@ -1394,8 +1394,9 @@ Nationales Zentralbüro INTERPOL, Abteilung Einsatzzentrale
 Sektion RIPOL Personenfahndung, Sektion RIPOL Sachfahndung/
 ungeklärte Straftaten und Sektion Polizeisysteme I
 
-Fassung gemäss Ziff. II der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011
-(AS 2011 5197, 2012 1675).
+Fassung gemäss Ziff. II der V vom 16. Nov. 2011 (AS 2011 5197, 2012 1675).
+Bereinigt gemäss Anhang Ziff. 2 der V vom 16. April 2013, in Kraft seit 15. Mail 2013
+(AS 2013 1259).
 
 ZEMIS-Verordnung
 
@@ -6480,18 +6481,6 @@ ZEMIS-Verordnung
 IV
 
 A
-B
-B
-B
-B
-B
-A
-B
-B
-B
-A
-
-A
 A
 A
 A
@@ -6512,18 +6501,6 @@ A
 B
 B
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
 B
 B
 B
@@ -6534,7 +6511,6 @@ B
 B
 B
 
-A
 A
 A
 A
@@ -6564,11 +6540,7 @@ B
 B
 B
 B
-B
 
-I
-
-A
 A
 A
 A
@@ -6600,54 +6572,58 @@ A
 A
 A
 
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
 SOZ
+
+A
 
 EFK
 
+A
+
 BÜG
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
 
 A
 
@@ -6656,6 +6632,8 @@ IV
 A
 
 A
+A
+
 A
 
 KOM
@@ -6670,34 +6648,40 @@ AV*
 
 ZAS
 
+A
+B
+B
+B
+B
+B
+A
+B
+B
+A
+B
+
+I
+
 BVGer I
+
+A
+B
+B
+B
+B
+B
+A
+B
+B
+A
+B
 
 NDB
 
-A
-B
-B
-B
-B
-B
-A
-B
-B
-A
 B
 
 ZstB
 
-A
-B
-B
-B
-B
-B
-A
-B
-B
-A
 B
 
 KAPO
@@ -6718,60 +6702,58 @@ ESTV
 
 II
 
-A
-
 Fedpol
 
 KSt
 
 I
 
-B
+B A
 Negativentscheid für selbstständige
 Erwerbstätigkeit gemäss VEP
 (SR 142.203)
+Lohn
+B B
 i. Betriebsdaten
 Betriebsnummer ZEMIS
-A
+A A
 Firmenname
-B
+B B
 Adressen
-B
+B B
 Agglomeration
-B
+B B
 Erwerbsgruppe
-B
+B B
 Arbeitsgemeinde
-B
-Letzte Mutation (Benutzer/in / Datum) A
+B B
+Letzte Mutation (Benutzer/in / Datum) A A
 Staat (Code)
-B
+B B
 Unternehmenssammelnummer
-B
+B B
 Höchstzahl Tänzer/innen pro Betrieb
-B
+B B
 Entsendebetrieb
-B
+B A
 j. Bürgerrechtsdaten allgemein
 Dossiernummer und -kategorie
-B
+B A
 Geschäftsart und -nummer
-B
+B A
 Muttersprache
-B
+B A
 Geburtsdatum Ehepartner/in
-B
-Geburtsdatum eingetragene/r Partner/in B
+B A
+Geburtsdatum eingetragene/r Partner/in B A
 Geburtsort
-B
+B A
 Gestorben am
-B
+B A
 Namen und Vornamen der Eltern
-B
+B A
 Schweiz. Staatsangehörigkeit
-B
-Ehepartner/in Schweizer/in
-B
+B A
 
 BFM-Partner
 
@@ -6847,9 +6829,7 @@ A
 A
 A
 A
-A
 
-A
 A
 A
 A
@@ -6874,11 +6854,13 @@ IV
 
 V
 
+Ehepartner/in Schweizer/in
+B A B A B A
 Eingetragene/r Partner/in Schweizer/in B A B A B A
 Elternteil Schweizer/in
 B A B A B A
-Art und Dauer der AufenthaltsbewilliB A B A B A
-gung
+B A B A B A
+Art und Dauer der Aufenthaltsbewilligung
 Heimatort
 B A B A B A
 Einreise- und Ausreisedatum
@@ -6913,15 +6895,15 @@ B
 B
 B
 Einbürgerungsverfahrens
-B
-B
-B
 Geburtsdatum der Person, deren
+B
+B
+B
 Bürgerrecht nichtig erklärt werden soll
+B
+B
+B
 Geburtsdatum Ehepartner/in oder
-B
-B
-B
 eingetragene/r Partner/in
 Datum der Eheschliessung
 B
@@ -6943,7 +6925,9 @@ A
 A
 A
 A
+A
 
+A
 A
 A
 A
