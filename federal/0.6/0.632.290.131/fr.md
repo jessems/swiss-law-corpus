@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2013-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20130416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20130416-fr-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20130515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20130515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 16 avril 2013)
+(Etat le 15 mai 2013)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -33,7 +33,7 @@ suisse et la Communauté économique européenne ainsi que ses Etats membres a �
 signé à Genève le 30 juin 19672,
 considérant qu’il importe pour le bon fonctionnement de cet Accord de prendre des
 dispositions complémentaires,
-considérant l’Ordonnance du Conseil fédéral suisse du 23 décembre 1971 3 réglant
+considérant l’Ordonnance du Conseil fédéral suisse du 23 décembre 19713 réglant
 l’utilisation du nom «Suisse» pour les montres,
 considérant l’étroite coopération industrielle dans le domaine horloger entre la
 Suisse et la Communauté économique européenne,
@@ -97,16 +97,14 @@ Chambre Suisse de l’Horlogerie par les organisations horlogères communautaire
 c.
 
 Dans le cas où les exigences du contrôle technique légal en Suisse ne seraient pas satisfaisantes, la Chambre Suisse de l’Horlogerie peut demander la
-radiation des calibres d’ébauches concernés figurant sur la liste et notifie
-cette demande à la partie intéressée. En cas de désaccord, la partie intéressée
+radiation des calibres d’ébauches concernés figurant sur la liste et notifie cette demande à la partie intéressée. En cas de désaccord, la partie intéressée
 peut recourir à la procédure prévue au par. 3 du présent article dans un délai
 de deux mois.
 
 d.
 
 Toute demande portant sur la modification de la liste selon les let. a, b et c
-ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre
-Suisse de l’Horlogerie.
+ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre Suisse de l’Horlogerie.
 
 RS 232.119
 
@@ -153,7 +151,7 @@ RS 0.632.290.13
 Tarifs douaniers
 
 Le présent Accord entre en vigueur le 1er janvier 1973 à condition que les instruments de ratification des Parties Contractantes aient été échangés avant cette date.
-Au cas où l’échange des instruments de ratification a lieu entre le 1 er janvier et le
+Au cas où l’échange des instruments de ratification a lieu entre le 1er janvier et le
 30 novembre 1973, l’Accord entre en vigueur le premier jour du deuxième mois
 suivant cet échange.
 Fait à Bruxelles le 20 juillet 1972 en double exemplaire.
@@ -265,8 +263,8 @@ Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 
 vigueur le 11 oct. 2005 (RO 2005 4701), le 30 août 2007 (RO 2007 4123), le 15 janv.
 2008 (RO 2008 93), le 25 nov. 2008 (RO 2008 5397 6259), le 4 août 2009 (RO 2009
 3881), le 27 oct. 2009 (RO 2009 5289), le 3 nov. 2009 (RO 2009 5381), le 2 mars 2010
-(RO 2010 791), le 3 août 2010 (RO 2010 3431) le 21 février 2012 (RO 2012 821) et le
-16 avril 2013 (RO 2013 1081).
+(RO 2010 791), le 3 août 2010 (RO 2010 3431) le 21 février 2012 (RO 2012 821), le
+16 avril 2013 (RO 2013 1081) et le 15 mai 2013 (RO 2013 1327).
 
 5
 
@@ -908,6 +906,10 @@ bi-rotor breveté, Trotteuse centrale: indication phases de lune.
 
 11 ½'"
 
+9500-2290
+
+11 ½'"
+
 Tarifs douaniers
 
 Quartz, 3 aiguilles indépendantes, Moteur pas à pas bi-rotor
@@ -922,6 +924,9 @@ Fonction chrono ¼ seconde.
 Quartz, 3 aiguilles indépendantes, Moteur pas à pas bi-rotor
 breveté, Trotteuse centrale, quatre pas par seconde: Effet hologe de
 gare CFF
+Quartz, 3 aiguilles indépendantes, Moteur pas à pas bi-rotor
+breveté, anadigit, trotteuse centrale, quatre pas par seconde,
+fonction chrono mode «sautant» (1 pas par seconde).
 
 Société Parrenin
 51/2–63/4 HP 6553
@@ -983,6 +988,8 @@ Hanhart GmbH
 19 135
 19 137
 
+10
+
 Compteur simple capacité, 15/30 min., Echap. à goupilles
 Compteur simple capacité, 15/30 min., Echap. à goupilles
 Compteur simple capacité, 15/30 min., Echap. ancre
@@ -999,21 +1006,15 @@ Compteur d’addition capacité, 30/60 min., Echap. ancre
 Compteur avec rattrapante capacité, 15/30 min., Echap. ancre
 Compteur avec rattrapante capacité, 15/30 min., Echap. ancre
 
+Produits horlogers. Ac. complémentaire avec la CEE
+
+0.632.290.131
+
 PUW
 33/4×6 PUW 211
 51/2×8 PUW 111
 51/2 PUW 500
 51/2 PUW 510
-
-10
-
-Quartz analog., ohne Sekunde, Höhe 1,90 mm
-Quartz analog., ohne Sekunde, Höhe 1,20 mm
-Quartz analog., Mittelsekunde, Höhe 2,50 mm
-Quartz analog., ohne Sekunde, Höhe 2,50 mm
-
-Produits horlogers. Ac. complémentaire avec la CEE
-
 63/4×8 PUW 900
 63/4×8 PUW 910
 63/4×8 PUW 300
@@ -1036,8 +1037,10 @@ Produits horlogers. Ac. complémentaire avec la CEE
 111/2 PUW 258
 111/2 PUW 259
 
-0.632.290.131
-
+Quartz analog., ohne Sekunde, Höhe 1,90 mm
+Quartz analog., ohne Sekunde, Höhe 1,20 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Höhe 2,50 mm
 Quartz analog., ohne Sekunde, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Höhe 2,75 mm
@@ -1097,10 +1100,6 @@ TT 7529–111/2
 TT 7539–111/2
 TT 7549–111/2
 TT 7591–111/2
-TT 7599–111/2
-TT 7334–13
-TT 7331–13
-TT 73310–13
 
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre, date, deuxième fuseau par
@@ -1116,20 +1115,21 @@ lune, date
 Quartz analogique, seconde au centre, jour, date, phase de lune
 Quartz analogique, seconde au centre, jour, date, mois, phase de lune
 Quartz analogique, seconde au centre, date, marée
+
+11
+
+0.632.290.131
+
+Tarifs douaniers
+
+TT 7599–111/2
+
 Quartz analogique, seconde au centre, marée, coefficient des marées,
 phase de lune, date
 Quartz analogique, seconde au centre, deuxième fuseau et
 convertisseur
 Quartz analogique, seconde au centre, grande date à 12h
 Quartz analogique, petite seconde, grande date à 12h
-
-11
-
-0.632.290.131
-TT 7335–13
-
-Tarifs douaniers
-
 Quartz analogique, seconde au centre, jour, date, grand semainier
 à 12h
 Quartz analogique, petite seconde, jour, date, grand semainier à 12h
@@ -1138,6 +1138,10 @@ automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
 
+TT 7334–13
+TT 7331–13
+TT 73310–13
+TT 7335–13
 TT 73350–13
 TT 731–131/4
 TT 741–131/4
@@ -1227,30 +1231,22 @@ FW98RML
 
 16 1/2
 
+12
+
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde à 6 h, indicateur de réserve
+de marche à 11 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde à 6h, indicateur de réserve
+de marche à 11 h, phase de lune sous la seconde à 6 h
+
+Produits horlogers. Ac. complémentaire avec la CEE
+
 FW97SQ
 
 16 1/2
 
 FW98AUTO 16 1/2
-
-12
-
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
-heure/minute centrale, petite seconde à 6 h, indicateur de réserve
-de marche à 11 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
-heure/minute centrale, petite seconde à 6h, indicateur de réserve
-de marche à 11 h, phase de lune sous la seconde à 6 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm,
-heure/minute centrale, découpe squelette intégrale du mouvement
-Mouvement mécanique automatique à masse centrale 17 rubis,
-37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde
-à6h
-
-Produits horlogers. Ac. complémentaire avec la CEE
-
 FW98 RETRO 16 1/2
-FW98 REGUL 16 1/2
+FW98 REGUL16 1/2
 FW98WT
 
 16 1/2
@@ -1264,6 +1260,10 @@ FW98S&24H 16 1/2
 
 0.632.290.131
 
+Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm, heure/minute centrale, découpe squelette intégrale du mouvement
+Mouvement mécanique automatique à masse centrale 17 rubis,
+37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde
+à6h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.80 mm,
 heure centrale, minute rétrograde à 12 h, petite seconde à 6 h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
