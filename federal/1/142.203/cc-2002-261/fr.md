@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20130501-fr-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20130515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20130515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ ainsi qu’entre les Etats membres de l’Association européenne
 de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 1er mai 2013)
+du 22 mai 2002 (Etat le 15 mai 2013)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)2,
@@ -303,10 +303,9 @@ année civile ou de services fournis par un prestataire indépendant pendant 90 
 ouvrables au plus par année civile, la procédure de déclaration d’arrivée (obligation
 d’annonce, procédure, éléments, délais) au sens de l’art. 6 de la loi du 8 octobre
 1999 sur les travailleurs détachés37 et de l’art. 6 de l’ordonnance du 21 mai 2003 sur
-les travailleurs détachés en Suisse38 s’applique par analogie. En cas de prise
-d’emploi sur le territoire suisse ne dépassant pas trois mois par année civile,
-l’annonce doit toutefois s’effectuer au plus tard la veille du jour marquant le début
-de l’activité.39
+les travailleurs détachés en Suisse38 s’applique par analogie. Le salaire ne doit pas
+être annoncé. En cas de prise d’emploi sur le territoire suisse ne dépassant pas trois
+mois par année civile, l’annonce doit s’effectuer au plus tard la veille du jour marquant le début de l’activité.39
 1ter L’art. 6, al. 4, de la loi du 8 octobre 1999 sur les travailleurs détachés s’applique
 
 par analogie à la transmission de l’annonce à la commission tripartite cantonale ainsi
@@ -315,7 +314,6 @@ de travail déclarée de force obligatoire (art. 9, al. 1bis, 1re phrase, OLCP).
 2 L’art. 5 de l’ordonnance SYMIC du 12 avril 200641 régit l’annonce des données
 
 personnelles par les cantons et les communes.42
-
 31
 32
 33
@@ -325,6 +323,7 @@ personnelles par les cantons et les communes.42
 37
 38
 39
+
 40
 41
 42
@@ -341,8 +340,9 @@ Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1e
 (RO 2009 1825).
 RS 823.20
 RS 823.201
-Introduit par le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1825).
+Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur selon le
+ch. 1 de l’annexe à l’O du 16 avril 2013, en vigueur depuis le 15 mai 2013
+(RO 2013 1259).
 Introduit par le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1825).
 RS 142.513
