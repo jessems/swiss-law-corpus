@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173975/fr"
+version: "2013-05-15"
+source: "https://www.lexfind.ch/tolv/173976/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -123,9 +123,7 @@ Art. 24(2) Présentation du budget
 5 Le budget des groupements intercommunaux est présenté pour information conjointement au budget communal. (4)
 Art. 25(2) Transmission au département
 Après avoir été approuvés par le conseil municipal, les tableaux demandés par le département sont transmis avec le budget.
-Art. 26(2) Approbation par le Conseil d’Etat
-1 Le budget est ensuite soumis au Conseil d’Etat pour approbation.
-2 Un exemplaire du budget, approuvé par le Conseil d’Etat, est remis à la commune pour être conservé dans ses archives.
+Art. 26(17)
 Art. 27(2) Crédit budgétaire
 Définition
 
@@ -169,9 +167,9 @@ Définition
 circonstances et l’importance du crédit, une information peut être faite au conseil municipal ou à la commission concernée.
 2 Dans ce cas, une demande de crédit complémentaire est présentée au moment du bouclement du crédit d’engagement.
 Art. 34(2) Amortissement
-
 1 Tout crédit d’engagement pour des dépenses d’investissement doit prévoir la durée et la période d’amortissement, conformément à l’article 1, alinéa 2, et à l’article 4 de la loi sur la
 gestion administrative et financière de l’Etat de Genève du 7 octobre 1993.(8)
+
 2 La durée d’amortissement des actifs est fixée en fonction de leur dépréciation effective ou selon leur durée d’utilisation. (8)
 3 Un crédit d’engagement en cours doit être amorti selon la méthode linéaire sur la base du crédit net voté, pour autant que les annuités ne dépassent pas le montant total engagé à la
 fin de l’exercice concerné.(8)
@@ -190,7 +188,8 @@ f) 8 ans, soit 12,5% par an pour le mobilier, ainsi que pour les infrastructures
 g) 5 ans, soit 20% par an pour les machines, le matériel et les véhicules;
 h) 5 ans, soit 20% par an pour les subventions d’investissements à des entités privées;
 i) 4 ans, soit 25% par an pour les équipements informatiques ou bureautiques;
-j) de 1 à 5 ans pour les cas exceptionnels concernant des crédits d’études non suivis de réalisation. (8)
+j) de 1 à 5 ans pour les cas exceptionnels concernant des crédits d’études non suivis de réalisation; (8)
+k) les subventions d'investissement versées à des entités publiques doivent être amorties par analogie selon les durées d'amortissement prévues aux lettres a à j. (17)
 7 Les autres amortissements sur les avoirs au bilan doivent également répondre aux prescriptions suivantes :
 a) les prêts et participations permanentes du patrimoine administratif ne sont amortissables que si la solvabilité des débiteurs ou le rendement l’exigent;
 b) des amortissements complémentaires restent possibles, à condition qu’ils figurent au budget de fonctionnement et soient expressément mentionnés dans la délibération du
@@ -255,8 +254,8 @@ Art. 45(2) Compte de fonctionnement
 Contenu
 
 Le compte de fonctionnement comprend :
-
 a) les charges et revenus d’un exercice;
+
 b) l’amortissement économique des investissements;
 c) les attributions et les prélèvements aux financements spéciaux;
 d) les imputations internes;
@@ -280,9 +279,7 @@ Art. 49(2) Passif du bilan
 Le passif est constitué par les fonds de tiers, les engagements envers les financements spéciaux et éventuellement par la fortune nette.
 Art. 50(2) Transmission au département
 Après avoir été approuvés par le conseil municipal, le rapport financier et les tableaux demandés par le département lui sont transmis avec le compte administratif et le bilan.
-Art. 51(2) Approbation par le Conseil d’Etat
-1 Le compte administratif est ensuite soumis au Conseil d’Etat pour approbation.
-2 Un exemplaire du compte administratif communal, approuvé par le Conseil d’Etat, est remis à la commune pour être conservé dans ses archives.
+Art. 51(17)
 
 Section 6(2) Plan financier
 Art. 52(2) Présentation
@@ -335,9 +332,9 @@ Art. 58(2) Transmission au département
 Le conseil administratif ou le maire transmet au département le rapport de l’organe de contrôle fiduciaire.
 Art. 59(2) Remarques de l’organe de contrôle fiduciaire
 1 Si, lors de ses vérifications, l’organe de contrôle fiduciaire constate des irrégularités, il invite le conseil administratif ou le maire à régulariser la situation dans un délai approprié.
-
 2 Si ce délai n’est pas observé, l’organe de contrôle fiduciaire doit en informer le département.
 Art. 60(2) Opérations délictueuses
+
 Si l’organe de contrôle fiduciaire découvre des opérations délictueuses, au sens du droit pénal, il l’annonce immédiatement et simultanément au conseil administratif ou au maire et au
 département.
 Art. 61(2) Contrôle par le département
@@ -412,6 +409,7 @@ vigueur
 21.12.2011
 11.01.2012
 03.09.2012
+08.05.2013
 
 03.12.2001
 06.03.2003
@@ -421,6 +419,7 @@ vigueur
 29.12.2011
 18.01.2012
 03.09.2012
+15.05.2013
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -444,3 +443,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 14. n.t. : 30/4
 15. n. : 1/3
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+17. n. : 34/6k; a. : 26, 51
