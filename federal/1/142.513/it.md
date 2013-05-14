@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordinanza del 12 aprile 2006 concernente il sistema d'informazione centrale sulla migrazione (Ordinanza SIMIC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20130101-it-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20130515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20130515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla migrazione
 142.513
 
 (Ordinanza SIMIC)
-del 12 aprile 2006 (Stato 1° gennaio 2013)
+del 12 aprile 2006 (Stato 15 maggio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 20 giugno 20031 sul sistema d’informazione per il settore
@@ -1392,7 +1392,6 @@ fedpol:
 MIGRA:
 OCF:
 RSE:
-SCAR:
 111
 
 Amministrazione federale delle contribuzioni
@@ -1420,16 +1419,17 @@ Autorità cantonali, regionali e comunali in materia di stranieri,
 autorità in materia di stranieri del Principato del Liechtenstein
 Organi federali e cantonali di controllo alla frontiera
 Rappresentanze e missioni svizzere all’estero
-Servizi di coordinamento asilo e rifugiati
 
-Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5197, 2012 1675).
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011 (RU 2011 5197, 2012 1675).
+Aggiornato dal n. 2 dell’all. all’O del 16 apr. 2013, in vigore dal 15 mag. 2013
+(RU 2013 1259).
 112 RS 823.20
 
 20
 
 Ordinanza SIMIC
 
+SCAR:
 SIC:
 TAF:
 – I:
@@ -1446,6 +1446,7 @@ UFM:
 
 142.513
 
+Servizi di coordinamento asilo e rifugiati
 Servizio delle attività informative della Confederazione del Dipartimento federale della difesa, della protezione della popolazione e dello
 sport (DDPS)
 Terza corte del Tribunale amministrativo federale
@@ -6218,22 +6219,6 @@ Cittadinanza. Domicilio. Dimora
 
 34
 
-A
-B
-B
-B
-B
-B
-A
-B
-B
-B
-
-B
-
-A
-
-B
 B
 B
 B
@@ -6253,6 +6238,86 @@ A
 A
 A
 A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+AFD
+
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+AFC
+
+B
+
+A
+A
+
+AFCt
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -6264,119 +6329,90 @@ A
 A
 A
 A
-B
 
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
 
 IV
 
 A
-B
-B
-B
-B
-B
-A
-B
-B
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-II
-
-III
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
 A
 A
 
 SCAR
 
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
 CDF
+
+A
+B
+B
+B
+B
+B
+A
+B
+B
+A
+
+A
+B
+B
+B
+B
+B
+A
+B
+B
+
+A
 
 Cit
 
 A
-
+B
+B
+B
+B
+B
 A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
+B
+B
 A
 
 A
@@ -6388,112 +6424,85 @@ A
 A
 A
 A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-IV
-
-A
-
-A
-A
+B
 
 COM
 
+A
+B
+B
+B
+B
+B
+A
+B
+B
+B
+
 UFG
+
+A
+B
+B
+B
+B
+B
+A
+B
+B
+B
 
 TAF II
 
+B
+
+III
+
 DFAE*
 
+B
+
+II
+
 RSE*
+
+B
+
+I
 
 UCC
 
 B
 
-I
+V
+
+Fedpol
 
 TAF I
 
 B
 
+IV
+
 SIC
 
-A
-B
-B
-B
-B
-B
-A
-B
-B
-A
-
-ASC
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-A
-
-CP
-
-B
-
-OCF*
-
-B
-
-V
-
-AFD
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
 B
 
 III
 
-AFC
+ASC
 
 II
 
 A
 
-Fedpol
-
-AFCt
+CP
 
 I
 
 B
+
+OCF*
 
 Partner UFM
 
@@ -6501,6 +6510,7 @@ UCL
 
 Decisione negativa concernente
 l’attività lucrativa indipendente secondo OLCP (RS 142.203)
+Stipendio
 i. Dati delle aziende
 N. dell’azienda SIMIC
 Nome della ditta
@@ -6524,7 +6534,6 @@ Luogo di nascita
 Deceduto il
 Cognomi e nomi dei genitori
 Cittadinanza svizzera
-Coniuge svizzero
 
 UFM*
 
@@ -6598,9 +6607,7 @@ A
 A
 A
 A
-A
 
-A
 A
 A
 A
@@ -6617,6 +6624,7 @@ Ordinanza SIMIC
 
 I
 
+Coniuge svizzero
 Il partner registrato è svizzero
 Genitore svizzero
 Tipo e durata del permesso
@@ -6643,7 +6651,6 @@ Data di nascita della persona la cui
 naturalizzazione va annullata
 Data di nascita del coniuge o del
 partner registrato
-Data del matrimonio
 
 35
 
@@ -6666,19 +6673,12 @@ IV
 B A B A B A
 B A B A B A
 B A B A B A
+B A B A B A
 
 A
 A
 A
-
 A
-A
-A
-
-B
-B
-B
-B
 
 A
 A
@@ -6705,6 +6705,11 @@ A
 A
 A
 
+B
+B
+B
+B
+
 A
 A
 A
@@ -6715,39 +6720,6 @@ A
 A
 A
 
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
 A
 A
 A
@@ -6773,18 +6745,16 @@ A
 A
 A
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
-A
-A
 A
 A
 A
@@ -6794,10 +6764,44 @@ A
 A
 
 B
-
+B
+B
+B
+B
+B
+B
+B
 B
 
-B
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 B
 
@@ -6882,6 +6886,7 @@ B
 B
 B
 B
+B
 
 B
 B
@@ -7073,11 +7078,13 @@ B
 B
 B
 B
+B
 
 AFD
 
 II
 
+B
 B
 B
 B
@@ -7092,6 +7099,7 @@ AFC
 
 I
 
+Data del matrimonio
 Cognome e nome del coniuge svizzero
 Data audizione diretta coniuge
 Data audizione cantonale coniuge

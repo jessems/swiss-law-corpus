@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordonnance du 12 avril 2006 sur le système d'information central sur la migration (Ordonnance SYMIC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20130101-fr-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20130515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20130515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le système d’information central sur la migration
 (Ordonnance SYMIC)
-du 12 avril 2006 (Etat le 1er janvier 2013)
+du 12 avril 2006 (Etat le 15 mai 2013)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2003 sur le système d’information commun
@@ -1473,7 +1473,8 @@ police
 Autorités cantonales fiscales
 
 Nouvelle teneur selon le ch. II de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5197, 2012 1675).
+(RO 2011 5197, 2012 1675). Mise à jour selon le ch. 2 de l’annexe à l’O du 16 avril 2013,
+en vigueur depuis le 15 mai 2013 (RO 2013 1259).
 112 RS 823.20
 
 20
@@ -6037,6 +6038,14 @@ B
 
 B
 
+B
+
+B
+
+B
+
+B
+
 A
 B
 B
@@ -6161,119 +6170,12 @@ A
 A
 
 A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
 A
 A
 A
 
 A
 
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
 A
 
 CdH
@@ -6400,6 +6302,7 @@ Décision négative concernant
 l’activité lucrative indépendante
 conformément
 à l’OLCP (RS 142.203)
+Salaire
 i. Données sur l’entreprise
 Numéro SYMIC
 Nom de la firme
@@ -6419,6 +6322,118 @@ ODM*
 MIGRA*
 
 Champs de données SYMIC
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
 
 142.513
 
