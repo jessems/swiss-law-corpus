@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20130501-it-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20130515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20130515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ e i suoi Stati membri nonché gli Stati membri dell’Associazione europea
 di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 1° maggio 2013)
+del 22 maggio 2002 (Stato 15 maggio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20052 sugli stranieri (LStr);
@@ -294,18 +294,16 @@ dagli articoli 9, 10, 12, 13, 15 e 16 OASA36.37
 superi tre mesi per anno civile oppure in caso di prestazioni di servizi per il conto di
 un fornitore indipendente della durata massima di 90 giorni per anno civile, è applicabile per analogia la procedura di notificazione (obbligo di notificazione, procedura, elementi, termini) di cui all’articolo 6 della legge dell’8 ottobre 199938 sui
 lavoratori distaccati in Svizzera e all’articolo 6 dell’ordinanza del 21 maggio 200339
-sui lavoratori distaccati in Svizzera. In caso di assunzione d’impiego sul territorio
-svizzero per una durata che non superi tre mesi per anno civile, la notificazione
-avviene tuttavia al più tardi la vigilia del giorno in cui ha inizio l’attività.40
+sui lavoratori distaccati in Svizzera. Non occorre notificare lo stipendio. In caso di
+assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi
+per anno civile, la notificazione avviene al più tardi la vigilia del giorno in cui ha
+inizio l’attività.40
 1ter L’articolo 6 capoverso 4 della legge dell’8 ottobre 1999 sui lavoratori distaccati
 in Svizzera è applicabile per analogia alla trasmissione della notificazione alla Commissione tripartita cantonale nonché, se del caso, alla Commissione paritetica istituita da contratti collettivi di obbligatorietà generale (art. 9 cpv. 1bis primo periodo
 OLCP).41
 2 Per le notificazioni dei Cantoni e dei Comuni si applica l’articolo 5 dell’ordinanza
 
 SIMIC del 12 aprile 200642.43
-3 I frontalieri sono tenuti a notificare il cambiamento di posto di lavoro all’autorità
-
-competente nel luogo di lavoro.
 32
 33
 34
@@ -331,7 +329,8 @@ Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 200
 (RU 2009 1825).
 RS 823.20
 RS 823.201
-Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta il n. 1
+dell’all. all’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
 Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
 RS 142.513
 Nuovo testo giusta il n. 2 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
@@ -343,6 +342,9 @@ d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 
 
 Cittadinanza. Domicilio. Dimora
 
+3 I frontalieri sono tenuti a notificare il cambiamento di posto di lavoro all’autorità
+
+competente nel luogo di lavoro.
 4 I frontalieri che durante la settimana dimorano in Svizzera sono tenuti a notificarsi
 
 presso l’autorità competente nel luogo di dimora. Il capoverso 1 si applica per analogia.
@@ -381,9 +383,6 @@ Deroghe ai contingenti massimi
 
 all’articolo 3 capoverso 2 e per i cittadini di Bulgaria e Romania, le deroghe previste
 dalla LStr e dall’OASA50 si applicano per analogia.51
-2 I permessi di dimora UE/AELS rilasciati a cittadini degli Stati membri dell’UE
-
-menzionati all’articolo 3 capoverso 2 e a cittadini di Bulgaria e Romania in virtù
 
 44
 
@@ -418,6 +417,9 @@ Introduzione della libera circolazione delle persone
 
 142.203
 
+2 I permessi di dimora UE/AELS rilasciati a cittadini degli Stati membri dell’UE
+
+menzionati all’articolo 3 capoverso 2 e a cittadini di Bulgaria e Romania in virtù
 dell’articolo 27 paragrafo 3 lettera a dell’Allegato I dell’Accordo sulla libera circolazione delle persone sono eccettuati dai contingenti massimi.52
 3 I contingenti massimi non si applicano ai cittadini degli Stati membri dell’UE
 menzionati all’articolo 3 capoverso 2, e ai cittadini di Bulgaria e Romania, che
@@ -442,14 +444,6 @@ prestazione di servizi tra la Svizzera e l'UE58 o l’AELS non necessitano di un
 anno civile. Se il servizio supera i 90 giorni lavorativi, è rilasciato un permesso di
 soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS per la
 durata del servizio.
-Art. 1459
-
-Prestazioni di servizi fino a 90 giorni lavorativi
-
-1 In
-
-assenza di un accordo sulla prestazione di servizi, i cittadini dell'UE e
-dell’AELS e i prestatori di servizi giusta l’articolo 2 capoverso 3 non necessitano di
 
 52
 53
@@ -458,7 +452,6 @@ dell’AELS e i prestatori di servizi giusta l’articolo 2 capoverso 3 non nece
 56
 57
 58
-59
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
 (RU 2012 2391).
@@ -474,16 +467,22 @@ Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° giu. 200
 (RU 2004 1569).
 Stati membri al momento della firma dell’Acc. del 21 giu. 1999 sulla libera circolazione
 delle persone.
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006
-(RU 2006 923).
 
 7
 
 142.203
+Art. 1459
 
 Cittadinanza. Domicilio. Dimora
 
+Prestazioni di servizi fino a 90 giorni lavorativi
+
+1 In
+
+assenza di un accordo sulla prestazione di servizi, i cittadini dell'UE e
+dell’AELS e i prestatori di servizi giusta l’articolo 2 capoverso 3 non necessitano di
 un permesso di soggiorno di breve durata UE/AELS per la prestazione transfrontaliera di servizi fino a 90 giorni lavorativi per anno civile.
+
 2 I cittadini di Bulgaria e Romania nonché i lavoratori inviati in Svizzera per una
 
 prestazione transfrontaliera di servizi da una società la cui sede statutaria, amministrazione centrale o sede principale si trova nel territorio della Bulgaria o della
@@ -515,20 +514,18 @@ Mezzi finanziari
 1 I mezzi finanziari di cui dispongono un cittadino dell'UE o dell’AELS e i suoi
 
 familiari sono considerati sufficienti se superiori alle prestazioni d’assistenza concesse a un richiedente svizzero e se del caso ai suoi familiari, tenuto conto della loro
-situazione personale conformemente alle direttive CSIAS sull’impostazione e sul
-calcolo dell’aiuto sociale65.
-2 I mezzi finanziari a disposizione di un cittadino dell'UE o dell’AELS avente diritto
 
-a una rendita o dei suoi familiari sono considerati sufficienti se superano l’importo
+59
 60
 61
 62
 63
 64
-65
 
 8
 
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006
+(RU 2006 923).
 Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
 (RU 2011 1371).
 Nuovo testo del per. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
@@ -538,13 +535,16 @@ Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 201
 RS 142.201
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5533).
-Queste direttive possono essere ordinate presso la Conferenza svizzera delle istituzioni
-dell’azione sociale (CSIAS), Mühlenplatz 3, 3000 Berna 13.
 
 Introduzione della libera circolazione delle persone
 
 142.203
 
+situazione personale conformemente alle direttive CSIAS sull’impostazione e sul
+calcolo dell’aiuto sociale65.
+2 I mezzi finanziari a disposizione di un cittadino dell'UE o dell’AELS avente diritto
+
+a una rendita o dei suoi familiari sono considerati sufficienti se superano l’importo
 che autorizzerebbe un richiedente svizzero e se del caso i suoi familiari a percepire
 le prestazioni complementari giusta la legge federale del 19 marzo 196566 sulle
 prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
@@ -588,11 +588,11 @@ Art. 20
 Rilascio di un permesso per motivi gravi
 
 Se non sono adempite le condizioni per l’ammissione in vista di un soggiorno senza
-attività lucrativa giusta l’Accordo sulla libera circolazione delle persone o la Convenzione AELS, possono essere rilasciati permessi di dimora UE/AELS se motivi
-gravi lo giustificano.
-
+attività lucrativa giusta l’Accordo sulla libera circolazione delle persone o la Con65
 66
 
+Queste direttive possono essere ordinate presso la Conferenza svizzera delle istituzioni
+dell’azione sociale (CSIAS), Mühlenplatz 3, 3000 Berna 13.
 [RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837
 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35]. Vedi ora la LF del
@@ -603,6 +603,9 @@ all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35]. Vedi or
 142.203
 
 Cittadinanza. Domicilio. Dimora
+
+venzione AELS, possono essere rilasciati permessi di dimora UE/AELS se motivi
+gravi lo giustificano.
 
 Sezione 7: Assunzione di un’attività lucrativa da parte di famigliari67
 Art. 2168

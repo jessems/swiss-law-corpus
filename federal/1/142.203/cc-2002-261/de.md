@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20130501-de-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20130515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20130515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Union1 und deren Mitgliedstaaten sowie unter den
 Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 1. Mai 2013)
+vom 22. Mai 2002 (Stand am 15. Mai 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20052 über die Ausländerinnen
@@ -277,20 +277,20 @@ EFTA-Übereinkommen)34
 die Artikel 9, 10, 12, 13, 15 und 16 VZAE35.36
 1bis Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines
 
-Kalenderjahrs oder bei einer Dienstleistungserbringung durch eine selbstständige
+Kalenderjahres oder bei einer Dienstleistungserbringung durch eine selbstständige
 Dienstleistungserbringerin oder einen selbstständigen Dienstleistungserbringer bis
-zu 90 Arbeitstagen im Kalenderjahr gilt sinngemäss das Anmeldeverfahren (Meldepflicht, Verfahren, Angaben, Fristen) nach Artikel 6 des Bundesgesetzes vom
-8. Oktober 199937 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 200338 über die in die
-Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. Bei einem Stellenantritt
-in der Schweiz bis zu drei Monaten innerhalb eines Kalenderjahrs muss die Anmeldung jedoch spätestens am Tag vor Beginn der Tätigkeit erfolgen.39
+zu 90 Arbeitstagen innerhalb eines Kalenderjahres gilt sinngemäss das Anmeldeverfahren (Meldepflicht, Verfahren, Angaben, Fristen) nach Artikel 6 des Bundesgesetzes vom 8. Oktober 199937 über die in die Schweiz entsandten Arbeitnehmerinnen
+und Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 200338 über die
+in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. Der Lohn muss
+nicht gemeldet werden. Bei einem Stellenantritt in der Schweiz bis zu drei Monaten
+innerhalb eines Kalenderjahres muss die Anmeldung spätestens am Tag vor Beginn
+der Tätigkeit erfolgen.39
 1ter Artikel 6 Absatz 4 des Bundesgesetzes vom 8. Oktober 1999 über die in die
 
 Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer gilt für die Weiterleitung
 der Meldung an die kantonale tripartite Kommission sowie gegebenenfalls an die
 durch den allgemein verbindlich erklärten Gesamtarbeitsvertrag eingesetzte paritätische Kommission (Art. 9 Abs. 1bis erster Satz VEP) sinngemäss.40
-2 Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Ver-
 
-ordnung vom 12. April 200641.42
 31
 32
 33
@@ -300,9 +300,8 @@ ordnung vom 12. April 200641.42
 37
 38
 39
+
 40
-41
-42
 
 Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 2391).
@@ -316,13 +315,11 @@ Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1825).
 SR 823.20
 SR 823.201
+Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss
+Anhang Ziff. 1 der V vom vom 16. April 2013, in Kraft seit 15. Mai 2013
+(AS 2013 1259).
 Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1825).
-Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
-(AS 2009 1825).
-SR 142.513
-Fassung gemäss Anhang 3 Ziff. 2 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
 
 5
 
@@ -330,6 +327,9 @@ Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+2 Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Ver-
+
+ordnung vom 12. April 200641.42
 3 Grenzgängerinnen und Grenzgänger haben einen Stellenwechsel bei der am Ar-
 
 beitsort zuständigen Behörde zu melden.
@@ -358,27 +358,20 @@ Art. 1147
 Höchstzahlen
 
 Das Bundesamt für Migration (BFM) teilt die in Anwendung des Freizügigkeitsabkommens festgesetzten Höchstzahlen für die Staatsangehörigen der EU-Mitgliedstaaten nach Artikel 3 Absatz 2 sowie von Bulgarien und Rumänien auf.
-Art. 12
 
-Ausnahmen von den Höchstzahlen
-(Art. 10 Abs. 3b, 4a und 4c sowie Art. 13 Freizügigkeitsabkommen)48
-
-1 Bei den Höchstzahlen für Staatsangehörige der EU-Mitgliedstaaten nach Artikel 3
-
-Absatz 2 sowie von Bulgarien und Rumänien gelten die im AuG und in der VZAE49
-vorgesehenen Ausnahmen sinngemäss.50
-
+41
+42
 43
 44
 45
 46
 47
-48
-49
-50
 
 6
 
+SR 142.513
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
 Fassung gemäss Ziff. I der V vom 24. April 2013 (Aufrechterhaltung Kontingente
 B-Bewilligungen EU-8), in Kraft seit 1. Mai 2013 (AS 2013 1247).
 Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Juni 2007 (AS 2007 2231).
@@ -388,16 +381,20 @@ Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 2391).
 Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 2391).
-Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
-(AS 2012 2391).
-SR 142.201
-Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
-(AS 2012 2391).
 
 Einführung des freien Personenverkehrs
 
+Art. 12
+
 142.203
 
+Ausnahmen von den Höchstzahlen
+(Art. 10 Abs. 3b, 4a und 4c sowie Art. 13 Freizügigkeitsabkommen)48
+
+1 Bei den Höchstzahlen für Staatsangehörige der EU-Mitgliedstaaten nach Artikel 3
+
+Absatz 2 sowie von Bulgarien und Rumänien gelten die im AuG und in der VZAE49
+vorgesehenen Ausnahmen sinngemäss.50
 2 Aufenthaltsbewilligungen EU/EFTA, die Staatsangehörigen der EU-Mitgliedstaa-
 
 ten nach Artikel 3 Absatz 2 sowie von Bulgarien und Rumänien gestützt auf Anhang I Artikel 27 Absatz 3 Buchstabe a des Freizügigkeitsabkommens erteilt werden, sind von den Höchstzahlen ausgenommen.51
@@ -415,26 +412,21 @@ werden, wenn sie die Qualifikationsvoraussetzungen von Artikel 23 AuG erfüllen.
 Wenn sie diese Qualifikationsvoraussetzungen nicht erfüllen, können sie unter
 Anrechnung an die Höchstzahlen55 für Kurzaufenthalter zugelassen werden.56
 
-5. Abschnitt: Erbringung von grenzüberschreitenden Dienstleistungen
-Art. 1357
-
-Dienstleistungen im Rahmen eines Dienstleistungsabkommens
-(Art. 5 Freizügigkeitsabkommen und Art. 5 Anhang K EFTA-Übereinkommen)
-
-Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EU58 oder der EFTA erbringen,
-benötigen bis zu einem Aufenthalt von 90 Arbeitstagen im Kalenderjahr keine
-Kurzaufenthaltsbewilligung EU/EFTA. Übersteigt die Dauer der Dienstleistung
-90 Arbeitstage, erhalten sie für die Dauer der Dienstleistung eine Kurzaufenthaltsoder Aufenthaltsbewilligung EU/EFTA.
-
+48
+49
+50
 51
 52
 53
 54
 55
 56
-57
-58
 
+Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
+(AS 2012 2391).
+SR 142.201
+Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
+(AS 2012 2391).
 Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Mai 2012
 (AS 2012 2391).
 Eingefügt durch Ziff. I der V vom 18. Febr. 2004 (AS 2004 1569). Fassung gemäss Ziff. I
@@ -447,17 +439,24 @@ Höchstzahlen gemäss Art. 10 Abs. 3a und 4a des Freizügigkeitsabkommens vom
 21. Juni 1999.
 Eingefügt durch Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
 (AS 2006 923).
-Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
-(AS 2004 1569).
-Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens vom
-21. Juni 1999.
 
 7
 
 142.203
-Art. 1459
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+5. Abschnitt: Erbringung von grenzüberschreitenden Dienstleistungen
+Art. 1357
+
+Dienstleistungen im Rahmen eines Dienstleistungsabkommens
+(Art. 5 Freizügigkeitsabkommen und Art. 5 Anhang K EFTA-Übereinkommen)
+
+Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EU58 oder der EFTA erbringen,
+benötigen bis zu einem Aufenthalt von 90 Arbeitstagen im Kalenderjahr keine
+Kurzaufenthaltsbewilligung EU/EFTA. Übersteigt die Dauer der Dienstleistung
+90 Arbeitstage, erhalten sie für die Dauer der Dienstleistung eine Kurzaufenthaltsoder Aufenthaltsbewilligung EU/EFTA.
+Art. 1459
 
 Dienstleistungen bis 90 Arbeitstage
 
@@ -484,6 +483,32 @@ EFTA-Übereinkommen)
 tung 90 Arbeitstage, so kann EU- und EFTA-Angehörigen sowie den Personen nach
 Artikel 2 Absatz 3 eine Kurzaufenthalts- oder eine Aufenthaltsbewilligung
 EU/EFTA nach Artikel 4 für die Dauer der Dienstleistung erteilt werden.62
+57
+58
+59
+60
+61
+62
+
+8
+
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
+(AS 2004 1569).
+Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens vom
+21. Juni 1999.
+Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
+(AS 2006 923).
+Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1371).
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 5533).
+Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1371).
+
+Einführung des freien Personenverkehrs
+
+142.203
+
 2 Für die Zulassung kommen die Bestimmungen des AuG und der VZAE63 zur
 Anwendung.64
 
@@ -493,36 +518,9 @@ Art. 16
 Finanzielle Mittel
 (Art. 24 Anhang I Freizügigkeitsabkommen und Art. 23 Anhang K EFTA-Übereinkommen)
 
-1 Die finanziellen Mittel von EU- und EFTA-Angehörigen sowie ihren Familien-
-
-angehörigen sind ausreichend, wenn sie die Fürsorgeleistungen übersteigen, die
+1 Die finanziellen Mittel von EU- und EFTA-Angehörigen sowie ihren Familienangehörigen sind ausreichend, wenn sie die Fürsorgeleistungen übersteigen, die
 einem schweizerischen Antragsteller oder einer schweizerischen Antragstellerin und
-allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situa59
-60
-61
-62
-63
-64
-
-8
-
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
-(AS 2006 923).
-Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1371).
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit
-1. Jan. 2008 (AS 2007 5533).
-Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1371).
-SR 142.201
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5533).
-
-Einführung des freien Personenverkehrs
-
-142.203
-
-tion nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)65 gewährt werden.
+allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)65 gewährt werden.
 2 Die
 
 finanziellen Mittel sind für rentenberechtigte EU- und EFTA-Angehörige
@@ -550,6 +548,28 @@ von drei Monaten keine Bewilligung.
 2 Sie erhalten für eine länger dauernde Stellensuche eine Kurzaufenthaltsbewilligung
 
 EU/EFTA mit einer Gültigkeitsdauer von drei Monaten im Kalenderjahr.
+
+63
+64
+65
+66
+
+SR 142.201
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5533).
+Zu beziehen bei der Schweizerischen Konferenz für Sozialhilfe (SKOS), Mühlenplatz 3,
+3000 Bern 13.
+[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
+1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687,
+2002 701 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2
+Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
+
+9
+
+142.203
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 3 Diese Bewilligung kann bis zu einem Jahr verlängert werden, sofern die EU- und
 
 EFTA-Angehörigen Suchbemühungen nachweisen und begründete Aussicht auf eine
@@ -568,23 +588,7 @@ benötigen bis zu einem Aufenthalt von drei Monaten keine Bewilligung.
 2 Sie erhalten für den Empfang von länger dauernden Dienstleistungen eine Kurz-
 
 aufenthalts- oder eine Aufenthaltsbewilligung EU/EFTA.
-
-65
-66
-
-Zu beziehen bei der Schweizerischen Konferenz für Sozialhilfe (SKOS), Mühlenplatz 3,
-3000 Bern 13.
-[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
-1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687,
-2002 701 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2
-Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
-
-9
-
-142.203
 Art. 20
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Bewilligungserteilung aus wichtigen Gründen
 
@@ -604,6 +608,20 @@ Art. 22
 EU- oder EFTA-Angehörige oder ihre Familienangehörigen, die nach den Bestimmungen des Freizügigkeitsabkommens oder des EFTA-Übereinkommens ein Recht
 auf Verbleib in der Schweiz haben, erhalten eine Aufenthaltsbewilligung EU/EFTA.
 
+67
+68
+
+10
+
+Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
+(AS 2006 923).
+Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1371).
+
+Einführung des freien Personenverkehrs
+
+142.203
+
 9. Abschnitt:
 Beendigung der Anwesenheit, Fernhalte- und Entfernungsmassnahmen
 Art. 23
@@ -617,27 +635,8 @@ EFTA-Übereinkommen)69
 Aufenthaltsbewilligungen EU/EFTA und Grenzgängerbewilligungen EU/EFTA können widerrufen oder nicht verlängert werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr erfüllt sind.
 
 2 Für die Niederlassungsbewilligung EU/EFTA gilt Artikel 63 AuG.70
-67
-68
-69
-70
-
-10
-
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
-(AS 2006 923).
-Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1371).
-Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1371).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5533).
-
-Einführung des freien Personenverkehrs
 
 Art. 2471
-
-142.203
 
 Anordnung der Entfernungs- oder Fernhaltemassnahmen
 (Art. 5 Anhang I Freizügigkeitsabkommen und Art. 5 Anhang K Anlage 1
@@ -668,6 +667,27 @@ Vorentscheid zu Bewilligungen
 
 Bevor die zuständige kantonale Behörde einer oder einem Angehörigen von Bulgarien oder Rumänien eine Bewilligung für eine unselbstständige Erwerbstätigkeit
 erteilt, entscheidet die kantonale Arbeitsmarktbehörde mittels Verfügung darüber,
+
+69
+70
+71
+72
+
+Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1371).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5533).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5533).
+Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
+(AS 2006 923).
+
+11
+
+142.203
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 ob die arbeitsmarktlichen Voraussetzungen für die Erteilung einer Bewilligung
 erfüllt sind.73 Das Verfahren richtet sich nach kantonalem Recht.
 Art. 28
@@ -676,29 +696,7 @@ Kontrolle der Bewilligungen
 
 Die Kontrolle der Bewilligungen von EU- und EFTA-Angehörigen durch das BFM
 richtet sich nach Artikel 99 AuG sowie den Artikeln 83 und 85 VZAE74.75
-
-71
-72
-73
-74
-75
-
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5533).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
-(AS 2006 923).
-Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1371).
-SR 142.201
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5533).
-
-11
-
-142.203
 Art. 29
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Zuständigkeit des BFM
 
@@ -724,22 +722,22 @@ Art. 31
 12. Abschnitt: Strafbestimmungen und administrative Sanktionen78
 Art. 3279
 Die administrativen Sanktionen richten sich nach Artikel 122 AuG.
-Art. 32a80
-Mit einer Busse bis zu 5000 Franken wird bestraft, wer vorsätzlich oder fahrlässig
-die Meldepflichten nach Artikel 9 Absatz 1bis verletzt.
 
-13. Abschnitt: Vollzug
-Art. 33
-Das BFM beaufsichtigt den Vollzug dieser Verordnung.
-
+73
+74
+75
 76
 77
 78
 79
-80
 
 12
 
+Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1371).
+SR 142.201
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5533).
 Aufgehoben durch Ziff. II der V vom 20. Nov. 2002, mit Wirkung seit 1. Jan. 2003
 (AS 2002 3985).
 Aufgehoben durch Ziff. II 3 der V über die Anpassung von Bundesratsverordnungen an
@@ -748,12 +746,18 @@ Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1825).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5533).
-Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
-(AS 2009 1825).
 
 Einführung des freien Personenverkehrs
 
 142.203
+
+Art. 32a80
+Mit einer Busse bis zu 5000 Franken wird bestraft, wer vorsätzlich oder fahrlässig
+die Meldepflichten nach Artikel 9 Absatz 1bis verletzt.
+
+13. Abschnitt: Vollzug
+Art. 33
+Das BFM beaufsichtigt den Vollzug dieser Verordnung.
 
 14. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
@@ -780,7 +784,21 @@ Verfahren
 
 Für Verfahren, die bei Inkrafttreten dieser Verordnung hängig sind, gilt das neue
 Recht.
+80
+81
+82
+
+Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
+(AS 2009 1825).
+[AS 2002 1729]
+Die Änderungen können unter AS 2002 1741 konsultiert werden.
+
+13
+
+142.203
 Art. 38
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Übergangsregelung
 (Art. 10 Freizügigkeitsabkommen und 26–34 Anhang I Freizügigkeitsabkommen)83
@@ -788,30 +806,6 @@ Art. 38
 1 …84
 2 …85
 3 …86
-
-81
-82
-83
-84
-85
-86
-
-[AS 2002 1729]
-Die Änderungen können unter AS 2002 1741 konsultiert werden.
-Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Juni 2007 (AS 2007 2231).
-Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
-(AS 2004 1569).
-Aufgehoben durch Ziff. I der V vom 2. Mai 2007, mit Wirkung seit 1. Juni 2007
-(AS 2007 2231).
-Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2006 923). Aufgehoben durch Ziff. I
-der V vom 30. März 2011, mit Wirkung seit 1. Mai 2011 (AS 2011 1371).
-
-13
-
-142.203
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 3bis …87
 4 Die
 
@@ -835,6 +829,10 @@ Artikel 3 Absatz 2 bis am 30. April 2014 auf 2180 festgesetzt.90
 Art. 39
 Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
+83
+84
+85
+86
 87
 88
 89
@@ -842,6 +840,13 @@ Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
 14
 
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Juni 2007 (AS 2007 2231).
+Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
+(AS 2004 1569).
+Aufgehoben durch Ziff. I der V vom 2. Mai 2007, mit Wirkung seit 1. Juni 2007
+(AS 2007 2231).
+Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2006 923). Aufgehoben durch Ziff. I
+der V vom 30. März 2011, mit Wirkung seit 1. Mai 2011 (AS 2011 1371).
 Eingefügt durch Ziff. I der V vom 2. Mai 2007 (AS 2007 2231). Aufgehoben durch Ziff. I
 der V vom 30. März 2011, mit Wirkung seit 1. Mai 2011 (AS 2011 1371).
 Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Ziff. I
