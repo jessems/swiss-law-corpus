@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/171026/fr"
+version: "2013-05-15"
+source: "https://www.lexfind.ch/tolv/171028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -331,6 +331,12 @@ Chef de service
 
 27(34)
 
+Service communication et information
+
+Directeur
+
+27(39)
+
 27
 27
 
@@ -342,6 +348,7 @@ Chancellerie
 3.5
 3.6
 3.7
+3.8
 
 4.
 
@@ -352,7 +359,6 @@ Département des finances
 4.1
 4.2
 4.3
-4.4
 
 Secrétariat général
 
@@ -366,15 +372,11 @@ OPE – Direction développement RH
 
 Directeur
 
-OPE – Direction administration et finances
-
-Directeur
-
 32
 27
 27
-28
 
+4.4
 4.5
 4.6
 4.7
@@ -395,6 +397,12 @@ Directeur
 4.22
 4.23
 5.
+
+28
+
+OPE – Direction administration et finances
+
+Directeur
 
 AFC – Contrôle
 
@@ -504,14 +512,30 @@ Directeur supports et organisation
 
 28(31)
 
-DGFE – Direction des investissements
+AFC – Direction du contrôle interne et des services généraux
 
 Directeur
 
-28(35)
+27(39)
 
 Département de l'instruction publique, de la culture et du sport (28)
 5.1
+5.2
+5.3
+5.4
+5.5
+5.6
+5.7
+5.8
+5.9
+
+5.10
+5.11
+5.12
+5.13
+5.14
+5.15
+5.16
 
 Secrétariat général
 
@@ -533,13 +557,9 @@ Office d'orientation et de formation professionnelle
 
 Directeur général
 
-5.6
-
-Direction des systèmes d'information administratifs et pédagogiques, service écolesmédias
+Direction des systèmes d'information administratifs et pédagogiques
 
 Directeur
-
-5.7
 
 Service de santé de l’enfance et de la jeunesse (38)
 
@@ -581,32 +601,12 @@ Direction générale de l'enseignement primaire
 
 Directeur général
 
-Secrétariat général
-
-Directeur de l’unité juridique
-
-5.18 Secrétariat général
-
-Directeur du contrôle interne
-
-5.2
-5.3
-5.4
-5.5
-
-5.8
-5.9
-5.10
-5.11
-5.12
-5.13
-5.14
-5.15
-5.16
-5.17
-
+5.17 Secrétariat général
+5.18
 5.19
 6.
+
+Directeur de l’unité juridique
 
 32
 30
@@ -627,6 +627,12 @@ Directeur du contrôle interne
 27
 27
 
+Secrétariat général
+
+Directeur du contrôle interne
+
+Secrétariat général
+
 Secrétaire adjoint 3
 
 27(29)
@@ -643,19 +649,11 @@ Chef de la police
 
 33(36)
 
-Corps de police
-
-Commandant de gendarmerie
-
-29(36)
-
-Secrétariat général
 Département de la sécurité (35)
-
 6.1
 6.2
-6.3
 
+6.3
 6.4
 6.5
 6.6
@@ -681,7 +679,12 @@ Département de la sécurité (35)
 6.26
 6.27
 6.28
+6.29
 7.
+
+Commandant de gendarmerie
+
+29(36)
 
 Section gardiens de prison
 
@@ -833,22 +836,28 @@ Chef du centre des opérations et planification
 
 27(36)
 
+Office cantonal de la protection de la population et des affaires militaires Directeur général
+
+29(39)
+
 Département de l’urbanisme (35)
 7.1
 7.2
 7.3
 7.4
+
 7.5
+
 7.6
-
 7.7
-
 7.8
 7.9
 7.10
 7.11
 7.12
 8.
+
+Corps de police
 
 32
 
@@ -878,8 +887,6 @@ Office du patrimoine et des sites
 
 Directeur
 
-28(35)
-
 Office des bâtiments
 
 Directeur général
@@ -889,6 +896,8 @@ Directeur général
 Office des bâtiments
 
 Directeur gestion et valorisation
+
+27(35)
 
 Registre foncier
 
@@ -920,23 +929,12 @@ Directeur des missions opérationnelles
 
 27(35)
 
-27(35)
-
 Département de l'intérieur, de la mobilité et de l'environnement (35)
+
+28(35)
+
 8.1
 8.2
-
-Secrétariat général
-
-Secrétaire général
-
-Direction générale de la mobilité
-
-Directeur général
-
-32
-30(28)
-
 8.3
 8.4
 8.5
@@ -958,6 +956,18 @@ Directeur général
 8.21
 8.22
 9.
+
+32
+
+Secrétariat général
+
+Secrétaire général
+
+Direction générale de la mobilité
+
+Directeur général
+
+30(28)
 
 Direction générale de la mobilité
 
@@ -1086,7 +1096,24 @@ Département de la solidarité et de l’emploi
 9.4
 9.5
 9.6
+
 9.7
+9.8
+9.9
+9.10
+9.11
+9.12
+10.
+10.1
+10.2
+10.3
+10.4
+10.5
+10.6
+
+32
+
+Secrétariat général
 
 Secrétaire général
 
@@ -1144,32 +1171,12 @@ Directeur ORP
 
 27(34)
 
-9.8
-
-9.9
-9.10
-9.11
-9.12
-10.
-10.1
-10.2
-10.3
-10.4
-10.5
-10.6
-10.7
-10.8
-
-32
-
-Secrétariat général
-
 27
 
 27
+
 28
 30
-
 31
 27
 
@@ -1204,22 +1211,12 @@ Directeur administratif et financier
 
 28(35)
 
-Direction des affaires juridiques
-
-Directeur
-
-27(31)
-
-Direction financière
-
-Directeur finances et comptabilités
-
-28(31)
-
 31
 29
 28
 
+10.7
+10.8
 10.9
 10.10
 10.11
@@ -1264,9 +1261,18 @@ Directeur finances et comptabilités
 17.2
 17.3
 17.4
-17.5
-17.6
-17.7
+
+Direction des affaires juridiques
+
+Directeur
+
+27(31)
+
+Direction financière
+
+Directeur finances et comptabilités
+
+28(31)
 
 Service du pharmacien cantonal
 
@@ -1312,9 +1318,9 @@ Directeur
 
 Université
 
-Secrétaire général Université
+Secrétaire général
 
-28(28)
+29(39)
 
 Université
 
@@ -1334,8 +1340,9 @@ Directeur financier Université
 
 Université
 
-Directeur de la promotion et de la communication de
-l'université
+Directeur de la promotion et de la communication de l'université
+
+27(27)
 
 Université
 
@@ -1352,8 +1359,6 @@ Directeur de la division des étudiants et de la formation
 Université
 
 27
-
-27(27)
 
 HES
 Haute école spécialisée
@@ -1479,26 +1484,14 @@ AI – Audit interne
 
 Directeur de l’audit interne
 
-DM – Direction médicale
-
-Médecin – chef de service – directeur médical
-
-SG – Secrétariat général
-
-Secrétaire général
-
-DS – Direction des soins
-
-Directeur des soins
-
 32
 28
 27
 28
-28
-31
-30
 
+17.5
+17.6
+17.7
 17.8
 17.9
 17.10
@@ -1517,7 +1510,6 @@ Directeur des soins
 17.23
 17.24
 17.25
-
 17.26
 17.27
 17.28
@@ -1543,9 +1535,18 @@ Directeur des soins
 17.48
 17.49
 17.50
-17.51
-17.52
-17.53
+
+DM – Direction médicale
+
+Médecin – chef de service – directeur médical
+
+SG – Secrétariat général
+
+Secrétaire général
+
+DS – Direction des soins
+
+Directeur des soins
 
 CAIB – Centrale d'achats
 
@@ -1719,18 +1720,9 @@ CH – Policlinique des services de chirurgie n-c
 
 Médecin chef de service
 
-CH – Clinique de chirurgie viscérale n-c
-
-Médecin chef de service
-
-CH – Clinique d'urologie n-c
-
-Médecin chef de service
-
-CH – Unité de proctologie n-c
-
-Médecin adjoint agrégé resp. d’unité
-
+28
+31
+30
 30
 30
 31
@@ -1749,7 +1741,6 @@ Médecin adjoint agrégé resp. d’unité
 28
 28
 28
-
 28
 28
 28
@@ -1773,12 +1764,12 @@ Médecin adjoint agrégé resp. d’unité
 27
 27
 27
-28
-28
-28
 28
 28
 
+17.51
+17.52
+17.53
 17.54
 17.55
 17.56
@@ -1787,10 +1778,10 @@ Médecin adjoint agrégé resp. d’unité
 17.59
 17.60
 17.61
+
 17.62
 17.63
 17.64
-
 17.65
 17.66
 17.67
@@ -1823,9 +1814,18 @@ Médecin adjoint agrégé resp. d’unité
 17.94
 17.95
 17.96
-17.97
-17.98
-17.99
+
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin chef de service
+
+CH – Clinique d'urologie n-c
+
+Médecin chef de service
+
+CH – Unité de proctologie n-c
+
+Médecin adjoint agrégé resp. d’unité
 
 CH – Unité de transplantation n-c
 
@@ -1999,24 +1999,12 @@ PE – UM/Unité d'onco-hématologie pédiatrique
 
 Médecin adjoint agrégé resp. d’unité
 
-PE – UM/Unité d'orthopédie pédiatrique
-
-Médecin chef de service
-
-PE – Unité de soins intensifs
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – Service SPEA staff
-
-Médecin chef de service
-
 28
 28
 28
-27
-27
-27
+28
+28
+28
 27
 27
 27
@@ -2024,6 +2012,9 @@ Médecin chef de service
 27
 
 27
+27
+27
+27
 28
 28
 28
@@ -2050,15 +2041,15 @@ Médecin chef de service
 27
 27
 27
-28
-28
-28
 28
 28
 28
 28
 28
 
+17.97 PE – UM/Unité d'orthopédie pédiatrique
+17.98
+17.99
 17.100
 17.101
 17.102
@@ -2089,6 +2080,29 @@ Médecin chef de service
 17.127
 17.128
 17.129
+17.130
+17.131
+17.132
+17.133
+17.134
+17.135
+17.136
+17.137
+17.138
+17.139
+17.140
+17.141
+17.142
+
+Médecin chef de service
+
+PE – Unité de soins intensifs
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – Service SPEA staff
+
+Médecin chef de service
 
 PE – Santé jeunes
 
@@ -2262,84 +2276,56 @@ ME – Néphrologie
 
 Médecin chef de service
 
-ME – Hématologie
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
 
-Médecin chef de service
-
-ME – Service de médecine interne générale
-
-Médecin chef de service
-
-ME – Endocrinologie
-
-Médecin chef de service
-
-17.130
-
-17.131
-17.132
-17.133
-17.134
-17.135
-17.136
-17.137
-17.138
-17.139
-17.140
-17.141
-17.142
 17.143
 17.144
 17.145
-
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-28
-28
-28
-28
-27
-
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-
 17.146
 17.147
 17.148
@@ -2359,8 +2345,18 @@ Médecin chef de service
 17.162
 17.163
 17.164
-17.165
-17.166
+
+ME – Hématologie
+
+Médecin chef de service
+
+ME – Service de médecine interne générale
+
+Médecin chef de service
+
+ME – Endocrinologie
+
+Médecin chef de service
 
 ME – Unité de nutrition
 
@@ -2438,15 +2434,9 @@ ME – Service de médecine interne générale
 
 Médecin adjoint agrégé
 
-ME – Hématologie
-
-Médecin adjoint agrégé
-
-ME – Centre transf. sanguine
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-17.167 ME – Service de gastro-entérologie et d'hépatologie
+17.165 ME – Hématologie
+17.166
+17.167
 17.168
 17.169
 17.170
@@ -2468,9 +2458,14 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 17.186
 17.187
 17.188
-17.189
-17.190
-17.191
+
+Médecin adjoint agrégé
+
+ME – Centre transf. sanguine
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+ME – Service de gastro-entérologie et d'hépatologie
 
 Médecin adjoint agrégé
 
@@ -2558,65 +2553,56 @@ NS – Neurologie – « INV »
 
 Médecin adjoint agrégé
 
-PS – Unité de psychopathologie morphologique
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
 
-Médecin chef de service
-
-PS – Gestion psychiatrie de liaison
-
-Médecin chef de service
-
-PS – Gestion de psychiatrie pénitentiaire
-
-Médecin adjoint agrégé resp. d’unité
-
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-28
-28
-
+17.189
+17.190
+17.191
 17.192
 17.193
 17.194
@@ -2628,9 +2614,9 @@ Médecin adjoint agrégé resp. d’unité
 17.200
 17.201
 17.202
+
 17.203
 17.204
-
 17.205
 17.206
 17.207
@@ -2647,6 +2633,18 @@ Médecin adjoint agrégé resp. d’unité
 19.2
 
 28
+
+PS – Unité de psychopathologie morphologique
+
+Médecin chef de service
+
+PS – Gestion psychiatrie de liaison
+
+Médecin chef de service
+
+PS – Gestion de psychiatrie pénitentiaire
+
+Médecin adjoint agrégé resp. d’unité
 
 PS – Gestion psychiatrie adulte
 
@@ -2748,6 +2746,33 @@ Directeur de la direction des opérations
 
 30(33)
 
+Médical
+
+Médecin-chef
+
+28(39)
+
+Direction
+
+Directeur
+
+29(34)
+
+Médical
+
+Médecin-chef
+
+28(39)
+
+Direction
+
+Directeur
+
+29(34)
+
+28
+28
+28
 28
 28
 28
@@ -2758,32 +2783,13 @@ Directeur de la direction des opérations
 27
 27
 27
+
 27
 27
 
 Clinique de Joli-Mont
-Médical
-
-Médecin-chef
-
-Direction
-
-Directeur
-
-31
-29(34)
 
 Clinique genevoise de Montana
-Médical
-
-Médecin-chef
-
-Direction
-
-Directeur
-
-31
-29(34)
 
 20.
 
@@ -3003,6 +3009,9 @@ a. : annexe (6.29, 6.30, 6.31)
 38. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de
 24.04.2013
 l'enfance et de la jeunesse » : annexe (5.2, 5.7)
+39. n. : annexe (3.8, 6.29);
+08.05.2013
+n.t. : annexe (4.23, 11.1, 18.1, 19.1)
 
 01.02.1982
 
@@ -3050,3 +3059,4 @@ Modifications et commentaire :
 01.01.2013
 01.01.2013
 01.05.2013
+15.05.2013
