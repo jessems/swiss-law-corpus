@@ -4,8 +4,8 @@ sr: "702"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/556"
 title: "Ordinanza del 22 agosto 2012 sulle abitazioni secondarie"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/556/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-556-20130101-it-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/556/20130515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-556-20130515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle abitazioni secondarie
 
 702
 
-del 22 agosto 2012 (Stato 1° gennaio 2013)
+del 22 agosto 2012 (Stato 15 maggio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 182 capoverso 2 della Costituzione federale1,
@@ -195,7 +195,7 @@ La mod. può essere consultata alla RU 2012 4583.
 
 Sistemazione nazionale, regionale e locale del territorio
 
-Allegato
+Allegato5
 (art. 1 cpv. 2)
 
 Comuni che rientrano nel campo d’applicazione
@@ -236,8 +236,6 @@ BE
 BE
 BE
 BE
-BE
-BE
 
 179
 435
@@ -249,7 +247,6 @@ BE
 497
 502
 561
-562
 563
 564
 565
@@ -260,7 +257,6 @@ BE
 574
 575
 576
-577
 578
 579
 580
@@ -282,7 +278,6 @@ Vauffelin
 Lüscherz
 Vinelz
 Adelboden
-Aeschi bei Spiez
 Frutigen
 Kandergrund
 Kandersteg
@@ -293,7 +288,6 @@ Brienz (BE)
 Brienzwiler
 Därligen
 Grindelwald
-Gsteigwiler
 Gündlischwand
 Habkern
 Hofstetten bei Brienz
@@ -305,7 +299,12 @@ Niederried bei Interlaken
 Oberried am Brienzersee
 Ringgenberg (BE)
 
+5
+
 4
+
+Aggiornato dal n. I dell’O dell’ARE del 2 mag. 2013, in vigore dal 15 mag. 2013
+(RU 2013 1257).
 
 702
 
@@ -349,21 +348,19 @@ BE
 BE
 BE
 BE
-BE
-BE
-BE
-BE
-BE
-BE
+LU
+LU
+LU
+UR
+UR
+UR
 
 591
 592
-594
 683
 691
 702
 704
-706
 707
 710
 711
@@ -371,11 +368,9 @@ BE
 722
 724
 756
-761
 762
 766
 781
-782
 783
 784
 791
@@ -386,23 +381,25 @@ BE
 842
 843
 852
-853
-906
 924
 927
 932
 934
 938
 975
+1004
+1068
+1069
+1202
+1204
+1208
 
 Saxeten
 Schwanden bei Brienz
-Wilderswil
 Champoz
 Crémines
 Pontenet
 Roches (BE)
-Saicourt
 Saules (BE)
 Sornetan
 Sorvilier
@@ -410,11 +407,9 @@ Souboz
 Lamboing
 Nods
 Twann-Tüscherz
-Därstetten
 Diemtigen
 Oberwil im Simmental
 Gadmen
-Guttannen
 Hasliberg
 Innertkirchen
 Boltigen
@@ -425,14 +420,18 @@ Gsteig
 Lauenen
 Saanen
 Guggisberg
-Rüschegg
-Schangnau
 Eriz
 Heiligenschwendi
 Horrenbach-Buchen
 Oberhofen am Thunersee
 Sigriswil
 Farnern
+Flühli
+Vitznau
+Weggis
+Andermatt
+Bauen
+Göschenen
 5
 
 702
@@ -445,15 +444,6 @@ Numero del Comune
 
 Nome del Comune
 
-LU
-LU
-LU
-LU
-LU
-UR
-UR
-UR
-UR
 UR
 UR
 UR
@@ -469,9 +459,6 @@ SZ
 SZ
 SZ
 SZ
-SZ
-OW
-OW
 OW
 NW
 NW
@@ -483,15 +470,19 @@ FR
 FR
 FR
 FR
+FR
+FR
+FR
+FR
+FR
+FR
+FR
+FR
+SO
+BL
+BL
+SH
 
-1004
-1006
-1007
-1068
-1069
-1202
-1204
-1208
 1209
 1210
 1211
@@ -499,7 +490,6 @@ FR
 1215
 1216
 1218
-1219
 1220
 1311
 1343
@@ -508,29 +498,30 @@ FR
 1368
 1369
 1371
-1375
 1402
-1403
-1405
 1503
 1504
 1631
 2010
-2015
 2022
 2038
 2051
 2121
 2126
+2127
+2128
+2130
+2135
+2137
+2138
+2149
+2281
+2299
+2423
+2790
+2889
+2936
 
-Flühli
-Marbach (LU)
-Romoos
-Vitznau
-Weggis
-Andermatt
-Bauen
-Göschenen
 Gurtnellen
 Hospental
 Isenthal
@@ -538,7 +529,6 @@ Realp
 Seelisberg
 Silenen
 Spiringen
-Unterschächen
 Wassen
 Gersau
 Innerthal
@@ -547,20 +537,29 @@ Morschach
 Oberiberg
 Riemenstalden
 Sattel
-Unteriberg
 Engelberg
-Giswil
-Lungern
 Dallenwil
 Emmetten
 Glarus Süd
 Cheyres
-Estavayer-le-Lac
 Gletterens
 Prévondavaux
 Delley-Portalban
 Haut-Intyamon
 Cerniat (FR)
+Charmey
+Châtel-sur-Montsalvens
+Crésuz
+Gruyères
+Hauteville
+Jaun
+La Roche
+Haut-Vully
+Plaffeien
+Gänsbrunnen
+Roggenburg
+Lauwil
+Merishausen
 
 6
 
@@ -574,30 +573,12 @@ Numero del Comune
 
 Nome del Comune
 
-FR
-FR
-FR
-FR
-FR
-FR
-FR
-FR
-FR
-FR
-SO
-SO
-BL
-BL
-SH
 AR
 AR
 AR
 AR
 AR
 AR
-AR
-AR
-SG
 SG
 SG
 SG
@@ -612,26 +593,27 @@ SG
 SG
 SG
 GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
 
-2127
-2128
-2130
-2135
-2137
-2138
-2149
-2281
-2299
-2325
-2423
-2480
-2790
-2889
-2936
 3002
 3003
-3004
-3006
 3025
 3035
 3036
@@ -643,7 +625,6 @@ GR
 3311
 3314
 3333
-3352
 3356
 3358
 3359
@@ -651,26 +632,27 @@ GR
 3373
 3378
 3501
+3502
+3503
+3504
+3505
+3506
+3511
+3512
+3513
+3514
+3515
+3521
+3522
+3531
+3532
+3533
+3534
+3536
+3538
 
-Charmey
-Châtel-sur-Montsalvens
-Crésuz
-Gruyères
-Hauteville
-Jaun
-La Roche
-Haut-Vully
-Plaffeien
-Châtel-Saint-Denis
-Gänsbrunnen
-Seewen
-Roggenburg
-Lauwil
-Merishausen
 Hundwil
 Schönengrund
-Schwellbrunn
-Urnäsch
 Trogen
 Reute (AR)
 Wald (AR)
@@ -682,7 +664,6 @@ Quarten
 Amden
 Rieden
 Goldingen
-Ebnat-Kappel
 Stein (SG)
 Nesslau-Krummenau
 Wildhaus-Alt St. Johann
@@ -690,6 +671,24 @@ Hemberg
 Krinau
 Neckertal
 Alvaschein
+Mon
+Mutten
+Stierva
+Tiefencastel
+Vaz/Obervaz
+Alvaneu
+Brienz/Brinzauls
+Lantsch/Lenz
+Schmitten (GR)
+Surava
+Bergün/Bravuogn
+Filisur
+Bivio
+Cunter
+Marmorera
+Mulegns
+Riom-Parsonz
+Salouf
 7
 
 702
@@ -741,24 +740,6 @@ GR
 GR
 GR
 
-3502
-3503
-3504
-3505
-3506
-3511
-3512
-3513
-3514
-3515
-3521
-3522
-3531
-3532
-3533
-3534
-3536
-3538
 3539
 3540
 3541
@@ -779,25 +760,25 @@ GR
 3586
 3587
 3592
+3593
+3594
+3595
+3596
+3598
+3599
+3603
+3604
+3605
+3606
+3611
+3612
+3613
+3614
+3615
+3616
+3617
+3633
 
-Mon
-Mutten
-Stierva
-Tiefencastel
-Vaz/Obervaz
-Alvaneu
-Brienz/Brinzauls
-Lantsch/Lenz
-Schmitten (GR)
-Surava
-Bergün/Bravuogn
-Filisur
-Bivio
-Cunter
-Marmorera
-Mulegns
-Riom-Parsonz
-Salouf
 Savognin
 Sur
 Tinizong-Rona
@@ -818,6 +799,24 @@ Sevgein
 Valendas
 Versam
 Cumbel
+Duvin
+Degen
+Lumbrein
+Morissen
+St. Martin
+Suraua
+Vals
+Vignogn
+Vella
+Vrin
+Andiast
+Obersaxen
+Pigniu
+Rueun
+Siat
+Waltensburg/Vuorz
+Mundaun
+Fürstenau
 
 8
 
@@ -870,24 +869,6 @@ GR
 GR
 GR
 
-3593
-3594
-3595
-3596
-3598
-3599
-3603
-3604
-3605
-3606
-3611
-3612
-3613
-3614
-3615
-3616
-3617
-3633
 3651
 3652
 3661
@@ -908,25 +889,25 @@ GR
 3712
 3713
 3732
+3733
+3734
+3741
+3742
+3743
+3744
+3745
+3746
+3751
+3752
+3753
+3761
+3762
+3763
+3781
+3782
+3783
+3784
 
-Duvin
-Degen
-Lumbrein
-Morissen
-St. Martin
-Suraua
-Vals
-Vignogn
-Vella
-Vrin
-Andiast
-Obersaxen
-Pigniu
-Rueun
-Siat
-Waltensburg/Vuorz
-Mundaun
-Fürstenau
 Safien
 Tenna
 Cazis
@@ -947,6 +928,24 @@ Mathon
 Zillis-Reischen
 Ferrera
 Flims
+Tamins
+Trin
+Ardez
+Guarda
+Lavin
+Susch
+Tarasp
+Zernez
+Ramosch
+Samnaun
+Tschlin
+Ftan
+Scuol
+Sent
+Bever
+Celerina/Schlarigna
+Madulain
+Pontresina
 9
 
 702
@@ -998,24 +997,6 @@ GR
 GR
 GR
 
-3733
-3734
-3741
-3742
-3743
-3744
-3745
-3746
-3751
-3752
-3753
-3761
-3762
-3763
-3781
-3782
-3783
-3784
 3785
 3786
 3787
@@ -1032,29 +1013,29 @@ GR
 3808
 3810
 3811
-3821
 3822
 3823
 3831
+3833
+3834
+3835
+3836
+3847
+3851
+3861
+3862
+3871
+3881
+3882
+3883
+3891
+3893
+3911
+3921
+3923
+3924
+3925
 
-Tamins
-Trin
-Ardez
-Guarda
-Lavin
-Susch
-Tarasp
-Zernez
-Ramosch
-Samnaun
-Tschlin
-Ftan
-Scuol
-Sent
-Bever
-Celerina/Schlarigna
-Madulain
-Pontresina
 La Punt-Chamues-ch
 Samedan
 St. Moritz
@@ -1071,10 +1052,28 @@ Cauco
 Rossa
 Santa Maria in Calanca
 Selma
-Lostallo
 Mesocco
 Soazza
 Cama
+Leggia
+Roveredo (GR)
+San Vittore
+Verdabbio
+Val Müstair
+Davos
+Fideris
+Furna
+Klosters-Serneus
+Conters im Prättigau
+Küblis
+Saas
+Luzein
+St. Antönien
+Churwalden
+Arosa
+Castiel
+Langwies
+Lüen
 
 10
 
@@ -1100,52 +1099,33 @@ GR
 GR
 GR
 GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
 TG
 TG
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
 TI
 TI
 TI
 TI
 TI
 
-3833
-3834
-3835
-3836
-3847
-3851
-3861
-3862
-3871
-3881
-3882
-3883
-3891
-3893
-3911
-3921
-3923
-3924
-3925
 3927
 3929
 3931
@@ -1165,26 +1145,26 @@ TI
 5009
 5010
 5012
+5013
+5014
+5015
+5018
+5048
+5049
+5050
+5061
+5063
+5064
+5071
+5072
+5073
+5076
+5077
+5078
+5079
+5081
+5091
 
-Leggia
-Roveredo (GR)
-San Vittore
-Verdabbio
-Val Müstair
-Davos
-Fideris
-Furna
-Klosters-Serneus
-Conters im Prättigau
-Küblis
-Saas
-Luzein
-St. Antönien
-Churwalden
-Arosa
-Castiel
-Langwies
-Lüen
 Molinis
 Peist
 St. Peter-Pagig
@@ -1204,6 +1184,25 @@ Gudo
 Isone
 Lumino
 Moleno
+Monte Carasso
+Pianezzo
+Preonzo
+Sant’Antonio
+Acquarossa
+Blenio
+Serravalle
+Airolo
+Bedretto
+Bodio
+Dalpe
+Faido
+Giornico
+Personico
+Pollegio
+Prato (Leventina)
+Quinto
+Sobrio
+Ascona
 11
 
 702
@@ -1255,25 +1254,6 @@ TI
 TI
 TI
 
-5013
-5014
-5015
-5018
-5048
-5049
-5050
-5061
-5063
-5064
-5071
-5072
-5073
-5076
-5077
-5078
-5079
-5081
-5091
 5095
 5096
 5097
@@ -1283,7 +1263,6 @@ TI
 5108
 5109
 5112
-5113
 5117
 5118
 5119
@@ -1293,26 +1272,27 @@ TI
 5129
 5130
 5131
+5132
+5133
+5135
+5136
+5137
+5138
+5143
+5144
+5146
+5149
+5154
+5155
+5160
+5161
+5170
+5171
+5173
+5174
+5178
+5195
 
-Monte Carasso
-Pianezzo
-Preonzo
-Sant’Antonio
-Acquarossa
-Blenio
-Serravalle
-Airolo
-Bedretto
-Bodio
-Dalpe
-Faido
-Giornico
-Personico
-Pollegio
-Prato (Leventina)
-Quinto
-Sobrio
-Ascona
 Brione (Verzasca)
 Brione sopra Minusio
 Brissago
@@ -1322,7 +1302,6 @@ Frasco
 Gordola
 Gresso
 Lavertezzo
-Locarno
 Mergoscia
 Minusio
 Mosogno
@@ -1332,6 +1311,26 @@ Ronco sopra Ascona
 Sonogno
 Tegna
 Tenero-Contra
+Vergeletto
+Verscio
+Vogorno
+Onsernone
+Isorno
+Cugnasco-Gerra
+Aranno
+Arogno
+Astano
+Bedigliora
+Bissone
+Bogno
+Brusino Arsizio
+Cademario
+Carona
+Caslano
+Certara
+Cimadera
+Croglio
+Maroggia
 
 12
 
@@ -1381,30 +1380,9 @@ TI
 TI
 TI
 TI
-TI
-TI
+VD
+VD
 
-5132
-5133
-5135
-5136
-5137
-5138
-5143
-5144
-5146
-5149
-5154
-5155
-5160
-5161
-5167
-5170
-5171
-5173
-5174
-5178
-5195
 5198
 5199
 5200
@@ -1422,96 +1400,6 @@ TI
 5224
 5226
 5229
-
-Vergeletto
-Verscio
-Vogorno
-Onsernone
-Isorno
-Cugnasco-Gerra
-Aranno
-Arogno
-Astano
-Bedigliora
-Bissone
-Bogno
-Brusino Arsizio
-Cademario
-Canobbio
-Carona
-Caslano
-Certara
-Cimadera
-Croglio
-Maroggia
-Melide
-Mezzovico-Vira
-Miglieglia
-Monteggio
-Morcote
-Neggio
-Novaggio
-Origlio
-Paradiso
-Ponte Capriasca
-Ponte Tresa
-Pura
-Rovio
-Sessa
-Sonvico
-Capriasca
-Valcolla
-13
-
-702
-
-Sistemazione nazionale, regionale e locale del territorio
-
-Cantone
-
-Numero del Comune
-
-Nome del Comune
-
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-
 5230
 5233
 5236
@@ -1533,24 +1421,24 @@ VD
 5398
 5402
 5404
-5405
-5406
-5407
-5409
-5410
-5411
-5414
-5429
-5434
-5456
-5458
-5464
-5552
-5554
-5555
-5560
-5562
 
+Melide
+Mezzovico-Vira
+Miglieglia
+Monteggio
+Morcote
+Neggio
+Novaggio
+Origlio
+Paradiso
+Ponte Capriasca
+Ponte Tresa
+Pura
+Rovio
+Sessa
+Sonvico
+Capriasca
+Valcolla
 Vernate
 Vico Morcote
 Collina d’Oro
@@ -1572,29 +1460,11 @@ Centovalli
 Gambarogno
 Bex
 Corbeyrier
-Gryon
-Lavey-Morcles
-Leysin
-Ollon
-Ormont-Dessous
-Ormont-Dessus
-Villeneuve (VD)
-Longirod
-Saint-George
-Cudrefin
-Faoug
-Vully-les-Lacs
-Bullet
-Concise
-Corcelles-près-Concise
-Grandevent
-Mauborget
-
-14
+13
 
 702
 
-Abitazioni secondarie
+Sistemazione nazionale, regionale e locale del territorio
 
 Cantone
 
@@ -1618,20 +1488,20 @@ VD
 VD
 VD
 VD
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
 VS
 VS
 VS
@@ -1641,11 +1511,25 @@ VS
 VS
 VS
 
+5405
+5406
+5407
+5409
+5410
+5411
+5429
+5434
+5456
+5458
+5464
+5552
+5554
+5555
+5562
 5566
 5568
 5610
 5670
-5704
 5727
 5765
 5813
@@ -1661,30 +1545,30 @@ VS
 6004
 6006
 6007
-6008
 6009
 6010
 6011
 6022
-6024
-6031
-6032
-6033
-6034
-6035
-6036
-6052
-6054
-6055
-6056
-6057
-6058
 
+Gryon
+Lavey-Morcles
+Leysin
+Ollon
+Ormont-Dessous
+Ormont-Dessus
+Longirod
+Saint-George
+Cudrefin
+Faoug
+Vully-les-Lacs
+Bullet
+Concise
+Corcelles-près-Concise
+Mauborget
 Provence
 Sainte-Croix
 Saint-Saphorin (Lavaux)
 Denezy
-Begnins
 Saint-Cergue
 Vaulion
 Chevroux
@@ -1700,11 +1584,101 @@ Birgisch
 Eggerberg
 Mund
 Naters
-Ried-Brig
 Simplon
 Termen
 Zwischbergen
 Chamoson
+
+14
+
+702
+
+Abitazioni secondarie
+
+Cantone
+
+Numero del Comune
+
+Nome del Comune
+
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+
+6024
+6031
+6032
+6033
+6034
+6035
+6036
+6052
+6054
+6055
+6056
+6057
+6058
+6061
+6064
+6073
+6074
+6075
+6076
+6081
+6082
+6083
+6084
+6087
+6089
+6090
+6102
+6104
+6105
+6109
+6110
+6111
+6112
+6115
+6116
+6117
+6118
+6131
+
 Nendaz
 Bagnes
 Bourg-Saint-Pierre
@@ -1718,6 +1692,31 @@ Blitzingen
 Ernen
 Fiesch
 Fieschertal
+Lax
+Niederwald
+Grafschaft
+Münster-Geschinen
+Reckingen-Gluringen
+Obergoms
+Les Agettes
+Ayent
+Evolène
+Hérémence
+Saint-Martin (VS)
+Vex
+Mont-Noble
+Albinen
+Ergisch
+Erschmatt
+Inden
+Leuk
+Leukerbad
+Oberems
+Unterems
+Varen
+Guttet-Feschel
+Gampel-Bratsch
+Bovernier
 15
 
 702
@@ -1769,37 +1768,11 @@ VS
 VS
 VS
 
-6061
-6064
-6073
-6074
-6075
-6076
-6081
-6082
-6083
-6084
-6087
-6089
-6090
-6102
-6104
-6105
-6109
-6110
-6111
-6112
-6115
-6116
-6117
-6118
-6131
 6134
 6135
 6137
 6139
 6140
-6141
 6142
 6151
 6154
@@ -1807,38 +1780,38 @@ VS
 6156
 6157
 6158
+6159
+6171
+6172
+6173
+6177
+6178
+6181
+6191
+6192
+6193
+6194
+6195
+6197
+6198
+6201
+6202
+6203
+6204
+6211
+6212
+6214
+6216
+6218
+6220
+6232
+6234
 
-Lax
-Niederwald
-Grafschaft
-Münster-Geschinen
-Reckingen-Gluringen
-Obergoms
-Les Agettes
-Ayent
-Evolène
-Hérémence
-Saint-Martin (VS)
-Vex
-Mont-Noble
-Albinen
-Ergisch
-Erschmatt
-Inden
-Leuk
-Leukerbad
-Oberems
-Unterems
-Varen
-Guttet-Feschel
-Gampel-Bratsch
-Bovernier
 Isérables
 Leytron
 Martigny-Combe
 Riddes
 Saillon
-Saxon
 Trient
 Champéry
 Port-Valais
@@ -1846,6 +1819,32 @@ Saint-Gingolph
 Troistorrents
 Val-d’Illiez
 Vionnaz
+Vouvry
+Betten
+Bister
+Bitsch
+Grengiols
+Martisberg
+Riederalp
+Ausserberg
+Blatten
+Bürchen
+Eischoll
+Ferden
+Kippel
+Niedergesteln
+Unterbäch
+Wiler (Lötschen)
+Mörel-Filet
+Steg-Hohtenn
+Collonges
+Dorénaz
+Finhaut
+Mex (VS)
+Salvan
+Vérossaz
+Chalais
+Chermignon
 
 16
 
@@ -1886,44 +1885,18 @@ VS
 VS
 VS
 VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
+NE
+NE
+NE
+NE
+NE
+NE
+NE
+NE
+NE
+JU
+JU
 
-6159
-6171
-6172
-6173
-6177
-6178
-6181
-6191
-6192
-6193
-6194
-6195
-6197
-6198
-6201
-6202
-6203
-6204
-6211
-6212
-6214
-6216
-6218
-6220
-6232
-6234
 6238
 6239
 6240
@@ -1936,96 +1909,6 @@ VS
 6264
 6267
 6282
-
-Vouvry
-Betten
-Bister
-Bitsch
-Grengiols
-Martisberg
-Riederalp
-Ausserberg
-Blatten
-Bürchen
-Eischoll
-Ferden
-Kippel
-Niedergesteln
-Unterbäch
-Wiler (Lötschen)
-Mörel-Filet
-Steg-Hohtenn
-Collonges
-Dorénaz
-Finhaut
-Mex (VS)
-Salvan
-Vérossaz
-Chalais
-Chermignon
-Grône
-Icogne
-Lens
-Mollens (VS)
-Montana
-Randogne
-Venthône
-Anniviers
-Arbaz
-Salins
-Veysonnaz
-Eisten
-17
-
-702
-
-Sistemazione nazionale, regionale e locale del territorio
-
-Cantone
-
-Numero del Comune
-
-Nome del Comune
-
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-NE
-NE
-NE
-NE
-NE
-NE
-NE
-NE
-NE
-GE
-JU
-JU
-JU
-JU
-JU
-JU
-JU
-JU
-JU
-JU
-JU
-JU
-JU
-
 6283
 6285
 6287
@@ -2050,21 +1933,21 @@ JU
 6483
 6504
 6511
-6615
 6713
 6716
-6718
-6719
-6725
-6726
-6728
-6741
-6742
-6744
-6745
-6751
-6753
 
+Grône
+Icogne
+Lens
+Mollens (VS)
+Montana
+Randogne
+Venthône
+Anniviers
+Arbaz
+Salins
+Veysonnaz
+Eisten
 Embd
 Grächen
 Randa
@@ -2089,26 +1972,13 @@ Brot-Plamboz
 Le Pâquier (NE)
 La Côte-aux-Fées
 Les Verrières
-Collex-Bossy
 Ederswiler
 Mettembert
-Movelier
-Pleigne
-Undervelier
-Vermes
-Vellerat
-Le Bémont (JU)
-Les Bois
-La Chaux-des-Breuleux
-Les Enfers
-Montfaucon
-Muriaux
-
-18
+17
 
 702
 
-Abitazioni secondarie
+Sistemazione nazionale, regionale e locale del territorio
 
 Cantone
 
@@ -2125,7 +1995,29 @@ JU
 JU
 JU
 JU
+JU
+JU
+JU
+JU
+JU
+JU
+JU
+JU
+JU
+JU
+JU
 
+6718
+6719
+6725
+6726
+6728
+6741
+6742
+6744
+6745
+6751
+6753
 6758
 6759
 6775
@@ -2136,6 +2028,17 @@ JU
 6809
 6810
 
+Movelier
+Pleigne
+Undervelier
+Vermes
+Vellerat
+Le Bémont (JU)
+Les Bois
+La Chaux-des-Breuleux
+Les Enfers
+Montfaucon
+Muriaux
 Saint-Brais
 Soubey
 Bonfol
@@ -2146,10 +2049,4 @@ Clos du Doubs
 Haute-Ajoie
 La Baroche
 
-19
-
-702
-
-20
-
-Sistemazione nazionale, regionale e locale del territorio
+18
