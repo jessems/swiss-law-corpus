@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130101-it-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui lavoratori distaccati in Svizzera
 823.201
 
 (ODist)
-del 21 maggio 2003 (Stato 1° gennaio 2013)
+del 21 maggio 2003 (Stato 15 maggio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 4, 6, 7, 9, 14 e 15 della legge federale dell’8 ottobre 19991
@@ -239,16 +239,30 @@ della notifica.
 4 La notifica avviene per mezzo di un modulo ufficiale. Essa comprende quanto
 
 segue:
-
-3
-4
-5
-
 a.
 
 cognome, nome, nazionalità, sesso e data di nascita dei lavoratori distaccati
 in Svizzera nonché il numero di registrazione presso le assicurazioni sociali
 dello Stato in cui ha sede il datore di lavoro;
+
+abis.6 lo stipendio orario lordo corrisposto dal datore di lavoro per la prestazione di
+servizio fornita in Svizzera;
+3
+4
+5
+6
+
+Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006
+(RU 2006 965).
+RS 943.1
+Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5755).
+Introdotta dal n. I dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
+
+3
+
+823.201
+
+Mercato del lavoro e occasioni di lavoro
 
 b.
 
@@ -257,16 +271,6 @@ data d’inizio dei lavori e presumibile durata;
 c.
 
 genere dei lavori da eseguire, attività svolta in Svizzera e funzione del lavoratore;
-Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006
-(RU 2006 965).
-RS 943.1
-Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5755).
-
-3
-
-823.201
-
-Mercato del lavoro e occasioni di lavoro
 
 d.
 
@@ -280,12 +284,12 @@ del datore di lavoro.
 5 Per i lavoratori distaccati non cittadini dell’Unione europea o dell’AELS la dichiarazione comprende pure il loro statuto di soggiorno nel paese di provenienza.
 6 Su richiesta del datore di lavoro l’autorità deve confermare la ricezione della
 notifica. La conferma della notifica è soggetta a pagamento.
-7 È applicabile l’articolo 19 dell’ordinanza del 23 novembre 19946 sul Registro
+7 È applicabile l’articolo 19 dell’ordinanza del 23 novembre 19947 sul Registro
 
 centrale degli stranieri.
-8 È applicabile l’articolo 18 dell’ordinanza del 12 aprile 20067 concernente il siste-
+8 È applicabile l’articolo 18 dell’ordinanza del 12 aprile 20068 concernente il siste-
 
-ma d’informazione centrale sulla migrazione (ordinanza SIMIC).8
+ma d’informazione centrale sulla migrazione (ordinanza SIMIC).9
 Art. 7
 
 Eccezioni all’obbligo di notifica
@@ -303,10 +307,10 @@ Gli organi di controllo possono esigere dal datore di lavoro estero l’esibizio
 documento che provi i versamenti dei contributi sociali all’estero a favore dei suoi
 lavoratori se:
 
-6
-
 7
+
 8
+9
 
 4
 
@@ -320,11 +324,6 @@ b.
 il datore di lavoro non soddisfa spontaneamente o soddisfa solo in modo
 incompleto all’obbligo di notifica ai sensi dell’articolo 6 della legge;
 
-c.
-
-altri elementi fanno sorgere nell’autorità il dubbio sul mancato rispetto della
-legge da parte del datore di lavoro.
-
 [RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
 art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]. Vedi ora
 l’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione
@@ -335,10 +334,15 @@ d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 
 
 Lavoratori distaccati. O
 
+c.
+
 823.201
 
-Capitolo 2: Finanziamento delle commissioni paritetiche9
-Art. 8a10
+altri elementi fanno sorgere nell’autorità il dubbio sul mancato rispetto della
+legge da parte del datore di lavoro.
+
+Capitolo 2: Finanziamento delle commissioni paritetiche10
+Art. 8a11
 
 Contributi alle spese di controllo e alle spese d’esecuzione
 
@@ -349,34 +353,25 @@ sono debitori nei confronti degli organi paritetici istituiti dal CCL dell’imp
 dei contributi a carico dei datori di lavoro e dei lavoratori.
 Art. 9
 
-Indennità degli interlocutori sociali11
+Indennità degli interlocutori sociali12
 
 1 Gli interlocutori sociali che sono parte contraente di un CCL di obbligatorietà
 
 generale hanno diritto a un’indennità per le spese causate dall’applicazione della
-legge in aggiunta all’esecuzione abituale del CCL.12
+legge in aggiunta all’esecuzione abituale del CCL.13
 1bis Essi hanno diritto a un’indennità per le spese non coperte causate, nell’esecuzione del CCL, dai controlli delle assunzioni di impiego soggette all’obbligo di
 notificazione secondo l’articolo 9 capoverso 1bis dell’ordinanza del 22 maggio
-200213 sull’introduzione della libera circolazione delle persone.14
+200214 sull’introduzione della libera circolazione delle persone.15
 2 Le indennità previste nei capoversi 1 e 1bis sono a carico della Confederazione o
 
 del Cantone a seconda di chi dei due abbia deciso il conferimento del carattere
-obbligatorio generale.15
+obbligatorio generale.16
 3 L’importo e le modalità dei diritti all’indennità previsti nei capoversi 1 e 1bis sono
 fissati dalla Direzione del lavoro della Segreteria di Stato dell’economia (SECO) o
 dall’autorità designata a tale scopo dal Cantone. Le indennità sono calcolate sulla
 base dei costi generati dai compiti d’esecuzione. Le autorità possono stipulare convenzioni sulle prestazioni con gli interlocutori sociali. Gli articoli 16b capoversi 2 e
-3 e 16c lettere c–h si applicano per analogia.16
+3 e 16c lettere c–h si applicano per analogia.17
 
-Capitolo 3: Commissioni tripartite
-Sezione 1: Disposizioni generali
-Art. 10
-
-Nomina
-
-La Confederazione e i Cantoni designano i rappresentanti degli interlocutori sociali
-in seno alle commissioni tripartite scegliendo tra i nomi proposti dalle associazioni
-9
 10
 11
 12
@@ -384,6 +379,7 @@ in seno alle commissioni tripartite scegliendo tra i nomi proposti dalle associa
 14
 15
 16
+17
 
 Originario avanti l’art. 9.
 Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
@@ -403,8 +399,16 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 
 Mercato del lavoro e occasioni di lavoro
 
+Capitolo 3: Commissioni tripartite
+Sezione 1: Disposizioni generali
+Art. 10
+
+Nomina
+
+La Confederazione e i Cantoni designano i rappresentanti degli interlocutori sociali
+in seno alle commissioni tripartite scegliendo tra i nomi proposti dalle associazioni
 rappresentative dei datori di lavoro e dei lavoratori, purché queste ultime abbiano
-fatto uso del loro diritto di proposta (art. 360b cpv. 2 CO17).
+fatto uso del loro diritto di proposta (art. 360b cpv. 2 CO18).
 Art. 11
 
 Compiti delle commissioni tripartite
@@ -424,8 +428,8 @@ presso la Confederazione e i Cantoni;
 
 c.
 
-osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360a capoverso 1 e 360b capoverso 3 CO18 e dell’articolo 1a della legge
-federale del 28 settembre 195619 concernente il conferimento del carattere
+osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360a capoverso 1 e 360b capoverso 3 CO19 e dell’articolo 1a della legge
+federale del 28 settembre 195620 concernente il conferimento del carattere
 obbligatorio generale al contratto collettivo;
 
 d.
@@ -465,16 +469,9 @@ redigere un rapporto annuale di attività all’attenzione della Direzione del
 lavoro della SECO.
 
 2 È tenuto un verbale dei lavori della commissione tripartita.
-
-Art. 12
-
-Periti
-
-La commissione tripartita può valersi dei servizi di periti. Può creare gruppi o sottocommissioni incaricati di esaminare questioni particolari.
-
-17
 18
 19
+20
 
 6
 
@@ -484,9 +481,14 @@ RS 221.215.311
 
 Lavoratori distaccati. O
 
-Art. 13
+Art. 12
 
 823.201
+
+Periti
+
+La commissione tripartita può valersi dei servizi di periti. Può creare gruppi o sottocommissioni incaricati di esaminare questioni particolari.
+Art. 13
 
 Collaborazione, coordinamento e formazione
 
@@ -535,14 +537,6 @@ Organizzazione
 1 All’inizio di ogni legislatura il Consiglio federale nomina i membri della commis-
 
 sione tripartita della Confederazione.
-2 La commissione tripartita della Confederazione si compone di 18 membri, ossia di
-
-sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.20
-
-20
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5655).
 
 7
 
@@ -550,24 +544,38 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 
 Mercato del lavoro e occasioni di lavoro
 
+2 La commissione tripartita della Confederazione si compone di 18 membri, ossia di
+
+sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.21
 3 La rappresentanza della Confederazione è composta da un collaboratore dell’Uffi-
 
 cio federale della migrazione e da due collaboratori della Direzione del lavoro della
-SECO.21
+SECO.22
 4 La commissione tripartita della Confederazione è presieduta da un membro della
 
 Direzione del lavoro della SECO. Alla Direzione del lavoro incombe pure il segretariato della commissione. Per il resto la commissione si costituisce autonomamente.
 Essa emana un regolamento che fissa i dettagli della sua organizzazione, in particolare delle proprie competenze, di quelle delle sottocommissioni, dei membri e della
 presidenza. Il suo regolamento è sottoposto all’approvazione del Dipartimento
-federale dell’economia, della formazione e della ricerca (DEFR)22.23
+federale dell’economia, della formazione e della ricerca (DEFR)23.24
 
-Sezione 4:24 Ispettori
+Sezione 4:25 Ispettori
 Art. 16a
 
 Entità dell’attività d’ispezione
 
 L’entità dell’attività d’ispezione secondo l’articolo 7a della legge è determinata in
 base ai seguenti elementi:
+
+21
+22
+23
+
+24
+25
+26
+
+8
+
 a.
 
 numero di posti di lavoro sul mercato cantonale del lavoro;
@@ -592,38 +600,14 @@ f.
 
 collaborazione esistente tra il Cantone e gli interlocutori sociali ai fini di
 un’esecuzione comune della legge e dell’osservazione della situazione sul
-mercato del lavoro secondo l’articolo 360b capoverso 3 CO25;
+mercato del lavoro secondo l’articolo 360b capoverso 3 CO26;
 
 g.
 
 collaborazione esistente in seno al Cantone tra varie autorità.
 
-Art. 16b
-
-Convenzione sulle prestazioni
-
-1 La convenzione sulle prestazioni è conclusa tra il DEFR e i singoli Cantoni in virtù
-
-dell’articolo 7a capoverso 3 della legge.
-2 La convenzione sulle prestazioni precisa in particolare:
-
-21
-22
-
-23
-24
-25
-
-8
-
-a.
-
-l’entità dell’attività d’ispezione;
-
-b.
-
-il finanziamento da parte della Confederazione;
-
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5655).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5655).
 La designazione dell’unità amministrativa è stata adattata in applicazione
@@ -634,6 +618,25 @@ Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 20
 RS 220
 
 Lavoratori distaccati. O
+
+Art. 16b
+
+823.201
+
+Convenzione sulle prestazioni
+
+1 La convenzione sulle prestazioni è conclusa tra il DEFR e i singoli Cantoni in virtù
+
+dell’articolo 7a capoverso 3 della legge.
+2 La convenzione sulle prestazioni precisa in particolare:
+
+a.
+
+l’entità dell’attività d’ispezione;
+
+b.
+
+il finanziamento da parte della Confederazione;
 
 c.
 
@@ -650,8 +653,6 @@ l’obbligo di presentare un rapporto;
 f.
 
 la durata della convenzione e la denuncia.
-
-823.201
 
 3 La convenzione sulle prestazioni può inoltre stabilire indicatori a cui riferirsi per
 valutare le prestazioni e i risultati.
@@ -718,7 +719,7 @@ tra le autorità cantonali e gli interlocutori sociali.
 
 Mercato del lavoro e occasioni di lavoro
 
-Sezione 5:26 Numero di controlli
+Sezione 5:27 Numero di controlli
 Art. 16e
 Gli organi paritetici incaricati dell’esecuzione di contratti collettivi di lavoro e le
 commissioni tripartite incaricate dell’attività di ispezione conformemente all’articolo 7a della legge devono eseguire in totale 27 000 controlli all’anno. Il numero di
@@ -734,9 +735,9 @@ Art. 17
 
 DEFR è l’autorità federale competente per trattare i litigi che sorgono
 dall’esecuzione di controlli da parte della commissione tripartita ai sensi
-dell’articolo 360b capoverso 5 CO27.28
+dell’articolo 360b capoverso 5 CO28.29
 
-Art. 17a29
+Art. 17a30
 
 Elenco dei datori di lavoro sanzionati
 
@@ -757,14 +758,14 @@ divieto temporaneo di offrire i propri servizi in Svizzera.
 Capitolo 5: Disposizioni finali
 Sezione 1: Modifica del diritto previgente
 Art. 18
-…30
+…31
 
-26
 27
 28
-
 29
+
 30
+31
 
 10
 
@@ -791,9 +792,9 @@ Art. 19
 
 Mercato del lavoro e occasioni di lavoro
 
-Allegato31
+Allegato32
 
-31
+32
 
 12
 
