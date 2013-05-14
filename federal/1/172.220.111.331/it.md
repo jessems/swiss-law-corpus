@@ -1,0 +1,44 @@
+---
+jurisdiction: "CH"
+sr: "172.220.111.331"
+eli: "https://fedlex.data.admin.ch/eli/cc/2013/278"
+title: "Ordinanza del DDPS del 25 aprile 2013 sulla riduzione della continuazione del pagamento dello stipendio durante il congedo di prepensionamento"
+lang: "it"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/278/20130515/it/xml/fedlex-data-admin-ch-eli-cc-2013-278-20130515-it-xml-5.xml"
+format: "akn"
+---
+
+172.220.111.331
+
+Ordinanza del DDPS<br>sulla riduzione della continuazione del pagamento dello stipendio durante il congedo di prepensionamento
+
+del 25 aprile 2013 (Stato 15 maggio 2013)
+
+Il Dipartimento federale della difesa, della protezione della popolazione e<br>dello sport (DDPS),
+
+visto l’articolo 34*a* capoverso 2 dell’ordinanza del 3 luglio 2001[^1] <br>sul personale federale (OPers),
+
+ordina:
+
+###### Art. 1 Campo d’applicazione
+
+<sup>1</sup> La presente ordinanza è applicabile agli impiegati che hanno esercitato una delle funzioni di cui all’articolo 33 capoverso 1 lettere a e c OPers e che inizieranno il congedo di prepensionamento a partire dal 1° luglio 2015.
+
+<sup>2</sup> Non è applicabile agli impiegati di cui all’articolo 116*c* capoverso 2 OPers.
+
+###### Art. 2 Riduzione della continuazione del pagamento dello stipendio
+
+<sup>1</sup> Se l’impiegato ha esercitato le funzioni di cui sopra per meno di 33 anni di servizio a partire dalla conclusione della sua istruzione di base specifica, la continuazione del pagamento dello stipendio durante il congedo di prepensionamento viene diminuita del 2,75 per cento per ogni anno di servizio intero mancante.
+
+<sup>2</sup> In caso di meno di 10 anni di servizio in suddette funzioni non è versata alcuna continuazione del pagamento dello stipendio.
+
+###### Art. 3 Reintegrazione
+
+Se una persona assume nuovamente una suddetta funzione, le vengono conteggiati gli anni di servizio precedentemente prestati in una di dette funzioni, se non sono già stati saldati.
+
+###### Art. 4 Entrata in vigore
+
+La presente ordinanza entra in vigore il 15 maggio 2013.
+
+[^1]: RS 172.220.111.3
