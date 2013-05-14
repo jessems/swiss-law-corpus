@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130101-fr-pdf-a.pdf"
+version: "2013-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les travailleurs détachés en Suisse
 823.201
 
 (Odét)
-du 21 mai 2003 (Etat le 1er janvier 2013)
+du 21 mai 2003 (Etat le 15 mai 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 4, 6, 7, 9, 14 et 15 de la loi fédérale du 8 octobre 1999
@@ -270,6 +270,8 @@ Introduite par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv.
 
 Marché du travail et possibilité de travail
 
+abis.6 le salaire horaire brut versé par l’employeur pour la prestation de services
+fournie en Suisse;
 b.
 
 la date du début des travaux et leur durée prévisible;
@@ -299,10 +301,10 @@ dans le pays de provenance.
 confirmation est soumise à émolument.
 7 L’art. 19 de l’ordonnance du 23 novembre 1994 sur le Registre central des étran-
 
-gers6 est applicable.
+gers7 est applicable.
 8 L’art. 18 de l’ordonnance du 12 avril 2006 sur le système d’information central sur
 
-la migration (ordonnance SYMIC)7 est applicable.8
+la migration (ordonnance SYMIC)8 est applicable.9
 Art. 7
 
 Exceptions à l’annonce obligatoire
@@ -320,13 +322,27 @@ Art. 8
 Les organes de contrôle peuvent exiger de l’employeur étranger qu’il prouve par un
 document qu’il a effectivement versé des contributions sociales à l’étranger en
 faveur de ses travailleurs:
-
 6
-
 7
+
 8
+9
 
 4
+
+Introduite par le ch. I de l’O du 16 avril 2013, en vigueur depuis le 15 mai 2013
+(RO 2013 1259).
+[RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
+art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321. RO 2006 1945 art. 23].
+Voir actuellement O du 12 avril 2006 sur le système d’information central sur la
+migration (RS 142.513).
+RS 142.513
+Introduit par le ch. 11 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
+
+Travailleurs détachés. O
+
+823.201
 
 a.
 
@@ -338,28 +354,16 @@ b.
 si l’employeur n’a pas satisfait spontanément ou n’a satisfait que de façon
 incomplète à l’obligation d’annoncer visée à l’art. 6 de la loi;
 
-[RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
-art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321. RO 2006 1945 art. 23].
-Voir actuellement O du 12 avril 2006 sur le système d’information central sur la
-migration (RS 142.513).
-RS 142.513
-Introduit par le ch. 11 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
-central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
-
-Travailleurs détachés. O
-
 c.
-
-823.201
 
 si d’autres éléments amènent l’autorité à douter que l’employeur ait respecté
 la loi.
 
 Chapitre 2
 
-Financement des commissions paritaires9
+Financement des commissions paritaires10
 
-Art. 8a10
+Art. 8a11
 
 Contributions aux frais de contrôle et d’exécution
 
@@ -370,28 +374,24 @@ force obligatoire (CCT). Ils s’acquitteront envers les organes paritaires inst
 la CCT de la totalité des contributions dues par les employeurs et par les travailleurs.
 Art. 9
 
-Indemnisation des partenaires sociaux11
+Indemnisation des partenaires sociaux12
 
 1 Les partenaires sociaux parties à une CCT déclarée de force obligatoire ont droit à
 
 l’indemnisation des frais qu’entraîne pour eux l’application de la loi en sus de
-l’exécution habituelle de la CCT.12
+l’exécution habituelle de la CCT.13
 1bis Ils ont droit à l’indemnisation des frais non couverts qu’entraîne pour eux, dans
 l’exécution de la CCT, le contrôle des prises d’emploi soumises à l’obligation
 d’annonce en vertu de l’art. 9, al. 1bis, de l’ordonnance du 22 mai 2002 sur
-l’introduction à la libre circulation des personnes13.14
+l’introduction à la libre circulation des personnes14.15
 2 L’indemnité prévue par les al. 1 et 1bis est prise en charge par la Confédération s’il
 s’agit d’une déclaration de force obligatoire prononcée par la Confédération et par le
 canton qui a rendu la décision s’il s’agit d’une déclaration de force obligatoire
-cantonale.15
+cantonale.16
 3 Le montant et les modalités du droit à l’indemnité prévue aux al. 1 et 1bis sont
 
 fixés, selon les cas, soit par la Direction du travail du Secrétariat d’Etat à l’économie
 (SECO), soit par l’autorité désignée à cet effet par le canton. L’indemnité est calculée sur la base du coût des tâches d’exécution concernées. Les autorités peuvent
-conclure des accords de prestations avec les partenaires sociaux. Les art. 16b, al. 2 et
-3, et 16c, let. c à h s’appliquent par analogie.16
-
-9
 10
 11
 12
@@ -412,14 +412,15 @@ Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2
 (RO 2009 5655).
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5655).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5655).
 
 5
 
 823.201
 
 Marché du travail et possibilité de travail
+
+conclure des accords de prestations avec les partenaires sociaux. Les art. 16b, al. 2 et
+3, et 16c, let. c à h s’appliquent par analogie.17
 
 Chapitre 3
 Section 1
@@ -432,7 +433,7 @@ Art. 10
 Nomination
 
 La Confédération et les cantons désignent les représentants des partenaires sociaux
-au sein des commissions tripartites parmi les personnes proposées par les associations représentatives des employeurs et des travailleurs, pour autant que ces dernières aient fait usage de leur droit de faire des propositions (360b, al. 2, CO17).
+au sein des commissions tripartites parmi les personnes proposées par les associations représentatives des employeurs et des travailleurs, pour autant que ces dernières aient fait usage de leur droit de faire des propositions (360b, al. 2, CO18).
 Art. 11
 
 Tâches des commissions tripartites
@@ -442,6 +443,7 @@ Tâches des commissions tripartites
 17
 18
 19
+20
 
 6
 
@@ -459,8 +461,8 @@ canton;
 c.
 
 observer le marché du travail et constater les abus au sens des art. 360a,
-al. 1, et 360b, al. 3, CO18 et de l’art. 1a de la loi fédérale du 28 septembre
-1956 permettant d’étendre le champ d’application de la convention collective de travail19;
+al. 1, et 360b, al. 3, CO19 et de l’art. 1a de la loi fédérale du 28 septembre
+1956 permettant d’étendre le champ d’application de la convention collective de travail20;
 
 d.
 
@@ -489,20 +491,21 @@ i.
 
 examiner les possibilités d’abus ou d’infraction, tels les faux indépendants,
 les séjours inférieurs à trois mois, etc.;
-
-j.
-
-collaborer avec la Confédération et les autres autorités;
-
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5655).
 RS 220
 RS 220
 RS 221.215.311
 
 Travailleurs détachés. O
 
-k.
-
 823.201
+
+j.
+
+collaborer avec la Confédération et les autres autorités;
+
+k.
 
 rédiger un rapport annuel d’activité à l’attention de la Direction du travail du
 Secrétariat d’Etat à l’économie.
@@ -579,17 +582,17 @@ la commission tripartite fédérale.
 2 La commission tripartite fédérale se compose de 18 membres, à savoir de six
 
 représentants des associations de travailleurs, de six représentants des associations
-d’employeurs ainsi que de trois représentants de la Confédération et de trois représentants des cantons.20
+d’employeurs ainsi que de trois représentants de la Confédération et de trois représentants des cantons.21
 3 La représentation de la Confédération est composée d’une personne de l’Office
 
-fédéral des migrations et de deux personnes de la Direction du travail du SECO.21
+fédéral des migrations et de deux personnes de la Direction du travail du SECO.22
 4 La commission tripartite fédérale est placée sous la présidence d’un membre de la
 
 Direction du travail du SECO La Direction en assure aussi le secrétariat. La commission se constitue elle-même. Elle édicte un règlement qui fixe les modalités de
 son organisation et notamment ses compétences, celles des sous-commissions, des
-membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)22.23
+membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)23.24
 
-Section 424
+Section 425
 
 Inspecteurs
 
@@ -599,12 +602,12 @@ Volume de l’activité d’inspection
 
 Le volume de l’activité d’inspection visé à l’art. 7a de la loi est déterminé en fonction des éléments suivants:
 
-20
 21
 22
-
 23
+
 24
+25
 
 8
 
@@ -648,7 +651,7 @@ Travailleurs détachés. O
 f.
 
 collaboration mise en place entre le canton et les partenaires sociaux dans le
-but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360b, al. 3, CO25;
+but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360b, al. 3, CO26;
 
 g.
 
@@ -696,7 +699,7 @@ Tâches de l’inspection
 
 Les activités de l’inspection portent sur les tâches suivantes:
 
-25
+26
 
 a.
 
@@ -755,7 +758,7 @@ ne sont en revanche pas pris en compte.
 
 et les partenaires sociaux a été fixée.
 
-Section 526
+Section 527
 
 Nombre de contrôles
 
@@ -776,9 +779,9 @@ Art. 17
 tion du travail du Secrétariat d’Etat à l’économie.
 2 L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution
 
-de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO27 est le
-DEFR.28
-Art. 17a29
+de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO28 est le
+DEFR.29
+Art. 17a30
 
 Liste des employeurs sanctionnés
 
@@ -794,11 +797,11 @@ b.
 interdiction temporaire d’offrir leurs services en Suisse.
 
 2 Les sanctions sont biffées de la liste cinq ans après leur prononcé.
-26
 27
 28
-
 29
+
+30
 
 10
 
@@ -822,18 +825,7 @@ Dispositions finales
 Modification du droit en vigueur
 
 Art. 18
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers30
-Art. 2, al. 1, let. e
-…
-Art. 4, al. 1, let. m
-…
-Art. 7, al. 2, let. h
-…
-2. Ordonnance du 20 mai 1987 sur les taxes perçues en application de la loi
-fédérale sur le séjour et l’établissement des étrangers (Tarif des taxes LSEE)31
-Art. 12, al. 1, let. n
-…
+…31
 
 Section 2
 
@@ -843,15 +835,9 @@ Art. 19
 1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er juin 2003.
 2 Les art. 1 à 9, 17 et 18 entrent en vigueur le 1er juin 2004.
 
-30
-
 31
 
-[RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3,
-2003 1380 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321.
-RO 2006 1945 art. 23]
-[RO 1987 784, 1995 5266, 1998 847, 2002 3985, 2004 1569 ch. II 4,
-2006 1945 annexe 3 ch. 3 3363 4869 ch. I 1. RO 2007 5561 art. 14]
+Les mod. peuvent être consultées au RO 2003 1380.
 
 11
 
