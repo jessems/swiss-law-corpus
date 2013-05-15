@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "440.110"
 title: "Statut der Universität Basel"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.110/versions/2204/show_as_json"
+version: "2013-05-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.110/versions/2579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut der Universität Basel
 
 (Universitätsstatut)
 
-Vom 3. Mai 2012 (Stand 1. August 2012)
+Vom 3. Mai 2012 (Stand 16. Mai 2013)
 
 Der Universitätsrat,
 
@@ -74,9 +74,9 @@ beschliesst:
 | Gruppierung I: | Inhaberinnen und Inhaber von Professuren, Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track, Förderungsprofessorinnen und Förderungsprofessoren des SNF; |
 |---|---|
 | Gruppierung II: | Assistenzprofessorinnen und Assistenzprofessoren ohne Tenure Track, Universitätsdozierende, Titularprofessorinnen und Titularprofessoren, Privatdozentinnen und Privatdozenten sowie wissenschaftliche Mitarbeiterinnen und Mitarbeiter mit Lehrverpflichtung; |
-| Gruppierung III: | Assistierende und Doktorierende der Universität Basel; |
+| Gruppierung III: | Doktorierende und Postdoktorierende der Universität Basel; \* |
 | Gruppierung IV: | Wissenschaftliche, technische und administrative Mitarbeiterinnen und Mitarbeiter ohne Lehrverpflichtung; |
-| Gruppierung V: | Studierende. |
+| Gruppierung V: | Studierende in BA und MA-Studiengängen. \* |
 
 <sup>6</sup> Universitätsangehörige können nur einer Gruppierung angehören.
 
@@ -346,37 +346,29 @@ beschliesst:
 
 ###### § 22 Assistierendenvereinigung (avuba)
 
-<sup>1</sup> Unter dem Namen Assistierendenvereinigung der Universität Basel («avuba») besteht eine Körperschaft der Assistierenden der Universität Basel. Sie organisiert sich nach dem Vereinsrecht gemäss ZGB.
+<sup>1</sup> Unter dem Namen Assistierendenvereinigung der Universität Basel («avuba») besteht eine Körperschaft der Doktorierenden und Postdoktorierenden der Universität Basel. Sie organisiert sich nach dem Vereinsrecht gemäss ZGB. \*
 
-<sup>2</sup> Mit ihrer Anstellung werden die Assistierenden der Universität Basel automatisch Mitglied der «avuba».
+<sup>2</sup> Mit ihrer Anstellung bzw. Immatrikulation werden Doktorierende und Postdoktorierende der Universität Basel automatisch Mitglied der «avuba». \*
 
-<sup>3</sup> Assistierende, die der «avuba» nicht angehören wollen, melden dies der Universität, sofern sie nicht schon im Rahmen des Anstellungsprozesses auf die Mitgliedschaft verzichtet haben.
+<sup>3</sup> Doktorierende und Postdoktorierende, die der «avuba» nicht angehören wollen, teilen dies dem Rektorat schriftlich mit. Sie verzichten damit auf ihre Mitwirkungsrechte. \*
 
 <sup>4</sup> Die «avuba» vertritt die Interessen Ihrer Mitglieder und des wissenschaftlichen Nachwuchses in der Regenz und, in Übereinstimmung mit deren Reglementen, den Fakultäts- und Departementsgremien und den universitären Kommissionen sowie gegenüber den Behörden und der Öffentlichkeit. Weitere Aufgaben werden in einer Leistungsvereinbarung mit dem Rektorat festgelegt.
 
-<sup>5</sup> Die «avuba» bietet Dienstleistungen für die Assistierenden an.
+<sup>5</sup> Die «avuba» bietet Dienstleistungen für Doktorierende und Postdoktorierende an. \*
 
 <sup>6</sup> Die «avuba» verfügt zur Erfüllung ihrer Aufgaben über Mittel aus dem Globalbudget der Universität, aus den Beiträgen ihrer Mitglieder sowie aus sonstigen Einnahmen.
 
-###### § 23 Rekurskommission 1
+###### § 23 \* Rekurskommission
 
-<sup>1</sup> Die Rekurskommission 1 ist eine weisungsungebundene Gerichtsinstanz, welche für Beschwerden gegen Verfügungen aller inneruniversitären Organe, vorbehältlich Examenssachen (§ 24), zuständig ist.
+<sup>1</sup> Die Rekurskommission ist eine weisungsungebundene Gerichtsinstanz, welche für Beschwerden gegen Verfügungen aller inneruniversitären Organe zuständig ist.
 
-<sup>2</sup> Sie setzt sich aus 6 Mitgliedern zusammen, von denen 5 stimmberechtigt sind und eines beratend mitwirkt. Sie werden vom Universitätsrat auf eine Amtsdauer von je 4 Jahren gewählt und dürfen nicht der Universität angehören. Die juristische Sekretärin bzw. der juristische Sekretär ist Mitglied mit beratender Stimme. Die Rekurskommission 1 bestimmt das juristische Sekretariat.
+<sup>2</sup> Sie setzt sich aus 6 Mitgliedern zusammen, von denen 5 stimmberechtigt sind und eines beratend mitwirkt. Sie werden vom Universitätsrat auf eine Amtsdauer von je 4 Jahren gewählt und dürfen nicht der Universität angehören. Die juristische Sekretärin bzw. der juristische Sekretär ist Mitglied mit beratender Stimme. Die Rekurskommission bestimmt das juristische Sekretariat.
 
-<sup>3</sup> Die Leitung der Rekurskommission 1 obliegt einer Gerichtspräsidentin bzw. einem Gerichtspräsidenten.
+<sup>3</sup> Die Leitung der Rekurskommission obliegt einer Gerichtspräsidentin bzw. einem Gerichtspräsidenten.
 
-<sup>4</sup> Die Rekurskommission 1 ist beschlussfähig mit mindestens 3 stimmberechtigten Mitgliedern.
+<sup>4</sup> Die Rekurskommission ist beschlussfähig mit mindestens 3 stimmberechtigten Mitgliedern.
 
-###### § 24 Rekurskommission 2 – Examenssachen
-
-<sup>1</sup> Die Rekurskommission 2 ist eine weisungsungebundene Gerichtsinstanz, welche für Beschwerden in Examenssachen zuständig ist. Sie entscheidet endgültig.
-
-<sup>2</sup> Sie setzt sich aus 6 Mitgliedern zusammen, von denen 5 stimmberechtigt sind und eines beratend mitwirkt. Sie werden vom Universitätsrat auf eine Amtsdauer von je 4 Jahren gewählt und dürfen nicht der Universität angehören. Die juristische Sekretärin bzw. der juristische Sekretär ist Mitglied mit beratender Stimme. Die Rekurskommission 2 bestimmt das juristische Sekretariat.
-
-<sup>3</sup> Die Leitung der Rekurskommission 2 obliegt einer Gerichtspräsidentin bzw. einem Gerichtspräsidenten.
-
-<sup>4</sup> Die Rekurskommission 2 ist beschlussfähig mit mindestens 3 stimmberechtigten Mitgliedern.
+###### § 24 \* …
 
 # 3. Teil: Berufungen, Wahlen und Abstimmungen, Konstituierende Versammlung von universitären Gliederungseinheiten
 
@@ -384,7 +376,7 @@ beschliesst:
 
 <sup>1</sup> Die Verfahren zur Berufung von Professorinnen und Professoren werden von der Fakultät in Absprache mit dem Rektorat und auf der Basis von Freigabebeschlüsse des Universitätsrates aus der Behandlung der Entwicklungs- und Strukturplänen ausgelöst. Verantwortlich für die Durchführung der Berufungsverfahren sind die Fakultäten. Die Wahl der Inhaberinnen bzw. Inhaber von strukturellen Professuren erfolgt durch den Universitätsrat.
 
-<sup>2</sup> Der Ablauf des Berufungsverfahrens ist in einer Ordnung geregelt, die vom Universitätsrat erlassen wird.
+<sup>2</sup> Der Ablauf des Berufungsverfahrens ist in einer Ordnung[^2] geregelt, die vom Universitätsrat erlassen wird.
 
 <sup>3</sup> Für die klinischen Professuren in der Medizinischen Fakultät werden Berufungsabläufe mit den anstellenden Spitälern koordiniert.
 
@@ -407,10 +399,10 @@ beschliesst:
 - a) In der konstituierenden Versammlung der Fakultät
   -  entspricht die Gesamtzahl der Professuren 55% der Sitze;
   -  entfallen 25% der Sitze auf die Gruppierung II und
-  -  je 10% der Sitze auf die Assistierenden und die Studierenden.
+  -  je 10% der Sitze auf die Doktorierenden/Postdoktorierenden und die Studierenden.
 - b) In der konstituierenden Versammlung des Departements
   -  entspricht die Gesamtzahl der Professuren 60% der Sitze;
-  -  entfallen je 10% der Sitze auf die Gruppierung II, die Assistierenden, die administrativen und technischen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden.
+  -  entfallen je 10% der Sitze auf die Gruppierung II, die Doktorierenden und Postdoktorierenden, die administrativen und technischen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden.
 
 <sup>3</sup> Jede Gruppierung ist durch mindestens eine Person vertreten. Besteht in einer Gliederungseinheit eine Gruppierung nicht, wird deren Prozentanteil im gleichen Verhältnis auf die übrigen Gruppierungen aufgeteilt.
 
@@ -449,11 +441,32 @@ KB 20.06.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.05.2012 | 01.08.2012 | Erlass | Erstfassung | KB 20.06.2012 |
+| 25.04.2013 | 16.05.2013 | § 4 Abs. 5, Tabelle, "Gruppierung III:" / "" | geändert | - |
+| 25.04.2013 | 16.05.2013 | § 4 Abs. 5, Tabelle, "Gruppierung V:" / "" | geändert | - |
+| 25.04.2013 | 16.05.2013 | § 22 Abs. 1 | geändert | - |
+| 25.04.2013 | 16.05.2013 | § 22 Abs. 2 | geändert | - |
+| 25.04.2013 | 16.05.2013 | § 22 Abs. 3 | geändert | - |
+| 25.04.2013 | 16.05.2013 | § 22 Abs. 5 | geändert | - |
+| 25.04.2013 | 16.05.2013 | § 23 | totalrevidiert | - |
+| 25.04.2013 | 16.05.2013 | § 24 | aufgehoben | - |
+| 25.04.2013 | 16.05.2013 | § 27 Abs. 2, lit. a), ac) | geändert | - |
+| 25.04.2013 | 16.05.2013 | § 27 Abs. 2, lit. b), bb) | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2012 | 01.08.2012 | Erstfassung | KB 20.06.2012 |
+| § 4 Abs. 5, Tabelle, "Gruppierung III:" / "" | 25.04.2013 | 16.05.2013 | geändert | - |
+| § 4 Abs. 5, Tabelle, "Gruppierung V:" / "" | 25.04.2013 | 16.05.2013 | geändert | - |
+| § 22 Abs. 1 | 25.04.2013 | 16.05.2013 | geändert | - |
+| § 22 Abs. 2 | 25.04.2013 | 16.05.2013 | geändert | - |
+| § 22 Abs. 3 | 25.04.2013 | 16.05.2013 | geändert | - |
+| § 22 Abs. 5 | 25.04.2013 | 16.05.2013 | geändert | - |
+| § 23 | 25.04.2013 | 16.05.2013 | totalrevidiert | - |
+| § 24 | 25.04.2013 | 16.05.2013 | aufgehoben | - |
+| § 27 Abs. 2, lit. a), ac) | 25.04.2013 | 16.05.2013 | geändert | - |
+| § 27 Abs. 2, lit. b), bb) | 25.04.2013 | 16.05.2013 | geändert | - |
 
 [^1]: SG 442.400.
+[^2]: § 25 Abs. 2: Berufungsordnung der Universität Basel vom 25. 4. 2013, einzusehen unter http://www.unibs.ch, "Dokumente", "Rechtserlasse".
