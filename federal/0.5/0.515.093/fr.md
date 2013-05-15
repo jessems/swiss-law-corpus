@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convention du 30 mai 2008 sur les armes à sous-munitions"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20130101-fr-pdf-a.pdf"
+version: "2013-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20130516/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20130516-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 16 mars 20121
 Instrument de ratification déposé par la Suisse le 17 juillet 2012
 Entrée en vigueur pour la Suisse le 1er janvier 2013
 
-(Etat le 1er janvier 2013)
+(Etat le 16 mai 2013)
 
 Les Etats parties à la présente Convention,
 profondément préoccupés par le fait que les populations civiles et les personnes
@@ -898,7 +898,7 @@ français et russe sont également authentiques.
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-Champ d’application le 20 septembre 20125
+Champ d’application le 16 mai 20135
 Etats parties
 
 Ratification
@@ -907,9 +907,12 @@ Adhésion (A)
 Afghanistan
 Albanie
 Allemagne
+Andorre
 Antigua-et-Barbuda
+Australie
 Autriche
 Belgique*
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Bulgarie
@@ -935,22 +938,21 @@ Guinée-Bissau
 Honduras
 Hongrie
 Iles Cook
+Iraq
 Irlande
 Italie
 Japon
 Laos
-Lesotho
-Liban
-Lituanie*
-Luxembourg
-Macédoine
 
 8 septembre
 16 juin
 8 juillet
+9 avril
 23 août
+8 octobre
 2 avril
 22 décembre
+30 avril
 7 septembre
 27 juin
 6 avril
@@ -976,15 +978,11 @@ Macédoine
 21 mars
 3 juillet
 23 août
+14 mai
 3 décembre
 21 septembre
 14 juillet
 18 mars
-28 mai
-5 novembre
-24 mars
-10 juillet
-8 octobre
 
 5
 
@@ -995,9 +993,12 @@ Entrée en vigueur
 2011
 2009
 2009
+2013 A
 2010
+2012
 2009
 2009
+2013
 2010
 2011
 2011
@@ -1023,12 +1024,8 @@ Entrée en vigueur
 2012
 2012
 2011
+2013
 2008
-2011
-2009
-2009
-2010
-2010
 2011
 2009
 2009
@@ -1036,9 +1033,12 @@ Entrée en vigueur
 1er mars
 1er août
 1er août
+1er octobre
 1er février
+1er avril
 1er août
 1er août
+1er octobre
 1er mars
 1er décembre
 1er octobre
@@ -1064,22 +1064,21 @@ Entrée en vigueur
 1er septembre
 1er janvier
 1er février
+1er novembre
 1er août
 1er mars
 1er août
 1er août
-1er novembre
-1er juin
-1er septembre
-1er août
-1er août
 
 2012
 2010
 2010
+2013
 2011
+2013
 2010
 2010
+2013
 2011
 2011
 2011
@@ -1105,16 +1104,13 @@ Entrée en vigueur
 2012
 2013
 2012
+2013
 2010
 2012
 2010
 2010
-2010
-2011
-2011
-2010
-2010
 
+RO 2012 5385, 2013 2093.
 Une version du champ d´application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1127,6 +1123,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Lesotho
+Liban
+Liechtenstein
+Lituanie*
+Luxembourg
+Macédoine
 Malawi
 Mali
 Malte
@@ -1136,6 +1140,7 @@ Moldova
 Monaco
 Monténégro
 Mozambique
+Nauru
 Nicaragua
 Niger
 Norvège*
@@ -1144,6 +1149,7 @@ Panama
 Pays-Bas
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
+Pérou
 Portugal
 Royaume-Uni
 République dominicaine
@@ -1159,12 +1165,18 @@ Suisse*
 Suède
 Swaziland
 Sénégal
+Tchad
 Togo
 Trinité-et-Tobago
 Tunisie
 Uruguay
-Zambie
 
+28 mai
+5 novembre
+4 mars
+24 mars
+10 juillet
+8 octobre
 7 octobre
 30 juin
 24 septembre
@@ -1174,6 +1186,7 @@ Zambie
 21 septembre
 25 janvier
 14 mars
+4 février
 2 novembre
 2 juin
 3 décembre
@@ -1181,6 +1194,12 @@ Zambie
 29 novembre
 23 février
 
+2010
+2010
+2013
+2011
+2009
+2009
 2009
 2010
 2009
@@ -1190,6 +1209,7 @@ Zambie
 2010
 2010
 2011
+2013
 2009
 2009
 2008
@@ -1197,6 +1217,12 @@ Zambie
 2010
 2011
 
+1er novembre
+1er juin
+1er septembre
+1er septembre
+1er août
+1er août
 1er août
 1er décembre
 1er août
@@ -1210,9 +1236,16 @@ Zambie
 1er août
 1er août
 1er août
+1er août
 1er mai
 1er août
 
+2010
+2011
+2013
+2011
+2010
+2010
 2010
 2010
 2010
@@ -1222,6 +1255,7 @@ Zambie
 2011
 2010
 2011
+2013
 2010
 2010
 2010
@@ -1230,6 +1264,7 @@ Zambie
 2011
 
 23 février
+26 septembre
 9 mars
 4 mai
 20 décembre
@@ -1245,13 +1280,14 @@ Zambie
 23 avril
 13 septembre
 3 août
+26 mars
 22 juin
 21 septembre
 28 septembre
 24 septembre
-12 août
 
 2011
+2012
 2011
 2010
 2011
@@ -1267,13 +1303,14 @@ Zambie
 2012
 2011 A
 2011
+2013
 2012
 2011 A
 2010
-2009
 2009
 
 1er août
+1er mars
 1er septembre
 1er novembre
 1er juin
@@ -1289,13 +1326,14 @@ Zambie
 1er octobre
 1er mars
 1er février
+1er septembre
 1er décembre
 1er mars
 1er mars
 1er août
-1er août
 
 2011
+2013
 2011
 2010
 2012
@@ -1311,11 +1349,25 @@ Zambie
 2012
 2012
 2012
+2013
 2012
 2012
 2011
 2010
-2010
+21
+
+0.515.093
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Zambie
+
+12 août
 
 *
 
@@ -1324,19 +1376,19 @@ b
 
 Entrée en vigueur
 
+2009
+
+1er août
+
+2010
+
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
-Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site
+Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
 Internet des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 La Convention ne s’applique pas aux îles Féroé.
 La Convention ne s’applique pas aux Tokélaou.
-
-21
-
-0.515.093
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Déclaration
 Suisse
