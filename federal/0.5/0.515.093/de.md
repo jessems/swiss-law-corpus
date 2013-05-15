@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Übereinkommen vom 30. Mai 2008 über Streumunition"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20130101-de-pdf-a.pdf"
+version: "2013-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20130516/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20130516-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 16. März 20122
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Juli 2012
 Für die Schweiz in Kraft getreten am 1. Januar 2013
 
-(Stand am 1. Januar 2013)
+(Stand am 16. Mai 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 tief besorgt darüber, dass die Zivilbevölkerung und einzelne Zivilpersonen weiterhin die Hauptleidtragenden von bewaffneten Konflikten sind;
@@ -338,8 +338,7 @@ Kriegsverhütung. Gesetze nd Gebräuche des Krieges. Neutralität.
 betreffende Vertragsstaat auf dem nächsten Treffen der Vertragsstaaten eine
 Einhaltungserklärung vor.
 2. Bei der Erfüllung seiner Verpflichtungen nach Absatz 1 trifft jeder Vertragsstaat
-unter Berücksichtigung der Bestimmungen des Artikels 6 über internationale
-Zusammenarbeit und Hilfe so bald wie möglich folgende Massnahmen:
+unter Berücksichtigung der Bestimmungen des Artikels 6 über internationale Zusammenarbeit und Hilfe so bald wie möglich folgende Massnahmen:
 (a) Untersuchung, Bewertung und Aufzeichnung der von Streumunitionsrückständen ausgehenden Bedrohung, wobei er alles unternimmt, um alle durch
 Streumunition kontaminierten Gebiete unter seiner Hoheitsgewalt oder Kontrolle zu identifizieren;
 (b) Einschätzung der Erfordernisse hinsichtlich Kennzeichnung, Schutz von
@@ -626,8 +625,7 @@ dienlichen Informationen vor.
 3. Erhält der ersuchende Vertragsstaat innerhalb dieses Zeitraums keine Antwort
 über den Generalsekretär der Vereinten Nationen oder hält er die Antwort auf das
 Ersuchen um Klarstellung für unbefriedigend, so kann er die Angelegenheit über
-den Generalsekretär der Vereinten Nationen dem nächsten Treffen der Vertragsstaaten vorlegen. Der Generalsekretär der Vereinten Nationen übermittelt die Vorlage, einschliesslich aller sachdienlichen Informationen zu dem Ersuchen um Klarstellung, an alle Vertragsstaaten. Diese Informationen werden dem ersuchten
-Vertragsstaat vorgelegt, der ein Recht auf Abgabe einer Stellungnahme hat.
+den Generalsekretär der Vereinten Nationen dem nächsten Treffen der Vertragsstaaten vorlegen. Der Generalsekretär der Vereinten Nationen übermittelt die Vorlage, einschliesslich aller sachdienlichen Informationen zu dem Ersuchen um Klarstellung, an alle Vertragsstaaten. Diese Informationen werden dem ersuchten Vertragsstaat vorgelegt, der ein Recht auf Abgabe einer Stellungnahme hat.
 4. Bis zur Einberufung eines Treffens der Vertragsstaaten kann jeder betroffene
 Vertragsstaat den Generalsekretär der Vereinten Nationen ersuchen, zur Erleichterung der Klarstellung, um die ersucht wurde, seine guten Dienste zu leisten.
 5. Ist dem Treffen der Vertragsstaaten eine Angelegenheit nach Absatz 3 vorgelegt
@@ -884,7 +882,7 @@ Schweiz: Depositar
 
 Streumunition. Übereink.
 
-Geltungsbereich am 20. September 201210
+Geltungsbereich am 16. Mai 201310
 Vertragsstaaten
 
 Ratifikation
@@ -894,8 +892,11 @@ Inkrafttreten
 
 Afghanistan
 Albanien
+Andorra
 Antigua und Barbuda
+Australien
 Belgien*
+Bolivien
 Bosnien und Herzegowina
 Botsuana
 Bulgarien
@@ -918,6 +919,7 @@ Guatemala
 Guinea-Bissau
 Heiliger Stuhl*
 Honduras
+Irak
 Irland
 Italien
 Japan
@@ -926,19 +928,19 @@ Kap Verde
 Komoren
 Kroatien
 Laos
-Lesotho
-Libanon
-Litauen*
-Luxemburg
-Malawi
-Mali
 
 8. September 2011
 16. Juni
 2009
+9. April
+2013 B
 23. August
 2010
+8. Oktober
+2012
 22. Dezember 2009
+30. April
+2013
 7. September 2010
 27. Juni
 2011
@@ -975,6 +977,8 @@ Mali
 3. Dezember 2008
 21. März
 2012
+14. Mai
+2013
 3. Dezember 2008
 21. September 2011
 14. Juli
@@ -989,26 +993,21 @@ Mali
 2009
 18. März
 2009
-28. Mai
-2010
-5. November 2010
-24. März
-2011
-10. Juli
-2009
-7. Oktober
-2009
-30. Juni
-2010
 
 1. März
 2012
 1. August
 2010
+1. Oktober
+2013
 1. Februar
 2011
+1. April
+2013
 1. August
 2010
+1. Oktober
+2013
 1. März
 2011
 1. Dezember 2011
@@ -1047,6 +1046,7 @@ Mali
 1. August
 2010
 1. September 2012
+1. November 2013
 1. August
 2010
 1. März
@@ -1063,20 +1063,11 @@ Mali
 2010
 1. August
 2010
-1. November 2010
-1. Juni
-2011
-1. September 2011
-1. August
-2010
-1. August
-2010
-1. Dezember 2010
 
 10
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2012 5385 und 2013 2093. Eine aktualisierte Fassung des Geltungsbereichs findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1091,6 +1082,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Lesotho
+Libanon
+Liechtenstein
+Litauen*
+Luxemburg
+Malawi
+Mali
 Malta
 Mauretanien
 Mazedonien
@@ -1099,6 +1097,7 @@ Moldau
 Monaco
 Montenegro
 Mosambik
+Nauru
 Neuseelandb
 Nicaragua
 Niederlande
@@ -1108,6 +1107,7 @@ Niger
 Norwegen*
 Österreich
 Panama
+Peru
 Portugal
 Sambia
 Samoa
@@ -1123,12 +1123,22 @@ St. Vincent und die Grenadinen
 Swasiland
 Togo
 Trinidad und Tobago
+Tschad
 Tschechische Republik
-Tunesien
-Ungarn
-Uruguay
-Vereinigtes Königreich
 
+28. Mai
+2010
+5. November 2010
+4. März
+2013
+24. März
+2011
+10. Juli
+2009
+7. Oktober
+2009
+30. Juni
+2010
 24. September 2009
 1. Februar
 2012
@@ -1143,11 +1153,23 @@ Vereinigtes Königreich
 2010
 14. März
 2011
+4. Februar
+2013
 22. Dezember 2009
 2. November 2009
 23. Februar
 2011
 
+1. November 2010
+1. Juni
+2011
+1. September 2013
+1. September 2011
+1. August
+2010
+1. August
+2010
+1. Dezember 2010
 1. August
 2010
 1. August
@@ -1164,6 +1186,8 @@ Vereinigtes Königreich
 2010
 1. September 2011
 1. August
+2013
+1. August
 2010
 1. August
 2010
@@ -1178,6 +1202,7 @@ Vereinigtes Königreich
 2. April
 2009
 29. November 2010
+26. September 2012
 9. März
 2011
 12. August
@@ -1205,13 +1230,9 @@ Vereinigtes Königreich
 22. Juni
 2012
 21. September 2011 B
+26. März
+2013
 22. September 2011
-28. September 2010
-3. Juli
-2012
-24. September 2009
-4. Mai
-2010
 
 1. August
 2011
@@ -1223,6 +1244,8 @@ Vereinigtes Königreich
 2010
 1. Mai
 2011
+1. März
+2013
 1. September 2011
 1. August
 2010
@@ -1250,8 +1273,35 @@ Vereinigtes Königreich
 1. Dezember 2012
 1. März
 2012
+1. September 2013
 1. März
 2012
+
+22
+
+0.515.093
+
+Streumunition. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Tunesien
+Ungarn
+Uruguay
+Vereinigtes Königreich
+
+28. September 2010
+3. Juli
+2012
+24. September 2009
+4. Mai
+2010
+
 1. März
 2011
 1. Januar
@@ -1265,8 +1315,6 @@ Vereinigtes Königreich
 a
 b
 
-22
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
@@ -1274,10 +1322,6 @@ der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktio
 Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereinkommen gilt nicht für die Färöer.
 Das Übereinkommen gilt nicht für Tokelau.
-
-Streumunition. Übereink.
-
-0.515.093
 
 Erklärung
 Schweiz
