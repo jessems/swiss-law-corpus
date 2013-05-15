@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convenzione del 30 maggio 2008 sulle munizioni a grappolo"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20130101-it-pdf-a.pdf"
+version: "2013-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20130516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20130516-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 16 marzo 20122
 Ratificata con strumenti depositati dalla Svizzera il 17 luglio 2012
 Entrata in vigore per la Svizzera il 1° gennaio 2013
 
-(Stato 1° gennaio 2013)
+(Stato 16 maggio 2013)
 
 Gli Stati Parte della presente Convenzione,
 profondamente preoccupati dal fatto che le popolazioni civili e i civili continuano a
@@ -56,7 +56,7 @@ RU 2012 5383
 
 0.515.093
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 richiamando la Convenzione sui diritti delle persone con disabilità che richiede, tra
 l’altro, che gli Stati Parte della stessa si impegnino a garantire e promuovere il pieno
@@ -156,7 +156,7 @@ coinvolte.
 
 4
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 2.
 
@@ -254,7 +254,7 @@ materia di tutela della salute pubblica e dell’ambiente.
 
 0.515.093
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 3. Qualora uno Stato Parte non ritenga di essere in grado di distruggere tutte le
 munizioni a grappolo di cui al paragrafo 1 del presente articolo, o di provvedere alla
@@ -339,7 +339,7 @@ la sua giurisdizione o il suo controllo;
 
 0.515.093
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 (b) valutare e stabilire una graduatoria delle esigenze in termini di segnalazione,
 tutela della popolazione civile, rimozione e distruzione, adottare disposizioni
@@ -422,7 +422,7 @@ quella richiesta e possono proporre dei criteri per la stessa.
 
 0.515.093
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 8. Tale proroga può essere rinnovata per un periodo di massimo cinque anni, su
 presentazione di una nuova domanda conformemente ai paragrafi 5, 6 e 7 del presente articolo. Lo Stato Parte allega alla sua domanda di proroga aggiuntiva le
@@ -511,7 +511,7 @@ destinati ad agevolare la fornitura di assistenza ai sensi del presente articolo
 
 0.515.093
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 10. Ciascuno Stato Parte che cerca di ottenere o riceve assistenza adotta le disposizioni necessarie a facilitare l’attuazione tempestiva ed efficace della presente
 Convenzione, ivi compresa la facilitazione dell’ingresso e dell’uscita del personale,
@@ -595,7 +595,7 @@ ad adottare le misure descritte nel presente paragrafo;
 
 0.515.093
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 (m) la quantità di risorse nazionali, comprese le risorse finanziarie, materiali o in
 natura, assegnate all’attuazione degli articoli 3, 4 e 5 della presente Convenzione; e
@@ -690,7 +690,7 @@ della presente Convenzione;
 
 0.515.093
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 (e) le domande degli Stati Parte in virtù degli articoli 8 e 10 della presente Convenzione; e
 (f) le domande degli Stati Parte previste agli articoli 3 e 4 della presente Convenzione.
@@ -786,7 +786,7 @@ Ratifica, accettazione, approvazione o adesione
 
 0.515.093
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 2. La presente Convenzione è aperta all’adesione di qualsiasi Stato non firmatario.
 3. Gli strumenti di ratifica, accettazione, approvazione o adesione sono depositati
@@ -872,9 +872,9 @@ I testi della presente Convenzione redatti nelle lingue inglese, araba, cinese, 
 
 0.515.093
 
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d’applicazione il 20 settembre 20126
+Campo d’applicazione il 16 maggio 20136
 Stati Parte
 
 Ratifica
@@ -882,9 +882,12 @@ Adesione (A)
 
 Afghanistan
 Albania
+Andorra
 Antigua e Barbuda
+Australia
 Austria
 Belgio*
+Bolivia
 Bosnia ed Erzegovina
 Botswana
 Bulgaria
@@ -893,11 +896,13 @@ Burundi
 Camerun
 Capo Verde
 Ceca, Repubblica
+Ciad
 Cile
 Comore
+Cook, Isole
+Costa d’Avorio
 Costa Rica
 Croazia
-Costa d’Avorio
 Danimarcaa
 Dominicana, Repubblica
 Ecuador
@@ -911,21 +916,17 @@ Grenada
 Guatemala
 Guinea-Bissau
 Honduras
+Iraq
 Irlanda
-Cook, Isole
-Italia
-Laos
-Lesotho
-Libano
-Lituania*
-Lussemburgo
-Macedonia
 
 8 settembre
 16 giugno
+9 aprile
 23 agosto
+8 ottobre
 2 aprile
 22 dicembre
+30 aprile
 7 settembre
 27 giugno
 6 aprile
@@ -934,11 +935,13 @@ Macedonia
 12 luglio
 19 ottobre
 22 settembre
+26 marzo
 16 dicembre
 28 luglio
+23 agosto
+12 marzo
 28 aprile
 17 agosto
-12 marzo
 12 febbraio
 20 dicembre
 11 maggio
@@ -952,15 +955,8 @@ Macedonia
 3 novembre
 29 novembre
 21 marzo
+14 maggio
 3 dicembre
-23 agosto
-21 settembre
-18 marzo
-28 maggio
-5 novembre
-24 marzo
-10 luglio
-8 ottobre
 
 6
 
@@ -970,9 +966,12 @@ Entrata in vigore
 
 2011
 2009
+2013 A
 2010
+2012
 2009
 2009
+2013
 2010
 2011
 2011
@@ -981,11 +980,13 @@ Entrata in vigore
 2012
 2010
 2011
+2013
 2010
 2010
 2011
-2009
 2012
+2011
+2009
 2010
 2011
 2010
@@ -999,25 +1000,24 @@ Entrata in vigore
 2010
 2010
 2012
+2013
 2008
-2011
-2011
-2009
-2010
-2010
-2011
-2009
-2009
 
 1° marzo
 2012
 1° agosto
 2010
+1° ottobre
+2013
 1° febbraio 2011
+1° aprile
+2013
 1° agosto
 2010
 1° agosto
 2010
+1° ottobre
+2013
 1° marzo
 2011
 1° dicembre 2011
@@ -1032,14 +1032,16 @@ Entrata in vigore
 2011
 1° marzo
 2012
+1° settembre 2013
 1° giugno
 2011
 1° gennaio 2011
+1° febbraio 2012
+1° settembre 2012
 1° ottobre
 2011
 1° agosto
 2010
-1° settembre 2012
 1° agosto
 2010
 1° giugno
@@ -1062,24 +1064,11 @@ Entrata in vigore
 1° maggio
 2011
 1° settembre 2012
-1° agosto
-2010
-1° febbraio 2012
-1° marzo
-2012
-1° agosto
-2010
-1° novembre 2010
-1° giugno
-2011
-1° settembre 2011
-1° agosto
-2010
+1° novembre 2013
 1° agosto
 2010
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.eda.admin.ch/vertraege).
+RU 2012 5385 e 2013 2093. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
 
 0.515.093
 
@@ -1090,6 +1079,16 @@ Stati Parte
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Italia
+Laos
+Lesotho
+Libano
+Liechtenstein
+Lituania*
+Lussemburgo
+Macedonia
 Malawi
 Mali
 Malta
@@ -1099,6 +1098,7 @@ Moldova
 Monaco
 Montenegro
 Mozambico
+Nauru
 Nicaragua
 Niger
 Norvegia*
@@ -1107,6 +1107,7 @@ Paesi Bassi
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Panama
+Perù
 Portogallo
 Regno Unito
 Saint Vincent e Grenadine
@@ -1123,11 +1124,15 @@ Svizzera*
 Swaziland
 Togo
 Trinidad e Tobago
-Tunisia
-Ungheria
-Uruguay
-Zambia
 
+21 settembre
+18 marzo
+28 maggio
+5 novembre
+4 marzo
+24 marzo
+10 luglio
+8 ottobre
 7 ottobre
 30 giugno
 24 settembre
@@ -1137,12 +1142,21 @@ Zambia
 21 settembre
 25 gennaio
 14 marzo
+4 febbraio
 2 novembre
 2 giugno
 3 dicembre
 22 dicembre
 23 febbraio
 
+2011
+2009
+2010
+2010
+2013
+2011
+2009
+2009
 2009
 2010
 2009
@@ -1152,29 +1166,58 @@ Zambia
 2010
 2010
 2011
+2013
 2009
 2009
 2008
 2009
 2011
 
-1° agosto
-1° dicembre
-1° agosto
-1° agosto
-1° agosto
-1° agosto
 1° marzo
+2012
 1° agosto
-1° settembre
+2010
+1° novembre 2010
+1° giugno
+2011
+1° settembre 2013
+1° settembre 2011
 1° agosto
+2010
 1° agosto
+2010
 1° agosto
+2010
+1° dicembre 2010
 1° agosto
+2010
 1° agosto
+2012
+1° agosto
+2010
+1° agosto
+2010
+1° marzo
+2011
+1° agosto
+2010
+1° settembre 2011
+1° agosto
+2013
+1° agosto
+2010
+1° agosto
+2010
+1° agosto
+2010
+1° agosto
+2010
+1° agosto
+2011
 
 23 febbraio
 29 novembre
+26 settembre
 9 marzo
 4 maggio
 29 ottobre
@@ -1191,13 +1234,10 @@ Zambia
 13 settembre
 22 giugno
 21 settembre
-28 settembre
-3 luglio
-24 settembre
-12 agosto
 
 2011
 2010
+2012
 2011
 2010
 2010
@@ -1214,15 +1254,13 @@ Zambia
 2011 A
 2012
 2011 A
-2010
-2012
-2009
-2009
 
 1° agosto
 2011
 1° maggio
 2011
+1° marzo
+2013
 1° settembre 2011
 1° novembre 2010
 1° maggio
@@ -1249,13 +1287,27 @@ Zambia
 1° dicembre 2012
 1° marzo
 2012
-1° marzo
-2011
-1° gennaio 2013
-1° agosto
-2010
-1° agosto
-2010
+
+21
+
+0.515.093
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
+Stati Parte
+
+Ratifica
+Adesione (A)
+
+Tunisia
+Ungheria
+Uruguay
+Zambia
+
+28 settembre
+3 luglio
+24 settembre
+12 agosto
 
 *
 
@@ -1265,19 +1317,19 @@ b
 Entrata in vigore
 
 2010
-2010
-2010
 2012
-2010
-2010
+2009
+2009
+
+1° marzo
+1° gennaio
+1° agosto
+1° agosto
+
 2011
-2010
-2011
-2010
+2013
 2010
 2010
-2010
-2011
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
@@ -1285,12 +1337,6 @@ Svizzera. Il testo in francese e inglese può essere consultato sul sito Interne
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 La Convenzione non si applica alle isole Faeröer.
 La Convenzione non si applica a Tokelau.
-
-21
-
-0.515.093
-
-Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
 Dichiarazione
 Svizzera
