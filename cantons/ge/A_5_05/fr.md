@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/169870/fr"
+version: "2013-05-18"
+source: "https://www.lexfind.ch/tolv/169871/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -333,8 +333,8 @@ jours avant cette date :
 – les recommandations du Grand Conseil ou du Conseil municipal. (35)
 2 En matière cantonale, le commentaire des autorités est rédigé par le Conseil d'Etat. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon
 objective le point de vue du Grand Conseil et indique le résultat du vote en mentionnant, le cas échéant, l’avis du Conseil d’Etat et d’importantes minorités.(48) Le Conseil d'Etat soumet
-
 son projet de commentaire au bureau du Grand Conseil, dont il recueille les observations.(35)
+
 3 En matière communale, le commentaire des autorités est rédigé par l'exécutif. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon objective
 le point de vue du Conseil municipal et indique le résultat du vote en mentionnant, le cas échéant, l’avis de l’exécutif et d’importantes minorités. (48) L'exécutif soumet son projet de
 commentaire au bureau du Conseil municipal, dont il recueille les observations.(35)
@@ -416,8 +416,8 @@ carte de vote dûment remplie et signée, d'autre part.(46)
 Art. 63 Vote par procuration
 Le vote par procuration est interdit.
 Art. 64(38) Nullité des bulletins
-
 1 Les bulletins sont nuls :
+
 a) s'ils ne sont pas conformes à ceux visés aux articles 50 et 51;
 b) s'ils sont remplis ou modifiés autrement qu'à la main;
 c) s'ils n'expriment pas clairement la volonté de l'électeur;
@@ -494,8 +494,8 @@ par le Conseil d'Etat, pour une période correspondant à une législature du Gr
 5 La qualité de membre de la commission électorale centrale est incompatible avec tout mandat électif au sein d'une collectivité publique.
 Art. 75B(38) Pouvoirs de contrôle
 1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations
-
 électorales.
+
 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations
 électorales.
 3 La commission électorale centrale peut en outre procéder à des contrôles, en tout temps, indépendamment d'une opération électorale.
@@ -573,7 +573,6 @@ La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à 
 Art. 84A(46) Autorité compétente pour le contrôle des signatures
 1 L’autorité compétente au sens de l’article 62, alinéa 1, et de l’article 70, de la loi fédérale sur les droits politiques, du 17 décembre 1976, est la commune.
 2 La commune peut déléguer le contrôle des signatures au service des votations et élections. Cette prestation est facturée.
-
 3 Le Conseil d’Etat fixe par voie réglementaire le tarif des prestations fournies par le service des votations et élections.
 
 Section 2 Référendum et initiative en matière cantonale et municipale
@@ -663,8 +662,8 @@ que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalit�
 
 Chapitre II Elections majoritaires
 Section 1 Système majoritaire
-
 Art. 95 Majorité relative
+
 La majorité relative est le nombre de voix supérieur à celui des suffrages obtenus par chacun des autres candidats à la même élection.
 Art. 96 Majorité qualifiée
 La majorité qualifiée est la majorité relative exprimée par au moins le tiers des bulletins valables.
@@ -743,8 +742,8 @@ plus de 2 frères et soeurs.
 Art. 113 Détermination du candidat élu en cas d’incompatibilité
 1 Si des candidats se trouvent dans un cas d’incompatibilité prévu à l’article 112, est élu celui qui obtient le plus grand nombre de suffrages.
 2 En cas d’égalité de suffrages, le candidat le plus âgé est élu.
-
 3 En cas d’égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins de la chancellerie d’Etat.
+
 Art. 114 Démission en cas d’inéligibilité et d’incompatibilité
 Le Conseil d’Etat déclare d’office démissionnaire le conseiller municipal qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de lui-même démissionné.
 
@@ -771,8 +770,8 @@ cas échéant, pour laquelle de ces fonctions ils optent.
 Art. 119 Remplacement
 1 En cas de non-acceptation, de démission, de vacance, de décès ou d'augmentation légale de l'effectif d'une juridiction postérieurs à l'élection générale, le Grand Conseil pourvoit de
 titulaires les sièges vacants.(36)
-2 Toutefois, si le nombre de vacances se trouve être de plus de 4 à la fois ou si une fonction est nouvellement créée, il est procédé à une élection pour pourvoir les postes vacants par
-l’ensemble des électeurs cantonaux réunis en conseil général, comme pour l’élection générale.
+2 Toutefois, si une juridiction est nouvellement créée, il est procédé à une élection par l’ensemble des électeurs cantonaux réunis en Conseil général, comme pour l’élection
+générale. (53)
 3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants. (30)
 4 Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant l’élection générale. (30)
 Art. 119A(43) Candidatures pour une demi-charge
@@ -1196,6 +1195,7 @@ a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 50. n.t. : 9
 51. n. : 57/3, 65A/3d
 52. n. : 30A, 30B; n.t. : 30
+53. n.t. : 119/2
 
 17.11.2006 27.01.2007
 
@@ -1252,3 +1252,4 @@ a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 11.10.2012 01.01.2013
 13.12.2012 09.02.2013
 25.01.2013 23.03.2013
+21.03.2013 18.05.2013
