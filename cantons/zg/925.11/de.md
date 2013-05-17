@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "925.11"
 title: "Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/925.11/versions/611/show_as_json"
+version: "2013-05-18"
+source: "https://bgs.zg.ch/api/de/texts_of_law/925.11/versions/1156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19997"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz
 
-Vom 21. November 1989 (Stand 1. Januar 2012)
+Vom 21. November 1989 (Stand 18. Mai 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -25,61 +25,53 @@ beschliesst:
 
 ###### § 1 Organe
 
-<sup>1</sup> Das Tierseuchengesetz vom 1. Juli 1966 und die eidgenössische Tierseuchenverordnung vom 15. Dezember 1967 werden durch folgende Organe vollzogen:
+<sup>1</sup> Das Tierseuchengesetz vom 1. Juli 1966 und die eidgenössische Tierseuchenverordnung vom 27. Juni 1995 werden durch folgende Organe vollzogen: \*
 
-- a) \* die Gesundheitsdirektion
-- b) den Kantonstierarzt
-- c) die Kontrolltierärzte
-- d) die Tierärzte
-- e) die Fleischschauer
-- f) die Viehinspektoren
-- g) den Bieneninspektor
+- a) \* die Gesundheitsdirektion;
+- b) \* die Kantonstierärztin oder den Kantonstierarzt;
+- c) \* die Kontrolltierärztinnen und die Kontrolltierärzte;
+- d) \* die Tierärztinnen und die Tierärzte;
+- e) \* die amtlichen Tierärztinnen und die amtlichen Tierärzte;
+- f) \* …
+- g) \* die Bieneninspektorin oder den Bieneninspektor;
 - h) ...[^4]
-- i) den Wasenmeister
-- k) den Gemeinderat
-- l) die Polizei
+- i) \* …
+- k) \* den Gemeinderat;
+- l) \* die Polizei.
 
 ###### § 2 Gesundheitsdirektion \*
 
 <sup>1</sup> Die Gesundheitsdirektion trifft alle seuchenpolizeilichen Massnahmen, soweit der Vollzug nicht anderen Organen übertragen ist. \*
 
-###### § 3 Kantonstierarzt
+###### § 3 Kantonstierärztin oder Kantonstierarzt \*
 
-<sup>1</sup> Der Kantonstierarzt leitet die Bekämpfung aller tierischen Krankheiten im Rahmen der Tierseuchengesetzgebung.
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt leitet die Bekämpfung aller tierischen Krankheiten im Rahmen der Tierseuchengesetzgebung. \*
 
-###### § 4 Kontrolltierarzt
+###### § 4 Kontrolltierärztin und Kontrolltierarzt \*
 
-<sup>1</sup> Der Kantonstierarzt bestimmt für jeden Rindviehbestand einen Kontrolltierarzt auf Antrag des Tierhalters. Der Kontrolltierarzt wird mit der Durchführung gewisser Aufgaben auf dem Gebiet der Tierseuchenbekämpfung beauftragt.
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt bestimmt auf Antrag der Tierhalterin oder des Tierhalters für jeden Rindviehbestand eine Kontrolltierärztin oder einen Kontrolltierarzt. Die Kontrolltierärztin oder der Kontrolltierarzt wird mit der Durchführung gewisser Aufgaben auf dem Gebiet der Tierseuchenbekämpfung beauftragt. \*
 
 <sup>2</sup> Er ernennt auch Kontrolltierärzte für Tierexporte.
 
-###### § 5 Tierärzte
+###### § 5 Tierärztinnen und Tierärzte \*
 
-<sup>1</sup> Jeder im Kanton Zug praktizierende Tierarzt ist verpflichtet, die seuchenpolizeilichen Aufträge des Kantonstierarztes auszuführen.
+<sup>1</sup> Im Kanton Zug praktizierende Tierärztinnen und Tierärzte sind verpflichtet, die seuchenpolizeilichen Aufträge der Kantonstierärztin oder des Kantonstierarztes auszuführen. \*
 
-###### § 6 Fleischschauer
+###### § 6 Amtliche Tierärztinnen und Tierärzte \*
 
-<sup>1</sup> Die Fleischschauer haben bei Feststellung oder Verdacht von Tierseuchen, nötigenfalls in Verbindung mit weiteren Organen der Tierseuchenpolizei, die erforderlichen Vorkehren zu treffen und dem Kantonstierarzt sofort Anzeige zu erstatten.
+<sup>1</sup> Die amtlichen Tierärztinnen und Tierärzte haben bei Feststellung oder Verdacht von Tierseuchen, nötigenfalls in Verbindung mit weiteren Organen der Tierseuchenpolizei, die erforderlichen Vorkehren zu treffen und der Kantonstierärztin oder dem Kantonstierarzt sofort Anzeige zu erstatten. \*
 
-###### § 7 Viehinspektoren
+###### § 7 \* …
 
-<sup>1</sup> Jede Gemeinde bildet einen Viehinspektionskreis. Sofern besondere Verhältnisse es erfordern, kann die Gesundheitsdirektion eine Gemeinde in zwei oder mehrere Kreise aufteilen oder mehrere Gemeinden zu einem Kreis zusammenfassen. \*
+###### § 8 Bieneninspektorin oder Bieneninspektor \*
 
-<sup>2</sup> Die Gesundheitsdirektion ernennt auf Vorschlag der Gemeinderäte die Viehinspektoren. Diese haben die ihnen durch die eidgenössische und kantonale Tierseuchengesetzgebung übertragenen Aufgaben zu erfüllen. \*
+<sup>1</sup> Das ganze Kantonsgebiet bildet einen Bieneninspektionskreis. Die Gesundheitsdirektion ernennt die Bieneninspektorin oder den Bieneninspektor und deren oder dessen Stellvertreterin oder Stellvertreter. \*
 
-###### § 8 Bieneninspektor
-
-<sup>1</sup> Das ganze Kantonsgebiet bildet einen Bieneninspektionskreis. Die Gesundheitsdirektion ernennt den Bieneninspektor und dessen Stellvertreter. \*
-
-<sup>2</sup> Der Bieneninspektor vollzieht unter der Leitung des Kantonstierarztes die Vorschriften zur Bekämpfung der Bienenkrankheiten.
+<sup>2</sup> Die Bieneninspektorin oder der Bieneninspektor vollzieht unter der Leitung der Kantonstierärztin oder des Kantonstierarztes die Vorschriften zur Bekämpfung der Bienenkrankheiten. \*
 
 ###### § 9 ...[^5]
 
-###### § 10 Wasenmeister
-
-<sup>1</sup> Der Gemeinderat ernennt einen Verantwortlichen für die Tierkörperbeseitigung (Wasenmeister) und seinen Stellvertreter. Die Wahl ist der Gesundheitsdirektion mitzuteilen. \*
-
-<sup>2</sup> Der Gemeinderat regelt die Entschädigung.
+###### § 10 \* …
 
 ###### § 11 Gemeinderat
 
@@ -91,25 +83,25 @@ beschliesst:
 
 # 2. Verkehr mit Tieren, tierischen Stoffen und anderen Gegenständen
 
-###### § 13 Verkehrsscheine
+###### § 13 Begleitdokumente \*
 
-<sup>1</sup> Die Viehinspektoren und der Bieneninspektor stellen die in Art. 11.3 und 11.18 TSV genannten Verkehrsscheine aus.
+<sup>1</sup> … \*
 
-<sup>2</sup> Sie beziehen die Verkehrsscheinformulare bei der Gesundheitsdirektion. Die abgeschlossenen Verkehrsscheinhefte sind der Gesundheitsdirektion zur Kontrolle und Abrechnung einzureichen. \*
+<sup>2</sup> Begleitdokumente gemäss Art. 12 TSV[^6] können bei den Kontrolltierärztinnen und Kontrolltierärzten bezogen werden. \*
 
 <sup>3</sup> Die Gebühren richten sich nach dem im Anhang festgelegten Tarif.
 
-<sup>4</sup> Der Kantonstierarzt kann gemäss Art. 11.2 TSV das Ausstellen von Verkehrsscheinen für bestimmte Gebiete von einer tierärztlichen Untersuchung der Tiere abhängig machen.
+<sup>4</sup> … \*
 
 ###### § 14 Kontrolle auf Märkten, Ausstellungen und Schauen
 
-<sup>1</sup> Für die Abhaltung von Märkten und Ausstellungen, an denen Tiere der Pferde-, Rinder-, Schaf-, Ziegen- oder Schweinegattung sowie Hunde, Katzen, Kaninchen, Geflügel und andere Tierarten aufgeführt werden, ist eine Bewilligung des Kantonstierarztes erforderlich. Er legt die zur Seuchenbekämpfung notwendigen Massnahmen fest.
+<sup>1</sup> Für die Abhaltung von Märkten und Ausstellungen, an denen Tiere der Pferde-, Rinder-, Schaf-, Ziegen- oder Schweinegattung sowie Hunde, Katzen, Kaninchen, Geflügel und andere Tierarten aufgeführt werden, ist eine Bewilligung der Kantonstierärztin oder des Kantonstierarztes erforderlich. Sie oder er legt die zur Seuchenbekämpfung notwendigen Massnahmen fest. \*
 
-<sup>2</sup> Ist das betreffende Gebiet seuchenfrei, kann der Kantonstierarzt bestimmen, dass für das Aufführen von Tieren an lokalen Viehschauen kein Verkehrsschein erforderlich ist.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Gemeinderat trifft im Einvernehmen mit dem Kantonstierarzt die nötigen Massnahmen zur Durchführung des Viehmarktes. Er hat insbesondere dafür zu sorgen, dass jeder Tiergattung ein besonderer Standplatz zur Verfügung steht.
+<sup>3</sup> Der Gemeinderat trifft im Einvernehmen mit der Kantonstierärztin oder dem Kantonstierarzt die nötigen Massnahmen zur Durchführung des Viehmarktes. Er hat insbesondere dafür zu sorgen, dass jeder Tiergattung ein besonderer Standplatz zur Verfügung steht. \*
 
-<sup>4</sup> Der Kantonstierarzt bezeichnet den Kontrolltierarzt, welcher durch den Veranstalter zu entschädigen ist.
+<sup>4</sup> Die Kantonstierärztin oder der Kantonstierarzt bezeichnet die Kontrolltierärztin oder den Kontrolltierarzt, welche oder welcher durch den Veranstalter zu entschädigen ist. \*
 
 <sup>5</sup> Die Gemeinden haben das Recht, angemessene Gebühren zur Deckung der Kosten für die Wartung des Viehmarktplatzes vom Veranstalter zu erheben.
 
@@ -119,15 +111,15 @@ beschliesst:
 
 ###### § 16 Viehhandel
 
-<sup>1</sup> Als kantonale Vorschriften im Sinne von Art. 17.1 TSV gelten die Bestimmungen der Interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) vom 13. September 1943[^6].
+<sup>1</sup> … \*
 
-<sup>2</sup> Der Kantonstierarzt ist die zuständige kantonale Stelle für den Vollzug der Vorschriften über den Viehhandel, einschliesslich der Erteilung und des Entzugs der Viehhandelspatente.
+<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt ist die zuständige kantonale Stelle für den Vollzug der Vorschriften über den Viehhandel, einschliesslich der Erteilung und des Entzugs der Viehhandelspatente. \*
 
 <sup>3</sup> Die Gebühren richten sich nach dem im Anhang festgelegten Tarif.
 
 ###### § 17 Wanderschafherden
 
-<sup>1</sup> Das Treiben von Wanderschafherden über das Gebiet mehrerer Gemeinden zum Zwecke der Aufätzung von Futter bedarf einer Bewilligung des Kantonstierarztes.
+<sup>1</sup> Das Treiben von Wanderschafherden über das Gebiet mehrerer Gemeinden zum Zwecke der Aufätzung von Futter bedarf einer Bewilligung der Kantonstierärztin oder des Kantonstierarztes. \*
 
 ###### § 18 \* Kennzeichnung und Registrierung der Hunde
 
@@ -139,9 +131,9 @@ beschliesst:
 
 <sup>1</sup> Zum Vollzug der Tierseuchen- und Tierschutzgesetzgebung, zur Kontrolle der Hunde und Hundehaltungen, zur Erhebung der Hundesteuer sowie für polizeiliche Ermittlungen dürfen diejenigen registrierten Daten verwendet werden, welche für die jeweilige Aufgabenerfüllung erforderlich sind.
 
-<sup>2</sup> Der Kantonstierarzt und die Einsatzleitzentrale der Zuger Polizei erhalten kostenlosen Zugang zu den registrierten Daten über alle Hundehaltungen im Kanton, die Einwohnergemeinden über alle Hundehaltungen in ihrer Gemeinde. \*
+<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt und die Einsatzleitzentrale der Zuger Polizei erhalten kostenlosen Zugang zu den registrierten Daten über alle Hundehaltungen im Kanton, die Einwohnergemeinden über alle Hundehaltungen in ihrer Gemeinde. \*
 
-<sup>3</sup> Kostenlosen Zugang zur Datenbank für die Abfrage von einzelnen Kennzeichnungsnummern erhalten der Kantonstierarzt, das Amt für Wald und Wild, die im Kanton tätigen Tierärztinnen und Tierärzte, die Polizeidienststellen, die Einwohnergemeinden und die kantonale Meldestelle für Findeltiere. \*
+<sup>3</sup> Kostenlosen Zugang zur Datenbank für die Abfrage von einzelnen Kennzeichnungsnummern erhalten die Kantonstierärztin oder der Kantonstierarzt, das Amt für Wald und Wild, die im Kanton tätigen Tierärztinnen und Tierärzte, die Polizeidienststellen, die Einwohnergemeinden und die kantonale Meldestelle für Findeltiere. \*
 
 ###### § 18b \* Gebühren
 
@@ -165,48 +157,33 @@ beschliesst:
 
 <sup>4</sup> Der Kanton verrechnet den Gemeinden die Kosten der Tierkörperbeseitigung. Die Gemeinden können ihre Kosten auf den Verursacher überwälzen.
 
-<sup>5</sup> Die Kosten der Tierkörperbeseitigung bei Tierverlusten gemäss Art. 32 Abs. 1 TSG trägt der Kanton.
+<sup>5</sup> Die Kosten der Tierkörperbeseitigung bei Tierverlusten gemäss Art. 32 Abs. 1 TSG[^7] trägt der Kanton. \*
 
-###### § 21 Tierfutter
-
-<sup>1</sup> Betriebe und Personen bedürfen einer Bewilligung des Kantonstierarztes bei folgender Abfallverwertung von Tierfutter:
-
-- a) zum Füttern von Schweinen mit Abfällen aus Lebensmittelgschäften, Gemüsehandlungen sowie Betrieben des Gastgewerbes und anderen kollektiven Haushaltungen;
-- b) zum Füttern von Fleischfressern (Hunde, Katzen, Pelztiere, Tiere in zoologischen Gärten und Menagerien sowie Mastfische) mit Tierkörpern.
-
-<sup>2</sup> Der Kantonstierarzt kann Zentrifugier- und Butterfabrikationsbetriebe von der Pasteurisationspflicht befreien, wenn es die Verhältnisse rechtfertigen.
+###### § 21 \* …
 
 ###### § 22 Künstliche Besamung
 
-<sup>1</sup> Der Kantonstierarzt überwacht die Ausübung der künstlichen Besamung und erteilt die Bewilligungen.
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt überwacht die Ausübung der künstlichen Besamung und erteilt die Bewilligungen. \*
 
-###### § 23 Gewerbsmässige Klauenpflege
-
-<sup>1</sup> Die gewerbsmässige Ausübung des Klauenschneiders bedarf einer Bewilligung des Kantonstierarztes.
-
-<sup>2</sup> Die Bewerber müssen über einen guten Leumund verfügen, sich über einen Klauenpflegekurs mit erfolgreichem Prüfungsabschluss ausweisen und die erforderlichen Instrumente besitzen.
+###### § 23 \* …
 
 # 3. Bekämpfungsmassnahmen
 
-###### § 24 Sperrmassnahmen
-
-<sup>1</sup> Der Kantonstierarzt verfügt Sperrmassnahmen im Sinne von Art. 29.2 Abs. 1 TSV (Sperre des Tierverkehrs, in besonderen Fällen auch Sperre des Personen- und Warenverkehrs).
-
-<sup>2</sup> Die Gesundheitsdirektion verfügt auf Antrag des Kantonstierarztes Sperrmassnahmen im Sinne des Art. 29.2 Abs. 2 TSV (Verbot von Veranstaltungen). \*
+###### § 24 \* …
 
 ###### § 25 Medizinische Massnahmen
 
-<sup>1</sup> Der Kantonstierarzt kann diagnostische, prophylaktische und therapeutische Massnahmen für bestimmte Seuchen und Tiergattungen, für einzelne Bestände oder gebietsweise, obligatorisch erklären.
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt kann diagnostische, prophylaktische und therapeutische Massnahmen für bestimmte Seuchen und Tiergattungen, für einzelne Bestände oder gebietsweise, obligatorisch erklären. \*
 
-<sup>2</sup> Wenn der Kantonstierarzt solche oder organisatorische Massnahmen angeordnet hat, weil dies kostengünstiger ist als die Ausmerzung der Tiere, trägt der Kanton die entsprechenden Kosten, sofern die Massnahmen im Zusammenhang mit Tierseuchen angeordnet wurden, bei denen gemäss eidgenössischer Tierseuchengesetzgebung Anspruch auf Entschädigungen für Tierverluste besteht.
+<sup>2</sup> Wenn die Kantonstierärztin oder der Kantonstierarzt solche oder organisatorische Massnahmen angeordnet hat, weil dies kostengünstiger ist als die Ausmerzung der Tiere, trägt der Kanton die entsprechenden Kosten, sofern die Massnahmen im Zusammenhang mit Tierseuchen angeordnet wurden, bei denen gemäss eidgenössischer Tierseuchengesetzgebung Anspruch auf Entschädigungen für Tierverluste besteht. \*
 
 <sup>3</sup> Laborkosten für die Abklärung von ansteckenden Krankheiten im Rahmen der Seuchenbekämpfung können vom Kanton übernommen werden. Der Kantonstierarzt stellt Antrag an die Gesundheitsdirektion. \*
 
-<sup>4</sup> Für die Impfungen im Zusammenhang mit der Alpung wird der Impfstoff (Einstandspreis) dem Kontrolltierarzt vergütet.
+<sup>4</sup> Für die Impfungen im Zusammenhang mit der Alpung wird der Impfstoff (Einstandspreis) der Kontrolltierärztin oder dem Kontrolltierarzt vergütet. \*
 
 ###### § 26 Entschädigung für Tierverluste
 
-<sup>1</sup> Tierverluste, die auf eine in der eidgenössischen Tierseuchengesetzgebung bezeichnete Tierseuche zurückzuführen sind, werden gemäss den Bestimmungen der Gesetzgebung über den Tierseuchenfonds[^7] entschädigt.
+<sup>1</sup> Tierverluste, die auf eine in der eidgenössischen Tierseuchengesetzgebung bezeichnete Tierseuche zurückzuführen sind, werden gemäss den Bestimmungen der Gesetzgebung über den Entschädigungsfonds für Tierverluste[^8] entschädigt. \*
 
 # 4. Straf-, Rechtsschutz- und Schlussbestimmungen
 
@@ -218,19 +195,19 @@ beschliesst:
 
 ###### § 28 Zustellung der Urteile
 
-<sup>1</sup> Sämtliche im Kanton Zug in Anwendung des Tierseuchengesetzes ergangenen Urteile, Strafentscheide der Gerichtsbehörde und Einstellungsbeschlüsse sind der Bundesanwaltschaft[^8] und der Sanitätsdirektion zuzustellen.
+<sup>1</sup> Sämtliche im Kanton Zug in Anwendung des Tierseuchengesetzes ergangenen Urteile, Strafentscheide der Gerichtsbehörde und Einstellungsbeschlüsse sind der Bundesanwaltschaft[^9] und der Gesundheitsdirektion zuzustellen. \*
 
 ###### § 29 Rechtsschutz
 
 <sup>1</sup> Gegen Verfügungen der Organe der Tierseuchenbekämpfung kann innert 20 Tagen seit der Zustellung bei der verfügenden Stelle schriftlich Einsprache erhoben werden.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^9].
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^10].
 
 ###### § 30 Inkrafttreten, Aufhebung bisherigen Rechts
 
 <sup>1</sup> Diese Vollziehungsverordnung tritt nach Genehmigung durch den Bundesrat auf den 1. Januar 1990 in Kraft.
 
-<sup>2</sup> Auf diesen Zeitpunkt werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die kantonale Vollziehungsverordnung über die Bekämpfung von Tierseuchen vom 6. Dezember 1968[^10] mit den bisherigen Änderungen vom 1. März 1976[^11], 3. Januar 1978[^12] und 14. November 1978[^13] sowie die Verordnung über die Bekämpfung von Bienenseuchen vom 10. Januar 1961[^14].
+<sup>2</sup> Auf diesen Zeitpunkt werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die kantonale Vollziehungsverordnung über die Bekämpfung von Tierseuchen vom 6. Dezember 1968[^11] mit den bisherigen Änderungen vom 1. März 1976[^12], 3. Januar 1978[^13] und 14. November 1978[^14] sowie die Verordnung über die Bekämpfung von Bienenseuchen vom 10. Januar 1961[^15].
 
 Vom Schweizerischen Bundesrat genehmigt am 29. Januar 1990
 
@@ -263,46 +240,141 @@ GS 23, 467
 | 11.11.2008 | 01.01.2009 | § 18a Abs. 3 | geändert | GS 29, 961 |
 | 14.12.2010 | 01.01.2011 | § 27 Abs. 2 | aufgehoben | GS 30, 801 |
 | 08.03.2011 | 01.01.2012 | § 18a Abs. 3 | geändert | GS 31, 71 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, a) | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, b) | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, c) | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, d) | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, e) | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, f) | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, g) | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, i) | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, k) | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 1 Abs. 1, l) | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 3 | Titel geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 3 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 4 | Titel geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 4 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 5 | Titel geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 5 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 6 | Titel geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 6 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 7 | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 8 | Titel geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 8 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 8 Abs. 2 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 10 | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 13 | Titel geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 13 Abs. 1 | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 13 Abs. 2 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 13 Abs. 4 | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 14 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 14 Abs. 2 | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 14 Abs. 3 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 14 Abs. 4 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 16 Abs. 1 | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 16 Abs. 2 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 17 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 18a Abs. 2 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 18a Abs. 3 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 20 Abs. 5 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 21 | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 22 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 23 | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 24 | aufgehoben | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 25 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 25 Abs. 2 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 25 Abs. 4 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 26 Abs. 1 | geändert | GS 2013/019 |
+| 14.05.2013 | 18.05.2013 | § 28 Abs. 1 | geändert | GS 2013/019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.11.1989 | 01.01.1990 | Erstfassung | GS 23, 467 |
+| § 1 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 1 Abs. 1, a) | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 1 Abs. 1, a) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 1 Abs. 1, b) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 1 Abs. 1, c) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 1 Abs. 1, d) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 1 Abs. 1, e) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 1 Abs. 1, f) | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
+| § 1 Abs. 1, g) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 1 Abs. 1, i) | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
+| § 1 Abs. 1, k) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 1 Abs. 1, l) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 2 | 22.12.1998 | 01.01.1999 | Titel geändert | GS 26, 191 |
 | § 2 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 3 | 14.05.2013 | 18.05.2013 | Titel geändert | GS 2013/019 |
+| § 3 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 4 | 14.05.2013 | 18.05.2013 | Titel geändert | GS 2013/019 |
+| § 4 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 5 | 14.05.2013 | 18.05.2013 | Titel geändert | GS 2013/019 |
+| § 5 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 6 | 14.05.2013 | 18.05.2013 | Titel geändert | GS 2013/019 |
+| § 6 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 7 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
 | § 7 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 7 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 8 | 14.05.2013 | 18.05.2013 | Titel geändert | GS 2013/019 |
 | § 8 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 8 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 8 Abs. 2 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 10 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
 | § 10 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 12 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 13 | 14.05.2013 | 18.05.2013 | Titel geändert | GS 2013/019 |
+| § 13 Abs. 1 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
 | § 13 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 13 Abs. 2 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 13 Abs. 4 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
+| § 14 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 14 Abs. 2 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
+| § 14 Abs. 3 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 14 Abs. 4 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 15 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 16 Abs. 1 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
+| § 16 Abs. 2 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 17 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 18 | 28.11.2006 | 01.01.2007 | totalrevidiert | GS 28, 873 |
 | § 18a | 28.11.2006 | 01.01.2007 | eingefügt | GS 28, 873 |
 | § 18a Abs. 2 | 11.11.2008 | 01.01.2009 | geändert | GS 29, 961 |
+| § 18a Abs. 2 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 18a Abs. 3 | 11.11.2008 | 01.01.2009 | geändert | GS 29, 961 |
 | § 18a Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 18a Abs. 3 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 18b | 28.11.2006 | 01.01.2007 | eingefügt | GS 28, 873 |
 | § 19 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 20 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 20 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 20 Abs. 5 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 21 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
+| § 22 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 23 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
+| § 24 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
 | § 24 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 25 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 25 Abs. 2 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 25 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 25 Abs. 4 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 26 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 27 Abs. 2 | 14.12.2010 | 01.01.2011 | aufgehoben | GS 30, 801 |
+| § 28 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 
 [^1]: SR 916.40
 [^2]: SR 916.401
 [^3]: BGS 925.21
 [^4]: Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
 [^5]: Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
-[^6]: BGS 925.21
-[^7]: BGS 925.16
-[^8]: SR 312.3
-[^9]: BGS 162.1
-[^10]: GS 19, 523
-[^11]: GS 20, 643
-[^12]: GS 21, 111
-[^13]: GS 21, 211
-[^14]: GS 18, 157
+[^6]: SR 916.401
+[^7]: SR 916.40
+[^8]: BGS 925.16
+[^9]: SR 312.3
+[^10]: BGS 162.1
+[^11]: GS 19, 523
+[^12]: GS 20, 643
+[^13]: GS 21, 111
+[^14]: GS 21, 211
+[^15]: GS 18, 157
