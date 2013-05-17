@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/173535/fr"
+version: "2013-05-18"
+source: "https://www.lexfind.ch/tolv/173536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31246"
 format: "pdf"
 ---
@@ -87,12 +87,13 @@ Art. 11 Conditions
 1 L’étranger qui remplit les conditions du droit fédéral peut demander la nationalité genevoise s’il a résidé 2 ans dans le canton d’une manière effective, dont les 12 mois précédant
 l’introduction de sa demande.
 2 Il peut présenter une demande de naturalisation quel que soit le titre de séjour dont il bénéficie. (6)
-3 Il doit en outre résider effectivement en Suisse durant la procédure.
+3 Il doit en outre résider effectivement en Suisse et être au bénéfice d’un titre de séjour valable pendant toute la durée de la procédure. Le Conseil d’Etat détermine les cas dans
+lesquels des exceptions à l’exigence du titre de séjour valable peuvent être admises.(9)
 4 Il doit s’acquitter de l’émolument prévu à l’article 22 de la présente loi.
 Art. 12 Aptitudes
+
 Le candidat étranger doit en outre remplir les conditions suivantes :
 a) avoir avec le canton des attaches qui témoignent de son adaptation au mode de vie genevois;
-
 b) ne pas avoir été l’objet d’une ou de plusieurs condamnations révélant un réel mépris de nos lois;
 c) jouir d’une bonne réputation;
 d) avoir une situation permettant de subvenir à ses besoins et à ceux des membres de sa famille dont il a la charge;
@@ -172,10 +173,10 @@ Art. 29 Effets de la réintégration
 Confédéré
 
 1 La réintégration dans la nationalité genevoise d’un Confédéré s’étend à ses enfants mineurs suisses s’ils sont soumis à son autorité parentale.
+
 Etranger
 
 2 La réintégration dans la nationalité genevoise d’un étranger s’étend aux membres de sa famille compris dans l’acte de réintégration établi par l’autorité fédérale.
-
 3 L’acquisition de la nationalité genevoise prend effet :
 a) à la date de l’arrêté du Conseil d’Etat pour les Confédérés réintégrés dans la nationalité genevoise;
 b) à la date de la décision d’admission de l’autorité fédérale pour les étrangers réintégrés selon la loi fédérale;
@@ -252,14 +253,14 @@ a été obtenue par des déclarations mensongères ou par la dissimulation de fa
 Art. 36 Procédure
 1 Le citoyen genevois qui fait l’objet d’une procédure d’annulation ou de retrait de la nationalité genevoise doit en être informé par le Conseil d’Etat et être invité à faire valoir ses
 moyens. Les membres de la famille également concernés par cette procédure sont avisés individuellement.
-2 Si le lieu de résidence de l’intéressé est inconnu, l’avis est publié dans la « Feuille d’avis officielle ».
+2 Si le lieu de résidence de l’intéressé est inconnu, l’avis est publié dans la Feuille d’avis officielle.
 Personnes comprises dans le retrait de la nationalité
 
 3 Les membres de la famille du Genevois auquel la nationalité genevoise est retirée en vertu des articles 35, 37 ou 38 de la présente loi, perdent avec lui la nationalité genevoise, s’ils
 l’ont acquise en même temps que lui, à moins qu’ils ne démontrent leur bonne foi.
 Publication
 
-4 Le Conseil d’Etat fait publier dans la « Feuille d’avis officielle » le nom des personnes à qui la nationalité genevoise a été retirée.
+4 Le Conseil d’Etat fait publier dans la Feuille d’avis officielle le nom des personnes à qui la nationalité genevoise a été retirée.
 
 Section 3 Annulation et retrait par décision de l’autorité fédérale
 Art. 37 Annulation
@@ -270,11 +271,10 @@ L’autorité fédérale peut en tout temps, avec l’assentiment du Conseil d�
 intérêts ou au renom de la Suisse.
 
 Section 4 Effets de la perte de la nationalité genevoise
-
 Art. 39 Effets de la perte de la nationalité
 La perte de la nationalité genevoise prend effet :
 a) à la date de l’arrêté du Conseil d’Etat, pour le Confédéré libéré des liens de la nationalité genevoise;
-b) à la date de la notification ou, à défaut, de la publication dans la « Feuille fédérale » par l’autorité fédérale, pour l’étranger libéré des liens de la nationalité genevoise;
+b) à la date de la notification ou, à défaut, de la publication dans la Feuille fédérale par l’autorité fédérale, pour l’étranger libéré des liens de la nationalité genevoise;
 c) à la date de l’arrêté du Conseil d’Etat, pour le Confédéré ou l’étranger dont la naturalisation genevoise a été annulée en vertu de l’article 35 de la présente loi;
 d) à la date de la décision de l’autorité fédérale, pour l’étranger à qui la nationalité genevoise a été retirée en vertu des articles 37 ou 38 de la présente loi.
 
@@ -391,6 +391,10 @@ Entrée en vigueur
 01.07.2008
 01.01.2009
 
+21.03.2013
+
+18.05.2013
+
 Modifications :
 1. a. : 23
 2. n.t. : 22/3
@@ -406,3 +410,4 @@ a. : 9
 7. n.t. : 5/1, 5/3, 6 (note), 6/1, 9 phr. 1, 24 phr. 1, 40/b, 41 (note), 41/1, 51/1, 53/1
 8. n.t. : 15, 18/1, 19, titre V;
 a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
+9. n.t. : 11/3
