@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172804/fr"
+version: "2013-05-18"
+source: "https://www.lexfind.ch/tolv/172805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -78,9 +78,11 @@ diplôme de langue reconnu.(16)
 2 La procédure est engagée si :
 a) la durée du séjour répond aux normes fédérales et cantonales;
 b) tous les documents requis sont présentés;
-c) le candidat ou les candidats sont au bénéfice d’un titre de séjour ou d’établissement valable pendant toute la durée de la procédure;
+c) le candidat est au bénéfice d'un titre de séjour valable; (18)
 d) le séjour en Suisse du candidat n’a pas subi d’interruption de fait de plus de 6 mois.
 3 Le candidat accomplissant des études doit les effectuer sur le territoire de la Confédération.
+4 Le candidat doit être au bénéfice d'un titre de séjour valable pendant toute la durée de la procédure, sous réserve du cas où la décision de renouvellement a été prise mais que le titre
+de séjour n'a pas encore été produit et délivré.(18)
 Art. 12(10) Taxes
 1 Le département perçoit, au moment du dépôt de la requête, une taxe ordinaire destinée à couvrir les frais de procédure de :
 a) 920 F pour l'étranger de plus de 25 ans;
@@ -92,10 +94,10 @@ compris entre 40 001 F et 80 000 F.
 Art. 13 Procédure
 1 Le département procède à l’enquête prescrite par la loi. (16)
 2 Si le préavis cantonal est favorable, le département adresse le rapport d’enquête, à titre confidentiel :
+
 a) à l'autorité fédérale;
 b) au Conseil administratif ou au maire de la commune choisie :
 1° si le candidat est âgé de moins de 25 ans, le dossier est traité par le Conseil administratif ou le maire,
-
 2° si le candidat est âgé de plus de 25 ans, le Conseil administratif ou le maire transmet le dossier au Conseil municipal. (16)
 3 Le département applique la procédure fixée à l’article 16 de la loi dès que le candidat entre dans sa 25 e année.
 4 Une procédure engagée conformément à l’article 15 de la loi est valable tant que le candidat n’est pas entré dans sa 28 e année, à moins que la prolongation de la procédure ne lui
@@ -174,9 +176,9 @@ Le citoyen genevois qui a en outre une nationalité étrangère acquise ou assur
 d’Etat, par l’intermédiaire d’un représentant diplomatique ou consulaire de la Confédération suisse, accompagnée d’actes officiels établissant son état civil, de la preuve de sa nationalité
 étrangère acquise ou assurée, d’un certificat de domicile pour lui et sa famille et, le cas échéant, d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans
 demandant à être compris dans l’acte de libération.
+
 Art. 29 Examen par le Conseil d’Etat
 Le Conseil d’Etat examine la requête et statue par arrêté.
-
 Art. 30 Emoluments
 L’émolument de libération des liens de la nationalité genevoise est fixé à 200 F. Le département est chargé de sa perception.
 
@@ -263,8 +265,10 @@ Entrée en vigueur
 15.12.2011
 
 03.09.2012
+15.05.2013
 
 03.09.2012
+18.05.2013
 
 Modifications :
 1. n.t. : 33/c
@@ -289,3 +293,4 @@ a. : 7, 8, 9
 n.t. : 11/1, 13/1, 13/2;
 a. : 11/4
 17. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
+18. n. : 11/4; n.t. : 11/2c
