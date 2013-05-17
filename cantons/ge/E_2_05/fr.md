@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/171583/fr"
+version: "2013-05-18"
+source: "https://www.lexfind.ch/tolv/171584/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -569,7 +569,7 @@ Titre I Ministère public
 Art. 76 Dotation
 Le Ministère public est doté :
 a) d’un poste de procureur général;
-b) de 35 postes de procureurs.
+b) de 43 postes de procureur.(15)
 Art. 77 Compétence
 1 Le Ministère public est la juridiction prévue par :
 a) l’article 16 CPP;
@@ -1083,8 +1083,7 @@ a. ad 144/6 : (autre date d’entrée en vigueur)
 11.02.2010 01.01.2011
 4. n.t. : 68/2 phr. 1;
 02.07.2010 31.08.2010
-a. : 68/2 (d. : 68/3-4 >> 68/2-3), 68/5
-(d. : 68/6 >> 68/4)
+a. : 68/2 (d. : 68/3-4 >> 68/2-3), 68/5 ( d. : 68/6 >> 68/4)
 5. n.t. : 144/4
 02.07.2010 31.08.2010
 6. n. : 1/b 3°, 83/4, section 3 du chap. II du titre II;
@@ -1104,16 +1103,16 @@ a. : 88/2
 11. n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5;
 27.05.2011 27.09.2011
 n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1,
-e
-e
-117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2 partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2 partie, 125, 126/1 phr. 1, chap. III du
+117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2 e partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2 e partie, 125, 126/1 phr. 1, chap. III du
 titre VIII de la 2e partie, 129/2, 129/3, chap. IV du titre VIII de la 2 e partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
 a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
 12. n. : 7/1g, 41/1k, 143/10, 144/9;
 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2 e partie, chap. I du titre IV de la 2 e partie, 103, 104, 105, 106, 126/1b, 126/3
 13. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
 14. n.t. : 4/a, 41/1k
+15. n.t. : 76/b
 
 29.06.2012 01.01.2013
 03.09.2012 03.09.2012
 11.10.2012 01.01.2013
+21.03.2013 18.05.2013
