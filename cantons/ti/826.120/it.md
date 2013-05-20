@@ -1,104 +1,68 @@
 ---
 jurisdiction: "TI"
 number: "826.120"
-title: "Decreto esecutivo concernente l' istituzione dei comprensori di raccolta dei rifiuti di origine animale"
+title: "Decreto esecutivo concernente i comprensori di raccolta dei rifiuti di origine animale"
 lang: "it"
-version: "2003-11-21"
-source: "https://www.lexfind.ch/tolv/118579/it"
+version: "2013-05-21"
+source: "https://www.lexfind.ch/tolv/118589/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21517"
 format: "pdf"
 ---
 
-8.3.2.2.3
+826.120
+
 Decreto esecutivo
-concernente l' istituzione dei comprensori di raccolta dei rifiuti
+concernente i comprensori di raccolta dei rifiuti
 di origine animale
-(dell' 11 novembre 2003)
+(del 14 maggio 2013)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l' art. 8 della Legge d' applicazione all' Ordinanza federale concernente l' eliminazione
-dei rifiuti di origine animale dell' 8 marzo 1995;
-d e c r e t a :
+visto l’art. 4 della legge di applicazione alla ordinanza concernente l’eliminazione dei sottoprodotti
+di origine animale del 20 settembre 2010,
+decreta:
+Comprensori regionali
 Art. 1
-Sono istituiti i seguenti comprensori regionali di raccolta dei riﬁuti di origine
-animale:
-a)
-regione del Mendrisiotto: Arogno; Arzo; Balerna; Besazio; Bissone; Brusino-Arsizio;
-Bruzella; Cabbio; Caneggio; Capolago; Casima; Castel S. Pietro; Chiasso; Coldrerio;
-Genestrerio; Ligornetto; Maroggia; Melano; Mendrisio; Meride; Monte; Morbio-Inferiore;
-Morbio-Superiore; Muggio; Novazzano; Rancate; Riva S. Vitale; Rovio; Sagno; Salorino;
-Stabio; Tremona; Vacallo.
-b) regione del Luganese: Agno, Agra, Aranno, Arosio, Astano, Barbengo, Bedano, Bedigliora,
-Bidogno, Bioggio, Bironico, Bogno, Bosco-Luganese, Breganzona, Breno, Cademario,
-Cadempino, Cadro, Camignolo, Canobbio, Capriasca, Carabbia, Carabietta, Carona,
-Caslano, Certara, Cimadera, Cimo, Comano, Corticiasca, Croglio, Cureggia, Cureglia, Curio,
-Davesco-Soragno, Fescoggia, Gandria, Gentilino, Grancia, Gravesano, Iseo, Lamone,
-Lugaggia, Lugano, Magliaso, Manno, Massagno, Melide, Mezzovico-Vira, Miglieglia,
-Montagnola, Monteggio, Morcote, Mugena, Muzzano, Neggio, Novaggio, Origlio, PambioNoranco, Paradiso, Pazzallo, Ponte Capriasca, Ponte Tresa, Porza, Pregassona, Pura,
-Rivera, Roveredo Luganese, Savosa, Sessa, Sigirino, Sonvico, Sorengo, Torricella-Taverne,
-Valcolla, Vernate, Vezia, Vezio, Vico Morcote, Viganello, Villa Luganese.
-c)
-regione del Bellinzonese: Arbedo-Castione, Bellinzona, Biasca, Cadenazzo, Camorino,
-Caviano, Claro, Contone, Cresciano, Gerra Gambarogno, Giubiasco, Gnosca, Gorduno,
-Gudo, Indemini, Iragna, Lodrino, Lumino, Magadino, Moleno, Monte Carasso, Osogna,
-Pianezzo, Piazzogna, Preonzo, Robasacco, S. Abbondio, S. Antonino, S. Antonio, S.
-Nazzaro, Sementina, Vira Gambarogno.
-d)
-distretto di Leventina: Airolo, Anzonico, Bedretto, Bodio, Calonico, Calpiogna, Campello,
-Cavagnago, Chiggiogna, Chironico, Dalpe, Faido, Giornico, Mairengo, Osco, Personico,
-Pollegio, Prato Leventina, Quinto, Rossura, Sobrio.
-e)
-distretto di Blenio: Aquila, Campo Blenio, Castro, Corzoneso, Dongio, Ghirone, Largario,
-Leontica, Lottigna, Ludiano, Malvaglia, Marolta, Olivone, Ponto Valentino, Prugiasco,
-Semione, Torre.
-f)
-regione del Locarnese e Vallemaggia: Ascona, Aurigeno, Avegno, Bignasco, Borgnone,
-Bosco Gurin, Brione S. Minusio, Brione Verzasca, Brissago, Broglio, Brontallo, Campo
-Vallemaggia, Cavergno, Cavigliano, Cerentino, Cevio, Coglio, Corippo, Cugnasco, Frasco,
-G e rr a Verzasca, Giumaglio, Gordevio, Gordola, Gresso, Intragna, Isorno, Lavertezzo,
-Linescio, Locarno, Lodano, Losone, Maggia, Menzonio, Mergoscia, Minusio, Moghegno,
-Mosogno, Muralto, Onsernone, Orselina, Palagnedra, Peccia, Prato Sornico, Ronco S.
-Ascona, Someo, Sonogno, Tegna, Tenero-Contra, Vergeletto, Verscio, Vogorno.
-1I comuni-sede per la raccolta sono:
+Sono istituiti i seguenti comprensori regionali di raccolta dei rifiuti di origine animale:
+a) regione del Mendrisiotto: Arogno; Balerna; Bissone; Breggia; Brusino-Arsizio; Castel S.
+Pietro; Chiasso; Coldrerio; Maroggia; Melano; Mendrisio; Morbio Inferiore; Novazzano; Riva
+S. Vitale; Rovio; Stabio; Vacallo;
+b) regione del Luganese: Agno; Alto Malcantone; Aranno; Astano; Bedano; Bedigliora; Bioggio;
+Cademario; Cadempino; Canobbio; Capriasca; Caslano; Collina d’Oro; Comano; Croglio;
+Cureglia; Curio; Grancia; Gravesano; Isone; Lamone; Lugano; Magliaso; Manno; Massagno;
+Melide; Mezzovico-Vira; Miglieglia; Monteceneri; Monteggio; Morcote; Muzzano; Neggio;
+Novaggio; Origlio; Paradiso; Ponte Capriasca; Ponte Tresa; Porza; Pura; Savosa; Sessa;
+Sorengo; Torricella-Taverne; Vernate; Vezia; Vico Morcote;
+c) regione del Bellinzonese: Arbedo-Castione; Bellinzona; Biasca; Cadenazzo; Camorino; Claro;
+Cresciano; Gambarogno; Giubiasco; Gnosca; Gorduno, Gudo; Iragna; Lodrino; Lumino;
+Moleno; Monte Carasso; Osogna; Pianezzo; Preonzo; S. Antonino; S. Antonio; Sementina;
+d) regione del Locarnese e Vallemaggia: Ascona; Avegno-Gordevio; Bosco Gurin; Brione S.
+Minusio; Brione (Verzasca); Brissago; Campo (Vallemaggia); Centovalli; Cerentino; Cevio;
+Corippo; Cugnasco-Gerra; Frasco; Gordola; Gresso; Isorno; Lavertezzo; Lavizzara; Linescio;
+Locarno; Losone; Maggia; Mergoscia; Minusio; Mosogno; Muralto; Onsernone; Orselina;
+Ronco sopra Ascona; Sonogno; Tenero-Contra; Terre di Pedemonte; Vergeletto; Vogorno;
+e) distretto di Blenio: Acquarossa; Blenio; Serravalle;
+f) distretto di Leventina: Airolo; Bedretto; Bodio; Dalpe; Faido; Giornico; Personico; Pollegio;
+Prato (Leventina); Quinto; Sobrio.
+Comuni-sede
 Art. 2
+I Comuni-sede per i centri regionali di raccolta sono:
 a) regione del Mendrisiotto: Mendrisio;
 b) regione del Luganese: Lamone;
 c) regione del Bellinzonese: Giubiasco;
-d) distretto di Leventina: Faido;
+d) regione del Locarnese e Vallemaggia: Losone;
 e) distretto di Blenio: Dongio;
-f)
-regione del Locarnese e Vallemaggia: Losone.
-2Il comune di Locarno, comune-sede dell' attuale centro di raccolta regionale di carattere
-provvisorio per la regione sub f), e il comune di Losone, collaborano allo scopo di garantire la
-continuità del servizio fino all' entrata in funzione del nuovo centro di raccolta.
-
-1Il presente decreto esecutivo è pubblicato sul Bollettino uﬃciale delle leggi e degli
+f) distretto di Leventina: Faido.
+Abrogazione
 Art. 3
-atti esecutivi e entra immediatamente in vigore.[1]
-2
+È abrogato il decreto esecutivo concernente l’istituzione dei comprensori di raccolta dei
+rifiuti di origine animale dell'11 novembre 2003.
+Entrata in vigore
+Art. 4
+Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+esecutivi ed entra immediatamente in vigore. 1
+Pubblicato nel BU 2013, 239.
 
-2Sono abrogati i seguenti decreti esecutivi:
+1
 
-a)
-b)
-c)
-d)
-e)
-f)
-
-Decreto esecutivo concernente l' istituzione del comprensorio regionale di raccolta delle
-carcasse nella regione del Mendrisiotto, del 14 maggio 1996;
-Decreto esecutivo concernente l' istituzione del comprensorio regionale di raccolta delle
-carcasse nella regione del Luganese, del 5 novembre 1996;
-Decreto esecutivo concernente l' istituzione del comprensorio regionale di raccolta delle
-carcasse nella regione del Bellinzonese, del 18 febbraio 1997;
-Decreto esecutivo concernente l' istituzione del comprensorio regionale di raccolta delle
-carcasse nel distretto di Leventina, del 5 novembre 1996;
-Decreto esecutivo concernente l' istituzione del comprensorio regionale di raccolta delle
-carcasse nel distretto di Blenio, del 7 ottobre 1998;
-Decreto esecutivo concernente l' istituzione del comprensorio regionale di raccolta dei
-rifiuti di origine animale nella regione del Locarnese e Vallemaggia, del 16 aprile 2003.
-
-Pubblicato nel BU 2003, 319.
-
-[1] Entrata in vigore: 21 novembre 2003 - BU 2003, 319.
+Entrata in vigore: 21 maggio 2013 - BU 2013, 239.
+1
