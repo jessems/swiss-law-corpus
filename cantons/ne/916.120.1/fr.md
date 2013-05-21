@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.1"
 title: "Arrêté concernant les appellations d'origine contrôlée des vins de Neuchâtel"
 lang: "fr"
-version: "2010-09-15"
-source: "https://www.lexfind.ch/tolv/60819/fr"
+version: "2013-05-22"
+source: "https://www.lexfind.ch/tolv/60820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11510"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ septembre
 Arrêté
 concernant les appellations d'origine contrôlée des vins
 de Neuchâtel
+
+Etat au
+22 mai 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin),
@@ -46,15 +49,15 @@ Classification
 
 Art. 3 1Selon le cépage, la qualité et la quantité produite, le raisin est réparti
 dans les catégories suivantes:
-Ŕ Vin d'appellation d'origine contrôlée;
-Ŕ Vin de pays;
-Ŕ Vin de table.
+– Vin d'appellation d'origine contrôlée;
+– Vin de pays;
+– Vin de table.
 2
 
 La catégorie AOC est divisée en deux classes:
 
-Ŕ A: production permettant l'élaboration de vins AOC;
-Ŕ B: surplus d'AOC.
+– A: production permettant l'élaboration de vins AOC;
+– B: surplus d'AOC.
 
 o
 
@@ -80,16 +83,16 @@ RSN 910.10
 Les cépages permettant l'élaboration de vins d’appellation d’origine contrôlée
 neuchâteloise sont les suivants:
 a) cépages blancs:
-Ŕ
-Ŕ
-Ŕ
-Ŕ
-Ŕ
-Ŕ
-Ŕ
-Ŕ
-Ŕ
-Ŕ
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 Chardonnay
 Charmont
@@ -103,9 +106,9 @@ Sauvignon
 Viognier
 
 b) cépages rouges:
-Ŕ Gamaret
-Ŕ Garanoir
-Ŕ Pinot noir
+– Gamaret
+– Garanoir
+– Pinot noir
 4
 
 Pour l'élaboration de vins de pays et de vins de table conformément aux
@@ -114,7 +117,7 @@ sur le territoire neuchâtelois sont autorisés.
 Appellations
 reconnues
 
-Art. 4
+Art. 47)
 
 1
 
@@ -146,6 +149,7 @@ Champréveyres
 
 Chez-le-Bart
 
+Milvignes
 b) les appellations locales:
 La Coudre
 
@@ -164,17 +168,20 @@ elles sont définies sur des plans déposés au service de l’agriculture.
 Indication du ou
 des cépages
 
-2
-
 Art. 5 Seuls les vins d'appellation d'origine contrôlée élaborés à partir de
 Chasselas (ci-après: Chasselas AOC) ou de Pinot noir (ci-après: Pinot noir
 AOC), ainsi que l'Œil de Perdrix, la Perdrix blanche et les vins mousseux sont
 exemptés de la mention du cépage sur l'étiquette. Les vins d’assemblage tels
+7)
+
+2
+
+Modifié par A du 22 mai 2013 (FO 2012 N° 21) avec effet immédiat
+
+916.120.1
 que définis à l'article 11, alinéa 4, à l'exception des vins mousseux, doivent
 porter sur l'étiquette la mention "assemblage de cépages" ou la liste des
 cépages concernés dans l’ordre pondéral décroissant.
-
-916.120.1
 Qualité
 
 Art. 6 Tous les vins qui proviennent de vendanges neuchâteloises doivent
@@ -226,7 +233,7 @@ e) ils sont conformes aux exigences organoleptiques et analytiques.
 
 Dans le cas prévu sous lettre e, la décision est prise conformément à l'arrêté
 sur l'organisation et le fonctionnement d'une commission de dégustation des
-vins d'appellation d'origine contrôlée (AOC), du 4 juillet 20077).
+vins d'appellation d'origine contrôlée (AOC), du 4 juillet 20078).
 Coupage des vins
 AOC
 
@@ -244,17 +251,17 @@ contrôlée neuchâteloise.
 Le coupage du Pinot noir AOC ne peut être fait qu'avec du Pinot noir ou un
 autre cépage adapté. Une liste des cépages rouges pouvant être utilisés pour
 le coupage avec le Pinot noir AOC fait l’objet d’un arrêté spécifique. Le
-coupage du Pinot noir AOC peut, sur demande de l'interprofession viti-vinicole,
-obéir à des règles plus restrictives que les 10% autorisés par l'ordonnance du
-DFI sur les boissons alcooliques. Sur la base des propositions de
-l'interprofession viti-vinicole, le Conseil d'Etat arrête alors les règles de
-7)
+8)
 
 RSN 916.120.11
 
 3
 
 916.120.1
+coupage du Pinot noir AOC peut, sur demande de l'interprofession viti-vinicole,
+obéir à des règles plus restrictives que les 10% autorisés par l'ordonnance du
+DFI sur les boissons alcooliques. Sur la base des propositions de
+l'interprofession viti-vinicole, le Conseil d'Etat arrête alors les règles de
 coupage, au plus tard avant fin décembre.
 4
 
@@ -318,15 +325,15 @@ sucre doit être de 27,0%. Tout enrichissement ou concentration est interdit.
 Un vin AOC peut porter la mention "vendange tardive" s'il est élaboré avec
 des raisins récoltés 20 jours après la date de levée des bans. La teneur
 naturelle minimale en sucre doit être de 26,0%.
+
+4
+
+916.120.1
 4
 
 Un vin AOC peut porter la mention "sélection" s'il est élaboré avec des raisins
 dont la teneur en sucre est au minimum de 17,6% pour le Chasselas et le
 Müller-Thurgau et de 21,6% pour les autres cépages.
-
-4
-
-916.120.1
 Territorialité
 
 Art. 13 1Les vins qui ne sont pas vinifiés dans le canton de Neuchâtel n'ont
@@ -340,7 +347,7 @@ chimiste cantonal et de l'interprofession viti-vinicole neuchâteloise.
 Abrogation
 
 Art. 14 L’arrêté concernant les appellations d'origine contrôlée des vins de
-Neuchâtel, du 23 juin 20088), est abrogé.
+Neuchâtel, du 23 juin 20089), est abrogé.
 
 Application
 
@@ -361,7 +368,7 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
+9)
 
 FO 2008 N° 32
 
