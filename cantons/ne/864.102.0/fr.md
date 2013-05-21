@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.102.0"
 title: "Arrêté concernant la classification et les missions des corps de sapeurs-pompiers"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/60637/fr"
+version: "2013-05-22"
+source: "https://www.lexfind.ch/tolv/60639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11476"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la classification et les missions
 des corps de sapeurs-pompiers
 
 Etat au
-1er janvier 2009
+22 mai 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du feu (LPF), du 7 février 19961);
@@ -39,42 +39,39 @@ Fresens, Montalchez, Les Planchettes, Rochefort, Val-de-Travers (Les
 Bayards et Noiraigue) et Les Verrières.
 b) Catégorie 2 (CSP):
 Brot-Dessous, La Côte-aux-Fées, Val-de-Travers (Buttes, Môtiers, SaintSulpice et Travers).
-c) Catégorie 3 (CSP):
-Bôle, Colombier et Val-de-Travers (Fleurier).
+c) Catégorie 3 (CSP)::
+Milvignes (Bôle et Colombier) et Val-de-Travers (Fleurier).
 d) Catégorie 4 (CS):
 Entre deux Lacs, Littoral Ouest, Val-de-Travers et Val-de-Ruz.
 e) Catégorie 7 (SIS):
 SIS Neuchâtel et SIS Montagnes neuchâteloises.
 f) Groupes de communes (CSP):
-Littoral Centre, Entre deux Lacs, Bas-Lac, Vignoble, La Béroche, CouvetBoveresse, Val-de-Ruz Nord, Val-de-Ruz Est, Savagnier-Fenin-VilarsSaules-Engollon, Val-de-Ruz Ouest, Vallée de la Brévine, Les Marais et
-Montagnes neuchâteloises.
+Littoral Centre, Entre-deux-Lacs, Bas-Lac, Vignoble, La Béroche, Val-deTravers (Couvet-Boveresse), Val-de-Ruz Nord, Val-de-Ruz Est, Val-de-Ruz
+Sud, Val-de-Ruz Ouest, Vallée de la Brévine, Les Marais et Montagnes
+neuchâteloises.
 2
 
 Aucun corps ne répond aux critères émis pour la catégorie 5 et 6.
+o
 
-FO 2006 No 38
+FO 2006 N 38
 1)
 RSN 861.10
 2)
 RSN 861.100
 3)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 22 mai 2013 (FO 2012 N°
+21) avec effet immédiat
 
 1
 
 864.102.0
-Art. 2 Plusieurs corps
+Art. 2 Plusieurs corps de
 "regroupés" lorsque:
 
-de
+sapeurs-pompiers sont
 
-sapeurs-pompiers
-
-sont
-
-considérés
-
-comme
+considérés comme
 
 a) les communes affiliées font partie d'un syndicat ou ont signé une
 convention;
