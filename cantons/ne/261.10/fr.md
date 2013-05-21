@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "261.10"
 title: "Arrêté concernant l'organisation de l'office des poursuites et de l'office des faillites"
 lang: "fr"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/62288/fr"
+version: "2013-05-22"
+source: "https://www.lexfind.ch/tolv/62289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11770"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'organisation de l'office des poursuites
 et de l'office des faillites1)
 
 Etat au
-er
-1 novembre 2009
+22 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18892);
@@ -35,8 +34,8 @@ Article premier4) 1L'office des poursuites a son siège à La Chaux-de-Fonds
 et une agence à Neuchâtel.
 2
 
-Il dispose d’antennes à Val-de-Travers (Fleurier), au Locle et à Cernier.
-
+Il dispose d’antennes à Val-de-Travers (Fleurier), au Locle et à Val-de-Ruz
+(Cernier).
 3
 
 L'office des faillites a son siège à Cernier.
@@ -58,19 +57,17 @@ des administrations spéciales.
 
 Il gère le budget et le personnel des offices en veillant à une équitable
 répartition.
-
 1)
 
 Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
-o
-FO 2005 N 85
+FO 2005 No 85
 2)
 RS 281.1
 3)
 RSN 261.1
 4)
-Teneur selon A du 24 octobre 2007 (FO 2007 N° 81) a vec effet rétroactif au 8 octobre 2007,
-A du 28 janvier 2008 (FO 2008 N° 9) et A du 22 décemb re 2008 (FO 2008 N° 58)
+Teneur selon A du 28 janvier 2008 (FO 2008 N° 9), A du 22 décembre 2008 (FO 2008 N° 58)
+et A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
 5)
 Abrogé par A du 28 septembre 2009 (FO 2009 N° 39)
 6)
@@ -84,7 +81,6 @@ Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) et A du 28 septembre 2009 (FO 
 
 Il définit et assure une formation spécifique du personnel correspondant aux
 besoins de l'office des poursuites et de l'office des faillites.
-
 5
 
 Il définit les missions de l'agence, des antennes et organise leur
@@ -107,7 +103,6 @@ de l’office des faillites.
 En cas d’absence, empêchement ou récusation du préposé et du substitut de
 l’office des faillites, le remplacement est assuré par le préposé de l’office des
 poursuites.
-
 3
 
 Si les dispositions ne peuvent pas être appliquées, le service désigne le
@@ -121,7 +116,7 @@ Art. 6
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2006.
+Le présent arrêté entre en vigueur le 1 er janvier 2006.
 
 2
 
