@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/54683/fr"
+version: "2013-05-22"
+source: "https://www.lexfind.ch/tolv/54684/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-er
-1 mars 2010
+22 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -50,23 +49,31 @@ Communes:
 
 Groupe E SA
 
-Bevaix, Boudevilliers, Brot-Plamboz,
-Cernier, Chézard-Saint-Martin, Coffrane,
-Colombier, Corcelles-Cormondrèche,
-Cressier, Dombresson, Enges, Engollon,
-Fenin-Vilars-Saules, Fontainemelon,
-Fontaines, Fresens, Gorgier, La Brévine,
-La Chaux-du-Milieu, La Côte-aux-Fées,
-La Sagne, La Tène, Le CerneuxPéquignot, Le Pâquier, Les Geneveyssur-Coffrane, Les Hauts-Geneveys, Les
-Ponts-de-Martel, Les Verrières, Lignières,
-Montalchez, Montmollin, Rochefort,
-Savagnier, Saint-Aubin-Sauges, Val-deTravers (localités de Boveresse, Buttes,
-Les Bayards, Môtiers et Saint-Sulpice),
-Valangin, Vaumarcus, Villiers
+Bevaix, Brot-Dessous, Brot-Plamboz,
+Corcelles-Cormondrèche, Cressier,
+Enges, Fresens, Gorgier, La Brévine,
+La Chaux-du-Milieu, La Côte-auxFées, La Sagne, La Tène, Le
+Cerneux-Péquignot, Les Ponts-deMartel, Les Verrières, Lignières,
+Milvignes (localité de Colombier),
+Montalchez, Rochefort, Saint-AubinSauges, Val-de-Ruz, Val-de-Travers,
+Valangin, Vaumarcus,
 
 La Goule St-Imier
 
 Les Brenets
+
+Service de l'Électricité
+Auvernier
+
+Milvignes (localité d'Auvernier)
+
+SI Bôle
+
+Milvignes (localité de Bôle)
+
+SI Boudry
+
+Boudry
 
 o
 
@@ -76,30 +83,12 @@ RSN 731.270
 2)
 Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 3)
-Teneur selon A du 27 août 2008 (FO 2008 N° 42), A du 22 décembre 2008 (FO 2008 N° 58)
-et A du 26 janvier 2009 (FO 2009 N° 4)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) A du 26 janvier 2009 (FO 2009 N° 4)
+et A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
 
 1
 
 731.270.1
-Service Electrique
-du Val-de-Travers SA
-
-Brot-Dessous, Val-de-Travers (localités
-de Couvet, Fleurier, Noiraigue, Travers)
-
-Service de l'Electricité Auvernier
-
-Auvernier
-
-SI Bôle
-
-Bôle
-
-SI Boudry
-
-Boudry
-
 SI Cornaux
 
 Cornaux
@@ -126,9 +115,9 @@ Saint-Blaise
 
 Viteos SA
 
-Hauterive, La Chaux-de-Fonds, Le Locle,
-Les Planchettes, Neuchâtel, une partie du
-Cerneux-Péquignot
+Hauterive, La Chaux-de-Fonds, Le
+Locle, Les Planchettes, Neuchâtel,
+une partie du Cerneux-Péquignot
 
 b) Répertoire
 
