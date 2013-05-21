@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.33"
 title: "Arrêté fixant la liste des établissements médico-sociaux (EMS) du canton de Neuchâtel admis à pratiquer à charge de l'assurance obligatoire des soins"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/61311/fr"
+version: "2013-05-22"
+source: "https://www.lexfind.ch/tolv/61313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11586"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 fixant la liste des établissements médico-sociaux (EMS)
 du canton de Neuchâtel admis à pratiquer à charge de
 l'assurance obligatoire des soins
+
+Etat au
+22 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -66,8 +69,7 @@ résidants qui réintègrent l’établissement après un séjour hospitalier.
 
 Les EMS disposant de lits d’accueil temporaire mentionnés dans l’annexe
 peuvent prodiguer des soins aigus et de transition pour les personnes vivant à
-domicile, mais dont l’état de santé nécessite que les soins aigus et de
-transition soient fournis dans un EMS.
+
 o
 
 FO 2012 N 51
@@ -83,6 +85,8 @@ RSN 800.100.01
 1
 
 832.33
+domicile, mais dont l’état de santé nécessite que les soins aigus et de
+transition soient fournis dans un EMS.
 Abrogation
 
 Art. 6 Le présent arrêté abroge l'arrêté fixant la liste des établissements
@@ -100,7 +104,7 @@ Art. 8
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2013.
+Le présent arrêté entre en vigueur le 1 er janvier 2013.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
@@ -108,196 +112,80 @@ neuchâteloise.
 2
 
 832.33
-Annexe
+Annexe5)
+Nombre de lits
+Nom du home
+
+Lieu
 
 Arbres
 
 Chaux-de-Fonds
 
-long séjour
-
-Nombre de
-lits
-de long
-séjour
-83
-
 Arc-en-Ciel
 
 Vilars
-
-long séjour
-
-16
-
-16
 
 Beaulieu
 
 Neuchâtel
 
-long séjour
-
-20
-
-20
-
 Bellerive
 
 Cortaillod
-
-long séjour
-
-37
-
-37
 
 Bellevue
 
 Landeron
 
-long séjour
-
-38
-
-38
-
 Castel
 
 St-Blaise
-
-long séjour
-
-60
-
-60
 
 Chantevent
 
 Fresens
 
-long séjour
-
-32
-
-32
-
 Charmettes
 
 Neuchâtel
-
-long séjour
-
-111
-
-111
 
 Châtelard
 
 Brenets
 
-long séjour
-
-23
-
-23
-
 Clairval
 
 Val-de-Travers
-
-long séjour
-
-42
-
-42
 
 Clos-Brochet
 
 Neuchâtel
 
-long séjour
-
-78
-
-78
-
 Colombe
 
-Colombier
-
-long séjour
-
-31
-
-31
+Milvignes
+(Colombier)
 
 Dubied
 
 Val-de-Travers
 
-40
-
-40
-
-Fondation La
-Résidence
+Fondation La Résidence
 
 Locle
 
-long séjour
-long séjour,
-accueil
-temporaire
-long séjour
-
-168
-39
-
-39
-
-long séjour
-
-63
-
-63
-
-long séjour
-
-67
-
-67
-
-31
-
-31
-
-Nom du home
-
 Fontanette
 
-Lieu
+St-Aubin-Sauges
 
-Type d'accueil
+Foyer de la Côte
 
-Nombre de lits
-d'accueil
-temporaire
-
-Nombre de
-lits
-total
-83
-
-2
-
-170
+CorcellesCormondrèche
 
 Foyer de La Sagne
 
-St-Aubin-Sauges
-CorcellesCormondrèche
-Sagne
+La Sagne
 
 Foyer du Parc
 
@@ -315,178 +203,237 @@ Fritillaires
 
 Locle
 
-long séjour
-long séjour,
-accueil
-temporaire,
-accueil de jour
-long séjour,
-accueil
-temporaire
-long séjour
-
-25
-
-25
-
 Gentilhommière
 
 Locle
-
-long séjour
-
-24
-
-24
 
 Home des Bayards
 
 Val-de-Travers
 
-long séjour
-
-13
-
-13
-
 Home du Petit-Chézard
 
-Chézard-St-Martin
-
-20
-
-20
+Val-de-Ruz
+(Chézard-StMartin)
 
 Home médicalisé
 du Val-de-Ruz
 (Landeyeux)
 
-Fontaines
+Val-de-Ruz
+(Fontaines)
 
 Licorne
-
-Fenin
-
-long séjour
-long séjour,
-accueil
-temporaire,
-accueil de jour
-long séjour
-
-30
-
-30
-
 Lilas
 
-Chézard-St-Martin
-
-long séjour
-
-16
-
-16
+Val-de-Ruz
+(Fenin)
+Val-de-Ruz
+(Chézard-StMartin)
 
 Lorraine
 
 Bevaix
 
-long séjour
-
-54
-
-54
-
 Marronniers
 
 Côte-aux-Fées
-
-long séjour
-
-21
-
-21
 
 Martagon
 
 Ponts-de-Martel
 
-long séjour
+5)
 
-74
+Type de
+home
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
 
-74
+Type d'accueil
 
-Myosotis
-Centre neuchâtelois de
-psychiatrie
-Peupliers
+long
+séjour
 
-Neuchâtel
-
-long séjour
-
-24
-
-24
-
-La Tène
-
-long séjour
-
-148
-
-148
-
-Boudry
-
-long séjour
-
-38
-
-38
-
-Pommiers
-Résidence des TroisPortes
-Résidence En Segrin
-
-Bevaix
-
-10
-
-10
-
-12
-
-12
-
-39
-
-39
-
-Résidence Le Littoral
-
-Bevaix
-
-Saint-Joseph
-
-Cressier
-
-long séjour
-long séjour,
-accueil de jour
-long séjour
-long séjour,
 accueil
-temporaire,
-accueil de jour
+temporaire
+
+total
+
 long séjour
 
-Foyer de la Côte
+83
 
-Neuchâtel
-Cortaillod
+83
+
+long séjour
+
+16
+
+16
+
+long séjour
+
+20
+
+20
+
+long séjour
+
+37
+
+37
+
+long séjour
+
+38
+
+38
+
+long séjour
+
+60
+
+60
+
+long séjour
+
+32
+
+32
+
+long séjour
+
+111
+
+111
+
+long séjour
+
+23
+
+23
+
+long séjour
+
+42
+
+42
+
+long séjour
+
+78
+
+78
+
+long séjour
+
+31
+
+31
+
+long séjour
+
+40
+
+40
+
+long séjour,
+accueil temporaire
+
+168
+
+long séjour
+
+39
+
+39
+
+long séjour
+
+63
+
+63
+
+long séjour
+
+67
+
+67
+
+long séjour
+
+31
+
+31
+
+long séjour,
+accueil temporaire,
+accueil de jour
+long séjour,
+accueil temporaire
+
+2
+
+170
 
 28
 
@@ -500,64 +447,128 @@ Cortaillod
 
 30
 
+long séjour
+
+25
+
+25
+
+long séjour
+
+24
+
+24
+
+long séjour
+
+13
+
+13
+
+long séjour
+
+20
+
+20
+
+long séjour,
+accueil temporaire,
+accueil de jour
+
 65
 
-59
-66
+long séjour
 
-Nombre de
-places
-d'accueil de
-jour
+30
+
+30
+
+long séjour
+
+16
+
+16
+
+long séjour
+
+54
+
+54
+
+long séjour
+
+21
+
+21
+
+long séjour
+
+74
+
+74
 
 3
 
-1
+Nombre
+de places
+d'accueil
+de jour
 
 68
-
-60
 
 4
 
 12
 
-8
-
-12
-
-66
+Teneur selon A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
 
 3
 
 832.33
+Myosotis
+
+Neuchâtel
+
+Centre neuchâtelois de
+psychiatrie
+
+La Tène
+
+Peupliers
+
+Boudry
+
+Pommiers
+
+Bevaix
+
+Résidence des TroisPortes
+
+Neuchâtel
+
+Résidence En Segrin
+
+Cortaillod
+
+Résidence Le Littoral
+
+Bevaix
+
+Saint-Joseph
+
+Cressier
+
 Sombaille
 
 Chaux-de-Fonds
 
-long séjour
-
-128
-
-128
-
 Source
 
-Bôle
-
-long séjour
-
-50
-
-50
+Milvignes (Bôle)
 
 Sugits
 
 Val-de-Travers
-
-68
-
-68
 
 Temps Présent
 
@@ -567,19 +578,118 @@ Val-Fleuri
 
 Val-de-Travers
 
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+home
+médicalisé
+
 long séjour
-accueil
-temporaire,
+
+24
+
+24
+
+long séjour
+
+148
+
+148
+
+long séjour
+
+38
+
+38
+
+long séjour
+
+10
+
+10
+
+long séjour,
 accueil de jour
+
+12
+
+12
+
+long séjour
+
+39
+
+39
+
+long séjour,
+accueil temporaire,
+accueil de jour
+
+59
+
+long séjour
+
+66
+
+66
+
+long séjour
+
+128
+
+128
+
+long séjour
+
+50
+
+50
+
+long séjour
+
+68
+
+68
+
+accueil temporaire,
+accueil de jour
+
+1
+
+39
+
+60
+
+39
+
 long séjour
 
 40
 
 40
-
-Vert-Bois
-
-Fontainemelon
 
 long séjour
 
@@ -587,9 +697,7 @@ long séjour
 
 20
 
-Cèdres
-
-Colombier
+home
 
 long séjour
 
@@ -597,9 +705,7 @@ long séjour
 
 19
 
-Champey
-
-Dombresson
+home
 
 long séjour
 
@@ -607,9 +713,7 @@ long séjour
 
 7
 
-Chomette
-
-Chaumont
+home
 
 long séjour
 
@@ -619,7 +723,17 @@ long séjour
 
 Clos
 
+Val-de-Ruz
+(Fontainemelon)
+Milvignes
+(Colombier)
+Val-de-Ruz
+(Dombresson)
 Neuchâtel
+(Chaumont)
+Neuchâtel
+
+home
 
 long séjour
 
@@ -631,6 +745,8 @@ Ermitage
 
 Neuchâtel
 
+home
+
 long séjour
 
 21
@@ -638,27 +754,34 @@ long séjour
 21
 
 Escale
-Foyer de l'Armée du
-Salut
-Foyer du Bonheur
 
 Chaux-de-Fonds
 
+home
+
 long séjour
 
-44
+46
 
-44
+46
+
+Foyer de l'Armée du Salut
 
 Neuchâtel
 
+home
+
 long séjour
 
 30
 
 30
 
+Foyer du Bonheur
+
 Côte-aux-Fées
+
+home
 
 long séjour
 
@@ -670,6 +793,8 @@ Jaluse
 
 Locle
 
+home
+
 long séjour
 
 9
@@ -679,53 +804,62 @@ long séjour
 Jonchères
 
 Bevaix
+Val-de-Ruz
+(Dombresson)
+St-Aubin-Sauges
+Val-de-Ruz
+(Geneveyss/Coffrane)
+
+home
 
 long séjour
 
 12
 
 12
+
+home
+
+long séjour
+
+15
+
+15
+
+home
+
+long séjour
+
+28
+
+28
+
+home
+
+long séjour
+
+16
+
+16
+
+Vert-Bois
+Cèdres
+Champey
+Chomette
 
 Mon Foyer
-
-Dombresson
-
-long séjour
-
-15
-
-15
-
 Perlaz
-
-St-Aubin-Sauges
-Geneveyss/Coffrane
-
-long séjour
-
-28
-
-28
-
-long séjour
-
-16
-
-16
-
 Pivert
 
-0
-
-2'326
-
-39
+2'328
 
 47
 
-39
+2'375
 
-2'373
+8
+
+12
 
 12
 
