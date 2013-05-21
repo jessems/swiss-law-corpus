@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "174.210"
 title: "Arrêté concernant l'organisation et l'intervention des centres de secours intercommunaux et des centres de renfort chimique"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/57875/fr"
+version: "2013-05-22"
+source: "https://www.lexfind.ch/tolv/57876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10953"
 format: "pdf"
 ---
@@ -20,26 +20,26 @@ secours intercommunaux et des centres de renfort
 chimique
 
 Etat au
-er
-1 janvier 2009
+22 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 1)
 
 vu la loi sur la police du feu (LPF), du 7 février 1996 ;
 vu le règlement d’application de la loi sur la police du feu (RALPF), du 24 juin
-2)
-1996 ;
+19962);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité,
 arrête:
 
 Tâches
 
-Article premier 1Les centres de secours intercommunaux (ci-après: CS) sont
-chargés de la lutte contre les dégâts causés par le feu et par les épandages
-accidentels d’hydrocarbures, de la désincarcération, ainsi que des mesures
-d’urgence en cas d’accidents chimiques ou radioactifs.
+1
+
+Article premier Les centres de secours intercommunaux (ci-après: CS)
+sont chargés de la lutte contre les dégâts causés par le feu et par les
+épandages accidentels d’hydrocarbures, de la désincarcération, ainsi que des
+mesures d’urgence en cas d’accidents chimiques ou radioactifs.
 2
 
 Les centres de renfort chimique (ci-après: CRC) sont chargés de la lutte
@@ -50,30 +50,29 @@ Les CS et CRC peuvent être chargés d’autres tâches.
 
 Centres de
 secours
-Intercommunaux
+intercommunaux
 a) Organisation
 
-Art. 23)
+Art. 2
+
+3)
 
 1
 
 Les CS sont les suivants:
 
-a) Centre de Neuchâtel, pour les communes de Neuchâtel, Hauterive, SaintBlaise, La Tène, Enges, Auvernier, Peseux et Corcelles-Cormondrèche;
+a) Centre de Neuchâtel, pour les communes de Neuchâtel, Hauterive, SaintBlaise, La Tène, Enges, Milvignes (localité d'Auvernier), Peseux et
+Corcelles-Cormondrèche;
 b) Centre du Landeron, pour les communes de Cornaux, Cressier, Le
 Landeron et Lignières;
 c) Centre du Littoral ouest, pour les communes de Boudry, Cortaillod,
-Colombier, Bôle, Rochefort, Bevaix, Gorgier, Saint-Aubin-Sauges, Fresens,
-Montalchez et Vaumarcus;
+Milvignes (localités de Colombier et de Bôle), Rochefort, Bevaix, Gorgier,
+Saint-Aubin-Sauges, Fresens, Montalchez et Vaumarcus;
 d) Centre du Val-de-Travers, pour les communes du district du Val-de-Travers
 et la commune de Brot-Dessous;
 e) Centre du Val-de-Ruz, pour les communes du district du Val-de-Ruz;
 f) Centre des Montagnes neuchâteloises pour les communes des districts de
 La Chaux-de-Fonds et du Locle.
-2
-
-La dérogation, même partielle, au présent article nécessite l'approbation du
-Conseil d'Etat.
 
 FO 2001 N° 28
 1)
@@ -81,11 +80,16 @@ RSN 861.10
 2)
 RSN 861.100
 3)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 22 mai 2013 (FO 2013 N°
+21) avec effet immédiat
 
 1
 
 174.210
+2
+
+La dérogation, même partielle, au présent article nécessite l'approbation du
+Conseil d'Etat.
 b) Catégories
 
 Art. 3 Selon l'importance et la puissance des moyens de défense dont ils
@@ -104,11 +108,9 @@ b) CRC des Montagnes neuchâteloises pour les districts de La Chaux-deFonds, du 
 
 Personnel
 
-1
-
-Art. 5 Le personnel des CS de la catégorie 4 peut être choisi par la ou les
-communes du siège avec l’approbation du comité directeur, celui des CS de la
-catégorie 7 est choisi par la commune du siège.
+Art. 5 1Le personnel des CS de la catégorie 4 peut être choisi par la ou les
+communes du siège avec l’approbation du comité directeur, celui des CS de
+la catégorie 7 est choisi par la commune du siège.
 2
 
 Sous réserve des dispositions du présent arrêté, il a les droits et les
@@ -124,10 +126,8 @@ des inspections.
 Entreprises
 privées
 
-1
-
-Art. 7 Les CS de Neuchâtel et des Montagnes neuchâteloises sont tenus de
-s'assurer de la collaboration d'une ou de plusieurs entreprises privées
+Art. 7 1Les CS de Neuchâtel et des Montagnes neuchâteloises sont tenus
+de s'assurer de la collaboration d'une ou de plusieurs entreprises privées
 disposant de matériel d'intervention particulier et du personnel nécessaire.
 2
 
@@ -140,14 +140,22 @@ de la loi sur la police du feu (LPF), du 7 février 1996.
 2
 
 Lors d'interventions contre les hydrocarbures ou en cas de désincarcération,
-l'officier du CS alerté en premier lieu prend la direction des opérations et alerte
-lui-même, en cas de besoin, les organismes mentionnés à l'article 46 LPF.
+l'officier du CS alerté en premier lieu prend la direction des opérations et
+alerte lui-même, en cas de besoin, les organismes mentionnés à l'article 46
+LPF.
 3
 
 Lors d'interventions chimiques ou radioactives, l'officier du CRC prend la
 direction des opérations. Il s'adjoint la collaboration de l'officier du CS et de
 l'officier du corps local. Il alerte lui-même les organismes mentionnés à l'article
 46 LPF.
+4)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+174.210
 4
 
 Le chef d'intervention donne ses ordres aux organismes dont l'aide a été
@@ -156,17 +164,10 @@ Renfort
 
 Art. 9
 
-4)
-
-2
-
 1
 
 En cas de besoin et sur demande:
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-174.210
 a) le CS de Neuchâtel intervient en renfort pour les CS du Landeron, du
 Littoral ouest et du Val-de-Travers;
 b) le CS des Montagnes neuchâteloises intervient en renfort pour le CS du
@@ -215,7 +216,7 @@ avec les commissions de la police du feu.
 Abrogation
 
 Art. 12 Le présent arrêté remplace et abroge l’arrêté concernant
-l’organisation et l’intervention des CS intercommunaux, du 27 août 19976).
+l’organisation et l’intervention des CS intercommunaux, du 27 août 1997 6).
 
 Entrée en vigueur
 
