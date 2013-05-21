@@ -1,61 +1,60 @@
 ---
 jurisdiction: "NE"
 number: "766.385"
-title: "Arrêté réglant la navigation entre la limite communale Auvernier – Colombier et le port de la pisciculture, territoire de la commune de Colombier"
+title: "Arrêté réglant la navigation entre l'ancienne limite communale Auvernier – Colombier et le port de la pisciculture, territoire de la commune de Milvignes"
 lang: "fr"
-version: "1992-08-19"
-source: "https://www.lexfind.ch/tolv/60261/fr"
+version: "2013-05-22"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/766.385.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11402"
-format: "pdf"
+format: "portal-html"
 ---
 
-766.385
-19
-août
-1992
+19 août 1992
 
-Arrêté
-réglant la navigation entre la limite communale
+Arrêté réglant la navigation entre l'ancienne limite communale
+
 Auvernier – Colombier et le port de la pisciculture,
-territoire de la commune de Colombier
+
+territoire de la commune de Milvignes[^1]
+
+[^2]
+
+Etat au 22 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la navigation intérieure, du 3 octobre 19751);
-vu l'ordonnance fédérale sur la navigation dans les eaux suisses, du 8
-novembre 19782);
-vu la loi d'introduction de la législation fédérale en matière de navigation
-intérieure, du 14 octobre 19863);
+
+vu la loi fédérale sur la navigation intérieure, du 3 octobre 1975[^3];
+
+vu l'ordonnance fédérale sur la navigation dans les eaux suisses, du 8 novembre 1978[^4];
+
+vu la loi d'introduction de la législation fédérale en matière de navigation intérieure, du 14 octobre 1986[^5];
+
 vu la requête du Conseil communal de Colombier;
-sur la proposition du conseiller d'Etat, chef du département des Travaux
-publics,
+
+sur la proposition du conseiller d'Etat, chef du département des Travaux publics,
+
 arrête:
 
-Article premier La navigation est interdite dans les eaux bordant la rive entre
-la limite communale Auvernier – Colombier et le port de la pisciculture,
-territoire de la commune de Colombier, sur une longueur d'environ 350 mètres
-et à une distance d'environ 100 mètres de la rive.
-Art. 2 La zone frappée d'interdiction sera balisée par un cordon de bouées,
-de forme sphérique et de couleur jaune, conformément à l'article 37 de
-l'ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978.
-Art. 3 Les dispositions pénales de la loi fédérale sur la navigation intérieure,
-du 3 octobre 1975, sont applicables aux contrevenants.
-Art. 4
+###### Article premier
 
-1
+La navigation est interdite dans les eaux bordant la rive entre la limite communale Auvernier – Colombier et le port de la pisciculture, territoire de la commune de Colombier, sur une longueur d'environ 350 mètres et à une distance d'environ 100 mètres de la rive.
 
-Le présent arrêté entre immédiatement en vigueur.
+###### Art. 2
 
-2
+La zone frappée d'interdiction sera balisée par un cordon de bouées, de forme sphérique et de couleur jaune, conformément à l'article 37 de l'ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 3
 
-RLN XVI 493
-1)
-RS 747.201
-2)
-RS 747.201.1
-3)
-RSN 766.10
+Les dispositions pénales de la loi fédérale sur la navigation intérieure, du 3 octobre 1975, sont applicables aux contrevenants.
 
-1
+###### Art. 4
+
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: Modifié par A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
+[^2]: RLN XVI 493
+[^3]: RS 747.201
+[^4]: RS 747.201.1
+[^5]: RSN 766.10
