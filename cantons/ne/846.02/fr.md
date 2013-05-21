@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "846.02"
 title: "Arrêté déterminant le champ d'application de la loi limitant la mise en vente d'appartements loués"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/61688/fr"
+version: "2013-05-22"
+source: "https://www.lexfind.ch/tolv/61691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11655"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 déterminant le champ d'application de la loi limitant la
 mise en vente d'appartements loués
 
+Etat au
+22 mai 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 3 de la loi limitant la mise en vente d'appartements loués (LVAL), du
 22 mars 19891);
@@ -26,13 +29,23 @@ sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
 
-Article premier Les communes et les catégories de logements suivantes
+Article premier2) Les communes et les catégories de logements suivantes
 sont soumises à l'application de la LVAL:
 district de Neuchâtel: Neuchâtel, Hauterive, Saint-Blaise, La Tène, Cornaux,
 Cressier, Enges, Le Landeron;
-district de Boudry: Boudry, Cortaillod, Milvignes, Peseux, CorcellesCormondrèche, Rochefort, Bevaix, Gorgier, Saint-Aubin-Sauges;
+district de Boudry: Boudry, Cortaillod, Milvignes, Peseux,
+Cormondrèche, Rochefort, Bevaix, Gorgier, Saint-Aubin-Sauges;
+
+Corcelles-
+
 district du Val-de-Travers: Val-de-Travers, pour les 3, 4, 5 et 5½ pièces;
-district du Val-de-Ruz: Val-de-Ruz;
+district du Val-de-Ruz: Val-de-Ruz (localités de Cernier, Chézard-Saint-Martin,
+Dombresson,
+Villiers,
+Savagnier,
+Fenin-Vilars-Saules,
+Fontaines,
+Fontainemelon, Les Hauts-Geneveys, Boudevilliers et Coffrane);
 district du Locle: Les Ponts-de-Martel.
 Art. 2 Sont réputés faire partie des logements qui connaissent la pénurie tous
 ceux qui ont de 2 à 5 ½ pièces habitables. Le nombre de pièces habitables se
@@ -43,7 +56,7 @@ Art. 3
 
 1
 
-Le présent arrêté entrera en vigueur le 1 er janvier 2013.
+Le présent arrêté entrera en vigueur le 1er janvier 2013.
 
 2
 
@@ -57,7 +70,9 @@ neuchâteloise.
 o
 
 FO 2012 N 51
-1
+1)
 RSN 846.0
+2)
+Teneur selon A du 22 mai 2013 (FO 2012 N° 21) avec effet immédiat
 
 1
