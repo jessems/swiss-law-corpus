@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.10"
 title: "Règlement d'exécution de la loi cantonale sur les forêts"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/56597/fr"
+version: "2013-05-22"
+source: "https://www.lexfind.ch/tolv/56598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10680"
 format: "pdf"
 ---
@@ -18,11 +18,10 @@ Règlement d'exécution
 de la loi cantonale sur les forêts (RELCFo)
 
 Etat au
-er
-1 janvier 2012
+22 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les forêts (LFo), du 4 octobre 19911), et l'ordonnance sur
+vu la loi fédérale sur les forêts (LFo), du 4 octobre 1991 1), et l'ordonnance sur
 les forêts (OFo), du 30 novembre 19922);
 vu la loi cantonale sur les forêts, du 6 février 19963);
 vu le préavis de la commission forestière cantonale, du 14 novembre 1996;
@@ -112,19 +111,9 @@ Arrondissement de Neuchâtel
 territoires communaux de Neuchâtel, Hauterive, Saint-Blaise, La Tène,
 Cornaux, Cressier, Enges, Le Landeron, Lignières;
 Arrondissement de Boudry
-territoires communaux de Boudry, Cortaillod, Colombier, Auvernier, Peseux,
-Corcelles-Cormondrèche, Bôle, Rochefort, Brot-Dessous, Bevaix, Gorgier,
-Saint-Aubin-Sauges, Fresens, Montalchez, Vaumarcus;
+territoires communaux de Boudry, Cortaillod, Milvignes, Peseux, CorcellesCormondrèche, Rochefort, Brot-Dessous, Bevaix, Gorgier, Saint-AubinSauges, Fresens, Montalchez, Vaumarcus;
 Arrondissement du Val-de-Ruz
-territoires communaux de Cernier, Chézard-Saint-Martin, Dombresson, Villiers,
-Le
-Pâquier,
-Savagnier,
-Fenin-Vilars-Saules,
-Fontaines,
-Engollon,
-Fontainemelon, Les Hauts-Geneveys, Boudevilliers, Valangin, Coffrane, Les
-Geneveys-sur-Coffrane, Montmollin;
+territoires communaux de Val-de-Ruz, Valangin;
 Arrondissement des Montagnes neuchâteloises
 territoires communaux de La Chaux-de-Fonds, Les Planchettes, La Sagne, Le
 Locle, Les Brenets, Le Cerneux-Péquignot, La Brévine, La Chaux-du-Milieu,
@@ -159,7 +148,8 @@ Il en est de même pour les forêts privées.
 
 er
 
-Teneur selon A du 14 mai 2008 (FO 2008 N° 26) avec effet au 1 janvier 2009
+Teneur selon A du 14 mai 2008 (FO 2008 N° 26) avec effet au 1 janvier 2009 et A du 22
+mai 2013 (FO 2012 N° 21) avec effet immédiat
 
 921.10
 Section 3: Organisation forestière
@@ -574,10 +564,13 @@ les constructions assure une coordination suffisante et pourvoit, d'entente avec
 le service, à une mise à l'enquête publique simultanée.
 
 Section 2: Constatation de la nature forestière
-Etablissement d'un Art. 319) 1Lorsqu'il y a lieu de constater la nature forestière d'un bien-fonds ou
+Etablissement d'un Art. 319)
 plan
-d'une partie de bien-fonds, d'office, pour des raisons d'intérêt public, ou à la
 
+1
+
+Lorsqu'il y a lieu de constater la nature forestière d'un bien-fonds ou
+d'une partie de bien-fonds, d'office, pour des raisons d'intérêt public, ou à la
 demande de la commune, du propriétaire ou de toute personne justifiant d'un
 intérêt digne de protection, le service indique sur un plan la situation et les
 dimensions de la forêt, ainsi que la situation des immeubles touchés.
@@ -661,7 +654,8 @@ construction existante, aucune dérogation n'est accordée à moins de 10
 mètres de la lisière de la forêt.
 Plans
 Art. 37 Pour autant qu'il n'en résulte aucun inconvénient majeur pour la
-d'aménagement et conservation, le traitement et l'exploitation de la forêt, et qu'aucun autre intérêt
+d'aménagement et
+conservation, le traitement et l'exploitation de la forêt, et qu'aucun autre intérêt
 plans spéciaux
 
 prépondérant ne s'y oppose, les plans d'aménagement et les plans spéciaux
@@ -701,13 +695,9 @@ véhicule utilisé.
 Une copie de chaque autorisation est adressée à l'ingénieur forestier
 d'arrondissement.
 Rôle des agents
-Art. 40
-du service forestier
+Art. 40 1Dans leur rôle de surveillance du trafic motorisé en forêt et sur les
+du service forestier chemins forestiers, les agents du service forestier doivent être en mesure de
 
-1
-
-Dans leur rôle de surveillance du trafic motorisé en forêt et sur les
-chemins forestiers, les agents du service forestier doivent être en mesure de
 justifier leur qualité s'il en sont requis.
 2
 
@@ -935,8 +925,7 @@ directs d'exploitation.
 er
 
 Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1 janvier 2012
-er
-Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1 janvier 2012
+Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1er janvier 2012
 
 921.10
 Fonds cantonal
@@ -1079,9 +1068,9 @@ vingt ans prévu à l'article 2b, alinéa 3, de la loi forestière, du 21 mai 19
 Abrogation
 
 Art. 64 Sont abrogés:
-a) le règlement d'exécution de la loi forestière, du 28 juin 192121);
+a) le règlement d'exécution de la loi forestière, du 28 juin 1921 21);
 b) l'arrêté concernant la constitution de servitudes pour diverses installations
-traversant une forêt ou un pâturage boisé, du 22 octobre 197422);
+traversant une forêt ou un pâturage boisé, du 22 octobre 1974 22);
 c) l'arrêté concernant le ramassage du bois mort, du 7 juillet 195923);
 d) l'arrêté concernant l'affectation des réserves forestières des communes et
 des corporations, du 30 mars 197324);
@@ -1101,7 +1090,7 @@ Art. 65
 
 1
 
-Le présent règlement entre en vigueur le 1er janvier 1997.
+Le présent règlement entre en vigueur le 1 er janvier 1997.
 
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
@@ -1268,9 +1257,7 @@ la présence humaine serait source de perturbations.
 
 26)
 
-er
-
-Teneur selon A du 1 février 2006 (FO 2006 N° 10)
+Teneur selon A du 1er février 2006 (FO 2006 N° 10)
 
 17
 
@@ -1327,7 +1314,7 @@ Article
 
 Section 2: Division territoriale
 Arrondissements forestiers .............................................................
-Règles particulières .......................................................................
+Règles particulières ........................................................................
 a) forêts situées à cheval sur les limites .........................................
 b) forêts communales ....................................................................
 
@@ -1344,7 +1331,7 @@ c) activité ...................................................................
 Ingénieurs forestiers d'arrondissement ...........................................
 a) tâches générales .......................................................................
 b) tâches de gestion ......................................................................
-c) autres tâches et tâches particulières .........................................
+c) autres tâches et tâches particulières ..........................................
 Forestier de cantonnement ............................................................
 a) tâches générales .......................................................................
 b) dans l'ensemble de l'aire boisée ................................................
@@ -1488,7 +1475,7 @@ b) retenue obligatoire .........................................................
 Fonds cantonal pour la conservation de la forêt .............................
 Subventions aux propriétaires
 a) autorité compétente ...................................................................
-b) tâches du service ......................................................................
+b) tâches du service .......................................................................
 20
 
 48
@@ -1539,7 +1526,7 @@ Surface couverte ...............................................................
 Exploitation préjudiciable ...............................................................
 Chemins existants ..........................................................................
 Equilibre sylvocynégétique .............................................................
-Agent du service forestier ..............................................................
+Agent du service forestier ...............................................................
 Personnel formé .............................................................................
 
 5
@@ -1554,7 +1541,7 @@ Personnel formé ...............................................................
 Règlement d'exécution de la loi cantonale sur les forêts
 (RELCFo)
 Tâches de gestion ..........................................................................
-Fonction protectrice .......................................................................
+Fonction protectrice ........................................................................
 Fonction économique .....................................................................
 Fonction sociale .............................................................................
 Fonction du maintien de la biodiversité ..........................................
