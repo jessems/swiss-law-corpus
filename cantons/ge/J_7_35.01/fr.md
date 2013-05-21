@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 35.01"
 title: "Règlement d’exécution de la loi concernant les Rentes genevoises – Assurance pour la vieillesse"
 lang: "fr"
-version: "2009-09-03"
-source: "https://www.lexfind.ch/tolv/171434/fr"
+version: "2013-05-22"
+source: "https://www.lexfind.ch/tolv/171435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31036"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ Tableau historique
 du 15 septembre 1993
 (Entrée en vigueur : 1 er octobre 1993)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi concernant les Rentes genevoises – Assurance pour la vieillesse, du 3 décembre 1992, (6)
 arrête :
 
 Chapitre I Champ d’application et règles générales
@@ -88,13 +89,12 @@ la surveillance des réviseurs, du 16 décembre 2005, mandatée par le conseil d
 2 Le contrôle actuariel annuel, tel que prévu à l’article 14, alinéa 1, de la loi est effectué par un expert agréé qui établit une déclaration d’intégrité et d’exactitude des réserves
 mathématiques, ainsi qu’un commentaire sur l’équilibre financier et l’évolution du taux de rendement moyen ainsi que du taux des frais administratifs. Ce rapport de contrôle actuariel est
 également adressé au conseil d’administration au 31 mars, au plus tard, de l’année suivante.
-Art. 11 Rapports annuels
 
+Art. 11 Rapports annuels
 Les comptes annuels dont l’article 14, alinéa 2, de la loi fait mention comprennent, outre les comptes proprement dits, le rapport du conseil d’administration, le rapport de contrôle
 fiduciaire des comptes et du bilan et le rapport de contrôle actuariel. Ces rapports doivent être déposés au département avant le 30 juin de l’année suivante.
-Art. 12 Mission du département
-La surveillance prévue à l’article 15, alinéa 1, de la loi est assurée par le département. Dans le cadre de sa mission, il se fait assister par le service de surveillance des fondations et des
-institutions de prévoyance, sans préjudice de toute autre personne ou institution de son choix.
+Art. 12(6) Mission du département
+La surveillance prévue à l’article 15, alinéa 1, de la loi est assurée par le département. Dans le cadre de sa mission, il se fait assister par toute personne ou institution de son choix.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 13 Entrée en vigueur
@@ -121,16 +121,19 @@ Entrée en vigueur
 15.11.2000
 27.08.2003
 26.08.2009
+15.05.2013
 
 01.01.1994
 11.07.1996
 23.11.2000
 04.09.2003
 03.09.2009
+22.05.2013
 
 Modifications :
 1. n.t. : dénomination du département (1)
 2. n. : 9A; n.t. : 5/1
 3. n. : 2A, 9B; n.t. : 9A/2
-4. n. : 9/3 ; n.t. : 9A/1
+4. n. : 9/3; n.t. : 9A/1
 5. n. : 9A/3; n.t. : 2, 4 (note), 5, 10/1
+6. n. : cons.; n.t. : 12
