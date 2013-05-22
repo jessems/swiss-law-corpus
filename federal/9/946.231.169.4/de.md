@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130201-de-pdf-a.pdf"
+version: "2013-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130523/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130523-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ Verordnung
 
 946.231.169.4
 
-vom 13. Mai 2009 (Stand am 1. Februar 2013)
+vom 13. Mai 2009 (Stand am 23. Mai 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
-in Ausführung der Resolutionen 733 (1992), 1356 (2001), 1425 (2002),
-1744 (2007), 1772 (2007), 1844 (2008), 1846 (2008), 1851 (2008) und 1863 (2009)2
-des Sicherheitsrates der Vereinten Nationen,
+in Ausführung der Resolutionen 733 (1992), 1356 (2001), 1425 (2002), 1744
+(2007), 1772 (2007), 1844 (2008), 1846 (2008), 1851 (2008), 1863 (2009), 2036
+(2012), 2060 (2012) und 2093 (2013)2 des Sicherheitsrats der Vereinten Nationen,3
 verordnet:
 
 1. Abschnitt: Zwangsmassnahmen
@@ -37,9 +37,9 @@ Gewährung von Dienstleistungen aller Art, einschliesslich Finanzierung,
 Vermittlungsdienste und technische Ausbildung, im Zusammenhang mit der Lieferung, dem Verkauf, der Durchfuhr, der Herstellung, dem Unterhalt und der Verwendung von Gütern nach Absatz 1 sowie mit militärischen Aktivitäten in Somalia ist
 verboten.
 
-3 Die Verbote der Absätze 1 und 2 gelten auch gegenüber den im Anhang genannten
+3 Die Verbote der Absätze 1 und 2 gelten auch gegenüber den in Anhang 1 genann-
 
-natürlichen Personen, Unternehmen und Organisationen.
+ten natürlichen Personen, Unternehmen und Organisationen.4
 4 Von den Verboten der Absätze 1 und 2 sind ausgenommen:
 
 a.
@@ -47,30 +47,35 @@ a.
 die vorübergehende Ausfuhr von Schutzkleidung, einschliesslich kugelsicherer Westen und Helme, zur persönlichen Verwendung durch Personal der
 Vereinten Nationen und der Schweiz, Medienvertreter und humanitäres Personal;
 
-b.
-
-Güter und Dienstleistungen, die ausschliesslich zur Unterstützung der Mission der Afrikanischen Union in Somalia (AMISOM) oder zur ausschliesslichen Verwendung durch diese gemäss Paragraf 9 der Resolution 1772
-(2007) bestimmt sind;
-
 AS 2009 2405
 1
 SR 946.231
 2
-S/RES/733 (1992), 1356 (2001), 1425 (2002), 1744 (2007), 1772 (2007), 1844 (2008),
-1846 (2008), 1851 (2008) und 1863 (2009); s.a. unter folgender Internetadresse:
-http://www.un.org/documents/scres.htm
+Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im Internet unter folgender Adresse abgerufen werden: www.un.org > Security Council > Documents > Resolutions
+3
+Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
+4
+Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
 
 1
 
 946.231.169.4
-c.
 
 Aussenhandel
 
+b.5 Güter und Dienstleistungen, die ausschliesslich zur Unterstützung der Mission der Afrikanischen Union in Somalia (AMISOM) und von deren strategischen Partnern bestimmt sind;
+c.
+
 Güter und Dienstleistungen, die ausschliesslich für Staaten und regionale
 Organisationen zur Bekämpfung der Piraterie und bewaffneter Raubüberfälle auf See gemäss Paragraf 10 der Resolution 1846 (2008) und Paragraf 6
-der Resolution 1851 (2008) bestimmt sind.
+der Resolution 1851 (2008) bestimmt sind;
 
+d.6 Güter und Dienstleistungen, die ausschliesslich zur Unterstützung von Personal der Vereinten Nationen, einschliesslich des Politischen Büros der Vereinten Nationen für Somalia oder seiner Nachfolgemission, bestimmt sind;
+e.7 Güter und Dienstleistungen, die ausschliesslich zur Entwicklung der Sicherheitskräfte der Bundesregierung Somalias und zur Gewährung der Sicherheit
+der somalischen Bevölkerung bestimmt sind; davon ausgenommen sind die
+Güter nach Anhang 2.
 5 Das
 
 Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
@@ -95,15 +100,57 @@ seinen Nachbarstaaten gemäss Paragraf 5 der Resolution 1846 (2008).
 
 6 Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. De-
 
-zember 19963 und des Kriegsmaterialgesetzes vom 13. Dezember 19964.
+zember 19968 und des Kriegsmaterialgesetzes vom 13. Dezember 19969.
+
+5
+6
+7
+8
+9
+
+2
+
+Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
+Eingefügt durch Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
+Eingefügt durch Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
+SR 946.202
+SR 514.51
+
+Massnahmen gegenüber Somalia
+
+Art. 1a10
+
+946.231.169.4
+
+Verbote betreffend Holzkohle
+
+1 Es ist verboten, Holzkohle nach Anhang 3:
+
+a.
+
+einzuführen oder zu transportieren, falls sie ihren Ursprung in Somalia hat
+oder aus Somalia ausgeführt wurde;
+
+b.
+
+zu kaufen, falls sie sich in Somalia befindet oder ihren Ursprung in Somalia
+hat.
+
+2 Es ist verboten, im Zusammenhang mit den Tätigkeiten nach Absatz 1 direkt oder
+
+indirekt Finanzmittel oder finanzielle Unterstützung sowie Versicherungen und
+Rückversicherungen bereitzustellen.
 Art. 2
 
 Sperrung von Geldern und wirtschaftlichen Ressourcen
 
 1 Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kon-
 
-trolle der natürlichen Personen, Unternehmen und Organisationen nach dem Anhang
-befinden, sind gesperrt.
+trolle der natürlichen Personen, Unternehmen und Organisationen nach Anhang 1
+befinden, sind gesperrt.11
 2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
@@ -114,25 +161,15 @@ des EDA und des Eidgenössischen Finanzdepartements sowie nach Meldung an das
 zuständige Komitee des UNO-Sicherheitsrates oder in Übereinstimmung mit den
 Beschlüssen dieses Komitees Zahlungen aus gesperrten Konten, Übertragungen
 gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen.
-
-3
-4
-
-2
-
-SR 946.202
-SR 514.51
-
-Massnahmen gegenüber Somalia
-
 Art. 3
-
-946.231.169.4
 
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 a.
+
+10
+11
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel,
@@ -142,6 +179,17 @@ Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+
+Eingefügt durch Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
+Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
+
+3
+
+946.231.169.4
+
+Aussenhandel
 
 b.
 
@@ -163,34 +211,26 @@ Art. 4
 
 Ein- und Durchreiseverbot
 
-1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den im
+1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
-Anhang aufgeführten natürlichen Personen verboten.
-2 Das Bundesamt für Migration (BFM) kann in Übereinstimmung mit den Beschlüs-
-
-sen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen gewähren.
+Anhang 1 aufgeführten natürlichen Personen verboten.12
+2 Das Bundesamt für Migration (BFM) kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen gewähren.
 
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 5
 
 Kontrolle und Vollzug
 
-1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1,
 
-und 2.
+1a und 2.13
 2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
 rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
 Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
-
-3
-
-946.231.169.4
 Art. 6
-
-Aussenhandel
 
 Meldepflichten
 
@@ -201,46 +241,67 @@ nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+
+12
+13
+
+4
+
+Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
+Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
+
+Massnahmen gegenüber Somalia
+
 Art. 7
+
+946.231.169.4
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.
+1 Wer gegen Artikel 1, 1a, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.14
 2 Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten5
-Art. 7a6
+3. Abschnitt: Veröffentlichung und Inkrafttreten15
+Art. 7a16
 
 Veröffentlichung
 
-Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS)
+Der Inhalt von Anhang 1 wird in der Amtlichen Sammlung des Bundesrechts (AS)
 und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 Art. 8
 
-Inkrafttreten7
+Inkrafttreten17
 
 Diese Verordnung tritt am 25. Mai 2009 in Kraft.
 
-5
-6
-7
+14
+15
+16
 
-4
+17
 
+Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
 Fassung gemäss Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I der V
+vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
 Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
-Massnahmen gegenüber Somalia
+5
 
 946.231.169.4
-Anhang8
+
+Aussenhandel
+
+Anhang 118
 (Art. 1 Abs. 3, 2 Abs. 1 und 4 Abs. 1)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -248,17 +309,74 @@ das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-8
-
-In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
-www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
-werden.
-
-5
-
-946.231.169.4
+18
 
 6
 
+Ursprünglich: Anhang. In der AS nicht veröffentlicht (siehe AS 2013 255 1545). Der
+Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
+bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+
+Massnahmen gegenüber Somalia
+
+946.231.169.4
+Anhang 219
+(Art. 1 Abs. 4 Bst. e)
+
+Güter, die nicht unter die Ausnahmereglung von
+Artikel 1 Absatz 4 Buchstabe e fallen
+
+19
+
+1.
+
+Boden-Luft-Flugkörper, einschliesslich tragbarer Flugabwehrsysteme
+
+2.
+
+Rohrwaffen, Haubitzen und Geschütze mit einem Kaliber über 12,7 mm sowie dafür besonders konstruierte Munition und Bestandteile; davon ausgenommen sind schultergestützte Panzerabwehrraketenstartgeräte, wie Panzerfäuste und leichte Panzerabwehrwaffen sowie Granatenabschussgeräte
+
+3.
+
+Mörser mit einem Kaliber über 82 mm
+
+4.
+
+Panzerabwehrlenkwaffen, Panzerabwehrlenkflugkörper sowie dafür besonders konstruierte Munition und Bestandteile
+
+5.
+
+Zur militärischen Verwendung bestimmte Treibladungen und Vorrichtungen, die energetische Materialien enthalten, sowie Minen und damit zusammenhängendes Wehrmaterial
+
+6.
+
+Visiere mit Nachtsichtfähigkeit
+
+Eingefügt durch Ziff. II der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).
+
+7
+
+946.231.169.4
+
 Aussenhandel
+
+Anhang 320
+(Art. 1a)
+
+Güter, die den Verboten nach Artikel 1a unterliegen
+Zolltarifnummer
+
+Warenbezeichnung
+
+4402
+
+Holzkohle, einschliesslich Kohle aus Schalen oder Nüssen, auch
+zusammengepresst; davon ausgenommen ist Holzkohle als Arzneiware, mit Weihrauch gemischte Holzkohle, aktivierte Holzkohle und Zeichenkohle
+
+20
+
+8
+
+Eingefügt durch Ziff. II der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
+(AS 2013 1545).

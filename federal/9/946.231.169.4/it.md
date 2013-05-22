@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130201-it-pdf-a.pdf"
+version: "2013-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20130523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20130523-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ della Somalia
 
 946.231.169.4
 
-del 13 maggio 2009 (Stato 1° febbraio 2013)
+del 13 maggio 2009 (Stato 23 maggio 2013)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb)
-in esecuzione delle risoluzioni 733 (1992), 1356 (2001), 1425 (2002),
-1744 (2007), 1772 (2007), 1844 (2008), 1846 (2008), 1851 (2008) e 1863 (2009)2
-del Consiglio di sicurezza delle Nazioni Unite,
+visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
+in esecuzione delle risoluzioni 733 (1992), 1356 (2001), 1425 (2002), 1744 (2007),
+1772 (2007), 1844 (2008), 1846 (2008), 1851 (2008), 1863 (2009), 2036 (2012),
+2060 (2012) e 2093 (2013)2 del Consiglio di sicurezza delle Nazioni Unite,3
 ordina:
 
 Sezione 1: Misure coercitive
@@ -40,7 +40,7 @@ transito, la fabbricazione, la manutenzione e l’impiego di beni di cui al capo
 nonché con attività militari in Somalia.
 3 I divieti dei capoversi 1 e 2 si applicano anche alle persone fisiche, alle imprese e
 
-alle organizzazioni menzionate nell’allegato.
+alle organizzazioni menzionate nell’allegato 1.4
 4 Sono esclusi dai divieti elencati nei capoversi 1 e 2:
 
 a.
@@ -50,32 +50,40 @@ antiproiettili e i caschi, per l’uso individuale del personale delle Nazioni
 Unite e della Svizzera, dei rappresentanti dei mass media e del personale
 umanitario.
 
-b.
-
-beni e servizi destinati esclusivamente a sostenere la missione dell’Unione
-Africana in Somalia (AMISOM) o a essere utilizzati esclusivamente da
-quest’ultima, conformemente al paragrafo 9 della risoluzione 1772 (2007);
-
 RU 2009 2405
 1
 RS 946.231
 2
-S/RES/733 (1992), 1356 (2001), 1425 (2002), 1744 (2007), 1772 (2007), 1844 (2008),
-1846 (2008), 1851 (2008) e 1863 (2009); consultabile al seguente indirizzo Internet
-dell’ONU: www.un.org/documents/scres.htm.
+I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili al
+seguente indirizzo Internet: www.un.org > Security Council > Documents > Resolutions
+3
+Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
+(RU 2013 1545).
+4
+Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
+(RU 2013 1545).
 
 1
 
 946.231.169.4
-c.
 
-Commercio con l'estero
+Commercio con l’estero
+
+b.5 beni e servizi destinati esclusivamente a sostenere la missione dell’Unione
+africana in Somalia (AMISOM) e dei suoi partner strategici;
+c.
 
 beni e servizi destinati esclusivamente a Stati e organizzazioni regionali per
 la lotta alla pirateria e alla rapina a mano armata in mare, conformemente al
 paragrafo 10 della risoluzione 1846 (2008) e al paragrafo 6 della risoluzione
-1851 (2008).
+1851 (2008);
 
+d.6 beni e servizi destinati esclusivamente a sostenere il personale delle Nazioni
+Unite, incluso l’Ufficio politico delle Nazioni Unite per la Somalia o la
+nuova missione;
+e.7 beni e servizi destinati esclusivamente allo sviluppo delle forze di sicurezza
+del governo federale della Somalia e a fornire sicurezza al popolo somalo,
+esclusi i beni di cui all’allegato 2.
 5 La Segreteria di Stato dell’economia (SECO) può, d’intesa con i competenti uffici
 
 del Dipartimento federale degli affari esteri (DFAE) e in conformità alle decisioni
@@ -98,16 +106,55 @@ sicurezza delle coste e della navigazione marittima al largo della Somalia e
 degli Stati confinanti, conformemente al paragrafo 5 della risoluzione 1846
 (2008).
 
-6 Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico.
+6 Sono fatte salve le disposizioni della legge del 13 dicembre 19968 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19969 sul materiale bellico.
+
+Art. 1a10
+
+Divieti concernenti il carbone di legna
+
+1 Per quanto concerne il carbone di legna di cui all’allegato 3, sono vietati:
+
+5
+6
+7
+8
+9
+10
+
+2
+
+a.
+
+l’importazione o il trasporto, qualora tale prodotto sia originario della Somalia o sia stato esportato dalla Somalia;
+
+b.
+
+l’acquisto, qualora si trovi in Somalia o sia originario della Somalia.
+
+Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
+(RU 2013 1545).
+Introdotta dal n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+Introdotta dal n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+RS 946.202
+RS 514.51
+Introdotto dal n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+
+Provvedimenti nei confronti della Somalia
+
+946.231.169.4
+
+2 È vietato mettere a disposizione direttamente o indirettamente mezzi finanziari o
+fornire sostegno finanziario, assicurazioni o riassicurazioni, concernenti le attività di
+cui al capoverso 1.
 
 Art. 2
 
 Blocco degli averi e delle risorse economiche
 
-1 Gli averi e le risorse economiche di proprietà o sotto il controllo delle persone
+1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle
 
-fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bloccati.
+persone fisiche, delle imprese e delle organizzazioni menzionate nell’allegato 1.11
 2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che
 
 sottostanno al blocco, oppure mettere a loro disposizione in altro modo, direttamente
@@ -121,24 +168,16 @@ Art. 3
 Definizioni
 
 Nella presente ordinanza s’intende per:
+
+11
+
 a.
 
-3
-4
-
-2
-
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
-RS 946.202
-RS 514.51
-
-Provvedimenti nei confronti della Somalia
-
-946.231.169.4
-
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
 diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
 accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -155,13 +194,23 @@ d.
 
 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
 
+Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
+(RU 2013 1545).
+
+3
+
+946.231.169.4
 Art. 4
+
+Commercio con l’estero
 
 Divieto di entrata e di transito
 
-1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
+1 L’entrata
 
-fisiche elencate nell’allegato.
+o il transito in Svizzera sono vietati alle persone fisiche elencate
+nell’allegato 1.12
+
 2 L’Ufficio federale della migrazione (UFM) può concedere deroghe in conformità
 
 alle decisioni del competente comitato del Consiglio di sicurezza delle Nazioni
@@ -172,7 +221,9 @@ Art. 5
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 1a
+
+e 2.13
 2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
@@ -192,13 +243,6 @@ Dichiarazioni obbligatorie
 
 sono a conoscenza di risorse economiche presumibilmente rientranti nel campo
 d’applicazione del blocco di cui all’articolo 2 capoverso 1, li dichiarano senza indugio alla SECO.
-
-3
-
-946.231.169.4
-
-Commercio con l'estero
-
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
@@ -206,66 +250,144 @@ Art. 7
 
 Disposizioni penali
 
-1 Chiunque viola gli articoli 1, 2 o 4 della presente ordinanza è punito conforme-
+1 Chiunque viola gli articoli 1, 1a, 2 o 4 è punito conformemente all’articolo 9
 
-mente all’articolo 9 LEmb.
+LEmb.14
 2 Chiunque
 
 viola l’articolo 6 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
 
+12
+13
+14
+
+4
+
+Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
+(RU 2013 1545).
+Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
+(RU 2013 1545).
+Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013
+(RU 2013 1545).
+
+Provvedimenti nei confronti della Somalia
+
+946.231.169.4
+
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; essa può ordinare sequestri o confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore5
-Art. 7a6
+Sezione 3: Pubblicazione ed entrata in vigore15
+Art. 7a16
 
 Pubblicazione
 
-Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi
+Il contenuto dell’allegato 1 non è pubblicato né nella Raccolta ufficiale delle leggi
 federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 8
 
-Entrata in vigore7
+Entrata in vigore17
 
 La presente ordinanza entra in vigore il 25 maggio 2009.
 
-5
-6
-7
+15
+16
 
-4
+17
 
 Nuovo testo giusta il n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 Introdotto dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I dell’O del
+22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
 Introdotta dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
 allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 
+5
+
 946.231.169.4
 
-Provvedimenti nei confronti della Somalia
+Commercio con l’estero
 
-Allegato8
+Allegato 118
 (art. 1 cpv. 3, 2 cpv. 1 e 4 cpv. 1)
 
 Persone fisiche interessate dalle sanzioni finanziarie e
 dal divieto di entrata e di transito nonché imprese e
 organizzazioni interessate dalle sanzioni finanziarie
 
-8
-
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni / Embarghi.
-
-5
-
-946.231.169.4
+18
 
 6
 
-Commercio con l'estero
+Originario all. Non pubblicato nella RU (vedi RU 2013 255 1545). È possibile ordinare il
+contenuto dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+economica esterna > Sanzioni / Embarghi.
+
+Provvedimenti nei confronti della Somalia
+
+946.231.169.4
+Allegato 219
+(art. 1 cpv. 4 lett. e)
+
+Beni a cui non si applica l’eccezione di cui
+all’articolo 1 capoverso 4 lettera e
+
+19
+
+1.
+
+Missili terra-aria, inclusi i sistemi di difesa antiaerea portatili (MANPADS)
+
+2.
+
+Fucili e cannoni di calibro superiore a 12,7 mm, e loro munizioni e componenti appositamente progettati, esclusi i lanciarazzi anticarro a spalla quali
+RPG e LAW, le granate da fucile e i lanciabombe
+
+3.
+
+Mortai di calibro superiore a 82 mm
+
+4.
+
+Armi guidate anticarro, missili guidati anticarro (ATGM) e munizioni e
+componenti appositamente progettati per questi articoli
+
+5.
+
+Cariche e dispositivi a uso militare contenenti materiali energetici, mine e
+materiale connesso
+
+6.
+
+Congegni di mira con capacità di visione notturna
+
+Introdotto dal n. II dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+
+7
+
+946.231.169.4
+
+Commercio con l’estero
+
+Allegato 320
+(art. 1a)
+
+Beni a cui si applica il divieto di cui all’articolo 1a
+Voce di tariffa
+
+Designazione della merce
+
+4402
+
+Carbone di legna, incluso il carbone di gusci o di noci, anche
+agglomerato, escluso il carbone di legna come prodotto medicinale, mescolato con incenso, attivato e carboncino
+
+20
+
+8
+
+Introdotto dal n. II dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
