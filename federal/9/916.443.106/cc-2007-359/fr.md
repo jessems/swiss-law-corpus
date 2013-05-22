@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130426-fr-pdf-a.pdf"
+version: "2013-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130523-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 26 avril 2013)
+du 16 mai 2007 (Etat le 23 mai 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -251,7 +251,7 @@ l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par la décision d’exécution
-2013/104/UE, JO L 51 du 23.2.2013, p. 16.
+2013/217/UE, JO L 129 du 14.5.2013, p. 38.
 
 18
 
@@ -265,9 +265,9 @@ de l’O du DFI du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du 29 
 31 oct. 2012 (RO 2012 6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov. 2012
 (RO 2012 6439 6883), du 20 nov. 2012 (RO 2012 6603), du 12 déc. 2012 (RO 2012
 7179), le ch. I des O de l’OVF du 28 fév. 2013 (RO 2013 801), du 26 mars 2013
-(RO 2013 1061), du 4 avril 2013 (RO 2013 1065), du 10 avril 2013 (RO 2013 1101) et le
-ch. I al. 1 de l’O de l’OVF du 22 avril 2013, en vigueur depuis le 26 avril 2013
-(RO 2013 1263).
+(RO 2013 1061), du 4 avril 2013 (RO 2013 1065), du 10 avril 2013 (RO 2013 1101), le
+ch. I al. 1 de l’O de l’OVF du 22 avril 2013 (RO 2013 1263) et le ch. I de l’O de l’OVF
+du 21 mai 2013, en vigueur depuis le 23 mai 2013 (RO 2013 1541).
 
 Ordonnance sur les contrôles OITE
 
@@ -316,7 +316,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
+(UE) no 437/2013, JO L 129 du 14.5.2013, p. 25.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -827,7 +827,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
+(UE) no 437/2013, JO L 129 du 14.5.2013, p. 25.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -972,7 +972,7 @@ l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par la décision d’exécution
-2013/104/UE, JO L 51 du 23.2.2013, p. 16.
+2013/217/UE, JO L 129 du 14.5.2013, p. 38.
 
 17. préparations de viandes
 
