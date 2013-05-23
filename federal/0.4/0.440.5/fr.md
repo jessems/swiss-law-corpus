@@ -4,8 +4,8 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Convention européenne du 16 janvier 1992 pour la protection du patrimoine archéologique (révisée)"
 lang: "fr"
-version: "2010-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20100817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20100817-fr-pdf-a.pdf"
+version: "2013-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20130524/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20130524-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,29 +21,27 @@ Approuvée par l’Assemblée fédérale le 6 décembre 19951
 Instrument de ratification déposé par la Suisse le 27 mars 1996
 Entrée en vigueur pour la Suisse le 28 septembre 1996
 
-(Etat le 17
-
-août 2010)
+(Etat le 24 mai 2013)
 
 Préambule
 Les Etats membres du Conseil de l’Europe et les autres Etats parties à la Convention
-culturelle européenne, signataires de la présente Convention (révisée).
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+culturelle européenne, signataires de la présente Convention (révisée);
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres afin notamment de sauvegarder et de promouvoir les idéaux et les
 principes qui sont leur patrimoine commun;
-Vu la Convention culturelle européenne, signée à Paris le 19 décembre 19542, et
+vu la Convention culturelle européenne, signée à Paris le 19 décembre 19542, et
 notamment ses art. 1 et 5;
-Vu la Convention pour la sauvegarde du patrimoine architectural de l’Europe, signée
+vu la Convention pour la sauvegarde du patrimoine architectural de l’Europe, signée
 à Grenade le 3 octobre 19853;
-Vu la Convention européenne sur les infractions visant des biens culturels, signée à
+vu la Convention européenne sur les infractions visant des biens culturels, signée à
 Delphes le 23 juin 1985;
-Vu les recommandations de l’Assemblée parlementaire relatives à l’archéologie, et
+vu les recommandations de l’Assemblée parlementaire relatives à l’archéologie, et
 notamment les Recommandations 848 (1978), 921 (1981) et 1072 (1988);
-Vu la Recommandations no R (89) 5 relative à la protection et mise en valeur du
+vu la Recommandations no R (89) 5 relative à la protection et mise en valeur du
 patrimoine archéologique dans le contexte des opérations d’aménagement urbain et
 rural;
-Rappelant que le patrimoine archéologique est un élément essentiel pour la connaissance du passé des civilisations;
-Reconnaissant que le patrimoine archéologique européen, témoin de l’histoire
+rappelant que le patrimoine archéologique est un élément essentiel pour la connaissance du passé des civilisations;
+reconnaissant que le patrimoine archéologique européen, témoin de l’histoire
 ancienne, est gravement menacé de dégradation aussi bien par la multiplication des
 grands travaux d’aménagement que par les risques naturels, les fouilles clandestines
 ou dépourvues de caractère scientifique, ou encore l’insuffisante information du
@@ -63,16 +61,16 @@ RS 0.440.4
 
 Arts. Culture
 
-Affirmant qu’il importe d’instituer, là où elles n’existent pas encore, les procédures
+affirmant qu’il importe d’instituer, là où elles n’existent pas encore, les procédures
 de contrôle administratif et scientifique qui s’imposent, et qu’il y a lieu d’intégrer les
 préoccupations de sauvegarde archéologique dans les politiques d’aménagement
 urbain et rural, et de développement culturel;
-Soulignant que la responsabilité de la protection du patrimoine archéologique
+soulignant que la responsabilité de la protection du patrimoine archéologique
 incombe non seulement à l’Etat directement concerné, mais aussi à l’ensemble des
 pays européens, afin de réduire les risques de dégradation et de promouvoir la conservation, en favorisant les échanges d’experts et d’expériences;
-Constatant la nécessité de compléter les principes formulés par la Convention européenne pour la protection du patrimoine archéologique, signée à Londres le 6 mai
+constatant la nécessité de compléter les principes formulés par la Convention européenne pour la protection du patrimoine archéologique, signée à Londres le 6 mai
 19694, à la suite de l’évolution des politiques d’aménagement dans les pays européens,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 Définition du patrimoine archéologique
 Art. 1
@@ -476,7 +474,7 @@ ou à la Communauté économique européenne invités à adhérer à la présent
 
 Protection du patrimoine archéologique
 
-Champ d’application le 17 août 20108
+Champ d’application le 24 mai 20138
 Etats parties
 
 Ratification
@@ -487,10 +485,13 @@ Allemagne
 Andorre
 Arménie
 Azerbaïdjan
+Belgique
+Bosnie et Herzégovine
 Bulgarie
 Chypre
 Croatie
 Danemark a
+Espagne
 Estonie
 Finlande
 France
@@ -506,8 +507,11 @@ Malte
 Moldova
 Monaco
 Norvège
-Pays-Basb
-Antilles néerlandaises
+Pays-Bas b
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pologne
 Portugal
 République tchèque
@@ -515,22 +519,19 @@ Roumanie
 Royaume-Uni
 Ile de Man
 Jersey
-Saint-Siège
-Serbie
-Slovaquie
-Slovénie
-Suède
-Suisse
 
 19 février
 22 janvier
 26 juin
 17 décembre
 28 mars
+8 octobre
+14 décembre
 2 juin
 26 avril
 6 août
 16 novembre
+31 mars
 15 novembre
 15 septembre
 10 juillet
@@ -548,33 +549,19 @@ Suisse
 20 septembre
 11 juin
 11 juin
-30 janvier
-5 août
-22 mars
-20 novembre
-19 septembre
-19 septembre
-19 septembre
-7 mai
-14 septembre
-31 octobre
-7 mai
-11 octobre
-27 mars
-
-8
-
-Entrée en vigueur
 
 2008
 2003
 1998
 2004
 2000 A
+2010
+2010
 1993
 2000
 2004
 2005
+2011
 1996
 1994
 1995
@@ -592,29 +579,19 @@ Entrée en vigueur
 1995
 2007
 2007
-1996
-1998
-2000
-1997
-2000
-2000
-2000
-1999
-2009
-2000
-1999
-1995
-1996
 
 20 août
 23 juillet
 27 décembre
 18 juin
 29 septembre
+9 avril
+15 juin
 25 mai
 27 octobre
 7 février
 17 mai
+1er octobre
 16 mai
 25 mai
 11 janvier
@@ -632,29 +609,19 @@ Entrée en vigueur
 21 mars
 12 décembre
 12 décembre
-31 juillet
-6 février
-23 septembre
-21 mai
-20 mars
-20 mars
-20 mars
-8 novembre
-15 mars
-1er mai
-8 novembre
-12 avril
-28 septembre
 
 2008
 2003
 1998
 2005
 2000
+2011
+2011
 1995
 2000
 2005
 2006
+2011
 1997
 1995
 1996
@@ -672,6 +639,39 @@ Entrée en vigueur
 1996
 2007
 2007
+
+11 juin
+11 juin
+30 janvier
+5 août
+22 mars
+20 novembre
+19 septembre
+19 septembre
+19 septembre
+
+2007
+2007
+1996
+1998
+2000
+1997
+2000
+2000
+2000
+
+12 décembre
+12 décembre
+31 juillet
+6 février
+23 septembre
+21 mai
+20 mars
+20 mars
+20 mars
+
+2007
+2007
 1996
 1999
 2000
@@ -679,16 +679,14 @@ Entrée en vigueur
 2001
 2001
 2001
-1999
-2010
-2001
-1999
-1996
-1996
 
-RO 1996 2973, 2003 2427, 2006 789 et 2010 3855.
+8
+
+Entrée en vigueur
+
+RO 1996 2965, 2003 2427, 2006 789, 2010 3855, 2013 1589.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 11
 
@@ -701,9 +699,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Saint-Siège
+Serbie
+Slovaquie
+Slovénie
+Suède
+Suisse
 Turquie
 Ukraine
 
+7 mai
+14 septembre
+31 octobre
+7 mai
+11 octobre
+27 mars
 29 novembre
 26 février
 
@@ -715,13 +725,31 @@ b
 Entrée en vigueur
 
 1999
+2009
+2000
+1999
+1995
+1996
+1999
 2004
 
 La convention ne s’applique pas aux Iles Féroé ni au Groenland.
 Pour le Royaume en Europe.
 
+8 novembre
+15 mars
+1er mai
+8 novembre
+12 avril
+28 septembre
 30 mai
 27 août
 
+1999
+2010
+2001
+1999
+1996
+1996
 2000
 2004

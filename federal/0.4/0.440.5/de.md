@@ -4,8 +4,8 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Europäisches Übereinkommen vom 16. Januar 1992 zum Schutz des archäologischen Erbes (revidierte Fassung)"
 lang: "de"
-version: "2010-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20100817/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20100817-de-pdf-a.pdf"
+version: "2013-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20130524/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20130524-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Dezember 19952
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1996
 Für die Schweiz in Kraft getreten am 28. September 1996
 
-(Stand am 17. August 2010)
+(Stand am 24. Mai 2013)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Staaten, Vertragsparteien des
@@ -436,7 +436,7 @@ eingeladen werden, beglaubigte Abschriften.
 
 Schutz des archäologischen Erbes
 
-Geltungsbereich am 17. August 20109
+Geltungsbereich am 24. Mai 20139
 Vertragsstaaten
 
 Ratifikation
@@ -448,6 +448,8 @@ Albanien
 Andorra
 Armenien
 Aserbaidschan
+Belgien
+Bosnien und Herzegowina
 Bulgarien
 Dänemarka
 Deutschland
@@ -467,7 +469,10 @@ Mazedonien
 Moldau
 Monaco
 Niederlandeb
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Polen
 Portugal
@@ -477,10 +482,7 @@ Schweiz
 Serbien
 Slowakei
 Slowenien
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
+Spanien
 
 19. Februar
 2008
@@ -489,6 +491,9 @@ Ungarn
 17. Dezember 2004
 28. März
 2000 B
+8. Oktober
+2010
+14. Dezember 2010
 2. Juni
 1993
 16. November 2005
@@ -523,28 +528,6 @@ Ungarn
 2007
 11. Juni
 2007
-20. September 1995
-30. Januar
-1996
-5. August
-1998
-20. November 1997
-11. Oktober
-1995
-27. März
-1996
-14. September 2009
-31. Oktober
-2000
-7. Mai
-1999
-22. März
-2000
-29. November 1999
-26. Februar
-2004
-9. Februar
-1993
 
 20. August
 2008
@@ -552,6 +535,10 @@ Ungarn
 18. Juni
 2005
 29. September 2000
+9. April
+2011
+15. Juni
+2011
 25. Mai
 1995
 17. Mai
@@ -588,6 +575,31 @@ Ungarn
 1999
 12. Dezember 2007
 12. Dezember 2007
+
+11. Juni
+2007
+11. Juni
+2007
+20. September 1995
+30. Januar
+1996
+5. August
+1998
+20. November 1997
+11. Oktober
+1995
+27. März
+1996
+14. September 2009
+31. Oktober
+2000
+7. Mai
+1999
+31. März
+2011
+
+12. Dezember 2007
+12. Dezember 2007
 21. März
 1996
 31. Juli
@@ -604,19 +616,14 @@ Ungarn
 1. Mai
 2001
 8. November 1999
-23. September 2000
-30. Mai
-2000
-27. August
-2004
-25. Mai
-1995
+1. Oktober
+2011
 
 9
 
-AS 1996 2973, 2003 2427, 2006 789 und 2010 3855. Eine aktualisierte Fassung des
-Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1996 2965, 2003 2427, 2006 789, 2010 3855 und 2013 1589.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 11
 
@@ -631,21 +638,43 @@ Beitritt (B)
 
 Inkrafttreten
 
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
 Vereinigtes Königreich
 Insel Man
 Jersey
 Zypern
 
+22. März
+2000
+29. November 1999
+26. Februar
+2004
+9. Februar
+1993
 19. September 2000
 19. September 2000
 19. September 2000
 26. April
 2000
 
+23. September 2000
+30. Mai
+2000
+27. August
+2004
+25. Mai
+1995
 20. März
+2001
 20. März
+2001
 20. März
+2001
 27. Oktober
+2000
 
 a
 b
@@ -654,8 +683,3 @@ b
 
 Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
 Für das Königreich in Europa.
-
-2001
-2001
-2001
-2000
