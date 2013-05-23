@@ -4,8 +4,8 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Convenzione europea del 16 gennaio 1992 per la salvaguardia del patrimonio archeologico (riveduta)"
 lang: "it"
-version: "2010-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20100817/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20100817-it-pdf-a.pdf"
+version: "2013-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20130524/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20130524-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1996
 Entrata in vigore per la Svizzera il 28 settembre 1996
 
-(Stato 17 agosto 2010)
+(Stato 24 maggio 2013)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e gli altri Stati, parti contraenti della Convenzione culturale europea, firmatari della presente Convenzione (riveduta),
@@ -462,7 +462,7 @@ o alla Comunità economica europea invitati ad aderire alla presente Convenzione
 
 Arti. Cultura
 
-Campo d'applicazione il 17 agosto 20109
+Campo d’applicazione il 24 maggio 20139
 Stati partecipanti
 
 Ratifica
@@ -472,6 +472,8 @@ Albania
 Andorra
 Armenia
 Azerbaigian
+Belgio
+Bosnia ed Erzegovina
 Bulgaria
 Ceca, Repubblica
 Cipro
@@ -493,7 +495,10 @@ Moldova
 Monaco
 Norvegia
 Paesi Bassib
-Antille olandesi
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia
 Portogallo
 Regno Unito
@@ -502,14 +507,13 @@ Jersey
 Romania
 Santa Sede
 Serbia
-Slovacchia
-Slovenia
-Svezia
 
 19 febbraio
 26 giugno
 17 dicembre
 28 marzo
+8 ottobre
+14 dicembre
 2 giugno
 22 marzo
 26 aprile
@@ -532,28 +536,13 @@ Svezia
 20 settembre
 11 giugno
 11 giugno
-30 gennaio
-5 agosto
-19 settembre
-19 settembre
-19 settembre
-20 novembre
-7 maggio
-14 settembre
-31 ottobre
-7 maggio
-11 ottobre
-
-9
-
-10
-
-Entrata in vigore
 
 2008
 1998
 2004
 2000 A
+2010
+2010
 1993
 2000
 2000
@@ -576,22 +565,13 @@ Entrata in vigore
 1995
 2007
 2007
-1996
-1998
-2000
-2000
-2000
-1997
-1999
-2009
-2000
-1999
-1995
 
 20 agosto
 27 dicembre
 18 giugno
 29 settembre
+9 aprile
+15 giugno
 25 maggio
 23 settembre
 27 ottobre
@@ -614,26 +594,13 @@ Entrata in vigore
 21 marzo
 12 dicembre
 12 dicembre
-31 luglio
-6 febbraio
-20 marzo
-20 marzo
-20 marzo
-21 maggio
-8 novembre
-15 marzo
-1° maggio
-8 novembre
-12 aprile
-
-RU 1996 2973, 2003 2427, 2006 789 e 2010 3855.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 2008
 1998
 2005
 2000
+2011
+2011
 1995
 2000
 2000
@@ -656,6 +623,42 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1996
 2007
 2007
+
+11 giugno
+11 giugno
+30 gennaio
+5 agosto
+19 settembre
+19 settembre
+19 settembre
+20 novembre
+7 maggio
+14 settembre
+
+2007
+2007
+1996
+1998
+2000
+2000
+2000
+1997
+1999
+2009
+
+12 dicembre
+12 dicembre
+31 luglio
+6 febbraio
+20 marzo
+20 marzo
+20 marzo
+21 maggio
+8 novembre
+15 marzo
+
+2007
+2007
 1996
 1999
 2001
@@ -664,9 +667,16 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1998
 1999
 2010
-2001
-1999
-1996
+
+9
+
+10
+
+Entrata in vigore
+
+RU 1996 2965, 2003 2427, 2006 789, 2010 3855 e 2013 1589.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.440.5
 
@@ -677,11 +687,19 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovacchia
+Slovenia
+Spagna
+Svezia
 Svizzera
 Turchia
 Ucraina
 Ungheria
 
+31 ottobre
+7 maggio
+31 marzo
+11 ottobre
 27 marzo
 29 novembre
 26 febbraio
@@ -689,16 +707,28 @@ Ungheria
 
 Entrata in vigore
 
+2000
+1999
+2011
+1995
 1996
 1999
 2004
 1993
 
+1° maggio
+8 novembre
+1° ottobre
+12 aprile
 28 settembre
 30 maggio
 27 agosto
 25 maggio
 
+2001
+1999
+2011
+1996
 1996
 2000
 2004
