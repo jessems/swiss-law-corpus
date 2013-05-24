@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "212.120"
 title: "Règlement sur l'état civil"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59073/fr"
+version: "2013-05-25"
+source: "https://www.lexfind.ch/tolv/59074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11181"
 format: "pdf"
 ---
@@ -18,21 +18,16 @@ Règlement
 sur l'état civil (REC)
 
 Etat au
-er
-1 janvier 2011
+22 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu les articles 39 à 49 et 97 à 103 du code civil suisse , ainsi que 52 et 54 de
+vu les articles 39 à 49 et 97 à 103 du code civil suisse 1), ainsi que 52 et 54 de
 son titre final;
-er
-2)
-vu l'ordonnance sur l'état civil (OEC), du 1 juin 1953 ;
+vu l'ordonnance sur l'état civil (OEC), du 1er juin 19532);
 vu l'ordonnance sur les émoluments en matière d'état civil (OEEC), du 27
 3)
 octobre 1999 ;
-vu l'ordonnance sur l'acte d'origine, du 22 décembre 19804);
+vu l'ordonnance sur l'acte d'origine, du 22 décembre 1980 4);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité,
 arrête:
@@ -43,8 +38,8 @@ But et champ
 d'application
 
 Article premier Le présent arrêté a pour but de définir les modalités
-d'application des dispositions fédérales en matière d'état civil et actes d'origine
-dans le canton de Neuchâtel.
+d'application des dispositions fédérales en matière d'état civil et actes
+d'origine dans le canton de Neuchâtel.
 
 Langue officielle
 
@@ -55,10 +50,9 @@ Emoluments
 Art. 3 Le tarif des émoluments est fixé par l'ordonnance sur les émoluments
 en matière d'état civil (OEEC), du 27 octobre 1999.
 
-Heures
-d'ouverture
+Heures d'ouverture Art. 4
 
-Art. 4 L'officier de l'état civil fixe les heures d'ouverture de son office
+L'officier de l'état civil fixe les heures d'ouverture de son office
 d'entente avec l'autorité cantonale de surveillance et les fait connaître au
 public.
 
@@ -69,9 +63,8 @@ surveillance
 
 Art. 55) 1Le Département de la justice, de la sécurité et des finances (ciaprès: le département) est l'autorité cantonale de surveillance. Ses tâches
 découlent de la législation fédérale.
-o
 
-FO 2000 N 52
+FO 2000 No 52
 1)
 RS 210
 2)
@@ -80,10 +73,6 @@ RS 211.112.1
 RS 172.042.110
 4)
 RS 143.12
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°
-er
-51) avec effet au 1 janvier 2011
 
 1
 
@@ -95,7 +84,7 @@ Recours
 Suites pénales
 
 Art. 6 Les contraventions prévue à l'article 182 OEC sont poursuivies
-conformément aux dispositions du code de procédure pénale neuchâtelois6).
+conformément aux dispositions du code de procédure pénale neuchâtelois 6).
 
 Les décisions des officiers de l'état civil peuvent faire l'objet d'un recours
 auprès de l'autorité cantonale de surveillance, celles de cette dernière auprès
@@ -115,15 +104,16 @@ Neuchâtel
 
 District de Boudry
 
-4. Boudry (Boudry, Cortaillod, Colombier, Auvernier, Peseux, CorcellesCormondrèche, Bôle, Rochefort, Brot-Dessous, Bevaix, Gorgier, SaintAubin-Sauges, Fresens, Montalchez, Vaumarcus).
+4. Boudry (Boudry, Cortaillod, Milvignes, Peseux, Corcelles-Cormondrèche,
+Rochefort, Brot-Dessous, Bevaix, Gorgier, Saint-Aubin-Sauges, Fresens,
+Montalchez, Vaumarcus).
 
 District du Val-deTravers
 District du Val-deRuz
-
-5. Les Verrières (Les Verrières, Val-de-Travers, La Côte-aux-Fées).
-
 District du Locle
 
+5. Les Verrières (Les Verrières, Val-de-Travers, La Côte-aux-Fées).
+6. Boudevilliers (Val-de-Ruz, Valangin)
 7. Le Locle;
 8. Les Brenets;
 9. Le Cerneux-Péquignot;
@@ -142,9 +132,9 @@ des
 arrondissements
 
 Art. 8 Lorsque le taux d'occupation des officiers de l'état civil n'est plus
-adapté à la législation fédérale, ou pour d'autres raisons, le Conseil d'Etat peut
-procéder à des regroupements d'offices après avoir consulté les communes
-intéressées.
+adapté à la législation fédérale, ou pour d'autres raisons, le Conseil d'Etat
+peut procéder à des regroupements d'offices après avoir consulté les
+communes intéressées.
 
 Siège de
 l'arrondissement
@@ -152,11 +142,6 @@ l'arrondissement
 Art. 9 Lorsqu'un arrondissement de l'état civil comprend plusieurs
 communes, celles-ci fixent d'un commun accord le siège de l'arrondissement.
 Leur décision est soumise à l'approbation du Conseil d'Etat.
-
-6. Boudevilliers (Cernier, Chézard-Saint-Martin, Dombresson, Villiers, Le
-Pâquier, Savagnier, Fenin-Vilars-Saules, Fontaines, Engollon,
-Fontainemelon, Les Hauts-Geneveys, Boudevilliers, Valangin, Coffrane,
-Les Geneveys-sur-Coffrane, Montmollin).
 
 Aménagement des Art. 10
 locaux
@@ -166,14 +151,19 @@ disposition de l'officier d'état civil les locaux nécessaires et de pourvoir �
 aménagement en prenant les mesures de sécurité conformément à la
 législation fédérale.
 
+5)
+
 6)
 7)
 
 2
 
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°
+er
+51) avec effet au 1 janvier 2011
 RSN 322.0
-Teneur selon A du 16 mai 2001 (FO 2001 N° 37) et A du 22 décembre 2008 (FO 2008 N°
-58)
+Teneur selon A du 16 mai 2001 (FO 2001 N° 37), A du 22 décembre 2008 (FO 2008 N° 58)
+et A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
 
 212.120
 Section 3 – Officiers de l'état civil
@@ -196,7 +186,8 @@ Formation de base Art. 13
 1
 
 L'entrée en fonction d'un nouvel officier d'état civil ou d'un suppléant
-ne peut intervenir qu'après une formation arrêtée par l'autorité de surveillance.
+ne peut intervenir qu'après une formation arrêtée par l'autorité de
+surveillance.
 
 Financement
 
@@ -205,8 +196,8 @@ Financement
 Remplacement
 
 Art. 14 En cas d'empêchement de l'officier de l'état civil et du ou des
-suppléants, l'autorité de surveillance, sur proposition des Conseils communaux
-concernés, désigne un suppléant extraordinaire.
+suppléants, l'autorité de surveillance, sur proposition des Conseils
+communaux concernés, désigne un suppléant extraordinaire.
 
 Traitement
 
@@ -248,12 +239,10 @@ l'Etat
 Art. 198) Indépendamment des obligations qui lui sont imposées par la
 législation fédérale, l'officier de l'état civil doit communiquer:
 A. Dans les huit jours:
-
 8)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
-er
-N° 51) avec effet au 1 janvier 2011
+N° 51) avec effet au 1er janvier 2011
 
 3
 
@@ -268,7 +257,9 @@ ou à l'étranger.
 
 2. Au préposé au contrôle des habitants, toutes les inscriptions se
 rapportant à des personnes domiciliées dans la commune.
-B. Entre le 1er et le 10 de chaque mois:
+er
+
+B. Entre le 1 et le 10 de chaque mois:
 3. Au service de la santé publique, le tableau statistique mensuel des
 naissances, mariages et décès, ainsi que les certificats de décès du
 mois précédent.
@@ -278,9 +269,7 @@ mentions marginales à porter sur les duplicatas des registres déjà
 déposés.
 Publications
 
-1
-
-Art. 20 La publication par la voie de la presse des naissances, des décès,
+Art. 20 1La publication par la voie de la presse des naissances, des décès,
 ainsi que des célébrations de mariages est autorisée.
 2
 
@@ -315,8 +304,8 @@ Mariage
 d'étrangers
 
 Art. 22 La procédure préparatoire du mariage des étrangers ne peut être
-close qu'après que le dossier constitué dans ce but a été soumis pour contrôle
-à l'autorité de surveillance, selon ses directives.
+close qu'après que le dossier constitué dans ce but a été soumis pour
+contrôle à l'autorité de surveillance, selon ses directives.
 
 Livret de famille
 
@@ -326,13 +315,12 @@ civil.
 
 Enfant trouvé
 
-Art. 24 La personne qui trouve un enfant d'origine inconnue doit en informer
-immédiatement le Conseil communal de la commune sur le territoire de
-laquelle il a été trouvé.
-
 4
 
 212.120
+Art. 24 La personne qui trouve un enfant d'origine inconnue doit en informer
+immédiatement le Conseil communal de la commune sur le territoire de
+laquelle il a été trouvé.
 Archives
 cantonales
 Mentions
@@ -396,7 +384,12 @@ publication.
 
 CHAPITRE 6
 Traitement électronique des données
-Art. 319) 1L'introduction du traitement électronique des données personnelles
+9)
+
+1
+
+Art. 31
+L'introduction du traitement électronique des données personnelles
 ainsi que le changement ou la modification du système de traitement pour la
 gestion de l'état civil sont soumis à l'autorisation de l'autorité de surveillance.
 2
@@ -404,11 +397,6 @@ gestion de l'état civil sont soumis à l'autorisation de l'autorité de surveil
 L'installation des systèmes sera étudiée en collaboration avec le service
 informatique de l'Entité neuchâteloise.
 
-CHAPITRE 7
-Dispositions finales
-Abrogations
-
-Art. 32 Sont abrogés:
 9)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 10 décembre 2007 (FO 2007 N°
@@ -417,10 +405,15 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 10 décembre 2007 (FO 200
 5
 
 212.120
-10)
+CHAPITRE 7
+Dispositions finales
+Abrogations
 
-a) le règlement sur l'état civil, du 14 décembre 1987 ;
-b) l'arrêté relatif à l'établissement des actes d'origine, du 22 décembre 198211).
+Art. 32 Sont abrogés:
+a) le règlement sur l'état civil, du 14 décembre 1987 10);
+b) l'arrêté relatif à l'établissement des actes d'origine, du 22 décembre
+198211).
+
 Entrée en vigueur
 
 Art. 33 1Le présent règlement entrera en vigueur dès son approbation par la
