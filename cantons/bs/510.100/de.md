@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/2375/show_as_json"
+version: "2013-05-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/2583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt
 
 (Polizeigesetz, PolG[^1])
 
-Vom 13. November 1996 (Stand 1. Januar 2013)
+Vom 13. November 1996 (Stand 26. Mai 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -405,13 +405,13 @@ sowie bei wiederholter Wegweisung oder im Falle der Missachtung einer Wegweisung
 
 <sup>2</sup> Die Ausschreibung wird widerrufen, sobald der Grund entfallen ist.
 
-###### § 43a \* Notsuche vermisster Personen
+###### § 43a Notsuche vermisster Personen
 
-<sup>1</sup> Die Kantonspolizei ist im Rahmen der Suche und Rettung vermisster Personen gemäss Art. 3a des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) befugt, ausserhalb eines Strafverfahrens die Überwachung des Fernmeldeverkehrs (Teilnehmeridentifikation und Verkehrsdaten) anzuordnen.
+<sup>1</sup> Die Kantonspolizei ist im Rahmen der Suche und Rettung vermisster Personen gemäss Art. 3a des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) befugt, ausserhalb eines Strafverfahrens die Überwachung des Fernmeldeverkehrs (Teilnehmeridentifikation und Verkehrsdaten) anzuordnen. \*
 
-<sup>2</sup> Die Kantonspolizei legt die interne Zuständigkeit fest.
+<sup>2</sup> Die Kantonspolizei legt die interne Zuständigkeit fest. \*
 
-<sup>3</sup> Die Anordnung der Notsuche ist nachträglich durch die Haftrichterin oder den Haftrichter zu genehmigen.
+<sup>3</sup> Die Anordnung der Notsuche ist nachträglich durch das Zwangsmassnahmengericht zu genehmigen. \*
 
 ###### § 44 Öffentliche Fahndung
 
@@ -706,8 +706,10 @@ KB 16.11.1996
 | 15.10.2008 | 01.04.2009 | § 42a | eingefügt | - |
 | 14.10.2009 | 29.11.2009 | § 37e | eingefügt | - |
 | 14.10.2009 | 29.11.2009 | § 37e Abs. 4 | geändert | - |
-| 11.11.2009 | 01.05.2010 | § 43a | eingefügt | - |
+| 11.11.2009 | 01.05.2010 | § 43a Abs. 1 | eingefügt | - |
+| 11.11.2009 | 01.05.2010 | § 43a Abs. 2 | eingefügt | - |
 | 12.09.2012 | 01.01.2013 | § 37c Abs. 3 | geändert | - |
+| 10.04.2013 | 26.05.2013 | § 43a Abs. 3 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -722,7 +724,9 @@ KB 16.11.1996
 | § 37e | 14.10.2009 | 29.11.2009 | eingefügt | - |
 | § 37e Abs. 4 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 42a | 15.10.2008 | 01.04.2009 | eingefügt | - |
-| § 43a | 11.11.2009 | 01.05.2010 | eingefügt | - |
+| § 43a Abs. 1 | 11.11.2009 | 01.05.2010 | eingefügt | - |
+| § 43a Abs. 2 | 11.11.2009 | 01.05.2010 | eingefügt | - |
+| § 43a Abs. 3 | 10.04.2013 | 26.05.2013 | geändert | - |
 
 [^1]: Titel: Abkürzung redaktionell ergänzt.
 [^2]: § 12 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
