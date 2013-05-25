@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/14306/de"
+version: "2013-05-26"
+source: "https://www.lexfind.ch/tolv/14308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz
 
 Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt
 (Polizeigesetz, PolG1))
-Vom 13. November 1996 (Stand 1. Januar 2013)
+Vom 13. November 1996 (Stand 26. Mai 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner Kommission,
 beschliesst:
@@ -210,7 +210,8 @@ III. Zusammenarbeit
 Zusammenarbeit aufgrund des allgemeinen Auftrages
 
 Die Kantonspolizei arbeitet mit der Staatsanwaltschaft, mit der Polizei anderer Kantone, den Polizei- und Sicherheitsdiensten des Bundes
-sowie im Rahmen des Bundesrechtes mit Stellen des Auslandes zusammen.
+sowie im Rahmen des Bundesrechtes mit Stellen des Auslandes
+zusammen.
 1
 
 § 14.
@@ -832,18 +833,18 @@ Ratschlag Nr. 08.0568.01, Kommissionsbericht Nr. 08.0568.02).
 13
 
 510.100
-§ 43a. 14)
+§ 43a.
 
 Polizei
 
 Notsuche vermisster Personen
 
 Die Kantonspolizei ist im Rahmen der Suche und Rettung vermisster Personen gemäss Art. 3a des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) befugt, ausserhalb eines Strafverfahrens die Überwachung des Fernmeldeverkehrs
-(Teilnehmeridentifikation und Verkehrsdaten) anzuordnen.
+(Teilnehmeridentifikation und Verkehrsdaten) anzuordnen. 14)
 2
-Die Kantonspolizei legt die interne Zuständigkeit fest.
+Die Kantonspolizei legt die interne Zuständigkeit fest. 15)
 3
-Die Anordnung der Notsuche ist nachträglich durch die Haftrichterin oder den Haftrichter zu genehmigen.
+Die Anordnung der Notsuche ist nachträglich durch das Zwangsmassnahmengericht zu genehmigen. 16)
 1
 
 § 44.
@@ -888,10 +889,16 @@ Soweit es die Umstände zulassen, ist die Anwendung unmittelbaren
 Zwangs vorher anzudrohen. Die Androhung hat so rechtzeitig zu erfolgen, dass die betroffenen Personen noch von sich aus den polizeilichen Anordnungen nachkommen können.
 1
 
+§ 43a Abs. 1 eingefügt durch GRB vom 11. 11. 2009 (wirksam seit 1. 5. 2010;
+Ratschlag Nr. 09.0907.01).
+§ 43a Abs. 2 eingefügt durch GRB vom 11. 11. 2009 (wirksam seit 1. 5. 2010;
+Ratschlag Nr. 09.0907.01).
+16)
+§ 43a Abs. 3 (eingefügt durch GRB vom 11. 11. 2009) in der Fassung des
+GRB vom 10. 4. 2013 (wirksam seit 26. 5. 2013; Geschäftsnr. 12.2084).
 14)
 
-§ 43a eingefügt durch GRB vom 11. 11. 2009 (wirksam seit 1. 5. 2010;
-Ratschlag Nr. 09.0907.01).
+15)
 
 14
 
@@ -1049,7 +1056,7 @@ Die Sachen werden gekennzeichnet und in amtliche Verwahrung genommen.
 Verwertung, Vernichtung
 
 Eine sichergestellte Sache darf – unter Vorbehalt der Bestimmungen
-der Strafprozessordnung 15) – verwertet werden, wenn
+der Strafprozessordnung 17) – verwertet werden, wenn
 1.
 sie von der berechtigten Person trotz Aufforderung nicht innert drei Monaten abgeholt wird. Die Verwertungsfolge ist in
 der Abholungsaufforderung anzudrohen;
@@ -1095,7 +1102,7 @@ der Kosten abhängig gemacht werden. Wird die Bezahlung nach erfolgloser Ansetzu
 Verwertung erfolgen.
 1
 
-15)
+17)
 
 § 54 Abs. 1: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO
 vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
@@ -1365,7 +1372,7 @@ Ausführungsbestimmungen
 
 Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
 2
-Die Kantonspolizei erlässt aufgrund dieses Gesetzes und der Strafprozessordnung 16) die notwendigen Dienstvorschriften.
+Die Kantonspolizei erlässt aufgrund dieses Gesetzes und der Strafprozessordnung 18) die notwendigen Dienstvorschriften.
 1
 
 § 73.
@@ -1387,13 +1394,13 @@ Wer eine Tätigkeit nach § 62 ausübt, hat innert einem Jahr nach Inkrafttreten
 Inkrafttreten
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt. 17)
+wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt. 19)
 1
 
 § 72 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO
 vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
-17)
+19)
 §§ 1–32, 34–37 und 38–75 wirksam seit 1. 7 1997, § 33 wirksam seit 1. 7. 1999.
-16)
+18)
 
 22
