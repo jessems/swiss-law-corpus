@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2012-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20121003/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20121003-it-pdf-a.pdf"
+version: "2013-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20130527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20130527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 20062
 Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrata in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 3 ottobre 2012)
+(Stato 27 maggio 2013)
 
 Art. 1
 
@@ -1690,7 +1690,7 @@ rispettivi Governi, hanno sottoscritto la presente Convenzione.
 
 Criminalità organizzata transnazionale. Conv.
 
-Campo di applicazione il 3 ottobre 20123
+Campo d’applicazione il 27 maggio 20133
 Stati partecipanti
 
 Ratifica
@@ -1702,6 +1702,7 @@ Afghanistan
 Albania
 Algeria*
 Andorra*
+Angola
 Antigua e Barbuda
 Arabia Saudita*
 Argentina*
@@ -1738,6 +1739,7 @@ Macao
 21 agosto
 7 ottobre
 22 settembre
+1° aprile
 24 luglio
 18 gennaio
 19 novembre
@@ -1778,6 +1780,7 @@ Entrata in vigore
 2002
 2002
 2011
+2013
 2002
 2005
 2002
@@ -1814,6 +1817,7 @@ Entrata in vigore
 29 settembre
 29 settembre
 22 ottobre
+1° maggio
 29 settembre
 17 febbraio
 29 settembre
@@ -1850,6 +1854,7 @@ Entrata in vigore
 2003
 2003
 2011
+2013
 2003
 2005
 2003
@@ -1882,8 +1887,8 @@ Entrata in vigore
 2006
 2003
 
-RU 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 e
-5605.
+RU 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605 e
+2013 1587.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1905,6 +1910,7 @@ Colombia*
 Comore
 Congo (Kinshasa)
 Cook, Isole
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
@@ -1929,6 +1935,7 @@ Gibuti
 Giordania
 Grecia*
 Grenada
+Dominica
 Guatemala
 Guinea
 Guinea equatoriale
@@ -1947,6 +1954,7 @@ Islanda
 25 settembre
 28 ottobre
 4 marzo
+25 ottobre
 24 luglio
 24 gennaio
 9 febbraio
@@ -1971,6 +1979,7 @@ Islanda
 22 maggio
 11 gennaio
 21 maggio
+17 maggio
 25 settembre
 9 novembre
 7 febbraio
@@ -1993,6 +2002,7 @@ Entrata in vigore
 2003 A
 2005 A
 2004 A
+2012
 2003
 2003
 2007
@@ -2017,6 +2027,7 @@ Entrata in vigore
 2009
 2011
 2004 A
+2013 A
 2003
 2004 A
 2003
@@ -2035,6 +2046,7 @@ Entrata in vigore
 25 ottobre
 27 novembre
 3 aprile
+24 novembre
 29 settembre
 29 settembre
 11 marzo
@@ -2059,6 +2071,7 @@ Entrata in vigore
 21 giugno
 10 febbraio
 20 giugno
+16 giugno
 25 ottobre
 9 dicembre
 29 settembre
@@ -2077,6 +2090,7 @@ Entrata in vigore
 2003
 2005
 2004
+2012
 2003
 2003
 2007
@@ -2101,6 +2115,7 @@ Entrata in vigore
 2009
 2011
 2004
+2013
 2003
 2004
 2003
@@ -2145,6 +2160,7 @@ Macedonia*
 Madagascar
 Malawi
 Malaysia*
+Maldive
 Mali
 Malta
 Marocco
@@ -2161,6 +2177,7 @@ Mozambico
 Myanmar*
 Namibia
 Nauru
+Nepal*
 Nicaragua
 Niger
 Nigeria
@@ -2187,6 +2204,7 @@ Norvegia
 15 settembre
 17 marzo
 24 settembre
+4 febbraio
 12 aprile
 24 settembre
 19 settembre
@@ -2203,6 +2221,7 @@ Norvegia
 30 marzo
 16 agosto
 12 luglio
+23 dicembre
 9 settembre
 30 settembre
 28 giugno
@@ -2231,6 +2250,7 @@ Entrata in vigore
 2005
 2005
 2004
+2013 A
 2002
 2003
 2002
@@ -2247,6 +2267,7 @@ Entrata in vigore
 2004 A
 2002
 2012
+2011
 2002
 2004
 2001
@@ -2288,6 +2309,8 @@ Entrata in vigore
 2005
 24 ottobre
 2004
+6 marzo
+2013
 29 settembre 2003
 24 ottobre
 2003
@@ -2312,6 +2335,8 @@ Entrata in vigore
 2004
 29 settembre 2003
 11 agosto
+2012
+22 gennaio
 2012
 29 settembre 2003
 30 ottobre
@@ -2702,10 +2727,11 @@ Riserve e dichiarazioni (nel campo d’applicazione qui sopra le notifiche degli
 trasmesse attraverso le autorità centrali conformemente all’art. 18 par. 13 nonché le
 notifiche conformemente agli art. 5 par. 3, 16 par. 5a e 5b, 18 par. 13 e 14 e 31 par. 6 non
 sono contrassegnate con *).
-Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere
-consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
+Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono
+pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 La Conv. non vale per la Groenlandia né per le Isole Faeröer.
 La Conv. non vale per il Tokelau.
 Per il Regno in Europa.

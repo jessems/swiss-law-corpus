@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2012-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20121003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20121003-fr-pdf-a.pdf"
+version: "2013-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20130527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20130527-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,11 +20,9 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 3
+(Etat le 27 mai 2013)
 
 Art. 1
-
-octobre 2012)
 
 Objet
 
@@ -1707,7 +1705,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 3 octobre 20122
+Champ d’application le 27 mai 20132
 Etats parties
 
 Ratification
@@ -1721,6 +1719,7 @@ Albanie
 Algérie*
 Allemagne
 Andorre*
+Angola
 Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine*
@@ -1751,8 +1750,6 @@ Chili
 Chine*
 Hong Kong
 Macao
-Chypre
-Colombie*
 
 24 septembre
 20 février
@@ -1760,6 +1757,7 @@ Colombie*
 7 octobre
 14 juin
 22 septembre
+1er avril
 24 juillet
 18 janvier
 19 novembre
@@ -1790,8 +1788,6 @@ Colombie*
 23 septembre
 27 septembre
 23 septembre
-22 avril
-4 août
 
 2
 
@@ -1805,6 +1801,7 @@ Entrée en vigueur
 2002
 2006
 2011
+2013
 2002
 2005
 2002
@@ -1835,8 +1832,6 @@ Entrée en vigueur
 2003
 2006
 2003
-2003
-2004
 
 24 octobre
 21 mars
@@ -1844,6 +1839,7 @@ Entrée en vigueur
 29 septembre
 14 juillet
 22 octobre
+1er mai
 29 septembre
 17 février
 29 septembre
@@ -1874,8 +1870,6 @@ Entrée en vigueur
 23 octobre
 27 septembre
 23 octobre
-29 septembre
-3 septembre
 
 2003
 2004
@@ -1883,6 +1877,7 @@ Entrée en vigueur
 2003
 2006
 2011
+2013
 2003
 2005
 2003
@@ -1913,10 +1908,9 @@ Entrée en vigueur
 2003
 2006
 2003
-2003
-2004
 
-RO 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605.
+RO 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605,
+2013 1587.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1931,13 +1925,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Chypre
+Colombie*
 Comores
 Congo (Kinshasa)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemarka
 Djibouti
+Dominique
 Egypte
 El Salvador*
 Emirats arabes unis*
@@ -1970,18 +1968,18 @@ Iraq
 Irlande
 Islande
 Israël*
-Italie
-Jamaïque
-Jordanie
-Kazakhstan
 
+22 avril
+4 août
 25 septembre
 28 octobre
 24 juillet
+25 octobre
 24 janvier
 9 février
 30 septembre
 20 avril
+17 mai
 5 mars
 18 mars
 7 mai
@@ -2014,20 +2012,20 @@ Kazakhstan
 17 juin
 13 mai
 27 décembre
-2 août
-29 septembre
-22 mai
-31 juillet
 
 Entrée en vigueur
 
+2003
+2004
 2003 A
 2005 A
 2003
+2012
 2003
 2007
 2003
 2005 A
+2013 A
 2004
 2004
 2007
@@ -2060,18 +2058,18 @@ Entrée en vigueur
 2010
 2010
 2006
-2006
-2003
-2009
-2008
 
+29 septembre
+3 septembre
 25 octobre
 27 novembre
 29 septembre
+24 novembre
 29 septembre
 11 mars
 30 octobre
 20 mai
+16 juin
 4 avril
 17 avril
 6 juin
@@ -2104,18 +2102,18 @@ Entrée en vigueur
 17 juillet
 12 juin
 26 janvier
-1er septembre
-29 octobre
-21 juin
-30 août
 
+2003
+2004
 2003
 2005
 2003
+2012
 2003
 2007
 2003
 2005
+2013
 2004
 2004
 2007
@@ -2148,10 +2146,6 @@ Entrée en vigueur
 2010
 2010
 2007
-2006
-2003
-2009
-2008
 
 33
 
@@ -2166,6 +2160,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Italie
+Jamaïque
+Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
@@ -2183,6 +2181,7 @@ Macédoine*
 Madagascar
 Malaisie*
 Malawi
+Maldives
 Mali
 Malte
 Maroc
@@ -2198,18 +2197,17 @@ Mozambique
 Myanmar*
 Namibie
 Nauru
+Népal*
 Nicaragua
 Niger
 Nigéria
 Nioué
 Norvège
-Nouvelle-Zélandeb
-Oman
-Ouganda
-Ouzbékistan*
-Pakistan*
-Panama*
 
+2 août
+29 septembre
+22 mai
+31 juillet
 16 juin
 2 octobre
 15 septembre
@@ -2227,6 +2225,7 @@ Panama*
 15 septembre
 24 septembre
 17 mars
+4 février
 12 avril
 24 septembre
 19 septembre
@@ -2242,22 +2241,21 @@ Panama*
 30 mars
 16 août
 12 juillet
+23 décembre
 9 septembre
 30 septembre
 28 juin
 16 juillet
 23 septembre
-19 juillet
-13 mai
-9 mars
-9 décembre
-13 janvier
-18 août
 
 34
 
 Entrée en vigueur
 
+2006
+2003
+2009
+2008
 2004 A
 2003
 2005 A
@@ -2275,6 +2273,7 @@ Entrée en vigueur
 2005
 2004
 2005
+2013 A
 2002
 2003
 2002
@@ -2290,18 +2289,17 @@ Entrée en vigueur
 2004 A
 2002
 2012
+2011
 2002
 2004
 2001
 2012 A
 2003
-2002
-2005 A
-2005
-2003
-2010
-2004
 
+1er septembre
+29 octobre
+21 juin
+30 août
 16 juillet
 1er novembre
 15 octobre
@@ -2319,6 +2317,7 @@ Entrée en vigueur
 15 octobre
 24 octobre
 16 avril
+6 mars
 29 septembre
 24 octobre
 29 septembre
@@ -2334,18 +2333,17 @@ Entrée en vigueur
 29 avril
 29 septembre
 11 août
+22 janvier
 29 septembre
 30 octobre
 29 septembre
 15 août
 23 octobre
-29 septembre
-12 juin
-8 avril
-8 janvier
-12 février
-17 septembre
 
+2006
+2003
+2009
+2008
 2004
 2003
 2005
@@ -2363,6 +2361,7 @@ Entrée en vigueur
 2005
 2004
 2005
+2013
 2003
 2003
 2003
@@ -2378,17 +2377,12 @@ Entrée en vigueur
 2004
 2003
 2012
+2012
 2003
 2004
 2003
 2012
 2003
-2003
-2005
-2005
-2004
-2010
-2004
 
 0.311.54
 
@@ -2403,6 +2397,12 @@ succession (S)
 
 Entrée en vigueur
 
+Nouvelle-Zélandeb
+Oman
+Ouganda
+Ouzbékistan*
+Pakistan*
+Panama*
 Paraguay
 Pays-Basc
 Aruba
@@ -2440,28 +2440,46 @@ Slovénie
 Soudan
 Sri Lanka
 Suède
-Suisse
-Suriname
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie
 
+19 juillet
+13 mai
+9 mars
+9 décembre
+13 janvier
+18 août
 22 septembre
 26 mai
 18 janvier
 9 septembre
 
+2002
+2005 A
+2005
+2003
+2010
+2004
 2004
 2004
 2007
 2010
 
+29 septembre
+12 juin
+8 avril
+8 janvier
+12 février
+17 septembre
 22 octobre
 25 juin
 18 janvier
 9 septembre
 
+2003
+2005
+2005
+2004
+2010
+2004
 2004
 2004
 2007
@@ -2499,12 +2517,6 @@ Tanzanie
 10 décembre
 22 septembre
 30 avril
-27 octobre
-25 mai
-24 septembre
-8 avril
-8 juillet
-24 mai
 
 2010
 2010
@@ -2538,12 +2550,6 @@ Tanzanie
 2004
 2006
 2004
-2006
-2007 A
-2012
-2009
-2002
-2006
 
 9 septembre
 9 septembre
@@ -2577,12 +2583,6 @@ Tanzanie
 9 janvier
 22 octobre
 30 mai
-26 novembre
-24 juin
-24 octobre
-8 mai
-29 septembre
-23 juin
 
 2010
 2010
@@ -2616,12 +2616,6 @@ Tanzanie
 2005
 2006
 2004
-2006
-2007
-2012
-2009
-2003
-2006
 
 35
 
@@ -2636,6 +2630,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suisse
+Suriname
+Swaziland
+Syrie*
+Tadjikistan
+Tanzanie
 Tchad
 Timor-Leste
 Togo
@@ -2653,6 +2653,12 @@ Yémen*
 Zambie
 Zimbabwe
 
+27 octobre
+25 mai
+24 septembre
+8 avril
+8 juillet
+24 mai
 18 août
 9 novembre
 2 juillet
@@ -2678,6 +2684,12 @@ c
 
 Entrée en vigueur
 
+2006
+2007 A
+2012
+2009
+2002
+2006
 2009 A
 2009 A
 2004
@@ -2695,6 +2707,12 @@ Entrée en vigueur
 2005 A
 2007
 
+26 novembre
+24 juin
+24 octobre
+8 mai
+29 septembre
+23 juin
 17 septembre
 9 décembre
 1er août
@@ -2712,6 +2730,12 @@ Entrée en vigueur
 24 mai
 11 janvier
 
+2006
+2007
+2012
+2009
+2003
+2006
 2009
 2009
 2004
@@ -2747,9 +2771,22 @@ L’autorité centrale désignée par la Suisse pour recevoir les demandes d’e
 judiciaire, en application de l’art. 18, par. 13 de cette convention est:
 Office fédéral de la justice
 CH-3003 Berne
+
+36
+
+Criminalité transnationale organisée. Conv.
+
+0.311.54
+
 En application de l’art. 18, par. 14 de cette convention, les demandes d’entraide
 judiciaire et les documents qui y sont joints doivent être adressés à la Suisse en
 même temps que leur traduction certifiée conforme en français, allemand ou italien,
 s’ils n’ont pas été établis dans l’une de ces langues.
 
-36
+37
+
+0.311.54
+
+38
+
+Répression de certains délits
