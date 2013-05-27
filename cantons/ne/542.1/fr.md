@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "542.1"
 title: "Arrêté sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56217/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/56218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10582"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 sur l'approvisionnement économique du pays
 
 Etat au
-24 mai 2006
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'approvisionnement économique du pays (LAP), du 8
@@ -59,7 +59,9 @@ c) instruire les cadres des administrations cantonale et communales;
 d) proposer au Conseil d’Etat les mesures propres à améliorer
 l’approvisionnement économique du canton en biens d’importance vitale et
 les conditions d’application sur les plans social, administratif et financier;
-FO 2002 No 95
+o
+
+FO 2002 N 95
 1)
 RS 531
 2)
@@ -155,8 +157,10 @@ Art. 8 Chaque responsable de domaine assure son propre secrétariat.
 
 Indemnisation
 
-Art. 9 Les membres de l’OCAE, à l'exception des représentants de l'Etat,
-sont indemnisés comme les membres des commissions du Grand Conseil.
+Art. 98) Les membres de l'OCAE, à l'exception des représentants de l'Etat,
+sont indemnisés conformément à l'arrêté concernant les indemnités de
+présence et de déplacement des membres des commissions administratives,
+consultatives, d'examens ou d'experts, du 26 décembre 1972.
 
 Services
 cantonaux
@@ -220,6 +224,10 @@ Art. 17 Les communes supportent les frais d’organisation et de formation de
 l’office communal mis sur pied en relation avec l’approvisionnement
 économique et le rationnement des denrées alimentaires.
 
+8)
+
+Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+
 3
 
 542.1
@@ -227,26 +235,26 @@ Modification
 
 Art. 18 L'arrêté relatif à la création d’une organisation d’intervention et de
 conduite en cas de catastrophe et dans des situations extraordinaires, du 30
-novembre 19988), est modifié comme suit:
-Art. 13, al. 29)
+novembre 19989), est modifié comme suit:
+Art. 13, al. 210)
 
 Exécution et
 entrée en vigueur
 
-Art. 1910) Le Département de l’économie est chargé de l’exécution du présent
-arrêté qui entre en vigueur le 1er janvier 2003.
+Art. 1911) Le Département de l’économie est chargé de l’exécution du présent
+arrêté qui entre en vigueur le 1 er janvier 2003.
 
 Publication
 
 Art. 20 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil systématique de la législation neuchâteloise.
 
-8)
+9)
 
 RSN 561.20
 Texte inséré dans ledit A
-10)
+11)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-9)
+10)
 
 4
