@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "901.02"
 title: "Loi d'exécution de la loi fédérale sur la politique régionale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/63500/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/63501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12104"
 format: "pdf"
 ---
@@ -19,12 +19,11 @@ d'exécution de la loi fédérale sur la politique régionale
 (LELPR)
 
 Etat au
-er
-1 janvier 2013
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la politique régionale, du 6 octobre 20061);
-vu l'ordonnance sur la politique régionale (OPR), du 28 novembre 20072);
+vu la loi fédérale sur la politique régionale, du 6 octobre 2006 1);
+vu l'ordonnance sur la politique régionale (OPR), du 28 novembre 2007 2);
 vu la loi fédérale sur les aides financières et les indemnités (loi sur les
 subventions), du 5 octobre 19903);
 sur la proposition du Conseil d'Etat, du 16 février 2009,
@@ -69,9 +68,7 @@ Il octroie les aides financières et peut déléguer cette compétence.
 Il désigne le département compétent pour exécuter la loi et arrêter notamment
 la procédure liée au dépôt, à l’examen et au financement des projets.
 
-o
-
-FO 2009 N 26
+FO 2009 No 26
 1)
 RS 901.0
 2)
@@ -85,7 +82,7 @@ RS 616.1
 Procédure
 
 Art. 34) 1La procédure liée aux octrois d'allégements fiscaux est traitée
-conformément à la loi sur les contributions directes (LCDir), du 21 mars 20005).
+conformément à la loi sur les contributions directes (LCDir), du 21 mars 2000 5).
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
@@ -162,13 +159,10 @@ de l'entretien courant.
 
 2
 
-er
-
-Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1er janvier 2013
 RSN 631.0
 RSN 152.130
-er
-Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1er janvier 2013
 
 901.02
 3
@@ -199,8 +193,7 @@ Prêts
 Art. 9 Les prêts sont comptabilisés au patrimoine administratif de l'Etat.
 
 CHAPITRE 5
-Rapports au Grand Conseil et à la commission de gestion et des
-finances apport8)
+Rapports au Grand Conseil et à la commission des finances8)
 Rapport au Grand
 Conseil
 
@@ -210,18 +203,17 @@ politique régionale et sur le programme qu'il se propose de mettre en œuvre en
 vue de la promotion de la politique régionale.
 
 Rapports à la
-commission de
-gestion et des
+commission des
 finances
 
 Art. 10bis10) 1Le Conseil d'Etat présente deux fois par année à la commission
-de gestion et des finances les décisions prises sur les demandes d'aide ayant
-trait au volet cantonal qui lui ont été adressées.
+des finances les décisions prises sur les demandes d'aide ayant trait au volet
+cantonal qui lui ont été adressées.
 2
 
 Pour le volet cantonal, l'aide projetée dépassant 20% de l'enveloppe
-quadriennale fait l'objet d'une information préalable à la commission de gestion
-et des finances.
+quadriennale fait l'objet d'une information préalable à la commission des
+finances.
 
 CHAPITRE 6
 Dispositions finales
@@ -232,17 +224,16 @@ Art. 11 La loi sur le fonds cantonal de politique régionale, du 6 novembre
 
 8)
 
-er
-
-Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
-er
-Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1er janvier 2013 et L du 30
+octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+9)
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1er janvier 2013
 10)
 er
-Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013
+Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 janvier 2013 et L du 30
+octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 11)
-FO 2007 No 86
-9)
+FO 2007 N° 86
 
 3
 
