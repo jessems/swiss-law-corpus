@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.21"
 title: "Décret sur le redressement durable des finances cantonales ainsi que l’adaptation en profondeur des structures et du fonctionnement de l’Etat"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/59745/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/59748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11307"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Décret
 sur le redressement durable des finances cantonales
 ainsi que l’adaptation en profondeur des structures
 et du fonctionnement de l’Etat
+
+Etat au
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 57, 58, 63 alinéa 3, 64 alinéa 1 et 71 de la Constitution de la
@@ -49,14 +52,12 @@ exigences de notre siècle.
 
 Partenariat
 
-Art. 2 1A cette fin, le Grand Conseil et le Conseil d’Etat agissent en
+Art. 26) 1A cette fin, le Grand Conseil et le Conseil d’Etat agissent en
 partenariat entre autorité législative et exécutive.
 2
 
-Ils associent étroitement la commission de gestion et des finances et les
-services centraux de l’administration dans le processus d’élaboration et
-d’exécution du projet faisant l’objet du présent décret dès le commencement
-des travaux.
+Ils associent étroitement la commission de gestion, la commission des
+finances et les services centraux de l’administration dans le processus
 
 o
 
@@ -71,10 +72,14 @@ RSN 152.100
 RSN 152.510
 5)
 RSN 601.8
+6)
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 1
 
 601.21
+d’élaboration et d’exécution du projet faisant l’objet du présent décret dès le
+commencement des travaux.
 Définitions
 
 Art. 3 On entend par:
@@ -107,15 +112,15 @@ c) si le but n'est pas atteint, un deuxième programme sera proposé.
 
 Moyens
 
-Art. 6 1Le programme de redressement durable des finances de l’Etat doit
+Art. 67) 1Le programme de redressement durable des finances de l’Etat doit
 s’appuyer sur des outils performants de planification financière roulante
 quadriennale basée sur la classification fonctionnelle prévue par le modèle de
 comptabilité harmonisée et d'un pilotage intégré des prestations et des
 finances.
 2
 
-Le Conseil d’Etat, avec l’appui de la commission de gestion et des finances,
-évalue et acquiert ces outils.
+Le Conseil d’Etat, avec l’appui de la commission des finances, évalue et
+acquiert ces outils.
 3
 
 Le Conseil d'Etat prend parallèlement toutes les mesures utiles d'optimisation
@@ -125,6 +130,13 @@ Durée
 Art. 7 Le programme de redressement durable des finances de l’Etat porte
 sur les années budgétaires 2011 à 2016.
 
+7)
+
+2
+
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+
+601.21
 CHAPITRE 3
 Gouvernance des partenariats et adaptation des structures et du
 fonctionnement de l’Etat
@@ -134,15 +146,12 @@ Art. 8 Le présent décret a pour but de donner au Conseil d’Etat les
 instruments lui permettant:
 a) de mettre en place et faire appliquer les principes généraux qui doivent
 présider à la coordination des tâches et à la gouvernance des partenariats
-
-2
-
-601.21
 entre l'Etat et les communes ainsi que les établissements ou structures
 paraétatiques, tous bénéficiaires de subventions;
 b) d’adapter en profondeur les structures administratives et le fonctionnement
 du Conseil d’Etat et de l’administration de l’Etat aux exigences de notre
 siècle.
+
 Objets
 1. Gouvernance
 
@@ -182,29 +191,30 @@ au service des administrés;
 e) d’améliorer de façon sensible et mesurable la relation entre les administrés
 et l’administration.
 
+3
+
+601.21
 Moyens
 
-Art. 11 1La mise en place de la gouvernance des partenariats, l’adaptation
+Art. 118) 1La mise en place de la gouvernance des partenariats, l’adaptation
 des structures administratives et du fonctionnement du Conseil d’Etat ainsi que
 l’administration doivent s’appuyer sur des outils de gestion et de pilotage
 performants.
 2
 
-Le Conseil d’Etat, avec l’appui de la commission de gestion et des finances,
-évalue et acquiert ces outils.
+Le Conseil d’Etat, avec l’appui de la commission de gestion, évalue et
+acquiert ces outils.
 
-3
-
-601.21
 CHAPITRE 4
 Organisation
 En général
 
-Art. 12 Le programme du redressement durable des finances de l’Etat et
+Art. 129) Le programme du redressement durable des finances de l’Etat et
 d’adaptation en profondeur de ses structures et de son fonctionnement est mis
 en place et s'appuie sur:
 a) le Grand Conseil;
-b) la commission de gestion et des finances du Grand Conseil;
+b) la commission de gestion du Grand Conseil;
+b') la commission des finances du Grand Conseil;
 c) le Conseil d'Etat;
 d) un chef ou une cheffe de projet;
 e) les services et offices centraux de l'administration cantonale;
@@ -230,34 +240,49 @@ Un rapport spécial sur l'avancement des travaux, les objectifs stratégiques et
 politiques validés et leur planification ainsi que les propositions non retenues
 lui est adressé au moins une fois par année par le Conseil d'Etat.
 Commission de
-gestion et des
+gestion et
+commission des
 finances
 
-Art. 14 1La commission de gestion et des finances du Grand Conseil veille au
-suivi régulier des travaux menés en réalisation du programme.
+Art. 1410) 1La commission de gestion et la commission des finances du Grand
+Conseil veillent au suivi régulier des travaux menés en réalisation du
+programme.
 2
 
-Elle est régulièrement informée et associée par le Conseil d'Etat ou le comité
-de pilotage aux définitions et validations des objectifs politiques et
+Elles sont régulièrement informées et associées par le Conseil d'Etat ou le
+comité de pilotage aux définitions et validations des objectifs politiques et
 stratégiques, la planification et les ressources mises à disposition.
 3
 
-Elle préavise à l'attention du Grand Conseil les objectifs annuels et les
+Elles préavisent à l'attention du Grand Conseil les objectifs annuels et les
 moyens pour les réaliser.
 4
 
-Elle fait rapport périodiquement au Grand Conseil sur l’avancement des
+Elles font rapport périodiquement au Grand Conseil sur l’avancement des
 travaux.
 Conseil d'Etat
 
-Art. 15 1Le Conseil d'Etat en collaboration avec la commission de gestion et
-des finances définit les objectifs annuels du programme et assure leur mise en
-œuvre au sein de l'administration cantonale et auprès des entités
-subventionnées.
+Art. 1511) 1Le Conseil d'Etat en collaboration avec la commission de gestion
+et la commission des finances définissent les objectifs annuels du programme
+et assure leur mise en œuvre au sein de l'administration cantonale et auprès
+des entités subventionnées.
 2
 
 Il désigne au besoin des représentants dans les groupes d'études sectoriels.
 
+8)
+
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+10)
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+11)
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+9)
+
+4
+
+601.21
 Chef ou cheffe de
 projet
 
@@ -276,12 +301,8 @@ e) planifier et mettre en œuvre la communication aux plans interne et externe.
 Services et offices
 centraux
 
-4
-
 Art. 17 1Les services et offices centraux sur lesquels s'appuie l'organisation
 du programme sont notamment:
-
-601.21
 a) le contrôle cantonal des finances;
 b) le service financier;
 c) le service des ressources humaines;
@@ -289,7 +310,7 @@ d) le service juridique;
 e) le service informatique de l'entité neuchâteloise;
 f) le service des bâtiments;
 g) l'office d'organisation;
-h) l'office cantonal de statistique.
+h) l'office cantonal de statistique12).
 2
 
 Ils exécutent les missions qui leur sont confiées dans le cadre de
@@ -334,6 +355,13 @@ Crédit
 
 Art. 20 1Un crédit de 16.000.000 francs est accordé au Conseil d'Etat pour se
 doter des ressources humaines nécessaires et pour l'acquisition de matériels
+12)
+
+Actuellement service de statistique
+
+5
+
+601.21
 informatiques, techniques et en matière de locaux notamment, nécessaires à
 la mise en œuvre du programme.
 2
@@ -344,15 +372,8 @@ l'emprunt, les moyens nécessaires à l'exécution du présent décret.
 
 Les investissements découlant du crédit seront amortis conformément aux
 dispositions du décret concernant l'amortissement des différents postes de
-l'actif des bilans de l'Etat et des communes, du 23 mars 19716).
+l'actif des bilans de l'Etat et des communes, du 23 mars 197113).
 
-6)
-
-RSN 601.10
-
-5
-
-601.21
 CHAPITRE 6
 Contrôle des objectifs et des finances
 Constitution
@@ -406,4 +427,8 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Décret promulgué par le Conseil d'Etat le 16 juin 2010.
 
+13)
+
 6
+
+RSN 601.10
