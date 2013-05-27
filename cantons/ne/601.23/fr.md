@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.23"
 title: "Décret relatif à l’utilisation du fonds destiné aux réformes de structures de l’Etat"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/63109/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/63111/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12009"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif à l’utilisation du fonds destiné aux réformes
 de structures de l’Etat
 
 Etat au
-er
-1 janvier 2010
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le décret relatif à l'utilisation de la part de la vente d'or excédentaire de la
@@ -48,19 +47,17 @@ contrat de droit privé pour une durée limitée à celle de la législature.
 Modalités
 d’attribution
 
-Art. 2 1Le Conseil d’Etat désigne les projets et les mesures soutenus. Il fixe le
-montant alloué par le fonds.
+Art. 21) 1Le Conseil d’Etat désigne les projets et les mesures soutenus. Il fixe
+le montant alloué par le fonds.
 2
 
 Les décisions du Conseil d'Etat entraînant une dépense de plus de 400.000
-francs sont soumises à la ratification de la commission de gestion et des
-finances du Grand Conseil.
-
+francs sont soumises à la ratification de la commission des finances du Grand
+Conseil.
 3
 
 Le Conseil d'Etat informe celle-ci à chacune de ses séances de l'utilisation
 faite du fonds.
-
 Information
 
 Art. 3 Le Conseil d’Etat informe régulièrement le Grand Conseil de l’utilisation
@@ -68,7 +65,7 @@ du FRSE.
 
 Validité
 
-Art. 41)
+Art. 42)
 1bis
 
 1
@@ -76,11 +73,12 @@ Art. 41)
 La validité du présent décret est limitée au 31 décembre 2009.
 
 La validité du présent décret est prolongée jusqu'au 31 décembre 2013.
-
 o
 
 FO 2006 N 79
 1)
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+2)
 Teneur selon D du 2 décembre 2009 (FO 2009 N° 49)
 
 1
