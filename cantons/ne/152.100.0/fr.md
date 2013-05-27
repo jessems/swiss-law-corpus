@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2011-04-20"
-source: "https://www.lexfind.ch/tolv/60447/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/60449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -16,14 +16,14 @@ mai
 
 Arrêté
 fixant les attributions et l'organisation des départements
-et de la chancellerie d'Etat
+et de la chancellerie d'Etat1)
 
 Etat au
-20 avril 2011
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19831);
+22 mars 19832);
 sur la proposition de sa présidente,
 arrête:
 
@@ -76,7 +76,7 @@ rattachés.
 
 Les services peuvent se subdiviser en offices ou autres unités administratives.
 
-Tâches générales Art. 42) Le Département de la justice, de la sécurité et des finances (DJSF)
+Tâches générales Art. 43) Le Département de la justice, de la sécurité et des finances (DJSF)
 des départements assume les tâches dévolues à l'Etat dans les domaines de la justice, de la
 1. Département de
 la justice, de la police, de la sécurité civile et militaire, de l'exécution des peines, des finances,
@@ -87,25 +87,28 @@ personnel, de l'organisation, de l'informatique, de la politique familiale et de
 l'égalité, ainsi qu'en matière de communes, de caisse de pensions et de
 relations entre les Eglises et l'Etat.
 
-o
-
-FO 2005 N 40
 1)
-RSN 152.100
+
+A suspendu provisoirement par A du 28 mai 2013 (RSN 152.100.3; FO 2013 N° 22) avec
+effet immédiat
+o
+FO 2005 N 40
 2)
+RSN 152.100
+3)
 Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 1
 
 152.100.0
-2. Département de Art. 53) Le Département de la santé et des affaires sociales (DSAS) assume
+2. Département de Art. 54) Le Département de la santé et des affaires sociales (DSAS) assume
 la santé et des les tâches dévolues à l’Etat dans les domaines de la santé publique, de l’action
 affaires sociales
 
 sociale, de l’assurance-maladie, des mineurs et des tutelles, ainsi que dans
 celui relatif aux établissements spécialisés.
 
-3. Département de Art. 64) Le Département de la gestion du territoire (DGT) assume les tâches
+3. Département de Art. 65) Le Département de la gestion du territoire (DGT) assume les tâches
 la gestion du
 dévolues à l’Etat dans les domaines du développement durable, des transports
 territoire
@@ -115,7 +118,7 @@ territoire, de la protection de l’environnement, de la nature, des forêts, de
 faune, ainsi que dans ceux relatifs au cadastre, au registre foncier, aux
 bâtiments et au logement.
 
-4. Département de Art. 75) Le Département de l’économie (DEC) assume les tâches dévolues à
+4. Département de Art. 76) Le Département de l’économie (DEC) assume les tâches dévolues à
 l'économie
 l’Etat dans le domaine du développement et de la promotion de l’économie et
 
@@ -137,7 +140,7 @@ Tâches générales
 de la chancellerie
 d'Etat
 
-Art. 96) 1La chancellerie d'Etat remplit les fonctions de secrétariat du Grand
+Art. 97) 1La chancellerie d'Etat remplit les fonctions de secrétariat du Grand
 Conseil et du Conseil d'Etat.
 2
 
@@ -152,23 +155,23 @@ particuliers
 
 Art. 10 L'organisation de chaque département et de la chancellerie fait l'objet
 de règlements particuliers.
-Art. 117)
+Art. 118)
 
 Abrogation
 
 Art. 12 L'arrêté fixant les attributions et l'organisation des départements et de
-la chancellerie, du 13 mai 19978), est abrogé.
+la chancellerie, du 13 mai 19979), est abrogé.
 
 Entrée en vigueur
 
 Art. 13
 
-3)
 4)
 5)
 6)
 7)
 8)
+9)
 
 2
 
@@ -189,9 +192,9 @@ FO 1997 N° 36
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-ANNEXE9)
+ANNEXE10)
 
-9)
+10)
 
 er
 
