@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "224.30"
 title: "Arrêté d'exécution de la loi d'introduction de la loi fédérale sur le bail à ferme agricole"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57734/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/57735/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10928"
 format: "pdf"
 ---
@@ -19,28 +19,29 @@ d'exécution de la loi d'introduction de la loi fédérale
 sur le bail à ferme agricole
 
 Etat au
-er
-1 janvier 2011
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction de la loi fédérale sur le bail à ferme agricole, du 14
-1)
-octobre 1986 ;
+octobre 19861);
 sur la proposition du conseiller d'Etat, chef du département de l'Agriculture,
 arrête:
 
 Département de
 l'économie
 
-Article premier2) Le Département de l'économie est l'autorité administrative
-compétente au sens de l'article 10 de la loi.
+Article premier2) Le Département de la gestion du territoire est l'autorité
+administrative compétente au sens de l'article 10 de la loi.
 
 Autorité
 d'opposition
 a) composition
 
-Art. 2 1La commission prévue à l'article 11 de la loi se compose de neuf
+Art. 2 La commission prévue à l'article 11 de la loi se compose de neuf
 membres.
+
+1
+
 2
 
 Le Conseil d'Etat nomme le président.
@@ -80,20 +81,21 @@ c) délibérations et
 décisions
 
 Art. 4 1Les délibérations sont dirigées par le président ou par le viceprésident.
-2
-
-Cinq membres au moins doivent être présents pour que la commission puisse
-délibérer et statuer valablement.
 
 RLN XII 184
 1)
 RSN 224.3
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2012
+N° 22) avec effet immédiat
 
 1
 
 224.30
+2
+
+Cinq membres au moins doivent être présents pour que la commission
+puisse délibérer et statuer valablement.
 3
 
 Le quorum est de trois membres au moins pour les sous-commissions.
@@ -108,8 +110,10 @@ Le président ou le vice-président ne vote pas, mais il départage en cas
 d'égalité des voix.
 d) indemnités
 
-Art. 5 1L'indemnité due aux membres est celle prévue pour les membres des
-commissions du Grand Conseil.
+Art. 53) 1Les membres reçoivent les indemnités de présence et de
+déplacement prévues par l'arrêté concernant les indemnités de présence et
+de déplacement des membres des commissions administratives,
+consultatives, d'examens ou d'experts, du 26 décembre 1972.
 2
 
 Pour les décisions prises par voie de circulation, l'indemnité est égale au tiers
@@ -122,19 +126,21 @@ forme d'une indemnité annuelle forfaitaire de cinq mille francs.
 2
 
 Cette indemnité est adaptée à l'indice suisse des prix à la consommation
-établi par le Département fédéral de l'économie publique le 1er janvier de
-l'année suivant celle où cet indice a varié de cinq points ou davantage après le
-31 décembre 1988.
+établi par le Département fédéral de l'économie publique le 1 er janvier de
+l'année suivant celle où cet indice a varié de cinq points ou davantage après
+le 31 décembre 1988.
 3
 
 Le montant auquel on aboutit ainsi est arrondi au franc supérieur ou inférieur
 le plus proche.
-Art. 7 à 143)
+Art. 7 à 14
+
+4)
+
 Abrogation
 
 Art. 15 L'arrêté d'exécution de l'ordonnance concernant le contrôle des
-4)
-fermages agricoles, du 12 janvier 1954 , est abrogé.
+fermages agricoles, du 12 janvier 1954 5), est abrogé.
 
 Entrée en vigueur
 
@@ -142,9 +148,7 @@ Art. 16
 
 1
 
-er
-
-Le présent arrêté entre en vigueur le 1 janvier 1987.
+Le présent arrêté entre en vigueur le 1 er janvier 1987.
 
 2
 
@@ -153,10 +157,11 @@ neuchâteloise.
 
 3)
 4)
+5)
 
 2
 
+Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
 er
-
 Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RLN II 512
