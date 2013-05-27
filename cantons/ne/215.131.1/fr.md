@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.131.1"
 title: "Arrêté d'exécution de la loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger (LCAIE)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/56994/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/56996/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10791"
 format: "pdf"
 ---
@@ -20,63 +20,63 @@ sur l'acquisition d'immeubles par des personnes
 à l'étranger (LCAIE)
 
 Etat au
-er
-1 janvier 2009
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 14 de la loi d'application de la loi fédérale sur l'acquisition
-d'immeubles par des personnes à l'étranger (LCAIE), du 25 février 19851);
+1)
+d'immeubles par des personnes à l'étranger (LCAIE), du 25 février 1985 ;
 vu le préavis d'une commission spéciale;
 sur la proposition du conseiller d'Etat, chef du département de Justice,
 arrête:
 
 Article premier2) 1Dans les lieux à vocation touristique définis par un
 programme de développement ou par une étude officielle équivalente,
-l'acquisition de logements de vacances et d'appartements dans un apparthôtel
-par des personnes à l'étranger est autorisée par la commission cantonale pour
-la sanction d'acquisitions immobilières par des personnes à l'étranger
-(COMACQ).
+l'acquisition de logements de vacances et d'appartements dans un
+apparthôtel par des personnes à l'étranger est autorisée par la commission
+cantonale pour la sanction d'acquisitions immobilières par des personnes à
+l'étranger (COMACQ).
 2
 
 Les communes à vocation touristique, définies conformément à un
 programme de développement approuvé dans le cadre de la législation
-fédérale sur l'aide en matière d'investissements dans les régions de montagne,
-sont les suivantes:
+fédérale sur l'aide en matière d'investissements dans les régions de
+montagne, sont les suivantes:
 – Région Centre-Jura: Le Locle, Les Brenets, Le Cerneux-Péquignot, La
 Brévine, La Chaux-du-Milieu, Les Ponts-de-Martel, Brot-Plamboz, La
 Chaux-de-Fonds, Les Planchettes, La Sagne.
 – Région Val-de-Travers: Val-de-Travers, La Côte-aux-Fées, Les Verrières.
-– Région Val-de-Ruz: Cernier, Chézard-Saint-Martin, Dombresson, Villiers,
-Le Pâquier, Savagnier, Fenin-Vilars-Saules, Fontaines, Engollon,
-Fontainemelon, Les Hauts-Geneveys, Boudevilliers, Valangin, Coffrane, Les
-Geneveys-sur-Coffrane, Montmollin, Rochefort, Brot-Dessous, Enges,
-Lignières.
+– Région Val-de-Ruz: Val-de-Ruz, Valangin, Rochefort, Brot-Dessous,
+Enges, Lignières.
 3
 
 Les communes à vocation touristique, définies conformément à une étude
 officielle équivalente à un programme de développement, sont les suivantes:
-– Neuchâtel, Hauterive, La Tène, Le Landeron, Peseux,
-Cormondrèche, Bevaix, Gorgier, Saint-Aubin-Sauges.
-
-Corcelles-
+– Neuchâtel, Hauterive, La Tène, Le Landeron, Peseux, CorcellesCormondrèche, Bevaix, Gorgier, Saint-Aubin-Sauges.
 
 RLN XI 252
 1)
 RS 215.131
 2)
-Teneur selon A du 14 mars 1988 (RLN XIII 302) et A du 22 décembre 2008 (FO 2008 N° 58)
+Teneur selon A du 14 mars 1988 (RLN XIII 302), A du 22 décembre 2008 (FO 2008 N° 58)
+et A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
 
 1
 
 215.131.1
-Art. 23) 1Le contingent cantonal d'autorisations d'acquisitions de logements de
-vacances et d'appartements d'apparthôtel est utilisé, en règle générale, dans
-l'ordre des demandes reçues par la COMACQ.
+3)
+
+1
+
+Art. 2
+Le contingent cantonal d'autorisations d'acquisitions de logements
+de vacances et d'appartements d'apparthôtel est utilisé, en règle générale,
+dans l'ordre des demandes reçues par la COMACQ.
 2
 
 Un préavis favorable du Département de la justice, de la sécurité et des
-finances (ci-après: le département) est nécessaire avant toute délivrance d'une
-autorisation de principe.
+finances (ci-après: le département) est nécessaire avant toute délivrance
+d'une autorisation de principe.
 3
 
 Il en va de même pour toute autorisation à accorder après épuisement de la
@@ -84,11 +84,13 @@ part, fixée par le département, du contingent annuel cantonal.
 Art. 34) L'échéance des autorisations de principe (art. 12, al. 3, OAIE) est
 fixée de cas en cas par la COMACQ selon les directives du département.
 Art. 45) Les établissements soumis à la loi fédérale sur les banques et les
-caisses d'épargne sont habilités à recevoir en consignation au sens de l'article
-11, alinéa 2, lettre h, OAIE, les parts de sociétés immobilières.
+caisses d'épargne sont habilités à recevoir en consignation au sens de
+l'article 11, alinéa 2, lettre h, OAIE, les parts de sociétés immobilières.
 Art. 4a6) Le département est l'autorité compétente au sens de l'article 5
 LCAIE.
 Art. 5
+
+7)
 
 1
 
@@ -96,14 +98,15 @@ L'indemnisation des membres de la COMACQ est fixée comme suit:
 
 2
 
-Les séances de la commission donnent droit à des indemnités de présence et
-de déplacement de même montants que celles versées aux membres des
-commissions du Grand Conseil.
+Les membres de la commission reçoivent les indemnités de présence et de
+déplacement prévues par l'arrêté concernant les indemnités de présence et
+de déplacement des membres des commissions administratives,
+consultatives, d'examens ou d'experts, du 26 décembre 1972.
 3
 
 Pour la rédaction d'une décision, il est alloué une indemnité égale à celle de
-présence. Lorsque la cause offre des difficultés particulières, le président de la
-COMACQ ou son vice-président peut majorer cette indemnité jusqu'à son
+présence. Lorsque la cause offre des difficultés particulières, le président de
+la COMACQ ou son vice-président peut majorer cette indemnité jusqu'à son
 double.
 4
 
@@ -128,32 +131,43 @@ l'article 38 LFAIE.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Approuvé par le Conseil fédéral le 17 octobre 1985.
-
 3)
+
 4)
+
 5)
 6)
 
+7)
+
 2
 
-Teneur selon A du 19 novembre 2003 (FO 2003 N° 90) et A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 19 novembre 2003 (FO 2003 N° 90) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 19 novembre 2003 (FO 2003 N° 90) et A du 24 mai 2006 (FO 2006 N°
+39)
+Teneur selon A du 19 novembre 2003 (FO 2003 N° 90) et A du 24 mai 2006 (FO 2006 N°
+39)
 Teneur selon A du 19 novembre 2003 (FO 2003 N° 90)
 Introduit par A du 19 novembre 2003 (FO 2003 N° 90) et modifié par A du 24 mai 2006 (FO
 2006 N° 39)
+Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
 
 215.131.1
-Dispositions finales aux modifications des 23 avril 19867) et 19 novembre
-20038)
-Le présent arrêté s'applique aux autorisations visées par l'article 38 LFAIE9).
 
-7)
-8)
+Approuvé par le Conseil fédéral le 17 octobre 1985.
+
+Dispositions finales aux modifications des 23 avril 1986 8) et 19 novembre
 9)
+2003
+10)
+
+Le présent arrêté s'applique aux autorisations visées par l'article 38 LFAIE .
+
+8)
 
 RLN XI 401
 FO 2003 N° 90
+10)
 RS 215.131
+9)
 
 3
