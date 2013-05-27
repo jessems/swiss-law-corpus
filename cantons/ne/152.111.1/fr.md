@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.111.1"
 title: "Règlement d'application de la loi sur la politique familiale et l'égalité entre hommes et femmes"
 lang: "fr"
-version: "2006-02-08"
-source: "https://www.lexfind.ch/tolv/62778/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/62780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11903"
 format: "pdf"
 ---
@@ -18,8 +18,11 @@ Règlement d'application
 de la loi sur la politique familiale et l'égalité entre
 hommes et femmes
 
+Etat au
+28 mai 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'égalité entre femmes et hommes, du 24 mars 19951);
+vu la loi fédérale sur l'égalité entre femmes et hommes, du 24 mars 1995 1);
 vu la loi cantonale sur la politique familiale et l'égalité entre hommes et
 femmes, du 5 septembre 19952);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
@@ -28,15 +31,15 @@ arrête:
 
 But
 
-Article premier 1Le Conseil d'Etat veille à mettre en œuvre une politique
+Article premier3) 1Le Conseil d'Etat veille à mettre en œuvre une politique
 visant à concrétiser les principes de la conciliation entre vie professionnelle et
 vie familiale et de l'égalité des chances entre hommes et femmes au sein de
 l'administration cantonale.
 2
 
 Dans ce but, le Conseil d'Etat s'appuie sur l'office de la politique familiale et
-de l'égalité (ci-après: OPFE), rattaché au Département de la justice, de la
-sécurité et des finances (ci-après: DJSF).
+de l'égalité (ci-après: OPFE), rattaché au Département de l'éducation, de la
+culture et des sports (ci-après: DECS).
 Tâches
 
 Art. 2 Les tâches de l'OPFE sont les suivantes:
@@ -58,12 +61,13 @@ Collaboration
 Art. 3 1Pour atteindre les objectifs fixés par le Conseil d'Etat en matière de
 politique familiale et d'égalité, l'OPFE collabore avec le service des ressources
 humaines (ci-après: SRH), qui est en charge de la mise en œuvre des
-
 FO 2006 No 17
 1)
 RS 151.1
 2)
 RSN 152.111
+3)
+Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
 
 1
 
@@ -81,7 +85,7 @@ notamment d'un-e représentant-e:
 
 du SRH;
 du service juridique de l'Etat;
-du secrétariat général d'un autre département que le DJSF;
+du secrétariat général d'un autre département que le DECS;
 des associations du personnel.
 
 3
