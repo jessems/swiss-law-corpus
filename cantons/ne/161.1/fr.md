@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "161.1"
 title: "Loi d'organisation judiciaire neuchâteloise"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/59971/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/59973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11353"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 d'organisation judiciaire neuchâteloise (OJN)
 
 Etat au
-er
-1 janvier 2013
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 29 et 83 de la Constitution de la République et Canton de
@@ -740,7 +739,7 @@ Autonomie
 administrative et
 financière
 
-Art. 63 1Dans les limites de la présente loi, les autorités judiciaires sont
+Art. 6319) 1Dans les limites de la présente loi, les autorités judiciaires sont
 autonomes en matière administrative et financière.
 2
 
@@ -753,17 +752,22 @@ gestion aux infrastructures mises à disposition des entités de l'Etat, sur la 
 de contrats de prestations.
 
 18)
+19)
 
 RSN 152.510
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 9
 
 161.1
 4
 
-Les différends en matière administrative et financière entre la commission
-administrative et le Conseil d'Etat sont traités par la commission de gestion et
-des finances du Grand Conseil.
+Les différends en matière administrative entre la commission administrative et
+le Conseil d'Etat sont traités par la commission de gestion du Grand Conseil.
+5
+
+Les différends en matière financière entre la commission administrative et le
+Conseil d'Etat sont traités par la commission des finances du Grand Conseil.
 
 CHAPITRE 2
 Tribunaux
@@ -884,7 +888,7 @@ Grand Conseil
 Art. 74 La commission administrative établit chaque année à l'intention du
 Grand Conseil un rapport sur l'activité des autorités judiciaires.
 
-Budget et comptes Art. 75
+Budget et comptes Art. 7520)
 
 1
 
@@ -901,21 +905,30 @@ Elle collabore de manière étroite avec le département en charge des finances.
 4
 
 Les divergences d'ordre financier entre le Conseil d'Etat et les autorités
-judiciaires sont traitées par la commission de gestion et des finances du Grand
-Conseil.
+judiciaires sont traitées par la commission des finances du Grand Conseil.
 Relations avec la
 commission de
-gestion et des
+gestion et la
+commission des
 finances
 
-Art. 76 1Le président de la commission administrative, accompagné au
+Art. 7621) 1Le président de la commission administrative, accompagné au
 besoin du secrétaire général, peut participer aux séances de la commission de
-gestion et des finances du Grand Conseil, lorsque celle-ci traite des affaires de
-la justice.
+gestion et aux séances de la commission des finances du Grand Conseil,
+lorsque celle-ci traite des affaires de la justice.
 2
 
 Il peut y prendre la parole et y faire des propositions.
 
+20)
+21)
+
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+
+11
+
+161.1
 CHAPITRE 5
 Secrétaire général des autorités judiciaires
 Nomination et
@@ -927,13 +940,10 @@ Art. 77
 
 Le secrétaire général est nommé par la commission administrative.
 
-11
-
-161.1
 2
 
-Il est soumis à la loi sur le statut de la fonction publique (LSt), du 28 juin 1995
-et à sa réglementation d'exécution.
+Il est soumis à la loi sur le statut de la fonction publique (LSt), du 28 juin
+199522) et à sa réglementation d'exécution.
 Compétences
 
 Art. 78 1Le secrétaire général dirige l’administration des autorités judiciaires
@@ -992,8 +1002,16 @@ Compétence des Art. 83 Les causes pendantes à l'entrée en vigueur de la prés
 nouvelles autorités les anciennes autorités judiciaires sont attribuées aux nouvelles autorités
 
 judiciaires selon leurs compétences, sous réserve des dispositions qui suivent.
+22)
+
+12
+
+RSN 152.510
+
+161.1
 Causes pendantes Art. 84 1Les causes pendantes devant les Cours civiles du Tribunal cantonal
-devant les Cours à l'entrée en vigueur de la présente loi, et dans lesquelles l’instruction a été
+devant les Cours
+à l'entrée en vigueur de la présente loi, et dans lesquelles l’instruction a été
 civiles
 
 clôturée, sont jugées par le juge chargé de son instruction, statuant seul.
@@ -1001,9 +1019,6 @@ clôturée, sont jugées par le juge chargé de son instruction, statuant seul.
 
 Ses jugements peuvent faire l'objet d'un appel devant la nouvelle Cour civile.
 
-12
-
-161.1
 Ancienne
 organisation
 judiciaire
@@ -1011,13 +1026,10 @@ judiciaire
 Art. 85 L'ancienne organisation judiciaire subsiste dans la mesure nécessaire
 à l'application du droit fédéral.
 
-Bénéfice d'élection Art. 8619)
+Bénéfice d'élection Art. 8623) 1Les membres de la magistrature de l'ordre judiciaire en place à
 et traitement
-
-1
-
-Les membres de la magistrature de l'ordre judiciaire en place à
 l'entrée en vigueur de la présente loi gardent le bénéfice de leur élection en
+
 tant que magistrates ou magistrats et de leur traitement.
 2
 
@@ -1048,9 +1060,9 @@ Art. 89 Les juges d'instruction sont affectés au ministère public.
 4. de la présidente Art. 90 La présidente du Tribunal fiscal est affectée au Tribunal cantonal.
 du Tribunal
 fiscal
-5. des assesseurs Art. 90a20) Les assesseurs sont rattachés au Tribunal d'instance et exercent la fonction
+5. des assesseurs Art. 90a24) Les assesseurs sont rattachés au Tribunal d'instance et exercent
 de l'autorité
-d'assesseur de l'autorité de protection de l'enfant et de l'adulte.
+la fonction d'assesseur de l'autorité de protection de l'enfant et de l'adulte.
 tutélaire
 Lieux d'activité
 1. Provisoires
@@ -1070,6 +1082,20 @@ dévolus à l’activité des autorités judiciaires.
 
 Si nécessaire, le Grand Conseil modifie la présente loi en conséquence.
 
+23)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du 6
+er
+novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
+24)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+13
+
+161.1
 CHAPITRE 2
 Mise en place des nouvelles autorités judiciaires
 Commission
@@ -1087,20 +1113,6 @@ fonction
 
 Art. 94 1La commission administrative provisoire entre en fonction le 1er
 février 2010.
-19)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du 6
-er
-novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
-20)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-13
-
-161.1
 2
 
 Elle subsiste jusqu'à son remplacement par la commission administrative
@@ -1145,39 +1157,31 @@ judiciaire au moins doivent être occupés par des personnes exerçant leur
 fonction à temps partiel.
 Procureur général
 
+14
+
 Art. 97 Le procureur général réunit les nouveaux procureurs pour entendre
 leurs propositions quant à leurs attributions respectives.
 
+161.1
 Secrétaire général
 
 Art. 98 La commission administrative provisoire nomme le secrétaire général,
 qui entre en fonction dès le 1er octobre 2010.
 
-CHAPITRE 2A21)
+CHAPITRE 2A25)
 Juridictions de première instance
 Tribunaux
 régionaux
 
-Art. 98a22) Tant que la loi spéciale prévue à l'article 8, alinéa 1, de la présente
+Art. 98a26) Tant que la loi spéciale prévue à l'article 8, alinéa 1, de la présente
 loi n'est pas entrée en vigueur, il subsiste deux juridictions de première
-21)
-22)
-
-14
-
-er
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-161.1
 instance distinctes, l'une pour les districts de Neuchâtel, de Boudry et du Valde-Travers (Tribunal régional du Littoral et du Val-de-Travers) et l'autre pour
 les districts de La Chaux-de-Fonds, du Locle et du Val-de-Ruz (Tribunal
 régional des Montagnes et du Val-de-Ruz).
+
 Siège et dotation
 
-Art. 98b23) 1Le Tribunal régional du Littoral et du Val-de-Travers a son siège à
+Art. 98b27) 1Le Tribunal régional du Littoral et du Val-de-Travers a son siège à
 Neuchâtel. Il comprend deux sites, l'un à Neuchâtel, l'autre à Boudry et est
 doté globalement de douze postes de juges.
 2
@@ -1194,7 +1198,7 @@ Rapports entre les
 sites d'une même
 juridiction
 
-Art. 98c24) 1Une action adressée à l'un des sites d'une juridiction peut être
+Art. 98c28) 1Une action adressée à l'un des sites d'une juridiction peut être
 transmise d'office et sans indication de motifs à un autre site.
 2
 
@@ -1207,7 +1211,7 @@ parties répondent d'éventuels désagréments dus à leur inadvertance.
 Répartition du
 travail
 
-Art. 98d25) 1Chaque tribunal régional veille à ce que la charge de travail soit
+Art. 98d29) 1Chaque tribunal régional veille à ce que la charge de travail soit
 équitablement répartie entre tous ses sites.
 2
 
@@ -1217,13 +1221,37 @@ commission administrative des autorités judiciaires peut édicter des directive
 Renvoi à d'autres
 dispositions
 
-Art. 98e26) 1Pour le surplus, les dispositions prévues pour le Tribunal
+Art. 98e30) 1Pour le surplus, les dispositions prévues pour le Tribunal
 d'instance s'appliquent aux tribunaux régionaux.
 2
 
 Les juges des tribunaux régionaux forment un seul collège pour la désignation
 de leur représentant à la commission administrative des autorités judiciaires.
 
+25)
+
+er
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+27)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+28)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+29)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+30)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+26)
+
+15
+
+161.1
 CHAPITRE 3
 Conseil d'Etat
 Compétences
@@ -1237,31 +1265,16 @@ TITRE VIII
 Dispositions finales
 Abrogation du droit Art. 100
 en vigueur
-23)
 
 Les actes législatifs suivants sont abrogés:
-er
 
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-25)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-26)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-24)
-
-15
-
-161.1
-a) loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197927);
+a) loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197931);
 b) loi sur la nomination et la juridiction des prud'hommes (LJPH), du 23 mai
-195128);
+195132);
 c) loi portant révision de la loi sur la nomination et la juridiction des
-prud'hommes, du 21 décembre 195929);
-d) loi concernant le tarif des frais de justice, du 8 mars 192630).
+prud'hommes, du 21 décembre 195933);
+d) loi concernant le tarif des frais de justice, du 8 mars 192634).
+
 Rapport
 
 Art. 101 1La commission administrative des autorités judiciaires établit à
@@ -1282,20 +1295,20 @@ Le rapport contient des conclusions et, le cas échéant, des propositions.
 Il porte sur une période de deux ans échéant le 31 décembre 2012. Il est
 remis au Grand Conseil jusqu’au 30 juin 2013.
 
-Entrée en vigueur: 1er janvier 201131).
+Entrée en vigueur: 1er janvier 201135).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-27)
+31)
 
 RLN VII 342
 RLN II 289
-29)
+33)
 RLN II 816
-30)
+34)
 RLN I 574
-28)
+32)
 
-31)
+35)
 
 16
 
