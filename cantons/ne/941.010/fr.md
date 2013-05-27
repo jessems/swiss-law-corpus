@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.010"
 title: "Règlement d'exécution de la loi sur la police du commerce"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59202/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/59206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11206"
 format: "pdf"
 ---
@@ -18,7 +18,9 @@ Règlement d'exécution
 de la loi sur la police du commerce
 
 Etat au
-24 mai 2006
+er
+1 août 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du commerce, du 30 septembre 19911);
 sur la proposition des conseillers d'Etat, chefs des départements de Police et
@@ -29,9 +31,10 @@ CHAPITRE PREMIER
 Autorités compétentes
 Département
 
-Article premier2) 1Le Département de l’économie (ci-après: le département)
-est chargé de l’application de la loi sur la police du commerce, du 30
-septembre 1991, et de ses dispositions d’exécution.
+Article premier2) 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l’application de la loi
+sur la police du commerce, du 30 septembre 1991, et de ses dispositions
+d’exécution.
 2
 
 Sous réserve des compétences attribuées au département de l'Economie
@@ -41,8 +44,7 @@ police du commerce, du 30 septembre 19913), et de ses dispositions
 d'exécution.
 Service
 
-Art. 24) 1Le service du commerce et des patentes (ci-après: le service) est
-l'organe d’exécution du département.
+Art. 24) 1Le service de la consommation et des affaires vétérinaires5) (ciaprès: le service) est l'organe d’exécution du département.
 2
 
 Les dispositions spéciales concernant le commerce ambulant ou temporaire
@@ -52,7 +54,7 @@ CHAPITRE 2
 Autorisation
 Demande
 
-Art. 35)
+Art. 36)
 
 1
 
@@ -64,30 +66,35 @@ Elle indique notamment:
 
 a) les nom, prénom et domicile du requérant, ainsi que ses qualifications
 professionnelles:
-b) le genre d'activité projetée, le lieu où elle doit s'exercer et sa durée
-probable;
 
 RLN XVI 539
 1)
 RSN 941.01
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 3)
 RSN 941.01
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 5)
+Anciennement service du commerce et des patentes
+6)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 941.010
+b) le genre d'activité projetée, le lieu où elle doit s'exercer et sa durée
+probable;
 c) la forme juridique de l'entreprise et, le cas échéant, sa raison individuelle ou
 sociale.
 Pièces à produire
 a) en général
 
-Art. 46)
+Art. 47)
 
 1
 
@@ -117,7 +124,7 @@ territoire de laquelle l'activité autorisée doit s'exercer.
 
 Retrait
 
-Art. 77) 1Le service est compétent pour donner l'avertissement formel prévu
+Art. 78) 1Le service est compétent pour donner l'avertissement formel prévu
 par la loi et pour retirer l'autorisation d'exercer une activité commerciale,
 conformément à l'article 33 de la loi.
 2
@@ -130,7 +137,7 @@ Redevance
 annuelle
 a) fixation
 
-Art. 88) 1Lorsque l'autorisation est soumise au paiement d'une redevance
+Art. 89) 1Lorsque l'autorisation est soumise au paiement d'une redevance
 annuelle, le service en fixe le montant.
 2
 
@@ -149,26 +156,26 @@ chaque année.
 
 Emoluments
 
-Art. 109) Les émoluments perçus par le département ou par le service sont
+Art. 1010) Les émoluments perçus par le département ou par le service sont
 les suivants.
 
-6)
 7)
-8)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 9)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+10)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+8)
 
 2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 941.010
 Fr.
 
 a) pour l'octroi, le refus ou le retrait de l'autorisation
-d'exercer une activité commerciale .............................
+d'exercer une activité commerciale ............................
 
 100.–
 
@@ -184,8 +191,8 @@ b) pour le renouvellement d'une telle autorisation ..........
 
 200.–
 
-c) pour une visite des lieux .............................................
-d) pour d'autres mesures administratives .......................
+c) pour une visite des lieux ............................................
+d) pour d'autres mesures administratives ......................
 
 40.– l'heure
 100.–
@@ -214,7 +221,7 @@ Crédit à la
 consommation
 a) opérations soumises à la loi
 
-Art. 1210)
+Art. 1211)
 
 b) champ
 d'application
@@ -224,9 +231,9 @@ constatation du
 surendettement
 d) publicité
 
-Art. 12a11)
-Art. 12b12)
-Art. 12c13)
+Art. 12a12)
+Art. 12b13)
+Art. 12c14)
 
 CHAPITRE 5
 Surveillance
@@ -249,21 +256,20 @@ d'occasions
 
 Les agents de la police cantonale et de la police locale surveillent
 l'exercice du commerce d'occasions.
-
 2
 
 Ils contrôlent régulièrement:
 
 a) les locaux professionnels utilisés par le titulaire de l'autorisation;
-10)
+11)
 
 Abrogé par A du 6 janvier 2004 (FO 2004 N° 2)
 Abrogé par A du 6 janvier 2004 (FO 2004 N° 2)
-12)
-Abrogé par A du 6 janvier 2004 (FO 2004 N° 2)
 13)
 Abrogé par A du 6 janvier 2004 (FO 2004 N° 2)
-11)
+14)
+Abrogé par A du 6 janvier 2004 (FO 2004 N° 2)
+12)
 
 3
 
@@ -280,7 +286,7 @@ CHAPITRE 6
 Sort des biens séquestrés
 Sommation
 
-Art. 1514) Lorsque des objets ou des valeurs séquestrés en application de
+Art. 1515) Lorsque des objets ou des valeurs séquestrés en application de
 l'article 84 de la loi servent de garantie au paiement d'amendes, de frais, de
 redevances, d'émoluments ou d'autres droits, faute d'avoir été confisqués par
 le juge pénal, le service fixe au débiteur un délai convenable pour s'exécuter.
@@ -314,37 +320,37 @@ droit antérieur
 a) cinéma
 
 Art. 18 L'article 21, alinéa premier, du règlement d'exécution de la loi sur le
-cinéma, du 6 décembre 196615), est abrogé et remplacé par la disposition
+cinéma, du 6 décembre 196616), est abrogé et remplacé par la disposition
 suivante:
-Art. 2116)
+Art. 2117)
 
 b) métrologie
 
 Art. 19 Le titre, le préambule et l'article premier de l'arrêté d'application de la
 loi concernant la création d'un office de vérification en métrologie, du 6 mars
-198917), sont modifiés comme suit18)
+198918), sont modifiés comme suit19)
 
 c) substances
 explosibles
 
 Art. 20 Le préambule du règlement concernant les substances explosibles,
-du 10 décembre 198419), est modifié comme suit20):
+du 10 décembre 198420), est modifié comme suit21):
 
-14)
+15)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RLN III 779; actuellement R du 2 avril 2003 (RSN 933.401)
-16)
-Texte inséré dans ladite loi
 17)
-RLN XIV 111; actuellement R du 23 décembre 1998 (RSN 941.151)
+Texte inséré dans ladite loi
 18)
-Texte inséré dans ledit arrêté
+RLN XIV 111; actuellement R du 23 décembre 1998 (RSN 941.151)
 19)
-RSN 944.161; actuellement R du 5 novembre 1997
+Texte inséré dans ledit arrêté
 20)
+RSN 944.161; actuellement R du 5 novembre 1997
+21)
 Texte inséré dans ledit règlement
-15)
+16)
 
 4
 
@@ -352,7 +358,7 @@ Texte inséré dans ledit règlement
 Abrogation
 
 Art. 21 L'arrêté remettant aux communes l'organisation, le contrôle et la
-surveillance des commissionnaires-portefaix, du 27 avril 190921), est abrogé.
+surveillance des commissionnaires-portefaix, du 27 avril 190922), est abrogé.
 
 Entrée en vigueur
 
@@ -367,7 +373,7 @@ Le présent règlement entre en vigueur le 1er juillet 1993.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-21)
+22)
 
 RLN I 152
 
