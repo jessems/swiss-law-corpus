@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/61543/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/61545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les finances
 
 Etat au
-1er janvier 2013
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -267,7 +267,7 @@ Ce plan financier:
 8)
 9)
 
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 RSN 601.72
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 
@@ -423,7 +423,7 @@ Crédit urgent
 Art. 2612) 1Lorsque le Conseil d'Etat n'est pas compétent pour engager une
 dépense, mais que celle-ci ne peut être ajournée, il peut alors l'engager avant
 l'ouverture d'un crédit supplémentaire, moyennant l'accord préalable de la
-commission de gestion et des finances du Grand Conseil.
+commission des finances du Grand Conseil.
 2
 
 Le Conseil d'Etat soumet les dépenses urgentes à la ratification du Grand
@@ -432,32 +432,27 @@ Conseil au cours de la première session qui suit leur engagement.
 
 Il expose dans un rapport les raisons pour lesquelles il a adopté cette
 procédure.
-Péremption
 
-Art. 27 Les crédits non utilisés sont périmés à la fin de l'exercice budgétaire.
 11)
 12)
 
-er
-
-Introduit par L du 22 février 2005 (FO 2005 N° 19) avec effet au 1 juillet 2005
-Teneur selon L du 24 mars 1998 (FO 1998 N° 26)
+Introduit par L du 22 février 2005 (FO 2005 N° 19) avec effet au 1 er juillet 2005
+Teneur selon L du 24 mars 1998 (FO 1998 N° 26) et L du 30 octobre 2012 (RSN 151.10;
+FO 2012 N° 45) avec effet au 28 mai 2013
 
 5
 
 601
+Péremption
+
+Art. 27 Les crédits non utilisés sont périmés à la fin de l'exercice budgétaire.
 
 TITRE IV
 Compte administratif et bilan
 Présentation et
 approbation
 
-13)
-
-1
-
-Art. 28
-Le Conseil d'Etat présente au Grand Conseil les comptes
+Art. 2813) 1Le Conseil d'Etat présente au Grand Conseil les comptes
 administratifs et le bilan à la session ordinaire du mois de mai, sauf l'année
 des élections générales où cette présentation a lieu à la session ordinaire du
 mois de mars.
@@ -471,12 +466,10 @@ des documents est alors réduit à trois semaines.
 
 Le Grand Conseil approuve le compte administratif et le bilan et donne
 décharge au Conseil d'Etat.
-14)
-
 Excédent de
 dépenses
 
-Art. 29
+Art. 2914)
 
 Complément au
 compte
@@ -524,8 +517,7 @@ d) de l'éventuel découvert du bilan.
 Passif
 
 Art. 34 Le passif se compose:
-a) des engagements selon leur terme d'échéance;
-b) des engagements envers les fonds spéciaux;
+
 13)
 
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
@@ -536,6 +528,8 @@ Abrogé par L du 22 février 2005 (FO 2005 N° 19) avec effet au 1 er juillet 20
 6
 
 601
+a) des engagements selon leur terme d'échéance;
+b) des engagements envers les fonds spéciaux;
 c) des réserves ou provisions;
 d) de l'éventuelle fortune nette.
 Principes
@@ -563,11 +557,8 @@ de décret particulier.
 
 Evaluation
 
-Art. 38 Les crédits d'engagement sont évalués sur la base de devis établis
+Art. 38 1Les crédits d'engagement sont évalués sur la base de devis établis
 avec soin.
-
-1
-
 2
 
 Lorsque la dépense ne peut être calculée avec exactitude, la demande de
@@ -599,29 +590,21 @@ renchérissement, le Conseil d'Etat décide de son ouverture et le justifie dans
 un rapport au Grand Conseil.
 Crédit urgent
 
-17)
-
-1
-
-Art. 41
-Lorsque l'exécution d'un projet ne souffre aucun délai et que le
+Art. 4117) 1Lorsque l'exécution d'un projet ne souffre aucun délai et que le
 Conseil d'Etat n'est pas compétent pour prendre lui-même la décision, il peut
-néanmoins, moyennant l'autorisation préalable de la commission de gestion
-et des finances du Grand Conseil, autoriser sa mise en chantier ou sa
+
 15)
+16)
 
 RSN 601.10
-er
-Teneur selon L du 30 septembre 1991 (RLN XVI 180), avec effet au 1 janvier 1992
-17)
-Teneur selon L du 24 mars 1998 (FO 1998 N° 26)
-16)
+Teneur selon L du 30 septembre 1991 (RLN XVI 180), avec effet au 1er janvier 1992
 
 7
 
 601
-poursuite avant qu'un crédit d'engagement initial ou complémentaire ne soit
-ouvert.
+néanmoins, moyennant l'autorisation préalable de la commission des finances
+du Grand Conseil, autoriser sa mise en chantier ou sa poursuite avant qu'un
+crédit d'engagement initial ou complémentaire ne soit ouvert.
 2
 
 Le Conseil d'Etat soumet le crédit urgent à la ratification du Grand Conseil au
@@ -683,11 +666,11 @@ sécurité et des
 finances
 a) organiser la comptabilité et la conservation des documents comptables;
 
-b) élaborer des directives pour administrer les finances de l'Etat et conseiller
-les autres départements de l'administration cantonale dans les questions
-financières;
-18)
+17)
 
+Teneur selon L du 24 mars 1998 (FO 1998 N° 26) et L du 30 octobre 2012 (RSN 151.10;
+FO 2012 N° 45) avec effet au 28 mai 2013
+18)
 Teneur selon L du 30 septembre 1991 (RLN XVI 180) avec effet au 1er janvier 1992 et L du
 o
 er
@@ -698,6 +681,9 @@ Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 8
 
 601
+b) élaborer des directives pour administrer les finances de l'Etat et conseiller
+les autres départements de l'administration cantonale dans les questions
+financières;
 c) préparer à l'intention du Conseil d'Etat les projets de plan financier, de
 budget, de crédits, de compte administratif et de bilan;
 d) examiner à l'intention du Conseil d'Etat les projets qui ont une incidence
@@ -717,12 +703,7 @@ les recouvrer autrement;
 k) élaborer la statistique financière.
 Départements
 
-20)
-
-1
-
-Art. 47
-Les départements de l'administration cantonale ont les attributions
+Art. 4720) 1Les départements de l'administration cantonale ont les attributions
 suivantes:
 a) évaluer avec soin les demandes de crédit qu'ils préparent;
 b) employer de manière efficace et économe les crédits qui leur sont ouverts
@@ -742,140 +723,86 @@ dans les limites des crédits qui leur sont ouverts.
 
 TITRE VII
 Organe administratif de contrôle
-Inspection des
-finances
-
-Art. 4821)
-
-Critères de
-contrôle
-
-Art. 4922)
+Art. 48 à 57
 
 20)
+21)
+
+21)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-22)
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-21)
+Abrogés par L du 3 octobre 2006 (RSN 601.3; FO 2006 N° 79)
 
 9
 
 601
-Appel à des
-experts
-
-Art. 50
-
-23)
-
-Champ d'activité
-
-Art. 51
-
-24)
-
-Attributions
-
-Art. 5225)
-
-Pouvoir
-d'investigation et
-obligation de
-renseigner
-
-Art. 5326)
-
-Rapports de
-contrôle
-
-Art. 54
-
-27)
-
-Découverte
-d'irrégularités
-
-Art. 55
-
-28)
-
-Commission
-financière du
-Grand Conseil
-Rapport annuel
-
-Art. 56
-
-29)
-
-Art. 5730)
 
 TITRE VIII
 Dispositions transitoires et finales
 Dispositions modifiées
 Art. 58
 a) Loi sur l'organisation du Conseil d'Etat:
-L'article 44 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924 31), est
+22)
+
+L'article 44 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924 , est
 abrogé et remplacé par la disposition suivante:
-Art. 4432)
+Art. 4423)
 Art. 59
 b) Loi portant création d'un fonds de réserve destiné à parer aux fluctuations
 de diverses recettes fiscales:
 L'article 3 de la loi portant création d'un fonds de réserve destiné à parer aux
-33)
-fluctuations de diverses recettes fiscales, du 11 décembre 1962 , révisé
+fluctuations de diverses recettes fiscales, du 11 décembre 1962 24), révisé
 notamment le 19 novembre 1975, est abrogé et remplacé par la disposition
 suivante:
-23)
+Art. 3
 
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 25)
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-26)
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-27)
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-28)
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-29)
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-30)
-Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-31)
-RSN 152.100; actuellement L du 22 mars 1983
-32)
-Texte inséré dans ladite L
-33)
-RSN 603
-24)
 
-10
-
-601
-Art. 334)
 Art. 60
 c) Décret concernant l'amortissement des différents postes de l'actif des
 bilans de l'Etat et des communes:
 Les articles 1, 2, 3, 5 et 6 du décret concernant l'amortissement des différents
-postes de l'actif des bilans de l'Etat et des communes, du 23 mars 1971 35),
+26)
+postes de l'actif des bilans de l'Etat et des communes, du 23 mars 1971 ,
 sont abrogés et remplacés par les dispositions suivantes:
-Article premier36)
-Art. 237)
-Art. 3a38)
-Art. 539)
-40)
-Art. 6
+Article premier27)
+Art. 228)
+Art. 3a29)
+Art. 530)
+Art. 631)
 Dispositions
 abrogées
 
 Art. 61 Sont abrogés:
-a) les articles 61 à 73 et 77 de la loi sur l'organisation du Conseil d'Etat, du 23
-juin 192441);
-b) toutes autres dispositions contraires.
 
+22)
+
+RSN 152.100; actuellement L du 22 mars 1983
+Texte inséré dans ladite L
+24)
+RSN 603
+25)
+Texte inséré dans ladite L
+26)
+RSN 601.10
+27)
+Texte inséré dans ledit D
+28)
+Texte inséré dans ledit D
+29)
+Texte inséré dans ledit D
+30)
+Texte inséré dans ledit D
+31)
+Texte inséré dans ledit D
+23)
+
+10
+
+601
+a) les articles 61 à 73 et 77 de la loi sur l'organisation du Conseil d'Etat, du 23
+juin 192432);
+b) toutes autres dispositions contraires.
 Promulgation et
 exécution
 
@@ -886,7 +813,7 @@ et fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 décembre 1980, avec effet
 immédiat.
 
-Disposition transitoire à la modification du 22 février 2005 42)
+Disposition transitoire à la modification du 22 février 2005 33)
 1
 
 Les valeurs-limites pour le frein à l'endettement sont fixées, pour les budgets
@@ -899,25 +826,11 @@ L'article 24a, alinéa 2, est applicable pour la première fois lors de
 l'élaboration du budget qui prend comme référence les comptes des deux
 exercices budgétaires qui suivent la période transitoire selon l'alinéa 1.
 
-34)
+32)
+33)
 
-Texte inséré dans ladite L
-RSN 601.10
-36)
-Texte inséré dans ledit D
-37)
-Texte inséré dans ledit D
-38)
-Texte inséré dans ledit D
-39)
-Texte inséré dans ledit D
-40)
-Texte inséré dans ledit D
-41)
 RLN I 453
-42)
 Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 1 er juillet 2005
-35)
 
 11
 
