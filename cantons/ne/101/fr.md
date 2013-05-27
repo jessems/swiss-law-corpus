@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/53057/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/53059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9978"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Constitution
 de la République et Canton de Neuchâtel (Cst. NE)
 
 Etat au
-1er septembre 2012
+28 mai 2013
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine, de la
@@ -76,7 +76,9 @@ a) la protection de la liberté des personnes;
 b) le maintien de la sécurité et de l’ordre publics;
 c) l’instruction et la formation, scolaire et professionnelle, ainsi que la
 formation des adultes;
-FO 2000 No 67
+o
+
+FO 2000 N 67
 
 1
 
@@ -525,7 +527,8 @@ b) les Suissesses et les Suisses de l’étranger qui sont inscrits dans le regi
 6
 
 Introduit par D accepté en votation populaire le 27 novembre 2011, promulgué le 18 janvier
-2012 (FO 2011 N° 27) avec effet rétroactif au 1er janvier 2012
+er
+2012 (FO 2011 N° 27) avec effet rétroactif au 1 janvier 2012
 
 101
 c) les étrangères et les étrangers ainsi que les apatrides qui sont au bénéfice
@@ -778,10 +781,10 @@ Art. 53 Le Grand Conseil est élu pour quatre ans et renouvelé intégralement.
 Ses membres sont rééligibles. La législature prend fin quand le Grand Conseil
 nouvellement élu est constitué.
 
-Indépendance des Art. 54
+Indépendance des
 membres
 
-Les membres du Grand Conseil délibèrent et votent sans instructions.
+Art. 54 Les membres du Grand Conseil délibèrent et votent sans instructions.
 
 B. Compétences
 Législation
@@ -830,17 +833,15 @@ Planification
 Art. 58 Le Grand Conseil exerce les compétences de planification que la loi
 lui attribue.
 
-Haute surveillance Art. 596)
+Haute surveillance
 
-1
-
-Le Grand Conseil exerce la haute surveillance sur l’activité du
+Art. 596) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
 Conseil d’Etat et de l’administration.
 2
 
 Il exerce également la haute surveillance sur la gestion des autorités
 judiciaires.
-Elections
+
 5)
 
 6)
@@ -857,8 +858,11 @@ Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 
 (FO 2007 N° 86)
 
 101
+Elections
+
 Art. 60 Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les
 exceptions prévues par la loi.
+
 Autres
 compétences
 
@@ -896,7 +900,7 @@ Le Grand Conseil se réunit également à la demande de trente-cinq de ses
 membres ou à l’invitation du Conseil d’Etat.
 Organes
 
-Art. 63 1Le Grand Conseil élit chaque année sa présidente ou son président
+Art. 637) 1Le Grand Conseil élit chaque année sa présidente ou son président
 et forme un bureau.
 2
 
@@ -904,9 +908,9 @@ Les membres du Grand Conseil peuvent se constituer en groupes politiques.
 
 3
 
-Le Grand Conseil crée, parmi ses membres et à proportion de l'effectif des
-groupes, des commissions, qui ont en particulier pour tâche de préparer ses
-délibérations.
+Le Grand Conseil constitue parmi ses membres des commissions qui ont en
+particulier pour tâche de préparer ses délibérations; la loi en règle le cadre
+institutionnel.
 Initiative
 
 Art. 64 1L’initiative appartient à chaque membre du Grand Conseil, ainsi
@@ -924,6 +928,11 @@ délibérations
 
 Art. 65 Les délibérations du Grand Conseil sont publiques. La loi règle les
 exceptions.
+
+7)
+
+Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
+2013 N° 13)
 
 11
 
@@ -1098,12 +1107,13 @@ d'un plan financier.
 
 Le Grand Conseil prend connaissance du programme et du plan. Il en fait
 l’objet d’un débat.
-Motion et
-recommandation
 
 13
 
 101
+Motion et
+recommandation
+
 Art. 81 1Par la motion, le Grand Conseil peut enjoindre au Conseil d’Etat de
 lui adresser un rapport ou un projet.
 2
@@ -1116,11 +1126,15 @@ Participation du
 Conseil d’Etat aux
 séances du Grand
 Conseil et de ses
-commissions
+organes
 
-Art. 82 Les membres du Conseil d’Etat peuvent participer aux séances du
-Grand Conseil et à celles de ses commissions, y prendre la parole et y faire
-des propositions.
+Art. 828) 1Les membres du Conseil d'Etat peuvent participer aux séances du
+Grand Conseil, y prendre la parole et y faire des propositions dans la mesure
+prévue par la loi.
+2
+
+La participation des membres du Conseil d'Etat aux séances des organes du
+Grand Conseil ainsi que son étendue sont régies par la loi.
 CHAPITRE 5
 
 Les autorités judiciaires
@@ -1128,7 +1142,7 @@ Organisation
 judiciaire et
 tribunaux
 
-Art. 837)
+Art. 839)
 
 1
 
@@ -1188,11 +1202,14 @@ territoire
 
 Art. 88 La loi fixe le nombre des districts et les énumère. Elle en définit le
 territoire en désignant les communes qui les composent.
+8)
 
-7)
+9)
 
 14
 
+Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
+2013 N° 13)
 Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
 (FO 2007 N° 86)
 
@@ -1439,11 +1456,11 @@ Abrogations
 
 Art. 105 Sont abrogés:
 a) la Constitution de la République et Canton de Neuchâtel, du 21 novembre
-18588);
-b) le décret concernant les couleurs cantonales, du 11 avril 1848 9);
+185810);
+b) le décret concernant les couleurs cantonales, du 11 avril 184811);
 c) le décret constitutionnel concernant l'application de la loi fédérale sur
 l'utilisation pacifique de l'énergie atomique et la protection contre les
-radiations, du 29 janvier 197910).
+radiations, du 29 janvier 197912).
 
 Adaptations
 formelles
@@ -1459,6 +1476,17 @@ constitutionnelles proposées après cette date.
 
 Le décret y relatif n'est pas soumis au référendum.
 
+10)
+
+RLN I 6
+RLN I 28
+12)
+RLN VII 224
+11)
+
+17
+
+101
 Entrée en vigueur
 
 Art. 107
@@ -1467,17 +1495,6 @@ Art. 107
 
 La présente Constitution est soumise au vote du peuple.
 
-8)
-
-RLN I 6
-RLN I 28
-10)
-RLN VII 224
-9)
-
-17
-
-101
 2
 
 Le Grand Conseil fixe la date de son entrée en vigueur.
@@ -1488,17 +1505,18 @@ Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en
 vigueur est fixée au 1er janvier 2002.
 
-Disposition transitoire à la modification du 26 janvier 201011)
+Disposition transitoire à la modification du 26 janvier 201013)
 L'élection de la députation du canton au Conseil des Etats suisse selon le
 système de la représentation proportionnelle a lieu en même temps que la
 prochaine élection au Conseil national suisse.
 
-11)
+13)
 
 18
 
 Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril
-2011 (FO 2010 N° 5) avec effet au 1er mai 2011
+er
+2011 (FO 2010 N° 5) avec effet au 1 mai 2011
 
 101
 TABLE DES MATIERES
@@ -1542,7 +1560,7 @@ de la correspondance et des télécommunications .......................
 11
 Droit au mariage, autres formes de vie en commun ...................
 12
-Droit à des conditions minimales d'existence ..............................
+Droit à des conditions minimales d'existence .............................
 13
 Droits de l'enfant ........................................................................
 14
@@ -1592,7 +1610,7 @@ Buts et mandats sociaux
 Formation, travail, logement, protection sociale,
 famille .........................................................................................
 34
-Salaire minimum..........................................................................
+Salaire minimum .........................................................................
 34a
 Réalisation de l'égalité entre les femmes et les hommes ............
 35
@@ -1649,7 +1667,7 @@ Le Grand Conseil
 A. Composition
 Nombre de membres et mode d’élection ....................................
 52
-Durée de la législature ................................................................
+Durée de la législature ...............................................................
 53
 Indépendance des membres ......................................................
 54
@@ -1728,13 +1746,13 @@ Programme de législature et plan financier .................................
 Motion et recommandation .........................................................
 81
 Participation du Conseil d’Etat aux séances du Grand
-Conseil et de ses commissions ..................................................
+Conseil et de ses organes ..........................................................
 82
 
 CHAPITRE 5
 
 Les autorités judiciaires
-Organisation judiciaire et tribunaux .............................................
+Organisation judiciaire et tribunaux ............................................
 83
 Magistrats de l’ordre judiciaire ....................................................
 84
@@ -1750,7 +1768,7 @@ Districts et communes
 CHAPITRE 1
 
 Districts
-Fonctions ....................................................................................
+Fonctions ...................................................................................
 87
 Nombre et territoire ....................................................................
 88
