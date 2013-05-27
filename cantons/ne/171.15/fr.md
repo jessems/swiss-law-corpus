@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.15"
 title: "Règlement sur les finances et la comptabilité des communes"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/56733/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/56736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10746"
 format: "pdf"
 ---
@@ -18,15 +18,14 @@ Règlement
 sur les finances et la comptabilité des communes (RFC)
 
 Etat au
-er
-1 janvier 2012
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les communes, du 21 décembre 1964 1) (Lcom), et notamment les
+vu la loi sur les communes, du 21 décembre 19641) (Lcom), et notamment les
 articles 57 à 60;
 vu le décret concernant l'amortissement des différents postes de l'actif des
-bilans de l'Etat et des communes, du 23 mars 1971 2), et notamment l'article 3;
-vu la loi sur les finances, du 21 octobre 1980 3), et notamment l'article 2;
+bilans de l'Etat et des communes, du 23 mars 19712), et notamment l'article 3;
+vu la loi sur les finances, du 21 octobre 19803), et notamment l'article 2;
 sur la proposition du conseiller d'Etat, chef du département de l'Intérieur,
 arrête:
 
@@ -37,17 +36,19 @@ d'application et
 département
 responsable
 
+Article premier4) 1Le présent règlement est applicable aux communes ainsi
+qu'aux syndicats intercommunaux.
+
 Principes de la
 gestion financière
 
-Article premier 4) 1Le présent règlement est applicable aux communes ainsi
-qu'aux syndicats intercommunaux.
+Art. 2 Les finances des communes sont gérées conformément aux principes:
+
 2
 
 Le département chargé de veiller à la gestion financière des communes est le
-Département de la justice, de la sécurité et des finances (ci-après: le
-département).
-Art. 2 Les finances des communes sont gérées conformément aux principes:
+Département de la santé et des affaires sociales (ci-après: le département).
+
 a) de la légalité;
 b) de l'équilibre budgétaire;
 c) de l'emploi économe des moyens;
@@ -55,7 +56,6 @@ d) de l'emploi judicieux des moyens;
 e) du paiement par l'utilisateur;
 f) de la rémunération des avantages économiques;
 g) de la non-affectation des impôts communaux ordinaires.
-
 Légalité
 
 Art. 3 Les dépenses et les recettes nécessitent une base juridique soit dans
@@ -81,7 +81,8 @@ RSN 601.10
 RSN 601
 4)
 o
-Teneur selon A du 4 septembre 1996 (FO 1996 N 66) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 4 septembre 1996 (FO 1996 N 66), A du 24 mai 2006 (FO 2006 N° 39) et
+A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
 
 1
 
@@ -241,13 +242,11 @@ Un excédent de charges ne peut être budgétisé que s'il est couvert par la
 fortune nette.
 Refus du budget
 
-Art. 27 5) 1Un budget de fonctionnement présentant un déficit supérieur à la
+Art. 275) 1Un budget de fonctionnement présentant un déficit supérieur à la
 limite fixée à l'article 26 ci-devant, peut être refusé par le département.
 5)
 
-o
-
-Teneur selon A du 4 septembre 1996 (FO 1996 N 66)
+Teneur selon A du 4 septembre 1996 (FO 1996 No 66)
 
 3
 
@@ -258,7 +257,7 @@ Le cas échéant, ce dernier accorde un délai à la commune pour prendre les
 mesures nécessaires sur le plan des charges ou des revenus.
 Fiscalité imposée
 
-Art. 28 6) 1Passé le délai précité ou en cas de mesures insuffisantes, le
+Art. 286) 1Passé le délai précité ou en cas de mesures insuffisantes, le
 Conseil d'Etat intervient sur le plan de la fiscalité.
 2
 
@@ -270,7 +269,7 @@ département.
 2.4.1. Plan comptable
 Principe
 
-Art. 29 7) 1Les communes appliquent le plan comptable dit Modèle de compte
+Art. 297) 1Les communes appliquent le plan comptable dit Modèle de compte
 harmonisé (MCH), avec ses adaptations ultérieures, apportées par le service
 des communes.
 2
@@ -328,8 +327,7 @@ b) prêts et participations permanentes;
 er
 
 Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
-er
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 er janvier 2001
 
 171.15
 c) subventions aux investissements;
@@ -342,7 +340,7 @@ Avances aux
 financements
 spéciaux
 
-Art. 35 8) 1Les avances aux financements spéciaux ne sont autorisées qu'à
+Art. 358) 1Les avances aux financements spéciaux ne sont autorisées qu'à
 titre exceptionnel – et seulement pour des tâches dont l'auto financement est
 juridiquement obligatoire – si les revenus affectés ne couvrent provisoirement
 pas les charges.
@@ -355,11 +353,11 @@ causales (téléréseaux, ports, épuration des eaux, récolte et incinération 
 déchets urbains, etc.).
 Découvert
 
-Art. 36 9) Le découvert est l'excédent des engagements sur les actifs.
+Art. 369) Le découvert est l'excédent des engagements sur les actifs.
 
 Passif
 
-Art. 37 10) Le passif comprend:
+Art. 3710) Le passif comprend:
 a) les engagements (fonds de tiers);
 b) les engagements envers les financements spéciaux;
 c) la fortune nette.
@@ -379,7 +377,7 @@ envers les
 financements
 spéciaux
 
-Art. 39 11) 1Les excédents de revenus réalisés par une tâche faisant l'objet
+Art. 3911) 1Les excédents de revenus réalisés par une tâche faisant l'objet
 d'un financement spécial sont portés au crédit de l'engagement envers le
 financement spécial concerné.
 2
@@ -389,7 +387,7 @@ taxes causales (téléréseaux, ports, épuration des eaux, récolte des déchet
 urbains, etc.).
 Fortune nette
 
-Art. 40 12) La fortune nette est l'excédent des actifs sur les engagements.
+Art. 4012) La fortune nette est l'excédent des actifs sur les engagements.
 
 Engagements
 conditionnels
@@ -402,8 +400,7 @@ mentionnées en annexe du bilan.
 er
 
 Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
-o
-Teneur selon A du 31 janvier 1994 (FO 1994 N 10)
+Teneur selon A du 31 janvier 1994 (FO 1994 No 10)
 10)
 o
 Teneur selon A du 31 janvier 1994 (FO 1994 N 10)
@@ -457,7 +454,6 @@ recettes et contributions sans affectation, les dédommagements de
 collectivités publiques, les subventions acquises, les subventions à
 redistribuer, les prélèvements sur les financements spéciaux et les imputations
 internes.
-
 4
 
 Le solde du compte de fonctionnement modifie exclusivement la fortune nette
@@ -597,7 +593,7 @@ Neutralisation du
 gain comptable en
 cas de pseudoprivatisation
 
-Art. 54a 13) 1Le gain comptable éventuel, réalisé en cas de pseudoprivatisation d'une tâche communale, doit être neutralisé dans la comptabilité
+Art. 54a13) 1Le gain comptable éventuel, réalisé en cas de pseudoprivatisation d'une tâche communale, doit être neutralisé dans la comptabilité
 par un engagement envers un financement spécial (réserve affectée) de même
 montant.
 2
@@ -673,15 +669,13 @@ de 1971.
 
 8
 
-o
-
-Introduit par A du 22 juin 2005 (FO 2005 N 48)
+Introduit par A du 22 juin 2005 (FO 2005 No 48)
 
 171.15
 Amortissements
 supplémentaires
 
-Art. 61 14) 1Les amortissements supplémentaires du patrimoine administratif
+Art. 6114) 1Les amortissements supplémentaires du patrimoine administratif
 sont autorisés; ils doivent apparaître clairement dans les comptes (compte par
 nature 332).
 2
@@ -693,7 +687,6 @@ compte de fonctionnement.
 Les amortissements du patrimoine financier (compte par nature 330), de
 même que l'amortissement du découvert (compte par nature 333) ne sont
 jamais considérés comme amortissements supplémentaires.
-
 Suspension
 d'amortissements
 
@@ -703,7 +696,7 @@ interdite.
 Services
 industriels
 
-Art. 63 15) Les infrastructures des services industriels telles que les réseaux
+Art. 6315) Les infrastructures des services industriels telles que les réseaux
 d'eau, d'électricité, de gaz ou de chauffage à distance sont amorties
 conformément aux taux figurant en annexe au présent règlement.
 
@@ -723,7 +716,7 @@ Le taux d'amortissement est de 20% au minimum.
 Imputations
 internes
 
-Art. 65 16) 1Les imputations internes sont des facturations de prestations
+Art. 6516) 1Les imputations internes sont des facturations de prestations
 effectuées entre divisions administratives ou des répartitions de charges
 globales dans les fonctions concernées.
 2
@@ -808,7 +801,7 @@ investissements et de la clôture du compte administratif, sont obligatoires.
 
 Classification
 
-Art. 69 17)
+Art. 6917)
 
 1
 
@@ -852,14 +845,12 @@ commune.
 
 10
 
-er
-
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1er janvier 2001
 
 171.15
 Placements
 
-Art. 73 18) 1Les Conseils communaux ne peuvent effectuer que les placements
+Art. 7318) 1Les Conseils communaux ne peuvent effectuer que les placements
 définis à l'article 46 Lcom.
 2
 
@@ -875,7 +866,7 @@ Participations et
 garanties
 financières
 
-Art. 74 19) Les Conseils communaux peuvent décider, sous réserve de
+Art. 7419) Les Conseils communaux peuvent décider, sous réserve de
 l'autorisation du Conseil d'Etat, prévue aux articles 50 et 51 Lcom, des
 participations et des garanties financières lorsqu'elles n'excèdent pas leurs
 compétences financières.
@@ -961,8 +952,7 @@ les
 taux
 
 Teneur selon A du 14 février 2001 (FO 2001 N° 14)
-o
-Teneur selon A du 4 septembre 1996 (FO 1996 N 66)
+Teneur selon A du 4 septembre 1996 (FO 1996 No 66)
 
 11
 
@@ -970,7 +960,7 @@ Teneur selon A du 4 septembre 1996 (FO 1996 N 66)
 Clause d'urgence
 
 Art. 81 1La clause d'urgence doit être votée conformément à l'article 128,
-alinéa 2, lettre b, de la loi sur les droits politiques, du 17 octobre 1984 20).
+alinéa 2, lettre b, de la loi sur les droits politiques, du 17 octobre 198420).
 2
 
 Elle ne peut se justifier que par des motifs importants et notamment une
@@ -983,10 +973,11 @@ Art. 82 Le crédit budgétaire est une autorisation annuelle de dépense, d'un
 montant déterminé dans le compte de fonctionnement, qui doit reposer sur une
 loi ou une disposition réglementaire.
 
-Dépassement d'un Art. 83 Les dépassements relativement
-crédit budgétaire doivent être justifiés dans les comptes.
+Dépassement d'un Art. 83
+crédit budgétaire
 
-importants de crédits budgétaires
+Les dépassements relativement importants de crédits budgétaires
+doivent être justifiés dans les comptes.
 
 CHAPITRE 4
 Dispositions finales
@@ -994,10 +985,10 @@ Abrogation
 
 Art. 84 Les dispositions suivantes sont abrogées:
 1. l'arrêté concernant l'amortissement des installations des services industriels
-des communes, du 12 novembre 1971 21);
+des communes, du 12 novembre 197121);
 2. l'arrêté concernant la tenue des comptes des téléréseaux construits et
-exploités par les communes, du 14 mars 1983 22);
-3. l'arrêté concernant le plan comptable des communes, du 4 avril 1990 23).
+exploités par les communes, du 14 mars 198322);
+3. l'arrêté concernant le plan comptable des communes, du 4 avril 199023).
 
 Entrée en vigueur
 
@@ -1012,7 +1003,7 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition temporaire relative à l'article 60, alinéa 2 24)
+Disposition temporaire relative à l'article 60, alinéa 224)
 Jusqu'au 31 décembre 2015, les immeubles bâtis du patrimoine financier ne
 doivent plus être amortis, sauf lorsqu'il existe des indices probants que leur
 valeur vénale est inférieure à leur valeur résiduelle au bilan.
@@ -1023,10 +1014,10 @@ Disposition transitoire à la modification du 13 juin 2012 (art. 63)25)
 La valeur résiduelle au bilan des installations dans les secteurs de l'eau, du
 gaz, de l'électricité et du chauffage à distance qui ont fait l'objet de crédits
 adoptés par les communes depuis le 1er janvier 2007 doit être amortie selon
-les nouveaux taux d'amortissement applicables dès le 1er janvier 2012.
+les nouveaux taux d'amortissement applicables dès le 1 er janvier 2012.
 2
 
-Les taux d’amortissement des crédits adoptés par les communes avant le 1er
+Les taux d’amortissement des crédits adoptés par les communes avant le 1 er
 janvier 2007 dans les secteurs de l'eau, du gaz, de l'électricité et du chauffage
 à distance demeurent inchangés.
 20)
@@ -1062,7 +1053,7 @@ Emploi économe des moyens .....................................................
 Emploi judicieux des moyens ...........................................................
 Paiement par l'utilisateur ..................................................................
 Rémunération des avantages économiques ....................................
-Non-affectation des impôts principaux .............................................
+Non-affectation des impôts principaux ..............................................
 Comptabilité .....................................................................................
 Types de crédits ...............................................................................
 
@@ -1148,7 +1139,7 @@ Découvert .....................................................................
 Passif ...............................................................................................
 Engagements ...................................................................................
 Engagements envers les financements spéciaux .............................
-Fortune nette ...................................................................................
+Fortune nette ....................................................................................
 Engagements conditionnels .............................................................
 
 34
