@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.101"
 title: "Règlement d'exécution de la loi sur les établissements publics"
 lang: "fr"
-version: "2011-12-01"
-source: "https://www.lexfind.ch/tolv/62252/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/62254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11764"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi sur les établissements publics (RLEP)
 
 Etat au
-er
-1 décembre 2011
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les établissements publics (LEP), du 1er février 19931);
@@ -31,10 +30,9 @@ CHAPITRE PREMIER
 Autorités d'exécution et de surveillance
 Département
 
-Article premier2) Le Département de l'économie (désigné ci-après: le
-département) est chargé de l'application de la loi sur les établissements publics
-(LEP), du 1er février 1993, et du présent règlement; il peut notamment établir
-des directives.
+Article premier2) Le Département de la gestion du territoire (désigné ciaprès: le département) est chargé de l'application de la loi sur les
+établissements publics (LEP), du 1 er février 1993, et du présent règlement; il
+peut notamment établir des directives.
 
 Service
 1. Compétences
@@ -60,17 +58,12 @@ a) les agents des polices cantonale et locales;
 b) les personnes chargées de la police sanitaire et du contrôle des denrées
 alimentaires.
 
-CHAPITRE 2
-Dispositions générales
-Établissement de
-peu d'importance
-o
-
-FO 1993 N 50
+FO 1993 No 50
 1)
 RSN 933.10
 2)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14), A du 24 mai 2006 (FO 2006 N° 39) et A
+provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
 3)
 Teneur selon A du 17 février 1999 (FO 1999 N° 14)
 4)
@@ -79,6 +72,11 @@ Abrogé par A du 21 février 1996 (FO 1996 N° 16)
 1
 
 933.101
+CHAPITRE 2
+Dispositions générales
+Établissement de
+peu d'importance
+
 Art. 6 1Est considéré comme établissement de peu d'importance, au sens de
 l'article 7 LEP, celui qui dispose de moins de 10 places assises ou debout et
 auquel une patente D (bar) ne conférant pas le droit de débiter des boissons
@@ -94,14 +92,14 @@ l'établissement public, dans lequel il a travaillé au moins pendant 2 ans
 consécutifs au cours des trois dernières années précédant le décès du titulaire
 de la patente, est tenu de suivre une formation partielle, au sens de l'article 4,
 lettre b, chiffre 1, du règlement concernant l'obtention du certificat neuchâtelois
-de cafetier, restaurateur et hôtelier, du 25 octobre 19956).
+de cafetier, restaurateur et hôtelier, du 25 octobre 1995 6).
 2
 
 Toutefois, si cette personne désire, par la suite, reprendre un établissement
 public d'une catégorie supérieure, selon la liste figurant à l'article 13, alinéa 1,
 LEP, elle devra suivre, au préalable, une formation complète, au sens de
 l'article 4, alinéa 1, lettre a, du règlement concernant l'obtention du certificat
-neuchâtelois de cafetier, restaurateur et hôtelier, du 25 octobre 19957).
+neuchâtelois de cafetier, restaurateur et hôtelier, du 25 octobre 1995 7).
 Exemption
 
 Art. 7 Les établissements destinés uniquement à offrir un logement au
@@ -140,6 +138,24 @@ conditions à l'octroi de la patente sont remplies.
 
 Il peut exiger du requérant la production de pièces ou documents
 supplémentaires, ainsi que tous renseignements complémentaires.
+
+5)
+
+Introduit par A du 17 février 1999 (FO 1999 N° 14)
+RSN 933.102
+7)
+RSN 933.102
+8)
+Teneur selon A du 18 août 1993 (FO 1993 N° 65)
+9)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+10)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+6)
+
+2
+
+933.101
 Redevance
 annuelle
 1. Paiement
@@ -154,25 +170,6 @@ Le service fixe la redevance annuelle.
 
 Le montant de la redevance est payable d'avance, en deux tranches:
 
-5)
-
-Introduit par A du 17 février 1999 (FO 1999 N° 14)
-RSN 933.102
-7)
-RSN 933.102
-8)
-Teneur selon A du 18 août 1993 (FO 1993 N° 65)
-9)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-10)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-11)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-6)
-
-2
-
-933.101
 a) la première jusqu'au 31 août de chaque année;
 b) la seconde jusqu'au 28 février de chaque année.
 3
@@ -243,19 +240,20 @@ retrait de la patente.
 
 Un émolument de 200 francs est perçu en cas d'autorisation provisoire
 d'exploiter un établissement public délivrée à une personne qui n'a pas les
-connaissances professionnelles requises, sans préjudice de la perception des
-émoluments prévus au premier alinéa du présent article.
-
-12)
-13)
+11)
 
 Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+13)
 Teneur selon A du 21 mars 1994 (FO 1994 N° 23) et A du 17 février 1999
 (FO 1999 N° 14)
+12)
 
 3
 
 933.101
+connaissances professionnelles requises, sans préjudice de la perception des
+émoluments prévus au premier alinéa du présent article.
 6
 
 Les émoluments prévus au présent article constituent des maxima dont le
@@ -318,11 +316,6 @@ Contrôle des
 Art. 19 1Le contrôle des heures d'ouverture et de fermeture journalières des
 heures d'ouverture établissements publics est assuré par la police locale.
 et de fermeture
-2
-
-A la demande du Conseil communal, le département peut charger de cette
-tâche la police cantonale, moyennant paiement à l'Etat d'une redevance égale
-à la valeur du service rendu à la commune.
 
 14)
 15)
@@ -333,6 +326,11 @@ Teneur selon A du 17 février 1999 (FO 1999 N° 14)
 Teneur selon A du 17 février 1999 (FO 1999 N° 14)
 
 933.101
+2
+
+A la demande du Conseil communal, le département peut charger de cette
+tâche la police cantonale, moyennant paiement à l'Etat d'une redevance égale
+à la valeur du service rendu à la commune.
 Communication
 des interdictions
 
@@ -345,9 +343,11 @@ alcooliques.
 La police cantonale tient à jour la liste des interdictions et la communique à
 ses agents, aux corps de police communaux ou aux agents de la police locale,
 ainsi qu'aux titulaires de patente intéressés.
-Jeux et spectacles
+Jeux et spectacles Art. 21
 
-Art. 21 1L'organisation de jeux et de spectacles dans l'établissement ou à
+1
+
+L'organisation de jeux et de spectacles dans l'établissement ou à
 proximité immédiate par le titulaire de la patente ou par une personne ou une
 société autorisée par ce dernier, n'est pas soumise à autorisation.
 2
@@ -364,13 +364,10 @@ la protection contre les nuisances sonores et rayons laser, lors de
 manifestations, du 12 mars 199717), sont applicables.
 Art. 23 à 2918)
 
-Contrôle des hôtes Art. 30
+Contrôle des hôtes Art. 30 1Le titulaire d'une patente A (hôtel), B (hébergement), J (camping) est
 1. Principe
-
-1
-
-Le titulaire d'une patente A (hôtel), B (hébergement), J (camping) est
 tenu, à l'arrivée de toute personne qui a l'intention de passer la nuit dans son
+
 établissement, de lui présenter un bulletin d'arrivée établi selon le modèle
 arrêté par le département, et de l'inviter à le remplir d'une manière exacte,
 complète et lisible, ainsi qu'à le signer personnellement.
@@ -397,9 +394,6 @@ Art. 31 Sont dispensés de l'obligation de remplir et de signer personnellement
 le bulletin d'arrivée:
 a) les membres de la famille (conjoint et enfants âgés de moins de 18 ans) qui
 accompagnent le voyageur;
-b) les membres d'un groupe de voyageurs comptant plus de huit personnes ou
-d'une classe d'élèves, à la condition que le chef de groupe ou le maître
-remplisse et signe personnellement, de manière consciencieuse et lisible,
 16)
 
 Teneur selon A du 12 mars 1997 (RSN 933.103)
@@ -411,6 +405,9 @@ Abrogés par A du 12 mars 1997 (RSN 933.103)
 5
 
 933.101
+b) les membres d'un groupe de voyageurs comptant plus de huit personnes ou
+d'une classe d'élèves, à la condition que le chef de groupe ou le maître
+remplisse et signe personnellement, de manière consciencieuse et lisible,
 un bulletin d'arrivée, et qu'il remette au titulaire de la patente une liste
 indiquant les noms, prénoms et dates de naissance de chacune des
 personnes qui l'accompagnent ou le nombre d'élèves, ainsi que l'identité de
@@ -478,13 +475,8 @@ agricole sur lequel se trouve l'établissement public.
 2. Patente
 
 Art. 35b20) L'exploitant d'une métairie doit être titulaire d'une patente C de
-café-restaurant, limitée à une période de six mois par année, du 1er mai au 31
+café-restaurant, limitée à une période de six mois par année, du 1 er mai au 31
 octobre.
-
-3. Exigences
-
-Art. 35c21) Le titulaire de la patente doit avoir suivi une formation complète,
-au sens de l'article 4, alinéa 1, lettre a, du règlement concernant l'obtention du
 19)
 20)
 
@@ -494,9 +486,14 @@ Introduit par A du 17 février 1999 (FO 1999 N° 14)
 Introduit par A du 17 février 1999 (FO 1999 N° 14)
 
 933.101
+3. Exigences
+
+Art. 35c21) Le titulaire de la patente doit avoir suivi une formation complète,
+au sens de l'article 4, alinéa 1, lettre a, du règlement concernant l'obtention du
 certificat neuchâtelois de capacité de cafetier, restaurateur et hôtelier, du 25
 octobre 199522); il est toutefois dispensé des conditions d'admission prévues à
 l'article 7, alinéa 1, du règlement précité.
+
 4. Portée du
 certificat
 
@@ -546,12 +543,6 @@ concernant l'obtention du certificat neuchâtelois de cafetier, restaurateur et
 hôtelier, du 25 octobre 199527), il est toutefois dispensé des conditions
 d'admission prévues à l'article 7, alinéa 1, lettre b, du règlement précité.
 
-4. Portée du
-certificat
-
-Art. 36d28) 1Le certificat neuchâtelois de capacité obtenu dans ces conditions,
-ne donne droit qu'à une patente pour l'exploitation d'un tea-room.
-
 21)
 
 Introduit par A du 17 février 1999 (FO 1999 N° 14)
@@ -566,13 +557,16 @@ Introduit par A du 17 février 1999 (FO 1999 N° 14)
 Introduit par A du 17 février 1999 (FO 1999 N° 14)
 27)
 RSN 933.102
-28)
-Introduit par A du 17 février 1999 (FO 1999 N° 14)
 22)
 
 7
 
 933.101
+4. Portée du
+certificat
+
+Art. 36d28) 1Le certificat neuchâtelois de capacité obtenu dans ces conditions,
+ne donne droit qu'à une patente pour l'exploitation d'un tea-room.
 2
 
 Toutefois, son titulaire qui aura exploité un tea-room pendant au moins deux
@@ -630,23 +624,24 @@ mobilhomes ou autres engins semblables, occupés par des personnes autres
 que le propriétaire, l'usufruitier, le locataire ou le fermier du terrain.
 
 Patente
+28)
 
+Introduit par A du 17 février 1999 (FO 1999 N° 14)
+Teneur selon A du 21 mars 1994 (FO 1994 N° 23) et A du 17 février 1999
+(FO 1999 N° 14)
+30)
+FO 1993 N° 50
+29)
+
+8
+
+933.101
 Art. 42 1Nul ne peut exploiter un camping dans un but lucratif sans être en
 possession d'une patente J de camping.
 2
 
 Si un camping est exploité au profit d'une commune, d'une association
 régionale ou locale de développement touristique reconnue par le Conseil
-29)
-
-Teneur selon A du 21 mars 1994 (FO 1994 N° 23) et A du 17 février 1999
-(FO 1999 N° 14)
-30)
-FO 1993 N° 50
-
-8
-
-933.101
 d'Etat ou d'une autre institution d'utilité publique, la patente de camping est
 gratuite et aucun droit, ni émolument, n'est dû par son titulaire.
 3
@@ -715,12 +710,6 @@ Patente
 
 Art. 51 1Nul ne peut exploiter, dans un but lucratif, un salon de jeux sans être
 au bénéfice d'une patente K de salon de jeux.
-2
-
-Le titulaire de la patente de jeux ne peut débiter des mets et des boissons à
-consommer sur place sans être en possession de l'une des patentes prévues à
-cet effet par la LEP ou d'une autorisation pour distributeurs ou appareils
-automatiques, conformément à la législation sur la police du commerce.
 31)
 
 Teneur selon A du 17 février 1999 (FO 1999 N° 14)
@@ -728,6 +717,12 @@ Teneur selon A du 17 février 1999 (FO 1999 N° 14)
 9
 
 933.101
+2
+
+Le titulaire de la patente de jeux ne peut débiter des mets et des boissons à
+consommer sur place sans être en possession de l'une des patentes prévues à
+cet effet par la LEP ou d'une autorisation pour distributeurs ou appareils
+automatiques, conformément à la législation sur la police du commerce.
 Conditions
 
 Art. 52 La patente est refusée si les conditions prévues aux articles 33, 35,
@@ -796,10 +791,6 @@ délivrance de la patente.
 
 En cas de retrait ou d'annulation de la patente, le prix n'est restitué que si le
 titulaire s'est trouvé dans un cas de force majeure.
-Conditions
-
-Art. 5936) 1Le service peut subordonner l'utilisation de la patente à
-l'observation de certaines prescriptions de police.
 32)
 
 Teneur selon A du 18 août 1993 (FO 1993 N° 65)
@@ -808,13 +799,15 @@ Teneur selon A du 17 février 1999 (FO 1999 N° 14)
 Teneur selon A du 18 août 1993 (FO 1993 N° 65)
 35)
 Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-36)
-Teneur selon A du 17 février 1999 (FO 1999 N°14)
 33)
 
 10
 
 933.101
+Conditions
+
+Art. 5936) 1Le service peut subordonner l'utilisation de la patente à
+l'observation de certaines prescriptions de police.
 2
 
 Il peut notamment fixer, dans le cadre des mesures prises par la commune en
@@ -882,22 +875,23 @@ articles 33, 35, alinéas 1 et 2, et 37 LEP.
 
 En outre, elle peut être refusée si le requérant ne s'est pas conformé aux
 dispositions de la législation sur le droit d'auteur.
+36)
+
+Teneur selon A du 17 février 1999 (FO 1999 N°14)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+38)
+Teneur selon A du 17 août 1994 (FO 1994 N° 64) et A du 17 février 1999
+(FO 1999 N° 14)
+37)
+
+11
+
+933.101
 3
 
 Le nombre de patentes occasionnelles délivrées pour être utilisées dans un
 établissement public ou dans un autre lieu accessibles au public est de 20 au
 maximum par année.
-
-37)
-38)
-
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-Teneur selon A du 17 août 1994 (FO 1994 N° 64) et A du 17 février 1999
-(FO 1999 N° 14)
-
-11
-
-933.101
 3. Délivrance
 
 Art. 6639) La demande doit être présentée au service:
@@ -974,11 +968,6 @@ ne peuvent être modifiés sans le consentement de ce dernier.
 
 Il est interdit d'organiser une danse publique le Vendredi-Saint et le jour de
 Noël.
-Heures
-
-Art. 71 1Aucune danse publique ne peut être commencée avant 14 heures, ni
-se terminer après l'heure de fermeture de l'établissement public dans lequel
-elle a lieu, à défaut après l'heure de fermeture prévue pour les cafés-
 
 39)
 40)
@@ -987,11 +976,14 @@ elle a lieu, à défaut après l'heure de fermeture prévue pour les cafés-
 
 Teneur selon A du 17 février 1999 (FO 1999 N° 14)
 Teneur selon A du 17 février 1999 (FO 1999 N° 14) et A du 18 janvier 2012 (FO 2012 N° 3)
-er
-avec effet rétroactif au 1 décembre 2011
+avec effet rétroactif au 1er décembre 2011
 
 933.101
-restaurants exploités dans la commune, au bénéfice d'une patente pour la
+Heures
+
+Art. 71 1Aucune danse publique ne peut être commencée avant 14 heures, ni
+se terminer après l'heure de fermeture de l'établissement public dans lequel
+elle a lieu, à défaut après l'heure de fermeture prévue pour les cafésrestaurants exploités dans la commune, au bénéfice d'une patente pour la
 journée.
 2
 
@@ -1032,7 +1024,7 @@ CHAPITRE 10
 Dispositions transitoires et finales
 Droit acquis
 
-Art. 75 1Les personnes qui, le jour de l'entrée en vigueur de la loi, soit le 1er
+Art. 75 1Les personnes qui, le jour de l'entrée en vigueur de la loi, soit le 1 er
 juillet 1993, sont titulaires d'une patente pour l'exploitation d'un établissement
 public sans être en possession d'un certificat neuchâtelois de cafetier,
 restaurateur et hôtelier, bénéficient des droits acquis et pourront continuer,
@@ -1047,18 +1039,16 @@ exploitaient au 30 juin 1993, quelle que soit la catégorie de patente sollicit�
 Abrogation
 
 Art. 76 Sont abrogés:
-– le règlement d'exécution de la loi sur les établissements publics, les cercles,
-les débits de boissons alcooliques et autres établissements analogues, du
-28 décembre 196542),
 41)
-42)
 
 Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-RLN III 634
 
 13
 
 933.101
+– le règlement d'exécution de la loi sur les établissements publics, les cercles,
+les débits de boissons alcooliques et autres établissements analogues, du
+28 décembre 196542),
 – l'arrêté réglementant l'utilisation d'installations sonores et à faisceau laser
 dans les établissements publics, du 5 juin 199043).
 Entrée en vigueur
@@ -1075,10 +1065,12 @@ Le présent règlement entre en vigueur le 1er juillet 1993.
 ll fera l'objet d'une publication dans la Feuille officielle et sera inséré dans la
 législation neuchâteloise.
 
+42)
 43)
 
 14
 
+RLN III 634
 RLN XV 80
 
 933.101
@@ -1120,7 +1112,7 @@ Patente:
 2. Vérifications ...............................................................................
 11
 Redevance annuelle:
-1. Paiement ...................................................................................
+1. Paiement ....................................................................................
 12
 2. Répartition .................................................................................
 13
@@ -1131,7 +1123,7 @@ Cumul des patentes .............................................................
 Obligations du titulaire:
 1. Activité principale .......................................................................
 16
-2. Présence ...................................................................................
+2. Présence ....................................................................................
 17
 Autorisation de fermeture ...............................................................
 18
