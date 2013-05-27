@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.231.01"
 title: "Règlement d'organisation du Centre neuchâtelois d'intégration professionnelle (CNIP)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/57332/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/57333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10846"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation du Centre neuchâtelois d'intégration
 professionnelle (CNIP)
 
 Etat au
-1er janvier 2013
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Centre neuchâtelois d’intégration professionnelle (LCNIP), du
@@ -178,20 +178,22 @@ des renseignements sur la marche du CNIP et, avec l’autorisation du
 président, sur des affaires déterminées.
 Indemnités
 
-Art. 125) Pour leur activité, les membres du Conseil ont droit à une indemnité
-fixée par le Conseil d’Etat sur la base des articles 127, alinéa 1 et 129, alinéa 1
-et 2 de la loi d'organisation du Grand Conseil (OGC) 6).
+Art. 125) 1Pour leur activité, les membres du Conseil reçoivent les indemnités
+de présence et de déplacement prévues par l'arrêté concernant les indemnités
+de présence et de déplacement des membres des commissions
+administratives, consultatives, d'examens ou d'experts, du 26 décembre
+19726).
 2
 
 Le président et le vice-président reçoivent un supplément annuel fixe
 déterminé comme suit:
 - Supplément annuel fixe du ou de la président-e
 
-3000.-
+3.000.-
 
 - Supplément annuel fixe du ou de la vice-président-e
 
-1000.-
+1.000.-
 
 CHAPITRE 5
 Dispositions transitoires et finales
@@ -202,7 +204,7 @@ Voies de recours
 Art. 148) Toute décision prise par le directeur en application du présent
 règlement concernant la situation d’un collaborateur peut faire l’objet d’un
 recours au Conseil, puis au Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19799).
+procédure et la juridiction administratives (LPJA), du 27 juin 1979 9).
 
 Dispositions
 transitoires
@@ -210,29 +212,15 @@ transitoires
 Art. 15 Dès l’entrée en vigueur du présent arrêté, les rapports de service
 existants se poursuivent conformément au nouveau droit.
 
-Entrée en vigueur
-et publication
-
-Art. 16
-2010.
-
-1
-
-Le présent arrêté entre en vigueur avec effet rétroactif au 1 er janvier
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
 5)
+
 6)
 7)
 8)
 9)
 
-er
-
-Modifié par A du 12 décembre (FO 2012 N° 50) avec effet au 1 janvier 2013
+Teneur selon A du 12 décembre (FO 2012 N° 50) avec effet au 1er janvier 2013 et A du 14
+mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
 RSN 151.10
 FO 1994 N° 52
 er
@@ -240,3 +228,20 @@ Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 201
 RSN 152.130
 
 3
+
+414.231.01
+Entrée en vigueur
+et publication
+
+Art. 16
+2010.
+2
+
+1
+
+Le présent arrêté entre en vigueur avec effet rétroactif au 1 er janvier
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+4
