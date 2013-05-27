@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.72"
 title: "Arrêté concernant les indemnités de présence et de déplacement des membres des commissions administratives, consultatives, d'examens ou d'experts"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57309/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/57311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10844"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des membres des commissions administratives,
 consultatives, d'examens ou d'experts
 
 Etat au
-24 mai 2006
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les dispositions de la législation cantonale déléguant au Conseil d'Etat le
@@ -29,16 +29,53 @@ administratives, consultatives, d'examens ou d'experts;
 sur la proposition du conseiller d'Etat, chef du département des Finances,
 arrête:
 
-Article premier 1Les présidents, les membres et les secrétaires des
+Article premier1) 1Les présidents, les membres et les secrétaires des
 commissions administratives, consultatives, d'examens ou d'experts, qui sont
-nommés ou désignés en cette qualité par le Conseil d'Etat, ont droit aux
-indemnités de présence et de déplacement versées aux membres des
-commissions du Grand Conseil.
+nommés ou désignés en cette qualité par le Conseil d'Etat, reçoivent les
+indemnités de présence suivantes:
+a) 100 francs par séance, pour autant que la séance dure au moins deux
+heures;
+b) 75 francs par séance si celle-ci dure moins de deux heures.
+1bis
+
+Le président ou la présidente ainsi que la rapporteure ou le rapporteur de
+la commission reçoivent une indemnité équivalant à 150% de celle d'un
+membre.
+1ter
+
+Ces indemnités couvrent de manière forfaitaire le temps passé à la
+préparation des séances et à la rédaction des rapports ou autres documents
+établis par les membres de la commission.
 2
 
 Les magistrats et les fonctionnaires au service de l'Etat de Neuchâtel n'ont
 pas droit à une indemnité de présence, les dérogations prévues à l'article 4
 demeurant réservées.
+2)
+
+1
+
+Art. 1a
+Les présidents, les membres et les secrétaires des commissions
+administratives, consultatives, d'examens ou d'experts, qui sont nommés ou
+désignés en cette qualité par le Conseil d'Etat, reçoivent des indemnités de
+déplacement aux mêmes conditions que celles faites aux titulaires de
+fonctions publiques.
+2
+
+Le règlement concernant les indemnités versées aux titulaires de fonctions
+publiques, du 20 décembre 2002, est applicable par analogie pour fixer ces
+indemnités.
+
+RLN V 225
+1)
+Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+2)
+Introduit par A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+
+1
+
+152.72
 Art. 2 Les présidents, les membres et les secrétaires des commissions
 administratives, consultatives, d'examens ou d'experts, qui sont nommés ou
 désignés en cette qualité par un département de l'administration cantonale ou
@@ -52,16 +89,10 @@ Art. 4 1Les présidents, les membres et les secrétaires des commissions
 administratives, consultatives, d'examens ou d'experts qui consacrent plus du
 50% de leur activité professionnelle au service de l'Etat, d'un établissement
 dépendant de l'Etat ou d'un établissement cantonal ou communal
-d'enseignement public ne peuvent prétendre aucune indemnité de présence, à
-moins que les travaux ne soient pas en relation directe avec leur activité
+d'enseignement public ne peuvent prétendre aucune indemnité de présence,
+à moins que les travaux ne soient pas en relation directe avec leur activité
 professionnelle ou à moins qu'ils ne commencent après 17 heures ou n'aient
 lieu un samedi ou un dimanche.
-
-RLN V 225
-
-1
-
-152.72
 2
 
 Aucune indemnité de présence n'est versée aux personnes visées par le
@@ -77,16 +108,16 @@ Art. 5 Le président de chaque commission administrative, consultative,
 d'examens ou d'experts doit communiquer au département des Finances le
 lieu et la date où chaque séance s'est tenue, ainsi que les heures pendant
 lesquelles elle s'est déroulée.
-Art. 6 L'arrêté concernant les indemnités de présence et de déplacement des
-membres des commissions administratives, consultatives, d'examens ou
-d'experts, du 23 novembre 19621), est abrogé.
-Art. 72) Le Département de la justice, de la sécurité et des Finances est
-chargé de l'application du présent arrêté, qui entrera en vigueur le 1er janvier
+Art. 6 L'arrêté concernant les indemnités de présence et de déplacement
+des membres des commissions administratives, consultatives, d'examens ou
+d'experts, du 23 novembre 1962 3), est abrogé.
+Art. 74) Le Département de la justice, de la sécurité et des Finances est
+chargé de l'application du présent arrêté, qui entrera en vigueur le 1 er janvier
 1973, sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-1)
-2)
+3)
+4)
 
 2
 
