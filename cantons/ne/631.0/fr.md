@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.0"
 title: "Loi sur les contributions directes"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/57189/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/57191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10823"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les contributions directes (LCdir)
 
 Etat au
-er
-1 février 2013
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 11 août 1999, et d'une commission
@@ -2850,8 +2849,8 @@ Le Conseil d'Etat arrête les dispositions d'application.
 
 4
 
-La commission de gestion et des finances est informée régulièrement des
-éventuels allégements fiscaux accordés.
+La commission de gestion et la commission des finances sont informées
+régulièrement des éventuels allégements fiscaux accordés.
 
 TITRE II
 Impôt sur le bénéfice
@@ -2903,7 +2902,8 @@ er
 
 er
 
-Teneur selon L du 1 septembre 2010 (FO 2010 N° 36) avec effet au 1 janvier 2011
+Teneur selon L du 1 septembre 2010 (FO 2010 N° 36) avec effet au 1 janvier 2011 et L du
+30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 35
 
@@ -2980,7 +2980,6 @@ scissions
 ou d’une transformation, pour autant que la personne morale reste assujettie à
 l’impôt en Suisse et que les éléments commerciaux soient repris à leur
 dernière valeur déterminante pour l’impôt sur le bénéfice:
-
 a) en cas de transformation en une société de personnes ou en une autre
 personne morale;
 b) en cas de division ou séparation d’une personne morale à condition que ce
@@ -6281,7 +6280,7 @@ capital, qui se rapporte à des immeubles, de même que l'impôt foncier et
 l'impôt sur les gains immobiliers, peuvent être garantis par une hypothèque
 légale inscrite au registre foncier au sens des articles 836 du code civil suisse
 et 99 de la loi concernant l'introduction du code civil suisse (LI-CC), du 22 mars
-1910.
+191097).
 2
 
 En cas d'aliénation d'un immeuble, les parties à la transaction peuvent
@@ -6311,12 +6310,14 @@ titre de sûretés garantissant le paiement des impôts dus en raison de l'activ
 d'intermédiaire.
 
 96)
+97)
 
 76
 
 er
 
-Teneur selon L du 12 octobre 2012 (FO 2012 N°42) avec effet au 1 février 2013
+Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+RSN 211.1
 
 631.0
 HUITIEME PARTIE
@@ -6348,7 +6349,7 @@ Soustraction d'impôt
 Soustraction
 consommée
 
-Art. 25097) 1Le contribuable qui, intentionnellement ou par négligence, fait en
+Art. 25098) 1Le contribuable qui, intentionnellement ou par négligence, fait en
 sorte qu'une taxation ne soit pas effectuée alors qu'elle devrait l'être, ou qu'une
 taxation entrée en force soit incomplète,
 celui qui, tenu de percevoir un impôt à la source, ne le retient pas ou ne retient
@@ -6370,7 +6371,7 @@ a) qu’aucune autorité fiscale n’en ait connaissance;
 b) qu’il collabore sans réserve avec l’administration pour déterminer les
 éléments de la fortune et du revenu soustraits;
 c) qu’il s’efforce d’acquitter le rappel d’impôt dû.
-97)
+98)
 
 er
 
@@ -6401,7 +6402,7 @@ Instigation,
 complicité,
 participation
 
-Art. 25298) 1Celui qui, intentionnellement, incite à une soustraction d'impôt, y
+Art. 25299) 1Celui qui, intentionnellement, incite à une soustraction d'impôt, y
 prête son assistance, la commet en qualité de représentant du contribuable ou
 y participe sera puni d'une amende fixée indépendamment de la peine
 encourue par le contribuable. En outre, il répond solidairement de l'impôt
@@ -6418,9 +6419,9 @@ et b, sont remplies, il est renoncé à la poursuite pénale et la responsabilit
 solidaire est supprimée.
 Héritiers
 
-Art. 25399)
+Art. 253100)
 
-Responsabilité des Art. 254100) 1Le contribuable marié qui vit en ménage commun avec son
+Responsabilité des Art. 254101) 1Le contribuable marié qui vit en ménage commun avec son
 époux en cas de
 conjoint ne répond que de la soustraction des éléments imposables qui lui sont
 soustraction
@@ -6435,7 +6436,7 @@ Personnes
 morales
 a) en général
 
-Art. 255101) 1Lorsque des obligations de procédure ont été violées, qu'une
+Art. 255102) 1Lorsque des obligations de procédure ont été violées, qu'une
 soustraction ou une tentative de soustraction d'impôt a été commise au profit
 d'une personne morale, celle-ci est passible d'une amende.
 2
@@ -6455,27 +6456,27 @@ personnalité juridique.
 b) dénonciation
 spontanée
 
-Art. 255a102) 1Lorsqu’une personne morale assujettie à l’impôt dénonce
+Art. 255a103) 1Lorsqu’une personne morale assujettie à l’impôt dénonce
 spontanément et pour la première fois une soustraction d’impôt commise dans
 son exploitation commerciale, il est renoncé à la poursuite pénale
 (dénonciation spontanée non punissable), à condition:
-98)
+99)
 
 er
 
 Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
 er
 Abrogé par L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 janvier 2008
-100)
-er
-Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
 101)
 er
 Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
 102)
 er
+Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
+103)
+er
 Introduit par L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
-99)
+100)
 
 78
 
@@ -6524,7 +6525,7 @@ CHAPITRE 3
 Procédure
 En général
 
-Art. 256103) 1L'instruction terminée, l'autorité rend une décision, qui est
+Art. 256104) 1L'instruction terminée, l'autorité rend une décision, qui est
 notifiée par écrit à l'intéressé.
 2
 
@@ -6542,7 +6543,7 @@ Art. 257 Les amendes prononcées pour des violations d'obligations de
 procédure peuvent être communiquées avec la décision de taxation et sans
 que le contribuable ait été entendu au préalable.
 
-103)
+104)
 
 er
 
@@ -6555,7 +6556,7 @@ En cas de
 soustraction
 d'impôt
 
-Art. 258104) 1L'ouverture d'une procédure pénale pour soustraction d'impôt est
+Art. 258105) 1L'ouverture d'une procédure pénale pour soustraction d'impôt est
 communiquée par écrit à la personne concernée. Celle-ci est invitée à
 s'exprimer sur les griefs retenus à son encontre et informée de son droit de
 refuser de déposer et de collaborer.
@@ -6619,7 +6620,7 @@ S'agissant des amendes, l'article 242 demeure réservé.
 
 Pour la prescription, l'article 187 s'applique par analogie.
 
-104)
+105)
 
 80
 
@@ -6632,7 +6633,7 @@ TITRE II
 Délits
 Usage de faux
 
-Art. 261105) 1Celui qui, dans le but de commettre une soustraction d'impôt au
+Art. 261106) 1Celui qui, dans le but de commettre une soustraction d'impôt au
 sens des articles 250 à 252, fait usage de titres faux, falsifiés ou inexacts
 quant à leur contenu, tels que des livres comptables, des bilans, des comptes
 de résultats, des annexes ou des certificats de salaire et autres attestations de
@@ -6652,7 +6653,7 @@ et 255a, alinéas 3 et 4.
 Détournement de
 l'impôt à la source
 
-Art. 262106) 1Celui qui, tenu de percevoir l'impôt à la source, détourne les
+Art. 262107) 1Celui qui, tenu de percevoir l'impôt à la source, détourne les
 montants perçus à son profit ou à celui d'un tiers sera puni de
 l'emprisonnement ou de l'amende jusqu'à 30.000 francs.
 2
@@ -6671,7 +6672,7 @@ cas visés aux articles 252, alinéa 3, et 255a, alinéas 3 et 4.
 Procédure et
 exécution
 
-Art. 263107)
+Art. 263108)
 
 1
 
@@ -6680,7 +6681,7 @@ L'autorité fiscale dénonce le délit fiscal au ministère public.
 2
 
 Pour le surplus, les dispositions du code de procédure pénale suisse (CPP),
-du 5 octobre 2007108), sont applicables.
+du 5 octobre 2007109), sont applicables.
 Prescription de la
 poursuite pénale
 
@@ -6696,24 +6697,24 @@ peut toutefois être prolongée de plus de cinq ans.
 Code pénal
 neuchâtelois
 
-Art. 265 Les dispositions générales du code pénal neuchâtelois109) sont
+Art. 265 Les dispositions générales du code pénal neuchâtelois110) sont
 applicables, sous réserve des prescriptions contraires de la présente loi.
 
-105)
+106)
 
 er
 
 Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
 er
 Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
-107)
+108)
 er
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-108)
-RS 312.0
 109)
+RS 312.0
+110)
 RSN 312.0
-106)
+107)
 
 81
 
@@ -6734,7 +6735,7 @@ CHAPITRE 2
 Impôts ordinaires
 Bases de taxation
 
-Art. 267110) 1Les impôts communaux sur le revenu et la fortune ainsi que sur
+Art. 267111) 1Les impôts communaux sur le revenu et la fortune ainsi que sur
 le bénéfice et le capital sont prélevés sur les mêmes bases que les impôts
 cantonaux.
 2
@@ -6754,7 +6755,7 @@ d'impôt communal.
 b) personnes
 morales
 
-Art. 269111) Les taux des impôts sur le bénéfice et le capital des personnes
+Art. 269112) Les taux des impôts sur le bénéfice et le capital des personnes
 morales sont identiques à ceux de l'impôt cantonal.
 
 Relations
@@ -6763,7 +6764,7 @@ a) répartition de la
 matière
 imposable
 
-Art. 270112) 1Lorsqu'un contribuable remplit simultanément les conditions
+Art. 270113) 1Lorsqu'un contribuable remplit simultanément les conditions
 d'assujettissement dans plusieurs communes, ses éléments de revenu et de
 fortune ou de bénéfice et de capital sont répartis selon les règles du droit
 fédéral tendant à éviter la double imposition intercantonale.
@@ -6781,16 +6782,16 @@ Le Conseil d'Etat peut fixer des règles spéciales pour la répartition du reve
 mobilier des personnes physiques qui travaillent dans un lieu autre que celui
 de leur domicile ou qui séjournent pendant un certain laps de temps dans une
 commune autre que celle de leur domicile.
-110)
+111)
 
 Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
 er
 Teneur selon L du 5 septembre 2007 (FO 2007 N° 68) avec effet au 1 janvier 2008
-112)
+113)
 Teneur selon L du 3 octobre 2000 (FO 2000 N° 77) et L du 6 novembre 2012 (RSN 213.32;
 er
 FO 2012 N° 46) avec effet au 1 janvier 2013
-111)
+112)
 
 82
 
@@ -6820,7 +6821,7 @@ CHAPITRE 3
 Impôts extraordinaires
 Impôt foncier
 
-Art. 273113) 1Les communes peuvent prélever chaque année un impôt sur les
+Art. 273114) 1Les communes peuvent prélever chaque année un impôt sur les
 immeubles ou parts d'immeubles estimés à la valeur cadastrale, sans aucune
 déduction des dettes, et qui appartiennent:
 a) aux institutions de prévoyance mentionnées à l'article 81, alinéa 1, lettre d,
@@ -6867,7 +6868,7 @@ Art. 276 Le Conseil d'Etat règle les détails et fixe les indemnités pour la
 couverture des frais dus par une collectivité à l'autre pour la perception de ses
 impôts.
 
-113)
+114)
 
 Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
 
@@ -6894,7 +6895,7 @@ désigné par le Conseil d'Etat, après consultation de la commune.
 Infractions fiscales
 et dénonciation
 
-Art. 280114) 1L'autorité fiscale cantonale est compétente pour prononcer des
+Art. 280115) 1L'autorité fiscale cantonale est compétente pour prononcer des
 amendes en matière de soustraction d'impôts communaux.
 2
 
@@ -6934,13 +6935,13 @@ Les revenus extraordinaires réalisés durant l'année civile 2000 ou lors d'un
 exercice clos au cours de cette année sont soumis à un impôt annuel entier,
 au taux applicable à ces seuls revenus, mais au minimum au taux déterminant
 pour la dernière taxation ordinaire de la période 2000; l'article 46 de la loi sur
-les contributions directes, du 9 juin 1964115), est réservé. Les charges qui sont
+les contributions directes, du 9 juin 1964116), est réservé. Les charges qui sont
 en rapport immédiat avec l'acquisition des revenus extraordinaires peuvent
 être déduites; il en va de même des pertes encore reportables, à condition
 qu'elles soient supérieures aux autres revenus réalisés en 2000. Les
 
-114)
 115)
+116)
 
 84
 
@@ -6951,7 +6952,7 @@ RLN III 407
 
 631.0
 déductions sociales prévues aux articles 29 et 29a de la loi sur les
-contributions directes, du 9 juin 1964116), ne sont pas octroyées.
+contributions directes, du 9 juin 1964117), ne sont pas octroyées.
 4
 
 Sont en particulier considérés comme revenus extraordinaires:
@@ -7009,7 +7010,7 @@ b) à raison de quatre cinquièmes, si les prestations sur lesquelles se fonde l
 prétention du contribuable n'ont été faites qu'en partie par ce dernier, mais
 que cette partie forme au moins 20% des prestations totales;
 c) entièrement, dans les autres cas.
-116)
+117)
 
 RLN III 407
 
@@ -7138,7 +7139,7 @@ droit, dans la mesure où le nouveau droit n'est pas plus favorable.
 
 CHAPITRE 5
 Taxe foncière communale
-Art. 290117) 1Durant les années 2001, 2002, 2003 et 2004, les communes
+Art. 290118) 1Durant les années 2001, 2002, 2003 et 2004, les communes
 peuvent prélever une taxe foncière annuelle auprès des personnes physiques
 et des personnes morales.
 2
@@ -7152,7 +7153,7 @@ La taxe foncière ne peut pas être perçue sur les immeubles de placement des
 personnes morales visées à l'article 111 si un impôt foncier communal frappe
 lesdits immeubles.
 
-117)
+118)
 
 Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
 
@@ -7179,59 +7180,59 @@ Procédure
 
 Art. 292 Les règles de procédure s'appliquent dès l'entrée en vigueur de la
 présente loi aux instances encore pendantes.
-Art. 293118)
+Art. 293119)
 
 TITRE II
 Abrogation et modification du droit en vigueur
 Abrogation
 
-Art. 294119) Sont abrogés:
+Art. 294120) Sont abrogés:
 a) la loi sur les contributions directes, du 9 juin 1964, à l'exception des articles
 46, 166, 167, 168 et 169 qui seront abrogés avec effet au 1er janvier 2005;
-b) la loi instituant un impôt sur les gains immobiliers, du 20 novembre 1991120);
+b) la loi instituant un impôt sur les gains immobiliers, du 20 novembre 1991121);
 c) la loi sur les contributions directes dues par les personnes morales et
 instituant un impôt à la source, du 3 octobre 1994, à l'exception des articles
 57 et 107 qui sont abrogés avec effet au 1er janvier 2005.
-d) l'article 20 de la loi sur l'aide aux institutions de santé, du 25 mars 1996121);
+d) l'article 20 de la loi sur l'aide aux institutions de santé, du 25 mars 1996122);
 e) le décret portant non-compensation de la progression à froid, du 23 juin
-1999122);
+1999123);
 f) la loi instaurant un barème unique de référence en matière d'impôt sur le
-revenu et la fortune des personnes physiques, du 23 juin 1999123).
+revenu et la fortune des personnes physiques, du 23 juin 1999124).
 
 Modification
 
 Art. 295 Les articles des lois suivantes sont modifiés:
 a) loi concernant la perception de droits de mutation sur les transferts
-immobiliers, du 20 novembre 1991124):
+immobiliers, du 20 novembre 1991125):
 Art. 2, al. 2, abrogé.
-Art. 24125)
-118)
+Art. 24126)
+119)
 
 er
 
 Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 Teneur selon L du 3 octobre 2000 (FO 2000 N° 77)
-120)
-RLN XVI 196
 121)
-RSN 802.10
+RLN XVI 196
 122)
-FO 1999 N° 50
+RSN 802.10
 123)
 FO 1999 N° 50
 124)
+FO 1999 N° 50
+125)
 RSN 635.0
-119)
+120)
 
 88
 
 631.0
-b) loi concernant l'introduction du code civil suisse, du 22 mars 1910126):
-Art. 99, al. 1127)
+b) loi concernant l'introduction du code civil suisse, du 22 mars 1910127):
+Art. 99, al. 1128)
 c) loi d'introduction de la loi fédérale sur la constitution de réserves de crise
-bénéficiant d'allégements fiscaux, du 25 janvier 1988128):
-Art. 5129)
-Art. 6130)
+bénéficiant d'allégements fiscaux, du 25 janvier 1988129):
+Art. 5130)
+Art. 6131)
 
 TITRE III
 Entrée en vigueur et exécution
@@ -7252,40 +7253,40 @@ Le Conseil d'Etat pourvoit à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 15 mai 2000.
 L'entrée en vigueur est fixée au 1er janvier 2001.
 
-Disposition transitoire à la modification du 26 juin 2007131)
+Disposition transitoire à la modification du 26 juin 2007132)
 Le niveau de l’indice suisse des prix à la consommation (IPC) au 30 juin 2007
 détermine la nécessité d'adapter les barèmes et les déductions, en application
 de l'article 45, pour la période fiscale 2008.
 
-Disposition transitoire à la modification du 5 septembre 2007132)
+Disposition transitoire à la modification du 5 septembre 2007133)
 La prochaine adaptation des barèmes et des déductions sur le revenu
 interviendra dès que l’indice suisse des prix à la consommation (IPC) aura
 augmenté d’au moins 5% depuis l’entrée en vigueur de la modification du 5
 septembre 2007. Est déterminant le niveau de l’indice tel que défini à l’article
 45, alinéa 2, de la présente loi.
 
-I. Disposition transitoire à la modification du 1er septembre 2010133)
+I. Disposition transitoire à la modification du 1er septembre 2010134)
 En même temps qu'il lui soumet son rapport sur les comptes pour l'exercice
 2013, le Conseil d'Etat présente au Grand Conseil un premier bilan des effets
-125)
+126)
 
 Texte inséré dans ladite L
 RSN 211.1
-127)
-Texte inséré dans ladite L
 128)
-RSN 631.1
-129)
 Texte inséré dans ladite L
+129)
+RSN 631.1
 130)
 Texte inséré dans ladite L
 131)
-FO 2007 N° 49
+Texte inséré dans ladite L
 132)
-FO 2007 N° 68
+FO 2007 N° 49
 133)
+FO 2007 N° 68
+134)
 FO 2010 N° 36
-126)
+127)
 
 89
 
@@ -7293,7 +7294,7 @@ FO 2010 N° 36
 de la présente réforme sur les recettes du canton et des communes et, si
 nécessaire, il accompagne ce bilan de nouvelles propositions.
 
-II. Dispositions transitoires à la modification du 1er septembre 2010134)
+II. Dispositions transitoires à la modification du 1er septembre 2010135)
 1
 
 Durant chacune des années fiscales 2011, 2012 et 2013, les communes dont
@@ -7318,7 +7319,7 @@ après contribution au fonds, respectivement après versement par le fonds, est
 ensuite pris en considération pour le calcul de la péréquation financière
 intercommunale.
 
-134)
+135)
 
 90
 
