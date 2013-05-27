@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.35"
 title: "Règlement relatif aux émoluments en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62988/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/62989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11978"
 format: "pdf"
 ---
@@ -19,14 +19,13 @@ relatif aux émoluments en matière de lutte contre les
 épizooties et d’élimination des cadavres d’animaux
 
 Etat au
-er
-1 janvier 2011
+28 mai 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661);
 vu l'ordonnance concernant l'élimination des sous-produits animaux (OESPA),
 du 23 juin 20042);
-vu la loi concernant l'élimination des déchets animaux, du 20 juin 19943);
+vu la loi concernant l'élimination des déchets animaux, du 20 juin 1994 3);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
@@ -60,9 +59,7 @@ l'article 7;
 b) les autres détenteurs d'animaux des espèces mentionnées à l'article 7;
 c) abrogée
 
-o
-
-FO 2006 N 45
+FO 2006 No 45
 1)
 RS 916.40
 2)
@@ -142,22 +139,17 @@ référence retenus pour les paiements directs;
 
 6)
 
-er
-
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
-er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007 et
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1er janvier 2009
 7)
 RS 910.91
 8)
-er
-Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
+Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1er janvier 2009
 9)
 er
 Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
 10)
-er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007 et
 er
 A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
 11)
@@ -229,8 +221,7 @@ l'émolument
 er
 
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
-er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1er janvier 2009
 
 3
 
@@ -300,11 +291,8 @@ La réclamation est adressée au SCAV. Elle doit exposer clairement l'objet de
 la contestation, ainsi que les faits et les preuves à l'appui.
 13)
 
-er
-
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
-er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007 et
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1er janvier 2009
 14)
 er
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
@@ -314,14 +302,12 @@ A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
 er
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007
 16)
-er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007
 17)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 22 décembre 2010 (FO 2010
 er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007, A
-du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°51) avec effet au
-er
-1 janvier 2011
+N°51) avec effet au 1 janvier 2011 et A provisoire du 28 mai 2013 (FO 2013 N° 22) avec
+effet immédiat
 
 4
 
@@ -329,7 +315,7 @@ er
 3
 
 Le SCAV rend une décision sur réclamation qui peut faire l'objet d'un recours
-au Département de l'économie, puis auprès du Tribunal cantonal.
+au Département de la gestion du territoire, puis auprès du Tribunal cantonal.
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
