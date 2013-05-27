@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.110"
 title: "Loi sur la haute surveillance de la gestion des autorités judiciaires et l'exercice des autres compétences du Grand Conseil en matière judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55029/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/55033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10355"
 format: "pdf"
 ---
@@ -21,12 +21,11 @@ et l'exercice des autres compétences du Grand Conseil
 en matière judiciaire (loi sur la haute surveillance, LHS)1)
 
 Etat au
-er
-1 janvier 2011
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu les articles 55, 59, 60, 61, alinéa 1, lettres g et h, et 84 de la Constitution
-cantonale, du 24 septembre 20002);
+vu les articles 55, 59, 60, 61, alinéa 1, lettres g et h, et 84 de la Constitution de
+la République et canton de Neuchâtel (Cst. NE), du 24 septembre 20002);
 sur la proposition de la commission législative, du 24 octobre 2003,
 décrète:
 
@@ -74,16 +73,10 @@ Art. 4 1La commission rédige un rapport annuel sur l'ensemble de ses
 activités à l'intention du Grand Conseil.
 1)
 
-er
-
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008
-o
-FO 2004 N 10
-2)
-RSN 101
-3)
-er
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
+FO 2004 No 10
+2) RSN 101
+3) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
 
 1
 
@@ -122,7 +115,7 @@ Information
 Art. 88) 1La commission peut obtenir du Conseil d'Etat, des autorités
 judiciaires, de l'administration et du personnel judiciaire tous les
 renseignements et toute la documentation nécessaires à l'exercice de son
-mandat
+mandat.
 2
 
 La commission ne peut accéder aux dossiers d'affaires judiciaires en cours
@@ -151,37 +144,18 @@ dispositions de la loi sur la procédure et la juridiction administrative (LPJA)
 relatives aux plaintes contre les autorités judiciaires étant réservées.
 4)
 
-er
-
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008
-er
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008
-6)
-er
-Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008
-7)
-er
-Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008
-8)
-er
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008 et L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-9)
-er
-Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008
-10)
-er
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008 et L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-11)
-er
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008 et L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-12)
-RSN 152.130
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
+6) Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+7) Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
+8) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008 et L du 27
+janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+9) Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
+10) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008 et L du 27
+janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+11) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008 et L du 27
+janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+12) RSN 152.130
 5)
 
 2
@@ -213,16 +187,17 @@ Préparation des élections judiciaires
 Compétences et
 composition
 
-Art. 14 1La commission prépare les élections judiciaires prévues aux articles
-121 à 125 de la loi d'organisation du Grand Conseil (OGC), du 22 mars 1993.
+Art. 1414) 1La commission prépare les élections judiciaires prévues aux
+articles 321 à 326 de la loi d'organisation du Grand Conseil (OGC), du 30
+octobre 2012.
 2
 
-Un ou une député-e par groupe ou par parti non représenté dans la
-commission peut assister à ces travaux avec voix consultative.
+Abrogé.
+
 3
 
-Ces député-e-s sont désigné-e-s par le bureau du Grand Conseil sur
-proposition des groupes et des partis concernés.
+Abrogé.
+
 Droit à
 l'information de la
 commission
@@ -243,12 +218,12 @@ officielle, sur Internet et dans les quotidiens neuchâtelois.
 
 Art. 17 Chaque candidat-e doit indiquer, sous réserve du secret
 professionnel, ses liens d'intérêts, en application par analogie de l'article 5c
-OGC.
+OGC15).
 
 3. Consultation en
 cas d'élection
 
-Art. 1814)
+Art. 1816)
 auprès:
 
 2
@@ -272,13 +247,13 @@ communiqués.
 L'absence de réponse à la consultation vaut acceptation des candidatures.
 
 13)
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+15) Actuellement article 39 de la loi d'organisation du Grand Conseil (OGC), 30 octobre 2012
+(RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+16) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 14)
-
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 
 3
 
@@ -287,7 +262,7 @@ Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 présentation en
 cas d'élection
 
-Art. 1915) 1La commission convoque les candidates et les candidats à des
+Art. 1917) 1La commission convoque les candidates et les candidats à des
 entretiens de présentation.
 2
 
@@ -307,13 +282,13 @@ Si le ou la titulaire ne se représente pas, son poste est mis au concours.
 Conseil de la
 magistrature
 
-Art. 20a16) Le Conseil de la magistrature adresse à la commission un rapport
+Art. 20a18) Le Conseil de la magistrature adresse à la commission un rapport
 en vue des réélections.
 
 7. Réélection
 contestée
 
-Art. 2117) 1Si la réélection d'un ou d'une titulaire qui se représente est
+Art. 2119) 1Si la réélection d'un ou d'une titulaire qui se représente est
 contestée ou qu'elle paraît controversée ou douteuse au vu des constatations
 de la commission ou de plaintes qui lui ont été adressées, la commission en
 informe immédiatement la personne concernée et elle l'entend.
@@ -325,14 +300,14 @@ Elle entend également le Conseil de la magistrature.
 
 Pour le surplus, l'article 15 est applicable.
 
-Art. 2218)
-Art. 2319)
+Art. 2220)
+Art. 2321)
 Information du
 Grand Conseil
 
 Art. 24 La commission informe oralement le Grand Conseil des résultats des
 préparatifs de l'élection ou de la réélection.
-Art. 2520)
+Art. 2522)
 
 CHAPITRE 4
 Conflits de compétence entre autorités
@@ -355,26 +330,15 @@ A ce titre elle peut, d'office ou sur requête de l'un des pouvoirs, prendre tou
 les initiatives nécessaires pour favoriser un dialogue constructif entre les
 pouvoirs.
 
-15)
-
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Introduit par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008
 17)
-er
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 janvier 2008
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Introduit par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
+19) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+20) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+21) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+22) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 18)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-19)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-20)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-16)
 
 4
 
@@ -387,7 +351,7 @@ institutions.
 Procédure
 1. Saisine
 
-Art. 2721) 1La commission est saisie par une requête motivée des conflits de
+Art. 2723) 1La commission est saisie par une requête motivée des conflits de
 compétence entre autorités par le Grand Conseil, le Conseil d'Etat ou la
 commission administrative des autorités judiciaires.
 2
@@ -436,7 +400,7 @@ Législation et
 jurisprudence:
 adéquation
 
-Art. 3122) 1La commission vérifie, sur la base de la jurisprudence, la bonne
+Art. 3124) 1La commission vérifie, sur la base de la jurisprudence, la bonne
 facture de la législation cantonale et son adéquation au droit supérieur.
 2
 
@@ -454,14 +418,11 @@ Conseil d'Etat
 Art. 32 Les compétences du Conseil d'Etat relatives à l'application du droit
 cantonal et fédéral sont réservées.
 
-21)
-22)
+23)
+24)
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
 5
 
@@ -475,7 +436,7 @@ d'organisation
 du Grand
 Conseil (OGC)
 
-Art. 33 La loi d'organisation du Grand Conseil (OGC), du 22 mars 199323), est
+Art. 33 La loi d'organisation du Grand Conseil (OGC), du 22 mars 199325), est
 modifiée comme suit:
 
 2. Loi
@@ -484,7 +445,7 @@ judiciaire
 neuchâteloise
 (OJN)
 
-Art. 34 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197928),
+Art. 34 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197930),
 est modifiée comme suit:
 
 Référendum
@@ -497,14 +458,14 @@ et promulgation
 
 Art. 36
 
-Art. 5a, al. 1, 2 et 3 24)
-Art. 19, ch. 5 25)
-Art. 21b 26)
-Art. 121, al. 2 27)
+Art. 5a, al. 1, 2 et 3 26)
+Art. 19, ch. 5 27)
+Art. 21b 28)
+Art. 121, al. 2 29)
 Art. 126 – Abrogé
 
-TITRE II 29)
-Art. 25, al. 1 30)
+TITRE II 31)
+Art. 25, al. 1 32)
 Art. 44f – Abrogé
 
 1
@@ -518,22 +479,16 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 24 mars 2004.
 L'entrée en vigueur est immédiate.
 
-23)
+25)
 
 RSN 151.10
 Texte inséré dans ladite loi
-25)
-Texte inséré dans ladite loi
+27) Texte inséré dans ladite loi
+28) Texte inséré dans ladite loi
+29) Texte inséré dans ladite loi
+30) RSN 161.1
+31) Titre inséré dans ladite loi
+32) Texte inséré dans ladite loi
 26)
-Texte inséré dans ladite loi
-27)
-Texte inséré dans ladite loi
-28)
-RSN 161.1
-29)
-Titre inséré dans ladite loi
-30)
-Texte inséré dans ladite loi
-24)
 
 6
