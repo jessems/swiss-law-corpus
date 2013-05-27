@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.02"
 title: "Arrêté concernant la prorogation et l'adaptation des aides à la personne dans les immeubles subventionnés"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/64005/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/64006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12236"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ octobre
 Arrêté
 concernant la prorogation et l'adaptation des aides à la
 personne dans les immeubles subventionnés
+
+Etat au
+au 28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale encourageant la construction et l’accession à la propriété de
@@ -58,15 +61,10 @@ de la durée initiale prévue.
 Répartition de la
 subvention
 
-Art. 3 1La mise en œuvre du présent arrêté est liée à la signature d’une
+Art. 35) 1La mise en œuvre du présent arrêté est liée à la signature d’une
 convention entre l’Etat de Neuchâtel, la commune et le propriétaire concerné.
-2
 
-Le chef du Département de la gestion du territoire est autorisé à signer ladite
-convention.
-o
-
-FO 2012 N 44
+FO 2012 No 44
 1)
 RS 843
 2)
@@ -75,10 +73,16 @@ RS 843.1
 RSN 841.0
 4)
 RSN 841.01
+5)
+Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
 
 1
 
 841.02
+2
+
+Le chef du Département de la santé et des affaires sociales est autorisé à
+signer ladite convention.
 3
 
 Dans l’hypothèse prévue à l’alinéa 1, la prise en charge de l’aide individuelle
@@ -127,7 +131,7 @@ fédéral du logement, jusqu’aux échéances liées à l’extinction des
 abaissements supplémentaires "IV".
 Abrogation du droit Art. 7 L'arrêté concernant le maintien des aides à la personne dans
 en vigueur
-immeubles subventionnés, du 26 août 20095), est abrogé.
+immeubles subventionnés, du 26 août 20096), est abrogé.
 Entrée en vigueur
 et publication
 
@@ -140,7 +144,7 @@ jusqu'au 31 décembre 2017.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+6)
 
 2
 
