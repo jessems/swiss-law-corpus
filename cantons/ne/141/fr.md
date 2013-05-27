@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/62698/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/62701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11869"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les droits politiques (LDP)
 
 Etat au
-er
-1 janvier 2013
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission
@@ -67,8 +66,7 @@ Art. 33) Sont électrices et électeurs en matière communale, s'ils sont âgés
 a) les Suissesses et les Suisses domiciliés dans la commune;
 RLN XI 90
 1)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002, L du 4
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002, L du 4
 er
 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et L du 3 novembre 2009 (FO
 er
@@ -160,18 +158,14 @@ Le registre peut être consulté par les électrices et électeurs.
 
 2
 
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 6
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 6
 er
 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
-er
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003, L du 31
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 31
 octobre 2006 (FO 2006 N° 85) et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec
 er
 effet au 1 janvier 2013
-er
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
 141
 Registre électoral
@@ -213,9 +207,11 @@ communales.
 L'électrice ou l'électeur inscrit
 immédiatement sur le plan fédéral.
 
-sur
+sur le
 
-le registre électoral peut
+registre
+
+électoral peut
 
 voter
 
@@ -247,15 +243,12 @@ jusqu'au mardi qui précède le scrutin à 17 heures.
 
 9)
 
-er
-
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 er
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et modifié
 o
 par L du 25 mars 2003 (FO 2003 N 27)
-er
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 
 3
 
@@ -334,21 +327,17 @@ Ils comportent à la suite de la liste des candidats un espace libre équivalant
 au cinquième de leur surface.
 10)
 
-er
-
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 er
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 12)
-er
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 13)
 er
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 14)
 Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002 (FO 2002 N° 68)
-er
-avec effet au 1 mars 2003
+avec effet au 1er mars 2003
 11)
 
 4
@@ -427,12 +416,10 @@ Feuille officielle et sur le site Internet de l'Etat.
 er
 
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
-er
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et modifié
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié
 par L du 4 septembre 2007 (FO 2007 N° 68)
 17)
-er
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et L du 30
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30
 mai 2006 (FO 2006 N° 42)
 18)
 er
@@ -560,11 +547,6 @@ scrutin
 
 Art. 1923)
 
-Formalités du vote
-
-Art. 2024) 1L'électrice ou l'électeur peut voter au bureau de vote ou par
-correspondance.
-
 1
 
 Le Conseil d'Etat fixe les heures d'ouverture du scrutin.
@@ -573,6 +555,12 @@ Le Conseil d'Etat fixe les heures d'ouverture du scrutin.
 
 Celui-ci est clos le dimanche à douze heures.
 
+Formalités du vote Art. 2024)
+
+1
+
+L'électrice ou l'électeur peut voter au bureau de vote ou par
+correspondance.
 2
 
 Le droit de vote est exercé au moyen de bulletins électoraux ou de vote
@@ -581,11 +569,10 @@ introduits dans les enveloppes de vote reçues par l'électrice ou l'électeur.
 
 Le vote par procuration est interdit.
 
-Vote au bureau de
+Vote au bureau de Art. 2125) 1Pour voter, l'électrice ou l'électeur doit présenter la carte de vote
 vote
-
-Art. 2125) 1Pour voter, l'électrice ou l'électeur doit présenter la carte de vote
 relative au scrutin ou, à défaut, son duplicata, au bureau électoral, après l'avoir
+
 signée et y avoir inscrit sa date de naissance.
 2
 
@@ -624,8 +611,7 @@ Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
 Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
 24)
 Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002
-er
-(FO 2002 N° 68) avec effet au 1 mars 2003
+(FO 2002 N° 68) avec effet au 1er mars 2003
 25)
 er
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et L du 4
@@ -703,16 +689,13 @@ sur l'élection du Conseil d'Etat demeurent réservées.
 
 28)
 
-er
-
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 er
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 30)
 o
 Teneur selon L du 27 mars 1995 (FO 1995 N 27), L du 19 juin 2000 (FO 2000 N° 49) et L du
-er
-4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 29)
 
 8
@@ -740,14 +723,12 @@ correspondantes;
 d) les enveloppes de transmission qui parviennent au bureau communal après
 l'ouverture du bureau de vote.
 
-3. Dans le vote au
-bureau de vote
-
-Art. 26c33) Ne sont pas prises en compte les enveloppes de vote non
-timbrées découvertes dans l'urne du bureau de vote.
-
+3. Dans le vote au Art. 26c33) Ne sont pas prises en compte les enveloppes
+bureau de vote timbrées découvertes dans l'urne du bureau de vote.
 Procès-verbal du
 scrutin
+
+de vote non
 
 Art. 2734) 1Après la clôture du scrutin d'une votation, les bureaux de
 dépouillement établissent et la chancellerie d'Etat récapitule pour chaque
@@ -785,9 +766,7 @@ l'élection des membres du Conseil d'Etat.
 
 31)
 
-er
-
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et modifié
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié
 par L du 4 septembre 2007 (FO 2007 N° 68)
 32)
 Introduit par L du 4 septembre 2007 (FO 2007 N° 68)
@@ -873,7 +852,6 @@ mentionnées dans une annexe à la présente loi.
 En cas d'incompatibilités de fonction autres que celles propres au Grand
 Conseil, le délai d'option est de dix jours. En l'absence de choix, la nouvelle
 fonction l'emporte.
-
 36)
 
 Teneur selon L du 21 février 2007 (FO 2007 N° 18)
@@ -894,24 +872,19 @@ b) propres au
 Grand Conseil
 
 Art. 33a39) Le traitement des cas d'incompatibilités de fonction propres au
-Grand Conseil relève de la loi d'organisation du Grand Conseil (OGC), du
-22 mars 1993.
+Grand Conseil relève de la loi d'organisation du Grand Conseil (OGC), du 30
+octobre 2012.
 
 Incompatibilités
-Art. 3440) 1Les époux, partenaires enregistrés au sens de la loi fédérale ou
-tenant à la parenté cantonale sur le partenariat, personnes menant de fait une vie de couple,
+Art. 3440)
+tenant à la parenté
 
-parents ou alliés jusqu’au troisième
+1
+
+Les époux, partenaires enregistrés au sens de la loi fédérale ou
+cantonale sur le partenariat, personnes menant de fait une vie de couple,
+parents ou alliés jusqu’au troisième degré ne peuvent appartenir
 simultanément au Conseil d’Etat.
-
-degré
-
-ne
-
-peuvent
-
-appartenir
-
 2
 
 Sauf accord différent intervenu dans les dix jours entre les élus, reste seul au
@@ -959,15 +932,15 @@ sur les communes fixe les incompatibilités en matière
 
 Art. 3741) 1L'élection du Grand Conseil et celle du Conseil d'Etat ont lieu
 simultanément en principe dans le courant du mois d'avril.
-
 39)
 
-Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
+Introduit par L du 25 janvier 2005 (FO 2005 N° 10) et modifié par L du 30 octobre 2012 (RSN
+151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+40)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 41)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 21 février 2007 (FO 2007 N°
 18)
-40)
 
 11
 
@@ -985,7 +958,7 @@ du mois de mai.
 
 En cas de fusion de communes, ces élections peuvent être avancées ou
 retardées, pour les communes concernées, de manière à permettre l'entrée en
-fonction des autorités de la nouvelle commune au 1er janvier qui précède ou
+fonction des autorités de la nouvelle commune au 1 er janvier qui précède ou
 qui suit.
 5
 
@@ -1229,14 +1202,11 @@ imprimés pour l'élection par la chancellerie d'Etat.
 
 50)
 
-er
-
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 er
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 52)
-er
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 53)
 o
 Teneur selon L du 30 septembre 1996 (FO 1996 N 75) et L du 4 septembre 2002 (FO 2002
@@ -1247,8 +1217,7 @@ er
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 55)
 Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002
-er
-(FO 2002 N° 68) avec effet au 1 mars 2003
+(FO 2002 N° 68) avec effet au 1er mars 2003
 51)
 
 14
@@ -1326,8 +1295,7 @@ par chacune des listes (suffrages de liste);
 er
 
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
-er
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
 15
 
@@ -1582,13 +1550,10 @@ semaine qui précède l'élection.
 
 65)
 
-er
-
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
 67)
-er
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 68)
 er
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
@@ -1596,8 +1561,7 @@ Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 er
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 70)
-er
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 66)
 
 18
@@ -1877,18 +1841,15 @@ L'élection se fait à la majorité relative si un seul siège est vacant.
 er
 
 Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
+Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
 er
-Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
 er
 Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
 er
 Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
-er
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
-er
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
-er
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
 
 21
 
@@ -1964,8 +1925,7 @@ est applicable.
 er
 
 Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
-er
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
 86)
 Abrogé par L du 30 mai 2006 (FO 2006 N° 42)
 87)
@@ -2050,22 +2010,19 @@ réputés suppléants pour leur liste dans l'ordre du nombre de suffrages
 88)
 
 Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001
-er
-(FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 87)
+(FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 87)
 89)
 Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
 90)
 Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
 91)
 Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 30
-o
-septembre 1996 (FO 1996 N 75), L du 3 décembre 2001 (FO 2001 N° 94) et L du 4
+septembre 1996 (FO 1996 No 75), L du 3 décembre 2001 (FO 2001 N° 94) et L du 4
 er
 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 92)
 Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991 et L du 30
-o
-septembre 1996 (FO 1996 N 75)
+septembre 1996 (FO 1996 No 75)
 
 23
 
@@ -2148,8 +2105,7 @@ L du 4 novembre 2003 (FO 2003 N° 87)
 er
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 95)
-er
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 96)
 er
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
@@ -2486,8 +2442,7 @@ Saisi d'une proposition générale, le Grand Conseil peut:
 er
 
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
 141
 a) l'approuver et y donner suite. Il rédige alors un projet qui est soumis au vote
@@ -2560,9 +2515,7 @@ dans la Feuille officielle.
 
 108)
 
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
 29
 
@@ -2679,7 +2632,8 @@ populaire au Grand Conseil.
 2
 
 La motion populaire est la demande faite au Grand Conseil d'enjoindre le
-Conseil d'Etat de lui adresser un rapport ou un projet.
+Conseil d'Etat de lui adresser un rapport d'information ou un rapport
+accompagné d'un projet de loi ou de décret.
 3
 
 Elle peut demander l'urgence.
@@ -2706,50 +2660,53 @@ Dépôt et validation Art. 117d116)
 1
 
 Les listes de signatures attestées par le Conseil communal sont
-déposées à la chancellerie d'Etat.
+déposées au secrétariat général du Grand Conseil.
 2
 
-Celle-ci détermine si la motion a recueilli le nombre prescrit de signatures
-valables. Elle communique sa décision au premier signataire de la motion en
-indiquant le nombre de signatures valables et celui des signatures nulles.
-3
-
-Si la motion a recueilli le nombre prescrit de signatures valables, la
-chancellerie la transmet au bureau du Grand Conseil.
+Le secrétariat général du Grand Conseil transmet ces listes à la chancellerie
+d'Etat, laquelle détermine si la motion a recueilli le nombre prescrit de
+signatures valables.
 
 112)
 
-er
-
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 er
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002; et modifié par
-L du 28 mars 2006 (FO 2006 N° 26)
+L du 28 mars 2006 (FO 2006 N° 26) teneur selon L du 30 octobre 2012 (RSN 151.10; FO
+2012 N° 45) avec effet au 28 mai 2013
 114)
-er
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 115)
 er
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 116)
 er
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et modifié par L
+du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 113)
 
 31
 
 141
+3
+
+La chancellerie d'Etat communique sa décision au premier signataire de la
+motion en indiquant le nombre de signatures valables et celui des signatures
+nulles.
+4
+
+Si la motion a recueilli le nombre prescrit de signatures valables, la
+chancellerie d'Etat la transmet au secrétariat général du Grand Conseil.
 Traitement
 
 Art. 117e117) Le Grand Conseil traite la motion populaire conformément aux
-articles 83 à 84b de la loi d'organisation du Grand Conseil (OGC), du 22 mars
-1993118).
+articles 248 à 253 OGC.
 
 Retrait
 
-Art. 117f119) La motion populaire peut être retirée par son premier signataire
-jusqu'au début de la délibération au Grand Conseil par une déclaration écrite
-adressée au président.
+Art. 117f118) La motion populaire peut être retirée par sa première ou son
+premier signataire jusqu'à l'ouverture des débats au Grand Conseil par une
+déclaration écrite remise au secrétariat général du Grand Conseil.
 
 TITRE IV
 Référendum
@@ -2758,14 +2715,14 @@ Référendum en matière cantonale
 Section 1: Référendum obligatoire
 Délai
 
-Art. 118120) Le Conseil d'Etat ordonne dans les six mois dès leur adoption par
+Art. 118119) Le Conseil d'Etat ordonne dans les six mois dès leur adoption par
 le Grand Conseil la votation sur les actes soumis au référendum populaire
 obligatoire (art. 44, al. 1, lettres a, b et c, et 104 de la Constitution).
 
 Section 2: Référendum facultatif
 Principe et objet
 
-Art. 119121) Quatre mille cinq cents électrices ou électeurs peuvent demander
+Art. 119120) Quatre mille cinq cents électrices ou électeurs peuvent demander
 que soient soumis au vote du peuple:
 a) une loi;
 b) un décret qui entraîne une dépense;
@@ -2780,37 +2737,29 @@ f) un décret d'approbation d'un concordat conclu avec une Eglise ou une
 autre communauté religieuse reconnue;
 g) d'autres actes du Grand Conseil si trente-cinq de ses membres en ont
 décidé ainsi.
+117)
 
-Annonce préalable Art. 119a122)
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
+du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+118)
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
+du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+119)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+120)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+
+32
+
+141
+Annonce préalable Art. 119a121)
 
 1
 
 L'annonce préalable du référendum, signée par cinq électrices
 ou électeurs, doit être déposée à la chancellerie d'Etat dans les vingt jours à
 compter de la publication de l'acte attaqué.
-
-117)
-
-er
-
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-RSN 151.10
-119)
-er
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-120)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-121)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-122)
-Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-118)
-
-32
-
-141
 2
 
 La chancellerie d'Etat contrôle sans délai que les noms des signataires
@@ -2820,7 +2769,7 @@ l'annonce a été déposée.
 
 L'article 120, alinéa 3, est applicable par analogie au dépôt de l'annonce à la
 chancellerie d'Etat.
-Promulgation de la Art. 119b123) Si aucune demande de référendum n'a été annoncée dans le
+Promulgation de la Art. 119b122) Si aucune demande de référendum n'a été annoncée dans le
 loi ou du décret
 délai imparti ou si l'annonce préalable de référendum ne comporte pas cinq
 
@@ -2830,7 +2779,7 @@ Délai pour la
 demande de
 référendum
 
-Art. 120124) 1La demande doit être déposée dans les nonante jours qui
+Art. 120123) 1La demande doit être déposée dans les nonante jours qui
 suivent la publication de l'acte dans la Feuille officielle.
 2
 
@@ -2870,7 +2819,19 @@ retrait
 Art. 123 La demande de référendum ne peut être retirée.
 
 Aboutissement
+121)
 
+Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+123)
+er
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991 et L du 20 février
+2007 (FO 2007 N° 18) avec effet au 15 août 2007
+122)
+
+33
+
+141
 Art. 124 1La chancellerie d'Etat contrôle si la demande de référendum est
 faite en temps utile et si elle a recueilli le nombre prescrit de signatures
 valables.
@@ -2878,18 +2839,6 @@ valables.
 
 Elle publie sa décision dans la Feuille officielle en indiquant le nombre de
 signatures valables et celui des signatures nulles.
-
-123)
-124)
-
-Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-er
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991 et L du 20 février
-2007 (FO 2007 N° 18) avec effet au 15 août 2007
-
-33
-
-141
 3
 
 Elle communique aux communes la liste des signatures annulées qui est à la
@@ -2904,7 +2853,7 @@ l'expiration du délai référendaire.
 Mesures de
 publicité
 
-Art. 126125) 1Le Conseil d'Etat assure à l'acte soumis au vote populaire une
+Art. 126124) 1Le Conseil d'Etat assure à l'acte soumis au vote populaire une
 publicité objective suffisante. L'avis du comité référendaire doit être exposé.
 2
 
@@ -2924,7 +2873,7 @@ dès l'adoption par le Conseil général.
 Section 2: Référendum facultatif
 Principe et objet
 
-Art. 128126) 1Dix pour-cent des électeurs ou des électrices de la commune
+Art. 128125) 1Dix pour-cent des électeurs ou des électrices de la commune
 peuvent demander que soit soumis au vote populaire:
 a) tout arrêté ou règlement d'un Conseil général contenant des dispositions
 générales et intéressant la commune dans son ensemble;
@@ -2944,30 +2893,28 @@ Publication
 Art. 129 1Tout arrêté ou décision d'un Conseil général susceptible d'une
 demande de référendum doit faire l'objet, dans les meilleurs délais, d'une
 publication officielle par le Conseil communal.
-2
-
-Si le texte n'est pas susceptible d'une publication intégrale, il suffit d'en publier
-l'intitulé, accompagné de la mention que le texte intégral peut être consulté au
-bureau communal.
-
-125)
+124)
 
 er
 
 Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991, L du 4
 novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
-126)
-o
-Teneur selon L du 28 mars 2006 (FO 2006 N 26)
+125)
+Teneur selon L du 28 mars 2006 (FO 2006 No 26)
 
 34
 
 141
+2
+
+Si le texte n'est pas susceptible d'une publication intégrale, il suffit d'en publier
+l'intitulé, accompagné de la mention que le texte intégral peut être consulté au
+bureau communal.
 Délai pour la
 demande de
 référendum
 
-Art. 130127) 1La demande de référendum doit être déposée auprès du Conseil
+Art. 130126) 1La demande de référendum doit être déposée auprès du Conseil
 communal dans les quarante jours qui suivent la publication de l'acte contesté
 dans la Feuille officielle.
 2
@@ -2983,7 +2930,7 @@ CHAPITRE 3
 Référendum en matière intercommunale
 Principe et objet
 
-Art. 132128) 1Dix pour-cent des électeurs communaux de l'ensemble des
+Art. 132127) 1Dix pour-cent des électeurs communaux de l'ensemble des
 communes membres d'un syndicat intercommunal peuvent demander qu'une
 décision du Conseil intercommunal soit soumise au vote populaire. En aucun
 cas, le nombre d'électeurs requis ne peut dépasser celui de l'article 119.
@@ -2999,7 +2946,7 @@ secondaire, la demande de référendum doit être formulée par dix pour-cent de
 ladite tâche.
 Renvoi
 
-Art. 133129) 1Les dispositions relatives au référendum facultatif cantonal sont
+Art. 133128) 1Les dispositions relatives au référendum facultatif cantonal sont
 applicables par analogie sous réserve des dispositions suivantes:
 a) toute décision susceptible de référendum, au plus tard quatorze jours après
 son adoption, doit être publiée dans la Feuille officielle par le comité du
@@ -3017,32 +2964,28 @@ Dans les syndicats régionaux et pour une décision relative à une tâche
 secondaire, les règles figurant sous lettres b et c ci-devant ne s'adressent qu'aux
 communes membres participant à ladite tâche.
 
-TITRE V
-Voies de droit
-Objet et autorités
-
-Art. 134130) 1Toutes contestations relatives à l'organisation du scrutin, aux
-élections et votations populaires, ainsi qu'aux initiatives populaires et aux
-demandes de référendum dans le canton et les communes, peuvent être
-portées devant la chancellerie d'Etat:
-127)
+126)
 
 o
 
 Teneur selon L du 28 mars 2006 (FO 2006 N 26)
 o
 Teneur selon L du 24 juin 1996 (FO 1996 N 49)
-129)
-o
-Teneur selon L du 24 juin 1996 (FO 1996 N 49)
-130)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 128)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+127)
 
 35
 
 141
+TITRE V
+Voies de droit
+Objet et autorités
+
+Art. 134129) 1Toutes contestations relatives à l'organisation du scrutin, aux
+élections et votations populaires, ainsi qu'aux initiatives populaires et aux
+demandes de référendum dans le canton et les communes, peuvent être
+portées devant la chancellerie d'Etat:
 – par la voie de la réclamation lorsque les griefs invoqués concernent la
 chancellerie d'Etat;
 – par la voie du recours dans les autres cas.
@@ -3059,7 +3002,7 @@ recourir ou
 déposer une
 réclamation
 
-Art. 135131)
+Art. 135130)
 électorale.
 
 1
@@ -3081,7 +3024,7 @@ Le droit de déposer une réclamation obéit à la règle de l'alinéa 1.
 Délai de recours
 ou de réclamation
 
-Art. 136132) 1Le recours ou la réclamation à la chancellerie d'Etat doivent être
+Art. 136131) 1Le recours ou la réclamation à la chancellerie d'Etat doivent être
 interjetés dans les six jours qui suivent la découverte des motifs du recours ou
 de la réclamation mais au plus tard six jours après la publication des résultats
 de la votation ou de l'élection.
@@ -3115,92 +3058,88 @@ Dispositions pénales
 Art. 138 Sont applicables les articles 279 à 283 du code pénal suisse et 53 à
 55 du code pénal neuchâtelois.
 
+129)
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+131)
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+130)
+
+36
+
+141
 TITRE VII
 Dispositions finales
 CHAPITRE PREMIER
 Modification du droit antérieur
 
-131)
-132)
-
-36
-
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-
-141
 Code pénal
 neuchâtelois
 
-Art. 139 Le code pénal neuchâtelois, du 20 novembre 1940133), est modifié
+Art. 139 Le code pénal neuchâtelois, du 20 novembre 1940 132), est modifié
 comme il suit:
-Art. 53134)
-Art. 140135)
-Art. 141136)
+Art. 53133)
+Art. 140134)
+Art. 141135)
 
 Loi sur les
 communes
 
-Art. 142 La loi sur les communes, du 21 décembre 1964137), est modifiée
+Art. 142 La loi sur les communes, du 21 décembre 1964 136), est modifiée
 comme il suit:
-Art. 17, al. 2138)
+Art. 17, al. 2137)
 Art. 20 – Abrogé.
 Art. 21 – Abrogé.
-Art. 143139)
-Art. 144140)
+Art. 143138)
+Art. 144139)
 
 CHAPITRE 2
 Abrogation du droit antérieur
 Art. 145 Sont abrogées toutes les dispositions contraires à la présente loi,
-notamment la loi sur l'exercice des droits politiques, du 21 novembre 1944141),
-et la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924142).
+notamment la loi sur l'exercice des droits politiques, du 21 novembre 1944 140),
+et la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924 141).
 
 CHAPITRE 3
 Entrée en vigueur
 Art. 146 1La présente loi ne peut être publiée dans la Feuille officielle et
 entrer en vigueur qu'après l'adoption par le peuple des décrets du 19
-décembre 1984143) portant révision des articles 30, 31 et 33 de la Constitution
-cantonale, du 21 novembre 1858144).
-2
-
-Le Conseil d'Etat fixe la date de son entrée en vigueur.
-
-133)
+132)
 
 RSN 312.0
 Texte inséré dans ledit code
+134)
+Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
 135)
 er
 Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
 136)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
-137)
 RSN 171.1
-138)
+137)
 Texte inséré dans ladite loi
+138)
+Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
 139)
 er
 Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
 140)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
-141)
 RLN I 862
-142)
+141)
 RLN I 453
-143)
-RLN XI 34, 35, 36
-144)
-RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
-134)
+133)
 
 37
 
 141
+décembre 1984142) portant révision des articles 30, 31 et 33 de la Constitution
+cantonale, du 21 novembre 1858143).
+2
+
+Le Conseil d'Etat fixe la date de son entrée en vigueur.
+
 CHAPITRE 4
 Référendum, promulgation et exécution
 Art. 147
@@ -3214,10 +3153,16 @@ La présente loi est soumise au référendum facultatif.
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par arrêté du 15 mai 1985.
-L'entrée en vigueur est fixée avec effet au 1er octobre 1985.
+L'entrée en vigueur est fixée avec effet au 1 er octobre 1985.
 Loi approuvée par le Conseil fédéral le 2 août 1985.
 
+142)
+143)
+
 38
+
+RLN XI 34, 35, 36
+RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
 
 141
 Annexe
@@ -3225,7 +3170,7 @@ Annexe
 
 Liste des fonctions de l'administration cantonale incompatibles
 avec la qualité de député-e ou de député-e suppléant-e du Grand
-Conseil145)
+Conseil144)
 1.
 
 Les chef-fe-s de service, les chef-fe-s d'office, leurs adjoint-e-s, ainsi que
@@ -3271,11 +3216,10 @@ Le personnel de direction des établissements de détention.
 
 10. Les juristes du service juridique.
 
-145)
+144)
 
 Teneur selon L du 3 octobre 2006 (FO 2006 N° 79) et L du 20 février 2007 (RSN 561.1) avec
-er
-effet au 1 septembre 2007
+effet au 1er septembre 2007
 
 39
 
