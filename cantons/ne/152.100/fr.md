@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100"
 title: "Loi sur l'organisation du Conseil d'Etat et de l'administration cantonale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/58551/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/58552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11072"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur l'organisation du Conseil d'Etat et de l'administration
 cantonale (LCE)
 
 Etat au
-er
-1 janvier 2012
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -72,8 +71,7 @@ propose de faire au cours de cette législature.
 
 RLN IX 271
 1)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 2)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
@@ -81,8 +79,7 @@ Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 4)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
 1
 
@@ -174,14 +171,12 @@ d'exécution sous forme de règlements ou d'arrêtés.
 2
 
 RSN 601
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
 152.100
 Traités
@@ -197,7 +192,7 @@ politique extérieure, et notamment des traités qu'il se propose de conclure.
 3
 
 Il informe et consulte la commission des affaires extérieures, conformément à
-la loi d'organisation du Grand Conseil (OGC), du 22 mars 1993.
+la loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012.
 Finances
 
 Art. 1011)
@@ -249,11 +244,10 @@ g) exerce les autres compétences que lui attribuent les lois.
 
 10)
 
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 30
+octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+11)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 12)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
@@ -261,9 +255,7 @@ Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 14)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-11)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
 3
 
@@ -339,20 +331,16 @@ membres au moins sont présents.
 
 15)
 
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 17)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 18)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 19)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 20)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
@@ -360,8 +348,7 @@ Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 22)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 16)
 
 4
@@ -375,7 +362,7 @@ présidente ou le président et la chancelière ou le chancelier d'Etat.
 Récusation
 
 Art. 2324) La récusation des membres du Conseil d'Etat est réglée par la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 197925).
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979 25).
 
 Présidence
 
@@ -435,22 +422,19 @@ l'intérieur de son département; le chancelier d'Etat ceux de la chancellerie.
 er
 
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 25)
 RSN 152.130
 26)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 27)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 28)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 29)
-er
-Introduit par L du 22 février 2011 (RSN 442.20; FO 2011 N° 10) avec effet au 1 janvier
+Introduit par L du 22 février 2011 (RSN 442.20; FO 2011 N° 10) avec effet au 1er janvier
 2012
 30)
 er
@@ -503,8 +487,8 @@ Art. 36 Le chancelier d'Etat est nommé par le Conseil d'Etat.
 Attributions du
 chancelier d'Etat
 
-Art. 37 1Le chancelier d'Etat dirige la chancellerie d'Etat et assume la fonction
-de secrétaire du Conseil d'Etat.
+Art. 3734) 1Le chancelier d'Etat dirige la chancellerie d'Etat et assume la
+fonction de secrétaire du Conseil d'Etat.
 2
 
 Il a la garde des sceaux du Conseil d'Etat.
@@ -529,7 +513,7 @@ e) il organise l'information du public;
 f) il est chef du protocole.
 5
 
-Il assume la fonction de secrétaire-rédacteur du Grand Conseil.
+Abrogé.
 
 Suppléance du
 chancelier d'Etat
@@ -538,14 +522,16 @@ Art. 38 En cas d'empêchement du chancelier d'Etat, le Conseil d'Etat prend
 les mesures utiles à sa suppléance.
 
 32)
-33)
-
-6
 
 er
 
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 152.130
+34)
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+33)
+
+6
 
 152.100
 Organisation et
@@ -559,7 +545,7 @@ CHAPITRE 3
 Les départements
 Organisation
 
-Art. 4034)
+Art. 4035)
 
 1
 
@@ -595,7 +581,7 @@ d'autres
 
 unités
 
-Art. 4135) 1Le Conseil d'Etat attribue à chacun de ses membres la direction
+Art. 4136) 1Le Conseil d'Etat attribue à chacun de ses membres la direction
 d'un département.
 2
 
@@ -634,16 +620,17 @@ départements
 Art. 44 Lorsqu'une affaire relève de plusieurs départements, le chef du
 département qui la traite consulte le chef des autres départements concernés.
 
-Tâches du chef du
+Tâches du chef du Art. 45
 département
 
-Art. 45 Le chef du département a en particulier les tâches suivantes:
+Le chef du département a en particulier les tâches suivantes:
+
 a) il détermine périodiquement les objectifs à atteindre et les tâches à
 accomplir;
 b) il planifie les activités du département;
 c) il prépare le budget du département;
 
-34)
+35)
 
 o
 
@@ -652,9 +639,8 @@ o
 Teneur selon L du 2 février 1993 (FO 1993 N 12), L du 6 octobre 1993 (FO 1993 N 80) et L
 o
 du 25 janvier 2005 (FO 2005 N 10) avec effet au 31 mai 2005
-35)
-o
-Teneur selon L du 2 février 1993 (FO 1993 N 12)
+36)
+Teneur selon L du 2 février 1993 (FO 1993 No 12)
 
 7
 
@@ -675,10 +661,10 @@ TITRE III
 Responsabilité
 Principe
 
-Art. 4636) Les membres du Conseil d'Etat sont, selon les cas, collectivement
+Art. 4637) Les membres du Conseil d'Etat sont, selon les cas, collectivement
 ou individuellement responsables de leur administration à l'égard de l'Etat, à
 l'exclusion des tiers, au sens de la loi sur la responsabilité des collectivités
-publiques et de leurs agents, du 26 juin 198937).
+publiques et de leurs agents, du 26 juin 198938).
 
 Responsabilité
 collective
@@ -722,8 +708,8 @@ présents.
 L'autorisation du Grand Conseil est transmise pour exécution à l'autorité
 chargée de mener l'enquête pénale.
 
-36)
 37)
+38)
 
 8
 
@@ -746,17 +732,9 @@ TITRE V
 Dispositions finales
 Art. 52 Sont abrogés:
 a) les articles premier à 4 et 6 à 84 de la loi sur l'organisation du Conseil
-d'Etat, du 23 juin 192438);
+d'Etat, du 23 juin 192439);
 b) toutes autres dispositions contraires.
-Art. 53 Le règlement du Grand Conseil, du 6 novembre 196739), est modifié
-comme il suit:
-Art. 93, al.1
-1
-
-Les procès-verbaux des séances du Grand Conseil sont rédigés par le
-chancelier d'Etat qui assume la fonction de secrétaire-rédacteur.
-Art. 93, al. 2
-Abrogé.
+Art. 5340)
 Art. 54
 
 1
@@ -769,7 +747,7 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 25 mai 1983.
 
-Disposition transitoire à la modification du 2 février 199340)
+Disposition transitoire à la modification du 2 février 1993 41)
 1
 
 La mention du département compétent dans le texte des lois et des décrets
@@ -779,14 +757,13 @@ de portée générale est supprimée.
 Le Conseil d'Etat est chargé de désigner dans chaque cas le département
 compétent.
 
-38)
+39)
 
 RSN 152.100
-RSN 151.10
+Abrogé par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+41)
+FO 1993 No 12
 40)
-o
-FO 1993 N 12
-39)
 
 9
 
@@ -822,7 +799,7 @@ Traités .......................................................................
 Finances .................................................................................................
 Exécution ................................................................................................
 Surveillance sur les communes ...............................................................
-Autres compétences ...............................................................................
+Autres compétences ................................................................................
 Pouvoirs exceptionnels en cas de situations extraordinaires ...................
 Force armée ............................................................................................
 
@@ -850,7 +827,7 @@ Secret de fonction .............................................................
 18
 Délégation de compétence ......................................................................
 19
-Délégations du Conseil d'Etat .................................................................
+Délégations du Conseil d'Etat ..................................................................
 20
 Quorum ...................................................................................................
 21
@@ -939,7 +916,7 @@ Immunité ......................................................................
 TITRE V
 Dispositions finales
 Dispositions abrogées .............................................................................
-Dispositions modifiées .............................................................................
+Abrogé .....................................................................................................
 Promulgation et exécution .......................................................................
 
 52
