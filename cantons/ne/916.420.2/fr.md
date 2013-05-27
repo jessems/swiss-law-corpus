@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.420.2"
 title: "Règlement concernant les équipes d'intervention en cas d'épizooties hautement contagieuses"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62860/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/62861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11935"
 format: "pdf"
 ---
@@ -19,13 +19,11 @@ concernant les équipes d'intervention
 en cas d'épizooties hautement contagieuses
 
 Etat au
-er
-1 janvier 2011
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les épizooties (LFE), du 1er juillet 19661);
-2)
-vu l'ordonnance sur les épizooties (OFE), du 27 juin 1995 ;
+vu la loi sur les épizooties (LFE), du 1 er juillet 19661);
+vu l'ordonnance sur les épizooties (OFE), du 27 juin 1995 2);
 vu le préavis du vétérinaire cantonal;
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
@@ -41,16 +39,18 @@ hautement contagieuse.
 
 CHAPITRE 2
 Organisation
+3)
+
 Département
 
-Art. 23) Le Département de l'économie (ci-après: le département) est l'autorité
-de surveillance des équipes d'intervention.
+Art. 2 Le Département de la gestion du territoire (ci-après: le département)
+est l'autorité de surveillance des équipes d'intervention.
 
 Vétérinaire
 cantonal
 
-Art. 3 Les équipes d'intervention sont placées sous la direction du vétérinaire
-cantonal.
+Art. 3 Les équipes d'intervention sont placées sous la direction du
+vétérinaire cantonal.
 
 Equipes
 d'intervention
@@ -67,13 +67,6 @@ En cas de besoin, il peut être fait appel à des équipes d'autres cantons.
 Art. 54) 1Les membres des équipes peuvent remplir leurs fonctions dès l'âge
 de 18 ans et jusqu'à l'âge de 65 ans révolus pour autant que leur forme
 physique et leur santé le permettent.
-2
-
-Ils doivent être domiciliés dans le canton.
-
-3
-
-Les membres de ces équipes sont désignés par le chef du département.
 o
 
 FO 1996 N 97
@@ -82,14 +75,22 @@ RS 916.40
 2)
 RS 916.401
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
+N° 22) avec effet immédiat
 4)
-er
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
 
 1
 
 916.420.2
+2
+
+Ils doivent être domiciliés dans le canton.
+
+3
+
+Les membres de ces équipes sont désignés par le chef du département.
+
 4
 
 Dans le but de maintenir l'effectif minimal requis pour le canton, le chef du
@@ -150,12 +151,25 @@ CHAPITRE 3
 Compétences
 Fondements
 
-Art. 8 En cas d'épizootie hautement contagieuse, les tâches et compétences:
+Art. 8 En cas
+compétences:
 –
 –
 –
 –
 –
+
+d'épizootie
+
+hautement
+
+contagieuse,
+
+les
+
+tâches
+
+et
 
 du vétérinaire cantonal;
 des vétérinaires officiels;
@@ -170,16 +184,18 @@ CHAPITRE 4
 Formation
 Organisation
 
-Art. 9 1Le vétérinaire cantonal organise, en collaboration avec les chefs
+2
+
+916.420.2
+1
+
+Art. 9 Le vétérinaire cantonal organise, en collaboration avec les chefs
 d'équipe, des cours d'instruction et des exercices pratiques destinés aux
 membres des équipes d'intervention et aux vétérinaires officiels.
 2
 
 Il peut collaborer avec les services vétérinaires d'autres cantons.
 
-2
-
-916.420.2
 Participation
 
 Art. 10
@@ -226,7 +242,8 @@ lors de la formation selon le chapitre 4.
 3
 
 Les employeurs des membres des équipes d'intervention ne peuvent pas
-s'opposer à la mobilisation de ces derniers, sauf pour raison de force majeure.
+s'opposer à la mobilisation de ces derniers, sauf pour raison de force
+majeure.
 
 CHAPITRE 6
 Intervention
@@ -245,12 +262,20 @@ hautement contagieuse ne doit avoir aucun contact avec des exploitations
 possédant des espèces réceptives pendant les 3 jours qui suivent
 l'intervention.
 
+3
+
+916.420.2
 CHAPITRE 7
 Indemnisation
 En général
 
-Art. 155) Les membres de l'équipe d'intervention sont indemnisés comme
+Art. 15
 suit:
+
+5)
+
+Les membres de l'équipe d'intervention sont indemnisés comme
+
 1. Vacations pour les travaux indemnisés en fonction du temps:
 – chef d'équipe ....................................................
 – autres membres de l'équipe .............................
@@ -265,15 +290,6 @@ Fr.
 25.– / par heure
 
 2. Cours de formation et exercices:
-5)
-
-er
-
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
-
-3
-
-916.420.2
 – par journée ..................................................................
 – par demi-journée .........................................................
 
@@ -293,11 +309,11 @@ du 4 mars 19916).
 
 Perte de gain
 
-Art. 177) Les employeurs des membres salariés de l'équipe d'intervention
+Art. 17 Les employeurs des membres salariés de l'équipe d'intervention
 ainsi que les membres indépendants peuvent adresser une demande
 d'indemnité compensatoire au service, qui en arrêtera le montant en
-appliquant par analogie la loi fédérale sur les allocations pour perte de gain en
-cas de service et de maternité (LAPG), du 25 septembre 19528).
+appliquant par analogie la loi fédérale sur les allocations pour perte de gain
+en cas de service et de maternité (LAPG), du 25 septembre 1952 8).
 
 Absence de
 rémunération
@@ -305,6 +321,9 @@ rémunération
 Art. 189) 1Le détenteur des animaux sous séquestre, son personnel et le
 personnel mis à disposition par la collectivité publique concernée ne sont pas
 rémunérés pour leur aide.
+
+7)
+
 2
 
 Les titulaires de fonction publique ne sont pas rémunérés spécialement pour
@@ -324,6 +343,21 @@ Exécution
 Art. 20 Le vétérinaire cantonal est autorisé à prendre d'urgence les mesures
 qu'il jugera utiles, en vue de l'exécution du présent arrêté.
 
+5)
+6)
+7)
+8)
+9)
+
+4
+
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+RSN 916.421.32; actuellement A du 21 octobre 1998 (FO 1998 N° 82)
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+RS 834.1
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+
+916.420.2
 Entrée en vigueur
 
 Art. 21
@@ -337,16 +371,4 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
-7)
-8)
-9)
-
-4
-
-RSN 916.421.32; actuellement A du 21 octobre 1998 (FO 1998 N° 82)
-er
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
-RS 834.1
-er
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011
+5
