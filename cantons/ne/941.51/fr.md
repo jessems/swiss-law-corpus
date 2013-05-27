@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.51"
 title: "Arrêté d'exécution de la loi sur les collectes"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/52859/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/52862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9940"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 d'exécution de la loi sur les collectes
 
 Etat au
-24 mai 2006
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les collectes, du 30 septembre 19911);
@@ -28,9 +28,9 @@ arrête:
 Autorité
 compétente
 
-Article premier2) 1Le Département de l’économie (ci-après: le département)
-est chargé de l'application de la loi sur les collectes, du 30 septembre 19913),
-et de ses dispositions d'exécution.
+Article premier2) 1Le Département de la gestion du territoire (ci-après: le
+département) est chargé de l'application de la loi sur les collectes, du 30
+septembre 19913), et de ses dispositions d'exécution.
 2
 
 Il est l'autorité compétente pour accorder l'autorisation d'annoncer ou
@@ -81,7 +81,8 @@ RLN XVI 547
 1)
 RSN 941.50
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
+N° 22) avec effet immédiat
 3)
 RSN 941.50
 
@@ -113,7 +114,7 @@ Le présent arrêté entre en vigueur le 1er janvier 1993.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+neuchâteloise
 
 4)
 
