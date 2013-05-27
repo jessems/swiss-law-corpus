@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.16"
 title: "Loi sur la péréquation financière intercommunale"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/62645/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/62647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11855"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur la péréquation financière intercommunale (LPFI)
 
 Etat au
-er
-1 janvier 2006
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 janvier 2000,
@@ -55,9 +54,12 @@ péréquation
 Art. 3 La péréquation financière est réalisée au moyen d'un fonds de
 péréquation géré par l'Etat.
 
-FO 2000 No 12
+o
+
+FO 2000 N 12
 1)
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 
 1
 
@@ -129,10 +131,14 @@ produit de l’écart de ressources fiscales et de la population.
 
 2
 
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+er
+
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 Teneur selon A du 24 novembre 2004 (FO 2004 N° 93) et L du 24 janvier 2006 (FO 2006 N°
-9) avec effet rétroactif au 1er janvier 2006
+er
+9) avec effet rétroactif au 1 janvier 2006
 
 171.16
 Section 2: Péréquation verticale5)
@@ -143,12 +149,17 @@ les communes de disposer d'un revenu fiscal minimal, après prise en compte
 de la péréquation horizontale des ressources.
 2
 
-Le revenu fiscal minimal correspond à un certain pourcentage du revenu fiscal
-moyen de l'ensemble des communes, déterminé chaque année par le Conseil
-d'Etat, en fonction des moyens affectés par la loi.
+Le revenu fiscal minimal correspond à un certain pourcentage du revenu
+fiscal moyen de l'ensemble des communes, déterminé chaque année par le
+Conseil d'Etat, en fonction des moyens affectés par la loi.
 Moyens
 
-Art. 9b7) 1Pour financer cette péréquation verticale des ressources, un
+7)
+
+1
+
+Art. 9b
+Pour financer cette péréquation verticale des ressources, un
 montant est attribué au fonds d'aide aux communes par la loi concernant la
 répartition de la part du canton au produit de l'impôt fédéral direct, du 26 juin
 1995.
@@ -168,7 +179,9 @@ Compensation de la surcharge structurelle
 Section 1: Dispositions générales
 Principe
 
-Art. 10 1La compensation de la surcharge structurelle vise à réduire les
+1
+
+Art. 10 La compensation de la surcharge structurelle vise à réduire les
 disparités de charges entre les communes.
 2
 
@@ -202,18 +215,23 @@ Financement et
 redistribution
 
 Art. 12 1Les communes dont l'indice des charges structurelles (art. 13 à 20)
-est inférieur à la moyenne de l'ensemble des communes alimentent le fonds de
-péréquation en fonction de leur population (art. 7), de leur écart de charges
+est inférieur à la moyenne de l'ensemble des communes alimentent le fonds
+de péréquation en fonction de leur population (art. 7), de leur écart de charges
 structurelles (art. 21) et de la dotation annuelle de base (art. 22).
 5)
 6)
 7)
 8)
 
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+er
+
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+er
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+er
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+er
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 
 3
 
@@ -253,8 +271,11 @@ direct des personnes physiques perçu par l'Etat dans la commune.
 Coefficient de
 centre
 
-Art. 16 1Le coefficient de centre reflète l'importance des charges spécifiques
+Art. 16 Le coefficient de centre reflète l'importance des charges spécifiques
 que supportent les centres urbains.
+
+1
+
 2
 
 Il est d'autant plus élevé que la distance qui sépare le centre des autres
@@ -295,7 +316,9 @@ selon la formule figurant à l'annexe 5.
 
 4
 
-Teneur selon L du 25 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+er
+
+Teneur selon L du 25 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 
 171.16
 Pondération
@@ -317,8 +340,8 @@ Section 3: Ecart de charges structurelles et dotation annuelle de base
 Ecart de charges
 structurelles
 
-Art. 21 L’écart de charges structurelles correspond, pour chaque commune, à
-la différence, exprimée en valeur absolue, entre l’indice des charges
+Art. 21 L’écart de charges structurelles correspond, pour chaque commune,
+à la différence, exprimée en valeur absolue, entre l’indice des charges
 structurelles de la commune et l’indice moyen de l’ensemble des communes.
 
 Dotation annuelle
@@ -339,7 +362,9 @@ CHAPITRE 4
 Décompte et versements
 Décompte annuel
 
-Art. 23 1La péréquation des ressources et la compensation de la surcharge
+1
+
+Art. 23 La péréquation des ressources et la compensation de la surcharge
 structurelle sont effectuées chaque année.
 2
 
@@ -386,7 +411,7 @@ de la présente loi.
 
 Délégation
 
-Art. 28 1Dans la mesure où la réalisation des objectifs de la péréquation
+Art. 2811) 1Dans la mesure où la réalisation des objectifs de la péréquation
 financière l'exige, le Conseil d'Etat peut augmenter ou réduire les dotations
 annuelles de base prévues aux articles 9 et 22 de 10 pour-cent au plus.
 2
@@ -397,7 +422,7 @@ annexes 1 à 4.
 3
 
 Dans les deux cas, le Conseil d'Etat consulte les communes et prend l'avis de
-la commission de gestion et des finances du Grand Conseil.
+la commission des finances du Grand Conseil.
 Evaluation du
 système
 
@@ -415,11 +440,11 @@ de charge fiscale
 
 Art. 30 Pour les années 1999 et 2000, l'indice de charge fiscale est calculé
 en prenant en considération, outre le produit des impôts communaux perçus
-en application de la loi sur les contributions directes, du 9 juin 196411), et de la
+en application de la loi sur les contributions directes, du 9 juin 196412), et de la
 loi sur les contributions directes dues par les personnes morales et instituant
-un impôt à la source, du 3 octobre 199412), les éventuelles taxes hospitalières
-et d'épuration, émoluments de ramassage et de traitement des déchets solides
-ou autres taxes analogues.
+un impôt à la source, du 3 octobre 199413), les éventuelles taxes hospitalières
+et d'épuration, émoluments de ramassage et de traitement des déchets
+solides ou autres taxes analogues.
 
 Rapports avec
 l'ancien droit
@@ -448,17 +473,18 @@ Loi acceptée en votation populaire des 20 et 21 mai 2000 par 34.944 oui
 contre 17.406 non.
 Loi promulguée par le Conseil d'Etat le 7 juin 2000. L'entrée en vigueur est
 fixée avec effet au 1er janvier 2001.
-
 11)
+
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+RSN 631.0
+13)
+RSN 631.3
 12)
 
 6
 
-RSN 631.0
-RSN 631.3
-
 171.16
-Disposition transitoire à la modification du 24 novembre 200413)
+Disposition transitoire à la modification du 24 novembre 200414)
 En dérogation à l'article 4 du règlement d'application de la loi sur la
 péréquation financière intercommunale (RALPFI), du 13 décembre 2000,
 l'acompte pour l'année 2005 correspondra à 50% du montant indiqué dans
@@ -468,7 +494,7 @@ l'appui de neuf projets de lois et six projets de décrets portant modification 
 la répartition des tâches et des charges entre l'Etat et les communes, et
 notamment ses points 2.3, 5.6 et 5.6.1.
 
-13)
+14)
 
 FO 2004 N° 93
 
@@ -489,7 +515,9 @@ population Pf, de l’écart de ressources fiscales Erff et de la dotation relat
 DRrff selon la formule suivante:
 (1.1)
 
-Trf f = Pf ⋅ Erf fCrff ⋅ DRrff
+Trf f
+
+Pf ErffCrff DRrff
 
 où le coefficient Crff est égal à 1,1.
 Pour chaque commune f, l’écart de ressources fiscales Erff correspond à la
@@ -498,25 +526,24 @@ Irff de la commune et l’indice moyen Irfm de l’ensemble des communes selon
 la formule suivante:
 (1.2)
 
-Erff = Irff − Irfm .
+Erff
 
-La dotation relative DRrff est fonction de la dotation annuelle de base Drf (art.
-9), de l’écart de ressources fiscales Erff et de la population Pf de chaque
+Irff
+
+Irfm .
+
+La dotation relative DRrff est fonction de la dotation annuelle de base Drf
+(art. 9), de l’écart de ressources fiscales Erff et de la population Pf de chaque
 commune f selon la formule suivante:
 (1.3)
 
-DRrff =
+DRrff
 
 Drf
 F
 
-∑ Erf
-f =1
-
-Crff
-f
-
-⋅ Pf
+Erf fCrff Pf
+f 1
 
 où le coefficient Crff est égal à 1,1.
 
@@ -528,12 +555,15 @@ péréquation.
 8
 
 171.16
+
 Pour chaque commune r (r = 1, ..., R), le transfert Trfr est fonction de la
 population Pr, de l’écart de ressources fiscales Erfr et de la dotation relative
 DRrfr selon la formule suivante:
 (1.4)
 
-Trf r = Pr ⋅ Erf rCrfr ⋅ DRrfr
+Trf r
+
+Pr ErfrCrfr DRrfr
 
 où le coefficient Crfr est égal à 1,3.
 Pour chaque commune r, l’écart de ressources fiscales Erfr correspond à la
@@ -542,24 +572,24 @@ Irfr de la commune et l’indice moyen Irfm de l’ensemble des communes selon
 la formule suivante:
 (1.5)
 
-Erfr = Irfr − Irfm .
+Erfr
+
+Irfr
+
+Irfm .
 
 La dotation relative DRrfr correspond au rapport entre la dotation annuelle de
 base Drf (art. 9), de l’écart de ressources fiscales Erfr et de la population Pr de
 chaque commune r selon la formule suivante:
 (1.6)
 
-DRrfr = R
+DRrfr
 
 Drf
+R
 
-∑ Erf
-r =1
-
-Crfr
-r
-
-⋅ Pr
+Erf rCrfr Pr
+r 1
 
 où le coefficient Crfr est égal à 1,3.
 
@@ -576,7 +606,9 @@ population Pf, de l’écart de charges structurelles Ecsf et de la dotation rel
 DRcsf selon la formule suivante:
 (2.1)
 
-Tcs f = Pf ⋅ Ecs fCcsf ⋅ DRcsf
+Tcs f
+
+Pf Ecs fCcsf DRcsf
 
 où le coefficient Ccsf est égal à 1,1.
 Pour chaque commune f, l’écart de charges structurelles Ecsf correspond à
@@ -585,25 +617,25 @@ structurelles Icsf de la commune et l’indice moyen Icsm de l’ensemble des
 communes selon la formule suivante:
 (2.2)
 
-Ecs f = Ics f − Icsm .
+Ecs f
+
+Ics f
+
+Icsm .
 
 La dotation relative DRcsf correspond au rapport entre la dotation annuelle
 de base Dcs (art. 22), de l’écart de charges structurelles Ecsf et de la
 population Pf de chaque commune f selon la formule suivante:
 (2.3)
 
-DRcsf =
-
 Dcs
+
+DRcsf
+
 F
 
-∑ Ecs
-f =1
-
-Ccsf
-f
-
-⋅ Pf
+Ecs fCcsf Pf
+f 1
 
 où le coefficient Ccsf est égal à 1,1.
 
@@ -616,7 +648,9 @@ population Pr, de l’écart de charges structurelles Ecsr et de la dotation rel
 DRcsr selon la formule suivante:
 (2.4)
 
-Tcs r = Pr ⋅ Ecs rCcsr ⋅ DRcsr
+Tcs r
+
+Pr Ecs rCcsr DRcsr
 
 où le coefficient Ccsr est égal à 1,3.
 Pour chaque commune r, l’écart de charges structurelles Ecsr correspond à
@@ -629,24 +663,25 @@ communes selon la formule suivante:
 171.16
 (2.5)
 
-Ecs r = Ics r − Icsm .
+Ecs r
+
+Ics r
+
+Icsm .
 
 La dotation relative DRcsr correspond au rapport entre la dotation annuelle
 de base Dcs (art. 22), de l’écart de charges structurelles Ecsr et de la
 population Pr de chaque commune r selon la formule suivante:
 (2.6)
 
-DRcsr = R
-
 Dcs
 
-∑ Ecs
-r =1
+DRcsr
 
-Ccsr
-r
+R
 
-⋅ Pr
+Ecs rCcsr Pr
+r 1
 
 où le coefficient Ccsr est égal à 1,3.
 
@@ -657,20 +692,21 @@ de la population Pm de la commune m (m = 1, ..., 62) et de la distance Dmn qui
 sépare la commune m du centre n selon la formule suivante:
 (3.1)
 
-− Dmn
-⎞
-⎛
-∧
-⎜
-CCn = ∑ Pm ⋅ Bcc Dcc ⎟ .
-⎟
-⎜
-m =1⎝
-⎠
+Dmn
+
 62
 
+CCn
+
+Pm Bcc
+
+Dcc
+
+.
+
+m 1
+
 où le coefficient de base Bcc est égal à 2 et le coefficient de distance amortie
-∧
 
 Dcc à 5.
 
@@ -684,38 +720,36 @@ du coefficient de centre CCn de la commune centre n (n = 1, ..., 3) et de la
 distance Dmn qui sépare la commune m du centre n selon la formule suivante:
 (4.1)
 
-− Dmn
-⎛
-⎞
-∧
-⎜
-Dca ⎟
-CAm = ∑ CCn ⋅ Bca
-.
-⎜
-⎟
-n =1 ⎝
-⎠
+Dmn
+
 3
 
+CCn Bca Dca
+
+CAm
+
+.
+
+n 1
+
 où le coefficient de base Bca est égal à 2 et le coefficient de distanceamortie
-∧
 
 Dca à 10.
 
 Annexe 5
 Indice des charges structurelles (art. 19)
 Pour la commune m (m = 1, ..., 62) et le critère c (c = 1, ..., 5), la valeur
-standardisée Zcm est fonction de la donnée de base Xcm, de la moyenne μc et
-de l’écart-type σc selon la formule suivante:
+standardisée Zcm est fonction de la donnée de base Xcm, de la moyenne c et
+de l’écart-type c selon la formule suivante:
 (5.1)
 
+Z cm
+
+X cm
+
+c
+c
+
 12
-
-Z cm =
-
-X cm − μc
-
-σc
 
 .
