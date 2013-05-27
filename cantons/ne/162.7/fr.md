@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.7"
 title: "Loi sur la magistrature de l'ordre judiciaire et la surveillance des autorités judiciaires"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/63283/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/63287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12061"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur la magistrature de l'ordre judiciaire et la surveillance
 des autorités judiciaires (LMSA)
 
 Etat au
-er
-1 janvier 2013
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 46, 59, 83 et 84 de la Constitution de la République et Canton
@@ -57,9 +56,9 @@ Domicile des élus
 
 Art. 3 Les Suisses et les Suissesses qui ont l'exercice des droits civils sont
 éligibles aux charges judiciaires.
-Art. 4 Les membres de la magistrature de l'ordre judiciaire sont élus par le
+Art. 42) Les membres de la magistrature de l'ordre judiciaire sont élus par le
 Grand Conseil, conformément à la loi d'organisation du Grand Conseil (OGC),
-du 22 mars 1993.
+du 30 octobre 2012.
 Art. 5 1Les membres de la magistrature de l'ordre judiciaire doivent être
 domiciliés dans le canton.
 2
@@ -71,6 +70,8 @@ o
 FO 2010 N 5
 1)
 RSN 101
+2)
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 1
 
@@ -96,12 +97,13 @@ commence le 1er septembre.
 
 Démission
 
-Art. 8 1Le membre de la magistrature de l'ordre judiciaire qui entend
+Art. 83) 1Le membre de la magistrature de l'ordre judiciaire qui entend
 démissionner en informe le Grand Conseil par écrit moyennant un préavis
 donné six mois à l’avance pour la fin d’un mois.
 2
 
-Le Conseil de la magistrature en est informé par le bureau du Grand Conseil.
+Le Conseil de la magistrature en est informé par le secrétariat général du
+Grand Conseil.
 
 CHAPITRE 2
 Incompatibilités
@@ -135,6 +137,13 @@ alliés jusqu'au troisième degré inclusivement ne peuvent siéger ensemble.
 Ils ne peuvent pas non plus faire partie ensemble du même tribunal ou du
 ministère public.
 
+3)
+
+2
+
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+
+162.7
 CHAPITRE 3
 Devoirs
 Indépendance et
@@ -145,10 +154,6 @@ indépendants.
 2
 
 Dans l'exercice de leur fonction, ils doivent se comporter de manière
-
-2
-
-162.7
 impartiale.
 3
 
@@ -214,78 +219,113 @@ c) diverses allocations prévues par la loi.
 
 Le membre de la magistrature de l'ordre judiciaire qui exerce à temps partiel
 reçoit un traitement réduit en proportion.
-Montant du
-traitement
-
-Art. 16 1L'échelle des traitements des membres de la magistrature de l'ordre
-judiciaire est fixée comme suit (traitement annuel de base au 1er janvier 2001,
-en francs, indice des prix à la consommation de référence 101,1 de novembre
-2000, selon base 100 de mai 2000):
-
 3
 
 162.7
+Montant du
+traitement
+
+Art. 164) 1L'échelle des traitements des membres de la magistrature de l'ordre
+judiciaire est fixée comme suit (traitement annuel de base au 1er janvier 2013,
+en francs, indice des prix à la consommation de référence 99.8 de mai 2012,
+selon base 100 de décembre 2010):
 Echelon
 1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
 
 Traitement
 Fr.
 ...................................................................................................
-143.020.–
+161.741.–
+
+2
+
 ...................................................................................................
-145.420.–
+164.455.–
+
+3
+
 ...................................................................................................
-147.720.–
+167.056.–
+
+4
+
 ...................................................................................................
-149.920.–
+169.544.–
+
+5
+
 ...................................................................................................
-152.020.–
+171.919.–
+
+6
+
 ...................................................................................................
-154.020.–
+174.181.–
+
+7
+
 ...................................................................................................
-155.920.–
+176.330.–
+
+8
+
 ...................................................................................................
-157.720.–
+178.365.–
+
+9
+
 ...................................................................................................
-159.420.–
+180.288.–
+
+10
+
 ...................................................................................................
-161.020.–
+182.097.–
+
+11
+
 ...................................................................................................
-162.520.–
+183.794.–
+
+12
+
 ...................................................................................................
-163.920.–
+185.377.–
+
+13
+
 ...................................................................................................
-165.220.–
+186.847.–
+
+14
+
 ...................................................................................................
-166.420.–
+188.204.–
+
+15
+
 ...................................................................................................
-167.520.–
+189.448.–
+
+16
+
 ...................................................................................................
-168.520.–
+190.579.–
+
+17
+
 ...................................................................................................
-169.460.–
+191.642.–
+
+18
+
 ...................................................................................................
-170.280.–
+192.569.–
+
+19
+
 ...................................................................................................
-170.980.–
+193.361.–
 
 2
 
@@ -309,6 +349,15 @@ augmenté d'un échelon par année.
 
 L'augmentation intervient à la fin de l'année civile.
 
+4)
+
+4
+
+er
+
+Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013
+
+162.7
 3
 
 Si l'élection est intervenue en cours d'année, le droit à l'augmentation n'est
@@ -331,9 +380,6 @@ c) la mesure dans laquelle sont déduites du traitement les prestations versées
 aux membres de la magistrature de l'ordre judiciaire par l'assurance militaire
 ou par une assurance dont les primes ont été prises en charge, en totalité
 ou en partie, par l'Etat;
-4
-
-162.7
 d) le versement du traitement, au titre d'indemnité, aux survivants d'un
 membre de la magistrature de l'ordre judiciaire décédé en activité.
 Allocation de
@@ -398,6 +444,10 @@ intervient au cours d'un mois.
 
 L'article 3, alinéa 2, de la loi fédérale sur les allocations familiales (LAFam),
 du 24 mars 2006, est applicable par analogie.
+
+5
+
+162.7
 Prime de fidélité
 
 Art. 23 1Les membres de la magistrature de l'ordre judiciaire ont droit à une
@@ -426,10 +476,6 @@ véhicule privé
 
 Art. 25 1Les membres de la magistrature de l'ordre judiciaire peuvent utiliser
 leur véhicule à moteur privé dans l'exercice de leur fonction.
-
-5
-
-162.7
 2
 
 Les dommages subis par ces véhicules lors d'accidents survenus dans
@@ -478,6 +524,9 @@ Le Conseil d'Etat instruit le dossier et le constate.
 Les contestations sur le droit aux indemnités font l'objet d'une action de droit
 administratif.
 
+6
+
+162.7
 CHAPITRE 5
 Assurance
 Assuranceaccidents et
@@ -486,7 +535,7 @@ maladie
 Art. 30 Les membres de la magistrature de l'ordre judiciaire sont assurés
 contre les accidents professionnels et non professionnels et contre les
 maladies professionnelles, conformément aux prescriptions de la loi fédérale
-sur l'assurance-accidents (LAA), du 20 mars 1981.
+sur l'assurance-accidents (LAA), du 20 mars 19815).
 
 Responsabilité
 civile
@@ -504,10 +553,6 @@ Art. 32 1Les membres de la magistrature de l'ordre judiciaire ont droit par
 année civile aux vacances payées suivantes:
 a) jusqu'à 60 ans, 25 jours ouvrables;
 b) dès 60 ans, 30 jours ouvrables.
-
-6
-
-162.7
 2
 
 La commission administrative des autorités judiciaires arrête les dispositions
@@ -540,10 +585,19 @@ Loi sur le statut de
 la fonction
 publique
 
-Art. 34 La loi sur le statut de la fonction publique (LSt), du 28 juin 1995 et sa
-réglementation d'exécution sont applicables à titre de droit supplétif pour les
-matières traitées aux chapitres 4 à 6.
+Art. 34 La loi sur le statut de la fonction publique (LSt), du 28 juin 19956)
+et sa réglementation d'exécution sont applicables à titre de droit supplétif pour
+les matières traitées aux chapitres 4 à 6.
 
+5)
+6)
+
+RS 832.20
+RSN 152.510
+
+7
+
+162.7
 TITRE III
 Activité à temps partiel, mobilité et congés de longue durée
 CHAPITRE PREMIER
@@ -584,9 +638,6 @@ Poste initial
 Art. 37 La candidate ou le candidat est élu comme membre de la
 magistrature de l'ordre judiciaire et occupe initialement le poste vacant.
 
-7
-
-162.7
 Poste vacant
 1. Ouverture de la
 procédure de
@@ -630,6 +681,10 @@ magistrature.
 
 Le Conseil de la magistrature peut accepter l'échange proposé et ouvrir ainsi
 la procédure de mobilité.
+
+8
+
+162.7
 3
 
 Si l'échange proposé ne suscite aucune autre candidature, il est entériné par
@@ -659,9 +714,6 @@ d) 30 et 31 (assurance-accidents et maladie, responsabilité civile);
 e) 32 et 33 (vacances et empêchements);
 f) 41 (congés de longue durée).
 
-8
-
-162.7
 Traitement
 
 Art. 43 1Les magistrates et les magistrats suppléants extraordinaires qui
@@ -692,6 +744,9 @@ Incompatibilité
 Art. 46 Les règles d'incompatibilité ne sont pas applicables aux magistrates
 et magistrats suppléants extraordinaires.
 
+9
+
+162.7
 TITRE V
 Conseil de la magistrature
 CHAPITRE PREMIER
@@ -744,9 +799,6 @@ conférence judiciaire, lesquels ne peuvent simultanément être membres ou
 suppléants de la commission administrative des autorités judiciaires;
 b) une avocate ou un avocat inscrit au registre cantonal des avocats et des
 avocates désigné par ses pairs;
-9
-
-162.7
 c) la présidente ou le président de la commission judiciaire du Grand Conseil
 ou un de ses membres qu'elle désigne;
 d) un membre désigné par le Conseil d'Etat qui ne peut être inscrit à un
@@ -770,6 +822,10 @@ secrétaire ou de son secrétaire.
 
 La présidente ou le président est choisi parmi les membres de la magistrature
 de l'ordre judiciaire.
+
+10
+
+162.7
 Période de
 fonction
 
@@ -832,13 +888,9 @@ Il peut en tout temps entendre les membres de la magistrature de l'ordre
 judiciaire et le personnel judiciaire.
 Information
 
-10
-
 Art. 58 1Le Conseil peut exiger des services de l'administration, par
 l'intermédiaire du Conseil d'Etat, tous les renseignements et toute la
 documentation nécessaires à l'accomplissement de sa mission.
-
-162.7
 2
 
 Le Conseil peut accéder aux dossiers d'affaires judiciaires en cours ou
@@ -861,6 +913,9 @@ disciplinaire
 Art. 60 Le Conseil est l'autorité disciplinaire des membres de la magistrature
 de l'ordre judiciaire.
 
+11
+
+162.7
 Portée de la
 surveillance
 
@@ -912,9 +967,6 @@ ans dès le jour où ils ont été commis.
 
 Le délai de prescription est interrompu par tout acte d’instruction du Conseil.
 
-11
-
-162.7
 3
 
 Si les faits incriminés constituent un acte punissable pénalement, la
@@ -935,10 +987,13 @@ Art. 67 Lorsque l'insuffisance des prestations le justifie, le Conseil peut
 refuser l'augmentation annuelle du traitement d’un membre de la magistrature
 de l'ordre judiciaire.
 
+12
+
+162.7
 Suspension
 provisoire
 
-Art. 682) Le Conseil peut prononcer la suspension provisoire, avec ou sans
+Art. 687) Le Conseil peut prononcer la suspension provisoire, avec ou sans
 privation de traitement, d'un membre de la magistrature judiciaire qui se trouve
 dans une situation manifestement incompatible avec la fonction dont il est
 revêtu, notamment en raison d'une procédure d'institution d'une curatelle de
@@ -989,35 +1044,26 @@ circonstances.
 
 En cas d’urgence, sa présidente ou son président ou, à défaut, un autre
 membre du Conseil, est compétent pour le faire.
+1
+
+Le Conseil instruit l’affaire et rend une décision.
+
 Instruction et
 décision
 
 Art. 72
 
-Le Conseil instruit l’affaire et rend une décision.
-
-2
-
-Il peut déléguer l’instruction du dossier à un ou plusieurs de ses membres.
-
-2)
-
-12
-
-1
-
-er
-
-Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
-2013
-
-162.7
 Voies de droit
 
 Art. 73 1Les décisions du Conseil peuvent faire l'objet d'un recours en
 dernière instance cantonale auprès du Tribunal de recours, composé pour
 l'occasion des trois membres de la magistrature de l'ordre judiciaire les plus
 anciens en fonction.
+
+2
+
+Il peut déléguer l’instruction du dossier à un ou plusieurs de ses membres.
+
 2
 
 Le siège du Tribunal de recours est au greffe du Tribunal cantonal.
@@ -1028,8 +1074,21 @@ Les décisions du Tribunal de recours sont immédiatement exécutoires.
 
 Procédure
 
-Art. 74 Pour le surplus, la procédure est réglée par la LPJA3).
+Art. 74 Pour le surplus, la procédure est réglée par la LPJA8).
 
+7)
+
+8)
+
+er
+
+Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
+2013
+RSN 152.130
+
+13
+
+162.7
 CHAPITRE 5
 Publicité et rapports
 Publicité des
@@ -1069,19 +1128,17 @@ TITRE VI
 Disposition finale
 Abrogation du droit Art. 79 La loi instituant un Conseil de la magistrature (LCM), du 30 janvier
 en vigueur
-20074), est abrogée.
+20079), est abrogée.
 
-Entrée en vigueur: 1er janvier 20115).
+Entrée en vigueur: 1er janvier 201110).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-3)
-4)
-5)
+9)
+10)
 
-RSN 152.130
+14
+
 FO 2007 N° 18
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
-
-13
