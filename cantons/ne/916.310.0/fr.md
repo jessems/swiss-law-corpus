@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.310.0"
 title: "Règlement concernant la production animale"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/60291/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/60292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11406"
 format: "pdf"
 ---
@@ -17,8 +17,11 @@ juin
 Règlement
 concernant la production animale
 
+Etat au
+28 mai 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 20091);
+vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 2009 1);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
@@ -26,8 +29,8 @@ CHAPITRE PREMIER
 Autorités compétentes
 Département
 
-Article premier 1Le Département de l'économie (ci-après: le département)
-est chargé de l'exécution du présent règlement.
+Article premier2) 1Le Département de la gestion du territoire (ci-après: le
+département) est chargé de l'exécution du présent règlement.
 2
 
 Il fixe:
@@ -67,6 +70,17 @@ vendeur et qui sont âgés de cinq mois au minimum.
 Si les circonstances le justifient, la CNAV peut autoriser l'admission de bétail
 ayant été gardé moins longtemps. Elle en informe le service.
 
+o
+
+FO 2009 N 25
+1)
+RSN 910.1
+2)
+Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
+
+1
+
+916.310.0
 Contribution pour
 la vente de
 l'animal
@@ -75,21 +89,11 @@ l'animal
 Art. 5 1Une contribution est accordée au vendeur qui exploite une entreprise
 agricole, à l'année, dans le canton et qui présente du bétail provenant de cette
 entreprise sur le marché, à condition que l'animal soit destiné à l'abattage.
-o
-
-FO 2009 N 25
-1)
-RSN 910.1
-
-1
-
-916.310.0
 2
 
 L'abattage doit intervenir dans un délai de six mois au maximum après le
 marché. La preuve de l'abattage peut être requise avant le paiement de la
 contribution.
-
 3
 
 La contribution dépend de l'estimation de l'animal selon les classes de
@@ -139,7 +143,6 @@ Fr.
 Si le crédit budgétaire ne suffit pas, toutes les contributions sont réduites
 proportionnellement, en fonction du nombre d'animaux admis donnant droit à
 une contribution.
-
 Contribution pour
 les frais de
 transport
@@ -214,9 +217,9 @@ CHAPITRE 5
 Dispositions finales
 Abrogation du droit Art. 17 Le règlement concernant la production animale, du 17 décembre
 en vigueur
-19972), et le règlement relatif aux concours et aux expertises du gros et menu
+19973), et le règlement relatif aux concours et aux expertises du gros et menu
 
-bétail, du 30 mars 19983), sont abrogés.
+bétail, du 30 mars 19984), sont abrogés.
 Entrée en vigueur
 et publication
 
@@ -224,15 +227,15 @@ Art. 18
 
 1
 
-Le présent règlement entre en vigueur le 1er juillet 2009.
+Le présent règlement entre en vigueur le 1 er juillet 2009.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
 3)
+4)
 
 FO 1997 N° 98
 FO 1998 N° 26
