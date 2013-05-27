@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.3"
 title: "Loi sur le contrôle des finances"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63101/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/63102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12006"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur le contrôle des finances (LCCF)
 
 Etat au
-er
-1 janvier 2011
+28 mai 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 69 et 77 de la Constitution de la République et Canton de
@@ -97,7 +96,7 @@ Chef du CCF
 Art. 6 Le Conseil d'Etat nomme un ou une spécialiste de la révision en tant
 que chef ou cheffe du CCF.
 
-Organe de révision Art. 7
+Organe de révision Art. 72)
 
 1
 
@@ -111,8 +110,8 @@ réviseur externe doit être agréé au sens des dispositions de la loi sur la
 surveillance de la révision. Il peut s'agir d'une société fiduciaire.
 3
 
-Le réviseur mandaté informe le Conseil d'Etat et la commission de gestion et
-des finances du Grand Conseil des résultats de ses activités.
+Le réviseur mandaté informe le Conseil d'Etat et la commission des finances
+du Grand Conseil des résultats de ses activités.
 
 TITRE III
 Budget et émoluments
@@ -167,8 +166,11 @@ Sur décision du Conseil d'Etat, l'activité du CCF peut en outre s'exercer
 notamment sur:
 a) les établissements cantonaux de droit public dotés de la personnalité
 juridique;
+2)
 
 2
+
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 601.3
 b) les personnes morales et autres organismes de droit privé dans lesquels
@@ -197,6 +199,7 @@ comptable;
 f) de procéder à la révision des comptes annuels des entités prévues à
 l'article 12, alinéa 2;
 g) de remplir les mandats de contrôle attribués par la Confédération.
+
 Surveillance en
 dehors de
 l'administration
@@ -221,9 +224,9 @@ Si une entité mentionnée à l'alinéa 3 refuse le contrôle, le CCF en informe
 Conseil d'Etat, qui prend les mesures appropriées.
 Mandats spéciaux
 
-Art. 15 1Le CCF peut assumer des mandats spéciaux sur demande du
-Conseil d'Etat, de la commission de gestion et des finances du Grand Conseil,
-du Conseil de la magistrature ou de toute autre entité habilitée à le faire.
+Art. 153) 1Le CCF peut assumer des mandats spéciaux sur demande du
+Conseil d'Etat, de la commission des finances du Grand Conseil, du Conseil de
+la magistrature ou de toute autre entité habilitée à le faire.
 2
 
 Dans le cadre de son indépendance, le CCF peut refuser les mandats de
@@ -231,16 +234,19 @@ contrôle spéciaux qui lui sont proposés, notamment s'ils n'entrent pas dans
 son domaine de compétence ou s'ils empêchent la réalisation des tâches
 essentielles définies à l'article 13.
 
+3)
+
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+
+3
+
+601.3
 TITRE VI
 Relations avec les autorités et les institutions
 Principe
 
 Art. 16 1Le CCF traite directement avec les entités et les personnes soumises
 à sa surveillance.
-
-3
-
-601.3
 2
 
 Il dispose de tout pouvoir d'investigation et peut intervenir en tout temps.
@@ -265,12 +271,16 @@ sont eux-mêmes tenus au secret. Il en est de même pour les mandataires (art.
 10) auxquels recourt le CCF.
 Communication
 
-Art. 18 1La chancellerie d'Etat remet au CCF tous actes du Grand Conseil et
-du Conseil d'Etat ayant une portée financière.
+Art. 184) 1Le secrétariat général du Grand Conseil remet au CCF tout acte du
+Grand Conseil ayant une portée financière.
 2
 
-Il en est de même des autorités judiciaires et des départements.
+La chancellerie d'Etat en fait de même pour le Conseil d'Etat.
 
+3
+
+Les autorités judiciaires et les départements sont soumis à la même
+obligation.
 Relations avec le
 Conseil d'Etat
 
@@ -280,9 +290,9 @@ régulièrement le chef ou la cheffe du CCF pour un échange de vues.
 Relations avec le
 Grand Conseil
 
-Art. 20 En cas de besoin, les organes du Grand Conseil s'adressent au CCF
-par la commission de gestion et des finances. Cette dernière entretient des
-contacts réguliers avec le CCF.
+Art. 205) En cas de besoin, les organes du Grand Conseil s'adressent au CCF
+par la commission des finances. Cette dernière entretient des contacts
+réguliers avec le CCF.
 
 TITRE VII
 Rapports
@@ -305,6 +315,15 @@ rapports. Si l'organe contrôlé ne se prononce pas dans le délai fixé, ou s'i
 donne pas suite aux recommandations émises, le CCF soumet le cas, avec
 ses propositions, au chef ou à la cheffe du département intéressé et au
 président ou à la présidente du Conseil d'Etat.
+4)
+5)
+
+4
+
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+
+601.3
 4
 
 En cas de divergence, le chef ou la cheffe du département intéressé ou le
@@ -313,32 +332,26 @@ définitivement.
 Découverte
 d'irrégularités
 
-4
-
-1
-
-Art. 22 S'il découvre des irrégularités, le CCF prend immédiatement les
+Art. 226) 1S'il découvre des irrégularités, le CCF prend immédiatement les
 mesures conservatoires nécessaires et avise sans tarder le chef ou la cheffe
-du département intéressé, le Conseil d'Etat et le bureau de la commission de
-gestion et des finances du Grand Conseil.
-
-601.3
+du département intéressé, le Conseil d'Etat et le bureau de la commission des
+finances du Grand Conseil.
 2
 
 Le CCF signale au ministère public les infractions qui se poursuivent d'office
 et dont il a connaissance dans le cadre de ses activités.
-Rapport de gestion Art. 23
-et d'activité
-
 1
 
-Le CCF présente au Conseil d'Etat un rapport annuel de gestion. Ce
-rapport est communiqué au Grand Conseil.
+Rapport de gestion Art. 237)
+et d'activité
+
+Le CCF présente au Conseil d'Etat un rapport annuel de gestion.
+Ce rapport est communiqué au Grand Conseil.
 2
 
 Le CCF établit en outre un rapport annuel d'activité, qui est communiqué à
-chaque membre du Conseil d'Etat, au chancelier d'Etat et à la commission de
-gestion et des finances du Grand Conseil.
+chaque membre du Conseil d'Etat, au chancelier d'Etat et à la commission des
+finances du Grand Conseil.
 Consultation et
 publicité des
 documents
@@ -367,7 +380,7 @@ Modification du
 droit en vigueur
 
 Art. 25 Les modifications du droit en vigueur figurent en annexe.
-Art. 262)
+Art. 268)
 
 Entrée en vigueur
 
@@ -386,13 +399,15 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d’Etat le 4 décembre 2006.
-L’entrée en vigueur est fixée avec effet au 1er janvier 2007.
+L’entrée en vigueur est fixée avec effet au 1 er janvier 2007.
 
-2)
+6)
+7)
+8)
 
-er
-
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
 5
 
@@ -402,33 +417,33 @@ Annexe
 
 Modification du droit en vigueur
 Le droit en vigueur est modifié comme suit:
-1. Loi sur les finances, du 21 octobre 19803)
+1. Loi sur les finances, du 21 octobre 19809)
 Art. 48 à 57
 Abrogés
 2. Le terme "inspection des finances" est remplacé par celui de "contrôle
 cantonal des finances" dans les textes suivants:
-a) article 33, alinéa 2, de la loi sur la viticulture (LVit), du 30 juin 19764);
+a) article 33, alinéa 2, de la loi sur la viticulture (LVit), du 30 juin 1976 10);
 b) chiffre 3 de l'annexe intitulée "Liste des fonctions de l'administration
 cantonale incompatibles avec le mandat de député au Grand Conseil" à
-la loi sur les droits politiques (LDP), du 17 octobre 19845);
+la loi sur les droits politiques (LDP), du 17 octobre 1984 11);
 c) article 7, alinéa 1, lettre b, de la loi sur la haute surveillance de la gestion
 du Tribunal cantonal et l'exercice des autres compétences du Grand
 Conseil en matière judiciaire (loi sur la haute surveillance, LHS), du 27
-janvier 20046);
+janvier 200412);
 d) article 38, alinéa 2, du décret portant adhésion du canton de Neuchâtel à
 la convention visant à la création de la Haute école ARC NeuchâtelBerne-Jura et portant abrogation des dispositions légales relatives à la
-Haute école neuchâteloise (HEN), du 28 janvier 20047).
+Haute école neuchâteloise (HEN), du 28 janvier 200413).
 
-3)
-4)
-5)
-6)
-7)
-
-6
+9)
 
 RSN 601
 RSN 916.120
+11)
 RSN 141
+12)
 RSN 151.110
+13)
 RSN 416.67
+10)
+
+6
