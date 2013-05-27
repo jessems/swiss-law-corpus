@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.510.1"
 title: "Arrêté d'exécution de la loi concernant l'élimination des déchets animaux"
 lang: "fr"
-version: "2007-04-18"
-source: "https://www.lexfind.ch/tolv/57149/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/57151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10821"
 format: "pdf"
 ---
@@ -18,19 +18,19 @@ Arrêté d'exécution
 de la loi concernant l'élimination des déchets animaux
 
 Etat au
-18 avril 2007
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance fédérale concernant l'élimination des déchets animaux
 (OELDA), du 3 février 19931);
-vu la loi concernant l'élimination des déchets animaux, du 20 juin 19942);
+vu la loi concernant l'élimination des déchets animaux, du 20 juin 1994 2);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
 arrête:
 
 Section 1: Compétences
-Article premier3) Le Département de l'économie est l'autorité de surveillance
-en matière d'élimination de déchets animaux.
+Article premier3) Le Département de la gestion du territoire est l'autorité de
+surveillance en matière d'élimination de déchets animaux.
 Art. 2 Le vétérinaire cantonal est chargé d'exécuter et d'ordonner les
 mesures prévues dans les législations fédérale et cantonale sur l'élimination
 des déchets animaux.
@@ -54,7 +54,8 @@ RO 1993 920
 2)
 RSN 916.510
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
+N° 22) avec effet immédiat
 4)
 Teneur selon A du 24 avril 1996 (FO 1996 No 32) et A du 18 avril 2007 (FO 2007 N° 30)
 5)
@@ -174,7 +175,8 @@ neuchâteloise.
 11)
 
 Teneur selon A du 24 avril 1996 (FO 1996 No 32) et A du 18 avril 2007 (FO 2007 No 30)
-Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1er janvier 2006
+er
+Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 janvier 2006
 13)
 Abrogé par A du 18 avril 2007 (FO 2007 N° 30)
 14)
