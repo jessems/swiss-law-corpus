@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.115"
 title: "Loi sur le droit de pétition"
 lang: "fr"
-version: "2005-05-04"
-source: "https://www.lexfind.ch/tolv/55797/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/55800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10510"
 format: "pdf"
 ---
@@ -17,11 +17,14 @@ mars
 Loi
 sur le droit de pétition (LDPé)
 
+Etat au
+28 mai 2013
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 33 de la Constitution fédérale de la Confédération suisse, du 18 avril
 19991);
-vu l'article 21 de la Constitution de la République et Canton de Neuchâtel, du
-24 septembre 20002),
+vu l'article 21 de la Constitution de la République et Canton de Neuchâtel (Cst.
+NE), du 24 septembre 20002),
 sur la proposition de la commission législative, du 16 novembre 2004,
 décrète:
 
@@ -82,7 +85,9 @@ désagréments ni sanctions pour l'auteur-e de la pétition.
 
 Le contenu de la pétition ne bénéficie d'aucun privilège.
 
-FO 2005 No 22
+o
+
+FO 2005 N 22
 1)
 RS 101
 2)
@@ -95,8 +100,8 @@ Pétition
 inconvenante ou
 anonyme
 
-Art. 8 Les autorités ne tiennent pas compte d'une pétition ayant un caractère
-injurieux, diffamatoire ou incohérent ou d'une pétition anonyme.
+Art. 83) Si la pétition a un caractère injurieux, diffamatoire, incohérent ou est
+anonyme, les autorités la classent sans suite.
 
 Identité des
 pétitionnaires
@@ -110,9 +115,9 @@ pétitionnaires doit être tenue secrète.
 Pétition adressée
 au Grand Conseil
 
-Art. 10 Les pétitions adressées au Grand Conseil sont traitées conformément
-aux dispositions de la loi d'organisation du Grand Conseil (OGC), du 22 mars
-1993.
+Art. 104) Les pétitions adressées au Grand Conseil sont traitées
+conformément aux dispositions de la loi d'organisation du Grand Conseil
+(OGC), du 30 octobre 2012.
 
 Pétition adressée
 aux autorités
@@ -172,13 +177,11 @@ La réponse de l'autorité est communiquée au ou à la pétitionnaire.
 
 Si la pétition est collective, la réponse est communiquée à l'un ou l'une des
 pétitionnaires, à charge pour elle ou lui d'en informer les autres.
-Modification du
-droit antérieur
+Art. 165)
+Référendum
+facultatif
 
-Art. 16 La loi d'organisation du Grand Conseil (OGC), du 22 mars 19933), est
-modifiée comme suit:
-Art. 19a (nouveau)4)
-Art. 89, al. 4 (nouveau)5)
+Art. 17 La présente loi est soumise au référendum facultatif.
 
 3)
 4)
@@ -186,16 +189,11 @@ Art. 89, al. 4 (nouveau)5)
 
 2
 
-RSN 151.10
-Texte inséré dans ladite L
-Texte inséré dans ladite L
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+Abrogé par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 151.115
-Référendum
-facultatif
-
-Art. 17 La présente loi est soumise au référendum facultatif.
-
 Entrée en vigueur
 et promulgation
 
