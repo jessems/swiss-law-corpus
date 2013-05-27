@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.511"
 title: "Règlement concernant les loteries et le commerce professionnel des valeurs à lots"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61445/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/61447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11612"
 format: "pdf"
 ---
@@ -19,11 +19,10 @@ concernant les loteries
 et le commerce professionnel des valeurs à lots
 
 Etat au
-er
-1 janvier 2011
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 19231);
+vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 1923 1);
 vu l'ordonnance relative à la loi fédérale sur les loteries et les paris
 professionnels (OLLP), du 27 mai 19242);
 vu la loi cantonale concernant l'exécution de la loi fédérale du 8 juin 1923 sur
@@ -62,9 +61,7 @@ dépendre l'acquisition ou le montant des prix principalement du hasard ou
 de circonstances inconnues au participant;
 3. l'installation et l'exploitation d'appareils de vente ou de jeu qui ne distribuent
 ni argent ni objet en tenant lieu, si l'acquisition, la nature ou la valeur du prix
-o
-
-FO 2002 N 61
+FO 2002 No 61
 1)
 RS 935.51
 2)
@@ -96,10 +93,11 @@ autres jeux semblables;
 b) les loteries visant un but d'utilité publique ou de bienfaisance.
 2
 
-A titre exceptionnel, le Département de l'économie (ci-après: le département)
-peut autoriser les organisateurs des loteries mentionnées sous lettre b cidevant à délivrer des lots en espèces, pour autant que le produit de la loterie
-soit affecté à des buts d'intérêt général. Les loteries dont il s'agit seront alors
-placées sous la surveillance et le contrôle du département.
+A titre exceptionnel, le Département de la gestion du territoire (ci-après: le
+département) peut autoriser les organisateurs des loteries mentionnées sous
+lettre b ci-devant à délivrer des lots en espèces, pour autant que le produit de
+la loterie soit affecté à des buts d'intérêt général. Les loteries dont il s'agit
+seront alors placées sous la surveillance et le contrôle du département.
 Opérations
 interdites
 
@@ -144,7 +142,8 @@ qualifiées "jeux de lotos et autres jeux semblables" est le Conseil communal.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
+N° 22) avec effet immédiat
 
 933.511
 2
@@ -207,14 +206,16 @@ Conseil communal.
 Les demandes d'autorisation de loteries doivent comporter le plan de la loterie
 et fournir à l'autorité tous les renseignements qui lui sont nécessaires pour se
 prononcer en connaissance de cause (cf. art. 14 du présent règlement).
-Limitation
 
 3
 
 933.511
+Limitation
+
 Art. 13 Toute personne qui a été autorisée à organiser une loterie d'utilité
 publique ou de bienfaisance ne peut obtenir une nouvelle autorisation s'il ne
 s'est pas écoulé un délai d'un an depuis le tirage de la dernière.
+
 Conditions
 
 Art. 14 1Les autorisations d'organiser et d'exploiter des loteries sont délivrées
@@ -339,7 +340,7 @@ au point de vue de leurs capacités commerciales;
 933.511
 3. le requérant doit fournir un dépôt de sûreté en titres ou en espèces, pour un
 montant déterminé dans chaque cas par le département;
-4. il doit verser à l'Etat un émolument personnel annuel de 500 à 2000 francs
+4. il doit verser à l'Etat un émolument personnel annuel de 500 à 2.000 francs
 et, éventuellement, de 50 francs par aide ou agent autorisé;
 5. il ne doit pas se référer à l'autorisation accordée, ni dans des imprimés
 commerciaux, ni dans des annonces, prospectus ou autres moyens de
