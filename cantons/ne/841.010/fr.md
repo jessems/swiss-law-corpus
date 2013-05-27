@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.010"
 title: "Règlement d'exécution de la loi sur l'aide au logement"
 lang: "fr"
-version: "2011-01-24"
-source: "https://www.lexfind.ch/tolv/63789/fr"
+version: "2013-05-28"
+source: "https://www.lexfind.ch/tolv/63790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12182"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur l'aide au logement
 
 Etat au
-24 janvier 2011
+28 mai 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide au logement (LAL2), du 30 janvier 20081),
@@ -51,7 +51,7 @@ vacances.
 Autorités
 compétentes
 
-Art. 3 1Le Conseil d'Etat détermine, sur proposition de l'office cantonal du
+Art. 3 2) 1Le Conseil d'Etat détermine, sur proposition de l'office cantonal du
 logement, le loyer abordable en fonction de la région, du nombre de pièces,
 des normes de l'aide sociale, des critères de l'office fédéral du logement, ainsi
 que des organes faîtiers des maîtres d'ouvrage d'utilité publique.
@@ -61,7 +61,7 @@ Département
 2
 
 Le département compétent, au sens de l'article 34 de la loi, est le
-Département de la gestion du territoire.
+Département de la santé et des affaires sociales.
 3
 
 Il exerce les attributions que lui confèrent la loi et ses dispositions d'exécution
@@ -72,12 +72,13 @@ logement
 Art. 4 Le département assume ses tâches par l'office cantonal du logement.
 L'office du logement est, dans les limites fixées à l'article 34, alinéa 2, de la loi,
 l'autorité compétente au sens du présent règlement.
-
 o
 
 FO 2008 N 58
 1)
 RSN 841.00
+2)
+Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
 
 1
 
@@ -86,8 +87,8 @@ Commission
 cantonale du
 logement
 
-Art. 5 1La commission cantonale du logement est présidée par le chef du
-Département de la gestion du territoire.
+Art. 53) 1La commission cantonale du logement est présidée par le chef du
+Département de la santé et des affaires sociales.
 2
 
 Le secrétariat de la commission est assuré par l'office cantonal du logement.
@@ -156,24 +157,27 @@ solidaires.
 
 Prêts
 
-Art. 102) 1Dans la mesure où un maître d'ouvrage d'utilité publique ne peut
+Art. 104) 1Dans la mesure où un maître d'ouvrage d'utilité publique ne peut
 assurer la part du financement permettant d'obtenir un crédit auprès d'un
 institut financier, l'Etat peut octroyer des prêts garantis par gage immobilier.
 2
 
 Le prêt se monte au maximum à 20% de la totalité du coût de l'opération,
 terrain compris, estimé à la valeur réelle.
+
+3)
+4)
+
+2
+
+Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
+Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
+
+841.010
 3
 
 Le taux du prêt peut être fixé jusqu'à concurrence du taux d'intérêt de
 référence.
-2)
-
-2
-
-Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
-
-841.010
 4
 
 Les prêts octroyés par l'Etat ont une durée, en principe, de 25 ans.
@@ -181,7 +185,7 @@ Les prêts octroyés par l'Etat ont une durée, en principe, de 25 ans.
 Prise en charge
 d'intérêts
 
-Art. 113) 1Lors de rénovations d'immeubles, l'Etat peut prendre en charge tout
+Art. 115) 1Lors de rénovations d'immeubles, l'Etat peut prendre en charge tout
 ou partie des intérêts du crédit accordé à un maître d'ouvrage d'utilité publique,
 pour une durée de 20 ans au maximum.
 2
@@ -198,10 +202,11 @@ sociales de la valeur totale.
 
 Les parts sociales sont évaluées à la valeur nominale.
 
-Aides individuelles
-
-Art. 13 Le Conseil d’Etat définit les conditions d’accès à l’aide individuelle au
+Le Conseil d’Etat définit les conditions d’accès à l’aide individuelle au
 logement en fonction des critères suivants:
+
+Aides individuelles Art. 13
+
 a) le degré d’occupation du logement;
 b) le montant maximum du loyer;
 c) le taux de pénurie de logement dans la commune concernée;
@@ -247,13 +252,14 @@ particuliers, sous forme de droit de superficie, peuvent bénéficier des aides 
 l'Etat si la rente afférente au droit de superficie est conforme à l'article 8 du
 présent règlement.
 
-3)
+5)
 
 Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
 
 3
 
 841.010
+
 Fonds propres
 
 Art. 17 Les fonds propres de la coopérative d’habitation ou de la fondation
@@ -332,14 +338,14 @@ renseignement utiles dans le cadre de l'étude de la requête préalable.
 
 Le projet doit répondre aux directives techniques prévues aux articles 14 et 18
 du présent règlement.
-4
-
-Toute modification apportée au projet avant la mise à l'enquête doit être
-approuvée par l'office.
 
 4
 
 841.010
+4
+
+Toute modification apportée au projet avant la mise à l'enquête doit être
+approuvée par l'office.
 Examen
 
 Art. 23
@@ -354,7 +360,7 @@ Il peut mandater une commission ad hoc pour l’examen préalable.
 
 Requête définitive
 
-Art. 244) 1La requête définitive est accompagnée d'un dossier comprenant les
+Art. 246) 1La requête définitive est accompagnée d'un dossier comprenant les
 pièces suivantes:
 a) une copie du permis de construire définitif et exécutoire; l'ouvrage autorisé
 doit répondre aux directives techniques prévues par l'article 13 du présent
@@ -385,7 +391,7 @@ Toute modification ultérieure des plans doit être approuvée par l'office
 cantonal du logement avant l'exécution des travaux.
 Décision
 
-Art. 255) 1L'Etat décide du type d'aide(s) accordée(s) au sens du chapitre 2 du
+Art. 257) 1L'Etat décide du type d'aide(s) accordée(s) au sens du chapitre 2 du
 présent règlement.
 2
 
@@ -398,23 +404,22 @@ L'Etat peut, exceptionnellement, augmenter sa participation à 15% au
 maximum lorsque l'abaissement normalement consenti s'avère insuffisant en
 raison de circonstances conjoncturelles ou de conditions de construction et de
 rénovation particulièrement défavorables.
-Fixation du revenu
-locatif
 
-Art. 266) Le revenu locatif initial des immeubles aidés par l'Etat est fixé, en
-principe annuellement, par l'office cantonal du logement et ne peut être
-supérieur aux éléments suivants:
-4)
-5)
 6)
+7)
 
-Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
 Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
 Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
 
 5
 
 841.010
+Fixation du revenu
+locatif
+
+Art. 268) Le revenu locatif initial des immeubles aidés par l'Etat est fixé, en
+principe annuellement, par l'office cantonal du logement et ne peut être
+supérieur aux éléments suivants:
 a) l'intérêt des fonds propres est fixé par l'office en fonction de son
 appréciation du marché; il ne peut toutefois excéder de plus de 1% celui du
 taux hypothécaire de référence;
@@ -424,6 +429,7 @@ c) un amortissement d'au moins 1% du capital emprunté ou, en cas de prise
 en charge d'intérêts, selon le contrat de prêt hypothécaire;
 d) un quota de 1,7% du décompte final, représentant notamment les frais
 d'entretien et d'administration, les impôts, ainsi que les assurances.
+
 Fonds de
 régulation des
 loyers
@@ -445,8 +451,8 @@ L'Etat peut édicter des directives sur la gestion du fonds.
 Surveillance des
 loyers
 
-Art. 287) 1Le revenu locatif ne peut être modifié sans l'autorisation du
-Département de la gestion du territoire.
+Art. 289) 1Le revenu locatif ne peut être modifié sans l'autorisation du
+Département de la santé et des affaires sociales.
 2
 
 La décision de l'Etat en matière d'application de la dégressivité des aides
@@ -477,19 +483,23 @@ immeubles.
 
 Le gérant doit avoir son siège ou son domicile dans le canton de Neuchâtel,
 sauf dérogation expresse accordée par l'office.
+
+8)
+9)
+
+6
+
+Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
+Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat et A provisoire du 28
+mai 2013 (FO 2013 N° 22) avec effet immédiat
+
+841.010
 Comptabilité
 
 Art. 31 1Les bénéficiaires de l'aide des pouvoirs publics transmettent,
 annuellement, à l'office cantonal du logement l’état locatif, le décompte de
 gérance, le bilan, le compte d'exploitation, le compte de pertes et profits et les
 pièces justificatives.
-7)
-
-6
-
-Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
-
-841.010
 2
 
 Les personnes morales bénéficiaires de l'aide tiennent la comptabilité en
@@ -519,7 +529,7 @@ CHAPITRE 6
 Dispositions finales
 Entrée en vigueur
 
-Art. 34 1Le présent règlement entre en vigueur le 1er janvier 2009, sous
+Art. 34 1Le présent règlement entre en vigueur le 1 er janvier 2009, sous
 réserve de l’article 13 "Aides individuelles".
 2
 
