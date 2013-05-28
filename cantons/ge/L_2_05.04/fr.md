@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.04"
 title: "Règlement sur l'utilisation des eaux superficielles et souterraines"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/176244/fr"
+version: "2013-05-29"
+source: "https://www.lexfind.ch/tolv/176245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31496"
 format: "pdf"
 ---
@@ -25,20 +25,18 @@ vu les articles 1 et 27 à 42 de la loi sur les eaux, du 5 juillet 1961,
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Autorité compétente
-1 Le département de l'intérieur et de la mobilité est compétent en matière d'eau superficielle (notamment lac, cours d'eaux, étangs, fossés, réseaux de drainage).
-2 Le département chargé de l'environnement est compétent en matière d'eau souterraine (nappes d'eau souterraines superficielles et profondes).
-Art. 2 Requête obligatoire
-1 Nul ne peut procéder au pompage, au captage et à la dérivation de l'eau dans les eaux superficielles du domaine public ou privé sans avoir adressé une requête auprès du
-département de l'intérieur et de la mobilité et obtenu une autorisation ou une concession.
-2 Nul ne peut procéder au pompage, au captage et à la dérivation de l'eau dans les eaux souterraines du domaine public ou privé sans avoir adressé une requête auprès du
-département chargé de l'environnement et obtenu une autorisation ou une concession.
-3 Nul ne peut non plus procéder à des forages, exécuter une construction ou des travaux, d'une part atteignant le niveau maximum des eaux souterraines du domaine public, d'autre
-part situés dans des zones où la nappe est dépourvue de protection, sans avoir adressé une requête auprès du département chargé de l'environnement et obtenu une autorisation.
-4 Demeurent réservés les prélèvements d'eau dans les eaux souterraines qui font l'objet d'une procédure en autorisation au sens de la loi sur les gravières et exploitations assimilées,
+Art. 1 (2) Autorité compétente
+Le département de l'intérieur, de la mobilité et de l'environnement (ci-après : département) est compétent en matière d'eau superficielle (notamment lac, cours d'eau, étangs et réseaux
+de drainage) et d'eau souterraine (nappes d'eau superficielles et profondes).
+Art. 2 (2) Requête obligatoire
+1 Nul ne peut procéder au pompage, au captage et à la dérivation de l'eau dans les eaux superficielles ou souterraines du domaine public ou privé sans avoir adressé une requête
+auprès du département et obtenu une autorisation ou une concession.
+2 Nul ne peut non plus procéder à des forages, exécuter une construction ou des travaux, d'une part atteignant le niveau maximum des eaux souterraines du domaine public, d'autre
+part situés dans des zones où la nappe est dépourvue de protection, sans avoir adressé une requête auprès du département et obtenu une autorisation.
+3 Demeurent réservés les prélèvements d'eau dans les eaux souterraines qui font l'objet d'une procédure en autorisation au sens de la loi sur les gravières et exploitations assimilées,
 du 28 octobre 1999.
-Art. 3 Pièces à fournir pour les prélèvements
-Le requérant remet au département compétent, en 4 exemplaires, après les avoir signés :
+Art. 3 (2) Pièces à fournir pour les prélèvements
+Le requérant remet au département, en 4 exemplaires, après les avoir signés :
 a) une requête avec indication des motifs, notamment le but de l'installation et les méthodes de travail envisagées;
 b) un plan de situation de l'installation projetée au 1:2500 e ;
 c) les plans et coupes de construction des installations fixes ou mobiles, y compris les points de prélèvement et de rejet;
@@ -55,50 +53,46 @@ Art. 5 Utilisation hydraulique
 par le Grand Conseil.
 2 Une utilisation de l'eau comme force hydraulique d'une puissance inférieure à 1 MW et d'une durée de moins de 25 ans doit faire l'objet d'une concession délivrée par le Conseil
 d'Etat.
-3 Pour les installations de peu d'importance, c'est-à-dire d'une puissance inférieure à 100 KW, l'utilisation peut faire l'objet d'une autorisation du département de l'intérieur et de la
-mobilité.
+3 Pour les installations de peu d'importance, c'est-à-dire d'une puissance inférieure à 100 KW, l'utilisation peut faire l'objet d'une autorisation du département. (2)
 Art. 6 Utilisation hydrothermique
 1 Toute utilisation de l'eau à des fins hydrothermiques d'une capacité égale ou supérieure à 10 000 litres/minute est soumise, quelle que soit sa durée, à une concession délivrée par le
 Conseil d'Etat.
-2 Pour les installations de peu d'importance, à savoir les installations d'une capacité inférieure à 10 000 litres/minute, elles sont soumises à une autorisation délivrée par le département
-de l'intérieur et de la mobilité.
+2 Pour les installations de peu d'importance, à savoir les installations d'une capacité inférieure à 10 000 litres/minute, elles sont soumises à une autorisation délivrée par le
+département.(2)
 Art. 7 Utilisation industrielle ou agricole
 1 Toute utilisation de l'eau à des fins agricoles ou industrielles d'une capacité égale ou supérieure à 10 000 litres/minute est soumise, quelle que soit sa durée, à une concession délivrée
 par le Conseil d'Etat.
-2 Pour les installations de peu d'importance, à savoir d'une capacité inférieure à 10 000 litres/minute, elles sont soumises à une autorisation délivrée par le département de l'intérieur et
-de la mobilité.
+2 Pour les installations de peu d'importance, à savoir d'une capacité inférieure à 10 000 litres/minute, elles sont soumises à une autorisation délivrée par le département. (2)
 
 Section 2 Eaux souterraines
 Art. 8 Forage
-1 Les forages destinés notamment à la recherche géotechnique, d'une profondeur supérieure à 400 m, doivent faire l'objet d'une autorisation du département chargé de
-l'environnement. Les forages d'une profondeur inférieure ou égale à 400 m doivent être déclarés par l'entreprise exécutante audit département 48 heures au moins avant le début des
-travaux et peuvent être entrepris alors sans autorisation formelle de ce dernier, sous réserve de l'application de l'article 2, alinéa 3. Les résultats de ces forages doivent être transmis au
-département chargé de l’environnement dans un délai maximum de 3 ans après la réalisation du forage.
-2 S'il s'agit de capter l'eau potable ou si le projet de construction est situé au-dessus d'une nappe d'eau du domaine public, le département chargé de l'environnement peut toujours
-ordonner, aux frais du requérant, des sondages préalables pour préciser les conditions géologiques locales, le niveau et la qualité des eaux.
+1 Les forages destinés notamment à la recherche géotechnique, d'une profondeur supérieure à 400 m, doivent faire l'objet d'une autorisation du département. Les forages d'une
+profondeur inférieure ou égale à 400 m doivent être déclarés par l'entreprise exécutante au département 48 heures au moins avant le début des travaux et peuvent être entrepris alors
+sans autorisation formelle de ce dernier, sous réserve de l'application de l'article 2, alinéa 3. Les résultats de ces forages doivent être transmis au département dans un délai maximum
+de 3 ans après la réalisation du forage.(2)
+2 S'il s'agit de capter l'eau potable ou si le projet de construction est situé au‑dessus d'une nappe d'eau du domaine public, le département peut toujours ordonner, aux frais du
+requérant, des sondages préalables pour préciser les conditions géologiques locales, le niveau et la qualité des eaux.(2)
 3 Les tubes piézométriques de contrôle des niveaux des nappes du domaine public doivent être installés de façon à éviter toute pollution; ils sont munis d'un bouchon comportant un
 blocage ou une serrure.
-4 Les forages destinés à l'utilisation géothermique (pompe à chaleur) doivent être déclarés par l'entreprise exécutante au département chargé de l’environnement 48 heures au moins
-avant le début des travaux. Les forages font l'objet d'un suivi et d'un rapport géologique décrivant les terrains traversés, transmis au département chargé de l’environnement au plus tard
-1 mois après la fin des travaux.
+4 Les forages destinés à l'utilisation géothermique (pompe à chaleur) doivent être déclarés par l'entreprise exécutante au département 48 heures au moins avant le début des travaux.
+Les forages font l'objet d'un suivi et d'un rapport géologique décrivant les terrains traversés, transmis au département au plus tard 1 mois après la fin des travaux.(2)
 Art. 9 Captage d'eau souterraine
 1 Tout captage d'eau dans une nappe souterraine du domaine public au moyen d'une installation permettant de débiter plus de 300 litres/minute est soumis à une concession délivrée
 par le Conseil d'Etat.
-2 Pour les installations de peu d'importance, à savoir d'une capacité inférieure ou égale à 300 litres/minute, elles sont soumises à une autorisation du département chargé de
-l'environnement.
-Art. 10 Travaux et constructions atteignant les eaux souterraines
+2 Pour les installations de peu d'importance, à savoir d'une capacité inférieure ou égale à 300 litres/minute, elles sont soumises à une autorisation du département. (2)
+Art. 10(2) Travaux et constructions atteignant les eaux souterraines
 Lorsqu'il apparaît que les travaux ou constructions faisant l'objet d'une requête, au sens de l'article 2, en matière d'eaux souterraines peuvent nuire à la qualité des eaux souterraines,
-aux possibilités naturelles d'écoulement ou provoquer des variations de niveau, le département chargé de l'environnement écarte la requête, exige la modification du projet ou impose
-des précautions spéciales pendant les travaux.
+aux possibilités naturelles d'écoulement ou provoquer des variations de niveau, le département écarte la requête, exige la modification du projet ou impose des précautions spéciales
+pendant les travaux.
 
 Chapitre III Procédure
 Art. 11 Conditions
 1 L'autorisation ou la concession peut être soumise à des conditions, notamment le montage d'un appareil de contrôle de débit, ou des garanties afin d'assumer le contrôle des
 contraintes imposées ou de veiller à une utilisation parcimonieuse et rationnelle de l'eau.
-
 2 Pour l'utilisation des nappes d'eau souterraines du domaine public, l'autorisation ou la concession peut prescrire toutes les mesures de sécurité concernant l'exploitation de
 l'installation, la variation admissible de niveau et de débit de l'eau souterraine, la zone de protection et, d'une manière générale, toutes autres mesures propres à sauvegarder l'intérêt
 public ou les intérêts existants.
+
 Art. 12 Enquête publique
 1 Les requêtes, les autorisations et les concessions sont publiées dans la Feuille d'avis officielle.
 2 Les demandes de concession sont soumises à une enquête publique d'une durée de 30 jours au moins, affichées dans la ou les communes intéressées et insérées au moins 2 fois
@@ -126,9 +120,9 @@ l'autorité compétente.
 2 Une fois concédé, le droit d'utilisation ne peut être retiré avant l'expiration de la concession, sauf si les installations n'offrent plus les garanties nécessaires à la protection des nappes
 ou sauf pour cause d'utilité publique et moyennant indemnité.
 Art. 18 Suspension
-1 Le département compétent suspend immédiatement et pour une durée indéterminée une autorisation ou une concession lorsque la qualité biologique ou hygiénique de l'eau et/ou le
-débit du cours d'eau sont jugés insuffisants ou en cas de conditions naturelles défavorables de la nappe souterraine, telles qu'un abaissement important du niveau de la nappe.
-2 Si la durée de la suspension est inférieure à un mois, celle-ci n'entraîne aucun remboursement de taxe.
+1 Le département suspend immédiatement et pour une durée indéterminée une autorisation ou une concession lorsque la qualité biologique ou hygiénique de l'eau et/ou le débit du
+cours d'eau sont jugés insuffisants ou en cas de conditions naturelles défavorables de la nappe souterraine, telles qu'un abaissement important du niveau de la nappe.(2)
+2 Si la durée de la suspension est inférieure à 1 mois, celle-ci n'entraîne aucun remboursement de taxe.
 3 Si, par suite de conditions naturelles défavorables, des mesures de restrictions sont imposées dans des installations faisant l'objet d'une concession, pour assurer en premier lieu la
 distribution d'eau potable, ces restrictions ne peuvent donner droit à une indemnité.
 Art. 19 Installations
@@ -170,19 +164,19 @@ Art. 26 Exigibilité
 1 L'émolument administratif est exigible à la délivrance de l'autorisation ou de la concession.
 2 L'exigibilité de la redevance annuelle est fixée dans l'autorisation ou la concession.
 3 Si l'émolument administratif ou la redevance annuelle n'est pas acquitté après sommation, l'autorisation ou la concession peut être retirée et l'installation démontée.
-Art. 27 Relevés des prélèvements
-1 Pour les prélèvements dans les eaux superficielles, le département de l'intérieur et de la mobilité peut exiger du bénéficiaire d'une autorisation ou d'une concession de transmettre le
-relevé des prélèvements selon des modalités à définir.
+Art. 27(2) Relevés des prélèvements
+1 Pour les prélèvements dans les eaux superficielles, le département peut exiger du bénéficiaire d'une autorisation ou d'une concession de transmettre le relevé des prélèvements
+selon des modalités à définir.
 2 Pour les prélèvements d'eau dans les eaux souterraines, le bénéficiaire d'une autorisation ou d'une concession transmet, au moins une fois par année, le relevé des prélèvements et
-est responsable à l'égard du département chargé de l'environnement de l'exactitude des relevés fournis et des compteurs.
+est responsable à l'égard du département de l'exactitude des relevés fournis et des compteurs.
 
 Chapitre V Contrôle
-Art. 28 Registres des droits d'eau
-Le département de l'intérieur et de la mobilité et le département chargé de l'environnement tiennent chacun un registre des autorisations et concessions délivrées selon leur
-compétence. Ces registres sont accessibles au public.
+
+Art. 28(2) Registres des droits d'eau
+Le département tient des registres des autorisations et concessions délivrées. Ces registres sont accessibles au public.
 Art. 29 Secteurs de protection des eaux
 1 En dehors des zones de protection des captages et des zones réservées à la réalimentation artificielle des nappes (zone S), le canton est divisé en 3 secteurs de protection des eaux
-(secteurs Au, Ao et B). Ces secteurs sont définis par la carte de protection des eaux établie par le département chargé de l'environnement, disponible auprès de celui-ci.
+(secteurs Au, Ao et B). Ces secteurs sont définis par la carte de protection des eaux établie par le département et disponible auprès de celui-ci.(2)
 2 La carte de protection des eaux est également prise en considération pour tous les autres cas nécessitant la protection des eaux souterraines du domaine public contre les pollutions.
 3 La carte de protection des eaux est approuvée par le Conseil d'Etat.
 Art. 30 Contrôle des prélèvements
@@ -214,8 +208,11 @@ Entrée en vigueur
 23.09.2010
 
 14.12.2011
+22.05.2013
 
 01.01.2012
+29.05.2013
 
-Modification :
+Modifications :
 1. n.t. : 23/1b
+2. n.t. : 1, 2, 3, 5/3, 6/2, 7/2, 8/1, 8/2, 8/4, 9/2, 10, 18/1, 27, 28, 29/1
