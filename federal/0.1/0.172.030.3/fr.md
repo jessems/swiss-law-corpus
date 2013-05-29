@@ -4,8 +4,8 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Convention européenne du 7 juin 1968 relative à la suppression de la légalisation des actes établis par les agents diplomatiques ou consulaires"
 lang: "fr"
-version: "2006-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20060302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20060302-fr-pdf-a.pdf"
+version: "2013-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20130530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20130530-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,18 +21,18 @@ Approuvée par l’Assemblée fédérale le 18 mars 19701
 Instrument de ratification déposé par la Suisse le 19 août 1970
 Entrée en vigueur pour la Suisse le 20 novembre 1970
 
-(Etat le 30 mai 2006)
+(Etat le 30 mai 2013)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses Membres;
-Considérant que les relations entre les Etats membres, ainsi qu’entre leurs agents
+considérant que les relations entre les Etats membres, ainsi qu’entre leurs agents
 diplomatiques ou consulaires, sont de plus en plus fondées sur une confiance réciproque;
-Considérant que la suppression de la légalisation tend à renforcer les liens entre les
+considérant que la suppression de la légalisation tend à renforcer les liens entre les
 Etats membres en permettant l’utilisation de documents étrangers au même titre que
 ceux qui émanent des autorités nationales;
-Convaincus de la nécessité de supprimer l’exigence de la légalisation des actes établis par leurs agents diplomatiques ou consulaires,
-Sont convenus de ce qui suit:
+convaincus de la nécessité de supprimer l’exigence de la légalisation des actes établis par leurs agents diplomatiques ou consulaires,
+sont convenus de ce qui suit:
 Art. 1
 La légalisation, au sens de la présente Convention, ne recouvre que la formalité destinée à attester la véracité de la signature apposée sur un acte, la qualité en laquelle
 le signataire de l’acte a agi et, le cas échéant, l’identité du sceau ou timbre dont cet
@@ -53,7 +53,7 @@ RO 1970 1205
 
 0.172.030.3
 
-Légalisation. Computation des délais. Responsabilité de l'Etat
+Légalisation. Computation des délais. Responsabilité de l’Etat
 
 2. Elle s’applique également aux déclarations officielles, telles que mentions
 d’enregistrement, visas pour date certaine et certifications de signature, apposés par
@@ -128,19 +128,22 @@ certifiée conforme à chacun des Etats signataires et adhérents.
 
 0.172.030.3
 
-Légalisation. Computation des délais. Responsabilité de l'Etat
+Légalisation. Computation des délais. Responsabilité de l’Etat
 
-Champ d’application le 2 mars 20062
+Champ d’application le 30 mai 20132
 Etats parties
 
 Ratification
 Acceptation (A)
 Adhésion (a)
 
-Allemagne
+Entrée en vigueur
+
+Allemagne*
 Autriche
 Chypre
 Espagne
+Estonie
 France
 Grèce
 Irlande
@@ -150,12 +153,16 @@ Luxembourg
 Moldova
 Norvège
 Pays-Bas
-Antilles néerl., Suriname,
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pologne
 Portugal
 République tchèque
-Royaume-Uni
+Roumanie
+Royaume-Uni*
 Guernesey, Jersey
 Ile de Man
 Suède
@@ -166,6 +173,7 @@ Turquie
 9 avril
 16 avril
 10 juin
+16 mars
 13 mai
 22 février
 8 décembre
@@ -175,28 +183,14 @@ Turquie
 30 mai
 19 juin
 9 juillet
-9 juillet
 24 décembre
-11 janvier
-13 décembre
-24 juin
-24 septembre
-9 septembre
-24 septembre
-27 septembre
-19 août
-22 juin
-
-2
-
-4
-
-Entrée en vigueur
+9 juillet
 
 1971
 1973
 1969
 1982
+2011
 1970 A
 1979
 1998
@@ -206,22 +200,14 @@ Entrée en vigueur
 2002
 1981
 1970
-1970
 1985
-1995
-1982
-1998
-1969
-1971
-1969
-1973
 1970
-1987
 
 19 septembre
 10 juillet
 14 août
 11 septembre
+17 juin
 14 août
 23 mai
 9 mars
@@ -231,22 +217,14 @@ Entrée en vigueur
 31 août
 20 septembre
 10 octobre
-10 octobre
 1er janvier
-12 avril
-14 mars
-25 septembre
-14 août
-9 septembre
-14 août
-28 décembre
-20 novembre
-23 septembre
+10 octobre
 
 1971
 1973
 1970
 1982
+2011
 1970
 1979
 1999
@@ -256,11 +234,54 @@ Entrée en vigueur
 2002
 1981
 1970
-1970
 1986
+1970
+
+9 juillet
+9 juillet
+11 janvier
+13 décembre
+24 juin
+2 janvier
+24 septembre
+9 septembre
+24 septembre
+27 septembre
+19 août
+22 juin
+
+1970
+1970
+1995
+1982
+1998
+2012
+1969
+1971
+1969
+1973
+1970
+1987
+
+10 octobre
+10 octobre
+12 avril
+14 mars
+25 septembre
+3 avril
+14 août
+9 septembre
+14 août
+28 décembre
+20 novembre
+23 septembre
+
+1970
+1970
 1995
 1983
 1998
+2012
 1970
 1971
 1970
@@ -268,5 +289,17 @@ Entrée en vigueur
 1970
 1987
 
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
+Les textes en français et en anglais pourront être consultés à l'adresse du site Internet du
+Conseil de l'Europe : http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+2
+
+4
+
+RO 1976 1495, 1979 2106, 1982 2073, 1983 1174, 1988 569, 2001 466, 2006 2017,
+2013 1583.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv/index_t.html.)
+(www.dfae.admin.ch/traites).

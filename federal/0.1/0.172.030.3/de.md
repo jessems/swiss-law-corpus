@@ -4,8 +4,8 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Europäisches Übereinkommen vom 7. Juni 1968 zur Befreiung der von diplomatischen oder konsularischen Vertretern errichteten Urkunden von der Beglaubigung"
 lang: "de"
-version: "2006-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20060302/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20060302-de-pdf-a.pdf"
+version: "2013-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20130530/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20130530-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19702
 Schweizerische Ratifikationsurkunde hinterlegt am 19. August 1970
 In Kraft getreten für die Schweiz am 20. November 1970
 
-(Stand am 30. Mai 2006)
+(Stand am 30. Mai 2013)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnet
 haben,
@@ -67,8 +67,7 @@ Jede Vertragspartei befreit die Urkunden und Bescheinigungen, auf die diese Übe
 Art. 4
 1. Jede Vertragspartei trifft die notwendigen Massnahmen, um zu vermeiden, dass
 ihre Behörden die Beglaubigung in Fällen vornehmen, in denen dieses Übereinkommen deren Abschaffung vorsieht.
-2. Jede Vertragspartei stellt, soweit erforderlich, die Prüfung der Echtheit der
-Urkunden sicher, auf die dieses Übereinkommen anzuwenden ist. Für diese Prüfung
+2. Jede Vertragspartei stellt, soweit erforderlich, die Prüfung der Echtheit der Urkunden sicher, auf die dieses Übereinkommen anzuwenden ist. Für diese Prüfung
 werden Gebühren oder Auslagen irgendwelcher Art nicht erhoben; sie wird so schnell
 wie möglich vorgenommen.
 Art. 5
@@ -128,27 +127,27 @@ Zu Urkund dessen haben die hiezu gehörig befugten Unterzeichneten dieses Übere
 Geschehen zu London am 7. Juni 1968, in englischer und französischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer einzigen Ausfertigung,
 die im Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europarates
-übermittelt allen Unterzeichnerstaaten und beitretenden Staaten beglaubigte
-Abschriften.
+übermittelt allen Unterzeichnerstaaten und beitretenden Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 4
 
+0.172.030.3
+
 Befreiung der von diplomatischen und konsularischen Vertretern
 errichteten Urkunden
 
-0.172.030.3
-
-Geltungsbereich am 2. März 20063
+Geltungsbereich am 30. Mai 20133
 Vertragsstaaten
 
 Ratifikation
 Annahme (A)
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Deutschland
+Deutschland*
+Estland
 Frankreich
 Griechenland
 Irland
@@ -158,18 +157,21 @@ Luxemburg
 Moldau
 Niederlande
 Aruba
-Niederländische Antillen
-Suriname
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Österreich
 Polen
 Portugal
+Rumänien
 Schweden
 Schweiz
 Spanien
 Tschechische Republik
 Türkei
-Vereinigtes Königreich
+Vereinigtes Königreich*
 Guernsey
 Insel Man
 Jersey
@@ -177,6 +179,8 @@ Zypern
 
 18. Juni
 1971
+16. März
+2011
 13. Mai
 1970 A
 22. Februar
@@ -194,32 +198,10 @@ Zypern
 24. Dezember 1985
 9. Juli
 1970
-9. Juli
-1970
-19. Juni
-1981
-9. April
-1973
-11. Januar
-1995
-13. Dezember 1982
-27. September 1973
-19. August
-1970
-10. Juni
-1982
-24. Juni
-1998
-22. Juni
-1987
-24. September 1969
-9. September 1971
-24. September 1969
-9. September 1971
-16. April
-1969
 
 19. September 1971
+17. Juni
+2011
 14. August
 1970
 23. Mai
@@ -240,6 +222,38 @@ Zypern
 1986
 10. Oktober
 1970
+
+9. Juli
+1970
+9. Juli
+1970
+19. Juni
+1981
+9. April
+1973
+11. Januar
+1995
+13. Dezember 1982
+2. Januar
+2012
+27. September 1973
+19. August
+1970
+10. Juni
+1982
+24. Juni
+1998
+22. Juni
+1987
+24. September 1969
+9. September 1971
+24. September 1969
+9. September 1971
+16. April
+1969
+
+10. Oktober
+1970
 10. Oktober
 1970
 20. September 1981
@@ -249,6 +263,8 @@ Zypern
 1995
 14. März
 1983
+3. April
+2012
 28. Dezember 1973
 20. November 1970
 11. September 1982
@@ -263,10 +279,18 @@ Zypern
 14. August
 1970
 
+*
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden weder in der AS noch der SR veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+
 3
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv/index_t.html).
+AS 1976 1495, 1979 2106, 1982 2073, 1983 1174, 1988 569, 2001 466, 2006 2017 und
+2013 1583. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
