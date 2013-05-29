@@ -4,8 +4,8 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Convenzione europea del 7 giugno 1968 sulla soppressione della legalizzazione di atti compilati dagli agenti diplomatici o consolari"
 lang: "it"
-version: "2006-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20060302/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20060302-it-pdf-a.pdf"
+version: "2013-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20130530/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20130530-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 18 marzo 19702
 Istrumento di ratificazione depositato dalla Svizzera il 19 agosto 1970
 Entrata in vigore per la Svizzera il 20 novembre 1970
 
-(Stato 30 maggio 2006)
+(Stato 30 maggio 2013)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 considerando che il Consiglio d’Europa persegue lo scopo di consolidare i vincoli tra
@@ -135,16 +135,20 @@ copia certificata conforme a ciascuno degli Stati che hanno firmato la presente 
 
 Abolizione per gli atti di agenti diplomatici o consolari
 
-Campo d’applicazione il 2 marzo 20063
+Campo d’applicazione il 30 maggio 20133
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
 Austria
+Ceca, Repubblica
 Cipro
+Estonia
 Francia
-Germania
+Germania*
 Grecia
 Irlanda
 Italia
@@ -153,23 +157,27 @@ Lussemburgo
 Moldova
 Norvegia
 Paesi Bassi
-Antille olandesi
 Aruba
-Suriname
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia
 Portogallo
-Regno Unito
+Regno Unito*
 Guernesey
 Isola di Man
 Jersey
-Repubblica Ceca
+Romania
 Spagna
 Svezia
 Svizzera
 Turchia
 
 9 aprile
+24 giugno
 16 aprile
+16 marzo
 13 maggio
 18 giugno
 22 febbraio
@@ -180,15 +188,13 @@ Turchia
 30 maggio
 19 giugno
 9 luglio
-9 luglio
 24 dicembre
 9 luglio
-11 gennaio
-13 dicembre
-24 settembre
 
 1973
+1998
 1969
+2011
 1970 A
 1971
 1979
@@ -199,35 +205,13 @@ Turchia
 2002
 1981
 1970
-1970 A
 1985
 1970
-1995
-1982
-1969
-
-24 settembre
-
-1969 A
-
-24 giugno
-10 giugno
-27 settembre
-19 agosto
-22 giugno
-
-1998
-1982
-1973
-1970
-1987
-
-3
-
-Entrata in vigore
 
 10 luglio
+25 settembre
 14 agosto
+17 giugno
 14 agosto
 19 settembre
 23 maggio
@@ -238,23 +222,13 @@ Entrata in vigore
 31 agosto
 20 settembre
 10 ottobre
-10 ottobre
 1° gennaio
 10 ottobre
-12 aprile
-14 marzo
-14 agosto
-9 settembre
-14 agosto
-9 settembre
-25 settembre
-11 settembre
-28 dicembre
-20 novembre
-23 settembre
 
 1973
+1998
 1970
+2011
 1970
 1971
 1979
@@ -265,8 +239,52 @@ Entrata in vigore
 2002
 1981
 1970
-1970
 1986
+1970
+
+9 luglio
+9 luglio
+11 gennaio
+13 dicembre
+24 settembre
+9 settembre
+24 settembre
+9 settembre
+2 gennaio
+10 giugno
+27 settembre
+19 agosto
+22 giugno
+
+1970
+1970
+1995
+1982
+1969
+1971
+1969 A
+1971
+2012
+1982
+1973
+1970
+1987
+
+10 ottobre
+10 ottobre
+12 aprile
+14 marzo
+14 agosto
+9 settembre
+14 agosto
+9 settembre
+3 aprile
+11 settembre
+28 dicembre
+20 novembre
+23 settembre
+
+1970
 1970
 1995
 1983
@@ -274,14 +292,25 @@ Entrata in vigore
 1971
 1970
 1971
-1998
+2012
 1982
 1973
 1970
 1987
 
+* Riserve e dichiarazioni.
+
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d'Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
+
+3
+
+RU 1976 1495, 1979 2106, 1982 2073, 1983 1174, 1988 569, 2001 466, 2006 2017 e
+2013 1583.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv/index_t.html).
+DFAE (www.dfae.admin.ch/trattati).
 
 5
 
