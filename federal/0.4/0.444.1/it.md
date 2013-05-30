@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convenzione del 14 novembre 1970 concernente le misure da adottare per interdire e impedire l'illecita importazione, esportazione e trasferimento di proprietà dei beni culturali"
 lang: "it"
-version: "2010-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20100427/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20100427-it-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20130531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 12 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 3 ottobre 2003
 Entrata in vigore per la Svizzera il 3 gennaio 2004
 
-(Stato 27 aprile 2010)
+(Stato 31 maggio 2013)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -59,7 +59,7 @@ RU 2004 2879
 
 0.444.1
 
-Arti - Cultura
+Arti. Cultura
 
 considerando che per essere efficace la protezione del patrimonio culturale deve
 essere organizzata sia sul piano nazionale sia sul piano internazionale ed esige una
@@ -185,7 +185,7 @@ Convenzione s’impegnano ad istituire sul proprio territorio, tenendo conto del
 
 0.444.1
 
-Arti - Cultura
+Arti. Cultura
 
 condizioni di ciascun paese, uno o più servizi nazionali di tutela del patrimonio
 culturale, ove tali servizi non siano già stati creati, dotati di personale qualificato e in
@@ -305,7 +305,7 @@ dell’esportazione, dell’importazione e del commercio internazionale dei beni
 
 0.444.1
 
-Arti - Cultura
+Arti. Cultura
 
 adotterà, nella misura del possibile, disposizioni provvisorie al fine di prevenire un
 danno irrimediabile per il patrimonio culturale dello Stato richiedente.
@@ -413,7 +413,7 @@ non governativa competente.
 
 0.444.1
 
-Arti - Cultura
+Arti. Cultura
 
 4. L’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura
 potrà, di propria iniziativa, fare proposte agli Stati parte, per l’applicazione della
@@ -496,7 +496,7 @@ RS 0.120
 
 0.444.1
 
-Arti - Cultura
+Arti. Cultura
 
 In fede di che hanno firmato il diciassette novembre 1970.
 Fatto a Parigi, il diciassette novembre 1970, in due esemplari autentici, recanti la
@@ -518,7 +518,7 @@ l’illecita importazione, esportazione e trasferimento di proprietà dei beni c
 
 0.444.1
 
-Campo d’applicazione il 27 aprile 20104
+Campo d’applicazione il 31 maggio 20134
 Stati partecipanti
 
 Ratifica
@@ -715,14 +715,15 @@ Entrata in vigore
 1991
 1980
 
+RU 2004 2881, 2005 1519, 2008 661, 2010 2139 e 2013 1591.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 11
 
 0.444.1
 
-Arti - Cultura
+Arti. Cultura
 
 Stati partecipanti
 
@@ -750,6 +751,7 @@ Grecia
 Grenada
 Guatemala*
 Guinea
+Guinea equatoriale
 Haiti
 Honduras
 India
@@ -757,6 +759,7 @@ Iran
 Iraq
 Islanda
 Italia
+Kazakistan
 Kirghizistan
 Kuwait
 Libano
@@ -772,8 +775,6 @@ Messico*
 Moldova*
 Mongolia
 Montenegro
-Nepal
-Nicaragua
 
 26 marzo
 17 aprile
@@ -794,6 +795,7 @@ Nicaragua
 10 settembre
 14 gennaio
 18 marzo
+17 settembre
 8 febbraio
 19 marzo
 24 gennaio
@@ -801,6 +803,7 @@ Nicaragua
 12 febbraio
 9 novembre
 2 ottobre
+9 febbraio
 3 luglio
 22 giugno
 25 agosto
@@ -816,8 +819,6 @@ Nicaragua
 14 settembre
 23 maggio
 26 aprile
-23 giugno
-19 aprile
 
 12
 
@@ -843,12 +844,14 @@ Entrata in vigore
 1985
 1979
 2010
+2010
 1979
 1977
 1975
 1973
 2004 A
 1978
+2012
 1995
 1972
 1972
@@ -864,8 +867,6 @@ Entrata in vigore
 2007
 1991
 2007 S
-1976
-1977
 
 26 giugno
 17 aprile
@@ -886,6 +887,7 @@ Entrata in vigore
 10 dicembre
 14 aprile
 18 giugno
+17 settembre
 8 maggio
 19 giugno
 24 aprile
@@ -893,6 +895,7 @@ Entrata in vigore
 12 maggio
 9 febbraio
 2 gennaio
+9 maggio
 3 ottobre
 22 settembre
 25 novembre
@@ -908,8 +911,6 @@ Entrata in vigore
 14 dicembre
 23 agosto
 3 giugno
-23 settembre
-19 luglio
 
 2003
 2008
@@ -931,12 +932,14 @@ Entrata in vigore
 1985
 1979
 2010
+2010
 1979
 1977
 1975
 1973
 2005
 1979
+2012
 1995
 1972
 1972
@@ -952,8 +955,6 @@ Entrata in vigore
 2007
 1991
 2006
-1976
-1977
 
 Misure da adottare per interdire e impedire
 l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
@@ -965,13 +966,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nepal
+Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelandaa*
+Nuova Zelandaa *
 Oman
-Pakistan
 Paesi Bassi
+Pakistan
+Palestina
 Panama
 Paraguay
 Perù
@@ -995,6 +999,7 @@ Stati Uniti*
 Sudafrica
 Svezia*
 Svizzera
+Swaziland
 Tagikistan
 Tanzania
 Tunisia
@@ -1005,13 +1010,16 @@ Uruguay
 Uzbekistan
 Venezuela
 
+23 giugno
+19 aprile
 16 ottobre
 24 gennaio
 16 febbraio
 1° febbraio
 2 giugno
-30 aprile
 17 luglio
+30 aprile
+22 marzo
 13 agosto
 9 novembre
 24 ottobre
@@ -1035,6 +1043,7 @@ Venezuela
 18 dicembre
 13 gennaio
 3 ottobre
+30 ottobre
 28 agosto
 2 agosto
 10 marzo
@@ -1049,13 +1058,16 @@ Venezuela
 
 Entrata in vigore
 
+1976
+1977
 1972
 1972
 2007
 2007 A
 1978
-1981
 2009
+1981
+2012
 1973
 2004 A
 1979
@@ -1079,6 +1091,7 @@ Entrata in vigore
 2003
 2003
 2003
+2012
 1992 S
 1977
 1975
@@ -1089,13 +1102,16 @@ Entrata in vigore
 1996
 2005
 
+23 settembre
+19 luglio
 16 gennaio
 24 aprile
 16 maggio
 1° maggio
 2 settembre
-30 luglio
 17 ottobre
+30 luglio
+9 maggio
 13 novembre
 9 febbraio
 24 gennaio
@@ -1119,6 +1135,7 @@ Entrata in vigore
 18 marzo
 13 aprile
 3 gennaio
+30 gennaio
 9 settembre
 2 novembre
 10 giugno
@@ -1129,13 +1146,16 @@ Entrata in vigore
 15 giugno
 21 giugno
 
+1976
+1977
 1973
 1972
 2007
 2007
 1978
-1981
 2009
+1981
+2012
 1973
 2005
 1980
@@ -1159,6 +1179,7 @@ Entrata in vigore
 2004
 2003
 2004
+2013
 1991
 1977
 1975
@@ -1168,12 +1189,11 @@ Entrata in vigore
 1977
 1996
 2005
-
 13
 
 0.444.1
 
-Arti - Cultura
+Arti. Cultura
 
 Stati partecipanti
 
@@ -1210,7 +1230,7 @@ Il testo, in francese e inglese, può essere consultato sul sito Internet dell�
 Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org
 (vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a La convenzione non si applica a Tokelau.
+a La Conv. non si applica a Tokelau.
 *
 
 14
