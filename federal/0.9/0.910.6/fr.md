@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l'alimentation et l'agriculture (avec appendices)"
 lang: "fr"
-version: "2010-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20100119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20100119-fr-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20130531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvé par l’Assemblée fédérale le 18 juin 20041
 Instrument de ratification déposé par la Suisse le 22 novembre 2004
 Entré en vigueur pour la Suisse le 20 février 2005
 
-(Etat le 19
-
-janvier 2010)
+(Etat le 31 mai 2013)
 
 Préambule
 Les Parties contractantes,
@@ -1561,13 +1559,14 @@ celle-ci décide si elle est ou non compétente.
 
 Agriculture
 
-Champ d’application le 19 janvier 20108
+Champ d’application le 31 mai 20138
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afghanistan
+Albanie
 Algérie
 Allemagne*
 Angola
@@ -1605,10 +1604,9 @@ Erythrée
 Espagne*
 Estonie
 Ethiopie
-Fidji
-Finlande*
 
 9 novembre
+12 mai
 13 décembre
 31 mars
 14 mars
@@ -1646,8 +1644,6 @@ Finlande*
 31 mars
 31 mars
 18 juin
-9 juillet
-31 mars
 
 8
 
@@ -1656,6 +1652,7 @@ Finlande*
 Entrée en vigueur
 
 2006 A
+2010 A
 2002 A
 2004
 2006
@@ -1693,10 +1690,9 @@ Entrée en vigueur
 2004
 2004 A
 2003
-2008 A
-2004
 
 7 février
+10 août
 29 juin
 29 juin
 12 juin
@@ -1734,10 +1730,9 @@ Entrée en vigueur
 29 juin
 29 juin
 29 juin
-6 octobre
-29 juin
 
 2007
+2010
 2004
 2004
 2006
@@ -1775,11 +1770,10 @@ Entrée en vigueur
 2004
 2004
 2004
-2008
-2004
 
+RO 2005 1789, 2008 37, 2010 507, 2013 2199.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.910.6
 
@@ -1790,6 +1784,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Fidji
+Finlande*
 France
 Gabon
 Ghana
@@ -1833,9 +1829,9 @@ Namibie
 Népal
 Nicaragua
 Niger
-Norvège
-Oman
 
+9 juillet
+31 mars
 11 juillet
 13 novembre
 28 octobre
@@ -1879,11 +1875,11 @@ Oman
 10 janvier
 22 novembre
 27 octobre
-3 août
-14 juillet
 
 Entrée en vigueur
 
+2008 A
+2004
 2005
 2006
 2002
@@ -1927,9 +1923,9 @@ Entrée en vigueur
 2010 A
 2002 A
 2004
-2004
-2004 A
 
+6 octobre
+29 juin
 9 octobre
 11 février
 29 juin
@@ -1973,9 +1969,9 @@ Entrée en vigueur
 9 avril
 29 juin
 29 juin
-1er novembre
-12 octobre
 
+2008
+2004
 2005
 2007
 2004
@@ -2019,8 +2015,6 @@ Entrée en vigueur
 2010
 2004
 2004
-2004
-2004
 31
 
 0.910.6
@@ -2032,6 +2026,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Norvège
+Oman
 Ouganda
 Pakistan
 Palaos
@@ -2053,6 +2049,7 @@ Sao Tomé-et-Principe
 Sénégal
 Seychelles
 Sierra Leone
+Slovaquie
 Slovénie
 Soudan
 Suède*
@@ -2070,6 +2067,8 @@ Yémen
 Zambie
 Zimbabwe
 
+3 août
+14 juillet
 25 mars
 2 septembre
 5 août
@@ -2091,6 +2090,7 @@ Zimbabwe
 25 octobre
 30 mai
 20 novembre
+8 juin
 11 janvier
 10 juin
 31 mars
@@ -2114,6 +2114,8 @@ Zimbabwe
 
 Entrée en vigueur
 
+2004
+2004 A
 2003 A
 2003 A
 2008 A
@@ -2135,6 +2137,7 @@ Entrée en vigueur
 2006
 2006 A
 2002 A
+2010 A
 2006 A
 2002
 2004
@@ -2152,6 +2155,8 @@ Entrée en vigueur
 2006
 2005
 
+1er novembre
+12 octobre
 29 juin
 29 juin
 2 novembre
@@ -2173,6 +2178,7 @@ Entrée en vigueur
 23 janvier
 28 août
 29 juin
+6 septembre
 11 avril
 29 juin
 29 juin
@@ -2192,6 +2198,8 @@ Entrée en vigueur
 
 2004
 2004
+2004
+2004
 2008
 2006
 2004
@@ -2211,6 +2219,7 @@ Entrée en vigueur
 2006
 2006
 2004
+2010
 2006
 2004
 2004
@@ -2229,8 +2238,7 @@ Entrée en vigueur
 2005
 
 Déclarations.
-Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
+Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent
 être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
-l’Alimentation et l’Agriculture: http://www.fao.org/Legal/treaties/list1-f.htm, ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+l’Alimentation et l’Agriculture: www.fao.org/legal/treaties/en, ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
