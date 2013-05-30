@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Übereinkommen vom 23. November 1972 zum Schutz des Kultur- und Naturgutes der Welt"
 lang: "de"
-version: "2010-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20100426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20100426-de-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20130531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19752
 Schweizerische Ratifikationsurkunde hinterlegt am 17. September 1975
 In Kraft getreten für die Schweiz am 17. Dezember 1975
 
-(Stand am 26. April 2010)
+(Stand am 31. Mai 2013)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur, die vom 17. Oktober bis 21. November 1972 in Paris zu
@@ -48,7 +48,7 @@ AS 1975 2223; BBl 1974 II 549
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-Art. 1 Abs. 1 des BB vom 19. Juni 1975 (SR 451.41)
+Art. 1 Abs. 1 des BB vom 19. Juni 1975 (AS 1975 2221)
 
 1
 
@@ -550,7 +550,7 @@ René Maheu
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 26. April 20104
+Geltungsbereich am 31. Mai 20134
 Vertragsstaaten
 
 Ratifikation
@@ -584,6 +584,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasiliena
+Brunei
 Bulgariena
 Burkina Faso
 Burundi
@@ -594,8 +595,6 @@ Macauc
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemarka
-Deutschlanda
 
 20. März
 1979
@@ -640,6 +639,8 @@ Deutschlanda
 1993 N
 23. November 1998
 1. September 1977
+12. August
+2011
 7. März
 1974
 2. April
@@ -659,10 +660,6 @@ Deutschlanda
 1977
 9. Januar
 1981
-25. Juli
-1979
-23. August
-1976
 
 20. Juni
 1979
@@ -706,6 +703,7 @@ Deutschlanda
 23. Februar
 1999
 1. Dezember 1977
+12. November 2011
 17. Dezember 1975
 2. Juli
 1987
@@ -723,16 +721,14 @@ Deutschlanda
 23. November 1977
 9. April
 1981
-25. Oktober
-1979
-23. November 1976
 
 4
 
 16
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1975 2223, 1978 305, 1980 672, 1981 552, 1982 252 1312, 1983 141, 1984 230,
+1985 743, 1986 514, 1987 840, 1989 183, 1990 1300, 2004 3899, 2006 3269, 2010 2187
+und 2013 1593. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.451.41
 
@@ -746,6 +742,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dänemarka
+Deutschlanda
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -775,7 +773,7 @@ Irak
 Iran
 Irland
 Island
-Israel
+Israel*
 Italien
 Jamaika
 Japan
@@ -789,6 +787,10 @@ Kasachstan
 Katar
 Kenia
 
+25. Juli
+1979
+23. August
+1976
 4. April
 1995
 12. Februar
@@ -865,6 +867,9 @@ Kenia
 5. Juni
 1991
 
+25. Oktober
+1979
+23. November 1976
 4. Juli
 1995
 12. Mai
@@ -932,7 +937,6 @@ Kenia
 1994
 12. Dezember 1984
 5. September 1991
-
 17
 
 0.451.41
@@ -1150,11 +1154,12 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Niue
@@ -1162,6 +1167,7 @@ Norwegena
 Omana
 Österreich
 Pakistan
+Palästina
 Palau
 Panama
 Papua-Neuguinea
@@ -1186,20 +1192,24 @@ Serbien
 Seychellen
 Sierra Leone
 Simbabwe
+Singapur
 Slowakei
 Slowenien
 Spanien
 Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrikaa
-Sudan
+
+26. August
+22. März
+26. August
+
+Inkrafttreten
+
+1992
+1993
+1992
 
 26. August
 1992
-22. März
-1993
 26. August
 1992
 23. Dezember 1974
@@ -1214,6 +1224,7 @@ Sudan
 18. Dezember 1992
 23. Juli
 1976
+8. Dezember 2011
 11. Juni
 2002
 3. März
@@ -1257,6 +1268,8 @@ Sudan
 2005
 16. August
 1982
+19. Juni
+2012 B
 31. März
 1993 N
 5. November 1992 N
@@ -1264,19 +1277,11 @@ Sudan
 1982
 6. Juni
 1980
-10. Juli
-1986
-14. Oktober
-1991
-3. Februar
-2003
-10. Juli
-1997
-6. Juni
-1974
 
 26. November 1992
 16. Dezember 1992
+26. November 1992
+26. November 1992
 26. November 1992
 17. Dezember 1975
 17. Dezember 1975
@@ -1290,6 +1295,8 @@ Sudan
 1993
 23. Oktober
 1976
+8. März
+2012
 11. September 2002
 3. Juni
 1978
@@ -1328,6 +1335,7 @@ Sudan
 7. April
 2005
 16. November 1982
+19. September 2012
 1. Januar
 1993
 25. Juni
@@ -1335,15 +1343,6 @@ Sudan
 4. August
 1982
 6. September 1980
-10. Oktober
-1986
-14. Januar
-1992
-3. Mai
-2003
-10. Oktober
-1997
-17. Dezember 1975
 
 19
 
@@ -1359,6 +1358,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrikaa
+Sudan
 Suriname
 Swasiland
 Syrien
@@ -1397,11 +1401,17 @@ Kaimaninseln
 Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-Turks- und Caicosinseln
 
+10. Juli
+1986
+14. Oktober
+1991
+3. Februar
+2003
+10. Juli
+1997
+6. Juni
+1974
 23. Oktober
 1997
 30. November 2005 B
@@ -1454,6 +1464,15 @@ Turks- und Caicosinseln
 29. Mai
 1984
 
+10. Oktober
+1986
+14. Januar
+1992
+3. Mai
+2003
+10. Oktober
+1997
+17. Dezember 1975
 23. Januar
 1998
 28. Februar
@@ -1536,18 +1555,6 @@ Turks- und Caicosinseln
 
 1984
 
-29. Mai
-29. Mai
-
-1984
-1984
-
-29. August
-29. August
-
-1984
-1984
-
 20
 
 0.451.41
@@ -1556,33 +1563,51 @@ Schutz des Kultur- und Naturgutes der Welt
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
+St. Helena und Nebengebiete
+(Ascension und
+Tristan da Cunha)
+Turks- und Caicosinseln
 Vietnam
 Zentralafrikanische Republik
 Zypern
-
-19. Oktober
-1987
-22. Dezember 1980
-13. August
-1975
-
-19. Januar
-1988
-22. März
-1981
-17. Dezember 1975
+*
 
 a
 b
 
 c
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+29. Mai
+1984
+29. Mai
+1984
+19. Oktober
+1987
+22. Dezember 1980
+13. August
+1975
+
+29. August
+1984
+29. August
+1984
+19. Januar
+1988
+22. März
+1981
+17. Dezember 1975
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe
+conventions & recommandations) eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Dieser Vertragsstaat betrachtet sich durch die Bestimmungen des Art. 16 Abs. 1 des
 Übereink. nicht als gebunden.
 Vom 29. Aug. 1984 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
