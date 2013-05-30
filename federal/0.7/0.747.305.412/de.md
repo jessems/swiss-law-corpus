@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Internationales Schiffsvermessungs-Übereinkommen von 1969 vom 23. Juni 1969 (mit Anlagen und Anhängen)"
 lang: "de"
-version: "2010-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20100225/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20100225-de-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20130531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. November 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Juni 1977
 In Kraft getreten für die Schweiz am 18. Juli 1982
 
-(Stand am 25. Februar 2010)
+(Stand am 31. Mai 2013)
 
 Die Vertragsregierungen,
 von dem Wunsche geleitet, einheitliche Grundsätze und Regeln hinsichtlich der
@@ -67,7 +67,7 @@ Art. 1 des BB vom 30. Nov. 1976 (AS 1978 167).
 
 0.747.305.412
 
-Schiffahrt
+Schifffahrt
 
 4)
 
@@ -140,18 +140,17 @@ c)
 
 vorhandene Schiffe auf Antrag des Eigners sowie
 
-d)
-
-alle vorhandenen Schiffe zwölf Jahre nach dem Tag, an dem das Übereinkommen in Kraft tritt; jedoch behalten diese Schiffe – abgesehen von den
-unter den Buchstaben b) und c) erwähnten – für die Anwendung der ein-
-
 Heute: Internationale Seeschifffahrts-Organisation.
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
+d)
+
 0.747.305.412
 
-schlägigen Vorschriften anderer in Kraft befindlicher internationaler Übereinkünfte ihr zu jenem Zeitpunkt geltendes Vermessungsergebnis bei.
+alle vorhandenen Schiffe zwölf Jahre nach dem Tag, an dem das Übereinkommen in Kraft tritt; jedoch behalten diese Schiffe – abgesehen von den
+unter den Buchstaben b) und c) erwähnten – für die Anwendung der einschlägigen Vorschriften anderer in Kraft befindlicher internationaler Übereinkünfte ihr zu jenem Zeitpunkt geltendes Vermessungsergebnis bei.
+
 3) Das Vermessungsergebnis vorhandener Schiffe, auf die dieses Übereinkommen
 nach Absatz 2 Buchstabe c) angewendet worden ist, darf danach nicht wieder nach
 den Vorschriften ermittelt werden, welche die Verwaltung vor dem Inkrafttreten des
@@ -205,18 +204,18 @@ Die Ermittlung der Brutto- und Nettoraumzahlen erfolgt durch die Verwaltung, die
 jedoch die Ermittlung von ihr anerkannten Personen oder Stellen übertragen kann.
 Die betreffende Verwaltung trägt jedoch in jedem Fall die volle Verantwortung für
 die Ermittlung der Brutto- und Nettoraumzahlen.
+
+3
+
+0.747.305.412
 Art. 7
+
+Schifffahrt
 
 Ausstellung von Messbriefen
 
 1) Jedem Schiff, dessen Brutto- und Nettoraumzahl nach Massgabe dieses Übereinkommens ermittelt worden sind, wird ein Internationaler Schiffsmessbrief (1969)
 ausgestellt.
-3
-
-0.747.305.412
-
-Schiffahrt
-
 2) Dieser Messbrief wird von der Verwaltung oder von einer von ihr ordnungsgemäss ermächtigten Person oder Stelle ausgestellt. In jedem Fall trägt die Verwaltung die volle Verantwortung für den Messbrief.
 Art. 8
 
@@ -252,16 +251,16 @@ Tiefgang des Schiffes vorgenommen worden sind, die eine Vergrösserung der Brutt
 2) Abgesehen von den Vorschriften des Absatzes 3 wird der einem Schiff von einer
 Verwaltung ausgestellte Messbrief ungültig, sobald dieses Schiff zur Flagge eines
 anderen Staates überwechselt.
-3) Wechselt ein Schiff zur Flagge eines anderen Staates über, dessen Regierung
-Vertragsregierung ist, so behält der Internationale Schiffsmessbrief (1969) seine
-Gültigkeit für einen Zeitraum von höchstens drei Monaten oder bis zu dem Zeitpunkt, an dem die Verwaltung einen neuen Internationalen Schiffsmessbrief (1969)
-als Ersatz ausstellt wenn dies vor Ablauf der drei Monate geschieht. Die Vertrags4
+4
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 0.747.305.412
 
-regierung des Staates, dessen Flagge das Schiff bis dahin geführt hat, übersendet der
+3) Wechselt ein Schiff zur Flagge eines anderen Staates über, dessen Regierung
+Vertragsregierung ist, so behält der Internationale Schiffsmessbrief (1969) seine
+Gültigkeit für einen Zeitraum von höchstens drei Monaten oder bis zu dem Zeitpunkt, an dem die Verwaltung einen neuen Internationalen Schiffsmessbrief (1969)
+als Ersatz ausstellt wenn dies vor Ablauf der drei Monate geschieht. Die Vertragsregierung des Staates, dessen Flagge das Schiff bis dahin geführt hat, übersendet der
 Verwaltung nach dem Wechsel so bald wie möglich eine Abschrift des Messbriefs,
 der sich zum Zeitpunkt des Wechsels an Bord befindet, sowie eine Abschrift der
 Berechnung des entsprechenden Vermessungsergebnisses.
@@ -307,6 +306,13 @@ Frühere Verträge, Übereinkommen und Vereinbarungen
 
 1) Alle anderen Verträge, Übereinkommen und Vereinbarungen über Vermessungsfragen, die gegenwärtig zwischen den an diesem Übereinkommen beteiligten Regierungen in Kraft sind, bleiben während ihrer jeweiligen Geltungsdauer unbeschränkt
 wirksam in Bezug auf
+
+5
+
+0.747.305.412
+
+Schifffahrt
+
 a)
 
 Schiffe, auf welche dieses Übereinkommen nicht angewendet wird;
@@ -315,12 +321,6 @@ b)
 
 Schiffe, auf welche dieses Übereinkommen angewendet wird, soweit es sich
 um darin nicht ausdrücklich geregelte Angelegenheiten handelt.
-
-5
-
-0.747.305.412
-
-Schiffahrt
 
 2) Soweit jedoch solche Verträge, Übereinkommen oder Vereinbarungen zu den
 Vorschriften dieses Übereinkommens im Widerspruch stehen, sind die letzteren
@@ -373,13 +373,8 @@ dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, jede neue
 Annahme und jeden neuen Beitritt sowie den Zeitpunkt der Hinterlegung der betreffenden Urkunde mit. Die Organisation teilt ausserdem allen Regierungen, die das
 Übereinkommen bereits unterzeichnet haben, jede Unterzeichnung mit, die innerhalb
 von sechs Monaten nach dem 23. Juni 1969 erfolgt.
-Art. 17
 
-Inkrafttreten
-
-1) Dieses Übereinkommen tritt 24 Monate nach dem Tag in Kraft, an dem mindestens 25 Regierungen von Staaten, deren Handelsflotten insgesamt mindestens
-65 v. H. des Bruttoraumgehalts aller Handelsschiffe der Welt ausmachen, es nach
-Artikel 16 ohne Vorbehalt der Annahme unterzeichnet oder Annahme- oder Bei4
+4
 
 6
 
@@ -387,9 +382,15 @@ SR 0.193.501
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
+Art. 17
+
 0.747.305.412
 
-trittsurkunden hinterlegt haben. Die Organisation teilt allen Regierungen, die das
+Inkrafttreten
+
+1) Dieses Übereinkommen tritt 24 Monate nach dem Tag in Kraft, an dem mindestens 25 Regierungen von Staaten, deren Handelsflotten insgesamt mindestens
+65 v. H. des Bruttoraumgehalts aller Handelsschiffe der Welt ausmachen, es nach
+Artikel 16 ohne Vorbehalt der Annahme unterzeichnet oder Annahme- oder Beitrittsurkunden hinterlegt haben. Die Organisation teilt allen Regierungen, die das
 Übereinkommen unterzeichnet haben oder ihm beigetreten sind, den Zeitpunkt
 seines Inkrafttretens mit.
 2) Für Regierungen, die während der in Absatz 1 genannten 24 Monate eine Annahme- oder Beitrittsurkunde zu diesem Übereinkommen hinterlegt haben, wird die
@@ -427,18 +428,18 @@ a)
 
 Auf Antrag einer Vertragsregierung wird jede von ihr vorgeschlagene Änderung dieses Übereinkommens von der Organisation geprüft. Nimmt der
 Schiffssicherheitsausschuss der Organisation die Änderung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder an, so wird die Änderung allen Mitgliedern der Organisation und allen Vertragsregierungen
-mindestens sechs Monate vor dem Zeitpunkt mitgeteilt, zu dem sie von der
-Versammlung der Organisation geprüft wird.
-
-b)
-
-Eine Änderung, welche die Versammlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder annimmt, wird von der Organisation allen Vertragsregierungen zur Annahme übermittelt.
 
 7
 
 0.747.305.412
 
-Schiffahrt
+Schifffahrt
+
+mindestens sechs Monate vor dem Zeitpunkt mitgeteilt, zu dem sie von der
+Versammlung der Organisation geprüft wird.
+b)
+
+Eine Änderung, welche die Versammlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder annimmt, wird von der Organisation allen Vertragsregierungen zur Annahme übermittelt.
 
 c)
 
@@ -459,6 +460,9 @@ Dieser Absatz schliesst nicht aus, dass eine Vertragsregierung, die hinsichtlich
 2 oder 4 anwendet, das sie für wünschenswert hält.
 
 4) Änderung durch eine Konferenz:
+
+8
+
 a)
 
 Auf Antrag einer Vertragsregierung, der von mindestens einem Drittel der
@@ -481,17 +485,14 @@ Bei der Annahme einer Änderung kann eine nach Buchstabe a) einberufene
 Konferenz mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder feststellen, dass angesichts der dieser Änderung zukommenden Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c) abgibt
 und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet.
 
+Internationales Schiffsvermessungs-Übereinkommen von 1969
+
+0.747.305.412
+
 5) Die Organisation teilt allen Vertragsregierungen jede auf Grund dieses Artikels
 in Kraft tretende Änderung sowie den Zeitpunkt ihres Inkrafttretens mit.
 6) Jede Annahme oder Erklärung auf Grund dieses Artikels erfolgt durch die Hinterlegung einer Urkunde bei der Organisation; diese notifiziert allen Vertragsregierungen den Eingang der Annahme oder Erklärung.
-
-8
-
-Internationales Schiffsvermessungs-Übereinkommen von 1969
-
 Art. 19
-
-0.747.305.412
 
 Kündigung
 
@@ -538,19 +539,18 @@ Notifikation angegebenen Zeitabschnitt nicht mehr auf das in der Notifikation be
 Übereinkommens auf ein Hoheitsgebiet gemäss Absatz 1 sowie von der Beendigung
 einer solchen Erstreckung gemäss Absatz 2 in Kenntnis; hierbei gibt sie jeweils den
 Zeitpunkt an, zu dem die Erstreckung beginnt oder endet.
+
+9
+
+0.747.305.412
 Art. 21
+
+Schifffahrt
 
 Hinterlegung und Registrierung
 
 1) Dieses Übereinkommen wird bei der Organisation hinterlegt; der Generalsekretär
 der Organisation übermittelt allen Unterzeichnerregierungen, die diesem Übereinkommen beitreten, beglaubigte Abschriften.
-
-9
-
-0.747.305.412
-
-Schiffahrt
-
 2) Der Generalsekretär der Organisation übermittelt den Wortlaut dieses Übereinkommens sogleich nach seinem Inkrafttreten dem Sekretariat der Vereinten Nationen zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen5.
 Art. 22
 
@@ -618,7 +618,7 @@ Decks gemessen, die parallel zu dem erhöhten Teil verläuft.
 
 0.747.305.412
 
-Schiffahrt
+Schifffahrt
 
 3) Breite
 Die Breite ist die grösste Breite des Schiffes; sie wird mittelschiffs gemessen, und
@@ -731,7 +731,7 @@ müssen.
 
 0.747.305.412
 
-Schiffahrt
+Schifffahrt
 
 8) Wetterdicht
 Wetterdicht bedeutet, dass unter allen vorkommenden Seeverhältnissen kein Wasser
@@ -888,7 +888,7 @@ SR 0.747.305.411
 0.747.305.412
 Regel 6
 
-Schiffahrt
+Schifffahrt
 
 Berechnung der Rauminhalte
 
@@ -949,7 +949,7 @@ Bild 3
 
 18
 
-Schiffahrt
+Schifffahrt
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
@@ -971,7 +971,7 @@ Bild 5
 
 0.747.305.412
 
-Schiffahrt
+Schifffahrt
 
 Regel 2 Abs. 5
 Buchstabe a) Ziff iii)
@@ -1033,7 +1033,7 @@ Bild 9
 
 0.747.305.412
 
-Schiffahrt
+Schifffahrt
 
 Regel 2 Abs. 5
 Buchstabe e)
@@ -1363,7 +1363,7 @@ Für Zwischenwerte von V oder Vc sind die Beiwerte K1 oder K2 durch lineare Inte
 
 0.747.305.412
 
-Schiffahrt
+Schifffahrt
 
 Anlage II
 
@@ -1486,9 +1486,9 @@ BEMERKUNGEN:
 
 0.747.305.412
 
-Schiffahrt
+Schifffahrt
 
-Geltungsbereich am 25. Februar 20107
+Geltungsbereich am 31. Mai 20137
 Vertragsstaaten
 
 Ratifikation
@@ -1531,7 +1531,6 @@ Eritrea
 Estland
 Fidschi
 Finnland
-Frankreich*
 
 3. April
 4. Oktober
@@ -1569,7 +1568,6 @@ Frankreich*
 16. Dezember
 29. November
 6. Februar
-31. Oktober
 
 7
 
@@ -1613,7 +1611,6 @@ Inkrafttreten
 1991 B
 1972 B
 1973
-1980
 
 3. Juli
 18. Juli
@@ -1651,10 +1648,6 @@ Inkrafttreten
 16. März
 18. Juli
 18. Juli
-18. Juli
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
 
 2003
 1982
@@ -1692,7 +1685,11 @@ des EDA (http://www.eda.admin.ch/vertraege).
 1992
 1982
 1982
-1982
+
+AS 1982 1326, 1983 234, 1984 269, 1985 245, 1986 833,1987 1122, 1989 403,
+1990 1699, 2005 1299, 2008 671, 2010 847 und 2013 2103.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
@@ -1702,6 +1699,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Frankreich*
 Gabun
 Gambia
 Georgien
@@ -1743,8 +1741,8 @@ Kuwait
 Lettland
 Libanon
 Liberia
-Libyen
 
+31. Oktober
 12. April
 1. November
 19. April
@@ -1786,12 +1784,12 @@ Libyen
 11. Mai
 16. Dezember
 25. September
-28. April
 
 0.747.305.412
 
 Inkrafttreten
 
+1980
 2005 B
 1991 B
 1994 B
@@ -1833,8 +1831,8 @@ Inkrafttreten
 1998 B
 1994 B
 1972
-2005 B
 
+18. Juli
 12. Juli
 1. Februar
 19. Juli
@@ -1876,8 +1874,8 @@ Inkrafttreten
 11. August
 16. März
 18. Juli
-28. Juli
 
+1982
 2005
 1992
 1994
@@ -1919,108 +1917,89 @@ Inkrafttreten
 1998
 1995
 1982
-2005
 
 27
 
 0.747.305.412
 
-Vertragsstaaten
+Schifffahrt
 
-Schiffahrt
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Libyen
 Litauen
-4. Dezember
 Luxemburg
-14. Februar
 Malaysia
-24. April
 Malediven
-2. Juni
 Malta
-20. März
 Marokko
-28. Juni
 Marshallinseln
-25. April
 Mauretanien
-24. November
 Mauritius
-11. Oktober
 Mexiko
-14. Juli
 Moldau
-11. Oktober
 Monaco
-19. Januar
 Mongolei
-26. Juni
 Montenegro
-3. Juni
 Mosambik
-30. Oktober
 Myanmar
-4. Mai
 Namibia
-27. November
 Neuseeland*
-6. Januar
 Nicaragua
-2. Februar
 Niederlande
-16. Juni
-24. Dezember
-Arubac
-Niederländische Antillen
-16. Juni
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Nigeria
-13. November
+Niue
 Norwegen
-26. August
 Oman
-24. September
 Österreich
-7. Oktober
 Pakistan
-17. Oktober
+Palau
 Panama
-9. März
 Papua-Neuguinea
-25. Oktober
 Peru
-16. Juli
 Philippinen
-6. September
 Polen
-27. Juli
 Portugal
-1. Juni
-21. Mai
 Rumänien*
 Russland*
-20. November
 Salomoninseln
-30. Juni
 Samoa
-18. Mai
 St. Kitts und Nevis
-11. Juni
-St. Lucia
-20. Mai
-St. Vincent und die Grenadinen 28. Oktober
-São Tomé und Príncipe
-29. Oktober
-Saudi-Arabien
-20. Januar
 
-28
+28. April
+4. Dezember
+14. Februar
+24. April
+2. Juni
+20. März
+28. Juni
+25. April
+24. November
+11. Oktober
+14. Juli
+11. Oktober
+19. Januar
+26. Juni
+3. Juni
+30. Oktober
+4. Mai
+27. November
+6. Januar
+2. Februar
+16. Juni
+16. Juni
+16. Juni
 
-Inkrafttreten
-
+2005 B
 1991 B
 1991 B
 1984 B
@@ -2041,29 +2020,10 @@ Inkrafttreten
 1978 B
 1994 B
 1981
-1985
 1981
-1984 B
-1971
-1990 B
-1975 B
-1994
-1978 B
-1993 B
-1982 B
-1978
-1976
-1987
-1976 B
-1969
-2004 B
-2004 B
-2004 B
-2004 B
-1983 B
-1998 B
-1975 B
+1981
 
+28. Juli
 4. März
 14. Mai
 24. Juli
@@ -2084,29 +2044,10 @@ Inkrafttreten
 18. Juli
 2. Mai
 18. Juli
-1. Januar
 18. Juli
-13. Februar
-18. Juli
-24. Dezember
-18. Juli
-17. Januar
-18. Juli
-25. Januar
-16. Oktober
-18. Juli
-18. Juli
-1. September
-18. Juli
-18. Juli
-30. September
-18. August
-11. September
-20. August
-28. Januar
-29. Januar
 18. Juli
 
+2005
 1992
 1991
 1984
@@ -2127,13 +2068,81 @@ Inkrafttreten
 1982
 1994
 1982
-1986
+1982
+1982
+
+16. Juni
+16. Juni
+13. November
+18. Mai
+26. August
+24. September
+7. Oktober
+17. Oktober
+29. September
+9. März
+25. Oktober
+16. Juli
+6. September
+27. Juli
+1. Juni
+21. Mai
+20. November
+30. Juni
+18. Mai
+11. Juni
+
+1981
+1981
+1984 B
+2012 B
+1971
+1990 B
+1975 B
+1994
+2011 B
+1978 B
+1993 B
+1982 B
+1978
+1976
+1987
+1976 B
+1969
+2004 B
+2004 B
+2004 B
+
+18. Juli
+18. Juli
+13. Februar
+18. August
+18. Juli
+24. Dezember
+18. Juli
+17. Januar
+29. Dezember
+18. Juli
+25. Januar
+16. Oktober
+18. Juli
+18. Juli
+1. September
+18. Juli
+18. Juli
+30. September
+18. August
+11. September
+
+1982
 1982
 1985
+2012
 1982
 1990
 1982
 1995
+2011
 1982
 1994
 1982
@@ -2145,10 +2154,10 @@ Inkrafttreten
 2004
 2004
 2004
-2004
-1984
-1999
-1982
+
+28
+
+Inkrafttreten
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
@@ -2158,6 +2167,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+St. Lucia
+St. Vincent und die Grenadinen
+São Tomé und Príncipe
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
@@ -2190,6 +2203,7 @@ Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich
 Bermudas
+Britische Jungferninseln
 Falklandinseln
 Gibraltar
 Guernsey
@@ -2197,6 +2211,10 @@ Insel Man
 Jersey
 Kaimaninseln
 
+20. Mai
+28. Oktober
+29. Oktober
+20. Januar
 11. Mai
 21. Juni
 16. Januar
@@ -2229,6 +2247,7 @@ Kaimaninseln
 10. November
 8. Januar
 11. November
+15. September
 16. Juni
 7. Dezember
 30. Dezember
@@ -2240,6 +2259,10 @@ Kaimaninseln
 
 Inkrafttreten
 
+2004 B
+1983 B
+1998 B
+1975 B
 1979
 1977
 1997 B
@@ -2272,6 +2295,7 @@ Inkrafttreten
 1982
 1971
 1982
+2009
 1995
 1988
 1988
@@ -2279,6 +2303,10 @@ Inkrafttreten
 2005
 1988
 
+20. August
+28. Januar
+29. Januar
+18. Juli
 18. Juli
 18. Juli
 16. April
@@ -2311,6 +2339,7 @@ Inkrafttreten
 10. Februar
 18. Juli
 6. Dezember
+15. September
 16. Juni
 1. Dezember
 1. Januar
@@ -2318,6 +2347,10 @@ Inkrafttreten
 24. Oktober
 23. Juni
 
+2004
+1984
+1999
+1982
 1982
 1982
 1997
@@ -2350,6 +2383,7 @@ Inkrafttreten
 1983
 1982
 1982
+2009
 1995
 1988
 1989
@@ -2361,7 +2395,7 @@ Inkrafttreten
 
 0.747.305.412
 
-Schiffahrt
+Schifffahrt
 
 Vertragsstaaten
 
@@ -2375,6 +2409,15 @@ Zypern
 18. Dezember
 9. Mai
 
+*
+**
+
+a
+
+b
+
+30
+
 Inkrafttreten
 
 1990 B
@@ -2386,18 +2429,11 @@ Inkrafttreten
 1991
 1986
 
-*
-**
-
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 und
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-a
-
+Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 18. Juli 1982 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
@@ -2405,16 +2441,6 @@ Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist 
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Vom 19. Nov. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999
-auch in der SAR Macau anwendbar.
-Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
-die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
-betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
-der Niederlande.
-
-b
-
-c
-
-30
+Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch
+in der SAR Macau anwendbar.
