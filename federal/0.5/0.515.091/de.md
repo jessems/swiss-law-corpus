@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (mit Prot. I-IV)"
 lang: "de"
-version: "2010-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20100426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20100426-de-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20130531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,16 @@ format: "pdf"
 Übereinkommen
 über das Verbot oder die Beschränkung des Einsatzes
 bestimmter konventioneller Waffen, die übermässige
-Leiden verursachen oder unterschiedslos wirken können
+Leiden verursachen oder unterschiedslos wirken können2
 Abgeschlossen in Genf am 10. Oktober 1980
-Von der Bundesversammlung genehmigt am 19. März 19822
+Von der Bundesversammlung genehmigt am 19. März 19823
 Schweizerische Ratifikationsurkunde hinterlegt am 20. August 1982
 In Kraft getreten für die Schweiz am 2. Dezember 1983
 
-(Stand am 26. April 2010)
+(Stand am 31. Mai 2013)
 
 Die Hohen Vertragsparteien,
-eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen3 die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
+eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen4 die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
 gerichtete oder sonst mit den Zielen der Vereinten Nationen unvereinbare Androhung oder Anwendung von Gewalt zu unterlassen,
 sowie eingedenk des allgemeinen Grundsatzes des Schutzes der Zivilbevölkerung
 vor den Auswirkungen von Feindseligkeiten,
@@ -42,16 +42,18 @@ und den dazugehörigen Protokollen oder von anderen internationalen Übereinkün
 Schutz und der Herrschaft der Grundsätze des Völkerrechts verbleiben, wie sie sich
 aus feststehenden Gebräuchen, aus den Grundsätzen der Menschlichkeit und aus den
 Forderungen des öffentlichen Gewissens ergeben,
-in dem Wunsch, zur internationalen Entspannung, zur Beendigung des Wettrüstens
-und zur Vertrauensbildung unter den Staaten und damit zur Verwirklichung der
-Bestrebungen aller Völker, in Frieden zu leben, beizutragen,
 AS 1983 1499; BBl 1981 III 301
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
 Ausgabe dieser Sammlung.
 2
-AS 1983 1497
+Die Änd. vom 13. Okt. 1995 (SR 0.515.091.1; AS 2003 4087), 3. Mai 1996
+(SR 0.515.091.2; AS 2004 341) und 21. Dez. 2001 (SR 0.515.091.3; AS 2004 3953) sind
+im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen
+beigetreten sind. Siehe deshalb ihre eigenen Geltungsbereiche.
 3
+AS 1983 1497
+4
 SR 0.120
 
 1
@@ -60,6 +62,9 @@ SR 0.120
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+in dem Wunsch, zur internationalen Entspannung, zur Beendigung des Wettrüstens
+und zur Vertrauensbildung unter den Staaten und damit zur Verwirklichung der
+Bestrebungen aller Völker, in Frieden zu leben, beizutragen,
 in der Erkenntnis, dass es wichtig ist, alle Anstrengungen zu unternehmen, die zum
 Fortschritt in Richtung auf allgemeine und vollständige Abrüstung unter strenger
 und wirksamer internationaler Kontrolle beitragen können,
@@ -80,15 +85,56 @@ sowie im Hinblick darauf, dass der Abrüstungsausschuss beschliessen könnte, di
 Frage der Annahme weiterer Massnahmen zum Verbot oder zur Beschränkung des
 Einsatzes bestimmter konventioneller Waffen zu prüfen,
 sind wie folgt übereingekommen:
-Art. 14
-
+Art. 15
 Anwendungsbereich
-
-Dieses Übereinkommen und die dazugehörigen Protokolle finden in den Situationen
-Anwendung, die in dem den Genfer Abkommen vom 12. August 19495 zum Schutz
-der Kriegsopfer gemeinsamen Artikel 2 bezeichnet sind, einschliesslich jeder in
-Artikel 1 Absatz 4 des Zusatzprotokolls I6 zu diesen Abkommen beschriebenen
+1. Dieses Übereinkommen und die dazugehörigen Protokolle finden in den Situationen Anwendung, die in dem den Genfer Abkommen vom 12. August 19496 zum
+Schutz der Kriegsopfer gemeinsamen Artikel 2 bezeichnet sind, einschliesslich jeder
+in Artikel 1 Absatz 4 des Zusatzprotokolls I zu diesen Abkommen7 beschriebenen
 Situation.
+2. Dieses Übereinkommen und die dazugehörigen Protokolle finden neben den in
+Absatz 1 bezeichneten Situationen auch auf die in dem den Genfer Abkommen vom
+12. August 1949 gemeinsamen Artikel 3 bezeichneten Situationen Anwendung.
+Dieses Übereinkommen und die dazugehörigen Protokolle finden keine Anwendung
+auf Situationen innerer Unruhen und Spannungen wie Tumulte, vereinzelt und
+
+5
+
+6
+7
+
+2
+
+Fassung gemäss Beschluss vom 21. Dez. 2001, von der BVers genehmigt am
+15. Dez. 2003 und in Kraft getreten für die Schweiz am 19. Juli 2004 (AS 2004 3953
+3951; BBl 2003 3575).
+SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
+SR 0.518.521
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+0.515.091
+
+sporadisch auftretende Gewalttaten und sonstige Handlungen ähnlicher Art, die nicht
+als bewaffnete Konflikte gelten.
+3. Im Fall eines bewaffneten Konflikts, der keinen internationalen Charakter hat und
+sich im Hoheitsgebiet einer der Hohen Vertragsparteien ereignet, ist jede der am
+Konflikt beteiligten Parteien verpflichtet, die Verbote und Beschränkungen dieses
+Übereinkommens und der dazugehörigen Protokolle anzuwenden.
+4. Dieses Übereinkommen oder die dazugehörigen Protokolle dürfen nicht zur
+Beeinträchtigung der Souveränität eines Staates oder der Verantwortung der Regierung herangezogen werden, mit allen rechtmässigen Mitteln die öffentliche Ordnung
+im Staat aufrechtzuerhalten oder wiederherzustellen oder die nationale Einheit und
+territoriale Unversehrtheit des Staates zu verteidigen.
+5. Dieses Übereinkommen oder die dazugehörigen Protokolle dürfen nicht zur
+Rechtfertigung einer wie auch immer begründeten unmittelbaren oder mittelbaren
+Einmischung in den bewaffneten Konflikt oder in die inneren oder äusseren Angelegenheiten der Hohen Vertragspartei herangezogen werden, in deren Hoheitsgebiet
+dieser Konflikt stattfindet.
+6. Die Anwendung dieses Übereinkommens und der dazugehörigen Protokolle auf
+die an einem Konflikt beteiligten Parteien, die nicht Hohe Vertragsparteien sind,
+welche das vorliegende Übereinkommen oder die dazugehörigen Protokolle angenommen haben, ändert weder ausdrücklich noch stillschweigend ihre Rechtsstellung
+oder die Rechtsstellung eines umstrittenen Gebiets.
+7. Die Absätze 2 bis 6 berühren nicht nach dem 1. Januar 2002 angenommene
+Zusatzprotokolle, die hinsichtlich ihres Anwendungsbereichs die Absätze 2–6 übernehmen, ausschliessen oder ändern können.
 Art. 2
 
 Verhältnis zu anderen internationalen Übereinkünften
@@ -102,22 +148,7 @@ Unterzeichnung
 Dieses Übereinkommen liegt für alle Staaten während eines Zeitabschnitts von
 zwölf Monaten ab 10. April 1981 am Sitz der Vereinten Nationen in New York zur
 Unterzeichnung auf.
-4
-5
-6
-
-2
-
-Siehe jedoch die Fassung vom 21. Dez. 2001 (SR 0.515.091.3).
-SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
-SR 0.518.521
-
-Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen. Übereink.
-
 Art. 4
-
-0.515.091
 
 Ratifikation, Annahme, Genehmigung oder Beitritt
 
@@ -126,6 +157,13 @@ durch die Unterzeichner. Jeder Staat, der das Übereinkommen nicht unterzeichnet
 hat, kann ihm beitreten.
 2. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden
 beim Depositar hinterlegt.
+
+3
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 3. Jeder Staat kann zustimmen, durch eines der zu diesem Übereinkommen gehörenden Protokolle gebunden zu sein, sofern er im Zeitpunkt der Hinterlegung seiner
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu dem Übereinkommen dem Depositar seine Zustimmung notifiziert, durch zwei oder mehr dieser
 Protokolle gebunden zu sein.
@@ -159,19 +197,21 @@ bewaffneten Konflikts dieses Übereinkommen und diejenigen der dazugehörigen
 Protokolle, durch die sie gebunden sind, in ihren Ländern soweit wie möglich zu
 verbreiten, insbesondere ihr Studium in die militärischen Ausbildungsprogramme
 aufzunehmen, so dass diese Übereinkünfte ihren Streitkräften bekannt werden.
-
-3
-
-0.515.091
 Art. 7
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsbeziehungen beim Inkrafttreten dieses Übereinkommens
 
 1. Ist eine der an einem Konflikt beteiligten Parteien nicht durch ein zu diesem
 Übereinkommen gehörendes Protokoll gebunden, so bleiben die durch das Übereinkommen und das betreffende dazugehörige Protokoll gebundenen Parteien in ihren
 gegenseitigen Beziehungen durch diese Übereinkünfte gebunden.
+
+4
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+0.515.091
+
 2. Eine Hohe Vertragspartei ist durch dieses Übereinkommen und ein dazugehöriges Protokoll, das für sie in Kraft ist, in jeder in Artikel 1 vorgesehenen Situation in
 Bezug auf jeden Staat gebunden, der nicht Vertragspartei des Übereinkommens oder
 durch das einschlägige Protokoll gebunden ist, wenn dieser Staat das Übereinkommen oder das einschlägige Protokoll annimmt und anwendet und dies dem Depositar
@@ -179,7 +219,7 @@ notifiziert.
 3. Der Depositar unterrichtet die beteiligten Hohen Vertragsparteien sofort von
 jeder nach Absatz 2 eingegangenen Notifikation.
 4. Dieses Übereinkommen und die dazugehörigen Protokolle, durch die eine Hohe
-Vertragspartei gebunden ist, gelten in Bezug auf einen gegen diese Hohe Vertragspartei gerichteten bewaffneten Konflikt der in Artikel 1 Absatz 4 des Zusatzprotokolls I zu den Genfer Abkommen vom 12. August 19497 zum Schutz der Kriegsopfer erwähnten Art,
+Vertragspartei gebunden ist, gelten in Bezug auf einen gegen diese Hohe Vertragspartei gerichteten bewaffneten Konflikt der in Artikel 1 Absatz 4 des Zusatzprotokolls I zu den Genfer Abkommen vom 12. August 19498 zum Schutz der Kriegsopfer erwähnten Art,
 a)
 
 wenn die Hohe Vertragspartei auch Vertragspartei des Zusatzprotokolls I ist
@@ -203,18 +243,17 @@ dazugehörigen Protokolle binden alle am Konflikt beteiligten Parteien
 in gleicher Weise.
 
 Die Hohe Vertragspartei und das Organ können auch vereinbaren, die Verpflichtungen des Zusatzprotokolls I zu den Genfer Abkommen auf der Grundlage der Gegenseitigkeit anzunehmen und anzuwenden.
-7
 
-4
+8
 
 SR 0.518.521
 
-Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen. Übereink.
-
-Art. 8
+5
 
 0.515.091
+Art. 8
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Revision und Änderungen
 
@@ -261,13 +300,15 @@ b)
 Auf einer solchen Konferenz können auch Vorschläge für zusätzliche Protokolle über andere Kategorien konventioneller Waffen geprüft werden, die
 nicht von den bestehenden dazugehörigen Protokollen erfasst sind. Alle
 Staaten, die auf der Konferenz vertreten sind, können voll an dieser Prüfung
-5
+teilnehmen. Jedes zusätzliche Protokoll wird in derselben Weise wie dieses
+
+6
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
 
 0.515.091
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
-teilnehmen. Jedes zusätzliche Protokoll wird in derselben Weise wie dieses
 Übereinkommen angenommen, wird ihm beigefügt und tritt nach Artikel 5
 Absätze 3 und 4 in Kraft.
 c)
@@ -302,9 +343,6 @@ Depositar
 
 1. Der Generalsekretär der Vereinten Nationen ist Depositar dieses Übereinkommens und der dazugehörigen Protokolle.
 2. Zusätzlich zu seinen üblichen Aufgaben unterrichtet der Depositar alle Staaten
-
-6
-
 a)
 
 von jeder Unterzeichnung dieses Übereinkommens nach Artikel 3;
@@ -313,10 +351,11 @@ b)
 
 von jeder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde zu diesem Übereinkommen nach Artikel 4;
 
-Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen. Übereink.
+7
 
 0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 c)
 
@@ -340,19 +379,6 @@ Die Urschrift dieses Übereinkommens mit den dazugehörigen Protokollen, deren
 arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim Depositar hinterlegt; dieser übermittelt allen Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-7
-
-0.515.091
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
-Protokoll
-über nichtentdeckbare Splitter
-Protokoll I
-Es ist verboten, eine Waffe zu verwenden, deren Hauptwirkung darin besteht, durch
-Splitter zu verletzen, die im menschlichen Körper durch Röntgenstrahlen nicht
-entdeckt werden können.
-
 8
 
 Verbot oder Beschränkung des Einsatzes bestimmter
@@ -360,57 +386,13 @@ konventioneller Waffen. Übereink.
 
 0.515.091
 
+Protokoll I
+
 Protokoll
-über das Verbot oder die Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen8
-Protokoll II
-Art. 1
-
-Sachlicher Anwendungsbereich
-
-Dieses Protokoll bezieht sich auf den Einsatz zu Land der hierin definierten Minen,
-Sprengfallen und anderen Vorrichtungen, einschliesslich der zum Sperren von
-Stränden, Gewässer- oder Flussübergängen gelegten Minen; es findet jedoch keine
-Anwendung auf den Einsatz von Minen gegen Schiffe auf See oder auf Binnenwasserstrassen.
-Art. 2
-
-Begriffsbestimmungen
-
-Im Sinne dieses Protokolls
-
-8
-
-1.
-
-bedeutet «Mine» ein unter, auf oder nahe dem Erdboden oder einer anderen
-Oberfläche angebrachtes Kampfmittel, das dazu bestimmt ist, durch die Gegenwart, Nähe oder Berührung einer Person oder eines Fahrzeugs zur Detonation oder Explosion gebracht zu werden; bedeutet fernverlegte Mine» jede
-so definierte Mine, die durch Artilleriegeschütz, Rakete, Granatwerfer oder
-ein ähnliches Mittel verlegt oder aus einem Luftfahrzeug abgeworfen wird;
-
-2.
-
-bedeutet «Sprengfalle (booby-trap)» eine Vorrichtung oder einen Stoff, der
-dafür bestimmt, gebaut oder eingerichtet ist, zu töten oder zu verletzen, und
-der unerwartet in Tätigkeit tritt, wenn eine Person einen scheinbar harmlosen
-Gegenstand aus seiner Lage bringt oder sich ihm nähert oder eine scheinbar
-ungefährliche Handlung vornimmt;
-
-3.
-
-bedeutet «andere Vorrichtungen» handverlegte Kampfmittel und Vorrichtungen, die dazu bestimmt sind, zu töten, zu verletzen oder Sachschaden zu
-verursachen, und die durch Fernbedienung oder nach einer bestimmten Zeitspanne selbsttätig ausgelöst werden;
-
-4.
-
-bedeutet «militärisches Ziel», soweit es sich um Objekte handelt, ein Objekt,
-das aufgrund seiner Beschaffenheit, seines Standorts, seiner Zweckbestimmung oder seiner Verwendung wirksam zu militärischen Handlungen beiträgt und dessen gänzliche oder teilweise Zerstörung, Inbesitznahme oder
-Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen einen eindeutigen militärischen Vorteil darstellt;
-
-5.
-
-bedeutet «zivile Objekte» alle Objekte, die keine militärischen Ziele im Sinne der Nummer 4 sind;
-
-Siehe jedoch die Fassung vom 3. Mai 1996 (SR 0.515.091.2).
+über nichtentdeckbare Splitter
+Es ist verboten, eine Waffe zu verwenden, deren Hauptwirkung darin besteht, durch
+Splitter zu verletzen, die im menschlichen Körper durch Röntgenstrahlen nicht
+entdeckt werden können.
 
 9
 
@@ -418,12 +400,137 @@ Siehe jedoch die Fassung vom 3. Mai 1996 (SR 0.515.091.2).
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+Protokoll II
+
+Protokoll
+über das Verbot oder die Beschränkung des Einsatzes
+von Minen, Sprengfallen und anderen Vorrichtungen in der am
+3. Mai 1996 geänderten Fassung9
+Art. 1
+
+Anwendungsbereich
+
+1. Dieses Protokoll bezieht sich auf den Einsatz zu Land der hierin definierten
+Minen, Sprengfallen und anderen Vorrichtungen, einschliesslich der zum Sperren
+von Stränden, Gewässer- oder Flussübergängen gelegten Minen; es findet jedoch
+keine Anwendung auf den Einsatz von Minen gegen Schiffe auf See oder auf Binnenwasserstrassen.
+2. Dieses Protokoll findet neben den in Artikel 1 des Übereinkommens bezeichneten Situationen auf die in dem den Genfer Abkommen vom 12. August 194910
+gemeinsamen Artikel 3 bezeichneten Situationen Anwendung. Es findet keine Anwendung auf Situationen innerer Unruhen und Spannungen wie Tumulte, vereinzelt
+und sporadisch auftretende Gewalttaten und sonstige Handlungen ähnlicher Art, die
+nicht als bewaffnete Konflikte gelten.
+3. Im Fall eines bewaffneten Konflikts, der keinen internationalen Charakter hat und
+sich im Hoheitsgebiet einer der Hohen Vertragsparteien ereignet, ist jede der am
+Konflikt beteiligten Parteien verpflichtet, die Verbote und Beschränkungen dieses
+Protokolls anzuwenden.
+4. Dieses Protokoll darf nicht zur Beeinträchtigung der Souveränität eines Staates
+oder der Verantwortung der Regierung herangezogen werden, mit allen rechtmässigen Mitteln die öffentliche Ordnung im Staat aufrechtzuerhalten oder wiederherzustellen oder die nationale Einheit und territoriale Unversehrtheit des Staates zu
+verteidigen.
+5. Dieses Protokoll darf nicht zur Rechtfertigung einer wie auch immer begründeten
+unmittelbaren oder mittelbaren Einmischung in den bewaffneten Konflikt oder in die
+inneren oder äusseren Angelegenheiten der Hohen Vertragspartei herangezogen
+werden, in deren Hoheitsgebiet dieser Konflikt stattfindet.
+6. Die Anwendung dieses Protokolls auf die an einem Konflikt beteiligten Parteien,
+die nicht Hohe Vertragsparteien sind, welche das vorliegende Protokoll angenommen haben, ändert weder ausdrücklich noch stillschweigend ihre Rechtsstellung oder
+die Rechtsstellung eines umstrittenen Gebiets.
+
+9
+
+10
+
+10
+
+Fassung gemäss Art. 1 des Beschlusses vom 3. Mai 1996, von der BVers genehmigt am
+8. Dez. 1997 und in Kraft getreten für die Schweiz am 3. Dez. 1998 (AS 2004 341,
+2003 4085; BBl 1997 IV 1).
+SR 0.518.12, 0.518.23, 0.518.42 und 0.518.51
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+Art. 2
+
+0.515.091
+
+Begriffsbestimmungen
+
+Im Sinne dieses Protokolls
+1.
+
+bedeutet «Mine» ein unter, auf oder nahe dem Erdboden oder einer anderen
+Oberfläche angebrachtes Kampfmittel, das dazu bestimmt ist, durch die Gegenwart, Nähe oder Berührung einer Person oder eines Fahrzeugs zur Explosion gebracht zu werden;
+
+2.
+
+bedeutet «fernverlegte Mine» eine Mine, die nicht unmittelbar an Ort und
+Stelle angebracht, sondern durch Artilleriegeschütz, Flugkörper, Rakete,
+Granatwerfer oder ein ähnliches Mittel verlegt oder aus einem Luftfahrzeug
+abgeworfen wird. Von einem landgestützten Waffensystem aus einer Entfernung von weniger als 500 Metern verbrachte Minen gelten nicht als «fernverlegt», sofern sie nach Artikel 5 und anderen einschlägigen Artikeln dieses
+Protokolls eingesetzt werden;
+
+3.
+
+bedeutet «Anti-Personenmine» eine Mine, die hauptsächlich dazu bestimmt
+ist, durch die Gegenwart, Nähe oder Berührung einer Person zur Explosion
+gebracht zu werden, und die eine oder mehrere Personen kampfunfähig
+macht, verletzt oder tötet;
+
+4.
+
+bedeutet «Sprengfalle» eine Vorrichtung oder einen Stoff, die dazu bestimmt, gebaut oder eingerichtet ist, zu töten oder zu verletzen, und die unerwartet in Tätigkeit tritt, wenn eine Person einen scheinbar harmlosen Gegenstand aus ihrer Lage bringt oder sich ihr nähert oder eine scheinbar
+ungefährliche Handlung vornimmt;
+
+5.
+
+bedeutet «andere Vorrichtungen» handverlegte Kampfmittel und Vorrichtungen, einschliesslich behelfsmässiger Sprengvorrichtungen, die dazu bestimmt sind, zu töten, zu verletzen oder zu beschädigen, und die von Hand,
+durch Fembedienung oder nach einer bestimmten Zeitspanne selbsttätig ausgelöst werden;
+
 6.
 
-bedeutet «Aufzeichnung» eine physische, verwaltungsmässige und technische Massnahme, die dazu bestimmt ist, zum Zweck der Registrierung in
-den amtlichen Unterlagen alle verfügbaren Informationen zur Erleichterung
-der Auffindung von Minenfeldern, Minen und Sprengfallen zu erlangen.
+bedeutet «militärisches Ziel», soweit es sich um Objekte handelt, ein Objekt,
+das aufgrund seiner Beschaffenheit, seines Standorts, seiner Zweckbestimmung oder seiner Verwendung wirksam zu militärischen Handlungen beiträgt und dessen gänzliche oder teilweise Zerstörung, Inbesitznahme oder
+Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen einen eindeutigen militärischen Vorteil bietet;
 
+7.
+
+sind «zivile Objekte» alle Objekte, die keine militärischen Ziele im Sinne
+von Absatz 6 sind;
+
+8.
+
+ist «Minenfeld» ein genau bestimmtes Gebiet, in dem Minen verlegt sind,
+und «vermintes Gebiet» ein Gebiet, das aufgrund des Vorhandenseins von
+Minen gefährlich ist. «Scheinminenfeld» bedeutet ein minenfreies Gebiet,
+das ein Minenfeld vortäuscht. Der Begriff «Minenfeld» schliesst Scheinminenfelder ein;
+
+11
+
+0.515.091
+9.
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+bedeutet «Aufzeichnung» eine physische, verwaltungsmässige und technische Massnahme, die dazu bestimmt ist, zum Zweck der Registrierung in
+amtlichen Unterlagen alle verfügbaren Informationen zur Erleichterung der
+Auffindung von Minenfeldern, verminten Gebieten, Minen, Sprengfallen
+und anderen Vorrichtungen zu erlangen;
+
+10. bedeutet «Selbstzerstörungsmechanismus» einen eingebauten oder aussen
+angebrachten, selbsttätig arbeitenden Mechanismus, der die Zerstörung des
+Kampfmittels sicherstellt, in das er eingebaut oder an dem er angebracht ist;
+11. bedeutet «Selbstneutralisierungsmechanismus» einen eingebauten, selbsttätig arbeitenden Mechanismus, der das Kampfmittel, in das er eingebaut ist,
+unwirksam macht;
+12. bedeutet «Selbstdeaktivierung» einen Vorgang, durch den ein Kampfmittel
+aufgrund der unumkehrbaren Erschöpfung eines Bestandteils – z. B. einer
+Batterie –, der für die Wirkungsweise des Kampfmittels unentbehrlich ist,
+selbsttätig unwirksam gemacht wird;
+13. bedeutet «Fernbedienung» die Bedienung durch Steuerung aus der Feme;
+14. bedeutet «Aufnahmesperre» eine Vorrichtung, die eine Mine schützen soll
+und Teil der Mine, mit ihr verbunden, an ihr befestigt oder unter ihr angebracht ist und die bei dem Versuch, sich an der Mine zu schaffen zu machen,
+aktiviert wird;
+15. umfasst der Begriff «Weitergabe» neben der physischen Verbringung von
+Minen in ein staatliches oder aus einem staatlichen Hoheitsgebiet auch die
+Übertragung des Rechts an den Minen und der Kontrolle über die Minen,
+nicht jedoch die Übertragung von Hoheitsgebiet, in dem Minen verlegt sind.
 Art. 3
 
 Allgemeine Beschränkungen des Einsatzes von Minen, Sprengfallen
@@ -432,7 +539,7 @@ und anderen Vorrichtungen
 1. Dieser Artikel findet Anwendung auf
 a)
 
-Minen;
+Minen,
 
 b)
 
@@ -442,219 +549,61 @@ c)
 
 andere Vorrichtungen.
 
-2. Es ist unter allen Umständen verboten, die Waffen, auf die dieser Artikel Anwendung findet, entweder offensiv oder defensiv oder als Repressalie gegen die
-Zivilbevölkerung als solche oder gegen einzelne Zivilpersonen zu richten.
-3. Der unterschiedslose Einsatz von Waffen, auf die dieser Artikel Anwendung
-findet, ist verboten. Als unterschiedsloser Einsatz gilt jede Anbringung dieser Waffen,
+2. Jede Hohe Vertragspartei oder jede an einem Konflikt beteiligte Partei ist in
+Übereinstimmung mit diesem Protokoll für alle von ihr verwendeten Minen, Sprengfallen und anderen Vorrichtungen verantwortlich und verpflichtet sich, diese entsprechend den Ausführungen in Artikel 10 zu räumen, zu beseitigen, zu zerstören
+oder zu unterhalten.
+3. Es ist unter allen Umständen verboten, Minen, Sprengfallen oder andere Vorrichtungen einzusetzen, die dazu bestimmt oder geeignet sind, überflüssige Verletzungen oder unnötige Leiden zu verursachen.
+4. Waffen, auf die dieser Artikel Anwendung findet, müssen den in dem Technischen Anhang für jede einzelne Kategorie festgelegten Normen und Beschränkungen genau entsprechen.
+12
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+0.515.091
+
+5. Es ist verboten, Minen, Sprengfallen oder andere Vorrichtungen einzusetzen, die
+einen Mechanismus oder eine Vorrichtung verwenden, die eigens dazu bestimmt
+sind, das Kampfmittel durch die Gegenwart allgemein verfügbarer Minensuchgeräte
+aufgrund deren magnetischer oder sonstiger berührungsloser Beeinflussung während
+des normalen Gebrauchs bei Suchvorgängen zur Detonation zu bringen.
+6. Es ist verboten, selbstdeaktivierende Minen einzusetzen, die mit einer Aufnahmesperre ausgestattet sind, welche so konstruiert ist, dass sie noch wirksam sein
+kann, wenn die Mine selbst nicht mehr funktionsfähig ist.
+7. Es ist unter allen Umständen verboten, die Waffen, auf die dieser Artikel Anwendung findet, entweder offensiv oder defensiv oder als Repressalie gegen die
+Zivilbevölkerung als solche oder gegen einzelne Zivilpersonen oder zivile Objekte
+zu richten.
+8. Der unterschiedslose Einsatz der Waffen, auf die dieser Artikel Anwendung
+findet, ist verboten. Als unterschiedsloser Einsatz gilt jede Anbringung derartiger
+Waffen,
 a)
 
 die nicht an einem militärischen Ziel erfolgt oder nicht gegen ein solches
-Ziel gerichtet ist;
+Ziel gerichtet ist. Im Zweifelsfall wird vermutet, dass ein in der Regel für zivile Zwecke bestimmtes Objekt, wie beispielsweise eine Kultstätte, ein
+Haus, eine sonstige Wohnstätte oder eine Schule, nicht dazu verwendet wird,
+wirksam zu militärischen Handlungen beizutragen,
 
 b)
 
-bei der Einsatzmethoden oder -mittel verwendet werden, die nicht gegen ein
+bei der Verlegemethoden oder -mittel verwendet werden, die nicht gegen ein
 bestimmtes militärisches Ziel gerichtet werden können, oder
 
 c)
 
-bei der damit zu rechnen ist, dass sie auch Verluste an Menschenleben unter
-der Zivilbevölkerung, die Verwundung von Zivilpersonen, die Beschädigung
-ziviler Objekte oder mehrere derartige Folgen zusammen verursacht, die in
-keinem Verhältnis zum erwarteten konkreten und unmittelbaren militärischen Vorteil stehen.
+bei der damit zu rechnen ist, dass sie auch Verluste unter der Zivilbevölkerung, die Verwundung von Zivilpersonen, die Beschädigung ziviler Objekte
+oder mehrere derartige Folgen zusammen verursacht, die in keinem Verhältnis zum erwarteten konkreten und unmittelbaren militärischen Vorteil stehen.
 
-4. Es sind alle praktisch möglichen Vorsichtsmassnahmen zu treffen, um Zivilpersonen vor den Wirkungen der Waffen zu schützen, auf die dieser Artikel Anwendung findet. Praktisch mögliche Vorsichtsmassnahmen sind solche, die unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Umstände
-einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
-Artikel 4
-
-Beschränkungen des Einsatzes von Minen, die keine fernverlegten
-Minen sind, von Sprengfallen und anderen Vorrichtungen
-in bevölkerten Gebieten
-
-1. Dieser Artikel findet Anwendung auf
-
-10
-
+9. Mehrere klar voneinander getrennte und deutlich unterscheidbare militärische
+Ziele in einer Stadt, einem Dorf oder einem sonstigen Gebiet, in dem Zivilpersonen
+oder zivile Objekte ähnlich konzentriert sind, dürfen nicht als ein einziges militärisches Ziel behandelt werden.
+10. Es sind alle praktisch möglichen Vorsichtsmassnahmen zu treffen, um Zivilpersonen vor den Wirkungen der Waffen zu schützen, auf die dieser Artikel Anwendung findet. Praktisch mögliche Vorsichtsmassnahmen sind solche, die unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Umstände
+einschliesslich humanitärer und militärischer Erwägungen durchführbar oder anwendbar sind. Zu diesen Umständen zählen insbesondere, jedoch nicht ausschliesslich,
 a)
 
-Minen, die keine fernverlegten Minen sind,
+die kurz- und langfristige Auswirkung von Minen auf die örtliche Zivilbevölkerung während des Vorhandenseins des Minenfelds,
 
 b)
 
-Sprengfallen und
-
-c)
-
-andere Vorrichtungen.
-
-Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen. Übereink.
-
-0.515.091
-
-2. Es ist verboten, die Waffen, auf die dieser Artikel Anwendung findet, in einer
-Stadt, einem Dorf oder einem sonstigen Gebiet, in dem Zivilpersonen ähnlich konzentriert sind, einzusetzen, in denen eine Kampfhandlung zwischen Landstreitkräften nicht stattfindet oder nicht unmittelbar bevorzustehen scheint, es sei denn,
-a)
-
-sie werden an oder in unmittelbarer Nähe von militärischen Zielen, die einer
-gegnerischen Partei gehören oder ihrer Kontrolle unterstehen, angebracht
-oder
-
-b)
-
-es werden Massnahmen zum Schutz der Zivilpersonen vor ihren Wirkungen
-getroffen, zum Beispiel die Aufstellung von Warnzeichen, die Aufstellung
-von Wachen, die Verbreitung von Warnungen oder die Aufstellung von
-Zäunen.
-
-Art. 5
-
-Beschränkungen des Einsatzes fernverlegter Minen
-
-1. Der Einsatz fernverlegter Minen ist verboten, es sei denn, dass diese Minen nur
-innerhalb eines Gebiets eingesetzt werden, das selbst ein militärisches Ziel ist oder
-militärische Ziele enthält, und
-a)
-
-dass ihr Standort nach Artikel 7 Absatz 1 Buchstabe a genau aufgezeichnet
-werden kann oder
-
-b)
-
-dass an jeder solchen Mine ein wirksamer Neutralisierungsmechanismus
-verwendet wird, das heisst ein Selbstauslösemechanismus, der dazu bestimmt ist, eine Mine unschädlich zu machen oder sich selbst zu zerstören,
-wenn vorauszusehen ist, dass die Mine nicht mehr dem militärischen Zweck
-dient, für den sie verlegt worden ist, oder ein Fernbedienungsmechanismus,
-der dazu bestimmt ist, eine Mine unschädlich zu machen oder zu zerstören,
-wenn die Mine nicht mehr dem militärischen Zweck dient, für den sie verlegt worden ist.
-
-2. Der Verlegung oder dem Abwurf fernverlegter Minen, durch welche die Zivilbevölkerung in Mitleidenschaft gezogen werden kann, muss eine wirksame Warnung vorausgehen, es sei denn, die gegebenen Umstände erlaubten dies nicht.
-Art. 6
-
-Verbot des Einsatzes bestimmter Sprengfallen
-
-1. Unbeschadet der Regeln des in bewaffneten Konflikten anwendbaren Völkerrechts über Verrat und Heimtücke ist es unter allen Umständen verboten,
-a)
-
-Sprengfallen in Form eines scheinbar harmlosen beweglichen Gegenstands
-einzusetzen, der eigens dafür bestimmt und gebaut ist, Sprengstoff zu enthalten und zu detonieren, wenn er aus seiner Lage gebracht wird oder sich ihm
-jemand nähert, oder
-
-b)
-
-Sprengfallen einzusetzen, die auf irgendeine Weise befestigt sind an oder
-verbunden sind mit
-i) international anerkannten Schutz verleihenden Kennzeichen, Abzeichen
-oder Signalen;
-ii) Kranken, Verwundeten oder Toten;
-11
-
-0.515.091
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
-iii) Beerdigungsstätten, Krematorien oder Gräbern;
-iv) Sanitätseinrichtungen, medizinischem Gerät, medizinischen Versorgungsgütern oder Sanitätstransporten;
-v) Kinderspielzeug oder anderen beweglichen Gegenständen oder Erzeugnissen, die eigens für die Ernährung, Gesundheit, Hygiene, Bekleidung
-oder Erziehung von Kindern bestimmt sind;
-vi) Nahrungsmitteln oder Getränken;
-vii) Küchengeräten oder -zubehör ausser in militärischen Einrichtungen,
-militärischen Niederlassungen oder militärischen Versorgungsdepots;
-viii) Gegenständen eindeutig religiöser Art;
-ix) geschichtlichen Denkmälern, Kunstwerken oder Kultstätten, die zum
-kulturellen oder geistigen Erbe der Völker gehören;
-x) Tieren oder Tierkadavern.
-2. Es ist unter allen Umständen verboten, Sprengfallen einzusetzen, die dazu bestimmt sind, überflüssige Verletzungen oder unnötige Leiden zu verursachen.
-Art. 7
-
-Aufzeichnung und Veröffentlichung der Lage von Minenfeldern,
-Minen und Sprengfallen
-
-1. Die an einem Konflikt beteiligten Parteien haben die Lage
-a)
-
-aller von ihnen verlegten vorgeplanten Minenfelder und
-
-b)
-
-aller Gebiete, in denen sie Sprengfallen in grossem Umfang und vorgeplant
-angebracht haben, aufzuzeichnen.
-
-2. Die Parteien bemühen sich, die Aufzeichnung der Lage aller übrigen Minenfelder, Minen und Sprengfallen, die sie verlegt oder angebracht haben, sicherzustellen.
-3. Alle diese Aufzeichnungen sind von den Parteien aufzubewahren; die Parteien
-a)
-
-12
-
-haben sofort nach Beendigung der aktiven Feindseligkeiten
-i) alle erforderlichen und angemessenen Massnahmen einschliesslich der
-Verwendung solcher Aufzeichnungen zu treffen, um Zivilpersonen vor
-den Wirkungen von Minenfeldern, Minen und Sprengfallen zu schützen, und entweder
-ii) in Fällen, in denen die Streitkräfte keiner Partei sich im Hoheitsgebiet
-der gegnerischen Partei befinden, einander und dem Generalsekretär der
-Vereinten Nationen alle in ihrem Besitz befindlichen Informationen
-über die Lage von Minenfeldern, Minen und Sprengfallen im Hoheitsgebiet der gegnerischen Partei zur Verfügung zu stellen, oder,
-iii) sobald sich die Streitkräfte der Parteien aus dem Hoheitsgebiet der gegnerischen Partei vollständig zurückgezogen haben, der gegnerischen
-Partei und dem Generalsekretär der Vereinten Nationen alle in ihrem
-Besitz befindlichen Informationen über die Lage von Minenfeldern,
-Minen und Sprengfallen im Hoheitsgebiet der gegnerischen Partei zur
-Verfügung zu stellen;
-
-Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen. Übereink.
-
-0.515.091
-
-b)
-
-haben, sobald eine Truppe oder Mission der Vereinten Nationen in einem
-Gebiet Aufgaben wahrnimmt, der in Artikel 8 genannten Stelle alle in jenem
-Artikel geforderten Informationen zur Verfügung zu stellen;
-
-c)
-
-haben, soweit irgend möglich, im gegenseitigen Einvernehmen für die Freigabe von Informationen über die Lage von Minenfeldern, Minen und
-Sprengfallen zu sorgen, insbesondere in Vereinbarungen über die Beendigung der Feindseligkeiten.
-
-Art. 8
-
-Schutz der Truppen und Missionen der Vereinten Nationen vor den
-Wirkungen von Minenfeldern, Minen und Sprengfallen
-
-1. Nimmt eine Truppe oder Mission der Vereinten Nationen Aufgaben der Friedenssicherung, der Beobachtung oder ähnliche Aufgaben in einem Gebiet wahr, so
-wird jede an dem Konflikt beteiligte Partei, wenn sie vom Leiter der Truppe oder
-Mission der Vereinten Nationen in dem Gebiet darum ersucht wird, soweit es in
-ihren Kräften steht,
-a)
-
-alle Minen oder Sprengfallen in dem Gebiet beseitigen oder unschädlich machen;
-
-b)
-
-alle gegebenenfalls erforderlichen Massnahmen treffen, um die Truppe oder
-Mission während der Erfüllung ihrer Pflichten vor den Wirkungen von Minenfeldern, Minen und Sprengfallen zu schützen, und
-
-c)
-
-dem Leiter der Truppe oder Mission der Vereinten Nationen in dem Gebiet
-alle in ihrem Besitz befindlichen Informationen über die Lage von Minenfeldern, Minen und Sprengfallen in dem Gebiet zur Verfügung stellen.
-
-2. Nimmt eine Untersuchungsmission der Vereinten Nationen in einem Gebiet
-Aufgaben wahr, so sorgt jede betroffene an dem Konflikt beteiligte Partei für den
-Schutz dieser Mission, es sei denn, sie kann wegen deren Grösse keinen angemessenen Schutz gewähren. In diesem Fall stellt sie dem Leiter der Mission die in ihrem
-Besitz befindlichen Informationen über die Lage von Minenfeldern, Minen und
-Sprengfallen in dem Gebiet zur Verfügung.
-Art. 9
-
-Internationale Zusammenarbeit bei der Beseitigung von
-Minenfeldern, Minen und Sprengfallen
-
-Nach Beendigung der aktiven Feindseligkeiten bemühen sich die Parteien sowohl
-untereinander als auch gegebenenfalls mit anderen Staaten und mit internationalen
-Organisationen um den Abschluss einer Vereinbarung über die Bereitstellung von
-Informationen sowie technischer und materieller Hilfe einschliesslich, wenn die
-Umstände es zulassen, gemeinsamer Massnahmen die notwendig sind, um die während des Konflikts angebrachten Minenfelder, Minen und Sprengfallen zu beseitigen
-oder auf andere Weise unwirksam zu machen.
+mögliche Massnahmen zum Schutz von Zivilpersonen (z. B. Einzäunung,
+Zeichen, Warnung und Überwachung),
 
 13
 
@@ -662,28 +611,55 @@ oder auf andere Weise unwirksam zu machen.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Technische Anlage
-zu dem Protokoll über das Verbot oder die Beschränkung des
-Einsatzes von Minen, Sprengfallen und anderen Vorrichtungen
-Protokoll II
-Grundsätze für die Aufzeichnung
-Sobald nach Massgabe des Protokolls die Verpflichtung zur Aufzeichnung der Lage
-von Minenfeldern, Minen und Sprengfallen entsteht, sind folgende Grundsätze zu
-beachten:
-1.
+c)
 
-Hinsichtlich vorgeplanter Minenfelder sowie des umfangreichen und vorgeplanten Einsatzes von Sprengfallen
-a) sollen Karten, Diagramme oder andere Unterlagen so angefertigt werden, dass die Ausdehnung des Minenfelds oder des mit Sprengfallen
-versehenen Gebiets erkennbar ist, und
-b) soll die Lage des Minenfelds oder des mit Sprengfallen versehenen Gebiets mit Hilfe der Koordinaten eines Bezugspunkts und durch die geschätzten Ausmasse des Minen und Sprengfallen enthaltenden Gebiets
-im Verhältnis zu diesem einzigen Bezugspunkt bezeichnet werden.
+die Verfügbarkeit und die praktische Möglichkeit des Einsatzes von Alternativen und
 
-2.
+d)
 
-Hinsichtlich anderer Minenfelder, Minen und Sprengfallen, die verlegt oder
-angebracht worden sind, gilt folgendes:
-Soweit möglich sollen die in Absatz 1 bezeichneten sachdienlichen Informationen aufgezeichnet werden, damit die Gebiete, die Minenfelder, Minen und
-Sprengfallen enthalten, festgestellt werden können.
+die kurz- und langfristigen militärischen Erfordernisse für ein Minenfeld.
+
+11. Der Verlegung von Minen, Sprengfallen und anderen Vorrichtungen, durch
+welche die Zivilbevölkerung in Mitleidenschaft gezogen werden kann, muss eine
+wirksame Warnung vorausgehen, es sei denn, die Umstände erlauben dies nicht.
+Art. 4
+
+Beschränkungen des Einsatzes von Anti-Personenminen
+
+Es ist verboten, Anti-Personenminen einzusetzen, die im Sinne von Ziffer 2 des
+Technischen Anhangs nicht aufspürbar sind.
+Art. 5
+
+Beschränkungen des Einsatzes von Anti-Personenminen, die keine
+fernverlegten Minen sind
+
+1. Dieser Artikel findet Anwendung auf Anti-Personenminen, die keine fernverlegten Minen sind.
+2. Es ist verboten, Waffen einzusetzen, auf die dieser Artikel Anwendung findet und
+die den Bestimmungen in dem Technischen Anhang über Selbstzerstörung und
+Selbstdeaktivierung nicht entsprechen, es sei denn,
+a)
+
+diese Waffen sind innerhalb eines an seiner Aussengrenze markierten Gebiets angebracht, das von Militärpersonal überwacht und durch Einzäunung
+oder andere Mittel gesichert wird, um Zivilpersonen von diesem Gebiet
+wirksam fernhalten zu können. Die Markierung muss von deutlich erkennbarer und dauerhafter Art sein und muss zumindest für jemanden, der im Begriff ist, das an seiner Aussengrenze markierte Gebiet zu betreten, sichtbar
+sein, und
+
+b)
+
+diese Waffen werden geräumt, bevor das betreffende Gebiet verlassen wird,
+sofern nicht das Gebiet den Streitkräften eines anderen Staates übergeben
+wird, welche die Verantwortung für die Aufrechterhaltung der aufgrund dieses Artikels vorgeschriebenen Schutzmassnahmen und für die spätere Räumung dieser Waffen übernehmen.
+
+3. Eine an einem Konflikt beteiligte Partei ist von der weiteren Einhaltung des
+Absatzes 2 Buchstabe a und b nur dann befreit, wenn ihr die Einhaltung wegen des
+durch feindliche Kampfhandlungen gewaltsam herbeigeführten Verlustes der Kontrolle über das Gebiet praktisch nicht möglich ist, einschliesslich der Situationen, in
+denen die Einhaltung durch unmittelbare militärische Feindeinwirkung vereitelt
+wird. Erlangt diese Partei die Kontrolle über das Gebiet zurück, so hält sie Absatz 2
+Buchstabe a und b erneut ein.
+4. Erlangen die Streitkräfte einer an einem Konflikt beteiligten Partei die Kontrolle
+über ein Gebiet, in dem Waffen, auf die dieser Artikel Anwendung findet, verlegt
+worden sind, so werden diese Streitkräfte in grösstmöglichem Umfang die durch
+diesen Artikel vorgeschriebenen Schutzmassnahmen aufrechterhalten und nötigenfalls treffen, bis die Waffen geräumt sind.
 
 14
 
@@ -692,15 +668,626 @@ konventioneller Waffen. Übereink.
 
 0.515.091
 
+5. Es sind alle praktisch möglichen Massnahmen zu treffen, um die unbefugte
+Beseitigung, Verunstaltung, Zerstörung oder das unbefugte Verbergen von Vorrichtungen, Systemen oder Materialien zu verhindern, die zur Festlegung der Aussengrenze eines an seiner Aussengrenze markierten Gebiets verwendet worden sind.
+6. Waffen, auf die dieser Artikel Anwendung findet und die Splitter in einem horizontalen Bogen von weniger als 90 Grad ausstossen und auf oder über dem Erdboden angebracht sind, dürfen ohne die in Absatz 2 Buchstabe a vorgesehenen Massnahmen für einen Zeitraum von höchstens 72 Stunden eingesetzt werden, sofern
+a)
+
+sie sich in unmittelbarer Nähe der Truppe befinden, die sie verlegt hat, und
+
+b)
+
+das betreffende Gebiet von Militärpersonal überwacht wird, um Zivilpersonen wirksam fernzuhalten.
+
+Art. 6
+
+Beschränkungen des Einsatzes fernverlegter Minen
+
+1. Es ist verboten, fernverlegte Minen einzusetzen, sofern sie nicht nach Ziffer 1
+Buchstabe b des Technischen Anhangs aufgezeichnet werden.
+2. Es ist verboten, fernverlegte Anti-Personenminen einzusetzen, die nicht den
+Bestimmungen in dem Technischen Anhang über Selbstzerstörung und Selbstdeaktivierung entsprechen.
+3. Es ist verboten, fernverlegte Minen, die keine Anti-Personenminen sind, einzusetzen, sofern sie nicht, soweit praktisch möglich, mit einem wirksamen Selbstzerstörungs- oder Selbstneutralisierungsmechanismus ausgestattet sind und eine zusätzliche Selbstdeaktivierungsvorrichtung haben, die so entworfen ist, dass die Mine
+nicht mehr als Mine wirkt, wenn sie nicht mehr dem militärischen Zweck dient, für
+den sie verlegt wurde.
+4. Der Verlegung oder dem Abwurf fernverlegter Minen, durch welche die Zivilbevölkerung in Mitleidenschaft gezogen werden kann, muss eine wirksame Warnung vorausgehen, es sei denn, die Umstände erlauben dies nicht.
+Art. 7
+
+Verbot des Einsatzes von Sprengfallen und anderen Vorrichtungen
+
+1. Unbeschadet der Regeln des in bewaffneten Konflikten anwendbaren Völkerrechts über Verrat und Heimtücke ist es unter allen Umständen verboten, Sprengfallen und andere Vorrichtungen einzusetzen, die auf irgendeine Weise befestigt sind
+an oder verbunden sind mit
+a)
+
+international anerkannten Schutz verleihenden Kennzeichen, Abzeichen oder
+Signalen,
+
+b)
+
+Kranken, Verwundeten oder Toten,
+
+c)
+
+Beerdigungsstätten, Krematorien oder Gräbern,
+
+d)
+
+Sanitätseinrichtungen, medizinischem Gerät, medizinischen Versorgungsgütern oder Sanitätstransporten,
+
+15
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+e)
+
+Kinderspielzeug oder anderen beweglichen Gegenständen oder Erzeugnissen, die eigens für die Ernährung, Gesundheit, Hygiene, Bekleidung oder
+Erziehung von Kindern bestimmt sind,
+
+f)
+
+Nahrungsmitteln oder Getränken,
+
+g)
+
+Küchengeräten oder -zubehör ausser in militärischen Einrichtungen, militärischen Niederlassungen oder militärischen Versorgungsdepots,
+
+h)
+
+Gegenständen eindeutig religiöser Art,
+
+i)
+
+geschichtlichen Denkmälern, Kunstwerken oder Kultstätten, die zum kulturellen oder geistigen Erbe der Völker gehören, oder
+
+j)
+
+Tieren oder Tierkadavern.
+
+2. Es ist verboten, Sprengfallen und andere Vorrichtungen in Form von scheinbar
+harmlosen beweglichen Gegenständen einzusetzen, die eigens dafür bestimmt und
+gebaut sind, Sprengstoff zu enthalten.
+3. Unbeschadet des Artikels 3 ist es verboten, Waffen, auf die der vorliegende
+Artikel Anwendung findet, in einer Stadt, einem Dorf oder einem sonstigen Gebiet,
+in dem Zivilpersonen ähnlich konzentriert sind, einzusetzen, in denen eine Kampfhandlung zwischen Landstreitkräften nicht stattfindet oder nicht unmittelbar bevorzustehen scheint, es sei denn,
+a)
+
+sie werden an oder in unmittelbarer Nähe von militärischen Zielen angebracht, oder
+
+b)
+
+es werden Massnahmen getroffen, um Zivilpersonen vor ihren Wirkungen zu
+schützen, zum Beispiel durch die Aufstellung von Warnposten, die Verbreitung von Warnungen oder die Errichtung von Zäunen.
+
+Art. 8
+
+Weitergabe
+
+1. Zur Förderung der Ziele dieses Protokolls verpflichtet sich jede Hohe Vertragspartei,
+
+16
+
+a)
+
+Minen, deren Einsatz durch dieses Protokoll verboten ist, nicht weiterzugeben,
+
+b)
+
+Minen nicht an einen anderen Empfänger als einen Staat oder eine zur Entgegennahme befugte staatliche Stelle weiterzugeben,
+
+c)
+
+die Weitergabe von Minen einzuschränken, deren Einsatz durch dieses Protokoll beschränkt ist. Insbesondere verpflichtet sich jede Hohe Vertragspartei, Antipersonenminen nicht an Staaten weiterzugeben, die nicht durch dieses Protokoll gebunden sind, es sei denn, der Empfängerstaat erklärt sich
+einverstanden, dieses Protokoll anzuwenden, und
+
+d)
+
+sicherzustellen, dass jede Weitergabe sowohl durch den weitergebenden
+Staat als auch durch den Empfängerstaat im Einklang mit diesem Artikel unter voller Einhaltung der einschlägigen Bestimmungen dieses Protokolls und
+der anwendbaren Normen des humanitären Völkerrechts erfolgt.
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+0.515.091
+
+2. Falls eine Hohe Vertragspartei erklärt, dass sie die Einhaltung einzelner Bestimmungen über den Einsatz bestimmter Minen aufschiebt, wie im Technischen Anhang vorgesehen, findet Absatz 1 Buchstabe a auf diese Minen dennoch Anwendung.
+3. Alle Hohen Vertragsparteien werden bis zum Inkrafttreten dieses Protokolls jede
+Handlung unterlassen, die mit Absatz 1 Buchstabe a unvereinbar wäre.
+Art. 9
+
+Aufzeichnung und Verwendung von Informationen über
+Minenfelder, verminte Gebiete, Minen, Sprengfallen und andere
+Vorrichtungen
+
+1. Alle Informationen über Minenfelder, verminte Gebiete, Minen, Sprengfallen und
+andere Vorrichtungen sind in Übereinstimmung mit dem Technischen Anhang
+aufzuzeichnen.
+2. Alle diese Aufzeichnungen sind von den an einem Konflikt beteiligten Parteien
+aufzubewahren; diese treffen unverzüglich nach Beendigung der aktiven Feindseligkeiten alle erforderlichen und angemessenen Massnahmen einschliesslich der Verwendung solcher Informationen, um Zivilpersonen vor den Wirkungen von Minenfeldern, verminten Gebieten, Minen, Sprengfallen und anderen Vorrichtungen in
+Gebieten unter ihrer Kontrolle zu schützen. Gleichzeitig haben sie alle in ihrem
+Besitz befindlichen Informationen über Minenfelder, verminte Gebiete, Minen,
+Sprengfallen und andere Vorrichtungen, die sie in Gebieten verlegt hatten, welche
+nicht mehr ihrer Kontrolle unterstehen, den anderen am Konflikt beteiligten Parteien
+und dem Generalsekretär der Vereinten Nationen zur Verfügung zu stellen; wenn die
+Streitkräfte einer an einem Konflikt beteiligten Partei sich im Hoheitsgebiet einer
+gegnerischen Partei befinden, kann jedoch jede Partei nach dem Grundsatz der
+Gegenseitigkeit solche Informationen dem Generalsekretär und der anderen Partei in
+dem aus Sicherheitsinteressen erforderlichen Umfang vorenthalten, bis keine der
+Parteien sich mehr im Hoheitsgebiet der anderen Partei befindet. Im letzteren Fall
+sind die zurückgehaltenen Informationen preiszugeben, sobald die betreffenden
+Sicherheitsinteressen dies erlauben. Soweit möglich sorgen die an dem Konflikt
+beteiligten Parteien in gegenseitigem Einvernehmen dafür, dass derartige Informationen zum frühestmöglichen Zeitpunkt in einer Weise freigegeben werden, die mit
+den Sicherheitsinteressen aller beteiligten Parteien vereinbar ist.
+3. Dieser Artikel lässt die Artikel 10 und 12 unberührt.
+Art. 10
+
+Beseitigung von Minenfeldern, verminten Gebieten, Minen, Sprengfallen und anderen Vorrichtungen sowie internationale
+Zusammenarbeit
+
+1. Nach Beendigung der aktiven Feindseligkeiten sind alle Minenfelder, verminten
+Gebiete, Minen, Sprengfallen und anderen Vorrichtungen in Übereinstimmung mit
+Artikel 3 und Artikel 5 Absatz 2 unverzüglich zu räumen, zu beseitigen, zu zerstören
+oder zu unterhalten.
+
+17
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+2. Die Hohen Vertragsparteien und an einem Konflikt beteiligten Parteien tragen die
+Verantwortung für die in Gebieten unter ihrer Kontrolle befindlichen Minenfelder,
+verminten Gebiete, Minen, Sprengfallen und anderen Vorrichtungen.
+3. In bezug auf Minenfelder, verminte Gebiete, Minen, Sprengfallen und andere
+Vorrichtungen, die von einer Partei in Gebieten angelegt oder verlegt worden sind,
+über die sie keine Kontrolle mehr ausübt, leistet diese Partei der Partei, unter deren
+Kontrolle sich das Gebiet nach Absatz 2 befindet, soweit diese es zulässt, die zur
+Wahrnehmung ihrer Verantwortung notwendige technische und materielle Hilfe.
+4. Die Parteien bemühen sich, wann immer erforderlich, sowohl untereinander als
+auch gegebenenfalls mit anderen Staaten und mit internationalen Organisationen
+eine Übereinkunft über die Leistung technischer und materieller Hilfe, einschliesslich, wenn die Umstände es zulassen, der Durchführung gemeinsamer, für die Wahrnehmung der genannten Verantwortlichkeiten notwendiger Massnahmen zu erzielen.
+Art. 11
+
+Technische Zusammenarbeit und Hilfe
+
+1. Jede Hohe Vertragspartei verpflichtet sich, den grösstmöglichen Austausch von
+Ausrüstung und Material sowie von wissenschaftlichen und technologischen Informationen bezüglich der Durchführung dieses Protokolls und der Mittel zur Minenräumung zu erleichtern, und hat das Recht, daran teilzunehmen. Insbesondere erlegen die Hohen Vertragsparteien der Bereitstellung von Minenräumausrüstung und
+damit zusammenhängenden technologischen Informationen für humanitäre Zwecke
+keine ungebührlichen Beschränkungen auf.
+2. Jede Hohe Vertragspartei verpflichtet sich, Informationen an die im System der
+Vereinten Nationen eingerichtete Datenbank über Minenräumung zu liefern, insbesondere solche über die verschiedenen Mittel und Technologien der Minenräumung, sowie Listen von Fachleuten, Expertenagenturen oder nationalen Kontaktstellen für Minenräumung.
+3. Jede Hohe Vertragspartei, die hierzu in der Lage ist, leistet Hilfe zur Minenräumung durch das System der Vereinten Nationen, sonstige internationale Gremien
+oder bilateral oder leistet Beiträge zum Freiwilligen Treuhandfonds der Vereinten
+Nationen zur Unterstützung bei der Minenräumung.
+4. Durch sachdienliche Angaben begründete Hilfeersuchen von Hohen Vertragsparteien können den Vereinten Nationen, sonstigen geeigneten Gremien oder anderen
+Staaten unterbreitet werden. Diese Ersuchen können dem Generalsekretär der Vereinten Nationen zugeleitet werden, der sie allen Hohen Vertragsparteien und einschlägigen internationalen Organisationen übermittelt.
+5. Bei Ersuchen, die an die Vereinten Nationen gerichtet werden, kann der Generalsekretär der Vereinten Nationen im Rahmen der ihm zur Verfügung stehenden
+Mittel geeignete Schritte unternehmen, um die Sachlage zu beurteilen, und in Zusammenarbeit mit der ersuchenden Hohen Vertragspartei über die geeignete Hilfeleistung bei der Minenräumung oder der Durchführung dieses Protokolls entscheiden. Der Generalsekretär kann auch Hohen Vertragsparteien über eine solche
+Beurteilung sowie über die Art und den Umfang der benötigten Hilfe berichten.
+
+18
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+0.515.091
+
+6. Unbeschadet ihrer verfassungsrechtlichen und sonstigen rechtlichen Bestimmungen verpflichten sich die Hohen Vertragsparteien zur Zusammenarbeit und zur
+Weitergabe von Technologie, um die Umsetzung der in diesem Protokoll enthaltenen Verbote und Beschränkungen zu erleichtern.
+7. Jede Hohe Vertragspartei hat das Recht, von einer anderen Hohen Vertragspartei
+gegebenenfalls technische Hilfe bezüglich bestimmter einschlägiger Technologie,
+ausser Waffentechnologie, im erforderlichen und praktisch möglichen Umfang zur
+Verkürzung der im Technischen Anhang vorgesehenen Aufschubfristen zu erbitten
+und zu erhalten.
+Art. 12
+
+Schutz vor den Wirkungen von Minenfeldern, verminten Gebieten,
+Minen, Sprengfallen und anderen Vorrichtungen
+
+1. Anwendung
+a)
+
+Mit Ausnahme der in Absatz 2 Buchstabe a Ziffer i bezeichneten Truppen
+und Missionen findet dieser Artikel nur Anwendung auf Missionen, die in
+einem Gebiet Aufgaben mit der Zustimmung jener Hohen Vertragspartei
+wahrnehmen, in deren Hoheitsgebiet die Aufgaben wahrgenommen werden.
+
+b)
+
+Die Anwendung dieses Artikels auf die an einem Konflikt beteiligten Parteien, die nicht Hohe Vertragsparteien sind, ändert weder ausdrücklich noch
+stillschweigend deren Rechtsstellung oder die Rechtsstellung eines umstrittenen Gebiets.
+
+c)
+
+Dieser Artikel lässt das geltende humanitäre Völkerrecht beziehungsweise
+sonstige internationale Übereinkünfte, soweit sie anwendbar sind, oder Beschlüsse des Sicherheitsrats der Vereinten Nationen, die einen umfassenderen Schutz des in Übereinstimmung mit diesem Artikel tätigen Personals
+vorsehen, unberührt.
+
+2. Friedenserhaltende und bestimmte andere Truppen und Missionen
+a)
+
+Dieser Absatz findet Anwendung auf
+i) jede Truppe oder Mission der Vereinten Nationen, die Aufgaben der
+Friedenserhaltung, der Beobachtung oder ähnliche Aufgaben in einem
+Gebiet in Übereinstimmung mit der Charta der Vereinten Nationen
+wahrnimmt, und
+ii) jede nach Kapitel VIII der Charta der Vereinten Nationen eingesetzte
+Mission, die ihre Aufgaben in einem Konfliktgebiet wahrnimmt.
+
+b)
+
+Jede Hohe Vertragspartei oder an einem Konflikt beteiligte Partei wird,
+wenn sie vom Leiter einer Truppe oder Mission, auf die dieser Absatz Anwendung findet, darum ersucht wird,
+i) soweit es in ihren Kräften steht, die erforderlichen Massnahmen treffen,
+um die Truppe oder Mission vor den Wirkungen von Minen, Sprengfallen und anderen Vorrichtungen in einem Gebiet unter ihrer Kontrolle zu
+schützen,
+
+19
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+ii)
+
+erforderlichenfalls zum wirksamen Schutz dieses Personals alle Minen,
+Sprengfallen und anderen Vorrichtungen in dem betreffenden Gebiet,
+soweit es in ihren Kräften steht, beseitigen oder unschädlich machen,
+und
+iii) den Leiter der Truppe oder Mission über die Lage aller bekannten Minenfelder, verminten Gebiete, Minen, Sprengfallen und anderen Vorrichtungen in dem Gebiet, in dem die Truppe oder Mission ihre Aufgaben wahrnimmt, in Kenntnis setzen und ihm nach Möglichkeit alle in
+ihrem Besitz befindlichen Informationen über diese Minenfelder, verminten Gebiete, Minen, Sprengfallen und anderen Vorrichtungen zur
+Verfügung stellen.
+
+3. Humanitäre Missionen oder Missionen zur Tatsachenermittlung des Systems der
+Vereinten Nationen
+a)
+
+Dieser Absatz findet auf jede humanitäre Mission oder Mission zur Tatsachenermittlung des Systems der Vereinten Nationen Anwendung.
+
+b)
+
+Jede Hohe Vertragspartei oder an einem Konflikt beteiligte Partei wird,
+wenn sie vom Leiter einer Mission, auf die dieser Absatz Anwendung findet,
+darum ersucht wird,
+i) dem Personal der Mission den Schutz nach Absatz 2 Buchstabe b Ziffer i gewähren und,
+ii) falls der Zugang zu einem Ort unter ihrer Kontrolle oder die Durchfahrt
+durch ihn zur Wahrnehmung der Aufgaben der Mission erforderlich ist
+und um dem Personal der Mission den sicheren Zugang zu diesem Ort
+oder die sichere Durchfahrt durch ihn zu gewähren,
+aa) sofern andauernde Feindseligkeiten dies nicht vereiteln, dem Leiter
+der Mission eine sichere Strecke zu dem betreffenden Ort angeben,
+falls diese Angaben zur Verfügung stehen, oder
+bb) falls Angaben über eine sichere Strecke nach Buchstabe aa nicht
+gemacht werden, eine Gasse durch Minenfelder freiräumen, soweit
+dies erforderlich und praktisch möglich ist.
+
+4. Missionen des Internationalen Komitees vom Roten Kreuz
+
+20
+
+a)
+
+Dieser Absatz findet Anwendung auf jede Mission des Internationalen Komitees vom Roten Kreuz, das mit Zustimmung des Aufnahmestaats oder der
+Aufnahmestaaten Aufgaben nach den Genfer Abkommen vom 12. August
+1949 und, soweit anwendbar, deren Zusatzprotokollen wahrnimmt.
+
+b)
+
+Jede Hohe Vertragspartei oder an einem Konflikt beteiligte Partei wird,
+wenn sie vom Leiter einer Mission, auf die dieser Absatz Anwendung findet,
+darum ersucht wird,
+i) dem Personal der Mission den Schutz nach Absatz 2 Buchstabe b Ziffer i gewähren und
+ii) die Massnahmen nach Absatz 3 Buchstabe b Ziffer ii ergreifen.
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+0.515.091
+
+5. Andere humanitäre Missionen und Untersuchungsmissionen
+a)
+
+Soweit nicht die Absätze 2–4 auf sie Anwendung finden, findet dieser Absatz Anwendung auf folgende Missionen, wenn sie Aufgaben in einem Konfliktgebiet oder zur Unterstützung der Opfer eines Konflikts wahrnehmen:
+i) jede humanitäre Mission einer nationalen Gesellschaft des Roten Kreuzes
+oder des Roten Halbmonds oder deren Internationaler Föderation,
+ii) jede Mission einer unparteiischen humanitären Organisation, einschliesslich jeder unparteiischen humanitären Minenräummission, und
+iii) jede nach den Genfer Abkommen vom 12. August 1949 und, soweit
+anwendbar, deren Zusatzprotokollen11 eingesetzte Untersuchungsmission.
+
+b)
+
+Jede Hohe Vertragspartei oder an einem Konflikt beteiligte Partei wird, falls
+sie vom Leiter einer Mission, auf die dieser Absatz Anwendung findet, darum ersucht wird, soweit dies praktisch möglich ist,
+i) dem Personal der Mission den Schutz nach Absatz 2 Buchstabe b Ziffer i gewähren und
+ii) die Massnahmen nach Absatz 3 Buchstabe b Ziffer ii treffen.
+
+6. Vertraulichkeit
+Alle Informationen, die aufgrund dieses Artikels vertraulich zur Verfügung gestellt
+werden, sind vom Empfänger streng vertraulich zu behandeln und ausserhalb der
+betreffenden Truppe oder Mission nicht ohne ausdrückliche Genehmigung der
+Partei, die sie zur Verfügung gestellt hat, freizugeben.
+7. Beachtung der Gesetze und sonstigen Vorschriften
+Das Personal, das zu den in diesem Artikel bezeichneten Truppen und Missionen
+gehört, hat unbeschadet der Vorrechte und Immunitäten, die es möglicherweise
+geniesst, oder der Erfordernisse seiner Pflichten
+a)
+
+die Gesetze und sonstigen Vorschriften des Aufnahmestaats zu beachten und
+
+b)
+
+sich jeder Handlung oder Tätigkeit zu enthalten, die mit dem unparteiischen
+und internationalen Charakter ihrer Pflichten unvereinbar ist.
+
+Art. 13
+
+Konsultationen der Hohen Vertragsparteien
+
+1. Die Hohen Vertragsparteien verpflichten sich, einander über alle Fragen im
+Zusammenhang mit der Wirkungsweise dieses Protokolls zu konsultieren und miteinander zusammenzuarbeiten. Zu diesem Zweck wird jährlich eine Konferenz der
+Hohen Vertragsparteien abgehalten.
+
+11
+
+SR 0.518.521, 0.518.522
+
+21
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+2. Die Teilnahme an den jährlichen Konferenzen wird durch deren vereinbarte
+Geschäftsordnung geregelt.
+3. Die Arbeit der Konferenz umfasst folgendes:
+a)
+
+Überprüfung der Wirkungsweise und des Status dieses Protokolls,
+
+b)
+
+Prüfung von Fragen, die sich im Zusammenhang mit Berichten der Hohen
+Vertragsparteien nach Absatz 4 ergeben,
+
+c)
+
+Vorbereitung von Überprüfungskonferenzen und
+
+d)
+
+Prüfung der Weiterentwicklung von Technologien zum Schutz von Zivilpersonen gegen die unterschiedslose Wirkung von Minen.
+
+4. Die Hohen Vertragsparteien legen dem Depositar jährliche Berichte über folgende Angelegenheiten vor, die dieser vor der Konferenz an alle Hohen Vertragsparteien weiterleitet:
+a)
+
+Verbreitung von Informationen über dieses Protokoll unter ihren Streitkräften und unter der Zivilbevölkerung,
+
+b)
+
+Minenräum- und Rehabilitationsprogramme,
+
+c)
+
+Schritte, die unternommen wurden, um den technischen Erfordernissen dieses Protokolls zu entsprechen, und jede sonstige hierzu sachdienliche Information,
+
+d)
+
+Gesetzgebung im Zusammenhang mit diesem Protokoll,
+
+e)
+
+Massnahmen, die in Bezug auf den internationalen Austausch technischer
+Informationen, die internationale Zusammenarbeit beim Minenräumen und
+die technische Zusammenarbeit und Hilfe getroffen wurden, und
+
+f)
+
+sonstige einschlägige Angelegenheiten.
+
+5. Die Kosten der Konferenz der Hohen Vertragsparteien werden von den Hohen
+Vertragsparteien und den sich an der Arbeit der Konferenz beteiligenden Staaten, die
+keine Vertragsparteien sind, in Übereinstimmung mit dem entsprechend angepassten
+Beitragsschlüssel der Vereinten Nationen getragen.
+Art. 14
+
+Einhaltung
+
+1. Jede Hohe Vertragspartei unternimmt alle geeigneten Schritte, einschliesslich
+gesetzgeberischer und sonstiger Massnahmen, um Verstösse gegen dieses Protokoll
+durch Personen oder in Gebieten unter ihrer Hoheitsgewalt oder Kontrolle zu verhüten und zu unterbinden.
+2. Zu den in Absatz 1 vorgesehenen Massnahmen gehören geeignete Massnahmen,
+um die Verhängung von Strafen gegen Personen sicherzustellen, die im Zusammenhang mit einem bewaffneten Konflikt und entgegen diesem Protokoll vorsätzlich
+Zivilpersonen töten oder ihnen schwere Verletzungen zufügen, und um diese Personen vor Gericht zu bringen.
+3. Jede Hohe Vertragspartei verlangt ferner von ihren Streitkräften, dass sie einschlägige militärische Vorschriften und Dienstanweisungen herausgeben und dass
+
+22
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+0.515.091
+
+das Personal der Streitkräfte eine seinen Pflichten und Verantwortlichkeiten zur
+Einhaltung dieses Protokolls entsprechende Ausbildung erhält.
+4. Die Hohen Vertragsparteien verpflichten sich, einander auf bilateraler Ebene,
+über den Generalsekretär der Vereinten Nationen oder im Rahmen sonstiger geeigneter internationaler Verfahren zu konsultieren und miteinander zusammenzuarbeiten, um Probleme zu lösen, die sich hinsichtlich der Auslegung und Anwendung
+dieses Protokolls ergeben können.
+
+23
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Technischer Anhang
+1. Aufzeichnung
+a)
+
+Die Aufzeichnung der Lage von Minen ausser fernverlegten Minen, von Minenfeldern, verminten Gebieten, Sprengfallen und anderen Vorrichtungen ist
+nach folgenden Bestimmungen vorzunehmen:
+i) Die Lage der Minenfelder, verminten Gebiete und Gebiete mit Sprengfallen und anderen Vorrichtungen ist unter Bezugnahme auf die Koordinaten von mindestens zwei Bezugspunkten und die geschätzten Ausmasse des diese Waffen enthaltenden Gebiets im Verhältnis zu diesen
+Bezugspunkten genau anzugeben;
+ii) Karten, Diagramme und andere Unterlagen sind so anzufertigen, dass
+die Lage der Minenfelder, verminten Gebiete, Sprengfallen und anderen
+Vorrichtungen im Verhältnis zu Bezugspunkten erkennbar ist; in diesen
+Unterlagen sind auch die Aussengrenzen und die Ausdehnung anzugeben;
+iii) für die Zwecke des Aufspürens und des Räumens von Minen, Sprengfallen und anderen Vorrichtungen müssen die Karten, Diagramme oder
+anderen Aufzeichnungen vollständige Informationen über Art, Anzahl,
+Verlegemethode, Art und Lebensdauer des Zünders, Datum und Uhrzeit
+des Verlegens, (etwaige) Aufnahmesperren und sonstige einschlägige
+Informationen über alle diese verlegten Waffen enthalten. Soweit praktisch möglich, muss aus dem Minenplan die genaue Lage jeder Mine
+ersichtlich sein; im Fall von Minenfeldern, bei denen die Minen in Reihen verlegt sind, genügt die Angabe der Lage der Reihen. Die genaue
+Lage und der Betätigungsmechanismus jeder verlegten Sprengfalle ist
+einzeln aufzuzeichnen.
+
+b)
+
+Die geschätzte Lage und das Gebiet fernverlegter Minen sind durch die Koordinaten von Bezugspunkten (üblicherweise Eckpunkte) anzugeben und
+zum frühestmöglichen Zeitpunkt vor Ort festzustellen und, wenn praktisch
+möglich, auf dem Boden zu kennzeichnen. Die Gesamtzahl und die Art der
+verlegten Minen, das Datum und die Uhrzeit des Verlegens und der Zeitraum der Selbstzerstörung sind ebenfalls aufzuzeichnen.
+
+c)
+
+Kopien der Aufzeichnungen sind auf einer Führungsebene aufzubewahren,
+die hoch genug ist, um ihre Sicherheit soweit wie möglich zu gewährleisten.
+
+d)
+
+Der Einsatz von Minen, die nach Inkrafttreten dieses Protokolls hergestellt
+werden, ist verboten, sofern sie nicht in englischer Sprache oder in der
+betreffenden Landessprache beziehungsweise den betreffenden Landessprachen mit folgenden Angaben gekennzeichnet sind:
+i) Name des Herkunftslands,
+ii) Monat und Jahr der Herstellung und
+iii) Seriennummer oder Losnummer.
+Die Kennzeichnung soll sichtbar, leserlich, haltbar und möglichst widerstandsfähig gegen Umwelteinflüsse sein.
+
+24
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+0.515.091
+
+2. Technische Merkmale zur Aufspürbarkeit
+a)
+
+Anti-Personenminen, die nach dem 1. Januar 1997 hergestellt sind, müssen
+in ihrer Konstruktion ein Material oder eine Vorrichtung enthalten, die das
+Aufspüren der Mine mit allgemein verfügbarer technischer Minensuchausrüstung ermöglichen und ein Antwortsignal entsprechend einem von einer
+zusammenhängenden Masse von 8 oder mehr Gramm Eisen ausgehenden
+Signal erzeugen.
+
+b)
+
+Anti-Personenminen, die vor dem 1. Januar 1997 hergestellt sind, müssen in
+ihrer Konstruktion ein Material oder eine Vorrichtung enthalten oder an ihnen muss vor dem Verlegen in nicht leicht zu entfernender Weise ein Material oder eine Vorrichtung angebracht worden sein, die das Aufspüren der
+Mine mit allgemein verfügbarer technischer Minensuchausrüstung ermöglichen und ein Antwortsignal entsprechend einem von einer zusammenhängenden Masse von 8 oder mehr Gramm Eisen ausgehenden Signal erzeugen.
+
+c)
+
+Stellt eine Hohe Vertragspartei fest, dass sie nicht in der Lage ist, Buchstabe b sofort einzuhalten, so kann sie zu dem Zeitpunkt, zu dem sie ihre Zustimmung notifiziert, durch dieses Protokoll gebunden zu sein, erklären, dass
+sie die Einhaltung des Buchstabens b für die Dauer von höchstens neun Jahren ab dem Inkrafttreten dieses Protokolls aufschiebt. In der Zwischenzeit
+hat sie, soweit praktisch möglich, den Einsatz von Anti-Personenminen, die
+den genannten Bestimmungen nicht entsprechen, auf ein Mindestmass zu
+beschränken.
+
+3. Technische Merkmale zur Selbstzerstörung und Selbstdeaktivierung
+a)
+
+Alle fernverlegten Anti-Personenminen müssen so entworfen und gebaut
+sein, dass die Selbstzerstörung bei höchstens 10 Prozent der aktivierten Minen innerhalb von 30 Tagen nach dem Verlegen versagt, und jede Mine
+muss mit einer zusätzlichen Selbstdeaktivierungsvorrichtung ausgestattet
+sein, die so entworfen und gebaut ist, dass in Verbindung mit dem Selbstzerstörungsmechanismus höchstens eine von 1000 aktivierten Minen 120 Tage
+nach dem Verlegen noch als Mine funktionsfähig ist.
+
+b)
+
+Alle nicht fernverlegten Anti-Personenminen, die ausserhalb gekennzeichneter Gebiete im Sinne des Artikels 5 eingesetzt werden, müssen den Erfordernissen über Selbstzerstörung und Selbstdeaktivierung nach Buchstabe a entsprechen.
+
+c)
+
+Stellt eine Hohe Vertragspartei fest, dass sie die Buchstaben a und/oder b
+nicht sofort einhalten kann, so kann sie zu dem Zeitpunkt, zu dem sie ihre
+Zustimmung notifiziert, durch dieses Protokoll gebunden zu sein, erklären,
+dass sie in Bezug auf Minen, die vor dem Inkrafttreten dieses Protokolls
+hergestellt wurden, die Einhaltung der Buchstaben a und/oder b für die Dauer von höchstens neun Jahren nach Inkrafttreten dieses Protokolls aufschiebt.
+Während der Dauer des Aufschubs wird die Hohe Vertragspartei
+
+25
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+i)
+
+sich verpflichten, den Einsatz von Anti-Personenminen, die den genannten Bestimmungen nicht entsprechen, soweit praktisch möglich,
+auf ein Mindestmass zu beschränken, und
+in Bezug auf fernverlegte Anti-Personenminen entweder die Vorschriften über Selbstzerstörung oder die Vorschriften über Selbstdeaktivierung und in Bezug auf andere Antipersonenminen mindestens die Vorschriften über Selbstdeaktivierung einhalten.
+
+ii)
+
+4. Internationale Zeichen für Minenfelder und verminte Gebiete
+Zur Kennzeichnung von Minenfeldern und verminten Gebieten sind Zeichen ähnlich
+dem beigefügten Beispiel und wie nachstehend ausgeführt zu verwenden, um sicherzustellen, dass sie gut sichtbar und für die Zivilbevölkerung deutlich erkennbar sind:
+
+26
+
+a)
+
+Grösse und Form: Ein Dreieck oder Quadrat, wobei Dreiecke eine Seitenlänge von mindestens 28 cm (11") und 20 cm (7,9") und Quadrate eine Seitenlänge von mindestens 15 cm (6") haben müssen.
+
+b)
+
+Farbe: Rot oder Orange mit gelbem reflektierendem Rand.
+
+c)
+
+Symbol: Das auf dem Beiblatt dargestellte Symbol oder ein anderes Symbol,
+das in dem Gebiet, in dem das Zeichen angebracht werden soll, als Hinweis
+auf ein gefährliches Gebiet leicht zu erkennen ist.
+
+d)
+
+Sprache: Das Zeichen soll das Wort «Minen» in einer der sechs amtlichen
+Sprachen des Übereinkommens (Arabisch, Chinesisch, Englisch, Französisch, Russisch und Spanisch) und der in dem betreffenden Gebiet üblichen
+Sprache oder Sprachen enthalten.
+
+e)
+
+Abstand: Die Zeichen sollen um das Minenfeld oder das verminte Gebiet
+herum in solcher Entfernung angebracht werden, dass sie von einer Zivilperson, die sich dem Gebiet nähert, von jeder Stelle aus gesehen werden können.
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+0.515.091
+
+Anhang
+Zeichen für Minenfelder und verminte Gebiete
+
+27
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Protokoll III
+
 Protokoll
 über das Verbot oder die Beschränkung des Einsatzes
 von Brandwaffen
-Protokoll III
 Art. 1
 
 Begriffsbestimmungen
 
 Im Sinne dieses Protokolls
+
+28
+
 1.
 
 bedeutet «Brandwaffe» Waffen oder Kampfmittel, die in erster Linie dazu
@@ -733,14 +1320,14 @@ Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen ein
 bedeutet «zivile Objekte» alle Objekte, die nicht militärische Ziele im Sinne
 der Nummer 3 sind;
 
-15
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
 
-0.515.091
 5.
 
 Art. 2
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+0.515.091
 
 bedeutet «praktisch mögliche Vorsichtsmassnahmen» Massnahmen, die unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Umstände einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
 Schutz von Zivilpersonen und zivilen Objekten
@@ -763,27 +1350,46 @@ Objekte zu vermeiden und in jedem Fall auf ein Mindestmass zu beschränken.
 Ziel eines Angriffs mit Brandwaffen zu machen, es sei denn, dass diese Gegebenheiten der Natur dazu verwendet werden, Kombattanten oder andere militärische Ziele
 zu decken, zu verbergen oder zu tarnen, oder dass sie selbst militärische Ziele sind.
 
-16
-
-Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen. Übereink.
-
-0.515.091
-
-Protokoll über blindmachende Laserwaffen
-(Protokoll IV)9
-
-9
-
-Siehe SR 0.515.091.1
-
-17
+29
 
 0.515.091
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Geltungsbereich am 26. April 201010
+Protokoll IV
+
+Protokoll über blindmachende Laserwaffen12
+Art. 1
+Es ist verboten, Laserwaffen einzusetzen, die eigens dazu entworfen sind, sei es als
+ihre einzige Kampfaufgabe oder als eine ihrer Kampfaufgaben, die dauerhafte Erblindung des unbewehrten Auges, d.h. des blossen Auges oder des Auges mit Sehhilfe, zu verursachen. Die Hohen Vertragsparteien geben solche Waffen weder an
+einen Staat noch an eine nichtstaatliche Einrichtung weiter.
+Art. 2
+Beim Einsatz von Lasersystemen treffen die Hohen Vertragsparteien alle praktisch
+möglichen Vorsichtsmassnahmen, um eine dauerhafte Erblindung des unbewehrten
+Auges zu vermeiden. Zu solchen Vorsichtsmassnahmen gehören die Ausbildung
+ihrer Streitkräfte und andere praktische Massnahmen.
+Art. 3
+Erblindung als Neben- oder Begleitwirkung des rechtmässigen militärischen Einsatzes von Lasersystemen einschliesslich der Lasersysteme, die gegen optische Ausrüstung eingesetzt werden, ist vom Verbot dieses Protokolls nicht erfasst.
+Art. 4
+Im Sinne dieses Protokolls bedeutet «dauerhafte Erblindung» den unumkehrbaren
+und nicht korrigierbaren Verlust des Sehvermögens, der ohne Aussicht auf Wiederherstellung schwer behindert. Eine schwere Behinderung liegt vor bei einer unter
+Verwendung beider Augen gemessenen Sehschärfe von weniger als 20/200 Snellen.
+
+12
+
+30
+
+Eingefügt durch Art. 1 des Beschlusses vom 13. Okt. 1995, von der BVers genehmigt am
+8. Dez. 1997 und in Kraft getreten für die Schweiz am am 24. Sept. 1998 (AS 2003 4087
+4085; BBl 1997 IV 1).
+Vgl. jedoch den Geltungsbereich in SR 0.515.091.1.
+
+0.515.091
+
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
+
+Geltungsbereich am 31. Mai 201313
 Vertragsstaaten
 
 Ratifikation
@@ -793,6 +1399,7 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Albanien
+Antiqua und Barbudaa
 Argentinien*
 Australien
 Bangladesch
@@ -804,18 +1411,20 @@ Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Burkina Faso
-Chileb
+Burundib c
+Chilea
 China*
 Costa Rica
 Dänemark**
 Deutschland**
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Estlandb
+Estlanda
 Finnland**
 Frankreich* **
-Gabunb
+Gabuna
 Georgien
 Griechenland**
 Guatemala
@@ -826,13 +1435,11 @@ Indien
 Irland**
 Island
 Israel* c
-Italien*
-Jamaikab
-Japan
-Jordanienb
 
 28. August
 2002 B
+23. August
+2010
 2. Oktober
 1995
 29. September 1983
@@ -850,6 +1457,8 @@ Jordanienb
 15. Oktober
 1982
 26. November 2003 B
+13. Juli
+2012 B
 15. Oktober
 2003
 7. April
@@ -858,6 +1467,8 @@ Jordanienb
 7. Juli
 1982
 25. November 1992
+21. Juni
+2010
 29. Juli
 1996 B
 4. Mai
@@ -892,16 +1503,11 @@ Jordanienb
 2008
 22. März
 1995 B
-20. Januar
-1995
-25. September 2008 B
-9. Juni
-1982
-19. Oktober
-1995 B
 
 28. Februar
 2003
+23. Februar
+2011
 2. April
 1996
 29. März
@@ -921,6 +1527,8 @@ Jordanienb
 2. Dezember 1983
 26. Mai
 2004
+13. Januar
+2013
 15. April
 2004
 2. Dezember 1983
@@ -929,6 +1537,7 @@ Jordanienb
 2. Dezember 1983
 25. Mai
 1993
+21. Dezember 2010
 29. Januar
 1997
 2. Dezember 1983
@@ -957,25 +1566,18 @@ Jordanienb
 22. Februar
 2009
 22. September 1995
-20. Juli
-1995
-25. März
-2009
-2. Dezember 1983
-19. April
-1996
 
-10
+13
 
-18
+AS 1983 1515, 1986 827, 1989 291, 1990 1195, 2003 4419, 2005 4783, 2009 3875, 2010
+2265 und 2013 2089. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-AS 1983 1515, 1986 827, 1989 291, 1990 1195, 2003 4419, 2005 4783, 2009 3875 und
-2010 2265. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+31
 
 0.515.091
 
-Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen. Übereink.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsstaaten
 
@@ -985,14 +1587,18 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Italien*
+Jamaikaa
+Japan
+Jordaniena
 Kambodscha
 Kamerun
 Kanada*
 Kap Verde
-Kasachstanb
-Katarb
+Kasachstana
+Katara
 Kolumbien
-Korea (Süd-)b c
+Korea (Süd-)a c
 Kroatien
 Kuba
 Laos
@@ -1000,23 +1606,23 @@ Lesotho
 Lettland
 Liberia
 Liechtenstein
-Litauenb
+Litauena
 Luxemburg
 Madagaskar
-Maledivenb
+Maledivena
 Mali
 Malta
-Marokkoa c
+Marokkob c
 Mauritius
 Mazedonien
 Mexiko
 Moldau
-Monacob c
+Monacoa c
 Mongolei
 Montenegro
 Nauru
 Neuseeland
-Nicaraguab
+Nicaraguaa
 Niederlande* ** d
 Niger
 Norwegen**
@@ -1024,11 +1630,14 @@ Norwegen**
 Pakistan
 Panama
 Paraguay
-Perub
-Philippinen
-Polen**
-Portugal**
 
+20. Januar
+1995
+25. September 2008 B
+9. Juni
+1982
+19. Oktober
+1995 B
 25. März
 1997 B
 7. Dezember 2006 B
@@ -1094,15 +1703,14 @@ Portugal**
 26. März
 1997 B
 22. September 2004 B
-3. Juli
-1997 B
-15. Juli
-1996
-2. Juni
-1983
-4. April
-1997
 
+20. Juli
+1995
+25. März
+2009
+2. Dezember 1983
+19. April
+1996
 25. September 1997
 7. Juni
 2007
@@ -1162,18 +1770,13 @@ Portugal**
 26. September 1997
 22. März
 2005
-3. Januar
-1998
-15. Januar
-1997
-2. Dezember 1983
-4. Oktober
-1997
-19
+
+32
 
 0.515.091
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+Verbot oder Beschränkung des Einsatzes bestimmter
+konventioneller Waffen. Übereink.
 
 Vertragsstaaten
 
@@ -1183,25 +1786,30 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Perua
+Philippinen
+Polen**
+Portugal**
 Rumänien*
 Russland
-Saudi-Arabienb
+Saudi-Arabiena
 Schweden**
 Schweiz**
 Senegala b
 Serbien
 Seychellen
-Sierra Leoneb
+Sierra Leonea
 Slowakei
 Slowenien
 Spanien**
 Sri Lankaa b
 Südafrika
+St. Vincent und die Grenadinenc
 Tadschikistan
 Togo
 Tschechische Republik
 Tunesien
-Türkei* b c
+Türkei* a c
 Turkmenistanc
 Uganda
 Ukraine
@@ -1209,11 +1817,17 @@ Ungarn
 Uruguay
 Usbekistan
 Venezuela
-Vereinigte Arabische Emirateb
+Vereinigte Arabische Emiratea
 Vereinigte Staaten* e
-Vereinigtes Königreich* **
-Zypern* **
 
+3. Juli
+1997 B
+15. Juli
+1996
+2. Juni
+1983
+4. April
+1997
 26. Juli
 1995
 10. Juni
@@ -1236,6 +1850,7 @@ Zypern* **
 29. Dezember 1993
 24. September 2004 B
 13. September 1995 B
+6. Dezember 2010 B
 12. Oktober
 1999 B
 4. Dezember 1995
@@ -1261,10 +1876,14 @@ Zypern* **
 2009 B
 24. März
 1995
-13. Februar
-1995
-12. Dezember 1988 B
 
+3. Januar
+1998
+15. Januar
+1997
+2. Dezember 1983
+4. Oktober
+1997
 26. Januar
 1996
 2. Dezember 1983
@@ -1289,6 +1908,8 @@ Zypern* **
 2005
 13. März
 1996
+6. Juni
+2011
 12. April
 2000
 4. Juni
@@ -1311,10 +1932,30 @@ Zypern* **
 26. August
 2009
 24. September 1995
-13. August
+
+33
+
+0.515.091
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vereinigtes Königreich* **
+Zypern* **
+
+13. Februar
 1995
+12. Dezember 1988 B
+
+13. August
 12. Juni
-1989
 
 *
 **
@@ -1325,7 +1966,10 @@ c
 d
 e
 
-20
+34
+
+1995
+1989
 
 Vorbehalte und Erklärungen.
 Einwendungen.
@@ -1333,9 +1977,9 @@ Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentl
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll I gebunden zu sein,
-nicht gegeben.
 Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll II gebunden zu sein,
+nicht gegeben.
+Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll I gebunden zu sein,
 nicht gegeben.
 Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll III gebunden zu sein,
 nicht gegeben.
