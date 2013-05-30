@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convenzione del 28 gennaio 1981 per la protezione delle persone in relazione all'elaborazione automatica dei dati a carattere personale"
 lang: "it"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20120125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20120125-it-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20130531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 5 giugno 19972
 Strumenti di ratifica depositati dalla Svizzera il 2 ottobre 1997
 Entrata in vigore per la Svizzera il 1° febbraio 1998
 
-(Stato 25 gennaio 2012)
+(Stato 31 maggio 2013)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -623,7 +623,7 @@ Stato invitato ad aderire alla presente Convenzione.
 
 Protezione dei dati
 
-Campo d'applicazione il 25 gennaio 20123
+Campo d’applicazione il 31 maggio 20133
 Stati partecipanti
 
 Ratifica
@@ -632,10 +632,11 @@ successione (S)
 
 Albania*
 Andorra*
+Armenia*
 Austria*
 Azerbaigian*
 Belgio*
-Bosnia e Erzegovina
+Bosnia ed Erzegovina*
 Bulgaria
 Ceca, Repubblica*
 Cipro*
@@ -661,17 +662,17 @@ Monaco*
 Montenegro*
 Norvegia*
 Paesi Bassib *
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
+Curaçao
+Parte caraibica
+Bonaire, Sant’Eustachio e Saba)
+Sint Maarten
 Polonia
 Portogallo*
 Regno Unito*
-Guernesey
-Isola di Man*
-Jersey
 
 14 febbraio
 6 maggio
+9 maggio
 30 marzo
 3 maggio
 28 maggio
@@ -701,9 +702,11 @@ Jersey
 6 giugno
 20 febbraio
 24 agosto
+24 agosto
 
 2005
 2008
+2012
 1988
 2010
 1993
@@ -733,10 +736,12 @@ Jersey
 2006 S
 1984
 1993
+1993
 
 1° giugno
 2005
 1° settembre 2008
+1° settembre 2012
 1° luglio
 1988
 1° settembre 2010
@@ -786,29 +791,24 @@ Jersey
 1° ottobre
 1985
 1° dicembre 1993
+1° dicembre 1993
 
-10 ottobre
+24 agosto
+24 agosto
 23 maggio
 2 settembre
 26 agosto
-26 agosto
-21 gennaio
-26 agosto
 
-2010
+1993
+1993
 2002
 1993
 1987
-1987
-1993
-1987
 
-10 ottobre
+1° dicembre
+1° dicembre
 1° settembre
 1° gennaio
-1° dicembre
-1° dicembre
-1° maggio
 1° dicembre
 
 3
@@ -817,15 +817,13 @@ Jersey
 
 Entrata in vigore
 
-2010
+1993
+1993
 2002
 1994
 1987
-1987
-1993
-1987
 
-RU 2002 2858, 2004 4133, 2006 2115, 2009 3193 e 2012 617.
+RU 2002 2847, 2004 4133, 2006 2115, 2009 3193, 2012 617 e 2013 2075.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -840,17 +838,26 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Guernesey
+Isola di Man*
+Jersey
 Romania*
+Russia*
 Serbia*
 Slovacchia*
 Slovenia*
 Spagna*
 Svezia*
 Svizzera*
-Ucraina
+Ucraina*
 Ungheria*
+Uruguay
 
+26 agosto
+21 gennaio
+26 agosto
 27 febbraio
+15 maggio
 6 settembre
 13 settembre
 27 maggio
@@ -859,20 +866,30 @@ Ungheria*
 2 ottobre
 30 settembre
 8 ottobre
+10 aprile
 
 Entrata in vigore
 
+1987
+1993
+1987
 2002
+2013
 2005
 2000
 1994
 1984
 1982
 1997
-2011
+2010
 1997
+2013 A
 
+1° dicembre
+1° maggio
+1° dicembre
 1° giugno
+1° settembre
 1° gennaio
 1° gennaio
 1° settembre
@@ -881,8 +898,13 @@ Entrata in vigore
 1° febbraio
 1° gennaio
 1° febbraio
+1° agosto
 
+1987
+1993
+1987
 2002
+2013
 2006
 2001
 1994
@@ -891,15 +913,16 @@ Entrata in vigore
 1998
 2011
 1998
+2013
 
 *
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
-testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
 http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a La Conv. non s’applica né alle isole Féroé, né alla Groenlandia.
+a La Conv. non s’applica né alle isole Faeröer, né alla Groenlandia.
 b Per il Regno in Europa.
 
 Dichiarazioni
@@ -922,7 +945,6 @@ ad uso strettamente personale e che non sono comunicati a terzi.
 
 B. L’«Incaricato federale della protezione dei dati e della trasparenza5» è l’autorità
 competente per fornire assistenza per l’attuazione della convenzione.
-
 4
 5
 
