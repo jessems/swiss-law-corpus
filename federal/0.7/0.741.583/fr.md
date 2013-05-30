@@ -4,8 +4,8 @@ sr: "0.741.583"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/1113_1145_1520"
 title: "Convention du 30 mars 1931 sur le régime fiscal des véhicules automobiles étrangers (avec prot. et annexe)"
 lang: "fr"
-version: "2007-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/1113_1145_1520/20070426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-1113_1145_1520-20070426-fr-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/1113_1145_1520/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-1113_1145_1520-20130531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,15 +21,15 @@ Approuvée par l’Assemblée fédérale le 19 septembre 19341
 Instrument de ratification déposé par la Suisse le 19 octobre 1934
 Entrée en vigueur pour la Suisse le 19 avril 1935
 
-(Etat le 26 avril 2007)
+(Etat le 31 mai 2013)
 
 Les Hautes Parties contractantes,
-Désireuses de faciliter la circulation internationale des automobiles,
-Considérant qu’une exonération fiscale aussi étendue que possible des véhicules
+désireuses de faciliter la circulation internationale des automobiles,
+considérant qu’une exonération fiscale aussi étendue que possible des véhicules
 automobiles étrangers présenterait à cette fin un intérêt essentiel,
-Ont désigné pour leurs Plénipotentiaires:
-(Suivent les noms des plénipotentiaires)
-Lesquels, après avoir produit leurs pleins pouvoirs reconnus en bonne et due forme,
+ont désigné pour leurs Plénipotentiaires:
+(suivent les noms des plénipotentiaires)
+lesquels, après avoir produit leurs pleins pouvoirs reconnus en bonne et due forme,
 ont arrêté les dispositions suivantes:
 Art. 1
 Les véhicules automobiles immatriculés dans le territoire de l’une des Hautes Parties
@@ -49,7 +49,7 @@ RS 13 586; FF 1934 II 597
 1
 RO 50 1144
 2
-Voir aussi le ch. I du prot. annexe, publié ci-après.
+Voir aussi le ch. I du Prot. annexe, publié ci-après.
 
 1
 
@@ -95,11 +95,11 @@ En matière de péages ou autres rétributions analogues payables sur place, les
 
 En Suisse, le carnet fiscal international n’est pas exigé pour les véhicules automobiles
 étrangers selon l’ACF du 12 avril 1935 concernant le carnet fiscal international prévu par
-la convention du 30 mars 1931 sur le régime fiscal des véhicules automobiles étrangers
+la Conv. du 30 mars 1931 sur le régime fiscal des véhicules automobiles étrangers
 (RS 741.583).
-Voir aussi le ch. Il du prot. annexe, publié ci-après.
+Voir aussi le ch. Il du Prot. annexe, publié ci-après.
 
-Régime fiscal des véhicules automobiles étrangers – Conv.
+Régime fiscal des véhicules automobiles étrangers. Conv.
 
 0.741.583
 
@@ -187,7 +187,7 @@ conditions visées à l’art. 13 se trouvent remplies.
 Voir la note à l’art. 7.
 Voir la note à l’art. 7.
 
-Régime fiscal des véhicules automobiles étrangers – Conv.
+Régime fiscal des véhicules automobiles étrangers. Conv.
 
 0.741.583
 
@@ -248,7 +248,7 @@ le bureau de douane.
 
 6
 
-Régime fiscal des véhicules automobiles étrangers – Conv.
+Régime fiscal des véhicules automobiles étrangers. Conv.
 
 0.741.583
 Annexe
@@ -260,7 +260,7 @@ des Hautes Parties contractantes, de ces mots: «Carnet fiscal international».
 Les indications manuscrites portées sur ce carnet doivent au moins être écrites en
 caractères latins ou en cursive, dite anglaise.
 Ce carnet contient 48 pages numérotées.
-Le format est celui du modèle ci-joint (environ 135 mm × 218 mm).
+Le format est celui du modèle ci-joint (environ 135 mm  218 mm).
 
 7
 
@@ -281,7 +281,7 @@ du 30 mars 1931
 
 8
 
-Régime fiscal des véhicules automobiles étrangers – Conv.
+Régime fiscal des véhicules automobiles étrangers. Conv.
 
 0.741.583
 
@@ -334,7 +334,7 @@ Liste des pays:
 
 10
 
-Régime fiscal des véhicules automobiles étrangers – Conv.
+Régime fiscal des véhicules automobiles étrangers. Conv.
 
 0.741.583
 
@@ -434,7 +434,7 @@ _________________________________________________ (2)
 
 0.741.583
 
-Régime fiscal des véhicules automobiles étrangers – Conv.
+Régime fiscal des véhicules automobiles étrangers. Conv.
 
 (Page 5)
 
@@ -525,11 +525,11 @@ Voir suite, page No . . .
 
 14
 
-Régime fiscal des véhicules automobiles étrangers – Conv.
-
 0.741.583
 
-Champ d’application le 26 avril 200712
+Régime fiscal des véhicules automobiles étrangers. Conv.
+
+Champ d’application le 31 mai 201312
 Etats parties
 
 Ratification
@@ -537,9 +537,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Belgique
+Belgique*
 Bulgarie
 Egypte
 Espagne
@@ -548,9 +546,12 @@ Iraq
 Italie
 Lettonie
 Pays-Bas
-Antilles néerlandaises
 Aruba
-Portugal
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Portugal*
 Russie
 Serbie
 Suède
@@ -558,24 +559,60 @@ Suisse
 Turquie
 Zimbabwe
 
-9 novembre 1932
+9 novembre
 5 mars
-1932 A
 20 mai
-1939 A
 3 juin
-1933
 6 juin
-1939 A
-20 septembre 1938 A
-25 septembre 1933
+20 septembre
+25 septembre
 10 janvier
+16 janvier
+24 décembre
+16 janvier
+
+Entrée en vigueur
+
+1932
+1932 A
 1939 A
+1933
+1939 A
+1938 A
+1933
+1939 A
+1934
+1985
+1934
+
+9 mai
+9 mai
+20 novembre
+3 décembre
+6 décembre
+20 mars
+25 mars
+10 juillet
+16 juillet
+1er janvier
+16 juillet
+
+1933
+1933
+1939
+1933
+1939
+1939
+1934
+1939
+1934
+1986
+1934
+
 16 janvier
 1934
 16 janvier
 1934
-24 décembre 1985
 23 janvier
 1932
 23 juillet
@@ -588,17 +625,8 @@ Zimbabwe
 25 septembre 1936
 1er décembre 1998 S
 
-9 mai
-9 mai
-20 novembre
-3 décembre
-6 décembre
-20 mars
-25 mars
-10 juillet
 16 juillet
 16 juillet
-01 janvier
 9 mai
 23 janvier
 09 novembre
@@ -607,17 +635,8 @@ Zimbabwe
 25 mars
 18 avril
 
-1933
-1933
-1939
-1933
-1939
-1939
-1934
-1939
 1934
 1934
-1986
 1933
 1936
 1933
@@ -630,14 +649,14 @@ Zimbabwe
 
 Réserves et déclarations.
 Les réserves, déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 12
 
+RS 13 586, RO 2007 3759, RO 2013 1595.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 15
 

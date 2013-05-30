@@ -4,14 +4,13 @@ sr: "0.741.583"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/1113_1145_1520"
 title: "Convenzione del 30 marzo 1931 sul regime fiscale degli autoveicoli esteri (con Protocollo e All.)"
 lang: "it"
-version: "2007-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/1113_1145_1520/20070426/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-1113_1145_1520-20070426-it-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/1113_1145_1520/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-1113_1145_1520-20130531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.741.583
+Traduzione1
 
 Convenzione
 sul regime fiscale degli autoveicoli esteri
@@ -20,7 +19,7 @@ Approvata dall’Assemblea federale il 19 settembre 19342
 Ratificazione depositata dalla Svizzera il 19 ottobre 1934
 Entrata in vigore per la Svizzera il 19 aprile 1935
 
-(Stato 26 aprile 2007)
+(Stato 31 maggio 2013)
 
 Le alte Parti contraenti,
 animate dal desiderio di facilitare la circolazione internazionale degli autoveicoli;
@@ -100,7 +99,7 @@ giusta il DCF 12 apr. 1935 concernente il libretto fiscale internazionale previs
 Convenzione del 30 mar. 1931 sul regime fiscale degli autoveicoli esteri (RS 741.583).
 Vedi anche il Prot. add. (11) pubblicato qui appresso.
 
-Regime fiscale degli autoveicoli esteri – Conv.
+Regime fiscale degli autoveicoli esteri. Conv.
 
 0.741.583
 
@@ -187,7 +186,7 @@ non saranno contate in questo numero sino a che dette condizioni non si verifich
 Vedi la nota all’art. 7.
 Vedi la nota all’art. 7.
 
-Regime fiscale degli autoveicoli esteri – Conv.
+Regime fiscale degli autoveicoli esteri. Conv.
 
 0.741.583
 
@@ -251,7 +250,7 @@ confine che non sia ufficio doganale.
 
 6
 
-Regime fiscale degli autoveicoli esteri – Conv.
+Regime fiscale degli autoveicoli esteri. Conv.
 
 0.741.583
 Allegato
@@ -284,7 +283,7 @@ DEL 30. MARZO 1931
 
 8
 
-Regime fiscale degli autoveicoli esteri – Conv.
+Regime fiscale degli autoveicoli esteri. Conv.
 
 0.741.583
 
@@ -344,7 +343,7 @@ Elenco degli Stati
 
 10
 
-Regime fiscale degli autoveicoli esteri – Conv.
+Regime fiscale degli autoveicoli esteri. Conv.
 
 0.741.583
 
@@ -452,7 +451,7 @@ __________________________________________________2)
 
 0.741.583
 
-Regime fiscale degli autoveicoli esteri – Conv.
+Regime fiscale degli autoveicoli esteri. Conv.
 
 (Pag. 5)
 
@@ -548,9 +547,9 @@ Continua a pag. N. .....
 
 0.741.583
 
-Regime fiscale degli autoveicoli esteri – Conv.
+Regime fiscale degli autoveicoli esteri. Conv.
 
-Campo d'applicazione il 26 aprile 200714
+Campo d’applicazione il 31 maggio 201314
 Stati partecipanti
 
 Ratifica
@@ -558,7 +557,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Belgio
+Entrata in vigore
+
+Belgio*
 Bulgaria
 Egitto
 Grecia
@@ -566,9 +567,12 @@ Iraq
 Italia
 Lettonia
 Paesi Bassi
-Antille olandesi
 Aruba
-Portogallo
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Portogallo*
 Russia
 Serbia
 Spagna
@@ -585,18 +589,8 @@ Zimbabwe
 25 settembre
 10 gennaio
 16 gennaio
-16 gennaio
 24 dicembre
-23 gennaio
-23 luglio
-9 maggio
-3 giugno
-9 novembre
-19 ottobre
-25 settembre
-1° dicembre
-
-Entrata in vigore
+16 gennaio
 
 1932
 1932 A
@@ -606,16 +600,8 @@ Entrata in vigore
 1933
 1939 A
 1934
-1934
 1985
-1932
-1935 A
-1933
-1933
-1933
 1934
-1936
-1998 S
 
 9 maggio
 9 maggio
@@ -625,16 +611,8 @@ Entrata in vigore
 25 marzo
 10 luglio
 16 luglio
-16 luglio
 1° gennaio
-9 maggio
-23 gennaio
-9 novembre
-3 dicembre
-9 maggio
-19 aprile
-25 marzo
-18 aprile
+16 luglio
 
 1933
 1933
@@ -644,8 +622,44 @@ Entrata in vigore
 1934
 1939
 1934
-1934
 1986
+1934
+
+16 gennaio
+16 gennaio
+23 gennaio
+23 luglio
+9 maggio
+3 giugno
+9 novembre
+19 ottobre
+25 settembre
+1° dicembre
+
+1934
+1934
+1932
+1935 A
+1933
+1933
+1933
+1934
+1936
+1998 S
+
+16 luglio
+16 luglio
+9 maggio
+23 gennaio
+9 novembre
+3 dicembre
+9 maggio
+19 aprile
+25 marzo
+18 aprile
+
+1934
+1934
 1933
 1936
 1933
@@ -657,64 +671,17 @@ Entrata in vigore
 
 *
 
-Riserve
-*
-Riserve
-e dichiarazioni.
-e dichiarazioni.
-Eccetto
-Le quelle
-riservedella
-e dichiarazioni
-Svizzera lenon
-riserve,
-sonodichiarazioni
-pubblicate nella
-e notificazioni
-RU. Il testo,secondo
-in francese
-gli art.
-e inglese,
-5, 16,
-18 e 31,
-puònon
-essere
-sono
-consultato
-pubblicate
-sulnella
-sito RU.
-Internet
-Il testo,
-dell’Organizzazione
-in francese e inglese,
-dellepuò
-Nazioni
-essere
-Unite:
-consultato
-http://untreaty.un.org/oppure
-sul sito Internet dell’Organizzazione
-ottenuto presso
-delle
-la Direzione
-Nazioni Unite:
-del diritto internazionale
-http://untreaty.un.org/oppure
-pubblico (DDIP), Sezione
-ottenuto
-Trattatipresso
-internazionali,
-la Direzione
-3003
-delBerna.
-diritto internazionale
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 14
 
+CS 13 536; RU 2007 3759 e 2013 1595.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (www.dfae.admin.ch/trattati).
 
 15
 
