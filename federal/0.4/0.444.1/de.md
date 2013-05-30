@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Übereinkommen vom 14. November 1970 über die Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr, Ausfuhr und Übereignung von Kulturgut"
 lang: "de"
-version: "2010-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20100427/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20100427-de-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20130531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. Oktober 2003
 In Kraft getreten für die Schweiz am 3. Januar 2004
 
-(Stand am 27. April 2010)
+(Stand am 31. Mai 2013)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -491,18 +491,21 @@ Ausfuhr und Übereignung von Kulturgut. Übereink.
 
 0.444.1
 
-Geltungsbereich am 27. April 20104
+Geltungsbereich am 31. Mai 20134
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
 Afghanistan
 Ägypten
 Albanien
 Algerien
 Angola
+Äquatorialguinea
 Argentinien
 Armenien
 Aserbaidschan
@@ -532,163 +535,134 @@ El Salvador
 Estland
 Finnland*
 Frankreich*
-Gabun
-Georgien
 
-8. September
+8. September 2005 B
 5. April
+1973
 13. Juni
+2002
 24. Juni
-7. November
+1974
+7. November 1991
+17. September 2010
 11. Januar
-5. September
+1973
+5. September 1993 N
 25. August
+1999
 30. Oktober
+1989
 9. Oktober
-9. Dezember
+1997
+9. Dezember 1987
 10. April
+2002
 28. April
+1988
 31. März
+2009
 26. Januar
-26. September
+1990
+26. September 2002 B
 4. Oktober
+1976
 12. Juli
+1993 N
 16. Februar
-15. September
+1973
+15. September 1971
 7. April
-28. November
+1987
+28. November 1989
 6. März
+1996
 30. Oktober
+1990
 26. März
+2003
 17. April
+2008
 27. Mai
-30. November
+2004
+30. November 2007
 7. März
+1973
 24. März
+1971
 20. Februar
+1978
 27. Oktober
+1995
 14. Juni
+1999
 7. Januar
-29. August
-4. November
+1997
+
+8. Dezember 2005
+5. Juli
+1973
+13. September 2002
+24. September 1974
+7. Februar 1992
+17. September 2010
+11. April
+1973
+22. September 1991
+25. November 1999
+30. Januar
+1990
+9. Januar
+1998
+9. März
+1988
+10. Juli
+2002
+28. Juli
+1988
+30. Juni
+2009
+26. April
+1990
+26. Dezember 2002
+4. Januar
+1977
+1. März
+1992
+16. Mai
+1973
+24. April
+1972
+7. Juli
+1987
+28. Februar 1990
+6. Juni
+1996
+30. Januar
+1991
+26. Juni
+2003
+17. April
+2008
+27. Mai
+2004
+29. Februar 2008
+7. Juni
+1973
+24. April
+1972
+20. Mai
+1978
+27. Januar
+1996
+14. September 1999
+7. April
+1997
 
 4
 
-Inkrafttreten
-
-2005 B
-1973
-2002
-1974
-1991
-1973
-1993 N
-1999
-1989
-1997
-1987
-2002
-1988
-2009
-1990
-2002 B
-1976
-1993 N
-1973
-1971
-1987
-1989
-1996
-1990
-2003
-2008
-2004
-2007
-1973
-1971
-1978
-1995
-1999
-1997
-2003
-1992 N
-
-8. Dezember
-5. Juli
-13. September
-24. September
-7. Februar
-11. April
-22. September
-25. November
-30. Januar
-9. Januar
-9. März
-10. Juli
-28. Juli
-30. Juni
-26. April
-26. Dezember
-4. Januar
-1. März
-16. Mai
-24. April
-7. Juli
-28. Februar
-6. Juni
-30. Januar
-26. Juni
-17. April
-27. Mai
-29. Februar
-7. Juni
-24. April
-20. Mai
-27. Januar
-14. September
-7. April
-29. November
-9. April
-
-2005
-1973
-2002
-1974
-1992
-1973
-1991
-1999
-1990
-1998
-1988
-2002
-1988
-2009
-1990
-2002
-1977
-1992
-1973
-1972
-1987
-1990
-1996
-1991
-2003
-2008
-2004
-2008
-1973
-1972
-1978
-1996
-1999
-1997
-2003
-1991
-
+AS 2004 2881, 2005 1519, 2008 661, 2010 2139 und 2013 1591.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 11
 
@@ -702,6 +676,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Gabun
+Georgien
 Grenada
 Griechenland
 Guatemala*
@@ -718,6 +696,7 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
+Kasachstan
 Katar
 Kirgisistan
 Kolumbien
@@ -742,187 +721,165 @@ Mongolei
 Montenegro
 Nepal
 Neuseelanda *
-Nicaragua
-Niederlande
 
-10. September
+29. August
+2003
+4. November 1992 N
+10. September 1992
 5. Juni
+1981
 14. Januar
+1985
 18. März
+1979
 8. Februar
+2010
 19. März
+1979
 24. Januar
+1977
 12. Februar
+1973
 27. Januar
-9. November
+1975
+9. November 2004 B
 2. Oktober
-9. September
+1978
+9. September 2002
 15. März
-26. September
+1974
+26. September 1972
 24. Mai
+1972
 28. März
+1978
+9. Februar
+2012
 20. April
+1977
 3. Juli
+1995
 24. Mai
-23. September
+1988
+23. September 1974
 13. Mai
+1983
 14. Februar
+1983
 6. Juli
+1992 N
 30. Januar
+1980
 22. Juni
+1972
 25. August
+1972
 9. Januar
+1973
 27. Juli
+1998
 21. Juni
+1989
 6. April
+1987
 3. Februar
+2003
 27. April
+1977
 27. Februar
+1978
 30. April
+1997 N
 4. Oktober
-14. September
+1972
+14. September 2007
 23. Mai
+1991
 26. April
+2007 N
 23. Juni
+1976
 1. Februar
-19. April
-17. Juli
+2007 B
+
+29. November 2003
+9. April
+1991
+10. Dezember 1992
+5. September 1981
+14. April
+1985
+18. Juni
+1979
+8. Mai
+2010
+19. Juni
+1979
+24. April
+1977
+12. Mai
+1973
+27. April
+1975
+9. Februar 2005
+2. Januar
+1979
+9. Dezember 2002
+15. Juni
+1974
+26. Dezember 1972
+24. August
+1972
+28. Juni
+1978
+9. Mai
+2012
+20. Juli
+1977
+3. Oktober 1995
+24. August
+1988
+23. Dezember 1974
+13. August
+1983
+14. Mai
+1983
+25. Juni
+1991
+30. April
+1980
+22. September 1972
+25. November 1972
+9. April
+1973
+27. Oktober 1998
+21. September 1989
+6. Juli
+1987
+3. Mai
+2003
+27. Juli
+1977
+27. Mai
+1978
+17. November 1991
+4. Januar
+1973
+14. Dezember 2007
+23. August
+1991
+3. Juni
+2006
+23. September 1976
+1. Mai
+2007
 
 12
 
-Inkrafttreten
-
-1992
-1981
-1985
-1979
-2010
-1979
-1977
-1973
-1975
-2004 B
-1978
-2002
-1974
-1972
-1972
-1978
-1977
-1995
-1988
-1974
-1983
-1983
-1992 N
-1980
-1972
-1972
-1973
-1998
-1989
-1987
-2003
-1977
-1978
-1997 N
-1972
-2007
-1991
-2007 N
-1976
-2007 B
-1977
-2009
-
-10. Dezember
-5. September
-14. April
-18. Juni
-8. Mai
-19. Juni
-24. April
-12. Mai
-27. April
-9. Februar
-2. Januar
-9. Dezember
-15. Juni
-26. Dezember
-24. August
-28. Juni
-20. Juli
-3. Oktober
-24. August
-23. Dezember
-13. August
-14. Mai
-25. Juni
-30. April
-22. September
-25. November
-9. April
-27. Oktober
-21. September
-6. Juli
-3. Mai
-27. Juli
-27. Mai
-17. November
-4. Januar
-14. Dezember
-23. August
-3. Juni
-23. September
-1. Mai
-19. Juli
-17. Oktober
-
-1992
-1981
-1985
-1979
-2010
-1979
-1977
-1973
-1975
-2005
-1979
-2002
-1974
-1972
-1972
-1978
-1977
-1995
-1988
-1974
-1983
-1983
-1991
-1980
-1972
-1972
-1973
-1998
-1989
-1987
-2003
-1977
-1978
-1991
-1973
-2007
-1991
-2006
-1976
-2007
-1977
-2009
-
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
 Ausfuhr und Übereignung von Kulturgut. Übereink.
+
+0.444.1
 
 Vertragsstaaten
 
@@ -930,11 +887,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Nicaragua
+Niederlande
 Niger
 Nigeria
 Norwegen
 Oman
 Pakistan
+Palästina
 Panama
 Paraguay
 Peru
@@ -956,6 +918,7 @@ Slowenien
 Spanien
 Sri Lanka
 Südafrika
+Swasiland
 Syrien
 Tadschikistan
 Tansania
@@ -969,181 +932,158 @@ Uruguay
 Usbekistan
 Venezuela
 Vereinigte Staaten*
-Vereinigtes Königreich*
-Vietnam
 
+19. April
+1977
+17. Juli
+2009
 16. Oktober
+1972
 24. Januar
+1972
 16. Februar
+2007
 2. Juni
+1978
 30. April
+1981
+22. März
+2012
 13. August
-9. November
+1973
+9. November 2004 B
 24. Oktober
+1979
 31. Januar
-9. Dezember
-25. September
-6. Dezember
+1974
+9. Dezember 1985
+25. September 2001
+6. Dezember 1993
 28. April
+1988
 21. Juni
-8. September
+1985
+8. September 1976
 13. Januar
+2003
 3. Oktober
-9. Dezember
-11. September
+2003
+9. Dezember 1984
+11. September 2001 N
 28. Mai
+2004 B
 30. Mai
+2006
 31. März
-5. November
+1993 N
+5. November 1992 N
 10. Januar
+1986
 7. April
-18. Dezember
+1981
+18. Dezember 2003
+30. Oktober
+2012
 21. Februar
+1975
 28. August
+1992 N
 2. August
+1977
 17. Juni
+2008
 26. März
+1993 N
 10. März
+1975
 21. April
+1981
 28. April
+1988
 23. Oktober
+1978
 9. August
+1977
 15. März
+1996
 21. März
-2. September
-1. August
-20. September
-
-0.444.1
-
-Inkrafttreten
-
-1972
-1972
-2007
-1978
-1981
-1973
-2004 B
-1979
-1974
-1985
-2001
-1993
-1988
-1985
-1976
-2003
-2003
-1984
-2001 N
-2004 B
-2006
-1993 N
-1992 N
-1986
-1981
-2003
-1975
-1992 N
-1977
-2008
-1993 N
-1975
-1981
-1988
-1978
-1977
-1996
 2005
-1983
-2002
-2005 B
+2. September 1983
 
+19. Juli
+1977
+17. Oktober 2009
 16. Januar
+1973
 24. April
-16. Mai
-2. September
-30. Juli
-13. November
-9. Februar
-24. Januar
-30. April
-9. März
-25. Dezember
-6. März
-28. Juli
-21. September
-8. Dezember
-13. April
-3. Januar
-9. März
-27. April
-28. August
-30. August
-1. Januar
-25. Juni
-10. April
-7. Juli
-18. März
-21. Mai
-9. September
-2. November
-17. September
-1. Januar
-10. Juni
-21. Juli
-28. Juli
-23. Januar
-9. November
-15. Juni
-21. Juni
-2. Dezember
-1. November
-20. Dezember
-
-1973
 1972
+16. Mai
 2007
-1978
+2. September 1978
+30. Juli
 1981
-1973
-2005
+9. Mai
+2012
+13. November 1973
+9. Februar 2005
+24. Januar
 1980
+30. April
 1974
+9. März
 1986
-2001
+25. Dezember 2001
+6. März
 1994
+28. Juli
 1988
-1985
-1976
+21. September 1985
+8. Dezember 1976
+13. April
 2003
+3. Januar
 2004
+9. März
 1985
+27. April
 1992
+28. August
 2004
+30. August
 2006
+1. Januar
 1993
+25. Juni
 1991
+10. April
 1986
+7. Juli
 1981
+18. März
 2004
+30. Januar
+2013
+21. Mai
 1975
-1991
-1977
-2008
+9. September 1991
+2. November 1977
+17. September 2008
+1. Januar
 1993
+10. Juni
 1975
+21. Juli
 1981
+28. Juli
 1988
+23. Januar
 1979
-1977
+9. November 1977
+15. Juni
 1996
+21. Juni
 2005
-1983
-2002
-2005
-
+2. Dezember 1983
 13
 
 0.444.1
@@ -1156,28 +1096,33 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Vereinigtes Königreich*
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+1. August
+2002
+20. September 2005 B
 1. Februar
+1972
 19. Oktober
+1979
+
+1. November 2002
+20. Dezember 2005
+1. Mai
+1972
+19. Januar
+1980
 
 *
 
 a
 
 14
-
-Inkrafttreten
-
-1972
-1979
-
-1. Mai
-19. Januar
-
-1972
-1980
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen

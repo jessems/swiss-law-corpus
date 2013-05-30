@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convention du 14 novembre 1970 concernant les mesures à prendre pour interdire et empêcher l'importation, l'exportation et le transfert de propriété illicites des biens culturels"
 lang: "fr"
-version: "2010-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20100427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20100427-fr-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20130531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,7 @@ Approuvée par l’Assemblée fédérale le 12 juin 20031
 Instrument de ratification déposé par la Suisse le 3 octobre 2003
 Entrée en vigueur pour la Suisse le 3 janvier 2004
 
-(Etat le 27
-
-avril 2010)
+(Etat le 31 mai 2013)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -113,7 +111,7 @@ manuscrits rares et incunables, livres, documents et publications anciens
 d’intérêt spécial (historique, artistique, scientifique, littéraire, etc.) isolés ou
 en collections;
 
-Mesures à prendre pour interdire et empêcher l'importation, l'exportation
+Mesures à prendre pour interdire et empêcher l’importation, l’exportation
 et le transfert de propriété illicites des biens culturels
 
 0.444.1
@@ -238,7 +236,7 @@ c)
 en particulier des personnes qui pourraient exporter ou importer des biens
 culturels.
 
-Mesures à prendre pour interdire et empêcher l'importation, l'exportation
+Mesures à prendre pour interdire et empêcher l’importation, l’exportation
 et le transfert de propriété illicites des biens culturels
 
 0.444.1
@@ -338,7 +336,7 @@ b)
 à faire en sorte que leurs services compétents collaborent en vue de faciliter
 la restitution, à qui de droit, dans les délais les plus rapides des biens culturels exportés illicitement;
 
-Mesures à prendre pour interdire et empêcher l'importation, l'exportation
+Mesures à prendre pour interdire et empêcher l’importation, l’exportation
 et le transfert de propriété illicites des biens culturels
 
 0.444.1
@@ -423,7 +421,7 @@ d’acceptation ou d’adhésion.
 
 8
 
-Mesures à prendre pour interdire et empêcher l'importation, l'exportation
+Mesures à prendre pour interdire et empêcher l’importation, l’exportation
 et le transfert de propriété illicites des biens culturels
 
 0.444.1
@@ -484,12 +482,12 @@ close le quatorzième jour de novembre 1970.
 
 RS 0.120
 
-Mesures à prendre pour interdire et empêcher l'importation, l'exportation
+Mesures à prendre pour interdire et empêcher l’importation, l’exportation
 et le transfert de propriété illicites des biens culturels
 
 0.444.1
 
-Champ d'application le 27 avril 20103
+Champ d’application le 31 mai 20133
 Etats parties
 
 Ratification
@@ -530,7 +528,7 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba*
 
@@ -686,8 +684,9 @@ Entrée en vigueur
 1991
 1980
 
+RO 2004 2881, 2005 1519, 2008 661, 2010 2139, 2013 1591.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 11
 
@@ -719,6 +718,7 @@ Grèce
 Grenade
 Guatemala*
 Guinée
+Guinée équatoriale
 Haïti
 Honduras
 Hongrie*
@@ -729,6 +729,7 @@ Islande
 Italie
 Japon
 Jordanie
+Kazakhstan
 Kirghizistan
 Koweït
 Liban
@@ -743,7 +744,6 @@ Mauritanie
 Mexique*
 Moldova*
 Mongolie
-Monténégro
 
 26 mars
 27 mai
@@ -762,6 +762,7 @@ Monténégro
 10 septembre
 14 janvier
 18 mars
+17 septembre
 8 février
 19 mars
 23 octobre
@@ -772,6 +773,7 @@ Monténégro
 2 octobre
 9 septembre
 15 mars
+9 février
 3 juillet
 22 juin
 25 août
@@ -786,7 +788,6 @@ Monténégro
 4 octobre
 14 septembre
 23 mai
-26 avril
 
 12
 
@@ -810,6 +811,7 @@ Entrée en vigueur
 1985
 1979
 2010
+2010
 1979
 1978
 1977
@@ -819,6 +821,7 @@ Entrée en vigueur
 1978
 2002
 1974
+2012
 1995
 1972
 1972
@@ -833,7 +836,6 @@ Entrée en vigueur
 1972
 2007
 1991
-2007 S
 
 26 juin
 27 mai
@@ -852,6 +854,7 @@ Entrée en vigueur
 10 décembre
 14 avril
 18 juin
+17 septembre
 8 mai
 19 juin
 23 janvier
@@ -862,6 +865,7 @@ Entrée en vigueur
 2 janvier
 9 décembre
 15 juin
+9 mai
 3 octobre
 22 septembre
 25 novembre
@@ -876,7 +880,6 @@ Entrée en vigueur
 4 janvier
 14 décembre
 23 août
-3 juin
 
 2003
 2004
@@ -896,6 +899,7 @@ Entrée en vigueur
 1985
 1979
 2010
+2010
 1979
 1979
 1977
@@ -905,6 +909,7 @@ Entrée en vigueur
 1979
 2002
 1974
+2012
 1995
 1972
 1972
@@ -919,9 +924,8 @@ Entrée en vigueur
 1973
 2007
 1991
-2006
 
-Mesures à prendre pour interdire et empêcher l'importation, l'exportation
+Mesures à prendre pour interdire et empêcher l’importation, l’exportation
 et le transfert de propriété illicites des biens culturels
 
 Etats parties
@@ -931,6 +935,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Monténégro
 Népal
 Nicaragua
 Niger
@@ -940,6 +945,7 @@ Nouvelle-Zélande* a
 Oman
 Ouzbékistan
 Pakistan
+Palestine
 Panama
 Paraguay
 Pays-Bas
@@ -963,6 +969,7 @@ Sri Lanka
 Suède*
 Suisse
 Syrie
+Swaziland
 Tadjikistan
 Tanzanie
 Tchad
@@ -971,8 +978,8 @@ Turquie
 Ukraine*
 Uruguay
 Venezuela
-Vietnam
 
+26 avril
 23 juin
 19 avril
 16 octobre
@@ -982,6 +989,7 @@ Vietnam
 2 juin
 15 mars
 30 avril
+22 mars
 13 août
 9 novembre
 17 juillet
@@ -1005,6 +1013,7 @@ Vietnam
 13 janvier
 3 octobre
 21 février
+30 octobre
 28 août
 2 août
 17 juin
@@ -1013,12 +1022,12 @@ Vietnam
 28 avril
 9 août
 21 mars
-20 septembre
 
 0.444.1
 
 Entrée en vigueur
 
+2007 S
 1976
 1977
 1972
@@ -1028,6 +1037,7 @@ Entrée en vigueur
 1978
 1996
 1981
+2012
 1973
 2004 A
 2009
@@ -1051,6 +1061,7 @@ Entrée en vigueur
 2003
 2003
 1975
+2012
 1992 S
 1977
 2008
@@ -1059,81 +1070,94 @@ Entrée en vigueur
 1988
 1977
 2005
-2005 A
 
-23 septembre 1976
+3 juin
+23 septembre
 19 juillet
-1977
 16 janvier
-1973
 24 avril
-1972
 16 mai
-2007
 1er mai
-2007
-2 septembre 1978
+2 septembre
 15 juin
-1996
 30 juillet
-1981
-13 novembre 1973
+9 mai
+13 novembre
 9 février
-2005
 17 octobre
-2009
 24 janvier
-1980
 30 avril
-1974
 9 mars
-1986
 20 juillet
-1977
 1er mai
-1972
 7 juin
-1973
 1er janvier
-1993
 6 mars
-1994
-1er novembre 2002
+1er novembre
 28 juillet
-1988
-25 décembre 2001
+25 décembre
 9 mars
-1985
 27 avril
-1992
 28 août
-2004
 1er janvier
-1993
 25 juin
-1991
 7 juillet
-1981
 13 avril
-2003
 3 janvier
-2004
 21 mai
-1975
-9 septembre 1991
-2 novembre 1977
-17 septembre 2008
+30 janvier
+9 septembre
+2 novembre
+17 septembre
 10 juin
-1975
 21 juillet
-1981
 28 juillet
-1988
-9 novembre 1977
+9 novembre
 21 juin
-2005
-20 décembre 2005
 
+2006
+1976
+1977
+1973
+1972
+2007
+2007
+1978
+1996
+1981
+2012
+1973
+2005
+2009
+1980
+1974
+1986
+1977
+1972
+1973
+1993
+1994
+2002
+1988
+2001
+1985
+1992
+2004
+1993
+1991
+1981
+2003
+2004
+1975
+2013
+1991
+1977
+2008
+1975
+1981
+1988
+1977
+2005
 13
 
 0.444.1
@@ -1147,11 +1171,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Vietnam
 Zambie
 Zimbabwe
 
+20 septembre 2005 A
 21 juin
+1985
 30 mai
+2006
+
+20 décembre 2005
+21 septembre 1985
+30 août
+2006
 
 *
 
@@ -1159,19 +1194,9 @@ a
 
 14
 
-Entrée en vigueur
-
-1985
-2006
-
-21 septembre 1985
-30 août
-2006
-
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
-«conventions et recommandations») ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
+Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org > Ressources > Conventions et recommandations ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas au Tokélaou.
