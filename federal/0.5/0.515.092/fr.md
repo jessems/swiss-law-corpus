@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Convention du 18 septembre 1997 sur l'interdiction de l'emploi, du stockage, de la production et du transfert des mines antipersonnel et sur leur destruction"
 lang: "fr"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20100826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20100826-fr-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20130531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19981
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entrée en vigueur pour la Suisse le 1er mars 1999
 
-(Etat le 26 août 2010)
+(Etat le 31 mai 2013)
 
 Préambule
 Les Etats parties,
@@ -189,7 +189,7 @@ b)
 des explications détaillées des raisons justifiant la prolongation proposée, y
 compris:
 i) la préparation et l’état d’avancement du travail effectué dans le cadre
-des programmes de déminage nationaux;
+des programmes de déminage nationaux,
 ii) les moyens financiers et techniques dont dispose l’Etat partie pour procéder à la destruction de toutes les mines antipersonnel, et
 iii) les circonstances qui empêchent l’Etat partie de détruire toutes les
 mines antipersonnel dans les zones minées;
@@ -529,19 +529,17 @@ Art. 11
 Assemblée des Etats parties
 
 1. Les Etats parties se réuniront régulièrement pour examiner toute question concernant l’application ou la mise en œuvre de la présente Convention, y compris:
-
+a)
 10
+
+le fonctionnement et l’état de la présente Convention;
 
 Interdiction de l’emploi, du stockage, de la production,
 et du transfert des mines antipersonnel et sur leur destruction. Conv.
 
-0.515.092
-
-a)
-
-le fonctionnement et l’état de la présente Convention;
-
 b)
+
+0.515.092
 
 les questions soulevées par les rapports présentés en vertu des dispositions
 de la présente Convention;
@@ -604,6 +602,7 @@ d’adopter dans son rapport final, si cela est nécessaire, des conclusions rel
 d’autres organisations ou institutions internationales pertinentes, des organisations
 régionales, le Comité international de la Croix-Rouge et les organisations non gouvernementales pertinentes peuvent être invités à assister à chaque Conférence
 d’examen en qualité d’observateurs conformément au règlement intérieur convenu.
+
 11
 
 0.515.092
@@ -733,7 +732,7 @@ et du transfert des mines antipersonnel et sur leur destruction. Conv.
 
 0.515.092
 
-Champ d’application le 26 août 20103
+Champ d’application le 31 mai 20133
 Etats parties
 
 Ratification
@@ -935,9 +934,9 @@ Entrée en vigueur
 2001
 2002
 
-RO 2003 3147, 2005 4785, 2007 3755 et 2010 3985.
+RO 2003 3147, 2005 4785, 2007 3755, 2010 3985, 2013 2091.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 15
 
@@ -965,6 +964,7 @@ Espagne
 Estonie
 Ethiopie
 Fidji
+Finlande
 France
 Gabon
 Gambie
@@ -994,7 +994,6 @@ Koweït
 Lesotho
 Lettonie
 Libéria
-Liechtenstein
 
 17 mars
 30 juin
@@ -1009,6 +1008,7 @@ Liechtenstein
 12 mai
 17 décembre
 10 juin
+9 janvier
 23 juillet
 8 septembre
 23 septembre
@@ -1038,7 +1038,6 @@ Liechtenstein
 2 décembre
 1er juillet
 23 décembre
-5 octobre
 
 16
 
@@ -1057,6 +1056,7 @@ Entrée en vigueur
 2004 A
 2004
 1998
+2012 A
 1998
 2000
 2002
@@ -1086,7 +1086,6 @@ Entrée en vigueur
 1998
 2005 A
 1999 A
-1999
 
 1er septembre
 1er décembre
@@ -1101,6 +1100,7 @@ Entrée en vigueur
 1er novembre
 1er juin
 1er mars
+1er juillet
 1er mars
 1er mars
 1er mars
@@ -1130,7 +1130,6 @@ Entrée en vigueur
 1er juin
 1er janvier
 1er juin
-1er avril
 
 1999
 2000
@@ -1145,6 +1144,7 @@ Entrée en vigueur
 2004
 2005
 1999
+2012
 1999
 2001
 2003
@@ -1174,7 +1174,6 @@ Entrée en vigueur
 1999
 2006
 2000
-2000
 
 Interdiction de l’emploi, du stockage, de la production,
 et du transfert des mines antipersonnel et sur leur destruction. Conv.
@@ -1186,6 +1185,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Liechtenstein
 Lituanie*
 Luxembourg
 Macédoine
@@ -1218,6 +1218,7 @@ Paraguay
 Pays-Basa
 Pérou
 Philippines
+Pologne*
 Portugal
 Qatar
 République centrafricaine
@@ -1227,9 +1228,8 @@ Roumanie
 Royaume-Uni*
 Akrotiri et Dhekelia
 Anguilla
-Bermudes
-Guernesey
 
+5 octobre
 12 mai
 14 juin
 9 septembre
@@ -1262,6 +1262,7 @@ Guernesey
 12 avril
 17 juin
 15 février
+27 décembre
 19 février
 13 octobre
 8 novembre
@@ -1271,13 +1272,12 @@ Guernesey
 31 juillet
 4 décembre
 4 décembre
-4 décembre
-3 avril
 
 0.515.092
 
 Entrée en vigueur
 
+1999
 2003
 1999
 1998 A
@@ -1310,6 +1310,7 @@ Entrée en vigueur
 1999
 1998
 2000
+2012
 1999
 1998
 2002 A
@@ -1319,9 +1320,8 @@ Entrée en vigueur
 1998
 2001
 2001
-2001
-2002
 
+1er avril
 1er novembre
 1er décembre
 1er mars
@@ -1354,6 +1354,7 @@ Entrée en vigueur
 1er octobre
 1er mars
 1er août
+1er juin
 1er août
 1er avril
 1er mai
@@ -1363,9 +1364,8 @@ Entrée en vigueur
 1er mars
 4 décembre
 4 décembre
-4 décembre
-3 avril
 
+2000
 2003
 1999
 1999
@@ -1398,6 +1398,7 @@ Entrée en vigueur
 1999
 1999
 2000
+2013
 1999
 1999
 2003
@@ -1407,8 +1408,6 @@ Entrée en vigueur
 1999
 2001
 2001
-2001
-2002
 17
 
 0.515.092
@@ -1422,6 +1421,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Bermudes
+4 décembre
+Guernesey
+3 avril
 Ile de Man
 3 avril
 Iles Cayman
@@ -1479,8 +1482,12 @@ Slovaquie
 25 février
 Slovénie
 27 octobre
+Somalie
+16 avril
 Soudan
 13 octobre
+Soudan du Sud
+11 novembre
 Suède*
 30 novembre
 Suisse*
@@ -1493,25 +1500,23 @@ Tadjikistan
 12 octobre
 Tanzanie
 13 novembre
-Tchad
-6 mai
-Thaïlande
-27 novembre
-Timor-Leste
-7 mai
-Togo
-9 mars
 
 18
 
 Entrée en vigueur
 
+2001
+2002
 2002
 2001
 
+4 décembre
+3 avril
 3 avril
 4 décembre
 
+2001
+2002
 2002
 2001
 
@@ -1564,16 +1569,14 @@ Entrée en vigueur
 2001
 1999
 1998
+2012 A
 2003
+2011 S
 1998
 1998
 2002
 1998
 1999 A
-2000
-1999
-1998
-2003 A
 2000
 
 4 décembre
@@ -1592,17 +1595,15 @@ Entrée en vigueur
 1er octobre
 1er août
 1er avril
+1er octobre
 1er avril
+9 juillet
 1er mai
 1er mars
 1er novembre
 1er juin
 1er avril
 1er mai
-1er novembre
-1er mai
-1er novembre
-1er septembre
 
 2001
 2000
@@ -1620,17 +1621,15 @@ Entrée en vigueur
 2001
 1999
 1999
+2012
 2004
+2011
 1999
 1999
 2002
 1999
 2000
 2001
-1999
-1999
-2003
-2000
 
 Interdiction de l’emploi, du stockage, de la production,
 et du transfert des mines antipersonnel et sur leur destruction. Conv.
@@ -1642,10 +1641,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tchad
+Thaïlande
+Timor-Leste
+Togo
 Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
+Tuvalu
 Ukraine
 Uruguay
 Vanuatu
@@ -1654,10 +1658,15 @@ Yémen
 Zambie
 Zimbabwe
 
+6 mai
+27 novembre
+7 mai
+9 mars
 27 avril
 9 juillet
 19 janvier
 25 septembre
+13 septembre
 27 décembre
 7 juin
 16 septembre
@@ -1674,10 +1683,15 @@ a
 
 Entrée en vigueur
 
+1999
+1998
+2003 A
+2000
 1998
 1999
 1998
 2003 A
+2011 A
 2005
 2001
 2005
@@ -1686,8 +1700,13 @@ Entrée en vigueur
 2001
 1998
 
+1er novembre
+1er mai
+1er novembre
+1er septembre
 1er mars
 1er janvier
+1er mars
 1er mars
 1er mars
 1er juin
@@ -1699,9 +1718,14 @@ Entrée en vigueur
 1er mars
 
 1999
+1999
+2003
+2000
+1999
 2000
 1999
 2004
+2012
 2006
 2001
 2006
@@ -1712,8 +1736,8 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 

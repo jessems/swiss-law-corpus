@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Convenzione del 18 settembre 1997 sul divieto dell'impiego, del deposito, della fabbricazione e del trasferimento delle mine antiuomo e sulla loro distruzione"
 lang: "it"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20100826/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20100826-it-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20130531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 4 marzo 19982
 Ratificata con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrata in vigore per la Svizzera il 1o marzo 1999
 
-(Stato 26 agosto 2010)
+(Stato 31 maggio 2013)
 
 Preambolo
 Gli Stati Parte,
@@ -732,7 +732,7 @@ delle mine antiuomo e loro distruzione. Conv.
 
 0.515.092
 
-Campo d'applicazione il 26 agosto 20104
+Campo d’applicazione il 31 maggio 20134
 Stati partecipanti
 
 Ratifica
@@ -775,8 +775,6 @@ Cile*
 Cipro
 Colombia
 Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 11 settembre
 29 febbraio
@@ -813,8 +811,6 @@ Congo (Kinshasa)
 17 gennaio
 6 settembre
 19 settembre
-4 maggio
-2 maggio
 
 4
 
@@ -854,8 +850,6 @@ Entrata in vigore
 2001
 2003
 2000
-2002 A
-2001 A
 2002 A
 
 1° marzo
@@ -920,12 +914,10 @@ Entrata in vigore
 2001
 1° marzo
 2003
-1° novembre 2001
-1° novembre 2002
 
-RU 2003 3147, 2005 4785, 2007 3755 e 2010 3985.
+RU 2003 3133, 2005 4785, 2007 3755, 2010 3985 e 2013 2091.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 15
 
@@ -940,6 +932,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
 Costa Rica
 Côte d'Ivoire
 Croazia
@@ -953,6 +947,7 @@ Estonia
 Etiopia
 Figi
 Filippine
+Finlandia
 Francia
 Gabon
 Gambia
@@ -978,12 +973,9 @@ Islanda
 Isole Cook
 Italia
 Kenya
-Kiribati
-Kuwait
-Lesotho
-Lettonia
-Liberia
 
+4 maggio
+2 maggio
 17 marzo
 30 giugno
 20 maggio
@@ -997,6 +989,7 @@ Liberia
 17 dicembre
 10 giugno
 15 febbraio
+9 gennaio
 23 luglio
 8 settembre
 23 settembre
@@ -1022,16 +1015,13 @@ Liberia
 15 marzo
 23 aprile
 23 gennaio
-7 settembre
-30 luglio
-2 dicembre
-1° luglio
-23 dicembre
 
 16
 
 Entrata in vigore
 
+2001 A
+2002 A
 1999
 2000
 1998
@@ -1045,6 +1035,7 @@ Entrata in vigore
 2004
 1998
 2000
+2012 A
 1998
 2000
 2002
@@ -1070,12 +1061,9 @@ Entrata in vigore
 2006
 1999
 2001
-2000 A
-2007 A
-1998
-2005 A
-1999 A
 
+1° novembre 2001
+1° novembre 2002
 1° settembre 1999
 1° dicembre 2000
 1° marzo
@@ -1096,6 +1084,8 @@ Entrata in vigore
 1999
 1° agosto
 2000
+1° luglio
+2012
 1° marzo
 1999
 1° marzo
@@ -1139,19 +1129,9 @@ Entrata in vigore
 1999
 1° luglio
 2001
-1° marzo
-2001
-1° gennaio 2008
-1° giugno
-1999
-1° gennaio 2006
-1° giugno
-2000
 
 Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
 delle mine antiuomo e loro distruzione. Conv.
-
-0.515.092
 
 Stati partecipanti
 
@@ -1160,8 +1140,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Kiribati
+Kuwait
+Lesotho
+Lettonia
+Liberia
 Liechtenstein
 Lituania*
 Lussemburgo
@@ -1193,18 +1176,15 @@ Panama
 Papua Nuova Guinea
 Paraguay
 Perù
+Polonia*
 Portogallo
 Qatar
-Regno Unito*
-Akrotiri e Dhekelia
-Anguilla
-Bermuda
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-Guernesey
-Isola di Man
-Isole Caimane
 
+7 settembre
+30 luglio
+2 dicembre
+1° luglio
+23 dicembre
 5 ottobre
 12 maggio
 14 giugno
@@ -1236,13 +1216,19 @@ Isole Caimane
 28 giugno
 13 novembre
 17 giugno
+27 dicembre
 19 febbraio
 13 ottobre
-31 luglio
-4 dicembre
-4 dicembre
-4 dicembre
 
+0.515.092
+
+Entrata in vigore
+
+2000 A
+2007 A
+1998
+2005 A
+1999 A
 1999
 2003
 1999
@@ -1274,13 +1260,18 @@ Isole Caimane
 2004 A
 1998
 1998
+2012
 1999
 1998
-1998
-2001
-2001
-2001
 
+1° marzo
+2001
+1° gennaio 2008
+1° giugno
+1999
+1° gennaio 2006
+1° giugno
+2000
 1° aprile
 2000
 1° novembre 2003
@@ -1336,35 +1327,12 @@ Isole Caimane
 1999
 1° marzo
 1999
+1° giugno
+2013
 1° agosto
 1999
 1° aprile
 1999
-1° marzo
-1999
-4 dicembre 2001
-4 dicembre 2001
-4 dicembre 2001
-
-4 dicembre
-3 aprile
-3 aprile
-4 dicembre
-
-2001
-2002
-2002
-2001
-
-4 dicembre
-3 aprile
-3 aprile
-4 dicembre
-
-2001
-2002
-2002
-2001
 
 17
 
@@ -1379,8 +1347,26 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
-del Sud)
+Regno Unito*
+31 luglio
+Akrotiri e Dhekelia
+4 dicembre
+Anguilla
+4 dicembre
+Bermuda
+4 dicembre
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+4 dicembre
+Guernesey
+3 aprile
+Isola di Man
+3 aprile
+Isole Caimane
+4 dicembre
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
 4 dicembre
 Isole Turche e Caicos
 4 dicembre
@@ -1390,8 +1376,8 @@ Jersey
 3 aprile
 Montserrat
 4 dicembre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-4 dicembre
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha) 4 dicembre
 Terra antartica britannica
 4 dicembre
 Territorio britannico dell'Oceano
@@ -1431,38 +1417,46 @@ Slovacchia
 25 febbraio
 Slovenia
 27 ottobre
+Somalia
+16 aprile
 Spagna
 19 gennaio
 Sudafrica*
 26 giugno
-Sudan
-13 ottobre
-Suriname
-23 maggio
-Svezia*
-30 novembre
-Svizzera*
-24 marzo
-Swaziland
-22 dicembre
-Tagikistan
-12 ottobre
-Tanzania
-13 novembre
-Thailandia
-27 novembre
-Timor-Leste
-7 maggio
-Togo
-9 marzo
-Trinidad e Tobago
-27 aprile
-Tunisia
-9 luglio
 
 18
 
 Entrata in vigore
+
+1998
+2001
+2001
+2001
+
+1° marzo
+4 dicembre
+4 dicembre
+4 dicembre
+
+1999
+2001
+2001
+2001
+
+2001
+2002
+2002
+2001
+
+4 dicembre
+3 aprile
+3 aprile
+4 dicembre
+
+2001
+2002
+2002
+2001
 
 2001
 2001
@@ -1509,76 +1503,53 @@ Entrata in vigore
 2001
 1999
 1998
+2012 A
 1999
 1998
-2003
-2002
-1998
-1998
-1998
-1999 A
-2000
-1998
-2003 A
-2000
-1998
-1999
 
-4 dicembre 2001
+4 dicembre
 1° maggio
-2003
 1° maggio
-2001
-1° dicembre 2000
+1° dicembre
 1° giugno
-1999
 1° ottobre
-1999
-1° febbraio 2002
+1° febbraio
 1° luglio
-1999
 1° marzo
-1999
 1° marzo
-1999
 1° marzo
-1999
-1° settembre 2003
-1° dicembre 2000
+1° settembre
+1° dicembre
 1° marzo
-1999
 1° marzo
-2004
 1° ottobre
-2001
 1° agosto
-1999
 1° aprile
-1999
+1° ottobre
 1° luglio
-1999
 1° marzo
-1999
-1° aprile
-2004
-1° novembre 2002
-1° maggio
-1999
-1° marzo
-1999
-1° giugno
-1999
-1° aprile
-2000
-1° maggio
+
 2001
-1° maggio
+2003
+2001
+2000
 1999
-1° novembre 2003
-1° settembre 2000
-1° marzo
 1999
-1° gennaio 2000
+2002
+1999
+1999
+1999
+1999
+2003
+2000
+1999
+2004
+2001
+1999
+1999
+2012
+1999
+1999
 
 Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
 delle mine antiuomo e loro distruzione. Conv.
@@ -1590,8 +1561,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sudan
+Sudan del Sud
+Suriname
+Svezia*
+Svizzera*
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Timor-Leste
+Togo
+Trinidad e Tobago
+Tunisia
 Turchia
 Turkmenistan
+Tuvalu
 Ucraina
 Uganda
 Ungheria*
@@ -1602,8 +1587,22 @@ Yemen
 Zambia
 Zimbabwe
 
+13 ottobre
+11 novembre
+23 maggio
+30 novembre
+24 marzo
+22 dicembre
+12 ottobre
+13 novembre
+27 novembre
+7 maggio
+9 marzo
+27 aprile
+9 luglio
 25 settembre
 19 gennaio
+13 settembre
 27 dicembre
 25 febbraio
 6 aprile
@@ -1622,8 +1621,22 @@ a
 
 Entrata in vigore
 
+2003
+2011 S
+2002
+1998
+1998
+1998
+1999 A
+2000
+1998
+2003 A
+2000
+1998
+1999
 2003 A
 1998
+2011 A
 2005
 1999
 1998
@@ -1634,36 +1647,58 @@ Entrata in vigore
 2001
 1998
 
-1° marzo
-1° marzo
-1° giugno
-1° agosto
-1° marzo
-1° dicembre
-1° marzo
-1° ottobre
-1° marzo
-1° agosto
-1° marzo
-
+1° aprile
 2004
+9 luglio
+2011
+1° novembre 2002
+1° maggio
 1999
-2006
+1° marzo
 1999
+1° giugno
 1999
+1° aprile
+2000
+1° maggio
 2001
+1° maggio
+1999
+1° novembre 2003
+1° settembre 2000
+1° marzo
+1999
+1° gennaio 2000
+1° marzo
+2004
+1° marzo
+1999
+1° marzo
+2012
+1° giugno
 2006
+1° agosto
 1999
+1° marzo
 1999
+1° dicembre 2001
+1° marzo
+2006
+1° ottobre
+1999
+1° marzo
+1999
+1° agosto
 2001
+1° marzo
 1999
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. s’applica al Regno in Europa.
+Al Regno in Europa.
 
 Dichiarazione della Svizzera5
 Dichiarazione relativa all’articolo 18
