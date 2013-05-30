@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Übereinkommen vom 3. September 1976 über die Internationale Organisation für mobile Satellitenkommunikation (mit Anhang und Betriebsvereinbarung samt Anhang)"
 lang: "de"
-version: "2007-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20070726/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20070726-de-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20130531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 19883
 Schweizerische Beitrittsurkunde hinterlegt am 17. Mai 1989
 In Kraft getreten für die Schweiz am 17. Mai 1989
 
-(Stand am 26. Juli 2007)
+(Stand am 31. Mai 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht des in der Entschliessung 1721 (XVI) der Generalversammlung der
@@ -93,8 +93,7 @@ In diesem Übereinkommen haben die nachstehenden Ausdrücke folgende Bedeutung:
 
 a)
 
-«Die Organisation» bezeichnet die zwischenstaatliche Organisation, die
-gemäss Artikel 2 gegründet wurde.
+«Die Organisation» bezeichnet die zwischenstaatliche Organisation, die gemäss Artikel 2 gegründet wurde.
 
 b)
 
@@ -110,8 +109,7 @@ Kraft getreten ist.
 d)
 
 «Vereinbarung über öffentliche Dienstleistungen» bezeichnet die von der
-Organisation und dem Unternehmen ausgefertigte Vereinbarung gemäss
-Artikel 4 Absatz 1.
+Organisation und dem Unternehmen ausgefertigte Vereinbarung gemäss Artikel 4 Absatz 1.
 
 e)
 
@@ -151,8 +149,8 @@ die Ausführung der Tätigkeiten ausschliesslich zu friedlichen Zwecken;
 
 d)
 
-die Bestrebungen zur Versorgung aller Gebiete, in denen ein Bedarf an
-mobiler Satellitenkommunikation besteht, unter gebührender Berücksichtigung der ländlichen und entlegenen Gebiete in den Entwicklungsländern;
+die Bestrebungen zur Versorgung aller Gebiete, in denen ein Bedarf an mobiler Satellitenkommunikation besteht, unter gebührender Berücksichtigung
+der ländlichen und entlegenen Gebiete in den Entwicklungsländern;
 
 e)
 
@@ -221,9 +219,7 @@ Die Versammlung hat die Aufgabe:
 
 a)
 
-die Zwecke, die allgemeine Zielsetzung und die langfristigen Ziele der
-Organisation sowie die Tätigkeiten des Unternehmens, die sich auf die in
-Artikel 3 festgelegten grundlegenden Prinzipien beziehen, zu erörtern und zu
+die Zwecke, die allgemeine Zielsetzung und die langfristigen Ziele der Organisation sowie die Tätigkeiten des Unternehmens, die sich auf die in Artikel 3 festgelegten grundlegenden Prinzipien beziehen, zu erörtern und zu
 überprüfen und dabei sämtliche vom Unternehmen diesbezüglich gemachten
 Empfehlungen zu berücksichtigen;
 
@@ -463,8 +459,7 @@ Geschehen zu London am 3. September 1976 in englischer, französischer, russisch
 und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in
 einer Urschrift, die beim Depositar hinterlegt wird; dieser übermittelt der Regierung
 jedes zur Internationalen Konferenz über die Errichtung eines Internationalen Seefunksatellitensystems eingeladenen Staates und der Regierung jedes anderen Staates,
-der dieses Übereinkommen unterzeichnet oder ihm beitritt, eine beglaubigte
-Abschrift.
+der dieses Übereinkommen unterzeichnet oder ihm beitritt, eine beglaubigte Abschrift.
 
 (Es folgen die Unterschriften)
 
@@ -496,8 +491,7 @@ Klagebegehren;
 
 b)
 
-die Gründe, aus denen der Streitgegenstand in die Zuständigkeit eines
-Gerichts fällt und aus denen dem Klagebegehren stattgegeben werden kann,
+die Gründe, aus denen der Streitgegenstand in die Zuständigkeit eines Gerichts fällt und aus denen dem Klagebegehren stattgegeben werden kann,
 wenn das Gericht zugunsten des Klägers erkennt;
 
 c)
@@ -512,8 +506,7 @@ dies eine Voraussetzung für ein Schiedsverfahren ist;
 
 e)
 
-den Namen der Person, die der Kläger zum Mitglied des Schiedsgerichts
-bestimmt hat.
+den Namen der Person, die der Kläger zum Mitglied des Schiedsgerichts bestimmt hat.
 
 Das Sekretariat übermittelt jeder Vertragspartei umgehend eine Abschrift des
 Schriftstücks.
@@ -523,8 +516,7 @@ Frist können die Beklagten gemeinsam oder einzeln jeder Streitpartei und dem
 Sekretariat ein Schriftstück übermitteln, in dem sie einzeln oder gemeinsam ihre
 Antworten auf das in Artikel 2 bezeichnete Schriftstück sowie etwaige Widerklagen
 aufführen, die sich aus dem Streitgegenstand ergeben.
-2) Innerhalb von dreissig Tagen nach Benennung der beiden Mitglieder des
-Gerichts haben sich diese auf einen dritten Schiedsrichter zu einigen. Er darf nicht
+2) Innerhalb von dreissig Tagen nach Benennung der beiden Mitglieder des Gerichts haben sich diese auf einen dritten Schiedsrichter zu einigen. Er darf nicht
 dieselbe Staatsangehörigkeit besitzen wie eine Streitpartei oder seinen Aufenthalt in
 ihrem Hoheitsgebiet haben oder in ihrem Dienst stehen.
 
@@ -545,8 +537,7 @@ eine Streitpartei besitzt, der ranghöchste Richter, der nicht dieselbe Staatsan
 Art. 4
 1) Wird aus einem Grund, der nach Ansicht des Präsidenten oder der verbleibenden
 Mitglieder des Gerichts unabhängig vom Willen der Streitparteien oder mit einer
-ordnungsgemässen Führung des Schiedsverfahrens vereinbar ist, ein Sitz des
-Gerichts frei, so wird er gemäss der folgenden Bestimmungen besetzt:
+ordnungsgemässen Führung des Schiedsverfahrens vereinbar ist, ein Sitz des Gerichts frei, so wird er gemäss der folgenden Bestimmungen besetzt:
 a)
 
 wird der Sitz infolge des Rücktritts eines von einer Streitpartei ernannten
@@ -570,8 +561,8 @@ Recht auf Anwesenheit und Einsicht in die vorgelegten Unterlagen. Ist die Organi
 und Einsicht in die vorgelegten Unterlagen.
 3) Eine Streitigkeit über die Zuständigkeit des Gerichts wird von diesem vorab
 entschieden.
-4) Das Verfahren ist schriftlich; jede Partei hat das Recht, zur Stützung ihres tatsächlichen und rechtlichen Vorbringens schriftliche Beweismittel vorzulegen.
-Jedoch können, wenn das Gericht dies für zweckmässig hält, mündliche Ausführungen und Zeugenaussagen gemacht werden.
+4) Das Verfahren ist schriftlich; jede Partei hat das Recht, zur Stützung ihres tatsächlichen und rechtlichen Vorbringens schriftliche Beweismittel vorzulegen. Jedoch können, wenn das Gericht dies für zweckmässig hält, mündliche Ausführungen
+und Zeugenaussagen gemacht werden.
 
 10
 
@@ -786,8 +777,7 @@ ab dem Tag des Inkrafttretens dieser Vereinbarung für einen neuen Unterzeichner
 
 c)
 
-ab dem Tag, an dem der Austritt oder die Beendigung der Mitgliedschaft
-eines Unterzeichners wirksam wird.
+ab dem Tag, an dem der Austritt oder die Beendigung der Mitgliedschaft eines Unterzeichners wirksam wird.
 
 6) Der Investitionsanteil eines Unterzeichners, der nach der ersten Festlegung der
 Investitionsanteile auf Grund der Benutzung Unterzeichner wird, wird vom Rat
@@ -837,8 +827,7 @@ a)
 
 von den anfänglichen Erwerbskosten aller Vermögenswerte, wie sie zum
 Zeitpunkt des Ausgleichs in den Büchern der Organisation eingetragen sind,
-einschliesslich aller kapitalisierten Erträge oder Ausgaben, wird der
-Gesamtbetrag abgezogen, der sich ergibt aus:
+einschliesslich aller kapitalisierten Erträge oder Ausgaben, wird der Gesamtbetrag abgezogen, der sich ergibt aus:
 i) den zum Zeitpunkt des Ausgleichs in den Büchern der Organisation
 eingetragenen aufgelaufenen Tilgungsbeträgen;
 ii) den Darlehen und sonstigen zum Zeitpunkt des Ausgleichs bestehenden
@@ -903,8 +892,7 @@ Fernmeldeverkehr
 d)
 
 zur Zahlung der einem Unterzeichner, der aus der Organisation ausgetreten
-oder dessen Mitgliedschaft beendet ist, nach Artikel XIII gegebenenfalls
-zustehenden Beträge;
+oder dessen Mitgliedschaft beendet ist, nach Artikel XIII gegebenenfalls zustehenden Beträge;
 
 e)
 
@@ -915,8 +903,7 @@ für die Nutzung des Kapitals, und zwar kumulativ entsprechend ihrem jeweiligen 
 Unterzeichner bezieht der Rat einen Zuschlag für das Risiko ein, das mit der Investition von Kapital in die Inmarsat verbunden ist, und setzt den Entschädigungssatz
 unter Berücksichtigung dieses Zuschlags so fest, dass er möglichst nahe an den
 Geldpreis auf dem Weltmarkt herankommt.
-3) Reichen die von der Organisation erzielten Einnahmen nicht aus, um die
-Betriebs-, Unterhalts- und Verwaltungskosten der Organisation zu decken, kann der
+3) Reichen die von der Organisation erzielten Einnahmen nicht aus, um die Betriebs-, Unterhalts- und Verwaltungskosten der Organisation zu decken, kann der
 Rat beschliessen, den Fehlbetrag durch Verwendung des Betriebsmittelfonds der
 Organisation, durch Massnahmen für Kontenüberziehungen, durch Kreditaufnahme
 oder durch Ersuchen an die Unterzeichner um Zahlung von Kapitalbeiträgen entsprechend ihrem jeweiligen gegenwärtigen Investitionsanteil oder durch eine beliebige Kombination dieser Massnahmen auszugleichen.
@@ -1347,15 +1334,14 @@ Anhangs erhöht.
 
 Internationale Organisation für mobile Satellitenkommunikation
 
-Geltungsbereich am 26. Juli 200711
+Geltungsbereich am 31. Mai 201311
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Ägypten
 Algerien
@@ -1394,7 +1380,6 @@ Kanada
 Katar
 Kenia
 Kolumbien
-Komoren
 
 29. November
 15. Juli
@@ -1433,7 +1418,6 @@ Komoren
 28. September
 21. Juli
 28. Oktober
-22. November
 
 11
 
@@ -1476,7 +1460,6 @@ Inkrafttreten
 1987 B
 1998 B
 1987 B
-2000 B
 
 16. Juli
 16. Juli
@@ -1515,7 +1498,6 @@ Inkrafttreten
 28. September
 21. Juli
 28. Oktober
-22. November
 
 1979
 1979
@@ -1554,88 +1536,113 @@ Inkrafttreten
 1987
 1998
 1987
-2000
 
+AS 1989 1926, 1990 1940, 2003 372, 2007 4463 und 2013 1597.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (www.eda.admin.ch/vertraege).
 
 27
 
 0.784.607
 
-Fernmeldeverkehr
-
 Vertragsstaaten
+
+Fernmeldeverkehr
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Komoren
+22. November
 Korea (Süd-)
-Kroatien
-Kuba*
-Kuwait
-Lettland
-Libanon
-Liberia
-Libyen
-Malaysia
-Malta
-Marokko
-Marshallinseln
-Mauritius
-Mexiko
-Monaco
-Mosambik
-Neuseeland
-Niederlande* a
-Aruba
-Niederländische Antillen
-Nigeria
-Norwegen
-Oman
-Pakistan
-Panama
-Peru
-Philippinen
-Polen
-Portugal
-Rumänien
-Russland
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Serbien
-Singapur
-Slowakei
-Spanien
-Sri Lanka
-Südafrika
-Tansania
-
 16. September
+Kroatien
 24. November
+Kuba*
 25. Juli
+Kuwait
 25. Februar
+Lettland
 22. März
+Libanon
 29. Dezember
+Liberia
 14. November
+Libyen
 29. Januar
+Malaysia
 12. Juni
+Malta
 11. Januar
+Marokko
 4. August
+Marshallinseln
 12. Mai
+Mauritius
 7. Dezember
+Mexiko
 10. Januar
+Monaco
 1. Oktober
+Mosambik
 18. April
+Neuseeland
 17. August
+Niederlande* a
 15. Juni
+Aruba
+24. Dezember
+Curaçao
+15. Juni
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+15. Juni
+Sint Maarten
+15. Juni
+Nigeria
+23. Februar
+Norwegen
+10. Oktober
+Oman
+30. Dezember
+Pakistan
+6. Februar
+Panama
+26. Oktober
+Peru
+30. Oktober
+Philippinen
+30. März
+Polen
+3. Juli
+Portugal
+13. Juli
+Rumänien
+27. September
+Russland
+13. März
+Saudi-Arabien
+5. Oktober
+Schweden
+19. Juni
+Schweiz
+17. Mai
+Senegal
+16. Juni
+Serbien
+19. Februar
+Singapur
+29. Juni
+Slowakei
+20. Juli
+28
 
+Inkrafttreten
+
+2000 B
 1985 B
 1992 B
 1989 B
@@ -1654,59 +1661,10 @@ Tansania
 1990 B
 1977 U
 1979
-
-15. Juni
-23. Februar
-10. Oktober
-30. Dezember
-6. Februar
-26. Oktober
-30. Oktober
-30. März
-3. Juli
-13. Juli
-27. September
-13. März
-5. Oktober
-19. Juni
-17. Mai
-16. Juni
-19. Februar
-29. Juni
-20. Juli
-5. September
-15. Dezember
-3. März
-21. Dezember
-
+1985
 1979
-1988 B
-1978
-1980 B
-1985 B
-1987 B
-1987 B
-1981 B
-1979
-1979 U
-1990 B
-1979
-1983 B
-1979 U
-1989 B
-1994 B
-2002 N
-1979 U
-1993 B
-1978
-1981 B
-1994 B
-1998 B
 
-28
-
-Inkrafttreten
-
+22. November
 16. September
 24. November
 25. Juli
@@ -1727,29 +1685,8 @@ Inkrafttreten
 16. Juli
 1. Januar
 16. Juli
-23. Februar
-16. Juli
-30. Dezember
-6. Februar
-26. Oktober
-30. Oktober
-30. März
-16. Juli
-16. Juli
-27. September
-16. Juli
-5. Oktober
-16. Juli
-17. Mai
-16. Juni
-27. April
-16. Juli
-20. Juli
-16. Juli
-15. Dezember
-3. März
-21. Dezember
 
+2000
 1985
 1992
 1989
@@ -1770,6 +1707,51 @@ Inkrafttreten
 1979
 1986
 1979
+
+1979
+1979
+1988 B
+1978
+1980 B
+1985 B
+1987 B
+1987 B
+1981 B
+1979
+1979 U
+1990 B
+1979
+1983 B
+1979 U
+1989 B
+1994 B
+2002 N
+1979 U
+1993 B
+
+16. Juli
+16. Juli
+23. Februar
+16. Juli
+30. Dezember
+6. Februar
+26. Oktober
+30. Oktober
+30. März
+16. Juli
+16. Juli
+27. September
+16. Juli
+5. Oktober
+16. Juli
+17. Mai
+16. Juni
+27. April
+16. Juli
+20. Juli
+
+1979
+1979
 1988
 1979
 1980
@@ -1788,10 +1770,6 @@ Inkrafttreten
 1992
 1979
 1993
-1979
-1981
-1994
-1998
 
 0.784.607
 
@@ -1803,9 +1781,12 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Spanien
+Sri Lanka
+Südafrika
+Tansania
 Thailand
 Tonga
 Tschechische Republik
@@ -1821,6 +1802,10 @@ Bermudas
 Vietnam
 Zypern
 
+5. September
+15. Dezember
+3. März
+21. Dezember
 14. Dezember
 18. September
 31. Dezember
@@ -1842,6 +1827,10 @@ a
 
 Inkrafttreten
 
+1978
+1981 B
+1994 B
+1998 B
 1994 B
 2003 B
 1992 N
@@ -1857,6 +1846,10 @@ Inkrafttreten
 1998 B
 1992 B
 
+16. Juli
+15. Dezember
+3. März
+21. Dezember
 14. Dezember
 18. September
 1. Januar
@@ -1872,6 +1865,10 @@ Inkrafttreten
 15. April
 8. Juni
 
+1979
+1981
+1994
+1998
 1994
 2003
 1993
@@ -1889,7 +1886,7 @@ Inkrafttreten
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
+jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
 Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 
