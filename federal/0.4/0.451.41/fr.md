@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convention du 23 novembre 1972 pour la protection du patrimoine mondial culturel et naturel"
 lang: "fr"
-version: "2010-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20100426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20100426-fr-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20130531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,36 +21,36 @@ Approuvée par l’Assemblée fédérale le 19 juin 19751
 Instrument de ratification déposé par la Suisse le 17 septembre 1975
 Entrée en vigueur pour la Suisse le 17 décembre 1975
 
-(Etat le 26
-
-avril 2010)
+(Etat le 31 mai 2013)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la
 science et la culture, réunie à Paris du 17 octobre au 21 novembre 1972, en sa
 dix-septième session,
-Constatant que le patrimoine culturel et le patrimoine naturel sont de plus en plus
+constatant que le patrimoine culturel et le patrimoine naturel sont de plus en plus
 menacés de destruction non seulement par les causes traditionnelles de dégradation
 mais encore par l’évolution de la vie sociale et économique qui les aggrave par des
 phénomènes d’altération ou de destruction encore plus redoutables,
-Considérant que la dégradation ou la disparition d’un bien du patrimoine culturel et
+considérant que la dégradation ou la disparition d’un bien du patrimoine culturel et
 naturel constitue un appauvrissement néfaste du patrimoine de tous les peuples du
 monde,
-Considérant que la protection de ce patrimoine à l’échelon national reste souvent
+considérant que la protection de ce patrimoine à l’échelon national reste souvent
 incomplète en raison de l’ampleur des moyens qu’elle nécessite et de l’insuffisance
 des ressources économiques, scientifiques et techniques du pays sur le territoire
 duquel se trouve le bien à sauvegarder,
-Rappelant que l’Actif constitutif de l’Organisation prévoit qu’elle aidera au maintien, à l’avancement et à la diffusion du savoir en veillant à la conservation et protection du patrimoine universel et en recommandant aux peuples intéressés des
-conventions internationales à cet effet,
-Considérant que les conventions, recommandations et résolutions internationales
+rappelant que l’Actif constitutif de l’Organisation prévoit qu’elle aidera au maintien,
+à l’avancement et à la diffusion du savoir en veillant à la conservation et protection
+du patrimoine universel et en recommandant aux peuples intéressés des conventions
+internationales à cet effet,
+considérant que les conventions, recommandations et résolutions internationales
 existantes en faveur des biens culturels et naturels démontrent l’importance que présente, pour tous les peuples du monde, la sauvegarde de ces biens uniques et irremplaçables à quelque peuple qu’ils appartiennent,
-Considérant que certains biens du patrimoine culturel et naturel présentent un intérêt
+considérant que certains biens du patrimoine culturel et naturel présentent un intérêt
 exceptionnel qui nécessite leur préservation en tant qu’éléments du patrimoine mondial de l’humanité tout entière,
-Considérant que devant l’ampleur et la gravité des dangers nouveaux qui les menacent il incombe à la collectivité internationale tout entière de participer à la protection du patrimoine culturel et naturel de valeur universelle exceptionnelle, par
+considérant que devant l’ampleur et la gravité des dangers nouveaux qui les menacent il incombe à la collectivité internationale tout entière de participer à la protection du patrimoine culturel et naturel de valeur universelle exceptionnelle, par
 l’octroi d’une assistance collective qui sans se substituer à l’action de l’Etat intéressé
 la complétera efficacement,
 RO 1975 2223; FF 1974 II 553
 1
-Art. 1 al. 1 de l’AF du 19 juin 1975 (RS 451.41)
+Art. 1 al. 1 de l’AF du 19 juin 1975 (RO 1975 2221)
 
 1
 
@@ -58,12 +58,12 @@ Art. 1 al. 1 de l’AF du 19 juin 1975 (RS 451.41)
 
 Protection de la nature et du paysage
 
-Considérant qu’il est indispensable d’adopter à cet effet de nouvelles dispositions
+considérant qu’il est indispensable d’adopter à cet effet de nouvelles dispositions
 conventionnelles établissant un système efficace de protection collective du patrimoine culturel et naturel de valeur universelle exceptionnelle organisé d’une façon
 permanente et selon des méthodes scientifiques et modernes,
-Après avoir décidé lors de sa seizième session que cette question ferait l’objet d’une
+après avoir décidé lors de sa seizième session que cette question ferait l’objet d’une
 Convention internationale,
-Adopte ce seizième jour de novembre 1972 la présente Convention.
+adopte ce seizième jour de novembre 1972 la présente Convention.
 
 I. Définitions du patrimoine culturel et naturel
 Art. 1
@@ -184,7 +184,7 @@ l’entrée en vigueur de la présente Convention pour au moins 40 Etats.
 2. L’élection des membres du Comité doit assurer une représentation équitable des
 différentes régions et cultures du monde.
 3. Assistent aux séances du Comité avec voix consultative un représentant du Centre international d’études pour la conservation et la restauration des biens culturels
-(Centre de Rome),’ un représentant du Conseil international des monuments et des
+(Centre de Rome), un représentant du Conseil international des monuments et des
 sites (ICOMOS), et un représentant de l’Union internationale pour la conservation
 de la nature et de ses ressources (UICN), auxquels peuvent s’ajouter, à la demande
 des Etats parties réunis en assemblée générale au cours des sessions ordinaires de la
@@ -584,7 +584,7 @@ RS 0.120
 
 Protection du patrimoine mondial culturel et naturel
 
-Champ d’application le 26 avril 20103
+Champ d’application le 31 mai 20133
 Etats parties
 
 Ratification
@@ -593,10 +593,10 @@ Déclaration de
 succession (S)
 
 Afghanistan
-Afrique du Suda
+Afrique du Sud a
 Albanie
 Algérie
-Allemagnea
+Allemagne a
 Andorre
 Angola
 Antigua-et-Barbuda
@@ -618,17 +618,16 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésila
+Brunéi
 Bulgariea
 Burkina Faso
 Burundi
 Cambodge
 Cameroun
 Canada
-Cap-Verta
+Cap-Vert a
 Chili
 Chine
-Hong Kongb
-Macaoc
 
 20 mars
 10 juillet
@@ -656,6 +655,7 @@ Macaoc
 12 juillet
 23 novembre
 1er septembre
+12 août
 7 mars
 2 avril
 19 mai
@@ -665,8 +665,6 @@ Macaoc
 28 avril
 20 février
 12 décembre
-9 juin
-11 octobre
 
 3
 
@@ -698,6 +696,7 @@ Entrée en vigueur
 1993 S
 1998
 1977
+2011
 1974
 1987
 1982
@@ -707,8 +706,6 @@ Entrée en vigueur
 1988
 1980
 1985
-1997
-1999
 
 20 juin
 10 octobre
@@ -736,6 +733,7 @@ Entrée en vigueur
 6 mars
 23 février
 1er décembre
+12 novembre
 17 décembre
 2 juillet
 19 août
@@ -745,8 +743,6 @@ Entrée en vigueur
 28 juillet
 20 mai
 12 mars
-1er juillet
-20 décembre
 
 1979
 1997
@@ -774,6 +770,7 @@ Entrée en vigueur
 1992
 1999
 1977
+2011
 1975
 1987
 1982
@@ -783,11 +780,12 @@ Entrée en vigueur
 1988
 1980
 1986
-1997
-1999
 
+RO 1975 2223, 1978 305, 1980 672, 1981 552, 1982 252 1312, 1983 141, 1984 230,
+1985 743, 1986 514, 1987 840, 1989 183, 1990 1300, 2004 3899, 2006 3269, 2010 2187,
+RO 2013 1593.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 15
 
@@ -802,6 +800,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Hong Kong b
+Macaoc
 Chypre
 Colombie
 Comores
@@ -813,7 +813,7 @@ Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
-Danemarka
+Danemark a
 Djibouti
 Dominique
 Egypte
@@ -823,11 +823,11 @@ Equateur
 Erythrée
 Espagne
 Estonie
-Etats-Unisa
+Etats-Unis a
 Ethiopie
 Fidji
 Finlande
-Francea
+France a
 Gabon
 Gambie
 Géorgie
@@ -844,9 +844,9 @@ Honduras
 Hongrie
 Iles Cook
 Iles Marshall
-Inde
-Indonésie
 
+9 juin
+11 octobre
 13 août
 24 mai
 27 septembre
@@ -889,13 +889,13 @@ Indonésie
 15 juillet
 16 janvier
 24 avril
-14 novembre
-6 juillet
 
 16
 
 Entrée en vigueur
 
+1997
+1999
 1975
 1983
 2000
@@ -938,9 +938,9 @@ Entrée en vigueur
 1985
 2009
 2002
-1977
-1989
 
+1er juillet
+20 décembre
 17 décembre
 24 août
 27 décembre
@@ -983,9 +983,9 @@ Entrée en vigueur
 15 octobre
 16 avril
 24 juillet
-14 février
-6 octobre
 
+1997
+1999
 1975
 1983
 2000
@@ -1028,8 +1028,6 @@ Entrée en vigueur
 1985
 2009
 2002
-1978
-1989
 
 0.451.41
 
@@ -1042,11 +1040,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Inde
+Indonésie
 Iran
 Iraq
 Irlande
 Islande
-Israël
+Israël*
 Italie
 Jamaïque
 Japon
@@ -1076,7 +1076,7 @@ Maurice
 Mauritanie
 Mexique
 Micronésie
-Moldovaa
+Moldova a
 Monaco
 Mongolie
 Monténégro
@@ -1084,9 +1084,9 @@ Mozambique
 Myanmar
 Namibie
 Népal
-Nicaragua
-Niger
 
+14 novembre
+6 juillet
 26 février
 5 mars
 16 septembre
@@ -1129,11 +1129,11 @@ Niger
 29 avril
 6 avril
 20 juin
-17 décembre
-23 décembre
 
 Entrée en vigueur
 
+1977
+1989
 1975
 1974
 1991
@@ -1176,9 +1176,9 @@ Entrée en vigueur
 1994
 2000
 1978
-1979
-1974
 
+14 février
+6 octobre
 17 décembre
 17 décembre
 16 décembre
@@ -1221,9 +1221,9 @@ Entrée en vigueur
 29 juillet
 6 juillet
 20 septembre
-17 mars
-17 décembre
 
+1978
+1989
 1975
 1975
 1991
@@ -1266,8 +1266,6 @@ Entrée en vigueur
 1994
 2000
 1978
-1980
-1975
 17
 
 0.451.41
@@ -1281,21 +1279,27 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nicaragua
+Niger
 Nigéria
 Nioué
-Norvègea
+Norvège a
 Nouvelle-Zélande
-Omana
+Oman a
 Ouganda
 Ouzbékistan
 Pakistan
 Palaos
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -1319,12 +1323,9 @@ Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
 Iles Turques et Caïques
 Iles Vierges britanniques
-Jersey
-Montserrat
-Sainte-Hélène et dépendances
-(Ascension et Tristan da
-Cunha)
 
+17 décembre
+23 décembre
 23 octobre
 23 janvier
 12 mai
@@ -1334,10 +1335,16 @@ Cunha)
 13 janvier
 23 juillet
 11 juin
+8 décembre
 3 mars
 28 juillet
 27 avril
+26 août
+22 mars
+26 août
 
+1979
+1974
 1974
 2001
 1977
@@ -1347,10 +1354,16 @@ Cunha)
 1993 S
 1976
 2002
+2011
 1978
 1997
 1988
+1992
+1993
+1992
 
+17 mars
+17 décembre
 17 décembre
 23 avril
 12 août
@@ -1360,10 +1373,16 @@ Cunha)
 21 décembre
 23 octobre
 11 septembre
+8 mars
 3 juin
 28 octobre
 27 juillet
+26 novembre
+16 décembre
+26 novembre
 
+1980
+1975
 1975
 2001
 1977
@@ -1373,12 +1392,16 @@ Cunha)
 1991
 1976
 2002
+2012
 1978
 1997
 1988
+1992
+1992
+1992
 
 26 août
-22 mars
+26 août
 24 février
 19 septembre
 29 juin
@@ -1397,7 +1420,7 @@ Cunha)
 29 mai
 
 1992
-1993
+1992
 1982
 1985
 1976
@@ -1416,7 +1439,7 @@ Cunha)
 1984
 
 26 novembre
-16 décembre
+26 novembre
 24 mai
 19 décembre
 29 septembre
@@ -1464,33 +1487,17 @@ Cunha)
 29 mai
 29 mai
 29 mai
-29 février
-29 mai
 
 1984
 1984
-1984
-1996
 1984
 
 29 août
 29 août
 29 août
-29 mai
-29 août
 
 1984
 1984
-1984
-1996
-1984
-
-29 mai
-
-1984
-
-29 août
-
 1984
 
 18
@@ -1508,12 +1515,19 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Jersey
+Montserrat
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)
 Russie
 Rwanda
 Saint-Kitts-et-Nevis
 Sainte-Lucie
 Saint-Marin
-Saint-Siègea
+Saint-Siège a
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Samoa
@@ -1522,6 +1536,7 @@ Sénégal
 Serbie
 Seychelles
 Sierra Leone
+Singapour
 Slovaquie
 Slovénie
 Soudan
@@ -1547,6 +1562,19 @@ Vanuatu
 Venezuela
 Vietnam
 
+29 février
+29 mai
+
+1996
+1984
+
+29 mai
+29 août
+
+1996
+1984
+
+29 mai
 12 octobre
 28 décembre
 10 juillet
@@ -1561,6 +1589,7 @@ Vietnam
 11 septembre
 9 avril
 7 janvier
+19 juin
 31 mars
 5 novembre
 6 juin
@@ -1586,8 +1615,7 @@ Vietnam
 30 octobre
 19 octobre
 
-Entrée en vigueur
-
+1984
 1988
 2000
 1986
@@ -1602,6 +1630,7 @@ Entrée en vigueur
 2001 S
 1980
 2005
+2012 A
 1993 S
 1992 S
 1974
@@ -1627,6 +1656,7 @@ Entrée en vigueur
 1990
 1987
 
+29 août
 12 janvier
 28 mars
 10 octobre
@@ -1641,6 +1671,7 @@ Entrée en vigueur
 27 avril
 9 juillet
 7 avril
+19 septembre
 1er janvier
 25 juin
 17 décembre
@@ -1666,6 +1697,7 @@ Entrée en vigueur
 30 janvier
 19 janvier
 
+1984
 1989
 2001
 1986
@@ -1680,6 +1712,7 @@ Entrée en vigueur
 1992
 1980
 2005
+2012
 1993
 1991
 1975
@@ -1704,7 +1737,6 @@ Entrée en vigueur
 2002
 1991
 1988
-
 19
 
 0.451.41
@@ -1726,6 +1758,8 @@ Zimbabwe
 4 juin
 16 août
 
+*
+
 a
 b
 
@@ -1744,6 +1778,13 @@ Entrée en vigueur
 4 septembre 1984
 16 novembre 1982
 
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
+Unies pour l’éducation, la science et la culture (UNESCO):
+www.unesco.org > Ressources > Conventions et recommandations ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 Cet Etat partie ne se considère pas lié par les dispositions de l’art. 16 par. 1
 de la Convention.
 Du 29 août 1984 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
