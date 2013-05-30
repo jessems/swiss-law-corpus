@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convenzione internazionale del 23 giugno 1969 sulla stazzatura delle navi del 1969 (con App. e All.)"
 lang: "it"
-version: "2010-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20100225/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20100225-it-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20130531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 30 novembre 19762
 Ratificata con strumenti depositati dalla Svizzera il 21 giugno 1977
 Entrata in vigore per la Svizzera il 18 luglio 1982
 
-(Stato 25 febbraio 2010)
+(Stato 31 maggio 2013)
 
 I Governi contraenti,
 Desiderosi di fissare principi e norme uniformi per la determinazione della stazza
@@ -1534,7 +1534,7 @@ OBSERVATIONS:
 
 Navigazione
 
-Campo di applicazione il 25 febbraio 20107
+Campo di applicazione il 31 maggio 20137
 Stati partecipanti
 
 Ratifica
@@ -1579,6 +1579,7 @@ Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 
 3 aprile
 2003 A
@@ -1642,6 +1643,8 @@ Costa Rica
 1980
 27 maggio
 2009 A
+5 ottobre
+1987 A
 
 3 luglio
 18 luglio
@@ -1678,13 +1681,11 @@ Costa Rica
 18 gennaio
 18 luglio
 27 agosto
+5 gennaio
 
 7
 
 26
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 1982
@@ -1721,6 +1722,12 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1990
 1982
 2009
+1988
+
+RU 1982 1326, 1983 234, 1984 269, 1985 245, 1986 833,1987 1122, 1989 403, 1990
+1699, 2005 1299, 2008 671, 2010 847 e 2013 2103.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.747.305.412
 
@@ -1735,7 +1742,6 @@ successione (S)
 
 Entrata in vigore
 
-Côte d'Ivoire
 Croazia
 Cuba*
 Danimarca*
@@ -1774,9 +1780,11 @@ Irlanda
 Islanda
 Isole Cook
 Isole Marshall
+Israele**
+Italia
+Kazakstan
+Kenya
 
-5 ottobre
-1987 A
 27 luglio
 1992 S
 9 novembre 1982 A
@@ -1840,8 +1848,13 @@ Isole Marshall
 21 dicembre 2001 A
 25 aprile
 1989 A
+13 febbraio
+1975
+10 settembre 1974
+7 marzo
+1994 A
+15 dicembre 1992 A
 
-5 gennaio
 8 ottobre
 9 febbraio
 22 settembre
@@ -1880,8 +1893,11 @@ Isole Marshall
 18 luglio
 21 marzo
 25 luglio
+18 luglio
+18 luglio
+7 giugno
+15 marzo
 
-1988
 1991
 1983
 1982
@@ -1920,6 +1936,10 @@ Isole Marshall
 1982
 2002
 1989
+1982
+1982
+1994
+1993
 
 27
 
@@ -1934,10 +1954,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Israele**
-Italia
-Kazakstan
-Kenya
 Kiribati
 Kuwait
 Lettonia
@@ -1962,22 +1978,25 @@ Myanmar
 Namibia
 Nicaragua
 Nigeria
+Niue
 Norvegia
 Nuova Zelanda*
 Oman
 Paesi Bassi
-Antille olandesi
 Arubac
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
+Palau
 Panama
 Papua Nuova Guinea
 Perù
 Polonia
+Portogallo
+Qatar
 
-13 febbraio
-10 settembre
-7 marzo
-15 dicembre
 5 febbraio
 2 marzo
 11 maggio
@@ -2002,26 +2021,14 @@ Polonia
 27 novembre
 2 febbraio
 13 novembre
+18 maggio
 26 agosto
 6 gennaio
 24 settembre
 16 giugno
 16 giugno
-24 dicembre
-17 ottobre
-9 marzo
-25 ottobre
-16 luglio
-27 luglio
+16 giugno
 
-28
-
-Entrata in vigore
-
-1975
-1974
-1994 A
-1992 A
 2007 A
 1983
 1998 A
@@ -2046,22 +2053,14 @@ Entrata in vigore
 2000 A
 1994 A
 1984 A
+2012 A
 1971
 1978 A
 1990 A
 1981
 1981
-1985
-1994
-1978 A
-1993 A
-1982 A
-1976
+1981
 
-18 luglio
-18 luglio
-7 giugno
-15 marzo
 5 maggio
 2 giugno
 11 agosto
@@ -2086,22 +2085,14 @@ Entrata in vigore
 27 febbraio
 2 maggio
 13 febbraio
+18 agosto
 18 luglio
 18 luglio
 24 dicembre
 18 luglio
 18 luglio
-1° gennaio
-17 gennaio
-18 luglio
-25 gennaio
-16 ottobre
 18 luglio
 
-1982
-1982
-1994
-1993
 2007
 1983
 1998
@@ -2126,17 +2117,61 @@ Entrata in vigore
 2001
 1994
 1985
+2012
 1982
 1982
 1990
 1982
 1982
-1986
+1982
+
+16 giugno
+16 giugno
+17 ottobre
+29 settembre
+9 marzo
+25 ottobre
+16 luglio
+27 luglio
+1° giugno
+3 febbraio
+
+1981
+1981
+1994
+2011 A
+1978 A
+1993 A
+1982 A
+1976
+1987
+1986 A
+
+18 luglio
+18 luglio
+17 gennaio
+29 dicembre
+18 luglio
+25 gennaio
+16 ottobre
+18 luglio
+1° settembre
+3 maggio
+
+1982
+1982
 1995
+2011
 1982
 1994
 1982
 1982
+1987
+1986
+
+28
+
+Entrata in vigore
 
 0.747.305.412
 
@@ -2149,16 +2184,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Portogallo
-Qatar
 Regno Unito*
 Bermuda
 Gibilterra
 Guernesey
-Jersey
 Isola di Man
 Isole Caimane
 Isole Falkland
+Jersey
+Vergini Britanniche, Isole
 Romania*
 Russia*
 Saint Kitts e Nevis
@@ -2188,17 +2222,20 @@ Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Ungheria*
 
-1° giugno
-3 febbraio
 8 gennaio
 11 novembre
 7 dicembre
 30 dicembre
-24 ottobre
 11 ottobre
 9 maggio
 16 giugno
+24 ottobre
+15 settembre
 21 maggio
 20 novembre
 11 giugno
@@ -2228,19 +2265,22 @@ Turchia
 15 febbraio
 13 gennaio
 16 maggio
+4 febbraio
+22 agosto
+25 ottobre
+23 maggio
 
 Entrata in vigore
 
-1987
-1986 A
 1971
 1982
 1988
 1988
-2005
 1984
 1988
 1995
+2005
+2009
 1976 A
 1969
 2004 A
@@ -2270,17 +2310,20 @@ Entrata in vigore
 1979 A
 1999 A
 1980 A
+2009 A
+1985 A
+1993 A
+1975 A
 
-1° settembre
-3 maggio
 18 luglio
 6 dicembre
 1° dicembre
 1° gennaio
-24 ottobre
 19 ottobre
 23 giugno
 16 giugno
+24 ottobre
+15 settembre
 18 luglio
 18 luglio
 11 settembre
@@ -2310,17 +2353,20 @@ Entrata in vigore
 18 luglio
 13 aprile
 18 luglio
+4 maggio
+22 novembre
+25 gennaio
+18 luglio
 
-1987
-1986
 1982
 1982
 1988
 1989
-2005
 1984
 1988
 1995
+2005
+2009
 1982
 1982
 2004
@@ -2350,6 +2396,10 @@ Entrata in vigore
 1982
 1999
 1982
+2009
+1985
+1994
+1982
 
 29
 
@@ -2364,20 +2414,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Turkmenistan
-Tuvalu
-Ucraina
-Ungheria*
 Uruguay
 Vanuatu
 Venezuela
 Vietnam
 Yemen
 
-4 febbraio
-22 agosto
-25 ottobre
-23 maggio
 3 febbraio
 13 gennaio
 6 luglio
@@ -2388,30 +2430,18 @@ Yemen
 
 Entrata in vigore
 
-2009 A
-1985 A
-1993 A
-1975 A
 1989 A
 1989 A
 1983
 1990 A
 1979 A
 
-4 maggio
-22 novembre
-25 gennaio
-18 luglio
 3 maggio
 13 aprile
 6 ottobre
 18 marzo
 18 luglio
 
-2009
-1985
-1994
-1982
 1989
 1989
 1983
@@ -2424,9 +2454,8 @@ Riserve e dichiarazioni.
 
 Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
 essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione
-marittima (IMO): http://www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+marittima (IMO): www.imo.org/Conventions oppure ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a
 Dal 18 lug. 1982 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
@@ -2436,8 +2465,5 @@ Kong dal 1° lug. 1997.
 b
 Dal 19 nov. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic.
 1999.
-c
-Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
-sulle relazioni di diritto costituzionale interne al Regno.
 
 30
