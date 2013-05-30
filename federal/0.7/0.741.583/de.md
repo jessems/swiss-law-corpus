@@ -4,8 +4,8 @@ sr: "0.741.583"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/1113_1145_1520"
 title: "Abkommen vom 30. März 1931 über die Besteuerung der ausländischen Kraftfahrzeuge (mit Zusatzprotokoll und Anlage)"
 lang: "de"
-version: "2007-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/1113_1145_1520/20070426/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-1113_1145_1520-20070426-de-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/1113_1145_1520/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-1113_1145_1520-20130531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. September 19342
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Oktober 1934
 In Kraft getreten für die Schweiz am 19. April 1935
 
-(Stand am 26. April 2007)
+(Stand am 31. Mai 2013)
 
 Die vertragschliessenden Teile
 haben in dem Bestreben, den intemationalen Kraftfahrzeugverkehr zu erleichtern
@@ -234,9 +234,7 @@ I. Zu Artikel 2
 Die Schweiz kann, obwohl sie den anderen vertragschliessenden Teilen das Recht
 zuerkennt, ihr gegenüber das System dieses Abkommens anzuwenden, doch das zur
 Zeit auf ihrem Gebiete in Kraft befindliche System der Steuerbefreiung für neunzig
-aufeinanderfolgende, von jedem Eintritte an neu zu berechnende Tage, weiter
-anwenden. Wird die Befreiungsfrist überschritten, so soll die Steuer nach der
-schweizerischen Gesetzgebung erhoben werden können.
+aufeinanderfolgende, von jedem Eintritte an neu zu berechnende Tage, weiter anwenden. Wird die Befreiungsfrist überschritten, so soll die Steuer nach der schweizerischen Gesetzgebung erhoben werden können.
 Sollte die Schweiz sich entschliessen, das System dieses Abkommens einzuführen,
 so wäre sie selbstverständlich gehalten, die Steuer nach den Bestimmungen dieses
 Abkommens zu erheben.
@@ -255,10 +253,9 @@ Muster des internationalen Steuerausweises
 Dieser Ausweis ist in der oder den amtlichen Sprachen des Landes abgefasst, das ihn
 ausstellt. Der Umschlag soll hellblau sein und die in alle Sprachen der vertragschliessenden Teile übersetzten Worte tragen: «Internationaler Steuerausweis».
 Die handschriftlichen Eintragungen im Ausweis sollen in lateinischen Druck- oder
-Schriftzeichen erfolgen, können daneben aber auch in anderen Schriftzeichen
-geschehen.
+Schriftzeichen erfolgen, können daneben aber auch in anderen Schriftzeichen geschehen.
 Dieser Ausweis enthält 48 numerierte Seiten.
-Das Format soll dem beiligenden Muster entsprechen (ungefähr 135 × 218 mm).
+Das Format soll dem beiligenden Muster entsprechen (ungefähr 135  218 mm).
 
 7
 
@@ -291,8 +288,7 @@ Nr. ____
 Internationales Abkommen von Genf vom 30. März 1931
 _____
 Dieser Ausweis wird ausgestellt zwecks Befreiung von Verkehrs- oder Besitzsteuern
-oder -abgaben, die den Kraftfahrzeugen in jedem der Länder, auf die sich das
-genannte Abkommen bezieht, für einen oder mehrere Aufenthalte von zusammen
+oder -abgaben, die den Kraftfahrzeugen in jedem der Länder, auf die sich das genannte Abkommen bezieht, für einen oder mehrere Aufenthalte von zusammen
 neunzig Tagen gewährt wird. Er ist nur während eines Jahres, vom Ausstellungstage
 an gerechnet, gültig.
 Dieser Steuerausweis ist ausgestellt worden für __________________________
@@ -538,13 +534,12 @@ Fortsetzung siehe Seite . . .
 
 Besteuerung der ausländischen Kraftfahrzeuge
 
-Geltungsbereich am 26. April 200712
+Geltungsbereich am 31. Mai 201312
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -557,7 +552,10 @@ Italien
 Lettland
 Niederlande
 Aruba
-Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Portugal*
 Russland
 Schweden
@@ -583,19 +581,6 @@ Türkei
 24. Dezember 1985
 16. Januar
 1934
-23. Januar
-1932
-23. Juli
-1935 B
-9. November 1933
-19. Oktober
-1934
-9. Mai
-1933 B
-1. Dezember 1998 N
-3. Juni
-1933
-25. September 1936
 
 20. November 1939
 9. Mai
@@ -615,6 +600,29 @@ Türkei
 1986
 16. Juli
 1934
+
+16. Januar
+1934
+16. Januar
+1934
+23. Januar
+1932
+23. Juli
+1935 B
+9. November 1933
+19. Oktober
+1934
+9. Mai
+1933 B
+1. Dezember 1998 N
+3. Juni
+1933
+25. September 1936
+
+16. Juli
+1934
+16. Juli
+1934
 9. Mai
 1933
 23. Januar
@@ -630,17 +638,14 @@ Türkei
 25. März
 1937
 
-*
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 12
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+BS 13 580; AS 2007 3759 und 2013 1595. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 15
 
