@@ -4,14 +4,13 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convenzione del 23 novembre 1972 per la protezione del patrimonio mondiale culturale e naturale"
 lang: "it"
-version: "2010-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20100426/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20100426-it-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20130531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.451.41
+Traduzione1
 
 Convenzione
 per la protezione
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 19 giugno 19752
 Istrumento di ratificazione depositato il 17 settembre 1975
 Entrata in vigore per la Svizzera il 17 dicembre 1975
 
-(Stato 26 aprile 2010)
+(Stato 31 maggio 2013)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura, riunita a Parigi dal 17 ottobre al 21 novembre 1972 in diciassettesima sessione,
@@ -45,8 +44,7 @@ eccezionale che esige la loro preservazione come elementi del patrimonio mondial
 dell’umanità,
 Considerato che dinanzi all’ampiezza e alla gravità dei nuovi pericoli spetta alla
 collettività internazionale di partecipare alla protezione del patrimonio culturale e
-naturale di valore universale eccezionale mediante un’assistenza collettiva che, senza
-sostituirsi all’azione dello Stato interessato, la completerà efficacemente,
+
 RU 1975 2223; FF 1974 II 541
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
@@ -60,6 +58,8 @@ Art. 1 cpv. 1 del DF del 19 giu. 1975 (RU 1975 2221).
 
 Protezione della natura e del paesaggio
 
+naturale di valore universale eccezionale mediante un’assistenza collettiva che, senza
+sostituirsi all’azione dello Stato interessato, la completerà efficacemente,
 Considerato che è indispensabile adottare a tal fine nuove disposizioni convenzionali
 per attuare un efficace sistema di protezione collettiva del patrimonio culturale di
 valore universale eccezionale, organizzato permanentemente e secondo metodi
@@ -109,7 +109,6 @@ eccezionale dall’aspetto scientifico, conservativo o estetico naturale.
 Art. 3
 Spetta a ciascuno Stato partecipe della presente Convenzione di identificare e delimitare i differenti beni situati sul suo territorio e menzionati negli articoli 1 e 2 qui
 sopra.
-
 2
 
 Protezione del patrimonio mondiale culturale e naturale
@@ -644,13 +643,15 @@ RS 0.120
 
 Protezione del patrimonio mondiale culturale e naturale
 
-Campo d’applicazione il 26 aprile 20104
+Campo d’applicazione il 31 maggio 20134
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Afghanistan
 Albania
@@ -676,6 +677,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasilea
+Brunei
 Bulgariaa
 Burkina Faso
 Burundi
@@ -686,89 +688,67 @@ Capo Verdea
 Ceca, Repubblica
 Ciad
 Cile
-Cina*
-Hong Kongb
-Macaoc
 
 20 marzo
-10 luglio
-24 giugno
-3 gennaio
-7 novembre
-1° novembre
-7 agosto
-23 agosto
-5 settembre
-22 agosto
-18 dicembre
-16 dicembre
-28 maggio
-3 agosto
-9 aprile
-12 ottobre
-24 luglio
-6 novembre
-14 giugno
-17 ottobre
-4 ottobre
-12 luglio
-23 novembre
-1° settembre
-7 marzo
-2 aprile
-19 maggio
-28 novembre
-7 dicembre
-23 luglio
-28 aprile
-26 marzo
-23 giugno
-20 febbraio
-12 dicembre
-9 giugno
-11 ottobre
-
-4
-
-Entrata in vigore
-
 1979
+10 luglio
 1989
+24 giugno
 1974
+3 gennaio
 1997
-1991
-1983
+7 novembre 1991
+1° novembre 1983
+7 agosto
 1978
+23 agosto
 1978
-1993 S
+5 settembre 1993 S
+22 agosto
 1974
-1992
-1993
+18 dicembre 1992
+16 dicembre 1993
+28 maggio
 1991
+3 agosto
 1983
+9 aprile
 2002
+12 ottobre
 1988
+24 luglio
 1996
-1990
+6 novembre 1990
+14 giugno
 1982
+17 ottobre
 2001
+4 ottobre
 1976
+12 luglio
 1993 S
-1998
-1977
+23 novembre 1998
+1° settembre 1977
+12 agosto
+2011
+7 marzo
 1974
+2 aprile
 1987
+19 maggio
 1982
-1991
-1982
+28 novembre 1991
+7 dicembre 1982
+23 luglio
 1976
+28 aprile
 1988
+26 marzo
 1993 S
+23 giugno
 1999
+20 febbraio
 1980
-1985
-1997
-1999
 
 20 giugno
 10 ottobre
@@ -794,6 +774,7 @@ Entrata in vigore
 6 marzo
 23 febbraio
 1° dicembre
+12 novembre
 17 dicembre
 2 luglio
 19 agosto
@@ -804,9 +785,8 @@ Entrata in vigore
 1° gennaio
 23 settembre
 20 maggio
-12 marzo
-1° luglio
-20 dicembre
+
+4
 
 1979
 1989
@@ -832,6 +812,7 @@ Entrata in vigore
 1992
 1999
 1977
+2011
 1975
 1987
 1982
@@ -842,12 +823,12 @@ Entrata in vigore
 1993
 1999
 1980
-1986
-1997
-1999
 
+RU 1975 2223, 1978 305, 1980 672, 1981 552, 1982 252 1312, 1983 141, 1984 230, 1985
+743, 1986 514, 1987 840, 1989 183, 1990 1300, 2004 3899, 2006 3269, 2010 2187 e 2013
+1593.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 15
 
@@ -862,6 +843,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina*
+Hong Kongb
+Macaoc
 Cipro
 Colombia
 Comore
@@ -903,9 +887,10 @@ Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
-Haiti
-Honduras
 
+12 dicembre
+9 giugno
+11 ottobre
 13 agosto
 24 maggio
 27 settembre
@@ -947,13 +932,14 @@ Honduras
 10 marzo
 28 gennaio
 20 giugno
-18 gennaio
-8 giugno
 
 16
 
 Entrata in vigore
 
+1985
+1997
+1999
 1975
 1983
 2000
@@ -995,9 +981,10 @@ Entrata in vigore
 2010
 2006 A
 1977
-1980
-1979
 
+12 marzo
+1° luglio
+20 dicembre
 17 dicembre
 24 agosto
 27 dicembre
@@ -1039,9 +1026,10 @@ Entrata in vigore
 10 giugno
 28 aprile
 20 settembre
-18 aprile
-8 settembre
 
+1986
+1997
+1999
 1975
 1983
 2000
@@ -1083,8 +1071,6 @@ Entrata in vigore
 2010
 2006
 1977
-1980
-1979
 
 0.451.41
 
@@ -1097,6 +1083,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Haiti
+Honduras
 India
 Indonesia
 Iran
@@ -1105,7 +1093,7 @@ Irlanda
 Islanda
 Isole Cook
 Isole Marshall
-Israele
+Israele*
 Italia
 Kazakstan
 Kenya
@@ -1138,7 +1126,10 @@ Mongolia
 Montenegro
 Mozambico
 Myanmar
+Namibia
 
+18 gennaio
+8 giugno
 14 novembre
 6 luglio
 26 febbraio
@@ -1180,9 +1171,12 @@ Myanmar
 26 aprile
 27 novembre
 29 aprile
+6 aprile
 
 Entrata in vigore
 
+1980
+1979
 1977
 1989
 1975
@@ -1224,7 +1218,10 @@ Entrata in vigore
 2007 S
 1982
 1994
+2000
 
+18 aprile
+8 settembre
 14 febbraio
 6 ottobre
 17 dicembre
@@ -1266,7 +1263,10 @@ Entrata in vigore
 3 giugno
 27 febbraio
 29 luglio
+6 luglio
 
+1980
+1979
 1978
 1989
 1975
@@ -1308,7 +1308,7 @@ Entrata in vigore
 2006
 1983
 1994
-
+2000
 17
 
 0.451.41
@@ -1322,8 +1322,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Namibia
-6 aprile
 Nepal
 20 giugno
 Nicaragua
@@ -1342,14 +1340,20 @@ Omana
 6 ottobre
 Paesi Bassi
 26 agosto
-Antille olandesi
-26 agosto
 Aruba
 22 marzo
+Curaçao
+26 agosto
+Parte caraibica
+(Bonaire, Sant’Eustachio e Saba) 26 agosto
+Sint Maarten
+26 agosto
 Pakistan
 23 luglio
 Palau
 11 giugno
+Palestina
+8 dicembre
 Panama
 3 marzo
 Papua Nuova Guinea
@@ -1391,24 +1395,18 @@ Jersey
 Montserrat
 29 maggio
 Sant’Elena e dipendenze
-(Ascension e Tristan da Cunha)29 maggio
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
+(Ascension e Tristan da Cunha) 29 maggio
+gruppo Pitcairn (Ducie,
+Oeno, Henderson e Pitcairn)
 29 maggio
 Rep. Centrafricana
 22 dicembre
 Romania
 16 maggio
-Ruanda
-28 dicembre
-Russia
-12 ottobre
-
 18
 
 Entrata in vigore
 
-2000
 1978
 1979
 1974
@@ -1418,10 +1416,38 @@ Entrata in vigore
 1984
 1981
 1992
-1992
 1993
+1992
+
+20 settembre
+17 marzo
+17 dicembre
+17 dicembre
+23 aprile
+12 agosto
+22 febbraio
+6 gennaio
+26 novembre
+16 dicembre
+26 novembre
+
+1978
+1980
+1975
+1975
+2001
+1977
+1985
+1982
+1992
+1992
+1992
+
+1992
+1992
 1976
 2002
+2011
 1978
 1997
 1988
@@ -1437,20 +1463,11 @@ Entrata in vigore
 1984
 1984
 
-6 luglio
-20 settembre
-17 marzo
-17 dicembre
-17 dicembre
-23 aprile
-12 agosto
-22 febbraio
-6 gennaio
 26 novembre
 26 novembre
-16 dicembre
 23 ottobre
 11 settembre
+8 marzo
 3 giugno
 28 ottobre
 27 luglio
@@ -1466,20 +1483,11 @@ Entrata in vigore
 29 agosto
 29 agosto
 
-2000
-1978
-1980
-1975
-1975
-2001
-1977
-1985
-1982
-1992
 1992
 1992
 1976
 2002
+2012
 1978
 1997
 1988
@@ -1522,20 +1530,14 @@ Entrata in vigore
 1984
 1980
 1990
-2000
-1988
 
 29 agosto
 22 marzo
 16 agosto
-28 marzo
-12 gennaio
 
 1984
 1981
 1990
-2001
-1989
 
 0.451.41
 
@@ -1548,6 +1550,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ruanda
+Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
@@ -1560,6 +1564,7 @@ Seicelle
 Senegal
 Serbia
 Sierra Leone
+Singapore
 Siria
 Slovacchia
 Slovenia
@@ -1589,8 +1594,9 @@ Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
-Yemen
 
+28 dicembre
+12 ottobre
 10 luglio
 14 ottobre
 3 febbraio
@@ -1603,6 +1609,7 @@ Yemen
 13 febbraio
 11 settembre
 7 gennaio
+19 giugno
 14 agosto
 31 marzo
 5 novembre
@@ -1632,10 +1639,11 @@ Yemen
 13 giugno
 30 ottobre
 19 ottobre
-7 ottobre
 
 Entrata in vigore
 
+2000
+1988
 1986
 1991
 2003
@@ -1648,6 +1656,7 @@ Entrata in vigore
 1976
 2001 S
 2005
+2012 A
 1975
 1993 S
 1992 S
@@ -1677,8 +1686,9 @@ Entrata in vigore
 2002
 1990
 1987
-1980
 
+28 marzo
+12 gennaio
 10 ottobre
 14 gennaio
 3 maggio
@@ -1691,6 +1701,7 @@ Entrata in vigore
 13 maggio
 27 aprile
 7 aprile
+19 settembre
 17 dicembre
 1° gennaio
 25 giugno
@@ -1720,8 +1731,9 @@ Entrata in vigore
 13 settembre
 30 gennaio
 19 gennaio
-7 gennaio
 
+2001
+1989
 1986
 1992
 2003
@@ -1734,6 +1746,7 @@ Entrata in vigore
 1976
 1992
 2005
+2012
 1975
 1993
 1991
@@ -1763,8 +1776,6 @@ Entrata in vigore
 2002
 1991
 1988
-1981
-
 19
 
 0.451.41
@@ -1778,11 +1789,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Yemen
 Zambia
 Zimbabwe
 
+7 ottobre
 4 giugno
 16 agosto
+
+*
 
 a
 b
@@ -1793,15 +1808,23 @@ c
 
 Entrata in vigore
 
+1980
 1984
 1982
 
+7 gennaio
 4 settembre
 16 novembre
 
+1981
 1984
 1982
 
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la
+scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «conventions et recommandations») od ottenere alla Direzione del diritto internazionale pubblico (DDIP),
+Sezione trattati internazionali, 3003 Berna.
 Questo Stato partecipante non si considera vincolato dalle disposizioni dell’art. 16 par. 1
 della Conv.
 Dal 29 ago. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
