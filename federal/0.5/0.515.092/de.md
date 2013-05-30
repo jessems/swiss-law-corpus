@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Übereinkommen vom 18. September 1997 über das Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von Anti-Personenminen und über deren Vernichtung"
 lang: "de"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20100826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20100826-de-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20130531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 4. März 19982
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 1. März 1999
 
-(Stand am 26. August 2010)
+(Stand am 31. Mai 2013)
 
 Präambel
 Die Vertragsstaaten,
@@ -719,7 +719,7 @@ Geschehen in Oslo am 18. September 1997.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Geltungsbereich am 26. August 20104
+Geltungsbereich am 31. Mai 20134
 Vertragsstaaten
 
 Ratifikation
@@ -906,7 +906,7 @@ Eritrea
 
 16
 
-AS 2003 3147, 2005 4785, 2007 3755 und 2010 3985.
+AS 2003 3147, 2005 4785, 2007 3755, 2010 3985 und 2013 2091.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
@@ -925,6 +925,7 @@ Inkrafttreten
 
 Estland
 Fidschi
+Finnland
 Frankreich
 Gabun
 Gambia
@@ -965,12 +966,13 @@ Lettland
 Liberia
 Liechtenstein
 Litauen*
-Luxemburg
 
 12. Mai
 2004 B
 10. Juni
 1998
+9. Januar
+2012 B
 23. Juli
 1998
 8. September 2000
@@ -1036,12 +1038,12 @@ Luxemburg
 1999
 12. Mai
 2003
-14. Juni
-1999
 
 1. November 2004
 1. März
 1999
+1. Juli
+2012
 1. März
 1999
 1. März
@@ -1114,7 +1116,6 @@ Luxemburg
 1. April
 2000
 1. November 2003
-1. Dezember 1999
 17
 
 0.515.092
@@ -1129,6 +1130,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Luxemburg
 Madagaskar
 Malawi
 Malaysia
@@ -1159,6 +1161,7 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
+Polen*
 Portugal
 Ruanda
 Rumänien
@@ -1170,9 +1173,9 @@ São Tomé und Príncipe
 Schweden*
 Schweiz*
 Senegal
-Serbien*
-Seychellen
 
+14. Juni
+1999
 16. September 1999
 13. August
 1998
@@ -1222,6 +1225,7 @@ Seychellen
 1998
 15. Februar
 2000
+27. Dezember 2012
 19. Februar
 1999
 8. Juni
@@ -1241,10 +1245,8 @@ Seychellen
 24. März
 1998
 24. September 1998
-18. September 2003 B
-2. Juni
-2000
 
+1. Dezember 1999
 1. März
 2000
 1. März
@@ -1302,6 +1304,8 @@ Seychellen
 1999
 1. August
 2000
+1. Juni
+2013
 1. August
 1999
 1. Dezember 2000
@@ -1322,9 +1326,6 @@ Seychellen
 1999
 1. März
 1999
-1. März
-2004
-1. Dezember 2000
 
 18
 
@@ -1341,15 +1342,19 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Serbien*
+Seychellen
 Sierra Leone
 Simbabwe
 Slowakei
 Slowenien
+Somalia
 Spanien
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika*
+Südsudan
 Sudan
 Suriname
 Swasiland
@@ -1364,6 +1369,7 @@ Tschechische Republik*
 Tunesien
 Türkei
 Turkmenistan
+Tuvalu
 Uganda
 Ukraine
 Ungarn*
@@ -1378,13 +1384,10 @@ Britische Jungferninseln
 Britisches Antarktis-Territorium
 Britisches Territorium im
 Indischen Ozean
-Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und
-Südliche Sandwich-Inseln)
-Guernsey
-Insel Man
-Jersey
 
+18. September 2003 B
+2. Juni
+2000
 25. April
 2001
 18. Juni
@@ -1393,6 +1396,8 @@ Jersey
 1999
 27. Oktober
 1998
+16. April
+2012 B
 19. Januar
 1999
 2. Dezember 1998
@@ -1402,6 +1407,7 @@ Jersey
 2001
 26. Juni
 1998
+11. November 2011 N
 13. Oktober
 2003
 23. Mai
@@ -1426,6 +1432,7 @@ Jersey
 25. September 2003 B
 19. Januar
 1998
+13. September 2011 B
 25. Februar
 1999
 27. Dezember 2005
@@ -1444,6 +1451,9 @@ Jersey
 4. Dezember 2001
 4. Dezember 2001
 
+1. März
+2004
+1. Dezember 2000
 1. Oktober
 2001
 1. März
@@ -1452,6 +1462,8 @@ Jersey
 1999
 1. April
 1999
+1. Oktober
+2012
 1. Juli
 1999
 1. Juni
@@ -1462,6 +1474,8 @@ Jersey
 2002
 1. März
 1999
+9. Juli
+2011
 1. April
 2004
 1. November 2002
@@ -1486,6 +1500,8 @@ Jersey
 2004
 1. März
 1999
+1. März
+2012
 1. August
 1999
 1. Juni
@@ -1509,21 +1525,6 @@ Jersey
 
 4. Dezember 2001
 
-4. Dezember 2001
-3. April
-2002
-3. April
-2002
-3. April
-2002
-
-4. Dezember 2001
-3. April
-2002
-3. April
-2002
-3. April
-2002
 19
 
 0.515.092
@@ -1532,12 +1533,12 @@ Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und
+Südliche Sandwich-Inseln)
+Guernsey
+Insel Man
+Jersey
 Kaimaninseln
 Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
@@ -1548,10 +1549,33 @@ Cunha)
 Turks- und Caicosinseln
 Zentralafrikanische Republik
 Zypern
+*
 
+a
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+4. Dezember 2001
+3. April
+2002
+3. April
+2002
+3. April
+2002
 4. Dezember 2001
 4. Dezember 2001
 
+4. Dezember 2001
+3. April
+2002
+3. April
+2002
+3. April
+2002
 4. Dezember 2001
 4. Dezember 2001
 
@@ -1572,14 +1596,10 @@ Zypern
 1. Juli
 2003
 
-*
-
-a
-
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
 der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
 
 Erklärung der Schweiz5
