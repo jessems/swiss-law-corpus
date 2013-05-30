@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Übereinkommen vom 28. Januar 1981 zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten"
 lang: "de"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20120125-de-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20130531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Juni 19972
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Oktober 1997
 Für die Schweiz in Kraft getreten am 1. Februar 1998
 
-(Stand am 25. Januar 2012)
+(Stand am 31. Mai 2013)
 
 Präambel
 Die Mitgliederstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -587,18 +587,15 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Datenschutz
 
-Geltungsbereich am 25. Januar 20123
+Geltungsbereich am 31. Mai 20133
 Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
 
 Albanien*
 Andorra*
+Armenien*
 Aserbaidschan*
 Belgien*
-Bosnien und Herzegowina
+Bosnien und Herzegowina*
 Bulgarien
 Dänemark* a
 Deutschland*
@@ -621,24 +618,32 @@ Moldau*
 Monaco*
 Montenegro*
 Niederlande* b
+Aruba
+Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
+Sint Maarten
 Norwegen*
 Österreich*
 Polen
 Portugal*
 Rumänien*
-Schweden*
-Schweiz*
-Serbien*
-Slowakei*
-Slowenien*
-Spanien*
+3
+
+12
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 14. Februar
 2005
 6. Mai
 2008
+9. Mai
+2012
 3. Mai
 2010
 28. Mai
@@ -684,10 +689,15 @@ Spanien*
 2006 N
 24. August
 1993
+24. August
+1993
+24. August
+1993
 
 1. Juni
 2005
 1. September 2008
+1. September 2012
 1. September 2010
 1. September 1993
 1. Juli
@@ -732,9 +742,13 @@ Spanien*
 6. Juni
 2006
 1. Dezember 1993
+1. Dezember 1993
+1. Dezember 1993
 
-10. Oktober
-2010
+24. August
+1993
+24. August
+1993
 20. Februar
 1984
 30. März
@@ -744,18 +758,9 @@ Spanien*
 2. September 1993
 27. Februar
 2002
-29. September 1982
-2. Oktober
-1997
-6. September 2005
-13. September 2000
-27. Mai
-1994
-31. Januar
-1984
 
-10. Oktober
-2010
+1. Dezember 1993
+1. Dezember 1993
 1. Oktober
 1985
 1. Juli
@@ -765,50 +770,62 @@ Spanien*
 1994
 1. Juni
 2002
-1. Oktober
-1985
-1. Februar
-1998
-1. Januar
-2006
-1. Januar
-2001
-1. September 1994
-1. Oktober
-1985
 
-3
-
-12
-
-AS 2002 2858, 2004 4133, 2006 2115, 2009 3193 und 2012 617.
+AS 2002 2858, 2004 4133, 2006 2115, 2009 3193, 2012 617 und 2013 2075.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
 
-0.235.1
-
 Vertragsstaaten
 
-Ratifikation
-
-Inkrafttreten
-
+Russland*
+Schweden*
+Schweiz*
+Serbien*
+Slowakei*
+Slowenien*
+Spanien*
 Tschechische Republik*
-Ukraine
+Ukraine*
 Ungarn*
+Uruguay
 Vereinigtes Königreich*
 Guernsey
 Insel Man*
 Jersey
 Zypern*
+*
 
+a
+b
+
+0.235.1
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+15. Mai
+2013
+29. September 1982
+2. Oktober
+1997
+6. September 2005
+13. September 2000
+27. Mai
+1994
+31. Januar
+1984
 9. Juli
 2001
-30. September 2011
+30. September 2010
 8. Oktober
 1997
+10. April
+2013 B
 26. August
 1987
 26. August
@@ -820,11 +837,25 @@ Zypern*
 21. Februar
 2002
 
+1. September 2013
+1. Oktober
+1985
+1. Februar
+1998
+1. Januar
+2006
+1. Januar
+2001
+1. September 1994
+1. Oktober
+1985
 1. November 2001
 1. Januar
 2011
 1. Februar
 1998
+1. August
+2013
 1. Dezember 1987
 1. Dezember 1987
 1. Mai
@@ -833,25 +864,18 @@ Zypern*
 1. Juni
 2002
 
-*
-
-a
-b
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereink. findet keine Anwendung auf die Färöer und Grönland.
 Für das Königreich in Europa.
 
 Erklärungen
 Schweiz4
+A.
 
 4
-5
-
-A.
 
 Die Schweiz gibt gemäss Artikel 3 des Übereinkommens die nachstehende
 Erklärung ab:
@@ -863,22 +887,28 @@ a. Datensammlungen, die von den eidgenössischen Räten und den
 kantonalen Parlamenten im Rahmen ihrer Beratungen angelegt
 und benutzt werden,
 b. Datensammlungen des Internationalen Komitees vom Roten Kreuz,
-c. Sammlungen von Personendaten, die eine natürliche Person ausschliesslich zum persönlichen Gebrauch bearbeitet und deren Daten sie nicht an Aussenstehende bekannt gibt.
-
-B.
-
-Der «Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte»5 ist die
-für die Hilfeleistung bei der Durchführung des Übereinkommens zuständige
-Behörde.
 
 Art. 2 des BB vom 5. Juni 1997 (AS 2002 2845)
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 13
 
 0.235.1
 
+Datenschutz
+
+c.
+
+B.
+
+5
+
 14
 
-Datenschutz
+Sammlungen von Personendaten, die eine natürliche Person ausschliesslich zum persönlichen Gebrauch bearbeitet und deren Daten sie nicht an Aussenstehende bekannt gibt.
+
+Der «Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte»5 ist die
+für die Hilfeleistung bei der Durchführung des Übereinkommens zuständige
+Behörde.
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.

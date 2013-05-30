@@ -4,12 +4,13 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convention du 28 janvier 1981 pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel"
 lang: "fr"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20120125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20120125-fr-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20130531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.235.1
+
 Texte original
 
 Convention
@@ -21,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 5 juin 19971
 Instrument de ratification déposé par la Suisse le 2 octobre 1997
 Entrée en vigueur pour la Suisse le 1er février 1998
 
-(Etat le 25 janvier 2012)
+(Etat le 31 mai 2013)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -56,7 +57,6 @@ RO 2002 2845
 1
 
 0.235.1
-
 Art. 2
 
 Protection des données
@@ -120,6 +120,7 @@ caractère personnel ne faisant pas l’objet de traitements automatisés.
 l’une des déclarations visées aux al. 2.b ou c ci-dessus peut, dans ladite déclaration,
 indiquer que les extensions ne s’appliqueront qu’à certaines catégories de fichiers à
 caractère personnel dont la liste sera déposée.
+
 2
 
 Protection des personnes à l’égard du traitement automatisé des données
@@ -603,18 +604,17 @@ invité à adhérer à la présente Convention.
 
 Protection des données
 
-Champ d’application le 25 janvier 20122
+Champ d’application le 31 mai 20132
 Etats parties
-
-Ratification
 
 Albanie*
 Allemagne*
 Andorre*
+Arménie*
 Autriche*
 Azerbaïdjan*
 Belgique*
-Bosnie et Herzégovine
+Bosnie et Herzégovine*
 Bulgarie
 Chypre*
 Croatie*
@@ -640,18 +640,25 @@ Monaco*
 Monténégro*
 Norvège*
 Pays-Bas* b
+Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
+Sint Maarten
 Pologne
-Portugal*
-République tchèque*
-Roumanie*
-Royaume-Uni*
-Guernesey
+2
+
+12
+
+Ratification
+Déclaration de
+succession (S)
+
+Entrée en vigueur
 
 14 février
 19 juin
 6 mai
+9 mai
 30 mars
 3 mai
 28 mai
@@ -681,10 +688,12 @@ Guernesey
 6 juin
 20 février
 24 août
+24 août
 
 2005
 1985
 2008
+2012
 1988
 2010
 1993
@@ -714,9 +723,11 @@ Guernesey
 2006 S
 1984
 1993
+1993
 
 1er juin
 1er octobre
+1er septembre
 1er septembre
 1er juillet
 1er septembre
@@ -747,10 +758,12 @@ Guernesey
 6 juin
 1er octobre
 1er décembre
+1er décembre
 
 2005
 1985
 2008
+2012
 1988
 2010
 1993
@@ -780,46 +793,21 @@ Guernesey
 2006
 1985
 1993
-
-10 octobre
-23 mai
-2 septembre
-9 juillet
-27 février
-26 août
-26 août
-
-2010
-2002
 1993
-2001
+
+24 août
+24 août
+23 mai
+
+1993
+1993
 2002
-1987
-1987
 
-10 octobre
-1er septembre
-1er janvier
-1er novembre
-1er juin
-1er décembre
-1er décembre
+1er décembre 1993
+1er décembre 1993
+1er septembre 2002
 
-2010
-2002
-1994
-2001
-2002
-1987
-1987
-
-2
-
-12
-
-Entrée en vigueur
-
-RO 2002 2858, 2004 4133, 2006 2115, 2009 3193, 2012 617.
+RO 2002 2858, 2004 4133, 2006 2115, 2009 3193, 2012 617, 2013 2075.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -828,66 +816,102 @@ Protection des personnes à l’égard du traitement automatisé des données
 
 Etats parties
 
-Ratification
-
+Portugal*
+République tchèque*
+Roumanie*
+Royaume-Uni*
+Guernesey
 Ile de Man*
 Jersey
+Russie*
 Serbie*
 Slovaquie*
 Slovénie*
 Suède*
 Suisse*
-Ukraine
+Ukraine*
+Uruguay
+*
 
+a
+b
+
+Ratification
+Déclaration de
+succession (S)
+
+2 septembre
+9 juillet
+27 février
+26 août
+26 août
 21 janvier
 26 août
+15 mai
 6 septembre
 13 septembre
 27 mai
 29 septembre
 2 octobre
 30 septembre
-
-*
-
-a
-b
+10 avril
 
 0.235.1
 
 Entrée en vigueur
 
 1993
+2001
+2002
 1987
+1987
+1993
+1987
+2013
 2005
 2000
 1994
 1982
 1997
-2011
+2010
+2013 A
 
+1er janvier
+1er novembre
+1er juin
+1er décembre
+1er décembre
 1er mai
 1er décembre
+1er septembre
 1er janvier
 1er janvier
 1er septembre
 1er octobre
 1er février
 1er janvier
+1er août
 
+1994
+2001
+2002
+1987
+1987
 1993
 1987
+2013
 2006
 2001
 1994
 1985
 1998
 2011
+2013
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction du droit
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 La conv. ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
