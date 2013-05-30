@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Internationaler Vertrag vom 3. November 2001 über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft (mit Anlagen)"
 lang: "de"
-version: "2010-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20100119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20100119-de-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20130531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 22. November 2004
 In Kraft getreten für die Schweiz am 20. Februar 2005
 
-(Stand am 19. Januar 2010)
+(Stand am 31. Mai 2013)
 
 Präambel
 Die Vertragsparteien,
@@ -1521,7 +1521,7 @@ Kommission.
 
 Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
 
-Geltungsbereich am 19. Januar 20109
+Geltungsbereich am 31. Mai 20139
 Vertragsstaaten
 
 Ratifikation
@@ -1531,6 +1531,7 @@ Inkrafttreten
 
 Afghanistan
 Ägypten
+Albanien
 Algerien
 Angola
 Armenien
@@ -1564,14 +1565,12 @@ Griechenland*
 Guatemala
 Guinea
 Guinea-Bissau
-Honduras
-Indien
-Indonesien
-Iran
 
 9. November 2006 B
 31. März
 2004
+12. Mai
+2010 B
 13. Dezember 2002 B
 14. März
 2006
@@ -1629,19 +1628,13 @@ Iran
 2002
 1. Februar
 2006 B
-14. Januar
-2004 B
-10. Juni
-2002
-10. März
-2006 B
-28. April
-2006
 
 7. Februar
 2007
 29. Juni
 2004
+10. August
+2010
 29. Juni
 2004
 12. Juni
@@ -1707,19 +1700,12 @@ Iran
 2004
 1. Mai
 2006
-29. Juni
-2004
-29. Juni
-2004
-8. Juni
-2006
-27. Juli
-2006
 
 9
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+AS 2005 1789, 2008 37, 2010 507 und 2013 2199.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 31
 
@@ -1734,6 +1720,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Honduras
+Indien
+Indonesien
+Iran
 Irland*
 Island
 Italien*
@@ -1773,13 +1763,15 @@ Mauritius
 Myanmar*
 Namibia
 Nepal
-Nicaragua
-Niederlande
-Niger
-Norwegen
-Oman
-Österreich*
 
+14. Januar
+2004 B
+10. Juni
+2002
+10. März
+2006 B
+28. April
+2006
 31. März
 2004
 7. August
@@ -1850,16 +1842,15 @@ Oman
 2004
 10. Januar
 2010 B
-22. November 2002 B
-18. November 2005
-27. Oktober
-2004
-3. August
-2004
-14. Juli
-2004 B
-4. November 2005
 
+29. Juni
+2004
+29. Juni
+2004
+8. Juni
+2006
+27. Juli
+2006
 29. Juni
 2004
 5. November 2007
@@ -1931,17 +1922,6 @@ Oman
 2004
 9. April
 2010
-29. Juni
-2004
-16. Februar
-2006
-29. Juni
-2004
-1. November 2004
-12. Oktober
-2004
-2. Februar
-2006
 
 32
 
@@ -1956,6 +1936,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nicaragua
+Niederlande
+Niger
+Norwegen
+Oman
+Österreich*
 Pakistan
 Palau
 Panama
@@ -1975,6 +1961,7 @@ Senegal
 Seychellen
 Sierra Leone
 Simbabwe
+Slowakei
 Slowenien
 Spanien*
 St. Lucia
@@ -1992,9 +1979,16 @@ Uruguay
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich*
-Zentralafrikanische Republik
-Zypern
 
+22. November 2002 B
+18. November 2005
+27. Oktober
+2004
+3. August
+2004
+14. Juli
+2004 B
+4. November 2005
 2. September 2003 B
 5. August
 2008 B
@@ -2028,6 +2022,8 @@ Zypern
 20. November 2002 B
 5. Juli
 2005
+8. Juni
+2010 B
 11. Januar
 2006 B
 31. März
@@ -2062,10 +2058,18 @@ Zypern
 2004 B
 31. März
 2004
-4. August
-2003
-15. September 2003
 
+29. Juni
+2004
+16. Februar
+2006
+29. Juni
+2004
+1. November 2004
+12. Oktober
+2004
+2. Februar
+2006
 29. Juni
 2004
 2. November 2008
@@ -2102,6 +2106,7 @@ Zypern
 2004
 3. Oktober
 2005
+6. September 2010
 11. April
 2006
 29. Juni
@@ -2135,22 +2140,38 @@ Zypern
 2004
 29. Juni
 2004
-29. Juni
-2004
-29. Juni
-2004
-
-*
-
-Erklärungen.
-Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internet-Seite der UNO Organisation für Ernährung und Landwirtschaft http://www.fao.org/Legal/treaties/list1-f.htm eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden.
 
 33
 
 0.910.6
 
+Landwirtschaft
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+4. August
+2003
+15. September 2003
+
+29. Juni
+29. Juni
+
+*
+
 34
 
-Landwirtschaft
+2004
+2004
+
+Erklärungen.
+Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
+Texte können auf der Internetseite der UNO Organisation für Ernährung und Landwirtschaft www.fao.org/legal/treaties/en/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge 3003 Bern bezogen werden.

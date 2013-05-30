@@ -4,12 +4,14 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Trattato internazionale del 3 novembre 2001 sulle risorse fitogenetiche per l'alimentazione e l'agricoltura (con allegati)"
 lang: "it"
-version: "2010-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20100119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20100119-it-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20130531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
+
+0.910.6
 
 Trattato internazionale
 sulle risorse fitogenetiche per l’alimentazione e l’agricoltura
@@ -18,7 +20,7 @@ Approvato dall’Assemblea federale il 18 giugno 20042
 Ratificato con strumenti depositati dalla Svizzera il 22 novembre 2004
 Entrato in vigore per la Svizzera il 20 febbraio 2005
 
-(Stato 19 gennaio 2010)
+(Stato 31 maggio 2013)
 
 Preambolo
 Le Parti contraenti,
@@ -194,8 +196,8 @@ pericolo o potenzialmente utilizzabili;
 
 c)
 
-incoraggiare o sostenere, se del caso, gli sforzi degli agricoltori e delle
-comunità locali per gestire e conservare in azienda le loro risorse fitogenetiche per l’alimentazione e l’agricoltura;
+incoraggiare o sostenere, se del caso, gli sforzi degli agricoltori e delle comunità locali per gestire e conservare in azienda le loro risorse fitogenetiche
+per l’alimentazione e l’agricoltura;
 
 d)
 
@@ -207,8 +209,7 @@ autoctone;
 e)
 
 collaborare alla realizzazione di un sistema efficace e sostenibile di conservazione ex situ, prestando tutta l’attenzione richiesta alla necessità di una
-documentazione, di una caratterizzazione, di una rigenerazione e di una
-valutazione adeguate e promuovere lo sviluppo e il trasferimento di apposite
+documentazione, di una caratterizzazione, di una rigenerazione e di una valutazione adeguate e promuovere lo sviluppo e il trasferimento di apposite
 tecnologie al fine di migliorare l’uso sostenibile delle risorse fitogenetiche per
 l’alimentazione e l’agricoltura;
 
@@ -245,8 +246,7 @@ contro le malattie, le piante avventizie e gli organismi nocivi;
 
 c)
 
-promuovere, se del caso, con la partecipazione degli agricoltori e in particolare nei paesi in via di sviluppo, le attività di selezione che rafforzano la
-capacità di messa a punto di varietà specificamente adatte alle diverse condizioni sociali, economiche ed ecologiche anche nelle zone marginali;
+promuovere, se del caso, con la partecipazione degli agricoltori e in particolare nei paesi in via di sviluppo, le attività di selezione che rafforzano la capacità di messa a punto di varietà specificamente adatte alle diverse condizioni sociali, economiche ed ecologiche anche nelle zone marginali;
 
 d)
 
@@ -256,8 +256,7 @@ materiale genetico messo a disposizione degli agricoltori;
 e)
 
 promuovere, se necessario, una maggiore utilizzazione delle piante coltivate,
-delle varietà e delle specie sottoutilizzate, locali o adatte alle condizioni
-locali;
+delle varietà e delle specie sottoutilizzate, locali o adatte alle condizioni locali;
 
 f)
 
@@ -270,8 +269,7 @@ di promuovere una maggiore produzione alimentare mondiale che sia compatibile co
 g)
 
 riesaminare e, se del caso, adeguare le strategie di selezione e la normativa
-inerente alla commercializzazione delle varietà e alla distribuzione delle
-sementi.
+inerente alla commercializzazione delle varietà e alla distribuzione delle sementi.
 
 Art. 7
 
@@ -297,8 +295,7 @@ transizione in materia di conservazione e uso sostenibile delle risorse fitogene
 b)
 
 rafforzare le attività internazionali volte a promuovere la conservazione, la
-valutazione, la documentazione, il miglioramento genetico, la selezione
-vegetale, la moltiplicazione delle sementi, l’accesso alle risorse fitogenetiche
+valutazione, la documentazione, il miglioramento genetico, la selezione vegetale, la moltiplicazione delle sementi, l’accesso alle risorse fitogenetiche
 per l’alimentazione e l’agricoltura e alle informazioni e tecnologie appropriate, nonché la ripartizione e lo scambio di dette risorse, informazioni e
 tecnologie in conformità alla parte IV;
 
@@ -482,8 +479,8 @@ multilaterale vanno tenute a disposizione del sistema multilaterale in conformit
 h)
 
 Salvo quanto previsto dalle altre disposizioni del presente articolo, le Parti
-contraenti convengono che l’accesso alle risorse fitogenetiche per l’alimentazione e l’agricoltura in situ è concesso in conformità alla legislazione
-nazionale o, in mancanza di tale legislazione, in conformità alle norme stabilite dall’organo direttivo.
+contraenti convengono che l’accesso alle risorse fitogenetiche per l’alimentazione e l’agricoltura in situ è concesso in conformità alla legislazione nazionale o, in mancanza di tale legislazione, in conformità alle norme stabilite
+dall’organo direttivo.
 
 12.4 A tal fine, in conformità agli articoli 12.2 e 12.3, l’accesso facilitato è concesso
 in base a un accordo tipo di trasferimento di materiale (ATM) adottato dall’organo
@@ -532,8 +529,8 @@ tecnologie e i risultati della ricerca tecnica, scientifica e socioeconomica,
 compresa la caratterizzazione, la valutazione e l’utilizzazione, riguardanti le
 risorse fitogenetiche per l’alimentazione e l’agricoltura incluse nel sistema
 multilaterale. A meno che non siano riservate, tali informazioni sono rese
-disponibili in conformità al diritto applicabile e nei limiti delle capacità
-nazionali. Esse sono messe a disposizione di tutte le Parti contraenti del presente Trattato tramite il sistema informativo di cui all’articolo 17.
+disponibili in conformità al diritto applicabile e nei limiti delle capacità nazionali. Esse sono messe a disposizione di tutte le Parti contraenti del presente
+Trattato tramite il sistema informativo di cui all’articolo 17.
 
 b)
 
@@ -566,8 +563,7 @@ Risorse fitogenetiche per l’alimentazione e l’agricoltura
 
 condizioni preferenziali e di favore, se convenute di comune accordo,
 specialmente mediante partenariati di ricerca e sviluppo nell’ambito del
-sistema multilaterale. L’accesso e il trasferimento in questione sono
-assicurati nel rispetto dei diritti di proprietà intellettuale, garantendo una
+sistema multilaterale. L’accesso e il trasferimento in questione sono assicurati nel rispetto dei diritti di proprietà intellettuale, garantendo una
 protezione adeguata ed efficace degli stessi.
 c)
 
@@ -582,23 +578,20 @@ sostenibile delle risorse fitogenetiche per l’alimentazione e l’agricoltura,
 ii) allo sviluppo e al rafforzamento di impianti destinati alla conservazione e
 all’uso sostenibile delle risorse fitogenetiche per l’alimentazione e l’agricoltura, in particolare nei paesi in via di sviluppo e nei paesi in transizione e
 iii) alla ricerca scientifica condotta preferibilmente e, se possibile, nei paesi
-in via di sviluppo e nei paesi in transizione, in collaborazione con le
-istituzioni di tali paesi, nonché allo sviluppo della capacità di condurre
+in via di sviluppo e nei paesi in transizione, in collaborazione con le istituzioni di tali paesi, nonché allo sviluppo della capacità di condurre
 simili ricerche nei settori in cui sono necessarie.
 
 d)
 
 Ripartizione dei vantaggi monetari e di altri vantaggi derivanti dalla commercializzazione
 i) Nell’ambito del sistema multilaterale, le Parti contraenti convengono di
-adottare misure atte ad assicurare la ripartizione dei vantaggi commerciali mediante il coinvolgimento dei settori privato e pubblico nelle
-attività descritte nel presente articolo e tramite partenariati e collaborazioni, soprattutto col settore privato dei paesi in via di sviluppo e dei
+adottare misure atte ad assicurare la ripartizione dei vantaggi commerciali mediante il coinvolgimento dei settori privato e pubblico nelle attività descritte nel presente articolo e tramite partenariati e collaborazioni, soprattutto col settore privato dei paesi in via di sviluppo e dei
 paesi in transizione, per la ricerca e lo sviluppo di tecnologie;
 ii) Le Parti contraenti convengono che l’accordo tipo di trasferimento di
 materiale (ATM) di cui all’articolo 12.4 debba contenere una disposizione in virtù della quale il beneficiario che commercializzi un prodotto
 che sia una risorsa fitogenetica per l’alimentazione e l’agricoltura e che
 vi integri del materiale al quale lo stesso beneficiario abbia avuto accesso
-grazie al sistema multilaterale è tenuto a versare al meccanismo
-finanziario di cui all’articolo 19.3 f) una parte equa dei vantaggi derivanti
+grazie al sistema multilaterale è tenuto a versare al meccanismo finanziario di cui all’articolo 19.3 f) una parte equa dei vantaggi derivanti
 dalla commercializzazione di tale prodotto, a meno che il prodotto stesso
 non sia disponibile senza restrizioni per altri beneficiari a fini di ricerca e
 di selezione, nel qual caso il beneficiario che commercializza il prodotto
@@ -646,8 +639,7 @@ Art. 14
 Piano d’azione mondiale
 
 Riconoscendo che il Piano d’azione mondiale a evoluzione continua per la conservazione e l’uso sostenibile delle risorse fitogenetiche per l’alimentazione e l’agricoltura riveste una notevole importanza per il presente Trattato, le Parti contraenti
-dovrebbero adoperarsi per promuoverne una buona attuazione, in particolare
-mediante iniziative nazionali e, se del caso, tramite la cooperazione internazionale in
+dovrebbero adoperarsi per promuoverne una buona attuazione, in particolare mediante iniziative nazionali e, se del caso, tramite la cooperazione internazionale in
 modo da fornire un quadro coerente soprattutto per il rafforzamento delle capacità, il
 trasferimento delle tecnologie e lo scambio di informazioni in conformità alle disposizioni dell’articolo 13.
 
@@ -690,9 +682,8 @@ senza ATM;
 iii) I vantaggi stabiliti nel predetto ATM che vanno al meccanismo finanziario di cui all’articolo 19.3 f) sono applicati, in particolare, alla conservazione e all’uso sostenibile delle risorse fitogenetiche per l’alimentazione e l’agricoltura in questione, segnatamente nei programmi
 nazionali e regionali dei paesi in via di sviluppo e dei paesi in transizione
 e soprattutto nei centri di diversità e nei paesi meno sviluppati;
-iv) I CIRA adottano ogni misura idonea in loro potere per assicurare il
-costante rispetto delle condizioni stabilite negli accordi di trasferimento
-di materiale e informano diligentemente l’organo direttivo dei casi di non
+iv) I CIRA adottano ogni misura idonea in loro potere per assicurare il costante rispetto delle condizioni stabilite negli accordi di trasferimento di
+materiale e informano diligentemente l’organo direttivo dei casi di non
 applicazione.
 
 c)
@@ -1537,15 +1528,16 @@ In caso di controversia tra più di due Parti contraenti, le parti in causa aven
 interesse designano di comune accordo i propri membri della commissione. Qualora
 due o più parti in causa abbiano interessi divergenti o siano in disaccordo sul fatto che
 abbiano o meno lo stesso interesse, esse nominano i propri membri separatamente.
-Art. 3
-Qualora alcune parti in causa non abbiano nominato i propri membri entro due mesi
-dalla domanda di costituzione della commissione di conciliazione, su richiesta della
+
 27
 
 0.910.6
 
 Agricoltura
 
+Art. 3
+Qualora alcune parti in causa non abbiano nominato i propri membri entro due mesi
+dalla domanda di costituzione della commissione di conciliazione, su richiesta della
 parte in causa che ha presentato detta domanda, il direttore generale della FAO
 procede alle nomine necessarie entro un nuovo termine di due mesi.
 Art. 4
@@ -1567,13 +1559,14 @@ commissione a decidere se è competente o meno.
 
 Risorse fitogenetiche per l’alimentazione e l’agricoltura
 
-Campo di applicazione il 19 gennaio 20109
+Campo d’applicazione il 31 maggio 20139
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Afghanistan
+Albania
 Algeria
 Angola
 Arabia Saudita
@@ -1599,7 +1592,7 @@ Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca*
@@ -1609,12 +1602,9 @@ El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
-Etiopia
-Figi
-Filippine
-Finlandia*
 
 9 novembre
+12 maggio
 13 dicembre
 14 marzo
 17 ottobre
@@ -1650,16 +1640,13 @@ Finlandia*
 16 febbraio
 10 giugno
 31 marzo
-18 giugno
-9 luglio
-28 settembre
-31 marzo
 
 9
 
 Entrata in vigore
 
 2006 A
+2010 A
 2002 A
 2006
 2005 A
@@ -1695,12 +1682,9 @@ Entrata in vigore
 2004 A
 2002
 2004 A
-2003
-2008 A
-2006 A
-2004
 
 7 febbraio
+10 agosto
 29 giugno
 12 giugno
 15 gennaio
@@ -1736,12 +1720,9 @@ Entrata in vigore
 29 giugno
 29 giugno
 29 giugno
-29 giugno
-6 ottobre
-27 dicembre
-29 giugno
 
 2007
+2010
 2004
 2006
 2006
@@ -1777,13 +1758,10 @@ Entrata in vigore
 2004
 2004
 2004
-2004
-2008
-2006
-2004
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2005 1789, 2008 37, 2010 507 e 2013 2199.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 29
 
@@ -1796,6 +1774,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Etiopia
+Figi
+Filippine
+Finlandia*
 Francia
 Gabon
 Germania*
@@ -1813,6 +1795,7 @@ Indonesia
 Iran
 Irlanda*
 Islanda
+Isole Cook
 Italia*
 Kenya
 Kirghizistan
@@ -1834,14 +1817,11 @@ Mali
 Marocco
 Mauritania
 Maurizio
-Myanmar*
-Namibia
-Nepal
-Nicaragua
-Niger
-Norvegia
-Isole Cook
 
+18 giugno
+9 luglio
+28 settembre
+31 marzo
 11 luglio
 13 novembre
 31 marzo
@@ -1859,6 +1839,7 @@ Isole Cook
 28 aprile
 31 marzo
 7 agosto
+2 dicembre
 18 maggio
 27 maggio
 30 agosto
@@ -1880,18 +1861,15 @@ Isole Cook
 14 luglio
 11 febbraio
 27 marzo
-4 dicembre
-7 ottobre
-10 gennaio
-22 novembre
-27 ottobre
-3 agosto
-2 dicembre
 
 30
 
 Entrata in vigore
 
+2003
+2008 A
+2006 A
+2004
 2005
 2006
 2004
@@ -1909,6 +1887,7 @@ Entrata in vigore
 2006
 2004
 2007 A
+2004 A
 2004
 2003 A
 2009 A
@@ -1930,100 +1909,94 @@ Entrata in vigore
 2006
 2003 A
 2003 A
-2002 A
-2004
-2010 A
-2002 A
-2004
-2004
-2004 A
 
+29 giugno
+6 ottobre
+27 dicembre
+29 giugno
 9 ottobre
-2005
 11 febbraio
-2007
 29 giugno
-2004
 29 giugno
-2004
 12 giugno
-2006
 6 agosto
-2006
 29 giugno
-2004
 29 giugno
-2004
 1° maggio
-2006
 29 giugno
-2004
 1° maggio
-2006
 29 giugno
-2004
 29 giugno
-2004
 8 giugno
-2006
 27 luglio
-2006
 29 giugno
-2004
-5 novembre 2007
-29 giugno
-2004
-29 giugno
-2004
-27 novembre 2009
-13 marzo
-2006
-29 giugno
-2004
-12 giugno
-2006
-19 febbraio
-2006
-29 giugno
-2004
-29 giugno
-2004
-23 febbraio
-2006
-11 luglio
-2005
-19 settembre 2005
-29 giugno
-2004
-11 giugno
-2006
-29 giugno
-2004
-29 giugno
-2004
-31 maggio
-2006
-3 agosto
-2006
-12 ottobre
-2006
-29 giugno
-2004
-29 giugno
-2004
-29 giugno
-2004
-29 giugno
-2004
-9 aprile
-2010
-29 giugno
-2004
-29 giugno
-2004
-1° novembre 2004
+5 novembre
 2 marzo
+29 giugno
+29 giugno
+27 novembre
+13 marzo
+29 giugno
+12 giugno
+19 febbraio
+29 giugno
+29 giugno
+23 febbraio
+11 luglio
+19 settembre
+29 giugno
+11 giugno
+29 giugno
+29 giugno
+31 maggio
+3 agosto
+12 ottobre
+29 giugno
+29 giugno
+
+2004
+2008
+2006
+2004
 2005
+2007
+2004
+2004
+2006
+2006
+2004
+2004
+2006
+2004
+2006
+2004
+2004
+2006
+2006
+2004
+2007
+2005
+2004
+2004
+2009
+2006
+2004
+2006
+2006
+2004
+2004
+2006
+2005
+2005
+2004
+2006
+2004
+2004
+2006
+2006
+2006
+2004
+2004
 
 0.910.6
 
@@ -2034,6 +2007,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Myanmar*
+Namibia
+Nepal
+Nicaragua
+Niger
+Norvegia
 Oman
 Paesi Bassi
 Pakistan
@@ -2054,6 +2033,7 @@ Seicelle
 Senegal
 Sierra Leone
 Siria
+Slovacchia
 Slovenia
 Spagna*
 Sudan
@@ -2070,8 +2050,13 @@ Uruguay
 Venezuela
 Yemen
 Zambia
-Zimbabwe
 
+4 dicembre
+7 ottobre
+10 gennaio
+22 novembre
+27 ottobre
+3 agosto
 14 luglio
 18 novembre
 2 settembre
@@ -2092,6 +2077,7 @@ Zimbabwe
 25 ottobre
 20 novembre
 26 agosto
+8 giugno
 11 gennaio
 31 marzo
 10 giugno
@@ -2108,12 +2094,15 @@ Zimbabwe
 17 maggio
 1° marzo
 13 marzo
-5 luglio
-
-*
 
 Entrata in vigore
 
+2002 A
+2004
+2010 A
+2002 A
+2004
+2004
 2004 A
 2005
 2003 A
@@ -2134,6 +2123,7 @@ Entrata in vigore
 2006
 2002 A
 2003
+2010 A
 2006 A
 2004
 2002
@@ -2150,95 +2140,118 @@ Entrata in vigore
 2005
 2006 A
 2006
-2005
 
+29 giugno
+2004
+29 giugno
+2004
+9 aprile
+2010
+29 giugno
+2004
+29 giugno
+2004
+1° novembre 2004
 12 ottobre
+2004
 16 febbraio
+2006
 29 giugno
-2 novembre
+2004
+2 novembre 2008
 11 giugno
+2006
 29 giugno
+2004
 29 giugno
+2004
 8 maggio
+2005
 5 febbraio
-28 settembre
+2007
+28 settembre 2008
 29 giugno
+2004
 29 giugno
+2004
 29 agosto
+2005
 29 giugno
+2004
 7 giugno
+2006
 6 luglio
+2006
 28 agosto
+2006
 23 gennaio
+2006
 29 giugno
+2004
 29 giugno
+2004
+6 settembre 2010
 11 aprile
+2006
 29 giugno
+2004
 29 giugno
+2004
 29 giugno
+2004
 20 febbraio
+2005
 29 giugno
+2004
 25 gennaio
+2005
 29 giugno
-5 settembre
+2004
+5 settembre 2007
 29 giugno
+2004
 29 giugno
+2004
 29 giugno
+2004
 30 maggio
+2006
 15 agosto
+2005
 30 maggio
+2006
 11 giugno
-3 ottobre
-
-2004
 2006
-2004
-2008
-2006
-2004
-2004
-2005
-2007
-2008
-2004
-2004
-2005
-2004
-2006
-2006
-2006
-2006
-2004
-2004
-2006
-2004
-2004
-2004
-2005
-2004
-2005
-2004
-2007
-2004
-2004
-2004
-2006
-2005
-2006
-2006
-2005
-
-Dichiarazioni.
-Le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
-consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’alimentazione e
-l’agricoltura: http://www.fao.org/Legal/treaties/list1-f.htm oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
 
 31
 
 0.910.6
 
+Agricoltura
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Zimbabwe
+
+5 luglio
+
+*
+
 32
 
-Agricoltura
+Entrata in vigore
+
+2005
+
+3 ottobre
+
+2005
+
+Dichiarazioni.
+Le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
+consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’alimentazione e
+l’agricoltura: www.fao.org/Legal/treaties/en oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
