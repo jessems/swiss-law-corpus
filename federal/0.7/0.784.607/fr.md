@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convention du 3 septembre 1976 portant création de l'Organisation internationale de télécommunications mobiles par satellites (avec ac. d'exploitation et annexes)"
 lang: "fr"
-version: "2007-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20070726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20070726-fr-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20130531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 16 décembre 19882
 Instrument d’adhésion déposé par la Suisse le 17 mai 1989
 Entrée en vigueur pour la Suisse le 17 mai 1989
 
-(Etat le 26 juillet 2007)
+(Etat le 31 mai 2013)
 
 Les Etats Parties à la présente Convention,
 considérant le principe énoncé dans la résolution 1721 (XVI) de l’Assemblée générale des Nations Unies, selon lequel les nations du monde doivent pouvoir communiquer dès que possible au moyen de satellites sur une base mondiale et non discriminatoire,
@@ -42,9 +42,9 @@ exigences de radiocommunications du Système mondial de détresse et de sécurit
 mer (SMDSM);
 RO 1989 1926
 1
-La présente convention, ainsi que son annexe et son accord d’exploitation, a été mise à
-jour selon les Amendements de l’Assemblée d’inmarsat du 16 oct. 1985, du 19 janv. 1989
-(RO 2007 3365) et du 24 avril 1998, en vigueur depuis le 31 juillet 2001 (RO 2007 3937).
+La présente Conv., ainsi que son annexe et son accord d’exploitation, a été mise à jour
+selon les Amendements de l’Assemblée d’Inmarsat du 16 oct. 1985, du 19 janv. 1989
+(RO 2007 3365) et du 24 avril 1998, en vigueur depuis le 31 juil. 2001 (RO 2007 3937).
 2
 Art. 1 al. 1 de l’AF du 16 déc. 1988 (RO 1989 1925)
 3
@@ -579,8 +579,8 @@ cette question en priorité.
 preuves écrites à l’appui de son argumentation en fait et en droit. Toutefois, si le
 tribunal le juge opportun, des arguments peuvent être présentés verbalement et des
 témoins entendus.
-5) La procédure commence par la présentation du mémoire de la partie demanderesse, qui contient ses arguments, les faits s’y rapportant avec preuves à l’appui et
-les principes juridiques invoqués. Le mémoire de la partie demanderesse est suivi du
+5) La procédure commence par la présentation du mémoire de la partie demanderesse, qui contient ses arguments, les faits s’y rapportant avec preuves à l’appui et les
+principes juridiques invoqués. Le mémoire de la partie demanderesse est suivi du
 contre-mémoire de la partie défenderesse. La partie demanderesse peut présenter une
 réplique au contre-mémoire de la partie défenderesse, qui peut présenter une
 contre-réplique. Des plaidoiries additionnelles ne sont présentées que si le tribunal
@@ -951,9 +951,8 @@ Découverts et emprunts
 1) Pour faire face à des insuffisances de liquidités, en attendant la rentrée de recettes
 suffisantes ou des contributions au capital, l’Organisation peut, sur décision du
 Conseil, conclure des accords portant sur des découverts.
-2) Dans des circonstances exceptionnelles et afin de financer toute activité entreprise par elle conformément à l’art. 3 de la Convention ou pour faire face à toute
-responsabilité encourue par elle, l’Organisation peut contracter des emprunts sur
-décision du Conseil. L’encours desdits emprunts est considéré comme un engagement contractuel en capital aux fins de l’art. IV.
+2) Dans des circonstances exceptionnelles et afin de financer toute activité entreprise par elle conformément à l’art. 3 de la Convention ou pour faire face à toute responsabilité encourue par elle, l’Organisation peut contracter des emprunts sur décision du Conseil. L’encours desdits emprunts est considéré comme un engagement
+contractuel en capital aux fins de l’art. IV.
 Art. XI
 
 Responsabilité
@@ -1015,8 +1014,8 @@ prend effet et des modalités proposées pour le règlement ainsi qu’il est pr
 par. 3). La notification comprend un relevé:
 a)
 
-de la somme à verser par l’Organisation au Signataire, cette somme étant obtenue en multipliant la part d’investissement du Signataire à la date à laquelle le retrait volontaire ou obligatoire prend effet par le montant fixé à
-l’issue d’une évaluation effectuée conformément à l’article VI à ladite date;
+de la somme à verser par l’Organisation au Signataire, cette somme étant obtenue en multipliant la part d’investissement du Signataire à la date à laquelle le retrait volontaire ou obligatoire prend effet par le montant fixé à l’issue
+d’une évaluation effectuée conformément à l’article VI à ladite date;
 
 19
 
@@ -1247,6 +1246,8 @@ Libéria
 Algérie
 Egypte
 Ghana
+Irak
+République-unie du Cameroun
 
 24
 
@@ -1286,19 +1287,17 @@ Ghana
 0,05
 0,05
 0,05
+0,05
+0,05
 
 Organisation internationale de télécommunications mobiles par satellites
 
-Irak
-République-unie du Cameroun
 Thaïlande
 Turquie
 Total
 
 0.784.607
 
-0,05
-0,05
 0,05
 0,05
 101,45
@@ -1340,6 +1339,7 @@ f) Lorsqu’une nouvelle Partie devient Membre de l’Organisation ou lorsqu’u
 Partie se retire de l’Organisation ou que sa qualité de membre lui est retirée, les parts
 d’investissement de tous les Signataires sont déterminées en réajustant proportionnellement les parts d’investissement initiales de tous les Signataires de telle sorte
 que la somme de toutes les parts d’investissement représente 100 %.
+
 25
 
 0.784.607
@@ -1350,7 +1350,13 @@ g) Les parts d’investissement de 0,05 % déterminées conformément au par. 8)
 l’art. V de l’Accord d’exploitation ne sont pas relevées en application des par. c), d),
 e) et f) de la présente Annexe.
 
-Champ d'application le 26 juillet 200710
+26
+
+Organisation internationale de télécommunications mobiles par satellites
+
+0.784.607
+
+Champ d’application le 31 mai 201310
 Etats parties
 
 Ratification
@@ -1360,6 +1366,8 @@ succession (S)
 Signature sans
 réserve de ratification
 (Si)
+
+Entrée en vigueur
 
 Afrique du Sud
 Algérie
@@ -1391,6 +1399,12 @@ Cuba*
 Danemark
 Egypte
 Emirats arabes unis
+Espagne
+Etats-Unis
+Finlande
+France
+Gabon
+Ghana
 
 3 mars
 15 juillet
@@ -1422,43 +1436,12 @@ Emirats arabes unis
 10 mai
 29 novembre
 13 janvier
-
-10
-
-26
-
-Entrée en vigueur
-
-1994 A
-1979 Si
-1979
-1983 A
-1979 A
-1979
-1994 A
-1986 A
-1993 A
-1979
-1979
-1998 A
-1979
-1993 A
-1979
-1990
-1979 Si
-1981
-1979 Si
-1997
-1992 A
-1987 A
-2000 A
-1985 A
-1995 A
-1992 A
-1989 A
-1979 Si
-1977 A
-1983 A
+5 septembre
+15 février
+12 juillet
+18 octobre
+28 décembre
+11 juillet
 
 3 mars
 16 juillet
@@ -1490,6 +1473,51 @@ Entrée en vigueur
 16 juillet
 16 juillet
 13 janvier
+16 juillet
+16 juillet
+16 juillet
+18 octobre
+28 décembre
+11 juillet
+
+10
+
+1994 A
+1979 Si
+1979
+1983 A
+1979 A
+1979
+1994 A
+1986 A
+1993 A
+1979
+1979
+1998 A
+1979
+1993 A
+1979
+1990
+1979 Si
+1981
+1979 Si
+1997
+1992 A
+1987 A
+2000 A
+1985 A
+1995 A
+1992 A
+1989 A
+1979 Si
+1977 A
+1983 A
+1978
+1979 Si
+1979
+1979
+1984 A
+1995 A
 
 1994
 1979
@@ -1521,13 +1549,22 @@ Entrée en vigueur
 1979
 1979
 1983
+1979
+1979
+1979
+1979
+1984
+1995
 
-Une version du champ d'application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 1989 1926, 1990 1940, 2003 372, 2007 4463, RO 2013 1597.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
-Organisation internationale de télécommunications mobiles par satellites
+27
 
 0.784.607
+
+Télécommunications
 
 Etats parties
 
@@ -1541,12 +1578,6 @@ réserve de ratification
 
 Entrée en vigueur
 
-Espagne
-Etats-Unis
-Finlande
-France
-Gabon
-Ghana
 Grèce
 Hongrie
 Iles Marshall
@@ -1577,19 +1608,19 @@ Nouvelle-Zélande
 Oman
 Pakistan
 Panama
-Pays-Bas* a
-Antilles néerlandaises
+Pays-Bas*
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
+Portugal
+Qatar
+République tchèque
 
-5 septembre
-15 février
-12 juillet
-18 octobre
-28 décembre
-11 juillet
 13 juillet
 24 juillet
 12 mai
@@ -1621,14 +1652,9 @@ Pologne
 6 février
 26 octobre
 15 juin
+24 décembre
 15 juin
 
-1978
-1979 Si
-1979
-1979
-1984 A
-1995 A
 1979
 1997 A
 1997 A
@@ -1660,22 +1686,9 @@ Pologne
 1985 A
 1987 A
 1979
+1985
 1979
 
-30 octobre
-30 mars
-3 juillet
-
-1987 A
-1981 A
-1979
-
-16 juillet
-16 juillet
-16 juillet
-18 octobre
-28 décembre
-11 juillet
 16 juillet
 24 juillet
 12 mai
@@ -1707,18 +1720,9 @@ Pologne
 6 février
 26 octobre
 16 juillet
-16 juillet
 1er janvier
-30 octobre
-30 mars
 16 juillet
 
-1979
-1979
-1979
-1979
-1984
-1995
 1979
 1997
 1997
@@ -1750,16 +1754,48 @@ Pologne
 1985
 1987
 1979
-1979
 1986
+1979
+
+15 juin
+15 juin
+30 octobre
+30 mars
+3 juillet
+13 juillet
+28 septembre
+31 décembre
+
+1979
+1979
+1987 A
+1981 A
+1979
+1979 Si
+1987 A
+1992 S
+
+16 juillet
+16 juillet
+30 octobre
+30 mars
+16 juillet
+16 juillet
+28 septembre
+1er janvier
+
+1979
+1979
 1987
 1981
 1979
-27
+1979
+1987
+1993
 
-0.784.607
+28
 
-Télécommunications
+Organisation internationale de télécommunications mobiles par satellites
 
 Etats parties
 
@@ -1771,9 +1807,6 @@ Signature sans
 réserve de ratification
 (Si)
 
-Portugal
-Qatar
-République tchèque
 Roumanie
 Royaume-Uni*
 Bermudes
@@ -1794,9 +1827,6 @@ Ukraine
 Venezuela
 Vietnam
 
-13 juillet
-28 septembre
-31 décembre
 27 septembre
 30 avril
 22 août
@@ -1819,11 +1849,10 @@ Vietnam
 
 *
 
+0.784.607
+
 Entrée en vigueur
 
-1979 Si
-1987 A
-1992 S
 1990 A
 1979
 1979
@@ -1844,9 +1873,6 @@ Entrée en vigueur
 2005 A
 1998 A
 
-16 juillet
-28 septembre
-1er janvier
 27 septembre
 16 juillet
 22 août
@@ -1867,9 +1893,6 @@ Entrée en vigueur
 27 avril
 15 avril
 
-1979
-1987
-1993
 1990
 1979
 1979
@@ -1891,10 +1914,15 @@ Entrée en vigueur
 1998
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront être
-consultés à l'adresse du site Internet l'Organisation maritime internationale (OMI):
-http://www.imo.org/ ou obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne.
-A Pour le Royaume en Europe.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l'adresse du site Internet l’Organisation maritime internationale (OMI):
+www.imo.org ou obtenus à la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
 
-28
+29
+
+0.784.607
+
+30
+
+Télécommunications

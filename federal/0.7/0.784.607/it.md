@@ -4,14 +4,16 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convenzione del 3 settembre 1976 istitutiva dell'Organizzazione internazionale per le telecomunicazioni mobili via satellite (con Acc. operativo e All.)"
 lang: "it"
-version: "2007-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20070726/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20070726-it-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20130531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+?
 
 0.784.607
+
+Traduzione1
 
 Convenzione istitutiva
 dell’Organizzazione internazionale per le telecomunicazioni
@@ -21,7 +23,7 @@ Approvata dall’Assemblea federale il 16 dicembre 19883
 Strumento d’adesione depositato dalla Svizzera il 17 maggio 1989
 Entrata in vigore per la Svizzera il 17 maggio 1989
 
-(Stato 26 luglio 2007)
+(Stato 31 maggio 2013)
 
 Gli Stati parti della presente convenzione,
 Considerando il principio enunciato nella risoluzione 1721 (XVI) dell’Assemblea
@@ -38,8 +40,7 @@ Riconoscendo che l’Organizzazione internazionale per le telecomunicazioni mobi
 via satellite ha creato, conformemente al suo obiettivo originale, un sistema mondiale di comunicazioni mobili via satellite per le comunicazioni marittime, segnatamente dei mezzi che permettono le comunicazioni di soccorso e di sicurezza, che sono
 specificate nella Convenzione internazionale del 19745 per la salvaguardia della vita
 umana in mare, con le sue modifiche, e nel Regolamento delle radiocomunicazioni6
-così come stipulato nella Costituzione7 e nella Convenzione8 dell’Unione internazionale delle telecomunicazioni, con le sue modifiche, quale risposta ad alcune
-RU 1989 1926
+così come stipulato nella Costituzione7 e nella Convenzione8 dell’Unione internaRU 1989 1926
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
@@ -66,6 +67,7 @@ RS 0.784.02
 
 Telecomunicazioni
 
+zionale delle telecomunicazioni, con le sue modifiche, quale risposta ad alcune
 esigenze di radiocomunicazione del Sistema mondiale di soccorso e sicurezza in
 mare (SMSSM),
 Ricordando che l’Organizzazione aveva allargato il suo obiettivo originale creando
@@ -238,7 +240,9 @@ disposizioni del paragrafo 1 dell’articolo 4;
 
 c)
 
-decide su tutte le questioni concernenti le relazioni ufficiali tra l’Organizzazione e gli Stati, che siano Parti oppure no, e le organizzazioni internazionali;
+decide su tutte le questioni concernenti le relazioni ufficiali tra
+l’Organizzazione e gli Stati, che siano Parti oppure no, e le organizzazioni
+internazionali;
 
 d)
 
@@ -262,7 +266,8 @@ Art. 9
 
 Segretariato
 
-1) Il mandato del Direttore dura quattro anni oppure ha una durata decisa dall’Assemblea.
+1) Il mandato del Direttore dura quattro anni oppure ha una durata decisa
+dall’Assemblea.
 2) Il Direttore è il rappresentante legale dell’Organizzazione e il capo del Segretariato; è responsabile nei confronti dell’Assemblea e opera sotto l’autorità di
 quest’ultimo.
 3) Il Direttore determina, in funzione dei consigli e delle istruzioni dell’Assemblea,
@@ -300,23 +305,26 @@ c)
 
 applicazione delle misure adottate dall’Organizzazione in virtù dell’articolo 4, al fine di assicurare che la Società rispetti i principi di base.
 
-2) Ogni Parte fa fronte alle proprie spese di rappresentanza alle riunioni dell’Assemblea.
+2) Ogni Parte fa fronte alle proprie spese di rappresentanza alle riunioni
+dell’Assemblea.
 Art. 11
 
 Responsabilità
 
-Una Parte non è responsabile in quanto tale degli atti e delle obbligazioni dell’Organizzazione o della Società, se non per quanto concerne coloro che non sono Parti o
-le persone fisiche o giuridiche che potrebbe rappresentare e unicamente nella misura
-in cui tale responsabilità può derivare dai trattati in vigore tra la Parte e la non-Parte
-interessata. Tuttavia, le disposizioni che precedono non proibiscono ad una Parte che
+Una Parte non è responsabile in quanto tale degli atti e delle obbligazioni
+dell’Organizzazione o della Società, se non per quanto concerne coloro che non sono
+Parti o le persone fisiche o giuridiche che potrebbe rappresentare e unicamente nella
+misura in cui tale responsabilità può derivare dai trattati in vigore tra la Parte e la
+non-Parte interessata. Tuttavia, le disposizioni che precedono non proibiscono ad
 5
 
 0.784.607
 
 Telecomunicazioni
 
-sia tenuta, in virtù di un siffatto trattato, ad indennizzare una non-Parte o una persona fisica o giuridica che essa rappresenti, di invocare i diritti che possano derivare
-da detto trattato nei confronti di qualsiasi altra Parte.
+una Parte che sia tenuta, in virtù di un siffatto trattato, ad indennizzare una non-Parte
+o una persona fisica o giuridica che essa rappresenti, di invocare i diritti che possano
+derivare da detto trattato nei confronti di qualsiasi altra Parte.
 Art. 12
 
 Personalità giuridica
@@ -412,7 +420,9 @@ giorni dopo il ricevimento da parte del Depositario delle notifiche di accettazi
 tale emendamento da parte dei due terzi degli Stati che, alla data della sua adozione
 da parte dell’Assemblea, erano Parti alla Convenzione. Quando entra in vigore,
 l’emendamento diviene vincolante per tutte le Parti che lo hanno accettato. Per ogni
-altro Stato Parte al momento dell’adozione dell’emendamento da parte dell’Assemblea, detto emendamento ha carattere vincolante dal giorno in cui il Depositario riceve la sua notifica di accettazione.
+altro Stato Parte al momento dell’adozione dell’emendamento da parte
+dell’Assemblea, detto emendamento ha carattere vincolante dal giorno in cui il
+Depositario riceve la sua notifica di accettazione.
 Art. 19
 
 Depositario
@@ -449,8 +459,9 @@ f)
 delle altre modifiche e comunicazioni aventi relazione con la presente Convenzione.
 
 3) Al momento dell’entrata in vigore di un emendamento alla Convenzione, il
-Depositario ne trasmette una copia certificata conforme al Segretariato dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione, conformemente
-alle disposizioni dell’articolo 102 dello Statuto delle Nazioni Unite9.
+Depositario ne trasmette una copia certificata conforme al Segretariato
+dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione,
+conformemente alle disposizioni dell’articolo 102 dello Statuto delle Nazioni Unite9.
 In fede di che, i sottoscritti, debitamente autorizzati dai rispettivi Governi, hanno
 firmato la presente convenzione.
 Fatto a Londra il 3 settembre 1976 in lingua inglese, spagnola, francese e russa, tutti
@@ -628,7 +639,8 @@ i principi del diritto generalmente riconosciuti.
 
 2) La decisione del tribunale, ivi compresa ogni composizione amichevole tra le
 Parti in causa in applicazione del paragrafo 7) dell’articolo 5, sarà vincolante per
-tutte le Parti in causa le quali debbono conformarvisi in buona fede. Allorché l’Organizzazione è Parte in una controversia e il tribunale decide che una decisione
+tutte le Parti in causa le quali debbono conformarvisi in buona fede. Allorché
+l’Organizzazione è Parte in una controversia e il tribunale decide che una decisione
 adottata da un qualsiasi organo dell’Organizzazione è nulla e da considerarsi non
 avvenuta, in quanto non è stata autorizzata dalla Convenzione o in quanto non è
 conforme a quest’ultima, la decisione del tribunale sarà vincolante per tutte le Parti.
@@ -1359,7 +1371,7 @@ Organizzazione internazionale per le telecomunicazioni mobili via satellite
 
 0.784.607
 
-Campo d'applicazione il 26 luglio 200711
+Campo d’applicazione il 31 maggio 201311
 Stati partecipanti
 
 Ratifica
@@ -1563,8 +1575,9 @@ Entrata in vigore
 1979
 1979
 
-Una versione aggiornata del campo d'applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1989 1926, 1990 1940, 2003 372, 2007 4463 e 2013 1597.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 27
 
@@ -1586,7 +1599,6 @@ Indonesia*
 Iran
 Iraq
 Islanda
-Isole Marshall
 Israele
 Italia
 Kenya
@@ -1598,6 +1610,7 @@ Libia
 Malaysia
 Malta
 Marocco
+Marshall, Isole
 Maurizio
 Messico
 Monaco
@@ -1607,8 +1620,11 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi* a
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Perù
@@ -1620,16 +1636,12 @@ Bermuda
 Romania
 Russia
 Senegal
-Serbia
-Singapore
-Slovacchia
 
 6 giugno
 9 ottobre
 12 ottobre
 21 luglio
 26 marzo
-12 maggio
 13 ottobre
 10 luglio
 21 luglio
@@ -1641,6 +1653,7 @@ Slovacchia
 12 giugno
 11 gennaio
 4 agosto
+12 maggio
 7 dicembre
 10 gennaio
 1° ottobre
@@ -1650,6 +1663,7 @@ Slovacchia
 17 agosto
 30 dicembre
 15 giugno
+24 dicembre
 15 giugno
 
 1978
@@ -1657,7 +1671,6 @@ Slovacchia
 1984 A
 1980
 1991 A
-1997 A
 1987 A
 1979
 1998 A
@@ -1669,6 +1682,7 @@ Slovacchia
 1986 A
 1991 A
 1999 A
+1997 A
 1992 A
 1994 A
 1990 A
@@ -1678,48 +1692,14 @@ Slovacchia
 1977 F
 1980 A
 1979
+1985
 1979
-
-6 febbraio
-26 ottobre
-30 ottobre
-3 luglio
-13 luglio
-28 settembre
-30 aprile
-22 agosto
-27 settembre
-13 marzo
-16 giugno
-19 febbraio
-29 giugno
-20 luglio
-
-1985 A
-1987 A
-1987 A
-1979
-1979 F
-1987 A
-1979
-1979
-1990 A
-1979
-1994 A
-2002 S
-1979 F
-1993 A
-
-28
-
-Entrata in vigore
 
 16 luglio
 9 ottobre
 12 ottobre
 21 luglio
 26 marzo
-12 maggio
 13 ottobre
 16 luglio
 21 luglio
@@ -1731,6 +1711,7 @@ Entrata in vigore
 12 giugno
 11 gennaio
 4 agosto
+12 maggio
 7 dicembre
 10 gennaio
 1° ottobre
@@ -1740,29 +1721,14 @@ Entrata in vigore
 16 luglio
 30 dicembre
 16 luglio
-16 luglio
 1° gennaio
-6 febbraio
-26 ottobre
-30 ottobre
 16 luglio
-16 luglio
-28 settembre
-16 luglio
-22 agosto
-27 settembre
-16 luglio
-16 giugno
-27 aprile
-16 luglio
-20 luglio
 
 1979
 1986
 1984
 1980
 1991
-1997
 1987
 1979
 1998
@@ -1774,6 +1740,7 @@ Entrata in vigore
 1986
 1991
 1999
+1997
 1992
 1994
 1990
@@ -1783,8 +1750,53 @@ Entrata in vigore
 1979
 1980
 1979
-1979
 1986
+1979
+
+15 giugno
+15 giugno
+6 febbraio
+26 ottobre
+30 ottobre
+3 luglio
+13 luglio
+28 settembre
+30 aprile
+22 agosto
+27 settembre
+13 marzo
+16 giugno
+
+1979
+1979
+1985 A
+1987 A
+1987 A
+1979
+1979 F
+1987 A
+1979
+1979
+1990 A
+1979
+1994 A
+
+16 luglio
+16 luglio
+6 febbraio
+26 ottobre
+30 ottobre
+16 luglio
+16 luglio
+28 settembre
+16 luglio
+22 agosto
+27 settembre
+16 luglio
+16 giugno
+
+1979
+1979
 1985
 1987
 1987
@@ -1796,9 +1808,10 @@ Entrata in vigore
 1990
 1979
 1994
-1992
-1979
-1993
+
+28
+
+Entrata in vigore
 
 Organizzazione internazionale per le telecomunicazioni mobili via satellite
 
@@ -1811,6 +1824,9 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Serbia
+Singapore
+Slovacchia
 Spagna
 Sri Lanka
 Stati Uniti
@@ -1827,6 +1843,9 @@ Ungheria
 Venezuela
 Vietnam
 
+19 febbraio
+29 giugno
+20 luglio
 5 settembre
 15 dicembre
 15 febbraio
@@ -1847,6 +1866,9 @@ Vietnam
 
 Entrata in vigore
 
+2002 S
+1979 F
+1993 A
 1978
 1981 A
 1979 F
@@ -1863,6 +1885,9 @@ Entrata in vigore
 2005 A
 1998 A
 
+27 aprile
+16 luglio
+20 luglio
 16 luglio
 15 dicembre
 16 luglio
@@ -1879,6 +1904,9 @@ Entrata in vigore
 27 aprile
 15 aprile
 
+1992
+1979
+1993
 1979
 1981
 1979
@@ -1897,10 +1925,9 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
-consultati sul sito Internet dell'Organizzazione internazionale per la
-navigazione marittima (IMO): http://www.imo.org/ oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima
+(IMO): www.imo.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Applicabile al Regno in Europa.
 *
 
