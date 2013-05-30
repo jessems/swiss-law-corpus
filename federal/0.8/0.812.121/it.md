@@ -4,8 +4,8 @@ sr: "0.812.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/48"
 title: "Convenzione unica sugli stupefacenti del 1961 nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972 della Convenzione unica sugli stupefacenti del 1961 (con tavole)"
 lang: "it"
-version: "2007-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20070417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-48-20070417-it-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-48-20130531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ Approvato dall’Assemblea federale il 21 marzo 19955
 Ratificato dalla Svizzera con strumento depositato il 22 aprile 1996
 Entrato in vigore per la Svizzera il 22 maggio 1996
 
-(Stato 17 aprile 2007)
+(Stato 31 maggio 2013)
 
 Preambolo
 Le Parti,
@@ -147,8 +147,7 @@ o)
 
 l’espressione «oppio medicinale» designa l’oppio che ha subito le manipolazioni necessarie per adattarlo a scopi terapeutici;
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
 
@@ -274,8 +273,7 @@ dall’articolo 21bis e dagli articoli 22–24; 22, 26 e 27; 22 e 28; 25 e 28.
 
 4
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
 
@@ -323,15 +321,14 @@ nella Tabella II.
 4. Se l’Organizzazione mondiale della Sanità accerta che un preparato non può, in
 ragione delle sostanze che contiene, dare luogo ad abusi né produrre effetti nocivi
 (par. 3) e che lo stupefacente che esso contiene non è facilmente recuperabile, la
-
+Commissione, secondo la raccomandazione dell’Organizzazione mondiale della
+Sanità, può iscrivere questo preparato nella Tabella III.
 5
 
 0.812.121
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Commissione, secondo la raccomandazione dell’Organizzazione mondiale della
-Sanità, può iscrivere questo preparato nella Tabella III.
 5. Se l’Organizzazione mondiale della Sanità accerta che uno stupefacente della
 Tabella I è particolarmente suscettibile di dare luogo ad abusi e di produrre effetti
 nocivi (par. 3), e che questo pericolo non è compensato da vantaggi terapeutici
@@ -385,19 +382,18 @@ vigore.
 
 9. Le decisioni della Commissione, prese in applicazione del presente articolo, non
 sono sottoposte all’esame previsto dall’articolo 7.
-
-6
-
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
-
 Art. 4
-
-0.812.121
 
 Obblighi generali
 
 Le Parti adottano le misure legislative e amministrative che possono essere necessarie:
+
+6
+
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
+
+0.812.121
+
 a)
 
 per porre in atto le disposizioni della presente Convenzione nel propri territori;
@@ -454,11 +450,6 @@ b)
 
 di richiamare l’attenzione dell’Organo su tutte le questioni che possono essere
 in relazione con le funzioni di quest’ultimo;
-7
-
-0.812.121
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
 
 c)
 
@@ -466,13 +457,16 @@ di formulare raccomandazioni per porre in atto le disposizioni della presente
 Convenzione o per raggiungere gli scopi che intende attuare, ivi compresi i
 programmi di ricerca scientifica e gli scambi di informazioni di carattere
 scientifico o tecnico; e
+7
 
+0.812.121
 d)
-
-di attirare l’attenzione degli Stati non Parti sulle decisione e sulle raccomandazioni che essa adotta in conformità delle funzioni che la presente Convenzione le conferisce, in modo che gli Stati esaminino le misure che la Commissione può essere indotta a prendere in virtù della presente Convenzione.
 
 Art. 9
 
+Sostanze terapeutiche. Materiale medico e di laboratorio
+
+di attirare l’attenzione degli Stati non Parti sulle decisione e sulle raccomandazioni che essa adotta in conformità delle funzioni che la presente Convenzione le conferisce, in modo che gli Stati esaminino le misure che la Commissione può essere indotta a prendere in virtù della presente Convenzione.
 Composizione e attribuzione dell’Organo
 
 1. L’Organo si compone di tredici membri scelti dal Consiglio come segue:
@@ -512,18 +506,17 @@ Durata del mandato e rimunerazione dei membri dell’Organo
 1. I membri dell’Organo sono eletti per cinque anni e sono rieleggibili.
 2. Il mandato di ogni membro dell’Organo ha termine la vigilia della prima seduta
 dell’Organo, alla quale il suo successore ha il diritto di partecipare.
-
-8
-
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
-
-0.812.121
-
 3. Un membro dell’Organo, il quale sia stato assente per tre sessioni consecutive, è
 considerato come dimissionario.
 4. Il Consiglio, su raccomandazione dell’Organo, può destituire un membro
 dell’Organo che non soddisfi più le condizioni richieste dall’articolo 9 paragrafo 2.
+
+8
+
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
+
+0.812.121
+
 Tale raccomandazione deve essere formulata mediante il voto favorevole di nove
 membri dell’Organo.
 5. Quando il seggio di un membro dell’Organo diviene vacante nel corso del mandato
@@ -560,16 +553,16 @@ conferma in seguito, nel più breve tempo possibile, le stime, ivi comprese le s
 supplementari; può anche modificarle con il consenso del Governo interessato. In
 caso di disaccordo tra il Governo e l’Organo, quest’ultimo ha il diritto di stabilire,
 comunicare e pubblicare le proprie stime, ivi comprese le stime supplementari.
-9
-
-0.812.121
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
 6. Oltre alla documentazione prevista all’articolo 15, l’Organo pubblica alle date che
 esso ha determinato, ma almeno una volta all’anno, le informazioni relative alle
 valutazioni che gli sembrano facilitare l’applicazione della presente Convenzione.
+
+9
+
+0.812.121
 Art. 13
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 Applicazione del regime delle statistiche
 
@@ -612,23 +605,22 @@ di informazioni e alle spiegazioni fornite da un Governo oppure a una
 proposta di consultazioni e alle consultazioni avviate con un Governo in virtù
 delle disposizioni del presente comma;
 
-6
-
-10
-
-RS 0.120
-
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
-
-0.812.121
-
 b)
 
 dopo avere agito conformemente al comma a) di cui sopra, se lo ritiene
 necessario l’Organo può chiedere al Governo interessato di adottare le misure
 correttive che, in base alle circostanze, possono sembrare necessarie ad
 assicurare l’attuazione delle disposizioni della presente Convenzione;
+
+6
+
+10
+
+RS 0.120
+
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
+
+0.812.121
 
 c)
 
@@ -671,6 +663,9 @@ disposizioni del presente articolo e di comunicarlo al Consiglio, che lo trasmet
 tutte le Parti. Se l’Organo pubblica in questo rapporto una decisione presa in virtù del
 presente articolo o informazioni concernenti questa decisione, deve ugualmente
 pubblicarvi il parere del Governo interessato, se quest’ultimo lo richiede.
+4. Nel caso in cui una decisione dell’Organo pubblicata in conformità del presente
+articolo non sia stata presa all’unanimità, l’opinione della minoranza dev’essere
+esposta.
 
 11
 
@@ -678,9 +673,6 @@ pubblicarvi il parere del Governo interessato, se quest’ultimo lo richiede.
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-4. Nel caso in cui una decisione dell’Organo pubblicata in conformità del presente
-articolo non sia stata presa all’unanimità, l’opinione della minoranza dev’essere
-esposta.
 5. Ogni Stato è invitato a farsi rappresentare alle sedute dell’Organo nel corso delle
 quali è esaminata una questione che l’interessi direttamente, secondo i termini del
 presente articolo.
@@ -727,17 +719,16 @@ Informazioni che le Parti devono fornire al Segretario generale
 
 1. Le Parti forniscono al Segretario generale le informazioni che la Commissione può
 richiedere in quanto necessarie per l’esercizio delle sue funzioni, e specialmente:
+a)
 
 12
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+un rapporto annuale concernente il funzionamento della Convenzione in
+ciascuno dei loro territori;
+
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
-
-a)
-
-un rapporto annuale concernente il funzionamento della Convenzione in ciascuno dei loro territori;
 
 b)
 
@@ -816,15 +807,15 @@ b)
 
 fatte salve le detrazioni previste dall’articolo 21 paragrafo 3 relativamente alle
 importazioni e all’articolo 21bis paragrafo 2, il totale delle stime d’oppio per
+ogni territorio è la somma delle quantità specificate al paragrafo 1 comma a),
+b) e d) del presente articolo, aumentata della quantità necessaria per portare
+gli stock esistenti il 31 dicembre dell’anno precedente al livello valutato
 13
 
 0.812.121
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-ogni territorio è la somma delle quantità specificate al paragrafo 1 comma a),
-b) e d) del presente articolo, aumentata della quantità necessaria per portare
-gli stock esistenti il 31 dicembre dell’anno precedente al livello valutato
 conformemente alle disposizioni del paragrafo 1 comma c), o la quantità
 specificata al paragrafo 1 comma f) del presente articolo se essa è superiore
 alla prima.
@@ -890,8 +881,7 @@ g)
 
 superficie determinabile delle colture di papavero da oppio.
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
 
@@ -968,7 +958,8 @@ b)
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
 dal momento della ricezione di tale notifica le Parti non autorizzano più,
-durante l’annata in corso, nessuna nuova esportazione di stupefacenti in questione a destinazione del Paese o del territorio in causa, salvo:
+durante l’annata in corso, nessuna nuova esportazione di stupefacenti in
+questione a destinazione del Paese o del territorio in causa, salvo:
 i) nel caso in cui per questo Paese o territorio è stata fornita una valutazione
 supplementare per ciò che concerne ogni quantità importata in eccedenza
 e la quantità supplementare richiesta; oppure
@@ -1014,8 +1005,7 @@ evitare che gli stupefacenti siano deviati verso il traffico illecito, la Parte 
 ne vieta la coltivazione.
 16
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
 
@@ -1076,6 +1066,7 @@ nessuna Parte autorizza la produzione dell’oppio o aumenta la propria
 produzione d’oppio se, in base al proprio convincimento, una tale produzione
 o un tale aumento di produzione sul proprio territorio rischia di alimentare il
 traffico illecito dell’oppio.
+
 17
 
 0.812.121
@@ -1141,8 +1132,7 @@ b)
 
 di esportare oppio confiscato nel traffico illecito a un’altra Parte, in conformità delle esigenze della presente Convenzione.
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 Art. 25
 
@@ -1279,8 +1269,7 @@ i)
 esigono che gli stupefacenti non siano forniti o dispensati a privati se non
 dietro ricetta medica. Questa disposizione non è necessariamente applicabile agli stupefacenti che privati possono legalmente ottenere,
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 ii)
 
@@ -1404,8 +1393,7 @@ a una nuova esportazione ai sensi della presente Convenzione.
 
 22
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
 
@@ -1449,6 +1437,7 @@ soccorsi e per i casi d’urgenza non è considerato come un’importazione o
 un’esportazione ai sensi della presente Convenzione.
 2. Precauzioni appropriate vengono prese dal Paese di immatricolazione per impedire
 l’utilizzazione indebita degli stupefacenti menzionati al paragrafo 1 o il loro prelevamento per fini illeciti. La Commissione raccomanda queste precauzioni in consultazione con le Organizzazioni internazionali competenti.
+
 23
 
 0.812.121
@@ -1513,15 +1502,15 @@ si aiutano reciprocamente nella lotta contro il traffico illecito;
 
 c)
 
-collaborano strettamente tra loro e con le organizzazioni internazionali competenti di cui fanno parte per condurre una lotta coordinata contro il traffico
-illecito;
+collaborano strettamente tra loro e con le organizzazioni internazionali
+competenti di cui fanno parte per condurre una lotta coordinata contro il
+traffico illecito;
 
 Per l’assistenza giudiziaria tra la Svizzera e gli Stati Uniti d’America, vedi l’art. 36 della LF
 del 3 ott. 1975 relativo al trattato concluso con gli Stati Uniti d’America sull’assistenza
 giudiziaria in materia penale (RS 351.93)
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
 
@@ -1588,13 +1577,13 @@ ii)
 
 la partecipazione intenzionale a una qualunque delle predette infrazioni,
 l’associazione o l’intesa al fine di commettere tale infrazione o il tentativo di
-25
+commetterla, gli atti preparatori e le operazioni finanziarie compiute dolo25
 
 0.812.121
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-commetterla, gli atti preparatori e le operazioni finanziarie compiute dolosamente, relative alle infrazioni di cui al presente articolo, sono considerate
+samente, relative alle infrazioni di cui al presente articolo, sono considerate
 infrazioni passibili delle pene previste al paragrafo l;
 iii) le condanne pronunciate all’estero per tali infrazioni sono prese in considerazione per determinare la recidiva; e
 iv) le predette infrazioni gravi, indipendentemente dal fatto che siano commesse
@@ -1639,8 +1628,7 @@ infrazione possono essere sequestrati e confiscati.
 
 26
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 Art. 38
 
@@ -1755,8 +1743,7 @@ abrogano e sostituiscono, tra le Parti, le disposizioni dei trattati seguenti:
 
 28
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
 
@@ -1818,7 +1805,12 @@ Ginevra il 26 giugno 193617, è, tra le Parti alla suddetta Convenzione, che son
 Parti alla presente Convenzione, abrogato e sostituito dall’articolo 36 paragrafo 2
 capoverso b del della presente Convenzione; tuttavia, dopo averne informato il
 Segretario generale, una tale Parte può mantenere in vigore il detto articolo 9.
+Art. 45
 
+Disposizioni transitorie
+
+1. A partire dalla data di entrata in vigore della presente Convenzione (art. 41 par. 1),
+le funzioni dell’Organo la cui istituzione è prevista all’articolo 9 sono esercitate
 9
 10
 11
@@ -1842,14 +1834,9 @@ RS 0.812.121.6
 29
 
 0.812.121
-Art. 45
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Disposizioni transitorie
-
-1. A partire dalla data di entrata in vigore della presente Convenzione (art. 41 par. 1),
-le funzioni dell’Organo la cui istituzione è prevista all’articolo 9 sono esercitate
 provvisoriamente, secondo la loro natura, dal Comitato centrale permanente istituito
 in esecuzione delle disposizioni del capitolo VI della Convenzione menzionata
 all’articolo 44 capoverso c, quale è stata emendata, e dall’Organo di controllo,
@@ -1895,19 +1882,19 @@ di richiedere alle Parti se queste accettano l’emendamento proposto e anche di
 invitarle a presentare eventualmente al Consiglio le loro osservazioni in merito a questa proposta.
 
 2. Se non è stato respinto da alcuna Parte nei diciotto mesi che seguono la sua
-comunicazione, un progetto di emendamento distribuito in conformità del paragra18
+comunicazione, un progetto di emendamento distribuito in conformità del paragrafo 1, b, del presente articolo entra immediatamente in vigore. Se tuttavia è stato
+respinto da una Parte, il Consiglio, tenuto conto delle osservazioni delle Parti, può
+
+18
 
 30
 
 RS 0.120
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
 
-fo 1, b, del presente articolo entra immediatamente in vigore. Se tuttavia è stato
-respinto da una Parte, il Consiglio, tenuto conto delle osservazioni delle Parti, può
 decidere se conviene convocare una Conferenza incaricata di studiare il suddetto
 emendamento.
 Art. 48
@@ -1974,16 +1961,16 @@ l’uso dell’oppio per fini paramedicinali dev’essere abolito entro quindici
 dall’entrata in vigore della presente convenzione, come previsto all’articolo
 41 paragrafo 1;
 
+e)
+
+la masticazione della foglia di coca dev’essere abolita entro di 25 anni
+dall’entrata in vigore della presente Convenzione, come previsto all’articolo 41 paragrafo 1;
+
 31
 
 0.812.121
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
-
-e)
-
-la masticazione della foglia di coca dev’essere abolita entro di 25 anni
-dall’entrata in vigore della presente Convenzione, come previsto all’articolo 41 paragrafo 1;
 
 f)
 
@@ -2041,16 +2028,15 @@ Riserve aggiuntive
 2. Al momento della firma, della ratifica o della adesione, ogni Stato può avanzare le
 riserve sulle seguenti disposizioni della presente Convenzione: articolo 12 paragrafi 2
 e 3; articolo 13 paragrafo 2; articolo 14 paragrafi 1 e 2; articolo 31 paragrafo 1 capoverso b; articolo 48.
-32
-
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
-
-0.812.121
-
 3. Ogni Stato che desideri diventare Parte alla Convenzione ma che vuole essere
 autorizzato ad avanzare riserve differenti da quelle che sono enumerate al paragrafo 2
 del presente articolo e all’articolo 49, può avvisare il Segretario generale di questa
+32
+
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
+
+0.812.121
+
 intenzione. A meno che dodici mesi dopo la data della comunicazione della riserva in
 questione da parte del Segretario generale un terzo degli Stati che hanno ratificato la
 Convenzione o che vi hanno aderito prima della fine del suscritto periodo non abbia
@@ -2089,13 +2075,14 @@ quale certificate conformi sono inviate a tutti gli Stati Membri dell’Organizz
 delle Nazioni Unite e agli altri Stati considerati all’articolo 40 paragrafo 1.
 (Seguono le firme)
 
+Tavole
+
 33
 
 0.812.121
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Tavole
 Le Tavole I–IV menzionate nella Convenzione possono essere modificate o
 completate dalla Commissione internazionale degli stupefacenti. Il testo delle tavole I–III, valido al momento dell’entrata in vigore della Convenzione per la Svizzera,
 figura nell’ordinanza del Servizio federale dell’igiene pubblica del 1° luglio 197019
@@ -2115,12 +2102,11 @@ possono esistere.
 
 [RU 1970 778 1619, 1971 1793. RU 1975 1229 art. 6]
 
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
+
 0.812.121
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
-
-Campo d'applicazione il 17 aprile 200720
+Campo d’applicazione il 31 maggio 201320
 Stati partecipanti
 
 Ratifica
@@ -2148,7 +2134,7 @@ Belgio*
 Belize
 Benin
 Bhutan
-Bolivia
+Bolivia*
 Bosnia e Erzegovina
 Botswana
 Brasile*
@@ -2158,14 +2144,13 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada*
+Canada* **
 Capo Verde
 Ceca, Repubblica
 Cile
 Cina*
 Hong Kong
 Macao
-Cipro
 
 14 agosto
 26 febbraio
@@ -2187,7 +2172,7 @@ Cipro
 18 dicembre
 6 novembre
 24 agosto
-23 settembre
+11 gennaio
 1° settembre
 27 dicembre
 16 maggio
@@ -2204,7 +2189,6 @@ Cipro
 23 agosto
 6 giugno
 15 dicembre
-30 novembre
 
 20
 
@@ -2230,7 +2214,7 @@ Entrata in vigore
 2001 A
 1973
 2005 A
-1976 A
+2013 A
 1993 S
 1984
 1973
@@ -2247,7 +2231,6 @@ Entrata in vigore
 1985 A
 1997
 1999
-1973
 
 13 settembre
 28 marzo
@@ -2269,7 +2252,7 @@ Entrata in vigore
 17 gennaio
 6 dicembre
 23 settembre
-23 ottobre
+10 febbraio
 6 marzo
 26 gennaio
 15 giugno
@@ -2286,7 +2269,6 @@ Entrata in vigore
 22 settembre
 1° luglio
 20 dicembre
-8 agosto
 
 2001
 2003
@@ -2308,7 +2290,7 @@ Entrata in vigore
 2002
 1973
 2005
-1976
+2013
 1992
 1985
 1973
@@ -2325,10 +2307,10 @@ Entrata in vigore
 1985
 1997
 1999
-1975
 
+RU 2005 371, 2007 3763 e 2013 2197.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/trattati).
 
 35
 
@@ -2343,6 +2325,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro
 Colombia
 Comore
 Congo (Brazzaville)
@@ -2365,15 +2348,15 @@ Estonia
 Etiopia
 Figi
 Filippine
-Finlandia
-Francia*
+Finlandia**
+Francia* **
 Gabon
 Gambia
 Georgia
-Germania*
+Germania* **
 Ghana
 Giamaica
-Giappone
+Giappone**
 Gibuti
 Giordania
 Grecia*
@@ -2384,9 +2367,8 @@ Guinea-Bissau
 Guyana
 Haiti
 Honduras
-India*
-Indonesia*
 
+30 novembre
 3 marzo
 1° marzo
 3 marzo
@@ -2428,13 +2410,12 @@ Indonesia*
 15 luglio
 29 gennaio
 8 agosto
-14 dicembre
-3 settembre
 
 36
 
 Entrata in vigore
 
+1973
 1975 A
 2000 A
 2004
@@ -2476,9 +2457,8 @@ Entrata in vigore
 2002
 1973
 1979 A
-1978 A
-1976
 
+8 agosto
 8 agosto
 31 marzo
 2 aprile
@@ -2520,9 +2500,8 @@ Entrata in vigore
 14 agosto
 8 agosto
 7 settembre
-13 gennaio
-3 ottobre
 
+1975
 1975
 2000
 2004
@@ -2564,13 +2543,8 @@ Entrata in vigore
 2002
 1975
 1979
-1979
-1976
 
-0.812.121
-
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 Stati partecipanti
 
@@ -2579,17 +2553,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+India*
+Indonesia*
 Iran
 Iraq*
-Irlanda
+Irlanda**
 Islanda
 Isole Marshall
 Israele* **
-Italia
+Italia**
 Kazakstan
 Kenya
 Kirghizistan
 Kuwait*
+Laos
 Lesotho
 Lettonia
 Libano
@@ -2608,7 +2585,7 @@ Malta
 Marocco
 Mauritania
 Maurizio
-Messico*
+Messico* **
 Micronesia
 Moldova
 Monaco
@@ -2618,11 +2595,9 @@ Mozambico
 Myanmar*
 Namibia
 Nepal*
-Nicaragua
-Niger
-Nigeria
-Norvegia
 
+14 dicembre
+3 settembre
 18 dicembre
 25 settembre
 16 dicembre
@@ -2634,6 +2609,7 @@ Norvegia
 9 febbraio
 7 ottobre
 7 novembre
+16 marzo
 4 novembre
 16 luglio
 5 marzo
@@ -2662,13 +2638,13 @@ Norvegia
 22 agosto
 31 marzo
 29 giugno
-15 febbraio
-28 dicembre
-24 giugno
-12 novembre
+
+0.812.121
 
 Entrata in vigore
 
+1978 A
+1976
 2001
 1978 A
 1980 A
@@ -2680,6 +2656,7 @@ Entrata in vigore
 1973 A
 1994 A
 1973 A
+2009
 1974 A
 1993 A
 1997
@@ -2708,11 +2685,9 @@ Entrata in vigore
 2003 A
 1998 A
 1987 A
-2005
-1973
-1981 A
-1973
 
+13 gennaio
+3 ottobre
 17 gennaio
 25 ottobre
 15 gennaio
@@ -2724,6 +2699,7 @@ Entrata in vigore
 8 agosto
 6 novembre
 8 agosto
+15 aprile
 8 agosto
 15 agosto
 4 aprile
@@ -2752,11 +2728,9 @@ Entrata in vigore
 21 settembre
 30 aprile
 29 luglio
-17 marzo
-8 agosto
-24 luglio
-12 dicembre
 
+1979
+1976
 2002
 1978
 1981
@@ -2768,6 +2742,7 @@ Entrata in vigore
 1975
 1994
 1975
+2009
 1975
 1993
 1997
@@ -2796,116 +2771,130 @@ Entrata in vigore
 2003
 1998
 1987
-2005
-1975
-1981
-1973
+
 37
 
 0.812.121
 
-Stati partecipanti
-
 Sostanze terapeutiche. Materiale medico e di laboratorio
+
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nicaragua
+Niger
+Nigeria
+Norvegia
 Nuova Zelanda
-7 giugno
 Niue
-7 giugno
 Tokelau
-7 giugno
 Oman
-24 luglio
-Paesi Bassi
-29 maggio
-Antille olandesi
-29 maggio
+Paesi Bassi**
 Aruba
-29 maggio
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan*
-2 luglio
 Palau
-19 agosto
 Panama*
-19 ottobre
 Papua Nuova Guinea*
-28 ottobre
 Paraguay
-20 giugno
 Perù*
-12 settembre
 Polonia*
-9 giugno
-Portogallo
-20 aprile
+Portogallo**
 Qatar
-3 ottobre
 Regno Unito**
-20 giugno
 Anguilla
-20 giugno
 Bermuda
-20 giugno
 Gibilterra
-20 giugno
 Guernesey
-20 giugno
 Isola di Man
-20 giugno
 Isole Caimane
-20 giugno
-Isole Falkland (Georgia del Sud e
-Isole Sandwich del Sud)
-20 giugno
+Isole Falkland (Georgia del
+Sud e Isole Sandwich del Sud)
 Isole Turche e Caicos
-20 giugno
 Isole Vergini britanniche
-20 giugno
 Jersey
-20 giugno
 Montserrat
-20 giugno
 Sant'Elena e dipendenze
-(Ascension e Tristan da Cunha)20 giugno
+(Ascension e Tristan da Cunha)
 Rep. Centrafricana
-15 ottobre
 Romania*
-14 gennaio
 Ruanda
-15 luglio
-Russia*
-3 giugno
-Saint Kitts e Nevis
-9 maggio
-Saint Lucia
-5 luglio
-Saint Vincent e Grenadine
-3 dicembre
-Salomone, Isole
+Russia* **
+
+15 febbraio
+28 dicembre
+24 giugno
+12 novembre
+7 giugno
+7 giugno
+7 giugno
+24 luglio
+29 maggio
+29 maggio
+29 maggio
+
+2005
+1973
+1981 A
+1973
+1990
+1990
+1990
+1987
+1987
+1987
+1987
+
 17 marzo
-San Marino
-10 ottobre
-Santa Sede
-7 gennaio
-São Tomé e Príncipe
+8 agosto
+24 luglio
+12 dicembre
+7 luglio
+7 luglio
+7 luglio
+23 agosto
+28 giugno
+28 giugno
+28 giugno
+
+2005
+1975
+1981
+1973
+1990
+1990
+1990
+1987
+1987
+1987
+1987
+
+29 maggio
+29 maggio
+2 luglio
+19 agosto
+19 ottobre
+28 ottobre
 20 giugno
-Seicelle
-27 febbraio
+12 settembre
+9 giugno
+20 aprile
+3 ottobre
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
 
-38
-
-Entrata in vigore
-
-1990
-1990
-1990
-1987
-1987
 1987
 1987
 1999
@@ -2925,11 +2914,6 @@ Entrata in vigore
 1978
 1978
 
-7 luglio
-7 luglio
-7 luglio
-23 agosto
-28 giugno
 28 giugno
 28 giugno
 1° agosto
@@ -2949,11 +2933,6 @@ Entrata in vigore
 20 luglio
 20 luglio
 
-1990
-1990
-1990
-1987
-1987
 1987
 1987
 1999
@@ -2973,6 +2952,12 @@ Entrata in vigore
 1978
 1978
 
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+
 1978
 1978
 1978
@@ -2990,51 +2975,36 @@ Entrata in vigore
 1978
 1978
 1978
+
+20 giugno
+15 ottobre
+14 gennaio
+15 luglio
+3 giugno
 
 1978
 2001 A
 1974
 1981 A
 1996 A
-1994
-1991
-2001 S
-1982 S
-2000
-1976
-1996
-1992
 
 20 luglio
 14 novembre
 13 febbraio
 14 agosto
 3 luglio
-8 giugno
-5 agosto
-27 ottobre
-7 luglio
-9 novembre
-6 febbraio
-20 luglio
-30 marzo
 
 1978
 2001
 1974
 1981
 1996
-1994
-1991
-1979
-1978
-2000
-1976
-1996
-1992
 
-Stupefacenti - Conv. del 1961
-nella versione modificata dal Protocollo del 25 marzo 1972
+38
+
+Entrata in vigore
+
+Stupefacenti. Conv. del 1961 nella versione mod. dal Prot. del 25 mar. 1972
 
 0.812.121
 
@@ -3047,6 +3017,14 @@ successione (S)
 
 Entrata in vigore
 
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+San Marino
+Santa Sede
+São Tomé e Príncipe
+Seicelle
 Senegal
 Serbia*
 Sierra Leone
@@ -3057,7 +3035,7 @@ Slovenia
 Somalia
 Spagna
 Sri Lanka*
-Stati Uniti*
+Stati Uniti d’America* **
 Sudafrica*
 Sudan
 Suriname
@@ -3081,9 +3059,22 @@ Uzbekistan
 Venezuela
 Vietnam*
 Yemen
-Zambia
-Zimbabwe
 
+9 maggio
+1994
+5 luglio
+1991
+3 dicembre 2001 S
+17 marzo
+1982 S
+10 ottobre
+2000
+7 gennaio
+1976
+20 giugno
+1996
+27 febbraio
+1992
 25 marzo
 1974
 12 marzo
@@ -3142,11 +3133,15 @@ Zimbabwe
 4 novembre 1997 A
 25 marzo
 1996 A
-13 maggio
-1998 A
-30 luglio
-1993 A
 
+8 giugno
+5 agosto
+27 ottobre
+7 luglio
+9 novembre
+6 febbraio
+20 luglio
+30 marzo
 24 marzo
 27 aprile
 6 luglio
@@ -3181,12 +3176,15 @@ Zimbabwe
 3 gennaio
 4 dicembre
 24 aprile
-12 giugno
-29 agosto
 
-*
-**
-
+1994
+1991
+1979
+1978
+2000
+1976
+1996
+1992
 1974
 1992
 1994
@@ -3221,22 +3219,46 @@ Zimbabwe
 1986
 1997
 1996
-1998
-1993
-
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, eccetto quelle della Svizzera, non sono pubblicate
-nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
 
 39
 
 0.812.121
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe
+
+13 maggio
+30 luglio
+
+*
+**
+
+Entrata in vigore
+
+1998 A
+1993 A
+
+12 giugno
+29 agosto
+
+1998
+1993
+
+Riserve e dichiarazioni.
+Obiezioni (Questo Stato ha formulato un’obiezione riguardo a una riserva).
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. I testi originali possono essere consultati al seguente indirizzo Internet:
+www.untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserva e dichiarazione
 Svizzera

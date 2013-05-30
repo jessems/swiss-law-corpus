@@ -4,8 +4,8 @@ sr: "0.812.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/48"
 title: "Convention unique sur les stupéfiants de 1961 telle que modifiée par le Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961 (avec tableaux)"
 lang: "fr"
-version: "2007-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20070417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-48-20070417-fr-pdf-a.pdf"
+version: "2013-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-48-20130531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 19954
 Instrument de ratification déposé par la Suisse le 22 avril 1996
 Entré en vigueur pour la Suisse le 22 mai 1996
 
-(Etat le 17 avril 2007)
+(Etat le 31 mai 2013)
 
 Préambule
 Les Parties,
@@ -185,15 +185,15 @@ x)
 
 Le terme «stocks» désigne les quantités de stupéfiants détenues dans un pays
 ou territoire et destinées:
-i) A une consommation médicale et scientifique dans ce pays ou territoire;
-ii) A la fabrication et à la préparation de stupéfiants et d’autres substances
+i) à une consommation médicale et scientifique dans ce pays ou territoire;
+ii) à la fabrication et à la préparation de stupéfiants et d’autres substances
 dans ce pays ou territoire;
-iii) A l’exportation;
+iii) à l’exportation;
 mais n’inclut pas les quantités de stupéfiants détenues dans un pays ou
 territoire par:
-iv) Les pharmaciens ou d’autres distributeurs détaillants autorisés et les
-établissements ou les personnes qualifiés dans l’exercice dûment autorisé de leurs fonctions thérapeutiques ou scientifiques; ou
-v) En tant que stocks spéciaux.
+iv) les pharmaciens ou d’autres distributeurs détaillants autorisés et les établissements ou les personnes qualifiés dans l’exercice dûment autorisé
+de leurs fonctions thérapeutiques ou scientifiques; ou
+v) en tant que stocks spéciaux.
 
 y)
 
@@ -558,8 +558,7 @@ Application du régime des statistiques
 être fournies comme prévu à l’article 20 et prescrira les formulaires à cette fin.
 2. L’Organe examinera les statistiques afin de déterminer si les Parties ou tous autres Etats se sont conformés aux dispositions de la présente Convention.
 3. L’Organe pourra demander les renseignements supplémentaires qu’il estimera
-nécessaires pour compléter ces statistiques ou élucider telle indication qui s’y
-trouve.
+nécessaires pour compléter ces statistiques ou élucider telle indication qui s’y trouve.
 4. L’Organe n’aura pas compétence pour poser des questions ou exprimer une opinion au sujet des statistiques relatives aux stupéfiants requis pour les besoins spéciaux.
 Art. 14
 1. a)
@@ -1519,8 +1518,7 @@ Chacune des infractions énumérées aux par. 1 et 2, a, ii, du présent article
 d’extradition conclu entre les Parties. Les Parties s’engagent à comprendre ces infractions comme cas d’extradition dans tout traité
 d’extradition à conclure entre elles.
 Si une Partie qui subordonne l’extradition à l’existence d’un traité est
-saisie d’une demande d’extradition par une autre Partie avec laquelle
-elle n’est pas liée par un traité d’extradition, elle a la latitude de considérer la présente Convention comme constituant la base juridique de
+saisie d’une demande d’extradition par une autre Partie avec laquelle elle n’est pas liée par un traité d’extradition, elle a la latitude de considérer la présente Convention comme constituant la base juridique de
 l’extradition en ce qui concerne les infractions énumérées aux par. 1
 et 2, a, ii, du présent article. L’extradition est subordonnée aux autres
 conditions prévues par le droit de la Partie requise.
@@ -1806,19 +1804,19 @@ réserver le droit d’autoriser temporairement dans l’un de ses territoires:
 
 a)
 
-L’usage de l’opium à des fins quasi médicales;
+l’usage de l’opium à des fins quasi médicales;
 
 b)
 
-L’usage de l’opium à fumer;
+l’usage de l’opium à fumer;
 
 c)
 
-La mastication de la feuille de coca;
+la mastication de la feuille de coca;
 
 d)
 
-L’usage du cannabis, de la résine de cannabis, d’extraits et teintures de cannabis à des fins non médicales; et
+l’usage du cannabis, de la résine de cannabis, d’extraits et teintures de cannabis à des fins non médicales; et
 
 RS 0.120
 
@@ -1829,29 +1827,29 @@ e)
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-La production, la fabrication et le commerce des stupéfiants visés aux al. a à
+la production, la fabrication et le commerce des stupéfiants visés aux al. a à
 d aux fins mentionnées dans lesdits alinéas.
 
 2. Les réserves faites en vertu du par. 1 seront soumises aux restrictions suivantes:
 a)
 
-Les activités mentionnées au par. 1 ne pourront être autorisées que dans la
+les activités mentionnées au par. 1 ne pourront être autorisées que dans la
 mesure où elles étaient traditionnelles dans les territoires pour lesquels la réserve est faite et y étaient autorisées au 1er janvier 1961;
 
 b)
 
-Aucune exportation des stupéfiants visés au paragraphe 1 aux fins mentionnées dans ledit paragraphe ne pourra être autorisée à destination d’un Etat
+aucune exportation des stupéfiants visés au paragraphe 1 aux fins mentionnées dans ledit paragraphe ne pourra être autorisée à destination d’un Etat
 non Partie ou d’un territoire auquel la présente Convention ne s’applique pas
 aux termes de l’art. 42;
 
 c)
 
-Seules pourront être autorisées à fumer l’opium les personnes immatriculées
+seules pourront être autorisées à fumer l’opium les personnes immatriculées
 à cet effet avant le 1er janvier 1964 par les autorités compétentes;
 
 d)
 
-L’usage de l’opium à des fins quasi médicales devra être aboli dans un délai
+l’usage de l’opium à des fins quasi médicales devra être aboli dans un délai
 de quinze ans à compter de l’entrée en vigueur de la présente Convention,
 comme prévu au paragraphe 1 de l’art. 41;
 
@@ -1863,36 +1861,37 @@ comme prévu au paragraphe 1 de l’art. 41;
 
 f)
 
-L’usage du cannabis à des fins autres que médicales et scientifiques devra
+l’usage du cannabis à des fins autres que médicales et scientifiques devra
 cesser aussitôt que possible mais en tout cas dans un délai de vingt-cinq ans
 à compter de l’entrée en vigueur de la présente Convention, comme prévu au
 par. 1 de l’art. 41;
 
 g)
 
-La production, la fabrication et le commerce des stupéfiants visés au par. 1
+la production, la fabrication et le commerce des stupéfiants visés au par. 1
 pour les usages mentionnés audit paragraphe devront être réduits et finalement supprimés en même temps que ces usages.
 
 3. Toute Partie faisant une réserve en vertu du par. 1 devra:
 a)
 
-Inclure dans le rapport annuel qu’elle adressera au Secrétaire général,
+inclure dans le rapport annuel qu’elle adressera au Secrétaire général,
 conformément à l’al. a du par. 1 de l’art. 18, un exposé des progrès accomplis au cours de l’année précédente en vue de rendre effective l’abolition de
 l’usage, de la production, de la fabrication ou du commerce visée au par. 1;
 et
 
 b)
 
-Fournir à l’Organe des évaluations (art. 19) et des statistiques (art. 20) séparées pour les activités au sujet desquelles une réserve aura été faite, de la
+fournir à l’Organe des évaluations (art. 19) et des statistiques (art. 20) séparées pour les activités au sujet desquelles une réserve aura été faite, de la
 manière et sous la forme prescrites par l’Organe.
 
 4. a)
 
 Si une Partie qui fait une réserve en vertu du par. 1 ne fournit pas:
-i) Le rapport mentionné à l’al. a du par. 3 dans les six mois suivant la fin
+i) le rapport mentionné à l’al. a du par. 3 dans les six mois suivant la fin
 de l’année à laquelle ont trait les renseignements qu’il contient;
-ii) Les évaluations mentionnée à l’al. b du par. 3 dans les trois mois suivant la date fixée à cet égard par l’Organe conformément au par. 1 de
-l’art. 12;
+ii) les évaluations mentionnée à l’al. b du par. 3 dans les trois mois suivant
+la date fixée à cet égard par l’Organe conformément au par. 1 de l’art.
+12;
 
 32
 
@@ -1901,7 +1900,7 @@ par le Protocole du 25 mars 1972
 
 0.812.121
 
-iii) Les statistiques mentionnées à l’al. b du par. 3 dans les trois mois suivant la date où elles doivent être fournies conformément au par. 2 de
+iii) les statistiques mentionnées à l’al. b du par. 3 dans les trois mois suivant la date où elles doivent être fournies conformément au par. 2 de
 l’art. 20;
 l’Organe ou le Secrétaire général, selon le cas, adressera à la Partie en
 cause une notification indiquant son retard et lui demandera de fournir
@@ -2000,7 +1999,7 @@ Les sels des stupéfiants inscrits au présent tableau, dans tous les cas où ce
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d'application le 17 avril 200719
+Champ d’application le 31 mai 201319
 Etats parties
 
 Ratification
@@ -2008,12 +2007,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Afrique du Sud*
 Albanie
 Algérie*
-Allemagne*
+Allemagne* **
 Andorre*
 Angola
 Antigua-et-Barbuda
@@ -2032,7 +2029,7 @@ Belgique*
 Belize
 Bénin
 Bhoutan
-Bolivie
+Bolivie*
 Bosnie et Herzégovine
 Botswana
 Brésil*
@@ -2042,74 +2039,96 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada*
+Canada* **
 Cap-Vert
 Chili
 Chine*
 Hong Kong
 Macao
 
-16 décembre 1975
+16 décembre
 14 août
-2001 A
 26 février
-2003 A
 20 février
-1975
 13 février
-2007 A
 26 octobre
-2005
 5 avril
-1993
-7 novembre 1997 A
-16 novembre 1973
-13 septembre 1993 A
-22 novembre 1972
+7 novembre
+16 novembre
+13 septembre
+22 novembre
 1er février
-1978 A
 11 janvier
-1999 A
-23 novembre 1976
+23 novembre
 7 février
-1990 A
 9 mai
-1980
 21 juin
-1976
-13 septembre 2001
+13 septembre
 13 juin
-1984
-18 décembre 2001 A
-6 novembre 1973
+18 décembre
+6 novembre
 24 août
-2005 A
-23 septembre 1976 A
-1er septembre 1993 S
-27 décembre 1984
+11 janvier
+1er septembre
+27 décembre
 16 mai
-1973
-25 novembre 1987
+25 novembre
 18 juillet
-1996
 2 juin
-1992 A
 18 février
-1993 A
 7 juillet
-2005
 30 mai
-1974
 5 août
-1976
 24 mai
-1990 A
-19 décembre 1975
+19 décembre
 23 août
-1985 A
 6 juin
+15 décembre
+
+19
+
+36
+
+Entrée en vigueur
+
+1975
+2001 A
+2003 A
+1975
+2007 A
+2005
+1993
+1997 A
+1973
+1993 A
+1972
+1978 A
+1999 A
+1976
+1990 A
+1980
+1976
+2001
+1984
+2001 A
+1973
+2005 A
+2013 A
+1993 S
+1984
+1973
+1987
+1996
+1992 A
+1993 A
+2005
+1974
+1976
+1990 A
+1975
+1985 A
 1997
-15 décembre 1999
+1999
 
 15 janvier
 13 septembre
@@ -2133,7 +2152,7 @@ Macao
 17 janvier
 6 décembre
 23 septembre
-23 octobre
+10 février
 6 mars
 26 janvier
 15 juin
@@ -2149,10 +2168,6 @@ Macao
 22 septembre
 1er juillet
 20 décembre
-
-19
-
-36
 
 1976
 2001
@@ -2176,7 +2191,7 @@ Macao
 2002
 1973
 2005
-1976
+2013
 1992
 1985
 1973
@@ -2193,13 +2208,14 @@ Macao
 1997
 1999
 
+RO 2005 371, 2007 3763, 2013 2197.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
+
+0.812.121
 
 Stupéfiants - Conv. unique de 1961 telle que modifiée
 par le Protocole du 25 mars 1972
-
-0.812.121
 
 Etats parties
 
@@ -2207,8 +2223,6 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Chypre
 Colombie
@@ -2231,11 +2245,11 @@ Equateur
 Erythrée
 Espagne
 Estonie
-Etats-Unis*
+Etats-Unis* **
 Ethiopie
 Fidji
-Finlande
-France*
+Finlande**
+France* **
 Gabon
 Gambie
 Géorgie
@@ -2254,80 +2268,95 @@ Inde*
 Indonésie*
 Iran
 
-30 novembre 1973
+30 novembre
 3 mars
-1975 A
 1er mars
-2000 A
 3 mars
-2004
 15 juillet
-1976 A
 19 mars
-2007
 25 janvier
-1973
 14 février
-1973
 28 février
-1973
 26 juillet
-1993 S
-14 décembre 1989 A
+14 décembre
 18 avril
-1975
 22 février
-2001
-24 septembre 1993 A
+24 septembre
 14 janvier
-1974
 26 février
-1998
 17 février
-1988 A
 25 juillet
-1973
 30 janvier
-2002
 4 janvier
-1977
 5 juillet
-1996 A
-1er novembre 1972
+1er novembre
 11 octobre
-1994 A
-21 novembre 1973 A
+21 novembre
 12 janvier
-1973
-4 septembre 1975
+4 septembre
 14 octobre
-1981 A
 23 avril
-1996 A
 27 mars
-2000 A
 10 avril
-1990 A
 12 juillet
-1975
 19 août
-1998 A
-9 décembre 1975
-27 décembre 1990 A
+9 décembre
+27 décembre
 27 octobre
-1995 A
 15 juillet
-2002
 29 janvier
-1973
 8 août
-1979 A
-12 novembre 1987 A
+12 novembre
 9 août
+14 décembre
+3 septembre
+18 décembre
+
+Entrée en vigueur
+
+1973
+1975 A
+2000 A
+2004
+1976 A
+2007
+1973
+1973
+1973
+1993 S
+1989 A
+1975
+2001
+1993 A
+1974
+1998
+1988 A
+1973
+2002
+1977
+1996 A
+1972
+1994 A
+1973 A
+1973
+1975
+1981 A
+1996 A
+2000 A
+1990 A
+1975
+1998 A
+1975
+1990 A
+1995 A
+2002
+1973
+1979 A
+1987 A
 1991 A
-14 décembre 1978 A
-3 septembre 1976
-18 décembre 2001
+1978 A
+1976
+2001
 
 8 août
 8 août
@@ -2430,17 +2459,18 @@ Déclaration de
 succession (S)
 
 Iraq*
-Irlande
+Irlande**
 Islande
 Israël* **
-Italie
+Italie**
 Jamaïque
-Japon
+Japon**
 Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
 Koweït*
+Laos
 Lesotho
 Lettonie
 Liban
@@ -2459,7 +2489,7 @@ Malte
 Maroc
 Maurice
 Mauritanie
-Mexique*
+Mexique* **
 Micronésie
 Moldova
 Monaco
@@ -2471,7 +2501,6 @@ Namibie
 Népal*
 Nicaragua
 Niger
-Nigéria
 
 25 septembre
 16 décembre
@@ -2485,6 +2514,7 @@ Nigéria
 9 février
 7 octobre
 7 novembre
+16 mars
 4 novembre
 16 juillet
 5 mars
@@ -2515,7 +2545,6 @@ Nigéria
 29 juin
 15 février
 28 décembre
-24 juin
 
 38
 
@@ -2533,6 +2562,7 @@ Entrée en vigueur
 1973 A
 1994 A
 1973 A
+2009
 1974 A
 1993 A
 1997
@@ -2563,7 +2593,6 @@ Entrée en vigueur
 1987 A
 2005
 1973
-1981 A
 
 25 octobre
 15 janvier
@@ -2577,6 +2606,7 @@ Entrée en vigueur
 8 août
 6 novembre
 8 août
+15 avril
 8 août
 15 août
 4 avril
@@ -2607,7 +2637,6 @@ Entrée en vigueur
 29 juillet
 17 mars
 8 août
-24 juillet
 
 1978
 1981
@@ -2621,6 +2650,7 @@ Entrée en vigueur
 1975
 1994
 1975
+2009
 1975
 1993
 1997
@@ -2651,7 +2681,6 @@ Entrée en vigueur
 1987
 2005
 1975
-1981
 
 0.812.121
 
@@ -2665,82 +2694,89 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nigéria
+24 juin
+Norvège
+12 novembre
+Nouvelle-Zélande
+7 juin
+Nioué
+7 juin
+Tokelau
+7 juin
+Oman
+24 juillet
+Ouganda
+15 avril
+Ouzbékistan
+24 août
+Pakistan*
+2 juillet
+Palaos
+19 août
+Panama*
+19 octobre
+Papouasie-Nouvelle-Guinée*
+28 octobre
+Paraguay
+20 juin
+Pays-Bas**
+29 mai
+Aruba
+29 mai
+Curaçao
+29 mai
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+29 mai
+Sint Maarten
+29 mai
+Pérou
+12 septembre
+Philippines
+7 juin
+Pologne*
+9 juin
+Portugal**
+20 avril
+Qatar
+3 octobre
+République centrafricaine
+15 octobre
+République dominicaine
+21 septembre
+République tchèque
+30 décembre
+Roumanie*
+14 janvier
+Royaume-Uni**
+20 juin
+Anguilla
+20 juin
+Bermudes
+20 juin
+Gibraltar
+20 juin
+Guernesey
+20 juin
+Ile de Man
+20 juin
+Iles Cayman
+20 juin
+Iles Falkland et ses dépendances
+(Géorgie du Sud et îles Sandwich
+du Sud)
+20 juin
+Iles Turques et Caïques
+20 juin
+Iles Vierges britanniques
+20 juin
+Jersey
+20 juin
+
 Entrée en vigueur
 
-Norvège
-Nouvelle-Zélande
-Nioué
-Tokelau
-Oman
-Ouganda
-Ouzbékistan
-Pakistan*
-Palaos
-Panama*
-Papouasie-Nouvelle-Guinée*
-Paraguay
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou*
-Philippines
-Pologne*
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie*
-Royaume-Uni**
-Anguilla
-Bermudes
-Gibraltar
-Guernesey
-Ile de Man
-Iles Cayman
-Iles Falkland et ses dépendances
-(Géorgie du Sud et îles Sandwich du Sud)
-Iles Turques et Caïques
-Iles Vierges britanniques
-Jersey
-Montserrat
-Sainte-Hélène et dépendances
-(Ascension et Tristan da Cunha)
-Russie*
-Rwanda
-
-12 novembre
-7 juin
-7 juin
-7 juin
-24 juillet
-15 avril
-24 août
-2 juillet
-19 août
-19 octobre
-28 octobre
-20 juin
-29 mai
-29 mai
-29 mai
-12 septembre
-7 juin
-9 juin
-20 avril
-3 octobre
-15 octobre
-21 septembre
-30 décembre
-14 janvier
-20 juin
-20 juin
-20 juin
-20 juin
-20 juin
-20 juin
-20 juin
-
+1981 A
 1973
 1990
 1990
@@ -2754,6 +2790,43 @@ Rwanda
 1980
 1973
 1987
+1987
+1987
+
+24 juillet
+12 décembre
+7 juillet
+7 juillet
+7 juillet
+23 août
+15 mai
+23 septembre
+1er août
+18 septembre
+18 novembre
+27 novembre
+20 juillet
+28 juin
+28 juin
+28 juin
+
+1981
+1973
+1990
+1990
+1990
+1987
+1988
+1995
+1999
+1998
+1972
+1980
+1973
+1987
+1987
+1987
+
 1987
 1987
 1977
@@ -2773,19 +2846,6 @@ Rwanda
 1978
 1978
 
-12 décembre
-7 juillet
-7 juillet
-7 juillet
-23 août
-15 mai
-23 septembre
-1er août
-18 septembre
-18 novembre
-27 novembre
-20 juillet
-28 juin
 28 juin
 28 juin
 12 octobre
@@ -2805,19 +2865,6 @@ Rwanda
 20 juillet
 20 juillet
 
-1973
-1990
-1990
-1990
-1987
-1988
-1995
-1999
-1998
-1972
-1980
-1973
-1987
 1987
 1987
 1977
@@ -2837,13 +2884,6 @@ Rwanda
 1978
 1978
 
-20 juin
-20 juin
-20 juin
-20 juin
-20 juin
-
-1978
 1978
 1978
 1978
@@ -2853,29 +2893,12 @@ Rwanda
 20 juillet
 20 juillet
 20 juillet
-20 juillet
 
 1978
 1978
 1978
 1978
-1978
 
-20 juin
-3 juin
-15 juillet
-
-1978
-1996 A
-1981 A
-
-20 juillet
-3 juillet
-14 août
-
-1978
-1996
-1981
 39
 
 0.812.121
@@ -2889,6 +2912,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Montserrat
+Sainte-Hélène et dépendances
+Ascension et Tristan da Cunha)
+Russie* **
+Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
@@ -2928,6 +2956,17 @@ Yémen
 Zambie
 Zimbabwe
 
+20 juin
+
+1978
+
+20 juillet
+
+1978
+
+20 juin
+3 juin
+15 juillet
 5 juillet
 9 mai
 10 octobre
@@ -2967,13 +3006,9 @@ Zimbabwe
 13 mai
 30 juillet
 
-*
-**
-
-40
-
-Entrée en vigueur
-
+1978
+1996 A
+1981 A
 1991
 1994
 2000
@@ -3013,89 +3048,101 @@ Entrée en vigueur
 1998 A
 1993 A
 
-5 août
-1991
-8 juin
-1994
-9 novembre 2000
-6 février
-1976
-27 octobre
-1979
-7 juillet
-1978
 20 juillet
-1996
-24 mars
-1974
-27 avril
-1992
-30 mars
-1992
-6 juillet
-1994
-8 août
-1975
-1er janvier
-1993
-25 juin
-1991
-9 juillet
-1988
-4 juillet
-1994
-29 juillet
-1981
-8 août
-1975
-22 mai
-1996
-28 mars
-1990
-17 novembre 1995
-3 mars
-1974
-25 avril
-1997
-24 avril
-1999
-8 février
-1975
-10 décembre 1976
-5 octobre
-1973
-23 août
-1979
-29 juillet
-1976
-23 février
-1996
-19 août
-2001
+3 juillet
+14 août
+5 août
+8 juin
+9 novembre
+6 février
 27 octobre
-2001
-1er décembre 1975
-3 janvier
-1986
-4 décembre 1997
+7 juillet
+20 juillet
+24 mars
+27 avril
+30 mars
+6 juillet
+8 août
+1er janvier
+25 juin
+9 juillet
+4 juillet
+29 juillet
+8 août
+22 mai
+28 mars
+17 novembre
+3 mars
+25 avril
 24 avril
-1996
+8 février
+10 décembre
+5 octobre
+23 août
+29 juillet
+23 février
+19 août
+27 octobre
+1er décembre
+3 janvier
+4 décembre
+24 avril
 12 juin
-1998
 29 août
+
+1978
+1996
+1981
+1991
+1994
+2000
+1976
+1979
+1978
+1996
+1974
+1992
+1992
+1994
+1975
+1993
+1991
+1988
+1994
+1981
+1975
+1996
+1990
+1995
+1974
+1997
+1999
+1975
+1976
+1973
+1979
+1976
+1996
+2001
+2001
+1975
+1986
+1997
+1996
+1998
 1993
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+40
+
+Entrée en vigueur
 
 Stupéfiants - Conv. unique de 1961 telle que modifiée
 par le Protocole du 25 mars 1972
 
 Etats parties
+
+*
+**
 
 Ratification
 Adhésion (A)
@@ -3105,6 +3152,12 @@ succession (S)
 0.812.121
 
 Entrée en vigueur
+
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes originaux peuvent être consultés sous: www.untreaty.un.org/
+ou obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne..
 
 Réserves et déclarations
 Suisse
