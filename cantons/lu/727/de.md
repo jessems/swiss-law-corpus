@@ -3,204 +3,145 @@ jurisdiction: "LU"
 number: "727"
 title: "Verordnung über die Abschätzung von Wildschaden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60362/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/727/versions/2196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11421"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 727
-Verordnung
-über die Abschätzung von Wildschaden
-vom 22. März 1976* (Stand 1. Januar 2011)
+727
+
+Verordnung<br>über die Abschätzung von Wildschaden
+
+vom 22.03.1976 (Stand 01.06.2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960 1,
+
+gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960[^1],
+
 auf Antrag des Volkswirtschaftsdepartementes,
+
 beschliesst:
 
-I. Verfahren
-§ 12
+# 1 Verfahren
 
-Örtliche Zuständigkeit
-Zuständig zur erstinstanzlichen Abschätzung von Wildschaden ist die Schätzungskommission des Bezirksgerichtskreises, in dem das betroffene Grundstück liegt.
+###### § 1 \* Örtliche Zuständigkeit
 
-§2
-Einleitung des Verfahrens
-Das Schätzungsverfahren wird eingeleitet, indem der Geschädigte den behaupteten
-Schaden beim Obmann der Schätzungskommission mündlich oder schriftlich geltend
-macht.
-§3
-Inhalt der Schadenanmeldung
-Bei der Anmeldung des Schadens sind anzugeben:
-a. der Name des Geschädigten,
-b. der Name des Jagdpächters, bei einer Mehrzahl von Jagdpächtern (Jagdgesellschaft)
-der Name desjenigen, der ins Recht gefasst werden soll,
-c. der Schadenort,
-* G 1976 42
-1
-SRL Nr. 725
-2
-Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+<sup>1</sup> Zuständig zur erstinstanzlichen Abschätzung von Wildschaden ist die Schätzungskommission des Bezirksgerichtskreises, in dem das betroffene Grundstück liegt.
 
-2
+###### § 2 Einleitung des Verfahrens
 
-Nr. 727
+<sup>1</sup> Das Schätzungsverfahren wird eingeleitet, indem der Geschädigte den behaupteten Schaden beim Obmann der Schätzungskommission mündlich oder schriftlich geltend macht.
 
-d. der Forderungsbetrag,
-e. sofern der Streitwert mehr als Fr. 100.– beträgt, der Name des vom Geschädigten zu
-ernennenden Kommissionsmitgliedes.
+###### § 3 Inhalt der Schadenanmeldung
 
-§4
+<sup>1</sup> Bei der Anmeldung des Schadens sind anzugeben:
 
-Bestellung der Schätzungskommission
-Beträgt der Streitwert mehr als Fr. 100.– und hat der Geschädigte das von ihm zu ernennende Mitglied der Kommission bezeichnet, so fordert der Obmann den Jagdpächter
-zur Bekanntgabe des von ihm zu ernennenden Mitgliedes auf.
+- a. der Name des Geschädigten,
+- b. der Name des Jagdpächters, bei einer Mehrzahl von Jagdpächtern (Jagdgesellschaft) der Name desjenigen, der ins Recht gefasst werden soll,
+- c. der Schadenort,
+- d. der Forderungsbetrag,
+- e. sofern der Streitwert mehr als Fr. 100.– beträgt, der Name des vom Geschädigten zu ernennenden Kommissionsmitgliedes.
 
-1
+###### § 4 Bestellung der Schätzungskommission
 
-2
-Kommt der Jagdpächter der Aufforderung nicht nach, so ernennt der Obmann selber
-das Mitglied.
-3
+<sup>1</sup> Beträgt der Streitwert mehr als Fr. 100.– und hat der Geschädigte das von ihm zu ernennende Mitglied der Kommission bezeichnet, so fordert der Obmann den Jagdpächter zur Bekanntgabe des von ihm zu ernennenden Mitgliedes auf.
 
-Wird ein nichtständiges Mitglied gestützt auf die §§ 14 und 15 des Verwaltungsrechtspflegegesetzes 3 mit Erfolg abgelehnt, so ist der Partei, die es ernannt hat, Gelegenheit zu
-geben, ein anderes Mitglied zu ernennen.
+<sup>2</sup> Kommt der Jagdpächter der Aufforderung nicht nach, so ernennt der Obmann selber das Mitglied.
 
-§5
-Ort und Zeitpunkt der Verhandlung
-Die Verhandlung hat, sofern nicht besondere Gründe gegeben sind, bei Streitigkeiten bis
-zu Fr. 100.– innert zehn Tagen nach Geltendmachung des Schadens, bei Streitigkeiten
-über Fr. 100.– innert zehn Tagen nach Bestellung der Schätzungskommission am Schadenort stattzufinden.
-§6
-Vorladung der Parteien
-Die Parteien sind zum persönlichen Erscheinen vorzuladen.
-§7
+<sup>3</sup> Wird ein nichtständiges Mitglied gestützt auf die §§ 14 und 15 des Verwaltungsrechtspflegegesetzes[^2] mit Erfolg abgelehnt, so ist der Partei, die es ernannt hat, Gelegenheit zu geben, ein anderes Mitglied zu ernennen.
 
-Zweite Verhandlung
-Leistet eine Partei der Vorladung zur Verhandlung nicht Folge, so erlässt der Obmann
-eine Vorladung zu einer zweiten Verhandlung.
-1
+###### § 5 Ort und Zeitpunkt der Verhandlung
 
-2
+<sup>1</sup> Die Verhandlung hat, sofern nicht besondere Gründe gegeben sind, bei Streitigkeiten bis zu Fr. 100.– innert zehn Tagen nach Geltendmachung des Schadens, bei Streitigkeiten über Fr. 100.– innert zehn Tagen nach Bestellung der Schätzungskommission am Schadenort stattzufinden.
 
-Die zweite Verhandlung findet trotz Abwesenheit einer Partei statt.
+###### § 6 Vorladung der Parteien
 
-3
+<sup>1</sup> Die Parteien sind zum persönlichen Erscheinen vorzuladen.
 
-Bleibt der Geschädigte fern, so ist bei der Entscheidung von der Schadenmeldung auszugehen.
-4
+###### § 7 Zweite Verhandlung
 
-Bleibt der Jagdpächter fern, so hat der ganze vom Geschädigten geltend gemachte
-Schaden als bestritten zu gelten.
+<sup>1</sup> Leistet eine Partei der Vorladung zur Verhandlung nicht Folge, so erlässt der Obmann eine Vorladung zu einer zweiten Verhandlung.
 
-§8
+<sup>2</sup> Die zweite Verhandlung findet trotz Abwesenheit einer Partei statt.
 
-Entscheid
-Der Entscheid über den geschuldeten Schadenersatz wird gestützt auf die Schadenmeldung, die mündlichen Parteianbringen an der Verhandlung und die Ergebnisse des Augenscheins gefällt.
-1
+<sup>3</sup> Bleibt der Geschädigte fern, so ist bei der Entscheidung von der Schadenmeldung auszugehen.
 
-3
+<sup>4</sup> Bleibt der Jagdpächter fern, so hat der ganze vom Geschädigten geltend gemachte Schaden als bestritten zu gelten.
 
-SRL Nr. 40
+###### § 8 Entscheid
 
-Nr. 727
+<sup>1</sup> Der Entscheid über den geschuldeten Schadenersatz wird gestützt auf die Schadenmeldung, die mündlichen Parteianbringen an der Verhandlung und die Ergebnisse des Augenscheins gefällt.
 
-3
+<sup>2</sup> Über allfällige Gegenforderungen des Jagdpächters gegen den Geschädigten ist nicht zu befinden.
 
-2
-Über allfällige Gegenforderungen des Jagdpächters gegen den Geschädigten ist nicht
-zu befinden.
+###### § 9 Aufschub des Entscheides
 
-§9
+<sup>1</sup> Der Entscheid darf ausnahmsweise bis zur Reifezeit der Kulturen aufgeschoben werden, wenn die Voraussetzung des § 12 Abs. 4 erfüllt ist.
 
-Aufschub des Entscheides
-Der Entscheid darf ausnahmsweise bis zur Reifezeit der Kulturen aufgeschoben werden, wenn die Voraussetzung des § 12 Abs. 4 erfüllt ist.
-1
+<sup>2</sup> In diesem Fall ist die vorläufige Schadensumme zu ermitteln und für die endgültige Schadenberechnung zur Reifezeit im Protokoll vorzumerken.
 
-2
+###### § 10 Mitteilung des Entscheides
 
-In diesem Fall ist die vorläufige Schadensumme zu ermitteln und für die endgültige
-Schadenberechnung zur Reifezeit im Protokoll vorzumerken.
+<sup>1</sup> Der Entscheid ist ins Protokoll einzutragen und den Parteien schriftlich mitzuteilen.
 
-§ 10
-1
+<sup>2</sup> Die schriftliche Mitteilung kann durch Zustellung einer Abschrift oder eines Durchschlages des vollständig geführten Protokolls erfolgen.
 
-Mitteilung des Entscheides
-Der Entscheid ist ins Protokoll einzutragen und den Parteien schriftlich mitzuteilen.
+<sup>3</sup> Wird der Entscheid mündlich eröffnet und erklären beide Parteien unterschriftlich die Annahme, so kann von einer schriftlichen Mitteilung abgesehen werden.
 
-2
-Die schriftliche Mitteilung kann durch Zustellung einer Abschrift oder eines Durchschlages des vollständig geführten Protokolls erfolgen.
-3
+###### § 11 \* Verwaltungsgerichtsbeschwerde
 
-Wird der Entscheid mündlich eröffnet und erklären beide Parteien unterschriftlich die
-Annahme, so kann von einer schriftlichen Mitteilung abgesehen werden.
+<sup>1</sup> Gegen den Entscheid der Schätzungskommission kann innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde beim Kantonsgericht erhoben werden.
 
-§ 114
+# 2 Grundsätze für die Schadenabschätzung
 
-Verwaltungsgerichtsbeschwerde
-Gegen den Entscheid der Schätzungskommission kann innert 30 Tagen nach Zustellung
-Verwaltungsgerichtsbeschwerde erhoben werden.
+###### § 12 Schaden in Feldern, Wiesen und Gärten
 
-II. Grundsätze für die Schadenabschätzung
-§ 12
+<sup>1</sup> Haben die beschädigten Kulturen ihre volle Reife noch nicht erreicht, so ist zu berechnen, welches Quantum sich ohne Wildschaden nach dem natürlichen Lauf der Dinge bis zur Erntezeit ergeben würde. Hiervon ist der Ertrag in Abzug zu bringen, der durch nachträgliches Wachstum der beschädigten Kulturen zu erwarten ist.
 
-Schaden in Feldern, Wiesen und Gärten
-Haben die beschädigten Kulturen ihre volle Reife noch nicht erreicht, so ist zu berechnen, welches Quantum sich ohne Wildschaden nach dem natürlichen Lauf der Dinge bis
-zur Erntezeit ergeben würde. Hiervon ist der Ertrag in Abzug zu bringen, der durch
-nachträgliches Wachstum der beschädigten Kulturen zu erwarten ist.
-1
+<sup>2</sup> Bei Berechnung des reinen Schadens ist mitzuberücksichtigen, was nach den Grundsätzen einer ordentlichen Bewirtschaftung durch Wiederanbau noch im gleichen Jahr eingebracht werden kann; kann alles eingebracht werden, so sind die Auslagen und die Arbeit für den Wiederanbau als Schaden zu berechnen.
 
-2
+<sup>3</sup> Für die Einsparung der Besorgungs- und Erntekosten kann ein angemessener Abzug gemacht werden.
 
-Bei Berechnung des reinen Schadens ist mitzuberücksichtigen, was nach den
-Grundsätzen einer ordentlichen Bewirtschaftung durch Wiederanbau noch im gleichen
-Jahr eingebracht werden kann; kann alles eingebracht werden, so sind die Auslagen und
-die Arbeit für den Wiederanbau als Schaden zu berechnen.
-3
+<sup>4</sup> Erscheint ein Wachstum der beschädigten Kulturen noch möglich, so haben bei der ersten Abschätzung sowohl der Geschädigte als auch der Jagdpächter das Recht, eine zweite Abschätzung zur Zeit der Reife zu verlangen. In diesem Falle ist die ausgemittelte Schadensumme bloss vorzumerken. Bei der endgültigen Festsetzung des Schadens ist der Minderwert nach den zur Zeit der Ernte gültigen Durchschnittspreisen zu berechnen.
 
-Für die Einsparung der Besorgungs- und Erntekosten kann ein angemessener Abzug
-gemacht werden.
+###### § 13 Schaden an Obstbäumen
 
-4
+<sup>1</sup> Ist zu erwarten, dass der beschädigte Baum abstirbt oder verkrüppelt, so soll der ganze Wert des Baumes entschädigt werden. Ist dagegen bloss ein Zuwachsverlust vorauszusehen, so soll der Schadenersatz einem Teil des Baumwertes entsprechen.
 
-Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
+###### § 14 Schaden an Waldbäumen
 
-4
+<sup>1</sup> Können die beschädigten Bäume, Jungwüchse oder andere Pflanzungen den Schaden voraussichtlich ohne bleibenden Nachteil ausheilen, so ist der Schadenersatz nach der erforderlichen Erholungszeit zu bemessen. Kann dagegen der Schaden voraussichtlich nicht geheilt werden, so ist der Minderwert zu ersetzen. Bei Totalschaden ist der volle Wert unter Abzug des Holzwertes zu ersetzen.
 
-Nr. 727
+###### § 15 Milderung der Ersatzpflicht
 
-4
-Erscheint ein Wachstum der beschädigten Kulturen noch möglich, so haben bei der ersten Abschätzung sowohl der Geschädigte als auch der Jagdpächter das Recht, eine zweite Abschätzung zur Zeit der Reife zu verlangen. In diesem Falle ist die ausgemittelte
-Schadensumme bloss vorzumerken. Bei der endgültigen Festsetzung des Schadens ist
-der Minderwert nach den zur Zeit der Ernte gültigen Durchschnittspreisen zu berechnen.
+<sup>1</sup> Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des Jagdpächters angemessen zu berücksichtigen (§ 38 des Jagdgesetzes[^3]).
 
-§ 13
-Schaden an Obstbäumen
-Ist zu erwarten, dass der beschädigte Baum abstirbt oder verkrüppelt, so soll der ganze
-Wert des Baumes entschädigt werden. Ist dagegen bloss ein Zuwachsverlust vorauszusehen, so soll der Schadenersatz einem Teil des Baumwertes entsprechen.
-§ 14
-Schaden an Waldbäumen
-Können die beschädigten Bäume, Jungwüchse oder andere Pflanzungen den Schaden
-voraussichtlich ohne bleibenden Nachteil ausheilen, so ist der Schadenersatz nach der
-erforderlichen Erholungszeit zu bemessen. Kann dagegen der Schaden voraussichtlich
-nicht geheilt werden, so ist der Minderwert zu ersetzen. Bei Totalschaden ist der volle
-Wert unter Abzug des Holzwertes zu ersetzen.
-§ 15
-Milderung der Ersatzpflicht
-Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des
-Jagdpächters angemessen zu berücksichtigen (§ 38 des Jagdgesetzes 5).
+# 3 Inkrafttreten
 
-III. Inkrafttreten
-§ 16
-Die Verordnung tritt am 1. April 1976 in Kraft und ersetzt die Verordnung des Obergerichtes über die Abschätzung von Wildschaden vom 20. Dezember 1961 6. Sie ist zu
-veröffentlichen.
-Luzern, 22. März 1976
-Im Namen des Regierungsrates
-Der Schultheiss: Gut
-Der Staatsschreiber-Stellvertreter: Buchs
-5
-6
+###### § 16
 
-SRL Nr. 725
-V XVI 321
+<sup>1</sup> Die Verordnung tritt am 1. April 1976 in Kraft und ersetzt die Verordnung des Obergerichtes über die Abschätzung von Wildschaden vom 20. Dezember 1961[^4]. Sie ist zu veröffentlichen.
+
+G 1976 42
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 22.03.1976 | 01.04.1976 | Erstfassung | G 1976 42 |
+| § 1 | 14.12.2010 | 01.01.2011 | geändert | G 2010 358 |
+| § 11 | 30.04.2013 | 01.06.2013 | geändert | G 2013 187 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 22.03.1976 | 01.04.1976 | Erlass | Erstfassung | G 1976 42 |
+| 14.12.2010 | 01.01.2011 | § 1 | geändert | G 2010 358 |
+| 30.04.2013 | 01.06.2013 | § 11 | geändert | G 2013 187 |
+
+[^1]: SRL Nr. 725
+[^2]: SRL Nr. 40
+[^3]: SRL Nr. 725
+[^4]: V XVI 321
