@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/126270/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/126281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -306,12 +306,15 @@ abweichende Arbeitsverträge abgeschlossen werden.
 die Bemessung des Gehalts, die Regelung von Nebenbeschäftigung, Ferien und Urlaub.
 3 Soweit nicht der Regierungsrat als Anstellungsbehörde für den Abschluss des Arbeitsvertrags zuständig
 
-ist, sind es die Direktionen oder die Staatskanzlei im Einvernehmen mit der zuständigen Stelle der
-Finanzdirektion. Der Arbeitsvertrag wird im Einvernehmen mit der Justiz-, Gemeinde- und Kirchendirektion
-abgeschlossen, wenn die Finanzdirektion betroffen ist.
-4 Das Obergericht, das Verwaltungsgericht oder die Generalstaatsanwaltschaft sind in ihrem jeweiligen
+ist, sind es die Direktionen oder die Staatskanzlei sowie die diesem Gesetz unterstellten Anstalten mit
+eigener Rechtspersönlichkeit im Einvernehmen mit der zuständigen Stelle der Finanzdirektion. Der
+Arbeitsvertrag wird im Einvernehmen mit der Justiz-, Gemeinde- und Kirchendirektion abgeschlossen,
+wenn die Finanzdirektion betroffen ist. [Fassung vom 20. 11. 2012]
+4 Die Justizleitung, das Obergericht, das Verwaltungsgericht, die übrigen verwaltungsunabhängigen
 
-Bereich zuständig für den Abschluss punktuell abweichender Arbeitsverträge. [Eingefügt am 11. 6. 2009]
+Verwaltungsjustizbehörden und die Generalstaatsanwaltschaft sind in ihrem jeweiligen Bereich zuständig
+für den Abschluss punktuell abweichender Arbeitsverträge. Die zuständige Stelle der Finanzdirektion
+nimmt vorgängig dazu Stellung. [Fassung vom 20. 11. 2012]
 Art. 19
 Anstellungsbehörde [Fassung vom 2. 4. 2008]
 1 Anstellungsbehörden sind der Regierungsrat, die Justizleitung, das Obergericht, das
@@ -323,6 +326,10 @@ Rechtspersönlichkeit. [Fassung vom 11. 6. 2009]
 
 können die Befugnis durch Verordnung an ihnen unterstellte Organisationseinheiten übertragen.
 3 Das Obergericht kann seine Befugnis auf die Regionalgerichte [Fassung vom 11. 6. 2009] übertragen.
+4 Die Generalstaatsanwaltschaft kann ihre Befugnis an die leitenden Staatsanwältinnen und
+
+Staatsanwälte sowie die leitende Jugendanwältin oder den leitenden Jugendanwalt übertragen. [Eingefügt
+am 20. 11. 2012]
 
 Art. 20
 Aufsichtsbehörde
@@ -342,6 +349,7 @@ Stellenbesetzung
 oder den Inhaber einer anderen Stelle besetzt werden kann.
 Art. 22
 Probezeit
+
 1 Unter Vorbehalt einer abweichenden Regelung im Einzelfall stellt die Anstellungsbehörde die
 
 Angestellten in der Regel auf Probe an. [Fassung vom 2. 4. 2008]
@@ -349,7 +357,6 @@ Angestellten in der Regel auf Probe an. [Fassung vom 2. 4. 2008]
 
 gekündigt werden. Während des ersten Monats beträgt die Kündigungsfrist sieben Tage, während der
 weiteren Probezeit einen Monat.
-
 3 Die Probezeit dauert unter Vorbehalt von Absatz 4 höchstens sechs Monate. Erfolgt während der
 
 Probezeit keine Kündigung, wird das Arbeitsverhältnis definitiv.
@@ -412,6 +419,7 @@ Art. 27
 Befristetes Arbeitsverhältnis
 Das befristete Arbeitsverhältnis endet ohne Kündigung mit Ablauf der festgelegten Dauer.
 Art. 27a [Eingefügt am 2. 4. 2008]
+
 Austrittsvereinbarung
 1 Ein Arbeitsverhältnis kann im gegenseitigen Einvernehmen durch Austrittsvereinbarung aufgelöst
 
@@ -419,16 +427,19 @@ werden.
 2 Abweichungen von diesem Gesetz sind zulässig betreffend Kündigungsfrist (Art. 25 Abs. 1) und
 
 Abgangsentschädigung (Art. 32), wobei die Abgangsentschädigung den gesetzlich vorgesehenen
-
 Maximalbetrag nicht überschreiten darf. Überdies können Beiträge an die Kosten einer externen
 Unterstützung bei der beruflichen Neuorientierung gewährt werden.
 3 Soweit nicht der Regierungsrat als Anstellungsbehörde für den Abschluss der Austrittsvereinbarung
 
-zuständig ist, sind es die Direktionen oder die Staatskanzlei im Einvernehmen mit der zuständigen Stelle
-der Finanzdirektion sowie für ihren jeweiligen Bereich das Obergericht, das Verwaltungsgericht, die
-übrigen verwaltungsunabhängigen Verwaltungsjustizbehörden und die Generalstaatsanwaltschaft. Die
-Austrittsvereinbarung wird im Einvernehmen mit der Justiz-, Gemeinde- und Kirchendirektion
-abgeschlossen, wenn die Finanzdirektion betroffen ist. [Fassung vom 11. 6. 2009]
+zuständig ist, sind es die Direktionen oder die Staatskanzlei sowie für ihren jeweiligen Bereich die diesem
+Gesetz unterstellten Anstalten mit eigener Rechtspersönlichkeit im Einvernehmen mit der zuständigen
+Stelle der Finanzdirektion. Die Austrittsvereinbarung wird im Einvernehmen mit der Justiz-, Gemeinde- und
+Kirchendirektion abgeschlossen, wenn die Finanzdirektion betroffen ist. [Fassung vom 20. 11. 2012]
+4 Die Justizleitung, das Obergericht, das Verwaltungsgericht, die übrigen verwaltungsunabhängigen
+
+Verwaltungsjustizbehörden und die Generalstaatsanwaltschaft sind für ihren jeweiligen Bereich zuständig
+für den Abschluss von Austrittsvereinbarungen. Die zuständige Stelle der Finanzdirektion nimmt vorgängig
+dazu Stellung. [Eingefügt am 20. 11. 2012]
 Art. 28
 Kündigung zur Unzeit
 1 Nach Ablauf der Probezeit darf die Anstellungsbehörde [Fassung vom 2. 4. 2008] das Arbeitsverhältnis
@@ -489,6 +500,7 @@ weiterbeschäftigt.
 2 Wenn die Anstellungsbehörde [Fassung vom 2. 4. 2008] die Unmöglichkeit einer Weiterbeschäftigung
 
 feststellt aus Gründen, welche die betroffene Person nicht zu vertreten hat, entsteht ein Anspruch nach
+
 Artikel 32 oder 33.
 Art. 30
 Kündigung infolge Aufhebung der Stelle
@@ -559,6 +571,7 @@ eine Überbrückungsrente.
 
 Vorsorgeeinrichtung. An den besonderen Rentenanspruch bei unverschuldeter Auflösung des
 Arbeitsverhältnisses werden eine ausgerichtete Austrittsleistung und allfällige Leistungen anderer
+
 Sozialversicherungen angerechnet.
 5 Nimmt eine Person, die eine Sonderrente bezieht, die Erwerbstätigkeit wieder auf, kommen die
 
@@ -568,7 +581,6 @@ Art. 34
 Unverschuldete Entlassung
 Bei Kündigung des Arbeitsverhältnisses nach Artikel 30 gelten Personen als unverschuldet entlassen,
 wenn ihnen keine andere zumutbare Stelle im Sinn von Artikel 31 angeboten worden ist.
-
 Art. 35
 Vorsorgerechtliche Verschuldensfeststellung
 1 Kündigt die Anstellungsbehörde [Fassung vom 2. 4. 2008] das Arbeitsverhältnis, wird festgestellt, ob die
@@ -585,9 +597,13 @@ Kirchendirektion festgestellt, wenn die Finanzdirektion betroffen ist.
 
 Die zuständige Behörde gemäss Absatz 2 kann den Entscheid der Verschuldensfeststellung an den
 Regierungsrat überweisen, wenn das Verschulden verwaltungsintern umstritten ist.
-4 Die übrigen Anstellungsbehörden nach Artikel 19 stellen das Verschulden zusammen mit der Kündigung
+4 Die diesem Gesetz unterstellten Anstalten mit eigener Rechtspersönlichkeit stellen, wenn sie
 
-fest. [Eingefügt am 11. 6. 2009]
+Anstellungsbehörde gemäss Artikel 19 sind, das Verschulden im Einvernehmen mit der Finanzdirektion
+fest. Die Justizleitung, das Obergericht, das Verwaltungsgericht, die übrigen verwaltungsunabhängigen
+Verwaltungsjustizbehörden und die Generalstaatsanwaltschaft holen, wenn sie Anstellungsbehörde
+gemäss Artikel 19 sind, vorgängig zur vorsorgerechtlichen Verschuldensfeststellung eine Stellungnahme
+der zuständigen Stelle der Finanzdirektion ein. [Fassung vom 20. 11. 2012]
 Art. 36
 Finanzierung der Kosten
 Der Kanton ersetzt der BPK bzw. der BLVK die aus den besonderen Rentenansprüchen nach Artikel 33
@@ -644,7 +660,6 @@ die durch die besondere Gesetzgebung bezeichneten Behörden.
 
 Art. 39
 Beendigung mit Ablauf der Amtsdauer
-
 1 Das Arbeitsverhältnis endet mit Ablauf der Amtsdauer.
 2 Wenn die Justizkommission gedenkt, dem Grossen Rat die Nichtwiederwahl eines hauptamtlichen
 
@@ -700,6 +715,7 @@ Art. 42
 ... [Aufgehoben am 5. 4. 2011]
 Art. 43 [Fassung vom 5. 4. 2011]
 Folgen unverschuldeter Abberufung oder Nichtwiederwahl
+
 Im Falle einer unverschuldeten Abberufung oder Nichtwiederwahl gelten die Bestimmungen der Artikel 31
 bis 36. Das Abberufungsgericht stellt fest, ob die Nichtwiederwahl oder die Auflösung vor Ablauf der
 Amtsdauer unverschuldet ist oder nicht.
@@ -710,7 +726,6 @@ Art. 44
 Art. 45
 Niederlassungsfreiheit
 1 Für die Mitarbeiterinnen und Mitarbeiter gilt die Niederlassungsfreiheit.
-
 2 Der Regierungsrat kann durch Verordnung für bestimmte Berufsgruppen eine grundsätzliche
 
 Wohnsitzpflicht festlegen, wenn überwiegende öffentliche Interessen es verlangen.
@@ -752,6 +767,7 @@ Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr Verhalten au
 des Arbeitsverhältnisses beschränkt.
 Art. 51
 Kostenersatz
+
 1 Werden Mitarbeiterinnen und Mitarbeiter in Ausübung ihres Amtes durch Dritte in ein Verfahren
 
 gezogen, übernimmt der Arbeitgeber auf Gesuch hin die Gerichts- und Anwaltskosten ganz oder teilweise
@@ -766,11 +782,10 @@ beruflichen Tätigkeit vereinbar sind.
 2 Für die Ausübung öffentlicher Ämter können je nach Bedeutung des auszuübenden Amtes maximal 15
 
 Arbeitstage pro Jahr in Anspruch genommen werden, ohne dass damit eine Gehaltskürzung oder eine
-Abgabepflicht verbunden ist. Erfordert die Ausübung des Amtes eine weiter gehende Abwesenheit, ist der
-Regierungsrat zur Regelung des Einzelfalles ermächtigt. Er kann in diesem Fall eine angemessene
-Gehaltskürzung oder eine Abgabepflicht der für die Ausübung des öffentlichen Amtes bezogenen
-
-Entschädigung festlegen.
+Abgabepflicht verbunden ist. Erfordert die Ausübung des Amtes eine länger dauernde Abwesenheit, ist der
+Regierungsrat bzw. die Justizleitung zur Regelung des Einzelfalles ermächtigt. Sie können in diesem Fall
+eine angemessene Gehaltskürzung oder eine Pflicht zur Abgabe der für die Ausübung des öffentlichen
+Amtes bezogenen Entschädigung festlegen. [Fassung vom 20. 11. 2012]
 3 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
 Art. 53
@@ -810,6 +825,7 @@ Der Regierungsrat legt die Arbeitszeit und die Arbeitszeitformen durch Verordnun
 insbesondere ermächtigt, dabei nach verschiedenen Personalkategorien zu unterscheiden und
 Ausnahmeregelungen zu treffen.
 Art. 58
+
 Amtsgeheimnis, Aussagen vor Gericht
 1 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, über die Angelegenheiten zu schweigen, die ihnen
 
@@ -828,7 +844,6 @@ vom 2. 4. 2008]
 4 Die Ermächtigung darf nur verweigert werden, wenn überwiegende öffentliche oder private Interessen es
 
 verlangen. [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
-
 5 Die Mitteilungsrechte und -pflichten nach der besonderen Gesetzgebung bleiben vorbehalten. [Die
 
 Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
@@ -891,6 +906,7 @@ anzunehmen oder sich versprechen zu lassen.
 
 4. Gehalt und andere finanzielle Leistungen
 4.1 Gehalt
+
 4.1.1 Allgemeine Bestimmungen
 Art. 62
 Gehaltsanspruch
@@ -903,7 +919,6 @@ Regierungsrat festgesetzt.
 Art. 63
 Grundsatz
 Die zuständigen Behörden legen das Gehalt nach objektiven Kriterien fest. Sie berücksichtigen dabei
-
 a
 
 die an die Funktion gestellten Anforderungen und Belastungen,
@@ -967,6 +982,7 @@ weitere Monate.
 Betrag gemäss Absatz 1 nicht übersteigen. [Fassung vom 2. 4. 2008] Haben Berechtigte
 Unterhaltsleistungen erhalten, die auf Vertrag oder Urteil beruhen, werden diese Leistungen höchstens im
 bisherigen Umfang längstens drei Monate weiter ausgerichtet.
+
 4.1.2 Gehaltssystem
 Art. 68
 Gehaltsbestandteile
@@ -978,7 +994,6 @@ Gehaltsbestandteil.
 
 Art. 69
 Gehaltsklassen
-
 1 Die Anzahl der Gehaltsklassen und die entsprechenden Grundgehälter werden im Anhang zu diesem
 
 Gesetz festgelegt.
@@ -1026,6 +1041,7 @@ Verhaltensbeurteilung als unzweckmässig erscheinen lässt. Er legt für diese F
 Gehaltsaufstieg oder die Gehaltshöhe fest.
 Art. 74
 Genereller Gehaltsaufstieg
+
 1 Der Regierungsrat kann die im Anhang festgelegten Grundgehälter, insbesondere zur Erhaltung der
 
 Kaufkraft, anheben. Er berücksichtigt dabei die Verhältnisse auf dem Arbeitsmarkt, die
@@ -1039,7 +1055,6 @@ Gehaltsaufstieg zur Verfügung steht.
 2 Er berichtet dem Grossen Rat periodisch über die Verwendung des Gehaltssummenanteils für den
 
 individuellen Gehaltsaufstieg bzw. den generellen Gehaltsaufstieg.
-
 4.1.3 Besondere Entschädigungen
 Art. 76
 Auslagenersatz
@@ -1089,14 +1104,15 @@ Regierungsrat oder durch die von ihm ermächtigte Organisationseinheit festgeleg
 
 4.1.4 Sonderregelungen
 Art. 81
-Gerichtsbehörden
+Justizbehörden [Fassung vom 20. 11. 2012]
 1 Die Mitglieder des Obergerichts, des Verwaltungsgerichts, die Präsidentin oder der Präsident sowie die
 
 Vizepräsidentin oder der Vizepräsident der Steuerrekurskommission, die Generalstaatsanwältin oder der
 Generalstaatsanwalt sind in der höchsten Gehaltsklasse eingereiht. [Fassung vom 11. 6. 2009]
-2 Die Präsidentin oder der Präsident des Obergerichts bzw. des Verwaltungsgerichts erhalten eine
 
-jährliche Zulage von 4000 Franken. Der Regierungsrat kann diesen Betrag der Teuerung anpassen.
+2 Die Mitglieder der Justizleitung [Fassung vom 20. 11. 2012] erhalten eine jährliche Zulage von 4000
+
+Franken. Der Regierungsrat kann diesen Betrag der Teuerung anpassen.
 Art. 82
 Staatsschreiberin oder Staatsschreiber
 1 Die Staatsschreiberin oder der Staatsschreiber ist in der höchsten Gehaltsklasse eingereiht.
@@ -1106,7 +1122,6 @@ Regierungsrat kann den Betrag der Teuerung anpassen.
 3 Im Übrigen findet die Spesenregelung für Mitglieder des Regierungsrates sinngemäss Anwendung.
 
 4.2 Zulagen
-
 4.2.1 Familienzulagen [Fassung vom 2. 4. 2008]
 Art. 83 [Fassung vom 2. 4. 2008]
 Kinder- und Ausbildungszulagen
@@ -1163,6 +1178,7 @@ Art. 87
 1 Den Mitarbeiterinnen und Mitarbeitern kann für die vorübergehende Übernahme von zusätzlichen
 
 Aufgaben oder für die länger dauernde Vertretung eine funktionsbezogene Zulage gewährt werden.
+
 2 Der Regierungsrat regelt die Höhe und die Voraussetzungen zur Gewährung der Zulagen durch
 
 Verordnung.
@@ -1176,7 +1192,6 @@ vornehmen, kann der Regierungsrat für die betroffenen Personen eine Zulage fest
 
 massgebenden Grundgehalts. Der Regierungsrat prüft periodisch, ob die Voraussetzungen für die
 Ausrichtung der Arbeitsmarktzulage weiterhin gegeben sind.
-
 3 Der Regierungsrat regelt die Einzelheiten durch Verordnung, insbesondere, ob die Zulage für die
 
 berufliche Vorsorge massgebend ist oder nicht.
@@ -1224,6 +1239,7 @@ Weiterbildungsbeiträgen im Einzelfall öffentlich-rechtliche Verträge abschlie
 4 Rückzahlungsverpflichtungen gegenüber anderen Arbeitgeberinnen und Arbeitgebern für
 
 Bildungsbeiträge können durch den Arbeitgeber abgelöst werden, wenn ein betriebliches Interesse
+
 nachgewiesen ist.
 5 Der Regierungsrat regelt das Nähere durch Verordnung. Er regelt namentlich die Zuständigkeiten sowie
 
@@ -1281,6 +1297,7 @@ Berufliche Vorsorge
 1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf angemessene Versicherung gegen die Risiken
 
 Alter, Tod und Invalidität.
+
 2 Der Kanton führt eine oder mehrere Vorsorgeeinrichtungen. Diese Aufgabe kann Dritten übertragen
 
 werden.
@@ -1294,7 +1311,6 @@ Tätigen in Ausübung ihrer amtlichen Tätigkeit Dritten widerrechtlich zugefüg
 
 unverhältnismässig schwer betroffen sind und ihnen nicht zugemutet werden kann, den Schaden selber zu
 tragen.
-
 3 Für Verletzungen der körperlichen Integrität und schwere Persönlichkeitsverletzungen haben die
 
 Geschädigten Anspruch auf eine angemessene Genugtuung.
@@ -1345,6 +1361,7 @@ in deren Aufgabenbereich sich der anspruchsbegründende Sachverhalt ereignet hat
 2 Die Begehren auf Schadenersatz oder Genugtuung sind der zuständigen Direktion schriftlich, begründet
 
 und im Doppel einzureichen.
+
 3 Im Übrigen richten sich das Verfahren und die Rechtspflege nach den Bestimmungen des VRPG.
 
 Art. 104a [Eingefügt am 10. 4. 2008]
@@ -1357,7 +1374,6 @@ jeweilige Organisation oder Person zu richten. Diese erlässt eine Verfügung.
 
 geführt werden.
 Art. 104b [Eingefügt am 10. 4. 2008]
-
 3. bei Ansprüchen gegen den Kanton aus der Amtstätigkeit von hauptamtlichen Behördenmitgliedern
 1 Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung aus der Amtstätigkeit von
 
@@ -1390,15 +1406,18 @@ Verfügung
 
 Arbeitgeber eine Verfügung, wenn bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu Stande
 kommt.
-2 Soweit dieses Gesetz nichts anderes bestimmt, verfügt
+2 Soweit dieses Gesetz nichts anderes bestimmt, verfügt [Fassung vom 20. 11. 2012]
 
 a
 
-die zuständige Stelle der Finanzdirektion, wenn Gehaltsansprüche umstritten sind, über
-Rückgriffsansprüche nach Artikel 102 oder über Haftungsansprüche nach Artikel 103 zu
-entscheiden ist,
+die zuständige Stelle der Finanzdirektion, wenn Gehaltsansprüche umstritten sind,
 
 b
+
+die zuständige Stelle der Finanzdirektion bzw. die Justizleitung, wenn über Rückgriffsansprüche
+nach Artikel 102 oder über Haftungsansprüche nach Artikel 103 zu entscheiden ist,
+
+c
 
 die Anstellungsbehörde [Fassung vom 2. 4. 2008] , die zuständige Stelle der Justiz-, Gemeindeund Kirchendirektion oder die am Vertragsverhältnis für den Kanton beteiligte
 Organisationseinheit in den übrigen Fällen sowie bei Streitigkeiten über den Gehaltsaufstieg nach
@@ -1407,12 +1426,16 @@ Artikel 72.
 3 Das Verfahren ist kostenlos.
 
 Art. 108
-Verfahren
+Rechtspflege [Fassung vom 20. 11. 2012]
 1 Soweit dieses Gesetz nichts anderes bestimmt, gilt das VRPG.
+
 2 Beschwerden gegen die Kündigung von Arbeitsverhältnissen und gegen die vorläufige Einstellung
 
 haben keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an.
-3 ... [Aufgehoben am 10. 4. 2008]
+3 Soweit das Obergericht und die Generalstaatsanwaltschaft ihre Befugnis nach Artikel 19 übertragen
+
+haben, entscheiden sie über Beschwerden gegen Verfügungen der von ihnen ermächtigten Behörden.
+[Fassung vom 20. 11. 2012]
 
 8. Vollzug
 Art. 109
@@ -1421,7 +1444,6 @@ Verordnung des Regierungsrates
 2 Er kann Regelungsbefugnisse, die ihm durch dieses Gesetz übertragen sind, ganz oder teilweise an die
 
 zuständige Direktion oder die Staatskanzlei, an eine selbstständige öffentlich-rechtliche Anstalt, an das
-
 Obergericht oder an das Verwaltungsgericht übertragen, soweit die Kantonsverfassung und dieses Gesetz
 die Übertragung nicht ausschliessen.
 Art. 110
@@ -1474,6 +1496,7 @@ ausgerichtet.
 Art. 113
 Finanzielle Leistungen an nebenamtlich Tätige
 Bis zum Erlass einer Regelung gemäss Artikel 80 werden die nebenamtlich tätigen Personen gemäss den
+
 bisherigen Vorschriften entschädigt
 Art. 114
 Hängige Verfahren
@@ -1486,7 +1509,6 @@ in der Volksabstimmung angenommen wird, tritt Artikel 72 mit folgendem Wortlaut 
 1 Der Aufstieg innerhalb einer Gehaltsklasse erfolgt durch Anrechnung von Gehaltsstufen. Der
 
 Regierungsrat legt den Wert der Gehaltsstufen durch Verordnung fest.
-
 2 Der Aufstieg über die Gehaltsstufen ist von der Erfahrung und der individuellen Leistungsbeurteilung
 
 nach Artikel 48 abhängig. Überdies kann eine für die Ausübung der Funktion dienliche Fort- und
@@ -1534,6 +1556,7 @@ Art. 117
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Publikationsgesetz vom 18. Januar 1993 (PuG) [BSG 103.1]:
+
 2. Einführungsgesetz vom 16. November 1998 zum Bundesgesetz über die Gleichstellung von Frau
 und Mann (EG GIG) [BSG 152.072]:
 3. Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) [BSG 153.41]:
@@ -1545,7 +1568,6 @@ Staatsanwaltschaft; BSG 161.1]:
 7. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11]:
 8. Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung der Schiffe
 (Schifffahrtsgesetz): [BSG 767.1]
-
 9. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer (KZG)
 [Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71] :
 10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
@@ -1566,10 +1588,10 @@ Kantonsverwaltung (Gehaltsdekret) (153.311)
 5. Gehaltsverordnung vom 26. Juni 1996 (GehV) (BSG 153.311.1)
 Art. 119
 Veröffentlichung
-Die Bekanntgabe gemäss Artikel 54 des Gesetzes vom 5. Mai 1980 über die politischen Rechte (GPR
-[BSG 141.1]) erfolgt nach der Erwahrung des Ergebnisses der Volksabstimmung zum «Volksvorschlag für
+Die Bekanntgabe gemäss Artikel 54 des Gesetzes vom 5. Mai 1980 über die politischen Rechte (GPR)
+[Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1] erfolgt nach der Erwahrung des
 
-ein gerechtes Lohnsystem» (Art. 18 GPR).
+Ergebnisses der Volksabstimmung zum «Volksvorschlag für ein gerechtes Lohnsystem» (Art. 18 GPR).
 Art. 120
 Inkrafttreten
 Dieses Gesetz tritt am 1. Juli 2005 in Kraft.
@@ -1716,6 +1738,7 @@ BAG 06–39, in Kraft am 1. 1. 2007
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 2.4.2008 G
+
 BAG 08–108, in Kraft am 1. 1. 2009
 III.
 Übergangsbestimmung
@@ -1726,7 +1749,6 @@ Vertrag ersetzt, wenn sie eine Änderung erfahren.
 1. Januar 2009 gegenüber der bisherigen Regelung für Kinder- und Betreuungszulage
 schlechtergestellt werden, haben für ihre vor dem 1. Januar 2009 geborenen Kinder Anspruch
 auf die Leistungen gemäss der bisherigen Regelung.
-
 3. Sie können die gesamthafte Differenz bei der zuständigen Stelle der Finanzdirektion nachfordern,
 sobald die Leistungspflicht des Kantons erlischt.
 4. Die Übergangsbestimmung betreffend Ziffern 2 und 3 gilt für zehn Jahre.
@@ -1744,3 +1766,5 @@ am 1. 6. 2010 (Art. 19) bzw. 1. 1. 2011; RRB Nr. 591 vom 21. 4. 2010; BAG 10–4
 über die bernischen Landeskirchen, BAG 11–95 (II.), in Kraft am 1. 1. 2012
 1.2.2012 G
 über den Kindes- und Erwachsenenschutz, BAG 12–47 (Art. 84), in Kraft am 1. 7. 2012
+20.11.2012 G
+BAG 13–23, in Kraft am 1. 6. 2013
