@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2013-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130212-fr-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 12 février 2013)
+du 30 novembre 2012 (Etat le 1er juin 2013)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -85,7 +85,8 @@ a.
 voitures de tourisme: les voitures de tourisme au sens de l’art. 11, al. 2,
 let. a, de l’ordonnance du 19 juin 1995 concernant les exigences techniques
 requises pour les véhicules routiers (OETV)2, l’état des véhicules lors de
-leur admission définitive à la circulation étant déterminant; ne sont pas considérées comme des voitures de tourisme:
+leur admission définitive à la circulation étant déterminant; ne sont pas
+considérées comme des voitures de tourisme:
 1. les véhicules blindés au sens de l’appendice 2 de l’annexe XI de la directive 2007/46/CE3,
 2. les véhicules équipés de places autorisées pour le transport de personnes en fauteuil roulant;
 
@@ -133,8 +134,7 @@ dans le secteur de l’industrie: 93 % au plus des émissions de 1990.
 
 2 Lorsqu’un objectif sectoriel intermédiaire au sens de l’al. 1 n’est pas atteint, le
 
-Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) demande au Conseil fédéral de prendre des mesures
-supplémentaires après avoir consulté les cantons et les milieux concernés.
+Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) demande au Conseil fédéral de prendre des mesures supplémentaires après avoir consulté les cantons et les milieux concernés.
 
 2
 3
@@ -164,7 +164,9 @@ l’étranger.
 tions suivantes sont réunies:
 a.
 
-les réductions sont attestées par un certificat de réduction des émissions conforme à la Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques4;
+les réductions sont attestées par un certificat de réduction des émissions
+conforme à la Convention-cadre des Nations Unies du 9 mai 1992 sur les
+changements climatiques4;
 
 b.
 
@@ -207,8 +209,7 @@ Validation du projet
 
 1 Quiconque souhaite demander des attestations pour un projet de réduction des
 
-émissions doit le faire valider, à ses frais, par un organisme agréé par l’Office
-fédéral de l’environnement (OFEV).
+émissions doit le faire valider, à ses frais, par un organisme agréé par l’Office fédéral de l’environnement (OFEV).
 
 4
 5
@@ -384,13 +385,13 @@ Impôts
 
 son attestation mentionnées à l’al. 4, let. a, b et d. L’accès aux données mentionnées
 à l’al. 4, let. c, peut être accordé s’il ne compromet ni le secret de fabrication ni le
-secret d'affaires.
+secret d’affaires.
 Art. 14
 
 Publication des informations
 
 L’OFEV peut publier les informations suivantes si elles ne compromettent ni le
-secret de fabrication ni le secret d'affaires:
+secret de fabrication ni le secret d’affaires:
 a.
 
 les descriptions des projets de réduction des émissions réalisés en Suisse;
@@ -821,8 +822,7 @@ te ou dans le paiement de la facture finale, l’OFEN peut lui imposer par déci
 d’être traité comme un petit importateur jusqu’au règlement complet de ses dettes.
 2 Si l’OFEN estime que le règlement de la sanction ou des intérêts est menacé, il
 
-peut exiger que l’importateur apporte des garanties sous forme d’un dépôt en
-espèces ou d’une garantie bancaire.
+peut exiger que l’importateur apporte des garanties sous forme d’un dépôt en espèces ou d’une garantie bancaire.
 Art. 37
 
 Rapports
@@ -1024,12 +1024,10 @@ Mise aux enchères de droits d’émission
 1 L’OFEV met régulièrement aux enchères pour les entreprises couvertes par le
 
 SEQE les droits d’émission qui ne sont pas attribués à titre gratuit.
-2 Il
+2 Il peut interrompre la mise aux enchères, sans effectuer l’adjudication, s’il soup-
 
-peut interrompre la mise aux enchères, sans effectuer l’adjudication, s’il
-soupçonne des accords en matière de concurrence ou des pratiques illicites
-d’entreprises qui occupent une position dominante sur le marché.
-
+çonne des accords en matière de concurrence ou des pratiques illicites d’entreprises
+qui occupent une position dominante sur le marché.
 3 Il transfère des droits d’émission à un prix fixe aux entreprises couvertes par le
 
 SEQE qui n’ont besoin que d’un nombre restreint de droits d’émission. Le prix fixe
@@ -1045,8 +1043,7 @@ Certificats de réduction des émissions
 couverte par le SEQE peut remettre se calcule comme suit:
 a.
 
-pour les installations fixes prises en compte dans le SEQE au cours de la
-période allant de 2008 à 2012: 11 % du quintuple des droits d’émission attribués en moyenne par an au cours de cette période, déduction faite des certificats de réduction des émissions imputés au cours de cette période;
+pour les installations fixes prises en compte dans le SEQE au cours de la période allant de 2008 à 2012: 11 % du quintuple des droits d’émission attribués en moyenne par an au cours de cette période, déduction faite des certificats de réduction des émissions imputés au cours de cette période;
 
 b.
 
@@ -1104,11 +1101,10 @@ Collecte de données
 calcul de la quantité maximale de droits d’émission disponibles et de la quantité de
 droits d’émission attribués à titre gratuit aux différentes entreprises couvertes par le
 SEQE.
-2 Les
+2 Les entreprises couvertes par le SEQE sont tenues de collaborer. Si elles enfrei-
 
-entreprises couvertes par le SEQE sont tenues de collaborer. Si elles
-enfreignent leur obligation de collaborer, aucun droit d’émission à titre gratuit ne
-leur est attribué.
+gnent leur obligation de collaborer, aucun droit d’émission à titre gratuit ne leur est
+attribué.
 Art. 51
 
 Plan de suivi
@@ -1129,8 +1125,8 @@ calcul des émissions de gaz à effet de serre;
 
 b.
 
-les émissions de gaz à effet de serre sont recensées de manière aussi
-complète, cohérente et précise que le permettent la technique et l’exploitation tout en restant économiquement supportable;
+les émissions de gaz à effet de serre sont recensées de manière aussi complète, cohérente et précise que le permettent la technique et l’exploitation tout
+en restant économiquement supportable;
 
 c.
 
@@ -1218,7 +1214,7 @@ Art. 55
 
 Obligation
 
-1 L'entreprise
+1 L’entreprise
 
 couverte par le SEQE remet chaque année à l’OFEV des droits
 d’émission et, dans la mesure où ils sont autorisés, des certificats de réduction des
@@ -1291,7 +1287,8 @@ le prénom, le nom, l’adresse postale et l’adresse électronique du requéra
 d.
 
 les prénoms, les noms, les adresses postales, les adresses électroniques, les
-numéros de téléphone mobile et les pièces d’identité de deux personnes ayant procuration sur le compte;
+numéros de téléphone mobile et les pièces d’identité de deux personnes
+ayant procuration sur le compte;
 
 e.
 
@@ -1326,10 +1323,9 @@ Art. 59
 
 Domicile de notification
 
-1 Quiconque
+1 Quiconque possède un compte non-exploitant au sens de l’art. 57, al. 2, doit dési-
 
-possède un compte non-exploitant au sens de l’art. 57, al. 2, doit
-désigner un domicile de notification en Suisse pour les personnes suivantes:
+gner un domicile de notification en Suisse pour les personnes suivantes:
 a.
 
 pour les entreprises, la personne habilitée à la représenter; pour les personnes, le titulaire du compte;
@@ -1453,7 +1449,7 @@ pour les entreprises couvertes par le SEQE, les données concernant les émissio
 
 2 L’OFEV peut publier les données visées à l’al. 1 sous forme électronique si elles
 
-ne compromettent ni le secret de fabrication ni le secret d'affaires.
+ne compromettent ni le secret de fabrication ni le secret d’affaires.
 
 Chapitre 5
 Engagement de réduction des émissions de gaz à effet de serre
@@ -1538,7 +1534,7 @@ ensemble des taxes sur le CO2 pouvant être économisées.
 
 allant de 2008 à 2012 et qui souhaitent le poursuivre sans interruption à partir de
 2013 peuvent déposer une demande pour une détermination simplifiée de la trajectoire de réduction.
-5 Lorsque la trajectoire de réduction est déterminée de façon simplifiée, elle s'appuie
+5 Lorsque la trajectoire de réduction est déterminée de façon simplifiée, elle s’appuie
 
 sur les émissions de gaz à effet de serre de l’entreprise en 2010 et 2011 et de l’art. 3
 de la loi sur le CO2. Si, au cours de la période allant de 2008 à 2012, l’entreprise a
@@ -1751,7 +1747,8 @@ pour les entreprises ayant pris un engagement de réduction au cours de la
 période allant de 2008 à 2012: 8 % du quintuple des émissions autorisées en
 moyenne par an au cours de cette période, moins les certificats de réduction
 des émissions pris en compte au cours de cette période, dont l’entreprise n’a
-pas eu besoin pour respecter l’engagement de réduction pour la période concernée;
+pas eu besoin pour respecter l’engagement de réduction pour la période
+concernée;
 
 b.
 
@@ -1764,8 +1761,7 @@ pour les autres entreprises et les émissions de gaz à effet de serre: 4,5 % de
 conformément à l’al. 1 est modifié comme suit:
 a.
 
-pour les entreprises qui n’ont pris que temporairement un engagement de
-réduction au cours de la période allant de 2013 à 2020, il est diminué au prorata de la période applicable;
+pour les entreprises qui n’ont pris que temporairement un engagement de réduction au cours de la période allant de 2013 à 2020, il est diminué au prorata de la période applicable;
 
 b.
 
@@ -1817,7 +1813,7 @@ Art. 79
 Publication d’informations
 
 L’OFEV peut publier les informations suivantes si elles ne compromettent ni le
-secret de fabrication ni le secret d'affaires:
+secret de fabrication ni le secret d’affaires:
 a.
 
 le nom des entreprises ayant pris un engagement de réduction;
@@ -2024,7 +2020,8 @@ s’applique pas aux personnes qui, au cours des trois années précédentes, on
 consommation des quantités de carburants dont l’utilisation énergétique a généré
 moins de 1000 tonnes de CO2 par an.
 
-2 La dérogation s’applique jusqu’au début de l’année au cours de laquelle les émissions de CO2 générées lors de l’utilisation énergétique des carburants mis à la consommation s’élèvent à plus de 1000 tonnes de CO2.
+2 La dérogation s’applique jusqu’au début de l’année au cours de laquelle les émissions de CO2 générées lors de l’utilisation énergétique des carburants mis à la
+consommation s’élèvent à plus de 1000 tonnes de CO2.
 
 Art. 88
 
@@ -2129,10 +2126,10 @@ Art. 92
 
 Non-respect de l’obligation de compenser
 
-1 Si la personne soumise à l’obligation de compenser les émissions de CO2 ne
+1 Si la personne soumise à l’obligation de compenser les émissions de CO2 ne rem-
 
-remplit pas son obligation dans les délais, l’OFEV lui impartit un délai supplémentaire approprié.
-
+plit pas son obligation dans les délais, l’OFEV lui impartit un délai supplémentaire
+approprié.
 2 Si elle n’a pas rempli son obligation à l’expiration de ce délai, l’OFEV prononce la
 
 sanction prévue à l’art. 28 de la loi sur le CO2.
@@ -2182,18 +2179,15 @@ a.
 b.
 
 à partir du 1er janvier 2016:
-1. à 72 francs par tonne de CO2 si, en 2014, les émissions de CO2
-générées par les combustibles sont supérieures à 76 % des émissions de
+1. à 72 francs par tonne de CO2 si, en 2014, les émissions de CO2 générées par les combustibles sont supérieures à 76 % des émissions de
 1990,
-2. à 84 francs par tonne de CO2 si, en 2014, les émissions de CO2
-générées par les combustibles sont supérieures à 78 % des émissions de
+2. à 84 francs par tonne de CO2 si, en 2014, les émissions de CO2 générées par les combustibles sont supérieures à 78 % des émissions de
 1990;
 
 c.
 
 à partir du 1er janvier 2018:
-1. à 96 francs par tonne de CO2 si, en 2016, les émissions de CO2
-générées par les combustibles sont supérieures à 73 % des émissions de
+1. à 96 francs par tonne de CO2 si, en 2016, les émissions de CO2 générées par les combustibles sont supérieures à 73 % des émissions de
 1990,
 RS 641.61
 
@@ -2204,8 +2198,7 @@ RS 641.61
 
 Impôts
 
-à 120 francs par tonne de CO2 si, en 2016, les émissions de CO2
-générées par les combustibles sont supérieures à 76 % des émissions de
+à 120 francs par tonne de CO2 si, en 2016, les émissions de CO2 générées par les combustibles sont supérieures à 76 % des émissions de
 1990.
 
 2 La taxe sur le CO2 est perçue selon le tarif fixé à l’annexe 11.
@@ -2729,10 +2722,9 @@ elles sont domiciliées ou résident habituellement en Suisse.
 
 pendant l’année de prélèvement, les montants sont redistribués au prorata de la durée
 d’affiliation.
-5 Les
+5 Les assureurs déduisent les montants des primes exigibles durant l’année de prélè-
 
-assureurs déduisent les montants des primes exigibles durant l’année de
-prélèvement.
+vement.
 Art. 121
 
 Versement aux assureurs
@@ -2918,9 +2910,11 @@ Autorités d’exécution
 des voitures de tourisme. Il bénéficie du soutien de l’OFROU.
 
 3 L’AFD exécute les dispositions concernant la taxe sur le CO2.
-4 L’OFEV exécute, en accord avec l’OFEN, les dispositions concernant les attestati-
+4 L’OFEV exécute, en accord avec l’OFEN, les dispositions concernant les attesta-
 
-ons pour des réductions d’émissions réalisées en Suisse, les aides financières globales pour l’assainissement énergétique des bâtiments et l’encouragement des technologies visant la réduction des émissions de gaz à effet de serre.
+tions pour des réductions d’émissions réalisées en Suisse, les aides financières
+globales pour l’assainissement énergétique des bâtiments et l’encouragement des
+technologies visant la réduction des émissions de gaz à effet de serre.
 5 L’OFEV
 
 exécute, après consultation de l’OFEN, les dispositions concernant
@@ -3027,8 +3021,7 @@ l’annexe 3 à l’évolution technique et économique;
 
 c.
 
-l’annexe 5, ch. 3, relatif à la détermination du poids moyen à vide des voitures de tourisme immatriculées pour la première fois au cours de l’année
-précédente;
+l’annexe 5, ch. 3, relatif à la détermination du poids moyen à vide des voitures de tourisme immatriculées pour la première fois au cours de l’année précédente;
 
 d.
 
@@ -3248,7 +3241,7 @@ la taxe sur le CO2 n’est pas remboursée.
 
 2 L’al. 1
 
-ne s’applique pas aux centrales visées par le champs d'application de
+ne s’applique pas aux centrales visées par le champs d’application de
 l’arrêté fédéral du 23 mars 2007 concernant la compensation des émissions de CO2
 des centrales à cycles combinés alimentées au gaz36.
 
@@ -3609,10 +3602,11 @@ du code «m?» selon la liste des abréviations de l’OFROU sont considérées 
 manuel.
 RS 741.41
 
+641.711
+
 Ordonnance sur le CO2
 
-641.711
-Annexe 5
+Annexe 541
 (art. 28, al. 1)
 
 Calcul de la valeur cible
@@ -3635,7 +3629,7 @@ a:
 
 0,0457 (coefficient angulaire de la droite de la valeur cible)
 
-m: poids à vide au sens de l’art. 7 OETV41, exprimé en kg, de la voiture de tourisme en conditions de marche
+m: poids à vide au sens de l’art. 7 OETV42, exprimé en kg, de la voiture de tourisme en conditions de marche
 Mi,t: poids à vide moyen, exprimé en kg, des voitures de tourisme de l’importateur i immatriculées pour la première fois durant l’année de référence
 Mt-2: poids à vide moyen, exprimé en kg, des voitures de tourisme immatriculées
 pour la première fois en Suisse durant l’avant-dernière année civile précédant l’année de référence
@@ -3655,10 +3649,13 @@ Le poids à vide moyen s’élevait aux valeurs suivantes pour les années indiq
 
 2012
 
-… kg
+1493 kg
 
 41
+42
 
+Mise à jour selon le ch. I de l’O du DETEC du 3 mai 2013, en vigueur depuis le
+1er juin 2013 (RO 2013 1343).
 RS 741.41
 
 49
@@ -3687,8 +3684,7 @@ production de coke;
 
 4.
 
-grillage ou frittage y compris la pelletisation, de minerai métallique (y
-compris de minerai sulfuré);
+grillage ou frittage y compris la pelletisation, de minerai métallique (y compris de minerai sulfuré);
 
 5.
 
@@ -3740,8 +3736,8 @@ exploitées;
 16. production de pâte à papier à partir du bois ou d’autres matières fibreuses;
 17. production de papier ou de carton avec une capacité de production installée
 supérieure à 20 tonnes par jour;
-18. production de noir de carbone, y compris la carbonisation de substances organiques telles que les huiles, les goudrons, les résidus de craquage et de
-distillation, lorsque des unités de combustion d’une puissance calorifique totale de combustion supérieure à 20 MW sont exploitées;
+18. production de noir de carbone, y compris la carbonisation de substances organiques telles que les huiles, les goudrons, les résidus de craquage et de distillation, lorsque des unités de combustion d’une puissance calorifique totale
+de combustion supérieure à 20 MW sont exploitées;
 19. production d’acide nitrique;
 20. production d’acide adipique;
 21. production de glyoxal ou d’acide glyoxylique;
@@ -3837,8 +3833,8 @@ Capi
 
 plafond d’émission pour l’année i
 somme des droits d’émission attribués en moyenne chaque année
-au cours de la période allant de 2008 à 2012 pour les installations fixes qui ont été prises en compte dans le SEQE au cours de
-cette période et qui continuent d’être prises en compte dans le
+au cours de la période allant de 2008 à 2012 pour les installations fixes qui ont été prises en compte dans le SEQE au cours
+de cette période et qui continuent d’être prises en compte dans le
 SEQE à partir de 2013
 somme des émissions moyennes de gaz à effet de serre rejetées
 chaque année au cours de la période allant de 2009 à 2011 des
@@ -4029,7 +4025,7 @@ Impôts
 Coefficients d’adaptation
 
 Pour les secteurs et les sous-secteurs ne figurant pas dans l’annexe de la décision
-2010/2/UE42, les quantités calculées selon les règles fixées au ch. 1 sont multipliées
+2010/2/UE43, les quantités calculées selon les règles fixées au ch. 1 sont multipliées
 par les coefficients d’adaptation suivants:
 2.1
 
@@ -4063,7 +4059,7 @@ pour 2019: 0,3714
 
 pour 2020: 0,3
 
-42
+43
 
 56
 
@@ -4080,15 +4076,22 @@ Annexe 10
 (art. 86, al. 1, et 89, al. 2)
 
 Carburants dont les émissions de CO2 doivent être compensées
+Désignation
+de la marchandise
+
+Facteur d’émission
+en t CO2/1000 kg
+
 Facteur d’émission
 en t CO2/TJ
 
 Facteur d’émission
 en t CO2/m3
 
-Essence et ses fracti- 3,14
-ons, sans l’essence
+Essence et ses fractions, sans l’essence
 pour avions
+
+3,14
 
 73,90
 
@@ -4155,16 +4158,13 @@ GPL
 1,63
 
 No du tarif
-des douanes43
+des douanes44
 
 2710. 1211
 
 ex 2710. 1211
 
 ex 2711
-
-Désignation
-de la marchandise
 
 *
 **
@@ -4174,12 +4174,9 @@ de la marchandise
 à –161.5 °C
 à 0 °C, 1 bar
 
-43
+44
 
 RS 632.10, annexe
-
-Facteur d’émission
-en t CO2/1000 kg
 
 pour un pouvoir
 calorifique (PCl)
@@ -4230,13 +4227,13 @@ de 540 kg/m3
 
 Impôts
 
-Annexe 1144
+Annexe 1145
 (art. 94, al. 2)
 
 Tarif de la taxe sur le CO2 appliquée aux combustibles:
 36 francs par tonne de CO2
 No du tarif
-des douanes45
+des douanes46
 
 Désignation de la marchandise
 
@@ -4318,8 +4315,8 @@ par 1000 kg
 
 – – – – – moyenne et lourde
 
-44
 45
+46
 
 58
 

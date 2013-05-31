@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2013-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130212-it-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 12 febbraio 2013)
+del 30 novembre 2012 (Stato 1° giugno 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -140,7 +140,8 @@ le imprese e le persone autorizzate ai sensi della presente ordinanza.
 
 2
 
-Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 set. 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli (direttiva quadro), GU L 263
+Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 set. 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei
+sistemi, componenti ed entità tecniche destinati a tali veicoli (direttiva quadro), GU L 263
 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) n. 678/2011, GU L 185
 del 15.7.2011, pag. 30.
 
@@ -380,7 +381,8 @@ i rapporti di monitoraggio di cui all’articolo 9 capoverso 1;
 
 d.
 
-i rapporti sulla verifica del rapporto di monitoraggio di cui all’articolo 9 capoverso 2.
+i rapporti sulla verifica del rapporto di monitoraggio di cui all’articolo 9
+capoverso 2.
 5
 
 641.711
@@ -913,7 +915,8 @@ di nuovi prodotti e processi;
 
 b.
 
-gli impianti destinati principalmente allo smaltimento dei rifiuti speciali secondo l’articolo 3 capoverso 2 dell’ordinanza tecnica del 10 dicembre
+gli impianti destinati principalmente allo smaltimento dei rifiuti speciali
+secondo l’articolo 3 capoverso 2 dell’ordinanza tecnica del 10 dicembre
 199016 sui rifiuti (OTR).
 
 RS 814.600
@@ -2945,7 +2948,7 @@ Art. 137
 
 Modifica del diritto vigente
 
-...34
+…34
 
 Sezione 2: Disposizioni transitorie
 Art. 138
@@ -3455,7 +3458,7 @@ RS 741.41
 
 Imposte
 
-Allegato 5
+Allegato 541
 (art. 28 cpv. 1)
 
 Calcolo dell’obiettivo
@@ -3479,7 +3482,7 @@ a:
 0,0457 (coefficiente angolare della retta del valore auspicato)
 
 m: peso a vuoto del veicolo in prontezza di marcia in kg secondo l’articolo 7
-OETV41
+OETV42
 Mi,t: peso a vuoto medio in kg delle automobili dell’importatore i immatricolate
 per la prima volta nell’anno di riferimento
 Mt-2:peso a vuoto medio in kg delle automobili immatricolate per la prima volta
@@ -3493,6 +3496,8 @@ Il peso a vuoto medio era nel:
 
 41
 
+42
+
 48
 
 2010
@@ -3505,8 +3510,10 @@ Il peso a vuoto medio era nel:
 
 2012
 
-… kg
+di 1493 kg
 
+Aggiornato dal n. I dell’O del DATEC del 3 mag. 2013, in vigore dal 1° giu. 2013
+(RU 2013 1343).
 RS 741.41
 
 Ordinanza sul CO2
@@ -3867,7 +3874,7 @@ Ordinanza sul CO2
 Fattori di adeguamento
 
 Per i settori e i sottosettori non menzionati nell’allegato della decisione
-2010/2/UE42, le quantità calcolate secondo il numero 1 sono moltiplicate per i seguenti fattori di adeguamento:
+2010/2/UE43, le quantità calcolate secondo il numero 1 sono moltiplicate per i seguenti fattori di adeguamento:
 2.1
 
 per il 2013: 0,8
@@ -3900,7 +3907,7 @@ per il 2019: 0,3714
 
 per il 2020: 0,3
 
-42
+43
 
 Decisione 2010/2/UE della Commissione, del 24 dic. 2009, che determina, a norma della
 direttiva 2003/87/CE del Parlamento europeo e del Consiglio, un elenco dei settori e dei
@@ -3919,7 +3926,7 @@ Allegato 10
 
 Carburanti le cui emissioni di CO2 devono essere compensate
 Voce della tariffa
-doganale43
+doganale44
 
 2710. 1211
 ex 2710. 1211
@@ -4018,7 +4025,7 @@ a 15 °C
 a –161.5 °C
 a 0 °C, 1 bar
 
-43
+44
 
 RS 632.10, all.
 
@@ -4042,13 +4049,13 @@ a un potere calorifico a una densità*
 
 Ordinanza sul CO2
 
-Allegato 1144
+Allegato 1145
 (art. 94 cpv. 2)
 
 Tariffa della tassa sul CO2 sui combustibili:
 36 franchi per tonnellata di CO2
 Voce della tariffa
-doganale45
+doganale46
 
 Designazione della merce
 
@@ -4131,9 +4138,9 @@ ogni 1000 kg
 
 1999
 
-44
-
 45
+
+46
 
 – – – – – medi e pesanti
 – – – – altri distillati e prodotti:
@@ -4148,7 +4155,7 @@ RS 632.10, all.
 641.711
 
 Voce della tariffa
-doganale45
+doganale46
 
 Imposte
 
@@ -4242,9 +4249,7 @@ Biodiesel e sue miscele, non contenenti oli di petrolio o di
 minerali bituminosi o contenenti in peso meno del 70 % di oli
 di petrolio o di minerali bituminosi:
 – destinati ad altri usi (soltanto quota fossile)
-
-94.10
-
 Combustibili derivanti da altre materie prime fossili
 
+94.10
 84.20
