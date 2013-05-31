@@ -3,157 +3,221 @@ jurisdiction: "BE"
 number: "152.072"
 title: "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128061/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/253339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22841"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-152.072
-16. November 1998
+Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann (EG GlG)
 
-Einführungsgesetz
-zum Bundesgesetz über die Gleichstellung von Frau und Mann (EG
-GlG)
+vom 16.11.1998 (Stand 01.06.2013)
+
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 13 des Bundesgesetzes vom 24. März 1995 über die Gleichstellung von Frau
-und Mann (Gleichstellungsgesetz, GlG [SR 151]) und Artikel 10 Absätze 2 und 3 der Kantonsverfassung
-[BSG 101.1], [Ingress Fassung vom 11. 6. 2009]
-auf Antrag des Regierungsrates,
+
+in Ausführung von Artikel 13 des Bundesgesetzes vom 24. März 1995 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG[^1]) und Artikel 10 Absätze 2 und 3 der Kantonsverfassung[^2],
+
+auf Antrag des Regierungsrates, \*
+
 beschliesst:
-1. Zweck
-Art. 1
-Dieses Gesetz bezweckt in Ergänzung des Gleichstellungsgesetzes die Förderung der tatsächlichen
-Gleichstellung von Frauen und Männern im Erwerbsleben.
-2. Öffentlich-rechtliche Arbeitsverhältnisse [Fassung vom 11. 6. 2009]
-2.1 ... [Aufgehoben am 11. 6. 2009]
-Art. 2 [Fassung vom 11. 6. 2009]
-Kantonale Schlichtungsstelle
-Die regionale Schlichtungsbehörde Bern-Mittelland ist die kantonale Schlichtungsstelle für die
-Mitarbeiterinnen und Mitarbeiter des Kantons und der Gemeinden.
-Art. 3 [Fassung vom 11. 6. 2009]
-Aufgaben
-1 Die kantonale Schlichtungsstelle informiert und berät die Parteien und wirkt auf eine gütliche Einigung
 
-hin.
-2 Sie informiert die Öffentlichkeit über ihre Tätigkeit und erstattet dem Regierungsrat jährlich Bericht.
+# 1 Zweck
 
-Art. 4 [Fassung vom 11. 6. 2009]
-Verfahren
-1 Das Schlichtungsbegehren ist vor Ergreifen eines Rechtsmittels oder Rechtsbehelfs zu stellen.
-2 Das Einreichen eines Schlichtungsbegehrens wahrt die Rechtsmittelfrist. Misslingt der
+###### Art. 1
 
-Schlichtungsversuch, so beginnt mit der Zustellung des Protokolls die ordentliche Rechtsmittelfrist neu.
-3 Im Übrigen richtet sich das Verfahren sinngemäss nach den Bestimmungen des Gesetzes vom 23. Mai
+<sup>1</sup> Dieses Gesetz bezweckt in Ergänzung des Gleichstellungsgesetzes die Förderung der tatsächlichen Gleichstellung von Frauen und Männern im Erwerbsleben.
 
-1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
-Art. 5
-... [Aufgehoben am 11. 6. 2009]
-2.2 ... [Aufgehoben am 11. 6. 2009]
-Art. 6 bis 9
-... [Aufgehoben am 11. 6. 2009]
-2.3 ... [Aufgehoben am 11. 6. 2009]
-Art. 10 bis 18
-... [Aufgehoben am 11. 6. 2009]
+# 2 Öffentlich-rechtliche Arbeitsverhältnisse \*
 
-3. ... [Aufgehoben am 11. 6. 2009]
-Art. 19
-... [Aufgehoben am 11. 6. 2009]
-Art. 20
-... [Aufgehoben am 11. 6. 2009]
-4. Rechtsschutz [Fassung vom 11. 6. 2009]
-Art. 21 [Fassung vom 16. 9. 2004]
-Rechtspflege
-Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten für den Rechtsschutz die
-Bestimmungen der Personalgesetzgebung, der Gemeindegesetzgebung und des VRPG.
-Art. 22
-Wahlrecht
-1 Nach Erhalt einer Auflösungsverfügung kann die Mitarbeiterin oder der Mitarbeiter während des
+## 2.1 … \*
 
-Schlichtungs- oder Beschwerdeverfahrens auf die Weiterführung des Dienstverhältnisses verzichten und
-stattdessen eine Entschädigung geltend machen.
-2 Die Entschädigung wird unter Würdigung aller Umstände festgesetzt; sie darf den Betrag von sechs
+###### Art. 2 \* Kantonale Schlichtungsstelle
 
-Monatslöhnen nicht übersteigen.
-Art. 23
-Rechtsmittel von Organisationen
-Sind die Voraussetzungen von Artikel 7 GlG [SR 151] gegeben, so können Organisationen in eigenem
-Namen eine Feststellungsverfügung zur behaupteten Diskriminierung erwirken.
-Art. 24
-Schutz vor Auflösung des Dienstverhältnisses
-1. Nichtigkeit
-1 Die Auflösung eines öffentlichrechtlichen Dienstverhältnisses ist nichtig, wenn sie ohne begründeten
+<sup>1</sup> Die regionale Schlichtungsbehörde Bern-Mittelland ist die kantonale Schlichtungsstelle für die Mitarbeiterinnen und Mitarbeiter des Kantons und der Gemeinden.
 
-Anlass auf die Anrufung der Schlichtungskommission oder auf eine Beschwerde über eine Diskriminierung
-durch die Mitarbeiterin oder den Mitarbeiter hin erfolgt.
-2 Diese Regelung gilt sinngemäss für die Auflösung eines Dienstverhältnisses, die wegen der
+###### Art. 3 \* Aufgaben
 
-Beschwerde einer Organisation nach Artikel 7 GlG [SR 151] erfolgt.
-Art. 25 [Fassung vom 16. 9. 2004]
-2. Dauer
-Die Mitarbeiterin oder der Mitarbeiter ist für die Dauer eines Schlichtungs- oder Beschwerdeverfahrens
-sowie sechs Monate darüber hinaus vor einer Auflösung des Dienstverhältnisses geschützt.
-Art. 26
-3. Wahlrecht
-Das Wahlrecht nach Artikel 22 steht der Mitarbeiterin oder dem Mitarbeiter sinngemäss zu.
-Art. 27
-Verfahrenskosten
-Das Verfahren ist kostenlos. Ausgenommen sind Fälle mutwilliger Prozessführung.
-5. Förderung der tatsächlichen Gleichstellung von Frauen und Männern im Erwerbsleben
-Art. 28
-1 Der Kanton und die Gemeinden unterstützen die Schlichtungskommission in ihrer Aufgabe.
-2 Sie informieren die Öffentlichkeit in geeigneter Weise über Fragen der Gleichstellung von Frauen und
+<sup>1</sup> Die kantonale Schlichtungsstelle informiert und berät die Parteien und wirkt auf eine gütliche Einigung hin.
 
-Männern und über den Rechtsschutz gemäss Gleichstellungsgesetz [SR 151].
-6. Vollzugs-, Übergangs- und Schlussbestimmung
-Art. 29
-Anzeigepflicht [Fassung vom 11. 6. 2009]
-Folgende Behörden, Amtsstellen und deren Mitarbeiterinnen und Mitarbeiter sind von der Anzeigepflicht
-für von Amtes wegen zu verfolgende Verbrechen gemäss Artikel 48 des Einführungsgesetzes vom 11.
-Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG
-ZSJ) [BSG 271.1] befreit: [Fassung vom 11. 6. 2009]
-a
+<sup>2</sup> Sie informiert die Öffentlichkeit über ihre Tätigkeit und erstattet dem Regierungsrat jährlich Bericht.
 
-die kantonale Schlichtungsstelle, [Fassung vom 11. 6. 2009]
+###### Art. 4 \* Verfahren
 
-b
+<sup>1</sup> Das Schlichtungsbegehren ist vor Ergreifen eines Rechtsmittels oder Rechtsbehelfs zu stellen.
 
-die vom Regierungsrat eingesetzten verwaltungsinternen Ansprechpersonen, Beratungsstellen
-oder Fachkommissionen,
+<sup>2</sup> Das Einreichen eines Schlichtungsbegehrens wahrt die Rechtsmittelfrist. Misslingt der Schlichtungsversuch, so beginnt mit der Zustellung des Protokolls die ordentliche Rechtsmittelfrist neu.
 
-c
+<sup>3</sup> Im Übrigen richtet sich das Verfahren sinngemäss nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)[^3].
 
-Beratungsstellen im öffentlichen Dienstrecht der Gemeinden.
+###### Art. 5 \*…
 
-Art. 30
-Änderung von Erlassen
-Folgende Erlasse werden geändert:
-1. Gesetz vom 7. Juli 1918 betreffend die Zivilprozessordnung für den Kanton Bern (ZPO)
-[Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
-Jugendstrafprozessordnung; BSG 271.1]
+## 2.2 … \*
 
-2. Gesetz vom 2. November 1992 über das öffentliche Dienstrecht (Personalgesetz, PG)
-[Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01]
+###### Art. 6–9 \*…
 
-Art. 31
-Aufhebung eines Erlasses
-Die Einführungsverordnung vom 11. September 1996 zum Bundesgesetz über die Gleichstellung von
-Frau und Mann (EV GlG) wird aufgehoben.
-Art. 32
-Inkrafttreten
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-Bern, 16. November 1998
-Im Namen des Grossen Rates
-Die Präsidentin: Haller
-Der Staatsschreiber: Nuspliger
-RRB Nr. 1712 vom 30. Juni 1999:
-Inkraftsetzung auf den 1. September 1999
-Anhang
-16.11.1998 EG
-BAG 99–61, in Kraft am 1. 9. 1999
-Änderung
-16.9.2004 G
-Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
-11.6.2009 EG
-zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
-97), in Kraft am 1. 1. 2011
+## 2.3 … \*
+
+###### Art. 10–18 \*…
+
+# 3 … \*
+
+###### Art. 19–20 \*…
+
+# 4 Rechtsschutz \*
+
+###### Art. 21 \* Rechtspflege
+
+<sup>1</sup> Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten für den Rechtsschutz die Bestimmungen der Personalgesetzgebung, der Gemeindegesetzgebung und des VRPG.
+
+###### Art. 22 Wahlrecht
+
+<sup>1</sup> Nach Erhalt einer Auflösungsverfügung kann die Mitarbeiterin oder der Mitarbeiter während des Schlichtungs- oder Beschwerdeverfahrens auf die Weiterführung des Dienstverhältnisses verzichten und stattdessen eine Entschädigung geltend machen.
+
+<sup>2</sup> Die Entschädigung wird unter Würdigung aller Umstände festgesetzt; sie darf den Betrag von sechs Monatslöhnen nicht übersteigen.
+
+###### Art. 23 Rechtsmittel von Organisationen
+
+<sup>1</sup> Sind die Voraussetzungen von Artikel 7 GlG[^4] gegeben, so können Organisationen in eigenem Namen eine Feststellungsverfügung zur behaupteten Diskriminierung erwirken.
+
+###### Art. 24 Schutz vor Auflösung des Dienstverhältnisses 1. Nichtigkeit
+
+<sup>1</sup> Die Auflösung eines öffentlichrechtlichen Dienstverhältnisses ist nichtig, wenn sie ohne begründeten Anlass auf die Anrufung der Schlichtungsbehörde oder auf eine Beschwerde über eine Diskriminierung durch die Mitarbeiterin oder den Mitarbeiter hin erfolgt. \*
+
+<sup>2</sup> Diese Regelung gilt sinngemäss für die Auflösung eines Dienstverhältnisses, die wegen der Beschwerde einer Organisation nach Artikel 7 GlG[^5] erfolgt.
+
+###### Art. 25 \* 2. Dauer
+
+<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter ist für die Dauer eines Schlichtungs- oder Beschwerdeverfahrens sowie sechs Monate darüber hinaus vor einer Auflösung des Dienstverhältnisses geschützt.
+
+###### Art. 26 3. Wahlrecht
+
+<sup>1</sup> Das Wahlrecht nach Artikel 22 steht der Mitarbeiterin oder dem Mitarbeiter sinngemäss zu.
+
+###### Art. 27 Verfahrenskosten
+
+<sup>1</sup> Das Verfahren ist kostenlos. Ausgenommen sind Fälle mutwilliger Prozessführung.
+
+# 5 Förderung der tatsächlichen Gleichstellung von Frauen und Männern im Erwerbsleben
+
+###### Art. 28
+
+<sup>1</sup> Der Kanton und die Gemeinden unterstützen die Schlichtungsbehörde in ihrer Aufgabe. \*
+
+<sup>2</sup> Sie informieren die Öffentlichkeit in geeigneter Weise über Fragen der Gleichstellung von Frauen und Männern und über den Rechtsschutz gemäss Gleichstellungsgesetz[^6].
+
+# 6 Vollzugs-, Übergangs- und Schlussbestimmung
+
+###### Art. 29 Anzeigepflicht \*
+
+<sup>1</sup> Folgende Behörden, Amtsstellen und deren Mitarbeiterinnen und Mitarbeiter sind von der Anzeigepflicht für von Amtes wegen zu verfolgende Verbrechen gemäss Artikel 48 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)[^7] befreit: \*
+
+- a \* die kantonale Schlichtungsstelle,
+- b die vom Regierungsrat eingesetzten verwaltungsinternen Ansprechpersonen, Beratungsstellen oder Fachkommissionen,
+- c Beratungsstellen im öffentlichen Dienstrecht der Gemeinden.
+
+###### Art. 30 Änderung von Erlassen
+
+<sup>1</sup> Folgende Erlasse werden geändert:
+
+- 1. Gesetz vom 7. Juli 1918 betreffend die Zivilprozessordnung für den Kanton Bern (ZPO)[^8]
+- 2. Gesetz vom 2. November 1992 über das öffentliche Dienstrecht (Personalgesetz, PG)[^9]
+
+###### Art. 31 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Einführungsverordnung vom 11. September 1996 zum Bundesgesetz über die Gleichstellung von Frau und Mann (EV GlG) wird aufgehoben.
+
+###### Art. 32 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+Bern, 16. November 1998 Im Namen des Grossen Rates Die Präsidentin: Haller Der Staatsschreiber: Nuspliger
+
+RRB Nr. 1712 vom 30. Juni 1999: Inkraftsetzung auf den 1. September 1999
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 16.11.1998 | 01.09.1999 | Erlass | Erstfassung | 99-61 |
+| 16.09.2004 | 01.07.2005 | Art. 21 | geändert | 05-45 |
+| 16.09.2004 | 01.07.2005 | Art. 25 | geändert | 05-45 |
+| 11.06.2009 | 01.01.2011 | Ingress | geändert | 09-148 |
+| 11.06.2009 | 01.01.2011 | Titel 2 | geändert | 09-148 |
+| 11.06.2009 | 01.01.2011 | Titel 2.1 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 2 | geändert | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 3 | geändert | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 4 | geändert | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 5 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Titel 2.2 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 6 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 7 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 8 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 9 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Titel 2.3 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 10 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 11 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 12 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 13 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 14 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 15 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 16 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 17 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 18 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Titel 3 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 19 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 20 | aufgehoben | 09-148 |
+| 11.06.2009 | 01.01.2011 | Titel 4 | geändert | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 29 | Titel geändert | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 29 Abs. 1 | geändert | 09-148 |
+| 11.06.2009 | 01.01.2011 | Art. 29 Abs. 1, a | geändert | 09-148 |
+| 20.11.2012 | 01.06.2013 | Art. 24 Abs. 1 | geändert | 13-23 |
+| 20.11.2012 | 01.06.2013 | Art. 28 Abs. 1 | geändert | 13-23 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.11.1998 | 01.09.1999 | Erstfassung | 99-61 |
+| Ingress | 11.06.2009 | 01.01.2011 | geändert | 09-148 |
+| Titel 2 | 11.06.2009 | 01.01.2011 | geändert | 09-148 |
+| Titel 2.1 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 2 | 11.06.2009 | 01.01.2011 | geändert | 09-148 |
+| Art. 3 | 11.06.2009 | 01.01.2011 | geändert | 09-148 |
+| Art. 4 | 11.06.2009 | 01.01.2011 | geändert | 09-148 |
+| Art. 5 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Titel 2.2 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 6 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 7 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 8 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 9 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Titel 2.3 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 10 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 11 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 12 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 13 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 14 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 15 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 16 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 17 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 18 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Titel 3 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 19 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Art. 20 | 11.06.2009 | 01.01.2011 | aufgehoben | 09-148 |
+| Titel 4 | 11.06.2009 | 01.01.2011 | geändert | 09-148 |
+| Art. 21 | 16.09.2004 | 01.07.2005 | geändert | 05-45 |
+| Art. 24 Abs. 1 | 20.11.2012 | 01.06.2013 | geändert | 13-23 |
+| Art. 25 | 16.09.2004 | 01.07.2005 | geändert | 05-45 |
+| Art. 28 Abs. 1 | 20.11.2012 | 01.06.2013 | geändert | 13-23 |
+| Art. 29 | 11.06.2009 | 01.01.2011 | Titel geändert | 09-148 |
+| Art. 29 Abs. 1 | 11.06.2009 | 01.01.2011 | geändert | 09-148 |
+| Art. 29 Abs. 1, a | 11.06.2009 | 01.01.2011 | geändert | 09-148 |
+
+[^1]: SR 151
+[^2]: BSG 101.1
+[^3]: BSG 155.21
+[^4]: SR 151
+[^5]: SR 151
+[^6]: SR 151
+[^7]: BSG 271.1
+[^8]: Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG 271.1
+[^9]: Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01
