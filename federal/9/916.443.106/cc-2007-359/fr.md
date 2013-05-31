@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130523-fr-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 23 mai 2013)
+du 16 mai 2007 (Etat le 1er juin 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -225,7 +225,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 196/2013, JO L 65 du 8.3.2013, p. 13.
+(UE) no 482/2013, JO L 139 du 25.5.2013, p. 6.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -263,11 +263,11 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 de l’O du DFI du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du 29 mars 2012
 (RO 2012 1607), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du
 31 oct. 2012 (RO 2012 6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov. 2012
-(RO 2012 6439 6883), du 20 nov. 2012 (RO 2012 6603), du 12 déc. 2012 (RO 2012
-7179), le ch. I des O de l’OVF du 28 fév. 2013 (RO 2013 801), du 26 mars 2013
-(RO 2013 1061), du 4 avril 2013 (RO 2013 1065), du 10 avril 2013 (RO 2013 1101), le
-ch. I al. 1 de l’O de l’OVF du 22 avril 2013 (RO 2013 1263) et le ch. I de l’O de l’OVF
-du 21 mai 2013, en vigueur depuis le 23 mai 2013 (RO 2013 1541).
+(RO 2012 6439 6883), du 12 déc. 2012 (RO 2012 7179), du 28 fév. 2013 (RO 2013 801),
+du 26 mars 2013 (RO 2013 1061), du 4 avril 2013 (RO 2013 1065), du 10 avril 2013
+(RO 2013 1101), le ch. I al. 1 de l’O de l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I
+des O de l’OVF du 21 mai 2013 (RO 2013 1541), du 14 mai 2013 (RO 2013 1363) et du
+31 mai 2013, en vigueur depuis le 1er juin 2013 (RO 2013 1575).
 
 Ordonnance sur les contrôles OITE
 
@@ -717,7 +717,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution
-(UE) no 196/2013, JO L 65 du 8.3.2013, p. 13.
+(UE) no 482/2013, JO L 139 du 25.5.2013, p. 6.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
@@ -1033,8 +1033,8 @@ enveloppes à saucisses
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention, le
 contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
-modifié en dernier lieu par le règlement (UE) n° 1064/2012,
-JO L 314 du 14.11.2012, p. 13.
+modifié en dernier lieu par le règlement (UE) no 56/2013,
+JO L 21 du 24.1.2013, p. 3.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
 établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en
 provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
@@ -1042,7 +1042,7 @@ modifiée en dernier lieu par la décision 2004/414/CE,
 JO L 151 du 30.4.2004, p. 65, rectifiée au JO L 208 du
 10.6.2004, p. 56.
 Décision 2007/453/CE de la Commission du 29 juin 2007
-déterminant le statut au regard de l’ESB des États membres ou
+déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision d’exécution
