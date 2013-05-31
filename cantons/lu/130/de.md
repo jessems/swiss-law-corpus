@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "130"
 title: "Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/56893/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/56896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10768"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Grossratsbeschluss
 obersten Verwaltungs- und Gerichtsbehörden
 sowie des Staatsschreibers
 (Magistratenpensionsordnung)
-vom 31. März 2003* (Stand 1. August 2008)
+vom 31. März 2003* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf § 14 des Behördengesetzes vom 17. November 1970 1,
@@ -26,20 +26,18 @@ I. Allgemeines
 §1
 
 Geltungsbereich
-Die Pensionsordnung gilt für die aktiven und die ehemaligen Mitglieder des Regierungsrates, des Obergerichts und des Verwaltungsgerichts sowie für den Staatsschreiber oder
-die Staatsschreiberin (Magistratspersonen). Sie gilt nicht für die Ersatz- und die Fachrichterinnen und -richter.
+Die Pensionsordnung gilt für die aktiven und die ehemaligen Mitglieder des Regierungsrates und des Kantonsgerichtes 3 sowie für den Staatsschreiber oder die Staatsschreiberin
+(Magistratspersonen). Sie gilt nicht für die Ersatz- und die Fachrichterinnen und -richter.
 
 §2
 1
 
 Versicherung bei der Luzerner Pensionskasse
-
 Die Magistratspersonen sind bei der Luzerner Pensionskasse versichert.
 
 2
-
 Der anrechenbare Jahresverdienst im Sinn von § 8 der Verordnung über die Luzerner
-Pensionskasse vom 11. Mai 1999 3 entspricht dem massgebenden Lohn nach dem Bun-
+Pensionskasse vom 11. Mai 1999 4 entspricht dem massgebenden Lohn nach dem Bun-
 
 * K 2003 865 und G 2003 65
 1
@@ -47,17 +45,18 @@ SRL Nr. 50
 2
 GR 2003 403
 3
-SRL Nr. 131. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+Gemäss Beschluss über die Änderung von Parlamentsverordnungen im Zusammenhang mit der Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 205), wurde die
+Bezeichnung «Obergericht und Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 
 2
 
 Nr. 130
 
-desgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 4,
+desgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 5,
 vermindert um Lohnbestandteile, die nur gelegentlich anfallen.
 3
 
-Die Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 findet Anwendung, soweit dieser Kantonsratsbeschluss 5 keine besonderen Bestimmungen enthält.
+Die Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 findet Anwendung, soweit dieser Kantonsratsbeschluss 6 keine besonderen Bestimmungen enthält.
 
 II. Sonderleistungen des Kantons
 §3
@@ -92,10 +91,12 @@ c. Kinderrenten von 20 Prozent der Überbrückungsrente der ehemaligen Magistrat
 
 4
 
+SRL Nr. 131. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 SR 831.10
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
 
 5
+6
 
 Nr. 130
 
@@ -181,7 +182,6 @@ Prozent der anrechenbaren Besoldung gemäss § 5 Absatz 2, wenn sie im Zeitpunkt
 Ausscheidens aus dem Amt wegen Nichtwiederwahl oder Nichtnominierung weder das
 50. Lebensjahr vollendet noch mindestens acht Amtsjahre geleistet hat. § 3 Absatz 1a
 Satz 2 findet Anwendung.
-
 2
 
 Die §§ 4–9 dieses Kantonsratsbeschlusses finden keine Anwendung.
@@ -195,7 +195,7 @@ Verfügungen.
 
 2
 
-Das Verfahren und die Rechtspflege richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 6.
+Das Verfahren und die Rechtspflege richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 7.
 
 III. Schlussbestimmungen
 § 12
@@ -208,7 +208,7 @@ der maximalen freiwilligen Eintrittsleistung gemäss § 45 Absatz 3 der Verordnu
 die Luzerner Pensionskasse. Die Grundlage der Berechnung bildet die per 30. Juni 2003
 anrechenbare Besoldung gemäss § 5 Absatz 2, vermindert um den Abzug gemäss § 7 der
 Verordnung über die Luzerner Pensionskasse. Die Eintrittsleistung verringert sich um
-6
+7
 
 SRL Nr. 40
 
@@ -226,7 +226,7 @@ einen anteilsmässigen Anspruch von 12,5 Prozent der Eintrittsleistung gemäss A
 3
 
 Die Zahlungen des Kantons gemäss den Absätzen 1 oder 2 entsprechen mindestens den
-Austrittsgeldern der Magistratspersonen per 30. Juni 2003 gemäss § 18 des Grossratsbeschlusses über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers vom 17. November 1970 7.
+Austrittsgeldern der Magistratspersonen per 30. Juni 2003 gemäss § 18 des Grossratsbeschlusses über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers vom 17. November 1970 8.
 4
 
 Die Zahlungen gemäss den Absätzen 1 bis 3 erfolgen mit Valuta 30. Juni 2003 bei jedem Versicherungs- oder Freizügigkeitsfall sowie anteilsmässig beim Bezug freizügigkeitsähnlicher Leistungen. Der Kanton Luzern und die Luzerner Pensionskasse schliessen einen entsprechenden Darlehensvertrag ab. Die Beträge werden ab 1. Juli 2003 zu
@@ -252,7 +252,7 @@ die Luzerner Pensionskasse angepasst. Die Leistungen der Luzerner Pensionskasse 
 
 Sind die Leistungen nach neuem Recht höher, werden diese ausgerichtet.
 
-7
+8
 
 SRL Nr. 130. Auf diesen Grossratsbeschluss wird im Folgenden nicht mehr hingewiesen.
 
@@ -266,8 +266,9 @@ Aufhebung bisherigen Rechts
 
 1
 
-Der Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers vom 17. November 1970 8 wird
+Der Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers vom 17. November 1970 9 wird
 aufgehoben.
+
 2
 
 § 15 bleibt vorbehalten.
@@ -302,6 +303,6 @@ Im Namen des Grossen Rates
 Der Präsident: Räto Camenisch
 Der Staatsschreiber: Viktor Baumeler
 
-8
+9
 
 G XVII 716 (SRL Nr. 130)
