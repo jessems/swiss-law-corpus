@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/58297/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/58299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11023"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 866
 Gesetz
 über die Verbilligung von Prämien der
 Krankenversicherung (Prämienverbilligungsgesetz)
-vom 24. Januar 1995* (Stand 1. Oktober 2012)
+vom 24. Januar 1995* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994 1,
@@ -93,7 +93,6 @@ Aufgaben der AHV-Zweigstellen
 1
 
 Die AHV-Zweigstellen nehmen die in den Gemeinden anfallenden Aufgaben aus diesem Gesetz unter Aufsicht und nach Weisung der Ausgleichskasse wahr. Die Einwohnergemeinden tragen die damit verbundenen Verwaltungskosten.
-
 2
 Aufgabe der AHV-Zweigstellen ist es insbesondere,
 a. die Bevölkerung angemessen zu informieren und allgemeine Auskünfte im Einzelfall zu erteilen,
@@ -107,7 +106,6 @@ Gemäss Mitteilung des Eidgenössischen Departements des Innern vom 18. April 19
 Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom
 24. Januar 1995 keiner Genehmigung durch den Bund, weil es nicht in direktem Zusammenhang mit
 der Durchführung der obligatorischen Krankenversicherung steht.
-
 3
 
 Nr. 866
@@ -207,7 +205,6 @@ Sonderfälle
 
 Der Anspruch von Personen, die an der Quelle besteuert werden, wird aufgrund von 75
 Prozent des der Quellensteuer zugrundeliegenden Einkommens berechnet.
-
 2
 Anrechenbare Prämien von Personen, die Ergänzungsleistungen zur AHV/IV beziehen,
 werden voll vergütet, sofern die Voraussetzungen von § 5 Absatz 3 erfüllt sind. Für das
@@ -515,7 +512,6 @@ Die Verfügung ist den Betroffenen sowie den Personen und Institutionen, die Ein
 Auszahlung und Verzinsung
 Ist gegen die Mitteilung keine Einsprache erhoben worden oder eine Verfügung in
 Rechtskraft erwachsen, veranlasst die Ausgleichskasse die Auszahlung der Prämienverbilligung.
-
 1
 
 2
@@ -571,10 +567,11 @@ Rechtsschutz
 1
 
 Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der
-Ausgleichskasse zuhanden des Verwaltungsgerichts Beschwerde eingereicht werden.
+Ausgleichskasse zuhanden des Kantonsgerichtes 29 Beschwerde eingereicht werden.
+
 2
 
-Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege 29.
+Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege 30.
 
 § 23
 
@@ -582,31 +579,35 @@ Strafbestimmungen
 
 1
 
-Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch 30 vorliegt,
-wird bestraft, wer 31
+Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch 31 vorliegt,
+wird bestraft, wer 32
 a. sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Versicherungspflicht ganz oder teilweise entzieht,
 b. durch unwahre oder unvollständige Angaben oder in anderer Weise für sich oder
 andere Leistungen nach diesem Gesetz, die ihm nicht zukommen, erwirkt,
 c. als Durchführungsorgan im Sinn dieses Gesetzes seine Pflichten, namentlich die
 Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen
 Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht.
-Mit Busse wird bestraft, wer 32
+2
+
+Mit Busse wird bestraft, wer 33
 a. in Verletzung der Auskunftspflicht unwahre Auskunft erteilt oder die Auskunft
 verweigert,
 b. sich der Auskunftspflicht nach § 13 entzieht.
-2
 
 29
 
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+30
 SRL Nr. 40
+31
 SR 311.0
-Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
-Kraft seit dem 1. Januar 2007 (G 2006 277).
 32
 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
 Kraft seit dem 1. Januar 2007 (G 2006 277).
-30
-31
+33
+Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
+Kraft seit dem 1. Januar 2007 (G 2006 277).
 
 Nr. 866
 
@@ -615,7 +616,7 @@ Nr. 866
 11
 Änderung eines Erlasses
 
-Das Steuergesetz vom 27. Mai 1946 33 wird wie folgt geändert:
+Das Steuergesetz vom 27. Mai 1946 34 wird wie folgt geändert:
 § 22 Ziffer 10 (neu)
 10. Beiträge zur Verbilligung der Krankenpflege-Grundversicherung.
 
@@ -640,20 +641,20 @@ Ansprüche, die nach Ablauf der Fristen angemeldet werden, sind verwirkt.
 Inkrafttreten
 
 Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in
-Kraft 34. Es unterliegt dem fakultativen Referendum 35.
+Kraft 35. Es unterliegt dem fakultativen Referendum 36.
 
 Luzern, 24. Januar 1995
 Im Namen des Grossen Rates
 Der Präsident: Rolf Friedrich
 Der Staatsschreiber: Viktor Baumeler
 
-33
+34
 
 SRL Nr. 620
 Gemäss Mitteilung des Eidgenössischen Departements des Innern vom 18. April 1995 bedarf das
 Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom
 24. Januar 1995 keiner Genehmigung durch den Bund, weil es nicht in direktem Zusammenhang mit
 der Durchführung der obligatorischen Krankenversicherung steht.
-35
+36
 Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061).
-34
+35
