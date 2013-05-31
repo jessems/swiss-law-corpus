@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 328.600"
 title: "Ordnung betreffend die Zahnpflege bei Kindern"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20328.600/versions/2343/show_as_json"
+version: "2013-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20328.600/versions/2636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4902"
 format: "lexwork"
 ---
@@ -15,47 +15,42 @@ Ordnung betreffend die Zahnpflege bei Kindern
 
 (Zahpflegeordnung)
 
-Vom 26. Oktober 1994 (Stand 1. Januar 2002)
+Vom 26. Oktober 1994 (Stand 1. Juni 2013)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen,
 
 gestützt auf § 25 Abs. 1 Ziff. 6 der Gemeindeordnung der Einwohnergemeinde Riehen vom 23. Oktober 1985[^1] und gestützt auf § 3 Abs. 2 des Gesetzes betreffend die öffentliche Zahnpflege vom 8. Dezember 1993[^2], auf Antrag des Gemeinderates, beschliesst folgende Ordnung, wobei Personen- und Funktionsbezeichnungen soweit erforderlich beide Geschlechter einschliessen:
 
-###### § 1 Grundsatz
+###### § 1 \* Grundsatz
 
-<sup>1</sup> Für die Kinder im Kindergartenalter und im schulpflichtigen Alter mit Wohnsitz in Riehen gewährleistet die Gemeinde Riehen nach Massgabe dieser Ordnung eine angemessene Schulzahnpflege.
+<sup>1</sup> Für die schulpflichtigen Kinder mit Wohnsitz in Riehen gewährleistet die Gemeinde Riehen nach Massgabe dieser Ordnung eine angemessene Schulzahnpflege.
 
 ###### § 2 Umfang der Schulzahnpflege
 
 <sup>1</sup> Die Schulzahnpflege umfasst unentgeltliche prophylaktische Massnahmen und entgeltliche Behandlungen von Zahnerkrankungen.
 
-<sup>2</sup> Gemäss kantonalem Zahnpflegegesetz sind folgende minimale Leistungen zu erbringen:
+<sup>2</sup> Die minimalen Leistungen richten sich nach § 4 der Verordnung betreffend die soziale Zahnpflege vom 6. Dezember 2011 (Zahnpflegeverordnung) und umfassen insbesondere: \*
 
 - a) Die regelmässige unentgeltliche Durchführung von gruppenprophylaktischen Massnahmen sowie allfällig sich daraus ergebende einmalige individuelle Beratungen.
 - b) In den Kindergärten mindestens einmal, höchstens dreimal jährlich Instruktionen über die Zahnreinigung und Informationen über die Kariesprophylaxe.
-- c) Die regelmässige unentgeltliche Kontrolle der Gebisse und die entgeltliche Behandlung der erkrankten Zähne. Die Kontrollen sind für Kinder vom 1. bis 9. Schuljahr obligatorisch; sie sind jährlich einmal durchzuführen, auch in den Kindergärten.
+- c) \* die jährliche unentgeltliche Kontrolle der Gebisse der schulpflichtigen Kinder und die entgeltliche Behandlung der erkrankten Zähne. Die Kontrollen sind obligatorisch.
 - d) Die Untersuchung und die Behandlung von Stellungsanomalien der Zähne und des Kiefers, soweit eine erhebliche funktionelle Störung der Kaufunktion vorliegt.
 
 <sup>3</sup> Im Rahmen der öffentlichen Schulzahnpflege können auch Kleinkinder primärprophylaktisch und zahnärztlich betreut werden.
 
-<sup>4</sup> Die Behandlung darf nur im Einverständnis mit den gesetzlichen Vertretern des Kindes durchgeführt werden. Notfallmassnahmen im Interesse des Kindes dürfen auch ohne vorgängige Einwilligung vorgenommen werden.
+<sup>4</sup> Die Behandlung darf nur im Einverständnis der Eltern oder Erziehungsberechtigten des Kindes durchgeführt werden. Notfallmassnahmen im Interesse des Kindes dürfen auch ohne vorgängige Einwilligung vorgenommen werden. \*
 
-###### § 3
+###### § 3 \* …
 
-<sup>1</sup> Die Gemeinde übernimmt das Defizit der Schulzahnpflege für Kinder mit Wohnsitz in Riehen.
+###### § 4 \* …
 
-###### § 4 Organisatorisches
+###### § 5 \*
 
-<sup>1</sup> Die Gemeinde Riehen überträgt dem Sanitätsdepartement des Kantons Basel-Stadt die Durchführung der Schulzahnpflege für die Kinder mit Wohnsitz in Riehen.
+<sup>1</sup> Der Gemeinderat schliesst zur Durchführung der Schulzahnpflege einen Vertrag mit einem privaten Leistungserbringer ab.[^3]
 
-<sup>2</sup> Der Auftrag beinhaltet folgende Aufgabenbereiche:
+<sup>2</sup> Er kann die Schulzahnpflege auch ganz oder teilweise an das Gesundheitsdepartement des Kantons Basel-Stadt übertragen.[^4]
 
-- a) Durchführung der gesetzlich vorgeschriebenen Prophylaxe-Massnahmen in den Schulklassen und Kindergärten von Riehen.
-- b) Betrieb der Schulzahnklinik Riehen als Aussenstation der Schulzahnklinik Basel.
-
-###### § 5
-
-<sup>1</sup> Der Gemeinderat regelt das Nähere in einem Vertrag mit dem Sanitätsdepartement Basel-Stadt.
+<sup>3</sup> Die Verträge unterliegen der Genehmigung durch den Einwohnerrat.
 
 ###### § 6
 
@@ -65,9 +60,9 @@ gestützt auf § 25 Abs. 1 Ziff. 6 der Gemeindeordnung der Einwohnergemeinde Rie
 
 <sup>1</sup> Die Kosten für die unentgeltlichen Prophylaxemassnahmen werden von der Gemeinde getragen.
 
-###### § 8
+###### § 8 \*
 
-<sup>1</sup> Die Kosten für die entgeltlichen Behandlungen werden den gesetzlichen Vertretern der behandelten Kinder in Rechnung gestellt.
+<sup>1</sup> Die Eltern oder Erziehungsberechtigten der behandelten Kinder tragen die Kosten für die entgeltliche Behandlung im Umfang des Basistarifs gemäss § 9.
 
 ###### § 9 \*
 
@@ -77,15 +72,15 @@ gestützt auf § 25 Abs. 1 Ziff. 6 der Gemeindeordnung der Einwohnergemeinde Rie
 
 <sup>3</sup> Der Gemeinderat bestimmt die Höhe der zu gewährenden Tarifreduktion im Rahmen eines Reglements.
 
-###### § 10 Vollzug
+###### § 10 \* Ausführungsbestimmungen
 
-<sup>1</sup> Der Gemeinderat ordnet die zur Durchführung dieser Ordnung erforderlichen organisatorischen Massnahmen an.
+<sup>1</sup> Der Gemeinderat regelt alles Weitere in einem Reglement.
 
 ###### § 11 Inkrafttreten
 
 <sup>1</sup> Diese Ordnung ist zu publizieren; sie unterliegt dem Referendum. Die Ordnung wird am 1. Januar 1995 wirksam.
 
-Diese Ordnung wird nur wirksam, wenn auch der Beschluss betreffend die Bewilligung eines erstmaligen Kredites von Fr. 500 000.– zu Lasten der Rechnung 1994 in Rechtskraft erwächst.[^3]
+Diese Ordnung wird nur wirksam, wenn auch der Beschluss betreffend die Bewilligung eines erstmaligen Kredites von Fr. 500 000.– zu Lasten der Rechnung 1994 in Rechtskraft erwächst.[^5]
 
 KB 02.11.1994
 
@@ -94,15 +89,35 @@ KB 02.11.1994
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.10.1994 | 01.01.1995 | Erlass | Erstfassung | KB 02.11.1994 |
-| 24.04.2002 | 01.01.2002 | § 9 | Titel geändert | - |
+| 24.04.2002 | 01.01.2002 | § 9 | totalrevidiert | - |
+| 24.04.2013 | 01.06.2013 | § 1 | totalrevidiert | - |
+| 24.04.2013 | 01.06.2013 | § 2 Abs. 2 | geändert | - |
+| 24.04.2013 | 01.06.2013 | § 2 Abs. 2, lit. c) | geändert | - |
+| 24.04.2013 | 01.06.2013 | § 2 Abs. 4 | geändert | - |
+| 24.04.2013 | 01.06.2013 | § 3 | aufgehoben | - |
+| 24.04.2013 | 01.06.2013 | § 4 | aufgehoben | - |
+| 24.04.2013 | 01.06.2013 | § 5 | totalrevidiert | - |
+| 24.04.2013 | 01.06.2013 | § 8 | totalrevidiert | - |
+| 24.04.2013 | 01.06.2013 | § 10 | totalrevidiert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.10.1994 | 01.01.1995 | Erstfassung | KB 02.11.1994 |
-| § 9 | 24.04.2002 | 01.01.2002 | Titel geändert | - |
+| § 1 | 24.04.2013 | 01.06.2013 | totalrevidiert | - |
+| § 2 Abs. 2 | 24.04.2013 | 01.06.2013 | geändert | - |
+| § 2 Abs. 2, lit. c) | 24.04.2013 | 01.06.2013 | geändert | - |
+| § 2 Abs. 4 | 24.04.2013 | 01.06.2013 | geändert | - |
+| § 3 | 24.04.2013 | 01.06.2013 | aufgehoben | - |
+| § 4 | 24.04.2013 | 01.06.2013 | aufgehoben | - |
+| § 5 | 24.04.2013 | 01.06.2013 | totalrevidiert | - |
+| § 8 | 24.04.2013 | 01.06.2013 | totalrevidiert | - |
+| § 9 | 24.04.2002 | 01.01.2002 | totalrevidiert | - |
+| § 10 | 24.04.2013 | 01.06.2013 | totalrevidiert | - |
 
 [^1]: Die Gemeindeordnung vom 23. 10. 1985 ist aufgehoben. Massgebend ist jetzt § 21 Abs. 3 lit. b der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. 2. 2002 (wirksam seit 1. 7. 2002, RiE 111.100).
 [^2]: SG 328.200.
-[^3]: Wirksam seit 6. 12. 1994.
+[^3]: § 5 Abs. 1: Siehe hiezu Leistungsvereinbarung (Vertrag) zwischenn AAA Dent AG und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28. 1. 2013, einzusehen bei den Gemeindeverwaltungen Bettingen und Riehen oder unter http://www.riehen.ch, Stichwort "Schulzahnpflege".
+[^4]: § 5 Abs. 2: Siehe hiezu Vertrag (Leistungsvereinbarung) zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28./22. 1. 2013, einzusehen bei den Gemeindeverwaltungen Bettingen und Riehen oder unter http://www.riehen.ch, Stichwort "Schulzahnpflege".
+[^5]: Wirksam seit 6. 12. 1994.
