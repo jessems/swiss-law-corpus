@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2013-05-18"
-source: "https://www.lexfind.ch/tolv/169871/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/169872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -23,32 +23,31 @@ vu la loi fédérale sur les droits politiques, du 17 décembre 1976;
 vu l’ordonnance fédérale sur les droits politiques, du 24 mai 1978;
 vu la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975;
 vu l'ordonnance fédérale sur les droits politiques des Suisses de l'étranger, du 16 octobre 1991; (29)
-vu la constitution de la République et canton de Genève, du 24 mai 1847,
+vu les articles 44 à 79, 81, 102, 122 et 123, 129, 140 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012, (53)
 décrète ce qui suit :
 
 Titre I Dispositions générales
-Chapitre I Qualité d’électeur et rôles électoraux
-Art. 1 (9) En matière fédérale et cantonale
-Sont électeurs et électrices en matière fédérale et cantonale :
-a) les citoyens et citoyennes suisses, âgés de 18 ans révolus, domiciliés dans le canton, jouissant de leurs droits politiques et ne les exerçant pas dans un autre canton;
-b) dans les limites fixées par le droit fédéral, les Suisses et Suissesses de l’étranger, âgés de 18 ans révolus, jouissant de leurs droits politiques et qui en font la demande par
-l’intermédiaire de la représentation suisse auprès de laquelle ils sont immatriculés.
-Art. 2 (9)
-Art. 3 (32) En matière communale
-Sont électeurs et électrices en matière communale les citoyens et citoyennes suisses ainsi que les ressortissants étrangers, domiciliés dans la commune et jouissant de leurs droits
-politiques.
+Chapitre I(53) Titularité des droits politiques et rôles électoraux
+Art. 1 (53) En matière fédérale
+La titularité des droits politiques en matière fédérale est définie par le droit fédéral.
+Art. 2 (53) En matière cantonale
+La titularité des droits politiques en matière cantonale est définie par l’article 48, alinéas 1 et 4, de la constitution de la République et canton de Genève, du 14 octobre 2012.
+Art. 3 (53) En matière communale
+La titularité des droits politiques en matière communale est définie par l’article 48, alinéas 2, 3 et 4, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 Art. 4 (39) Rôles électoraux
 1 Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office cantonal de la population (ci-après : l’office).
 2 Les Suisses de l'étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et élections.
 3 Les rôles électoraux font autorité pour chaque opération électorale, sous réserve des dispositions de l'article 13.
-Art. 5 (39) Publication du nombre d’électeurs et d’électrices par commune
-1 Le service des votations et élections constate au début de chaque année, sur la base des rôles électoraux au 31 décembre de l’année précédente, le nombre d’électeurs et
-d’électrices de chaque commune.
-2 Sur cette base, il détermine, pour chaque commune, le nombre de signatures requis :
-a) pour un référendum municipal, conformément à l'article 59 de la constitution de la République et canton de Genève, du 24 mai 1847;
-b) pour une initiative municipale, conformément à l'article 68B de la constitution de la République et canton de Genève, du 24 mai 1847.
-3 Le Conseil d’Etat adopte, par voie d’arrêté, les données précitées. Cet arrêté est publié dans la Feuille d’avis officielle et dans le Recueil officiel systématique de la législation
-genevoise.
+Art. 5 (53) Publication du nombre d’électeurs et d’électrices
+1 Le Conseil d’Etat constate au début de chaque année, sur la base des rôles électoraux au 31 décembre de l’année précédente, le nombre d’électeurs et d’électrices du canton et de
+chaque commune.
+2 Sur cette base, il détermine, pour le canton et pour chaque commune, le nombre de signatures requis :
+a) pour une initiative populaire constitutionnelle cantonale, conformément à l’article 56, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012;
+b) pour une initiative populaire législative cantonale, conformément à l’article 57, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012;
+c) pour un référendum cantonal, conformément à l’article 67, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012;
+d) pour une initiative populaire communale, conformément à l’article 71, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012;
+e) pour un référendum communal, conformément à l’article 77, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012.
+3 Le Conseil d’Etat adopte par voie réglementaire les données précitées.
 Art. 6 (9) Carte de vote
 1 Tout citoyen ou citoyenne, inscrit au rôle électoral, reçoit pour chaque opération électorale une carte de vote obligatoire.
 2 Le règlement fixe les conditions dans lesquelles la carte de vote peut être remplacée par un autre document.
@@ -123,18 +122,18 @@ d) 50 électeurs pour la Ville de Genève.
 3 En cas d’atteinte à la personnalité ou d’usurpation d’identité, le service des votations et élections peut corriger, après avoir recueilli les observations du groupement, la dénomination
 d’un groupement. Si le mandataire ou son remplaçant ne sont pas joignables, le service des votations et élections peut radier le dépôt de la prise de position.(46)
 Art. 24 Liste de candidats
-1 Les partis politiques, autres associations ou groupements qui désirent participer à une élection, déposent, au service des votations et élections, une liste de candidats, au plus tard le
-lundi avant midi :
-a) 7 semaines avant le dernier jour du scrutin pour l’élection du Grand Conseil et des Conseils municipaux;
-b) 27 jours avant le dernier jour du scrutin pour les autres élections cantonales et communales. (9)
-2 Les listes de candidats doivent porter, sous réserve des articles 109 et 149, alinéa 1, le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.
+1 Les partis politiques, autres associations ou groupements qui désirent participer à une élection, déposent, au service des votations et élections, une liste de candidats dans le délai
+fixé par le Conseil d’Etat. Ce délai est fixé au plus tard :
+a) le lundi avant midi, 7 semaines avant le dernier jour du scrutin pour les élections proportionnelles et pour le premier tour des élections majoritaires;
+b) le lundi avant midi, 27 jours avant le dernier jour du scrutin en cas de deuxième tour. (53)
+2 Les listes de candidats doivent porter, sous réserve de l’article 149, alinéa 1, le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat. (53)
 3 Le règlement fixe l’ordre des dépôts des listes. (9)
-4 Pour les élections cantonales et les élections des Conseils administratifs communaux, chaque candidat doit indiquer par écrit, outre son acceptation prévue par l’alinéa 2 de la
-présente disposition :
+4 Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes et des Conseils administratifs communaux, chaque candidat doit indiquer par
+écrit, outre son acceptation prévue par l’alinéa 2 de la présente disposition :(53)
 a) sa formation professionnelle et son activité actuelle;
 b) les conseils professionnels ou civils importants où il siège. (23)
-5 Pour l’élection du Conseil d’Etat et pour celle du Conseil administratif des communes de plus de 10 000 habitants, le candidat doit en outre indiquer au moment de sa candidature,
-avec le cas échéant des explications y relatives :
+5 Pour l’élection du Conseil d’Etat, de la Cour des comptes et pour celle du Conseil administratif des communes de plus de 10 000 habitants, le candidat doit en outre indiquer au
+moment de sa candidature, avec le cas échéant des explications y relatives :(53)
 a) la liste exhaustive des conseils d’administration, conseils de fondation ou autres organes de personnes morales auxquels il appartient ou dont il est le contrôleur;
 b) la liste des entreprises dont il est propriétaire ou dans lesquelles il exerce, soit directement, soit par personne interposée, une influence prépondérante;
 c) s’il a des dettes supérieures à 50 000 F, à l’exclusion de dettes hypothécaires;
@@ -142,18 +141,21 @@ d) s’il est à jour avec le paiement de ses impôts;
 e) s’il fait l’objet d’une procédure civile, à l’exclusion de celles concernant le droit de la famille, ou d’une procédure pénale ou administrative.
 Au cas où le service des votations et élections constate qu’une des indications fait défaut, il accorde au candidat un délai de 24 heures après l’expiration du délai de dépôt des listes de
 candidats pour pouvoir fournir l’indication manquante. A défaut de quoi sa candidature est radiée.(23)
-6 Les renseignements communiqués peuvent être consultés par toute personne majeure domiciliée dans le canton jusqu’à la clôture du scrutin. Dès que les résultats ont été validés,
-ces informations sont détruites. Les dispositions de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, au sujet du registre des
-liens d’intérêts sont réservées.(46)
+6 Les renseignements communiqués peuvent être consultés par toute personne majeure domiciliée dans le canton ou disposant des droits politiques cantonaux jusqu’à la clôture du
+scrutin. Dès que les résultats ont été validés, ces informations sont détruites. Les dispositions de la loi portant règlement du Grand Conseil de la République et canton de Genève, du
+13 septembre 1985, au sujet du registre des liens d’intérêts sont réservées. Les informations concernant les conseillers d’Etat élus sont conservées jusqu’au terme du mandat en
+chancellerie d’Etat, où elles peuvent être consultées par toute personne majeure domiciliée dans le canton ou disposant des droits politiques cantonaux.(55)
 7 Le candidat doit signer une déclaration autorisant la chancellerie à vérifier auprès des services de l’Etat concernés les renseignements qu’il a communiqués. Lorsque la chancellerie
 constate que des renseignements sont erronés, elle complète s’il y a lieu le dossier, après audition du candidat.(23)
 8 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections, avant midi au plus tard, 2 jours après le dépôt des listes de
 candidats. Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel avant midi au plus tard, 3 jours après le dépôt des listes de candidats.(23)
 Art. 25(9) Présentation des candidats
-1 Le droit fédéral règle le mode d’élection au Conseil national.
-Elections fédérales
+Elections au Conseil national
 
-2 Les conditions pour le dépôt des listes au Conseil des Etats s’appliquent par analogie.
+1 Le droit fédéral règle le mode d’élection au Conseil national. (53)
+Elections au Conseil des Etats
+
+2 Les conditions pour le dépôt des listes au Conseil national s’appliquent par analogie au dépôt des listes pour le Conseil des Etats. (53)
 Elections cantonales et communales
 
 3 Les listes pour les élections cantonales doivent être signées par 50 électeurs ou électrices au moins ayant le droit de vote en matière cantonale. (46)
@@ -170,8 +172,8 @@ Art. 26 Conditions
 3 Si un électeur a signé plusieurs listes de candidats ou plusieurs prises de position, seule la signature apposée sur la première liste déposée est valable; les autres sont nulles. (46)
 Art. 27(9) Mandataire
 Les signataires de chaque liste de candidats ou chaque prise de position désignent parmi eux un mandataire ainsi qu’un remplaçant, seuls interlocuteurs reconnus par les autorités.
-Art. 28(9) Publicité des signatures
 
+Art. 28(9) Publicité des signatures
 1 Les listes des signatures peuvent être consultées au service des votations et élections jusqu’à la clôture du scrutin.
 2 Après la validation du scrutin, les listes sont détruites. (46)
 Art. 29(9) Vérification
@@ -219,8 +221,9 @@ déterminé.
 Art. 30A(52) Emplacements d’affichage en élection
 1 Les communes mettent gratuitement à la disposition de chaque parti politique, autre association ou groupement ayant déposé une liste de candidats, un nombre égal
 d’emplacements d’affichage de mêmes formes et surfaces, à partir du :
-a) 28e jour précédant le dernier jour du scrutin pour les élections des Chambres fédérales, du Grand Conseil et des Conseils municipaux;
-b) 14e jour précédant le dernier jour du scrutin pour les autres élections cantonales et communales.
+a) 28e jour précédant le dernier jour du scrutin pour les élections du Conseil national, du Grand Conseil et des Conseils municipaux, du premier tour du Conseil des Etats, du
+Conseil d’Etat et des exécutifs communaux;
+b) 14e jour précédant le dernier jour du scrutin pour les autres élections cantonales et communales. (53)
 2 Le Conseil d’Etat fixe, par voie réglementaire, le format et le nombre minimal d’emplacements pour chaque commune.
 3 L’autorité compétente peut fixer les emplacements d’affichage, après consultation de la commune.
 4 La demande de pouvoir disposer de panneaux officiels doit être faite par écrit simultanément avec le dépôt de listes de candidats. Il n’y a pas de droit à l’affichage à un emplacement
@@ -254,8 +257,8 @@ Art. 33(9) Choix
 Art. 34(9) Décision du service des votations et élections(34)
 1 Le service des votations et élections (34) nomme, selon les propositions des autorités communales pour chaque scrutin et par arrondissement électoral un président et un viceprésident chargés de la direction et de la surveillance des opérations électorales.
 2 Le règlement d’application fixe le montant des indemnités pour les présidents, vice-présidents et secrétaires de locaux de vote.
-Art. 35(9)
 
+Art. 35(9)
 Art. 36(46)
 Art. 37 Jurés électoraux
 1 Les jurés électoraux sont désignés par les présidents et vice-présidents parmi les électeurs inscrits sur les listes des rôles électoraux de l’arrondissement électoral. Le service des
@@ -325,32 +328,31 @@ Art. 52(20) Votations fédérales
 Les électeurs reçoivent, au plus tôt 4 semaines avant le jour de la votation mais au plus tard 3 semaines avant cette date, les bulletins de vote, les textes soumis à la votation et les
 explications y relatives.
 Art. 53(20) Votations cantonales et communales
-1 Les électeurs reçoivent de l'Etat pour les votations cantonales et des communes pour les votations communales, au plus tôt 15 jours avant le jour de la votation mais au plus tard 10
-jours avant cette date :
+1 Les électeurs reçoivent de l’Etat pour les votations cantonales et des communes pour les votations communales, au plus tôt 4 semaines avant le jour de la votation mais au plus tard
+3 semaines avant cette date :(53)
 – le bulletin de vote;
 – les textes soumis à la votation;
 – des explications qui comportent s'il y a lieu, un commentaire des autorités d'une part et des auteurs du référendum ou de l’initiative d'autre part;
 – les recommandations du Grand Conseil ou du Conseil municipal. (35)
+
 2 En matière cantonale, le commentaire des autorités est rédigé par le Conseil d'Etat. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon
 objective le point de vue du Grand Conseil et indique le résultat du vote en mentionnant, le cas échéant, l’avis du Conseil d’Etat et d’importantes minorités.(48) Le Conseil d'Etat soumet
 son projet de commentaire au bureau du Grand Conseil, dont il recueille les observations.(35)
-
 3 En matière communale, le commentaire des autorités est rédigé par l'exécutif. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon objective
 le point de vue du Conseil municipal et indique le résultat du vote en mentionnant, le cas échéant, l’avis de l’exécutif et d’importantes minorités. (48) L'exécutif soumet son projet de
 commentaire au bureau du Conseil municipal, dont il recueille les observations.(35)
-4 Les délais d’expédition fixés par la loi fédérale sur les droits politiques, du 17 décembre 1976, et figurant à l’article 52 s’appliquent également aux votations cantonales et communales
-organisées simultanément à un scrutin fédéral.(35)
+4 (53)
 5 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat pour les votations cantonales, au plus tôt 4 semaines avant le jour de la votation, les bulletins de
 vote, les textes soumis à la votation et les explications y relatives. (35)
 Art. 54(20) Elections
-1 Les électeurs reçoivent de l’Etat, au plus tôt 15 jours avant le jour des élections fédérales et cantonales (Conseil national, Conseil des Etats, Grand Conseil, Conseil d’Etat, élections
-judiciaires) mais au plus tard 10 jours avant cette date, les bulletins électoraux et une notice explicative.
+1 Les électeurs reçoivent de l’Etat, au plus tard 10 jours avant le jour des élections fédérales et cantonales, les bulletins électoraux et une notice explicative. (53)
 2 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat, au plus tôt 4 semaines avant les élections fédérales et cantonales, les bulletins électoraux et
 une notice explicative.
-3 Les électeurs reçoivent de leur commune, au plus tôt 15 jours avant le jour des élections communales (Conseil municipal, Conseil administratif, maires et adjoints) mais au plus tard 10
-jours avant cette date, les bulletins électoraux et une notice explicative.
-4 Pour l’élection au Grand Conseil, au Conseil d’Etat et aux Conseils administratifs des communes de plus de 10 000 habitants, les liens d’intérêts décrits à l’article 24, alinéa 4, sont
-publiés à 2 reprises dans la Feuille d’avis officielle, la dernière fois au plus tard 2 semaines avant les élections.(23)
+3 Les électeurs reçoivent de leur commune, au plus tard 10 jours avant le jour des élections communales (Conseil municipal, Conseil administratif, maires et adjoints), les bulletins
+électoraux et une notice explicative.(53)
+4 Les liens d’intérêts décrits à l’article 24, alinéa 4, sont publiés à 2 reprises dans la Feuille d’avis officielle, la dernière fois au plus tard 2 semaines avant les élections.
+
+(53)
 
 § 2 Expédition dans les locaux de vote
 Art. 55(21) Dans les locaux de vote
@@ -416,8 +418,8 @@ carte de vote dûment remplie et signée, d'autre part.(46)
 Art. 63 Vote par procuration
 Le vote par procuration est interdit.
 Art. 64(38) Nullité des bulletins
-1 Les bulletins sont nuls :
 
+1 Les bulletins sont nuls :
 a) s'ils ne sont pas conformes à ceux visés aux articles 50 et 51;
 b) s'ils sont remplis ou modifiés autrement qu'à la main;
 c) s'ils n'expriment pas clairement la volonté de l'électeur;
@@ -440,7 +442,8 @@ a) lorsqu’aucune case n'est cochée sur le bulletin ou le bulletin électroniq
 b) lorsque la case « oui » et la case « non » sont cochées;
 c) lorsque les deux cases concernant la question subsidiaire sont cochées; (46)
 d) lorsque les deux cases concernant le choix de la variante en matière d’assainissement financier sont cochées. (51)
-4 Les bulletins et votes blancs ne sont pas valables et ne participent pas au décompte des suffrages.
+4 Lors du premier tour des élections au système majoritaire, les bulletins blancs sont considérés comme valables. Lors des autres opérations électorales, les bulletins et votes blancs
+ne sont pas valables et ne participent pas au décompte des suffrages.(53)
 5 Lors d’une votation fédérale sur une initiative populaire et un contreprojet direct, le vote blanc est considéré comme « sans réponse » au sens de l’article 76, alinéa 2, de la loi
 fédérale sur les droits politiques, du 17 décembre 1976. (46)
 
@@ -493,9 +496,9 @@ par le Conseil d'Etat, pour une période correspondant à une législature du Gr
 4 La ou le membre qui participe à une opération électorale en tant que candidate ou candidat doit se récuser pour le contrôle de l'opération en cause.
 5 La qualité de membre de la commission électorale centrale est incompatible avec tout mandat électif au sein d'une collectivité publique.
 Art. 75B(38) Pouvoirs de contrôle
+
 1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations
 électorales.
-
 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations
 électorales.
 3 La commission électorale centrale peut en outre procéder à des contrôles, en tout temps, indépendamment d'une opération électorale.
@@ -572,6 +575,7 @@ Art. 84 Référendum fédéral obligatoire ou facultatif et initiative fédéral
 La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à l’initiative, est régie par les dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
 Art. 84A(46) Autorité compétente pour le contrôle des signatures
 1 L’autorité compétente au sens de l’article 62, alinéa 1, et de l’article 70, de la loi fédérale sur les droits politiques, du 17 décembre 1976, est la commune.
+
 2 La commune peut déléguer le contrôle des signatures au service des votations et élections. Cette prestation est facturée.
 3 Le Conseil d’Etat fixe par voie réglementaire le tarif des prestations fournies par le service des votations et élections.
 
@@ -583,6 +587,19 @@ Canton
 Commune
 
 2 L’affichage du dispositif des délibérations et des dispositions budgétaires qui sont soumises au référendum facultatif précise le délai référendaire.
+Art. 85A(53) Référendum facultatif
+Objet
+
+1 Sous réserve des articles 69 et 78 de la constitution de la République et canton de Genève, du 14 octobre 2012, un référendum facultatif ne peut s’exercer qu’à l’endroit de
+l’intégralité de la loi ou de l’acte soumis à ce référendum.
+Pluralités d’objets référendaires
+
+2 Une loi ou un autre acte soumis au référendum selon l’article 67 de la constitution de la République et canton de Genève, du 14 octobre 2012, ne peut pas contenir simultanément
+des dispositions soumises à l’article 67, alinéa 1, et à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.
+Votation subséquente au référendum
+
+3 Un référendum facultatif ne peut être ni retiré ni suspendu.
+4 Un référendum peut devenir sans objet si la loi soumise à référendum est abrogée avant la fixation de l’opération électorale. Le Conseil d’Etat le constate alors par arrêté séparé.
 Art. 86 Procédure
 1 Les auteurs d’une demande de référendum ou d’initiative doivent, avant de procéder à la quête des signatures :
 a) informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le maire de leur commune;
@@ -592,11 +609,11 @@ d) pour une initiative, mentionner sur chaque liste de signatures les noms et ad
 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale,
 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7)
 2 Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
-Art. 86A(39) Nombre de signatures
-1 Pour déterminer le nombre de signatures nécessaires à l’aboutissement d’un référendum municipal (art. 59 de la constitution de la République et canton de Genève, du 24 mai 1847)
-ou d’une initiative municipale (art. 68B de la constitution de la République et canton de Genève, du 24 mai 1847), il est tenu compte du nombre d’électeurs et d’électrices tel qu’arrêté
+Art. 86A(53) Nombre de signatures
+1 Pour déterminer le nombre de signatures nécessaires à l’aboutissement d’une initiative ou d’un référendum, il est tenu compte du nombre d’électeurs et d’électrices tel que déterminé
 en application de l’article 5.
-2 Fait foi à cet égard la plus récente publication, dans la Feuille d’avis officielle, avant l’approbation préalable des formulaires de signatures au sens de l’article 86, alinéa 1, lettre c.
+2 Fait foi à cet égard le nombre en vigueur lors de l’approbation préalable des formulaires de signatures au sens de l’article 86, alinéa 1, lettre c. L’autorité compétente communique ce
+nombre au comité d’initiative ou au comité référendaire.
 Art. 87 Formules
 1 Les formules destinées à recevoir les signatures doivent :
 a) être établies sous forme de listes ou de cartes pouvant contenir un minimum de 5 signatures;
@@ -614,14 +631,14 @@ c) permettre à chaque signataire d’inscrire :
 Art. 88 Mise à disposition des listes
 Les auteurs de l’initiative ou du référendum peuvent remettre des listes de signatures au service des votations et élections (40) et aux mairies pour être tenues à la disposition des
 électeurs.
-Art. 89 Dépôt des listes
-1 Le dépôt des listes doit être effectué en une seule fois par le mandataire ou son remplaçant, le cas échéant par un groupement auteur d’une initiative ou d’un référendum au service
-des votations et élections, avant la fermeture des bureaux :(16)
-a) pour un référendum cantonal, dans les 40 jours à dater de la publication officielle de la loi;
-b) pour un référendum municipal, dans les délais fixés par la constitution;
-c) pour une initiative cantonale, dans les 4 mois à dater de la publication de son texte dans la Feuille d’avis officielle;
-d) pour une initiative municipale, dans les 2 mois à dater de l’approbation donnée conformément à l’article 86, alinéa 1, lettre c.
-2 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable.
+Art. 89(53) Dépôt des listes
+1 Le dépôt des listes doit être effectué en une seule fois par le mandataire ou son remplaçant, le cas échéant par un groupement auteur d’une initiative ou d’un référendum, au service
+des votations et élections, avant la fermeture des bureaux dans le délai fixé par la constitution de la République et canton de Genève, du 14 octobre 2012.
+2 Pour une initiative populaire cantonale, le délai court dès la publication du lancement dans la Feuille d’avis officielle.
+3 Pour un référendum cantonal, le délai court dès la publication de l’acte dans la Feuille d’avis officielle.
+4 Pour une initiative populaire communale, le délai court dès l’approbation donnée conformément à l’article 86, alinéa 1, lettre c.
+5 Pour un référendum communal, le délai court dès l’affichage de la délibération dans la commune, selon l’article 28 de la loi sur l’administration des communes, du 13 avril 1984.
+6 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable.
 Art. 90 Nullité
 L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 entraîne la nullité du référendum ou de l’initiative.
 Art. 91 Contrôle des signatures
@@ -643,12 +660,24 @@ Destruction
 
 7 Après l’expiration du délai de recours ou après une décision judiciaire entrée en force, les listes de signatures sont détruites. (46)
 Art. 92 Fin du contrôle
-1 Le contrôle est arrêté lorsque le nombre de signatures reconnues valables atteint le chiffre exigé par la constitution pour le dépôt d’un référendum ou d’une initiative.
+1 Le contrôle est arrêté lorsque le nombre de signatures reconnues valables atteint le chiffre exigé par la constitution de la République et canton de Genève, du 14 octobre 2012, pour
+le dépôt d’un référendum ou d’une initiative. (53)
 2 Le Conseil d’Etat constate par arrêté le résultat du contrôle prévu en cas de référendum ou d’initiative. Cet arrêté est publié dans la Feuille d’avis officielle. (9)
+Art. 92A(53) Examen de la validité de l’initiative populaire cantonale
+1 Le Conseil d’Etat se prononce sur la validité de l’initiative populaire cantonale au plus tard 4 mois après la constatation de son aboutissement.
+2 Il notifie sa décision aux initiants.
+
+3 Il transmet au Grand Conseil le texte de l’initiative et l’arrêté de validation. En cas de recours subséquent, il lui transmet les écritures.
+4 La décision du Conseil d’Etat est publiée dans la Feuille d’avis officielle.
+Art. 92B(53) Examen de la validité de l’initiative populaire communale
+1 Le Conseil d’Etat se prononce sur la validité de l’initiative populaire communale au plus tard 4 mois après la constatation de son aboutissement.
+2 Il notifie sa décision aux initiants et en informe l’exécutif de la commune concernée.
+3 La décision du Conseil d’Etat est publiée dans la Feuille d’avis officielle.
 Art. 93 Clause de retrait
 1 L’initiative peut être retirée en tout temps, mais au plus tard 30 jours après la publication ou l’affichage de la décision définitive du Grand Conseil ou du Conseil municipal sur sa prise
 en considération et l’adoption éventuellement d’un contreprojet.(12)
 2 La décision de retrait doit être prise à la majorité des électeurs autorisés à retirer l’initiative.
+3 La décision de retrait doit être communiquée au service des votations et élections. (53)
 Art. 94 Acceptation
 Référendum
 
@@ -662,15 +691,12 @@ que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalit�
 
 Chapitre II Elections majoritaires
 Section 1 Système majoritaire
-Art. 95 Majorité relative
-
-La majorité relative est le nombre de voix supérieur à celui des suffrages obtenus par chacun des autres candidats à la même élection.
-Art. 96 Majorité qualifiée
-La majorité qualifiée est la majorité relative exprimée par au moins le tiers des bulletins valables.
+Art. 95(53) Majorité absolue
+La majorité absolue est le nombre entier immédiatement supérieur à la moitié du nombre des bulletins valables.
+Art. 96(53) Majorité relative
+La majorité relative est le nombre entier immédiatement supérieur à celui des suffrages obtenus par chacun des autres candidats à la même élection.
 Art. 97(9)
-Art. 98 Candidats élus
-1 Sont élus les candidats qui ont obtenu la majorité qualifiée. En cas de second tour de scrutin, les candidats sont élus à la majorité relative.
-2 L’alinéa 1 ne s’applique pas à l’élection des juges prud’hommes.
+Art. 98(53)
 Art. 99 Absence de liste
 1 En cas d’absence de liste, les citoyens éligibles qui ont obtenu le plus grand nombre de suffrages sont déclarés élus.
 Egalité des suffrages
@@ -679,38 +705,39 @@ Egalité des suffrages
 Candidats de même âge
 
 3 En cas d’égalité des suffrages entre candidats du même âge, il est procédé au tirage au sort par les soins de la chancellerie d’Etat.
+Non-acceptation
+
+4 Le citoyen élu selon le présent article peut, dans les 8 jours qui suivent la publication des résultats de l’élection, faire savoir qu’il n’accepte pas ce mandat. (53)
 Art. 100 (9) Second tour
 1 Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 5 semaines suivant le premier tour.
 2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour.
+Art. 100A(53) Vacance en cours de mandat
+1 En cas de vacance en cours de mandat, le nouveau magistrat est élu jusqu’à la fin de la période administrative concernée. Le Conseil d’Etat fixe la date d’entrée en fonction.
+2 Une élection complémentaire n’est toutefois pas organisée si une seule vacance se produit dans les 6 mois avant la fin de la période administrative. L’article 119 est réservé.
 
 Section 2 Types d’élections majoritaires
 § 1 Conseil des Etats
-Art. 101 Conseil des Etats
-L’élection des députés de Genève au Conseil des Etats a lieu conformément aux articles 50 et 51 de la constitution genevoise le même jour que l’élection du Conseil national.
+Art. 101 (53) Conseil des Etats
+L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 55 de la constitution de la République et canton de Genève, du 14 octobre 2012, le même jour que l’élection
+au Conseil national.
 
 § 2 Conseil d’Etat
-Art. 102 (9) Mode et date
-L’élection du Conseil d’Etat a lieu, conformément aux articles 50 et 101 à 106 de la constitution genevoise, 5 semaines après celle du Grand Conseil.
+Art. 102 (53) Mode et date
+1 L’élection du Conseil d’Etat a lieu conformément aux articles 52, 55, 102, 103 et 104 de la constitution de la République et canton de Genève, du 14 octobre 2012.
+2 Le Conseil d’Etat entre en fonction le 1 er juin. La prestation de serment a lieu entre le 15 mai et le 1 er juin.
 
 § 3 Conseillers administratifs, maires et adjoints
 Art. 103 Mode et date
-1 L’élection des conseillers administratifs, des maires et des adjoints a lieu, conformément aux articles 50, 152, 153 et 155 de la constitution genevoise, 5 semaines après celle des
-conseillers municipaux.(9)
+1 L’élection des conseillers administratifs, des maires et des adjoints a lieu conformément aux articles 53, 55 et 141 de la constitution de la République et canton de Genève, du 14
+octobre 2012. Les conseillers administratifs, maires et adjoints entrent en fonction le 1er juin. La prestation de serment a lieu entre le 15 mai et le 1 er juin.(53)
 2 Les candidats doivent être choisis parmi les électeurs de la commune. Les conseillers d’Etat et le chancelier ne sont pas éligibles. (46)
 3 Les magistrats sortants sont immédiatement rééligibles.
 Démission
 
 4 Ils sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils sont élus.
-Vacance
-
-5 En cas de vacance, le nouveau magistrat est élu pour la fin de la période administrative de 4 ans.
-6 Une élection complémentaire n’est toutefois pas organisée si une seule vacance se produit dans les 3 mois qui précèdent la date de l’élection générale. (9)
 Art. 104 Présentation du bulletin de vote
 L’élection des maires et des adjoints se fait sur le même bulletin qui précise à quelle fonction chaque candidat est présenté.
-Art. 105 Non-acceptation
-1 Les citoyens élus aux fonctions de conseiller administratif, de maire ou d’adjoint doivent faire connaître, dans les 8 jours qui suivent la date de la publication des résultats de l’élection,
-s’ils n’acceptent pas leur mandat.
-2 En cas de non-acceptation, il est procédé à une élection complémentaire.
+Art. 105 (53)
 Art. 106 Incompatibilité pour cause de parenté
 1 Ne peuvent être élus simultanément dans une même commune aux fonctions de conseiller administratif, de maire et d’adjoint : des conjoints, des partenaires enregistrés, des parents
 en ligne directe, des frères et des sœurs, ainsi que des alliés au premier degré.(37)
@@ -720,37 +747,14 @@ en ligne directe, des frères et des sœurs, ainsi que des alliés au premier de
 5 Le Conseil d’Etat déclare d’office démissionnaire le conseiller administratif, maire ou adjoint qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de lui-même
 démissionné.(46)
 
-§ 4 Conseillers municipaux dans les communes
-de moins de 800 habitants
-Art. 107 (9) Mode et date
-L’élection des membres des Conseils municipaux a lieu, conformément aux articles 147, 148, 149 et 153 de la constitution genevoise et à la loi sur l’administration des communes, au
-cours de la période allant du 1 er mars au 30 avril.
-Art. 108 Choix des candidats
-1 Les conseillers municipaux doivent être choisis parmi les électeurs de la commune. (46)
-2 Les conseillers d’Etat et le chancelier ne sont pas éligibles.
-3 Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils sont élus.
-Art. 109 Listes
-Les listes de candidats doivent porter les noms de 3 candidats au moins.
-Art. 110 Non-acceptation
-1 Après leur élection, les candidats doivent faire connaître dans les 8 jours qui suivent la publication des résultats des élections s’ils n’acceptent pas leur mandat.
-2 En cas de non-acceptation, il est pourvu à leur remplacement.
-Art. 111 (9) Vacance
-En cas de vacance d’un conseiller municipal, il est procédé à une élection complémentaire, sauf si cette vacance se produit dans les 3 mois qui précèdent la date de l’élection générale.
-Art. 112 (9) Incompatibilité pour cause de parenté
-Ne peuvent être élus simultanément dans un même Conseil municipal, plus de 2 personnes unies entre elles par des liens de parenté en ligne directe ascendante ou descendante, ni
-plus de 2 frères et soeurs.
-Art. 113 Détermination du candidat élu en cas d’incompatibilité
-1 Si des candidats se trouvent dans un cas d’incompatibilité prévu à l’article 112, est élu celui qui obtient le plus grand nombre de suffrages.
-2 En cas d’égalité de suffrages, le candidat le plus âgé est élu.
-3 En cas d’égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins de la chancellerie d’Etat.
-
-Art. 114 Démission en cas d’inéligibilité et d’incompatibilité
-Le Conseil d’Etat déclare d’office démissionnaire le conseiller municipal qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de lui-même démissionné.
+§ 4(53)
+[Art. 107, 108, 109, 110, 111, 112, 113, 114](53)
 
 § 5 Pouvoir judiciaire
-Art. 115 Mode et date
-L’élection des magistrats du pouvoir judiciaire, à l’exception de celle des juges prud’hommes, a lieu conformément aux articles 50, 132 et 133 de la constitution genevoise, au cours de
-la période allant du 15 avril au 15 mai.
+Art. 115 (53) Mode et date
+1 L’élection des magistrats du pouvoir judiciaire, à l’exception de celle des juges prud’hommes, a lieu conformément aux articles 52, 55 et 122 de la constitution de la République et
+canton de Genève, du 14 octobre 2012, au cours de la période allant du 1er avril au 31 mai.
+2 Les magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, entrent en fonction le 1 er juin.
 Art. 116 (23) Conditions
 1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du
 26 septembre 2010(44). L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la
@@ -764,14 +768,12 @@ par taux d’activité et leur nom et profession sont indiqués en regard de cha
 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas.
 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls.
 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
-Art. 118 Acceptation
-Les magistrats élus doivent faire connaître au Conseil d’Etat, dans les 8 jours qui suivent la publication des résultats de l’élection, s’ils acceptent les fonctions qui leur sont confiées et, le
-cas échéant, pour laquelle de ces fonctions ils optent.
+Art. 118 (53)
 Art. 119 Remplacement
 1 En cas de non-acceptation, de démission, de vacance, de décès ou d'augmentation légale de l'effectif d'une juridiction postérieurs à l'élection générale, le Grand Conseil pourvoit de
 titulaires les sièges vacants.(36)
 2 Toutefois, si une juridiction est nouvellement créée, il est procédé à une élection par l’ensemble des électeurs cantonaux réunis en Conseil général, comme pour l’élection
-générale. (53)
+générale. (54)
 3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants. (30)
 4 Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant l’élection générale. (30)
 Art. 119A(43) Candidatures pour une demi-charge
@@ -783,14 +785,15 @@ charge, dans les limites de l’article 28, alinéa 2, de la loi sur l’organis
 Dispositions générales et élection par le Grand Conseil (17)
 
 Art. 120 (17) Généralité
-1 L’élection des juges prud’hommes a lieu conformément aux articles 50 et 140 de la constitution genevoise, au cours de la période allant du 1 er juillet au 31 décembre.
+1 L’élection des juges prud’hommes a lieu conformément à l’article 123 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période allant du
+1 er juillet au 31 décembre. (53)
 2 Le titre I de la présente loi s’applique à l’élection des juges prud’hommes, sous réserve des articles 121 à 140.
 Art. 121 (17) Eligibilité
-1 Sont éligibles, les employeurs et salariés de nationalité suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur activité professionnelle dans le canton, ainsi que les
-employeurs et salariés étrangers ayant exercé pendant 10 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton.
-2 Sont également éligibles, les citoyens suisses liés par des rapports de droit public dans le canton, ou l’ayant été au cours des 12 mois précédant l’élection, âgés de 18 ans révolus,
-ainsi que les ressortissants étrangers ayant exercé pendant 10 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton en étant liés par
-des rapports de travail de droit public.
+1 Sont éligibles les employeurs et salariés de nationalité suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur activité professionnelle dans le canton, ainsi que les
+employeurs et salariés étrangers ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton. (53)
+2 Sont également éligibles les citoyens suisses liés par des rapports de droit public dans le canton, ou l’ayant été au cours des 12 mois précédant l’élection, âgés de 18 ans révolus,
+ainsi que les ressortissants étrangers ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton en étant liés par des
+rapports de travail de droit public. (53)
 3 Ne sont pas éligibles, les employeurs ou salariés qui ont subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur, sont tombés en
 faillite ou ont fait l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur.
 Art. 122 (17) Mode d’élection
@@ -820,9 +823,9 @@ Art. 125 (17) Composition
 Les bulletins peuvent contenir moins de noms qu’il n’y a de personnes à élire; s’il y en a davantage, les derniers noms ne sont pas pris en considération.
 Art. 126 (17) Impression
 1 Les bulletins officiels sont imprimés par le service des votations et élections (34).
+
 2 Les bulletins imprimés par les organisations professionnelles doivent être du même format que les bulletins officiels.
 3 Ils peuvent porter un signe distinctif.
-
 4 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel.
 Art. 127 (17) Exercice du droit de vote
 1 Le vote ne peut s’exercer que par l’utilisation d’un bulletin officiel rempli à la main ou d’un bulletin d’une organisation professionnelle, éventuellement modifié par des inscriptions
@@ -895,18 +898,18 @@ b) lorsque le titulaire employeur devient salarié ou inversement.
 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
 
 § 7(31) Cour des comptes
-Art. 141 (47) Mode et date
-L'élection des membres de la Cour des comptes a lieu, conformément à l'article 141 de la constitution de la République et canton de Genève, du 24 mai 1847, au cours de la période
-allant du 1er septembre au 15 novembre.
-Art. 142 (31) Conditions
+Art. 141 (53) Mode et date
+1 L’élection des membres de la Cour des comptes a lieu, conformément aux articles 55 et 129 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours
+de la période allant du 1er septembre au 15 novembre.
 
+2 La Cour des comptes entre en fonction le 1 er janvier.
+Art. 142 (31) Conditions
 1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur la Cour des comptes.
 L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction
 de magistrat à la Cour des comptes.
 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le
 siège vacant.
-Art. 143 (31) Acceptation
-Les magistrats élus doivent faire connaître au Conseil d’Etat, dans les 8 jours qui suivent la publication des résultats de l’élection, s’ils acceptent les fonctions qui leur sont confiées.
+Art. 143 (53)
 [Art. 144, 145, 146, 147, 148] (17)
 
 Chapitre III Elections proportionnelles
@@ -976,31 +979,29 @@ Si la liste est épuisée, avant les 6 mois qui précèdent la date de l’élec
 
 Section 2 Types d’élections proportionnelles
 § 1 Conseil national
+
 Art. 167 Mode
 1 L’élection du Conseil national a lieu conformément aux dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
-
 2 Le canton forme un seul collège électoral.
 
 § 2 Grand Conseil
-Art. 168 Mode et date
-L’élection des députés au Grand Conseil a lieu, conformément aux articles 70 à 76 de la constitution genevoise, au cours de la période allant du 1 er au 31 octobre.
+Art. 168 (53) Mode et date
+L’élection des députés au Grand Conseil a lieu, conformément aux articles 54 et 81 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période
+allant du 1er mars au 30 avril.
 Art. 169 (2)
 Art. 170 Inéligibilité
 Le Grand Conseil prononce d’office la démission d’un député qui se trouve dans un cas d’inéligibilité et qui ne s’est pas lui-même démis de ses fonctions.
 
-§ 3 Conseillers municipaux dans les communes
-de plus de 800 habitants
-Art. 171 (9) Mode et date
-L’élection des membres des Conseils municipaux a lieu, conformément aux articles 147, 148, 149, 153 et 154 de la constitution genevoise et à la loi sur l’administration des communes,
-au cours de la période allant du 1 er mars au 30 avril.
+§ 3(53) Conseillers municipaux
+Art. 171 (53) Mode et date
+L’élection des membres des Conseils municipaux a lieu, conformément aux articles 54 et 140 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi
+sur l’administration des communes, du 13 avril 1984, au cours de la période allant du 1er mars au 30 avril.
 Art. 172 Choix des candidats
 1 Les conseillers municipaux doivent être choisis parmi les électeurs de la commune. (46)
 2 Les conseillers d’Etat et le chancelier ne sont pas éligibles.
 3 Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils ont été élus ou lorsqu’ils ont accepté les fonctions de
 conseiller administratif ou de maire.
-Art. 173 Non-acceptation
-1 Après leur élection, les candidats doivent faire connaître dans les 8 jours qui suivent la publication des résultats des élections s’ils n’acceptent pas leur mandat.
-2 S’ils n’acceptent pas leur mandat, il est pourvu à leur remplacement.
+Art. 173 (53)
 Art. 174 (9)
 Art. 175 (9) Incompatibilité pour cause de parenté
 Ne peuvent être élus simultanément dans un même Conseil municipal, plus de 2 personnes unies entre elles par des liens de parenté en ligne directe ascendante ou descendante, ni
@@ -1103,10 +1104,8 @@ RSG
 Intitulé
 
 Date
-d'adoption
-
 Entrée en
-vigueur
+d'adoption vigueur
 
 A 5 05
 
@@ -1166,39 +1165,6 @@ a. : chap. IV du titre II, 178
 17.01.1985 16.03.1985
 12.09.1985 01.01.1986
 21.06.1990 18.08.1990
-
-33. n.t. : 183 phr. 1, 184/1, 185/1, 186;
-a. : 187
-34. n.t. : rectification selon 7C/1, B 2 05 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e)
-35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3;
-n.t. : 53/1
-36. n.t. : 119/1
-37. n.t. : 106/1
-38. n. : 50/2, 60, 62/3, 65A, chap. XIA du titre I, 75A, 75B, 75C, 183/a 4°, 189A;
-n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
-a. : 73/3
-39. n. : 4, 86/A, 91/5; n.t. : 5; a. : 8/2
-40. n.t. : rectification selon 7C/1, B 2 05 (45/3, 88, 140/2, 140/3)
-41. n.t. : 75A/1
-42. n.t. : rectification selon 7C/1, B 2 05 (60/8, 72)
-43. n. : 119A; n.t. : 180
-44. n.t. : rectification selon 7C/1, B 2 05 (116/1, 117/1, 140/1 phr. 1)
-45. n. : chap. XV du titre I, 83A, 83B;
-n.t. : 29A
-46. n. : 23/3, 25/5, 26/3, 28/2, 37/1 phr. 3, 51/3, (d. : 62/2-3 >> 62/3-4) 62/2, 65A/5, 68, 69, ( d. : 83A-83B >> 83B-83C) 83A, 84A, 87/3, 91/6, 91/7, 106/5, section 1 du
-chap. II du titre III, section 2 du chap. II du titre III, 187, 188/2, 188/3;
-n.t. : 19/1, 24/6, 25/3, 31/3, 38, 39, 40/1, 59, 62/1, 65A/3, 66, 67, 79/1, 81/4, 87/1c, 87/2, 91/3, 103/2, 108/1, 166, 172/1, 181, 182, chap. II du titre III, 185, titre IV;
-a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
-47. n.t. : 141
-48. n.t. : 53/2 phr. 2, 53/3 phr. 2
-49. n.t. : rectification selon 7C/1, B 2 05 (45/3, 140/2, 140/3)
-50. n.t. : 9
-51. n. : 57/3, 65A/3d
-52. n. : 30A, 30B; n.t. : 30
-53. n.t. : 119/2
-
-17.11.2006 27.01.2007
-
 03.05.1991 11.01.1992
 24.02.1993 25.05.1993
 01.04.1993 22.05.1993
@@ -1231,25 +1197,59 @@ a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 10.06.2005 26.01.2006
 27.01.2006 25.03.2006
 
+33. n.t. : 183 phr. 1, 184/1, 185/1, 186;
+17.11.2006 27.01.2007
+a. : 187
+34. n.t. : rectification selon 7C/1, B 2 05 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e)
 20.02.2007 20.02.2007
+35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3;
 14.06.2007 28.08.2007
+n.t. : 53/1
+36. n.t. : 119/1
 30.11.2007 29.01.2008
+37. n.t. : 106/1
 24.01.2008 01.07.2008
+38. n. : 50/2, 60, 62/3, 65A, chap. XIA du titre I, 75A, 75B, 75C, 183/a 4°, 189A;
 27.08.2009 01.01.2010
-
+n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
+a. : 73/3
+39. n. : 4, 86/A, 91/5; n.t. : 5; a. : 8/2
 18.09.2009 26.01.2010
+40. n.t. : rectification selon 7C/1, B 2 05 (45/3, 88, 140/2, 140/3)
 18.05.2010 18.05.2010
+41. n.t. : 75A/1
 02.07.2010 31.08.2010
+42. n.t. : rectification selon 7C/1, B 2 05 (60/8, 72)
 31.08.2010 31.08.2010
+43. n. : 119A; n.t. : 180
 26.09.2010 01.01.2011
+44. n.t. : rectification selon 7C/1, B 2 05 (116/1, 117/1, 140/1 phr. 1)
 01.01.2011 01.01.2011
+45. n. : chap. XV du titre I, 83A, 83B;
 27.01.2011 29.03.2011
-14.10.2011 13.12.2011
-
+n.t. : 29A
+46. n. : 23/3, 25/5, 26/3, 28/2, 37/1 phr. 3, 51/3, (d. : 62/2-3 >> 62/3-4) 62/2, 65A/5, 68, 69, ( d. : 83A-83B >> 83B-83C) 83A, 84A, 87/3, 91/6, 91/7, 106/5, section 1 du chap. 14.10.2011 13.12.2011
+II du titre III, section 2 du chap. II du titre III, 187, 188/2, 188/3;
+n.t. : 19/1, 24/6, 25/3, 31/3, 38, 39, 40/1, 59, 62/1, 65A/3, 66, 67, 79/1, 81/4, 87/1c, 87/2, 91/3, 103/2, 108/1, 166, 172/1, 181, 182, chap. II du titre III, 185, titre IV;
+a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
+47. n.t. : 141
 18.11.2011 14.01.2012
+48. n.t. : 53/2 phr. 2, 53/3 phr. 2
 20.04.2012 16.06.2012
+49. n.t. : rectification selon 7C/1, B 2 05 (45/3, 140/2, 140/3)
 03.09.2012 03.09.2012
+50. n.t. : 9
 11.10.2012 01.01.2013
+51. n. : 57/3, 65A/3d
 13.12.2012 09.02.2013
+52. n. : 30A, 30B; n.t. : 30
 25.01.2013 23.03.2013
+53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A;
+21.03.2013 01.06.2013
+n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115,
+120/1, 121/1, 121/2, 141, 168, § 3 de la section 2 du chap. III du titre II, 171;
+a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173
+54. n.t. : 119/2
 21.03.2013 18.05.2013
+55. n.t. : 24/6
+21.03.2013 01.06.2013
