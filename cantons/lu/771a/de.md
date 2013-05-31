@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "771a"
 title: "Reglement über die Wasserversorgung in St. Urban"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/62531/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/62532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11823"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 771a
 Reglement
 über die Wasserversorgung in St. Urban
-vom 15. Juni 2012* (Stand 1. Januar 2013)
+vom 15. Juni 2012* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 53 Absatz 3 des Wassernutzungs- und Wasserversorgungsgesetzes vom
@@ -362,6 +362,7 @@ Die Abgabe des Wassers und die Rechnungsstellung erfolgen nach dem Verbrauch, de
 durch einen Wasserzähler festgestellt wird. Die Wasserzähler werden durch einen von
 der Betreiberin beauftragen konzessionierten Sanitärinstallateur eingebaut, unterhalten
 und ersetzt. Die Wasserzähler bleiben Eigentum des Kantons.
+
 2
 
 Nebenzähler können für die Messung von Wasser eingebaut werden, welches nicht in
@@ -650,27 +651,31 @@ VII. Rechtsschutz
 
 Gegen Entscheide der Betreiberin betreffend Gebühren und Beiträge ist die Einsprache
 im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 9 und gegen
-Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.
+Einspracheentscheide die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig. 10
 2
 
 Im Übrigen kann gegen alle in Anwendung dieses Reglementes erlassenen Entscheide
-Verwaltungsgerichtsbeschwerde erhoben werden.
+Verwaltungsgerichtsbeschwerde beim Kantonsgericht erhoben werden. 11
 3
-
 Auf die Beschwerden finden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege Anwendung.
 
 VIII. Übergangs- und Schlussbestimmungen
 § 39
 
 Strafbestimmungen
+
 Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 3, 12, 15, 16, 17 Absatz 1, 20
 Absätze 4 und 5, 21 Absatz 4, 23 Absatz 3, 24 Absatz 2, 26 Absätze 2 und 3, 27, 28
 Absatz 3 und 29 Absätze 2 und 3 dieses Reglementes übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit
 Busse bestraft.
-
 9
 
 SRL Nr. 40
+Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
+Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
+
+10
+11
 
 Nr. 771a
 
