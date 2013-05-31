@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/124231/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/124243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -21,17 +21,9 @@ beschliesst:
 I. Grundlagen
 1. Geltungsbereich
 Art. 1
-1 Dieses Gesetz regelt
+1 Dieses Gesetz regelt das Verfahren vor den Verwaltungsbehörden und vor den
 
-a
-
-das Verfahren vor den Verwaltungsbehörden und vor den Verwaltungsjustizbehörden im Kanton
-und in den Gemeinden,
-
-b
-
-die Wahl und die Organisation des Verwaltungsgerichts.
-
+Verwaltungsjustizbehörden im Kanton und in den Gemeinden. [Fassung vom 20. 11. 2012]
 2 Abweichendes Bundesrecht, insbesondere solches aus dem Gebiete der Sozialversicherung, und
 
 staatliche Abkommen bleiben vorbehalten.
@@ -51,7 +43,8 @@ Gemeindegesetz unterstellt sind, und
 
 c
 
-Private, soweit sie in Erfüllung ihnen übertragener öffentlichrechtlicher Aufgaben verfügen.
+Private, soweit sie in Erfüllung ihnen übertragener öffentlich-rechtlicher [Fassung vom 20. 11.
+2012] Aufgaben verfügen.
 
 2 Wer verfügt, handelt als Verwaltungsbehörde im Sinne dieses Gesetzes.
 3 Die Verwaltungsjustizbehörden entscheiden über Beschwerden und beurteilen Klagen oder
@@ -78,6 +71,10 @@ Verwaltungs- oder Verwaltungsjustizbehörde weiter und teilt dies dem Absender m
 2 Hat sie Zweifel an ihrer Zuständigkeit, so pflegt sie einen Meinungsaustausch mit jener Behörde, deren
 
 Zuständigkeit in Frage kommt.
+3 Die Absätze 1 und 2 gelten auch im Verhältnis zu Zivil- oder Strafgerichten, soweit diese über öffentlich-
+
+rechtliche Angelegenheiten, einschliesslich solcher, die in unmittelbarem Zusammenhang mit Zivil- oder
+Strafrecht stehen, zu entscheiden haben. [Eingefügt am 20. 11. 2012]
 2.3 Streitigkeiten um die Zuständigkeit
 Art. 5
 Verwaltungsbehörden
@@ -95,24 +92,43 @@ anfechtbaren Zwischenentscheid feststellen, wenn ihre Zuständigkeit bestritten 
 2 Hält sich eine untere Verwaltungsjustizbehörde im Gegensatz zu den Parteivorbringen für unzuständig
 
 und scheidet auch eine Weiterleitung nach Artikel 4 Absatz 1 aus, so tritt sie auf die Eingabe nicht ein; das
-Vorgehen nach Artikel 8 Absatz 2 bleibt vorbehalten.
-Art. 7
-Regierungsrat und Verwaltungsgericht
-Wird die Zuständigkeit in einer öffentlichrechtlichen Angelegenheit sowohl vom Regierungsrat als auch
+Vorgehen nach Artikel 7 Absatz 3 und 4 sowie nach Artikel 8 Absatz 2 bleibt vorbehalten. [Fassung vom 20.
+11. 2012]
+
+Art. 7 [Fassung vom 20. 11. 2012]
+Regierungsrat, Verwaltungsgericht, Obergericht
+1 Wird die Zuständigkeit in einer öffentlich-rechtlichen Angelegenheit sowohl vom Regierungsrat als auch
+
 vom Verwaltungsgericht beansprucht oder verneint und kann im Rahmen des Meinungsaustausches keine
 Einigung erzielt werden, so bezeichnet der Grosse Rat die zuständige Behörde (Art. 79 Abs. 1 Bst. d der
-Kantonsverfassung [BSG 101.1]) [Fassung vom 10. 4. 2008] .
-Art. 8
+Kantonsverfassung [BSG 101.1]).
+2 Können die obersten Gerichte in einer öffentlich-rechtlichen Angelegenheit in einem Meinungsaustausch
+
+keine Einigung erzielen, so bezeichnet der Grosse Rat die zuständige Behörde.
+3 Können eine untere Verwaltungsjustizbehörde und eine erstinstanzliche Zivil- oder Strafgerichtsbehörde
+
+in einer Angelegenheit nach Absatz 2 keine Einigung erzielen, so leitet die zuerst befasste Behörde die
+Akten an das für sie zuständige oberste Gericht weiter. Dieses pflegt einen Meinungsaustausch mit dem
+anderen obersten Gericht. Führt dies zu keiner Einigung, so bezeichnet der Grosse Rat die zuständige
+Behörde.
+4 Kann eine untere Verwaltungsjustizbehörde in einer Angelegenheit nach Absatz 2 keine Einigung mit
+
+dem Obergericht erzielen oder kann eine erstinstanzliche Zivil- oder Strafgerichtsbehörde in einer
+Angelegenheit nach Absatz 2 keine Einigung mit dem Verwaltungsgericht erzielen, so ist die
+Auseinandersetzung in sinngemässer Anwendung von Absatz 2 durch die beiden obersten Gerichte
+auszutragen. Führt dies zu keiner Einigung, so bezeichnet der Grosse Rat die zuständige Behörde.
+Art. 8 [Fassung vom 20. 11. 2012]
 Verwaltungs-, Zivil- oder Strafrechtspflege
 1 Erachtet der Regierungsrat oder das Verwaltungsgericht nach einem Meinungsaustausch mit dem
 
-Obergericht die bernischen Zivil- oder Strafgerichte für zuständig, so sind die Akten zusammen mit dem
-Entscheid über die Zuständigkeit dem Obergericht zuzustellen. Stimmt dieses nicht zu, so entscheidet auf
-Ansuchen der zuerst angegangenen Behörde der Grosse Rat über die Zuständigkeit (Art. 79 Abs. 1 Bst. d
-der Kantonsverfassung [BSG 101.1]) [Fassung vom 10. 4. 2008] .
+Obergericht die bernischen Zivil- oder Strafgerichte für zuständig und liegt kein Fall von Artikel 7 vor, so
+sind die Akten zusammen mit dem Entscheid über die Zuständigkeit dem Obergericht zuzustellen. Stimmt
+dieses nicht zu, so entscheidet auf Ansuchen der zuerst angegangenen Behörde der Grosse Rat über die
+Zuständigkeit (Art. 79 Abs. 1 Bst. d der Kantonsverfassung).
 2 Ist eine untere Verwaltungsjustizbehörde der Meinung, die bernischen Zivil- oder Strafgerichte seien
 
-zuständig, so leitet sie die Akten zum Entscheid über die Zuständigkeit an die Rechtsmittelbehörde weiter.
+zuständig, und liegt kein Fall von Artikel 7 vor, so leitet sie die Akten zum Entscheid über die Zuständigkeit
+an die Rechtsmittelbehörde weiter.
 2.4 Ausstand und Ablehnung
 Art. 9
 1 Eine Person, die eine Verfügung oder einen Entscheid zu treffen oder vorzubereiten oder als Mitglied
@@ -148,7 +164,6 @@ aus andern Gründen in der Sache befangen sein könnte.
 2 Über Ablehnungsbegehren sowie über den bestrittenen Ausstand entscheidet die in der Sache
 
 zuständige Rechtsmittelbehörde oder, wenn Mitglieder einer Kollegialbehörde in den Ausstand treten, die
-
 Behörde unter Ausschluss der Betroffenen. Ist die Mitarbeiterin oder der Mitarbeiter einer Verwaltungsoder Verwaltungsjustizbehörde betroffen, so entscheidet die vorgesetzte Stelle. Ist die
 Regierungsstatthalterin oder der Regierungsstatthalter betroffen, so entscheidet in jedem Fall die Justiz-,
 Gemeinde- und Kirchendirektion. [Fassung vom 10. 4. 2008]
@@ -215,7 +230,6 @@ Zivilprozessordnung [Fassung vom 11. 6. 2009] .
 2 Gleiches gilt für die Rechtsnachfolge im Verfahren.
 
 Art. 14
-
 Beiladung und Intervention
 1 Die instruierende Behörde lädt Dritte von Amtes wegen oder auf Antrag zum Verfahren bei, wenn deren
 
@@ -264,6 +278,7 @@ hängig.
 2 Das Verwaltungsjustizverfahren wird mit Einreichung der Beschwerde- oder Klageschrift hängig.
 
 2. Vereinigung und Trennung von Verfahren
+
 Art. 17
 1 Betreffen getrennt eingereichte Eingaben den gleichen Gegenstand, so kann die instruierende Behörde
 
@@ -278,7 +293,6 @@ Pflichten und Befugnisse der Behörden
 2 Sie bestimmen Art und Umfang der Ermittlungen, ohne an die Beweisanträge der Parteien gebunden zu
 
 sein.
-
 3 Sie sind zur vorsorglichen Beweisführung befugt.
 
 Art. 19
@@ -345,6 +359,7 @@ Rechtsanwendung
 
 4. Rechtliches Gehör
 Art. 21
+
 Anhörung
 1 Die Behörde hört die Parteien an, bevor sie verfügt oder entscheidet.
 2 Sie kann darauf verzichten:
@@ -370,7 +385,6 @@ e
 bei Vollstreckungsverfügungen.
 
 Art. 22
-
 Mitwirkungsrechte
 Die Parteien sind berechtigt, an Instruktionsverhandlungen und amtlichen Augenscheinen teilzunehmen,
 Personenbefragungen beizuwohnen und um Beantwortung von Ergänzungsfragen zu ersuchen.
@@ -432,7 +446,6 @@ Verhältnis zur Hauptsache
 1 Zusammen mit der Anordnung der vorsorglichen Massnahme ist Frist zur Einreichung der Klage oder
 
 des Gesuchs [Fassung vom 10. 4. 2008] in der Hauptsache anzusetzen, wenn diese noch nicht hängig ist.
-
 2 Mit dem rechtskräftigen Abschluss des Verfahrens in der Hauptsache fällt die vorsorgliche Massnahme
 
 dahin.
@@ -481,6 +494,7 @@ Unterschrift enthalten; greifbare Beweismittel sind beizulegen.
 
 Ausfertigung, oder benötigt die Behörde mehr als zwei Ausfertigungen, so kann sie die Partei auffordern,
 diese nachzureichen.
+
 Art. 33
 Rückweisung zur Verbesserung
 1 Die Behörde weist unklare, unvollständige, Sitte und Anstand verletzende oder nicht in einer der beiden
@@ -494,7 +508,6 @@ wenn sie nicht innert der Frist wieder eingereicht wird.
 
 Art. 34
 Sprache der Instruktion
-
 1 Gemeindebehörden und Regierungsstatthalterin oder Regierungsstatthalter instruieren in der für ihren
 
 Verwaltungskreis [Fassung vom 28. 3. 2006] geltenden Amtssprache.
@@ -537,12 +550,13 @@ auf dem Gebiet des Sozialversicherungsrechts;
 
 c
 
-in Fällen, die im Zirkulationsverfahren entschieden werden (Artikel 126 Absatz 4); [Fassung vom
-17. 9. 2003]
+in Fällen, die im Zirkulationsverfahren entschieden werden (Art. 56 Abs. 5 des Gesetzes vom 11.
+Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft [GSOG] [BSG
+161.1]); [Fassung vom 20. 11. 2012]
 
 d
 
-im Rahmen der einzelrichterlichen Zuständigkeit (Art. 128).
+im Rahmen der einzelrichterlichen Zuständigkeit (Art. 57 GSOG). [Fassung vom 20. 11. 2012]
 
 2 Die andern Verwaltungsjustizbehörden und die Verwaltungsbehörden beraten und entscheiden unter
 
@@ -552,6 +566,7 @@ Bild- und Tonaufnahmen
 Ohne Bewilligung der instruierenden Behörde sind Bild- und Tonaufzeichnungen im Gerichts- oder
 Verwaltungsgebäude und bei dessen Zugängen untersagt.
 9. Einstellung, Abschreibung und Aufhebung des Verfahrens
+
 Art. 38
 Einstellung
 Die instruierende Behörde kann von Amtes wegen oder auf Antrag das Verfahren einstellen, wenn dessen
@@ -564,7 +579,6 @@ Abschreibung
 einem Entscheid in der Sache weg, insbesondere zufolge Rückzugs der Begehren, Rücknahme der
 angefochtenen Verfügung oder Einigung unter den Parteien, so schreibt die instruierende Behörde das
 Verfahren als erledigt vom Geschäftsverzeichnis ab.
-
 2 Gegen die Abschreibungsverfügung steht das gleiche Rechtsmittel wie gegen den Sachentscheid offen.
 
 Art. 40
@@ -669,10 +683,10 @@ Partei, ihrer Vertreterin oder ihrem Vertreter zu besprechen.
 III. Verwaltungsverfahren
 1. Vorrang der Verfügung
 Art. 49
-1 Die zuständige Behörde regelt öffentlichrechtliche Rechtsverhältnisse von Amtes wegen oder auf
+1 Die zuständige Behörde regelt öffentlich-rechtliche [Fassung vom 20. 11. 2012] Rechtsverhältnisse von
 
-Gesuch hin mit einer Verfügung, es sei denn, das Gesetz sehe ausdrücklich etwas anderes vor oder
-verweise zur Streiterledigung auf den Klageweg.
+Amtes wegen oder auf Gesuch hin mit einer Verfügung, es sei denn, das Gesetz sehe ausdrücklich etwas
+anderes vor oder verweise zur Streiterledigung auf den Klageweg.
 2 Als Verfügung gilt auch das Verweigern oder Verzögern einer Verfügung.
 
 2. Verfahren auf Erlass einer Verfügung
@@ -753,6 +767,7 @@ Neue Verfügung
 
 4. Wiederaufnahme des Verfahrens, Berichtigung von Verfügungen
 Art. 56
+
 Wiederaufnahme
 1 Ein rechtskräftig erledigtes Verfahren ist auf Gesuch hin oder von Amtes wegen durch die
 
@@ -933,7 +948,6 @@ Der Regierungsrat beurteilt Beschwerden gegen Verfügungen oder Beschwerdeentsch
 Direktionen und der Regierungsstatthalterinnen und Regierungsstatthalter, und, wenn es die
 Gesetzgebung vorsieht, gegen Verfügungen von Verwaltungseinheiten der Direktionen oder von
 Gemeinden, sofern nicht [Einleitungssatz Fassung vom 10. 4. 2008]
-
 a
 
 ein Rechtsmittel unmittelbar an eine verwaltungsunabhängige kantonale Justizbehörde
@@ -1002,6 +1016,7 @@ Gemeinden berühren.
 Art. 66 [Fassung vom 10. 4. 2008]
 Beschwerdegründe
 Mit Beschwerde können gerügt werden
+
 a
 
 unrichtige oder unvollständige Feststellung des Sachverhalts,
@@ -1017,7 +1032,6 @@ Unangemessenheit, ausser
 2. die Gesetzgebung sehe etwas anderes vor.
 
 Art. 67 [Fassung vom 10. 4. 2008]
-
 Form und Frist
 1. Im Allgemeinen
 Die Beschwerde ist innert 30 Tagen seit der Eröffnung oder Veröffentlichung des angefochtenen Akts und
@@ -1075,6 +1089,7 @@ Doppel zu und führt den Schriftenwechsel durch.
 
 Art. 70
 2. Regierungsrat als Beschwerdeinstanz
+
 1 Ist der Regierungsrat Beschwerdeinstanz, so obliegt die Beschwerdeinstruktion
 
 a
@@ -1166,7 +1181,6 @@ kommunale Beschlüsse im Sinne von Artikel 60 Absatz 1 Buchstabe b Ziffer 3.
 [Entspricht dem bisherigen Absatz 2]
 
 Art. 75
-
 2. Unzulässigkeit der Verwaltungsgerichtsbeschwerde
 2.1 nach dem verfahrensrechtlichen Inhalt
 Ist die Verwaltungsgerichtsbeschwerde in der Hauptsache unzulässig, so ist sie es auch gegen
@@ -1205,6 +1219,8 @@ des Obergerichts, ausgenommen gegen Verfügungen in Angelegenheiten der Justizve
 c
 
 der Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern,
+ausgenommen gegen Verfügungen in Angelegenheiten der Justizverwaltung, [Fassung vom 20.
+11. 2012]
 
 d
 
@@ -1334,6 +1350,7 @@ Form und Frist
 1 Die Verwaltungsgerichtsbeschwerde ist innert 30 Tagen seit Eröffnung des Entscheids oder der
 
 Verfügung schriftlich und unter Beachtung der Formvorschriften von Artikel 32 zu erheben.
+
 2 Die Frist beträgt zehn Tage zur Anfechtung von [Absatz 2 Fassung vom 10. 4. 2008]
 
 a
@@ -1346,7 +1363,6 @@ Entscheiden betreffend Vorbereitungshandlungen in kommunalen Abstimmungssachen.
 
 Art. 82
 Aufschiebende Wirkung
-
 Die Verwaltungsgerichtsbeschwerde hat aufschiebende Wirkung; Artikel 68 ist sinngemäss anwendbar.
 Art. 83
 Instruktion
@@ -1380,11 +1396,14 @@ vollständiger Ausfertigung eröffnet. Die Rechtsmittelfrist wird mit dieser Er�
 Art. 85
 Zuständigkeit
 Die Gesetzgebung legt die Zuständigkeit anderer verwaltungsunabhängiger Justizbehörden fest.
-Art. 86
+Art. 86 [Fassung vom 20. 11. 2012]
 Verfahren
-Soweit die Gesetzgebung keine besonderen Verfahrensvorschriften aufstellt, richtet sich das Verfahren
+1 Soweit die Gesetzgebung keine besonderen Verfahrensvorschriften aufstellt, richtet sich das Verfahren
+
 vor den anderen verwaltungsunabhängigen Justizbehörden nach diesem Gesetz; namentlich finden die
-Artikel 65–73 sinngemäss Anwendung.
+Artikel 65 bis 73 sinngemäss Anwendung.
+2 In Verfahren vor dem Obergericht gelten die Artikel 79 sowie 80 bis 84a sinngemäss.
+
 VI. Klageverfahren
 1. Zuständigkeiten
 Art. 87
@@ -1538,6 +1557,7 @@ den angefochtenen Entscheid.
 Entscheids aufschieben und weitere vorsorgliche Anordnungen treffen; sie kann dafür eine
 Sicherheitsleistung verlangen.
 Art. 99
+
 Entscheid
 1 Findet die Verwaltungsjustizbehörde, der behauptete Revisionsgrund treffe zu, so hebt sie den früheren
 
@@ -1546,7 +1566,6 @@ Entscheid auf und befindet neu.
 
 Anlass zum Revisionsgesuch gegeben hat.
 2. Erläuterung und Berichtigung
-
 Art. 100
 1 Ist ein Entscheid unvollständig oder unklar oder stehen seine Bestimmungen untereinander oder mit den
 
@@ -1606,7 +1625,6 @@ Beschwerdeverfahren keinen Anspruch auf Parteikostenersatz.
 Regel keinen Anspruch auf Parteikostenersatz. [Eingefügt am 10. 4. 2008]
 3. Kostenvorschuss, Kostensicherstellung, Kostenbefreiung
 Art. 105 [Fassung vom 24. 3. 1994]
-
 1 Im Verwaltungsverfahren und im verwaltungsinternen Beschwerdeverfahren besteht grundsätzlich keine
 
 Pflicht, die Verfahrenskosten vorzuschiessen. Hat jedoch die gesuchstellende Partei keinen Wohnsitz in
@@ -1660,6 +1678,7 @@ Art. 109
 vermehrt, so kann je nach den Umständen auf eine verhältnismässige Teilung der Verfahrens- und
 Parteikosten erkannt werden.
 Art. 110
+
 4. bei Rückzug, Abstand oder Gegenstandslosigkeit
 1 Wer ein Gesuch, eine Klage oder ein Rechtsmittel zurückzieht, den Abstand erklärt oder auf andere
 
@@ -1668,10 +1687,9 @@ Weise dafür sorgt, dass das Verfahren gegenstandslos wird, gilt als unterliegen
 
 nach den abgeschätzten Prozessaussichten zu verlegen. Die Verfahrens- und Parteikosten können aus
 Billigkeitsgründen dem Gemeinwesen auferlegt werden.
-
 3 Mit Zustimmung der instruierenden Behörde können die Parteien Abweichendes vereinbaren.
 
-5. Unentgeltliche Prozessführung
+5. Unentgeltliche Rechtspflege [Fassung vom 20. 11. 2012]
 Art. 111
 Voraussetzungen und Umfang
 1 Auf Gesuch hin befreit die Verwaltungsbehörde oder die Verwaltungsjustizbehörde eine Partei von den
@@ -1690,34 +1708,39 @@ ihr Rechtsbegehren nicht aussichtslos erscheint.
 2 Unter den gleichen Voraussetzungen kann überdies einer Partei eine Anwältin oder ein Anwalt
 
 beigeordnet werden, wenn die tatsächlichen und rechtlichen Verhältnisse es rechtfertigen.
-3 Die unentgeltliche Prozessführung kann ganz oder teilweise rückwirkend auf den Beginn des Verfahrens
+3 Die unentgeltliche Rechtspflege [Fassung vom 20. 11. 2012] kann ganz oder teilweise rückwirkend auf
 
-vor der jeweils mit der Sache befassten Behörde bewilligt werden. Sie befreit nicht von der Bezahlung der
-Parteikosten oder einer Parteientschädigung an die Gegenpartei. [Fassung vom 11. 6. 2009]
-4 Die instruierende Behörde entzieht die unentgeltliche Prozessführung, wenn der Anspruch darauf nicht
+den Beginn des Verfahrens vor der jeweils mit der Sache befassten Behörde bewilligt werden. Sie befreit
+nicht von der Bezahlung der Parteikosten oder einer Parteientschädigung an die Gegenpartei. [Fassung
+vom 11. 6. 2009]
+4 Die instruierende Behörde entzieht die unentgeltliche Rechtspflege [Fassung vom 20. 11. 2012] , wenn der
 
-mehr besteht oder nie bestanden hat. [Fassung vom 11. 6. 2009]
+Anspruch darauf nicht mehr besteht oder nie bestanden hat. [Fassung vom 11. 6. 2009]
 Art. 112
 Verfahren und Rechtsmittel
-1 Für den Entscheid über das Gesuch um unentgeltliche Prozessführung werden keine Verfahrenskosten
+1 Für den Entscheid über das Gesuch um unentgeltliche Rechtspflege [Fassung vom 20. 11. 2012] werden
 
-erhoben; die Anwältin oder der Anwalt wird bei amtlicher Beiordnung nach den besonderen Bestimmungen
-der Anwaltsgesetzgebung [Fassung vom 28. 3. 2006] entschädigt. Der obsiegenden Gegenpartei im
-Gesuchsverfahren steht kein Parteikostenersatz zu.
+keine Verfahrenskosten erhoben; die Anwältin oder der Anwalt wird bei amtlicher Beiordnung nach den
+besonderen Bestimmungen der Anwaltsgesetzgebung [Fassung vom 28. 3. 2006] entschädigt. Der
+obsiegenden Gegenpartei im Gesuchsverfahren steht kein Parteikostenersatz zu.
 2 Gesuch und Verfahren richten sich im Übrigen nach den Vorschriften der Schweizerischen
 
 Zivilprozessordnung. [Fassung vom 11. 6. 2009]
-3 Wird das Recht zur unentgeltlichen Prozessführung verweigert oder entzogen, so unterliegt dieser
+3 Wird das Recht zur unentgeltliche Rechtspflege [Fassung vom 20. 11. 2012] verweigert oder entzogen, so
 
-Entscheid dem gleichen Rechtsmittel wie die Sache selber. Absatz 1 ist sinngemäss anwendbar. [Absatz 3
-entspricht dem bisherigen Absatz 2 ]
+unterliegt dieser Entscheid dem gleichen Rechtsmittel wie die Sache selber. Absatz 1 ist sinngemäss
+anwendbar. [Absatz 3 entspricht dem bisherigen Absatz 2 ]
 4 Die Anwältin oder der Anwalt sowie die vertretene Partei können den Entscheid über die Höhe der
 
 Entschädigung mit dem gleichen Rechtsmittel wie die Sache selber anfechten. [Fassung vom 9. 6. 2010]
-Art. 113
+Art. 113 [Fassung vom 20. 11. 2012]
 Kostenbezug und Nachzahlung
-Der Kostenbezug und die Pflicht zur Nachzahlung durch die Partei richten sich nach den Vorschriften der
-Schweizerischen Zivilprozessordnung und der Anwaltsgesetzgebung [Fassung vom 11. 6. 2009] .
+1 Die Pflicht der Partei zur Nachzahlung infolge verbesserter wirtschaftlicher Verhältnisse richtet sich nach
+
+den Vorschriften der Schweizerischen Zivilprozessordnung und der Anwaltsgesetzgebung.
+2 Über die Nachzahlung an den Kanton entscheidet die zuständige Stelle der Finanzdirektion durch
+
+Verfügung.
 IX. Vollstreckung
 Art. 114
 Rechtskraft als Voraussetzung
@@ -1725,6 +1748,7 @@ Rechtskraft als Voraussetzung
 
 Rechtsmittel mehr unterliegen oder wenn einem solchen die aufschiebende Wirkung entzogen worden ist
 oder von Gesetzes wegen fehlt.
+
 2 Auf Geldzahlung oder Sicherheitsleistung lautende, rechtskräftige Verfügungen und
 
 Beschwerdeentscheide von Behörden im Sinne von Artikel 2 sind vollstreckbaren gerichtlichen Urteilen im
@@ -1736,7 +1760,6 @@ Art. 115
 Zuständigkeit
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist für die Vollstreckung zuständig, soweit
 diese nicht durch die verfügende Behörde durchgeführt wird oder die Gesetzgebung nicht etwas anderes
-
 vorsieht.
 Art. 116
 Vorgehen
@@ -1757,7 +1780,7 @@ Zwangsvollstreckung
 1. gegenüber Privaten
 1 Verfügungen, Beschwerdeentscheide und Urteile auf Geldzahlung oder Sicherheitsleistung werden nach
 
-den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs [SR 311.0] vollstreckt.
+den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs [SR 281.1] vollstreckt.
 2 Verpflichtet die Verfügung, der Beschwerdeentscheid oder das Urteil zu einem Tun, Dulden oder
 
 Unterlassen, so erfolgt die Zwangsvollstreckung durch kostenpflichtige Ersatzvornahme oder amtlichen
@@ -1780,17 +1803,16 @@ X. Wahl und Organisation des Verwaltungsgerichts
 Art. 119 [Fassung vom 11. 6. 2009]
 Verwaltungsgericht, Gliederung und Bestand
 Die Wahl und die Organisation des Verwaltungsgerichts einschliesslich der Spruchbehörden und
-Kompetenzen richten sich nach den Vorschriften des Gesetzes vom 11. 6. 2009 über die Organisation der
-Gerichtsbehörden und der Staatsanwaltschaft (GSOG [BSG 161.1]).
+Kompetenzen richten sich nach den Vorschriften des GSOG [Fassung vom 20. 11. 2012].
 Art. 120 bis Art. 123
 ... [Aufgehoben am 11. 6. 2009]
 2. ... [Aufgehoben am 11. 6. 2009]
+
 Art. 124 bis Art. 128
 ... [Aufgehoben am 11. 6. 2009]
 3. ... [Aufgehoben am 11. 6. 2009]
 Art. 129 bis Art. 131
 ... [Aufgehoben am 11. 6. 2009]
-
 4. ... [Aufgehoben am 11. 6. 2009]
 Art. 132
 ... [Aufgehoben am 11. 6. 2009]
@@ -1834,12 +1856,12 @@ Klageverfahren durch «Appellation» ersetzt.
 «Verwaltungsgericht» ersetzt.
 5. Änderungen einzelner Gesetze und Dekrete (Reihenfolge nach der Bernischen Systematischen
 Gesetzessammlung)
+
 Art. 137
 Folgende Erlasse werden geändert:
 1. Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates und der
 Präsidialabteilung [Aufgehoben durch G vom 20. 6. 1995 über die Organisation des Regierungsrates
 und der Verwaltung; BSG 152.01].
-
 2. Gesetz vom 7. Februar 1954 über das Dienstverhältnis der Behördemitglieder und des Personals
 der bernischen Staatsverwaltung (Beamtengesetz) [Aufgehoben, ,jetzt Personalgesetz vom 16. 9.
 2004; BSG 153.01].
@@ -1926,7 +1948,6 @@ im Strassenverkehrsrecht.
 5 Andere Verfahrensvorschriften des bisherigen Rechts, die im Widerspruch zu diesem Gesetz stehen,
 
 sind aufgehoben.
-
 Art. 139
 ... [Aufgehoben am 17. 9. 2003]
 Art. 140
@@ -1977,13 +1998,13 @@ Feuerschutz- und Wehrdienstgesetz, BAG 94–68 (Art. 52), in Kraft am 1. 1. 1995
 8.5.1995 G
 über das öffentliche Dienstrecht, BAG 95–78 (II.), in Kraft am 1. 1. 1996
 14.3.1995 G
+
 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen, BAG 95–64 (Art. 111), in Kraft am 1.
 1. 1997
 26.11.1997 G
 Notariatsgesetz, BAG 98–26 (II.), in Kraft am 1. 7. 1998
 6.6.2000 G
 BAG 00–121, in Kraft am 1. 1. 2001
-
 6.6.2000 G
 betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfall- und die Militärversicherung,
 BAG 00–135 (Art. 50), in Kraft am 1. 1. 2001
@@ -2030,4 +2051,7 @@ Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
 9.6.2010 G
 Kantonales Anwaltsgesetz, BAG 10–115 (II.), in Kraft am 1. 1. 2011
 1.2.2012 G
+
 über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
+20.11.2012 G
+BAG 13–23, in Kraft am 1. 6. 2013
