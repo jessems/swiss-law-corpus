@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/111278/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/111290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -1086,7 +1086,8 @@ les financements spéciaux,
 
 g
 
-les comptes spéciaux,
+les comptes spéciaux, le compte rendu des autorités judiciaires et du Ministère public figurant
+dans un rapport d'activité distinct, [Teneur du 20. 11. 2012]
 
 h
 
@@ -1165,8 +1166,9 @@ pour les procédures administratives concernant les subventions cantonales,
 
 b
 
-pour les prestations du Conseil-exécutif et de l'administration cantonale concernant des
-questions de droit du personnel,
+pour les prestations du Conseil-exécutif et de l'administration cantonale ainsi que, dans le
+domaine de l'administration de la justice, des autorités judiciaires et du Ministère public
+concernant des questions de droit du personnel, [Teneur du 20. 11. 2012]
 
 c
 
@@ -1270,7 +1272,7 @@ travail habituellement nécessaire pour effectuer l'opération.
 Art. 73
 Perception, réduction, exonération
 1 Le Conseil-exécutif règle la perception, la réduction et la remise des émoluments par voie d'ordonnance.
-2 Les dispositions concernant l'assistance judiciaire gratuite sont réservées.
+2 Les dispositions concernant l'assistance judiciaire [Teneur du 20. 11. 2012] sont réservées.
 
 Art. 74
 
@@ -1816,3 +1818,6 @@ vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
 27.10.2010 O
 ROB 10–109; O sur les adaptations de lois relevant de la technique législative dans le cadre de la
 réorganisation de l'administration de la justice et des tribunaux; en vigueur dès le 1. 1. 2011
+20.11.2012 L
+ROB 13–23; L concernant la mise à jour de la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 6. 2013
