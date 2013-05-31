@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/126976/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/126979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ tersteht der Genehmigung durch den Kantonsrat.
 
 a. Zuständigkeit
 
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 1
 
@@ -143,7 +143,7 @@ tigkeiten betreffend das Anschlussrecht gemäss § 8 c Abs. 1 und 3.
 2 Der Regierungsrat entscheidet über Rekurse betreffend diejenigen Anteile im Elektrizitätstarif, die Abgaben und Leistungen an das
 Gemeinwesen darstellen.
 
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 3
 
@@ -153,9 +153,16 @@ Energiegesetz (EnerG)
 
 III. Besondere Massnahmen
 1. Energiesparmassnahmen
-Installationspflicht
+Verbrauchsabhängige Heizund Warmwasserkostenabrechnung
 
-§ 9.11 Neue, zentral beheizte Gebäude mit mindestens fünf Wärmebezügern sind mit Geräten zur Erfassung und Regulierung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+§ 9.23 1 Neue Gebäude und Gebäudegruppen mit zentraler Wärmeversorgung für mindestens fünf Nutzeinheiten sind mit Geräten zur
+Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+2 Bestehende Gebäude mit zentraler Wärmeversorgung für mindestens fünf Nutzeinheiten sind bei einer Gesamterneuerung des Heizungsoder des Warmwassersystems mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+3 Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind
+mit Geräten zur Erfassung des Heizwärmeverbrauchs pro Gebäude auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle
+zu über 75% wärmetechnisch saniert wird.
+4 Gebäude und Gebäudegruppen können von der Ausrüstungsund Abrechnungspflicht befreit werden, wenn besondere Verhältnisse
+es rechtfertigen.
 § 10.9
 
 Höchstanteil
@@ -164,48 +171,65 @@ an nichterneuerbaren Energien
 § 10 a.10 Neubauten müssen so ausgerüstet werden, dass höchstens 80% des zulässigen Energiebedarfs für Heizung und Warmwasser
 mit nichterneuerbaren Energien gedeckt werden.
 
-Ergänzung
-von Elektroheizungen
+Ortsfeste
+elektrische
+Widerstandsheizungen
 
-§ 10 b.7 Der Regierungsrat kann für ortsfeste Elektroheizungen
-mit Wasserverteilsystemen vorschreiben, dass sie innert angemessener
-Frist mit einer Wärmepumpe ergänzt werden.
+§ 10 b.23 1 Ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung dürfen nicht
+a. neu installiert werden,
+b. als Ersatz von ortsfesten elektrischen Widerstandsheizungen installiert werden,
+c. als Zusatzheizung eingesetzt werden.
+2 Notheizungen sind in begrenztem Umfang zulässig.
+§ 11.24
 
-Klimaanlagen
-
-§ 11. 1 Der Einbau von Klimaanlagen bedarf einer Bewilligung
-der Gemeinde.
-2 Die Bewilligung ist zu erteilen, wenn ein Gebäude nach Verwendungszweck oder Standort auf eine solche Anlage angewiesen ist.
-3 Anlagen mit geringer Leistung können von der Bewilligungspflicht befreit werden.
-
-Beheizte
-Schwimmbäder
-und Heizungen
+Heizungen
 im Freien
+und Freiluftschwimmbäder
 
-§ 12. 1 Die Installation und der Ersatz von Heizungen von Freiluft- und von Hallenbädern bedarf einer Bewilligung der Gemeinde.
-2 Freiluftbäder und Heizungen im Freien sind mit erneuerbaren
-Energien oder nicht anders nutzbarer Abwärme zu betreiben. Abweichungen sind möglich für Aussensitzplätze sowie bei Heizungen im
-Freien, wenn Gefahren nicht anders abwendbar sind. Bei Freiluftbädern dürfen vom 1. Mai bis zum 30. September elektrische Wärmepumpen eingesetzt werden.8
-
-Kompostierbare Abfälle
-
-§ 12 a.7 Kompostierbare Abfälle, die nicht dezentral kompostiert
-werden können, sind unter Ausschöpfung des Energiepotenzials in
-zentralen Anlagen zu marktfähigen Produkten zu verwerten, soweit
-dies technisch möglich und wirtschaftlich ist.
-
-Dezentrale
-Wärmekraftkopplungsanlagen
-
-§ 13. 1 Die Bewilligung von Heizanlagen mit einer geeigneten
-Leistungsgrösse kann mit der Auflage zur Erstellung einer Wärmekraftkopplungsanlage verbunden werden.
+§ 12.23 1 Heizungen im Freien dürfen nur mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
+2 Die Verordnung kann Abweichungen zulassen, wenn gewichtige
+Interessen vorliegen und die zumutbaren Massnahmen für eine effiziente
+Energienutzung getroffen werden.
 
 4
 
 Energiegesetz (EnerG)
 
 730.1
+
+3 Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der Ersatz und die wesentliche Änderung der technischen
+Einrichtungen zu deren Beheizung sind nur zulässig, wenn die Beheizung ausschliesslich mit erneuerbarer Energie oder mit nicht anderweitig nutzbarer Abwärme erfolgt.
+4 Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche
+gegen Wärmeverluste vorhanden ist.
+
+§ 12 a.7 Kompostierbare Abfälle, die nicht dezentral kompostiert Kompostierwerden können, sind unter Ausschöpfung des Energiepotenzials in bare Abfälle
+zentralen Anlagen zu marktfähigen Produkten zu verwerten, soweit
+dies technisch möglich und wirtschaftlich ist.
+§ 12 b.22 1 Anlagen zur Notstromerzeugung dürfen ohne Nutzung Wärmenutzung
+der Abwärme betrieben werden. Probeläufe sind während längstens bei Elektrizitätserzeugungs50 Stunden pro Jahr zulässig.
+anlagen
+2 Eine Elektrizitätserzeugungsanlage, die mit fossilen Brennstoffen
+betrieben wird, darf nur erstellen, wer die im Betrieb entstehende
+Wärme fachgerecht und vollständig nutzt. Ausgenommen sind Bauten
+und Anlagen, die nicht mit verhältnismässigem Aufwand ans öffentliche Elektrizitätsverteilnetz angeschlossen werden können.
+3 Eine Elektrizitätserzeugungsanlage, die mit erneuerbaren Brennstoffen betrieben wird, darf nur erstellen, wer die im Betrieb entstehende Wärme fachgerecht und weitgehend nutzt. Beim Betrieb von
+landwirtschaftlichen Anlagen mit erneuerbaren gasförmigen Brennstoffen kann die Elektrizitätserzeugungsanlage ohne Wärmenutzung
+betrieben werden, wenn
+a. weniger als 50% nicht landwirtschaftliches Grüngut verwendet wird,
+b. eine Verbindung der Biogasanlage zum öffentlichen Gasnetz weder
+besteht noch mit verhältnismässigem Aufwand hergestellt werden
+kann.
+§ 13. 1 Die Bewilligung von Heizanlagen mit einer geeigneten Dezentrale
+Leistungsgrösse kann mit der Auflage zur Erstellung einer Wärme- Wärmekraftkopplungskraftkopplungsanlage verbunden werden.
+anlagen
+
+1. 7. 13 - 81
+
+5
+
+730.1
+
+Energiegesetz (EnerG)
 
 2 Die Elektrizitätswerke der Gemeinden sind verpflichtet, Elektrizität aus dezentralen Wärmekraftkopplungsanlagen auf ihrem Gebiet
 in einer für das Netz geeigneten Form abzunehmen. Der Preis richtet
@@ -214,31 +238,44 @@ die das Werk zusätzlich anderweitig beschaffen müsste. Für Werke im
 Versorgungsgebiet der Elektrizitätswerke des Kantons Zürich und ihrer Wiederverkäufer gelten die mengenmässigen Einschränkungen
 aus den Verpflichtungen des Kantons16 gegenüber den Nordostschweizerischen Kraftwerken.
 
-§ 13 a. 1 Grossverbraucher mit einem jährlichen Wärmeverbrauch Grossvon mehr als fünf Gigawattstunden oder einem jährlichen Elektri- verbraucher
-zitätsverbrauch von mehr als einer halben Gigawattstunde können
+Grossverbraucher
+
+§ 13 a. 1 Grossverbraucher mit einem jährlichen Wärmeverbrauch
+von mehr als fünf Gigawattstunden oder einem jährlichen Elektrizitätsverbrauch von mehr als einer halben Gigawattstunde können
 durch die Direktion oder auf ihrem Gebiet durch die Städte Zürich
 und Winterthur verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsreduktion zu realisieren.16
 2 Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe vom Regierungsrat vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie der Regierungsrat von der Einhaltung näher zu
 bezeichnender energietechnischer Vorschriften entbinden.
-§ 14. Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13 Rechtsschutz
+
+Gebäudeenergieausweis
+der Kantone
+
+§ 13 b.22 Der Regierungsrat kann für bestimmte Bauten die Erstellung eines Gebäudeenergieausweises der Kantone (GEAK) verlangen.
+
+Rechtsschutz
+
+§ 14. Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13
 werden gemäss § 329 des Planungs- und Baugesetzes2 in erster Instanz
 durch das Baurekursgericht18, in zweiter Instanz durch das Verwaltungsgericht entschieden.
 
 2. Förderung7
-§ 15. Die Gemeinden fördern die Information und die Beratung Gemeinden9
+Gemeinden9
+
+§ 15. Die Gemeinden fördern die Information und die Beratung
 in Energiefragen.
-§ 16.13 1 Der Kanton16 kann die Energieplanung, Massnahmen Kanton16
+
+Kanton16
+
+§ 16.13 1 Der Kanton16 kann die Energieplanung, Massnahmen
 zur rationellen Energienutzung und zur Nutzung von Abwärme und
 erneuerbaren Energien, die Ausarbeitung von Unterlagen für die
 Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
 
-1. 1. 12 - 75
-
-5
-
-730.1
+6
 
 Energiegesetz (EnerG)
+
+730.1
 
 2 Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann21
 a. bis zur Hälfte der beitragsberechtigten Ausgaben
@@ -252,17 +289,31 @@ c. bis höchstens 400 Franken pro einsparbare oder nutzbare Jahresmegawattstunde
 sowie zur Nutzung von Abwärme und erneuerbaren Energien.
 
 IV. Schlussbestimmungen
-Vollzug
-
-§ 17. 1 Der Regierungsrat regelt durch Verordnung die Durchführung der kantonalen16 Energieplanung sowie Rechte und Pflichten
+§ 17. 1 Der Regierungsrat regelt durch Verordnung die Durch- Vollzug
+führung der kantonalen16 Energieplanung sowie Rechte und Pflichten
 der Beteiligten im Sinne von § 5. Ebenso regelt er die Einzelheiten und
 Übergangsbestimmungen zu den besondern Massnahmen gemäss
 Abschnitt III.
 2 Die Verordnung bedarf der Genehmigung durch den Kantonsrat.
+§ 18.23 1 Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b, Straf12 und 13 a Abs. 1 dieses Gesetzes, der dazugehörigen Ausführungs- bestimmung
+bestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.
+2 Bei Gewinnsucht kann Busse in unbeschränkter Höhe ausgefällt
+werden.
+3 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft. In
+besonders leichten Fällen kann auf Bestrafung verzichtet werden.
+4 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
+5 Juristische Personen, Kollektiv- und Kommanditgesellschaften
+sowie Inhaberinnen und Inhaber von Einzelfirmen haften solidarisch
+für Bussen und Kosten, die ihren Organen oder Hilfspersonen auferlegt werden. Im Verfahren stehen ihnen die gleichen Rechte wie den
+Beschuldigten zu.
 
-Strafbestimmung
+1. 7. 13 - 81
 
-§ 18.15 Wer den Bestimmungen der §§ 10, 11, 12 und 13 sowie ausführenden Erlassen zu § 9 zuwiderhandelt, wird mit Busse bestraft.
+7
+
+730.1
+
+Energiegesetz (EnerG)
 
 Änderung
 bisherigen
@@ -275,12 +326,6 @@ Inkrafttreten
 
 § 20. 1 Dieses Gesetz untersteht der Volksabstimmung.
 2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens6.
-
-6
-
-Energiegesetz (EnerG)
-
-730.1
 
 Übergangsbestimmungen11
 1.12
@@ -310,23 +355,21 @@ LS 700.1.
 1997 (OS 54, 120).
 12 Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002
 (OS 57, 157).
-13 Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003
-(OS 58, 115).
-14 Fassung gemäss G über selbstständige Gemeindeanstalten vom 25. Oktober
-2004 (OS 60, 71). In Kraft seit 1. April 2005 (OS 60, 73).
 2
 
-1. 1. 12 - 75
-
-7
-
-730.1
-
-15
+8
 
 Energiegesetz (EnerG)
 
-Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
+730.1
+
+13
+
+Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003
+(OS 58, 115).
+14 Fassung gemäss G über selbstständige Gemeindeanstalten vom 25. Oktober
+2004 (OS 60, 71). In Kraft seit 1. April 2005 (OS 60, 73).
+15 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 16 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
@@ -341,5 +384,12 @@ Kraft seit 1. März 2011.
 Kraft seit 1. März 2011.
 21 Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
 2009, 172). In Kraft seit 1. Januar 2012.
+22 Eingefügt durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit
+1. Juni 2013.
+23 Fassung gemäss G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit
+1. Juni 2013.
+24 Aufgehoben durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft
+seit 1. Juni 2013.
+1. 7. 13 - 81
 
-8
+9
