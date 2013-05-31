@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.43"
 title: "LOI sur la Caisse de pensions de l'Etat de Vaud"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/95020/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/95025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18805"
 format: "pdf"
 ---
 
-Adopté le 18.06.1984, entrée en vigueur le 01.01.1985 - Etat au 01.06.2012 (en vigueur)
+Adopté le 18.06.1984, entrée en vigueur le 01.01.1985 - Etat au 01.06.2013 (en vigueur)
 
 LOI
 sur la Caisse de pensions de l'Etat de Vaud
@@ -104,26 +104,31 @@ globalement les conditions mentionnées ci-dessus.
 
 Les personnes qui ont atteint l'âge ouvrant le droit aux prestations de vieillesse selon l'article 13, alinéa 1, LPP lors de leur
 engagement ne peuvent pas être assurées.
+Art. 5
+1
+
 Assurance facultative 2, 4
 a) Personnel de l'Etat
-1
+
 Peuvent être assurées, à leur demande et si l'autorité de nomination y consent, les personnes
 a. qui satisfont déjà aux conditions de l'assurance fédérale obligatoire sur la prévoyance professionnelle Aauprès
 de l'institution de prévoyance d'un autre employeur; ou
 b. qui sont exonérées de l'obligation de s'assurer selon l'article 2 LPP; ou
 c. qui exercent, par ailleurs, une activité lucrative indépendante à titre principal,
-sous réserve de l'article 8 et pour autant que les conditions des articles 4 et 7 soient remplies.
-Art. 5
 
+sous réserve de l'article 8 et pour autant que les conditions des articles 4 et 7 soient remplies.
 2
 
 Peuvent également être assurées, à leur demande et si l'autorité d'engagement y consent, les personnes qui, tout en
 occupant une fonction permanente, obtiennent un salaire annuel inférieur au montant mentionné à l'article 7 LPP (art. 4, al.
 1, lettre a), sous réserve de l'article 8 et pour autant que les autres conditions de l'article 4 et celles de l'article 7 soient
 remplies.
-b) Personnel dépendant d'un autre employeur 4, 6
 Art. 6
+
+b) Personnel dépendant d'un autre employeur 4, 6
+
 1
+
 Sur préavis du Conseil d'administration, le Conseil d'Etat peut autoriser l'affiliation à la Caisse, aux conditions des articles
 4, 5 et 7 appliqués par analogie, et sous réserve de l'article 8, de l'ensemble du personnel rétribué par un établissement de
 droit public doté de la personnalité juridique, si la législation spéciale qui le régit ne le prévoit pas déjà expressément.
@@ -143,21 +148,28 @@ c. sort des pensionnés en cas de résiliation de la convention.
 
 La résiliation de la convention d'adhésion intervient après entente avec le personnel concerné ou, si elle existe, avec la
 représentation de celui-ci.
+Art. 7
+1
+
 Début de l'affiliation 4
 a) Principe
-1
+
 L'affiliation commence lorsque l'employé entre en fonction, mais au plus tôt dès l'âge de 20 ans révolus.
-Art. 7
 
 2
 
 Si le salarié est engagé par un contrat de travail de durée inférieure à trois mois, l'affiliation commence, le cas échéant, dès
 que le contrat est prolongé au-delà d'une durée totale de trois mois.
-b) Dans les plans 4, 7
 Art. 7a
 1
+
+b) Dans les plans 4, 7
+
 Dès le début de l'affiliation à la Caisse et jusqu'à l'entrée dans le plan de base, la couverture des risques d'invalidité et de
 mort, est garantie par le plan risques.
+
+Salaires, retraites, assurances du personnel de l'État
+
 2
 
 L'affiliation au plan de base commence lorsque l'assuré entre en fonction, mais au plus tôt :
@@ -168,15 +180,12 @@ b. lorsqu'il atteint l'âge de 20 ans et 6 mois révolus si l'âge minimum de sa
 
 L'assuré entre dans le plan complémentaire dès que son salaire annuel brut dépasse le plafond (art. 21b).
 
+172.43
+
 4
 
 Lorsque les conditions mentionnées ci-dessus sont réalisées après le premier du mois, l'affiliation au plan de base et au
 plan complémentaire prend effet au premier jour du mois suivant.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 Art. 8
 Fin de l'affiliation 2, 3, 4
 1
@@ -222,17 +231,23 @@ Art. 11 7
 
 …
 
+Art. 12
+
 Cotisation et contribution 4
 a) Cotisation annuelle
+
 1
+
 La cotisation annuelle est supportée moitié par l'Etat, moitié par l'assuré. Elle s'élève à :
 a. plan risques : 2% du salaire cotisant;
 b. plans de base et complémentaire : 18% du salaire cotisant.
-Art. 12
+
+Art. 13
 
 b) Contribution annuelle de l'Etat 4
-Art. 13
+
 1
+
 L'Etat verse en plus à la Caisse une contribution annuelle calculée sur l'ensemble des salaires cotisants des assurés. Elle
 s'élève à :
 a. plan risques : 1%;
@@ -241,38 +256,45 @@ b. plans de base et complémentaire : 6%.
 
 Les contributions sont définitivement acquises à la Caisse.
 
-c) Cas particuliers
 Art. 14
 1
+
+c) Cas particuliers
+
 Dans les cas prévus aux articles 6 et 9, la cotisation et la contribution à la charge de l'Etat selon les articles 12 et 13 sont
 supportées par l'assuré ou par son employeur.
+
+172.43
+
+L. Caisse de pensions
+
 2
 
 Lorsque l'assuré n'a pas de nouvel employeur, le Conseil d'Etat peut décider de garder à sa charge tout ou partie de la
 cotisation et de la contribution des articles 12 et 13.
-d) Versement de la cotisation et de la contribution 4
 Art. 15
+
+d) Versement de la cotisation et de la contribution 4
+
 1
+
 La cotisation et la contribution dues par l'assuré sont retenues d'office, par mensualités, sur le salaire; elles sont acquittées,
 directement et mensuellement, par l'assuré, lorsqu'il n'a pas d'employeur.
 2
 
 Sauf convention particulière, la cotisation et la contribution dues par l'Etat ou un autre employeur (art. 6 et 9) sont versées
 mensuellement.
-
-172.43
-
-L. Caisse de pensions
+Art. 16
+1
 
 Rachat 3, 4, 6
 a) Principe
-1
+
 Sous réserve des dispositions de la LPP A, l'assuré peut racheter dans le plan de base :
 a. tout ou partie des années d'assurance manquantes, comptées au degré d'assurance lors de la décision de rachat
 (art. 24);
 b. les degrés d'assurance manquants, pour la différence entre le degré d'assurance au moment de la décision de
 rachat et les degrés enregistrés pour chaque année en cause (art. 24).
-Art. 16
 
 2
 
@@ -291,33 +313,45 @@ l'excédent doit rester affecté à la prévoyance.
 
 Si l'assuré se trouve dans le plan complémentaire, l'excédent est affecté à ce plan.
 
-c) retraite partielle et anticipée 6
 Art. 16b
+
+c) retraite partielle et anticipée 6
+
 1
+
 Pour compenser totalement ou partiellement la réduction de la rente en cas de retraite anticipée, l'assuré peut effectuer des
 versements supplémentaires.
 2
 
 Un règlement du Conseil d'administration fixe les conditions et les modalités.
 
-d) Délai
 Art. 17
 1
+
+d) Délai
+
 La décision doit intervenir avant l'âge de 55 ans révolus ou, après cet âge, dans les six mois
 – dès l'engagement, pour le rachat d'années d'assurance,
 – dès l'augmentation d'activité, pour le rachat de degrés d'activité.
-e) Montant 3, 4, 7
+
 Art. 18
+
+e) Montant 3, 4, 7
+
 1
+
 La contribution de rachat est calculée sur la base du salaire cotisant au moment de la décision de rachat, aux taux des
 tableaux I-58 ou I-60 compte tenu du degré d'assurance et du nombre d'années à racheter.
 2
 
 …
 
-f) Versement
 Art. 19
+
+f) Versement
+
 1
+
 La contribution de rachat est due par l'assuré qui s'en acquitte par transfert du montant provenant de la prévoyance
 professionnelle constituée antérieurement, par paiement immédiat ou par mensualités échelonnées sur une ou plusieurs
 années, mais au plus tard jusqu'à l'âge minimum de la retraite.
@@ -327,28 +361,34 @@ En cas de paiement par mensualités, celles-ci sont augmentées, par mois, de
 – 0,22 % du total de la contribution de rachat payée par mensualités, si l'assuré a moins de 40 ans révolus,
 – 0,24 % de ce total, si l'assuré a entre 40 et 50 ans révolus,
 – 0,26 % de ce total, si l'assuré a plus de 50 ans révolus;
+
 l'assuré qui devient invalide ou décède, ainsi que ses ayants droit sont alors libérés du paiement du solde de la contribution
 de rachat, sans diminution des prestations de la Caisse.
 3
 
 L'article 15, alinéa 1, s'applique par analogie au paiement échelonné de la contribution de rachat.
 
-g) Conditions particulières 3
 Art. 20
 1
+
+g) Conditions particulières 3
+
 Si l'assuré présente des risques accrus (invalidité partielle préexistante, état de santé déficient, etc.), le Conseil
 d'administration peut faire des réserves pour raison de santé d'une durée maximale de cinq ans dès l'affiliation.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 2
 
 Sur demande de la Caisse, l'assuré doit remplir une déclaration de santé et, le cas échéant, se soumettre à un examen
 médical.
 
 Chapitre IV
-
-Les principes d'assurance
-
 SECTION I
 
+Les principes d'assurance
 LES PLANS D'ASSURANCE
 
 Art. 21
@@ -360,28 +400,25 @@ dans le plan de base.
 
 Le montant des prestations du plan risques est déterminé selon les mêmes principes que ceux appliqués au plan de base et,
 le cas échéant, au plan complémentaire.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
+Art. 21a
+1
 
 Plan de base 4
 a) Principe
-1
+
 La Caisse applique le système de la primauté des prestations au sens de l'article 16 LFLP Aau plan de base.
-Art. 21a
 
 SECTION II
-
-DU PLAN DE BASE
-
-Salaire cotisant 1, 4, 7
-a) En général
-1
-Est pris en considération, au titre de la rémunération, le salaire que touche l'assuré pour l'exercice de la fonction selon
-l'échelle applicable ou la décision de l'autorité compétente.
 Art. 22
 
+DU PLAN DE BASE
+Salaire cotisant 1, 4, 7
+a) En général
+
+1
+
+Est pris en considération, au titre de la rémunération, le salaire que touche l'assuré pour l'exercice de la fonction selon
+l'échelle applicable ou la décision de l'autorité compétente.
 2
 
 Le salaire cotisant est égal au montant perçu par l'assuré à titre de rémunération selon la législation ou le contrat qui le
@@ -394,9 +431,12 @@ salaire ou indemnités durables.
 
 Les rémunérations de nature occasionnelle ne sont pas assurées.
 
-b) Déduction de coordination 1, 4, 7
 Art. 23
+
+b) Déduction de coordination 1, 4, 7
+
 1
+
 La déduction de coordination est égale à la moitié de la rente AVS maximale complète à laquelle s'ajoutent les 8,5 % du
 salaire annuel brut.
 2
@@ -411,9 +451,12 @@ Toutefois, la déduction de coordination ne dépasse pas les 87,5 % de la rente 
 
 En cas d'activité à temps partiel, la déduction de coordination est réduite en proportion du degré d'activité ou, le cas
 échéant, du degré d'assurance.
-c) Augmentation de la déduction de coordination 4
 Art. 23a
+
+c) Augmentation de la déduction de coordination 4
+
 1
+
 L'assuré demeure au bénéfice de son précédent salaire cotisant aussi longtemps qu'une augmentation de la déduction de
 coordination n'est pas compensée par des hausses réelles ou nominales du salaire; la comparaison s'effectue sur la base d'un
 degré d'assurance constant.
@@ -431,7 +474,7 @@ des articles 26, 33 et 33a.
 Le degré d'activité pris en compte par la Caisse ne peut être supérieur à 100%.
 
 Art. 25
-Cas particuliers 4
+Cas particuliers 4, 12
 1
 En cas d'application des articles 6 et 9, le Conseil d'Etat fixe forfaitairement le degré d'activité et le montant du salaire
 cotisant, par comparaison avec le salaire d'un magistrat ou d'un collaborateur dont les tâches et la responsabilité sont jugées
@@ -440,38 +483,43 @@ cotisant, par comparaison avec le salaire d'un magistrat ou d'un collaborateur d
 
 L'autorité d'engagement fixe, selon les mêmes règles, le degré d'activité et le montant du salaire cotisant des personnes
 rétribuées par émoluments et indemnités.
-3
-
-Lorsqu'il fait l'application de l'article 9, lettre b, le chef de département décide si l'intéressé peut être mis au bénéfice de
-l'article 28, alinéa 1.
-Modification du salaire cotisant ou du degré d'activité 2, 4
-a) Réduction ou suppression d'activité
-1
-Celui dont le salaire est réduit ou supprimé
-a. ensuite de la cessation temporaire de ses fonctions; ou
-b. ensuite d'une réduction de son activité à sa demande; ou
-c. ensuite d'une suppression partielle et temporaire de sa fonction ou sur demande écrite de l'autorité
-d'engagement;
-peut rester assuré sur la base de son ancien salaire cotisant et de son ancien degré d'assurance.
-Art. 26
-
-2
-
-Dans les cas de l'alinéa 1, lettres a et b, les articles 14 et 15 s'appliquent par analogie à la cotisation et à la contribution
-afférentes à la part du salaire cotisant qui n'est pas versée par l'Etat; dans le cas de l'alinéa 1, lettre c, l'assuré et l'Etat (ou un
-autre employeur, art. 6 et 9) versent la cotisation et la contribution selon les articles 12 et 13.
 
 172.43
 
 L. Caisse de pensions
 
+3
+
+Lorsqu'il fait application de l'article 9, alinéa 1, lettre b, le chef de département compétent selon l'article 62, alinéa 2 de la
+loi sur le personnelA, décide si l'intéressé peut être mis au bénéfice de l'article 28, alinéa 1.
+Modification du salaire cotisant ou du degré d'activité 2, 4
+a) Réduction ou suppression d'activité
+
+Art. 26
+1
+
+Celui dont le salaire est réduit ou supprimé
+a. ensuite de la cessation temporaire de ses fonctions; ou
+b. ensuite d'une réduction de son activité à sa demande; ou
+c. ensuite d'une suppression partielle et temporaire de sa fonction ou sur demande écrite de l'autorité
+d'engagement;
+
+peut rester assuré sur la base de son ancien salaire cotisant et de son ancien degré d'assurance.
+2
+
+Dans les cas de l'alinéa 1, lettres a et b, les articles 14 et 15 s'appliquent par analogie à la cotisation et à la contribution
+afférentes à la part du salaire cotisant qui n'est pas versée par l'Etat; dans le cas de l'alinéa 1, lettre c, l'assuré et l'Etat (ou un
+autre employeur, art. 6 et 9) versent la cotisation et la contribution selon les articles 12 et 13.
 b) Réduction de salaire 2, 4
+
 Art. 27
 1
+
 Celui dont le salaire est réduit :
 a. en application de l'article 21, lettres b ou c de la loi sur le personnel A;
 b. ...
 c. en cas de changement de fonction, à sa demande,
+
 peut rester assuré sur la base de son ancien traitement cotisant, jusqu'au moment où le traitement cotisant de sa nouvelle
 situation dépasse celui de l'ancienne.
 2
@@ -479,8 +527,10 @@ situation dépasse celui de l'ancienne.
 Les articles 14 et 15 s'appliquent par analogie à la cotisation et à la contribution afférentes à la part du traitement cotisant
 qui n'est pas versée par l'Etat.
 c) Circonstances particulières 4
+
 Art. 28
 1
+
 L'assuré dont les moyens d'existence sont fortement diminués dans l'un des cas mentionnés à l'article 26, alinéa 1, lettres a
 et b, peut être autorisé par le Conseil d'administration à verser des cotisations à bien plaire; celles-ci sont converties en
 années de cotisations sur la base du salaire cotisant et du degré d'activité déterminant lors de la réintégration de l'assuré
@@ -525,10 +575,16 @@ Salaire assuré 4
 1
 Le salaire assuré est, selon les circonstances :
 a.
-b.
 
 la moyenne arithmétique des salaires cotisants des trois dernières années d'assurance précédant la mise au
 bénéfice d'une prestation de retraite ;
+
+Salaires, retraites, assurances du personnel de l'État
+
+b.
+
+172.43
+
 le dernier salaire cotisant lors de la mise au bénéfice d'une prestation d'invalidité ou de survivant d'assuré.
 
 Art. 31
@@ -557,23 +613,20 @@ Le taux maximum de la pension de retraite et d'invalidité est de 60 % du salair
 
 Chaque année d'assurance donne droit à un taux de rente de 1,6 % du salaire assuré. Le taux maximum est acquis après
 37,5 années d'assurance.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 Art. 32
 Age terme
 1
 L'âge terme, déterminant pour le calcul des prestations de la Caisse dans les cas prévus par la loi, est fixé à 62 ans pour
 tous les assurés.
-Degré d'activité déterminant dans le plan de base 4, 7
-a) En général
-1
-Dans les cas prévus par la loi, le taux des prestations de la Caisse est corrigé en fonction du degré moyen d'assurance
-divisé par le dernier degré d'assurance.
 Art. 33
 
+Degré d'activité déterminant dans le plan de base 4, 7
+a) En général
+
+1
+
+Dans les cas prévus par la loi, le taux des prestations de la Caisse est corrigé en fonction du degré moyen d'assurance
+divisé par le dernier degré d'assurance.
 2
 
 Le dernier degré d'assurance correspond au dernier degré enregistré avant la résiliation du risque.
@@ -590,9 +643,12 @@ d'assurance les plus élevés sont pris en considération.
 
 Ce dernier degré d'activité correspond à la moyenne des degrés enregistrés durant la période déterminante pour le calcul
 du salaire assuré.
-b) Degré d'assurance 4
 Art. 33a
+
+b) Degré d'assurance 4
+
 1
+
 Lorsque le degré d'activité se modifie et que l'assuré était, est ou sera touché par les deux plans, la Caisse détermine le
 degré d'assurance.
 2
@@ -625,6 +681,10 @@ considération lors de la dernière, le cas échéant l'avant-dernière, indexat
 
 Ces allocations sont versées en même temps que la pension de base.
 
+172.43
+
+L. Caisse de pensions
+
 Art. 34a 10
 1
 
@@ -647,15 +707,16 @@ L'article 53 est réservé.
 4
 
 Lorsque les articles 22, alinéa 4 et 26, alinéa 4 LPP As'appliquent, la Caisse verse le minimum LPP.
-
 Cumul de prestations 3, 4
 a) En général
+
+Art. 36
 1
+
 Les prestations d'invalidité, de conjoint et d'enfant, l'allocation de conjoint et le supplément temporaire AI, versés par la
 Caisse à un assuré devenu invalide, à ses ayants droit ou à ceux d'un assuré décédé sont réduits lorsque, globalement ou
 cumulés avec des prestations de même nature provenant
-Art. 36
-
+–
 –
 –
 
@@ -663,39 +724,46 @@ de l'Etat (ou d'un autre employeur, art. 6 et 9) ou d'une assurance-maladie ou a
 primes de laquelle l'Etat (ou un autre employeur, art. 6 et 9) participe,
 de l'assurance-accidents fédérale A, de l'assurance militaire Bou d'une autre assurance-maladie ou accidents
 obligatoire en vertu de la législation fédérale C,
+de l'assurance-invalidité Det de l'assurance-vieillesse et survivants Efédérales,
 
-172.43
-
-L. Caisse de pensions
-
-– de l'assurance-invalidité Det de l'assurance-vieillesse et survivants Efédérales,
 ils excèdent,
-a. en cas de décès ou d'invalidité définitive de l'assuré, le salaire maximum actuel de la classe finale de la fonction
-dans laquelle il était colloqué lors de la cessation de ses fonctions, y compris les allocations familiales ;
-b. en cas d'invalidité temporaire de l'assuré, le salaire brut dont il est privé, y compris les allocations familiales,
-mais diminué des cotisations aux assurances sociales fédérales et à la Caisse de pensions.
+a.
+b.
 2
+
+en cas de décès ou d'invalidité définitive de l'assuré, le salaire maximum actuel de la classe finale de la fonction
+dans laquelle il était colloqué lors de la cessation de ses fonctions, y compris les allocations familiales ;
+en cas d'invalidité temporaire de l'assuré, le salaire brut dont il est privé, y compris les allocations familiales,
+mais diminué des cotisations aux assurances sociales fédérales et à la Caisse de pensions.
+
 En cas d'invalidité partielle, les maxima indiqués à l'alinéa 1, lettres a et b, sont réduits proportionnellement.
+
 3
 
 Si le nombre d'années d'assurance a été réduit en application de l'article 82h, les prestations de la Caisse prises en compte
 sont celles qui auraient été dues sans cette réduction.
-b) Calcul de la réduction
 Art. 37
 1
+
+b) Calcul de la réduction
+
 La réduction s'opère proportionnellement sur chaque prestation versée par la Caisse.
+
 2
 
 Lorsqu'à la place ou en sus des pensions, rentes et autres montants périodiques mentionnés à l'article 36, des prestations en
 capital sont versées, celles-ci sont transformées en rentes d'après les bases techniques de la Caisse, pour le calcul de la
 réduction.
-c) Révision
 Art. 38
 1
+
+c) Révision
+
 Le calcul de la réduction est révisé;
 a. en cas de modification de la situation de famille;
 b. en cas de naissance, de modification ou de suppression du droit à une pension, à une rente ou à toute autre
 prestation analogue mentionnée à l'article 36.
+
 Art. 39 3, 4
 
 …
@@ -711,6 +779,11 @@ proportion.
 
 Aux mêmes conditions, le Conseil d'administration peut également réduire les prestations de la Caisse qui n'ont pas
 d'équivalent dans l'AVS/AI.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 Art. 41
 Bénéficiaires en l'absence d'ayant droit 4
 1
@@ -756,11 +829,6 @@ Art. 43
 Age minimum 3, 4, 7
 1
 Sous réserve de l'article 43a, les assurés peuvent prendre leur retraite à l'âge de 60 ans révolus au plus tôt.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 2
 
 Cette limite est fixée à 58 ans révolus au plus tôt pour les instituteurs et institutrices, ainsi que pour les fonctionnaires de
@@ -780,13 +848,15 @@ Art. 43a
 Retraite anticipée 4, 7
 1
 Sous réserve du droit fédéral, les assurés peuvent prendre une retraite anticipée deux ans avant l'âge minimum.
-Montant de la prestation dans les deux plans 3, 4, 7
-a) En général
-1
-L'assuré qui prend sa retraite en application des articles 42 et 43 ou qui a atteint 65 ans révolus a droit à une pension de
-retraite viagère dès la cessation de son activité.
 Art. 44
 
+Montant de la prestation dans les deux plans 3, 4, 7
+a) En général
+
+1
+
+L'assuré qui prend sa retraite en application des articles 42 et 43 ou qui a atteint 65 ans révolus a droit à une pension de
+retraite viagère dès la cessation de son activité.
 2
 
 Dans le plan de base, sous réserve de l'article 45, alinéa 1, la pension de retraite est fixée sur la base du salaire assuré, au
@@ -795,12 +865,19 @@ taux déterminé selon l'article 31a, corrigé, le cas échéant, d'après le de
 
 Dans le plan complémentaire, la pension de retraite est fixée en multipliant l'avoir vieillesse par le taux de conversion du
 tableau IV correspondant à l'âge de l'assuré (art. 28e).
-b) Pension anticipée 4, 7
 Art. 45
 1
+
+b) Pension anticipée 4, 7
+
 Si l'assuré prend sa retraite avant l'âge terme sans compter 37,5 années d'assurance, sa pension est fixée conformément à
 l'article précédent, le taux correspondant au nombre d'années d'assurance étant toutefois réduit de 5 % par année
 d'anticipation comprise entre l'âge minimum et l'âge terme.
+
+172.43
+
+L. Caisse de pensions
+
 2
 
 Si l'assuré prend sa retraite avant l'âge minimum en application de l'article 43a, le taux correspondant au nombre d'années
@@ -856,24 +933,23 @@ Toutefois, lorsqu'il n'a droit qu'à une pension anticipée (art. 45), il peut d
 de sortie selon l'article 70, à la condition que celle-ci soit transférée à l'institution de prévoyance d'un nouvel employeur
 (art. 71, al. 2, lettre a).
 
-172.43
-
-L. Caisse de pensions
-
 SECTION III
-
-LE CAPITAL DE VIEILLESSE
-
-Le capital retraite 3, 6
-a) Principe et calcul
-1
-L'assuré peut demander que le quart de son avoir vieillesse correspondant au minimum LPP Alui soit versé sous la forme
-d'une prestation en capital.
 Art. 48
 
-b) Demande 3, 6
-Art. 49
+LE CAPITAL DE VIEILLESSE
+Le capital retraite 3, 6
+a) Principe et calcul
+
 1
+
+L'assuré peut demander que le quart de son avoir vieillesse correspondant au minimum LPP Alui soit versé sous la forme
+d'une prestation en capital.
+Art. 49
+
+b) Demande 3, 6
+
+1
+
 L'assuré présente sa demande de versement du capital retraite au plus tard un an avant sa retraite. Passé ce délai, l'assuré
 ne peut plus revenir sur sa décision.
 2
@@ -888,13 +964,21 @@ Lorsque l'assuré est marié, le consentement de son conjoint est requis.
 
 En cas d'impossibilité d'obtenir le consentement, ou de refus, le Conseil d'administration statue sur la requête présentée
 par l'assuré. Sa décision est susceptible de recours.
-c) Réduction des prestations 3, 6
 Art. 50
+
+c) Réduction des prestations 3, 6
+
 1
+
 En cas de versement du capital retraite, la pension de retraite est réduite en conséquence.
+
 2
 
 La réduction de la rente équivaut au capital versé converti en rente en application du tableau V.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
 
 3
 
@@ -903,28 +987,29 @@ sont réduites dans la même proportion.
 Art. 51 3
 
 SECTION IV
+Art. 52
 
 …
 
 LA PRESTATION D'INVALIDITÉ
-
 Invalidité temporaire 4
 a) Définition
+
 1
+
 Est temporairement invalide l'assuré qui, incapable ensuite de maladie ou d'accident de remplir tout ou partie de sa
 fonction, voit son salaire réduit ou supprimé provisoirement.
-Art. 52
-
 2
 
 L'intéressé reste assuré pendant la durée de l'invalidité temporaire, sans paiement de la cotisation et de la contribution
 prévues aux articles 12 et 13; cette durée entre dans le compte des années de cotisations (art. 31).
+Art. 53
+1
+
 b) Montant de la prestation 3, 4, 7
 ba) Dans le plan de base
-1
-En dérogation à l'article 35, la pension court dès le jour où l'assuré a épuisé son droit à un salaire ; elle prend fin
-Art. 53
 
+En dérogation à l'article 35, la pension court dès le jour où l'assuré a épuisé son droit à un salaire ; elle prend fin
 –
 –
 
@@ -943,30 +1028,33 @@ d'assurance de l'assuré à l'âge terme; les années potentielles sont comptée
 
 …
 
-bc) Des deux plans 4
 Art. 53b
+
+bc) Des deux plans 4
+
 1
+
 En cas d'invalidité partielle, la pension est calculée proportionnellement au taux d'invalidité par rapport à une activité à
 temps complet.
 2
 
 Lorsque la pension court pour une durée inférieure à quinze jours consécutifs, la Caisse peut prévoir un règlement global
 de celle-ci.
-Invalidité définitive 4
-a) Définition
-1
-Est définitivement invalide l'assuré qui est durablement incapable, ensuite de maladie ou d'accident, de remplir tout ou
-partie de sa fonction ou d'une autre fonction de substitution et dont le salaire est réduit ou supprimé à titre définitif.
 Art. 54
 
-b) Montant de la prestation dans les deux plans 3, 4, 7
+Invalidité définitive 4
+a) Définition
+
+1
+
+Est définitivement invalide l'assuré qui est durablement incapable, ensuite de maladie ou d'accident, de remplir tout ou
+partie de sa fonction ou d'une autre fonction de substitution et dont le salaire est réduit ou supprimé à titre définitif.
 Art. 55
 1
+
+b) Montant de la prestation dans les deux plans 3, 4, 7
+
 La pension court dès la cessation définitive des fonctions. Sous réserve de l'article 59, elle est viagère.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
 
 2
 
@@ -985,11 +1073,14 @@ plus exercer d'activité à temps complet;
 – sur la différence entre l'ancien et le nouveau salaire assuré, lorsque l'intéressé est déplacé dans une autre
 fonction avec un salaire réduit, mais sans modification de son degré d'activité.
 
+Art. 56
+
 Procédure 4
 a) En général
+
 1
+
 L'invalidité doit être constatée par un rapport médical motivé, à la demande de l'assuré ou de l'autorité d'engagement.
-Art. 56
 
 2
 
@@ -1000,13 +1091,20 @@ La Caisse peut demander l'avis d'un médecin désigné par elle.
 L'autorité d'engagement communique à la Caisse les informations nécessaires à l'application des articles 53, alinéa 1 et 55,
 alinéa 1; elle fixe notamment la date de la réduction ou de la suppression du salaire, ainsi que celle de la cessation des
 fonctions.
+
+172.43
 4
+
+L. Caisse de pensions
 
 La Caisse statue sur le droit de l'assuré à une pension d'invalidité.
 
-b) Expertises 4
 Art. 57
+
+b) Expertises 4
+
 1
+
 En cas de désaccord sur l'existence ou le degré d'invalidité, l'autorité d'engagement, la Caisse ou l'assuré peut demander
 que le cas soit soumis à une commission d'experts composée de trois médecins.
 2
@@ -1021,9 +1119,12 @@ La commission établit à l'intention de la Caisse un rapport écrit mentionnant
 
 Le Conseil d'administration statue sur la base de ce rapport.
 
-c) Frais
 Art. 58
+
+c) Frais
+
 1
+
 Les frais des expertises prévues à l'article 57 sont, par moitié, à la charge de l'Etat (ou d'un autre employeur, art. 6 et 9) et
 de la Caisse.
 2
@@ -1054,29 +1155,27 @@ cotisations.
 Les articles 56 à 58 s'appliquent par analogie à la procédure de révision.
 
 SECTION V
+Art. 60
+1
 
 LES PRESTATIONS AU CONJOINT SURVIVANT OU AU CONCUBIN
-
 Pension de conjoint 2
 a) Droit à la pension
-1
+
 Le conjoint d'un assuré ou d'un pensionné qui décède a droit à une pension jusqu'à sa mort ou son remariage,
 a. s'il a un ou plusieurs enfants à charge donnant droit à une pension selon les articles 66 ss; ou
 b. s'il a 45 ans révolus; ou
 c. s'il est invalide et a droit à un quart de rente au moins de l'assurance-invalidité fédérale A.
-Art. 60
+
+Art. 61
 
 b) Montant de la prestation dans les deux plans 4
-Art. 61
+
 1
+
 Dans le plan de base, la prestation du conjoint d'un assuré est calculée sur la base du salaire assuré au moment du décès, à
 60% du taux de la prestation de retraite qu'aurait eue cet assuré à l'âge terme (art. 44); les années potentielles sont comptées
 au degré moyen d'assurance de l'assuré au moment du décès (art. 33, al. 3 et 4).
-
-172.43
-
-L. Caisse de pensions
-
 2
 
 Dans le plan complémentaire, la pension du conjoint d'un assuré s'élève à 60% de la rente d'invalidité qu'aurait pu toucher
@@ -1085,20 +1184,30 @@ cet assuré conformément à l'article 55, alinéa 3.
 
 La pension du conjoint d'un pensionné est égale à 60 % de la pension qu'avait ce pensionné à son décès.
 
-c) Réduction de la pension
 Art. 62
+
+c) Réduction de la pension
+
 1
+
 Lorsque le mariage a été contracté par un pensionné ou un assuré, ayant atteint l'âge minimum de la retraite, avec un
 conjoint d'au moins quinze ans plus jeune que lui, la pension est réduite de 3 % par année complète de différence d'âge
 dépassant quinze ans, mais de 50 % au maximum. Aucune réduction n'est opérée si un enfant est issu du mariage.
-d) Remariage
 Art. 63
 1
-En cas de remariage, le droit à la pension s'éteint.
 2
+
+d) Remariage
+
+En cas de remariage, le droit à la pension s'éteint.
 
 Lors d'une éventuelle dissolution du nouveau mariage, le conjoint peut demander que la pension coure à nouveau pour la
 différence entre son montant et la rente de conjoint ou toute autre prestation analogue découlant du nouveau mariage.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 Art. 64
 Allocation de conjoint
 1
@@ -1172,10 +1281,6 @@ toucher cet assuré conformément à l'article 55, alinéa 3.
 
 La pension de l'enfant d'un pensionné est égale à 20 % de la pension de ce pensionné.
 
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 Art. 69
 Définition de l'enfant
 1
@@ -1189,7 +1294,10 @@ l'enfant auquel l'assuré ou le pensionné a fourni des soins et pourvu à son �
 (art. 264 CCS) ;
 l'enfant recueilli (art. 28, al. 3, LAVS) B.
 
+172.43
 SECTION VII
+
+L. Caisse de pensions
 
 LA PRESTATION DE SORTIE. 3
 
@@ -1267,13 +1375,13 @@ Divorce 3
 1
 En cas de divorce, le juge peut décider qu'une partie de la prestation de sortie acquise par un conjoint pendant la durée du
 mariage sera transférée à l'institution de prévoyance de l'autre conjoint.
-
-172.43
 2
 
-L. Caisse de pensions
-
 L'article 82h est applicable par analogie.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
 
 3
 
@@ -1369,9 +1477,9 @@ décision.
 S'il est probable que les retenues prévues à l'article 81 excéderont 50 % de la pension de retraite, le Conseil
 d'administration refuse, en principe, la demande.
 
-Salaires, retraites, assurances du personnel de l'État
-
 172.43
+
+L. Caisse de pensions
 
 Art. 79a
 Durée de l'avance 7
@@ -1464,6 +1572,10 @@ Le montant minimum du versement anticipé est de Fr. 20'000.- .
 
 Lorsque l'assuré n'a pas dépassé l'âge de 50 ans, le versement anticipé maximal est égal à la prestation de sortie.
 
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 4
 
 Lorsque l'assuré est âgé de plus de 50 ans, le versement anticipé est égal
@@ -1474,11 +1586,6 @@ ans;
 ou, si le montant est plus élevé
 b. à la moitié de la prestation de sortie acquise au moment du versement
 anticipé.
-
-172.43
-
-L. Caisse de pensions
-
 Art. 82g
 Frais administratifs 3
 1
@@ -1553,6 +1660,11 @@ Art. 82l
 Réalisation du gage 3
 1
 Si le gage est réalisé, l'article 82h s'applique par analogie.
+
+172.43
+
+L. Caisse de pensions
+
 Art. 82m
 Consentement du créancier gagiste 3
 1
@@ -1573,11 +1685,6 @@ Preuves 3
 1
 Lorsque l'assuré fait valoir son droit au versement anticipé ou à la mise en gage, il doit fournir à la Caisse la preuve que
 les conditions de leur réalisation sont remplies.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 Art. 82o
 Informations à fournir à l'assuré 3
 1
@@ -1596,14 +1703,15 @@ La Caisse annonce dans les trente jours à l'Administration fédérale des contr
 remboursements, ou la réalisation du gage.
 
 Chapitre VI
+Art. 83
 
 Mesures d'exécution
 
-Art. 83
-
 Obligation de renseigner
 a) Assurés
+
 1
+
 Les assurés, les pensionnés et leurs ayants droit doivent fournir à la Caisse tous les renseignements nécessaires à
 l'application de la présente loi.
 2
@@ -1614,18 +1722,25 @@ de l'Etat (ou d'un autre employeur, art. 6 et 9) ou d'autres assurances auxquell
 
 Les pensionnés et leurs ayants droit peuvent être requis, en tout temps, de produire un certificat de vie.
 
-b) Etat
 Art. 84
+
+b) Etat
+
 1
+
 L'Etat (ou un autre employeur, art. 6 et 9) doit fournir à la Caisse tous les renseignements nécessaires au calcul des
 cotisations et des prestations.
-c) Information aux assurés et aux pensionnés 6
 Art. 84a
+
+c) Information aux assurés et aux pensionnés 6
+
 1
+
 La Caisse renseigne chaque année de manière adéquate sur :
 a. les droits des assurés à leurs prestations, le salaire cotisant, le taux de cotisation et la prestation de sortie;
 b. son organisation et son financement;
 c. la composition du Conseil d'administration.
+
 2
 
 Sur demande, la Caisse :
@@ -1641,6 +1756,10 @@ en Suisse.
 2
 
 Celui-ci peut demander que d'autres modalités soient prévues, à condition d'en supporter les frais et les risques.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
 
 Art. 86
 Taux d'intérêt 5
@@ -1661,11 +1780,6 @@ prestations échues de la Caisse peuvent être compensées avec toute somme due 
 Dans la même mesure, la Caisse retient, sur demande de l'Etat, les montants nécessaires au remboursement de sommes
 dues à celui-ci par des assurés, pensionnés ou leurs ayants droit ensuite de leur activité. L'article 39, alinéa 2, LPP Best
 réservé jusqu'à concurrence des prestations minimales obligatoires prévues par cette loi.
-
-172.43
-
-L. Caisse de pensions
-
 Art. 89
 Subrogation
 1
@@ -1729,6 +1843,11 @@ a. sans intérêt, lorsque des faits importants ou des preuves concluantes, igno
 naissance du droit, sont découverts;
 b. avec intérêt, lorsqu'elle n'a pas tenu compte de faits importants ou des preuves concluantes qu'elle connaissait
 ou devait connaître ou qu'elle a violé une règle essentielle de procédure.
+
+172.43
+
+L. Caisse de pensions
+
 Art. 94 3
 
 …
@@ -1764,10 +1883,8 @@ Les articles 129 à 142 du Code des obligations Asont applicables par analogie.
 
 Pour le surplus, l'article 41 LPP Bs'applique.
 
-Salaires, retraites, assurances du personnel de l'État
-
 Chapitre VII
-3
+Art. 97 3
 
 …
 
@@ -1778,8 +1895,7 @@ Art. 98 3
 Art. 99 3
 
 …
-
-Art. 100 3
+3
 
 …
 
@@ -1787,13 +1903,11 @@ Art. 101 3
 
 …
 
-Art. 97
-
-Chapitre VIII
-
-172.43
+Art. 100
 
 Recours
+
+Chapitre VIII
 
 Le fonds de prévoyance
 
@@ -1820,11 +1934,9 @@ Le Conseil d'administration statue de cas en cas et sans recours sur l'utilisati
 Il indique dans son rapport annuel de gestion comment il en a disposé.
 
 Chapitre IX
-
-Administration de la Caisse
-
 SECTION I
 
+Administration de la Caisse
 ORGANES
 
 Art. 105
@@ -1835,20 +1947,29 @@ Art. 106
 
 Assemblée des délégués
 a) Composition
+
 1
+
 L'Assemblée des délégués est composée d'un président, de trente membres et de quatorze suppléants nommés ou désignés
 pour quatre ans, et rééligibles. La durée totale du mandat ne peut excéder douze ans.
 2
 
 Le Conseil d'Etat nomme la moitié des membres et des suppléants. Les associations faîtières du personnel désignent
 l'autre moitié des membres et des suppléants; le Conseil d'Etat prend acte de cette désignation.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 3
 
 L'Assemblée des délégués s'organise elle-même; elle désigne son président et son bureau en séance plénière; si le
 président est choisi en son sein, il est remplacé sans retard.
-b) Compétences 4, 7
 Art. 107
 1
+
+b) Compétences 4, 7
+
 L'Assemblée des délégués
 a. préavise sur le rapport de gestion du Conseil d'administration et sur le rapport de l'organe de contrôle (art. 123)
 et communique ses observations au Conseil d'Etat;
@@ -1865,15 +1986,14 @@ modifications de la présente loi;
 i. est consultée sur tout projet de règlement de la compétence du Conseil d'administration conférée en vertu de la
 présente loi.
 
-172.43
-
-L. Caisse de pensions
+Art. 108
 
 Conseil d'administration 4
 a) Composition
+
 1
+
 Le Conseil d'administration se compose de six membres.
-Art. 108
 
 2
 
@@ -1895,14 +2015,19 @@ associations faîtières du personnel pourvoient à son remplacement dans un dé
 
 L'Assemblée des délégués prend acte des nominations et désignations.
 
-b) Incompatibilité
 Art. 109
+
+b) Incompatibilité
+
 1
+
 Le président et les membres du Conseil d'administration ne peuvent faire partie simultanément de l'Assemblée des
 délégués.
-c) Compétences 3, 4, 7
 Art. 110
 1
+
+c) Compétences 3, 4, 7
+
 Le Conseil d'administration dirige et administre la Caisse, notamment
 a. il veille à l'octroi des prestations de la Caisse conformément à la présente loi;
 b. il veille à l'encaissement des ressources de la Caisse;
@@ -1914,14 +2039,19 @@ e. il prépare les objets soumis à l'Assemblée des délégués, assiste à ses
 tout temps, lui demander un préavis;
 f. il est consulté sur toute modification de la présente loi;
 g. il donne son préavis lorsque la présente loi le prévoit.
+
 2
 
 Il est compétent pour statuer sur les questions qui ne sont pas de la compétence du Conseil d'Etat ou de l'Assemblée des
 délégués.
-d) Fonctionnement 4
 Art. 111
+
+d) Fonctionnement 4
+
 1
+
 Le Conseil d'administration s'organise librement; il choisit dans son sein un vice-président.
+
 2
 
 Le Conseil d'administration ne peut valablement délibérer que si quatre membres au moins sont présents.
@@ -1930,16 +2060,20 @@ Le Conseil d'administration ne peut valablement délibérer que si quatre membre
 
 Il prend ses décisions à la majorité des membres présents; en cas d'égalité des voix, le président les départage.
 
+172.43
+
+L. Caisse de pensions
+
 Art. 112
 Signature
 1
 La Caisse est valablement engagée envers les tiers par la signature collective du président et d'un autre membre du
 Conseil d'administration; en cas d'empêchement, le président est remplacé par le vice-président.
 Art. 113
-Département des finances
+Département 12
 1
-Le chef du Département des finances assiste, avec voix consultative, aux séances du Conseil d'administration. Il peut s'y
-faire représenter.
+Le chef du département chargé par le Conseil d'Etat du suivi de la CaisseA assiste, avec voix consultative, aux séances du
+Conseil d'administration. Il peut s'y faire représenter.
 2
 
 Il reçoit les procès-verbaux des séances de l'Assemblée des délégués et du Conseil d'administration.
@@ -1973,11 +2107,6 @@ d'administration.
 
 Sauf décision contraire, le directeur de la Caisse des retraites populaires ou son remplaçant assiste, avec voix consultative,
 aux séances de l'Assemblée des délégués et du Conseil d'administration.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 Art. 116
 Rétribution
 1
@@ -1988,14 +2117,14 @@ de la gérante.
 Ces rétributions sont à la charge de la Caisse.
 
 SECTION II
+Art. 117
+1
 
 GESTION FINANCIÈRE
-
 Financement 3, 4, 5, 6, 11
 a) Degré de couverture
-1
+
 Le degré de couverture est défini conformément à la LPP Aet à ses dispositions d'application (art. 44 OPP2 B).
-Art. 117
 
 2
 
@@ -2005,10 +2134,13 @@ précédent.
 
 Le degré de couverture minimum de la Caisse est fixé conformément à l'article 144k.
 
-b) Taux technique
 Art. 118
 1
+
+b) Taux technique
+
 Le taux technique est fixé à 4 % l'an.
+
 Art. 119 4, 5, 6 …
 Art. 119a 4, 6 …
 Art. 120 5, 6
@@ -2019,23 +2151,34 @@ Art. 121
 
 Gestion de la fortune
 a) Placement des fonds
+
 1
+
 Les actifs sont placés conformément aux prescriptions prises en application de la loi fédérale sur la prévoyance
 professionnelle vieillesse, survivants et invalidité A.
-b) Estimation des actifs 4, 6
 Art. 122
+
+b) Estimation des actifs 4, 6
+
 1
+
 Conformément à la LPP A, le Conseil d'administration fixe la présentation des comptes et du bilan, ainsi que les objectifs
 de placement et les modalités de constitution et d'utilisation de la réserve pour fluctuation de valeurs.
 2
 
 Le Conseil d'administration informe le Conseil d'Etat des dispositions prises en vertu du premier alinéa.
 
+Salaires, retraites, assurances du personnel de l'État
+
+Art. 123
+1
+
+172.43
+
 Contrôle financier 4
 a) Contrôle annuel
-1
+
 Le Conseil d'administration adresse annuellement au Conseil d'Etat un rapport de gestion, établi aux frais de la Caisse.
-Art. 123
 
 2
 
@@ -2046,33 +2189,40 @@ la Caisse.
 
 Sur la base du rapport de gestion, du rapport de l'organe de contrôle et des observations de l'Assemblée des délégués, le
 Conseil d'Etat donne décharge de sa gestion au Conseil d'administration.
-b) Contrôles particuliers
 Art. 124
+
+b) Contrôles particuliers
+
 1
+
 Le Conseil d'Etat ou le Conseil d'administration peut, en tout temps, vérifier ou faire vérifier, par un expert de son choix,
 la comptabilité de la Caisse.
-c) Information
 Art. 125
 1
+
+c) Information
+
 Les assurés, les pensionnés et leurs ayants droit reçoivent annuellement un extrait du rapport de gestion.
+
 Art. 126
 
 Contrôle technique
 a) Bilan technique
+
 1
+
 La Caisse établit, au moins tous les quatre ans, un bilan technique, calculé au taux prévu à l'article 118, ainsi qu'un compte
 d'exploitation prévisionnel à dix ans.
 2
 
 Elle consulte l'expert mentionné à l'article 127 en vue de leur établissement.
 
-172.43
-
-L. Caisse de pensions
+Art. 127
 
 b) Expertise
-Art. 127
+
 1
+
 Le Conseil d'Etat désigne un expert agréé en matière de prévoyance professionnelle (art. 53 LPP) Aafin de déterminer au
 moins tous les quatre ans
 a. si la Caisse offre, en tout temps, la garantie qu'elle peut remplir ses engagements;
@@ -2082,10 +2232,13 @@ conformes aux prescriptions obligatoires du droit fédéral.
 
 L'expert est rétribué par l'Etat.
 
-c) Mesures d'adaptation 5
 Art. 128
 1
+
+c) Mesures d'adaptation 5
+
 Le Conseil d'Etat informe le Grand Conseil des conclusions de l'expert.
+
 2
 
 Il lui propose les mesures d'adaptation adéquates si le degré de couverture au bilan de la Caisse est inférieur, durablement
@@ -2121,6 +2274,11 @@ Secret 4
 1
 Les personnes participant à l'application de la présente loi sont tenues de garder le secret sur la situation personnelle et
 financière des assurés, des pensionnés et des ayants droit.
+
+172.43
+
+L. Caisse de pensions
+
 2
 
 …
@@ -2136,14 +2294,14 @@ Dispositions pénales
 Les infractions commises dans l'application de la présente loi sont réprimées conformément aux articles 75 ss LPP A.
 
 Chapitre X
-
-Dispositions transitoires et finales
-
 Art. 132
 
+Dispositions transitoires et finales
 Dispositions transitoires
 a) Pensions en cours
+
 1
+
 Lorsque la retraite, l'invalidité définitive ou la mort est survenue avant l'entrée en vigueur de la présente loi, les pensions
 et les suppléments temporaires servis par la Caisse, ainsi que les pensions qui en découleront, sont dus sans modification
 conformément à la législation abrogée.
@@ -2155,32 +2313,39 @@ d'un pensionné), 59 (révision) sont toutefois applicables.
 
 Les prestations versées en cas d'invalidité temporaire sont dues conformément à la présente loi dès son entrée en vigueur.
 
-b) Rachats en cours
 Art. 133
 1
+
+b) Rachats en cours
+
 Les rachats dont le paiement est en cours demeurent soumis à la législation abrogée par l'article 147.
-c) Assurés
+
 Art. 134
+
+c) Assurés
+
 1
+
 Les personnes affiliées à la Caisse selon la législation abrogée et qui ne pourraient plus l'être selon la présente loi peuvent
 rester assurées à la Caisse.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
+Art. 135
 
 d) Traitement cotisant
-Art. 135
+
 1
+
 L'assuré demeure au bénéfice de son ancien traitement cotisant, aussi longtemps que celui-ci est supérieur au traitement
 cotisant calculé selon la présente loi; la comparaison s'effectue sur la base d'un degré d'activité constant.
 Art. 136 3
 
 …
 
-f) Assurées de moins de 49 ans
 Art. 137
+
+f) Assurées de moins de 49 ans
+
 1
+
 Les assurées âgées de 49 ans révolus au maximum lors de l'entrée en vigueur de la présente loi, qui étaient au bénéfice des
 articles 22, alinéa 1, lettre a, et 25 de la loi du 12 décembre 1951 sur la Caisse de pensions de l'Etat de Vaud Aont droit au
 remboursement, avec intérêt, de l'éventuel rachat effectué pour abaisser leur âge de retraite au-dessous de celui fixé à
@@ -2189,9 +2354,12 @@ l'article 43 en comptant 35 années d'assurance.
 
 Seul est remboursé le rachat effectivement versé par l'assurée, à l'exclusion des montants provenant de la prévoyance
 constituée auprès d'un précédent employeur.
-g) Assurées de plus de 49 ans
 Art. 138
+
+g) Assurées de plus de 49 ans
+
 1
+
 En dérogation à l'article 43, les assurées âgées de plus de 49 ans révolus lors de l'entrée en vigueur de la présente loi, qui
 étaient au bénéfice des articles 22, alinéa 1, lettre a, et 25 de la loi du 12 décembre 1951 sur la Caisse de pensions de l'Etat
 de Vaud Apeuvent prendre leur retraite dès 55 ans révolus, pour autant qu'elles comptent trente-cinq années d'assurance.
@@ -2199,9 +2367,12 @@ de Vaud Apeuvent prendre leur retraite dès 55 ans révolus, pour autant qu'elle
 
 Le conjoint survivant d'une assurée qui a pris sa retraite selon l'alinéa 1 avant l'âge fixé à l'article 43 n'a droit à aucune
 prestation de la Caisse (art. 60 ss).
-h) Dépôt d'épargne
 Art. 139
+
+h) Dépôt d'épargne
+
 1
+
 Les assurés qui ont fait bloquer leur compte d'épargne au 31 décembre 1974 ou leurs ayants droit obtiennent, à ce titre,
 a. en cas de retraite, de mort ou d'invalidité définitive de l'assuré, la restitution du dépôt d'épargne, augmenté, dès
 le 1er janvier 1975, d'intérêts composés calculés à 3,5 %, en dérogation à l'article 86; les années d'épargne ne
@@ -2209,17 +2380,25 @@ comptent pas comme années d'assurance selon l'article 31; elles ne peuvent fair
 articles 16 ss;
 b. en cas de cessation de fonctions selon l'article 70, alinéa 1, une prestation de départ calculée conformément à
 cette disposition; les articles 71 à 73 s'appliquent par analogie.
+
 2
 
 La Caisse doit inscrire à son bilan une réserve correspondant aux montants des dépôts d'épargne à la date du bilan.
 
+Salaires, retraites, assurances du personnel de l'État
+
 3
+
+172.43
 
 Les déposants d'épargne sont assimilés à des assurés pour l'application des articles 102 à 104.
 
-i) Age maximum de retraite 3, 7
 Art. 140
+
+i) Age maximum de retraite 3, 7
+
 1
+
 Peuvent poursuivre leur activité et rester affiliés à la Caisse au-delà de 65 ans et 11 mois, mais au maximum jusqu'à 70
 ans, pour autant qu'ils ne comptent pas 37,5 années d'assurance,
 – les professeurs ordinaires et extraordinaires à l'Université qui étaient affiliés à la Caisse avant le 5 juillet 1978
@@ -2232,15 +2411,22 @@ présente loi.
 
 Après 65 ans, ces assurés doivent prendre leur retraite au plus tard 11 mois après qu'ils comptent 37,5 années d'assurance,
 quel que soit leur degré d'activité.
-j) Degré d'activité
 Art. 141
+
+j) Degré d'activité
+
 1
+
 Pour les assurés qui étaient en fonction avant le 1er août 1977, le degré d'activité de juillet 1977 est seul déterminant pour
 la période antérieure à cette date.
-k) Organes
 Art. 142
+
+k) Organes
+
 1
+
 Les organes de la Caisse seront renouvelés conformément à la nouvelle législation pour l'entrée en vigueur de la loi.
+
 2
 
 La durée des mandats exercés sous l'empire de la loi du 12 décembre 1951 sur la Caisse de pensions de l'Etat de Vaud
@@ -2252,51 +2438,63 @@ Art. 143 3
 
 …
 
-m) Procureur général
 Art. 144
+
+m) Procureur général
+
 1
+
 S'agissant du procureur général en fonction lors de l'entrée en vigueur de la présente loi, l'Etat prend à sa charge la totalité
 de la cotisation mentionnée à l'article 12.
-
-172.43
-
-L. Caisse de pensions
-
 Art. 144a 1, 3 …
 Art. 144b
 Capital vieillesse 3
 1
 L'assuré ayant demandé, jusqu'au 31 décembre 1994, le versement d'un capital vieillesse au sens des articles 48 à 51 dans
 leur teneur au 18 juin 1984 a droit au versement anticipé; l'article 82, lettre e, n'est pas applicable.
-Dispositions transitoires de la loi du 12 novembre 2001 4
-a) Pensions en cours
-1
-La loi du 12 novembre 2001 ne s'applique pas aux pensions en cours, ni à celles qui en découleront, à l'exception de
-l'article 34.
 Art. 144c
 
-b) Garantie des prestations 4
-Art. 144h
+Dispositions transitoires de la loi du 12 novembre 2001 4
+a) Pensions en cours
+
 1
+
+La loi du 12 novembre 2001 ne s'applique pas aux pensions en cours, ni à celles qui en découleront, à l'exception de
+l'article 34.
+Art. 144h
+
+b) Garantie des prestations 4
+
+1
+
 Le montant des prestations calculées (rentes, invalidité, décès et prestation de sortie) le jour précédant l'entrée en vigueur
 de la loi du 12 novembre 2001 est garanti à tous les assurés. La Caisse informe chaque assuré de ces montants.
 Art. 144i 4, 6 …
-d) Composition du Conseil d'administration 4
 Art. 144j
+
+d) Composition du Conseil d'administration 4
+
 1
+
 A l'entrée en vigueur de la loi du 12 novembre 2001, le Conseil d'Etat et les associations faîtières du personnel nomment
 et désignent chacun un membre supplémentaire au Conseil d'administration.
 2
 
 Le mandat de ces deux membres expire à la même date que celui des membres en place.
 
+Art. 144k
+1
+
 Dispositions transitoires de la loi du 24 novembre 2003 4, 5, 11
 a) Evolution du degré de couverture minimum
-1
+
 Jusqu'à l'entrée en vigueur des dispositions cantonales prises en application de la modification du 17 décembre 2010 de la
 loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité A, le degré de couverture minimum de la
 Caisse est fixé à 60%.
-Art. 144k
+
+172.43
+
+L. Caisse de pensions
 
 2
 
@@ -2318,9 +2516,12 @@ Art. 144k
 
 …
 
-b) Plan complémentaire 5
 Art. 144l
+
+b) Plan complémentaire 5
+
 1
+
 Les dispositions relatives au plan complémentaire, introduites par la loi du 12 novembre 2001, n'entrent pas en vigueur
 aussi longtemps que le degré de couverture de la Caisse n'atteint pas durablement 75%.
 2
@@ -2358,11 +2559,6 @@ application de l'alinéa 2 du présent article.
 Lorsque l'assuré est en train de s'acquitter d'un rachat par mensualités le jour précédant l'entrée en vigueur de la loi du 4
 octobre 2005, la prestation de sortie acquise est calculée comme si l'assuré s'était entièrement acquitté de son rachat. Les
 mensualités en cours restent dues sans changement.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 Art. 144n
 Ages d'entrée suite à l'augmentation de la durée d'assurance 7
 1
@@ -2398,6 +2594,11 @@ Rachat complémentaire 7
 1
 En dérogation à l'article 17, les assurés âgés de plus de 54 ans lors de l'entrée en vigueur de la loi du 4 octobre 2005, dans
 un délai de 12 mois, ont la possibilité d'effectuer un rachat dans les limites de l'article 16.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 Art. 144r
 Participation des pensionnés aux mesures structurelles 7, 11
 1
@@ -2422,24 +2623,21 @@ Réduction des prestations assurées 7
 Un règlement du Conseil d'administration fixe le calcul de la réduction des prestations assurées au sens de l'article 82h
 lorsqu'un versement anticipé est demandé par un assuré dont l'âge à la nouvelle date d'entrée découlant de l'article 144m est
 inférieur aux âges mentionnés à l'article 7a.
-Dispositions finales 3, 6
-a) Prévoyance professionnelle fédérale
-1
-La Caisse tient les comptes des avoirs de vieillesse de ses assurés et remplit toutes autres obligations conformément aux
-articles 48 ss LPP A.
 Art. 145
 
+Dispositions finales 3, 6
+a) Prévoyance professionnelle fédérale
+
+1
+
+La Caisse tient les comptes des avoirs de vieillesse de ses assurés et remplit toutes autres obligations conformément aux
+articles 48 ss LPP A.
 2
 
 Au cas où les prestations servies selon la présente loi seraient inférieures à celles prévues par la loi fédérale sur la
 prévoyance professionnelle vieillesse, survivants et invalidité ainsi que par la loi fédérale sur le libre passage dans la
 prévoyance professionnelle, survivants et invalidité B, la Caisse verserait à ses assurés, pensionnés et à leurs ayants droit les
 montants correspondant au moins aux prestations minimales obligatoires selon ces deux lois fédérales.
-
-172.43
-
-L. Caisse de pensions
-
 3
 
 …
@@ -2448,9 +2646,12 @@ Art. 146 3
 
 …
 
-c) Abrogation
 Art. 147
+
+c) Abrogation
+
 1
+
 Sont abrogés
 – la loi du 12 décembre 1951 sur la Caisse de pensions modifiée par les novelles des 7 septembre 1954, 11 mai
 1955, 16 novembre 1959, 28 novembre 1960, 26 février 1963, 19 mai 1965, 21 février 1968, 8 décembre 1970,
@@ -2458,13 +2659,20 @@ Sont abrogés
 1979, 12 décembre 1979, 24 février 1981 et 5 décembre 1983,
 – le décret du 26 février 1963 sur les allocations de renchérissement aux magistrats et fonctionnaires dont la
 pension a pris cours dès le 1er janvier 1948.
-d) Entrée en vigueur
+
 Art. 148
 1
+
+d) Entrée en vigueur
+
 La présente loi entrera en vigueur le 1er janvier 1985.
-e) Exécution
+
 Art. 149
+
+e) Exécution
+
 1
+
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 148 ci-dessus.
 
@@ -2485,7 +2693,11 @@ Art. 3
 (L'article 3, alinéa 1 des dispositions transitoires de la loi du 4 otobre 2005 est abrogé par l'article 8, alinéa 2 du décret
 du 25 novembre 2008 relatif à la nouvelle classification des fonctions et à la nouvelle politique salariale de l'Etat de Vaud
 - RSV 172.320).
+
+172.43
 Entrée en vigueur : 01.01.1985.
+
+L. Caisse de pensions
 
 1
 
@@ -2542,12 +2754,12 @@ ci-dessus sont calculés prorata temporis
 
 5
 
+en vigueur
+Etat au 01.06.2013
+
 Tableau des modifications ( LCP )
 
 172.43
-
-en vigueur
-Etat au 01.06.2012
 
 Loi sur la Caisse de pensions de l'Etat de Vaud (LCP)
 du 18.06.1984
@@ -2595,26 +2807,42 @@ EMPL :
 
 Art.
 22
-23
-144a
+
+Alinéa(s)
+1
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+23
+
+1
+
 Modification
+
+historique
+
 Introduction
 
-Alinéa(s)
-1
-1
+historique
 
-(RA/FAO 1989 56)
+144a
 
 172.43-02
 
 modif. en
 
+(RA/FAO 1989 56)
+
+ev le 01.07.1989
+
+(RA/FAO 1989 56)
+
+bloc le 28.02.1989
 EMPL :
 20.02.1989 pm 1436
 
@@ -2626,54 +2854,75 @@ EMPL :
 
 Art.
 5
-8
-26
-27
-27
-60
-70
+
+Alinéa(s)
+2
 
 En vigueur le
 
 Etat
 Introduction
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
 
 historique
-historique
-historique
 
-ev le 01.07.1989
+8
 
-(RA/FAO 1989 56)
-
-bloc le 28.02.1989
-
-Alinéa(s)
-2
 1b
+
+Modification
+
+historique
+
+26
+
 1a
+
+Modification
+
+historique
+
+27
+
 1a
+
+Modification
+
+historique
+
+27
+
 1b
+
+Abrogation
+
+historique
+
+60
+
 1c
+
+Modification
+
+historique
+
+70
+
 1d
 
+Abrogation
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+172.43-03
+
+modif. en
 
 (RA/FAO 1995 675)
 
 ev le 27.02.1996
+
+EMPL :
+04.12.1995 pm 3122
 
 1er débat :
 04.12.1995 pm 3161, 3180
@@ -2684,61 +2933,19 @@ ev le 27.02.1996
 3ème débat :
 18.12.1995 pm 3611, 3615
 
+Art.
+C5, S7
+
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
 
-172.43-03
+historique
 
-modif. en
+Modification
 
-EMPL :
-04.12.1995 pm 3122
-Art.
-C5, S7
-C5, S10
-3
-8
-16
-18
-18
-20
-21
-29
-29
-31
-31
-36
-39
-42
-43
-44
-46
-47
-48
-49
+historique
 
 (RA/FAO 1995 675)
 
@@ -2746,161 +2953,475 @@ bloc le 18.12.1995
 
 Alinéa(s)
 
+C5, S10
+3
+
 1 tt 8
+
+Modification
+
+historique
+
+8
+
 1a
+
+Modification
+
+historique
+
+16
+
 1-3
+
+Modification
+
+historique
+
+18
+
 1
+
+Modification
+
+historique
+
+18
+
 2
+
+Abrogation
+
+historique
+
+20
+
+Modification
+
+historique
+
+21
+
+Abrogation
+
+historique
+
+29
 
 1 a,e
-1 h, 2
-2
-2bis
-3
-1 b, 3
-1
-3
-3
-2
+
+Modification
 
 historique
+
+29
+
+1 h, 2
+
+Introduction
+
 historique
+
+31
+
+2
+
+Modification
+
 historique
+
+31
+
+2bis
+
+Introduction
+
 historique
+
+36
+
+3
+
+Introduction
+
 historique
+
+39
+
+1 b, 3
+
+Modification
+
 historique
+
+42
+
+1
+
+Modification
+
 historique
+
+43
+
+3
+
+Modification
+
 historique
+
+Modification
+
 historique
+
+44
+
+46
+
+3
+
+Modification
+
 historique
+
+47
+
+2
+
+Modification
+
 historique
+
+48
+
+Abrogation
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+49
+
+Abrogation
+
 historique
 
 50
+
+Abrogation
+
+historique
+
 51
+
+Abrogation
+
+historique
+
 53
+
+2
+
+Modification
+
+historique
+
 55
-70
-70
-71
-72
-73
-73a
-80
-81
-82a
-82b
-82c
-82d
-82e
-82f
-82g
-82h
-82i
-82j
-82k
-82l
-82m
-82n
-82o
-82p
-87
-91
-92
-92a
-92
-93
-94
-95
-97
-98
-99
-100
-101
-110
-117
-136
-140
-143
-144b
-144a
-145
-146
-
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Introduction
-Abrogation
-Introduction
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Introduction
-Abrogation
-Modification
-Abrogation
 
 2
-2
+
+Modification
+
+historique
+
+70
+
 1-3
+
+Modification
+
+historique
+
+70
+
 4
+
+Introduction
+
+historique
+
+71
+
 1,2 b
 
+Modification
+
+historique
+
+72
+
+Modification
+
+historique
+
+73
+
+Modification
+
+historique
+
+73a
+
+Introduction
+
+historique
+
+80
+
 1
+
+Modification
+
+historique
+
+81
+
 2
 
+Modification
+
+historique
+
+82a
+
+Introduction
+
+historique
+
+82b
+
+Introduction
+
+historique
+
+82c
+
+Introduction
+
+historique
+
+82d
+
+Introduction
+
+historique
+
+82e
+
+Introduction
+
+historique
+
+82f
+
+Introduction
+
+historique
+
+82g
+
+Introduction
+
+historique
+
+82h
+
+Introduction
+
+historique
+
+82i
+
+Introduction
+
+historique
+
+82j
+
+Introduction
+
+historique
+
+82k
+
+Introduction
+
+historique
+
+82l
+
+Introduction
+
+historique
+
+82m
+
+Introduction
+
+historique
+
+82n
+
+Introduction
+
+historique
+
+82o
+
+Introduction
+
+historique
+
+82p
+
+Introduction
+
+historique
+
+87
+
+Modification
+
+historique
+
+91
+
 3
+
+Abrogation
+
+historique
+
+92
+
 2
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+92a
+92
+
 3
+
+Abrogation
+
+historique
+
+93
+
 2
+
+Introduction
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+97
+
+Abrogation
+
+historique
+
+98
+
+Abrogation
+
+historique
+
+99
+
+Abrogation
+
+historique
+
+100
+
+Abrogation
+
+historique
+
+101
+
+Abrogation
+
+historique
+
+Abrogation
+
+historique
+
+117
+
+Modification
+
+historique
+
+136
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+143
+
+Abrogation
+
+historique
+
+144b
+
+Introduction
+
+historique
+
+144a
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+94
+95
+
+110
+
+140
+
+145
+
 3
 
 1d
@@ -2909,56 +3430,7 @@ Abrogation
 
 2
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+146
 
 172.43-04
 
@@ -2984,427 +3456,787 @@ pm 4238,4245
 
 Art.
 2a
-3
-3
-4
-5
-6
-7
-7a
-8
-9
 
 En vigueur le
 
 Etat
 Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
 
 Alinéa(s)
-7-9
-11
-1a
-
-1 a, b
-1b
 
 (RA/FAO 2002 656)
 
 historique
+
+3
+
+7-9
+
+Modification
+
 historique
+
+3
+
+11
+
+Introduction
+
 historique
+
+4
+
+1a
+
+Modification
+
 historique
+
+5
+
+Modification
+
 historique
+
+6
+
+Modification
+
 historique
+
+7
+
+Modification
+
 historique
+
+7a
+
+Introduction
+
 historique
+
+8
+
+1 a, b
+
+Modification
+
 historique
+
+9
+
+1b
+
+Modification
+
 historique
 
 12
+
+Modification
+
+historique
+
 13
+
+Modification
+
+historique
+historique
+
 15
-16
-16a
-16
-18
-21
-21a
-21b
-21c
-22
-23
-23a
-24
-25
-26
-27
-28
-28a
-28b
-28c
-28d
-28e
-29
-29
-30
-33
-33a
-34
-35
-36
-39
-41
-41a
-42
-43
-43a
-44
-44
-45
-46
-52
-53
-53
-53a
-53b
-54
-55
-56
-57
-59
-61
-61
-65a
-68
-68
-70
-70
-74
-75
-76
-77
-78
-79
-80
-81
-82h
-107
 
 1
+
+Modification
+
+16
+
 1, 2
-Inconnue
-4,5
-1
+
+Modification
+
+16a
 
 Inconnue
+
+Introduction
+
+historique
+RA 2002 656
+
+historique
+
+16
+
+4,5
+
+Introduction
+
+historique
+
+18
+
+1
+
+Modification
+
+historique
+
+21
+
+Modification
+
+historique
+
+21a
+
+Introduction
+
+historique
+
+21b
+
 Inconnue
+
+Introduction
+
+RA 2002 656
+
+historique
+
+21c
+
+Inconnue
+
+Introduction
+
+RA 2002 656
+
+historique
+
+22
+
+Modification
+
+historique
+
+23
+
+Modification
+
+historique
+
+23a
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+24
+
 1,2
 
 2, 3
+
+25
+26
+
 1 a,c, 2
+
+Modification
+
+historique
+
+27
+
 1 a, 2
-1
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-1 a-d
-2
+
+Modification
+
+historique
+
+28
 
 1
+
+Modification
+
+historique
+
+28a
+
+Inconnue
+
+Introduction
+
+RA 2002 656
+
+historique
+
+28b
+
+Inconnue
+
+Introduction
+
+RA 2002 656
+
+historique
+
+28c
+
+Inconnue
+
+Introduction
+
+RA 2002 656
+
+historique
+
+28d
+
+Inconnue
+
+Introduction
+
+RA 2002 656
+
+historique
+
+28e
+
+Inconnue
+
+Introduction
+
+RA 2002 656
+
+historique
+
+29
+
+1 a-d
+
+Modification
+
+historique
+
+29
+
+2
+
+Abrogation
+
+historique
+
+30
+
+Modification
+
+historique
+
+33
+
+Modification
+
+historique
+
+33a
+
+Introduction
+
+historique
+
+34
+
+Modification
+
+historique
+
+35
+
 1
+
+Modification
+
+historique
+
+36
+
+1
+
+Modification
+
+historique
+
+39
+
+Abrogation
+
+historique
+
+41
+
+Modification
+
+historique
+
+41a
+
+Introduction
+
+historique
+
+42
 
 2,3
-1
-2
-3
+
+Modification
+
+historique
+
+43
 
 1
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+43a
+44
+
+2
+
+Modification
+
+historique
+
+44
+
+3
+
+Introduction
+
+historique
+
+45
+
+Modification
+
+historique
+
+46
+
+Modification
+
+historique
+
+52
+
+1
+
+Modification
+
+historique
+
+53
+
 1, 2
+
+Modification
+
+historique
+
+53
+
 3, 4
+
+Abrogation
+
+53a
+
 Inconnue
 
+Introduction
+
+historique
+RA 2002 656
+
+historique
+
+53b
+
+Introduction
+
+historique
+
+54
+
+Modification
+
+historique
+
+55
+
 2-4
+
+Modification
+
+historique
+
+56
+
 1, 3
+
+Modification
+
+historique
+
+57
+
 1, 2
+
+Modification
+
+historique
+
+59
+
 1
+
+Modification
+
+historique
+
+61
+
 1,2
+
+Modification
+
+historique
+
+61
+
 3
+
+Introduction
+
+historique
+
+65a
+
+Introduction
+
+historique
+
+68
+
 1,2
+
+Modification
+
+historique
+
+68
+
 3
+
+Introduction
+
+historique
+
+70
+
 1, 2, 4, 5
+
+Modification
+
+historique
+
+70
+
 1c
+
+Abrogation
+
+historique
+
+74
+
 1a
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+75
+76
+
 1
+
+77
+78
+
 2
+
+Modification
+
+historique
+
+79
+
 1, 2
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+80
+81
+
 2
+
+Modification
+
+historique
+
+82h
+
 3
+
+Modification
+
+historique
+
+107
+
 1i
 
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
 Introduction
 
-RA 2002 656
+historique
 
-RA 2002 656
-RA 2002 656
+Modification
 
-RA 2002 656
-RA 2002 656
-RA 2002 656
-RA 2002 656
-RA 2002 656
-
-RA 2002 656
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 historique
 
 108
 110
-110
-111
-112a
-117
-117
-119
-119a
-119
-122
-123
-129
-129
-144c
-144d
-144e
-144f
-144g
-144h
-144i
-144j
-144k
 
 1d
+
+Modification
+
+historique
+
+110
+
 1g
+
+Introduction
+
+historique
+
+111
+
 2
+
+Modification
+
+112a
+
 Inconnue
+
+Introduction
+
+historique
+RA 2002 656
+
+historique
+
+117
+
 1
+
+Modification
+
+historique
+
+117
+
 3-5
+
+Introduction
+
+historique
+
+119
+
 1
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+119a
+119
+
 2,3
+
+122
+123
+
 2
+
+Modification
+
+historique
+
+129
+
 1
+
+Modification
+
+historique
+
+129
+
 2
-Inconnue
-Inconnue
-Inconnue
-Inconnue
 
-Modification
-
-historique
-
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
 Abrogation
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
+
+historique
+
+144c
+
 Introduction
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+144d
+
+Inconnue
+
+Introduction
 
 RA 2002 656
 
+historique
+
+144e
+
+Inconnue
+
+Introduction
+
 RA 2002 656
+
+historique
+
+144f
+
+Inconnue
+
+Introduction
+
 RA 2002 656
+
+historique
+
+144g
+
+Inconnue
+
+Introduction
+
 RA 2002 656
-RA 2002 656
+
+historique
+
+144h
+
+Introduction
+
+historique
+
+144i
+
+Introduction
+
+historique
+
+144j
+
+Introduction
+
+historique
+
+144k
+
+Introduction
+
+historique
+
+172.43-05
+
+modif. en
 
 (RA/FAO 2003 750)
 
 ev le 01.01.2004
+3ème débat :
+24.11.2003 pm 5024
+
+(RA/FAO 2003 750)
+
+bloc le 24.11.2003
+EMPL :
+11.11.2003 pm 4647
 
 1er débat :
 11.11.2003 pm 4695
@@ -3412,57 +4244,84 @@ ev le 01.01.2004
 2ème débat :
 24.11.2003 pm 5017
 
-3ème débat :
-24.11.2003 pm 5024
+Art.
+34
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
 
-172.43-05
+historique
 
-modif. en
+Modification
 
-EMPL :
-11.11.2003 pm 4647
-Art.
-34
-86
-95
-117
-119
-119
-120
-128
-144k
-144l
+historique
 
-(RA/FAO 2003 750)
+Modification
 
-bloc le 24.11.2003
+historique
+
+Modification
+
+historique
 
 Alinéa(s)
 1
-2
-1
+
+86
+95
+
 2
 
-(RA/FAO 2004 808)
+117
+119
+
+1
+
+Modification
+
+historique
+
+119
+
+2
+
+Abrogation
+
+historique
+
+120
+
+Modification
+
+historique
+
+128
+
+Modification
+
+historique
+
+144k
+
+Introduction
+
+historique
+
+144l
+
+Introduction
+
+historique
 
 172.43-06
 
 modif. en
 
+(RA/FAO 2004 808)
+
+bloc le 09.11.2004
 EMPL :
 02.11.2004 pm 4657
 
@@ -3473,102 +4332,159 @@ EMPL :
 09.11.2004 am 4738, 4741
 
 Art.
-4
-6
-16
-16b
-34
-35
-45a
-48
-49
-50
-73
-84a
-96
-117
-119
-119a
-120
-122
-128a
 
 En vigueur le
 
 Etat
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+Alinéa(s)
 
 ev le 01.01.2005
 
 (RA/FAO 2004 808)
 
-bloc le 09.11.2004
-
-Alinéa(s)
-1bis
-2-4
-1
-2,4
 4
 
-1,2
+1bis
+
+Introduction
 
 historique
+
+6
+
+2-4
+
+Introduction
+
 historique
+
+16
+
+1
+
+Modification
+
 historique
+
+Introduction
+
 historique
+
+16b
+34
+
+2,4
+
+Modification
+
 historique
+
+35
+
+4
+
+Introduction
+
 historique
+
+45a
+
+Introduction
+
 historique
+
+48
+
+Modification
+
 historique
+
+49
+
+Modification
+
 historique
+
+50
+
+Modification
+
 historique
+
+73
+
+Modification
+
 historique
+
+84a
+
+Introduction
+
 historique
+
+96
+
+Modification
+
 historique
+
+Modification
+
 historique
+
+119
+
+Abrogation
+
 historique
+
+119a
+
+Abrogation
+
 historique
+
+120
+
+Abrogation
+
 historique
+
+122
+
+Modification
+
 historique
+
+128a
+
+Introduction
+
 historique
 
 128b
-144i
-145
 
 Introduction
+
+historique
+
+144i
+
 Abrogation
+
+historique
+
 Abrogation
+
+historique
+
+117
+
+145
+
+1,2
 
 3
 
@@ -3576,6 +4492,13 @@ Abrogation
 
 modif. en
 
+(RA/FAO 25.10.2005)
+
+ev le 01.01.2006
+
+(RA/FAO 20.12.2005)
+
+bloc le 04.10.2005
 EMPL :
 27.09.2005 am3893
 
@@ -3583,194 +4506,328 @@ EMPL :
 27.09.2005 am 3993,,
 pm 4044
 
-(RA/FAO 25.10.2005)
-
-historique
-historique
-historique
-
-ev le 01.01.2006
-
-(RA/FAO 20.12.2005)
-
-bloc le 04.10.2005
+2ème débat :
+04.10.2005 am 4117
 
 Art.
 Annexe
-Annexe
-3
-7a
-10
-11
-18
-22
-23
-23
-31a
-33
-34
-42
-43
-43
-43a
-44
-45
-53
-55
-70
-74
-75
-76
-76a
-79
-79a
-80
-80
-81
-82
-82h
-103
-107
-110
-140
-144m
-144n
-144o
-144p
-144q
-144r
-144s
-144t
 
 Alinéa(s)
 En vigueur le
 I-60,I-58,I-57
+
+Etat
+Modification
+
+historique
+
+Annexe
+
 II-57,II-60,IV
-1
-1,2
-1 ch.1
-1
-1,2
+
+Abrogation
+
+historique
+
 3
+
+1
+
+Modification
+
+historique
+
+7a
+
+1,2
+
+Modification
+
+historique
+
+10
+
+1 ch.1
+
+Abrogation
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+11
+18
+
+1
+
+22
+23
+
+1,2
+
+Modification
+
+historique
+
+23
+
+3
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
+31a
+33
+
 3,4
+
+Modification
+
+historique
+
+34
+
 1
-2
-4
-2
-1
-2
-2
-2
-1
-1
-2
-1
-2
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+42
+43
 
 2
+
+Modification
+
+historique
+
+43
+
+4
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+43a
+44
+
+2
+
+Modification
+
+historique
+
+45
+
+1
+
+Modification
+
+historique
+
+53
+
+2
+
+Modification
+
+historique
+
+55
+
+2
+
+Modification
+
+historique
+
+70
+
+2
+
+Modification
+
+historique
+
+74
+
+1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+75
+76
+
+1
+
+76a
+79
+
+2
+
+79a
+80
+
+1
+
+Modification
+
+historique
+
+80
+
+2
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+81
+82
+82h
+
+2
+
+103
+
+Abrogation
+
+historique
+
+107
+
 1i
+
+Modification
+
+historique
+
+110
+
 1d
+
+Modification
+
+historique
+
+140
+
+Modification
+
+historique
+
+144m
+
+Introduction
+
+historique
+
+144n
+
+Introduction
+
+historique
+
+144o
+
+Introduction
+
+historique
+
+144p
+
+Introduction
+
+historique
+
+144q
+
+Introduction
+
+historique
+
+144r
+
+Introduction
+
+historique
+
+144s
+
+Introduction
+
+historique
+
+144t
+
+Introduction
+
+historique
 
 172.43-08
 
 modif. en
 
-2ème débat :
-04.10.2005 am 4117
-Etat
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
 (RA/FAO 29.12.2006)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2007
 
@@ -3796,13 +4853,13 @@ Introduction
 
 Alinéa(s)
 
-historique
-
 172.43-09
 
 modif. en
 
 (RA/FAO 20.05.2008)
+
+historique
 
 ev le 01.01.2009
 
@@ -3861,27 +4918,72 @@ bloc le 20.03.2012
 Actes liés
 Art.
 117
-144k
-144k
-144r
 
 Alinéa(s)
 3
+
+144k
+
+Etat
+Modification
+
+historique
+
 1
+
+Modification
+
+historique
+
+144k
+
 2-6
+
+Abrogation
+
+historique
+
+144r
+
 2
+
+Modification
+
+historique
+
+172.43-12
+
+En vigueur le
+
+modif. en
+
+(RA/FAO 09.04.2013)
+
+ev le 01.06.2013
+
+(RA/FAO 04.06.2013)
+
+bloc le 26.03.2013
+Actes liés
+Art.
+25
+
+Alinéa(s)
+3
+
+113
+
+t,1
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Abrogation
-Modification
 
 historique
-historique
-historique
+
+Modification
+
 historique
 
 Tableau des commentaires (LCP)
@@ -3894,6 +4996,7 @@ lien vers acte en vigueur
 
 Loi sur la Caisse de pensions de l'Etat de Vaud (LCP)
 du 18.06.1984
+
 Préambule
 Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 (RS 831.40)
@@ -3945,6 +5048,12 @@ lien vers article
 
 Comm. A : Loi fédérale du 17.12.1993 sur le libre passage dans la prévoyance professionnelle vieillesse,
 survivants et invalidité (RS 831.42)
+
+Art. 25
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 173.31)
 
 Art. 27
 
@@ -4081,6 +5190,12 @@ lien vers article
 Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 Comm. B : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 (RS 831.40)
+
+Art. 113
+
+lien vers article
+
+Comm. A : Actuellement Département de la santé et de l’action sociale
 
 Art. 117
 
