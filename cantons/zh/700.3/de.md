@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.3"
 title: "Sondergebrauchsverordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/130189/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/130192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23148"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ den.
 Interessen im Einzelfall beurteilt.
 3 Dabei sind insbesondere zu berücksichtigen:
 a. Interessen des Verkehrs, des Orts- und Städtebaus sowie des Schutzes von Gewässern, Natur- und Heimatschutzobjekten und Wohngebieten,
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 1
 
@@ -137,7 +137,7 @@ gen Entrichtung einer Benützungsgebühr zulässig; deren Höhe wird in A. Gebü
 der Bewilligung festgesetzt.
 2 Auf die Erhebung einer Gebühr kann ganz oder zum Teil verzichtet werden, wenn die Inanspruchnahme auch öffentlichen Interessen
 dient.
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 3
 
@@ -235,7 +235,7 @@ welche der erlaubten Anlagen nach Beendigung der Bewilligung in das
 Eigentum des Kantons12 übergehen sollen.
 § 24.9
 
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 5
 
@@ -264,6 +264,10 @@ LS 682.
 11 Fassung gemäss RRB vom 8. Mai 1996 (OS 53, 350). In Kraft seit 1. Juni 1996.
 12 Fassung gemäss RRB vom 24. August 2011 (OS 66, 593; ABl 2011, 2320). In
 Kraft seit 1. November 2011.
+13 Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 195; ABl 2013-03-08). In
+Kraft seit 1. Juni 2013.
+14 Aufgehoben durch RRB vom 27. Februar 2013 (OS 68, 195; ABl 2013-03-08).
+In Kraft seit 1. Juni 2013.
 2
 
 6
@@ -298,7 +302,7 @@ die volle nach Ziffer 1.1 bemessene Gebühr zu entrichten.
 7 Bei bewilligter Beanspruchung, die den bestimmungsgemässen Gebrauch höchstens unwesentlich stört und/oder dem Bewilligungsnehmer keinen wirtschaftlich verwertbaren Nutzen
 bringt, wird die nach Ziffer 1.1 bemessene Gebühr um mindestens einen Viertel und höchstens um die Hälfte reduziert.
 
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 7
 
@@ -372,10 +376,12 @@ zu entrichten.
 2.37
 
 Gewerblicher Plakataushang
-Für gewerblichen Plakataushang wird eine Gebühr von
+1 Für gewerblichen Plakataushang wird eine Gebühr von
 Fr. 300/m2 Plakatfläche und Jahr verrechnet; in den Städten
 Zürich und Winterthur (Nationalstrassengebiet) beträgt diese
 Gebühr Fr. 400/m2 Plakatfläche und Jahr.
+2 Beim Abschluss von Rahmenverträgen kann die Gebühr auf
+höchstens Fr. 500/m2 Plakatfläche und Jahr festgesetzt werden.13
 
 3. Dauerparkierung
 1 Die Dauerparkierung auf Staatsstrassen ist nur dann gebührenpflichtig, wenn die Gemeinde eine entsprechende Gebührenpflicht für
@@ -384,7 +390,7 @@ Gemeindestrassen einführt.
 3 Die Bewilligung zur Benützung der Staatsstrassen und zur Gebührenerhebung erteilt das kantonale Tiefbauamt auf Ersuchen der Gemeinde. Die Gebührenaufteilung zwischen Kanton und Gemeinde
 erfolgt nach Massgabe des Staatsstrassenanteiles, der zur Dauerparkierung offensteht.12
 
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 9
 
@@ -395,8 +401,6 @@ Sondergebrauchsverordnung
 B. Staats- und Schreibgebühren
 Neben der Benützungsgebühr werden Staats- und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 19662 erhoben.
 
-C. Zuständigkeit zur Gebührenerhebung bei Inanspruchnahme
-von Strassen8
-Das kantonale Tiefbauamt entscheidet über Bewilligungen für Inanspruchnahme von Strassen, für welche eine jährliche Benützungsgebühr höchstens Fr. 25 000, eine einmalige Benützungsgebühr höchstens Fr. 50 000 beträgt.
+C.14
 
 10
