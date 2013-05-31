@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.1"
 title: "Gesetz über die Information der Bevölkerung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129814/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/129822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23090"
 format: "pdf"
 ---
@@ -197,13 +197,16 @@ Art. 21
 zuständigen Stelle der Staatskanzlei [Fassung vom 31. 3. 2009] .
 2 Die Gesetzgebung kann für Teilbereiche besondere amtliche Informationsstellen vorsehen.
 
-Art. 22
-7. Justizbehörden
-1 Die Justizbehörden informieren nach den besonderen Vorschriften dieses Gesetzes und der
+Art. 22 [Fassung vom 20. 11. 2012]
+7. Gerichtsbehörden und Staatsanwaltschaft
+1 Die Gerichtsbehörden und die Staatsanwaltschaft informieren nach den besonderen Vorschriften dieses
 
-Prozessgesetze, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen. Artikel 29
-gilt sinngemäss.
-2 Sie bestimmen Informationsstellen oder ernennen Informationsbeauftragte.
+Gesetzes, der Prozessgesetze und des Gesetzes vom 11. Juni 2009 über die Organisation der
+Gerichtsbehörden und der Staatsanwaltschaft (GSOG) [BSG 161.1], soweit nicht überwiegende öffentliche
+oder private Interessen entgegenstehen. Artikel 29 gilt sinngemäss.
+2 Die obersten Gerichte informieren die Öffentlichkeit über ihre Rechtsprechung. Die Veröffentlichung der
+
+Entscheide hat grundsätzlich in anonymisierter Form zu erfolgen.
 3 Die akkreditierten Medienschaffenden werden rechtzeitig über die Sitzungsdaten und die zu
 
 beurteilenden Gegenstände informiert.
@@ -229,9 +232,10 @@ d
 
 es der Schutz oder die Warnung der Bevölkerung erfordern.
 
-Art. 24
+Art. 24 [Fassung vom 20. 11. 2012]
 9. Abgeschlossenes Verfahren
-Nach Abschluss eines Verfahrens wird über die Entscheide informiert, wenn
+1 Nach Abschluss eines Verfahrens wird über die Entscheide informiert, wenn
+
 a
 
 an der Information ein öffentliches Interesse besteht;
@@ -244,15 +248,17 @@ c
 
 die Information wissenschaftlichen Zwecken dient.
 
+2 Eine weiter gehende Information im Rahmen von Artikel 22 Absatz 2 bleibt vorbehalten.
+
 Art. 25
 10. Polizei
 1 Das Polizeikommando informiert die Bevölkerung über Vorfälle, deren unverzügliche Bekanntgabe im
 
 öffentlichen Interesse geboten ist.
+
 2 Die Befugnisse der Gerichtsbehörden in Ermittlungs- und Voruntersuchungsverfahren bleiben
 
 vorbehalten.
-
 Art. 26
 11. Gemeindebehörden
 1 Die Gemeindebehörden informieren über Gemeindeangelegenheiten, soweit nicht überwiegende
@@ -324,6 +330,7 @@ Art. 31
 1 Bei den Behörden des Kantons und der Gemeinden können Auskünfte aus den Tätigkeitsbereichen der
 
 Verwaltung verlangt werden.
+
 2 Die Anfragen sind so rasch als möglich zu beantworten.
 3 Anfragen dieser Art sind gebührenfrei.
 
@@ -398,3 +405,5 @@ Gemeindegesetz, BAG 98–57 (Art. 140), in Kraft am 1. 1. 1999
 Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
 31.3.2009 G
 über die Archivierung, BAG 09–146 (Art. 28), in Kraft am 1. 1. 2010
+20.11.2012 G
+BAG 13–23, in Kraft am 1. 6. 2013
