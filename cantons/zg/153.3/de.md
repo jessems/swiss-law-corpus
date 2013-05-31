@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1121/show_as_json"
+version: "2013-06-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Delegationsverordnung
 
-Vom 23. November 1999 (Stand 1. Januar 2013)
+Vom 23. November 1999 (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -95,7 +95,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - q) \* Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke an kantonal tätige Institutionen und Gruppen, die Kinder- und Jugendprobleme zu lösen suchen oder Kindern und Jugendlichen eine sinnvolle Freizeitgestaltung ermöglichen, sofern sie im Einzelfall den Betrag von Fr. 20'000.– und insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 34 Abs. 3 SHG, BGS 861.4; § 9 Abs. 2 FHG, BGS 611.1; § 27<sup>bis</sup> Abs. 3 LotterieG, BGS 942.41). Die Direktion des Innern entscheidet aufgrund der Anträge einer vom Regierungsrat gewählten Fachkommission;
 - r) \* Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen sowie das Haager Erwachsenenschutzübereinkommen und als Vollzugsbehörde für Rückführungen bei Kindesentführungen (Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 2007 [BG-KKE]; SR 211.222.32);
 - s) \* Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über den Vogelschutz widmen, sofern die Beiträge im Einzelfall Fr. 10'000.– und insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 18 Jagdgesetz vom 25. Okt. 1990; BGS 932.1);
-- t) \* Bewilligungen von gemeindlichen Einbürgerungsreglementen (§ 15 Abs. 2 Bürgerrechtsgesetz vom 3. Sept. 1992; BGS 121.3), sofern diese vorbehaltlos erfolgen können.
+- t) \* Genehmigung von gemeindlichen Einbürgerungsreglementen (§ 15 Abs. 2 Bürgerrechtsgesetz vom 3. Sept. 1992; BGS 121.3), sofern diese vorbehaltlos erfolgen können.
 - u) \* Entscheid über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet gemäss § 149a Abs. 2 EG ZGB[^5] und Vollzug der Sperrung.
 
 ###### § 5 Direktion für Bildung und Kultur
@@ -130,8 +130,8 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - n) \* …
 - o) \* …
 - p) \* …
-- q) \* Festsetzung der Vergütung der kantonalen Familienausgleichskasse an die kantonale AHV-Ausgleichskasse für Verwaltungskosten (§§ 11 Abs. 3 und 17 Abs. 2 EG FamZG, BGS 844.4).
-- r) \* Genehmigung der Rechnung des Internats- und Landwirtschaftsbetriebs des Landwirtschaftlichen Bildungs- und Beratungszentrums (§ 20 EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);
+- q) \* Genehmigung der die Durchführung der Ergänzungsleistungen betreffenden Verwaltungskosten (§ 15 EG ELG, BGS 841.7) sowie Veranlassung ihrer Vergütung an die Ausgleichskasse Zug.
+- r) \* …
 - s) \* …
 - t) \* Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§ 1 des Einführungsgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung, BGS 845.5);
 - u) \* …
@@ -144,17 +144,19 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - zc) \* Gewährung von Betriebsbeiträgen an Einrichtungen der Berufsbildung bis Fr. 50'000.– pro Jahr (§ 2 Abs. 1 Bst. i, erster Satzteil, EG Berufsbildung, BGS 413.11);
 - zd) \* Abhängigmachung von staatlichen Beiträgen an Weiterbildungsanbietende oder der Zusammenarbeit mit diesen von einer Akkreditierung bzw. Zertifizierung (§ 2 Abs. 1 Bst. j EG Berufsbildung, BGS 413.11);
 - ze) \* Genehmigung der Statuten von Bodenverbesserungsgenossenschaften und Regelung des Verfahrens von Bodenverbesserungsmassnahmen (§ 2 Abs. 1 Bst. d EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);
-- zf) \* Stellungnahmen im Rahmen von Anhörungen gemäss Art. 25 Abs. 2 des Bundesgesetzes über Radio und Fernsehen vom 24. März 2006 (SR 784.40);
+- zf) \* Stellungnahmen im Rahmen von Anhörungen gemäss Art. 25 Abs. 2 und Art. 39 Abs. 5 des Bundesgesetzes über Radio und Fernsehen vom 24. März 2006 (SR 784.40);
 - zg) \* …
-- zh) \* Festsetzung der Beiträge der Familienausgleichskassen und der befreiten Arbeitgebenden (§ 19 des Gesetzes über die Kinderzulagen vom 16. Dez. 1982, BGS 844.4);
+- zh) \* …
 - zi) \* Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel vom 13. März 1964 (SR 822.11).
 - zk) \* Festlegung der Tätigkeit des Kontrollorgans gemäss Art. 4 Abs. 1 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSA; SR 822.41); Aussprechen von Sanktionen gemäss Art. 13 Abs. 1 BGSA sowie Delegation von Kontrolltätigkeiten an Dritte gemäss Art. 3 Abs. 1 der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit (SR 822.411);
-- zl) \* Kenntnisnahme der Jahresrechnung der Ausgleichskasse und der IV-Stelle (§ 3 Abs. 2 Bst. a EG BG AHV-IV; BGS 841.1);
+- zl) \* Kenntnisnahme der Jahresrechnung der Ausgleichskasse, der IV-Stelle (§ 3 Abs. 2 Bst. a EG BG AHV-IV; BGS 841.1) und der Familienausgleichskasse (§ 5 Abs. 2 FamZG; BGS 844.4);
 - zm) \* Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 KRB betr. Vergabe von Innovationspreisen im Wirtschaftsbereich vom 23. März 2000);
 - zn) \* Wahl der Vertretung des Kantons Zug im Stiftungsrat der Stiftung Ferienhaus Valle;
 - zo) \* Unterzeichnung von Leistungsvereinbarungen gemäss Art. 7a Abs. 3 Entsendegesetz vom 8. Oktober 1999 (SR 823.20);
 - zp) \* Erlass und Änderung des Reglements Brückenangebote (§ 2 Bst. d des Gesetzes über die kantonalen Schulen vom 27. September 1990, BGS 414.11);
 - zq) \* Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007, BGS 751.31).
+- zr) \* Vollzug des Bundesgesetzes über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 17. Dezember 2010 (SR 935.91).
+- zs) \* Vollzug des Kantonsratsbeschlusses betreffend Beiträge des Kantons an die Veranstalter von Grossanlässen für die Kosten von Extrabussen und Extrazügen vom 29. November 2012 (BGS 751.33).
 
 ###### § 7 Baudirektion
 
@@ -173,7 +175,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - h) \* Gewährung von Beiträgen aus Förderprogrammen oder von Einzelbeiträgen bis zu einem Betrag von Fr. 200'000.– (§ 5 Abs. 1 des Energiegesetzes vom 1. Juli 2004, BGS 740.1);
 - i) \* Nachführung der Anhänge I, II und III mit den Verzeichnissen der öffentlichen Strassen und Wege (§ 43 Abs. 1 des Gesetzes über Strassen und Wege vom 30. Mai 1996, BGS 751.14);
 - k) \* Vollzug des Konkordates über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 1951 (§ 2 Abs. 2 des Kantonsratsbeschlusses über den Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai 1966, BGS 752.5).
-- l) \* Genehmigung von Bauabrechnungen bis zum Betrage von 1 Million Franken, sofern keine Kostenüberschreitungen vorliegen und der Kantonsrat für die Genehmigung der Schlussabrechnung nicht zuständig ist.
+- l) \* …
 - m) \* Unterhalt von Verwaltungsliegenschaften, sofern die damit verbundenen baulichen Massnahmen für Hochbauten den Betrag von Fr. 500'000.– nicht übersteigen (§ 35 Abs. 2 Bst. c FHG; BGS 611.1);
 - n) \* Festlegung der Einzugsgebiete von Abfallanlagen (§ 17 Abs. 2 EG zum Bundesgesetz über den Umweltschutz vom 29. Jan. 1998, BGS 811.1).
 - o) \* Entscheid über die Öffentlichkeit von Gewässern und Nachführung des Verzeichnisses im Anhang (§ 7 Abs. 2 und 4 GewG vom 25. Nov. 1999; BGS 731.1);
@@ -192,7 +194,10 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - g) \* Aufsicht über den zugerischen Winkelriedfonds (§ 8 der Verordnung über den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
 - h) \* Wahl der Verwaltungskommission des zugerischen Winkelriedfonds (§ 9 Abs. 1 der Verordnung über den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
 - i) \* Oberaufsicht über Zeltplätze (§ 7 Abs. 3 der Verordnung über die Errichtung und den Betrieb von Zeltplätzen vom 10. April 1962, BGS 943.15);
-- k) \* Erhöhung der Höchstspielsumme für eine Lotterie des kantonalen Rechts (§ 15 Abs. 2 des Gesetzes über Lotterien und gewerbsmässige Wetten vom 6. Juli 1978, BGS 942.41).
+- k) \* Erhöhung der Höchstspielsumme für eine Lotterie des kantonalen Rechts (§ 15 Abs. 2 des Gesetzes über Lotterien und gewerbsmässige Wetten vom 6. Juli 1978, BGS 942.41);
+- l) \* Vertretung des Kantons Zug in Zivilverfahren gestützt auf das Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten vom 1. Februar 1979 (Verantwortlichkeitsgesetz; BGS 154.11);
+- m) \* Gesuche um polizeiliche Unterstützungseinsätze gestützt auf die Vereinbarung über die interkantonalen Polizeieinsätze vom 6. April 2006 (IKAPOL; BGS 511.61);
+- n) \* Vereinbarungen zur Übertragung von Aufgaben im nicht-hoheitlichen Bereich gestützt auf das Konkordat über die Grundlagen der Polizeizusammenarbeit in der Zentralschweiz vom 6. November 2009 (Art. 15 ff.; BGS 511.1).
 
 ###### § 9 Gesundheitsdirektion
 
@@ -500,6 +505,19 @@ GS 26, 471
 | 27.11.2012 | 01.01.2013 | § 4 Abs. 1, f) | aufgehoben | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 4 Abs. 1, k) | aufgehoben | GS 31, 687 |
 | 18.12.2012 | 01.01.2013 | § 4 Abs. 1, u) | eingefügt | GS 31, 719 |
+| 14.05.2013 | 01.06.2013 | § 4 Abs. 1, t) | geändert | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 6 Abs. 1, q) | geändert | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 6 Abs. 1, r) | aufgehoben | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 6 Abs. 1, zf) | geändert | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 6 Abs. 1, zh) | aufgehoben | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 6 Abs. 1, zl) | geändert | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 6 Abs. 1, zr) | eingefügt | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 6 Abs. 1, zs) | eingefügt | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 7 Abs. 1, l) | aufgehoben | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 8 Abs. 1, k) | geändert | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 8 Abs. 1, l) | eingefügt | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 8 Abs. 1, m) | eingefügt | GS 2013/020 |
+| 14.05.2013 | 01.06.2013 | § 8 Abs. 1, n) | eingefügt | GS 2013/020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -579,6 +597,7 @@ GS 26, 471
 | § 4 Abs. 1, r) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
 | § 4 Abs. 1, s) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
 | § 4 Abs. 1, t) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
+| § 4 Abs. 1, t) | 14.05.2013 | 01.06.2013 | geändert | GS 2013/020 |
 | § 4 Abs. 1, u) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 719 |
 | § 5 Abs. 1, b) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
 | § 5 Abs. 1, c) | 27.05.2008 | 01.06.2008 | aufgehoben | GS 29, 749 |
@@ -607,7 +626,9 @@ GS 26, 471
 | § 6 Abs. 1, p) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 6 Abs. 1, p) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
 | § 6 Abs. 1, q) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
+| § 6 Abs. 1, q) | 14.05.2013 | 01.06.2013 | geändert | GS 2013/020 |
 | § 6 Abs. 1, r) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
+| § 6 Abs. 1, r) | 14.05.2013 | 01.06.2013 | aufgehoben | GS 2013/020 |
 | § 6 Abs. 1, s) | 07.07.2009 | 01.07.2009 | aufgehoben | GS 30, 225 |
 | § 6 Abs. 1, t) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
 | § 6 Abs. 1, t) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
@@ -628,19 +649,24 @@ GS 26, 471
 | § 6 Abs. 1, zf) | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 293 |
 | § 6 Abs. 1, zf) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 6 Abs. 1, zf) | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
+| § 6 Abs. 1, zf) | 14.05.2013 | 01.06.2013 | geändert | GS 2013/020 |
 | § 6 Abs. 1, zg) | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 293 |
 | § 6 Abs. 1, zg) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 6 Abs. 1, zg) | 27.05.2008 | 01.06.2008 | aufgehoben | GS 29, 749 |
 | § 6 Abs. 1, zh) | 06.01.2004 | 01.01.2004 | eingefügt | GS 28, 7 |
+| § 6 Abs. 1, zh) | 14.05.2013 | 01.06.2013 | aufgehoben | GS 2013/020 |
 | § 6 Abs. 1, zi) | 06.01.2004 | 01.01.2004 | eingefügt | GS 28, 7 |
 | § 6 Abs. 1, zk) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
 | § 6 Abs. 1, zl) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
+| § 6 Abs. 1, zl) | 14.05.2013 | 01.06.2013 | geändert | GS 2013/020 |
 | § 6 Abs. 1, zm) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
 | § 6 Abs. 1, zn) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
 | § 6 Abs. 1, zo) | 22.02.2011 | 01.03.2011 | eingefügt | GS 31, 57 |
 | § 6 Abs. 1, zo) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
 | § 6 Abs. 1, zp) | 24.01.2012 | 01.03.2012 | eingefügt | GS 31, 395 |
 | § 6 Abs. 1, zq) | 24.01.2012 | 01.03.2012 | eingefügt | GS 31, 395 |
+| § 6 Abs. 1, zr) | 14.05.2013 | 01.06.2013 | eingefügt | GS 2013/020 |
+| § 6 Abs. 1, zs) | 14.05.2013 | 01.06.2013 | eingefügt | GS 2013/020 |
 | § 7 Abs. 1, a) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
 | § 7 Abs. 1, a) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 7 Abs. 1, a) | 19.06.2012 | 01.07.2012 | aufgehoben | GS 31, 539 |
@@ -671,6 +697,7 @@ GS 26, 471
 | § 7 Abs. 1, k) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 7 Abs. 1, l) | 18.12.2001 | 01.01.2002 | eingefügt | GS 27, 293 |
 | § 7 Abs. 1, l) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 7 Abs. 1, l) | 14.05.2013 | 01.06.2013 | aufgehoben | GS 2013/020 |
 | § 7 Abs. 1, m) | 06.01.2004 | 01.01.2004 | eingefügt | GS 28, 7 |
 | § 7 Abs. 1, m) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 7 Abs. 1, n) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
@@ -687,6 +714,10 @@ GS 26, 471
 | § 8 Abs. 1, i) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
 | § 8 Abs. 1, i) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 8 Abs. 1, k) | 06.01.2004 | 01.01.2004 | eingefügt | GS 28, 7 |
+| § 8 Abs. 1, k) | 14.05.2013 | 01.06.2013 | geändert | GS 2013/020 |
+| § 8 Abs. 1, l) | 14.05.2013 | 01.06.2013 | eingefügt | GS 2013/020 |
+| § 8 Abs. 1, m) | 14.05.2013 | 01.06.2013 | eingefügt | GS 2013/020 |
+| § 8 Abs. 1, n) | 14.05.2013 | 01.06.2013 | eingefügt | GS 2013/020 |
 | § 9 Abs. 1, a) | 06.01.2004 | 01.01.2004 | aufgehoben | GS 28, 7 |
 | § 9 Abs. 1, a) | 27.05.2008 | 01.06.2008 | wieder in Kraft | GS 29, 749 |
 | § 9 Abs. 1, b) | 06.01.2004 | 01.01.2004 | aufgehoben | GS 28, 7 |
