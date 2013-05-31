@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/50150/rm"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/50154/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -29,16 +29,19 @@ Art. 1
 Sessiuns
 Il cussegl grond sa raduna a las suandantas sessiuns:
 1. dumber
-a) il glindesdi suenter la segunda dumengia dal mais da favrer (sessiun e durada
-da favrer);
-b) il glindesdi suenter la terza dumengia dal mais d'avrigl (sessiun
-d'avrigl);
-c) il glindesdi suenter la segunda dumengia dal mais da zercladur (sessiun da zercladur);
-d) la mesemna suenter la quarta dumengia dal mais d'avust (sessiun
-d'avust);
-e) il glindesdi suenter la terza dumengia dal mais d'october (sessiun
-d'october);
-f) il glindesdi suenter l'emprima dumengia dal mais da december (sessiun da december).
+a) il glindesdi suenter la segunda dumengia dal mais da favrer
+e durada
+(sessiun da favrer);
+b) il glindesdi suenter la terza dumengia dal mais d'avrigl
+(sessiun d'avrigl);
+c) il glindesdi suenter la segunda dumengia dal mais da zercladur
+(sessiun da zercladur);
+d) la mesemna suenter la quarta dumengia dal mais d'avust
+(sessiun d'avust);
+e) il glindesdi suenter la terza dumengia dal mais d'october
+(sessiun d'october);
+f) il glindesdi suenter l'emprima dumengia dal mais da december
+(sessiun da december).
 2
 Areguard las averturas da las sessiuns po la conferenza da las presidentas
 e dals presidents divergiar dals dis da l'emna che vegnan numnads en l'alinea 1, sche la chargia da lavur pretenda quai.
@@ -53,7 +56,7 @@ da l'artitgel 6 alinea 2 da la lescha davart il cussegl grond 1).
 2) DG 110.100
 3) DG 170.100
 
-1-12-2012
+1-6-2013
 
 1
 
@@ -113,7 +116,7 @@ nunvalaivlas. En cas da paritad da las vuschs decida la sort.
 
 2
 
-1-12-2012
+1-6-2013
 
 Urden da gestiun dal cussegl grond (UGCG)
 
@@ -121,15 +124,15 @@ Urden da gestiun dal cussegl grond (UGCG)
 
 Art. 7
 1
-La formulaziun dal sarament sa cloma: "Vus, sco presidenta elegida re- Saramentaziun
+La formulaziun dal sarament sa cloma: «Vus, sco presidenta elegida re- Saramentaziun
 empermischun
 spectivamain sco president elegì dal cussegl grond (sco commembras ed
 d'uffizi
 elegidas respectivamain sco commembers elegids dal cussegl grond) engirais avant Dieu d'ademplir tut las obligaziuns da Voss uffizi tenor meglier
-savair e pudair". Il sarament vegn fatg cun repeter ils pleds: "Jau engir".
+savair e pudair». Il sarament vegn fatg cun repeter ils pleds: «Jau engir».
 2
-La formulaziun da l'empermischun sa cloma: "Vus, sco presidenta elegida respectivamain sco president elegì dal cussegl grond (sco commembras
-elegidas respectivamain sco commembers elegids dal cussegl grond) empermettais d'ademplir tut las obligaziuns da Voss uffizi tenor meglier savair e pudair". L'empermischun vegn fatga cun repeter ils pleds: "Jau empermet".
+La formulaziun da l'empermischun sa cloma: «Vus, sco presidenta elegida respectivamain sco president elegì dal cussegl grond (sco commembras
+elegidas respectivamain sco commembers elegids dal cussegl grond) empermettais d'ademplir tut las obligaziuns da Voss uffizi tenor meglier savair e pudair». L'empermischun vegn fatga cun repeter ils pleds: «Jau empermet».
 Art. 8
 1
 La festa per l'elecziun da la presidenta u dal president dal cussegl grond Festa da la
@@ -166,7 +169,7 @@ Art. 10
 Las dumbravuschs ed ils dumbravuschs mainan las glistas da preschien- Dumbravuschs
 tscha e dumbran las vuschs tar votaziuns en il sectur assegnà ad ellas ed
 ad els.
-1-12-2012
+1-6-2013
 
 3
 
@@ -222,7 +225,7 @@ cussegl grond suenter avair consultà la regenza;
 
 4
 
-1-12-2012
+1-6-2013
 
 Urden da gestiun dal cussegl grond (UGCG)
 r)
@@ -281,7 +284,7 @@ Las commembras ed ils commembers da la cumissiun èn obligads da votar tar las t
 
 dinaziuns dal cussegl grond en connex cun il relasch da la lescha davart l'organisaziun giudiziala, CUL 2007, FUC 1043; entrà en vigur il 1. da schaner 2008
 2) DG 170.100
-1-12-2012
+1-6-2013
 
 5
 
@@ -343,7 +346,7 @@ Art. 18
 La presidenta u il president da la cumissiun rapporta en il cussegl grond,
 sche la cumissiun na decida nagut auter.
 
-1-12-2012
+1-6-2013
 
 Urden da gestiun dal cussegl grond (UGCG)
 
@@ -396,7 +399,7 @@ l'efficacitad da las mesiras ed è cumpetenta per far rapports e per proponer
 mesiras da correctura.
 1
 
-1-12-2012
+1-6-2013
 
 7
 
@@ -454,7 +457,7 @@ il 1. da schaner 2007
 
 8
 
-1-12-2012
+1-6-2013
 
 Urden da gestiun dal cussegl grond (UGCG)
 
@@ -501,7 +504,7 @@ singuls schefs dals departaments davart fatschentas impurtantas da lur departame
 1) versiun tenor PCG 2007/2008, 118; M dals 29 da matg 2007, 209; entrà en vi-
 
 gur il 1. da schaner 2008
-1-12-2012
+1-6-2013
 
 9
 
@@ -537,44 +540,50 @@ e) ulteriuras fatschentas da ses sectur spezial assegnadas ad ella.
 3
 Ella prenda posiziun davart tut ils rapports e projects che pertutgan la
 giustia e po far propostas al cussegl grond.
-4
-Ella prenda posiziun per mauns da la cumissiun da gestiun davart dumondas da stgaffir plazzas, da transfurmar plazzas e davart dumondas da
-credits posteriurs, uschenavant che quai pertutga las dretgiras chantunalas
-sco er las cumissiuns da surveglianza per las notaras e per ils notars e per
-las advocatas e per ils advocats.
+4 2)
+Ella prenda posiziun davart dumondas da stgaffir plazzas e da transfurmar plazzas, uschenavant che quellas pertutgan las dretgiras chantunalas
+sco er las cumissiuns da surveglianza davart las notaras ed ils notars e
+davart las advocatas ed ils advocats. Per mauns da la cumissiun da gestiun
+prenda ella posiziun davart credits posteriurs, uschenavant che quels
+pertutgan las dretgiras chantunalas sco er las cumissiuns da surveglianza
+davart las notaras ed ils notars e davart las advocatas ed ils advocats.
 5
 Ella decida davart recurs cunter las elecziuns da la regenza.
-6 2)
+6 3)
 Ella prepara las elecziuns en la dretgira chantunala ed en la dretgira
 administrativa sco er en l'autoritad da mediaziun per dumondas
-d'egualitad en il senn da la lescha davart l'organisaziun giudiziala 3).
+d'egualitad en il senn da la lescha davart l'organisaziun giudiziala 4).
 Art. 27
 La cumissiun per giustia e segirezza fa annualmain in rapport da sia activitad cun propostas al cussegl grond.
-2
-Davart fatschentas impurtantas orientescha la cumissiun per giustia e segirezza il cussegl grond durant l'onn e fa eventualmain propostas.
-3
-La cumissiun per giustia e segirezza po infurmar ils posts pertutgads cun
-agid d'extracts dals protocols davart fatschentas tractadas impurtantas.
+
 1
 
 1) DG 170.100
-2) versiun tenor l'art. 2 cifra 1 da l'ordinaziun davart l'aboliziun e l'adattaziun
+2) versiun tenor CCG dals 23 d'avrigl 2013; PCG 2012/2013, 836; entrà en vigur il
+
+1. da zercladur 2013
+3) versiun tenor l'art. 2 cifra 1 da l'ordinaziun davart l'aboliziun e l'adattaziun
 
 d'ordinaziuns dal cussegl grond en connex cun l'entrada en vigur dal cudesch da
 procedura civila e da la lescha introductiva chantunala, CUL 2010, FUC 4820;
 entrà en vigur il 1. da schaner 2011
-3) DG 173.000
+4) DG 173.000
 
 10
 
-1-12-2012
+1-6-2013
 
 Urden da gestiun dal cussegl grond (UGCG)
 
 170.140
 
+Davart fatschentas impurtantas orientescha la cumissiun per giustia e segirezza il cussegl grond durant l'onn e fa eventualmain propostas.
+3
+La cumissiun per giustia e segirezza po infurmar ils posts pertutgads cun
+agid d'extracts dals protocols davart fatschentas tractadas impurtantas.
+2
+
 Art. 28
-1
 La cumissiun da redacziun consista da quatter commembras e commem- Cumissiun
 da redacziun
 bers.
@@ -595,6 +604,7 @@ d) approvar l'explicaziun al pievel.
 La cumissiun da redacziun po – per sclerir fatgs dispitaivels – envidar
 commembers dal cussegl e da la regenza sco er collavuraturs cumpetents
 dal departament a lur sesidas.
+1
 
 C.
 
@@ -612,21 +622,18 @@ segl grond en il rom dal conclus da nominaziun. Il cussegl grond regla
 cunzunt ils dretgs da procedura da las persunas pertutgadas e la posiziun
 da la regenza respectivamain da l'autoritad giudiziala suprema en la procedura.
 
-5.
-
-SERVETSCHS DAL CUSSEGL GROND
-E PROTOCOLLAZIUN
-
-Art. 31
-La chanceliera u il chancelier sustegna il presidi en l'administraziun da Direcziun
-l'uffizi, procura per l'execuziun administrativa da las sessiuns e coordine- da la chanzlia
-scha la correspundenza cun la regenza.
-
-1-12-2012
+1-6-2013
 
 11
 
 170.140
+
+Urden da gestiun dal cussegl grond (UGCG)
+
+5.
+
+Direcziun
+da la chanzlia
 
 Secretariat dal
 cussegl grond
@@ -636,11 +643,12 @@ servetschs
 
 Redacziun
 
-Protocol da
-decisiuns
+SERVETSCHS DAL CUSSEGL GROND
+E PROTOCOLLAZIUN
 
-Urden da gestiun dal cussegl grond (UGCG)
-
+Art. 31
+La chanceliera u il chancelier sustegna il presidi en l'administraziun da
+l'uffizi, procura per l'execuziun administrativa da las sessiuns e coordinescha la correspundenza cun la regenza.
 Art. 32
 1
 Il secretariat dal cussegl grond ha en spezial las suandantas incumbensas:
@@ -667,13 +675,7 @@ Art. 34
 Conclus dal cussegl grond redigids vegnan sutsegnads da la presidenta u
 dal president dal cussegl grond e da la chanceliera u dal chancelier u da
 lur substituziuns.
-Art. 35
-1
-Il protocol da decisiuns da las tractativas dal cussegl grond vegn fatg per
-tudestg e cuntegna:
-a) il num da la u dal parsura, il dumber da las commembras e dals commembers dal cussegl grond preschents ed ils nums da las commembras e dals commembers dal cussegl grond absents;
-b) ils objects da tractativa, il text cumplain da las propostas messas en
-votaziun ed ils resultats da votaziuns e d'elecziuns;
+
 1) versiun tenor PCG 2007/2008, 118; M dals 29 da matg 2007, 209; entrà en vi-
 
 gur il 1. da schaner 2008
@@ -686,12 +688,20 @@ vigur il 1. da schaner 2008
 
 12
 
-1-12-2012
+1-6-2013
 
 Urden da gestiun dal cussegl grond (UGCG)
 
 170.140
 
+Art. 35
+1
+Il protocol da decisiuns da las tractativas dal cussegl grond vegn fatg per Protocol da
+decisiuns
+tudestg e cuntegna:
+a) il num da la u dal parsura, il dumber da las commembras e dals commembers dal cussegl grond preschents ed ils nums da las commembras e dals commembers dal cussegl grond absents;
+b) ils objects da tractativa, il text cumplain da las propostas messas en
+votaziun ed ils resultats da votaziuns e d'elecziuns;
 c) las intervenziuns parlamentaras inoltradas;
 d) tut ils conclus e relaschs.
 2
@@ -728,33 +738,21 @@ Las commembras ed ils commembers dal cussegl grond han il dretg d'ina Schurnada
 schurnada da 300 francs per mintga di da lur preschientscha tar sesidas.
 2
 La presidenta u il president dal cussegl grond survegn ultra da quai in
-supplement presidial e da represchentaziun unic da 12 000 francs, la vicepresidenta u il vicepresident dal cussegl grond in supplement da represchentaziun unic da 4 000 francs.
-Art. 38
-1
-Las commembras ed ils commembers dal cussegl grond survegnan per Indemnisaziun
-pasts e da
-mintga di da sesida a Cuira ina indemnisaziun da pasts da 60 francs ed en da
-pernottaziun
-cas d'ina pernottaziun ina indemnisaziun supplementara da 150 francs.
-
-1) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
+supplement presidial e da represchentaziun unic da 12 000 francs, la vice1) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
 
 2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-1-12-2012
+1-6-2013
 
 13
 
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
-L'indemnisaziun da pernottaziun croda per commembras e per commembers che abiteschan en in conturn da 25 kilometers da viadi.
-3
-... 1)
-4
-Sco lieu da domicil vala quella vischnanca, nua ch'ils documents da legitimaziun èn deponids.
-5
-La presidenta u il president dal cussegl grond e la vicepresidenta u il vicepresident dal cussegl grond han il dretg d'indemnisaziun da spesas effectivas che resultan ad ella u ad el tras las obligaziuns da represchentaziun.
-2
+presidenta u il vicepresident dal cussegl grond in supplement da represchentaziun unic da 4 000 francs.
+
+Indemnisaziun
+da pasts e da
+pernottaziun
 
 Cas spezials
 
@@ -763,6 +761,19 @@ dals custs da
 viadi e dal temp
 da viadi
 
+Art. 38
+1
+Las commembras ed ils commembers dal cussegl grond survegnan per
+mintga di da sesida a Cuira ina indemnisaziun da pasts da 60 francs ed en
+cas d'ina pernottaziun ina indemnisaziun supplementara da 150 francs.
+2
+L'indemnisaziun da pernottaziun croda per commembras e per commembers che abiteschan en in conturn da 25 kilometers da viadi.
+3
+... 1)
+4
+Sco lieu da domicil vala quella vischnanca, nua ch'ils documents da legitimaziun èn deponids.
+5
+La presidenta u il president dal cussegl grond e la vicepresidenta u il vicepresident dal cussegl grond han il dretg d'indemnisaziun da spesas effectivas che resultan ad ella u ad el tras las obligaziuns da represchentaziun.
 Art. 39
 1
 Durant la durada da la sessiun vegnan pajadas las indemnisaziuns tenor
@@ -782,36 +793,34 @@ supplementarmain a las spesas da viadi effectivas ina indemnisaziun dal
 temp da viadi en la medema autezza.
 1
 
-B.
-Schurnada ed
-indemnisaziun
-da spesas
-1. en general
-
-Cumissiuns
-
-Art. 41
-1
-Las commembras ed ils commembers da las cumissiuns dal cussegl
-grond survegnan per lur preschientscha a sesidas, che n'han betg lieu durant la sessiun, las medemas schurnadas ed indemnisaziuns da spesas sco
-las commembras ed ils commembers dal cussegl grond durant la sessiun.
-Las presidentas ed ils presidents da las cumissiuns permanentas survegnan
-ultra da quai 1 000 francs per onn d'uffizi sco supplement presidial.
-2
-Per la participaziun a sesidas da cumissiun ordaifer la sessiun importa
-l'indemnisaziun da spesas 60 francs. Sch'il lieu da domicil na po betg ve1) abolì tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
+1) abolì tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
 
 2011/2012, 1123; entrà en vigur il 1. d'avust 2012
 
 14
 
-1-12-2012
+1-6-2013
 
 Urden da gestiun dal cussegl grond (UGCG)
 
+B.
+
 170.140
 
-gnir cuntanschì cun ils meds da transport publics suenter la fin da la sesida
+Cumissiuns
+
+Art. 41
+1
+Las commembras ed ils commembers da las cumissiuns dal cussegl Schurnada ed
+grond survegnan per lur preschientscha a sesidas, che n'han betg lieu du- indemnisaziun
+da spesas
+rant la sessiun, las medemas schurnadas ed indemnisaziuns da spesas sco 1. en general
+las commembras ed ils commembers dal cussegl grond durant la sessiun.
+Las presidentas ed ils presidents da las cumissiuns permanentas survegnan
+ultra da quai 1 000 francs per onn d'uffizi sco supplement presidial.
+2
+Per la participaziun a sesidas da cumissiun ordaifer la sessiun importa
+l'indemnisaziun da spesas 60 francs. Sch'il lieu da domicil na po betg vegnir cuntanschì cun ils meds da transport publics suenter la fin da la sesida
 da cumissiun, importa l'indemnisaziun da spesas 210 francs. Il medem
 vala sch'ina commembra u in commember dal cussegl grond na po betg
 cumparair a temp ad ina sesida da cumissiun, en cas ch'ella u el dovra ils
@@ -837,41 +846,22 @@ president survegn ultra da quai 1 000 francs per onn d'uffizi sco supplement pre
 2
 Areguard l'indemnisaziun da spesas e da viadi tar sesidas è applitgabla la
 reglamentaziun che vala per autras cumissiuns. Exceptadas da quai èn visitas ocularas ed inspecziuns, per las qualas vegnan indemnisadas las spesas effectivas.
-
-C.
-
-Fracziuns
-
-Art. 43
-1 3)
-Per la participaziun a sesidas da fracziun che han lieu ordaifer la ses- Indemnisaziuns
-siun vegnan pajadas a las commembras ed als commembers dal cussegl
-grond las medemas schurnadas ed indemnisaziuns da spesas e da viadi sco
-per la participaziun a sesidas da cumissiun ordaifer la sessiun (art. 41),
 1) integraziun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15;
 
 PCG 2011/2012, 1123; entrà en vigur il 1. d'avust 2012
 2) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
 
 2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-3) versiun tenor PCG dals 22 d'october 2008, 297; rapport da la conferenza da las
-
-presidentas e dals presidents al cussegl grond dals 22 da settember 2008; entrà
-en vigur il 1. da november 2008
-1-12-2012
+1-6-2013
 
 15
 
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
-dentant maximalmain per duas sesidas per sessiun. La presidenta u il president da la fracziun trametta la glista da preschientscha al departament da
-finanzas e vischnancas.
-2
-Ultra da quai survegnan las fracziuns annualmain ina indemnisaziun da
-basa da 4 000 francs ed ina indemnisaziun da 300 francs per mintga commembra e commember da fracziun. Il dretg d'ina indemnisaziun da 300
-francs han er quellas commembras e quels commembers dal cussegl grond
-che n'appartegnan betg ad ina fracziun.
+
+C.
+Indemnisaziuns
 
 Lieu ed uras
 da las sesidas
@@ -879,9 +869,20 @@ da las sesidas
 Obligaziun da
 preschientscha
 
-Vestgadira
+Fracziuns
 
-16
+Art. 43
+1 1)
+Per la participaziun a sesidas da fracziun che han lieu ordaifer la sessiun vegnan pajadas a las commembras ed als commembers dal cussegl
+grond las medemas schurnadas ed indemnisaziuns da spesas e da viadi sco
+per la participaziun a sesidas da cumissiun ordaifer la sessiun (art. 41),
+dentant maximalmain per duas sesidas per sessiun. La presidenta u il president da la fracziun trametta la glista da preschientscha al departament da
+finanzas e vischnancas.
+2
+Ultra da quai survegnan las fracziuns annualmain ina indemnisaziun da
+basa da 4 000 francs ed ina indemnisaziun da 300 francs per mintga commembra e commember da fracziun. Il dretg d'ina indemnisaziun da 300
+francs han er quellas commembras e quels commembers dal cussegl grond
+che n'appartegnan betg ad ina fracziun.
 
 III.
 
@@ -912,6 +913,21 @@ la glista da preschientscha. Quella vegn serrada in'ura suenter il cumenzament d
 Commembras e commembers dal cussegl grond che n'èn betg preschents
 fin alura, perdan lur indemnisaziun da sesida, nun ch'els hajan annunzià
 ordavant lur absenza tar la presidenta u tar il president dal cussegl grond
+1
+
+1) versiun tenor PCG dals 22 d'october 2008, 297; rapport da la conferenza da las
+
+presidentas e dals presidents al cussegl grond dals 22 da settember 2008; entrà
+en vigur il 1. da november 2008
+
+16
+
+1-6-2013
+
+Urden da gestiun dal cussegl grond (UGCG)
+
+170.140
+
 cun inditgar ils motivs. L'indemnisaziun da sesida perda er quella u quel
 ch'è absent l'entir di.
 3
@@ -919,15 +935,13 @@ Sch'ina commembra u in commember è frequentamain absent durant las
 sesidas senza annunzia motivada, decida la conferenza da las presidentas e
 dals presidents suenter avair admonì ina giada davart il dretg sin il pajament da la schurnada. En cas da malsogna durant la sesida na scada il
 dretg da schurnada betg.
-1
-
 Art. 46
-Las commembras ed ils commembers dal cussegl grond han da purtar vestgadira correcta a las sesidas, la quala respecta la dignitad dal parlament.
-1-12-2012
+Las commembras ed ils commembers dal cussegl grond han da purtar ve- Vestgadira
+stgadira correcta a las sesidas, la quala respecta la dignitad dal parlament.
+Art. 46a 1)
+Ina giada per di da sesida vegn pronunziada ina curta titulaziun formala.
 
-Urden da gestiun dal cussegl grond (UGCG)
-
-170.140
+Titulaziun
 
 Art. 47
 1
@@ -948,6 +962,26 @@ A la fin da mintga sesida ha la presidenta u il president – uschenavant sco Ur
 pussaivel – da communitgar al cussegl grond l'urden dal di da la proxima
 sesida.
 
+1) integrà tenor CCG dals 23 d'avrigl 2013; PCG 2012/2013, 836; entrà en vigur il
+
+1. da zercladur 2013
+1-6-2013
+
+17
+
+170.140
+
+Entrada
+
+Tractativa
+detagliada
+
+Revegnir
+
+Segunda lectura
+
+Urden da gestiun dal cussegl grond (UGCG)
+
 2.
 
 TRACTATIVA
@@ -957,32 +991,17 @@ A.
 Andament da la procedura
 
 Art. 49
-Tar projects da leschas tracta il cussegl grond l'emprim la dumonda d'en- Entrada
-trar en la materia. Sch'i na dat naginas propostas motivadas da la regenza
+Tar projects da leschas tracta il cussegl grond l'emprim la dumonda d'entrar en la materia. Sch'i na dat naginas propostas motivadas da la regenza
 u – tar projects davart propostas da prender in conclus direct e davart iniziativas parlamentaras – da la cumissiun predeliberanta cumpetenta, po
 l'entrada en la materia vegnir concludida mo cun ina maioritad da dus
 terzs.
 Art. 50
-Sch'i vegn concludì d'entrar en la materia, passa il cussegl grond a la trac- Tractativa
-tativa d'artitgel per artitgel u da part per part. Ina prelecziun n'ha per ordi- detagliada
-nari betg lieu.
+Sch'i vegn concludì d'entrar en la materia, passa il cussegl grond a la tractativa d'artitgel per artitgel u da part per part. Ina prelecziun n'ha per ordinari betg lieu.
 Art. 51
-Suenter la finiziun da la tractativa detagliada po mintga commembra e Revegnir
+Suenter la finiziun da la tractativa detagliada po mintga commembra e
 commember proponer da revegnir a singuls artitgels u a singulas parts. Ina
-curta motivaziun da la proposta da revegnir ed ina cuntraproposta è per-
-
-1-12-2012
-
-17
-
-170.140
-
-Urden da gestiun dal cussegl grond (UGCG)
-messa; il cussegl grond decida senza ulteriura discussiun. Sch'el accepta la
+curta motivaziun da la proposta da revegnir ed ina cuntraproposta è permessa; il cussegl grond decida senza ulteriura discussiun. Sch'el accepta la
 proposta, vegnan l'artitgel u la part en dumonda tractads anc ina giada.
-
-Segunda lectura
-
 Art. 52
 Avant la votaziun finala davart in project da lescha sto la presidenta u il
 president preschentar al cussegl grond la dumonda, sch'i haja da succeder
@@ -993,6 +1012,10 @@ cussegl grond.
 B.
 Furma
 
+18
+
+Propostas
+
 Art. 53
 1
 Tut las propostas ston vegnir fatgas a bucca e ston – sin giavisch – vegnir
@@ -1000,26 +1023,25 @@ inoltradas en scrit a la presidenta u al president dal cussegl grond, a la presi
 2
 Propostas impurtantas tar projects da leschas u d'ordinaziuns duain vegnir inoltradas a la presidenta u al president da la cumissiun avant la tractativa en la cumissiun. La proponenta u il proponent po vegnir envidà a la
 sesida da cumissiun per motivar sia proposta.
+1-6-2013
+
+Urden da gestiun dal cussegl grond (UGCG)
+
+170.140
+
 3
 Sche talas propostas vegnan fatgas durant la tractativa en il cussegl
 grond, po la cumissiun pretender che quellas vegnian assegnadas ad ella
 per la predeliberaziun.
 
 C.
-Discussiun
-
-Obligaziun
-da creanza
-
-18
-
-Propostas
 
 Votums
 
 Art. 54
 1
-La presidenta u il president avra la discussiun avant mintga votaziun davart l'object suttamess. Avant l'avertura da la discussiun generala dat ella u
+La presidenta u il president avra la discussiun avant mintga votaziun da- Discussiun
+vart l'object suttamess. Avant l'avertura da la discussiun generala dat ella u
 el il pled a las rapportadras ed als rapportaders sco er a las commembras
 ed als commembers da la cumissiun. En la discussiun generala che suonda
 vegn il pled surdà en quella successiun, en la quala il pled è vegnì dumandà. In'excepziun da quai ha mo lieu a favur da rapportadras u da rapportaders e da commembras u da commembers da la regenza.
@@ -1028,14 +1050,8 @@ Sche la presidenta u il president dal cussegl grond vul sa participar a la
 discussiun, surdat ella u el il presidi a la vicepresidenta u al vicepresident.
 Art. 55
 1
-Tar tut la libertad da discussiun ha la pledadra u il pledader da s'abstegnair da tuttas expressiuns offendentas. In eventual surpassament da que-
-
-1-12-2012
-
-Urden da gestiun dal cussegl grond (UGCG)
-
-170.140
-
+Tar tut la libertad da discussiun ha la pledadra u il pledader da s'abste- Obligaziun
+gnair da tuttas expressiuns offendentas. In eventual surpassament da que- da creanza
 sta prescripziun duai vegnir admonì immediatamain da la presidenta u dal
 president (clom a l'urden).
 2
@@ -1059,27 +1075,31 @@ L'artitgel 57 resta resalvà.
 3
 Excepziuns da las restricziuns numnadas en l'alinea 1 po il cussegl grond
 concluder cun ina maioritad da dus terzs.
-4
-Las disposiziuns da quest artitgel na valan betg per il tractament da recurs.
-5
-Igl è adina permess da dumandar il pled per pretender l'observaziun da
-l'urden da gestiun, per far propostas davart l'urden u per respunder ad ina
-remartga persunala.
-Art. 57
-Sche la discussiun è a fin, ha la referenta u il referent da la cumissiun u, Pled final
-sche la discussiun n'è betg unanima, l'emprim la represchentanta u il represchentant da la minoritad ed alura la represchentanta u il represchentant da la maioritad il dretg dal pled final.
-Art. 58
-Sin proposta da la conferenza da las presidentas e dals presidents po il Debatta
-cussegl grond restrenscher la debatta ed ils votums per tractar ina fa- organisada
-tschenta.
-
-1-12-2012
+1-6-2013
 
 19
 
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
+Las disposiziuns da quest artitgel na valan betg per il tractament da recurs.
+5
+Igl è adina permess da dumandar il pled per pretender l'observaziun da
+l'urden da gestiun, per far propostas davart l'urden u per respunder ad ina
+remartga persunala.
+4
+
+Pled final
+
+Debatta
+organisada
+
+Art. 57
+Sche la discussiun è a fin, ha la referenta u il referent da la cumissiun u,
+sche la discussiun n'è betg unanima, l'emprim la represchentanta u il represchentant da la minoritad ed alura la represchentanta u il represchentant da la maioritad il dretg dal pled final.
+Art. 58
+Sin proposta da la conferenza da las presidentas e dals presidents po il
+cussegl grond restrenscher la debatta ed ils votums per tractar ina fatschenta.
 
 3.
 Introducziun
@@ -1089,9 +1109,7 @@ Pliras propostas
 Propostas
 cumponidas
 
-Votaziun tar
-fatschentas
-1. en general 1 )
+20
 
 VOTAZIUNS
 
@@ -1114,46 +1132,34 @@ er per la proposta da midada; gist uschè pauc oblighescha il consentiment
 a la proposta da midada d'affirmar la proposta principala.
 Art. 61
 Tar propostas cumponidas sto vegnir votà separadamain davart las singulas parts. Sch'ina dumonda da votaziun po vegnir dividida, ha quai da succeder, sch'ina commembra u in commember pretenda quai.
-Art. 62
-1 2)
-Durant las votaziuns ston las commembras ed ils commembers dal
-cussegl grond esser en lur plazzas. Quintar quintan mo las vuschs che vegnan dadas en l'atgna plazza.
-2 3)
-La votaziun ha lieu avertamain e cun il sistem da votaziun electronic.
-Sch'il sistem è defect ed en cas spezials po la votaziun avair lieu cun s'auzar.
-3 1)
-Las commembras ed ils commembers dal cussegl grond ston dar giu
-lur vusch (gea u na) u s'abstegnair da lur vusch.
-
-1) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
-
-2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-2) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
-
-2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-3) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
-
-2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-
-20
-
-1-12-2012
+1-6-2013
 
 Urden da gestiun dal cussegl grond (UGCG)
 
 170.140
 
-4 2)
+Art. 62
+1 2)
+Durant las votaziuns ston las commembras ed ils commembers dal Votaziun tar
+cussegl grond esser en lur plazzas. Quintar quintan mo las vuschs che ve- fatschentas
+1. en general 1 )
+gnan dadas en l'atgna plazza.
+2 3)
+La votaziun ha lieu avertamain e cun il sistem da votaziun electronic.
+Sch'il sistem è defect ed en cas spezials po la votaziun avair lieu cun s'auzar.
+3 4)
+Las commembras ed ils commembers dal cussegl grond ston dar giu
+lur vusch (gea u na) u s'abstegnair da lur vusch.
+4 5)
 En chaussas da grazia u sche 25 commembras e commembers dal cussegl grond acceptan ina dumonda correspundenta, ha la votaziun lieu en
 scrit e tras scrutini.
-5 3)
+5 6)
 Davart propostas incontestadas na vegni betg votà.
-6 4)
+6 7)
 La presidenta u il president dal cussegl grond communitgescha il resultat da la votaziun.
 7
-... 5)
-
-Art. 62a 6)
+... 8)
+Art. 62a 9)
 Il sistem da votaziun electronic dumbra ed arcuna a chaschun da mintga 2. votaziun
 votaziun las vuschs dadas sco er las abstenziuns. Il cumportament da vota- electronica
 ziun da las commembras e dals commembers dal cussegl grond sco er il
@@ -1162,14 +1168,6 @@ resultat vegnan mussads sin tavlas d'infurmaziun.
 Ils resultats da las votaziuns finalas vegnan stampads sin glistas da nums
 ed arcunads. Las glistas da nums vegnan rendidas accessiblas publicamain.
 1
-
-Art. 62b 7)
-En cas da votaziuns avertas cun s'auzar erueschan las dumbravuschs ed ils 3. votaziun
-dumbravuschs ils resultats da las votaziuns ed annunzian quels a la proto- cun s'auzar
-collista u al protocollist per mauns da la presidenta u dal president dal cussegl grond.
-Art. 63
-La presidenta u il president prenda part da la votaziun. En cas da paritad Decisiun da tagl
-da las vuschs decida ella u el, e quai senza resguardar sia vusch gia dada.
 
 1) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
 
@@ -1183,33 +1181,46 @@ da las vuschs decida ella u el, e quai senza resguardar sia vusch gia dada.
 4) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
 
 2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-5) abolì tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
+5) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
 
 2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-6) integraziun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15;
+6) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
+
+2011/2012, 1123; entrà en vigur il 1. d'avust 2012
+7) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
+
+2011/2012, 1123; entrà en vigur il 1. d'avust 2012
+8) abolì tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
+
+2011/2012, 1123; entrà en vigur il 1. d'avust 2012
+9) integraziun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15;
 
 PCG 2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-7) integraziun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15;
-
-PCG 2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-1-12-2012
+1-6-2013
 
 21
 
 170.140
 
+3. votaziun
+cun s'auzar
+
+Decisiun da tagl
+
 Urden da gestiun dal cussegl grond (UGCG)
+
+Art. 62b 1)
+En cas da votaziuns avertas cun s'auzar erueschan las dumbravuschs ed ils
+dumbravuschs ils resultats da las votaziuns ed annunzian quels a la protocollista u al protocollist per mauns da la presidenta u dal president dal cussegl grond.
+Art. 63
+La presidenta u il president prenda part da la votaziun. En cas da paritad
+da las vuschs decida ella u el, e quai senza resguardar sia vusch gia dada.
 
 4.
 Procedura
 
 Inoltraziun
 e refusaziun
-
-Tractament
-urgent
-
-22
 
 REPONDERAZIUN
 
@@ -1244,7 +1255,19 @@ Commembras e commembers dal cussegl grond, fracziuns e cumissiuns
 pon inoltrar intervenziuns parlamentaras a la presidenta u al president dal
 cussegl grond. Questas ston vegnir munidas cun ina proposta e cun ina
 curta motivaziun. La presidenta u il president dal cussegl grond las communitgescha al cussegl grond en la medema sesida.
-2
+
+1) integraziun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15;
+
+PCG 2011/2012, 1123; entrà en vigur il 1. d'avust 2012
+
+22
+
+1-6-2013
+
+Urden da gestiun dal cussegl grond (UGCG)
+
+170.140
+
 La conferenza da las presidentas e dals presidents examinescha las intervenziuns parlamentaras inoltradas areguard la furma; ella po consultar la
 regenza per quest intent. Ella las refusa, sche:
 a) ellas n'han betg la dretga furma;
@@ -1253,20 +1276,18 @@ legislatura currenta e sch'ils fatgs n'èn betg sa midads en il fratemp;
 c) la dumonda na po betg esser object d'ina intervenziun.
 3
 Sche la refusaziun na vegn betg acceptada, decida il cussegl grond definitivamain.
+2
+
 Art. 66
-Dumondas pon vegnir decleradas dal cussegl grond sco urgentas, sch'ellas vegnan inoltradas il pli tard a la sesida d'avertura d'ina sessiun.
+Dumondas pon vegnir decleradas dal cussegl grond sco urgentas, sch'el- Tractament
+urgent
+las vegnan inoltradas il pli tard a la sesida d'avertura d'ina sessiun.
 2
 Sche l'urgenza è concludida, vegn la dumonda tractada en la medema
 sessiun.
 1
 
-1-12-2012
-
-Urden da gestiun dal cussegl grond (UGCG)
-
 B.
-
-170.140
 
 Incumbensa
 
@@ -1293,28 +1314,37 @@ Ina discussiun ha lieu mo, sch'ina incumbensa vegn cumbattida da la re- Cussegli
 genza u or dal ravugl dal cussegl grond u sche la discussiun vegn concludida dal cussegl grond. Confurm al senn valan en quest cas las reglas generalas davart la durada dal pled.
 2
 Sch'i dat in connex objectiv cun ina fatschenta pendenta, pon incumbensas respundidas vegnir tractadas il medem mument.
-3
-Sch'ina incumbensa è exequida il mument da la tractativa en il cussegl
-grond, po l'incumbensa – cun l'acceptaziun – vegnir stritgada sco ademplida.
-4
-A la fin da la tractativa concluda il cussegl grond, sche l'intervenziun
-duai vegnir assegnada a la regenza u sch'ella duai vegnir refusada.
-Art. 69
-La regenza preschenta a la cumissiun da gestiun mintgamai la primavaira Rapportar, stritgar
-ina glista da las incumbensas surdadas ad ella, ma betg anc liquidadas. En e liquidar
-il rom d'in rapport davart la lavur da finanzas e da surveglianza propona la
-cumissiun da gestiun dad eventualmain stritgar incumbensas. Sch'in project da la regenza sa basa sin ina incumbensa, fa la regenza la proposta
-d'al stritgar gia en la missiva.
 
-1-12-2012
+1-6-2013
 
 23
 
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
+Sch'ina incumbensa è exequida il mument da la tractativa en il cussegl
+grond, po l'incumbensa – cun l'acceptaziun – vegnir stritgada sco ademplida.
+4
+A la fin da la tractativa concluda il cussegl grond, sche l'intervenziun
+duai vegnir assegnada a la regenza u sch'ella duai vegnir refusada.
+3
 
+Rapportar,
+stritgar e
+liquidar
+
+Art. 69 1)
+La regenza preschenta a la cumissiun da gestiun mintgamai la primavaira
+ina glista da las incumbensas surdadas ad ella, ma betg anc liquidadas.
+Davart mintga incumbensa betg anc liquidada, ch'è gia vegnida acceptada
+avant pli che 2 onns avant il di da referenza da la glista, cuntegna questa
+glista indicaziuns davart il stadi actual e davart la liquidaziun previsa. En
+il rom d'in rapport davart la lavur da finanzas e da surveglianza propona la
+cumissiun da gestiun dad eventualmain stritgar incumbensas. Sch'in
+project da la regenza sa basa sin ina incumbensa, fa la regenza la proposta
+d'al stritgar gia en la missiva.
 C.
+
 Procedura
 
 Art. 70
@@ -1330,13 +1360,44 @@ Confurm al senn valan en quest cas las reglas generalas davart la limitaziun da 
 D.
 Procedura
 
+Dumonda
+
+Ura da dumondas
+
+Art. 71
+1
+Durant mintga sessiun ha lieu in'ura da dumondas.
+2 2)
+Dumondas a la regenza ston vegnir inoltradas en scrit al secretariat dal
+cussegl grond fin il pli tard in'emna avant il cumenzament da la sessiun. Il
+secretariat dal cussegl grond las trametta vinavant a la regenza. Las dumondas inoltradas vegnan repartidas al cussegl grond al cumenzament da
+la sessiun. Ina prelecziun en il cussegl grond na vegn betg fatga.
+1) versiun tenor CCG dals 23 d'avrigl 2013; PCG 2012/2013, 836; entrà en vigur il
+
+1. da zercladur 2013
+2) versiun tenor CCG dals 23 d'avrigl 2013; PCG 2012/2013, 836; entrà en vigur il
+
+1. da zercladur 2013
+
 24
+
+1-6-2013
+
+Urden da gestiun dal cussegl grond (UGCG)
+
+170.140
+
+La regenza respunda a bucca en la medema sessiun. Dumandar anc ina
+unica giada è permess.
+3
+
+E.
 
 Proposta da prender in conclus direct
 
 Art. 72
 1
-Il cussegl grond decida en ina proxima sesida suenter l'inoltraziun d'ina
+Il cussegl grond decida en ina proxima sesida suenter l'inoltraziun d'ina Procedura
 proposta da prender in conclus direct, sche questa duai vegnir declerada
 per impurtanta e sch'ina cumissiun duai vegnir incumbensada cun la predeliberaziun.
 2
@@ -1346,39 +1407,15 @@ Las propostas da prender in conclus direct ston vegnir assegnadas a la
 regenza per prender posiziun. Il cussegl grond po fixar in termin per la posiziun da la regenza.
 
 F.
-Inoltraziun
-ed acceptaziun
-
-Ura da dumondas
-
-Art. 71
-1
-Durant mintga sessiun ha lieu in'ura da dumondas.
-2
-Dumondas a la regenza ston vegnir inoltradas en scrit al secretariat dal
-cussegl grond fin il pli tard in'emna avant il cumenzament da la sessiun. Il
-secretariat dal cussegl grond las trametta vinavant a la regenza.
-3
-La regenza respunda a bucca en la medema sessiun. Dumandar anc ina
-unica giada è permess.
-
-E.
-Procedura
-
-Dumonda
 
 Iniziativa parlamentara
 
 Art. 73
 1
+Inoltraziun
 Iniziativas parlamentaras vegnan inoltradas en scrit.
-
-1-12-2012
-
-Urden da gestiun dal cussegl grond (UGCG)
-
-170.140
-
+ed acceptaziun
+2
 Ellas ston vegnir munidas cun ina motivaziun e vegnan rendidas enconuschentas a tut las commembras ed a tut ils commembers dal cussegl grond
 suenter l'inoltraziun.
 3
@@ -1395,12 +1432,26 @@ Suenter la tractativa eruescha la presidenta u il president dal cussegl
 grond tras votaziun, sche l'iniziativa parlamentara vegn declerada sco relevanta da la maioritad da las commembras e dals commembers dal cussegl
 grond ch'èn preschents. Sche quai è il cas, vegn l'iniziativa assegnada ad
 ina cumissiun per la predeliberaziun.
-2
+
+1) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
+
+2011/2012, 1123; entrà en vigur il 1. d'avust 2012
+1-6-2013
+
+25
+
+170.140
+
+Predeliberaziun
+en la cumissiun
+
+Tractament en
+il cussegl grond
+
+Urden da gestiun dal cussegl grond (UGCG)
 
 Art. 74
-Predeliberaziun
 La cumissiun:
-en la cumissiun
 a) tracta il sboz inoltrà. Ella po proponer midadas u sbozzar ina cuntraproposta;
 b) po clamar il departament cumpetent per cooperar tar la preparaziun,
 però resta la regenza libra per sia posiziun;
@@ -1409,32 +1460,21 @@ circuls interessads, per che quels possian prender posiziun;
 d) assegna la fatschenta fin il pli tard dus onns suenter l'inoltraziun cun
 in rapport ed ina proposta al cussegl grond.
 Art. 75
-Il cussegl grond tracta il sboz e las propostas da la cumissiun sco in pro- Tractament en
-il cussegl grond
-ject da la regenza.
+Il cussegl grond tracta il sboz e las propostas da la cumissiun sco in project da la regenza.
 
 2.
+Preparaziun
+da las elecziuns
+
+Maioritad
+valaivla
 
 ELECZIUNS
 
 Art. 76
 1
-La conferenza da las presidentas e dals presidents fa ils scleriments ne- Preparaziun
-cessaris per occupar ils uffizis tenor l'artitgel 36 cifras 3 e 4 da la constitu- da las elecziuns
-ziun chantunala 2).
-
-1) versiun tenor CCG dals 18 d'avrigl 2012; M dals 27 da favrer 2012, 15; PCG
-
-2011/2012, 1123; entrà en vigur il 1. d'avust 2012
-2) DG 110.100
-
-1-12-2012
-
-25
-
-170.140
-
-Urden da gestiun dal cussegl grond (UGCG)
+La conferenza da las presidentas e dals presidents fa ils scleriments necessaris per occupar ils uffizis tenor l'artitgel 36 cifras 3 e 4 da la constituziun chantunala 1).
+2
 Propostas ston per regla vegnir inoltradas en scrit a la conferenza fin il
 pli tard dus mais avant l'elecziun. Sco documents ston vegnir agiuntads in
 curs da la vita da la persuna che candidescha sco er indicaziuns davart la
@@ -1446,17 +1486,6 @@ maletg da las pretensiuns da l'uffizi che sto vegnir occupà sco er da la persun
 Avant las elecziuns declera ina pledadra u in pledader da la conferenza
 en il plenum il resultat da l'examinaziun senza far recumandaziuns per
 l'elecziun.
-2
-
-Maioritad
-valaivla
-
-Elecziun
-
-Pliras elecziuns
-
-Dretg applitgabel
-
 Art. 77
 L'elecziun succeda tenor il princip da la maioritad absoluta.
 2
@@ -1464,18 +1493,29 @@ Sche la maioritad absoluta na vegn cuntanschida da naginas candidatas u
 da nagins candidats u sch'ella vegn cuntanschida da damain candidatas u
 candidats che quai ch'i ston vegnir elegids, ha lieu in segund scrutini liber.
 En quel decida la maioritad relativa.
-3
-En cas da paritad da las vuschs eruescha la presidenta u il president dal
-cussegl grond la persuna elegida cun trair la sort.
 1
 
+1) DG 110.100
+
+26
+
+1-6-2013
+
+Urden da gestiun dal cussegl grond (UGCG)
+
+170.140
+
+En cas da paritad da las vuschs eruescha la presidenta u il president dal
+cussegl grond la persuna elegida cun trair la sort.
+3
+
 Art. 78
-Las commembras ed ils commembers dal cussegl grond ston emplenir
+Las commembras ed ils commembers dal cussegl grond ston emplenir Elecziun
 sezs ils cedels electorals e surdar quels persunalmain a las dumbravuschs
 u als dumbravuschs.
 Art. 79
 1
-Sch'i vegnan fatgas differentas elecziuns il medem mument e sch'i n'èn
+Sch'i vegnan fatgas differentas elecziuns il medem mument e sch'i n'èn Pliras elecziuns
 betg proponids dapli candidatas e dapli candidats che quai ch'i ston vegnir
 occupads mandats, fa il cussegl grond las elecziuns en in act electoral.
 2
@@ -1484,19 +1524,8 @@ mument vegnan distribuids e rimnads communablamain.
 3
 La calculaziun da la maioritad absoluta succeda separadamain per mintga elecziun.
 Art. 80
-Dumondas che n'èn betg regladas en l'urden da gestiun dal cussegl grond
+Dumondas che n'èn betg regladas en l'urden da gestiun dal cussegl grond Dretg applitgabel
 vegnan giuditgadas confurm al senn tenor las disposiziuns da la lescha davart ils dretgs politics en il chantun Grischun 1).
-
-1) DG 150.100
-
-26
-
-1-12-2012
-
-Urden da gestiun dal cussegl grond (UGCG)
-
-170.140
-
 Art. 81
 1
 La conferenza da las presidentas e dals presidents engascha dumbra- Dumbravuschs e
@@ -1518,62 +1547,65 @@ grond la saramentaziun u l'empermischun d'uffizi da las commembras e edacommembe
 la regenza
 dals commembers da la regenza nov elegids.
 2
-Il cuntegn dal sarament sa cloma: "Vus, sco commembra elegida / commember elegì da la regenza, engirais avant Dieu d'ademplir tut las incumbensas da Voss uffizi tenor meglier savair e pudair". Ils pleds dal sarament: "Jau engir".
-3
-Il cuntegn da l'empermischun sa cloma: "Vus, sco commembras elegidas
-respectivamain commembers elegids da la regenza, empermettais d'ademplir tut las obligaziuns da Voss uffizi tenor meglier savair e pudair". Ils
-pleds da l'empermischun: "Jau empermet".
-Art. 83
-Las presidentas u ils presidents da la dretgira chantunala e da la dretgira Presidentas
-administrativa fan il sarament prescrit u l'empermischun prescritta davant edapresidents
-las dretgiras
-il cussegl grond.
-Art. 84
-Sch'ina commembra u in commember da las autoritads che sto far ses sa- Excepziuns
-rament u sia empermischun davant il cussegl grond na po betg arrivar,
-vegn la presidenta u il president dal cussegl grond a far la saramentaziun u
-l'empermischun d'uffizi davant questa autoritad tar l'entrada en uffizi.
+Il cuntegn dal sarament sa cloma: «Vus, sco commembra elegida / commember elegì da la regenza, engirais avant Dieu d'ademplir tut las incumbensas da Voss uffizi tenor meglier savair e pudair». Ils pleds dal sarament: «Jau engir».
 
-V.
+1) DG 150.100
 
-Disposiziuns finalas
-
-Art. 85
-Cun l'entrada en vigur da quest urden da gestiun vegnan abolids ils suan- Aboliziun dal
-dretg vertent
-dants relaschs:
-1)
-1. urden da gestiun dal cussegl grond dals 29 da matg 1956 ;
-1) vDG 67; CUL 1967, 358, CUL 1971, 12, CUL 1972, 6 e 116 sco er ulteriuras
-
-midadas tenor il register da la CUL
-1-12-2012
+1-6-2013
 
 27
 
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
-2.
-3.
-4.
+Il cuntegn da l'empermischun sa cloma: «Vus, sco commembras elegidas
+respectivamain commembers elegids da la regenza, empermettais d'ademplir tut las obligaziuns da Voss uffizi tenor meglier savair e pudair». Ils
+pleds da l'empermischun: «Jau empermet».
+
+3
+
+Presidentas
+e presidents
+da las dretgiras
+
+Excepziuns
+
+Art. 83
+Las presidentas u ils presidents da la dretgira chantunala e da la dretgira
+administrativa fan il sarament prescrit u l'empermischun prescritta davant
+il cussegl grond.
+Art. 84
+Sch'ina commembra u in commember da las autoritads che sto far ses sarament u sia empermischun davant il cussegl grond na po betg arrivar,
+vegn la presidenta u il president dal cussegl grond a far la saramentaziun u
+l'empermischun d'uffizi davant questa autoritad tar l'entrada en uffizi.
+
+V.
+Aboliziun dal
+dretg vertent
 
 Entrada en vigur
 
-ordinaziun davart l'indemnisaziun dals commembers e da las fracziuns dal cussegl grond dals 31 da matg 1972 1);
-reglament per la cumissiun da gestiun dal cussegl grond dals 26 da
-settember 1994 2);
-reglament per la cumissiun da giustia dal cussegl grond dals 5 d'october 1998 3).
+Disposiziuns finalas
 
+Art. 85
+Cun l'entrada en vigur da quest urden da gestiun vegnan abolids ils suandants relaschs:
+1. urden da gestiun dal cussegl grond dals 29 da matg 1956 1);
+2. ordinaziun davart l'indemnisaziun dals commembers e da las fracziuns dal cussegl grond dals 31 da matg 1972 2);
+3. reglament per la cumissiun da gestiun dal cussegl grond dals 26 da
+settember 1994 3);
+4. reglament per la cumissiun da giustia dal cussegl grond dals 5 d'october 1998 4).
 Art. 86
 Quest urden da gestiun entra en vigur il medem mument sco la lescha davart il cussegl grond.
 
-1) CUL 1972, 136, CUL 1974, 658 ed ulteriuras midadas tenor il register da la
+1) vDG 67; CUL 1967, 358, CUL 1971, 12, CUL 1972, 6 e 116 sco er ulteriuras
+
+midadas tenor il register da la CUL
+2) CUL 1972, 136, CUL 1974, 658 ed ulteriuras midadas tenor il register da la
 
 CUL
-2) CUL 1994, 3205
-3) FUC 2000, 658 e CUL 2003, 1490
+3) CUL 1994, 3205
+4) FUC 2000, 658 e CUL 2003, 1490
 
 28
 
-1-12-2012
+1-6-2013
