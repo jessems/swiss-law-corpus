@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "2"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/56293/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/56295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10593"
 format: "pdf"
 ---
 
 Nr. 2
 Bürgerrechtsgesetz
-vom 21. November 1994* (Stand 1. Januar 2013)
+vom 21. November 1994* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom
@@ -195,9 +195,7 @@ Einbezug minderjähriger Kinder 10
 Minderjährige Kinder werden auf Gesuch hin in die Einbürgerung der Eltern einbezogen, wenn sie unter deren elterlicher Sorge stehen. 11
 
 2
-
 Üben die Eltern die elterliche Sorge gemeinsam aus, bedarf der Einbezug in die Einbürgerung der Zustimmung beider Elternteile. 12
-
 3
 
 Die Gemeinde kann von der Zustimmung eines Elternteils gemäss Absatz 2 absehen,
@@ -512,6 +510,7 @@ Stellungnahmen ohne unmittelbaren Entscheidcharakter gemäss Bundesgesetz, namen
 Bundesgesetz),
 – Zustimmung zur Nichtigerklärung einer Einbürgerung (Artikel 41 Absatz 1 Bundesgesetz),
 – Zustimmung zum Entzug des Schweizer Bürgerrechts (Artikel 48 Bundesgesetz).
+
 1
 
 2
@@ -550,7 +549,7 @@ Gegen Entscheide der Gemeindeversammlung, des Gemeindeparlaments, des Gemeindera
 2
 
 Entscheide des Justiz- und Sicherheitsdepartementes und Beschwerdeentscheide des
-Regierungsrates sind mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht anfechtbar.
+Regierungsrates sind mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht 33 anfechtbar.
 
 § 36
 
@@ -562,14 +561,14 @@ V. Schlussbestimmungen
 
 Aufhebung von Erlassen
 
-Alle diesem Gesetz widersprechenden Vorschriften, insbesondere das Bürgerrechtsgesetz vom 29. Dezember 1922 33 und die sich darauf beziehende Verordnung 34, sowie das
+Alle diesem Gesetz widersprechenden Vorschriften, insbesondere das Bürgerrechtsgesetz vom 29. Dezember 1922 34 und die sich darauf beziehende Verordnung 35, sowie das
 Gesetz über die Einführung des Bundesgesetzes über Erwerb und Verlust des Schweizer
-Bürgerrechts vom 9. Oktober 1956 35 werden aufgehoben.
+Bürgerrechts vom 9. Oktober 1956 36 werden aufgehoben.
 
 § 38
 
 Änderung des Gemeindegesetzes
-Das Gemeindegesetz vom 9. Oktober 1962 36 wird wie folgt geändert:
+Das Gemeindegesetz vom 9. Oktober 1962 37 wird wie folgt geändert:
 
 § 40 Unterabsatz 1d
 wird aufgehoben.
@@ -585,12 +584,15 @@ behalten.
 Fassung gemäss Änderung des Gesetzes über die Verwaltungsrechtspflege vom 16. Juni 2008, in Kraft
 seit dem 1. Januar 2009 (G 2008 333).
 33
-G X 487 (SRL Nr. 2)
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 34
-V XV 647 (SRL Nr. 3)
+G X 487 (SRL Nr. 2)
 35
-G XV 164 (SRL Nr. 4)
+V XV 647 (SRL Nr. 3)
 36
+G XV 164 (SRL Nr. 4)
+37
 SRL Nr. 150
 
 Nr. 2
@@ -607,13 +609,13 @@ sind, werden nach diesem Gesetz beurteilt.
 
 Inkrafttreten
 
-Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 37.
+Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 38.
 
 Luzern, 21. November 1994
 Im Namen des Grossen Rates
 Der Präsident: Anton F. Steffen
 Der Staatsschreiber: Viktor Baumeler
 
-37
+38
 
 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325).
