@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/62215/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/62216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 25a
 Verordnung
 zum Registergesetz (Registerverordnung)
-vom 27. November 2009* (Stand 1. Januar 2013)
+vom 27. November 2009* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -156,11 +156,15 @@ Der Staatsschreiber: Markus Hodel
 
 SRL Nr. 28c
 
+4
+
+Nr. 25a
+
 Nr. 25a
 
 5
-Anhang 11
 
+Anhang 11
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
 A1-1 Merkmalsgruppen
@@ -179,8 +183,6 @@ M5
 
 M6
 
-M7
-
 Gemeindenummer und -name des Bundesamts für Statistik
 
 X
@@ -195,6 +197,7 @@ X
 
 X
 
+M7
 X
 
 Amtlicher Name (Nachname)
@@ -404,10 +407,9 @@ X
 X
 
 X
+X
 
 Staatsangehörigkeit
-
-X
 
 X
 
@@ -651,7 +653,7 @@ X
 
 X = Berechtigung
 
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 333).
+Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 6
 
@@ -741,17 +743,13 @@ Merkmalsgruppe
 Stellen
 
 Identifikatoren
-AHVN EGID
-
-EWID
+AHVN EGID EWID
 
 Ereignisgruppen
 
 Raum
 
-Historie
-
-Export
+Historie Export
 
 Abo
 
@@ -836,7 +834,9 @@ Zentrale Statistikstelle und registerführende Stelle
 
 Gemeinden
 
-Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
+E
+Departemente/Dienststellen
+(DS)/Abteilungen/öffentlich-rechtliche Anstalten
 Bau-, Umwelt- und Wirtschaftsdepartement
 DS Landwirtschaft und Wald
 
@@ -951,10 +951,15 @@ X
 X
 
 Bildungs- und Kulturdepartement
-DS Volksschulbildung
+
+D Volksschulbildung
+DS
 DS Gymnasialbildung
+
 DS Berufs- und Weiterbildung
 DS Berufs- und Weiterbildung: Fachstelle Stipendien
+
+D
 Finanzdepartement
 DS Finanzen
 
@@ -996,6 +1001,7 @@ X
 
 X
 
+Gesundheits- und Sozialdepartement
 DS Gesundheit
 DS Lebensmittelkontrolle und Veterinärwesen:
 Veterinärwesen
@@ -1315,6 +1321,9 @@ X
 X
 
 DS Militär, Zivilschutz und Justizvollzug: Militär
+DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
+DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
+Bewährungsdienste
 
 M2
 
@@ -1333,10 +1342,6 @@ KT
 X
 
 X
-
-DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
-DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
-Bewährungsdienste
 
 M7
 
@@ -1374,53 +1379,36 @@ X
 
 –
 
-Handelsregisteramt
+Staatsanwaltschaft
 
 M4
+M2
 
 –
+X
 
 –
+X
 
+–
 –
 
 B
-
-KT
-
-X
-
-–
-
-–
-
-Staatsanwaltschaft
-
-M2
-
-X
-
-X
-
-–
-
 A, B, E
 
 KT
+KT
 
 X
-
 X
 
+–
+X
+
+–
 X
 
 Gebäudeversicherung Luzern
-
-Gesundheits- und Sozialdepartement
-
-–
-
-Justiz- und Sicherheitsdepartement
 
 M7
 
@@ -1440,27 +1428,7 @@ KT
 
 –
 
-Obergericht
-
-M2
-
-X
-
-–
-
-–
-
-B, E
-
-KT
-
-X
-
-–
-
-–
-
-Verwaltungsgericht
+Kantonsgericht
 
 M2
 
@@ -1560,6 +1528,18 @@ KT
 
 –
 
+D
+
+D
+
+–
+
+Justiz- und Sicherheitsdepartement
+
+Handelsregisteramt
+
+M
+
 Gerichte
 
 – = keine Berechtigung
@@ -1579,8 +1559,8 @@ X = Berechtigung
 8
 
 Nr. 25a
-Anhang 2 1
 
+Anhang 2 2
 Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister
 (§ 10 Registergesetz, § 4 Registerverordnung)
 A2-1 Merkmalsgruppen
@@ -2100,6 +2080,23 @@ X
 
 –
 
+Gemeindenummer und -name des Bundesamts für Statistik
+
+Gebäude
+
+Wohnungen
+
+2
+
+Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
+
+X = Berecht
+
+Nr. 25a
+
+9
+
+Bauprojekte und Baustatistik
 Angaben zu Bauprojekten
 
 X
@@ -2128,24 +2125,9 @@ X
 
 –
 
-Gemeindenummer und -name des Bundesamts für Statistik
-
-Gebäude
-
-Wohnungen
-
-Bauprojekte und Baustatistik
-
 – = keine Berechtigung
-1
 
 X = Berechtigung
-
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 333).
-
-Nr. 25a
-
-9
 
 A2-2 Ereignisgruppen
 Ereignisgruppen
@@ -2193,9 +2175,7 @@ Merkmalsgruppe
 Stellen
 
 Identifikatoren
-EGID
-
-EWID
+EGID EWID
 
 Ereignisgruppen
 
@@ -2278,6 +2258,7 @@ Zentrale Statistikstelle und registerführende Stelle
 
 Gemeinden
 
+B
 Departemente/Dienststellen(DS)/Abteilungen/öffentlich-rechtliche Anstalten
 Bau-, Umwelt- und Wirtschaftsdepartement
 DS Landwirtschaft und Wald
@@ -2354,6 +2335,9 @@ X
 X
 
 DS Umwelt und Energie
+DS Verkehr und Infrastruktur (vif): Planung Strassen,
+Lärmschutz
+DS vif: Naturgefahren
 
 M2
 
@@ -2371,9 +2355,6 @@ X
 
 –
 
-DS Verkehr und Infrastruktur (vif): Planung Strassen,
-Lärmschutz
-
 M5
 
 X
@@ -2389,8 +2370,6 @@ KT
 X
 
 –
-
-DS vif: Naturgefahren
 
 M5
 
@@ -2459,7 +2438,8 @@ X
 X
 
 IV-Stelle Luzern
-DS Lebensmittelkontrolle und Veterinärwesen:
+D Lebensmittelkontrolle und Veterinärwesen:
+DS
 Veterinärwesen
 
 M4
@@ -2494,7 +2474,9 @@ X
 
 –
 
-Luzerner Polizei
+D
+Luzerner
+Polizei
 
 M4
 
@@ -2548,7 +2530,9 @@ X
 
 X
 
-Gebäudeversicherung Luzern
+A
+Gebäudeversicherung
+Luzern
 
 M2
 
@@ -2566,7 +2550,7 @@ X
 
 X
 
-Verwaltungsgericht
+Kantonsgericht
 
 M4
 
@@ -2638,6 +2622,8 @@ KT
 
 –
 
+D
+
 Bildungs- und Kulturdepartement
 DS Hochschulbildung und Kultur: Denkmalpflege
 Finanzdepartement
@@ -2648,6 +2634,8 @@ Justiz- und Sicherheitsdepartement
 
 Gerichte
 
+L
+
 – = keine Berechtigung
 
 X = Berechtigung
@@ -2656,18 +2644,20 @@ X = Berechtigung
 (2) Eidgenössischer Gebäudeidentifikator
 (3) Eidgenössischer Wohnungsidentifikator
 (4) Bezug von Ereignismeldungen gemäss Anhang A2-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
-(5) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
+(5)
+K Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
 (6) Historie: Berechtigung, bisherige Verläufe eines Gebäudes oder einer Wohnung auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 (7) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (8) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
+X = Berecht
+
 Nr. 25a
 
 11
-Anhang 3 1
 
-Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister
-(§ 11 Registergesetz, § 4 Registerverordnung)
+Anhang 33
+Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz; § 4 Registerverordnung)
 A3-1 Merkmalsgruppen
 Merkmale (ohne Identifikatoren)
 
@@ -2824,6 +2814,10 @@ X
 
 –
 
+Gemeindenummer und -name des Bundesamts für Statistik
+
+Unternehmen
+
 Institutioneller Sektor
 
 X
@@ -2932,6 +2926,8 @@ X
 
 X
 
+Örtliche Einheiten (Arbeitsstätten)
+
 Kontaktadresse, Telefonnummer
 
 X
@@ -2979,17 +2975,13 @@ X
 X
 
 X
+–
+
+X
 
 Betriebstyp
 
 X
-
-X
-
-–
-
-–
-
 –
 
 Wirtschaftlicher Status
@@ -3016,18 +3008,14 @@ X
 
 X
 
+X
+
+X
+–
+
+X
+
 Saisonale Tätigkeit
-
-X
-
-X
-
-X
-
-–
-
-–
-
 Beschäftigtengrössenklasse
 
 X
@@ -3040,6 +3028,27 @@ X
 
 X
 
+–
+–
+X (G 2013
+Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1.X Juni 2013
+187).
+
+–
+
+3
+
+X = Berecht
+
+–
+
+–
+
+12
+
+Nr. 25a
+
+Statistische Informationen
 Anzahl Beschäftigte
 
 X
@@ -3068,47 +3077,30 @@ Angaben zu den Landwirtschafts- und Forstbetrieben
 
 X
 
-X
+–
 
 –
 
+X
+
+X
 –
 
 –
 
 Andere
 
-X
-
 –
 
 –
 
 –
-
-–
-
-Gemeindenummer und -name des Bundesamts für Statistik
-
-Unternehmen
-
-Örtliche Einheiten (Arbeitsstätten)
-
-Statistische Informationen
 
 – = keine Berechtigung
 
-1
+A3-2
 
 X = Berechtigung
-
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 333).
-
-12
-
-Nr. 25a
-
-A3-2
 
 Ereignisgruppen
 
@@ -3143,9 +3135,11 @@ C
 Änderung statistischer und technischer Merkmale
 
 Nr. 25a
+
 A3-3
 
 13
+
 Zugriffsberechtigung Stellen
 Merkmalsgruppe
 
@@ -3219,11 +3213,10 @@ X
 Gemeinden
 Einwohnerkontrolle, Steueramt
 
+E
 Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 Bau-, Umwelt- und Wirtschaftsdepartement
 DS Landwirtschaft und Wald
-DS Raumentwicklung, Wirtschaftsförderung
-und Geoinformation (rawi): Raumplanung
 
 M2
 
@@ -3242,6 +3235,9 @@ X
 X
 
 X
+
+DS Raumentwicklung, Wirtschaftsförderung
+und Geoinformation (rawi): Raumplanung
 
 M5
 
@@ -3262,6 +3258,7 @@ X
 X
 
 DS rawi: Bewilligungs- und Koordinationszentrale
+D
 
 M3
 
@@ -3274,6 +3271,8 @@ X
 –
 
 KT
+
+–
 
 –
 
@@ -3303,33 +3302,33 @@ DS rawi: Geoinformation und Vermessung
 
 M5
 
+X
+X
+
+X
+X
+
+A, B
+A, B
+
+KT
+KT
+
+–
+X
+
+X
+X
+
+X
+–
+
 DS Umwelt und Energie
 
 M3
 
 X
 X
-
-X
-X
-
-X
-X
-
-A, B
-A, B
-
-KT
-KT
-
-–
-X
-
-X
-X
-
-X
-–
 
 DS Verkehr und Infrastruktur (vif): Naturgefahren
 
@@ -3392,12 +3391,6 @@ X
 
 X
 
-DS Gesundheit
-DS Lebensmittelkontrolle und Veterinärwesen:
-Lebensmittelkontrolle
-DS Lebensmittelkontrolle und Veterinärwesen:
-Veterinärwesen
-
 M4
 
 X
@@ -3437,6 +3430,7 @@ X
 M3
 
 X
+M
 
 X
 
@@ -3493,6 +3487,7 @@ X
 –
 
 DS wira: Stab Support
+D
 
 M3
 
@@ -3592,6 +3587,7 @@ Luzerner Polizei
 M3
 
 X
+M
 
 X
 
@@ -3647,28 +3643,7 @@ X
 
 X
 
-Gerichte
-Obergericht
-
-M4
-
-X
-
-X
-
-–
-
-–
-
-KT
-
-X
-
-–
-
-–
-
-Verwaltungsgericht
+Kantonsgericht
 
 M4
 
@@ -3728,11 +3703,17 @@ X
 
 –
 
-–
-
 Bildungs- und Kulturdepartement
 
 Gesundheits- und Sozialdepartement
+
+D
+DS Gesundheit
+DS Lebensmittelkontrolle und Veterinärwesen:
+Lebensmittelkontrolle
+DS Lebensmittelkontrolle und Veterinärwesen:
+Veterinärwesen
+D
 
 –
 
@@ -3740,7 +3721,11 @@ Gesundheits- und Sozialdepartement
 
 Justiz- und Sicherheitsdepartement
 
+Gerichte
+
 – = keine Berechtigung
+
+L
 
 X = Berechtigung
 
@@ -3749,8 +3734,13 @@ X = Berechtigung
 (3) BUR-Nummer: Betriebsidentifikator der örtlichen Einheit im Betriebs- und Unternehmensregister (BUR)
 (4) Eidgenössischer Gebäudeidentifikator
 (5) Bezug von Ereignismeldungen gemäss Anhang A3-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
+
+K
+
 (6) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
+
 (7) Historie: Berechtigung, bisherige Verläufe eines Unternehmens oder Betriebs auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
-
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
+
+X = Berecht
