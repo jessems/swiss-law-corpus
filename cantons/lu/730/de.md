@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "730"
 title: "Enteignungsgesetz"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/60321/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/60322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11409"
 format: "pdf"
 ---
 
 Nr. 730
 Enteignungsgesetz
-vom 29. Juni 1970* (Stand 1. September 2012)
+vom 29. Juni 1970* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969 1, 2
@@ -261,6 +261,7 @@ SR 210
 Massgebend sind vor allem das Gesetz über die Unterstützung der Bodenverbesserungen vom
 14. Mai 1957 (SRL Nr. 920) sowie das Gesetz betreffend Güterzusammenlegungen und Siedelungen
 vom 14. Juli 1930 (SRL Nr. 922).
+
 5
 
 6
@@ -275,9 +276,11 @@ Nr. 730
 Bei der Schätzung des Verkehrswertes von Grundstücken ist den zur Zeit der Planauflage bestehenden öffentlich-rechtlichen Eigentumsbeschränkungen, den Dienstbarkeiten
 mit Ausnahme der Nutzniessung und den im Grundbuch vorgemerkten Miet- und Pachtrechten Rechnung zu tragen.
 2
+
 Sind andere persönliche Rechte, wie Vorkaufs-, Rückkaufs- und Kaufsrechte, im
 Grundbuch vorgemerkt, so ist der Betrag der nach § 22 den persönlich Berechtigten zu
 entrichtenden Entschädigung vom Verkehrswert des Grundstückes abzuziehen.
+
 3
 
 Sind solche Rechte ohne Zustimmung der im Range vorgehenden Grundpfand- und
@@ -597,20 +600,21 @@ Der Kantonsrat 18 wählt auf die Amtsdauer der richterlichen Behörden eine Sch�
 Mitgliedern und sieben Ersatzmitgliedern. Er kann bei Bedarf einen weiteren Vizepräsidenten wählen. 19
 2
 
-Das Verwaltungsgericht 20 wählt nach Bedarf einen oder mehrere Sekretäre.
+Das Kantonsgericht 20 wählt nach Bedarf einen oder mehrere Sekretäre.
 
 3
 
-Die Schätzungskommission steht unter der Aufsicht des Verwaltungsgerichtes 21.
+Die Schätzungskommission steht unter der Aufsicht des Kantonsgerichtes.
 
-§ 38a 22
+§ 38a 21
 
 b. Vereidigung
 
 1
 
 Der Präsident der Schätzungskommission legt den Amtseid oder das Amtsgelübde vor
-dem Verwaltungsgericht ab.
+dem Kantonsgericht ab.
+
 2
 
 Der Vizepräsident, die Mitglieder, die Ersatzmitglieder und die Sekretäre der Schätzungskommission legen den Amtseid oder das Amtsgelübde vor dem Präsidenten ab.
@@ -620,7 +624,7 @@ Die Vereidigung erfolgt bei Amtsantritt.
 
 4
 
-Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. 23
+Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. 22
 
 18
 
@@ -629,14 +633,11 @@ Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 2
 19
 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 20
-Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde der Ausdruck
-«Obergericht» durch «Verwaltungsgericht» ersetzt.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde in den §§ 38, 38a, 39, 40a, 41, 58, 59, 87 und 89 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 21
-Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde der Ausdruck
-«Obergericht» durch «Verwaltungsgericht» ersetzt.
-22
 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-23
+22
 Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 288).
 
 12
@@ -644,30 +645,29 @@ Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 
 § 39
 
 Nr. 730
-c. Zusammensetzung im Einzelfall 24
+c. Zusammensetzung im Einzelfall 23
 
 1
 
 Die Schätzungskommission verhandelt grundsätzlich in Dreierbesetzung. Dazu gehören der Präsident und zwei von ihm für den einzelnen Fall bezeichnete Mitglieder. Der
 Präsident kann zwei weitere Mitglieder beiziehen, sofern der zu beurteilende Sachverhalt dies erfordert.
-
 2
 Für den Ausstand gelten die Vorschriften des Verwaltungsrechtspflegegesetzes mit
 folgenden Abweichungen:
 a. Der Präsident gibt den Parteien die Zusammensetzung der Schätzungskommission
 bekannt und weist darauf hin, dass sie Ausstandsgründe bei ihm innert 10 Tagen geltend machen können.
 b. Über Ausstandsbegehren entscheidet der Präsident. Liegen gegen ihn selber Ausstandsbegehren vor, so entscheidet der Vizepräsident oder bei dessen Verhinderung
-das amtsälteste Mitglied der Schätzungskommission. 25
+das amtsälteste Mitglied der Schätzungskommission. 24
 3
 
-Sind sowohl der Präsident wie der Vizepräsident an der Ausübung ihres Amtes verhindert, so ernennt das Verwaltungsgericht 26 einen Stellvertreter.
+Sind sowohl der Präsident wie der Vizepräsident an der Ausübung ihres Amtes verhindert, so ernennt das Kantonsgericht einen Stellvertreter.
 4
 Im Einverständnis der Parteien entscheidet der Präsident der Schätzungskommission
 allein. Für die Weiterziehung gelten die §§ 41, 58 und 59.
 
 § 40
 
-d. Zuständigkeit 27
+d. Zuständigkeit 25
 
 1
 
@@ -686,63 +686,60 @@ h. Rückforderungsrecht des Enteigneten und die damit zusammenhängenden Begehre
 i. alle anderen Begehren, die der Schätzungskommission in diesem Gesetz oder durch
 Vereinbarung zum Entscheid übertragen werden.
 
-24
+2
+
+Sind der Schätzungskommission in anderen Gesetzen weitere Aufgaben übertragen, so
+gelten, unter Vorbehalt abweichender Vorschriften, sinngemäss die Bestimmungen dieses Gesetzes.
+
+23
 
 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde Absatz 2 neu gefasst, und in Absatz 3 wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt.
-26
-Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde Absatz 2 neu gefasst, und in Absatz 3 wurde der Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt.
-27
-Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 25
+Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+24
 
 Nr. 730
 
 13
 
-2
-Sind der Schätzungskommission in anderen Gesetzen weitere Aufgaben übertragen, so
-gelten, unter Vorbehalt abweichender Vorschriften, sinngemäss die Bestimmungen dieses Gesetzes.
 3
 Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid
-ist rekursfähig 28.
+ist rekursfähig 26.
 
-§ 40a 29
+§ 40a 27
 
 Leistungsauftrag
-
+Die Schätzungskommission gibt sich jährlich einen Leistungsauftrag. Dieser ist vom
+Kantonsgericht zu genehmigen.
 1
 
-Die Schätzungskommission gibt sich jährlich einen Leistungsauftrag. Dieser ist vom
-Verwaltungsgericht zu genehmigen.
 2
+
 Der Leistungsauftrag umfasst insbesondere
 a. die zu erbringenden Leistungen;
 b. die bei jeder Leistung zu erreichenden Ziele und Leistungszahlen;
 c. das zur Verfügung stehende Globalbudget;
 d. die allgemeinen Rahmenbedingungen.
 3
-
 Der Leistungsauftrag hat gegenüber dem Kantonsrat informativen Charakter, ausgenommen das Globalbudget, das der Kantonsrat beschliesst.
 
-§ 40b 30
+§ 40b 28
 
 Controlling
 
 Die Schätzungskommission nimmt das Controlling eigenständig wahr.
 
-§ 41 31
+§ 41 29
 
-Verwaltungsgericht
-
+Kantonsgericht
 Die Entscheide der Schätzungskommission können mit Verwaltungsgerichtsbeschwerde
-beim Verwaltungsgericht angefochten werden.
+beim Kantonsgericht angefochten werden.
 
 § 42
 
 II. Gemeinsame Vorschriften
 1. Anzahl Rechtsschriften
-
 Die Rechtsschriften sind in je einer Ausfertigung für die Schätzungsbehörde und für jede Gegenpartei einzureichen. Haben mehrere Gegenparteien den gleichen Vertreter bestimmt, so genügt für sie eine einzige Ausfertigung.
 
 § 43
@@ -750,15 +747,16 @@ Die Rechtsschriften sind in je einer Ausfertigung für die Schätzungsbehörde u
 2. Sistierung
 
 Im Interesse der zuverlässigen Ermittlung des Tatbestandes können die Schätzungsbehörden das Verfahren ganz oder teilweise sistieren.
-28
+
+26
 
 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), ist der Ausdruck «rekursfähig» überholt; neue Bezeichnung: «beschwerdefähig».
 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-30
+28
 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-31
-Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 29
+Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+27
 
 14
 
@@ -781,7 +779,7 @@ den Bestand des Rechtes der Schätzungsbehörde anheimstellen, sofern sich diese
 einverstanden erklärt. Gegen den Entscheid sind auch in dieser Hinsicht die Rechtsmittel
 dieses Gesetzes gegeben.
 
-§ 45 32
+§ 45 30
 § 46
 
 5. Neue Parteianbringen
@@ -824,7 +822,7 @@ Der Entscheid hat die Wirkung eines gerichtlichen Urteils.
 
 Die Ausfertigung soll enthalten:
 a. die Namen der mitwirkenden Richter und Parteien;
-32
+30
 
 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
@@ -856,7 +854,7 @@ Schätzungsverfahrens über die Entschädigung abgeschlossen werden, bedürfen z
 Gültigkeit der schriftlichen Form. Sie sind dem Präsidenten der Schätzungskommission
 mitzuteilen.
 
-§ 50 33
+§ 50 31
 
 Verwaltungsrechtspflegegesetz
 Soweit dieses Gesetz das Schätzungsverfahren nicht selber ordnet, sind die Vorschriften
@@ -890,9 +888,9 @@ der Entschädigung ermächtigt, wenn er nachweist, dass sonst für den Enteigner
 Dem Gesuch ist zu entsprechen, wenn die Beurteilung der Ansprüche des Enteigneten
 trotz der Besitzergreifung noch möglich ist. Die Schätzungskommission hat die zu diesem Zweck erforderlichen Massnahmen (Photographien, Skizzen usw.) anzuordnen.
 
-33
+31
 
-Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem I. Januar 1973 (SRL Nr. 40).
+Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 
 16
 
@@ -908,7 +906,7 @@ Summe oder zu beidem verhalten werden. Die Abschlagszahlungen sind gemäss den �
 Der Enteigner hat für den aus der vorzeitigen Besitzeseinweisung entstehenden Schaden vollen Ersatz zu leisten.
 5
 
-... 34
+... 32
 
 § 53
 
@@ -952,7 +950,7 @@ Schätzungsverfahrens noch angemeldet werden:
 a. wenn ein Berechtigter den Nachweis leistet, dass ihm oder seinem Vertreter die
 Anmeldung seiner Ansprüche wegen unverschuldeter Hindernisse nicht möglich
 war;
-34
+32
 
 Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
@@ -1026,9 +1024,9 @@ hierüber Aufschluss zu geben.
 
 Der Präsident kann über alle oder einzelne Streitpunkte einen Schriftenwechsel anordnen, wobei der Enteignete als Kläger aufzutreten hat. Der Präsident bestimmt den Umfang des Schriftenwechsels und die Fristen.
 
-§ 58 35
+§ 58 33
 
-IV. Besondere Vorschriften für das Verfahren vor Verwaltungsgericht
+IV. Besondere Vorschriften für das Verfahren vor Kantonsgericht
 1. Rechtsmittel allgemein
 
 1
@@ -1042,14 +1040,14 @@ c. die Aufsichtsbeschwerde.
 Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes, soweit
 § 59 und die Bestimmungen dieses Abschnittes nichts Abweichendes vorschreiben.
 
-§ 59 36
+§ 59 34
 
 2. Verwaltungsgerichtsbeschwerde
 
 1
 
 Die Verwaltungsgerichtsbeschwerde ist zulässig gegen Endentscheide und selbständig
-anfechtbare Zwischenentscheide der Schätzungskommission und ihres Präsidenten. 37
+anfechtbare Zwischenentscheide der Schätzungskommission und ihres Präsidenten. 35
 2
 Zur Verwaltungsgerichtsbeschwerde sind neben den Hauptparteien auch die Grundpfandgläubiger, Grundlastberechtigten und Nutzniesser als Nebenparteien berechtigt,
 soweit sie sich am Verfahren beteiligt haben.
@@ -1058,19 +1056,19 @@ soweit sie sich am Verfahren beteiligt haben.
 Neue Begehren sind zulässig, soweit sie nachweisbar nicht schon vor der Schätzungskommission gestellt werden konnten.
 4
 
-Hat nur eine Partei Verwaltungsgerichtsbeschwerde eingereicht, so kann die Gegenpartei innert 10 Tagen seit Empfang der Beschwerdeschrift beim Verwaltungsgericht
-schriftlich Anträge stellen, wie wenn sie selbständig den Weiterzug erklärt hätte. Die
-Begründung dieser Anschlussbeschwerde ist mit der Vernehmlassung zur Hauptbeschwerde zu verbinden. Die Anschlussbeschwerde fällt dahin, wenn die Hauptbeschwerde zurückgezogen oder wenn nicht darauf eingetreten wird.
+Hat nur eine Partei Verwaltungsgerichtsbeschwerde eingereicht, so kann die Gegenpartei innert 10 Tagen seit Empfang der Beschwerdeschrift beim Kantonsgericht schriftlich
+Anträge stellen, wie wenn sie selbständig den Weiterzug erklärt hätte. Die Begründung
+dieser Anschlussbeschwerde ist mit der Vernehmlassung zur Hauptbeschwerde zu verbinden. Die Anschlussbeschwerde fällt dahin, wenn die Hauptbeschwerde zurückgezogen oder wenn nicht darauf eingetreten wird.
 5
 
-Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
 
+33
+34
 35
-36
-37
 
-Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem I. Januar 1973 (SRL Nr. 40).
-Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem I. Januar 1973 (SRL Nr. 40).
+Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
 Nr. 730
@@ -1106,6 +1104,7 @@ II. Bezahlung
 Die Entschädigungen für die Enteignung eines Grundstückes, eines beschränkten dinglichen Rechtes sowie für den Minderwert des verbleibenden Teils eines Grundstückes
 sind zuhanden der Berechtigten beim Grundbuchamt zu bezahlen, in dessen Kreis das
 Grundstück oder die grössere Fläche mehrerer beanspruchter Grundstücke liegt. Gleichzeitig sind die Urkunden vorzulegen, die diese Entschädigungen rechtskräftig festsetzen.
+
 2
 
 Die Entschädigung für die weitern dem Enteigneten verursachten Nachteile sowie die
@@ -1128,9 +1127,9 @@ Absatz 1.
 § 63
 
 Nr. 730
-IV. Ausschluss von Handänderungssteuern 38
+IV. Ausschluss von Handänderungssteuern 36
 
-Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteuern 39
+Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteuern 37
 erhoben werden. Dies gilt auch bei gütlichen Einigungen über die Entschädigung nach
 den §§ 49 und 57 Absatz 2.
 
@@ -1171,22 +1170,24 @@ Der Grundbuchverwalter fordert alle Grundpfand-, Grundlast- und Nutzniessungsber
 für Zinsen und Kosten, unter Beilage der Urkunden anzumelden. Die Aufforderung ist
 mit der Androhung zu verbinden, dass die Nichtangemeldeten von der Verteilung insoweit ausgeschlossen werden, als ihre Rechte nicht aus den öffentlichen Büchern ersichtlich sind, und dass die Betreffnisse bis zur Einreichung der Urkunden hinterlegt werden.
 
-38
+36
 
 Gemäss Gesetz über die Handänderungssteuer vom 28. Juni 1983, in Kraft seit dem 1. Januar 1984
 (SRL Nr. 645), wurde der Ausdruck «Handänderungsgebühren» durch «Handänderungssteuern» ersetzt.
 Gemäss Gesetz über die Handänderungssteuer vom 28. Juni 1983, in Kraft seit dem 1. Januar 1984
 (SRL Nr. 645), wurde der Ausdruck «Handänderungsgebühren» durch «Handänderungssteuern» ersetzt.
 
-39
+37
 
 Nr. 730
 
 21
 
 3
+
 Den aus dem Grundbuch ersichtlichen Berechtigten werden, wenn sie einen bekannten
 Wohnsitz oder in der Schweiz einen Vertreter haben, mit eingeschriebenem Brief Abzüge der Bekanntmachung zugestellt.
+
 4
 
 Sofern die Beteiligten genau bestimmbar sind, kann die Fristansetzung durch persönliche Mitteilung mit eingeschriebenem Brief erfolgen.
@@ -1225,7 +1226,6 @@ Das Grundbuchamt nimmt nach der Verteilung die notwendigen Abänderungen und
 Löschungen im Grundbuch sowie die Berichtigung oder die Entkräftung der Pfandtitel
 vor.
 2
-
 Ist ein Pfandtitel nicht eingereicht worden, so werden die erforderlichen Änderungen
 und Löschungen im Grundbuch trotzdem vorgenommen und den Beteiligten durch öffentliche Bekanntmachung und, wenn deren Name und Wohnort bekannt sind, auch
 durch eingeschriebenen Brief zur Kenntnis gebracht mit der Anzeige, dass die Veräusserung oder Verpfändung des Titels ohne Berücksichtigung des Ausfalles strafbar ist.
@@ -1416,6 +1416,7 @@ lich aufgehoben oder erheblich gemildert wird. Bei Handänderungen geht die Rüc
 
 Bei der Festsetzung des Zeitpunktes und der Höhe der Rückerstattung ist auf die Verhältnisse des Betroffenen Rücksicht zu nehmen. Wo Gründe der Billigkeit es rechtfertigen, kann das Gemeinwesen mit der Rückforderung bis spätestens zum Zeitpunkt der
 Realisierung des erwirkten Vorteils durch Veräusserung oder Überbauung zuwarten.
+
 3
 Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch
 anmerken zu lassen.
@@ -1441,14 +1442,14 @@ Die in diesem Gesetz vorgesehenen amtlichen Zustellungen haben mit eingeschriebe
 2
 
 Wohnt der Empfänger nicht in der Schweiz und hat er daselbst trotz Aufforderung keinen Vertreter bestellt, oder ist sein Aufenthaltsort unbekannt, so wird die zuzustellende
-Urkunde bei der Gemeinde, in deren Gebiet der Gegenstand der Enteignung liegt, hinterlegt und dies öffentlich bekanntgemacht; die Fristen beginnen mit der Bekanntmachung zu laufen. 40
+Urkunde bei der Gemeinde, in deren Gebiet der Gegenstand der Enteignung liegt, hinterlegt und dies öffentlich bekanntgemacht; die Fristen beginnen mit der Bekanntmachung zu laufen. 38
 
-§ 86 41
+§ 86 39
 
 II. Fristen und Termine
 Für die Fristen und Termine gelten die Vorschriften des Verwaltungsrechtspflegegesetzes.
 
-§ 87 42
+§ 87 40
 
 III. Kostentragung
 
@@ -1458,9 +1459,9 @@ Wer das Enteignungsrecht beansprucht, trägt die Kosten
 a. des Enteignungsverfahrens;
 b. des Vollzugs der Enteignung;
 
+38
+39
 40
-41
-42
 
 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
@@ -1476,15 +1477,13 @@ c. des Verfahrens auf Festsetzung der Entschädigung.
 Wer enteignet werden soll, kann mit den Verfahrenskosten ganz oder teilweise belastet
 werden, wenn er mutwillig prozessiert, insbesondere wenn er unverhältnismässig mehr
 verlangt, als ihm für den Fall einer gütlichen Einigung angeboten oder von der Schätzungskommission zugesprochen worden ist.
-
 3
 
 Wird Entschädigung wegen enteignungsähnlicher Eigentumsbeschränkung geltend
 gemacht, so trägt die Verfahrenskosten
 a. im Schätzungsverfahren das beteiligte Gemeinwesen, es sei denn, der Ansprecher
 prozessiere mutwillig;
-b. im Beschwerdeverfahren vor dem Verwaltungsgericht die Partei, welche nach den
-Vorschriften des Verwaltungsrechtspflegegesetzes kostenpflichtig ist.
+b. im Beschwerdeverfahren vor dem Kantonsgericht die Partei, welche nach den Vorschriften des Verwaltungsrechtspflegegesetzes kostenpflichtig ist.
 4
 
 Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes.
@@ -1497,43 +1496,43 @@ I. Aufgehobene, vorbehaltene und abgeänderte Gesetze
 Mit dem Inkrafttreten dieses Gesetzes werden alle damit in Widerspruch stehenden Bestimmungen aufgehoben, sofern sie nicht in Absatz 2 vorbehalten sind. Aufgehoben
 werden insbesondere:
 a. das Gesetz über Entschädigungsleistungen bei Abtretung von Grund und Boden oder
-Gebäulichkeiten vom 24. Wintermonat 1830 43;
-b. die §§ 78 und 79 des Strassengesetzes vom 15. September 1964 44;
-c. die §§ 41–64 des Baugesetzes für die Einwohnergemeinde Luzern vom 13. Dezember 1966 45.
+Gebäulichkeiten vom 24. Wintermonat 1830 41;
+b. die §§ 78 und 79 des Strassengesetzes vom 15. September 1964 42;
+c. die §§ 41–64 des Baugesetzes für die Einwohnergemeinde Luzern vom 13. Dezember 1966 43.
 
 1
 
 2
 
 Vorbehalten bleiben:
-a. die §§ 13, 14 und 62 bis 76 des Strassengesetzes 46, ausgenommen die §§ 66 Absatz
-3 und 71 Absatz 3 47;
-b. die §§ 17–24, 26 Absatz 3, 38, 39 und 78 des Baugesetzes für die Einwohnergemeinde Luzern 48;
-c. § 29 des Weggesetzes 49;
-43
+a. die §§ 13, 14 und 62 bis 76 des Strassengesetzes 44, ausgenommen die §§ 66 Absatz
+3 und 71 Absatz 3 45;
+b. die §§ 17–24, 26 Absatz 3, 38, 39 und 78 des Baugesetzes für die Einwohnergemeinde Luzern 46;
+c. § 29 des Weggesetzes 47;
+41
 
 Nullband 294
 SRL Nr. 755
-45
-SRL Nr. 737. Mit Ausnahme von § 24 wurden alle übrigen §§ per 1. April 1990 aufgehoben (SRL Nr.
-736a) (G 1990 445). § 24 wurde per 10. März 1993 aufgehoben (SRL Nr. 736b) (G 1993 170).
-46
-SRL Nr. 755
-47
-Fassung gemäss Strassengesetz vom 21. März 1995, in Kraft seit dem 1. Januar 1996 (G 1995 207).
-48
+43
 SRL Nr. 737. Mit Ausnahme von § 24 wurden alle übrigen §§ per 1. April 1990 aufgehoben (SRL Nr.
 736a) (G 1990 445). § 24 wurde per 10. März 1993 aufgehoben (SRL Nr. 736b) (G 1993 170).
 44
+SRL Nr. 755
+45
+Fassung gemäss Strassengesetz vom 21. März 1995, in Kraft seit dem 1. Januar 1996 (G 1995 207).
+46
+SRL Nr. 737. Mit Ausnahme von § 24 wurden alle übrigen §§ per 1. April 1990 aufgehoben (SRL Nr.
+736a) (G 1990 445). § 24 wurde per 10. März 1993 aufgehoben (SRL Nr. 736b) (G 1993 170).
+42
 
 Nr. 730
 
 27
 
-d. § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003 50.
+d. § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003 48.
 3
 
-Das Strassengesetz 51 wird wie folgt abgeändert:
+Das Strassengesetz 49 wird wie folgt abgeändert:
 a. § 77 soll neu wie folgt lauten:
 « 1 Mit der Genehmigung des Strassenprojektes wird dem Träger der Strassenbaulast
 das Enteignungsrecht erteilt, soweit eine Enteignung zur Erfüllung der Aufgaben aus
@@ -1552,10 +1551,10 @@ Sekretäre der Schätzungskommission fest.
 1
 
 2
+Das Kantonsgericht erlässt eine Verordnung über das Kanzlei- und Rechnungswesen
+der Schätzungskommission.
 
-Das Verwaltungsgericht 52 erlässt eine Verordnung über das Kanzlei- und Rechnungswesen der Schätzungskommission.
-
-§ 89a 53
+§ 89a 50
 
 III. Amtsdauer bei den Erneuerungswahlen 2013
 Der Präsident, der Vizepräsident, die Mitglieder und Ersatzmitglieder der Schätzungskommission werden bei den Erneuerungswahlen im Jahr 2013 für eine Amtsdauer von
@@ -1567,19 +1566,16 @@ vier Jahren gewählt.
 
 Vorbehalten bleibt eine kürzere Amtsdauer, wenn im Zusammenhang mit einer Revision dieses Gesetzes die Stellung oder Organisation der Schätzungskommission wesentlich ändert.
 
-49
+47
 
 Eingefügt durch Weggesetz vom 23. Oktober 1990, in Kraft seit dem 1. Januar 1991 (G 1991 3).
 Eingefügt durch Geoinformationsgesetz vom 8. September 2003, in Kraft seit dem 1. Januar 2004
 (G 2003 321).
-51
+49
 SRL Nr. 755
-52
-Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck
-«Obergericht» durch «Verwaltungsgericht» ersetzt.
-53
-Eingefügt durch Änderung vom 14. Mai 2012, in Kraft seit dem 1. September 2012 (G 2012 213).
 50
+Eingefügt durch Änderung vom 14. Mai 2012, in Kraft seit dem 1. September 2012 (G 2012 213).
+48
 
 28
 
@@ -1590,7 +1586,7 @@ IV. Inkrafttreten
 
 1
 
-Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen 54.
+Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen 51.
 2
 
 Es findet Anwendung auf alle Enteignungen, für die im Zeitpunkt des Inkrafttretens
@@ -1606,7 +1602,7 @@ Die Sekretäre: Peter Schäli, Josef Frey
 In Beschwerdeverfahren, die bei Inkrafttreten des revidierten § 87 vor dem Verwaltungsgericht hängig sind und in welchen die Entschädigung wegen enteignungsähnlicher
 Eigentumsbeschränkung umstritten ist, findet die bisherige Regelung über die Kostentragung Anwendung.
 
-54
+51
 
 Das Enteignungsgesetz wurde am 11. Juli 1970 im Kantonsblatt veröffentlicht (K 1970 973). Gegen
 dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 7. Februar 1971 wurde
