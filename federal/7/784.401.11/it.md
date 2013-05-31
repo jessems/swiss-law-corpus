@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordinanza del DATEC del 5 ottobre 2007 sulla radiotelevisione"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20121201-it-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20130601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla radiotelevisione
 
 784.401.11
 
-del 5 ottobre 2007 (Stato 1° dicembre 2012)
+del 5 ottobre 2007 (Stato 1° giugno 2013)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -27,8 +27,9 @@ ordina:
 
 Capitolo 1:
 Modifica della fattispecie sottoposta all’obbligo di notificazione
-Art. 1
 (art. 2 cpv. 4 ORTV)
+
+Art. 1
 1 Le emittenti sottoposte all’obbligo di notificazione devono comunicare all’Ufficio
 
 federale delle comunicazioni (UFCOM) le modifiche riguardanti:
@@ -466,9 +467,20 @@ Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 
 7
 
 784.401.11
-Art. 9
+Art. 8a14
 
 Telecomunicazione
+
+Obbligo di diffusione
+(art. 54 cpv. 1bis ORTV)
+
+1 I fornitori di servizi di telecomunicazione che diffondono programmi in tecnica
+
+digitale su linea devono offrire in digitale tutti i programmi televisivi conformemente agli articoli 59 e 60 LRTV.
+2 La diffusione analogica dei programmi televisivi su linea non comporta per loro
+
+alcun obbligo di diffusione.
+Art. 9
 
 Attribuzione dei canali per la diffusione analogica su linea
 (art. 55 ORTV)
@@ -491,8 +503,13 @@ Art. 10
 1 Ha diritto a un contributo secondo l’articolo 57 capoverso 1 LRTV l’emittente le
 
 cui spese d’esercizio annue per la diffusione del programma e il trasporto del
-segnale d’emissione superano 0.57 franchi per utente.14
+segnale d’emissione superano 0.57 franchi per utente.15
 2 Queste spese d’esercizio comprendono i costi sostenuti dall’emittente per:
+
+14
+15
+
+8
 
 a.
 
@@ -506,31 +523,25 @@ c.
 
 l’affitto e l’ammortamento degli impianti di trasmissione.
 
+Introdotto dal n. I dell’O del DATEC del 13 mag. 2013, in vigore dal 1° giu. 2013
+(RU 2013 1347). Vedi anche la disp. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DATEC del 16 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4737).
+
+Radiotelevisione. O del DATEC
+
+784.401.11
+
 Sezione 3:
 Contributi agli investimenti per nuove tecnologie di diffusione
-Art. 1115
+Art. 1116
 
 Tecnologia di diffusione degna di promozione
 (art. 50 cpv. 2 ORTV)
 
 Le emittenti concessionarie possono ricevere contributi agli investimenti secondo
 l’articolo 58 LRTV per il «Terrestrial Digital Audio Broadcasting (T-DAB)».
-
-14
-15
-
-8
-
-Nuovo testo giusta il n. I dell’O del DATEC del 16 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4737).
-Nuovo testo giusta il n. I dell’O del DATEC del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6095). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-
-Radiotelevisione. O del DATEC
-
-Art. 1216
-
-784.401.11
+Art. 1217
 
 Investimenti computabili
 (art. 51 cpv. 2 ORTV)
@@ -545,13 +556,13 @@ b.
 
 la pianificazione e la realizzazione di reti di diffusione.
 
-Art. 12a17
+Art. 12a18
 
 Partecipazione agli investimenti di terzi
 
 La partecipazione, da parte di un’emittente, agli investimenti in una rete di trasmettitori realizzata da terzi (art. 51 cpv. 1 lett. b ORTV) deve avvenire sotto forma di
 prestito.
-Art. 12b18
+Art. 12b19
 
 Utilizzo dei contribuiti agli investimenti conforme allo scopo
 previsto
@@ -570,7 +581,27 @@ possono presentare domanda per l’ottenimento di contributi agli investimenti.
 
 documenti vanno allegati alla domanda. Può abbreviare il periodo di preavviso,
 qualora l’evoluzione di una tecnologia di diffusione lo richieda.
+
+16
+17
+18
+19
+
+Nuovo testo giusta il n. I dell’O del DATEC del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6095). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DATEC del 12 apr. 2010, in vigore dal
+1° mag. 2010 (RU 2010 1505).
+Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1505).
+Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1505).
+
+9
+
+784.401.11
 Art. 14
+
+Telecomunicazione
 
 Periodo di promozione
 (art. 50 cpv. 3 e 4 ORTV)
@@ -584,24 +615,6 @@ un apparecchio di ricezione adeguato.
 a partire dal quale la tecnologia di diffusione è da considerarsi finanziabile e il
 diritto dell’emittente al contributo decade. Il valore limite è espresso in numero di
 persone che dispongono di un apparecchio di ricezione adeguato nella zona di copertura.
-
-16
-17
-18
-
-Nuovo testo giusta il n. I dell’O del DATEC del 12 apr. 2010, in vigore dal
-1° mag. 2010 (RU 2010 1505).
-Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
-(RU 2010 1505).
-Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
-(RU 2010 1505).
-
-9
-
-784.401.11
-
-Telecomunicazione
-
 3 Il contributo viene versato per l’ultima volta nell’anno in cui è raggiunto il valore
 
 limite fissato nella decisione di assegnazione del contributo.
@@ -644,6 +657,12 @@ di utilizzazione e quota di mercato e ripartiti secondo caratteristiche sociodem
 3 Per i programmi radiotelevisivi locali e regionali che dispongono di una concessio-
 
 ne devono inoltre essere presentati i dati della penetrazione, assoluta e relativa, della
+10
+
+Radiotelevisione. O del DATEC
+
+784.401.11
+
 durata di utilizzazione e della quota di mercato ripartiti per zona di copertura, ma
 non per caratteristiche sociodemografiche.
 4 L’allegato 1 stabilisce le combinazioni di unità di misura e caratteristiche per le
@@ -652,12 +671,6 @@ quali devono essere pubblicati i valori di determinati programmi.
 5 Nel limite del possibile dev’essere indicato anche il consumo differito di pro-
 
 grammi radiotelevisivi.
-
-10
-
-Radiotelevisione. O del DATEC
-
-784.401.11
 
 Capitolo 5: Avvenimenti di grande importanza sociale
 Art. 17
@@ -671,26 +684,59 @@ Capitolo 6: Entrata in vigore
 Art. 18
 La presente ordinanza entra in vigore il 1° novembre 2007.
 
-Disposizione transitoria della modifica del 16 settembre 200919
-Disposizione transitoria relativa alla modifica del 7 novembre 201220
+Disposizione transitoria della modifica del 16 settembre 200920
+Disposizione transitoria relativa alla modifica del 7 novembre 201221
 Conformemente all’articolo 58 LRTV, chi in base alla normativa vigente fino al
 momento dell’entrata in vigore della modifica del 7 novembre 2012 aveva ricevuto
 contributi agli investimenti per il «Digital Video Broadcasting – Terrestrial
 (DVB-T)» ottiene un sussidio per i costi di ampliamento della rete di trasmettitori
 insorti entro il 30 giugno 2013.
 
-19
+Disposizione transitoria della modifica del 13 maggio 201322
+1 In deroga all’articolo 8a capoverso 2, un fornitore di servizi di telecomunicazione
+
+che diffonde programmi in tecnica analogica su linea deve offrire in analogico tutti i
+
 20
+21
+22
 
 RU 2009 4737. Abrogato dal n. I dell’O del DATEC del 7 nov. 2012, con effetto dal
 1° dic. 2012 (RU 2012 6095).
 RU 2012 6095
+RU 2013 1347
 
 11
 
 784.401.11
 
 Telecomunicazione
+
+programmi televisivi conformemente agli articoli 59 capoverso 1 e 60 capoverso 1
+LRTV entro il 31 dicembre 2014.
+2 Nei singoli casi in cui, conformemente al diritto vigente, l’obbligo di diffusione è
+
+stato stabilito per un determinato periodo, ciò è preminente rispetto alla presente
+ordinanza.
+3 L’obbligo sancito nel capoverso 1 decade non appena il fornitore di servizi di
+
+telecomunicazione:
+
+12
+
+a.
+
+eroga un servizio equivalente in tecnica digitale senza costi supplementari; e
+
+b
+
+consegna senza alcun onere un apparecchio che consente la decodifica del
+segnale digitale per visualizzare i programmi su apparecchi televisivi non
+attrezzati a tale scopo.
+
+784.401.11
+
+Radiotelevisione. O del DATEC
 
 Allegato 1
 (art. 16 cpv. 4)
@@ -768,11 +814,11 @@ Totale persone/sesso/età/
 (5 gruppi)/formazione conclusa
 (4 gruppi)/totale economie domestiche
 
-12
+13
 
 784.401.11
 
-Radiotelevisione. O del DATEC
+Telecomunicazione
 
 3. Radio (misura)
 Unità di misura
@@ -828,12 +874,11 @@ Totale persone/sesso/età/
 (5 gruppi)/formazione conclusa
 (4 gruppi)/totale economie domestiche
 
-13
+14
+
+Radiotelevisione. O del DATEC
 
 784.401.11
-
-Telecomunicazione
-
 Allegato 2
 (art. 17 cpv. 1)
 
@@ -862,7 +907,7 @@ Finale della coppa svizzera di calcio
 –
 
 Finali dei tornei europei di calcio per squadre di club (Champions League,
-Coppa Uefa21), in caso di partecipazione di una squadra svizzera
+Coppa Uefa23), in caso di partecipazione di una squadra svizzera
 
 3. Hockey su ghiaccio
 –
@@ -911,8 +956,14 @@ Tour de Suisse
 
 8. Festa federale di lotta svizzera e dei giochi alpestri
 
-21
-
-14
+23
 
 Ora: Europa League
+
+15
+
+784.401.11
+
+16
+
+Telecomunicazione
