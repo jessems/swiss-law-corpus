@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45847/rm"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/45851/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha da sanadad
 sa basond sin l'art. 45 da la constituziun chantunala dals 18 da matg / 14
-da settember 2003 1)
+da settember 2003 1 )
 relaschada da la regenza ils 16 da december 2008
 
 I.
@@ -55,7 +55,7 @@ firma u dals products.
 
 1) DG 110.100
 
-1-1-2013
+1-6-2013
 
 1
 
@@ -131,7 +131,7 @@ vigur il 1. da matg 2010
 
 2
 
-1-1-2013
+1-6-2013
 
 Ordinaziun tar la lescha da sanadad
 
@@ -156,7 +156,7 @@ formular da multa
 Il formular da multa sto cuntegnair las suandantas indicaziuns:
 a) num, prenum, data da naschientscha e domicil da la persuna fallibla;
 b) ura e lieu da la cuntravenziun cunter l'artitgel 15a alinea 1 da la
-lescha davart ils fatgs da sanadad dal chantun Grischun; 1);
+lescha davart ils fatgs da sanadad dal chantun Grischun 1);
 c) l'import da la multa;
 d) l'indicaziun ch'i vegnia exequida la procedura penala administrativa
 ordinaria, sche la multa na vegn betg pajada entaifer 30 dis;
@@ -188,7 +188,7 @@ d'annunziar quai a l'uffizi da sanadad. Questa annunzia sto vegnir fatga d'annun
 1) DG 500.000
 2) versiun tenor CR dals 28 da zercladur 2011; entrà en vigur il 1. da fanadur 2011
 
-1-1-2013
+1-6-2013
 
 3
 
@@ -243,7 +243,7 @@ sanadad.
 Art. 12
 Las permissiuns ston vegnir limitadas ad ina durada da maximalmain 4 onns.
 
-1-1-2013
+1-6-2013
 
 Ordinaziun tar la lescha da sanadad
 
@@ -253,9 +253,8 @@ Ordinaziun tar la lescha da sanadad
 Art. 13
 1
 Lavurs da tgira dastgan vegnir fatgas mo da persunal spezialisà e da Persunal per la
-tgira e per
-persunal d'assistenza dal sectur da la tgira e da l'assistenza.
-l'assistenza
+tgira e per l'assipersunal d'assistenza dal sectur da la tgira e da l'assistenza.
+stenza
 2)
 2
 Sco persunal spezialisà dal sectur da la tgira e da l'assistenza valan:
@@ -278,6 +277,15 @@ tgirunza u tgirunz da chasa AFQ senza scolaziun cumplementara ubain
 tgirunza u tgirunz da chasa qualifitgà che ha ina renconuschientscha
 chantunala.
 
+2.
+
+OSPITALS, CLINICAS E CHASAS DA PARTURIR 4)
+
+Art. 13a 5)
+1 1)
+Ils ospitals, las clinicas e las chasas da parturir adempleschan las Premissas per la
+pretensiuns quantitativas areguard il persunal, sch'igl è avant maun il permissiun
+
 1) abolì tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 
 persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
@@ -288,34 +296,29 @@ basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
 3) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
 basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-1-1-2013
+4) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+5) integrà tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
+1-6-2013
 
 5
 
 500.010
 
 Ordinaziun tar la lescha da sanadad
-
-2.
-Premissas per la
-permissiun
-
-Art. 13a 2)
-1 3)
-Ils ospitals, las clinicas e las chasas da parturir adempleschan las
-pretensiuns quantitativas areguard il persunal, sch'igl è avant maun il
 dumber da persunal ch'è necessari per tractar e per tgirar en moda
 adequata las pazientas ed ils pazients, per garantir la qualitad e per assister
 las emprendistas ed ils emprendists.
-2 4)
+2 2)
 Per plazza a temp cumplain da la tgira e da l'assistenza èn ils ospitals e
 las clinicas obligads da realisar 11,9 emnas da scolaziun e da furmaziun
 supplementara per las professiuns da tgira e d'assistenza.
-3 5)
+3 3)
 Per las ulteriuras professiuns dal sectur da la sanadad èn ils ospitals e
 las clinicas obligads da metter a disposiziun plazzas d'emprendissadi e
 plazzas da praticum en la dimensiun prescritta da l'uffizi.
-4 6)
+4 4)
 L'uffizi da sanadad po permetter excepziuns en il cas singul.
 
 3.
@@ -325,75 +328,69 @@ permissiun
 1. areguard il
 spazi
 
-OSPITALS, CLINICAS E CHASAS DA PARTURIR 1)
-
 CHASAS DA TGIRA, GRUPPAS DA TGIRA ED
-ABITAZIUNS DA TGIRA 7)
+ABITAZIUNS DA TGIRA 5)
 
 Art. 14
 Chasas da persunas attempadas e da tgira, gruppas da tgira ed abitaziuns
 da tgira adempleschan las pretensiuns areguard il spazi, sche:
-
-1) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-2) integrà tenor CR dals 13 da december 2011; entrà en vigur il 1. da schaner 2012
-3) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-4) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-5) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-6) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-7) nova numeraziun en consequenza dal titel da classificaziun 2; entrà en vigur il
-1. da schaner 2012
-
-6
-
-1-1-2013
-
-Ordinaziun tar la lescha da sanadad
-
-a)
-
-b)
-
-500.010
-
-1)la concepziun dal spazi correspunda a la norma SIA 500 "Edifizis
+a) 6)la concepziun dal spazi correspunda a la norma SIA 500 "Edifizis
 senza obstachels", als fegls d'infurmaziun 7/10 e 5/98 dal post svizzer
 spezialisà per la construcziun adattada a las persunas cun
 impediments, sco er a las pretensiuns che l'uffizi da sanadad fa per las
 localitads e per ils implants al liber sco er per las staziuns per
 persunas dementas da chasas da persunas attempadas e da tgira.
 L'uffizi da sanadad po permetter excepziuns en il cas singul;
-2)il concept da spazi è coordinà cun il concept da gestiun e cun il
+
+1) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+2) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+3) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+4) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+5) nova numeraziun en consequenza dal titel da classificaziun 2; entrada en vigur
+il 1. da schaner 2012
+6) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+
+6
+
+1-6-2013
+
+Ordinaziun tar la lescha da sanadad
+
+b)
+
+500.010
+
+1)il concept da spazi è coordinà cun il concept da gestiun e cun il
 concept da tgira e d'assistenza.
 
 Art. 15
 Chasas da persunas attempadas e da tgira, gruppas da tgira ed abitaziuns 2. areguard la
 gestiun
 da tgira adempleschan las pretensiuns areguard la gestiun, sch'ellas:
-3)han in concept da gestiun sco er in concept da tgira e d'assistenza
+2)han in concept da gestiun sco er in concept da tgira e d'assistenza
 a)
 per tgirar e per assister en moda adequata las differentas categorias
 d'abitantas e d'abitants da la chasa;
 b) garanteschan il provediment medicinal da las abitantas e dals abitants
 che vegn fatg d'ina media u d'in medi;
 c) han ina media u in medi da chasa;
-d) 4)garanteschan l'assistenza psichiatrica da las abitantas e dals abitants
-abitants e disponan d'in servetsch psichiatric consiliar;
+d) 3)garanteschan l'assistenza psichiatrica da las abitantas e dals abitants
+e disponan d'in servetsch psichiatric conciliar;
 e) han in'apotecra conciliara u in apotecher conciliar;
 f) han persunal spezialisà per la tgira e per l'assistenza durant 24 uras;
-g)
-han ils indrizs, ils apparats ed ils meds auxiliars ch'èn necessaris
-per la tgira e per l'assistenza da las abitantas e dals abitants.
+g) han ils indrizs, ils apparats ed ils meds auxiliars ch'èn necessaris per
+la tgira e per l'assistenza da las abitantas e dals abitants.
 Art. 16
 1
 Chasas da persunas attempadas e da tgira, gruppas da tgira ed abitaziuns 3. areguard il
@@ -401,6 +398,14 @@ da tgira adempleschan las pretensiuns qualitativas areguard il persunal, persuna
 a) en moda
 sche:
 qualitativa
+a) la manadra u il manader da la purschida ha in diplom ch'è renconuschì
+da l'uffizi da sanadad sco directura u sco directur da la chasa u ina
+scolaziun equivalenta;
+b) 4)la manadra u il manader dal sectur da la tgira e da l'assistenza ha in
+diplom federal sco tgirunza u sco tgirunz ubain in diplom equivalent,
+ina furmaziun supplementara ch'è renconuschida da l'uffizi da sanadad
+en il sectur da la gestiun ed ina furmaziun supplementara ch'è
+renconuschida da l'uffizi da sanadad en gerontologia;
 
 1) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 
@@ -415,34 +420,26 @@ basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
 4) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
 basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-1-1-2013
+1-6-2013
 
 7
 
 500.010
 
 Ordinaziun tar la lescha da sanadad
-a) la manadra u il manader da la purschida ha in diplom ch'è renconuschì
-da l'uffizi da sanadad sco directura u sco directur da la chasa u ina
-scolaziun equivalenta;
-b) 1)la manadra u il manader dal sectur da la tgira e da l'assistenza ha in
-diplom federal sco tgirunza u sco tgirunz ubain in diplom equivalent,
-ina furmaziun supplementara ch'è renconuschida da l'uffizi da sanadad
-en il sectur da la gestiun ed ina furmaziun supplementara ch'è
-renconuschida da l'uffizi da sanadad en gerontologia;
 c) la manadra u il manader da la partiziun u da la structura dal di per
 persunas dementas ha in diplom federal sco tgirunza u sco tgirunz
 ubain in diplom equivalent sco er ina scolaziun supplementara ch'è
-renconuschida da l'uffizi da sanadad en psicogeriatria.
-d) 2)las collavuraturas ed ils collavuraturs ch'èn activs en la tgira ed en
+renconuschida da l'uffizi da sanadad en psicogeriatria;
+d) 1)las collavuraturas ed ils collavuraturs ch'èn activs en la tgira ed en
 l'assistenza tar la partiziun u tar la structura dal di per persunas
 dementas pon cumprovar d'avair absolvì furmaziuns supplementaras e
 d'avair cumpetenzas en il sectur da la psicogeriatria;
-e) 3)la quota dal persunal spezialisà importa 40 pertschient dal persunal
+e) 2)la quota dal persunal spezialisà importa 40 pertschient dal persunal
 dal sectur da la tgira ch'è minimalmain necessari tenor l'artitgel 17;
-f) 4)ina persuna spezialisada e scolada per quai è responsabla per
+f) 3)ina persuna spezialisada e scolada per quai è responsabla per
 l'activaziun e per l'assistenza;
-g) 5)20 pertschient dal persunal dal sectur da la tgira e da l'assistenza
+g) 4)20 pertschient dal persunal dal sectur da la tgira e da l'assistenza
 ch'è minimalmain necessari tenor l'artitgel 17 han ina scolaziun cun in
 diplom en tgira ed en assistenza.
 2
@@ -459,19 +456,16 @@ basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
 2) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
 basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-3) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+3) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
 basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
 4) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
 basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-5) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
 
 8
 
-1-1-2013
+1-6-2013
 
 Ordinaziun tar la lescha da sanadad
 
@@ -490,8 +484,8 @@ socials.
 2 2)
 Il dumber da persunal necessari resulta da la summa da la lavur che
 vegn impundida per las prestaziuns da tgira suttamessas a la LAM per tut
-las abitantas ed ils abitants tenor la classificaziun confurm a SCRA
-CP 2010.
+las abitantas ed ils abitants tenor la classificaziun confurm a SCRA CP
+2010.
 3
 Tar il dumber da persunal che resulta da l'alinea 2 ston vegnir adids ils
 suandants supplements:
@@ -527,7 +521,7 @@ basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
 6) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
 basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-1-1-2013
+1-6-2013
 
 9
 
@@ -569,8 +563,8 @@ permissiun
 1. areguard la
 gestiun
 
-SERVETSCHS DA LA TGIRA ED ASSISTENZA
-A CHASA 5)
+SERVETSCHS DA LA TGIRA ED ASSISTENZA A
+CHASA 5)
 
 Art. 19
 Ils servetschs da la tgira e da l'assistenza a chasa adempleschan las
@@ -594,7 +588,7 @@ il 1. da schaner 2012
 
 10
 
-1-1-2013
+1-6-2013
 
 Ordinaziun tar la lescha da sanadad
 c)
@@ -614,13 +608,27 @@ Ils servetschs da la tgira e da l'assistenza a chasa adempleschan las 2. areguar
 persunal
 pretensiuns areguard il persunal, sche:
 a) en moda
+1)
 qualitativa
-a) ... 1)
+a) ...
 b) la manadra u il manader dal sectur da la tgira e da l'assistenza ha in
 diplom federal sco tgirunza u sco tgirunz sco er in diplom
 supplementar en tgira ch'è renconuschì da l'uffizi da sanadad u ina
 furmaziun supplementara equivalenta;
-c) 2)la manadra u il manader d'acziun ha in diplom federal sco tgirunza
+1
+
+1) abolì tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+1-6-2013
+
+11
+
+500.010
+
+Ordinaziun tar la lescha da sanadad
+1)la manadra u il manader d'acziun ha in diplom federal sco tgirunza
 u sco tgirunz e po cumprovar d'avair fatg ina furmaziun
 supplementara per manar il persunal sco er ina scolaziun per sclerir il
 basegn da tgira e d'assistenza;
@@ -631,12 +639,18 @@ crusch cotschna svizra.
 Per in temp limità po l'uffizi da sanadad conceder excepziuns per las
 premissas a la furmaziun supplementara tenor las literas b e c, sch'il
 servetsch cumprova ch'el n'ha betg pudì recrutar il persunal che
-ademplescha questas pretensiuns
-1
+ademplescha questas pretensiuns.
+
+c)
+
+b) en moda
+quantitativa
+
+3. prescripziuns
+da qualitad
 
 Art. 21
-Ils servetschs da la tgira e da l'assistenza a chasa adempleschan las b) en moda
-quantitativa
+Ils servetschs da la tgira e da l'assistenza a chasa adempleschan las
 pretensiuns quantitativas areguard il persunal, sche:
 a) la structura dal persunal tenor l'artitgel 22 literas c e d è dada;
 b) igl èn avant maun per mintga plazza a temp cumplain 4 pertschient
@@ -644,83 +658,61 @@ da plazzas che vegnan impundids per la garanzia da la qualitad e per
 la direcziun dal persunal;
 c) igl èn avant maun 0,1 plazzas per accumpagnar mintga emprendista u
 mintga emprendist da las scolaziuns en tgira ed en assistenza;
-
-1) abolì tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-2) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-1-1-2013
-
-11
-
-500.010
-
-Ordinaziun tar la lescha da sanadad
-
-d)
-
-e)
-
-3. prescripziuns
-da qualitad
-
-1)els mettan a disposiziun – per mintga onn d'emprendissadi – plazzas
-d'emprendissadi per ina spezialista u per in spezialist da sanadad en
-la dimensiun d'almain in 20avel dal dumber effectiv da persunal per
-la tgira e per l'assistenza;
-2)els mettan a disposiziun – per mintga onn d'emprendissadi – durant
+d) 2)els mettan a disposiziun – per mintga onn d'emprendissadi –
+plazzas d'emprendissadi per ina spezialista u per in spezialist da
+sanadad en la dimensiun d'almain in 20avel dal dumber effectiv da
+persunal per la tgira e per l'assistenza;
+e) 3)els mettan a disposiziun – per mintga onn d'emprendissadi – durant
 ils emprims dus onns d'emprendissadi da la scola spezialisada
 superiura da tgira, plazzas da praticum en la dimensiun d'almain in
 60avel dal dumber da persunal per la tgira e per l'assistenza.
-
 Art. 22
 Ils servetschs da la tgira e da l'assistenza a chasa han d'ademplir las
 suandantas prescripziuns da qualitad:
-a) 3)ils servetschs applitgeschan in sistem per il manaschament da la
+
+1) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+2) integraziun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2011
+3) integraziun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2011
+
+12
+
+1-6-2013
+
+Ordinaziun tar la lescha da sanadad
+
+500.010
+
+1)ils servetschs applitgeschan in sistem per il manaschament da la
 qualitad ch'è orientà al process e che cuntegna ils standards per ils
 secturs che vegnan fixads da l'uffizi da sanadad;
-b) ... 4)
-c) la structura dal persunal sto esser uschia che las prestaziuns da tgira
+... 2)
+la structura dal persunal sto esser uschia che las prestaziuns da tgira
 tenor l'artitgel 7 alinea 2 litera b da l'ordinaziun davart las prestaziuns
 per la tgira da persunas malsaunas vegnan furnidas per maximalmain
 15 pertschient da persunal d'assistenza ch'è responsabel per la tgira;
-d) la structura dal persunal sto esser uschia che las prestaziuns da tgira
+la structura dal persunal sto esser uschia che las prestaziuns da tgira
 tenor l'artitgel 7 alinea 2 litera c da l'ordinaziun davart las prestaziuns
 per la tgira da persunas malsaunas vegnan furnidas per maximalmain
 75 pertschient da persunal d'assistenza ch'è responsabel per la tgira.
 
-1) integraziun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+a)
+b)
+c)
 
-persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2011
-2) integraziun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-
-persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2011
-3) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-
-persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2011
-4) abolì tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-
-12
-
-1-1-2013
-
-Ordinaziun tar la lescha da sanadad
+d)
 
 III.
 
-500.010
-
 Giudicament da la qualitad da las instituziuns da la
 tgira da la sanadad, da las chasas da parturir e da las
-purschidas per la tgira e per l'assistenza 1)
+purschidas per la tgira e per l'assistenza 3)
 
-Art. 22a 2)
+Art. 22a 4)
 1
 Las instituziuns da la tgira da la sanadad, las chasas da parturir, las Mesiraziuns da la
 purschidas per la tgira staziunara e per l'assistenza da persunas attempadas qualitad/rapport
@@ -732,15 +724,43 @@ d'organisaziuns naziunalas che vegnan fixadas da la regenza.
 Ils ospitals ston inoltrar a l'uffizi da sanadad in rapport da qualitad tenor
 il model da H+ Ils ospitals da la Svizra.
 
+1) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+
+persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2011
+2) abolì tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+3) versiun tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
+4) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
+basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
+1-6-2013
+
+13
+
+500.010
+
+Ordinaziun tar la lescha da sanadad
+
 IV.
 1.
+Champ d'activitad
 
-Permissiuns per pratitgar la professiun 3)
+Obligaziun
+d'annunzia
+
+Spendrera u
+spendrera;
+obligaziuns
+professiunalas 4)
+
+Permissiuns per pratitgar la professiun 1)
 DISPOSIZIUNS GENERALAS
 
 Art. 23
 1
-Pratitgond lur professiun han persunas che possedan ina permissiun per Champ d'activitad
+Pratitgond lur professiun han persunas che possedan ina permissiun per
 pratitgar la professiun da sa restrenscher al champ da lavur che
 correspunda a la scolaziun ed a la furmaziun supplementara ch'èn
 specificas per la professiun.
@@ -749,40 +769,10 @@ Sch'il tractament dal stadi d'ina persuna surpassa lur enconuschientschas
 e lur qualificaziuns specificas per la professiun, èn ellas obligadas da
 consultar ina persuna che posseda quellas enconuschientschas e quellas
 qualificaziuns specificas per la professiun.
-Art. 23a 4)
-Sch'i vegn smess en il chantun cun in'activitad che dovra ina permissiun u Obligaziun
-sch'il lieu da la pratica vegn midà, sto quai vegnir communitgà a l'uffizi d'annunzia
+Art. 23a 2)
+Sch'i vegn smess en il chantun cun in'activitad che dovra ina permissiun u
+sch'il lieu da la pratica vegn midà, sto quai vegnir communitgà a l'uffizi
 entaifer 20 dis.
-
-1) versiun tenor CR dal 1. da november 2011; entrà en vigur il 1. da schaner 2012
-2) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-
-persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
-basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-3) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
-persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2011
-4) integraziun tenor l'art. 12 al. 2 OtLItLPTer, DG 500.510; entrà en vigur il 1. da
-schaner 2011
-1-1-2013
-
-13
-
-500.010
-
-Spendrera u
-spendrera;
-obligaziuns
-professiunalas 2)
-
-Naturopata u
-naturopat
-1. premissas per
-la permissiun
-
-2. concessiun da
-la permissiun
-
-Ordinaziun tar la lescha da sanadad
 
 2.
 
@@ -790,7 +780,7 @@ DISPOSIZIUNS PER SINGULAS PROFESSIUNS
 
 Art.
 
-24 – 25 1)
+24 – 25 3)
 
 Art. 26
 1
@@ -803,10 +793,34 @@ annunziar immediatamain a la media u al medi.
 3
 En cas da naschientschas d'in uffant mort è la spendrera u il spendrer
 obligà d'infurmar la media districtuala u il medi districtual.
+
+1) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
+
+persunas malsaunas, DG 506.060; entrà en vigur il 1. da schaner 2011
+2) integraziun tenor l'art. 12 al. 2 OtLItLPTer, DG 500.510; entrà en vigur il 1. da
+
+schaner 2011
+3) abolì tenor l'art. 12 al. 2 OtLItLPTer, DG 500.510; entrà en vigur il 1. da
+
+schaner 2011
+4) versiun tenor l'art. 12 al. 2 OtLItLPTer, DG 500.510; entrà en vigur il 1. da
+
+schaner 2011
+
+14
+
+1-6-2013
+
+Ordinaziun tar la lescha da sanadad
+
+500.010
+
 Art. 27
-La permissiun per pratitgar la professiun sco naturopata u sco naturopat
+La permissiun per pratitgar la professiun sco naturopata u sco naturopat Naturopata u
+naturopat
 vegn dada a persunas che sa legitimeschan:
-a) per il sectur spezial da l'omeopatia: tras ina registraziun en il register
+1. premissas per
+a) per il sectur spezial da l'omeopatia: tras ina registraziun en il register la permissiun
 da medischina empirica, cun avair absolvì cun success l'examen tar
 l'uniun da l'examen svizzer d'omeopatia u tras il titel da furmaziun
 supplementara da la Fœderatio Pharmaceutica Helvetiæ en omeopatia
@@ -820,27 +834,11 @@ registraziun en il register da medischina empirica u cun avair absolvì
 cun success l'examen tar la cumissiun d'examen e da certificaziun da
 l'associaziun svizra da las naturopatas e dals naturopats.
 Art. 28
-La permissiun per pratitgar la professiun sco naturopata u sco naturopat
-vegn dada en la dimensiun, en la quala la naturopata u il naturopat è
+La permissiun per pratitgar la professiun sco naturopata u sco naturopat 2. concessiun da
+vegn dada en la dimensiun, en la quala la naturopata u il naturopat è la permissiun
 registrà en il register da medischina empirica, u en la dimensiun da la
 metoda u da la gruppa da metodas ch'è vegnida examinada d'expertas e
 d'experts da l'organisaziun professiunala correspundenta.
-
-1) abolì tenor l'art. 12 al. 2 OtLItLPTer, DG 500.510; entrà en vigur il 1. da
-
-schaner 2011
-2) versiun tenor l'art. 12 al. 2 OtLItLPTer, DG 500.510; entrà en vigur il 1. da
-
-schaner 2011
-
-14
-
-1-1-2013
-
-Ordinaziun tar la lescha da sanadad
-
-500.010
-
 Art. 29
 1
 A la naturopata u al naturopat èsi permess d'applitgar medicaments 3. applicaziun da
@@ -855,64 +853,48 @@ l'omeopatia e da la medischina chinaisa tradiziunala.
 2
 Igl è scumandà ad ella u ad el da recumandar a pazientas ed a pazients
 l'applicaziun da medicaments che basegnan in recept. Ella u el sto segnar
-recumandaziuns en scrit da medicaments da las categorias da consegna D
-fin E sco "recumandaziun per in medicament".
+recumandaziuns en scrit da medicaments da las categorias da consegna C
+fin E sco "recumandaziun per in medicament"
 Art. 30
 4. obligaziuns
 A la naturopata u al naturopat èsi scumandà:
 professiunalas
 a) da prelevar sang e da far injecziuns u d'applitgar autras praticas che
-pon avair per consequenza blessuras corporalas u perditas da sang;
-Exceptà da quai èn l'applicaziun da ventosas, l'applicaziun da la
-tecnica tenor Baunscheidt e l'applicaziun da sanguettas;
-b) d'applitgar substanzas e meds fisicals che pericliteschan la sanadad;
-c) da far intervenziuns medicinalas e chirurgicas ed intervenziuns da
-l'assistenza al part;
-d) da tractar malsognas transmissiblas che ston vegnir annunziadas,
-inclusiv malsognas sexualas;
-e) da far manipulaziuns vi da la spina dorsala e vi da l'apparat motoric;
-f) d'emetter expertisas uffizialas, attestats uffizials ed attestaziuns
-uffizialas.
-Art. 31
-La permissiun per l'activitad sco psicoterapeuta u sco psicoterapeut vegn Psicoterapeuta u
-concedida a petentas ed a petents senza diplom da media u da medi psicoterapeut;
-pretensiun
-federal, sch'ellas u sch'els cumprovan:
-d'admissiun
-a) d'avair fatg in diplom universitar en psicologia sco rom principal u en
-ina cumbinaziun da roms correspundenta ad in'universitad svizra. En
-cas motivads po l'uffizi da sanadad renconuscher ina scolaziun
-fundamentala divergenta;
-b) d'avair fatg ina scolaziun che sa basa sin ina metoda da psicoterapia
-renconuschida scientificamain, da la quala l'efficacitad cumpiglia in
-vast sectur d'applicaziun;
-c) d'avair applitgà pli profundamain la metoda da psicoterapia
-tschernida sin l'atgna persuna sco er sin autras persunas, e quai sut
-ina controlla professiunala;
-1-1-2013
+pon avair per consequenza blessuras corporalas u perditas da sang.
+
+1-6-2013
 
 15
 
 500.010
 
 Ordinaziun tar la lescha da sanadad
+Exceptà da quai èn l'applicaziun da ventosas, l'applicaziun da la
+tecnica tenor Baunscheidt e l'applicaziun da sanguettas;
+d'applitgar substanzas e meds fisicals che pericliteschan la sanadad;
+da far intervenziuns medicinalas e chirurgicas ed intervenziuns da
+l'assistenza al part;
+da tractar malsognas transmissiblas che ston vegnir annunziadas,
+inclusiv malsognas sexualas;
+da far manipulaziuns vi da la spina dorsala e vi da l'apparat motoric;
+d'emetter expertisas uffizialas, attestats uffizials ed attestaziuns
+uffizialas.
+
+b)
+c)
 d)
-
-d'avair enconuschientschas teoreticas suffizientas dal sectur general
-dal svilup da la persunalitad e da ses disturbis (inclusiv l'uffanza e la
-giuventetgna) sin ina basa ch'è renconuschida da la scienza;
-d'avair absolvì in'activitad pratica che cumpiglia l'entir sectur da
-stadis psicopatologics da la vegliadetgna da persunas creschidas e/u
-da l'uffanza e da la giuventetgna. Ella po esser ina part da la
-scolaziun psicoterapeutica;
-d'avair manà 400 sesidas terapeuticas.
-
 e)
-
 f)
-Art.
 
 Osteopatia
+
+Art.
+
+31 1)
+
+Art.
+
+32 2)
 
 Art. 33
 1
@@ -921,16 +903,10 @@ Per lavurar sco osteopata u sco osteopat basegni ina permissiun.
 La permissiun per lavurar sco osteopata u sco osteopat vegn concedida,
 sche la petenta u sch'il petent posseda il diplom interchantunal ed
 ademplescha las ulteriuras premissas tenor l'artitgel 30 da la lescha da
-sanadad 2).
+sanadad 3).
 
 3.
 Durada
-
-Servetsch
-d'urgenza da las
-apotecas
-
-SUBSTITUZIUN
 
 Art. 34
 1
@@ -942,38 +918,41 @@ defuncta vegn concedida fin ad 1 onn.
 La permissiun po vegnir prolungada.
 
 4.
-Consegna da
-medicaments tras
+Consegna da medicaments tras
 medias e tras
 medis
 
-32 1)
+SUBSTITUZIUN
 
 DRETGS ED OBLIGAZIUNS
 
 Art. 35
 La stgatla originala la pli pitschna sa drizza tenor il cumpendi svizzer dals
 medicaments.
-Art. 36
-Il servetsch d'urgenza permanent è garantì, sch'ina titulara u sch'in titular
-d'in diplom federal renconuschì ubain d'in diplom renconuschì en tut la
-Svizra sco apotecra u sco apotecher è cuntanschibel per telefon di e notg e
-sche la consegna dals medicaments entaifer 30 minutas è garantida.
 
-1) abolì tenor l'art. 12 al. 2 OtLItLPTer, DG 500.510; entrà en vigur il 1. da
+1) abolì tenor l'art. 11 da l'ordinaziun davart las taxas per il sectur da sanadad, DG
+
+500.100; entrà en vigur il 1. da zercladur 2013
+2) abolì tenor l'art. 12 al. 2 OtLItLPTer, DG 500.510; entrà en vigur il 1. da
 
 schaner 2011
-2) DG 500.000
+3) DG 500.000
 
 16
 
-1-1-2013
+1-6-2013
 
 Ordinaziun tar la lescha da sanadad
 
-V.
-
 500.010
+
+Art. 36
+Il servetsch d'urgenza permanent è garantì, sch'ina titulara u sch'in titular Servetsch d'urda las apod'in diplom federal renconuschì ubain d'in diplom renconuschì en tut la genza
+tecas
+Svizra sco apotecra u sco apotecher è cuntanschibel per telefon di e notg e
+sche la consegna dals medicaments entaifer 30 minutas è garantida.
+
+V.
 
 Disposiziuns finalas 1)
 
@@ -989,31 +968,17 @@ e da l'assistenza a chasa ston ademplir las premissas per la permissiun
 tenor ils artitgels 14 ss. respectivamain 19 ss. il pli tard fin ils 31 da
 december 2010.
 Art. 38
-A persunas ch'èn vegnidas dispensadas da l'examen avant il 1. d'avrigl
+A persunas ch'èn vegnidas dispensadas da l'examen avant il 1. d'avrigl Naturopatia
 2006 sin basa dals reglaments u sin basa dals statuts dal ESO, da la OPSMTC u da la SPAK vegn dada la permissiun per pratitgar la professiun,
 senza che las premissas per la permissiun tenor l'artitgel 27 sajan
 ademplidas.
 
-Naturopatia
-
 V. 3)
 Art. 38a 4)
-La prescripziun da l'artitgel 13a sto esser ademplida fin ils 31 da
-december 2013.
-
-Servetschs da la
+La prescripziun da l'artitgel 13a sto esser ademplida fin ils 31 da Servetschs da la
 tgira ed assistenza
+december 2013.
 a chasa
-
-Art. 39
-1
-L'ordinaziun tar la lescha da sanadad dals 28 da mars 2006 5) vegn Aboliziun dal
-dretg vertent,
-abolida.
-entrada en vigur
-2
-Questa ordinaziun entra en vigur il 1. da schaner 2009.
-
 1) integrà tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 
 persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
@@ -1027,7 +992,27 @@ basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
 4) versiun tenor l'art. 35b da l'ordinaziun tar la lescha per promover la tgira da
 persunas malsaunas e l'assistenza da persunas attempadas e da persunas che
 basegnan tgira, DG 506.060; entrà en vigur il 1. da schaner 2013
-5) CUL 2006, FUC 1173, CUL 2008, FUC 441 e CUL 2008, FUC 1602
-1-1-2013
+1-6-2013
 
 17
+
+500.010
+
+Ordinaziun tar la lescha da sanadad
+
+Aboliziun dal
+dretg vertent,
+entrada en vigur
+
+Art. 39
+1
+L'ordinaziun tar la lescha da sanadad dals 28 da mars 2006 1) vegn
+abolida.
+2
+Questa ordinaziun entra en vigur il 1. da schaner 2009.
+
+1) CUL 2006, FUC 1173, CUL 2008, FUC 441 e CUL 2008, FUC 1602
+
+18
+
+1-6-2013
