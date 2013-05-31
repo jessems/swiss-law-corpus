@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "702"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/61092/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/61094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11554"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 Nr. 702
 Einführungsgesetz
 zum Bundesgesetz über den Schutz der Gewässer
-vom 27. Januar 1997* (Stand 1. Januar 2010)
+vom 27. Januar 1997* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991 1,
-nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 19962,
+nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996 2,
 beschliesst:
 
 I. Gegenstand
@@ -28,11 +28,13 @@ II. Zuständigkeiten
 §2
 
 Regierungsrat und kantonale Verwaltung
-Der Kanton vollzieht das Gewässerschutzrecht des Bundes, soweit dieses Gesetz nicht
-die Gemeinde für den Vollzug als zuständig erklärt.
+
 1
 
+Der Kanton vollzieht das Gewässerschutzrecht des Bundes, soweit dieses Gesetz nicht
+die Gemeinde für den Vollzug als zuständig erklärt.
 2
+
 Der Regierungsrat bezeichnet eine Gewässerschutzfachstelle im Sinn von Artikel 49
 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz,
 GSchG) 3.
@@ -81,7 +83,9 @@ Die Gemeinden sind befugt, für die Erfüllung von Gewässerschutzaufgaben und z
 Betrieb von Anlagen Gemeindeverbände zu bilden und ihnen die entsprechende Verantwortung zu übertragen. 8
 
 §4
+
 Beizug Dritter
+
 Die zuständigen Behörden können für den Vollzug des Gewässerschutzrechts Dritte beiziehen, insbesondere für die Kontrolle und Überwachung.
 3
 
@@ -106,6 +110,7 @@ und Information
 §5
 
 Grundlagenerhebung und Gewässerüberwachung
+
 Die zuständige kantonale Behörde
 a. führt die Erhebungen über den Zustand der Gewässer durch, welche für den Vollzug
 der Gewässerschutzgesetzgebung erforderlich sind,
@@ -113,7 +118,6 @@ b. erstellt die erforderlichen Verzeichnisse, 9
 c. sorgt für die Überwachung der Gewässer.
 
 §6
-
 Information
 Der Kanton informiert die Öffentlichkeit regelmässig über den Gewässerschutz, den Zustand der Gewässer, die getroffenen Massnahmen und deren Auswirkungen.
 
@@ -129,7 +133,7 @@ Die Behörden und Amtsstellen von Kanton und Gemeinden sorgen dafür, dass die G
 Bei bestehenden Anlagen und Wassernutzungen, die wesentliche Belastungen von
 Gewässern verursachen oder den natürlichen Wasserkreislauf wesentlich beeinträchtigen, prüft die zuständige Behörde mögliche Verbesserungen und ordnet allenfalls Sanierungsmassnahmen an. 10
 
-§ 811
+§ 8 11
 
 9
 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit
@@ -148,8 +152,10 @@ Nr. 702
 §9
 
 Einleitung von Abwasser
-Die Einleitung von nicht verschmutztem und von verschmutztem Abwasser in ein Gewässer bedarf einer Bewilligung der zuständigen kantonalen Behörde.
+
 1
+
+Die Einleitung von nicht verschmutztem und von verschmutztem Abwasser in ein Gewässer bedarf einer Bewilligung der zuständigen kantonalen Behörde.
 
 2
 
@@ -166,9 +172,10 @@ Die Gemeinden führen einen Kataster über die Einleitungen.
 § 10
 
 Versickernlassen von Abwasser
-Das Versickernlassen von verschmutztem Abwasser bedarf einer Bewilligung der zuständigen kantonalen Behörde.
+
 1
 
+Das Versickernlassen von verschmutztem Abwasser bedarf einer Bewilligung der zuständigen kantonalen Behörde.
 2
 
 Für die Erteilung einer Bewilligung für das Versickernlassen von nicht verschmutztem
@@ -190,24 +197,26 @@ verschmutztem Abwasser.
 V. Grundwasserschutz und Abbau von Kies, Sand
 und anderem Material
 § 11
+
 Gewässerschutzbereiche
+
 Die zuständige kantonale Behörde teilt das Kantonsgebiet in Gewässerschutzbereiche
 ein und stellt das Ergebnis in einer Gewässerschutzkarte dar.
 
 Nr. 702
 
-5
-
 § 12
 
+5
 Grundwasserschutzzonen und weitergehende Schutzmassnahmen
+
+1
+
 Die Inhaber von öffentlichen Grundwasserfassungen
 a. beschaffen die für die Ausscheidung der Grundwasserschutzzonen erforderlichen
 Unterlagen und reichen sie der zuständigen kantonalen Behörde zur Prüfung und
 Genehmigung ein,
 b. erwerben die dinglichen Rechte zur Sicherung der Schutzzonen.
-1
-
 2
 
 Die zuständige kantonale Behörde
@@ -234,14 +243,14 @@ Grundwasserschutzareale sind von der zuständigen Behörde als öffentlich-recht
 Eigentumsbeschränkungen im Grundbuch anmerken zu lassen.
 
 § 14
-
 Bauen und Graben in besonders gefährdeten Bereichen
 In besonders gefährdeten Bereichen bedürfen einer Bewilligung der zuständigen kantonalen Behörde:
 a. die Erstellung oder die Änderung von Bauten und Anlagen,
 b. Grabungen, Erdbewegungen und ähnliche Arbeiten.
-
 § 15
+
 Abbau von Kies, Sand und anderem Material
+
 Die Bewilligungsbehörden haben beim Abbau von Kies, Sand und anderem Material eine Stellungnahme der zuständigen kantonalen Behörde einzuholen.
 
 6
@@ -252,23 +261,27 @@ VI. Siedlungsentwässerung und Abwasseranlagen
 § 16
 
 Genereller Entwässerungsplan
+
+1
+
 Innerhalb eines abwassertechnischen Einzugsgebietes stimmen die Gemeinden ihre generellen Entwässerungspläne (GEP) aufeinander und auf den Entwässerungsplan des
 Gemeindeverbandes ab.
-1
 
 2
 
 Die zuständige kantonale Behörde genehmigt den von der Gemeinde erstellten generellen Entwässerungsplan für das Siedlungsgebiet.
+
 3
 Die sich bei der Erarbeitung des GEP ergebenden Erkenntnisse und die daraus abgeleiteten Anforderungen sind in der Siedlungsentwässerung laufend umzusetzen.
 
 § 17
 
 Reglement über die Siedlungsentwässerung
-Das Reglement über die Siedlungsentwässerung, das von der Gemeinde zu erstellen ist,
-regelt die vom Regierungsrat in der Gewässerschutzverordnung bezeichneten Bereiche.
+
 1
 
+Das Reglement über die Siedlungsentwässerung, das von der Gemeinde zu erstellen ist,
+regelt die vom Regierungsrat in der Gewässerschutzverordnung bezeichneten Bereiche.
 2
 
 Das Reglement bedarf der Genehmigung durch die zuständige kantonale Behörde.
@@ -277,6 +290,7 @@ Das Reglement bedarf der Genehmigung durch die zuständige kantonale Behörde.
 
 Private Abwasseranlagen
 Private können Abwasseranlagen bauen und betreiben. Die Projekte haben dem generellen Entwässerungsplan zu entsprechen.
+
 1
 
 2
@@ -285,6 +299,7 @@ Können sich die Beteiligten über die Erstellung oder die Sanierung einer priva
 öffentlichen Rechts nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen
 Zivilgesetzbuch 12 beschliessen und die Erstellung oder die Sanierung der Leitung der
 Genossenschaft übertragen. 13
+
 3
 
 Bis die Genossenschaft sich konstituiert hat, trifft die Gemeinde die zur Erfüllung des
@@ -293,9 +308,10 @@ Genossenschaftszweckes erforderlichen Massnahmen. 14
 § 19
 
 Unterhaltspflicht bei Abwasseranlagen
-Abwasseranlagen sind von den Inhabern sachgemäss zu betreiben, regelmässig zu kontrollieren und in einem betriebstüchtigen Zustand zu erhalten.
+
 1
 
+Abwasseranlagen sind von den Inhabern sachgemäss zu betreiben, regelmässig zu kontrollieren und in einem betriebstüchtigen Zustand zu erhalten.
 2
 
 Die zuständige kantonale oder kommunale Behörde ordnet in einer Sanierungsverfügung die Behebung von Mängeln von Abwasseranlagen und Abwasserreinigungsanlagen an.
@@ -310,14 +326,14 @@ Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (
 
 Nr. 702
 
-7
-
 § 20
 
+7
 Projektgenehmigung
-Projekte für Abwasseranlagen und Abwasserreinigungsanlagen bedürfen einer Genehmigung der zuständigen Behörde.
 
 1
+
+Projekte für Abwasseranlagen und Abwasserreinigungsanlagen bedürfen einer Genehmigung der zuständigen Behörde.
 
 2
 
@@ -326,6 +342,7 @@ a. für Abwasserreinigungsanlagen, Regenbecken (Spezialbauwerke) und Verbandslei
 b. für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen: die
 zuständige kantonale Behörde; sie kann Gemeinden, die über die nötigen Voraussetzungen verfügen, diese Befugnis übertragen,
 c. für Hausanschlüsse: die Gemeinde.
+
 3
 
 Muss für die Erstellung einer Abwasseranlage die Enteignung beantragt werden, so ist
@@ -334,11 +351,10 @@ in Abweichung von Absatz 2b das Projekt in jedem Fall durch den Regierungsrat zu
 § 21
 
 Auflage- und Einspracheverfahren
-
-1
-
 Über Projekte für den Neubau oder für wesentliche Änderungen von Abwasseranlagen
 ist ein öffentliches Auflage- und Einspracheverfahren durchzuführen. Auf die öffentliche Auflage kann verzichtet werden, wenn alle Interessierten schriftlich ihr Einverständnis mit dem Projekt erklärt haben.
+1
+
 2
 
 Die Projekte sind gut sichtbar auszustecken. Sie sind durch die Gemeinde öffentlich
@@ -351,12 +367,12 @@ Die nach § 20 zuständige Behörde entscheidet über die Einsprachen und über 
 § 22
 
 Sonderfälle
-Inhaber von Industrie- und Gewerbebetrieben sorgen dafür, dass so wenig und so
-schwach belastetes Abwasser wie möglich anfällt.
+
 1
 
+Inhaber von Industrie- und Gewerbebetrieben sorgen dafür, dass so wenig und so
+schwach belastetes Abwasser wie möglich anfällt.
 2
-
 Die Abwässer, insbesondere von Industrie und Gewerbe, sind vorzubehandeln, wenn
 a. die Bedingungen der Einleitung in die Kanalisation nicht eingehalten werden können,
 b. die Abwässer die Abwasseranlagen und die Abwasserreinigung beeinträchtigen,
@@ -386,13 +402,11 @@ Bodenschutz
 Landwirtschaft
 Die zuständige kantonale Behörde überwacht die Einhaltung der gewässerschutzrechtlichen Bestimmungen in der Landwirtschaft. Bei Betrieben mit Nutztierhaltung überwacht sie insbesondere die Verwertung des Hofdüngers sowie den Zustand und die
 Funktionstüchtigkeit der Rauhfuttersilos und der Lagereinrichtungen für Hofdünger.
-
 1
 
 2
 
 Der Regierungsrat erlässt Weisungen über die Herabsetzung der pro Hektare zulässigen Düngergrossvieheinheiten im Sinn von Artikel 14 Absatz 6 GSchG.
-
 3
 Die zuständige kantonale Behörde
 a. setzt im Einzelfall die pro Hektare zulässigen Düngergrossvieheinheiten herab, soweit Bodenbelastbarkeit, Höhenlage und topographische Verhältnisse dies erfordern,
@@ -411,6 +425,7 @@ Der Düngerabgeber ist verpflichtet, die zuständige kantonale Behörde über we
 § 24
 
 Bodenschutz
+
 Die zuständige kantonale Behörde vollzieht die Vorschriften über die Bodenbewirtschaftung und den Bodenschutz.
 
 Nr. 702
@@ -423,6 +438,7 @@ Massnahmen am Gewässer
 1
 
 Regionalisierung
+
 Der Kanton koordiniert, fördert und unterstützt den regionalen Schutz der Gewässer. 16
 
 2
@@ -432,6 +448,7 @@ sowie Abwasserbewirtschaftung an.
 § 26
 
 Berücksichtigung der Belastungsgrenzen von Gewässern
+
 Bei der Wasserversorgung und -nutzung sowie bei der Abwasserentsorgung sind die Belastungsgrenzen der Gewässer zu berücksichtigen.
 
 § 27
@@ -451,64 +468,66 @@ IX. Schadendienste und Gewässerschutzpolizei
 Schadendienste
 Die zuständige kantonale Behörde organisiert die Schadendienste. Die Schadendienste
 ergreifen bei Gefährdung oder Verunreinigung eines Gewässers Sofortmassnahmen.
-
 1
 
 2
+
 Die zuständige kantonale Behörde kann Betriebe, von denen eine erhebliche Gefährdung ausgeht, verpflichten, einen eigenen Schadendienst zu betreiben.
 
 § 29
 
 Alarmierung, Schadenbekämpfung
-
-1
-
 Wer eine Gewässerverunreinigung verursacht oder einen Zustand schafft, der zu einer
 Gewässerverunreinigung führen könnte, hat unverzüglich der Luzerner Polizei 17 Meldung zu erstatten.
+1
 
 16
-
 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit
 dem 1. Juli 2003 (G 2003 163).
+17
 Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-17
 
 10
 
 Nr. 702
 
 2
-
 Der Verursacher trifft die zur Vermeidung, Eindämmung und Behebung des Schadens
 erforderlichen Sofortmassnahmen.
-
 3
 
 Wenn nötig trifft die zuständige Behörde die erforderlichen Massnahmen. Die entstehenden Kosten hat der Verursacher zu tragen. Die Gewässerschutzverordnung regelt die
 Kostentragung, wenn der Verursacher unbekannt ist.
 
 § 30
+
 Gewässerschutzpolizei
+
 Die zuständige kantonale Behörde organisiert die Gewässerschutzpolizei.
 
 X. Finanzierung, Gebühren und Abgaben
 § 31
+
 Grundsatz
+
 Die Kosten der Abwasserentsorgung und der Nutzung der Gewässer als Vorfluter werden nach dem Verursacherprinzip finanziert.
+
 § 32
 
 Finanzierung der Gemeindeaufwendungen
+
+1
+
 Die Gemeinden finanzieren ihre Nettoausgaben für die Abwasserentsorgung gemäss
 dem Verursacherprinzip und als Spezialfinanzierung vollumfänglich mit Beiträgen und
 Gebühren, die im Reglement über die Siedlungsentwässerung festzulegen sind.
-1
-
 2
 Die Gemeinden können in ihren Reglementen vorsehen, dass die Gebühren zur Vermeidung von sozialen Härtefällen herabgesetzt werden dürfen.
 3
 
 Werden die Gebühren aus sozialen Gründen herabgesetzt, muss die Gebührenermässigung kostenneutral sein und darf nicht mit allgemeinen Steuermitteln aufgefangen werden.
+
 4
 
 Der Regierungsrat legt für die Gebühren einen Maximalansatz fest; übersteigen die erforderlichen Gebühren diesen Maximalansatz, so sind die Gemeinden berechtigt, allgemeine Steuermittel für die Finanzierung beizuziehen.
@@ -516,10 +535,11 @@ Der Regierungsrat legt für die Gebühren einen Maximalansatz fest; übersteigen
 § 33
 
 Finanzierung der kantonalen Aufwendungen
-Die Aufwendungen des Kantons für die Überwachung der Gewässer und der Gewässerschutzmassnahmen werden in der Regel nach dem Verursacherprinzip in Rechnung
-gestellt.
+
 1
 
+Die Aufwendungen des Kantons für die Überwachung der Gewässer und der Gewässerschutzmassnahmen werden in der Regel nach dem Verursacherprinzip in Rechnung
+gestellt.
 2
 
 Die Aufwendungen des Kantons, die nicht nach dem Verursacherprinzip in Rechnung
@@ -539,10 +559,8 @@ nach den Bestimmungen des Gewässerschutzrechtes gemäss
 a. den ab dem 1. November 1997 bis Ende 2005 geltenden Grenzwerten und
 b. der ab dem 1. Januar 2006 geltenden ausgeglichenen Nährstoffbilanz bzw. den Orientierungswerten erlaubt sind.
 2
-
 Die Abgabe pro zuviel gehaltene Düngergrossvieheinheit beträgt 500 Franken, im
 Wiederholungsfall 1000 Franken.
-
 3
 
 Die Abgabe ist vom Tierhalter zu bezahlen.
@@ -554,9 +572,10 @@ Die Leistung der Abgabe berechtigt nicht zur weiteren Verletzung der Gewässersc
 
 Die Abgaben sind zweckgebunden für den Gewässerschutz zu verwenden.
 
-§ 34a18
+§ 34a 18
 
 Pfandrecht
+
 Für die Abgaben und Gebühren gemäss den §§ 31 ff. besteht an den betreffenden
 Grundstücken ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch, und zwar für die Baukostenbeiträge für die Dauer von
 zehn Jahren und für jährlich wiederkehrende Gebühren für die Dauer von zwei Jahren
@@ -592,16 +611,21 @@ Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fällig
 Kostenverfügung. 19
 
 § 37
+
 Enteignung
+
 Soweit das GSchG oder dieses Gesetz auf die Enteignung verweist, ist das kantonale
-Enteignungsgesetz vom 29. Juni 197020 massgebend.
+Enteignungsgesetz vom 29. Juni 1970 20 massgebend.
+
 § 38
 
 Strafen
+
+1
+
 Mit Busse bis zu 20 000 Franken wird bestraft, wer 21
 a. Einzelverfügungen, die gestützt auf dieses Gesetz erlassen werden, nicht befolgt,
 b. der Meldepflicht bei Gewässerverunreinigungen im Sinn von § 29 nicht nachkommt.
-1
 
 2
 
@@ -610,15 +634,14 @@ Vorbehalten bleiben die Strafbestimmungen des Bundes.
 § 39
 
 Rechtsmittel
-
+Gegen Entscheide über Beiträge und Gebühren ist die Einsprache im Sinn des Gesetzes
+über die Verwaltungsrechtspflege vom 3. Juli 1972 22 und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht 23 steht auch die
+Ermessenskontrolle zu.
 1
 
-Gegen Entscheide über Beiträge und Gebühren ist die Einsprache im Sinn des Gesetzes
-über die Verwaltungsrechtspflege vom 3. Juli 1972 22 und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die
-Ermessenskontrolle zu.
 2
 
-… 23
+… 24
 
 3
 
@@ -626,7 +649,7 @@ Gegen Planungsentscheide der zuständigen Behörde ist die Verwaltungsbeschwerde
 den Regierungsrat zulässig. Der Regierungsrat entscheidet endgültig.
 4
 Gegen die übrigen Entscheide der zuständigen kommunalen und kantonalen Stellen ist
-die Verwaltungsgerichtsbeschwerde zulässig. 24
+die Verwaltungsgerichtsbeschwerde zulässig. 25
 
 19
 
@@ -640,8 +663,11 @@ Kraft seit dem 1. Januar 2007 (G 2006 277).
 22
 SRL Nr. 40
 23
-Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Absatz 2 aufgehoben und Absatz 4 neu gefasst.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 24
+Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Absatz 2 aufgehoben und Absatz 4 neu gefasst.
+25
 Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Absatz 2 aufgehoben und Absatz 4 neu gefasst.
 
 Nr. 702
@@ -652,78 +678,87 @@ XII. Übergangs- und Schlussbestimmungen
 § 40
 
 Anpassungen
+
+1
+
 Die Gemeinden erstellen gemäss einem Dringlichkeitsplan der zuständigen kantonalen
 Behörden einen generellen Entwässerungsplan. Für die Gemeinden im Einzugsgebiet
 des Sempacher-, des Baldegger-, des Hallwiler- und des Zugersees beträgt die Frist zur
 Erstellung dieses Plans fünf Jahre ab Inkrafttreten dieses Gesetzes.
-1
-
 2
 
 Sie erlassen innert dreier Jahre nach Inkrafttreten dieses Gesetzes ein Reglement über
 die Siedlungsentwässerung, das dem neuen Recht entspricht.
 
 § 41
+
 Abgeltungen nach dem bisherigen Recht
-Abgeltungen, die der Kanton gemäss dem Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 197425 bis zum Inkrafttreten des neuen Gesetzes zu
+
+Abgeltungen, die der Kanton gemäss dem Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 1974 26 bis zum Inkrafttreten des neuen Gesetzes zu
 leisten hat, unterliegen den Bestimmungen des alten Rechts.
+
 § 42
 
 Änderung von Erlassen
-Folgende Gesetze werden gemäss Anhang 26 geändert:
+Folgende Gesetze werden gemäss Anhang 27 geändert:
 a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom
-10. Dezember 1907 im Kanton Luzern, vom 21. März 1911 27,
+10. Dezember 1907 im Kanton Luzern, vom 21. März 1911 28,
 b. Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom
-6. März 198928,
-c. Gesetz über die Nutzung des Grundwassers vom 14. September 1965 29,
-d. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 30,
-e. Wasserversorgungsgesetz vom 20. September 197131.
+6. März 1989 29,
+c. Gesetz über die Nutzung des Grundwassers vom 14. September 1965 30,
+d. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 31,
+e. Wasserversorgungsgesetz vom 20. September 1971 32.
 
 § 43
 
 Aufhebung eines Erlasses
-Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 1974 32
+
+Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 1974 33
 wird aufgehoben.
-25
+26
 
 G XVIII 455 (SRL Nr. 702 alt)
 Die Erlassänderungen, die der Grosse Rat am 27. Januar 1997 zusammen mit dem Einführungsgesetz
 zum Bundesgesetz über den Schutz der Gewässer beschlossen hat, bilden gemäss § 42 einen Bestandteil
 dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. Oktober 1997 in der Gesetzessammlung veröffentlicht wurde (G 1997 309). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-27
-SRL Nr. 200
 28
-SRL Nr. 700a
+SRL Nr. 200
 29
-SRL Nr. 769
+SRL Nr. 700a
 30
-SRL Nr. 760
+SRL Nr. 769
 31
-SRL Nr. 770
+SRL Nr. 760
 32
+SRL Nr. 770
+33
 G XVIII 455 (SRL Nr. 702)
-26
+27
 
 14
 
-Nr. 702
-
 § 44
+
+Nr. 702
+Inkrafttreten
+
 1
+
+Das Gesetz unterliegt dem fakultativen Referendum. 34
+
 2
 
-Inkrafttreten
-Das Gesetz unterliegt dem fakultativen Referendum. 33
-Der Regierungsrat bestimmt das Inkrafttreten. 34
+Der Regierungsrat bestimmt das Inkrafttreten. 35
 
 Luzern, 27. Januar 1997
 Im Namen des Grossen Rates
 Der Präsident: Josef Wermelinger
 Der Staatsschreiber: Viktor Baumeler
 
-33
+34
 
 Die Referendumsfrist lief am 2. April 1997 unbenützt ab (K 1997 1081).
 Der Regierungsrat hat am 23. September 1997 beschlossen, das Gesetz auf den 1. Januar 1998 in
 Kraft zu setzen (K 1997 2613).
-34
+
+35
