@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.4"
 title: "Loi sur l'Etablissement hospitalier multisite cantonal"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/56193/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/56196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10580"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur l'Etablissement hospitalier multisite cantonal (LEHM)
 
 Etat au
-er
-1 janvier 2012
+1er juin 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton de
@@ -39,7 +38,7 @@ cantonal, indépendant de l'Etat et doté de la personnalité juridique.
 
 Siège et sites
 
-Art. 2
+Art. 23)
 
 1
 
@@ -47,27 +46,31 @@ L'EHM a son siège à Neuchâtel.
 
 2
 
-Sous réserve des dispositions de l'article 53, il déploie ses activités sur les
+Sous réserve des dispositions de l’article 53, il déploie ses activités sur les
 sites suivants:
-1. l'Hôpital de La Chaux-de-Fonds, à La Chaux-de-Fonds;
-2. l'Hôpital Pourtalès, à Neuchâtel;
-3. l'Hôpital du Val-de-Travers, à Couvet;
-4. l'Hôpital du Val-de-Ruz, à Landeyeux;
-5. l'Hôpital du Locle, au Locle;
-6. l'Hôpital de la Béroche, à Saint-Aubin-Sauges;
-7. l'Hôpital La Chrysalide, à La Chaux-de-Fonds.
+1. l’Hôpital de La Chaux-de-Fonds, à La Chaux-de-Fonds, site principal;
+2. l’Hôpital Pourtalès, à Neuchâtel, site principal;
+3. l’Hôpital du Val-de-Travers, à Couvet;
+4. l’Hôpital du Val-de-Ruz, à Landeyeux;
+5. l’Hôpital du Locle, au Locle;
+6. l’Hôpital de la Béroche, à Saint-Aubin-Sauges;
+7. l’Hôpital La Chrysalide, à La Chaux-de-Fonds.
+3
+
+L’EHM garantit l’équilibre entre les sites de La Chaux-de-Fonds et de
+Pourtalès, en termes de nombre de lits de soins aigus, de patients, de postes
+de travail et de places de formation.
+Implantation du
+site femme-mèreenfant
+
+Art. 2a4) Les activités liées au secteur femme-mère-enfant sont réunies sur le
+site de l'Hôpital Pourtalès, à Neuchâtel.
+
 Buts
 
 Art. 3 L'EHM a pour buts de:
 a) diriger et gérer les hôpitaux publics de soins physiques sur leur site
 d'implantation;
-b) garantir à la population les infrastructures et les équipements hospitaliers
-adéquats permettant l'accès pour tous à des soins de qualité;
-c) maîtriser l'évolution des coûts de la santé par une affectation optimale des
-ressources à disposition;
-d) mettre en œuvre la planification sanitaire définie par le Conseil d'Etat;
-e) promouvoir l'intégration en son sein des structures indépendantes dont les
-activités sont nécessaires au bon fonctionnement des hôpitaux.
 
 o
 
@@ -76,10 +79,23 @@ FO 2004 N 96
 RSN 101
 2)
 RSN 800.1
+3)
+er
+Teneur selon L du 26 mars 2013 (FO 2013 N° 15) avec effet au 1 juin 2013
+4)
+er
+Introduit par L du 26 mars 2013 (FO 2013 N° 15) avec effet au 1 juin 2013
 
 1
 
 802.4
+b) garantir à la population les infrastructures et les équipements hospitaliers
+adéquats permettant l'accès pour tous à des soins de qualité;
+c) maîtriser l'évolution des coûts de la santé par une affectation optimale des
+ressources à disposition;
+d) mettre en œuvre la planification sanitaire définie par le Conseil d'Etat;
+e) promouvoir l'intégration en son sein des structures indépendantes dont les
+activités sont nécessaires au bon fonctionnement des hôpitaux.
 Garantie de l'Etat
 
 Art. 4 L'Etat peut garantir les engagements de l'EHM.
@@ -110,9 +126,9 @@ Responsabilité
 Art. 8 La responsabilité de tout le personnel de l'EHM, y compris celle des
 membres du Conseil d'administration, est régie par la loi sur la responsabilité
 des collectivités publiques et de leurs agents (loi sur la responsabilité), du 26
-juin 19893).
+juin 19895).
 
-Rapports de travail Art. 94)
+Rapports de travail Art. 96)
 
 Les rapports de travail de tout le personnel de l'EHM sont régis par
 une convention collective de travail de droit public (CCT Santé 21).
@@ -133,9 +149,18 @@ Art. 11 Les autorités supérieures de l'EHM sont:
 a) le Grand Conseil;
 b) le Conseil d'Etat.
 
+5)
+6)
+
+2
+
+RSN 150.10
+Teneur selon L du 21 février 2006 (FO 2006 N° 18)
+
+802.4
 Grand Conseil
 
-Art. 125)
+Art. 127)
 
 1
 
@@ -145,18 +170,6 @@ a) adopte le budget et les comptes de l'EHM par le budget et les comptes de
 l'Etat;
 b) approuve les options stratégiques s'inscrivant dans le cadre de la
 planification sanitaire prises par l'EHM.
-
-3)
-4)
-5)
-
-2
-
-RSN 150.10
-Teneur selon L du 21 février 2006 (FO 2006 N° 18)
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
-
-802.4
 2
 
 Il est informé de la réalisation des objectifs de l'EHM par un rapport
@@ -168,7 +181,7 @@ Il garantit si nécessaire les engagements de l'EHM.
 
 Conseil d'Etat
 
-Art. 136)
+Art. 138)
 
 1
 
@@ -211,6 +224,15 @@ administrateurs nommés par le Conseil d'Etat.
 
 Le Conseil d'Etat désigne parmi eux ou elles le ou la président-e et le ou la
 vice-président-e du Conseil d'administration.
+7)
+8)
+
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
+
+3
+
+802.4
 3
 
 Le ou la président-e du Conseil d'administration assure le lien avec le Conseil
@@ -220,20 +242,14 @@ Incompatibilités
 Art. 16 Ne peuvent être nommées au Conseil d'administration les personnes
 suivantes:
 a) l'ensemble du personnel des hôpitaux, y compris les médecins;
-6)
-
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
-
-3
-
-802.4
 b) les personnes se trouvant en situation de conflit d'intérêt, notamment les
 représentants des fournisseurs.
+
 Récusation
 
 Art. 17 Les membres du Conseil d'administration de l'EHM doivent se récuser
 d'office lors de discussion ou de vote dans les cas prévus à l'article 11 de la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19797).
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19799).
 
 Durée
 
@@ -283,6 +299,14 @@ g) fixe les délégations de compétence entre les administrateurs;
 h) détermine la politique d'information au sein de l'EHM et à travers les
 médias;
 i) arrête la politique de formation du personnel;
+
+9)
+
+4
+
+RSN 152.130
+
+802.4
 j) négocie les conventions tarifaires avec les assureurs;
 k) négocie les accords de partenariat ou de collaboration avec les institutions
 reconnues d'utilité publique intégrées dans la planification sanitaire.
@@ -295,13 +319,6 @@ Il édicte les règlements relatifs à l'organisation et à la gestion de l'EHM.
 Il nomme et révoque:
 
 a) les membres de la direction générale;
-7)
-
-4
-
-RSN 152.130
-
-802.4
 b) l'organe de révision.
 6
 
@@ -365,17 +382,16 @@ a) du directeur ou de la directrice générale;
 b) du directeur ou de la directrice médicale;
 c) du directeur ou de la directrice des soins infirmiers;
 d) du directeur ou de la directrice financière;
+5
+
+802.4
 e) du directeur ou de la directrice des ressources humaines;
 f) du directeur ou de la directrice d'exploitation et de la logistique.
-
 Nomination
 
 Art. 29 Le Conseil d'administration nomme les membres de la direction
 générale.
 
-5
-
-802.4
 Compétences
 
 Art. 30 La direction générale:
@@ -432,6 +448,9 @@ et d'indépendance;
 e) établir à l'intention du Conseil d'administration un rapport dans lequel il
 commente l'exécution et le résultat de sa vérification.
 
+6
+
+802.4
 Missions
 complémentaires
 
@@ -442,11 +461,9 @@ CHAPITRE 5
 Conseil des hôpitaux
 Statuts
 
-6
-
-802.4
 Art. 36 Le Conseil des hôpitaux est une commission consultative permanente
 du Conseil d'Etat.
+
 Nomination
 
 Art. 37 Le Conseil des hôpitaux est nommé par le Conseil d'Etat au début de
@@ -514,7 +531,9 @@ Indemnités
 
 Art. 43 Le Conseil d'Etat fixe les indemnités de présence, de déplacement et
 de subsistance des membres du Conseil des hôpitaux.
+7
 
+802.4
 CHAPITRE 6
 Dispositions financières
 Principe
@@ -522,9 +541,6 @@ Principe
 Art. 44 Les ressources financières de l'EHM sont composées des recettes de
 l'exercice annuel et des subventions de l'Etat, sous forme d'indemnités.
 
-7
-
-802.4
 Versement des
 subventions
 
@@ -534,7 +550,7 @@ prestations hospitalières sont versées à l'EHM.
 Etendue des
 subventions
 
-Art. 468) Le subventionnement global annuel de l'EHM comprend:
+Art. 4610) Le subventionnement global annuel de l'EHM comprend:
 a) le coût de la part cantonale au financement des prestations hospitalières
 réalisées par l'EHM, conformément à son mandat;
 b) le coût de la part cantonale au financement des prestations hospitalières
@@ -544,7 +560,7 @@ dans un hôpital non répertorié au sens de l'article 41, alinéa 3 LAMal, pour
 raisons médicales;
 c) le coût des prestations d'intérêt général au sens de l'article 49, alinéa 3
 LAMal, fournies par l'EHM, conformément à son mandat.
-Art. 479)
+Art. 4711)
 
 Paiement des
 indemnités
@@ -566,7 +582,7 @@ Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
 Cadre des
 négociations
 
-Art. 5010) Les principes généraux suivants doivent prévaloir dans le cadre des
+Art. 5012) Les principes généraux suivants doivent prévaloir dans le cadre des
 négociations, à savoir:
 a) le personnel des institutions est repris par l'EHM sur la base de la
 convention collective de travail CCT Santé 21 de droit public;
@@ -574,27 +590,26 @@ b) le personnel des institutions repris doit être affilié à une caisse de pen
 le transfert est défini et géré par l'Etat;
 c) les biens mobiliers et immobiliers afférents au secteur hospitalier des
 institutions sont seuls loués ou vendus à l'EHM;
-d) les valeurs des biens vendus à l'EHM ne doivent pas excéder leur valeur au
-bilan;
-e) les institutions gardent la propriété de l'ensemble de leur patrimoine
-extrahospitalier.
-
-8)
+10)
 
 er
 
 Teneur selon L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
 2012
-9)
+11)
 er
 Abrogé par L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
 2012
-10)
+12)
 Teneur selon L du 21 février 2006 (FO 2006 N° 18)
 
 8
 
 802.4
+d) les valeurs des biens vendus à l'EHM ne doivent pas excéder leur valeur au
+bilan;
+e) les institutions gardent la propriété de l'ensemble de leur patrimoine
+extrahospitalier.
 Durée des
 négociations et
 conciliation
@@ -663,25 +678,23 @@ Les dispositions de l'article 53, alinéas 2 et 3, sont au surplus applicables.
 Section 4: Modification du droit antérieur
 Loi de santé
 
-Art. 57 La loi de santé (LS), du 6 février 199511), est modifiée comme suit:
-Art. 9, al. 2, let. g (nouvelle)12)
-Art. 16, al. 3, let. c - Abrogée
-Art. 17a (nouveau)13)
-Titre précédant l'article 97
-Section 4: Hôpitaux et cliniques14)
-11)
+Art. 57 La loi de santé (LS), du 6 février 199513), est modifiée comme suit:
+Art. 9, al. 2, let. g (nouvelle)14)
+13)
+14)
 
 RSN 800.1
 Texte inséré dans ladite L
-13)
-Texte inséré dans ladite L
-12)
 
 9
 
 802.4
-Art. 9815)
-Art. 9916)
+Art. 16, al. 3, let. c - Abrogée
+Art. 17a (nouveau)15)
+Titre précédant l'article 97
+Section 4: Hôpitaux et cliniques16)
+Art. 9817)
+Art. 9918)
 Art. 101 - Abrogé
 Art. 101a - Abrogé
 
@@ -709,13 +722,15 @@ non.
 Loi promulguée par arrêté du Conseil d'Etat du 24 août 2005. L'entrée en
 vigueur est immédiate.
 
-14)
+15)
 
 Texte inséré dans ladite L
 Texte inséré dans ladite L
-16)
+17)
 Texte inséré dans ladite L
-15)
+18)
+Texte inséré dans ladite L
+16)
 
 10
 
@@ -731,6 +746,8 @@ Raison sociale et statut .......................................................
 1
 Siège et sites ...................................................................................
 2
+Implantation du site femme-mère-enfant ..........................................
+2a
 Buts .................................................................................................
 3
 Garantie de l'Etat .............................................................................
@@ -753,7 +770,7 @@ CHAPITRE 2
 Autorités supérieures
 Autorités supérieures .......................................................................
 11
-Grand Conseil ..................................................................................
+Grand Conseil .................................................................................
 12
 Conseil d'Etat ..................................................................................
 13
@@ -816,7 +833,7 @@ Qualité de l'organe de révision ..............................................
 33
 Missions ..........................................................................................
 34
-Missions complémentaires ...............................................................
+Missions complémentaires ..............................................................
 35
 
 CHAPITRE 5
@@ -824,11 +841,11 @@ CHAPITRE 5
 Conseil des hôpitaux
 Statuts .............................................................................................
 36
-Nomination ......................................................................................
-37
 11
 
 802.4
+Nomination ......................................................................................
+37
 Composition ....................................................................................
 38
 Participant-e-s avec voix consultative ..............................................
@@ -902,7 +919,3 @@ Référendum facultatif ........................................................
 58
 Promulgation et entrée en vigueur ...................................................
 59
-
-802.4
-
-13
