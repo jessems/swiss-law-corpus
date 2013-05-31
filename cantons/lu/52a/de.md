@@ -3,149 +3,104 @@ jurisdiction: "LU"
 number: "52a"
 title: "Verordnung über die Wahlen und die übrigen personalrechtlichen Entscheide im Zuständigkeitsbereich des Kantonsgerichtes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52829/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/52a/versions/2254/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9931"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 52a
-Verordnung
-über die Wahlen und die übrigen personalrechtlichen Entscheide im Zuständigkeitsbereich
-des Obergerichts
-vom 17. Dezember 2010* (Stand 1. Januar 2011)
+52a
 
-Das Obergericht des Kantons Luzern,
-gestützt auf die §§ 66 Unterabsatz b und 67 Absatz 3 des Personalgesetzes vom
-26. Juni 2001 1,
+Verordnung<br>über die Wahlen und die übrigen personalrechtlichen Entscheide im Zuständigkeitsbereich des Kantonsgerichtes
+
+vom 17.12.2010 (Stand 01.06.2013)
+
+Das Obergericht des Kantons Luzern,[^1]
+
+gestützt auf die §§ 66 Unterabsatz b und 67 Absatz 3 des Personalgesetzes vom 26. Juni 2001[^2],
+
 beschliesst:
 
-I. Wahlen
-1. Wahlen durch das Obergericht
-§1
+# 1 Wahlen
 
-Leitung der Gruppen
-a. Wahlbehörde und Amtsdauer
+## 1.1 Wahlen durch das Kantonsgericht
 
-1
+###### § 1 Leitung der Gruppen a. Wahlbehörde und Amtsdauer
 
-Das Obergericht wählt den Präsidenten oder die Präsidentin beziehungsweise den Leiter oder die Leiterin der Gruppe auf eine Amtsdauer von vier Jahren. Wiederwahl ist
-möglich.
-2
+<sup>1</sup> Das Kantonsgericht wählt den Präsidenten oder die Präsidentin beziehungsweise den Leiter oder die Leiterin der Gruppe auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.
 
-Die Amtsperiode ist identisch mit derjenigen der erstinstanzlichen Gerichte.
+<sup>2</sup> Die Amtsperiode ist identisch mit derjenigen der erstinstanzlichen Gerichte.
 
-3
+<sup>3</sup> Der Leiter oder die Leiterin der Gruppe Grundbuch wird auf unbestimmte Zeit gewählt.
 
-Der Leiter oder die Leiterin der Gruppe Grundbuch wird auf unbestimmte Zeit gewählt.
+###### § 2 b. Wahlvorschlag
 
-* G 2010 401
-1
-SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>1</sup> Die Gruppen können dem Kantonsgericht einen Vorschlag für die Wahl ihres Präsidenten oder ihrer Präsidentin beziehungsweise ihres Leiters oder ihrer Leiterin einreichen.
 
-2
+<sup>2</sup> Der Vorschlag ist für das Kantonsgericht nicht bindend.
 
-Nr. 52a
+###### § 3 Weitere Funktionen
 
-§2
+<sup>1</sup> Das Kantonsgericht wählt den stellvertretenden Leiter oder die stellvertretende Leiterin Grundbuch, die Grundbuchverwalterinnen und -verwalter, die stellvertretenden Grundbuchverwalterinnen und -verwalter sowie die nicht im Sportelsystem tätigen Konkursbeamtinnen und -beamten und deren Stellvertreterinnen und Stellvertreter in das öffentlich-rechtliche Arbeitsverhältnis nach dem kantonalen Personalgesetz.
 
-b. Wahlvorschlag
+<sup>2</sup> Für die Wahl des stellvertretenden Leiters oder der stellvertretenden Leiterin Grundbuch, der Grundbuchverwalterinnen und -verwalter und der stellvertretenden Grundbuchverwalterinnen und -verwalter steht dem Leiter oder der Leiterin Grundbuch ein Vorschlagsrecht zu. Der Vorschlag ist für das Kantonsgericht nicht bindend.
 
-1
+<sup>3</sup> Die im Sportelsystem tätigen Konkursbeamtinnen und -beamten werden vom Kantonsgericht gewählt und abberufen. Die Abberufung erfolgt in sinngemässer Anwendung der Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis nach dem kantonalen Personalgesetz.
 
-Die Gruppen können dem Obergericht einen Vorschlag für die Wahl ihres Präsidenten
-oder ihrer Präsidentin beziehungsweise ihres Leiters oder ihrer Leiterin einreichen.
-2
+## 1.2 Wahlen durch unterstellte Gerichte und Organisationseinheiten
 
-Der Vorschlag ist für das Obergericht nicht bindend.
+###### § 4 Angestellte
 
-§3
+<sup>1</sup> Die dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten wählen ihre übrigen Angestellten.
 
-Weitere Funktionen
+<sup>2</sup> Die Geschäftsleitung der Gruppe erstinstanzliche Gerichte wählt die Mitarbeitenden der zentralen Einsatzgruppe (Pool).
 
-1
+# 2 Übrige personalrechtliche Entscheide
 
-Das Obergericht wählt den stellvertretenden Leiter oder die stellvertretende Leiterin
-Grundbuch, die Grundbuchverwalterinnen und -verwalter, die stellvertretenden Grundbuchverwalterinnen und -verwalter sowie die nicht im Sportelsystem tätigen Konkursbeamtinnen und -beamten und deren Stellvertreterinnen und Stellvertreter in das öffentlich-rechtliche Arbeitsverhältnis nach dem kantonalen Personalgesetz.
-2
+###### § 5 Zuständige Behörde
 
-Für die Wahl des stellvertretenden Leiters oder der stellvertretenden Leiterin Grundbuch, der Grundbuchverwalterinnen und -verwalter und der stellvertretenden Grundbuchverwalterinnen und -verwalter steht dem Leiter oder der Leiterin Grundbuch ein
-Vorschlagsrecht zu. Der Vorschlag ist für das Obergericht nicht bindend.
-3
+<sup>1</sup> Das Kantonsgericht entscheidet bezüglich der Leiterinnen und Leiter der Gruppen, der Gerichts- und Abteilungspräsidentinnen und -präsidenten und der Richterinnen und Richter der erstinstanzlichen Gerichte, der Friedensrichterinnen und -richter, des Präsidenten oder der Präsidentin der Schlichtungsbehörde Miete und Pacht, des stellvertretenden Leiters oder der stellvertretenden Leiterin Grundbuch, der Grundbuchverwalterinnen und -verwalter, der stellvertretenden Grundbuchverwalterinnen und -verwalter und der Konkursbeamtinnen und -beamten über
 
-Die im Sportelsystem tätigen Konkursbeamtinnen und -beamten werden vom Obergericht gewählt und abberufen. Die Abberufung erfolgt in sinngemässer Anwendung der
-Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis nach dem kantonalen
-Personalgesetz.
+- a. die Einreihung und Festsetzung des Erstlohns,
+- b. die Bewilligung von Urlaub von mehr als zwei Monaten,
+- c. die Bewilligung von Weiterbildungsbeiträgen von mehr als 2000 Franken,
+- d. die Auszahlung von Dienstaltersgeschenken.
 
-2. Wahlen durch unterstellte Gerichte und Organisationseinheiten
-§4
+<sup>2</sup> Die übrigen personalrechtlichen Entscheide treffen
 
-Angestellte
+- a. das Kantonsgericht für den Präsidenten oder die Präsidentin beziehungsweise die Leiterinnen und Leiter der Gruppen und die Konkursbeamtinnen und -beamten,
+- b. die Gruppe erstinstanzliche Gerichte für die frei einsetzbaren Richterinnen und Richter und die Angestellten der Gruppe,
+- c. die erstinstanzlichen Gerichte, unter Vorbehalt von Unterabsatz a, für ihre Präsidentinnen und Präsidenten, Richterinnen und Richter und Angestellten,
+- d. die Gruppe Schlichtungsbehörden, unter Vorbehalt von Unterabsatz a, für die Friedensrichterinnen und -richter und den Präsidenten oder die Präsidentin der Schlichtungsbehörde Miete und Pacht,
+- e. die Schlichtungsbehörden für ihre Mitglieder und Angestellten,
+- f. der Leiter oder die Leiterin Grundbuch für seine oder ihre Angestellten,
+- g. die Grundbuchverwalterinnen und -verwalter für ihre Angestellten,
+- h. die Konkursbeamtinnen und -beamten der staatlich geführten Konkursämter für ihre Angestellten.
 
-1
+# 3 Schlussbestimmungen
 
-Die dem Obergericht unterstellten Gerichte und Organisationseinheiten wählen ihre übrigen Angestellten.
-2
+###### § 6 Aufhebung eines Erlasses
 
-Die Geschäftsleitung der Gruppe erstinstanzliche Gerichte wählt die Mitarbeitenden
-der zentralen Einsatzgruppe (Pool).
+<sup>1</sup> Die Verordnung über die Delegation der Wahlkompetenz vom 20. Januar 2003[^3] wird aufgehoben.
 
-Nr. 52a
+###### § 7 Inkrafttreten
 
-3
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-II. Übrige personalrechtliche Entscheide
-§5
+G 2010 401
 
-Zuständige Behörde
+# Änderungstabelle - nach Paragraf
 
-1
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | G 2010 401 |
 
-Das Obergericht entscheidet bezüglich der Leiterinnen und Leiter der Gruppen, der Gerichts- und Abteilungspräsidentinnen und -präsidenten und der Richterinnen und Richter
-der erstinstanzlichen Gerichte, der Friedensrichterinnen und -richter, des Präsidenten
-oder der Präsidentin der Schlichtungsbehörde Miete und Pacht, des stellvertretenden
-Leiters oder der stellvertretenden Leiterin Grundbuch, der Grundbuchverwalterinnen
-und -verwalter, der stellvertretenden Grundbuchverwalterinnen und -verwalter und der
-Konkursbeamtinnen und -beamten über
-a. die Einreihung und Festsetzung des Erstlohns,
-b. die Bewilligung von Urlaub von mehr als zwei Monaten,
-c. die Bewilligung von Weiterbildungsbeiträgen von mehr als 2000 Franken,
-d. die Auszahlung von Dienstaltersgeschenken.
-2
-Die übrigen personalrechtlichen Entscheide treffen
-a. das Obergericht für den Präsidenten oder die Präsidentin beziehungsweise die Leiterinnen und Leiter der Gruppen und die Konkursbeamtinnen und -beamten,
-b. die Gruppe erstinstanzliche Gerichte für die frei einsetzbaren Richterinnen und
-Richter und die Angestellten der Gruppe,
-c. die erstinstanzlichen Gerichte, unter Vorbehalt von Unterabsatz a, für ihre Präsidentinnen und Präsidenten, Richterinnen und Richter und Angestellten,
-d. die Gruppe Schlichtungsbehörden, unter Vorbehalt von Unterabsatz a, für die Friedensrichterinnen und -richter und den Präsidenten oder die Präsidentin der Schlichtungsbehörde Miete und Pacht,
-e. die Schlichtungsbehörden für ihre Mitglieder und Angestellten,
-f. der Leiter oder die Leiterin Grundbuch für seine oder ihre Angestellten,
-g. die Grundbuchverwalterinnen und -verwalter für ihre Angestellten,
-h. die Konkursbeamtinnen und -beamten der staatlich geführten Konkursämter für ihre
-Angestellten.
+# Änderungstabelle - nach Beschlussdatum
 
-III. Schlussbestimmungen
-§6
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 401 |
 
-Aufhebung eines Erlasses
-
-Die Verordnung über die Delegation der Wahlkompetenz vom 20. Januar 2003 2 wird
-aufgehoben.
-
-2
-
-G 2003 5 (SRL Nr. 52a)
-
-4
-
-§7
-
-Nr. 52a
-Inkrafttreten
-
-Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 17. Dezember 2010
-Im Namen des Obergerichts
-Der Präsident: Kurt Boesch
-Die Generalsekretärin: Ruth Aregger
+[^1]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde im Titel, im 1. Zwischentitel sowie in den §§ 1–5 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+[^2]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^3]: G 2003 5 (SRL Nr. 52a)
