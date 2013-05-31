@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "142.110"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/84469/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/84471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17102"
 format: "pdf-layout"
 ---
@@ -704,8 +704,13 @@ Beteiligt sich der Präsident an der Beratung eines Geschäftes, so führt währ
 
 <sup>1</sup> Die Abstimmung nimmt der Präsident in folgender Weise vor:
 
-- 1. entweder grundsätzlich, indem über die Hauptanträge einzeln oder in Gegenüberstellung zuerst abgestimmt und dabei die Abänderungsanträge nachheriger Abstimmung vorbehalten werden;
-- 2. oder eventuell, indem zuerst mit Vorbehalt der Hauptanträge über die Abänderungsanträge selbst entschieden wird. Liegen auch Unterabänderungsanträge vor, so ist zuerst subeventuell abzustimmen.
+- 1. entweder grundsätzlich, indem über die Hauptanträge einzeln oder in Gegen-
+
+überstellung zuerst abgestimmt und dabei die Abänderungsanträge nachheriger Abstimmung vorbehalten werden;
+
+- 2. oder eventuell, indem zuerst mit Vorbehalt der Hauptanträge über die Abän-
+
+derungsanträge selbst entschieden wird. Liegen auch Unterabänderungsanträge vor, so ist zuerst subeventuell abzustimmen.
 
 <sup>2</sup> Ist eine Abstimmungsfrage teilbar, so hat jedes Mitglied das Recht, getrennte Abstimmung zu verlangen.
 
@@ -843,6 +848,10 @@ ersetzt.
 
 Die im Zeitpunkt des Inkrafttretens dieser Änderung gewählten Mitglieder von Interkantonalen Geschäftsprüfungskommissionen bleiben bis zu einem allfälligen Rücktritt, längstens bis zum Ablauf der Amtsdauer 2004 – 2008 im Amt.
 
+## Übergangsbestimmung zur Änderung vom 28. Juni 2012
+
+§ 73 Abs. 3 gilt befristet bis zum 31. Dezember 2017.
+
 # Anhang:[^82]
 
 # Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
@@ -854,10 +863,11 @@ Staatswirtschaftskommission
 
 Rechts- und Justizkommission
 
-- - Oberaufsicht über die Rechtspflege (exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und Datenschutz[^83]
+- - Oberaufsicht über die Rechtspflege (inklusive die Rechtspflege durch die Strafverfolgungsbehörden; exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und Datenschutz[^83]
 - - Prüfung der vom Kantonsrat zu validierenden Wahlen
+- - Vorbereitung und Vorberatung der Wahl der vom Kantonsrat zu wählenden Mitglieder der Justizbehörden[^84]
 - - Vorberatung von neuen oder zu revidierenden Rechtspflegeerlassen
-- - Vorberatung oder Entscheid von Begnadigungsgesuchen nach Massgabe der Justizverordnung[^84]
+- - Vorberatung oder Entscheid von Begnadigungsgesuchen nach Massgabe der Justizverordnung[^85]
 - - Vorberatung von Petitionen
 
 Kommission für Bauten, Strassen und Anlagen
@@ -879,7 +889,7 @@ Kommission für Gesundheit und Soziale Sicherheit
 - - Vorberatung von Vorlagen, welche die Bereiche Gesundheit, Heime und Spitäler, Sozialhilfe und Sozialversicherung sowie Lebensmittel- und Seuchenpolizei betreffen
 - - Vorberatung von Bürgerrechtsvorlagen
 
-Konkordatskommission[^85]
+Konkordatskommission[^86]
 
 - - Information über Aufnahme, Gegenstand und Verlauf von Konkordatsverhandlungen
 - - Abgabe von Stellungnahmen und Empfehlungen zu wichtigen Entscheidungen und zu Verhandlungen
@@ -889,9 +899,9 @@ Konkordatskommission[^85]
 
 Aufsichtskommission für die Kantonalbank
 
-- - vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank[^86]
+- - vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank[^87]
 
-[^1]: GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18-325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai 2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60), vom 28. März 2007 (GS 21-117c), vom 25. April 2007 (GS 21-126), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153d), vom 18. November 2009 (Justizverordnung, GS 22-82n) und vom 28. Juni 2012 (Kantonsratsbeschluss Ausgabenbremse und Aufwandbegrenzung, GS 23-44a).
+[^1]: GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18-325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai 2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60), vom 28. März 2007 (GS 21-117c), vom 25. April 2007 (GS 21-126), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153d), vom 18. November 2009 (Justizverordnung, GS 22-82n), vom 28. Juni 2012 (Kantonsratsbeschluss Ausgabenbremse und Aufwandbegrenzung, GS 23-44a) und vom 20. Februar 2013 (GS 23-67).
 [^2]: Neu eingefügt am 16. September 1998.
 [^3]: Neu eingefügt am 16. September 1998.
 [^4]: Fassung vom 16. September 1998.
@@ -971,9 +981,10 @@ Aufsichtskommission für die Kantonalbank
 [^78]: SRSZ 140.510.
 [^79]: SRSZ 233.110.
 [^80]: SRSZ 400.100.
-[^81]: Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 sind am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548), vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925), vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2001), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 18. November 2009 am 1. April 2010 (§ 77 Bst. e, Abl 2010 643) und am 1. Januar 2011 (§ 39 und Anhang, Abl 2010 1508) und vom 28. Juni 2012 am 1. Dezember 2012 (Abl 2012 2757) in Kraft getreten.
+[^81]: Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 sind am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548), vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925), vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2001), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 18. November 2009 am 1. April 2010 (§ 77 Bst. e, Abl 2010 643) und am 1. Januar 2011 (§ 39 und Anhang, Abl 2010 1508), vom 28. Juni 2012 am 1. Dezember 2012 (Abl 2012 2757) und vom 20. Februar 2013 am 1. Juni 2013 (Abl 2013 1283) in Kraft getreten.
 [^82]: Neu angefügt am 16. September 1998.
-[^83]: Fassung vom 23. Mai 2007.
-[^84]: Fassung vom 18. November 2009.
-[^85]: Neu eingefügt am 15. Februar 2006.
-[^86]: SRSZ 321.100.
+[^83]: Fassung vom 20. Februar 2013.
+[^84]: Neu eingefügt am 20. Februar 2013.
+[^85]: Fassung vom 18. November 2009.
+[^86]: Neu eingefügt am 15. Februar 2006.
+[^87]: SRSZ 321.100.
