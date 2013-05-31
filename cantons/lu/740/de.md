@@ -3,1207 +3,949 @@ jurisdiction: "LU"
 number: "740"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/59959/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/740/versions/2429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11350"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 740
-Gesetz
-über den Feuerschutz
-vom 5. November 1957* (Stand 1. Januar 2009)
+740
+
+Gesetz<br>über den Feuerschutz
+
+(FSG)
+
+vom 05.11.1957 (Stand 01.06.2013)
 
 Der Grosse Rat des Kantons Luzern,
-auf den Vorschlag des Regierungsrates 1 und den Bericht einer Kommission,
+
+auf den Vorschlag des Regierungsrates[^1] und den Bericht einer Kommission,
+
 beschliesst:
 
-I. Allgemeines
-A. Zweck und Geltungsbereich
-§1
-Zweck
-Das Gesetz bestimmt die Massnahmen zur Verhütung und Bekämpfung von Brandfällen.
-§2
-1
-2
-
-Geltungsbereich
-Das Gesetz gilt für das ganze Kantonsgebiet.
-Vorbehalten bleiben die besonderen Bestimmungen der eidgenössischen Erlasse. 2
-
-3
-
-Für den vorbeugenden Brandschutz gelten die Schweizerischen Brandschutzvorschriften VKF3, welche vom zuständigen Organ gemäss Interkantonaler Vereinbarung zum
-
-* G XV 328; Abkürzung FSG. Nach § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft
-seit dem 1. Januar 1977 (SRL Nr. 750), wurden die Ausdrücke «Brandversicherungsanstalt» und «kantonale Brandversicherungsanstalt» in den §§ 3, 4, 6, 8, 11, 18, 21, 23, 29, 32, 33, 35, 41, 43, 44, 46,
-47, 50, 51, 57, 58, 60, 66, 70, 72, 74, 78, 80, 81, 84, 89, 90, 94, 95, 100, 111, 114, 116, 122
-durch «Gebäudeversicherung» ersetzt.
-1
-GR 1956 102
-2
-Gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), wurde der Absatz 2 neu gefasst, und die Absätze 3 und 4 wurden eingefügt.
-3
-vgl. http://bsvonline.vkf.ch
-
-2
-
-Nr. 740
-
-Abbau technischer Handelshemmnisse (IVTH) vom 23. Oktober 1998 4 für verbindlich
-erklärt wurden. 5
-4
-
-Der Regierungsrat regelt das Nähere in einer Verordnung. 6
-
-§ 2a7
-
-Begriffe
-Unter den in diesem Gesetz verwendeten Personenbezeichnungen werden Männer und
-Frauen verstanden.
-
-B. Organe
-1. Vollzugsorgane
-
-§3
-
-Aufzählung
-Mit dem Vollzug des Feuerschutzes sind beauftragt:
-1. die Gemeinderäte; eine abweichende Regelung in einem rechtsetzenden Erlass der
-Gemeinde bleibt vorbehalten; 8
-2. die Gebäudeversicherung;
-3. ... 9
-4. die Kaminfegermeister;
-5. der kantonale Feuerwehrinspektor;
-6. die Feuerwehrinstruktoren;
-7. die Gemeindefeuerwehren;
-8. die Betriebsfeuerwehren.
-
-§4
-
-Gebäudeversicherung
-Die Gebäudeversicherung überwacht den gesamten Feuerschutz und führt ihn durch,
-soweit nach diesem Gesetz nicht andere Organe zuständig sind. Sie erlässt die erforderlichen Weisungen.
-1
-
-2
-Zur Vorbereitung wichtiger Erlasse von allgemeiner Bedeutung und für besondere
-technische Kontrollen hat die Gebäudeversicherung Fachorganisationen oder Inspektorate beizuziehen.
-4
-
-SRL Nr. 949
-Gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), wurde der Absatz 2 neu gefasst, und die Absätze 3 und 4 wurden eingefügt.
-6
-Gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), wurde der Absatz 2 neu gefasst, und die Absätze 3 und 4 wurden eingefügt.
-7
-Eingefügt durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-8
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-9
-Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-5
+# 1 Allgemeines
 
-Nr. 740
+## 1.1 Zweck und Geltungsbereich
 
-3
+###### § 1 Zweck
 
-3
-Die Gebäudeversicherung macht durch Veröffentlichungen periodisch auf häufige Gefahrenquellen aufmerksam. 10
+<sup>1</sup> Das Gesetz bestimmt die Massnahmen zur Verhütung und Bekämpfung von Brandfällen.
 
-2. Aufsichtsbehörden
-
-§5
-Aufsicht
-Mit der Aufsicht sind beauftragt:
-1. die Verwaltungskommission der Gebäudeversicherung11;
-2. das Justiz- und Sicherheitsdepartement 12;
-3. der Regierungsrat.
+###### § 2 Geltungsbereich
 
-C. Allgemeiner Brandschutz 13
-§ 614
-1
+<sup>1</sup> Das Gesetz gilt für das ganze Kantonsgebiet.
 
-Jedermann ist verpflichtet, Brände und Explosionen zu vermeiden.
+<sup>2</sup> Vorbehalten bleiben die besonderen Bestimmungen der eidgenössischen Erlasse. \*
 
-2
+<sup>3</sup> Für den vorbeugenden Brandschutz gelten die Schweizerischen Brandschutzvorschriften VKF[^2], welche vom zuständigen Organ gemäss Interkantonaler Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH) vom 23. Oktober 1998[^3] für verbindlich erklärt wurden. \*
 
-Wer andere Personen beaufsichtigt, sorgt dafür, dass diese die Gefahren kennen und
-die nötige Vorsicht walten lassen.
+<sup>4</sup> Der Regierungsrat regelt das Nähere in einer Verordnung. \*
 
-§ 715
+###### § 2a \* Begriffe
 
-II. Bauweise
-§ 816
-1
+<sup>1</sup> Unter den in diesem Gesetz verwendeten Personenbezeichnungen werden Männer und Frauen verstanden.
 
-Überprüfung
-Die Gemeinden überprüfen die Neu- und Umbauten in Bezug auf den Feuerschutz.
+## 1.2 Organe
 
-10
+### 1.2.1 Vollzugsorgane
 
-Eingefügt durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar
-1977 (SRL Nr. 750), wurde der Ausdruck «Aufsichtskommission der Brandversicherungsanstalt» durch
-«Verwaltungskommission der Gebäudeversicherung» ersetzt.
-12
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-13
-Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-14
-Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-15
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-16
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-11
+###### § 3 Aufzählung
 
-4
+<sup>1</sup> Mit dem Vollzug des Feuerschutzes sind beauftragt:
 
-Nr. 740
+- 1. \* die Gemeinderäte; eine abweichende Regelung in einem rechtsetzenden Erlass der Gemeinde bleibt vorbehalten;
+- 2. die Gebäudeversicherung[^4];
+- 3. \* …
+- 4. die Kaminfegermeister;
+- 5. der kantonale Feuerwehrinspektor;
+- 6. die Feuerwehrinstruktoren;
+- 7. die Gemeindefeuerwehren;
+- 8. die Betriebsfeuerwehren.
 
-2
+###### § 4 Gebäudeversicherung
 
-Industrie- und Gewerbebauten, Hochhäuser, Lagerhäuser sowie Bauten und Räume,
-die der Aufnahme einer grösseren Zahl von Personen dienen, sind vor der Erteilung der
-Baubewilligung durch die Gebäudeversicherung zu begutachten.
+<sup>1</sup> Die Gebäudeversicherung überwacht den gesamten Feuerschutz und führt ihn durch, soweit nach diesem Gesetz nicht andere Organe zuständig sind. Sie erlässt die erforderlichen Weisungen.
 
-§§ 9–19 17
+<sup>2</sup> Zur Vorbereitung wichtiger Erlasse von allgemeiner Bedeutung und für besondere technische Kontrollen hat die Gebäudeversicherung Fachorganisationen oder Inspektorate beizuziehen.
 
-III. Feuerungs- und Rauchabzugsanlagen
-§§ 20–2118
-§ 22
+<sup>3</sup> Die Gebäudeversicherung macht durch Veröffentlichungen periodisch auf häufige Gefahrenquellen aufmerksam. \*
 
-Meldepflicht
-Werden Feuerungs- und Rauchabzugsanlagen neu erstellt oder abgeändert, so hat dies
-der Eigentümer oder Besitzer vor der Ausführung dem zuständigen Kaminfegermeister
-anzuzeigen.
-1
+### 1.2.2 Aufsichtsbehörden
 
-2
+###### § 5 Aufsicht
 
-Jede im Rohbau fertige, neue oder umgeänderte Feuerungs- und Rauchabzugsanlage ist
-dem Kaminfegermeister zur Kontrolle anzumelden, bevor sie eingedeckt oder verputzt
-wird.
+<sup>1</sup> Mit der Aufsicht sind beauftragt:
 
-§ 2319
-§ 24
-1
+- 1. die Verwaltungskommission der Gebäudeversicherung[^5];
+- 2. das Justiz- und Sicherheitsdepartement[^6];
+- 3. der Regierungsrat.
 
-Gasfeuerungen
+## 1.3 Allgemeiner Brandschutz \*
 
-... 20
+###### § 6 \*
 
-2
+<sup>1</sup> Jedermann ist verpflichtet, Brände und Explosionen zu vermeiden.
 
-Die Bewilligung und Kontrolle von Gaseinrichtungen zu Beleuchtungs-, Koch- oder
-Heizzwecken erfolgen durch das Gaswerk in Verbindung mit der örtlichen Feuerschau.
+<sup>2</sup> Wer andere Personen beaufsichtigt, sorgt dafür, dass diese die Gefahren kennen und die nötige Vorsicht walten lassen.
 
-§ 2521
+###### § 7 \* …
 
-17
+# 2 Bauweise
 
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-20
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-21
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-18
-19
+###### § 8 \* Überprüfung
 
-Nr. 740
+<sup>1</sup> Die Gemeinden überprüfen die Neu- und Umbauten in Bezug auf den Feuerschutz.
 
-5
+<sup>2</sup> Industrie- und Gewerbebauten, Hochhäuser, Lagerhäuser sowie Bauten und Räume, die der Aufnahme einer grösseren Zahl von Personen dienen, sind vor der Erteilung der Baubewilligung durch die Gebäudeversicherung zu begutachten.
 
-IV. Elektrische Installationen
-§ 26
+###### § 9 \* …
 
-Eidgenössische und kantonale Vorschriften
-Erstellung, Betrieb und Kontrolle von elektrischen Anlagen unterstehen den eidgenössischen Vorschriften. Diese gelten auch für die Materialien und die elektrischen Apparate, die zum Erstellen von Gebäudeinstallationen oder zum Anschluss daran verwendet
-werden.
+###### § 10 \* …
 
-1
+###### § 11 \* …
 
-2
+###### § 12 \* …
 
-Der Regierungsrat kann durch Verordnung ergänzende feuerpolizeiliche Vorschriften
-erlassen.
+###### § 13 \* …
 
-§§ 27–3022
+###### § 14 \* …
 
-...23
-§ 3124
+###### § 15 \* …
 
-VI. Feuergefährliche Stoffe und Waren
-§ 3225
-§ 33
+###### § 16 \* …
 
-Bewilligung
-Wer feuergefährliche Stoffe und Waren in bewilligungspflichtigen Mengen lagern, herstellen, verarbeiten, transportieren oder verkaufen will, hat vorher bei der Gebäudeversicherung um eine Bewilligung nachzusuchen.
+###### § 17 \* …
 
-§§ 34–3526
+###### § 18 \* …
 
-22
+###### § 19 \* …
 
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-Der Zwischentitel «V. Blitzschutzanlagen» wurde durch Änderung vom 13. Februar 2006, in Kraft seit
-dem 1. Juli 2006 (G 2006 156), aufgehoben.
-24
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-25
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-26
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-23
+# 3 Feuerungs- und Rauchabzugsanlagen
 
-6
+###### § 20 \* …
 
-Nr. 740
+###### § 21 \* …
 
-VII. Besondere Vorschriften
-...27
-§§ 36–4128
+###### § 22 Meldepflicht
 
-...29
-§ 4230
+<sup>1</sup> Werden Feuerungs- und Rauchabzugsanlagen neu erstellt oder abgeändert, so hat dies der Eigentümer oder Besitzer vor der Ausführung dem zuständigen Kaminfegermeister anzuzeigen.
 
-C. Industrielle und gewerbliche Betriebe, Lagerhäuser und
-Lagerplätze
-§ 43
-Bewilligungspflicht
-Die Erstellung von Neubauten sowie der Umbau und die Einrichtung bestehender Räume zu industriellen und gewerblichen Zwecken, ferner die Änderung der Zweckbestimmung und Benützungsweise, wenn damit eine grössere Brand- oder Explosionsgefahr
-verbunden ist, bedürfen der vorgängigen Genehmigung der Gebäudeversicherung.
-§ 44
+<sup>2</sup> Jede im Rohbau fertige, neue oder umgeänderte Feuerungs- und Rauchabzugsanlage ist dem Kaminfegermeister zur Kontrolle anzumelden, bevor sie eingedeckt oder verputzt wird.
 
-Besondere Sicherungsmassnahmen
+###### § 23 \* …
 
-Für Betriebe mit erhöhten Brand- und Explosionsgefahren kann die Gebäudeversicherung besondere Sicherungsmassnahmen und Schutzzonen vorschreiben.
+###### § 24 Gasfeuerungen
 
-§§ 45–5531
+<sup>1</sup> ... \*
 
-27
-Der Zwischentitel «A. Landwirtschaftliche Betriebe» wurde durch Änderung vom 13. Februar 2006, in
-Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben.
-28
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-29
-Der Zwischentitel «B. Einstellräume und Reparaturwerkstätten» wurde durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben.
-30
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-31
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+<sup>2</sup> Die Bewilligung und Kontrolle von Gaseinrichtungen zu Beleuchtungs-, Koch- oder Heizzwecken erfolgen durch das Gaswerk in Verbindung mit der örtlichen Feuerschau.
 
-Nr. 740
+###### § 25 \* …
 
-7
+# 4 Elektrische Installationen
 
-§ 5632
+###### § 26 Eidgenössische und kantonale Vorschriften
 
-Feuerlöscheinrichtungen
-Auf dem Areal von industriellen Anlagen, gewerblichen Betrieben, Lagergebäuden und
-Lagerplätzen sind die notwendigen Hydranten an leistungsfähigen Zuleitungen anzuordnen.
+<sup>1</sup> Erstellung, Betrieb und Kontrolle von elektrischen Anlagen unterstehen den eidgenössischen Vorschriften. Diese gelten auch für die Materialien und die elektrischen Apparate, die zum Erstellen von Gebäudeinstallationen oder zum Anschluss daran verwendet werden.
 
-§ 57
+<sup>2</sup> Der Regierungsrat kann durch Verordnung ergänzende feuerpolizeiliche Vorschriften erlassen.
 
-Lagerplätze und Höfe
-Lagerplätze und Höfe zwischen Gebäuden dürfen nicht derart überbaut oder belegt
-werden, dass die Brandbekämpfung dadurch erschwert wird.
+###### § 27 \* …
 
-1
+###### § 28 \* …
 
-2
+###### § 29 \* …
 
-Für grosse Lager im Freien kann die Gebäudeversicherung zweckmässige Unterteilungen verlangen.
+###### § 30 \* …
 
-D. Bauten und Räume, die der Aufnahme einer grösseren Zahl
-von Personen dienen
-§ 58
+# 5 … \*
 
-Bewilligungspflicht
-Vor der Erstellung und dem Umbau von Gebäuden oder Räumen, die der Aufnahme einer grösseren Anzahl von Personen dienen, wie Hotels, Krankenhäuser, Heime, Warenhäuser, Theater, Kinos, ist die Bewilligung der Gebäudeversicherung einzuholen.
+###### § 31 \* …
 
-§ 59
+# 6 Feuergefährliche Stoffe und Waren
 
-Lage
-Räume, die der Aufnahme einer grösseren Anzahl von Personen dienen, müssen so gelegen sein, dass ein rasches Verlassen durch direkte Ausgänge auf freie Plätze mit genügender Aufnahme- und Fluchtmöglichkeit sichergestellt ist.
+###### § 32 \* …
 
-§§ 60–6833
+###### § 33 Bewilligung
 
-...34
-§ 6935
+<sup>1</sup> Wer feuergefährliche Stoffe und Waren in bewilligungspflichtigen Mengen lagern, herstellen, verarbeiten, transportieren oder verkaufen will, hat vorher bei der Gebäudeversicherung um eine Bewilligung nachzusuchen.
 
-32
+###### § 34 \* …
 
-Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-Der Zwischentitel «E. Besonders feuergefährliche Arbeiten» wurde durch Änderung vom 13. Februar
-2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben.
-35
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-33
-34
+###### § 35 \* …
 
-8
+# 7 Besondere Vorschriften
 
-Nr. 740
+## 7.1 … \*
 
-VIII. Kaminfegerdienst und Feuerschau
-A. Kaminfegerdienst
-§ 70
+###### § 36 \* …
 
-Wahl
-Der Kanton wird in Kaminfegerkreise eingeteilt. Für jeden Kreis wählt das Justiz- und
-Sicherheitsdepartement einen Kaminfegermeister und nötigenfalls einen MeisterStellvertreter. 36
-1
+###### § 37 \* …
 
-2
-Zum Meister oder Stellvertreter wählbar ist jeder Kaminfeger, der im Besitze des
-schweizerischen Meisterdiploms ist und sich bei der Gebäudeversicherung über ausreichende Kenntnis der Feuerschutzvorschriften ausgewiesen hat. Die Wahl des Meisters
-erfolgt für die Dauer von vier Jahren. Der Meister hat in seinem Kreise, in der Stadt Luzern auf Stadtgebiet, Wohnsitz zu nehmen.
-3
+###### § 38 \* …
 
-Die Ernennung eines Meisters oder Meister-Stellvertreters wird hinfällig bei wiederholten schweren Pflichtvernachlässigungen oder bleibender Dienstunfähigkeit. Beim
-Tod des Meisters kann der Witwe oder dem Überlebenden einer eingetragenen Partnerschaft auf Antrag der Gebäudeversicherung durch das Justiz- und Sicherheitsdepartement für höchstens zwei Jahre die Fortführung des Geschäfts auf eigene Rechnung bewilligt werden. In diesem Fall und bei längerer dienstlicher Verhinderung des Meisters
-ist die Wahl eines Meister-Stellvertreters unerlässlich. 37
+###### § 39 \* …
 
-§ 71
+###### § 40 \* …
 
-Zuständigkeit
-Dem Kaminfegermeister steht allein das Recht zu, in seinem Kreise Kaminfegerarbeiten
-auszuführen oder durch seine Angestellten ausführen zu lassen.
+###### § 41 \* …
 
-§ 72
+## 7.2 … \*
 
-Verantwortung
-Die Verantwortlichkeit des Kaminfegermeisters, des Stellvertreters und der Angestellten richtet sich nach dem schweizerischen Obligationenrecht.
+###### § 42 \* …
 
-1
+## 7.3 Industrielle und gewerbliche Betriebe, Lagerhäuser und Lagerplätze
 
-2
-Der Meister und der Stellvertreter sind verpflichtet, im Einvernehmen mit der Gebäudeversicherung eine ausreichende Haftpflichtversicherung abzuschliessen.
+###### § 43 Bewilligungspflicht
 
-§ 73
-Pflichten der Gebäudeeigentümer, Mieter und Pächter
-Gebäudeeigentümer sowie Mieter und Pächter sind verpflichtet, die Kaminfegerarbeiten
-in ihren Räumen frei und ungehindert und zu den vorgeschriebenen Terminen durchführen zu lassen.
-36
+<sup>1</sup> Die Erstellung von Neubauten sowie der Umbau und die Einrichtung bestehender Räume zu industriellen und gewerblichen Zwecken, ferner die Änderung der Zweckbestimmung und Benützungsweise, wenn damit eine grössere Brand- oder Explosionsgefahr verbunden ist, bedürfen der vorgängigen Genehmigung der Gebäudeversicherung.
 
-Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007
-(G 2006 316).
-37
+###### § 44 Besondere Sicherungsmassnahmen
 
-Nr. 740
+<sup>1</sup> Für Betriebe mit erhöhten Brand- und Explosionsgefahren kann die Gebäudeversicherung besondere Sicherungsmassnahmen und Schutzzonen vorschreiben.
 
-9
+###### § 45 \* …
 
-§ 74
-Kontrolle
-Der Kaminfegermeister beziehungsweise der Stellvertreter hat über seine beruflichen
-Verrichtungen eine Kontrolle zu führen, die durch die Organe der Gebäudeversicherung
-periodisch zu überprüfen ist.
-§ 75
+###### § 46 \* …
 
-Tarif
-Die Kosten der Kaminfegerarbeiten fallen zu Lasten des Wohnungs- oder Betriebsinhabers. Subsidiär haftet dafür der Gebäudeeigentümer.
-1
+###### § 47 \* …
 
-2
+###### § 48 \* …
 
-Der Regierungsrat erlässt für die Berechnung dieser Kosten einen Gebührentarif.
+###### § 49 \* …
 
-§ 76
-Russpflicht
-Alle Feuerungs- und Rauchabzugsanlagen müssen entsprechend der Beanspruchung in
-regelmässigen Zeitabständen durch den Kaminfeger sorgfältig und gründlich gereinigt
-werden.
-§ 77
+###### § 50 \* …
 
-Ausbrennen
-Das Ausbrennen von Feuerungs- und Rauchabzugsanlagen darf nur bei Bedürfnis und
-ausschliesslich durch den Kaminfegermeister oder dessen beauftragten Arbeiter vorgenommen werden.
-1
+###### § 51 \* …
 
-2
+###### § 52 \* …
 
-Bei Brandgefahr sind das Feuerwehrkommando und die Nachbarschaft zu verständigen.
+###### § 53 \* …
 
-§ 78
+###### § 54 \* …
 
-Beanstandungen38
-Über Beanstandungen39, die sich auf die Anordnung der Russarbeiten, auf die Russfristen, Löhne und Berufsausübung beziehen, entscheidet die Gebäudeversicherung.
+###### § 55 \* …
 
-B. Feuerschau
-§ 79
-Aufgaben
-Die Feuerschau hat, soweit durch Gesetz und Verordnung nicht besondere Kontrollen
-anderer Organe vorgesehen sind, folgende Aufgaben:
-38
-Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck
-«Beschwerden» in der Marginalie und im Text durch «Beanstandungen» und «über Beanstandungen» ersetzt.
-39
-Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck
-«Beschwerden» in der Marginalie und im Text durch «Beanstandungen» und «über Beanstandungen» ersetzt.
+###### § 56 \* Feuerlöscheinrichtungen
 
-10
+<sup>1</sup> Auf dem Areal von industriellen Anlagen, gewerblichen Betrieben, Lagergebäuden und Lagerplätzen sind die notwendigen Hydranten an leistungsfähigen Zuleitungen anzuordnen.
 
-Nr. 740
+###### § 57 Lagerplätze und Höfe
 
-a.
-b.
-c.
-d.
+<sup>1</sup> Lagerplätze und Höfe zwischen Gebäuden dürfen nicht derart überbaut oder belegt werden, dass die Brandbekämpfung dadurch erschwert wird.
 
-Aufsicht über die Einhaltung der Vorschriften betreffend den Feuerschutz;
-Kontrolle der Feuerungs- und Rauchabzugsanlagen;
-Kontrolle der Lagerung feuergefährlicher Stoffe und Waren;
-Kontrolle über das Einstellen von Fahrzeugen und Maschinen mit Verbrennungsmotoren;
-e. Überprüfung der allgemeinen Feuersicherheit in Haus und Hof.
+<sup>2</sup> Für grosse Lager im Freien kann die Gebäudeversicherung zweckmässige Unterteilungen verlangen.
 
-§ 80
+## 7.4 Bauten und Räume, die der Aufnahme einer grösseren Zahl von Personen dienen
 
-Kaminfegermeister
-Der Kaminfegermeister ist verpflichtet, jährlich mindestens einmal alle Gebäude seines
-Kreises im Sinne von § 79 zu kontrollieren.
+###### § 58 Bewilligungspflicht
 
-1
+<sup>1</sup> Vor der Erstellung und dem Umbau von Gebäuden oder Räumen, die der Aufnahme einer grösseren Anzahl von Personen dienen, wie Hotels, Krankenhäuser, Heime, Warenhäuser, Theater, Kinos, ist die Bewilligung der Gebäudeversicherung einzuholen.
 
-2
+###### § 59 Lage
 
-Neu- und Umbauten wie auch die Erstellung und Abänderung von Anlagen oder Einrichtungen sind sofort zu untersuchen.
-3
-Vorschriftswidrige Zustände sind beim Gebäudeeigentümer beziehungsweise Wohnungsinhaber und nötigenfalls beim Unternehmer sofort schriftlich zu beanstanden. Für
-die Beseitigung ist eine angemessene Frist anzusetzen.
-4
+<sup>1</sup> Räume, die der Aufnahme einer grösseren Anzahl von Personen dienen, müssen so gelegen sein, dass ein rasches Verlassen durch direkte Ausgänge auf freie Plätze mit genügender Aufnahme- und Fluchtmöglichkeit sichergestellt ist.
 
-Nach Ablauf der Frist ist zu kontrollieren, ob die Mängel behoben worden sind.
+###### § 60 \* …
 
-5
+###### § 61 \* …
 
-Auf begründetes Gesuch hin kann der Kaminfegermeister die Frist verlängern, sofern
-es der Zustand der beanstandeten Anlage erlaubt.
-6
+###### § 62 \* …
 
-In dringenden Fällen müssen sofort die notwendigen Massnahmen angeordnet werden.
-Im Weigerungsfalle ist unverzüglich die Gebäudeversicherung zu orientieren.
+###### § 63 \* …
 
-§ 8140
+###### § 64 \* …
 
-Überweisung an Gebäudeversicherung
-Wenn der pflichtige Gebäudeeigentümer oder Besitzer der Räumlichkeiten die verlangten Massnahmen ablehnt oder innert der angesetzten Frist nicht ausführt, überweist der
-Kaminfegermeister den Fall an die Gebäudeversicherung.
+###### § 65 \* …
 
-§ 8241
+###### § 66 \* …
 
-Verfügung
-Die Direktion der Gebäudeversicherung42 prüft die ihr von den Kaminfegermeistern
-überwiesenen Fälle und erlässt die nötigen Verfügungen.
+###### § 67 \* …
 
-1
+###### § 68 \* …
 
-2
+## 7.5 … \*
 
-Die Verwaltung kann die Behebung von Mängeln auch anordnen, ohne dass vorgängig
-das Verfahren nach § 80 zu eröffnen oder abzuschliessen ist.
+###### § 69 \* …
 
-40
+# 8 Kaminfegerdienst und Feuerschau
 
-Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar
-1977 (SRL Nr. 750), wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion
-der Gebäudeversicherung» ersetzt.
-41
-42
+## 8.1 Kaminfegerdienst
 
-Nr. 740
+###### § 70 Wahl
 
-11
+<sup>1</sup> Der Kanton wird in Kaminfegerkreise eingeteilt. Für jeden Kreis wählt das Justiz- und Sicherheitsdepartement einen Kaminfegermeister und nötigenfalls einen Meister-Stellvertreter. \*
 
-§ 8343
+<sup>2</sup> Zum Meister oder Stellvertreter wählbar ist jeder Kaminfeger, der im Besitze des schweizerischen Meisterdiploms ist und sich bei der Gebäudeversicherung über ausreichende Kenntnis der Feuerschutzvorschriften ausgewiesen hat. Die Wahl des Meisters erfolgt für die Dauer von vier Jahren. Der Meister hat in seinem Kreise, in der Stadt Luzern auf Stadtgebiet, Wohnsitz zu nehmen.
 
-Ersatzvornahme
-Die Direktion der Gebäudeversicherung44 kann die Ersatzvornahme nach den Vorschriften des Verwaltungsrechtspflegegesetzes anordnen, wenn sie diese in einer Verfügung angedroht hat.
-1
+<sup>3</sup> Die Ernennung eines Meisters oder Meister-Stellvertreters wird hinfällig bei wiederholten schweren Pflichtvernachlässigungen oder bleibender Dienstunfähigkeit. Beim Tod des Meisters kann der Witwe oder dem Überlebenden einer eingetragenen Partnerschaft auf Antrag der Gebäudeversicherung durch das Justiz- und Sicherheitsdepartement für höchstens zwei Jahre die Fortführung des Geschäfts auf eigene Rechnung bewilligt werden. In diesem Fall und bei längerer dienstlicher Verhinderung des Meisters ist die Wahl eines Meister-Stellvertreters unerlässlich. \*
 
-2
+###### § 71 Zuständigkeit
 
-Für die Kosten der Ersatzvornahme besteht auf dem Grundstück des brandversicherten
-Gebäudes ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht
-ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit der Kostenverfügung. 45
+<sup>1</sup> Dem Kaminfegermeister steht allein das Recht zu, in seinem Kreise Kaminfegerarbeiten auszuführen oder durch seine Angestellten ausführen zu lassen.
 
-§ 8446
-§§ 85–8847
-§ 89
+###### § 72 Verantwortung
 
-Kosten
-Die Entschädigung des Kaminfegermeisters für die Feuerschauarbeiten übernimmt die
-Gebäudeversicherung.
-1
+<sup>1</sup> Die Verantwortlichkeit des Kaminfegermeisters, des Stellvertreters und der Angestellten richtet sich nach dem schweizerischen Obligationenrecht.
 
-2
+<sup>2</sup> Der Meister und der Stellvertreter sind verpflichtet, im Einvernehmen mit der Gebäudeversicherung eine ausreichende Haftpflichtversicherung abzuschliessen.
 
-… 48
+###### § 73 Pflichten der Gebäudeeigentümer, Mieter und Pächter
 
-3
-Für die Feuerschaukontrolle von bewilligungspflichtigen Neu- und Umbauten wird der
-Kaminfegermeister nach einem vom Regierungsrat aufgestellten Gebührentarif durch
-die Gemeinde zu Lasten des Gebäudeeigentümers entschädigt.
-4
+<sup>1</sup> Gebäudeeigentümer sowie Mieter und Pächter sind verpflichtet, die Kaminfegerarbeiten in ihren Räumen frei und ungehindert und zu den vorgeschriebenen Terminen durchführen zu lassen.
 
-Für jede Feuerschauanzeige kann durch die Gebäudeversicherung eine vom Regierungsrat festgesetzte Gebühr zu Lasten des Gebäudeeigentümers erhoben werden. 49
+###### § 74 Kontrolle
 
-43
+<sup>1</sup> Der Kaminfegermeister beziehungsweise der Stellvertreter hat über seine beruflichen Verrichtungen eine Kontrolle zu führen, die durch die Organe der Gebäudeversicherung periodisch zu überprüfen ist.
 
-Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar
-1977 (SRL Nr. 750), wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion
-der Gebäudeversicherung» ersetzt.
-45
-Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in
-Kraft seit dem 1. Januar 2002 (G 2001 1).
-46
-Aufgehoben durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-47
-Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-48
-Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde Absatz 2 aufgehoben und bei Absatz 4 der Ausdruck «Feuerschaukommission beziehungsweise» vor «Gebäudeversicherung» gestrichen.
-49
-Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde Absatz 2 aufgehoben und bei Absatz 4 der Ausdruck «Feuerschaukommission beziehungsweise» vor «Gebäudeversicherung» gestrichen.
-44
+###### § 75 Tarif
 
-12
+<sup>1</sup> Die Kosten der Kaminfegerarbeiten fallen zu Lasten des Wohnungs- oder Betriebsinhabers. Subsidiär haftet dafür der Gebäudeeigentümer.
 
-Nr. 740
+<sup>2</sup> Der Regierungsrat erlässt für die Berechnung dieser Kosten einen Gebührentarif.
 
-IX. Feuerwehr- und Löschwesen
-A. Organisation
-§ 9050
+###### § 76 Russpflicht
 
-Gemeinde
-Die Gemeinden organisieren die Feuerwehr. Sie rüsten und bilden sie aus. Die gleiche
-Verpflichtung besteht für grössere Industriebetriebe und Betriebe mit besonderer Brandgefährdung.
-1
+<sup>1</sup> Alle Feuerungs- und Rauchabzugsanlagen müssen entsprechend der Beanspruchung in regelmässigen Zeitabständen durch den Kaminfeger sorgfältig und gründlich gereinigt werden.
 
-2
+###### § 77 Ausbrennen
 
-Der Regierungsrat kann zur Erfüllung besonderer Aufgaben der Feuerwehr Ortsfeuerwehren als regionale Stützpunkte ausgestalten.
+<sup>1</sup> Das Ausbrennen von Feuerungs- und Rauchabzugsanlagen darf nur bei Bedürfnis und ausschliesslich durch den Kaminfegermeister oder dessen beauftragten Arbeiter vorgenommen werden.
 
-3
+<sup>2</sup> Bei Brandgefahr sind das Feuerwehrkommando und die Nachbarschaft zu verständigen.
 
-Mehrere Gemeinden können, wo es zweckmässig ist, eine gemeinsame Feuerwehr bilden. Dafür ist die Bewilligung der Gebäudeversicherung erforderlich.
+###### § 78 Beanstandungen[^7]
 
-§ 91
+<sup>1</sup> Über Beanstandungen, die sich auf die Anordnung der Russarbeiten, auf die Russfristen, Löhne und Berufsausübung beziehen, entscheidet die Gebäudeversicherung.
 
-Feuerwehrkommission
-Die Gemeinde ist verantwortlich für das gesamte Feuerwehr-Löschwesen. Sie ernennt
-eine Feuerwehrkommission. 51
-1
+## 8.2 Feuerschau
 
-2
+###### § 79 Aufgaben
 
-Diese besteht aus dem Feuerwehrkommandanten als Vorsitzendem und mindestens
-zwei bis vier Mitgliedern. 52
-3
+<sup>1</sup> Die Feuerschau hat, soweit durch Gesetz und Verordnung nicht besondere Kontrollen anderer Organe vorgesehen sind, folgende Aufgaben:
 
-Sie ist die beratende und begutachtende Stelle für das gesamte Feuerwehr- und Löschwesen der Gemeinde. Sie tritt jährlich mindestens einmal zusammen.
+- a. Aufsicht über die Einhaltung der Vorschriften betreffend den Feuerschutz;
+- b. Kontrolle der Feuerungs- und Rauchabzugsanlagen;
+- c. Kontrolle der Lagerung feuergefährlicher Stoffe und Waren;
+- d. Kontrolle über das Einstellen von Fahrzeugen und Maschinen mit Verbrennungsmotoren;
+- e. Überprüfung der allgemeinen Feuersicherheit in Haus und Hof.
 
-4
+###### § 80 Kaminfegermeister
 
-Die Kommission hat der Gemeinde alljährlich einen schriftlichen Tätigkeitsbericht,
-Abrechnung und Budget vorzulegen. 53
+<sup>1</sup> Der Kaminfegermeister ist verpflichtet, jährlich mindestens einmal alle Gebäude seines Kreises im Sinne von § 79 zu kontrollieren.
 
-5
+<sup>2</sup> Neu- und Umbauten wie auch die Erstellung und Abänderung von Anlagen oder Einrichtungen sind sofort zu untersuchen.
 
-Aufgaben und Befugnisse der Kommission sind im Feuerwehrreglement der Gemeinde
-näher zu umschreiben.
+<sup>3</sup> Vorschriftswidrige Zustände sind beim Gebäudeeigentümer beziehungsweise Wohnungsinhaber und nötigenfalls beim Unternehmer sofort schriftlich zu beanstanden. Für die Beseitigung ist eine angemessene Frist anzusetzen.
 
-§ 92
+<sup>4</sup> Nach Ablauf der Frist ist zu kontrollieren, ob die Mängel behoben worden sind.
 
-Feuerwehrkommandant
-Die Gemeinde wählt aus der Mitte der aktiven Feuerwehrleute den Feuerwehrkommandanten und dessen Stellvertreter. Deren Wahl setzt Befähigung und entsprechende
-Ausbildung voraus. 54
-1
+<sup>5</sup> Auf begründetes Gesuch hin kann der Kaminfegermeister die Frist verlängern, sofern es der Zustand der beanstandeten Anlage erlaubt.
 
-2
-Der Feuerwehrkommandant ist der verantwortliche Leiter der gesamten Feuerwehr.
-Seine Aufgaben sind im Feuerwehrreglement der Gemeinde näher zu umschreiben.
+<sup>6</sup> In dringenden Fällen müssen sofort die notwendigen Massnahmen angeordnet werden. Im Weigerungsfalle ist unverzüglich die Gebäudeversicherung zu orientieren.
 
-50
+###### § 81 \* Überweisung an Gebäudeversicherung
 
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-53
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-54
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-51
-52
+<sup>1</sup> Wenn der pflichtige Gebäudeeigentümer oder Besitzer der Räumlichkeiten die verlangten Massnahmen ablehnt oder innert der angesetzten Frist nicht ausführt, überweist der Kaminfegermeister den Fall an die Gebäudeversicherung.
 
-Nr. 740
+###### § 82 \* Verfügung
 
-13
+<sup>1</sup> Die Direktion der Gebäudeversicherung[^8] prüft die ihr von den Kaminfegermeistern überwiesenen Fälle und erlässt die nötigen Verfügungen.
 
-3
-Die Gemeinde enthebt Kommandanten, die trotz Mahnung ihre Pflichten nicht erfüllen,
-ihres Kommandos. 55
+<sup>2</sup> Die Verwaltung kann die Behebung von Mängeln auch anordnen, ohne dass vorgängig das Verfahren nach § 80 zu eröffnen oder abzuschliessen ist.
 
-§ 9356
+###### § 83 \* Ersatzvornahme
 
-Offiziere und Unteroffiziere
-Die Gemeinde ernennt auf Vorschlag der Feuerwehrkommission die weiteren Feuerwehroffiziere. Die Unteroffiziere werden durch die Feuerwehrkommission ernannt. Ihre
-Ernennung setzt voraus, dass sie die erforderlichen Instruktions- und Ausbildungskurse
-mit Erfolg besucht haben.
+<sup>1</sup> Die Direktion der Gebäudeversicherung kann die Ersatzvornahme nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^9] anordnen, wenn sie diese in einer Verfügung angedroht hat.
 
-§ 94
-1
+<sup>2</sup> Für die Kosten der Ersatzvornahme besteht auf dem Grundstück des brandversicherten Gebäudes ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit der Kostenverfügung. \*
 
-Kosten
-Die Kosten der Ortsfeuerwehr und des Löschwesens trägt die Gemeinde.
+###### § 84 \* …
 
-2
+###### § 85 \* …
 
-Die Aufwendungen für Betriebsfeuerwehren und Löscheinrichtungen gehen zu Lasten
-des Unternehmens.
-3
+###### § 86 \* …
 
-Die Kostenanteile der Gemeinden für die Stützpunkte regelt der Regierungsrat durch
-Verordnung. Er setzt nach Anhören der Gemeinden die Kostenanteile fest. 57
+###### § 87 \* …
 
-§ 94a58
+###### § 88 \* …
 
-Kostenpflicht Dritter
-Wer vorsätzlich oder grobfahrlässig den Einsatz der Feuerwehr verursacht, hat die
-Kosten des Einsatzes zu bezahlen.
-1
+###### § 89 Kosten
 
-2
+<sup>1</sup> Die Entschädigung des Kaminfegermeisters für die Feuerschauarbeiten übernimmt die Gebäudeversicherung.
 
-Wer Dienstleistungen der Feuerwehr gemäss § 100 Absätze 2 und 3 dieses Gesetzes
-beansprucht, hat der Gemeinde den Aufwand zu entschädigen.
-3
+<sup>2</sup> … \*
 
-Die Gemeinde verfügt den Ersatz der Kosten des Einsatzes und des Aufwands von
-Dienstleistungen der in ihrem Gemeindegebiet zum Einsatz kommenden Feuerwehren.
-Kommt lediglich eine regionale Stützpunktfeuerwehr zum Einsatz, verfügt die Stützpunktgemeinde den Ersatz der Kosten des Einsatzes und des Aufwands von Dienstleistungen. 59
-4
-Die verfügende Gemeinde rechnet mit den Gemeinden und Betrieben beteiligter Feuerwehren ab. Streitigkeiten zwischen den Trägern der Feuerwehren werden im Klageverfahren nach dem Gesetz über die Verwaltungsrechtspflege 60 erledigt. 61
+<sup>3</sup> Für die Feuerschaukontrolle von bewilligungspflichtigen Neu- und Umbauten wird der Kaminfegermeister nach einem vom Regierungsrat aufgestellten Gebührentarif durch die Gemeinde zu Lasten des Gebäudeeigentümers entschädigt.
 
-55
+<sup>4</sup> Für jede Feuerschauanzeige kann durch die Gebäudeversicherung eine vom Regierungsrat festgesetzte Gebühr zu Lasten des Gebäudeeigentümers erhoben werden. \*
 
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-58
-Eingefügt durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-59
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-60
-SRL Nr. 40
-61
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-56
-57
+# 9 Feuerwehr- und Löschwesen
 
-14
+## 9.1 Organisation
 
-Nr. 740
+###### § 90 \* Gemeinde
 
-B. Löscheinrichtungen
-§ 95
+<sup>1</sup> Die Gemeinden organisieren die Feuerwehr. Sie rüsten und bilden sie aus. Die gleiche Verpflichtung besteht für grössere Industriebetriebe und Betriebe mit besonderer Brandgefährdung.
 
-Organisation
-Die Gemeinde hat dafür zu sorgen, dass die Gebäude nach Möglichkeit entweder durch
-eine leistungsfähige Hydrantenanlage oder durch Motorspritzen mit den erforderlichen
-Wasserbezugsorten geschützt werden.
-1
+<sup>2</sup> Der Regierungsrat kann zur Erfüllung besonderer Aufgaben der Feuerwehr Ortsfeuerwehren als regionale Stützpunkte ausgestalten.
 
-2
-Eigentümer von besonders feuergefährlichen Betrieben und von grösseren Bauten wie
-Fabriken, Hotels, Anstalten können durch die Gemeinde oder die Gebäudeversicherung
-verpflichtet werden, auf eigene Kosten für die zur ersten Bekämpfung eines Brandes nötigen Rettungs- und Löscheinrichtungen zu sorgen.
+<sup>3</sup> Mehrere Gemeinden können, wo es zweckmässig ist, eine gemeinsame Feuerwehr bilden. Dafür ist die Bewilligung der Gebäudeversicherung erforderlich.
 
-§ 96
+###### § 91 Feuerwehrkommission
 
-Hydrantenanlagen
-Gemeinden mit Hydrantenanlagen sind dafür verantwortlich:
-a. dass sich die Hydranten und deren Zubehör in gutem, leistungsfähigem Zustand befinden;
-b. dass die Löschreserve der Reservoire jederzeit zur Verfügung steht.
+<sup>1</sup> Die Gemeinde ist verantwortlich für das gesamte Feuerwehr-Löschwesen. Sie ernennt eine Feuerwehrkommission. \*
 
-§ 97
-Perimeter
-An die Kosten der Neuerstellung und Erweiterung von Hydrantenanlagen können von
-den Eigentümern der im Hydrantenbereich (100 m) liegenden Gebäude Beiträge verlangt werden.
-§ 98
+<sup>2</sup> Diese besteht aus dem Feuerwehrkommandanten als Vorsitzendem und mindestens zwei bis vier Mitgliedern. \*
 
-Wasserbezugsorte
-Eigentümer von Wasserbezugsorten wie Weiher, Brunnen, Wasserbehälter sind verpflichtet, diese im Übungs- und Brandfalle unentgeltlich zur Verfügung zu stellen. Im
-Brandfalle dürfen auch Jauchebehälter ohne Entschädigung benutzt werden.
+<sup>3</sup> Sie ist die beratende und begutachtende Stelle für das gesamte Feuerwehr- und Löschwesen der Gemeinde. Sie tritt jährlich mindestens einmal zusammen.
 
-1
+<sup>4</sup> Die Kommission hat der Gemeinde alljährlich einen schriftlichen Tätigkeitsbericht, Abrechnung und Budget vorzulegen. \*
 
-2
+<sup>5</sup> Aufgaben und Befugnisse der Kommission sind im Feuerwehrreglement der Gemeinde näher zu umschreiben.
 
-In abgelegenen Gebieten und wo die Erstellung von Hydrantenanlagen nicht möglich
-ist, sind besondere Feuerweiher oder Stauvorrichtungen anzulegen und zweckentsprechend zu unterhalten.
-3
+###### § 92 Feuerwehrkommandant
 
-Die Feuerwehr hat das Zugangsrecht zu den Übungs- und Brandplätzen sowie zu den
-Wasserbezugsorten.
+<sup>1</sup> Die Gemeinde wählt aus der Mitte der aktiven Feuerwehrleute den Feuerwehrkommandanten und dessen Stellvertreter. Deren Wahl setzt Befähigung und entsprechende Ausbildung voraus. \*
 
-§ 99
+<sup>2</sup> Der Feuerwehrkommandant ist der verantwortliche Leiter der gesamten Feuerwehr. Seine Aufgaben sind im Feuerwehrreglement der Gemeinde näher zu umschreiben.
 
-Feuerwehrlokale
+<sup>3</sup> Die Gemeinde enthebt Kommandanten, die trotz Mahnung ihre Pflichten nicht erfüllen, ihres Kommandos. \*
 
-Die Feuerwehrgerätschaften sind in besondern Gebäuden oder Räumen aufzubewahren.
-Die Lokale müssen gut erreichbar, jederzeit leicht zugänglich, zweckmässig eingerichtet, genügend belichtet und belüftet sowie trocken und sauber gehalten sein.
+###### § 93 \* Offiziere und Unteroffiziere
 
-Nr. 740
+<sup>1</sup> Die Gemeinde ernennt auf Vorschlag der Feuerwehrkommission die weiteren Feuerwehroffiziere. Die Unteroffiziere werden durch die Feuerwehrkommission ernannt. Ihre Ernennung setzt voraus, dass sie die erforderlichen Instruktions- und Ausbildungskurse mit Erfolg besucht haben.
 
-15
+###### § 94 Kosten
 
-C. Feuerwehrdienst
-§ 10062
+<sup>1</sup> Die Kosten der Ortsfeuerwehr und des Löschwesens trägt die Gemeinde.
 
-Zweck und Organisation
-Die Feuerwehr ist allgemeine Schadenwehr, die durch einen zweckmässigen Alarmund Pikettdienst einen raschen Einsatz und unverzügliche Hilfe gewährleistet bei
-a. Bränden und Explosionen;
-b. Elementarereignissen;
-c. Ereignissen, welche die Umwelt schädigen oder gefährden.
-1
+<sup>2</sup> Die Aufwendungen für Betriebsfeuerwehren und Löscheinrichtungen gehen zu Lasten des Unternehmens.
 
-2
+<sup>3</sup> Die Kostenanteile der Gemeinden für die Stützpunkte regelt der Regierungsrat durch Verordnung. Er setzt nach Anhören der Gemeinden die Kostenanteile fest. \*
 
-Die Stützpunktfeuerwehren können zur Hilfe im Strassenrettungsdienst aufgeboten
-werden.
-3
+###### § 94a \* Kostenpflicht Dritter
 
-Lässt es sich mit der Erfüllung der Hilfeleistungspflicht gemäss Absatz 1 vereinbaren,
-kann die Feuerwehr zu Dienstleistungen herangezogen werden wie
-a. Verkehrsdienst, namentlich bei Festanlässen oder andern öffentlichen Veranstaltungen;
-b. Feuerwachen;
-c. technischen Einsätzen.
-4
-Organisation, Ausrüstung und Ausbildung der Feuerwehren erfolgen nach den Weisungen des kantonalen Feuerwehrinspektorates.
-5
+<sup>1</sup> Wer vorsätzlich oder grobfahrlässig den Einsatz der Feuerwehr verursacht, hat die Kosten des Einsatzes zu bezahlen.
 
-Die Industrie- und Betriebsfeuerwehren organisieren sich nach ihren besonderen Verhältnissen.
-6
-Die Gemeinden sowie die Industrie- und Betriebsdirektionen haben besondere Feuerwehrreglemente zu erlassen, die der Genehmigung der Gebäudeversicherung bedürfen.
+<sup>2</sup> Wer Dienstleistungen der Feuerwehr gemäss § 100 Absätze 2 und 3 dieses Gesetzes beansprucht, hat der Gemeinde den Aufwand zu entschädigen.
 
-§ 10163
-1
+<sup>3</sup> Die Gemeinde verfügt den Ersatz der Kosten des Einsatzes und des Aufwands von Dienstleistungen der in ihrem Gemeindegebiet zum Einsatz kommenden Feuerwehren. Kommt lediglich eine regionale Stützpunktfeuerwehr zum Einsatz, verfügt die Stützpunktgemeinde den Ersatz der Kosten des Einsatzes und des Aufwands von Dienstleistungen. \*
 
-Feuerwehrpflicht
-Männer und Frauen sind in ihrer Wohnsitzgemeinde feuerwehrpflichtig.
+<sup>4</sup> Die verfügende Gemeinde rechnet mit den Gemeinden und Betrieben beteiligter Feuerwehren ab. Streitigkeiten zwischen den Trägern der Feuerwehren werden im Klageverfahren nach dem Gesetz über die Verwaltungsrechtspflege erledigt. \*
 
-2
-Die Feuerwehrpflicht besteht in der Leistung von Feuerwehrdienst in einer Gemeinde-,
-Stützpunkt- oder anerkannten Betriebsfeuerwehr oder in der Leistung einer Ersatzabgabe. Sie beginnt am 1. Januar nach dem erfüllten 20. Altersjahr und endet am 31. Dezember nach dem erfüllten 50. Altersjahr.
-3
+## 9.2 Löscheinrichtungen
 
-Der Regierungsrat kann zur Harmonisierung mit den Bestimmungen des eidgenössischen Zivilschutzrechts in einer Verordnung das Ende der Feuerwehrdienstpflicht bis
-zum 31. Dezember nach dem erfüllten 52. Altersjahr ausdehnen.
+###### § 95 Organisation
 
-62
-Gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8), wurden die
-Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt; die bisherigen Absätze 3–5 wurden
-gleichzeitig zu den Absätzen 4–6.
-63
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8 und
-G 1993 145).
+<sup>1</sup> Die Gemeinde hat dafür zu sorgen, dass die Gebäude nach Möglichkeit entweder durch eine leistungsfähige Hydrantenanlage oder durch Motorspritzen mit den erforderlichen Wasserbezugsorten geschützt werden.
 
-16
+<sup>2</sup> Eigentümer von besonders feuergefährlichen Betrieben und von grösseren Bauten wie Fabriken, Hotels, Anstalten können durch die Gemeinde oder die Gebäudeversicherung verpflichtet werden, auf eigene Kosten für die zur ersten Bekämpfung eines Brandes nötigen Rettungs- und Löscheinrichtungen zu sorgen.
 
-Nr. 740
+###### § 96 Hydrantenanlagen
 
-§ 101a64 Feuerwehrdienst
-Die Feuerwehrkommission bestimmt
-a. die für den Feuerwehrdienst nötige Zahl von Feuerwehrleuten;
-b. wer dienstpflichtig ist, wobei die familiären, die beruflichen und die persönlichen
-Verhältnisse zu berücksichtigen sind.
+<sup>1</sup> Gemeinden mit Hydrantenanlagen sind dafür verantwortlich:
 
-§ 10265
+- a. dass sich die Hydranten und deren Zubehör in gutem, leistungsfähigem Zustand befinden;
+- b. dass die Löschreserve der Reservoire jederzeit zur Verfügung steht.
 
-Befreiung vom Feuerwehrdienst
-Personen mit einer erheblichen körperlichen, geistigen oder psychischen Behinderung
-sind vom Feuerwehrdienst befreit. 66
-1
+###### § 97 Perimeter
 
-2
+<sup>1</sup> An die Kosten der Neuerstellung und Erweiterung von Hydrantenanlagen können von den Eigentümern der im Hydrantenbereich (100 m) liegenden Gebäude Beiträge verlangt werden.
 
-Die Gemeinde kann Personen oder Personengruppen vom Feuerwehrdienst befreien,
-wenn es im Interesse der Öffentlichkeit ist oder wenn sie für die Gemeinde unentbehrliche Funktionen ausüben. Im Reglement über den Feuerwehrdienst ist das Nähere zu regeln. 67
-3
+###### § 98 Wasserbezugsorte
 
-Der Regierungsrat ist ermächtigt, Personen oder Personengruppen, die für den Kanton
-unentbehrliche Funktionen ausüben, vom Feuerwehrdienst zu befreien. 68
+<sup>1</sup> Eigentümer von Wasserbezugsorten wie Weiher, Brunnen, Wasserbehälter sind verpflichtet, diese im Übungs- und Brandfalle unentgeltlich zur Verfügung zu stellen. Im Brandfalle dürfen auch Jauchebehälter ohne Entschädigung benutzt werden.
 
-§ 10369
+<sup>2</sup> In abgelegenen Gebieten und wo die Erstellung von Hydrantenanlagen nicht möglich ist, sind besondere Feuerweiher oder Stauvorrichtungen anzulegen und zweckentsprechend zu unterhalten.
 
-Rechtsmittel
-Gegen den Entscheid der Feuerwehrkommission gemäss § 101a kann Verwaltungsbeschwerde beim Gemeinderat eingereicht werden.
+<sup>3</sup> Die Feuerwehr hat das Zugangsrecht zu den Übungs- und Brandplätzen sowie zu den Wasserbezugsorten.
 
-§ 10470
+###### § 99 Feuerwehrlokale
 
-Ersatzabgabe
-Feuerwehrpflichtige, die nicht Feuerwehrdienst leisten, haben in der Wohnsitzgemeinde eine jährliche Feuerwehrersatzabgabe zu entrichten, die höchstens 400 Franken, unabhängig vom Einkommen jedoch mindestens 30 Franken beträgt.
-1
+<sup>1</sup> Die Feuerwehrgerätschaften sind in besondern Gebäuden oder Räumen aufzubewahren. Die Lokale müssen gut erreichbar, jederzeit leicht zugänglich, zweckmässig eingerichtet, genügend belichtet und belüftet sowie trocken und sauber gehalten sein.
 
-2
+## 9.3 Feuerwehrdienst
 
-Wer während des Jahres vom Feuerwehrdienst befreit wird, schuldet die Ersatzabgabe
-ab dem folgenden Jahr.
-3
+###### § 100 \* Zweck und Organisation
 
-Treten die Voraussetzungen für die Befreiung von der Ersatzabgabe während des Jahres ein, entfällt die Ersatzabgabe ab dem folgenden Jahr.
+<sup>1</sup> Die Feuerwehr ist allgemeine Schadenwehr, die durch einen zweckmässigen Alarm- und Pikettdienst einen raschen Einsatz und unverzügliche Hilfe gewährleistet bei
 
-64
-Eingefügt durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8 und
-G 1993 145).
-65
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-66
-Gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), wurde ein
-neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
-67
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-68
-Gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), wurde ein
-neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
-69
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-70
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+- a. Bränden und Explosionen;
+- b. Elementarereignissen;
+- c. Ereignissen, welche die Umwelt schädigen oder gefährden.
 
-Nr. 740
+<sup>2</sup> Die Stützpunktfeuerwehren können zur Hilfe im Strassenrettungsdienst aufgeboten werden.
 
-17
+<sup>3</sup> Lässt es sich mit der Erfüllung der Hilfeleistungspflicht gemäss Absatz 1 vereinbaren, kann die Feuerwehr zu Dienstleistungen herangezogen werden wie
 
-§ 10571
+- a. Verkehrsdienst, namentlich bei Festanlässen oder andern öffentlichen Veranstaltungen;
+- b. Feuerwachen;
+- c. technischen Einsätzen.
 
-Bemessung der Ersatzabgabe
-Die Ersatzabgabe wird von der Gemeinde veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 drei Promille von dem im Kanton Luzern steuerbaren Einkommen. Die Abgabe von in ungetrennter Ehe oder in ungetrennter
-eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben. 72
+<sup>4</sup> Organisation, Ausrüstung und Ausbildung der Feuerwehren erfolgen nach den Weisungen des kantonalen Feuerwehrinspektorates.
 
-1
+<sup>5</sup> Die Industrie- und Betriebsfeuerwehren organisieren sich nach ihren besonderen Verhältnissen.
 
-2
+<sup>6</sup> Die Gemeinden sowie die Industrie- und Betriebsdirektionen haben besondere Feuerwehrreglemente zu erlassen, die der Genehmigung der Gebäudeversicherung bedürfen.
 
-Leistet eine in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebende Person Feuerwehrdienst oder ist sie nicht feuerwehrpflichtig, beträgt die Ersatzabgabe ein Drittel der ordentlichen Ansätze. 73
-3
+###### § 101 \* Feuerwehrpflicht
 
-Die Ansätze gemäss den Absätzen 1 und 2 können von der Einwohnergemeinde um
-höchstens die Hälfte erhöht oder herabgesetzt werden. Für die Herabsetzung ist die Genehmigung des Regierungsrates erforderlich.
-4
+<sup>1</sup> Männer und Frauen sind in ihrer Wohnsitzgemeinde feuerwehrpflichtig.
 
-Ergänzend sind die Vorschriften des Steuergesetzes über die Staatssteuern sinngemäss
-anzuwenden. 74
+<sup>2</sup> Die Feuerwehrpflicht besteht in der Leistung von Feuerwehrdienst in einer Gemeinde-, Stützpunkt- oder anerkannten Betriebsfeuerwehr oder in der Leistung einer Ersatzabgabe. Sie beginnt am 1. Januar nach dem erfüllten 20. Altersjahr und endet am 31. Dezember nach dem erfüllten 50. Altersjahr.
 
-5
+<sup>3</sup> Der Regierungsrat kann zur Harmonisierung mit den Bestimmungen des eidgenössischen Zivilschutzrechts in einer Verordnung das Ende der Feuerwehrdienstpflicht bis zum 31. Dezember nach dem erfüllten 52. Altersjahr ausdehnen.
 
-Der Ertrag aus der Ersatzabgabe ist für das Feuerwehr- und Löschwesen zu verwenden.
+###### § 101a \* Feuerwehrdienst
 
-§ 10675
+<sup>1</sup> Die Feuerwehrkommission bestimmt
 
-Befreiung von der Ersatzabgabe
-Von der Ersatzabgabe ist befreit, wer wegen einer erheblichen körperlichen, geistigen
-oder psychischen Behinderung als dienstuntauglich gilt und im Ersatzjahr ein im Kanton
-Luzern steuerbares Jahreseinkommen von unter 60 000 Franken erzielt.
-1
+- a. die für den Feuerwehrdienst nötige Zahl von Feuerwehrleuten;
+- b. wer dienstpflichtig ist, wobei die familiären, die beruflichen und die persönlichen Verhältnisse zu berücksichtigen sind.
 
-2
+###### § 102 \* Befreiung vom Feuerwehrdienst
 
-Die Gemeinden können in ihren Feuerwehrreglementen aus dem aktiven Dienst ausgeschiedene Feuerwehrleute nach mindestens fünfzehn Dienstjahren von der Leistung einer Ersatzabgabe ganz oder teilweise befreien.
+<sup>1</sup> Personen mit einer erheblichen körperlichen, geistigen oder psychischen Behinderung sind vom Feuerwehrdienst befreit.
 
-3
+<sup>2</sup> Die Gemeinde kann Personen oder Personengruppen vom Feuerwehrdienst befreien, wenn es im Interesse der Öffentlichkeit ist oder wenn sie für die Gemeinde unentbehrliche Funktionen ausüben. Im Reglement über den Feuerwehrdienst ist das Nähere zu regeln. \*
 
-Die Befreiung von der Ersatzabgabe erfolgt auf Gesuch hin. Das Gesuch um Befreiung
-von der Ersatzabgabe ist schriftlich und begründet bei der Veranlagungsbehörde einzureichen. Allfällige Beweismittel sind dem Gesuch beizulegen.
-4
+<sup>3</sup> Der Regierungsrat ist ermächtigt, Personen oder Personengruppen, die für den Kanton unentbehrliche Funktionen ausüben, vom Feuerwehrdienst zu befreien.
 
-Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen
-und Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen
-Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 198176, im Einzelfall schriftlich zu denjenigen Auskünften
+###### § 103 \* Rechtsmittel
 
-71
-Gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8), wurden die
-Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt; die bisherigen Absätze 3 und 4 wurden
-gleichzeitig zu den Absätzen 4 und 5.
-72
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-73
-Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007
-(G 2006 316).
-74
-Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
-75
-Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-76
-SR 832.20
+<sup>1</sup> Gegen den Entscheid der Feuerwehrkommission gemäss § 101a kann Verwaltungsbeschwerde beim Gemeinderat eingereicht werden.
 
-18
+###### § 104 \* Ersatzabgabe
 
-Nr. 740
+<sup>1</sup> Feuerwehrpflichtige, die nicht Feuerwehrdienst leisten, haben in der Wohnsitzgemeinde eine jährliche Feuerwehrersatzabgabe zu entrichten, die höchstens 400 Franken, unabhängig vom Einkommen jedoch mindestens 30 Franken beträgt.
 
-zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich sind.
-5
+<sup>2</sup> Wer während des Jahres vom Feuerwehrdienst befreit wird, schuldet die Ersatzabgabe ab dem folgenden Jahr.
 
-Werden die erforderlichen Beweismittel nach Absatz 3 nicht eingereicht oder die erforderlichen Ermächtigungen nach Absatz 4 nicht erteilt, ist der Anspruch auf Befreiung
-von der Ersatzabgabe verwirkt. Die Veranlagungsbehörde hat auf die eintretende Verwirkung des Anspruchs hinzuweisen.
+<sup>3</sup> Treten die Voraussetzungen für die Befreiung von der Ersatzabgabe während des Jahres ein, entfällt die Ersatzabgabe ab dem folgenden Jahr.
 
-§ 107
+###### § 105 \* Bemessung der Ersatzabgabe
 
-Rechtsmittel
-Gegen die Veranlagung der Ersatzabgabe kann der Ersatzpflichtige innert 30 Tagen
-seit Zustellung der Veranlagungsverfügung beim Gemeinderat Einsprache erheben. 77
-1
+<sup>1</sup> Die Ersatzabgabe wird von der Gemeinde veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 drei Promille von dem im Kanton Luzern steuerbaren Einkommen. Die Abgabe von in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben. \*
 
-2
+<sup>2</sup> Leistet eine in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebende Person Feuerwehrdienst oder ist sie nicht feuerwehrpflichtig, beträgt die Ersatzabgabe ein Drittel der ordentlichen Ansätze. \*
 
-Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung
-des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht
-steht auch die Ermessenskontrolle zu. 78
+<sup>3</sup> Die Ansätze gemäss den Absätzen 1 und 2 können von der Einwohnergemeinde um höchstens die Hälfte erhöht oder herabgesetzt werden. Für die Herabsetzung ist die Genehmigung des Regierungsrates erforderlich.
 
-§ 10879
+<sup>4</sup> Ergänzend sind die Vorschriften des Steuergesetzes über die Staatssteuern sinngemäss anzuwenden. \*
 
-Besoldung
-Die Gemeinden haben alle Dienst- und Hilfeleistungen der Feuerwehrleute angemessen
-zu besolden.
+<sup>5</sup> Der Ertrag aus der Ersatzabgabe ist für das Feuerwehr- und Löschwesen zu verwenden.
 
-§ 109
+###### § 106 \* Befreiung von der Ersatzabgabe
 
-Versicherung
-Die Gemeinden sind verpflichtet, die Feuerwehrleute gegen Unfall und Krankheit sowie gegen Ansprüche Dritter genügend zu versichern. 80
-1
+<sup>1</sup> Von der Ersatzabgabe ist befreit, wer wegen einer erheblichen körperlichen, geistigen oder psychischen Behinderung als dienstuntauglich gilt und im Ersatzjahr ein im Kanton Luzern steuerbares Jahreseinkommen von unter 60 000 Franken erzielt.
 
-2
+<sup>2</sup> Die Gemeinden können in ihren Feuerwehrreglementen aus dem aktiven Dienst ausgeschiedene Feuerwehrleute nach mindestens fünfzehn Dienstjahren von der Leistung einer Ersatzabgabe ganz oder teilweise befreien.
 
-Das Nähere regelt eine Verordnung des Regierungsrates.
+<sup>3</sup> Die Befreiung von der Ersatzabgabe erfolgt auf Gesuch hin. Das Gesuch um Befreiung von der Ersatzabgabe ist schriftlich und begründet bei der Veranlagungsbehörde einzureichen. Allfällige Beweismittel sind dem Gesuch beizulegen.
 
-§ 110
-Übungen
-In jeder Gemeinde sind alljährlich die erforderlichen Feuerwehrübungen durchzuführen.
-§ 11181
+<sup>4</sup> Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^10], im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich sind.
 
-77
+<sup>5</sup> Werden die erforderlichen Beweismittel nach Absatz 3 nicht eingereicht oder die erforderlichen Ermächtigungen nach Absatz 4 nicht erteilt, ist der Anspruch auf Befreiung von der Ersatzabgabe verwirkt. Die Veranlagungsbehörde hat auf die eintretende Verwirkung des Anspruchs hinzuweisen.
 
-Fassung gemäss Änderung vom 4. Dezember 1984, in Kraft seit dem 1. Januar 1985 (G 1985 1).
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-80
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-81
-Aufgehoben durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-78
-79
+###### § 107 Rechtsmittel
 
-Nr. 740
+<sup>1</sup> Gegen die Veranlagung der Ersatzabgabe kann der Ersatzpflichtige innert 30 Tagen seit Zustellung der Veranlagungsverfügung beim Gemeinderat Einsprache erheben. \*
 
-19
+<sup>2</sup> Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^11] steht auch die Ermessenskontrolle zu. \*
 
-D. Feuerwehrinspektorat
-§ 11282
+###### § 108 \* Besoldung
 
-Feuerwehrinspektorat
-Zur einheitlichen Durchführung des Feuerwehrdienstes unterhält die Gebäudeversicherung ein Feuerwehrinspektorat.
-1
+<sup>1</sup> Die Gemeinden haben alle Dienst- und Hilfeleistungen der Feuerwehrleute angemessen zu besolden.
 
-2
+###### § 109 Versicherung
 
-... 83
+<sup>1</sup> Die Gemeinden sind verpflichtet, die Feuerwehrleute gegen Unfall und Krankheit sowie gegen Ansprüche Dritter genügend zu versichern. \*
 
-§ 113
-Inspektion
-Bei der periodischen Inspektion der Feuerwehren durch das kantonale Feuerwehrinspektorat ist das gesamte Feuerwehr- und Löschwesen eingehend zu überprüfen.
-§ 114
+<sup>2</sup> Das Nähere regelt eine Verordnung des Regierungsrates.
 
-Instruktion
-Zur Ausbildung der Feuerwehren, insbesondere von Chargierten und Spezialisten, organisiert die Gebäudeversicherung auf ihre Kosten Instruktionskurse. 84
-1
+###### § 110 Übungen
 
-2
-Der Feuerwehrkommandant erlässt die erforderlichen Aufgebote. Der Besuch der Kurse ist für die Aufgebotenen obligatorisch.
+<sup>1</sup> In jeder Gemeinde sind alljährlich die erforderlichen Feuerwehrübungen durchzuführen.
 
-E. Schadenbekämpfung85
-§ 11586
+###### § 111 \* …
 
-Allgemeines
-Wer eine Schadengefahr oder einen Brandausbruch wahrnimmt, ist verpflichtet, soweit
-als möglich die direkt Betroffenen und die Feuerwehr zu benachrichtigen und nötigenfalls sofort Hilfe zu leisten.
+## 9.4 Feuerwehrinspektorat
 
-§ 116
+###### § 112 \* Feuerwehrinspektorat
 
-Nachbarhilfe
+<sup>1</sup> Zur einheitlichen Durchführung des Feuerwehrdienstes unterhält die Gebäudeversicherung ein Feuerwehrinspektorat.
 
-1
+<sup>2</sup> ... \*
 
-Droht ein Schadenereignis eine grössere Ausdehnung anzunehmen, ist das Feuerwehrkommando der betroffenen Gemeinde berechtigt, von den Nachbarfeuerwehren Hilfe zu
-verlangen. 87
+###### § 113 Inspektion
 
-82
+<sup>1</sup> Bei der periodischen Inspektion der Feuerwehren durch das kantonale Feuerwehrinspektorat ist das gesamte Feuerwehr- und Löschwesen eingehend zu überprüfen.
 
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-Aufgehoben durch Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003
-(G 2002 305).
-84
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-85
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-86
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-87
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-83
+###### § 114 Instruktion
 
-20
+<sup>1</sup> Zur Ausbildung der Feuerwehren, insbesondere von Chargierten und Spezialisten, organisiert die Gebäudeversicherung auf ihre Kosten Instruktionskurse. \*
 
-Nr. 740
+<sup>2</sup> Der Feuerwehrkommandant erlässt die erforderlichen Aufgebote. Der Besuch der Kurse ist für die Aufgebotenen obligatorisch.
 
-2
-Die Nachbarfeuerwehren sind verpflichtet, auf Verlangen oder wo es nach den Umständen geboten erscheint, der vom Schadenereignis betroffenen Gemeinde unentgeltlich Hilfe zu leisten. 88
-3
-Weiter gehende Vereinbarungen zwischen Nachbarfeuerwehren bedürfen der Bewilligung der Gebäudeversicherung.
+## 9.5 Schadenbekämpfung \*
 
-§ 11789
+###### § 115 \* Allgemeines
 
-Einsatzleiter
-Die Leitung des Einsatzes liegt in der Regel beim Feuerwehrkommandanten der vom
-Ereignis betroffenen Gemeinde. Im Verhinderungsfall gehen Aufgaben und Befugnisse
-an den Stellvertreter über. Bei dessen Abwesenheit übernimmt die ranghöchste Person
-das Kommando.
-1
+<sup>1</sup> Wer eine Schadengefahr oder einen Brandausbruch wahrnimmt, ist verpflichtet, soweit als möglich die direkt Betroffenen und die Feuerwehr zu benachrichtigen und nötigenfalls sofort Hilfe zu leisten.
 
-2
+###### § 116 Nachbarhilfe
 
-Die Person, die das Kommando innehat, trifft die nötigen Anordnungen. Sie ist berechtigt, auf dem Schadenplatz befindliche Zivilpersonen zur Hilfeleistung zu verhalten.
-3
+<sup>1</sup> Droht ein Schadenereignis eine grössere Ausdehnung anzunehmen, ist das Feuerwehrkommando der betroffenen Gemeinde berechtigt, von den Nachbarfeuerwehren Hilfe zu verlangen. \*
 
-Bei besondern Ereignissen oder bei Katastrophen fordert die Person, die das Kommando innehat, einen Katastropheneinsatzleiter an, der die Leitung des Einsatzes übernehmen kann.
-4
+<sup>2</sup> Die Nachbarfeuerwehren sind verpflichtet, auf Verlangen oder wo es nach den Umständen geboten erscheint, der vom Schadenereignis betroffenen Gemeinde unentgeltlich Hilfe zu leisten. \*
 
-Den Gemeinden werden zur Führung und Unterstützung ihres Führungsorgans Katastropheneinsatzleiter zur Verfügung gestellt. 90
+<sup>3</sup> Weiter gehende Vereinbarungen zwischen Nachbarfeuerwehren bedürfen der Bewilligung der Gebäudeversicherung.
 
-§ 118
+###### § 117 \* Einsatzleiter
 
-Transportmittel
-Der Kommandant hat den Transport der Mannschaft und Geräte sicherzustellen. Im Bedarfsfall ist er berechtigt, die erforderlichen Fahrzeuge zu beanspruchen. Für die Benützung hat die Gemeinde eine angemessene Entschädigung zu leisten und für den Schaden, der dem Fahrzeugbesitzer unverschuldeterweise erwächst, aufzukommen.
+<sup>1</sup> Die Leitung des Einsatzes liegt in der Regel beim Feuerwehrkommandanten der vom Ereignis betroffenen Gemeinde. Im Verhinderungsfall gehen Aufgaben und Befugnisse an den Stellvertreter über. Bei dessen Abwesenheit übernimmt die ranghöchste Person das Kommando.
 
-§ 11991
+<sup>2</sup> Die Person, die das Kommando innehat, trifft die nötigen Anordnungen. Sie ist berechtigt, auf dem Schadenplatz befindliche Zivilpersonen zur Hilfeleistung zu verhalten.
 
-Veränderung des Schadenplatzes
-Jede Veränderung des Schadenplatzes, insbesondere das Nieder- oder Einreissen von
-Bauteilen, ist ohne ausdrückliche Bewilligung der Untersuchungsorgane oder der Gebäudeversicherung untersagt. Vorbehalten bleiben die notwendigen Arbeiten zur Schadenbegrenzung. Das Abräumen ist Sache des Gebäudeeigentümers.
+<sup>3</sup> Bei besondern Ereignissen oder bei Katastrophen fordert die Person, die das Kommando innehat, einen Katastropheneinsatzleiter an, der die Leitung des Einsatzes übernehmen kann.
 
-§ 120
-Brandwache
-Nach dem Brand ist nötigenfalls die Brandstätte durch eine dazu befohlene Abteilung
-der Feuerwehr zu bewachen.
-88
+<sup>4</sup> Den Gemeinden werden zur Führung und Unterstützung ihres Führungsorgans Katastropheneinsatzleiter zur Verfügung gestellt. \*
 
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-Eingefügt durch Gesetz über den Bevölkerungsschutz vom 19. Juni 2007, in Kraft seit dem 1. Januar
-2008 (G 2007 271).
-91
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-89
-90
+###### § 118 Transportmittel
 
-Nr. 740
+<sup>1</sup> Der Kommandant hat den Transport der Mannschaft und Geräte sicherzustellen. Im Bedarfsfall ist er berechtigt, die erforderlichen Fahrzeuge zu beanspruchen. Für die Benützung hat die Gemeinde eine angemessene Entschädigung zu leisten und für den Schaden, der dem Fahrzeugbesitzer unverschuldeterweise erwächst, aufzukommen.
 
-21
+###### § 119 \* Veränderung des Schadenplatzes
 
-§ 12192
+<sup>1</sup> Jede Veränderung des Schadenplatzes, insbesondere das Nieder- oder Einreissen von Bauteilen, ist ohne ausdrückliche Bewilligung der Untersuchungsorgane oder der Gebäudeversicherung untersagt. Vorbehalten bleiben die notwendigen Arbeiten zur Schadenbegrenzung. Das Abräumen ist Sache des Gebäudeeigentümers.
 
-Einsatzbereitschaft
-Der Feuerwehrkommandant ist dafür verantwortlich, dass nach jedem Einsatz die
-Einsatzbereitschaft unverzüglich wiederhergestellt wird.
+###### § 120 Brandwache
 
-§ 12293
+<sup>1</sup> Nach dem Brand ist nötigenfalls die Brandstätte durch eine dazu befohlene Abteilung der Feuerwehr zu bewachen.
 
-Einsatzbericht
-Über die Dienst- und Hilfeleistungen orientiert der Feuerwehrkommandant das Feuerwehrinspektorat gemäss dessen Weisungen. In besondern Fällen ist innert zehn Tagen
-ein ausführlicher Einsatzbericht zu erstatten.
+###### § 121 \* Einsatzbereitschaft
 
-X. Rechtsmittel
-§ 12394
-Die in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege95 angefochten werden.
+<sup>1</sup> Der Feuerwehrkommandant ist dafür verantwortlich, dass nach jedem Einsatz die Einsatzbereitschaft unverzüglich wiederhergestellt wird.
 
-XI. Straf- und Disziplinarbestimmungen
-§ 124
+###### § 122 \* Einsatzbericht
 
-Strafe
-Die vorsätzliche oder grobfahrlässige Widerhandlung gegen die §§ 6, 22, 26, 33, 43, 56–
-59, 73, 76, 77, 79, 80, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes und die sich
-darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde mit
-Busse bestraft. 96
+<sup>1</sup> Über die Dienst- und Hilfeleistungen orientiert der Feuerwehrkommandant das Feuerwehrinspektorat gemäss dessen Weisungen. In besondern Fällen ist innert zehn Tagen ein ausführlicher Einsatzbericht zu erstatten.
 
-§ 12597
-§ 126
+# 10 Rechtsmittel
 
-Disziplinarmassnahmen
-Die Feuerwehrkommission kann Feuerwehrleute, die sich disziplinarisch verfehlen, mit
-einem Verweis oder mit einer Ordnungsbusse bis zu Fr. 50.– bestrafen.
+###### § 123 \*
 
-92
+<sup>1</sup> Die in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege angefochten werden.
 
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
-Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-95
-SRL Nr. 40
-96
-Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
-Kraft seit dem 1. Januar 2007 (G 2006 277).
-97
-Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
-93
-94
+# 11 Straf- und Disziplinarbestimmungen
 
-22
+###### § 124 Strafe
 
-Nr. 740
+<sup>1</sup> Die vorsätzliche oder grobfahrlässige Widerhandlung gegen die §§ 6, 22, 26, 33, 43, 56–59, 73, 76, 77, 79, 80, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes und die sich darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde mit Busse bestraft. \*
 
-§ 127
-Vollstreckbarkeit
-Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung
-und Konkurs 98 gleich.
+###### § 125 \* …
 
-XII. Übergangs- und Schlussbestimmungen
-§ 128
-Inkrafttreten
-Das Gesetz tritt am 1. Januar 1958 in Kraft. 99
-§ 129
+###### § 126 Disziplinarmassnahmen
 
-Aufhebung von Gesetz und Erlassen
-Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei
-vom 4. Dezember 1903100 sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons
-Luzern vom 25. Mai 1931101 aufgehoben.
+<sup>1</sup> Die Feuerwehrkommission kann Feuerwehrleute, die sich disziplinarisch verfehlen, mit einem Verweis oder mit einer Ordnungsbusse bis zu Fr. 50.– bestrafen.
 
-§ 130
-1
+###### § 127 Vollstreckbarkeit
 
-Vollzug
-Das Gesetz ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
+<sup>1</sup> Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^12] gleich.
 
-2
-Soweit neue Verordnungen zu diesem Gesetz noch nicht erlassen sind, gelten die bisherigen Vorschriften, wenn sie diesem Gesetz nicht widersprechen.
+# 12 Übergangs- und Schlussbestimmungen
 
-Luzern, 5. November 1957
-Im Namen des Grossen Rates
-Der Präsident: Heinrich Tröndle
-Die Sekretäre: Anton M. Bucher, P. Brünisholz
+###### § 128 Inkrafttreten
 
-98
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1958 in Kraft.[^13]
 
-SR 281.1
-Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
-100
-G VIII 380
-101
-G XI 296
-99
+###### § 129 Aufhebung von Gesetz und Erlassen
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei vom 4. Dezember 1903[^14] sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons Luzern vom 25. Mai 1931[^15] aufgehoben.
+
+###### § 130 Vollzug
+
+<sup>1</sup> Das Gesetz ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
+
+<sup>2</sup> Soweit neue Verordnungen zu diesem Gesetz noch nicht erlassen sind, gelten die bisherigen Vorschriften, wenn sie diesem Gesetz nicht widersprechen.
+
+G XV 328
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 05.11.1957 | 01.01.1958 | Erstfassung | G XV 328 |
+| § 2 Abs. 2 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 2 Abs. 3 | 13.02.2006 | 01.07.2006 | eingefügt | G 2006 156 |
+| § 2 Abs. 4 | 13.02.2006 | 01.07.2006 | eingefügt | G 2006 156 |
+| § 2a | 20.10.1992 | 01.01.1993 | eingefügt | G 1993 8 |
+| § 3 Abs. 1, 1. | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 3 Abs. 1, 3. | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
+| § 4 Abs. 3 | 13.02.2006 | 01.07.2006 | eingefügt | G 2006 156 |
+| Titel 1.3 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 6 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 7 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 8 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 9 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 10 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 11 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 12 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 13 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 14 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 15 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 16 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 17 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 18 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 19 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 20 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 21 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 23 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 24 Abs. 1 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 25 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 27 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 28 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 29 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 30 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| Titel 5 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 31 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 32 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 34 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 35 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| Titel 7.1 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 36 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 37 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 38 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 39 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 40 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 41 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| Titel 7.2 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 42 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 45 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 46 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 47 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 48 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 49 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 50 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 51 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 52 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 53 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 54 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 55 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 56 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 60 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 61 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 62 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 63 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 64 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 65 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 66 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 67 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 68 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| Titel 7.5 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 69 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 70 Abs. 1 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 70 Abs. 3 | 11.09.2006 | 01.01.2007 | geändert | G 2006 316 |
+| § 81 | 03.07.1972 | 01.01.1973 | geändert | G XVIII 193 |
+| § 82 | 03.07.1972 | 01.01.1973 | geändert | G XVIII 193 |
+| § 83 | 03.07.1972 | 01.01.1973 | geändert | G XVIII 193 |
+| § 83 Abs. 2 | 20.11.2000 | 01.01.2002 | geändert | G 2001 1 |
+| § 84 | 16.06.2008 | 01.01.2009 | aufgehoben | G 2008 333 |
+| § 85 | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
+| § 86 | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
+| § 87 | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
+| § 88 | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
+| § 89 Abs. 2 | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
+| § 89 Abs. 4 | 03.07.1972 | 01.01.1973 | geändert | G XVIII 193 |
+| § 90 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 91 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 91 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 91 Abs. 4 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 92 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 92 Abs. 3 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 93 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 94 Abs. 3 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 94a | 20.10.1992 | 01.01.1993 | eingefügt | G 1993 8 |
+| § 94a Abs. 3 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 94a Abs. 4 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 100 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 101 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 und G 1993 145 |
+| § 101a | 20.10.1992 | 01.01.1993 | eingefügt | G 1993 8 und G 1993 145 |
+| § 102 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 102 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 103 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 104 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 105 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 105 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 105 Abs. 2 | 11.09.2006 | 01.01.2007 | geändert | G 2006 316 |
+| § 105 Abs. 4 | 22.11.1999 | 01.01.2001 | geändert | G 2000 1 |
+| § 106 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 107 Abs. 1 | 04.12.1984 | 01.01.1985 | geändert | G 1985 1 |
+| § 107 Abs. 2 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 108 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 109 Abs. 1 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 111 | 20.10.1992 | 01.01.1993 | aufgehoben | G 1993 8 |
+| § 112 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 112 Abs. 2 | 26.06.2001 | 01.01.2003 | aufgehoben | G 2002 305 |
+| § 114 Abs. 1 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| Titel 9.5 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 115 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 116 Abs. 1 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 116 Abs. 2 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 117 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 117 Abs. 4 | 19.06.2007 | 01.01.2008 | eingefügt | G 2007 271 |
+| § 119 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 121 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 122 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 123 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 124 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 124 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 125 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 05.11.1957 | 01.01.1958 | Erlass | Erstfassung | G XV 328 |
+| 03.07.1972 | 01.01.1973 | § 3 Abs. 1, 3. | aufgehoben | G XVIII 193 |
+| 03.07.1972 | 01.01.1973 | § 81 | geändert | G XVIII 193 |
+| 03.07.1972 | 01.01.1973 | § 82 | geändert | G XVIII 193 |
+| 03.07.1972 | 01.01.1973 | § 83 | geändert | G XVIII 193 |
+| 03.07.1972 | 01.01.1973 | § 85 | aufgehoben | G XVIII 193 |
+| 03.07.1972 | 01.01.1973 | § 86 | aufgehoben | G XVIII 193 |
+| 03.07.1972 | 01.01.1973 | § 87 | aufgehoben | G XVIII 193 |
+| 03.07.1972 | 01.01.1973 | § 88 | aufgehoben | G XVIII 193 |
+| 03.07.1972 | 01.01.1973 | § 89 Abs. 2 | aufgehoben | G XVIII 193 |
+| 03.07.1972 | 01.01.1973 | § 89 Abs. 4 | geändert | G XVIII 193 |
+| 04.12.1984 | 01.01.1985 | § 107 Abs. 1 | geändert | G 1985 1 |
+| 20.10.1992 | 01.01.1993 | § 2a | eingefügt | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 90 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 94 Abs. 3 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 94a | eingefügt | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 100 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 101 | geändert | G 1993 8 und G 1993 145 |
+| 20.10.1992 | 01.01.1993 | § 101a | eingefügt | G 1993 8 und G 1993 145 |
+| 20.10.1992 | 01.01.1993 | § 103 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 104 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 105 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 107 Abs. 2 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 108 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 109 Abs. 1 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 111 | aufgehoben | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 112 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 114 Abs. 1 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | Titel 9.5 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 115 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 116 Abs. 1 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 116 Abs. 2 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 117 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 119 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 121 | geändert | G 1993 8 |
+| 20.10.1992 | 01.01.1993 | § 122 | geändert | G 1993 8 |
+| 22.11.1999 | 01.01.2001 | § 105 Abs. 4 | geändert | G 2000 1 |
+| 20.11.2000 | 01.01.2002 | § 83 Abs. 2 | geändert | G 2001 1 |
+| 26.06.2001 | 01.01.2003 | § 112 Abs. 2 | aufgehoben | G 2002 305 |
+| 13.02.2006 | 01.07.2006 | § 2 Abs. 2 | geändert | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 2 Abs. 3 | eingefügt | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 2 Abs. 4 | eingefügt | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 4 Abs. 3 | eingefügt | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | Titel 1.3 | geändert | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 6 | geändert | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 7 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 9 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 10 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 11 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 12 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 13 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 14 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 15 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 16 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 17 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 18 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 19 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 20 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 21 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 23 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 24 Abs. 1 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 25 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 27 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 28 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 29 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 30 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | Titel 5 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 31 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 32 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 34 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 35 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | Titel 7.1 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 36 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 37 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 38 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 39 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 40 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 41 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | Titel 7.2 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 42 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 45 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 46 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 47 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 48 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 49 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 50 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 51 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 52 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 53 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 54 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 55 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 56 | geändert | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 60 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 61 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 62 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 63 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 64 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 65 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 66 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 67 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 68 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | Titel 7.5 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 69 | aufgehoben | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 70 Abs. 1 | geändert | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 102 | geändert | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 106 | geändert | G 2006 156 |
+| 13.02.2006 | 01.07.2006 | § 125 | aufgehoben | G 2006 156 |
+| 11.09.2006 | 01.01.2007 | § 70 Abs. 3 | geändert | G 2006 316 |
+| 11.09.2006 | 01.01.2007 | § 105 Abs. 2 | geändert | G 2006 316 |
+| 11.09.2006 | 01.01.2007 | § 124 Abs. 1 | geändert | G 2006 277 |
+| 11.09.2006 | 01.01.2007 | § 124 Abs. 1 | geändert | G 2006 277 |
+| 19.03.2007 | 01.01.2008 | § 3 Abs. 1, 1. | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 8 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 91 Abs. 1 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 91 Abs. 2 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 91 Abs. 4 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 92 Abs. 1 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 92 Abs. 3 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 93 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 94a Abs. 3 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 94a Abs. 4 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 102 Abs. 2 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 105 Abs. 1 | geändert | G 2007 108 |
+| 19.06.2007 | 01.01.2008 | § 117 Abs. 4 | eingefügt | G 2007 271 |
+| 16.06.2008 | 01.01.2009 | § 84 | aufgehoben | G 2008 333 |
+| 16.06.2008 | 01.01.2009 | § 123 | geändert | G 2008 333 |
+
+[^1]: GR 1956 102
+[^2]: vgl. http://bsvonline.vkf.ch
+[^3]: SRL Nr. 949
+[^4]: Nach § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977, wurden die Ausdrücke «Brandversicherungsanstalt» und «kantonale Brandversicherungsanstalt» in den §§ 3, 4, 6, 8, 11, 18, 21, 23, 29, 32, 33, 35, 41, 43, 44, 46, 47, 50, 51, 57, 58, 60, 66, 70, 72, 74, 78, 80, 81, 84, 89, 90, 94, 95, 100, 111, 114, 116, 122 durch «Gebäudeversicherung» ersetzt.
+[^5]: Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977, wurde der Ausdruck «Aufsichtskommission der Brandversicherungsanstalt» durch «Verwaltungskommission der Gebäudeversicherung» ersetzt.
+[^6]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+[^7]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973, wurde der Ausdruck «Beschwerden» in der Marginalie und im Text durch «Beanstandungen» und «über Beanstandungen» ersetzt.
+[^8]: Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977, wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion der Gebäudeversicherung» ersetzt.
+[^9]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^10]: SR 832.20
+[^11]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^12]: SR 281.1
+[^13]: Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
+[^14]: G VIII 380
+[^15]: G XI 296
