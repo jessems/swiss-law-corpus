@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "625.31"
 title: "Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2004-04-06"
-source: "https://www.lexfind.ch/tolv/8760/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/8762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2425"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Bundesgesetz über die
 Wehrpflichtersatzabgabe
-vom 6. April 2004 (Stand 6. April 2004)
+vom 6. April 2004 (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 22 Abs. 4 und 33 Abs. 2 des Bundesgesetzes vom 12. Juni
@@ -54,9 +54,9 @@ SR 661
 bGS 111.1
 3)
 Art. 24 Abs. 2 WPEG (SR 661)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 864
 2)
-
-864
 
 1
 
@@ -64,18 +64,15 @@ Art. 24 Abs. 2 WPEG (SR 661)
 Art. 4
 1
 
-Rekurskommission4)
-
-Als Rekurskommission wird das Verwaltungsgericht eingesetzt.
-
-Art. 5
-1
-
 Ausserrhodische Gesetzessammlung
 
-Gebühr für die zweite Mahnung
+Rekurskommission4)
 
-Für die zweite Mahnung wird eine Gebühr von Fr. 50.– erhoben.
+Als Rekurskommission wird das Obergericht eingesetzt. *
+
+Art. 5 *
+
+…
 
 Art. 6
 
@@ -90,3 +87,57 @@ Die Verordnung tritt am 6. April 2004 in Kraft.
 Art. 22 Abs. 3 WPEG (SR 661)
 
 2
+
+Ausserrhodische Gesetzessammlung
+
+625.31
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+07.05.2013
+07.05.2013
+
+Inkrafttreten
+01.06.2013
+01.06.2013
+
+Element
+Art. 4 Abs. 1
+Art. 5
+
+Änderung
+geändert
+aufgehoben
+
+Lf. Nr. / Abl.
+1252 / 2013, S. 554
+1252 / 2013, S. 554
+
+3
+
+625.31
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 4 Abs. 1
+Art. 5
+
+4
+
+Beschluss
+07.05.2013
+07.05.2013
+
+Inkrafttreten
+01.06.2013
+01.06.2013
+
+Änderung
+geändert
+aufgehoben
+
+Lf. Nr. / Abl.
+1252 / 2013, S. 554
+1252 / 2013, S. 554
