@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordinanza del 14 novembre 2007 concernente la viticoltura e l'importazione di vino (Ordinanza sul vino)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20120101-it-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20130601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la viticoltura e l’importazione di vino
 916.140
 
 (Ordinanza sul vino)
-del 14 novembre 2007 (Stato 1° gennaio 2012)
+del 14 novembre 2007 (Stato 1° giugno 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 4, 63 capoversi 2, 4 e 5, 64 capoversi 1, 2 e 4, 170
@@ -593,7 +593,7 @@ Regione Svizzera italiana
 
 17,6°
 
-8
+. 8
 
 6 Le rese delle unità di superficie fissate dai Cantoni non possono essere superiori
 
@@ -606,13 +606,13 @@ kg/m2
 
 Regione Svizzera romanda
 
-1,4
+1,3
 
 1,2
 
 Regione Svizzera tedesca
 
-1,4
+1,3
 
 1,2
 
@@ -624,7 +624,7 @@ Regione Svizzera italiana
 
 Art. 2210
 
-9
+. 9
 
 Vini con indicazione geografica tipica
 
@@ -656,8 +656,8 @@ di vitigni bianchi e a 1,6 kg/m2 nel caso di uve di vitigni rossi.
 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
 (RU 2010 733).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
-(RU 2010 733).
+Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° giu. 2013
+al 31 dic. 2014 (RU 2013 1461).
 RU 2008 3931
 
 Ordinanza sul vino
