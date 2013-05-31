@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordonnance du 4 juillet 2007 concernant la protection des informations de la Confédération (Ordonnance concernant la protection des informations, OPrI)"
 short: "OPrI"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20100801-fr-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20130601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 510.411
 
 (Ordonnance concernant la protection des informations, OPrI)
-du 4 juillet 2007 (Etat le 1er août 2010)
+du 4 juillet 2007 (Etat le 1er juin 2013)
 
 Le Conseil fédéral,
 vu les art. 8, al. 1, et 43, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -310,9 +310,9 @@ maintenir la protection vienne à disparaître.
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
 
 Ordonnance concernant la protection des informations
@@ -442,13 +442,13 @@ Prescriptions de traitement
 1 Le traitement des informations classifiées et la manipulation des supports d’infor-
 
 mations correspondants sont réglés dans l’annexe.
-2 La Conférence des secrétaires généraux édicte des prescriptions de traitement. 8
+2 La Conférence des secrétaires généraux édicte des prescriptions de traitement.8
 
 8
 
 6
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
 
 Ordonnance concernant la protection des informations
@@ -457,7 +457,7 @@ Ordonnance concernant la protection des informations
 
 3 Elle règle le traitement facilité des informations des services de renseignement et
 de la police en fonction de leurs besoins et en garantissant une protection suffisante
-des informations, conformément à la présente ordonnance. 9
+des informations, conformément à la présente ordonnance.9
 
 Section 5
 
@@ -485,8 +485,8 @@ d’informations classifiées «SECRET».
 
 Art. 2010
 
-Organe de coordination pour la protection des informations au sein
-de la Confédération
+Comité de coordination pour la protection des informations au sein
+de la Confédération11
 
 1 Les préposés à la protection des informations des départements et de la Chancelle-
 
@@ -513,33 +513,33 @@ d.
 
 il garantit l’information destinée à la Conférence des secrétaires généraux;
 
-e.
-
-il adresse chaque année un rapport à la Délégation du Conseil fédéral pour la
-sécurité;
-
+e.12 il adresse tous les deux ans à la Conférence des secrétaires généraux un rapport sur les questions stratégiques liées à la protection des informations;
 f.
-
-il peut faire appel à d’autres services.
-
-3 Il édicte, en accord avec les départements et la Chancellerie fédérale, le règlement
-
-interne du comité et de l’organe de coordination.
-
 9
 10
+11
+12
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+il peut faire appel à d’autres services.
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juin 2013
+(RO 2013 1341).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juin 2013
+(RO 2013 1341).
 
 7
 
 510.411
-Art. 20a11
 
 Organisation et administration
+
+3 Il édicte, en accord avec les départements et la Chancellerie fédérale, le règlement
+
+interne du comité et de l’organe de coordination.
+Art. 20a13
 
 Organe de coordination pour la protection des informations
 au sein de la Confédération
@@ -594,39 +594,38 @@ Abrogation et modification du droit en vigueur
 a.
 
 l’ordonnance du 10 décembre 1990 sur la classification et le traitement
-d’informations de l’administration civile12;
+d’informations de l’administration civile14;
 
 b.
 
-l’ordonnance du 1er mai 1990 concernant la protection des informations13.
+l’ordonnance du 1er mai 1990 concernant la protection des informations15.
 
-2 ...14
+2 …16
+
+13
+14
+15
+16
+
+8
+
+Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3207).
+[RO 1991 44, 1999 2424 art. 27 ch. 1]
+[RO 1990 887, 1999 2424 art. 27 ch. 3]
+Les mod. peuvent être consultées au RO 2007 3401.
+
+Ordonnance concernant la protection des informations
 
 Art. 23
+
+510.411
 
 Dispositions transitoires
 
 1 La mention de classification «INTERNE» doit être apposée uniquement sur les
 
 supports d’informations établis après l’entrée en vigueur de la présente ordonnance.
-
-11
-12
-13
-14
-
-8
-
-Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
-(RO 2010 3207).
-[RO 1991 44, 1999 2424 art. 27 ch. 1]
-[RO 1990 887, 1999 2424 art. 27 ch. 3]
-Les modifications peuvent être consultées au RO 2007 3401.
-
-Ordonnance concernant la protection des informations
-
-510.411
-
 2 Les adaptations techniques pour la garantie de la protection d’informations, en
 
 particulier celles régissant leur classification et leur traitement, doivent être mises en
@@ -640,57 +639,32 @@ Entrée en vigueur
 jusqu’au 31 décembre 2011.
 2 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
-2014. 15
+2014. 17
 
-15
+17
 
-Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3207).
 
 9
 
-Impérative
+510.411
 
-Formulaires de l’organe de
-coordination
+Organisation et administration
 
-Numérotation
+Annexe
+(art. 18, al. 1)18
 
-Enregistrement
-
-10
-
-Cf. également les directives de traitement détaillées de l’organe de coordination (art. 18, al. 2).
-RS 510.413
-
-Liste de distribution
-
-Facultative
-
-Mention SECRET sur chaque page Mention CONFIDENTIEL sur
-chaque page
-
-16
-17
-
-INTERNE
-
-Facultatif
-
-Aucune
-
-Mention INTERNE sur
-chaque page
-
-Sous forme électronique: uniqueLibre
-ment avec les moyens autorisés par
-l’organe de coordination
-(exception: armée)
+Prescriptions de traitement
+SECRET
 
 CONFIDENTIEL
 
-Mention de classification
+INTERNE
 
+Responsable
+
+Etablissement
 Moyens
 Sous forme électronique: unique(sont réservées les réglementations
 ment avec les moyens autorisés par
@@ -700,76 +674,62 @@ l’exécution de l’O du 29 août 1990
 concernant la procédure à suivre lors
 de la passation de contrats dont le
 contenu est classifié du point de vue
-militaire17)
+militaire19)
 
-Etablissement
+Sous forme électronique: uniqueLibre
+ment avec les moyens autorisés par
+l’organe de coordination
+(exception: armée)
 
-SECRET
+Mention de classification
 
-Prescriptions de traitement
+Mention SECRET sur chaque page Mention CONFIDENTIEL sur
+chaque page
 
-Organisation et administration
+Mention INTERNE sur
+chaque page
+
+Numérotation
+
+Impérative
+
+Facultative
+
+Aucune
+
+Enregistrement
+
+Formulaires de l’organe de
+coordination
+
+Liste de distribution
+
+Facultatif
+
+18
+19
+
+10
+
+Cf. également les directives de traitement détaillées de l’organe de coordination (art. 18, al. 2).
+RS 510.413
 
 Auteur
 
-Responsable
-
-Annexe
-(art. 18, al. 1)16
-
 510.411
 
-Chiffrement ou mode de transmission protégé
+Ordonnance concernant la protection des informations
 
-Uniquement à l’intention de personnes autorisées, dans des lieux protégés contre les écoutes.
+SECRET
 
-Transfert de données
-
-Déclarations orales
-
-11
-
-Chiffré et traçable
-
-Courriel (ou annexes au courriel)
-
-Chiffrement ou mode de transmission protégé
-
-Autorisé, protection
-nécessaire, p. ex. réseau de la
-Confédération
-
-Autorisé, protection
-nécessaire, p. ex. réseau de la
-Confédération
-
-Chiffrement, mode de transmission Chiffrement, mode de transmission Autorisé
-protégé ou concept de sécurité
-protégé ou concept de sécurité
-
-Fax
-Chiffré
-
-Chiffrement, mode de transmission Codé ou chiffré
-protégé ou concept de sécurité
-
-Codé ou réseau de la
-Confédération
-
-Accessible uniquement aux
-personnes autorisées
-
-Téléphone, téléphone portable
-
-Transfert, envoi et réception
-
-Conteneur de sécurité
-
-Coffre-fort
-
-Physique
+CONFIDENTIEL
 
 INTERNE
+
+Responsable
+
+Sauvegarde et conservation
+Sous forme électronique
 
 Uniquement avec les moyens
 Sous forme chiffrée, sur des
@@ -784,53 +744,100 @@ données amovibles
 Les clés doivent être conservées sous clef séparément des informations
 chiffrées
 
-CONFIDENTIEL
+Physique
 
-Sous forme électronique
+Coffre-fort
 
-Sauvegarde et conservation
-
-SECRET
-
-Ordonnance concernant la protection des informations
-
-Auteur et dépositaire du secret
+Conteneur de sécurité
 
 Auteur et
 dépositaire du
 secret
 
-Responsable
+Accessible uniquement aux
+personnes autorisées
+
+Transfert, envoi et réception
+Téléphone, téléphone portable
+
+Chiffrement, mode de transmission Codé ou chiffré
+protégé ou concept de sécurité
+
+Fax
+
+Chiffrement, mode de transmission Chiffrement, mode de transmission Autorisé
+protégé ou concept de sécurité
+protégé ou concept de sécurité
+
+Courriel (ou annexes au courriel)
+
+Chiffré et traçable
+
+Chiffré
+
+Autorisé, protection
+nécessaire, p. ex. réseau de la
+Confédération
+
+Transfert de données
+
+Chiffrement ou mode de transmission protégé
+
+Chiffrement ou mode de transmission protégé
+
+Autorisé, protection
+nécessaire, p. ex. réseau de la
+Confédération
+
+Déclarations orales
+
+Uniquement à l’intention de personnes autorisées, dans des lieux protégés contre les écoutes.
+
+11
+
+Codé ou réseau de la
+Confédération
+
+Auteur et dépositaire du secret
 
 510.411
+
+Organisation et administration
+
+SECRET
+
+CONFIDENTIEL
+
+INTERNE
+
+Responsable
+
+Remise personnelle
+
+Autorisée uniquement contre
+remise d’une quittance
+
+Autorisée uniquement contre
+remise d’une quittance pour les
+exemplaires numérotés
+
+Autorisée
+
+Auteur et
+dépositaire du
+secret
+
+Poste, courrier
 
 Limité et uniquement avec le
 courrier spécial de la
 Confédération
 
-Poste, courrier
+Autorisé de manière limitée, en
+recommandé pour les exemplaires
+numérotés
 
-Autorisée de manière limitée
-
-Autorisée de manière limitée et
-uniquement avec l’accord de
-l’auteur
-
-Autorisée de manière limitée
-
-Impression
-
-Copie
-
-Prise en charge depuis un emplacement durable
-
-12
-
-Uniquement avec les moyens
-autorisés par l’organe de
-coordination et en se servant des
-logiciels de sécurité conforme aux
-normes de la Confédération
+Autorisé de manière limitée
 
 Traitement avec des moyens
 informatiques
@@ -838,36 +845,11 @@ informatiques
 convenues dans le cadre de la
 procédure de sauvegarde du secret)
 
-Utilisation
-
-Autorisée uniquement contre
-remise d’une quittance
-
-SECRET
-
-Remise personnelle
-
-Transfert, envoi et réception
-
-Organisation et administration
-
-Autorisé de manière limitée
-
-Autorisée
-
-INTERNE
-
-Autorisée de manière limitée
-
-Autorisée de manière limitée
-
-Autorisée de manière limitée
-
-Autorisée
-
-Autorisée
-
-Autorisée
+Uniquement avec les moyens
+autorisés par l’organe de
+coordination et en se servant des
+logiciels de sécurité conforme aux
+normes de la Confédération
 
 Uniquement avec les moyens
 Autorisé
@@ -877,60 +859,56 @@ en utilisant les logiciels de sécurité
 conforme aux normes de la
 Confédération
 
-Autorisé de manière limitée, en
-recommandé pour les exemplaires
-numérotés
-
-Autorisée uniquement contre
-remise d’une quittance pour les
-exemplaires numérotés
-
-CONFIDENTIEL
-
-Auteur et
-dépositaire du
-secret
-
-Auteur et
-dépositaire du
-secret
-
-Responsable
-
-510.411
-
-INTERNE
-
-Destruction uniquement par
-l’auteur et autorisée de manière
-limitée
-
-Destruction ou effacement (dans la
-mesure où il n’existe aucune
-obligation de remise en vertu de la
-législation sur l’archivage)
-
-13
-
-Obligation de proposer le transfert conformément à la législation sur l’archivage (art. 17)
-
-Archivage
-
-Autorisée de manière limitée pour
-les exemplaires numérotés, et
-uniquement par l’auteur
+Impression
 
 Autorisée de manière limitée
 
-Aucun
+Autorisée de manière limitée
 
-Impératives
+Autorisée
 
-Consignes pour le retrait et
-obligation de restituer
+Copie
 
-Impératives pour les exemplaires
-numérotés
+Autorisée de manière limitée et
+uniquement avec l’accord de
+l’auteur
+
+Autorisée de manière limitée
+
+Autorisée
+
+Prise en charge depuis un emplacement durable
+
+Autorisée de manière limitée
+
+Autorisée de manière limitée
+
+Autorisée
+
+Transfert, envoi et réception
+
+Utilisation
+
+12
+
+Auteur et
+dépositaire du
+secret
+
+510.411
+
+Ordonnance concernant la protection des informations
+
+SECRET
+
+CONFIDENTIEL
+
+INTERNE
+
+Responsable
+
+Contrôle régulier de la classification
+et de la liste de distribution
 
 Au moins tous les cinq ans et
 toujours dans le cadre de
@@ -943,30 +921,48 @@ ans et toujours dans le cadre de
 l’obligation de proposer le transfert
 aux Archives fédérales (art. 14)
 
-CONFIDENTIEL
+Auteur
 
-Contrôle régulier de la classification
-et de la liste de distribution
+Consignes pour le retrait et
+obligation de restituer
+
+Impératives
+
+Impératives pour les exemplaires
+numérotés
+
+Auteur ou
+dépositaire du
+secret
+
+Archivage
+
+Obligation de proposer le transfert conformément à la législation sur l’archivage (art. 17)
+
+Destruction ou effacement (dans la
+mesure où il n’existe aucune
+obligation de remise en vertu de la
+législation sur l’archivage)
+
+Destruction uniquement par
+l’auteur et autorisée de manière
+limitée
 
 Administration des informations
 
-SECRET
+13
 
-Ordonnance concernant la protection des informations
+Autorisée de manière limitée pour
+les exemplaires numérotés, et
+uniquement par l’auteur
+
+Aucun
+
+Autorisée de manière limitée
 
 Auteur ou
 dépositaire du
 secret
-
-Auteur ou
-dépositaire du
-secret
-
-Auteur
-
-Responsable
-
-510.411
 
 510.411
 
