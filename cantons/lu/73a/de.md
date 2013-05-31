@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/60021/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/60026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
-vom 24. September 2002* (Stand 1. April 2013)
+vom 24. September 2002* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81
@@ -6160,6 +6160,15 @@ Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft sei
 2012 (G 2011 340).
 
 Nr. 73a
+–
+
+101
+
+Mitglieder der Kinderschutzgruppe, die nebst dieser nicht
+vollamtlich und auch nicht in regelmässiger Teilzeitarbeit
+beim Staat beschäftigt sind
+(für besondere Arbeiten ausserhalb der Sitzungen)
+
 Bau-, Umwelt- und Wirtschaftsdepartement
 – Präsident oder Präsidentin der Kostenverteilerkommission
 für Landzusammenlegungen
@@ -6168,14 +6177,12 @@ für Landzusammenlegungen
 – Sekretär oder Sekretärin der Schätzungskommission
 für die Zusammenlegung von Land und Wald
 Gerichte
-– Ersatzrichterinnen und -richter des Obergerichts
+– Ersatzrichterinnen und -richter des Kantonsgerichtes
+– Fachrichterinnen und -richter des Kantonsgerichtes
 – Mitglieder und Ersatzmitglieder der Aufsichtsbehörde
 über die Anwältinnen und Anwälte
 – Mitglieder und Ersatzmitglieder der Aufsichtsbehörde
 über die Urkundspersonen
-– nebenamtliche Fachrichterinnen und -richter
-des Verwaltungsgerichts
-– Ersatzrichterinnen und -richter des Verwaltungsgerichts
 – Präsident oder Präsidentin der Schlichtungsbehörde
 Miete und Pacht
 – nichtparitätische Mitglieder der Schlichtungsbehörde
@@ -6183,18 +6190,20 @@ Miete und Pacht
 – paritätische Mitglieder der Schlichtungsbehörde
 Miete und Pacht
 – paritätische Mitglieder der Schlichtungsbehörde Arbeit
-– paritätische Mitglieder der Schlichtungsbehörde
-Gleichstellung
-– Mitglieder der kantonalen Schätzungskommission
+– paritätische Mitglieder der Schlichtungsbehörde Gleichstellung
+– Mitglieder der kantonalen Schätzungskommission nach
+Enteignungsgesetz
+– Sekretär oder Sekretärin der kantonalen Schätzungskommission
 nach Enteignungsgesetz
-– Sekretär oder Sekretärin der kantonalen Schätzungskommission nach Enteignungsgesetz
 
-101
+Fr. 74.–/Std. 6
 
 Fr. 63.–/Std.
 Fr. 58.–/Std.
 Fr. 58.–/Std.
-Fr. 105.–/Std.
+
+7
+
 Fr. 105.–/Std.
 Fr. 105.–/Std.
 Fr. 105.–/Std.
@@ -6210,6 +6219,12 @@ Fr. 68.–/Std.
 3. Generelle Anpassung
 Die Stundenansätze entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen
 der gewährten generellen Lohnanpassungen.
+
+6
+Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012
+(G 2012 318).
+7
+Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 102
 
