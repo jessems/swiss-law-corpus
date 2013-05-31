@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.110"
 title: "Verordnung betreffend die Zuständigkeiten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.110/versions/2554/show_as_json"
+version: "2013-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.110/versions/2625/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4681"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Zuständigkeiten
 
-Vom 9. Dezember 2008 (Stand 1. Januar 2013)
+Vom 9. Dezember 2008 (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -50,7 +50,9 @@ beschliesst:
   -  Das zuständige Departement ist das Departement für Wirtschaft, Soziales und Umwelt.
   -  Das zuständige Amt ist das Amt für Wirtschaft und Arbeit (AWA).
 - 8. Gesetz betreffend die Gewährung von Steuervergütungen auf Arbeitsbeschaffungsreserven (Arbeitsbeschaffungsreservengesetz) (SG 819.400): Der Antrag gemäss § 11 ist an das Finanzdepartement zu richten. Es setzt im Benehmen mit dem Wirtschafts- und Sozialdepartement[^4] die kantonale Vergütung fest.
-- 9. Grossratsbeschluss betreffend Verpachtung von Familiengärten (SG 911.900): Den Vorsitz der Kommission gemäss § 5 Ziff. 2 hat die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements. Sie oder er kann denVorsitz ausser bei der Behandlung von Rekursen der Leiterin oder dem Leiter der Stadtgärtnerei übertragen.
+- 9. \* Gesetz über Freizeitgärten (SG 911.900):
+  -  Das zuständige Departement ist das Bau- und Verkehrsdepartement.
+  -  Das zuständige Amt ist die Stadtgärtnerei.
 
 ###### § 3
 
@@ -216,6 +218,7 @@ KB 18.03.2009
 | 26.01.2010 | 01.01.2010 | § 2 Abs. 1, lit. 1a. | eingefügt | - |
 | 21.12.2010 | 01.01.2011 | § 2 Abs. 1, lit. 1., b) | geändert | - |
 | 16.04.2013 | 01.01.2013 | § 2 Abs. 1, lit. 2. | geändert | - |
+| 21.05.2013 | 01.06.2013 | § 2 Abs. 1, lit. 9. | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -225,6 +228,7 @@ KB 18.03.2009
 | § 2 Abs. 1, lit. 1., b) | 21.12.2010 | 01.01.2011 | geändert | - |
 | § 2 Abs. 1, lit. 1a. | 26.01.2010 | 01.01.2010 | eingefügt | - |
 | § 2 Abs. 1, lit. 2. | 16.04.2013 | 01.01.2013 | geändert | - |
+| § 2 Abs. 1, lit. 9. | 21.05.2013 | 01.06.2013 | geändert | - |
 
 [^1]: SG 153.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
