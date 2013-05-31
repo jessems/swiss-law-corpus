@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.3"
 title: "Sondergebrauchsverordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://zh.odat.ch/cc/700.3-075.html"
+version: "2013-06-01"
+source: "https://zh.odat.ch/cc/700.3-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23148"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -259,11 +259,13 @@ und Monat zu entrichten.
 
 # 2.3[^11] Gewerblicher Plakataushang
 
-Für gewerblichen Plakataushang wird eine Gebühr von Fr. 300/m<sup>2</sup>
+<sup>1</sup> Für gewerblichen Plakataushang wird eine Gebühr von Fr. 300/m<sup>2</sup>
 
 Plakatfläche und Jahr verrechnet; in den Städten Zürich und Winterthur (Nationalstrassengebiet) beträgt diese Gebühr Fr. 400/m<sup>2</sup>
 
 Plakatfläche und Jahr.
+
+<sup>2</sup> Beim Abschluss von Rahmenverträgen kann die Gebühr auf höchstens Fr. 500/m2 Plakatfläche und Jahr festgesetzt werden.13
 
 # 3. Dauerparkierung
 
@@ -277,9 +279,7 @@ Plakatfläche und Jahr.
 
 Neben der Benützungsgebühr werden Staats- und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^12] erhoben.
 
-## C. Zuständigkeit zur Gebührenerhebung bei Inanspruchnahme von Strassen[^9]
-
-Das kantonale Tiefbauamt entscheidet über Bewilligungen für Inanspruchnahme von Strassen, für welche eine jährliche Benützungsgebühr höchstens Fr. 25 000, eine einmalige Benützungsgebühr höchstens Fr. 50 000 beträgt.
+## C.[^13]
 
 [^1]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 593; ABl 2011, 2320). In Kraft seit 1. November 2011.
 [^2]: OS 46, 818 und GS V, 100.
@@ -293,3 +293,5 @@ Das kantonale Tiefbauamt entscheidet über Bewilligungen für Inanspruchnahme vo
 [^10]: Aufgehoben durch RRB vom 11. März 1981 (OS 48, 76).
 [^11]: Eingefügt durch RRB vom 9. Januar 1991 (OS 51, 368). In Kraft seit 1. März 1991.
 [^12]: LS 682.
+[^13]: Aufgehoben durch RRB vom 27. Februar 2013 (OS 68, 195; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
+[^14]: Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 195; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
