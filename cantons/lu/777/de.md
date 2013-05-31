@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/59357/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/59359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 777
 Verordnung
 zum Gesetz über die Verkehrsabgaben
 und den Vollzug des eidgenössischen Strassenverkehrsrechtes (Strassenverkehrsverordnung)
-vom 9. Dezember 1986* (Stand 1. Januar 2013)
+vom 9. Dezember 1986* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben
@@ -55,7 +55,6 @@ Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000
 Nr. 777
 
 3
-
 Die Luzerner Polizei 8 ist die zuständige Behörde für die Bewilligung von sportlichen
 Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19.
 Dezember 1958 9. 10
@@ -133,6 +132,7 @@ Nr. 777
 3
 
 3
+
 Für Fahrräder und Motorfahrräder mit elektrischem Antrieb wird keine Steuer erhoben. 17
 
 § 4a 18
@@ -372,7 +372,6 @@ Rückerstattung und Gutschrift
 
 Werden die Kontrollschilder hinterlegt, werden dem Halter die bezahlten und nicht
 verfallenen Verkehrssteuern mit einer Anzeige gutgeschrieben oder zurückerstattet. Gutschriften sind auf Verlangen auszuzahlen.
-
 2
 
 Gutschriften werden bei einer Mutation verrechnet. Sie werden nicht verzinst.
@@ -667,52 +666,53 @@ Beschwerden
 
 1
 
-Verkehrsanordnungen und Einspracheentscheide können beim Verwaltungsgericht angefochten werden. 64
+Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht 64 angefochten werden. 65
 2
 
 Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der
 Gemeinden anzufechten.
 
-§ 26b 65
+§ 26b 66
 
 Verzeichnis
 
 Die Behörden führen über ihre Verkehrsanordnungen ein Verzeichnis.
 
-§ 26c 66
+§ 26c 67
 
 Ausführung von Verkehrsanordnungen
 Bei National- und Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei
 den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus.
 
-§ 26d 67
+§ 26d 68
 
 Gebühren
 Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeitund Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
 1
 
 2
-Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 68 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 69 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 3
 
-Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege 69 zur Anwendung gelangt.
+Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege 70 zur Anwendung gelangt.
 
-§ 27 70
 62
 
 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 64
-Fassung gemäss Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541).
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 65
-Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+Fassung gemäss Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541).
 66
 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 67
 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 68
-SRL Nr. 681
+Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 69
+SRL Nr. 681
+70
 SRL Nr. 40
 63
 
@@ -720,49 +720,51 @@ SRL Nr. 40
 
 Nr. 777
 
+§ 27 71
+
 VIII. Arbeits- und Ruhezeit der berufsmässigen
-Motorfahrzeugführer und -führerinnen 71
-§ 27a 72
+Motorfahrzeugführer und -führerinnen 72
+§ 27a 73
 1
+
 Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeitsund Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni
-1995 73 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981 74 (ARV 2).
+1995 74 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981 75 (ARV 2).
 2
 
 Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
 
 IX. Schlussbestimmungen
-§ 28 75
+§ 28 76
 
 Aufhebung bisherigen Rechts
 Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des
-eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983 76 wird aufgehoben.
+eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983 77 wird aufgehoben.
 
-§ 29 77
+§ 29 78
 
 Inkrafttreten
-
 Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist zu veröffentlichen.
-
 Luzern, 9. Dezember 1986
 Im Namen des Regierungsrates
 Der Schultheiss: Muff
 Der Staatsschreiber: Schwegler
-70
+71
+
 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000
 (G 1999 338).
-71
-Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
 72
 Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
 73
-SR 822.221
+Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
 74
-SR 822.222
+SR 822.221
 75
+SR 822.222
+76
 Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde
 der bisherige § 17 neu zu § 28.
-76
-G 1983 253
 77
+G 1983 253
+78
 Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde
 der bisherige § 18 neu zu § 29.
