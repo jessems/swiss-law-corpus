@@ -5,241 +5,132 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/726"
 title: "Verordnung des WBF vom 2. November 2011 über die Personensicherheitsprüfungen (PSPV-WBF)"
 short: "PSPV-WBF"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/726/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-726-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/726/20130601/de/xml/fedlex-data-admin-ch-eli-cc-2011-726-20130601-de-xml-2.xml"
+format: "akn"
 ---
-
-Verordnung des EVD
-über die Personensicherheitsprüfungen
 
 120.422
 
-(PSPV-EVD)
-vom 2. November 2011 (Stand am 1. Januar 2012)
+Verordnung des WBF<br>über die Personensicherheitsprüfungen
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD),
-gestützt auf Artikel 9 Absatz 2 der Verordnung vom 4. März 20111 über
-die Personensicherheitsprüfungen (PSPV),
+(PSPV-WBF)
+
+vom 2. November 2011 (Stand am 1. Juni 2013)
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),[^1]
+
+gestützt auf Artikel 9 Absatz 2 der Verordnung vom 4. März 2011[^2] über <br>die Personensicherheitsprüfungen (PSPV),
+
 verordnet:
-Art. 1
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1 Diese Verordnung legt für die Funktionen des EVD nach Anhang 1 PSPV die
+<sup>1</sup> Diese Verordnung legt für die Funktionen des WBF nach Anhang 1 PSPV die jeweilige Prüfstufe nach Artikel 9 Absatz 1 PSPV fest.
 
-jeweilige Prüfstufe nach Artikel 9 Absatz 1 PSPV fest.
-2 Die Prüfstufen werden im Anhang festgelegt.
+<sup>2</sup> Die Prüfstufen werden im Anhang festgelegt.
 
-Art. 2
+###### Art. 2 Aktualisierung des Anhangs
 
-Aktualisierung des Anhangs
+Bei einer Änderung von Anhang 1 PSPV sind die entsprechenden Änderungen des Anhangs dieser Verordnung innerhalb von sechs Monaten vorzunehmen.
 
-Bei einer Änderung von Anhang 1 PSPV sind die entsprechenden Änderungen des
-Anhangs dieser Verordnung innerhalb von sechs Monaten vorzunehmen.
-Art. 3
-
-Inkrafttreten
+###### Art. 3 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-AS 2011 4999
-1
-SR 120.4
-
-1
-
-120.422
-
-Sicherheit der Eidgenossenschaft
-
 Anhang
+
 (Art. 1 Abs. 2)
 
-Funktionen innerhalb des EVD, für deren Ausübung
-eine Personensicherheitsprüfung durchgeführt werden muss
-1. Generelle Funktionen innerhalb des EVD nach Anhang 1 PSPV
-Funktionen
+# Funktionen innerhalb des WBF, für deren Ausübung <br>eine Personensicherheitsprüfung durchgeführt werden muss
 
-Prüfstufen
+## 1. Generelle Funktionen innerhalb des WBF nach Anhang 1 PSPV
 
-Staatssekretär/in; Direktorinnen/Direktoren von Ämtern und deren Stellvertreter/innen
+| Funktionen | Prüfstufen |
+|---|---|
+| Staatssekretär/in; Direktorinnen/Direktoren von Ämtern und deren Stellvertreter/innen Generalsekretärinnen/-sekretäre und deren Stellvertreter/innen | 12<br> 12 |
+| Persönliche Mitarbeiter/innen des Departementsvorstehers / der Departementsvorsteherin Informationschef/in des Departementsvorstehers / der Departementsvorsteherin und dessen oder deren Stellvertreter/in Sekretärinnen/Sekretäre des Departementsvorstehers / der Departementsvorsteherin Referentinnen/Referenten; Berater/innen | 12<br> 11<br> 11<br> 11 |
+| Datenschutz- und Informationssicherheitsverantwortliche | 10 |
+| Verantwortliche für Informationsschutz Verantwortliche für Informatiksicherheit und Objektschutz | 10 11 |
+| Mitglieder der ausserparlamentarischen Kommissionen, für welche die Kriterien nach Artikel 12 Absatz 1 Buchstabe a oder b PSPV zutreffen | 12 |
+| Anwender/innen SIBAD | 10 |
+| Risikomanager/in des Departementes | 11 |
+| Pressesprecher/in Bundesratsweibel/in Bundesratschauffeuse/-chauffeur Mitglieder des Stabes für ausserordentliche Lagen Aussteller/innen von elektronischen Zertifikaten (Local Registration <br>Authority Officer; LRA-Officer) | 11 11 11 11 10 |
 
-12
+## 2. Zusätzliche Funktionen innerhalb des WBF
 
-Generalsekretärinnen/-sekretäre und deren Stellvertreter/innen
+2.1 GS-WBF
 
-12
-
-Persönliche Mitarbeiter/innen des Departementsvorstehers / der Departementsvorsteherin
-
-12
-
-Informationschef/in des Departementsvorstehers / der Departementsvorsteherin und dessen oder deren Stellvertreter/in
-
-11
-
-Sekretärinnen/Sekretäre des Departementsvorstehers / der Departementsvorsteherin
-
-11
-
-Referentinnen/Referenten; Berater/innen
-
-11
-
-Datenschutz- und Informationssicherheitsverantwortliche
-
-10
-
-Verantwortliche für Informationsschutz
-
-10
-
-Verantwortliche für Informatiksicherheit und Objektschutz
-
-11
-
-Mitglieder der ausserparlamentarischen Kommissionen, für welche die
-Kriterien nach Artikel 12 Absatz 1 Buchstabe a oder b PSPV zutreffen
-
-12
-
-Anwender/innen SIBAD
-
-10
-
-Risikomanager/in des Departementes
-
-11
-
-Pressesprecher/in
-
-11
-
-Bundesratsweibel/in
-
-11
-
-Bundesratschauffeuse/-chauffeur
-
-11
-
-Mitglieder des Stabes für ausserordentliche Lagen
-
-11
-
-2
-
-Personensicherheitsprüfungen. V des EVD
-
-120.422
-
-2. Zusätzliche Funktionen innerhalb des EVD
-2.1 GS-EVD
-Funktionen
-
-Prüfstufen
-
-Leiter/in Dienst Recht und Sicherheit
-
-11
-
-Leiter/in Vollzugsstelle für den Zivildienst
-
-11
-
-Verantwortliche/r für das Dossier Bundesratsgeschäfte
-
-11
-
-Leiter/in Kanzlei
-
-11
-
-Systemadministrator/in Information Service Center ISCeco
-
-11
+| Funktionen | Prüfstufen |
+|---|---|
+| Leiter/in Dienst Recht und Sicherheit …[^3] | 11 |
+| Verantwortliche/r für das Dossier Bundesratsgeschäfte Leiter/in Kanzlei Systemadministrator/in Information Service Center ISCeco | 11 11 11 |
 
 2.2 Staatssekretariat für Wirtschaft
-Funktionen
 
-Prüfstufen
-
-Leiter/in Direktion Arbeit
-
-11
-
-Leiter/in Direktion für Aussenwirtschaft
-
-12
-
-Leiter/in Bilaterale Wirtschaftsbeziehungen
-
-12
-
-Leiter/in Strategie und Koordination Bilaterale Wirtschaftsbeziehungen
-
-12
-
-Leiter/in Ressort Exportkontrollpolitik
-
-12
-
-Leiter/in Ressort Sanktionen
-
-12
-
-Leiter/in Ressort Exportkontrollen / Industrieprodukte
-
-12
-
-Leiter/in Ressort Exportkontrollen / Kriegsmaterial
-
-12
-
-Leiter/in Ressort Amerika
-
-11
-
-Leiter/in Ressort Mittlerer Osten und Afrika
-
-12
-
-Leiter/in Ressort Asien/Ozeanien
-
-11
-
-Leiter/in Ressort Europa/Zentralasien
-
-11
+| Funktionen | Prüfstufen |
+|---|---|
+| Leiter/in Direktion Arbeit Leiter/in Direktion für Aussenwirtschaft | 11 12 |
+| Leiter/in Bilaterale Wirtschaftsbeziehungen Leiter/in Strategie und Koordination Bilaterale Wirtschaftsbeziehungen Leiter/in Ressort Exportkontrollpolitik Leiter/in Ressort Sanktionen Leiter/in Ressort Exportkontrollen / Industrieprodukte Leiter/in Ressort Exportkontrollen / Kriegsmaterial Leiter/in Ressort Amerika Leiter/in Ressort Mittlerer Osten und Afrika Leiter/in Ressort Asien/Ozeanien Leiter/in Ressort Europa/Zentralasien Mitarbeiter/innen, die ins EDA detachiert werden | 12 12 12 12 12 12 11 12 11 11 11 |
 
 2.3 Bundesamt für wirtschaftliche Landesversorgung
-Funktionen
 
-Sämtliche
+| Funktionen | Prüfstufen |
+|---|---|
+| Sämtliche | 11 |
 
-Prüfstufen
+2.4 Staatssekretariat für Bildung, Forschung und Innovation
 
-11
+| Funktionen | Prüfstufen |
+|---|---|
+| Mitarbeiter/innen mit Zugang zu VERTRAULICH klassifizierten <br>Informationen | 10 |
 
-3
+2.5 ETH-Bereich
 
-120.422
+| Funktionen | Prüfstufen |
+|---|---|
+| Präsident/in ETH-Rat | 12 |
 
-Sicherheit der Eidgenossenschaft
+2.5.1 ETH Zürich
 
-2.4 Bundesamt für Veterinärwesen
-Funktionen
+| Funktionen | Prüfstufen |
+|---|---|
+| Präsident/in | 12 |
 
-Prüfstufen
+2.5.2 ETH Lausanne
 
-Direktor/in des Instituts für Viruskrankheiten und Immunprophylaxe und
-dessen oder deren Stellvertreter/in
+| Funktionen | Prüfstufen |
+|---|---|
+| Präsident/in | 12 |
 
-11
+2.5.3 Paul-Scherrer-Institut
 
-Leiter/in Biosicherheit des Instituts für Viruskrankheiten und Immunprophylaxe
+| Funktionen | Prüfstufen |
+|---|---|
+| Direktor/in | 12 |
 
-11
+2.5.4 Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft
 
-4
+| Funktionen | Prüfstufen |
+|---|---|
+| Direktor/in | 12 |
+
+2.5.5 Eidgenössische Materialprüfungs- und Forschungsanstalt
+
+| Funktionen | Prüfstufen |
+|---|---|
+| Direktor/in | 12 |
+
+2.5.6 Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz
+
+| Funktionen | Prüfstufen |
+|---|---|
+| Direktor/in | 12 |
+
+## 3. Funktionen, für deren Ausübung aufgrund <br>internationaler Abkommen eine Personensicherheitsprüfung durchgeführt werden muss
+
+Bei Funktionen, für deren Ausübung aufgrund internationaler Abkommen eine Personensicherheitsprüfung durchgeführt werden muss, richtet sich die Prüfstufe nach den Anforderungen des betreffenden internationalen Abkommens.
+
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 120.4
+[^3]: Die Vollzugsstelle für den Zivildienst existiert nicht mehr. Die Streichung wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 vorgenommen.
