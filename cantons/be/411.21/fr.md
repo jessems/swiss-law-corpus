@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118595/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/118612/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -845,7 +845,7 @@ Gerzensee
 
 Gerzensee
 
-Grafenried-Fraubrunnen
+Grafenried [Teneur du 11. 3. 2013]
 
 Fraubrunnen
 Grafenried
@@ -938,12 +938,9 @@ Moosseedorf
 Münchenbuchsee
 Wiggiswil
 
-Münchenwiler-Clavaleyres,
+Münchenwiler-Clavaleyres, Bernisch Murten
 
 Clavaleyres
-
-Bernisch Murten
-
 Münchenwiler
 
 Münsingen
@@ -992,7 +989,7 @@ Rüschegg
 
 Schlosswil
 
-Oberhüngigen
+Oberhünigen
 Schlosswil
 
 Schwarzenburg
@@ -1310,3 +1307,6 @@ Unterseen
 Appendice
 6.6.2012 AGC
 ROB 12–88; en vigueur dès le 1. 1. 2013
+Modification
+11.3.2013 AGC
+ROB 13–37; en vigueur dès le 1. 6. 2013
