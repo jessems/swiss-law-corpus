@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890"
 title: "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/58010/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/58013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10975"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 890
 Gesetz
 über die Arbeitslosenversicherung
 und den Arbeitslosenhilfsfonds
-vom 18. Januar 2000* (1. August 2008)
+vom 18. Januar 2000* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 28. September 1999 1, 2
@@ -22,18 +22,22 @@ beschliesst:
 I. Vollzug der Arbeitslosenversicherung
 1. Organe und Aufgaben
 §1
+
 Regierungsrat
+
 Der Regierungsrat legt die Arbeitsvermittlungsregionen in einer Verordnung gemäss den
 Richtlinien des Bundes fest. In jeder Arbeitsvermittlungsregion besteht ein regionales
 Arbeitsvermittlungszentrum.
+
 § 23
 
 Kantonale Behörde
-Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle ist die
-Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung4 (Bundesgesetz). Sie erfüllt die ihr
-durch das Bundesgesetz übertragenen Aufgaben.
+
 1
 
+Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle ist die
+Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung 4 (Bundesgesetz). Sie erfüllt die ihr
+durch das Bundesgesetz übertragenen Aufgaben.
 * K 2000 153 und G 2000 144; Abkürzung AVAHG
 1
 GR 1999 1574
@@ -60,10 +64,11 @@ Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 § 35
 
 Regionale Arbeitsvermittlungszentren
-Die regionalen Arbeitsvermittlungszentren (RAV) sorgen für die Wiedereingliederung
-der Arbeitslosen und die Besetzung offener Stellen. Sie stehen zu diesem Zweck in engem Kontakt mit der Arbeitgeberschaft.
+
 1
 
+Die regionalen Arbeitsvermittlungszentren (RAV) sorgen für die Wiedereingliederung
+der Arbeitslosen und die Besetzung offener Stellen. Sie stehen zu diesem Zweck in engem Kontakt mit der Arbeitgeberschaft.
 2
 
 Sie führen mit den Arbeitslosen im Sinn einer Standortbestimmung Beratungs- und
@@ -94,11 +99,12 @@ Der Regierungsrat erlässt das Kassenreglement gemäss Artikel 79 Absatz 1 des B
 §5
 
 Arbeitsämter der Gemeinden
+
+1
+
 Zuständige Amtsstellen im Sinn von Artikel 20 Absätze 1, 2 und 4 der Verordnung
 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom
 31. August 1983 (AVIV) 7 sind die Arbeitsämter der Gemeinden.
-1
-
 2
 
 Die Arbeitsämter der Gemeinden erbringen gegenüber den Versicherten administrative
@@ -131,12 +137,15 @@ für die Arbeitsvermittlung und die Arbeitsmarktstatistik.
 §6
 
 Tripartite Kommission
-Der Regierungsrat wählt die tripartite Kommission und ihren Präsidenten oder ihre
-Präsidentin.
+
 1
 
+Der Regierungsrat wählt die tripartite Kommission und ihren Präsidenten oder ihre
+Präsidentin.
 2
+
 Die tripartite Kommission setzt sich zu gleichen Teilen aus Vertreterinnen und Vertretern der Arbeitgeber- und der Arbeitnehmerschaft sowie der kantonalen und der kommunalen Arbeitsmarktbehörden zusammen.
+
 3
 Die kantonale Arbeitslosenkasse ist mit beratender Stimme durch ein Mitglied vertreten.
 4
@@ -152,7 +161,7 @@ Entschädigungsanspruch an folgenden Feiertagen: Karfreitag, Fronleichnam, Mari�
 Himmelfahrt, Allerheiligen und Stefanstag.
 
 …9
-§ 810
+§ 8 10
 8
 
 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
@@ -171,6 +180,7 @@ II. Arbeitslosenhilfsfonds
 1
 
 Zweck
+
 Der Kanton führt einen Arbeitslosenhilfsfonds.
 
 2
@@ -184,14 +194,16 @@ c. die Integration ausgesteuerter Arbeitnehmerinnen und Arbeitnehmer zu fördern
 
 Auf Beiträge besteht kein Anspruch.
 
-§ 1011
+§ 10 11
 
 Ausrichtung von Beiträgen
+
 Über die Ausrichtung von Beiträgen aus dem Arbeitslosenhilfsfonds entscheidet der Regierungsrat.
 
 § 11
 
 Äufnung des Fonds
+
 Der Arbeitslosenhilfsfonds wird geäufnet durch
 a. Beiträge der Arbeitgeberschaft,
 b. Verzinsung des Fonds,
@@ -200,11 +212,13 @@ c. besondere Zuwendungen.
 § 12
 
 Beitragspflicht und Höhe der Beiträge
-Beitragspflichtig sind Arbeitgeberinnen und Arbeitgeber, die einen im Kanton Luzern
-steuerpflichtigen Geschäftsbetrieb führen, sowie die öffentlich-rechtlichen Körperschaften. Vorbehalten bleibt § 13.
+
 1
 
+Beitragspflichtig sind Arbeitgeberinnen und Arbeitgeber, die einen im Kanton Luzern
+steuerpflichtigen Geschäftsbetrieb führen, sowie die öffentlich-rechtlichen Körperschaften. Vorbehalten bleibt § 13.
 2
+
 Der Regierungsrat beschliesst je nach Arbeitsmarktlage über die Erhebung und die Höhe der Beiträge. Der Beitrag beträgt pro Arbeitnehmerin oder Arbeitnehmer und Monat
 mindestens 50 Rappen und höchstens 1 Franken. Die Erhebung der Arbeitgeberbeiträge
 wird sistiert, wenn der Fonds die Höhe von 5 Millionen Franken erreicht.
@@ -227,11 +241,13 @@ Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
 Nr. 890
 
-5
-
 § 13
 
+5
 Ausnahmen von der Beitragspflicht
+
+1
+
 Keine Arbeitgeberbeiträge sind zu leisten für
 a. die Angehörigen der bei der Eidgenossenschaft beglaubigten diplomatischen und
 konsularischen Vertretungen sowie die Angehörigen der in der Schweiz niedergelassenen internationalen Organisationen und der bei ihnen bestehenden Vertretungen,
@@ -244,16 +260,15 @@ Praktikanten sowie Gelegenheitsarbeiterinnen und Gelegenheitsarbeiter, die ein
 durchschnittliches Bruttoeinkommen von 1000 Franken pro Monat nicht erreichen,
 e. Arbeitnehmerinnen und Arbeitnehmer, die im Rahmen einer arbeitsmarktlichen
 Massnahme gemäss Bundesgesetz beschäftigt sind.
-1
 
 2
-
 Arbeitgeberinnen und Arbeitgeber, die weniger als fünf Arbeitnehmerinnen oder Arbeitnehmer beschäftigen, sind von der Beitragspflicht befreit.
 
 § 14
 1
 
 Erhebung und Überweisung der Arbeitgeberbeiträge
+
 Die Arbeitgeberbeiträge werden durch die zuständige Dienststelle erhoben. 14
 
 2
@@ -265,50 +280,61 @@ Die Verwaltungskosten für die Erhebung der Beiträge werden dem Fonds belastet.
 
 III. Verwaltungsrechtspflege
 § 15
+
 Örtliche Zuständigkeit der regionalen Arbeitsvermittlungszentren
+
 Die Zuständigkeit der regionalen Arbeitsvermittlungszentren richtet sich nach dem
 Wohnort der oder des Stellensuchenden. Vorbehalten bleibt Artikel 18 Absatz 4 AVIV.
+
 § 16
 
 Rechtsschutz
-Gegen alle in Anwendung dieses Gesetzes erlassenen Verfügungen kann innert 30 Tagen Einsprache erhoben werden.
 
 1
 
+Gegen alle in Anwendung dieses Gesetzes erlassenen Verfügungen kann innert 30 Tagen Einsprache erhoben werden.
 2
 
-Die Einspracheentscheide sind innert 30 Tagen beim Verwaltungsgericht mit Verwaltungsgerichtsbeschwerde anfechtbar.
-
+Die Einspracheentscheide sind innert 30 Tagen beim Kantonsgericht 15 mit Verwaltungsgerichtsbeschwerde anfechtbar.
 14
 
 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 143).
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+
+15
 
 6
 
 Nr. 890
 
 § 17
+
 Aufhebung eines Erlasses
-Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988 15 wird aufgehoben.
+
+Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988 16 wird aufgehoben.
+
 § 18
 
 Inkrafttreten
-Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes 16 am 1. April 2000 in
-Kraft.
+
 1
+
+Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes 17 am 1. April 2000 in
+Kraft.
 
 2
 
-Es unterliegt dem fakultativen Referendum. 17
+Es unterliegt dem fakultativen Referendum. 18
 
 Luzern, 18. Januar 2000
 Im Namen des Grossen Rates
 Der Präsident: Ruedy Scheidegger
 Der Staatsschreiber: Viktor Baumeler
 
-15
 16
 17
+18
 
 G 1988 69 (SRL Nr. 890)
 Vom Bund genehmigt am 9. März 2000.
