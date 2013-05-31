@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130501-de-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Mai 2013)
+vom 4. April 2007 (Stand am 1. Juni 2013)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -731,8 +731,8 @@ Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953), vom 27. März 2012
 der V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 2012
 (AS 2012 5419), vom 28. Nov. 2012 (AS 2012 6799), der V des EFD vom 9. Nov. 2012
 (AS 2012 6289), der V der OZD vom 19. Dez. 2012 (AS 2013 25), vom 25. Jan. 2013
-(AS 2013 393), vom 25. März 2013 (AS 2013 941) und vom 24. April 2013, in Kraft seit
-1. Mai 2013 (AS 2013 1251).
+(AS 2013 393), vom 25. März 2013 (AS 2013 941), vom 24. April 2013 (AS 2013 1251)
+und vom 24. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1539).
 SR 632.10 Anhang
 
 631.012
@@ -1212,7 +1212,7 @@ frei
 1.50
 frei
 1.50
-frei
+1.––
 
 631.012
 
@@ -1315,9 +1315,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-frei
 1.––
-frei
+2.––
+1.––
 20.—
 20.—
 20.—
@@ -1534,7 +1534,7 @@ Zwecken
 40.—
 10.—
 ––.35
-6.60
+7.20
 10.—
 10.—
 10.—
@@ -1921,6 +1921,7 @@ Einzelverkauf genügt nicht.
 1507/
 Pflanzliche Fette und Öle
 1515
+
 1508.
 
 Erdnussöl und seine Fraktionen, auch
@@ -2154,6 +2155,10 @@ Fraktionen des Palmöls
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
 und -fetten
@@ -2175,15 +2180,7 @@ Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 139.75
-
-140.90
-
-144.90
 
 zur Herstellung von
 Speiseölen und -fetten
@@ -2194,6 +2191,10 @@ zur Herstellung von
 Produkten der Tarifnummer 2104.1000
 
 10.––
+
+140.90
+
+144.90
 
 23
 
@@ -2348,52 +2349,52 @@ Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
 
 Verwendung
 
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Herstellung von
-Speiseölen und -fetten
-
-zur Herstellung von
-Speiseölen und -fetten
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Herstellung von
+Speiseölen und -fetten
+
 140.20
+
+zur Herstellung von
+Speiseölen und -fetten
+
+146.15
 
 139.75
 
 140.90
 
 144.90
-
-146.15
 
 25
 
@@ -2758,6 +2759,10 @@ Nichtgeniessbare Mischungen
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
 und -fetten
@@ -2770,18 +2775,14 @@ Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
 
+140.90
+
 zur Herstellung von
 Speiseölen und -fetten
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-140.90
+146.15
 
 144.90
-
-146.15
 
 zu technischen
 Zwecken
@@ -2827,8 +2828,8 @@ Rohzucker, fest, unbearbeitet, ohne
 13 00
 14 00
 1702.
-Glukose, fest, chemisch rein oder
-30 29 nicht
+Glukose, fest, chemisch rein oder nicht
+30 29
 30 38
 1702.
 Glukosesirup
@@ -2976,6 +2977,7 @@ Süsskartoffeln, geschnitten, in kochen99 99 dem Wasser gebleicht, in Zuckerlös
 Traubensaft, nicht eingedickt, nicht
 61 11 gegoren, ohne Zusatz von Alkohol, in
 Behältnissen mit einem Fassungsvermögen von mehr als 3 l
+
 2009.
 
 Andere Säfte als von tropischen
@@ -3024,7 +3026,6 @@ zur Herstellung von
 Chips
 
 10.––
-––.10
 
 zur Herstellung von
 alkoholfreiem
@@ -3041,10 +3042,11 @@ Weiterverarbeitung
 
 zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 
-1.—
+––.10
 
 —.10
 —.10
+1.—
 
 31
 
@@ -3757,17 +3759,11 @@ Gewebe aus synthetischen
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zum Zwirnen oder
 Weben
 zum Umspinnen oder
 Umzwirnen
 
-40.—
-
 zur Herstellung von
 Kautschukfäden und
 -kordeln, mit Spinnstoffen überzogen der
@@ -3782,9 +3778,6 @@ oder Bindfäden (Schnüren), Seilen und Tauen
 der Tarifnummer 5607
 zum Umspinnen oder
 Umzwirnen
-
-––.10
-
 zur Herstellung von
 Bürsten- und Pinselwaren, Besen und Staubwischern
 zur Herstellung von
@@ -3800,13 +3793,19 @@ Tarifnummer 6302
 gewerbsmässige
 Stickerei
 
-30.—
+Zollansatz
+Fr. je 100 kg
+brutto
 
+40.—
 10.—
 
 ––.10
 
+––.10
+
 10.—
+30.—
 
 ––.50
 ––.10
@@ -4126,10 +4125,6 @@ Gold- und Silberschmiedewaren
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur Konfektion von
 Bettdecken (andere als
 solche mit elektrischer
@@ -4140,7 +4135,13 @@ Tarifnummer 6302
 zur Verwendung in
 Spitälern und Kliniken
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 ––.10
+
+40.––
 
 zur Verwendung in
 Spitälern und Kliniken
@@ -4186,8 +4187,6 @@ von Edelmetallen
 zum Einschmelzen und
 zur Wiedergewinnung
 von Edelmetallen
-
-40.––
 
 27.—
 8.––
