@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/133171/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/133175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 10. 12 - 78
+1. 1. 15 - 87
 
 1
 
@@ -131,7 +131,7 @@ sitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewi
 sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach
 dem Gesetz über die politischen Rechte (GPR)7.
 
-1. 10. 12 - 78
+1. 1. 15 - 87
 
 3
 
@@ -221,7 +221,7 @@ Angebrochene Amtsdauern werden nicht mitgezählt.
 und den verbleibenden Restwert je ein Mitglied zu.
 4 Die Wahlen finden nach dem Majorzverfahren statt.
 
-1. 10. 12 - 78
+1. 1. 15 - 87
 
 5
 
@@ -341,7 +341,7 @@ Kirchgemeinden an die Zentralkasse,
 Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
 Schaffung und Aufhebung von Dienststellen, welche von der Körperschaft finanziert werden,
 
-1. 10. 12 - 78
+1. 1. 15 - 87
 
 7
 
@@ -430,7 +430,7 @@ zuhanden der Synode zu.
 Art. 38 1 Die Mitgliedschaft im Synodalrat ist unvereinbar mit Unvereinbarder Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vor- keit
 stand eines Zweckverbandes von Kirchgemeinden.
 
-1. 10. 12 - 78
+1. 1. 15 - 87
 
 9
 
@@ -521,7 +521,7 @@ stimmberechtigten Mitglieder der Körperschaft gewählt.
 Art. 45 1 Die Mitgliedschaft in der Rekurskommission ist unver- Unvereinbareinbar mit der Mitgliedschaft in der Synode, im Synodalrat und in einer keit
 Kirchenpflege oder im Vorstand eines Zweckverbandes von Kirchgemeinden.
 
-1. 10. 12 - 78
+1. 1. 15 - 87
 
 11
 
@@ -615,7 +615,7 @@ Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung si
 4 Wo die Kirchgemeindeordnung keine eigenen Bestimmungen
 enthält, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.
 
-1. 10. 12 - 78
+1. 1. 15 - 87
 
 13
 
@@ -701,7 +701,7 @@ Zentralkasse
 2 Mit der Zentralkasse finanziert sie ihre Aufgaben sowie Baukostenbeiträge und allfällige weitere Leistungen an die Kirchgemeinden.
 3 Die Zentralkasse wird durch Beiträge der Kirchgemeinden, Kostenbeiträge des Staates sowie Zuwendungen gespeist.
 
-1. 10. 12 - 78
+1. 1. 15 - 87
 
 15
 
@@ -797,9 +797,13 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 2012.
 11 Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober
 2012.
+12 Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni
+2013.
+13 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+14 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
 2
 
-1. 10. 12 - 78
+1. 1. 15 - 87
 
 17
 
@@ -820,15 +824,12 @@ Adliswil
 Aeugst a. A., Affoltern a. A., Hedingen,
 Obfelden, Ottenbach
 Andelfingen-Feuerthalen10 Adlikon, Andelfingen, Benken,
-Dachsen,
-Feuerthalen, Flurlingen, Humlikon,
-Kleinandelfingen, Laufen-Uhwiesen
-Marthalen, Oberstammheim, Ossingen,
-Trüllikon, Truttikon, Unterstammheim,
-Waltalingen
-Bauma
-Bäretswil, Bauma, Fischenthal,
-Sternenberg
+Dachsen, Feuerthalen, Flurlingen,
+Humlikon, Kleinandelfingen, LaufenUhwiesen, Marthalen, Oberstammheim,
+Ossingen, Trüllikon, Truttikon,
+Unterstammheim, Waltalingen
+Bauma14
+Bäretswil, Bauma, Fischenthal
 Birmensdorf
 Aesch, Birmensdorf, Uitikon
 Bonstetten
@@ -854,8 +855,7 @@ Embrach, Freienstein-Teufen, Lufingen,
 Oberembrach, Rorbas
 Geroldswil
 Geroldswil, Oetwil a. d. L., Weiningen
-Glattfelden-Eglisau
-Eglisau, Glattfelden, Hüntwangen,
+Glattfelden-Eglisau-Rafz12 Eglisau, Glattfelden, Hüntwangen,
 Rafz, Stadel, Wasterkingen, Weiach, Wil
 Hausen-Mettmenstetten
 Hausen a. A., Kappel a. A., Knonau,
@@ -866,11 +866,13 @@ Herrliberg
 Hinwil
 Hinwil
 Hirzel-Schönenberg-Hütten Hirzel, Hütten, Schönenberg
+Hombrechtikon
+Bubikon, Grüningen, Hombrechtikon
+
 18
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
-Hombrechtikon
 Horgen
 Illnau-Effretikon
 Kilchberg
@@ -888,7 +890,7 @@ Pfungen
 Regensdorf
 Rheinau
 Richterswil
-Rickenbach-Seuzach
+Rickenbach-Seuzach13
 
 Rümlang
 Rüti
@@ -904,11 +906,11 @@ Wallisellen
 Wetzikon
 Winterthur
 Zell
-1. 10. 12 - 78
+
+1. 1. 15 - 87
 
 182.10
 
-Bubikon, Grüningen, Hombrechtikon
 Horgen
 Brütten, lllnau-Effretikon, Lindau
 Kilchberg
@@ -928,10 +930,9 @@ Boppelsen, Buchs, Dällikon, Dänikon,
 Hüttikon, Otelfingen, Regensdorf
 Rheinau
 Richterswil
-Altikon, Bertschikon, Dägerlen,
-Dinhard, Ellikon a. d. Th., Elsau,
-Hettlingen, Rickenbach, Seuzach,
-Thalheim a. d. Th., Wiesendangen
+Altikon, Dägerlen, Dinhard, Ellikon
+a. d. Th., Elsau, Hettlingen, Rickenbach,
+Seuzach, Thalheim a. d. Th., Wiesendangen
 Rümlang
 Dürnten, Rüti
 Schlieren
@@ -947,6 +948,7 @@ Wangen-Brüttisellen
 Gossau, Seegräben, Wetzikon
 Winterthur
 Kyburg, Schlatt, Weisslingen, Zell
+
 19
 
 182.10
