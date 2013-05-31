@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Verordnung vom 4. Juli 2007 über den Schutz von Informationen des Bundes (Informationsschutzverordnung, ISchV)"
 short: "ISchV"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20100801-de-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20130601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.411
 
 (Informationsschutzverordnung, ISchV)
-vom 4. Juli 2007 (Stand am 1. August 2010)
+vom 4. Juli 2007 (Stand am 1. Juni 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absatz 1 und 43 Absatz 2 des Regierungs- und
@@ -57,6 +57,16 @@ d.
 
 eidgenössische und kantonale Gerichte, die klassifizierte Informationen bearbeiten, soweit dies im Bundesrecht vorgesehen ist.
 
+Art. 3
+
+Begriffe
+
+In dieser Verordnung bedeuten:
+a.
+
+Informationen:
+Aufzeichnungen auf Informationsträgern und mündliche Äusserungen;
+
 AS 2007 3401
 1
 SR 172.010
@@ -68,20 +78,8 @@ SR 172.010.1
 1
 
 510.411
-Art. 3
 
 Organisation und Verwaltung
-
-Begriffe
-
-In dieser Verordnung bedeuten:
-
-2
-
-a.
-
-Informationen:
-Aufzeichnungen auf Informationsträgern und mündliche Äusserungen;
 
 b.
 
@@ -139,10 +137,6 @@ Verschlüsselung:
 technische Umformung von Klartext, welche eine dem Stand der Technik
 entsprechende Qualität aufweist.
 
-Informationsschutzverordnung
-
-510.411
-
 2. Abschnitt: Klassifizierungen
 Art. 4
 
@@ -151,6 +145,9 @@ Klassifizierungsstufen
 1 Wer schutzwürdige Informationen verfasst oder herausgibt, weist sie entsprechend
 
 dem Grad ihrer Schutzwürdigkeit einer der folgenden Klassifizierungsstufen zu:
+
+2
+
 a.
 
 GEHEIM;
@@ -162,6 +159,10 @@ VERTRAULICH;
 c.
 
 INTERN.
+
+Informationsschutzverordnung
+
+510.411
 
 2 Werden Informationsträger physisch zu einem Sammelwerk zusammengefasst, ist
 
@@ -224,11 +225,6 @@ die zielkonforme Durchführung konkreter behördlicher Massnahmen beeinträchtig
 c.
 
 die Sicherheit der Bevölkerung beeinträchtigen kann;
-3
-
-510.411
-
-Organisation und Verwaltung
 
 d.
 
@@ -248,7 +244,12 @@ g.
 
 die Beziehungen zwischen Bund und Kantonen oder zwischen Kantonen beeinträchtigen kann;
 
+3
+
+510.411
 h.
+
+Organisation und Verwaltung
 
 wirtschafts-, geld- und währungspolitische Interessen der Schweiz beeinträchtigen kann.
 
@@ -286,20 +287,6 @@ Befristete Klassifizierung
 
 Die Klassifizierung ist zu befristen, wenn voraussehbar ist, wann die Schutzwürdigkeit dahinfallen wird.
 
-4
-5
-
-4
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-
-Informationsschutzverordnung
-
-510.411
-
 3. Abschnitt: Geheimnisträgerinnen und Geheimnisträger
 Art. 10
 
@@ -324,7 +311,23 @@ entsprechend aus- und weiterzubilden.
 
 oder als VERTRAULICH klassifizierten Informationen erhalten sollen, einer Personensicherheitsprüfung unterziehen müssen, richtet sich nach der Verordnung vom
 19. Dezember 20016 über die Personensicherheitsprüfungen.
+4
+5
+6
+
+4
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+SR 120.4
+
+Informationsschutzverordnung
+
 Art. 11
+
+510.411
 
 Aus- und Weiterbildung
 
@@ -359,19 +362,6 @@ zugänglich gemacht werden, die davon Kenntnis haben müssen.
 Stelle, unabhängig von einem allfälligen Klassifizierungsvermerk, ob der Zugang
 nach dem Bundesgesetz vom 17. Dezember 20047 über das Öffentlichkeitsprinzip
 der Verwaltung zu gewähren, zu beschränken, aufzuschieben oder zu verweigern ist.
-
-6
-7
-
-SR 120.4
-SR 152.3
-
-5
-
-510.411
-
-Organisation und Verwaltung
-
 4 Die Bearbeitung klassifizierter Informationen aus dem Ausland richtet sich nach
 
 dem entsprechenden Informationsschutzabkommen. Liegt kein solches vor, so
@@ -393,7 +383,16 @@ licherweise nicht klassifiziert sind, hat deren Schutz bis zur Änderung der Kla
 2 Sie oder er benachrichtigt unverzüglich die Verfasserin oder den Verfasser. Diese
 
 oder dieser trifft sofort die erforderlichen Massnahmen.
+7
+
+SR 152.3
+
+5
+
+510.411
 Art. 16
+
+Organisation und Verwaltung
 
 Meldung bei Verlust, Missbrauch oder Gefährdung
 
@@ -419,23 +418,9 @@ Bearbeitungsvorschriften
 
 Informationsträgern sind im Anhang geregelt.
 2 Die Generalsekretärenkonferenz erlässt Bearbeitungsvorschriften.8
-3
+3 Sie regelt die vereinfachte Handhabung im Bereich von Informationen der Nach-
 
-Sie regelt die vereinfachte Handhabung im Bereich von Informationen der Nachrichtendienste und der Polizei nach deren Bedürfnissen; dabei wahrt er einen hinreichenden Informationsschutz nach dieser Verordnung.9
-
-8
-9
-
-6
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-
-Informationsschutzverordnung
-
-510.411
+richtendienste und der Polizei nach deren Bedürfnissen; dabei wahrt er einen hinreichenden Informationsschutz nach dieser Verordnung.9
 
 5. Abschnitt: Sicherheitsorgane
 Art. 19
@@ -450,6 +435,12 @@ beauftragte oder einen Informationsschutzbeauftragten.
 Informationsschutzbeauftragten nehmen insbesondere folgende Aufgaben
 
 wahr:
+
+8
+9
+
+6
+
 a.
 
 Sie sorgen für die Umsetzung des Informationsschutzes in ihrem Zuständigkeitsbereich.
@@ -459,7 +450,16 @@ b.
 Sie kontrollieren periodisch das Vorhandensein und die Vollständigkeit der
 als GEHEIM klassifizierten Informationsträger.
 
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+
+Informationsschutzverordnung
+
 Art. 2010
+
+510.411
 
 Koordinationsausschuss für den Informationsschutz im Bund
 
@@ -488,28 +488,22 @@ d.
 
 Er stellt die Information der Generalsekretärenkonferenz sicher.
 
-e.
-
-Er erstattet dem Sicherheitsausschuss des Bundesrats jährlich Bericht.
-
+e.11 Er erstattet der Generalsekretärenkonferenz alle zwei Jahre über strategische
+Belange des Informationsschutzes Bericht.
 f.
 
 Er kann weitere Dienststellen beibeziehen.
 
 3 Er gibt sich und der Koordinationsstelle im Einvernehmen mit den Departementen
-und der Bundeskanzlei ein Geschäftsreglement.
 
-Art. 20a11
+und der Bundeskanzlei ein Geschäftsreglement.
+Art. 20a12
 
 Koordinationsstelle für den Informationsschutz im Bund
 
 1 Der Koordinationsausschuss wird unterstützt von der Koordinationsstelle. Diese
 
 hat die folgenden Aufgaben:
-
-10
-11
-
 a.
 
 Sie führt das Sekretariat des Koordinationsausschusses.
@@ -518,17 +512,6 @@ b.
 
 Sie ist zentrale Ansprechstelle für Kontakte mit inländischen, ausländischen
 und internationalen Stellen im Bereich des Informationsschutzes.
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3207).
-
-7
-
-510.411
-
-Organisation und Verwaltung
 
 c.
 
@@ -549,6 +532,23 @@ weitere Kontrollen durchführen.
 sischen Departement für Verteidigung, Bevölkerungsschutz und Sport administrativ
 zugeordnet.
 
+10
+11
+12
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juni 2013
+(AS 2013 1341).
+Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3207).
+
+7
+
+510.411
+
+Organisation und Verwaltung
+
 6. Abschnitt: Schlussbestimmungen
 Art. 21
 
@@ -563,13 +563,13 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 10. Dezember 199012 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich;
+die Verordnung vom 10. Dezember 199013 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich;
 
 b.
 
-die Verordnung vom 1. Mai 199013 über den Schutz militärischer Informationen (Informationsschutzverordnung).
+die Verordnung vom 1. Mai 199014 über den Schutz militärischer Informationen (Informationsschutzverordnung).
 
-2 …14
+2 …15
 
 Art. 23
 
@@ -591,11 +591,12 @@ Inkrafttreten
 31. Dezember 2011.
 2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2014 verlän-
 
-gert.15
-12
+gert.16
+
 13
 14
 15
+16
 
 8
 
@@ -605,138 +606,92 @@ Die Änderungen können unter AS 2007 3401 konsultiert werden.
 Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3207).
 
-Formulare der Koordinationsstelle
+510.411
 
-Registrierung
+Informationsschutzverordnung
 
-9
+Anhang
+(Art. 18 Abs. 1)17
 
-16
-17
-
-zwingend
-
-Nummerierung
-
-Vgl. auch die detaillierten Bearbeitungsvorschriften der Koordinationsstelle (Art. 18 Abs. 2).
-SR 510.413
-
-Verteiler
-
-fakultativ
-
-Vermerk VERTRAULICH auf
-jeder Seite
-
-Vermerk GEHEIM auf jeder Seite
-
-Klassifizierungsvermerk
+Bearbeitungsvorschriften
+GEHEIM
 
 VERTRAULICH
 
-elektronisch: nur mit von der
-Koordinationsstelle bewilligten
-Mitteln (Ausnahme: Armee)
+INTERN
 
-GEHEIM
+Zuständig
 
 Mittel
 elektronisch: nur mit von der
 (vorbehalten bleiben die im Rahmen Koordinationsstelle bewilligten
 des Vollzuges der V vom 29. Aug.
 Mitteln
-199017 über das Geheimschutzverfahren bei Aufträgen mit militärisch
+199018 über das Geheimschutzverfahren bei Aufträgen mit militärisch
 klassifiziertem Inhalt vereinbarten
 Regelungen)
 
-Erstellung
+elektronisch: nur mit von der
+Koordinationsstelle bewilligten
+Mitteln (Ausnahme: Armee)
 
-Bearbeitungsvorschriften
+beliebig
 
-Informationsschutzverordnung
+Verfasser
+
+Klassifizierungsvermerk
+
+Vermerk GEHEIM auf jeder Seite
+
+Vermerk VERTRAULICH auf
+jeder Seite
+
+Vermerk INTERN auf jeder
+Seite
+
+Nummerierung
+
+zwingend
 
 fakultativ
 
 keine
 
-Vermerk INTERN auf jeder
-Seite
+Registrierung
 
-beliebig
+Formulare der Koordinationsstelle
 
-INTERN
+Verteiler
 
-Verfasser
+fakultativ
 
-Zuständig
+Erstellung
 
-Anhang
-(Art. 18 Abs. 1)16
+17
+18
+
+9
+
+Vgl. auch die detaillierten Bearbeitungsvorschriften der Koordinationsstelle (Art. 18 Abs. 2).
+SR 510.413
 
 510.411
 
-10
+Organisation und Verwaltung
 
-Nur gegenüber Berechtigten, in abhörsicheren Bereichen
+GEHEIM
 
-Mündliche Äusserungen
-
-Zulässig, Schutz notwendig,
-z. B. Bundesnetz
-
-Verschlüsselung oder geschützter
-Übertragungsweg
-
-Verschlüsselung oder geschützter
-Übertragungsweg
-
-Datenübertragung
-
-Zulässig, Schutz notwendig,
-z. B. Bundesnetz
-
-Verschlüsselt
-
-Verschlüsselt und nachvollziehbar
-
-E-Mail (bzw. Anhang derselben)
-
-zulässig
-
-Verschlüsselung oder geschützter
-Übertragungsweg oder Sicherheitskonzept
-
-Verschlüsselung oder geschützter
-Übertragungsweg oder Sicherheitskonzept
-
-Fax
-
-Codiert bzw. Bundesnetz
-
-darf nur Berechtigten
-zugänglich sein
-
-darf nur Berechtigten
-zugänglich sein
+VERTRAULICH
 
 INTERN
 
-Codiert oder verschlüsselt
+Zuständig
 
-Verschlüsselung oder geschützter
-Übertragungsweg oder Sicherheitskonzept
+Verfasser bzw.
+Geheimnisträger
 
-Telefon, Mobiltelefon
-
-Übermittlung bzw. Versand und Empfang
-
-Sicherheitsbehältnis
-
-Tresor
-
-physisch
-
-VERTRAULICH
+Speicherung bzw. Aufbewahrung
+elektronisch
 
 Nur auf von der KoordinationsVerschlüsselt auf Arbeitsplatzstelle bewilligten Mitteln; versystemen oder auf entfernbaren
 schlüsselt auf ArbeitsplatzsDatenträgern
@@ -745,162 +700,201 @@ entfernbaren Datenträgern
 Schlüssel sind getrennt von der verschlüsselten Information und unter
 Verschluss aufzubewahren
 
-GEHEIM
+darf nur Berechtigten
+zugänglich sein
 
-elektronisch
+physisch
 
-Speicherung bzw. Aufbewahrung
+Tresor
 
-Organisation und Verwaltung
+Sicherheitsbehältnis
+
+darf nur Berechtigten
+zugänglich sein
+
+Übermittlung bzw. Versand und Empfang
+Telefon, Mobiltelefon
+
+Verschlüsselung oder geschützter
+Übertragungsweg oder Sicherheitskonzept
+
+Codiert oder verschlüsselt
+
+Codiert bzw. Bundesnetz
+
+Fax
+
+Verschlüsselung oder geschützter
+Übertragungsweg oder Sicherheitskonzept
+
+Verschlüsselung oder geschützter
+Übertragungsweg oder Sicherheitskonzept
+
+zulässig
+
+E-Mail (bzw. Anhang derselben)
+
+Verschlüsselt und nachvollziehbar
+
+Verschlüsselt
+
+Zulässig, Schutz notwendig,
+z. B. Bundesnetz
+
+Datenübertragung
+
+Verschlüsselung oder geschützter
+Übertragungsweg
+
+Verschlüsselung oder geschützter
+Übertragungsweg
+
+Zulässig, Schutz notwendig,
+z. B. Bundesnetz
+
+Mündliche Äusserungen
+
+Nur gegenüber Berechtigten, in abhörsicheren Bereichen
+
+10
 
 Verfasser bzw.
 Geheimnisträger
-
-Verfasser bzw.
-Geheimnisträger
-
-Zuständig
 
 510.411
 
+Informationsschutzverordnung
+
 GEHEIM
 
-Eingeschränkt und nur mit Bewilligung des Verfassers zulässig
+VERTRAULICH
 
-Eingeschränkt zulässig
+INTERN
 
-Kopieren
+Zuständig
 
-Mitnahme ab dauerndem Standort
+zulässig, bei nummerierten
+Exemplaren nur gegen Quittung
 
-11
+zulässig
 
-Regelmässige Überprüfung der
-Klassifizierung und des Verteilers
+Verfasser bzw.
+Geheimnisträger
 
-mindestens alle fünf Jahre und
-immer im Rahmen der
-Anbietepflicht an das Bundesarchiv (Art. 14)
+Übermittlung bzw. Versand und Empfang
+Persönliche Übergabe
 
-Eingeschränkt zulässig
+nur gegen Quittung zulässig
 
-Drucken
-
-Informationsverwaltung
-
-Nur mit von der Koordinationsstelle bewilligten Mitteln und unter
-Verwendung von Sicherheitssoftware gemäss Bundesstandard
-
-Bearbeitung mit Informatikmitteln
-(vorbehalten bleiben die im Rahmen
-von Geheimschutzverfahren
-vereinbarten Regelungen)
-
-nur für nummerierte Exemplare:
-mindestens alle fünf Jahre und
-immer im Rahmen der Anbietepflicht an das Bundesarchiv
-(Art. 14)
-
-Eingeschränkt zulässig
-
-Eingeschränkt zulässig
-
-Eingeschränkt zulässig
-
-Nur mit von der Koordinationsstelle bewilligten Mitteln (Ausnahme: Armee) und unter Verwendung von Sicherheitssoftware
-gemäss Bundesstandard
+Post, Kurier
 
 eingeschränkt und nur mit Spezial- eingeschränkt zulässig,
 kurier des Bundes zulässig
 bei nummerierten Exemplaren
 eingeschrieben
 
-Post, Kurier
+eingeschränkt zulässig
 
-Benützung
+Bearbeitung mit Informatikmitteln
+(vorbehalten bleiben die im Rahmen
+von Geheimschutzverfahren
+vereinbarten Regelungen)
 
-nur gegen Quittung zulässig
+Nur mit von der Koordinationsstelle bewilligten Mitteln und unter
+Verwendung von Sicherheitssoftware gemäss Bundesstandard
 
-zulässig, bei nummerierten
-Exemplaren nur gegen Quittung
+Nur mit von der Koordinationsstelle bewilligten Mitteln (Ausnahme: Armee) und unter Verwendung von Sicherheitssoftware
+gemäss Bundesstandard
 
-VERTRAULICH
+Zulässig
 
-Persönliche Übergabe
+Drucken
 
-Übermittlung bzw. Versand und Empfang
+Eingeschränkt zulässig
 
-Informationsschutzverordnung
+Eingeschränkt zulässig
+
+Zulässig
+
+Kopieren
+
+Eingeschränkt und nur mit Bewilligung des Verfassers zulässig
+
+Eingeschränkt zulässig
+
+Zulässig
+
+Mitnahme ab dauerndem Standort
+
+Eingeschränkt zulässig
+
+Eingeschränkt zulässig
+
+Zulässig
+
+mindestens alle fünf Jahre und
+immer im Rahmen der
+Anbietepflicht an das Bundesarchiv (Art. 14)
+
+nur für nummerierte Exemplare:
+mindestens alle fünf Jahre und
+immer im Rahmen der Anbietepflicht an das Bundesarchiv
+(Art. 14)
 
 keine
 
-Zulässig
+Benützung
+Verfasser bzw.
+Geheimnisträger
 
-Zulässig
+Informationsverwaltung
+Regelmässige Überprüfung der
+Klassifizierung und des Verteilers
 
-Zulässig
-
-Zulässig
-
-eingeschränkt zulässig
-
-zulässig
-
-INTERN
+11
 
 Verfasser
 
-Verfasser bzw.
-Geheimnisträger
+510.411
 
-Verfasser bzw.
-Geheimnisträger
+Organisation und Verwaltung
+
+GEHEIM
+
+VERTRAULICH
+
+INTERN
 
 Zuständig
 
-510.411
+Rückzug und Rückgabepflicht
 
-12
+zwingend
 
-Vernichtung nur durch Verfasser
-und eingeschränkt zulässig
+zwingend wenn nummeriert
+
+keine
+
+Verfasser bzw.
+Geheimnisträger
+
+Archivierung
+
+Anbietepflicht gemäss Archivierungsgesetzgebung (Art. 17).
 
 Vernichtung bzw. Löschung (soweit
 nach Archivierungsgesetzgebung
 keine Ablieferungspflicht besteht)
 
+Vernichtung nur durch Verfasser
+und eingeschränkt zulässig
+
+12
+
 Eingeschränkt zulässig, bei
 nummerierten Exemplaren nur
 durch den Verfasser
 
-Anbietepflicht gemäss Archivierungsgesetzgebung (Art. 17).
-
-Archivierung
-
-zwingend wenn nummeriert
-
-VERTRAULICH
-
-zwingend
-
-GEHEIM
-
-Rückzug und Rückgabepflicht
-
-Organisation und Verwaltung
-
+Verfasser bzw.
+Geheimnisträger
 Eingeschränkt zulässig
-
-keine
-
-INTERN
-
-Verfasser bzw.
-Geheimnisträger
-
-Verfasser bzw.
-Geheimnisträger
-
-Zuständig
-
-510.411
