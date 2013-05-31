@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "123"
 title: "Verordnung über Entschädigungen an die Mitglieder vom Kantonsgericht bestellter Prüfungskommissionen und Aufsichtsbehörden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/56908/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/56910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10773"
 format: "pdf"
 ---
@@ -12,9 +12,8 @@ format: "pdf"
 Nr. 123
 Verordnung
 über Entschädigungen an die Mitglieder
-vom Obergericht bestellter Prüfungskommissionen
-und Aufsichtsbehörden
-vom 5. Februar 2003* (Stand 1. Januar 2012)
+vom Kantonsgericht bestellter Prüfungskommissionen und Aufsichtsbehörden
+vom 5. Februar 2003* (Stand 1. Juni 2013)
 
 Das Obergericht des Kantons Luzern,
 gestützt auf § 20 des Gesetzes über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 1, auf § 63 des Gesetzes über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973 2, auf die §§ 13 und 19 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom
@@ -28,11 +27,11 @@ Entschädigungen für Mitglieder der Prüfungskommissionen
 
 1
 
-Die Mitglieder, Ersatzmitglieder und Aktuare der vom Obergericht bestellten Prüfungskommissionen (Anwalts-, Notariats-, Grundbuchverwalter-, Betreibungs- und
+Die Mitglieder, Ersatzmitglieder und Aktuare der vom Kantonsgericht bestellten Prüfungskommissionen (Anwalts-, Notariats-, Grundbuchverwalter-, Betreibungs- und
 Konkursbeamten- sowie Sachwalter-Prüfungskommission) haben Anspruch auf Entschädigungen gemäss Anhang 3 der Besoldungsverordnung für das Staatspersonal vom
 24. September 2002 7. 8
-
-* G 2003 61
+* G 2003 61. Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127),
+wurde im Titel sowie in den §§ 1–3 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 1
 SRL Nr. 280
 2
@@ -62,17 +61,15 @@ Entscheidungskompetenzen.
 §2
 
 Entschädigungen für Mitglieder der Aufsichtsbehörden
-Die Mitglieder, Ersatzmitglieder und Aktuare der vom Obergericht bestellten Aufsichtsbehörden (Aufsichtsbehörde über die Anwältinnen und Anwälte und Aufsichtsbehörde
-über die Urkundspersonen) haben Anspruch auf Entschädigungen gemäss Anhang 3 der
-Besoldungsverordnung für das Staatspersonal.
+Die Mitglieder, Ersatzmitglieder und Aktuare der vom Kantonsgericht bestellten Aufsichtsbehörden (Aufsichtsbehörde über die Anwältinnen und Anwälte und Aufsichtsbehörde über die Urkundspersonen) haben Anspruch auf Entschädigungen gemäss Anhang 3 der Besoldungsverordnung für das Staatspersonal.
 
 §3
 
 Regelung für im Staatsdienst Tätige
 
-Die im Staatsdienst tätigen Mitglieder, Ersatzmitglieder und Aktuare der vom Obergericht bestellten Prüfungskommissionen und Aufsichtsbehörden haben Anspruch auf die
-Entschädigungen gemäss den §§ 1 und 2, soweit die entsprechende Tätigkeit nicht im
-Rahmen des ordentlichen Arbeitspensums erbracht werden kann.
+Die im Staatsdienst tätigen Mitglieder, Ersatzmitglieder und Aktuare der vom Kantonsgericht bestellten Prüfungskommissionen und Aufsichtsbehörden haben Anspruch auf
+die Entschädigungen gemäss den §§ 1 und 2, soweit die entsprechende Tätigkeit nicht
+im Rahmen des ordentlichen Arbeitspensums erbracht werden kann.
 
 §4
 
@@ -93,6 +90,7 @@ Inkrafttreten
 1
 
 Die Verordnung tritt rückwirkend auf den 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
+
 2
 
 Der Beschluss über Entschädigungen an die Mitglieder vom Obergericht bestellter Prüfungskommissionen vom 2. März 1992 9 wird aufgehoben.
