@@ -3,157 +3,111 @@ jurisdiction: "LU"
 number: "290a"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/55148/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/290a/versions/2452/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10382"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 290a
-Vollzugsverordnung
-zum Einführungsgesetz zum Bundesgesetz
-über Schuldbetreibung und Konkurs
-vom 17. Dezember 2010* (Stand 1. Januar 2013)
+290a
+
+Vollzugsverordnung<br>zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
+
+vom 17.12.2010 (Stand 01.06.2013)
 
 Das Obergericht des Kantons Luzern,
-gestützt auf die §§ 10 und 16 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996 1,
+
+gestützt auf die §§ 10 und 16 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^1],
+
 beschliesst:
 
-I. Konkursämter
-1. Organisationsform
-§ 12
+# 1 Konkursämter
 
-Organisationsform der Konkursämter
+## 1.1 Organisationsform
 
-1
+###### § 1 \* Organisationsform der Konkursämter
 
-Auf Rechnung des Staates werden geführt:
-a. das Konkursamt Luzern,
-b. das Konkursamt Hochdorf,
-c. das Konkursamt Kriens.
-2
+<sup>1</sup> Auf Rechnung des Staates werden geführt:
 
-Das Konkursamt Luzern West wird im Sportelsystem geführt.
+- a. das Konkursamt Luzern,
+- b. das Konkursamt Hochdorf,
+- c. das Konkursamt Kriens.
 
-* G 2010 461
-1
-SRL Nr. 290. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-2
-Fassung gemäss Änderung vom 28. August 2012, in Kraft seit dem 1. Januar 2013 (G 2012 229).
+<sup>2</sup> Das Konkursamt Luzern West wird im Sportelsystem geführt.
 
-2
+## 1.2 Konkursämter im Sportelsystem
 
-Nr. 290a
+###### § 2 Gebührenbezug
 
-2. Konkursämter im Sportelsystem
-§2
+<sup>1</sup> Die Konkursbeamtinnen und -beamten führen das Konkursamt auf eigene Rechnung. Sie beziehen die Gebühren gemäss Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^2].
 
-Gebührenbezug
-Die Konkursbeamtinnen und -beamten führen das Konkursamt auf eigene Rechnung.
-Sie beziehen die Gebühren gemäss Gebührenverordnung zum Bundesgesetz über
-Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996 3.
+###### § 3 Zulagen
 
-§3
+<sup>1</sup> Die Konkursbeamtinnen und -beamten erhalten vom Kanton für jeden Konkurs und für jede Grundpfandverwertung eine Zulage von 65 Prozent zu den ordentlichen Gebühren.
 
-Zulagen
-Die Konkursbeamtinnen und -beamten erhalten vom Kanton für jeden Konkurs und für
-jede Grundpfandverwertung eine Zulage von 65 Prozent zu den ordentlichen Gebühren.
-1
+<sup>2</sup> Die ausserordentlichen Gebühren nach Artikel 1 Absatz 2 GebV SchKG sowie die Gebühren für anspruchsvolle Verfahren nach Artikel 47 GebV SchKG sowie die Auslagen sind nicht zulagenberechtigt.
 
-2
+<sup>3</sup> Es werden keine Sozialzulagen gemäss § 37 Personalgesetz[^3] ausgerichtet.
 
-Die ausserordentlichen Gebühren nach Artikel 1 Absatz 2 GebV SchKG sowie die
-Gebühren für anspruchsvolle Verfahren nach Artikel 47 GebV SchKG sowie die Auslagen sind nicht zulagenberechtigt.
-3
+<sup>4</sup> Beim Nachweis einer nicht angemessenen Jahresentschädigung kann das Kantonsgericht[^4] im Einzelfall eine Erhöhung der Zulage gemäss Absatz 1 bewilligen.
 
-Es werden keine Sozialzulagen gemäss § 37 Personalgesetz 4 ausgerichtet.
+###### § 4 Abrechnung
 
-4
+<sup>1</sup> Die Abrechnung der zulagenberechtigten Gebühren ist von der unteren kantonalen Aufsichtsbehörde über Schuldbetreibung und Konkurs zu kontrollieren. Die Auszahlung erfolgt über ein staatlich geführtes Konkursamt.
 
-Beim Nachweis einer nicht angemessenen Jahresentschädigung kann das Obergericht
-im Einzelfall eine Erhöhung der Zulage gemäss Absatz 1 bewilligen.
+# 2 Versicherungen
 
-§4
-Abrechnung
-Die Abrechnung der zulagenberechtigten Gebühren ist von der unteren kantonalen Aufsichtsbehörde über Schuldbetreibung und Konkurs zu kontrollieren. Die Auszahlung
-erfolgt über ein staatlich geführtes Konkursamt.
+###### § 5 Haftpflichtversicherung
 
-II. Versicherungen
-§5
+<sup>1</sup> Der gemäss § 10 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs abzuschliessende Versicherungsvertrag hat folgenden Anforderungen zu genügen:
 
-Haftpflichtversicherung
-Der gemäss § 10 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs abzuschliessende Versicherungsvertrag hat folgenden Anforderungen zu genügen:
-a. Zu deckendes Risiko ist die Haftung, für welche die Betreibungs- und Konkursbeamtinnen und -beamten und deren Stellvertreterinnen und Stellvertreter sowie die
-ausseramtlichen Konkursverwalterinnen und -verwalter, die Sachwalterinnen und
-Sachwalter und die Liquidatorinnen und Liquidatoren aus der Ausübung ihrer Tätigkeit subsidiär (vgl. § 10 Abs. 2 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs) aufzukommen haben. Der Versicherungsschutz hat sich
-insbesondere auch auf Schadenfälle zu beziehen, die während der Versicherungs1
+- a. Zu deckendes Risiko ist die Haftung, für welche die Betreibungs- und Konkursbeamtinnen und -beamten und deren Stellvertreterinnen und Stellvertreter sowie die ausseramtlichen Konkursverwalterinnen und -verwalter, die Sachwalterinnen und Sachwalter und die Liquidatorinnen und Liquidatoren aus der Ausübung ihrer Tätigkeit subsidiär (vgl. § 10 Abs. 2 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs) aufzukommen haben. Der Versicherungsschutz hat sich insbesondere auch auf Schadenfälle zu beziehen, die während der Versicherungsdauer verursacht, aber erst nach deren Ablauf bekannt und angemeldet werden (Nachhaftung).
+- b. Die Versicherungssumme muss mindestens eine Million Franken betragen.
+- c. Der Selbstbehalt darf 10 000 Franken nicht übersteigen.
+- d. Die «Besonderen Bedingungen» müssen folgenden Text enthalten: «Der Versicherungsnehmer ermächtigt den Versicherer, das Aussetzen oder Aufhören der Versicherung dem Kantonsgericht des Kantons Luzern mitzuteilen.»
 
-3
-4
+<sup>2</sup> Die Erfüllung dieser Voraussetzungen gilt mit der Bescheinigung des Versicherers (Versicherungsnachweis) als erbracht.
 
-SR 281.35. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 51
+<sup>3</sup> Hat die Gemeinde für alle Mitarbeitenden der Gemeinde eine Haftpflichtversicherung abgeschlossen und gilt diese auch für den Betreibungsbeamten oder die Betreibungsbeamtin und dessen oder deren Stellvertreter oder Stellvertreterin, so muss keine separate Haftpflichtversicherung abgeschlossen werden. In diesem Fall genügt eine Bestätigung des Versicherers, dass für den Betreibungsbeamten oder die Betreibungsbeamtin und dessen oder deren Stellvertreter oder Stellvertreterin eine Haftpflichtversicherung besteht, die den Anforderungen gemäss Absatz 1a–d entspricht.
 
-Nr. 290a
+# 3 Revision und interne Kontrolle der Konkurs- und Betreibungsämter
 
-3
+###### § 6 Revision und interne Kontrolle der Rechnungsführung der Konkurs- und Betreibungsämter
 
-dauer verursacht, aber erst nach deren Ablauf bekannt und angemeldet werden
-(Nachhaftung).
-b. Die Versicherungssumme muss mindestens eine Million Franken betragen.
-c. Der Selbstbehalt darf 10 000 Franken nicht übersteigen.
-d. Die «Besonderen Bedingungen» müssen folgenden Text enthalten: «Der Versicherungsnehmer ermächtigt den Versicherer, das Aussetzen oder Aufhören der Versicherung dem Obergericht des Kantons Luzern mitzuteilen.»
-2
+<sup>1</sup> Die kantonalen Aufsichtsbehörden unterstützen die Finanzkontrolle bei der Planung ihrer Revisionstätigkeit im Rahmen der Finanzaufsicht.
 
-Die Erfüllung dieser Voraussetzungen gilt mit der Bescheinigung des Versicherers
-(Versicherungsnachweis) als erbracht.
-3
-Hat die Gemeinde für alle Mitarbeitenden der Gemeinde eine Haftpflichtversicherung
-abgeschlossen und gilt diese auch für den Betreibungsbeamten oder die Betreibungsbeamtin und dessen oder deren Stellvertreter oder Stellvertreterin, so muss keine separate Haftpflichtversicherung abgeschlossen werden. In diesem Fall genügt eine Bestätigung des Versicherers, dass für den Betreibungsbeamten oder die Betreibungsbeamtin
-und dessen oder deren Stellvertreter oder Stellvertreterin eine Haftpflichtversicherung
-besteht, die den Anforderungen gemäss Absatz 1a–d entspricht.
+<sup>2</sup> Das Kantonsgericht kann in Absprache mit der Finanzkontrolle Weisungen für die Rechnungsführung und die interne Kontrolle der Konkurs- und Betreibungsämter erlassen.
 
-III. Revision und interne Kontrolle der Konkurs- und
-Betreibungsämter
-§6
+<sup>3</sup> Das Kantonsgericht kann die Überprüfung der Rechnungsführung auch für die ausserordentlichen und ausseramtlichen Konkursverwaltungen auf deren Kosten anordnen. Es kann damit auch eine aussenstehende Revisionsfirma beauftragen.
 
-Revision und interne Kontrolle der Rechnungsführung der Konkursund Betreibungsämter
+# 4 Schlussbestimmungen
 
-1
+###### § 7 Aufhebung eines Erlasses
 
-Die kantonalen Aufsichtsbehörden unterstützen die Finanzkontrolle bei der Planung
-ihrer Revisionstätigkeit im Rahmen der Finanzaufsicht.
-2
+<sup>1</sup> Die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 11. November 1996[^5] wird aufgehoben.
 
-Das Obergericht kann in Absprache mit der Finanzkontrolle Weisungen für die Rechnungsführung und die interne Kontrolle der Konkurs- und Betreibungsämter erlassen.
+###### § 8 Inkrafttreten
 
-3
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-Das Obergericht kann die Überprüfung der Rechnungsführung auch für die ausserordentlichen und ausseramtlichen Konkursverwaltungen auf deren Kosten anordnen. Es
-kann damit auch eine aussenstehende Revisionsfirma beauftragen.
+G 2010 461
 
-4
+# Änderungstabelle - nach Paragraf
 
-Nr. 290a
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | G 2010 461 |
+| § 1 | 28.08.2012 | 01.01.2013 | geändert | G 2012 229 |
 
-IV. Schlussbestimmungen
-§7
+# Änderungstabelle - nach Beschlussdatum
 
-Aufhebung eines Erlasses
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 461 |
+| 28.08.2012 | 01.01.2013 | § 1 | geändert | G 2012 229 |
 
-Die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 11. November 1996 5 wird aufgehoben.
-
-§8
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 17. Dezember 2010
-Im Namen des Obergerichts
-Der Präsident: Kurt Boesch
-Die Generalsekretärin: Ruth Aregger
-
-5
-
-G 1996 343 (SRL Nr. 290a)
+[^1]: SRL Nr. 290. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: SR 281.35. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^3]: SRL Nr. 51
+[^4]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 3, 5 und 6 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+[^5]: G 1996 343 (SRL Nr. 290a)
