@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/730.1-075.html"
+version: "2013-06-01"
+source: "https://zh.odat.ch/cc/730.1-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -116,9 +116,15 @@ Der Regierungsrat kann Massnahmen gemäss Art. 14 Abs. 4 StromVG[^5] zur Angleic
 
 ## 1. Energiesparmassnahmen
 
-###### § 9[^10] Installationspflicht
+###### § 9[^10] Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
-Neue, zentral beheizte Gebäude mit mindestens fünf Wärmebezügern sind mit Geräten zur Erfassung und Regulierung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+<sup>1</sup> Neue Gebäude und Gebäudegruppen mit zentraler Wärmeversorgung für mindestens fünf Nutzeinheiten sind mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+
+<sup>2</sup> Bestehende Gebäude mit zentraler Wärmeversorgung für mindestens fünf Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- oder des Warmwassersystems mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+
+<sup>3</sup> Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit Geräten zur Erfassung des Heizwärmeverbrauchs pro Gebäude auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle zu über 75% wärmetechnisch saniert wird.
+
+<sup>4</sup> Gebäude und Gebäudegruppen können von der Ausrüstungs- und Abrechnungspflicht befreit werden, wenn besondere Verhältnisse es rechtfertigen.
 
 ###### § 10[^11]
 
@@ -126,27 +132,42 @@ Neue, zentral beheizte Gebäude mit mindestens fünf Wärmebezügern sind mit Ge
 
 Neubauten müssen so ausgerüstet werden, dass höchstens 80% des zulässigen Energiebedarfs für Heizung und Warmwasser mit nichterneuerbaren Energien gedeckt werden.
 
-###### § 10b[^13] Ergänzung von Elektroheizungen
+###### § 10b[^10] Ortsfeste elektrische Widerstandsheizungen
 
-Der Regierungsrat kann für ortsfeste Elektroheizungen mit Wasserverteilsystemen vorschreiben, dass sie innert angemessener Frist mit einer Wärmepumpe ergänzt werden.
+<sup>1</sup> Ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung dürfen nicht
 
-###### § 11 Klimaanlagen
+- a. neu installiert werden,
+- b. als Ersatz von ortsfesten elektrischen Widerstandsheizungen installiert werden,
+- c. als Zusatzheizung eingesetzt werden.
 
-<sup>1</sup> Der Einbau von Klimaanlagen bedarf einer Bewilligung der Gemeinde.
+<sup>2</sup> Notheizungen sind in begrenztem Umfang zulässig.
 
-<sup>2</sup> Die Bewilligung ist zu erteilen, wenn ein Gebäude nach Verwendungszweck oder Standort auf eine solche Anlage angewiesen ist.
+###### § 11[^13]
 
-<sup>3</sup> Anlagen mit geringer Leistung können von der Bewilligungspflicht befreit werden.
+###### § 12[^10] Heizungen im Freien und Freiluftschwimmbäder
 
-###### § 12 Beheizte Schwimmbäder und Heizungen im Freien
+<sup>1</sup> Heizungen im Freien dürfen nur mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
 
-<sup>1</sup> Die Installation und der Ersatz von Heizungen von Freiluft- und von Hallenbädern bedarf einer Bewilligung der Gemeinde.
+<sup>2</sup> Die Verordnung kann Abweichungen zulassen, wenn gewichtige Interessen vorliegen und die zumutbaren Massnahmen für eine effiziente Energienutzung getroffen werden.
 
-<sup>2</sup> Freiluftbäder und Heizungen im Freien sind mit erneuerbaren Energien oder nicht anders nutzbarer Abwärme zu betreiben. Abweichungen sind möglich für Aussensitzplätze sowie bei Heizungen im Freien, wenn Gefahren nicht anders abwendbar sind. Bei Freiluftbädern dürfen vom 1. Mai bis zum 30. September elektrische Wärmepumpen eingesetzt werden.[^7]
+<sup>3</sup> Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind nur zulässig, wenn die Beheizung ausschliesslich mit erneuerbarer Energie oder mit nicht anderweitig nutzbarer Abwärme erfolgt.
 
-###### § 12a[^13] Kompostierbare Abfälle
+<sup>4</sup> Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
+
+###### § 12a[^14] Kompostierbare Abfälle
 
 Kompostierbare Abfälle, die nicht dezentral kompostiert werden können, sind unter Ausschöpfung des Energiepotenzials in zentralen Anlagen zu marktfähigen Produkten zu verwerten, soweit dies technisch möglich und wirtschaftlich ist.
+
+###### § 12b[^15] Wärmenutzung bei Elektrizitätserzeugungsanlagen
+
+<sup>1</sup> Anlagen zur Notstromerzeugung dürfen ohne Nutzung der Abwärme betrieben werden. Probeläufe sind während längstens 50 Stunden pro Jahr zulässig.
+
+<sup>2</sup> Eine Elektrizitätserzeugungsanlage, die mit fossilen Brennstoffen betrieben wird, darf nur erstellen, wer die im Betrieb entstehende Wärme fachgerecht und vollständig nutzt. Ausgenommen sind Bauten und Anlagen, die nicht mit verhältnismässigem Aufwand ans öffentliche Elektrizitätsverteilnetz angeschlossen werden können.
+
+<sup>3</sup> Eine Elektrizitätserzeugungsanlage, die mit erneuerbaren Brennstoffen betrieben wird, darf nur erstellen, wer die im Betrieb entstehende Wärme fachgerecht und weitgehend nutzt. Beim Betrieb von landwirtschaftlichen Anlagen mit erneuerbaren gasförmigen Brennstoffen kann die Elektrizitätserzeugungsanlage ohne Wärmenutzung betrieben werden, wenn
+
+- a. weniger als 50% nicht landwirtschaftliches Grüngut verwendet wird,
+- b. eine Verbindung der Biogasanlage zum öffentlichen Gasnetz weder besteht noch mit verhältnismässigem Aufwand hergestellt werden kann.
 
 ###### § 13 Dezentrale Wärmekraftkopplungsanlagen
 
@@ -160,11 +181,15 @@ Kompostierbare Abfälle, die nicht dezentral kompostiert werden können, sind un
 
 <sup>2</sup> Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe vom Regierungsrat vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie der Regierungsrat von der Einhaltung näher zu bezeichnender energietechnischer Vorschriften entbinden.
 
+###### § 13b[^15] Gebäudeenergieausweis der Kantone
+
+Der Regierungsrat kann für bestimmte Bauten die Erstellung eines Gebäudeenergieausweises der Kantone (GEAK) verlangen.
+
 ###### § 14 Rechtsschutz
 
-Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13 werden gemäss § 329 des Planungs- und Baugesetzes[^14] in erster Instanz durch das Baurekursgericht[^15], in zweiter Instanz durch das Verwaltungsgericht entschieden.
+Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13 werden gemäss § 329 des Planungs- und Baugesetzes[^16] in erster Instanz durch das Baurekursgericht[^17], in zweiter Instanz durch das Verwaltungsgericht entschieden.
 
-## 2. Förderung[^13]
+## 2. Förderung[^14]
 
 ###### § 15 Gemeinden
 
@@ -174,7 +199,7 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 <sup>1</sup> Der Kanton[^1] kann die Energieplanung, Massnahmen zur rationellen Energienutzung und zur Nutzung von Abwärme und erneuerbaren Energien, die Ausarbeitung von Unterlagen für die Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
 
-<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann[^16]
+<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann[^18]
 
 - a. bis zur Hälfte der beitragsberechtigten Ausgaben
   - 1. an die Energieplanung der Gemeinden,
@@ -190,24 +215,32 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 <sup>2</sup> Die Verordnung bedarf der Genehmigung durch den Kantonsrat.
 
-###### § 18[^17] Strafbestimmung
+###### § 18[^10] Strafbestimmung
 
-Wer den Bestimmungen der §§ 10, 11, 12 und 13 sowie ausführenden Erlassen zu § 9 zuwiderhandelt, wird mit Busse bestraft.
+<sup>1</sup> Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b, 12 und 13 a Abs. 1 dieses Gesetzes, der dazugehörigen Ausführungsbestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.
+
+<sup>2</sup> Bei Gewinnsucht kann Busse in unbeschränkter Höhe ausgefällt werden.
+
+<sup>3</sup> Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft. In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
+
+<sup>4</sup> Versuch, Anstiftung und Gehilfenschaft sind strafbar.
+
+<sup>5</sup> Juristische Personen, Kollektiv- und Kommanditgesellschaften sowie Inhaberinnen und Inhaber von Einzelfirmen haften solidarisch für Bussen und Kosten, die ihren Organen oder Hilfspersonen auferlegt werden. Im Verfahren stehen ihnen die gleichen Rechte wie den Beschuldigten zu.
 
 ###### § 19 Änderung bisherigen Rechts
 
-Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^18]
+Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^19]
 
 ###### § 20 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^19].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^20].
 
-# Übergangsbestimmungen[^10]
+# Übergangsbestimmungen[^21]
 
-- 1. [^20]
-- 2. [^7] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^21] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
+- 1.12
+- 2. [^7] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^22] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
 - 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
@@ -219,15 +252,18 @@ Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Ba
 [^7]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
 [^8]: Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003 (OS 58, 115).
 [^9]: Eingefügt durch G vom 20. September 2010 (OS 66, 55; ABl 2009, 1706). In Kraft seit 1. März 2011.
-[^10]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^10]: Fassung gemäss G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
 [^11]: Aufgehoben durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
 [^12]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^13]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
-[^14]: LS 700.1.
-[^15]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^16]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010; (OS 66, 747ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^17]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^18]: Text siehe OS 48, 757.
-[^19]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
-[^20]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
-[^21]: Aufgehoben per 1. Januar 1999.
+[^13]: Aufgehoben durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
+[^14]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
+[^15]: Eingefügt durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
+[^16]: LS 700.1.
+[^17]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^18]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010; (OS 66, 747ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^19]: Text siehe OS 48, 757.
+[^20]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
+[^21]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^22]: Aufgehoben per 1. Januar 1999.
+[^23]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
+[^24]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
