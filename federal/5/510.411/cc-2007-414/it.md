@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordinanza del 4 luglio 2007 sulla protezione delle informazioni della Confederazione (Ordinanza sulla protezione delle informazioni, OPrI)"
 short: "OPrI"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20100801-it-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20130601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla protezione delle informazioni della Confederazione
 (Ordinanza sulla protezione delle informazioni, OPrI)
-del 4 luglio 2007 (Stato 1° agosto 2010)
+del 4 luglio 2007 (Stato 1° giugno 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoverso 1 e 43 capoverso 2 della legge del 21 marzo 19971
@@ -318,9 +318,9 @@ informazioni classificate SEGRETO o CONFIDENZIALE debbano o meno sotto-
 
 4
 
-Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3207).
-Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3207).
 
 O sulla protezione delle informazioni
@@ -451,9 +451,9 @@ a.
 provvedono alla concretizzazione della protezione delle informazioni nel
 proprio settore di competenza;
 
-Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3207).
-Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3207).
 
 O sulla protezione delle informazioni
@@ -496,11 +496,8 @@ d.
 
 assicura l’informazione della Conferenza dei segretari generali;
 
-e.
-
-presenta un rapporto annuale alla Giunta del Consiglio federale in materia di
-sicurezza;
-
+e.11 presenta ogni due anni alla Conferenza dei segretari generali un rapporto su
+questioni strategiche della protezione delle informazioni;
 f.
 
 può far capo ad altri servizi.
@@ -509,7 +506,7 @@ può far capo ad altri servizi.
 
 emana un proprio regolamento interno e un regolamento interno per l’organo di
 coordinamento.
-Art. 20a11
+Art. 20a12
 
 Organo di coordinamento per la protezione delle informazioni
 in seno alla Confederazione
@@ -519,6 +516,7 @@ seguenti:
 
 10
 11
+12
 
 a.
 
@@ -538,20 +536,21 @@ d.
 
 allestisce i necessari mezzi didattici;
 
-e.
-
-può eseguire le ispezioni di sicurezza previste in accordi internazionali e altri
-controlli d’intesa con i dipartimenti e la Cancelleria federale.
-
-Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3207).
-Introdotto dal n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+Nuovo testo giusta il n. I del 1° mag. 2013, in vigore dal 1° giu. 2013
+(RU 2013 1341).
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
 
 7
 
 510.411
+e.
 
 Organizzazione e amministrazione
+
+può eseguire le ispezioni di sicurezza previste in accordi internazionali e altri
+controlli d’intesa con i dipartimenti e la Cancelleria federale.
 
 2 L’organo di coordinamento è aggregato amministrativamente alla Protezione delle
 
@@ -572,14 +571,14 @@ Abrogazione e modifica del diritto previgente
 
 a.
 
-l’ordinanza del 10 dicembre 199012 sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione;
+l’ordinanza del 10 dicembre 199013 sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione;
 
 b.
 
-l’ordinanza del 1° maggio 199013 sulla protezione d’informazioni militari
+l’ordinanza del 1° maggio 199014 sulla protezione d’informazioni militari
 (Ordinanza sulla protezione d’informazioni).
 
-2 ...14
+2 ...15
 
 Art. 23
 
@@ -600,65 +599,35 @@ Entrata in vigore
 
 al 31 dicembre 2011.
 2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
-2014.15
+2014.16
 
-12
 13
 14
 15
+16
 
 8
 
 [RU 1991 44, 1999 2424 art. 27 n. 1]
 [RU 1990 887, 1999 2424 art. 27 n. 3]
-Le modifiche possono essere consultate alla RU 2007 3401.
-Introdotto dal n. I dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+Le mod. possono essere consultate alla RU 2007 3401.
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
 
-obbligatoria
+510.411
 
-moduli dell'organo di coordinamento
+O sulla protezione delle informazioni
 
-Numerazione
+Allegato
+(art. 18 cpv. 1)17
 
-Registrazione
+Prescrizioni in materia di trattamento
+SEGRETO
 
-9
-
-16
-17
-
-menzione CONFIDENZIALE su
-ogni pagina
-
-menzione SEGRETO su ogni
-pagina
-
-Menzione di classificazione
-
-facoltativa
-
-nessuna
-
-menzione AD USO
-INTERNO su ogni pagina
-
-a libera scelta
+CONFIDENZIALE
 
 AD USO INTERNO
 
-Cfr. anche le prescrizioni dettagliate in materia di trattamento emanate dall’organo di coordinamento (art. 18 cpv. 2).
-RS 510.413
-
-elenco dei destinatari
-
-facoltativa
-
-elettronicamente: unicamente con
-mezzi autorizzati dall’organo di
-coordinamento (eccezione:
-esercito)
-
-CONFIDENZIALE
+Competenza
 
 Mezzo
 elettronicamente: unicamente con
@@ -666,78 +635,74 @@ elettronicamente: unicamente con
 convenute nel quadro
 coordinamento
 dell’esecuzione dell’O del 29 ago.
-199017 sulla procedura di tutela del
+199018 sulla procedura di tutela del
 segreto in occasione di mandati con
 contenuto classificato dal punto di
 vista militare)
 
-Produzione
+elettronicamente: unicamente con
+mezzi autorizzati dall’organo di
+coordinamento (eccezione:
+esercito)
 
-SEGRETO
-
-Prescrizioni in materia di trattamento
-
-O sulla protezione delle informazioni
+a libera scelta
 
 autore
 
-Competenza
+Menzione di classificazione
 
-Allegato
-(art. 18 cpv. 1)16
+menzione SEGRETO su ogni
+pagina
+
+menzione CONFIDENZIALE su
+ogni pagina
+
+menzione AD USO
+INTERNO su ogni pagina
+
+Numerazione
+
+obbligatoria
+
+facoltativa
+
+nessuna
+
+Registrazione
+
+moduli dell'organo di coordinamento
+
+elenco dei destinatari
+
+facoltativa
+
+Produzione
+
+17
+18
+
+9
+
+Cfr. anche le prescrizioni dettagliate in materia di trattamento emanate dall’organo di coordinamento (art. 18 cpv. 2).
+RS 510.413
 
 510.411
 
-10
+Organizzazione e amministrazione
 
-crittaggio e verificabilità
+SEGRETO
 
-E-mail (ed eventuali allegati)
-
-autorizzato; protezione
-necessaria; per es. rete della
-Confederazione
-
-crittaggio o via di trasmissione
-crittaggio o via di trasmissione
-autorizzato
-protetta oppure concetto in materia protetta oppure concetto in materia
-di sicurezza
-di sicurezza
-
-Fax
-
-crittaggio
-
-codificazione o crittaggio
-crittaggio o via di trasmissione
-protetta oppure concetto in materia
-di sicurezza
-
-codificazione o rete della
-Confederazione
-
-possibilità di accesso
-unicamente per le persone
-autorizzate
-
-possibilità di accesso
-unicamente per le persone
-autorizzate
+CONFIDENZIALE
 
 AD USO INTERNO
 
-Telefono e cellulare
+Competenza
 
-Trasmissione, invio e ricezione
+autore e detentori
+di segreti
 
-contenitore di sicurezza
-
-cassaforte
-
-fisica
-
-CONFIDENZIALE
+Memorizzazione e conservazione
+elettronica
 
 unicamente su mezzi autorizzati
 crittaggio sui sistemi del posto di
@@ -750,85 +715,117 @@ dati amovibili
 Le chiavi devono essere conservate sotto chiave, separatamente dalle
 informazioni crittate.
 
+possibilità di accesso
+unicamente per le persone
+autorizzate
+
+fisica
+
+cassaforte
+
+possibilità di accesso
+unicamente per le persone
+autorizzate
+
+contenitore di sicurezza
+
+Trasmissione, invio e ricezione
+Telefono e cellulare
+
+crittaggio o via di trasmissione
+codificazione o crittaggio
+protetta oppure concetto in materia
+di sicurezza
+
+Fax
+
+crittaggio o via di trasmissione
+crittaggio o via di trasmissione
+autorizzato
+protetta oppure concetto in materia protetta oppure concetto in materia
+di sicurezza
+di sicurezza
+
+E-mail (ed eventuali allegati)
+
+crittaggio e verificabilità
+
+10
+
+crittaggio
+
+codificazione o rete della
+Confederazione
+
+autorizzato; protezione
+necessaria; per es. rete della
+Confederazione
+
+autore e detentori
+di segreti
+
+510.411
+
+O sulla protezione delle informazioni
+
 SEGRETO
 
-elettronica
+CONFIDENZIALE
 
-Memorizzazione e conservazione
+AD USO INTERNO
 
-Organizzazione e amministrazione
+Trasmissione di dati
 
-autore e detentori
-di segreti
+crittaggio o via di trasmissione
+protetta
 
-autore e detentori
-di segreti
+crittaggio o via di trasmissione
+protetta
+
+autorizzata; protezione
+necessaria; per es. rete della
+Confederazione
+
+Comunicazione verbale
+
+Unicamente in presenza di persone autorizzate; unicamente in settori protetti dalle intercettazioni
 
 Competenza
 
-510.411
+Trasmissione, invio e ricezione
+Consegna a mano
+
+autorizzata unicamente contro
+ricevuta
+
+autorizzata; in caso di esemplari
+numerati: unicamente contro
+ricevuta
+
+autorizzata
+
+Invio postale, invio per corriere
 
 autorizzati in maniera limitata e
 unicamente a mezzo corriere
 speciale della Confederazione
 
-Invio postale, invio per corriere
+autorizzati in maniera limitata; in
+caso di esemplari numerati:
+raccomandata
 
-autorizzata in maniera limitata
-
-autorizzata in maniera limitata e
-unicamente con l'autorizzazione
-dell’autore
-
-autorizzata in maniera limitata
-
-Stampa
-
-Copiatura
-
-Rimozione dalla sede permanente
-
-11
-
-unicamente con mezzi autorizzati
-dall'organo di coordinamento e
-mediante l’impiego di software di
-sicurezza conformi agli standard
-della Confederazione
+autorizzati in maniera limitata
 
 Trattamento con mezzi informatici
 (sono fatte salve le regolamentazioni
 convenute nel quadro di procedure
 in materia di tutela del segreto)
 
-Utilizzazione
-
-autorizzata unicamente contro
-ricevuta
-
-Consegna a mano
-
-Trasmissione, invio e ricezione
-
-autorizzata in maniera limitata
-
-autorizzata in maniera limitata
-
-autorizzata in maniera limitata
-
-autorizzata
-
-autorizzata
-
-autorizzata
-
-autorizzato
-
-autorizzati in maniera limitata
-
-autorizzati in maniera limitata; in
-caso di esemplari numerati:
-raccomandata
+unicamente con mezzi autorizzati
+dall'organo di coordinamento e
+mediante l’impiego di software di
+sicurezza conformi agli standard
+della Confederazione
 
 unicamente con mezzi autorizzati
 dall’organo di coordinamento
@@ -837,76 +834,61 @@ l'impiego di software di sicurezza
 conformi agli standard della
 Confederazione
 
-autorizzata
+autorizzato
 
-autorizzata; in caso di esemplari
-numerati: unicamente contro
-ricevuta
-
-Unicamente in presenza di persone autorizzate; unicamente in settori protetti dalle intercettazioni
-
-autorizzata; protezione
-necessaria; per es. rete della
-Confederazione
-
-AD USO INTERNO
-
-Comunicazione verbale
-
-crittaggio o via di trasmissione
-protetta
-
-CONFIDENZIALE
-
-crittaggio o via di trasmissione
-protetta
-
-SEGRETO
-
-Trasmissione di dati
-
-O sulla protezione delle informazioni
-
-autore e detentori
-di segreti
-
-autore e detentori
-di segreti
-
-Competenza
-
-510.411
-
-AD USO INTERNO
-
-distruzione autorizzata in maniera
-limitata e unicamente da parte
-dell'autore
-
-Distruzione o cancellazione (sempre
-che non sussista un obbligo di
-versamento ai sensi della
-legislazione in materia di
-archiviazione)
-
-12
-
-obbligo di offerta conformemente alla legislazione in materia di archiviazione (art. 17).
-autorizzata in maniera limitata; in
-caso di esemplari numerati:
-unicamente da parte dell'autore
+Stampa
 
 autorizzata in maniera limitata
 
-no
+autorizzata in maniera limitata
 
-Archiviazione
+autorizzata
 
-imperativo in caso di numerazione
+Copiatura
 
-imperativo
+autorizzata in maniera limitata e
+unicamente con l'autorizzazione
+dell’autore
 
-Ritiro e obbligo di restituzione
+autorizzata in maniera limitata
+
+autorizzata
+
+Rimozione dalla sede permanente
+
+autorizzata in maniera limitata
+
+autorizzata in maniera limitata
+
+autorizzata
+
+autore e detentori
+di segreti
+
+Utilizzazione
+
+11
+
+autore e detentori
+di segreti
+
+510.411
+
+Organizzazione e amministrazione
+
+SEGRETO
+
+CONFIDENZIALE
+
+AD USO INTERNO
+
+Competenza
+
+Verifica regolare della classificazione e dell'elenco dei destinatari
+
+almeno ogni cinque anni e sempre
+nel quadro dell’obbligo di offerta
+all'Archivio federale (art. 14)
 
 unicamente in caso di esemplari
 no
@@ -915,28 +897,42 @@ e sempre nel quadro dell'obbligo di
 offerta all’Archivio federale
 (art. 14)
 
-CONFIDENZIALE
+autore
 
-almeno ogni cinque anni e sempre
-nel quadro dell’obbligo di offerta
-all'Archivio federale (art. 14)
+Ritiro e obbligo di restituzione
 
-SEGRETO
+imperativo
 
-Verifica regolare della classificazione e dell'elenco dei destinatari
+imperativo in caso di numerazione
+
+autore e detentori
+di segreti
+
+Archiviazione
+
+obbligo di offerta conformemente alla legislazione in materia di archiviazione (art. 17).
+
+Distruzione o cancellazione (sempre
+che non sussista un obbligo di
+versamento ai sensi della
+legislazione in materia di
+archiviazione)
+
+distruzione autorizzata in maniera
+limitata e unicamente da parte
+dell'autore
 
 Gestione delle informazioni
 
-Organizzazione e amministrazione
+12
+
+autorizzata in maniera limitata; in
+caso di esemplari numerati:
+unicamente da parte dell'autore
+
+no
+
+autorizzata in maniera limitata
 
 autore e detentori
 di segreti
-
-autore e detentori
-di segreti
-
-autore
-
-Competenza
-
-510.411
