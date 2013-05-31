@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130523/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130523-de-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 23. Mai 2013)
+vom 16. Mai 2007 (Stand am 1. Juni 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -27,7 +27,8 @@ Durchfuhr von Tieren aus Drittstaaten im Luftverkehr,
 die Artikel 3 Absatz 2, 10 Absatz 5 und 15 Absatz 1 der Verordnung vom
 27. August 20084 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten
 im Luftverkehr (EDTpV)
-und Artikel 5 der Verordnung vom 18. April 20075 über die Einfuhr von Heimtieren,6
+und Artikel 5 der Verordnung vom 18. April 20075 über die Einfuhr von
+Heimtieren,6
 verordnet:
 Art. 1
 
@@ -206,8 +207,7 @@ EU-Erlass
 
 1. lebende Paarhufer,
 Unpaarhufer (ohne Equiden) und Rüsseltiere;
-frisches Fleisch von Paarhufern, Unpaarhufern,
-Equiden und Rüsseltieren;
+frisches Fleisch von Paarhufern, Unpaarhufern, Equiden und Rüsseltieren;
 Bienen und Hummeln
 
 Verordnung (EU) Nr. 206/2010 der Kommission vom
@@ -217,7 +217,7 @@ Tiere und bestimmten frischen Fleisches in die Europäische
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 196/2013, ABl. L 65 vom 8.3.2013, S. 13.
+Nr. 482/2013, ABl. L 139 vom 25.5.2013, S. 6.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -253,12 +253,12 @@ Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097). B
 V des BVET vom 29. März 2012 (AS 2012 1607), vom 16. Mai 2012 (AS 2012 2857),
 vom 11. Juni 2012 (AS 2012 3469), vom 31. Okt. 2012 (AS 2012 6011), vom 19. Nov.
 2012 (AS 2012 6435), vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov. 2012 (AS 2012
-6883), vom 20. Nov. 2012 (AS 2012 6603), vom 12. Dez. 2012 (AS 2012 7179), Ziff. I
-Abs. 1 der V des BVET vom 5. Febr. 2013 (AS 2013 681), Ziff. I der V des BVET vom
-28. Febr. 2013 (AS 2013 801), vom 26. März 2013 (AS 2013 1061), vom 4. April 2013
-(AS 2013 1065), vom 10. April 2013 (AS 2013 1101), Ziff. I Abs. 1 der V des BVET
-vom 22. April 2013 (AS 2013 1263) und Ziff. I der V des BVET vom 21. Mai 2013, in
-Kraft seit 23. Mai 2013 (AS 2013 1541).
+6883), vom 12. Dez. 2012 (AS 2012 7179), Ziff. I Abs. 1 der V des BVET vom 5. Febr.
+2013 (AS 2013 681), Ziff. I der V des BVET vom 28. Febr. 2013 (AS 2013 801), vom 26.
+März 2013 (AS 2013 1061), vom 4. April 2013 (AS 2013 1065), vom 10. April 2013 (AS
+2013 1101) und Ziff. I Abs. 1 der V des BVET vom 22. April 2013 (AS 2013 1263), Ziff.
+I der V des BVET vom 21. Mai 2013 (AS 2013 1541), vom 14. Mai 2013 (AS 2013
+1363) und vom 31. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1575).
 
 916.443.106
 
@@ -292,7 +292,8 @@ zuletzt geändert durch Durchführungsbeschluss 2013/167/EU,
 ABl. L 95 vom 5.4.2013, S. 19.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel,
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
+Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
 Eiprodukte
@@ -447,13 +448,10 @@ zuletzt geändert durch Richtlinie 2010/63/EU, ABl. L 276
 vom 20.10.2010, S. 33.
 Verordnung (EU) Nr. 142/2011 der Kommission vom
 25. Februar 2011 zur Durchführung der Verordnung (EG)
-Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
-Hygienevorschriften für nicht für den menschlichen Verzehr
-bestimmte tierische Nebenprodukte sowie zur Durchführung
-der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
-gemäss der genannten Richtlinie von Veterinärkontrollen an
-der Grenze befreiter Proben und Waren, ABl. L 54 vom
-26.2.2011, S. 1;
+Nr. 1069/2009 des Europäischen Parlaments und des Rates
+mit Hygienevorschriften für nicht für den menschlichen
+Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54
+vom 26.2.2011, S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 294/2013,
 ABl. L 98 vom 6.4.2013, S. 1.
 Entscheidung 2007/453/EG der Kommission vom
@@ -702,7 +700,7 @@ EU-Erlass
 bezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 196/2013, ABl. L 65 vom 8.3.2013, S. 13.
+Nr. 482/2013, ABl. L 139 vom 25.5.2013, S. 6.
 Entscheidung 2005/290/EG der Kommission vom
 4. April 2005 über vereinfachte Veterinärbescheinigungen für
 die Einfuhr von Rindersperma und frischem Schweinefleisch
@@ -796,9 +794,8 @@ Verordnung (EG) Nr. 798/2008 der Kommission vom
 8. August 2008 zur Erstellung einer Liste von Drittländern,
 Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr
 von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
-und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
-zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
-ABl. L 226 vom 23.8.2008, S. 1;
+und ihre Durchfuhr durch die Gemeinschaft zugelassen ist,
+und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 437/2013, ABl. L 129 vom 14.5.2013, S. 25.
 Entscheidung 2009/494/EG der Kommission vom
@@ -829,6 +826,8 @@ Entscheidung 2005/290/EG der Kommission vom
 die Einfuhr von Rindersperma und frischem Schweinefleisch
 aus Kanada sowie zur Änderung der Entscheidung
 2004/639/EG, ABl. L 93 vom 12.4.2005, S. 34;
+zuletzt geändert durch Durchführungsbeschluss 2011/630/EU,
+ABl. L 247 vom 24.9.2011, S. 32.
 
 12
 
@@ -840,8 +839,6 @@ Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsbeschluss 2011/630/EU,
-ABl. L 247 vom 24.9.2011, S. 32.
 10. Sperma von Hausschweinen
 
 Durchführungsbeschluss 2012/137/EU der Kommission vom
@@ -984,12 +981,13 @@ Kategorie
 
 EU-Erlass
 
-20. Tierdärme zur Umhüllung
+20. Tierdärme zur
+Umhüllung
 
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
 und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 1064/2012,
-ABl. L 314 vom 14.11.2012, S. 13.
+zuletzt geändert durch Verordnung (EU) Nr. 56/2013,
+ABl. L 21 vom 24.1.2013, S. 3.
 Entscheidung 2003/779/EG der Kommission vom
 31. Oktober 2003 zur Festlegung der Veterinärbedingungen
 und des Veterinärzeugnisses für die Einfuhr von Tierdärmen
