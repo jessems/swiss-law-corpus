@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.22"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/121858/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/121862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22009"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ sont dues. [Teneur du 1. 2. 2012]
 2 La compétence appartient à la commune dans laquelle l'ayant droit a son domicile civil. Le conseil
 
 communal peut, avec l'autorisation du service compétent de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques, déléguer l'aide au recouvrement à un service social régional
-ou à un service d'utilité publique. [Teneur du 1. 2. 2012]
+communales et des affaires ecclésiastiques, déléguer l'aide au recouvrement à un service social régional,
+à une autre autorité appropriée ou à un service d'utilité publique. [Teneur du 20. 11. 2012]
 3 Si le Conseil communal charge un service social régional ou une institution d'utilité publique de l'aide au
 
 recouvrement, il règle avec ceux-ci la question des frais.
@@ -51,8 +51,8 @@ versement de la contribution d'entretien à laquelle il peut prétendre (art. 13
 2 La compétence appartient à la commune dans laquelle l'ayant droit a son domicile civil. Le conseil
 
 communal peut, avec l'autorisation du service compétent de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques, déléguer l'aide au recouvrement à un service social régional
-ou à un service d'utilité publique. [Teneur du 1. 2. 2012]
+communales et des affaires ecclésiastiques, déléguer l'aide au recouvrement à un service social régional,
+à une autre autorité appropriée ou à un service d'utilité publique. [Teneur du 20. 11. 2012]
 3 Les communes et corporations bourgeoises responsables de l'aide sociale bourgeoise sont
 
 compétentes en matière d'aide au recouvrement en faveur de leurs ressortissants domiciliés dans le
@@ -109,16 +109,16 @@ concurrence du montant des avances qui auraient pu être versées en application
 L'article 10 est réservé.
 Art. 5
 Compétence
-1 Le versement des avances incombe à la commune de domicile de l'enfant bénéficiaire des prestations.
+1 La compétence appartient à la commune dans laquelle l'ayant droit a son domicile civil. Le conseil
+
+communal peut, avec l'autorisation du service compétent de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques, déléguer l'avance des contributions d'entretien ou certaines
+tâches précises dans ce domaine à un service social régional, à une autre autorité qualifiée ou à un
+service d'utilité publique. [Teneur du 20. 11. 2012]
 2 Les communes et corporations bourgeoises responsables de l'aide sociale bourgeoise [Teneur du 1. 2.
 
 2012] versent les avances pour leurs ressortissants. [Teneur du 19. 2. 2004]
-3 L'autorité désignée par la commune est compétente pour fixer et verser le montant des avances. Avec
-
-l'autorisation du service compétent de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques, le conseil communal peut également déléguer à l'un des services mentionnés à l'article 1,
-alinéa 2 d'autres tâches telles que consultations, examen des cas et présentation des demandes. [Teneur
-du 1. 2. 2012]
+3 ... [Abrogé le 20. 11. 2012]
 
 Art. 6 [Teneur du 1. 2. 2012]
 Montant des avances
@@ -238,3 +238,6 @@ ROB 09–62 (art. 16); L portant introduction de la loi fédérale sur les prest
 et à l'AI (LiLPC); en vigueur dès le 1. 1. 2010
 1.2.2012 L
 ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
+20.11.2012 L
+ROB 13–23; L concernant la mise à jour de la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 6. 2013
