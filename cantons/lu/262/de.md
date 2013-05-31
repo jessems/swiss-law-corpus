@@ -1,10 +1,10 @@
 ---
 jurisdiction: "LU"
 number: "262"
-title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren"
+title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/55571/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/55573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10472"
 format: "pdf"
 ---
@@ -12,15 +12,14 @@ format: "pdf"
 Nr. 262
 Verordnung
 zum Gesetz über die Organisation der Gerichte
-und Behörden in Zivil- und Strafverfahren
-(Verordnung zum OGB)
-vom 17. Dezember 2010* (Stand 1. Juli 2012)
+und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizverordnung)
+vom 26. März 2013* (Stand 1. Juni 2013)
 
-Das Obergericht des Kantons Luzern,
-gestützt auf die §§ 12 Absatz 5, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1,
-56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und
-Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 1, § 20 Absatz 3 des Archivgesetzes vom 16. Juni 2003 2 und § 23 Absatz 2 des Gesetzes über die Steuerung der
-Finanzen und Leistungen vom 13. September 2010 3,
+Das Kantonsgericht des Kantons Luzern,
+gestützt auf die §§ 12 Absatz 6, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1, 56
+Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010 1, § 20
+Absatz 3 des Archivgesetzes vom 16. Juni 2003 2 und § 23 Absatz 2 des Gesetzes über
+die Steuerung der Finanzen und Leistungen vom 13. September 2010 3,
 beschliesst:
 
 A. Organisation und Aufgaben der Justizbehörden
@@ -33,43 +32,41 @@ Gruppen
 Es bestehen folgende Gruppen:
 a. Gruppe erstinstanzliche Gerichte,
 b. Gruppe Schlichtungsbehörden,
-* G 2010 415; Abkürzung OGBV
+c. Gruppe Grundbuch,
+d. Gruppe Konkursämter.
+* G 2013 65; Abkürzung JusV. Nach Inkrafttreten des Gesetzes über die Schaffung des Kantonsgerichtes
+vom 14. Mai 2012 durch das Kantonsgericht bestätigt am 10. Juni 2013.
 1
-SRL Nr. 260 (G 2010 129)
+SRL Nr. 260, in der Fassung vom 14. Mai 2012 (G 2012 189)
 2
 SRL Nr. 585
 3
-SRL Nr. 600 (G 2010 252)
+SRL Nr. 600
 
 2
 
-Nr. 262
-
-c. Gruppe Grundbuch,
-d. Gruppe Konkursämter.
-
 §2
 
+Nr. 262
 Aufgaben der Gruppen
+
 Die Gruppe
 a. koordiniert die Verwaltung ihrer Mitglieder,
 b. sorgt für eine einheitliche Anwendung der Geschäftskontrolle,
-c. erstellt den jährlichen, vom Obergericht zu genehmigenden Leistungsauftrag,
-d. legt den Inhalt der vom Obergericht zu genehmigenden Leistungsblätter fest,
+c. erstellt den jährlichen, vom Kantonsgericht zu genehmigenden Leistungsauftrag,
+d. legt den Inhalt der vom Kantonsgericht zu genehmigenden Leistungsblätter fest,
 e. verwaltet die im Globalbudget zugesprochenen Mittel,
 f. schliesst mit anderen Dienststellen die Verträge über die internen Verrechnungen ab,
 g. regelt das Controlling innerhalb der Gruppe,
-h. besorgt die Berichterstattung an das Obergericht durch
+h. besorgt die Berichterstattung an das Kantonsgericht durch
 – die Zwischenberichte und den Jahresbericht zum Geschäftsgang,
 – die finanziellen Quartalsabschlüsse und die Jahresrechnung,
-i. legt in Absprache mit dem Obergericht die Grundzüge der individuellen Besoldungsanpassung (IBA) fest und gibt ihren Mitgliedern Empfehlungen für deren Umsetzung ab; die IBA für die Richter und die Dienststellenleiter bedarf der Genehmigung durch das Obergericht,
-j. erstattet dem Obergericht Untervernehmlassungen im Namen der ganzen Gruppe;
-die Mitglieder der Gruppe sind in der Regel in die Erarbeitung der Vernehmlassung
-einzubeziehen,
+i. legt in Absprache mit dem Kantonsgericht die Grundzüge der individuellen Besoldungsanpassung (IBA) fest und gibt ihren Mitgliedern Empfehlungen für deren Umsetzung ab; die IBA für die Richter und die Dienststellenleiter bedarf der Genehmigung durch das Kantonsgericht,
+j. erstattet dem Kantonsgericht Untervernehmlassungen im Namen der ganzen Gruppe; die Mitglieder der Gruppe sind in der Regel in die Erarbeitung der Vernehmlassung einzubeziehen,
 k. koordiniert mit den zuständigen Dienststellen die Benützung von Räumen, die baulichen Massnahmen sowie die Beschaffung und Reparatur von Material,
 l. kann in ihrem Zuständigkeitsbereich mit der Dienststelle Personal direkt zusammenarbeiten,
-m. kann mit anderen Behörden Absprachen über die Zusammenarbeit oder über Verfahrensabläufe treffen, 4
-n. orientiert das Obergericht über Absprachen mit anderen Behörden.
+m. kann mit anderen Behörden Absprachen über die Zusammenarbeit oder über Verfahrensabläufe treffen,
+n. orientiert das Kantonsgericht über Absprachen mit anderen Behörden.
 
 2. Gruppe erstinstanzliche Gerichte
 a. Zusammensetzung
@@ -80,26 +77,16 @@ Mitglieder der Gruppe
 
 Zur Gruppe erstinstanzliche Gerichte gehören
 a. die Bezirksgerichte,
-4
-
-Eingefügt durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153). Der bisherige Unterabsatz m wurde neu zu Unterabsatz n.
+b. das Arbeitsgericht,
+c. das Kriminalgericht,
+d. das Jugendgericht,
+e. das Zwangsmassnahmengericht,
+f. die Schlichtungsbehörde Arbeit,
+g. die Schlichtungsbehörde Gleichstellung.
 
 Nr. 262
-b.
-c.
-d.
-e.
-f.
-g.
 
 3
-
-das Arbeitsgericht,
-das Kriminalgericht,
-das Jugendgericht,
-das Zwangsmassnahmengericht,
-die Schlichtungsbehörde Arbeit,
-die Schlichtungsbehörde Gleichstellung.
 
 b. Organe
 
@@ -130,37 +117,33 @@ c. personalrechtliche Entscheidungen.
 3
 
 Er oder sie kann einzelne Aufgaben dem stellvertretenden Präsidenten oder der stellvertretenden Präsidentin übertragen.
-
 4
 
-Er wird durch den stellvertretenden Präsidenten oder die stellvertretende Präsidentin
-vertreten.
+Er oder sie wird durch den stellvertretenden Präsidenten oder die stellvertretende Präsidentin vertreten.
 
 §6
 
 Geschäftsleitung
 a. Zusammensetzung
-
 Die Geschäftsleitung besteht aus dem Präsidenten oder der Präsidentin, dem stellvertretenden Präsidenten oder der stellvertretenden Präsidentin und dem Leiter oder der Leiterin der Administration.
 
 §7
 
 b. Aufgaben
-
 Die Geschäftsleitung ist zuständig für
 a. die Anstellung und Entlassung von Personal der zentralen Einsatzgruppe (Pool),
 b. die Zuweisung von Anteilen am Leistungsauftrag und am Globalbudget,
-
-4
-
-Nr. 262
-
 c. die Zuweisung von personellen Mitteln aus der zentralen Einsatzgruppe (Pool) an
 die Gerichte,
 d. den Einsatz der frei einsetzbaren Richterinnen und Richter und der Gerichtsschreiberinnen und Gerichtsschreiber der Gruppe,
 e. den befristeten Einsatz von an ein bestimmtes Gericht gewählten Richterinnen und
 Richtern an einem anderen Gericht im Einvernehmen mit den Betroffenen,
 f. die Koordination der individuellen Besoldungsanpassungen (IBA),
+
+4
+
+Nr. 262
+
 g. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen
 zu LOG (leistungsorientierte Gerichte).
 
@@ -179,41 +162,36 @@ Der Leiter oder die Leiterin der Administration hat beratende Stimme.
 §9
 
 b. Aufgaben
+
 Die erweiterte Geschäftsleitung ist zuständig für
-a. die Anträge an das Obergericht zur Anpassung der Grundorganisation,
+a. die Anträge an das Kantonsgericht zur Anpassung der Grundorganisation,
 b. die Festlegung der Indikatoren für den Leistungsauftrag,
 c. die Aufteilung des Weiterbildungskredits der Gruppe,
 d. die Entscheidungen nach § 7 Unterabsätze b und c in streitigen Fällen,
 e. die Festlegung der Zahl der Praktikantenstellen und deren Aufteilung auf die einzelnen Gerichte,
-f. die vom Obergericht zu genehmigenden Beschlüsse,
+f. die vom Kantonsgericht zu genehmigenden Beschlüsse,
 g. die Anwendung der Geschäftskontrolle.
 
 § 10
-
 Leiter oder Leiterin der Administration
-
 Der Leiter oder die Leiterin der Administration ist zuständig für
 a. den Einsatz der Kanzleimitarbeiterinnen und -mitarbeiter der Gruppe,
 b. die Koordination der Einreihung von Gerichtsschreiberinnen und Gerichtsschreibern
 sowie des Kanzleipersonals,
 c. die Koordination der Berufsausbildung für die Lernenden in den Kanzleien der Gerichte,
 d. die administrative Zusammenarbeit mit der Dienststelle Personal.
-
-Nr. 262
-
 § 11
-
-5
 Führungsebenen
-
 Die Gruppe führt über die der erweiterten Geschäftsleitung angehörenden Gerichtspräsidentinnen und -präsidenten. Diese vertreten ihr Gericht gegenüber der Gruppe. Sie setzen die Entscheidungen der Gruppe um.
-
 § 12
 1
 
 Wahl der Organe
+Das Kantonsgericht wählt den Präsidenten oder die Präsidentin der Gruppe.
 
-Das Obergericht wählt den Präsidenten oder die Präsidentin der Gruppe.
+Nr. 262
+
+5
 
 2
 Die erweiterte Geschäftsleitung wählt den stellvertretenden Präsidenten oder die stellvertretende Präsidentin und den Leiter oder die Leiterin der Administration.
@@ -242,12 +220,13 @@ Organisationseinheit.
 § 14
 
 Zentrale Einsatzgruppe (Pool)
+
+1
+
 Die zentrale Einsatzgruppe (Pool) setzt sich zusammen aus
 a. den frei einsetzbaren Richterinnen und Richtern,
 b. den Gerichtsschreiberinnen und Gerichtsschreibern der Gruppe,
 c. dem Kanzleipersonal der Gruppe.
-
-1
 
 2
 
@@ -257,10 +236,6 @@ bei Mutterschaft, bei Krankheit, bei Unfall und bei Urlaub,
 b. Verstärkung der Gerichte bei höherem Arbeitsanfall oder erhöhter Pendenzenlast,
 c. Unterstützung der Bearbeitung von Gerichtsfällen mit aussergewöhnlichem Bearbeitungsaufwand,
 d. Ausgleich der Leistungen für die Gruppe oder im Auftrag der Gruppe.
-
-6
-
-Nr. 262
 
 § 15
 
@@ -275,52 +250,48 @@ Die Abteilungen sind Untereinheiten der Gerichte.
 Sie sind in ihrer Rechtsprechungsfunktion selbständig.
 
 § 16
+
 Jugendgericht
+
 Das Jugendgericht ist Teil der Abteilung des Bezirksgerichts Luzern, welcher der Jugendgerichtspräsident oder die Jugendgerichtspräsidentin angehört. Seine Aufgaben
+
+6
+
+Nr. 262
+
 werden in Doppelfunktion erfüllt. Das Jugendgericht ist in seiner Rechtsprechungsfunktion selbständig.
+
 § 17
 
 Zwangsmassnahmengericht
-
 Das Zwangsmassnahmengericht bildet eine Abteilung des Bezirksgerichts Kriens.
 
 § 18
 
 Zentrale Dienste
 a. Funktionen
+
 Die Geschäftsleitung der Gruppe bestimmt
 a. einen Zentralkassier oder eine Zentralkassierin,
 b. ein Gruppensekretariat.
 
 § 19
-
 b. Zentralkassier oder -kassierin
-
 Der Zentralkassier oder die Zentralkassierin
 a. führt die Rechnung der Gruppe,
 b. ist verantwortlich für die administrative Vorbereitung des Finanzplans und des Globalbudgets nach Vorgabe der kantonalen Gerichtskasse,
 c. ist verantwortlich für die administrative Bewirtschaftung des Globalbudgets,
 d. ist verantwortlich für die Vorbereitung der Finanzberichterstattung der Gruppe,
 e. setzt die fachtechnischen Weisungen der kantonalen Gerichtskasse um.
-
 § 20
-
 c. Zentralbuchhaltung
-
 Die Gruppe führt eine eigene Buchhaltung für
 a. die zentrale Einsatzgruppe (Pool),
 b. den Aufwand der Organe der Gruppe.
-
 § 21
-
 d. Koordination der Rechnungsführung
-
 Die Gruppe kann in Absprache mit der kantonalen Gerichtskasse und mit den betroffenen Gerichten die Buchhaltung und Rechnungsführung personell koordinieren oder
 durch die Zentralbuchhaltung führen lassen.
-
-Nr. 262
-
-7
 
 d. Ergänzende Regelungen
 
@@ -328,7 +299,11 @@ d. Ergänzende Regelungen
 
 Regelungskompetenz
 
-Die Gruppe erlässt ergänzende Regelungen für sich und ihre Mitglieder in einem internen Beschluss, der vom Obergericht zu genehmigen ist.
+Die Gruppe erlässt ergänzende Regelungen für sich und ihre Mitglieder in einem internen Beschluss, der vom Kantonsgericht zu genehmigen ist.
+
+Nr. 262
+
+7
 
 e. Zusätzliche Aufgaben
 
@@ -373,7 +348,7 @@ Informatik
 
 1
 
-Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (Orig)» namentlich
+Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (ORIG)» namentlich
 a. die Nutzungsrechte für das Intranet,
 b. die einheitliche Erarbeitung von Vorlagen und Textbausteinen,
 c. den Einsatz von Tonaufnahmegeräten an Gerichtsverhandlungen.
@@ -385,29 +360,26 @@ Sie vertritt die Anliegen der Gerichte betreffend die Software und ihre Anwendun
 
 Sie stellt in Projekten das notwendige Fachpersonal.
 
-8
-
-Nr. 262
-
 § 27
 
 Anpassungen
 
-Die Gruppe hat die für eine neue Amtsperiode notwendigen Anpassungen dem Obergericht mindestens sechs Monate vor dem Wahltermin zu beantragen.
+Die Gruppe hat die für eine neue Amtsperiode notwendigen Anpassungen dem Kantonsgericht mindestens sechs Monate vor dem Wahltermin zu beantragen.
 
 § 28
+1
 
 Weitere Aufgaben
 
-1
-
 Die Gruppe kann
 a. sich für die Koordination der Rechtsanwendung unter den Gerichten einsetzen,
-b. den Kontakt zum Luzerner Anwaltsverband pflegen,
-c. ... 5
+b. den Kontakt zum Luzerner Anwaltsverband pflegen.
+
+8
 2
 
-Das Obergericht ist über Beschlüsse und Absprachen zu informieren.
+Nr. 262
+Das Kantonsgericht ist über Beschlüsse und Absprachen zu informieren.
 
 3. Gruppe Schlichtungsbehörden
 a. Zusammensetzung
@@ -430,24 +402,17 @@ b. die Geschäftsleitung.
 § 31
 
 Präsident oder Präsidentin Gruppe Schlichtungsbehörden
+
+1
+
 Der Präsident oder die Präsidentin Gruppe Schlichtungsbehörden führt die Gruppe,
 soweit nicht die Geschäftsleitung zuständig ist.
-1
 
 2
 
 Er oder sie erfüllt insbesondere folgende Aufgaben:
 a. Vorsitz in der Geschäftsleitung,
 b. Vertretung der Gruppe nach aussen.
-
-5
-
-Aufgehoben durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153).
-
-Nr. 262
-
-9
-
 3
 
 Der stellvertretende Präsident oder die stellvertretende Präsidentin vertritt den Präsidenten oder die Präsidentin.
@@ -456,30 +421,37 @@ Der stellvertretende Präsident oder die stellvertretende Präsidentin vertritt 
 
 Geschäftsleitung
 a. Zusammensetzung
+
 Die Geschäftsleitung besteht aus dem Präsidenten oder der Präsidentin der Schlichtungsbehörde Miete und Pacht und den Friedensrichterinnen und -richtern.
 
 § 33
 
 b. Aufgaben
+
 Die Geschäftsleitung ist zuständig für
 a. die Festlegung der Indikatoren für den Leistungsauftrag,
+
+Nr. 262
+
+9
+
 b. die Zuweisung von Anteilen am Leistungsauftrag und am Globalbudget,
 c. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen
 zu LOG (leistungsorientierte Gerichte),
-d. die vom Obergericht zu genehmigenden Beschlüsse.
+d. die vom Kantonsgericht zu genehmigenden Beschlüsse.
 
 § 34
 1
 
 Wahl der Organe
-Das Obergericht wählt den Präsidenten oder die Präsidentin.
+
+Das Kantonsgericht wählt den Präsidenten oder die Präsidentin.
 
 2
 
 Die Geschäftsleitung wählt den stellvertretenden Präsidenten oder die stellvertretende
 Präsidentin.
 3
-
 Die Amtsdauer beträgt vier Jahre. Die Amtsperiode entspricht derjenigen der erstinstanzlichen Gerichte.
 
 c. Führung
@@ -489,23 +461,19 @@ c. Führung
 Regelung
 
 Die Gruppe kann ergänzende Regelungen für sich und ihre Mitglieder in einem internen
-Beschluss erlassen, der vom Obergericht zu genehmigen ist.
+Beschluss erlassen, der vom Kantonsgericht zu genehmigen ist.
 
 d. Zusätzliche Aufgaben
 
 § 36
-1
 
 Informatik
 
-Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (Orig)» namentlich
+1
+
+Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (ORIG)» namentlich
 a. die Nutzungsrechte für das Intranet,
 b. die einheitliche Erarbeitung von Vorlagen und Textbausteinen.
-
-10
-
-Nr. 262
-
 2
 
 Sie vertritt die Anliegen ihrer Mitglieder betreffend die Software und ihre Anwendung.
@@ -520,13 +488,14 @@ Weitere Aufgaben
 
 1
 
-Die Gruppe kann
-a. sich für die Koordination der Rechtsanwendung unter den Schlichtungsbehörden
-einsetzen,
-b. ... 6
+Die Gruppe kann sich für die Koordination der Rechtsanwendung unter den Schlichtungsbehörden einsetzen.
 2
 
-Das Obergericht ist über Beschlüsse und Absprachen zu informieren.
+Das Kantonsgericht ist über Beschlüsse und Absprachen zu informieren.
+
+10
+
+Nr. 262
 
 4. Gruppe Grundbuch
 a. Zusammensetzung
@@ -545,7 +514,6 @@ b. Organe
 § 39
 
 Organe
-
 Die Organe der Gruppe sind
 a. der Leiter oder die Leiterin Grundbuch,
 b. die Geschäftsleitung,
@@ -558,41 +526,34 @@ Leiter oder Leiterin Grundbuch
 1
 
 Der Leiter oder die Leiterin Grundbuch führt die Gruppe, soweit nicht die Geschäftsleitung zuständig ist.
-
 2
 
 Er oder sie erfüllt insbesondere folgende Aufgaben:
 a. Vorsitz in der Geschäftsleitung,
 b. Wahl des Leiters oder der Leiterin Zentrale Dienste,
-
-6
-
-Aufgehoben durch Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153).
-
-Nr. 262
-
-11
-
 c. personelle Führung der Grundbuchverwalterinnen und -verwalter, des stellvertretenden Leiters oder der stellvertretenden Leiterin Grundbuch und des Leiters oder der
 Leiterin Zentrale Dienste,
 d. Entscheid über den Ressourcenausgleich innerhalb der Gruppe,
 e. Koordination der Einreihung der Angestellten der Grundbuchämter,
 f. Koordination der individuellen Besoldungsanpassung (IBA),
 g. Verantwortung für Controlling und Qualitätsmanagement der Gruppe,
-h. Erarbeitung von Vorschlägen für Gesetzgebung und Reglemente zuhanden des
-Obergerichts,
+h. Erarbeitung von Vorschlägen für Gesetzgebung und Reglemente zuhanden des Kantonsgerichtes,
 i. Koordination des Projektmanagements,
 j. Vertretung der Gruppe nach aussen.
+
 3
 
 Der Leiter oder die Leiterin Grundbuch kann zur Erledigung seiner oder ihrer Aufgaben den stellvertretenden Leiter oder die stellvertretende Leiterin Grundbuch wie auch
 eine Assistenz beiziehen.
 
+Nr. 262
+
+11
+
 § 41
 
 Geschäftsleitung
 a. Zusammensetzung
-
 1
 Die Geschäftsleitung besteht aus dem Leiter oder der Leiterin Grundbuch, den Grundbuchverwalterinnen und -verwaltern und dem Leiter oder der Leiterin Zentrale Dienste.
 2
@@ -610,7 +571,7 @@ c. die Festlegung der Indikatoren für den Leistungsauftrag,
 d. die Zuweisung von Anteilen am Leistungsauftrag und am Globalbudget,
 e. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen
 zu LOG (leistungsorientierte Gerichte),
-f. die vom Obergericht zu genehmigenden Beschlüsse,
+f. die vom Kantonsgericht zu genehmigenden Beschlüsse,
 g. die Berichte zum Geschäftsgang und zu den Finanzen,
 h. die Sicherstellung der einheitlichen Fachanwendung und übergreifender Koordination,
 i. die Festlegung der Zahl der Praktikantenstellen und deren Aufteilung auf die
@@ -618,11 +579,8 @@ Grundbuchämter,
 j. die Koordination der Berufsausbildung für die Lernenden in den Grundbuchämtern,
 k. die allgemeine Behandlung von komplexen Rechtsfragen.
 
-12
-
 § 43
 
-Nr. 262
 Leiter oder Leiterin Zentrale Dienste
 
 1
@@ -643,6 +601,10 @@ i. Dokumentenmanagement und Archivierung,
 j. Leitung von Projekten, Mitarbeit in Projekten,
 k. personelle Führung der Mitarbeiter der Zentralen Dienste.
 
+12
+
+Nr. 262
+
 c. Führung
 
 § 44
@@ -650,7 +612,7 @@ c. Führung
 Regelung
 
 Die Gruppe kann ergänzende Regelungen für sich und ihre Mitglieder in einem internen
-Beschluss erlassen, der vom Obergericht zu genehmigen ist.
+Beschluss erlassen, der vom Kantonsgericht zu genehmigen ist.
 
 d. Zusätzliche Aufgaben
 
@@ -663,27 +625,25 @@ Die Gruppe verwaltet ihren Weiterbildungskredit.
 § 46
 
 Berufsausbildung (Rechtspraktikantinnen und -praktikanten und Lernende)
-Die Gruppe legt die Zahl der Praktikumsstellen fest und teilt sie auf die einzelnen
-Grundbuchämter auf.
+
 1
 
+Die Gruppe legt die Zahl der Praktikumsstellen fest und teilt sie auf die einzelnen
+Grundbuchämter auf.
 2
 
 Sie koordiniert die Berufsausbildung in den Grundbuchämtern.
 
-Nr. 262
-
 § 47
 
-13
 Informatik
-
-1
-
-Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (Orig)» namentlich
+Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (ORIG)» namentlich
 a. die Nutzungsrechte für das Intranet,
 b. die einheitliche Erarbeitung von Vorlagen.
+1
+
 2
+
 Sie vertritt die Anliegen der Grundbuchämter betreffend die Software und ihre Anwendung.
 3
 
@@ -695,12 +655,15 @@ a. Zusammensetzung
 § 48
 
 Mitglieder der Gruppe
-
 Zur Gruppe Konkursämter gehören
 a. das Konkursamt Luzern,
 b. das Konkursamt Kriens,
 c. das Konkursamt Hochdorf,
 d. das Konkursamt Luzern West.
+
+Nr. 262
+
+13
 
 b. Organe
 
@@ -725,14 +688,10 @@ Geschäftsleitung zuständig ist.
 Er oder sie erfüllt insbesondere folgende Aufgaben:
 a. Vorsitz in der Geschäftsleitung,
 b. Vertretung der Gruppe nach aussen.
+
 3
 
 Er oder sie kann einzelne Aufgaben dem stellvertretenden Leiter oder der stellvertretenden Leiterin Gruppe Konkursämter übertragen.
-
-14
-
-Nr. 262
-
 4
 Er oder sie wird durch den stellvertretenden Leiter oder die stellvertretende Leiterin
 Gruppe Konkursämter vertreten.
@@ -741,6 +700,7 @@ Gruppe Konkursämter vertreten.
 
 Geschäftsleitung
 a. Zusammensetzung
+
 Die Geschäftsleitung besteht aus dem Leiter oder der Leiterin Gruppe Konkursämter,
 dem stellvertretenden Leiter oder der stellvertretenden Leiterin Gruppe Konkursämter
 sowie den übrigen Konkursbeamtinnen und -beamten.
@@ -758,7 +718,11 @@ d. die Koordination der individuellen Besoldungsanpassungen (IBA),
 e. das Konzept des internen Kontrollsystems (IKS) und die Ausführungsbestimmungen
 zu LOG (leistungsorientierte Gerichte),
 f. die Koordination der Praktikantenstellen,
-g. die vom Obergericht zu genehmigenden Beschlüsse.
+g. die vom Kantonsgericht zu genehmigenden Beschlüsse.
+
+14
+
+Nr. 262
 
 c. Führung
 
@@ -767,7 +731,7 @@ c. Führung
 Regelung
 
 Die Gruppe kann ergänzende Regelungen für sich und ihre Mitglieder in einem internen
-Beschluss erfassen, der vom Obergericht zu genehmigen ist.
+Beschluss erfassen, der vom Kantonsgericht zu genehmigen ist.
 
 d. Zusätzliche Aufgaben
 
@@ -778,19 +742,17 @@ Berufsausbildung (Rechtspraktikantinnen und -praktikanten und Lernende)
 Die Gruppe koordiniert den Einsatz der Rechtspraktikantinnen und -praktikanten und
 die Berufsausbildung in den Kanzleien.
 
-Nr. 262
-
 § 55
 
-15
 Informatik
 
 1
 
-Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (Orig)» namentlich
+Die Gruppe koordiniert unter Beachtung der fachtechnischen Vorgaben der «Organisation und Informatik Gerichtswesen (ORIG)» namentlich
 a. die Nutzungsrechte für das Intranet,
 b. die einheitliche Anwendung von Vorlagen.
 2
+
 Sie vertritt die Anliegen der Konkursämter betreffend die Software und ihre Anwendung.
 3
 
@@ -809,8 +771,12 @@ Die Abteilungen sind Untereinheiten der Gerichte. Sie sind in ihrer Rechtsprechu
 2
 
 Eine Abteilung besteht aus einem Abteilungspräsidenten oder einer Abteilungspräsidentin und aus mindestens zwei Richterinnen und Richtern.
-3
 
+Nr. 262
+
+15
+
+3
 Die Abteilung muss imstande sein,
 a. die in die Kompetenz einer Abteilung fallenden Verfahren selbständig zu entscheiden,
 b. die in die Kompetenz des Einzelrichters oder der Einzelrichterin fallenden, aus einem oder mehreren Rechtsgebieten oder Verfahren stammenden Gerichtsfälle zu
@@ -826,11 +792,8 @@ Die Geschäftsleitung des Gerichts kann einen leitenden Gerichtsschreiber oder e
 
 Die Gruppe regelt die Voraussetzungen für die Einreihung.
 
-16
-
 § 58
 
-Nr. 262
 b. Anstellungsvoraussetzungen
 
 Für die Anstellung als Gerichtsschreiber oder Gerichtsschreiberin sind ein abgeschlossenes juristisches Studium (Master oder Lizentiat) und in der Regel das Anwaltspatent
@@ -839,28 +802,34 @@ erforderlich.
 § 59
 
 c. Aufgaben
-
-1
-
 Die Gerichtsschreiberinnen und Gerichtsschreiber erfüllen insbesondere folgende Aufgaben:
 a. Protokollführung an Gerichtsverhandlungen,
 b. Erteilen von Rechtsauskünften,
 c. Protokollieren von Klagen (Art. 244 Abs. 1 Schweizerische Zivilprozessordnung
-vom 19. Dezember 2008 7; ZPO) und Gesuchen (Art. 252 Abs. 1 ZPO),
+vom 19. Dezember 2008 4; ZPO) und Gesuchen (Art. 252 Abs. 1 ZPO),
 d. Mitwirken bei der Entscheidfällung mit beratender Stimme,
 e. Motivieren von Entscheiden und Verfügungen,
 f. Mitunterzeichnen von Entscheiden,
 g. Betreuen von Rechtspraktikantinnen und -praktikanten,
-h. Beglaubigungen (nach § 10 Unterabs. b des Beurkundungsgesetzes vom 18. September 1973 8).
-2
+h. Beglaubigungen (nach § 10 Unterabs. b des Beurkundungsgesetzes vom 18. September 1973 5).
+1
 
+2
 Die Gerichte können für die Aufgaben von Absatz 1a–c und e auch Rechtspraktikantinnen und -praktikanten und für die Aufgaben von Absatz 1a und c auch Kanzleiangestellte einsetzen.
 3
-
 Richterinnen und Richter nehmen Aufgaben gemäss Absatz 1b, e und g auch selbständig wahr.
+
+4
+5
+
+SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 255
+
+16
 
 § 60
 
+Nr. 262
 Teilzeitpensen
 
 1
@@ -877,32 +846,21 @@ Richterinnen und Richter, die an zwei Gerichten beziehungsweise an einem Gericht
 und als frei einsetzbare Richterin oder frei einsetzbarer Richter tätig sind, fallen nicht
 unter die Begrenzung der Teilzeitpensen.
 4
-
 Es darf höchstens ein Richter oder eine Richterin gleichzeitig mehr als einer Abteilung
-des Gerichts fest zugewiesen werden. In begründeten Ausnahmefällen kann das Obergericht eine abweichende Regelung gestatten.
-
-7
-8
-
-SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 255
-
-Nr. 262
+des Gerichts fest zugewiesen werden. In begründeten Ausnahmefällen kann das Kantonsgericht eine abweichende Regelung gestatten.
 5
-
-17
 
 Diese Regelung gilt nicht für das Arbeitsgericht und das Zwangsmassnahmengericht.
 
 § 61
 
 Summe der Stellenprozente
-
-1
-
 Die Summe der Stellenprozente umfasst nur die Präsidenten- und Richterstellen, nicht
 die Gerichtsschreiber- und Kanzleistellen.
+1
+
 2
+
 Die Summe der Stellenprozente ist die Obergrenze, welche für die Wahl in ordentliche
 Richterfunktionen zu beachten ist.
 3
@@ -912,21 +870,29 @@ Gruppe geltende Gesamtsumme darf dabei nicht überschritten werden.
 
 § 62
 
-Verhältnis Richterinnen und Richter - Gerichtsschreiberinnen und
+Verhältnis Richterinnen und Richter–Gerichtsschreiberinnen und
 Gerichtsschreiber
+
 1
-Das Verhältnis der Stellenprozente zwischen Richterstellen (ohne Einrechnung der Abteilungspräsidentinnen und -präsidenten) und Gerichtsschreiberstellen soll an den Bezirksgerichten grundsätzlich 1 : 1 betragen.
+
+Das Verhältnis der Stellenprozente zwischen Richterstellen (ohne Einrechnung der Abteilungspräsidentinnen und -präsidenten) und Gerichtsschreiberstellen soll an den Bezirksgerichten grundsätzlich 1:1 betragen.
+
 2
+
 Die Gruppe erstinstanzliche Gerichte kann Abweichungen von bis zu 50 Stellenprozenten pro Gericht selbständig vornehmen. Sie hat dabei die Budgetlimiten zu beachten.
 
 § 63
 
 Ausserordentliche Richterinnen und Richter
 
-Die Gruppe erstinstanzliche Gerichte kann dem Obergericht die Ernennung von ausserordentlichen Richterinnen und Richtern beantragen, wenn
+Die Gruppe erstinstanzliche Gerichte kann dem Kantonsgericht die Ernennung von ausserordentlichen Richterinnen und Richtern beantragen, wenn
 a. Ausfälle mit den frei einsetzbaren Richterinnen und Richtern nicht bewältigt werden
 können,
 b. besondere Umstände vorliegen.
+
+Nr. 262
+
+17
 
 b. Organe
 
@@ -940,15 +906,13 @@ b. die Geschäftsleitung,
 c. das Richterkollegium,
 d. die Abteilungspräsidentinnen und -präsidenten.
 
-18
-
-Nr. 262
-
 § 65
 
 Gerichtspräsident oder Gerichtspräsidentin
 a. Person
+
 1
+
 Gerichtspräsidentinnen und Gerichtspräsidenten sind
 a. am Bezirksgericht Kriens ein Abteilungspräsident oder eine Abteilungspräsidentin
 oder der Präsident oder die Präsidentin des Zwangsmassnahmengerichts,
@@ -956,15 +920,17 @@ b. an den anderen Bezirksgerichten und am Kriminalgericht ein Abteilungspräside
 oder eine Abteilungspräsidentin,
 c. am Arbeitsgericht der Abteilungspräsident oder die Abteilungspräsidentin.
 2
+
 Die Titelbezeichnungen lauten Bezirksgerichtspräsident oder Bezirksgerichtspräsidentin, Kriminalgerichtspräsident oder Kriminalgerichtspräsidentin und Arbeitsgerichtspräsident oder Arbeitsgerichtspräsidentin.
 
 § 66
 
 b. Aufgaben
-Der Gerichtspräsident oder die Gerichtspräsidentin führt das Gericht unter Vorbehalt
-der Kompetenzen der Geschäftsleitung und des Richterkollegiums.
+
 1
 
+Der Gerichtspräsident oder die Gerichtspräsidentin führt das Gericht unter Vorbehalt
+der Kompetenzen der Geschäftsleitung und des Richterkollegiums.
 2
 
 Er oder sie erfüllt namentlich folgende Aufgaben:
@@ -973,13 +939,11 @@ b. Vertretung nach aussen,
 c. personalrechtliche Entscheidungen.
 
 § 67
-1
 
 Geschäftsleitung
 a. Zusammensetzung
-
+1
 Die Geschäftsleitung besteht aus allen Abteilungspräsidentinnen und -präsidenten.
-
 2
 
 Bei Gerichten mit nur einer Abteilung erfüllt der Gerichtspräsident oder die Gerichtspräsidentin die Aufgaben der Geschäftsleitung.
@@ -987,9 +951,15 @@ Bei Gerichten mit nur einer Abteilung erfüllt der Gerichtspräsident oder die G
 § 68
 
 b. Aufgaben
+
 Die Geschäftsleitung ist zuständig für
 a. die Regelung grundsätzlicher organisatorischer Fragen des Gerichtsbetriebs,
 b. die Anstellung und Entlassung von Personal,
+
+18
+
+Nr. 262
+
 c. die Zuweisung von Personal an die Abteilungen,
 d. die Pensenveränderungen von Richterinnen und Richtern während der Amtsdauer,
 e. die befristete Abweichung bei der Zuweisung von Richterinnen und Richtern an die
@@ -1000,11 +970,8 @@ h. die individuellen Besoldungsanpassungen,
 i. die Zuweisung von administrativen Spezialfunktionen an Richterinnen und Richter
 und Gerichtsschreiberinnen und Gerichtsschreiber.
 
-Nr. 262
-
 § 69
 
-19
 Abteilungspräsident oder Abteilungspräsidentin
 
 1
@@ -1015,7 +982,6 @@ Der Abteilungspräsident oder die Abteilungspräsidentin ist in einem Pensum von
 Der Präsident oder die Präsidentin des Zwangsmassnahmengerichts und der Präsident
 oder die Präsidentin des Jugendgerichts haben die Funktion eines Abteilungspräsidenten
 oder einer Abteilungspräsidentin.
-
 3
 
 Der Abteilungspräsident oder die Abteilungspräsidentin führt seine oder ihre Abteilung
@@ -1041,8 +1007,9 @@ Richterkollegium
 
 Das Richterkollegium besteht aus allen fest an das Gericht gewählten Abteilungspräsidentinnen und -präsidenten und Richterinnen und Richtern.
 2
+
 Es ist zuständig für
-a. den Erlass der vom Obergericht zu genehmigenden Geschäftsordnung,
+a. den Erlass der vom Kantonsgericht zu genehmigenden Geschäftsordnung,
 b. die Konstituierung,
 c. die Wahl des Gerichtspräsidenten oder der Gerichtspräsidentin.
 
@@ -1057,8 +1024,12 @@ Die Gerichtspräsidentinnen und -präsidenten und die Abteilungspräsidentinnen 
 2
 
 Für das Gesamtgericht zeichnet der Gerichtspräsident oder die Gerichtspräsidentin einzeln.
-3
 
+Nr. 262
+
+19
+
+3
 Für die Geschäftsleitung zeichnet der Gerichtspräsident oder die Gerichtspräsidentin
 einzeln.
 4
@@ -1067,11 +1038,7 @@ Verfahrensleitende Verfügungen werden vom Verfahrensleiter oder von der Verfahr
 5
 
 Die Abteilungsentscheide werden vom Abteilungspräsidenten oder von der Abteilungspräsidentin beziehungsweise dem präsidierenden Mitglied und einem Gerichtsschreiber oder einer Gerichtsschreiberin unterzeichnet.
-
-20
 6
-
-Nr. 262
 
 Die Kanzlei unterzeichnet die in ihre Kompetenz fallende Korrespondenz zum Inkasso.
 
@@ -1098,12 +1065,13 @@ c. Führung und Organisation der einzelnen Gerichte
 § 73
 
 Bezirksgericht Luzern
+
+1
+
 Das Bezirksgericht Luzern setzt sich zusammen aus
 a. 3 Abteilungen,
 b. 3 Abteilungspräsidentinnen und -präsidenten,
 c. 7–9 Richterinnen und Richtern.
-1
-
 2
 
 Die Summe der Stellenprozente beträgt 990.
@@ -1113,26 +1081,29 @@ Die Summe der Stellenprozente beträgt 990.
 Der für das Jugendgericht zu leistende Aufwand ist in den Absätzen 1 und 2 berücksichtigt.
 
 § 74
-
-Bezirksgericht Kriens
-Das Bezirksgericht Kriens setzt sich zusammen aus
-a. 2 Abteilungen,
-b. 2 Abteilungspräsidentinnen und -präsidenten,
-c. 6–7 Richterinnen und Richtern.
 1
 
-2
-3
+Bezirksgericht Kriens
 
-Die Summe der Stellenprozente beträgt 750.
+Das Bezirksgericht Kriens setzt sich zusammen aus
+a. 2 Abteilungen,
 
-Vier Richterinnen und Richter sind mit einem Jahrespensum von je 25 Prozent in Doppelfunktion für das Zwangsmassnahmengericht tätig.
+20
 
 Nr. 262
 
+b. 2 Abteilungspräsidentinnen und -präsidenten,
+c. 6–7 Richterinnen und Richtern.
+2
+
+Die Summe der Stellenprozente beträgt 750.
+
+3
+
+Vier Richterinnen und Richter sind mit einem Jahrespensum von je 25 Prozent in Doppelfunktion für das Zwangsmassnahmengericht tätig.
+
 § 75
 
-21
 Bezirksgericht Hochdorf
 
 1
@@ -1162,14 +1133,14 @@ Die Summe der Stellenprozente beträgt 870.
 § 77
 
 Arbeitsgericht
-
-1
-
 Das Arbeitsgericht setzt sich zusammen aus
 a. 1 Abteilung,
 b. 1 Abteilungspräsidenten oder 1 Abteilungspräsidentin,
 c. 2 Richterinnen und Richtern.
+1
+
 2
+
 Die Summe der Stellenprozente beträgt 200. Der für die Schlichtungsbehörde Arbeit
 und für die Schlichtungsbehörde Gleichstellung zu leistende Aufwand ist darin berücksichtigt.
 
@@ -1187,8 +1158,11 @@ c. 4 Richterinnen und Richtern.
 
 Die Summe der Stellenprozente beträgt 500.
 
+Nr. 262
+
 § 79
 
+21
 Jugendgericht
 
 Das Bezirksgericht Luzern erfüllt mit seinen Mitteln die Aufgaben des Jugendgerichts.
@@ -1196,16 +1170,14 @@ Das Bezirksgericht Luzern erfüllt mit seinen Mitteln die Aufgaben des Jugendger
 § 80
 
 Zwangsmassnahmengericht
+
+1
+
 Das Zwangsmassnahmengericht setzt sich zusammen aus
 a. 1 Abteilung,
 b. 1 Abteilungspräsidenten oder 1 Abteilungspräsidentin,
 c. 1 Richter oder 1 Richterin.
-1
-
-22
 2
-
-Nr. 262
 
 Die Summe der Stellenprozente beträgt 150.
 
@@ -1222,30 +1194,28 @@ Frei einsetzbare Richterinnen und Richter
 
 Die Gruppe erstinstanzliche Gerichte verfügt über 5–8 frei einsetzbare Richterinnen
 und Richter.
+
 2
 
 Zwei Richterstellen dürfen nicht als Teilzeitstellen ausgestaltet werden.
 
 3
 
-Die Summe der Stellenprozente beträgt 520. 9
+Die Summe der Stellenprozente beträgt 520.
 
 § 82
 
 Geschäftsordnung
-Die Gerichte regeln die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist.
+
+Die Gerichte regeln die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Kantonsgericht zu genehmigen ist.
 
 2. Friedensrichterinnen und -richter
 § 83
-
-Friedensrichterinnen und -richter
-
 1
-
-In jedem Friedensrichterkreis amtet ein Friedensrichter oder eine Friedensrichterin.
-
 2
 
+Friedensrichterinnen und -richter
+In jedem Friedensrichterkreis amtet ein Friedensrichter oder eine Friedensrichterin.
 Die Friedensrichterinnen und -richter vertreten sich gegenseitig.
 
 § 84
@@ -1258,8 +1228,11 @@ b. im Kreis Kriens 50 Stellenprozente,
 c. im Kreis Hochdorf 50 Stellenprozente,
 d. im Kreis Willisau 60 Stellenprozente.
 
+22
+
 § 85
 
+Nr. 262
 Sitz, Kanzlei
 
 1
@@ -1268,14 +1241,6 @@ Soweit möglich ist der Friedensrichter oder die Friedensrichterin räumlich ein
 2
 
 Die Kanzlei des erstinstanzlichen Gerichts kann administrative Aufgaben des Friedensrichters oder der Friedensrichterin erledigen.
-
-9
-
-Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153).
-
-Nr. 262
-
-23
 
 3. Schlichtungsbehörde Miete und Pacht
 a. Aufgabe
@@ -1320,14 +1285,14 @@ Gesamtbehörde
 
 Die Gesamtbehörde nach § 87 beschliesst die Geschäftsordnung.
 
+Nr. 262
+
 § 90
 
+23
 Geschäftsordnung
-Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist.
 
-24
-
-Nr. 262
+Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Kantonsgericht zu genehmigen ist.
 
 4. Schlichtungsbehörde Arbeit
 a. Aufgabe
@@ -1360,6 +1325,7 @@ Präsident oder Präsidentin
 Der Präsident oder die Präsidentin führt die Schlichtungsbehörde.
 
 2
+
 Er oder sie
 a. trifft die personalrechtlichen Entscheidungen,
 b. vertritt die Schlichtungsbehörde nach aussen,
@@ -1375,11 +1341,11 @@ Die Gesamtbehörde nach § 92 beschliesst die Geschäftsordnung.
 
 Geschäftsordnung
 
-Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist.
+Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Kantonsgericht zu genehmigen ist.
+
+24
 
 Nr. 262
-
-25
 
 5. Schlichtungsbehörde Gleichstellung
 a. Aufgabe
@@ -1428,11 +1394,11 @@ Die Gesamtbehörde nach § 97 beschliesst die Geschäftsordnung.
 § 100
 
 Geschäftsordnung
-Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Obergericht zu genehmigen ist.
-
-26
+Die Schlichtungsbehörde regelt die weitere Organisation und die Führung in einer Geschäftsordnung, die vom Kantonsgericht zu genehmigen ist.
 
 Nr. 262
+
+25
 
 B. Nebenbeschäftigungen von Richterinnen
 und Richtern
@@ -1443,26 +1409,20 @@ Art und Umfang der Tätigkeit
 1
 
 Massgebend sind die Bestimmungen der §§ 47–49 der Verordnung zum Personalgesetz
-(Personalverordnung) vom 24. September 2002 10. Für die Mitglieder des Obergerichts
-gilt das Behördengesetz vom 17. November 1970 11.
+(Personalverordnung) vom 24. September 2002 6. Für die Mitglieder des Kantonsgerichtes gilt das Behördengesetz vom 17. November 1970 7.
 2
 
-Das Obergericht kann jederzeit Auskunft über die zeitliche Beanspruchung durch die
-Nebenbeschäftigung verlangen.
+Das Kantonsgericht kann jederzeit Auskunft über die zeitliche Beanspruchung durch
+die Nebenbeschäftigung verlangen.
 
 § 102
-
 Ort der Tätigkeit
-
 Die Nebenerwerbstätigkeit muss in der Regel ausserhalb des Gerichts ausgeübt und von
 der richterlichen Tätigkeit klar getrennt werden.
-
 § 103
 
 Bewilligungsverfahren
-Das Gesuch um Bewilligung der Nebenbeschäftigung ist schriftlich beim Obergericht
-einzureichen. Es hat alle notwendigen Angaben über Art und Gegenstand der Nebenbeschäftigung sowie über den voraussichtlichen Zeitaufwand zu enthalten.
-
+Das Gesuch um Bewilligung der Nebenbeschäftigung ist schriftlich beim Kantonsgericht einzureichen. Es hat alle notwendigen Angaben über Art und Gegenstand der Nebenbeschäftigung sowie über den voraussichtlichen Zeitaufwand zu enthalten.
 1
 
 2
@@ -1488,23 +1448,23 @@ Die Gruppe Schlichtungsbehörden und die Gruppe Konkursämter beschliessen im Ei
 a. freibestimmbare Ausgaben bis 50 000 Franken,
 b. gebundene Ausgaben bis 100 000 Franken.
 
-10
-11
+6
+7
 
 SRL Nr. 52. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 50
 
-Nr. 262
+26
 
 § 105
 
-27
+Nr. 262
 Ausgabenbewilligung mittels Verfügung oder Unterschrift
 
 1
 
-Die Ausgaben der dem Obergericht unterstellten Gruppen werden durch Verfügung der
-zuständigen Stelle bewilligt.
+Die Ausgaben der dem Kantonsgericht unterstellten Gruppen werden durch Verfügung
+der zuständigen Stelle bewilligt.
 2
 
 In folgenden Fällen gilt die Unterzeichnung des Rechnungsbelegs durch die berechtigte
@@ -1519,7 +1479,7 @@ g. Kapitalrückzahlungen und Zahlungen von Zinsen,
 h. interne, nicht pagatorische Verrechnungen.
 3
 
-Das Obergericht kann durch den Erlass von Weisungen weitere Ausnahmen vorsehen.
+Das Kantonsgericht kann durch den Erlass von Weisungen weitere Ausnahmen vorsehen.
 
 § 106
 
@@ -1529,7 +1489,6 @@ Verfügung über Kredite
 
 Über die Bewilligung und die Verwendung einer Ausgabe kann gleichzeitig beschlossen werden.
 2
-
 Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
 
 D. Akten und Akteneinsicht
@@ -1541,28 +1500,27 @@ Geltungsbereich
 1
 
 Die Bestimmungen über die Verwaltung und Aufbewahrung der Akten gelten für das
-Obergericht, die erstinstanzlichen Zivil- und Strafgerichte, die Schlichtungsbehörden
-sowie die vom Obergericht eingesetzten Aufsichtsbehörden und Prüfungskommissionen.
+Kantonsgericht, die erstinstanzlichen Zivil- und Strafgerichte, die Schlichtungsbehörden, die Schätzungskommission nach Enteignungsgesetz und die WildschadenSchätzungskommission sowie die vom Kantonsgericht eingesetzten Aufsichtsbehörden
+und Prüfungskommissionen.
 2
 
 Für die Betreibungs- und Konkursämter ist die Verordnung des Bundesgerichts über
-die Aufbewahrung der Betreibungs- und Konkursakten vom 5. Juni 1996 12 und für das
-Grundbuchwesen die eidgenössische Verordnung betreffend das Grundbuch vom
-22. Februar 1910 13 massgebend.
+die Aufbewahrung der Betreibungs- und Konkursakten vom 5. Juni 1996 8 und für das
 
-12
-13
+8
 
 SR 281.33
-SR 211.432.1
-
-28
 
 Nr. 262
 
+27
+
+Grundbuchwesen die eidgenössische Verordnung betreffend das Grundbuch vom
+22. Februar 1910 9 massgebend.
 3
+
 Für Akten, die sich im Staatsarchiv befinden, gilt das Gesetz über das Archivwesen
-(Archivgesetz) vom 16. Juni 2003 14.
+(Archivgesetz) vom 16. Juni 2003 10.
 
 § 108
 
@@ -1571,6 +1529,7 @@ Als Gerichtsakten gelten die im Verfahren aufgelegten, beigezogenen oder hergest
 1
 
 2
+
 Als Verwaltungsakten gelten
 a. Protokolle und Korrespondenz ausserhalb förmlicher Verfahren und Prozesse,
 b. Personalakten,
@@ -1581,7 +1540,7 @@ f. Stellungnahmen, Vernehmlassungen, Weisungen,
 g. Leistungsaufträge, Statistiken und Rechenschaftsberichte.
 3
 
-Als Dritte gelten Personen und Behörden, die am Verfahren nicht als Partei beziehungsweise Partei- oder Behördenvertreter beteiligt sind.
+Als Dritte gelten Personen und Behörden, die am Verfahren nicht als Partei oder Instanz beziehungsweise Partei- oder Behördenvertreter beteiligt sind.
 
 II. Verwaltung und Aufbewahrung der Akten
 § 109
@@ -1597,24 +1556,33 @@ Aktenauflösung
 Für die Aktenauflösung ist grundsätzlich diejenige Instanz zuständig, bei welcher das
 Verfahren rechtskräftig abgeschlossen wird.
 
-§ 111
+9
 
-Aktenrücksendung
-Nach rechtskräftigem Abschluss des Zivilverfahrens sind die Urkunden (Art. 177 ff.
-ZPO) den Berechtigten in der Regel zurückzugeben.
-1
-
-14
-
+SR 211.432.1
 SRL Nr. 585
 
+10
+
+28
+
+§ 111
+
 Nr. 262
+Aktenrücksendung
 
-29
+1
 
+Nach rechtskräftigem Abschluss des Zivilverfahrens sind die Urkunden (Art. 177 ff.
+ZPO) den Berechtigten in der Regel zurückzugeben.
 2
-Nach rechtskräftigem Abschluss des Strafverfahrens sind die zu den Akten genommenen Originaldokumente den berechtigten gegen Empfangsschein zurückzugeben (Art.
-103 Schweizerische Strafprozessordnung vom 5. Oktober 2007 15, StPO).
+
+Nach rechtskräftigem Abschluss des Strafverfahrens sind die zu den Akten genommenen Originaldokumente den berechtigten gegen Empfangsschein zurückzugeben
+(Art. 103 Schweizerische Strafprozessordnung vom 5. Oktober 2007 11, StPO).
+3
+
+Nach rechtskräftigem Abschluss der Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 (VRG) 12 sind die Parteibelege den Berechtigten in
+der Regel zurückzugeben. Zu den Parteibelegen gehören die Urkunden und Augenscheinsobjekte, nicht aber die Eingaben und Rechtsschriften. Bei Privatpersonen oder
+bei Behörden edierte Originalakten sind zurückzugeben. Fotokopien bleiben in der Regel bei den Gerichtsakten.
 
 § 112
 
@@ -1626,19 +1594,21 @@ Nach rechtskräftigem Abschluss des Verfahrens oder nach Erledigung der Verwaltu
 Beschädigung und Verlust zu schützen.
 2
 
-Die Gerichte führen Archive, die sich in der Regel im Gerichtsgebäude befinden.
+Die Gerichte führen Archive, die sich in der Regel in ihren Räumlichkeiten befinden.
 
 § 113
 
 Aufbewahrungsdauer
-Die Akten der Strafverfahren sind mindestens zum Ablauf der Verfolgungs- und Vollstreckungsverjährung aufzubewahren (Art. 103 Abs. 1 StPO).
 
 1
+
+Die Akten der Strafverfahren sind mindestens bis zum Ablauf der Verfolgungs- und
+Vollstreckungsverjährung aufzubewahren (Art. 103 Abs. 1 StPO).
 
 2
 
 Die Akten der Schlichtungsverfahren und der zivilrechtlichen Summarverfahren sind
-während 15 Jahren, die Akten der übrigen Zivilverfahren und der Verwaltungsverfahren
+während 15 Jahren, die Akten der übrigen Zivilverfahren und der Verfahren nach VRG
 sind während 30 Jahren seit Verfahrensabschluss aufzubewahren.
 3
 
@@ -1654,32 +1624,34 @@ Verwaltungsakten und Buchhaltungsunterlagen sind während 10 Jahren aufzubewahre
 mit folgenden Ausnahmen:
 a. bei Personalakten endet die Aufbewahrung nach 10 Jahren seit Beendigung des
 Dienstverhältnisses,
-b. für Akten nach § 140 Absatz 2e bleiben abweichende Weisungen der kantonalen Finanzkontrolle vorbehalten.
+b. für Akten nach § 108 Absatz 2e bleiben abweichende Weisungen der kantonalen Finanzkontrolle vorbehalten,
+c. beim Kantonsgericht sind die Beschlüsse des Gesamtgerichtes und der Geschäftsleitung in Form von Protokollbänden unbeschränkt aufzubewahren.
+
+11
+12
+
+SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 262
 
 § 114
 
+29
 Anbietepflicht gegenüber dem Staatsarchiv
-Nach Ablauf der Aufbewahrungspflicht sind die Akten dem Staatsarchiv zur Übernahme anzubieten. Lehnt das Staatsarchiv die Übernahme der Akten ab, sind sie zu vernichten.
 
 1
+
+Nach Ablauf der Aufbewahrungspflicht sind die Akten dem Staatsarchiv zur Übernahme anzubieten. Lehnt das Staatsarchiv die Übernahme der Akten ab, sind sie zu vernichten.
 
 2
 
 Das Staatsarchiv kann auch bereits vor Ablauf der Aufbewahrungsfrist um Übernahme
 der Akten ersucht werden.
-
 3
 
 Nach Ablauf von 50 Jahren sind dem Staatsarchiv auf dessen Verlangen unbeschränkt
 aufzubewahrende Akten zu überlassen.
-
-15
-
-SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-30
-
-Nr. 262
 
 III. Akteneinsicht in hängigen Verfahren
 1. Allgemeines
@@ -1697,42 +1669,45 @@ e. der Präsident oder die Präsidentin der Prüfungskommission.
 § 116
 
 Vorgehen bei Begehren um Akteneinsicht
+
 In Strafverfahren gilt Artikel 102 StPO. In den übrigen Verfahren gilt diese Bestimmung
 sinngemäss.
 
 § 117
+
 Kosten
+
 Für Dienstleistungen im Zusammenhang mit dem Akteneinsichtsrecht Dritter können
-Gebühren und Auslagen nach den §§ 36 und 37 der Verordnung des Obergerichts über
-die Verfahrens- und Verwaltungskosten (Kostenverordnung Obergericht) vom 17. Dezember 2010 16 erhoben werden.
+Gebühren und Auslagen nach den §§ 36 und 37 der Verordnung des Kantonsgerichtes
+über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (JustizKostenverordnung) vom 26. März 2013 13 erhoben werden.
+
+13
+
+SRL Nr. 265 (G 2013 116)
+
+30
+
+Nr. 262
 
 2. Strafverfahren
 § 118
 
 Einsichtsrecht
-
 Das Einsichtsrecht richtet sich nach Artikel 101 StPO.
 
 3. Übrige Verfahren
 § 119
 
 Einsichtsrecht
-In den übrigen Verfahren können die Parteien die Akten ab Verfahrensbeginn einsehen.
+In den übrigen Verfahren können die Parteien nach Massgabe des anwendbaren Verfahrensrechts die Akten ab Verfahrensbeginn einsehen.
 1
 
 2
 
 Für andere Behörden und Dritte gilt Artikel 101 Absätze 2 und 3 StPO sinngemäss.
 
-16
-
-SRL Nr. 265 (G 2010 450)
-
-Nr. 262
-
-31
-
 3
+
 Vorbehalten bleiben die Bestimmungen von Staatsverträgen über die internationale
 Rechtshilfe.
 
@@ -1740,46 +1715,44 @@ IV. Akteneinsicht nach Verfahrensabschluss
 § 120
 
 Akteneinsicht
-Das Einsichtsrecht richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach
-dem Datenschutzgesetz vom 2. Juli 1990 17.
+
 1
 
+Das Einsichtsrecht richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach
+dem Datenschutzgesetz vom 2. Juli 1990 14.
 2
-
-Nach rechtskräftiger Erledigung des Verfahrens können Personen die Akten ein-sehen,
+Nach rechtskräftiger Erledigung des Verfahrens können Personen die Akten einsehen,
 wenn sie ein schutzwürdiges Interesse geltend machen können. Insbesondere haben sie
 ein Einsichtsrecht, wenn sie
-a. Vertragspartei waren,
+a. Verfahrenspartei waren,
 b. ein gerichtliches oder administratives Verfahren anstrengen, für das die archivierten
 Akten von Bedeutung sind,
 c. ein wissenschaftliches Interesse (Studien- oder Forschungszweck) nachweisen können; lässt der Bearbeitungszweck die Anonymisierung der Akten nicht zu, müssen
 sich die Berechtigten verpflichten, über die eingesehenen Akten Stillschweigen zu
 bewahren und die gewonnenen Informationen nur zum angegebenen Forschungszweck zu verwenden.
-
 3
 
 Die Einsicht in die Akten ist nicht zu gewähren, wenn ein schutzwürdiges Interesse an
 der Geheimhaltung seitens privater Dritter oder der Öffentlichkeit vorgeht.
 
+14
+
+SRL Nr. 38
+
+Nr. 262
+
 § 121
 
+31
 Entscheid über Akteneinsicht
-Über die Akteneinsicht entscheidet der Präsident oder die Präsidentin der Behörde, die
-für die Aufbewahrung der fraglichen Akten verantwortlich ist.
+
 1
 
+Über die Akteneinsicht entscheidet die Behörde, die für die Aufbewahrung der fraglichen Akten verantwortlich ist.
 2
 
 Befinden sich die Akten in mehreren Archiven, entscheidet die Behörde, welche das
 Verfahren rechtskräftig abgeschlossen hat.
-
-17
-
-SRL Nr. 38
-
-32
-
-Nr. 262
 
 E. Information
 I. Information der Öffentlichkeit
@@ -1787,9 +1760,9 @@ I. Information der Öffentlichkeit
 
 Begriff
 
-Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen gestützt auf Artikel 6 Ziffer 1 der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) 18, Artikel 14 Ziffer 1 des Internationalen Pakts über
-bürgerliche und politische Rechte vom 18. September 1992 (IPBPR) 19, Artikel 30 Absatz 3 Satz 1 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom
-18. April 1999 (BV) 20 sowie auf eidgenössisches oder kantonales Verfahrensrecht eine
+Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen gestützt auf Artikel 6 Ziffer 1 der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) 15, Artikel 14 Ziffer 1 des Internationalen Pakts über
+bürgerliche und politische Rechte vom 18. September 1992 (IPBPR) 16, Artikel 30 Absatz 3 Satz 1 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom
+18. April 1999 (BV) 17 sowie auf eidgenössisches oder kantonales Verfahrensrecht eine
 mündliche Verhandlung durchzuführen ist und die Öffentlichkeit nicht im Einklang mit
 diesen Bestimmungen ausgeschlossen wird.
 
@@ -1809,6 +1782,18 @@ Monats nach Zustelldatum auf der Kanzlei eingesehen werden.
 Urteile und Entscheide können ganz oder teilweise im Internet veröffentlicht werden.
 Sie sind in der Regel zu anonymisieren.
 
+15
+16
+17
+
+SR 0.101
+SR 0.103.2
+SR 101
+
+32
+
+Nr. 262
+
 II. Information der Medien
 § 124
 
@@ -1816,98 +1801,92 @@ Verzeichnis der akkreditierten Journalistinnen und Journalisten
 
 1
 
-Das Obergericht führt ein Verzeichnis der akkreditierten Journalistinnen und Journalisten.
+Das Kantonsgericht führt ein Verzeichnis der akkreditierten Journalistinnen und Journalisten.
 2
 In das Verzeichnis kann sich eintragen lassen, wer die Voraussetzungen von § 125 erfüllt. Vorbehalten bleibt § 129 Absatz 2.
 3
 
-Pro Redaktion werden höchstens zwei Journalistinnen oder Journalisten akkreditiert.
-Ausnahmen sind auf begründetes Gesuch hin möglich.
+Pro Redaktion werden höchstens zwei Journalistinnen oder Journalisten akkreditiert
+(grosse Akkreditierung). Auf begründetes Gesuch hin kann weiteren Redaktionsmitarbeitenden eine eingeschränkte Akkreditierung (kleine Akkreditierung) erteilt werden.
 
-18
-19
-20
+4
 
-SR 0.101
-SR 0.103.2
-SR 101
-
-Nr. 262
+Es besteht kein Anspruch auf Akkreditierung.
 
 § 125
 
-33
 Akkreditierung
 
 1
 
-Das Gesuch um Akkreditierung ist im Internet anzumelden. Die Gesuchstellenden haben eine geschäftliche E-Mail-Adresse anzugeben.
+Das Gesuch um Akkreditierung ist zuerst im Internet anzumelden. Die Gesuchstellenden haben eine geschäftliche E-Mail-Adresse anzugeben.
 2
 
-Mit schriftlichem Gesuch an das Obergericht haben Gesuchstellende zu bestätigen,
-dass sie
+Mit anschliessendem schriftlichem Gesuch an das Kantonsgericht haben Gesuchstellende zu bestätigen, dass sie
 a. – hauptberuflich als Journalistin oder Journalist tätig sind oder
 – nebenberuflich als Journalistin oder Journalist tätig sind und über eine abgeschlossene juristische Ausbildung verfügen,
 b. die vom Schweizer Presserat herausgegebene «Erklärung der Pflichten und Rechte
 der Journalistinnen und Journalisten» anerkennen und
-c. regelmässig über die Rechtspflege der Luzerner Gerichte berichten wollen.
+c. regelmässig über die Rechtspflege der Luzerner Gerichte berichten.
 3
 
-Dem Gesuch um Akkreditierung ist eine vom Medienunternehmen unterzeichnete Anstellungsbestätigung beizulegen.
-
+Dem Gesuch um Akkreditierung sind eine vom Medienunternehmen unterzeichnete
+Anstellungsbestätigung und ein Lebenslauf der gesuchstellenden Person beizulegen.
 4
 
-Das Obergericht kann jederzeit einen Nachweis verlangen, dass die Voraussetzungen
-für eine Akkreditierung noch erfüllt sind. Sind diese nicht mehr erfüllt oder wird der
-Nachweis nicht innert Frist erbracht, kann das Obergericht die Akkreditierung aufheben.
+Das Kantonsgericht kann jederzeit einen Nachweis verlangen, dass die Voraussetzungen für eine Akkreditierung noch erfüllt sind. Sind diese nicht mehr erfüllt oder wird der
+Nachweis nicht innert Frist erbracht, kann das Kantonsgericht die Akkreditierung aufheben.
 
 § 126
 
 Rechte der akkreditierten Journalistinnen und Journalisten
-
 Akkreditierte Journalistinnen und Journalisten haben über die allgemeinen Rechte hinaus Anspruch auf
-a. Bekanntgabe von ausgewählten Dispositiven und begründeten Entscheiden; für die
-Auswahl der Entscheide ist die Abteilungspräsidentin oder der Abteilungspräsident
-zuständig,
+a. Bekanntgabe von ausgewählten Entscheiden und allfälligen weiteren Akten; für die
+Auswahl ist die Abteilungspräsidentin oder der Abteilungspräsident zuständig,
 b. Einladung zu Medienkonferenzen und weiteren Veranstaltungen, zu denen Medien
 eingeladen werden.
+
+1
+
+Nr. 262
+
+33
+
+2
+Nur Journalistinnen und Journalisten mit grosser Akkreditierung erhalten Zugang zum
+Medienraum im Internet.
 
 § 127
 
 Anforderungen an die Berichterstattung
-
-1
-
 Die Berichterstattung soll in sachlicher, angemessener und ausgewogener Weise erfolgen. Sie hat auf die Persönlichkeitsrechte und weitere schutzwürdige Interessen der Beteiligten gebührend Rücksicht zu nehmen, insbesondere bei der Nennung der Namen.
+1
 
 2
 
 Jede Art von Vorverurteilung, unnötiger Blossstellung oder suggestiver Berichterstattung ist zu vermeiden.
 3
 Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über den Datenschutz vom
-19. Juni 1992 21.
-
-21
-
-SR 235.1
-
-34
+19. Juni 1992 18.
 
 § 128
 
-Nr. 262
 Weitere Pflichten der akkreditierten Journalistinnen und Journalisten
-
-1
-
 Akkreditierte Journalistinnen und Journalisten haben das Passwort für den Medienraum
 geheim zu halten. Es darf nicht weitergegeben werden.
+
+1
 
 2
 
 Akkreditierte Journalistinnen und Journalisten, die nicht mehr über die Rechtspflege
 der Luzerner Gerichte berichten oder das Medienunternehmen verlassen, haben dies
-dem Obergericht zu melden.
+dem Kantonsgericht unverzüglich zu melden.
+3
+
+Akkreditierte Journalistinnen und Journalisten sind verpflichtet, die vom Schweizer
+Presserat herausgegebene «Erklärung der Pflichten und Rechte der Journalistinnen und
+Journalisten» einzuhalten.
 
 § 129
 
@@ -1916,16 +1895,15 @@ Sanktionen
 1
 
 Akkreditierte Journalistinnen und Journalisten, die gegen die Vorschriften der §§ 127
-und 128 verstossen, können verwarnt werden.
-
+oder 128 verstossen, können verwarnt werden.
 2
 
-Im Wiederholungsfall oder in schweren Fällen kann die Akkreditierung vorübergehend oder für immer entzogen werden.
-
+Im Wiederholungsfall oder in schweren Fällen kann die Akkreditierung vorübergehend
+oder für immer entzogen werden.
 3
 
 Entscheide betreffend Akkreditierung und Sanktionen können innert 30 Tagen mit
-Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
+Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden.
 
 § 130
 
@@ -1933,21 +1911,33 @@ Informationsbeauftragter oder Informationsbeauftragte
 
 1
 
-Das Obergericht bestimmt einen Informationsbeauftragten oder eine Informationsbeauftragte für das kantonale Gerichtswesen.
+Das Kantonsgericht bestimmt einen Informationsbeauftragten oder eine Informationsbeauftragte für das kantonale Gerichtswesen.
 2
 
 Der oder die Informationsbeauftragte ist erste Ansprechperson für Journalistinnen und
 Journalisten. Er oder sie erteilt Auskünfte allgemeiner Natur, leitet andere Anfragen an
-die fachlich zuständige Stelle weiter, koordiniert die Medienmitteilungen sowie die Veröffentlichung von Entscheiden im Medienraum des Internets und informiert bei Bedarf
-über Veränderungen im Gerichtswesen.
+die fachlich zuständige Stelle weiter, koordiniert die Medienarbeit sowie die Veröffent18
+
+SR 235.1
+
+34
+
+Nr. 262
+
+lichungen von Entscheiden und Medienmitteilungen im Medienraum und informiert bei
+Bedarf über Veränderungen im Gerichtswesen.
+3
+
+Gelangen Medienanfragen direkt an andere Stellen im Gerichtswesen, sind die Journalistinnen und Journalisten an den Informationsbeauftragten oder die Informationsbeauftragte zu verweisen.
 
 III. Publikationen
 § 131
 
 Fachpublikationen
-Über die Publikation von Gerichtsentscheiden in den «Luzerner Gerichts- und Verwaltungsentscheiden» (LGVE) entscheidet das Obergericht.
 
 1
+
+Über die Publikation von Gerichtsentscheiden in den «Luzerner Gerichts- und Verwaltungsentscheiden» (LGVE) entscheidet das Kantonsgericht.
 
 2
 
@@ -1961,23 +1951,20 @@ a. der Entscheid infolge der Anonymisierung nicht mehr verständlich wäre,
 b. ein überwiegendes öffentliches Interesse an einer nicht anonymisierten Publikation
 besteht.
 
-Nr. 262
-
-35
-
 F. Bezeichnung der Entscheidungen
 § 132
 
 Entscheidungen der Schlichtungsbehörden
 
 Es werden folgende Bezeichnungen verwendet:
-a. im Verfahren nach Artikel 210 f. ZPO: Urteilsvorschlag, 22
+a. im Verfahren nach Artikel 210 f. ZPO: Urteilsvorschlag,
 b. im Verfahren nach Artikel 212 ZPO: Urteil.
 
 § 133
 
 Entscheidungen der Gerichte
-a. Verfahren nach ZPO und VRG 23
+a. Verfahren nach ZPO
+
 1
 Als Urteil bezeichnet werden die materiellen Endentscheide
 a. im ordentlichen Verfahren,
@@ -1985,13 +1972,20 @@ b. im vereinfachten Verfahren,
 c. im Scheidungsverfahren (inkl. Abänderungs-, Eheungültigkeits- und Ehetrennungsverfahren),
 d. im Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft,
 e. im Berufungsverfahren,
-f. im Beschwerdeverfahren und im Revisionsverfahren, wenn das Obergericht in der
-Sache neu entscheidet,
-g. im Verwaltungsgerichtsbeschwerdeverfahren.
+
+Nr. 262
+f.
+
+35
+
+im Beschwerdeverfahren und im Revisionsverfahren, wenn das Kantonsgericht in
+der Sache neu entscheidet.
+
 2
 
 Alle übrigen materiellen und prozessualen End- und Zwischenentscheide werden als
 Entscheid bezeichnet.
+
 3
 
 Die prozessleitenden Verfügungen werden als Verfügung bezeichnet.
@@ -1999,70 +1993,50 @@ Die prozessleitenden Verfügungen werden als Verfügung bezeichnet.
 § 134
 
 b. Verfahren nach StPO
+
 Die Bezeichnung der Entscheide richtet sich nach Artikel 80 Absatz 1 StPO.
 
-G. Schlussbestimmungen
 § 135
+
+c. Verfahren nach VRG
+
+1
+
+Als Urteil bezeichnet werden die materiellen und formellen Endentscheide.
+
+2
+
+Als Verfügung bezeichnet werden Zwischenentscheide und Erledigterklärungen.
+
+G. Schlussbestimmungen
+§ 136
 
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-a. Verordnung über die Prüfung der Amtsgerichtsschreiber vom 26. Mai 1975 24,
-b. Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht
-vom 3. Februar 1994 25,
-22
-23
-24
+a. Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivilund Strafsachen (Verordnung zum OGB) vom 17. Dezember 2010 19,
+b. Reglement über die Nebenbeschäftigung hauptamtlicher Verwaltungsrichterinnen
+und -richter vom 12. Februar 1997 20,
+c. Verordnung über die Verwaltung und Aufbewahrung von Akten durch das Verwaltungsgericht und die seiner Aufsicht unterstellten Schätzungskommissionen vom
+3. November 2004 21.
 
-Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Juli 2012 (G 2012 153).
-SRL Nr. 40
-G 1975 121 (SRL Nr. 62)
+19
+20
+21
+
+G 2010 415 (SRL Nr. 262)
+G 1997 90 (SRL Nr. 42a)
+G 2004 469 (SRL Nr. 47)
 
 36
 
+§ 137
+
 Nr. 262
-
-c. Verordnung über die Verwaltung und Aufbewahrung von gerichtlichen Akten vom
-19. Dezember 2003 26,
-d. Reglement über die Information durch die Zivil- und Strafgerichte vom 26. November 2004 27,
-e. Geschäftsordnung für das Kriminalgericht vom 25. September 1989 28,
-f. Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und richter vom 11. November 1996 29,
-g. Verordnung des Obergerichts betreffend die Kontrolle der Amtsstatthalterämter
-durch die Staatsanwaltschaft vom 14. Juli 1958 30,
-h. Reglement über die Organisation der Strafverfolgungsbehörden vom 29. Juni
-2006 31,
-i. Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes vom 15. Februar 1999 32,
-j. Verordnung betreffend die Kontrolle der Jugendanwaltschaft durch die Staatsanwaltschaft vom 20. Februar 1987 33,
-k. Verordnung über psychiatrische und aussagepsychologische Gutachten im Strafverfahren vom 8. Januar 2002 34.
-
-§ 136
-
 Inkrafttreten
 
-Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Juni 2013 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 17. Dezember 2010
-Im Namen des Obergerichts
-Der Präsident: Kurt Boesch
-Die Generalsekretärin: Ruth Aregger
-
-25
-
-G 1994 57 (SRL Nr. 211)
-G 2004 11 (SRL Nr. 262)
-27
-G 2004 601 (SRL Nr. 262a)
-28
-G 1989 323 (SRL Nr. 266a)
-29
-G 1996 329 (SRL Nr. 269)
-30
-SRL Nr. 306
-31
-G 2006 205 (SRL Nr. 308)
-32
-G 1999 22 (SRL Nr. 309a)
-33
-G 1987 82 (SRL Nr. 313)
-34
-G 2002 12 (SRL Nr. 315)
-26
+Luzern, 26. März 2013
+Im Namen des Kantonsgerichtes
+Der Präsident: Andreas Korner
+Die stv. Generalsekretärin: Carmen Zimmermann
