@@ -1,264 +1,875 @@
 ---
 jurisdiction: "BE"
 number: "833.21"
-title: "Gesetz über die Einigungsämter"
+title: "Gesetz über das Einigungsamt"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/103965/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/103976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19988"
 format: "pdf"
 ---
 
+1
+
 833.21
-7. Februar 1978
 
 Gesetz
-über die Einigungsämter
+über das Einigungsamt * (EAG)
+vom 07.02.1978 (Stand 01.06.2013)
+
 Der Grosse Rat des Kantons Bern,
-in Ausführung der Artikel 30–35 des Bundesgesetzes vom 18. Juni 1914 über die Arbeit in den Fabriken
-[SR 821.41],
+in Ausführung der Artikel 30–35 des Bundesgesetzes vom 18. Juni 1914 über
+die Arbeit in den Fabriken1),
 auf Antrag des Regierungsrates,
 beschliesst:
-I. Aufgaben und Zuständigkeit der Einigungsämter
-Art. 1
+
+1 Aufgaben und Zuständigkeiten des Einigungsamts *
+Art. 1 *
 Aufgaben
-1 Das Einigungsamt hat Kollektivstreitigkeiten zwischen Arbeitgebern und Arbeitnehmern über das
-
-Arbeitsverhältnis durch Vermittlung beizulegen. Sofern zwischen den Parteien kein Gesamtarbeitsvertrag
-besteht, wirkt das Einigungsamt im Rahmen seiner Vermittlungstätigkeit auf den Abschluss eines solchen
+1
+Das Einigungsamt hat Kollektivstreitigkeiten zwischen Arbeitgebern und
+Arbeitnehmern über das Arbeitsverhältnis durch Vermittlung beizulegen. Sofern
+zwischen den Parteien kein Gesamtarbeitsvertrag besteht, wirkt das Einigungsamt im Rahmen seiner Vermittlungstätigkeit auf den Abschluss eines solchen
 hin.
-2 Auf Begehren beider Parteien entscheidet es über Kollektivstreitigkeiten durch Schiedsspruch.
-3 Das Einigungsamt behandelt Kollektivstreitigkeiten auf Begehren der Parteien oder von Amtes wegen.
+2
 
-Es darf erst angerufen werden, wenn direkte Verhandlungen zwischen den Parteien gescheitert sind.
+Auf Begehren beider Parteien entscheidet es über Kollektivstreitigkeiten
+durch Schiedsspruch.
+3
+
+Das Einigungsamt behandelt Kollektivstreitigkeiten auf Begehren der Parteien
+oder von Amtes wegen. Es darf erst angerufen werden, wenn direkte Verhandlungen zwischen den Parteien gescheitert sind.
 Art. 2
 Kollektivstreitigkeiten
-Als Kollektivstreitigkeiten gelten Auseinandersetzungen über die Gestaltung von Arbeitsbedingungen
-zwischen einzelnen oder mehreren Arbeitgebern oder deren Verbänden einerseits und
-Arbeitnehmerverbänden oder Gruppen von Arbeitnehmern andererseits.
+1
+Als Kollektivstreitigkeiten gelten Auseinandersetzungen über die Gestaltung
+von Arbeitsbedingungen zwischen einzelnen oder mehreren Arbeitgebern oder
+deren Verbänden einerseits und Arbeitnehmerverbänden oder Gruppen von
+Arbeitnehmern andererseits.
+
+1)
+
+SR 821.41
+* Änderungstabellen am Schluss des Erlasses
+1978 d 33 | f 32
+
+833.21
+
+2
+
 Art. 3
 Vorbehalt
-1 Haben Arbeitgeber oder Arbeitnehmer oder ihre Verbände vertraglich eine Einigungs- oder Schiedsstelle
+1
+Haben Arbeitgeber oder Arbeitnehmer oder ihre Verbände vertraglich eine Einigungs- oder Schiedsstelle vorgesehen, so ist diese für die Beilegung der
+Kollektivstreitigkeit zuständig. Scheitern die Verhandlungen vor der vertraglichen Einigungsstelle, so kann das Einigungsamt angerufen werden. *
+2
 
-vorgesehen, so ist diese für die Beilegung der Kollektivstreitigkeit zuständig. Scheitern die Verhandlungen
-vor der vertraglichen Einigungsstelle, so kann das Einigungsamt angerufen werden.
-2 Vorbehalten bleibt die Zuständigkeit der ordentlichen Zivilgerichte und der eidgenössischen
+Vorbehalten bleibt die Zuständigkeit der ordentlichen Zivilgerichte und der eidgenössischen Einigungsstelle. *
 
-Einigungsstelle.
-II. Organisation und Zusammensetzung der Einigungsämter
-Art. 4
-Einigungsämter und Zusammensetzung [Fassung vom 28. 3. 2006]
-1 In jeder der fünf Verwaltungsregionen des Kantons besteht ein Einigungsamt. [Fassung vom 28. 3. 2006]
-2 Jedes Einigungsamt besteht aus einem Präsidenten und vier Mitgliedern. Ausserdem werden für den
+2 Organisation und Zusammensetzung des Einigungsamts *
+Art. 4 *
+Einigungsamt, Zusammensetzung und Spruchkörper *
+1
+Für das ganze Kantonsgebiet besteht ein Einigungsamt. *
+2
 
-Präsidenten und jedes Mitglied je zwei Ersatzmitglieder gewählt. [Fassung vom 23. 6. 2003]
-3 ... [Aufgehoben am 28. 3. 2006]
+Es setzt sich zusammen aus einem Präsidenten, einem Vizepräsidenten sowie acht Mitgliedern.
+3
 
-Art. 5
+Ein Mitglied des Präsidiums sowie zwei Mitglieder müssen französischer Muttersprache sein.
+4
+
+Das Einigungsamt entscheidet in Dreierbesetzung.
+
+Art. 5 *
 Wählbarkeitsvoraussetzungen
-1 Der Präsident, seine Stellvertreter, die Mitglieder sowie die Ersatzmitglieder müssen in der jeweiligen
+1
+Wählbar sind alle Personen, die in kantonalen Angelegenheiten stimmberechtigt sind. *
+2
 
-Verwaltungsregion [Fassung vom 28. 3. 2006] wohnen und in kantonalen Angelegenheiten stimmberechtigt
-sein. [Fassung vom 23. 6. 2003]
-2 Der Präsident und seine Stellvertreter müssen Inhaber des bernischen Fürsprecher- oder
+Der Präsident sowie der Vizepräsident müssen über ein Anwaltspatent oder
+das bernische Notariatspatent verfügen. *
+3
 
-Notariatspatentes sein.
-3 Die Mitglieder und Ersatzmitglieder setzen sich paritätisch aus Arbeitgebern und Arbeitnehmern
-
-zusammen.
+Die Mitglieder setzen sich paritätisch aus Arbeitgebern sowie aus Arbeitnehmern zusammen.
 Art. 6
 Wahl
-1 Der Präsident, sein Stellvertreter, die Mitglieder und die Ersatzmitglieder der Einigungsämter werden
+1
+Das Präsidium und die Mitglieder des Einigungsamts werden vom Regierungsrat für eine Amtsdauer von vier Jahren gewählt. *
+2
 
-vom Regierungsrat für eine Amtsdauer von vier Jahren gewählt.
-2 Sie sind nach Ablauf der Amtsdauer wiederwählbar und treten auf das Ende des Jahres zurück, in dem
+Sie sind nach Ablauf der Amtsdauer wiederwählbar und treten auf das Ende
+des Jahres zurück, in dem sie das 70. Altersjahr vollenden. *
+3
 
-sie das 65. Altersjahr vollenden.
-3 Die Wahl erfolgt auf Vorschlag der kantonalen Spitzenverbände der Arbeitgeber und Arbeitnehmer.
+Die Wahl erfolgt auf Vorschlag der kantonalen Spitzenverbände der Arbeitgeber und Arbeitnehmer.
 
-Art. 7
+3
+
+833.21
+
+Art. 7 *
 Verlust der Wählbarkeitsvoraussetzungen
-1 Verliert ein Mitglied des Einigungsamtes nachträglich die Wählbarkeitsvoraussetzungen, so scheidet es
+1
+Verliert ein Mitglied des Einigungsamtes nachträglich die Wählbarkeitsvoraussetzungen, so scheidet es aus dem Einigungsamt aus.
+2
 
-aus dem Einigungsamt aus.
-2 Die Abberufung eines Mitgliedes aufgrund des Gesetzes über das Dienstverhältnis der
-
-Behördemitglieder und des Personals der bernischen Staatsverwaltung [Aufgehoben, jetzt Personalgesetz
-vom 16. 9. 2004; BSG 153.01] bleibt vorbehalten.
+Die Abberufung eines Mitgliedes aufgrund des Personalgesetzes vom 16.
+September 2004 (PG)1) bleibt vorbehalten.
 Art. 8
-Sekretär
-1 Der Regierungsrat wählt den Sekretär des Einigungsamtes und dessen Stellvertreter auf Vorschlag des
+Sekretariat *
+1
+Die zuständige Stelle der Volkswirtschaftsdirektion führt das Sekretariat. *
+Art. 9 *
 
-Präsidenten.
-2 Wählbar als Sekretär ist jede Person, die zum Mitglied des Einigungsamtes gewählt werden kann.
+…
 
-Art. 9
-... [Aufgehoben am 28. 3. 2006]
-III. Vermittlungsverfahren
-Art. 10
-Örtliche Zuständigkeit
-1 Für die Beilegung einer Kollektivstreitigkeit ist das Einigungsamt zuständig, in dessen Verwaltungsregion
+3 Vermittlungsverfahren *
+Art. 10 *
 
-[Fassung vom 28. 3. 2006] sich die Mehrheit der betroffenen Arbeitsplätze befindet. [Fassung vom 23. 6.
-2003]
-2 Verneint der Präsident des Einigungsamtes die örtliche Zuständigkeit, so bestimmt die
+…
 
-Volkswirtschaftsdirektion das zuständige Einigungsamt.
 Art. 11
 Anrufung
-1 Das Einigungsamt wird durch schriftliches Gesuch angerufen, das die Parteien bezeichnet und die
+1
+Das Einigungsamt wird durch schriftliches Gesuch angerufen, das die Parteien bezeichnet und die Begehren nennt. *
+2
 
-Begehren nennt.
-2 Der Präsident gibt der Gegenpartei vom Eingang des Gesuchs umgehend Kenntnis.
-
+Der Präsident gibt der Gegenpartei vom Eingang des Gesuchs umgehend
+Kenntnis.
 Art. 12
 Vorverfahren
-Der Präsident versucht zunächst allein, die Parteien zu einigen. Zu diesem Zweck lädt er die Parteien zu
-einer formlosen Besprechung ein.
+1
+Der Präsident versucht zunächst allein, die Parteien zu einigen. Zu diesem
+Zweck lädt er die Parteien zu einer formlosen Besprechung ein.
 Art. 13
 Einberufung
-1 Kann der Präsident die Parteien nicht einigen, so beruft er das Einigungsamt umgehend ein.
+1
+Kann der Präsident die Parteien nicht einigen, so beruft er das Einigungsamt
+umgehend ein. *
+2
 
-2 Er bestimmt, wer als Mitglied amtet. Nach Möglichkeit sind solche Mitglieder auszuwählen, die mit dem
+Er bestimmt, wer als Mitglied amtet. Nach Möglichkeit sind solche Mitglieder
+auszuwählen, die mit dem Berufszweig vertraut sind, welchem die Parteien angehören. Bei der Bestimmung der Mitglieder ist zudem die Parität der Arbeitgeber und Arbeitnehmer zu beachten.
+3
 
-Berufszweig vertraut sind, welchem die Parteien angehören. Bei der Bestimmung der Mitglieder ist zudem
-die Parität der Arbeitgeber und Arbeitnehmer zu beachten.
-3 Für den Ausstand und die Ablehnung der Mitglieder des Einigungsamtes sind die Artikel 47 bis 51 der
+Für den Ausstand und die Ablehnung sind die Artikel 47 bis 51 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO) 2) sinngemäss anwendbar. *
 
-Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO) [SR 272] sinngemäss anwendbar.
-[Fassung vom 11. 6. 2009] Das Einigungsamt wird nötigenfalls von der Volkswirtschaftsdirektion durch
-Mitglieder benachbarter Einigungsämter ergänzt.
+1)
+2)
+
+BSG 153.01
+SR 272
+
+833.21
+
+4
+
 Art. 14
 Säumnis der Mitglieder
-1 Mitglieder und Ersatzmitglieder, welche ohne genügende rechtzeitige Entschuldigung den Sitzungen
+1
+Mitglieder, welche ohne genügende rechtzeitige Entschuldigung den Sitzungen fernbleiben oder sich nicht rechtzeitig dazu einfinden, können durch den
+Präsidenten mit einer Busse von 20 bis 100 Franken bestraft werden. *
+2
 
-fernbleiben oder sich nicht rechtzeitig dazu einfinden, können durch den Präsidenten mit einer Busse von
-20 bis 100 Franken bestraft werden.
-2 Entschuldigt sich das Mitglied nachträglich hinreichend, so kann die Busse ganz oder teilweise
-
-aufgehoben werden.
+Entschuldigt sich das Mitglied nachträglich hinreichend, so kann die Busse
+ganz oder teilweise aufgehoben werden.
 Art. 15
 Säumnis der Parteien
-1 Die vom Einigungsamt vorgeladenen Parteien sind bei einer Ordnungsbusse von 20 bis 200 Franken, im
+1
+Die vom Einigungsamt vorgeladenen Parteien sind bei einer Ordnungsbusse
+von 20 bis 200 Franken, im Wiederholungsfall bis 500 Franken, verpflichtet,
+persönlich zu erscheinen, zu verhandeln und Auskunft zu erteilen. *
+2
 
-Wiederholungsfall bis 500 Franken, verpflichtet, persönlich zu erscheinen, zu verhandeln und Auskunft zu
-erteilen.
-2 Erscheint eine Partei zu einer Verhandlung trotz zweimaliger formgerechter Ladung nicht, so gilt dies als
-
-förmliche Weigerung, an der Verhandlung teilzunehmen.
+Erscheint eine Partei zu einer Verhandlung trotz zweimaliger formgerechter
+Ladung nicht, so gilt dies als förmliche Weigerung, an der Verhandlung teilzunehmen.
 Art. 16
 Grundsätze des Verfahrens
-1 Die Verhandlungen vor dem Einigungsamt sind öffentlich. Aus wichtigen Gründen kann der Präsident
+1
+Die Verhandlungen vor dem Einigungsamt sind öffentlich. Aus wichtigen
+Gründen kann der Präsident die Öffentlichkeit ausschliessen. *
+2
 
-die Öffentlichkeit ausschliessen.
-2 Für das Verfahren ist die Schweizerische Zivilprozessordnung [SR 272] sinngemäss anwendbar.
+Für das Verfahren ist die Schweizerische Zivilprozessordnung1) sinngemäss
+anwendbar. Zur Vertretung der Parteien sind auch ständige Mitarbeiter der
+betreffenden Arbeitgeber- und Arbeitnehmerverbände sowie Mitarbeiter in
+leitender Stellung der beteiligten Arbeitgeber zugelassen. *
+3
 
-[Fassung vom 11. 6. 2009] Zur Vertretung der Parteien sind auch ständige Mitarbeiter der betreffenden
-Arbeitgeber- und Arbeitnehmerverbände sowie Mitarbeiter in leitender Stellung der beteiligten Arbeitgeber
-zugelassen.
-3 Zur Wahrung berechtigter Interessen der einen oder anderen Partei kann das Einigungsamt das
-
-Akteneinsichtsrecht beschränken.
+Zur Wahrung berechtigter Interessen der einen oder anderen Partei kann das
+Einigungsamt das Akteneinsichtsrecht beschränken.
 Art. 17
 Verfahrensablauf
+1
 Kommt die Einigungsverhandlung zustande, so wird nach folgenden Grundsätzen verfahren:
-1. Die Parteien stellen und begründen ihre Anträge; sie haben das Recht zu einem zweiten Vortrag.
-2. Das Einigungsamt formuliert in geheimer Beratung den Vermittlungsvorschlag und eröffnet ihn
-den Parteien mündlich oder schriftlich.
-3. Erachtet das Einigungsamt vor der Formulierung seines Vermittlungsvorschlags weitere
-Abklärungen für notwendig, so trifft es die erforderlichen Beweismassnahmen und setzt
-möglichst rasch eine weitere Verhandlung an.
+1.
+
+Die Parteien stellen und begründen ihre Anträge; sie haben das Recht zu
+einem zweiten Vortrag.
+2. * Das Einigungsamt formuliert in geheimer Beratung den Vermittlungsvorschlag und eröffnet ihn den Parteien mündlich oder schriftlich.
+3. * Erachtet das Einigungsamt vor der Formulierung seines Vermittlungsvorschlags weitere Abklärungen für notwendig, so trifft es die erforderlichen
+Beweismassnahmen und setzt möglichst rasch eine weitere Verhandlung
+an.
+1)
+
+SR 272
+
+5
+
+833.21
+
 Art. 18
 Stellungnahme zum Vorschlag
-1 Die Parteien können den Vermittlungsvorschlag sofort annehmen oder ablehnen; sie können auch
+1
+Die Parteien können den Vermittlungsvorschlag sofort annehmen oder ablehnen; sie können auch verlangen, dass ihnen zur Abgabe ihrer endgültigen Erklärung eine angemessene Frist angesetzt wird; diese kann erstreckt werden.
+2
 
-verlangen, dass ihnen zur Abgabe ihrer endgültigen Erklärung eine angemessene Frist angesetzt wird;
-diese kann erstreckt werden.
-2 Nichtablehnung innerhalb dieser Frist gilt als Annahme.
+Nichtablehnung innerhalb dieser Frist gilt als Annahme.
 
 Art. 19
 Protokollführung
+1
+Über die Verhandlungen wird ein Protokoll geführt, in das die Zusammensetzung des Einigungsamtes, die Anträge der Parteien, der Gang der Verhandlungen sowie der Vermittlungsvorschlag aufzunehmen sind. *
+2
 
-1 Über die Verhandlungen wird ein Protokoll geführt, in das die Zusammensetzung des Einigungsamtes,
+Jeder Partei wird ein Doppel des Vermittlungsvorschlages abgegeben beziehungsweise zugestellt.
+3
 
-die Anträge der Parteien, der Gang der Verhandlungen sowie der Vermittlungsvorschlag aufzunehmen
-sind.
-2 Jeder Partei wird ein Doppel des Vermittlungsvorschlages abgegeben beziehungsweise zugestellt.
-3 Die Protokolle werden vom Sekretär des Einigungsamtes aufbewahrt.
+Die Protokolle werden vom Sekretariat des Einigungsamtes aufbewahrt. *
 
 Art. 20
 Veröffentlichung
-1 Das Einigungsamt orientiert die Öffentlichkeit in geeigneter Weise über die Weigerung einer oder beider
+1
+Das Einigungsamt orientiert die Öffentlichkeit in geeigneter Weise über die
+Weigerung einer oder beider Parteien, an den Verhandlungen teilzunehmen, zu
+verhandeln oder den Vermittlungsvorschlag anzunehmen. *
+2
 
-Parteien, an den Verhandlungen teilzunehmen, zu verhandeln oder den Vermittlungsvorschlag
-anzunehmen.
-2 Auf Begehren beider Parteien können Vermittlungsvorschläge, die zu einer Einigung geführt haben,
-
-veröffentlicht werden.
+Auf Begehren beider Parteien können Vermittlungsvorschläge, die zu einer
+Einigung geführt haben, veröffentlicht werden.
 Art. 21
 Friedenspflicht
-1 Während der Dauer des Vermittlungsverfahrens besteht für die beteiligten Arbeitgeber und
+1
+Während der Dauer des Vermittlungsverfahrens besteht für die beteiligten
+Arbeitgeber und Arbeitnehmer und deren Verbände die Pflicht, den Arbeitsfrieden zu wahren und sich jeder Kampfmassnahme zu enthalten.
+2
 
-Arbeitnehmer und deren Verbände die Pflicht, den Arbeitsfrieden zu wahren und sich jeder
-Kampfmassnahme zu enthalten.
-2 Diese Friedenspflicht beginnt mit der Mitteilung an die Gegenpartei, dass das Einigungsamt angerufen
+Diese Friedenspflicht beginnt mit der Mitteilung an die Gegenpartei, dass das
+Einigungsamt angerufen wurde. Handelt das Einigungsamt von Amtes wegen,
+so beginnt die Friedenspflicht mit der entsprechenden Mitteilung an die Parteien. *
+3
 
-wurde. Handelt das Einigungsamt von Amtes wegen, so beginnt die Friedenspflicht mit der
-entsprechenden Mitteilung an die Parteien.
-3 Die Parteien sind verpflichtet, das Einigungsamt und die Gegenpartei unverzüglich, schriftlich über die
+Die Parteien sind verpflichtet, das Einigungsamt und die Gegenpartei unverzüglich, schriftlich über die Ablehnung des Vermittlungsvorschlages zu orientieren. Mit dieser Orientierung endet die Friedenspflicht.
+4
 
-Ablehnung des Vermittlungsvorschlages zu orientieren. Mit dieser Orientierung endet die Friedenspflicht.
-4 Verletzungen der Friedenspflicht werden vom Einigungsamt festgestellt und in geeigneter Weise
+Verletzungen der Friedenspflicht werden vom Einigungsamt festgestellt und in
+geeigneter Weise veröffentlicht, wenn die fehlbare Partei von ihrem Verhalten
+nicht absteht.
 
-veröffentlicht, wenn die fehlbare Partei von ihrem Verhalten nicht absteht.
-5 Die in Gesamtarbeitsverträgen vorgesehenen Sanktionen für die Verletzung der Friedenspflicht bleiben
+833.21
 
-vorbehalten.
+6
+
+5
+
+Die in Gesamtarbeitsverträgen vorgesehenen Sanktionen für die Verletzung
+der Friedenspflicht bleiben vorbehalten. *
 Art. 22
 Kosten
-1 Das Verfahren ist kostenlos. Parteikosten werden keine gesprochen.
-2 Die Entschädigungen für den Präsidenten, die Mitglieder und den Sekretär des Einigungsamtes werden
+1
+Das Verfahren ist kostenlos. Parteikosten werden keine gesprochen.
+2
 
-vom Regierungsrat festgesetzt.
-IV. Schiedsverfahren
+Die Entschädigungen für das Präsidium, die Mitglieder und das Sekretariat
+des Einigungsamtes werden vom Regierungsrat festgesetzt. *
+
+4 Schiedsverfahren *
 Art. 23
-Amtet das Einigungsamt als Schiedsgericht, so sind die vorstehenden Bestimmungen über das
-Vermittlungsverfahren sinngemäss anwendbar, wobei von der Kostenlosigkeit des Verfahrens abgewichen
-werden kann.
-V. Übergangs- und Schlussbestimmungen
+1
+Amtet das Einigungsamt als Schiedsgericht, so sind die vorstehenden Bestimmungen über das Vermittlungsverfahren sinngemäss anwendbar, wobei
+von der Kostenlosigkeit des Verfahrens abgewichen werden kann. *
+
+5 Übergangs- und Schlussbestimmungen *
 Art. 24
 Vollzug
-1 Die Einigungsämter unterstehen der administrativen Aufsicht der Volkswirtschaftsdirektion.
-2 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Ausführungsvorschriften.
+1
+Das Einigungsamt untersteht der administrativen Aufsicht der Volkswirtschaftsdirektion. *
+2
 
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
+Ausführungsvorschriften.
 Art. 25
 Aufhebung bisherigen Rechts
+1
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a
-
-das Gesetz vom 13. Februar 1944 über die Einigungsämter;
-
 b
 
+das Gesetz vom 13. Februar 1944 über die Einigungsämter;
 das Dekret vom 24. Mai 1944 über die Einigungsämter.
 
 Art. 26
 Inkrafttreten
-Dieses Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft [1. 11. 1978].
+1
+Dieses Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
+in Kraft1).
+
 Bern, 7. Februar 1978
+
+1)
+
+1.11.1978
+
 Im Namen des Grossen Rates
 Der Präsident: Lehmann
 Der Vizestaatsschreiber: Maeder
-Vom Bundesrat am 5. 9. 1978 genehmigt.
-Anhang
-7.2.1978 G
-GS 1978/33, in Kraft am 1. 11. 1978
-Änderungen
-23.6.2003 G
-Arbeitsmarktgesetz, BAG 03–117 (Art. 38), in Kraft am 1. 1. 2004
-28.3.2006 G
-über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
-2010
-11.6.2009 EG
-zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
-97),[BAG 10–5], in Kraft am 1. 1. 2011
+
+7
+Vom Bundesrat am 5. 9. 1978 genehmigt
+
+833.21
+
+833.21
+
+8
+
+Änderungstabelle - nach Beschluss
+Beschluss
+07.02.1978
+23.06.2003
+23.06.2003
+23.06.2003
+23.06.2003
+23.06.2003
+28.03.2006
+28.03.2006
+28.03.2006
+28.03.2006
+28.03.2006
+28.03.2006
+11.06.2009
+11.06.2009
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+
+Inkrafttreten
+01.11.1978
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2003
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+
+Element
+Erlass
+Art. 4
+Art. 4
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 10 Abs. 1
+Art. 4
+Art. 4 Abs. 1
+Art. 5 Abs. 1
+Art. 9
+Art. 10 Abs. 1
+Art. 13 Abs. 3
+Art. 13 Abs. 3
+Art. 16 Abs. 2
+Erlasstitel
+Titel 1
+Art. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Titel 2
+Art. 4
+Art. 4
+Art. 5
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7
+Art. 8
+Art. 8 Abs. 1
+Titel 3
+Art. 10
+Art. 11 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 3
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1, 2.
+Art. 17 Abs. 1, 3.
+Art. 19 Abs. 1
+Art. 19 Abs. 3
+Art. 20 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+1978 d 33 | f 32
+03-117
+03-117
+03-117
+03-117
+03-117
+08-134
+08-134
+08-134
+08-134
+08-134
+08-134
+09-148
+09-148
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+
+9
+Beschluss
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+
+833.21
+Inkrafttreten
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+
+Element
+Art. 21 Abs. 2
+Art. 21 Abs. 5
+Art. 22 Abs. 2
+Titel 4
+Art. 23 Abs. 1
+Titel 5
+Art. 24 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+
+833.21
+
+10
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Erlasstitel
+Titel 1
+Art. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Titel 2
+Art. 4
+Art. 4
+Art. 4
+Art. 4
+Art. 4
+Art. 4 Abs. 1
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7
+Art. 8
+Art. 8 Abs. 1
+Art. 9
+Titel 3
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 3
+Art. 13 Abs. 3
+Art. 13 Abs. 3
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 2
+Art. 17 Abs. 1, 2.
+Art. 17 Abs. 1, 3.
+Art. 19 Abs. 1
+Art. 19 Abs. 3
+Art. 20 Abs. 1
+
+Beschluss
+07.02.1978
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+23.06.2003
+23.06.2003
+28.03.2006
+20.11.2012
+20.11.2012
+28.03.2006
+20.11.2012
+23.06.2003
+28.03.2006
+23.06.2003
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+28.03.2006
+20.11.2012
+20.11.2012
+23.06.2003
+28.03.2006
+20.11.2012
+20.11.2012
+28.03.2006
+11.06.2009
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+11.06.2009
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+
+Inkrafttreten
+01.11.1978
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2003
+01.06.2013
+01.01.2004
+01.01.2004
+01.01.2010
+01.06.2013
+01.06.2013
+01.01.2010
+01.06.2013
+01.01.2004
+01.01.2010
+01.01.2004
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.01.2010
+01.06.2013
+01.06.2013
+01.01.2004
+01.01.2010
+01.06.2013
+01.06.2013
+01.01.2010
+01.01.2011
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.01.2011
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+1978 d 33 | f 32
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+03-117
+03-117
+08-134
+13-23
+13-23
+08-134
+13-23
+03-117
+08-134
+03-117
+13-23
+13-23
+13-23
+13-23
+13-23
+08-134
+13-23
+13-23
+03-117
+08-134
+13-23
+13-23
+08-134
+09-148
+13-23
+13-23
+13-23
+13-23
+09-148
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+
+11
+Element
+Art. 21 Abs. 2
+Art. 21 Abs. 5
+Art. 22 Abs. 2
+Titel 4
+Art. 23 Abs. 1
+Titel 5
+Art. 24 Abs. 1
+
+833.21
+Beschluss
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+
+Inkrafttreten
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
+13-23
