@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "255"
 title: "Gesetz über die öffentlichen Beurkundungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55762/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/55764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10503"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 255
 Gesetz
 über die öffentlichen Beurkundungen
 (Beurkundungsgesetz)
-vom 18. September 1973* (Stand 1. Januar 2011)
+vom 18. September 1973* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 9. Oktober 1972 1,
@@ -133,18 +133,16 @@ Zugelassen werden Inhaber eines kantonalen Anwaltspatentes oder des luzernischen
 Fähigkeitszeugnisses als Gemeindeschreiber.
 3
 
-Das Obergericht wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission
-von fünf Mitgliedern, darunter wenigstens zwei Notare, sowie Ersatzmitglieder. 5
+Das Kantonsgericht 5 wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission von fünf Mitgliedern, darunter wenigstens zwei Notare, sowie Ersatzmitglieder. 6
 4
 
-Das Obergericht bestimmt alles Nähere durch Verordnung.
+Das Kantonsgericht bestimmt alles Nähere durch Verordnung.
 
 §7
 
 c. Sicherheitsleistung
 Die Notare haben als Sicherheitsleistung eine Haftpflichtversicherung zur Deckung
 von Schäden aus der Ausübung der Beurkundungstätigkeit abzuschliessen.
-
 1
 
 2
@@ -157,16 +155,16 @@ Die Haftpflichtversicherung hat den Anforderungen zu genügen, welche durch Vero
 3
 
 d. Beeidigung
-Die Notare haben vor dem Obergericht den Eid oder das Gelübde abzulegen.
-Der Kantonsrat legt die Eides- und Gelübdeformel durch Verordnung fest. 6
+Die Notare haben vor dem Kantonsgericht den Eid oder das Gelübde abzulegen.
+Der Kantonsrat legt die Eides- und Gelübdeformel durch Verordnung fest. 7
 
 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 275).
 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde in den §§ 6, 8, 9, 12, 15, 16, 56, 60a, 62 und 63 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+6
 Fassung gemäss Gesetz über die Gerichtsorganisation, Änderung vom 12. Februar 2001, in Kraft seit
 dem 1. Juni 2001 (G 2001 99).
-6
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 276), wurde Absatz
-2 neu gefasst und Absatz 3 eingefügt.
 4
 5
 
@@ -174,7 +172,7 @@ Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 2
 3
 
 Nr. 255
-Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. 7
+Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. 8
 
 §9
 
@@ -186,30 +184,30 @@ Die Ernennung zum Notar wird im Kantonsblatt veröffentlicht.
 
 2
 
-Das Obergericht führt ein Verzeichnis der Notare.
+Das Kantonsgericht führt ein Verzeichnis der Notare.
 
 § 10
 
 Beglaubigungsbeamte
 Beglaubigungsbeamte sind:
-a. Der Staatsschreiber und die vom Regierungsrat bezeichneten Beamten der Staatskanzlei; 8
+a. Der Staatsschreiber und die vom Regierungsrat bezeichneten Beamten der Staatskanzlei; 9
 b. die Gerichtsschreiber und ihre vollamtlichen Substituten;
 c. die im Amte stehenden Gemeindeschreiber und die von der Gemeinde bezeichneten
-Angestellten der Gemeindeverwaltung 9.
+Angestellten der Gemeindeverwaltung 10.
 
 § 11
 Protestbeamte
 Protestbeamte sind:
-a. … 10
+a. … 11
 b. die im Amte stehenden Gemeindeschreiber und die von der Gemeinde bezeichneten
-Angestellten der Gemeindeverwaltung 11.
+Angestellten der Gemeindeverwaltung 12.
 § 12
 
 Siegel, Stempel
 
 1
 
-Die Notare führen ein Siegel oder einen Stempel, die vom Obergericht zu beziehen
+Die Notare führen ein Siegel oder einen Stempel, die vom Kantonsgericht zu beziehen
 sind.
 2
 
@@ -224,22 +222,22 @@ a. Gründe
 Die Beurkundungsbefugnis erlischt:
 a. mit dem Verzicht;
 b. mit dem Verlust der für ihre Ausübung erforderlichen Fähigkeiten;
-c. … 12
+c. … 13
 7
 
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 276), wurde Absatz
 2 neu gefasst und Absatz 3 eingefügt.
 8
-Fassung gemäss Änderung vom 28. Juni 1983, in Kraft seit dem 1. September 1983 (G 1983 149).
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 276), wurde Absatz
+2 neu gefasst und Absatz 3 eingefügt.
 9
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+Fassung gemäss Änderung vom 28. Juni 1983, in Kraft seit dem 1. September 1983 (G 1983 149).
 10
-Aufgehoben durch Änderung vom 28. Juni 1983, in Kraft seit dem 1. September 1983 (G 1983 149).
-11
 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+11
+Aufgehoben durch Änderung vom 28. Juni 1983, in Kraft seit dem 1. September 1983 (G 1983 149).
 12
-Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem
-1. Januar 2007 (G 2006 277).
+Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
 Nr. 255
 d.
@@ -257,14 +255,14 @@ bei Aufgabe des Wohnsitzes im Kanton Luzern;
 mit dem Dahinfallen genügender Sicherheitsleistung nach § 7;
 bei Beamten überdies mit dem Ausscheiden aus dem Amt;
 bei Anwälten überdies mit dem Dahinfallen der Voraussetzungen nach § 5
-Abs. 1a 13.
+Abs. 1a 14.
 
 2
 
 Die Beurkundungsbefugnis ist suspendiert:
 a. mit ihrem Entzug für begrenzte Zeit nach § 58 Abs. 2c;
-b. … 14
-c. … 15
+b. … 15
+c. … 16
 
 § 14
 
@@ -286,38 +284,45 @@ c. Verfahren
 
 1
 
-Das Obergericht regelt durch Verordnung das Verfahren beim Erlöschen, bei der Suspendierung sowie bei der Wiedererteilung der Beurkundungsbefugnis.
+Das Kantonsgericht regelt durch Verordnung das Verfahren beim Erlöschen, bei der
+Suspendierung sowie bei der Wiedererteilung der Beurkundungsbefugnis.
 2
+
 Wenn Behörden und Beamte des Kantons oder der Gemeinden bei ihrer Amtstätigkeit
-Tatumstände feststellen, die für das Erlöschen oder die Suspendierung der Beurkundungsbefugnis bedeutsam sind, haben sie das der Aufsichtsbehörde über die Urkundspersonen ohne Verzug mitzuteilen. 16
-
-§ 16
-
-d. Aufbewahrungs- und Ablieferungspflicht
-Der Notar ist auch nach Erlöschen der Beurkundungsbefugnis zur gehörigen Aufbewahrung des Protokollbuches und der Aktensammlung verpflichtet. Nötigenfalls kann
-die Aufsichtsbehörde die Ablieferung an das Obergericht verfügen.
-1
+Tatumstände feststellen, die für das Erlöschen oder die Suspendierung der Beurkundungsbefugnis bedeutsam sind, haben sie das der Aufsichtsbehörde über die Urkundspersonen ohne Verzug mitzuteilen. 17
 
 13
 
+Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem
+1. Januar 2007 (G 2006 277).
+14
 Gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129), wurde Absatz
 1i neu gefasst und Absatz 2c aufgehoben.
+15
 Aufgehoben durch Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003
 (G 2002 305).
-15
+16
 Gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129), wurde Absatz
 1i neu gefasst und Absatz 2c aufgehoben.
-16
+17
 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
-14
 
 6
 
 Nr. 255
 
+§ 16
+
+d. Aufbewahrungs- und Ablieferungspflicht
+
+1
+
+Der Notar ist auch nach Erlöschen der Beurkundungsbefugnis zur gehörigen Aufbewahrung des Protokollbuches und der Aktensammlung verpflichtet. Nötigenfalls kann
+die Aufsichtsbehörde die Ablieferung an das Kantonsgericht verfügen.
 2
+
 Wenn die Beurkundungsbefugnis erlischt oder suspendiert wird, hat der Notar Siegel
-oder Stempel dem Obergericht abzuliefern.
+oder Stempel dem Kantonsgericht abzuliefern.
 3
 
 Die gleichen Pflichten obliegen den Erben eines verstorbenen Notars.
@@ -333,9 +338,10 @@ a. mit dem Verlust der für ihre Ausübung erforderlichen Fähigkeiten;
 b. mit dem Ausscheiden aus dem Amt;
 c. mit ihrem dauernden Entzug nach § 58 Abs. 2d.
 2
+
 Die Beglaubigungs- und Protestbefugnis ist suspendiert:
 a. mit ihrem Entzug für begrenzte Zeit nach § 58 Abs. 2c;
-b. … 17
+b. … 18
 3
 
 Die §§ 15 und 16 sind sinngemäss anwendbar.
@@ -343,18 +349,19 @@ Die §§ 15 und 16 sind sinngemäss anwendbar.
 § 18
 
 Unvereinbarkeit
-Notare, welche Grundbuchinspektor, Grundbuchverwalter oder Grundbuchverwaltersubstituten sind, dürfen keine Rechtsgeschäfte über Grundstücke beurkunden.
 
 1
 
+Notare, welche Grundbuchinspektor, Grundbuchverwalter oder Grundbuchverwaltersubstituten sind, dürfen keine Rechtsgeschäfte über Grundstücke beurkunden.
+
 2
+
 Der Handelsregisterführer und sein Stellvertreter dürfen, auch wenn sie Notare sind,
 keine Rechtsgeschäfte beurkunden, für welche der Eintrag in das Handelsregister vorgeschrieben ist.
 3
 
 Der Güterrechtsregisterführer und sein Stellvertreter dürfen, auch wenn sie Notare
 sind, keine Rechtsgeschäfte beurkunden, welche güterrechtliche Verhältnisse betreffen.
-
 4
 
 Notaren ist die gewerbsmässige Vermittlung im Grundstückverkehr untersagt.
@@ -363,15 +370,11 @@ II. Allgemeine Grundsätze
 § 19
 
 Verschwiegenheit
-Die Urkundsperson und ihre Hilfspersonen haben über ihre Tätigkeit und über Wahrnehmungen, welche sie dabei machen, Verschwiegenheit zu wahren.
+
 1
 
-2
-
-Von der Urkundsperson erstellte öffentliche Urkunden sowie Abschriften, Auszüge
-und andere Wiedergaben von öffentlichen Urkunden dürfen nur Berechtigten herausgegeben werden, zur Aktensammlung gehörende Belege nur in Abschrift.
-
-17
+Die Urkundsperson und ihre Hilfspersonen haben über ihre Tätigkeit und über Wahrnehmungen, welche sie dabei machen, Verschwiegenheit zu wahren.
+18
 
 Aufgehoben durch Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003
 (G 2002 305).
@@ -380,6 +383,9 @@ Nr. 255
 
 7
 
+2
+Von der Urkundsperson erstellte öffentliche Urkunden sowie Abschriften, Auszüge
+und andere Wiedergaben von öffentlichen Urkunden dürfen nur Berechtigten herausgegeben werden, zur Aktensammlung gehörende Belege nur in Abschrift.
 3
 Vorbehalten bleiben die Editionspflicht und die Zeugnispflicht in einem amtlichen
 Verfahren.
@@ -387,16 +393,17 @@ Verfahren.
 § 20
 
 Urkundstätigkeit und Urkundspflicht
-Die Urkundsperson darf ihre Tätigkeit nur ausüben, wenn sie von einer Urkundspartei
-mit einer öffentlichen Beurkundung beauftragt wird.
+
 1
 
+Die Urkundsperson darf ihre Tätigkeit nur ausüben, wenn sie von einer Urkundspartei
+mit einer öffentlichen Beurkundung beauftragt wird.
 2
 
 Sie darf ein Begehren zur Vornahme einer öffentlichen Beurkundung nur aus
 vertretbaren Gründen ablehnen. Vertretbar ist die Ablehnung insbesondere dann, wenn
 die Beurkundung einer nicht rechtserheblichen Tatsache verlangt wird oder wenn kein
-schutzwürdiges Beurkundungsinteresse vorliegt. 18
+schutzwürdiges Beurkundungsinteresse vorliegt. 19
 
 3
 
@@ -426,31 +433,28 @@ folgenden Verwandten in der Seitenlinie: Geschwister, Onkel und Tante, Nichte
 und Neffe, Geschwisterkinder (Cousin und Cousine);
 4. Ehegatten oder eingetragene Partner von Geschwistern des eigenen Ehegatten
 oder des eigenen eingetragenen Partners;
-5. Adoptiveltern oder Adoptivkinder; Pflegeeltern oder Pflegekinder; 19
+5. Adoptiveltern oder Adoptivkinder; Pflegeeltern oder Pflegekinder; 20
 d. ihr Arbeitgeber;
-e. eine juristische Person des privaten Rechtes, deren leitendem Organ (Stiftungsrat,
-Vorstand, Verwaltung usw.) oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört;
-18
+19
 
 Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007
 (G 2006 316).
 
-19
+20
 
 8
 
 Nr. 255
 
-f.
-
-eine juristische Person des öffentlichen Rechtes, deren Verwaltungsorgan oder deren
+e. eine juristische Person des privaten Rechtes, deren leitendem Organ (Stiftungsrat,
+Vorstand, Verwaltung usw.) oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört;
+f. eine juristische Person des öffentlichen Rechtes, deren Verwaltungsorgan oder deren
 Kontrollstelle eine der in diesem Absatz genannten Personen angehört;
 g. eine Kollektiv- oder Kommanditgesellschaft, welcher eine der in diesem Absatz genannten Personen angehört.
-
 2
 
-Der auf einer Ehe oder einer eingetragenen Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung weiter bestehen. 20
+Der auf einer Ehe oder einer eingetragenen Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung weiter bestehen. 21
 
 3
 Abweichende Bestimmungen des Bundesrechtes sowie dieses Gesetzes bleiben vorbehalten.
@@ -471,6 +475,7 @@ oder ihrer Kontrollstelle angehört.
 § 23
 
 Ausschliessung bei Ziehungen
+
 Der Notar darf bei der Beurkundung nach § 45 nicht amten:
 a. wenn er Veranstalter ist oder diesen bei der Beurkundung zu vertreten hat;
 b. wenn der Veranstalter sein Arbeitgeber ist;
@@ -485,10 +490,20 @@ Nebenpersonen
 
 Zeugen, Sachverständige und Übersetzer müssen handlungsfähig sein und die zur
 Wahrnehmung nötigen Sinne besitzen.
+
 2
 
 Sie dürfen zu den Parteien und ihren Stellvertretern nicht in einer der in den §§ 21–23
 angeführten Beziehungen stehen.
+
+21
+
+Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007
+(G 2006 316).
+
+Nr. 255
+
+9
 
 3
 
@@ -498,27 +513,17 @@ Der Übersetzer kann gleichzeitig Zeuge oder Sachverständiger sein.
 
 Abweichende Bestimmungen des Bundesrechtes bleiben vorbehalten.
 
-20
-
-Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007
-(G 2006 316).
-
-Nr. 255
-
 § 25
 
-9
 Feststellung der Identität
 
 1
 
 Wenn die Urkundsperson eine Urkundspartei oder Nebenperson nicht kennt, hat sie deren Identität auf geeignete Weise festzustellen.
 2
-
 Die Feststellung der Identität ist nicht erforderlich, wenn eine Abschrift, ein Auszug,
 eine andere Wiedergabe eines Schriftstückes oder eine Übersetzung amtlich zu beglaubigen ist.
 3
-
 Vorbehalten bleiben ferner die Vorschriften über die Beurkundung von Versammlungsbeschlüssen und gesellschaftsrechtlichen Feststellungen (§§ 40 und 41).
 
 § 26
@@ -544,6 +549,7 @@ Die Urkundsperson kann den Protest beim Wechsel und Check durch einen Angestellt
 1
 
 Sorgfaltspflicht
+
 Die Urkundsperson hat die Beurkundung mit Sorgfalt vorzubereiten und auszuführen.
 
 2
@@ -553,38 +559,34 @@ rechtliche Tragweite des Geschäftes zu belehren, ihnen die zur Entschlussfassun
 zu dringen und dafür zu sorgen, dass der Wille der Parteien klar und vollständig zum
 Ausdruck kommt.
 3
+
 Diese Pflichten gelten auch dann, wenn dem Notar eine vorbereitete Urkunde vorgelegt
 wird.
 
+10
+
 § 29
 
+Nr. 255
 Anmeldungen und Mitteilungen
 
 1
 
 Der Notar hat von ihm beurkundete Rechtsgeschäfte, welche Grundstücke betreffen,
-von Amtes wegen ohne Verzug beim Grundbuchamt anzumelden, wenn die Urkundsparteien nichts anderes vereinbaren. 21
-21
-
-Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007
-(G 2006 275).
-
-10
-
-Nr. 255
-
+von Amtes wegen ohne Verzug beim Grundbuchamt anzumelden, wenn die Urkundsparteien nichts anderes vereinbaren. 22
 2
+
 Müssen Rechtsgeschäfte bei einer andern Amtsstelle angemeldet oder müssen Rechtsgeschäfte von einer Behörde genehmigt oder bewilligt werden, so hat der Notar die Urkundsparteien hierüber zu unterrichten.
 3
+
 Im übrigen richtet sich die Pflicht zu Mitteilungen an Registerführer nach den Vorschriften des Bundesrechtes.
 
 § 30
 
 Protokollbuch
-
+Die Urkundsperson hat alle Verrichtungen nach § 2 Abs. 1 in ein Protokollbuch einzutragen.
 1
 
-Die Urkundsperson hat alle Verrichtungen nach § 2 Abs. 1 in ein Protokollbuch einzutragen.
 2
 
 Die Aufsichtsbehörde kann in das Protokollbuch Einsicht nehmen.
@@ -618,13 +620,19 @@ f. Verfahren nach den §§ 33, 34, 37–51.
 1
 
 2
+
 Bei fehlerhaften Änderungen oder Korrekturen sowie bei Rasuren (§§ 35 und 36) entscheidet der Richter, ob die öffentliche Urkunde ganz oder teilweise nichtig ist.
 3
-4
 
 Die Nichtigkeit ist von Amtes wegen zu beachten.
 
+4
+
 Vorbehalten bleiben die Vorschriften des Bundesrechtes über Formmängel einer öffentlichen Urkunde.
+22
+
+Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007
+(G 2006 275).
 
 Nr. 255
 
@@ -699,12 +707,12 @@ An der Urkunde darf nicht radiert werden.
 Vorgehen
 Die öffentliche Beurkundung ist folgendermassen vorzunehmen:
 a. Der Notar hat die Urkunde den Urkundsparteien vorzulesen, soweit nicht durch
-Verordnung für einzelne Teile Ausnahmen zugelassen sind. Die wesentlichen Bestandteile der zu beurkundenden Willenserklärung sind in jedem Fall vorzulesen. 22
+Verordnung für einzelne Teile Ausnahmen zugelassen sind. Die wesentlichen Bestandteile der zu beurkundenden Willenserklärung sind in jedem Fall vorzulesen. 23
 b. Die Urkundsparteien haben zu erklären, dass die Urkunde ihren Willen enthält.
 c. Die Urkundsparteien haben die Urkunde zu unterschreiben.
 d. Der Notar hat zu bescheinigen, dass er die Urkunde den Urkundsparteien, soweit erforderlich, vorgelesen hat, dass diese dem ihm von den Urkundsparteien mitgeteilten
 Willen entspricht und dass die Urkundsparteien die Urkunde in seiner Gegenwart
-unterschrieben haben. 23
+unterschrieben haben. 24
 e. Der Notar hat die Urkunde zu unterschreiben.
 1
 
@@ -739,8 +747,8 @@ beurkundet werden.
 
 Der Notar hat an der Versammlung teilzunehmen.
 
-22
 23
+24
 
 Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
 Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
@@ -770,7 +778,6 @@ g. die Zeit der Beendigung der Versammlung;
 h. die Unterschrift des Vorsitzenden und des Protokollführers;
 i. die Unterschrift des Notars mit der Bescheinigung, dass er an der Versammlung von
 Anfang an bis zum Ende teilgenommen hat.
-
 4
 
 Der Notar ist berechtigt, die Urkunde erst nach Abschluss der Versammlung zu verfassen und sie nach Einholen der Unterschriften des Vorsitzenden und des Protokollführers
@@ -786,12 +793,12 @@ Der Notar hat die Beurkundung auch dann vorzunehmen, wenn er Zweifel an der Gül
 Gesellschaftsrechtliche Feststellungen
 
 Die öffentliche Urkunde über gesellschaftsrechtliche Feststellungen (Art. 734, 764
-Abs. 2, 788 Abs. 2 und 874 Abs. 2 OR 24, Art. 83 Abs. 2 Handelsregisterverordnung 25)
+Abs. 2, 788 Abs. 2 und 874 Abs. 2 OR 25, Art. 83 Abs. 2 Handelsregisterverordnung 26)
 besteht in der Bescheinigung des Notars, dass die vom Bundesrecht verlangten Anforderungen nach seinen Feststellungen oder nach den ihm unterbreiteten Unterlagen erfüllt
 sind.
 
-24
 25
+26
 
 SR 220
 SR 221.411
@@ -881,7 +888,7 @@ Die Urkundspartei hat die Urkunde zu unterschreiben und zu schwören oder an Eid
 
 Der Notar hat zu bescheinigen, dass die Urkundspartei vor ihr geschworen bzw. an Eidesstatt erklärt hat, der Inhalt der Urkunde entspreche der Wahrheit.
 
-§ 46a 26
+§ 46a 27
 
 Beurkundung von weiteren Vorgängen und Zuständen
 
@@ -896,7 +903,6 @@ d. auf Verlangen der Partei die sich allenfalls aus dem Vorgang oder dem Zustand
 zwingend ergebende Rechtslage;
 e. die Unterschrift des Notars, im Fall der Feststellung eines Vorgangs versehen mit
 der Bescheinigung, dass er diesen von Anfang bis Ende wahrgenommen hat.
-
 2
 
 Der Notar ist berechtigt, die Urkunde erst nachträglich zu verfassen und zu unterzeichnen.
@@ -906,6 +912,7 @@ Der Notar ist berechtigt, die Urkunde erst nachträglich zu verfassen und zu unt
 
 Beurkundung ohne Unterschrift der Urkundspartei
 Erklärt eine Urkundspartei, nicht unterschreiben zu können, so sind zwei Zeugen beizuziehen.
+
 1
 
 2
@@ -913,13 +920,12 @@ Erklärt eine Urkundspartei, nicht unterschreiben zu können, so sind zwei Zeuge
 Der Notar hat die Urkunde den Urkundsparteien in Gegenwart der Zeugen vorzulesen.
 Hierauf hat die Urkundspartei in Gegenwart der Zeugen zu erklären, dass die Urkunde
 ihren Willen enthält.
-
 3
 
 Die Zeugen haben die Vorlesung durch den Notar und die Erklärung der Urkundspartei
 auf der Urkunde unterschriftlich zu bestätigen.
 
-26
+27
 
 Eingefügt durch Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
 
@@ -1002,6 +1008,7 @@ Grundsatz
 
 Die Urkundsperson hat für ihre Tätigkeit Anspruch auf Vergütung. Mehrere Parteien
 haften hiefür solidarisch.
+
 2
 Die Vergütung umfasst die Gebühr sowie den Ersatz der notwendigen Auslagen. Einzelheiten sind durch Verordnung zu regeln.
 3
@@ -1012,7 +1019,7 @@ Die Urkundsperson kann einen angemessenen Vorschuss verlangen.
 
 Die Gemeinden haben mit ihren Notaren gemäss § 5 Abs. 1b und c schriftliche Vereinbarungen über die Abgeltung der Notariatstätigkeit und der damit verbundenen weiteren
 Tätigkeiten abzuschliessen. Abzugelten sind die vollen Kosten, insbesondere für die Inanspruchnahme von Arbeitszeit, den Beizug von Gemeindepersonal, die Benützung der
-gemeindeeigenen Infrastruktur und die Verwendung von Büromaterial der Gemeinde. 27
+gemeindeeigenen Infrastruktur und die Verwendung von Büromaterial der Gemeinde. 28
 
 § 53
 
@@ -1023,7 +1030,7 @@ Streitige Vergütungen
 Die Aufsichtsbehörde entscheidet über streitige Vergütungen und damit zusammenhängende Einreden.
 2
 Ihr Entscheid ist einem vollstreckbaren gerichtlichen Urteil nach Art. 80 Abs. 2
-SchKG 28 gleichgestellt.
+SchKG 29 gleichgestellt.
 3
 
 Das Verfahren ist durch Verordnung zu regeln.
@@ -1045,8 +1052,8 @@ Streitigkeiten hierüber werden von der Aufsichtsbehörde entschieden.
 
 Das Verfahren ist durch Verordnung zu regeln.
 
-27
 28
+29
 
 Eingefügt durch Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
 SR 281.1
@@ -1063,7 +1070,7 @@ Haftung
 
 1
 
-Für die vermögensrechtliche Verantwortlichkeit der Urkundsperson finden die Vorschriften des Obligationenrechtes über unerlaubte Handlungen (Art. 41 ff. OR 29) sinngemässe Anwendung.
+Für die vermögensrechtliche Verantwortlichkeit der Urkundsperson finden die Vorschriften des Obligationenrechtes über unerlaubte Handlungen (Art. 41 ff. OR 30) sinngemässe Anwendung.
 2
 
 Die Urkundsperson haftet persönlich, auch wenn sie die Vergütungen einem Gemeinwesen abzuliefern hat.
@@ -1080,18 +1087,18 @@ Aufsichtsbehörde
 
 1
 
-Aufsichtsbehörde über die Urkundspersonen ist eine vom Obergericht für eine Amtsperiode von vier Jahren gewählte Kommission, bestehend aus fünf Mitgliedern und vier
-Ersatzmitgliedern.
+Aufsichtsbehörde über die Urkundspersonen ist eine vom Kantonsgericht für eine
+Amtsperiode von vier Jahren gewählte Kommission, bestehend aus fünf Mitgliedern und
+vier Ersatzmitgliedern.
 2
 
-Den Vorsitz führt ein vom Obergericht bezeichnetes Mitglied. 30
+Den Vorsitz führt ein vom Kantonsgericht bezeichnetes Mitglied. 31
 
 3
 Je ein Mitglied und ein Ersatzmitglied ist aus den als Notare tätigen Anwälten und
-Gemeindeschreibern zu wählen. Dem Luzerner Notarenverband steht das Vorschlagsrecht zu. 31
+Gemeindeschreibern zu wählen. Dem Luzerner Notarenverband steht das Vorschlagsrecht zu. 32
 4
-
-Der Aktuar ist vom Obergericht aus der Mitte seiner Gerichtsschreiber zu bezeichnen.
+Der Aktuar ist vom Kantonsgericht aus der Mitte seiner Gerichtsschreiber zu bezeichnen.
 
 § 57
 
@@ -1102,9 +1109,9 @@ Handeln der Aufsichtsbehörde, Anzeigen, Beschwerden
 Die Aufsichtsbehörde handelt auf Grund von Anzeigen, Beschwerden oder eigenen
 Feststellungen, im Falle von § 20 Abs. 2 nur auf Beschwerde hin; sie kann den Urkundspersonen allgemein und für den Einzelfall verbindliche Weisungen erteilen.
 
-29
 30
 31
+32
 
 SR 220
 Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
@@ -1145,7 +1152,6 @@ Anwendung von Disziplinarstrafen
 1
 
 Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherigen Verhaltens der Urkundsperson, nach der Schwere der Verletzung.
-
 2
 
 Wenn die Umstände es rechtfertigen, können verschiedene Disziplinarstrafen miteinander verbunden werden.
@@ -1161,12 +1167,14 @@ Disziplinarverfahren
 
 Das Verfahren in Disziplinarsachen ist durch Verordnung zu regeln.
 
-VII. Rechtsschutz 32
-§ 60a 33
+VII. Rechtsschutz 33
+§ 60a 34
 1
-Gegen die in Anwendung dieses Gesetzes ergangenen Entscheide ist die Verwaltungsgerichtsbeschwerde an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu, ausgenommen bei Beschwerden gegen Prüfungsentscheide. 34
-32
+
+Gegen die in Anwendung dieses Gesetzes ergangenen Entscheide ist die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig. Dem Kantonsgericht steht auch die
+Ermessenskontrolle zu, ausgenommen bei Beschwerden gegen Prüfungsentscheide. 35
 33
+34
 
 Eingefügt durch Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
 Eingefügt durch Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
@@ -1177,22 +1185,22 @@ Nr. 255
 
 2
 
-Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 35.
+Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 36.
 
 3
 
-In Vergütungsstreitigkeiten (§§ 52 ff.) richtet sich das Verfahren nach den Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 36 (ZPO). 37
+In Vergütungsstreitigkeiten (§§ 52 ff.) richtet sich das Verfahren nach den Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 37 (ZPO). 38
 
 VIII. Übergangs- und Schlussbestimmungen
 § 61
 
 Vorbehalte
 Vorbehalten bleiben die Bestimmungen der kantonalen Bodenverbesserungsverordnung
-vom 21. Juli 1966 mit Änderungen vom 3. April 1967 und 16. Oktober 1969 38, des § 46
+vom 21. Juli 1966 mit Änderungen vom 3. April 1967 und 16. Oktober 1969 39, des § 46
 Abs. 3 der Verordnung über die Einführung des eidgenössischen Grundbuches vom
-27. Juni 1968 (Rechtsänderungen nach Bereinigung einer Liegenschaft) 39, der §§ 86–88
-EGzZGB (Markungsverfahren) 40 sowie der §§ 6–18 der Vollziehungsverordnung zum
-Baugesetz des Kantons Luzern vom 21. Dezember 1970 (Baulandumlegung) 41.
+27. Juni 1968 (Rechtsänderungen nach Bereinigung einer Liegenschaft) 40, der §§ 86–88
+EGzZGB (Markungsverfahren) 41 sowie der §§ 6–18 der Vollziehungsverordnung zum
+Baugesetz des Kantons Luzern vom 21. Dezember 1970 (Baulandumlegung) 42.
 
 § 62
 
@@ -1201,8 +1209,7 @@ Baugesetz des Kantons Luzern vom 21. Dezember 1970 (Baulandumlegung) 41.
 1
 
 Wer beim Inkrafttreten dieses Gesetzes nach § 6 Abs. 1 Ziff. 2 und 4 des Gesetzes über
-die öffentlichen Beurkundungen vom 8. Mai 1944 42 Urkundsperson ist, wird Notar, sofern er die vom neuen Recht verlangte Sicherheit leistet und dem Obergericht mitteilt,
-die Beurkundungsbefugnis behalten zu wollen.
+die öffentlichen Beurkundungen vom 8. Mai 1944 43 Urkundsperson ist, wird Notar, sofern er die vom neuen Recht verlangte Sicherheit leistet und dem Kantonsgericht mitteilt, die Beurkundungsbefugnis behalten zu wollen.
 2
 
 Erfolgen Sicherheitsleistung und Mitteilung nicht innert dreier Monate seit Inkrafttreten dieses Gesetzes, so erlischt die Beurkundungsbefugnis.
@@ -1211,31 +1218,32 @@ Erfolgen Sicherheitsleistung und Mitteilung nicht innert dreier Monate seit Inkr
 
 Wer beim Inkrafttreten dieses Gesetzes das luzernische Anwaltspatent oder das luzernische Fähigkeitszeugnis als Gemeindeschreiber besitzt, kann Notar werden, ohne die
 Prüfung nach § 5 Abs. 2a und § 6 abzulegen. Vorbehalten bleibt Absatz 1.
+
 4
 
 Wer von der Möglichkeit nach Absatz 1 oder 3 Gebrauch macht, untersteht im übrigen
 dem neuen Recht.
 
-34
+35
 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 275), wurde
 Absatz 1 neu gefasst und Absatz 3 eingefügt.
-35
-SRL Nr. 40
 36
-SR 272
+SRL Nr. 40
 37
+SR 272
+38
 Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren
 vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129).
-38
+39
 V XVII 167. Die Verordnung vom 21. Juli 1966 wurde durch die Bodenverbesserungsverordnung vom
 2. Juni 1980 (SRL Nr. 921) aufgehoben.
-39
-SRL Nr. 227
 40
-SRL Nr. 200
+SRL Nr. 227
 41
-SRL Nr. 736
+SRL Nr. 200
 42
+SRL Nr. 736
+43
 G XIII 107
 
 Nr. 255
@@ -1246,7 +1254,7 @@ Nr. 255
 21
 Vollzug
 
-Das Obergericht ordnet alles Weitere durch Verordnung.
+Das Kantonsgericht ordnet alles Weitere durch Verordnung.
 
 2
 Vorschriften der Verordnung, welche weitergehende Erfordernisse für den Inhalt der
@@ -1259,20 +1267,20 @@ Aufhebung und Änderung von Erlassen
 1
 
 Durch dieses Gesetz werden aufgehoben:
-a. das Gesetz über die öffentlichen Beurkundungen vom 8. Mai 1944 43;
-b. § 26 des Grundbuchgesetzes vom 14. Juli 1930 44;
+a. das Gesetz über die öffentlichen Beurkundungen vom 8. Mai 1944 44;
+b. § 26 des Grundbuchgesetzes vom 14. Juli 1930 45;
 c. § 12 Abs. 3 der Vollziehungsverordnung des Regierungsrates vom 18. Januar 1926
 zum Bundesgesetz betreffend die Lotterien und gewerbsmässigen Wetten vom
-8. Juni 1923 45.
+8. Juni 1923 46.
 2
 
-§ 2 des Depositalkassengesetzes vom 27. Dezember 1927 46 wird wie folgt geändert:
+§ 2 des Depositalkassengesetzes vom 27. Dezember 1927 47 wird wie folgt geändert:
 Die Depositalkasse dient zur Aufbewahrung von Gemeindevermögen sowie von privaten Vermögenswerten, die gemäss Gesetzesvorschrift, auf Grund behördlicher Verfügung oder nach dem Willen Privater zu hinterlegen sind, ferner von öffentlichen Urkunden sowie von eigenhändigen letztwilligen Verfügungen.
 
 3
 
 Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom
-10. Dezember 1907 im Kanton Luzern vom 21. März 1911 47 wird durch einen § 27a wie
+10. Dezember 1907 im Kanton Luzern vom 21. März 1911 48 wird durch einen § 27a wie
 folgt ergänzt:
 d. Anerkennung des ausserehelichen Kindes
 Zuständig zur Beurkundung der Kindesanerkennung sind:
@@ -1280,26 +1288,27 @@ a. die Zivilstandsbeamten, soweit die Kindesanerkennung nicht durch Verfügung v
 Todes wegen erfolgt;
 b. die Notare.
 
-43
+44
 
 G XIII 107
 SRL Nr. 225
 V X 238
-46
-G XI 96
 47
+G XI 96
+48
 SRL Nr. 200
-44
 45
+46
 
 22
 
 § 65
 
 Nr. 255
+
 Inkrafttreten
 
-Das Gesetz tritt am 1. Januar 1974 in Kraft. Es ist zu veröffentlichen 48.
+Das Gesetz tritt am 1. Januar 1974 in Kraft. Es ist zu veröffentlichen 49.
 
 Luzern, 18. September 1973
 Im Namen des Grossen Rates
@@ -1311,7 +1320,7 @@ Die Sekretäre: Josef Stöckli, Kurt Stalder
 Die Missachtung von Ausschliessungsgründen ist nach Inkrafttreten dieser Gesetzesänderung nach dem neuen Recht zu beurteilen, auch wenn die Urkunde früher errichtet
 wurde.
 
-48
+49
 
 Dieses Gesetz wurde am 22. September 1973 im Kantonsblatt veröffentlicht (K 1973 1182 und 1254).
 Die Referendumsfrist lief am 21. November 1973 unbenützt ab.
