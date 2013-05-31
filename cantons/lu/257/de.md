@@ -3,221 +3,154 @@ jurisdiction: "LU"
 number: "257"
 title: "Verordnung über die Prüfung der Notare"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/55711/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/257/versions/2743/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10495"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 257
-Verordnung
-über die Prüfung der Notare
-vom 24. November 1973* (Stand 1. Januar 2009)
+257
+
+Verordnung<br>über die Prüfung der Notare
+
+vom 24.11.1973 (Stand 01.06.2013)
 
 Das Obergericht des Kantons Luzern,
-in Vollziehung von § 6 Abs. 4 des Gesetzes über die öffentlichen Beurkundungen vom
-18. September 1973 1,
+
+in Vollziehung von § 6 Abs. 4 des Gesetzes über die öffentlichen Beurkundungen vom 18. September 1973[^1],
+
 beschliesst:
 
-§1
+###### § 1 Kommission
 
-Kommission
+<sup>1</sup> Die Prüfung wird von der in § 6 Abs. 3 des Beurkundungsgesetzes[^2] vorgesehenen Kommission abgenommen, die vom Kantonsgericht[^3] gewählt wird.
 
-1
+<sup>2</sup> Das Kantonsgericht bezeichnet auch den Präsidenten und einen Aktuar.
 
-Die Prüfung wird von der in § 6 Abs. 3 des Beurkundungsgesetzes 2 vorgesehenen
-Kommission abgenommen, die vom Obergericht gewählt wird.
-2
+###### § 2 Prüfungstermine, Zulassungsgesuche
 
-Das Obergericht bezeichnet auch den Präsidenten und einen Aktuar.
+<sup>1</sup> Die Prüfungen finden in der Regel im Frühling und im Herbst statt. \*
 
-§2
-1
+<sup>2</sup> Gesuche um Zulassung zur Prüfung sind dem Kantonsgericht je bis 1. Februar und 1. August einzureichen. \*
 
-Prüfungstermine, Zulassungsgesuche
-Die Prüfungen finden in der Regel im Frühling und im Herbst statt. 3
+<sup>3</sup> Dem Gesuch sind beizulegen:
 
-2
+- a. der Ausweis, dass der Bewerber ein kantonales Anwaltspatent oder das luzernische Fähigkeitszeugnis als Gemeindeschreiber besitzt,
+- b. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
 
-Gesuche um Zulassung zur Prüfung sind dem Obergericht je bis 1. Februar und 1. August einzureichen. 4
-3
-Dem Gesuch sind beizulegen:
-a. der Ausweis, dass der Bewerber ein kantonales Anwaltspatent oder das luzernische
-Fähigkeitszeugnis als Gemeindeschreiber besitzt,
-b. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
-4
-Das Obergericht entscheidet über das Gesuch und überweist bei Zulassung die Akten
-dem Präsidenten der Prüfungskommission.
+<sup>4</sup> Das Kantonsgericht entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten der Prüfungskommission.
 
-* V XVIII 778
-1
-SRL Nr. 255
-2
-SRL Nr. 255
-3 3
-Fassung gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 376).
-4 3
-Fassung gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 376).
+###### § 3 Prüfungsfächer
 
-2
+<sup>1</sup> Prüfungsfächer sind:
 
-§3
+- a. \* das Gesetz über die öffentlichen Beurkundungen und die darauf beruhenden Verordnungen, unter Einschluss der Beurkundungstechnik, sowie die für Notare wesentlichen Kreisschreiben, Weisungen und Mitteilungen der eidgenössischen und kantonalen Behörden und Amtsstellen,
+- b. die Grundzüge der kantonalen Behördenorganisation,
+- c. die für Notare wesentlichen Bestimmungen
+  -  des Zivilgesetzbuches,
+  -  des Bundesgesetzes über das internationale Privatrecht,
+  -  des Obligationenrechts,
+  -  der bundesrätlichen Verordnungen über das Zivilstandswesen, betreffend das Grundbuch, über das Handelsregister sowie über die Gläubigergemeinschaft bei Anleihensobligationen,
+  -  des kantonalen Grundbuch- und Hypothekarrechts,
+  -  des eidgenössischen und kantonalen bäuerlichen Bodenrechts,
+  -  des eidgenössischen und kantonalen Abgaberechts,
+  -  über die Bewilligungspflicht nach eidgenössischem und kantonalem Forstrecht,
+  -  des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland,
+  -  über vorsorgliche Massnahmen für juristische Personen, Personengesellschaften und Einzelfirmen.
+  -  …
+  -  …
 
-Nr. 257
-Prüfungsfächer
+###### § 4 \* Schriftliche Prüfung
 
-Prüfungsfächer sind:
-a. das Gesetz über die öffentlichen Beurkundungen und die darauf beruhenden Verordnungen, unter Einschluss der Beurkundungstechnik, sowie die für Notare wesentlichen Kreisschreiben, Weisungen und Mitteilungen der eidgenössischen und kantonalen Behörden und Amtsstellen, 5
-b. die Grundzüge der kantonalen Behördenorganisation,
-c. die für Notare wesentlichen Bestimmungen
-1. des Zivilgesetzbuches,
-2. des Bundesgesetzes über das internationale Privatrecht, 6
-3. des Obligationenrechts,
-4. der bundesrätlichen Verordnungen über das Zivilstandswesen, betreffend das
-Grundbuch, über das Handelsregister sowie über die Gläubigergemeinschaft bei
-Anleihensobligationen, 7
-5. des kantonalen Grundbuch- und Hypothekarrechts,
-6. des eidgenössischen und kantonalen bäuerlichen Bodenrechts, 8
-7. des eidgenössischen und kantonalen Abgaberechts,
-8. über die Bewilligungspflicht nach eidgenössischem und kantonalem Forstrecht,
-9. des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland, 9
-10. über vorsorgliche Massnahmen für juristische Personen, Personengesellschaften
-und Einzelfirmen.
-11. ... 10
-12. ... 11
+<sup>1</sup> Die schriftliche Prüfung umfasst drei Klausurarbeiten von je vier Stunden. Die erforderlichen Gesetze und Verordnungen werden zur Verfügung gestellt.
 
-§ 4 12
+<sup>2</sup> Die schriftliche Prüfung ist bestanden, wenn jede Klausurarbeit mindestens mit «genügend» bewertet wird.
 
-Schriftliche Prüfung
+<sup>3</sup> Hat der Bewerber die schriftliche Prüfung nicht bestanden, ist diese mit Ausnahme jener Fachbereiche zu wiederholen, in denen die Klausurarbeit mindestens mit «gut» bewertet wurde.
 
-1
+###### § 4a \* Mündliche Prüfung
 
-Die schriftliche Prüfung umfasst drei Klausurarbeiten von je vier Stunden. Die erforderlichen Gesetze und Verordnungen werden zur Verfügung gestellt.
+<sup>1</sup> Die mündliche Prüfung wird angesetzt, wenn der Bewerber die schriftliche Prüfung bestanden hat. Sie besteht aus fünf Fachbereichen und dauert in der Regel zwei Stunden.
 
-2
-Die schriftliche Prüfung ist bestanden, wenn jede Klausurarbeit mindestens mit «genügend» bewertet wird.
-3
+<sup>2</sup> Die mündliche Prüfung ist bestanden, wenn sie in jedem Fachbereich mit mindestens «genügend» bewertet wird.
 
-Hat der Bewerber die schriftliche Prüfung nicht bestanden, ist diese mit Ausnahme jener Fachbereiche zu wiederholen, in denen die Klausurarbeit mindestens mit «gut» bewertet wurde.
+<sup>3</sup> Hat der Bewerber die mündliche Prüfung nicht bestanden, ist sie im Gesamten zu wiederholen.
 
-5
+###### § 5 Wiederholung der Prüfung
 
-Fassung gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 376).
-Fassung gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 376).
-7
-Fassung gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 376).
-8
-Fassung gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 376).
-9
-Fassung gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 376).
-10
-Aufgehoben durch Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998
-(G 1997 376).
-11
-Aufgehoben durch Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998
-(G 1997 376).
-12
-Fassung gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 376).
-6
+<sup>1</sup> Wird die schriftliche oder die mündliche Prüfung nicht bestanden, so bestimmt die Kommission, wann und unter welchen Bedingungen der Bewerber sich neuerdings anmelden kann.
 
-Nr. 257
+<sup>2</sup> Nach dreimaligem Misserfolg wird der Bewerber nicht mehr zur Prüfung zugelassen.
 
-§ 4a 13
+###### § 6 Bewertung
 
-3
-Mündliche Prüfung
+<sup>1</sup> Die Leistungen des Bewerbers werden von den Mitgliedern der Prüfungskommission für jeden Teil der schriftlichen und der mündlichen Prüfung wie folgt bewertet: ungenügend, genügend, gut, sehr gut.
 
-1
+<sup>2</sup> Die Kommission nimmt die Gesamtbewertung vor und entscheidet über das Bestehen der Prüfung. \*
 
-Die mündliche Prüfung wird angesetzt, wenn der Bewerber die schriftliche Prüfung bestanden hat. Sie besteht aus fünf Fachbereichen und dauert in der Regel zwei Stunden.
-2
+<sup>3</sup> Sie bescheinigt dem Bewerber, ob er die Prüfung mit Erfolg, mit gutem Erfolg oder mit sehr gutem Erfolg bestanden hat.
 
-Die mündliche Prüfung ist bestanden, wenn sie in jedem Fachbereich mit mindestens
-«genügend» bewertet wird.
-3
-Hat der Bewerber die mündliche Prüfung nicht bestanden, ist sie im Gesamten zu wiederholen.
+###### § 7 \* Prüfungsgebühr
 
-§5
+<sup>1</sup> Die Prüfungsgebühr beträgt Fr. 2500.–. Die Gebühr wird vorschussweise erhoben.
 
-Wiederholung der Prüfung
+<sup>2</sup> Wird die schriftliche Prüfung nicht angetreten, geht ein Betrag von Fr. 200.– an die Unkosten. Wird die mündliche Prüfung nicht angetreten, verfällt die Gebühr.
 
-1
+<sup>3</sup> Wird die schriftliche Prüfung nicht bestanden und auf eine Wiederholung verzichtet, erhält der Bewerber Fr. 750.– zurückerstattet.
 
-Wird die schriftliche oder die mündliche Prüfung nicht bestanden, so bestimmt die
-Kommission, wann und unter welchen Bedingungen der Bewerber sich neuerdings anmelden kann.
-2
+<sup>4</sup> Für die Wiederholung der schriftlichen Prüfung hat der Bewerber pro Fachbereich Fr. 500.– zu bezahlen.
 
-Nach dreimaligem Misserfolg wird der Bewerber nicht mehr zur Prüfung zugelassen.
+<sup>5</sup> Für die Wiederholung der mündlichen Prüfung beträgt die Gebühr Fr. 750.–.
 
-§6
+###### § 8 Entschädigung der Kommission
 
-Bewertung
+<sup>1</sup> Die Entschädigung von Präsident, Mitgliedern und Aktuar der Prüfungskommission richtet sich sinngemäss nach dem Beschluss des Kantonsgerichtes über Entschädigungen an die Mitglieder vom Kantonsgericht bestellter Prüfungskommissionen[^4].
 
-1
+###### § 9 Inkrafttreten
 
-Die Leistungen des Bewerbers werden von den Mitgliedern der Prüfungskommission
-für jeden Teil der schriftlichen und der mündlichen Prüfung wie folgt bewertet: ungenügend, genügend, gut, sehr gut.
-2
+<sup>1</sup> Die Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
 
-Die Kommission nimmt die Gesamtbewertung vor und entscheidet über das Bestehen
-der Prüfung. 14
-3
-Sie bescheinigt dem Bewerber, ob er die Prüfung mit Erfolg, mit gutem Erfolg oder mit
-sehr gutem Erfolg bestanden hat.
+V XVIII 778
 
-§ 7 15
-1
+# Änderungstabelle - nach Paragraf
 
-Prüfungsgebühr
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 24.11.1973 | 01.01.1974 | Erstfassung | V XVIII 778 |
+| § 2 Abs. 1 | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 2 Abs. 2 | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 3 Abs. 1, a. | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 3 Abs. 1, c., 2. | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 3 Abs. 1, c., 4. | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 3 Abs. 1, c., 6. | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 3 Abs. 1, c., 9. | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 3 Abs. 1, c., 11. | 03.11.1997 | 01.01.1998 | aufgehoben | G 1997 376 |
+| § 3 Abs. 1, c., 12. | 03.11.1997 | 01.01.1998 | aufgehoben | G 1997 376 |
+| § 4 | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 4a | 03.11.1997 | 01.01.1998 | eingefügt | G 1997 376 |
+| § 6 Abs. 2 | 18.05.2005 | 01.07.2005 | geändert | G 2005 120 |
+| § 7 | 31.03.2008 | 01.01.2009 | geändert | G 2008 141 |
 
-Die Prüfungsgebühr beträgt Fr. 2500.–. Die Gebühr wird vorschussweise erhoben.
+# Änderungstabelle - nach Beschlussdatum
 
-2
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 24.11.1973 | 01.01.1974 | Erlass | Erstfassung | V XVIII 778 |
+| 03.11.1997 | 01.01.1998 | § 2 Abs. 1 | geändert | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 2 Abs. 2 | geändert | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 3 Abs. 1, a. | geändert | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 3 Abs. 1, c., 2. | geändert | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 3 Abs. 1, c., 4. | geändert | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 3 Abs. 1, c., 6. | geändert | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 3 Abs. 1, c., 9. | geändert | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 3 Abs. 1, c., 11. | aufgehoben | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 3 Abs. 1, c., 12. | aufgehoben | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 4 | geändert | G 1997 376 |
+| 03.11.1997 | 01.01.1998 | § 4a | eingefügt | G 1997 376 |
+| 18.05.2005 | 01.07.2005 | § 6 Abs. 2 | geändert | G 2005 120 |
+| 31.03.2008 | 01.01.2009 | § 7 | geändert | G 2008 141 |
 
-Wird die schriftliche Prüfung nicht angetreten, geht ein Betrag von Fr. 200.– an die
-Unkosten. Wird die mündliche Prüfung nicht angetreten, verfällt die Gebühr.
-3
-
-Wird die schriftliche Prüfung nicht bestanden und auf eine Wiederholung verzichtet,
-erhält der Bewerber Fr. 750.– zurückerstattet.
-4
-Für die Wiederholung der schriftlichen Prüfung hat der Bewerber pro Fachbereich Fr.
-500.– zu bezahlen.
-5
-
-Für die Wiederholung der mündlichen Prüfung beträgt die Gebühr Fr. 750.–.
-
-13
-14
-15
-
-Eingefügt durch Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 376).
-Fassung gemäss Änderung vom 18. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 120).
-Fassung gemäss Änderung vom 31. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 141).
-
-4
-
-Nr. 257
-
-§8
-
-Entschädigung der Kommission
-
-Die Entschädigung von Präsident, Mitgliedern und Aktuar der Prüfungskommission
-richtet sich sinngemäss nach dem Beschluss des Obergerichtes über Entschädigungen an
-die Mitglieder vom Obergericht bestellter Prüfungskommissionen 16.
-
-§9
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 24. November 1973
-Im Namen des Obergerichtes
-Der Präsident: Hübscher
-Der Gerichtsschreiber: Lustenberger
-
-16
-
-SRL Nr. 123
+[^1]: SRL Nr. 255
+[^2]: SRL Nr. 255
+[^3]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 1, 2 und 8 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+[^4]: SRL Nr. 123
