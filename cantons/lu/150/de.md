@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "150"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/56830/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/56832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10760"
 format: "pdf"
 ---
 
 Nr. 150
 Gemeindegesetz
-vom 4. Mai 2004* (Stand 1. Januar 2011)
+vom 4. Mai 2004* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 1, 2
@@ -653,6 +653,7 @@ Ausstand
 Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege
 vom 3. Juli 1972 13 auch für
 a. das Gemeindeparlament,
+
 1
 
 11
@@ -774,6 +775,7 @@ für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach 
 1976 14.
 
 14
+
 SRL Nr. 30. Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256),
 wurde die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt.
 
@@ -804,6 +806,7 @@ Grundsätze
 
 Überträgt die Gemeinde Aufgaben einem externen Leistungserbringer, bleibt sie Aufgabenträgerin. Sie überwacht die Aufgabenerfüllung und trägt die Gesamtverantwortung. Sie stellt sicher, dass sie die übertragenen Aufgaben nach Ablauf einer angemessenen Frist wieder selber ausführen oder sie einem andern externen Leistungserbringer
 zur Ausführung übertragen kann.
+
 2
 
 Die Befugnisse der Stimmberechtigten und die Pflichten des Gemeinderates bei der politischen Führung der Gemeinde gelten bei übertragenen Aufgaben sinngemäss.
@@ -1080,6 +1083,7 @@ Rechtsnachfolge
 Die vereinigte Gemeinde übernimmt durch Gesamtrechtsnachfolge alle Rechte und
 Pflichten der aufgelösten Gemeinden sowie ohne Liquidation deren gesamtes Vermögen
 mit Aktiven und Passiven.
+
 2
 
 Bei der Teilung einer Gemeinde regeln die beteiligten Gemeinden die Zuteilung der
@@ -1150,7 +1154,6 @@ Gemeindebürgerrecht
 Bei der Vereinigung wird das Gemeindebürgerrecht der aufgelösten Gemeinden von
 Gesetzes wegen durch das Bürgerrecht der vereinigten Gemeinde ersetzt.
 2
-
 Bei der Teilung einer Gemeinde bestimmen die beteiligten Gemeinden im Vertrag oder
 im rechtsetzenden Erlass, welches Bürgerrecht an die Stelle des Bürgerrechts der aufgelösten Gemeinden tritt.
 
@@ -1162,7 +1165,6 @@ Verzicht auf Abgaben
 
 Für zwingend notwendige und unaufschiebbare Amtshandlungen und Vorkehrungen,
 die durch die Veränderung im Gemeindebestand veranlasst werden, werden weder Gebühren noch sonstige Abgaben erhoben, noch Auslagen geltend gemacht.
-
 2
 
 Die Erhebung von Abgaben des eidgenössischen Rechts bleibt vorbehalten.
@@ -1269,8 +1271,10 @@ b. die Bestandesrechnung.
 
 Die Verwaltungsrechnung ist unterteilt in eine Laufende Rechnung und eine Investitionsrechnung.
 3
+
 Die Rechnungen von Anstalten und Betrieben ohne Rechtspersönlichkeit sind in die
 Gemeinderechnung einzugliedern.
+
 4
 
 Der Regierungsrat erlässt über die Gestaltung der Finanzbuchhaltung Weisungen. Er
@@ -1360,7 +1364,6 @@ Kosten der Leistungen
 Alle Gemeinden haben die Brutto- und die Nettokosten für alle Leistungsgruppen und
 Leistungen im Sinn einer Vollkostenrechnung auszuweisen, auch wenn der Voranschlag
 in der Form des HRM unterbreitet wird.
-
 1
 
 2
@@ -1407,7 +1410,6 @@ und jede Ausgabe bedürfen eines Kredits.
 Alle Kredite erfordern eine Rechtsgrundlage in einem Gesetz oder einem Beschluss der
 Stimmberechtigten. Die Kredithöhe ist aufgrund des voraussichtlichen Finanzbedarfs
 sorgfältig zu ermitteln.
-
 3
 Kredite sind für den Zweck zu verwenden, für den sie bewilligt wurden. Nicht beanspruchte Kredite verfallen.
 4
@@ -1420,7 +1422,8 @@ Nr. 150
 
 § 81
 
-Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgabe
+Freibestimmbarer und gebundener Aufwand, freibestimmbare und
+gebundene Ausgabe
 1
 Ein Aufwand oder eine Ausgabe sind freibestimmbar, wenn die entscheidende Behörde
 bezüglich Umfang des Aufwands oder der Ausgabe, Zeitpunkt oder anderer Modalitäten
@@ -1440,6 +1443,7 @@ zum Jahresende beansprucht werden.
 
 Für Verpflichtungen, die zulasten eines Voranschlagskredits eingegangen wurden,
 können Kreditübertragungen und Rückstellungen gemacht werden.
+
 3
 In den dafür vorgesehenen Fällen kann der Voranschlagskredit auch als Globalbudget
 bewilligt werden. Das Globalbudget ist der ausgewiesene Saldo zwischen Aufwand und
@@ -1457,7 +1461,6 @@ ein Nachtragskredit zu beantragen.
 
 Bei Nachtragskrediten zu Globalbudgets ist, wenn notwendig, der Leistungsauftrag pro
 Leistungsgruppe oder Leistung anzupassen.
-
 3
 
 Nachtragskredite brauchen nicht verlangt zu werden
@@ -1578,8 +1581,10 @@ Für das Verwaltungsvermögen ist eine Anlagebuchhaltung zu führen, aus der die
 Darlehen und Beteiligungen sind nach den Vorschriften für das Finanzvermögen zu
 bewerten. Der Regierungsrat regelt das Nähere in einer Verordnung.
 4
+
 Jeder zu aktivierende Aufwandüberschuss ist linear in zehn Jahren zulasten der Laufenden Rechnung abzuschreiben. Der Bilanzfehlbetrag darf insgesamt einen Drittel des
 ordentlichen Ertrags der Gemeindesteuern nicht übersteigen.
+
 5
 Übersteigt der aktivierte Bilanzfehlbetrag einen Drittel des ordentlichen Ertrags der
 Gemeindesteuern, ist die Differenz im nächstfolgenden Voranschlag vollumfänglich als
@@ -1620,7 +1625,6 @@ Finanzkennzahlen
 
 Der Regierungsrat legt in Zusammenarbeit mit dem Verband Luzerner Gemeinden die
 für die Gemeinden massgeblichen Finanzkennzahlen fest.
-
 2
 
 Er legt in Zusammenarbeit mit dem Verband Luzerner Gemeinden für alle Finanzkennzahlen Bandbreiten fest, innerhalb deren eine gesunde Entwicklung des Finanzhaushalts sicherzustellen ist.
@@ -1633,6 +1637,7 @@ Gemeindefinanzstatistik
 
 Die Lustat Statistik Luzern 23 berechnet die Finanzkennzahlen und veröffentlicht sie in
 der Gemeindefinanzstatistik.
+
 2
 
 Die Gemeinden sind verpflichtet, der Lustat Statistik Luzern die dafür notwendigen
@@ -1900,19 +1905,18 @@ Gemeindebeschwerde
 
 1
 
-Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Verwaltungsgericht mit Gemeindebeschwerde angefochten werden.
+Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Gemeindeorgane und der Gemeindeverbände beim Regierungsrat und die Beschlüsse der Zweckverbände beim Kantonsgericht 25 mit Gemeindebeschwerde angefochten werden.
+
 2
 
 Zur Einreichung der Gemeindebeschwerde gegen einen Beschluss ist befugt, wer ein
 schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
-
 3
 Die Beschwerdefrist beträgt zehn Tage seit der angefochtenen Volksabstimmung oder
 seit Zustellung oder öffentlicher Bekanntgabe des angefochtenen Beschlusses.
 4
 
 Die Gemeindebeschwerde hat nur aufschiebende Wirkung, wenn dies die Beschwerdeinstanz oder das instruierende Departement anordnet.
-
 5
 Mit der Gemeindebeschwerde können gerügt werden:
 a. die unrichtige oder unvollständige Feststellung eines Sachverhalts,
@@ -1932,33 +1936,36 @@ auf den 1. Januar 2008 eine Gemeindeordnung im Sinn dieses Gesetzes.
 Kommt eine Gemeinde dieser Verpflichtung nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen und Regelungen. Der
 Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist unzulässig.
 3
-Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962 25. Die Bestimmungen über die Veränderungen im
+Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962 26. Die Bestimmungen über die Veränderungen im
 Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort
-in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung
-
 25
 
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+26
 
 Nr. 150
 
 35
 
+in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung
 gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende
 Amtsperiode in Kraft.
 
 § 111
 
 Landeskirchen
-Die Landeskirchen haben ihre gesetzlichen Grundlagen spätestens auf den 31. Dezember 2007 an dieses Gesetz anzupassen. Der Regierungsrat kann in begründeten Fällen
-die Frist erstrecken.
+
 1
 
+Die Landeskirchen haben ihre gesetzlichen Grundlagen spätestens auf den 31. Dezember 2007 an dieses Gesetz anzupassen. Der Regierungsrat kann in begründeten Fällen
+die Frist erstrecken.
 2
-
 Solange und soweit die Kirchgemeinden und die kirchlichen Stiftungen der Landeskirchen ihre gesetzlichen Grundlagen noch nicht angepasst und in Kraft gesetzt haben, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962.
 
-§ 112 26
+§ 112 27
 § 113
 
 Statuten der Gemeinde- und der Zweckverbände
@@ -1968,7 +1975,6 @@ Statuten der Gemeinde- und der Zweckverbände
 Die Gemeinde- und die Zweckverbände haben ihre Statuten spätestens auf den 1. Januar 2008 anzupassen.
 
 2
-
 Solange und soweit die Statuten noch nicht angepasst und in Kraft getreten sind, gelten
 die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962. Die Bestimmungen
 über den Finanzhaushalt treten sofort in Kraft.
@@ -1983,41 +1989,41 @@ Für die Einführung der Anlagebuchhaltung gemäss § 88 und des Kostenausweises
 
 Aufhebung eines Erlasses
 
-Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003 27 wird aufgehoben.
+Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003 28 wird aufgehoben.
 
 § 116
 
 Änderung von Erlassen
-Folgende Erlasse werden gemäss Anhang 1 28 geändert:
-a. Bürgerrechtsgesetz vom 21. November 1994 29,
-26
+
+Folgende Erlasse werden gemäss Anhang 1 29 geändert:
+a. Bürgerrechtsgesetz vom 21. November 1994 30,
+27
 
 Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 G 2003 265 (SRL Nr. 156)
-28
 Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
 (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde
 (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+
+28
 29
-SRL Nr. 2
-27
 
 36
 
 Nr. 150
 
-Stimmrechtsgesetz vom 25. Oktober 1988 30,
-Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 31,
-Gemeindegesetz vom 9. Oktober 1962 32,
-Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 33,
-f. Beurkundungsgesetz vom 18. September 1973 34,
-g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 35,
-h. Gesetz über die Volksschulbildung vom 22. März 1999 36,
-i. Gesetz über die Schulzahnpflege vom 15. Mai 1946 37,
-j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 38,
+Stimmrechtsgesetz vom 25. Oktober 1988 31,
+Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 32,
+Gemeindegesetz vom 9. Oktober 1962 33,
+Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 34,
+f. Beurkundungsgesetz vom 18. September 1973 35,
+g. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 36,
+h. Gesetz über die Volksschulbildung vom 22. März 1999 37,
+i. Gesetz über die Schulzahnpflege vom 15. Mai 1946 38,
+j. Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 39,
 k. Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr
-vom 21. Mai 1996 39,
-l. Sozialhilfegesetz vom 24. Oktober 1989 40.
+vom 21. Mai 1996 40,
+l. Sozialhilfegesetz vom 24. Oktober 1989 41.
 b.
 c.
 d.
@@ -2029,11 +2035,11 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 41
+Der Regierungsrat bestimmt das Inkrafttreten. 42
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 42
+Das Gesetz unterliegt dem fakultativen Referendum. 43
 
 Luzern, 4. Mai 2004
 Im Namen des Grossen Rates
@@ -2042,29 +2048,31 @@ Der Staatsschreiber: Viktor Baumeler
 
 30
 
+SRL Nr. 2
 SRL Nr. 10
 SRL Nr. 40
-G XVI 273 (SRL Nr. 150)
 33
-SRL Nr. 187
+G XVI 273 (SRL Nr. 150)
 34
-SRL Nr. 255
+SRL Nr. 187
 35
-SRL Nr. 260
+SRL Nr. 255
 36
-SRL Nr. 400a
+SRL Nr. 260
 37
-SRL Nr. 546
+SRL Nr. 400a
 38
-SRL Nr. 770
+SRL Nr. 546
 39
-SRL Nr. 775
+SRL Nr. 770
 40
-SRL Nr. 892
+SRL Nr. 775
 41
+SRL Nr. 892
+42
 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft
 (K 2004 2202).
-42
+43
 Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
 31
 32
