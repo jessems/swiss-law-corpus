@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/126270/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/126281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -312,14 +312,18 @@ conséquences de la résiliation, le calcul du traitement, la réglementation de
 vacances et les congés.
 3 A moins que le Conseil-exécutif ne soit, en qualité d'autorité d'engagement, compétent pour conclure le
 
-contrat de travail, la compétence en incombe aux Directions ou à la Chancellerie d'Etat, d'entente avec le
-service compétent de la Direction des finances. Le contrat de travail est conclu d'entente avec la Direction
-de la justice, des affaires communales et des affaires ecclésiastiques lorsque la Direction des finances est
-concernée.
-4 La Cour suprême, le Tribunal administratif et le Parquet général sont compétents pour conclure, dans
+contrat de travail, la compétence en incombe aux Directions ou à la Chancellerie d'Etat ainsi qu'aux
+établissements dotés de la personnalité juridique soumis à la présente loi, d'entente avec le service
+compétent de la Direction des finances. Le contrat de travail est conclu d'entente avec la Direction de la
+justice, des affaires communales et des affaires ecclésiastiques lorsque la Direction des finances est
+concernée. [Teneur du 20. 11. 2012]
+4 La Direction de la magistrature, la Cour suprême, le Tribunal administratif, les autres autorités de justice
 
-leurs domaines respectifs, des contrats de travail dérogeant ponctuellement aux dispositions de la
-législation sur le personnel. [Introduit le 11. 6. 2009]
+administrative indépendantes de l'administration et le Parquet général sont compétents pour conclure,
+dans leurs domaines respectifs, des contrats de travail dérogeant ponctuellement aux dispositions de la
+législation sur le personnel. Le service compétent de la Direction des finances prend position au préalable.
+[Teneur du 20. 11. 2012]
+
 Art. 19
 Autorité d'engagement [Teneur du 2. 4. 2008]
 1 Le Conseil-exécutif, la Direction de la magistrature, la Cour suprême, le Tribunal administratif, les autres
@@ -332,7 +336,9 @@ d'engagement. [Teneur du 11. 6. 2009]
 peuvent, par voie d'ordonnance, déléguer cette compétence aux unités administratives qui leur sont
 subordonnées.
 3 La Cour suprême peut déléguer sa compétence aux tribunaux régionaux [Teneur du 11. 6. 2009] .
+4 Le Parquet général peut déléguer sa compétence aux procureurs et procureures en chef ainsi qu'au
 
+procureur ou à la procureure des mineurs en chef. [Introduit le 20. 11. 2012]
 Art. 20
 Autorité de surveillance
 1 L'autorité de surveillance est en règle générale l'autorité d'engagement [Teneur du 2. 4. 2008] .
@@ -346,12 +352,12 @@ d'engagement est une unité administrative qui leur est subordonnée. [Teneur du
 
 Art. 21
 Recrutement
+
 1 Le Conseil-exécutif règle la procédure visant à pourvoir les postes vacants.
 2 Avant de repourvoir un poste, il faut vérifier s’il ne peut pas être supprimé ou attribué au ou à la titulaire
 
 d’un autre poste.
 Art. 22
-
 Période probatoire
 1 Sous réserve d’une réglementation dérogatoire applicable de cas en cas, l’autorité d’engagement
 
@@ -417,11 +423,11 @@ Art. 26
 Résiliation avec effet immédiat
 L’une ou l’autre des parties peut résilier les rapports de travail avec effet immédiat s’il existe de justes
 motifs. Sont notamment considérées comme de justes motifs les circonstances qui, selon les règles de la
+
 bonne foi, ne permettent pas d’exiger des parties la continuation des rapports de travail.
 Art. 27
 Rapports de travail à durée déterminée
 Un engagement à durée déterminée prend fin sans préavis au terme de celle-ci.
-
 Art. 27a [Introduit le 2. 4. 2008]
 Convention de départ
 1 D'un commun accord, il peut être mis fin aux rapports de travail par une convention de départ.
@@ -432,12 +438,16 @@ Des contributions peuvent en outre être octroyées au coût d'une aide extérie
 professionnelle.
 3 A moins que le Conseil-exécutif ne soit, en qualité d'autorité d'engagement, compétent pour conclure la
 
-convention de départ, la compétence en incombe aux Directions ou à la Chancellerie d'Etat, d'entente
-avec le service compétent de la Direction des finances, ou pour leurs domaines respectifs à la Cour
-suprême, au Tribunal administratif, aux autres autorités de justice administrative indépendantes de
-l'administration et au Parquet général. La convention de départ est conclue d'entente avec la Direction de
-la justice, des affaires communales et des affaires ecclésiastiques lorsque la Direction des finances est
-concernée. [Teneur du 11. 6. 2009]
+convention de départ, la compétence en incombe aux Directions ou à la Chancellerie d'Etat ainsi que, pour
+leurs domaines respectifs, aux établissements dotés de la personnalité juridique soumis à la présente loi,
+d'entente avec le service compétent de la Direction des finances. La convention de départ est conclue
+d'entente avec la Direction de la justice, des affaires communales et des affaires ecclésiastiques lorsque la
+Direction des finances est concernée. [Teneur du 20. 11. 2012]
+4 La Direction de la magistrature, la Cour suprême, le Tribunal administratif, les autres autorités de justice
+
+administrative indépendantes de l'administration et le Parquet général sont compétents pour conclure les
+conventions de départ dans leurs domaines respectifs. Le service compétent de la Direction des finances
+prend position au préalable. [Introduit le 20. 11. 2012]
 Art. 28
 Résiliation en temps inopportun
 1 Après l’échéance de la période probatoire, l’autorité d’engagement ne peut résilier les rapports de travail
@@ -491,6 +501,7 @@ de résiliation a été suspendu, les rapports de travail se poursuivent jusqu�
 
 travail pour de justes motifs.
 Art. 29
+
 Conséquences d’une résiliation non motivée
 1 Si les rapports de travail sont résiliés par voie de décision sans motifs pertinents au sens de l’article 25,
 
@@ -500,7 +511,6 @@ alinéa 2, ou sans justes motifs au sens de l’article 26, la personne concern�
 personne concernée pour des raisons dont celle-ci n’est pas responsable, celle-ci bénéficie d’un droit au
 sens de l’article 32 ou 33.
 Art. 30
-
 Résiliation à la suite de la suppression d’un poste
 1 L’autorité d’engagement résilie les rapports de travail par voie de décision si un poste est supprimé et
 
@@ -561,6 +571,7 @@ années de cotisation auprès de l’institution de prévoyance.
 2 La rente spéciale est versée jusqu’à ce que le droit réglementaire complet à la rente de vieillesse soit
 
 atteint. [Teneur du 2. 4. 2008]
+
 3 Quiconque a droit à une rente spéciale a également droit à une rente de raccordement de la part de
 
 l’institution de prévoyance.
@@ -572,7 +583,6 @@ résiliation non fautive des rapports de travail.
 5 Si le ou la bénéficiaire d’une rente spéciale reprend une activité lucrative, les dispositions en matière de
 
 révision d’une rente d’invalidité et en matière de assurance de l’institution de prévoyance s’appliquent par
-
 analogie.
 Art. 34
 Licenciement non fautif
@@ -597,9 +607,13 @@ Direction des finances est concernée.
 
 [Teneur du 2. 4. 2008] . L'autorité compétente conformément à l'alinéa 2 peut déférer la détermination de la
 faute au Conseil-exécutif si la faute prête à contestation à l'intérieur de l'administration.
-4 La détermination de la faute incombe aux autres autorités d'engagement au sens de l'article 19 au
+4 Les établissements dotés de la personnalité juridique soumis à la présente loi qui ont le statut d'autorité
 
-moment de la résiliation des rapports de travail. [Introduit le 11. 6. 2009]
+d'engagement au sens de l'article 19 déterminent la faute d'entente avec la Direction des finances. La
+Direction de la magistrature, la Cour suprême, le Tribunal administratif, les autres autorités de justice
+administrative indépendantes de l'administration et le Parquet général, dans la mesure où ils sont l'autorité
+d'engagement au sens de l'article 19, sollicitent une prise de position du service compétent de la Direction
+des finances avant la détermination de la faute en matière de prévoyance. [Teneur du 20. 11. 2012]
 Art. 36
 Financement des frais
 Le canton indemnise la CPB et la CACEB pour les prestations supplémentaires et les pertes de recettes
@@ -618,6 +632,7 @@ en cours de période, elle est valable jusqu'à la fin de celle-ci.
 Art. 38 [Teneur du 5. 4. 2011]
 Autorité de surveillance
 La surveillance des membres d'autorité à titre principal est réglementée comme suit:
+
 a
 
 les membres de la Cour suprême et du Tribunal administratif, ainsi que le procureur général ou la
@@ -716,7 +731,6 @@ fautive
 En cas de révocation ou de non-réélection non fautive, les dispositions des articles 31 à 36 s'appliquent.
 Le tribunal de révocation détermine si la non-réélection ou la résiliation avant la fin de la période de
 fonction est fautive ou non.
-
 Art. 44
 ... [Abrogé le 5. 4. 2011]
 3. Droits et devoirs des agents et des agentes
@@ -759,6 +773,7 @@ Les Directions et la Chancellerie d’Etat peuvent instaurer des systèmes et in
 supérieurs hiérarchiques afin de garantir la qualité de l’encadrement.
 Art. 50
 Certificat de travail
+
 1 Les agents et les agentes peuvent demander en tout temps un certificat portant sur la nature et la durée
 
 des rapports de travail, ainsi que sur leurs performances et leur conduite.
@@ -773,17 +788,17 @@ justice et d’avocat, en fonction de leur degré de responsabilité.
 2 Les frais de justice ou d’avocat peuvent être avancés à la personne concernée.
 
 Art. 52
-Exercice d’une charge publique
-1 Les agents et les agentes ont le droit d’exercer une charge publique pour autant qu’elle soit compatible
+Exercice d'une charge publique
+1 Les agents et les agentes ont le droit d'exercer une charge publique pour autant qu'elle soit compatible
 
 avec leur fonction.
-2 Selon l’importance de la charge publique, l’agent ou l’agente peut lui consacrer au maximum 15 jours de
+2 Selon l'importance de la charge publique, l'agent ou l'agente peut lui consacrer au maximum 15 jours de
 
-travail par an sans réduction de traitement ni contribution. Si l’exercice de la charge exige une absence
-supérieure, le Conseil-exécutif est habilité à statuer de cas en cas. Il peut dans ce cas fixer une réduction
-appropriée du traitement ou une obligation de verser une contribution sur l’indemnité perçue pour
-l’exercice de la charge publique.
-3 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
+travail par an sans réduction de traitement ni contribution. Si l'exercice de la charge exige une absence
+supérieure, le Conseil-exécutif ou la Direction de la magistrature sont habilités à statuer de cas en cas. Ils
+peuvent dans ce cas fixer une réduction appropriée du traitement ou une obligation de verser une
+contribution sur l'indemnité perçue pour l'exercice de la charge publique. [Teneur du 20. 11. 2012]
+3 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
 
 Art. 53
 Activités annexes
@@ -817,6 +832,7 @@ Participation à la formation
 Le Conseil-exécutif règle, par voie d’ordonnance, l’éventualité et les modalités d’une obligation des
 agents et des agentes de collaborer à la formation d’apprentis et d’apprenties ainsi que de stagiaires.
 Art. 57
+
 Horaire de travail et formes de travail
 Le Conseil-exécutif fixe l’horaire de travail et les formes de travail par voie d’ordonnance. Il est en
 particulier habilité à différencier les diverses catégories de personnel et à adopter des réglementations
@@ -827,7 +843,6 @@ Secret de fonction, déposition en justice
 
 leurs fonctions et qui, de par leur nature même ou en vertu de prescriptions particulières, doivent être
 tenus secrets. Cette obligation demeure après la résiliation des rapports de travail.
-
 2 Les agents et les agentes ne peuvent déposer sur ces faits devant les tribunaux, devant d’autres
 
 autorités de justice indépendantes de l’administration, en première instance en procédure administrative
@@ -906,7 +921,6 @@ fonction.
 4.1 Traitement
 4.1.1 Dispositions générales
 Art. 62
-
 Droit au traitement
 1 Les agents et les agentes ont droit pendant la durée des rapports de travail à un traitement et, le cas
 
@@ -971,6 +985,7 @@ Les agentes ont droit au congé payé de maternité. Le Conseil-exécutif en fix
 durée des rapports de travail.
 Art. 67
 Poursuite du versement du traitement aux membres de la famille
+
 1 En cas de décès d’un agent ou d’une agente, les membres de sa famille ou d’autres personnes qui
 
 étaient à sa charge ont le droit de percevoir son traitement depuis la date du décès jusqu’à la fin du mois
@@ -982,7 +997,6 @@ perçu des prestations d’entretien fondées sur un contrat ou sur un jugement,
 continuent d’être versées au maximum à concurrence du montant versé jusque-là et au plus pendant trois
 mois.
 4.1.2 Système salarial
-
 Art. 68
 Composantes du traitement
 1 Le traitement se compose du traitement de base et d’une composante déterminée individuellement.
@@ -1031,6 +1045,7 @@ une catégorie professionnelle lorsque les circonstances particulières l’exig
 5 Le Conseil-exécutif règle les détails par voie d’ordonnance.
 
 Art. 73
+
 Exceptions à l’évaluation des performances et du comportement
 Le Conseil-exécutif désigne les fonctions dont les tâches rendent inopportune une évaluation des
 performances et du comportement influant sur le traitement. Il fixe la progression du traitement ou le
@@ -1041,7 +1056,6 @@ Progression générale des traitements
 
 base arrêtés en annexe, en tenant compte des conditions du marché de l’emploi, de l’évolution du
 renchérissement et de la situation financière du canton.
-
 2 Il n’existe pas de droit à la progression générale des traitements.
 
 Art. 75
@@ -1099,21 +1113,20 @@ Prestataires de services à titre accessoire
 1 Les prestataires de services à titre accessoire perçoivent pour leur activité une indemnité, dont le
 
 montant est fixé par le Conseil-exécutif ou par l’unité administrative habilitée par lui.
+
 2 Les montants des indemnités fixés par le droit fédéral sont réservés.
 
 4.1.4 Réglementations spéciales
 Art. 81
-Autorités judiciaires
+Autorités de justice [Teneur du 20. 11. 2012]
 1 Les membres de la Cour suprême et du Tribunal administratif, le président ou la présidente et le vice-
 
 président ou la vice-présidente de la Commission des recours en matière fiscale ainsi que le procureur
 général ou la procureure générale sont placés dans la classe de traitement la plus élevée. [Teneur du 11.
 6. 2009]
+2 Les membres de la Direction de la magistrature touchent [Teneur du 20. 11. 2012] un supplément annuel
 
-2 Le président ou la présidente respectivement de la Cour suprême et du Tribunal administratif touche un
-
-supplément annuel de 4000 francs. Le Conseil-exécutif peut adapter ce montant en fonction du
-renchérissement.
+de 4000 francs. Le Conseil-exécutif peut adapter ce montant en fonction du renchérissement.
 Art. 82
 Chancelier ou chancelière
 1 Le chancelier ou la chancelière est placée dans la classe de traitement la plus élevée.
@@ -1169,6 +1182,7 @@ pour six enfants.
 
 ont tout de même droit à l’allocation d’entretien. Si le père et la mère perçoivent tous les deux l’allocation
 d’entretien prévue par la présente loi ou des allocations analogues versées par d’autres employeurs, le
+
 montant total qu’ils perçoivent à eux deux ne peut être supérieur au montant maximal fixé à l’alinéa 1.
 4 Les agents et les agentes travaillant à temps partiel ont droit à l’allocation d’entretien
 
@@ -1178,7 +1192,6 @@ proportionnellement à leur degré d’occupation.
 taux déterminant pour les traitements de base (art. 74).
 4.2.3 Allocation de fonction
 Art. 87
-
 1 Pour l’attribution temporaire de tâches supplémentaires ou la suppléance de longue durée, les agents et
 
 les agentes peuvent être indemnisés par le versement d’une allocation de fonction.
@@ -1230,6 +1243,7 @@ Autres systèmes d’incitation
 Le Conseil-exécutif peut instaurer, par voie d’ordonnance, d’autres systèmes d’incitation dans le but
 d’encourager les performances et de préserver la compétitivité du canton sur le marché de l’emploi.
 4.4 Contributions à la formation
+
 Art. 93
 1 L’employeur peut prendre en charge la totalité ou une partie des frais de formation, de perfectionnement
 
@@ -1239,7 +1253,6 @@ ou de formation continue des agents et des agentes pour autant que cela présent
 partie lorsque les rapports de travail sont résiliés dans des délais déterminés ou lorsque la formation, le
 perfectionnement ou la formation continue est interrompue pour des raisons inhérentes à la personne
 concernée elle-même.
-
 3 Pour régler le financement et le remboursement de contributions aux frais de perfectionnement ou de
 
 formation continue, l’autorité compétente peut conclure des contrats de droit public au cas par cas.
@@ -1290,6 +1303,7 @@ l’article 32 et les indemnisations conformément aux articles 51 et 54, se pre
 de la date d’exigibilité.
 5. Protection d'assurance
 Art. 98
+
 Assurances [Teneur du 2. 4. 2008]
 1 Les agents et les agentes sont assurés conformément aux prescriptions de la loi fédérale du 20 mars
 
@@ -1300,7 +1314,6 @@ la participation du canton au paiement des primes en sa qualité d’employeur.
 3 Il peut en outre souscrire des assurances d’indemnités journalières en cas de maladie. Le canton
 
 participe en tant qu’employeur en payant la moitié des primes. [Introduit le 2. 4. 2008]
-
 Art. 99
 Prévoyance professionnelle
 1 Les agents et les agentes ont droit à une assurance convenable contre les risques de la vieillesse, de
@@ -1354,6 +1367,7 @@ négligence grave vis-à-vis du canton ou de l’organisation publique qui les e
 2 Lorsque plusieurs personnes responsables ont causé ensemble le dommage, elles répondent
 
 proportionnellement à leur faute vis-à-vis du canton ou de l’organisation publique.
+
 3 Le canton ou l’organisation publique concernée peut renoncer totalement ou partiellement à exercer ses
 
 droits envers les personnes responsables si cela s’avère justifié compte tenu des circonstances. Il ou elle
@@ -1363,7 +1377,6 @@ de celles-ci si elle est difficile.
 Art. 104 [Teneur du 10. 4. 2008]
 Procédure
 1. en cas de prétentions contre le canton [Teneur du 10. 4. 2008]
-
 1 La Direction chargée du domaine dont relèvent les faits motivant les prétentions statue par voie de
 
 décision sur les prétentions contestées qui sont dirigées contre le canton et concernent des dommagesintérêts ou une indemnité à titre de réparation morale.
@@ -1415,37 +1428,45 @@ et motivée.
 
 dépens.
 Art. 107
+
 Décision
-1 Sous réserve de prescriptions contraires de la présente loi ou de la législation spéciale, l’employeur rend
+1 Sous réserve de prescriptions contraires de la présente loi ou de la législation spéciale, l'employeur rend
 
 une décision en cas de litiges découlant des rapports de travail et sur lesquels les parties ne parviennent
 pas à trouver un accord.
-2 A moins que la présente loi n’en dispose autrement, l’autorité de l’employeur habilitée à prononcer la
+2 A moins que la présente loi n'en dispose autrement, l'autorité de l'employeur habilitée à prononcer la
 
 décision est
-
 a
 
 le service compétent de la Direction des finances lorsque le litige porte sur des prétentions
-salariales, des prétentions récursoires en vertu de l’article 102 ou des prétentions en
-responsabilité en vertu de l’article 103;
+salariales; [Teneur du 20. 11. 2012]
 
 b
 
-l’autorité d'engagement [Teneur du 2. 4. 2005] , le service compétent de la Direction de la justice,
-des affaires communales et des affaires ecclésiastique ou l’unité administrative qui est partie au
+le service compétent de la Direction des finances ou la Direction de la magistrature lorsque le
+litige porte sur des prétentions récursoires en vertu de l'article 102 ou des prétentions en
+responsabilité en vertu de l'article 103; [Teneur du 20. 11. 2012]
+
+c
+
+l'autorité d'engagement [Teneur du 2. 4. 2005] , le service compétent de la Direction de la justice,
+des affaires communales et des affaires ecclésiastique ou l'unité administrative qui est partie au
 contrat pour le canton dans les autres cas de litiges, y compris les litiges portant sur la
-progression du traitement conformément à l’article 72.
+progression du traitement conformément à l'article 72. [Ancienne lettre b]
 
 3 La procédure est gratuite.
 
 Art. 108
-Procédure
-1 Pour autant que la présente loi n’en dispose autrement, la LPJA s’applique à la procédure.
+Voies de droit [Teneur du 20. 11. 2012]
+1 Pour autant que la présente loi n'en dispose autrement, la LPJA s'applique à la procédure.
 2 Les recours déposés contre la résiliation de rapports de travail ou prononçant la suspension provisoire
 
-n’ont pas d’effet suspensif à moins que l’autorité d’instruction ne l’ordonne.
-3 ... [Abrogé le 10. 4. 2008]
+n'ont pas d'effet suspensif à moins que l'autorité d'instruction ne l'ordonne.
+3 Dans la mesure où la Cour suprême et le Parquet général ont délégué leur compétence en vertu de
+
+l'article 19, ils statuent sur les recours contre les décisions des autorités par eux habilitées. [Teneur du 20.
+11. 2012]
 
 8. Exécution
 Art. 109
@@ -1486,6 +1507,7 @@ solidarité annuelle visant à indemniser les charges que l’exécution de la p
 associations de personnel. La contribution de solidarité équivaut au maximum à deux pour mille d’un
 traitement de base annuel brut situé au milieu de l’échelle des traitements. La convention collective de
 travail fixe le mode de perception et l’affectation de la contribution de solidarité.
+
 9. Dispositions transitoires et dispositions finales
 Art. 111
 Rapports de travail existants
@@ -1496,7 +1518,6 @@ poursuivent conformément au nouveau droit.
 3 Les rapports de travail à durée déterminée se poursuivent jusqu’à l’échéance de la durée d’engagement
 
 convenue en vertu de l’ancien droit.
-
 Art. 112
 Anciennes prestations spéciales de la CPB
 1 Les conditions à remplir pour avoir droit aux rentes spéciales que la CPB verse déjà à l’entrée en
@@ -1548,6 +1569,7 @@ de traitement. Le Conseil-exécutif fixe la valeur de l’échelon par voie d’
 
 conformément à l’article 48. Un perfectionnement professionnel utile à l’exercice de la fonction peut être
 pris en compte pour la progression du traitement.
+
 3 Une progression de traitement peut exceptionnellement être accordée à un collaborateur, à une agent, à
 
 une agente ou à une catégorie professionnelle lorsque les circonstances particulières l’exigent.
@@ -1559,7 +1581,6 @@ de la loi du 5 novembre 1992 sur le statut général de la fonction publique (lo
 adoptée le 20 novembre 2003 par le Grand Conseil sont rejetés en votation populaire, l’article 72 entre en
 vigueur avec le libellé adopté en seconde lecture par le Grand Conseil.
 Art. 116
-
 Remplacement de l’allocation d’entretien
 Le Conseil-exécutif présente au Grand Conseil d’ici au 30 juin 2008 un projet de modification de la
 présente loi qui prévoit la suppression de l’allocation d’entretien au sens de l’article 86 et son
@@ -1602,15 +1623,15 @@ personnel, OPers) (RSB 153.011.1),
 l’administration cantonale bernoise (décret sur les traitements) (RSB 153.311),
 5. ordonnance du 26 juin 1996 sur les traitements (OTr) (RSB 153.311.1).
 Art. 119
+
 Publication
-La publication conformément à l’article 54 de la loi du 5 mai 1980 sur les droits politiques (LDP) [RSB
-141.1] intervient après la validation des résultats de la votation populaire sur le «Projet populaire pour un
-système de salaires équitable» (art. 18 LDP).
+La publication conformément à l'article 54 de la loi du 5 mai 1980 sur les droits politiques (LDP) [Abrogée
+par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1] intervient après la validation des résultats de la
+votation populaire sur le «Projet populaire pour un système de salaires équitable» (art. 18 LDP).
 Art. 120
 Entrée en vigueur
 La présente loi entre en vigueur le 1er juillet 2005.
 Berne, le 16 septembre 2004
-
 Au nom du Grand Conseil,
 le président: Dätwyler
 le vice-chancelier: Krähenbühl
@@ -1744,7 +1765,6 @@ Traitement de base
 Appendice
 16.9.2004 L
 ROB 05–45; en vigueur dès le 1. 7. 2005
-
 Modifications
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
@@ -1781,3 +1801,6 @@ ROB 11–95 (II.); L sur les Eglises nationales bernoises (L sur les Eglises, LE
 2012
 1.2.2012 L
 ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 7. 2012
+20.11.2012 L
+ROB 13–23; L concernant la mise à jour de la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 6. 2013
