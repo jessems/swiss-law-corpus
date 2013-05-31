@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "205"
 title: "Verordnung über die Zuständigkeiten gemäss dem Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/62141/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/62142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11745"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Zuständigkeiten gemäss dem Bundesgesetz über internationale Kindesentführung und
 die Haager Übereinkommen zum Schutz von
 Kindern und Erwachsenen
-vom 16. Juni 2009* (Stand1. Juli 2009)
+vom 16. Juni 2009* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die Artikel 2 Absatz 1, 7 Absatz 1 und 12 Absatz 1 des Bundesgesetzes über
@@ -28,7 +28,8 @@ beschliesst:
 Zweck
 
 Die Verordnung regelt die Zuständigkeiten nach dem Bundesgesetz über internationale
-Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007 3.
+Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und
+Erwachsenen (BG-KKE) vom 21. Dezember 2007 3.
 
 §2
 
@@ -40,8 +41,7 @@ Zentrale Behörde des Kantons Luzern gemäss BG-KKE ist der Regierungsstatthalte
 des Amtes Luzern.
 
 2
-
-Zuständiges Gericht und Vollstreckungsbehörde gemäss BG-KKE ist das Obergericht.
+Zuständiges Gericht und Vollstreckungsbehörde gemäss BG-KKE ist das Kantonsgericht 4.
 
 * G 2009 186
 1
@@ -50,6 +50,8 @@ BBl 2008 33 (SR 211.222.32)
 SRL Nr. 1
 3
 BBl 2008 33 (SR 211.222.32)
+4
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 
 2
 
