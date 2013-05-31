@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "27"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/55417/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/55418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10432"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 27
 Gesetz
 über die amtlichen Veröffentlichungen
 (Publikationsgesetz)
-vom 20. März 1984* (Stand 1. August 2008)
+vom 20. März 1984* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983 1,
@@ -30,7 +30,6 @@ Beilagen, sofern die Rechtsordnung nichts anderes vorsieht.
 2
 
 Rechtsetzende Erlasse oder einzelne Bestandteile von Erlassen, die sich zur Veröffentlichung nach Absatz 1 nicht eignen, werden durch öffentliche Auflage amtlich bekanntgemacht. Die öffentliche Auflage ist im Kantonsblatt anzuzeigen.
-
 3
 
 In Notfällen genügt eine vorläufige Bekanntmachung des wesentlichen Inhalts durch
@@ -46,7 +45,6 @@ vorgeschrieben sind, durch die Behörde angeordnet, welche den entsprechenden Be
 2
 
 Zur Anordnung der amtlichen Veröffentlichungen der Luzerner Gerichts- und Verwaltungsentscheide ist die Behörde zuständig, welche die Entscheide erlassen hat.
-
 * G 1984 45
 1
 GR 1983 356
@@ -89,9 +87,9 @@ Luzerner Kantonsblatt vorgeschrieben ist,
 h. weitere Mitteilungen der Gemeinden und der Landeskirchen von allgemeinem Interesse,
 
 2
-
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
 §§ 5, 8, 9, 11 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+3
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
 §§ 5, 8, 9, 11 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 4
@@ -99,7 +97,6 @@ Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (
 5
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
 §§ 5, 8, 9, 11 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-3
 
 Nr. 27
 i.
@@ -172,7 +169,7 @@ Nr. 27
 
 b. die Gesetze und Konkordate sowie Dekrete, soweit diese auch Rechtssätze enthalten, welche in der Volksabstimmung angenommen wurden oder gegen die das Referendum innert der gesetzten Frist nicht zustande kam,
 c. die übrigen Erlasse rechtsetzenden Inhalts des Kantonsrates, des Regierungsrates,
-des Erziehungsrates, des Obergerichts und des Verwaltungsgerichts.
+des Erziehungsrates und des Kantonsgerichtes 6.
 
 § 10
 1
@@ -220,22 +217,25 @@ Bezeichnung und Inhalt
 1
 
 Unter dem Titel «Luzerner Gerichts- und Verwaltungsentscheide» (LGVE) wird eine
-Auswahl von Entscheiden der obersten Gerichts- und Verwaltungsbehörden (Obergericht, Verwaltungsgericht und Regierungsrat) veröffentlicht.
-2
+Auswahl von Entscheiden der obersten Gerichts- und Verwaltungsbehörden (Kantonsgericht und Regierungsrat) veröffentlicht. 7
 
-In den Luzerner Gerichts- und Verwaltungsentscheiden können auch Weisungen veröffentlicht werden.
+6
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurden die Bezeichnungen «Obergericht» und «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 
 Nr. 27
 
+5
+
+2
+In den Luzerner Gerichts- und Verwaltungsentscheiden können auch Weisungen veröffentlicht werden.
+
 § 14
 
-5
 Erscheinungsweise
-
-1
-
 Die Luzerner Gerichts- und Verwaltungsentscheide werden jedes Jahr in einem Band
 herausgegeben.
+1
 
 2
 
@@ -247,30 +247,24 @@ Alle zehn Jahre erscheint ein Generalregister.
 
 3. Redaktion, Herausgabe und Verbreitung des Luzerner
 Kantonsblattes und dessen Beilagen
-§ 15
+§ 15 8
 
 Redaktion
-Der Staatskanzlei obliegt, unter Vorbehalt der Absätze 2 und 3, die Gesamtredaktion
-des Luzerner Kantonsblattes und dessen Beilagen.
+
 1
+
+Der Staatskanzlei obliegt, unter Vorbehalt von Absatz 2, die Gesamtredaktion des Luzerner Kantonsblattes und dessen Beilagen.
 
 2
 
-Dem Obergericht obliegt die Redaktion des gerichtlichen Teils des Luzerner Kantonsblattes und der zu veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
-3
-Dem Verwaltungsgericht obliegt die Redaktion der zu veröffentlichenden Entscheide
-aus seinem Zuständigkeitsbereich.
+Dem Kantonsgericht obliegt die Redaktion des gerichtlichen Teils des Luzerner Kantonsblattes und der zu veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
 
 § 16
-
-Herausgabe
-
 1
-
-Die Staatskanzlei gibt das Luzerner Kantonsblatt und dessen Beilagen heraus.
-
 2
 
+Herausgabe
+Die Staatskanzlei gibt das Luzerner Kantonsblatt und dessen Beilagen heraus.
 Der Regierungsrat legt für den Inseratenteil die Bedingungen fest.
 
 3
@@ -286,21 +280,22 @@ Der Regierungsrat legt die Abonnementspreise fest und regelt die Abgabe von Frei
 § 17
 
 Auflage zur Einsicht
-
+Die Staatskanzlei, das Staatsarchiv und die Gemeinden legen das Luzerner Kantonsblatt und dessen Beilagen zur Einsicht auf. Die Gemeinden bewahren das Luzerner Kantonsblatt und dessen Beilagen während mindestens zehn Jahren auf. 9
 1
 
-Die Staatskanzlei, das Staatsarchiv und die Gemeinden legen das Luzerner Kantonsblatt und dessen Beilagen zur Einsicht auf. Die Gemeinden bewahren das Luzerner Kantonsblatt und dessen Beilagen während mindestens zehn Jahren auf. 6
-2
-
-In den Gastgewerbebetrieben ist das Luzerner Kantonsblatt, ohne Beilagen, zur Einsicht aufzulegen.
-
-6
-
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+7
+Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem
+1. Juni 2013 (G 2012 189).
+8
+Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem
+1. Juni 2013 (G 2012 189).
 
 6
 
 Nr. 27
+
+2
+In den Gastgewerbebetrieben ist das Luzerner Kantonsblatt, ohne Beilagen, zur Einsicht aufzulegen.
 
 III. Verzeichnis und Herausgabe der geltenden
 Erlasse
@@ -318,20 +313,19 @@ Das nachgeführte Verzeichnis ist mindestens alle fünf Jahre zu veröffentliche
 § 19
 
 Herausgabe
-
-1
-
 Die Staatskanzlei gibt die geltenden Erlasse mit rechtsetzendem Inhalt einzeln heraus.
 In den Einzelausgaben werden alle Änderungen nachgeführt.
+1
+
 2
 
 Ändert sich die Bezeichnung eines Verwaltungsorgans oder dessen Zuordnung zu einem Departement aufgrund von Organisationsentscheiden des Regierungsrates, passt die
 Staatskanzlei die Bezeichnungen in den Einzelausgaben der Erlasse an. Eine formelle
-Änderung der entsprechenden Erlasse ist nicht erforderlich. 7
+Änderung der entsprechenden Erlasse ist nicht erforderlich. 10
 3
 
 Die Departemente wirken bei der Nachführung von Erlassen ihres Zuständigkeitsbereichs mit. Sie melden die neuen Bezeichnungen und Zuordnungen umgehend der
-Staatskanzlei. 8
+Staatskanzlei. 11
 
 § 20
 1
@@ -340,22 +334,24 @@ Erscheinungsweise
 
 Die Einzelausgaben der geltenden Erlasse erscheinen in Broschürenform.
 
-2
-In den Einzelausgaben werden die Fundstellen der Veröffentlichung des Grunderlasses
-und aller Änderungen mit dem Datum ihres Inkrafttretens als Fussnoten angemerkt. Im
-Anhang werden alle Änderungen chronologisch verzeichnet.
+9
 
-7
+Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
-8
+11
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
+10
 
 Nr. 27
 
 7
 
+2
+In den Einzelausgaben werden die Fundstellen der Veröffentlichung des Grunderlasses
+und aller Änderungen mit dem Datum ihres Inkrafttretens als Fussnoten angemerkt. Im
+Anhang werden alle Änderungen chronologisch verzeichnet.
 3
 In den Einzelausgaben können zur Erleichterung der Rechtsanwendung erläuternde
 Hinweise als Fussnoten aufgenommen werden. Die Einzelausgaben können mit einem
@@ -365,12 +361,10 @@ Sachregister versehen werden.
 § 21
 
 Systematische Rechtssammlung des Kantons Luzern
-
+Die Systematische Rechtssammlung des Kantons Luzern besteht aus den im Verzeichnis gemäss § 18 aufgeführten bereinigten Einzelausgaben der Erlasse und aus dem Verzeichnis der geltenden Erlasse.
 1
 
-Die Systematische Rechtssammlung des Kantons Luzern besteht aus den im Verzeichnis gemäss § 18 aufgeführten bereinigten Einzelausgaben der Erlasse und aus dem Verzeichnis der geltenden Erlasse.
 2
-
 Die Erlasse werden nach der Systematik des Verzeichnisses geordnet und in neun Bänden mit der erforderlichen Anzahl Ordner herausgegeben.
 3
 
@@ -384,11 +378,9 @@ bekanntgegeben.
 § 22
 
 Kleine Rechtssammlung des Kantons Luzern
-
-1
-
 Die Kleine Rechtssammlung des Kantons Luzern besteht aus einer Auswahl der wichtigsten Erlasse in bereinigten Einzelausgaben und aus dem Verzeichnis der geltenden
 Erlasse.
+1
 
 2
 
@@ -405,13 +397,18 @@ Redaktion
 Die Redaktion der Rechtssammlungen obliegt der Staatskanzlei.
 
 § 24
-1
-2
-3
 
 Herausgabe
+
+1
+
 Die Staatskanzlei gibt die Rechtssammlungen heraus.
+
+2
+
 Die Rechtssammlungen werden im Abonnement abgegeben.
+
+3
 
 Der Regierungsrat legt die Abonnementspreise fest und regelt die Abgabe von Freiexemplaren.
 
@@ -425,7 +422,7 @@ IV. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Durch dieses Gesetz wird das Gesetz über die amtlichen Bekanntmachungen vom 30.
-Mai 1883 9 aufgehoben.
+Mai 1883 12 aufgehoben.
 
 § 26
 
@@ -437,17 +434,17 @@ Erlasse mit rechtsetzendem Inhalt, welche vor dem Inkrafttreten dieses Gesetzes 
 
 Inkrafttreten
 
-Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum 10.
+Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum 13.
 
 Luzern, 20. März 1984
 Im Namen des Grossen Rates
 Der Präsident: Klaus Fellmann
 Der Staatsschreiber: Franz Schwegler
 
-9
+12
 
 G VII 10 und Z I 328
 Dieses Gesetz wurde am 24. März 1984 im Kantonsblatt publiziert (K 1984 308). Die Referendumsfrist
 lief am 23. Mai 1984 unbenützt ab.
 
-10
+13
