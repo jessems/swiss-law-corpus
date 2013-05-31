@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/174681/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/174682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -796,28 +796,16 @@ Art. 118 Destruction des bulletins
 Si les opérations ne sont pas contestées, les bulletins sont détruits immédiatement après la proclamation des résultats.
 
 Chapitre VI Initiative populaire
-Art. 119 (68) Renvoi à la commission législative
-1 Dès que le Conseil d'Etat a constaté l'aboutissement d'une initiative, celle-ci est portée à l'ordre du jour de la prochaine session utile du Grand Conseil et renvoyée sans débat à la
-commission législative pour l'examen de sa validité.
-2 Au plus tard avant l'échéance d'un délai de 3 mois suivant la constatation de l'aboutissement de l'initiative, le Conseil d'Etat dépose au Grand Conseil un rapport sur la validité et la
-prise en considération de l'initiative; celui-ci est renvoyé sans débat à la commission législative.
+Art. 119 (104)
 [Art. 119A, 119B] (68)
-Art. 120 (17) Décision sur la validité
-1 Le rapport de la commission législative est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 9 mois après la
-constatation de l’aboutissement de l’initiative. (47)
-2 Le Grand Conseil déclare nulle l’initiative qui ne respecte pas l’unité de la forme et du genre.
-3 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare
-l’initiative nulle.
-4 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare
-l’initiative nulle.
-5 L’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 vaut décision déclarant l’initiative valide.
-6 La décision du Grand Conseil est publiée et ne peut être modifiée ultérieurement. Elle n’est pas sujette à recours cantonal. (83)
-Art. 120A(68) Renvoi en commission
-L’initiative est renvoyée à une commission d’au moins 15 membres pour l’examen de sa prise en considération.
+Art. 120 (104)
+Art. 120A(104) Renvoi en commission
+1 Au plus tard 4 mois après la constatation de l’aboutissement d’une initiative populaire cantonale valable, le Conseil d’Etat présente au Grand Conseil un rapport sur la prise en
+considération de l’initiative.
+2 Ce rapport est renvoyé à une commission d’au moins 15 membres pour l’examen de sa prise en considération. Le débat a lieu conformément à l’article 72C de la présente loi.
 Art. 121 (17) Décision sur la prise en considération
-1 Le rapport de la commission chargée de l’examen au fond est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 18
-mois après la constatation de l’aboutissement de l’initiative; ce délai est suspendu en cas de recours au Tribunal fédéral contre la décision du Grand Conseil sur la validité de
-l’initiative.(47)
+1 Le rapport de la commission chargée de l’examen au fond est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 12
+mois après la constatation de l’aboutissement de l’initiative; ce délai est suspendu en cas de recours contre la décision sur la validité de l’initiative.(104)
 2 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le Grand Conseil décide immédiatement de préparer ou non un contreprojet qui peut, le cas
 échéant, être approuvé lors de la même séance.
 3 L’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 vaut décision de refus de l’initiative sans contreprojet.
@@ -825,8 +813,9 @@ l’initiative.(47)
 Art. 122 (17) Acceptation
 Initiative non formulée
 
-1 Lorsque le Grand Conseil approuve l’initiative non formulée, il renvoie celle-ci à une commission chargée de la formuler en un projet de loi ou de loi constitutionnelle. Son rapport est
-porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 30 mois après la constatation de l’aboutissement de l’initiative.(47)
+1 Lorsque le Grand Conseil accepte l’initiative non formulée, il renvoie celle-ci à une commission chargée de la formuler en un projet de loi ou de loi constitutionnelle, selon la volonté
+des initiants. Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de
+l’aboutissement de l’initiative.(104)
 2 Le refus du projet de loi ou de loi constitutionnelle ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation
 populaire.
 Art. 122A(17) Initiative constitutionnelle
@@ -837,18 +826,16 @@ Art. 123 (17) Refus
 Sans contreprojet
 
 L’initiative refusée par le Grand Conseil sans contreprojet est soumise à la votation populaire.
-
-Art. 123A(17) Avec contreprojet
-1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet de même genre et de même
-forme que l’initiative.
-2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 30 mois après la constatation de l’aboutissement de
-l’initiative.(47)
-3 Le refus du contreprojet ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 2 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
+Art. 123A(104) Avec contreprojet
+1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet formulé.
+2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de
+l’initiative.
 
 Chapitre VII Projet de loi
 Art. 124 Annonce
 1 Tout député peut annoncer au Grand Conseil qu’il a l’intention de déposer, seul ou avec d’autres collègues, un projet de loi dont il indique l’objet.
 2 Il en va de même pour le Conseil d’Etat.
+
 Art. 125 (19) Dépôt
 Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit être remis au sautier qui l’enregistre, le numérote et le transmet au bureau.
 Art. 126 (47) Dépôt du projet de loi (54)
@@ -931,6 +918,7 @@ programme est concerné. Ensuite, la gestion de chaque politique publique est mi
 au projet de loi.
 5 A la fin du troisième débat, l'assemblée vote la loi sur la gestion du Conseil d’Etat.
 Art. 139 (101) Débat sur les états financiers individuels et consolidés
+
 1 Préalablement au débat sur les états financiers de l'Etat de Genève, le Grand Conseil examine les états financiers des établissements de droit public qui, de par la loi, sont soumis à
 son approbation.
 Examen et vote des états financiers individuels
@@ -1001,7 +989,6 @@ Art. 153 Retrait
 2 La proposition de résolution peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député. (19)
 Art. 154 (65) Procédure applicable à une résolution
 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de résolution, à moins qu’il ne décide de la renvoyer
-
 encommission.
 Art. 155 Envoi
 Le bureau achemine la résolution adoptée par le Grand Conseil à son destinataire.
@@ -1017,6 +1004,7 @@ Réserve
 3 La voie de la motion est réservée.
 
 Chapitre X Interpellation
+
 Art. 157 Définition
 L’interpellation est une question posée oralement au Conseil d’Etat sur sa politique. Elle doit porter sur un objet déterminé.
 Art. 158 (19) Forme de la demande
@@ -1079,7 +1067,6 @@ Art. 171 Procédure
 2 Il n’en est donné lecture que sur demande de 20 députés. (47)
 3 Elles sont renvoyées à la commission des pétitions sans discussion. Toutefois, cette dernière peut décider de les renvoyer à une autre commission saisie de l’objet auquel elles se
 rapportent. A l'unanimité, la commission peut décider souverainement de ne pas auditionner les pétitionnaires.(60)
-
 4 Le texte de la pétition est en principe joint au rapport. (60)
 Art. 172 Rapport de la commission
 1 Après avoir délibéré sur le rapport de la commission, le Grand Conseil statue sur l’une des propositions formulées par la commission :
@@ -1093,6 +1080,7 @@ Rapport du Conseil d’Etat
 
 3 Dans le cas de l’alinéa 1, lettre b, le Conseil d’Etat ou l’autorité compétente sont tenus de faire connaître au Grand Conseil, dans un délai de 6 mois à compter de la date de la
 décision de celui-ci, la suite qu’ils ont donnée à la pétition.(60)
+
 4 Le Grand Conseil prend acte de ce rapport. (60)
 5 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat ou à l’autorité compétente de lui fournir un rapport complémentaire. (60)
 
@@ -1159,7 +1147,6 @@ b) par toutes autres pièces dignes d’être conservées.
 
 Titre IV Commissions
 Chapitre I Règles générales
-
 Art. 179 Nomination
 1 Le Grand Conseil peut nommer parmi ses membres des commissions chargées d’examiner des objets.
 2 Le bureau forme les commissions avec les députés désignés par les groupes. (47)
@@ -1171,6 +1158,7 @@ Art. 180 Modifications
 a) de grâce;
 b) (83)
 c) des finances;
+
 d) des jurys;
 e) des droits politiques et du règlement; (19)
 f) des visiteurs officiels;
@@ -1241,7 +1229,6 @@ conseillers d'Etat et aux assistants politiques qui en font la demande.(48)
 6 Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut
 être assortie de charges et conditions. Elle n'est pas sujette à recours. (48)
 7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat de Genève (103).
-
 Art. 189A(56) Secrétaires de commissions
 1 Chaque commission parlementaire bénéficie des services d'un secrétaire de commission ayant qualité de collaborateur scientifique, qui fait partie du secrétariat général du Grand
 Conseil.(76)
@@ -1254,6 +1241,7 @@ c) de veiller à ce que le suivi des décisions soit assuré;
 d) d’aider à la préparation des rapports des commissions (de majorité et de minorité), notamment en fournissant au rapporteur le texte voté et les résultats détaillés de tous les
 votes; (79)
 e) d’assister les membres du Grand Conseil, notamment les présidents et les membres de la commission dont ils dépendent, en les conseillant dans les domaines de la
+
 procédure et en leur fournissant des informations techniques ou juridiques dans le domaine relevant de la compétence de leur(s) commission(s);
 f) sur mandat des commissions, d’assurer la liaison avec l’administration cantonale et les autres autorités et toute autre personne concernée, ainsi que d’effectuer les recherches
 nécessaires;
@@ -1321,7 +1309,6 @@ commerce, du travail et de l’emploi.
 
 Section 3 Commission de l’enseignement, de l’éducation, de la culture et du sport (94)
 Art. 200 (94) Composition et attributions
-
 1 Dès le début de la législature, le Grand Conseil nomme une commission de l’enseignement, de l’éducation, de la culture et du sport composée de 15 membres.
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer touchant notamment la formation des jeunes, leur instruction et leur éducation, ainsi que les
 questions relatives à la culture et au sport.
@@ -1403,7 +1390,6 @@ Art. 202 Composition et attributions
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant le domaine de la fiscalité.
 
 Section 6 Commission de grâce
-
 Art. 203 Composition et mode de désignation
 1 En application de l’article 77 de la constitution, le Grand Conseil forme dans son sein une commission de grâce.
 2 Cette commission comprend 16 membres dont :
@@ -1416,6 +1402,7 @@ bureau.(19)
 titulaire.
 6 Les députés tirés au sort ou désignés ne peuvent refuser ce mandat. (61)
 7 Les députés qui exercent une fonction judiciaire au sein d’une juridiction pénale ou qui sont membres de la commission de libération conditionnelle sont exclus du tirage au sort. (61)
+
 Art. 204 Modalités du recours
 1 Le recours en grâce est formé par le condamné ou son représentant légal, ou, avec son consentement exprès, par son défenseur, son conjoint ou son partenaire enregistré. (70)
 2 Ce recours est adressé au Grand Conseil. Le sautier le transmet à l’un des rapporteurs désignés à la précédente séance de la commission de grâce. Pour la première séance, les
@@ -1482,11 +1469,10 @@ Section 8(19)
 Section 9 Commission législative
 Art. 216 Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission législative composée de 9 membres.
-2 Cette commission examine la validité de toute initiative populaire dont le Conseil d’Etat a constaté l’aboutissement. Elle peut être chargée de vérifier la constitutionnalité d’un projet,
-de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d’en rédiger un sur un objet déterminé à la demande du Grand Conseil ou d’une de ses
-commissions. Elle peut aussi être consultée par le bureau du Grand Conseil sur l’interprétation du présent règlement.(17)
+2 Cette commission peut être chargée de vérifier la constitutionnalité d’un projet, de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d’en
+rédiger un sur un objet déterminé à la demande du Grand Conseil ou d’une de ses commissions. Elle peut aussi être consultée par le bureau du Grand Conseil sur l’interprétation du
+présent règlement.(104)
 3 Tout objet peut lui être renvoyé par le Grand Conseil.
-
 4 L’auteur du projet ou de la proposition en discussion est admis en surnombre dans la commission avec voix délibérative.
 5 Lorsqu’une demande de levée d’immunité est adressée au Grand Conseil, elle est renvoyée par le bureau à la commission législative, sans passer par le plénum. La commission
 législative siège à huis clos pour examiner les demandes de levée d’immunité.(46)
@@ -1499,6 +1485,7 @@ matérielles.
 3 Lorsque la commission législative constate une erreur matérielle, elle saisit le Grand Conseil d’une proposition de correction qui est formulée :
 a) soit sous forme d’une résolution, s’il s’agit d’une correction de peu d’importance portant sur une erreur manifeste;
 b) soit sous forme de projet de loi.
+
 La correction adoptée sous forme de résolution est publiée dans la Feuille d’avis officielle et n’est pas sujette à référendum.
 4 La commission peut consulter pour préavis l’auteur, les rapporteurs ou la commission ayant préparé le texte qui lui est soumis.
 5 Un représentant du secrétariat général du Grand Conseil et un représentant de la chancellerie d'Etat assistent aux travaux de la commission législative. (76)
@@ -1565,7 +1552,6 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 Art. 227 (34) Compétences
 1 La commission examine les conditions de détention dans tous les lieux de privation de liberté, en vertu du droit pénal ou administratif, situés dans le canton.
 2 Elle examine également les conditions de détention des personnes subissant leur peine dans un établissement pénitentiaire soumis au concordat sur l’exécution des peines privatives
-
 de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins, du 10 avril 2006, à la suite d'un jugement pénal rendu par les tribunaux genevois. (80)
 3 La commission visite les établissements où sont placés des adolescents par une autorité pénale genevoise.
 4 La commission entend les personnes privées de liberté qui en font la demande. Elle peut proposer à d’autres détenus d’être entendus. L’audition a lieu en présence de deux
@@ -1578,6 +1564,7 @@ Art. 228 (34) Visite d’établissements
 situées sur le territoire du canton de Genève. La commission visite, si possible une fois par année au moins, les établissements concordataires où sont placés des détenus par suite de
 condamnations prononcées par les juridictions genevoises. Elle procède également à une visite des établissements où sont placés des adolescents. La commission procède selon son
 gré à la visite d'autres établissements.(80)
+
 2 La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le
 président de la commission, qui indique la date de la visite et mentionne les compétences de la commission.
 3 Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de l’application des peines et mesures qui envoie immédiatement
@@ -1664,6 +1651,7 @@ Suisse occidentale.(75)
 
 Section 21(35) Commission des Droits de l’Homme (droits de la personne)
 Art. 230D(35) Composition et attributions
+
 1 Dès le début de la législature, le Grand Conseil nomme une commission des Droits de l’Homme composée de 9 membres.
 2 Du seul point de vue des Droits de l’Homme, elle est chargée, en permanence :
 a) d’examiner le contenu de la législation genevoise;
@@ -1728,8 +1716,10 @@ Art. 232 Mode de révision
 Toute proposition ayant pour objet de modifier le présent règlement doit, si elle est prise en considération, être renvoyée à une commission.
 Art. 233 Clause abrogatoire
 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 9 octobre 1969, est abrogée.
-Art. 234 (79) Disposition transitoire
-L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur.
+Art. 234 (79) Dispositions transitoires(104)
+1 L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur.
+2 Conformément à l’article 229, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, l’ancien droit s’applique aux initiatives populaires dont le
+lancement a été publié avant le 1er juin 2013. (104)
 
 RSG
 
@@ -1951,6 +1941,9 @@ n.t. : section 2 du chap. VII du titre III, 137, 138
 102. n.t. : 163, 164, 165, 166;
 a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E
 103. n.t. : rectification selon 7C/1, B 2 05 (41/3c, 103/6, 178/2, 189/7)
+104. n. : 234/2;
+n.t. : 120A, 121/1, 122/1, 123A, 216/2, 234 (note);
+a. : 119, 120
 
 14.06.2007 28.08.2007
 
@@ -1990,3 +1983,4 @@ a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E
 20.04.2012 16.06.2012
 29.06.2012 15.09.2012
 04.03.2013 04.03.2013
+21.03.2013 01.06.2013
