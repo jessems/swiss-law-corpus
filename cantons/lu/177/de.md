@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "177"
 title: "Gesetz über die Korporationsgemeinden"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/56479/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/56482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10632"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 177
 Gesetz
 über die Korporationsgemeinden
-vom 9. Oktober 1962* (Stand 1. August 2008)
+vom 9. Oktober 1962* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 auf den Antrag des Regierungsrates 1 und den Bericht einer Kommission, 2
@@ -80,7 +80,6 @@ c. Zusammenarbeit mit anderen Gemeinden
 1. Genehmigung von Gemeindeverträgen im Sinne von § 64b Abs. 2;
 2. Bildung von Gemeindeverbänden und Beschluss über den nachträglichen Beitritt.
 d. … 11
-
 6
 Die Zwischentitel «1. Die Einwohnergemeinden», «2. Die Bürgergemeinden», «3. Die Kirchgemeinden»
 und die §§ 1–38 wurden durch das Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005
@@ -246,7 +245,6 @@ a. Aufnahme in das Gemeindebürgerrecht;
 b. Festsetzung des Voranschlages und des Steuerfusses;
 c. Nachtragskredite;
 d. Genehmigung der Gemeinderechnungen.
-
 3
 Gemeindeinitiativen können in der Form der Anregung (nichtformulierte Initiative)
 eingereicht werden. Für Gemeindeinitiativen, die den Erlass, die Änderung oder Aufhebung von Reglementen und die Änderung oder Aufhebung einer Gemeindeordnung zum
@@ -294,7 +292,6 @@ Ein Initiativbegehren in Form des Entwurfs kann von der Gemeindebehörde redakti
 Die Gemeindebehörde kann mit der Initiative einen Gegenentwurf zur Abstimmung
 bringen, der für den gleichen Gegenstand eine abweichende Regelung enthält.
 6
-
 Wird ein Initiativbegehren von den Stimmberechtigten in Form der Anregung angenommen, hat die Gemeindebehörde innert Jahresfrist die Abstimmung über den ausführenden Beschluss anzuordnen.
 
 § 46b 18
@@ -505,6 +502,7 @@ Gemeindearchiv
 1
 
 Jede Gemeinde bewahrt ihre Urkunden, Protokolle und anderen wichtigen Akten in einem feuer-, wasser- und einbruchsicheren Archiv auf.
+
 2
 
 Die Einwohnergemeinden sind zur Einrichtung eines Archivs verpflichtet. Die Bürger-,
@@ -524,6 +522,7 @@ Gemeindebehörde aus ihrer Mitte bestimmten Mitglied sowie dem Schreiber dieser 
 3
 
 Die Haftung der Gemeinde für Schaden, der aus der Führung der Depositenstelle entsteht, richtet sich nach dem Haftungsgesetz. 31
+
 4
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
@@ -592,8 +591,6 @@ a. Von § 46 Abs. 1 und 2 (Gegenstand und Form) und § 46d (Anwendbarkeit des
 Stimmrechtsgesetzes) darf die Sonderorganisation nicht abweichen.
 b. In Gemeinden ohne Gemeindeparlament darf die Sonderorganisation von § 46a
 (Erwahrung und Erledigung von Gemeindeinitiativen) nicht abweichen.
-c. In Gemeinden mit Gemeindeparlament ist dieses zuständig für die Behandlung der
-Gemeindeinitiativen (Ungültigerklärung, Zustimmung, Annahme, Ablehnung und
 
 33
 
@@ -611,6 +608,8 @@ Nr. 177
 
 11
 
+c. In Gemeinden mit Gemeindeparlament ist dieses zuständig für die Behandlung der
+Gemeindeinitiativen (Ungültigerklärung, Zustimmung, Annahme, Ablehnung und
 Gegenentwurf). Das Verfahren ist sinngemäss nach den Vorschriften des Kantonsratsgesetzes 37 zu ordnen. 38
 3
 
@@ -620,13 +619,15 @@ Abweichungen vorbehalten sind. 39
 § 63
 
 Befugnisse der Stimmberechtigten
+
+1
+
 Die Befugnisse der Stimmberechtigten dürfen in einer Gemeindeordnung ausgeweitet
 werden. Sie dürfen nur eingeschränkt werden, soweit sie an ein Gemeindeparlament
 (Einwohnerrat, Grosser Bürgerrat usw.) übertragen sind, dessen Mitgliederzahl den
 Verhältnissen der Gemeinde angemessen ist und dessen Mitglieder in den Einwohnerund Bürgergemeinden im Verhältniswahlverfahren gewählt werden. 40
-1
-
 2
+
 Den Stimmberechtigten müssen in jedem Fall vorbehalten bleiben:
 1. Wahl der Mitglieder der Gemeindebehörde sowie aus ihrer Mitte Wahl des Präsidenten und, falls nicht alle Mitglieder im vollamtlichen Gemeindedienst stehen, der Inhaber von Vollämtern; 41
 2. obligatorisches Referendum bei Beschlüssen des Gemeindeparlaments betreffend
@@ -636,7 +637,6 @@ Vorbehalt der Verordnungsbefugnisse und über andere Geschäfte, wenn ihr finanz
 übersteigt; 43
 4. Gemeindeinitiativen im Sinne von § 46 Abs. 1 und 2 sowie § 62 Abs. 2a. 44
 3
-
 Wo ein Gemeindeparlament besteht, sind die Wahlen und Sachabstimmungen der
 Stimmberechtigten im Urnenverfahren durchzuführen. 45
 
@@ -709,10 +709,7 @@ Zustandekommen
 1
 
 Die Gemeindeverträge werden von den Gemeindebehörden schriftlich unter dem Vorbehalt der erforderlichen Genehmigungen abgeschlossen.
-2
 
-Die Gemeindeverträge bedürfen der Genehmigung durch die Stimmberechtigten der
-einzelnen Gemeinde, wenn sie:
 46
 
 Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
@@ -732,12 +729,14 @@ Nr. 177
 
 13
 
+2
+Die Gemeindeverträge bedürfen der Genehmigung durch die Stimmberechtigten der
+einzelnen Gemeinde, wenn sie:
 1. für die Gemeinde Ausgaben zur Folge haben, welche die Ausgabenbefugnis der
 Gemeindebehörde übersteigen;
 2. Rechtssätze enthalten oder anwendbar erklären, für deren Erlass gemeindeintern die
 Stimmberechtigten zuständig wären.
 3
-
 Gemeindeverträge, welche einer Vertragsgemeinde Entscheidbefugnisse übertragen,
 bedürfen der Genehmigung des Justiz- und Sicherheitsdepartementes 52. Im übrigen sind
 die Vorschriften über die Genehmigung von Beschlüssen der Stimmberechtigten sinngemäss anzuwenden.
@@ -746,10 +745,9 @@ die Vorschriften über die Genehmigung von Beschlüssen der Stimmberechtigten si
 § 65 54
 
 Rechtsnatur und Zweckbestimmung
-
+Gemeinden können zur gemeinsamen Lösung von kommunalen oder regionalen Aufgaben Gemeindeverbände bilden.
 1
 
-Gemeinden können zur gemeinsamen Lösung von kommunalen oder regionalen Aufgaben Gemeindeverbände bilden.
 2
 
 Die Gemeindeverbände sind Körperschaften des kantonalen öffentlichen Rechts.
@@ -757,6 +755,9 @@ Die Gemeindeverbände sind Körperschaften des kantonalen öffentlichen Rechts.
 § 65a 55
 
 Statuten
+
+1
+
 Der Gemeindeverband beruht auf Statuten, die als notwendigen Inhalt ausreichende
 Bestimmungen über folgende Gegenstände enthalten müssen:
 1. Name und Sitz;
@@ -771,12 +772,7 @@ Initiative);
 9. Änderung der Statuten;
 10. Ausscheiden von Verbandsgemeinden;
 11. Dauer und Auflösung des Gemeindeverbandes.
-1
-
-2
-
-Statutenänderungen, die den Aufgabenbereich des Gemeindeverbandes, den Kreis der
-beteiligten Gemeinden, ihre finanziellen Leistungen und ihre Mitspracherechte betref52
+52
 
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde in den §§ 64b und 86–88 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
@@ -791,16 +787,16 @@ Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (
 
 Nr. 177
 
-fen, erfordern zu ihrer Annahme in der Volksabstimmung neben der Mehrheit der gültig
+2
+Statutenänderungen, die den Aufgabenbereich des Gemeindeverbandes, den Kreis der
+beteiligten Gemeinden, ihre finanziellen Leistungen und ihre Mitspracherechte betreffen, erfordern zu ihrer Annahme in der Volksabstimmung neben der Mehrheit der gültig
 Stimmenden das einfache Mehr der Verbandsgemeinden. Die Statuten können anstelle
 des einfachen ein qualifiziertes Mehr oder die Einstimmigkeit der Verbandsgemeinden
 vorschreiben.
 3
-
 Die Statuten können für bestimmte Geschäfte vorschreiben, dass die Beschlüsse der
 Delegiertenversammlung ein qualifiziertes Mehr und die Beschlüsse der Stimmberechtigten neben der Mehrheit der gültig Stimmenden die Mehrheit der Verbandsgemeinden
 erfordern.
-
 4
 
 Erlass und Änderung der Statuten bedürfen der Genehmigung durch den Regierungsrat.
@@ -819,18 +815,18 @@ annehmen.
 Wenn die Statuten keinen späteren Zeitpunkt vorsehen, erwirbt der Gemeindeverband
 die Rechtspersönlichkeit mit der Genehmigung durch den Regierungsrat.
 3
-
 Wenn die Statuten dies vorsehen, können nach der Gründung weitere Gemeinden
 durch Beschluss ihrer Stimmberechtigten beitreten. Fehlt eine solche Statutenbestimmung, erfordert der nachträgliche Beitritt eine Statutenänderung.
 
 § 65c 57
 
 Beitritt und Aufnahme nach Anordnung des Kantonsrates
+
+1
+
 Der Kantonsrat kann einer Gemeinde den Beitritt zu einem in Gründung begriffenen
 oder bestehenden Gemeindeverband vorschreiben, wenn deren Fernbleiben die Erfüllung einer für das Gemeinwohl wichtigen Verbandsaufgabe oder die Gründung des hiefür notwendigen Gemeindeverbandes verunmöglichen oder in schwerwiegender Weise
 beeinträchtigen würde.
-1
-
 2
 
 Der Kantonsrat kann einem Gemeindeverband die Aufnahme einer beitrittswilligen
@@ -925,7 +921,6 @@ Anzahl von Stimmberechtigten der Verbandsgemeinden oder die Mehrheit der Gemeind
 
 Alle Verbandsgemeinden haben die Volksabstimmung über ein Verbandsgeschäft auf
 Anordnung des Vorstandes am gleichen Abstimmungstag im Urnenverfahren durchzuführen.
-
 5
 
 Wo die Mehrheit der Verbandsgemeinden erforderlich ist (§ 65a Abs. 2 und 3), zählen
@@ -1062,6 +1057,7 @@ Mittel aufgebracht werden. Die Verbandsgemeinden können durch Statuten und rech
 
 Der Vorstand darf Ausgaben nur im Rahmen der Kredite tätigen, die ihm durch den
 Voranschlag oder durch Ausgabenbeschlüsse erteilt wurden.
+
 3
 
 Anstelle der vorgängigen Krediterteilung genügt die Genehmigung der Ausgaben spätestens bei der Rechnungsablage:
@@ -1137,6 +1133,7 @@ Der Gemeindeverband wird aufgelöst:
 in den Statuten vorgesehenen Gründen;
 2. durch Beschluss des Regierungsrates, wenn am Weiterbestand kein hinreichendes
 Interesse besteht, namentlich wenn die Verbandsaufgaben vollständig erfüllt, unerfüllbar geworden oder von einem andern Rechtsträger übernommen worden sind.
+
 2
 
 In der Volksabstimmung erfordert die Annahme des Aufhebungsbeschlusses neben der
@@ -1180,10 +1177,10 @@ Nr. 177
 
 Streitsachen
 Sofern nach der Rechtsordnung keine Verwaltungsbehörde zum Entscheid befugt ist,
-beurteilt das Verwaltungsgericht im Klageverfahren öffentlich-rechtliche Streitsachen,
-die sich aus einem Gemeindevertrag oder wegen Verbandsangelegenheiten eines Gemeindeverbandes ergeben.
+beurteilt das Kantonsgericht 77 im Klageverfahren öffentlich-rechtliche Streitsachen, die
+sich aus einem Gemeindevertrag oder wegen Verbandsangelegenheiten eines Gemeindeverbandes ergeben.
 
-§ 65t 77
+§ 65t 78
 
 Interkantonale Verhältnisse
 
@@ -1199,20 +1196,23 @@ Der Regierungsrat ordnet durch Vereinbarung mit dem andern Kanton die aus der in
 und Entscheiden der zuständigen Instanzen ausserhalb ihres eigenen Kantonsgebietes.
 
 75
-76
-77
 
 Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
 Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+78
 Eingefügt durch Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
+76
+77
 
 Nr. 177
 
 21
 
-IV. Abschnitt: Finanzhaushalt der Gemeinden 78, 79
-1. Allgemeines 80
-§ 66 81
+IV. Abschnitt: Finanzhaushalt der Gemeinden 79, 80
+1. Allgemeines 81
+§ 66 82
 
 Geltungsbereich
 
@@ -1224,7 +1224,7 @@ die Gemeindeverbände und Anstalten öffentlichen Rechts der Gemeinden.
 Der Regierungsrat kann einzelne Gemeindearten, Verbände und Anstalten von der
 Verpflichtung gemäss Abs. 1 ausnehmen.
 
-§ 67 82
+§ 67 83
 
 Grundsätze
 
@@ -1252,7 +1252,7 @@ Rechnungsjahr ist das Kalenderjahr.
 
 Die Kassen der Gemeinwesen sind von privaten Kassen und anderen Kassen des Funktionärs getrennt zu führen.
 
-78
+79
 
 Als Rechtsgrundlage für die Einführung des neuen Rechnungsmodells für den Haushalt des Kantons
 Luzern und der luzernischen Gemeinden beschloss der Grosse Rat am 22. Juni 1987 eine Teilrevision
@@ -1261,24 +1261,24 @@ Gemeindegesetzes umfassten 18 Paragraphen (§§ 66–83). Dieser Abschnitt wurde
 vom 22. Juni 1987 unter dem Titel «IV. Finanzhaushalt der Gemeinden» vollständig neu gegliedert und
 gefasst. Um eine Verschiebung der Paragraphen in diesem und allen folgenden Abschnitten zu vermeiden, wurden Paragraphen mit Ordnungsnummern und der Bezeichnung a (§§ 69a, 70a, 71a, 72a und
 79a) aufgenommen. Diese Paragraphen unterscheiden sich jedoch gesetzestechnisch nicht von den Paragraphen, die bloss mit Ordnungsnummern gekennzeichnet sind.
-79
+80
 Gesamter Abschnitt (§§ 66–83) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit
 dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind.
-80
-Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1978 13).
 81
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1978 13).
 82
+Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1978 13).
+83
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1978 13).
 
 22
 
 Nr. 177
 
-2. Finanzordnung 83
-a. Grundsätze und Begriffe 84
+2. Finanzordnung 84
+a. Grundsätze und Begriffe 85
 
-§ 68 85
+§ 68 86
 
 Gliederung der Gemeinderechnung
 
@@ -1287,6 +1287,7 @@ Gliederung der Gemeinderechnung
 Die Gemeinderechnung ist wie folgt gegliedert:
 a. Verwaltungsrechnung;
 b. Bestandesrechnung.
+
 2
 Die Verwaltungsrechnung ist unterteilt in eine Laufende Rechnung und eine Investitionsrechnung.
 3
@@ -1302,7 +1303,7 @@ Ausgaben vollständig durch zweckgebundene Erträge und Einnahmen finanziert wer
 
 Der Regierungsrat erlässt für die Gemeinden Weisungen über die Gestaltung der Gemeinderechnungen. Er entscheidet überdies über Ausnahmen von den Grundsätzen gemäss Abs. 1–4.
 
-§ 69 86
+§ 69 87
 
 Laufende Rechnung und Investitionsrechnung
 
@@ -1316,24 +1317,24 @@ Dritten zu leistende Zahlungen (Einnahmen) sowie sonstigen Vermögensvermehrunge
 Die Investitionsrechnung enthält die Ausgaben und die Einnahmen einer Rechnungsperiode für jene Finanzvorfälle, mit denen bedeutende eigene oder subventionierte fremde
 Werte des Verwaltungsvermögens mit mehrjähriger Nutzungsdauer geschaffen werden.
 
-§ 69a 87
+§ 69a 88
 1
 
 Bestandesrechnung
 
 Die Bestandesrechnung enthält die Aktiven und die Passiven.
 
-83
+84
 
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
-86
-Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 87
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
-84
+88
+Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 85
+86
 
 Nr. 177
 
@@ -1349,14 +1350,13 @@ Spezialfinanzierungen und einem allfälligen Eigenkapital.
 4
 
 Finanzvermögen sind jene Vermögenswerte, die nicht unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die, ohne diese zu beeinträchtigen, veräussert werden können.
-
 5
 
 Verwaltungsvermögen sind jene Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die, ohne diese zu beeinträchtigen, nicht veräussert werden können.
 
-b. Kredite 88
+b. Kredite 89
 
-§ 70 89
+§ 70 90
 
 Begriff des Kredites und Grundsätze
 Kredit bedeutet Bewilligung eines Aufwandes oder einer Ausgabe. Jeder Aufwand und
@@ -1379,7 +1379,7 @@ Nicht beanspruchte Kredite verfallen. Vorbehalten bleibt § 71 Abs. 1 letzter Sa
 
 Kredite werden als Voranschlags-, Nachtrags-, Sonder- oder Zusatzkredite gesprochen.
 
-§ 70a 90
+§ 70a 91
 
 Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgabe
 
@@ -1391,9 +1391,9 @@ oder andere Modalitäten eine verhältnismässig grosse Handlungsfreiheit zusteh
 
 Ein Aufwand und eine Ausgabe sind gebunden, wenn sie nicht freibestimmbar im Sinne von Abs. 1 sind.
 
-88
 89
 90
+91
 
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
@@ -1401,7 +1401,7 @@ Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G
 
 24
 
-§ 71 91
+§ 71 92
 
 Nr. 177
 Voranschlagskredite
@@ -1416,7 +1416,7 @@ Der voraussehbare Aufwand und die voraussehbare Ausgabe eines Sonderkredites sin
 in den Voranschlag aufzunehmen. Sie sind als solche zu bezeichnen und bleiben bis zur
 Bewilligung des Sonderkredites gesperrt.
 
-§ 71a 92
+§ 71a 93
 
 Nachtragskredite
 
@@ -1425,7 +1425,6 @@ Nachtragskredite
 Wird ein Aufwand oder eine Ausgabe notwendig, für die der Voranschlag keinen oder
 keinen ausreichenden Kredit enthält, ist den Stimmberechtigten unter Vorbehalt von
 Abs. 2 rechtzeitig ein Nachtragskredit zu beantragen.
-
 2
 Nachtragskredite brauchen nicht verlangt zu werden:
 a. für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben;
@@ -1441,7 +1440,7 @@ Grundlage für die Bestimmung der Zuständigkeitsgrenzen. In den Korporationsgem
 4
 Die Stimmberechtigten können die in Abs. 2 vorgesehenen Prozentsätze in einer Gemeindeordnung erhöhen.
 
-§ 72 93
+§ 72 94
 
 Sonderkredite
 
@@ -1449,9 +1448,9 @@ Sonderkredite
 
 Sonderkredite werden ausserhalb des Voranschlages und der Nachtragskredite durch
 Beschluss der Stimmberechtigten erteilt. Sie sind erforderlich für einen freibestimmbaren Aufwand und eine freibestimmbare Ausgabe:
-91
 92
 93
+94
 
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
@@ -1472,7 +1471,7 @@ führen, aus welcher der Stand der eingegangenen und zur Vollendung des Vorhaben
 voraussichtlich erforderlichen Verpflichtungen sowie die geleisteten Zahlungen jederzeit
 ersichtlich sind.
 
-§ 72a 94
+§ 72a 95
 
 Zusatzkredite
 
@@ -1491,9 +1490,9 @@ der bewilligten Kreditsumme, höchstens jedoch Fr. 250 000.–.
 
 Die Stimmberechtigten können den in Abs. 2c vorgesehenen Ansatz in einer Gemeindeordnung erhöhen.
 
-c. Voranschlag 95
+c. Voranschlag 96
 
-§ 73 96
+§ 73 97
 
 Einteilung und Inhalt
 
@@ -1507,14 +1506,13 @@ Weisungen des Regierungsrates massgebend.
 Der Voranschlag hat den im Rechnungsjahr erwarteten Aufwand und die Ausgaben
 sowie den Ertrag und die Einnahmen zu umfassen. Beträge, die nicht genau feststehen,
 sind zu schätzen.
-
 3
 
 Der Voranschlag der Laufenden Rechnung ist so festzusetzen, dass sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben.
 
-94
 95
 96
+97
 
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
@@ -1528,9 +1526,9 @@ Nr. 177
 Der Voranschlag der Investitionsrechnung ist so festzusetzen, dass sich für die Laufende Rechnung aus der Verzinsung und Abschreibung der Nettoinvestitionen eine tragbare
 Belastung ergibt.
 
-d. Gemeinderechnung 97
+d. Gemeinderechnung 98
 
-§ 74 98
+§ 74 99
 
 Allgemeines
 
@@ -1556,7 +1554,7 @@ soweit sich deren Zusammensetzung nicht bereits aus der Bestandesrechnung ergibt
 Wesentliche Abweichungen zwischen Voranschlag und Rechnung sind schriftlich zu
 begründen.
 
-§ 75 99
+§ 75 100
 
 Bewertung und Abschreibung der Aktiven
 
@@ -1571,7 +1569,6 @@ Ausnahme der Darlehen und Beteiligungen, die nach den Vorschriften für das Fina
 
 Ein Bilanzfehlbetrag ist mittelfristig abzuschreiben.
 
-97
 98
 99
 
@@ -1579,9 +1576,11 @@ Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
+100
+
 Nr. 177
 
-§ 76 100
+§ 76 101
 
 27
 Rechnungsüberschüsse
@@ -1599,7 +1598,7 @@ solcher vorhanden, ist Verwaltungsvermögen zusätzlich abzuschreiben oder frei 
 Die Beschlussfassung über die Deckung von Aufwandüberschüssen gemäss Abs. 1 und
 über die Verwendung von Ertragsüberschüssen gemäss Abs. 2 obliegt den Stimmberechtigten. Die Gemeindebehörde stellt einen entsprechenden Antrag.
 
-§ 77 101
+§ 77 102
 
 Vermögensanlagen und Vermögensverwaltung
 
@@ -1614,9 +1613,9 @@ Das Gemeindevermögen ist, soweit die Erfüllung der Gemeindeaufgaben dies erlau
 ertragbringend anzulegen, wobei der Sicherheit Beachtung zu schenken ist. Ferner muss
 die Zahlungsbereitschaft jederzeit gewährleistet sein. Der Regierungsrat erlässt die näheren Bestimmungen.
 
-e. Finanzplanung 102
+e. Finanzplanung 103
 
-§ 78 103
+§ 78 104
 
 Auftrag und Inhalt
 Die Gemeindebehörde erstellt periodisch einen Finanzplan, der Auskunft zu geben hat
@@ -1624,30 +1623,31 @@ Die Gemeindebehörde erstellt periodisch einen Finanzplan, der Auskunft zu geben
 a. die mittelfristige Entwicklung des Gemeindehaushaltes unter Einschluss der Belastungen aus geplanten Investitionen;
 b. die geplanten Investitionen;
 c. den Finanzbedarf und dessen Deckung.
+
 1
 
 2
 Die Gemeindebehörde hat die Stimmberechtigten über den Finanzplan in geeigneter
 Form zu informieren.
 
-100
+101
 
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
-103
+104
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
-101
 102
+103
 
 28
 
 Nr. 177
 
-3. Organisation und Verfahren 104
-a. Rechnungskommission 105
+3. Organisation und Verfahren 105
+a. Rechnungskommission 106
 
-§ 79 106
+§ 79 107
 
 Wahl, Unvereinbarkeit
 
@@ -1661,7 +1661,7 @@ der Gemeindebehörde, Gemeindebeamte und Gemeindeangestellte sind nicht wählbar
 Die Unvereinbarkeits- und Ausstandsbestimmungen, die gemäss Verfassung und Gesetz für die Behörden gelten, sind auch für die Rechnungskommissionen massgebend,
 ferner für diese im Verhältnis zur Gemeindebehörde.
 
-§ 79a 107 Aufgaben und Stellung
+§ 79a 108 Aufgaben und Stellung
 1
 
 Die Rechnungskommission prüft den Finanzhaushalt, namentlich:
@@ -1687,15 +1687,15 @@ Die Mitglieder der Rechnungskommission sind verpflichtet, über Angelegenheiten,
 ihnen in Wahrnehmung ihrer Aufgaben zur Kenntnis gelangen und die nach ihrer Natur
 geheimzuhalten sind, zu schweigen.
 
-104
+105
 
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
-107
+108
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
-105
 106
+107
 
 Nr. 177
 
@@ -1708,9 +1708,9 @@ Gemeinderechnungen oder von Teilen davon durch Fachleute beschliessen. Diese unt
 In der Sonderorganisation können die Aufgaben der Rechnungskommission einem
 selbständigen und unabhängigen Fachorgan der Verwaltung übertragen werden.
 
-b. Verfahren beim Voranschlag 108
+b. Verfahren beim Voranschlag 109
 
-§ 80 109
+§ 80 110
 
 Erstellung, Prüfung, Beschlussfassung, Festsetzung des Steuerfusses, Weiterleitung
 
@@ -1742,8 +1742,8 @@ schriftlich beim Präsidenten der Gemeindebehörde eingereicht worden sind.
 
 Die Gemeindebehörde leitet den von den Stimmberechtigten beschlossenen Voranschlag an den Regierungsstatthalter weiter.
 
-108
 109
+110
 
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
@@ -1752,7 +1752,7 @@ Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G
 
 Nr. 177
 
-§ 81 110
+§ 81 111
 
 Ablehnung des Voranschlages oder des beantragten Steuerfusses durch die
 Stimmberechtigten
@@ -1777,9 +1777,9 @@ zweiten Abstimmung im Urnenverfahren.
 Werden Voranschlag oder Steuerfuss bei einer zweiten Abstimmung erneut abgelehnt,
 unterbreitet die Gemeindebehörde den Voranschlag oder den Vorschlag für den Steuerfuss dem Regierungsrat zur Festlegung.
 
-c. Verfahren bei der Gemeinderechnung 111
+c. Verfahren bei der Gemeinderechnung 112
 
-§ 82 112
+§ 82 113
 
 Übergabe, Prüfung, Beschlussfassung, Weiterleitung
 
@@ -1798,11 +1798,9 @@ Ergebnis mitzuteilen.
 3
 
 Die Gemeindebehörde beruft die Gemeindeversammlung ein oder setzt die Urnenabstimmung an, sobald die Rechnungskommission die Rechnungsprüfung abgeschlossen
-hat. Spätestens in der dritten Woche vor der Urnenabstimmung oder der Gemeindever-
-
-110
-111
+hat. Spätestens in der dritten Woche vor der Urnenabstimmung oder der Gemeindever111
 112
+113
 
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
@@ -1827,9 +1825,9 @@ dem Regierungsrat zur Genehmigung.
 Die Gemeindebehörde leitet die von den Stimmberechtigten genehmigten Rechnungen
 mit dem Verhandlungsprotokoll an den Regierungsstatthalter zur Prüfung weiter.
 
-d. Rechnungsablage über Sonder- und Zusatzkredite 113
+d. Rechnungsablage über Sonder- und Zusatzkredite 114
 
-§ 83 114
+§ 83 115
 
 Verfahren
 
@@ -1847,8 +1845,8 @@ Die Gemeindebehörde stellt der Rechnungskommission die Abrechnung mit sämtlich
 
 Die Stimmberechtigten haben mit einer besonderen Abstimmung über die Genehmigung der Abrechnung zu befinden. Dabei ist ihnen der Antrag der Rechnungskommission zu eröffnen.
 
-113
 114
+115
 
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
@@ -1862,7 +1860,7 @@ Wird die Abrechnung von den Stimmberechtigten nicht genehmigt, legt die Gemeinde
 5
 Verweigern die Stimmberechtigten die Genehmigung wiederum, unterbreitet die Gemeindebehörde die Abrechnung dem Regierungsrat zur Genehmigung.
 
-V. Abschnitt: Staatliche Aufsicht 115
+V. Abschnitt: Staatliche Aufsicht 116
 § 84
 
 Grundsatz
@@ -1873,9 +1871,9 @@ Die Gemeinden und ihre Behörden stehen im Rahmen der Verfassung und der Gesetze
 unter der Aufsicht des Staates.
 2
 
-Aufsichtsbehörden sind der Regierungsstatthalter, die sachlich zuständigen Departemente 116 und der Regierungsrat.
+Aufsichtsbehörden sind der Regierungsstatthalter, die sachlich zuständigen Departemente 117 und der Regierungsrat.
 
-§ 85 117
+§ 85 118
 
 Regierungsstatthalter
 a. Prüfung des Voranschlags und der Rechnung
@@ -1889,7 +1887,7 @@ Gemeinde zurück. Die verbesserte Rechnung wird unverzüglich den Stimmberechtig
 vorgelegt.
 3
 
-… 118
+… 119
 
 § 86
 
@@ -1899,17 +1897,17 @@ b. Untersuchung der Gemeindeverwaltung
 
 Der Regierungsstatthalter untersucht alle vier Jahre die Geschäftsführung der Gemeinden und ihrer Behörden. Vorbehalten bleibt die jährliche Untersuchung der Zivilstandsämter.
 
-115
+116
 
 Gesamter Abschnitt (§§ 84–91) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit
 dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind.
-116
+117
 Gemäss Departementsgesetz vom 30. März 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 64), wurde
 der Ausdruck «Gemeindedepartement» durch «die sachlich zuständigen Departemente» ersetzt.
-117
+118
 Fassung gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995,
 in Kraft seit dem 1. Juli 1995 (G 1995 263).
-118
+119
 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar
 2003 (G 2002 257).
 
@@ -1920,13 +1918,13 @@ Nr. 177
 2
 
 Der Regierungsstatthalter erstattet dem Justiz- und Sicherheitsdepartement und dem
-Finanzdepartement Bericht über die Geschäftsführung der Gemeinden und ihrer Behörden und liefert ihnen die statistischen Angaben für den Staatsverwaltungsbericht. 119
+Finanzdepartement Bericht über die Geschäftsführung der Gemeinden und ihrer Behörden und liefert ihnen die statistischen Angaben für den Staatsverwaltungsbericht. 120
 
 3
 In der Zwischenzeit untersucht der Regierungsstatthalter die Geschäftsführung einer
-Gemeinde, wenn er es als angezeigt erachtet oder wenn er vom Justiz- und Sicherheitsdepartement und Finanzdepartement 120 damit beauftragt wird.
+Gemeinde, wenn er es als angezeigt erachtet oder wenn er vom Justiz- und Sicherheitsdepartement und Finanzdepartement 121 damit beauftragt wird.
 
-§ 87 121
+§ 87 122
 
 Besondere Massnahmen
 
@@ -1953,7 +1951,7 @@ Weisungen an die Gemeinden und ihre Behörden, soweit der Regierungsrat diese Be
 Es ordnet eine Untersuchung der Geschäftsführung in einer Gemeinde an, wenn es dies
 als angezeigt erachtet.
 
-§ 89 122
+§ 89 123
 
 Regierungsrat
 a. Aufsicht im allgemeinen
@@ -1964,16 +1962,16 @@ Der Regierungsrat führt die Oberaufsicht über die Gemeinden und ihre Behörden
 Der Regierungsrat erlässt eine Verordnung über den Finanzhaushalt der Gemeinden im
 Sinne der Regelungen gemäss §§ 66–83. Er erlässt den Kontenrahmen für die Gemeindehaushalte mit den notwendigen Weisungen.
 
-119
+120
 Fassung gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995,
 in Kraft seit dem 1. Juli 1995 (G 1995 263).
-120
+121
 Gemäss Departementsgesetz vom 30. März 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 64), wurde
 der Ausdruck «Gemeindedepartement» durch «Justizdepartement und Finanzdepartement» ersetzt.
-121
+122
 Fassung gemäss Gesetz über die Organisation von Regierung und Verwaltung vom 13. März 1995,
 in Kraft seit dem 1. Juli 1995 (G 1995 263).
-122
+123
 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 185).
 
 34
@@ -1997,46 +1995,46 @@ berührt.
 
 § 91
 
-Gemeindebeschwerde 123
+Gemeindebeschwerde 124
 1
 Sofern kein anderes Rechtsmittel gegeben ist, können die Beschlüsse der Stimmberechtigten und Behörden der Gemeinden und Gemeindeverbände beim Regierungsrat durch
-die Gemeindebeschwerde angefochten werden. 124
+die Gemeindebeschwerde angefochten werden. 125
 2
 Die Beschwerdefrist beträgt zehn Tage seit der angefochtenen Volksabstimmung oder
-seit Zustellung oder öffentlicher Bekanntgabe des angefochtenen Beschlusses. 125
+seit Zustellung oder öffentlicher Bekanntgabe des angefochtenen Beschlusses. 126
 3
 
 Die Gemeindebeschwerde hat nur aufschiebende Wirkung, wenn sie der Regierungsrat
-oder das instruierende Departement anordnet. 126
+oder das instruierende Departement anordnet. 127
 4
 Mit der Gemeindebeschwerde können gerügt werden:
 a. unrichtige oder unvollständige Feststellung des Sachverhalts;
 b. unrichtige Rechtsanwendung, einschliesslich Überschreitung und Missbrauch des
 Ermessens;
 c. schwerwiegende Beeinträchtigung des Finanzhaushalts der Gemeinde oder des
-Zweckverbandes. 127
+Zweckverbandes. 128
 5
-Im übrigen ist das Verwaltungsrechtspflegegesetz sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig. 128
+Im übrigen ist das Verwaltungsrechtspflegegesetz sinngemäss anwendbar. Die Verwaltungsgerichtsbeschwerde ist unzulässig. 129
 
-123
+124
 
 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
 Fassung gemäss Änderung vom 24. Januar 1978, in Kraft seit dem 1. Juli 1978 (G 1978 13).
-Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
-126
 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
 127
 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
 128
 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
-124
+129
+Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
 125
+126
 
 Nr. 177
 
 35
 
-VI. Abschnitt: Schlussbestimmungen 129
+VI. Abschnitt: Schlussbestimmungen 130
 § 92
 1
 
@@ -2054,30 +2052,30 @@ Aufhebung von Gesetzen
 1
 
 Mit diesem Gesetz werden alle widersprechenden Bestimmungen aufgehoben, insbesondere:
-1. der Fünfte Titel des Organisationsgesetzes vom 8. März 1899 130, mit Ausnahme der
+1. der Fünfte Titel des Organisationsgesetzes vom 8. März 1899 131, mit Ausnahme der
 §§ 170 Abs. 2, 172, 173, 174 Abs. 1 und 2, 175, 176, 208 Abs. 3, 215 Abs. 2 und
-226; 131
+226; 132
 2. das Gesetz vom 25. November 1929 betreffend die Abänderung der §§ 221, 225 und
-231 des Organisationsgesetzes vom 8. März 1899 hinsichtlich der Kirchgemeinden 132;
-3. der § 58 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 133.
+231 des Organisationsgesetzes vom 8. März 1899 hinsichtlich der Kirchgemeinden 133;
+3. der § 58 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 134.
 2
 
-Das Gesetz über die Verteilung der Gemeindegüter vom 24. Mai 1837 134 wird aufgehoben.
+Das Gesetz über die Verteilung der Gemeindegüter vom 24. Mai 1837 135 wird aufgehoben.
 
-129
+130
 
 Gesamter Abschnitt (§§ 92–94) aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit
 dem 1. Januar 2005 (G 2004 381), soweit nicht die Korporationsgemeinden betroffen sind.
 SRL Nr. 20
-131
-Fassung gemäss Änderung vom 26. Oktober 1964, in Kraft seit dem 1. Januar 1965 (G XVI 588).
 132
-SRL Nr. 20
+Fassung gemäss Änderung vom 26. Oktober 1964, in Kraft seit dem 1. Januar 1965 (G XVI 588).
 133
-SRL Nr. 200
+SRL Nr. 20
 134
+SRL Nr. 200
+135
 Nullband 50 und Z IV 162
-130
+131
 
 36
 
@@ -2092,7 +2090,7 @@ Dieses Gesetz tritt am 1. Januar 1963 in Kraft.
 
 2
 
-Es ist vom Regierungsrat zu veröffentlichen 135 und zu vollziehen.
+Es ist vom Regierungsrat zu veröffentlichen 136 und zu vollziehen.
 
 Luzern, 9. Oktober 1962
 Im Namen des Grossen Rates
@@ -2115,6 +2113,5 @@ anwenden, gelten die entsprechenden Bestimmungen des Gemeindegesetzes vom 9. Okt
 Die Anpassung der Bestandesrechnungen an das neue Recht obliegt der Gemeindebehörde. Verminderungen des Finanzvermögens, welche durch diese Anpassungen bedingt
 sind, stellen keine Ausgaben dar. Die angepasste Bestandesrechnung bedarf der Genehmigung des Regierungsstatthalters. Den Stimmberechtigten ist von der angepassten Bestandesrechnung Kenntnis zu geben.
 
-135
-
+136
 Dieses Gesetz wurde am 13. Oktober 1962 im Kantonsblatt publiziert (K 1962 1041). Die Referendumsfrist lief am 22. November 1962 unbenützt ab (K 1962 1257).
