@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VII E/1/1"
 title: "Energiegesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/33082/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/33083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6761"
 format: "pdf"
 ---
 
 VII E/1/1
 Energiegesetz
-Vom 7. Mai 2000 (Stand 1. Juli 2011)
+Vom 7. Mai 2000 (Stand 1. Juni 2013)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -78,14 +78,15 @@ Anlagen zur Energiegewinnung
 
 1
 
-Die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von elektrischer Energie oder die Neuerstellung oder Erweiterung einer Anlage zur
-Gewinnung von Energie mit einer thermischen Leistung von mehr als
-1000 kW bedarf einer Bewilligung des Regierungsrates. Er kann die Bewilligungskompetenz für Anlagen bis zu einer bestimmten elektrischen Leistung
-an das zuständige Departement delegieren.
+Die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von elektrischer Energie bedarf einer Bewilligung des Regierungsrates. Er kann die
+Bewilligungskompetenz für Anlagen bis zu einer bestimmten elektrischen
+Leistung an das zuständige Departement delegieren. *
+1a
+Die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von Energie mit einer thermischen Leistung von mehr als 1000 kW bedarf einer Bewilligung des Regierungsrates. *
 2
 Der Bewilligungspflicht sind alle Arten der Energiegewinnung unterstellt,
-insbesondere die Energiegewinnung aus der Tiefe, dem Boden, dem Grundwasser, den stehenden und fliessenden Gewässern, der Luft, aus Biomasse
-und der Sonne.
+insbesondere die Energiegewinnung aus der Tiefe, dem Boden, dem
+Grundwasser, den stehenden und fliessenden Gewässern, der Luft, aus Biomasse und der Sonne. Ausgenommen sind Photovoltaikanlagen bis 50 kW. *
 3
 Vor der Bewilligungserteilung holt die Bewilligungsbehörde die Stellungnahme der Standortgemeinde ein; sie nimmt im öffentlichen Interesse liegende Auflagen in die Bewilligung auf. Die Bewilligung wird erteilt, wenn die
 Anlage den Zielsetzungen dieses Gesetzes entspricht und keine überwiegenden öffentlichen Interessen entgegenstehen.
@@ -118,7 +119,6 @@ Höhe der jährlichen Abgabe
 
 Die jährliche Abgabe (Wasserwerksteuer) beträgt 55 Prozent des jeweiligen
 bundesrechtlichen Wasserzinsmaximums.
-
 1)
 
 2
@@ -335,9 +335,8 @@ Ausrüstungspflicht in bestehenden Bauten
 
 Zentral beheizte Gebäude und Gebäudegruppen mit fünf oder mehr
 Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs für die Heizung auszurüsten und mit Einrichtungen zu versehen, die
-es ermöglichen, die Raumlufttemperatur individuell einzustellen und
-selbstständig zu regeln, soweit dies technisch und betrieblich möglich und
-der Aufwand verhältnismässig ist.
+es ermöglichen, die Raumlufttemperatur individuell einzustellen und selbstständig zu regeln, soweit dies technisch und betrieblich möglich und der
+Aufwand verhältnismässig ist.
 Art. 21
 1
 
@@ -952,7 +951,7 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 200111)
+Datum des Inkrafttretens: 1. Januar 20011)
 Dieser Erlass wurde per 1. Juli 2010 neu nummeriert. Die Änderungstabellen
 sind daher nicht vollständig. In der Gesetzessammlung stehen die alten Fassungen dieses Erlasses zur Verfügung.
 1)
@@ -1024,6 +1023,36 @@ geändert
 
 SBE XI/5 380
 
+05.05.2013
+
+01.06.2013
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2013 18
+
+05.05.2013
+
+01.06.2013
+
+Art. 5 Abs. 1a
+
+eingefügt
+
+SBE 2013 18
+
+05.05.2013
+
+01.06.2013
+
+Art. 5 Abs. 2
+
+geändert
+
+SBE 2013 18
+
 17
 
 VII E/1/1
@@ -1038,6 +1067,36 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 5 Abs. 1
+
+05.05.2013
+
+01.06.2013
+
+geändert
+
+SBE 2013 18
+
+Art. 5 Abs. 1a
+
+05.05.2013
+
+01.06.2013
+
+eingefügt
+
+SBE 2013 18
+
+Art. 5 Abs. 2
+
+05.05.2013
+
+01.06.2013
+
+geändert
+
+SBE 2013 18
 
 Art. 56
 
