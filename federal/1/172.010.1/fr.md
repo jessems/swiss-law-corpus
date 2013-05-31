@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2013-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130205-fr-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 5 février 2013)
+du 25 novembre 1998 (Etat le 1er juin 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -1079,7 +1079,7 @@ Convention de prestations
 
 ponsables ou la Chancellerie fédérale concluent une convention de prestations
 annuelle avec les unités GMEB.
-2 Ils peuvent s’abstenir de à conclure une convention de prestations avec les unités
+2 Ils peuvent s’abstenir de conclure une convention de prestations avec les unités
 
 GMEB qui fournissent des prestations dans le domaine des technologies de l’information et de la communication.
 3 Si une partie seulement d’un office est gérée par mandat de prestations et envelop-
@@ -2855,14 +2855,17 @@ Commission d’examens du secteur vétérinaire public
 Commission d’experts pour l’analyse génétique humaine
 Commission des produits radiopharmaceutiques
 Commission des professions médicales
-Commission des professions de la psychologie
 
 79
 
 Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. I 2 al. 2
-de l’O du 15 juin 2012 (Réorganisation des départements; RO 2012 3631). Mise à jour selon le ch. II 1 de l’annexe 2 à l’O du 29 août 2012 sur la poste (RO 2012 5009), le ch. I de
-l’O du 21 nov. 2012 (RO 2012 6959), le ch. I de l’O du 30 nov. 2012 (RO 2012 6961) et
-la correction du 5 fév. 2013 (RO 2013 425).
+de l’O du 15 juin 2012 (Réorganisation des départements; RO 2012 3631). Mise à jour
+selon le ch. II 1 de l’annexe 2 à l’O du 29 août 2012 sur la poste (RO 2012 5009), le ch. I
+de l’O du 21 nov. 2012 (RO 2012 6959), le ch. I de l’O du 30 nov. 2012 (RO 2012 6961),
+la correction du 5 fév. 2013 (RO 2013 425) et l’art. 12 de l’annexe à l’O du 1er mai 2013
+sur l’organisation du Point de contact national pour les Principes directeurs de l’OCDE à
+l’intention des entreprises multinationales et sur sa commission consultative, en vigueur
+depuis le 1er juin 2013 (RO 2013 1313).
 
 46
 
@@ -2875,6 +2878,7 @@ compétent
 
 Commission
 
+Commission des professions de la psychologie
 Commission fédérale d’experts du secret professionnel en matière
 de recherche médicale
 Commission fédérale de protection contre les radiations et de
@@ -2975,6 +2979,18 @@ Conseil de la recherche agronomique
 Forum PME
 Office fédéral de conciliation en matière de conflits collectifs
 du travail
+Commission fédérale consultative du Point de contact national
+pour les Principes directeurs de l’OCDE à l’intention des entreprises multinationales
+
+48
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
+Département compétent
+
+Commission
 
 DETEC
 
@@ -2982,21 +2998,11 @@ Commission d’experts pour la taxe d’incitation sur les COV
 Commission de la recherche en matière de routes
 Commission fédérale d’admission à l’éligibilité dans les services
 forestiers publics
-
-48
-
-Organisation du gouvernement et de l’administration. O
-
-Département compétent
-
-172.010.1
-
-Commission
-
 Commission fédérale de l’hygiène de l’air
 Commission fédérale de la loi sur la durée du travail
 Commission fédérale pour la lutte contre le bruit
 Plate-forme nationale «Dangers naturels»
+
 DFAE
 
 Commission consultative de la coopération internationale au
@@ -3034,10 +3040,6 @@ Commission fédérale des prestations générales et des principes
 Commission fédérale du cinéma
 Commission fédérale du design
 Commission fédérale pour l’enfance et la jeunesse
-Commission fédérale pour la prévention du tabagisme
-Commission fédérale pour la santé sexuelle
-Commission fédérale pour les affaires relatives à la Convention
-sur la conservation des espèces
 
 49
 
@@ -3049,6 +3051,10 @@ Département compétent
 
 Commission
 
+Commission fédérale pour la prévention du tabagisme
+Commission fédérale pour la santé sexuelle
+Commission fédérale pour les affaires relatives à la Convention
+sur la conservation des espèces
 Commission pour les aménagements d’étables
 Commission fédérale pour les expériences sur animaux
 Commission fédérale pour les problèmes liés à l’alcool
@@ -3134,7 +3140,6 @@ DETEC
 DFI
 DEFR
 DETEC
-s
 
 50
 

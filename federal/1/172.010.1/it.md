@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2013-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130205-it-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 5 febbraio 2013)
+del 25 novembre 1998 (Stato 1° giugno 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -37,7 +37,9 @@ tito singolo, o sbrigati in procedura scritta. Sono fatte salve le decisioni pre
 secondo l’articolo 26 capoverso 4 LOGA.
 4 Se le circostanze lo esigono e non vi è tempo per una seduta, il Consiglio federale
 
-può anche dibattere singoli affari secondo il capoverso 2 per scritto o con altri mezzi. Queste decisioni sono parificate a quelle delle sedute. Sono fatte salve le decisioni presidenziali secondo l’articolo 26 capoversi 1 a 3 LOGA.
+può anche dibattere singoli affari secondo il capoverso 2 per scritto o con altri
+mezzi. Queste decisioni sono parificate a quelle delle sedute. Sono fatte salve le
+decisioni presidenziali secondo l’articolo 26 capoversi 1 a 3 LOGA.
 5 Le decisioni vengono messe per scritto separatamente per ogni affare.
 
 Art. 1a3
@@ -1861,16 +1863,11 @@ Istruzioni e documenti ausiliari
 
 timenti o la Cancelleria federale provvedono con istruzioni e documenti ausiliari al
 buon funzionamento dell’Amministrazione.
-2 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
-
-a.
 
 62
 63
 
 26
-
-la preparazione degli affari del Consiglio federale;
 
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
@@ -1879,6 +1876,12 @@ Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2
 Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
+
+2 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
+
+a.
+
+la preparazione degli affari del Consiglio federale;
 
 b.
 
@@ -1940,17 +1943,12 @@ autorizzazioni secondo l’articolo 271 numero 1 del Codice penale67 a compiere 
 per conto di uno Stato estero.
 1bis L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai
 sensi dell’articolo 22 del Decreto federale del 21 dicembre 199568 concernente la
-cooperazione con i tribunali internazionali incaricati del perseguimento penale delle
-violazioni gravi del diritto internazionale umanitario.69
-2 Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al
 
-Consiglio federale.
 64
 65
 66
 67
 68
-69
 
 Abrogata dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
 [RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005
@@ -1959,8 +1957,6 @@ Nuovo testo giusta il n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1
 (RU 2004 433).
 RS 311.0
 RS 351.20. Ora: Legge federale.
-Introdotto dal n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
-(RU 2004 433).
 
 27
 
@@ -1968,7 +1964,13 @@ Introdotto dal n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb.
 
 Consiglio federale e Amministrazione federale
 
+cooperazione con i tribunali internazionali incaricati del perseguimento penale delle
+violazioni gravi del diritto internazionale umanitario.69
+2 Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al
+
+Consiglio federale.
 3 Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai
+
 dipartimenti cointeressati.70
 
 Sezione 3: …
@@ -1990,21 +1992,17 @@ Art. 35
 
 199974 sull’organizzazione della Cancelleria federale.
 
-Disposizione transitoria relativa alla modifica del 26 novembre 200875
-1 Fino al rinnovo integrale nel 2011, i dipartimenti continuano a provvedere alle
-
-nomine sostitutive dei membri delle commissioni extraparlamentari che hanno
-istituito prima del 1° gennaio 2009.
-
+69
 70
 71
 72
 73
 74
-75
 
 28
 
+Introdotto dal n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 433).
 Nuovo testo giusta il n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
 Abrogato dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
@@ -2012,12 +2010,16 @@ Abrogato dal n. I dell’O del 16 gen. 2008, con effetto dal 1° feb. 2008 (RU 2
 [RU 1971 1053]
 [RU 1999 1757, 2002 2827 n. III, 2004 4521, 2007 349 4477 n. IV 7. RU 2008 5153
 art. 11]. In vigore dal 1° giu. 1999.
-RU 2008 5949
 
 Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
 
+Disposizione transitoria relativa alla modifica del 26 novembre 200875
+1 Fino al rinnovo integrale nel 2011, i dipartimenti continuano a provvedere alle
+
+nomine sostitutive dei membri delle commissioni extraparlamentari che hanno
+istituito prima del 1° gennaio 2009.
 2 Fino al rinnovo integrale nel 2011, l’articolo 8f sull’indicazione delle relazioni
 d’interesse si applica solo ai membri delle commissioni extraparlamentari neocostituite.
 
@@ -2031,9 +2033,11 @@ Le commissioni extraparlamentari che non sono integrate nell’allegato 2 in vir
 dell’articolo 8 capoverso 2, sono verificate e integrate in tale allegato in occasione
 del loro prossimo rinnovo integrale, conformemente all’articolo 57d LOGA.
 
+75
 76
 77
 
+RU 2008 5949
 RU 2009 6137
 RU 2010 3175
 
@@ -2755,8 +2759,6 @@ Commissione federale per la ricerca energetica
 Commissione federale per la sicurezza biologica
 Commissione federale d’etica per la biotecnologia nel settore non
 umano
-Commissione federale per la protezione della natura e del paesaggio
-Commissione federale per la sicurezza nucleare
 
 79
 
@@ -2764,29 +2766,33 @@ Commissione federale per la sicurezza nucleare
 
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Nuovo testo giusta il n. I 2 cpv. 2
 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti) (RU 2012 3631). Aggiornato
-dall’all 2 n. II 1 dell’O del 29 ago. 2012 sulle (RU 2012 5009), dai n. I delle O del 21 nov.
-2012 (RU 2012 6959), del 30 nov. 2012 (RU 2012 6961) e dalla correzione del 5 feb.
-2013 (RU 2013 425).
+dall’all 2 n. II 1 dell’O del 29 ago. 2012 sulle (RU 2012 5009), dai n. I delle O del
+21 nov. 2012 (RU 2012 6959), del 30 nov. 2012 (RU 2012 6961) e dalla correzione del
+5 feb. 2013 (RU 2013 425) e dall’art. 12 dell’O del 1° mag. 2013 concernente
+l’organizzazione del Punto di contatto nazionale per le Linee guida dell’OCSE destinate
+alle imprese multinazionali e la sua commissione consultiva, in vigore dal 1° gen. 2013
+(RU 2013 1313).
 
 Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
 
 Dipartimento
 competente
 
+172.010.1
+
 Commissione extraparlamentare
 
+Commissione federale per la protezione della natura e del paesaggio
+Commissione federale per la sicurezza nucleare
 DDPS
+
+1.2
 
 Commissione federale di geologia
 Commissione federale per la protezione NBC
 Commissione federale per la medicina militare e la medicina in caso
 di catastrofi
 Commissione federale della protezione dei beni culturali
-
-1.2
-
 Categoria S2, diaria 300 franchi
 
 Dipartimento
@@ -2824,7 +2830,12 @@ DDPS
 Commissione federale di vigilanza sull’istruzione aeronautica preparatoria
 Commissione federale degli ingegneri geometri
 
+45
+
+172.010.1
 1.3
+
+Consiglio federale e Amministrazione federale
 
 Categoria S1, diaria 200 franchi
 
@@ -2838,21 +2849,11 @@ DFAE
 Commissione consultiva per la cooperazione internazionale allo
 sviluppo
 Commissione svizzera per l’UNESCO
-45
-
-172.010.1
-
-Consiglio federale e Amministrazione federale
-
-Dipartimento
-competente
-
-Commissione extraparlamentare
 
 DFI
 
-Commissione di sorveglianza della Collezione Oskar Reinhart Am
-Römerholz a Winterthur
+Commissione di sorveglianza della Collezione Oskar Reinhart
+Am Römerholz a Winterthur
 Commissione federale dei medicamenti
 Commissione federale del design
 Commissione federale per l’alimentazione
@@ -2884,21 +2885,21 @@ Commissione della statistica federale
 Commissione per il promovimento dell’istruzione dei giovani
 Svizzeri all’estero
 Commissione federale per gli esperimenti sugli animali
-Commissione federale per gli affari riguardanti la Convenzione sulla
-protezione delle specie
-Commissione per gli impianti di stabulazione
 
 46
 
 Organizzazione del Governo e dell’Amministrazione. O
 
-172.010.1
-
 Dipartimento
 competente
 
+172.010.1
+
 Commissione extraparlamentare
 
+Commissione federale per gli affari riguardanti la Convenzione sulla
+protezione delle specie
+Commissione per gli impianti di stabulazione
 DFF
 
 Commissione per l’armonizzazione delle imposte dirette della Confederazione, dei Cantoni e dei Comuni
@@ -2938,19 +2939,21 @@ Consiglio della ricerca agronomica
 Comitato svizzero per la FAO
 Commissione tripartita federale per le misure accompagnatorie alla
 libera circolazione delle persone
-Commissione di periti doganali
-
 47
 
 172.010.1
 
-Consiglio federale e Amministrazione federale
-
 Dipartimento
 competente
 
+Consiglio federale e Amministrazione federale
+
 Commissione extraparlamentare
 
+Commissione di periti doganali
+Commissione federale per la consulenza al Punto di contatto
+nazionale per le Linee guida dell’OCSE destinate alle imprese
+multinazionali
 DATEC
 
 Commissione federale della legge sulla durata del lavoro
@@ -3033,10 +3036,6 @@ M2/B
 Commissione arbitrale federale
 per la gestione dei diritti d’autore e
 dei diritti affini
-Commissione federale delle case
-da gioco
-Commissione d’arbitrato in materia
-ferroviaria
 
 M1
 
@@ -3052,8 +3051,6 @@ DATEC
 DEFR
 DATEC
 DFGP
-DFGP
-DATEC
 
 48
 
@@ -3064,6 +3061,8 @@ Organizzazione del Governo e dell’Amministrazione. O
 Dipartimento Commissione extraparlamentare
 competente
 
+DFGP
+DATEC
 DATEC
 
 Categoria
@@ -3078,6 +3077,10 @@ Vicepresidente Membro
 in franchi
 in franchi
 
+Commissione federale delle case
+da gioco
+Commissione d’arbitrato in materia
+ferroviaria
 Autorità indipendente di ricorso in
 materia radiotelevisiva
 
