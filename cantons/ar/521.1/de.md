@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "521.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/521.1/versions/786/show_as_json"
+version: "2013-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/521.1/versions/814/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2096"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeigesetz
 
-vom 13.05.2002 (Stand 01.01.2013)
+vom 13.05.2002 (Stand 01.06.2013)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -37,6 +37,7 @@ beschliesst:
 - b) Sie nimmt die Aufgaben der Sicherheits-, Kriminal- und Verkehrspolizei wahr.
 - c) \* Sie erfüllt die Aufgaben der Strafverfolgung nach den Vorschriften der Schweizerischen Strafprozessordnung[^2] und der Schweizerischen Jugendstrafprozessordnung[^3].
 - d) Sie leistet den Verwaltungs- und Justizbehörden Amts- und Vollzugshilfe, soweit die polizeiliche Mithilfe gesetzlich vorgesehen oder zur Durchsetzung der Rechtsordnung erforderlich ist.
+- d<sup>bis</sup> \* Sie ist die zuständige Bewilligungsbehörde nach Art. 3a Abs. 1 des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^4] und trifft die Massnahmen nach Art. 3a des Konkordates.
 - e) Sie erfüllt andere ihr durch die Gesetzgebung übertragene Aufgaben.
 
 <sup>2</sup> Der Schutz privater Rechte obliegt der Polizei nur dann, wenn deren Bestand glaubhaft gemacht wird, wenn gerichtlicher Schutz nicht rechtzeitig zu erlangen ist und wenn ohne polizeiliche Hilfe die Ausübung des Rechts vereitelt oder wesentlich erschwert werden könnte.
@@ -131,28 +132,28 @@ beschliesst:
 
 ###### Art. 15a \* Notsuche
 
-<sup>1</sup> Zuständige Behörde für die Anordnung der Überwachung des Post- und Fernmeldeverkehrs, um eine vermisste Person zu finden, ist der Kommandant oder die Kommandantin der Kantonspolizei.[^4] Die Notsuche kann an das Kommandopikett delegiert werden.
+<sup>1</sup> Zuständige Behörde für die Anordnung der Überwachung des Post- und Fernmeldeverkehrs, um eine vermisste Person zu finden, ist der Kommandant oder die Kommandantin der Kantonspolizei.[^5] Die Notsuche kann an das Kommandopikett delegiert werden.
 
 ###### Art. 16 Polizeigewahrsam
 
-<sup>1</sup> Die Kantonspolizei kann zusätzlich zu den Bestimmungen des Gesetzes über den Strafprozess[^5] Personen für kurze Zeit in polizeilichen Gewahrsam nehmen, wenn
+<sup>1</sup> Die Kantonspolizei kann zusätzlich zu den Bestimmungen des Gesetzes über den Strafprozess[^6] Personen für kurze Zeit in polizeilichen Gewahrsam nehmen, wenn
 
 - a) sie sich oder andere ernsthaft und unmittelbar gefährden,
 - b) sie wegen ihres Zustandes oder ihres Verhaltens öffentliches Ärgernis erregen oder die Sicherheit und Ordnung gefährden,
 - c) dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordneten Wegweisung, Ausweisung, Landesverweisung oder Auslieferungshaft notwendig ist,
-- d) \* dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordneten Wegweisung, eines Rückkehr- oder Annäherungsverbotes oder einer Kontaktsperre notwendig ist.[^6]
+- d) \* dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordneten Wegweisung, eines Rückkehr- oder Annäherungsverbotes oder einer Kontaktsperre notwendig ist.[^7]
 
 <sup>2</sup> Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme sowie über ihre Rechte so bald als möglich in Kenntnis zu setzen; sie hat insbesondere das Recht, eine Person ihres Vertrauens benachrichtigen zu lassen.
 
 <sup>3</sup> Jugendliche können anstelle von Polizeigewahrsam den Erziehungsberechtigten am Wohnort übergeben werden, unter Auferlegung der verursachten Kosten. Der Kindes- und Erwachsenenschutzbehörde kann vom Vorfall Mittteilung gemacht werden. \*
 
-<sup>4</sup> Vorbehalten bleibt der Polizeigewahrsam nach Art. 8 f. des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^7]. Über dessen Anordnung entscheidet die Kantonspolizei. \*
+<sup>4</sup> Vorbehalten bleibt der Polizeigewahrsam nach Art. 8 f. des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^8]. Über dessen Anordnung entscheidet die Kantonspolizei. \*
 
 ###### Art. 17 Massnahmen bei häuslicher Gewalt \*
 
 <sup>1</sup> Die Kantonspolizei kann eine Person, die andere Personen ernsthaft gefährdet, aus deren Wohnung oder Haus und der unmittelbaren Umgebung wegweisen und die Rückkehr für zehn Tage verbieten sowie ein zehntägiges Annäherungsverbot aussprechen. Das Annäherungsverbot ist räumlich zu begrenzen. Zudem kann der Kontakt zur gefährdeten Person verboten werden. \*
 
-<sup>1<sup>bis</sup></sup> Für die Ausweisung aus der gemeinsamen Wohnung im Sinne von Art. 28b Abs. 4 ZGB[^8] ist die Kantonspolizei zuständig. \*
+<sup>1<sup>bis</sup></sup> Für die Ausweisung aus der gemeinsamen Wohnung im Sinne von Art. 28b Abs. 4 ZGB[^9] ist die Kantonspolizei zuständig. \*
 
 <sup>2</sup> Die Kantonspolizei reicht dem zuständigen Mitglied des Obergerichtes innert 24 Stunden eine Kopie der Verfügung ein. \*
 
@@ -182,7 +183,7 @@ beschliesst:
 
 ###### Art. 21 Ausschreibung
 
-<sup>1</sup> Die Kantonspolizei kann zusätzlich zu den Bestimmungen des Gesetzes über den Strafprozess[^9] eine Person, deren Aufenthaltsort nicht bekannt ist, ausschreiben, wenn \*
+<sup>1</sup> Die Kantonspolizei kann zusätzlich zu den Bestimmungen des Gesetzes über den Strafprozess[^10] eine Person, deren Aufenthaltsort nicht bekannt ist, ausschreiben, wenn \*
 
 - a) die Voraussetzungen für den polizeilichen Gewahrsam gegeben sind,
 - b) \* sie aus einer Anstalt entwichen ist, in der sie sich aus strafrechtlichen, kindes- oder erwachsenenschutzrechtlichen oder fürsorgerischen Gründen aufzuhalten hat, oder
@@ -199,9 +200,9 @@ beschliesst:
 - c) die Polizeikräfte an der Durchsetzung vollstreckbarer Handlungen oder an der Erfüllung von polizeilichen Aufgaben hindern;
 - d) \* die öffentliche Sicherheit und Ordnung gefährden oder stören, namentlich wenn sie Dritte gefährden, belästigen oder an der bestimmungsgemässen Nutzung des öffentlich zugänglichen Raums hindern, oder unter Einfluss von Alkohol oder anderer Mittel mit berauschender Wirkung öffentliches Ärgernis erregen.
 
-<sup>2</sup> Wer die Wegweisung oder Fernhaltung gemäss Abs. 1 missachtet, wird mit Busse bestraft.[^10]
+<sup>2</sup> Wer die Wegweisung oder Fernhaltung gemäss Abs. 1 missachtet, wird mit Busse bestraft.[^11]
 
-<sup>3</sup> Die Kantonspolizei verfügt Rayonverbote und Meldeauflagen nach Massgabe des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen.[^11] \*
+<sup>3</sup> Die Kantonspolizei verfügt Rayonverbote und Meldeauflagen nach Massgabe des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen.[^12] \*
 
 ###### Art. 22a \* Anordnung, Form und Dauer
 
@@ -226,12 +227,14 @@ beschliesst:
 
 ###### Art. 23 Durchsuchung von Personen
 
-<sup>1</sup> Die Kantonspolizei kann zusätzlich zu den Bestimmungen des Gesetzes über den Strafprozess[^12] eine Person und ihre Effekten durchsuchen, wenn
+<sup>1</sup> Die Kantonspolizei kann zusätzlich zu den Bestimmungen des Gesetzes über den Strafprozess[^13] eine Person und ihre Effekten durchsuchen, wenn
 
 - a) dies nach den Umständen zum Schutz der Polizeiangehörigen oder einer Drittperson erforderlich erscheint, oder
 - b) sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zustand befindet und die Durchsuchung zu ihrem Schutz erforderlich ist.
 
 <sup>2</sup> Mit der Ausnahme der Durchsuchung nach Waffen soll die Durchsuchung von Personen gleichen Geschlechts vorgenommen werden.
+
+<sup>3</sup> Vorbehalten bleiben die Durchsuchungen nach Art. 3b des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^14]. Über deren Anordnung und die Ermächtigung an private Sicherheitsunternehmen entscheidet die Kantonspolizei. \*
 
 ###### Art. 24 Betreten und Durchsuchen von nicht-öffentlichen Räumen und Grundstücken
 
@@ -320,7 +323,7 @@ beschliesst:
 
 ###### Art. 31a \* ViCLAS-Konkordat
 
-<sup>1</sup> Die Kantonspolizei vollzieht die Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten[^13].
+<sup>1</sup> Die Kantonspolizei vollzieht die Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten[^15].
 
 <sup>2</sup> Über die Löschungsfristen in Fällen erheblicher Wiederholungsgefahr im Sinne von Art. 13 Abs. 1 lit. b ViCLAS-Konkordat entscheidet das Zwangsmassnahmengericht.
 
@@ -330,7 +333,7 @@ beschliesst:
 
 ###### Art. 32 Aufträge
 
-<sup>1</sup> Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes richtet sich nach Bundesrecht.[^14]
+<sup>1</sup> Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes richtet sich nach Bundesrecht.[^16]
 
 <sup>2</sup> Organisatorische Einzelheiten regelt die Verordnung.
 
@@ -394,7 +397,7 @@ beschliesst:
 
 <sup>1</sup> Für Polizeiangehörige gelten die Bestimmungen des Personalgesetzes und dessen Ausführungsbestimmungen, soweit dieses Gesetz und die dazugehörenden Ausführungsbestimmungen keine abweichenden Regelungen enthalten. \*
 
-<sup>1<sup>bis</sup></sup> Die Polizeiangehörigen werden zum Zweck der Spurenaussonderung erkennungsdienstlich behandelt. Dazu gehören namentlich die daktyloskopischen und fotografischen Aufnahmen sowie Proben zur DNA-Analyse im Rahmen von Art. 3 Abs. 1 DNA-Profil-Gesetz[^15]. Die Daten sind beim Ausscheiden aus dem Polizeidienst zu vernichten. \*
+<sup>1<sup>bis</sup></sup> Die Polizeiangehörigen werden zum Zweck der Spurenaussonderung erkennungsdienstlich behandelt. Dazu gehören namentlich die daktyloskopischen und fotografischen Aufnahmen sowie Proben zur DNA-Analyse im Rahmen von Art. 3 Abs. 1 DNA-Profil-Gesetz[^17]. Die Daten sind beim Ausscheiden aus dem Polizeidienst zu vernichten. \*
 
 <sup>2</sup> Gegen Polizeiangehörige, die eine erhebliche Pflicht verletzen, werden Disziplinarmassnahmen angeordnet. Als schwerste Massnahme ist die fristlose Entlassung vorzusehen.
 
@@ -404,7 +407,7 @@ beschliesst:
 
 <sup>1</sup> Die Kantonspolizei betreibt Haftzellen. \*
 
-<sup>2</sup> Der Betrieb des kantonalen Gefängnisses steht unter der Aufsicht des Departements Sicherheit und Justiz und wird in einer eigenen Verordnung[^16] geregelt.
+<sup>2</sup> Der Betrieb des kantonalen Gefängnisses steht unter der Aufsicht des Departements Sicherheit und Justiz und wird in einer eigenen Verordnung[^18] geregelt.
 
 ###### Art. 42 Transportwesen
 
@@ -453,7 +456,7 @@ beschliesst:
 
 ###### Art. 46 Gebühren
 
-<sup>1</sup> Für die Aufwendungen der Kantonspolizei können nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen[^17] Gebühren erhoben werden.
+<sup>1</sup> Für die Aufwendungen der Kantonspolizei können nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen[^19] Gebühren erhoben werden.
 
 <sup>2</sup> In Abweichung von Art. 3 des Gesetzes über die Gebühren in Verwaltungssachen werden für Verfügungen, Bewilligungen, Genehmigungen und andere Verrichtungen Gebühren nach folgenden Ansätzen erhoben:
 
@@ -476,20 +479,20 @@ beschliesst:
 
 <sup>1</sup> Die nachfolgenden Erlasse werden aufgehoben:
 
-- a) Gesetz vom 25. April 1971 über das Polizeiwesen[^18]
-- b) Verordnung vom 25. Oktober 1971 zum Gesetz vom 25. April 1971 über das Polizeiwesen[^19]
-- c) Dienstreglement der Kantonspolizei vom 2. Januar 1979[^20]
+- a) Gesetz vom 25. April 1971 über das Polizeiwesen[^20]
+- b) Verordnung vom 25. Oktober 1971 zum Gesetz vom 25. April 1971 über das Polizeiwesen[^21]
+- c) Dienstreglement der Kantonspolizei vom 2. Januar 1979[^22]
 
-<sup>2</sup> Die nachfolgenden Erlasse werden geändert:[^21]
+<sup>2</sup> Die nachfolgenden Erlasse werden geändert:[^23]
 
-- a) Gesetz vom 30. April 1978 über den Strafprozess[^22]
-- b) Bussenkatalog vom 1. März 1988 für die Bussenerhebung auf der Stelle durch die Kantonspolizei[^23]
+- a) Gesetz vom 30. April 1978 über den Strafprozess[^24]
+- b) Bussenkatalog vom 1. März 1988 für die Bussenerhebung auf der Stelle durch die Kantonspolizei[^25]
 
 ###### Art. 49 Referendum und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^24]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^26]
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^25]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^27]
 
 Lf. Nr. / Abl. 774
 
@@ -536,6 +539,8 @@ Lf. Nr. / Abl. 774
 | 20.02.2012 | 01.01.2013 | Art. 21 Abs. 1, b) | geändert | 1206 / 2012, S. 246 |
 | 20.02.2012 | 01.01.2013 | Art. 25 | Titel geändert | 1206 / 2012, S. 246 |
 | 20.02.2012 | 01.01.2013 | Art. 25 Abs. 1 | geändert | 1206 / 2012, S. 246 |
+| 11.02.2013 | 01.06.2013 | Art. 2 Abs. 1, d<sup>bis</sup> | eingefügt | 1253 / 2012, S. 1320 |
+| 11.02.2013 | 01.06.2013 | Art. 23 Abs. 3 | eingefügt | 1253 / 2012, S. 1320 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -543,6 +548,7 @@ Lf. Nr. / Abl. 774
 |---|---|---|---|---|
 | Erlass | 13.05.2002 | 01.01.2003 | Erstfassung | 774 |
 | Art. 2 Abs. 1, c) | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 2 Abs. 1, d<sup>bis</sup> | 11.02.2013 | 01.06.2013 | eingefügt | 1253 / 2012, S. 1320 |
 | Art. 10 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 13 Abs. 1<sup>bis</sup> | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 15a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
@@ -568,6 +574,7 @@ Lf. Nr. / Abl. 774
 | Art. 22a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 22b | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 22b Abs. 2 | 06.06.2011 | 01.10.2011 | geändert | 1191/ 2011, S. 238 |
+| Art. 23 Abs. 3 | 11.02.2013 | 01.06.2013 | eingefügt | 1253 / 2012, S. 1320 |
 | Art. 24a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 25 | 20.02.2012 | 01.01.2013 | Titel geändert | 1206 / 2012, S. 246 |
 | Art. 25 Abs. 1 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
@@ -584,25 +591,27 @@ Lf. Nr. / Abl. 774
 [^1]: KV (bGS 111.1)
 [^2]: Strafprozessordnung (StPO; SR 312.0)
 [^3]: Jugendstrafprozessordnung (JStPO; SR 312.1)
-[^4]: Art. 3a und 6 lit. d BG betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF; SR 780.1)
-[^5]: Art.101–103 Strafprozessordnung (bGS 321.1)
-[^6]: Art. 17 ff.
-[^7]: bGS 521.4
-[^8]: SR 210
-[^9]: heute: Art. 210 der Schweizerischen Strafprozessordnung (StPO; 312.0)
-[^10]: Vgl. Bussenkatalog für die Bussenerhebung auf der Stelle durch die Kantonspolizei (bGS 323.1)
-[^11]: Art. 4 ff. Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen (bGS 521.4)
-[^12]: bGS 321.1
-[^13]: ViCLAS-Konkordat (bGS 522.2)
-[^14]: BG über Massnahmen zur Wahrung der inneren Sicherheit (BWIS; SR 120)
-[^15]: BG über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (SR 363)
-[^16]: bGS 325.1
-[^17]: bGS 233.2
-[^18]: Polizeigesetz (bGS 521.1; aGS IV/553)
-[^19]: Polizeiverordnung (bGS 521.11; aGS IV/563)
-[^20]: bGS 521.111 (lf. Nr. 686)
-[^21]: Die Änderungen wurden in den betroffenen Erlassen eingefügt
-[^22]: Strafprozessordnung (bGS 321.1)
-[^23]: bGS 323.1
-[^24]: Die Referendumsfrist ist am 23. Juli 2002 unbenützt abgelaufen (vgl. RRB vom 13. August 2002).
-[^25]: 1. Januar 2003 (RRB vom 10. Dezember 2002).
+[^4]: bGS 521.4
+[^5]: Art. 3a und 6 lit. d BG betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF; SR 780.1)
+[^6]: Art.101–103 Strafprozessordnung (bGS 321.1)
+[^7]: Art. 17 ff.
+[^8]: bGS 521.4
+[^9]: SR 210
+[^10]: heute: Art. 210 der Schweizerischen Strafprozessordnung (StPO; 312.0)
+[^11]: Vgl. Bussenkatalog für die Bussenerhebung auf der Stelle durch die Kantonspolizei (bGS 323.1)
+[^12]: Art. 4 ff. Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen (bGS 521.4)
+[^13]: bGS 321.1
+[^14]: bGS 521.4
+[^15]: ViCLAS-Konkordat (bGS 522.2)
+[^16]: BG über Massnahmen zur Wahrung der inneren Sicherheit (BWIS; SR 120)
+[^17]: BG über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (SR 363)
+[^18]: bGS 325.1
+[^19]: bGS 233.2
+[^20]: Polizeigesetz (bGS 521.1; aGS IV/553)
+[^21]: Polizeiverordnung (bGS 521.11; aGS IV/563)
+[^22]: bGS 521.111 (lf. Nr. 686)
+[^23]: Die Änderungen wurden in den betroffenen Erlassen eingefügt
+[^24]: Strafprozessordnung (bGS 321.1)
+[^25]: bGS 323.1
+[^26]: Die Referendumsfrist ist am 23. Juli 2002 unbenützt abgelaufen (vgl. RRB vom 13. August 2002).
+[^27]: 1. Januar 2003 (RRB vom 10. Dezember 2002).
