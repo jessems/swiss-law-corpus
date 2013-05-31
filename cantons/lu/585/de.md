@@ -3,57 +3,67 @@ jurisdiction: "LU"
 number: "585"
 title: "Gesetz über das Archivwesen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/52228/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/52232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9839"
 format: "pdf"
 ---
 
 Nr. 585
 Gesetz
-über das Archivwesen (Archivgesetz)
-vom 16. Juni 2003* (Stand 1. August 2008)
+über das Archivwesen
+(Archivgesetz)
+vom 16. Juni 2003 (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 28. Januar 20031,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. Januar 2003 1,
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+1 Allgemeine Bestimmungen
+§ 1
 
 Geltungsbereich
 Dieses Gesetz gilt für die Verwaltung und Archivierung von Unterlagen
-a. des Kantonsrates 2,
-b. des Regierungsrates und der kantonalen Verwaltung,
-c. der Gerichte und der von ihnen beaufsichtigten Behörden,
-d. der Personen und Organisationen, die gestützt auf die Rechtsordnung kantonale
+a.
+des Kantonsrates2,
+b.
+des Regierungsrates und der kantonalen Verwaltung,
+c.
+der Gerichte und der von ihnen beaufsichtigten Behörden,
+d.
+der Personen und Organisationen, die gestützt auf die Rechtsordnung kantonale
 Aufgaben erfüllen.
-1
-
 2
-
 Es regelt die Organisation des Archivwesens und die Einsichtnahme in das Archivgut.
-
-§2
-Zweck
-Die Archivierung leistet mit der dauernden Aufbewahrung und Aufbereitung von Unterlagen einen Beitrag zur Rechtssicherheit, zu einer kontinuierlichen und rationellen Verwaltungsführung, zur Schaffung von Transparenz und Nachvollziehbarkeit staatlichen
-Handelns sowie zur Bereitstellung von Grundlagen für die Forschung.
-
-* K 2003 1636 und G 2003 275
 1
-GR 2003 516
+
+§ 2
+
+Zweck
+Die Archivierung leistet mit der dauernden Aufbewahrung und Aufbereitung von Unterlagen einen Beitrag zur Rechtssicherheit, zu einer kontinuierlichen und rationellen
+Verwaltungsführung, zur Schaffung von Transparenz und Nachvollziehbarkeit staatlichen Handelns sowie zur Bereitstellung von Grundlagen für die Forschung.
+1
+
+1
 2
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+
+*
+
+GR 2003 516
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
+Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+K 2003 1636 | G 2003 275
 
 2
 
 Nr. 585
 
-§3
+§ 3
 
 Begriffe
 Öffentliche Organe sind die in § 1 Absatz 1 genannten Behörden, Personen und Organisationen.
-
 1
 
 2
@@ -64,12 +74,13 @@ Aufzeichnungen nötig sind.
 3
 
 Archivwürdig sind Unterlagen, die
-a. der Sicherung der Rechtsstaatlichkeit dienen,
-b. die Rechte des Einzelnen sichern,
-c. eine umfassende Darstellung der Geschichte des Kantons sowie eine Beschreibung
-der Aufgaben und Arbeitsweisen der öffentlichen Organe ermöglichen.
+a.
+der Sicherung der Rechtsstaatlichkeit dienen,
+b.
+die Rechte des Einzelnen sichern,
+c.
+eine umfassende Darstellung der Geschichte des Kantons sowie eine Beschreibung der Aufgaben und Arbeitsweisen der öffentlichen Organe ermöglichen.
 4
-
 Archivgut sind Unterlagen, die das Staatsarchiv zwecks dauernder Aufbewahrung
 übernommen und für die amtliche und die private Nutzung aufbereitet hat.
 5
@@ -81,56 +92,63 @@ gelten die Definitionen des Gesetzes über den Schutz von Personendaten (Datensc
 Deposita sind nichtstaatliche Unterlagen, die das Staatsarchiv zur Aufbewahrung und
 Nutzung entgegennimmt.
 
-II. Staatsarchiv
-§4
+2 Staatsarchiv
+§ 4
 
 Aufgaben und Kompetenzen
 Das Staatsarchiv stellt eine dauerhafte Überlieferung für die Bedürfnisse des Staates,
-der Wissenschaft und der Kultur sicher. Es sorgt für die fachgerechte Aufbewahrung
-und die Aufbereitung des Archivguts.
+der Wissenschaft und der Kultur sicher. Es sorgt für die fachgerechte Aufbewahrung und
+die Aufbereitung des Archivguts.
 1
 
 2
 
 Das Staatsarchiv hat insbesondere folgende Aufgaben: Es
-a. berät die öffentlichen Organe bei der Verwaltung ihrer Unterlagen und unterstützt
+a.
+berät die öffentlichen Organe bei der Verwaltung ihrer Unterlagen und unterstützt
 sie bei der Vorbereitung von Ablieferungen,
-b. übernimmt und bewertet die Unterlagen der öffentlichen Organe,
-c. übernimmt archivwürdige Unterlagen anderer, insbesondere privater Herkunft,
-d. sichert und pflegt das Archivgut,
-e. macht das Archivgut benutzbar,
-f. wirkt an der Auswertung seiner Bestände durch Publikationen mit und regt Publikationen an,
-g. berät die Gemeinden und Gemeindeverbände in Archivfragen.
-
+b.
+übernimmt und bewertet die Unterlagen der öffentlichen Organe,
+c.
+übernimmt archivwürdige Unterlagen anderer, insbesondere privater Herkunft,
+d.
+sichert und pflegt das Archivgut,
+e.
+macht das Archivgut benutzbar,
+f.
+wirkt an der Auswertung seiner Bestände durch Publikationen mit und regt Publikationen an,
+g.
+berät die Gemeinden und Gemeindeverbände in Archivfragen.
+3
+Das Staatsarchiv kann zur Erfüllung seiner Aufgaben Weisungen erteilen.
 3
 
 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 585
-3
 
 3
 
-Das Staatsarchiv kann zur Erfüllung seiner Aufgaben Weisungen erteilen.
-
-III. Sicherung der Unterlagen
-§5
+3 Sicherung der Unterlagen
+§ 5
 
 Verwaltung von Unterlagen
 Die öffentlichen Organe bewahren ihre Unterlagen bis zur Ablieferung an das Staatsarchiv auf.
-
 1
 
 2
 
 Sie berücksichtigen bei der Beschaffung von Hilfsmitteln für die Unterlagenverwaltung, namentlich von elektronischen Datenverarbeitungssystemen und Geschäftskontrollen, die Bedürfnisse der Archivierung.
 
-§6
+§ 6
+
 Anbietepflicht
 Die öffentlichen Organe bieten alle Unterlagen, die sie zur Erfüllung ihrer Aufgaben
 nicht mehr benötigen oder deren Aufbewahrungsfrist abgelaufen ist, dem Staatsarchiv
 zur Übernahme an.
-§7
+1
+
+§ 7
 
 Ablieferung und Übernahme von Unterlagen
 Die Unterlagen sind dem Staatsarchiv in geordnetem Zustand abzuliefern. Zu jeder Ablieferung ist ein Ablieferungsverzeichnis zu erstellen.
@@ -140,7 +158,7 @@ Die Unterlagen sind dem Staatsarchiv in geordnetem Zustand abzuliefern. Zu jeder
 
 Mit der Übernahme der Unterlagen wird das Staatsarchiv im Sinn des Datenschutzgesetzes für diese verantwortlich.
 
-§8
+§ 8
 1
 2
 
@@ -152,16 +170,14 @@ Es vernichtet Unterlagen nur mit Zustimmung der abliefernden Stelle.
 
 Bei der Vernichtung von Unterlagen sind die Grundsätze des Datenschutzes zu beachten.
 
-§9
+§ 9
+
 Unterlagen aus interkantonaler Zusammenarbeit
-Unterlagen, die im Rahmen interkantonaler Zusammenarbeit entstehen, sollen nach den
-Grundsätzen dieses Gesetzes archiviert werden.
+Unterlagen, die im Rahmen interkantonaler Zusammenarbeit entstehen, sollen nach
+den Grundsätzen dieses Gesetzes archiviert werden.
+1
 
-4
-
-Nr. 585
-
-IV. Benutzung des Archivguts
+4 Benutzung des Archivguts
 § 10
 
 Freie Einsichtnahme und ordentliche Schutzfrist
@@ -169,35 +185,42 @@ Das Archivgut steht der Öffentlichkeit nach Ablauf einer ordentlichen Schutzfri
 30 Jahren unter Vorbehalt von § 11 zur freien Einsichtnahme zur Verfügung.
 1
 
+4
+
+Nr. 585
+
 2
+
 Unterlagen, die bereits vor der Ablieferung an das Staatsarchiv öffentlich zugänglich
 waren, bleiben weiterhin öffentlich zugänglich.
 
 § 11
+
+Verlängerte Schutzfristen und weitere Beschränkungen
+der Einsichtnahme
 1
-
-Verlängerte Schutzfristen und weitere Beschränkungen der Einsichtnahme
 Besonders schützenswerte Personendaten unterliegen einer Schutzfrist von 50 Jahren.
-
 2
 
 Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet vorzeitig, wenn seit dem Tod der betroffenen Person 10 Jahre vergangen sind. Der entsprechende Todesnachweis ist dem Staatsarchiv von derjenigen Person vorzulegen, die Einsicht in das Archivgut nehmen will.
-
 3
+
 Das Staatsarchiv kann bei überwiegenden schutzwürdigen öffentlichen oder privaten
 Interessen die Einsichtnahme für bestimmte Kategorien oder im Einzelfall nach Ablauf
 der Schutzfrist für höchstens weitere 20 Jahre beschränken oder untersagen. Es holt den
 Mitbericht der Stelle ein, welche die Unterlagen abgeliefert hat.
 
 § 12
+
 Berechnung der Schutzfrist
 Die Schutzfrist beginnt mit dem Datum des jüngsten Dokumentes eines Geschäfts oder
 eines Dossiers zu laufen.
+1
+
 § 13
 
 Auskunft an betroffene Personen
 Die Erteilung von Auskünften an betroffene Personen und die Gewährung der Einsichtnahme für diese Personen richten sich nach den Bestimmungen des Datenschutzgesetzes.
-
 1
 
 2
@@ -205,13 +228,10 @@ Die Erteilung von Auskünften an betroffene Personen und die Gewährung der Eins
 Bestreitet eine betroffene Person die Richtigkeit von Personendaten, kann sie den Unterlagen eine Gegendarstellung beifügen. Das Archivgut selbst darf nicht verändert werden.
 
 § 14
+
 Einsichtnahme durch die öffentlichen Organe
-Die öffentlichen Organe können auch während der Schutzfristen in die von ihnen abgelieferten Unterlagen Einsicht nehmen, sofern dies zur Aufgabenerfüllung erforderlich
-ist.
-
-Nr. 585
-
-5
+Die öffentlichen Organe können auch während der Schutzfristen in die von ihnen abgelieferten Unterlagen Einsicht nehmen, sofern dies zur Aufgabenerfüllung erforderlich ist.
+1
 
 § 15
 
@@ -223,6 +243,10 @@ gewähren, wenn keine überwiegenden schutzwürdigen öffentlichen oder privaten
 2
 
 Das Gesuch um Einsichtnahme ist schriftlich und begründet beim Staatsarchiv einzureichen.
+
+Nr. 585
+
+5
 
 3
 
@@ -248,73 +272,117 @@ Gebühren
 Die Benutzung des Staatsarchivs ist unentgeltlich.
 Für besondere Leistungen können Gebühren erhoben werden.
 
-V. Rechtsschutz und Strafen
+5 Rechtsschutz und Strafen
 § 18
+
 Rechtsschutz
-Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 4 angefochten werden.
+Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 4 angefochten
+werden.
+1
+
 § 19
 
 Strafen
 Wer vorsätzlich
-a. Informationen aus dem Archivgut, das einer Schutzfrist unterliegt oder auf andere
+a.
+Informationen aus dem Archivgut, das einer Schutzfrist unterliegt oder auf andere
 Weise ausdrücklich der Öffentlichkeit entzogen ist, bekannt gibt,
-b. Archivgut beiseite schafft oder vernichtet,
-wird mit Busse 5 bestraft.
+b.
+Archivgut beiseite schafft oder vernichtet,
+wird mit Busse5 bestraft.
 1
 
+2
+
 4
+5
+
+6
+
+Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 6.
 
 SRL Nr. 40
 Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit
 dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-5
+SR 311.0
 
 6
-2
 
 Nr. 585
 
-Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 6.
-
-VI. Schlussbestimmungen
+6 Schlussbestimmungen
 § 20
 
 Verordnungsrecht
-Der Regierungsrat erlässt die Ausführungsbestimmungen, soweit nicht die obersten
-Gerichte zuständig sind.
+Der Regierungsrat erlässt die Ausführungsbestimmungen, soweit nicht das Kantonsgericht7 zuständig ist.
 1
 
 2
 
-Er regelt durch Verordnung namentlich das Nähere über die Verwaltung der Unterlagen durch die öffentlichen Organe, über das Anbieten und Abliefern von Unterlagen zur
-Archivierung und über die Benutzung des Archivguts.
-
+Er regelt durch Verordnung namentlich das Nähere über die Verwaltung der Unterlagen
+durch die öffentlichen Organe, über das Anbieten und Abliefern von Unterlagen zur Archivierung und über die Benutzung des Archivguts.
 3
 
-Die obersten Gerichte regeln durch Verordnung das Nähere über die Verwaltung der
-Unterlagen der Gerichte und der von ihnen beaufsichtigten Behörden sowie über das
-Anbieten und Abliefern ihrer Unterlagen zur Archivierung.
+Das Kantonsgericht regelt durch Verordnung das Nähere über die Verwaltung der Unterlagen der Gerichte und der von ihnen beaufsichtigten Behörden sowie über das Anbieten und Abliefern ihrer Unterlagen zur Archivierung.
 
 § 21
-Änderung eines Erlasses
-Das Gesetz über die Zivilprozessordnung vom 27. Juni 19947 wird wie folgt geändert:
-§ 65 Absatz 4
-wird aufgehoben.
+
+Änderung eines Erlasses8
 
 § 22
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum 8.
+Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum9.
+1
 
-Luzern, 16. Juni 2003
-Im Namen des Grossen Rates
-Der Präsident: Räto Camenisch
-Der Staatsschreiber: Viktor Baumeler
-
-6
 7
+
 8
 
-SR 311.0
-SRL Nr. 260a
+9
+
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «oberste Gerichte» durch «Kantonsgericht» ersetzt.
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
 Die Referendumsfrist lief am 20. August 2003 unbenützt ab (K 2003 2109).
+
+Nr. 585
+
+7
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+
+Beschlussdatum
+16.06.2003
+
+Inkrafttreten
+01.01.2004
+
+Änderung
+Erstfassung
+
+Fundstelle G
+K 2003 1636 | G 2003 275
+
+8
+
+Nr. 585
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+16.06.2003
+
+Inkrafttreten
+01.01.2004
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Fundstelle G
+K 2003 1636 | G 2003 275
