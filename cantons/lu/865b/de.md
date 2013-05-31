@@ -3,140 +3,107 @@ jurisdiction: "LU"
 number: "865b"
 title: "Verordnung zum Bundesgesetz über die Unfallversicherung"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/58323/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/865b/versions/3048/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11030"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 865b
-Verordnung
-zum Bundesgesetz über die Unfallversicherung
-vom 9. September 1983* (Stand 1. April 2004)
+865b
+
+Verordnung<br>zum Bundesgesetz über die Unfallversicherung
+
+vom 09.09.1983 (Stand 01.06.2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die Artikel 57, 80 und 86 Absatz 2 des Bundesgesetzes über die Unfallversicherung vom 20. März 19811 und die Artikel 54, 106 und 107 der Verordnung über die
-Unfallversicherung vom 20. Dezember 1982 2, 3
-auf Antrag des Fürsorgedepartementes,
+
+gestützt auf die Artikel 57, 80 und 86 Absatz 2 des Bundesgesetzes über die Unfallversicherung vom 20. März 1981[^1] und die Artikel 54, 106 und 107 der Verordnung über die Unfallversicherung vom 20. Dezember 1982[^2],
+
+auf Antrag des Fürsorgedepartementes, \*
+
 beschliesst:
 
-I. Zuständigkeiten
-§1
+# 1 Zuständigkeiten
 
-Ausgleichskasse
-Der Ausgleichskasse des Kantons Luzern werden folgende Aufgaben übertragen:
-a. Orientierung über die Versicherungspflicht (Art. 80 des Bundesgesetzes über die
-Unfallversicherung vom 20. März 19814 [UVG] und Art. 106 der Verordnung über
-die Unfallversicherung vom 20. Dezember 19825 [UVV]), 6
-b. Überwachung der Einhaltung der Versicherungspflicht (Art. 80 UVG und Art. 107
-UVV).
-1
+###### § 1 Ausgleichskasse
 
-2
+<sup>1</sup> Der Ausgleichskasse des Kantons Luzern werden folgende Aufgaben übertragen:
 
-Die der Ausgleichskasse entstehenden ausgewiesenen Aufwendungen sind vom Kanton zu entschädigen.
+- a. \* Orientierung über die Versicherungspflicht (Art. 80 des Bundesgesetzes über die Unfallversicherung vom 20. März 1981[^3] [UVG] und Art. 106 der Verordnung über die Unfallversicherung vom 20. Dezember 1982[^4] [UVV]),
+- b. Überwachung der Einhaltung der Versicherungspflicht (Art. 80 UVG und Art. 107 UVV).
 
-* G 1984 135. Vom Bundesrat am 6. September 1984 genehmigt.
-1
-SR 832.20
-2
-SR 832.202
-3
-Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004
-(G 2004 248).
-4
-SR 832.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-5
-SR 832.202. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-6
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 248).
+<sup>2</sup> Die der Ausgleichskasse entstehenden ausgewiesenen Aufwendungen sind vom Kanton zu entschädigen.
 
-2
+###### § 2 \* Dienststelle Wirtschaft und Arbeit
 
-Nr. 865b
+<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit verhindert die Benützung von gefährlichen Räumen oder Einrichtungen und verfügt die Beschlagnahme von Stoffen und Gegenständen, nötigenfalls unter Beizug anderer kantonaler Dienststellen (Art. 86 Abs. 2 UVG).
 
-§ 27
+<sup>2</sup> In besonders schweren Fällen schliesst die Dienststelle Wirtschaft und Arbeit den Betrieb bis zur Behebung des sicherheitswidrigen Zustandes (Art. 86 Abs. 2 UVG).
 
-Dienststelle Wirtschaft und Arbeit
-Die Dienststelle Wirtschaft und Arbeit verhindert die Benützung von gefährlichen
-Räumen oder Einrichtungen und verfügt die Beschlagnahme von Stoffen und Gegenständen, nötigenfalls unter Beizug anderer kantonaler Dienststellen (Art. 86 Abs. 2
-UVG).
-1
+###### § 3 \* …
 
-2
-In besonders schweren Fällen schliesst die Dienststelle Wirtschaft und Arbeit den Betrieb bis zur Behebung des sicherheitswidrigen Zustandes (Art. 86 Abs. 2 UVG).
+###### § 4 Gesundheits- und Sozialdepartement[^5]
 
-§ 38
-§4
+<sup>1</sup> Dem Gesundheits- und Sozialdepartement stehen bei der Durchführung des Bundesgesetzes über die Unfallversicherung alle Befugnisse zu, die nicht andern Behörden oder Stellen übertragen sind.
 
-Gesundheits- und Sozialdepartement 9
-Dem Gesundheits- und Sozialdepartement stehen bei der Durchführung des Bundesgesetzes über die Unfallversicherung alle Befugnisse zu, die nicht andern Behörden oder
-Stellen übertragen sind.
+###### § 5 \* Auskunftsstellen
 
-§ 510
+<sup>1</sup> Alle Behörden und Dienststellen des Kantons und der Gemeinden erteilen den Versicherern auf Antrag die zur Ermittlung des Unfalltatbestandes erforderlichen Auskünfte im Rahmen ihrer Zuständigkeit (Art. 54 UVV).
 
-Auskunftsstellen
+# 2 Verfahren und Rechtspflege
 
-Alle Behörden und Dienststellen des Kantons und der Gemeinden erteilen den Versicherern auf Antrag die zur Ermittlung des Unfalltatbestandes erforderlichen Auskünfte im
-Rahmen ihrer Zuständigkeit (Art. 54 UVV).
+###### § 6 \* Kantonsgericht
 
-II. Verfahren und Rechtspflege
-§6
+<sup>1</sup> Das Kantonsgericht beurteilt als kantonales Versicherungsgericht Verwaltungsgerichtsbeschwerden aus dem Gebiete der Unfallversicherung.
 
-Verwaltungsgericht
-Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht Verwaltungsgerichtsbeschwerden aus dem Gebiete der Unfallversicherung.
-1
+###### § 7 \* Schiedsgericht
 
-2
+<sup>1</sup> Das in Artikel 57 UVG für Streitigkeiten zwischen Versicherern und Medizinalpersonen, Laboratorien oder Heil- und Kuranstalten vorgeschriebene Schiedsgericht wird für den Einzelfall wie folgt gebildet:
 
-Das Verfahren ist in der Verordnung des Verwaltungsgerichtes über das Verfahren vor
-dem Verwaltungsgericht in Streitsachen aus dem Gebiet der eidgenössischen Sozialversicherung11 geregelt.
+- a. Vorsitzender ist ein vom Kantonsgericht bezeichneter Richter des Kantonsgerichtes.
+- b. Jede Partei ernennt einen Schiedsrichter. Anstelle einer säumigen Partei bezeichnet der Präsident des Kantonsgerichtes einen Schiedsrichter aus ihrer Berufs- oder Interessengruppe.
 
-7
+<sup>2</sup> Das Kantonsgericht besorgt die Kanzlei, das Kassen- und Rechnungswesen des Schiedsgerichtes.
 
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 248).
-Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 248).
-Departementsbezeichnung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli
-1995 (G 1995 263).
-10
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 248).
-11
-SRL Nr. 44; aufgehoben durch Beschluss vom 4. Dezember 2002, in Kraft seit dem 1. Januar 2003
-(G 2002 582).
-8
-9
+<sup>3</sup> Das Kantonsgericht ordnet das Verfahren im Rahmen des Bundesrechts und des Verwaltungsrechtspflegegesetzes durch eine Verordnung.
 
-Nr. 865b
+# 3 Schlussbestimmungen
 
-§7
+###### § 8 Inkrafttreten
 
-3
+<sup>1</sup> Die Verordnung tritt am 1. Januar 1984 in Kraft.[^6] Sie ist zu veröffentlichen.
 
-Schiedsgericht
-Das in Art. 57 UVG für Streitigkeiten zwischen Versicherern und Medizinalpersonen,
-Laboratorien oder Heil- und Kuranstalten vorgeschriebene Schiedsgericht wird für den
-Einzelfall wie folgt gebildet:
-a. Vorsitzender ist ein vom Verwaltungsgericht bezeichneter Verwaltungsrichter.
-b. Jede Partei ernennt einen Schiedsrichter. Anstelle einer säumigen Partei bezeichnet
-der Präsident des Verwaltungsgerichtes einen Schiedsrichter aus ihrer Berufs- oder
-Interessengruppe.
-1
+G 1984 135
 
-2
-Das Verwaltungsgericht besorgt die Kanzlei, das Kassen- und Rechnungswesen des
-Schiedsgerichtes.
-3
+# Änderungstabelle - nach Paragraf
 
-Das Verwaltungsgericht ordnet das Verfahren im Rahmen des Bundesrechts und des
-Verwaltungsrechtspflegegesetzes durch eine Verordnung.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 09.09.1983 | 01.01.1984 | Erstfassung | G 1984 135 |
+| Ingress | 23.03.2004 | 01.04.2004 | geändert | G 2004 248 |
+| § 1 Abs. 1, a. | 23.03.2004 | 01.04.2004 | geändert | G 2004 248 |
+| § 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 248 |
+| § 3 | 23.03.2004 | 01.04.2004 | aufgehoben | G 2004 248 |
+| § 5 | 23.03.2004 | 01.04.2004 | geändert | G 2004 248 |
+| § 6 | 30.04.2013 | 01.06.2013 | geändert | G 2013 187 |
+| § 7 | 30.04.2013 | 01.06.2013 | geändert | G 2013 187 |
 
-III. Schlussbestimmungen
-§8
+# Änderungstabelle - nach Beschlussdatum
 
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 1984 in Kraft. Sie ist zu veröffentlichen.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 09.09.1983 | 01.01.1984 | Erlass | Erstfassung | G 1984 135 |
+| 23.03.2004 | 01.04.2004 | Ingress | geändert | G 2004 248 |
+| 23.03.2004 | 01.04.2004 | § 1 Abs. 1, a. | geändert | G 2004 248 |
+| 23.03.2004 | 01.04.2004 | § 2 | geändert | G 2004 248 |
+| 23.03.2004 | 01.04.2004 | § 3 | aufgehoben | G 2004 248 |
+| 23.03.2004 | 01.04.2004 | § 5 | geändert | G 2004 248 |
+| 30.04.2013 | 01.06.2013 | § 6 | geändert | G 2013 187 |
+| 30.04.2013 | 01.06.2013 | § 7 | geändert | G 2013 187 |
 
-Luzern, 9. September 1983
-Im Namen des Regierungsrates
-Der Schultheiss: Bühler
-Der Staatsschreiber: Schwegler
+[^1]: SR 832.20
+[^2]: SR 832.202
+[^3]: SR 832.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SR 832.202. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^5]: Departementsbezeichnung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
+[^6]: Vom Bundesrat am 6. September 1984 genehmigt.
