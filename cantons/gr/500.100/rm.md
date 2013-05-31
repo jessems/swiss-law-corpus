@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "rm"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/45761/rm"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/45764/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -20,19 +20,12 @@ Questa ordinaziun regla las taxas da permissiun, d'inspecziun e da Champ
 d'applicaziun
 chanzlia che l'uffizi da sanadad incassescha.
 Art. 2
-1
-Per examinar ina dumonda per survegnir ina permissiun importa la taxa: Permissiuns per
-pratitgar la
-a) per pratitgar independentamain ina professiun dal
+1 3)
+La taxa per examinar la dumonda per survegnir ina permissiun per Permissiuns per
+la
+pratitgar independentamain ina professiun dal sectur da sanadad importa pratitgar
 professiun
-sectur da sanadad, cun excepziun da la permissiun per
-l'activitad independenta sco psicoterapeuta u sco
-psicoterapeut
-fr. 500.–
-b) per l'activitad independenta sco psicoterapeuta u sco
-psicoterapeut, inclusiv l'examinaziun da la dumonda
-tras la cumissiun preexaminanta
-fr. 800.–
+500 francs.
 2
 Sch'ina petenta u in petent sto vegnir intimà repetidamain d'inoltrar
 documents, vegn – cun la segunda intimaziun – incassada ina taxa da 50
@@ -60,8 +53,9 @@ fr. 1 000.– fin fr. 2 000.–
 
 1) DG 110.100
 2) DG 370.100
+3) versiun tenor CR dals 21 da matg 2013; entrà en vigur il 1. da zercladur 2013
 
-1-7-2011
+1-6-2013
 
 1
 
@@ -72,7 +66,7 @@ c)
 
 per la gestiun da purschidas da la
 tgira e da l'assistenza staziunara
-da pazientas e da pazients stabels
+da pazientas e pazients stabels
 sco er da persunas attempadas
 fr. 3 000.– fin fr. 10 000.–
 d)
@@ -86,8 +80,8 @@ malsaunas e da persunas che han
 gì in accident
 - cun renconuschientscha da la
 IAS
-- senza renconuschientscha da
 fr. 800.–
+- senza renconuschientscha da
 la IAS
 fr. 1 000.–
 f)
@@ -143,7 +137,7 @@ impundì da 200 francs per ura per ina inspecziun sco er per la preparaziun
 e per l'elavuraziun posteriura da tala. Sch'i ston vegnir engaschadas per
 quai terzas persunas externas, vegnan mess a quint ils custs effectivs.
 
-1-7-2011
+1-6-2013
 
 Ordinaziun davart las taxas per il sectur da sanadad
 
@@ -185,34 +179,46 @@ Per permissiuns che n'èn betg numnadas explicitamain en ils artitgels 1 fin Cla
 9 da questa ordinaziun, per disposiziuns, per controllas sco er per autras
 activitads e per auters scleriments sa drizzan ils custs da procedura tenor
 la lescha davart la giurisdicziun administrativa 1).
-Art. 11
-Per examinar dumondas per conceder ina permissiun ch'èn entradas tar Disposiziun
-l'uffizi avant che questa ordinaziun è entrada en vigur vegn incassada la transitorica
-taxa tenor il dretg vertent.
+Art. 11 2)
+L'ordinaziun qua sutvart vegn midada sco suonda:
+
+Midada
+da relaschs
 
 1) DG 370.100
+2) versiun tenor CR dals 21 da matg 2013; entrà en vigur il 1. da zercladur 2013
 
-1-7-2011
+1-6-2013
 
 3
 
 500.100
 
-Ordinaziun davart las taxas per il sectur da sanadad
-
 Entrada en vigur,
 aboliziun dal
 dretg vertent
 
-Art. 12
+Ordinaziun davart las taxas per il sectur da sanadad
+
 1
+
+Ordinaziun tar la lescha da sanadad dals 16 da
+december 2008 (DG 500.010)
+
+Art.
+abolì
+
+31
+
+Art. 12
 Questa ordinaziun entra en vigur il 1. da matg 2011.
 2
 L'ordinaziun davart las taxas per il sectur da sanadad dal 1. da december
 1998 1) vegn abolida.
+1
 
 1) CUL 1998, 4405
 
 4
 
-1-7-2011
+1-6-2013
