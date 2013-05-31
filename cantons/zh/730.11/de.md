@@ -3,213 +3,158 @@ jurisdiction: "ZH"
 number: "730.11"
 title: "Energieverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/124964/de"
+version: "2013-06-01"
+source: "https://zh.odat.ch/cc/730.11-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22416"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Energieverordnung (EnerV)
+Energieverordnung (EnerV)[^1]
 
-730.11
+(vom 6. November 1985)[^2]
 
-Energieverordnung (EnerV)10
-(vom 6. November 1985)1
 Der Regierungsrat,
-gestützt auf § 17 des Energiegesetzes (EnerG) vom 19. Juni 19833,10
+
+gestützt auf § 17 des Energiegesetzes (EnerG) vom 19. Juni 1983[^3][^1]
+
 beschliesst:
 
-I. Energieplanung
-§ 1.10 Die Baudirektion führt die Energieplanung durch.
+# I. Energieplanung
 
-Kantonale
-Energieplanung
-a. Zuständige
-Direktion
+###### § 1[^1] Kantonale Energieplanung – a. Zuständige Direktion
 
-§ 2. Der Regierungsrat erstattet dem Kantonsrat alle vier Jahre b. Langfristige
-Bericht über die Grundlagen der gegenwärtigen und künftigen Ener- Entwicklung
-gieversorgung und -nutzung und über die langfristig anzustrebende
-Entwicklung.
-§ 3. Gestützt auf die Ziele der langfristig anzustrebenden Entwick- c. Kurz- und
-lung werden Entscheidgrundlagen für den Einsatz und die Förderung mittelfristige
-einzelner Energieträger, die überkommunale Energieversorgung, die Planung
-Projektierung von Anlagen und für die sparsame Energieverwendung
-erarbeitet.
-§ 4. 1 Gemeinden und Energieversorgungsunternehmen werden d. Mitwirkung
-an der Planung
-über die Einleitung einer sie betreffenden Planung unterrichtet.
-2 Gemeinden, Energieversorgungsunternehmen und deren Fachverbände stellen unter anderem ihre energiewirtschaftlichen Daten
-und Statistiken sowie ihre Grundlagen zur künftigen Entwicklung zur
-Verfügung.
-§ 5.10 1 Verpflichtet die Baudirektion eine oder mehrere Gemein- Energieplanung
-den zur Energieplanung, setzt sie nach Anhören der Gemeindebehör- der Gemeinden
-a. Verpflichtung
-den gleichzeitig Ziel, Art und Umfang der Planung fest.
-2 Verpflichtet sie mehrere Gemeinden eines zusammenhängenden
-Versorgungsgebiets zur Energieplanung, setzt sie die Organisationsstruktur fest.
+Die Baudirektion führt die Energieplanung durch.
 
-1. 1. 12 - 75
+###### § 2 b. Langfristige Entwicklung
 
-1
+Der Regierungsrat erstattet dem Kantonsrat alle vier Jahre Bericht über die Grundlagen der gegenwärtigen und künftigen Energieversorgung und -nutzung und über die langfristig anzustrebende Entwicklung.
 
-730.11
+###### § 3 c. Kurz- und mittelfristige Planung
 
-Energieverordnung (EnerV)
+Gestützt auf die Ziele der langfristig anzustrebenden Entwicklung werden Entscheidgrundlagen für den Einsatz und die Förderung einzelner Energieträger, die überkommunale Energieversorgung, die Projektierung von Anlagen und für die sparsame Energieverwendung erarbeitet.
 
-b. Genehmigung
+###### § 4 d. Mitwirkung an der Planung
 
-§ 6. 1 Die Baudirektion prüft die kommunale Energieplanung
-insbesondere auf ihre Übereinstimmung mit derjenigen des Kantons
-und der Nachbargemeinden.10
-2 Die Energieplanung wird in der kommunalen Richt- und Nutzungsplanung berücksichtigt.
+<sup>1</sup> Gemeinden und Energieversorgungsunternehmen werden über die Einleitung einer sie betreffenden Planung unterrichtet.
 
-c. Staatsbeiträge
+<sup>2</sup> Gemeinden, Energieversorgungsunternehmen und deren Fachverbände stellen unter anderem ihre energiewirtschaftlichen Daten und Statistiken sowie ihre Grundlagen zur künftigen Entwicklung zur Verfügung.
 
-§ 7. 1 Subventionen5 werden ausgerichtet an Energieplanungen,
-die im Interesse des Kantons erfolgen und dem Aufbau neuer Energieversorgungssysteme, dem Energiesparen oder der Anwendung erneuerbarer Energien dienen, sowie an Energieplanungen, welche mehrere
-Gemeinden umfassen. Ausführungsprojekte und Verwaltungskosten
-der Gemeinden sind nicht subventionsberechtigt5.
-2 Subventionsgesuche sind vor Planungsbeginn dem Amt für Abfall,
-Wasser, Energie und Luft (AWEL) einzureichen.10
-3 In der Zusicherung legt die gemäss Finanzhaushaltrecht zuständige
-Behörde die anrechenbaren Kosten und die Bedingungen der Auszahlung fest.10, 11
-4 Die Subventionen bemessen sich nach der Wirksamkeit der Massnahmen und der Kosteneffizienz.11
+###### § 5[^1] Energieplanung der Gemeinden – a. Verpflichtung
 
-II. Förderung von Pilotprojekten
-Begriff
+<sup>1</sup> Verpflichtet die Baudirektion eine oder mehrere Gemeinden zur Energieplanung, setzt sie nach Anhören der Gemeindebehörden gleichzeitig Ziel, Art und Umfang der Planung fest.
 
-§ 8. Pilotprojekte sind Projekte und Anlagen, welche der Erprobung und Anwendung von neuen, den Zwecken des Energiegesetzes
-entsprechenden Verfahren der Energieversorgung und -nutzung dienen.
+<sup>2</sup> Verpflichtet sie mehrere Gemeinden eines zusammenhängenden Versorgungsgebiets zur Energieplanung, setzt sie die Organisationsstruktur fest.
 
-Voraussetzungen der
-Subventionen
+###### § 6 b. Genehmigung
 
-§ 9. 1 Die gemäss Finanzhaushaltrecht zuständige Behörde kann
-Subventionen ausrichten, wenn die zu erwartenden Ergebnisse von
-öffentlichem Interesse sind.10
-2 Forschungsprogramme werden nicht gefördert.
+<sup>1</sup> Die Baudirektion prüft die kommunale Energieplanung insbesondere auf ihre Übereinstimmung mit derjenigen des Kantons und der Nachbargemeinden.[^1]
 
-Empfänger
+<sup>2</sup> Die Energieplanung wird in der kommunalen Richt- und Nutzungsplanung berücksichtigt.
 
-§ 10. Subventionen5 werden in der Regel an im Kanton geplante
-Pilotanlagen ausgerichtet.
+###### § 7 c. Staatsbeiträge
 
-Verfahren
+<sup>1</sup> Subventionen[^4] werden ausgerichtet an Energieplanungen, die im Interesse des Kantons erfolgen und dem Aufbau neuer Energieversorgungssysteme, dem Energiesparen oder der Anwendung erneuerbarer Energien dienen, sowie an Energieplanungen, welche mehrere Gemeinden umfassen. Ausführungsprojekte und Verwaltungskosten der Gemeinden sind nicht subventionsberechtigt[^4].
 
-§ 11.8 Subventionsgesuche sind vor der Detailprojektierung dem
-AWEL10 einzureichen.
+<sup>2</sup> Subventionsgesuche sind vor Planungsbeginn dem Amt für Abfall, Wasser, Energie und Luft (AWEL) einzureichen.[^1]
 
-Anrechenbare
-Kosten
+<sup>3</sup> In der Zusicherung legt die gemäss Finanzhaushaltrecht zuständige Behörde die anrechenbaren Kosten und die Bedingungen der Auszahlung fest.[^1][^5]
 
-§ 12. Zur Feststellung der anrechenbaren Kosten wird unterschieden zwischen den Kosten für die Pilotanlage und denjenigen für ein
-konventionelles Projekt. Bei der Berechnung ist die voraussichtliche
-Wirtschaftlichkeit des Betriebes der Pilotanlage angemessen zu berücksichtigen.
+<sup>4</sup> Die Subventionen bemessen sich nach der Wirksamkeit der Massnahmen und der Kosteneffizienz.[^5]
 
-2
+# II. Förderung von Pilotprojekten
 
-Energieverordnung (EnerV)
+###### § 8 Begriff
 
-730.11
+Pilotprojekte sind Projekte und Anlagen, welche der Erprobung und Anwendung von neuen, den Zwecken des Energiegesetzes entsprechenden Verfahren der Energieversorgung und -nutzung dienen.
 
-§ 13. Die Subventionen5 werden entweder als Staatsbeitrag an Form der
-Investitionen5 mit bedingter Rückzahlungspflicht oder als Risikogaran- Subventionen4
-tie zugesprochen.
-§ 14.11 1 Der Staatsbeitrag an Investitionen beträgt 10–50% der Staatsbeitrag an
-Subventionen
-anrechenbaren Kosten.
-2 Der Staatsbeitrag bemisst sich nach der Wirksamkeit der Massnahmen und der Kosteneffizienz.
-§ 15. Die Risikogarantie deckt höchstens 30% der anrechenbaren Risikogarantie
-Kosten.
-§ 16. 1 Die Empfänger der Subventionen5 sind zur Zusammen- Pflichten
-arbeit mit dem Staat verpflichtet. Dieser ist berechtigt, auf seine Kos- des Empfängers
-ten weitere Abklärungen durchführen zu lassen. Die Empfänger haben
-dem Kanton jederzeit Einblick in die Ergebnisse der Untersuchung zu
-gewähren.
-2 Erweist sich eine Pilotanlage innert zehn Jahren als wirtschaftlich,
-sind die Subventionen5 ganz oder teilweise zurückzuzahlen.
+###### § 9 Voraussetzungen der Subventionen
 
-III. Förderbeiträge zur Energieoptimierung7
-§ 16 a.8 1 Subventionen können ausgerichtet werden an Massnah- Subventionen
-men
-a. zur rationellen Energienutzung, insbesondere im Rahmen energetischer Gebäudesanierungen,
-b. zur gebäudeexternen Nutzung von Abwärme,
-c. zur Nutzung erneuerbarer Energien.
-2 Die Subventionen richten sich im Einzelfall für Massnahmen zur
-rationellen Nutzung nach der einsparbaren Energiemenge und für die
-übrigen Vorhaben nach der nutzbaren Energiemenge. Zur Vereinfachung können pauschalierte Subventionsansätze pro Quadratmeter
-beheizte Bruttogeschossfläche oder pro Kilowatt installierter Leistung
-festgelegt werden. Subventionen an Holzheizungen richten sich ferner
-nach der Höhe der Schadstoffemissionen.11
-§ 16 b.7 1 Subventionsgesuche sind vor Baubeginn dem AWEL10 Verfahren
-zur Bearbeitung einzureichen. Subventionen unter Fr. 3000 werden und Vollzug
-nicht ausgerichtet.
+<sup>1</sup> Die gemäss Finanzhaushaltrecht zuständige Behörde kann Subventionen ausrichten, wenn die zu erwartenden Ergebnisse von öffentlichem Interesse sind.[^1]
 
-1. 1. 12 - 75
+<sup>2</sup> Forschungsprogramme werden nicht gefördert.
 
-3
+###### § 10 Empfänger
 
-730.11
+Subventionen[^4] werden in der Regel an im Kanton geplante Pilotanlagen ausgerichtet.
 
-Energieverordnung (EnerV)
+###### § 11[^6] Verfahren
 
-2 Die Baudirektion regelt die Einzelheiten der Subventionstatbestände und Subventionsansätze. Sie achtet dabei auf ein zweckmässiges Verhältnis zwischen den Kosten der Massnahmen und deren
-energetischer Wirkung.
+Subventionsgesuche sind vor der Detailprojektierung dem AWEL[^1] einzureichen.
 
-IV. Information und berufliche Weiterbildung8
-Übernahme
-öffentlicher
-Aufgaben
+###### § 12 Anrechenbare Kosten
 
-§ 17.10 Die gemäss Finanzhaushaltsrecht zuständige Behörde kann
-Subventionen an private Vereinigungen leisten, soweit diese im Auftrag des Kantons wesentliche öffentliche Aufgaben der Information,
-Beratung und beruflichen Weiterbildung auf dem Gebiet der Energieversorgung und -nutzung erfüllen.
+Zur Feststellung der anrechenbaren Kosten wird unterschieden zwischen den Kosten für die Pilotanlage und denjenigen für ein konventionelles Projekt. Bei der Berechnung ist die voraussichtliche Wirtschaftlichkeit des Betriebes der Pilotanlage angemessen zu berücksichtigen.
 
-V. Besondere Zuständigkeiten9
-Kantonale
-Fachstelle
-und Vollzug
+###### § 13 Form der Subventionen
 
-§ 17 a.9 Soweit durch kantonale Vollzugsregelungen nichts anderes bestimmt ist, werden die den Kantonen im Energiegesetz des Bundes4 zugewiesenen Aufgaben durch die Baudirektion vollzogen.
+Die Subventionen[^4] werden entweder als Staatsbeitrag an Investitionen[^4] mit bedingter Rückzahlungspflicht oder als Risikogarantie zugesprochen.
 
-Energiesparmassnahmen
+###### § 14[^5] Staatsbeitrag an Subventionen
 
-§ 17 b.9 Das AWEL ist für Anordnungen nach § 13 a EnerG3 zuständig, soweit nichts anderes bestimmt ist.
+<sup>1</sup> Der Staatsbeitrag an Investitionen beträgt 10–50% der anrechenbaren Kosten.
 
-VI. Schlussbestimmung10
-§ 18. Diese Verordnung tritt nach der Genehmigung durch den
-Kantonsrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in
-Kraft2.
+<sup>2</sup> Der Staatsbeitrag bemisst sich nach der Wirksamkeit der Massnahmen und der Kosteneffizienz.
 
-OS 49, 549.
-In Kraft seit 1. Juli 1986 (OS 49, 589).
-3 LS 730.1.
-4 SR 730.0.
-5 Fassung gemäss RRB vom 25. Oktober 1989 (OS 51, 28). In Kraft seit 1. Januar 1991 (OS 51, 350).
-1
-2
+###### § 15 Risikogarantie
 
-4
+Die Risikogarantie deckt höchstens 30% der anrechenbaren Kosten.
 
-Energieverordnung (EnerV)
+###### § 16 Pflichten des Empfängers
 
-730.11
+<sup>1</sup> Die Empfänger der Subventionen[^4] sind zur Zusammenarbeit mit dem Staat verpflichtet. Dieser ist berechtigt, auf seine Kosten weitere Abklärungen durchführen zu lassen. Die Empfänger haben dem Kanton jederzeit Einblick in die Ergebnisse der Untersuchung zu gewähren.
 
-Eingefügt durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
-1997 (OS 54, 120).
-7 Eingefügt durch RRB vom 21. Mai 2003 (OS 59, 16). In Kraft seit 1. Oktober
-2003.
-8 Fassung gemäss RRB vom 21. Mai 2003 (OS 59, 16). In Kraft seit 1. Oktober
-2003.
-9 Eingefügt durch RRB vom 24. August 2011 (OS 66, 627; ABl 2011, 2320). In
-Kraft seit 1. November 2011.
-10 Fassung gemäss RRB vom 24. August 2011 (OS 66, 627; ABl 2011, 2320). In
-Kraft seit 1. November 2011.
-11 Fassung gemäss RRB vom 28. Januar 2009 (OS 66, 790; ABl 2009, 172). In
-Kraft seit 1. Januar 2012.
-6
+<sup>2</sup> Erweist sich eine Pilotanlage innert zehn Jahren als wirtschaftlich, sind die Subventionen[^4] ganz oder teilweise zurückzuzahlen.
 
-1. 1. 12 - 75
+# III. Förderbeiträge zur Energieoptimierung[^7]
 
-5
+###### § 16a[^6] Subventionen
+
+<sup>1</sup> Subventionen können ausgerichtet werden an Massnahmen
+
+- a. zur rationellen Energienutzung, insbesondere im Rahmen energetischer Gebäudesanierungen,
+- b. zur gebäudeexternen Nutzung von Abwärme,
+- c. zur Nutzung erneuerbarer Energien.
+
+<sup>2</sup> Die Subventionen richten sich im Einzelfall für Massnahmen zur rationellen Nutzung nach der einsparbaren Energiemenge und für die übrigen Vorhaben nach der nutzbaren Energiemenge. Zur Vereinfachung können pauschalierte Subventionsansätze pro Quadratmeter beheizte Bruttogeschossfläche oder pro Kilowatt installierter Leistung festgelegt werden. Subventionen an Holzheizungen richten sich ferner nach der Höhe der Schadstoffemissionen.[^5]
+
+###### § 16b[^8] Verfahren und Vollzug
+
+<sup>1</sup> Subventionsgesuche sind der Baudirektion vor Baubeginn einzureichen. Diese kann unabhängig von der Subventionssumme Teilzahlungen ausrichten.
+
+<sup>2</sup> Die Baudirektion regelt die Einzelheiten der Subventionstatbestände, die Subventionsansätze und die Mindesthöhe von Subventionen. Sie achtet dabei auf ein zweckmässiges Verhältnis zwischen den Kosten der Massnahmen und deren energetischer Wirkung.
+
+# IV. Information und berufliche Weiterbildung[^6]
+
+###### § 17[^1] Übernahme öffentlicher Aufgaben
+
+Die gemäss Finanzhaushaltsrecht zuständige Behörde kann Subventionen an private Vereinigungen leisten, soweit diese im Auftrag des Kantons wesentliche öffentliche Aufgaben der Information, Beratung und beruflichen Weiterbildung auf dem Gebiet der Energieversorgung und -nutzung erfüllen.
+
+# V. Besondere Zuständigkeiten[^9]
+
+###### § 17a[^9] Kantonale Fachstelle und Vollzug
+
+Soweit durch kantonale Vollzugsregelungen nichts anderes bestimmt ist, werden die den Kantonen im Energiegesetz des Bundes[^10] zugewiesenen Aufgaben durch die Baudirektion vollzogen.
+
+###### § 17b[^9] Energiesparmassnahmen
+
+Das AWEL ist für Anordnungen nach § 13 a EnerG[^3] zuständig, soweit nichts anderes bestimmt ist.
+
+# VI. Schlussbestimmung[^1]
+
+###### § 18
+
+Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^11].
+
+[^1]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 627; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^2]: OS 49, 549.
+[^3]: LS 730.1.
+[^4]: Fassung gemäss RRB vom 25. Oktober 1989 (OS 51, 28). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^5]: Fassung gemäss RRB vom 28. Januar 2009 (OS 66, 790; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^6]: Fassung gemäss RRB vom 21. Mai 2003 (OS 59, 16). In Kraft seit 1. Oktober 2003.
+[^7]: Eingefügt durch RRB vom 21. Mai 2003 (OS 59, 16). In Kraft seit 1. Oktober 2003.
+[^8]: Fassung gemäss RRB vom 4. April 2012 (OS 68, 181; ABl 2012, 733). In Kraft seit 1. Juni 2013.
+[^9]: Eingefügt durch RRB vom 24. August 2011 (OS 66, 627; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^10]: SR 730.0.
+[^11]: In Kraft seit 1. Juli 1986 (OS 49, 589).
+[^12]: Eingefügt durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober 1997 (OS 54, 120).
