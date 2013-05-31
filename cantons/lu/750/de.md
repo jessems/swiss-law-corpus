@@ -3,673 +3,398 @@ jurisdiction: "LU"
 number: "750"
 title: "Gebäudeversicherungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/59803/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/750/versions/2435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11319"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 750
+750
+
 Gebäudeversicherungsgesetz
-vom 29. Juni 1976* (Stand 1. Januar 2013)
+
+(GVG)
+
+vom 29.06.1976 (Stand 01.06.2013)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1976 1,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1976[^1],
+
 beschliesst:
 
-I. Rechtsstellung und Organisation
-§1
+# 1 Rechtsstellung und Organisation
 
-Rechtsstellung
+###### § 1 Rechtsstellung
 
-1
+<sup>1</sup> Die Gebäudeversicherung Luzern ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit mit Sitz in Luzern. \*
 
-Die Gebäudeversicherung Luzern ist eine öffentlich-rechtliche Anstalt mit eigener
-Rechtspersönlichkeit mit Sitz in Luzern. 2
-2
+<sup>2</sup> Die Gebäudeversicherung führt eine eigene, von der Staatsverwaltung unabhängige Rechnung.
 
-Die Gebäudeversicherung führt eine eigene, von der Staatsverwaltung unabhängige
-Rechnung.
-3
+<sup>3</sup> Für Verbindlichkeiten der Gebäudeversicherung haftet nur deren Vermögen. Eine Haftung des Kantons besteht nicht.
 
-Für Verbindlichkeiten der Gebäudeversicherung haftet nur deren Vermögen. Eine Haftung des Kantons besteht nicht.
+###### § 2 Kantonsrat[^2]
 
-§2
-1
+<sup>1</sup> Die Gebäudeversicherung steht unter der Oberaufsicht des Kantonsrates.
 
-Kantonsrat 3
+<sup>2</sup> ... \*
 
-Die Gebäudeversicherung steht unter der Oberaufsicht des Kantonsrates 4.
+###### § 3 Regierungsrat
 
-2
+<sup>1</sup> Der Regierungsrat beaufsichtigt die Gebäudeversicherung.
 
-... 5
+<sup>2</sup> Es stehen ihm namentlich folgende Aufgaben und Befugnisse zu:
 
-* G 1976 156; Abkürzung GVG
-1
-GR 1976 239
-2
-Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
-3
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-4
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-5
-Aufgehoben durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
+- a. Er erlässt die Ausführungsbestimmungen zu diesem Gesetz.
+- b. \* Er wählt die Mitglieder der Verwaltungskommission und die Revisionsstelle.
+- c. \* Er genehmigt den Geschäftsbericht.
 
-2
+###### § 4 Verwaltungskommission
 
-Nr. 750
+<sup>1</sup> Die Verwaltungskommission besteht aus fünf bis sieben Mitgliedern.
 
-§3
-1
+<sup>2</sup> Der Verwaltungskommission gehört von Amtes wegen das Mitglied des Regierungsrates an, dessen Departement die Gebäudeversicherung zugeteilt ist. \*
 
-Regierungsrat
+<sup>3</sup> Die Verwaltungskommission hat als Aufsichtsorgan der Gebäudeversicherung folgende Aufgaben und Befugnisse:
 
-Der Regierungsrat beaufsichtigt die Gebäudeversicherung.
+- a. Sie überwacht die Geschäftsführung der Direktion und lässt sich über den Geschäftsgang regelmässig Bericht erstatten.
+- b. Sie erlässt allgemeine Dienstvorschriften.
+- c. \* Sie verabschiedet gestützt auf den Bericht der Revisionsstelle die Jahresrechnung sowie zuhanden des Regierungsrates den jährlichen Geschäftsbericht.
+- d. Sie besorgt die weitern Geschäfte, welche dieses Gesetz und andere Erlasse ihr zuweisen.
 
-2
-Es stehen ihm namentlich folgende Aufgaben und Befugnisse zu:
-a. Er erlässt die Ausführungsbestimmungen zu diesem Gesetz.
-b. Er wählt die Mitglieder der Verwaltungskommission und die Revisionsstelle. 6
-c. Er genehmigt den Geschäftsbericht 7.
+###### § 5 Direktion
 
-§4
-1
+<sup>1</sup> Die Direktion besorgt als Verwaltungsorgan der Gebäudeversicherung die laufende Geschäftsführung.
 
-Verwaltungskommission
+<sup>2</sup> Die Direktion ist für alle Geschäfte der Gebäudeversicherung zuständig, die keiner andern Instanz übertragen sind.
 
-Die Verwaltungskommission besteht aus fünf bis sieben Mitgliedern.
+###### § 6 \* Revisionsstelle
 
-2
+<sup>1</sup> Die Revisionsstelle kann aus einer oder mehreren Personen oder aus einer juristischen Person bestehen.
 
-Der Verwaltungskommission gehört von Amtes wegen das Mitglied des Regierungsrates an, dessen Departement die Gebäudeversicherung zugeteilt ist. 8
-3
+<sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen Anforderungen entsprechen, und erstattet der Verwaltungskommission zuhanden des Regierungsrates schriftlich Bericht. \*
 
-Die Verwaltungskommission hat als Aufsichtsorgan der Gebäudeversicherung folgende Aufgaben und Befugnisse:
-a. Sie überwacht die Geschäftsführung der Direktion und lässt sich über den Geschäftsgang regelmässig Bericht erstatten.
-b. Sie erlässt allgemeine Dienstvorschriften.
-c. Sie verabschiedet gestützt auf den Bericht der Revisionsstelle die Jahresrechnung
-sowie zuhanden des Regierungsrates den jährlichen Geschäftsbericht. 9
-d. Sie besorgt die weitern Geschäfte, welche dieses Gesetz und andere Erlasse ihr zuweisen.
+###### § 7 Mitwirkung staatlicher Institutionen und der Gemeinden
 
-§5
+<sup>1</sup> Der Regierungsrat ist ermächtigt, staatliche Institutionen und die Gemeinden zur Mitwirkung beim Vollzug dieses Gesetzes zu verpflichten.
 
-Direktion
-Die Direktion besorgt als Verwaltungsorgan der Gebäudeversicherung die laufende
-Geschäftsführung.
-1
+###### § 8 Verwaltungsrechtspflege
 
-2
+<sup>1</sup> Gegen Entscheide der Direktion ist unter Vorbehalt von Absatz 2 die Verwaltungsbeschwerde an die Verwaltungskommission und gegen deren Entscheide die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Verwaltungsrechtspflegegesetz[^3] nicht ausschliesst.
 
-Die Direktion ist für alle Geschäfte der Gebäudeversicherung zuständig, die keiner andern Instanz übertragen sind.
+<sup>2</sup> Gegen Entscheide, welche die Versicherungswerte, die Prämien und die Ermittlung von Schäden betreffen, ist die Einsprache und gegen den Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. In diesen Beschwerdefällen steht dem Kantonsgericht[^4] auch die Ermessenskontrolle zu.
 
-§ 6 10
+# 2 Umfang der Versicherung
 
-Revisionsstelle
-Die Revisionsstelle kann aus einer oder mehreren Personen oder aus einer juristischen
-Person bestehen.
-1
+###### § 9 Obligatorische Versicherung
 
-2
+<sup>1</sup> Alle im Kanton Luzern gelegenen Gebäude sind bei der Gebäudeversicherung für die bei ihr versicherbaren Gefahren zu versichern und dürfen nicht anderweitig versichert werden.
 
-Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen
-Anforderungen entsprechen, und erstattet der Verwaltungskommission zuhanden des
-Regierungsrates schriftlich Bericht. 11
-6
+###### § 10 Beginn und Erlöschen der Versicherungspflicht
 
-Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 292).
-Eingefügt durch Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
-Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
-9
-Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
-10
-Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 292).
-11
-Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
-7
-8
+<sup>1</sup> Die Versicherungspflicht beginnt mit der Inangriffnahme der Bauarbeiten für ein Gebäude und endigt mit dessen Abbruch.
 
-Nr. 750
+###### § 11 Ausschluss
 
-§7
+<sup>1</sup> Die Gebäudeversicherung kann ein Gebäude ganz oder teilweise von der Versicherung ausschliessen, wenn und solange die Schadengefahr ausserordentlich gross ist.
 
-3
-Mitwirkung staatlicher Institutionen und der Gemeinden
+<sup>2</sup> Bei vollständigem Ausschluss des Gebäudes von der Versicherung bleiben die Rechte der Grundpfandgläubiger im Sinne von § 37 bis zur Rückzahlung der Grundpfandschulden gewahrt, längstens jedoch während zweier Jahre vom Zeitpunkt des Ausschlusses an gerechnet.
 
-Der Regierungsrat ist ermächtigt, staatliche Institutionen und die Gemeinden zur Mitwirkung beim Vollzug dieses Gesetzes zu verpflichten.
+<sup>3</sup> Bei vollständigem Ausschluss ist die Prämie so lange voll zu entrichten, als die Gebäudeversicherung Rechte der Grundpfandgläubiger im Sinne von Absatz 2 zu wahren hat, längstens jedoch zwei Jahre.
 
-§8
+<sup>4</sup> Bei teilweisem Ausschluss wird die Prämie nicht ermässigt.
 
-Verwaltungsrechtspflege
+###### § 12 Freiwillige Versicherung
 
-1
+<sup>1</sup> Gebäudeähnliche Objekte können bei der Gebäudeversicherung versichert werden.
 
-Gegen Entscheide der Direktion ist unter Vorbehalt von Absatz 2 die Verwaltungsbeschwerde an die Verwaltungskommission und gegen deren Entscheide die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Verwaltungsrechtspflegegesetz 12 nicht ausschliesst.
-2
+<sup>2</sup> Die Bestimmungen dieses Gesetzes gelten für die freiwillige Versicherung gebäudeähnlicher Objekte sinngemäss.
 
-Gegen Entscheide, welche die Versicherungswerte, die Prämien und die Ermittlung
-von Schäden betreffen, ist die Einsprache und gegen den Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. In diesen Beschwerdefällen steht dem Verwaltungsgericht auch die Ermessenskontrolle zu.
+<sup>3</sup> Die freiwillige Versicherung ist kündbar. Kündigungsberechtigt sind der Eigentümer und die Gebäudeversicherung. Die Kündigungsfrist beträgt drei Monate.
 
-II. Umfang der Versicherung
-§9
+<sup>4</sup> Aus wichtigen Gründen kann die Gebäudeversicherung das Begehren um eine freiwillige Versicherung ablehnen.
 
-Obligatorische Versicherung
+# 3 Versicherungswerte
 
-Alle im Kanton Luzern gelegenen Gebäude sind bei der Gebäudeversicherung für die
-bei ihr versicherbaren Gefahren zu versichern und dürfen nicht anderweitig versichert
-werden.
+###### § 13 Versicherungswerte
 
-§ 10
+<sup>1</sup> Die Gebäude werden zum Neuwert versichert.
 
-Beginn und Erlöschen der Versicherungspflicht
+<sup>2</sup> Die Gebäudeversicherung kann, wenn und solange wichtige Gründe vorliegen, ein Gebäude zum Zeitwert versichern oder mit dem Eigentümer eine feste Versicherungssumme vereinbaren.
 
-Die Versicherungspflicht beginnt mit der Inangriffnahme der Bauarbeiten für ein Gebäude und endigt mit dessen Abbruch.
+###### § 14 Anpassung der Versicherungswerte
 
-§ 11
+<sup>1</sup> Die Gebäudeversicherung passt die Versicherungswerte aller Gebäude jährlich dem Stand der Baukosten an, wenn sich der Baukostenindex um mehr als 5 % verändert. Ausgenommen hievon sind Gebäude, für die eine feste Versicherungssumme vereinbart worden ist.
 
-Ausschluss
+###### § 15 Ermittlung der Versicherungswerte
 
-1
+<sup>1</sup> Der Regierungsrat erlässt die Bestimmungen darüber, wie und auf wessen Kosten die Versicherungswerte zu ermitteln sind.
 
-Die Gebäudeversicherung kann ein Gebäude ganz oder teilweise von der Versicherung
-ausschliessen, wenn und solange die Schadengefahr ausserordentlich gross ist.
-2
+# 4 Finanzierung
 
-Bei vollständigem Ausschluss des Gebäudes von der Versicherung bleiben die Rechte
-der Grundpfandgläubiger im Sinne von § 37 bis zur Rückzahlung der Grundpfandschulden gewahrt, längstens jedoch während zweier Jahre vom Zeitpunkt des Ausschlusses an
-gerechnet.
-3
+###### § 16 Prämien
 
-Bei vollständigem Ausschluss ist die Prämie so lange voll zu entrichten, als die Gebäudeversicherung Rechte der Grundpfandgläubiger im Sinne von Absatz 2 zu wahren hat,
-längstens jedoch zwei Jahre.
+<sup>1</sup> Die Prämien, einschliesslich Prämienzuschläge für Gebäude mit erhöhter Schadengefahr, sind vom Regierungsrat nach anerkannten versicherungstechnischen Grundsätzen festzusetzen.
 
-12
+<sup>2</sup> Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um die Schäden zu vergüten, die Betriebsaufwendungen zu decken, einen genügenden Reservefonds zu unterhalten, die Rückversicherungsprämien zu bezahlen und durch Beiträge den Feuerschutz zu fördern.
 
-SRL Nr. 40
+<sup>3</sup> Die Mittel der Gebäudeversicherung dürfen ihrem Zwecke nicht entfremdet werden.
 
-4
-4
+###### § 17 Änderung der Gefahr
 
-Nr. 750
-Bei teilweisem Ausschluss wird die Prämie nicht ermässigt.
+<sup>1</sup> Der Eigentümer hat der Gebäudeversicherung jede wesentliche Gefahrerhöhung und -verminderung unverzüglich zu melden. Die Prämien sind den neuen Gegebenheiten anzupassen.
 
-§ 12
-1
+<sup>2</sup> Der Gebäudeversicherung entgangene oder von ihr zu Unrecht bezogene Prämien können höchstens für das laufende und die vorangegangenen fünf Jahre nach- oder zurückgefordert werden.
 
-Freiwillige Versicherung
+###### § 18 Teilprämien
 
-Gebäudeähnliche Objekte können bei der Gebäudeversicherung versichert werden.
+<sup>1</sup> Ändert der Versicherungswert eines Gebäudes oder der Prämiensatz während des Jahres, sind die Prämien anteilsmässig zu entrichten. Angebrochene Monate werden voll berechnet.
 
-2
+<sup>2</sup> Im Schadenfall erfolgt für das laufende Jahr keine Prämienrückerstattung.
 
-Die Bestimmungen dieses Gesetzes gelten für die freiwillige Versicherung gebäudeähnlicher Objekte sinngemäss.
+###### § 19 \* Pfandrecht
 
-3
-Die freiwillige Versicherung ist kündbar. Kündigungsberechtigt sind der Eigentümer
-und die Gebäudeversicherung. Die Kündigungsfrist beträgt drei Monate.
-4
+<sup>1</sup> Für die Prämien besteht am versicherten Gebäudegrundstück ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit.
 
-Aus wichtigen Gründen kann die Gebäudeversicherung das Begehren um eine freiwillige Versicherung ablehnen.
+###### § 20 Prämienhaftung bei Handänderung
 
-III. Versicherungswerte
-§ 13
-1
+<sup>1</sup> Bei Handänderung haften der Erwerber und der Veräusserer für ausstehende Prämien der Gebäudeversicherung solidarisch.
 
-Versicherungswerte
+###### § 21 Reservefonds
 
-Die Gebäude werden zum Neuwert versichert.
+<sup>1</sup> Die Gebäudeversicherung hat einen ihren Verpflichtungen entsprechenden Reservefonds zu äufnen.
 
-2
+<sup>2</sup> Sie hat ihn sicher und ertragbringend anzulegen.
 
-Die Gebäudeversicherung kann, wenn und solange wichtige Gründe vorliegen, ein Gebäude zum Zeitwert versichern oder mit dem Eigentümer eine feste Versicherungssumme vereinbaren.
+###### § 22 Rückversicherung
 
-§ 14
+<sup>1</sup> Die Gebäudeversicherung kann Rückversicherungsverträge abschliessen und sich an Versicherungsgemeinschaften beteiligen.
 
-Anpassung der Versicherungswerte
-Die Gebäudeversicherung passt die Versicherungswerte aller Gebäude jährlich dem
-Stand der Baukosten an, wenn sich der Baukostenindex um mehr als 5 % verändert.
-Ausgenommen hievon sind Gebäude, für die eine feste Versicherungssumme vereinbart
-worden ist.
+# 5 Versicherte Gefahren
 
-§ 15
+###### § 23 Feuerschadenversicherung
 
-Ermittlung der Versicherungswerte
+<sup>1</sup> Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
 
-Der Regierungsrat erlässt die Bestimmungen darüber, wie und auf wessen Kosten die
-Versicherungswerte zu ermitteln sind.
+- a. Feuer, Rauch oder Hitze;
+- b. Blitzschlag;
+- c. Explosion.
 
-Nr. 750
+<sup>2</sup> Schäden an Gebäuden, die durch herabstürzende Luftfahrzeuge oder Teile davon verursacht worden sind, hat die Gebäudeversicherung zu vergüten, wenn nicht ein Dritter hiefür ersatzpflichtig ist.
 
-5
+<sup>3</sup> Nicht vergütet werden Schäden, die durch Abnützung oder den ordentlichen Gebrauch der versicherten Sache zur Erfüllung ihres Zweckes entstanden sind.
 
-IV. Finanzierung
-§ 16
+###### § 24 Elementarschadenversicherung
 
-Prämien
+<sup>1</sup> Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
 
-1
+- a. Sturmwind;
+- b. Hagel;
+- c. Hochwasser, Überschwemmung oder Sturmflut;
+- d. Lawinen, Schneedruck oder Schneerutsch;
+- e. Erdrutsch, Steinschlag oder Felssturz.
 
-Die Prämien, einschliesslich Prämienzuschläge für Gebäude mit erhöhter Schadengefahr, sind vom Regierungsrat nach anerkannten versicherungstechnischen Grundsätzen
-festzusetzen.
-2
+<sup>2</sup> Keine Elementarschäden und deshalb nicht zu vergüten sind Schäden,
 
-Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um die Schäden zu
-vergüten, die Betriebsaufwendungen zu decken, einen genügenden Reservefonds zu unterhalten, die Rückversicherungsprämien zu bezahlen und durch Beiträge den Feuerschutz zu fördern.
-3
+- a. die nicht durch eines dieser Elementarereignisse verursacht worden sind;
+- b. die nicht auf eine Natureinwirkung von aussergewöhnlicher Heftigkeit zurückzuführen sind;
+- c. die durch fortgesetztes Einwirken entstanden sind;
+- d. die voraussehbar waren und rechtzeitig durch zumutbare Massnahmen hätten verhindert werden können, wie Schäden zufolge schlechten Baugrunds, nicht fachgerechter Planung oder Ausführung von Hoch- und Tiefbauarbeiten oder mangelhaften Gebäudeunterhalts.
 
-Die Mittel der Gebäudeversicherung dürfen ihrem Zwecke nicht entfremdet werden.
+###### § 25 Ausschlüsse
 
-§ 17
+<sup>1</sup> Nicht vergütet werden Schäden an Gebäuden, die unmittelbar oder mittelbar durch Veränderung der Atomkernstruktur, Erdbeben, Wasser aus Stauseen, Massnahmen oder Übungen des Militärs oder von Zivilschutzorganisationen, kriegerische Ereignisse oder innere Unruhen entstanden sind.
 
-Änderung der Gefahr
+<sup>2</sup> Der Regierungsrat ist ermächtigt, ausgeschlossene Gefahren gemäss Absatz 1 ganz oder teilweise in die Versicherungsdeckung einzubeziehen, sobald das zu annehmbaren Bedingungen möglich ist.
 
-1
+# 6 Versicherungsleistungen
 
-Der Eigentümer hat der Gebäudeversicherung jede wesentliche Gefahrerhöhung und verminderung unverzüglich zu melden. Die Prämien sind den neuen Gegebenheiten anzupassen.
-2
+###### § 26 Vollschaden
 
-Der Gebäudeversicherung entgangene oder von ihr zu Unrecht bezogene Prämien können höchstens für das laufende und die vorangegangenen fünf Jahre nach- oder zurückgefordert werden.
+<sup>1</sup> Wird ein Gebäude ganz zerstört und wiederhergestellt, vergütet die Gebäudeversicherung die Neuwertsumme, welche nach § 13 ermittelt und nach § 14 den Baukosten bis zum Zeitpunkt des Schadens angepasst wurde.
 
-§ 18
+<sup>2</sup> Übersteigt die Entwertung des Gebäudes im Zeitpunkt des Schadens 50 %, beschränkt sich die Entschädigung bei Vollschaden und Wiederherstellung auf den doppelten Zeitwert.
 
-Teilprämien
-Ändert der Versicherungswert eines Gebäudes oder der Prämiensatz während des Jahres, sind die Prämien anteilsmässig zu entrichten. Angebrochene Monate werden voll
-berechnet.
+<sup>3</sup> Wird das Gebäude nicht wiederhergestellt, ist bei Vollschaden der Verkehrswert des Gebäudes zu vergüten. Die Entschädigung bei Nichtwiederherstellung darf diejenige gemäss Absatz 1 nicht übersteigen.
 
-1
+<sup>4</sup> Die Frist zur Wiederherstellung des Gebäudes beträgt drei Jahre; sie kann in besonderen Fällen verlängert werden.
 
-2
+###### § 27 Teilschaden
 
-Im Schadenfall erfolgt für das laufende Jahr keine Prämienrückerstattung.
+<sup>1</sup> Bei Teilschaden gilt § 26 sinngemäss.
 
-§ 19 13
+<sup>2</sup> Die zur Wiederherstellung verwendbaren Gebäudeteile sind nicht zu entschädigen.
 
-Pfandrecht
-Für die Prämien besteht am versicherten Gebäudegrundstück ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die
-Dauer von zwei Jahren seit Fälligkeit.
+<sup>3</sup> Mehrkosten wegen beschleunigter Wiederherstellung aus betrieblichen oder sonstigen Gründen hat die Gebäudeversicherung nicht zu vergüten. § 39 bleibt vorbehalten.
 
-§ 20
+<sup>4</sup> Für Schäden, deren Behebungskosten in einem offenbaren Missverhältnis zur Beschädigung stehen, kann eine angemessene Minderwertentschädigung vergütet werden.
 
-Prämienhaftung bei Handänderung
-Bei Handänderung haften der Erwerber und der Veräusserer für ausstehende Prämien
-der Gebäudeversicherung solidarisch.
+###### § 28 Schäden an unvollendeten Gebäuden
 
-13
+<sup>1</sup> Bei Schäden an unvollendeten Gebäuden sind nur die zur Zeit des Schadenereignisses eingebauten und mit dem Gebäude zu versichernden Teile und Einrichtungen zu vergüten.
 
-Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in
-Kraft seit dem 1. Januar 2002 (G 2001 1).
+###### § 29 Abbruchobjekte
 
-6
+<sup>1</sup> Bei Gebäuden, die zum Abbruch bestimmt sind, beschränkt sich die Entschädigung auf den Abbruchwert.
 
-Nr. 750
+<sup>2</sup> Bei Abbruchobjekten vergütet die Gebäudeversicherung bei Teilschaden die Kosten einer behelfsmässigen Instandstellung, höchstens jedoch den Abbruchwert.
 
-§ 21
+###### § 30 Sonderfälle
 
-Reservefonds
+<sup>1</sup> Für Gebäude, die zum Zeitwert versichert sind, vergütet die Gebäudeversicherung bei Vollschaden und Wiederherstellung diesen Wert.
 
-1
+<sup>2</sup> Bei Gebäuden, für die eine feste Versicherungssumme vereinbart worden ist, beschränkt sich die Entschädigung bei Vollschaden auf die feste Versicherungssumme.
 
-Die Gebäudeversicherung hat einen ihren Verpflichtungen entsprechenden Reservefonds zu äufnen.
-2
+<sup>3</sup> Im übrigen gelten die §§ 26–29 sinngemäss.
 
-Sie hat ihn sicher und ertragbringend anzulegen.
+###### § 31 Bereicherungsverbot
 
-§ 22
+<sup>1</sup> Die Entschädigung darf zu keinem Gewinn führen, soweit dieser nicht in der Neuwertversicherung begründet ist.
 
-Rückversicherung
+###### § 32 Nebenleistungen
 
-Die Gebäudeversicherung kann Rückversicherungsverträge abschliessen und sich an
-Versicherungsgemeinschaften beteiligen.
+<sup>1</sup> Die Gebäudeversicherung vergütet ferner:
 
-V. Versicherte Gefahren
-§ 23
+- 1. die vom Eigentümer nicht unzweckmässig aufgewendeten Kosten, auch dann, wenn die getroffenen Massnahmen ohne Erfolg geblieben sind (vgl. § 39);
+- 2. notwendige Abbruch- und Räumungskosten, soweit sie das Gebäude betreffen, höchstens jedoch bis 10 % der Entschädigung;
+- 3. die Kosten der zum Schutze noch vorhandener Gebäudeteile erforderlichen Vorkehren, sofern der Wert der Überreste die Kosten derartiger Vorkehren rechtfertigt. Dienen diese Vorkehren nicht nur dem Schutze der Überreste des Gebäudes oder eines Gebäudeteiles, vergütet die Gebäudeversicherung den ihrem Interesse entsprechenden Kostenanteil;
+- 4. den Schaden an Kulturen, soweit dieser bei der Bekämpfung eines Schadenereignisses entstanden ist, höchstens jedoch bis 5 % der Entschädigung.
 
-Feuerschadenversicherung
-Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
-a. Feuer, Rauch oder Hitze;
-b. Blitzschlag;
-c. Explosion.
-1
+###### § 33 Selbstbehalt
 
-2
-Schäden an Gebäuden, die durch herabstürzende Luftfahrzeuge oder Teile davon verursacht worden sind, hat die Gebäudeversicherung zu vergüten, wenn nicht ein Dritter
-hiefür ersatzpflichtig ist.
-3
-Nicht vergütet werden Schäden, die durch Abnützung oder den ordentlichen Gebrauch
-der versicherten Sache zur Erfüllung ihres Zweckes entstanden sind.
+<sup>1</sup> Der Regierungsrat kann bestimmen, dass jeder Eigentümer im Elementarschadenfall einen Teil des Schadens selbst zu tragen hat.
 
-§ 24
+<sup>2</sup> Er setzt die Höhe des Selbstbehaltes fest.
 
-Elementarschadenversicherung
+###### § 34 Verzinsung
 
-1
+<sup>1</sup> Der Regierungsrat bestimmt, inwieweit die Versicherungsentschädigungen zu verzinsen sind.
 
-Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
-a. Sturmwind;
-b. Hagel;
-c. Hochwasser, Überschwemmung oder Sturmflut;
-d. Lawinen, Schneedruck oder Schneerutsch;
-e. Erdrutsch, Steinschlag oder Felssturz.
-2
+###### § 35 Verwirkung und Kürzung der Entschädigung
 
-Keine Elementarschäden und deshalb nicht zu vergüten sind Schäden,
-a. die nicht durch eines dieser Elementarereignisse verursacht worden sind;
-b. die nicht auf eine Natureinwirkung von aussergewöhnlicher Heftigkeit zurückzuführen sind;
-c. die durch fortgesetztes Einwirken entstanden sind;
-d. die voraussehbar waren und rechtzeitig durch zumutbare Massnahmen hätten verhindert werden können, wie Schäden zufolge schlechten Baugrunds, nicht fachge-
+<sup>1</sup> Der Eigentümer verliert jeglichen Entschädigungsanspruch, wenn er das Schadenereignis absichtlich herbeigeführt hat.
 
-Nr. 750
+<sup>2</sup> Hat der Eigentümer den Schaden grobfahrlässig verursacht, ist die Gebäudeversicherung berechtigt, die Entschädigung dem Grade des Verschuldens entsprechend zu kürzen.
 
-7
+###### § 36 Rückgriff
 
-rechter Planung oder Ausführung von Hoch- und Tiefbauarbeiten oder mangelhaften
-Gebäudeunterhalts.
+<sup>1</sup> Ist ein Dritter für den Schaden haftbar, gehen die Schadenersatzansprüche des Eigentümers auf die Gebäudeversicherung über, soweit sie Entschädigung geleistet hat. Die Gebäudeversicherung ist nach den Bestimmungen des Zivilrechts zum Rückgriff auf den Verantwortlichen berechtigt.
 
-§ 25
+<sup>2</sup> Der Eigentümer ist für jede Handlung, durch die er dieses Recht der Gebäudeversicherung schmälert, verantwortlich.
 
-Ausschlüsse
-Nicht vergütet werden Schäden an Gebäuden, die unmittelbar oder mittelbar durch
-Veränderung der Atomkernstruktur, Erdbeben, Wasser aus Stauseen, Massnahmen oder
-Übungen des Militärs oder von Zivilschutzorganisationen, kriegerische Ereignisse oder
-innere Unruhen entstanden sind.
-1
+###### § 37 Rechte der Grundpfandgläubiger
 
-2
-Der Regierungsrat ist ermächtigt, ausgeschlossene Gefahren gemäss Absatz 1 ganz
-oder teilweise in die Versicherungsdeckung einzubeziehen, sobald das zu annehmbaren
-Bedingungen möglich ist.
+<sup>1</sup> Die Gebäudeversicherung haftet den Grundpfandgläubigern im Schadenfall bis zur Höhe der Entschädigung auch dann, wenn der Eigentümer des Entschädigungsanspruchs nach § 35 verlustig geht.
 
-VI. Versicherungsleistungen
-§ 26
+<sup>2</sup> Diese Haftung besteht nur, wenn die Grundpfandgläubiger nachweisen, dass ihre Forderungen nicht anderweitig gedeckt sind.
 
-Vollschaden
+<sup>3</sup> Der Eigentümer hat der Gebäudeversicherung diese Leistungen zurückzuerstatten.
 
-1
+# 7 Verfahren im Schadenfall
 
-Wird ein Gebäude ganz zerstört und wiederhergestellt, vergütet die Gebäudeversicherung die Neuwertsumme, welche nach § 13 ermittelt und nach § 14 den Baukosten bis
-zum Zeitpunkt des Schadens angepasst wurde.
+###### § 38 Schadenmeldung, Schadenermittlung
 
-2
+<sup>1</sup> Der Eigentümer hat der Gebäudeversicherung den Eintritt eines Schadenereignisses unverzüglich zu melden.
 
-Übersteigt die Entwertung des Gebäudes im Zeitpunkt des Schadens 50 %, beschränkt
-sich die Entschädigung bei Vollschaden und Wiederherstellung auf den doppelten Zeitwert.
-3
+<sup>2</sup> Entschädigungsansprüche für Schäden, die nicht innert einem Jahr seit Eintritt des Ereignisses gemeldet werden, sind verwirkt.
 
-Wird das Gebäude nicht wiederhergestellt, ist bei Vollschaden der Verkehrswert des
-Gebäudes zu vergüten. Die Entschädigung bei Nichtwiederherstellung darf diejenige
-gemäss Absatz 1 nicht übersteigen.
-4
+<sup>3</sup> Der Regierungsrat erlässt Bestimmungen, wie die Schäden zu ermitteln sind.
 
-Die Frist zur Wiederherstellung des Gebäudes beträgt drei Jahre; sie kann in besonderen Fällen verlängert werden.
+###### § 39 Pflicht zur Minderung des Schadens
 
-§ 27
-1
-2
+<sup>1</sup> Der Eigentümer ist verpflichtet, nach Eintritt eines Schadenereignisses für die Minderung des Schadens zu sorgen.
 
-Teilschaden
-Bei Teilschaden gilt § 26 sinngemäss.
-Die zur Wiederherstellung verwendbaren Gebäudeteile sind nicht zu entschädigen.
+<sup>2</sup> Verletzt er diese Pflicht schuldhaft, ist die Gebäudeversicherung berechtigt, die Entschädigung entsprechend zu kürzen.
 
-3
+###### § 40 Parteirechte im Strafverfahren
 
-Mehrkosten wegen beschleunigter Wiederherstellung aus betrieblichen oder sonstigen
-Gründen hat die Gebäudeversicherung nicht zu vergüten. § 39 bleibt vorbehalten.
-4
+<sup>1</sup> Die Gebäudeversicherung ist berechtigt, sich am Strafverfahren gegen den Verursacher des Schadens als Privatkläger zu beteiligen.
 
-Für Schäden, deren Behebungskosten in einem offenbaren Missverhältnis zur Beschädigung stehen, kann eine angemessene Minderwertentschädigung vergütet werden.
+###### § 41 Auszahlung der Entschädigung
 
-8
+<sup>1</sup> Die Zahlung der Entschädigung erfolgt nach der Behebung des Schadens, bei Nichtwiederherstellung nach Räumung des Schadenplatzes.
 
-Nr. 750
+<sup>2</sup> Die Gebäudeversicherung kann Teilzahlungen im Rahmen des Baufortschritts leisten.
 
-§ 28
+<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Artikel 822 ZGB[^5] bleiben gewahrt.
 
-Schäden an unvollendeten Gebäuden
+###### § 42 Ablehnungsgründe
 
-Bei Schäden an unvollendeten Gebäuden sind nur die zur Zeit des Schadenereignisses
-eingebauten und mit dem Gebäude zu versichernden Teile und Einrichtungen zu vergüten.
+<sup>1</sup> Die Gebäudeversicherung kann ein Entschädigungsbegehren ganz oder teilweise ablehnen, wenn
 
-§ 29
+- a. der Schaden schuldhaft verspätet oder erst nach seiner Behebung gemeldet wird;
+- b. der Eigentümer vor der Schadenschätzung ohne Zustimmung der Gebäudeversicherung am beschädigten Gebäude wesentliche Veränderungen vorgenommen hat.
 
-Abbruchobjekte
+# 8 Schlussbestimmungen
 
-1
+###### § 43 Feuerschutzbeiträge
 
-Bei Gebäuden, die zum Abbruch bestimmt sind, beschränkt sich die Entschädigung auf
-den Abbruchwert.
-2
+<sup>1</sup> Der Regierungsrat bestimmt, wer jährlich Feuerschutzbeiträge zu entrichten hat, setzt deren Höhe fest, nennt den Empfänger der Beiträge und regelt deren Verwendung.
 
-Bei Abbruchobjekten vergütet die Gebäudeversicherung bei Teilschaden die Kosten
-einer behelfsmässigen Instandstellung, höchstens jedoch den Abbruchwert.
+<sup>2</sup> Die Feuerschutzbeiträge dürfen ihrem Zwecke nicht entfremdet werden.
 
-§ 30
+###### § 44 Massgebendes Recht
 
-Sonderfälle
+<sup>1</sup> Die Verpflichtungen der Gebäudeversicherung und der Eigentümer richten sich nach dem Recht, unter dem sie entstanden sind.
 
-1
+<sup>2</sup> Die auf Grund des bisherigen Gesetzes rechtskräftigen Versicherungswerte gelten bis zu einer Neuschätzung weiter.
 
-Für Gebäude, die zum Zeitwert versichert sind, vergütet die Gebäudeversicherung bei
-Vollschaden und Wiederherstellung diesen Wert.
-2
+###### § 45 \* Umbenennungen
 
-Bei Gebäuden, für die eine feste Versicherungssumme vereinbart worden ist, beschränkt sich die Entschädigung bei Vollschaden auf die feste Versicherungssumme.
-3
+<sup>1</sup> In den geltenden Erlassen, namentlich in den SRL-Nummern 25, 25a, 28b, 29a, 37a, 38b, 371, 703, 740a, 742a, 746, 914 und 981, werden die Bezeichnungen «kantonale Gebäudeversicherung» und «Gebäudeversicherung des Kantons Luzern», nicht aber «Gebäudeversicherung», durch die Bezeichnung «Gebäudeversicherung Luzern» ersetzt.
 
-Im übrigen gelten die §§ 26–29 sinngemäss.
+###### § 46 Aufhebung bisherigen Rechts
 
-§ 31
+<sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-Bereicherungsverbot
-Die Entschädigung darf zu keinem Gewinn führen, soweit dieser nicht in der Neuwertversicherung begründet ist.
+- a. das Gesetz über die Brandversicherungsanstalt vom 17. Juli 1922[^6];
+- b. das Gesetz über die Versicherung der Elementarschäden an Gebäuden vom 9. Oktober 1956[^7];
+- c. § 88 des Organisationsgesetzes des Kantons Luzern vom 8. März 1899[^8].
 
-§ 32
+###### § 47 Inkrafttreten
 
-Nebenleistungen
-Die Gebäudeversicherung vergütet ferner:
-1. die vom Eigentümer nicht unzweckmässig aufgewendeten Kosten, auch dann, wenn
-die getroffenen Massnahmen ohne Erfolg geblieben sind (vgl. § 39);
-2. notwendige Abbruch- und Räumungskosten, soweit sie das Gebäude betreffen,
-höchstens jedoch bis 10 % der Entschädigung;
-3. die Kosten der zum Schutze noch vorhandener Gebäudeteile erforderlichen Vorkehren, sofern der Wert der Überreste die Kosten derartiger Vorkehren rechtfertigt.
-Dienen diese Vorkehren nicht nur dem Schutze der Überreste des Gebäudes oder eines Gebäudeteiles, vergütet die Gebäudeversicherung den ihrem Interesse entsprechenden Kostenanteil;
-4. den Schaden an Kulturen, soweit dieser bei der Bekämpfung eines Schadenereignisses entstanden ist, höchstens jedoch bis 5 % der Entschädigung.
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Referendum.[^9]
 
-Nr. 750
+G 1976 156
 
-§ 33
+# Änderungstabelle - nach Paragraf
 
-9
-Selbstbehalt
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 29.06.1976 | 01.01.1977 | Erstfassung | G 1976 156 |
+| § 1 Abs. 1 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
+| § 2 Abs. 2 | 10.09.2012 | 01.01.2013 | aufgehoben | G 2012 247 |
+| § 3 Abs. 2, b. | 28.04.2008 | 01.08.2008 | geändert | G 2008 292 |
+| § 3 Abs. 2, c. | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
+| § 4 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
+| § 4 Abs. 3, c. | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
+| § 6 | 28.04.2008 | 01.08.2008 | geändert | G 2008 292 |
+| § 6 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
+| § 19 | 20.11.2000 | 01.01.2002 | geändert | G 2001 1 |
+| § 45 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 
-1
+# Änderungstabelle - nach Beschlussdatum
 
-Der Regierungsrat kann bestimmen, dass jeder Eigentümer im Elementarschadenfall
-einen Teil des Schadens selbst zu tragen hat.
-2
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 29.06.1976 | 01.01.1977 | Erlass | Erstfassung | G 1976 156 |
+| 20.11.2000 | 01.01.2002 | § 19 | geändert | G 2001 1 |
+| 28.04.2008 | 01.08.2008 | § 3 Abs. 2, b. | geändert | G 2008 292 |
+| 28.04.2008 | 01.08.2008 | § 6 | geändert | G 2008 292 |
+| 10.09.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | G 2012 247 |
+| 10.09.2012 | 01.01.2013 | § 2 Abs. 2 | aufgehoben | G 2012 247 |
+| 10.09.2012 | 01.01.2013 | § 3 Abs. 2, c. | eingefügt | G 2012 247 |
+| 10.09.2012 | 01.01.2013 | § 4 Abs. 2 | geändert | G 2012 247 |
+| 10.09.2012 | 01.01.2013 | § 4 Abs. 3, c. | geändert | G 2012 247 |
+| 10.09.2012 | 01.01.2013 | § 6 Abs. 2 | geändert | G 2012 247 |
+| 10.09.2012 | 01.01.2013 | § 45 | geändert | G 2012 247 |
 
-Er setzt die Höhe des Selbstbehaltes fest.
-
-§ 34
-
-Verzinsung
-
-Der Regierungsrat bestimmt, inwieweit die Versicherungsentschädigungen zu verzinsen
-sind.
-
-§ 35
-
-Verwirkung und Kürzung der Entschädigung
-Der Eigentümer verliert jeglichen Entschädigungsanspruch, wenn er das Schadenereignis absichtlich herbeigeführt hat.
-1
-
-2
-
-Hat der Eigentümer den Schaden grobfahrlässig verursacht, ist die Gebäudeversicherung berechtigt, die Entschädigung dem Grade des Verschuldens entsprechend zu kürzen.
-
-§ 36
-
-Rückgriff
-Ist ein Dritter für den Schaden haftbar, gehen die Schadenersatzansprüche des Eigentümers auf die Gebäudeversicherung über, soweit sie Entschädigung geleistet hat. Die
-Gebäudeversicherung ist nach den Bestimmungen des Zivilrechts zum Rückgriff auf den
-Verantwortlichen berechtigt.
-1
-
-2
-
-Der Eigentümer ist für jede Handlung, durch die er dieses Recht der Gebäudeversicherung schmälert, verantwortlich.
-
-§ 37
-
-Rechte der Grundpfandgläubiger
-
-1
-
-Die Gebäudeversicherung haftet den Grundpfandgläubigern im Schadenfall bis zur
-Höhe der Entschädigung auch dann, wenn der Eigentümer des Entschädigungsanspruchs
-nach § 35 verlustig geht.
-2
-
-Diese Haftung besteht nur, wenn die Grundpfandgläubiger nachweisen, dass ihre Forderungen nicht anderweitig gedeckt sind.
-3
-
-Der Eigentümer hat der Gebäudeversicherung diese Leistungen zurückzuerstatten.
-
-10
-
-Nr. 750
-
-VII. Verfahren im Schadenfall
-§ 38
-
-Schadenmeldung, Schadenermittlung
-
-1
-
-Der Eigentümer hat der Gebäudeversicherung den Eintritt eines Schadenereignisses
-unverzüglich zu melden.
-2
-
-Entschädigungsansprüche für Schäden, die nicht innert einem Jahr seit Eintritt des Ereignisses gemeldet werden, sind verwirkt.
-
-3
-
-Der Regierungsrat erlässt Bestimmungen, wie die Schäden zu ermitteln sind.
-
-§ 39
-
-Pflicht zur Minderung des Schadens
-Der Eigentümer ist verpflichtet, nach Eintritt eines Schadenereignisses für die Minderung des Schadens zu sorgen.
-1
-
-2
-
-Verletzt er diese Pflicht schuldhaft, ist die Gebäudeversicherung berechtigt, die Entschädigung entsprechend zu kürzen.
-
-§ 40
-
-Parteirechte im Strafverfahren
-Die Gebäudeversicherung ist berechtigt, sich am Strafverfahren gegen den Verursacher
-des Schadens als Privatkläger zu beteiligen.
-
-§ 41
-
-Auszahlung der Entschädigung
-
-1
-
-Die Zahlung der Entschädigung erfolgt nach der Behebung des Schadens, bei Nichtwiederherstellung nach Räumung des Schadenplatzes.
-2
-
-Die Gebäudeversicherung kann Teilzahlungen im Rahmen des Baufortschritts leisten.
-
-3
-
-Die Rechte der Grundpfandgläubiger nach Artikel 822 ZGB 14 bleiben gewahrt.
-
-§ 42
-
-Ablehnungsgründe
-Die Gebäudeversicherung kann ein Entschädigungsbegehren ganz oder teilweise ablehnen, wenn
-a. der Schaden schuldhaft verspätet oder erst nach seiner Behebung gemeldet wird;
-b. der Eigentümer vor der Schadenschätzung ohne Zustimmung der Gebäudeversicherung am beschädigten Gebäude wesentliche Veränderungen vorgenommen hat.
-
-14
-
-SR 210
-
-Nr. 750
-
-11
-
-VIII. Schlussbestimmungen
-§ 43
-
-Feuerschutzbeiträge
-
-1
-
-Der Regierungsrat bestimmt, wer jährlich Feuerschutzbeiträge zu entrichten hat, setzt
-deren Höhe fest, nennt den Empfänger der Beiträge und regelt deren Verwendung.
-2
-
-Die Feuerschutzbeiträge dürfen ihrem Zwecke nicht entfremdet werden.
-
-§ 44
-
-Massgebendes Recht
-Die Verpflichtungen der Gebäudeversicherung und der Eigentümer richten sich nach
-dem Recht, unter dem sie entstanden sind.
-1
-
-2
-
-Die auf Grund des bisherigen Gesetzes rechtskräftigen Versicherungswerte gelten bis
-zu einer Neuschätzung weiter.
-
-§ 45 15
-
-Umbenennungen
-In den geltenden Erlassen, namentlich in den SRL-Nummern 25, 25a, 28b, 29a, 37a,
-38b, 371, 703, 740a, 742a, 746, 914 und 981, werden die Bezeichnungen «kantonale
-Gebäudeversicherung» und «Gebäudeversicherung des Kantons Luzern», nicht aber
-«Gebäudeversicherung», durch die Bezeichnung «Gebäudeversicherung Luzern» ersetzt.
-
-§ 46
-
-Aufhebung bisherigen Rechts
-
-Durch dieses Gesetz werden aufgehoben:
-a. das Gesetz über die Brandversicherungsanstalt vom 17. Juli 1922 16;
-b. das Gesetz über die Versicherung der Elementarschäden an Gebäuden vom 9. Oktober 1956 17;
-c. § 88 des Organisationsgesetzes des Kantons Luzern vom 8. März 1899 18.
-
-15
-
-Fassung gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247).
-G X 368. Änderungen: G XI 487, G XVIII 193 und G XVIII 298.
-G XV 152. Änderungen: G XVII 289 und G XVIII 193.
-18
-SRL Nr. 20
-16
-17
-
-12
-
-§ 47
-
-Nr. 750
-
-Inkrafttreten
-
-Dieses Gesetz tritt am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Referendum. 19
-
-Luzern, 29. Juni 1976
-Im Namen des Grossen Rates
-Der Präsident: Hans Hägi
-Die Sekretäre: Kurt Stalder, Hanspeter Brutschin
-
-19
-
-Das Gebäudeversicherungsgesetz wurde am 3. Juli 1976 im Kantonsblatt veröffentlicht (K 1976 758).
-Die Referendumsfrist lief am 1. September 1976 unbenützt ab (K 1976 1030).
+[^1]: GR 1976 239
+[^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+[^3]: SRL Nr. 40
+[^4]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^5]: SR 210
+[^6]: G X 368. Änderungen: G XI 487, G XVIII 193 und G XVIII 298.
+[^7]: G XV 152. Änderungen: G XVII 289 und G XVIII 193.
+[^8]: SRL Nr. 20
+[^9]: Das Gebäudeversicherungsgesetz wurde am 3. Juli 1976 im Kantonsblatt veröffentlicht (K 1976 758). Die Referendumsfrist lief am 1. September 1976 unbenützt ab (K 1976 1030).
