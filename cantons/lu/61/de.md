@@ -3,274 +3,172 @@ jurisdiction: "LU"
 number: "61"
 title: "Verordnung über die Prüfung der Grundbuchverwalterinnen und -verwalter und ihrer Stellvertretungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52002/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/61/versions/2725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9813"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 61
-Verordnung
-über die Prüfung der Grundbuchverwalterinnen
-und -verwalter und ihrer Stellvertretungen
-vom 17. Dezember 2010* (Stand 1. Januar 2011)
+61
+
+Verordnung<br>über die Prüfung der Grundbuchverwalterinnen und -verwalter und ihrer Stellvertretungen
+
+vom 17.12.2010 (Stand 01.06.2013)
 
 Das Obergericht des Kantons Luzern,
-gestützt auf § 5 des Grundbuch-Gesetzes vom 14. Juli 1930 1,
+
+gestützt auf § 5 des Grundbuch-Gesetzes vom 14. Juli 1930[^1],
+
 beschliesst:
 
-§1
+###### § 1 Fähigkeitszeugnis
 
-Fähigkeitszeugnis
+<sup>1</sup> Als Grundbuchverwalter oder Grundbuchverwalterin, stellvertretender Grundbuchverwalter oder stellvertretende Grundbuchverwalterin oder Substitut oder Substitutin ist wählbar, wer das Fähigkeitszeugnis des Kantonsgerichtes[^2] besitzt.
 
-1
+<sup>2</sup> Dieses wird in der Regel aufgrund einer vom Bewerber oder von der Bewerberin abgelegten Prüfung über seine oder ihre Befähigung ausgestellt.
 
-Als Grundbuchverwalter oder Grundbuchverwalterin, stellvertretender Grundbuchverwalter oder stellvertretende Grundbuchverwalterin oder Substitut oder Substitutin ist
-wählbar, wer das Fähigkeitszeugnis des Obergerichts besitzt.
-2
+<sup>3</sup> Das Kantonsgericht kann einem geeigneten Bewerber oder einer geeigneten Bewerberin ein provisorisches Fähigkeitszeugnis ausstellen. Dieses fällt dahin, wenn der Bewerber oder die Bewerberin nicht binnen der vom Kantonsgericht angesetzten Frist das Fähigkeitszeugnis erwirbt.
 
-Dieses wird in der Regel aufgrund einer vom Bewerber oder von der Bewerberin abgelegten Prüfung über seine oder ihre Befähigung ausgestellt.
+###### § 2 Prüfungskommission
 
-3
+<sup>1</sup> Das Kantonsgericht wählt eine Prüfungskommission von drei Mitgliedern und zwei Ersatzleuten.
 
-Das Obergericht kann einem geeigneten Bewerber oder einer geeigneten Bewerberin
-ein provisorisches Fähigkeitszeugnis ausstellen. Dieses fällt dahin, wenn der Bewerber
-oder die Bewerberin nicht binnen der vom Obergericht angesetzten Frist das Fähigkeitszeugnis erwirbt.
+<sup>2</sup> Es bezeichnet den Präsidenten oder die Präsidentin und einen Aktuar oder eine Aktuarin.
 
-§2
+<sup>3</sup> Die Wahl erfolgt auf eine Amtsdauer von vier Jahren.
 
-Prüfungskommission
+<sup>4</sup> Das Kantonsgericht kann für eine Prüfungssession ausserordentliche Mitglieder bestellen.
 
-1
+###### § 3 Prüfungstermine, Zulassungsgesuche
 
-Das Obergericht wählt eine Prüfungskommission von drei Mitgliedern und zwei Ersatzleuten.
-2
+<sup>1</sup> Die Prüfungen finden nach Bedarf statt.
 
-Es bezeichnet den Präsidenten oder die Präsidentin und einen Aktuar oder eine Aktuarin.
+<sup>2</sup> Zugelassen werden handlungsfähige Kandidatinnen und Kandidaten mit Schweizer Bürgerrecht.
 
-* G 2010 405
-1
-SRL Nr. 225
+<sup>3</sup> Gesuche um Zulassung sind dem Kantonsgericht einzureichen. Beizulegen sind
 
-2
+- a. ein kurz gefasster Lebenslauf, der auch über den Wohnsitz in den letzten fünf Jahren Aufschluss gibt,
+- b. eine Bescheinigung der Handlungsfähigkeit,
+- c. ein Auszug aus dem Strafregister,
+- d. eine Bescheinigung, dass der Kandidat oder die Kandidatin in den letzten fünf Jahren keine Verlustscheine ausgestellt hat,
+- e. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
 
-Nr. 61
+<sup>4</sup> Das Kantonsgericht kann weitere Abklärungen vornehmen.
 
-3
+###### § 4 Prüfungsfächer
 
-Die Wahl erfolgt auf eine Amtsdauer von vier Jahren.
+<sup>1</sup> Prüfungsfächer sind
 
-4
+- a. das eidgenössische und kantonale Grundbuchrecht,
+- b. die übrigen Teile des eidgenössischen Sachenrechts,
+- c. die Grundzüge der kantonalen Behördenorganisation,
+- d. die für die Grundbuchführung wesentlichen Bestimmungen
+  -  der weiteren Teile des Zivilgesetzbuchs,
+  -  des Obligationenrechts sowie der Handelsregisterverordnung,
+  -  der kantonalen Einführungserlasse zum Schweizerischen Zivilgesetzbuch,
+  -  des bäuerlichen Bodenrechts,
+  -  der Erlasse über den Erwerb von Grundstücken durch Personen im Ausland,
+  -  des Beurkundungsrechts,
+  -  des eidgenössischen und kantonalen Vermessungsrechts,
+  -  des eidgenössischen und kantonalen Forstrechts,
+  -  des eidgenössischen und kantonalen Enteignungsrechts,
+  -  der Erlasse betreffend Bodenverbesserung,
+  -  des eidgenössischen und kantonalen Abgaberechts,
+  -  der Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung)[^3],
+  -  des kantonalen Planungs- und Baugesetzes[^4],
+  -  des Strassengesetzes[^5],
+  -  des Gebäudeversicherungsgesetzes[^6],
+  -  der Schweizerischen Zivilprozessordnung[^7],
+  -  des Verwaltungsrechtspflegegesetzes[^8],
+  -  des Bundesgesetzes über Schuldbetreibung und Konkurs[^9].
 
-Das Obergericht kann für eine Prüfungssession ausserordentliche Mitglieder bestellen.
+###### § 5 Prüfungsteile
 
-§3
-1
+<sup>1</sup> Die Prüfung umfasst einen schriftlichen und einen mündlichen Teil.
 
-Prüfungstermine, Zulassungsgesuche
+<sup>2</sup> Der Kandidat oder die Kandidatin ist erfolgreich, wenn er oder sie sowohl den schriftlichen wie auch den mündlichen Teil bestanden hat.
 
-Die Prüfungen finden nach Bedarf statt.
+<sup>3</sup> Zum mündlichen Teil wird nur zugelassen, wer den schriftlichen Teil bestanden hat.
 
-2
+###### § 6 Schriftlicher Teil
 
-Zugelassen werden handlungsfähige Kandidatinnen und Kandidaten mit Schweizer
-Bürgerrecht.
-3
+<sup>1</sup> Der schriftliche Teil umfasst zwei Klausurarbeiten von je vier Stunden. Er ist bestanden, wenn beide Klausurarbeiten als bestanden erklärt werden.
 
-Gesuche um Zulassung sind dem Obergericht einzureichen. Beizulegen sind
-a. ein kurz gefasster Lebenslauf, der auch über den Wohnsitz in den letzten fünf Jahren
-Aufschluss gibt,
-b. eine Bescheinigung der Handlungsfähigkeit,
-c. ein Auszug aus dem Strafregister,
-d. eine Bescheinigung, dass der Kandidat oder die Kandidatin in den letzten fünf Jahren keine Verlustscheine ausgestellt hat,
-e. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
-4
+<sup>2</sup> Hat der Kandidat oder die Kandidatin den schriftlichen Teil nicht bestanden, muss dieser ganz wiederholt werden.
 
-Das Obergericht kann weitere Abklärungen vornehmen.
+###### § 7 Mündlicher Teil
 
-§4
+<sup>1</sup> Der mündliche Teil dauert in der Regel zwei Stunden.
 
-Prüfungsfächer
+<sup>2</sup> Hat der Kandidat oder die Kandidatin den mündlichen Teil nicht bestanden, muss dieser ganz wiederholt werden.
 
-Prüfungsfächer sind
-a. das eidgenössische und kantonale Grundbuchrecht,
-b. die übrigen Teile des eidgenössischen Sachenrechts,
-c. die Grundzüge der kantonalen Behördenorganisation,
-d. die für die Grundbuchführung wesentlichen Bestimmungen
-1. der weiteren Teile des Zivilgesetzbuchs,
-2. des Obligationenrechts sowie der Handelsregisterverordnung,
-3. der kantonalen Einführungserlasse zum Schweizerischen Zivilgesetzbuch,
-4. des bäuerlichen Bodenrechts,
-5. der Erlasse über den Erwerb von Grundstücken durch Personen im Ausland,
-6. des Beurkundungsrechts,
-7. des eidgenössischen und kantonalen Vermessungsrechts,
-8. des eidgenössischen und kantonalen Forstrechts,
-9. des eidgenössischen und kantonalen Enteignungsrechts,
-10. der Erlasse betreffend Bodenverbesserung,
-11. des eidgenössischen und kantonalen Abgaberechts,
-12. der Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) 2,
+###### § 8 Hilfsmittel
 
-2
+<sup>1</sup> Für die schriftliche Prüfung stehen die für die Bearbeitung erforderlichen Erlasse (in der Regel in der amtlichen Ausgabe) zur Verfügung.
 
-SRL Nr. 732
+<sup>2</sup> Für die mündliche Prüfung stehen Erlasse nur so weit zur Verfügung, als sie nach Auffassung der Prüfungskommission für die Beantwortung der Fragen erforderlich sind.
 
-Nr. 61
+###### § 9 Bewertung
 
-3
+<sup>1</sup> Die einzelnen Prüfungen des schriftlichen Teils und der mündliche Teil werden von der Prüfungskommission als bestanden oder nicht bestanden erklärt. Noten werden nicht erteilt.
 
-13. des kantonalen Planungs- und Baugesetzes 3,
-14. des Strassengesetzes 4,
-15. des Gebäudeversicherungsgesetzes 5,
-16. der Schweizerischen Zivilprozessordnung 6,
-17. des Verwaltungsrechtspflegegesetzes 7,
-18. des Bundesgesetzes über Schuldbetreibung und Konkurs 8.
+<sup>2</sup> Die Prüfungskommission qualifiziert aufgrund einer Gesamtbewertung überdurchschnittliche Prüfungsergebnisse mit dem Prädikat «mit gutem Erfolg» oder dem Prädikat «mit sehr gutem Erfolg».
 
-§5
-1
+<sup>3</sup> Sie erstattet dem Kantonsgericht Bericht über das Ergebnis der Prüfung.
 
-Prüfungsteile
-Die Prüfung umfasst einen schriftlichen und einen mündlichen Teil.
+<sup>4</sup> Hat der Kandidat oder die Kandidatin die Prüfung bestanden, erteilt das Kantonsgericht das Fähigkeitszeugnis.
 
-2
+###### § 10 Wiederholung der Prüfung
 
-Der Kandidat oder die Kandidatin ist erfolgreich, wenn er oder sie sowohl den schriftlichen wie auch den mündlichen Teil bestanden hat.
-3
+<sup>1</sup> Der Kandidat oder die Kandidatin hat die Möglichkeit, die Prüfung zweimal zu wiederholen. Die Prüfungskommission bestimmt, wann sich der Kandidat oder die Kandidatin wieder anmelden kann.
 
-Zum mündlichen Teil wird nur zugelassen, wer den schriftlichen Teil bestanden hat.
+<sup>2</sup> Nach dreimaligem Misserfolg wird der Kandidat oder die Kandidatin nicht mehr zur Prüfung zugelassen.
 
-§6
+###### § 11 Prüfungsgebühren
 
-Schriftlicher Teil
+<sup>1</sup> Die Prüfungsgebühr beträgt 1200 Franken. Die Gebühr wird vorschussweise erhoben.
 
-1
+<sup>2</sup> Wird die schriftliche Prüfung nicht angetreten, geht ein Betrag von 300 Franken an die Unkosten. Wird die mündliche Prüfung nicht angetreten, verfällt die Gebühr.
 
-Der schriftliche Teil umfasst zwei Klausurarbeiten von je vier Stunden. Er ist bestanden, wenn beide Klausurarbeiten als bestanden erklärt werden.
-2
+<sup>3</sup> Wird die schriftliche Prüfung nicht bestanden und auf eine Wiederholung verzichtet, erhält der Kandidat oder die Kandidatin 300 Franken zurückerstattet.
 
-Hat der Kandidat oder die Kandidatin den schriftlichen Teil nicht bestanden, muss dieser ganz wiederholt werden.
+<sup>4</sup> Für die Wiederholung der schriftlichen Prüfung wird eine Gebühr von 900 Franken erhoben.
 
-§7
-1
+<sup>5</sup> Für die Wiederholung der mündlichen Prüfung beträgt die Gebühr 500 Franken.
 
-Mündlicher Teil
-Der mündliche Teil dauert in der Regel zwei Stunden.
+###### § 12 Erlass der Prüfung
 
-2
+<sup>1</sup> Das Kantonsgericht kann Kandidatinnen oder Kandidaten, die sich bereits anderweitig ausgewiesen haben, die Prüfung ganz oder teilweise erlassen.
 
-Hat der Kandidat oder die Kandidatin den mündlichen Teil nicht bestanden, muss dieser ganz wiederholt werden.
+###### § 13 Aufhebung bisherigen Rechts
 
-§8
+<sup>1</sup> Die Verordnung über die Prüfung der Grundbuchverwalter vom 26. Mai 1975[^10] wird aufgehoben.
 
-Hilfsmittel
+###### § 14 Inkrafttreten
 
-1
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-Für die schriftliche Prüfung stehen die für die Bearbeitung erforderlichen Erlasse (in
-der Regel in der amtlichen Ausgabe) zur Verfügung.
-2
+G 2010 405
 
-Für die mündliche Prüfung stehen Erlasse nur so weit zur Verfügung, als sie nach Auffassung der Prüfungskommission für die Beantwortung der Fragen erforderlich sind.
+# Änderungstabelle - nach Paragraf
 
-3
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | G 2010 405 |
 
-SRL Nr. 735
-SRL Nr. 755
-SRL Nr. 750
-6
-SR 272 (AS 2010 1739)
-7
-SRL Nr. 40
-8
-SR 281.1
-4
-5
+# Änderungstabelle - nach Beschlussdatum
 
-4
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 405 |
 
-Nr. 61
-
-§9
-
-Bewertung
-
-1
-
-Die einzelnen Prüfungen des schriftlichen Teils und der mündliche Teil werden von
-der Prüfungskommission als bestanden oder nicht bestanden erklärt. Noten werden nicht
-erteilt.
-
-2
-
-Die Prüfungskommission qualifiziert aufgrund einer Gesamtbewertung überdurchschnittliche Prüfungsergebnisse mit dem Prädikat «mit gutem Erfolg» oder dem Prädikat
-«mit sehr gutem Erfolg».
-3
-
-Sie erstattet dem Obergericht Bericht über das Ergebnis der Prüfung.
-
-4
-
-Hat der Kandidat oder die Kandidatin die Prüfung bestanden, erteilt das Obergericht
-das Fähigkeitszeugnis.
-
-§ 10
-
-Wiederholung der Prüfung
-
-1
-
-Der Kandidat oder die Kandidatin hat die Möglichkeit, die Prüfung zweimal zu wiederholen. Die Prüfungskommission bestimmt, wann sich der Kandidat oder die Kandidatin wieder anmelden kann.
-2
-
-Nach dreimaligem Misserfolg wird der Kandidat oder die Kandidatin nicht mehr zur
-Prüfung zugelassen.
-
-§ 11
-1
-
-Prüfungsgebühren
-
-Die Prüfungsgebühr beträgt 1200 Franken. Die Gebühr wird vorschussweise erhoben.
-
-2
-
-Wird die schriftliche Prüfung nicht angetreten, geht ein Betrag von 300 Franken an die
-Unkosten. Wird die mündliche Prüfung nicht angetreten, verfällt die Gebühr.
-3
-
-Wird die schriftliche Prüfung nicht bestanden und auf eine Wiederholung verzichtet,
-erhält der Kandidat oder die Kandidatin 300 Franken zurückerstattet.
-4
-Für die Wiederholung der schriftlichen Prüfung wird eine Gebühr von 900 Franken erhoben.
-5
-
-Für die Wiederholung der mündlichen Prüfung beträgt die Gebühr 500 Franken.
-
-§ 12
-
-Erlass der Prüfung
-Das Obergericht kann Kandidatinnen oder Kandidaten, die sich bereits anderweitig ausgewiesen haben, die Prüfung ganz oder teilweise erlassen.
-
-Nr. 61
-
-§ 13
-
-5
-Aufhebung bisherigen Rechts
-
-Die Verordnung über die Prüfung der Grundbuchverwalter vom 26. Mai 1975 9 wird
-aufgehoben.
-
-§ 14
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 17. Dezember 2010
-Im Namen des Obergerichts
-Der Präsident: Kurt Boesch
-Die Generalsekretärin: Ruth Aregger
-
-9
-
-G 1975 125 (SRL Nr. 61)
+[^1]: SRL Nr. 225
+[^2]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 1–3, 9 und 12 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+[^3]: SRL Nr. 732
+[^4]: SRL Nr. 735
+[^5]: SRL Nr. 755
+[^6]: SRL Nr. 750
+[^7]: SR 272 (AS 2010 1739)
+[^8]: SRL Nr. 40
+[^9]: SR 281.1
+[^10]: G 1975 125 (SRL Nr. 61)
