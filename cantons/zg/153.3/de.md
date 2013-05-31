@@ -3,16 +3,18 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/102262/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/102279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
 
+Kanton Zug
+
 153.3
 
 Delegationsverordnung
-Vom 23. November 1999 (Stand 1. Januar 2013)
+Vom 23. November 1999 (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 19981),
@@ -185,7 +187,7 @@ Einzelfall Fr. 10'000.– und insgesamt pro Jahr Fr. 200'000.– nicht
 5
 
 153.3
-t) * Bewilligungen von gemeindlichen Einbürgerungsreglementen
+t) * Genehmigung von gemeindlichen Einbürgerungsreglementen
 (§ 15 Abs. 2 Bürgerrechtsgesetz vom 3. Sept. 1992; BGS 121.3), sofern diese vorbehaltlos erfolgen können.
 u) * Entscheid über den Antrag zur Sperrung der Veröffentlichung von
 Personenangaben im Internet gemäss § 149a Abs. 2 EG ZGB1) und
@@ -249,13 +251,11 @@ m) * …
 n) * …
 o) * …
 p) * …
-q) * Festsetzung der Vergütung der kantonalen Familienausgleichskasse an
-die kantonale AHV-Ausgleichskasse für Verwaltungskosten
-(§§ 11 Abs. 3 und 17 Abs. 2 EG FamZG, BGS 844.4).
-r) * Genehmigung der Rechnung des Internats- und Landwirtschaftsbetriebs des Landwirtschaftlichen Bildungs- und Beratungszentrums
-(§ 20 EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);
+q) * Genehmigung der die Durchführung der Ergänzungsleistungen betreffenden Verwaltungskosten (§ 15 EG ELG, BGS 841.7) sowie Veranlassung ihrer Vergütung an die Ausgleichskasse Zug.
+r) * …
 s) * …
-
+t) * Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für
+Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§ 1 des Einführungsgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung, BGS 845.5);
 1)
 
 Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
@@ -263,8 +263,6 @@ Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
 7
 
 153.3
-t) * Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für
-Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§ 1 des Einführungsgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung, BGS 845.5);
 u) * …
 v) * …
 w) * Ausdehnung des Geltungsbereichs des EG Berufsbildung auf Berufe,
@@ -296,22 +294,22 @@ ze) * Genehmigung der Statuten von Bodenverbesserungsgenossenschaften
 und Regelung des Verfahrens von Bodenverbesserungsmassnahmen
 (§ 2 Abs. 1 Bst. d EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);
 zf) * Stellungnahmen im Rahmen von Anhörungen gemäss Art. 25 Abs. 2
-des Bundesgesetzes über Radio und Fernsehen vom 24. März 2006
-(SR 784.40);
+und Art. 39 Abs. 5 des Bundesgesetzes über Radio und Fernsehen
+vom 24. März 2006 (SR 784.40);
 zg) * …
-zh) * Festsetzung der Beiträge der Familienausgleichskassen und der befreiten Arbeitgebenden (§ 19 des Gesetzes über die Kinderzulagen vom
-16. Dez. 1982, BGS 844.4);
+zh) * …
+zi) * Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe
+und Handel vom 13. März 1964 (SR 822.11).
+
 8
 
 153.3
-zi) * Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe
-und Handel vom 13. März 1964 (SR 822.11).
 zk) * Festlegung der Tätigkeit des Kontrollorgans gemäss Art. 4 Abs. 1 des
 Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit
 vom 17. Juni 2005 (BGSA; SR 822.41); Aussprechen von Sanktionen
 gemäss Art. 13 Abs. 1 BGSA sowie Delegation von Kontrolltätigkeiten an Dritte gemäss Art. 3 Abs. 1 der Verordnung über Massnahmen
 zur Bekämpfung der Schwarzarbeit (SR 822.411);
-zl) * Kenntnisnahme der Jahresrechnung der Ausgleichskasse und der IVStelle (§ 3 Abs. 2 Bst. a EG BG AHV-IV; BGS 841.1);
+zl) * Kenntnisnahme der Jahresrechnung der Ausgleichskasse, der IV-Stelle (§ 3 Abs. 2 Bst. a EG BG AHV-IV; BGS 841.1) und der Familienausgleichskasse (§ 5 Abs. 2 FamZG; BGS 844.4);
 zm) *Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 KRB
 betr. Vergabe von Innovationspreisen im Wirtschaftsbereich vom
 23. März 2000);
@@ -323,6 +321,11 @@ Gesetzes über die kantonalen Schulen vom 27. September 1990, BGS
 414.11);
 zq) * Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes
 über den öffentlichen Verkehr vom 22. Februar 2007, BGS 751.31).
+zr) * Vollzug des Bundesgesetzes über das Bergführerwesen und Anbieten
+weiterer Risikoaktivitäten vom 17. Dezember 2010 (SR 935.91).
+zs) * Vollzug des Kantonsratsbeschlusses betreffend Beiträge des Kantons
+an die Veranstalter von Grossanlässen für die Kosten von Extrabussen
+und Extrazügen vom 29. November 2012 (BGS 751.33).
 § 7
 Baudirektion
 1
@@ -337,16 +340,16 @@ Gewässerlinienplänen (§ 3 Abs. 1 Bst. b und § 3 Abs. 3 PBG, BGS
 1.
 im kantonalen Verfahren eine Einsprache durch Sachentscheid
 zu beurteilen ist, oder
+9
+
+153.3
 2.
+
 im gemeindlichen Verfahren eine Einwendung nicht hat gütlich
 beigelegt werden können, oder wenn die Direktion erwägt, eine
 Genehmigung zu verweigern, sie nur teilweise auszusprechen
 oder mit Auflagen und Bedingungen zu versehen.
-9
-
-153.3
 3.
-
 Die Delegation entfällt auch im Falle einer Koordination eines
 Genehmigungsbeschlusses mit einem Verwaltungsbeschwerdeentscheid gemäss § 42 Abs. 2 PBG.
 d) * Kreditfreigabe (§ 3 Abs. 2 KRB über das Strassenbauprogramm,
@@ -369,17 +372,16 @@ k) * Vollzug des Konkordates über die nicht eidgenössisch konzessionierten Sei
 Kantonsratsbeschlusses über den Beitritt zum Konkordat über die
 nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom
 12. Mai 1966, BGS 752.5).
-l) * Genehmigung von Bauabrechnungen bis zum Betrage von 1 Million
-Franken, sofern keine Kostenüberschreitungen vorliegen und der
-Kantonsrat für die Genehmigung der Schlussabrechnung nicht zuständig ist.
+l) * …
 m) * Unterhalt von Verwaltungsliegenschaften, sofern die damit verbundenen baulichen Massnahmen für Hochbauten den Betrag von
 Fr. 500'000.– nicht übersteigen (§ 35 Abs. 2 Bst. c FHG; BGS 611.1);
-n) * Festlegung der Einzugsgebiete von Abfallanlagen (§ 17 Abs. 2 EG
-zum Bundesgesetz über den Umweltschutz vom 29. Jan. 1998,
-BGS 811.1).
+
 10
 
 153.3
+n) * Festlegung der Einzugsgebiete von Abfallanlagen (§ 17 Abs. 2 EG
+zum Bundesgesetz über den Umweltschutz vom 29. Jan. 1998,
+BGS 811.1).
 o) * Entscheid über die Öffentlichkeit von Gewässern und Nachführung
 des Verzeichnisses im Anhang (§ 7 Abs. 2 und 4 GewG vom 25. Nov.
 1999; BGS 731.1);
@@ -409,7 +411,7 @@ i) * Oberaufsicht über Zeltplätze (§ 7 Abs. 3 der Verordnung über die Errich
 BGS 943.15);
 k) * Erhöhung der Höchstspielsumme für eine Lotterie des kantonalen
 Rechts (§ 15 Abs. 2 des Gesetzes über Lotterien und gewerbsmässige
-Wetten vom 6. Juli 1978, BGS 942.41).
+Wetten vom 6. Juli 1978, BGS 942.41);
 
 1)
 
@@ -418,6 +420,15 @@ Diese Bestimmung ist im Fachreglement aufgenommen.
 11
 
 153.3
+l) * Vertretung des Kantons Zug in Zivilverfahren gestützt auf das Gesetz
+über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und
+Beamten vom 1. Februar 1979 (Verantwortlichkeitsgesetz; BGS
+154.11);
+m) * Gesuche um polizeiliche Unterstützungseinsätze gestützt auf die Vereinbarung über die interkantonalen Polizeieinsätze vom 6. April 2006
+(IKAPOL; BGS 511.61);
+n) * Vereinbarungen zur Übertragung von Aufgaben im nicht-hoheitlichen
+Bereich gestützt auf das Konkordat über die Grundlagen der Polizeizusammenarbeit in der Zentralschweiz vom 6. November 2009
+(Art. 15 ff.; BGS 511.1).
 § 9
 Gesundheitsdirektion
 1
@@ -441,6 +452,10 @@ c) * Gewährung von Darlehen bis 1 Mio. Franken an gemeinnützige Organisationen
 zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs Monate
 und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d FHG;
 BGS 611.1);
+
+12
+
+153.3
 d) * Bewilligung eines tieferen Abschreibungssatzes der Gemeinden für
 eine bestimmte Zeitdauer (§ 14 Abs. 5 des Finanzhaushaltgesetzes
 vom 31. August 2006, BGS 611.1).
@@ -450,10 +465,6 @@ Staatskanzlei
 Die Staatskanzlei entscheidet erstinstanzlich über die Gratisabgabe der
 Amtlichen Sammlung, der Bereinigten Gesetzessammlung und des Amtsblattes (§ 12 des Gesetzes über die Veröffentlichung der Gesetze und das
 Amtsblatt des Kantons Zug vom 29. Januar 1981, BGS 152.3).
-
-12
-
-153.3
 § 12
 Wahl von Kommissionen
 1
@@ -487,20 +498,22 @@ l) * …
 4.
 Baudirektion:
 a) Kommission für Belange des behinderten- und betagtengerechten Bauens
+
+13
+
+153.3
 5.
+
 Gesundheitsdirektion:
 a) * Kommission für Tierversuche
 b) * Stiftungsrat Wohnheim Eichholz
 c) * Viehschätzungskommission
 d) * Kommission für Suchtprobleme
+
 § 13
 Sammlung von Regierungsratsbeschlüssen
 1
 Die Staatskanzlei führt eine Sammlung der wichtigsten direktionsübergreifenden Regierungsratsbeschlüsse. Sie stellt diese Sammlung allen Direktionen zu und aktualisiert sie.
-
-13
-
-153.3
 § 14
 
 Änderung bisherigen Rechts1)
@@ -538,6 +551,7 @@ GS 14, 345
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+23.11.1999
 03.10.2000
 03.10.2000
 03.10.2000
@@ -575,6 +589,7 @@ Beschluss
 18.12.2001
 
 Inkrafttreten
+01.01.2000
 14.10.2000
 14.10.2000
 14.10.2000
@@ -612,6 +627,7 @@ Inkrafttreten
 01.01.2002
 
 Element
+Erlass
 § 3 Abs. 1, d)
 § 3 Abs. 2
 § 4 Abs. 1, d)
@@ -646,10 +662,10 @@ Element
 § 7 Abs. 1, b)
 § 7 Abs. 1, k)
 § 7 Abs. 1, l)
-§ 12 Abs. 1, 2.,
-c)
+§ 12 Abs. 1, 2., c)
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 eingefügt
@@ -687,6 +703,7 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 26, 471
 GS 26, 731
 GS 26, 731
 GS 26, 731
@@ -727,7 +744,6 @@ GS 27, 293
 
 153.3
 Beschluss
-06.01.2004
 06.01.2004
 06.01.2004
 06.01.2004
@@ -810,7 +826,6 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
 
 Element
 §2
@@ -852,7 +867,6 @@ Element
 § 7 Abs. 1, m)
 § 8 Abs. 1, f)
 § 8 Abs. 1, g)
-§ 8 Abs. 1, h)
 
 Änderung
 totalrevidiert
@@ -886,13 +900,12 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
 aufgehoben
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 
@@ -936,10 +949,10 @@ GS 28, 7
 GS 28, 7
 GS 28, 7
 GS 28, 7
-GS 28, 7
 
 153.3
 Beschluss
+06.01.2004
 06.01.2004
 06.01.2004
 06.01.2004
@@ -978,10 +991,9 @@ Beschluss
 27.05.2008
 27.05.2008
 27.05.2008
-27.05.2008
-27.05.2008
 
 Inkrafttreten
+01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
@@ -1020,10 +1032,9 @@ Inkrafttreten
 01.06.2008
 01.06.2008
 01.06.2008
-01.06.2008
-01.06.2008
 
 Element
+§ 8 Abs. 1, h)
 § 8 Abs. 1, i)
 § 8 Abs. 1, k)
 § 9 Abs. 1, a)
@@ -1062,52 +1073,50 @@ Element
 § 7 Abs. 1, a)
 § 7 Abs. 1, b)
 § 7 Abs. 1, c)
-§ 7 Abs. 1, d)
-§ 7 Abs. 1, e)
 
 Änderung
 geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 eingefügt
 aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 geändert
 aufgehoben
-aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 28, 7
 GS 28, 7
 GS 28, 7
 GS 28, 7
@@ -1146,15 +1155,10 @@ GS 29, 749
 GS 29, 749
 GS 29, 749
 GS 29, 749
-GS 29, 749
-GS 29, 749
 
 17
 
 153.3
-
-18
-
 Beschluss
 27.05.2008
 27.05.2008
@@ -1176,6 +1180,27 @@ Beschluss
 27.05.2008
 27.05.2008
 27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+07.07.2009
+
+18
 
 Inkrafttreten
 01.06.2008
@@ -1198,44 +1223,29 @@ Inkrafttreten
 01.06.2008
 01.06.2008
 01.06.2008
-
-27.05.2008
-
 01.06.2008
-
-27.05.2008
-
 01.06.2008
-
-27.05.2008
-
 01.06.2008
-
-27.05.2008
-
 01.06.2008
-
-27.05.2008
-
 01.06.2008
-
-27.05.2008
-
 01.06.2008
-
-27.05.2008
-
 01.06.2008
-
-27.05.2008
-
 01.06.2008
-
-27.05.2008
-
 01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
 
 Element
+§ 7 Abs. 1, d)
+§ 7 Abs. 1, e)
 § 7 Abs. 1, f)
 § 7 Abs. 1, g)
 § 7 Abs. 1, h)
@@ -1255,26 +1265,24 @@ Element
 § 10 Abs. 1, b)
 § 10 Abs. 1, c)
 § 10 Abs. 1, d)
-§ 12 Abs. 1, 3.,
-d)
-§ 12 Abs. 1, 3.,
-e)
-§ 12 Abs. 1, 3.,
-f)
-§ 12 Abs. 1, 3.,
-g)
-§ 12 Abs. 1, 3.,
-h)
-§ 12 Abs. 1, 3.,
-i)
-§ 12 Abs. 1, 3.,
-k)
-§ 12 Abs. 1, 3.,
-l)
-§ 12 Abs. 1, 5.,
-a)
-§ 12 Abs. 1, 5.,
-b)
+§ 12 Abs. 1, 3., d)
+§ 12 Abs. 1, 3., e)
+§ 12 Abs. 1, 3., f)
+§ 12 Abs. 1, 3., g)
+§ 12 Abs. 1, 3., h)
+§ 12 Abs. 1, 3., i)
+§ 12 Abs. 1, 3., k)
+§ 12 Abs. 1, 3., l)
+§ 12 Abs. 1, 5., a)
+§ 12 Abs. 1, 5., b)
+§ 12 Abs. 1, 5., c)
+§ 12 Abs. 1, 5., d)
+§ 3 Abs. 2
+§ 3 Abs. 4, b)
+§ 3 Abs. 4, c)
+§ 3 Abs. 4, d)
+§ 3 Abs. 4, e)
+§ 3 Abs. 4, f)
 
 Änderung
 geändert
@@ -1284,6 +1292,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1296,6 +1306,23 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 GS Fundstelle
@@ -1319,54 +1346,28 @@ GS 29, 749
 GS 29, 749
 GS 29, 749
 GS 29, 749
-
-geändert
-
 GS 29, 749
-
-geändert
-
 GS 29, 749
-
-geändert
-
 GS 29, 749
-
-geändert
-
 GS 29, 749
-
-geändert
-
 GS 29, 749
-
-geändert
-
 GS 29, 749
-
-eingefügt
-
 GS 29, 749
-
-geändert
-
 GS 29, 749
-
-geändert
-
 GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 29, 749
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
+GS 30, 225
 
 153.3
 Beschluss
-27.05.2008
-
-Inkrafttreten
-01.06.2008
-
-27.05.2008
-
-01.06.2008
-
 07.07.2009
 07.07.2009
 07.07.2009
@@ -1383,12 +1384,15 @@ Inkrafttreten
 07.07.2009
 07.07.2009
 07.07.2009
-07.07.2009
-07.07.2009
-07.07.2009
-07.07.2009
-07.07.2009
-07.07.2009
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
+22.02.2011
 22.02.2011
 22.02.2011
 22.02.2011
@@ -1404,6 +1408,7 @@ Inkrafttreten
 22.02.2011
 22.02.2011
 
+Inkrafttreten
 01.07.2009
 01.07.2009
 01.07.2009
@@ -1420,12 +1425,15 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
 01.03.2011
 01.03.2011
 01.03.2011
@@ -1442,16 +1450,6 @@ Inkrafttreten
 01.03.2011
 
 Element
-§ 12 Abs. 1, 5.,
-c)
-§ 12 Abs. 1, 5.,
-d)
-§ 3 Abs. 2
-§ 3 Abs. 4, b)
-§ 3 Abs. 4, c)
-§ 3 Abs. 4, d)
-§ 3 Abs. 4, e)
-§ 3 Abs. 4, f)
 § 3 Abs. 4, g)
 § 3 Abs. 5
 § 3 Abs. 6
@@ -1482,54 +1480,58 @@ d)
 § 5 Abs. 1, f)
 § 5 Abs. 1, g)
 § 6 Abs. 1, b)
+§ 6 Abs. 1, h)
+§ 6 Abs. 1, i)
+§ 6 Abs. 1, p)
+§ 6 Abs. 1, q)
+§ 6 Abs. 1, zo)
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, f)
+§ 12 Abs. 1, 1., b)
 
 Änderung
+eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
-GS 29, 749
-
-geändert
-
-GS 29, 749
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
 GS 30, 225
 GS 30, 225
 GS 30, 225
@@ -1546,12 +1548,15 @@ GS 30, 225
 GS 30, 225
 GS 30, 225
 GS 30, 225
-GS 30, 225
-GS 30, 225
-GS 30, 225
-GS 30, 225
-GS 30, 225
-GS 30, 225
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
 GS 31, 57
 GS 31, 57
 GS 31, 57
@@ -1570,9 +1575,6 @@ GS 31, 57
 19
 
 153.3
-
-20
-
 Beschluss
 22.02.2011
 22.02.2011
@@ -1583,54 +1585,6 @@ Beschluss
 22.02.2011
 22.02.2011
 22.02.2011
-
-Inkrafttreten
-01.03.2011
-01.03.2011
-01.03.2011
-01.03.2011
-01.03.2011
-01.03.2011
-01.03.2011
-01.03.2011
-01.03.2011
-
-22.02.2011
-
-01.03.2011
-
-22.02.2011
-
-01.03.2011
-
-22.02.2011
-
-01.03.2011
-
-22.02.2011
-
-01.03.2011
-
-22.02.2011
-
-01.03.2011
-
-22.02.2011
-
-01.03.2011
-
-22.02.2011
-
-01.03.2011
-
-22.02.2011
-
-01.03.2011
-
-22.02.2011
-
-01.03.2011
-
 14.06.2011
 14.06.2011
 13.12.2011
@@ -1643,7 +1597,37 @@ Inkrafttreten
 24.01.2012
 24.01.2012
 24.01.2012
+19.06.2012
+19.06.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+18.12.2012
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
 
+20
+
+Inkrafttreten
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
+01.03.2011
 01.07.2011
 01.07.2011
 17.12.2011
@@ -1656,36 +1640,35 @@ Inkrafttreten
 01.03.2012
 01.03.2012
 01.03.2012
+01.07.2012
+01.07.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
 
 Element
-§ 6 Abs. 1, h)
-§ 6 Abs. 1, i)
-§ 6 Abs. 1, p)
-§ 6 Abs. 1, q)
-§ 6 Abs. 1, zo)
-§ 7 Abs. 1, c)
-§ 7 Abs. 1, e)
-§ 7 Abs. 1, f)
-§ 12 Abs. 1, 1.,
-b)
-§ 12 Abs. 1, 3.,
-a)
-§ 12 Abs. 1, 3.,
-b)
-§ 12 Abs. 1, 3.,
-c)
-§ 12 Abs. 1, 3.,
-d)
-§ 12 Abs. 1, 3.,
-e)
-§ 12 Abs. 1, 3.,
-h)
-§ 12 Abs. 1, 3.,
-i)
-§ 12 Abs. 1, 3.,
-k)
-§ 12 Abs. 1, 3.,
-l)
+§ 12 Abs. 1, 3., a)
+§ 12 Abs. 1, 3., b)
+§ 12 Abs. 1, 3., c)
+§ 12 Abs. 1, 3., d)
+§ 12 Abs. 1, 3., e)
+§ 12 Abs. 1, 3., h)
+§ 12 Abs. 1, 3., i)
+§ 12 Abs. 1, 3., k)
+§ 12 Abs. 1, 3., l)
 § 3 Abs. 1, e)
 § 3 Abs. 1, f)
 § 6 Abs. 1, e)
@@ -1698,65 +1681,35 @@ l)
 § 6 Abs. 1, zp)
 § 6 Abs. 1, zq)
 § 18
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, c)
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, e)
+§ 4 Abs. 1, f)
+§ 4 Abs. 1, k)
+§ 4 Abs. 1, u)
+§ 4 Abs. 1, t)
+§ 6 Abs. 1, q)
+§ 6 Abs. 1, r)
+§ 6 Abs. 1, zf)
+§ 6 Abs. 1, zh)
+§ 6 Abs. 1, zl)
+§ 6 Abs. 1, zr)
+§ 6 Abs. 1, zs)
+§ 7 Abs. 1, l)
+§ 8 Abs. 1, k)
+§ 8 Abs. 1, l)
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
 aufgehoben
-
-GS Fundstelle
-GS 31, 57
-GS 31, 57
-GS 31, 57
-GS 31, 57
-GS 31, 57
-GS 31, 57
-GS 31, 57
-GS 31, 57
-GS 31, 57
-
-geändert
-
-GS 31, 57
-
 aufgehoben
-
-GS 31, 57
-
 aufgehoben
-
-GS 31, 57
-
 aufgehoben
-
-GS 31, 57
-
-geändert
-
-GS 31, 57
-
-aufgehoben
-
-GS 31, 57
-
-aufgehoben
-
-GS 31, 57
-
-aufgehoben
-
-GS 31, 57
-
-aufgehoben
-
-GS 31, 57
-
 geändert
 eingefügt
 geändert
@@ -1769,7 +1722,35 @@ geändert
 eingefügt
 eingefügt
 Titel geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
 
+GS Fundstelle
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
+GS 31, 57
 GS 31, 153
 GS 31, 153
 GS 31, 345
@@ -1782,45 +1763,6 @@ GS 31, 395
 GS 31, 395
 GS 31, 395
 GS 31, 395
-
-153.3
-Beschluss
-19.06.2012
-19.06.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-18.12.2012
-
-Inkrafttreten
-01.07.2012
-01.07.2012
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-§ 7 Abs. 1, a)
-§ 7 Abs. 1, c)
-§ 4 Abs. 1, d)
-§ 4 Abs. 1, e)
-§ 4 Abs. 1, f)
-§ 4 Abs. 1, k)
-§ 4 Abs. 1, u)
-
-Änderung
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-
-GS Fundstelle
 GS 31, 539
 GS 31, 539
 GS 31, 687
@@ -1828,6 +1770,38 @@ GS 31, 687
 GS 31, 687
 GS 31, 687
 GS 31, 719
+GS 2013/020
+GS 2013/020
+GS 2013/020
+GS 2013/020
+GS 2013/020
+GS 2013/020
+GS 2013/020
+GS 2013/020
+GS 2013/020
+GS 2013/020
+GS 2013/020
+
+153.3
+Beschluss
+14.05.2013
+14.05.2013
+
+Inkrafttreten
+01.06.2013
+01.06.2013
+
+Element
+§ 8 Abs. 1, m)
+§ 8 Abs. 1, n)
+
+Änderung
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2013/020
+GS 2013/020
 
 21
 
@@ -1835,6 +1809,7 @@ GS 31, 719
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 §2
 § 2 Abs. 3
 § 2 Abs. 3, a)
@@ -1870,11 +1845,11 @@ Element
 § 3 Abs. 4, f)
 § 3 Abs. 4, g)
 § 3 Abs. 5
-§ 3 Abs. 5
 
 22
 
 Beschluss
+23.11.1999
 06.01.2004
 27.05.2008
 22.02.2011
@@ -1910,9 +1885,9 @@ Beschluss
 07.07.2009
 07.07.2009
 27.05.2008
-07.07.2009
 
 Inkrafttreten
+01.01.2000
 01.01.2004
 01.06.2008
 01.03.2011
@@ -1948,9 +1923,9 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.06.2008
-01.07.2009
 
 Änderung
+Erstfassung
 totalrevidiert
 geändert
 geändert
@@ -1986,9 +1961,9 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 
 GS Fundstelle
+GS 26, 471
 GS 28, 7
 GS 29, 749
 GS 31, 57
@@ -2024,10 +1999,10 @@ GS 30, 225
 GS 30, 225
 GS 30, 225
 GS 29, 749
-GS 30, 225
 
 153.3
 Element
+§ 3 Abs. 5
 § 3 Abs. 6
 § 4 Abs. 1, b)
 § 4 Abs. 1, c)
@@ -2065,11 +2040,10 @@ Element
 § 4 Abs. 1, r)
 § 4 Abs. 1, s)
 § 4 Abs. 1, t)
-§ 4 Abs. 1, u)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, c)
+§ 4 Abs. 1, t)
 
 Beschluss
+07.07.2009
 07.07.2009
 24.01.2012
 07.07.2009
@@ -2107,11 +2081,10 @@ Beschluss
 07.07.2009
 07.07.2009
 07.07.2009
-18.12.2012
-22.02.2011
-27.05.2008
+14.05.2013
 
 Inkrafttreten
+01.07.2009
 01.07.2009
 01.03.2012
 01.07.2009
@@ -2149,29 +2122,13 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.07.2009
-01.01.2013
-01.03.2011
-01.06.2008
+01.06.2013
 
 Änderung
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
 geändert
 eingefügt
 geändert
@@ -2180,6 +2137,21 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -2191,11 +2163,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
-aufgehoben
+geändert
 
 GS Fundstelle
+GS 30, 225
 GS 30, 225
 GS 31, 395
 GS 30, 225
@@ -2233,14 +2204,15 @@ GS 31, 57
 GS 30, 225
 GS 30, 225
 GS 30, 225
-GS 31, 719
-GS 31, 57
-GS 29, 749
+GS 2013/020
 
 23
 
 153.3
 Element
+§ 4 Abs. 1, u)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
 § 5 Abs. 1, d)
 § 5 Abs. 1, e)
 § 5 Abs. 1, f)
@@ -2266,6 +2238,8 @@ Element
 § 6 Abs. 1, p)
 § 6 Abs. 1, p)
 § 6 Abs. 1, q)
+§ 6 Abs. 1, q)
+§ 6 Abs. 1, r)
 § 6 Abs. 1, r)
 § 6 Abs. 1, s)
 § 6 Abs. 1, t)
@@ -2275,16 +2249,13 @@ Element
 § 6 Abs. 1, u)
 § 6 Abs. 1, v)
 § 6 Abs. 1, v)
-§ 6 Abs. 1, w)
-§ 6 Abs. 1, x)
-§ 6 Abs. 1, y)
-§ 6 Abs. 1, za)
-§ 6 Abs. 1, zb)
-§ 6 Abs. 1, zc)
 
 24
 
 Beschluss
+18.12.2012
+22.02.2011
+27.05.2008
 27.05.2008
 06.01.2004
 27.05.2008
@@ -2310,7 +2281,9 @@ Beschluss
 06.01.2004
 22.02.2011
 22.02.2011
+14.05.2013
 06.01.2004
+14.05.2013
 07.07.2009
 03.10.2000
 27.05.2008
@@ -2319,14 +2292,11 @@ Beschluss
 27.05.2008
 03.10.2000
 31.05.2005
-18.12.2001
-18.12.2001
-18.12.2001
-18.12.2001
-18.12.2001
-18.12.2001
 
 Inkrafttreten
+01.01.2013
+01.03.2011
+01.06.2008
 01.06.2008
 01.01.2004
 01.06.2008
@@ -2352,7 +2322,9 @@ Inkrafttreten
 01.01.2004
 01.03.2011
 01.03.2011
+01.06.2013
 01.01.2004
+01.06.2013
 01.07.2009
 14.10.2000
 01.06.2008
@@ -2361,14 +2333,11 @@ Inkrafttreten
 01.06.2008
 14.10.2000
 11.06.2005
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
 
 Änderung
+eingefügt
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -2395,6 +2364,8 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
 aufgehoben
 eingefügt
 geändert
@@ -2403,14 +2374,11 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 GS Fundstelle
+GS 31, 719
+GS 31, 57
+GS 29, 749
 GS 29, 749
 GS 28, 7
 GS 29, 749
@@ -2436,7 +2404,9 @@ GS 31, 395
 GS 28, 7
 GS 31, 57
 GS 31, 57
+GS 2013/020
 GS 28, 7
+GS 2013/020
 GS 30, 225
 GS 26, 731
 GS 29, 749
@@ -2445,18 +2415,19 @@ GS 28, 7
 GS 29, 749
 GS 26, 731
 GS 28, 359
-GS 27, 293
-GS 27, 293
-GS 27, 293
-GS 27, 293
-GS 27, 293
-GS 27, 293
 
 153.3
 Element
+§ 6 Abs. 1, w)
+§ 6 Abs. 1, x)
+§ 6 Abs. 1, y)
+§ 6 Abs. 1, za)
+§ 6 Abs. 1, zb)
+§ 6 Abs. 1, zc)
 § 6 Abs. 1, zd)
 § 6 Abs. 1, ze)
 § 6 Abs. 1, ze)
+§ 6 Abs. 1, zf)
 § 6 Abs. 1, zf)
 § 6 Abs. 1, zf)
 § 6 Abs. 1, zf)
@@ -2464,8 +2435,10 @@ Element
 § 6 Abs. 1, zg)
 § 6 Abs. 1, zg)
 § 6 Abs. 1, zh)
+§ 6 Abs. 1, zh)
 § 6 Abs. 1, zi)
 § 6 Abs. 1, zk)
+§ 6 Abs. 1, zl)
 § 6 Abs. 1, zl)
 § 6 Abs. 1, zm)
 § 6 Abs. 1, zn)
@@ -2473,6 +2446,8 @@ Element
 § 6 Abs. 1, zo)
 § 6 Abs. 1, zp)
 § 6 Abs. 1, zq)
+§ 6 Abs. 1, zr)
+§ 6 Abs. 1, zs)
 § 7 Abs. 1, a)
 § 7 Abs. 1, a)
 § 7 Abs. 1, a)
@@ -2482,6 +2457,175 @@ Element
 § 7 Abs. 1, c)
 § 7 Abs. 1, c)
 § 7 Abs. 1, c)
+
+Beschluss
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+18.12.2001
+06.01.2004
+18.12.2001
+06.01.2004
+07.07.2009
+14.05.2013
+18.12.2001
+06.01.2004
+27.05.2008
+06.01.2004
+14.05.2013
+06.01.2004
+27.05.2008
+27.05.2008
+14.05.2013
+07.07.2009
+07.07.2009
+22.02.2011
+24.01.2012
+24.01.2012
+24.01.2012
+14.05.2013
+14.05.2013
+18.12.2001
+27.05.2008
+19.06.2012
+18.12.2001
+06.01.2004
+27.05.2008
+27.05.2008
+22.02.2011
+19.06.2012
+
+Inkrafttreten
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2004
+01.01.2002
+01.01.2004
+01.07.2009
+01.06.2013
+01.01.2002
+01.01.2004
+01.06.2008
+01.01.2004
+01.06.2013
+01.01.2004
+01.06.2008
+01.06.2008
+01.06.2013
+01.07.2009
+01.07.2009
+01.03.2011
+01.03.2012
+01.03.2012
+01.03.2012
+01.06.2013
+01.06.2013
+01.01.2002
+01.06.2008
+01.07.2012
+01.01.2002
+01.01.2004
+01.06.2008
+01.06.2008
+01.03.2011
+01.07.2012
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 27, 293
+GS 28, 7
+GS 27, 293
+GS 28, 7
+GS 30, 225
+GS 2013/020
+GS 27, 293
+GS 28, 7
+GS 29, 749
+GS 28, 7
+GS 2013/020
+GS 28, 7
+GS 29, 749
+GS 29, 749
+GS 2013/020
+GS 30, 225
+GS 30, 225
+GS 31, 57
+GS 31, 395
+GS 31, 395
+GS 31, 395
+GS 2013/020
+GS 2013/020
+GS 27, 293
+GS 29, 749
+GS 31, 539
+GS 27, 293
+GS 28, 7
+GS 29, 749
+GS 29, 749
+GS 31, 57
+GS 31, 539
+
+25
+
+153.3
+Element
 § 7 Abs. 1, d)
 § 7 Abs. 1, e)
 § 7 Abs. 1, e)
@@ -2494,179 +2638,6 @@ Element
 § 7 Abs. 1, f)
 § 7 Abs. 1, g)
 § 7 Abs. 1, g)
-
-Beschluss
-18.12.2001
-18.12.2001
-06.01.2004
-18.12.2001
-06.01.2004
-07.07.2009
-18.12.2001
-06.01.2004
-27.05.2008
-06.01.2004
-06.01.2004
-27.05.2008
-27.05.2008
-07.07.2009
-07.07.2009
-22.02.2011
-24.01.2012
-24.01.2012
-24.01.2012
-18.12.2001
-27.05.2008
-19.06.2012
-18.12.2001
-06.01.2004
-27.05.2008
-27.05.2008
-22.02.2011
-19.06.2012
-27.05.2008
-06.01.2004
-06.01.2004
-31.05.2005
-27.05.2008
-22.02.2011
-06.01.2004
-27.05.2008
-07.07.2009
-22.02.2011
-06.01.2004
-31.05.2005
-
-Inkrafttreten
-01.01.2002
-01.01.2002
-01.01.2004
-01.01.2002
-01.01.2004
-01.07.2009
-01.01.2002
-01.01.2004
-01.06.2008
-01.01.2004
-01.01.2004
-01.06.2008
-01.06.2008
-01.07.2009
-01.07.2009
-01.03.2011
-01.03.2012
-01.03.2012
-01.03.2012
-01.01.2002
-01.06.2008
-01.07.2012
-01.01.2002
-01.01.2004
-01.06.2008
-01.06.2008
-01.03.2011
-01.07.2012
-01.06.2008
-01.01.2004
-01.01.2004
-11.06.2005
-01.06.2008
-01.03.2011
-01.01.2004
-01.06.2008
-01.07.2009
-01.03.2011
-01.01.2004
-11.06.2005
-
-Änderung
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 27, 293
-GS 27, 293
-GS 28, 7
-GS 27, 293
-GS 28, 7
-GS 30, 225
-GS 27, 293
-GS 28, 7
-GS 29, 749
-GS 28, 7
-GS 28, 7
-GS 29, 749
-GS 29, 749
-GS 30, 225
-GS 30, 225
-GS 31, 57
-GS 31, 395
-GS 31, 395
-GS 31, 395
-GS 27, 293
-GS 29, 749
-GS 31, 539
-GS 27, 293
-GS 28, 7
-GS 29, 749
-GS 29, 749
-GS 31, 57
-GS 31, 539
-GS 29, 749
-GS 28, 7
-GS 28, 7
-GS 28, 359
-GS 29, 749
-GS 31, 57
-GS 28, 7
-GS 29, 749
-GS 30, 225
-GS 31, 57
-GS 28, 7
-GS 28, 359
-
-25
-
-153.3
-Element
 § 7 Abs. 1, g)
 § 7 Abs. 1, h)
 § 7 Abs. 1, h)
@@ -2674,6 +2645,7 @@ Element
 § 7 Abs. 1, i)
 § 7 Abs. 1, k)
 § 7 Abs. 1, k)
+§ 7 Abs. 1, l)
 § 7 Abs. 1, l)
 § 7 Abs. 1, l)
 § 7 Abs. 1, m)
@@ -2692,25 +2664,23 @@ Element
 § 8 Abs. 1, i)
 § 8 Abs. 1, i)
 § 8 Abs. 1, k)
-§ 9 Abs. 1, a)
-§ 9 Abs. 1, a)
-§ 9 Abs. 1, b)
-§ 9 Abs. 1, b)
-§ 9 Abs. 1, c)
-§ 9 Abs. 1, c)
-§ 9 Abs. 1, d)
-§ 9 Abs. 1, d)
-§ 9 Abs. 1, e)
-§ 9 Abs. 1, f)
-§ 10 Abs. 1, b)
-§ 10 Abs. 1, c)
-§ 10 Abs. 1, d)
-§ 12 Abs. 1, 1.,
-b)
+§ 8 Abs. 1, k)
 
 26
 
 Beschluss
+27.05.2008
+06.01.2004
+06.01.2004
+31.05.2005
+27.05.2008
+22.02.2011
+06.01.2004
+27.05.2008
+07.07.2009
+22.02.2011
+06.01.2004
+31.05.2005
 27.05.2008
 03.10.2000
 06.01.2004
@@ -2720,6 +2690,7 @@ Beschluss
 27.05.2008
 18.12.2001
 27.05.2008
+14.05.2013
 06.01.2004
 27.05.2008
 27.05.2008
@@ -2736,22 +2707,21 @@ Beschluss
 03.10.2000
 06.01.2004
 06.01.2004
-06.01.2004
-27.05.2008
-06.01.2004
-27.05.2008
-06.01.2004
-27.05.2008
-03.10.2000
-27.05.2008
-27.05.2008
-27.05.2008
-27.05.2008
-27.05.2008
-27.05.2008
-22.02.2011
+14.05.2013
 
 Inkrafttreten
+01.06.2008
+01.01.2004
+01.01.2004
+11.06.2005
+01.06.2008
+01.03.2011
+01.01.2004
+01.06.2008
+01.07.2009
+01.03.2011
+01.01.2004
+11.06.2005
 01.06.2008
 14.10.2000
 01.01.2004
@@ -2761,6 +2731,7 @@ Inkrafttreten
 01.06.2008
 01.01.2002
 01.06.2008
+01.06.2013
 01.01.2004
 01.06.2008
 01.06.2008
@@ -2777,31 +2748,31 @@ Inkrafttreten
 14.10.2000
 01.01.2004
 01.01.2004
-01.01.2004
-01.06.2008
-01.01.2004
-01.06.2008
-01.01.2004
-01.06.2008
-14.10.2000
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.03.2011
+01.06.2013
 
 Änderung
 geändert
-eingefügt
-eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -2818,22 +2789,21 @@ geändert
 eingefügt
 geändert
 eingefügt
-aufgehoben
-wieder in Kraft
-aufgehoben
-wieder in Kraft
 geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
 
 GS Fundstelle
+GS 29, 749
+GS 28, 7
+GS 28, 7
+GS 28, 359
+GS 29, 749
+GS 31, 57
+GS 28, 7
+GS 29, 749
+GS 30, 225
+GS 31, 57
+GS 28, 7
+GS 28, 359
 GS 29, 749
 GS 26, 731
 GS 28, 7
@@ -2843,6 +2813,7 @@ GS 27, 293
 GS 29, 749
 GS 27, 293
 GS 29, 749
+GS 2013/020
 GS 28, 7
 GS 29, 749
 GS 29, 749
@@ -2859,6 +2830,177 @@ GS 28, 7
 GS 26, 731
 GS 28, 7
 GS 28, 7
+GS 2013/020
+
+153.3
+Element
+§ 8 Abs. 1, l)
+§ 8 Abs. 1, m)
+§ 8 Abs. 1, n)
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, b)
+§ 9 Abs. 1, b)
+§ 9 Abs. 1, c)
+§ 9 Abs. 1, c)
+§ 9 Abs. 1, d)
+§ 9 Abs. 1, d)
+§ 9 Abs. 1, e)
+§ 9 Abs. 1, f)
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 10 Abs. 1, d)
+§ 12 Abs. 1, 1., b)
+§ 12 Abs. 1, 2., c)
+§ 12 Abs. 1, 3.
+§ 12 Abs. 1, 3., a)
+§ 12 Abs. 1, 3., b)
+§ 12 Abs. 1, 3., c)
+§ 12 Abs. 1, 3., d)
+§ 12 Abs. 1, 3., d)
+§ 12 Abs. 1, 3., e)
+§ 12 Abs. 1, 3., e)
+§ 12 Abs. 1, 3., f)
+§ 12 Abs. 1, 3., g)
+§ 12 Abs. 1, 3., h)
+§ 12 Abs. 1, 3., h)
+§ 12 Abs. 1, 3., i)
+§ 12 Abs. 1, 3., i)
+§ 12 Abs. 1, 3., k)
+§ 12 Abs. 1, 3., k)
+§ 12 Abs. 1, 3., l)
+§ 12 Abs. 1, 3., l)
+§ 12 Abs. 1, 5., a)
+§ 12 Abs. 1, 5., b)
+§ 12 Abs. 1, 5., c)
+
+Beschluss
+14.05.2013
+14.05.2013
+14.05.2013
+06.01.2004
+27.05.2008
+06.01.2004
+27.05.2008
+06.01.2004
+27.05.2008
+03.10.2000
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+22.02.2011
+18.12.2001
+06.01.2004
+22.02.2011
+22.02.2011
+22.02.2011
+27.05.2008
+22.02.2011
+27.05.2008
+22.02.2011
+27.05.2008
+27.05.2008
+27.05.2008
+22.02.2011
+27.05.2008
+22.02.2011
+27.05.2008
+22.02.2011
+27.05.2008
+22.02.2011
+27.05.2008
+27.05.2008
+27.05.2008
+
+Inkrafttreten
+01.06.2013
+01.06.2013
+01.06.2013
+01.01.2004
+01.06.2008
+01.01.2004
+01.06.2008
+01.01.2004
+01.06.2008
+14.10.2000
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.03.2011
+01.01.2002
+01.01.2004
+01.03.2011
+01.03.2011
+01.03.2011
+01.06.2008
+01.03.2011
+01.06.2008
+01.03.2011
+01.06.2008
+01.06.2008
+01.06.2008
+01.03.2011
+01.06.2008
+01.03.2011
+01.06.2008
+01.03.2011
+01.06.2008
+01.03.2011
+01.06.2008
+01.06.2008
+01.06.2008
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+wieder in Kraft
+aufgehoben
+wieder in Kraft
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2013/020
+GS 2013/020
+GS 2013/020
 GS 28, 7
 GS 29, 749
 GS 28, 7
@@ -2873,255 +3015,50 @@ GS 29, 749
 GS 29, 749
 GS 29, 749
 GS 31, 57
-
-153.3
-Element
-§ 12 Abs. 1, 2.,
-c)
-§ 12 Abs. 1, 3.
-§ 12 Abs. 1, 3.,
-a)
-§ 12 Abs. 1, 3.,
-b)
-§ 12 Abs. 1, 3.,
-c)
-§ 12 Abs. 1, 3.,
-d)
-§ 12 Abs. 1, 3.,
-d)
-§ 12 Abs. 1, 3.,
-e)
-§ 12 Abs. 1, 3.,
-e)
-§ 12 Abs. 1, 3.,
-f)
-§ 12 Abs. 1, 3.,
-g)
-§ 12 Abs. 1, 3.,
-h)
-§ 12 Abs. 1, 3.,
-h)
-§ 12 Abs. 1, 3.,
-i)
-§ 12 Abs. 1, 3.,
-i)
-§ 12 Abs. 1, 3.,
-k)
-§ 12 Abs. 1, 3.,
-k)
-§ 12 Abs. 1, 3.,
-l)
-§ 12 Abs. 1, 3.,
-l)
-§ 12 Abs. 1, 5.,
-a)
-
-Beschluss
-18.12.2001
-
-Inkrafttreten
-01.01.2002
-
-Änderung
-eingefügt
-
-GS Fundstelle
 GS 27, 293
-
-06.01.2004
-22.02.2011
-
-01.01.2004
-01.03.2011
-
-geändert
-geändert
-
 GS 28, 7
 GS 31, 57
-
-22.02.2011
-
-01.03.2011
-
-aufgehoben
-
 GS 31, 57
-
-22.02.2011
-
-01.03.2011
-
-aufgehoben
-
 GS 31, 57
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
 GS 29, 749
-
-22.02.2011
-
-01.03.2011
-
-aufgehoben
-
 GS 31, 57
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
 GS 29, 749
-
-22.02.2011
-
-01.03.2011
-
-geändert
-
 GS 31, 57
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
 GS 29, 749
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
 GS 29, 749
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
 GS 29, 749
-
-22.02.2011
-
-01.03.2011
-
-aufgehoben
-
 GS 31, 57
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
 GS 29, 749
-
-22.02.2011
-
-01.03.2011
-
-aufgehoben
-
 GS 31, 57
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
 GS 29, 749
-
-22.02.2011
-
-01.03.2011
-
-aufgehoben
-
 GS 31, 57
-
-27.05.2008
-
-01.06.2008
-
-eingefügt
-
 GS 29, 749
-
-22.02.2011
-
-01.03.2011
-
-aufgehoben
-
 GS 31, 57
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
+GS 29, 749
+GS 29, 749
 GS 29, 749
 
 27
 
 153.3
 Element
-§ 12 Abs. 1, 5.,
-b)
-§ 12 Abs. 1, 5.,
-c)
-§ 12 Abs. 1, 5.,
-d)
+§ 12 Abs. 1, 5., d)
 § 18
 
 28
 
 Beschluss
 27.05.2008
+24.01.2012
 
 Inkrafttreten
 01.06.2008
+01.03.2012
 
 Änderung
 geändert
+Titel geändert
 
 GS Fundstelle
 GS 29, 749
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
-GS 29, 749
-
-27.05.2008
-
-01.06.2008
-
-geändert
-
-GS 29, 749
-
-24.01.2012
-
-01.03.2012
-
-Titel geändert
-
 GS 31, 395
