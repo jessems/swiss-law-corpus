@@ -1,64 +1,64 @@
 ---
 jurisdiction: "LU"
 number: "267"
-title: "Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richterinnen und Richter sowie die Zahl der Ersatzrichterinnen und -richter des Obergerichts"
+title: "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/55474/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/267/versions/2444/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10452"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 267
-Grossratsbeschluss
-über die Zahl und den Beschäftigungsgrad
-der Richterinnen und Richter sowie die Zahl der
-Ersatzrichterinnen und -richter des Obergerichts
-vom 29. November 2004* (Stand 1. August 2008)
+267
 
-Der Grosse Rat des Kantons Luzern,
-gestützt auf § 2 Absatz 1 des Gesetzes über die Gerichtsorganisation vom 28. Januar
-1913 1,
-nach Einsicht in die Botschaft des Regierungsrates vom 21. September 2004 2,
+Kantonsratsbeschluss<br>über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes
+
+vom 14.05.2012 (Stand 01.06.2013)
+
+Der Kantonsrat des Kantons Luzern,
+
+gestützt auf § 14 Absatz 2 des Justizgesetzes vom 10. Mai 2010[^1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 6. Dezember 2011[^2],
+
 beschliesst:
 
-I.
-Die Zahl und der Beschäftigungsgrad der Richterinnen und Richter sowie die Zahl der
-Ersatzrichterinnen und -richter des Obergerichts wird wie folgt festgesetzt:
-a. 9 vollamtliche Oberrichterinnen und -richter,
-b. 2 hauptamtliche Oberrichterinnen und -richter mit einem Beschäftigungsgrad von je
-50 Prozent,
-c. 10 Ersatzrichterinnen und -richter.
+###### § 1 Zahl und Beschäftigungsgrad der Richterinnen und Richter
 
-II.
-Der Kantonsrat 3 kann auf bestimmte Zeit oder für bestimmte Fälle ausserordentliche Ersatzrichterinnen und -richter bestellen.
+<sup>1</sup> Die Zahl und der Beschäftigungsgrad der Richterinnen und Richter des Kantonsgerichtes wird wie folgt festgesetzt:
 
-* K 2004 3037 und G 2004 550
-1
-SRL Nr. 260
-2
-GR 2004 2021
+- a. 17 vollamtliche Richterinnen und Richter,
+- b. 7 hauptamtliche Richterinnen und Richter mit einem Beschäftigungsgrad von je 50 Prozent,
+- c. 10–20 Ersatzrichterinnen und -richter,
+- d. 20–25 Fachrichterinnen und -richter.
 
-2
+###### § 2 Aufhebung von Erlassen
 
-Nr. 267
+<sup>1</sup> Die folgenden Erlasse werden aufgehoben:
 
-III.
-Der Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richterinnen und
-Richter sowie die Zahl der Ersatzrichterinnen und -richter des Obergerichts vom
-22. November 1999 4 wird aufgehoben.
+- a. Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts vom 25. Juni 1996[^3],
+- b. der Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richterinnen und Richter sowie die Zahl der Ersatzrichterinnen und -richter des Obergerichts vom 29. November 2004[^4].
 
-IV.
-Der Grossratsbeschluss tritt sofort in Kraft. Er ist zu veröffentlichen.
+###### § 3 Inkrafttreten
 
-Luzern, 29. November 2004
-Im Namen des Grossen Rates
-Der Präsident: Hans Lustenberger
-Der Staatsschreiber: Viktor Baumeler
+<sup>1</sup> Der Beschluss tritt zusammen mit dem Gesetz über die Schaffung des Kantonsgerichtes[^5] am 1. Juni 2013 in Kraft. Er ist zu veröffentlichen.
 
-3
+K 2012 1529 | G 2012 203
 
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-G 1999 325 (SRL Nr. 267)
+# Änderungstabelle - nach Paragraf
 
-4
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 14.05.2012 | 01.06.2013 | Erstfassung | K 2012 1529 \| G 2012 203 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 14.05.2012 | 01.06.2013 | Erlass | Erstfassung | K 2012 1529 \| G 2012 203 |
+
+[^1]: SRL Nr. 260
+[^2]: KR 2012 213
+[^3]: G 1996 181 (SRL Nr. 42)
+[^4]: G 2004 550 (SRL Nr. 267)
+[^5]: G 2012 189
