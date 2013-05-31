@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/97952/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/97955/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "pdf"
 ---
@@ -859,7 +859,22 @@ Art. 54a 1 Petite Arvine
 d'origine contrôlée Valais issu du cépage Arvine.
 
 916.142
-- 15 -
+- 15 Art. 54b
+
+3
+
+Vin des Glaciers
+
+1
+
+Le Vin des Glaciers est un vin blanc d'appellation d'origine contrôlée produit
+dans le district de Sierre, élevé dans le val d'Anniviers selon la tradition
+locale; à savoir élevage qui s'opère dans des fûts de mélèze et dans des caves
+situées à une altitude minimum de 1200 mètres. 3
+2
+Il est élaboré avec des vins d'un ou plusieurs cépages, de plusieurs
+millésimes, présentant une tendance oxydative; la durée minimum d'élevage
+est de quinze ans à partir du premier millésime mis en fût. 3
 
 Section 2:
 
@@ -906,13 +921,17 @@ dénomination d'origine géographique valaisanne (AOC Valais).
 2
 Ils sont commercialisés sous la désignation du cépage ou de la dénomination
 traditionnelle.
-3
-Les vins d'assemblage doivent être commercialisés sous une appellation de
+
+916.142
+- 16 Les vins d'assemblage doivent être commercialisés sous une appellation de
 fantaisie avec la dénomination géographique.
+3
+
 Art. 61 2
-1
 
 Vins de pays
+
+1
 
 Les vins de pays doivent porter la désignation « VDP ».
 2
@@ -921,21 +940,18 @@ commercialisés sous la dénomination traditionnelle «Goron», respectivement
 «Rosé de Goron» réservée aux vins provenant exclusivement du vignoble
 valaisan. Cette désignation ne peut être accompagnée d'aucune référence
 géographique.
-
-916.142
-- 16 Un vin issu uniquement de Chasselas, de Pinot noir ou de Gamay peut
+3
+Un vin issu uniquement de Chasselas, de Pinot noir ou de Gamay peut
 également être commercialisé sous la désignation du cépage, liée à une
 indication de provenance géographique (ex. Chasselas romand, Pinot noir
 suisse, Rosé de Gamay suisse) et à la mention «Vin de table» ou «Vin de
 pays».
-3
 
 Section 2:
-Art. 62
 
 dénominations d'origine
 
-2
+Art. 62 2
 
 Vins AOC portant uniquement une dénomination géographique et
 le nom de la classe à laquelle ils appartiennent
@@ -970,7 +986,9 @@ dénomination communale unique ou une dénomination régionale.
 2
 Les dénominations telles que «district de Sion», «district de Sierre», «région
 de Sion», etc. sont prohibées
-Art. 65
+
+916.142
+- 17 Art. 65
 Clos
 1
 La dénomination «Clos ...» s'applique à la récolte d'une ou plusieurs parcelles
@@ -983,9 +1001,7 @@ b) soit sont séparées des vignes voisines par une clôture, un mur, une haie
 vive, une falaise ou autre accident du terrain.
 2
 L'appellation est alors formée du nom cadastral associé au mot «Clos».
-
-916.142
-- 17 Art. 66
+Art. 66
 Château
 1
 La dénomination «Château ...» s'applique à la récolte d'une ou plusieurs
@@ -994,7 +1010,7 @@ de la propriété comprenant un bâtiment historiquement ou traditionnellement
 désigné comme château.
 2
 Elle peut également être utilisée pour des vignes qui font partie de
-l'exploitation d'un bâtiment historiquement on traditionnellement désigné
+l'exploitation d'un bâtiment historiquement ou traditionnellement désigné
 comme château.
 3
 La dénomination est formée du terme «Château» associé au nom historique
@@ -1030,7 +1046,9 @@ La dénomination est formée du nom cadastral.
 Dans les cas justifiés, la dénomination peut être étendue à une ou plusieurs
 parcelles contiguës aux vignes considérées pour autant qu'elles bénéficient des
 mêmes conditions de sol et d'exposition.
-Art. 69
+
+916.142
+- 18 Art. 69
 Lieu-dit
 1
 La dénomination d'un lieu-dit s'applique aux récoltes des vignes comprises
@@ -1042,9 +1060,6 @@ pour cent restant doit provenir de la même commune ou d'un parchet
 limitrophe.
 3
 La dénomination est formée du nom du lieu-dit.
-
-916.142
-- 18 -
 
 Section 3:
 
@@ -1096,15 +1111,14 @@ Compétences de l'Interprofession
 1
 Le contrôle de la vigne, la dégustation ainsi que le contrôle de la
 commercialisation sont confiés à l'Interprofession.
-2
-Les modalités relatives à ces contrôles sont réglées dans un contrat de
+
+916.142
+- 19 Les modalités relatives à ces contrôles sont réglées dans un contrat de
 prestations conclu entre l'Etat et l'Interprofession.
 3
 L'Interprofession établit un règlement d'application et le soumet pour
 approbation au Conseil d'Etat.
-
-916.142
-- 19 -
+2
 
 Section 2:
 
@@ -1163,8 +1177,9 @@ Détermination quantitative de la production
 1
 Les encaveurs doivent disposer d'un instrument examiné par les vérificateurs
 des poids et mesures, permettant de déterminer le poids de la vendange.
-2
-La quantité de chaque apport est exprimée en kilogrammes; elle figure sur les
+
+916.142
+- 20 La quantité de chaque apport est exprimée en kilogrammes; elle figure sur les
 formulaires de contrôle fournis par le Laboratoire cantonal.
 3
 Les fournisseurs sont seuls responsables du respect des droits de production
@@ -1172,9 +1187,9 @@ indiqués sur leurs acquits et répondent d'éventuels déclassements.
 4
 Pour la détermination des limites quantitatives de production estimées en
 litres, il est admis par la pratique un rendement maximum de 80 litres de moût
+pour 100 kilos de raisins.
+2
 
-916.142
-- 20 pour 100 kilos de raisins.
 Art. 78
 Détermination qualitative
 1
@@ -1224,7 +1239,9 @@ g) les degrés moyens par cépage, appellation et catégorie;
 h) le volume encavé exprimé en litre de vin clair, par cépage, catégorie et
 appellation;
 i) le lieu, la date, le sceau et la signature de l'encaveur.
-Art. 81
+
+916.142
+- 21 Art. 81
 Acheminement
 1
 L'original de la déclaration d'encavage ainsi que les originaux des attestations
@@ -1233,17 +1250,14 @@ vendanges.
 2
 Le Laboratoire cantonal contrôle l'ensemble des déclarations d'encavage et
 établit le rapport annuel de vendange.
-
-916.142
-- 21 Les acquits, le double de la déclaration d'encavage et des attestations d'apport
+3
+Les acquits, le double de la déclaration d'encavage et des attestations d'apport
 de vendanges restent chez l'encaveur qui doit les conserver comme pièces de
 comptabilité de cave à l'attention des organes officiels de contrôle fédéraux et
 cantonaux.
 4
 Le Laboratoire cantonal remet à l'Interprofession la liste des entreprises ayant
 encavé, ainsi que les quantités totales encavées par entreprise.
-3
-
 Art. 82
 Contrôle de la cave
 1
@@ -1294,8 +1308,9 @@ Définition et conditions générales
 On entend par «Grand Cru» (GC) un vin de qualité supérieure qui met en
 évidence la typicité des terroirs et la spécificité des cépages autochtones et
 traditionnels du Valais.
-2
-L'appellation Grand Cru désigne des vins AOC qui remplissent les conditions
+
+916.142
+- 22 L'appellation Grand Cru désigne des vins AOC qui remplissent les conditions
 minimales prévues par le présent chapitre et qui:
 a) sont issus de vendanges provenant d'une aire limitée à une commune ayant
 décidé d'adopter l'appellation Grand Cru;
@@ -1303,13 +1318,10 @@ b) satisfont en outre à des exigences supplémentaires définies au moins dans
 les domaines suivants:
 - cépage(s) selon le terroir spécifique;
 - délimitation des périmètres de production;
-
-916.142
-- 22 -
-
-règles de dénomination et d'étiquetage;
-dispositions de contrôle;
-mode de financement.
+- règles de dénomination et d'étiquetage;
+- dispositions de contrôle;
+- mode de financement.
+2
 
 Art. 86
 Règlement
@@ -1349,10 +1361,9 @@ Pinot noir, Gamay, Cornalin, Humagne rouge, Syrah.
 2
 Abrogé
 Art. 89 1
+1
 
 Périmètres de production
-
-1
 
 Les cépages doivent être cultivés dans les secteurs d'encépagement pour
 lesquels ils sont particulièrement bien adaptés et qui sont réputés produire des
@@ -1363,8 +1374,12 @@ la même procédure que les secteurs d'encépagement généraux.
 3
 Les vendanges provenant de deux communes ne peuvent être assemblées,
 sauf si celles-ci sont associées dans le même Grand Cru régional.
+
+916.142
 4
-La vente en vrac est autorisée à l'intérieur d'un même Grand Cru.
+
+- 23 La vente en vrac est autorisée à l'intérieur d'un même Grand Cru.
+
 Art. 90
 Teneur naturelle minimale en sucre
 1
@@ -1372,9 +1387,7 @@ Les degrés minima des cépages blancs et rouges sont fixés comme suit:
 °Oe
 %Brix
 Cépages blancs
-
-916.142
-- 23 Chasselas
+Chasselas
 78,0
 18,8
 Humagne blanc, Rèze
@@ -1430,7 +1443,9 @@ d) la surface foliaire exposée par kilo de raisin produit doit être au minimum
 d'un mètre carré.
 2
 Pour les vins surmaturés, le flétrissement sur souche est obligatoire.
-Art. 93
+
+916.142
+- 24 Art. 93
 Vinification
 1
 Les vins Grand Cru doivent obligatoirement être vinifiés et mis en bouteille
@@ -1441,9 +1456,8 @@ et 4.
 3
 Les vins surmaturés peuvent être assemblés à condition que chaque cépage
 les composant soient inclus dans la liste de l'appellation Grand Cru.
-
-916.142
-- 24 Tous les cépages entrant dans la composition de la Dôle Grand Cru doivent
+4
+Tous les cépages entrant dans la composition de la Dôle Grand Cru doivent
 respecter les exigences relatives aux vins rouges de la catégorie Grand Cru.
 5
 La Dôle blanche, l'OEil de Perdrix et le Rosé du Valais ne peuvent bénéficier
@@ -1455,8 +1469,6 @@ Tout coupage et toute adjonction sont interdits.
 8
 Pour les vins surmaturés, toute méthode d'enrichissement des raisins et des
 moûts est prohibée.
-4
-
 Art. 94
 Dénomination et étiquetage
 1
@@ -1497,7 +1509,9 @@ l'appellation «Grand Cru».
 5
 L'Interprofession est chargée du contrôle relatif à la traçabilité des lots et à
 l'identification du produit fini par un signe distinctif et uniforme à la
-commercialisation.
+
+916.142
+- 25 commercialisation.
 Art. 97
 Règlement de contrôle
 1
@@ -1506,9 +1520,7 @@ acceptation au Département.
 2
 Ce règlement comprend notamment les éléments suivants:
 a) les dispositions relatives au suivi et au contrôle des parcelles Grand Cru;
-
-916.142
-- 25 b) la composition de la Commission de dégustation et les possibilités de
+b) la composition de la Commission de dégustation et les possibilités de
 recours;
 c) les principes de dégustation;
 d) les règles particulières concernant l'étiquetage;
@@ -1558,16 +1570,16 @@ Le Laboratoire cantonal, organe compétent responsable du relevé, est
 autorisé à utiliser une fois par année les données souhaitées relatives aux
 quantités globales encavées pour les buts statistiques fixés dans la présente
 ordonnance.
-Art. 101 Obligation de fournir des informations
+
+916.142
+- 26 Art. 101 Obligation de fournir des informations
 1
 Tous les encaveurs doivent transmettre au Laboratoire cantonal, au minimum
 une fois par année, les données d'enquête fixées dans la présente ordonnance.
 2
 Le Service doit transmettre une fois par année au Laboratoire cantonal les
 données relatives à la surface viticole.
-
-916.142
-- 26 Art. 102 Disponibilités et ventes
+Art. 102 Disponibilités et ventes
 1
 Chaque encaveur doit déterminer ses disponibilités de vin au 31 décembre,
 les mentionner sur le document d'enquête et les communiquer au Laboratoire
@@ -1616,20 +1628,19 @@ tenus de traiter les données collectées de manière confidentielle.
 2
 Ils veillent à ce que les données remises soient conservées en lieu sûr afin
 qu'un traitement non autorisé soit rendu impossible par des mesures
-techniques et organisationnelles appropriées.
+
+916.142
+- 27 techniques et organisationnelles appropriées.
 3
 La communication de données figurant sur les documents d'enquête à
 l'autorité fiscale ou à des tiers est interdite.
 4
 Les résultats des relevés sont publiés de manière à exclure toute
 identification des personnes, des entreprises ou établissements concernés.
-
-916.142
-- 27 Le Laboratoire cantonal détruit les éléments d'identification des personnes et
+5
+Le Laboratoire cantonal détruit les éléments d'identification des personnes et
 les documents d'enquête dès qu'ils n'en ont plus besoin pour saisir, compléter
 et contrôler les données.
-5
-
 Art. 106 Renseignements
 Le chimiste cantonal est autorisé à demander tous les renseignements
 nécessaires et à consulter les dossiers des personnes obligées de fournir ces
@@ -1678,16 +1689,17 @@ Dans la mesure où les dépenses occasionnées par les tâches déléguées à
 l'Interprofession par la présente ordonnance ne sont pas entièrement prises en
 charge par le canton ou la Confédération, l'Interprofession a le droit de
 percevoir un émolument annuel.
-2
-Le département chargé du contrôle des denrées alimentaires fixe ces
+
+916.142
+- 28 Le département chargé du contrôle des denrées alimentaires fixe ces
 émoluments en tenant compte uniquement du volume d'encavage des vins
 AOC.
 3
 L'Interprofession perçoit ces émoluments directement auprès des encaveurs
 et des vignerons encaveurs.
+2
 
-916.142
-- 28 Art. 114 Dispositions transitoires
+Art. 114 Dispositions transitoires
 1
 Toutes les procédures en cours au moment de l'entrée en vigueur de la
 présente ordonnance sont traitées selon l'ancien droit.
@@ -1722,7 +1734,9 @@ La présente ordonnance entre en vigueur le 1er mai 2004.
 Ainsi décidé en Conseil d'Etat à Sion, le 17 mars 2004.
 Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
 Le chancelier d'Etat: Henri v. Roten
-Intitulé et modifications
+
+916.142
+- 29 Intitulé et modifications
 O sur la vigne et le vin du 17 mars 2004
 1
 modification du 20 juin 2007: a.: art. 6, 107,
@@ -1731,6 +1745,8 @@ art. 7, 12, 14, 15, 44, 85, 88, 89
 2
 modification du 23 septembre 2009: n.T.: art.
 36, 38-41, 43-46, 59, 61, 62
+3
+Modification du 19.06.2013
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Powered by TCPDF (www.tcpdf.org)
@@ -1747,3 +1763,7 @@ vigueur
 BO No 40/2009
 
 1.9.2009
+
+BO No 26/2013
+
+1.06.2013
