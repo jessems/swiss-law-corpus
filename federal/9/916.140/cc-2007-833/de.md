@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20120101-de-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20130601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.140
 
 (Weinverordnung)
-vom 14. November 2007 (Stand am 1. Januar 2012)
+vom 14. November 2007 (Stand am 1. Juni 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 4, 63 Absätze 2, 4 und 5, 64 Absätze 1, 2 und 4,
@@ -607,7 +607,7 @@ Region italienische Schweiz
 
 15,8°
 
-17,6° 8
+17,6°.8
 
 6 Die von den Kantonen festgelegten Höchsterträge pro Flächeneinheit dürfen die
 
@@ -635,13 +635,13 @@ kg/m2
 
 Region Westschweiz
 
-1,4
+1,3
 
 1,2
 
 Region Deutschschweiz
 
-1,4
+1,3
 
 1,2
 
@@ -649,7 +649,7 @@ Region italienische Schweiz
 
 1,2
 
-1,2 9
+1,2.9
 
 Art. 22
 
@@ -707,8 +707,8 @@ erforderlicher Mindestzuckergehalt für weisse Gewächse 13,6 °Brix und für ro
 Gewächse 14,4 °Brix beträgt.
 9
 
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
-(AS 2010 733).
+Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft vom 1. Juni 2013 bis
+31. Dez. 2014 (AS 2013 1461).
 
 9
 
