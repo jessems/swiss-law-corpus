@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51597/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/51598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9774"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 Nr. 630
 Gesetz
 betreffend die Erbschaftssteuern
-vom 27. Mai 1908* (Stand 1. Januar 2011)
+vom 27. Mai 1908* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859 1, des Armengesetzes
-vom 21. November 18892 und der Erziehungsgesetze vom 26. September 1879 und
-29. November 18983,
+vom 21. November 1889 2 und der Erziehungsgesetze vom 26. September 1879 und
+29. November 1898 3,
 beschliesst:
 
 §1
@@ -26,6 +26,7 @@ beschliesst:
 Von den im Kanton Luzern fallenden Verlassenschaften ist, soweit die §§ 3 und 11
 keine Ausnahme machen, eine Erbschaftssteuer zu entrichten.
 2
+
 Eine Erbschaftssteuer ist auch zu entrichten auf Ansprüchen aus Versicherungen, die in
 den letzten fünf Jahren vor, mit oder nach dem Tod des Erblassers fällig werden, soweit
 sie nicht der Einkommenssteuer unterliegen. 4
@@ -59,6 +60,7 @@ a. von dem, was an den elterlichen Stamm gelangt, 6%;
 b. von dem, was an den grosselterlichen Stamm gelangt, 15%;
 c. von dem, was an entfernter oder nicht verwandte Personen gelangt, 20%.
 2
+
 Diese Bestimmungen gelten auch für uneheliche Blutsverwandte, sofern dieselben erbberechtigt sind.
 
 §4
@@ -139,7 +141,6 @@ Nr. 630
 3
 
 2
-
 Für die Entrichtung dieses Teiles der Steuer sind die Erben mit und neben dem Bedachten oder dessen Rechtsnachfolger solidarisch haftbar, jedoch nur bis auf den Betrag
 des Nachlasses. Dem Zahlenden bleibt das Regressrecht gewahrt.
 
@@ -162,7 +163,7 @@ Dieselbe ist mit Beginn der Nutzniessung fällig und vom Nutzniessungsguthaben i
 
 Ist jedoch der überlebende Ehegatte oder der überlebende eingetragene Partner Nutzniesser, wird die Erbschaftssteuer erst bezogen, wenn die Nutzniessung wegfällt. 5
 
-§ 9a6
+§ 9a 6
 1
 
 Die Steuerforderung wird mit Rechtskraft der Veranlagung fällig.
@@ -200,7 +201,7 @@ Die mit der Vornahme der amtlichen Inventarisation betraute Behörde ist dafür 
 Für die Steuerforderung samt Zins besteht in dem Umfang, in dem sie sich auf ein
 Grundstück bezieht, ein den eingetragenen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintragung im Grundbuch ab Eintritt des Erbfalls, jedoch höchstens für die Dauer von zwei Jahren seit Eintritt der Fälligkeit. 7
 
-§ 118
+§ 11 8
 1
 
 Von der Entrichtung der Erbschaftssteuer sind befreit:
@@ -247,12 +248,12 @@ Nr. 630
 
 5
 
-§ 1312
+§ 13 12
 § 14
 Jede Umgehung der Erbschaftssteuerpflicht hat den doppelten Bezug des entfallenen
 Steuerbetrages zur Folge.
 
-§ 1513
+§ 15 13
 1
 
 Die Erbschaftssteuern veranlagt die Gemeinde:
@@ -267,12 +268,13 @@ Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine 
 Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Erbschaftssteuern zuständige Stelle der Gemeinde der Gemeinderat.
 4
 
-Gegen die Veranlagung der Gemeinde ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+Gegen die Veranlagung der Gemeinde ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht 14 steht auch die Ermessenskontrolle zu.
 
 5
 
-Die Gemeinde hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des Kantons 14 und dem Regierungsstatthalter zuzustellen. Diese sind zur
+Die Gemeinde hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des Kantons 15 und dem Regierungsstatthalter zuzustellen. Diese sind zur
 Einsprache und zur Verwaltungsgerichtsbeschwerde befugt.
+
 6
 
 Die Rechtsmittelfristen betragen 30 Tage.
@@ -283,19 +285,20 @@ Der Regierungsrat erlässt die zur Vollziehung dieses Gesetzes dienenden Verordn
 2
 
 Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die
-unmittelbare Aufsicht über das Erbschaftssteuerwesen aus. 15
+unmittelbare Aufsicht über das Erbschaftssteuerwesen aus. 16
 12
+
 Aufgehoben durch § 1 des G über den Gebührenbezug vom 15. Mai 1945, in Kraft seit dem 1. Juli
 1945 (SRL Nr. 680).
 13
 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 14
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+15
 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007
 (G 2007 33), wurde in den §§ 15 und 16 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
-15
-Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden
-die Absätze 2–4 eingefügt.
 
 6
 
@@ -303,24 +306,24 @@ Nr. 630
 
 3
 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen
-und bestimmt die Steuerformulare. 16
+und bestimmt die Steuerformulare. 17
 4
 
-Erlässt sie einen Vorbescheid, ist dieser für die Veranlagungsbehörde verbindlich. 17
+Erlässt sie einen Vorbescheid, ist dieser für die Veranlagungsbehörde verbindlich. 18
 
 § 17
-Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 185918,
-§ 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 187919 und § 99 des Erziehungsgesetzes vom 29. November 189820 sowie die einschlägigen Bestimmungen des
-§ 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 1889 21 aufgehoben.
+Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 1859 19,
+§ 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 1879 20 und § 99 des Erziehungsgesetzes vom 29. November 1898 21 sowie die einschlägigen Bestimmungen des
+§ 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 1889 22 aufgehoben.
 
 § 18
 1
 
 Dieses Gesetz ist urschriftlich ins Staatsarchiv niederzulegen und – vorbehältlich einer
-allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung 22 und Vollziehung mitzuteilen.
+allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung 23 und Vollziehung mitzuteilen.
 2
 
-Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt. 23
+Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt. 24
 
 Luzern, 27. Mai 1908
 Im Namen des Grossen Rates
@@ -331,18 +334,21 @@ Die Sekretäre: C. Fischer, Frz. Jos. Lang
 
 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden
 die Absätze 2–4 eingefügt.
-17
 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden
 die Absätze 2–4 eingefügt.
 18
-G III 231 und Z II 341
+Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden
+die Absätze 2–4 eingefügt.
 19
-G VI 314
+G III 231 und Z II 341
 20
-G VIII 26
+G VI 314
 21
-G VII 102
+G VIII 26
 22
-Dieses Gesetz wurde am 4. Juni 1908 im Kantonsblatt veröffentlicht (K 1908 557). Die Referendumsfrist lief am 14. Juli 1908 unbenützt ab (K 1908 715).
+G VII 102
 23
+Dieses Gesetz wurde am 4. Juni 1908 im Kantonsblatt veröffentlicht (K 1908 557). Die Referendumsfrist lief am 14. Juli 1908 unbenützt ab (K 1908 715).
+24
 Das Gesetz wurde auf den 1. Oktober 1908 in Kraft erklärt (K 1908 715).
+17
