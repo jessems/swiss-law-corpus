@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130523-it-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 23 maggio 2013)
+del 16 maggio 2007 (Stato 1° giugno 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -222,7 +222,7 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione
-(UE) n. 196/2013, GU L 65 dell’ 8.3.2013, pag. 13.
+(UE) n. 482/2013, GU L 139 del 25.5.2013, pag. 6.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -258,12 +258,12 @@ Aggiornato dai n. I delle O dell’UFV del 29 dic. 2011 (RU 2012 375), del 16 ge
 (RU 2012 461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O
 dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
 giu. 2012 (RU 2012 3469), del 31 ott. 2012 (RU 2012 6011), del 19 nov. 2012 (RU 2012
-6435), del 16 nov. 2012 (RU 2012 6439), del 20 nov. 2012 (RU 2012 6603), del 29 nov.
-2012 (RU 2012 6883), del 12 dic. 2012 (RU 2012 7179), del 5 feb. 2013 (RU 2013 681),
-del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 4 apr. 2013
-(RU 2013 1065), del 10 apr. 2013 (RU 2013 1101), dal n. I cpv. 1 dell’O dell’UFV
-del 22 apr. 2013 (RU 2013 1263) e dal n. I dell’O dell’UFV del 21 mag. 2013, in vigore
-dal 23 mag. 2013 (RU 2013 1541).
+6435), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012 6883), del 12 dic.
+2012 (RU 2012 7179), del 5 feb. 2013 (RU 2013 681), del 28 feb. 2013 (RU 2013 801),
+del 26 mar. 2013 (RU 2013 1061), del 4 apr. 2013 (RU 2013 1065), del 10 apr. 2013
+(RU 2013 1101), dal n. I cpv. 1 dell’O dell’UFV del 22 apr. 2013 (RU 2013 1263), dai
+n. I delle O dell’UFV del 21 mag. 2013 (RU 2013 1541), del 14 mag. 2013 (RU 2013
+1363) e del 31 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1575).
 
 916.443.106
 
@@ -326,6 +326,16 @@ del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2013/161/UE, GU L 90 del 28.3.2013, pag. 99.
 
+5
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo dell’UE
+
 5. embrioni di bovini
 
 Decisione 2006/168/CE della Commissione, del
@@ -334,19 +344,9 @@ le disposizioni per la certificazione veterinaria relative
 all’importazione di embrioni di bovini nella Comunità e
 che abroga la decisione 2005/217/CE, GU L 57 del 28.2.2006,
 pag. 19;
-
-5
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo dell’UE
-
 modificata in ultimo dalla decisione di esecuzione
 2012/414/UE, GU L 194 del 21.7.2012, pag. 12.
+
 6. sperma di animali domestici della specie bovina
 
 Decisione di esecuzione 2011/630/UE della Commissione, del
@@ -410,12 +410,6 @@ parti di essi, nonché i requisiti di certificazione veterinaria ai
 fini dell’importazione nella Comunità, o del transito sul suo
 territorio, della carne dei leporidi selvatici, di alcuni mammiferi terrestri selvatici e dei conigli d’allevamento, GU L 39 del
 10.2.2009, pag. 12;
-modificato in ultimo dal regolamento di esecuzione
-(UE) n. 191/2013, GU L 62 del 6.3.2013, pag. 22.
-Decisione 2011/163/UE della Commissione, del
-16 marzo 2011, relativa all’approvazione dei piani presentati
-da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
-del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 
 6
 
@@ -427,6 +421,12 @@ Categoria
 
 Testo normativo dell’UE
 
+modificato in ultimo dal regolamento di esecuzione
+(UE) n. 191/2013, GU L 62 del 6.3.2013, pag. 22.
+Decisione 2011/163/UE della Commissione, del
+16 marzo 2011, relativa all’approvazione dei piani presentati
+da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
+del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2013/161/UE, GU L 90 del 28.3.2013, pag. 99.
 12. lumache, cosce di rana,
@@ -475,6 +475,16 @@ loro regioni sulla base del loro rischio di BSE, GU L 172 del
 modificata in ultimo dalla decisione di esecuzione
 2012/489/UE, GU L 231 del 28.8.2012, pag. 13.
 
+7
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo dell’UE
+
 14. latte e prodotti a base
 di latte
 
@@ -485,23 +495,13 @@ nell’Unione europea di latte crudo e prodotti a base di latte
 destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 300/2013, GU L 90 del 28.3.2013, pag. 71.
-
-7
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo dell’UE
-
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2013/161/UE, GU L 90 del 28.3.2013, pag. 99.
+
 15. pesci, molluschi, crostacei d’acquacoltura, prodotti
 di questi animali e animali
 acquatici ornamentali
@@ -716,7 +716,7 @@ Categoria
 Testo normativo dell’UE
 
 modificato in ultimo dal regolamento di esecuzione
-(UE) n. 196/2013, GU L 65 dell'8.3.2013, pag. 13.
+(UE) n. 482/2013, GU L 139 del 25.5.2013, pag. 6.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
 che stabilisce certificati semplificati per l’importazione di
 sperma della specie bovina e di carni fresche della specie
@@ -1014,19 +1014,21 @@ Categoria
 
 Testo normativo dell’UE
 
-modificato in ultimo dal regolamento (UE) n. 1064/2012,
-GU L 314 del 14.11.2012, pag. 13.
-Decisione 2003/779/CE della Commissione, del 31 ottobre
-2003, che stabilisce le norme di polizia sanitaria e di certificazione veterinaria per l’importazione di involucri di origine
-animale da paesi terzi, GU L 285 dell’1.11.2003, pag. 38;
+modificato in ultimo dal regolamento (UE) n. 56/2013,
+GU L 21 del 24.1.2013, pag. 3.
+Decisione 2003/779/CE della Commissione, del
+31 ottobre 2003, che stabilisce le norme di polizia sanitaria e
+di certificazione veterinaria per l’importazione di involucri
+di origine animale da paesi terzi, GU L 285 dell’1.11.2003,
+pag. 38;
 modificata in ultimo dalla decisione 2004/414/CE, GU L 151
 del 30.4.2004, pag. 64, rettificata nella GU L 208 del
 10.6.2004, pag. 56.
-Decisione 2007/453/CE della Commissione, del 29 giugno
-2007, che fissa la qualifica sanitaria con riguardo alla BSE di
-uno Stato membro, di un paese terzo o di una delle loro regioni
-sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
-pag. 84;
+Decisione 2007/453/CE della Commissione, del
+29 giugno 2007, che fissa la qualifica sanitaria con riguardo
+alla BSE di uno Stato membro, di un paese terzo o di una delle
+loro regioni sulla base del loro rischio di BSE, GU L 172 del
+30.6.2007, pag. 84;
 modificata in ultimo dalla decisione di esecuzione
 2012/489/UE, GU L 231 del 28.8.2012, pag. 13.
 21. sottoprodotti di origine
