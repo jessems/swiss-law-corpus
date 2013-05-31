@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3474/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/3475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (GPR)
-Vom 10. März 1992 (Stand 1. Januar 2013)
+Vom 10. März 1992 (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 59–65, 69 und 131 der Kantonsverfassung,
@@ -117,15 +117,15 @@ Der Gemeinderat kann das Wahlbüro nötigenfalls durch den Beizug von Hilfskräf
 § 9
 b) Vorsitz bei Gemeinderatswahlen
 1
-Bei Gemeinderatswahlen führt eine Friedensrichterin oder ein Friedensrichter den
-Vorsitz im Wahlbüro. *
+Bei Gemeinderatswahlen leitet eine gewählte Stimmenzählerin oder ein gewählter
+Stimmenzähler das Wahlbüro beziehungsweise die Durchführung der Wahl in Gemeinden mit Versammlungswahl. *
+1bis
+Die gewählten Stimmenzählerinnen und -zähler bestimmen den Vorsitz selber.
+Kommt keine Wahl zustande, wird die Leitung dem ältesten Mitglied übertragen. *
 2
-Sie oder er leitet die Verhandlung bei der Durchführung dieser Wahl in der Gemeindeversammlung. *
+…*
 3
-Sind alle Friedensrichterinnen oder Friedensrichter durch zwingende Gründe an
-der Ausübung des Amtes verhindert, bezeichnet das zuständige Departement die
-Friedensrichterin oder den Friedensrichter eines anderen Kreises als Vorsitzende
-oder Vorsitzenden. *
+…*
 § 10
 c) Entschädigung
 Die Mitglieder des Wahlbüros werden durch die Gemeinde entschädigt.
@@ -150,12 +150,13 @@ diese während der Woche vor einem Wahl- oder Abstimmungstag stattfindet.
 Der Gemeinderat hat die Urnenöffnungszeiten so festzulegen, dass sie den Gewohnheiten der Stimmberechtigten entgegenkommen. Er macht sie öffentlich bekannt.
 1
 
+§ 12a * 5. EDV-Programm
+Der Kanton erstellt für die Erfassung und Auswertung von Wahlen und Abstimmungen ein EDV-Programm. Der Regierungsrat kann den Gemeinden dessen Verwendung vorschreiben.
+1
+
 3
 
 131.100
-§ 12a * 5. EDV-Programm
-1
-Der Kanton erstellt für die Erfassung und Auswertung von Wahlen und Abstimmungen ein EDV-Programm. Der Regierungsrat kann den Gemeinden dessen Verwendung vorschreiben.
 § 12b * 6. Stimmregister für Auslandschweizerinnen und Auslandschweizer
 1
 Das Stimmregister für Auslandschweizerinnen und Auslandschweizer wird zentral
@@ -241,8 +242,8 @@ Bei kommunalen Abstimmungen hat die Zustellung der Vorlage mit dem gemeinderätl
 Abstimmungstag zu erfolgen. Der Regierungsrat kann diese Frist ausnahmsweise bis
 auf 10 Tage verkürzen. *
 3
-Die Stimm- und Wahlzettel sowie die Stimmrechtsausweise sind mindestens 10
-Tage vor dem Wahl- oder Abstimmungstermin zuzustellen.
+Die Stimm- und Wahlzettel sowie die Stimmrechtsausweise sind mindestens
+10 Tage vor dem Wahl- oder Abstimmungstermin zuzustellen.
 4
 Die Gemeinden sind verpflichtet, bei der Durchführung der Verhältniswahlverfahren (Einwohnerrat, Grosser Rat, Nationalrat) den Stimmberechtigten
 gleichzeitig in einem besonderen Umschlag je ein Flugblatt der an der Wahl beteiligten Parteien und politischen Gruppierungen unentgeltlich zuzustellen.
@@ -1116,8 +1117,8 @@ Staatsschreiber
 SIEBER
 
 Inkrafttreten: 1. Januar 1993 2)
-Angenommen in der Volksabstimmung vom 17. Mai 1992, 28. September 1997,
-21. Mai 2000.
+Angenommen in der Volksabstimmung vom 17. Mai 1992, 28. September 1997, 21.
+Mai 2000.
 
 1)
 2)
@@ -1490,6 +1491,10 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+15.01.2013
+15.01.2013
+15.01.2013
+15.01.2013
 
 Inkrafttreten
 01.01.2009
@@ -1528,6 +1533,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
 
 Element
 § 62b
@@ -1566,6 +1575,10 @@ Element
 § 9 Abs. 3
 § 27 Abs. 1, lit. 2., b)
 § 27 Abs. 1, lit. 3.
+§ 9 Abs. 1
+§ 9 Abs. 1bis
+§ 9 Abs. 2
+§ 9 Abs. 3
 
 Änderung
 eingefügt
@@ -1604,6 +1617,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2008 S. 477
@@ -1642,6 +1659,10 @@ AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2013/2-2
+AGS 2013/2-2
+AGS 2013/2-2
+AGS 2013/2-2
 
 25
 
@@ -1651,7 +1672,11 @@ AGS 2012/5-2
 Element
 § 1 Abs. 1
 § 9 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 1bis
 § 9 Abs. 2
+§ 9 Abs. 2
+§ 9 Abs. 3
 § 9 Abs. 3
 § 9 Abs. 3
 § 11
@@ -1707,19 +1732,19 @@ Element
 § 36 Abs. 1
 Titel 4.
 Titel 4.1.
-§ 40 Abs. 2
-§ 42 Abs. 3, lit. b)
-§ 42 Abs. 3, lit. c)
-§ 42 Abs. 3, lit. d)
 
 26
 
 Beschluss
 01.07.2008
 06.12.2011
+15.01.2013
+15.01.2013
 06.12.2011
+15.01.2013
 16.03.2010
 06.12.2011
+15.01.2013
 07.03.2000
 07.03.2000
 07.03.2000
@@ -1773,17 +1798,17 @@ Beschluss
 16.03.2010
 01.07.2008
 01.07.2008
-18.12.2001
-18.12.2001
-01.07.2008
-01.07.2008
 
 Inkrafttreten
 01.01.2009
 01.01.2013
+01.06.2013
+01.06.2013
 01.01.2013
+01.06.2013
 01.01.2012
 01.01.2013
+01.06.2013
 01.07.2000
 01.07.2000
 01.07.2000
@@ -1837,17 +1862,17 @@ Inkrafttreten
 01.01.2012
 01.01.2009
 01.01.2009
-01.01.2003
-01.01.2003
-01.01.2009
-01.01.2009
 
 Änderung
 geändert
 geändert
 geändert
+eingefügt
+geändert
+aufgehoben
 geändert
 geändert
+aufgehoben
 Titel geändert
 aufgehoben
 geändert
@@ -1901,17 +1926,17 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
 
 AGS Fundstelle
 AGS 2008 S. 477
 AGS 2012/5-2
+AGS 2013/2-2
+AGS 2013/2-2
 AGS 2012/5-2
+AGS 2013/2-2
 AGS 2010/5-3
 AGS 2012/5-2
+AGS 2013/2-2
 AGS 2000 S. 84
 AGS 2000 S. 84
 AGS 2000 S. 84
@@ -1965,13 +1990,13 @@ AGS 2000 S. 84
 AGS 2010/5-3
 AGS 2008 S. 477
 AGS 2008 S. 477
-AGS 2002 S. 339
-AGS 2002 S. 339
-AGS 2008 S. 477
-AGS 2008 S. 477
 
 131.100
 Element
+§ 40 Abs. 2
+§ 42 Abs. 3, lit. b)
+§ 42 Abs. 3, lit. c)
+§ 42 Abs. 3, lit. d)
 § 43 Abs. 1
 § 46 Abs. 1
 § 47
@@ -2010,6 +2035,10 @@ Titel 4.3.
 § 76 Abs. 6
 
 Beschluss
+18.12.2001
+18.12.2001
+01.07.2008
+01.07.2008
 07.03.2000
 07.03.2000
 07.03.2000
@@ -2048,6 +2077,10 @@ Beschluss
 18.12.2001
 
 Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2009
+01.01.2009
 01.07.2000
 01.07.2000
 01.07.2000
@@ -2088,6 +2121,10 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
 totalrevidiert
 Titel geändert
 geändert
@@ -2124,6 +2161,10 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2002 S. 339
+AGS 2002 S. 339
+AGS 2008 S. 477
+AGS 2008 S. 477
 AGS 2000 S. 84
 AGS 2000 S. 84
 AGS 2000 S. 84
