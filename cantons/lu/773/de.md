@@ -3,70 +3,79 @@ jurisdiction: "LU"
 number: "773"
 title: "Energiegesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/59480/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/59483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11256"
 format: "pdf"
 ---
 
 Nr. 773
 Energiegesetz
-vom 7. März 1989* (Stand 1. Januar 2009)
+vom 7. März 1989 (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 1987 1,
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+1 Allgemeine Bestimmungen
+§ 1
 
 Zweck
 Das Gesetz bezweckt die Einsparung von Energie, die Verminderung der Umweltbelastung bei der Anwendung von Energie und die Förderung des Einsatzes von erneuerbaren
 Energien.
+1
 
-§ 1a2
+§ 1a *
 
 Ziel
-Der Kanton Luzern verdoppelt in Koordination mit und in Abhängigkeit von den
-Massnahmen des Bundes gegenüber 2007 den Anteil der erneuerbaren Energien am Gesamtverbrauch auf dem Kantonsgebiet bis zum Jahr 2030. Er trifft dafür die in seinem
-Einflussbereich liegenden Massnahmen.
+Der Kanton Luzern verdoppelt in Koordination mit und in Abhängigkeit von den Massnahmen des Bundes gegenüber 2007 den Anteil der erneuerbaren Energien am Gesamtverbrauch auf dem Kantonsgebiet bis zum Jahr 2030. Er trifft dafür die in seinem Einflussbereich liegenden Massnahmen.
 1
 
 2
 
 Der Regierungsrat erlässt zur Umsetzung des in Absatz 1 formulierten Ziels ein Energiekonzept, welches für die getroffenen und die geplanten Massnahmen folgende Elemente umschreibt:
-– die Art der Massnahme,
-– die Ziele und Indikatoren auf der Leistungs- oder Wirkungsebene,
-– die zeitliche Planung und die Prioritäten,
-– die Federführung und Koordination,
-– die Kosten für den Kanton,
-* K 1989 517 und G 1989 220
+a.
+die Art der Massnahme,
+b.
+die Ziele und Indikatoren auf der Leistungs- oder Wirkungsebene,
+c.
+die zeitliche Planung und die Prioritäten,
+d.
+die Federführung und Koordination,
+e.
+die Kosten für den Kanton,
+f.
+das Monitoring und die Erfolgskontrolle.
 1
+
+*
+
 GR 1987 507
-2
-Eingefügt durch Änderung vom 3. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 245).
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+K 1989 517 | G 1989 220
 
 2
-–
 3
 
 Nr. 773
-das Monitoring und die Erfolgskontrolle.
-
 Der Regierungsrat passt das Konzept an, wenn die Zielerreichung gefährdet ist.
 
-§2
+§ 2
+
 Pflichten von Kanton, Gemeindeverbänden und Gemeinden
 Kanton, Gemeindeverbände und Gemeinden berücksichtigen in ihrer Rechtsetzungs-,
 Regierungs- und Verwaltungstätigkeit die Ziele dieses Gesetzes.
-§3
+1
+
+§ 3
 
 Begriff
-Als erneuerbare Energien im Sinne des Gesetzes gelten die Wasserkraft, die Energie aus
-Biomasse einschliesslich Holz, die Energie aus Müll, die Sonnenenergie einschliesslich
-die Umgebungswärme, die geothermische Energie und die Windenergie.
+Als erneuerbare Energien im Sinne des Gesetzes gelten die Wasserkraft, die Energie
+aus Biomasse einschliesslich Holz, die Energie aus Müll, die Sonnenenergie einschliesslich die Umgebungswärme, die geothermische Energie und die Windenergie.
+1
 
-§4
+§ 4
 
 Auskunftspflicht
 Wer energieverbrauchende Anlagen und Geräte herstellt, in Verkehr bringt oder betreibt, muss den Behörden die für den Vollzug dieses Gesetzes erforderlichen Auskünfte
@@ -77,8 +86,8 @@ erteilen, die notwendigen Unterlagen zur Verfügung stellen und den Zutritt zu d
 
 Die Geheimhaltungsinteressen der Betroffenen sind zu wahren.
 
-II. Zuständigkeiten
-§ 53
+2 Zuständigkeiten
+§ 5*
 
 Regierungsrat
 Der Regierungsrat kann Richtlinien des Bundes oder von Fachgremien, die den Zielsetzungen des Gesetzes entsprechen, für verbindlich erklären.
@@ -88,52 +97,49 @@ Der Regierungsrat kann Richtlinien des Bundes oder von Fachgremien, die den Ziel
 
 Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
-§ 64
+§ 6*
 
 Zuständiges Departement
-Das zuständige Departement führt die Aufsicht über den Vollzug der Energiepolitik und
-trifft die erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit beauftragt sind.
+Das zuständige Departement führt die Aufsicht über den Vollzug der Energiepolitik
+und trifft die erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit
+beauftragt sind.
+1
 
-3
-4
-
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
-
-Nr. 773
-
-3
-
-§ 75
+§ 7*
 
 Zuständige Dienststellen
 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen bearbeiten energiewirtschaftliche und energietechnische Fragen innerhalb der kantonalen
 Verwaltung. Sie koordinieren die Tätigkeiten des Kantons im Bereich der Energie. Sie
 sind Kontaktstelle zu den für die Energie zuständigen Bundesstellen, zu den Gemeinden,
 Fachschulen, privaten Fachorganisationen und zu den Unternehmungen der Energiewirtschaft.
+1
 
-§8
+Nr. 773
+
+3
+
+§ 8
 
 Einwohnergemeinden
 Die Einwohnergemeinden sind zuständig für Bewilligungen, soweit nicht kantonale
-Dienststellen damit beauftragt sind. 6
+Dienststellen damit beauftragt sind. *
 1
 
 2
 
 Sie bestimmen einen Energiebeauftragten, der die Tätigkeiten in der Gemeinde im Bereich der Energie koordiniert.
-
 3
 
 Sofern die Gemeinden in ihren rechtsetzenden Erlassen nichts anderes geregelt haben,
-ist die zuständige Stelle der Gemeinde der Gemeinderat. 7
+ist die zuständige Stelle der Gemeinde der Gemeinderat. *
 
-III. Energiesparmassnahmen
-§9
+3 Energiesparmassnahmen
+§ 9
 
 Wärmeisolation von Gebäuden, Ausnützung der Energie
 Die Mindestanforderungen an die Wärmeisolation von Gebäuden und die Ausnützung
-der Energie in Gesamtüberbauungen und Einzelbauten richten sich nach dem Planungsund Baugesetz 8.
+der Energie in Gesamtüberbauungen und Einzelbauten richten sich nach dem Planungsund Baugesetz2.
+1
 
 § 10
 
@@ -143,24 +149,11 @@ Alle vor 1982 erstellten, nicht ausschliesslich mit erneuerbarer Energie beheizt
 
 2
 
-Die Grobanalyse umfasst die Ermittlung der Energiekennzahl und der installierten spezifischen Heizleistung.
+Die Grobanalyse umfasst die Ermittlung der Energiekennzahl und der installierten
+spezifischen Heizleistung.
 3
 
 Der Kanton kann den Eigentümern finanzielle Beiträge an die Erstellung der Grobanalysen leisten, sofern die Gebäude tatsächlich saniert werden.
-
-5
-
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
-Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-8
-SRL Nr. 735
-6
-7
-
-4
-
-Nr. 773
 
 § 11
 
@@ -178,63 +171,58 @@ Der Regierungsrat erlässt weitere Vorschriften, insbesondere über Auslegung, D
 Die Vorschriften gelten für Neuanlagen und, soweit technisch möglich, für bestehende
 Anlagen, die wesentlich geändert oder erneuert werden.
 
+2
+
+SRL Nr. 735
+
+4
+
+Nr. 773
+
 § 12
-1
 
 Klima- und Lüftungsanlagen
-Der Einbau von Klima- und Lüftungsanlagen bedarf einer Bewilligung der Gemeinde. 9
+Der Einbau von Klima- und Lüftungsanlagen bedarf einer Bewilligung der Gemeinde. *
+1
 
 2
 
-Die Bewilligung wird nur erteilt, wenn ein Gebäude wegen seines Verwendungszwecks oder Standorts auf eine solche Anlage angewiesen und die Anlage mit Einrichtungen zur Wärmerückgewinnung versehen ist.
-
+Die Bewilligung wird nur erteilt, wenn ein Gebäude wegen seines Verwendungszwecks
+oder Standorts auf eine solche Anlage angewiesen und die Anlage mit Einrichtungen zur
+Wärmerückgewinnung versehen ist.
 3
 
 Bestehende Klima- und Lüftungsanlagen sind bei wesentlichen Änderungen oder Erneuerungen mit Einrichtungen zur Wärmerückgewinnung auszustatten.
-
 4
 
 Der Regierungsrat erlässt Vorschriften über technische Anforderungen an solche Anlagen.
 5
 
 Anlagen mit geringer Leistung werden von der Bewilligungspflicht befreit und benötigen keine Einrichtungen zur Wärmerückgewinnung. Sie sind vor ihrer Ausführung der
-Gemeinde zu melden. 10
+Gemeinde zu melden. *
 
 § 13
 
 Beheizte Schwimmbäder
 Die Erstellung und der Ersatz von Heizungen in Freiluft- und Hallenbädern bedürfen
-einer Bewilligung der Gemeinde. 11
+einer Bewilligung der Gemeinde. *
 1
 
 2
 
 Heizungen für Freiluftbäder werden nur bewilligt, wenn die Anlagen mit Sonnenenergie oder nicht anders nutzbarer Abwärme beheizt werden.
 3
+
 Heizungen für neue Hallenbäder werden nur bewilligt, wenn die Anlagen mit Einrichtungen zur Nutzung der Abwärme ausgestattet sind.
 4
 
 Bestehende Hallenbäder sind innert fünf Jahren nach Inkrafttreten dieses Gesetzes mit
 Einrichtungen zur Nutzung der Abwärme auszustatten.
 
-9
-
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-10
-11
-
-Nr. 773
-
-5
-
 § 14
 
 Heizungen im Freien
-Das Heizen offener baulicher Anlagen, wie Rampen, Passagen, Brücken und dergleichen, bedarf einer Bewilligung der Gemeinde. 12
-
+Das Heizen offener baulicher Anlagen, wie Rampen, Passagen, Brücken und dergleichen, bedarf einer Bewilligung der Gemeinde. *
 1
 
 2
@@ -245,28 +233,32 @@ gewährleistet ist. Dabei sind zumutbare Massnahmen für eine sparsame Energieve
 § 15
 
 Beschneiungsanlagen
-Bau und Betrieb von Beschneiungsanlagen bedürfen einer Bewilligung der Gemeinde. 13
+Bau und Betrieb von Beschneiungsanlagen bedürfen einer Bewilligung der Gemeinde. *
 1
 
 2
 
-... 14
+... *
 
 3
 
-... 15
+... *
 
-§ 16
+Nr. 773
+
+5
+
+§ 16 *
 
 Verbrauchsabhängige Wärmekostenverteilung
 Der Regierungsrat erlässt für zentral beheizte Neubauten mit mehr als sechs Wärmebezügern Vorschriften für den Einbau von Einrichtungen zur Ermittlung und Regulierung
-des Wärmeverbrauchs für Heizung und Warmwasser der einzelnen Bezüger. 16
+des Wärmeverbrauchs für Heizung und Warmwasser der einzelnen Bezüger.
 1
 
 2
 
 Die Wärmekosten sind zu einem angemessenen Teil nach dem tatsächlichen Verbrauch
-der einzelnen Bezüger abzurechnen. 17
+der einzelnen Bezüger abzurechnen.
 
 § 17
 
@@ -286,32 +278,12 @@ Die Elektrizitätsverteilwerke sind zur Abnahme von überschüssiger, dezentral 
 verpflichtet.
 1
 
-12
-
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-14
-Aufgehoben durch Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268).
-15
-Aufgehoben durch Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268).
-16
-Gemäss Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268), wurde Absatz 1
-neu gefasst, Absatz 2 aufgehoben und der bisherige Absatz 3 wurde neu zu Absatz 2.
-17
-Gemäss Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268), wurde Absatz 1
-neu gefasst, Absatz 2 aufgehoben und der bisherige Absatz 3 wurde neu zu Absatz 2.
-13
-
-6
-
-Nr. 773
-
 2
 
-Die Elektrizitätsverteilwerke vergüten dem Erzeuger die gelieferte Energie. Die Vergütung richtet sich nach dem Preis für qualitativ gleichwertige elektrische Energie, die das
-Werk anderweitig aus neueren einheimischen Anlagen beschaffen müsste.
-
+Die Elektrizitätsverteilwerke vergüten dem Erzeuger die gelieferte Energie. Die Vergütung richtet sich nach dem Preis für qualitativ gleichwertige elektrische Energie, die
+das Werk anderweitig aus neueren einheimischen Anlagen beschaffen müsste.
 3
+
 Um die Betriebssicherheit der elektrischen Versorgungsnetze zu gewährleisten, hat der
 Eigentümer der Energieerzeugungsanlage die Vorschriften des Bundes und der Elektrizitätsverteilwerke einzuhalten.
 
@@ -325,21 +297,26 @@ ist. Dabei sind nach Möglichkeit erneuerbare Energien zu verwenden.
 
 2
 
-Kanton und Gemeinden erlassen Weisungen über die Raumtemperaturen in ihren öffentlichen Gebäuden. 18
+Kanton und Gemeinden erlassen Weisungen über die Raumtemperaturen in ihren öffentlichen Gebäuden. *
 
-§ 2019
+§ 20 *
 
 Ausnahmen
 Die zuständigen Dienststellen können Ausnahmen zulassen, wenn die Einhaltung der
 Vorschriften dieses Gesetzes zu einer unzumutbaren Härte, einem unverhältnismässigen
 Erschwernis oder einem sinnwidrigen Ergebnis führt.
+1
 
-IV. Förderungsmassnahmen
+6
+
+Nr. 773
+
+4 Förderungsmassnahmen
 § 21
 
 Information, Beratung, Aus- und Weiterbildung
-Der Kanton fördert in Zusammenarbeit mit den Einwohnergemeinden und Fachverbänden die Information, Beratung und Ausbildung über eine sparsame und umweltschonende Energienutzung und die berufliche Weiterbildung von Fachleuten auf dem Gebiet
-des Energiewesens.
+Der Kanton fördert in Zusammenarbeit mit den Einwohnergemeinden und Fachverbänden die Information, Beratung und Ausbildung über eine sparsame und umweltschonende Energienutzung und die berufliche Weiterbildung von Fachleuten auf dem Gebiet des
+Energiewesens.
 1
 
 2
@@ -347,26 +324,18 @@ des Energiewesens.
 Der Regierungsrat kann zu diesem Zweck, soweit nötig, neutrale Auskunftsstellen für
 Energiefragen unterstützen.
 
-§ 2220
+§ 22 *
 
-18
-
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
-Aufgehoben durch Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001
-(G 2000 1).
-19
-20
-
-Nr. 773
-
-7
+…
 
 § 23
+
 Gebührenreduktion
-Private, kleine und umweltschonende Energieerzeugungsanlagen, die dem eigenen Betrieb dienen, können auf Gesuch hin ganz oder teilweise von den Konzessionsgebühren
-und weiteren Abgaben befreit werden.
-§ 2421
+Private, kleine und umweltschonende Energieerzeugungsanlagen, die dem eigenen
+Betrieb dienen, können auf Gesuch hin ganz oder teilweise von den Konzessionsgebühren und weiteren Abgaben befreit werden.
+1
+
+§ 24 *
 
 Energieforschung, Energienutzung
 Der Kanton fördert im Rahmen der verfügbaren Mittel in Zusammenarbeit mit den
@@ -379,62 +348,306 @@ Neben der Erstellung von Pilot- und Demonstrationsanlagen kann er dabei insbeson
 erneuerbaren Energien und Abwärme finanziell unterstützen.
 3
 
-... 22
+... *
 
 4
 
 Ausgaben für Massnahmen gemäss Absatz 2 setzen in der Regel die Gewährung finanzieller Mittel durch den Bund voraus.
 
-V. Schlussbestimmungen
+5 Schlussbestimmungen
 § 25
 
 Strafbestimmungen
 Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3
 und 5, 13 Absätze 1 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18
 Absatz 3 dieses Gesetzes und die entsprechenden Vollzugsvorschriften übertritt, wird
-mit Busse bis zu 20 000 Franken bestraft. 23
+mit Busse bis zu 20 000 Franken bestraft. *
 1
 
 2
 
 Anstiftung und Gehilfenschaft sind strafbar.
 
+Nr. 773
+
+7
+
 § 26
+
 Herstellung des rechtmässigen Zustandes
 Unabhängig von einer allfälligen Strafverfolgung hat die zuständige Instanz nach den
-Vorschriften des Verwaltungsrechtspflegegesetzes 24 für die Herstellung des rechtmässigen Zustandes zu sorgen.
+Vorschriften des Verwaltungsrechtspflegegesetzes 3 für die Herstellung des rechtmässigen Zustandes zu sorgen.
+1
 
-21
+§ 27 *
 
-Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
-Aufgehoben durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 367).
-Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
-Kraft seit dem 1. Januar 2007 (G 2006 277).
-24
+Rechtsmittel
+Alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse können innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht 4 angefochten
+werden.
+1
+
+§ 28
+
+Inkrafttreten
+Dieses Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum5.
+1
+
+3
+4
+
+5
+
 SRL Nr. 40
-22
-23
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+Dieses Gesetz wurde am 18. März 1989 im Kantonsblatt veröffentlicht (K 1989 517). Die Referendumsfrist lief am 17. Mai 1989 unbenützt ab.
 
 8
 
 Nr. 773
 
-§ 2725
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 1a
+§5
+§6
+§7
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 12 Abs. 1
+§ 12 Abs. 5
+§ 13 Abs. 1
+§ 14 Abs. 1
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 16
+§ 19 Abs. 2
+§ 20
+§ 22
+§ 24
+§ 24 Abs. 3
+§ 25 Abs. 1
+§ 27
 
-Rechtsmittel
-Alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse können innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden.
+Beschlussdatum
+07.03.1989
+03.03.2008
+19.01.2004
+19.01.2004
+19.01.2004
+19.01.2004
+19.03.2007
+19.03.2007
+19.03.2007
+19.03.2007
+19.03.2007
+19.03.2007
+08.05.2000
+08.05.2000
+08.05.2000
+19.01.2004
+19.01.2004
+22.11.1999
+22.11.1999
+14.06.2004
+11.09.2006
+19.01.2004
 
-§ 28
 Inkrafttreten
-Dieses Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum 26.
+01.01.1990
+01.01.2009
+01.04.2004
+01.04.2004
+01.04.2004
+01.04.2004
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2000
+01.08.2000
+01.08.2000
+01.04.2004
+01.04.2004
+01.01.2001
+01.01.2001
+01.01.2005
+01.01.2007
+01.04.2004
 
-Luzern, 7. März 1989
-Im Namen des Grossen Rates
-Der Präsident: Martin Senn
-Der Staatsschreiber: Viktor Baumeler
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 
-25
+Fundstelle G
+K 1989 517 | G 1989 220
+G 2008 245
+G 2004 137
+G 2004 137
+G 2004 137
+G 2004 137
+G 2007 108
+G 2007 108
+G 2007 108
+G 2007 108
+G 2007 108
+G 2007 108
+G 2000 268
+G 2000 268
+G 2000 268
+G 2004 137
+G 2004 137
+G 2000 1
+G 2000 1
+G 2004 367
+G 2006 277
+G 2004 137
 
-Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
-Dieses Gesetz wurde am 18. März 1989 im Kantonsblatt veröffentlicht (K 1989 517). Die Referendumsfrist lief am 17. Mai 1989 unbenützt ab.
-26
+Nr. 773
+
+9
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+07.03.1989
+22.11.1999
+22.11.1999
+08.05.2000
+08.05.2000
+08.05.2000
+19.01.2004
+19.01.2004
+19.01.2004
+19.01.2004
+19.01.2004
+19.01.2004
+19.01.2004
+14.06.2004
+11.09.2006
+19.03.2007
+19.03.2007
+19.03.2007
+19.03.2007
+19.03.2007
+19.03.2007
+03.03.2008
+
+Inkrafttreten
+01.01.1990
+01.01.2001
+01.01.2001
+01.08.2000
+01.08.2000
+01.08.2000
+01.04.2004
+01.04.2004
+01.04.2004
+01.04.2004
+01.04.2004
+01.04.2004
+01.04.2004
+01.01.2005
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2009
+
+Element
+Erlass
+§ 22
+§ 24
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 16
+§5
+§6
+§7
+§ 8 Abs. 1
+§ 19 Abs. 2
+§ 20
+§ 27
+§ 24 Abs. 3
+§ 25 Abs. 1
+§ 8 Abs. 3
+§ 12 Abs. 1
+§ 12 Abs. 5
+§ 13 Abs. 1
+§ 14 Abs. 1
+§ 15 Abs. 1
+§ 1a
+
+Änderung
+Erstfassung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Fundstelle G
+K 1989 517 | G 1989 220
+G 2000 1
+G 2000 1
+G 2000 268
+G 2000 268
+G 2000 268
+G 2004 137
+G 2004 137
+G 2004 137
+G 2004 137
+G 2004 137
+G 2004 137
+G 2004 137
+G 2004 367
+G 2006 277
+G 2007 108
+G 2007 108
+G 2007 108
+G 2007 108
+G 2007 108
+G 2007 108
+G 2008 245
