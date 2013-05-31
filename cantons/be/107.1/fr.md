@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.1"
 title: "Gesetz über die Information der Bevölkerung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129814/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/129822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23090"
 format: "pdf"
 ---
@@ -194,13 +194,16 @@ Art. 21
 l'information adaptée aux besoins des médias sur les activités des autorités cantonales.
 2 La législation peut prévoir des services d'information officiels spécifiques pour des secteurs déterminés.
 
-Art. 22
-7. Autorités judiciaires
-1 Les autorités judiciaires informent conformément aux prescriptions particulières énoncées dans la
+Art. 22 [Teneur du 20. 11. 2012]
+7. Autorités judiciaires et Ministère public
+1 Les autorités judiciaires et le Ministère public informent conformément aux prescriptions particulières
 
-présente loi ainsi que dans les lois et codes de procédure dans la mesure où aucun intérêt public ou privé
-prépondérant ne s'y oppose. L'article 29 est applicable par analogie.
-2 Elles désignent des services d'information ou nomment des responsables de l'information.
+énoncées dans la présente loi, les lois et codes de procédure ainsi que la loi du 11 juin 2009 sur
+l'organisation des autorités judiciaires et du Ministère public (LOJM) [RSB 161.1] dans la mesure où aucun
+intérêt public ou privé prépondérant ne s'y oppose. L'article 29 est applicable par analogie.
+2 Les tribunaux suprêmes informent le public sur leur jurisprudence. Les jugements sont en principe
+
+publiés sous une forme anonyme.
 3 Les journalistes accrédités sont informés en temps utile des dates des audiences et des affaires dont les
 
 autorités judiciaires ont à connaître.
@@ -226,9 +229,10 @@ d
 
 si la protection ou la mise en garde du public l'exigent.
 
-Art. 24
+Art. 24 [Teneur du 20. 11. 2012]
 9. Procédures closes
-Après la clôture d'une procédure, le public est informé des décisions lorsque
+1 Après la clôture d'une procédure, le public est informé des décisions lorsque
+
 a
 
 l'information présente un intérêt public;
@@ -241,6 +245,8 @@ c
 
 l'information est diffusée à des fins scientifiques.
 
+2 La diffusion d'autres informations, dans les limites de l'article 22, alinéa 2, est réservée.
+
 Art. 25
 10. Police
 1 Le Commandement de la police informe le public des incidents dont l'intérêt public commande qu'ils
@@ -249,9 +255,9 @@ soient rendus publics sans délai.
 2 Les prérogatives des autorités judiciaires dans les procédures d'enquête préliminaire et d'instruction
 
 sont réservées.
+
 Art. 26
 11. Autorités communales
-
 1 Les autorités communales informent sur les affaires communales dans la mesure où aucun intérêt
 
 public ou privé prépondérant ne s'y oppose.
@@ -323,10 +329,10 @@ Art. 31
 
 auprès des autorités du canton et des communes.
 2 Les réponses sont fournies aussi rapidement que possible.
+
 3 Il n'est pas perçu d'émolument pour ce type de demande.
 
 IV. Organisation
-
 1. Accréditation des journalistes
 Art. 32
 1. Canton
@@ -381,10 +387,10 @@ Art. 38
 2. Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 2 novembre 1993
+
 Au nom du Grand Conseil,
 le président: Bieri
 le chancelier: Nuspliger
-
 ACE no 1147 du 13 avril 1994: entrée en vigueur le 1er janvier 1995
 Appendice
 2.11.1993 L
@@ -399,3 +405,6 @@ ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
 31.3.2009 L
 ROB 09–146 (art. 28); L sur l'archivage (LArch); en vigueur dès le 1. 1. 2010
+20.11.2012 L
+ROB 13–23; L concernant la mise à jour de la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 6. 2013
