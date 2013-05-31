@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45847/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/45851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Produktenamen.
 
 1) BR 110.100
 
-01.01.2013
+01.06.2013
 
 1
 
@@ -119,7 +119,7 @@ vom 13. April 2010; am 1. Mai 2010 in Kraft getreten.
 
 2
 
-01.01.2013
+01.06.2013
 
 Verordnung zum Gesundheitsgesetz
 
@@ -169,7 +169,7 @@ Die Meldung hat folgende Angaben beziehungsweise Unterlagen zu umfassen:
 1) BR 500.000
 2) Fassung gemäss RB vom 28. Juni 2011; am 1. Juli 2011 in Kraft getreten.
 
-01.01.2013
+01.06.2013
 
 3
 
@@ -234,7 +234,7 @@ Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 
 4
 
-01.01.2013
+01.06.2013
 
 Verordnung zum Gesundheitsgesetz
 
@@ -291,7 +291,7 @@ Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 5) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und pflegebedürftigen
 Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
-01.01.2013
+01.06.2013
 
 5
 
@@ -352,7 +352,7 @@ Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 
 6
 
-01.01.2013
+01.06.2013
 
 Verordnung zum Gesundheitsgesetz
 b)
@@ -408,7 +408,7 @@ Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 4) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und pflegebedürftigen
 Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
-01.01.2013
+01.06.2013
 
 7
 
@@ -463,7 +463,7 @@ Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 
 8
 
-01.01.2013
+01.06.2013
 
 Verordnung zum Gesundheitsgesetz
 
@@ -513,7 +513,7 @@ Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 5) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
 1. Januar 2011 in Kraft getreten
 6) Neue Absatznummerierung als Folge der Einfügung von Absatz 6
-01.01.2013
+01.06.2013
 
 9
 
@@ -572,7 +572,7 @@ Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 
 10
 
-01.01.2013
+01.06.2013
 
 Verordnung zum Gesundheitsgesetz
 
@@ -621,7 +621,7 @@ Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 1. Januar 2011 in Kraft getreten
 4) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
 Januar 2011 in Kraft getreten
-01.01.2013
+01.06.2013
 
 11
 
@@ -686,7 +686,7 @@ Januar 2011 in Kraft getreten
 
 12
 
-01.01.2013
+01.06.2013
 
 Verordnung zum Gesundheitsgesetz
 
@@ -737,7 +737,7 @@ in Kraft getreten
 
 3) Fassung
 
-01.01.2013
+01.06.2013
 
 13
 
@@ -787,30 +787,19 @@ e) Manipulationen an der Wirbelsäule und am Bewegungsapparat vorzunehmen;
 f) amtliche Gutachten, Zeugnisse und Bescheinigungen auszustellen.
 14
 
-01.01.2013
+01.06.2013
 
 Verordnung zum Gesundheitsgesetz
 
-500.010
-
-Art. 31
-Die Bewilligung zur psychotherapeutischen Tätigkeit wird Bewerberinnen Psychothera
-/ Psychound Bewerbern ohne eidgenössisches Arztdiplom erteilt, wenn sie sich peutin
-therapeut;
-ausweisen über:
-Zulassungsa) einen Studienabschluss in Psychologie als Hauptfach oder in einer erfordernis
-entsprechenden Fächerverbindung an einer schweizerischen Universität. Das Gesundheitsamt kann in begründeten Fällen eine abweichende Grundausbildung anerkennen;
-b) eine auf einer wissenschaftlich anerkannten Psychotherapiemethode
-basierende Ausbildung, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt;
-c) die vertiefte Anwendung der gewählten Psychotherapiemethode auf
-die eigene Person sowie auf andere Personen unter fachlicher Kontrolle;
-d) ausreichende theoretische Kenntnisse im Gesamtbereich der Persönlichkeitsentwicklung und deren Störungen (einschliesslich des Kindes- und Jugendalters) auf wissenschaftlich anerkannten Grundlagen;
-e) eine den Gesamtbereich psychopathologischer Zustände des Erwachsenen- und/oder des Kindes- und Jugendalters umfassende praktische
-Tätigkeit. Sie kann Teil der psychotherapeutischen Ausbildung sein;
-f) 400 therapeutische Sitzungen.
 Art.
 
-32 1)
+31 1)
+
+Art.
+
+32 2)
+
+500.010
 
 Art. 33
 1
@@ -818,7 +807,7 @@ Die Tätigkeit als Osteopathin oder als Osteopath bedarf einer Bewilli- Ostheopa
 gung.
 2
 Die Berufsausübungsbewilligung als Osteopathin beziehungsweise Osteopath wird erteilt, wenn die Bewerberin beziehungsweise der Bewerber das
-interkantonale Diplom besitzt und die weiteren Voraussetzungen nach Artikel 30 des Gesundheitsgesetzes 2) erfüllt.
+interkantonale Diplom besitzt und die weiteren Voraussetzungen nach Artikel 30 des Gesundheitsgesetzes 3) erfüllt.
 
 3.
 
@@ -832,12 +821,31 @@ Die Stellvertretungsbewilligung wird bis zu einem Jahr erteilt.
 Die Bewilligung zur vorübergehenden Führung der Praxis einer verstorbenen Person wird bis zu einem Jahr erteilt.
 3
 Die Bewilligung kann verlängert werden.
-1) Aufgehoben gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
 
+4.
+
+RECHTE UND PFLICHTEN
+
+Art. 35
+Die kleinste Originalpackung bestimmt sich nach dem Arzneimittelkom- Arzneimittelabgabe durch
+pendium der Schweiz.
+Ärztinnen und
+Ärzte
+
+Art. 36
+Der kontinuierliche Notfalldienst ist gewährleistet, wenn eine Inhaberin Notfalldienst der
+beziehungsweise ein Inhaber eines eidgenössischen oder gesamtschweize- Apotheken
+risch anerkannten Diploms als Apothekerin oder Apotheker rund um die
+Uhr telefonisch erreichbar und die Medikamentenabgabe innert 30 Minuten sichergestellt ist.
+
+1) Aufgehoben
+
+gemäss Art. 11 der Verordnung über die Gebühren im
+Gesundheitsbereich, BR 500.100; am 1. Juni 2013 in Kraft getreten
+2) Aufgehoben gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
 2011 in Kraft getreten
-2) BR 500.000
-
-01.01.2013
+3) BR 500.000
+01.06.2013
 
 15
 
@@ -845,26 +853,10 @@ Die Bewilligung kann verlängert werden.
 
 Verordnung zum Gesundheitsgesetz
 
-4.
-Arzneimittelabgabe durch
-Ärztinnen und
-Ärzte
-Notfalldienst der
-Apotheken
-
-Art. 35
-Die kleinste Originalpackung bestimmt sich nach dem Arzneimittelkompendium der Schweiz.
-Art. 36
-Der kontinuierliche Notfalldienst ist gewährleistet, wenn eine Inhaberin
-beziehungsweise ein Inhaber eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms als Apothekerin oder Apotheker rund um die
-Uhr telefonisch erreichbar und die Medikamentenabgabe innert 30 Minuten sichergestellt ist.
-
 V.
 Übergangsbestimmungen 2)
 
 Naturheilkunde
-
-RECHTE UND PFLICHTEN
 
 Schlussbestimmungen 1)
 
@@ -880,6 +872,23 @@ erfüllen.
 Art. 38
 Personen, die vor dem 1. April 2006 gestützt auf die Reglemente oder Statuten des shp, der SBO-TCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen gemäss Artikel 27 erteilt.
 
+V. 3)
+Dienste der
+häuslichen Pflege
+und Betreuung
+Aufhebung
+bisherigen
+Rechts,
+Inkrafttreten
+
+Art. 38a 4)
+Die Vorgabe von Artikel 13a ist bis 31. Dezember 2013 zu erfüllen.
+Art. 39
+1
+Die Verordnung zum Gesundheitsgesetz vom 28. März 2006 5) wird aufgehoben.
+2
+Diese Verordnung tritt am 1. Januar 2009 in Kraft.
+
 1) Einfügung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
 
 Krankenpflege und der Betreuung von betagten und pflegebedürftigen
@@ -887,41 +896,14 @@ Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 2) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und pflegebedürftigen
 Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+3) Aufgehoben gemäss Art. 35b der Verordnung zum Gesetz über die Förderung
+der Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+4) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+5) AGS 2006, KA 1173, AGS 2008, KA 441 und AGS 2008, KA 1602
 
 16
 
-01.01.2013
-
-Verordnung zum Gesundheitsgesetz
-
-500.010
-
-V. 1)
-Art. 38a 2)
-Die Vorgabe von Artikel 13a ist bis 31. Dezember 2013 zu erfüllen.
-
-Dienste der
-häuslichen Pflege
-und Betreuung
-
-Art. 39
-1
-Die Verordnung zum Gesundheitsgesetz vom 28. März 2006 3) wird auf- Aufhebung
-bisherigen
-gehoben.
-Rechts,
-2
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2009 in Kraft.
-
-1) Aufgehoben gemäss Art. 35b der Verordnung zum Gesetz über die Förderung
-
-der Krankenpflege und der Betreuung von betagten und pflegebedürftigen
-Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
-2) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
-Krankenpflege und der Betreuung von betagten und pflegebedürftigen
-Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
-3) AGS 2006, KA 1173, AGS 2008, KA 441 und AGS 2008, KA 1602
-01.01.2013
-
-17
+01.06.2013
