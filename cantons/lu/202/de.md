@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "202"
 title: "Verordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/56124/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/56125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10570"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 202
 Verordnung
 über die Stiftungsaufsicht
-vom 25. September 2001* (Stand 1. Januar 2006)
+vom 25. September 2001* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 98 Absatz 2b des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 1,
@@ -58,7 +58,7 @@ Das Handelsregisteramt leitet einen Satz der Stiftungsunterlagen an die von ihm 
 Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt das Handelsregisteramt
 Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt
 die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet
-das Handelsregisteramt die Angelegenheit dem Obergericht zum Entscheid. 4
+das Handelsregisteramt die Angelegenheit dem Kantonsgericht 4 zum Entscheid. 5
 
 §3
 
@@ -67,13 +67,13 @@ Aufgaben der Aufsichtsbehörde
 1
 
 Die Aufsichtsbehörde prüft
-a. die Organisation (Art. 83 ZGB 5),
+a. die Organisation (Art. 83 ZGB 6),
 b. die Vermögensverwendung (Art. 84 Abs. 2 und 84a ZGB),
 c. die Anlage des Stiftungsvermögens nach den Grundsätzen einer soliden Kapitalanlage, namentlich der Sicherheit, der Rendite, des Risikoausgleichs und der Liquidität,
 d. die Übereinstimmung der vom Stiftungsrat erlassenen Statuten und Reglemente mit
 der Stiftungsurkunde,
 e. die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle zu
-bezeichnen (Art. 83a Abs. 4 ZGB). 6
+bezeichnen (Art. 83a Abs. 4 ZGB). 7
 2
 
 Sie beschliesst Urkundenänderungen von untergeordneter Bedeutung wie insbesondere
@@ -94,17 +94,17 @@ d. Entscheide der Stiftungsorgane aufheben oder ändern,
 e. Stiftungsorgane ermahnen, verwarnen oder abberufen,
 f. eine kommissarische Verwaltung einsetzen,
 g. die Anordnung einer Verwaltungsbeistandschaft (Art. 393 Ziff. 4 ZGB) beantragen,
-h. Vollstreckungsmassnahmen nach § 211 ff. des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 7 verfügen.
-
+h. Vollstreckungsmassnahmen nach § 211 ff. des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 8 verfügen.
 4
-
-Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
-SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
-7
-SRL Nr. 40
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 5
+Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
 6
+SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+7
+Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
+8
+SRL Nr. 40
 
 Nr. 202
 
@@ -113,14 +113,14 @@ Nr. 202
 2
 Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit vom Stiftungsrat Auskunft und die Herausgabe sachdienlicher Unterlagen verlangen.
 
-§ 58
+§ 59
 
 III. Aufgaben des Stiftungsrates
 §6
 
 Rechnungsablage
 Der Stiftungsrat legt der Aufsichtsbehörde jährlich innert sechs Monaten nach Ablauf
-des Rechnungsjahres die Rechnung ab. 9
+des Rechnungsjahres die Rechnung ab. 10
 1
 
 2
@@ -130,7 +130,7 @@ a. die Jahresrechnung (Bilanz und Betriebsrechnung),
 b. der Bericht der Revisionsstelle, sofern eine solche eingesetzt ist,
 c. der Bericht über die Tätigkeit der Stiftung,
 d. das Genehmigungsprotokoll des Stiftungsrates,
-e. allfällige weitere von der Aufsichtsbehörde einverlangte Unterlagen und Auskünfte. 10
+e. allfällige weitere von der Aufsichtsbehörde einverlangte Unterlagen und Auskünfte. 11
 3
 
 Sofern es die Verhältnisse erfordern, kann die Aufsichtsbehörde den Bericht einer anerkannten Kontrollstelle verlangen.
@@ -154,12 +154,12 @@ Mitteilungspflicht
 
 Über neu erlassene oder geänderte Statuten und Reglemente sowie die Wahl von Mitgliedern der Organe ist die Aufsichtsbehörde sofort zu informieren.
 
-8
+9
 Aufgehoben durch Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006
 (G 2005 404).
-9
-Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
 10
+Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
+11
 Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
 
 4
@@ -167,14 +167,14 @@ Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 200
 Nr. 202
 
 IV. Änderung und Umwandlung der Stiftung
-§ 9 11
+§ 9 12
 
 Zuständige Behörde
 
 Die ZBSA ist zuständig für die Änderung der Organisation oder des Zwecks einer Stiftung (Art. 85, 86 Abs. 1 und 86a ZGB) sowie für die Feststellung der Unerreichbarkeit
 des Zwecks (Art. 88 Abs. 1 ZGB).
 
-§ 10 12
+§ 10 13
 
 Entscheide
 
@@ -210,12 +210,12 @@ VI. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über die Aufsicht über die Stiftungen vom 19. November 1973 13 wird
+Die Verordnung über die Aufsicht über die Stiftungen vom 19. November 1973 14 wird
 aufgehoben.
 
-11
 12
 13
+14
 
 Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
 Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
