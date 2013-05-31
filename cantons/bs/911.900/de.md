@@ -1,85 +1,154 @@
 ---
 jurisdiction: "BS"
 number: "911.900"
-title: "Grossratsbeschluss betreffend Verpachtung von Familiengärten"
+title: "Gesetz über Freizeitgärten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/15979/de"
+version: "2013-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/911.900/versions/2609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3729"
-format: "pdf"
+format: "lexwork"
 ---
 
-Verpachtung von Familiengärten: GRB
-
 911.900
 
-Grossratsbeschluss betreffend
-Verpachtung von Familiengärten
-Vom 16. November 1994
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst:
-Pachtverträge
-§ 1.
-1. Die Abteilung für Stadtgärtnerei und Friedhöfe schliesst langfristige Pachtverträge über Grundstücke ab, die sich zur Anlegung
-von Familiengärten eignen.
-2. Diese verpachtet sie hauptsächlich an im Kanton Basel-Stadt
-wohnhafte Familien in der Reihenfolge ihrer Anmeldungen und
-unter Berücksichtigung ihrer Wohnquartiere.
-Kündigung infolge Umnutzung von Gartenarealen
-§ 2.
-1. Müssen Gartenareale oder Teile davon aus zwingenden Gründen
-einer anderen Nutzung zugeführt werden, so sollen die Kündigungen vor dem 31. Dezember auf Ende des nächsten Jahres erfolgen.
-2. Den Pächterinnen und Pächtern wird ein angemessener Ersatz
-oder eine Entschädigung angeboten.
-Familiengärtner-Vereine
-§ 3.
-1. Mit Vertragsabschluss wird der Pächter oder die Pächterin Mitglied desjenigen Familiengärtner-Vereins (FGV), in dem sämtliche Mitglieder des/der betreffenden Areals/Areale zusammengeschlossen sind.
-2. Die Vereinigungen sind zuständig für die Organisation und Durchführung jener Aufgaben, welche von den einzelnen Pächterinnen
-und Pächtern allein nicht erfüllt werden können; insbesondere betrifft dies Erstellung und Unterhalt von Wegen, Einfriedigungen
-und Arealbewachung in Erntezeiten.
-3. Die Vereinigungen sind ermächtigt, von sämtlichen Mitgliedern
-einen jährlichen Mitgliederbeitrag für die Finanzierung der ihnen
-übertragenen Aufgaben zu erheben.
-Naturnahe Gartenpflege
-§ 4. Die Pächterinnen und Pächter verpflichten sich zu einer naturnahen Gartenpflege.
+Gesetz über Freizeitgärten
 
-1
-1. 1. 2009 81
+Vom 19. Dezember 2012 (Stand 1. Juni 2013)
 
-911.900
+Der Grosse Rat des Kantons Basel-Stadt,
 
-Landwirtschaft / Forstwesen / Familiengärten
+nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 12.1036.01 vom 3. Juli 2012 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 12.1036.02 vom 20. November 2012,
 
-Staatliche Kommission für Familiengärten
-§ 5.1)
-1. Die Aufsicht über die Familiengärten wird von der Staatlichen
-Kommission für Familiengärten wahrgenommen.
-2. Sie besteht aus 7 Mitgliedern und wird vom Regierungsrat auf
-seine Amtsdauer gewählt. Den Vorsitz hat der Vorsteher oder die
-Vorsteherin des zuständigen Departements. 3 Mitglieder werden
-auf Vorschlag des Zentralverbandes der Basler FamiliengärtnerVereine gewählt.
-3. Der Kommission sind insbesondere folgende Aufgaben übertragen:
-– Festsetzung der Pachtzinse und Entschädigungen bei Kündigung durch die Abteilung für Stadtgärtnerei und Friedhöfe;
-– Erlass einer Familiengarten-Ordnung, enthaltend Vorschriften
-über Anlegung, Bepflanzung und Unterhalt der Familiengärten;
-– Genehmigung der Höhe der Mitgliederbeiträge der Familiengärtner-Vereine;
-– Behandlung von Rekursen gegen Entscheide der Abteilung für
-Stadtgärtnerei und Friedhöfe.
-4. Die Kommission beauftragt die Abteilung für Stadtgärtnerei und
-Friedhöfe mit der Durchsetzung der von ihr erlassenen Bestimmungen. Bei groben Verstössen ist die Abteilung für Stadtgärtnerei und Friedhöfe berechtigt, Pächterinnen und Pächtern, welche
-die Vorschriften nicht einhalten, das gepachtete Land sofort und
-ohne Entschädigung zu entziehen.
-Ausführungsbestimmungen
-§ 6. Der Regierungsrat kann weitere Ausführungsbestimmungen erlassen.
-Schlussbestimmungen und Inkrafttreten
-§ 7. Der Grossratsbeschluss betreffend Verpachtung von Pflanzland
-an Kleingärtner vom 9. Juli 1931 wird aufgehoben.
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
-Der Regierungsrat bestimmt das Inkrafttreten dieses Grossratsbeschlusses.2)
+beschliesst:
 
-1)
+# I. Schutz der Freizeitgärten
 
-§ 5 Ziff. 2 in der Fassung von Abschn. II. 26. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-2)
-Wirksam seit 11. 1. 1995.
+###### § 1 Anwendungsbereich
 
-2
+<sup>1</sup> Die Bestimmungen der §§ 1–5 sind anwendbar auf Freizeitgartenareale, welche vom Kanton oder von den Gemeinden Bettingen und Riehen innerhalb und ausserhalb des Kantonsgebiets bereitgestellt werden.
+
+###### § 2 Grundsätze
+
+<sup>1</sup> Kanton und Gemeinden sorgen für die Bereitstellung und langfristige Sicherung eines genügenden Angebots an Freizeitgärten innerhalb und ausserhalb des Kantonsgebiets für die im Kanton wohnhafte Bevölkerung.
+
+<sup>2</sup> Insgesamt sollen Freizeitgartenareale im Umfang von mindestens 82 Hektaren zur Verfügung stehen, davon wenigstens 40 Hektaren auf Stadtgebiet.
+
+<sup>3</sup> Freizeitgärten sollen sich in Wohnortnähe befinden.
+
+###### § 3 Schutzmassnahmen
+
+<sup>1</sup> Die Bereitstellung und langfristige Sicherung der Freizeitgartenareale werden insbesondere gewährleistet durch:
+
+- a) die kommunale Nutzungsplanung, insbesondere durch Zuweisung der Areale in eine spezielle Nutzungszone;
+- b) Abschluss langfristiger Nutzungsverträge;
+- c) Erwerb geeigneter Gebiete.
+
+<sup>2</sup> Gartenareale auf Stadtgebiet sind in der Regel zonenrechtlich zu schützen.
+
+###### § 4 Aufwertung der bestehenden Areale
+
+<sup>1</sup> Bestehende Freizeitgartenareale sollen mit geeigneten Massnahmen qualitativ aufgewertet werden, insbesondere dadurch, dass sie mit öffentlichen Grünflächen und Freizeitangeboten verbunden werden.
+
+###### § 5 Aufhebung von Freizeitgärten
+
+<sup>1</sup> Müssen Gartenareale oder Teile davon aus überwiegenden öffentlichen Interessen, beispielsweise zur Aufwertung im Sinne des § 4, oder aus zwingenden Gründen, aufgehoben werden, ist der betroffenen Pächterin oder dem betroffenen Pächter ein Ersatzgarten in gleicher Qualität anzubieten.
+
+<sup>2</sup> Nachträglich unnütz gewordene Aufwendungen und Investitionen der Pächterinnen und Pächter sind angemessen zu entschädigen.
+
+## II. Verpachtung der Freizeitgärten durch den Kanton
+
+## 1. Verpachtung innerhalb des Kantons
+
+###### § 6 Pachtverträge
+
+<sup>1</sup> Die Abgabe von Freizeitgärten durch das zuständige Amt erfolgt über langfristige Pachtverträge.
+
+<sup>2</sup> Freizeitgärten werden hauptsächlich an im Kanton wohnhafte Personen in der Reihenfolge ihrer Anmeldungen und unter Berücksichtigung ihrer Wohnquartiere abgegeben.
+
+<sup>3</sup> Das zuständige Departement legt fest, unter welchen Bedingungen Gärten an Personen verpachtet werden können, welche nicht oder nicht mehr im Kanton wohnhaft sind.
+
+###### § 7 Freizeitgarten-Vereine
+
+<sup>1</sup> Die Pachtvergabe erfolgt mit der Auflage, dass die einzelnen Pächter und Pächterinnen sich in Freizeitgarten-Vereinen zusammenschliessen und organisieren.
+
+<sup>2</sup> In der Regel ist für jedes Freizeitgartenareal je ein separater Verein zu gründen.
+
+<sup>3</sup> Die Vereinsstatuten müssen vorsehen, dass jede Person, die im betreffenden Areal einen Freizeitgarten pachtet, mit Abschluss des Pachtvertrags Mitglied des Vereins wird und dass diese Mitgliedschaft mit Beendigung des Pachtvertrags endet.
+
+<sup>4</sup> Im Übrigen müssen die Vereine sich geeignete Statuten geben, um gewährleisten zu können, dass ihre Mitglieder die von der Freizeitgartenkommission erlassenen Reglemente einhalten. Die Freizeitgartenkommission kann den Vereinen weitere Aufgaben zuweisen.
+
+###### § 8 Pächterinnen und Pächter
+
+<sup>1</sup> Die Pächterinnen und Pächter sind verpflichtet, die von der Freizeitgartenkommission erlassenen Reglemente einzuhalten.
+
+###### § 9 Entzug des gepachteten Landes
+
+<sup>1</sup> Bei groben Verstössen kann den Pächterinnen und Pächtern, welche die Vorschriften nicht einhalten, das gepachtete Land sofort und ohne Entschädigung entzogen werden.
+
+###### § 10 Kündigung der Pachtverträge
+
+<sup>1</sup> Werden gemäss § 5 Freizeitgärten aufgehoben, haben die Kündigungen der Pachtverträge in der Regel vor dem 31. Dezember auf Ende des nächsten Jahres zu erfolgen.
+
+<sup>2</sup> Pächterinnen und Pächtern, welche auf einen Ersatzgarten verzichten, kann eine angemessene Entschädigung bezahlt werden.
+
+###### § 11 Freizeitgartenkommission
+
+<sup>1</sup> Die Freizeitgartenkommission besteht aus 7 Mitgliedern. Die Vorsteherin oder der Vorsteher des zuständigen Departements sowie die Leiterin oder der Leiter des zuständigen Amtes gehören ihr von Amtes wegen an. Die restlichen Mitglieder werden vom Regierungsrat auf seine Amtsdauer gewählt, drei davon auf Vorschlag des Zentralverbandes der Basler Freizeitgarten-Vereine.
+
+<sup>2</sup> Den Vorsitz hat die Vorsteherin oder der Vorsteher des zuständigen Departements. Sie oder er kann den Vorsitz ausser bei der Behandlung von Rekursen der Leiterin oder dem Leiter des zuständigen Amtes übertragen.
+
+<sup>3</sup> Der Freizeitgartenkommission kommen insbesondere folgende Aufgaben zu:
+
+- a) Aufsicht über die Freizeitgärten;
+- b) Festsetzung der Pachtzinsen und Entschädigungen bei Kündigung durch das zuständige Amt;
+- c) Erlass von Reglementen mit Vorschriften insbesondere über Anlegung, Bepflanzung und Unterhalt der Freizeitgärten;
+- d) Festlegung der Aufgaben der Freizeitgarten-Vereine;
+- e) Behandlung von Rekursen gegen Entscheide des zuständigen Amtes.
+
+###### § 12 Das zuständige Amt
+
+<sup>1</sup> Das zuständige Amt sorgt für die Durchsetzung der Bestimmungen dieses Abschnitts sowie der von der Freizeitgartenkommission erlassenen Reglemente und erlässt die hierzu notwendigen Verfügungen.
+
+###### § 13 Rechtsweg
+
+<sup>1</sup> Gegen Verfügungen des zuständigen Amtes kann Rekurs an die Freizeitgartenkommission erhoben werden.
+
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt.
+
+## 2. Verpachtung ausserhalb des Kantonsgebiets
+
+###### § 14 Analoge Regelung
+
+<sup>1</sup> Das zuständige Amt trifft die notwendigen vertraglichen Abmachungen, um die Verpachtung von Gärten ausserhalb des Kantonsgebiets, insbesondere die Rechte und Pflichten der Pächterinnen und Pächter, soweit möglich analog zur Verpachtung innerhalb des Kantonsgebiets zu regeln.
+
+# III. Verpachtung der Freizeitgärten durch die Gemeinden
+
+###### § 15 Die Gemeinden
+
+<sup>1</sup> Die Gemeinden regeln die Verpachtung der von ihnen zur Verfügung gestellten Gärten, die Zuständigkeiten sowie den gemeindeinternen Rechtsweg selbst.
+
+# IV. Ausführungs- und Schlussbestimmungen
+
+###### § 16 Ausführungsbestimmung
+
+<sup>1</sup> Der Regierungsrat kann Ausführungsbestimmungen zu diesem Gesetz erlassen.
+
+Schlussbestimmung
+
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^1] Auf den gleichen Zeitpunkt wird der Grossratsbeschluss betreffend Verpachtung von Familiengärten vom 16. November 1994 aufgehoben.
+
+KB 22.12.2012
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.12.2012 | 01.06.2013 | Erlass | Erstfassung | KB 22.12.2012 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.12.2012 | 01.06.2013 | Erstfassung | KB 22.12.2012 |
+
+[^1]: Wirksam seit 1. 6. 2013.
