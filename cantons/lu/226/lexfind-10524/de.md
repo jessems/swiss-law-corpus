@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "226"
 title: "Verordnung über die Organisation des Grundbuchwesens"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55877/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/55879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10524"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 226
 Verordnung
 über die Organisation des Grundbuchwesens
 (Kantonale Grundbuchverordnung)
-vom 17. Dezember 2010* (Stand 1. Januar 2011)
+vom 17. Dezember 2010* (Stand 1. Juni 2013)
 
 Das Obergericht des Kantons Luzern,
 gestützt auf die §§ 10 und 31 des Grundbuch-Gesetzes vom 14. Juli 1930 1 und § 56 Absatz 2 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und
@@ -119,11 +119,11 @@ Der Leiter oder die Leiterin Grundbuch leitet das Grundbuchwesen und übt die un
 2
 Nebst den Aufgaben gemäss § 40 der Verordnung zum Gesetz über die Organisation
 der Gerichte und Behörden in Zivil- und Strafverfahren vom 17. Dezember 2010 3 obliegen ihm insbesondere
-a. das Verfassen von Stellungnahmen zu den vom Obergericht vorgelegten Beschwerden und Anfragen grundbuchrechtlicher Natur,
+a. das Verfassen von Stellungnahmen zu den vom Kantonsgericht 4 vorgelegten Beschwerden und Anfragen grundbuchrechtlicher Natur,
 b. die Beantwortung allgemein interessierender Anfragen von Notaren, Amtsstellen
 und Privaten,
 c. die Beaufsichtigung der Beauftragten für die dinglichen Rechte (§ 69 Kantonale
-Landwirtschaftsverordnung vom 3. November 1998 4),
+Landwirtschaftsverordnung vom 3. November 1998 5),
 d. die Erarbeitung von grundbuchbezogenen Vernehmlassungen und Botschaften.
 
 §8
@@ -146,12 +146,14 @@ f. die Durchführung der förmlichen Amtsübergabe bei Wechseln von Grundbuchver
 
 Nicht zum Aufgabenbereich des Leiters oder der Leiterin Grundbuch gehört die Prüfung der dem Grundbuchamt eingesandten Pfandtitel. Diese Kontrollen werden, soweit
 erforderlich, durch die Grundbuchverwalterinnen und -verwalter vorgenommen.
-
 3
-4
 
 SRL Nr. 262 (G 2010 415)
+Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den
+§§ 7–10 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+5
 SRL Nr. 903
+4
 
 4
 
@@ -159,7 +161,7 @@ Nr. 226
 
 4
 Für den technischen Betrieb und die Sicherheit des informatisierten Grundbuchs sorgt
-das Obergericht. Es hört den Leiter oder die Leiterin Grundbuch vor wichtigen Entscheidungen an.
+das Kantonsgericht. Es hört den Leiter oder die Leiterin Grundbuch vor wichtigen Entscheidungen an.
 
 §9
 
@@ -178,12 +180,11 @@ Er oder sie hört vorher die Geschäftsleitung an.
 
 Er oder sie ist für die Nachführung des Stichwortverzeichnisses der Dienstbarkeiten,
 Grundlasten, Anmerkungen und Vormerkungen verantwortlich. Er oder sie legt alle
-Nachführungen periodisch dem Obergericht zur Genehmigung vor.
+Nachführungen periodisch dem Kantonsgericht zur Genehmigung vor.
 4
 
-Er oder sie kann Weisungen mit Aussenwirkung erlassen. Diese sind vom Obergericht
-zu genehmigen. Die Genehmigung wird als Ergebnis einer vorläufigen Prüfung verstanden; der Entscheid des Obergerichts in einem konkreten Beschwerdeverfahren oder der
-Erlass von Weisungen durch das Obergericht selber bleiben vorbehalten.
+Er oder sie kann Weisungen mit Aussenwirkung erlassen. Diese sind vom Kantonsgericht zu genehmigen. Die Genehmigung wird als Ergebnis einer vorläufigen Prüfung
+verstanden; der Entscheid des Kantonsgerichtes in einem konkreten Beschwerdeverfahren oder der Erlass von Weisungen durch das Kantonsgericht selber bleiben vorbehalten.
 
 § 10
 
@@ -191,16 +192,16 @@ Berichterstattung
 
 1
 
-Der Leiter oder die Leiterin Grundbuch erstattet dem Obergericht jährlich Bericht über
-seine oder ihre Tätigkeiten und Feststellungen sowie über die abgegebenen Instruktionen.
-
+Der Leiter oder die Leiterin Grundbuch erstattet dem Kantonsgericht jährlich Bericht
+über seine oder ihre Tätigkeiten und Feststellungen sowie über die abgegebenen Instruktionen.
 2
 
-Er oder sie erstattet auf Verlangen des Obergerichts oder nach eigenem Ermessen auch
-Zwischenberichte.
+Er oder sie erstattet auf Verlangen des Kantonsgerichtes oder nach eigenem Ermessen
+auch Zwischenberichte.
 3
 
-Das Obergericht orientiert den Leiter oder die Leiterin Grundbuch über seine Rechtsprechung im Gebiet der fachlichen Aufsicht über die Grundbuchämter.
+Das Kantonsgericht orientiert den Leiter oder die Leiterin Grundbuch über seine
+Rechtsprechung im Gebiet der fachlichen Aufsicht über die Grundbuchämter.
 
 b. Stellvertretender Leiter oder stellvertretende Leiterin Grundbuch
 
@@ -225,7 +226,7 @@ III. Schlussbestimmungen
 Aufhebung eines Erlasses
 
 Das Reglement für das Grundbuchinspektorat des Kantons Luzern vom 22. September
-2005 5 wird aufgehoben.
+2005 6 wird aufgehoben.
 
 § 13
 
@@ -238,6 +239,6 @@ Im Namen des Obergerichts
 Der Präsident: Kurt Boesch
 Die Generalsekretärin: Ruth Aregger
 
-5
+6
 
 G 2005 364 (SRL Nr. 230)
