@@ -3,167 +3,292 @@ jurisdiction: "LU"
 number: "652"
 title: "Gesetz betreffend die teilweise Abänderung des Steuergesetzes vom 30. November 1892"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51462/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/652/versions/2346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9760"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 652
-Gesetz
-betreffend die teilweise Abänderung
-des Steuergesetzes vom 30. November 1892
-vom 28. Juli 1919* (Stand 1. Januar 2011)
+652
+
+Gesetz<br>betreffend die teilweise Abänderung des Steuergesetzes vom 30. November 1892
+
+vom 28.07.1919 (Stand 01.06.2013)
 
 Der Grosse Rat des Kantons Luzern,
-auf den Vorschlag des Regierungsrates 1 und das Gutachten einer Kommission,
+
+auf den Vorschlag des Regierungsrates[^1] und das Gutachten einer Kommission,
+
 beschliesst:
 
-…2
-§§ 1–19 3
+# 1 … \*
 
-B. Indirekte Steuern für die Einwohnergemeinden
-…4
-§§ 20–325
-* G X 266
-1
-GR 1918 38
-2
-Die Zwischentitel vor den §§ 1, 8, 11, 13, und 19 wurden aufgehoben durch G über die direkten
-Staats- und Gemeindesteuern vom 27. Mai 1946, in Kraft seit dem 1. Januar 1947 (G XIII 243).
-3
-Aufgehoben durch G über die direkten Staats- und Gemeindesteuern vom 27. Mai 1946, in Kraft seit
-dem 1. Januar 1947 (G XIII 243).
-4
-Aufgehoben durch G über die Grundstückgewinnsteuer vom 31. Oktober 1961, in Kraft seit dem
-1. Januar 1962 (G XVI 186).
-5
-Aufgehoben durch G über die Grundstückgewinnsteuer vom 31. Oktober 1961, in Kraft seit dem
-1. Januar 1962 (G XVI 186).
+## 1.1 … \*
 
-2
+###### § 1 \* …
 
-Nr. 652
+###### § 2 \* …
 
-II. Erbschaftssteuer
-§ 336, 7
-Die Einwohnergemeinden können beschliessen, von dem Vermögen, das an Nachkommen von Erblasserinnen oder Erblassern geht, eine Erbschaftssteuer zu beziehen. Den
-Nachkommen gleichgestellt sind Adoptivkinder, uneheliche Nachkommen ohne gesetzliches Erbrecht, Stiefkinder sowie Pflegekinder, sofern das Pflegeverhältnis mindestens
-zwei Jahre bestanden hat.
+###### § 3 \* …
 
-§ 34
-Für den Bezug dieser Erbschaftssteuer sind folgende Grundsätze massgebend:
-1. Die ordentliche Steuer darf 1% des ererbten Betrages nicht übersteigen.
-2. Wenn einzelne Erben mehr als Fr. 10 000.– erhalten, so können die Zuschläge des
-§ 5 des Gesetzes betreffend die Erbschaftssteuern vom 27. Mai 1908 8 zur Anwendung gebracht werden.
-3. Erbteile, Vermächtnisse und Schenkungen, die den Betrag von Fr. 100 000.– nicht
-übersteigen, sind steuerfrei. 9
-4. Im weitern finden die Bestimmungen des genannten Gesetzes betreffend die Erbschaftssteuern auch auf die Gemeindeerbschaftssteuer sinngemässe Anwendung.
+###### § 4 \* …
 
-§ 35
-1
-Der § 11 des Gesetzes betreffend die Erbschaftssteuern vom 27. Mai 1908 10 soll lauten:
+###### § 5 \* …
+
+###### § 6 \* …
+
+###### § 7 \* …
+
+## 1.2 … \*
+
+###### § 8 \* …
+
+###### § 9 \* …
+
+###### § 10 \* …
+
+## 1.3 … \*
+
+###### § 11 \* …
+
+###### § 12 \* …
+
+## 1.4 … \*
+
+###### § 13 \* …
+
+###### § 14 \* …
+
+###### § 15 \* …
+
+###### § 16 \* …
+
+###### § 17 \* …
+
+###### § 18 \* …
+
+## 1.5 … \*
+
+###### § 19 \* …
+
+# 2 Indirekte Steuern für die Einwohnergemeinden
+
+## 2.1 … \*
+
+###### § 20 \* …
+
+###### § 21 \* …
+
+###### § 22 \* …
+
+###### § 23 \* …
+
+###### § 24 \* …
+
+###### § 25 \* …
+
+###### § 26 \* …
+
+###### § 27 \* …
+
+###### § 28 \* …
+
+###### § 29 \* …
+
+###### § 30 \* …
+
+###### § 31 \* …
+
+###### § 32 \* …
+
+## 2.2 Erbschaftssteuer
+
+###### § 33 \* [^2]
+
+<sup>1</sup> Die Einwohnergemeinden können beschliessen, von dem Vermögen, das an Nachkommen von Erblasserinnen oder Erblassern geht, eine Erbschaftssteuer zu beziehen. Den Nachkommen gleichgestellt sind Adoptivkinder, uneheliche Nachkommen ohne gesetzliches Erbrecht, Stiefkinder sowie Pflegekinder, sofern das Pflegeverhältnis mindestens zwei Jahre bestanden hat.
+
+###### § 34
+
+<sup>1</sup> Für den Bezug dieser Erbschaftssteuer sind folgende Grundsätze massgebend:
+
+- 1. Die ordentliche Steuer darf 1% des ererbten Betrages nicht übersteigen.
+- 2. Wenn einzelne Erben mehr als Fr. 10 000.– erhalten, so können die Zuschläge des § 5 des Gesetzes betreffend die Erbschaftssteuern vom 27. Mai 1908[^3] zur Anwendung gebracht werden.
+- 3. \* Erbteile, Vermächtnisse und Schenkungen, die den Betrag von Fr. 100 000.– nicht übersteigen, sind steuerfrei.
+- 4. Im weitern finden die Bestimmungen des genannten Gesetzes betreffend die Erbschaftssteuern auch auf die Gemeindeerbschaftssteuer sinngemässe Anwendung.
+
+###### § 35
+
+<sup>1</sup> Der § 11 des Gesetzes betreffend die Erbschaftssteuern vom 27. Mai 1908[^4] soll lauten:
+
 Von der Entrichtung der Erbschaftssteuer sind befreit:
-a. Vermächtnisse und Schenkungen zu öffentlichen, gemeinnützigen, kirchlichen und
-Armenzwecken.
-b. Vermächtnisse, Schenkungen, Nutzniessungen und Leibrenten von Dienstherrschaften zugunsten ihrer Dienstboten und von Arbeitgebern zugunsten ihrer Arbeitnehmer, soweit sie den Kapitalwert von Fr. 2000.– nicht übersteigen. Der diese Summe
-übersteigende Betrag ist mit 6% erbschaftssteuerpflichtig.
-c. Vermächtnisse und Schenkungen an Unfall-, Kranken- und Pensionskassen.
 
-6
-Fassung gemäss Änderung des Steuergesetzes vom 9. März 2009, in Kraft seit dem 1. Januar 2011
-(G 2009 321).
-7
-Gemäss § 183 Ziff. 3 des G über die direkten Staats- und Gemeindesteuern vom 27. Mai 1946, in
-Kraft seit dem 1. Januar 1947 (G XIII 243), besteht für die §§ 33–38 keine Steuerpflicht des Staates gegenüber den Gemeinden.
-8
-SRL Nr. 630
-9
-Fassung gemäss Änderung des Steuergesetzes vom 13. September 2004, in Kraft seit dem 1. Januar
-2005 (G 2004 513).
-10
-SRL Nr. 630
+- a. Vermächtnisse und Schenkungen zu öffentlichen, gemeinnützigen, kirchlichen und Armenzwecken.
+- b. Vermächtnisse, Schenkungen, Nutzniessungen und Leibrenten von Dienstherrschaften zugunsten ihrer Dienstboten und von Arbeitgebern zugunsten ihrer Arbeitnehmer, soweit sie den Kapitalwert von Fr. 2000.– nicht übersteigen. Der diese Summe übersteigende Betrag ist mit 6% erbschaftssteuerpflichtig.
+- c. Vermächtnisse und Schenkungen an Unfall-, Kranken- und Pensionskassen.
+- d. Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.– nicht übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.– oder einen Erwerb von über Fr. 4000.– versteuert.
 
-Nr. 652
+<sup>2</sup> Vermächtnisse und Schenkungen seitens eines Vaters an sein uneheliches Kind, das ihm gegenüber kein gesetzliches Erbrecht besitzt, sowie Vermächtnisse und Schenkungen der Grosseltern an einen unehelichen Enkel, welcher ihnen gegenüber kein Erbrecht besitzt, unterliegen, soweit sie Fr. 1000.– übersteigen, einer Erbschaftssteuer von 2%.
 
-3
+## 2.3 Lustbarkeitssteuern
 
-d. Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.– nicht
-übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.– oder einen Erwerb von über Fr. 4000.– versteuert.
-2
-Vermächtnisse und Schenkungen seitens eines Vaters an sein uneheliches Kind, das
-ihm gegenüber kein gesetzliches Erbrecht besitzt, sowie Vermächtnisse und Schenkungen der Grosseltern an einen unehelichen Enkel, welcher ihnen gegenüber kein Erbrecht
-besitzt, unterliegen, soweit sie Fr. 1000.– übersteigen, einer Erbschaftssteuer von 2%.
+###### § 36
 
-III. Lustbarkeitssteuern
-§ 36
-1
-Die Gemeinden können beschliessen, von den Eintrittsgeldern für öffentliche Lustbarkeiten (Theater, Lichtspiele, Zirkus, Konzerte, Tanzanlässe usw.) eine besondere Steuer
-zu beziehen.
-2
+<sup>1</sup> Die Gemeinden können beschliessen, von den Eintrittsgeldern für öffentliche Lustbarkeiten (Theater, Lichtspiele, Zirkus, Konzerte, Tanzanlässe usw.) eine besondere Steuer zu beziehen.
 
-Die Steuer darf 10% des Eintrittspreises nicht übersteigen, muss aber mindestens
-10 Rappen für die Vorstellung betragen.
+<sup>2</sup> Die Steuer darf 10% des Eintrittspreises nicht übersteigen, muss aber mindestens 10 Rappen für die Vorstellung betragen.
 
-IV. Aufsicht des Regierungsrates
-§ 37
-Die zur Einführung dieser Steuern gefassten Gemeindebeschlüsse bedürfen zu ihrer Gültigkeit der Genehmigung durch den Regierungsrat.
+## 2.4 Aufsicht des Regierungsrates
 
-V. Veranlagung und Rechtsmittel11
-§ 3812
-1
+###### § 37
 
-Die Lustbarkeitssteuern veranlagt die Gemeinde. Gegen ihren Veranlagungsentscheid
-ist die Einsprache und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. 13
+<sup>1</sup> Die zur Einführung dieser Steuern gefassten Gemeindebeschlüsse bedürfen zu ihrer Gültigkeit der Genehmigung durch den Regierungsrat.
 
-2
+## 2.5 Veranlagung und Rechtsmittel \*
 
-Die Gemeinde kann die Veranlagung der Lustbarkeitssteuern einer Verwaltungsstelle
-übertragen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeich11
-12
-13
+###### § 38 \*
 
-Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40).
-Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40).
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+<sup>1</sup> Die Lustbarkeitssteuern veranlagt die Gemeinde. Gegen ihren Veranlagungsentscheid ist die Einsprache und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. \*
 
-4
+<sup>2</sup> Die Gemeinde kann die Veranlagung der Lustbarkeitssteuern einer Verwaltungsstelle übertragen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen. Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Lustbarkeitssteuern zuständige Stelle der Gemeinde der Gemeinderat. \*
 
-Nr. 652
+<sup>3</sup> Dem Kantonsgericht[^5] steht auch die Ermessenskontrolle zu.
 
-nen. Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes
-regeln, ist die für die Lustbarkeitssteuern zuständige Stelle der Gemeinde der Gemeinderat. 14
-3
+<sup>4</sup> Die Rechtsmittelfristen betragen 30 Tage.
 
-Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+# 3 … \*
 
-4
+###### § 39 \* …
 
-Die Rechtsmittelfristen betragen 30 Tage.
+# 4 … \*
 
-...15
-§ 3916
+###### § 40 \* …
 
-...17
-§§ 40–4318
+###### § 41 \* …
 
-Luzern, 28. Juli 1919
-Namens des Grossen Rates
-Der Vizepräsident: Felber
-Die Sekretäre: Xaver Brunner, Andr. Zimmermann
+###### § 42 \* …
 
-14
+###### § 43 \* …
 
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-Aufgehoben durch G über die direkten Staats- und Gemeindesteuern vom 27. Mai 1946, in Kraft seit
-dem 1. Januar 1947 (G XIII 243).
-16
-Aufgehoben durch G über die direkten Staats- und Gemeindesteuern vom 27. Mai 1946, in Kraft seit
-dem 1. Januar 1947 (G XIII 243).
-17
-Aufgehoben durch G über die direkten Staats- und Gemeindesteuern vom 27. Mai 1946, in Kraft seit
-dem 1. Januar 1947 (G XIII 243).
-18
-Aufgehoben durch G über die direkten Staats- und Gemeindesteuern vom 27. Mai 1946, in Kraft seit
-dem 1. Januar 1947 (G XIII 243).
-15
+G X 266
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 28.07.1919 | 27.09.1919 | Erstfassung | G X 266 |
+| Titel 1 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| Titel 1.1 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 1 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 2 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 3 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 4 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 5 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 6 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 7 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| Titel 1.2 | 07.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 8 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 9 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 10 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| Titel 1.3 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 11 | 27.05.1946 | 01.01.1947 | aufgehoben | XIII 243 |
+| § 12 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| Titel 1.4 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 13 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 14 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 15 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 16 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 17 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 18 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| Titel 1.5 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 19 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| Titel 2.1 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 20 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 21 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 22 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 23 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 24 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 25 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 26 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 27 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 28 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 181 |
+| § 29 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 30 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 31 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 32 | 31.10.1961 | 01.01.1962 | aufgehoben | G XVI 186 |
+| § 33 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
+| § 34 Abs. 1, 3. | 13.09.2004 | 01.01.2005 | geändert | G 2004 513 |
+| Titel 2.5 | 03.07.1972 | 01.06.1973 | geändert | G XVIII 193 |
+| § 38 | 03.07.1972 | 01.06.1973 | geändert | G XVIII 193 |
+| § 38 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 38 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| Titel 3 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 39 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| Titel 4 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 40 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 41 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 42 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+| § 43 | 27.05.1946 | 01.01.1947 | aufgehoben | G XIII 243 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 28.07.1919 | 27.09.1919 | Erlass | Erstfassung | G X 266 |
+| 07.05.1946 | 01.01.1947 | Titel 1.2 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | Titel 1 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | Titel 1.1 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 1 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 2 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 3 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 4 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 5 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 6 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 7 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 8 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 9 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 10 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | Titel 1.3 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 11 | aufgehoben | XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 12 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | Titel 1.4 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 13 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 14 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 15 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 16 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 17 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 18 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | Titel 1.5 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 19 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | Titel 3 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 39 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | Titel 4 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 40 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 41 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 42 | aufgehoben | G XIII 243 |
+| 27.05.1946 | 01.01.1947 | § 43 | aufgehoben | G XIII 243 |
+| 31.10.1961 | 01.01.1962 | Titel 2.1 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 20 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 21 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 22 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 23 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 24 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 25 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 26 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 27 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 28 | aufgehoben | G XVI 181 |
+| 31.10.1961 | 01.01.1962 | § 29 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 30 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 31 | aufgehoben | G XVI 186 |
+| 31.10.1961 | 01.01.1962 | § 32 | aufgehoben | G XVI 186 |
+| 03.07.1972 | 01.06.1973 | Titel 2.5 | geändert | G XVIII 193 |
+| 03.07.1972 | 01.06.1973 | § 38 | geändert | G XVIII 193 |
+| 13.09.2004 | 01.01.2005 | § 34 Abs. 1, 3. | geändert | G 2004 513 |
+| 19.03.2007 | 01.01.2008 | § 38 Abs. 1 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 38 Abs. 2 | geändert | G 2007 108 |
+| 09.03.2009 | 01.01.2011 | § 33 | geändert | G 2009 321 |
+
+[^1]: GR 1918 38
+[^2]: Gemäss § 183 Ziff. 3 des G über die direkten Staats- und Gemeindesteuern vom 27. Mai 1946, in Kraft seit dem 1. Januar 1947 (G XIII 243), besteht für die §§ 33–38 keine Steuerpflicht des Staates gegenüber den Gemeinden.
+[^3]: SRL Nr. 630
+[^4]: SRL Nr. 630
+[^5]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
