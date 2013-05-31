@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/55340/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/55342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 275
 Verordnung
 über die Staatsanwaltschaft
-vom 14. Dezember 2010* (Stand 1. Januar 2013)
+vom 14. Dezember 2010* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4
@@ -58,6 +58,7 @@ den Bestimmungen des kantonalen Organisations- und Personalrechts.
 2
 
 Er oder sie kann Entscheidungsbefugnisse einem anderen Mitglied der Oberstaatsanwaltschaft übertragen.
+
 3
 
 Vorbehalten bleiben administrative Weisungen des Justiz- und Sicherheitsdepartementes in den Bereichen Personal, Finanzen und Organisation.
@@ -188,7 +189,6 @@ Aufgaben der Zentralen Dienste
 Die Zentralen Dienste unterstützen den Oberstaatsanwalt oder die Oberstaatsanwältin
 insbesondere in der Planung, der Koordination und der Personalführung und besorgen
 das Controlling der Dienststelle.
-
 1
 
 2
@@ -240,6 +240,7 @@ richtet sich nach der eidgenössischen Verordnung über das Strafregister (Vostr
 
 Die Staatsanwaltschaft ist die kantonale Koordinationsstelle und steht hierin unter der
 Aufsicht des Justiz- und Sicherheitsdepartementes.
+
 3
 
 Die kantonale Koordinationsstelle erfüllt die Aufgaben nach Artikel 14 der VostraVerordnung für alle kantonalen Behörden und unterstützt die am Strafregister angeschlossenen kantonalen Behörden bei der Handhabung des Registers.
@@ -346,7 +347,7 @@ Rahmen des Controllings Bericht über die Erfüllung des Leistungsauftrags. Das 
 
 3
 Der Oberstaatsanwalt oder die Oberstaatsanwältin stellt den Jahresbericht auch dem
-Obergericht zu.
+Kantonsgericht 14 zu.
 
 VI. Information der Öffentlichkeit
 § 17
@@ -362,10 +363,11 @@ die Tätigkeit der Staatsanwaltschaft.
 Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und der Medien
 durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im
 polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt
-Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 14.
+Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 15.
+
 3
 Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch den
-Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November 1997 15.
+Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November 1997 16.
 
 § 18
 
@@ -373,10 +375,12 @@ Medienstelle
 Die Staatsanwaltschaft betreibt mit der Luzerner Polizei eine Medienstelle.
 
 14
-15
 
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 SR 312.0 (AS 2010 1881)
+16
 SRL Nr. 28
+15
 
 8
 
@@ -388,7 +392,7 @@ VII. Schlussbestimmungen
 Aufhebung eines Erlasses
 
 Die Kantonale Verordnung zur eidgenössischen Verordnung über das Strafregister vom
-18. April 2000 16 wird aufgehoben.
+18. April 2000 17 wird aufgehoben.
 
 § 20
 
@@ -401,14 +405,14 @@ Im Namen des Regierungsrates
 Der Präsident: Anton Schwingruber
 Der Staatsschreiber: Markus Hodel
 
-16
+17
 
 G 2000 188 (SRL Nr. 316)
 
 Nr. 275
 
 9
-Anhang 17
+Anhang 18
 
 Zuteilung der Gemeinden zu den Abteilungen
 (§ 1 Abs. 2)
@@ -504,6 +508,6 @@ Escholzmatt-Marbach Menznau
 Ettiswil
 Nebikon
 
-17
+18
 
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
