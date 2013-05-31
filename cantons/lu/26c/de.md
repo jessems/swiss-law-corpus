@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26c"
 title: "Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/62267/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/62269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11766"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 26c
 Verordnung
 über die Benutzung von Informatikmitteln
 am Arbeitsplatz
-vom 10. Dezember 2002* (Stand 1. März 2010)
+vom 10. Dezember 2002* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 20 des Informatikgesetzes vom 7. März 2005 1 sowie § 81 des Personalgesetzes vom 26. Juni 2001 2, 3
@@ -266,10 +266,7 @@ Werden Störungen festgestellt, welche die technische Sicherheit, die Funktionsf
 dürfen die Protokolldaten ausnahmsweise personenbezogen ausgewertet werden, sofern
 dies zur Störungsbehebung unumgänglich ist. Der oder die Organisations- und Informatikbeauftragte informiert die betroffenen Anwenderinnen und Anwender unverzüglich
 über Tatsache und Umfang der personenbezogenen Auswertung.
-4
 
-Bei personenbezogenen Auswertungen hat der Leiter oder die Leiterin der Dienststelle
-Informatik die vorgängige Einwilligung der nach § 11 Absatz 1 zuständigen Behörde
 17
 
 Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
@@ -286,6 +283,9 @@ Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (
 
 Nr. 26c
 
+4
+Bei personenbezogenen Auswertungen hat der Leiter oder die Leiterin der Dienststelle
+Informatik die vorgängige Einwilligung der nach § 11 Absatz 1 zuständigen Behörde
 einzuholen und dieser sowie der oder dem Datenschutzbeauftragten nachträglich Bericht
 über die durchgeführte Untersuchung und die allenfalls getroffenen Massnahmen zu erstatten. Kann die Einwilligung vorgängig nicht eingeholt werden, darf die Auswertung
 durchgeführt werden, sofern die Gewährleistung der technischen Sicherheit, der Funktionsfähigkeit, der Vertraulichkeit und der Verfügbarkeit der Informatikmittel keinen
@@ -294,13 +294,12 @@ Aufschub erlaubt.
 § 11 22
 
 Vollzug
-Für die Überprüfung des Vollzugs dieser Verordnung mittels Auswertung der Protokolldaten sind die Departementssekretärinnen und -sekretäre, der Staatsschreiber oder
-die Staatsschreiberin und die Präsidentinnen und Präsidenten des Obergerichtes und des
-Verwaltungsgerichtes zuständig.
+
 1
 
+Für die Überprüfung des Vollzugs dieser Verordnung mittels Auswertung der Protokolldaten sind die Departementssekretärinnen und -sekretäre, der Staatsschreiber oder
+die Staatsschreiberin und der Präsident oder die Präsidentin des Kantonsgerichtes zuständig. 23
 2
-
 Die gemäss Absatz 1 zuständige Behörde kann beim Leiter oder der Leiterin der
 Dienststelle Informatik mittels der in § 9 erwähnten Protokolldaten anonyme Plausibilitätskontrollen (Stichproben) über eine jeweils beschränkte Benutzungsdauer durchführen lassen, um den Vollzug dieser Verordnung zu überprüfen.
 3
@@ -311,7 +310,6 @@ a. eine Auswertung der verdächtigen Protokolle durchführen lassen,
 b. für einen begrenzten Personenkreis eine zeitlich befristete Kontrolle durchführen
 lassen.
 4
-
 Die Durchführung der Kontrollen hat unter Aufsicht des Leiters oder der Leiterin der
 Dienststelle Informatik zu geschehen. Die oder der Datenschutzbeauftragte ist vorgängig
 zu informieren, und es ist ihr oder ihm über die durchgeführte Untersuchung und allenfalls getroffenen Massnahmen nachträglich Bericht zu erstatten.
@@ -323,8 +321,10 @@ von der Auswertung der Protokolle betroffenen Personen über die sie betreffende
 findet.
 
 22
+23
 
 Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
+Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
 
 Nr. 26c
 
