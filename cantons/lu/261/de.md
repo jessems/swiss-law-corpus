@@ -3,147 +3,129 @@ jurisdiction: "LU"
 number: "261"
 title: "Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/62461/de"
+version: "2013-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/261/versions/2820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11804"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 261
-Kantonsratsbeschluss
-über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons
-in Gerichtsbezirke
-vom 10. Mai 2010* (Stand 1. Januar 2013)
+261
+
+Kantonsratsbeschluss<br>über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke
+
+vom 10.05.2010 (Stand 01.06.2013)
 
 Der Kantonsrat des Kantons Luzern,
-gestützt auf die §§ 5 und 24 Absatz 2 des Gesetzes über die Organisation der Gerichte
-und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 1, nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009 2,
+
+gestützt auf die §§ 5 und 24 Absatz 2 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009[^2],
+
 beschliesst:
 
-I. Obergericht
-§1
-Das Obergericht hat seinen Sitz in Luzern.
+# 1 Kantonsgericht[^3]
 
-II. Bezirksgerichte
-§2
+###### § 1
 
-Bezirksgericht Luzern
+<sup>1</sup> Das Kantonsgericht hat seinen Sitz in Luzern.
 
-1
+# 2 Bezirksgerichte
 
-Das Bezirksgericht Luzern hat seinen Sitz in Luzern.
+###### § 2 Bezirksgericht Luzern
 
-2
+<sup>1</sup> Das Bezirksgericht Luzern hat seinen Sitz in Luzern.
 
-Der Gerichtsbezirk Luzern umfasst die Gemeinde Luzern.
+<sup>2</sup> Der Gerichtsbezirk Luzern umfasst die Gemeinde Luzern.
 
-* K 2010 1467 und G 2010 182
-1
-SRL Nr. 260 (G 2010 129)
-2
-KR 2010 534
+###### § 3 Bezirksgericht Kriens
 
-2
+<sup>1</sup> Das Bezirksgericht Kriens hat seinen Sitz in Kriens.
 
-Nr. 261
+<sup>2</sup> Der Gerichtsbezirk Kriens umfasst die Gemeinden Adligenswil, Greppen, Horw, Kriens, Malters, Meggen, Meierskappel, Schwarzenberg, Udligenswil, Vitznau und Weggis.
 
-§3
-1
+###### § 4 Bezirksgericht Hochdorf
 
-Bezirksgericht Kriens
+<sup>1</sup> Das Bezirksgericht Hochdorf hat seinen Sitz in Hochdorf.
 
-Das Bezirksgericht Kriens hat seinen Sitz in Kriens.
+<sup>2</sup> Der Gerichtsbezirk Hochdorf umfasst die Gemeinden Aesch, Altwis, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Rain, Römerswil, Rothenburg, Root und Schongau.
 
-2
+###### § 5 Bezirksgericht Willisau
 
-Der Gerichtsbezirk Kriens umfasst die Gemeinden Adligenswil, Greppen, Horw,
-Kriens, Malters, Meggen, Meierskappel, Schwarzenberg, Udligenswil, Vitznau und
-Weggis.
+<sup>1</sup> Das Bezirksgericht Willisau hat seinen Sitz in Willisau.
 
-§4
-1
+<sup>2</sup> Der Gerichtsbezirk Willisau umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell. \*
 
-Bezirksgericht Hochdorf
+# 3 Arbeitsgericht
 
-Das Bezirksgericht Hochdorf hat seinen Sitz in Hochdorf.
+###### § 6
 
-2
+<sup>1</sup> Das Arbeitsgericht hat seinen Sitz in Luzern.
 
-Der Gerichtsbezirk Hochdorf umfasst die Gemeinden Aesch, Altwis, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Hitzkirch, Hochdorf,
-Hohenrain, Honau, Inwil, Rain, Römerswil, Rothenburg, Root und Schongau.
+# 4 Kriminalgericht
 
-§5
-1
+###### § 7
 
-Bezirksgericht Willisau
+<sup>1</sup> Das Kriminalgericht hat seinen Sitz in Luzern.
 
-Das Bezirksgericht Willisau hat seinen Sitz in Willisau.
+# 5 Jugendgericht
 
-2
+###### § 8
 
-Der Gerichtsbezirk Willisau umfasst die Gemeinden Alberswil, Altbüron, Altishofen,
-Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil,
-Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee,
-Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach,
-Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach,
-Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und
-Zell. 3
+<sup>1</sup> Das Jugendgericht hat seinen Sitz beim Bezirksgericht Luzern.
 
-III. Arbeitsgericht
-§6
-Das Arbeitsgericht hat seinen Sitz in Luzern.
+# 6 Zwangsmassnahmengericht
 
-IV. Kriminalgericht
-§7
-Das Kriminalgericht hat seinen Sitz in Luzern.
-3
-Fassung gemäss Änderungen vom 14. Mai 2012 (G 2012 122) bzw. vom 18. Juni 2012 (G 2012 167,
-169, 171), in Kraft seit dem 1. Januar 2013.
+###### § 9
 
-Nr. 261
+<sup>1</sup> Das Zwangsmassnahmengericht hat seinen Sitz beim Bezirksgericht Kriens.
 
-3
+# 7 Friedensrichterinnen und -richter
 
-V. Jugendgericht
-§8
-Das Jugendgericht hat seinen Sitz beim Bezirksgericht Luzern.
+###### § 10
 
-VI. Zwangsmassnahmengericht
-§9
-Das Zwangsmassnahmengericht hat seinen Sitz beim Bezirksgericht Kriens.
+<sup>1</sup> Die Friedensrichterinnen und -richter haben ihren Sitz in Luzern, Kriens, Hochdorf und Willisau.
 
-VII. Friedensrichterinnen und -richter
-§ 10
-Die Friedensrichterinnen und -richter haben ihren Sitz in Luzern, Kriens, Hochdorf und
-Willisau.
+# 8 Schlichtungsbehörde Miete und Pacht
 
-VIII. Schlichtungsbehörde Miete und Pacht
-§ 11
-Die Schlichtungsbehörde Miete und Pacht hat ihren Sitz in Luzern.
+###### § 11
 
-IX. Schlichtungsbehörde Arbeit
-§ 12
-Die Schlichtungsbehörde Arbeit hat ihren Sitz beim Arbeitsgericht in Luzern.
+<sup>1</sup> Die Schlichtungsbehörde Miete und Pacht hat ihren Sitz in Luzern.
 
-4
+# 9 Schlichtungsbehörde Arbeit
 
-Nr. 261
+###### § 12
 
-X. Schlichtungsbehörde Gleichstellung
-§ 13
-Die Schlichtungsbehörde Gleichstellung hat ihren Sitz beim Arbeitsgericht in Luzern.
+<sup>1</sup> Die Schlichtungsbehörde Arbeit hat ihren Sitz beim Arbeitsgericht in Luzern.
 
-XI. Schlussbestimmungen
-§ 14
-Der Kantonsratsbeschluss tritt gleichzeitig mit dem Gesetz über die Organisation der
-Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 4 in Kraft. Er ist
-zu veröffentlichen.
+# 10 Schlichtungsbehörde Gleichstellung
 
-Luzern, 10. Mai 2010
-Im Namen des Kantonsrates
-Der Präsident: Hans Luternauer
-Der Staatsschreiber: Markus Hodel
+###### § 13
 
-4
+<sup>1</sup> Die Schlichtungsbehörde Gleichstellung hat ihren Sitz beim Arbeitsgericht in Luzern.
 
-SRL Nr. 260 (G 2010 129). Das Gesetz tritt am 1. Januar 2011 in Kraft.
+# 11 Schlussbestimmungen
+
+###### § 14
+
+<sup>1</sup> Der Kantonsratsbeschluss tritt gleichzeitig mit dem Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^4] in Kraft. Er ist zu veröffentlichen.
+
+K 2010 1467 | G 2010 182
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 10.05.2010 | 01.01.2011 | Erstfassung | K 2010 1467 \| G 2010 182 |
+| § 5 Abs. 2 | 14.05.2012 | 01.01.2013 | geändert | G 2012 122\|167\|169\|171 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 10.05.2010 | 01.01.2011 | Erlass | Erstfassung | K 2010 1467 \| G 2010 182 |
+| 14.05.2012 | 01.01.2013 | § 5 Abs. 2 | geändert | G 2012 122\|167\|169\|171 |
+
+[^1]: SRL Nr. 260 (G 2010 129)
+[^2]: KR 2010 534
+[^3]: Gemäss Beschluss über die Änderung von Parlamentsverordnungen im Zusammenhang mit der Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 205), wurde im Zwischentitel sowie in § 1 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+[^4]: SRL Nr. 260 (G 2010 129). Das Gesetz trat am 1. Januar 2011 in Kraft.
