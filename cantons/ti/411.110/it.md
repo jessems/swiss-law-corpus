@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "411.110"
 title: "Regolamento della Legge sulla scuola dell’infanzia e sulla scuola elementare"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/113477/it"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/113481/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20956"
 format: "pdf"
 ---
@@ -68,8 +68,6 @@ Titolo modificato dal R 9.12.2003; in vigore dal 12.12.2003 - BU 2003, 422; prec
 Cpv. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
 3
 Cpv. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
-
-1
 
 dall’attività scolastica, escluse quelle concernenti gli stipendi del personale docente e non docente,
 4
@@ -145,8 +143,6 @@ Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 372.
 5
 
-2
-
 Chiusura della scuola
 1Oltre ai periodi stabiliti dal calendario scolastico, le scuole possono essere chiuse dal
 Art. 13
@@ -213,8 +209,6 @@ Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 372.
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 11
 
-3
-
 Organizzazione dell’insegnamento
 Capitolo I
 Materiale scolastico
@@ -280,8 +274,6 @@ Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 16
 Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 14
-
-4
 
 1Il collegio degli ispettori ha la facoltà di emanare disposizioni concernenti le escursioni
 Art. 25
@@ -360,8 +352,6 @@ Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 Art. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
 18
 
-5
-
 TITOLO VI
 Orari scolastici
 Inizio dell’anno scolastico nelle scuole dell’infanzia
@@ -395,12 +385,11 @@ altre persone, se non in casi di urgenza.
 TITOLO VII
 Doppio docente
 Istituzione di sezioni affidate al doppio docente
-1Il Municipio ha la facoltà, con l’autorizzazione dell’ispettore, di affidare la conduzione di
-Art. 40
-una sezione di scuola dell’infanzia o di scuola elementare a due docenti contitolari assunti a metà
 24
-tempo.
-2La domanda è da inoltrare, di regola, entro il 31 maggio.
+1Il Municipio, sentito il direttore, ha la facoltà di affidare la conduzione di una sezione di
+Art. 40
+scuola dell’infanzia o di scuola elementare a due docenti contitolari assunti a metà tempo.
+2La decisione avviene, di regola, entro il 15 maggio ed è comunicata all’ispettorato.
 Domanda di passare a un insegnamento
 a metà tempo
 1I docenti già nominati a tempo pieno che intendono passare a un insegnamento a
@@ -427,14 +416,13 @@ Atto di nomina
 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 24
-Cpv. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
+Art. modificato dal R 7.5.2013; in vigore dal 1.6.2013 - BU 2013, 223; precedente modifica: BU 2001,
+367.
 25
 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 26
 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 23
-
-6
 
 Art. 43
 La modifica della nomina da tempo pieno a metà tempo e viceversa è stabilita mediante
@@ -518,8 +506,6 @@ Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 372.
 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 28
 
-7
-
 a)
 
 vigilano affinché le attività degli istituti siano coerenti con le direttive generali
@@ -593,8 +579,6 @@ Art. introdotto dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
 Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 37
 
-8
-
 1Il docente titolare è responsabile del buon andamento delle lezioni impartite dai docenti
 Art. 56
 di materie speciali; a tale scopo egli valuta la necessità di assistere o di partecipare attivamente a
@@ -654,11 +638,11 @@ Art. 62
 2Il Municipio, su proposta della direzione, può adottare soluzioni diverse.
 Art. 63
 
+43
+
 46
 
 …
-
-43
 
 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; precedente modifica: BU 2001,
@@ -666,8 +650,6 @@ Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; preceden
 45
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 44
-
-9
 
 Partecipazione dei docenti
 1Nei comuni nei quali sono istituiti periodi di scuola fuori sede, i docenti sono tenuti a
@@ -737,8 +719,6 @@ Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 50
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; precedente modifica: BU 2001,
 367.
-
-10
 
 51
 
@@ -811,8 +791,6 @@ Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 56
 Cpv. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
 52
-
-11
 
 57
 
@@ -894,8 +872,6 @@ Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 64
 Lett. abrogata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 58
-
-12
 
 f)
 g)
@@ -996,8 +972,6 @@ Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 Art. abrogato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
 66
 
-13
-
 Trasporti scolastici
 Generalità
 Art. 92
@@ -1073,8 +1047,6 @@ Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 78
 
-14
-
 1I comuni mettono a disposizione l’arredamento e il materiale didattico necessari,
 Art. 99
 secondo le indicazioni stabilite dal collegio degli ispettori, su proposta della direzione dell’istituto.
@@ -1119,5 +1091,3 @@ Pubblicato nel BU 1996, 195.
 
 Cpv. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-
-15
