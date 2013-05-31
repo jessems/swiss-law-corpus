@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894"
 title: "Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/181012/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/181014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32116"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 894
 Gesetz
 über soziale Einrichtungen
-vom 19. März 2007* (Stand 1. Januar 2013)
+vom 19. März 2007* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 29. August 2006 1,
@@ -90,6 +90,7 @@ a. schliesst mit anderen Kantonen Vereinbarungen über die Finanzierung sozialer
 b. wählt die Kommission für soziale Einrichtungen und auf Vorschlag der Gemeinden
 die Gemeindevertretungen; er legt deren Entschädigung fest,
 c. bezeichnet die Schlichtungsstelle.
+
 1
 
 2
@@ -146,6 +147,7 @@ a. zu Entwürfen von Verordnungen,
 b. zu den Grundsätzen für die Ermittlung der Betriebskosten und der Leistungspauschalen sowie zu den für die Anerkennung der sozialen Einrichtungen massgebenden Qualitätskriterien,
 c. zur Höhe der Kostgeldansätze, des Selbstbehaltes der Gemeinden und der Kostenbeteiligung der erwachsenen Personen mit Behinderungen.
 3
+
 Die Kommission besteht aus je vier Vertreterinnen oder Vertretern des Kantons und
 der Gemeinden. Eine Vertreterin oder ein Vertreter des Kantons führt den Vorsitz und
 hat den Stichentscheid. Im Übrigen konstituiert sich die Kommission selbst. Sie ist administrativ dem Gesundheits- und Sozialdepartement unterstellt.
@@ -216,6 +218,7 @@ Nr. 894
 5
 
 2
+
 Der Regierungsrat regelt die Einzelheiten der Berechnung der Leistungspauschalen,
 insbesondere die Berücksichtigung von Spenden und anderer Leistungen Dritter, von
 Investitionskosten, Abschreibungen, Betriebsgewinnen, Vorhalteleistungen sowie von
@@ -418,6 +421,7 @@ Die für die Einweisung zuständigen Behörden holen bei der vom Regierungsrat b
 
 Die zuständige kantonale Stelle überprüft die Eignung der vorgeschlagenen sozialen
 Einrichtung und gibt eine Empfehlung ab. Die einweisende Behörde führt die Empfehlung in ihrem Entscheid an. Folgt sie ihr nicht, so begründet sie dies.
+
 3
 
 Vorbehalten sind Einweisungen im Zusammenhang mit Sonderschulmassnahmen.
@@ -513,6 +517,7 @@ SR 210
 Nr. 894
 
 6
+
 Der Regierungsrat legt die Höhe des Kostgeldes nach Anhören der Kommission für soziale Einrichtungen durch Verordnung fest.
 
 § 32
@@ -557,13 +562,16 @@ bei der Kommission für soziale Einrichtungen angefochten werden.
 
 2
 
-Entscheide der Kommission für soziale Einrichtungen können beim Verwaltungsgericht mit Verwaltungsgerichtsbeschwerde angefochten werden.
+Entscheide der Kommission für soziale Einrichtungen können beim Kantonsgericht 9
+mit Verwaltungsgerichtsbeschwerde angefochten werden.
 3
 
-Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 9.
+Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 10.
 
 9
-
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+10
 SRL Nr. 40
 
 Nr. 894
@@ -601,12 +609,12 @@ widersprechen.
 
 Aufhebung des Heimfinanzierungsgesetzes
 
-Das Heimfinanzierungsgesetz vom 16. September 1986 10 wird aufgehoben.
+Das Heimfinanzierungsgesetz vom 16. September 1986 11 wird aufgehoben.
 
 § 38
 
 Änderung des Sozialhilfegesetzes
-Das Sozialhilfegesetz vom 24. Oktober 1989 11 wird wie folgt geändert:
+Das Sozialhilfegesetz vom 24. Oktober 1989 12 wird wie folgt geändert:
 § 71 Absatz 1b
 1
 Von der Bewilligungspflicht sind ausgenommen:
@@ -620,8 +628,8 @@ Bisherige Anerkennungen und Platzierungen
 1
 
 Anerkennungen von sozialen Einrichtungen auf der Grundlage des bisherigen Heimfinanzierungsgesetzes vom 16. September 1986 bleiben bis 31. Dezember 2010 gültig.
-10
 11
+12
 
 G 1986 175 (SRL Nr. 894). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 892
@@ -641,7 +649,7 @@ in einer anerkannten sozialen Einrichtung befinden, ist bis 31. Dezember 2010 ei
 Aufgabenteilung zwischen Bund und Kantonen
 
 Kanton und Gemeinden übernehmen ab Inkrafttreten des Bundesbeschlusses zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
-vom 3. Oktober 2003 12 je hälftig die bisherigen Leistungen der Invalidenversicherung
+vom 3. Oktober 2003 13 je hälftig die bisherigen Leistungen der Invalidenversicherung
 an
 a. Anstalten, Werkstätten und Wohnheime, bis sie über ein genehmigtes Konzept zur
 Eingliederung invalider Personen im Sinn des Bundesrechts verfügen, mindestens
@@ -665,22 +673,22 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 13
+Der Regierungsrat bestimmt das Inkrafttreten. 14
 
 2
 
-Das Gesetz unterliegt der Volksabstimmung. 14
+Das Gesetz unterliegt der Volksabstimmung. 15
 
 Luzern, 19. März 2007
 Im Namen des Grossen Rates
 Die Präsidentin: Heidy Lang-Iten
 Der Staatsschreiber: Viktor Baumeler
-12
+13
 
 BBl 2003 6591
 Der Regierungsrat setzte am 25. September 2007 die §§ 5 Absätze 1b–c und 2b–d, 6 Unterabsätze a
 und b, 7 Absätze 1a und c, 2 und 3 sowie 10, 11 und 28 Absatz 1c auf den 1. Oktober 2007 und die
 übrigen Bestimmungen auf den 1. Januar 2008 in Kraft (K 2007 2636).
-14
+15
 Das Gesetz über soziale Einrichtungen wurde in der Volksabstimmung vom 17. Juni 2007 angenommen (K 2007 1777).
-13
+14
