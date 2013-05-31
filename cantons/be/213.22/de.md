@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.22"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/121858/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/121862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22009"
 format: "pdf"
 ---
@@ -34,7 +34,8 @@ obhutsberechtigten Elternteil für seinen eigenen Unterhaltsanspruch Inkassohilf
 2 Zuständig ist die Gemeinde am zivilrechtlichen Wohnsitz der betroffenen Person. Der Gemeinderat kann
 
 die Inkassohilfe mit Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion
-einem regionalen Sozialdienst oder einer gemeinnützigen Stelle übertragen. [Fassung vom 1. 2. 2012]
+einem regionalen Sozialdienst, einer anderen geeigneten Behörde oder einer gemeinnützigen Stelle
+übertragen. [Fassung vom 20. 11. 2012]
 3 Überträgt der Gemeinderat die Inkassohilfe einem regionalen Sozialdienst oder einer gemeinnützigen
 
 Stelle, so hat er mit diesen die Kosten zu regeln.
@@ -50,7 +51,8 @@ Anspruch auf Hilfe bei der Vollstreckung der Unterhaltsansprüche (Art. 131 Abs.
 2 Zuständig ist die Gemeinde am zivilrechtlichen Wohnsitz der betroffenen Person. Der Gemeinderat kann
 
 die Inkassohilfe mit Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion
-einem regionalen Sozialdienst oder einer gemeinnützigen Stelle übertragen. [Fassung vom 1. 2. 2012]
+einem regionalen Sozialdienst, einer anderen geeigneten Behörde oder einer gemeinnützigen Stelle
+übertragen. [Fassung vom 20. 11. 2012]
 3 Die Burgergemeinden und burgerlichen Korporationen, denen die burgerliche Sozialhilfe obliegt, sind
 
 zuständig für die Inkassohilfe für berechtigte Burgerinnen und Burger, die im Kanton Bern Wohnsitz
@@ -65,9 +67,9 @@ Hinterlassenen- und Invalidenversicherung (ELG) [SR 831.30] genannten maximalen 
 Lebensbedarf für Nichtheimbewohner übersteigt. [Fassung vom 27. 11. 2008]
 Art. 2
 Vorbehalt
+
 Soweit eine finanzielle Unterstützung durch die öffentliche Sozialhilfe besteht oder sich aufdrängt, sind die
 Sozialhilfeorgane nach Massgabe der Sozialhilfegesetzgebung zuständig. [Fassung vom 11. 6. 2001]
-
 Art. 2a [Eingefügt am 19. 2. 2004]
 Prozessvertretung
 Die gemäss Artikel 1 und 1a zuständigen Stellen sind zur Prozessvertretung befugt.
@@ -106,15 +108,16 @@ Leistungen, die bei Anwendung dieses Gesetzes als Vorschüsse hätten ausgericht
 Artikel 10 bleibt vorbehalten.
 Art. 5
 Zuständigkeit
-1 Die Vorschüsse sind durch die Wohnsitzgemeinde des anspruchsberechtigten Kindes zu leisten.
+1 Zuständig ist die Gemeinde am zivilrechtlichen Wohnsitz der betroffenen Person. Der Gemeinderat kann
+
+die Bevorschussung von Unterhaltsbeiträgen oder einzelne Aufgaben auf diesem Gebiet mit Genehmigung
+der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion einem regionalen Sozialdienst, einer
+anderen geeigneten Behörde oder einer gemeinnützigen Stelle übertragen. [Fassung vom 20. 11. 2012]
 2 Die Burgergemeinden und die burgerlichen Korporationen, denen die burgerliche Sozialhilfe [Fassung
 
 vom 1. 2. 2012] obliegt, leisten die Vorschüsse für ihre Angehörigen. [Fassung vom 19. 2. 2004]
-3 Zuständig für die Festsetzung und Ausrichtung der Vorschüsse ist die von der Gemeinde bezeichnete
+3 ... [Aufgehoben am 20. 11. 2012]
 
-Behörde. Andere Aufgaben wie Beratung, Abklärung und Antragstellung kann der Gemeinderat mit
-Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion auch an eine der in
-Artikel 1 Absatz 2 genannten Stellen übertragen. [Fassung vom 1. 2. 2012]
 Art. 6 [Fassung vom 1. 2. 2012]
 Höhe der Vorschüsse
 Die Höhe der Vorschüsse richtet sich nach der gerichtlich oder vertraglich festgesetzten Summe, darf
@@ -125,9 +128,9 @@ Geltendmachung des Anspruches
 1 Der Anspruch auf Vorschuss ist bei der zuständigen Gemeindebehörde am zivilrechtlichen Wohnsitz des
 
 Anspruchsberechtigten geltend zu machen. Angehörige von Burgergemeinden und burgerlichen
+
 Korporationen, welchen die burgerliche Sozialhilfe [Fassung vom 1. 2. 2012] obliegt, machen ihren
 Anspruch bei ihrer Heimatgemeinde geltend. [Fassung vom 19. 2. 2004]
-
 2 Die Behörde klärt den Sachverhalt von Amtes wegen ab, lässt den Unterhaltspflichtigen, soweit dies
 
 möglich ist, zum Begehren Stellung nehmen und erlässt beförderlich ihre Verfügung. Diese wird dem
@@ -191,7 +194,6 @@ Staatsbeiträge, Lastenverteilung; staatliche Aufsicht
 2004] auf Unterhaltsbeiträgen sowie Inkassokosten werden in den Lastenausgleich nach
 
 Sozialhilfegesetzgebung einbezogen.
-
 2 Der Regierungsrat kann durch Verordnung vorsehen, dass die Verwaltungskosten im Rahmen der
 
 Vorgaben der Gesundheits- und Fürsorgedirektion in den Lastenausgleich nach Sozialhilfegesetzgebung
@@ -236,3 +238,5 @@ zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und In
 BAG 09–62 (Art. 16), in Kraft am 1. 1. 2010
 1.2.2012 G
 über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
+20.11.2012 G
+BAG 13–23, in Kraft am 1. 6. 2013
