@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/111278/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/111290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -1084,7 +1084,8 @@ die Spezialfinanzierungen,
 
 g
 
-die Besonderen Rechnungen,
+die Besonderen Rechnungen, wobei die Gerichtsbehörden und die Staatsanwaltschaft über ihre
+Tätigkeiten in einem separaten Tätigkeitsbericht informieren, [Fassung vom 20. 11. 2012]
 
 h
 
@@ -1164,7 +1165,8 @@ in Verwaltungsverfahren betreffend Staatsbeiträge,
 b
 
 für Leistungen in personalrechtlichen Angelegenheiten des Regierungsrates und der kantonalen
-Verwaltung,
+Verwaltung sowie Leistungen in personalrechtlichen Angelegenheiten der Gerichtsbehörden und
+der Staatsanwaltschaft auf dem Gebiet der Justizverwaltung, [Fassung vom 20. 11. 2012]
 
 c
 
@@ -1201,7 +1203,6 @@ von Mitarbeiterinnen und Mitarbeitern der kantonalen Verwaltung (Tarif nach Aufw
 4 Die Tarife bezeichnen die Gebühren in Frankenbeträgen oder in Taxpunkten.
 
 Art. 69
-
 Bemessung der Tarife
 a Grundsätzliches
 1 Die Gebühren sollen alle Kosten decken, die dem Kanton durch die betreffende Leistung entstehen.
@@ -1263,8 +1264,9 @@ Aufwand nicht übersteigen.
 Art. 73
 Bezug, Reduktion, Erlass
 1 Der Regierungsrat regelt den Bezug, die Reduktion und den Erlass von Gebühren durch Verordnung.
-2 Vorbehalten bleiben die Bestimmungen über die unentgeltliche Prozessführung.
+2 Vorbehalten bleiben die Bestimmungen über die unentgeltliche Rechtspflege [Fassung vom 20. 11. 2012]
 
+.
 Art. 74
 Fälligkeit und Verzugszins
 1 Die Gebühren werden bei Rechnungsstellung oder Eröffnung der Verfügung fällig. Sie sind binnen 30
@@ -1274,10 +1276,10 @@ Tagen zu bezahlen.
 
 geschuldet.
 3 Die Gesetzgebung kann Fälligkeit und Höhe des Zinssatzes abweichend regeln.
+
 4 Verzugszinse von geringer Höhe werden nicht erhoben. Der Regierungsrat regelt den Grenzwert durch
 
 Verordnung.
-
 6. Zuständigkeiten
 Art. 75
 Grosser Rat
@@ -1397,7 +1399,6 @@ Franken übersteigt oder wenn der Kanton mit der Annahme Verpflichtungen eingehe
 
 m den Beschluss des periodischen Programms zur Aufgabenüberprüfung und die Berichterstattung
 an den Grossen Rat über die Ergebnisse von Aufgabenüberprüfungen,
-
 n
 
 die Festlegung der Produkte und Produktgruppen.
@@ -1506,6 +1507,7 @@ Ausgabenbefugnisse ganz oder teilweise an die ihnen unterstellten Organisationse
 weiterzuübertragen.
 Art. 79
 Finanzdirektion
+
 Der Finanzdirektion obliegen namentlich
 a
 
@@ -1635,7 +1637,7 @@ a Grundsätzliches
 1 Soweit der Regierungsrat bei einer gestaffelten Einführung von NEF 2000 das vorliegende Gesetz noch
 
 nicht in Kraft gesetzt hat, gilt für die betreffenden Direktionen und die Staatskanzlei das Gesetz vom 10.
-November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG) [BSG 620.0] weiter.
+November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG) weiter.
 2 Für Kalenderjahre, deren Voranschlag nach den Bestimmungen des FHG erstellt und genehmigt worden
 
 ist, erstellen die betreffenden Direktionen oder die Staatskanzlei die Jahresrechnung ebenfalls nach den
@@ -1686,8 +1688,8 @@ weiter bilanziert und müssen bis spätestens zum 31. Dezember 2008 ausgeglichen
 2 Die Zuständigkeit zur Verfügung über Boni und Mali geht mit dem Inkrafttreten des Gesetzes auf die
 
 Amtsvorsteherin oder den Amtsvorsteher über.
-Art. 88
 
+Art. 88
 Abweichungen von gesetzlichen und fachlichen Anforderungen in der Einführungsphase
 Der Regierungsrat ist befugt, in den ersten fünf Jahren seit dem ersten teilweisen Inkrafttreten des
 Gesetzes von gesetzlichen und fachlichen Anforderungen an die Haushaltsführung abzuweichen. Er kann
@@ -1746,9 +1748,9 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und -bewirtschaftung (BSG
 153.02),
+
 2. Gesetz vom 10. November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG) (BSG
 620.0).
-
 Art. 93
 Inkrafttreten
 1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -1767,7 +1769,7 @@ RRB 3107 vom 13. Oktober 2004:
 1. Der Regierungsrat hat:
 -
 
-Artikel 36 und Artikel 91 Ziffer FLG (Änderung des Gesetzes vom 8. November 1992
+Artikel 36 und Artikel 91 Ziffer 3 FLG (Änderung des Gesetzes vom 8. November 1992
 über das öffentliche Dienstrecht, Personalgesetz, PG) mit RRB 3231/2003 auf den 1.
 Januar 2004 und
 
@@ -1801,5 +1803,8 @@ Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
 am 1. 1. 2011
+
 27.10.2010 V
 BAG 10–109, in Kraft am 1. 1. 2011
+20.11.2012 G
+BAG 13–23, in Kraft am 1. 6. 2013
