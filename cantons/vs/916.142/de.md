@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/97952/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/97955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "pdf"
 ---
@@ -920,6 +920,23 @@ AOC-Wein, der aus der Rebsorte Savagnin blanc stammt.
 Art. 54a 1 Petite Arvine
 ''Petite Arvine'' ist die traditionelle Bezeichnung des Walliser AOC-Weines,
 der aus der Rebsorte Arvine stammt.
+Art. 54b 3 Gletscherwein
+1
+
+Der
+Gletscherwein
+ist
+ein
+Weisswein
+mit
+kontrollierter
+Ursprungsbezeichnung, hergestellt im Bezirk von Siders, ausgebaut im Val
+d'Anniviers nach lokaler Tradition, d.h. der Ausbau erfolgt in Lärchenfässern
+und in Kellern, die in einer Höhe von mindestens 1200 m.ü.M. gelegen sind. 3
+2
+Er wird aus Weinen einer oder mehrerer Rebsorten und verschiedener
+Jahrgänge herstellt, die eine oxidative Tendenz aufweisen; die Ausbaudauer
+beträgt mindestens 15 Jahre ab dem ersten Jahrgang im Fass. 3
 
 2. Abschnitt:
 
@@ -946,22 +963,20 @@ Walliser Rosé
 Der Walliser Rosé ist ein Walliser AOC-Wein, der aus Pinot noir, Gamay
 oder einer Mischung von roten Rebsorten stammt, der nicht oder nur kurze
 Zeit an der Maische gegärt hat, leicht gefärbt ist und in allen Punkten den
-Anforderungen des Dôle entspricht.
+
+916.142
+- 16 Anforderungen des Dôle entspricht.
 
 9. Kapitel:
 1. Abschnitt:
-2
 
 Bezeichnungen und Ettiketierung
 spezifische Bezeichnungen
 
-Art. 59
-Spezifische Bezeichnungen
+Art. 59 2 Spezifische Bezeichnungen
 Die Bezeichnungen sind unter Vorbehalt dieser Verordnung in der
 Bundesverordnung vom 23. November 2005 über Lebensmittel und
-
-916.142
-- 16 Gebrauchsgegenstände (LGV) und der Bundesverordnung des EDI vom 23.
+Gebrauchsgegenstände (LGV) und der Bundesverordnung des EDI vom 23.
 November 2005 über alkoholische Getränke geregelt.
 Art. 60
 Kategorie I (AOC)
@@ -994,10 +1009,11 @@ Chasselas romand, Schweizer Pinot noir, Schweizer Rosé de Gamay usw.).
 2
 
 2. Abschnitt:
+Art. 62
+
+2
 
 Ursprungsbezeichnungen
-
-Art. 62 2
 
 AOC-Weine die nur eine geographische Bezeichnung tragen mit
 entsprechender Kategorienbezeichnung, der sie angehören
@@ -1010,7 +1026,9 @@ b) für Roséweine:
 Oeil de Perdrix;
 c) für Rotweine:
 Dôle.
-Art. 63
+
+916.142
+- 17 Art. 63
 Gemeindebezeichnung
 1
 Der AOC-Wein, der zu mindestens 85 Prozent der Trauben aus dem
@@ -1023,9 +1041,7 @@ stammen.
 Der Ursprungsbezeichnung der Gemeinde kann der Hinweis «Stadt ...» oder
 «Dorf ...» vorangesetzt werden. Sie deckt das ganze Gebiet der betreffenden
 Gemeinde ab.
-
-916.142
-- 17 Art. 64
+Art. 64
 Bezeichnungen der Region
 1
 Nachbargemeinden, die eine homogene natürliche und agronomische Einheit
@@ -1068,7 +1084,9 @@ gebildet.
 Die oben angeführten Bestimmungen werden sinngemäss für Bezeichnungen
 anderer historischer Gebäude als Schlösser, wie Turm, Landsitz, Abtei,
 verwendet.
-Art. 67
+
+916.142
+- 18 Art. 67
 Domäne
 1
 Die Bezeichnung «Domäne...» wird für die Ernte aus einer oder mehreren
@@ -1083,14 +1101,11 @@ Parzellen, die den Grundbesitz bilden.
 3
 Nur die Bezeichnung der Domäne, welche die obgenannten Bedingungen
 erfüllt, darf mit dem Namen des Eigentümers verbunden werden.
-
-916.142
-- 18 Die Bezeichnung «Domäne» darf nur mit den Ausdrücken «Weingut»,
+4
+Die Bezeichnung «Domäne» darf nur mit den Ausdrücken «Weingut»,
 «Schloss» oder « Abtei » verbunden werden, wenn auf alle Parzellen, die die
 Domäne bilden, gemäss den Artikeln 65 und 66 Anrecht auf diese
 Bezeichnung haben.
-4
-
 Art. 68
 Katasterbezeichnung
 1
@@ -1132,7 +1147,9 @@ obligatorisch und muss in ausgeschriebener Form auf der Hauptetikette im
 Zusammenhang mit der Bezeichnung «Wallis», einer Gemeinde, einer Region,
 eines Weingutes, eines Schlosses, einer Domäne oder einer
 Katasterbezeichnung, einem Lokalnamen oder mit der traditionellen
-Bezeichnung des Weines stehen.
+
+916.142
+- 19 Bezeichnung des Weines stehen.
 3
 Die Geschäftsfirma muss getrennt von dieser Angabe aufgeführt sein.
 4
@@ -1146,10 +1163,6 @@ Die Bezeichnung «Mise d'origine» oder «Originalabfüllung» darf nur bei
 Weinen, welche im Wallis abgefüllt worden sind, verwendet werden.
 
 10. Kapitel: Kontrolle
-
-916.142
-- 19 -
-
 1. Abschnitt:
 
 Allgemeines
@@ -1194,7 +1207,9 @@ Die Branchenorganisation führt eine Kontrolle in den Rebbergen durch,
 welche sich namentlich auf die Traubenlast und die Bewirtschaftung bezieht.
 3
 Die Dienststelle überwacht die Anwendung der Kontrollanforderungen.
-Art. 74
+
+916.142
+- 20 Art. 74
 
 Ernteschätzung und Kontrolle der Entwicklung bei der
 Traubenreife
@@ -1215,9 +1230,7 @@ Art. 75
 Geltungsbereich
 Die quantitative und qualitative Kontrolle der Weinernte erstreckt sich auf die
 gesamte Traubenernte, die für die Kommerzialisierung, mit Ausnahme der
-
-916.142
-- 20 Tafeltrauben, bestimmt ist.
+Tafeltrauben, bestimmt ist.
 Art. 76
 Durchführung und Überwachung
 1
@@ -1257,12 +1270,15 @@ Qualitative Festlegung
 Die Kontrolle des natürlichen Zuckergehaltes von jeder Traubenlieferung
 wird mittels Refraktometer vorgenommen, deren Modelle durch das
 Kantonslaboratorium zugelassen sein müssen.
-2
-Die Bestimmung des natürlichen Zuckergehaltes (% Brix) hat auf Grund
+
+916.142
+- 21 Die Bestimmung des natürlichen Zuckergehaltes (% Brix) hat auf Grund
 einer repräsentativen Auswahl von der Gesamteinlieferung zu erfolgen.
 3
 Die Einkellerer sind verantwortlich für das gute Funktionieren der
 verwendeten Refraktometer.
+2
+
 Art. 79
 Bestätigung der Ernteeinlieferung
 1
@@ -1276,9 +1292,7 @@ d) das Datum und die Unterschrift des Einkellerers.
 2
 Beanstandungen zwischen den Interessierten müssen im Moment der
 Kontrolle eingebracht werden. In diesem Falle wird eine zweite Kontrolle
-
-916.142
-- 21 durchgeführt.
+durchgeführt.
 3
 Wird in Bezug auf die Qualität eine Differenz festgestellt, entnimmt der
 Einkellerer eine Probe, die so schnell als möglich dem Kantonslaboratorium
@@ -1318,7 +1332,9 @@ erstellt einen jährlichen Weinerntebericht.
 Die Bescheinigungen, die Doppel der Einkellerungsdeklaration und der
 Bestätigungen der Ernteeinlieferungen bleiben beim Einkellerer, welcher
 diese als Buchhaltungsdokumente der Kellerei zuhanden der offiziellen
-Kontrollorgane des Bundes und des Kantons aufbewahren muss.
+
+916.142
+- 22 Kontrollorgane des Bundes und des Kantons aufbewahren muss.
 4
 Der Kantonschemiker übergibt der Branchenorganisation die Liste der
 Unternehmen, welche eingekellert haben, sowie die gesamten
@@ -1332,9 +1348,6 @@ Stand der Bestände, die Aufzeichnung der Aus- und Eingänge sowie die
 Buchhaltungsbelege zur Verfügung halten.
 2
 Diese Dokumente müssen während zehn Jahren aufbewahrt werden.
-
-916.142
-- 22 -
 
 5. Abschnitt:
 
@@ -1366,10 +1379,9 @@ erstellen.
 
 11. Kapitel: Grand Cru
 Art. 85 1
+1
 
 Definition und allgemeine Bedingungen
-
-1
 
 Unter «Grand Cru» (GC) versteht man einen Wein von höherer Qualität, der
 die Typizität des Terroirs und die Eigenart der einheimischen und
@@ -1384,7 +1396,9 @@ folgenden Gebieten definiert werden:
 - Rebsorte(n) nach dem spezifischen Gebiet;
 - Abgegrenzte Produktionsgebiete;
 - Bezeichnungs und Etikettierungsvorschriften;
-- Kontrollvorschriften;
+
+916.142
+- 23 - Kontrollvorschriften;
 - Finanzierungsart.
 Art. 86
 Reglement
@@ -1400,12 +1414,9 @@ gemeinsame homogene Boden- und Klimaverhältnisse aufweisen.
 Dieses Reglement muss durch den Staatsrat homologiert werden.
 4
 Es darf nur ein Reglement pro Grand Cru Gemeinde oder Region geben.
-
-916.142
-- 23 Restriktivere Anforderungen als die in dieser Verordnung dürfen angewandt
-werden.
 5
-
+Restriktivere Anforderungen als die in dieser Verordnung dürfen angewandt
+werden.
 Art. 87
 Anzuwendende Bestimmungen
 Die Bestimmungen in Bezug auf die Kategorie I (AOC) sind für den Grand
@@ -1451,7 +1462,9 @@ festgelegt:
 °Oe
 %Brix
 Weisse Rebsorten
-Chasselas
+
+916.142
+- 24 Chasselas
 78,0
 18,8
 Humagne blanc, Resi
@@ -1475,12 +1488,9 @@ Cornalin, Gamay, Humagne rouge, Syrah
 Die Spätlese ist ein süsser Wein, der aus nachfolgenden Rebsorten stammt:
 Petit Arvine, Amigne, Sylvaner, Pinot gris, Marsanne blanche, Rousanne,
 Savagnin blanc.
-
-916.142
-- 24 In Abweichung von Artikel 41 Absatz 3 ist jede Verminderung des
-natürlichen Mindestzuckergehalts verboten.
 3
-
+In Abweichung von Artikel 41 Absatz 3 ist jede Verminderung des
+natürlichen Mindestzuckergehalts verboten.
 Art. 91
 Quantitative Ertragsgrenzen (QEG)
 1
@@ -1524,8 +1534,9 @@ Vorbehalt nachfolgender Absätze 3 und 4 verboten.
 3
 Weine aus Spätlese können vermischt werden, wenn die vermischten
 Rebsorten in der Rebsortenliste des Grand Cru enthalten sind.
-4
-Alle Rebsorten die für die Zusammensetzung des Dôle Grand Cru in Frage
+
+916.142
+- 25 Alle Rebsorten die für die Zusammensetzung des Dôle Grand Cru in Frage
 kommen, müssen den Anforderungen der Rotweine der Kategorie des Grand
 Cru entsprechen.
 5
@@ -1538,9 +1549,9 @@ Jeder Verschnitt und jede Zugabe ist verboten.
 8
 Für die Spätlese ist jede Methode zur Anreicherung der Trauben und des
 Mostes verboten.
+4
 
-916.142
-- 25 Art. 94
+Art. 94
 Bezeichnung und Etikettierung
 1
 Die Bezeichnung Grand Cru darf nur im Zusammenhang mit dem Namen der
@@ -1589,7 +1600,9 @@ Die Branchenorganisation erstellt ein Kontrollreglement und unterbreitet dies
 dem Departement zur Genehmigung.
 2
 Dieses Reglement enthält namentlich folgende Elemente:
-a) die Bestimmungen bezüglich der fortlaufenden Arbeiten und der
+
+916.142
+- 26 a) die Bestimmungen bezüglich der fortlaufenden Arbeiten und der
 Kontrollen der Grand Cru Parzellen;
 b) die Zusammensetzung der Degustationskommission und der
 Rekursmöglichkeiten;
@@ -1597,9 +1610,6 @@ c) die Degustationsgrundsätze;
 d) die besonderen Etikettierungsregeln;
 e) die Bestimmungen betreffend der Kontrolle der Vermarktung;
 f) die Grundsätze und die Modalitäten der Finanzierung;
-
-916.142
-- 26 -
 
 12. Kapitel: Weinhandelskontrolle
 Art. 98
@@ -1643,7 +1653,9 @@ festgelegten Erhebungsdaten dem Kantonslaboratorium übermitteln.
 2
 Die Dienststelle muss einmal jährlich die gewünschten Angaben über die
 Rebbauflächen dem Kantonschemiker übermitteln.
-Art. 102 Verkaufverfügbarkeiten
+
+916.142
+- 27 Art. 102 Verkaufverfügbarkeiten
 1
 Jeder Einkellerer hat seine vorhandene Weinlagermenge am 31. Dezember
 festzuhalten, diese auf dem Erhebungspapier festzuhalten und dieses bis zum
@@ -1657,9 +1669,7 @@ b) Durchschnittliche Preise, aufgeschlüsselt nach Bezeichnung.
 3
 Jeder Einkellerer, welcher durch das Kantonslaboratorium dazu bestimmt
 wurde, hat auf Vorschlag der Branchenorganisation auf einen zu
-
-916.142
-- 27 bestimmenden Zeitpunkt den durchschnittlichen Preis der offen verkauften
+bestimmenden Zeitpunkt den durchschnittlichen Preis der offen verkauften
 Weine für die wichtigsten Bezeichnungen zu erstellen und diese Angaben
 innert 30 Tagen dem Kantonschemiker zu übermitteln.
 4
@@ -1701,20 +1711,20 @@ Massnahmen eine unbefugte Bearbeitung dieser Daten verunmöglicht wird.
 3
 Die Weitergabe von Angaben der Erhebungspapiere an die Steuerbehörde
 oder an Dritte ist untersagt.
-4
-Die Ergebnisse der Erhebungen werden in einer Form veröffentlicht, die jede
+
+916.142
+- 28 Die Ergebnisse der Erhebungen werden in einer Form veröffentlicht, die jede
 Identifizierung der betreffenden Personen, Unternehmen oder Betriebe
 ausschliesst.
 5
 Das Kantonslaboratorium vernichtet die Personenbezeichnungen und die
 Erhebungspapiere, sobald sie für die Erfassung, Vervollständigung und
 Kontrolle der Daten nicht mehr benötigt werden.
+4
+
 Art. 106 Auskünfte
 Der Kantonschemiker ist berechtigt, alle erforderlichen Auskünfte einzuholen
 und in Akten der auskunftspflichtigen Personen Einsicht zu nehmen.
-
-916.142
-- 28 -
 
 14. Kapitel: Rechtschutz, Massnahmen und Sanktionen
 Art. 107 1
@@ -1754,13 +1764,16 @@ Soweit die Kosten die durch die Delegierung von Aufgaben an die
 Branchenorganisation der vorliegenden Verordnung verursacht wird, weder
 vom Bund noch vom Kanton übernommen wird, hat die Branchenorganisation
 das Recht eine jährliche Gebühr zu verlangen.
-2
-Das mit der Lebensmittekontrolle beauftragte Departement bestimmt die
+
+916.142
+- 29 Das mit der Lebensmittekontrolle beauftragte Departement bestimmt die
 Höhe der Gebühren wobei ausschliesslich der eingekellerten Menge
 AOC-Weine Rechnung getragen wird.
 3
 Die Gebühren werden durch die Branchenorganisation direkt bei den
 Einkellerern und Selbsteinkellerern erhoben.
+2
+
 Art. 114 Übergangsbestimmungen
 1
 Alle laufenden Verfahren im Zeitpunkte des Inkrafttretens dieser Verordnung
@@ -1768,12 +1781,9 @@ werden nach altem Recht behandelt.
 2
 Die Gemeinden, welche über eine Grand Cru Reglement verfügen, müssen
 ihre Bestimmungen dieser Verordnung bis zum 31. Dezember 2006 anpassen.
-
-916.142
-- 29 Artikel 28 tritt für die Weinernte 2005 in Kraft. Für die Weinernte 2004
-bleiben die alten Bestimmungen in Kraft.
 3
-
+Artikel 28 tritt für die Weinernte 2005 in Kraft. Für die Weinernte 2004
+bleiben die alten Bestimmungen in Kraft.
 Art. 115 Aufhebungen
 Sind aufgehoben:
 a) die Artikel 19, 20, 21, 22, 23, 24, 25 Absatz 1, 27, 28, 29, 30 und 31 der
@@ -1798,7 +1808,14 @@ Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 So beschlossen im Staatsrat zu Sitten, den 17. März 2004.
 Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
+
+916.142
+- 30 Titel und Änderungen
+
+Veröffentlichung
+
+Inkrafftreten
+
 V über den Rebbau und den Wein vom 17.
 März 2004
 1
@@ -1808,14 +1825,11 @@ März 2004
 2
 Änderung vom 23. September 2009: n.W.:
 Art. 36, 38-41, 43-46, 59, 61, 62
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+3
+Änderung vom 19.06.2013
 
-Powered by TCPDF (www.tcpdf.org)
-
-Veröffentlichung
 GS/VS 2004, 193
 
-Inkrafftreten
 1.5.2004
 
 GS/VS 2007, 253
@@ -1825,3 +1839,11 @@ GS/VS 2007, 253
 Abl. Nr. 40/2009
 
 1.9.2009
+
+BO No 26/2013
+
+1.06.2013
+
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Powered by TCPDF (www.tcpdf.org)
