@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/1656/show_as_json"
+version: "2013-06-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/1799/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (GPR)
 
-Vom 10.03.1992 (Stand 01.01.2013)
+Vom 10.03.1992 (Stand 01.06.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -85,11 +85,13 @@ beschliesst:
 
 ###### § 9 b) Vorsitz bei Gemeinderatswahlen
 
-<sup>1</sup> Bei Gemeinderatswahlen führt eine Friedensrichterin oder ein Friedensrichter den Vorsitz im Wahlbüro. \*
+<sup>1</sup> Bei Gemeinderatswahlen leitet eine gewählte Stimmenzählerin oder ein gewählter Stimmenzähler das Wahlbüro beziehungsweise die Durchführung der Wahl in Gemeinden mit Versammlungswahl. \*
 
-<sup>2</sup> Sie oder er leitet die Verhandlung bei der Durchführung dieser Wahl in der Gemeindeversammlung. \*
+<sup>1<sup>bis</sup></sup> Die gewählten Stimmenzählerinnen und -zähler bestimmen den Vorsitz selber. Kommt keine Wahl zustande, wird die Leitung dem ältesten Mitglied übertragen. \*
 
-<sup>3</sup> Sind alle Friedensrichterinnen oder Friedensrichter durch zwingende Gründe an der Ausübung des Amtes verhindert, bezeichnet das zuständige Departement die Friedensrichterin oder den Friedensrichter eines anderen Kreises als Vorsitzende oder Vorsitzenden. \*
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
 
 ###### § 10 c) Entschädigung
 
@@ -856,6 +858,10 @@ Bd. 14 S. 169
 | 06.12.2011 | 01.01.2013 | § 9 Abs. 3 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 27 Abs. 1, lit. 2., b) | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 27 Abs. 1, lit. 3. | geändert | 2012/5-02 |
+| 15.01.2013 | 01.06.2013 | § 9 Abs. 1 | geändert | 2013/2-02 |
+| 15.01.2013 | 01.06.2013 | § 9 Abs. 1<sup>bis</sup> | eingefügt | 2013/2-02 |
+| 15.01.2013 | 01.06.2013 | § 9 Abs. 2 | aufgehoben | 2013/2-02 |
+| 15.01.2013 | 01.06.2013 | § 9 Abs. 3 | aufgehoben | 2013/2-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -864,9 +870,13 @@ Bd. 14 S. 169
 | Erlass | 10.03.1992 | 01.01.1993 | Erstfassung | Bd. 14 S. 169 |
 | § 1 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 9 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 9 Abs. 1 | 15.01.2013 | 01.06.2013 | geändert | 2013/2-02 |
+| § 9 Abs. 1<sup>bis</sup> | 15.01.2013 | 01.06.2013 | eingefügt | 2013/2-02 |
 | § 9 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 9 Abs. 2 | 15.01.2013 | 01.06.2013 | aufgehoben | 2013/2-02 |
 | § 9 Abs. 3 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 9 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 9 Abs. 3 | 15.01.2013 | 01.06.2013 | aufgehoben | 2013/2-02 |
 | § 11 | 07.03.2000 | 01.07.2000 | Titel geändert | 2000 S. 84 |
 | § 11 Abs. 2 | 07.03.2000 | 01.07.2000 | aufgehoben | 2000 S. 84 |
 | § 12 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
