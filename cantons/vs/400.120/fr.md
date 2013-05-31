@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "400.120"
-title: "Reglement über die Übernahme der Fahrkosten für die Lernenden und die Schüler der Sekundarstufe II"
+title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/99956/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/99968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 400.120
 -1-
 
-Réglement
-concernant les modalités de prise en charge des
-frais de transport pour les apprentis et étudiants
-du secondaire du deuxième degré général
+Règlement concernant les modalités de prise en
+charge des frais de déplacement en transport
+public pour les apprentis et étudiants du
+secondaire du deuxième degré général
 du 6 juin 2012
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais du 8 mars 1907;
-vu l’article 12 alinéa 3 de la loi sur l’instruction publique du 14 juillet 1962;
+vu l’article 12 alinéa 3 de la loi sur l’instruction publique du 4 juillet 1962;
 vu la loi sur les communes du 5 février 2004;
 vu la loi concernant la deuxième étape de la mise en œuvre de la réforme de la
 péréquation financière et de la répartition des tâches entre la Confédération, le
@@ -35,9 +35,9 @@ ainsi que de permettre une politique à long terme de développement durable.
 Art. 2
 Champ d'application
 1
-Le présent règlement s’applique à la prise en charge des frais de déplacement
+Le présent règlement s'applique à la prise en charge des frais de déplacement
 en transport public entre les lieux de domicile et de cours des apprentis et des
-élèves du secondaire du deuxième degré général.
+étudiants du secondaire du deuxième degré général.1
 2
 Un « apprenti » est une personne au bénéfice d'un contrat d'apprentissage
 approuvé par l'autorité cantonale compétente, suivant une formation duale ou
@@ -65,16 +65,16 @@ Dans le présent règlement, toute désignation de personne ou de statut vise in
 400.120
 -2f) certificat de maturité gymnasiale;
 g) ainsi que les années propédeutiques ou passerelles du secondaire du
-deuxième degré autorisées par le Département en charge de l'éducation.
+deuxième degré autorisées par le Département en charge de la formation.1
 5
 Sont également concernés:
-a) les élèves suivant la formation dans une école préprofessionnelle (EPP), y
-compris les classes d’accueil de la scolarité post-obligatoire (CASPO),
-ceux suivant une mesure transitoire ou une formation cantonale d’une
-durée minimale d’une année et qui sont autorisés par le Département en
-charge de l’éducation;
-b) les élèves autorisés par le Département en charge de l’éducation à suivre
-une formation dans une école publique hors canton.
+a) les étudiants suivant la formation dans une école préprofessionnelle (EPP),
+y compris les classes d'accueil de la scolarité post-obligatoire (CASPO),
+ceux suivant une mesure transitoire ou une formation cantonale d'une
+durée minimale d'une année et qui sont autorisés par le Département en
+charge de la formation;1
+b) les étudiants autorisés par le Département en charge de la formation à
+suivre une formation dans une école publique hors canton.1
 6
 Les frais de déplacement en transport public pour se rendre sur le lieu de
 travail ou de stage (maturités spécialisées santé-social, maturité
@@ -84,6 +84,12 @@ Pour les apprentis qui effectuent la maturité professionnelle intégrée (avec
 des lieux de cours différents), les frais de déplacement en transport public
 correspondent au trajet entre le lieu de domicile et le lieu de cours le plus
 éloigné.
+8
+Les apprentis domiciliés en Valais et dont le contrat d'apprentissage est
+validé par un autre canton doivent adresser une copie de leur contrat
+d'apprentissage et une attestation de domicile au Service en charge de la
+formation professionnelle du canton du Valais. Une fois ces documents reçus
+et validés par le Service en question, les apprentis reçoivent leur rail-check.1
 Art. 3
 Conditions
 Pour bénéficier de la prise en charge prévue dans le présent règlement, les
@@ -93,17 +99,37 @@ b) fréquenter un établissement scolaire public ou privé du secondaire du
 deuxième degré général ou professionnel;
 c) habiter à plus de 2,5 km de l’établissement fréquenté;
 d) utiliser un transport public.
-Art. 4
-Information et transmission
+Art. 4 1
 1
+
+Tâches et responsabilités
+
 Les directions des écoles du secondaire du deuxième degré sont tenues
 d’informer leurs élèves des conditions d’octroi de la prise en charge des frais
 de transports.
 2
-Les directions des écoles du secondaire du deuxième degré général
-transmettent la liste des élèves concernés au Département en charge des
-transports dans les délais requis. Elles attestent de l’exactitude des données
-transmises.
+Les directions des écoles du secondaire du deuxième degré effectuent la mise
+à jour de la liste des étudiants dans les délais requis. Elles attestent de
+l'exactitude des données.1
+3
+Les services concernés du département en charge de la formation
+transmettent aux communes pour validation du domicile les listes des
+apprentis et des étudiants fréquentant un établissement défini à l'article 3 lettre
+b du présent règlement. La date de référence pour le contrôle des données est
+le 31 mars de l'année en cours.1
+4
+Les services concernés du département en charge de la formation
+transmettent les listes validées par les communes au service en charge des
+
+400.120
+-31
+
+transports.
+5
+Le service en charge des transports vérifie que les apprentis et les étudiants
+figurant sur les listes remplissent la condition d'octroi prévue à l'article 3 lettre
+c du présent règlement. Il calcule le montant des bons (ci-après «rail-check»)
+et les émet en collaboration avec les CFF.1
 Art. 5
 
 Frais de déplacement pour les apprentis suivant des cours
@@ -115,92 +141,133 @@ interentreprises donnés en Valais sont à la charge des entreprises formatrices
 Le Fonds cantonal en faveur de la formation professionnelle prend en charge
 les coûts supplémentaires pour les cours interentreprises fréquentés hors
 canton.
-Art. 6
+Art. 6 1
 
-Elèves des écoles privées
+Etudiants des écoles privées
 
-400.120
--3Les élèves en formation dans une école privée du canton du Valais et suivant
-des cours de niveau secondaire II général pour accéder à un titre reconnu sur
-le plan fédéral sont admis à la prise en charge des frais de transport public
-selon les mêmes règles que pour les élèves des écoles publiques.
-2
-Le Département en charge de l'éducation tient à jour une liste des écoles
-privées du canton du Valais mentionnées à l’alinéa 1.
-3
-Les écoles privées de l’alinéa 1 sont tenues d’informer leurs élèves des
-conditions d’octroi de la prise en charge des frais de transport et de transmettre
-la liste des élèves concernés au Département en charge de l'éducation dans les
-délais requis. Elles attestent de l’exactitude des données transmises.
 1
 
+Les étudiants en formation dans une école privée du canton du Valais et
+suivant des cours de niveau secondaire II général pour accéder à un titre
+reconnu sur le plan fédéral sont admis à la prise en charge des frais de
+déplacement en transport public selon les mêmes règles que pour les élèves
+des écoles publiques.1
+2
+Le Département en charge de la formation tient à jour une liste des écoles
+privées du canton du Valais mentionnées à l'alinéa 1.1
+3
+Les écoles privées de l'alinéa 1 sont tenues d'informer leurs étudiants des
+conditions d'octroi de la prise en charge des frais de déplacement en transport
+public et de transmettre la liste des étudiants concernés au Département en
+charge de la formation dans les délais requis. Elles attestent de l'exactitude des
+données transmises.1
 Art. 7
 Rail-check
 1
-La prise en charge des frais de transport public se fait sous la forme d’un bon
-(ci-après
-« rail-check ») émis par le Département en charge des transports et envoyé aux
-ayants droit, déduction faite de la part parentale. Le rail-check permet
-d’acquérir un abonnement de parcours personnel et intransmissible.
+La prise en charge des frais de déplacement en transport public se fait sous la
+forme d'un rail-check envoyé aux ayants droit. Le rail-check permet, en
+principe, d'acquérir un abonnement de parcours personnel et intransmissible.1
+1bis
+Le montant du rail-check correspond aux deux tiers de l'abonnement de
+parcours deuxième classe entre les lieux de domicile et de cours, mais au
+maximum aux deux tiers du prix selon l'âge de l'abonnement général
+deuxième classe, le solde du prix de l'abonnement choisi étant à la charge des
+parents.1
+1ter
+Pour les apprentis qui n'ont qu'un seul jour de cours par semaine ou des
+cours-blocs deux ou trois fois l'an, l'acquisition d'un maximum de 13 cartes
+multicourses demi-tarif couverte par le rail-check reste possible. Dans ce cas,
+l'abonnement demi-tarif obligatoire couvrant également la partie «loisir» est à
+la charge des parents et doit être présenté au guichet lors de l'achat de cartes
+multicourses.1
 2
 Le rail-check doit être utilisé pour acheter un abonnement répondant le
 mieux aux besoins de mobilité de l’ayant droit. Les surcoûts éventuels
 découlant du type d’abonnement choisi sont à la charge des parents.
-3
-La validité du rail-check est limitée dans le temps.
+
+400.120
+-4La validité du rail-check est limitée dans le temps.
 4
-Pour les jeunes qui bénéficient de réductions sur le tarif des forfaits de par
-l'activité professionnelle ou la détention d'un abonnement général des parents
-ou autres, le forfait délivré correspondra aux deux tiers du coût réel du titre de
-transport. Le montant du rail-check peut ne pas être totalement utilisé.
+Selon le type d'abonnement choisi et pour les jeunes qui bénéficient de
+réductions sur les tarifs des entreprises de transport de par l'activité
+professionnelle, la détention d'un abonnement général des parents ou autres, le
+montant du rail-check peut ne pas être totalement utilisé.1
+3
+
 Art. 8
 Dates d’émission des rail-check
 1
-Les rail-check sont envoyés aux ayants droit avant le début de chaque année
-scolaire, mais au plus tard durant les deux semaines qui suivent la rentrée
-scolaire.
+Les rail-check sont envoyés aux ayants droit en principe au début août mais
+au plus tard avant le début de l'année scolaire, pour autant qu'ils soient inscrits
+auprès des écoles dans les délais requis.1
+1bis
+Pour les apprentis dont le contrat est en cours d'analyse, les rail-check sont
+envoyés au plus tard dans les deux semaines qui suivent la validation du
+contrat d'apprentissage.1
 2
-Les élèves sont tenus d’annoncer au secrétariat des écoles concernées tout
-changement d’adresse qui peut avoir une influence sur leur rail-check.
+Les ayants droit sont tenus d'annoncer au secrétariat des écoles concernées,
+dans un délai maximal d'une semaine, tout changement d'adresse qui peut
+avoir une influence sur leur rail-check.1
 3
-En cas de déménagement en cours d’année scolaire, l’élève doit retourner au
-Département en charge des transports, dans un délai de dix jours, son titre de
-transport et une attestation du nouveau domicile afin que celui-ci émette un
-nouveau rail-check correspondant à ses besoins.
+En cas de déménagement en cours d'année scolaire, l' ayant droit doit
+retourner au service en charge des transports, dans un délai de dix jours, son
+titre de transport et une attestation du nouveau domicile afin que celui-ci
+émette un nouveau rail-check correspondant à ses besoins.1
 Art. 9
 Financement
 1
-La participation parentale s’élève à un tiers des frais de transport public, les
-deux tiers restant étant pris en charge à part égale entre le canton du Valais et
-la commune de domicile de l’ayant droit.
+La participation parentale s'élève en principe à un tiers des frais de
+déplacement en transport public, les deux tiers restants étant pris en charge à
+parts égales entre le canton du Valais et la commune de domicile de l'ayant
+droit. Les dispositions de l'article 4 alinéa 3 sont applicables.1
 2
 Les communes reçoivent directement des entreprises de transport les factures
 par degré avec notamment le nom des ayants droit, les montants utilisés ainsi
-que les dates d’achat. Les communes sont tenues de payer les factures dans les
-délais impartis et transmettent ensuite les demandes de versement de la
-participation cantonale au Département en charge de l'éducation.
-
-400.120
--4Les communes reçoivent les éventuelles demandes de remboursement de la
+que les dates d'achat. Les communes sont tenues de payer les factures dans les
+délais impartis et de transmettre ensuite les demandes de versement de la
+participation cantonale au Département en charge de la formation.1
+2bis
+En cas de contestation relative au domicile des ayants droit, les communes
+sont tenues de régler la totalité des factures aux entreprises de transport dans
+les délais requis. Les contestations liées au domicile des ayants droit doivent
+être réglées ensuite entre les communes concernées.1
+3
+Les communes reçoivent les éventuelles demandes de remboursement de la
 part des ayants droit qui auraient acquis préalablement un titre de transport
 avant la réception du rail-check. Elles effectuent le remboursement sur la base
 des justificatifs requis et transmettent ensuite les demandes de versement de la
-participation cantonale au Département en charge de l'éducation.
-3
+participation cantonale au Département en charge de la formation.1
+4
+Pour les apprentis et les étudiants arrivant dans le canton en cours d'année,
+les dispositions de l'article 4 sont applicables, la date de référence étant celle
+de l'annonce d'arrivée dans la commune. La commune de domicile est tenue
+de payer les factures dans les délais impartis et de transmettre ensuite les
+demandes de versement de la participation cantonale au Département en
+charge de la formation.1
 
-Art. 10
+400.120
+-5Art. 10
+
 Remises consenties par les entreprises de transport
+
 Les éventuelles remises accordées par les transporteurs à l'Etat sont affectées
-au paiement de ses frais engendrés par le travail centralisé qu'il effectue
-notamment pour l'établissement et l'émission des rail-check.
+au paiement des frais engendrés par le travail centralisé qu'il effectue
+notamment pour l'établissement et l'émission des rail-check.1
 Art. 11
 Interruption de la formation
-Toute interruption de la formation implique le renvoi de l’abonnement, dans
-un délai de dix jours, au Département en charge des transports.
-Art. 12
-Règlement d'application
-Les cas particuliers peuvent être réglés par une directive élaborée par les
-Départements en charge des transports et en charge de l'éducation.
+1
+Toute interruption de la formation implique le renvoi de l'abonnement, dans
+un délai de dix jours, au service en charge des transports, ce dernier transmet
+l'abonnement aux CFF qui remboursent directement à la commune concernée
+le montant du rail-check non utilisé.1
+2
+La commune est chargée de rembourser à l'ayant droit et au canton le
+montant correspondant. 1
+Art. 12 1
+
+Cas particuliers
+
+Les cas particuliers peuvent être réglés par une décision du Conseil d'Etat.1
 Art. 13
 Entrée en vigueur
 Le présent règlement, publié au Bulletin Officiel, entre en vigueur le 1er
@@ -217,5 +284,23 @@ administratives du 6 octobre 1976, qui statue de manière définitive.
 Ainsi adopté en Conseil d’Etat, le 6 juin 2012.
 La présidente du Conseil d’Etat: Esther Waeber-Kalbermatten
 Le chancelier d'Etat: Philipp Spörri
+Intitulé et modifications
+1
+
+Modification du 19.06.2013
+
+Nouveau titre selon modification du
+19.06.2013
 
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+RO/VS 2012,230
+BO No 26/2013
+BO No 26/2013
+
+Entrée en
+vigueur
+1.09.2012
+1.06.2013
+1.06.2013
