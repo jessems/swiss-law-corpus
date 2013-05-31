@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2013-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130205-de-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20130601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 5. Februar 2013)
+vom 25. November 1998 (Stand am 1. Juni 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -990,8 +990,7 @@ stehen, haben keinen Anspruch auf eine Entschädigung.
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013
-angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 Fassung gemäss Ziff. IV der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5461).
 Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
@@ -1033,7 +1032,8 @@ Voraussetzungen erfüllt sind:
 a.
 
 Die Aufgabe kann mittelfristig weder durch Auslagerung noch durch eine
-nicht mit FLAG geführte Einheit der zentralen Bundesverwaltung besser erfüllt werden.
+nicht mit FLAG geführte Einheit der zentralen Bundesverwaltung besser
+erfüllt werden.
 
 b.
 
@@ -1601,10 +1601,11 @@ Art. 27g
 
 Durchführung
 
-1 Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der Be-
+1 Zur
 
-weismittel nach Artikel 12 VwVG60. In der Administrativuntersuchung findet jedoch
-keine Zeugeneinvernahme statt.
+Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der
+Beweismittel nach Artikel 12 VwVG60. In der Administrativuntersuchung findet
+jedoch keine Zeugeneinvernahme statt.
 2 Die in die Administrativuntersuchung einbezogenen Behörden und Angestellten
 
 des Bundes sind verpflichtet, an der Feststellung des Sachverhaltes mitzuwirken.
@@ -1721,7 +1722,9 @@ Art. 27m
 Genehmigung in nichtstreitigen Fällen
 (Art. 61b Abs. 2 RVOG)
 
-In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei Monaten nach der Einreichung. Es teilt die Genehmigung dem Kanton und der Bundeskanzlei mit.
+In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei
+Monaten nach der Einreichung. Es teilt die Genehmigung dem Kanton und der
+Bundeskanzlei mit.
 Art. 27n
 
 Genehmigung in streitigen Fällen
@@ -1828,6 +1831,7 @@ Mitteilung des Prüfungsergebnisses; Einwand gegen die Verträge
 seit der Orientierung im Bundesblatt nach Artikel 27q den Vertragskantonen oder
 der Koordinationsstelle sowie der Bundeskanzlei mit.
 2 Stellt das Departement fest, dass der Vertrag dem Recht oder den Interessen des
+
 Bundes zuwiderläuft, so macht es diesen Einwand gegenüber den Vertragskantonen
 und gegebenenfalls der Koordinationsstelle geltend und lädt sie zur Stellungnahme
 ein.
@@ -1899,7 +1903,8 @@ c.
 
 die Delegation von Unterschriften;
 
-d.65 der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
+d.65 der Beizug von externen Beraterinnen und Beratern durch Gruppen und
+Ämter.
 2 Für departementsübergreifende Aufgaben können die zuständigen Departemente
 
 bzw. die Bundeskanzlei eine gemeinsame Geschäftsordnung erlassen.
@@ -1954,7 +1959,8 @@ Informatik und Logistik;
 
 h.
 
-die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den Geschäftsverkehr von Stabs-, Planungs- und Koordinationsorganen;
+die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den
+Geschäftsverkehr von Stabs-, Planungs- und Koordinationsorganen;
 
 i.
 
@@ -1980,7 +1986,8 @@ l.
 
 172.010.1
 
-Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in Anwendung von Artikel 26 Absatz 4 RVOG;
+Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in
+Anwendung von Artikel 26 Absatz 4 RVOG;
 
 m. die Koordination der Information und Kommunikation.
 
@@ -1988,9 +1995,10 @@ m. die Koordination der Information und Kommunikation.
 Bewilligungen zur Vornahme von Handlungen für einen fremden Staat
 und für internationale Gerichte68
 Art. 31
-1 Die Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über Be-
+1 Die
 
-willigungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches69 zur Vornahme von
+Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über
+Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches69 zur Vornahme von
 Handlungen für einen fremden Staat.
 1bis Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember
 199570 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
@@ -2062,7 +2070,9 @@ Wahlperiode den Bestimmungen der Änderung vom 27. November 2009 dieser
 Verordnung angepasst.
 
 Übergangsbestimmung zur Änderung vom 30. Juni 201079
-Ausserparlamentarische Kommissionen, die nicht nach Artikel 8 Absatz 2 im Anhang 2 aufgenommen sind, werden nach Artikel 57d RVOG im Rahmen der nächsten Gesamterneuerungswahl überprüft und im Anhang 2 aufgenommen.
+Ausserparlamentarische Kommissionen, die nicht nach Artikel 8 Absatz 2 im
+Anhang 2 aufgenommen sind, werden nach Artikel 57d RVOG im Rahmen der
+nächsten Gesamterneuerungswahl überprüft und im Anhang 2 aufgenommen.
 75
 76
 77
@@ -2816,7 +2826,9 @@ Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. I
 Abs. 2 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631).
 Bereinigt gemäss Anhang 2 Ziff. II 1 der Postverordnung vom 29. Aug. 2012
 (AS 2012 5009), Ziff. I der V vom 21. Nov. 2012 (AS 2012 6959), vom 30. Nov. 2012
-(AS 2012 6961) und Berichtigung vom 5. Febr. 2013 (AS 2012 3631, 2013 425).
+(AS 2012 6961), Berichtigung vom 5. Febr. 2013 (2013 425) und Art. 12 der V vom
+1. Mai 2013 über die Organisation des Nationalen Kontaktpunktes für die OECDLeitsätze für multinationale Unternehmen und über seinen Beirat, in Kraft seit
+1. Juni 2013 (AS 2013 1313).
 
 45
 
@@ -2987,6 +2999,8 @@ Kommission für Wirtschaftspolitik
 Kommission für das Beschaffungswesen Bund-Kantone
 Landwirtschaftlicher Forschungsrat
 Schweizerisches FAO-Komitee
+Tripartite Kommission des Bundes im Rahmen der flankierenden
+Massnahmen zum freien Personenverkehr
 
 48
 
@@ -2999,9 +3013,8 @@ Departement
 
 Ausserparlamentarische Kommission
 
-Tripartite Kommission des Bundes im Rahmen der flankierenden
-Massnahmen zum freien Personenverkehr
 Zollexpertenkommission
+Eidgenössische Kommission zur Beratung des Nationalen Kontaktpunktes für die OECD-Leitsätze für multinationale Unternehmen
 UVEK
 
 Eidgenössische Arbeitszeitgesetzkommission
@@ -3035,7 +3048,7 @@ dent/in (100 %) (100 %)
 in Franken in Franken
 in Franken
 
-EVD
+WBF
 
 Wettbewerbskommission
 
@@ -3086,7 +3099,7 @@ M2/B
 UVEK
 UVEK
 UVEK
-EVD
+WBF
 UVEK
 EJPD
 
