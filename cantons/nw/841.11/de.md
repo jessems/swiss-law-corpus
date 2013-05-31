@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "841.11"
 title: "Vollzugsverordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2009-07-07"
-source: "https://www.lexfind.ch/tolv/63637/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/63639/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12141"
 format: "pdf"
 ---
 
-841.11 Vollzugsverordnung zum kantonalen Jagdgesetz (Kantonale Jagdverordnung,
-kJSV)
+841.11 Vollzugsverordnung zum kantonalen Jagdgesetz (Kantonale Jagdverordnung, kJSV)
 vom 02. Juni 2008 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 49 des Einführungsgesetzes vom 17. Januar 2007
@@ -95,8 +94,8 @@ Verletztes Wild
 
 1 Wird auf der Hoch- oder Rehjagd offensichtlich verletztes Wild festgestellt, das zum Abschuss freigegeben ist, darf
 dieses von jeder jagdberechtigten Person straffrei erlegt werden, auch wenn sie nicht mehr im Besitze einer
-entsprechenden Wildmarke ist. Vorbehalten bleiben folgende Bedingungen:
 
+entsprechenden Wildmarke ist. Vorbehalten bleiben folgende Bedingungen:
 1.
 
 vor der Besitzergreifung des erlegten Tieres ist der Kontrollschein für einen Hegeabschuss auszufüllen;
@@ -262,20 +261,14 @@ Hochjagd:
 2.
 
 Niederjagd:
+– Rehe
 
 1. September bis 30. September;
 
-–
-
-Rehe
-
 15. Oktober bis 4. November;
 
-–
-
-auf alles übrige, nicht geschützte Niederwild:
+– auf alles übrige, nicht geschützte Niederwild:
 15. Oktober bis 30. November;
-
 3.
 
 Winterjagd:
@@ -699,7 +692,7 @@ ordnungsgemäss ausgefüllten Abschuss-Kontrollscheines ist. Der Verkauf ohne Ko
 
 7 Bei festgestellten Widerhandlungen gegen eidgenössische oder kantonale Jagdrechtsbestimmungen ist unter dem
 Vorbehalt des Ordnungsbussenverfahrens und des Verfahrens bei einem Irrtumsabschuss sofort die Wildhüterin oder
-der Wildhüter beizuziehen. .
+der Wildhüter beizuziehen.
 8 Lehnt die jagdberechtigte Person das Irrtumsabschussverfahren ab, oder bezahlt sie den entsprechenden Wertersatz
 nicht sofort, erfolgt eine Anzeige an die Strafbehörde.
 9 Sehen die Jagdbetriebsvorschriften einen Pflichtabschuss oder eine Abschussprämie vor, sind die ausgefüllten
@@ -801,19 +794,15 @@ zur nordwestlichen Grenzecke des Riedes der Schulgemeinde Stansstad (Parzelle Nr
 des Schulriedes entlang bis zum Rotzbach und diesem entlang bis zur Einmündung in den See sowie 200 m
 hinaus in das vorgelagerte Seegelände.
 
-3.
+3. 13
 
 Wildasyl Schwalmis-Brisen
-Grenzen: Vom Brisen (P. 2404) in nordöstlicher Richtung der Kantonsgrenze folgend über den Glatt Grat (P. 2191),
-Risetenstock (P. 2290.3), das Hinter Jochli (P. 2105), Schwalmisplanggen (P. 2195.3), Schwalmis (P. 2246.0),
-Vorder Jochli (P. 2002), Jochlistock (P. 2069.8), Gandispitz (P. 1996.2) bis zum Zingel (P. 1901) und von dort in
-westlicher Richtung dem äussersten Fluhrand entlang bis zum Einschnitt des Gäntiweges. Dem ordentlichen
-Fussweg folgend über den Gross Platten-Graben und dem Fussweg entlang bis zur Fusswegkreuzung (P. 1261),
-dem Wildbeobachtungspfad entlang über die Siten zum Aengibach. Dem Aengibach entlang aufwärts bis zur
-Wasserscheide Stafel (P. 1532) und von dort dem markierten Wanderweg entlang über Unter Büelhütte, Satteli (P.
-1757), Brisenhaus SAC (P. 1753), Unterem Stock (P. 1713) zum Stockgädeli (P. 1632). Von dort der westlichen
-Felskante des Waldbruders aufwärts folgend über P. 2000 und P. 1970 in gerader Linie zum Brisen (P. 2404).
 
+Grenzen: Von Schwalmisplanggen (P. 2195.3), Schwalmis (P. 2246.0), Vorder Jochli (P. 2002), Jochlistock (P.
+2069.8), Gandispitz (P. 1996.2) bis zum Zingel (P. 1901) und von dort in westlicher Richtung dem äussersten
+Fluhrand entlang bis zum Einschnitt des Gäntiweges. Dem ordentlichen Fussweg folgend über den Gross PlattenGraben und dem Fussweg entlang bis zur Fusswegkreuzung (P. 1261), dem Wildbeobachtungspfad entlang über
+die Siten zum Aengibach. Dem Aengibach entlang aufwärts bis zur Wasserscheide Stafel (P. 1532) und von dort
+gradlinig bergwärts bis zum (P. 1819) dem Fluhrand entlang zum Ausgangspunkt Schwalmisplanggen (P. 2195.3).
 4.
 
 Gnappiried Stans
@@ -828,23 +817,23 @@ Die Ausübung der Wasserwildjagd ist in den folgenden Gebieten verboten:
 1.
 
 im Raum Stansstad-Stans-Ennetmoos-Hergiswil
-
-Grenzen: Vom Zingelsteinbruch an der Kehrsitenstrasse in Stansstad dem Fusse des Bürgenberges entlang südlich bis
-an die Liegenschaft Oberst Mühle in Stans. Von dort dem Bürgenberg entlang östlich bis zur Brücke über den Bach
-bei der Risismühle, von da der Strasse entlang südwestlich bis zur Liegenschaft Elektro-Bachmann in der
+Grenzen: Vom Zingelsteinbruch an der Kehrsitenstrasse in Stansstad dem Fusse des Bürgenberges entlang südlich
+bis an die Liegenschaft Oberst Mühle in Stans. Von dort dem Bürgenberg entlang östlich bis zur Brücke über den
+Bach bei der Risismühle, von da der Strasse entlang südwestlich bis zur Liegenschaft Elektro-Bachmann in der
 Spichermatt, von dort in gerader Linie zum Rotzwinkel und dann der Rotzlochstrasse folgend bis zum Beginn des
 Hinterbergwaldes hinter den Bauten der im Rotzloch ansässigen Firmen. Vom Beginn des Hinterbergwaldes in
 gerader Linie über den See zum Hellegg und dann der Kantonsstrasse entlang über Hergiswil bis zur
 Kantonsgrenze Nidwalden/Luzern. Von dort dem Friedbach entlang bis zur Mündung in den See und dann in
 gerader Linie zum Ausgangspunkt in Stansstad, Zingelsteinbruch, zurück;
+
 2.
 
 im Raum Kehrsiten
-
 Grenzen: In Hüttenort vom Seeufer senkrecht aufwärts bis zur Kantonsstrasse vor dem Gasthaus Hüttenort und dann
 der Strasse entlang über Kehrsiten bis zur Station Kehrsiten-Bürgenstock. Von dort hinunter zum Seeufer und von
 da 200 m senkrecht zum Ufer in den See hinaus und dann in einem Abstand von 200 m der Uferlinie folgend
 wieder zurück bis nach Hüttenort;
+
 3.
 
 im Raum Ennetbürgen-Buochs-Beckenried
@@ -862,11 +851,10 @@ Wildernde Hunde
 
 1 Hunde, die sich unbeaufsichtigt in den Wildeinständen herumtreiben und Wildspuren aufnehmen, Wild verfolgen,
 Wild hetzen oder reissen, gelten als wildernde Hunde. Diese dürfen von den Wildhüterinnen oder den Wildhütern erlegt
-
 werden.
 2 Nach Möglichkeit ist die Hundehalterin oder der Hundehalter nach dem erstmaligen Beobachten des Wilderns zu
-verwarnen.
 
+verwarnen.
 § 46
 
 Verwilderte Hauskatzen
@@ -965,7 +953,6 @@ das Verbot der Jagd aus wichtigen Gründen.
 Direktion
 
 Die Direktion ist insbesondere zuständig für:
-
 1.
 
 Massnahmen gegen die Ausbreitung und Vermehrung von Tieren, die nicht zur einheimischen Artenvielfalt gehören
@@ -1088,6 +1075,7 @@ Wildschutzorgane
 
 1 Die Wildschutzorgane haben Widerhandlungen gegen eidgenössisches oder kantonales Jagdrecht sowie Verstösse
 gegen die Naturschutzgesetzgebung bei der Strafbehörde anzuzeigen; § 58 bleibt vorbehalten.
+
 2 Die Wildhüterinnen und Wildhüter sowie die Mitglieder des Polizeikorps haben die Eigenschaft von Beamten der
 gerichtlichen Polizei (Art. 26 JSG).
 
@@ -1126,6 +1114,7 @@ Ordnungsbussenverfahren
 1. Grundsätze
 
 1 Übertretungen der kantonalen Jagdgesetzgebung können im Ordnungsbussenverfahren geahndet werden, sofern die
+
 Voraussetzungen gemäss Art. 43 kJSG 2 erfüllt sind.
 2 Bei Fehlabschüssen ist das Ordnungsbussenverfahren nur anwendbar, wenn die jagdberechtigte Person die Jagd
 sofort abgebrochen und unverzüglich die Wildhüterin oder den Wildhüter benachrichtigt hat.
@@ -1168,11 +1157,9 @@ zuständig.
 2 Der Wertersatz richtet sich nach dem Anhang 2.
 
 VII.
-
-SCHLUSSBESTIMMUNGEN
-
 § 64
 
+SCHLUSSBESTIMMUNGEN
 Aufhebung bisherigen Rechts
 
 Das Dienstreglement vom 2. November 1964 für die Wildhüter 8 , das Reglement vom 5. April 1993 über die Kontrolle
@@ -1231,3 +1218,7 @@ Fassung gemäss Regierungsratsbeschluss vom 7. Juli 2009, A 2009, 1293, 1330
 12
 
 NG 841.15
+
+13
+
+Fassung gemäss Regierungsratsbeschluss vom 22. Januar 2013, A 2013, 207; in Kraft seit 1. Juni 2013
