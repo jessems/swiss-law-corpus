@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Verordnung des UVEK vom 5. Oktober 2007 über Radio und Fernsehen"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20121201-de-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20130601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des UVEK
 
 784.401.11
 
-vom 5. Oktober 2007 (Stand am 1. Dezember 2012)
+vom 5. Oktober 2007 (Stand am 1. Juni 2013)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -26,8 +26,9 @@ Fernsehverordnung vom 9. März 20072 (RTVV),3
 verordnet:
 
 1. Kapitel: Änderung meldepflichtiger Sachverhalte
-Art. 1
 (Art. 2 Abs. 4 RTVV)
+
+Art. 1
 1 Meldepflichtige
 
 Veranstalter müssen dem Bundesamt für Kommunikation
@@ -468,9 +469,20 @@ Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai
 7
 
 784.401.11
-Art. 9
+Art. 8a14
 
 Fernmeldeverkehr
+
+Verbreitungspflicht
+(Art. 54 Abs. 1bis RTVV)
+
+1 Verbreitet eine Fernmeldedienstanbieterin Programme über Leitungen digital, so
+
+muss sie alle Fernsehprogramme nach den Artikeln 59 und 60 RTVG digital anbieten.
+2 Durch die analoge Verbreitung von Fernsehprogrammen über Leitungen entsteht
+
+ihr keine Verbreitungspflicht.
+Art. 9
 
 Kanalbelegung bei leitungsgebundener analoger Verbreitung
 (Art. 55 RTVV)
@@ -493,8 +505,13 @@ Art. 10
 1 Ein Veranstalter hat Anrecht auf einen Beitrag nach Artikel 57 Absatz 1 RTVG,
 
 wenn sein jährlicher Betriebsaufwand für die Verbreitung des Programms und die
-Zuführung des Sendesignals mehr als 0.57 Franken je versorgte Person beträgt.14
+Zuführung des Sendesignals mehr als 0.57 Franken je versorgte Person beträgt.15
 2 Dieser Betriebsaufwand setzt sich zusammen aus den Kosten des Veranstalters für:
+
+14
+15
+
+8
 
 a.
 
@@ -508,38 +525,29 @@ c.
 
 die Miete und die Abschreibung der Sendeanlagen.
 
+Eingefügt durch Ziff. I der V des UVEK vom 13. Mai 2013, in Kraft seit 1. Juni 2013
+(AS 2013 1347). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+Fassung gemäss Ziff. I der V des UVEK vom 16. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4737).
+
+Radio und Fernsehen. V des UVEK
+
+784.401.11
+
 3. Abschnitt: Investitionsbeiträge für neue Verbreitungstechnologien
-Art. 1115
+Art. 1116
 
 Förderungswürdige Übertragungstechnologie
 (Art. 50 Abs. 2 RTVV)
 
 Investitionsbeiträge nach Artikel 58 RTVG können konzessionierte Veranstalter für
 «Terrestrial Digital Audio Broadcasting (T-DAB)» erhalten.
-Art. 1216
+Art. 1217
 
 Anrechenbare Investitionen
 (Art. 51 Abs. 2 RTVV)
 
 Als Investition angerechnet werden die Aufwendungen für:
-
-14
-15
-16
-
-8
-
-Fassung gemäss Ziff. I der V des UVEK vom 16. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4737).
-Fassung gemäss Ziff. I der V des UVEK vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6095). Siehe auch die UeB am Schluss dieses Textes.
-Fassung gemäss Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1505).
-
-Radio und Fernsehen. V des UVEK
-
-784.401.11
-
 a.
 
 Anlagen für die Verbreitung, die Aufbereitung und die Zuführung des Sendesignals;
@@ -548,14 +556,14 @@ b.
 
 die Planung und die Errichtung von Verbreitungsnetzen.
 
-Art. 12a17
+Art. 12a18
 
 Beteiligungen an Investitionen eines Dritten
 
 Beteiligt sich ein Veranstalter an den Investitionen eines Dritten, der ein Sendernetz
 errichtet (Art. 51 Abs. 1 Bst. b RTVV), so hat dies in Form eines Darlehens zu
 erfolgen.
-Art. 12b18
+Art. 12b19
 
 Bestimmungsgemässe Verwendung der Investitionsbeiträge
 
@@ -572,7 +580,27 @@ stalter ein Gesuch um Investitionsbeiträge einreichen können.
 
 Unterlagen dem Gesuch beizulegen sind. Es kann eine kürzere Frist ansetzen, wenn
 die Entwicklung einer Verbreitungstechnologie dies nötig macht.
+
+16
+17
+18
+19
+
+Fassung gemäss Ziff. I der V des UVEK vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6095). Siehe auch die UeB am Schluss dieses Textes.
+Fassung gemäss Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+
+9
+
+784.401.11
 Art. 14
+
+Fernmeldeverkehr
 
 Zeitraum der Förderung
 (Art. 50 Abs. 3 und 4 RTVV)
@@ -598,19 +626,6 @@ verfügen, ist die Erhebung der Stiftung für Nutzungsforschung.
 RTVV) beginnt mit dem Jahr der ersten Abschreibung der Investitionen durch den
 Veranstalter oder mit der erstmaligen Zahlung einer Abgeltung des Veranstalters an
 Dritte. Massgebend ist der frühere der beiden Zeitpunkte.
-17
-18
-
-Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1505).
-Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1505).
-
-9
-
-784.401.11
-
-Fernmeldeverkehr
 
 4. Kapitel: Veröffentlichung von Ergebnissen der Nutzungsforschung
 Art. 15
@@ -639,6 +654,13 @@ Reichweite, Nutzungsdauer und Marktanteil ausgedrückt und nach den soziodemogra
 3 Für die konzessionierten lokalen und regionalen Radio- und Fernsehprogramme
 
 müssen absolute und relative Reichweite, Nutzungsdauer und Marktanteile zusätzlich nach dem jeweiligen Versorgungsgebiet ausgewiesen werden, ohne Aufschlüsselung nach soziodemografischen Merkmalen.
+
+10
+
+Radio und Fernsehen. V des UVEK
+
+784.401.11
+
 4 Anhang 1 hält fest, für welche Kombinationen von Masseinheiten und Merkmalen
 
 die Werte für welche Programme veröffentlicht werden müssen.
@@ -656,35 +678,53 @@ Anhang 2 geführt.
 
 Ständigen Ausschuss des Europarats.
 
-10
-
-Radio und Fernsehen. V des UVEK
-
-784.401.11
-
 6. Kapitel: Inkrafttreten
 Art. 18
 Diese Verordnung tritt am 1. November 2007 in Kraft.
 
-Übergangsbestimmung der Änderung vom 16. September 200919
-Übergangsbestimmung zur Änderung vom 7. November 201220
+Übergangsbestimmung der Änderung vom 16. September 200920
+Übergangsbestimmung zur Änderung vom 7. November 201221
 Wer bis zum Inkrafttreten der Änderung vom 7. November 2012 Investitionsbeiträge
 nach bisherigem Recht für «Digital Video Broadcasting – Terrestrial (DVB-T)»
 erhalten hat, wird für Aufwendungen, die bis zum 30. Juni 2013 für den Ausbau des
 Sendernetzes getätigt werden, gemäss Artikel 58 RTVG unterstützt.
 
-19
+Übergangsbestimmung zur Änderung vom 13. Mai 201322
+1 Verbreitet eine Fernmeldedienstanbieterin Programme über Leitungen analog, so
+
+muss sie, abweichend von Artikel 8a Absatz 2, bis 31. Dezember 2014 alle Fernsehprogramme nach den Artikeln 59 Absatz 1 und 60 Absatz 1 RTVG analog anbieten.
 20
+21
+22
 
 AS 2009 4737. Aufgehoben durch Ziff. II der V des UVEK vom 7. Nov. 2012, mit
 Wirkung seit 1. Dez. 2012 (AS 2012 6095).
 AS 2012 6095
+AS 2013 1347
 
 11
 
 784.401.11
 
 Fernmeldeverkehr
+
+2 Wurde die Verbreitungspflicht gemäss bisherigem Recht im Einzelfall rechtskräftig für eine bestimmte Dauer festgelegt, so geht dies der vorliegenden Verordnung vor.
+3 Die Pflicht nach Absatz 1 entfällt, wenn die Fernmeldedienstanbieterin:
+
+12
+
+a.
+
+ein gleichwertiges digitales Angebot ohne Mehrkosten anbietet; und
+
+b.
+
+kostenlos ein Gerät abgibt, das die Darstellung digitaler Programmsignale
+auf dafür nicht eingerichteten Fernsehgeräten ermöglicht.
+
+784.401.11
+
+Radio und Fernsehen. V des UVEK
 
 Anhang 1
 (Art. 16 Abs. 4)
@@ -744,15 +784,15 @@ einzeln/Mo–Fr/
 in %
 Nutzung in Minuten Sa–So/Mo–So
 
-12
-
 Total Personen/Geschlecht/Alter
 (5 Gruppen)/abgeschlossene Ausbildung
 (4 Gruppen)/Total Haushalte
 
+13
+
 784.401.11
 
-Radio und Fernsehen. V des UVEK
+Fernmeldeverkehr
 
 3. Radio (Messung)
 Masseinheit
@@ -794,15 +834,15 @@ in %
 einzeln/Mo–Fr/
 Nutzung in Minuten Sa–So/Mo–So
 
+14
+
 Total Personen/Geschlecht/Alter
 (5 Gruppen)/abgeschlossene Ausbildung
 (4 Gruppen)/Total Haushalte
 
-13
-
 784.401.11
 
-Fernmeldeverkehr
+Radio und Fernsehen. V des UVEK
 
 Anhang 2
 (Art. 17 Abs. 1)
@@ -828,7 +868,7 @@ Final des schweizerischen Fussball-Cups
 
 –
 
-Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup21) bei schweizerischer Beteiligung
+Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup23) bei schweizerischer Beteiligung
 
 3. Eishockey
 –
@@ -877,8 +917,14 @@ Tour de Suisse
 
 8. Eidgenössisches Schwing- und Älplerfest
 
-21
-
-14
+23
 
 Heute: Europa League
+
+15
+
+784.401.11
+
+16
+
+Fernmeldeverkehr

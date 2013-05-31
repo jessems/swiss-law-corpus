@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordonnance du DETEC du 5 octobre 2007 sur la radio et la télévision"
 lang: "fr"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20121201-fr-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20130601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la radio et la télévision
 
 784.401.11
 
-du 5 octobre 2007 (Etat le 1er décembre 2012)
+du 5 octobre 2007 (Etat le 1er juin 2013)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -27,8 +27,9 @@ arrête:
 
 Chapitre 1
 Modifications des éléments soumis à l’obligation d’annoncer
-Art. 1
 (art. 2, al. 4, ORTV)
+
+Art. 1
 1 Les diffuseurs soumis à l’obligation d’annoncer doivent informer l’Office fédéral de
 
 la communication (OFCOM) des modifications concernant:
@@ -471,7 +472,31 @@ annuellement l’OFCOM de l’état de la technique.13
 
 énoncées dans le présent article que dans la mesure où il possède une réelle influence
 sur la transmission technique.
+Art. 8a14
+
+Obligation de diffuser
+(art. 54, al. 1bis, ORTV)
+
+1 Les fournisseurs de services de télécommunication qui proposent des programmes
+
+numériques sur des lignes sont tenus de diffuser tous les programmes de télévision
+selon les art. 59 et 60 LRTV en mode numérique.
+2 Ceux-ci ne sont soumis à aucune obligation en ce qui concerne la diffusion analogique de programmes de télévision sur des lignes.
+
+13
+14
+
+Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1505).
+Introduit par le ch. I de l’O du DETEC du 13 mai 2013, en vigueur depuis le 1er juin 2013
+(RO 2013 1347). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+
+7
+
+784.401.11
 Art. 9
+
+Télécommunications
 
 Attribution des canaux pour la diffusion analogique sur des lignes
 (art. 55 ORTV)
@@ -479,9 +504,6 @@ Attribution des canaux pour la diffusion analogique sur des lignes
 Lorsqu’un fournisseur de services de télécommunication détermine l’occupation des
 canaux dans les appareils de réception en vue d’une diffusion analogique, il doit
 diffuser sur les premiers canaux:
-
-13
-
 a.
 
 les programmes régionaux-linguistiques de la SSR mentionnés à l’art. 59,
@@ -492,16 +514,7 @@ b.
 les programmes mentionnés à l’art. 59, al. 1, let. b, LRTV qui disposent d’une
 concession assortie d’un mandat de prestations, dans leur zone de desserte.
 
-Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
-(RO 2010 1505).
-
-7
-
-784.401.11
-
 Section 2
-
-Télécommunications
 
 Soutien à la diffusion de programmes de radio
 
@@ -510,7 +523,7 @@ Art. 10
 1 Un diffuseur a droit à une contribution visée à l’art. 57, al. 1, LRTV lorsque la
 
 diffusion du programme et le transport du signal vers l’émetteur engendrent des coûts
-d’exploitation annuels supérieurs à 0,57 franc par personne desservie.14
+d’exploitation annuels supérieurs à 0,57 franc par personne desservie.15
 2 Les coûts d’exploitation comprennent les coûts assumés par le diffuseur pour:
 
 a.
@@ -528,36 +541,19 @@ la location et l’amortissement des stations émettrices.
 Section 3
 Contributions aux investissements dans les nouvelles technologies
 de diffusion
-Art. 1115
+Art. 1116
 
 Technologies de transmission soutenues
 (art. 50, al. 2, ORTV)
 
 Les concessionnaires peuvent recevoir une contribution aux investissements, prévue à
 l’art. 58 LRTV, pour le «Terrestrial Digital Audio Broadcasting (T-DAB)».
-Art. 1216
+Art. 1217
 
 Investissements imputables
 (art. 51, al. 2, ORTV)
 
 Au titre de l’investissement, sont prises en compte les dépenses consenties pour:
-a.
-
-les installations destinées à la diffusion, au conditionnement technique et au
-transport du signal;
-
-b.
-
-la planification et la construction des réseaux de diffusion.
-
-Art. 12a17
-
-Participations aux investissements d’un tiers
-
-Lorsqu’un diffuseur participe aux investissements d’un tiers qui établit un réseau
-d’émetteurs (art. 51, al. 1, let. b, ORTV), il doit le faire sous la forme d’un prêt.
-
-14
 15
 16
 17
@@ -567,17 +563,30 @@ d’émetteurs (art. 51, al. 1, let. b, ORTV), il doit le faire sous la forme d�
 Nouvelle teneur selon le ch. I de l’O du DETEC du 16 sept. 2009, en vigueur depuis le
 1er oct. 2009 (RO 2009 4737).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 7 nov. 2012, en vigueur depuis le
-1er déc. 2012 (RO 2012 6095). Voir aussi les disp. trans. à la fin du texte.
+1er déc. 2012 (RO 2012 6095). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le
 1er mai 2010 (RO 2010 1505).
-Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
-(RO 2010 1505).
 
 Radio et télévision. O du DETEC
 
-Art. 12b18
-
 784.401.11
+
+a.
+
+les installations destinées à la diffusion, au conditionnement technique et au
+transport du signal;
+
+b.
+
+la planification et la construction des réseaux de diffusion.
+
+Art. 12a18
+
+Participations aux investissements d’un tiers
+
+Lorsqu’un diffuseur participe aux investissements d’un tiers qui établit un réseau
+d’émetteurs (art. 51, al. 1, let. b, ORTV), il doit le faire sous la forme d’un prêt.
+Art. 12b19
 
 Utilisation de la contribution d’investissement conformément
 au but prévu
@@ -619,21 +628,11 @@ des données collectées par la Fondation pour les études d’audience.
 (art. 50, al. 4, ORTV) débute l’année du premier amortissement des investissements
 par le diffuseur ou au moment du premier versement d’une indemnité du diffuseur à
 des tiers. La date la plus précoce est déterminante.
-
-Chapitre 4
-Art. 15
-
-Publication des résultats des études d’audience
-Données relatives à la réception
-(art. 74, al. 2, let. a, ORTV)
-
-1 La Fondation pour les études d’audience doit publier le nombre de personnes qui, en
-
-Suisse, disposent d’appareils aptes à la réception de programmes de radio ou de
-télévision.
-
 18
+19
 
+Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1505).
 Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
 (RO 2010 1505).
 
@@ -643,6 +642,19 @@ Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 
 
 Télécommunications
 
+Chapitre 4
+
+Publication des résultats des études d’audience
+
+Art. 15
+
+Données relatives à la réception
+(art. 74, al. 2, let. a, ORTV)
+
+1 La Fondation pour les études d’audience doit publier le nombre de personnes qui, en
+
+Suisse, disposent d’appareils aptes à la réception de programmes de radio ou de
+télévision.
 2 Les données publiées doivent être établies par mode de transmission et par techno-
 
 logie de diffusion, pour toute la Suisse et pour chacune des trois régions des langues
@@ -685,31 +697,55 @@ Art. 17
 
 permanent du Conseil de l’Europe.
 
+10
+
+Radio et télévision. O du DETEC
+
 Chapitre 6
+
+784.401.11
 
 Entrée en vigueur
 
 Art. 18
 La présente ordonnance entre en vigueur le 1er novembre 2007.
 
-10
-
-Radio et télévision. O du DETEC
-
-784.401.11
-
-Disposition transitoire de la modification du 16 septembre 200919
-Disposition transitoire de la modification du 7 novembre 201220
+Disposition transitoire de la modification du 16 septembre 200920
+Disposition transitoire de la modification du 7 novembre 201221
 Quiconque a reçu, jusqu’à l’entrée en vigueur de la modification du 7 novembre 2012,
 des contributions aux investissements pour le «Digital Video Broadcasting – Terrestrial (DVB-T)» en application de l’ancien droit est soutenu, conformément à l’art. 58
 LRTV, pour des dépenses consenties jusqu’au 30 juin 2013 aux fins de développement du réseau d’émetteurs.
 
-19
+Disposition transitoire de la modification du 13 mai 201322
+1 En dérogation à l'art. 8a, al. 2, les fournisseurs de services de télécommunication qui
+
+proposent des programmes analogiques sur des lignes sont tenus de diffuser, jusqu’au
+31 décembre 2014, tous les programmes de télévision selon les art. 59, al. 1, et 60, al.
+1, LRTV en mode analogique.
+2 Lorsque l’obligation de diffuser selon l’ancien droit a été définitivement fixée pour
+
+une certaine durée dans un cas d’espèce, elle prime la présente ordonnance.
+3 L’obligation selon l’al. 1 devient caduque dès qu’un fournisseur de services de
+
+télécommunication:
+
 20
+21
+22
+
+a.
+
+propose une offre numérique équivalente sans coûts supplémentaires; et
+
+b.
+
+remet gratuitement un appareil qui permet de traduire des signaux numériques
+de programme sur des téléviseurs non équipés à cet effet.
 
 RO 2012 4737. Abrogée par le ch. II de l’O du DETEC du 7 nov. 2012, avec effet au
 1er déc. 2012 (RO 2012 6095).
 RO 2012 6095
+RO 2013 1347
 
 11
 
@@ -863,7 +899,7 @@ Finale de la Coupe suisse de football
 –
 
 Matchs de la finale des championnats européens des clubs (Champions
-League, Coupe UEFA)21 en cas de participation de clubs suisses
+League, Coupe UEFA)23 en cas de participation de clubs suisses
 
 3. Hockey sur glace
 –
@@ -899,7 +935,7 @@ Fed Cup (finale en cas de participation de la Suisse)
 
 6. Ski alpin
 
-21
+23
 
 14
 
