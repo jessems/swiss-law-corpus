@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/172969/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/172970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -64,6 +64,8 @@ Art. 3B(12) Communication à des tiers de données personnelles à des fins poli
 d'une campagne de votation ou d'élection des listes de données personnelles contenant des informations sur le nom, le prénom, l'année de naissance et l'adresse
 sur territoire genevois.
 2 La communication a lieu moyennant un émolument calculé en application de l’article 33, alinéa 1.
+Art. 3C(13) Nombre de signatures pour une initiative populaire ou un référendum
+Le nombre de signatures pour une initiative populaire ou un référendum figure en annexe 5.
 
 Chapitre III(11) Dépôt des prises de position, des listes de candidats et des comptes
 Art. 4 Dispositions générales
@@ -99,10 +101,10 @@ chancellerie d’Etat établit un modèle d’attestation de conformité.
 Art. 4B(11) Fiduciaires reconnues (art. 29A, al. 9, de la loi)
 1 Est considéré comme fiduciaire reconnue par l’autorité compétente au sens de l’article 29A, alinéa 9, de la loi tout organe de contrôle :
 a) dont le réviseur effectuant le contrôle est un réviseur agréé au sens de l’article 5 de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16
+
 décembre 2005, par l’autorité fédérale de surveillance en matière de révision;
 b) pouvant former son appréciation en toute indépendance, conformément aux alinéas 2 et 3 du présent article;
 c) inscrit au registre du commerce.
-
 Indépendance
 
 2 L’indépendance de l’organe de contrôle ne doit être restreinte ni dans les faits, ni en apparence.
@@ -157,8 +159,8 @@ Art. 5 Locaux de vote
 Art. 6 Date des opérations électorales
 Le calendrier annuel probable des opérations électorales fédérales, cantonales et communales est communiqué aux communes.
 Art. 7 Scrutin anticipé
-1 Le scrutin est ouvert par anticipation au service durant les 3 semaines (scrutin fédéral) ou 2 semaines (scrutin cantonal ou communal) qui précèdent le
-scrutin, du lundi au vendredi et de 9 h à 17 h.(12)
+1 Le scrutin est ouvert par anticipation au service dès l’expédition du matériel de vote (art. 53 et 54 de la loi), du lundi au vendredi, de 8 h à 12 h et de 14 h à
+16 h 30.(13)
 Scrutin normal
 
 2 Le scrutin est ouvert dans tout le canton le dimanche de 10 h à 12 h. (3)
@@ -171,7 +173,7 @@ part.
 2 La notice explicative pour les élections communales comporte une brève description du système électoral.
 Art. 8B(6) Commentaire des autorités
 1 Le commentaire des autorités communales est rédigé par l’exécutif.
-2 Il exprime de façon objective le point de vue du conseil municipal, et indique le résultat du vote en mentionnant, le cas échéant, l’avis d’importantes minorités.
+2 Il exprime de façon objective le point de vue du Conseil municipal, et indique le résultat du vote en mentionnant, le cas échéant, l’avis d’importantes minorités.
 3 Il peut comporter des graphiques explicatifs et recourir à d’autres modes d’expression pour autant qu’ils n’induisent pas en erreur, restent discrets et ne
 remplacent pas le texte écrit.
 Art. 8C(6) Commentaire des auteurs du référendum ou de l'initiative
@@ -180,9 +182,9 @@ Art. 8C(6) Commentaire des auteurs du référendum ou de l'initiative
 remplacent pas le texte écrit.
 3 Il peut être modifié d’office lorsqu’il est trompeur, injurieux ou trop long. Les modifications doivent être communiquées aux auteurs.
 Art. 8D(6) Interdiction de propagande et informations supplémentaires
+
 1 Toute propagande unilatérale, déloyale ou trompeuse est interdite, de même que le financement occulte ou disproportionné de la campagne.
 2 L’exécutif peut faire parvenir aux électeurs des informations supplémentaires et notamment des avis rectificatifs en cas de changement significatif des
-
 circonstances de droit ou de fait durant la campagne ou lorsque la liberté de vote risque d’être faussée par une information erronée ou tendancieuse provenant
 de tiers.
 3 Pour les votations communales, les communes peuvent organiser des débats contradictoires ou y participer.
@@ -203,12 +205,12 @@ Liste des candidats
 
 b) les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et communes de domicile des candidats au plus tard 8
 jours avant le dernier jour du scrutin.(8)
-Art. 10 Affichage
+Art. 10 Affichage récapitulatif(13)
 Le service fait afficher sur la voie publique, dans les locaux de vote et dans les isoloirs : (9)
 Prises de position
 
 a) les prises de position régulièrement déposées, dans l’ordre suivant :
-1° celles des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) et au conseil municipal pour les votations
+1° celles des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) et au Conseil municipal pour les votations
 communales, dans l’ordre du nombre de leurs sièges respectifs dans chacun de ces conseils. Lorsque 2 partis ont le même nombre de sièges, l’ordre
 alphabétique s’applique,
 2° celles des comités référendaire et d’initiative,
@@ -216,20 +218,13 @@ alphabétique s’applique,
 groupements internes de partis politiques sont comprises dans cette rubrique;
 Liste des candidats
 
-b) les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et communes de domicile des candidats; (8)
-Ordre
-
-c) les emplacements d’affichage gratuit mis à disposition des partis politiques, autres associations ou groupements sont attribués dans l’ordre prévu aux
-lettes a et b;
-Frais à charge de l’Etat
-
-d) pour les opérations électorales fédérales et cantonales, les frais d’emplacements d’affichage sont à la charge de l’Etat;
-Frais à charge des communes
-
-e) pour les opérations électorales communales, les frais d’emplacements d’affichage sont à la charge des communes;
-Frais à charge des partis
-
-f) les frais de collage des affiches sont à la charge des partis politiques, autres associations ou groupements.
+b) les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et communes de domicile des candidats. (8)
+Art. 10A(13) Affichage des partis politiques, autres associations ou groupements en votation (art. 30 de la loi)
+1 Les affiches mises à disposition des partis politiques, autres associations ou groupements lors des votations sont au format F4 (89,5 cm de largeur et 128 cm
+de hauteur).
+2 Le nombre minimal d’emplacements d’affichage par commune figure en annexe 6.
+Art. 10B(13) Affichage des partis politiques, autres associations ou groupements en élection (art. 30A de la loi)
+L’article 10A s’applique par analogie à l’affichage lors des élections.
 
 Chapitre VI Organisation du scrutin
 Section 1(12) Vote au local
@@ -256,7 +251,7 @@ selon les possibilités, par le président ou par le service.
 Exemption d’office
 
 4 Sont exemptés d’office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres fédérales, les membres du Grand Conseil, les
-conseillers d’Etat, les magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, les membres des conseils administratifs, les maires, les adjoints et
+conseillers d’Etat, les magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, les membres des Conseils administratifs, les maires, les adjoints et
 les ecclésiastiques, ainsi que les électeurs en service public à la date des opérations électorales.
 Art. 13 Délégués désignés par le service(9)
 1 Le service peut, dans des cas exceptionnels, désigner des délégués chargés de procéder aux opérations de dépouillement en collaboration avec le président et
@@ -272,9 +267,9 @@ Art. 14A(12) Initialisation de l’opération
 Durant la phase d’initialisation, les données nécessaires à l’opération électorale sont importées dans le système de vote par Internet.
 Art. 14B(12) Initialisation de l’urne électronique
 1 L’initialisation de l’urne électronique vise à garantir l’inviolabilité de l’urne.
+
 2 Une délégation de la commission électorale centrale y participe.
 3 L’initialisation comprend la génération des clés de chiffrement des votes qui sont établies au nom de ladite délégation. Cette dernière en contrôle l’usage.
-
 4 La chancellerie d’Etat s’assure par des mesures organisationnelles que les éléments assurant la sécurité de l’urne électronique sont répartis entre plusieurs
 entités.
 Art. 14C(12) Déroulement de la session de vote
@@ -299,15 +294,14 @@ Contrôle
 
 2 Pendant les heures de scrutin et de dépouillement, le service effectue une permanence électorale et peut en tout temps effectuer des contrôles du bon
 déroulement des opérations.
-Art. 16(12) Transmission du matériel électoral et des votes par correspondance
-1 Le vendredi précédant le scrutin, la police livre aux communes, à l’exception de la Ville de Genève, les boîtes grises contenant le matériel électoral et, lors des
-élections, les enveloppes du vote par correspondance.
-2 En accord avec le service, cette tâche peut être prise en charge par les autorités communales pour l’ensemble des locaux de vote de la commune.
+Art. 16(14) Transmission du matériel électoral
+1 Au plus tard le vendredi précédant le scrutin, le matériel électoral est livré aux communes.
+2 En accord avec le service, cette tâche peut être prise en charge par les autorités communales ou un prestataire privé.
+3 En dérogation à l’alinéa 1, les employés de la Ville de Genève cherchent le matériel destiné à leur commune auprès du service.
 Art. 17 Urnes rouges et jaunes
 1 Les urnes rouges et jaunes doivent être scellées par la présidence du local de vote avant l’ouverture du scrutin.
 2 Seul le clapet supérieur de l’urne rouge et jaune doit être ouvert pendant le scrutin. (5)
-3 En cas d’interruption du scrutin, les urnes rouges et jaunes doivent impérativement être mises en lieu sûr soit auprès d’un poste de police ou dans un local
-sous clé.(5)
+3 En cas d’interruption du scrutin, les urnes rouges et jaunes doivent impérativement être mises en lieu sûr. (14)
 4 A l’issue du dépouillement, les urnes rouges et jaunes restent dans les locaux de vote.
 
 Chapitre VIII Composition et impression des bulletins
@@ -349,8 +343,8 @@ hôpitaux, jusqu’au jeudi qui précède le scrutin.
 
 Section 3 Vote au local
 Art. 23 Handicapé
-L’électeur incapable d’exercer seul son droit de vote en raison d’une infirmité peut requérir l’aide d’une personne de son choix.
 
+L’électeur incapable d’exercer seul son droit de vote en raison d’une infirmité peut requérir l’aide d’une personne de son choix.
 Art. 24 Local de vote
 1 L’électeur se rend au local de vote de l’arrondissement de son domicile politique.
 Isoloirs
@@ -437,8 +431,8 @@ e) indemnité pour un délégué du service dans un local de vote
 5 Aucune indemnité n’est versée aux personnes dont l’activité relève de leur cahier des charges au sein de l’administration cantonale.
 
 Section 2 Elections au système proportionnel
-Art. 27 Bulletins portant plus de noms que de sièges à pourvoir
 
+Art. 27 Bulletins portant plus de noms que de sièges à pourvoir
 1 Si un bulletin contient un nombre de noms supérieur à celui des sièges à pourvoir, les noms en surnombre sont radiés.
 2 La radiation s’opère :
 a) si les noms sont tous numérotés, en commençant par rayer le nom qui a le numéro le plus élevé;
@@ -546,7 +540,6 @@ au prix coûtant directement par la poste.
 Impression et matériel électoral (art. 62, al. 2, de la loi)
 
 3 Pour les votations et élections communales ou spéciales, les frais d’impression ou de fourniture de matériel électoral sont facturés par le service au prix
-
 coûtant.
 Caution pour frais d’impression (art. 81, al. 4, de la loi)
 
@@ -620,6 +613,895 @@ Vandœuvres
 Vernier
 Versoix
 Veyrier
+
+ANNEXE 5(13)
+Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
+1. Initiative populaire constitutionnelle cantonale
+(art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
+Le nombre des électeurs et électrices au 31 décembre 2012 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les
+suivants :
+
+Nombre d’électeurs Pourcentage
+
+241 047
+
+4%
+
+Nombre de
+signatures
+9 642
+
+2. Initiative populaire législative cantonale
+(art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
+Le nombre des électeurs et électrices au 31 décembre 2012 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les
+suivants :
+Nombre d’électeurs Pourcentage
+
+241 047
+
+3%
+
+Nombre de
+signatures
+7 232
+
+3. Référendum cantonal
+(art. 67, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
+Le nombre des électeurs et électrices au 31 décembre 2012 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
+Nombre d’électeurs Pourcentage
+
+241 047
+
+3%
+
+Nombre de
+signatures
+7 232
+
+4. Initiative populaire communale ou référendum communal
+(art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
+Le nombre des électeurs et électrices au 31 décembre 2012 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un
+référendum communal sont les suivants :
+Communes
+Aire-la-Ville
+
+Nombre d’électeurs
+
+Pourcentage
+
+Nombre de signatures
+
+784
+
+20%
+
+157
+
+Anières
+
+1 485
+
+20%
+
+297
+
+Avully
+
+1 282
+
+20%
+
+257
+
+Avusy
+
+1 032
+
+20%
+
+207
+
+Bardonnex
+
+1 598
+
+20%
+
+320
+
+Bellevue
+
+1 853
+
+20%
+
+371
+
+Bernex
+
+7 040
+
+10%, mais au minimum 1 000
+
+1 000
+
+Carouge
+
+13 874
+
+10%, mais au minimum 1 000
+
+1 388
+
+Cartigny
+
+608
+
+20%
+
+122
+
+Céligny
+
+406
+
+20%
+
+82
+
+Chancy
+
+754
+
+20%
+
+151
+
+Chêne-Bougeries
+
+7 211
+
+10%, mais au minimum 1 000
+
+1 000
+
+Chêne-Bourg
+
+5 682
+
+10%, mais au minimum 1 000
+
+1 000
+
+736
+
+20%
+
+148
+
+Collex-Bossy
+
+1 006
+
+20%
+
+202
+
+Collonge-Bellerive
+
+5 057
+
+10%, mais au minimum 1 000
+
+1 000
+
+Cologny
+
+3 209
+
+20%
+
+642
+
+Confignon
+
+3 037
+
+20%
+
+608
+
+Corsier
+
+1 300
+
+20%
+
+260
+
+Dardagny
+
+1 012
+
+20%
+
+203
+
+Genève
+
+117 525
+
+5%, mais au minimum 3 000 et au maximum 4 000
+
+4 000
+
+Genthod
+
+1 628
+
+20%
+
+326
+
+Choulex
+
+Grand-Saconnex
+
+6 656
+
+10%, mais au minimum 1 000
+
+1 000
+
+Gy
+
+338
+
+20%
+
+68
+
+Hermance
+
+624
+
+20%
+
+125
+
+Jussy
+
+843
+
+20%
+
+169
+
+Laconnex
+
+466
+
+20%
+
+94
+
+Lancy
+
+20 021
+
+10%, mais au minimum 1 000
+
+2 003
+
+Meinier
+
+1 451
+
+20%
+
+291
+
+Meyrin
+
+13 826
+
+10%, mais au minimum 1 000
+
+1 383
+
+Onex
+
+12 712
+
+10%, mais au minimum 1 000
+
+1 272
+
+Perly-Certoux
+
+2 157
+
+20%
+
+432
+
+Plan-les-Ouates
+
+6 899
+
+10%, mais au minimum 1 000
+
+1 000
+
+Pregny-Chambésy
+
+1 867
+
+20%
+
+374
+
+Presinge
+
+456
+
+20%
+
+92
+
+Puplinge
+
+1 546
+
+20%
+
+310
+
+Russin
+
+348
+
+20%
+
+70
+
+Satigny
+
+2 548
+
+20%
+
+510
+
+Soral
+
+497
+
+20%
+
+100
+
+Thônex
+
+9 570
+
+10%, mais au minimum 1 000
+
+1 000
+
+Troinex
+
+1 580
+
+20%
+
+316
+
+Vandœuvres
+
+1 698
+
+20%
+
+340
+
+Vernier
+
+22 628
+
+10%, mais au minimum 1 000
+
+2 263
+
+Versoix
+
+7 778
+
+10%, mais au minimum 1 000
+
+1 000
+
+Veyrier
+
+7 059
+
+10%, mais au minimum 1 000
+
+1 000
+
+ANNEXE 6(13)
+Nombre minimal d’emplacements d’affichage par commune (art. 10A)
+Le nombre minimal d’emplacements d’affichage par commune est le suivant :
+Affichages temporaires en
+grappes
+
+Affichages modulés sur emplacements fixes
+
+Communes
+
+Quantités
+
+Sous-total
+
+Quantités
+
+Totaux
+
+Aire-la-Ville
+
+1 x 21
+
+21
+
+0
+
+21
+
+Anières
+
+1 x 21
+
+21
+
+0
+
+21
+
+Avully
+
+1 x 21
+
+21
+
+0
+
+21
+
+Avusy
+
+1 x 21
+
+21
+
+0
+
+21
+
+Bardonnex
+
+1 x 21
+
+21
+
+0
+
+21
+
+Bellevue
+
+1 x 21
+
+21
+
+0
+
+21
+
+Bernex
+
+1 x 21
+
+21
+
+0
+
+21
+
+Carouge
+
+1 x 21
+
+21
+
+84
+
+105
+
+Cartigny
+
+1 x 21
+
+21
+
+0
+
+21
+
+Céligny
+
+1 x 21
+
+21
+
+0
+
+21
+
+Chancy
+
+1 x 21
+
+21
+
+0
+
+21
+
+Chêne-Bougeries
+
+2 x 21
+
+42
+
+21
+
+63
+
+Chêne-Bourg
+
+2 x 21
+
+42
+
+42
+
+84
+
+Choulex
+
+1 x 21
+
+21
+
+0
+
+21
+
+Collex-Bossy
+
+1 x 21
+
+21
+
+0
+
+21
+
+Collonge-Bellerive
+
+2 x 21
+
+42
+
+0
+
+42
+
+Cologny
+
+1 x 21
+
+21
+
+0
+
+21
+
+Confignon
+
+1 x 21
+
+21
+
+0
+
+21
+
+Corsier
+
+1 x 21
+
+21
+
+0
+
+21
+
+Dardagny
+
+1 x 21
+
+21
+
+0
+
+21
+
+Genève
+
+22 x 30
+
+660
+
+720
+
+1 380
+
+Genthod
+
+1 x 21
+
+21
+
+0
+
+21
+
+Grand-Saconnex
+
+1 x 21
+
+21
+
+0
+
+21
+
+Gy
+
+1 x 21
+
+21
+
+0
+
+21
+
+Hermance
+
+1 x 21
+
+21
+
+0
+
+21
+
+Jussy
+
+1 x 21
+
+21
+
+0
+
+21
+
+Laconnex
+
+1 x 21
+
+21
+
+0
+
+21
+
+Lancy
+
+3 x 21
+
+63
+
+63
+
+126
+
+Meinier
+
+1 x 21
+
+21
+
+0
+
+21
+
+Meyrin
+
+4 x 21
+
+84
+
+63
+
+147
+
+Onex
+
+3 x 21
+
+63
+
+63
+
+126
+
+Perly-Certoux
+
+1 x 21
+
+21
+
+0
+
+21
+
+Plan-les-Ouates
+
+1 x 21
+
+21
+
+0
+
+21
+
+Pregny-Chambésy
+
+1 x 21
+
+21
+
+0
+
+21
+
+Presinge
+
+1 x 21
+
+21
+
+0
+
+21
+
+Puplinge
+
+1 x 21
+
+21
+
+0
+
+21
+
+Russin
+
+1 x 21
+
+21
+
+0
+
+21
+
+Satigny
+
+1 x 21
+
+21
+
+0
+
+21
+
+Soral
+
+1 x 21
+
+21
+
+0
+
+21
+
+Thônex
+
+2 x 21
+
+42
+
+42
+
+84
+
+Troinex
+
+1 x 21
+
+21
+
+0
+
+21
+
+Vandœuvres
+
+1 x 21
+
+21
+
+0
+
+21
+
+Vernier
+
+4 x 21
+
+84
+
+63
+
+147
+
+Versoix
+
+1 x 21
+
+21
+
+0
+
+21
+
+Veyrier
+
+1 x 21
+
+21
+
+0
+
+21
+
+1 878
+
+1 161
+
+3 039
 
 RSG
 
@@ -712,6 +1594,20 @@ n.t. : chap. III
 d. : 25 >> 25A) 25, 26A, 21.12.2011
 
 29.12.2011
+
+13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
+n.t. : 7/1, 10 (note);
+a. : 10/c, 10/d, 10/e, 10/f
+
+24.04.2013
+
+01.06.2013
+
+14. n.t. : 16, 17/3
+
+24.04.2013
+
+01.06.2013
 
 Modifications :
 
