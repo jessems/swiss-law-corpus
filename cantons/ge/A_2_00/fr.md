@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2012-07-28"
-source: "https://www.lexfind.ch/tolv/176719/fr"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/176723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -16,1402 +16,1027 @@ Genève
 A 2 00
 
 Tableau historique
-du 24 mai 1847 (51)
-(Entrée en vigueur : 25 mai 1847)
+du 14 octobre 2012
+(Entrée en vigueur : 1 er juin 2013)
 
-Le peuple genevois a décrété la constitution suivante :
+Préambule
+Le peuple de Genève,
+reconnaissant de son héritage humaniste, spirituel, culturel et scientifique, ainsi que de son appartenance à la Confédération suisse,
+convaincu de la richesse que constituent les apports successifs et la diversité de ses membres,
+résolu à renouveler son contrat social afin de préserver la justice et la paix, et à assurer le bien-être des générations actuelles et futures,
+attaché à l’ouverture de Genève au monde, à sa vocation humanitaire et aux principes de la Déclaration universelle des droits de l’homme,
+déterminé à renforcer une république fondée sur les décisions de la majorité et le respect des minorités,
+dans le respect du droit fédéral et international,
+adopte la présente constitution :
 
-Titre I Etat politique
-Art. 1 Souveraineté
-1 La République de Genève forme un des cantons souverains de la Confédération suisse.
-2 La souveraineté réside dans le peuple; tous les pouvoirs politiques et toutes les fonctions publiques ne sont qu’une délégation de sa suprême autorité.
-3 Le peuple se compose de l’ensemble des citoyens.
-4 La forme du gouvernement est une démocratie représentative.
+Titre I Dispositions générales
+Art. 1 République et canton de Genève
+1 La République de Genève est un Etat de droit démocratique fondé sur la liberté, la justice, la responsabilité et la solidarité.
+2 Elle est l’un des cantons souverains de la Confédération suisse et exerce toutes les compétences qui ne sont pas attribuées à celle-ci par la Constitution fédérale.
+Art. 2 Exercice de la souveraineté
+1 La souveraineté réside dans le peuple, qui l’exerce directement ou par voie d’élection. Tous les pouvoirs politiques et toutes les fonctions publiques ne sont qu’une délégation de sa suprême
+autorité.
+2 Les structures et l’autorité de l’Etat sont fondées sur le principe de la séparation des pouvoirs.
+3 Les autorités collaborent pour atteindre les buts de l’Etat.
+Art. 3 Laïcité
+1 L’Etat est laïque. Il observe une neutralité religieuse.
+2 Il ne salarie ni ne subventionne aucune activité cultuelle.
+3 Les autorités entretiennent des relations avec les communautés religieuses.
+Art. 4 Territoire
+Le canton comprend le territoire qui lui est garanti par la Confédération. Il est constitué de communes.
+Art. 5 Langue
+1 La langue officielle est le français.
+2 L’Etat promeut l’apprentissage et l’usage de la langue française. Il en assure la défense.
+Art. 6 Droit de cité
+La loi règle l’acquisition et la perte de la nationalité genevoise.
+Art. 7 Armoiries et devise
+1 Les armoiries de la République et canton de Genève représentent la réunion de l​aigle noire à tête couronnée sur fond jaune et de la clé d​or sur fond rouge. Le cimier
 
-Titre II Déclaration des droits individuels
-Art. 2 Egalité devant la loi
-1 Tous les Genevois sont égaux devant la loi.
-2 Le peuple genevois renonce à toute distinction de territoires et à toute inégalité de droits qui pourraient résulter soit de traités, soit d’une différence d’origine entre les citoyens du
-canton.
-Art. 2A (91) Egalité entre homme et femme
-1 L’homme et la femme sont égaux en droits.
-2 Il appartient aux autorités législatives et exécutives de prendre des mesures pour assurer la réalisation de ce principe et aux autorités judiciaires de veiller à son respect.
-Art. 2B (91) Famille
-La famille est la cellule fondamentale de la société. Son rôle dans la communauté doit être renforcé.
-Art. 3 Liberté individuelle
-La liberté individuelle est garantie.
-Art. 4 (75) Présomption d’innocence
-Toute personne accusée d’un acte délictueux est présumée innocente jusqu’à ce que sa culpabilité ait été légalement établie.
-Art. 5 For naturel
-Nul ne peut être distrait de ses juges naturels.
-Art. 6 Inviolabilité de la propriété
-1 La propriété est inviolable.
-2 Toutefois la loi peut exiger, dans l’intérêt de l’Etat ou d’une commune, l’aliénation d’une propriété immobilière, moyennant une juste et préalable indemnité. Dans ce cas, l’utilité
-publique ou communale est déclarée par le pouvoir législatif et l’indemnité fixée par les tribunaux.
-Art. 7 (125) Confiscation
-La confiscation générale des biens ne peut être établie.
-Art. 8 Liberté de la presse
-1 La liberté de la presse est consacrée.
-2 La loi réprime l’abus de cette liberté.
-3 La censure préalable ne peut être établie.
-4 Aucune mesure fiscale ne peut grever les publications de la presse.
-Art. 9 Liberté d’établissement
-1 Le droit de libre établissement est garanti à tous les citoyens.
-2 Il en est de même de la liberté d’industrie, sous les modifications que la loi peut y apporter dans l’intérêt général.
-Art. 10 Liberté de l’enseignement
-1 La liberté d’enseignement est garantie à tous les Genevois, sous la réserve des dispositions prescrites par les lois dans l’intérêt de l’ordre public ou des bonnes moeurs.
-2 Les étrangers ne peuvent enseigner qu’après avoir obtenu une autorisation du Conseil d’Etat.
-Art. 10A(129) Accueil à journée continue
-1 Les familles peuvent bénéficier, pour leurs enfants qui suivent leur scolarité obligatoire dans l’enseignement public, d’un accueil à journée continue, chaque jour scolaire. Les activités
-et prestations proposées aux enfants et aux adolescents sont différenciées. La fréquentation de l’accueil à journée continue est facultative.
-2 L’accueil à journée continue est complémentaire au temps scolaire.
-3 L’organisation et le financement de l’accueil à journée continue incombent selon le degré d’enseignement aux communes et à l’Etat. L’accueil à journée continue s’effectue en
-partenariat avec les organismes, institutions ou associations publiques ou privées soumises à l’agrément de l’Etat et des communes. L’Etat veille à la diversité et à la qualité de l’offre
-sur l’ensemble du territoire.
-4 Une participation financière est demandée aux parents.
-Art. 10B(129) Droit au logement
-1 Le droit au logement est garanti.
-2 L’Etat et les communes encouragent par des mesures appropriées la réalisation de logements – en location ou en propriété – répondant aux besoins reconnus de la population.
-3 A cette fin, dans les limites du droit fédéral, ils mènent une politique sociale du logement, notamment par :
-a) la lutte contre la spéculation foncière;
-b) la construction et le subventionnement de logements avec priorité aux habitations à bas loyers;
-c) une politique active d’acquisition de terrains;
-d) l’octroi de droits de superficie à des organes désireux de construire des logements sociaux et ne poursuivant pas de but lucratif;
-e) l’encouragement à la recherche de solutions économiques de construction;
-f) des mesures propres à la remise sur le marché des logements laissés vides dans un but spéculatif;
-g) des mesures propres à éviter que des personnes soient sans logement, notamment en cas d’évacuation forcée;
-h) une politique active de concertation en cas de conflit en matière de logement. (97)
-Art. 11 Droit de pétition
-1 Le droit d’adresser des pétitions au Grand Conseil et aux autres autorités constituées est garanti.
-2 La loi règle l’exercice de ce droit.
+représente un soleil apparaissant sur le bord supérieur et portant le trigramme IHS en lettres grecques.
 
-Titre III Liberté individuelle et inviolabilité du domicile
-Art. 12(125) Liberté individuelle
+2 La devise est « Post tenebras lux ».
 
-Nul ne peut être privé de sa liberté, si ce n'est aux conditions prévues par la loi.
-Art. 13(75) Inviolabilité du domicile
-Le domicile est inviolable.
-[Art. 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37] (125)
-Art. 38(75) Contrainte par corps
-La contrainte par corps est interdite.
-Art. 39(85) Domaine réglé par la loi
-La loi règle ce qui est relatif :
-a) aux visites domiciliaires nécessaires à la sauvegarde de la santé et de la salubrité publiques;
-b) aux visites domiciliaires en cas de constructions dangereuses ou nuisibles au public;
-c) aux mesures administratives relatives aux aliénés, aux alcooliques, ainsi qu’aux toxicomanes;
-d) au contrôle d’identité;
-e) aux mesures pénales applicables aux enfants et adolescents;
-f) aux mesures d’expulsion et d’extradition.
+Art. 8 Buts
+La République et canton de Genève garantit les droits fondamentaux et s’engage en faveur de la prospérité commune, de la cohésion et de la paix sociales, de la sécurité et de la préservation des
+ressources naturelles.
+Art. 9 Principes de l’activité publique
+1 L’Etat agit au service de la collectivité, en complément de l’initiative privée et de la responsabilité individuelle.
+2 L’activité publique se fonde sur le droit et répond à un intérêt public. Elle est proportionnée au but visé.
+3 Elle s’exerce de manière transparente, conformément aux règles de la bonne foi, dans le respect du droit fédéral et du droit international.
+4 Elle doit être pertinente, efficace et efficiente.
+Art. 10 Développement durable
+L’activité publique s’inscrit dans le cadre d’un développement équilibré et durable.
+Art. 11 Information
+1 L’Etat informe largement, consulte régulièrement et met en place des cadres de concertation.
+2 Les règles de droit sont publiées. Les directives s’y rapportant sont publiées, à moins qu’un intérêt public prépondérant ne s’y oppose.
+Art. 12 Responsabilité
+1 L’Etat répond des dommages causés sans droit par ses agents dans l’exercice de leurs fonctions.
+2 La loi fixe les conditions auxquelles l’Etat répond des dommages causés de manière licite par ses agents dans l’exercice de leurs fonctions.
+Art. 13 Responsabilité individuelle
+1 Toute personne doit respecter l’ordre juridique.
+2 Toute personne assume sa part de responsabilité envers elle-même, sa famille, autrui, la collectivité, les générations futures et l’environnement.
 
-Titre IV Qualité de citoyen
-Art. 40(94) Nationalité
-Sont citoyens genevois et citoyennes genevoises :
-a) ceux et celles qui sont reconnus comme tels par les lois politiques antérieures;
-b) ceux et celles qui acquièrent la nationalité genevoise, conformément au droit fédéral et aux dispositions cantonales en la matière.
-Art. 41(78) Droits politiques
-Les citoyens, sans distinction de sexe, âgés de 18 ans révolus, ont l’exercice des droits politiques, à moins qu’ils ne se trouvent dans un des cas prévus par l’article 43.
-Art. 42(113) Droits de vote et de signer des initiatives et des référendums en matière communale des étrangers
-1 Les ressortissants étrangers, ayant leur domicile légal en Suisse depuis 8 ans au moins, exercent les droits de voter et de signer des initiatives et des référendums en matière
-communale à leur lieu de domicile.
-2 Pour le surplus, les législations tant fédérale que cantonale en la matière s’appliquent.
-Art. 43 Privation(78)
-Ne peuvent exercer de droits politiques dans le canton :
-a) ceux qui sont interdits pour cause de maladie mentale ou de faiblesse d’esprit; (78)
-b) ceux qui exercent des droits politiques hors du canton;
-c) ceux qui sont au service d’une puissance étrangère.
-Art. 44(78)
-Art. 45 Service militaire
-Tout Suisse habitant le canton de Genève est tenu au service militaire, sauf les cas de dispense déterminés par la loi.
+Titre II Droits fondamentaux
+Art. 14 Dignité
+1 La dignité humaine est inviolable.
+2 La peine de mort est interdite.
+Art. 15 Egalité
+1 Toutes les personnes sont égales en droit.
+2 Nul ne doit subir de discrimination du fait notamment de son origine, de sa situation sociale, de son orientation sexuelle, de ses convictions ou d’une déficience.
+3 La femme et l’homme sont égaux en droit. La loi pourvoit à l’égalité de droit et de fait en particulier dans les domaines de la famille, de la formation et du travail.
+4 La femme et l’homme ont droit à un salaire égal pour un travail de valeur égale.
+Art. 16 Droits des personnes handicapées
+1 L’accès des personnes handicapées aux bâtiments, installations et équipements, ainsi qu’aux prestations destinées au public, est garanti.
+2 Dans leurs rapports avec l’Etat, les personnes handicapées ont le droit d’obtenir des informations et de communiquer sous une forme adaptée à leurs besoins et à leurs capacités.
+3 La langue des signes est reconnue.
+Art. 17 Interdiction de l’arbitraire et protection de la bonne foi
+Toute personne a le droit d’être traitée sans arbitraire et conformément aux règles de la bonne foi.
 
-Titre V Conseil général
-Art. 46 Conseil général
-Le corps électoral, agissant collectivement, forme le Conseil général; il ne délibère pas.
-Art. 47 Compétences
-1 Le Conseil général élit directement le pouvoir législatif, le pouvoir exécutif, le pouvoir judiciaire et la Cour des comptes. (114)
-2 Il vote sur tous les changements et additions à la constitution, ainsi que sur les changements à la constitution fédérale.
-Art. 48 Votations et élections
-1 Dans toutes les votations et élections, l’électeur exerce son droit de vote dans la commune sur les registres électoraux de laquelle il est inscrit.
-2 L’électeur peut voter dans un local de vote, par correspondance ou, dans la mesure prévue par la loi, par la voie électronique. (124)
-3 Les élections cantonales ont lieu au scrutin secret et de liste. (124)
-4 Les opérations électorales sont contrôlées par une commission électorale centrale nommée par le Conseil d’Etat. (124)
-5 La chancellerie d'Etat est chargée de consolider les résultats des votations et, en outre, pour les élections, de procéder à un dépouillement centralisé. (124)
-6 Le résultat des opérations électorales est constaté par le Conseil d’Etat qui, dans la mesure de sa compétence, en prononce la validité. (124)
-Art. 49(56) Entrée en fonctions
-1 Les députés au Grand Conseil, les membres du Conseil d’Etat, les magistrats du pouvoir judiciaire, les magistrats de la Cour des comptes, les conseillers municipaux et les
-magistrats communaux entrent en fonctions après avoir prêté serment. La prestation de serment a lieu au plus tard dans les 30 jours qui suivent la date de leur élection, sauf en cas
-d’impossibilité justifiée. (114)
-Elections complémentaires
+Art. 18 Droit à la vie et à l’intégrité
+1 Toute personne a droit à la sauvegarde de sa vie et de son intégrité physique et psychique.
+2 La torture et tout autre traitement ou peine cruels, inhumains ou dégradants sont interdits.
+3 Nul ne peut être refoulé sur le territoire d’un Etat dans lequel il risque la torture ou tout autre traitement ou peine cruels et inhumains ou toute autre atteinte grave à son intégrité.
+Art. 19 Droit à un environnement sain
+Toute personne a le droit de vivre dans un environnement sain.
+Art. 20 Liberté personnelle
+Toute personne a droit à la liberté personnelle, à la sécurité ainsi qu’à la liberté de mouvement.
+Art. 21 Protection de la sphère privée
+1 Toute personne a droit au respect de sa vie privée et familiale, de son domicile, de sa correspondance et de ses communications.
+2 Toute personne a le droit d’être protégée contre l’emploi abusif des données qui la concernent.
+Art. 22 Mariage, famille et autres formes de vie
+Toute personne a le droit de se marier, de conclure un partenariat enregistré, de fonder une famille ou de choisir une autre forme de vie, seule ou en commun.
+Art. 23 Droits de l’enfant
+1 Les droits fondamentaux de l’enfant doivent être respectés.
+2 L’intérêt supérieur de l’enfant et son droit d’être entendu sont garantis pour les décisions ou procédures le concernant.
+3 L’enfant est protégé contre toute forme de maltraitance, d’exploitation, de déplacement illicite ou de prostitution.
+4 Le droit à une allocation de naissance ou d’adoption et à une allocation mensuelle pour chaque enfant est garanti.
+Art. 24 Droit à la formation
+1 Le droit à l’éducation, à la formation et à la formation continue est garanti.
+2 Toute personne a droit à une formation initiale publique gratuite.
+3 Toute personne dépourvue des ressources financières nécessaires à une formation reconnue a droit à un soutien de l’Etat.
+Art. 25 Liberté de conscience et de croyance
+1 La liberté de conscience et de croyance est garantie.
+2 Toute personne a le droit de forger ses convictions religieuses ou philosophiques et de les professer individuellement ou en communauté.
+3 Toute personne a le droit d’adhérer à une communauté religieuse et d’en sortir.
+4 Nul ne peut être tenu de contribuer aux dépenses d’un culte.
+Art. 26 Liberté d’opinion et d’expression
+1 Toute personne a le droit de former, d’exprimer et de diffuser librement son opinion.
+2 Toute personne a le droit de recevoir librement des informations, de se les procurer aux sources généralement accessibles et de les diffuser.
+3 Toute personne qui, de bonne foi et pour la sauvegarde de l’intérêt général, révèle à l’organe compétent des comportements illégaux constatés de manière licite bénéficie d’une protection
+adéquate.
+Art. 27 Liberté des médias
+1 La liberté des médias et le secret des sources sont garantis.
+2 La censure est interdite.
+Art. 28 Droit à l’information
+1 Le droit à l’information est garanti.
+2 Toute personne a le droit de prendre connaissance des informations et d’accéder aux documents officiels, à moins qu’un intérêt prépondérant ne s’y oppose.
+3 L’accès aux médias de service public est garanti.
+4 Toute personne a droit à une information suffisante et pluraliste lui permettant de participer pleinement à la vie politique, économique, sociale et culturelle.
+Art. 29 Liberté de l’art
+La liberté de l’art et de la création artistique est garantie.
+Art. 30 Liberté de la science
+La liberté de l’enseignement et de la recherche scientifiques est garantie.
+Art. 31 Liberté d’association
+La liberté d’association est garantie.
+Art. 32 Liberté de réunion et de manifestation
+1 La liberté de réunion et de manifestation est garantie.
+2 La loi peut soumettre à autorisation les réunions et les manifestations sur le domaine public.
+Art. 33 Droit de pétition
+1 Toute personne a le droit, sans encourir de préjudice, d’adresser une pétition aux autorités et de récolter des signatures à cet effet.
+2 Les autorités examinent les pétitions qui leur sont adressées. Elles y répondent dans les meilleurs délais.
+Art. 34 Garantie de la propriété
+1 La propriété est garantie.
+2 Une pleine indemnité est due en cas d’expropriation ou de restriction de la propriété qui équivaut à une expropriation.
+Art. 35 Liberté économique
+1 La liberté économique est garantie.
+2 Elle comprend notamment le libre choix de la profession et de l’emploi, le libre accès à une activité économique privée et son libre exercice.
+Art. 36 Liberté syndicale
+1 La liberté syndicale est garantie.
+2 Nul ne doit subir de préjudice du fait de son appartenance ou de son activité syndicale.
+3 L’information syndicale est accessible sur les lieux de travail.
+4 Les conflits sont réglés en priorité par la négociation ou la médiation.
+Art. 37 Droit de grève
+1 Le droit de grève et le droit de mise à pied collective sont garantis s’ils se rapportent aux relations de travail et sont conformes aux obligations de préserver la paix du travail ou de recourir à une
+conciliation.
+2 La loi peut interdire le recours à la grève à certaines catégories de personnes ou limiter son emploi afin d’assurer un service minimum.
+Art. 38 Droit au logement
+Le droit au logement est garanti. Toute personne dans le besoin a droit d’être logée de manière appropriée.
+Art. 39 Droit à un niveau de vie suffisant
+1 Toute personne a droit à la couverture de ses besoins vitaux afin de favoriser son intégration sociale et professionnelle.
+2 Toute personne a droit aux soins et à l’assistance personnelle nécessaires en raison de son état de santé, de son âge ou d’une déficience.
+Art. 40 Garanties de procédure
+1 Toute personne a droit à ce que sa cause soit traitée équitablement, dans un délai raisonnable.
+2 Le droit d’être entendu est garanti.
+3 Toute personne qui ne dispose pas de ressources suffisantes a droit à l’assistance juridique gratuite pour autant que sa cause ne paraisse pas dépourvue de toute chance de succès.
+Art. 41 Mise en œuvre
 
-2 Les élections complémentaires doivent avoir lieu dans le plus bref délai.
-Votations
+1 Les droits fondamentaux doivent être respectés, protégés et réalisés dans l’ensemble de l’ordre juridique.
+2 Quiconque assume une tâche publique est tenu de respecter, de protéger et de réaliser les droits fondamentaux.
+3 Dans la mesure où ils s’y prêtent, les droits fondamentaux s’appliquent aux rapports entre particuliers.
+4 L’Etat dispense une éducation au respect de la dignité humaine et des droits fondamentaux.
+Art. 42 Evaluation
+La réalisation des droits fondamentaux fait l’objet d’une évaluation périodique indépendante.
+Art. 43 Restriction
+1 Toute restriction d’un droit fondamental doit être fondée sur une base légale. Les restrictions graves doivent être prévues par une loi. Les cas de danger sérieux, direct et imminent sont réservés.
+2 Toute restriction d’un droit fondamental doit être justifiée par un intérêt public ou par la protection d’un droit fondamental d’autrui.
+3 Elle doit être proportionnée au but visé.
+4 L’essence des droits fondamentaux est inviolable.
 
-3 Les votations cantonales et communales doivent avoir lieu dans le plus bref délai, mais au plus tard dans celui d’un an :
-a) après l’adoption d’une loi constitutionnelle par le Grand Conseil;
-b) après le refus d’une initiative sans contreprojet ou l’adoption d’un contreprojet pour autant que l’initiative ne soit pas retirée;
-c) après l’écoulement du délai imparti par la constitution pour le traitement d’une initiative;
-d) après la constatation par le Conseil d’Etat de l’aboutissement d’une demande de référendum. (95)
-Art. 50(56) Candidats élus
-1 Dans toutes les élections à système majoritaire, sont élus les candidats qui ont obtenu la majorité relative des suffrages, pourvu que cette majorité ne soit pas inférieure au tiers des
-bulletins valables.
-2 Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu à la majorité relative.
-3 En cas d’égalité de suffrages, le candidat le plus âgé est élu. S’il y a égalité de suffrages entre candidats du même âge, c’est le sort qui décide.
-Election tacite
-
-4 Si, dans une élection complémentaire, le nombre des candidats est égal à celui des sièges à pourvoir, le Conseil d’Etat proclame tous les candidats élus sans scrutin.
-5 Lors des élections générales des magistrats du pouvoir judiciaire ou des tribunaux de prud’hommes, si le nombre de candidats inscrits pour une juridiction ou dans une catégorie d’un
-groupe ne dépasse pas celui des sièges à pourvoir, le Conseil d’Etat proclame tous ces candidats élus sans scrutin.(63)
-6 Lors de l’élection de la Cour des comptes, si le nombre des candidats inscrits ne dépasse pas celui des magistrats à élire, l’élection est tacite. Le Conseil d’Etat proclame tous ces
-candidats élus sans scrutin. En cas de vacance dans l’intervalle de la prochaine élection, il est procédé dans les trois mois à une élection partielle.(114)
-Art. 51 Election des députés au Conseil des Etats
-1 Les députés de Genève au Conseil des Etats sont élus par l’ensemble des électeurs jouissant dans le canton du droit de vote en matière cantonale et suivant le mode prévu pour
-l’élection du Conseil d’Etat.(53)
-2 Ils sont nommés pour quatre ans et sont immédiatement rééligibles.
-Art. 52 Dispositions législatives d’exécution
-Les autres dispositions concernant les votations et les élections sont réglées par la loi.
-
-Titre VI Référendum et initiative
-Chapitre I Référendum cantonal
-Art. 53(79) Généralités
-Les lois votées par le Grand Conseil sont soumises à la sanction du peuple lorsque le référendum est demandé par 7 000 électeurs au moins dans le cours des 40 jours qui suivent
-celui de la publication de ces lois et sous les réserves ci-après.
-Art. 53A(110) Référendum obligatoire(117)
-1 Les lois qui ont pour objet un nouvel impôt ou la modification du taux ou de l’assiette d’un impôt sont soumises obligatoirement à l’approbation du Conseil général (corps électoral).
-2 Est également soumise obligatoirement à l’approbation du Conseil général (corps électoral) toute modification à l’une des lois de protection des locataires et des habitants de quartier
-énumérées à l’article 160F.(117)
-Art. 53B(115) Référendum obligatoire en matière d'assainissement
-financier
-1 Les mesures d'assainissement financier qui nécessitent des modifications de rang législatif sont soumises obligatoirement à l’approbation du Conseil général (corps électoral). Pour
-chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d'impôts d'effet équivalent.
-2 Le Conseil général doit faire un choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.
-Art. 54 Budget
-1 Le référendum ne peut s’exercer contre la loi annuelle sur les dépenses et les recettes prise dans son ensemble.
-2 Ne peuvent être soumises au référendum que les dispositions spéciales de cette loi établissant :
-a) un nouvel impôt ou la modification du taux ou de l’assiette d’un impôt; (110)
-b) une émission de rescriptions ou un emprunt sous une autre forme.
-3 Le Grand Conseil indique, dans la loi budgétaire, les articles qui doivent attendre le délai de 40 jours pour être promulgués. (83)
-Art. 55(52) Clause d’urgence
-1 Le référendum ne peut également pas s’exercer contre les lois ayant un caractère d’urgence exceptionnelle.
-2 La décision constatant le caractère d’urgence est de la compétence exclusive du Grand Conseil.
-Art. 56(52) Référendum financier
-1 Sont soumises obligatoirement au référendum facultatif toutes les lois entraînant, pour le canton et pour un même objet, une dépense unique de plus de 125 000 F ou une dépense
-annuelle de plus de 60 000 F.(89)
-2 En cas de référendum, ces lois sont soumises au vote populaire concurremment avec leur couverture financière.
-Art. 57(52) Exclusion de l’urgence
-L’urgence ne peut être prononcée par le Grand Conseil pour les lois prévues à l’article précédent, à l’exception des lois relatives à un emprunt.
-Art. 58(52) Votation
-1 Dans le cas où le nombre de 7 000 signatures valables exigé par la constitution est atteint, le Conseil d’Etat soumet la loi à la votation populaire. (53)
-2 La loi est adoptée lorsqu’elle est acceptée à la majorité absolue.
-
-Chapitre II Référendum municipal
-Art. 59(56) Généralités
-1 Les délibérations des conseils municipaux sont soumises à la sanction des électeurs de la commune lorsque le référendum est demandé par :
-a) 30% des électeurs dans les communes de 500 électeurs au plus;
-b) 20% des électeurs dans les communes de 501 à 5 000 électeurs, mais au moins par 150 électeurs;
-c) 10% des électeurs dans les communes de 5 001 à 30 000 électeurs, mais au moins par 1 000 électeurs;
-d) 3 000 électeurs dans les communes de plus de 30 000 électeurs, à l’exception de la Ville de Genève;
-e) 4 000 électeurs dans la Ville de Genève.
-2 Le référendum doit être demandé dans un délai de :
-a) 21 jours après l’affichage de la délibération dans les communes de 1 000 électeurs ou moins;
-b) 30 jours après l’affichage dans les autres communes, à l’exception de la Ville de Genève;
-c) 40 jours après l’affichage pour la Ville de Genève. (79)
-Art. 60 Budget
-1 Le référendum ne peut s’exercer contre le budget communal pris dans son ensemble.
-2 Ne peuvent être soumises au référendum que les dispositions budgétaires qui introduisent une recette ou une dépense nouvelle ou qui modifient le chiffre d’une recette ou d’une
-dépense de l’exercice précédent.
-Art. 61 Clause d’urgence
-Le référendum ne peut s’exercer contre les délibérations ayant un caractère d’urgence exceptionnelle. La décision constatant le caractère d’urgence est de la compétence du conseil
-municipal, sous réserve de l’approbation du Conseil d’Etat.
-Art. 62 Votation
-1 Dans le cas où le nombre des signatures exigé par la constitution est atteint, le Conseil d’Etat soumet la délibération à la votation populaire.
-2 La délibération est adoptée lorsqu’elle est acceptée à la majorité absolue.
-Art. 63 Délai référendaire
-Le Conseil d’Etat n’approuve les délibérations des conseils municipaux qu’après les délais référendaires; toutefois, il annule immédiatement celles qui sont contraires aux lois.
-
-Chapitre III(82) Initiative cantonale
-Art. 64(95) Principe
-10 000 électeurs disposent du droit de soumettre une proposition au Grand Conseil. Une clause de retrait total et sans réserve est obligatoire.
-Art. 65(95) Genre et forme
-Initiative non formulée
-
-L’initiative peut être présentée sous la forme d’une proposition conçue en termes généraux et susceptible de formulation par une révision de la constitution ou par une loi, ce choix
-appartenant au Grand Conseil.
-Art. 65A(95)Initiative constitutionnelle
-L’initiative peut proposer une révision totale ou partielle de la constitution rédigée de toutes pièces.
-Art. 65B(95)Initiative législative
-L’initiative peut proposer un projet de loi rédigé de toutes pièces dans toutes les matières de la compétence des députés.
-Art. 66(95) Invalidation
-1 Le Grand Conseil déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre.
-2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare
-l’initiative nulle.
-3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare
-
-l’initiative nulle.
-Art. 67(95) Prise en considération
-Le Grand Conseil se prononce sur l’initiative. S’il la refuse, il peut lui opposer un contreprojet de même genre et de même forme.
-Art. 67A(95) Procédure et délais
-1 La loi règle les modalités de la procédure relative à l’initiative cantonale de manière à respecter les délais suivants, dès la constatation de son aboutissement :
-a) 9 mois au plus pour décider son invalidation éventuelle;
-b) 18 mois au plus pour statuer sur sa prise en considération;
-c) 30 mois au plus pour l’ensemble de la procédure d’examen si le Grand Conseil a approuvé une initiative non formulée ou décidé d’opposer un contreprojet à une initiative.
-2 Ces délais sont impératifs; en cas de recours au Tribunal fédéral, ils sont suspendus jusqu’à droit jugé.
-Art. 68(95) Vote des électeurs
-1 L’initiative refusée par le Grand Conseil est soumise à la votation populaire, pour autant qu’elle ne soit pas retirée. Il en va de même de l’initiative non encore traitée après
-l’écoulement du délai prescrit à l’article 67A, lettre b ou c.
-2 Le contreprojet du Grand Conseil à l’initiative est soumis à la votation populaire, pour autant que l’initiative ne soit pas retirée. Le peuple se prononce indépendamment sur chacune
-des deux questions puis indique sa préférence en répondant à une question subsidiaire.
-3 Si le peuple accepte l’initiative non formulée ou son contreprojet, le Grand Conseil est tenu d’adopter un projet de loi conforme dans un délai de 12 mois.
-
-Chapitre IV(82) Initiative municipale
-Art. 68A(82) Principe
-1 Les électeurs d’une commune disposent du droit d’initiative en matière municipale sur les objets définis par la loi.
-2 L’initiative, adressée au conseil municipal, doit lui demander de délibérer sur un objet déterminé.
-Art. 68B(82) Modalités
-1 L’initiative doit être demandée par :
-a) 30% des électeurs dans les communes de 500 électeurs au plus;
-b) 20% des électeurs dans les communes de 501 à 5 000 électeurs, mais au moins par 150 électeurs;
-c) 10% des électeurs dans les communes de 5 001 à 30 000 électeurs, mais au moins par 1 000 électeurs;
-d) 3 000 électeurs dans les communes de plus de 30 000 électeurs, à l’exception de la Ville de Genève;
-e) 4 000 électeurs dans la Ville de Genève.
-2 Elle doit être munie d’une clause de retrait total et sans réserve.
-Art. 68C(95) Invalidation
-1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre.
-2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare
-l’initiative nulle.
-3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare
-l’initiative nulle.
-Art. 68D(95) Prise en considération
-Le conseil municipal se prononce sur l’initiative. S’il la refuse, il peut lui opposer un contreprojet.
-Art. 68E (95) Procédure et délais
-1 La loi règle les modalités de la procédure relative à l’initiative municipale de manière à respecter les délais suivants, dès la constatation de son aboutissement :
-a) 9 mois au plus pour décider son invalidation éventuelle;
-b) 18 mois au plus pour statuer sur sa prise en considération;
-c) 24 mois au plus pour l’ensemble de la procédure d’examen si le conseil municipal a approuvé l’initiative ou décidé d’opposer un contreprojet à une initiative.
-2 Ces délais sont impératifs; en cas de recours au Tribunal fédéral, ils sont suspendus jusqu’à droit jugé.
-Art. 68F(95) Vote des électeurs
-1 L’initiative refusée par le conseil municipal est soumise à la votation populaire, pour autant qu’elle ne soit pas retirée. Il en va de même de l’initiative non encore traitée après
-l’écoulement du délai prescrit à l’article 68E, lettre b ou c.
-2 Le contreprojet du conseil municipal à l’initiative est soumis à la votation populaire, pour autant que l’initiative ne soit pas retirée. Les électeurs se prononcent indépendamment sur
-chacune des deux questions puis indiquent leur préférence en répondant à une question subsidiaire.
-3 Si les électeurs acceptent l’initiative ou son contreprojet, le conseil municipal est tenu d’adopter une délibération conforme dans un délai de 12 mois.
-Art. 69 Dispositions législatives d’exécution
-La loi règle tout ce qui concerne l’exécution du présent titre.
-
-Titre VII Grand Conseil
-Chapitre I Composition et élection du Grand Conseil
-Art. 70 Généralités
-Le pouvoir législatif est exercé par un Grand Conseil de 100 membres élus par le Conseil général au scrutin de liste, en un seul collège, d’après le principe de la représentation
-proportionnelle tempéré par un quorum de 7%.
-Art. 71(56) Election et durée du mandat
-1 Le Grand Conseil est renouvelé intégralement tous les 4 ans.
-2 Ses membres sont immédiatement rééligibles.
-Art. 72(61) Eligibilité
-Sont éligibles tous les citoyens laïques jouissant de leurs droits électoraux.
-Art. 73(104)
-Art. 74(104) Incompatibilités
-1 Sont incompatibles avec le mandat de député les fonctions :
-a) de conseiller d’Etat et de chancelier d’Etat;
-b) de collaborateur de l’entourage immédiat des conseillers d’Etat et du chancelier d’Etat;
-c) de collaborateur du service du Grand Conseil;
-d) de cadre supérieur de la fonction publique;
-e) de magistrat du pouvoir judiciaire; (116)
-f) de magistrat de la Cour des comptes. (114)
-2 Les personnes concernées par l’alinéa 1 sont néanmoins éligibles mais doivent, après les élections, opter entre les deux mandats.
-Art. 75 Validation de l’élection
-Le Grand Conseil statue sur la validité de l’élection de ses membres.
-Art. 76 Dispositions législatives d’exécution
-La loi règle ce qui est relatif :
-a) à la confection des listes électorales;
-b) au mode de remplacement des députés décédés ou démissionnaires;
-
-c) au délai dans lequel un député élu doit accepter sa nomination;
-d) aux formes à suivre dans les élections.
-
-Chapitre II Attributions du Grand Conseil
-Art. 77 Droit de grâce
-1 Le droit de grâce appartient au Grand Conseil. Il peut déléguer ce droit à une commission formée dans son sein.
-2 La loi détermine l’étendue de cette délégation et établit dans quelle forme s’exerce le droit de grâce.
-3 Le Grand Conseil reste seul compétent pour se prononcer sur une nouvelle demande de grâce concernant la même condamnation.
-Art. 78(52) Délibérations
-Le Grand Conseil adopte, amende ou rejette les projets qui lui sont présentés par les députés ou par le Conseil d’Etat.
-Art. 79 Amnisties
-Le Grand Conseil a seul le droit d’accorder des amnisties générales ou particulières.
-Art. 80 Recettes et dépenses
-Le Grand Conseil vote les impôts, décrète les dépenses, les emprunts et les aliénations du domaine public, reçoit et arrête les comptes de l’Etat, lesquels sont rendus publics et doivent
-nécessairement être soumis à l’examen d’une commission.
-Art. 80A(87) Aliénation d’immeubles
-1 L’aliénation des immeubles qui sont propriété privée de l’Etat, de collectivités publiques, d’établissements publics, ou de fondations de droit public à des personnes morales ou
-physiques autres que des collectivités publiques, des établissements publics ou des fondations de droit public est soumise à l’approbation du Grand Conseil.
-2 Restent toutefois réservés à la compétence du Conseil d’Etat l’approbation de l’aliénation d’immeubles propriété des Services industriels, d’une commune ou d’une fondation de droit
-public communale, ainsi que les échanges et les transferts effectués dans le cadre d’opérations d’aménagement du territoire, de remembrement foncier et de projets routiers ou de
-projets déclarés d’utilité publique.
-3 Reste réservée à la compétence de la Banque cantonale de Genève l’aliénation des immeubles dont elle est propriétaire. (96)
-Art. 81 Vote du budget
-En votant le budget annuel, le Grand Conseil ne peut pas dépasser la somme totale des dépenses fixées par le Conseil d’Etat sans prévoir concurremment la couverture financière de
-ce dépassement. L’emprunt ne peut être considéré comme une couverture financière.
-Art. 82 Compte rendu
-Le Grand Conseil reçoit annuellement le compte rendu par le Conseil d’Etat de toutes les parties de l’administration. Il en renvoie l’examen à une commission, sur le rapport de laquelle
-il statue.
-Art. 83 Traitements des fonctionnaires
-Le Grand Conseil statue par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution.
-Art. 84 Mandats impératifs
-Les députés ne peuvent être liés par des mandats impératifs.
-
-Chapitre III Sessions et mode de délibération du Grand Conseil
-Art. 85(62) Lieu
-Le Grand Conseil s’assemble sur le territoire de la République.
-Art. 85A(89) Séances ordinaires
-1 La première séance de la législature a lieu dans un délai de 30 jours à compter de la date de l’élection du Grand Conseil.
-2 Pour les années suivantes, le Grand Conseil se réunit au moins 2 fois par année, en janvier et en septembre.
-Art. 86(64) Séances extraordinaires
-1 Le Grand Conseil est convoqué en séance extraordinaire par son président :
-a) soit après consultation du bureau;
-b) soit sur la demande écrite de 30 députés;
-c) soit sur la demande du Conseil d’Etat. (89)
-2 Dans les séances extraordinaires, le Grand Conseil ne peut s’occuper que des objets pour lesquels il a été convoqué.
-Art. 87(102) Bureau
-Le Grand Conseil nomme parmi ses membres, pour une durée fixée par la loi, un président, deux vice-présidents et des secrétaires, de manière à ce que chaque groupe parlementaire
-soit représenté au bureau.
-Art. 88 Commission législative
-1 Le Grand Conseil nomme à chacun de ses renouvellements une commission législative, à laquelle les projets de loi demandés ou présentés individuellement par ses membres
-peuvent être renvoyés par le Grand Conseil.
-2 L’auteur d’une proposition est toujours admis dans la commission législative pour y délibérer sur sa proposition.
-Art. 89(52) Initiative des membres du Grand Conseil
-Les membres du Grand Conseil exercent leur droit d’initiative en présentant :
-a) un projet de loi;
-b) une proposition de résolution;
-c) une motion;
-d) une demande d’interpellation;
-e) une question écrite.
-Art. 90 Droits des conseillers d’Etat
-Les conseillers d’Etat assistent aux séances du Grand Conseil et ont le droit de prendre part aux discussions, de présenter des projets de lois et des amendements et de faire toutes
-propositions.
-Art. 91 Retrait d’un projet
-Lorsqu’un projet a été présenté par le Conseil d’Etat de sa propre initiative, ce corps a la faculté de le retirer jusqu’au moment du vote définitif.
-Art. 92(52) Motion
-Lorsqu’une motion a été adressée au Conseil d’Etat, ce dernier est tenu d’y répondre dans un délai de six mois, en motivant son refus s’il n’adhère pas à la proposition.
-Art. 93(52) Projet préparé sans l’intermédiaire du Conseil d’Etat
-Lorsque le Grand Conseil fait préparer un projet de loi par une commission, sans l’intermédiaire du Conseil d’Etat, ce projet est délibéré suivant les formes ordinaires et, s’il est adopté
-par l’assemblée, il est transmis au Conseil d’Etat pour être promulgué comme loi.
-Art. 94 Nouvel examen à la demande du Conseil d’Etat
-1 Dans le cas prévu par l’article précédent, le Conseil d’Etat peut, avant de promulguer le projet de loi, le représenter au Grand Conseil avec ses observations, dans le délai de six
-mois.
-2 Si, après en avoir délibéré de nouveau, le Grand Conseil adopte le projet élaboré dans la session précédente, le Conseil d’Etat promulgue la loi ainsi votée et la rend exécutoire sans
-nouveau délai.
-Art. 95(52) Exclusion de la clause d’urgence en matière fiscale
-Les lois établissant un impôt nouveau ou l’augmentation d’un impôt déjà existant ne peuvent être munies de la clause d’urgence, c’est-à-dire soustraites au référendum facultatif.
-Art. 96(52) Dépense nouvelle (89)
-
-1 Lorsqu’un député dépose un projet de loi comportant une dépense nouvelle, ce projet doit prévoir la couverture financière de cette dépense par une recette correspondante.
-2 Tout projet de loi présenté par le Conseil d’Etat qui comporte une dépense nouvelle doit prévoir une recette correspondante si cette dépense excède 60 000 F. La même disposition
-s’applique à un groupe de dépenses concernant un même objet dont le total excède 60 000 F.(89)
-3 L’emprunt ne peut être considéré comme recette au sens du présent article.
-Art. 97 Couverture financière
-1 Le Grand Conseil ne peut voter une dépense nouvelle qu’avec sa couverture financière, si cette dépense excède 60 000 F. La même disposition s’applique à un groupe de dépenses
-nouvelles concernant un même objet dont le total excède 60 000 F.(89)
-2 L’emprunt ne peut en aucun cas être considéré comme une couverture financière.
-Art. 98(52) Publicité des séances
-Les séances du Grand Conseil sont publiques. Toutefois il peut siéger à huis clos pour délibérer sur un objet déterminé.
-Art. 99 Concordats et traités
-Le Grand Conseil accepte ou rejette les concordats et les traités dans les limites tracées par la constitution fédérale.
-Art. 100 Règlement
-Le Grand Conseil détermine par un règlement la forme de ses délibérations.
-
-Titre VIII Conseil d’Etat
-Chapitre I Composition et élection du Conseil d’Etat
-Art. 101 Généralités
-Le pouvoir exécutif et l’administration générale du canton sont confiés à un Conseil d’Etat composé de sept membres.
-Art. 102 (56) Mode d’élection et durée du mandat
-1 Le Conseil d’Etat est élu par le Conseil général en un seul collège, selon le système majoritaire.
-2 Le Conseil d’Etat est renouvelé intégralement tous les 4 ans.
-3 Les conseillers d’Etat sortant de charge sont immédiatement rééligibles.
-Art. 103 (56)
-Art. 104 Eligibilité
-Sont éligibles au Conseil d’Etat les électeurs laïques, âgés de vingt-sept ans accomplis.
-Art. 105 (53) Incompatibilités d’ordre familial
-Ne peuvent siéger ensemble au Conseil d’Etat des conjoints, des parents en ligne directe, des frères, des soeurs, des frères et soeurs, ainsi que des alliés au premier degré.
-Art. 106 (71) Autres incompatibilités
-1 La charge de conseiller d’Etat est incompatible :
-a) avec toute autre fonction publique salariée;
-b) avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative;
-c) avec le mandat de conseiller national ou conseiller aux Etats. (123)
-2 L’entreprise dont le conseiller d’Etat est propriétaire, ou dans laquelle il exerce, soit directement, soit par personne interposée, une influence prépondérante, ne peut être en relations
-d’affaires, directes ou indirectes, avec l’Etat.
-3 Les conseillers d’Etat peuvent cependant appartenir, à titre de délégués des pouvoirs publics, aux conseils d’institutions de droit public, de sociétés ou de fondations auxquelles la
-Confédération, l’Etat ou les communes sont intéressés, au sens de l’article 762 du code des obligations.
-4 (123)
-5 (123)
-6 Les conseillers d’Etat doivent, dans les 6 mois qui suivent la proclamation de leur élection, renoncer à toute activité incompatible avec les prescriptions du présent article.
-7 Les fonctionnaires cantonaux ou municipaux élus conseillers d’Etat doivent être mis au bénéfice d’un congé pendant la durée de leur mandat.
-Art. 107 Décorations et pensions étrangères
-Aucun conseiller d’Etat ne peut porter de décoration, ni recevoir de pension, conférées par une puissance étrangère, lors même qu’il les aurait acceptées avant sa nomination.
-Art. 108 (56)
-Art. 109 Acceptation et remplacement
-1 Les conseillers d’Etat nommés par le Conseil général doivent faire connaître s’ils acceptent les fonctions qui leur sont confiées, dans les huit jours qui suivent leur élection s’ils sont
-présents dans le canton, et dans le délai d’un mois s’ils sont absents.
-2 Dans le cas de non-acceptation, de décès ou de démission, il est pourvu au remplacement des membres du Conseil d’Etat. Le nouveau conseiller élu l’est pour le temps pendant
-lequel le conseiller qu’il remplace devait encore exercer ses fonctions.
-3 S’il ne survient qu’une seule vacance dans les trois mois qui précèdent le renouvellement du Conseil d’Etat, le siège n’est pas repourvu.
-Art. 110 (56) Serment
-1 Dans les 8 jours qui suivent la date de la validation de l’élection du Conseil d’Etat, ses membres prêtent serment devant le Grand Conseil réuni dans le temple de Saint-Pierre.
-2 La formule du serment est la suivante :
-« Je jure ou je promets solennellement :
-d’être fidèle à la République et canton de Genève, d’observer et de faire observer religieusement la constitution et les lois, sans jamais perdre de vue que mes fonctions ne sont
-qu’une délégation de la suprême autorité du peuple;
-de maintenir l’indépendance et l’honneur de la République, de même que la sûreté et la liberté de tous les citoyens;
-d’être assidu aux séances du Conseil et d’y donner mon avis impartialement et sans aucune acception de personnes;
-d’observer tous les devoirs que nous impose notre union à la Confédération suisse et d’en maintenir, de tout mon pouvoir, l’honneur, l’indépendance et la prospérité. »
-Art. 111 (56) Entrée en fonction
-1 Le Conseil d’Etat entre en fonction sitôt après avoir prêté serment.
-2 Les conseillers d’Etat élus en vertu de l’article 109, alinéa 2, entrent en fonction sitôt après avoir prêté serment devant le Grand Conseil.
-Art. 112 Proclamation
-En entrant en charge, le Conseil d’Etat adresse une proclamation aux citoyens.
-Art. 113 Traitement
-1 Les fonctions des membres du Conseil d’Etat sont rétribuées.
-2 Le traitement des conseillers d’Etat est fixé par la loi.
-
-Chapitre II Organisation et attributions du Conseil d’Etat
-Art. 114 Bureau
-1 Le Conseil d’Etat nomme chaque année parmi ses membres son président et son vice-président.
-2 Le président n’est rééligible qu’après un an d’intervalle.
-Art. 115 Pouvoir provisionnel
-Le président ou, en son absence, le vice-président, a le pouvoir provisionnel, à la charge d’en référer dans le plus bref délai au Conseil d’Etat.
-
-Art. 116 Promulgation et exécution des lois
-Le Conseil d’Etat promulgue les lois; il est chargé de leur exécution et prend à cet effet les règlements et arrêtés nécessaires.
-Art. 117 Budget et compte rendu
-1 Le Conseil d’Etat présente, chaque année, au Grand Conseil le budget des recettes et des dépenses.
-2 Il lui rend compte, chaque année, de l’administration et des finances, conformément aux articles 80 et 82.
-Art. 118 Administration
-1 L’administration de l’Etat est divisée en départements, dirigés chacun par un conseiller d’Etat responsable.
-Chancellerie d’Etat
-
-2 La chancellerie d’Etat est confiée à un chancelier pris en dehors du Conseil d’Etat et nommé par ce corps. Il a voix consultative dans les séances du Conseil d’Etat.
-Art. 119 Organisation
-Le Conseil d’Etat règle les attributions et l’organisation des bureaux de chaque département; il détermine le nombre et les occupations des employés; il fixe leurs émoluments sous
-réserve de l’approbation du Grand Conseil dans les budgets annuels.
-Art. 120 Fonctionnaires
-Le Conseil d’Etat nomme et révoque les fonctionnaires et les employés dont l’élection n’est pas réservée à d’autres corps par la constitution ou par la loi.
-Art. 121 Cumul de traitements
-Nul, sauf dans les cas déterminés par la loi, ne peut recevoir deux traitements de l’Etat.
-Art. 122 Autorités inférieures et préséances
-1 Le Conseil d’Etat surveille et dirige les autorités inférieures.
-2 Il règle les préséances dans les cas non déterminés par la loi.
-Art. 123 Commissions temporaires
-Le Conseil d’Etat ne peut s’adjoindre comme comités auxiliaires que des commissions nommées temporairement.
-Art. 124 Surveillance des tribunaux
-Sans préjudice des règles relatives à l’organisation intérieure et au fonctionnement des tribunaux et sous réserve des compétences disciplinaires du Conseil supérieur de la
-magistrature, le Conseil d’Etat veille à ce que les tribunaux remplissent leurs fonctions avec exactitude.
-Art. 125 Règlements de police
-1 Le Conseil d’Etat édicte les règlements de police dans les limites fixées par la loi.
-2 Il en ordonne et en surveille l’exécution.
-Art. 125A(106)
-1 La police est exercée dans tout le canton par un seul corps de police placé sous la haute surveillance du Conseil d’Etat.
-2 La loi règle ce qui a trait à cet exercice, notamment les attributions, l’organisation et les modes d’intervention de la police.
-3 La loi peut aussi déléguer au personnel qualifié des communes des pouvoirs de police limités.
-Art. 126 Force armée
-1 Le Conseil d’Etat dispose de la force armée pour le maintien de l’ordre public et de la sûreté de l’Etat. Il ne peut employer à cet effet que des corps organisés par la loi.
-2 Il organise les troupes cantonales et nomme leurs officiers.
-Art. 127 Service actif extraordinaire
-Lorsque le Conseil d’Etat appelle à un service actif extraordinaire de plus de 4 jours un corps de troupes supérieur à 300 hommes, il est tenu d’en rendre compte au Grand Conseil dans
-le terme de huit jours, à dater de celui où les troupes ont été appelées.
-Art. 128 Relations extérieures
-1 Le Conseil d’Etat est chargé des relations extérieures dans les limites de la constitution fédérale.
-2 Dans tous les cas où le Grand Conseil est appelé à statuer sur les relations extérieures et les affaires fédérales, le préavis du Conseil d’Etat est nécessaire.
-Art. 129 Responsabilité
-1 Le Conseil d’Etat est responsable de ses actes.
-2 La loi règle ce qui concerne cette responsabilité.
-
-Titre IX Pouvoir judiciaire
+Titre III Droits politiques
 Chapitre I Dispositions générales
-Art. 130 Séparation
-Le pouvoir (76) judiciaire est séparé du pouvoir législatif et du pouvoir exécutif.
-Art. 131 Tribunaux permanents
-1 La loi établit des tribunaux permanents pour juger toutes les causes civiles, pénales et administratives. (125)
-2 Elle en régit le nombre, l'organisation et la compétence, dans la mesure où le droit fédéral n'impose pas de règles à ces égards. (125)
-3 (128)
-4 Il ne peut être établi, en aucun cas, des tribunaux temporaires exceptionnels. (65)
-Art. 132 (56) Pouvoir judiciaire
-1 Les magistrats du pouvoir (76) judiciaire, à l’exception des juges prud’hommes, sont élus par le Conseil général, en un seul collège, selon le système majoritaire.
-2 L’élection générale a lieu tous les 6 ans.
-3 Les magistrats sortant de charge sont immédiatement rééligibles.
-4 La loi règle tout ce qui concerne l’exécution du présent article, ainsi que, même en dérogation au principe constitutionnel, le mode de pourvoir aux fonctions qui deviennent vacantes
-dans l’intervalle des élections générales.
-Art. 133 (125) Incompatibilités
-1 Les fonctions de juge, de procureur général ou d'autre magistrat du Ministère public, exercées à charge pleine, sont incompatibles avec toute autre activité lucrative.
-2 La loi peut prévoir des exceptions.
-Art. 134 (125)
-Art. 135 Conseil supérieur de la magistrature
-1 Sans préjudice des règles du droit commun, de l’article 124 de la constitution et des règles relatives à l’organisation intérieure et au fonctionnement des tribunaux, les magistrats du
-pouvoir(76) judiciaire sont soumis pendant la durée de leur charge à la surveillance d’un Conseil supérieur de la magistrature dont la composition et les compétences disciplinaires sont
-déterminées par la loi.
-2 Le Conseil supérieur de la magistrature veille au bon fonctionnement des tribunaux, et notamment à ce que les magistrats du pouvoir (76) judiciaire exercent leur charge avec dignité.
-[Art. 136, 137] (125)
-Art. 138 (53)
+Art. 44 Garantie
+1 Les droits politiques sont garantis.
+2 La garantie des droits politiques protège la libre formation de l’opinion des citoyennes et des citoyens et l’expression fidèle et sûre de leur volonté.
+3 La loi veille à l’intégrité, à la sécurité et au secret du vote.
+Art. 45 Objet
+1 Les droits politiques ont pour objet la participation aux élections et votations, l’éligibilité, ainsi que la signature des initiatives et des demandes de référendum.
+2 La loi garantit que toute personne jouissant des droits politiques puisse effectivement les exercer.
+Art. 46 Opérations électorales
+1 Le Conseil d’Etat organise et surveille les opérations électorales.
+2 Les votations ont lieu dans le plus bref délai, mais au plus tard un an après :
+a) l’adoption d’une loi constitutionnelle par le Grand Conseil;
+b) le refus d’une initiative sans contreprojet ou l’adoption d’un contreprojet pour autant que l’initiative ne soit pas retirée;
+c) l’écoulement du délai imparti par la constitution pour le traitement d’une initiative;
+d) la constatation par le Conseil d’Etat de l’aboutissement d’une demande de référendum.
+Art. 47 Droit de récolter des signatures
+Le droit d’utiliser le domaine public gratuitement afin de récolter des signatures pour des initiatives ou des demandes de référendum est garanti.
+Art. 48 Titularité
+1 Sont titulaires des droits politiques sur le plan cantonal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans le canton, ainsi que les personnes domiciliées à l’étranger qui
+exercent leurs droits politiques fédéraux dans le canton.
+2 Sont titulaires des droits politiques sur le plan communal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans la commune.
+3 Sont titulaires du droit d’élire, de voter et de signer des initiatives et des demandes de référendum sur le plan communal les personnes de nationalité étrangère âgées de 18 ans révolus qui ont leur
+domicile légal en Suisse depuis 8 ans au moins.
+4 Les droits politiques des personnes durablement incapables de discernement peuvent être suspendus par décision d’une autorité judiciaire.
+Art. 49 Préparation à la citoyenneté
+L’Etat contribue à la préparation à la citoyenneté.
+Art. 50 Représentation des femmes et des hommes
+1 L’Etat promeut une représentation équilibrée des femmes et des hommes au sein des autorités.
+2 Il prend des mesures pour permettre aux personnes élues de concilier leur vie privée, familiale et professionnelle avec leur mandat.
+Art. 51 Partis politiques
+1 La contribution des partis politiques au fonctionnement de la démocratie est reconnue.
+2 L’Etat fixe les exigences de transparence qui leur sont applicables et peut les soutenir financièrement.
 
-Chapitre II(125) Juridiction des prud’hommes (juridiction du travail)
-Art. 139 (107) Compétence
-La juridiction des prud’hommes (juridiction du travail) est compétente dans la mesure et dans les conditions prévues par la loi pour juger :
-a) les contestations entre employeurs et salariés;
-b) toutes contestations qu’une loi ou un règlement attribue à cette juridiction.
-Art. 140 (107) Election
-1 La loi fixe le nombre de groupes professionnels représentés dans la juridiction des prud’hommes ainsi que le nombre de juges prud’hommes émanant de chaque groupe
-professionnel.
-2 Les juges prud’hommes sont élus pour une durée de 6 ans par le Grand Conseil, en nombre égal de prud’hommes employeurs et de prud’hommes salariés pour chaque groupe
-professionnel. Ils sont immédiatement rééligibles.
-3 Pour être élu, un juge prud’homme doit recueillir les deux tiers des voix exprimées. A défaut, les postes non repourvus font l’objet d’une élection par les employeurs et les salariés de
-chaque groupe professionnel, qui élisent séparément leurs prud’hommes, l’élection se faisant au scrutin de liste à la majorité relative.
-4 Les élections sont tacites s’il n’y a pas plus de candidats que de postes à repourvoir.
-5 Sont électeurs et éligibles les employeurs et les salariés de nationalité suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur activité professionnelle dans le
-canton. Sont également éligibles les employeurs et les salariés étrangers ayant exercé pendant 10 ans au moins leur activité professionnelle en Suisse, dont la dernière année au
-moins dans le canton.
-6 La loi règle les modalités d’élection ainsi que les conditions à remplir pour être élu comme juge employeur ou salarié. Elle fixe également l’organisation de la juridiction des
-prud’hommes (juridiction du travail).
+Chapitre II Elections
+Art. 52 Elections cantonales
+1 Le corps électoral cantonal élit :
+a) le Grand Conseil;
+b) le Conseil d’Etat;
+c) les magistrates et magistrats du pouvoir judiciaire;
+d) la Cour des comptes;
+e) la députation genevoise au Conseil des Etats.
+2 L’élection au Conseil des Etats a lieu en même temps que celle du Conseil national, pour un mandat de 4 ans, selon les modalités d’élection du Conseil d’Etat.
+3 En cas d’élection au Conseil d’Etat ou au Conseil des Etats, les personnes domiciliées à l’étranger sont tenues de prendre domicile dans le canton.
+Art. 53 Elections communales
+Le corps électoral communal élit :
+a) le conseil municipal;
+b) l’exécutif communal.
+Art. 54 Système proportionnel
+1 Les élections au système proportionnel ont lieu en une seule circonscription.
+2 Les listes qui ont recueilli moins de 7% des suffrages valablement exprimés n’obtiennent aucun siège.
+Art. 55 Système majoritaire
+1 Les élections au système majoritaire ont lieu en une seule circonscription.
+2 Sont élus au premier tour les candidates ou les candidats qui ont obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs.
+3 Si un second tour de scrutin est nécessaire, il a lieu à la majorité relative.
+4 En cas de vacance en cours de mandat, une élection complémentaire a lieu dans le plus bref délai. La loi peut prévoir des exceptions.
+5 Si le nombre de candidatures est égal au nombre de sièges à pourvoir, l’élection est tacite. Cette règle ne s’applique pas au premier tour de l’élection du Conseil d’Etat, de la députation genevoise
+au Conseil des Etats et de l’exécutif communal.
 
-Titre IXA(114) Cour des comptes
-Art. 141 (114) Cour des comptes
-1 Un contrôle indépendant et autonome de l’administration cantonale, des institutions cantonales de droit public, des organismes subventionnés, ainsi que du secrétariat général de
-l’Assemblée constituante, est confié à une Cour des comptes.(127) Les contrôles qu’elle opère relèvent du libre choix de la Cour et font l’objet de rapports rendus publics, pouvant
-comporter des recommandations, qui sont communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
-2 La Cour des comptes est élue par le Conseil général en un seul collège, selon le système majoritaire.
-3 Sont éligibles à la Cour des comptes les électeurs (aa) jouissant de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d’éligibilité sont fixées dans la loi.
-4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté
-serment devant le Grand Conseil.
-5 La Cour des comptes établit chaque année son budget de fonctionnement, inscrit au budget de l’Etat dans une rubrique spécifique à cet effet, ainsi que ses comptes et un rapport de
-gestion qui sont soumis à l’approbation du Grand Conseil.
-6 Le Grand Conseil exerce la haute surveillance de la Cour des comptes.
-7 La loi fixe les compétences et le nombre des membres de la Cour des comptes, qui est composée d’au moins trois magistrats à plein temps et d’au moins un suppléant. Elle règle
-l’exécution du présent article.
-[Art. 142, 143] (107)
+Chapitre III Initiative populaire cantonale
+Art. 56 Initiative constitutionnelle
+1 4% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution.
+2 La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en termes généraux et susceptible de formulation par une révision de la constitution (initiative non formulée). Une
+initiative partiellement formulée est considérée comme non formulée.
+3 Une initiative constitutionnelle ne peut être transformée en initiative législative postérieurement à la publication de son lancement.
+Art. 57 Initiative législative
+1 3% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres.
+2 L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme non formulée.
+Art. 58 Clause de retrait
+L’initiative indique la composition du comité d’initiative compétent pour la retirer.
 
-Titre X Organisation des communes
-Chapitre I Communes et autorités communales
-Art. 144 (108) Limites territoriales
-Les limites d’une commune ne peuvent être modifiées que par une loi, précédée d’une délibération acceptant cette modification adoptée par le Conseil municipal de la ou des
-communes concernées.
-Art. 145 Electeurs
-Nul ne peut être électeur dans plus d’une commune ou plus d’un arrondissement.
-Art. 146 Administration
-1 Dans les communes de plus de 3 000 habitants autres que la Ville de Genève, l’administration municipale est confiée à un conseil administratif de 3 membres élus par l’ensemble des
-électeurs de la commune.
-2 Dans les autres communes, l’administration municipale est confiée à un maire et à 2 adjoints.
-3 Les attributions de l’administration municipale sont déterminées par la loi.
-Art. 147 Conseils municipaux
-1 Les conseils municipaux sont renouvelés intégralement tous les 4 ans.
-2 Les conseillers municipaux sortants sont immédiatement rééligibles.
-Art. 148 Election
-Les membres des conseils municipaux sont élus, dans chaque commune, au scrutin de liste par un collège composé de tous les électeurs communaux :
-a) pour les communes dépassant 800 habitants, d’après le principe de la représentation proportionnelle, tempéré par un quorum de 7%;
-b) pour les communes de 800 habitants et au-dessous, suivant le système majoritaire.
-Art. 149 Composition
-1 La loi détermine le nombre des membres des conseils municipaux.
-2 Les conseillers municipaux doivent être choisis parmi les électeurs de la commune.
-3 Ils sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils ont été élus.
-Art. 150 Publicité des séances
-Les séances des conseils municipaux sont publiques; toutefois, ces conseils délibèrent à huis clos lorsqu’ils le jugent convenable.
-Art. 151 Droits des magistrats municipaux
-Les conseillers administratifs, les maires et les adjoints qui ne font pas partie du conseil municipal ont voix consultative dans ce conseil et possèdent le droit d’initiative, mais ne peuvent
-y voter.
-Art. 152 (56) Conseillers administratifs, maires et adjoints
-Les conseillers administratifs, les maires et les adjoints sont élus pour 4 ans, selon le système majoritaire, par l’ensemble des électeurs de la commune.
-Art. 153 Dispositions législatives d’exécution
-La loi détermine, sous réserve des dispositions ci-dessus :
-a) les conditions d’élection, d’éligibilité et de serment des conseillers administratifs, des maires, des adjoints et des conseillers municipaux;
-b) dans quel cas et par quelle autorité les conseillers administratifs, les maires et les adjoints peuvent être révoqués;
-c) dans quel cas et par quelle autorité les conseils municipaux peuvent être suspendus ou dissous.
+Art. 59 Délai
+Les signatures à l’appui d’une initiative doivent être déposées dans un délai de 4 mois dès la publication de son lancement.
+Art. 60 Examen de la validité
+1 La validité de l’initiative est examinée par le Conseil d’Etat.
+2 L’initiative qui ne respecte pas l’unité du genre est déclarée nulle.
+3 L’initiative qui ne respecte pas l’unité de la matière est scindée ou déclarée partiellement nulle, selon que ses différentes parties sont en elles-mêmes valides ou non. A défaut, ou si le non-respect
+de l’unité de la matière était manifeste d’emblée, l’initiative est déclarée nulle.
+4 L’initiative dont une partie n’est pas conforme au droit est déclarée partiellement nulle si la ou les parties qui subsistent sont en elles-mêmes valides. A défaut, l’initiative est déclarée nulle.
+Art. 61 Prise en considération
+1 Le Grand Conseil se prononce sur l’initiative.
+2 Il peut opposer un contreprojet formulé à une initiative constitutionnelle.
+3 S’il refuse une initiative législative, il peut lui opposer un contreprojet formulé.
+4 S’il accepte une initiative non formulée, il la concrétise par un projet rédigé.
+Art. 62 Procédure et délais
+1 La loi règle la procédure de manière à respecter les délais suivants dès la constatation de l’aboutissement de l’initiative :
+a) 4 mois au plus pour statuer sur la validité de l’initiative;
+b) 12 mois au plus pour statuer sur la prise en considération;
+c) 24 mois au plus pour l’ensemble de la procédure si le Grand Conseil a accepté une initiative non formulée ou décidé d’opposer un contreprojet à une initiative.
+2 Ces délais sont impératifs. En cas de recours, ils sont suspendus jusqu’à droit jugé.
+Art. 63 Votation
+1 L’initiative refusée par le Grand Conseil est soumise au corps électoral si elle n’est pas retirée.
+2 L’initiative qui n’a pas été traitée après l’écoulement du délai prescrit à l’article 62, alinéa 1, lettre b ou c, est soumise au corps électoral.
+3 Le contreprojet du Grand Conseil à une initiative est soumis au corps électoral si l’initiative n’est pas retirée. Celui-ci se prononce indépendamment sur l’initiative et sur le contreprojet, puis indique
+sa préférence entre les deux en répondant à une question subsidiaire.
+Art. 64 Concrétisation d’une initiative non formulée
+Si le corps électoral accepte une initiative non formulée, le Grand Conseil est tenu de la concrétiser dans un délai de 12 mois par un projet rédigé.
 
-Chapitre II Dispositions spéciales concernant la Ville de Genève
-Art. 154 Conseil municipal
-La Ville de Genève a un conseil municipal de 80 membres.
-Art. 155 Conseil administratif
-1 L’administration de la Ville de Genève est confiée à un conseil administratif de cinq membres, nommé par le corps électoral de la Ville de Genève réuni en un seul collège. Ce conseil
-administratif répartit ses fonctions entre ses membres.
-2 Les dispositions du chapitre I concernant l’éligibilité, l’élection, la durée des fonctions et la révocation des magistrats municipaux des autres communes sont applicables aux membres
-du Conseil administratif de la Ville.
+Chapitre IV Référendum cantonal
+Art. 65 Référendum obligatoire
+Les révisions de la constitution sont soumises d’office au corps électoral.
+Art. 66 Référendum en matière d’assainissement financier
+1 Dans le cadre des mesures nécessaires à l’assainissement financier, la loi peut prévoir que sont soumises d’office au corps électoral des mesures de rang législatif.
+2 Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d’impôt d’effet équivalent.
+3 Chaque personne prenant part au vote doit procéder à un choix, ne pouvant opposer ni un double refus, ni une double acceptation à l’alternative proposée.
+Art. 67 Référendum facultatif
+1 Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 3% des titulaires des droits politiques.
+2 Sont également soumises au corps électoral si le référendum est demandé par 500 titulaires des droits politiques :
+a) les lois qui ont pour objet un nouvel impôt ou qui portent sur la modification du taux ou de l’assiette d’un impôt existant;
+b) les lois qui comportent une modification de la législation sur le logement, la protection des locataires et l’habitat, y compris les voies de droit en la matière.
+3 Les objets visés au présent article sont également soumis au corps électoral si le Grand Conseil le décide à la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en
+considération, mais au moins à la majorité de ses membres.
+Art. 68 Délai
+1 Les signatures à l’appui d’une demande de référendum doivent être déposées dans un délai de 40 jours dès la publication de l’acte.
+2 Ce délai est suspendu du 15 juillet au 15 août inclus et du 23 décembre au 3 janvier inclus.
+Art. 69 Budget
+Le référendum est exclu contre la loi annuelle sur les dépenses et les recettes prise dans son ensemble, sauf en ce qui concerne ses dispositions spéciales établissant un nouvel impôt ou modifiant
+le taux ou l’assiette d’un impôt.
+Art. 70 Clause d’urgence
+1 Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être déclarées urgentes par décision du Grand Conseil à la majorité des deux tiers des voix exprimées, les abstentions n’étant pas
+prises en considération, mais au moins à la majorité de ses membres. Ces lois entrent en vigueur immédiatement.
+2 Si le référendum est demandé, la loi devient caduque un an après son entrée en vigueur, à moins qu’elle n’ait été dans l’intervalle acceptée par le corps électoral. La loi caduque ne peut être
+renouvelée selon la procédure d’urgence.
 
-3 Les conseillers administratifs ont voix consultative dans le conseil municipal et possèdent le droit d’initiative mais ne peuvent y voter. (70)
-4 La charge de conseiller administratif est incompatible :
-a) avec toute autre fonction publique salariée;
-b) avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative. (70)
-5 L’entreprise dont le conseiller administratif est propriétaire, ou dans laquelle il exerce une influence sensible, ne peut être en relations d’affaires, directes ou indirectes, avec la Ville de
-Genève et les institutions qui en dépendent.(70)
-6 Les conseillers administratifs peuvent cependant appartenir, à titre de délégués des pouvoirs publics, aux conseils d’institutions de droit public, de sociétés ou de fondations
-auxquelles la Confédération, l’Etat ou les communes sont intéressés, au sens de l’article 762 du code des obligations.(70)
-7 Ils peuvent être également députés au Grand Conseil ou conseillers nationaux ou aux Etats. Toutefois, seuls deux d’entre eux au plus peuvent être députés au Grand Conseil et un
-seul conseiller national, et un seul conseiller aux Etats, le cumul de trois charges étant interdit.(70)
-8 Si le nombre fixé à l’alinéa 7 est dépassé et à défaut de renonciation volontaire à l’un ou l’autre des mandats, la priorité appartient, lors d’une élection au Conseil administratif, aux plus
-anciens conseillers administratifs, et lors d’une élection au Grand Conseil ou à l’Assemblée fédérale, aux députés au Grand Conseil ou aux conseillers nationaux ou aux Etats sortants,
-puis aux plus anciens conseillers administratifs. A ancienneté égale, le plus âgé a la préséance. (70)
-9 Les conseillers administratifs doivent, dans les six mois qui suivent la proclamation de leur élection, renoncer à toute activité incompatible avec les prescriptions du présent article. (70)
-Art. 156 Compétences
-Les compétences du Conseil municipal et du Conseil administratif de la Ville sont déterminées par la loi.
-Art. 157 Dépenses
-1 Les dépenses résultant des travaux exécutés dans le territoire de la Ville sont supportées par cette dernière.
-2 Elles sont soumises à l’approbation du Conseil municipal de la Ville, si la loi cantonale sur les routes n’en dispose autrement.
+Chapitre V Initiative populaire communale
+Art. 71 Principes
+1 Peuvent demander au conseil municipal de délibérer sur un objet déterminé :
+a) 20% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
+b) 10% des titulaires des droits politiques, mais au moins 1 000 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+c) 5% des titulaires des droits politiques, mais au moins 3 000 et au plus 4 000 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques,
+2 La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
+3 Les articles 58 et 59 sont applicables.
+Art. 72 Examen de la validité
+1 La validité de l’initiative est examinée par le Conseil d’Etat.
+2 L’initiative qui ne respecte pas l’unité de la matière est scindée ou déclarée partiellement nulle, selon que ses différentes parties sont en elles-mêmes valides ou non. A défaut, ou si le non-respect
+de l’unité de la matière était manifeste d’emblée, l’initiative est déclarée nulle.
+3 L’initiative dont une partie n’est pas conforme au droit est déclarée partiellement nulle si la ou les parties qui subsistent sont en elles-mêmes valides. A défaut, l’initiative est déclarée nulle.
+Art. 73 Prise en considération
+1 Le conseil municipal se prononce sur l’initiative.
+2 S’il l’accepte, il la concrétise par une délibération.
+3 S’il refuse l’initiative, il peut lui opposer un contreprojet.
+Art. 74 Procédure et délais
+1 La loi règle la procédure de manière à respecter les délais suivants dès la constatation de l’aboutissement de l’initiative :
+a) 4 mois au plus pour statuer sur la validité de l’initiative;
+b) 12 mois au plus pour statuer sur la prise en considération;
+c) 24 mois au plus pour l’ensemble de la procédure si le conseil municipal a accepté une initiative ou décidé de lui opposer un contreprojet.
+2 Ces délais sont impératifs. En cas de recours, ils sont suspendus jusqu’à droit jugé.
+Art. 75 Votation
+1 L’initiative refusée par le conseil municipal est soumise au corps électoral si elle n’est pas retirée.
+2 L’initiative qui n’a pas été traitée après l’écoulement du délai prescrit à l’article 74, alinéa 1, lettre b ou c, est soumise au corps électoral.
+3 Le contreprojet du conseil municipal à une initiative est soumis au corps électoral si l’initiative n’est pas retirée. Celui-ci se prononce indépendamment sur l’initiative et sur le contreprojet, puis
+indique sa préférence entre les deux en répondant à une question subsidiaire.
+Art. 76 Concrétisation
+Si le corps électoral accepte une initiative ou un contreprojet non formulé, le conseil municipal est tenu d’adopter une délibération conforme dans un délai de 12 mois.
 
-Titre XA(68) Services industriels de Genève
-Art. 158 (119) Principes – But – Siège – Surveillance nouvelle
-1 L’approvisionnement et la distribution d’eau sont un monopole public exercé par les Services industriels de Genève.
-2 L’approvisionnement et la distribution d’électricité sont un monopole public exercé par les Services industriels de Genève.
-3 Les Services industriels de Genève (ci-après : Services industriels), établissement de droit public doté de la personnalité juridique, autonome dans les limites des présentes
-dispositions constitutionnelles et de la loi qui en détermine le statut, ont pour but de fournir dans le canton de Genève l’eau, le gaz, l’électricité, de l’énergie thermique, dans le respect
-de l’article 160E fixant la politique énergétique du canton, ainsi que de traiter les déchets. Les Services industriels ont également pour tâches d’évacuer et de traiter les eaux polluées
-dans le cadre fixé par la loi : cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer
-leurs activités à l’extérieur du canton et fournir des prestations et des services en matière de télécommunications.
-4 Leur siège est à Genève.
-5 Ils sont placés sous la surveillance du Conseil d’Etat.
-Art. 158A(68) Capital de dotation
-1 Un capital de dotation est affecté aux Services industriels. La loi en détermine le montant.
-2 Le capital de dotation porte intérêt annuellement au taux fixé par la loi.
-3 L’Etat de Genève participe à la constitution du capital de dotation pour 55%, la Ville de Genève pour 30% et les autres communes genevoises pour 15% répartis entre elles en
-proportion pour chacune d’elles du chiffre de sa population comparé à celui de la population totale de ces communes.
-4 Les montants des participations de ces autres communes sont arrêtés par le Conseil d’Etat.
-5 En cas d’augmentation du capital de dotation, il est procédé à sa nouvelle répartition selon les mêmes principes. Toutefois, en ce qui concerne les 15% attribués aux communes
-genevoises autres que la Ville de Genève, les participations ne peuvent être réduites.
-Art. 158B(68) Propriété – Responsabilité
-1 Les Services industriels sont propriétaires des biens et sont titulaires des droits affectés à leur but, sous réserve des terrains de l'usine des Cheneviers, de ceux des installations du
-réseau primaire et de ceux de la station de réalimentation de la nappe du Genevois, qui restent propriété de l'Etat. Ils répondent personnellement et exclusivement de leurs dettes et
-engagements.(118)
-2 En cas de cessation de cette affectation pour cause de dissolution des Services industriels, le produit net de la liquidation revient à l’Etat, à la Ville de Genève et aux autres
-communes genevoises en proportion de leur participation au capital de dotation.
-Art. 158C(68) Utilisation du domaine public et redevances
-1 Les Services industriels peuvent utiliser le domaine public genevois pour l’installation de leurs réseaux de transport et de distribution contre redevances annuelles.
-2 La loi précise les conditions de cette utilisation ainsi que le mode de calcul des redevances.
-Art. 159 (103) Organisation
-L’organisation des Services industriels est réglée dans la loi.
-Art. 160 (68) Pouvoirs d’approbation du Grand Conseil et du Conseil d’Etat
-1 Sont soumis à l’approbation du Grand Conseil :
-a) les budgets annuels d’exploitation et d’investissement. Le référendum ne peut s’exercer contre la loi y relative, ni prise dans son ensemble, ni dans l’une ou l’autre de ses
-rubriques;
-b) le rapport annuel de gestion comportant le compte de profits et pertes et le bilan;
-c) les modifications du capital de dotation.
-2 Sont soumis à l’approbation du Conseil d’Etat :
-a) les tarifs de vente et les conditions des contrats d’abonnement;
-b) le plan des amortissements industriels des biens;
-c) les dépenses d’investissement hors budget ou les engagements ayant de tels effets;
-d) les emprunts excédant en montant ou en durée les normes fixées par la loi;
-e) l’aliénation des biens immobiliers y compris par vente d’actions;
-f) les conventions générales avec les communes;
-g) le statut du personnel;
-h) les nominations aux fonctions supérieures de l’administration désignées par le statut du personnel.
+Chapitre VI Référendum communal
 
-Titre XB Transports(112)
-Chapitre I Liberté du choix du mode de transport(112)
-Art. 160A(112) Choix du mode de transport
-La liberté individuelle du choix du mode de transport est garantie.
+Art. 77 Délibérations des conseils municipaux
+1 Les délibérations des conseils municipaux sont soumises au corps électoral communal si le référendum est demandé par :
+a) 20% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
+b) 10% des titulaires des droits politiques, mais au moins 1 000 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+c) 5% des titulaires des droits politiques, mais au moins 3 000 et au plus 4 000 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.
+2 L’article 68 est applicable.
+Art. 78 Budget
+1 Le référendum est exclu contre le budget communal pris dans son ensemble.
+2 Il ne peut être demandé que contre les dispositions budgétaires qui introduisent une recette ou une dépense nouvelle ou qui modifient le taux d’un impôt ou le montant d’une dépense de l’exercice
+précédent.
+Art. 79 Clause d’urgence
+1 Les délibérations dont l’exécution ne souffre aucun retard peuvent être déclarées urgentes par décision du conseil municipal à la majorité des deux tiers des voix exprimées, les abstentions n’étant
+pas prises en considération, mais au moins à la majorité de ses membres.
+2 Si le référendum est demandé contre une délibération portant sur un règlement ou un arrêté de portée générale, la délibération devient caduque un an après son entrée en vigueur, à moins qu’elle
+n’ait été dans l’intervalle acceptée par le corps électoral. La délibération caduque ne peut être renouvelée selon la procédure d’urgence. Le référendum est exclu contre les autres délibérations
+déclarées urgentes.
 
-Chapitre II Transports privés(112)
-Art. 160B(112) Principes
-1 Le réseau routier des communes et du canton est conçu et organisé, dans les limites du droit fédéral, de manière à assurer un équilibre entre les divers modes de transport. Il doit
-répondre aux besoins de mobilité de la population, des entreprises et des visiteurs par une bonne accessibilité de l’agglomération urbaine et de l’ensemble du territoire cantonal.
-Objectif
+Titre IV Autorités
+Chapitre I Grand Conseil
+Section 1 Principe
+Art. 80 Pouvoir législatif
+Le Grand Conseil exerce le pouvoir législatif.
 
-2 Le réseau routier des communes et du canton est conçu et organisé, dans les limites du droit fédéral, par les autorités cantonales de manière à assurer la meilleure fluidité possible
-du trafic privé, ainsi qu’une accessibilité optimale au centre ville en complémentarité avec les transports publics.
-Moyens
+Section 2 Composition
+Art. 81 Election
+1 Le Grand Conseil est composé de 100 députées et députés.
+2 Il est élu tous les 5 ans, en alternance avec les élections communales, au système proportionnel.
+Art. 82 Suppléance
+Le Grand Conseil comprend des députées et députés suppléants.
+Art. 83 Incompatibilités
+1 Le mandat de membre du Grand Conseil est incompatible avec :
+a) un mandat au Conseil national ou au Conseil des Etats;
+b) tout mandat électif à l’étranger;
+c) une fonction au sein de la magistrature du pouvoir judiciaire et de la Cour des comptes.
+2 Il est également incompatible avec les fonctions suivantes :
+a) collaboratrice ou collaborateur de l’entourage immédiat des membres du Conseil d’Etat et de la chancelière ou du chancelier;
+b) collaboratrice ou collaborateur du secrétariat général du Grand Conseil;
+c) cadre supérieur de l’administration cantonale et des établissements autonomes de droit public.
+Art. 84 Indépendance
+1 Les membres du Grand Conseil exercent librement leur mandat. Ils rendent publics leurs liens avec des groupes d’intérêts.
+2 Ils s’abstiennent de participer au débat et au vote d’un objet dans lequel ils ont un conflit d’intérêts ou lorsqu’ils ont collaboré à l’élaboration de la proposition ou de la position du Conseil d’Etat en
+qualité de membre de l’administration cantonale.
+Art. 85 Immunité
+Les membres du Grand Conseil et du Conseil d’Etat s’expriment librement devant le parlement. Ils n’encourent aucune responsabilité juridique pour les propos qu’ils y tiennent, sauf exceptions
+prévues par la loi.
 
-3 L’objectif énoncé à l’alinéa 2 est réalisé de la manière suivante :
-a) (z)
+Section 3 Organisation
+Art. 86 Séances
+1 Le Grand Conseil se réunit régulièrement en séance ordinaire.
+2 Il se réunit en séance extraordinaire à la demande de 30 de ses membres ou du Conseil d’Etat.
+3 Les membres du Conseil d’Etat assistent aux séances et peuvent participer aux débats.
+4 Les séances sont publiques. Le Grand Conseil peut siéger à huis clos pour délibérer sur un objet déterminé.
+Art. 87 Bureau
+1 Le Grand Conseil élit en son sein, pour une durée fixée par la loi, sa présidence et les autres membres de son bureau.
+2 Chaque groupe parlementaire est représenté au bureau.
+Art. 88 Secrétariat
+Le Grand Conseil dispose de ses propres moyens administratifs.
+Art. 89 Relations avec l’administration
+Le Conseil d’Etat fournit au Grand Conseil tous les renseignements utiles à l’exercice de ses fonctions.
+Art. 90 Commissions
+1 Le Grand Conseil constitue des commissions afin de préparer ses débats. La loi en limite le nombre.
+2 Il peut déléguer, par voie législative, certaines décisions aux commissions. Il peut toujours évoquer un objet déterminé.
+3 Les commissions disposent du personnel et des moyens techniques requis pour l’accomplissement de leur mission.
+4 Elles peuvent se procurer des renseignements, consulter des documents, mener des enquêtes et obtenir la collaboration active du pouvoir exécutif.
 
-b) (z)
-c) le stationnement des véhicules automobiles est organisé de manière à répondre aux besoins propres des divers types d’usagers.
+Section 4 Compétences
+Art. 91 Procédure parlementaire
+1 Le Grand Conseil adopte les lois.
+2 Chaque membre du Grand Conseil exerce son droit d’initiative en présentant un projet de loi, une motion, une résolution, un postulat ou une question écrite.
+3 La procédure législative s’applique aux révisions de la constitution.
+Art. 92 Relations extérieures
+Le préavis du Conseil d’Etat est requis dans tous les cas où le Grand Conseil est appelé à statuer sur les relations extérieures et les affaires fédérales.
+Art. 93 Conventions intercantonales
+1 Le Grand Conseil autorise par voie législative la ratification des conventions intercantonales.
+2 Les conventions intercantonales font l’objet d’une évaluation périodique.
+3 Le présent article ne s’applique pas aux conventions intercantonales concernant des sujets de rang réglementaire.
+Art. 94 Haute surveillance
+Le Grand Conseil exerce la haute surveillance sur le Conseil d’Etat, l’administration et les institutions cantonales de droit public, ainsi que sur la gestion et l’administration du pouvoir judiciaire et de
+la Cour des comptes.
+Art. 95 Poursuite pénale
+La poursuite pénale des membres du Conseil d’Etat, de la magistrature du pouvoir judiciaire et de la Cour des comptes pour des infractions commises dans l’exercice de leurs fonctions est soumise à
+l’autorisation préalable du Grand Conseil.
 
-Chapitre III Transports publics(112)
-Art. 160C(112) Organisation et développement
-1 L’Etat, dans les limites du droit fédéral, prend les mesures nécessaires à l’organisation et au développement du réseau des lignes des transports publics.
-Objectif
+Art. 96 Finances
+Le Grand Conseil adopte le budget annuel, autorise les dépenses et approuve les comptes annuels. Il fixe les impôts.
+Art. 97 Vote du budget
+En adoptant le budget, le Grand Conseil ne peut dépasser la somme totale des dépenses inscrites dans le projet qui lui est soumis sans prévoir concurremment la couverture financière de ce
+dépassement. L’emprunt ne peut être considéré comme une couverture financière.
+Art. 98 Aliénation d’immeubles
+1 Le Grand Conseil approuve par voie législative l’aliénation de tout immeuble propriété de l’Etat ou d’une personne morale de droit public à des personnes physiques ou morales autres que les
+personnes morales de droit public.
+2 Sont exceptés et soumis à l’approbation du Conseil d’Etat :
+a) l’aliénation d’immeubles propriété des Services industriels, des communes ou des fondations communales de droit public;
+b) les échanges et transferts résultant d’opérations d’aménagement du territoire, de remembrement foncier, de projets routiers ou d’autres projets déclarés d’utilité publique.
+3 L’aliénation d’immeubles propriété de la Banque cantonale n’est pas soumise à autorisation.
+Art. 99 Grâce
+1 Le Grand Conseil exerce le droit de grâce.
+2 Une demande de grâce concernant la même condamnation peut être renouvelée.
+Art. 100 Amnistie
+Le Grand Conseil peut accorder l’amnistie générale ou particulière par voie législative.
 
-2 Dans le but de créer des conditions-cadres favorables au développement de la vie économique et sociale à Genève et dans la région, l’Etat favorise l’utilisation de transports publics
-respectueux de l’environnement dans une perspective de complémentarité entre les différents modes de déplacement.
-Etablissement de droit public
+Chapitre II Conseil d’Etat
+Section 1 Principe
+Art. 101 Pouvoir exécutif
+Le Conseil d’Etat exerce le pouvoir exécutif.
 
-3 Un établissement de droit public est chargé de la gestion des transports publics. Cet établissement est soumis à la surveillance du Conseil d’Etat.
-Contrat de prestations
+Section 2 Composition
+Art. 102 Election
+1 Le Conseil d’Etat est composé de 7 conseillères ou conseillers d’Etat.
+2 Il est élu tous les 5 ans au système majoritaire. Le premier tour a lieu simultanément à l’élection du Grand Conseil.
+Art. 103 Incompatibilités
+1 Le mandat de membre du Conseil d’Etat est incompatible avec :
+a) tout autre mandat électif;
+b) toute autre activité lucrative.
+2 L’entreprise dont un membre du Conseil d’Etat est propriétaire ou dans laquelle il exerce, soit directement, soit par personne interposée, une influence prépondérante ne peut être en relations
+d’affaires directes ou indirectes avec l’Etat.
+Art. 104 Indépendance
+Les membres du Conseil d’Etat exercent librement leur mandat. Ils rendent publics leurs liens avec des groupes d’intérêts.
 
-4 Les rapports entre l’Etat et l’établissement font l’objet d’un contrat de droit public qui, dans les limites de la loi, détermine en particulier les prestations de l’établissement, les
-conditions d’exploitation du réseau et les contributions financières de l’Etat pour une période pluriannuelle.
-Financement
+Section 3 Organisation
+Art. 105 Collégialité et présidence
+1 Le Conseil d’Etat est une autorité collégiale.
+2 Il désigne parmi ses membres une présidente ou un président pour la durée de la législature.
+Art. 106 Départements
+1 Le Conseil d’Etat organise l’administration cantonale en départements et la dirige.
+2 Toute modification de la composition des départements est soumise pour approbation au Grand Conseil. Ce dernier se détermine par voie de résolution à la séance qui suit la proposition du
+Conseil d’Etat.
+3 La présidente ou le président du Conseil d’Etat dirige le département présidentiel. Ce département est chargé notamment des relations extérieures, des relations avec la Genève internationale et
+de la cohérence de l’action gouvernementale.
 
-5 Le contrat de prestations est soumis à l’approbation du Grand Conseil. Le référendum ne peut s’exercer contre la loi y relative, qui comprend les contributions à la charge du budget
-de l’Etat pour la durée du contrat.
-Dispositions législatives d’exécution
+Section 4 Compétences
+Art. 107 Programme de législature
+1 Le Conseil d’Etat présente son programme de législature au Grand Conseil dans les 6 mois suivant son entrée en fonction.
+2 Le Grand Conseil se détermine par voie de résolution dans un délai de 2 mois.
+3 Au début de chaque année, le Conseil d’Etat présente un rapport au Grand Conseil sur l’état de réalisation du programme de législature.
+4 Il peut amender le programme en cours de législature. Il en informe le Grand Conseil.
+5 Le Conseil d’Etat assure une analyse sur le long terme, au-delà de la législature.
+Art. 108 Budget et comptes
+Chaque année le Conseil d’Etat présente au Grand Conseil le budget des recettes et des dépenses. Il lui rend compte de l’état des finances et des activités de l’administration.
+Art. 109 Procédure législative
+1 Le Conseil d’Etat dirige la phase préparatoire de la procédure législative.
+2 Il peut présenter des projets de loi, des amendements et des propositions au Grand Conseil.
+3 Dans ses rapports au Grand Conseil, il relève les conséquences économiques, financières, écologiques et sociales à long terme des projets législatifs.
+4 Il promulgue les lois. Il est chargé de leur exécution et adopte à cet effet les règlements et arrêtés nécessaires.
+5 Lorsque le Grand Conseil adopte un projet de loi qui n’a pas été déposé par le Conseil d’Etat, ce dernier peut, avant de promulguer la loi, le représenter au Grand Conseil avec ses observations,
+dans un délai de 6 mois. Si, après en avoir délibéré de nouveau, le Grand Conseil adopte le projet élaboré précédemment, le Conseil d’Etat promulgue la loi.
+Art. 110 Consultation
+Les communes, les partis politiques et les milieux représentatifs sont invités à se prononcer lors des travaux préparatoires concernant des actes législatifs et des conventions intercantonales
+importants, ainsi que sur les autres projets de grande portée.
+Art. 111 Politique extérieure
+1 Le Conseil d’Etat conduit la politique extérieure du canton.
+2 Il soumet au Grand Conseil un plan d’action pour la durée de la législature.
+Art. 112 Sécurité
+1 Le Conseil d’Etat est responsable de la sécurité et de l’ordre public. Il ne peut employer à cet effet que des corps organisés par la loi.
+2 Il peut solliciter l’appui de l’armée, d’autres services fédéraux ou d’autres cantons à des fins civiles.
+Art. 113 Etat de nécessité
+1 En cas de catastrophe ou d’autre situation extraordinaire, le Conseil d’Etat prend les mesures nécessaires pour protéger la population. Il en informe le Grand Conseil.
+2 S’il peut se réunir, le Grand Conseil constate la situation extraordinaire.
+3 Les mesures prises en état de nécessité restent valables lorsque le Grand Conseil les approuve. A défaut, elles cessent de porter effet après une année au plus tard.
+Art. 114 Chancellerie d’Etat
+1 La chancellerie d’Etat est sous l’autorité de la présidente ou du président du Conseil d’Etat. Elle est au service de tous les départements et assure la transversalité des informations.
+2 Le Conseil d’Etat nomme la chancelière ou le chancelier.
+3 La chancelière ou le chancelier dirige la chancellerie d’Etat et a voix consultative lors des séances du Conseil d’Etat.
+4 L’article 103 est applicable.
+Art. 115 Instance de médiation
 
-6 La loi règle tout ce qui concerne l’exécution du présent titre.
+1 Une instance de médiation indépendante est compétente pour traiter de façon extrajudiciaire les différends entre l’administration et les administrés.
+2 Le Grand Conseil élit la personne responsable de l’instance de médiation après consultation du Conseil d’Etat pour la durée de la législature.
 
-Titre XC(84) Protection de l’environnement
-Art. 160D(112) Principe
-1 L’Etat veille à maintenir l’équilibre entre les exigences de la vie économique et sociale et la préservation du milieu naturel ainsi qu’à assurer un environnement sain et une bonne
-qualité de la vie.
-2 Il protège en particulier la faune, la flore, la forêt, les sites et le paysage. Il combat les nuisances et les pollutions affectant l’homme et son environnement, l’air, l’eau et le sol.
-3 Il favorise un usage rationnel et économe des ressources.
-Moyens
+Chapitre III Pouvoir judiciaire
+Section 1 Principes
+Art. 116 Organisation
+1 Le pouvoir judiciaire est exercé par :
+a) le Ministère public;
+b) les juridictions en matière constitutionnelle, administrative, civile et pénale.
+2 Les tribunaux d’exception sont interdits.
+3 La justice est administrée avec diligence.
+Art. 117 Indépendance
+1 L’autonomie du pouvoir judiciaire est garantie.
+2 Les magistrates et magistrats sont indépendants.
+Art. 118 Publicité
+La publicité des audiences et des jugements est garantie. La loi prévoit les exceptions.
+Art. 119 Opinions séparées
+Les arrêts des juridictions de seconde instance peuvent comporter des opinions séparées.
+Art. 120 Médiation
+L’Etat encourage la médiation et les autres modes de résolution extrajudiciaire des litiges.
+Art. 121 Budget et comptes
+Le pouvoir judiciaire établit chaque année son budget de fonctionnement, inscrit au budget cantonal dans une rubrique spécifique, ainsi que ses comptes et un rapport de gestion. Ces derniers sont
+soumis à l’approbation du Grand Conseil.
 
-4 Il se dote des moyens d’une politique d’ensemble, préventive et concertée; il contrôle en particulier l’évolution de l’état de l’environnement.
-5 Il veille notamment :
-a) à la coordination des activités des services chargés de la protection de l’eau, de l’air, du sol et du sous-sol contre les pollutions, de la gestion des déchets, de la lutte contre le
-bruit, le gaspillage d’énergie et des ressources; (109)
-b) à l’évaluation de la conformité des projets de construction et d’installations avec les exigences de la protection de l’environnement, de l’aménagement rationnel du territoire et
-de la conservation de l’énergie.
-Participation
+Section 2 Elections
+Art. 122 Principes
+1 Les magistrates et magistrats du pouvoir judiciaire sont élus tous les 6 ans au système majoritaire.
+2 En dehors des élections générales et de la création de nouvelles juridictions, la loi peut prévoir leur élection par le Grand Conseil.
+Art. 123 Juges prud’hommes
+1 Les juges prud’hommes sont élus par le Grand Conseil. L’élection est paritaire et par groupes professionnels.
+2 Les personnes étrangères ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton, sont éligibles.
 
-6 Il peut entendre les groupements et milieux intéressés et, le cas échéant, les associer aux mesures décidées.
+Section 3 Cour constitutionnelle
+Art. 124 Compétences
+La Cour constitutionnelle :
+a) contrôle sur requête la conformité des normes cantonales au droit supérieur; la loi définit la qualité pour agir;
+b) traite les litiges relatifs à l’exercice des droits politiques en matière cantonale et communale;
+c) tranche les conflits de compétence entre autorités.
 
-Titre XD(90) Energie
-Art. 160E(112) Principes
-1 La politique cantonale en matière d’approvisionnement, de transformation, de distribution et d’utilisation de l’énergie est fondée, dans les limites du droit fédéral, sur la conservation de
-l’énergie, le développement prioritaire des sources d’énergie renouvelables et le respect de l’environnement.
-2 Cette politique est réalisée par les autorités cantonales et communales, l’administration et les établissements publics dans le cadre de leurs attributions.
-3 La conservation de l’énergie est obtenue notamment :
-a) dans le secteur immobilier :
-1° par l’établissement de normes de consommation spécifiques d’énergie, par exemple, consommation d’énergie par m 3 chauffé et par année,
-2° par des exigences et des encouragements garantissant de basses consommations spécifiques,
-3° par des exigences et des encouragements favorisant l’isolation thermique et l’optimalisation des installations de chauffage, de préparation d’eau chaude et ventilation de
-tous les bâtiments et la récupération de la chaleur,
-4° par une répartition adéquate des frais de consommation de chaleur, notamment par le décompte individuel de chauffage pour tous les bâtiments et par le décompte
-individuel de chauffage et d’eau chaude pour les bâtiments neufs ou soumis à une rénovation importante,
-5° par la soumission de la climatisation à un régime d’autorisation exceptionnelle ou d’interdiction,
-6° par des exigences quant à la rationalité de l’utilisation de l’énergie primaire, notamment par la soumission du chauffage « tout électrique » par résistance à un régime
-d’autorisation exceptionnelle ou d’interdiction,
-7° par l’encouragement de recherches et d’expériences dans le domaine de l’économie d’énergie dans le bâtiment;
-b) dans le secteur des transports, en favorisant les déplacements en transports publics, à vélo et à pied, notamment sur le plan des investissements et des équipements;
-c) dans le secteur industriel :
-1° par la collaboration entre autorités publiques, services publics et industries en vue d’une utilisation optimale de l’énergie primaire, notamment par l’installation de production
-chaleur-force et la récupération de la chaleur,
-2° par la récupération et le recyclage des matières et des déchets lorsqu’il en résulte une économie d’énergie appréciable,
-3° par l’encouragement de l’amélioration de la durabilité des objets manufacturés;
-d) dans le secteur de l’approvisionnement et la transformation de l’énergie :
-1° par l’obligation de rachat à des conditions adéquates du courant produit par les centrales du secteur agricole, immobilier et industriel,
-2° par l’interdiction des tarifs dégressifs qui ne sont pas justifiés par les fondements de la politique cantonale en matière d’énergie et par une tarification conforme à ces
-derniers.
-4 Le développement des sources d’énergie renouvelables est obtenu notamment :
-a) par la promotion d’installations utilisant ces énergies et des mesures permettant leur utilisation, immédiate ou future, dans l’architecture et l’aménagement du territoire;
-b) par la promotion de la chaleur de l’environnement, notamment par l’intégration optimale des sources de chaleur de l’environnement du lac, des cours d’eau, de la nappe
-phréatique et des rejets de chaleur, dans l’approvisionnement énergétique;
-c) par la prise en compte des sources d’énergie renouvelables dans le chauffage à distance, notamment en ce qui concerne sa température et le dimensionnement du réseau;
-d) par l’encouragement de recherches et d’expériences dans le domaine des énergies renouvelables.
-5 Les autorités cantonales s’opposent par tous les moyens juridiques et politiques à leur disposition à l’installation de centrales nucléaires, de dépôts de déchets hautement et
-moyennement radioactifs et d’usines de retraitement sur le territoire du canton et au voisinage de celui-ci. Pour les installations ne répondant pas à ces conditions de localisation, le
-préavis du canton est donné par le Grand Conseil sous forme de loi.
-6 Les investissements énergétiques des collectivités publiques s’inscrivent dans les objectifs du présent article. Les établissements publics sont liés par ces objectifs dans l’utilisation de
-leurs droits sociaux.
-7 La loi règle tout ce qui concerne l’exécution du présent article.
+Section 4 Conseil supérieur de la magistrature
+Art. 125 Principes
+1 Les magistrates et magistrats du pouvoir judiciaire sont soumis à la surveillance du Conseil supérieur de la magistrature.
+2 La loi peut confier des fonctions du Conseil supérieur de la magistrature à une instance intercantonale.
+Art. 126 Composition
+1 Le Conseil supérieur de la magistrature est composé de 7 à 9 membres. Il peut comprendre des membres suppléants. La loi fixe leur mode de désignation.
+2 Une minorité de ses membres est issue du pouvoir judiciaire.
+Art. 127 Préavis
+Avant chaque élection du pouvoir judiciaire, le Conseil supérieur de la magistrature évalue les compétences des candidates et candidats. Il formule un préavis.
 
-Titre XE(117) Logement et protection des locataires et des habitants
-Art. 160F (117) Référendum obligatoire
-Pour garantir la volonté populaire et les effets du droit d’initiative exercé par le passé, toute modification des lois ci-après qui ont été adoptées par le Peuple à la suite d’une initiative
-populaire ou qui ont été adoptées par le Grand Conseil en provoquant un retrait d’une initiative populaire, doit être soumise obligatoirement à votation populaire. Il s’agit des lois
-suivantes dans leur état exécutoire au jour du dépôt de l’initiative populaire à l’origine du présent article :
-a) la loi sur l’organisation judiciaire, du 26 septembre 2010, dans la mesure où elle concerne la commission de conciliation en matière de baux et loyers ou les compétences et la
-composition du Tribunal et de la chambre des baux et loyers, à savoir les articles 1, lettre b, chiffres 2 et 3, 83, alinéas 3 et 4, 88 à 90, 117, alinéa 3, 121 et 122;(130)
-b) la loi organisant la commission de conciliation en matière de baux et loyers, du 28 novembre 2010; (130)
+Chapitre IV Cour des comptes
+Art. 128 Principes
+1 La Cour des comptes assure un contrôle indépendant et autonome de l’administration cantonale, des communes, des institutions de droit public et des organismes privés subventionnés ou dans
+lesquels les pouvoirs publics exercent une influence prépondérante.
+2 Les contrôles opérés par la Cour des comptes relèvent du libre choix de celle-ci et font l’objet de rapports rendus publics, pouvant comporter des recommandations. Ces rapports sont communiqués
+au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
+3 La Cour des comptes exerce son contrôle selon les critères de la légalité des activités, de la régularité des comptes et du bon emploi des fonds publics. Elle a également pour tâche l’évaluation
+des politiques publiques.
+Art. 129 Election
+La Cour des comptes est élue tous les 6 ans au système majoritaire.
+Art. 130 Budget et comptes
+La Cour des comptes établit chaque année son budget de fonctionnement inscrit au budget cantonal dans une rubrique spécifique, ainsi que ses comptes et son rapport de gestion. Ces derniers sont
+soumis à l’approbation du Grand Conseil.
+Art. 131 Secret de fonction
+1 Nul ne peut opposer le secret de fonction à la Cour des comptes. Le secret fiscal et les autres secrets institués par la loi sont réservés.
+2 La Cour des comptes peut solliciter la levée des secrets prévus par la loi par une requête motivée qui fixe les limites et les finalités de l’investigation.
+
+Titre V Organisation territoriale et
+relations extérieures
+Chapitre I Communes
+Section 1 Dispositions générales
+Art. 132 Statut
+1 Les communes sont des collectivités publiques territoriales dotées de la personnalité juridique.
+2 Leur autonomie est garantie dans les limites de la constitution et de la loi.
+Art. 133 Tâches
+1 La répartition des tâches est régie par les principes de proximité, de subsidiarité, de transparence et d’efficacité.
+2 La loi fixe les tâches qui sont attribuées au canton et celles qui reviennent aux communes. Elle définit les tâches conjointes et les tâches complémentaires.
+3 Le canton assume les tâches qui excèdent la capacité des communes.
+Art. 134 Participation
+Les communes encouragent la population à participer à l’élaboration de la planification et des décisions communales. Les autorités en rendent compte dans la motivation de leurs décisions.
+Art. 135 Concertation
+
+1 Le canton tient compte des conséquences de son activité pour les communes.
+2 Il met en place un processus de concertation avec les communes, dès le début de la procédure de planification et de décision.
+Art. 136 Collaboration intercommunale
+1 En vue de l’accomplissement de leurs tâches, les communes peuvent collaborer entre elles, ainsi qu’avec des collectivités voisines situées de l’autre côté de la frontière cantonale ou nationale.
+2 La loi définit les instruments de la collaboration intercommunale.
+3 Elle garantit le contrôle démocratique des structures intercommunales. Elle peut prévoir l’exercice de l’initiative populaire et du référendum au niveau intercommunal.
+Art. 137 Surveillance
+Les communes sont soumises à la surveillance du Conseil d’Etat, qui veille à ce qu’elles exercent leurs compétences conformément à la loi.
+
+Section 2 Fusion, division et réorganisation
+Art. 138 Principes
+1 Le canton encourage et facilite la fusion de communes.
+2 A cet effet, il prend des mesures incitatives, notamment financières.
+Art. 139 Procédure
+1 Une fusion peut être proposée par les autorités communales, par une initiative populaire ou par le canton.
+2 La fusion, la division et la réorganisation de communes sont soumises à l’approbation du corps électoral de chaque commune concernée. La majorité dans chaque commune est requise.
+
+Section 3 Autorités
+Art. 140 Conseil municipal
+1 Le conseil municipal est l’autorité délibérative de la commune.
+2 La loi fixe le nombre des membres du conseil municipal en fonction de la population de la commune.
+3 Le conseil municipal est élu tous les 5 ans au système proportionnel.
+Art. 141 Exécutif communal
+1 L’exécutif communal est une autorité collégiale qui s’organise librement.
+2 Il est composé :
+a) d’un conseil administratif de 5 membres dans les communes de plus de 50 000 habitants;
+b) d’un conseil administratif de 3 membres dans les communes de plus de 3 000 habitants;
+c) d’un maire et de 2 adjoints dans les autres communes.
+3 Il est élu tous les 5 ans au système majoritaire. Le premier tour a lieu simultanément à l’élection du conseil municipal.
+Art. 142 Incompatibilités
+1 Nul ne peut être à la fois membre du conseil municipal et de l’exécutif communal.
+2 Le mandat de membre du conseil municipal est incompatible avec les fonctions suivantes :
+a) collaboratrice ou collaborateur de l’entourage immédiat des membres de l’exécutif;
+b) cadre supérieur de l’administration communale.
+3 Le mandat de membre de l’exécutif communal est incompatible avec une fonction au sein de l’administration communale. La loi fixe les autres incompatibilités.
+
+Section 4 Finances
+Art. 143 Principes
+1 La répartition des responsabilités financières tient compte du principe selon lequel chaque tâche est financée par la collectivité publique qui en a la responsabilité et qui en bénéficie.
+2 Au surplus, les dispositions du chapitre II du titre VI sont applicables.
+
+Chapitre II Relations extérieures
+Art. 144 Principes
+1 La République et canton de Genève est ouverte à l’Europe et au monde.
+2 Dans la mise en œuvre de sa politique extérieure, elle collabore étroitement avec la Confédération, les autres cantons et les régions voisines. Elle encourage les initiatives des communes, ainsi
+que les partenariats entre acteurs publics et privés.
+3 Les droits de participation démocratique sont garantis.
+Art. 145 Politique régionale
+1 La politique régionale vise le développement durable, équilibré et solidaire de la région franco-valdo-genevoise.
+2 Le canton promeut une collaboration institutionnelle transfrontalière permanente, cohérente et démocratique, avec la participation des collectivités publiques et des milieux socio-économiques et
+associatifs.
+Art. 146 Coopération internationale
+1 L’Etat soutient la vocation internationale de Genève en tant que centre de dialogue, de décision et de coopération internationale, fondé sur la tradition humanitaire et le droit, ainsi que sur les
+valeurs de paix et de solidarité.
+2 Il mène une politique de solidarité internationale soutenant la protection et la réalisation des droits de l’homme, la paix, l’action humanitaire et la coopération au développement.
+3 A ces fins, il prend toute initiative utile et met des moyens à disposition, en coordination avec la Confédération.
+Art. 147 Accueil
+1 L’Etat offre des conditions d’accueil favorables aux acteurs de la coopération internationale.
+2 Il facilite le développement de pôles de compétence et favorise les interactions, la recherche et la formation.
+3 Il soutient les mesures d’hospitalité, de concertation, de sensibilisation et d’éducation permettant d’assurer une bonne entente au sein de la population.
+
+Titre VI Tâches et finances publiques
+Chapitre I Dispositions générales
+Art. 148 Principes
+1 Les tâches de l’Etat sont exécutées par le canton et, conformément à la constitution et à la loi, par les communes et les institutions de droit public.
+2 L’Etat accomplit ses tâches avec diligence, efficacité et transparence.
+3 Il s’organise de façon structurée. Il définit les responsabilités de ses agents et s’appuie sur leur autonomie et leurs compétences.
+Art. 149 Buts sociaux
+1 L’Etat prend les mesures permettant à toute personne :
+a) de subvenir à ses besoins et à ceux de sa famille par un travail approprié, exercé dans des conditions équitables;
+b) de bénéficier de l’aide nécessaire lorsqu’elle se trouve dans le besoin, notamment pour raison d’âge, de maladie ou de déficience.
+2 Il combat les effets de seuil qui pourraient entraver les mesures d’incitation et d’insertion.
+Art. 150 Service public
+Le service public assume les tâches pour lesquelles une intervention des pouvoirs publics est nécessaire.
+Art. 151 Evaluation
+1 L’Etat évalue périodiquement la pertinence, l’efficacité et l’efficience de son action.
+2 Il s’assure que les conséquences financières de son activité sont maîtrisées.
+
+Chapitre II Finances publiques
+Art. 152 Principes
+1 L’Etat établit une planification financière globale.
+
+2 La gestion des finances publiques est économe et efficace.
+3 En règle générale, l’Etat équilibre son budget de fonctionnement.
+4 Il tient compte de la situation conjoncturelle et se dote de réserves anticycliques. Les déficits doivent être compensés à moyen terme.
+5 Le budget et les comptes du canton, des communes et des institutions de droit public sont publiés.
+Art. 153 Patrimoine public
+L’Etat administre, conserve, protège et développe le patrimoine public.
+Art. 154 Ressources
+1 Les ressources de l’Etat sont notamment :
+a) les impôts et autres contributions;
+b) les revenus de sa fortune;
+c) les prestations de la Confédération et de tiers;
+d) les donations et legs.
+2 L’Etat peut avoir recours à l’emprunt.
+Art. 155 Fiscalité
+1 Les principes régissant le régime fiscal sont la légalité, l’universalité, l’égalité et la capacité économique.
+2 Les impôts des personnes physiques sont conçus de manière à ménager les personnes économiquement faibles, à maintenir la volonté d’exercer une activité lucrative et à encourager la
+prévoyance individuelle.
+3 Les impôts des personnes morales sont conçus de manière à préserver leur compétitivité, en prenant en considération les efforts qu’elles entreprennent pour maintenir et développer le plein
+emploi.
+4 L’Etat lutte contre la fraude, la soustraction et l’escroquerie fiscales.
+Art. 156 Frein à l’endettement
+1 L’Etat maîtrise l’endettement et le maintient à un niveau qui ne menace pas les intérêts des générations futures.
+2 Un budget de fonctionnement déficitaire ne peut être accepté qu’à la majorité des membres du Grand Conseil.
+3 L’Etat vérifie périodiquement que les prestations qu’il fournit et les subventions qu’il octroie sont efficaces, nécessaires et supportables financièrement. Il renonce aux prestations et subventions qui
+ne répondent pas à ces conditions.
+
+Chapitre III Tâches publiques
+Section 1 Environnement
+Art. 157 Principes
+1 L’Etat protège les êtres humains et leur environnement.
+2 Il lutte contre toute forme de pollution et met en œuvre les principes de prévention, de précaution et d’imputation des coûts aux pollueurs.
+3 L’exploitation des ressources naturelles, notamment l’eau, l’air, le sol, le sous-sol, la forêt, la biodiversité et le paysage, doit être compatible avec leur durabilité.
+Art. 158 Climat
+L’Etat met en œuvre des politiques propres à réduire les gaz à effet de serre.
+Art. 159 Eau
+1 L’approvisionnement en eau est garanti en quantité et qualité suffisantes. Cette ressource doit être préservée et économisée.
+2 Sous réserve des droits privés valablement constitués, le lac, les cours d’eau, les nappes d’eau principales et profondes, tels que définis par la loi, sont des biens du domaine public et doivent être
+sauvegardés.
+Art. 160 Protection de la nature et du paysage
+1 L’Etat protège la nature et le paysage.
+2 Il définit les zones protégées et favorise leur mise en réseau.
+Art. 161 Ecologie industrielle
+1 L’Etat respecte les principes de l’écologie industrielle.
+2 Il met en œuvre une politique de réduction à la source des déchets, particulièrement ceux qui sont les plus dommageables pour l’environnement.
+Art. 162 Chasse
+La chasse aux mammifères et aux oiseaux est interdite. Les mesures officielles de régulation de la faune sont réservées.
+
+Section 2 Aménagement du territoire
+Art. 163 Principes
+1 L’Etat veille à ce que l’aménagement du territoire respecte les principes d’une agglomération compacte, multipolaire et verte. Il préserve la surface agricole utile et les zones protégées.
+2 Il organise le territoire dans une optique régionale transfrontalière et favorise la mixité sociale et intergénérationnelle.
+3 Il assure un usage rationnel du sol en optimisant la densité des zones urbanisées.
+Art. 164 Espaces de proximité
+L’Etat garantit le développement d’espaces de proximité affectés à la pratique du sport, à la culture et aux loisirs.
+Art. 165 Quartiers durables
+L’Etat favorise la réalisation de quartiers durables.
+Art. 166 Accès aux rives
+L’Etat assure un libre accès aux rives du lac et des cours d’eau dans le respect de l’environnement et des intérêts publics et privés prépondérants.
+
+Section 3 Energies
+Art. 167 Principes
+1 La politique énergétique de l’Etat est fondée sur les principes suivants :
+a) un approvisionnement en énergies;
+b) la réalisation d’économies d’énergie;
+c) le développement prioritaire des énergies renouvelables et indigènes;
+d) le respect de l’environnement;
+e) l’encouragement de la recherche dans ces domaines.
+2 Les collectivités et institutions publiques sont liées par les objectifs de la présente section, notamment pour leurs investissements et dans l’utilisation de leurs droits sociaux.
+3 La collaboration entre l’Etat et les entreprises privées est encouragée en vue de la réalisation de ces objectifs.
+Art. 168 Services industriels
+1 L’approvisionnement et la distribution d’eau et d’électricité, ainsi que l’évacuation et le traitement des eaux usées, constituent un monopole cantonal dans la mesure permise par le droit fédéral.
+2 Ce monopole peut être délégué à une institution de droit public. Celle-ci offre également d’autres prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie
+thermique, ainsi que le traitement des déchets.
+3 Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des entreprises.
+4 Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’Etat.
+Art. 169 Energie nucléaire
+Les autorités cantonales s’opposent par tous les moyens à leur disposition et dans la limite de leurs compétences aux installations de centrales nucléaires, de dépôts de déchets radioactifs et
+d’usines de retraitement sur le territoire et au voisinage du canton. Pour les installations ne répondant pas à ces conditions de localisation, le préavis du canton est donné par le Grand Conseil sous
+forme de loi.
+Art. 170 Sous-sol et géothermie
+1 Le canton a le droit exclusif d’exploiter le sous-sol et la géothermie.
+2 Il peut l’exercer lui-même ou le confier à des tiers.
+
+Section 4 Santé
+
+Art. 171 Principes
+1 L’Etat garantit l’accès au système de santé et aux soins.
+2 Il répond de la planification sanitaire d’ensemble et de la satisfaction des besoins en matière hospitalière et ambulatoire, d’établissements médicaux, de soins et médico-sociaux, ainsi que d’aide et
+de soins à domicile.
+3 Les droits des patientes et des patients sont garantis.
+Art. 172 Promotion de la santé
+1 L’Etat prend des mesures de promotion de la santé et de prévention. Il veille à réduire l’impact des facteurs environnementaux et sociaux préjudiciables à la santé.
+2 Il soutient la diversification des prestations de santé et une prise en charge globale des patientes et des patients.
+3 Il coordonne les acteurs du système de santé et encourage leur collaboration pour offrir des prestations de qualité dans une optique d’efficience.
+Art. 173 Professions de la santé
+1 Les soins sont dispensés par les membres des professions de la santé dûment qualifiés.
+2 La surveillance de leur formation et de leur activité incombe à l’Etat. Elle ne peut être déléguée.
+3 L’Etat soutient l’action des proches aidants.
+Art. 174 Etablissements publics médicaux
+1 Les établissements médicaux de droit public fournissent, selon leurs spécificités, des prestations de soins, d’enseignement et de recherche.
+2 Le déficit d’exploitation des établissements médicaux de droit public est couvert par une subvention portée chaque année au budget de l’Etat.
+Art. 175 Libre choix
+L’Etat garantit le libre choix du professionnel de la santé.
+Art. 176 Protection contre la fumée passive
+Il est interdit de fumer dans les lieux publics intérieurs ou fermés, en particulier dans ceux qui sont soumis à une autorisation d’exploitation.
+Art. 177 Chiens dangereux
+Les chiens dangereux ou issus de races dites d’attaque, ainsi que leurs croisements, sont interdits sur le territoire du canton.
+
+Section 5 Logement
+Art. 178 Principes
+1 L’Etat prend les mesures permettant à toute personne de trouver, pour elle-même et sa famille, un logement approprié à des conditions abordables.
+2 Il met en œuvre une politique sociale du logement, incitative et concertée.
+3 Pour lutter contre la pénurie, il encourage la production en suffisance de logements répondant aux divers besoins de la population.
+4 Il mène une politique active de mise à disposition de logements bon marché répondant aux besoins prépondérants de la population.
+5 Il lutte contre la spéculation foncière.
+Art. 179 Construction de logements
+1 Le plan directeur cantonal prévoit la mise à disposition en suffisance de terrains constructibles et une densification adéquate.
+2 La réglementation en matière de déclassement, de construction, de transformation et de rénovation prévoit des procédures simples permettant la réalisation rapide de projets.
+3 La recherche de solutions de constructions économes en énergie est encouragée.
+4 L’Etat mène une politique active d’acquisition de terrains, notamment en vue d’y construire des logements d’utilité publique par des institutions de droit public ou sans but lucratif, telles que les
+coopératives d’habitation.
+Art. 180 Accès à la propriété
+L’Etat encourage l’accès à la propriété du logement.
+Art. 181 Soutien aux communes
+1 Le canton aide financièrement les communes qui accueillent de nouveaux logements, notamment d’utilité publique.
+2 Il soutient la construction de nouvelles infrastructures.
+Art. 182 Autres mesures
+1 L’Etat prend les mesures propres à la remise sur le marché des logements laissés vides dans un but spéculatif.
+2 Il veille à ce que soit constitué un socle pérenne de logements sociaux.
+3 Il prend les mesures propres à éviter que des personnes soient sans logement, notamment en cas d’évacuation forcée.
+
+Section 6 Sécurité
+Art. 183 Principe
+L’Etat assure la sécurité et l’ordre public.
+Art. 184 Force publique
+1 Le canton détient le monopole de la force publique.
+2 La loi règle la délégation de pouvoirs de police limités au personnel qualifié des communes.
+3 Les situations conflictuelles sont traitées en priorité de manière à écarter ou limiter le recours à la force. Les personnes concernées sont tenues d’apporter leur concours.
+
+Section 7 Economie
+Art. 185 Principes
+1 L’Etat crée un environnement favorable à une économie libre, responsable, diversifiée et solidaire.
+2 Il vise le plein emploi.
+3 Il encourage la création et le maintien d’entreprises innovantes, dynamiques, génératrices d’emplois et de richesses, orientées sur le long terme et selon les besoins de la région.
+Art. 186 Emploi
+1 L’Etat mène une politique active de l’emploi et prend des mesures de prévention du chômage. Il favorise la réinsertion professionnelle.
+2 Il encourage le dialogue social et la conclusion de conventions collectives de travail.
+Art. 187 Agriculture
+1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité.
+2 Il promeut les produits agricoles du canton.
+3 Il soutient la formation et l’emploi dans l’agriculture.
+Art. 188 Consommation
+L’Etat veille à l’information et à la protection des consommatrices et consommateurs.
+Art. 189 Banque cantonale
+1 La Banque cantonale de Genève est une société anonyme de droit public qui a pour but de contribuer au développement économique du canton et de la région.
+2 Le canton et les communes détiennent la majorité des voix attachées au capital social de la banque .
+
+Section 8 Mobilité
+Art. 190 Principes
+1 L’Etat élabore une politique globale de la mobilité en coordonnant les politiques de l’aménagement, de l’énergie, de la protection de l’environnement et de la circulation.
+2 Il facilite les déplacements en visant la complémentarité, la sécurité et la fluidité des divers moyens de transport publics et privés.
+3 Il garantit la liberté individuelle du choix du mode de transport.
+4 Il encourage la mobilité douce.
+Art. 191 Transports publics
+
+1 L’Etat développe le réseau des transports publics et l’offre au niveau de l’agglomération.
+2 Il favorise l’utilisation de transports publics respectueux de l’environnement.
+3 Il veille à ce qu’ils soient accessibles à l’ensemble de la population et couvrent ses besoins prépondérants.
+4 Un établissement autonome de droit public gère les transports publics.
+Art. 192 Infrastructures
+1 Le canton planifie à long terme et réalise les infrastructures nécessaires au développement de l’agglomération.
+2 La conception et la réalisation des voies de communication, des infrastructures de transport public et de mobilité douce accompagnent les projets de constructions dédiés au logement, à l’emploi,
+au commerce et aux loisirs.
+3 L’Etat peut conclure des partenariats avec le secteur privé.
+
+Section 9 Enseignement et recherche
+Art. 193 Principes
+1 L’Etat organise et finance un enseignement public, laïque et de qualité.
+2 L’enseignement public a pour buts principaux :
+a) la transmission et l’acquisition de connaissances et de compétences;
+b) la promotion des valeurs humanistes et de la culture scientifique;
+c) le développement de l’esprit civique et critique.
+Art. 194 Formation obligatoire
+1 La formation est obligatoire jusqu’à l’âge de la majorité au moins.
+2 Après la scolarité obligatoire, elle peut avoir lieu sous forme d’enseignement ou en milieu professionnel.
+Art. 195 Accès à la formation
+1 L’Etat facilite l’accès à la formation et promeut l’égalité des chances.
+2 Il lutte contre l’illettrisme et l’analphabétisme.
+Art. 196 Enseignement supérieur
+1 L’enseignement supérieur est dispensé par l’Université et les hautes écoles spécialisées.
+2 Celles-ci visent un haut niveau de qualité et une reconnaissance internationale. Elles promeuvent l’interdisciplinarité. Elles contribuent au développement de la vie scientifique, culturelle,
+économique et sociale de la collectivité.
+Art. 197 Recherche
+L’Etat soutient la recherche fondamentale et appliquée.
+Art. 198 Formation continue
+L’Etat soutient la formation continue et le perfectionnement professionnel.
+Art. 199 Enseignement privé
+Les établissements privés contribuent à l’offre de formation. La loi en règle l’autorisation et la surveillance.
+
+Section 10 Accueil préscolaire et parascolaire
+Art. 200 Accueil préscolaire
+L’offre de places d’accueil de jour pour les enfants en âge préscolaire est adaptée aux besoins.
+Art. 201 Organisation
+1 Le canton et les communes organisent l’accueil préscolaire.
+2 Ils évaluent les besoins, planifient, coordonnent et favorisent la création de places d’accueil.
+3 Le canton est responsable de la surveillance des lieux d’accueil de jour.
+Art. 202 Financement
+1 Les communes ou groupements de communes financent la construction et l’entretien des structures d’accueil de jour.
+2 Le canton et les communes ou groupements de communes en financent l’exploitation après déduction de la participation des parents et d’éventuelles autres recettes.
+Art. 203 Partenariat
+1 Le canton et les communes encouragent la création et l’exploitation de structures d’accueil de jour privées, en particulier les crèches d’entreprise.
+2 Ils favorisent le développement du partenariat entre acteurs publics et privés.
+Art. 204 Accueil parascolaire
+1 L’Etat est responsable de l’accueil parascolaire.
+2 Les enfants qui suivent leur scolarité obligatoire dans l’enseignement public bénéficient d’un accueil à journée continue, chaque jour scolaire.
+
+Section 11 Cohésion sociale
+Art. 205 Famille
+1 L’Etat met en œuvre une politique familiale. Il reconnaît le rôle social, éducatif et économique des familles.
+2 Il fixe les allocations familiales minimales.
+3 Il garantit, en complément de la législation fédérale, une assurance de 16 semaines au moins en cas de maternité ou d’adoption.
+Art. 206 Solidarité intergénérationnelle
+L’Etat prend en compte les exigences de la solidarité intergénérationnelle dans la définition de ses politiques et dans son action.
+Art. 207 Jeunesse
+1 L’Etat met en œuvre une politique de la jeunesse qui tient compte des besoins et intérêts des enfants et des jeunes, notamment dans les domaines de la formation, de l’emploi, du logement et de
+la santé.
+2 Il favorise l’accès des enfants et des jeunes à l’enseignement artistique et à la culture.
+3 Il les encourage à pratiquer le sport.
+Art. 208 Aînés
+1 L’Etat prend en compte le vieillissement de la population.
+2 Il répond aux besoins des aînés, notamment dans les domaines des soins à domicile, des établissements médico-sociaux, des loisirs, des activités associatives et du bénévolat.
+Art. 209 Personnes handicapées
+1 L’Etat favorise l’intégration économique et sociale des personnes handicapées.
+2 Lors de constructions nouvelles, les logements et les places de travail sont rendus accessibles et adaptables aux besoins des personnes handicapées. Lors de rénovations, les besoins de celles-ci
+sont pris en considération de manière appropriée.
+Art. 210 Population étrangère
+1 L’Etat facilite l’accueil, la participation et l’intégration des personnes étrangères.
+2 Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument destiné à la couverture des frais.
+Art. 211 Associations et bénévolat
+1 L’Etat reconnaît et soutient le rôle des associations et du bénévolat dans la vie collective.
+2 Il respecte l’autonomie des associations.
+3 Il peut nouer des partenariats pour des activités d’intérêt général.
+
+Section 12 Action sociale
+Art. 212 Principes
+
+1 L’Etat prend soin des personnes dans le besoin.
+2 Il encourage la prévoyance et l’entraide, combat les causes de la pauvreté et prévient les situations de détresse sociale.
+3 Il veille à l’intégration des personnes vulnérables.
+Art. 213 Aide sociale
+1 L’aide sociale est destinée aux personnes qui ont des difficultés ou sont dépourvues des moyens nécessaires pour satisfaire leurs besoins vitaux et personnels.
+2 Elle est subsidiaire aux autres prestations sociales fédérales, cantonales ou communales et à celles des assurances sociales.
+3 L’Etat met en œuvre l’action et l’aide sociales en collaboration avec les institutions publiques et privées.
+Art. 214 Hospice général
+1 L’Hospice général est un établissement autonome de droit public.
+2 Il est chargé de l’aide sociale, notamment l’aide financière, l’accompagnement et la réinsertion. La loi peut lui conférer d’autres tâches.
+Art. 215 Financement
+1 L’Hospice général conserve ses biens, lesquels demeurent séparés de ceux du canton et ne peuvent être détournés de leur destination.
+2 Les revenus de ses biens et ses autres ressources servent à l’exécution de ses tâches.
+3 Le canton garantit les prestations de l’Hospice général. Il lui donne les moyens d’accomplir ses tâches et couvre ses excédents de charges par un crédit porté chaque année au budget cantonal.
+
+Section 13 Culture, patrimoine et loisirs
+Art. 216 Art et culture
+1 L’Etat promeut la création artistique et l’activité culturelle. Il assure leur diversité et leur accessibilité.
+2 A cette fin, il met à disposition des moyens, des espaces et des instruments de travail adéquats.
+3 Il encourage les échanges culturels.
+Art. 217 Patrimoine culturel
+1 L’Etat veille à la conservation et à la mise en valeur du patrimoine culturel.
+2 Il peut contribuer aux frais de conservation et de rénovation des édifices religieux protégés.
+Art. 218 Edifices ecclésiastiques
+1 Les édifices ecclésiastiques dont la propriété a été transférée aux Eglises par les communes conservent leur destination religieuse. Il ne peut en être disposé à titre onéreux. La loi peut prévoir des
+exceptions.
+2 Le temple de Saint-Pierre est propriété de l’Eglise protestante de Genève. L’Etat en dispose pour les cérémonies officielles.
+Art. 219 Loisirs et sports
+1 L’Etat favorise l’accès de la population à des loisirs diversifiés.
+2 Il encourage et soutient le sport, dans ses pratiques éducatives, populaires et de haut niveau.
+Art. 220 Information
+1 L’Etat reconnaît l’importance d’une information diversifiée et encourage la pluralité des médias.
+2 Il favorise l’accès à l’information numérique. Il ne peut la perturber, la manipuler ou l’empêcher.
+
+Chapitre IV Organes de surveillance
+Art. 221 Contrôle et audit internes
+1 Le Conseil d’Etat organise au sein de chaque département un contrôle interne. Les communes et les institutions de droit public en font de même.
+2 Un organe d’audit interne couvre l’ensemble de l’administration cantonale. Rattaché administrativement au Conseil d’Etat, il définit librement ses sujets d’investigation. Ses rapports sont
+communiqués au Conseil d’Etat et aux commissions compétentes du Grand Conseil.
+3 La loi définit les communes et les institutions de droit public qui doivent instituer un tel organe.
+Art. 222 Contrôle externe et révision
+1 Le contrôle externe de l’Etat est assuré par la Cour des comptes.
+2 La révision des comptes de l’Etat est assurée par un organe externe et indépendant désigné par le Grand Conseil. Il peut s’agir de la Cour des comptes.
+Art. 223 Secret de fonction
+L’article 131 s’applique par analogie au contrôle et à l’audit internes, ainsi qu’à la révision des comptes de l’Etat.
+
+Titre VII Dispositions finales et transitoires
+Chapitre I Dispositions générales
+Art. 224 Entrée en vigueur
+1 La présente constitution entre en vigueur le 1 er juin 2013.
+2 L’article 229, alinéa 2, et l’article 231 entrent en vigueur dès l’approbation de la présente constitution par le corps électoral.
+Art. 225 Abrogation de l’ancien droit
+1 La constitution de la République et canton de Genève du 24 mai 1847 est abrogée.
+2 Les dispositions de l’ancien droit qui sont contraires aux règles directement applicables de la présente constitution sont abrogées.
+3 Pour le reste, l’ancien droit demeure en vigueur tant que la législation d’application requise par la présente constitution n’a pas été édictée.
+Art. 226 Législation d’application
+1 Les modifications législatives requises par la présente constitution sont adoptées sans retard, mais au plus tard dans un délai de 5 ans dès son entrée en vigueur.
+2 A cette fin, le Conseil d’Etat soumet au Grand Conseil un programme législatif avant le 1 er janvier 2014.
+Art. 227 Autorités
+1 Les autorités élues avant l’entrée en vigueur de la présente constitution terminent leur mandat conformément à l’ancien droit.
+2 Leur renouvellement est régi par le nouveau droit.
+
+Chapitre II Dispositions particulières
+Art. 228 Disposition transitoire ad art. 48, al. 4 (titularité)
+1 Dans l’attente d’une loi d’application, l’autorité judiciaire compétente en matière de protection de l’adulte peut suspendre les droits politiques en vertu de l’article 48, alinéa 4. Elle statue sur
+l’étendue de la suspension.
+2 Les personnes privées des droits politiques à l’entrée en vigueur de la présente constitution le restent jusqu’à décision d’une autorité judiciaire, mais au plus tard durant 3 ans. Elles peuvent
+s’adresser en tout temps à l’autorité visée à l’alinéa précédent ou à l’autorité judiciaire désignée par la loi d’application, qui statuera sur la suspension ou non des droits politiques et le cas échéant sur
+son étendue.
+Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76 (initiatives populaires)
+1 L’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant l’entrée en vigueur de la présente constitution.
+2 Les initiatives constitutionnelles pendantes sont transformées par le Grand Conseil en projet de révision de la présente constitution. (a)
+Art. 230 Disposition transitoire ad art. 65 à 70 et 77 à 79 (référendums)
+1 L’ancien droit s’applique aux demandes de référendum portant sur les actes adoptés avant l’entrée en vigueur de la présente constitution.
+2 La législation visée par l’article 67, alinéa 2, lettre b, comporte, à l’entrée en vigueur de la présente constitution, les lois suivantes :
+a) la loi sur l’organisation judiciaire, du 26 septembre 2010, dans la mesure où elle concerne la commission de conciliation en matière de baux et loyers ou les compétences et la composition
+du Tribunal et de la chambre des baux et loyers, soit les articles 1, lettre b, chiffres 2 et 3, 83, alinéas 3 et 4, 88 à 90, 117, alinéa 3, 121 et 122;
+b) la loi organisant la commission de conciliation en matière de baux et loyers, du 28 novembre 2010;
 c) la loi générale sur le logement et la protection des locataires, du 4 décembre 1977;
 d) la loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996;
-e) la loi sur les plans d’utilisation du sol, à savoir les articles 15A à 15G de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 26
-juin 1983;
-f) les articles 10, 17, alinéa 1, et 26 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. (130)
 
-Titre XF(131) Petite enfance
-
-Art. 160G(131) Accueil de jour
-Principe
-
-1 L’offre de places d’accueil de jourpour les enfants en âge préscolaire est adaptée aux besoins.
-Organisation
-
-2 L’Etat et les communes organisent l’accueil préscolaire des enfants.
-3 Ils évaluent les besoins, planifient, coordonnent et favorisent la création de places d’accueil.
-4 L’Etat est responsable de la surveillance des lieux d’accueil de jour.
-Financements publics
-
-5 Les communes ou groupements de communes financent la construction et l’entretien des structures d’accueil de jour.
-6 L’Etat et les communes ou groupements de communes en financent l’exploitation après déduction de la participation des parents et d’éventuelles autres recettes.
-Partenariat public-privé
-
-7 L’Etat et les communes encouragent la création et l’exploitation de structures d’accueil de jour privées, en particulier les crèches d’entreprise.
-8 L’Etat et les communes favorisent le développement du partenariat public-privé.
-Délai
-
-9 L’Etat et les communes adaptent l’offre de places d’accueil de jour aux besoins, dans un délai de 5 ans à compter de l’entrée en vigueur des présentes dispositions.
-
-Titre XI Instruction publique
-Art. 161 Généralités
-1 La loi règle l’organisation des établissements d’instruction publique qui sont en tout ou en partie à la charge de l’Etat.
-2 Ces établissements forment un ensemble qui comprend :
-a) l’enseignement primaire;
-b) l’enseignement secondaire;
-c) l’enseignement supérieur et universitaire.
-Art. 162 Enseignement primaire
-1 Chaque commune doit être pourvue d’établissements pour l’instruction primaire et subvient, concurremment avec l’Etat, aux frais de leur création et de leur entretien.
-2 L’instruction est gratuite dans les écoles primaires.
-Art. 163 Enseignement religieux
-L’enseignement religieux est distinct des autres parties de l’instruction, afin de permettre à tout élève d’être admis dans les divers établissements d’instruction publique du canton.
-
-Titre XII Cultes
-Art. 164 Liberté des cultes
-1 La liberté des cultes est garantie.
-2 L’Etat et les communes ne salarient ni ne subventionnent aucun culte.
-3 Nul ne peut être tenu de contribuer par l’impôt aux dépenses d’un culte.
-Art. 165 Organisation des Eglises
-1 Les cultes s’exercent et les Eglises s’organisent en vertu de la liberté de réunion et du droit d’association. Leurs adhérents sont tenus de se conformer aux lois générales ainsi qu’aux
-règlements de police sur leur exercice extérieur.
-2 Les Eglises peuvent, en se conformant aux prescriptions du code fédéral des obligations, acquérir la personnalité civile avec toutes les conséquences juridiques qui en découlent.
-Elles peuvent se constituer en fondation.
-Art. 166 Edifices religieux
-1 Les temples, églises, cures ou presbytères qui sont propriété communale conservent leur destination religieuse. Ils demeurent comme par le passé gratuitement affectés au culte qui
-s’y exerçait avant le 1er janvier 1909. La cojouissance ne peut avoir lieu que du consentement de la communauté occupante.
-2 Sous réserve de l’approbation du Conseil d’Etat, les communes ont la faculté de transférer la propriété de ces édifices aux représentants du culte qui les occupent, à charge par eux
-de les entretenir. Cette cession est gratuite et exempte des droits de mutation.
-3 Dans le cas où les communes transfèrent la propriété des édifices précités, il est stipulé qu’ils doivent conserver leur destination religieuse et qu’il ne peut en être disposé à titre
-onéreux.
-Art. 167 Temple de Saint-Pierre
-Le temple de Saint-Pierre est affecté au culte protestant. L’Etat continue à en disposer pour les cérémonies nationales, même si la propriété en est transférée en vertu de l’article 166
-de la présente constitution.
-
-Titre XIII Assistance publique
-Art. 168 (80) Principe et autorité responsable
-1 L’assistance publique est destinée à venir en aide aux personnes qui ont des difficultés sociales ou sont dépourvues des moyens nécessaires pour satisfaire leurs besoins vitaux et
-personnels indispensables.
-2 Elle est subsidiaire aux autres prestations sociales fédérales, cantonales ou communales et à celles des assurances sociales.
-3 L’assistance publique est placée sous la direction générale et la surveillance du Conseil d’Etat et plus spécialement sous le contrôle des départements qu’il en charge.
-Art. 169 (80) Organismes
-Les organismes chargés de l’assistance publique sont :
-a) l’hospice général, institution genevoise d’action sociale;
-b) les autres organismes publics ou privés auxquels la loi attribue de telles tâches.
-Art. 170 (80) Hospice général
-1 L’hospice général est géré par une commission administrative.
-2 Il conserve les biens qui lui sont propres et qui composent sa fortune; ceux-ci ne peuvent être détournés de leur destination et doivent rester séparés de ceux de l’Etat.
-3 Les revenus qui proviennent de ses biens propres ainsi que les autres ressources qui lui échoient sont destinés à l’assistance et à l’aide sociale.
-Art. 170A(80) Couverture du déficit
-Le déficit des organismes chargés de l’assistance publique est couvert par un crédit porté chaque année au budget de l’Etat.
-Art. 170B(80) Dispositions législatives d’exécution
-La loi règle tout ce qui concerne l’application du présent titre.
-
-Titre XIIIA (80) Soins médicaux et établissements publics médicaux
-Art. 171 (80) Principe et autorité responsable
-1 Les soins médicaux sont dispensés par les établissements publics médicaux et par les personnes autorisées à pratiquer une profession médicale et auxiliaire.
-2 L’activité de chacun de ces secteurs médicaux et les modalités de leur collaboration sont définies par la loi.
-3 Les établissements publics médicaux sont placés sous la direction générale et la surveillance du Conseil d’Etat et plus spécialement sous le contrôle des départements qu’il en
-charge.
-Art. 172 (80) Institutions
-Les établissements publics médicaux sont ceux définis par la loi.
-Art. 173 (80) Administration
-
-1 Chaque établissement public médical est administré par une commission qui lui est propre; elle nomme et révoque les employés de l’établissement, sous réserve de l’approbation du
-Conseil d’Etat, lorsque la loi le prévoit.
-2 Chaque établissement conserve les biens qui lui sont propres; ces biens ne peuvent être détournés de leur destination et doivent rester séparés de ceux de l’Etat.
-Couverture du déficit
-
-3 Le déficit d’exploitation des établissements publics médicaux est couvert par une subvention portée chaque année au budget de l’Etat.
-Art. 174 Dispositions législatives d’exécution
-La loi règle tout ce qui concerne l’application du présent titre.
-
-Titre XIV Dispositions diverses
-Art. 174A(122) Gestion de l'Etat
-1 La gestion de l’Etat doit être économe et efficace; elle respecte le principe de subsidiarité, notamment à l’égard des communes et des particuliers.
-2 L’Etat se dote d’une planification financière quadriennale.
-3 L'approbation d'un budget de fonctionnement déficitaire requiert la majorité absolue des membres composant le Grand Conseil.
-4 Toute prestation ou subvention doit reposer sur une base légale.
-5 L’Etat vérifie périodiquement que les prestations qu’il fournit et les subventions qu’il octroie sont efficaces, nécessaires et supportables financièrement. Il renonce aux prestations et
-subventions qui ne répondent pas à ces conditions.
-Art. 174B(122) Organisation administrative
-1 L’administration de l’Etat de Genève et des communes doit être fonctionnelle, efficace et structurée de manière à éviter des lenteurs, des travaux faits à double et, d’une manière
-générale, des dépenses sans relation avec le résultat recherché.
-2 A cet effet et chaque fois qu’il l’estime nécessaire, le Conseil d’Etat mandate une fiduciaire pour procéder à un audit général ou sectoriel afin de :
-a) vérifier que la structure corresponde aux critères mentionnés à l’alinéa 1;
-b) vérifier que les frais d’administration correspondent à l’importance des objectifs;
-c) vérifier le statut du personnel et, notamment, que les traitements correspondent aux qualifications et aux prestations requises pour chaque poste considéré;
-d) déterminer si telle ou telle fonction de l’Etat pourrait être remplie à moindres frais par une entreprise privée.
-3 Les fonctionnaires sont libérés du secret de fonction à l’égard de la fiduciaire.
-4 A la remise de son rapport, l’expert fait publier dans la Feuille d’avis officielle la date du dépôt de son rapport.
-5 Un audit général ou partiel peut également être ordonné par le Grand Conseil ou par une initiative populaire selon l’article 65 de la constitution.
-Art. 175 Fondations de droit public
-Aucune fondation de droit public ne peut être établie que par la loi.
-Art. 176 Congrégations
-1 Aucune corporation, soit congrégation, ne peut s’établir dans le canton, sans l’autorisation du Grand Conseil, qui statue après avoir entendu le préavis du Conseil d’Etat.
-2 Cette autorisation est toujours révocable.
-Art. 177 (96) Banque cantonale de Genève
-1 La Banque cantonale de Genève, créée par la fusion de la Caisse d’épargne de la République et canton de Genève, fondée en 1816, et de la Banque hypothécaire du canton de
-Genève, fondée en 1847, est une société anonyme de droit public.
-2 La Banque cantonale de Genève a pour but principal de contribuer au développement économique du canton et de la région.
-3 Le canton et les communes détiennent la majorité des voix attachées au capital social de la banque.
-4 La loi et les statuts règlent l’organisation et les activités de la banque.
-Art. 178 Décorations et titres étrangers
-1 Aucun membre du Grand Conseil, aucun fonctionnaire ou employé salarié de l’Etat ne peut accepter un titre, une décoration, des émoluments ou une pension d’un gouvernement
-étranger, sans autorisation.
-2 Cette autorisation est donnée par le Grand Conseil pour ses membres et par le Conseil d’Etat pour les employés et les fonctionnaires publics.
-Art. 178A(69) Chasse
-1 La chasse aux mammifères et oiseaux est interdite sous toutes ses formes sur l’ensemble du territoire du canton de Genève.
-2 Le Conseil d’Etat peut, sur préavis d’une commission formée des représentants des associations protectrices des animaux et de la nature, lever l’interdiction pour assurer une
-sélection et un meilleur état sanitaire de la faune ou pour détruire les espèces nuisibles.
-Art. 178B(121) Protection de l’hygiène publique et de la santé
-Fumée passive
-
-1 Vu l'intérêt public que constitue le respect de l'hygiène publique et la protection de la santé, le Conseil d'Etat est chargé de prendre des mesures contre les atteintes à l'hygiène et à la
-santé de la population résultant de l'exposition à la fumée du tabac, dont il est démontré scientifiquement qu'elle entraîne la maladie, l'invalidité et la mort.
-2 Afin de protéger l'ensemble de la population, il est interdit de fumer dans les lieux publics intérieurs ou fermés, tout particulièrement dans ceux qui sont soumis à une autorisation
-d'exploitation.
-3 Sont concernés :
-a) tous les bâtiments ou locaux publics dépendant de l'Etat et des communes ainsi que de toutes autres institutions de caractère public;
-b) tous les bâtiments ou locaux ouverts au public, notamment ceux affectés à des activités médicales, hospitalières, para-hospitalières, culturelles, récréatives, sportives ainsi
-qu'à des activités de formation, de loisirs, de rencontres, d'exposition;
-c) tous les établissements publics au sens de la législation sur la restauration, le débit de boissons et l'hébergement;
-d) les transports publics et les autres transports professionnels de personnes;
-e) les autres lieux ouverts au public tels que définis par la loi.
-Art. 178C(120) Chiens dangereux
-Interdictions et mesures de sécurité
-
-1 En vue de garantir la sécurité publique, les chiens appartenant à des races dites d'attaque ou jugées dangereuses, dont le Conseil d'Etat dresse la liste, ainsi que les croisements
-issus de l'une de ces races, sont interdits sur l'ensemble du territoire du canton.
-2 Cette interdiction s'applique à tout autre chien dressé à l'attaque ou ayant un comportement agressif ou dangereux ainsi qu'aux chiens provenant de toute lignée présentant des
-caractéristiques génétiques d'agressivité et de dangerosité.
-3 Les chiens de grande taille, d'un poids supérieur à 25 kilos, pouvant de ce fait présenter un danger potentiel, doivent être déclarés et faire l'objet d'une éducation adéquate et d'une
-autorisation de détention délivrée par l'autorité compétente. Celle-ci est délivrée sur la base d'un examen destiné à évaluer le comportement de l'animal et la capacité du détenteur à le
-maîtriser en toutes circonstances.
-4 Les agents de la force publique ainsi que les gardes-frontière ayant une formation adéquate sont autorisés à utiliser des chiens de races dites d'attaque. Le Conseil d'Etat adopte des
-règles quant à l'utilisation de chiens par la force publique.
-5 Toute violation des alinéas 1 et 2 ainsi que de l'article 182, alinéa 4, est passible d'une peine pénale de police et entraîne le séquestre ainsi que, le cas échéant, l'euthanasie de
-l'animal. L'autorité compétente peut retirer l'effet suspensif aux recours interjetés contre ces mesures, qui sont également applicables aux chiens de grande taille, au sens de l'alinéa 3,
-n'ayant pas fait l'objet d'une autorisation de détention.
-6 L'application des dispositions du présent article est confiée à une autorité désignée par le Conseil d'Etat, laquelle doit présenter chaque année au Grand Conseil un rapport sur ses
-activités.
-
-Titre XV Mode de révision
-Art. 179 Procédure
-1 Tout projet de changement à la constitution est d’abord délibéré et voté suivant les formes prescrites pour les lois ordinaires.
-2 Il est ensuite porté à la sanction du Conseil général.
-3 La majorité absolue des votants décide de l’acceptation ou du rejet.
-Art. 180 (95)
-
-Titre XVI Dispositions finales et transitoires
-Art. 181 Clause abrogatoire
-Sont abrogées les lois constitutionnelles :
-a) sur la liberté individuelle et sur l’inviolabilité du domicile, du 21 mars 1849;
-b) pour la création d’un hospice général, du 26 août 1868;
-c) sur le référendum facultatif, du 26 avril 1879;
-d) instituant des conseils de prud’hommes, du 4 octobre 1882;
-e) introduisant le référendum facultatif dans le domaine municipal, du 12 janvier 1895;
-f) modifiant l’organisation de l’assistance publique, du 29 octobre 1898;
-g) sur les incompatibilités, du 31 mars 1901;
-h) abrogeant et remplaçant la loi constitutionnelle du 6 juin 1891 sur le droit d’initiative, du 17 juin 1905;
-i) supprimant le budget des cultes, du 15 juin 1907;
-j) décrétant l’incompatibilité des fonctions de conseiller d’Etat et de celles des magistrats de l’ordre judiciaire (à l’exception des juges à la Cour de cassation, des juges
-suppléants, des juges assesseurs et des juges de conseils de prud’hommes) avec le mandat de député au Grand Conseil et abrogeant l’article 69 de la constitution du 24 mai
-1847, du 13 mars 1926;
-k) abrogeant la loi constitutionnelle sur le référendum obligatoire en matière financière, du 9 mars 1927, et la remplaçant par d’autres dispositions, du 21 février 1931;
-l) abrogeant la loi constitutionnelle du 13 septembre 1919 pour l’élection par le peuple des députés au Conseil des Etats et la remplaçant par des dispositions nouvelles, du 9 mai
-1931.
-Art. 182 (106) Dispositions transitoires
-1 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève
-concernant la délégation à cette dernière de pouvoirs de police limités.
-2 Les modifications des lois visées par l’article 160F adoptées entre le dépôt de l’initiative populaire à l’origine de l’article 160F et l’entrée en vigueur de cet article, sont soumises au
-référendum populaire obligatoire dans les quatre mois qui suivent l’adoption de l’initiative. A défaut, elles sont annulées de plein droit.(117)
-3 Si la votation populaire prévue à l’alinéa 2 aboutit à une annulation de la modification légale, cette annulation prend effet à la date de la votation populaire et s’applique aux
-procédures pendantes devant l’autorité administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas d’annulation de
-plein droit d’une modification légale. (117)
-4 L'interdiction des chiens dangereux, au sens de l'article 178C, alinéas 1 et 2, n'est pas applicable aux animaux qui se trouvent légalement sur le territoire du canton avant son
-adoption par le peuple. Toutefois et dès son entrée en vigueur, les détenteurs de chiens au sens des alinéas 1 à 3 doivent déclarer ces chiens à l'autorité compétente et obtenir, dans le
-délai d'une année, une autorisation de détention au sens de l'alinéa 3. De plus, les chiens visés par les alinéas 1 et 2 doivent être tenus en laisse et muselés, lorsqu'ils ne sont pas
-enfermés, et ils doivent être castrés ou stérilisés pour éviter une reproduction.(120)
-5 L'article 106, alinéa 1, lettre c, déploie ses effets pour la première fois lors du premier renouvellement du Conseil d'Etat consécutif à son adoption. (123)
-6 Les dispositions transitoires relatives aux juridictions de la loi sur l’organisation judiciaire, du 26 septembre 2010, dans leur teneur à cette date, peuvent prévoir l’élection des
-magistrats du pouvoir judiciaire par le Grand Conseil, respectivement leur maintien ou leur transfert de plein droit dans une juridiction, en dérogation au principe constitutionnel de
-l’élection par le Conseil général.(128)
+e) la loi sur les plans d’utilisation du sol, soit les articles 15A à 15G de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 26 juin 1983;
+f) les articles 10, 17, alinéa 1, et 26 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+Art. 231 (a) Disposition transitoire ad art. 56, al. 1, art. 57, al. 1, art. 67, al. 1, art. 71, al. 1, et art. 77, al. 1
+Au plus tard 30 jours avant l’entrée en vigueur de la présente constitution, le Conseil d’Etat arrête le nombre de signatures requis pour l’aboutissement d’une initiative ou d’une demande de
+référendum conformément aux articles 56, alinéa 1, 57, alinéa 1, 67, alinéa 1, 71, alinéa 1, et 77, alinéa 1.
+Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2 (date des élections cantonales)
+1 L’élection du Grand Conseil et le premier tour de l’élection du Conseil d’Etat ont lieu en octobre 2013, à l’issue de la législature en cours.
+2 Les élections suivantes ont lieu entre le mois de mars et le mois de mai 2018.
+Art. 233 Disposition transitoire ad art. 82 (suppléance)
+Tant qu’une législation d’application n’aura pas été adoptée, les députées et députés suppléants sont élus conformément aux principes suivants :
+a) chaque liste ayant obtenu des sièges a droit à un nombre de députées et députés suppléants correspondant à un tiers du nombre de ses sièges;
+b) sont députées ou députés suppléants les candidates et candidats ayant obtenu le plus de suffrages après le dernier élu de la liste;
+c) en cas d’absence lors d’une séance plénière ou de commission, un membre du Grand Conseil peut se faire remplacer par une députée ou un député suppléant.
+Art. 234 Disposition transitoire ad art. 126 (désignation du Conseil supérieur de la magistrature)
+Le premier renouvellement du Conseil supérieur de la magistrature intervenant après l’entrée en vigueur de la présente constitution est soumis à l’ancien droit si la législation d’application n’a pas été
+adoptée dans l’intervalle.
+Art. 235 Disposition transitoire ad art. 138 et 139 (fusion de communes)
+Le Grand Conseil adopte les dispositions d’application des articles 138 et 139 dans un délai de 3 ans dès l’entrée en vigueur de la présente constitution.
+Art. 236 Disposition transitoire ad art. 200 à 203 (accueil préscolaire)
+L’offre de places d’accueil de jour est adaptée aux besoins dans un délai de 4 ans dès l’entrée en vigueur de la présente constitution.
+Art. 237 Publicité des débats de l’Assemblée constituante
+Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
 RSG
 
 Intitulé
 
-Date
-Entrée en
-d'adoption vigueur
-
 A 2 00
 
 Constitution de la République et canton de Genève
 
-24.05.1847 25.05.1847
+Date d'adoption
 
-Modifications et commentaires :
-Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes.
-L’adoption, la modification et l’abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
-a. n. : LC sur la liberté individuelle et sur l’inviolabilité du domicile
-1. n. : LC pour la création d’un hospice général;
-a. : 10, 128-129, 131-132, 134, 145-148, 150-151
-2. n. : LC sur le culte catholique;
-a. : 130, 133
-3. n.t. : 105
-4. n.t. : 109
-5. n.t. : 21
-6. n.t. : 114-123, 126; a. : 124-125, 127
-7. n. : 30bis; a. : 28
-b. n. : LC sur le référendum facultatif en matière cantonale
-c. n. : LC instituant des conseils de prud’hommes
-8. n.t. : 32-33
-9. n.t. : 27, 30, 30bis
-d. n.t. : 4-5 LC pour la création d’un hospice général
-e. n.t. : 1 LC instituant des conseils de prud’hommes
-10. n. : LC sur le droit d’initiative en matière cantonale;
-a. : 49, 81
-11. n.t. : 39, 45, 66, 68
-12. n. : LC concernant l’élection des députés au Grand Conseil
-a. : 37-38
-13. n.t. : 117
-f. n. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
-g. n. : LC introduisant le référendum facultatif dans le domaine municipal
-14. n.t. : 46
-h. n. : LC modifiant l’organisation de l’assistance publique
-i. n. : LC concernant l’initiative populaire sur les incompatibilités
-15. n.t. : 19
-16. n.t. : 117, 123
-17. n.t. : 99
-j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale
-18. n.t. : LC sur le droit d’initiative en matière cantonale
-19. n.t. : 27, 66
-20. n.t. : 18-20
-21. n. : LC supprimant le budget des cultes;
-a. : titre X (114-134), 138;
-a. : 2-3 LC pour la création d’un hospice général;
-a. : LC sur le culte catholique
-22. n.t. : 152
+Entrée en vigueur
 
-21.03.1849 27.04.1849
-26.08.1868 28.09.1868
-19.02.1873 24.03.1873
-26.02.1873 24.03.1873
-18.03.1874 27.04.1874
-21.03.1874 27.04.1874
-25.03.1874 27.04.1874
-26.04.1879 26.05.1879
-26.04.1879 26.05.1879
-04.10.1882 30.10.1882
-07.10.1882 30.10.1882
-28.08.1886 27.09.1886
-06.11.1886 30.11.1886
-24.10.1888 26.11.1888
-06.06.1891 07.07.1891
-06.06.1891 07.07.1891
-06.07.1892 08.08.1892
-06.07.1892 08.08.1892
-17.06.1893 17.07.1893
-12.01.1895 05.02.1895
-12.01.1895 05.02.1895
-29.10.1898 28.11.1898
-12.03.1901 01.04.1901
-21.09.1901 13.10.1901
-21.09.1901 13.10.1901
-29.10.1904 28.11.1904
-18.02.1905 21.03.1905
-17.05.1905 07.10.1905
-17.05.1905 07.10.1905
-17.05.1905 01.01.1906
-15.06.1907 01.01.1909
+14.10.2012
 
-27.10.1909 04.01.1910
+01.06.2013
 
-23. n.t. : 80
-24. n.t. : 96/1, 101
-k. n.t. : 4 LC instituant des conseils de prud’hommes
-25. n.t. : 104
-l. n.t. : LC concernant l’élection des députés au Grand Conseil
-m. n.t. : 4 LC instituant des conseils de prud’hommes
-n. n. : LC prorogeant les fonctions des magistrats de l’ordre judiciaire
-26. n.t. : 109-110, 112
-o. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
-27. n.t. : 39, 45
-28. n.t. : 104
-29. n. : LC décrétant l’incompatibilité des fonctions de conseillers d’Etat et de celles de magistrats de l’ordre judiciaire avec le mandat de député au Grand Conseil;
-a. : 69
-30. n. : LC concernant l’époque de l’élection ordinaire des membres du Grand Conseil et du Conseil d’Etat;
-a. : 45, 68
-31. n.t. : 108, 110
-p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l’inviolabilité du domicile
-q. n. : LC sur le référendum obligatoire en matière financière
-32. n.t. : 108, 110
-33. n. : 27bis;
-a. : 75/2, 109/4, 152;
-a. : 4 LC sur le référendum facultatif en matière cantonale;
-a. : 5 LC sur le droit d’initiative en matière cantonale;
-a. : 4 LC sur le référendum facultatif dans le domaine municipal
-34. n.t. : titre IX (102-120);
-n.t. : 7 LC modifiant l’organisation de l’assistance publique;
-n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
-r. n.t. : 4 LC instituant des conseils de prud’hommes
-s. n.t. : LC sur le référendum obligatoire en matière financière
-35. n.t. : 106
-t. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
-36. n. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat;
-a. : 31-38
-37. n. : 97bis
-38. n. : 98/3
-u. n.t. : 19/3 LC sur la liberté individuelle et sur l’inviolabilité du domicile
-v. n.t. : 1, 4 LC sur le référendum facultatif cantonal;
-n.t. : 2 LC sur le droit d’initiative
-39. n. : 61bis-61quinto
-40. n. : 14bis, 23/4
-w. n.t. : 2 LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat
-41. n. : 99bis; n.t. : 85
-42. a. : 14bis, 23/4
+14.10.2012
 
-27.10.1909 04.01.1910
-26.01.1910 26.07.1910
-26.01.1910 26.07.1910
-16.03.1912 09.07.1912
-16.10.1912 11.11.1912
-26.07.1914 28.07.1914
-05.02.1916 15.03.1916
-24.02.1917 28.03.1917
-13.09.1919 15.10.1919
-13.09.1919 15.10.1919
-25.02.1922 27.03.1922
-13.03.1926 12.04.1926
+14.10.2012
 
-43. n.t. : 120/2
-44. n.t. : 46
-
-22.03.1947 20.07.1947
-09.04.1949 03.06.1949
-
-20.03.1926 12.04.1926
-20.03.1926 12.04.1926
-09.03.1927 25.04.1927
-09.03.1927 25.04.1927
-26.03.1927 25.04.1927
-22.09.1928 29.10.1928
-
-22.03.1930 20.05.1930
-
-22.03.1930 20.05.1930
-21.02.1931 16.03.1931
-28.02.1931 16.03.1931
-09.05.1931 15.06.1931
-01.07.1933 11.10.1933
-19.01.1935 18.04.1935
-19.10.1935 05.07.1936
-01.02.1936 05.07.1936
-14.03.1936 30.06.1937
-01.07.1936 30.06.1937
-07.04.1937 30.06.1937
-16.12.1938 24.05.1939
-27.06.1942 30.11.1942
-29.12.1945 22.02.1946
-
-45. n.t. : 27
-x. n.t. : 4 LC sur le référendum facultatif cantonal;
-n.t. : 4 LC introduisant le référendum facultatif dans le domaine municipal
-46. n.t. : 29
-47. n. : (d. : 96/2 >> 96/3) 96/2
-y. n. : 1/2 LC instituant des conseils de prud’hommes
-48. n.t. : 58
-49. a. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat;
-n. : 31, 68;
-n.t. : 39, 66
-50. n.t. : 106, 115; a. : 114
-51. Mise à jour de la Constitution :
-- Toutes les lois constitutionnelles (LC) sont intégrées à la nouvelle version de 1958 (cf. annexe ROLG 1958 lettre A)
-- Table de concordance ancienne/nouvelle version de la Constitution : cf. Mémorial du Grand Conseil 1958 21/III 2006-2011
-- Les articles 10, 21, 43, 107, 127, 176 et 178 doivent être appliqués en conformité avec le droit fédéral, notamment avec les articles 12, 19, 43, 51, 52, 60 et 69ter de la
-constitution fédérale de 1874
-52. n.t. : 53, 55-58, 65, 67, 78, 85, 89, 92-93, 95-96, 98
-53. n.t. : 41, 51/1, 53, 58/1, 59, 65/1, 105, 142/1;
-a. : 138
-54. n.t. : 169/c
-55. n.t. : 106
-56. n.t. : 49-50, 59, 71, 102, 110-111, 132, 152;
-a. : 103, 108
-57. n.t. : 106
-58. n.t. : 139-143
-59. n. : 50/5
-60. n.t. : chap. III du titre VI, 64-66, 67/1
-61. n.t. : 72
-62. n. : 85A; n.t. : 85
-63. n.t. : 50/5
-64. n.t. : 85A, 86
-65. n. : (d. : 131/2 >> 131/4) 131/2-3
-66. n.t. : 159/1 phr. 1, 159/3
-67. n. : (d. : 40/e-f >> 40/f-g) 40/e; n.t. : 40/d
-68. n. : titre XA (158, 158A-158C, 159-160)
-69. n. : 178A
-70. n. : 155/4-9; n.t. : 155/3
-71. n.t. : 106
-72. n. : titre XB, 160A
-73. n.t. : 85A, 86/1
-74. n.t. : 177
-75. n. : structuration en chap. I-IX du titre III;
-n.t. : 4, 12-39, 134;
-a. : 3/2
-76. n.t. : 74/1-2, 124/2, 130, 132/1, 135/1-2, 136/3
-77. n.t. : 74/1
-78. n.t. : 41, 43 (note), 43/a; a. : 42, 44
-79. n.t. : 53, 59/2
-80. n. : 170A-170B, titre XIIIA;
-n.t. : 168-170, 171-173
-81. n. : 67A
-82. n. : chap. IV du titre VI (68A-68E);
-n.t. : chap. III du titre VI
-83. n.t. : 54/3
-84. n. : titre XC, 160B
-85. n.t. : 39
-86. n. : 2A
-87. n. : 80A
-88. n.t. : 40/b, 40/d-e
-89. n.t. : 56/1, 85A, 86/1, 96 (note), 96/2, 97/1
-90. n. : titre XD, 160C
-91. n. : (d. : 2A >> 2B) 2A
-92. n. : 10A
-93. n.t. : 133, 136
-94. n.t. : 40
-95. n. : 65A-65B, 68F;
-n.t. : 49/3, 64-65, 66-67, 67A, 68,
-68C-68E;
-a. : 180
-96. n.t. : 80A/3, 177
-97. n. : 10A/3
-98. n.t. : dénomination du département (16/1c)
-99. n. : 174A
-100. n.t. : 160A
-101. a. : 124/2-3
-102. n.t. : 87
-103. n.t. : 159
-104. n.t. : 74; a. : 73
-105. n.t. : 158/1
-106. n. : 125A, 182; a. : 156/2
-107. n.t. : chap. III du titre IX, 139-140;
-a. : 141-143
-108. n.t. : 144
-109. n.t. : 158/1, 158B/1, 160B/5a
-110. n. : 53A; n.t. : 54/2a
-111. n.t. :158/1, 158B/1
-112. n. : chap. I-III du titre XB,
-(d. : 160A-C >> 160C-E) 160A-160B;
-n.t. : titre XB
-z. ad 160B/3a-b : lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours interjeté contre cette décision a été rejeté par arrêt du Tribunal fédéral
-du 26.01.01
-113. n. : 42
-114. n. : 50/6, titre IXA, 141;
-n.t. : 47/1, 49/1, 74/1
-
-09.04.1949 23.12.1949
-10.09.1949 23.12.1949
-15.10.1949 23.12.1949
-03.05.1952 20.07.1952
-17.03.1956 25.05.1956
-07.07.1956 06.03.1957
-25.01.1957 01.11.1957
-
-27.06.1958 07.11.1958
-17.10.1958 19.12.1958
-
-17.04.1959 19.02.1960
-04.07.1959 06.09.1960
-17.10.1959 19.02.1960
-18.12.1959 19.02.1960
-25.03.1961 01.07.1961
-05.10.1962 30.12.1962
-15.02.1963 29.03.1963
-19.04.1963 09.06.1963
-12.09.1964 31.12.1966
-20.10.1967 31.12.1968
-15.11.1968 21.05.1970
-20.06.1969 21.05.1970
-09.10.1969 21.05.1970
-27.02.1970 21.05.1970
-19.12.1970 20.02.1971
-23.02.1973 06.10.1973
-22.06.1973 27.09.1973
-19.05.1974 01.06.1974
-25.04.1974 17.06.1975
-28.06.1974
-28.06.1974 19.12.1977
-14.11.1974 15.03.1975
-14.03.1975 18.10.1975
-21.05.1976 09.10.1976
-17.06.1977 01.01.1978
-
-23.06.1977 01.01.1977
-08.03.1979 30.06.1979
-15.06.1979 05.07.1980
-14.09.1979 27.03.1982
-13.03.1980 05.07.1980
-18.12.1980 30.05.1981
-18.12.1980 30.05.1981
-10.04.1981 27.03.1982
-04.06.1981 27.03.1982
-03.06.1982 16.10.1982
-02.12.1984 30.12.1984
-10.03.1985 28.03.1985
-12.09.1985 22.02.1986
-13.09.1985 08.03.1986
-07.12.1986 25.12.1986
-18.09.1987 24.12.1987
-11.05.1989 07.03.1992
-03.05.1991 25.01.1992
-13.03.1992 17.10.1992
-25.09.1992 27.03.1993
-
-12.03.1993 01.01.1994
-28.11.1993 18.12.1993
-28.04.1994 25.06.1994
-25.06.1995 25.07.1995
-10.03.1996 01.01.1996
-07.06.1998 27.06.1998
-27.09.1998 22.10.1998
-27.09.1998 22.10.1998
-29.11.1998 24.12.1998
-18.04.1999 08.05.1999
-13.06.1999 03.07.1999
-26.09.1999 16.10.1999
-26.11.2000 16.12.2000
-26.11.2000 16.12.2000
-02.12.2001 01.01.2002
-03.03.2002 27.04.2002
-02.06.2002 29.06.2002
-
-—
-
-—
-
-24.04.2005 02.06.2005
-27.11.2005 26.01.2006
-
-115. n. : 53B
-21.05.2006 07.09.2006
-116. n.t. : 74/1e
-24.09.2006 23.11.2006
-117. n. : 53A/2, titre XE, 160F, 182/2, 182/3;
-24.09.2006 20.01.2007
-n.t. : 53A (note)
-aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garantie par l’Assemblée fédérale, selon arrêté du 15.03.2007
-—
-—
-118. n.t. : 158B/1
-17.06.2007 05.07.2007
-119. n.t. : 158
-16.12.2007 29.01.2008
-120. n. : 178C, 182/4
-24.02.2008 08.04.2008
-121. n. : 178B
-24.02.2008 01.07.2008
-122. n. : (d. : 174A >> 174B) 174A
-30.11.2008 13.01.2009
-123. n. : 106/1c, 182/5; a. : 106/4, 106/5
-08.02.2009 07.03.2009
-124. n. : (d. : 48/2-4 >> 48/3-6) 48/2-4, 48/5;
-08.02.2009 01.01.2010
-a. : 48/3
-125. n.t. : 7, 12, 131/1, 131/2, 133;
-17.05.2009 01.01.2011
-a. : chap. I du titre III, chap. II du titre III, chap. III du titre III, chap. IV du titre III, chap. V du titre III, chap. VI du titre III, chap. VII du titre III, chap. VIII du titre III, chap. IX du titre
-III, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 134, chap. II du titre IX (d. : chap. III du titre IX >> chap. II du titre IX), 136, 137
-126. n.t. : rectification selon 7C/1, B 2 05 (16/1c)
-18.05.2010 18.05.2010
-127. n.t. : 141/1 phr. 1
-26.09.2010 19.10.2010
-128. n. : 182/6
-26.09.2010 19.10.2010
-a. : 131/3
-01.01.2011
-129. n. : (d. : 10A >> 10B) 10A
-28.11.2010 21.12.2010
-130. n. : 160F/f; n.t. : 160F/a, 160F/b
-15.05.2011 30.08.2011
-131. n. : titre XF, 160G
-17.06.2012 28.07.2012
+Modification et commentaire :
+a. ad 229/2, 231 : (autre date d’entrée en vigueur)
