@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2013-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130212-de-pdf-a.pdf"
+version: "2013-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 12. Februar 2013)
+vom 30. November 2012 (Stand am 1. Juni 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -3458,7 +3458,7 @@ SR 741.41
 
 Steuern
 
-Anhang 5
+Anhang 540
 (Art. 28 Abs. 1)
 
 Berechnung der Zielvorgabe
@@ -3482,7 +3482,7 @@ a:
 
 0,0457 (Steigung der Zielwertgerade)
 
-m: Leergewicht des Personenwagens nach Artikel 7 VTS40 über die technischen
+m: Leergewicht des Personenwagens nach Artikel 7 VTS41 über die technischen
 Anforderungen an Strassenfahrzeuge in fahrbereitem Zustand in kg
 Mi,t: durchschnittliches Leergewicht der im Referenzjahr erstmals in Verkehr
 gesetzten Personenwagen des Importeurs i in kg
@@ -3504,12 +3504,15 @@ Das durchschnittliche Leergewicht betrug im Jahr:
 
 2012
 
-… kg
+1493 kg
 
 40
+41
 
 48
 
+Bereinigt gemäss Ziff. I der V des UVEK vom 3. Mai 2013, in Kraft seit 1. Juni 2013
+(AS 2013 1343).
 SR 741.41
 
 CO2-Verordnung
@@ -3874,7 +3877,7 @@ CO2-Verordnung
 
 Anpassungsfaktoren
 
-Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses 2010/2/EU41
+Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses 2010/2/EU42
 aufgeführt sind, werden die nach Ziffer 1 berechneten Mengen mit den folgenden
 Anpassungsfaktoren multipliziert:
 2.1
@@ -3909,7 +3912,7 @@ für das Jahr 2019: 0,3714
 
 für das Jahr 2020: 0,3
 
-41
+42
 
 Beschluss 2010/2/EU der Kommission vom 24. Dez. 2009 zur Festlegung eines Verzeichnisses der Sektoren und Teilsektoren, von denen angenommen wird, dass sie einem
 erheblichen Risiko einer Verlagerung von CO2-Emissionen ausgesetzt sind, gemäss der
@@ -3927,7 +3930,7 @@ Anhang 10
 (Art. 86 Abs. 1 und 89 Abs. 2)
 
 Treibstoffe, deren CO2-Emissionen kompensiert werden müssen
-Zolltarifnummer42
+Zolltarifnummer43
 
 2710. 1211
 ex 2710. 1211
@@ -4028,7 +4031,7 @@ bei 15 °C
 bei –161.5 °C
 bei 0 °C, 1 bar
 
-42
+43
 
 SR 632.10 Anhang
 
@@ -4062,12 +4065,12 @@ von 540 kg/m3
 CO2-Verordnung
 
 641.711
-Anhang 1143
+Anhang 1144
 (Art. 94 Abs. 2)
 
 Tarif der CO2-Abgabe auf Brennstoffen:
 36 Franken pro Tonne CO2
-Zolltarifnummer44 Warenbezeichnung
+Zolltarifnummer45 Warenbezeichnung
 
 Abgabesatz
 Fr.
@@ -4146,8 +4149,8 @@ je 1000 kg
 
 1999
 
-43
 44
+45
 
 – – – – – mittel und schwer
 – – – – andere Destillate und Produkte:
@@ -4163,7 +4166,7 @@ SR 632.10 Anhang
 
 Steuern
 
-Zolltarifnummer44 Warenbezeichnung
+Zolltarifnummer45 Warenbezeichnung
 
 Abgabesatz
 Fr.
