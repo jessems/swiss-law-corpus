@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/4017/show_as_json"
+version: "2013-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/4196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Personalrecht
 
 (Personalrechtsverordnung; PRV)
 
-Vom 25.06.2007 (Stand 01.08.2012)
+Vom 25.06.2007 (Stand 01.06.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -169,6 +169,7 @@ beschliesst:
 
 - a) Inkasso des Solidaritätsbeitrages (§ 28 GAV): das Personalamt;
 - b) Beendigung des Anstellungsverhältnisses im gegenseitigen Einvernehmen (§ 47 Abs. 1 GAV): die Anstellungsbehörde;
+- b<sup>bis</sup>)\* Fristlose Auflösung des Anstellungsverhältnisses aus wichtigen Gründen (§ 46 GAV): die Anstellungsbehörde;
 - c) Vereinbarung einer Abgangsentschädigung (§§ 47 Abs. 3 und 53 Abs. 1 GAV): der Regierungsrat;
 - d) Anordnung von Blockzeiten (§ 83 GAV): der Chef oder die Chefin eines Amtes;
 - e) Verweigerung des Ferienlohnes wegen Schwarzarbeit (§ 99 Abs. 2 GAV): das Personalamt;
@@ -354,6 +355,7 @@ GS 102, 133
 | 29.11.2011 | 01.08.2012 | § 8 Abs. 1, f) | aufgehoben | GS 2011, 62 |
 | 29.11.2011 | 01.08.2012 | § 13 Abs. 6 | geändert | GS 2011, 62 |
 | 29.11.2011 | 01.08.2012 | § 16 Abs. 3 | geändert | GS 2011, 62 |
+| 28.05.2013 | 01.06.2013 | § 17 Abs. 1, b<sup>bis</sup>) | eingefügt | GS 2013, 18 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -369,6 +371,7 @@ GS 102, 133
 | § 13 Abs. 7 | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
 | § 16 Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 16 <sup>bis</sup> | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
+| § 17 Abs. 1, b<sup>bis</sup>) | 28.05.2013 | 01.06.2013 | eingefügt | GS 2013, 18 |
 | § 21 Abs. 1 | 28.06.2011 | 01.11.2011 | geändert | GS 2011, 33 |
 
 [^1]: BGS 126.1.
