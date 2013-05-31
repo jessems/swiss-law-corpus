@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45847/it"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/45851/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ d) l'iscrizione su veicoli di proprietà della ditta di nomi di ditte o di prodo
 
 1) CSC 110.100
 
-1.1.2013
+1.6.2013
 
 1
 
@@ -124,7 +124,7 @@ in vigore il 1° maggio 2010
 
 2
 
-1.1.2013
+1.6.2013
 
 Ordinanza relativa alla legge sull'igiene pubblica
 
@@ -180,7 +180,7 @@ all'Ufficio dell'igiene pubblica. La notifica deve avvenire prima che le notific
 1) CSC 500.000
 2) Testo giusta DG del 28 giugno 2011; entrato in vigore il 1° luglio 2011
 
-1.1.2013
+1.6.2013
 
 3
 
@@ -246,7 +246,7 @@ CSC 506.060; entrata in vigore il 1° gennaio 2013
 
 4
 
-1.1.2013
+1.6.2013
 
 Ordinanza relativa alla legge sull'igiene pubblica
 
@@ -306,7 +306,7 @@ entrato in vigore il 1° gennaio 2013
 CSC 506.060; entrata in vigore il 1° gennaio 2013
 3) Introduzione
 
-1.1.2013
+1.6.2013
 
 5
 
@@ -370,7 +370,7 @@ entrato in vigore il 1° gennaio 2013
 
 6
 
-1.1.2013
+1.6.2013
 
 Ordinanza relativa alla legge sull'igiene pubblica
 g)
@@ -425,7 +425,7 @@ CSC 506.060; entrata in vigore il 1° gennaio 2013
 CSC 506.060; entrata in vigore il 1° gennaio 2013
 4) Introduzione
 
-1.1.2013
+1.6.2013
 
 7
 
@@ -487,7 +487,7 @@ CSC 506.060; entrata in vigore il 1° gennaio 2013
 
 8
 
-1.1.2013
+1.6.2013
 
 Ordinanza relativa alla legge sull'igiene pubblica
 
@@ -538,7 +538,7 @@ entrato in vigore il 1° gennaio 2013
 4) Nuova numerazione in seguito all'introduzione del titolo intermedio 2; entrata in
 
 vigore il 1° gennaio 2012
-1.1.2013
+1.6.2013
 
 9
 
@@ -593,7 +593,7 @@ entrato in vigore il 1° gennaio 2013
 
 10
 
-1.1.2013
+1.6.2013
 
 Ordinanza relativa alla legge sull'igiene pubblica
 
@@ -640,7 +640,7 @@ CSC 506.060; entrata in vigore il 1° gennaio 2013
 entrato in vigore il 1° gennaio 2013
 3) Abrogazione
 
-1.1.2013
+1.6.2013
 
 11
 
@@ -715,7 +715,7 @@ il 1° gennaio 2011
 
 12
 
-1.1.2013
+1.6.2013
 
 Ordinanza relativa alla legge sull'igiene pubblica
 
@@ -763,7 +763,7 @@ comportano lesioni ed emorragie. Fanno eccezione il salasso, il
 metodo Baunscheidt e la terapia con sanguisughe;
 b) utilizzare sostanze e altri mezzi fisici che minacciano la salute;
 
-1.1.2013
+1.6.2013
 
 13
 
@@ -771,71 +771,34 @@ b) utilizzare sostanze e altri mezzi fisici che minacciano la salute;
 
 Ordinanza relativa alla legge sull'igiene pubblica
 c)
-
-eseguire interventi medici, nonché operazioni chirurgiche e di ostetricia;
-trattare malattie trasmissibili soggette all'obbligo di notifica, incluse
-le malattie veneree;
-procedere a manipolazioni alla colonna vertebrale e all'apparato
-motorio;
-stilare perizie ufficiali, rilasciare certificati e attestazioni ufficiali.
-
 d)
 e)
 f)
 
-Psicoterapeuta;
-requisito per
-l'ammissione
-
-Art. 31
-L'autorizzazione all'attività psicoterapeutica viene rilasciata ai candidati
-senza diploma federale di medico che comprovano:
-a) un titolo di studio in psicologia quale materia principale o una
-combinazione di materie corrispondente presso un'università
-svizzera. In casi motivati l'Ufficio dell'igiene pubblica può
-riconoscere una formazione di base diversa;
-b) una formazione basata su un metodo psicoterapeutico scientificamente riconosciuto, la cui efficacia si estende ad un vasto campo di
-applicazione;
-c) l'applicazione approfondita del metodo psicoterapeutico scelto sulla
-propria persona e su altre persone sotto controllo specialistico;
-d) conoscenze teoriche sufficienti relative all'insieme dello sviluppo
-della personalità e ai suoi disturbi (inclusi quelli nell'infanzia e nell'adolescenza), su basi scientificamente riconosciute;
-e) un'attività pratica che includa l'insieme degli stati psicopatologici
-dell'età adulta e/o dell'infanzia e dell'adolescenza. Essa può essere
-parte della formazione psicoterapeutica;
-f) 400 sedute di terapia.
-Art.
-
 Osteopatia
 
-32 1)
+Art.
+
+31 1)
+
+Art.
+
+32 2)
 
 Art. 33
 1
 L'attività di osteopata necessita di un'autorizzazione.
 2
-L'autorizzazione all'esercizio della professione di osteopata viene rilasciata se il candidato è in possesso del diploma intercantonale e se soddisfa gli altri presupposti secondo l'articolo 30 della legge sull'igiene pubblica 2).
-
-1) Abrogazione giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrata in vigore
-
-il 1° gennaio 2011
-2) CSC 500.000
-
-14
-
-1.1.2013
-
-Ordinanza relativa alla legge sull'igiene pubblica
+L'autorizzazione all'esercizio della professione di osteopata viene rilasciata se il candidato è in possesso del diploma intercantonale e se soddisfa gli altri presupposti secondo l'articolo 30 della legge sull'igiene pubblica 3).
 
 3.
-
-500.010
+Durata
 
 SUPPLENZA
 
 Art. 34
 1
-L'autorizzazione di supplenza viene concessa per un massimo di un Durata
+L'autorizzazione di supplenza viene concessa per un massimo di un
 anno.
 2
 L'autorizzazione per la gestione temporanea dello studio di una persona
@@ -844,14 +807,39 @@ deceduta viene concessa per un massimo di un anno.
 L'autorizzazione può essere prolungata.
 
 4.
+Consegna di
+medicamenti da
+parte di medici
+
+eseguire interventi medici, nonché operazioni chirurgiche e di ostetricia;
+trattare malattie trasmissibili soggette all'obbligo di notifica, incluse
+le malattie veneree;
+procedere a manipolazioni alla colonna vertebrale e all'apparato
+motorio;
+stilare perizie ufficiali, rilasciare certificati e attestazioni ufficiali.
 
 DIRITTI E DOVERI
 
 Art. 35
-La confezione originale più piccola è determinata dal Compendio svizzero Consegna di
-medicamenti da
+La confezione originale più piccola è determinata dal Compendio svizzero
 dei medicamenti®.
-parte di medici
+
+1) Abrogazione
+
+giusta art. 11 dell'ordinanza sulle tasse in campo sanitario,
+CSC 500.100; entrata in vigore il 1° giugno 2013
+2) Abrogazione giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrata in vigore
+il 1° gennaio 2011
+3) CSC 500.000
+
+14
+
+1.6.2013
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+500.010
+
 Art. 36
 Il servizio di pronto soccorso continuato è garantito se un titolare di un Servizio di pronto
 delle
@@ -881,46 +869,30 @@ in virtù dei regolamenti o degli statuti della shp, dell'OPS-MTC o della
 SPAK viene rilasciata l'autorizzazione all'esercizio della professione
 anche se non soddisfano i presupposti per l'autorizzazione conformemente
 all'articolo 27.
+
+V. 2)
+Art. 38a 3)
+La direttiva di cui all'articolo 13a deve essere soddisfatta entro il 3. Servizi di cura
+e assistenza a
+31 dicembre 2013.
+domicilio
+Art. 39
+1
+L'ordinanza relativa alla legge sull'igiene pubblica del 28 marzo 2006 4) Abrogazione del
+diritto previgente,
+viene abrogata.
+entrata in vigore
+2
+La presente ordinanza entra in vigore il 1° gennaio 2009.
 1) Introduzione
 
 giusta art. 35b O della legge sulla cura degli ammalati,
 CSC 506.060; entrata in vigore il 1° gennaio 2013
-
-1.1.2013
+2) Abrogazione giusta art. 35b O della legge sulla cura degli ammalati,
+CSC 506.060; entrata in vigore il 1° gennaio 2013
+3) Testo giusta art. 35b O della legge sulla cura degli ammalati, CSC 506.060;
+entrato in vigore il 1° gennaio 2013
+4) AGS 2006, FUC 1173, AGS 2008, FUC 441 e AGS 2008, FUC 1602
+1.6.2013
 
 15
-
-500.010
-
-Ordinanza relativa alla legge sull'igiene pubblica
-
-V. 1)
-3. Servizi di cura
-e assistenza a
-domicilio
-
-Abrogazione del
-diritto previgente,
-entrata in vigore
-
-Art. 38a 2)
-La direttiva di cui all'articolo 13a deve essere soddisfatta entro il
-31 dicembre 2013.
-Art. 39
-1
-L'ordinanza relativa alla legge sull'igiene pubblica del 28 marzo 2006 3)
-viene abrogata.
-2
-La presente ordinanza entra in vigore il 1° gennaio 2009.
-
-1) Abrogazione
-
-giusta art. 35b O della legge sulla cura degli ammalati,
-CSC 506.060; entrata in vigore il 1° gennaio 2013
-2) Testo giusta art. 35b O della legge sulla cura degli ammalati, CSC 506.060;
-entrato in vigore il 1° gennaio 2013
-3) AGS 2006, FUC 1173, AGS 2008, FUC 441 e AGS 2008, FUC 1602
-
-16
-
-1.1.2013
