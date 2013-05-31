@@ -3,255 +3,375 @@ jurisdiction: "LU"
 number: "711d"
 title: "Verordnung zum Schutz des Rotsees und seiner Ufer"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60875/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/60876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11518"
 format: "pdf"
 ---
 
 Nr. 711d
 Verordnung
-zum Schutze des Rotsees und seiner Ufer
-vom 9. November 1964* (Stand 1. Januar 2010)
+zum Schutz des Rotsees und seiner Ufer
+vom 30. April 2013* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
-18. September 19901, 2
-auf Antrag des Baudepartementes,
+18. September 1990 1,
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 beschliesst:
 
-I. Geschütztes Gebiet
+I. Allgemeine Bestimmungen
 §1
-Zweck
-Der Rotsee und seine nähere Umgebung werden unter Schutz gestellt, um die Landschaft gegen Verunstaltungen zu sichern und die Wasser- und Riedflora sowie die Fauna
-zu schützen.
+
+Ziele
+
+Die Verordnung bezweckt,
+a. die See- und Uferlandschaft des Rotsees als Lebensraum für Menschen, Tiere und
+Pflanzen zu erhalten,
+b. empfindliche Tier- und Pflanzenarten vor Störungen zu bewahren und beeinträchtigte Lebensräume so weit als möglich wiederherzustellen, vor allem die naturnahe
+Ufervegetation,
+c. das Gebiet als Erholungsraum, insbesondere für die Ausübung des Rudersports, zu
+sichern.
+
 §2
 
 Zoneneinteilung
-Das Schutzgebiet wird gemäss Zonenplan 1:5000 3, der einen Bestandteil dieser Verordnung bildet, in eine Wasser- und eine Sperrzone eingeteilt. Die Sperrzone enthält ein
-Pflanzen- und Vogelschutzgebiet.
-1
 
-2
-Die Wasserzone umfasst die im Eigentum der Einwohnergemeinde Luzern stehenden
-Seegrundstücke Nr. 952 des Grundbuches Luzern-Stadt, rechtes Ufer, und Nr. 158 des
-Grundbuches Ebikon.
+Das geschützte Gebiet wird in folgende Zonen eingeteilt:
+a. Wasserzone,
+b. Reservatzone,
+c. Naturschutzzone,
 
-* V XVI 903
+* G 2013 178
 1
-SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-2
-Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004
-(G 2004 176).
-3
-Dieser Zonenplan kann bei der Dienststelle Landwirtschaft und Wald, beim Hochbauamt der Stadt Luzern sowie beim Gemeindeammannamt Ebikon eingesehen werden.
+SRL Nr. 709a
 
 2
 
 Nr. 711d
 
-3
+d. Landschaftsschutzzone und
+e. Erholungszone.
 
-Die Sperrzone und das in ihr gelegene Pflanzen- und Vogelschutzgebiet schliessen sich
-der Wasserzone an; ihre Ausdehnung ist im Zonenplan festgelegt.
-
-II. Zonenvorschriften
 §3
 
-Bauliche Anlagen
-Bauliche Anlagen im Sinne dieser Verordnung sind insbesondere:
-a. alle Hochbauten mit Einschluss der provisorischen und Kleinbauten,
-b. Freileitungen, Reklameeinrichtungen, Mauern, Platten, feste Einfriedungen und ähnliche Einrichtungen,
-c. Terrainveränderungen, wie Abgrabungen, Auffüllungen, Drainagen, Eindolen von
-Bächen.
+Schutzplan
+Die Zonen sind im Schutzplan 1:4000 vom 30. April 2013 eingezeichnet. Der Schutzplan ist Bestandteil dieser Verordnung.
 1
 
 2
 
-Die Vorschriften dieser Verordnung gelten für die Errichtung neuer und die Abänderung bestehender baulicher Anlagen.
+Der Schutzplan liegt in den Gemeinden Ebikon und Luzern und der Dienststelle Landwirtschaft und Wald zur Einsicht auf.
 
-§ 44
+II. Schutz- und Nutzungsbestimmungen
+1. Vorschriften für die einzelnen Zonen
+§4
 
-Wasser- und Sperrzone
-In der Wasser- und Sperrzone sind alle baulichen Anlagen untersagt. Das gleiche gilt
-für die Ablagerung von Kehricht, Bauschutt, Altmaterial und dergleichen sowie für das
-Aufstellen von Wohnwagen und das Zelten.
+Wasserzone
+
 1
 
+Die Wasserzone umfasst die im Eigentum der Einwohnergemeinde Luzern stehenden
+Seegrundstücke Nr. 158 des Grundbuches Ebikon und Nr. 952 des Grundbuches LuzernStadt, rechtes Ufer.
 2
-
-Folgende Anlagen können vorbehältlich der Eigentumsrechte am See und an der geschützten Uferzone mit sichernden Auflagen und Bedingungen bewilligt werden:
-a. Landwirtschaftliche Anlagen,
-b. Quaianlagen und Bauten für deren Unterhalt sowie Anlagen zum Schutz des Ufers,
-c. Bade-, Boots- und Fischereianlagen.
-
+Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 1979 2.
 3
 
-Die Anlagen gemäss Absatz 2 müssen öffentlichen Interessen oder einem dringenden
-Bedürfnis des Eigentümers dienen. Sie dürfen die Interessen der Fischerei nicht beeinträchtigen und haben sich gut in das Landschafts- und Uferbild einzufügen.
+Es ist verboten,
+a. ausserhalb des Strandbades Ebikon im See zu baden,
+b. Gebiete mit Wasservegetation wie Schilf, Binsen oder Seerosen zu befahren, diese
+Vegetation zu entfernen oder sonstwie zu beeinträchtigen.
 
 §5
-Unterhalt
-Die baulichen Anlagen müssen gut unterhalten werden. Ungenügend unterhaltene oder
-nicht mehr benützte Anlagen sind zu beseitigen.
-§6
+
+Rudersport
+
 1
 
-Uferwege
-Bestehende Uferwege müssen erhalten werden und stets offen bleiben.
+Auf dem Rotsee darf vom 1. Mai bis 15. Oktober zu Trainingszwecken gerudert werden.
+2
+
+Ruderregatten finden im Zeitraum zwischen Anfang Juni und Ende September statt.
+Eine frühere Durchführung ist in Olympiajahren möglich, wenn es der internationale
+Sportkalender verlangt.
+3
+
+Pro Jahr dürfen maximal 4, innerhalb von vier Jahren maximal 14 Ruderregatten
+durchgeführt werden.
 
 2
 
-Die Gemeinden fördern mit Unterstützung des Staates die Anlage neuer Uferwege.
-
-4
-
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+SRL Nr. 760
 
 Nr. 711d
 
+§6
+
 3
+Fischen
+
+1
+
+Fischen ist vom Ufer aus ausserhalb der Reservatzone vom 1. Mai bis 15. Dezember
+gestattet.
+2
+
+Vorbehalten bleiben Sonderfänge im Sinn von Artikel 3 der Verordnung zum Bundesgesetz über die Fischerei vom 24. November 1993 3.
 
 §7
 
-Pflanzen- und Vogelschutz
-Jede Schädigung der Riedflora, des Schilfes und der Seerosen durch Begehen, Einschnitte, Einstellen von Booten usw. sowie die Benützung nicht bewilligter Schilflücken
-sind untersagt.
+Reservatzone
+
 1
 
+Die Reservatzone umfasst besonders wertvolle Lebensräume (Naturvorranggebiete) am
+oberen und am unteren Ende des Sees (Riedwiesen, Gehölze, Amphibienlaichgewässer).
 2
 
-…5
+In der Reservatzone sind gefährdete Tier- und Pflanzenarten möglichst vor Störungen
+zu schützen. Bestehende Beeinträchtigungen sind bei jeder sich bietenden Gelegenheit
+zu beseitigen.
 
 3
-Bäume, ausgenommen Obstbäume, und Gebüschgruppen dürfen im geschützten Gebiet
-nur mit Bewilligung der Dienststelle Landwirtschaft und Wald 6 entfernt werden. Die
-Bewilligung wird erteilt, wenn das Landschaftsbild nicht beeinträchtigt wird. 7
-4
 
-Im Pflanzen- und Vogelschutzgebiet ist es verboten, Pflanzen zu pflücken, auszugraben oder auszureissen sowie die Brut der Vögel zu stören.
-5
-
-…8
-
-6
-
-Die ordentliche landwirtschaftliche Nutzung bleibt vorbehalten.
-
-§ 89
-
-Ausnahmebewilligungen
-Ausnahmen von den Zonenvorschriften können bewilligt werden
-a. im Interesse der Schutzziele oder
-b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt
+Die Reservatzone darf, ausser für die Aufsicht und für Pflegearbeiten, nicht betreten
 werden.
+
+§8
+
+Naturschutzzone
+
 1
 
+Die Naturschutzzone umfasst wertvolle naturnahe Lebensräume für Tiere und Pflanzen
+entlang der Längsufer, extensiv genutzte Wiesen, die an die Reservatzone grenzen, sowie die Wälder am Südufer (Stampfeliwald, Schachehölzli).
 2
 
-Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom
-22. Juni 197910 (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom
-7. März 198911.
+In der Naturschutzzone sind die bestehenden wertvollen Lebensräume zu erhalten und
+durch eine bessere Vernetzung aufzuwerten.
+3
+
+Alle Nutzungen sind mit den Zielen gemäss § 1 abzustimmen.
 
 §9
-Angrenzende Gebiete
-Die Gemeinden sind verpflichtet, in den an die Sperr- und Wasserzone angrenzenden
-Gebieten die Ausführung von Bauten, die dem See- und Uferbild zur Unzierde gereichen würden, zu untersagen.
 
-5
+Verbotene Nutzungen in der Reservat- und der Naturschutzzone
 
-Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
-den §§ 7, 10 und 19 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
-7
-Fassung gemäss Änderung vom 24. Januar 1966, in Kraft seit dem 1. Februar 1966 (V XVII 12).
-8
-Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-9
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-10
-SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-11
-SRL Nr. 735
-6
+1
+
+In der Reservat- und in der Naturschutzzone sind Nutzungen verboten, die den Zielen
+gemäss § 1 entgegenstehen, insbesondere:
+a. Bauten und Anlagen zu errichten (vorbehalten bleibt § 13),
+b. die natürliche Ufer- oder Riedvegetation zu beeinträchtigen,
+c. standorttypischen Tieren und ihren Brutstätten Schaden zuzufügen,
+d. Terrainveränderungen jeder Art vorzunehmen,
+e. Dünger oder Pflanzenschutzmittel auszubringen,
+f. zu campieren oder zu zelten,
+g. abseits von bewilligten Feuerstellen Feuer zu entfachen.
+2
+
+Vorbehalten bleibt die ordentliche Nutzung der Privatgärten.
+
+3
+
+SR 923.01
 
 4
 
 Nr. 711d
 
-III. Verfahrensvorschriften
-§ 1012
+§ 10
+
+Pflege und Bewirtschaftung der Reservat- und der Naturschutzzone
+
+1
+
+Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen
+der Reservat- und der Naturschutzzone. Die Dienststelle Landwirtschaft und Wald kann
+mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
+
+2
+
+Die Riedflächen sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen dürfen
+zwei- bis dreimal pro Jahr gemäht werden. Riedflächen dürfen frühestens am 15. September, extensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das Schnittgut
+ist bis 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung mit der
+Dienststelle Landwirtschaft und Wald, gelten die darin festgelegten Schnittintervalle
+und -zeitpunkte.
+3
+
+Zusätzliche Pflegemassnahmen sind an den Zielen gemäss § 1 orientiert und in
+Absprache mit der Dienststelle Landwirtschaft und Wald zulässig. Wird die Pflege vernachlässigt, kann die zuständige kantonale Behörde Ersatzmassnahmen treffen.
+
+§ 11
+1
+
+Landschaftsschutzzone
+Die Landschaftsschutzzone umfasst den Grüngürtel am Nordufer des Rotsees.
+
+2
+
+In der Landschaftsschutzzone ist der Gesamtcharakter der Seelandschaft zu wahren.
+Die ortstypischen Landschaftselemente wie Wiesen, Wälder, Gräben, Molasseaufschlüsse, Hecken, Einzelbäume, Obstgärten, Bach- und Feldgehölze sind in ihrer natürlichen
+Eigenart zu erhalten und so weit wie möglich zu fördern.
+3
+
+Die Funktionen der Landwirtschaftszone bleiben gewährleistet.
+
+4
+
+Zulässig sind zonenkonforme Bauten und Anlagen im Sinn von Artikel 16a Absätze
+1 und 2 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 4, sofern sie auf
+einen Standort im Schutzgebiet angewiesen sind. Bauten und Anlagen haben sich gut in
+die bauliche und landschaftliche Umgebung einzugliedern. Sie sind verboten, wenn sie
+durch ihre Grösse, Proportion, Gestaltung, Form oder Farbe die See- oder Kulturlandschaft beeinträchtigen oder wenn sie erhebliche ökologische Störungen verursachen.
+
+§ 12
+
+Erholungszone
+
+1
+
+In der Erholungszone können die Gemeinden in ihrer Nutzungsplanung Bauten und
+Anlagen vorsehen, die der Öffentlichkeit zur Benützung des Sees und seiner Ufer dienen.
+2
+Bauten und Anlagen haben sich in die landschaftliche Umgebung einzugliedern und
+dürfen die Uferlandschaft nicht beeinträchtigen.
+3
+
+Nutzungen haben so zu erfolgen, dass die Ziele gemäss § 1 nicht beeinträchtigt werden.
+
+4
+
+SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 711d
+
+5
+
+2. Vorschriften für alle Zonen
+§ 13
+
+Bauten und Anlagen
+Zulässig sind Einrichtungen für den Rudersport und für die Erholungsnutzung, soweit
+sie den anderen Zielen gemäss § 1 nicht widersprechen.
+1
+
+2
+
+Bestehende Bauten und Anlagen sind in ihrem Bestand geschützt. Ungenügend unterhaltene und nicht mehr benützte Anlagen sind zu beseitigen.
+3
+
+Die Erstellung und der Ausbau der Eisenbahninfrastruktur sind im Rahmen der Eisenbahngesetzgebung zulässig.
+
+§ 14
+
+Gehölze
+
+1
+
+Der Schutz, die Nutzung und die Pflege der Gehölze richten sich nach den Bestimmungen der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen
+vom 19. Dezember 1989 5.
+2
+
+Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle
+Landwirtschaft und Wald. Im Wald ist der Revierförster oder die Revierförsterin zuständig.
+3
+
+Für Pflanzungen sind einheimische, standortgerechte Baum- und Straucharten zu verwenden.
+
+§ 15
+
+Massnahmen
+Die Dienststelle Landwirtschaft und Wald bestimmt die zur Erreichung der Ziele gemäss § 1 erforderlichen Schutz-, Ersatz- und Wiederherstellungsmassnahmen. Sie fördert insbesondere die Wiederherstellung der natürlichen Ried- und Ufervegetation und
+anderer naturnaher und standortgerechter Lebensräume für Tiere und Pflanzen.
+1
+
+2
+
+Die Schweizerische Vogelwarte Sempach überwacht die Vogelbestände im Schutzgebiet.
+
+5
+
+SRL Nr. 717
+
+6
+
+Nr. 711d
+
+3. Ausnahmebewilligungen
+§ 16
+
+Voraussetzungen
+Ausnahmen von den Zonenvorschriften können bewilligt werden
+a. im Interesse der Ziele gemäss § 1 oder
+b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Ziele gemäss § 1 dürfen nicht wesentlich beeinträchtigt werden.
+1
+
+2
+
+Vorbehalten bleiben Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999 6,
+strengere Vorschriften des Bundes über Amphibienlaichgebiete von nationaler Bedeutung 7, die Artikel 24 ff. des Bundesgesetzes über die Raumplanung sowie die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989 8.
+
+§ 17
 
 Zuständigkeit
 Zuständig ist
-a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungsund Bauverordnung vom 27. November 200113,
-b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
+a. für raumplanungsrechtliche Ausnahmebewilligungen die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation,
+b. für Baubewilligungen die zuständige Gemeindebehörde,
+c. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
+
+III. Widerhandlungen
+§ 18
+
+Strafbestimmungen
+
 1
 
-2
-Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 196614 entscheidet die Dienststelle
-Landwirtschaft und Wald.
-
-§§ 11–1615
-
-IV. Strafbestimmungen 16
-§ 1717
-§ 1818
-1
-
-Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe
-bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist
-die Strafe Busse bis 40 000 Franken. 19
+Wer vorsätzlich und ohne Berechtigung ein durch diese Verordnung geschütztes
+Objekt zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über
+den Natur- und Landschaftsschutz vom 18. September 1990 9 mit Freiheitsstrafe bis zu
+einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig
+handelt, ist die Strafe Busse bis 40 000 Franken.
 2
 
-Wer gegen die Vorschriften in den §§ 4 Absatz 1, 6 Absatz 1 und 7 Absätze 1, 3 und 4
-verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
+Wer die Vorschriften der §§ 4 Absatz 3, 5, 6, 7 Absatz 3, 9, 10 Absätze 2 und 3, 11
+Absatz 2, 14 Absätze 2 und 3 verletzt, wird gemäss § 53 Absatz 2 des Gesetzes über den
+Natur- und Landschaftsschutz mit Busse bis 20 000 Franken, in leichten Fällen bis 5000
+Franken bestraft.
 
-12
+6
 
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-SRL Nr. 736
-14
-SR 451
-15
-Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-16
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-17
-Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-18
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-19
-Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-13
+SR 101
+Vgl. die eidgenössische Amphibienlaichgebiete-Verordnung vom 15. Juni 2001, SR 451.34.
+SRL Nr. 735
+9
+SRL Nr. 709a
+7
+8
 
 Nr. 711d
 
-5
+7
 
-V. Übergangs- und Schlussbestimmungen
-§ 1920
+IV. Schlussbestimmungen
+§ 19
 
-Bestandesaufnahme
-Die Dienststelle Landwirtschaft und Wald führt ein Verzeichnis der bewilligungspflichtigen Anlagen und nimmt den Bestand der geschützten Bäume und Gebüschgruppen und
-des Schilfgürtels mit den bestehenden Schneisen auf.
+Aufhebung eines Erlasses
+
+Die Verordnung zum Schutze des Rotsees und seiner Ufer vom 9. November 1964 10
+wird aufgehoben.
 
 § 20
-Ausserkraftsetzung von Vorschriften
-Mit dem Inkrafttreten dieser Verordnung werden die widersprechenden Bestimmungen
-des Bau- und Zonenreglementes der Gemeinde Ebikon 21 aufgehoben.
-§ 21
 
 Inkrafttreten
-Diese Verordnung tritt auf den 16. November 1964 in Kraft und ist auf hängige Bewilligungsverfahren anzuwenden. Sie ist zu veröffentlichen.
 
-Luzern, 9. November 1964
+Die Verordnung tritt am 1. Juni 2013 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 30. April 2013
 Im Namen des Regierungsrates
-Der Schultheiss: Leu
-Der Staatsschreiber-Stellvertreter: Krieger
+Der Präsident: Guido Graf
+Der Staatsschreiber: Lukas Gresch-Brunner
 
-20
-21
+10
 
-Fassung gemäss Änderung vom 24. Januar 1966, in Kraft seit dem 1. Februar 1966 (V XVII 12).
-V XV 778
+V XVI 903 (SRL Nr. 711d)
