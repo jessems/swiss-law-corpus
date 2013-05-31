@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "228"
 title: "Verordnung über die Grundbuchgebühren"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55824/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/55825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10515"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 228
 Verordnung
 über die Grundbuchgebühren
 (Grundbuchgebührentarif)
-vom 12. April 2005 * (Stand 1. Januar 2007)
+vom 12. April 2005* (Stand 1. Juni 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 954 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
@@ -262,7 +262,6 @@ Die Löschung ist gebührenfrei.
 Selbständiges und dauerndes Baurecht
 Für die Eintragung eines selbständigen und dauernden Baurechts
 wird die Hälfte der Gebühr gemäss § 2 bezogen, mindestens aber
-Grundlage für die Berechnung bildet die vereinbarte Gegenleistung. Bei zeitlich wiederkehrenden Leistungen wird die Gebühr
 
 SR 211.432.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
@@ -281,49 +280,21 @@ Nr. 228
 3.
 4.
 
-von der Summe der Entschädigungen, jedoch höchstens vom
-zwanzigfachen Betrag einer Jahresleistung berechnet.
-Wird ein Gebäude durch den Baurechtgeber oder die Baurechtgeberin mitveräussert, so ist zusätzlich die Gebühr für die Eigentumsänderung gemäss § 2 geschuldet, soweit diese nicht nach Ziffer 1 erhoben wurde.
-Für die Verlängerung eines Baurechts wird die Gebühr analog den
-obigen Ansätzen berechnet.
-Für die Löschung oder Änderung eines Baurechts beträgt die Gebühr
-Eintragung und Löschung von Grundpfandrechten
-Für die Eintragung eines Grundpfandrechts beträgt die Gebühr
-der Pfandsumme, mindestens aber
-Für die Eintragung der Erhöhung der Pfandsumme wird die Gebühr gemäss Ziffer 1 bezogen.
-Die Löschung ist gebührenfrei.
-Bei der Umwandlung einer Pfandart in eine andere, bei der Auswechslung der Pfandforderung und bei der Pfandrechtserneuerung
-beträgt die Gebühr
-der Pfandsumme, mindestens aber
-
 §9
-
-Verschiedene Verrichtungen bei Grundpfandrechten
-
 1.
-
-Für die Eintragung einer leeren Pfandstelle beträgt die Gebühr
-Entsteht eine leere Pfandstelle von Gesetzes wegen infolge Löschung oder Verminderung des Vorganges, ist die Eintragung gebührenfrei.
-Für die Aufteilung von Pfandrechten beträgt die Gebühr je
-Grundlage für die Berechnung bilden die neuen Eintragungen.
-Für die Zusammenlegung von Pfandrechten beträgt die Gebühr:
-– Beträge bis Fr. 20 000.– gebührenfrei,
-– Beträge über Fr. 20000.– je Pfandrecht
-Die Gebühr berechnet sich von der höheren Anzahl anrechenbarer
-Pfandpositionen, beträgt aber mindestens
-für jede Neueintragung.
-Für die Reduktion der Pfandsumme, die Änderung des Zinsfusses,
-die Eintragung oder die Änderung einer Bemerkung zu den
-Grundpfandeinträgen, sofern sie nicht die Folge eines Grundbucheintrages sind, beträgt die Gebühr je
-Bei der Pfandverlegung beträgt die Gebühr für jedes Pfandrecht
-Beim Pfandaustausch, bei der Pfandeinsetzung und bei der Verteilung der Pfandhaft beträgt die Gebühr für jedes Pfandrecht
 
 2.
 3.
 
 4.
 
-5.
+Grundlage für die Berechnung bildet die vereinbarte Gegenleistung. Bei zeitlich wiederkehrenden Leistungen wird die Gebühr
+von der Summe der Entschädigungen, jedoch höchstens vom
+zwanzigfachen Betrag einer Jahresleistung berechnet.
+Wird ein Gebäude durch den Baurechtgeber oder die Baurechtgeberin mitveräussert, so ist zusätzlich die Gebühr für die Eigentumsänderung gemäss § 2 geschuldet, soweit diese nicht nach Ziffer 1 erhoben wurde.
+Für die Verlängerung eines Baurechts wird die Gebühr analog den
+obigen Ansätzen berechnet.
+Für die Löschung oder Änderung eines Baurechts beträgt die Gebühr
 
 Fr.
 
@@ -356,16 +327,34 @@ Fr.
 30.–
 
 Fr.
-Fr.
 
 30.–
-30.–
 
-Fr.
-
-30.–
+Eintragung und Löschung von Grundpfandrechten
+Für die Eintragung eines Grundpfandrechts beträgt die Gebühr
+der Pfandsumme, mindestens aber
+Für die Eintragung der Erhöhung der Pfandsumme wird die Gebühr gemäss Ziffer 1 bezogen.
+Die Löschung ist gebührenfrei.
+Bei der Umwandlung einer Pfandart in eine andere, bei der Auswechslung der Pfandforderung und bei der Pfandrechtserneuerung
+beträgt die Gebühr
+der Pfandsumme, mindestens aber
+Verschiedene Verrichtungen bei Grundpfandrechten
+Für die Eintragung einer leeren Pfandstelle beträgt die Gebühr
+Entsteht eine leere Pfandstelle von Gesetzes wegen infolge Löschung oder Verminderung des Vorganges, ist die Eintragung gebührenfrei.
+Für die Aufteilung von Pfandrechten beträgt die Gebühr je
+Grundlage für die Berechnung bilden die neuen Eintragungen.
+Für die Zusammenlegung von Pfandrechten beträgt die Gebühr:
+– Beträge bis Fr. 20 000.– gebührenfrei,
+– Beträge über Fr. 20000.– je Pfandrecht
+Die Gebühr berechnet sich von der höheren Anzahl anrechenbarer
+Pfandpositionen, beträgt aber mindestens
+für jede Neueintragung.
+Für die Reduktion der Pfandsumme, die Änderung des Zinsfusses,
+die Eintragung oder die Änderung einer Bemerkung zu den
+Grundpfandeinträgen, sofern sie nicht die Folge eines Grundbucheintrages sind, beträgt die Gebühr je
 
 Nr. 228
+5.
 6.
 7.
 8.
@@ -383,10 +372,10 @@ Nr. 228
 2.
 3.
 
-4.
-
 5
 
+Bei der Pfandverlegung beträgt die Gebühr für jedes Pfandrecht
+Beim Pfandaustausch, bei der Pfandeinsetzung und bei der Verteilung der Pfandhaft beträgt die Gebühr für jedes Pfandrecht
 Für Rang- und/oder Vorgangsänderungen beträgt die Gebühr für
 jedes Pfandrecht
 Für die Pfandvermehrung oder die Pfandentlassung beträgt die
@@ -401,6 +390,14 @@ Titels inbegriffen.
 Für die Änderung der Rangfolge zwischen Grundpfandrechten einerseits und Dienstbarkeiten oder Grundlasten andererseits wird
 eine Gebühr von
 erhoben.
+
+Fr.
+
+30.–
+
+Fr.
+
+30.–
 
 Fr.
 
@@ -449,16 +446,8 @@ Fr.
 20.–
 
 Fr.
-Fr.
-Fr.
 
 50.–
-10.–
-300.–
-
-Fr.
-
-10.–
 
 Pfandtitel
 Für die Ausfertigung eines Schuldbriefes beträgt die Gebühr
@@ -476,15 +465,12 @@ die Gebühr
 Für die Vormerkung einer Verfügungsbeschränkung oder einer
 vorläufigen Eintragung (Art. 960 und 961 ZGB) sowie deren Änderung beträgt die Gebühr
 Für die Eintragung oder Änderung der übrigen Vormerkungen beträgt die Gebühr
-Für jedes weitere Grundstück wird ein Zuschlag von
-erhoben, höchstens jedoch insgesamt
-Sind mehrere Personen als Vormerkungsberechtigte vorzumerken,
-wird für die zweite und jede weitere Person ein Zuschlag von
 
 6
 
 Nr. 228
 
+4.
 5.
 
 § 12
@@ -505,6 +491,10 @@ Nr. 228
 
 3.
 
+Für jedes weitere Grundstück wird ein Zuschlag von
+erhoben, höchstens jedoch insgesamt
+Sind mehrere Personen als Vormerkungsberechtigte vorzumerken,
+wird für die zweite und jede weitere Person ein Zuschlag von
 erhoben.
 Die Löschung einer Vormerkung ist gebührenfrei.
 Anmerkungen
@@ -513,6 +503,16 @@ Gebühr
 Für jedes weitere Grundstück wird ein Zuschlag von
 erhoben, höchstens jedoch insgesamt
 Die Löschung einer Anmerkung ist gebührenfrei.
+
+Fr.
+Fr.
+
+10.–
+300.–
+
+Fr.
+
+10.–
 
 Fr.
 Fr.
@@ -556,8 +556,6 @@ zu entrichten.
 Für Teilauszüge wird die Gebühr anteilsmässig bezogen.
 Für Schreiben, Bescheinigungen und Kopien beträgt
 die Gebühr je nach Zeit- und Materialaufwand
-Mitteilungen und Auskünfte, welche die kantonalen
-Amtsstellen und die Gemeinden für die Erledigung ihrer Aufgaben benötigen, sind gebührenfrei.
 
 Fr. 20.– bis Fr. 1000.–
 Fr.
@@ -574,16 +572,16 @@ Fr. 10.– bis Fr.
 
 Nr. 228
 
+7
+
+Mitteilungen und Auskünfte, welche die kantonalen
+Amtsstellen und die Gemeinden für die Erledigung ihrer Aufgaben benötigen, sind gebührenfrei.
+
 § 15
 1.
 2.
 
-§ 16
-1
-
-7
 Aufbewahrung von Geld und Pfandtiteln
-
 Für den Einzug, die Aufbewahrung und die Ablieferung von Geldern (inbegriffen Titelablösungen) beträgt die Gebühr
 des betreffenden Betrages.
 Für den Einzug oder die Aufbewahrung eines Pfandtitels oder einer Inhaberobligation beträgt die Gebühr je
@@ -594,11 +592,14 @@ Fr.
 
 5.–
 
-Auslagen, Spesen und Mahngebühren
+§ 16
+1
 
+Auslagen, Spesen und Mahngebühren
 Direkte Auslagen, wie Porto, Telefon und Ähnliches, sind besonders zu vergüten.
 
 2
+
 Bei amtlichen Verrichtungen ausserhalb des Büros werden den Parteien die Auslagen
 in Rechnung gestellt.
 3
@@ -617,30 +618,32 @@ Beschwerde
 
 1
 
-Gegen die Berechnung der Gebühren und Auslagen kann innert 30 Tagen seit der Mitteilung beim Obergericht Beschwerde geführt werden.
+Gegen die Berechnung der Gebühren und Auslagen kann innert 30 Tagen seit der Mitteilung beim Kantonsgericht 7 Beschwerde geführt werden.
 2
 Bei der Mitteilung der Gebührenrechnung sind die Beschwerdeinstanz und die Beschwerdefrist anzugeben.
 
 § 19
 
 Gebührenfreiheit
-
-1
-
 Keine Gebühren sind zu beziehen:
 a. für Eintragungen, die mit Bodenverbesserungen oder mit Bodenaustausch zum Zwecke der Abrundung landwirtschaftlicher Betriebe zusammenhängen (Art. 954 Abs. 2
 ZGB),
 b. für Eintragungen, die infolge einer Kantonsgrenzenregulierung notwendig werden,
 c. für Änderungen aufgrund einer amtlichen Mitteilung wie Umkartierungen, Gebäudeversicherungsnummern, Schatzungen usw.
-2
+1
 
-Bei einer Enteignung nach eidgenössischem Recht dürfen für den Eigentumsübergang
-nur Kanzleigebühren (Ersatz der Auslagen, Schreibgebühren sowie ein mässiges Entgelt
-für die Überprüfung der Anmeldung) bezogen werden.
+7
+
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 
 8
 
 Nr. 228
+
+2
+Bei einer Enteignung nach eidgenössischem Recht dürfen für den Eigentumsübergang
+nur Kanzleigebühren (Ersatz der Auslagen, Schreibgebühren sowie ein mässiges Entgelt
+für die Überprüfung der Anmeldung) bezogen werden.
 
 § 20
 
@@ -649,11 +652,11 @@ Schlussbestimmungen
 1
 
 Die Verordnung über die Grundbuchgebühren (Grundbuchgebührentarif) vom
-17. März 1992 7 wird aufgehoben.
+17. März 1992 8 wird aufgehoben.
 2
 
 Für die vor dem 1. Mai 2005 erfolgten Anmeldungen gilt die Verordnung über die
-Grundbuchgebühren (Grundbuchgebührentarif) vom 17. März 1992 8.
+Grundbuchgebühren (Grundbuchgebührentarif) vom 17. März 1992 9.
 3
 
 Die Verordnung tritt am 1. Mai 2005 in Kraft. Sie ist zu veröffentlichen.
@@ -663,8 +666,8 @@ Im Namen des Regierungsrates
 Der Schultheiss: Max Pfister
 Der Staatsschreiber: Viktor Baumeler
 
-7
 8
+9
 
 G 1992 113 (SRL Nr. 228)
 G 1992 113 (SRL Nr. 228)
