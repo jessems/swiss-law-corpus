@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118595/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/118612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -844,7 +844,7 @@ Gerzensee
 
 Gerzensee
 
-Grafenried-Fraubrunnen
+Grafenried [Fassung vom 11. 3. 2013]
 
 Fraubrunnen
 Grafenried
@@ -1309,5 +1309,9 @@ Unterseen
 Anhang 2
 6.6.2012 GRB
 BAG 12–88, in Kraft am 1. 1. 2013
+Änderungen
+11.3.2013 GRB
 
 Unterseen
+
+BAG 13–37, in Kraft am 1. 6. 2013
