@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "29"
 title: "Gesetz über die Geoinformation und die amtliche Vermessung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/55185/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/55186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10389"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ Nr. 29
 Gesetz
 über die Geoinformation und die amtliche
 Vermessung (Geoinformationsgesetz)
-vom 8. September 2003* (Stand 1. Januar 2008)
+vom 8. September 2003* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10.
-Dezember 1907 1,
+gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom
+10. Dezember 1907 1,
 nach Einsicht in die Botschaft des Regierungsrates vom 20. Dezember 2002 2,
 beschliesst:
 
@@ -99,6 +99,7 @@ Vollzug des Bundesrechts und dieses Gesetzes notwendig sind.
 
 Er bezeichnet die zuständigen kantonalen Behörden und regelt die Nachführungskreise.
 Er überträgt die Führung solcher Kreise Privaten. Die Führung eines Nachführungskreises kann der Dienststelle gemäss § 6 vorbehalten werden.
+
 3
 
 Er erlässt Datenmodelle für die amtliche Vermessung und für die Bestandteile des kantonalen Datensatzes.
@@ -141,6 +142,7 @@ Zuständige kantonale Dienststelle
 Die vom Regierungsrat in der Verordnung als zuständig bezeichnete kantonale Dienststelle, im Folgenden Dienststelle genannt, verwaltet kantonale raumbezogene Daten. Sie
 leitet, koordiniert und überwacht die Arbeiten betreffend die Geoinformation und die
 amtliche Vermessung.
+
 2
 Sie sorgt für eine kostengünstige Beschaffung und Vermittlung raumbezogener Daten
 und eine optimale Nutzung vorhandener Ressourcen. Sie koordiniert die Datenverwaltung und den Austausch raumbezogener Daten mit dem Bund, den Kantonen, den Gemeinden und Dritten. Sie sorgt für die Qualitätssicherung und die Sicherheit der Daten.
@@ -179,7 +181,6 @@ Dienstleistungen
 
 Die Dienststelle kann Dienstleistungen für Gemeinden und Dritte erbringen. Sie stellt
 dafür grundsätzlich auf der Basis der Vollkosten Rechnung.
-
 2
 
 Der Regierungsrat regelt das Nähere. Er kann auch marktgerechte Preise vorsehen.
@@ -192,6 +193,7 @@ Verknüpfung raumbezogener Daten
 
 Raumbezogene Daten dürfen in einem geografischen Informationssystem miteinander
 verknüpft werden, wenn öffentliche Interessen, insbesondere der Schutz der Polizeigüter, dies gebieten.
+
 2
 
 Besteht die Gefahr, dass durch Verknüpfungen von Daten Personen ohne grösseren
@@ -260,7 +262,6 @@ geografischen Informationssystems. Die Bewilligung wird erteilt, wenn nachgewies
 wird, dass die notwendigen Sicherheitsvorkehren getroffen sind, der Bestand der Daten
 nicht gefährdet ist sowie keine Personendaten enthalten sind. Die Dienststelle kann die
 Bewilligung mit Auflagen und Bedingungen verbinden.
-
 3
 
 Personen, die raumbezogene Daten entgegen den Bedingungen und Auflagen oder
@@ -325,7 +326,6 @@ Datensatz für raumbezogene Daten
 Das kantonale GIS enthält einen kantonalen Datensatz für raumbezogene Daten, bestehend aus
 a. den Daten der amtlichen Vermessung und
 b. raumbezogenen Daten der kantonalen Verwaltungsorgane.
-
 2
 Das kantonale GIS kann raumbezogene Daten der Gemeinden und Dritter enthalten.
 Diese bleiben unter Vorbehalt einer anders lautenden vertraglichen Vereinbarung über
@@ -339,7 +339,6 @@ Der Regierungsrat regelt das Nähere.
 Einsichtnahme, Bezug von Daten, Zugriff auf Daten
 Die Daten des kantonalen GIS stehen den kantonalen Verwaltungsorganen, den Gemeinden und Dritten zur Einsichtnahme, zum Bezug sowie für den direkten Zugriff zur
 Verfügung. Vorbehalten bleiben die §§ 10–12 sowie die Regelungen des Datenschutzes.
-
 1
 
 2
@@ -390,6 +389,7 @@ Schutzrechte an GIS-Datenbanken
 1
 
 Schutzrechte, die bei der Bearbeitung und Nachführung von GIS-Datenbanken entstehen, gehen an das Gemeinwesen über, welches Inhaber einer Datensammlung ist.
+
 2
 Das jeweilige Gemeinwesen kann die Verwendung und Verwertung seiner eigenen
 GIS-Datenbanken und -Grundlagen zu gewerblichen Zwecken und für Veröffentlichungen bewilligen.
@@ -474,7 +474,6 @@ Die entsprechenden Beschlüsse der Gemeinden können innert 20 Tagen seit Beschl
 4
 
 Der Regierungsrat genehmigt die Grenzbereinigungen und entscheidet in streitigen Fällen.
-
 5
 
 Der Regierungsrat regelt das Nähere.
@@ -588,7 +587,6 @@ Benützungsgebühr für die Werke der amtlichen Vermessung
 1
 
 Für die Benützung der Werke und die übrigen Aufwendungen der amtlichen Vermessung erhebt der Kanton im Rahmen der Nachführungskosten als Zuschlag Pauschalgebühren.
-
 2
 
 Der Regierungsrat regelt das Nähere.
@@ -650,7 +648,8 @@ Soweit das Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem G
 
 Rechtsmittel
 Gegen Entscheide nach den §§ 6 Absatz 5, 10, 12, 24 Absatz 2, 26 Absatz 4, 27 Absatz
-3 und 28 dieses Gesetzes und gegen Einspracheentscheide über Gebühren ist die Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+3 und 28 dieses Gesetzes und gegen Einspracheentscheide über Gebühren ist die Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) an das Kantonsgericht 10 zulässig. Dem
+Kantonsgericht steht auch die Ermessenskontrolle zu.
 
 § 39
 
@@ -658,20 +657,21 @@ Verletzung von Schutzrechten
 
 1
 
-Mit Busse 10 wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig
+Mit Busse 11 wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig
 a. unter einer falschen oder einer andern als der vom Inhaber oder der Inhaberin der
 Daten bestimmten Bezeichnung verwendet,
 b. veröffentlicht oder ändert,
 c. zur Schaffung einer GIS-Datenbank zweiter Hand verwendet,
 d. auf irgendeine Weise herstellt, anbietet, veräussert oder sonst wie verbreitet.
-
 8
 
 SRL Nr. 680
 SRL Nr. 40
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+11
 Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit
 dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-
 9
 
 10
@@ -682,7 +682,7 @@ Nr. 29
 
 2
 
-Mit Busse 11 wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der
+Mit Busse 12 wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der
 in seinem Besitz befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten
 GIS-Datenbanken anzugeben.
 
@@ -691,20 +691,20 @@ VI. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Das Dekret über die Grundbuchvermessung vom 18. Februar 1930 12 wird aufgehoben.
+Das Dekret über die Grundbuchvermessung vom 18. Februar 1930 13 wird aufgehoben.
 
 § 41
 
 Änderung von Erlassen
 
 Folgende Erlasse werden geändert:
-a. Enteignungsgesetz vom 29. Juni 1970 13
+a. Enteignungsgesetz vom 29. Juni 1970 14
 § 88 Absatz 2d (neu)
 2
 Vorbehalten bleiben:
 d. § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003.
 b. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November
-2000 14
+2000 15
 § 107 Absatz 2
 wird aufgehoben.
 
@@ -727,16 +727,16 @@ Bei im Gang befindlichen Vermessungen gelten für die Kostentragung die im Zeitp
 Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes nicht erledigten Mutationen ist
 das neue Recht anwendbar, insbesondere auch hinsichtlich der Kosten, des Pfandrechts
 und der Ersatzvornahme.
-11
+12
 
 Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit
 dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
 G XI 187 (SRL Nr. 240)
-13
-SRL Nr. 730
 14
+SRL Nr. 730
+15
 SRL Nr. 200
-12
+13
 
 Nr. 29
 
@@ -752,13 +752,13 @@ widersprechen.
 
 Inkrafttreten
 
-Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum 15.
+Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum 16.
 
 Luzern, 8. September 2003
 Im Namen des Grossen Rates
 Der Präsident: Räto Camenisch
 Der Staatsschreiber: Viktor Baumeler
 
-15
+16
 
 Die Referendumsfrist lief am 12. November 2003 unbenützt ab (K 2003 2871).
