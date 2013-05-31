@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.65"
 title: "LOI sur le cadastre géologique"
 lang: "fr"
-version: "2008-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/07db2462-1a5f-40a4-af3e-e8e416fcf07c/html"
+version: "2013-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.65?id=d8637aa3-ec6d-4c83-a151-8ff69fa175ad"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24186"
 format: "portal-html"
 ---
@@ -45,7 +45,7 @@ décrète
 
 ###### Art. 3 Autorité compétente[^1]
 
-<sup>1</sup> Le département en charge de l'information sur le territoire (ci-après : le département) assure la constitution et la tenue du cadastre.
+<sup>1</sup> Le département en charge du cadastre (ci-après : le département)[^2] assure la constitution et la tenue du cadastre.
 
 # Chapitre II Mise en oeuvre
 
@@ -121,7 +121,7 @@ décrète
 
 <sup>1</sup> Celui qui contrevient à la présente loi ou à ses mesures d'exécution est passible d'une amende jusqu'à dix mille francs.
 
-<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^2] .
+<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^3] .
 
 # Chapitre IV Disposition finale
 
@@ -130,5 +130,5 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte, conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Historique: Modif. 1 du 26.03.2013 (Modification Al. 1; entrée en vigueur au 01.06.2013)
-[^2]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^3]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
