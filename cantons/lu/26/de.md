@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "26"
 title: "Informatikgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55672/de"
+version: "2013-06-01"
+source: "https://www.lexfind.ch/tolv/55673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10489"
 format: "pdf"
 ---
 
 Nr. 26
 Informatikgesetz
-vom 7. März 2005* (Stand 1. Januar 2007)
+vom 7. März 2005* (Stand 1. Juni 2013)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 27. Januar 2004 1,
@@ -37,7 +37,6 @@ sowie die Universität.
 
 Für die in Absatz 1 ausgenommenen Stellen und für andere vom Regierungsrat durch
 Verordnung bezeichnete Stellen gelten die Teile I, II und VI. Der Teil V ist für sie anwendbar, soweit sie Informatikmittel des Kantons Luzern benutzen.
-
 3
 
 Für die Gemeinden gelten die Teile I, II und VI.
@@ -145,12 +144,16 @@ geregelt sind,
 b. ausreichende Massnahmen zur Verhinderung von Persönlichkeitsverletzungen getroffen werden,
 c. die praktische Umsetzung einer Datenbearbeitung vor Inkrafttreten eines formellen
 Gesetzes zwingend eine Testphase erfordert und
-d. die Zustimmung des zuständigen obersten Gerichtes vorliegt für den Fall, dass an
-der zentralen Datenbank ausschliesslich Organe des kantonalen Gerichtswesens beteiligt sind.
+d. die Zustimmung des Kantonsgerichtes 3 vorliegt für den Fall, dass an der zentralen
+Datenbank ausschliesslich Organe des kantonalen Gerichtswesens beteiligt sind.
 4
-
 Wird eine zentrale Datenbank gestützt auf eine Bewilligung gemäss Absatz 3 betrieben, orientieren die an der zentralen Datenbank angeschlossenen Organe den Regierungsrat jährlich über den Stand der Projektarbeiten und über die Notwendigkeit der
 Weiterführung des Betriebs.
+
+3
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurden in den §§ 5 und 17 die Bezeichnungen «zuständiges oberstes Gericht» und
+«oberste Gerichte» durch «Kantonsgericht» ersetzt.
 
 4
 
@@ -229,11 +232,9 @@ beteiligten Organe und die entsprechenden Datensammlungen sowie der Betreiber au
 die Rechtsgrundlage, den Zweck, die Mittel und Verfahren des Bearbeitens, die Art und
 Herkunft der Personendaten und deren regelmässige Empfänger sowie über das Vorhandensein und den Aufbewahrungsort von Kopien.
 2
-
 In der Publikation sind ferner die Kontrollrechte jeder Person sowie die zuständigen
 Aufsichtsstellen für den Datenschutz gemäss diesem Gesetz und dem Datenschutzgesetz
 anzugeben.
-
 3
 Die zuständige Aufsichtsstelle für den Datenschutz führt ein Register über die Datenwarenhäuser. Das Register enthält die Angaben gemäss Absatz 1.
 
@@ -290,6 +291,7 @@ Die Auslagerung von Informatikdienstleistungen ist zulässig, sofern die Vorschr
 über den Datenschutz sowie die Bestimmungen dieses Gesetzes eingehalten werden. Die
 finanzrechtlichen Vorschriften bleiben vorbehalten.
 2
+
 Die Auslagerung setzt eine schriftliche Vereinbarung voraus, die mindestens folgende
 Punkte regelt:
 a. Inhalt der Dienstleistung,
@@ -354,13 +356,12 @@ Organisationsstruktur
 
 Die Informatikorganisation des Kantons Luzern besteht aus der Konzerninformatik und
 der Departementsinformatik.
-
 2
 
 Der Regierungsrat bezeichnet die Organe der Informatik und bestimmt deren grundsätzliche Aufgaben, Funktionen und Zuständigkeiten.
 3
 Die Departementsinformatik ist unter Berücksichtigung der strategischen Vorgabe der
-Konzerninformatik Sache der Departemente, der Staatskanzlei sowie der obersten Gerichte.
+Konzerninformatik Sache der Departemente, der Staatskanzlei sowie des Kantonsgerichtes.
 
 V. Informatiksicherheit
 § 18
@@ -444,7 +445,6 @@ Zuständige Behörde
 1
 
 Der Regierungsrat bestimmt die zuständige Behörde gemäss § 5 Absatz 2 und § 14 Absatz 2.
-
 2
 
 In den Gemeinden bestimmt der Gemeinderat die zuständige Behörde.
@@ -453,14 +453,14 @@ In den Gemeinden bestimmt der Gemeinderat die zuständige Behörde.
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang 3 geändert:
-a. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 4,
-b. Gesetz über die Kantonspolizei vom 27. Januar 1998 5.
+Folgende Erlasse werden gemäss Anhang 4 geändert:
+a. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 5,
+b. Gesetz über die Kantonspolizei vom 27. Januar 1998 6.
 
 § 23
 
 Strafen und Massnahmen
-Wer die Vorschriften der §§ 4 Absatz 3, 6 Absatz 4, 10 Absatz 1 und 15 Absatz 1 verletzt, wird mit Busse bis 5000 Franken bestraft. 6
+Wer die Vorschriften der §§ 4 Absatz 3, 6 Absatz 4, 10 Absatz 1 und 15 Absatz 1 verletzt, wird mit Busse bis 5000 Franken bestraft. 7
 
 1
 
@@ -477,20 +477,20 @@ Der oder die Beauftragte für den Datenschutz organisiert den Datenschutzunterri
 Dieser kann durch Dritte erteilt werden.
 5
 
-3
+4
 
-Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 7.
+Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 8.
 
 Die Erlassänderungen, die der Grosse Rat am 7. März 2005 zusammen mit dem Informatikgesetz beschlossen hat, bilden gemäss § 22 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Mai 2005 in der Gesetzessammlung veröffentlicht wurde (G 2005 96). Bei der
 vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-4
-SRL Nr. 38
 5
-SRL Nr. 350
+SRL Nr. 38
 6
+SRL Nr. 350
+7
 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
 Kraft seit dem 1. Januar 2007 (G 2006 277).
-7
+8
 SR 311.0
 
 10
@@ -500,13 +500,13 @@ SR 311.0
 Nr. 26
 Inkrafttreten
 
-Das Gesetz tritt am 1. Juli 2005 in Kraft. Es unterliegt dem fakultativen Referendum 8.
+Das Gesetz tritt am 1. Juli 2005 in Kraft. Es unterliegt dem fakultativen Referendum 9.
 
 Luzern, 7. März 2005
 Im Namen des Grossen Rates
 Die Präsidentin: Bernadette Schaller-Kurmann
 Der Staatsschreiber: Viktor Baumeler
 
-8
+9
 
 Die Referendumsfrist lief am 11. Mai 2005 unbenützt ab (K 2005 1198).
