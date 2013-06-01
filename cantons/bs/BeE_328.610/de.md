@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 328.610"
 title: "Reglement betreffend die Zahnpflege bei Kindern"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/22455/de"
+version: "2013-06-02"
+source: "https://www.lexfind.ch/tolv/22461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5120"
 format: "pdf"
 ---
@@ -14,133 +14,141 @@ Zahnpflegereglement
 BeE 328.610
 
 Reglement betreffend die Zahnpflege bei Kindern
-(Zahnpflegereglement).
-Vom 24. Januar 1995 (Stand 1. Januar 1995)
+(Zahnpflegereglement)
+Vom 24. Januar 1995 (Stand 2. Juni 2013)
 Der Gemeinderat Bettingen,
 gestützt auf §§ 9 und 10 der Ordnung betreffend die Zahnpflege bei
 Kindern vom 13. Dezember 1994 1), erlässt folgendes Reglement, wobei Personen- und Funktionsbezeichnungen soweit erforderlich beide
 Geschlechter einschliessen:
-§ 1.
+§ 1 2)
 
 Aufgabe
 
-Mit der Durchführung der Schulzahnpflege für Kinder mit Wohnsitz
-in Bettingen wird das Sanitätsdepartement Basel-Stadt beauftragt.
-Die Einzelheiten werden vom Gemeinderat in einem Vertrag geregelt.
+Zur Durchführung der Schulzahnpflege für Kinder mit Wohnsitz in
+Bettingen schliesst der Gemeinderat Verträge mit einem privaten
+Leistungserbringer sowie dem Gesundheitsdepartement Basel-Stadt
+ab. 3)
 1
 
-§ 2.
+§ 2 4)
 
 Anwendbares Recht
 
-Wo in diesem Reglement nicht anderes festgelegt ist, gelten die §§ 8–
-19 der kantonalen Verordnung zum Gesetz betreffend die öffentliche
-Zahnpflege (Zahnpflegeverordnung) vom 1. Februar 1994 sinngemäss
-auch für die Durchführung der Schulzahnpflege für die Kinder mit
-Wohnsitz in Bettingen.
+Soweit dieses Reglement nicht anderes festlegt, gelten die Bestimmungen der kantonalen Verordnung betreffend die soziale Zahnpflege (Zahnpflegeverordnung) vom 6. Dezember 2011 sinngemäss auch
+für die Durchführung der Schulzahnpflege für Kinder mit Wohnsitz in
+Bettingen.
 1
 
-§ 3.
+§ 3 5)
 
 Behandlungstarif
 
-Für Behandlungen in der Schulzahnklinik gilt ein Basistarif, der dem
-SUVA-Zahnarzttarif und dem SUVA-Zahntechnikertarif entspricht,
-soweit in Verträgen mit Krankenkassen, Sozialversicherungen
-und/oder ähnlichen Institutionen nicht andere Taxen vereinbart sind.
+Als Basistarif für die zahnärztlichen und zahntechnischen Leistungen der Schulzahnpflege gelten die Tarife gemäss dem eidgenössischen Unfallversicherungsgesetz (UVG), soweit in Verträgen mit
+Drittzahlern nicht andere Taxen vereinbart sind.
 2
-Der maximal in der Schulzahnklinik zur Anwendung gelangende Tarif beträgt 90% des SUVA-Zahnarzttarifs und SUVA-Zahntechnikertarifs, sofern keine Drittzahlerin oder kein Drittzahler für die Behandlungskosten aufkommt.
+Die Rechnungsstellung erfolgt für Kinder und Jugendliche, deren Eltern oder Erziehungsberechtigte Wohnsitz in Bettingen haben, zum jeweiligen UVG-Taxpunktwert.
 3
-Die Rechnungsstellung erfolgt zum jeweils geltenden SUVA-Taxpunktwert.
+…
 1
-
-§ 4.
-
-Reduktionsansprüche
-
-Auf den gemäss § 3 ermittelten Rechnungsbetrag für zahnärztliche
-und zahntechnische Leistungen werden je nach steuerbarem Einkommen gemäss kantonaler Steuererklärung der Eltern oder der erziehungsberechtigten Person Reduktionen gewährt.
-2
-Die Reduktionen betragen:
-Gruppe 1:
-90% bei einem Einkommen bis
-CHF 20'000
-1
-
-1)
 
 BeE 328.600.
+§ 1 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
+§ 1: Siehe hiezu die Leistungsvereinbarung (Vertrag) zwischenn AAA Dent
+AG und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde
+Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28. 1. 2013
+und den Vertrag (Leistungsvereinbarung) zwischen dem Kanton Basel-Stadt
+und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28./22. 1.
+2013, einzusehen bei den Gemeindeverwaltungen Bettingen und Riehen
+oder unter http://www.riehen.ch, Stichwort "Schulzahnpflege".
+4)
+§ 2 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
+5)
+§ 3 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
+1)
+2)
+3)
 
 1
 
 BeE 328.610
+§ 4 6)
 
 Bettingen: Einwohnergemeinde
 
-Gruppe 2:
+Reduktionsansprüche
 
-75% bei einem Einkommen bis
-CHF 30'000
+Auf den gemäss § 3 ermittelten Rechnungsbetrag werden je nach den
+entsprechenden Einkommens- und Vermögensverhältnissen der Eltern oder Erziehungsberechtigten Reduktionen gewährt.
+2
+Die Höhe der Reduktionen richtet sich nach § 8 der kantonalen Verordnung betreffend die soziale Zahnpflege (Zahnpflegeverordnung)
+vom 6. Dezember 2011.
+Gruppe 1:
+…
+Gruppe 2:
+…
 Gruppe 3:
-60% bei einem Einkommen bis
-CHF 37'500
+…
 Gruppe 4:
-45% bei einem Einkommen bis
-CHF 45'000
+…
 Gruppe 5:
-30% bei einem Einkommen bis
-CHF 55'000
+…
 3
-Für die Gewährung von Reduktionen ist vor Behandlungsbeginn der
-Nachweis der entsprechenden Gruppenzugehörigkeit zu erbringen.
-§ 5.
+…
+1
+
+§ 5
 
 Unentgeltliche Leistungen
 
-Folgende Leistungen der Schulzahnklinik werden nicht in Rechnung
-gestellt:
+Folgende Leistungen im Rahmen der Schulzahnpflege werden nicht
+in Rechnung gestellt: 7)
 a)
 gruppenprophylaktische Massnahmen;
 b)
 jährliche Gebisskontrollen;
-c)
-ein Übersichtsröntgenbild zur Erfassung von Nichtanlagen
-der Zähne im neunten Altersjahr;
+c) 8) ein Übersichtsröntgenbild zur Erfassung von Nichtanlagen
+der Zähne bis zur Schulentlassung;
 d)
 Instruktionen über die Zahnreinigung und über die Kariesprophylaxe in den Kindergärten;
 e)
 zwei Bissflügelaufnahmen bis zur Schulentlassung.
 1
 
-§ 6.
+§ 6
 
 Härtefälle
 
-Der zuständige Ressortvorsteher kann auf Antrag des Klinikdirektors in Härtefällen aus medizinischen und/oder sozialen Gründen weitere Reduktionen oder Kostenerlasse gewähren.
+Die zuständige Ressortvorsteherin oder der zuständige Ressortvorsteher kann auf Antrag in Härtefällen aus medizinischen und/oder
+sozialen Gründen weitere Reduktionen oder Kostenerlasse gewähren. 9)
 2
-Entsprechende Reduktionsgesuche sind zu begründen und müssen
-in der Regel vor Behandlungsbeginn eingereicht werden.
+Entsprechende Reduktionsgesuche sind zu begründen und müssen in
+der Regel vor Behandlungsbeginn eingereicht werden.
 1
 
-§ 7.
+§ 7 10)
 
 Behandlungskosten in Fürsorgefällen
 
-An die Behandlungskosten von Kindern, deren Eltern oder erziehungsberechtigte Personen vom Fürsorgewesen Bettingen unterstützt
-werden, leistet dieses Fürsorgewesen Beiträge, deren Höhe durch besondere Vereinbarung zwischen ihm und dem Gemeinderat Bettingen
-festgelegt wird.
-1
-
-§ 8.
+§ 8
 
 Inkrafttreten
 
 Dieses Reglement ist zu publizieren; es wird rückwirkend auf den 1.
-Januar 1995 wirksam. 2)
+Januar 1995 wirksam. 11)
 1
 
-2)
+§ 4 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
+§ 5 Einleitungssatz in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6.
+2013).
+8)
+§ 5 lit. c in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
+9)
+§ 6 Abs. 1 in der Fassung des GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
+10)
+§ 7 aufgehoben durch GB vom 27. 5. 2013 (wirksam seit 2. 6. 2013).
+11)
+Publiziert am 15. 2. 1995.
+6)
+7)
 
 2
-
-Publiziert am 15. 2. 1995.
