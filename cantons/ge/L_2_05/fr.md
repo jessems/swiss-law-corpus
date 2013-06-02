@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2012-05-15"
-source: "https://www.lexfind.ch/tolv/178001/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/178003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -34,10 +34,10 @@ d) de veiller à une utilisation parcimonieuse de l'eau;
 e) d'assurer la protection des cours d'eau et favoriser leur amélioration;
 f) de gérer les systèmes d'évacuation et de traitement des eaux.
 2 Elle constitue la loi d'application de la législation sur les eaux, plus particulièrement la loi fédérale sur la protection des eaux, du 24 janvier 1991, de la loi fédérale sur l'aménagement
-des cours d'eau, du 24 juin 1991, et de la loi fédérale sur l’utilisation des forces hydrauliques, du 22 décembre 1916.
+des cours d'eau, du 21 juin 1991, et de la loi fédérale sur l’utilisation des forces hydrauliques, du 22 décembre 1916.
 Art. 2 (21) Champ d'application
-La présente loi s'applique aux eaux. Celles-ci comprennent les eaux superficielles et les eaux souterraines, telles que définies dans la loi fédérale sur la protection des eaux, ainsi que
-les cours d'eau et leurs rives.
+La présente loi s'applique aux eaux. Celles-ci comprennent les eaux superficielles et les eaux souterraines, telles que définies dans la loi fédérale sur la protection des eaux, du 24
+janvier 1991, ainsi que les cours d'eau et leurs rives.
 Art. 3 (21) Cours d'eau et rives
 1 Les cours d'eau sont constitués du lit mineur et des berges. Les berges sont délimitées par le niveau des hautes eaux moyennes.
 2 La carte des cours d’eau du canton de Genève, annexée à la présente loi, détermine les cours d'eau et leur dénomination.
@@ -46,7 +46,7 @@ a) le lit majeur nécessaire à l’écoulement des crues extraordinaires;
 b) et la végétation, non comprise dans le lit et les berges, existante ou potentielle ayant un rapport direct avec les fonctions biologiques du cours d'eau.
 4 Les dispositions de la présente loi s'appliquent au lac.
 Art. 4 (21) Eaux souterraines
-1 Les nappes d’eau souterraine se subdivisent en trois catégories : les nappes d’eau souterraine principales, dont les nappes destinées à l’alimentation en eau potable ou destinées à
+1 Les nappes d’eau souterraine se subdivisent en 3 catégories : les nappes d’eau souterraine principales, dont les nappes destinées à l’alimentation en eau potable ou destinées à
 l’être, les nappes d’eau souterraine profondes et les nappes d’eau souterraine de faible capacité.
 2 Les nappes d'eau souterraine principales sont des nappes de forte capacité permettant une exploitation d’un débit moyen supérieur à 300 litres/minute et dont le bassin d’alimentation
 s’étend à une aire d’au moins un kilomètre carré.
@@ -62,23 +62,19 @@ Art. 6 (21) Protection des eaux
 Il est interdit de porter atteinte aux eaux publiques ou privées, notamment par des rejets polluants ou par des travaux, et de jeter, de déposer ou de déverser dans ou hors des eaux des
 substances de toute nature pouvant, soit directement, soit indirectement, les polluer ou les altérer d’une façon quelconque.
 Art. 7 (21) Compétence
-1 Le Conseil d'Etat désigne les départements chargés de l'application de la présente loi (ci-après : département de l’intérieur et de la mobilité et/ou département de la sécurité, de la
-police et de l’environnement) (28).
-2 En particulier, le département de l’intérieur et de la mobilité et/ou le département de la sécurité, de la police et de l’environnement (28) exercent la surveillance en matière de
-protection et d'usage des eaux superficielles et souterraines, d'utilisation de l'eau comme force hydraulique, à des fins hydrothermiques, ou à usage industriel ou agricole, d'extraction de
-matériaux du lit des cours d'eau, de travaux touchant les cours d'eau, leurs rives, de surfaces inconstructibles ou de systèmes d'évacuation et de traitement des eaux usées et des eaux
-pluviales, même s'ils sont situés sur fonds privés.
-3 Demeure réservée l'application de la loi fédérale sur la pêche, du 21 juin 1991, de la loi sur les constructions et installations diverses, du 14 avril 1988, et de la loi sur le domaine
+1 Le Conseil d'Etat désigne le département chargé de l'application de la présente loi (ci-après : département (33)).
+2 En particulier, le département (33) exerce la surveillance en matière de protection et d'usage des eaux superficielles et souterraines, d'utilisation de l'eau comme force hydraulique, à
+des fins hydrothermiques, ou à usage industriel ou agricole, d'extraction de matériaux du lit des cours d'eau, de travaux touchant les cours d'eau, leurs rives, de surfaces
+inconstructibles ou de systèmes d'évacuation et de traitement des eaux usées et des eaux pluviales, même s'ils sont situés sur fonds privés.
+3 Demeure réservée l'application de la loi fédérale sur la pêche, du 21 juin 1991, de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de la loi sur le domaine
 public, du 24 juin 1961.
-4 Le département de l’intérieur et de la mobilité et/ou le département de la sécurité, de la police et de l’environnement (28) approuvent les projets sauf si ceux-ci relèvent de la loi sur les
-constructions et installations diverses, du 14 avril 1988, et publient les requêtes et les autorisations dans la Feuille d’avis officielle.
+4 Le département (33) approuve les projets sauf si ceux-ci relèvent de la loi sur les constructions et les installations diverses, du 14 avril 1988, et publie les requêtes et les autorisations
+dans la Feuille d’avis officielle.
 Art. 8 (21) Principes de prévention et de causalité
-1 Le département de l’intérieur et de la mobilité et/ou le département de la sécurité, de la police et de l’environnement (28) peuvent ordonner l'exécution des mesures nécessaires pour
-prévenir ou remédier aux atteintes portées aux eaux ou pour des motifs de sécurité.
+1 Le département (33) peut ordonner l'exécution des mesures nécessaires pour prévenir ou remédier aux atteintes portées aux eaux ou pour des motifs de sécurité.
 2 Celui qui est à l'origine d'une mesure prescrite par la présente loi en supporte les frais.
 Art. 9 (21) Devoir de renseigner
-1 Le département de l’intérieur et de la mobilité et/ou le département de la sécurité, de la police et de l’environnement (28) informent les particuliers et les communes sur les mesures
-de protection des eaux et sur l'état de celles-ci.
+1 Le département (33) informe les particuliers et les communes sur les mesures de protection des eaux et sur l'état de celles-ci.
 2 Chacun est tenu de communiquer aux autorités compétentes les résultats d'études, de campagnes de mesures ou de forages qu'il a entrepris ainsi que les renseignements s'y
 rapportant.
 3 Les propriétaires riverains et les communes sont tenus, dès qu’ils en ont connaissance, d’aviser l’autorité compétente de toute observation particulière sur les cours d’eau et les rives.
@@ -90,11 +86,11 @@ Les cours d'eau et leurs rives doivent être protégés afin de préserver et de
 Art. 11(21) Espace minimal pour les cours d'eau
 1 Afin d'assurer la protection contre les crues et préserver leur fonction biologique, l'espace minimal pour chaque cours d'eau est défini sur la base :
 a) des surfaces inondables;
-
 b) de leur dynamique naturelle;
 c) des surfaces d'érosion;
 d) des fonctions écologiques du cours d'eau.
 2 Les surfaces agricoles sises dans l’espace minimal du cours d’eau ne sont pas soumises à des restrictions d’exploitation particulières, autres que celles déjà prévues dans la
+
 législation fédérale, notamment celles régissant les normes PER (Prestations Ecologiques Requises), sous réserve de la signature d’une convention expresse entre les deux parties
 (Etat et exploitant).
 3 En cas d’altération de la stabilité ou de la qualité d’une parcelle, demeurent réservées les indemnités auxquelles pourra avoir légitimement droit le propriétaire.
@@ -114,8 +110,8 @@ f) d'autres aspects de la protection des eaux.
 3 Toute personne désirant réaliser une intervention, qui peut avoir des répercussions sur un cours d’eau aux abords d’une station servant à relever des données, doit obtenir au
 préalable l’accord de l’autorité compétente.
 Art. 13(21) Planification
-1 Le département de l’intérieur et de la mobilité (28) établit, en collaboration avec les communes et les autres partenaires concernés (notamment les milieux agricoles et les milieux de
-protection de l'environnement), des schémas de protection, d'aménagement et de gestion des eaux (ci-après : schémas) des bassins versants hydrologiques.
+1 Le département (33) établit, en collaboration avec les communes et les autres partenaires concernés (notamment les milieux agricoles et les milieux de protection de
+l'environnement), des schémas de protection, d'aménagement et de gestion des eaux (ci-après : schémas) des bassins versants hydrologiques.
 2 Les schémas déterminent les objectifs à atteindre en vue de la protection des cours d’eau et de leurs rives contre toute atteinte nuisible à leurs fonctions et en vue de la protection
 des personnes et des biens contre le risque lié aux crues.
 3 Les schémas définissent notamment :
@@ -130,10 +126,11 @@ de la présente loi;
 h) les zones-tampons attenantes aux zones alluviales déclarées d’importance nationale.
 4 Les projets de schémas sont approuvés par arrêté du Conseil d'Etat qui est publié dans la Feuille d'avis officielle. Les schémas font l'objet alors d'une information au public. Les
 oppositions doivent être adressées par lettre motivée à l'autorité compétente au plus tard 30 jours après la publication dans la Feuille d'avis officielle.
-5 Les schémas et leurs mises à jour ont force obligatoire pour les autorités. Le département de l’intérieur et de la mobilité (28) prend les mesures nécessaires sur la base des schémas
-et veille à leur mise en œuvre avec le concours des communes et des autres partenaires concernés.
+5 Les schémas et leurs mises à jour ont force obligatoire pour les autorités. Le département (33) prend les mesures nécessaires sur la base des schémas et veille à leur mise en œuvre
+avec le concours des communes et des autres partenaires concernés.
 Art. 14(21) Zones de danger dû aux crues
-1 Les zones de danger dû aux crues au sens de l'article 21 de l'ordonnance sur l'aménagement des cours d'eau, du 2 novembre 1994, se répartissent en trois catégories, à savoir :
+1 Les zones de danger dû aux crues au sens de l'article 21 de l'ordonnance fédérale sur l'aménagement des cours d'eau, du 2 novembre 1994, se répartissent en trois catégories, à
+savoir :
 a) les zones de danger élevé, où toute construction doit être interdite à l’exception d’ouvrages dont l’emplacement est imposé par leur destination, sous réserve de
 l'agrandissement de peu d'importance de l'adaptation ou de la transformation qui peuvent être autorisés sous certaines conditions;
 b) les zones de danger moyen, où seuls peuvent être autorisés les ouvrages qui ne mettent pas en danger des biens ou des personnes et qui ne sont pas de nature à polluer les
@@ -145,17 +142,16 @@ surfaces inconstructibles annexée à la présente loi (s'il existe un projet de
 modifications ultérieures sont établies selon la procédure prévue par la loi générale sur les zones de développement, du 29 juin 1957.
 2 Au cas où l'espace minimal défini pour un cours d'eau est supérieur aux distances mentionnées à l'alinéa précédent, un plan de zone à protéger ou un plan de site fixant notamment
 la surface inconstructible d'un cours d'eau peut être établi selon la procédure prévue par la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987.
-3 Dans le cadre de projets de constructions, le département des constructions et des technologies de l’information (24) peut accorder des dérogations, pour autant que celles-ci ne
-portent atteinte aux fonctions écologiques du cours d'eau et de ses rives ou à la sécurité de personnes et des biens pour :
+3 Dans le cadre de projets de constructions, le département de l’urbanisme (33) peut accorder des dérogations, pour autant que celles-ci ne portent atteinte aux fonctions écologiques
+du cours d'eau et de ses rives ou à la sécurité de personnes et des biens pour :
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions ou installations en relation avec le cours d'eau;
 c) la construction de piscines au bord du lac, pour autant que celles-ci ne dépassent pas le niveau moyen du terrain naturel.
-4 Ces dérogations doivent être approuvées par département de l’intérieur et de la mobilité (28) et faire l'objet d'une consultation de la commune et de la commission des monuments et
-des sites.
+4 Ces dérogations doivent être approuvées par le département (33) et faire l'objet d'une consultation de la commune et de la commission des monuments, de la nature et des sites (33).
 5 Ces dérogations peuvent être assorties de charges ou conditions.
 6 Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone,
-bénéficient en principe de la garantie de la situation acquise. Le département des constructions et des technologies de l’information (28) peut autoriser la rénovation de telles
-constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.
+bénéficient en principe de la garantie de la situation acquise. Le département de l’urbanisme (33) peut autoriser la rénovation de telles constructions et installations, leur transformation
+partielle, leur agrandissement mesuré ou leur reconstruction.
 7 Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent
 à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà
 largement bâtis.
@@ -176,10 +172,10 @@ quantité renforcées.
 
 Chapitre III(21) Aménagement des cours d’eau
 Section 1(21) Travaux d’intérêt général
-
 Art. 19(21) Etudes, exécution et charge
 1 Les travaux d’aménagement, de protection et d’entretien important du cours d’eau et de ses rives sont étudiés :
-a) pour le domaine public cantonal par le département de l’intérieur et de la mobilité (28);
+a) pour le domaine public cantonal par le département (33);
+
 b) pour le domaine public communal par les communes;
 c) pour les cours d’eau privés par les propriétaires.
 2 Ils sont exécutés à leurs frais et sous leur direction après l’octroi d’une autorisation au sens de l’article 7 de la présente loi.
@@ -198,7 +194,7 @@ Art. 23(21) Obligations des communes
 En cas de carence des communes ou de désaccord entre elles, le Conseil d’Etat peut faire exécuter, à leurs frais, les travaux d’aménagement et d’entretien des cours d’eau et des
 rives.
 Art. 24(21) Entretien des cours d’eau et des rives
-1 L’entretien des cours d’eau et des rives est à la charge du propriétaire du fond.
+1 L’entretien des cours d’eau et des rives est à la charge du propriétaire du fonds.
 2 Les cours d’eau et ouvrages d’aménagement et de protection doivent être entretenus de manière à préserver leur capacité d’écoulement et leurs fonctions écologiques définies à
 l’article 10. Le règlement d’application définit les travaux d’entretien.
 3 Les propriétaires sont tenus d’exécuter, à leurs frais, les petits travaux d’entretien courant et le nettoyage de cours d’eau contigus à leur domaine, notamment pour l'enlèvement de
@@ -250,17 +246,16 @@ fédéral concernant le calcul des redevances en matière de droits d’eau, du 
 b) pour l’utilisation industrielle, agricole ou hydrothermique à raison de 1 à 5 F par litre-minute de capacité de la pompe, le montant de la redevance ne devant, dans tous les cas,
 pas être inférieur à 100 F;
 c) pour le captage des eaux souterraines, à raison de 2 à 20 centimes par m 3 d’eau pompée.
-5 Le département de l’intérieur et de la mobilité ou le département de la sécurité, de la police et de l’environnement (28) peut renoncer à prélever des redevances annuelles pour des
-autorisations ou concessions concernant des projets d’intérêt général présentés par le canton, les communes ou la Confédération ou pour le prélèvement d’eau dans les eaux
-superficielles destiné à la production d’eau potable ainsi que pour des usages agricoles, pour autant que ce prélèvement soit accompagné de mesures d'utilisation parcimonieuse de
-l'eau.
+5 Le département (33) peut renoncer à prélever des redevances annuelles pour des autorisations ou concessions concernant des projets d’intérêt général présentés par le canton, les
+communes ou la Confédération ou pour le prélèvement d’eau dans les eaux superficielles destiné à la production d’eau potable ainsi que pour des usages agricoles, pour autant que ce
+prélèvement soit accompagné de mesures d'utilisation parcimonieuse de l'eau.
 6 Le règlement d’application fixe les modalités de perception des émoluments et redevances dans le cadre des montants prévus à l’alinéa 4.
 Art. 34(21) Nappe du Genevois(25)
-
 1 La nappe du Genevois fait l'objet d'opérations de réalimentation artificielle.
 2 Afin d’assurer la couverture des coûts de réalimentation artificielle de la nappe, une taxe spéciale est perçue. Elle est adaptée chaque année en fonction des charges comptabilisées
 par les Services industriels de Genève (ci-après : Services industriels) dans l'exercice de l'année hydrologique (1er novembre de l'année précédente au 31 octobre de l'année
 suivante).(25)
+
 3 La répartition des frais de réalimentation s'effectue en fonction des m 3 d'eau prélevés dans l'exercice de l'année hydrologique.
 4 Les Services industriels sont propriétaires de l'installation de réalimentation artificielle de la nappe et de son laboratoire, à l'exception des terrains qui restent propriété de l'Etat. (25)
 Art. 35(21) Restrictions
@@ -269,29 +264,29 @@ une durée limitée, et sans indemnité.
 2 Les bénéficiaires d’autorisations ou de concessions sont tenus de tolérer sans indemnité toute restriction temporaire de leur exploitation résultant de travaux d’intérêt public ou de
 l’activité des services de défense contre l’incendie.
 Art. 36(21) Caducité de l’autorisation ou de la concession
-1 Le défaut de paiement des redevances annuelles entraîne de plein droit la caducité de l’autorisation ou de concession. L’autorité compétente fait enlever d’office, aux frais, risques et
-périls de l’intéressé, tous objets ou installations dont la redevance annuelle n’a pas été acquittée après une mise en demeure et dans un délai maximum de 30 jours.
+1 Le défaut de paiement des redevances annuelles entraîne de plein droit la caducité de l’autorisation ou de la concession. L’autorité compétente fait enlever d’office, aux frais, risques
+et périls de l’intéressé, tous objets ou installations dont la redevance annuelle n’a pas été acquittée après une mise en demeure et dans un délai maximum de 30 jours.
 2 Il en est de même en ce qui concerne des objets posés sans autorisation ou concession, de la pose d’un objet ou de l’exécution d’un travail non conformes à l’autorisation ou la
 concession délivrée.
 Art. 37(21) Enlèvement des ouvrages et installations
 Lorsque l’utilisation prend fin, pour quelque cause que ce soit, le bénéficiaire est tenu, à la demande de l’autorité compétente, de procéder à la suppression ou à la démolition totale ou
 partielle des ouvrages et des installations, ainsi qu’à la remise en état des lieux.
 Art. 38(21) Registre des droits d’eau
-Le département de l’intérieur et de la mobilité et le département de la sécurité, de la police et de l’environnement (28) tiennent un registre des droits d’eau.
+Le département(33) tient un registre des droits d’eau.
 Art. 39(21) Utilisation de la force hydraulique
 1 L’utilisation de l’eau comme force hydraulique est soumise à l’octroi d’une concession délivrée par le Grand Conseil. Si la concession porte sur une puissance inférieure à 1 MW, elle
-est délivrée par le Conseil d’Etat qui peut déléguer par voie réglementaire cette compétence au département de l’intérieur et de la mobilité(28) pour des installations de peu
-d’importance ou pour une utilisation de courte durée.
-2 La concession de force hydraulique est régie par la loi fédérale sur l’utilisation des forces hydrauliques, du 22 décembre 1916 et les ordonnances et arrêtés fédéraux y relatifs, par les
-dispositions de la présente loi et de la loi sur le domaine public, du 24 juin 1961.
-3 Le département de l’intérieur et de la mobilité (28) soumet la demande d’une concession de force hydraulique et les plans aux communes intéressées et aux autorités fédérales
-compétentes pour préavis et ouvre simultanément une enquête publique d’une durée de 30 jours.
+est délivrée par le Conseil d’Etat qui peut déléguer par voie réglementaire cette compétence au département(33) pour des installations de peu d’importance ou pour une utilisation de
+courte durée.
+2 La concession de force hydraulique est régie par la loi fédérale sur l’utilisation des forces hydrauliques, du 22 décembre 1916, et les ordonnances et arrêtés fédéraux y relatifs, par
+les dispositions de la présente loi et de la loi sur le domaine public, du 24 juin 1961.
+3 Le département (33) soumet la demande d’une concession de force hydraulique et les plans aux communes intéressées et aux autorités fédérales compétentes pour préavis et ouvre
+simultanément une enquête publique d’une durée de 30 jours.
 Art. 40(21) Utilisation hydrothermique
 L’utilisation de l’eau pour le chauffage ou la réfrigération, quelle que soit sa durée, est soumise à une concession du Conseil d’Etat. Ce dernier peut déléguer par voie réglementaire
-cette compétence au département de l’intérieur et de la mobilité ou au département de la sécurité, de la police et de l’environnement(28) pour des installations de peu d’importance.
+cette compétence au département(33) pour des installations de peu d’importance.
 Art. 41(21) Utilisation industrielle ou agricole
 Le prélèvement de l’eau au moyen d’installations est soumis, quelle que soit sa durée, à une concession octroyée par le Conseil d’Etat. Ce dernier peut déléguer cette compétence au
-département de l’intérieur et de la mobilité ou au département de la sécurité, de la police et de l’environnement (28) pour des installations de peu d’importance.
+département(33) pour des installations de peu d’importance.
 Art. 42(21) Extraction de matériaux
 L’extraction de matériaux du lit des cours d’eau au moyen d’installations permanentes ou à des fins commerciales ou industrielles est interdite, à moins qu'elle ne nuise pas aux
 fonctions des cours d'eau et à la sécurité des biens et des personnes.
@@ -336,11 +331,11 @@ Art. 47(21) Fonds cantonal de renaturation
 Le fonds cantonal contribue au financement du programme de renaturation; notamment il assure les coûts des avant-projets des travaux d’utilité publique, des travaux d’entretien, ainsi
 que celui de l’assistance à maîtrise d’œuvre, au moyen :
 a) des contributions de l’Etat inscrites au budget annuel;
-
 b) des subventions fédérales allouées sur la base de conventions-programmes; (26)
 c) des redevances perçues en vertu de l’article 32, alinéa 5, de la présente loi;
 d) des contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
 e) des contributions éventuelles issues d’action de partenariat avec le privé, des dons et des legs.
+
 Art. 48(21) Budget
 1 Le budget du financement spécial est soumis chaque année à l’approbation du Grand Conseil, en même temps que le budget de l’Etat.
 2 Les mouvements du financement spécial doivent figurer chaque année au rapport annuel de gestion du Conseil d’Etat.
@@ -361,8 +356,8 @@ c) conserver ou rétablir un régime hydrologique aussi naturel que possible dan
 d) obtenir une gestion optimale des eaux pluviales, si possible au niveau du bien-fonds, en vue de minimiser les dégâts liés aux événements de pluie exceptionnels et d’intégrer
 les eaux pluviales en tant qu’élément du paysage urbain.
 Art. 55(19) Plans régionaux d’évacuation des eaux
-1 Le département de l’intérieur et de la mobilité (28) établit, en collaboration avec les communes, l’exploitant du réseau primaire et les autres partenaires concernés, des plans
-régionaux d’évacuation des eaux pour l’ensemble du territoire cantonal. (25)
+1 Le département (33) établit, en collaboration avec les communes, l’exploitant du réseau primaire et les autres partenaires concernés, des plans régionaux d’évacuation des eaux pour
+l’ensemble du territoire cantonal.(25)
 2 Les plans régionaux d’évacuation des eaux contribuent à harmoniser les mesures de protection des eaux dans la région considérée. Le cas échéant, ils peuvent dépasser les limites
 géographiques cantonales.
 3 Ils déterminent notamment :
@@ -376,11 +371,11 @@ g) les priorités d’action au niveau régional.
 4 Le découpage géographique des plans régionaux d’évacuation des eaux est fixé pour tenir compte au mieux des limites des bassins versants hydrologiques et de celles des
 systèmes d’assainissement ; il fait abstraction des limites des communes.
 5 Les plans régionaux d’évacuation des eaux sont approuvés par le Conseil d’Etat.
-6 L’élaboration, la mise en œuvre et le suivi de chaque plan régional d’évacuation des eaux sont assurés par le département de l’intérieur et de la mobilité (28) en collaboration avec les
-communes, l’exploitant du réseau primaire et les autres partenaires concernés.(25)
+6 L’élaboration, la mise en œuvre et le suivi de chaque plan régional d’évacuation des eaux sont assurés par le département (33) en collaboration avec les communes, l’exploitant du
+réseau primaire et les autres partenaires concernés.(25)
 Art. 56(19) Plans généraux d’évacuation des eaux
-1 Les communes établissent, pour leur territoire, des plans généraux d’évacuation des eaux selon les directives du département de l’intérieur et de la mobilité (28).La coordination est
-assurée par le département de l’intérieur et de la mobilité(28) dans le cadre des plans régionaux d’évacuation des eaux.
+1 Les communes établissent, pour leur territoire, des plans généraux d’évacuation des eaux selon les directives du département (33). La coordination est assurée par le
+département(33) dans le cadre des plans régionaux d’évacuation des eaux.
 2 Les concepts d’assainissement retenus lors de l’élaboration des plans régionaux d’évacuation des eaux sont contraignants pour la réalisation des plans généraux d’évacuation des
 eaux des communes.
 3 Les plans généraux d’évacuation des eaux sont des instruments de planification et de gestion des systèmes d’assainissement pour les communes.
@@ -402,13 +397,13 @@ l'exploitant, la planification opérationnelle, la réalisation, l’adaptation,
 Art. 58(19) Réseau secondaire
 1 Le réseau secondaire comprend toutes les autres installations publiques des systèmes d’assainissement déclarées d’intérêt local.
 2 Le réseau secondaire est propriété des communes qui sont chargées de sa planification, de sa réalisation, de son adaptation, de son exploitation et de son entretien, sous la
-surveillance du département de l’intérieur et de la mobilité(28).
-3 Les collecteurs du réseau secondaire se trouvant sous les voies publiques cantonales sont, en règle générale, exécutés sous la coordination du département de l’intérieur et de la
-mobilité(28), en accord avec la commune intéressée.
+surveillance du département(33).
+3 Les collecteurs du réseau secondaire se trouvant sous les voies publiques cantonales sont, en règle générale, exécutés sous la coordination du département (33), en accord avec la
+commune intéressée.
 Art. 59(19) Cadastration des installations
 1 Les communes réalisent et tiennent à jour le cadastre des installations d’évacuation et de traitement des eaux situées sur leur territoire.
 2 Le cadastre comprend au minimum les installations cantonales, communales et collectives privées d’intérêt local.
-3 Le département de l’intérieur et de la mobilité (28) édicte les directives pour la réalisation du cadastre.
+3 Le département (33) édicte les directives pour la réalisation du cadastre.
 Art. 60(19) Délégation de la gestion du réseau secondaire
 1 Les communes peuvent déléguer, par contrat, à l’exploitant du réseau primaire, tout ou partie des tâches de planification, de réalisation, d’exploitation et d’entretien de leur réseau
 secondaire. (20)
@@ -417,11 +412,11 @@ actuelle des réseaux et des équipements, du degré de réalisation des install
 Art. 61(19) Intervention du Conseil d’Etat
 En cas de carence des communes ou de désaccord entre elles, le Conseil d’Etat prend les mesures nécessaires pour que les plans et les objectifs du réseau secondaire soient
 réalisés.
-
 Art. 62(19) Déclaration d’utilité publique
 1 L’aliénation des droits et immeubles nécessaires à l’établissement des réseaux d’assainissement et des installations de traitement des eaux prévus aux plans régionaux et généraux
 d’évacuation des eaux, approuvés par le Conseil d’Etat, est déclarée d’utilité publique, au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du
 10 juin 1933.
+
 2 En conséquence, toute acquisition de terrains, constitution de servitude ou fixation d’indemnité qui n’a pas lieu de gré à gré est soumise aux dispositions relatives à l’expropriation
 pour cause d’utilité publique.
 Art. 63(19) Entretien des réseaux d’assainissement sur terrains privés
@@ -430,74 +425,71 @@ dommages causés par ces travaux.
 
 Chapitre III(19) Installations privées et obligations des particuliers
 Art. 64(19) Eaux pluviales
-1 Le département de l’intérieur et de la mobilité (28) peut imposer aux particuliers des mesures contraignantes de gestion des eaux pluviales à la parcelle (infiltration, rétention, etc.)
-lorsque les circonstances l’exigent. Les zones concernées et la nature des mesures figurent au plan général d’évacuation des eaux.
+1 Le département (33) peut imposer aux particuliers des mesures contraignantes de gestion des eaux pluviales à la parcelle (infiltration, rétention, etc.) lorsque les circonstances
+l’exigent. Les zones concernées et la nature des mesures figurent au plan général d’évacuation des eaux.
 2 Le financement des installations de gestion des eaux à la parcelle est à la charge des propriétaires. Toutefois, le Conseil d’Etat peut encourager, par des abattements de la taxe
 d’écoulement, la réalisation d’installations de gestion des eaux à la parcelle respectueuses du cycle de l’eau et valorisant les eaux pluviales.
-3 Le département de l’intérieur et de la mobilité (28) fixe les conditions techniques et délivre les autorisations pour l’infiltration des eaux dans le sol et les mesures de gestion des eaux à
-la parcelle.
+3 Le département (33) fixe les conditions techniques et délivre les autorisations pour l’infiltration des eaux dans le sol et les mesures de gestion des eaux à la parcelle.
 Art. 65(19) Obligation de raccordement
 1 Les propriétaires sont tenus de raccorder les canalisations d’eaux à évacuer de leur immeuble au réseau public d’assainissement.
 2 Les canalisations de raccordement au réseau d’assainissement public ou privé sont réputées parties intégrantes de l’immeuble dont elles proviennent.
 Art. 66(19) Conditions de raccordement
-1 Le département de l’intérieur et de la mobilité (28) fixe les conditions d’évacuation des eaux et de raccordement aux canalisations. Lors de la réalisation de nouvelles constructions ou
-la transformation de constructions existantes, ces conditions sont fixées dans l’autorisation de construire.
-2 Lors de la construction d’une nouvelle canalisation d’assainissement, le branchement est réalisé selon les directives émises par le département de l’intérieur et de la mobilité (28).
+1 Le département (33) fixe les conditions d’évacuation des eaux et de raccordement aux canalisations. Lors de la réalisation de nouvelles constructions ou la transformation de
+constructions existantes, ces conditions sont fixées dans l’autorisation de construire.
+2 Lors de la construction d’une nouvelle canalisation d’assainissement, le branchement est réalisé selon les directives émises par le département (33).
 3 Les branchements doivent être exécutés selon les règles de l’art et aux frais des propriétaires.
 4 Toutefois, les propriétaires sont exonérés de la moitié des frais lorsqu’un système d’assainissement en remplace un autre, auquel les canalisations de leur propriété ont été
 raccordées dans les 5 ans précédant leur raccordement au nouveau système d’assainissement.
 Art. 67(19) Dérogations à l’obligation de raccordement
-1 Le département de l’intérieur et de la mobilité (28) peut, à la demande du propriétaire, exempter de l’obligation de raccordement :
+1 Le département (33) peut, à la demande du propriétaire, exempter de l’obligation de raccordement :
 a) lorsqu’elle n’est pas considérée comme opportune et pouvant être raisonnablement envisagée au sens de l’ordonnance fédérale sur la protection des eaux, du 28 octobre
 1998, ou lorsque le raccordement à l’égout public nécessite la construction d’une canalisation dépassant 300 m; dans ces cas, une installation d’épuration particulière conforme
-aux prescriptions légales doit être réalisée dans le délai fixé par le département de l’intérieur et de la mobilité (28);
-b) les constructions ou installations existantes que leur propriétaire s’engage à démolir dans le délai fixé par le département de l’intérieur et de la mobilité (28).
-2 Lorsque les causes de la dérogation n’existent plus, le raccordement doit être exécuté dans un délai fixé par le département de l’intérieur et de la mobilité (28).
+aux prescriptions légales doit être réalisée dans le délai fixé par le département(33);
+b) les constructions ou installations existantes que leur propriétaire s’engage à démolir dans le délai fixé par le département (33).
+2 Lorsque les causes de la dérogation n’existent plus, le raccordement doit être exécuté dans un délai fixé par le département (33).
 Art. 68(19) Surveillance
-1 Les installations privées d’évacuation et de traitement des eaux sont soumises à la surveillance du département de l’intérieur et de la mobilité (28).
+1 Les installations privées d’évacuation et de traitement des eaux sont soumises à la surveillance du département (33).
 2 Les propriétaires d’installations privées peuvent être tenus de supporter les frais de contrôle.
 Art. 69(19) Autorisation – Frais d’expertise et de levé géométrique
-1 Aucune installation ne peut être établie ou modifiée sans autorisation préalable du département de l’intérieur et de la mobilité (28).
+1 Aucune installation ne peut être établie ou modifiée sans autorisation préalable du département (33).
 2 Les frais d’expertise éventuels sont à la charge du requérant.
 3 Lors de leur réalisation, les installations privées doivent faire l’objet d’un levé géométrique conforme à l’exécution et réalisé aux frais des propriétaires.
 Art. 70(19) Mise hors service
 Au fur et à mesure de la construction d’installations publiques d’évacuation et de traitement des eaux, les propriétaires peuvent être tenus de mettre leurs installations privées hors
 service.
 Art. 71(19) Installations individuelles d’assainissement
-1 Le département de l’intérieur et de la mobilité (28) fixe, par voie réglementaire, les conditions que doivent respecter les installations individuelles d’assainissement.
-2 Le département de l’intérieur et de la mobilité (28) peut fixer des conditions particulières.
+1 Le département (33) fixe, par voie réglementaire, les conditions que doivent respecter les installations individuelles d’assainissement.
+2 Le département (33) peut fixer des conditions particulières.
 Art. 72(19) Installations collectives privées d’assainissement
 1 Les projets d’installations collectives privées d’assainissement doivent s’intégrer dans les plans régionaux et généraux d’évacuation des eaux.
-2 Le département de l’intérieur et de la mobilité (28) fixe, dans chaque cas, les conditions que doivent remplir ces installations par analogie avec les conditions prévues pour les
-installations publiques similaires.
+2 Le département (33) fixe, dans chaque cas, les conditions que doivent remplir ces installations par analogie avec les conditions prévues pour les installations publiques similaires.
 3 Les nouvelles installations collectives privées doivent être reportées au cadastre des installations d’évacuation et de traitements de eaux aux frais des propriétaires.
 Art. 73(19) Dimensions supérieures
-Le département de l’intérieur et de la mobilité (28) peut, dans l’intérêt public, exiger pour les installations privées d’évacuation et de traitement des eaux des dimensions supérieures à
-celles qu’aurait nécessité l’assainissement des constructions ou biens-fonds intéressés. Les frais supplémentaires qui en résultent sont supportés par les autorités intéressées.
+Le département(33) peut, dans l’intérêt public, exiger pour les installations privées d’évacuation et de traitement des eaux des dimensions supérieures à celles qu’aurait nécessité
+l’assainissement des constructions ou biens-fonds intéressés. Les frais supplémentaires qui en résultent sont supportés par les autorités intéressées.
 Art. 74(19) Reprise d’installations privées
 1 Lors du transfert d’une voie privée au domaine public, les réseaux d’assainissement collectifs privés qui s’y trouvent sont incorporés au réseau public.
 2 Lorsque des installations d’évacuation ou de traitement collectives privées présentent un intérêt public, le Conseil d’Etat peut, à la demande de leur propriétaire, incorporer ces
 installations, sans indemnité, aux réseaux publics, à condition qu’elles soient convenablement réalisées et en bon état d’entretien et que les servitudes nécessaires soient inscrites au
 registre foncier.
 Art. 75(19) Installations agricoles
-1 Le département de l’intérieur et de la mobilité (28) fixe, par voie réglementaire, les conditions générales que doivent respecter les installations des exploitations agricoles telles que
-silos, étables et fosses à purin.
-2 Le département de l’intérieur et de la mobilité (28) peut fixer des conditions particulières.
-3 Les conditions fixées par le département de l’intérieur et de la mobilité (28) ne peuvent aller sans compensation au-delà de ce que prévoit la loi fédérale.
+1 Le département (33) fixe, par voie réglementaire, les conditions générales que doivent respecter les installations des exploitations agricoles telles que silos, étables et fosses à purin.
+2 Le département (33) peut fixer des conditions particulières.
+3 Les conditions fixées par le département (33) ne peuvent aller sans compensation au-delà de ce que prévoit la loi fédérale.
 Art. 76(19) Installations de stockage d’hydrocarbures
-1 Le département de l’intérieur et de la mobilité (28) édicte, par voie réglementaire, les prescriptions techniques générales et prend les mesures nécessaires pour qu’aucune pollution
-des eaux ne puisse résulter de la présence de réservoirs, d’entrepôts et de conduites d’hydrocarbures.
-2 Le département de l’intérieur et de la mobilité (28) peut fixer des conditions particulières.
+1 Le département (33) édicte, par voie réglementaire, les prescriptions techniques générales et prend les mesures nécessaires pour qu’aucune pollution des eaux ne puisse résulter de
+la présence de réservoirs, d’entrepôts et de conduites d’hydrocarbures.
+2 Le département (33) peut fixer des conditions particulières.
 Art. 77(19) Entretien et contrôle des installations
 1 Les installations privées doivent être maintenues par leurs propriétaires en parfait état d’entretien et de fonctionnement.
 2 Elles doivent être facilement accessibles.
 Art. 78(19) Responsabilité des propriétaires
-
 Les propriétaires des installations privées sont responsables vis-à-vis des pouvoirs publics de tout dommage consécutif à un vice de construction, à un défaut d’entretien ou à
 l’inobservation des prescriptions légales et réglementaires.
 [Art. 79, 80, 81, 82, 83] (19)
 
 Chapitre IV(19) Financement
+
 § 1 Financement (Fonds cantonal d’assainissement des eaux) (15)
 Art. 84(25) Principe
 1 L'établissement, la transformation, l'entretien et l'exploitation du réseau primaire tels que définis à l'article 57, sont à la charge des Services industriels. Le financement est assuré par
@@ -524,7 +516,7 @@ Art. 90(15) Taxe annuelle d’épuration
 d’exploitation et d’investissement du réseau primaire et varie entre 0,38 F et 2 F par m3 de la consommation d’eau fournie par les services de distribution d’eau. Le montant de la taxe
 est fixé par le règlement d’application. Pour les entreprises artisanales et industrielles, la taxe est fixée en fonction de la quantité, de la nature et du degré de pollution des eaux
 résiduaires. Si, pour ces entreprises, la taxe annuelle d’épuration constitue une charge financière disproportionnée, un abattement peut être accordé sur demande dûment motivée
-adressée au département de l’intérieur et de la mobilité(28).
+adressée au département (33).
 2 La taxe annuelle d’épuration est perçue chaque année, en même temps que leurs propres factures, par les services et entreprises de distribution d’eau. Le règlement d’application fixe
 les modalités de cette perception.
 Art. 91(15) Taxe d’écoulement
@@ -543,8 +535,8 @@ déterminé conformément aux dispositions du règlement sur les eaux résiduair
 7 En cas de changement des conditions ayant prévalu au moment du calcul de la taxe, une taxe complémentaire est perçue à l’augmentation de la surface brute d’habitation, de
 plancher, et pour les eaux résiduaires industrielles en fonction de leur quantité, laquelle est calculée conformément aux alinéas 2 à 6 ci-dessus.
 8 Le règlement d’application fixe le détail de la taxe dans le cadre des montants prévus dans le présent article.
-9 Les taxes d’écoulement sont perçues par le département de l’intérieur et de la mobilité (28) lors de la délivrance des autorisations de construire ou à l’occasion du raccordement d’un
-bâtiment existant à l’égout public. Elles sont créditées à un compte spécial ouvert au nom de chaque commune.
+9 Les taxes d’écoulement sont perçues par le département (33) lors de la délivrance des autorisations de construire ou à l’occasion du raccordement d’un bâtiment existant à l’égout
+public. Elles sont créditées à un compte spécial ouvert au nom de chaque commune.
 
 § 3 Subventions fédérales (15)
 Art. 92(15) Autorité compétente
@@ -574,7 +566,6 @@ dispositions légales sont modifiées.
 3 En cas de gestion défaillante du réseau primaire, le Conseil d’Etat peut prendre en tout temps, moyennant une mise en demeure préalable, les mesures adaptées en lieu et place de
 l’exploitant.
 Art. 95(20) Exploitation
-
 1 L’autorisation d’exploiter est délivrée aux Services industriels, qui exploitent le réseau primaire sous leur responsabilité et dans le cadre de leur organisation. Ils ne peuvent pas
 déléguer à des tiers les tâches qui leur sont confiées sous réserve des autorisations délivrées à des tiers. Les compétences communales en matière de réseau secondaire sont
 réservées.
@@ -582,10 +573,11 @@ réservées.
 3 Les Services industriels tiennent une comptabilité séparée des frais d’exploitation et d’investissement du réseau primaire comportant notamment les recettes, les coûts afférents aux
 différentes prestations et les amortissements. Cette comptabilité séparée est intégrée aux comptes généraux des Services industriels.
 4 Les Services industriels soumettent chaque année au Conseil d’Etat un rapport d’exploitation du réseau primaire comprenant un bilan environnemental, lequel est inclus dans le
+
 rapport de gestion des Services industriels. Les comptes annuels d’exploitation du réseau primaire ainsi que le rapport d’exploitation sont communiqués pour information à la
 commission interne du personnel instituée à l’alinéa 6 ci-après.
-5 L’exploitation du réseau primaire et son bon fonctionnement sont soumis au contrôle du département de l’intérieur et de la mobilité (28).
-6 Il est institué une commission interne du personnel affecté au réseau primaire ayant notamment pour tâche d’examiner les questions relevant de son exploitation, qui comprend sept
+5 L’exploitation du réseau primaire et son bon fonctionnement sont soumis au contrôle du département (33).
+6 Il est institué une commission interne du personnel affecté au réseau primaire ayant notamment pour tâche d’examiner les questions relevant de son exploitation, qui comprend 7
 représentants du personnel concerné élus tous les 4 ans au scrutin proportionnel. Si elle procède à l’examen d’une installation du réseau primaire, elle en avise préalablement le chef
 d’exploitation. La commission se réunit en fonction des besoins ou sur demande des représentants du personnel, mais au moins 10 fois par an. Elle adresse au chef d’exploitation, le
 cas échéant à d’autres autorités, tout rapport qu’elle estime utile sur le fonctionnement du réseau primaire. La commission rencontre régulièrement le chef d’exploitation. Elle nomme
@@ -636,8 +628,7 @@ le libère des conséquences civiles, pénales et administratives des infraction
 
 Chapitre IA(21) Police de la protection des eaux
 Art. 121A(21) Police de la protection des eaux
-1 Le département de l’intérieur et de la mobilité (28) effectue les tâches relevant de la police de la protection des eaux au sens de l’article 49 de la loi fédérale sur la protection des
-eaux, du 24 janvier 1991.
+1 Le département (33) effectue les tâches relevant de la police de la protection des eaux au sens de l’article 49 de la loi fédérale sur la protection des eaux, du 24 janvier 1991.
 2 La police de la protection des eaux a, entre autres, les missions suivantes dans le domaine de la protection des eaux :
 a) constater les infractions à la législation;
 b) collaborer avec les autres services d’intervention;
@@ -657,7 +648,6 @@ des barrages, des dérivations d’eau, des rigoles ou des excavations, en assé
 Chapitre II Sanctions
 Art. 122 Amendes
 1 Est passible d’une amende administrative de 100 F à 60 000 F tout contrevenant : (10)
-
 a) à la présente loi;
 b) aux règlements et arrêtés édictés en vertu de la présente loi;
 c) aux ordres donnés par l’autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
@@ -666,6 +656,7 @@ conformes aux prescriptions légales.
 3 Il est tenu compte, dans la fixation de l’amende, du degré de gravité de l’infraction.
 Art. 123 Procès-verbaux
 1 Les amendes sont infligées par l’autorité compétente sans préjudice de plus fortes peines en cas de crimes ou délits.
+
 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
 
 Chapitre III Recouvrement des frais, participations et contributions
@@ -679,16 +670,17 @@ Sur la base du tableau de répartition prévu à l’article 8, les participatio
 exigibles au fur et à mesure des travaux.
 Art. 126 Contributions des particuliers
 1 Les contributions des particuliers à l’établissement, à l’entretien et au renouvellement des installations d’évacuation et épuration des eaux usées sont mises à leur charge par la
-notification d’un bordereau par le département de l’intérieur et de la mobilité(28).
+notification d’un bordereau par le département(33).
 2 Ce bordereau peut être frappé d’un recours conformément aux dispositions de la présente loi.
 Art. 127 Solidarité
 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées au paiement des frais, participations et contributions.
 Art. 128 Poursuites
 1 Les décisions définitives infligeant une amende ainsi que les bordereaux définitifs relatifs aux émoluments administratifs, aux frais des travaux d’office ou exécutés directement par
-l’autorité compétente et aux contributions des particuliers sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
+l’autorité compétente et aux contributions des particuliers sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite,
+du 11 avril 1889.
 2 (31)
-3 Le recouvrement est poursuivi à la requête du conseiller d’Etat chargé du département de l’intérieur et de la mobilité ou du département de la sécurité, de la police et de
-l’environnement(28), pour les créances de l’Etat, et à la requête du maire pour les communes, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite.
+3 Le recouvrement est poursuivi à la requête du conseiller d’Etat chargé du département (33), pour les créances de l’Etat, et à la requête du maire pour les communes, conformément
+aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 4 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur.
 Art. 129 Hypothèque légale
 1 Le paiement des amendes, des émoluments administratifs, des frais des travaux d’office ou exécutés directement par l’autorité compétente, des participations aux travaux et des
@@ -697,17 +689,16 @@ contributions des particuliers est garanti par une hypothèque légale (art. 836
 public et prime tout autre gage immobilier.
 3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
 4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque que pour la part qui le concerne.
-5 L’hypothèque est inscrite au registre foncier à titre déclaratif sur la seule réquisition du département de l’intérieur et de la mobilité ou du département de la sécurité, de la police et de
-l’environnement(28), accompagnée de la décision ou du bordereau de l’autorité compétente dûment visé par le conseiller d’Etat chargé du département de l’intérieur et de la mobilité ou
-du département de la sécurité, de la police et de l’environnement(28).
+5 L’hypothèque est inscrite au registre foncier à titre déclaratif sur la seule réquisition du département (33), accompagnée de la décision ou du bordereau de l’autorité compétente
+dûment visé par le conseiller d’Etat chargé du département (33).
 6 Pour les participations aux travaux, l’inscription d’une hypothèque légale peut être requise dès l’approbation du projet définitif par le Conseil d’Etat.
 
 Chapitre IV Voies de recours
 Section 1 Recours au Tribunal administratif de première instance (30)
 Art. 130 (27) Recours
-A l'exception des cas où la loi prévoit une procédure d'opposition, toute décision ou sanction prise par le département de l’intérieur et de la mobilité ou le département de la sécurité, de
-la police et de l’environnement(28) ou une commune en application de la présente loi ou de ses règlements d'exécution peut faire l'objet d'un recours au Tribunal administratif de
-première instance(30), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+A l'exception des cas où la loi prévoit une procédure d'opposition, toute décision ou sanction prise par le département (33) ou une commune en application de la présente loi ou de ses
+règlements d'exécution peut faire l'objet d'un recours au Tribunal administratif de première instance(30), dans sa composition prévue par l'article 143 de la loi sur les constructions et les
+installations diverses, du 14 avril 1988.
 [Art. 131, 132] (2)
 Art. 133 (18)
 [Art. 134, 135] (2)
@@ -728,19 +719,18 @@ Art. 151 Rétroactivité
 Les contributions d’écoulement et d’épuration sont applicables avec effet rétroactif aux immeubles raccordés au réseau public d’égouts sans épuration préalable et dont :
 a) les propriétaires se sont engagés lors de ce raccordement à payer les contributions concernant l’épuration collective des eaux usées;
 b) l’autorisation de construire a été délivrée à leur propriétaire sous réserve du paiement de ces contributions.
-
 Art. 152 Taxe provisoire
-Les immeubles qui ont été soumis au paiement des taxes prévues par le règlement du 18 novembre 1958 autorisant le département de l’intérieur et de la mobilité (28) à percevoir une
-taxe provisoire d’épuration des eaux restent soumis à ce même règlement et sont, par conséquent, exonérés du paiement de la contribution d’épuration.
+Les immeubles qui ont été soumis au paiement des taxes prévues par le règlement du 18 novembre 1958 autorisant le département des travaux publics à percevoir une taxe provisoire
+d’épuration des eaux restent soumis à ce même règlement et sont, par conséquent, exonérés du paiement de la contribution d’épuration.
 Art. 153 Parts communales
 La part de la taxe provisoire d’épuration attribuée aux communes par le règlement du 18 novembre 1958 reste à leur disposition pour l’exécution des obligations leur incombant en
 application du titre IV.
 Art. 154 Autorisations et concessions
 Toutes les autorisations et concessions accordées antérieurement à la présente loi restent en vigueur.
+
 Art. 154A(21) Constructions en zones de danger dû aux crues
 Pour les constructions et installations existantes dûment autorisées, situées en zones de danger élevé ou moyen au sens de l’article 14 de la présente loi et présentant un déficit
-flagrant de protection, le département de l’intérieur et de la mobilité (28) prend, selon les possibilités, les mesures adaptées pour protéger les biens et les personnes contre les dangers
-dus aux crues.
+flagrant de protection, le département(33) prend, selon les possibilités, les mesures adaptées pour protéger les biens et les personnes contre les dangers dus aux crues.
 Art. 154B(21) Carte des surfaces inconstructibles
 Tant que la carte des surfaces inconstructibles prévue à l'article 15 de la présente loi n'est pas adoptée, le plan n° 27014/600 demeure en vigueur.
 
@@ -784,7 +774,7 @@ L sur les eaux
 a. approuvée par le Conseil fédéral
 le 08.01.1962
 Modifications :
-1. n.t. : 8/2 phr. 1; 108/2 phr. 2
+1. n.t. : 8/2 phr. 1, 108/2 phr. 2
 2. a. : 131-132, 133/1-2 (d. : 133/3 >> 133), 134-135, 138-142, 144-147
 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 149;
 a. : 150
@@ -811,12 +801,12 @@ a. : 107-114
 17. n. : 6/2, 22/3, ( d. : 26/5 >> 26/6) 26/5,
 titre IVA (107-113)
 18. n.t. : 130, 137; a. : 133, 136
-19. n. : chap. IV du titre IV
-n.t. : 3, 31/1, titre IV, chap. I du titre IV, 53-56, chap. II du titre IV, 57-63, chap. III du titre IV, 64-78, 84
+19. n. : chap. IV du titre IV;
+n.t. : 3, 31/1, titre IV, chap. I du titre IV, 53-56, chap. II du titre IV, 57-63, chap. III du titre IV, 64-78, 84;
 a. : 79-83, section 4 du chap. II du titre IV, 93-106
 20. n. : chap. V du titre IV, 93-98;
 n.t. : 57, 60/1
-21. n. : 1°-3°con., section 1-2 du chap. III du titre II, titre III, 39 , chap. I A, 121A-121B, 154A-154B, 157/e;
+21. n. : 1°-3°cons., section 1-2 du chap. III du titre II, titre III, 39 , chap. I A, 121A-121B, 154A-154B, 157/e;
 n.t. : titre I, 1-9, titre II, chap. I du titre II, 10-15, chap. II du titre II, 16-18, chap. III du titre II, 19-25, 26, 27-38, 40-42, titre IV, § 1-2 du titre IV , (d. : 107 >> 43),
 (d. : 109-113 >> 44-48), ( d. : titre IV >> titre V), ( d. : titre V >> titre VI);
 a. : chap. I-III du titre I, titre IV A, 49-52, 107-114, 149
@@ -824,7 +814,7 @@ a. : chap. I-III du titre I, titre IV A, 49-52, 107-114, 149
 23. a. : 155/b
 24. n.t. : rectification selon 7C/1, B 2 05 (15)
 25. n. : 34 (note);
-n.t. : 34/2, 34/4, 55/1, 55/6, 57/2, 84, 88/d, 93/2a, 97/a
+n.t. : 34/2, 34/4, 55/1, 55/6, 57/2, 84, 88/d, 93/2a, 97/a;
 a. : 34/5, 55/3f, 85, 86, 87, 96, 98
 26. n. : 11A; n.t. : 47/b
 27. n.t. : section 1 du chap. IV du titre VI, 130
@@ -835,6 +825,8 @@ a. : 34/5, 55/3f, 85, 86, 87, 96, 98
 a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
 31. a. : 128/2
 32. n.t. : rectification selon 7C/1, B 2 05 (19/3, 45/1)
+33. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4, 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3,
+66/1, 66/2, 67/1 phr. 1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 154A)
 
 19.04.1963 31.05.1963
 06.12.1968 01.03.1969
@@ -873,3 +865,4 @@ a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
 01.01.2011 01.01.2011
 27.05.2011 27.09.2011
 15.05.2012 15.05.2012
+03.06.2013 03.06.2013
