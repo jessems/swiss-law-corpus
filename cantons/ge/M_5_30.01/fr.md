@@ -1,18 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "M 5 30.01"
-title: "Règlement d'exécution de la loi visant à encourager l'implantation, la sauvegarde et l'entretien des surfaces de compensation écologique"
+title: "Règlement d'exécution de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique"
 lang: "fr"
-version: "2011-04-07"
-source: "https://www.lexfind.ch/tolv/174390/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/174391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31326"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi visant à
 encourager l'implantation, la sauvegarde et
-l'entretien des surfaces de compensation
-écologique
+l'entretien de surfaces de compensation
+écologique(6)
 (RECE)
 
 M 5 30.01
@@ -144,7 +144,7 @@ Date d'adoption Entrée en vigueur
 
 M 5 30.01
 
-R d’exécution de la loi visant à encourager l’implantation, la sauvegarde et l’entretien des surfaces de
+R d’exécution de la loi visant à encourager l’implantation, la sauvegarde et l’entretien de surfaces de
 compensation écologique
 
 20.02.2002
@@ -162,8 +162,10 @@ compensation écologique
 27.11.2008
 
 30.03.2011
+03.06.2013
 
 07.04.2011
+03.06.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -172,3 +174,4 @@ Modifications :
 4. n. : (d. : 4/e-g >> 4/g-i) 4/e-f, 10A, 10B, 16A, 17A;
 n.t. : 1, 3, 4/i, 6/2, 7/3, 7/4, 9/2, 10/1, 10/3, 12/2, 13, 14/2, 16, 18, 19, 20
 5. n.t. : 21
+6. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement)
