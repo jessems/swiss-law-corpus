@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/178571/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/178572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ Art. 2 Autorité d'application et d'exécution
 1 Le département de l'instruction publique, de la culture et du sport (6) (ci‑après : département), soit pour lui la direction générale de l’office de l’enfance et de la jeunesse (9), agit en tant
 qu’autorité de surveillance au sens de l’ordonnance fédérale et est chargé de l’exécution de la loi cantonale et du présent règlement.
 2 Par ailleurs, le service de santé de l’enfance et de la jeunesse (9) est compétent s'agissant de l'hygiène et de la santé des mineurs dans le secteur de la petite enfance, conformément
-à l’article 8 de la loi sur l’office de la jeunesse, du 28 juin 1958.
+à l’article 8 de la loi sur l’office de l’enfance et de la jeunesse(10), du 28 juin 1958.
 
 Chapitre II Procédure d’autorisation et de surveillance des structures d’accueil
 Art. 3 Requête d'autorisation
@@ -516,6 +516,7 @@ n.t. : intitulé du règlement, cons., 1/a, chap. III, 10, 11, 12, 16, 25/1d 2°
 9. n.t. : Remplacement de « office de la jeunesse », « service de santé de la jeunesse » et « service d’évaluation des lieux de placement » par « office de l’enfance et de la
 jeunesse », « service de santé de l'enfance et de la jeunesse » et « service d'autorisation et de surveillance de l'accueil de jour » : 2/1, 2/2, 24/1, 24/3, 25/1a 1°, 25/1c 1°,
 25/1c 2°, 26, 27 (note), 27/1 phr. 1, 28/1
+10. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 
 20.02.2007 20.02.2007
 11.11.2008 11.11.2008
@@ -526,3 +527,5 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 27.07.2011 01.09.2011
 04.03.2013 04.03.2013
 24.04.2013 01.05.2013
+
+03.06.2013 03.06.2013
