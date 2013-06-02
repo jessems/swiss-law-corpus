@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 35"
 title: "Loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174317/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/174319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31320"
 format: "pdf"
 ---
@@ -64,19 +64,19 @@ Art. 8 Contrôle – Coordination
 Art. 9 Commission de l’éducation spécialisée – Composition
 1 Une commission de l’éducation spécialisée est instituée.
 2 Elle est composée de 12 à 15 membres soit :
-a) du directeur de l’office de la jeunesse ou de son représentant;
+a) du directeur de l’office de l’enfance et de la jeunesse (2) ou de son représentant;
 b) du représentant de chaque département concerné;
-c) de 2 représentants des services placeurs de l’office de la jeunesse et d’un représentant du Tribunal des mineurs; (1)
+c) de 2 représentants des services placeurs de l’office de l’enfance et de la jeunesse (2) et d’un représentant du Tribunal des mineurs; (1)
 d) d’un représentant de l’autorité de surveillance en matière de placements de mineurs;
 e) de 2 représentants des employeurs;
 f) de 3 représentants du personnel éducatif dont un responsable d’institution;
 g) d’un représentant des centres de formation concernés;
 h) d’un ou plusieurs experts.
-3 Les membres de la commission sont désignés par le Conseil d’Etat, sur proposition des milieux intéressés qu’ils représentent, pour une durée de 4 ans, renouvelables deux fois au
+3 Les membres de la commission sont désignés par le Conseil d’Etat, sur proposition des milieux intéressés qu’ils représentent, pour une durée de 4 ans, renouvelables 2 fois au
 maximum, pour les personnes visées par l’alinéa 2 ci-dessus, lettres e à h.
-4 La commission est présidée par le directeur général de l’office de la jeunesse ou son représentant.
+4 La commission est présidée par le directeur général de l’office de l’enfance et de la jeunesse (2) ou son représentant.
 5 La commission peut désigner des sous-commissions de travail permanentes ou ponctuelles; dans ce cadre, elle peut faire appel à des spécialistes extérieurs.
-6 La commission se réunit au moins quatre fois l’an.
+6 La commission se réunit au moins 4 fois l’an.
 Art. 10 Rôle
 1 La commission participe à l’élaboration de la politique de l’éducation spécialisée et émet des préavis à l’intention des départements concernés.
 2 Elle évalue les besoins en placement et les prestations offertes par le dispositif institutionnel du canton.
@@ -106,8 +106,11 @@ Entrée en vigueur
 06.08.1994
 
 26.09.2010
+03.06.2013
 
 01.01.2011
+03.06.2013
 
-Modification :
+Modifications :
 1. n.t. : 9/2c
+2. n.t. : rectification selon 7C/1, B 2 05 (9/2a, 9/2c, 9/4)
