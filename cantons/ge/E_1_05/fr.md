@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2013-02-21"
-source: "https://www.lexfind.ch/tolv/175908/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/175909/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -320,7 +320,7 @@ Art. 36 Enquête – Etablissement des faits
 2 Le Tribunal de protection procède à l’instruction complète du dossier. Il établit d’office les faits et procède à toutes mesures probatoires utiles, en particulier il auditionne la personne
 concernée et convoque les témoins dont il estime la déposition nécessaire. Il peut également requérir tout rapport des organes administratifs ou de police, pièces dont les parties
 peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y oppose.
-3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service des tutelles d’adultes.
+3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service de protection de l’adulte (2).
 4 Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procès-verbal est signé par le juge et par son greffier.
 5 L’instruction a lieu indépendamment de la présence des parties.
 6 Le Tribunal de protection peut en tout temps ordonner un complément d’enquête.
@@ -1413,8 +1413,8 @@ les choses dont la valeur excède manifestement 10 F, ainsi que régler la proc�
 Art. 230 (1) Surveillance des fondations et des institutions de prévoyance
 L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des
 institutions de prévoyance, du 14 octobre 2011.
-Art. 231 Office de la jeunesse
-Le service compétent pour prendre les mesures de protection des mineurs est désigné par la loi sur l'office de la jeunesse, du 28 juin 1958.
+Art. 231 Office de l’enfance et de la jeunesse (2)
+Le service compétent pour prendre les mesures de protection des mineurs est désigné par la loi sur l'office de l’enfance et de la jeunesse (2), du 28 juin 1958.
 Art. 232 Service cantonal d'avance et de recouvrement des pensions alimentaires
 Le service cantonal d'avance et de recouvrement des pensions alimentaires est l'office prévu aux articles 131 et 290 CC.
 Art. 233 Département de l'instruction publique, de la culture et du sport
@@ -1531,8 +1531,11 @@ Entrée en vigueur
 01.01.2013
 
 21.02.2013
+03.06.2013
 
 21.02.2013
+03.06.2013
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 216A/3a, B 1 01 (230)
+2. n.t. : rectification selon 7C/1, B 2 05 (36/3, 231 (note), 231)
