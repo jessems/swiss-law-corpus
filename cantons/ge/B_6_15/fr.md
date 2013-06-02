@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 15"
 title: "Loi sur l’encouragement aux sports"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178278/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/178279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31688"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ Composition
 1 Le Conseil d’Etat nomme, au début de chaque législature, une commission cantonale des sports.
 2 Cette commission est composée comme suit :
 a) le conseiller d’Etat chargé du département compétent ou son remplaçant;
-b) le directeur du service des loisirs du département de l’instruction publique, de la culture et du sport (2);
+b) le directeur du service des loisirs éducatifs (5) du département de l’instruction publique, de la culture et du sport (2);
 c) le maître des sports pour l’enseignement universitaire;
 d) l’inspecteur de gymnastique pour l’enseignement secondaire;
 e) le responsable du secteur de l’éducation physique pour l’enseignement primaire; (3)
@@ -90,14 +90,17 @@ Entrée en vigueur
 18.05.2010
 02.07.2010
 03.09.2012
+03.06.2013
 
 28.02.2006
 18.05.2010
 31.08.2010
 03.09.2012
+03.06.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/2b, 3/2f)
 3. n.t. : 3/2e
 4. n.t. : rectification selon 7C/1, B 2 05 (3/2f)
+5. n.t. : rectification selon 7C/1, B 2 05 (3/2b)
