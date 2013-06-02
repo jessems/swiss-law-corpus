@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/170221/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/170222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -112,9 +112,9 @@ manière catégorique sur cette question (art. 75a, al. 1, et 90, al. 4bis, CP).
 2 La commission entend le condamné. Elle peut toutefois renoncer à son audition en motivant ce choix.
 3 La commission est composée :
 a) de 3 magistrats du Ministère public, désignés par le procureur général;
-b) de 3 fonctionnaires rattachés à l’office cantonal de la détention (4), nommés par le Conseil d’Etat;
+b) de 3 fonctionnaires rattachés à l’office cantonal de la détention (5), nommés par le Conseil d’Etat;
 c) de 3 psychiatres, nommés par le Conseil d’Etat.
-4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office cantonal de la détention (4) et d’un psychiatre.
+4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office cantonal de la détention (5) et d’un psychiatre.
 5 En cas d’empêchement ou de récusation de l’ensemble des commissaires titulaires issus du même corps, leur autorité de nomination désigne un suppléant.
 6 Siégeant en séance plénière, la commission adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise. (1)
 Art. 5 Département de la sécurité(2)
@@ -180,6 +180,13 @@ l'autorisation préalable du Grand Conseil (art. 7, al. 2, lettre b, CPP).
 3 La décision du Grand Conseil est prise à la majorité absolue et sur présentation d'un rapport de la commission législative, qui aura notamment entendu celui qui fait l'objet de la
 demande d'autorisation de poursuivre.
 4 Le Grand Conseil délibère à huis clos.
+Art. 10A(4) Activités de la police, des agents de la police municipale et des membres du Corps des gardes-frontière
+En matière de procédure pénale, sont régies par le code de procédure pénale les activités (art. 15 CPP) :
+a) de la police, au sens de la loi sur la police, du 26 octobre 1957;
+b) des agents de la police municipale, au sens et dans les limites de la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes
+auxiliaires des communes, du 20 février 2009;
+c) des membres du Corps des gardes-frontière, dans les limites posées par un accord liant à cet effet le Conseil d'Etat, le Ministère public et l'administration fédérale des
+douanes.
 
 Chapitre II Dispositions générales de procédure
 Art. 11 Autorités administratives compétentes en matière de contraventions
@@ -189,13 +196,13 @@ compétence.
 3 Pour garantir l'exercice uniforme de l'action publique (art. 16, al. 1, CPP), le Ministère public peut édicter des directives générales et abstraites à l'attention du service des
 contraventions.
 4 Aux fins d'application de la procédure ordinaire, le Ministère public peut dessaisir le service des contraventions tant que celui-ci n'a pas rendu d'ordonnance pénale (art. 357, al. 2,
+
 CPP) ou d'ordonnance de classement (art. 357, al. 3, CPP).
 Art. 12 Jonction de procédures
 La jonction de plusieurs procédures pénales (art. 29 et 30 CPP) a pour effet de proroger la compétence en faveur de la juridiction de jugement habilitée à prononcer la sanction la plus
 grave.
 Art. 13 Langue de la procédure
 La langue de la procédure est le français (art. 67, al. 1, CPP).
-
 Art. 14 Chronique judiciaire
 La loi sur l’organisation judiciaire, du 26 septembre 2010, et ses dispositions d’exécution régissent l’accréditation des chroniqueurs judiciaires et définissent leurs droits et leurs devoirs
 (art. 72 CPP).
@@ -271,6 +278,7 @@ pénale de recours de la Cour de justice (art. 235, al. 5, CPP).
 2 Les articles 379 à 397 CPP s’appliquent par analogie.
 Art. 31 Morts suspectes
 Sont soumis à l'obligation d'annoncer sur-le-champ à la police ou au Ministère public les cas de mort suspecte (art. 253, al. 4, CPP) :
+
 a) les médecins, en particulier le médecin qui a constaté le décès et le médecin traitant;
 b) le directeur de l'institution de santé, au sens de l'article 100 de la loi sur la santé, du 7 avril 2006, dans laquelle le décès est intervenu.
 Art. 32 Surveillance de la correspondance par poste et télécommunication et autres mesures techniques de surveillance
@@ -354,6 +362,7 @@ de l’ordonnance pénale (art. 32, al. 1, PPMin);
 d) l’autorité d’exécution (art 16, 17, 18, al. 1, phr. 1, 19, 23, al. 4 et 5, 24, al. 2 et 3, 28, 29 et 31, al. 1 et 3, DPMin, en relation avec l’art. 42, al. 1, PPMin).
 2 Le juge du Tribunal des mineurs est compétent pour :
 a) restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou
+
 l’ordonnance de confiscation (art. 70, al. 4, phr. 2, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 b) allouer au lésé le montant de l’amende, les objets et les valeurs patrimoniales confisqués ou le produit de leur réalisation ainsi que les créances compensatrices lorsque ces
 mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 73, al. 3, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
@@ -361,7 +370,6 @@ c) ordonner l’interruption puis la reprise de l’exécution d’une peine pri
 lettre i, DPMin).
 Art. 45 Tribunal des mineurs
 Le Tribunal des mineurs exerce les attributions de l’autorité de jugement (art. 10 à 15, 18, al. 1, phr. 2, 21, 22, 23, al. 1 à 3 et 6, 24, al. 1 et 4, 25, 26, 31, al. 1 à 3 et 5, 32, al. 3 et 4, 34 et
-
 35 DPMin) dans le cadre des débats (art. 34, al. 1, 2 et 4, PPMin).
 Art. 46 Commission d’évaluation de la dangerosité
 La commission d’évaluation de la dangerosité visée à l’article 4 est compétente pour donner son point de vue sur la libération conditionnelle d’un mineur condamné à une peine privative
@@ -375,7 +383,7 @@ Art. 48 Instruction
 1 Le juge du Tribunal des mineurs est compétent pour procéder à l’instruction (art. 6, al. 2, lettre a, PPMin).
 2 Il exerce les attributions que la procédure pénale applicable aux mineurs confère à l’autorité d’instruction.
 Art. 49 Frais d’exécution
-1 L’office de la jeunesse fixe la participation des parents du prévenu mineur aux frais des mesures de protection et de l’observation (art. 45, al. 5, PPMin).
+1 L’office de l’enfance et de la jeunesse (6) fixe la participation des parents du prévenu mineur aux frais des mesures de protection et de l’observation (art. 45, al. 5, PPMin).
 2 Il décide si et dans quelle mesure le prévenu mineur disposant d’un revenu régulier de par son travail ou d’une fortune doit participer aux frais d’exécution (art. 45, al. 6, PPMin).
 3 La loi sur la procédure administrative, du 12 septembre 1985, s’applique.
 
@@ -437,13 +445,13 @@ Art. 61 Suspension et reprise de l’action pénale
 La suspension et la reprise de l’action pénale à l’égard d’une personne poursuivie à l’étranger (art. 20 EIMP) sont ordonnées par :
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
+
 Art. 62 Suspension et reprise de l’exécution d’une sanction
 1 La suspension et la reprise de l’exécution d’une sanction à l’égard d’une personne poursuivie à l’étranger (art. 20 EIMP) sont ordonnées par :
 a) le Tribunal d’application des peines et des mesures;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs a été appliquée (art. 3, al. 1, DPMin; art. 1 PPMin).
 2 La procédure est réglée par les articles 363 à 365 CPP.
 Art. 63 Mandataire d’office
-
 Sous réserve de la compétence de l’office fédéral, le mandataire d’office est désigné (art. 21, al. 1, phr. 2, EIMP) par :
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
@@ -524,12 +532,12 @@ b) recevoir de l’office fédéral le dossier de la procédure pénale étrang�
 Art. 77 Procédure pénale des mineurs
 Lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin), le juge du Tribunal des mineurs est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère de poursuivre une infraction (art. 91, al. 1, EIMP);
+
 b) recevoir de l’office fédéral le dossier de la procédure pénale étrangère (art. 91, al. 2, EIMP).
 
 Chapitre V Délégation de l’exécution des décisions pénales
 Section 1 Délégation à l’étranger
 Art. 78 Requête à l’office fédéral
-
 La présentation à un Etat étranger d’une demande d’exécution d’une décision pénale suisse est requise auprès de l’office fédéral (art. 30, al. 2, EIMP) par :
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs a été appliquée (art. 3, al. 1, DPMin; art. 1 PPMin).
@@ -611,6 +619,7 @@ lettre b, LPADN) sont ordonnés par le Ministère public (art. 7, al. 3, lettre 
 articles 379 à 397 CPP s’appliquent par analogie.
 
 Titre XI Dispositions finales et transitoires
+
 Art. 86 Clause abrogatoire
 Sont abrogés :
 a) la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 17 novembre 2006;
@@ -618,7 +627,6 @@ b) le code de procédure pénale, du 29 septembre 1977;
 c) la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973;
 d) la loi relative au concordat sur l’entraide judiciaire et la coopération intercantonale en matière pénale, du 10 juin 1993. (1)
 Art. 87 Entrée en vigueur
-
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 Art. 88 Dispositions transitoires
 Les dispositions transitoires des actes normatifs fédéraux mentionnés à l’article 1, alinéa 1, s’appliquent par analogie.
@@ -645,11 +653,15 @@ Entrée en vigueur
 
 03.09.2012
 11.10.2012
+21.02.2013
 04.03.2013
+03.06.2013
 
 03.09.2012
 01.01.2013
+01.06.2013
 04.03.2013
+03.06.2013
 
 Modifications :
 1. n. : 4/6, 34A, 79/4, 80/4, 86/d;
@@ -657,4 +669,6 @@ n.t. : 42, 79/3, 80/3, 83, 85;
 a. : 3/ze, 11/5
 2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69)
 3. n.t. : 3/j
-4. n.t. : rectification selon 7C/1, B 2 05 (4/3b, 4/4)
+4. n. : 10A
+5. n.t. : rectification selon 7C/1, B 2 05 (4/3b, 4/4)
+6. n.t. : rectification selon 7C/1, B 2 05 (49/1)
