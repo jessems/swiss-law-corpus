@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/174588/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/174589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -373,7 +373,7 @@ de côté, posée la pointe en bas.
 3 La plaque porte les indications suivantes : service du feu, le numéro de l’hydrante, le diamètre de la conduite avant
 
 branchement de l’appareil et le type de réseau, ainsi que les coordonnées en mètres et décimètres nécessaires à repérer
-l’emplacement de l'hydrante.
+l’emplacement de l’hydrante.
 4 La plaque est fixée au plus près de l’hydrante, contre une façade ou sur un potelet, à une hauteur pouvant varier entre
 1,50 m et 2 m.
 5 Les propriétaires sont tenus de laisser les communes poser des plaques aux endroits voulus, choisis en fonction des
@@ -426,7 +426,7 @@ Consignes
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 4, 5 et 46;(21)
+du 25 juillet 1990, articles 4, 5 et 47(25);(21)
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).
 
@@ -550,7 +550,7 @@ Intervention et évacuation
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 et 46;(21)
+du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 et 47(25);(21)
 – directive no 3;
 – directive no 5;
 
@@ -680,7 +680,7 @@ Intervention, évacuation
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 à 16 et 46;(21)
+du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 à 16 et 47(25);(21)
 – directive N° 2;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).(7)
@@ -841,7 +841,7 @@ Garde de préservation dans les salles de réunions et de spectacles
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, articles
 6, alinéa 1, 9, alinéa 3, et 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 5, alinéa 2, lettres e à g, 8 et 46;(21)
+du 25 juillet 1990, articles 5, alinéa 2, lettres e à g, 8 et 47(25);(21)
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).
 
@@ -911,7 +911,7 @@ d'enfants et tous lieux où des cours sont donnés)
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettres a et d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 4, 5, alinéa 2, lettre e, et 46;(21)
+du 25 juillet 1990, articles 4, 5, alinéa 2, lettre e, et 47(25);(21)
 – demeurent réservées, les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, et
 de son règlement d’application, du 27 février 1978;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
@@ -1094,7 +1094,7 @@ Accès
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettres a et d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 4, 5, 9, alinéa 1, et 46;(21)
+du 25 juillet 1990, articles 4, 5, 9, alinéa 1, et 47(25);(21)
 – règlement d’application de la loi sur les constructions et les installations diverses, du 27 février 1978, article 96;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).(7)
@@ -1336,3 +1336,9 @@ directives 3.4, 3.6, 3.10, 3.13, 3.14, 3.22, 3.23, 4.2, 4.3, 4.4, 4.8, 5.11, 6.1
 04.03.2013
 
 04.03.2013
+
+25. n.t. : rectification selon 7C/1, B 2 05 (directives 1.1, 2.1, 3.1, 4.1, 5.1, 7.1)
+
+03.06.2013
+
+03.06.2013
