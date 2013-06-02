@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/172720/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/172722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ connaissance de cause.(7)
 2 Les élèves peuvent bénéficier de diverses mesures d’assistance pédagogique, telles que des classes d’appui, de rattrapage et de dépannage journalier, ainsi que des études
 surveillées.
 3 Une assistance sociale appropriée est mise à disposition des élèves et de leurs parents, soit par les écoles, soit par les services spécialisés de l’office de l'enfance et de la
-jeunesse(17), dont les activités sont définies par la loi sur l’office de la jeunesse, du 28 juin 1958.
+jeunesse(17), dont les activités sont définies par la loi sur l’office de l’enfance et de la jeunesse (18), du 28 juin 1958.
 
 Chapitre II Direction de l’enseignement secondaire
 Art. 3 Direction
@@ -552,10 +552,12 @@ Entrée en vigueur
 01.01.2011
 12.10.2011
 24.04.2013
+03.06.2013
 
 01.01.2011
 20.10.2011
 01.05.2013
+03.06.2013
 
 Modifications :
 1. n.t. : 29-30, 33/6-7
@@ -567,7 +569,7 @@ Modifications :
 7. n.t. : 1/6, 2/1, 5/6
 8. n. : (d. : 15/3 >> 15/4) 15/3; 23A, 35/1f;
 n.t. : 13, 15/2b, 19/3, 21/2-3, 22, 23/1, 24/2;
-a. :16/5-6
+a. : 16/5-6
 9. n.t. : 24/2; a. : 23A/4
 10. n.t. : 46/3
 11. a. : 34/4
@@ -578,3 +580,4 @@ n.t. : 20, 28/1, 29, 30, 31, 32/2, 32/3, 33, 34
 15. n.t. : rectification selon 7C/1, B 2 05 (30 (note), 30, 34E/4)
 16. n. : 22/3, 24/3, 24/4
 17. n.t. : Remplacement de « office de la jeunesse » par « office de l'enfance et de la jeunesse » : 2/3, 5/6, 34B/6, 34D/2
+18. n.t. : rectification selon 7C/1, B 2 05 (2/3)
