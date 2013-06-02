@@ -4,8 +4,8 @@ sr: "0.414.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/423"
 title: "Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region"
 lang: "de"
-version: "2007-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20070918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20070918-de-pdf-a.pdf"
+version: "2013-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20130603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20130603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Lissabon am 11. April 1997
 Unterzeichnet von der Schweiz am 24. März 19982
 In Kraft getreten für die Schweiz am 1. Februar 1999
 
-(Stand am 1. Oktober 2007)
+(Stand am 3. Juni 2013)
 
 Die Vertragsparteien dieses Übereinkommens,
 In dem Bewusstsein, dass das Recht auf Bildung ein Menschenrecht ist und dass die
@@ -217,8 +217,7 @@ Wesentliche Grundsätze in Bezug auf die Bewertung
 von Qualifikationen
 Art. III.1
 (1) Inhabern von Qualifikationen, die in einer der Vertragsparteien ausgestellt
-wurden, ist auf ein an die geeignete Stelle gerichtetes Ersuchen angemessener
-Zugang zu einer Bewertung dieser Qualifikationen zu ermöglichen.
+wurden, ist auf ein an die geeignete Stelle gerichtetes Ersuchen angemessener Zugang zu einer Bewertung dieser Qualifikationen zu ermöglichen.
 (2) In dieser Hinsicht darf es keine Diskriminierung auf Grund des Geschlechts, der
 Rasse, der Hautfarbe, einer Behinderung, der Sprache, der Religion, der politischen
 oder sonstigen Anschauungen, der nationalen, ethnischen oder sozialen Herkunft,
@@ -228,8 +227,8 @@ Qualifikation, deren Anerkennung angestrebt wird, nicht zusammenhängen. Um
 dieses Recht zu gewährleisten, verpflichtet sich jede Vertragspartei, angemessene
 Vorkehrungen für die Bewertung eines Antrags auf Anerkennung von Qualifikationen allein auf der Grundlage der erworbenen Kenntnisse und Fähigkeiten zu treffen.
 Art. III.2
-Jede Vertragspartei stellt sicher, dass die Verfahren und Kriterien, die bei der
-Bewertung und Anerkennung von Qualifikationen angewendet werden, durchschaubar, einheitlich und zuverlässig sind.
+Jede Vertragspartei stellt sicher, dass die Verfahren und Kriterien, die bei der Bewertung und Anerkennung von Qualifikationen angewendet werden, durchschaubar,
+einheitlich und zuverlässig sind.
 Art. III.3
 (1) Entscheidungen über die Anerkennung werden auf der Grundlage angemessener
 Informationen über die Qualifikationen getroffen, deren Anerkennung angestrebt
@@ -357,8 +356,7 @@ wenn
 a)
 
 zwischen der für die entsprechende Studienzeit verantwortlichen Hochschuleinrichtung oder zuständigen Behörde einerseits und der für die angestrebte
-Anerkennung verantwortlichen Hochschuleinrichtung oder zuständigen
-Behörde andererseits zuvor eine diesbezügliche Vereinbarung geschlossen
+Anerkennung verantwortlichen Hochschuleinrichtung oder zuständigen Behörde andererseits zuvor eine diesbezügliche Vereinbarung geschlossen
 worden ist und
 
 b)
@@ -393,9 +391,8 @@ Folgen:
 a)
 
 Zugang zu weiteren Hochschulstudien, einschliesslich der dazugehörigen
-Prüfungen, und/oder zur Vorbereitung auf die Promotion zu denselben
-Bedingungen, die für Inhaber von Qualifikationen der Vertragspartei gelten,
-in der die Anerkennung angestrebt wird;
+Prüfungen, und/oder zur Vorbereitung auf die Promotion zu denselben Bedingungen, die für Inhaber von Qualifikationen der Vertragspartei gelten, in
+der die Anerkennung angestrebt wird;
 
 b)
 
@@ -491,8 +488,7 @@ einer Beschreibung der Hochschulprogramme;
 
 d)
 
-einer Liste der ausserhalb ihres Hoheitsgebiets gelegenen Bildungseinrichtungen, welche die Vertragspartei als zu ihrem Bildungssystem gehörend
-betrachtet.
+einer Liste der ausserhalb ihres Hoheitsgebiets gelegenen Bildungseinrichtungen, welche die Vertragspartei als zu ihrem Bildungssystem gehörend betrachtet.
 
 Abschnitt IX: Informationen über Anerkennungsangelegenheiten
 Art. IX.1
@@ -640,16 +636,14 @@ c)
 
 indem sie ihm beitreten.
 
-(3) Die Unterzeichnung erfolgt bei einem der Verwahrer. Die Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunden werden bei einem der Verwahrer
+(3) Die Unterzeichnung erfolgt bei einem der Verwahrer. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden bei einem der Verwahrer
 hinterlegt.
 Art. XI.2
 Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem fünf Staaten, darunter
 mindestens drei Mitgliedstaaten des Europarats und/oder Staaten der europäischen
-Region der UNESCO, ihre Zustimmung ausgedrückt haben, durch dieses Übereinkommen gebunden zu sein. Für jeden anderen Staat tritt es am ersten Tag des
-Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt,
-an dem er seine Zustimmung ausgedrückt hat, durch das Übereinkommen gebunden
-zu sein.
+Region der UNESCO, ihre Zustimmung ausgedrückt haben, durch dieses Übereinkommen gebunden zu sein. Für jeden anderen Staat tritt es am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an
+dem er seine Zustimmung ausgedrückt hat, durch das Übereinkommen gebunden zu
+sein.
 Art. XI.3
 (1) Nach Inkrafttreten dieses Übereinkommens kann jeder Staat, der nicht einer der
 in Artikel XI.1 aufgeführten Gruppen angehört, um den Beitritt zu diesem Übereinkommen ersuchen. Jedes diesbezügliche Ersuchen wird an einen der Verwahrer
@@ -744,8 +738,7 @@ Weitere Vorbehalte sind nicht zulässig.
 Hochschule
 
 (2) Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 angebracht hat, kann ihn
-durch eine an einen der Verwahrer gerichtete Notifikation ganz oder teilweise
-zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation beim Verwahrer wirksam.
+durch eine an einen der Verwahrer gerichtete Notifikation ganz oder teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation beim Verwahrer wirksam.
 (3) Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung dieses Übereinkommens angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei
 diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt
 oder einen bedingten Vorbehalt handelt, die Anwendung der betreffenden Bestimmung insoweit verlangen, als sie selbst sie angenommen hat.
@@ -835,57 +828,58 @@ Sekretariat der Vereinten Nationen übersandt.
 
 Hochschule
 
-Geltungsbereich am 1. Oktober 200710
+Geltungsbereich am 3. Juni 201310
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
+Nachfolgeerklärung (N)
+Unterzeichnet
+ohne Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Albanien*
+Albanien
+Andorra
 Armenien*
-Aserbaidschan*
+Aserbaidschan
 Australien
 Belarus
+Belgien
 Bosnien und Herzegowina
-Bulgarien*
-Dänemark
-Deutschland
-Estland*
-Finnland*
+Bulgarien
+Deutschland*
+Dänemarka
+Estland
+Finnland
 Frankreich
 Georgien
 Heiliger Stuhl*
-Irlanda
+Irland
 Island
 Israel
+Italien
 Kasachstan
 Kirgisistan
 Kroatien
-Lettland*
+Lettland
 Liechtenstein*
 Litauen
-Luxemburg*
-Malta*
+Luxemburg
+Malta
 Mazedonien*
-Moldau*
+Moldau
 Montenegro
-Norwegen*
-Österreich*
-Polen*
-Portugal
-Rumänien*
-Russland
-Schweden
-Schweiz*
+Neuseelandb
+Niederlandec
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Norwegen
 
 6. März
 2002
+22. April
+2008 B
 7. Januar
 2005
 10. März
@@ -893,14 +887,16 @@ Schweiz*
 22. November 2002
 19. Februar
 2002 B
+22. Juli
+2009
 9. Januar
 2004
 19. Mai
 2000
-20 März
-2003
 23. August
 2007
+20. März
+2003
 1. April
 1998
 21. Januar
@@ -912,11 +908,13 @@ Schweiz*
 28. Februar
 2001
 8. März
-2004
+2004 U
 21. März
 2001
 12. Juli
 2007
+6. Oktober
+2010
 7. Oktober
 1998
 9. März
@@ -935,24 +933,14 @@ Schweiz*
 23. September 1999
 6. Juni
 2006 N
-29. April
-1999
-3. Februar
-1999
-17. März
-2004
-15. Oktober
-2001
-12. Januar
-1999
-25. Mai
-2000
-28. September 2001
-24. März
-1998 U
+4. Dezember 2007 B
+19. März
+2008
 
 1. Mai
 2002
+1. Juni
+2008
 1. März
 2005
 1. Februar
@@ -961,14 +949,15 @@ Schweiz*
 2003
 1. April
 2002
+1. September 2009
 1. März
 2004
 1. Juli
 2000
-1. Mai
-2003
 1. Oktober
 2007
+1. Mai
+2003
 1. Februar
 1999
 1. März
@@ -982,6 +971,7 @@ Schweiz*
 1. Mai
 2001
 1. September 2007
+1. Dezember 2010
 1. Februar
 1999
 1. Mai
@@ -1000,27 +990,26 @@ Schweiz*
 1. November 1999
 6. Juni
 2006
-1. Juni
-1999
-1. April
-1999
-1. Mai
-2004
-1. Dezember 2001
-1. März
-1999
-1. Juli
-2000
-1. November 2001
 1. Februar
+2008
+1. Mai
+2008
+
+7. September 2011
+29. April
+1999
+
+1. November 2011
+1. Juni
 1999
 
 10
 
 20
 
+AS 2002 2870, 2005 1151, 2007 4673 und 2013 2081.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (www.eda.admin.ch/vertraege).
 
 0.414.8
 
@@ -1030,30 +1019,57 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
+Nachfolgeerklärung (N)
+Unterzeichnet
+ohne Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Serbien*
-Slowakei*
-Slowenien*
+Österreich*
+Polen
+Portugal
+Rumänien
+Russland
+San Marino
+Schweden
+Schweiz*
+Serbien
+Slowakei
+Slowenien
+Spanien*
+Tadschikistan
 Tschechische Republik*
 Türkei*
-Ukraine*
-Ungarn*
-Vereinigtes Königreich*
+Ukraine
+Ungarn
+Vereinigtes Königreich
 Insel Man
 Zypern
 
+3. Februar
+1999
+17. März
+2004
+15. Oktober
+2001
+12. Januar
+1999
+25. Mai
+2000
+19. Dezember 2011
+28. September 2001
+24. März
+1998 U
 3. März
 2004
 13. Juli
 1999
 21. Juli
 1999
+28. Oktober
+2009
+28. März
+2012
 15. Dezember 1999
 8. Januar
 2007
@@ -1067,10 +1083,27 @@ Zypern
 2003
 21. November 2001
 
+1. April
+1999
+1. Mai
+2004
+1. Dezember 2001
+1. März
+1999
+1. Juli
+2000
+1. Februar
+2012
+1. November 2001
+1. Februar
+1999
 1. Mai
 2004
 1. September 1999
 1. September 1999
+1. Dezember 2009
+1. Mai
+2012
 1. Februar
 2000
 1. März
@@ -1088,29 +1121,26 @@ Zypern
 
 *
 
+a
+b
+c
+
 Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zuständigen
-Behörden, gemäss Art. IX.2, sind im oben erwähnten Geltungsbereich nicht mit *
-aufgeführt).
+Anerkennungsbehörden und die nationalen Informationszentren, gemäss Art. II.2 und
+IX.2, sind im oben erwähnten Geltungsbereich nicht mit *aufgeführt).
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen gilt nicht für die Färöer und Grönland.
+Das Übereinkommen gilt nicht für Tokelau.
+Für das Königreich in Europa.
 
 Erklärungen
 Schweiz
 Die Schweiz erklärt, dass sie sich gemäss den Bestimmungen von Art. XI.7 das
 Recht vorbehält, Artikel IV.8 teilweise anzuwenden.
 Die Schweizerische Zentralstelle für Hochschulwesen (SZfH)
-Informationsstelle für Anerkennungsfragen (Swiss ENIC)
-Sennweg 2
-CH-3012 Bern
-Tel.: +41 (0)31 306 60 33/32
-Fax: +41 (0)31 302 68 11
-liefert Informationen über die für die verschiedenen Arten von Entscheidungen in
-Anerkennungsfällen zuständigen Behörden.
-Diese Informationen sind auf der Website verfügbar: http://www.szfh.ch
-Das Nationale Informationszentrum der Schweiz ist die:
-Schweizerische Zentralstelle für Hochschulwesen (SZfH)
 Informationsstelle für Anerkennungsfragen (Swiss ENIC)
 Sennweg 2
 CH-3012 Bern
@@ -1122,7 +1152,17 @@ Hochschule
 
 Tel.: +41 (0)31 306 60 33/32
 Fax: +41 (0)31 302 68 11
-http://www.szfh.ch.
+liefert Informationen über die für die verschiedenen Arten von Entscheidungen in
+Anerkennungsfällen zuständigen Behörden.
+Diese Informationen sind auf der Website verfügbar: www.szfh.ch
+Das Nationale Informationszentrum der Schweiz ist die:
+Schweizerische Zentralstelle für Hochschulwesen (SZfH)
+Informationsstelle für Anerkennungsfragen (Swiss ENIC)
+Sennweg 2
+CH-3012 Bern
+Tel.: +41 (0)31 306 60 33/32
+Fax: +41 (0)31 302 68 11
+www.szfh.ch.
 Aufgrund einer Reorganisation der Rektorenkonferenz der Schweizer Universitäten
 (CRUS) wurde die Schweizerische Zentralstelle für Hochschulwesen aufgelöst und
 ins Generalsekretariat der Konferenz integriert. Folglich lautet die Adresse der
@@ -1131,6 +1171,6 @@ Rektorenkonferenz der Schweizer Universitäten (CRUS)
 Informationsstelle für Anerkennungsfragen (Swiss ENIC)
 Sennweg 2
 CH-3012 Bern
-Internet: http://www.crus.ch.
+Internet: www.crus.ch.
 
 22

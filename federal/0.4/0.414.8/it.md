@@ -4,8 +4,8 @@ sr: "0.414.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/423"
 title: "Convenzione n. 165 dell' 11 aprile 1997 sul riconoscimento delle qualifiche relative all'insegnamento superiore nella regione europea"
 lang: "it"
-version: "2007-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20070918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20070918-it-pdf-a.pdf"
+version: "2013-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20130603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20130603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Concluso a Lisbona l’11 aprile 1997
 Firmato dalla Svizzera il 24 marzo 19982
 Entrato in vigore per la Svizzera il 1° febbraio 1999
 
-(Stato 1° ottobre 2007)
+(Stato 3 giugno 2013)
 
 Le Parti della presente Convenzione
 Coscienti del fatto che il diritto all’istruzione è un diritto dell’uomo e che l’insegnamento superiore, che svolge un ruolo preminente nell’apprendimento e nel progresso
@@ -833,7 +833,7 @@ Unite.
 Riconoscimento delle qualifiche relative all’insegnamento superiore
 nella regione europea
 
-Campo d’applicazione il 1° ottobre 200710
+Campo d’applicazione il 3 giugno 201310
 Stati partecipanti
 
 Ratifica
@@ -843,48 +843,49 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Albania*
+Albania
+Andorra
 Armenia*
 Australia
 Austria*
-Azerbaigian*
-Belarus
-Bosnia e Erzegovina
-Bulgaria*
+Azerbaigian
+Belgio
+Bielorussia
+Bosnia ed Erzegovina
+Bulgaria
 Ceca, Repubblica*
 Cipro
 Croazia
-Danimarca*
-Estonia*
-Finlandia*
+Danimarcaa
+Estonia
+Finlandia
 Francia
 Georgia
-Germania
-Irlandaa
+Germania*
+Irlanda
 Islanda
 Israele
-Kazakstan
+Italia
+Kazakistan
 Kirghizistan
-Lettonia*
+Lettonia
 Liechtenstein*
 Lituania
-Lussemburgo*
+Lussemburgo
 Macedonia*
-Malta*
-Moldova*
+Malta
+Moldova
 Montenegro
-Norvegia*
-Polonia*
-Portogallo
-Regno Unito*
-Isola di Man
-Romania*
+Norvegia
+Nuova Zelandab
 
 6 marzo
+22 aprile
 7 gennaio
 22 novembre
 3 febbraio
 10 marzo
+22 luglio
 19 febbraio
 9 gennaio
 19 maggio
@@ -900,6 +901,7 @@ Romania*
 8 marzo
 21 marzo
 12 luglio
+6 ottobre
 7 ottobre
 9 marzo
 20 luglio
@@ -911,21 +913,19 @@ Romania*
 23 settembre
 6 giugno
 29 aprile
-17 marzo
-15 ottobre
-23 maggio
-23 maggio
-12 gennaio
+4 dicembre
 
 10
 
 Entrata in vigore
 
 2002
+2008 A
 2005
 2002
 1999
 1998
+2009
 2002 A
 2004
 2000
@@ -938,9 +938,10 @@ Entrata in vigore
 1999
 1999
 2007
-2004
+2004 F
 2001
 2007
+2010
 1998
 2004 A
 1999
@@ -952,20 +953,19 @@ Entrata in vigore
 1999
 2006 S
 1999
-2004
-2001
-2003
-2003
-1999
+2007 A
 
 1° maggio
 2002
+1° giugno
+2008
 1° marzo
 2005
 1° gennaio 2003
 1° aprile
 1999
 1° febbraio 1999
+1° settembre 2009
 1° aprile
 2002
 1° marzo
@@ -989,6 +989,7 @@ Entrata in vigore
 1° maggio
 2001
 1° settembre 2007
+1° dicembre 2010
 1° febbraio 1999
 1° maggio
 2004
@@ -1004,6 +1005,102 @@ Entrata in vigore
 2006
 1° giugno
 1999
+1° febbraio 2008
+
+RU 2002 2870, 2005 1151, 2007 4673 e 2013 2081.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
+
+19
+
+0.414.8
+
+Stati partecipanti
+
+Scuola universitaria
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Paesi Bassic
+19 marzo
+Parte caraibica
+(Bonaire, Sant’Eustachio e Saba) 7 settembre
+Polonia
+17 marzo
+Portogallo
+15 ottobre
+Regno Unito
+23 maggio
+Man, Isola di
+23 maggio
+Romania
+12 gennaio
+Russia
+25 maggio
+San Marino
+19 dicembre
+Santa Sede*
+28 febbraio
+Serbia
+3 marzo
+Slovacchia
+13 luglio
+Slovenia
+21 luglio
+Spagna*
+28 ottobre
+Svezia
+28 settembre
+Svizzera*
+24 marzo
+Tagikistan
+28 marzo
+Turchia*
+8 gennaio
+Ucraina
+14 aprile
+Ungheria
+4 febbraio
+*
+
+a
+b
+c
+
+Entrata in vigore
+
+2008
+
+1° maggio
+
+2008
+
+2011
+2004
+2001
+2003
+2003
+1999
+2000
+2011
+2001
+2004
+1999
+1999
+2009
+2001
+1998 F
+2012
+2007
+2000
+2000
+
+1° novembre 2011
 1° maggio
 2004
 1° dicembre 2001
@@ -1013,72 +1110,20 @@ Entrata in vigore
 2003
 1° marzo
 1999
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
-19
-
-0.414.8
-
-Scuola universitaria
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva
-di ratificazione (F)
-
-Russia
-Santa Sede*
-Serbia*
-Slovacchia*
-Slovenia*
-Svezia
-Svizzera*
-Turchia*
-Ucraina*
-Ungheria*
-
-25 maggio
-28 febbraio
-3 marzo
-13 luglio
-21 luglio
-28 settembre
-24 marzo
-8 gennaio
-14 aprile
-4 febbraio
-
-*
-
-Entrata in vigore
-
-2000
-2001
-2004
-1999
-1999
-2001
-1998 F
-2007
-2000
-2000
-
 1° luglio
 2000
+1° febbraio 2012
 1° aprile
 2001
 1° maggio
 2004
 1° settembre 1999
 1° settembre 1999
+1° dicembre 2009
 1° novembre 2001
 1° febbraio 1999
+1° maggio
+2012
 1° marzo
 2007
 1° giugno
@@ -1087,12 +1132,15 @@ Entrata in vigore
 2000
 
 Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni
-di tutti gli Stati partecipanti relative alle autorità competenti, conformemente
-all’art. IX.2).
+di tutti gli Stati partecipanti relative alle autorità competenti in materia di riconoscimento e
+di centri nazionali di informazione conformemente all’art. II.2 e IX.2 della Convenzione).
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
 testo, in francese e inglese, può essere consultato sul sito internet del Consiglio d’Europa:
 http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Convenzione non si applica alle Isole Faeröer e alla Groenlandia.
+La Convenzione non si applica a Tokelau.
+Per il Regno in Europa.
 
 Dichiarazioni
 Svizzera
@@ -1102,16 +1150,6 @@ L’Ufficio centrale universitario svizzero (UCUS)
 Centro d’informazione per le questioni riguardanti l’equivalenza e il riconoscimento
 dei titoli di studio (Swiss ENIC)
 Sennweg 2
-CH-3012 Berna
-Tel. +41 (0)31 306 60 33/32
-Fax +41 (0)31 302 68 11
-fornisce informazioni sulle autorità competenti per adottare i vari tipi di decisione in
-materia di riconoscimento.
-Queste informazioni sono disponibili all’indirizzo http://www.szfh.ch
-Il centro nazionale di informazione è il seguente:
-Ufficio centrale universitario svizzero (UCUS)
-Centro d’informazione per le questioni riguardanti l’equivalenza e il riconoscimento
-dei titoli di studio (Swiss ENIC)
 20
 
 Riconoscimento delle qualifiche relative all’insegnamento superiore
@@ -1119,19 +1157,30 @@ nella regione europea
 
 0.414.8
 
+CH-3012 Berna
+Tel. +41 (0)31 306 60 33/32
+Fax +41 (0)31 302 68 11
+fornisce informazioni sulle autorità competenti per adottare i vari tipi di decisione in
+materia di riconoscimento.
+Queste informazioni sono disponibili all’indirizzo www.szfh.ch
+Il centro nazionale di informazione è il seguente:
+Ufficio centrale universitario svizzero (UCUS)
+Centro d’informazione per le questioni riguardanti l’equivalenza e il riconoscimento
+dei titoli di studio (Swiss ENIC)
 Sennweg 2
 CH-3012 Berna
 Tel. +41 (0)31 306 60 33/32
 Fax +41 (0)31 302 68 11
-http://www.szfh.ch
-In seguito a una riorganizzazione della Conferenza dei Rettori delle Università Svizzere (CRUS), l’Ufficio centrale universitario svizzero è stato sciolto e integrato nella
-Segreteria generale della Conferenza. L’indirizzo del centro nazionale di informazione è pertanto il seguente:
+www.szfh.ch
+In seguito a una riorganizzazione della Conferenza dei Rettori delle Università
+Svizzere (CRUS), l’Ufficio centrale universitario svizzero è stato sciolto e integrato
+nella Segreteria generale della Conferenza. L’indirizzo del centro nazionale di informazione è pertanto il seguente:
 Conferenza dei Rettori delle Università Svizzere (CRUS)
 Centro d’informazione per le questioni riguardanti l’equivalenza e il riconoscimento
 dei titoli di studio (Swiss ENIC)
 Sennweg 2
 CH-3012 Berna
-Internet: http://www.crus.ch.
+Internet: www.crus.ch
 
 21
 
