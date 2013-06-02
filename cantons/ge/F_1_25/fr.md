@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/170809/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/170810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -90,9 +90,9 @@ g) l’office cantonal de la protection de la population et des affaires militai
 h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des
 institutions publiques;
 i) les communes genevoises pour les naturalisations;
-j) le Tribunal de protection de l’adulte et de l’enfant, l'office de la jeunesse et le service des tutelles d'adultes, en vue de l'application du code civil, de la loi sur l'office de la
-jeunesse, du 28 juin 1958, de la loi sur l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les violences domestiques, du 16 septembre
-2005;(23)
+j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse (25) et le service de protection de l’adulte (25), en vue de l’application du code civil, de la
+loi sur l’office de l’enfance et de la jeunesse(25), du 28 juin 1958, de la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les
+violences domestiques, du 16 septembre 2005;(23)
 k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
 
 l) le service de la consommation et des affaires vétérinaires. (20)
@@ -221,6 +221,7 @@ Entrée en vigueur
 03.09.2012
 11.10.2012
 04.03.2013
+03.06.2013
 
 11.11.2008
 18.05.2010
@@ -232,6 +233,7 @@ Entrée en vigueur
 03.09.2012
 01.01.2013
 04.03.2013
+03.06.2013
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -261,3 +263,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2)
 23. n.t. : 4/1j
 24. n.t. : rectification selon 7C/1, B 2 05 (4/1e, 4/1f, 4/1g)
+25. n.t. : rectification selon 7C/1, B 2 05 (4/1j)
