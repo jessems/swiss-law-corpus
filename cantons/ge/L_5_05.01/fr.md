@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/176287/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/176289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -642,8 +642,9 @@ Art. 33 Ouverture de chantier
 ad hoc.
 2 Avant l'ouverture d'un chantier ayant pour objet la construction d'un ouvrage comportant un abri de protection civile, les
 
-documents requis par la sécurité civile doivent lui être adressés, conformément à l'article 27 du règlement d'exécution de la
-loi d'application des dispositions fédérales en matière de protection civile, du 26 août 2009.(102)
+documents requis par l’office cantonal de la protection de la population et des affaires militaires(110) doivent lui être
+adressés, conformément à l'article 27 du règlement d'exécution de la loi d'application des dispositions fédérales en matière
+de protection civile, du 26 août 2009.(102)
 3 Avant l’ouverture d’un chantier ayant pour objet la démolition d’une construction, un certificat de dératisation établi par
 
 une maison spécialisée doit être adressé au département.(7)
@@ -692,10 +693,9 @@ ci.
 2 Le département peut accepter des attestations partielles pour des parties de constructions ou d’installations achevées.
 3 Les constructions ou installations ouvertes au public, mais qui n’atteignent pas les seuils fixés à l’article 38 du présent
 règlement, sont soumises à la procédure de l’article 7, alinéa 1, de la loi.
-
 Art. 38(104) Permis d’occuper ou d’utiliser
-1 Sont notamment considérés comme constructions ou installations ouvertes à un large public, au sens de l’article 7, alinéa
 
+1 Sont notamment considérés comme constructions ou installations ouvertes à un large public, au sens de l’article 7, alinéa
 4, de la loi :
 a) les établissements publics, tels que cafés, restaurants, musées, salles de spectacle et de divertissement publics,
 pouvant accueillir 100 personnes ou plus;
@@ -775,8 +775,8 @@ requièrent, qu’une construction ou une installation soit rendue conforme à l
 chapitre, quelle que soit la date de leur établissement.
 Art. 46A(33) Murs en attente
 1 Les murs en attente ne sont autorisés le long des limites de propriété que si l’angle formé avec la façade principale n’est
-pas inférieur à 80° ou supérieur à 100°.
 
+pas inférieur à 80° ou supérieur à 100°.
 2 Les murs en attente doivent être convenablement traités.(11)
 
 3 Le département peut exiger qu’un mur en attente qui dépasse une maison qui lui est contiguë soit traité, quant à la couleur
@@ -857,8 +857,8 @@ en leur milieu.(74)
 6 Par analogie, les dispositions de l’article 50 relatives à la hauteur des garde-corps s’appliquent aux mains courantes.(74)
 7 Les escaliers d'une largeur de 70 cm et avec une pente de 45° maximum peuvent être exceptionnellement admis pour
 l'accès à des locaux considérés comme secondaires, tels que grenier ou mezzanine.(88)
-Art. 53 Toitures vitrées sur cour
 
+Art. 53 Toitures vitrées sur cour
 Les toitures vitrées sur cour doivent être supprimées en cas de transformation de la construction.
 
 Section 2(83) Economies d’énergies
@@ -886,6 +886,7 @@ Constructions existantes
 2 Les embrasures en façade (vitrages, cadres de fenêtres, caissons de stores, etc.) donnant sur des locaux chauffés des
 
 constructions existantes doivent être adaptées de manière à offrir un coefficient de transmission thermique k ≤ 3.0 W/m2 ·K
+
 dans un délai de 20 ans dès l’entrée en vigueur de la présente disposition.(69)
 Etanchéité
 
@@ -935,6 +936,7 @@ Les communes établissent des directives en accord avec le département de l'int
 local lorsque les circonstances le permettent.
 3 Les locaux ainsi que leurs gaines de ventilation doivent avoir une résistance au feu F60 avec porte T30 à fermeture
 automatique.
+
 4 Les locaux doivent être facilement accessibles et exempts de toute marche ou autres obstacles pouvant gêner la
 
 manœuvre des conteneurs. En particulier, toutes les portes situées sur le passage des conteneurs entre le local et la voie
@@ -1069,8 +1071,8 @@ inscription « Feu ». Le coffret doit également contenir les clefs d’un type
 [Art. 99, 100, 101, 102, 103](74)
 Art. 104(74) Extincteurs
 La pose d’extincteurs peut être exigée dans tous les bâtiments ou locaux offrant un danger d’incendie.
-Art. 105(74)
 
+Art. 105(74)
 Art. 105A(24) Accès aux immeubles et aux locaux de service
 1 Les accès aux immeubles, aux locaux contenant les installations électriques générales, aux transformateurs, aux groupes
 
@@ -1146,8 +1148,8 @@ Art. 115 Vides d’étages
 
 l'alinéa 1. Toutefois, dans des cas exceptionnels, le département peut autoriser pour des locaux existants des vides d'étage
 de 2,20 m. Demeurent réservées les dispositions en matière de législation sur le travail.(88)
-Art. 116(17) Locaux à ventiler
 
+Art. 116(17) Locaux à ventiler
 Doivent être ventilés :
 a) les locaux de travail dépourvus de fenêtres ouvrant directement sur l’extérieur et ceux dans lesquels se dégagent
 des odeurs, tels que cuisines, salles d’eau, W.-C., buanderies;
@@ -1223,8 +1225,8 @@ approprié et d’une intensité équivalente.
 2 Des locaux de travail dépourvus de jours directs sur l’extérieur ne peuvent être établis qu’avec l’accord du département et
 si leur éclairage artificiel est équivalent à un bon éclairage naturel. Des installations spéciales peuvent être exigées par le
 département.
-Art. 129 Locaux de travail en sous-sol
 
+Art. 129 Locaux de travail en sous-sol
 1 A moins d’être aménagés comme des locaux dépourvus de jours directs sur l’extérieur, les locaux destinés au travail, y
 compris les buanderies dont le sol se trouve en partie en dessous du niveau du terrain naturel adjacent, doivent être
 complètement dégagés au niveau du plancher, sur une distance de 4 m au moins à partir de la façade.
@@ -1361,7 +1363,6 @@ b) une mise en garde sur les conséquences d'un séjour prolongé dans le garage
 propriétaire aux entrées et sorties de celui-ci.
 
 [Art. 185, 186, 187, 188, 189](74)
-
 Art. 190 Sol
 1 Le sol des garages doit être établi de façon à faciliter l’écoulement des liquides qu’il peut recevoir. Les conduits d’évacuation
 des eaux usées et de lavage doivent être pourvus de séparateurs d’essence et d’huile d’un type et d’un débit agréés par le
@@ -1430,8 +1431,8 @@ inférieur à 5;
 c) le nombre minimum de places d’attente est augmenté de 15 au moins, s’il est adjoint à la station une installation de
 lavage automatique;
 d) si des places de stationnement existant sur le domaine public sont supprimées du fait de la construction de la
-station, elles doivent être remplacées sur le domaine privé pour l’usage public.
 
+station, elles doivent être remplacées sur le domaine privé pour l’usage public.
 2 Le département peut déroger à la présente disposition s’il ne s’agit pas d’une route appartenant à l’une des catégories
 
 mentionnées aux articles 213 à 215 et pour autant que la dérogation soit compatible avec les exigences de la circulation.
@@ -2906,7 +2907,7 @@ a. : 3/1 (d. : 3/2-5 >> 3/1-4),
 01.08.2002
 
 83. n. : 7/2j, 9/2x-y, 10B/2n-o, 54-55;
-n.t. : section2 du chap. V, 56;
+n.t. : section 2 du chap. V, 56;
 a. : 9/8, sections 2A-2C du chap. V, 117A
 
 29.01.2003
@@ -3077,3 +3078,9 @@ a. : 7/2c, 9/2c, 10/2c, 10B/2c
 19.12.2012
 
 01.01.2013
+
+110. n.t. : rectification selon 7C/1, B 2 05 (33/2)
+
+03.06.2013
+
+03.06.2013
