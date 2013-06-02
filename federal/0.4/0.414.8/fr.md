@@ -4,8 +4,8 @@ sr: "0.414.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/423"
 title: "Convention du 11 avril 1997 sur la reconnaissance des qualifications relatives à l'enseignement supérieur dans la région européenne"
 lang: "fr"
-version: "2007-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20070918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20070918-fr-pdf-a.pdf"
+version: "2013-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20130603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20130603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,26 +21,29 @@ Conclue à Lisbonne le 11 avril 1997
 Signée par la Suisse le 24 mars 19981
 Entrée en vigueur pour la Suisse le 1er février 1999
 
-(Etat le 1er octobre 2007)
+(Etat le 3
+
+juin 2013)
 
 Les Parties à la présente Convention,
-Conscientes du fait que le droit à l’éducation est un droit de l’homme et que
-l’enseignement supérieur, qui joue un rôle éminent dans l’acquisition et dans le progrès de la connaissance, constitue une exceptionnelle richesse culturelle et scientifique, tant pour les individus que pour la société;
-Considérant que l’enseignement supérieur devrait jouer un rôle essentiel dans la
+conscientes du fait que le droit à l’éducation est un droit de l’homme et que l’enseignement supérieur, qui joue un rôle éminent dans l’acquisition et dans le progrès de la
+connaissance, constitue une exceptionnelle richesse culturelle et scientifique, tant
+pour les individus que pour la société;
+considérant que l’enseignement supérieur devrait jouer un rôle essentiel dans la
 promotion de la paix, de la compréhension mutuelle et de la tolérance, et qu’il contribue à la création de la confiance mutuelle entre les peuples et les nations;
-Considérant que la grande diversité des systèmes d’enseignement existant dans la
+considérant que la grande diversité des systèmes d’enseignement existant dans la
 région européenne reflète ses diversités culturelles, sociales, politiques, philosophiques, religieuses et économiques et représente dès lors une richesse exceptionnelle
 qu’il convient de respecter pleinement;
-Désireuses de permettre à tous les habitants de la région de bénéficier pleinement de
+désireuses de permettre à tous les habitants de la région de bénéficier pleinement de
 la richesse que représente cette diversité en facilitant l’accès des habitants de chaque
 Etat et des étudiants des établissements d’enseignement de chaque Partie aux ressources éducatives des autres Parties et plus particulièrement en leur permettant de
 poursuivre leur formation ou d’effectuer une période d’études dans les établissements d’enseignement supérieur de ces autres Parties;
-Considérant que la reconnaissance des études, des certificats, des diplômes et des
+considérant que la reconnaissance des études, des certificats, des diplômes et des
 titres obtenus dans un autre pays de la région européenne constitue une mesure
 importante en vue de promouvoir la mobilité académique entre les Parties;
-Attachant une grande importance au principe de l’autonomie des établissements, et
+attachant une grande importance au principe de l’autonomie des établissements, et
 conscientes de la nécessité de sauvegarder et de protéger ce principe;
-Convaincues qu’une reconnaissance équitable des qualifications représente un élément clé du droit à l’éducation et une responsabilité de la société;
+convaincues qu’une reconnaissance équitable des qualifications représente un élément clé du droit à l’éducation et une responsabilité de la société;
 
 RO 2002 2870
 1
@@ -52,7 +55,7 @@ Sans réserve de ratification.
 
 Haute école
 
-Eu égard aux Conventions du Conseil de l’Europe et de l’UNESCO relatives à la
+eu égard aux Conventions du Conseil de l’Europe et de l’UNESCO relatives à la
 reconnaissance académique en Europe:
 Convention européenne du 11 décembre 1953 relative à l’équivalence des
 diplômes donnant accès aux établissements universitaires2 (1953, STE
@@ -65,20 +68,20 @@ diplômes relatifs à l’enseignement supérieur dans les Etats de la Région
 Europe6 (1979);
 Convention européenne du 6 novembre 1990 sur l’équivalence générale des
 périodes d’études universitaires7 (1990, STE No 138);
-Eu égard, également, à la Convention Internationale sur la reconnaissance des études, des diplômes et des grades de l’enseignement supérieur dans les Etats Arabes et
+eu égard, également, à la Convention Internationale sur la reconnaissance des études, des diplômes et des grades de l’enseignement supérieur dans les Etats Arabes et
 les Etats européens riverains de la Méditerranée (1976), adoptée dans le cadre de
 l’UNESCO et couvrant partiellement la reconnaissance académique en Europe;
-Rappelant que la présente Convention doit être considérée, également, dans le contexte des Conventions et de la Recommandation Internationale de l’UNESCO couvrant d’autres Régions du monde, et qu’il est nécessaire d’améliorer les échanges
+rappelant que la présente Convention doit être considérée, également, dans le contexte des Conventions et de la Recommandation Internationale de l’UNESCO couvrant d’autres Régions du monde, et qu’il est nécessaire d’améliorer les échanges
 d’informations entre ces Régions;
-Conscientes de l’évolution profonde de l’enseignement supérieur dans la région
+conscientes de l’évolution profonde de l’enseignement supérieur dans la région
 européenne depuis que ces Conventions ont été adoptées, ayant comme conséquence
 une diversification accrue tant au sein des systèmes nationaux d’enseignement supérieur qu’entre eux, ainsi que du besoin d’adapter les instruments juridiques et les
 pratiques afin de refléter cette évolution;
-Conscientes de la nécessité de trouver des solutions communes aux problèmes pratiques posés par la reconnaissance dans la région européenne;
-Conscientes de la nécessité d’améliorer les pratiques actuelles de reconnaissance, de
+conscientes de la nécessité de trouver des solutions communes aux problèmes pratiques posés par la reconnaissance dans la région européenne;
+conscientes de la nécessité d’améliorer les pratiques actuelles de reconnaissance, de
 les rendre plus transparentes et mieux adaptées à l’état actuel de l’enseignement
 supérieur dans la région européenne;
-Convaincues de la portée d’une Convention élaborée et adoptée sous les auspices
+convaincues de la portée d’une Convention élaborée et adoptée sous les auspices
 conjoints du Conseil de l’Europe et de l’UNESCO, créant un cadre pour le développement futur des pratiques de reconnaissance dans la région européenne;
 
 2
@@ -97,13 +100,13 @@ RS 0.414.5
 RS 0.414.6
 RS 0.414.32
 
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
 
 0.414.8
 
-Conscientes de l’importance de prévoir des mécanismes de mise en œuvre permanents, dans le but d’appliquer les principes et les dispositions de la présente Convention,
-Sont convenues de ce qui suit:
+conscientes de l’importance de prévoir des mécanismes de mise en œuvre permanents, dans le but d’appliquer les principes et les dispositions de la présente Convention,
+sont convenues de ce qui suit:
 
 Section I
 
@@ -136,7 +139,6 @@ Programme d’enseignement supérieur
 Cycle d’études reconnu par l’autorité compétente d’une Partie comme relevant de
 son système d’enseignement supérieur et dont la réussite procure à l’étudiant une
 qualification d’enseignement supérieur.
-
 3
 
 0.414.8
@@ -183,8 +185,8 @@ questions de reconnaissance, la Partie fournit, à l’un des dépositaires, un 
 sur sa situation ou structure constitutionnelle, au moment de la signature ou lors du
 4
 
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
 
 0.414.8
 
@@ -257,8 +259,8 @@ demandeur doit pouvoir faire appel de la décision dans un délai raisonnable.
 
 6
 
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
 
 0.414.8
 
@@ -337,8 +339,8 @@ Reconnaissance des périodes d’études
 Art. V.1
 Chaque Partie reconnaît les périodes d’études accomplies dans le cadre d’un programme d’enseignement supérieur dans une autre Partie. Cette reconnaissance com8
 
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
 
 0.414.8
 
@@ -370,8 +372,7 @@ l’étudiant a satisfait aux exigences requises pour ladite période d’étude
 Section VI
 Reconnaissances des qualifications d’enseignement supérieur
 Art. VI.1
-Dans la mesure où une décision de reconnaissance est basée sur le savoir et le
-savoir-faire certifiés par une qualification d’enseignement supérieur, chaque Partie
+Dans la mesure où une décision de reconnaissance est basée sur le savoir et le savoir-faire certifiés par une qualification d’enseignement supérieur, chaque Partie
 reconnaît les qualifications d’enseignement supérieur conférées dans une autre Partie, à moins que l’on ne puisse démontrer qu’il existe une différence substantielle
 entre la qualification dont la reconnaissance est demandée et la qualification correspondante dans la Partie dans laquelle la reconnaissance est demandée.
 Art. VI.2
@@ -435,8 +436,8 @@ et administratives, pour élaborer des procédures appropriées permettant d’�
 équitablement et efficacement si les réfugiés, les personnes déplacées et les personnes assimilées aux réfugiés, remplissent les conditions requises pour l’accès à
 10
 
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
 
 0.414.8
 
@@ -553,8 +554,8 @@ b)
 le Réseau Européen des Centres Nationaux d’information sur la reconnaissance et la mobilité académiques (le réseau ENIC créé par décision du
 Comité des Ministres du Conseil de l’Europe le 9 juin 1994 et du Comité régional pour l’Europe de l’UNESCO le 18 juin 1994.
 
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
 
 0.414.8
 
@@ -657,8 +658,8 @@ adhésion.
 
 RS 0.440.1
 
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
 
 0.414.8
 
@@ -741,8 +742,8 @@ la réalisation de l’objet ou du but de la Convention se fera conformément au
 
 16
 
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
 
 0.414.8
 
@@ -828,8 +829,7 @@ toute proposition faite en vertu de l’art. XI.8;
 
 j)
 
-tout autre acte, notification ou communication ayant trait à la présente
-Convention.
+tout autre acte, notification ou communication ayant trait à la présente Convention.
 
 (3) Le dépositaire recevant une communication ou procédant à une notification en
 vertu des dispositions de la présente Convention en informera immédiatement
@@ -847,10 +847,10 @@ conforme sera remise à tous les Etats visés à l’art. XI.1, au Saint-Siège 
 
 0.414.8
 
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
 
-Champ d'application le 1er octobre 20079
+Champ d’application le 3 juin 20139
 Etats parties
 
 Ratification
@@ -858,59 +858,60 @@ Adhésion (A)
 Déclaration de
 succession (S)
 Signature sans
-réserve de ratification
-(Si)
+réserve de
+ratification (Si)
 
-Entrée en vigueur
-
-Albanie*
-Allemagne
+Albanie
+Allemagne*
+Andorre
 Arménie*
 Australie
 Autriche*
-Azerbaïdjan*
-Bélarus
+Azerbaïdjan
+Belgique
 Bosnie et Herzégovine
-Bulgarie*
+Bulgarie
+Bélarus
 Chypre
 Croatie
-Danemark*
-Estonie*
-Finlande*
+Danemark a
+Espagne*
+Estonie
+Finlande
 France
 Géorgie
-Hongrie*
+Hongrie
 Irlande
 Islande
 Israël
+Italie
 Kazakhstan
 Kirghizistan
-Lettonie*
+Lettonie
 Liechtenstein*
 Lituanie
-Luxembourg*
+Luxembourg
 Macédoine*
-Malte*
-Moldova*
+Malte
+Moldova
 Monténégro
-Norvège*
-Pologne*
-Portugal
-République tchèque*
-Roumanie*
+Norvège
 
 6 mars
 23 août
+22 avril
 7 janvier
 22 novembre
 3 février
 10 mars
-19 février
+22 juillet
 9 janvier
 19 mai
+19 février
 21 novembre
 17 octobre
 20 mars
+28 octobre
 1er avril
 21 janvier
 4 octobre
@@ -919,6 +920,7 @@ Roumanie*
 8 mars
 21 mars
 12 juillet
+6 octobre
 7 octobre
 9 mars
 20 juillet
@@ -930,87 +932,26 @@ Roumanie*
 23 septembre
 6 juin
 29 avril
-17 mars
-15 octobre
-15 décembre
-12 janvier
-
-1er mai
-2002
-1er octobre 2007
-1er mars
-2005
-1er janvier
-2003
-1er avril
-1999
-1er février
-1999
-1er avril
-2002
-2004
-1er mars
-1er juillet
-2000
-1er janvier
-2002
-1er décembre 2002
-1er mai
-2003
-1er février
-1999
-1er mars
-2004
-1er décembre 1999
-1er décembre 1999
-1er avril
-2000
-1er mai
-2004
-1er mai
-2001
-1er septembre 2007
-1er février
-1999
-1er mai
-2004
-1er septembre 1999
-1er avril
-2000
-1er février
-1999
-1er décembre 2000
-1er janvier
-2003
-1er janvier
-2006
-1er novembre 1999
-6 juin
-2006
-1er juin
-1999
-1er mai
-2004
-1er décembre 2001
-1er février
-2000
-1er mars
-1999
 
 9
 
+Entrée en vigueur
+
 2002
 2007
+2008 A
 2005
 2002
 1999
 1998
-2002 A
+2009
 2004
 2000
+2002 A
 2001
 2002
 2003
+2009
 1998
 2004
 1999
@@ -1019,6 +960,7 @@ Roumanie*
 2004 Si
 2001
 2007
+2010
 1998
 2004 A
 1999
@@ -1030,13 +972,82 @@ Roumanie*
 1999
 2006 S
 1999
+
+1er mai
+1er octobre
+1er juin
+1er mars
+1er janvier
+1er avril
+1er février
+1er septembre
+1er mars
+1er juillet
+1er avril
+1er janvier
+1er décembre
+1er mai
+1er décembre
+1er février
+1er mars
+1er décembre
+1er décembre
+1er avril
+1er mai
+1er mai
+1er septembre
+1er décembre
+1er février
+1er mai
+1er septembre
+1er avril
+1er février
+1er décembre
+1er janvier
+1er janvier
+1er novembre
+6 juin
+1er juin
+
+2002
+2007
+2008
+2005
+2003
+1999
+1999
+2009
+2004
+2000
+2002
+2002
+2002
+2003
+2009
+1999
+2004
+1999
+1999
+2000
 2004
 2001
+2007
+2010
 1999
+2004
+1999
+2000
+1999
+2000
+2003
+2006
+1999
+2006
 1999
 
+RO 2013 2081.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 19
 
@@ -1051,76 +1062,145 @@ Adhésion (A)
 Déclaration de
 succession (S)
 Signature sans
-réserve de ratification
-(Si)
+réserve de
+ratification (Si)
 
-Royaume-Uni*
+Nouvelle-Zélande b
+Pays-Basc
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
+Pologne
+Portugal
+Roumanie
+Royaume-Uni
 Ile de Man
 Russie
+République tchèque*
+Saint-Marin
 Saint-Siège*
-Serbie*
-Slovaquie*
-Slovénie*
-Suède
+Serbie
+Slovaquie
+Slovénie
 Suisse*
+Suède
+Tadjikistan
 Turquie*
-Ukraine*
+Ukraine
 
+4 décembre
+19 mars
+
+2007 A
+2008
+
+1er février
+1er mai
+
+2008
+2008
+
+7 septembre
+17 mars
+15 octobre
+12 janvier
 23 mai
 23 mai
 25 mai
+15 décembre
+19 décembre
 28 février
 3 mars
 13 juillet
 21 juillet
-28 septembre
 24 mars
+28 septembre
+28 mars
 8 janvier
 14 avril
 
+2011
+2004
+2001
+1999
+2003
+2003
+2000
+1999
+2011
+2001
+2004
+1999
+1999
+1998 Si
+2001
+2012
+2007
+2000
+
+1er novembre
+1er mai
+1er décembre
+1er mars
+1er juillet
+1er juillet
+1er juillet
+1er février
+1er février
+1er avril
+1er mai
+1er septembre
+1er septembre
+1er février
+1er novembre
+1er mai
+1er mars
+1er juin
+
+2011
+2004
+2001
+1999
+2003
+2003
+2000
+2000
+2012
+2001
+2004
+1999
+1999
+1999
+2001
+2012
+2007
+2000
+
 *
+
+a
+b
+c
+
+20
 
 Entrée en vigueur
 
-2003
-2003
-2000
-2001
-2004
-1999
-1999
-2001
-1998 Si
-2007
-2000
-
-1er juillet
-2003
-1er juillet
-2003
-1er juillet
-2000
-1er avril
-2001
-1er mai
-2004
-1er septembre 1999
-1er septembre 1999
-1er novembre 2001
-1er février
-1999
-1er mars
-2007
-1er juin
-2000
-
 Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
-déclarations de tous les Etats parties concernant les autorités compétentes,
-selon art. IX.2).
+déclarations de tous les Etats parties concernant les autorités compétentes en matière de
+reconnaissance et les déclarations concernant les Centres nationaux d’information, selon
+l’art. II.2 et l’art. IX.2 de la Convention).
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
+La Convention ne s’applique pas aux îles Féroé et au Groenland.
+La Convention ne s’applique pas au Tokélaou.
+Pour le Royaume en Europe.
+
+Reconnaissance des qualifications relatives à l’enseignement supérieur
+dans la région européenne. Conv.
+
+0.414.8
 
 Déclarations
 Suisse
@@ -1134,31 +1214,24 @@ Tél.: +41 (0)31 306 60 33/32
 Fax: +41 (0)31 302 68 11
 fournit des renseignements sur les autorités compétentes pour prendre les différents
 types de décisions en matière de reconnaissance.
-Ces informations sont disponibles sur son site Internet: http://www.szfh.ch
+Ces informations sont disponibles sur son site Internet: www.szfh.ch
 Le Centre national d’information suisse est le suivant:
-
-20
-
-Reconnaissance des qualifications relatives à l'enseignement supérieur
-dans la région européenne
-
-0.414.8
-
 Office central universitaire suisse (OCUS)
 Centre d’information sur les questions de reconnaissance (Swiss ENIC)
 Sennweg 2
 CH-3012 Berne
 Tél.: +41 (0)31 306 60 33/32
 Fax: +41 (0)31 302 68 11
-http://www.szfh.ch.
+www.szfh.ch.
 Suite à une réorganisation de la Conférence des Recteurs des Universités Suisses
 (CRUS), l’Office central universitaire suisse a été dissous et intégré au Secrétariat
-Général de la Conférence. Dès lors, le Centre national d’information a l’adresse suivante:
+Général de la Conférence. Dès lors, le Centre national d’information a l’adresse
+suivante:
 Conférence des Recteurs des Universités suisses (CRUS)
 Centre d’information sur les questions de reconnaissance (Swiss ENIC)
 Sennweg 2
 CH-3012 Berne
-Internet: http://www.crus.ch.
+Internet: www.crus.ch.
 
 21
 
