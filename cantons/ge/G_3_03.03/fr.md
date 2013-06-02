@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/173466/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/173467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -56,8 +56,8 @@ b) d'une commission de la protection de la population composée :
 Le président de la commission de la protection de la population peut en outre y associer des responsables des cellules mentionnées à l'article 14 du présent règlement. (2)
 2 La police assure les moyens humains et logistiques qui ne relèvent pas d’une autre entité en vue de la mise en œuvre du présent règlement, en particulier l’ensemble des
 communications.
-3 Le département chargé de la direction générale de la protection de la population et des affaires militaires assure les tâches de gestion administrative prévues à l'article 30, en étroite
-collaboration avec la police et, le cas échéant, les autres services concernés. (13)
+3 L’office cantonal de la protection de la population et des affaires militaires (14) assure les tâches de gestion administrative prévues à l'article 30, en étroite collaboration avec la police
+et, le cas échéant, les autres services concernés.(13)
 Art. 3 Principe de fonctionnement
 1 Lorsque la nature ou l’intensité d’un dommage réel ou potentiel excède la capacité d’intervention propre de la police, des sapeurs-pompiers, des services sanitaires ou d’un autre
 corps d’intervention, le dispositif prévu par le présent règlement pour l’organisation de l’intervention dans des situations exceptionnelles (dispositif Osiris) est mis sur pied.
@@ -329,8 +329,10 @@ Entrée en vigueur
 03.09.2012
 
 19.12.2012
+03.06.2013
 
 01.01.2013
+03.06.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
@@ -351,3 +353,4 @@ a. : 2/1a 4° (d. : 2/1a 5° >> 2/1a 4°), 37A
 12. n.t. : rectification selon 7C/1, B 2 05
 (2/1a 1°, 2/1a 3°, 34/3)
 13. n.t. : 2/1b 2°, 2/3, 14/1, 17/3, 19/2, 29/4
+14. n.t. : rectification selon 7C/1, B 2 05 (2/3)
