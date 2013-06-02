@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "J 6 05"
-title: "Loi sur l’office de la jeunesse"
+title: "Loi sur l’office de l’enfance et de la jeunesse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173243/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/173244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31222"
 format: "pdf"
 ---
 
-Loi sur l’office de la jeunesse
+Loi sur l’office de l’enfance et de la jeunesse(19)
 (LOJeun)
 
 J 6 05
@@ -23,21 +23,21 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 Objet
-L’office de la jeunesse a pour but de favoriser l’éducation des enfants et des adolescents. Il coordonne et encourage les efforts de la famille et des institutions publiques et privées. Il
-assure, par ses services, la protection de la santé physique et morale de la jeunesse.
+L’office de l’enfance et de la jeunesse (19) (ci-après : l’office (19)) a pour but de favoriser l’éducation des enfants et des adolescents. Il coordonne et encourage les efforts de la famille et
+des institutions publiques et privées. Il assure, par ses services, la protection de la santé physique et morale de la jeunesse.
 Art. 1A (3) Direction
-La direction générale de l’office de la jeunesse (14) est confiée à un directeur dont les fonctions consistent principalement :
+La direction générale de l’office (19) est confiée à un directeur dont les fonctions consistent principalement :
 a) à étudier les problèmes intéressant l’ensemble de l’office ou plusieurs de ses services;
 b) à coordonner et à encourager l’activité des divers services;
 c) à établir et à développer les liaisons souhaitables entre le secteur public et les institutions privées.
 Art. 2 Composition
-1 L'office de la jeunesse comprend les services suivants :
-a) service de santé de la jeunesse;
+1 L'office(19) comprend les services suivants :
+a) service de santé de l’enfance et de la jeunesse (19);
 b) service médico-pédagogique;
-c) service des loisirs de la jeunesse;
+c) service des loisirs éducatifs (19);
 d) service de protection des mineurs. (15)
-2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office de la
-jeunesse.(12)
+2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de
+l'office(19).(12)
 Art. 3 Appartenance
 1 L’office dépend du département chargé de l’instruction publique (ci-après : département).
 2 Dans son activité découlant de l'application du code civil, le service de protection des mineurs dépend en outre de l’autorité tutélaire. (15)
@@ -48,8 +48,8 @@ Art. 4 Conférence des chefs de service
 développement harmonieux de leur activité.
 Art. 5 Nominations
 1 Les fonctionnaires de l'office sont nommés par le Conseil d'Etat. (15)
-2 Le médecin directeur et les médecins inspecteurs du service de santé de la jeunesse, le médecin-dentiste directeur et les médecins-dentistes de la clinique dentaire de la jeunesse,
-les médecins du service médico-pédagogique sont nommés pour une période de quatre ans; l’indemnité qui leur est allouée est fixée par le budget.
+2 Le médecin directeur et les médecins inspecteurs du service de santé de l’enfance et de la jeunesse (19), le médecin-dentiste directeur et les médecins-dentistes du service dentaire
+scolaire(19), les médecins du service médico-pédagogique sont nommés pour une période de 4 ans; l’indemnité qui leur est allouée est fixée par le budget.
 Art. 6 Qualification professionnelle
 1 Les chefs de service de l’office, ainsi que ceux de leurs collaborateurs qui sont en rapport direct avec les mineurs, doivent avoir la formation théorique et pratique appropriée à leur
 fonction. Le Conseil d’Etat précise pour chaque cas ces exigences par un cahier des charges.
@@ -63,10 +63,11 @@ de son propre chef ou sur demande motivée, les renseignements utiles aux autori
 informations utiles aux mineurs. Enfin, des indications non confidentielles peuvent être échangées avec des institutions privées qui collaborent avec l’office.
 
 Chapitre II Les services
-Art. 8 Service de santé de la jeunesse
-1 Le service de santé de la jeunesse, sous la direction du médecin-chef, est compétent dans toutes les questions concernant l’hygiène et la santé des mineurs, en particulier de ceux
-qui fréquentent les écoles publiques et privées. Il ne pratique pas de traitements, à l’exception de sa section « clinique dentaire de la jeunesse », dirigée par un médecin-dentiste.
-2 Le service de santé de la jeunesse constitue le service médical scolaire au sens de l'article 18, alinéas 2 et 3, de la loi sur la formation professionnelle, du 15 juin 2007. (12)
+Art. 8 Service de santé de l’enfance et de la jeunesse (19)
+1 Le service de santé de l’enfance et de la jeunesse (19), sous la direction du médecin-chef, est compétent dans toutes les questions concernant l’hygiène et la santé des mineurs, en
+particulier de ceux qui fréquentent les écoles publiques et privées. Il ne pratique pas de traitements, à l’exception de sa section « service dentaire scolaire » (19), dirigée par un médecindentiste.
+2 Le service de santé de l’enfance et de la jeunesse (19) constitue le service médical scolaire au sens de l'article 18, alinéas 2 et 3, de la loi sur la formation professionnelle, du 15 juin
+2007.(12)
 Art. 9 Service médico-pédagogique
 1 Le service médico-pédagogique est compétent dans les questions concernant l’hygiène et la santé mentale des mineurs.
 2 Il s’occupe d’enfants et d’adolescents présentant des troubles psychologiques, des défauts de langage, certaines affections nerveuses, sensorielles ou motrices et qui peuvent
@@ -87,11 +88,11 @@ vestiaire.
 5 Il peut être chargé d’autres tâches particulières.
 Art. 12(15) Service de protection des mineurs
 1 Le service de protection des mineurs assiste la famille dans sa tâche éducative, veille aux intérêts des mineurs et, s'il y a lieu, intervient pour assurer leur sauvegarde. Il assume la
+
 surveillance des mineurs placés hors du domicile de leurs parents.
 2 Lorsqu’il y a lieu de prendre des mesures de protection de l’enfant ou de statuer sur le sort d’enfants mineurs dans le cadre de procédures relevant du droit matrimonial, le service de
 protection des mineurs, à la demande du Tribunal tutélaire ou du Tribunal civil :
 a) procède à l’audition de l’enfant;
-
 b) établit un rapport d’évaluation qui comprend notamment les solutions proposées par les parents au sujet de l’enfant, de même que l’opinion de ce dernier à leur sujet. (18)
 3 Les personnes désignées par l'autorité tutélaire au sein du service de protection des mineurs pour exécuter les mandats n'ont pas le droit d'invoquer les motifs de dispense prévus par
 l'article 383, chiffres 1, 3 et 4, du code civil.
@@ -102,8 +103,8 @@ l'article 383, chiffres 1, 3 et 4, du code civil.
 retrait de la garde et la suspension d'un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des dispositions prises. Le service de protection
 des mineurs reste compétent pour toute autre mesure à prendre en ce domaine jusqu'à la décision du Tribunal tutélaire.
 Art. 13(15)
-Art. 13A(8) Service des loisirs(14)
-1 Le service des loisirs (14) participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs.
+Art. 13A(8) Service des loisirs éducatifs(19)
+1 Le service des loisirs éducatifs (19) participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs.
 2 En outre, il est chargé :
 a) de l’organisation des séjours prévus pour les élèves sur le temps scolaire en collaboration avec les ordres d’enseignement concernés;
 b) de l’aide et du soutien aux mouvements de jeunesse, aux associations, aux clubs, aux colonies et organismes de centres de vacances dans leurs actions en faveur des
@@ -139,13 +140,13 @@ RSG
 
 Intitulé
 
-J 6 05
-
-L sur l’office de la jeunesse
-
 Date d'adoption
 
 Entrée en vigueur
+
+J 6 05
+
+L sur l’office de l’enfance et de la jeunesse
 
 28.06.1958
 
@@ -169,6 +170,7 @@ Entrée en vigueur
 27.08.2009
 26.09.2010
 28.11.2010
+03.06.2013
 
 14.08.1959
 22.01.1965
@@ -188,6 +190,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+03.06.2013
 
 Modifications :
 1. n.t. : 2, 4/2; a. : 10
@@ -207,4 +210,5 @@ Modifications :
 15. n.t. : 2/1, 3/2, 5/1, 12; a. : 13
 16. n.t. : 17/3
 17. n.t. : 12/6; a. : 12/5
-18. n.t. :12/2
+18. n.t. : 12/2
+19. n.t. : rectification selon 7C/1, B 2 05 (intitulé de la loi, 1, 1A phr. 1, 2/1 phr. 1, 2/1a, 2/1c, 2/2, 5/2, 8 (note), 8/1, 8/2, 13A (note), 13A/1)
