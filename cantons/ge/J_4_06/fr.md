@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06"
 title: "Loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/178922/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/178923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31752"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ procédures.
 Art. 2 Champ d’application
 1 La présente loi s’applique à toutes les prestations sociales cantonales soumises à condition de revenu.
 2 Le Conseil d’Etat peut provisoirement exclure :
-a) les prestations cantonales complémentaires à l'assurance vieillesse et survivants et à l'assurance invalidité;
+a) les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité;
 b) les prestations cantonales complémentaires familiales;(3)
 c) les différentes prestations d'encouragement à la formation et aux études. (3)
 Art. 3 Définitions
@@ -134,8 +134,8 @@ a) les prestations catégorielles :
 b) les prestations de comblement :
 1° le revenu minimum cantonal d'aide sociale,
 2° l'aide sociale.
-2 Les prestations tarifaires comprennent notamment l'accès à un logement subventionné, la surtaxe, l'assistance juridique gratuite, les prestations de la clinique dentaire de la
-jeunesse, de l'école de médecine dentaire, de l'Institution de maintien, d'aide et de soins à domicile ou du service des loisirs. Elles sont calculées, respectivement attribuées, sur la base
+2 Les prestations tarifaires comprennent notamment l'accès à un logement subventionné, la surtaxe, l'assistance juridique gratuite, les prestations du service dentaire scolaire (5), de
+l'école de médecine dentaire, de l'Institution de maintien, d'aide et de soins à domicile ou du service des loisirs éducatifs(5). Elles sont calculées, respectivement attribuées, sur la base
 du revenu déterminant de l'intéressé, tel que défini par la présente loi, additionné des prestations catégorielles et de comblement obtenues, ainsi que, le cas échéant, des prestations
 fédérales et cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité. Elles peuvent être demandées en fonction de la situation et n'entrent pas dans
 le calcul du revenu déterminant.(4)
@@ -176,10 +176,12 @@ Entrée en vigueur
 17.12.2009
 11.02.2011
 18.03.2011
+03.06.2013
 
 01.06.2012
 01.11.2012
 01.01.2012
+03.06.2013
 
 Modifications :
 1. n. : 4/b phr. 2, 4/d phr. 2, 4/r, 4/s;
@@ -188,3 +190,4 @@ a. : 7/a
 2. n. : 13/1a 4°
 3. n. : (d. : 2/2b >> 2/2c) 2/2b; n.t. : 4/p
 4. n.t. : 13/2
+5. n.t. : rectification selon 7C/1, B 2 05 (13/2)
