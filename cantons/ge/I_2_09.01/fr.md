@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "I 2 09.01"
-title: "Règlement d’exécution de la loi sur le commerce des objets usagés ou de seconde main"
+title: "Règlement d’exécution de la loi sur le commerce d’objets usagés ou de seconde main"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171852/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/171853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31078"
 format: "pdf"
 ---
 
 Règlement d’exécution de la loi sur le commerce
-des objets usagés ou de seconde main
+d’objets usagés ou de seconde main(9)
 (RCOU)
 
 I 2 09.01
@@ -62,7 +62,7 @@ Intitulé
 
 I 2 09.01
 
-R d’exécution de la loi sur le commerce des objets usagés ou de seconde main
+R d’exécution de la loi sur le commerce d’objets usagés ou de seconde main
 
 Date d'adoption
 
@@ -80,6 +80,7 @@ Entrée en vigueur
 22.11.2006
 17.10.2007
 18.05.2010
+03.06.2013
 
 15.10.1992
 08.04.1993
@@ -89,6 +90,7 @@ Entrée en vigueur
 01.12.2006
 01.12.2007
 18.05.2010
+03.06.2013
 
 Modifications :
 1. n. : 5/4; n.t. : 8/1
@@ -99,3 +101,4 @@ Modifications :
 6. n. : 3/2; n.t. : 1, 3 (note), 5/1, 5/4, 8/1
 7. n.t. : 1, 3/2, 5/1, 5/4, 8/1
 8. n.t. : rectification selon 7C/1, B 2 05 (1)
+9. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement)
