@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05.03"
 title: "Règlement concernant les spectacles et divertissements"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/172703/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/172705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31168"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Chapitre I Compétences(12)
 Art. 1 (10) Autorités compétentes
 1 Le département des affaires régionales, de l'économie et de la santé (17), soit pour lui le service du commerce (ci-après : service), est chargé de l'application du présent règlement,
 sous réserve des compétences expressément accordées par la loi au département de l'instruction publique, de la culture et du sport(17).(12)
-2 Le département de l'instruction publique, de la culture et du sport (17), soit pour lui le service des loisirs (14), est compétent pour :
+2 Le département de l'instruction publique, de la culture et du sport (17), soit pour lui le service des loisirs éducatifs (21), est compétent pour :
 a) recevoir le synopsis et la fiche technique avant la première vision (art. 26 de la loi);
 b) recevoir et instruire les requêtes et délivrer les autorisations d'abaissement de l'âge d'admission aux bals (art. 21, al. 2, de la loi);
 c) recevoir et instruire les requêtes et délivrer les autorisations d'abaissement de l'âge d'admission aux cinémas (art. 25, al. 2, de la loi);
@@ -50,12 +50,12 @@ Art. 3 Délais
 1 Doivent être déposées au moins 2 mois à l’avance les requêtes prévues pour :
 a) l’autorisation d’exploiter un salon de jeux;
 b) (7)
-2 Doivent être déposées au moins 15 jours à l’avance, les requêtes prévues pour :
+2 Doivent être déposées au moins 15 jours à l’avance les requêtes prévues pour :
 a) l’autorisation d’organiser un spectacle ou un divertissement public (à l’exclusion des fêtes foraines);
 b) l’autorisation de prolonger l’horaire d’exploitation d’une salle de cinéma, de théâtre, d’opéra et de concert, si la demande est mensuelle, trimestrielle ou annuelle;
 c) l’autorisation d’abaissement de l’âge d’admission des mineurs aux bals;
 d) l’autorisation d’abaissement de l’âge d’admission des mineurs aux cinémas.
-3 Doivent être déposées au moins 5 jours ouvrables à l’avance, les requêtes prévues pour :
+3 Doivent être déposées au moins 5 jours ouvrables à l’avance les requêtes prévues pour :
 a) l’autorisation de prolonger l’horaire d’exploitation d’une salle de cinéma, de théâtre, d’opéra et de concert si la demande est ponctuelle;
 b) l’autorisation d’organiser une fête foraine.
 Art. 4 (10) Forme
@@ -76,9 +76,9 @@ Art. 7 (12) Enquête de police
 Les requêtes d'autorisation d'exploiter un salon de jeux font l'objet d'une enquête de police, ordonnée par le service, aux fins de s'assurer que les requérants répondent aux conditions
 énumérées à l'article 9, lettre c, de la loi.
 Art. 8 Restrictions
-1 Le service soumet au service des loisirs (14) toute requête d'autorisation d'organiser un spectacle ou un divertissement public susceptible de faire l'objet d'une restriction au sens des
-articles 18, alinéa 2, 20, alinéa 5, et 30, alinéa 2, de la loi.(12)
-2 Le service des loisirs (14) se détermine et, si besoin est, fixe un âge ou d’autres conditions qui sont notifiées directement à l’organisateur.
+1 Le service soumet au service des loisirs éducatifs (21) toute requête d'autorisation d'organiser un spectacle ou un divertissement public susceptible de faire l'objet d'une restriction au
+sens des articles 18, alinéa 2, 20, alinéa 5, et 30, alinéa 2, de la loi. (12)
+2 Le service des loisirs éducatifs (21) se détermine et, si besoin est, fixe un âge ou d’autres conditions qui sont notifiées directement à l’organisateur.
 Art. 9 (7)
 Art. 10 Décisions
 1 L’autorité compétente délivre les autorisations qui sont de son ressort au sens de l’article 1 du présent règlement.
@@ -105,14 +105,14 @@ par le département de l’urbanisme(19) (art. 19, al. 1 et 2, de la loi).
 Art. 15 Heures limites pour l’admission des mineurs
 1 Les mineurs de moins de 16 ans non accompagnés d’une personne majeure ayant autorité sur eux ne sont pas admis au-delà de 24 h dans les spectacles et les divertissements.
 2 Les mineurs de moins de 18 ans non accompagnés d’une personne majeure ayant autorité sur eux ne sont pas admis au-delà de 2 h dans les spectacles et les divertissements.
-3 La compétence du service des loisirs (14) de fixer d’autres limites ou de déroger à celles fixées aux alinéas 1 et 2 est réservée (art. 18, al. 2, et 20, al. 5, de la loi).
+3 La compétence du service des loisirs éducatifs (21) de fixer d’autres limites ou de déroger à celles fixées aux alinéas 1 et 2 est réservée (art. 18, al. 2, et 20, al. 5, de la loi).
 Art. 16 Age d’admission des mineurs dans les bals
 1 L’âge d’admission des mineurs dans les bals (art. 21, al. 1, de la loi) est fixé à 15 ans pour autant qu’ils se terminent à 24 h au plus tard et qu’il n’y ait pas de débit de boissons
 alcooliques.
 2 L'âge d'admission des mineurs dans les bals est fixé à 16 ans pour autant qu'ils se terminent à 2 h au plus tard et qu'il ne soit pas servi de boissons distillées interdites aux mineurs,
 conformément aux dispositions de la loi fédérale sur l'alcool, du 21 juin 1932. (7)
 3 L'âge d'admission dans les bals est fixé à 18 ans pour les bals qui prennent fin au delà de 2 h. (7)
-4 La compétence du service des loisirs (14) de fixer d’autres limites ou de déroger à celles fixées aux alinéas 1 à 3 est réservée (art. 18, al. 2 et 21, al. 2, de la loi).
+4 La compétence du service des loisirs éducatifs (21) de fixer d’autres limites ou de déroger à celles fixées aux alinéas 1 à 3 est réservée (art. 18, al. 2 et 21, al. 2, de la loi).
 Art. 17(4) Age d’admission des mineurs dans les salons de jeux
 1 L’âge des mineurs dans les salons de jeux (art. 21, al. 4, de la loi) est fixé à 16 ans.
 2 L’exploitant peut, de cas en cas, autoriser l’accès à des mineurs de moins de 16 ans lorsqu’ils sont accompagnés d’une personne majeure ayant autorité sur eux.
@@ -124,7 +124,7 @@ a) le film n’est pas manifestement incompatible avec l’âge de l’enfant et
 b) la différence entre l’âge fixé et celui de l’enfant n’est pas supérieure à 2 ans.
 Art. 19 Age d’admission des mineurs dans les cafés-restaurants qui projettent des films
 1 Les mineurs de moins de 16 ans n’ont pas accès aux cafés-restaurants qui projettent un film autorisé en application de l’article 30, alinéa 2, de la loi.
-2 Sur requête (art. 25, al. 2, de la loi) ou d’office (art. 25, al. 3, de la loi), le service des loisirs (14) peut fixer une autre limite d’âge.
+2 Sur requête (art. 25, al. 2, de la loi) ou d’office (art. 25, al. 3, de la loi), le service des loisirs éducatifs (21) peut fixer une autre limite d’âge.
 Art. 20 Préavis de la commission du cinéma
 1 La commission du cinéma préavise un âge d’admission en dessous duquel la vision du film serait contre-indiquée.
 2 Elle peut également indiquer un âge conseillé à partir duquel il lui paraît que la vision du film peut être positive pour les mineurs.
@@ -231,6 +231,7 @@ R concernant les spectacles et divertissements
 03.11.2010
 03.09.2012
 12.12.2012
+03.06.2013
 
 18.12.2007
 11.11.2008
@@ -240,6 +241,7 @@ R concernant les spectacles et divertissements
 11.11.2010
 03.09.2012
 01.01.2013
+03.06.2013
 
 Modifications :
 1. n.t. : 16/2-3
@@ -265,3 +267,4 @@ a. : 3° cons., titre I, 1/2-1/3 ( d. : 1/4 >> 1/2), titre II, chap. I du titre 
 18. n.t. : 27
 19. n.t. : rectification selon 7C/1, B 2 05 (14)
 20. n.t. : 5/a
+21. n.t. : rectification selon 7C/1, B 2 05 (1/2 phr. 1, 8/1, 8/2, 15/3, 16/4, 19/2)
