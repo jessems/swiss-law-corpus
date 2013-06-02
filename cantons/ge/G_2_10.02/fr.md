@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/176116/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/176117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ L'office, rattaché à l’office cantonal de la protection de la population et 
 
 Chapitre II Tâches du canton, des communes et des particuliers
 Art. 7 Tâches du canton
-Le canton, assurant la liaison avec le Département fédéral de l’intérieur, est responsable des tâches principales suivantes :
+Le canton, assurant la liaison avec le Département fédéral de la défense, de la protection de la population et des sports (13), est responsable des tâches principales suivantes :
 a) désignation des biens culturels à protéger se trouvant sur son territoire;
 b) préparation des mesures de protection qui doivent être prises sur son territoire;
 c) exécution des mesures de protection :
@@ -94,8 +94,8 @@ c) préparation de l’évacuation des biens meubles désignés.
 2 Les personnes chargées du contrôle des mesures prescrites sont autorisées à pénétrer dans les bâtiments. Elles doivent justifier de leur qualité.
 
 Chapitre III(8) Exécution d’office
-Art. 10(8) Carence
 
+Art. 10(8) Carence
 En cas de carence des intéressés, le département est compétent pour ordonner d’office et à leurs frais l’exécution des mesures prescrites.
 
 RSG
@@ -139,11 +139,13 @@ Entrée en vigueur
 31.08.2010
 03.09.2012
 04.03.2013
+03.06.2013
 
 18.05.2010
 31.08.2010
 03.09.2012
 04.03.2013
+03.06.2013
 
 Modifications :
 1. n.t. : 12/1
@@ -163,3 +165,5 @@ a. : chap. III et chap. V (d. : chap. IV >> chap. III), 10 et 12 (d. : 11 >> 10)
 10. n.t. : rectification selon 7C/1, B 2 05 (6)
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
 12. n.t. : rectification selon 7C/1, B 2 05 (6)
+13. n.t. : rectification selon 7C/1, B 2 05
+(7 phr. 1)
