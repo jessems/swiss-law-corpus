@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/174456/fr"
+version: "2013-06-03"
+source: "https://www.lexfind.ch/tolv/174459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -118,10 +118,12 @@ a) le degré primaire, composé du cycle élémentaire et du cycle moyen;
 b) le degré secondaire I;
 c) le degré secondaire II;
 d) le degré tertiaire, soit :
-– l’université, régie par la loi sur l’université, du 13 juin 2008,
-– les hautes écoles spécialisées, régies par la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998,
-– le tertiaire ne relevant pas des hautes écoles, régi par la présente loi.
+1° le tertiaire regroupant les hautes écoles genevoises régies par des législations spécifiques,
+2° le tertiaire ne relevant pas des hautes écoles, régi par la présente loi. (135)
 2 Le degré primaire et le degré secondaire I constituent la scolarité obligatoire.
+3 Le degré tertiaire regroupant les hautes écoles genevoises comprend l’Université de Genève, régie par la loi sur l’université, du 13 juin 2008, les Hautes écoles spécialisées, régies
+par la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, ainsi que l’Institut de hautes études internationales et du développement, institution universitaire reconnue par
+la Confédération, conformément à la loi fédérale sur l’aide aux universités et la coopération dans le domaine des hautes écoles, du 8 octobre 1999.(135)
 Art. 7A (112) Fréquentation scolaire obligatoire
 La participation aux cours est obligatoire, sous réserve des absences admises pour motifs valables.
 Art. 7B (132) Elèves en difficultés
@@ -176,8 +178,8 @@ Art. 11(132) Age d'admission à l'école
 élémentaire, sont jugés aptes du point de vue scolaire, psychologique et médical à fréquenter une classe destinée normalement à des élèves plus âgés.
 4 Sur demande des parents et sous leur responsabilité, le département peut, exceptionnellement et pour de justes motifs, retarder d'une année scolaire l'entrée d'un élève à l'école
 obligatoire.
-Art. 11A(132) Durée de la scolarité obligatoire
 
+Art. 11A(132) Durée de la scolarité obligatoire
 1 La scolarité obligatoire comprend 11 années scolaires complètes.
 2 En règle générale, les enfants achèvent leur scolarité obligatoire à la fin de l'année scolaire au cours de laquelle ils ont atteint l'âge de 15 ans révolus.
 3 Le temps nécessaire, à titre individuel, pour parcourir les différents degrés de la scolarité obligatoire dépend du développement personnel de chaque élève.
@@ -259,8 +261,8 @@ département, qui veille à faciliter son organisation. Cet enseignement, de mê
 ordinaire.
 Art. 19(21) Cours agricoles (47)
 Le département de l’intérieur, de la mobilité et de l’environnement (133) peut organiser des cours agricoles.
-Art. 20(47) Education routière
 
+Art. 20(47) Education routière
 1 L'éducation routière est enseignée pendant la scolarité obligatoire. (132)
 2 A cet effet, le département peut solliciter des collaborations diverses, notamment celles des autorités municipales, cantonales et fédérales, des associations d’usagers de la route et
 des associations de parents.
@@ -308,13 +310,13 @@ Art. 20C(117) Conseil de discipline de l’école publique
 et le degré tertiaire ne relevant pas des hautes écoles.(132)
 2 Le conseil de discipline est constitué d'une présidente ou d'un président au bénéfice d'une formation juridique complète, soit avocat ou juge.
 3 Lorsqu'il statue à l'encontre d'un élève mineur, il est en outre composé, pour le niveau d'enseignement concerné de :
-a) deux représentants de l'autorité scolaire dont un représentant de la direction générale;
-b) un membre représentant le corps enseignant;
-c) un membre représentant les parents d'élèves.
+a) 2 représentants de l'autorité scolaire dont un représentant de la direction générale;
+b) 1 membre représentant le corps enseignant;
+c) 1 membre représentant les parents d'élèves.
 4 Lorsqu'il statue à l'encontre d'un élève majeur, il est en outre composé de :
-a) deux représentants de l'autorité scolaire dont un représentant de la direction générale;
-b) un membre représentant le corps enseignant;
-c) un membre représentant les élèves majeurs.
+a) 2 représentants de l'autorité scolaire dont un représentant de la direction générale;
+b) 1 membre représentant le corps enseignant;
+c) 1 membre représentant les élèves majeurs.
 5 Lorsqu'une situation identique concerne au moins un élève mineur et un ou plusieurs élèves majeurs, un membre représentant les parents d'élèves fait partie du conseil.
 6 Les membres du conseil de discipline ainsi qu'un suppléant au moins pour chacun d'eux sont désignés par le Conseil d'Etat pour 3 ans. La désignation des représentantes ou
 représentants du corps enseignant, des parents et des élèves majeurs intervient sur proposition des associations représentatives d'enseignants, de parents et d'élèves reconnues par le
@@ -326,8 +328,9 @@ En cas d'urgence et lorsque, indépendamment de toute violation d'une dispositio
 l'école l'exige, la direction de l'établissement ou l'autorité habilitée par le règlement, en étroite coordination avec la direction générale, peut en tout temps éloigner un élève de l'école,
 momentanément et avec effet immédiat. L'éloignement ne doit pas dépasser 2 semaines scolaires.
 Art. 20E (117) Mesures d'accompagnement – Responsabilité de l'autorité scolaire
-L'autorité scolaire décide les mesures éducatives adéquates qui accompagnent le cas échéant la suspension, le renvoi temporaire ou l'éloignement momentané de l'élève, avec la
-contribution des services de l'office de la jeunesse et au besoin avec l'appui d'institutions tierces. Elle en assure la coordination avec les parents ou les représentants légaux.
+L’autorité scolaire décide les mesures éducatives adéquates qui accompagnent le cas échéant la suspension, le renvoi temporaire ou l’éloignement momentané de l’élève, avec la
+contribution des services de l’office de l’enfance et de la jeunesse (136) et au besoin avec l'appui d'institutions tierces. Elle en assure la coordination avec les parents ou les
+représentants légaux.
 
 Chapitre VII(117) Voies de recours des élèves et étudiants
 Art. 20F(117) Recours hiérarchique
@@ -342,10 +345,10 @@ Chapitre VIII(117) Réseaux de proximité
 Art. 20J (117)
 1 Le département encourage la création et le développement de réseaux de proximité.
 2 Un réseau de proximité de l’enseignement regroupe des enseignants et des élèves d’un ou de plusieurs établissements, ainsi que des personnes physiques ou morales et des
+
 représentants de collectivités publiques. Les participants au réseau résident dans un espace de proximité.
 3 Le réseau de proximité se forme de sa propre initiative.
 4 Le réseau de proximité entreprend des actions de formation et de développement civique, communautaire et culturel auxquelles participent ou qu’initient élèves ou enseignants
-
 intéressés.
 5 Le réseau vise en particulier à créer un partenariat éducatif entre des acteurs divers et établissements scolaires privés ou publics.
 Il représente une contribution à l’éducation citoyenne, par l’organisation notamment :
@@ -422,7 +425,6 @@ participation de 50% à 10%.(111)
 
 Chapitre III(132) Rôle et charges des communes
 Section 1 Dispositions générales
-
 Art. 34(132) Répartition des rôles
 Chaque commune doit avoir au moins une école du degré primaire. Le Conseil d'Etat peut autoriser plusieurs communes à s'associer pour cela. Quand les élèves d'une commune sont
 en nombre insuffisant pour l'organisation rationnelle de l'enseignement, le département peut les envoyer à une autre école.
@@ -497,10 +499,10 @@ Art. 47(132) Conditions d'admission, de promotion et d'obtention des titres
 applicable. Les conditions de son autorisation sont fixées par règlement.
 Art. 48(53) Certificats annuels
 Les établissements peuvent décerner un certificat aux élèves qui le méritent.
+
 Art. 49 Préparation aux titres des degrés secondaire II et tertiaire ne relevant pas des hautes écoles (132)
 1 Les établissements de formation générale du degré secondaire II offrent l'enseignement leur permettant de délivrer les certificats suivants : (132)
 a) certificat de maturité gymnasiale pour le collège de Genève et le collège pour adultes;
-
 b) certificat de culture générale et certificat de maturité spécialisée pour l'école de culture générale et l'école de culture générale pour adultes.
 2 Les centres de formation professionnelle offrent la formation scolaire (générale et spécifique à la profession) et, dans les écoles de métiers au sens de la loi fédérale sur la formation
 professionnelle, du 13 décembre 2002, la pratique professionnelle et la formation scolaire, permettant d'obtenir les attestations et certificats suivants :
@@ -577,10 +579,10 @@ besoins pédagogiques spécifiques.
 Section 2(119) Evaluation
 Art. 53E (119) Objectifs
 Les connaissances et compétences scolaires de chaque élève font l'objet d'une évaluation utile à sa progression et à son orientation.
+
 Art. 53F(119) Notes et moyennes
 1 Le travail des élèves fait l'objet d'une évaluation continue, chiffrée de 6 (maximum) à 1 (minimum). Le seuil de suffisance est fixé à 4. La note 0 est réservée à la fraude.
 2 L'évaluation est certificative à la fin de chacune des 3 périodes de l'année scolaire.
-
 3 La moyenne annuelle de chaque discipline notée, le total des moyennes annuelles des disciplines principales, la moyenne générale de l'ensemble des disciplines, entrent dans les
 conditions de promotion.
 Art. 53G(119) Epreuves communes
@@ -612,8 +614,8 @@ clairement identifiées. Dans le respect des objectifs figurant à l'article 4 d
 particulière des établissements.
 Les dispositifs mis en place font l'objet d'une régulation et d'une évaluation par la direction générale.
 Art. 54B(119) Aide psychologique et socio-éducative
-1 Afin de favoriser la scolarisation de tous les élèves, l'orientation continue est complétée notamment par des aides psychologique et socio-éducative assurées par des professionnels
-qualifiés dont l'action est coordonnée par la direction générale en collaboration avec l'office de la jeunesse.
+1 Afin de favoriser la scolarisation de tous les élèves, l’orientation continue est complétée notamment par des aides psychologique et socio-éducative assurées par des professionnels
+qualifiés dont l’action est coordonnée par la direction générale en collaboration avec l’office de l’enfance et de la jeunesse(136).
 2 Ces aides contribuent en outre à l'orientation des élèves et à la prévention en matière de difficultés liées à l'adolescence.
 3 Chaque établissement du cycle d'orientation est doté du nombre de professionnels qualifiés nécessaires à l'accomplissement destâches d'aide psychologique et socio-éducative liées
 à l'apprentissage et à l'orientation des élèves.
@@ -662,12 +664,12 @@ a) au dispositif de transition du degré secondaire II conduisant au certificat 
 b) au dispositif de transition conduisant aux filières professionnelles;
 c) exceptionnellement aux attestations fédérales ou cantonales de formation professionnelle en 2 ans.
 3 Aux conditions fixées par le règlement du degré secondaire II et s'ils ne redoublent pas, les élèves non promus de la dernière année du cycle d'orientation de la section « LS » ont
+
 accès :
 a) aux filières du degré secondaire II conduisant au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps;
 b) au dispositif de transition du degré secondaire II conduisant à ces filières.
 
 Chapitre III(132) Degré secondaire II
-
 Section 1(112) Formation générale
 Sous-section 1(112) Collège de Genève
 Art. 56(93) Définition, formation et organisation
@@ -734,6 +736,7 @@ Art. 72(112) Internat du centre de formation professionnelle – nature et envir
 1 Dans les limites des places disponibles, les personnes en formation du centre ont la possibilité d'être nourries au centre et logées à l'internat de ce dernier. Lorsque le nombre de
 demandeurs dépasse le nombre de places disponibles à l'internat, l'admission s'effectue selon la distance du domicile, l'âge de la personne en formation et des contraintes financières
 et familiales des parents. L'organe compétent pour décider l'admission à l'internat est désigné par règlement.
+
 2 Le centre, d'entente avec l'organe compétent désigné par règlement, fixe les prix de nourriture et de logement.
 [Art. 73, 73A, 73B, 73C, 73D, 74, 74A, 74B] (112)
 Art. 74C(110)
@@ -804,12 +807,12 @@ commande, notamment quand l'éloignement de leur domicile porte préjudice à l�
 Art. 122 Nomination
 1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98)
 2 Le Conseil d’Etat nomme ou, le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui. Il peut déléguer cette compétence
+
 à la conseillère ou au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.(109)
 3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient de
 surcroît une année après l'obtention du titre professionnel requis.(122)
 4 Dans l'enseignement primaire, la nomination est subordonnée à l'obtention d'un baccalauréat universitaire (bachelor) et d'un certificat complémentaire – mention enseignement
 primaire – de l'Université de Genève (ci-après : l’université) ou d'une formation jugée équivalente par la Conférence suisse des directeurs de l'instruction publique. Les titulaires d'un
-
 baccalauréat obtenu dans une haute école d'un autre canton ne sont pas astreints à une formation complémentaire. (122)
 5 Le Conseil d'Etat fixe, dans un règlement, les critères d'admission à la formation initiale, en particulier les niveaux d'exigence à la maîtrise des langues, en référence au portfolio
 européen des langues et à la politique des langues fixée par l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (concordat HarmoS), du 14 juin 2007.(122)
@@ -886,12 +889,12 @@ Art. 129A(109) Résiliation des rapports de service pour motif fondé
 d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée.
 2 L'autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein
 del'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement.
+
 3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
 a) l'insuffisance des prestations;
 b) l'inaptitude à remplir les exigences du poste;
 c) la disparition durable d'un motif d'engagement.
 4 Le délai de résiliation est de 3 mois pour la fin d'un mois.
-
 5 Lorsque l'intérêt des élèves l'exige, la conseillère ou le conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat peut prendre des mesures
 provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l'intéressé.
 Art. 130 (109) Sanctions disciplinaires
@@ -967,11 +970,11 @@ Art. 135A(85) Pénurie
 Au cas où sévirait une pénurie d’institutrices et d’instituteurs, le Conseil d’Etat est autorisé à stabiliser dans leurs fonctions certaines catégories du personnel enseignant suppléant à des
 conditions et selon des modalités déterminées par un règlement.
 Art. 136 (71)
+
 Art. 137
 Le département peut utiliser comme remplaçants les fonctionnaires qui ne sont pas titulaires de classe.
 Art. 138
 Lorsqu’un poste est vacant, le département ouvre pendant 2 semaines au moins une inscription entre les membres du corps enseignant. Si aucune candidature n’est enregistrée, le
-
 département peut désigner d’office le titulaire.
 Art. 139 (127)
 Art. 140
@@ -1047,10 +1050,10 @@ La direction de chaque école est pourvue du personnel administratif nécessaire
 Titre VI(36) Dispositions finales et transitoires
 Chapitre I Clause abrogatoire
 Art. 164
+
 Toutes les dispositions contraires à la présente loi sont abrogées.
 
 Chapitre II Dispositions transitoires
-
 Art. 165 (84)
 1 Les candidats entrés aux études pédagogiques avant le 1 er septembre 1992 et qui obtiennent le brevet d’aptitude à l’enseignement sont alors chargés de diriger une classe.
 Modifications du 17 mai 2009
@@ -1420,6 +1423,8 @@ n.t. : 3A/1, 3B, 4/f, 7, 7B, 7D/2, 7D/3a, 8A/1, 9, 11, 20/1, 20A/2, 20B/2 phr. 2
 a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du titre II >> chap. II et III du titre II), 25
 133. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e)
 134. n.t. : 127; a. : 132
+135. n. : 7/3; n.t. : 7/1
+136. n.t. : rectification selon 7C/1, B 2 05 (20E, 54B/1)
 
 18.05.2010 18.05.2010
 02.07.2010 31.08.2010
@@ -1436,3 +1441,5 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 
 03.09.2012 03.09.2012
 14.09.2012 23.03.2013
+26.04.2013 22.06.2013
+03.06.2013 03.06.2013
