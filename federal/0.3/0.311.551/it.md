@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocollo aggiuntivo del 15 maggio 2003 alla Convenzione penale sulla corruzione"
 lang: "it"
-version: "2012-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20120105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20120105-it-pdf-a.pdf"
+version: "2013-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20130604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20130604-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 7 ottobre 20052
 Ratificato con strumenti depositati dalla Svizzera il 31 marzo 2006
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 5 gennaio 2012)
+(Stato 4 giugno 2013)
 
 Gli Stati membri del Consiglio d’Europa
 e
@@ -259,15 +259,14 @@ copia certificata conforme a ciascuna Parte firmataria e aderente.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 5 gennaio 20124
+Campo d’applicazione il 4 giugno 20134
 Stati partecipanti
 
 Ratifica
 
-Entrata in vigore
-
 Albania
 Armenia
+Azerbaigian*
 Belgio
 Bosnia ed Erzegovina
 Bulgaria
@@ -278,6 +277,7 @@ Finlandia
 Francia
 Grecia*
 Irlanda
+Islanda
 Lettonia
 Lussemburgo
 Macedonia
@@ -293,12 +293,13 @@ Serbia
 Slovacchia
 Slovenia
 Spagna*
-Svezia*
-Svizzera*
+Svezia
+Svizzera* a
 Ucraina
 
 15 novembre
 9 gennaio
+3 aprile
 26 febbraio
 7 settembre
 4 febbraio
@@ -309,6 +310,7 @@ Ucraina
 25 aprile
 10 luglio
 11 luglio
+6 marzo
 27 luglio
 13 luglio
 14 novembre
@@ -319,6 +321,7 @@ Ucraina
 
 2004
 2006
+2013
 2009
 2011
 2004
@@ -329,6 +332,7 @@ Ucraina
 2008
 2007
 2005
+2013
 2006
 2005
 2005
@@ -341,6 +345,8 @@ Ucraina
 2005
 1° maggio
 2006
+1° agosto
+2013
 1° giugno
 2009
 1° gennaio 2012
@@ -356,6 +362,8 @@ Ucraina
 2008
 1° novembre 2007
 1° novembre 2005
+1° luglio
+2013
 1° novembre 2006
 1° novembre 2005
 1° marzo
@@ -400,6 +408,16 @@ Ucraina
 1° luglio
 1° marzo
 
+*
+
+a
+
+4
+
+6
+
+Entrata in vigore
+
 2010
 2005
 2005
@@ -411,18 +429,18 @@ Ucraina
 2006
 2010
 
-* Riserve e dichiarazioni.
+Riserve e dichiarazioni
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Con lettere del 16 feb. 2009 e del 23 feb. 2012 la Svizzera ha comunicato al depositario di
+voler mantenere la sua riserva secondo l’ar. 38 della Conv. nella sua integralità per un
+nuovo periodo dal 1° lug. 2009 al 1° lug. 2012, rispettivamente dal 1° lug. 2012 al
+1° lug. 2015.
 
-4
-
-6
-
-RU 2006 2398, 2008 4061 e 2012 467.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2006 2393, 2008 4061, 2012 467 e 2013 2079.Una versione aggiornata del campo
+d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
 
 Conv. penale sulla corruzione. Prot. aggiuntivo
 
