@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes"
 lang: "de"
-version: "2011-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20111019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20111019-de-pdf-a.pdf"
+version: "2013-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20130604/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20130604-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 19. Oktober 2011)
+(Stand am 4. Juni 2013)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Bildung,
 Wissenschaft und Kultur,
@@ -34,8 +34,7 @@ Rechte von 19664;
 angesichts der Bedeutung des immateriellen Kulturerbes als Triebfeder kultureller
 Vielfalt und Garant der nachhaltigen Entwicklung, wie hervorgehoben in der Empfehlung der UNESCO zur Bewahrung traditioneller Kultur und Folklore von 1989,
 der Allgemeinen Erklärung der UNESCO zur kulturellen Vielfalt von 2001 und der
-Erklärung von Istanbul, die 2002 vom Dritten Runden Tisch der Kulturminister
-verabschiedet wurde;
+Erklärung von Istanbul, die 2002 vom Dritten Runden Tisch der Kulturminister verabschiedet wurde;
 angesichts der weit reichenden Wechselwirkung zwischen dem immateriellen Kulturerbe und dem materiellen Kultur- und Naturerbe;
 in Anerkennung der Tatsache, dass die Prozesse der Globalisierung und des gesellschaftlichen Wandels, neben den Bedingungen, die sie für einen neuen Dialog
 zwischen Gemeinschaften schaffen, ebenfalls – und gleich wie die Phänomene von
@@ -852,7 +851,7 @@ SR 0.120
 
 Bewahrung des immateriellen Kulturerbes
 
-Geltungsbereich am 19. Oktober 20117
+Geltungsbereich am 4. Juni 20137
 Vertragsstaaten
 
 Ratifikation
@@ -873,6 +872,7 @@ Barbados
 Belarus
 Belgien
 Belize
+Benin
 Bhutan
 Bolivien
 Bosnien und Herzegowina
@@ -888,17 +888,15 @@ Hongkong
 Costa Rica
 Côte d’Ivoire
 Dänemarka
+Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
+El Salvador
 Eritrea
 Estland
 Fidschi
-Frankreich
-Gabun
-Gambia
-Georgien
 
 30. März
 2009
@@ -927,6 +925,8 @@ Georgien
 24. März
 2006
 4. Dezember 2007
+17. April
+2012
 12. Oktober
 2005
 28. Februar
@@ -955,6 +955,8 @@ Georgien
 2006
 30. Oktober
 2009
+10. April
+2013
 5. September 2005
 2. Oktober
 2006
@@ -962,20 +964,13 @@ Georgien
 2007
 13. Februar
 2008
+13. September 2012
 7. Oktober
 2010
 27. Januar
 2006
 19. Januar
 2010
-11. Juli
-2006
-18. Juni
-2004
-26. Mai
-2011
-18. März
-2008
 
 30. September 2009
 20. April
@@ -1001,6 +996,8 @@ Georgien
 2006
 4. März
 2008
+17. Juli
+2012
 20. April
 2006
 28. Mai
@@ -1029,6 +1026,8 @@ Georgien
 2006
 30. Januar
 2010
+10. Juli
+2013
 20. April
 2006
 2. Januar
@@ -1036,24 +1035,19 @@ Georgien
 30. November 2007
 13. Mai
 2008
+13. Dezember 2012
 7. Januar
 2011
 27. April
 2006
 19. April
 2010
-11. Oktober
-2006
-20. April
-2006
-26. August
-2011
-8. Juni
-2008
 
 7
 
-AS 2008 4817, 2010 89 3527 und 2012 107. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2008 4801, 2010 89 3527, 2012 107 und 2013 2085.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -1067,6 +1061,11 @@ Ratifikation
 
 Inkrafttreten
 
+Finnland
+Frankreich
+Gabun
+Gambia
+Georgien
 Grenada
 Griechenland
 Guatemala
@@ -1084,10 +1083,13 @@ Japan
 Jemen
 Jordanien
 Kambodscha
+Kamerun
+Kasachstan
 Katar
 Kenia
 Kirgisistan
 Kolumbien*
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
@@ -1100,18 +1102,21 @@ Libanon
 Litauen
 Luxemburg
 Madagaskar
+Malawi
 Mali
 Marokko
 Mauretanien
-Mauritius
-Mazedonien
-Mexiko
-Moldau
-Monaco
-Mongolei
-Montenegro
-Mosambik
 
+21. Februar
+2013
+11. Juli
+2006
+18. Juni
+2004
+26. Mai
+2011
+18. März
+2008
 15. Januar
 2009
 3. Januar
@@ -1142,12 +1147,17 @@ Mosambik
 2006
 13. Juni
 2006
+9. Oktober
+2012
+28. Dezember 2011
 1. September 2008
 24. Oktober
 2007
 6. November 2006
 19. März
 2008
+16. Juli
+2012
 28. September 2010
 21. November 2008
 9. Februar
@@ -1169,26 +1179,24 @@ Mosambik
 2006
 31. März
 2006
+16. März
+2010
 3. Juni
 2005
 6. Juli
 2006
 15. November 2006
-4. Juni
-2004
-13. Juni
-2006
-14. Dezember 2005
-24. März
-2006
-4. Juni
-2007
-29. Juni
-2005
-14. September 2009
-18. Oktober
-2007
 
+21. Mai
+2013
+11. Oktober
+2006
+20. April
+2006
+26. August
+2011
+8. Juni
+2008
 15. April
 2009
 3. April
@@ -1220,6 +1228,10 @@ Mosambik
 24. Juni
 2006
 13. September 2006
+9. Januar
+2013
+28. März
+2012
 1. Dezember 2008
 24. Januar
 2008
@@ -1227,6 +1239,8 @@ Mosambik
 2007
 19. Juni
 2008
+16. Oktober
+2012
 28. Dezember 2010
 21. Februar
 2009
@@ -1250,25 +1264,14 @@ Mosambik
 2006
 30. Juni
 2006
+16. Juni
+2010
 20. April
 2006
 6. Oktober
 2006
 15. Februar
 2007
-20. April
-2006
-13. September 2006
-20. April
-2006
-24. Juni
-2006
-4. September 2007
-20. April
-2006
-14. Dezember 2009
-18. Januar
-2008
 
 18
 
@@ -1282,15 +1285,31 @@ Ratifikation
 
 Inkrafttreten
 
+Mauritius
+Mazedonien
+Mexiko
+Mikronesien
+Moldau
+Monaco
+Mongolei
+Montenegro
+Mosambik
 Namibia
+Nauru
 Nepal
 Nicaragua
+Niederlande
+Aruba
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
 Nigeria
 Norwegen
 Oman
 Österreich
 Pakistan
+Palau
+Palästina
 Panama
 Papua-Neuguinea
 Paraguay
@@ -1298,6 +1317,7 @@ Peru
 Philippinen
 Polen
 Portugal
+Ruanda
 Rumänien
 Sambia
 São Tomé und Príncipe
@@ -1310,29 +1330,63 @@ Seychellen
 Simbabwe
 Slowakei
 Slowenien
-Spanien
-Sri Lanka
-St. Lucia
-St. Vincent und die Grenadinen
-Sudan
-Syrien*
-Tadschikistan
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
-Uganda
-Ukraine
-Ungarn
 
+4. Juni
+2004
+13. Juni
+2006
+14. Dezember 2005
+13. Februar
+2013
+24. März
+2006
+4. Juni
+2007
+29. Juni
+2005
+14. September 2009
+18. Oktober
+2007
 19. September 2007
+1. März
+2013
 15. Juni
 2010
 14. Februar
 2006
+15. Mai
+2012
+15. Mai
+2012
+
+20. April
+2006
+13. September 2006
+20. April
+2006
+13. Mai
+2013
+24. Juni
+2006
+4. September 2007
+20. April
+2006
+14. Dezember 2009
+18. Januar
+2008
+19. Dezember 2007
+1. Juni
+2013
+15. September 2010
+14. Mai
+2006
+15. August
+2012
+15. August
+2012
+
+15. Mai
+2012
 27. April
 2007
 21. Oktober
@@ -1345,6 +1399,8 @@ Ungarn
 2009
 7. Oktober
 2005
+2. November 2011
+8. Dezember 2011
 20. August
 2004
 12. September 2008
@@ -1356,6 +1412,8 @@ Ungarn
 2011
 21. Mai
 2008
+21. Januar
+2013
 20. Januar
 2006
 10. Mai
@@ -1379,44 +1437,9 @@ Ungarn
 24. März
 2006
 18. September 2008
-25. Oktober
-2006
-21. April
-2008
-1. Februar
-2007
-25. September 2009
-19. Juni
-2008
-11. März
-2005
-17. August
-2010
-5. Februar
-2009
-26. Januar
-2010
-22. Juli
-2010
-17. Juni
-2008
-18. Februar
-2009
-24. Juli
-2006
-27. März
-2006
-13. Mai
-2009
-27. Mai
-2008
-17. März
-2006
 
-19. Dezember 2007
-15. September 2010
-14. Mai
-2006
+15. August
+2012
 27. Mai
 2007
 20. April
@@ -1429,6 +1452,10 @@ Ungarn
 2009
 20. April
 2006
+2. Februar
+2012
+8. März
+2012
 20. April
 2006
 12. Dezember 2008
@@ -1440,6 +1467,8 @@ Ungarn
 2011
 21. August
 2008
+21. April
+2013
 20. April
 2006
 10. August
@@ -1462,36 +1491,6 @@ Ungarn
 24. Juni
 2006
 18. Dezember 2008
-25. Januar
-2007
-21. Juli
-2008
-1. Mai
-2007
-25. Dezember 2009
-19. September 2008
-20. April
-2006
-17. November 2010
-5. Mai
-2009
-26. April
-2010
-22. Oktober
-2010
-17. September 2008
-18. Mai
-2009
-24. Oktober
-2006
-27. Juni
-2006
-13. August
-2009
-27. August
-2008
-17. Juni
-2006
 19
 
 0.440.6
@@ -1504,6 +1503,26 @@ Ratifikation
 
 Inkrafttreten
 
+Spanien
+Sri Lanka
+St. Lucia
+St. Vincent und die Grenadinen
+Sudan
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
 Uruguay
 Usbekistan
 Vanuatu
@@ -1513,6 +1532,43 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+25. Oktober
+2006
+21. April
+2008
+1. Februar
+2007
+25. September 2009
+19. Juni
+2008
+30. Dezember 2012
+11. März
+2005
+17. August
+2010
+18. Oktober
+2011
+5. Februar
+2009
+26. Januar
+2010
+22. Juli
+2010
+17. Juni
+2008
+18. Februar
+2009
+24. Juli
+2006
+27. März
+2006
+25. November 2011
+13. Mai
+2009
+27. Mai
+2008
+17. März
+2006
 18. Januar
 2007
 29. Januar
@@ -1527,6 +1583,42 @@ Zypern
 24. Februar
 2006
 
+25. Januar
+2007
+21. Juli
+2008
+1. Mai
+2007
+25. Dezember 2009
+19. September 2008
+30. Januar
+2013
+20. April
+2006
+17. November 2010
+18. Januar
+2012
+5. Mai
+2009
+26. April
+2010
+22. Oktober
+2010
+17. September 2008
+18. Mai
+2009
+24. Oktober
+2006
+27. Juni
+2006
+25. Februar
+2012
+13. August
+2009
+27. August
+2008
+17. Juni
+2006
 18. April
 2007
 29. April
