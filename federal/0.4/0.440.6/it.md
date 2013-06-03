@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convenzione del 17 ottobre 2003 per la salvaguardia del patrimonio culturale immateriale"
 lang: "it"
-version: "2011-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20111019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20111019-it-pdf-a.pdf"
+version: "2013-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20130604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20130604-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall'Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 19 ottobre 2011)
+(Stato 4 giugno 2013)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -840,7 +840,7 @@ RS 0.120
 
 Arti. Cultura
 
-Campo di applicazione il 19 ottobre 20117
+Campo d’applicazione il 4 giugno 20137
 Stati partecipanti
 
 Ratifica
@@ -858,6 +858,7 @@ Barbados
 Belarus
 Belgio
 Belize
+Benin
 Bhutan
 Bolivia
 Bosnia e Erzegovina
@@ -868,6 +869,7 @@ Bulgaria
 Burkina Faso
 Burundi
 Cambogia
+Camerun
 Ceca, Repubblica
 Ciad
 Cile
@@ -875,6 +877,7 @@ Cina
 Hong Kong
 Cipro
 Colombia*
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
@@ -882,9 +885,6 @@ Costa Rica
 Côte d'Ivoire
 Croazia
 Cuba
-Danimarcaa
-Dominica
-Dominicana, Repubblica
 
 30 marzo
 4 giugno
@@ -899,6 +899,7 @@ Dominicana, Repubblica
 3 febbraio
 24 marzo
 4 dicembre
+17 aprile
 12 ottobre
 28 febbraio
 23 febbraio
@@ -909,6 +910,7 @@ Dominicana, Repubblica
 21 luglio
 25 agosto
 13 giugno
+9 ottobre
 18 febbraio
 17 giugno
 10 dicembre
@@ -916,6 +918,7 @@ Dominicana, Repubblica
 6 gennaio
 24 febbraio
 19 marzo
+16 luglio
 28 settembre
 21 novembre
 9 febbraio
@@ -923,9 +926,6 @@ Dominicana, Repubblica
 13 luglio
 28 luglio
 29 maggio
-30 ottobre
-5 settembre
-2 ottobre
 
 7
 
@@ -946,6 +946,7 @@ Entrata in vigore
 2005
 2006
 2007
+2012
 2005
 2006
 2009
@@ -956,6 +957,7 @@ Entrata in vigore
 2006
 2006
 2006
+2012
 2009
 2008
 2008
@@ -963,6 +965,7 @@ Entrata in vigore
 2005
 2006
 2008
+2012
 2010
 2008
 2005
@@ -970,9 +973,6 @@ Entrata in vigore
 2006
 2005
 2007
-2009
-2005
-2006
 
 30 settembre
 4 luglio
@@ -987,6 +987,7 @@ Entrata in vigore
 20 aprile
 24 giugno
 4 marzo
+17 luglio
 20 aprile
 28 maggio
 23 maggio
@@ -997,6 +998,7 @@ Entrata in vigore
 21 ottobre
 25 novembre
 13 settembre
+9 gennaio
 18 maggio
 17 settembre
 10 marzo
@@ -1004,6 +1006,7 @@ Entrata in vigore
 20 aprile
 24 maggio
 19 giugno
+16 ottobre
 28 dicembre
 21 febbraio
 20 aprile
@@ -1011,13 +1014,10 @@ Entrata in vigore
 13 ottobre
 20 aprile
 29 agosto
-30 gennaio
-20 aprile
-2 gennaio
 
-RU 2008 4816, 2010 89 3527 e 2012 107.
+RU 2008 4801, 2010 89 3527, 2012 107 e 2013 2085.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2009
 2006
@@ -1032,6 +1032,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2006
 2008
+2012
 2006
 2006
 2009
@@ -1042,6 +1043,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2006
 2006
+2013
 2009
 2008
 2009
@@ -1049,14 +1051,12 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2006
 2008
+2012
 2010
 2009
 2006
 2007
 2006
-2006
-2007
-2010
 2006
 2007
 
@@ -1068,18 +1068,24 @@ Stati partecipanti
 
 Ratifica
 
+Danimarcaa
+Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
+El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
 Figi
 Filippine
+Finlandia
 Francia
 Gabon
 Gambia
 Georgia
+Germania
 Giamaica
 Giappone
 Gibuti
@@ -1097,6 +1103,7 @@ Iran
 Iraq
 Islanda
 Italia
+Kazakistan
 Kenya
 Kirghizistan
 Laos
@@ -1106,26 +1113,25 @@ Libano
 Lituania
 Lussemburgo
 Macedonia
-Madagascar
-Mali
-Marocco
-Mauritania
-Maurizio
-Messico
-Moldova
 
+30 ottobre
+5 settembre
+2 ottobre
 13 febbraio
 3 agosto
+13 settembre
 2 maggio
 7 ottobre
 27 gennaio
 24 febbraio
 19 gennaio
 18 agosto
+21 febbraio
 11 luglio
 18 giugno
 26 maggio
 18 marzo
+10 aprile
 27 settembre
 15 giugno
 30 agosto
@@ -1143,6 +1149,7 @@ Moldova
 6 gennaio
 23 novembre
 30 ottobre
+28 dicembre
 24 ottobre
 6 novembre
 26 novembre
@@ -1152,28 +1159,27 @@ Moldova
 21 gennaio
 31 gennaio
 13 giugno
-31 marzo
-3 giugno
-6 luglio
-15 novembre
-4 giugno
-14 dicembre
-24 marzo
 
 Entrata in vigore
 
+2009
+2005
+2006
 2008
 2005
+2012
 2005
 2010
 2006
 2006
 2010
 2006
+2013
 2006
 2004
 2011
 2008
+2013
 2010
 2004
 2007
@@ -1191,6 +1197,7 @@ Entrata in vigore
 2010
 2005
 2007
+2011
 2007
 2006
 2009
@@ -1199,27 +1206,26 @@ Entrata in vigore
 2007
 2005
 2006
-2006
-2006
-2005
-2006
-2006
-2004
-2005
 2006
 
+30 gennaio
+20 aprile
+2 gennaio
 13 maggio
 20 aprile
+13 dicembre
 20 aprile
 7 gennaio
 27 aprile
 24 maggio
 19 aprile
 18 novembre
+21 maggio
 11 ottobre
 20 aprile
 26 agosto
 8 giugno
+10 luglio
 27 dicembre
 20 aprile
 30 novembre
@@ -1237,6 +1243,7 @@ Entrata in vigore
 6 aprile
 20 aprile
 30 gennaio
+28 marzo
 24 gennaio
 6 febbraio
 26 febbraio
@@ -1246,26 +1253,25 @@ Entrata in vigore
 20 aprile
 30 aprile
 13 settembre
-30 giugno
-20 aprile
-6 ottobre
-15 febbraio
-20 aprile
-20 aprile
-24 giugno
 
+2010
+2006
+2007
 2008
 2006
+2012
 2006
 2011
 2006
 2006
 2010
 2006
+2013
 2006
 2006
 2011
 2008
+2013
 2010
 2006
 2007
@@ -1283,17 +1289,11 @@ Entrata in vigore
 2010
 2006
 2008
+2012
 2008
 2007
 2010
 2008
-2006
-2007
-2006
-2006
-2006
-2006
-2006
 2006
 2007
 2006
@@ -1309,18 +1309,34 @@ Stati partecipanti
 
 Ratifica
 
+Madagascar
+Malawi
+Mali
+Marocco
+Mauritania
+Maurizio
+Messico
+Micronesia
+Moldova
 Monaco
 Mongolia
 Montenegro
 Mozambico
 Namibia
+Nauru
 Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia
 Oman
+Paesi Bassi
+Aruba
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Pakistan
+Palau
+Palestina
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -1330,6 +1346,7 @@ Portogallo
 Qatar
 Rep. Centrafricana
 Romania
+Ruanda
 Saint Lucia
 Saint Vincent e Grenadine
 São Tomé e Príncipe
@@ -1337,36 +1354,107 @@ Seicelle
 Senegal
 Serbia
 Siria*
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Sudan
-Svezia
-Svizzera
-Tagikistan
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Ucraina
-Uganda
-Ungheria
-Uruguay
 
+31 marzo
+16 marzo
+3 giugno
+6 luglio
+15 novembre
+4 giugno
+14 dicembre
+13 febbraio
+24 marzo
 4 giugno
 29 giugno
 14 settembre
 18 ottobre
 19 settembre
+1° marzo
 15 giugno
 14 febbraio
 27 aprile
 21 ottobre
 17 gennaio
 4 agosto
+15 maggio
+15 maggio
+
+2006
+2010
+2005
+2006
+2006
+2004
+2005
+2013
+2006
+2007
+2005
+2009
+2007
+2007
+2013
+2010
+2006
+2007
+2005
+2007
+2005
+2012
+2012
+
+30 giugno
+16 giugno
+20 aprile
+6 ottobre
+15 febbraio
+20 aprile
+20 aprile
+13 maggio
+24 giugno
+4 settembre
+20 aprile
+14 dicembre
+18 gennaio
+19 dicembre
+1° giugno
+15 settembre
+14 maggio
+27 maggio
+20 aprile
+17 aprile
+20 aprile
+15 agosto
+15 agosto
+
+2006
+2010
+2006
+2006
+2007
+2006
+2006
+2013
+2006
+2007
+2006
+2009
+2008
+2007
+2013
+2010
+2006
+2007
+2006
+2007
+2006
+2012
+2012
+
+15 maggio
 7 ottobre
+2 novembre
+8 dicembre
 20 agosto
 12 settembre
 14 settembre
@@ -1376,6 +1464,7 @@ Uruguay
 1° settembre
 7 dicembre
 20 gennaio
+21 gennaio
 1° febbraio
 25 settembre
 25 luglio
@@ -1383,40 +1472,11 @@ Uruguay
 5 gennaio
 30 giugno
 11 marzo
-24 marzo
-18 settembre
-25 ottobre
-21 aprile
-19 giugno
-26 gennaio
-16 luglio
-17 agosto
-5 febbraio
-26 gennaio
-22 luglio
-24 luglio
-27 marzo
-27 maggio
-13 maggio
-17 marzo
-18 gennaio
 
-18
-
-Entrata in vigore
-
-2007
+2012
 2005
-2009
-2007
-2007
-2010
-2006
-2007
-2005
-2007
-2005
-2005
+2011
+2011
 2004
 2008
 2006
@@ -1426,6 +1486,7 @@ Entrata in vigore
 2008
 2004
 2006
+2013
 2007
 2009
 2006
@@ -1433,36 +1494,11 @@ Entrata in vigore
 2006
 2010
 2005
-2006
-2008
-2006
-2008
-2008
-2011
-2008
-2010
-2009
-2010
-2010
-2006
-2006
-2008
-2009
-2006
-2007
 
-4 settembre
+15 agosto
 20 aprile
-14 dicembre
-18 gennaio
-19 dicembre
-15 settembre
-14 maggio
-27 maggio
-20 aprile
-17 aprile
-20 aprile
-20 aprile
+2 febbraio
+8 marzo
 20 aprile
 12 dicembre
 14 dicembre
@@ -1472,6 +1508,7 @@ Entrata in vigore
 1° dicembre
 20 aprile
 20 aprile
+21 aprile
 1° maggio
 25 dicembre
 25 ottobre
@@ -1479,36 +1516,11 @@ Entrata in vigore
 20 aprile
 30 settembre
 20 aprile
-24 giugno
-18 dicembre
-25 gennaio
-21 luglio
-19 settembre
-26 aprile
-16 ottobre
-17 novembre
-5 maggio
-26 aprile
-22 ottobre
-24 ottobre
-27 giugno
-27 agosto
-13 agosto
-17 giugno
-18 aprile
 
-2007
+2012
 2006
-2009
-2008
-2007
-2010
-2006
-2007
-2006
-2007
-2006
-2006
+2012
+2012
 2006
 2008
 2006
@@ -1518,6 +1530,7 @@ Entrata in vigore
 2008
 2006
 2006
+2013
 2007
 2009
 2006
@@ -1525,23 +1538,10 @@ Entrata in vigore
 2006
 2010
 2006
-2006
-2008
-2007
-2008
-2008
-2011
-2008
-2010
-2009
-2010
-2010
-2006
-2006
-2008
-2009
-2006
-2007
+
+18
+
+Entrata in vigore
 
 0.440.6
 
@@ -1551,6 +1551,26 @@ Stati partecipanti
 
 Ratifica
 
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Sudan
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Ucraina
+Uganda
+Ungheria
+Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
@@ -1559,6 +1579,26 @@ Yemen
 Zambia
 Zimbabwe
 
+24 marzo
+18 settembre
+25 ottobre
+21 aprile
+19 giugno
+26 gennaio
+16 luglio
+30 dicembre
+17 agosto
+18 ottobre
+5 febbraio
+26 gennaio
+22 luglio
+24 luglio
+27 marzo
+25 novembre
+27 maggio
+13 maggio
+17 marzo
+18 gennaio
 29 gennaio
 22 settembre
 12 aprile
@@ -1569,6 +1609,26 @@ Zimbabwe
 
 Entrata in vigore
 
+2006
+2008
+2006
+2008
+2008
+2011
+2008
+2012
+2010
+2011
+2009
+2010
+2010
+2006
+2006
+2011
+2008
+2009
+2006
+2007
 2008
 2010
 2007
@@ -1577,6 +1637,26 @@ Entrata in vigore
 2006
 2006
 
+24 giugno
+18 dicembre
+25 gennaio
+21 luglio
+19 settembre
+26 aprile
+16 ottobre
+30 gennaio
+17 novembre
+18 gennaio
+5 maggio
+26 aprile
+22 ottobre
+24 ottobre
+27 giugno
+25 febbraio
+27 agosto
+13 agosto
+17 giugno
+18 aprile
 29 aprile
 22 dicembre
 12 luglio
@@ -1585,6 +1665,26 @@ Entrata in vigore
 10 agosto
 30 agosto
 
+2006
+2008
+2007
+2008
+2008
+2011
+2008
+2013
+2010
+2012
+2009
+2010
+2010
+2006
+2006
+2012
+2008
+2009
+2006
+2007
 2008
 2010
 2007
@@ -1599,7 +1699,7 @@ può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Uni
 l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «textes
 normatifs») oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
 Sezione trattati internazionali, 3003 Berna.
-a La Conv. non vale nè per le Isole Féroé nè per la Groenlandia.
+a La Convenzione non si applica alle Isole Faeroer e alla Groenlandia.
 
 19
 
