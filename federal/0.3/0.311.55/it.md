@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Convenzione penale del 27 gennaio 1999 sulla corruzione"
 lang: "it"
-version: "2010-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20100216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20100216-it-pdf-a.pdf"
+version: "2013-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20130604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20130604-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 7 ottobre 20052
 Ratificata con strumenti depositati dalla Svizzera il 31 marzo 2006
 Entrata in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 16 febbraio 2010)
+(Stato 4 giugno 2013)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa
@@ -803,92 +803,88 @@ ad aderirvi.
 
 Repressione di taluni reati
 
-Campo di applicazione il 16 febbraio 20104
+Campo d’applicazione il 4 giugno 20134
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania*
-Andorra*
-Armenia*
-Azerbaigian*
-Belarus*
-Belgio*
-Bosnia e Erzegovina*
-Bulgaria*
-Ceca, Repubblica*
-Cipro*
-Croazia*
-Danimarca*a
-Estonia*
-Finlandia*
-Francia*
-Georgia*
-Grecia*
-Irlanda*
-Islanda*
-Lettonia*
-Lituania*
-Lussemburgo*
-Macedonia
-Malta*
-Moldova*
-Monaco*
-Montenegro*
-Norvegia*
-Paesi Bassi*b
-Polonia*
-Portogallo*
-Regno Unito*
-Romania*
-Russia*
-Serbia*
-Slovacchia*
-Slovenia*
-Svezia*
-Svizzera*
-
 19 luglio
+Andorra*
 6 maggio
+Armenia*
 9 gennaio
+Azerbaigian*
 11 febbraio
+Belarus*
 6 novembre
+Belgio*
 23 marzo
+Bosnia e Erzegovina*
 30 gennaio
+Bulgaria*
 7 novembre
+Ceca, Repubblica*
 8 settembre
+Cipro*
 17 gennaio
+Croazia*
 8 novembre
+Danimarca* a
 2 agosto
+Estonia*
 6 dicembre
+Finlandia*
 3 ottobre
+Francia*
 25 aprile
+Georgia*
 10 gennaio
+Grecia*
 10 luglio
+Irlanda*
 3 ottobre
+Islanda*
 11 febbraio
+Lettonia*
 9 febbraio
+Lituania*
 8 marzo
+Lussemburgo*
 13 luglio
+Macedonia
 28 luglio
+Malta*
 15 maggio
+Moldova*
 14 gennaio
+Monaco*
 19 marzo
+Montenegro*
 6 giugno
+Norvegia*
 2 marzo
+Paesi Bassi* b
 11 aprile
+Parte caraibica
+(Bonaire, Sant’Eustachio e Saba) 10 ottobre
+Polonia*
 11 dicembre
+Portogallo*
 7 maggio
+Regno Unito*
 9 dicembre
+Romania*
 11 luglio
+Russia*
 4 ottobre
+Serbia*
 18 dicembre
+Slovacchia*
 9 giugno
+Slovenia*
 12 maggio
-25 giugno
-31 marzo
-
 4
 
 16
@@ -924,16 +920,6 @@ Entrata in vigore
 2006 A
 2004
 2002
-2002
-2002
-2003
-2002
-2006
-2002 A
-2000
-2000
-2004
-2006
 
 1° luglio
 2002
@@ -987,6 +973,19 @@ Entrata in vigore
 2004
 1° agosto
 2002
+
+2010
+2002
+2002
+2003
+2002
+2006
+2002 A
+2000
+2000
+
+10 ottobre
+2010
 1° aprile
 2003
 1° settembre 2002
@@ -1000,13 +999,10 @@ Entrata in vigore
 2002
 1° luglio
 2002
-1° ottobre
-2004
-1° luglio
-2006
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+RU 2006 2375, 2008 657, 2010 789 e 2013 2077.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 0.311.55
 
@@ -1017,10 +1013,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Spagna*
+Svezia*
+Svizzera* c
 Turchia
 Ucraina*
 Ungheria*
 
+28 aprile
+25 giugno
+31 marzo
 29 marzo
 27 novembre
 22 novembre
@@ -1029,28 +1031,42 @@ Ungheria*
 
 a
 b
+c
 
 Entrata in vigore
 
+2010
+2004
+2006
 2004
 2009
 2000
 
+1° agosto
+1° ottobre
+1° luglio
 1° luglio
 1° marzo
 1° luglio
 
+2010
+2004
+2006
 2004
 2010
 2002
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet del Consiglio
-d’Europa http://conventions.coe.int od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-La Conv. non vale per le isole Färöer né per la Groenlandia.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
+testo, in francese e inglese, può essere consultare sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Convenzione non si applica alle isole Faeroer e alla Groenlandia.
 Al Regno in Europa
+Con lettere del 16 feb. 2009 e del 23 feb. 2012 la Svizzera ha comunicato al depositario di
+voler mantenere la sua riserva secondo l’art. 38 della Conv. nella sua integralità per un
+nuovo periodo dal 1° lug. 2009 al 1° lug. 2012, rispettivamente dal 1° lug. 2012 al 1° lug.
+2015.
 
 Riserve e dichiarazioni
 Svizzera5
