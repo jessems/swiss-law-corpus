@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption"
 lang: "de"
-version: "2012-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20120105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20120105-de-pdf-a.pdf"
+version: "2013-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20130604/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20130604-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 7. Oktober 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. März 2006
 In Kraft getreten für die Schweiz am 1. Juli 2006
 
-(Stand am 5. Januar 2012)
+(Stand am 4. Juni 2013)
 
 Die Mitgliedstaaten des Europarats
 und
@@ -266,15 +266,14 @@ beglaubigte Abschriften.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 5. Januar 20125
+Geltungsbereich am 4. Juni 20135
 Vertragsstaaten
 
 Ratifikation
 
-Inkrafttreten
-
 Albanien
 Armenien
+Aserbaidschan*
 Belgien
 Bosnien und Herzegowina
 Bulgarien
@@ -283,6 +282,7 @@ Finnland
 Frankreich
 Griechenland*
 Irland
+Island
 Kroatien
 Lettland
 Luxemburg
@@ -295,17 +295,16 @@ Sint Eustatius und Saba)
 Norwegen
 Rumänien
 Schweden*
-Schweiz*
+Schweiz* a
 Serbien
 Slowakei
 Slowenien
 Spanien*
 Ukraine
-Vereinigtes Königreich
-Zypern
 
 15. November
 9. Januar
+3. April
 26. Februar
 7. September
 4. Februar
@@ -314,6 +313,7 @@ Zypern
 25. April
 10. Juli
 11. Juli
+6. März
 10. Mai
 27. Juli
 13. Juli
@@ -324,6 +324,7 @@ Zypern
 
 2004
 2006
+2013
 2009
 2011
 2004
@@ -332,6 +333,7 @@ Zypern
 2008
 2007
 2005
+2013
 2005
 2006
 2005
@@ -342,6 +344,7 @@ Zypern
 
 1. März
 1. Mai
+1. August
 1. Juni
 1. Januar
 1. Februar
@@ -350,6 +353,7 @@ Zypern
 1. August
 1. November
 1. November
+1. Juli
 1. September
 1. November
 1. November
@@ -360,6 +364,7 @@ Zypern
 
 2005
 2006
+2013
 2009
 2012
 2005
@@ -368,6 +373,7 @@ Zypern
 2008
 2007
 2005
+2013
 2005
 2006
 2005
@@ -386,8 +392,6 @@ Zypern
 11. Oktober
 17. Januar
 27. November
-9. Dezember
-21. November
 
 2010
 2004
@@ -399,8 +403,6 @@ Zypern
 2004
 2011
 2009
-2003
-2006
 
 10. Oktober
 1. Februar
@@ -411,8 +413,6 @@ Zypern
 1. August
 1. Februar
 1. Mai
-1. März
-1. Februar
 1. März
 
 2010
@@ -425,25 +425,54 @@ Zypern
 2005
 2011
 2010
-2005
-2007
+
+5
+
+6
+
+Inkrafttreten
+
+AS 2006 2393, 2008 4061, 2012 467 und 2013 2079.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+0.311.551
+
+Strafrechtsübereink. über Korruption. Zusatzübereink.
+
+Vertragsstaaten
+
+Ratifikation
+
+Vereinigtes Königreich
+Zypern
+
+9. Dezember
+21. November
 
 *
+
+a
+
+Inkrafttreten
+
+2003
+2006
+
+1. Februar
+1. März
+
+2005
+2007
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-5
-
-AS 2006 2398, 2008 4061 und 2012 467. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
-6
-
-Strafrechtsübereink. über Korruption. Zusatzübereink.
-
-0.311.551
+Mittels Schreiben vom 16. Februar 2009, bzw. vom 23. Februar 2012 hat die Schweiz
+dem Depositar mitgeteilt, dass sie den Vorbehalt gemäss Artikel 38 des Übereinkommens
+für weitere 3 Jahre in seiner Gesamtheit aufrechterhält und dies vom 1. Juli 2009 bis zum
+1. Juli 2012, bzw. vom 1. Juli 2012 bis zum 1. Juli 2015.
 
 Erklärung
 Schweiz6

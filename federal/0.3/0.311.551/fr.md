@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocole additionnel du 15 mai 2003 à la Convention pénale sur la corruption"
 lang: "fr"
-version: "2012-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20120105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20120105-fr-pdf-a.pdf"
+version: "2013-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20130604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20130604-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvé par l’Assemblée fédérale le 7 octobre 20051
 Instrument de ratification déposé par la Suisse le 31 mars 2006
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 5
+(Etat le 4
 
-janvier 2012)
+juin 2013)
 
 Les Etats membres du Conseil de l’Europe
 et
@@ -53,7 +53,9 @@ par lequel les parties conviennent de soumettre un litige à un arbitre pour dé
 au présent Protocole, mais en tout état de cause, doit inclure une personne agissant
 en tant que membre non professionnel d’un organe collégial chargé de se prononcer
 dans le cadre d’un procès pénal sur la culpabilité d’un accusé.
-
+4. Dans le cas de poursuites impliquant un arbitre ou un juré étranger, l’Etat qui
+poursuit ne peut appliquer la définition d’arbitre ou de juré que dans la mesure où
+cette définition est compatible avec son droit national.
 RO 2006 2393; FF 2004 6549
 1
 Art. 1 al. 2 de l’AF du 7 oct. 2005 (RO 2006 2371)
@@ -65,10 +67,6 @@ RS 0.311.55
 0.311.551
 
 Répression de certains délits
-
-4. Dans le cas de poursuites impliquant un arbitre ou un juré étranger, l’Etat qui
-poursuit ne peut appliquer la définition d’arbitre ou de juré que dans la mesure où
-cette définition est compatible avec son droit national.
 
 Chapitre II Mesures à prendre au niveau national
 Art. 2
@@ -116,7 +114,7 @@ exerçant les fonctions de juré au sein du système judiciaire de tout autre Et
 
 2
 
-Convention pénale sur la corruption. Prot. add.
+Conv. pénale sur la corruption. Prot. add.
 
 0.311.551
 
@@ -226,7 +224,7 @@ présent Protocole.
 
 4
 
-Convention pénale sur la corruption. Prot. add.
+Conv. pénale sur la corruption. Prot. add.
 
 Art. 14
 
@@ -261,6 +259,7 @@ tout autre acte, notification ou communication ayant trait au présent Protocole
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
 Protocole.
+
 Fait à Strasbourg, le 15 mai 2003, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
@@ -273,15 +272,14 @@ certifiée conforme à chacune des Parties signataires et adhérentes.
 
 Répression de certains délits
 
-Champ d’application le 5 janvier 20123
+Champ d’application le 4 juin 20133
 Etats parties
 
 Ratification
 
-Entrée en vigueur
-
 Albanie
 Arménie
+Azerbaïdjan*
 Belgique
 Bosnie et Herzégovine
 Bulgarie
@@ -293,6 +291,7 @@ Finlande
 France
 Grèce*
 Irlande
+Islande
 Lettonie
 Luxembourg
 Macédoine
@@ -308,11 +307,12 @@ Serbie
 Slovaquie
 Slovénie
 Suède*
-Suisse*
+Suisse* a
 Ukraine
 
 15 novembre
 9 janvier
+3 avril
 26 février
 7 septembre
 4 février
@@ -324,6 +324,7 @@ Ukraine
 25 avril
 10 juillet
 11 juillet
+6 mars
 27 juillet
 13 juillet
 14 novembre
@@ -334,6 +335,7 @@ Ukraine
 
 2004
 2006
+2013
 2009
 2011
 2004
@@ -345,6 +347,7 @@ Ukraine
 2008
 2007
 2005
+2013
 2006
 2005
 2005
@@ -355,6 +358,7 @@ Ukraine
 
 1er mars
 1er mai
+1er août
 1er juin
 1er janvier
 1er février
@@ -366,6 +370,7 @@ Ukraine
 1er août
 1er novembre
 1er novembre
+1er juillet
 1er novembre
 1er novembre
 1er mars
@@ -376,6 +381,7 @@ Ukraine
 
 2005
 2006
+2013
 2009
 2012
 2005
@@ -387,6 +393,7 @@ Ukraine
 2008
 2007
 2005
+2013
 2006
 2005
 2006
@@ -437,21 +444,27 @@ Ukraine
 
 *
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+a
 
 3
 
-RO 2006 2398, 2008 4061 et 2012 467.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
 6
 
-Convention pénale sur la corruption. Prot. add.
+Entrée en vigueur
+
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+Par lettres du 16 février 2009, ainsi que du 23 février 2012 la Suisse a confirmé au dépositaire qu’elle maintient sa réserve selon l’art. 38 de la Convention dans son intégralité
+pour une nouvelle période du 1er juillet 2009 au 1er juillet 2012, et du 1er juillet 2012 au
+1er juillet 2015 respectivement.
+
+RO 2006 2398, 2008 4061, 2012 467, 2013 2079. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+
+Conv. pénale sur la corruption. Prot. add.
 
 0.311.551
 
