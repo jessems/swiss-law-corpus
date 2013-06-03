@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Strafrechtsübereinkommen vom 27. Januar 1999 über Korruption"
 lang: "de"
-version: "2010-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20100216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20100216-de-pdf-a.pdf"
+version: "2013-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20130604/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20130604-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 7. Oktober 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. März 2006
 In Kraft getreten für die Schweiz am 1. Juli 2006
 
-(Stand am 16. Februar 2010)
+(Stand am 4. Juni 2013)
 
 Präambel
 Die Mitgliedstaaten des Europarats
@@ -39,12 +39,10 @@ in der Überzeugung, dass es für eine wirksame Bekämpfung der Korruption einer
 verstärkten, zügigen und sachgerechten internationalen Zusammenarbeit in Strafsachen bedarf;
 erfreut über jüngste Entwicklungen, die auf internationaler Ebene zu einem geschärften Bewusstsein und besserer Zusammenarbeit im Kampf gegen die Korruption beitragen, einschliesslich der Massnahmen der Vereinten Nationen, der Weltbank, des Internationalen Währungsfonds, der Welthandelsorganisation, der
 Organisation Amerikanischer Staaten, der OECD und der Europäischen Union;
-im Hinblick auf das Aktionsprogramm gegen Korruption, das im November 1996
-vom Ministerkomitee des Europarats auf die Empfehlungen der 19. Konferenz der
-europäischen Justizminister (La Valletta 1994) hin angenommen worden ist;
+
 AS 2006 2375; BBl 2004 6983
 1
-Übersetzung des französischen Originaltextes (RO 2006 2375).
+Der französische Originaltext fndet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 des BB vom 7. Okt. 2005 (AS 2006 2371).
 
@@ -54,6 +52,9 @@ Art. 1 Abs. 1 des BB vom 7. Okt. 2005 (AS 2006 2371).
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+im Hinblick auf das Aktionsprogramm gegen Korruption, das im November 1996
+vom Ministerkomitee des Europarats auf die Empfehlungen der 19. Konferenz der
+europäischen Justizminister (La Valletta 1994) hin angenommen worden ist;
 unter Hinweis darauf, wie wichtig in diesem Zusammenhang die Teilnahme der
 Nichtmitgliedstaaten an den Tätigkeiten des Europarats zur Bekämpfung der Korruption ist, und erfreut über deren wertvollen Beitrag zur Verwirklichung des Aktionsprogramms gegen Korruption;
 ferner unter Hinweis darauf, dass in der von den europäischen Justizministern auf
@@ -87,19 +88,20 @@ Art. 1
 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens:
-a.
 
 2
-
-wird der Ausdruck «Amtsträger» entsprechend der Bestimmung des Begriffs
-«Beamter», «Bediensteter im öffentlichen Dienst», «Bürgermeister», «Minister» oder «Richter» im innerstaatlichen Recht des Staates, in dem die
 
 Strafrechtsübereink. über Korruption
 
 0.311.55
 
+a.
+
+wird der Ausdruck «Amtsträger» entsprechend der Bestimmung des Begriffs
+«Beamter», «Bediensteter im öffentlichen Dienst», «Bürgermeister», «Minister» oder «Richter» im innerstaatlichen Recht des Staates, in dem die
 betreffende Person die entsprechenden Aufgaben wahrnimmt, und so, wie er
 in dessen Strafrecht verwendet wird, ausgelegt;
+
 b.
 
 umfasst der unter Buchstabe a genannte Ausdruck «Richter» auch Angehörige der Staatsanwaltschaft und Personen, die richterliche Aufgaben wahrnehmen;
@@ -137,15 +139,16 @@ Versammlungen
 
 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um die in den Artikeln 2 und 3 genannten Handlungen, wenn ein Mitglied
 einer inländischen öffentlichrechtlichen Versammlung, die Gesetzgebungs- oder
-Verwaltungsbefugnisse ausübt, beteiligt ist, nach ihrem innerstaatlichen Recht als
-Straftaten zu umschreiben.
 
 3
 
 0.311.55
-Art. 5
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Verwaltungsbefugnisse ausübt, beteiligt ist, nach ihrem innerstaatlichen Recht als
+Straftaten zu umschreiben.
+Art. 5
 
 Bestechung ausländischer Amtsträger
 
@@ -186,17 +189,16 @@ Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass
 die im Sinne des Personalstatuts der betreffenden Organisation Amtsträgerin oder
 Angestellte einer internationalen oder supranationalen Organisation ist, der die
 Vertragspartei angehört, oder eine Person, die als entsandte oder nichtentsandte
-Kraft bei einer solchen Organisation Aufgaben wahrnimmt, die denjenigen der
-genannten Beamten oder Bediensteten vergleichbar sind, beteiligt ist, nach ihrem
-innerstaatlichen Recht als Straftaten zu umschreiben.
-
 4
 
 Strafrechtsübereink. über Korruption
 
-Art. 10
-
 0.311.55
+
+Kraft bei einer solchen Organisation Aufgaben wahrnimmt, die denjenigen der
+genannten Beamten oder Bediensteten vergleichbar sind, beteiligt ist, nach ihrem
+innerstaatlichen Recht als Straftaten zu umschreiben.
+Art. 10
 
 Bestechung von Mitgliedern internationaler parlamentarischer
 Versammlungen
@@ -235,9 +237,6 @@ Geldwäsche sowie Ermittlung, Beschlagnahme und Einziehung von Erträgen aus
 Straftaten (SEV Nr. 141) aufgeführten Handlungen unter den dort vorgesehenen
 Bedingungen nach ihrem innerstaatlichen Recht als Straftaten zu umschreiben, wenn
 die Vortat in einer Straftat gemäss den Artikeln 2–12 des vorliegenden Übereinkommens besteht und soweit die betreffende Vertragspartei zu diesen Straftaten
-keinen Vorbehalt gemacht und keine Erklärung abgegeben hat oder diese Straftaten
-nicht als schwere Straftaten im Sinne ihrer Bestimmungen über Geldwäsche betrachtet.
-
 3
 
 CH: Geldwäscherei.
@@ -245,9 +244,12 @@ CH: Geldwäscherei.
 5
 
 0.311.55
-Art. 14
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+keinen Vorbehalt gemacht und keine Erklärung abgegeben hat oder diese Straftaten
+nicht als schwere Straftaten im Sinne ihrer Bestimmungen über Geldwäsche betrachtet.
+Art. 14
 
 Buchführungsdelikte
 
@@ -298,9 +300,6 @@ Vertragspartei ist, beteiligt ist.
 
 2. Jede Vertragspartei kann bei der Unterzeichnung oder bei der Hinterlegung ihrer
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch eine an den
-Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass sie sich das
-Recht vorbehält, die Vorschriften über die Gerichtsbarkeit nach Ziffer 1 Buchstaben b und c insgesamt oder teilweise nicht oder nur in bestimmten Fällen oder unter
-bestimmten Bedingungen anzuwenden.
 4
 
 6
@@ -311,6 +310,9 @@ Strafrechtsübereink. über Korruption
 
 0.311.55
 
+Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass sie sich das
+Recht vorbehält, die Vorschriften über die Gerichtsbarkeit nach Ziffer 1 Buchstaben b und c insgesamt oder teilweise nicht oder nur in bestimmten Fällen oder unter
+bestimmten Bedingungen anzuwenden.
 3. Hat eine Vertragspartei von den Vorbehaltsmöglichkeiten nach Ziffer 2 Gebrauch
 gemacht, so trifft sie die erforderlichen Massnahmen, um ihre Gerichtsbarkeit über
 die auf Grund dieses Übereinkommens umschriebenen Straftaten zu begründen,
@@ -359,14 +361,14 @@ Sanktionen und Massnahmen
 Straftaten sieht jede Vertragspartei für die nach den Artikeln 2–14 umschriebenen
 Straftaten wirksame, verhältnismässige und abschreckende Sanktionen und Massnahmen vor, einschliesslich freiheitsentziehender Sanktionen, die zur Auslieferung
 führen können, wenn die Straftaten von natürlichen Personen begangen werden.
-2. Jede Vertragspartei stellt sicher, dass juristische Personen, die auf Grund von
-Artikel 18 Ziffern 1 und 2 verantwortlich erklärt werden, mit wirksamen, verhältnismässigen und abschreckenden strafrechtlichen oder nichtstrafrechtlichen Sanktionen, einschliesslich Geldsanktionen, bedroht werden.
 7
 
 0.311.55
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+2. Jede Vertragspartei stellt sicher, dass juristische Personen, die auf Grund von
+Artikel 18 Ziffern 1 und 2 verantwortlich erklärt werden, mit wirksamen, verhältnismässigen und abschreckenden strafrechtlichen oder nichtstrafrechtlichen Sanktionen, einschliesslich Geldsanktionen, bedroht werden.
 3. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um Tatwerkzeuge und Erträge aus den gemäss diesem Übereinkommen
 umschriebenen Straftaten oder Vermögenswerte in der Höhe dieser Erträge einziehen oder in anderer Weise entziehen zu können.
 Art. 20
@@ -415,16 +417,15 @@ Art. 23
 Massnahmen zur Erleichterung der Beweisaufnahme und der
 Einziehung von Erträgen
 
-1. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen einschliesslich solcher, welche die Anwendung besonderer Ermittlungsmethoden im Einklang mit dem innerstaatlichen Recht ermöglichen, um die Sammlung von Beweisen für gemäss Artikel 2–14 umschriebene Straftaten zu erleichtern
-und um Tatwerkzeuge und Erträge aus Korruption oder Vermögenswert in Höhe
-dieser Erträge ermitteln, nachverfolgen, einfrieren und beschlagnahmen zu können,
-
-8
+1. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen einschliesslich solcher, welche die Anwendung besonderer Ermittlungs8
 
 Strafrechtsübereink. über Korruption
 
 0.311.55
 
+methoden im Einklang mit dem innerstaatlichen Recht ermöglichen, um die Sammlung von Beweisen für gemäss Artikel 2–14 umschriebene Straftaten zu erleichtern
+und um Tatwerkzeuge und Erträge aus Korruption oder Vermögenswert in Höhe
+dieser Erträge ermitteln, nachverfolgen, einfrieren und beschlagnahmen zu können,
 soweit auf diese Tatwerkzeuge und Erträge Massnahmen nach Artikel 19 Ziffer 3
 Anwendung finden können.
 2. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um ihren Gerichten oder sonstigen zuständigen Behörden die Befugnis zu
@@ -463,7 +464,6 @@ Rechtshilfe
 
 1. Die Vertragsparteien gewähren einander im grösstmöglichen Umfang Rechtshilfe
 mittels unverzüglichem Bearbeiten der Ersuchen von Behörden, die auf Grund ihrer
-innerstaatlichen Gesetze ermächtigt sind, gemäss diesem Übereinkommen umschriebene Straftaten zu ermitteln oder zu verfolgen.
 
 9
 
@@ -471,6 +471,7 @@ innerstaatlichen Gesetze ermächtigt sind, gemäss diesem Übereinkommen umschri
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+innerstaatlichen Gesetze ermächtigt sind, gemäss diesem Übereinkommen umschriebene Straftaten zu ermitteln oder zu verfolgen.
 2. Die Rechtshilfe nach Ziffer 1 kann verweigert werden, wenn nach Auffassung
 der ersuchten Vertragspartei die Erledigung des Ersuchens ihre grundlegenden
 Interessen, nationale Souveränität, nationale Sicherheit oder öffentliche Ordnung
@@ -508,17 +509,15 @@ Unaufgeforderte Übermittlung von Informationen
 
 Unbeschadet ihrer eigenen Ermittlungen oder Verfahren kann eine Vertragspartei
 einer anderen Vertragspartei ohne vorheriges Ersuchen Tatsacheninformationen
-übermitteln, wenn sie der Auffassung ist, dass die Offenlegung dieser Informationen
-der anderen Vertragspartei bei der Einleitung oder Durchführung von Ermittlungen
-oder Verfahren betreffend gemäss diesem Übereinkommen umschriebenen Straf-
-
 10
 
 Strafrechtsübereink. über Korruption
 
 0.311.55
 
-taten hilfreich sein oder dazu führen könnte, dass diese Vertragspartei ein Ersuchen
+übermitteln, wenn sie der Auffassung ist, dass die Offenlegung dieser Informationen
+der anderen Vertragspartei bei der Einleitung oder Durchführung von Ermittlungen
+oder Verfahren betreffend gemäss diesem Übereinkommen umschriebenen Straftaten hilfreich sein oder dazu führen könnte, dass diese Vertragspartei ein Ersuchen
 nach diesem Kapitel stellt.
 Art. 29
 
@@ -536,10 +535,9 @@ Unmittelbarer Schriftverkehr
 
 1. Die zentralen Behörden verkehren unmittelbar miteinander.
 2. In dringenden Fällen können Rechtshilfeersuchen und damit in Zusammenhang
-stehende Mitteilungen unmittelbar von Justizbehörden der ersuchenden Vertragspartei, einschliesslich Staatsanwaltschaften, an entsprechende Behörden der ersuchten
-Vertragspartei übermittelt werden. In diesen Fällen ist gleichzeitig über die zentrale
-Behörde der ersuchenden Vertragspartei eine Kopie an die zentrale Behörde der
-ersuchten Vertragspartei zu senden.
+stehende Mitteilungen unmittelbar von Justizbehörden der ersuchenden Vertragspartei, einschliesslich Staatsanwaltschaften, an entsprechende Behörden der ersuchten Vertragspartei übermittelt werden. In diesen Fällen ist gleichzeitig über die
+zentrale Behörde der ersuchenden Vertragspartei eine Kopie an die zentrale Behörde
+der ersuchten Vertragspartei zu senden.
 3. Jedes Ersuchen oder jede Mitteilung nach den Ziffern 1 und 2 kann über die
 Internationale Kriminalpolizeiliche Organisation (Interpol) übermittelt werden.
 4. Wird ein Ersuchen nach Ziffer 2 übermittelt und ist die Behörde für die Erledigung nicht zuständig, so leitet sie das Ersuchen an die zuständige Behörde ihres
@@ -554,14 +552,14 @@ Information
 Die ersuchte Vertragspartei unterrichtet die ersuchende Vertragspartei unverzüglich
 über die auf ein nach diesem Kapitel gestelltes Ersuchen hin getroffenen Massnahmen und das endgültige Ergebnis dieser Massnahmen. Die ersuchte Vertragspartei
 unterrichtet die ersuchende Vertragspartei ferner unverzüglich über alle Umstände,
-welche die Durchführung der ersuchten Massnahmen verunmöglichen oder sie
-wahrscheinlich erheblich verzögern werden.
-
 11
 
 0.311.55
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+welche die Durchführung der ersuchten Massnahmen verunmöglichen oder sie
+wahrscheinlich erheblich verzögern werden.
 
 Kapitel V: Schlussbestimmungen
 Art. 32
@@ -605,8 +603,6 @@ und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch a
 einen Sitz im Ministerkomitee haben, gefassten Beschluss die Europäische Gemeinschaft sowie jeden Staat, der nicht Mitglied des Rats ist und der sich nicht an der
 Ausarbeitung des Übereinkommens beteiligt hat, einladen, dem Übereinkommen
 beizutreten.
-2. Für die Europäische Gemeinschaft und für jeden unter Ziffer 1 beitretenden Staat
-tritt das Übereinkommen am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt. Die Europäische Gemeinschaft und jeder beitretende
 
 5
 
@@ -618,6 +614,8 @@ Strafrechtsübereink. über Korruption
 
 0.311.55
 
+2. Für die Europäische Gemeinschaft und für jeden unter Ziffer 1 beitretenden Staat
+tritt das Übereinkommen am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt. Die Europäische Gemeinschaft und jeder beitretende
 Staat werden an dem Tag, an dem das Übereinkommen für sie in Kraft tritt, automatisch GRECO-Mitglieder, sofern sie dies nicht bereits beim Beitritt sind.
 Art. 34
 
@@ -653,15 +651,16 @@ Erklärungen
 
 Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass er die aktive
 und passive Bestechung ausländischer Amtsträger nach Artikel 5, Amtsträger internationaler Organisationen nach Artikel 9 oder von Richtern und Amtsträgern internationaler Gerichtshöfe nach Artikel 11 nur insoweit als Straftat umschreiben wird,
-als der Amtsträger oder Richter eine Handlung unter Verletzung seiner Pflichten
-vornimmt oder unterlässt.
-
 13
 
 0.311.55
-Art. 37
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+als der Amtsträger oder Richter eine Handlung unter Verletzung seiner Pflichten
+vornimmt oder unterlässt.
+
+Art. 37
 
 Vorbehalte
 
@@ -695,20 +694,20 @@ Erklärung oder der Vorbehalt.
 3. Wenn eine Vertragspartei nach den Artikeln 36 und 37 eine Erklärung oder einen
 Vorbehalt abgibt, erläutert sie GRECO vor der Erneuerung oder auf Ersuchen die
 Gründe für die Aufrechterhaltung.
+
+14
+
+Strafrechtsübereink. über Korruption
+
 Art. 39
+
+0.311.55
 
 Änderungen
 
 1. Jede Vertragspartei kann Änderungen dieses Übereinkommens vorschlagen; der
 Generalsekretär des Europarats übermittelt jeden Vorschlag den Mitgliedstaaten des
 Europarats und jedem Nichtmitgliedstaat, der nach Artikel 33 diesem Übereinkommen beigetreten oder zum Beitritt eingeladen worden ist.
-
-14
-
-Strafrechtsübereink. über Korruption
-
-0.311.55
-
 2. Jede von einer Vertragspartei vorgeschlagene Änderung wird dem Europäischen
 Lenkungsausschuss für Strafrechtsfragen (CDPC) übermittelt; dieser unterbreitet
 dem Ministerkomitee seine Stellungnahme zu dem Änderungsvorschlag.
@@ -747,6 +746,11 @@ und jedem Staat, der diesem Übereinkommen beigetreten ist:
 a.
 
 jede Unterzeichnung;
+15
+
+0.311.55
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 b.
 
@@ -760,12 +764,7 @@ d.
 
 jede Erklärung oder jeden Vorbehalt nach Artikel 36 oder 37;
 
-15
-
-0.311.55
 e.
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Übereinkommen.
@@ -783,90 +782,75 @@ diesem Übereinkommen eingeladenen Staat beglaubigte Abschriften.
 
 Strafrechtsübereink. über Korruption
 
-Geltungsbereich am 16. Februar 20106
+Geltungsbereich am 4. Juni 20136
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Albanien*
-Andorra*
-Armenien*
-Aserbaidschan*
-Belarus*
-Belgien*
-Bosnien und Herzegowina*
-Bulgarien*
-Dänemark* a
-Estland*
-Finnland*
-Frankreich*
-Georgien*
-Griechenland*
-Irland*
-Island*
-Kroatien*
-Lettland*
-Litauen*
-Luxemburg*
-Malta*
-Mazedonien
-Moldau*
-Monaco*
-Montenegro*
-Niederlande* b
-Norwegen*
-Polen*
-Portugal*
-Rumänien*
-Russland*
-Schweden*
-Schweiz*
-Serbien*
-Slowakei*
-Slowenien*
-Tschechische Republik*
-Türkei
-
 19. Juli
+Andorra*
 6. Mai
+Armenien*
 9. Januar
+Aserbaidschan*
 11. Februar
+Belarus*
 6. November
+Belgien*
 23. März
+Bosnien und Herzegowina*
 30. Januar
+Bulgarien*
 7. November
+Dänemark* a
 2. August
+Estland*
 6. Dezember
+Finnland*
 3. Oktober
+Frankreich*
 25. April
+Georgien*
 10. Januar
+Griechenland*
 10. Juli
+Irland*
 3. Oktober
+Island*
 11. Februar
+Kroatien*
 8. November
+Lettland*
 9. Februar
+Litauen*
 8. März
+Luxemburg*
 13. Juli
+Malta*
 15. Mai
+Mazedonien
 28. Juli
+Moldau*
 14. Januar
+Monaco*
 19. März
+Montenegro*
 6. Juni
+Niederlande* b
 11. April
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+10. Oktober
+Norwegen*
 2. März
+Polen*
 11. Dezember
+Portugal*
 7. Mai
+Rumänien*
 11. Juli
-4. Oktober
-25. Juni
-31. März
-18. Dezember
-9. Juni
-12. Mai
-8. September
-29. März
-
 6
 
 Inkrafttreten
@@ -897,18 +881,6 @@ Inkrafttreten
 2007
 2006 B
 2002
-2004
-2002
-2002
-2002
-2006
-2004
-2006
-2002 B
-2000
-2000
-2000
-2004
 
 1. Juli
 1. September
@@ -936,18 +908,6 @@ Inkrafttreten
 1. Juli
 6. Juni
 1. August
-1. Juli
-1. April
-1. September
-1. November
-1. Februar
-1. Oktober
-1. Juli
-1. April
-1. Juli
-1. Juli
-1. Juli
-1. Juli
 
 2002
 2008
@@ -975,22 +935,28 @@ Inkrafttreten
 2007
 2006
 2002
-2004
-2003
-2002
-2002
-2007
-2004
-2006
-2003
-2002
-2002
-2002
-2004
 
-Diese Veröffentlichung ergänzt die früheren in AS 2006 2391 und 2008 657.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+2010
+2004
+2002
+2002
+2002
+
+10. Oktober
+1. Juli
+1. April
+1. September
+1. November
+
+2010
+2004
+2003
+2002
+2002
+
+AS 2006 2375, 2008 657, 2010 789 und 2013 2077.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -1003,28 +969,68 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Russland*
+Schweden*
+Schweiz* c
+Serbien*
+Slowakei*
+Slowenien*
+
+4. Oktober
+25. Juni
+31. März
+18. Dezember
+9. Juni
+12. Mai
+
+2006
+2004
+2006
+2002 B
+2000
+2000
+
+1. Februar
+1. Oktober
+1. Juli
+1. April
+1. Juli
+1. Juli
+
+2007
+2004
+2006
+2003
+2002
+2002
+
+Spanien*
+Tschechische Republik*
+Türkei
 Ukraine*
 Ungarn*
 Vereinigtes Königreich*
 Zypern*
 
+28. April
+8. September
+29. März
 27. November
 22. November
 9. Dezember
 17. Januar
 
-*
-
-a
-b
-
-Inkrafttreten
-
+2010
+2000
+2004
 2009
 2000
 2003
 2001
 
+1. August
+1. Juli
+1. Juli
 1. März
 1. Juli
 1. April
@@ -1033,14 +1039,29 @@ Inkrafttreten
 2010
 2002
 2004
+2010
 2002
+2004
+2002
+
+*
+
+a
+b
+c
+
+Inkrafttreten
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereink. gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
+Mittels Schreiben vom 16. Februar 2009, bzw. vom 23. Februar 2012 hat die Schweiz
+dem Depositar mitgeteilt, dass sie den Vorbehalt gemäss Artikel 38 des Übereinkommens
+für weitere drei Jahre in seiner Gesamtheit aufrechterhält, und dies vom 1. Juli 2009 bis
+zum 1. Juli 2012, bzw. vom 1. Juli 2012 bis zum 1. Juli 2015.
 
 Vorbehalte und Erklärungen
 Schweiz7
@@ -1053,11 +1074,23 @@ wird.
 Die Schweiz erklärt, dass sie aktive und passive Bestechung im Sinne der Artikel 5,
 9 und 11 nur insoweit bestraft, als das Verhalten der bestochenen Person eine
 pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung bildet.
-Gemäss Artikel 29 bestimmt die Schweiz das Bundesamt für Justiz CH-3003 Bern
-als zentrale Behörde.
-
 7
 
 18
 
 Art. 1 Abs. 1 des BB vom 7. Okt. 2005 (AS 2006 2371).
+
+Strafrechtsübereink. über Korruption
+
+0.311.55
+
+Gemäss Artikel 29 bestimmt die Schweiz das Bundesamt für Justiz CH-3003 Bern
+als zentrale Behörde.
+
+19
+
+0.311.55
+
+20
+
+Unterdrückung von bestimmten Verbrechen und Vergehen

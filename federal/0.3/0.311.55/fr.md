@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Convention pénale du 27 janvier 1999 sur la corruption"
 lang: "fr"
-version: "2010-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20100216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20100216-fr-pdf-a.pdf"
+version: "2013-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20130604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20130604-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 7 octobre 20051
 Instrument de ratification déposé par la Suisse le 31 mars 2006
 Entrée en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 16
+(Etat le 4
 
-février 2010)
+juin 2013)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -783,6 +783,7 @@ Convention.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
+
 Fait à Strasbourg, le 27 janvier 1999, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
@@ -797,7 +798,7 @@ adhérer.
 
 Répression de certains délits
 
-Champ d’application le 16 février 20103
+Champ d’application le 4 juin 20133
 Etats parties
 
 Ratification
@@ -813,7 +814,8 @@ Bosnie et Herzégovine*
 Bulgarie*
 Chypre*
 Croatie*
-Danemark*
+Danemark* a
+Espagne*
 Estonie*
 Finlande*
 France*
@@ -832,6 +834,8 @@ Monaco*
 Monténégro*
 Norvège*
 Pays-Bas* b
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pologne*
 Portugal*
 République tchèque*
@@ -839,9 +843,6 @@ Roumanie*
 Royaume-Uni*
 Russie*
 Serbie*
-Slovaquie*
-Slovénie*
-Suède*
 
 19 juillet
 6 mai
@@ -854,6 +855,7 @@ Suède*
 17 janvier
 8 novembre
 2 août
+28 avril
 6 décembre
 3 octobre
 25 avril
@@ -872,22 +874,6 @@ Suède*
 6 juin
 2 mars
 11 avril
-11 décembre
-7 mai
-8 septembre
-11 juillet
-9 décembre
-4 octobre
-18 décembre
-9 juin
-12 mai
-25 juin
-
-3
-
-16
-
-Entrée en vigueur
 
 2001
 2008
@@ -900,6 +886,7 @@ Entrée en vigueur
 2001
 2000
 2000
+2010
 2001
 2002
 2008
@@ -918,16 +905,6 @@ Entrée en vigueur
 2006 A
 2004
 2002
-2002
-2002
-2000
-2002
-2003
-2006
-2002 A
-2000
-2000
-2004
 
 1er juillet
 1er septembre
@@ -940,6 +917,7 @@ Entrée en vigueur
 1er juillet
 1er juillet
 1er juillet
+1er août
 1er juillet
 1er février
 1er août
@@ -958,16 +936,6 @@ Entrée en vigueur
 6 juin
 1er juillet
 1er août
-1er avril
-1er septembre
-1er juillet
-1er novembre
-1er avril
-1er février
-1er avril
-1er juillet
-1er juillet
-1er octobre
 
 2002
 2008
@@ -980,6 +948,7 @@ Entrée en vigueur
 2002
 2002
 2002
+2010
 2002
 2003
 2008
@@ -998,6 +967,35 @@ Entrée en vigueur
 2006
 2004
 2002
+
+10 octobre
+11 décembre
+7 mai
+8 septembre
+11 juillet
+9 décembre
+4 octobre
+18 décembre
+
+2010
+2002
+2002
+2000
+2002
+2003
+2006
+2002 A
+
+10 octobre
+1er avril
+1er septembre
+1er juillet
+1er novembre
+1er avril
+1er février
+1er avril
+
+2010
 2003
 2002
 2002
@@ -1005,12 +1003,16 @@ Entrée en vigueur
 2004
 2007
 2003
-2002
-2002
-2004
 
+3
+
+16
+
+Entrée en vigueur
+
+RO 2006 2375, 2008 657, 2010 789, 2013 2077.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.311.55
 
@@ -1021,10 +1023,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Suisse*
+Slovaquie*
+Slovénie*
+Suède*
+Suisse* c
 Turquie
 Ukraine*
 
+9 juin
+12 mai
+25 juin
 31 mars
 29 mars
 27 novembre
@@ -1033,28 +1041,41 @@ Ukraine*
 
 a
 b
+c
 
 Entrée en vigueur
 
+2000
+2000
+2004
 2006
 2004
 2009
 
 1er juillet
 1er juillet
+1er octobre
+1er juillet
+1er juillet
 1er mars
 
+2002
+2002
+2004
 2006
 2004
 2010
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-La convention ne s'applique pas aux îles Féroé et au Groënland.
+La convention ne s’applique pas aux îles Féroé et au Groënland.
 Pour le Royaume en Europe.
+Par lettres du 16 février 2009, ainsi que du 23 février 2012 la Suisse a confirmé au dépositaire qu’elle maintient sa réserve selon l’art. 38 de la Convention dans son intégralité pour
+une nouvelle période du 1er juillet 2009 au 1er juillet 2012, et du 1er juillet 2012 au 1er
+juillet 2015 respectivement.
 
 Réserves et déclarations
 Suisse4
