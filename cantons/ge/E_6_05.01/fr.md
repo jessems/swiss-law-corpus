@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170309/fr"
+version: "2013-06-05"
+source: "https://www.lexfind.ch/tolv/170310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -66,10 +66,10 @@ Dans le cas prévu à l’article 29 de la loi, il est dressé en 2 exemplaires 
 état, dont il garde un des exemplaires et dont l’autre est déposé à la chancellerie d’Etat.
 
 Chapitre II Stage
-Art. 5 Certificat
-Peut demander un certificat officiel de stage le candidat qui s’est fait inscrire au début de son stage sur un registre tenu par le département (12) et qui justifie de l’accomplissement de
-ses obligations par des attestations qui lui sont délivrées tant par le ou les notaires dans les études desquels le stage s’est accompli que par le directeur du registre foncier, le préposé
-au registre du commerce et le président du Tribunal tutélaire. (3)
+Art. 5 (17) Certificat
+Peut demander un certificat officiel de stage le candidat qui s’est fait inscrire au début de son stage sur un registre tenu par le département et qui justifie de l’accomplissement de ses
+obligations par des attestations qui lui sont délivrées tant par le ou les notaires dans les études desquels le stage s’est accompli que par le directeur général de l'office du registre
+foncier, le préposé au registre du commerce et le président du Tribunal tutélaire.
 Art. 6 Conditions
 1 Pour être inscrit au registre du stage, il faut :
 a) être citoyen suisse;
@@ -90,8 +90,8 @@ Art. 7 Admission
 3 Un émolument de 800 F doit être versé au département, préalablement à l’examen. (4)
 Art. 8 (11) Commission d’examens
 La commission d'examens se réunit à huis clos.
-
 Art. 9 (7) Nature de l’examen
+
 1 L'examen comprend une épreuve de droit notarial, ainsi que des épreuves orales et écrites portant sur les connaissances théoriques et pratiques des candidats. L'examen se déroule
 à huis clos.(11)
 2 L'épreuve de droit notarial est éliminatoire.
@@ -240,8 +240,10 @@ Entrée en vigueur
 09.05.2012
 
 03.09.2012
+29.05.2013
 
 03.09.2012
+05.06.2013
 
 Modifications :
 1. n.t. : dénomination du département (5)
@@ -268,3 +270,4 @@ n.t. : 14
 15. n. : 1/2, 1A/3, 2A, 3A, 3B, 3C;
 n.t. : chap. IA, 3, 10/5
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+17. n.t. : 5
