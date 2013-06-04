@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.06"
 title: "Règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle"
 lang: "fr"
-version: "2011-11-17"
-source: "https://www.lexfind.ch/tolv/179954/fr"
+version: "2013-06-05"
+source: "https://www.lexfind.ch/tolv/179955/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31886"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 22 juin 2011
 (Entrée en vigueur : 1 er juillet 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 179, alinéa 2, et 235 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010,
+vu les articles 150 et suivants, et 250 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, (2)
 arrête :
 
 Chapitre I Dispositions générales
@@ -105,7 +105,6 @@ Art. 13(1) Disposition transitoire
 Modification du 9 novembre 2011
 
 1 Demeurent réservées les conventions suivantes, venant à échéance au 31 décembre 2014 :
-
 a) convention signée le 16 juin 1995 par l'Etat de Genève et la Ville de Genève, concernant le financement partiel de la digitalisation des plans cadastraux des mensurations
 semi-graphiques;
 b) convention signée respectivement en décembre 1995 et janvier 1996 par l'Etat de Genève et l'Association des communes genevoises, concernant le financement partiel de la
@@ -132,8 +131,11 @@ Entrée en vigueur
 01.07.2011
 
 09.11.2011
+29.05.2013
 
 17.11.2011
+05.06.2013
 
 Modifications :
 1. n. : (d. : 9/2 >> 9/3) 9/2, 13; n.t. : 9/1d
+2. n.t. : cons.
