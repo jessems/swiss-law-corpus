@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2013-05-15"
-source: "https://www.lexfind.ch/tolv/171028/fr"
+version: "2013-06-05"
+source: "https://www.lexfind.ch/tolv/171029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -520,22 +520,8 @@ Directeur
 
 Département de l'instruction publique, de la culture et du sport (28)
 5.1
-5.2
-5.3
-5.4
-5.5
-5.6
-5.7
-5.8
-5.9
 
-5.10
-5.11
-5.12
-5.13
-5.14
-5.15
-5.16
+32
 
 Secrétariat général
 
@@ -557,9 +543,13 @@ Office d'orientation et de formation professionnelle
 
 Directeur général
 
-Direction des systèmes d'information administratifs et pédagogiques
+5.6
+
+Direction des systèmes d'information administratifs et pédagogiques, service écolesmédias
 
 Directeur
+
+5.7
 
 Service de santé de l’enfance et de la jeunesse (38)
 
@@ -601,31 +591,9 @@ Direction générale de l'enseignement primaire
 
 Directeur général
 
-5.17 Secrétariat général
-5.18
-5.19
-6.
+Secrétariat général
 
 Directeur de l’unité juridique
-
-32
-30
-30(31)
-29
-30
-28(31)
-27
-28
-27
-28(31)
-30
-30
-27
-32
-27
-30(26)
-27
-27
 
 Secrétariat général
 
@@ -648,6 +616,43 @@ Corps de police
 Chef de la police
 
 33(36)
+
+5.2
+5.3
+5.4
+5.5
+
+5.8
+5.9
+5.10
+5.11
+5.12
+5.13
+5.14
+5.15
+5.16
+5.17
+5.18
+5.19
+6.
+
+30
+30(31)
+29
+30
+28(31)
+27
+28
+27
+28(31)
+30
+30
+27
+32
+27
+30(26)
+27
+27
 
 Département de la sécurité (35)
 6.1
@@ -836,7 +841,9 @@ Chef du centre des opérations et planification
 
 27(36)
 
-Office cantonal de la protection de la population et des affaires militaires Directeur général
+Office cantonal de la protection de la population et des affaires militaires
+
+Directeur général
 
 29(39)
 
@@ -845,13 +852,12 @@ Département de l’urbanisme (35)
 7.2
 7.3
 7.4
-
 7.5
-
 7.6
 7.7
 7.8
 7.9
+
 7.10
 7.11
 7.12
@@ -887,6 +893,8 @@ Office du patrimoine et des sites
 
 Directeur
 
+28(35)
+
 Office des bâtiments
 
 Directeur général
@@ -899,11 +907,11 @@ Directeur gestion et valorisation
 
 27(35)
 
-Registre foncier
+Office du registre foncier
 
-Directeur
+Directeur général
 
-28(35)
+28(40)
 
 Office de l'urbanisme
 
@@ -930,8 +938,6 @@ Directeur des missions opérationnelles
 27(35)
 
 Département de l'intérieur, de la mobilité et de l'environnement (35)
-
-28(35)
 
 8.1
 8.2
@@ -1096,10 +1102,10 @@ Département de la solidarité et de l’emploi
 9.4
 9.5
 9.6
-
 9.7
 9.8
 9.9
+
 9.10
 9.11
 9.12
@@ -1110,6 +1116,7 @@ Département de la solidarité et de l’emploi
 10.4
 10.5
 10.6
+10.7
 
 32
 
@@ -1143,6 +1150,11 @@ Direction générale de l'action sociale
 
 Directeur assurances sociales et handicap
 
+27
+
+27
+28
+
 Service financier
 
 Directeur
@@ -1171,11 +1183,6 @@ Directeur ORP
 
 27(34)
 
-27
-
-27
-
-28
 30
 31
 27
@@ -1211,11 +1218,16 @@ Directeur administratif et financier
 
 28(35)
 
+Direction des affaires juridiques
+
+Directeur
+
+27(31)
+
 31
 29
 28
 
-10.7
 10.8
 10.9
 10.10
@@ -1261,12 +1273,7 @@ Directeur administratif et financier
 17.2
 17.3
 17.4
-
-Direction des affaires juridiques
-
-Directeur
-
-27(31)
+17.5
 
 Direction financière
 
@@ -1340,9 +1347,8 @@ Directeur financier Université
 
 Université
 
-Directeur de la promotion et de la communication de l'université
-
-27(27)
+Directeur de la promotion et de la communication de
+l'université
 
 Université
 
@@ -1359,6 +1365,8 @@ Directeur de la division des étudiants et de la formation
 Université
 
 27
+
+27(27)
 
 HES
 Haute école spécialisée
@@ -1484,12 +1492,16 @@ AI – Audit interne
 
 Directeur de l’audit interne
 
+DM – Direction médicale
+
+Médecin – chef de service – directeur médical
+
 32
 28
 27
 28
+28
 
-17.5
 17.6
 17.7
 17.8
@@ -1535,10 +1547,7 @@ Directeur de l’audit interne
 17.48
 17.49
 17.50
-
-DM – Direction médicale
-
-Médecin – chef de service – directeur médical
+17.51
 
 SG – Secrétariat général
 
@@ -1720,7 +1729,10 @@ CH – Policlinique des services de chirurgie n-c
 
 Médecin chef de service
 
-28
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin chef de service
+
 31
 30
 30
@@ -1764,10 +1776,10 @@ Médecin chef de service
 27
 27
 27
+28
 28
 28
 
-17.51
 17.52
 17.53
 17.54
@@ -1814,10 +1826,7 @@ Médecin chef de service
 17.94
 17.95
 17.96
-
-CH – Clinique de chirurgie viscérale n-c
-
-Médecin chef de service
+17.97
 
 CH – Clinique d'urologie n-c
 
@@ -1999,7 +2008,10 @@ PE – UM/Unité d'onco-hématologie pédiatrique
 
 Médecin adjoint agrégé resp. d’unité
 
-28
+PE – UM/Unité d'orthopédie pédiatrique
+
+Médecin chef de service
+
 28
 28
 28
@@ -2046,8 +2058,8 @@ Médecin adjoint agrégé resp. d’unité
 28
 28
 28
+28
 
-17.97 PE – UM/Unité d'orthopédie pédiatrique
 17.98
 17.99
 17.100
@@ -2078,23 +2090,6 @@ Médecin adjoint agrégé resp. d’unité
 17.125
 17.126
 17.127
-17.128
-17.129
-17.130
-17.131
-17.132
-17.133
-17.134
-17.135
-17.136
-17.137
-17.138
-17.139
-17.140
-17.141
-17.142
-
-Médecin chef de service
 
 PE – Unité de soins intensifs
 
@@ -2216,7 +2211,22 @@ MC – Direction/administration – SU
 
 Médecin chef de service
 
-MC – Unité de médecine interne d'accueil et d'urge
+17.128 MC – Unité de médecine interne d'accueil et d'urge
+17.129
+17.130
+17.131
+17.132
+17.133
+17.134
+17.135
+17.136
+17.137
+17.138
+17.139
+17.140
+17.141
+17.142
+17.143
 
 Médecin adjoint agrégé resp. d’unité
 
@@ -2276,6 +2286,38 @@ ME – Néphrologie
 
 Médecin chef de service
 
+ME – Hématologie
+
+Médecin chef de service
+
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
 28
 28
 28
@@ -2286,35 +2328,7 @@ Médecin chef de service
 27
 27
 27
-27
-27
-27
 28
-28
-28
-28
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
 28
 28
 28
@@ -2323,7 +2337,6 @@ Médecin chef de service
 28
 28
 
-17.143
 17.144
 17.145
 17.146
@@ -2345,10 +2358,31 @@ Médecin chef de service
 17.162
 17.163
 17.164
-
-ME – Hématologie
-
-Médecin chef de service
+17.165
+17.166
+17.167
+17.168
+17.169
+17.170
+17.171
+17.172
+17.173
+17.174
+17.175
+17.176
+17.177
+17.178
+17.179
+17.180
+17.181
+17.182
+17.183
+17.184
+17.185
+17.186
+17.187
+17.188
+17.189
 
 ME – Service de médecine interne générale
 
@@ -2434,30 +2468,7 @@ ME – Service de médecine interne générale
 
 Médecin adjoint agrégé
 
-17.165 ME – Hématologie
-17.166
-17.167
-17.168
-17.169
-17.170
-17.171
-17.172
-17.173
-17.174
-17.175
-17.176
-17.177
-17.178
-17.179
-17.180
-17.181
-17.182
-17.183
-17.184
-17.185
-17.186
-17.187
-17.188
+ME – Hématologie
 
 Médecin adjoint agrégé
 
@@ -2553,54 +2564,57 @@ NS – Neurologie – « INV »
 
 Médecin adjoint agrégé
 
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
+PS – Unité de psychopathologie morphologique
 
-17.189
+Médecin chef de service
+
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+28
+
 17.190
 17.191
 17.192
@@ -2614,7 +2628,6 @@ Médecin adjoint agrégé
 17.200
 17.201
 17.202
-
 17.203
 17.204
 17.205
@@ -2631,12 +2644,6 @@ Médecin adjoint agrégé
 19.
 19.1
 19.2
-
-28
-
-PS – Unité de psychopathologie morphologique
-
-Médecin chef de service
 
 PS – Gestion psychiatrie de liaison
 
@@ -2689,6 +2696,21 @@ Médecin adjoint agrégé
 PS – Gestion secteur Servette
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
 
 PS – Programme bipolaire
 
@@ -2770,21 +2792,6 @@ Directeur
 
 29(34)
 
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-
-27
 27
 
 Clinique de Joli-Mont
@@ -3012,6 +3019,8 @@ l'enfance et de la jeunesse » : annexe (5.2, 5.7)
 39. n. : annexe (3.8, 6.29);
 08.05.2013
 n.t. : annexe (4.23, 11.1, 18.1, 19.1)
+40. n.t. : annexe (7.8)
+29.05.2013
 
 01.02.1982
 
@@ -3060,3 +3069,4 @@ Modifications et commentaire :
 01.01.2013
 01.05.2013
 15.05.2013
+05.06.2013
