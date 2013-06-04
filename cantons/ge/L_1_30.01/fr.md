@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2012-12-29"
-source: "https://www.lexfind.ch/tolv/176998/fr"
+version: "2013-06-05"
+source: "https://www.lexfind.ch/tolv/176999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
@@ -49,10 +49,10 @@ d’équipements communaux visés à l’article 30D, alinéa 1, lettre a, de la
 5 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par l’office de l’urbanisme.
 
 Section 2(6) Taxe sur la plus-value
-Art. 3 (6) Taxation
-Le département des finances est compétent pour procéder à la taxation prévue à l’article 30J de la loi, ainsi que pour requérir au registre foncier les mentions relatives aux décisions de
-taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en matière de mesures d’aménagement du territoire que lui fournit régulièrement le
-département de l'urbanisme.
+Art. 3 (9) Taxation
+Le département des finances est compétent pour procéder à la taxation prévue à l’article 30J de la loi, ainsi que pour requérir à l'office du registre foncier les mentions relatives aux
+décisions de taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en matière de mesures d’aménagement du territoire que lui fournit
+régulièrement le département de l'urbanisme.
 Art. 3A (8) Exonération
 L'Etat et les communes sont exonérés de la taxe prévue par l’article 30J de la loi.
 Art. 4 (6) Révision
@@ -60,10 +60,10 @@ Art. 4 (6) Révision
 2 Sont de nature à influencer sensiblement les possibilités de mise en valeur du terrain, au sens de l’article 30L de la loi, les éléments postérieurs à la taxation qui ont pour effet de
 provoquer une différence de valeur du terrain égale ou supérieure à 100 000 F par rapport à la valeur de ce même terrain après déclassement retenue par la décision initiale de
 taxation.
-Art. 5 (6) Obligations de l’aliénateur
-Le propriétaire qui aliène un bien-fonds qui fait l’objet d’une décision de taxation est tenu d'en aviser immédiatement le département des finances, au plus tard lors du dépôt de l'acte au
-registre foncier. Il lui communique simultanément une copie certifiée conforme de cet acte. La notion d’aliénation au sens de l’article 30K de la loi est définie par l’article 80, alinéa 4, de
-la loi générale sur les contributions publiques, du 9 novembre 1887, applicable par analogie.
+Art. 5 (9) Obligations de l’aliénateur
+Le propriétaire qui aliène un bien-fonds qui fait l’objet d’une décision de taxation est tenu d'en aviser immédiatement le département des finances, au plus tard lors du dépôt de l'acte à
+l'office du registre foncier. Il lui communique simultanément une copie certifiée conforme de cet acte. La notion d’aliénation au sens de l’article 30K de la loi est définie par l’article 80,
+alinéa 4, de la loi générale sur les contributions publiques, du 9 novembre 1887, applicable par analogie.
 Art. 6 (6) Adaptation du montant de la taxe
 1 L’adaptation prévue à l’article 30I de la loi est calculée en fonction de l’évolution de l’indice suisse des prix à la consommation (base décembre 2010 = 100).
 2 Le calcul tient compte de l’indice du mois au cours duquel le bordereau de taxation initial a été notifié (indice de référence), et de l’indice du troisième mois qui précède celui au cours
@@ -122,6 +122,7 @@ Entrée en vigueur
 21.08.2012
 03.09.2012
 19.12.2012
+29.05.2013
 
 25.09.1993
 01.01.1994
@@ -131,6 +132,7 @@ Entrée en vigueur
 29.08.2012
 03.09.2012
 29.12.2012
+05.06.2013
 
 Modifications :
 1. n.t. : 2
@@ -141,3 +143,4 @@ Modifications :
 6. n. : 2° cons., chap. I, section 1 du chap. I, ( d. : 1 >> 8) 1, ( d. : 2 >> 9) 2, section 2 du chap. I, 3, 4, 5, 6, 7, chap. II, chap. III, 10
 7. n.t. : rectification selon 7C/1, B 2 05 (9/1)
 8. n. : 3A
+9. n.t. : 3, 5
