@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20.01"
 title: "Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172554/fr"
+version: "2013-06-05"
+source: "https://www.lexfind.ch/tolv/172555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31153"
 format: "pdf"
 ---
@@ -169,16 +169,17 @@ L’autorisation est caduque si l’aliénation envisagée n’est pas conclue d
 Art. 16 Concours des mandataires
 Les agents immobiliers, les notaires ou autres mandataires professionnels, dont le concours est sollicité en vue de la passation d’un acte de vente d’un appartement jusqu’alors offert
 en location, ont l’obligation de s’assurer préalablement de la délivrance par le département de l’autorisation d’aliéner.
-Art. 17 Registre foncier
-1 Toute réquisition au registre foncier de constitution d’une copropriété par étages ou de mutation d’une part de copropriété par étages déjà existante portant sur un appartement
-jusque-là offert en location doit être communiquée sans délai par le registre foncier au département.
-2 Le conservateur du registre foncier écarte toute réquisition d’inscription d’une aliénation d’une part de copropriété par étages portant sur un appartement qui n’est pas assortie d’une
-autorisation du département au sens de l’article 39 de la loi, ou d’une attestation du notaire établie conformément à l’article 11, alinéa 2, du présent règlement.
+Art. 17(8) Registre foncier
+1 Toute réquisition à l'office du registre foncier de constitution d’une copropriété par étages ou de mutation d’une part de copropriété par étages déjà existante portant sur un
+appartement jusque-là offert en location doit être communiquée sans délai par l'office du registre foncier au département.
+2 Le conservateur de l'office du registre foncier écarte toute réquisition d’inscription d’une aliénation d’une part de copropriété par étages portant sur un appartement qui n’est pas
+assortie d’une autorisation du département au sens de l’article 39 de la loi, ou d’une attestation du notaire établie conformément à l’article 11, alinéa 2, du présent règlement.
 Art. 18(4) Emoluments
 Le département perçoit un émolument de 220 F à 1 100 F pour toute décision rendue en application de l'article 39 de la loi.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 19 Clause abrogatoire
+
 Le règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 27 juillet 1983, est abrogé.
 
 RSG
@@ -215,8 +216,10 @@ Entrée en vigueur
 05.08.2010
 
 03.09.2012
+29.05.2013
 
 03.09.2012
+05.06.2013
 
 Modifications :
 1. n. : 10/4 phr. 2; n.t. : 8/4
@@ -229,3 +232,4 @@ a. : 4/4
 6. n. : (d. : 5/2 >> 5/4) 5/2, 5/3, 10A;
 n.t. : 5/1, 8/1, 8/2, 8/3
 7. n.t. : rectification selon 7C/1, B 2 05 (5/1)
+8. n.t. : 17
