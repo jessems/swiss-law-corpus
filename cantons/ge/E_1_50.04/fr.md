@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.04"
 title: "Règlement sur le registre foncier"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176500/fr"
+version: "2013-06-05"
+source: "https://www.lexfind.ch/tolv/176502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31519"
 format: "pdf"
 ---
@@ -15,127 +15,121 @@ Règlement sur le registre foncier
 E 1 50.04
 
 Tableau historique
-du 7 septembre 1988
-(Entrée en vigueur : 1 er octobre 1988)
+du 29 mai 2013
+(Entrée en vigueur : 5 juin 2013)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 166 à 187 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (7),
+vu l'article 953 du code civil suisse, du 10 décembre 1907;
+vu l'ordonnance fédérale sur le registre foncier, du 23 septembre 2011;
+vu les articles 119 à 169 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012,
 arrête :
 
-Chapitre I Organisation
-Art. 1 Surveillance administrative
-Le registre foncier est placé sous l’autorité administrative du département de l’urbanisme (8).
-Art. 2 Office
-L’office du registre foncier comprend :
-a) le conservateur qui le dirige;
-b) le conservateur-adjoint et le substitut du conservateur qui assistent le conservateur dans sa tâche et le remplacent en cas d’absence; (3)
-c) les chefs de service qui en assument la direction ou exercent seuls des fonctions particulières; ils peuvent être appelés à exercer les attributions du conservateur ou de ses
-adjoints en cas d’absence de ceux-ci.(3)
-Art. 3 Signature
-1 Le conservateur, ses adjoints et les chefs de service signent ou instrumentent individuellement les actes, les extraits des registres et les décisions officielles. (3)
-2 Le Conseil d’Etat peut conférer à d’autres fonctionnaires du registre foncier le pouvoir de signer des extraits exclusivement.
+Chapitre I Dispositions générales
+Art. 1 Organisation
+La direction de l'office du registre foncier (ci-après : l’office) est composée d'un directeur général en qualité de conservateur et de 2 directeurs en qualité de conservateurs-adjoints; ces
+derniers assistent et remplacent le conservateur.
+Art. 2 Signature
+1 Le conservateur et ses adjoints ont qualité pour signer tous documents et décisions officiels.
+2 Le conservateur fixe, par voie de directive, les pouvoirs de signature des collaborateurs de l'office.
+Art. 3 Langue
+1 Le registre foncier est tenu en français.
+2 Toutes les réquisitions sont rédigées en français.
+3 Les annexes peuvent être rédigées dans une autre langue nationale. Une traduction, libre ou établie par un traducteur-juré assermenté, peut être exigée au besoin.
+Art. 4 Forme écrite
+Sous réserve des cas énoncés à l'article 48, alinéa 2, de l'ordonnance fédérale sur le registre foncier (ci-après : l’ordonnance fédérale), toute réquisition doit être effectuée par écrit.
+Art. 5 Attestation officielle
+L'attestation officielle visée à l'article 68, alinéa 2, de l’ordonnance fédérale est délivrée par un ingénieur géomètre officiel au sens de l'article 174 de la loi d'application du code civil
+suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.
+Art. 6 Cadre de référence
+1 Le cadre de référence spatial du registre foncier est constitué par les données de la mensuration officielle, nécessaires à la production du plan du registre foncier, des états
+descriptifs, des plans de servitudes et de la géométrie des lots de propriété par étages.
+2 Le plan du registre foncier est un document numérique, dont le contenu et la forme sont définis par l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, et
+produit dynamiquement à partir du système d'information de la mensuration officielle géré par le service de la mensuration officielle.
+3 Ce plan peut être utilisé à d'autres fins dont les conditions d'utilisation sont fixées par l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, et le règlement sur le
+service de la mensuration officielle, du 9 juin 1997.
+Art. 7 Registres accessoires
+1 L'office tient des registres accessoires :
+a) de personnes enregistrées dans sa base de données à titre de requérants ou bénéficiaires de droits inscrits, annotés ou mentionnés au registre foncier;
+b) des droits inscrits, annotés ou mentionnés au registre foncier;
+c) des bâtiments et rues.
+2 Ces registres peuvent contenir les données personnelles inscrites au grand livre, notamment le nom de célibataire. Ils peuvent en outre contenir l'adresse et les numéros
+d'identification des titulaires de droit; ces numéros sont uniquement destinés à des fins administratives cantonales et ne doivent pas être communiqués à des tiers.
+Art. 8 Registres accessoires tenus sur papier ou dans une application spécifique
+L'office peut tenir, sur support papier ou dans une application spécifique, des registres accessoires des servitudes et des saisies et des historiques de parcelles.
+Art. 9 Propriété et maîtrise des données et des pièces justificatives
+1 Les données et les pièces justificatives, même rejetées, appartiennent à l'Etat.
+2 La saisie, la modification et la suppression des données sont du seul ressort de l'office.
+Art. 10 Qualité des données
+1 L'office est responsable de la mise à jour et de la conformité aux normes légales des données et informations du registre foncier dont il assume la gestion.
+2 Il ne garantit pas la fiabilité des données prélevées dans d'autres systèmes d'information, notamment celles relatives à l'état descriptif des immeubles, ainsi qu'à l'adresse des
+personnes.
+3 L'usager signale à l'office les informations dont il aurait constaté l'inexactitude ou l'obsolescence. Les rectifications nécessaires sont effectuées par l'office dans les limites des articles
+140 et 142 de l’ordonnance fédérale.
+Art. 11 Classement et archivage des documents papier
+1 Les pièces justificatives sont numérotées, respectivement classées selon le numéro d'ordre du journal, et archivées selon les modalités prescrites par l'office.
+2 Les registres et documents ayant servi de base à l'introduction du registre foncier fédéral ou à la saisie des données sont classés et conservés selon les modalités prescrites par
+l'office.
+Art. 12 Sécurité et sauvegarde des données informatiques
+Les données et informations du registre foncier informatisé sont maintenues et sauvegardées, selon le concept de sécurité informatique de l'Etat, de manière telle que leur existence et
+leur qualité soient préservées.
 
-Chapitre II Documents du registre foncier et contenu des actes
-Section 1 Documents du registre foncier
-Art. 4 Support du registre foncier cantonal
-1 Jusqu’à la mise en vigueur du registre foncier fédéral, les inscriptions peuvent avoir lieu dans les registres issus de l’ancien droit civil cantonal, sur fiches mobiles intitulées « feuillets
-transitoires » ou sur support informatique.
-2 Les données enregistrées sur base de données informatique et l’ensemble des programmes et procédures permettant de les conserver et de les révéler font partie intégrante du
-registre foncier.
-3 Les changements de supports documentaires sont de la compétence du conservateur, en fonction du développement des travaux du bureau.
-Art. 5 Support du registre foncier fédéral
-1 Le registre foncier fédéral est tenu dans des registres reliés ou sur fiches mobiles.
-2 Les états descriptifs d’immeubles, disponibles sur ordinateur ne sont pas reproduits sur les feuillets du grand livre.
-Art. 6 Procédure et inscription
-Le conservateur édicte des directives sur la procédure de mise à jour des données conservées sur support informatique.
-Art. 7 Renseignements et extraits
-1 Les renseignements sont communiqués par la présentation des documents originaux ou des listes d’ordinateur du registre foncier ou par délivrance d’extraits certifiés conformes.
-2 Ces documents sont établis sous forme d’attestations, de photocopies ou de listes d’ordinateur; ils sont datés, scellés et signés. (3)
-3 Seuls les extraits originaux établis conformément à l’alinéa 2 engagent la responsabilité de l’Etat.
-4 Les listes d’ordinateur portant description des servitudes immatriculées dans les registres de l’ancien droit cantonal ne peuvent être délivrées sans être accompagnées de la copie du
-feuillet transitoire.
-Art. 8 Pièces justificatives
-Les dossiers présentés au registre foncier aux fins d’inscription constituent les pièces justificatives; ils comprennent :
-a) une copie certifiée conforme de l’acte authentique ou sous seing privé;
-b) une réquisition établie sur formule officielle, édictée par le registre foncier;
-c) tous les documents nécessaires à la constatation de la réalisation des conditions de l’inscription.
-Art. 9 Propriété des pièces et conservation
-1 Les pièces justificatives, même rejetées, appartiennent à l’Etat de Genève. (3)
-2 Elles sont rédigées sur un papier et à l’aide de techniques d’écriture les rendant aptes à une longue conservation.
-Art. 10 Classement
-Le conservateur définit la méthode de classement des pièces justificatives.
+Chapitre II Accès électronique
+Art. 13 Accès ouvert au public
+1 Toute personne peut accéder librement, par Internet, à la désignation et à l'état descriptif d'un immeuble ainsi qu'aux nom, prénom(s) ou raison sociale et siège du propriétaire.
+2 Ces données sont uniquement accessibles à partir du numéro de l'immeuble ou de son lieu de situation.
+3 L'office peut également diffuser, selon les mêmes modalités, tout ou partie des autres données pour lesquelles chaque personne peut, conformément à la législation fédérale, obtenir
+un extrait ou un renseignement sans justifier d'un intérêt.
+Art. 14 Accès étendu
+1 L'office délivre les accès étendus au sens de l'article 28 de l’ordonnance fédérale.
+2 La demande d'accès doit être adressée à l'office et comporter les informations suivantes :
+a) les nom, prénom(s) et adresse, respectivement la raison sociale et le siège du requérant;
+b) les données sollicitées;
+c) la justification du but poursuivi par le requérant et son intérêt à la consultation au sens des principes de la publicité du registre foncier définis à l'article 970 du code civil suisse
+ou la base légale dont il ressort que la consultation des données est indispensable à son activité.
+3 En cas d'acceptation de la demande, l'office détermine les conditions et modalités d'accès dans une convention conforme au modèle obligatoire de l'Office fédéral chargé du droit du
+registre foncier et du droit foncier.
+4 Le refus ou le retrait d'un droit d'accès peut, dans un délai de 30 jours suivant sa notification formelle, faire l'objet d'un recours auprès de l'autorité de surveillance judiciaire.
+Art. 15 Effets juridiques
+1 Les données accessibles en ligne sont dépourvues de la foi publique. Elles constituent de simples moyens d'information. Seuls les extraits certifiés conformes par l'office déploient
+des effets juridiques.
 
-Section 2 Contenu des actes
-Art. 11 Désignation des personnes
-1 Les personnes physiques sont désignées par leur nom, nom de célibataire, prénoms, date de naissance, filiation paternelle et maternelle, l’indication « marié » ou « non marié », lieu
-d’origine ou nationalité, domicile et profession; de plus, pour les étrangers résidant en Suisse, le type d’autorisation de la police des étrangers est indiqué.(3)
-2 Les personnes morales sont désignées par leur raison sociale, leur siège ainsi que l’adresse de celui-ci, conformément aux énonciations figurant au registre du commerce, sous
-réserve de l’alinéa 4 ci-après.(3)
-3 En cas de divergence entre les énonciations figurant au registre foncier et les documents probants, le requérant est tenu de requérir d’emblée la modification de l’intitulé au registre
-foncier.(3)
-4 Lorsque la raison sociale est inscrite au registre du commerce en plusieurs langues, seules les désignations en français ainsi que dans la langue du lieu de situation du siège sont
-retenues par le registre foncier.(3)
-Art. 12 Désignation des immeubles
-1 La désignation des immeubles, conforme aux énonciations du registre foncier figure dans le texte de l’acte.
-2 Les actes de division et de réunion d’immeubles comprennent la désignation des anciens et des nouveaux biens-fonds.
-3 Le conservateur édicte des directives sur la forme et le contenu exact des désignations.
-Art. 13(3) Propriété par étages
-1 L’acte constitutif est accompagné d’un plan de répartition des locaux sous forme de cahier, établi par un ingénieur géomètre officiel, qui en certifiera la conformité aux dispositions
-légales.(4)
-2 L’attestation officielle prévue aux articles 33b, alinéa 2, et 33c de l’ordonnance sur le registre foncier, du 22 février 1910, est établie par un ingénieur-géomètre officiel; elle vaut
-réquisition de radiation de la mention « Propriété par étages avant construction ».
-Art. 14(3) Division et réunion de bien-fonds
-L’acte de division ou réunion de bien-fonds est accompagné d’un plan établi par un ingénieur-géomètre officiel et doit comporter des indications précises et complètes relatives à
-l’inscription des droits immatriculés au feuillet fédéral ou transitoire, sur chaque immeuble issu de l’opération, de telle manière que leur exercice soit possible juridiquement et
-matériellement dans le cadre du nouvel état parcellaire.
+2 L'office prend toutes mesures adéquates pour garantir l'exactitude et la disponibilité des données.
 
-Art. 15 Servitudes
-1 A l’appui d’une réquisition d’inscription d’une servitude s’exerçant sur une partie de bien-fonds ou de modification de son assiette, le requérant produit un plan établi à l’échelle
-cadastrale, indiquant l’assiette du droit.(3)
-2 Si la localisation exacte n’est possible qu’après exécution des travaux, le requérant doit prendre l’engagement de produire le plan nécessaire à la fin des travaux.
-3 Les normes de dessin applicables sont fixées par des directives internes.
-4 Demeurent réservées les dispositions cantonales relatives à l’abornement des droits distincts et permanents immatriculés comme immeubles au registre foncier. (3)
-Art. 16 Annotation
-Les prescriptions de l’article 15, alinéa 1, sont applicables aux droits à annoter, s’ils ont pour objet une partie d’un bien-fonds.
-Art. 17(3)
-Art. 18 Contenu des réquisitions
-1 La réquisition pour le registre foncier contient les indications nécessaires et suffisantes permettant la définition et l’exécution des opérations prévues dans les actes.
-2 Le conservateur édicte des directives sur la forme et le libellé des réquisitions.
+Chapitre III Epuration des droits en dehors de l'introduction du registre foncier fédéral
+Art. 16 Procédure d'épuration publique
+1 Le Conseil d'Etat ordonne, par voie d'arrêté, la procédure d'épuration prévue par l'article 166 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du
+11 octobre 2012, et en fixe le périmètre.
+2 L'arrêté est publié dans la Feuille d'avis officielle.
+3 L'office procède à l'épuration. Il détermine les inscriptions qui subsistent et celles qui doivent être radiées conformément à l'article 976, chiffres 1 à 3, du code civil suisse.
+Art. 17 Enquête publique
+1 Lorsque la procédure d'épuration est terminée, l'office procède aux radiations nécessaires, lesquelles sont soumises à une procédure d'enquête publique.
+2 Un avis est adressé aux propriétaires, créanciers et titulaires de droits réels et personnels qui peuventprésenter une réclamation par écrit s'ils estiment qu'un droit a été radié à tort.
+3 L'enquête publique fait en outre l'objet d'une publication dans la Feuille d'avis officielle.
+4 Faute de réclamation, dans le délai fixé dans la publication, les intéressés sont réputés avoir accepté l'épuration.
+Art. 18 Réclamation
+1 L'office instruit les réclamations et statue en notifiant sa décision à chaque intéressé.
+2 La décision sur réclamation peut, dans les 30 jours, faire l'objet d'un recours auprès de l'autorité de surveillance judiciaire.
+Art. 19 Mise en vigueur
+1 A l'expiration du délai de recours, l'office adresse un rapport au Conseil d'Etat, qui procède, par voie d'arrêté, à la mise en vigueur de l'épuration. Cette mise en vigueur peut
+également concerner les droits litigieux.
+2 L'arrêté est publié dans la Feuille d'avis officielle.
+3 La mention visée à l'article 976c, alinéa 2, du code civil suisse est, sous réserve des immeubles grevés de droits litigieux, radiée lors de la mise en vigueur du nouvel état de droit.
 
-Chapitre III(3)
-[Art. 19, 20, 21, 22] (3)
+Chapitre IV Autres opérations au registre foncier
+Art. 20 Titres cancellés
+1 Les titres produits en vue de modifications sont, sous réserve de l'alinéa 2, cancellés et détruits.
+2 En cas de radiation d'un gage immobilier, le titre est cancellé et détruit à moins que le propriétaire ne requière, au moment du dépôt de la réquisition, que le titre cancellé lui soit remis.
+Art. 21 Hypothèques légales
+1 La présentation des hypothèques légales est identique à celle des gages conventionnels.
+2 Lorsque ces hypothèques ont un rang privilégié par rapport aux gages conventionnels, le rang est indiqué comme suit : « rang 0 ».
 
-Chapitre IV Dispositions spéciales
-[Art. 23, 24, 25] (5)
-Art. 26 Rejet de réquisition
-1 Les décisions du conservateur écartant une réquisition sont notifiées aux intéressés sous pli recommandé avec l’indication du motif du rejet, de l’autorité et du délai de recours. (3)
-2 S’agissant d’une réquisition présentée par un notaire, la notification est adressée à ce dernier, à charge pour lui de la transmettre aux personnes intéressées.
-Art. 27(3) Mutations technologiques
-Le conservateur veille à ce que les données enregistrées sur des supports permettant une longue conservation puissent être relues en tout temps; le cas échéant, il fera recopier ces
-informations sur des supports adaptés à de nouveaux appareils.
-
-Chapitre V Anciens droits
-Art. 28(3) Copropriété divise de l’ancien droit
-Etablissement du plan
-
-1 En vue de l’inscription de la propriété par étages conformément aux dispositions des articles 712 a à 712 t du code civil, le conservateur fait dresser, aux frais de l’Etat, un plan de
-répartition des lots avec définition des parts de copropriété.
-2 Les propriétaires sont tenus de donner accès à leurs immeubles à l’ingénieur-géomètre officiel et aux fonctionnaires chargés de dresser le plan. En cas de refus d’un propriétaire, sa
-part est déterminée d’office par estimation. (3)
-Art. 29(3) Examen et recours
-1 Le plan de répartition des lots et des parts de copropriété est adressé aux intéressés sous pli recommandé, leur impartissant un délai de 60 jours pour recourir auprès du Tribunal de
-première instance par acte écrit et motivé ou produire un nouveau plan approuvé par tous et dressé à leurs frais.
-2 En l’absence d’un nouveau plan, d’un recours, ou si le recours est écarté, le plan et le tableau de répartition des parts deviennent définitifs et le conservateur procède d’office aux
-inscriptions nécessaires.
-Art. 30(3) Application par analogie – Division de biens-fonds
-Si la situation sur le terrain le permet et moyennant l’accord écrit de tous les intéressés, le plan de répartition des lots et des parts de copropriété peut être remplacé par un tableau de
-division de biens-fonds.
-
-Chapitre VI Dispositions finales et transitoires
-Art. 31(3) Clause abrogatoire
-Le règlement sur le registre foncier, du 24 novembre 1916, est abrogé.
-Art. 32(3) Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er octobre 1988.
+Chapitre V Dispositions finales et transitoires
+Art. 22 Clause abrogatoire
+Sont abrogés :
+a) le règlement sur le registre foncier, du 7 septembre 1988;
+b) le règlement sur le registre foncier et la mensuration officielle informatisés, du 9 juin 1997.
+Art. 23 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
 
@@ -145,42 +139,10 @@ E 1 50.04
 
 R sur le registre foncier
 
+Modification : néant
+
 Date d'adoption
+29.05.2013
 
 Entrée en vigueur
-
-07.09.1988
-
-01.10.1988
-
-20.12.1989
-22.12.1993
-29.01.1997
-
-30.12.1989
-01.01.1994
-06.02.1997
-
-16.06.1999
-15.12.1999
-28.02.2006
-01.01.2011
-03.09.2012
-
-24.06.1999
-01.01.2000
-28.02.2006
-01.01.2011
-03.09.2012
-
-Modifications :
-1. n.t. : dénomination du département (1)
-2. n.t. : dénomination du département (1)
-3. n. : 11/3-5, 15/4, (d. : 27-31 >> 28-32) 27;
-n.t. : 1, 2/b-c, 3/1, 7/2, 9/1, 11/1-2, 13-14, 15/1, 23, 24/1, 26/1, 28/2;
-a. : 17, chap. III (19-22)
-4. n.t. : 13/1; a. : 11/5
-5. a. : 23-25
-6. n.t. : rectification selon 7C/1, B 2 05 (1)
-7. n.t. : rectification selon 7C/1, B 2 05 (cons.)
-8. n.t. : rectification selon 7C/1, B 2 05 (1)
+05.06.2013
