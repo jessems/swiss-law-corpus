@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178448/fr"
+version: "2013-06-05"
+source: "https://www.lexfind.ch/tolv/178449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -39,7 +39,8 @@ Art. 2 Contrôle
 1 La direction générale (4) contrôle tous les travaux d’améliorations foncières ainsi que leurs incidences financières.
 Coordination
 
-2 Elle assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus particulièrement le service de la mensuration officielle (4) et le registre foncier.
+2 Elle assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus particulièrement le service de la mensuration officielle et l'office du registre
+foncier.(10)
 3 Elle coordonne, dans la mesure du possible, les travaux effectués par les administrations et les services publics qui sont en relation avec les travaux d’améliorations foncières.
 Art. 3 Information
 1 La direction générale (4) doit être informée de tous les travaux d’améliorations foncières effectués en zone agricole, qu’ils soient ou non subventionnés.
@@ -97,7 +98,6 @@ de l’Etat
 du syndicat
 
 2 Le syndicat surveille les travaux en tant que maître de l’ouvrage.
-
 Art. 17 Travaux sur des ouvrages
 Toutes fouilles ou autres travaux sur des ouvrages d’améliorations foncières effectués par un particulier ou une commune doivent être préalablement soumis à la direction générale (4).
 Art. 18 Raccordement
@@ -115,8 +115,9 @@ b) les autorités exécutives des communes concernées par l’étude;
 c) l'Office fédéral de l'agriculture. (6)
 Art. 21 Choix du technicien
 La direction générale (4) désigne comme technicien chargé de l’étude, un ingénieur en génie rural et géomètre ou tout autre ingénieur compétent en la matière.
-Art. 22 Requête au registre foncier
-La direction générale (4) est seule compétente pour demander au registre foncier la mise à disposition, à titre gratuit, et en fonction du périmètre provisoire, des documents suivants :
+Art. 22 Requête à l'office du registre foncier (10)
+La direction générale est seule compétente pour demander à l'office du registre foncier la mise à disposition, à titre gratuit, et en fonction du périmètre provisoire, des documents
+suivants :(10)
 a) la liste des parcelles et leur surface;
 b) la liste des propriétaires et leur adresse;
 c) les plans cadastraux.
@@ -174,6 +175,7 @@ Art. 31 Délibération
 2 Elle ne traite que les objets inscrits à l’ordre du jour.
 3 Lorsqu’un cinquième des membres présents le demande, le vote peut avoir lieu au bulletin secret.
 Art. 32 Procès-verbal
+
 1 Un procès-verbal est rédigé par le secrétaire lors de chaque assemblée.
 2 Il est lu et approuvé à l’assemblée suivante.
 
@@ -254,9 +256,9 @@ motivent leur prise de position préalable.
 2 Dans le même délai, les autorités exécutives des communes consultées font part de leurs observations motivées à la direction générale (4).
 3 Les administrations communales ou les services publics qui n’ont pas fait d’observations dans les délais sont présumés favorables au projet.
 Art. 50 Synthèse
+
 La direction générale (4) réunit l’ensemble des remarques et en fait la synthèse.
 Art. 51 Prises de position favorables
-
 Procédure
 
 1 Aux services qui n’ont pas fait d’observations négatives, la direction générale (4) demande de prendre une position formelle si une disposition légale l’exige qui est jointe au dossier
@@ -342,7 +344,6 @@ c) l’attribution des soldes éventuels.
 
 Section 5(2) Emolument
 Art. 67A(2) Emolument
-
 Le département est autorisé à percevoir un émolument de 220 F, pour statuer sur un tableau de mutation relatif à un terrain qui a fait l’objet d’un remaniement parcellaire.
 
 Chapitre VIII(6) Procédure de réclamation auprès de la commission de classification
@@ -414,6 +415,8 @@ a. : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79
 29.06.2011
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 03.09.2012
+10. n.t. : 2/2, 22 (note), 22 phr. 1
+29.05.2013
 
 30.12.1989
 07.01.1995
@@ -427,3 +430,4 @@ Modifications :
 01.01.2011
 07.07.2011
 03.09.2012
+05.06.2013
