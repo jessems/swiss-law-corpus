@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/169783/fr"
+version: "2013-06-05"
+source: "https://www.lexfind.ch/tolv/169785/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -263,7 +263,9 @@ e) l'office du patrimoine et des sites,
 f) (16)
 g) (16)
 h) (16)
-i) le registre foncier.
+i) l'office du registre foncier, qui comprend :
+1° la direction juridique,
+2° la direction administrative et support. (25)
 2 (1)
 3 Les organismes suivants sont placés sous la surveillance du département : (16)
 a) les fondations immobilières;
@@ -303,10 +305,10 @@ e) la direction générale de l’environnement, qui comprend :
 f) la direction générale de l'eau, qui comprend :
 1° le service de la planification de l'eau,
 2° le service de l'écologie de l'eau,
+
 3° le service de la renaturation des cours d'eau;
 g) la direction générale de la nature et du paysage, qui comprend :
 1° la direction de la biodiversité,
-
 2° la direction des espaces naturels,
 3° la direction du paysage;
 h) la direction générale de l'agriculture, qui comprend :
@@ -378,8 +380,8 @@ c) la direction générale de la santé, qui comprend :
 3° le service du médecin cantonal, (3)
 4° le service du réseau de soins. (3)
 2 Les organismes suivants sont placés sous la surveillance du département :
-a) la Fondation pour le tourisme;
-b) Genève Tourisme & Congrès; (16)
+a) la Fondation Genève Tourisme & Congrès; (26)
+b) (26)
 c) la Fondation d'aide aux entreprises (FAE);
 d) la Fondation pour les terrains industriels de Genève (FTI);
 e) l'Office pour la promotion de l'industrie et des technologies (OPI);
@@ -462,10 +464,14 @@ Entrée en vigueur
 01.01.2013
 23.01.2013
 24.04.2013
+29.05.2013
+24.07.2013
 
 01.01.2013
 30.01.2013
 01.05.2013
+05.06.2013
+01.01.2013
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -499,3 +505,5 @@ a. : 5/1f, 5/1h, 5/1i, 5/1j, 5/1m
 22. n.t. : rectification selon 7C/1, B 2 05 (9/2f)
 23. n.t. : 3/1b
 24. n. : 2/2c; n.t. : 2/1a, 4, 8/1b 4°; a. : 8/2a 4°
+25. n.t. : 6/1i
+26. n.t. : 9/2a; a. : 9/2b
