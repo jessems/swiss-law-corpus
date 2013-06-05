@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Übereinkommen vom 13. Januar 1993 über das Verbot der Entwicklung, Herstellung, Lagerung und des Einsatzes chemischer Waffen und über die Vernichtung solcher Waffen (Chemiewaffenübereinkommen, CWÜ) (mit Anhängen)"
 short: "CWÜ"
 lang: "de"
-version: "2009-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20090915/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20090915-de-pdf-a.pdf"
+version: "2013-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20130606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20130606-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 7. Oktober 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 10. März 1995
 In Kraft getreten am 29. April 1997
 
-(Stand am 15. September 2009)
+(Stand am 6. Juni 2013)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens –
@@ -1872,14 +1872,14 @@ Registriernummer nach
 Chemical Abstracts Service
 (CAS-Nummer)
 
-O-Alkyl (≤ C10 einschliesslich Cycloalkyl)-alkyl-(Me, Et, n-Pr
+O-Alkyl ( C10 einschliesslich Cycloalkyl)-alkyl-(Me, Et, n-Pr
 oder i-Pr)-phosphonofluoride
 z. B. Sarin: O-Isopropylmethylphosphonofluorid
 Soman: O-Pinakolylmethylphosphonofluorid
-O-Alkyl ( ≤ C10 einschliesslich Cycloalkyl)-N,N-dialkyl(Me, Et,
+O-Alkyl (  C10 einschliesslich Cycloalkyl)-N,N-dialkyl(Me, Et,
 n-Pr oder i-Pr)-phosphoramidocyanide
 z. B. Tabun: O-Ethyl-N,N-dimethylphosphoramidocyanid
-O-Alkyl(H oder ≤ C10 einschliesslich Cycloalkyl)-S-2-dialkyl(Me,
+O-Alkyl(H oder  C10 einschliesslich Cycloalkyl)-S-2-dialkyl(Me,
 Et, n-Pr oder i-Pr)-aminoethylalkyl (Me, Et, n-Pr oder i-Pr)-phosphonothiolate sowie entsprechende alkylierte und protonierte Salze
 z. B. VX: O-Ethyl-S-2-diisopropylaminoethylmethylphosphonothiolat
 Schwefelloste:
@@ -1932,7 +1932,7 @@ B. Ausgangsstoffe
 
 Alkyl(Me, Et, n-Pr oder i-Pr)-phosphonsäuredifluoride
 z. B. DF: Methylphosphonsäuredifluorid
-10. O-Alkyl(H oder ≤ C10 einschliesslich Cycloalkyl)-O-2-Dialkyl(Me, Et,
+10. O-Alkyl(H oder  C10 einschliesslich Cycloalkyl)-O-2-Dialkyl(Me, Et,
 n-Pr oder i-Pr)aminoethylalkyl(Me, Et, n-Pr oder i-Pr)-phosphonite und
 entsprechende alkylierte und protonierte Salze
 z. B. QL: O-Ethyl-O-2-diisopropylaminoethylmethylphosphonit
@@ -6855,7 +6855,7 @@ Arbeitweise der Kommission.
 
 Chemiewaffenübereinkommen
 
-Geltungsbereich am 15. September 200910
+Geltungsbereich am 6. Juni 201310
 Vertragsstaaten
 
 Ratifikation
@@ -7045,8 +7045,8 @@ Dschibuti
 
 10
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1998 335, 2003 854, 2004 4141, 2005 4997, 2006 809, 2007 4397, 2010 23 und
+2013 2087. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 139
 
@@ -7313,11 +7313,11 @@ Cook-Inseln
 Nicaragua
 Niederlandea
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
-Nigeria
-Niue
-Norwegen
 
 28. April
 1997
@@ -7391,14 +7391,6 @@ Norwegen
 1997
 28. April
 1997
-9. April
-1997
-20. Mai
-1999
-21. April
-2005 B
-7. April
-1994
 
 29. April
 1997
@@ -7473,13 +7465,21 @@ Norwegen
 1997
 29. April
 1997
+
+28. April
+28. April
+9. April
+
 29. April
+29. April
+29. April
+
 1997
-19. Juni
-1999
-21. Mai
-2005
-29. April
+1997
+1997
+
+1997
+1997
 1997
 141
 
@@ -7495,6 +7495,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Nigeria
+Niue
+Norwegen
 Oman
 Österreich*
 Pakistan*
@@ -7528,17 +7531,20 @@ Simbabwe
 Singapur
 Slowakei
 Slowenien
+Somalia
 Spanien*
 Sri Lanka
 Südafrika
 Sudan*
 Suriname
 Swasiland
-Tadschikistan
-Tansania
-Thailand
-Timor-Leste
 
+20. Mai
+1999
+21. April
+2005 B
+7. April
+1994
 8. Februar
 1995
 17. August
@@ -7595,6 +7601,8 @@ Timor-Leste
 1995
 11. Juni
 1997
+29. Mai
+2013 B
 3. August
 1994
 19. August
@@ -7605,14 +7613,13 @@ Timor-Leste
 28. April
 1997
 20. November 1996
-11. Januar
-1995
-25. Juni
-1998
-10. Dezember 2002
-7. Mai
-2003 B
 
+19. Juni
+1999
+21. Mai
+2005
+29. April
+1997
 29. April
 1997
 29. April
@@ -7676,6 +7683,8 @@ Timor-Leste
 1997
 11. Juli
 1997
+28. Juni
+2013
 29. April
 1997
 29. April
@@ -7688,14 +7697,6 @@ Timor-Leste
 1997
 29. April
 1997
-29. April
-1997
-25. Juli
-1998
-9. Januar
-2003
-6. Juni
-2003
 
 142
 
@@ -7709,114 +7710,112 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Tadschikistan
+Tansania
+Thailand
+Timor-Leste
 Togo
-23. April
-1997
 Tonga
-29. Mai
-2003 B
 Trinidad und Tobago
-24. Juni
-1997 B
 Tschad
-13. Februar
-2004
 Tschechische Republik
-6. März
-1996
 Tunesien
-15. April
-1997
 Türkei
-12. Mai
-1997
 Turkmenistan
-29. September 1994
 Tuvalu
-19. Januar
-2004 B
 Uganda
-30. November 2001
 Ukraine
-16. Oktober
-1998
 Ungarn
-31. Oktober
-1996
 Uruguay
-6. Oktober
-1994
 Usbekistan
-23. Juli
-1996
 Vanuatu
-16. September 2005 B
 Venezuela
-3. Dezember 1997
 Vereinigte Arabische Emirate
-28. November 2000
 Vereinigte Staaten*
-25. April
-1997
 Vereinigtes Königreich
-13. Mai
-1996
 Akrotiri und Dhekelia
-26. Oktober
-2005
 Anguilla
-26. Oktober
-2005
 Bermudas
-26. Oktober
-2005
 Britische Jungferninseln
-26. Oktober
-2005
-Britisches Antarktis-Territorium 26. Oktober
-2005
+Britisches Antarktis-Territorium
 Britisches Territorium im
 Indischen Ozean
-26. Oktober
-2005
 Falklandinseln
-26. Oktober
-2005
 Guernsey
-26. Oktober
-2005
 Insel Man
-26. Oktober
-2005
 Jersey
-26. Oktober
-2005
 Kaimaninseln
-26. Oktober
-2005
 Montserrat
-26. Oktober
-2005
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
-26. Oktober
-2005
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
-26. Oktober
-2005
-Südgeorgien und Südliche Sandwichinseln
-26. Oktober
-2005
+Südgeorgien und Südliche
+Sandwichinseln
 Turks- und Caicosinseln
+
+11. Januar
+1995
+25. Juni
+1998
+10. Dezember 2002
+7. Mai
+2003 B
+23. April
+1997
+29. Mai
+2003 B
+24. Juni
+1997 B
+13. Februar
+2004
+6. März
+1996
+15. April
+1997
+12. Mai
+1997
+29. September 1994
+19. Januar
+2004 B
+30. November 2001
+16. Oktober
+1998
+31. Oktober
+1996
+6. Oktober
+1994
+23. Juli
+1996
+16. September 2005 B
+3. Dezember 1997
+28. November 2000
+25. April
+1997
+13. Mai
+1996
 26. Oktober
 2005
-Vietnam
-30. September 1998
+26. Oktober
+2005
+26. Oktober
+2005
+26. Oktober
+2005
+26. Oktober
+2005
 
-Inkrafttreten
-
+29. April
+1997
+25. Juli
+1998
+9. Januar
+2003
+6. Juni
+2003
 29. April
 1997
 28. Juni
@@ -7862,6 +7861,23 @@ Inkrafttreten
 2005
 26. Oktober
 2005
+
+26. Oktober
+26. Oktober
+26. Oktober
+26. Oktober
+26. Oktober
+26. Oktober
+26. Oktober
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+
 26. Oktober
 26. Oktober
 26. Oktober
@@ -7887,13 +7903,24 @@ Inkrafttreten
 2005
 
 26. Oktober
+
+2005
+
 26. Oktober
-30. Oktober
+
+2005
+
+26. Oktober
+26. Oktober
 
 2005
 2005
-1998
 
+26. Oktober
+26. Oktober
+
+2005
+2005
 143
 
 0.515.08
@@ -7908,24 +7935,29 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+30. September 1998
 20. September 2006
 28. August
 1998
 
+30. Oktober
+1998
 20. Oktober
 2006
 27. September 1998
 
 *
+
 a
 
 144
 
 Vorbehalte und Erklärungen.
-Für das Königreich in Europa.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa.

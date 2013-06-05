@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Convenzione del 13 gennaio 1993 sulla proibizione dello sviluppo, produzione, immagazzinaggio ed uso di armi chimiche e sulla loro distruzione (Convenzione sulle armi chimiche, CAC) (con allegati)"
 short: "CAC"
 lang: "it"
-version: "2009-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20090915/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20090915-it-pdf-a.pdf"
+version: "2013-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20130606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20130606-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvata dall’Assemblea federale il 7 ottobre 19942
 Ratificata dalla Svizzera con strumento depositato il 10 marzo 1995
 Entrata in vigore per la Svizzera il 29 aprile 1997
 
-(Stato 15 settembre 2009)
+(Stato 6 giugno 2013)
 
 Preambolo
 Gli Stati Parti alla presente Convenzione,
@@ -386,19 +386,16 @@ controllo tranne le armi chimiche obsolete e le armi chimiche abbandonate cui si
 applica la Parte IV (B) dell’Annesso sulla Verifica.
 2. Le procedure dettagliate per l’attuazione del presente articolo sono stabilite
 nell’Annesso sulla Verifica.
-
-3. Tutti i luoghi in cui le armi chimiche specificate al paragrafo 1 sono immagazzinate o distrutte saranno soggetti ad una verifica sistematica per mezzo di un’ispe-
-
+3. Tutti i luoghi in cui le armi chimiche specificate al paragrafo 1 sono immagazzinate o distrutte saranno soggetti ad una verifica sistematica per mezzo di un’ispezione in loco e di un monitoraggio con strumentazione in loco, in conformità con la
+Parte IV (A) dell’Annesso sulla Verifica.
+4. Ciascuno Stato Parte, immediatamente dopo aver presentato la dichiarazione in
+base all’articolo III paragrafo 1 a), fornirà l’accesso alle armi chimiche
 7
 
 0.515.08
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-zione in loco e di un monitoraggio con strumentazione in loco, in conformità con la
-Parte IV (A) dell’Annesso sulla Verifica.
-4. Ciascuno Stato Parte, immediatamente dopo aver presentato la dichiarazione in
-base all’articolo III paragrafo 1 a), fornirà l’accesso alle armi chimiche
 specificate al paragrafo 1 ai fini di una verifica sistematica della dichiarazione per
 mezzo di un’ispezione in loco. Successivamente ciascuno Stato Parte non rimuoverà
 alcuna di queste armi chimiche, salvo per trasportarle in un impianto di distruzione
@@ -443,14 +440,15 @@ di armi chimiche saranno notificate, conservate al sicuro e distrutte in conform
 con la Parte IV (A) dell’Annesso sulla Verifica.
 10. Ciascuno Stato Parte, durante il trasporto, la campionatura, l’immagazzinaggio e
 la distruzione delle armi chimiche, accorderà la massima priorità ad assicurare la
+sicurezza delle persone e la protezione dell’ambiente. Ciascuno Stato Parte trasporterà, preleverà campioni, immagazzinerà e distruggerà le armi chimiche secondo le
+sue norme nazionali per la sicurezza e le emissioni.
+
 8
 
 Conv. sulle armi chimiche
 
 0.515.08
 
-sicurezza delle persone e la protezione dell’ambiente. Ciascuno Stato Parte trasporterà, preleverà campioni, immagazzinerà e distruggerà le armi chimiche secondo le
-sue norme nazionali per la sicurezza e le emissioni.
 11. Ogni Stato Parte, che ha sul suo territorio armi chimiche la cui proprietà o possesso appartengono ad un altro Stato o che sono ubicate in un luogo sotto la giurisdizione o controllo di un altro Stato, farà tutti gli sforzi per garantire che tali armi
 chimiche siano rimosse dal suo territorio non oltre un anno dopo che la presente
 Convenzione è entrata in vigore nei suoi confronti. Se esse non sono rimosse entro
@@ -492,6 +490,9 @@ dell’immagazzinaggio e della distruzione di tali armi chimiche a meno che il C
 le misure di verifica dell’Organizzazione secondo il paragrafo 13, i costi della verifica complementare e del monitoraggio da parte dell’Organizzazione saranno pagati
 in conformità con la tabella di valutazione delle Nazioni Unite, come specificato
 all’Articolo VIII, paragrafo 7.
+17. Le disposizioni del presente Articolo e le disposizioni pertinenti della Parte IV
+dell’Annesso sulla Verifica non si applicheranno, a discrezione di uno Stato Parte,
+alle armi chimiche sotterrate sul suo territorio anteriormente al 1° gennaio 1977 e
 
 9
 
@@ -499,9 +500,6 @@ all’Articolo VIII, paragrafo 7.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-17. Le disposizioni del presente Articolo e le disposizioni pertinenti della Parte IV
-dell’Annesso sulla Verifica non si applicheranno, a discrezione di uno Stato Parte,
-alle armi chimiche sotterrate sul suo territorio anteriormente al 1° gennaio 1977 e
 che rimangono sotterrate, o che sono state scaricate in mare anteriormente al 1° gennaio 1985.
 Art. V
 
@@ -543,15 +541,15 @@ specificati al paragrafo 1, e connessi servizi ed equipaggiamenti, in conformit�
 l’Annesso sulla Verifica e secondo un tasso ed una sequenza di distruzione convenuti (in appresso riferito come «ordine di distruzione»). Tale distruzione avrà inizio
 non oltre un anno dopo che la presente Convenzione entra in vigore nei suoi
 confronti, e terminerà non oltre 10 anni dopo l’entrata in vigore della presente
+Convenzione. Nulla vieta ad uno Stato Parte di distruggere tali impianti ad un ritmo
+più rapido.
+9. Ciascuno Stato Parte:
 10
 
 Conv. sulle armi chimiche
 
 0.515.08
 
-Convenzione. Nulla vieta ad uno Stato Parte di distruggere tali impianti ad un ritmo
-più rapido.
-9. Ciascuno Stato Parte:
 a)
 
 presenterà piani dettagliati per la distruzione degli impianti di produzione di
@@ -597,6 +595,8 @@ comprende i composti chimici elencati alla Tabella 1.
 15. Tutti gli impianti trasformati saranno soggetti ad una verifica sistematica per
 mezzo di un’ispezione in loco e di un monitoraggio con strumentazione in loco, in
 conformità con la Parte V Sezione D, dell’Annesso sulla Verifica.
+16. Nello svolgere le attività di verifica in conformità con il presente Articolo e con
+la Parte V dell’Annesso sulla Verifica, l’Organizzazione dovrà considerare di adottare provvedimenti al fine di evitare una duplicata superflua di accordi bilaterali o
 
 11
 
@@ -604,8 +604,6 @@ conformità con la Parte V Sezione D, dell’Annesso sulla Verifica.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-16. Nello svolgere le attività di verifica in conformità con il presente Articolo e con
-la Parte V dell’Annesso sulla Verifica, l’Organizzazione dovrà considerare di adottare provvedimenti al fine di evitare una duplicata superflua di accordi bilaterali o
 multilaterali concernenti la verifica degli impianti di produzione di armi chimiche e
 la loro distruzione da parte degli Stati Parti.
 A tal fine il Consiglio Esecutivo deciderà di limitare la verifica a misure complementari a quelle intraprese in conformità a tale accordo bilaterale o multilaterale,
@@ -648,6 +646,8 @@ in virtù della presente Convenzione, ogni Stato Parte sottopone a misure di ver
 conformemente alle disposizioni previste dall’Annesso sulla verifica i composti
 chimici tossici ed i loro precursori di cui nelle Tabelle 1, 2 e 3 dell’Annesso sui
 composti chimici nonché gli impianti connessi con tali composti chimici e gli altri
+impianti di cui nell’Annesso sulla verifica situati sul suo territorio o in qualsiasi altro
+luogo posto sotto la sua giurisdizione o il suo controllo.
 
 12
 
@@ -655,8 +655,6 @@ Conv. sulle armi chimiche
 
 0.515.08
 
-impianti di cui nell’Annesso sulla verifica situati sul suo territorio o in qualsiasi altro
-luogo posto sotto la sua giurisdizione o il suo controllo.
 3. Ogni Stato Parte assoggetta i composti chimici previsti alla Tabella 1 (qui di
 seguito «composti chimici della Tabella 1») ai divieti in materia di produzione,
 acquisizione, conservazione, trasferimento ed uso, come specificato nella parte VI
@@ -1984,14 +1982,14 @@ A. Composti chimici tossici
 8)
 
 Alchile (Me, Et, n-Pr o i-Pr) fosfonofluoridati di O-alchile
-(≤ C10, compreso il cicloalchile)
+( C10, compreso il cicloalchile)
 es. Sarin: metilfosfonofluoridato di O-isopropile
 Soman: metilfosfonofluoridato di O-pinacolile
 N, N-dialchile (Me, Et, n-Pr o i-Pr) fosforamidocianidati
-di O-alchile (≤ C10, compreso il cicloalchile)
+di O-alchile ( C10, compreso il cicloalchile)
 es. Tabun: N, N-dimetilfosforamidocinati di O-etile
 Alchile (Me, Et, n-Pr o i-Pr) fosfonothioati di O-alchile
-(H o ≤ C10, compreso il cicloalchile e di S-2-dialchile
+(H o  C10, compreso il cicloalchile e di S-2-dialchile
 (Me, Et, n-Pr o i-Pr) aminoetile e sali alchilati o protonati corrispondenti
 es: VX: metilfosfonothioati di O-etile e di S-2-diisopropilaminoetile
 Iprite allo zolfo:
@@ -2046,7 +2044,7 @@ B. Precursori
 
 Difluoruri d’alchile (Me, Et, n-Pr o i-Pr) fosfonile
 es: DF: difluoruro di metilfosfonile
-10) Alchile (Me, Et, n-Pr o i-Pr) (fosfoniti di O-alchile (H o ≤ C10, compreso
+10) Alchile (Me, Et, n-Pr o i-Pr) (fosfoniti di O-alchile (H o  C10, compreso
 il cicloalchile) e di O-2-dialchile (Me, Et, n-Pr o i-Pr) aminoetile e sali
 alchilati o protonati corrispondenti
 es: QL: metilfosfonite di O-etile e di O-2 diiso-propilaminoetile
@@ -7133,7 +7131,7 @@ sessione.
 
 Conv. sulle armi chimiche
 
-Campo di applicazione il 15 settembre 200910
+Campo d’applicazione il 6 giugno 201310
 Stati partecipanti
 
 Ratifica
@@ -7178,7 +7176,6 @@ Ciad
 Cile
 Cina*
 Cipro
-Colombia
 
 24 settembre
 11 maggio
@@ -7217,7 +7214,6 @@ Colombia
 12 luglio
 25 aprile
 28 agosto
-5 aprile
 
 10
 
@@ -7260,7 +7256,6 @@ Entrata in vigore
 1996
 1997
 1998
-2000
 
 24 ottobre
 29 aprile
@@ -7299,7 +7294,6 @@ Entrata in vigore
 29 aprile
 29 aprile
 27 settembre
-5 maggio
 
 2003
 1997
@@ -7338,10 +7332,11 @@ Entrata in vigore
 1997
 1997
 1998
-2000
 
+RU 1998 335, 2003 854, 2004 4141, 2005 4997, 2006 809, 2007 4397, 2010 23 e
+2013 2087.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 133
 
@@ -7356,6 +7351,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -7400,6 +7396,7 @@ Indonesia
 Iran*
 Iraq
 
+5 aprile
 18 agosto
 4 dicembre
 12 ottobre
@@ -7448,6 +7445,7 @@ Iraq
 
 Entrata in vigore
 
+2000
 2006
 2007
 2005
@@ -7492,6 +7490,7 @@ Entrata in vigore
 1997
 2009 A
 
+5 maggio
 17 settembre
 3 gennaio
 11 novembre
@@ -7536,6 +7535,7 @@ Entrata in vigore
 3 dicembre
 12 febbraio
 
+2000
 2006
 2008
 2005
@@ -7832,11 +7832,16 @@ Isole Cook
 15 luglio
 Oman
 8 febbraio
-Paesi Bassiaa
+Paesi Bassia
 30 giugno
-Antille olandesi
-28 aprile
 Aruba
+28 aprile
+Curaçao
+28 aprile
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+28 aprile
+Sint Maarten
 28 aprile
 Pakistan*
 28 ottobre
@@ -7886,8 +7891,8 @@ Jersey
 26 ottobre
 Montserrat
 26 ottobre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-26 ottobre
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha) 26 ottobre
 Terra antartica britannica
 26 ottobre
 Territorio britannico dell'Oceano
@@ -7903,11 +7908,6 @@ Russia
 5 novembre
 Saint Kitts e Nevis
 21 maggio
-Saint Lucia
-9 aprile
-Saint Vincent e Grenadine
-18 settembre
-
 136
 
 Entrata in vigore
@@ -7916,6 +7916,23 @@ Entrata in vigore
 1994
 1995
 1995
+1997
+1997
+
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+
+1997
+1997
+1997
+1997
+1997
+1997
+
 1997
 1997
 1997
@@ -7934,10 +7951,6 @@ Entrata in vigore
 
 29 aprile
 29 aprile
-29 aprile
-29 aprile
-29 aprile
-29 aprile
 27 novembre
 5 marzo
 6 novembre
@@ -7952,10 +7965,6 @@ Entrata in vigore
 26 ottobre
 26 ottobre
 
-1997
-1997
-1997
-1997
 1997
 1997
 1997
@@ -8023,8 +8032,6 @@ Entrata in vigore
 2004
 1997
 2004
-1997
-2002
 
 26 ottobre
 20 ottobre
@@ -8032,8 +8039,6 @@ Entrata in vigore
 30 aprile
 5 dicembre
 20 giugno
-29 aprile
-18 ottobre
 
 2005
 2006
@@ -8041,8 +8046,6 @@ Entrata in vigore
 2004
 1997
 2004
-1997
-2002
 
 0.515.08
 
@@ -8055,6 +8058,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Lucia
+Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
 San Marino
@@ -8067,6 +8072,7 @@ Sierra Leone
 Singapore
 Slovacchia
 Slovenia
+Somalia
 Spagna*
 Sri Lanka
 Stati Uniti*
@@ -8096,9 +8102,9 @@ Vanuatu
 Venezuela
 Vietnam
 Yemen
-Zambia
-Zimbabwe
 
+9 aprile
+18 settembre
 23 settembre
 27 settembre
 10 dicembre
@@ -8111,6 +8117,7 @@ Zimbabwe
 21 maggio
 27 ottobre
 11 giugno
+29 maggio
 3 agosto
 19 agosto
 25 aprile
@@ -8140,11 +8147,11 @@ Zimbabwe
 3 dicembre
 30 settembre
 2 ottobre
-9 febbraio
-25 aprile
 
 Entrata in vigore
 
+1997
+2002
 2004
 2002
 1999
@@ -8157,6 +8164,7 @@ Entrata in vigore
 1997
 1995
 1997
+2013 A
 1994
 1994
 1997
@@ -8186,9 +8194,11 @@ Entrata in vigore
 1997
 1998
 2000
-2001
-1997
 
+29 aprile
+1997
+18 ottobre
+2002
 23 ottobre
 2004
 27 ottobre
@@ -8213,6 +8223,8 @@ Entrata in vigore
 1997
 11 luglio
 1997
+28 giugno
+2013
 29 aprile
 1997
 29 aprile
@@ -8268,16 +8280,24 @@ Entrata in vigore
 30 ottobre
 1998
 1° novembre 2000
-11 marzo
-2001
-29 aprile
-1997
-
 137
 
 0.515.08
 
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe
+
+9 febbraio
+25 aprile
 
 *
 
@@ -8285,14 +8305,16 @@ a
 
 138
 
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
 Entrata in vigore
+
+2001
+1997
+
+11 marzo
+29 aprile
+
+2001
+1997
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
