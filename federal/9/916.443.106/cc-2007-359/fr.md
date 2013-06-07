@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130601-fr-pdf-a.pdf"
+version: "2013-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er juin 2013)
+du 16 mai 2007 (Etat le 8 juin 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -262,12 +262,12 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 (RO 2012 375), du 16 janv. 2012 (RO 2012 461), du 5 févr. 2013 (RO 2013 681), le ch. II
 de l’O du DFI du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du 29 mars 2012
 (RO 2012 1607), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du
-31 oct. 2012 (RO 2012 6011), du 19 nov. 2012 (RO 2012 6435), des 16 et 29 nov. 2012
-(RO 2012 6439 6883), du 12 déc. 2012 (RO 2012 7179), du 28 fév. 2013 (RO 2013 801),
-du 26 mars 2013 (RO 2013 1061), du 4 avril 2013 (RO 2013 1065), du 10 avril 2013
-(RO 2013 1101), le ch. I al. 1 de l’O de l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I
-des O de l’OVF du 21 mai 2013 (RO 2013 1541), du 14 mai 2013 (RO 2013 1363) et du
-31 mai 2013, en vigueur depuis le 1er juin 2013 (RO 2013 1575).
+19 nov. 2012 (RO 2012 6435), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
+12 déc. 2012 (RO 2012 7179), du 28 fév. 2013 (RO 2013 801), du 26 mars 2013
+(RO 2013 1061), du 4 avril 2013 (RO 2013 1065), le ch. I al. 1 de l’O de l’OVF du
+22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 21 mai 2013 (RO 2013 1541),
+du 14 mai 2013 (RO 2013 1363), du 31 mai 2013 (RO 2013 1575), du 5 juin 2013
+(RO 2013 1755) et du 6 juin 2013, en vigueur depuis le 8 juin 2013 (RO 2013 1757).
 
 Ordonnance sur les contrôles OITE
 
@@ -299,7 +299,7 @@ les importations d’équidés vivants et de sperme, d’ovules et
 d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2013/167/UE, JO L 95 du 5.4.2013, p. 19.
+2013/259/UE, JO L 150 du 4.6.2013, p. 28.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -1232,7 +1232,9 @@ l’importation de denrées alimentaires et d’aliments pour
 animaux originaires ou en provenance du Japon à la suite de
 l’accident survenu à la centrale nucléaire de Fukushima, et
 abrogeant le règlement d’exécution (UE) no 284/2012,
-JO L 299 du 27.10.2012, p. 31.
+JO L 299 du 27.10.2012, p. 31;
+modifié en dernier lieu par le règlement d’exécution
+(UE) no 495/2013, JO L 143 du 30.5.2013, p. 3.
 
 2. viandes fraîches de
 volaille, de ratites et de
@@ -1278,8 +1280,6 @@ Décision 2004/225/CE de la Commission du 2 mars 2004
 relative à des mesures de protection à l’égard de certains
 animaux vivants et produits animaux originaires ou en provenance d’Albanie, version du JO L 68 du 6.3.2004, p. 34.
 Décision 2007/82/CE de la Commission du 2 février 2007
-relative à des mesures d’urgence aux fins de la suspension des
-importations de produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée,
 
 18
 
@@ -1291,6 +1291,8 @@ Catégorie
 
 Texte législatif de l’UE
 
+relative à des mesures d’urgence aux fins de la suspension des
+importations de produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée,
 version du JO L 28 du 3.2.2007, p. 25.
 Décision 2007/642/CE de la Commission du 4 octobre 2007
 relative à des mesures d’urgence applicables aux produits de
@@ -1346,6 +1348,16 @@ Décision 2003/459/CE de la Commission du 20 juin 2003
 concernant certaines mesures de protection contre le virus de la
 variole du singe, version du JO L 154 du 21.6.2003, p. 112.
 
+19
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif de l’UE
+
 9. ruminants, leur sperme,
 leurs ovules et leurs embryons
 
@@ -1356,16 +1368,6 @@ leur sperme, leurs embryons et leurs ovules, provenant
 d’Albanie, de l’ancienne République yougoslave de Macédoine
 et de la Serbie-et-Monténégro, version du JO L 321 du
 6.12.2003, p. 61.
-
-19
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
 
 10. viande et produits à base
 de viande d’équidés
