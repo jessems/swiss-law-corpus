@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "494.300"
 title: "Kulturfördergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/20546/de"
+version: "2013-06-08"
+source: "https://www.lexfind.ch/tolv/20547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4707"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kulturfördergesetz
 494.300
 
 Kulturfördergesetz
-Vom 21. Oktober 2009 (Stand 1. Januar 2010)
+Vom 21. Oktober 2009 (Stand 8. Juni 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
 09.0218.01 vom 17. März 2009 sowie in den Bericht der Bildungs- und
@@ -76,11 +76,14 @@ vom 9. 6. 2010 (SG 569.100).
 1
 
 494.300
-6
 
 Förderung von Wissenschaft, Kunst und Kultur
 
 Er zeigt sich offen gegenüber neuen kulturellen Ausdrucksformen.
+Er setzt sich insbesondere für die Förderung der Jugendkultur und
+entsprechende Rahmenbedingungen ein. 7)
+6
+7
 
 § 3.
 
@@ -88,7 +91,8 @@ Zusammenarbeit
 
 Der Kanton koordiniert seine Kulturförderung mit den Gemeinden
 und sucht die Zusammenarbeit mit dem Bund sowie über die
-Kantons- und Landesgrenzen hinaus. Insbesondere pflegt er die Zusammenarbeit mit dem Kanton Basel-Landschaft und setzt sich für
+Kantons- und Landesgrenzen hinaus. Insbesondere pflegt er die
+Zusammenarbeit mit dem Kanton Basel-Landschaft und setzt sich für
 dessen angemessene Beteiligung an den kulturellen Zentrumsleistungen des Kantons ein.
 2
 Er strebt die Zusammenarbeit mit Privaten an, die im Leitbild defi niert ist.
@@ -132,23 +136,32 @@ Der Kanton fördert die Kulturvermittlung und den Zugang zur Kultur.
 2
 Er unterstützt Dritte, insbesondere auch Bildungsinstitutionen, bei
 der Kulturvermittlung und bei der Förderung des Zugangs zur Kultur.
+3
+Er unterstützt insbesondere junge Menschen im Rahmen der Kulturvermittlung und durch die Förderung ihres Zugangs zur Kultur. 8)
 1
 
+7)
+
+8)
+
+2
+
+§ 2 Abs. 7 beigefügt durch GRB vom 10. 4. 2013 (wirksam seit 8. 6. 2013; Geschäftsnr. 11.1570).
+§ 6 Abs. 3 beigefügt durch GRB vom 10. 4. 2013 (wirksam seit 8. 6. 2013; Geschäftsnr. 11.1570).
+
+Kulturfördergesetz
+
 § 7.
+
+494.300
 
 Kulturaustausch
 
 Der Kanton fördert den Kulturaustausch.
-2
 Er beteiligt sich an Austauschprogrammen und unterstützt Dritte in
 dieser Tätigkeit.
 1
-
 2
-
-Kulturfördergesetz
-
-494.300
 
 Kapitel 3: Durchführung
 § 8.
@@ -210,16 +223,21 @@ Der Regierungsrat erlässt die zu diesem Gesetz notwendigen Verordnungen.
 Dieses Gesetz gewährt keinen Rechtsanspruch auf staatliche Leistungen.
 1
 
+3
+
+494.300
 § 13.
+
+Förderung von Wissenschaft, Kunst und Kultur
 
 Publikation und Wirksamkeit
 
 Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum.
-Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 7)
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 9)
 1
 
-7)
+9)
+
+4
 
 Wirksam seit 1. 1. 2010.
-
-3
