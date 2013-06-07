@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "494.300"
 title: "Kulturfördergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.300/versions/2396/show_as_json"
+version: "2013-06-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.300/versions/2591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4707"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kulturfördergesetz
 
-Vom 21. Oktober 2009 (Stand 1. Januar 2010)
+Vom 21. Oktober 2009 (Stand 8. Juni 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -55,6 +55,8 @@ beschliesst:
 
 <sup>6</sup> Er zeigt sich offen gegenüber neuen kulturellen Ausdrucksformen.
 
+<sup>7</sup> Er setzt sich insbesondere für die Förderung der Jugendkultur und entsprechende Rahmenbedingungen ein. \*
+
 ###### § 3 Zusammenarbeit
 
 <sup>1</sup> Der Kanton koordiniert seine Kulturförderung mit den Gemeinden und sucht die Zusammenarbeit mit dem Bund sowie über die Kantons- und Landesgrenzen hinaus. Insbesondere pflegt er die Zusammenarbeit mit dem Kanton Basel-Landschaft und setzt sich für dessen angemessene Beteiligung an den kulturellen Zentrumsleistungen des Kantons ein.
@@ -85,6 +87,8 @@ beschliesst:
 <sup>1</sup> Der Kanton fördert die Kulturvermittlung und den Zugang zur Kultur.
 
 <sup>2</sup> Er unterstützt Dritte, insbesondere auch Bildungsinstitutionen, bei der Kulturvermittlung und bei der Förderung des Zugangs zur Kultur.
+
+<sup>3</sup> Er unterstützt insbesondere junge Menschen im Rahmen der Kulturvermittlung und durch die Förderung ihres Zugangs zur Kultur. \*
 
 ###### § 7 Kulturaustausch
 
@@ -141,12 +145,16 @@ KB 24.10.2009
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 21.10.2009 | 01.01.2010 | Erlass | Erstfassung | KB 24.10.2009 |
+| 10.04.2013 | 08.06.2013 | § 2 Abs. 7 | eingefügt | - |
+| 10.04.2013 | 08.06.2013 | § 6 Abs. 3 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.10.2009 | 01.01.2010 | Erstfassung | KB 24.10.2009 |
+| § 2 Abs. 7 | 10.04.2013 | 08.06.2013 | eingefügt | - |
+| § 6 Abs. 3 | 10.04.2013 | 08.06.2013 | eingefügt | - |
 
 [^1]: SG 111.100.
 [^2]: SG 153.600.
