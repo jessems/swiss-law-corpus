@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130601-it-pdf-a.pdf"
+version: "2013-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130608/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° giugno 2013)
+del 16 maggio 2007 (Stato 8 giugno 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -257,13 +257,13 @@ Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5
 Aggiornato dai n. I delle O dell’UFV del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
 (RU 2012 461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O
 dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
-giu. 2012 (RU 2012 3469), del 31 ott. 2012 (RU 2012 6011), del 19 nov. 2012 (RU 2012
-6435), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012 6883), del 12 dic.
-2012 (RU 2012 7179), del 5 feb. 2013 (RU 2013 681), del 28 feb. 2013 (RU 2013 801),
-del 26 mar. 2013 (RU 2013 1061), del 4 apr. 2013 (RU 2013 1065), del 10 apr. 2013
-(RU 2013 1101), dal n. I cpv. 1 dell’O dell’UFV del 22 apr. 2013 (RU 2013 1263), dai
-n. I delle O dell’UFV del 21 mag. 2013 (RU 2013 1541), del 14 mag. 2013 (RU 2013
-1363) e del 31 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1575).
+giu. 2012 (RU 2012 3469), del 19 nov. 2012 (RU 2012 6435), del 16 nov. 2012 (RU 2012
+6439), del 29 nov. 2012 (RU 2012 6883), del 12 dic. 2012 (RU 2012 7179), del 5 feb.
+2013 (RU 2013 681), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061),
+del 4 apr. 2013 (RU 2013 1065), dal n. I cpv. 1 dell’O dell’UFV del 22 apr. 2013
+(RU 2013 1263), dai n. I delle O dell’UFV del 21 mag. 2013 (RU 2013 1541), del
+14 mag. 2013 (RU 2013 1363), del 31 mag. 2013 (RU 2013 1575), del 5 giu. 2013
+(RU 2013 1755) e del 6 giu. 2013, in vigore dall’8 giu. 2013 (RU 2013 1757).
 
 916.443.106
 
@@ -297,7 +297,7 @@ parti di territorio dei paesi terzi da cui gli Stati membri autorizzano le impor
 embrioni della specie equina e che modifica le decisioni
 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
 modificata in ultimo dalla decisione di esecuzione
-2013/167/UE, GU L 95 del 5.4.2013, pag. 19.
+2013/259/UE, GU L 150 del 4.6.2013, pag. 28.
 
 4. pollame; pulcini di un
 giorno; uova da cova; uova
@@ -1207,7 +1207,10 @@ speciali per l’importazione di alimenti e mangimi originari del
 Giappone o da esso provenienti, a seguito dell’incidente alla
 centrale nucleare di Fukushima e che abroga il regolamento di
 esecuzione (UE) n. 284/2012, GU L 299 del 27.10.2012,
-pag. 31.
+pag. 31;
+modificato in ultimo dal regolamento di esecuzione
+(UE) n. 495/2013, GU L 143 del 30.5.2013, pag. 3
+.
 
 17
 
