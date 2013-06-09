@@ -3,218 +3,206 @@ jurisdiction: "NE"
 number: "637.501"
 title: "Arrêté d'exécution des prescriptions fédérales sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60524/fr"
+version: "2013-06-10"
+source: "https://www.lexfind.ch/tolv/60527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11453"
 format: "pdf"
 ---
 
 637.501
-23
-avril
-2003
+10
+juin
+2013
 
-Arrêté d'exécution
-des prescriptions fédérales sur la taxe d'exemption
-de l'obligation de servir (ATEO)
+Arrêté
+d'exécution des prescriptions fédérales sur la taxe
+d'exemption de l'obligation de servir (TEO)
 
-Etat au
-er
-1 janvier 2011
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO), du 12
 juin 19591);
 vu l'ordonnance sur la taxe d'exemption de l'obligation de servir (OTEO), du 30
 août 19952);
 vu le décret du Grand Conseil concernant l'exécution des prescriptions
 fédérales sur la taxe d'exemption du service militaire, du 22 mai 19353);
-sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
-de la santé et de la sécurité,
-arrête:
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
+sécurité, et des finances;
+arrête :
 
-Article premier4) Toutes les opérations relatives à la taxe militaire sont
-effectuées sous la direction et la surveillance du chef ou de la cheffe du
-Département de la justice, de la sécurité et des finances.
+Article premier Toutes les opérations relatives à la taxe d'exemption de
+l'obligation de servir sont effectuées sous la direction et la surveillance du chef
+ou de la cheffe du Département de la justice, de la sécurité et des finances.
 Art. 2 1Le service de la sécurité civile et militaire est désigné comme
-administration cantonale de la taxe militaire.
-2
+administration cantonale de la taxe d'exemption de l'obligation de servir.
+2Ses tâches et ses compétences sont fixées par la législation fédérale et par le
 
-Ses tâches et ses compétences sont fixées par la législation fédérale et par le
 présent règlement.
-Art. 3 Les opérations de taxation sont effectuées par l'administration
-cantonale de la taxe militaire.
-Art. 4 Les préposés à la police des habitants indiquent aux autorités de
-taxation, à leur demande, l'état civil des assujettis et le nombre de leurs
-enfants mineurs.
+Art. 3 Les opérations de taxation et de gestion du domaine sont effectuées
+par l'administration cantonale de la taxe d'exemption de l'obligation de servir.
+Art. 4 Les préposés des autres services concernés du canton communiquent
+aux autorités de la taxe tous les renseignements nécessaires à l'exécution de
+la législation fédérale sur la taxe d'exemption de l'obligation de servir (art. 24,
+al. 2 LTEO).
 Art. 5 1Le service des contributions tient ses dossiers fiscaux cantonaux et
-fédéraux à la disposition des autorités de taxation.
-2
+fédéraux à la disposition des autorités de la taxe d'exemption de l'obligation de
+servir.
+2Il leur communique d'office:
 
-Il leur communique d'office:
+a) toutes les informations nécessaires à la taxation y compris toutes les
+modifications d'une taxation.
 
-a) toute modification d'une taxation, quant à son quantum ou quant à sa durée,
-notamment toute taxation intermédiaire à laquelle il a été procédé à l'égard
-d'un assujetti sur le plan de l'impôt fédéral direct ou sur celui de l'impôt
-direct cantonal;
 o
 
-FO 2003 N 33
+FO 2013 N 24
 1)
 RS 661
 2)
 RS 661.1
 3)
 RSN 637.50
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 637.501
-b) l'ouverture à l'égard d'un assujetti de toute procédure pour cause de
-soustraction de l'impôt fédéral direct ou de l'impôt direct cantonal;
-c) l'ouverture d'une procédure en cas de soustraction de l'impôt direct cantonal
-ou de l'impôt fédéral direct contre un assujetti.
-Art. 6 1L'office des impôts immobiliers et de succession est tenu de signaler
-immédiatement à l'administration cantonale de la taxe militaire tous les cas de
-succession entraînant pour un homme astreint aux obligations militaires et
-absent du pays la dévolution d'une fortune sise en Suisse ou à l'étranger.
+b) toute imposition d'une prestation en capital traitée de manière séparée (art.
+10 OTEO).
+3Il leur
+
+donne un accès aux applications informatiques et subséquemment à
+l'ensemble des données nécessaires au traitement de la taxe d'exemption.
+Art. 6 1Au moment de déterminer la taxe d'exemption au 1er mai de chaque
+année, s'il n'existe pas de taxation passée en force en matière d'impôt direct
+cantonal, respectivement d'impôt fédéral direct, la taxe est perçue à titre
+provisoire. Elle est basée sur le revenu de l'impôt fédéral direct de l'année
+précédente (art. 32a LTEO) à moins que les conditions prévues pour l'emploi
+d'une déclaration de revenu spéciale en vue de déterminer la taxe ne soient
+remplies (art. 26, al. 4 LTEO).
+Art. 7 Au surplus, si les faits déterminants pour la taxation ne peuvent pas
+être établis sûrement, la taxe due est fixée d'office (art. 30 OTEO).
+Art. 8 La cour du droit public du tribunal cantonal statue sur les recours
+interjetés en vertu de la législation fédérale en matière de taxe d'exemption de
+l'obligation de servir.
+Art. 9 La procédure de recours pour les décisions sur réclamation est
+déterminée par la législation fédérale et subsidiairement, par la loi cantonale
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19794) (art.
+31 LTEO).
+Art. 10 L'administration cantonale de la taxe d'exemption de l'obligation de
+servir est chargée des opérations de recouvrement de la taxe.
+Art. 11 Lorsqu'une taxe n'est pas payée dans le délai prévu à l'article 33
+LTEO ou que son recouvrement paraît menacé, l'administration cantonale de
+la taxe d'exemption de l'obligation de servir est compétente, sous réserve des
+attributions des consulats, pour:
+a) exiger des sûretés (art. 36 LTEO);
+b) s'opposer à la délivrance du passeport, le cas échéant au visa ou à d'autres
+papiers de légitimation, lorsqu'une demande de congé pour l'étranger a été
+sollicitée (art. 35 LTEO et 49 OTEO).
+Art. 12 1Le chef ou la cheffe de l'administration cantonale de la taxe
+d'exemption de l'obligation de servir statue sur les demandes de remise de
+ladite taxe selon les directives établies par l'administration fédérale des
+contributions.
 2
 
-Dans la mesure du possible, l'office des impôts immobiliers et de succession
-doit indiquer les noms, prénoms et adresses du défunt et de l'héritier absent du
-pays et désigner les principaux actifs de la succession ainsi que le lieu où ils
-se trouvent.
-3
-
-L'administration cantonale de la taxe militaire transmet au canton d'origine les
-communications concernant les héritiers qui n'ont pas la qualité de
-ressortissants neuchâtelois.
-Art. 7 1Lorsque, au moment de déterminer la taxe, il n'existe pas de taxation
-passée en force en matière d'impôt direct cantonal, respectivement d'impôt
-fédéral direct, la décision de taxation est notifiée sous réserve de rectification
-ultérieure à moins que les conditions prévues pour l'emploi d'une déclaration
-spéciale en vue de la taxe ne soient remplies.
-2
-
-Il en va de même en règle générale lorsque, au moment de déterminer la
-taxe, est en cours:
-1. une procédure de taxation intermédiaire au sens des dispositions légales
-régissant l'impôt fédéral direct;
-2. une procédure de taxation spéciale en vue de l'imposition de bénéfices en
-capital ou d'augmentations de valeur qui se sont produites au cours de la
-période de calcul de l'impôt fédéral direct ou de l'impôt direct cantonal et
-qui, en vertu des dispositions régissant l'un de ces impôts, constituent un
-élément du revenu net;
-3. une procédure pour cause de soustraction de l'impôt fédéral direct ou de
-l'impôt direct cantonal.
-Art. 85) Le Tribunal cantonal statue sur les recours interjetés en vertu de la
-législation fédérale en matière de taxe d'exemption de l'obligation de servir.
-Art. 9 La procédure de recours est déterminée par la législation fédérale et,
-subsidiairement, par la loi cantonale sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
-Art. 10 L'administration cantonale de la taxe militaire est chargée des
-opérations de recouvrement de la taxe.
-Art. 11 Lorsqu'une taxe n'est pas payée dans le second délai supplémentaire
-prévu à l'article 33, alinéa 1, LTEO ou que son recouvrement paraît menacé,
+La décision sur les demandes de remise de l'administration cantonale de la
+taxe d'exemption de l'obligation de servir peut faire l'objet d'un recours au
+département, puis à la Cour de droit public du Tribunal cantonal,
+conformément à la loi sur l'organisation du Conseil d'État et de l'administration
+cantonale (LCE), du 22 mars 19835) et à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 1979.
+4)
 5)
-6)
 
 2
 
-er
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
+RSN 152.100
 
 637.501
-l'administration cantonale de la taxe militaire est compétente, sous réserve des
-attributions des consulats, pour:
-1. exiger des sûretés;
-2. s'opposer à la délivrance ou à la prolongation du passeport, le cas échéant
-au visa ou à d'autres papiers de légitimation;
-3. dénoncer l'assujetti au ministère public.
-Art. 127) 1Le chef ou la cheffe du Département de la justice, de la sécurité et
-des finances statue, sous réserve des attributions des consulats, sur les
-demandes de remise de la taxe, des émoluments de sommation et des autres
-frais.
-2
-
-Il ou elle requiert dans chaque cas l'avis de l'autorité chargée du
-recouvrement, ainsi que celui de l'administration cantonale de la taxe militaire.
-Art. 13 L'administration cantonale de la taxe militaire est compétente pour
-rembourser la taxe dans les cas prévus par la législation fédérale.
-Art. 14 1Les autorités chargées de l'application de la législation sur la taxe
-d'exemption de l'obligation de servir sont tenues de signaler à l'administration
-cantonale de la taxe militaire toute infraction à cette législation qui parvient à
-leur connaissance.
-2
-
-Dans cette éventualité, notamment en cas de soustraction d'une taxe dont la
-perception a été omise ou qui a été remboursée ou remise à tort, la décision
-appartient à l'administration cantonale de la taxe militaire, qui dispose des
-moyens d'investigation attribués aux autorités de taxation.
-Art. 158) 1Lorsque l'administration cantonale de la taxe militaire estime que
-les conditions requises pour prononcer une peine privative de liberté sont
-remplies, elle transmet le dossier au ministère public, qui est chargé de la
-poursuite pénale.
-2
-
-Dans les autres cas, le jugement incombe à l'administration cantonale de la
-taxe militaire, qui dispose des moyens d'investigation attribués aux autorités de
-taxation.
 3
 
-Lorsque l'assujetti qui a fait l'objet d'un prononcé administratif demande à être
-jugé par un tribunal, l'administration cantonale de la taxe militaire transmet le
-dossier au ministère public.
-Art. 169) 1Sous réserve des dispositions de l'article 55, alinéa 2, OTEO,
-l'administration cantonale de la taxe militaire peut ouvrir simultanément une
-procédure en rappel de taxe et une procédure pénale.
-2
+Seule une décision de taxation définitive d'un montant supérieur à 100 francs
+peut faire l'objet d'une demande de remise.
+4
 
-Cette administration soumet à l'approbation du chef ou de la cheffe du
+L'administration de la taxe d'exemption de l'obligation de servir n'entre pas en
+matière pour une demande de remise:
+a) après l'envoi de la réquisition de poursuite;
+b) pour une taxation d'office;
+c) si la taxe d'exemption est déjà payée.
+Art. 13 L'administration cantonale de la taxe d'exemption de l'obligation de
+servir est compétente pour rembourser la taxe dans les cas prévus par la
+législation fédérale (art. 39, al. 3 LTEO).
+Art. 14 1Les autorités chargées de l'exécution de la législation sur la taxe
+d'exemption de l'obligation de servir, désignées à l'article 24 LTEO, alinéa 2,
+sont tenues de signaler à l'administration cantonale de la taxe d'exemption de
+l'obligation de servir toute infraction à cette législation qui parvient à leur
+connaissance.
+2Dans cette éventualité, notamment en cas de soustraction d'une taxe dont la
+
+perception a été omise ou qui a été remboursée ou remise à tort, la décision
+appartient à l'administration cantonale de la taxe d'exemption de l'obligation de
+servir, qui dispose des moyens d'investigation attribués aux autorités de
+taxation.
+Art. 15 1Lorsque l'administration cantonale de la taxe d'exemption de
+l'obligation de servir estime que les conditions requises pour prononcer une
+peine privative de liberté sont remplies, elle transmet le dossier au ministère
+public, qui est chargé de la poursuite pénale (art. 40 LTEO).
+2Dans les autres cas, la décision incombe à l'administration cantonale de la
+
+taxe d'exemption de l'obligation de servir, qui dispose des moyens
+d'investigation attribués aux autorités de taxation.
+3Lorsque l'assujetti qui a fait l'objet d'un prononcé administratif demande à être
+
+jugé par un tribunal, l'administration cantonale de la taxe d'exemption de
+l'obligation de servir transmet le dossier au tribunal de police compétent en
+vertu des dispositions de la loi d'organisation judiciaire (OJN)6) et avertit le
+ministère public dont sauf décision contraire de ce dernier, elle prend part aux
+débats. Le prononcé administratif tient lieu d'acte d'accusation au sens de
+l'article 324 de procédure pénale suisse (CPP), du 5 octobre 2007.
+Art. 16 1Sous réserve des dispositions de l'article 55, alinéa 2, OTEO,
+l'administration cantonale de la taxe d'exemption de l'obligation de servir peut
+ouvrir simultanément une procédure en rappel de taxe et une procédure
+pénale.
+2Cette
+
+administration soumet à l'approbation du chef ou de la cheffe du
 Département de la justice, de la sécurité et des finances toutes les décisions
 qu'elle prend en vertu des articles 15 et 16.
-3
+3Elle pourvoit elle-même à leur exécution.
+4Cette administration peut également prononcer une amende maximum de 200
 
-Elle pourvoit elle-même à leur exécution.
+francs si, intentionnellement ou par négligence, l'assujetti ne se conforme pas,
+6)
 
-7)
-8)
-9)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 161.1
 
 3
 
 637.501
-Art. 17 L'administration cantonale de la taxe militaire procède au règlement
-des comptes entre la Confédération et le canton.
+malgré sommation, à une disposition de la LTEO ou OTEO ou encore à une
+décision qui lui a été notifiée sur la base des dispositions légales (art. 43 LTEO
+et 56 OTEO).
+Art. 17 L'administration cantonale de la taxe d'exemption de l'obligation de
+servir procède au règlement des comptes entre la Confédération et le canton
+(art. 45 LTEO).
 Art. 18 Les motifs et la procédure de récusation sont déterminés par la LPJA.
 Art. 19 L'arrêté d'exécution des prescriptions fédérales sur
-d'exemption du service militaire, du 3 février 196110), est abrogé.
+d'exemption de l'obligation de servir, du 23 avril 20037), est abrogé.
 Art. 20
 
-la
-
-taxe
-
-1
-
-Le présent arrêté entre en vigueur immédiatement.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-10)
 
 4
 
-RLN III 18
+taxe
+
+1Le présent arrêté entre en vigueur immédiatement.
+
+2Il sera publié
+
+7)
+
+la
+
+FO 2003 N° 33
+
+dans la Feuille officielle et inséré au Recueil de la législation
