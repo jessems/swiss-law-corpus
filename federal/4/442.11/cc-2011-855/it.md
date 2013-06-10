@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/855"
 title: "Ordinanza del 23 novembre 2011 sulla promozione della cultura (OPCu)"
 short: "OPCu"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130101-it-pdf-a.pdf"
+version: "2013-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130611/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,17 @@ sulla promozione della cultura
 
 442.11
 
-(OPCu)
-del 23 novembre 2011 (Stato 1° gennaio 2013)
+(OPCu)1
+del 23 novembre 2011 (Stato 11 giugno 2013)
 
 Il Consiglio federale svizzero,
-visto l’articolo 46 della legge dell’11 dicembre 20091 sulla promozione della cultura
+visto l’articolo 46 della legge dell’11 dicembre 20092 sulla promozione della cultura
 (LPCu),
 ordina:
 
-Sezione 1: Coordinamento e collaborazione
+Sezione 1:
+
+Coordinamento e collaborazione
 (art. 5 LPCu)
 
 Art. 1
@@ -33,23 +35,27 @@ in un accordo tra questi enti pubblici. Gli ambienti interessati, segnatamente g
 promotori della cultura non statali, sono coinvolti in forma adeguata nel dialogo
 culturale.
 
-Sezione 2: Progetti accessibili al pubblico2
+Sezione 2:
+
+Progetti accessibili al pubblico3
 (art. 7 LPCu)
 
 Art. 2
 
-... 3
+... 4
 
 Sono sostenuti soltanto i progetti che non subordinano l’accesso del pubblico
 all’appartenenza a un determinato gruppo d’interesse.
 
 RU 2011 6143
 1
-RS 442.1
+La correzione dell’11 giu. 2013 concerne solo il testo francese (RU 2013 1599).
 2
+RS 442.1
+3
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6079).
-3
+4
 Abrogata dal n. I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6079).
 
 1
@@ -58,8 +64,8 @@ Abrogata dal n. I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 20
 
 Promozione della cultura
 
-Sezione 2a: Misure promozionali e di sostegno4
-Art. 2a5
+Sezione 2a: Misure promozionali e di sostegno5
+Art. 2a6
 
 Sicurezza sociale degli operatori culturali
 (art. 9 LPCu)
@@ -107,8 +113,8 @@ Promozione delle nuove leve
 Per nuove leve s’intendono le persone di età inferiore ai 35 anni:
 a.
 
-4
 5
+6
 
 2
 
@@ -119,13 +125,13 @@ più di 5 anni; oppure
 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6079).
 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6079).
 
-442.11
-
-Ordinanza
+Promozione della cultura. O
 
 b.
 
 Art. 5
+
+442.11
 
 la cui prima presentazione pubblica di un’opera risale a non più di 5 anni
 prima dell’inoltro della richiesta di promozione qualora esse non abbiano
@@ -204,7 +210,10 @@ mediazione e la diffusione di opere d’arte.
 
 getti possono essere concessi in forma di committenze.
 
-Sezione 3: Commissioni extraparlamentari e giurie
+Sezione 3:
+
+Commissioni extraparlamentari e giurie
+
 Art. 10
 
 Commissione federale d’arte e Commissione federale del design
@@ -213,13 +222,13 @@ Commissione federale d’arte e Commissione federale del design
 
 e dei riconoscimenti e per gli acquisti nell’ambito delle arti visive. Presta consulenza
 all’UFC su tutte le misure di promozione concernenti l’arte contemporanea e l’architettura nonché all’Ufficio federale delle costruzioni e della logistica nell’ambito
-degli interventi artistici nell’architettura pubblica.6
+degli interventi artistici nell’architettura pubblica.7
 2 La Commissione federale del design (CFD) è competente per l’assegnazione dei
 
 premi e dei riconoscimenti e per gli acquisti nell’ambito del design.
 3 La CFA e la CFD sono commissioni extraparlamentari ai sensi dell’articolo 8a
 
-capoverso 2 dell’ordinanza del 25 novembre 19987 sull’organizzazione del Governo
+capoverso 2 dell’ordinanza del 25 novembre 19988 sull’organizzazione del Governo
 e dell’Amministrazione.
 4 Il Consiglio federale nomina i presidenti e i membri della CFA e della CFD.
 5 La durata del mandato dei membri della CFA e della CFD è limitata a otto anni.
@@ -231,12 +240,12 @@ Giurie per letteratura, danza, teatro e musica
 
 1 Il Dipartimento federale dell’interno (DFI) istituisce giurie specifiche con funzione
 
-di organi consultivi ai sensi dell’articolo 57 della legge del 21 marzo 19978
+di organi consultivi ai sensi dell’articolo 57 della legge del 21 marzo 19979
 sull’organizzazione del Governo e dell’Amministrazione incaricate dell’assegna-
 
-6
 7
 8
+9
 
 4
 
@@ -245,18 +254,15 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 RS 172.010.1
 RS 172.010
 
-442.11
+Promozione della cultura. O
 
-Ordinanza
+442.11
 
 zione dei premi e dei riconoscimenti nell’ambito della letteratura, della danza, del
 teatro e della musica.
-2 Il DFI nomina i presidenti e i membri delle giurie. Provvede affinché
-
-sia garantita
+2 Il DFI nomina i presidenti e i membri delle giurie. Provvede affinché sia garantita
 una rappresentanza equilibrata delle singole discipline, dei sessi e delle regioni
 linguistiche.
-
 3 I membri delle giurie sono nominati per due anni. La durata dell’attività di consulenza è limitata a sei anni.
 4 Il DFI può revocare membri delle giurie per ragioni importanti.
 5 I membri delle giurie sono indennizzati sulla base di un mandato.
@@ -272,7 +278,7 @@ Composizione delle commissioni e delle giurie e ricusazione
 4 Per la ricusazione dei membri delle commissioni e delle giurie nonché degli spe-
 
 cialisti cui si è fatto capo si applica per analogia l’articolo 10 della legge federale del
-20 dicembre 19689 sulla procedura amministrativa.
+20 dicembre 196810 sulla procedura amministrativa.
 Art. 13
 
 Procedura decisionale
@@ -296,7 +302,7 @@ voto.
 
 partecipa con diritto di voto alle riunioni delle commissioni.
 
-9
+10
 
 RS 172.021
 
@@ -306,7 +312,10 @@ RS 172.021
 
 Promozione della cultura
 
-Sezione 4: Disposizioni finali
+Sezione 4:
+
+Disposizioni finali
+
 Art. 14
 
 Diritto previgente: abrogazione
@@ -314,16 +323,16 @@ Diritto previgente: abrogazione
 Sono abrogate:
 1.
 
-l’ordinanza del 16 marzo 200110 sull’utile di coniatura;
+l’ordinanza del 16 marzo 200111 sull’utile di coniatura;
 
 2.
 
-l’ordinanza del 29 settembre 192411 sulla tutela delle belle arti da parte della
+l’ordinanza del 29 settembre 192412 sulla tutela delle belle arti da parte della
 Confederazione;
 
 3.
 
-l’ordinanza del 7 dicembre 200712 sulla promozione del design.
+l’ordinanza del 7 dicembre 200713 sulla promozione del design.
 
 Art. 15
 
@@ -331,9 +340,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-10
 11
 12
+13
 
 6
 
