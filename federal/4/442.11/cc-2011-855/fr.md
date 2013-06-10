@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/855"
 title: "Ordonnance du 23 novembre 2011 sur l'encouragement de la culture (OLEC)"
 short: "OLEC"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130101-fr-pdf-a.pdf"
+version: "2013-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130611-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ sur l’encouragement de la culture
 
 442.11
 
-(OEC)
-du 23 novembre 2011 (Etat le 1er janvier 2013)
+(OLEC)1
+du 23 novembre 2011 (Etat le 11 juin 2013)
 
 Le Conseil fédéral suisse,
-vu l’art. 46 de la loi du 11 décembre 2009 sur l’encouragement de la culture (LEC)1,
+vu l’art. 46 de la loi du 11 décembre 2009 sur l’encouragement de la culture (LEC)2,
 arrête:
 
 Section 1
@@ -35,23 +35,25 @@ culturels non étatiques, sont associés au dialogue culturel sous une forme app
 
 Section 2
 
-Accès aux projets2
+Accès aux projets3
 (art. 7 LEC)
 
 Art. 2
 
-...3
+…4
 
 Seuls bénéficient d’un soutien les projets qui ne subordonnent pas l’accès du public
 à l’appartenance à un groupe d’intérêts particulier.
 
 RO 2011 6143
 1
-RS 442.1
+Erratum du 11 juin 2013 (RO 2013 1599).
 2
+RS 442.1
+3
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6079).
-3
+4
 Abrogé par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6079).
 
 1
@@ -59,11 +61,11 @@ Abrogé par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2
 442.11
 
 Section 2a
-Art. 2a5
+Art. 2a6
 
 Encouragement de la culture
 
-Mesures d’encouragement et de soutien4
+Mesures d’encouragement et de soutien5
 Sécurité sociale des acteurs culturels
 (art. 9 LEC)
 
@@ -107,9 +109,15 @@ collection des prestations de tiers destinées à sauvegarder des biens culturel
 3 Par frais d’exploitation, on entend l’ensemble des dépenses liées à l’exploitation
 
 courante d’un musée, d’une collection ou d’un réseau de tiers.
+Art. 4
 
-4
+Promotion de la relève
+(art. 11 LEC)
+
+Par relève, on entend les personnes de moins de 35 ans:
+
 5
+6
 
 2
 
@@ -118,16 +126,10 @@ Introduite par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 
 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6079).
 
+Encouragement de la culture. O
+
 442.11
 
-Ordonnance
-
-Art. 4
-
-Promotion de la relève
-(art. 11 LEC)
-
-Par relève, on entend les personnes de moins de 35 ans:
 a.
 
 qui, au moment où elles présentent une demande de soutien, ont terminé leur
@@ -184,17 +186,16 @@ Manifestations culturelles et projets
 2 Les fêtes de culture populaire s’adressant à un large public sont aussi réputées
 
 ponctuelles.
-3
-
-442.11
-
-Encouragement de la culture
-
 3 Un projet est réputé particulièrement novateur s’il comporte des éléments essen-
 
 tiels nouveaux ou porteurs d’avenir en termes de médiation artistique, de création
 culturelle ou d’échanges culturels.
+3
+
+442.11
 Art. 8
+
+Encouragement de la culture
 
 Encouragement de la médiation artistique
 (art. 19 LEC)
@@ -226,10 +227,9 @@ Commission fédérale d’art et Commission fédérale du design
 1 La
 
 Commission fédérale d’art (CFA) est responsable des acquisitions et de
-l’attribution des prix et des distinctions dans le domaine des arts visuels. Elle
-conseille l’OFC pour toutes les mesures d’encouragement dans les domaines de l’art
+l’attribution des prix et des distinctions dans le domaine des arts visuels. Elle conseille l’OFC pour toutes les mesures d’encouragement dans les domaines de l’art
 contemporain et de l’architecture, ainsi que l’Office fédéral des constructions et de
-la logistique pour ce qui concerne l’art dans la construction.6
+la logistique pour ce qui concerne l’art dans la construction.7
 
 2 La Commission fédérale du design (CFD) est responsable des acquisitions et de
 
@@ -237,24 +237,11 @@ l’attribution des prix et des distinctions dans le domaine du design.
 3 La CFA et la CFD sont des commissions extraparlementaires au sens de l’art. 8a,
 
 al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et
-de l’administration7.
+de l’administration8.
 4 Le Conseil fédéral nomme les présidents de la CFA et de la CFD, ainsi que les
 autres membres de ces deux commissions.
 5 La durée du mandat des membres de la CFA et de la CFD est limitée à huit ans.
 6 La CFA et la CFD s’organisent elles-mêmes.
-
-6
-7
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6079).
-RS 172.010.1
-
-442.11
-
-Ordonnance
 
 Art. 11
 
@@ -264,8 +251,22 @@ Jurys de littérature, de danse, de théâtre et de musique
 
 discipline chargés d’attribuer les prix et les distinctions dans les domaines de la
 littérature, de la danse, du théâtre et de la musique; ces jurys ont le statut d’organes
+
+7
+8
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6079).
+RS 172.010.1
+
+Encouragement de la culture. O
+
+442.11
+
 consultatifs au sens de l’art. 57 de la loi du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration8.
+gouvernement et de l’administration9.
 2 Le DFI nomme les membres des jurys, ainsi que leur président respectif. Il veille à
 
 une représentation équitable des domaines spécialisés, des sexes et des régions
@@ -290,7 +291,7 @@ tâches particulières.
 3 Les commissions et les jurys peuvent, au cas par cas, faire appel à d’autres experts
 
 avec l’accord de l’OFC.
-4 L’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative9
+4 L’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative10
 
 s’applique par analogie à la récusation des membres des commissions et des jurys
 ainsi que des experts auxquels les commissions et les jurys font appel.
@@ -298,9 +299,9 @@ Art. 13
 
 Procédure de décision
 
-1 L’OFC décide, sans préavis des commissions ni des jurys, si les conditions formel-
+1 L’OFC décide, sans préavis des commissions ni des jurys, si les conditions for-
 
-les requises pour l’encouragement, notamment le respect des délais de dépôt des
+melles requises pour l’encouragement, notamment le respect des délais de dépôt des
 demandes et les indications de domicile, sont réunies.
 2 Les commissions et les jurys examinent les conditions matérielles d’un encoura-
 
@@ -311,8 +312,12 @@ motiver sa décision.
 4 L’OFC tient le secrétariat des commissions et des jurys. Un représentant de l’OFC
 
 prend part, sans droit de vote, aux séances des commissions et des jurys.
-8
+5 Le responsable de la Collection d’art de la Confédération participe avec droit de
+
+vote aux séances des commissions consacrées à l’acquisition d’œuvres.
+
 9
+10
 
 RS 172.010
 RS 172.021
@@ -322,10 +327,6 @@ RS 172.021
 442.11
 
 Encouragement de la culture
-
-5 Le responsable de la Collection d’art de la Confédération participe avec droit de
-
-vote aux séances des commissions consacrées à l’acquisition d’œuvres.
 
 Section 4
 
@@ -338,16 +339,16 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 16 mars 2001 sur les bénéfices de frappe10;
+l’ordonnance du 16 mars 2001 sur les bénéfices de frappe11;
 
 2.
 
 l’ordonnance du 29 septembre 1924 sur la protection des beaux-arts par la
-Confédération11;
+Confédération12;
 
 3.
 
-l’ordonnance du 7 décembre 2007 sur l’encouragement du design12.
+l’ordonnance du 7 décembre 2007 sur l’encouragement du design13.
 
 Art. 15
 
@@ -355,9 +356,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-10
 11
 12
+13
 
 6
 
