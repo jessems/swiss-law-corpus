@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/855"
 title: "Verordnung vom 23. November 2011 über die Förderung der Kultur (Kulturförderungsverordnung, KFV)"
 short: "KFV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130101-de-pdf-a.pdf"
+version: "2013-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130611/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Verordnung
 
 442.11
 
-(Kulturförderungsverordnung, KFV)
-vom 23. November 2011 (Stand am 1. Januar 2013)
+(Kulturförderungsverordnung, KFV)1
+vom 23. November 2011 (Stand am 11. Juni 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 46 des Kulturförderungsgesetzes vom 11. Dezember 20091
+gestützt auf Artikel 46 des Kulturförderungsgesetzes vom 11. Dezember 20092
 (KFG),
 verordnet:
 
@@ -30,23 +30,26 @@ Art. 1
 Die Zusammenarbeit zwischen dem Bund und den Kantonen, Städten und Gemeinden erfolgt in der Form eines nationalen Kulturdialogs. Die Einzelheiten des Kulturdialogs werden in einer Vereinbarung zwischen diesen Gemeinwesen geregelt. Die
 interessierten Kreise, namentlich nicht staatliche Kulturakteure, werden in geeigneter Form in den Kulturdialog eingebunden.
 
-2. Abschnitt: Öffentlich zugängliche Projekte2
+2. Abschnitt: Öffentlich zugängliche Projekte3
 (Art. 7 KFG)
 
 Art. 2
 
-…3
+…4
 
 Es werden nur Projekte unterstützt, die den Zugang des Publikums nicht von der
 Zugehörigkeit zu einer besonderen Interessengruppe abhängig machen.
 
 AS 2011 6143
 1
-SR 442.1
+Die Berichtigung vom 11. Juni 2013 betrifft nur den französischen und italienischen Text
+(AS 2013 1599).
 2
+SR 442.1
+3
 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6079).
-3
+4
 Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013
 (AS 2012 6079).
 
@@ -56,8 +59,8 @@ Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013
 
 Kulturförderung
 
-2a. Abschnitt: Förderungs- und Unterstützungsmassnahmen4
-Art. 2a5
+2a. Abschnitt: Förderungs- und Unterstützungsmassnahmen5
+Art. 2a6
 
 Soziale Sicherheit der Kulturschaffenden
 (Art. 9 KFG)
@@ -105,8 +108,8 @@ Nachwuchsförderung
 
 Als Nachwuchs gelten Personen unter 35 Jahren:
 
-4
 5
+6
 
 2
 
@@ -215,14 +218,14 @@ Eidgenössische Designkommission
 Preisen und Auszeichnungen und für Ankäufe im Bereich der bildenden Kunst. Sie
 berät das BAK bei allen Fördermassnahmen im Bereich der Gegenwartskunst und
 der Architektur sowie das Bundesamt für Bauten und Logistik im Bereich der Kunst
-am Bau.6
+am Bau.7
 2 Die Eidgenössische Designkommission (EDnK) ist zuständig für die Verleihung
 
 von Preisen und Auszeichnungen und für Ankäufe im Bereich des Designs.
 3 Die EKK und die EDnK sind ausserparlamentarische Kommissionen im Sinne von
 
 Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 19987.
+25. November 19988.
 4 Der Bundesrat wählt die Präsidentin oder den Präsidenten und die übrigen Mitglie-
 
 der EKK und der EDnK.
@@ -237,8 +240,8 @@ Jurys für Literatur, Tanz, Theater und Musik
 
 Preisen und Auszeichnungen in den Bereichen Literatur, Tanz, Theater und Musik
 
-6
 7
+8
 
 4
 
@@ -250,7 +253,7 @@ SR 172.010.1
 
 Verordnung
 
-spartenspezifische Jurys als Beratungsgremien im Sinne von Artikel 57 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19978 ein.
+spartenspezifische Jurys als Beratungsgremien im Sinne von Artikel 57 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19979 ein.
 2 Es bestimmt die Präsidentin oder den Präsidenten und die übrigen Mitglieder der
 
 Jurys. Es sorgt für eine angemessene Vertretung der einzelnen Fachgebiete, der
@@ -278,8 +281,8 @@ Mitgliedern.
 hen.
 4 Für den Ausstand von Kommissions- und Jurymitgliedern sowie von beigezogenen
 
-Fachpersonen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 19689 über das
-Verwaltungsverfahren sinngemäss.
+Fachpersonen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196810 über
+das Verwaltungsverfahren sinngemäss.
 Art. 13
 
 Entscheidverfahren
@@ -302,8 +305,8 @@ oder ein Vertreter des BAK nimmt ohne Stimmrecht an den Sitzungen der Kommission
 
 Stimmrecht an den Sitzungen der Kommissionen teil.
 
-8
 9
+10
 
 SR 172.010
 SR 172.021
@@ -322,15 +325,15 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Prägegewinnverordnung vom 16. März 200110;
+Prägegewinnverordnung vom 16. März 200111;
 
 2.
 
-Verordnung vom 29. September 192411 über die eidgenössische Kunstpflege;
+Verordnung vom 29. September 192412 über die eidgenössische Kunstpflege;
 
 3.
 
-Designförderungsverordnung vom 7. Dezember 200712.
+Designförderungsverordnung vom 7. Dezember 200713.
 
 Art. 15
 
@@ -338,9 +341,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-10
 11
 12
+13
 
 6
 
