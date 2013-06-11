@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Ordonnance de l'OSAV du 30 mars 2011 sur l'importation de denrées alimentaires originaires ou en provenance du Japon"
 lang: "fr"
-version: "2012-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20121120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20121120-fr-pdf-a.pdf"
+version: "2013-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20130612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20130612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFSP
 sur l’importation de denrées alimentaires originaires
 ou en provenance du Japon
-du 30 mars 2011 (Etat le 20 novembre 2012)
+du 30 mars 2011 (Etat le 12 juin 2013)
 
 L’Office fédéral de la santé publique (OFSP),
 vu l’art. 68, al. 1, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
@@ -38,10 +38,7 @@ les denrées alimentaires qui ont quitté le Japon avant le 31 mars 2011;
 
 c.2 des boissons alcoolisées relevant des codes 2203 à 2208;
 d.3 tabac et produits du tabac.
-e.
-
-…4.5
-
+e.4 …5
 2 Les dispositions spéciales de l’ordonnance du 16 mai 2007 sur les contrôles OITE6
 
 règlent l’importation des denrées alimentaires originaires ou en provenance du
@@ -60,8 +57,8 @@ Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur 
 Abrogée par le ch. I de l’O de l’OFSP du 19 nov. 2012, avec effet au 20 nov. 2012
 (RO 2012 6321).
 5
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis
-le 24 avril 2012 (RO 2012 2333).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le
+24 avril 2012 (RO 2012 2333).
 6
 RS 916.443.106
 
@@ -133,11 +130,12 @@ Introduit par le ch. I de l’O de l’OFSP du 13 avril 2011 (RO 2011 1569). Nou
 selon le ch. I de l’O de l’OFSP du 5 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3865).
 R d’ex. (UE) no 996/2012 de la Commission du 26 oct. 2012 imposant des conditions
-particulières à l’importation de denrées alimentaires et d’aliments pour animaux originaires ou en provenance du Japon à la suite de l’accident survenu à la centrale nucléaire de
-Fukushima, et abrogeant le R d’ex. (UE) no 284/2012, version du JO L 299 du
-27.10.2012, p. 31.
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
-20 nov. 2012 (RO 2012 6321).
+particulières à l’importation de denrées alimentaires et d’aliments pour animaux originaires ou en provenance du Japon à la suite de l’accident survenu à la centrale nucléaire
+de Fukushima, et abrogeant le R d’ex. (UE) no 284/2012, version du JO L 299 du
+27.10.2012, p. 31, modifié en dernier lieu par le R d’ex. (UE) no 495/2013 du 30.05.2013,
+JO L 143, p. 3-5.
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 10 juin 2013, en vigueur depuis le
+12 juin 2013 (RO 2013 1721).
 Cf. note de bas de page de l’art. 1a, al. 1.
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
 20 nov. 2012 (RO 2012 6321).
@@ -276,29 +274,56 @@ b.
 sont accompagnés par une déclaration émise selon l’ancien droit, qui a été
 rédigée avant l’entrée en vigueur de la modification du 19 novembre 2012.
 
-Art. 8
+Art. 7d24
 
-Entrée en vigueur
+Disposition transitoire de la modification du 11 juin 2013
 
-La présente ordonnance entre en vigueur le 31 mars 2011.
+Les denrées alimentaires selon l’art. 1 peuvent être importés selon l’ancien droit
+s’ils:
 
 21
 22
 23
+24
 
 4
+
+a.
+
+ont quitté le Japon avant l’entrée en vigueur de la modification du 11 juin
+2013; ou
+
+b.
+
+sont accompagnés par une déclaration émise selon l’ancien droit, qui a été
+rédigée avant l’entrée en vigueur de la modification du 11 juin 2013.
 
 Introduit par le ch. I de l’O de l’OFSP du 20 avril 2012, en vigueur depuis le
 24 avril 2012 (RO 2012 2333).
 Introduit par le ch. I de l’O de l’OFSP du 5 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3865).
-Introduit par le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
-20 nov. 2012 (RO 2012 6321).
+Introduit par le ch. I de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le 20 nov. 2012
+(RO 2012 6321).
+Introduit par le ch. I de l’O de l’OFSP du 10 juin 2013, en vigueur depuis le 12 juin 2013
+(RO 2013 1721).
 
 Importation de denrées alimentaires originaires ou en provenance du Japon
 
+Art. 8
+
 817.026.2
-Annexe24
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 31 mars 2011.
+
+5
+
+817.026.2
+
+Denrées alimentaires et objets usuels
+
+Annexe25
 (art. 3)
 
 Denrées alimentaires pour lesquelles un prélèvement
@@ -333,7 +358,8 @@ thé et produits transformés qui en sont dérivés
 
 champignons et produits transformés qui en sont dérivés
 
-c) Produits originaires de la préfecture de Yamanashi
+c) Produits originaires de la préfecture de Yamanashi, Nagano, Niigata,
+Aomori
 Position tarifaire
 
 Désignation
@@ -347,16 +373,17 @@ Désignation
 
 champignons et produits transformés qui en sont dérivés
 
-24
+25
 
-Introduite par le ch. II de l’O de l’OFSP du 19 nov. 2012, en vigueur depuis le
-20 nov. 2012 (RO 2012 6321).
+6
 
-5
+Introduite par le ch. II de l’O de l’OFSP du 19 nov. 2012 (RO 2012 6321). Nouvelle
+teneur selon le ch. II de l’O de l’OFSP du 10 juin 2013, en vigueur depuis le 12 juin 2013
+(RO 2013 1721).
+
+Importation de denrées alimentaires originaires ou en provenance du Japon
 
 817.026.2
-
-Denrées alimentaires et objets usuels
 
 d) Produits originaires des préfectures de Gunma, Ibaraki, Tochigi, Miyagi,
 Saitama, Tokyo, Chiba, Kanagawa et Iwate
@@ -380,11 +407,8 @@ thé et produits transformés qui en sont dérivés
 champignons et produits transformés qui en sont
 dérivés
 
-0302; 0303; 0304; 0305; 0306; 0307;
-0308
-
-poissons et produits de la pêche
-
+0302; 0303; 0304; 0305; 0306; 0307; 0308 poissons et produits de la pêche à l’exception des
+coquilles Saint-Jacques 0307.1900
 1006
 1102.9051/9059
 1103.1931/1939
@@ -409,12 +433,13 @@ haricots adzuki et produits transformés qui en sont
 dérivés
 
 0810.4000
+
+myrtilles et produits transformés qui en sont
+dérivés
+
 0811.9010
 0812.9080
 0813.4099
-
-myrtilles et produits transformés qui en sont dérivés
-
 0802.9090
 0811.9090
 0812.9080
@@ -427,8 +452,8 @@ dérivés
 0811.9090
 0812.9080
 
-abricots japonais et produits transformés qui en sont
-dérivés
+abricots japonais et produits transformés qui en
+sont dérivés
 
 0805
 0814.0000
@@ -436,14 +461,13 @@ dérivés
 0812.9080
 0813.4099
 
-agrumes, écorces d’agrumes et produits transformés
-qui en sont dérivés
+agrumes, écorces d’agrumes et produits transformés qui en sont dérivés
 
-6
-
-Importation de denrées alimentaires originaires ou en provenance du Japon
+7
 
 817.026.2
+
+Denrées alimentaires et objets usuels
 
 Position tarifaire
 
@@ -458,40 +482,20 @@ kaki japonais et produits transformés qui en sont
 dérivés
 
 0810.9098
+
+grenades et produits transformés qui en sont
+dérivés
+
 0811.9090
 0812.9080
 0813.4099
-
-grenades et produits transformés qui en sont dérivés
-
 0810.9098
 0811.9090
 0812.9080
 0813.4099
 
-vigne chocolat (Akebia quinata) et produits transformés qui en sont dérivés
-
-0810.9098
-0811.9090
-0812.9080
-0813.4099
-
-fruits à pépins (Chaenomeles) et produits transformés qui en sont dérivés
-
-0810.9092
-0811.9029
-0812.9010
-0813.4099
-
-papayes (Asimina triloba) et produits transformés qui
-en sont dérivés
-
-0808.30
-0811.9090
-0812.9080
-0813.4011/4019
-
-poires et produits transformés qui en sont dérivés
+vigne chocolat (Akebia quinata) et produits
+transformés qui en sont dérivés
 
 0802.4100/4200
 0811.9090
@@ -513,17 +517,15 @@ noix et produits transformés qui en sont dérivés
 0711.9090
 0712.9081/9089
 
-Ashitaba (Angelica keiskei) et produits transformés
-qui en sont dérivés
+Ashitaba (Angelica keiskei) et produits transformés qui en sont dérivés
 
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-pétasites géants (fuki), pousses de pétasite japonais
-(Petasites japonicus) et produits transformés qui en
-sont dérivés
+pétasites géants (fuki), pousses de pétasite japonais (Petasites japonicus) et produits transformés
+qui en sont dérivés
 
 0709.9999
 0710.8090
@@ -531,18 +533,7 @@ sont dérivés
 0712.9081/9089
 2008.9999
 
-gingembre japonais (myoga) et produits transformés
-qui en sont dérivés
-
-7
-
-817.026.2
-
-Denrées alimentaires et objets usuels
-
-Position tarifaire
-
-Désignation
+gingembre japonais (myoga) et produits transformés qui en sont dérivés
 
 0709.9999
 0710.8090
@@ -561,12 +552,23 @@ parties comestibles d’Aralia sp. et produits transformés qui en sont dérivé
 pousses de bambous (Phyllostacys pubescens) et
 produits transformés qui en sont dérivés
 
+8
+
+Importation de denrées alimentaires originaires ou en provenance du Japon
+
+817.026.2
+
+Position tarifaire
+
+Désignation
+
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-grand aigle (Pteridium aquilinum) et produits transformés qui en sont dérivés
+grand aigle (Pteridium aquilinum) et produits
+transformés qui en sont dérivés
 
 0709.9999
 0710.8090
@@ -610,15 +612,7 @@ koshiabura (pousse de Eleuterococcus sciadophylloides) et produits transformés 
 0711.9090
 0712.9081/9089
 
-momijigasa (Parasenecio delphiniifolius) et produits
-transformés qui en sont dérivés
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-fougère-à-l’autruche (Matteuccia struthioptheris) et
+momijigasa (Parasenecio delphiniifolius) et
 produits transformés qui en sont dérivés
 
 0709.9999
@@ -626,26 +620,23 @@ produits transformés qui en sont dérivés
 0711.9090
 0712.9081/9089
 
-lys plantain (Hosta Montana) et produits transformés
-qui en sont dérivés
-
-8
-
-Importation de denrées alimentaires originaires ou en provenance du Japon
-
-817.026.2
-
-Position tarifaire
-
-Désignation
+fougère-à-l’autruche (Matteuccia struthioptheris)
+et produits transformés qui en sont dérivés
 
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-uwabamisou (Elatostoma umbellatum var. majus) et
-produits transformés qui en sont dérivés
+lys plantain (Hosta Montana) et produits transformés qui en sont dérivés
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+uwabamisou (Elatostoma umbellatum var. majus)
+et produits transformés qui en sont dérivés
 
 0703.2000
 0710.8090
@@ -655,6 +646,16 @@ produits transformés qui en sont dérivés
 ail de la Sainte-Victoire (Allium victorialis subsp.
 Platyphyllum) et produits transformés qui en sont
 dérivés
+
+9
+
+817.026.2
+
+Denrées alimentaires et objets usuels
+
+Position tarifaire
+
+Désignation
 
 0709.9999
 0710.8090
@@ -669,15 +670,15 @@ transformés qui en sont dérivés
 0711.9090
 0712.9081/9089
 
-yobusumaso (honma) (Cacalia hastata ssp. orientalis)
-et produits transformés qui en sont dérivés
+yobusumaso (honma) (Cacalia hastata ssp. orientalis) et produits transformés qui en sont dérivés
 
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-Synurus pungens (oyamabokuchi) et produits transformés qui en sont dérivés
+Synurus pungens (oyamabokuchi) et produits
+transformés qui en sont dérivés
 
 0709.9999
 0710.8090
@@ -692,28 +693,40 @@ transformés qui en sont dérivés
 0812.9080
 0813.4099
 
-Actinidia polygama (vin d’argent) et produits transformés qui en sont dérivés
+Actinidia polygama (vin d’argent) et produits
+transformés qui en sont dérivés
 
-0714.40
+0201
 
-Taro (Colocasia esculenta) et produits transformés
-qui en sont dérivés
+viandes bovines fraîches
 
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-0714.90
+1008.1010/1021/1029/1031/1039/1040/
+1090
+1102.9061/9062/9069
+1103.1991/1992/1993/1999
+1103.2091/2092/2099
+1104.1991/1992/1993/1999
+1104.2991/2992/2993/2999
+1104.3091/3092/3093/3099
+1901
+1904.1090
+1904.2000
+1904.9090
+1905.90
 
-Yacon (Smallanthus sonchifolius) et produits transformés qui en sont dérivés
+sarrasin et produits transformés qui en sont
+dérivés
+
+1211.9000
+
+rhizomes de lotus et produits transformés qui en
+sont dérivés
+
+0714.9020/9080
+
+kudzu et produits transformés qui en sont dérivés
 
 e) Produits composés contenant plus de 50 % de produits visés dans
 les rubriques a à d de la présente annexe.
 
-9
-
-817.026.2
-
 10
-
-Denrées alimentaires et objets usuels

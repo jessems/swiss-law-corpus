@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Ordinanza dell'USAV del 30 marzo 2011 sull'importazione di derrate alimentari originarie o provenienti dal Giappone"
 lang: "it"
-version: "2012-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20121120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20121120-it-pdf-a.pdf"
+version: "2013-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20130612/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20130612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ o provenienti dal Giappone
 
 817.026.2
 
-del 30 marzo 2011 (Stato 20 novembre 2012)
+del 30 marzo 2011 (Stato 12 giugno 2013)
 
 L’Ufficio federale della sanità pubblica (UFSP),
 visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 20051 sulle derrate
@@ -110,13 +110,7 @@ Rapporto d’analisi
 
 Per le derrate alimentari di cui all’allegato della presente ordinanza, alla dichiarazione deve essere allegato un rapporto d’analisi sul tenore dei radionuclidi cesio 134
 e cesio 137.
-Art. 4
 
-Codificazione della partita
-
-1 Su ogni partita di una derrata alimentare secondo l’articolo 1 deve essere apposto
-
-un codice di identificazione.
 7
 8
 
@@ -135,9 +129,11 @@ Regolamento di esecuzione (UE) n. 996/2012 della Commissione, del 26 ott. 2012,
 che impone condizioni speciali per l’importazione di alimenti per animali e prodotti
 alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla
 centrale nucleare di Fukushima e che abroga il regolamento di esecuzione (UE)
-n. 284/2012; versione secondo GU L 299 del 27.10.2012, pag. 31.
-Nuovo testo giusta il n. I dell’O dell’UFSP del 19 nov. 2012, in vigore dal 20 nov. 2012
-(RU 2012 6321).
+n. 284/2012; versione secondo GU L 299 del 27.10.2012, pag. 31, modificato da ultimo
+dal regolamento di esecuzione (UE) 495/2013 del 30.05.2013, GU L 143 del 30.05.2013,
+pag. 3.
+Nuovo testo giusta il n. I dell’O dell’UFSP del 10 giu. 2013, in vigore dal 12 giu. 2013
+(RU 2013 1721).
 Si veda la nota all’art. 1a cpv. 1.
 Nuovo testo giusta il n. I dell’O dell’UFSP del 19 nov. 2012, in vigore dal 20 nov. 2012
 (RU 2012 6321).
@@ -150,8 +146,15 @@ Nuovo testo giusta il n. I dell’O dell’UFSP del 19 nov. 2012, in vigore dal 
 
 Importazione di derrate alimentari originarie o provenienti dal Giappone
 
+Art. 4
+
 817.026.2
 
+Codificazione della partita
+
+1 Su ogni partita di una derrata alimentare secondo l’articolo 1 deve essere apposto
+
+un codice di identificazione.
 2 Il codice deve essere riportato sulla dichiarazione, se del caso sul rapporto che
 
 riassume i risultati del campionamento e dell’analisi, come pure su tutti i documenti
@@ -172,8 +175,11 @@ a.
 
 un esame sistematico dei documenti per ogni partita;
 
-b.17 un esame della merce e un controllo d’identità, comprese le analisi di laboratorio per rilevare la presenza di cesio 134 e cesio 137 su almeno il 5 per
+b.17
+
+un esame della merce e un controllo d’identità, comprese le analisi di laboratorio per rilevare la presenza di cesio 134 e cesio 137 su almeno il 5 per
 cento delle partite di derrate alimentari.18
+
 2 L’autorità di esecuzione libera una partita soltanto se:19
 
 a.
@@ -191,12 +197,7 @@ Art. 7
 Emolumenti
 
 Gli emolumenti per l’esame della merce sono retti dagli articoli 71–73 ODerr.
-Art. 7a22
 
-Disposizione transitoria della modifica del 20 aprile 2012
-
-Le derrate alimentari di cui all’articolo 1 possono essere importate secondo il diritto
-anteriore se:
 15
 16
 17
@@ -204,7 +205,6 @@ anteriore se:
 19
 20
 21
-22
 
 Nuovo testo giusta il n. I dell’O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
 (RU 2011 1569).
@@ -218,15 +218,18 @@ Nuovo testo giusta il n. I dell’O dell’UFSP del 16 gen. 2012, in vigore dal 
 Nuovo testo giusta il n. I dell’O dell’UFSP del 19 nov. 2012, in vigore dal 20 nov. 2012
 (RU 2012 6321).
 Si veda la nota all’art. 1a cpv. 1.
-Introdotto dal n. I dell’O dell’UFSP del 20 apr. 2012, in vigore dal 24 apr. 2012
-(RU 2012 2333).
 
 3
 
 817.026.2
+Art. 7a22
 
 Derrate alimentari e oggetti d'uso
 
+Disposizione transitoria della modifica del 20 aprile 2012
+
+Le derrate alimentari di cui all’articolo 1 possono essere importate secondo il diritto
+anteriore se:
 a.
 
 hanno lasciato il Giappone prima dell’entrata in vigore della modifica del
@@ -269,26 +272,56 @@ b.
 sono accompagnate da una dichiarazione secondo il diritto anteriore, redatta
 prima dell’entrata in vigore della modifica del 19 novembre 2012
 
+Art. 7d25
+
+Disposizione transitoria della modifica dell’11 giugno 2013
+
+Le derrate alimentari di cui all’articolo 1 possono essere importate secondo il diritto
+anteriore se:
+
+22
+23
+24
+25
+
+4
+
+a.
+
+hanno lasciato il Giappone prima dell’entrata in vigore della modifica
+dell’11 giugno 2013; oppure
+
+b.
+
+sono accompagnate da una dichiarazione secondo il diritto anteriore, redatta
+prima dell’entrata in vigore della modifica dell’11 giugno 2013.
+
+Introdotto dal n. I dell’O dell’UFSP del 20 apr. 2012, in vigore dal 24 apr. 2012
+(RU 2012 2333).
+Introdotto dal n. I dell’O dell’UFSP del 5 lug. 2012, in vigore dal 6 lug. 2012
+(RU 2012 3865).
+Introdotto dal n. I dell’O dell’UFSP del 19 nov. 2012, in vigore dal 20 nov. 2012
+(RU 2012 6321).
+Introdotto dal n. I dell’O dell’UFSP del 10 giu. 2013, in vigore dal 12 giu. 2013
+(RU 2013 1721).
+
+Importazione di derrate alimentari originarie o provenienti dal Giappone
+
 Art. 8
+
+817.026.2
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 31 marzo 2011.
 
-23
-24
-
-4
-
-Introdotto dal n. I dell’O dell’UFSP del 5 lug. 2012, in vigore dal 6 lug. 2012
-(RU 2012 3865).
-Introdotto dal n. I dell’O dell’UFSP del 19 nov. 2012, in vigore dal 20 nov. 2012
-(RU 2012 6321).
-
-Importazione di derrate alimentari originarie o provenienti dal Giappone
+5
 
 817.026.2
-Allegato25
+
+Derrate alimentari e oggetti d'uso
+
+Allegato26
 (art. 3)
 
 Derrate alimentari per le quali sono richiesti campionamento e
@@ -311,7 +344,7 @@ Designazione della merce
 2101.2011/2099
 2202.9090
 
-tè ed i relativi prodotti trasformati
+tè e relativi prodotti trasformati
 
 0709.5100/5900
 0710.8090
@@ -320,9 +353,9 @@ tè ed i relativi prodotti trasformati
 2003.1000/9010/9090
 2005.9911/9941
 
-funghi ed i relativi prodotti trasformati
+funghi e relativi prodotti trasformati
 
-c) Prodotti provenienti dalla prefettura di Yamanashi
+c) Prodotti provenienti dalla prefettura di Yamanashi Nagano, Niigata, Aomori
 Voce di tariffa doganale
 
 Designazione della merce
@@ -334,18 +367,19 @@ Designazione della merce
 2003.1000/9010/9090
 2005.9911/9941
 
-funghi ed i relativi prodotti trasformati
+funghi e relativi prodotti trasformati
 
-25
+26
 
-Introdotto dal n. II dell’O dell’UFSP del 19 nov. 2012, in vigore dal 20 nov. 2012
-(RU 2012 6321).
+6
 
-5
+Introdotto dal n. II dell’O dell’UFSP del 19 nov. 2012 (RU 2012 6321). Nuovo testo
+giusta il n. II dell’O dell’UFSP del 10 giu. 2013, in vigore dal 12 giu. 2013 (RU 2013
+1721).
+
+Importazione di derrate alimentari originarie o provenienti dal Giappone
 
 817.026.2
-
-Derrate alimentari e oggetti d'uso
 
 d) Prodotti provenienti dalle prefetture di Gunma, Ibaraki, Tochigi, Miyagi,
 Saitama, Tokyo, Chiba, Kanagawa e Iwate
@@ -357,7 +391,7 @@ Designazione della merce
 2101.2011/2099
 2202.9090
 
-tè ed i relativi prodotti trasformati
+tè e relativi prodotti trasformati
 
 0709.5100/5900
 0710.8090
@@ -366,12 +400,13 @@ tè ed i relativi prodotti trasformati
 2003.1000/9010/9090
 2005.9911/9941
 
-funghi ed i relativi prodotti trasformati
+funghi e relativi prodotti trasformati
 
 0302; 0303; 0304; 0305; 0306; 0307;
 0308
 
-pesci e prodotti della pesca
+pesci e prodotti della pesca a eccezione delle
+capesante 0307.1900
 
 1006
 1102.9051/9059
@@ -380,41 +415,41 @@ pesci e prodotti della pesca
 1901
 1904.1010/1090/2000/9010/9020/9090
 
-riso ed i relativi prodotti trasformati
+riso e relativi prodotti trasformati
 
 1201.90
 1208.1010
 1507
 2008.1990
 
-semi di soia ed i relativi prodotti trasformati
+semi di soia e relativi prodotti trasformati
 
 0708.20
 0713.32
 1106.1090
 
-fagioli azuki ed i relativi prodotti trasformati
+fagioli azuki e relativi prodotti trasformati
 
 0810.4000
 0811.9010
 0812.9080
 0813.4099
 
-mirtilli ed i relativi prodotti trasformati
+mirtilli e relativi prodotti trasformati
 
 0802.9090
 0811.9090
 0812.9080
 0813.4099
 
-semi di ginkgo biloba ed i relativi prodotti
+semi di ginkgo biloba e relativi prodotti
 trasformati
 
 0809.10
 0811.9090
 0812.9080
 
-albicocco del Giappone ed i relativi prodotti
+albicocco del Giappone e relativi prodotti
 trasformati
 
 0805
@@ -423,100 +458,7 @@ trasformati
 0812.9080
 0813.4099
 
-agrumi, scorza di agrumi ed i relativi prodotti
-trasformati
-
-6
-
-Importazione di derrate alimentari originarie o provenienti dal Giappone
-
-817.026.2
-
-Voce di tariffa doganale
-
-Designazione della merce
-
-0810.7000
-0811.9090
-0812.9080
-0813.4099
-
-kaki ed i relativi prodotti trasformati
-
-0810.9098
-0811.9090
-0812.9080
-0813.4099
-
-melagrane ed i relativi prodotti trasformati
-
-0810.9098
-0811.9090
-0812.9080
-0813.4099
-
-chocolate-vine (Akebia quinata) ed i relativi prodotti
-trasformati
-
-0810.9098
-0811.9090
-0812.9080
-0813.4099
-
-pomacee (Chaenomeles) ed i relativi prodotti trasformati
-
-0810.9092
-0811.9029
-0812.9010
-0813.4099
-
-papaie (Asimina triloba) ed i relativi prodotti trasformati
-
-0808.30
-0811.9090
-0812.9080
-0813.4011/4019
-
-pere ed i relativi prodotti trasformati
-
-0802.4100/4200
-0811.9090
-0812.9080
-0813.4099
-
-castagne ed i relativi prodotti trasformati
-
-0802.3120/3190/3220/3290
-0811.9090
-0812.9080
-0813.4099
-
-noci ed i relativi prodotti trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-Ashitaba (Angelica keiskei) ed i relativi prodotti
-trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-farfaraccio maggiore (fuki), steli di farfaraccio
-giapponese (Petasites japonica) ed i relativi prodotti
-trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-2008.9999
-
-zenzero giapponese (Myoga) ed i relativi prodotti
+agrumi, scorza di agrumi e relativi prodotti
 trasformati
 
 7
@@ -529,12 +471,74 @@ Voce di tariffa doganale
 
 Designazione della merce
 
+0810.7000
+0811.9090
+0812.9080
+0813.4099
+
+kaki e relativi prodotti trasformati
+
+0810.9098
+0811.9090
+0812.9080
+0813.4099
+
+melagrane e relativi prodotti trasformati
+
+0810.9098
+0811.9090
+0812.9080
+0813.4099
+
+chocolate-vine (Akebia quinata) e relativi prodotti
+trasformati
+
+0802.4100/4200
+0811.9090
+0812.9080
+0813.4099
+
+castagne e relativi prodotti trasformati
+
+0802.3120/3190/3220/3290
+0811.9090
+0812.9080
+0813.4099
+
+noci e relativi prodotti trasformati
+
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-parti commestibili di Aralia sp. ed i relativi prodotti
+Ashitaba (Angelica keiskei) e relativi prodotti
+trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+farfaraccio maggiore (fuki), steli di farfaraccio
+giapponese (Petasites japonica) e relativi prodotti
+trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+2008.9999
+
+zenzero giapponese (Myoga) e relativi prodotti
+trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+parti commestibili di Aralia sp. e relativi prodotti
 trasformati
 
 0709.9999
@@ -544,75 +548,8 @@ trasformati
 2004.9018/9049
 2005.9110/9190
 
-germoglio di bambù (Phyllostacys pubescens) ed i
+germoglio di bambù (Phyllostacys pubescens) e
 relativi prodotti trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-felce maggiore (Pteridium aquilinum) ed i relativi
-prodotti trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-0910.9900
-
-parti commestibili di ravanello giapponese o wasbi
-(Wasabia japonica) ed i relativi prodotti trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-prezzemolo giapponese (Oenanthe javanica) ed i
-relativi prodotti trasformati
-
-0910.9900
-
-pepe nero giapponese (Zanthoxylum piperitum)
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-felce florida giapponese (Osmunda japonica) ed i
-relativi prodotti trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-koshiabura (germoglio di Eleuterococcus sciadophylloides) ed i relativi prodotti trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-momijigasa (Parasenecio delphiniifolius) ed i relativi
-prodotti trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-felce penna di struzzo (Matteuccia struthioptheris) ed
-i relativi prodotti trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-aurea marginata (Hosta Montana) ed i relativi prodotti trasformati
 
 8
 
@@ -629,22 +566,103 @@ Designazione della merce
 0711.9090
 0712.9081/9089
 
-uwabamisou (Elatostoma umbellatum var. majus) ed
-i relativi prodotti trasformati
+felce maggiore (Pteridium aquilinum) e relativi
+prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+0910.9900
+
+parti commestibili di ravanello giapponese o
+wasabi (Wasabia japonica) e relativi prodotti
+trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+prezzemolo giapponese (Oenanthe javanica) e
+relativi prodotti trasformati
+
+0910.9900
+
+pepe nero giapponese (Zanthoxylum piperitum)
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+felce florida giapponese (Osmunda japonica) e
+relativi prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+koshiabura (germoglio di Eleuterococcus
+sciadophylloides) e relativi prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+momijigasa (Parasenecio delphiniifolius) e relativi
+prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+felce penna di struzzo (Matteuccia struthioptheris)
+e relativi prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+aurea marginata (Hosta Montana) e relativi
+prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+uwabamisou (Elatostoma umbellatum var. majus)
+e relativi prodotti trasformati
 
 0703.2000
 0710.8090
 0711.9090
 0712.9081/9089
 
-aglio serpentino (Allium victorialis subsp. Platyphyllum) ed i relativi prodotti trasformati
+aglio serpentino (Allium victorialis subsp.
+Platyphyllum) e relativi prodotti trasformati
+
+9
+
+817.026.2
+
+Derrate alimentari e oggetti d'uso
+
+Voce di tariffa doganale
+
+Designazione della merce
 
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-cardo giapponese (Cirsium japonicum) ed i relativi
+cardo giapponese (Cirsium japonicum) e relativi
 prodotti trasformati
 
 0709.9999
@@ -652,15 +670,15 @@ prodotti trasformati
 0711.9090
 0712.9081/9089
 
-yobusumaso (honma) (Cacalia hastate ssp orientalis)
-ed i relativi prodotti trasformati
+yobusumaso (honma) (Cacalia hastate ssp
+orientalis) e relativi prodotti trasformati
 
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-Synurus pungens (oyamabokuchi) ed i relativi
+Synurus pungens (oyamabokuchi) e relativi
 prodotti trasformati
 
 0709.9999
@@ -668,7 +686,7 @@ prodotti trasformati
 0711.9090
 0712.9081/9089
 
-equiseto dei campi (Equisetum arvense) ed i relativi
+equiseto dei campi (Equisetum arvense) e relativi
 prodotti trasformati
 
 0810.9098
@@ -676,30 +694,38 @@ prodotti trasformati
 0812.9080
 0813.4099
 
-Actinidia polygama (vite d’argento) ed i relativi
+Actinidia polygama (vite d’argento) e relativi
 prodotti trasformati
 
-0714.40
+0201
 
-taro (Colocasia esculenta) ed i relativi prodotti
-trasformati
+carni bovine fresche
 
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-0714.90
+1008.1010/1021/1029/1031/1039/1040/
+1090
+1102.9061/9062/9069
+1103.1991/1992/1993/1999
+1103.2091/2092/2099
+1104.1991/1992/1993/1999
+1104.2991/2992/2993/2999
+1104.3091/3092/3093/3099
+1901
+1904.1090
+1904.2000
+1904.9090
+1905.90
 
-yacón (Smallanthus sonchifolius) ed i relativi
-prodotti trasformati
+grano saraceno e relativi prodotti trasformati
 
-e) Prodotti composti contenenti più del 50 % dei prodotti di cui
+1211.9000
+
+radice di loto e relativi prodotti trasformati
+
+0714.9020/9080
+
+fecola di maranta e relativi prodotti trasformati
+
+e) Prodotti composti contenenti più del 50 per cento dei prodotti di cui
 alle lettere a–d del presente allegato.
 
-9
-
-817.026.2
-
 10
-
-Derrate alimentari e oggetti d'uso
