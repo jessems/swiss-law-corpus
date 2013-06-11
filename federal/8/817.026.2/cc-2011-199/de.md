@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Verordnung des BLV vom 30. März 2011 über die Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan"
 lang: "de"
-version: "2012-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20121120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20121120-de-pdf-a.pdf"
+version: "2013-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20130612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20130612-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ mit Ursprung oder Herkunft Japan
 
 817.026.2
 
-vom 30. März 2011 (Stand am 20. November 2012)
+vom 30. März 2011 (Stand am 12. Juni 2013)
 
 Das Bundesamt für Gesundheit (BAG),
 gestützt auf Artikel 68 Absatz 1 der Lebensmittel- und
@@ -134,9 +134,10 @@ Eingefügt durch Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. Apr
 Durchführungsverordnung (EU) Nr. 996/2012 der Kommission vom 26. Okt. 2012 mit
 besonderen Bedingungen für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung
 oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der Durchführungsverordnung (EU) Nr. 284/2012; Fassung gemäss ABl. L 299
-vom 27.10.2012, S. 31.
-Fassung gemäss Ziff. I der V des BAG vom 19. Nov. 2012, in Kraft seit 20. Nov. 2012
-(AS 2012 6321).
+vom 27.10.2012, S. 31; zuletzt geändert durch Durchführungsverordnung (EU) 495/2013,
+ABl. L 143 vom 30.5.2013, S. 3.
+Fassung gemäss Ziff. I der V des BAG vom 10. Juni 2013, in Kraft seit 12. Juni 2013
+(AS 2013 1721).
 Siehe Fussn. in Art. 1a Abs. 1.
 Fassung gemäss Ziff. I der V des BAG vom 19. Nov. 2012, in Kraft seit 20. Nov. 2012
 (AS 2012 6321).
@@ -273,17 +274,30 @@ von einer nach bisherigem Recht ausgestellten Erklärung begleitet werden,
 die vor dem Inkrafttreten der Änderung vom 19. November 2012 verfasst
 worden ist.
 
-Art. 8
+Art. 7d25
 
-Inkrafttreten
+Übergangsbestimmung zur Änderung vom 11. Juni 2013
 
-Diese Verordnung tritt am 31. März 2011 in Kraft.
+Lebensmittel nach Artikel 1 dürfen nach bisherigem Recht eingeführt werden, wenn
+sie:
 
 22
 23
 24
+25
 
 4
+
+a.
+
+Japan vor Inkrafttreten der Änderung vom 11. Juni 2013 verlassen haben;
+oder
+
+b.
+
+von einer nach bisherigem Recht ausgestellten Erklärung begleitet werden,
+die vor dem Inkrafttreten der Änderung vom 11. Juni 2013 verfasst worden
+ist.
 
 Eingefügt durch Ziff. I der V des BAG vom 20. April 2012, in Kraft seit 24. April 2012
 (AS 2012 2333).
@@ -291,11 +305,26 @@ Eingefügt durch Ziff. I der V des BAG vom 5. Juli 2012, in Kraft seit 6. Juli 2
 (AS 2012 3865).
 Eingefügt durch Ziff. I der V des BAG vom 19. Nov. 2012, in Kraft seit 20. Nov. 2012
 (AS 2012 6321).
+Eingefügt durch Ziff. I der V des BAG vom 10. Juni 2013, in Kraft seit 12. Juni 2013
+(AS 2013 1721).
 
 Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan
 
+Art. 8
+
 817.026.2
-Anhang25
+
+Inkrafttreten
+
+Diese Verordnung tritt am 31. März 2011 in Kraft.
+
+5
+
+817.026.2
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang26
 (Art. 3)
 
 Lebensmittel, denen vor der Ausfuhr in die Schweiz
@@ -327,9 +356,9 @@ Tee und dessen Verarbeitungserzeugnisse
 2003.1000/9010/9090
 2005.9911/9941
 
-Pilze und dessen Verarbeitungserzeugnisse
+Pilze und deren Verarbeitungserzeugnisse
 
-c) Präfektur Yamanashi
+c) Präfekturen Yamanashi, Nagano, Niigata, Aomori
 Zolltarifnummer
 
 Warenbezeichnung
@@ -341,21 +370,22 @@ Warenbezeichnung
 2003.1000/9010/9090
 2005.9911/9941
 
-Pilze und dessen Verarbeitungserzeugnisse
+Pilze und deren Verarbeitungserzeugnisse
 
-25
+26
 
-Eingefügt durch Ziff. II der V des BAG vom 19. Nov. 2012, in Kraft seit 20. Nov. 2012
-(AS 2012 6321).
+6
 
-5
+Eingefügt durch Ziff. II der V des BAG vom 19. Nov. 2012 (AS 2012 6321). Fassung
+gemäss Ziff. II der V des BAG vom 10. Juni 2013, in Kraft seit 12. Juni 2013
+(AS 2013 1721).
+
+Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan
 
 817.026.2
 
-Lebensmittel und Gebrauchsgegenstände
-
-d) Präfekturen Gunma, Ibaraki, Tochigi, Miyagi, Saitama, Tokio, Chiba,
-Kanagawa, Iwate
+d) Präfekturen Gunma, Ibaraki, Tochigi, Miyagi, Saitama, Tokio, Kanagawa,
+Iwate
 Zolltarifnummer
 
 Warenbezeichnung
@@ -373,12 +403,13 @@ Tee und dessen Verarbeitungserzeugnisse
 2003.1000/9010/9090
 2005.9911/9941
 
-Pilze und dessen Verarbeitungserzeugnisse
+Pilze und deren Verarbeitungserzeugnisse
 
 0302; 0303; 0304; 0305; 0306; 0307;
 0308
 
-Fisch und Fischereierzeugnisse
+Fisch und Fischereierzeugnisse, mit Ausnahme
+von Jakobsmuscheln (0307.1900)
 
 1006
 1102.9051/9059
@@ -394,7 +425,7 @@ Reis und dessen Verarbeitungserzeugnisse
 1507
 2008.1990
 
-Sojabohnen und dessen Verarbeitungserzeugnisse
+Sojabohnen und deren Verarbeitungserzeugnisse
 
 0708.20
 0713.32
@@ -428,14 +459,14 @@ japanische Aprikosen und deren Verarbeitungserzeugnisse
 0812.9080
 0813.4099
 
-Zitrusfrüchte, Schalen von Zitrusfrüchten und deren
-Verarbeitungserzeugnisse
+Zitrusfrüchte, Schalen von Zitrusfrüchten und
+deren Verarbeitungserzeugnisse
 
-6
-
-Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan
+7
 
 817.026.2
+
+Lebensmittel und Gebrauchsgegenstände
 
 Zolltarifnummer
 
@@ -462,27 +493,6 @@ Granatäpfel und deren Verarbeitungserzeugnisse
 
 Schokoladenwein (Akebia quinata) und dessen
 Verarbeitungserzeugnisse
-
-0810.9098
-0811.9090
-0812.9080
-0813.4099
-
-Kernobst (Chaenomeles) und dessen Verarbeitungserzeugnisse
-
-0810.9092
-0811.9029
-0812.9010
-0813.4099
-
-Papayafrüchte (Asimina triloba) und deren Verarbeitungserzeugnisse
-
-0808.30
-0811.9090
-0812.9080
-0813.4011/4019
-
-Birnen und deren Verarbeitungserzeugnisse
 
 0802.4100/4200
 0811.9090
@@ -520,16 +530,6 @@ Fuki, Petasites japonicus und deren Verarbeitungserzeugnisse
 
 Japanischer Ingwer (Myoga) und dessen Verarbeitungserzeugnisse
 
-7
-
-817.026.2
-
-Lebensmittel und Gebrauchsgegenstände
-
-Zolltarifnummer
-
-Warenbezeichnung
-
 0709.9999
 0710.8090
 0711.9090
@@ -547,12 +547,23 @@ essbare Teile von Aralia sp. und deren Verarbeitungserzeugnisse
 Bambusschösslinge (Phyllostacys pubescens) und
 deren Verarbeitungserzeugnisse
 
+8
+
+Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan
+
+817.026.2
+
+Zolltarifnummer
+
+Warenbezeichnung
+
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-Adlerfarn (Pteridium aquilinum) und dessen Verarbeitungserzeugnisse
+Adlerfarn (Pteridium aquilinum) und dessen
+Verarbeitungserzeugnisse
 
 0709.9999
 0710.8090
@@ -568,8 +579,8 @@ Wasabi (Wasabia japonica) und deren Verarbeitungserzeugnisse
 0711.9090
 0712.9081/9089
 
-japanische Petersilie (Oenanthe javanica) und deren
-Verarbeitungserzeugnisse
+japanische Petersilie (Oenanthe javanica) und
+deren Verarbeitungserzeugnisse
 
 0910.9900
 
@@ -588,15 +599,16 @@ dessen Verarbeitungserzeugnisse
 0711.9090
 0712.9081/9089
 
-Koshiabura (Schössling des Eleuterococcus sciadophylloides) und dessen Verarbeitungserzeugnisse
+Koshiabura (Schössling des Eleuterococcus
+sciadophylloides) und dessen Verarbeitungserzeugnisse
 
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-Momijigasa (Parasenecio delphiniifolius) und dessen
-Verarbeitungserzeugnisse
+Momijigasa (Parasenecio delphiniifolius) und
+dessen Verarbeitungserzeugnisse
 
 0709.9999
 0710.8090
@@ -612,16 +624,6 @@ dessen Verarbeitungserzeugnisse
 0712.9081/9089
 
 Hosta Montana und deren Verarbeitungserzeugnisse
-
-8
-
-Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan
-
-817.026.2
-
-Zolltarifnummer
-
-Warenbezeichnung
 
 0709.9999
 0710.8090
@@ -639,6 +641,16 @@ und deren Verarbeitungserzeugnisse
 Allermannsharnisch (Allium victorialis subsp.
 Platyphyllum) und dessen Verarbeitungserzeugnisse
 
+9
+
+817.026.2
+
+Lebensmittel und Gebrauchsgegenstände
+
+Zolltarifnummer
+
+Warenbezeichnung
+
 0709.9999
 0710.8090
 0711.9090
@@ -651,22 +663,24 @@ Disteln (Cirsium japonicum) und deren Verarbeitungserzeugnisse
 0711.9090
 0712.9081/9089
 
-Yobusumaso (Honma) (Cacalia hastata ssp orientalis) und deren Verarbeitungserzeugnisse
+Yobusumaso (Honma) (Cacalia hastata ssp
+orientalis) und deren Verarbeitungserzeugnisse
 
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-Synurus pungens (Oyamabokuchi) und deren Verarbeitungserzeugnisse
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-Ackerschachtelhalm (Equisetum arvense) und dessen
+Synurus pungens (Oyamabokuchi) und deren
 Verarbeitungserzeugnisse
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+Ackerschachtelhalm (Equisetum arvense) und
+dessen Verarbeitungserzeugnisse
 
 0810.9098
 0811.9090
@@ -676,25 +690,35 @@ Verarbeitungserzeugnisse
 Actinidia polygama (Strahlengriffel) und deren
 Verarbeitungserzeugnisse
 
-0714.40
+0201
 
-Taro (Colocasia esculenta) und dessen Verarbeitungserzeugnisse
+frisches Rindfleisch
 
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-0714.90
+1008.1010/1021/1029/1031/1039/1040/
+1090
+1102.9061/9062/9069
+1103.1991/1992/1993/1999
+1103.2091/2092/2099
+1104.1991/1992/1993/1999
+1104.2991/2992/2993/2999
+1104.3091/3092/3093/3099
+1901
+1904.1090
+1904.2000
+1904.9090
+1905.90
 
-Yacon (Smallanthus sonchifolius) und dessen Verarbeitungserzeugnisse
+Buchweizen und dessen Verarbeitungserzeugnisse
 
-e) Zusammengesetzte Erzeugnisse, die zu mehr als 50% aus den unter den
+1211.9000
+
+Lotuswurzeln und deren Verarbeitungserzeugnisse
+
+0714.9020/9080
+
+dreiblättriger Pfeilwurz und dessen Verarbeitungserzeugnisse
+
+e) Zusammengesetzte Erzeugnisse, die zu mehr als 50 % aus den unter den
 Buchstaben a–d dieses Anhangs genannten Erzeugnissen bestehen.
 
-9
-
-817.026.2
-
 10
-
-Lebensmittel und Gebrauchsgegenstände
