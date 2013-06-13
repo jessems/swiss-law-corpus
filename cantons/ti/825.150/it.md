@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "825.150"
 title: "Regolamento sull’igiene delle acque balneabili"
 lang: "it"
-version: "2011-07-15"
-source: "https://www.lexfind.ch/tolv/108160/it"
+version: "2013-06-14"
+source: "https://www.lexfind.ch/tolv/108161/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20411"
 format: "pdf"
 ---
@@ -52,37 +52,41 @@ a) i lidi degli stabilimenti balneari;
 b) i lidi degli esercizi pubblici;
 c) i lidi dei campeggi.
 Controllo delle acque
-1Prima dell’inizio della stagione balneare il Laboratorio cantonale effettua un controllo
+1
 Art. 5
-delle acque antistanti le spiagge organizzate prelevando campioni; durante la stagione balneare
-(di regola fra metà maggio e metà settembre) il Laboratorio cantonale effettua tali controlli almeno
-una volta al mese.
-2Se necessario, in particolare se vi sono indizi di un mutamento delle condizioni dell’acqua, il
-Laboratorio cantonale può aumentare la frequenza dei controlli.
-3I campioni d’acqua sono prelevati a 30 centimetri dalla superficie, nel punto più frequentato dai
-bagnanti e, se possibile, dove la profondità dell’acqua è di almeno 1 metro.
-Parametri batteriologici
+Il controllo e la valutazione delle acque di balneazione avvengono secondo i criteri
+previsti nel documento «Valutazione delle acque di balneazione - Raccomandazioni concernenti il
+rilevamento e la valutazione della qualità delle acque di siti di balneazione lacustri e fluviali»
+pubblicato dagli uffici federali dell’ambiente (UFAM) e della sanità pubblica (UFSP).
 Art. 6
-Un campione d’acqua è considerato «non conforme» se l’analisi rivela che uno dei
-seguenti parametri è superato:
-a) Escherichia coli: 100 UFC/100 ml;
-b) Enterococchi intestinali: 100 UFC/100 ml.
+
+2
+
+…
+
 Divieto balneazione
-1Il Dipartimento vieta la balneazione nelle acque in cui almeno il 20% dei campioni
+3
 Art. 7
-prelevati nel corso della stagione balneare (almeno 2 su 10) è risultato non conforme.
+Il Laboratorio cantonale decide i provvedimenti per proteggere i bagnanti come da
+raccomandazioni contenute nel documento «Valutazione delle acque di balneazione Raccomandazioni concernenti il rilevamento e la valutazione della qualità delle acque di siti di
+balneazione lacustri e fluviali» pubblicato dagli uffici federali dell’ambiente (UFAM) e della sanità
+pubblica (UFSP).
 
 1
 
-2Il Dipartimento può revocare tale divieto quando le fonti d’inquinamento sono state eliminate e il
+Art. modificato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
+Art. abrogato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
+3
+Art. modificato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
+2
 
-risanamento è comprovato dai risultati delle analisi dell’intera stagione balneare.
-3Il Laboratorio cantonale può vietare provvisoriamente la balneazione se, a causa di circostanze
-particolari, le condizioni dell’acqua mettono in pericolo la salute dei bagnanti.
-Esposizione del divieto e situazioni particolari
-1Il responsabile della spiaggia espone al pubblico il divieto di balneazione ed è tenuto a
+4
+
+Informazioni ai bagnanti
+5
+1Il responsabile espone al pubblico le comunicazioni del Laboratorio cantonale
 Art. 8
-far rispettare lo stesso.
+riguardanti i provvedimenti per proteggere i bagnanti.
 2Egli è inoltre tenuto a vietare il bagno:
 a) in presenza di situazioni di insudiciamento delle acque e/o delle spiagge;
 b) in presenza di situazioni che mettono in pericolo la sicurezza dei bagnanti;
@@ -137,12 +141,16 @@ Controllo ufficiale
 1Il Laboratorio cantonale vigila sulla corretta esecuzione dell’autocontrollo, in
 Art. 14
 particolare per quanto concerne la qualità delle acque, lo stato e la gestione delle installazioni di
-
-2
-
 rigenerazione e di disinfezione delle acque; esso può effettuare ispezioni, misurazioni sul posto e
 prelevare campioni.
+4
+5
+
+Nota marginale modificata dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
+Art. modificato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
+
 2I rapporti d’ispezione e i risultati delle analisi sono comunicati per iscritto al responsabile della
+
 piscina.
 3Il controllo ufficiale da parte del Laboratorio cantonale non libera il responsabile della piscina
 dall’obbligo di effettuare l’autocontrollo.
@@ -154,14 +162,17 @@ autorizzati dall’Ufficio federale della sanità pubblica.
 vale quanto previsto dalla legislazione federale in materia.
 Spiagge libere:
 definizione
+6
 Art. 16
 Sono considerate spiagge libere i lidi lacustri e fluviali privi di infrastrutture per la
-balneazione ma abitualmente frequentati a tale scopo dalla popolazione.
+balneazione e frequentati a tale scopo dal pubblico senza che l’autorità competente lo sconsigli
+espressamente.
 Competenza
+7
 1I Municipi dei Comuni su cui sorgono le spiagge libere sono competenti per effettuare i
 Art. 17
-controlli delle acque, così come per vietare la balneazione nelle stesse.
-2Gli articoli 5, 6 e 7 del presente regolamento si applicano per analogia.
+controlli delle acque, così come per l’adozione di provvedimenti per proteggere i bagnanti.
+2Gli articoli 5 e 7 del presente regolamento si applicano per analogia.
 Esecuzione
 1Il Laboratorio cantonale è competente per eseguire il controllo ufficiale, per contestare
 Art. 18
@@ -200,18 +211,19 @@ Art. 22
 Il regolamento sull’igiene delle acque balneabili del 13 aprile 1994 è abrogato.
 
 Entrata in vigore
+6
+7
 
-3
+Art. modificato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
+Art. modificato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
 
 Art. 23
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-1
+8
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2011, 436.
 
-1
+8
 
 Entrata in vigore: 15 luglio 2011 - BU 2011, 436.
-
-4
