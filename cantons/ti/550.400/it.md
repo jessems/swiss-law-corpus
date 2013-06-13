@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "550.400"
 title: "Legge sulle attività private di investigazione e di sorveglianza"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/110638/it"
+version: "2013-06-14"
+source: "https://www.lexfind.ch/tolv/110642/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20652"
 format: "pdf"
 ---
@@ -26,8 +26,10 @@ Campo di applicazione
 Art. 1
 giuridica che professa nel Cantone su mandato di privati un’attività di investigazione, sorveglianza,
 trasporto valori, difesa e raccolta di informazioni inerenti le persone.
-2Essa si applica pure al servizio di sicurezza interna degli stabilimenti industriali e commerciali,
-qualora il personale abbia la facoltà di intervenire nei confronti della clientela.
+2Essa si applica pure al servizio di sicurezza interna degli stabilimenti industriali, commerciali e al
+personale degli esercizi alberghieri e della ristorazione, qualora il personale abbia la facoltà di
+3
+intervenire nei confronti della clientela.
 3Sono riservate le disposizioni di altre leggi cantonali e federali concernenti la protezione della
 personalità e la sfera privata delle persone.
 Sorveglianza
@@ -36,10 +38,10 @@ Le attività enunciate all’art. 1 sono sottoposte alla sorveglianza del Consig
 che le esercita per mezzo del Dipartimento competente (in seguito: Dipartimento).
 TITOLO II
 Dell’autorizzazione
-In generale:
-3
-Persone fisiche
-45
+4
+
+Autorizzazione
+56
 1Chi intende esercitare le attività di cui all’art. 1 deve chiedere l’autorizzazione al
 Art. 3
 Dipartimento.
@@ -49,77 +51,98 @@ impiegare.
 un’istanza e un’autorizzazione supplementare.
 4Il richiedente che si avvale di altri agenti, siano essi collaboratori o dipendenti, deve chiedere
 l’autorizzazione per ognuno di essi.
-Persone giuridiche
-6
+7
+
+Persone fisiche e persone giuridiche
+8
 1L’autorizzazione può essere rilasciata a persone giuridiche con sede principale nel
 Art. 4
 Cantone o con sede principale nella Svizzera ed almeno una succursale nel Cantone.
-2Gli amministratori dovranno possedere la nazionalità svizzera e i responsabili dell’organizzazione,
-nonché tutti gli agenti, adempiere alle condizioni dell’art. 5.
+2Gli amministratori dell’organizzazione, nonché tutti gli agenti, devono adempiere alle condizioni
+9
+dell’art. 5.
 Condizioni
-7
-1I richiedenti devono soddisfare ai seguenti requisiti:
+10
 Art. 5
-a) essere cittadini svizzeri maggiorenni in possesso dei diritti civili;
-b) avere il domicilio politico o almeno un domicilio d’affari nel Cantone;
-c) essere persone di buona condotta;
-d) possedere un’adeguata formazione scolastica;
-e) avere stipulato, presso una compagnia svizzera, un contratto d’assicurazione per le
-conseguenze derivanti dalla responsabilità civile le cui prestazioni minime sono fissate dal
-regolamento.
+I richiedenti devono soddisfare i seguenti requisiti:
+a) avere la cittadinanza svizzera o di uno Stato dell’Associazione europea di libero scambio o
+dell’Unione europea ed essere maggiorenni in possesso dei diritti civili;
 1
 
 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
 3
-Nota marginale modificata dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Cpv. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
 4
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Nota marginale modificata dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente
+modifica: BU 1991, 219.
 5
-Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
-6
 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+6
+Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
 7
-Numero dell’art. e testo modificati dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Nota marginale modificata dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
+8
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+9
+Cpv. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
+10
+Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
+1991, 219.
 2
 
-1
+b)
+c)
+d)
+e)
+f)
 
-2Il
+avere il domicilio politico o almeno un domicilio d’affari nel Cantone;
+essere persone di buona condotta;
+11
+possedere un’adeguata formazione;
+disporre del permesso di soggiorno che li autorizzi all’esercizio dell’attività lucrativa, se
+stranieri;
+avere stipulato, presso una compagnia svizzera, un contratto d’assicurazione per le
+conseguenze derivanti dalla responsabilità civile le cui prestazioni minime sono fissate dal
+regolamento.
 
-requisito della cittadinanza svizzera non è richiesto per gli agenti ausiliari che risiedono
-ininterrottamente nel Cantone da almeno cinque anni.
 Rilascio dell’autorizzazione
-8
-1L’autorizzazione è rilasciata dal Dipartimento competente sentito l’avviso del Municipio
+12
+1L’autorizzazione è rilasciata dal Dipartimento ed è valida per un periodo massimo di tre
 Art. 6
-del Comune sede dell’organizzazione o in cui è domiciliato il singolo richiedente. È valida per un
-9
-periodo di tre anni ed è sempre rinnovabile; essa non è trasferibile.
+13
+anni; essa è sempre rinnovabile e non è trasferibile.
 2Con il rilascio dell’autorizzazione è riscossa una tassa di cancelleria.
 3L’elenco dei titolari di autorizzazione è pubblicato annualmente sul Foglio ufficiale cantonale.
-10
+14
 
+Obbligo di notifica da parte dell’autorità
+15
+1Le autorità amministrative cantonali e comunali, nonché le autorità giudiziarie e di
 Art. 6a
-Il Dipartimento ha la facoltà di richiedere alla polizia cantonale l’allestimento d’un
-rapporto informativo sul conto del richiedente, conformemente alle disposizioni della Legge sulla
-protezione dei dati trattati dalla polizia cantonale e dalle polizie comunali.
+polizia, anche se vincolate dal segreto d’ufficio, comunicano gratuitamente, su richiesta scritta e
+motivata del Dipartimento, quelle informazioni che nel caso concreto risultano utili e necessarie per
+l’applicazione della presente legge.
+2Esse segnalano inoltre d’ufficio tutti i casi constatati nella loro attività, che possono dare adito ad
+un intervento da parte del Dipartimento.
+3Le autorità giudiziarie del Cantone comunicano al Dipartimento le sentenze e i decreti di accusa
+cresciuti in giudicato riguardanti i comportamenti illeciti.
 Effetti dell’autorizzazione
-11
+16
 Art. 7
 L’autorizzazione non conferisce ai suoi titolari alcun carattere ufficiale e non implica
 alcuna responsabilità dello Stato.
 Rifiuto dell’autorizzazione
-12
+17
 1L’autorizzazione è rifiutata a chi non adempie le condizioni della presente legge.
 Art. 8
-2L’autorizzazione è in ogni caso rifiutata a chi è stato condannato per reati intenzionali e la cui pena
-non è ancora stata eliminata dal casellario giudiziale e a chi, per i suoi precedenti, non presenta
-13
-sufficienti garanzie per un corretto adempimento delle sue attività.
-3L’autorizzazione può essere rifiutata alle persone in possesso di attestati di carenza beni.
+2L’autorizzazione è rifiutata a chi è stato condannato per crimini o delitti, la cui pena non è ancora
+stata cancellata dal casellario giudiziale, è fallito o si trova in stato di insolvenza comprovato da
+attestati di carenza di beni e a chi, per i suoi precedenti, non presenta sufficienti garanzie per un
+corretto adempimento delle sue attività.
 Revoca dell’autorizzazione
-14
+18
 1Il Dipartimento revoca temporaneamente o definitivamente l’autorizzazione:
 Art. 9
 a) quando il titolare non soddisfi più alle condizioni previste per il rilascio dell’autorizzazione;
@@ -129,71 +152,67 @@ c) quando uno o più dei dipendenti o collaboratori violi gravemente o ripetutam
 legge e di regolamenti applicabili.
 2La revoca temporanea o definitiva dell’autorizzazione è pubblicata sul Foglio ufficiale.
 Estinzione dell’autorizzazione
-15
+19
 Art. 10
 L’autorizzazione si estingue:
 a) con la morte del titolare o lo scioglimento della persona giuridica;
 b) con la rinuncia del titolare;
 c) con la revoca definitiva.
-Personale in prova
-16
-1Le agenzie private di sorveglianza o le agenzie di trasporto valori, previa notifica al
 Art. 11
-Dipartimento e alla Polizia cantonale, possono sottoporre i candidati ad un periodo di prova non
-superiore a 15 giorni.
-2Alla notifica deve essere allegato l’estratto del casellario giudiziale del candidato.
-3Trascorso il termine di prova, l’autorizzazione per i collaboratori e dipendenti dev’essere
-immediatamente richiesta secondo l’art. 3.
-4Durante la procedura d’autorizzazione il candidato può esercitare l’attività fino a disposizione
-contraria del Dipartimento.
-Personale di altri Cantoni
+11
+
+20
+
+…
+
+Lett. modificata dalla L 15.4.2013; in vigore dal 1.1.2014 - BU 2013, 273.
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+13
+Cpv. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
+2000, 385.
+14
+Nota marginale introdotta dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
+15
+Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
+2000, 385.
+16
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 17
+Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedenti modifiche: BU
+1991, 219; BU 2007, 17.
+18
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+19
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+20
+Art. abrogato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
+1991, 219.
+12
+
+Personale di altri Cantoni
+21
 1Le agenzie private di sorveglianza o le agenzie di trasporto valori operanti sul territorio
 Art. 12
 cantonale possono in casi eccezionali assumere personale in possesso di un’autorizzazione
 rilasciata da altro Cantone.
-2Il trasferimento definitivo di tale personale non soggiace alla condizione stabilita dall’art. 5 cpv. 2.
+2…22
 3Il regolamento d’applicazione fissa le condizioni e la procedura.
-8
+23
 
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-Cpv. modificato dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 385.
-10
-Art. introdotto dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 385.
-11
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-12
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-13
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 17.
-14
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-15
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-16
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-17
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-9
-
-2
-
-Personale avventizio e/o straniero
-18
-1Il personale non autorizzato, segnatamente straniero, impiegato per la sorveglianza di
+Personale avventizio
+24
+1Il personale avventizio, impiegato per la sorveglianza di manifestazioni occasionali,
 Art. 13
-manifestazioni occasionali, deve essere notificato alla Polizia cantonale almeno 15 giorni prima da
-parte degli organizzatori.
+deve essere notificato alla Polizia cantonale almeno 15 giorni prima da parte degli organizzatori.
 2L’art. 22 si applica pure agli organizzatori, anche se il personale di sorveglianza non è da loro
 direttamente impiegato.
-3Sono riservate le disposizioni della legislazione in materia di stranieri.
 Agenzie di trasporto valori straniere
-19 20
+25 26
 Art. 14
 Le agenzie di trasporto di valori straniere possono accedere al territorio cantonale,
 purché alla scorta provveda personale autorizzato ad operare nel nostro Cantone.
 Scorte
-21
+27
 1La Polizia cantonale autorizza la scorta adeguata a persone o valori in transito sul
 Art. 15
 territorio cantonale.
@@ -202,97 +221,110 @@ sia conforme ai criteri della legislazione in materia d’armi.
 TITOLO III
 Degli obblighi dei titolari di autorizzazione
 Rapporti con le autorità
-22
+28
 1I titolari di un’autorizzazione non devono ostacolare il compito dell’autorità giudiziaria e
 Art. 16
 della Polizia.
-2Qualora abbiano notizia di un crimine o di un delitto di azione pubblica devono avvisare
-immediatamente il Procuratore pubblico o la Polizia cantonale.
+2…29
 3Qualora determinate investigazioni private interferiscano nell’esercizio delle funzioni dell’autorità
-giudiziaria o di polizia, il Procuratore pubblico o il Giudice istruttore può esigere, mediante decreto
-sommariamente motivato, che l’investigatore privato interrompa la sua indagine.
+giudiziaria o di polizia, il Ministero pubblico può esigere, mediante decreto sommariamente
+30
+motivato, che l’investigatore privato interrompa la sua indagine.
 4Il Procuratore pubblico, su denuncia di una persona che ha fondati motivi per ritenere d’essere
 oggetto di investigazione, o su richiesta della Polizia o d’ufficio, può esigere dall’investigatore
 privato che gli indichi il nome del mandante, indipendentemente dall’esistenza di un procedimento
 penale.
 Collaborazione
-23
+31
 1Il personale in uniforme delle agenzie private di sorveglianza può collaborare, se così
 Art. 17
 richiesto, con le autorità cantonali e comunali per disciplinare il traffico o le manifestazioni e per
 svolgere servizi o funzioni particolari.
 2Sono riservate le forme di collaborazione previste da altre leggi.
 Perquisizioni personali
-24
-1La Polizia cantonale può autorizzare le agenzie private di sorveglianza ad eseguire
+32
+1Gli agenti di sicurezza privati che hanno seguito una formazione specifica possono
 Art. 18
-perquisizioni di persone sospette o la perquisizione di persone che accedono a manifestazioni
-dove possono temersi atti di violenza.
-2La perquisizione è volta in particolare all’accertamento del porto abusivo di armi, munizioni ed altri
-oggetti contundenti.
-Sequestro
+perquisire:
+a) persone arrestate in flagranza di reato;
+b) persone che si presentano ai controlli d’ingresso di impianti sportivi, locali o altri luoghi
+presidiati a questo scopo dagli agenti.
+2La formazione specifica è impartita dalla Polizia cantonale o da istruttori da essa abilitati.
+21
+
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Cpv. abrogato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
+23
+Nota marginale modificata dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
+24
+Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
+1991, 219.
 25
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+26
+Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
+27
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+28
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+29
+Cpv. abrogato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
+30
+Cpv. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
+31
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+32
+Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
+1991, 219.
+22
+
+3Le perquisizioni, volte in particolare all’accertamento del porto abusivo di armi, munizioni ed altri
+
+oggetti pericolosi, sono eseguite su tutto il corpo, comprese le parti intime, da persone dello stesso
+sesso della persona perquisita, nel rispetto del principio della proporzionalità.
+Sequestro
+33
 1Gli oggetti di cui all’art. 18 cpv. 2 sono immediatamente sequestrati dal personale delle
 Art. 19
 agenzie private di sorveglianza.
 2La Polizia cantonale è immediatamente informata del sequestro e procede al dissequestro o alle
 formali denunce per consentire la confisca nei casi previsti dalla legge.
 Designazioni
-26
+34
 Art. 20
 Il titolare dell’autorizzazione non può aggiungere al proprio nome delle designazioni
 della sua attività che possono ingenerare confusioni o far presumere che egli rappresenti l’Autorità
 pubblica o sia in rapporto con la polizia.
-18
-
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-20
-Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
-21
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-22
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-23
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-24
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-25
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-19
-
-3
-
 Armi e apparecchiature
-27
+35
 Art. 21
 Il porto e l’uso delle armi da parte di titolari di autorizzazioni, nonché l’installazione e
 l’impiego di apparecchiature particolari per l’esercizio dell’attività, sono consentiti nel limite del
 Codice penale svizzero e delle leggi speciali applicabili.
 TITOLO IV
 Penalità e ricorsi
-Penalità
-28
-1Chiunque viola le disposizioni della presente legge e del regolamento di applicazione è
+36
+
+Sanzioni penali
+37
+1È punito con la multa fino a 20’000 franchi chi esercita, senza autorizzazione,
 Art. 22
-punito con la multa sino a fr. 20'000.-- secondo la legge del 20 aprile 2010 di procedura per le
-29
-contravvenzioni.
-2Al contravventore non domiciliato in Svizzera può essere chiesto un deposito cauzionale
-proporzionato alla gravità dei fatti o un’altra adeguata garanzia.
-3Sono riservate altre sanzioni penali.
+un’attività sottoposta ad autorizzazione e chi contravviene ad altre norme della legge e del
+regolamento.
+2Le contravvenzioni sono perseguite dal Dipartimento; è applicabile la legge di procedura per le
+contravvenzioni del 20 aprile 2010.
 Ricorsi
-30
+38
 1Contro le decisioni prese dal Dipartimento in applicazione della presente legge è
 Art. 23
 ammesso ricorso al Consiglio di Stato, secondo le norme della legge di procedura per le cause
 amministrative.
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.31
-3I ricorsi di cui ai capoversi precedenti non hanno effetto sospensivo.32
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.39
+3I ricorsi di cui ai capoversi precedenti non hanno effetto sospensivo.40
 TITOLO V
 Norme transitorie e finali
 Regolamento di applicazione
-33
+41
 1Il Consiglio di Stato promulga le norme d’applicazione e designa il Dipartimento
 Art. 24
 competente.
@@ -307,46 +339,43 @@ d) la pubblicità d’ogni tipo;
 e) la tassa di concessione dell’autorizzazione;
 f) il rilascio della tessera di legittimazione ai titolari di un’autorizzazione;
 g) le attività per le quali è sufficiente la notifica;
-h) ulteriori dettami di correttezza nei rapporti di titolari di un’autorizzazione con i terzi e le autorità.
-Norme transitorie
+h) ulteriori dettami di correttezza nei rapporti di titolari di un’autorizzazione con i terzi e le autorità;
+42
+i)
+i requisiti minimi di formazione scolastica e professionale.
+33
+
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+35
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+36
+Nota marginale modificata dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
+37
+Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedenti modifiche: BU
+1991, 219; BU 2004, 387; BU 2010, 260.
+38
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+39
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+40
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+41
+Numero dell’art. e testo modificati dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 34
+
+Norme transitorie
+43
 Art. 25
 Gli enti morali e le singole persone, esercitanti le attività disciplinate dalle presenti
 disposizioni, sono tenuti ad adeguarsi alle nuove norme e chiedere l’autorizzazione entro 6 mesi
 dall’entrata in vigore della presente legge.
 Entrata in vigore
-35
+44
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 26
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.36
-
-26
-
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-28
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-29
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260; precedente modifica: BU
-2004, 387.
-30
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-31
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-32
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-33
-Numero dell’art. e testo modificati dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-34
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-35
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-36
-Entrata in vigore: 1° gennaio 1977 - BU 1976, 373.
-27
-
-4
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.45
 
 N.B. NORMA TRANSITORIA:
 - BU 1991, 223 (11 marzo 1991)
@@ -358,4 +387,12 @@ disposizioni entro 6 mesi dall’entrata in vigore.
 
 Pubblicata nel BU 1976, 373.
 
-5
+42
+
+Lett. introdotta dalla L 15.4.2013; in vigore dal 1.1.2014 - BU 2013, 273.
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+44
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+45
+Entrata in vigore: 1° gennaio 1977 - BU 1976, 373.
+43
