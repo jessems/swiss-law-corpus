@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "131.7"
 title: "Richtlinien für die Ausgestaltung der amtlichen Abstimmungserläuterungen"
 lang: "de"
-version: "2008-03-08"
-source: "https://www.lexfind.ch/tolv/112329/de"
+version: "2013-06-15"
+source: "https://www.lexfind.ch/tolv/243445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20828"
 format: "pdf"
 ---
+
+Kanton Zug
 
 131.7
 
 Richtlinien für die Ausgestaltung der amtlichen
 Abstimmungserläuterungen
-Vom 26. Februar 2008 (Stand 8. März 2008)
+Vom 26. Februar 2008 (Stand 15. Juni 2013)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung von §§ 25 und 72 des Gesetzes über die Wahlen und Abstimmungen vom 28. September 20061),
@@ -42,7 +44,6 @@ von geltendem und neuem Recht.
 4
 Bei Volksabstimmungen über Initiativen und über Referenden gelten folgende Grundsätze:
 a) Die Argumente der Urheberkomitees werden kurz dargestellt.
-
 1)
 
 BGS 131.1
@@ -103,20 +104,72 @@ Die zuständige Direktion ist verantwortlich für die Realisierung der Abstimmun
 Anfang an einbezogen. Sie bzw. er berät bei Konzeption, Text, Gestaltung
 und Produktionsprozess.
 11
-Sofern der Regierungsrat eine vom Kantonsrat abweichende Auffassung
-vertritt, heisst die Empfehlung: «Der Kantonsrat empfiehlt …».
+Sofern der Regierungsrat aus verfassungsrechtlichen Überlegungen eine
+vom Kantonsrat abweichende Auffassung vertritt, kann seine Empfehlung
+nebst derjenigen des Kantonsrates heissen: «Der Regierungsrat empfiehlt
+…». *
 § 3
 Schlussbestimmungen
 1
-Die Richtlinien für die Ausgestaltung von amtlichen Abstimmungserläuterungen vom 28. August 20001) werden aufgehoben.
+Die Richtlinien für die Ausgestaltung von amtlichen Abstimmungserläuterungen vom 28. August 20002) werden aufgehoben.
 2
 Diese Richtlinien werden im Amtsblatt veröffentlicht und in die Amtliche
-Gesetzessammlung aufgenommen. Sie treten am Tag nach der Veröffentlichung im Amtsblatt in Kraft2).
+Gesetzessammlung aufgenommen. Sie treten am Tag nach der Veröffentlichung im Amtsblatt in Kraft3).
 
-1)
 2)
+3)
 
 GS 26, 705
 Inkrafttreten am 8. März 2008
 
 3
+
+131.7
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.02.2008
+11.06.2013
+
+4
+
+Inkrafttreten
+08.03.2008
+15.06.2013
+
+Element
+Erlass
+§ 2 Abs. 11
+
+Änderung
+Erstfassung
+geändert
+
+GS Fundstelle
+GS 29, 675
+GS 2013/024
+
+131.7
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§ 2 Abs. 11
+
+Beschluss
+26.02.2008
+11.06.2013
+
+Inkrafttreten
+08.03.2008
+15.06.2013
+
+Änderung
+Erstfassung
+geändert
+
+GS Fundstelle
+GS 29, 675
+GS 2013/024
+
+5
