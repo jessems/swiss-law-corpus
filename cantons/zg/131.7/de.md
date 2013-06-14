@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.7"
 title: "Richtlinien für die Ausgestaltung der amtlichen Abstimmungserläuterungen"
 lang: "de"
-version: "2008-03-08"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.7/versions/731/show_as_json"
+version: "2013-06-15"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.7/versions/1165/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20828"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Richtlinien für die Ausgestaltung der amtlichen Abstimmungserläuterungen
 
-Vom 26. Februar 2008 (Stand 8. März 2008)
+Vom 26. Februar 2008 (Stand 15. Juni 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>10</sup> Die zuständige Direktion ist verantwortlich für die Realisierung der Abstimmungserläuterung. Die bzw. der Kommunikationsbeauftragte wird von Anfang an einbezogen. Sie bzw. er berät bei Konzeption, Text, Gestaltung und Produktionsprozess.
 
-<sup>11</sup> Sofern der Regierungsrat eine vom Kantonsrat abweichende Auffassung vertritt, heisst die Empfehlung: «Der Kantonsrat empfiehlt …».
+<sup>11</sup> Sofern der Regierungsrat aus verfassungsrechtlichen Überlegungen eine vom Kantonsrat abweichende Auffassung vertritt, kann seine Empfehlung nebst derjenigen des Kantonsrates heissen: «Der Regierungsrat empfiehlt …». \*
 
 ###### § 3 Schlussbestimmungen
 
@@ -84,12 +84,14 @@ GS 29, 675
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 26.02.2008 | 08.03.2008 | Erlass | Erstfassung | GS 29, 675 |
+| 11.06.2013 | 15.06.2013 | § 2 Abs. 11 | geändert | GS 2013/024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.02.2008 | 08.03.2008 | Erstfassung | GS 29, 675 |
+| § 2 Abs. 11 | 11.06.2013 | 15.06.2013 | geändert | GS 2013/024 |
 
 [^1]: BGS 131.1
 [^2]: GS 26, 705
