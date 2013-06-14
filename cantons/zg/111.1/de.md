@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "111.1"
 title: "Verfassung des Kantons Zug"
 lang: "de"
-version: "2010-11-28"
-source: "https://www.lexfind.ch/tolv/103715/de"
+version: "2013-06-15"
+source: "https://www.lexfind.ch/tolv/103727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19965"
 format: "pdf"
 ---
+
+Kanton Zug
 
 111.1
 
 Verfassung
 des Kantons Zug
-Vom 31. Januar 1894 (Stand 28. November 2010)
+Vom 31. Januar 1894 (Stand 15. Juni 2013)
 
 1. Allgemeine Grundsätze
 § 1
@@ -350,7 +352,8 @@ Monate erstrecken.
 Der Kantonsrat hat zu entscheiden, ob er einer Initiative entsprechen oder
 ob er sie ablehnen will. Entspricht er dem Begehren nicht, ist innert sechs
 Monaten seit der Schlussabstimmung eine Volksabstimmung durchzuführen. Findet innert drei Monaten nach Ablauf dieser Frist ein eidgenössischer
-oder kantonaler Urnengang statt, kann die Abstimmung mit diesem zusammengelegt werden.
+oder kantonaler Urnengang statt, kann die Abstimmung mit diesem
+zusammengelegt werden.
 6
 Lehnt der Kantonsrat die Initiative ab, hat er dem Volk die Verwerfung
 des Begehrens zu beantragen oder der Initiative einen Gegenvorschlag in
@@ -574,9 +577,7 @@ Das Verwaltungsgericht ist die oberste kantonale Gerichtsbehörde in Verwaltungs
 3
 Im Bereich der Verwaltungsgerichtsbarkeit kann es dem Kantonsrat den
 Erlass von Gesetzen und Beschlüssen vorschlagen.
-§ 55bis *
-
-…
+§ 55bis * …
 
 3.4.6. Jugendstrafrechtspflege
 § 56
@@ -732,18 +733,21 @@ An der Urne werden gewählt:
 a) die beiden Ständeräte;
 b) * von den kantonalen Behörden: die Mitglieder des Kantonsrates, des
 Regierungsrates, des Obergerichts, des Kantonsgerichts, des Strafgerichts und des Verwaltungsgerichts;
-c) * von den Behörden der Einwohnergemeinde: die Mitglieder des Grossen Gemeinderates, des Gemeinderates und der Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.
+c) * von den Behörden der Einwohnergemeinde: die Mitglieder des
+Grossen Gemeinderates, des Gemeinderates und der Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.
 2
-Bei diesen Wahlen muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens (Minderheitsvertretung) zur Anwendung kommen.
+Bei den Wahlen der Mitglieder des Kantonsrates und des Grossen Gemeinderates muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in
+die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen
+Wahlverfahrens zur Anwendung kommen. *
 3
-Die Mitglieder der Gerichte werden im Majorzverfahren gewählt. *
-4
-…*
+Die übrigen Wahlen werden im Majorzverfahren durchgeführt. *
 18
 
 111.1
+4
 5
 
+…*
 …*
 
 5. Bestimmungen betreffend Verfassungsrevision
@@ -780,14 +784,16 @@ Zum Schutze der Bevölkerung und zur Abwehr unmittelbarer Gefahr sind
 auf dem Wege der Gesetzgebung notrechtliche Massnahmen vorzusehen für
 den Fall von Katastrophen, kriegerischen Ereignissen oder anderen Notlagen, die wegen ausserordentlicher sachlicher und zeitlicher Dringlichkeit im
 vorgeschriebenen Verfahren und mit den ordentlichen Mitteln nicht bewältigt werden können.
-2
-In diesem Gesetz können dem Kantonsrat und dem Regierungsrat vorübergehend Befugnisse eingeräumt werden, die von der Verfassung abweichen.
-Die in Ausübung dieser Befugnisse getroffenen Anordnungen und Massnahmen sind, sofern sie nicht im ordentlichen Verfahren verlängert werden,
-aufzuheben, sobald die Voraussetzungen gemäss Absatz 1 nicht mehr gegeben sind.
 
 19
 
 111.1
+2
+
+In diesem Gesetz können dem Kantonsrat und dem Regierungsrat vorübergehend Befugnisse eingeräumt werden, die von der Verfassung abweichen.
+Die in Ausübung dieser Befugnisse getroffenen Anordnungen und Massnahmen sind, sofern sie nicht im ordentlichen Verfahren verlängert werden,
+aufzuheben, sobald die Voraussetzungen gemäss Absatz 1 nicht mehr gegeben sind.
+
 7. Schluss- und Übergangsbestimmungen *
 § Ueb1
 1
@@ -813,10 +819,6 @@ Wo die Verfassung oder ein Gesetz von Personen männlichen Geschlechtes spricht,
 § Ueb5
 1
 Der Kantonsrat wird unmittelbar nach Annahme der Verfassung die Zeitpunkte festsetzen, an denen die in diesem Grundgesetze vorgesehenen Behörden gewählt werden sollen und wird deren erstmalige Amtsdauer bestimmen.
-2
-Es sollen die Wahlen der politischen und gerichtlichen Behörden nicht zur
-gleichen Zeit stattfinden.
-
 1)
 
 20
@@ -824,6 +826,10 @@ gleichen Zeit stattfinden.
 Gegenstandslose UeB.
 
 111.1
+2
+
+Es sollen die Wahlen der politischen und gerichtlichen Behörden nicht zur
+gleichen Zeit stattfinden.
 § Ueb6
 
 1)
@@ -839,11 +845,28 @@ Die Gemeindeschreiber, die vor Inkrafttreten der Änderung in
 § 78 Abs. 1 Bst. c) der Kantonsverfassung an der Urne gewählt wurden,
 bleiben bis zum Ablauf der laufenden Amtsperiode im Amt.
 
-KRB vom 31. Jan. 1894, angenommen in der Volksabstimmung vom 18.
-März 1894 (GS 7, 392), gewährleistet durch BB vom 26. Juni 1894 (AS 14,
-280), in Kraft seit 28. Juli 1894 (ABl 1894, 583 f., Ziff. 1094 f.; vgl. § 1 UeB
-KV).
-
+Gewährleistungen:
+BB vom 11.04.1894 (BBl 1894 II 281)
+Änderung vom 28.05.1914: BB vom 02.09.1914 (BBl 1914 IV 87)
+Änderung vom 22.07.1940: BB vom 27.11.1940 (BBl 1940 1257)
+Änderung vom 03.06.1946: BB vom 19.08.1946 (BBl 1946 II 1245)
+Änderung vom 25.10.1954: BB vom 25.03.1955 (BBl 1955 I 567)
+Änderung vom 19.11.1970: BB vom 10.06.1971 (BBl 1971 I 1514)
+Änderung vom 01.04.1976: BB vom 17.12.1976 (BBl 1976 III 1547)
+Änderung vom 01.02.1979: BB vom 19.06.1980 (BBl 1980 II 650)
+Änderung vom 24.04.1980: BB vom 19.06.1981 (BBl 1981 II 612)
+Änderung vom 04.09.1980: BB vom 19.06.1981 (BBl 1981 II 612)
+Änderung vom 28.06.1990: BB vom 09.10.1992 (BBl 1992 VI 145)
+Änderung vom 01.09.1994: BB vom 14.03.1996 (BBl 1996 I 1357)
+Änderung vom 28.03.1996: BB vom 05.06.1997 (BBl 1997 III 955)
+Änderung vom 30.01.1997: BB vom 15.06.1998 (BBl 1998 IV 3597)
+Änderung vom 30.09.1999: BB vom 20.03.2001 (BBl 2001 1374)
+Änderung vom 25.05.2000: BB vom 11.12.2001 (BBl 2001 6542)
+Änderung vom 25.01.2001: BB vom 12.03.2003 (BBl 2003 2887)
+Änderung vom 28.09.2006: BB vom 06.03.2008 (BBl 2008 2493)
+Änderung vom 29.01.2009: BB vom 08.06.2010 (BBl 2010 4365)
+Änderung vom 06.05.2010: BB vom 06.03.2012 (BBl 2012 3861)
+Änderung vom 26.08.2010: BB vom 06.03.2012 (BBl 2012 3861)
 1)
 
 Gegenstandslose UeB.
@@ -854,6 +877,7 @@ Gegenstandslose UeB.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+31.01.1894
 28.05.1914
 22.07.1940
 22.07.1940
@@ -889,11 +913,11 @@ Beschluss
 04.09.1980
 04.09.1980
 04.09.1980
-04.09.1980
 
 22
 
 Inkrafttreten
+28.07.1894
 26.07.1914
 26.03.1941
 26.03.1941
@@ -929,9 +953,9 @@ Inkrafttreten
 01.01.1982
 01.01.1982
 01.01.1982
-01.01.1982
 
 Element
+Erlass
 § 38
 § 47 Abs. 1, d)
 § 47 Abs. 1, g)
@@ -967,9 +991,9 @@ Element
 § 73
 Titel 3.5.5.
 § 74
-§ 76 Abs. 1
 
 Änderung
+Erstfassung
 unbekannt
 unbekannt
 unbekannt
@@ -1005,9 +1029,9 @@ aufgehoben
 unbekannt
 geändert
 unbekannt
-geändert
 
 GS Fundstelle
+GS 7, 362 (SH I, 3)
 GS 10, 287
 GS 14, 379
 GS 14, 379
@@ -1043,7 +1067,6 @@ GS 22, 91
 GS 22, 91
 GS 22, 91
 GS 22, 91
-GS 22, 91
 
 111.1
 Beschluss
@@ -1052,6 +1075,7 @@ Beschluss
 04.09.1980
 04.09.1980
 04.09.1980
+04.09.1980
 28.06.1990
 28.06.1990
 28.06.1990
@@ -1082,6 +1106,8 @@ Beschluss
 01.09.1994
 01.09.1994
 01.09.1994
+28.03.1996
+28.03.1996
 28.03.1996
 
 Inkrafttreten
@@ -1090,6 +1116,7 @@ Inkrafttreten
 01.01.1982
 01.01.1982
 01.01.1982
+01.01.1982
 01.01.1991
 01.01.1991
 01.01.1991
@@ -1121,16 +1148,11 @@ Inkrafttreten
 01.01.1995
 01.01.1995
 01.01.1997
-
-28.03.1996
-28.03.1996
-30.01.1997
-
 01.01.1997
 01.01.1997
-01.01.1998
 
 Element
+§ 76 Abs. 1
 § 76 Abs. 2
 § 76 Abs. 3
 § 78 Abs. 1, c)
@@ -1166,13 +1188,12 @@ Titel 7.
 § 41 Abs. 1, n)
 § 63 Abs. 2
 § 77 Abs. 1
-§ 31 Abs. 1, d),
-4.
+§ 31 Abs. 1, d), 4.
 § 52 Abs. 1
 § 52 Abs. 2
-§ 39
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 unbekannt
@@ -1209,8 +1230,11 @@ unbekannt
 eingefügt
 geändert
 unbekannt
+geändert
+aufgehoben
 
 GS Fundstelle
+GS 22, 91
 GS 22, 91
 GS 22, 91
 GS 22, 91
@@ -1247,29 +1271,16 @@ GS 24, 533
 GS 24, 531
 GS 24, 529
 GS 25, 287
-
-geändert
-aufgehoben
-aufgehoben
-
 GS 25, 287
 GS 25, 287
-GS 25, 619
 
 23
 
 111.1
-
-24
-
 Beschluss
+30.01.1997
 30.09.1999
 30.09.1999
-
-Inkrafttreten
-01.01.2000
-01.01.2000
-
 30.09.1999
 30.09.1999
 25.05.2000
@@ -1277,15 +1288,6 @@ Inkrafttreten
 28.09.2006
 28.09.2006
 28.09.2006
-
-01.01.2000
-01.01.2000
-01.01.2001
-01.01.2002
-30.06.2007
-30.06.2007
-30.06.2007
-
 28.09.2006
 28.09.2006
 28.09.2006
@@ -1301,7 +1303,34 @@ Inkrafttreten
 26.08.2010
 26.08.2010
 26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
+26.08.2010
 
+24
+
+Inkrafttreten
+01.01.1998
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2001
+01.01.2002
+30.06.2007
+30.06.2007
+30.06.2007
 30.06.2007
 30.06.2007
 17.06.2007
@@ -1317,23 +1346,9 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-
-26.08.2010
-
 01.01.2011
-
-26.08.2010
-26.08.2010
-26.08.2010
-26.08.2010
-26.08.2010
-26.08.2010
-26.08.2010
-26.08.2010
-26.08.2010
-26.08.2010
-26.08.2010
-
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1347,17 +1362,16 @@ Inkrafttreten
 01.01.2011
 
 Element
+§ 39
 § 41 Abs. 1, l)
-§ 41 Abs. 1, l),
-1.
+§ 41 Abs. 1, l), 1.
 § 53 Abs. 1
 § 53 Abs. 2
 § 15 Abs. 5
 § 78 Abs. 3
 § 20
 § 27 Abs. 3
-§ 31 Abs. 1, d),
-4.
+§ 31 Abs. 1, d), 4.
 § 38 Abs. 1
 § 78 Abs. 1, b)
 § 78 Abs. 1, c)
@@ -1372,10 +1386,8 @@ Element
 § 21 Abs. 3
 § 21 Abs. 4
 § 21 Abs. 5
-§ 41 Abs. 1, l),
-3.
-§ 41 Abs. 1, l),
-5.
+§ 41 Abs. 1, l), 3.
+§ 41 Abs. 1, l), 5.
 § 47 Abs. 1, i)
 Titel 3.4.1.
 § 49
@@ -1387,15 +1399,13 @@ Titel 3.4.1.
 § 56 Abs. 1
 Titel 3.4.7.
 § 57
+§ 58 Abs. 1
+§ 58 Abs. 2
 
 Änderung
+aufgehoben
 unbekannt
 unbekannt
-
-GS Fundstelle
-GS 26, 583, 585
-GS 26, 583, 585
-
 geändert
 aufgehoben
 unbekannt
@@ -1403,7 +1413,40 @@ geändert
 unbekannt
 unbekannt
 geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 
+GS Fundstelle
+GS 25, 619
+GS 26, 583, 585
+GS 26, 583, 585
 GS 26, 583
 GS 26, 583
 GS 26, 753
@@ -1411,23 +1454,6 @@ GS 27, 391
 GS 29, 229
 GS 29, 233
 GS 29, 233
-
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-
 GS 29, 227
 GS 29, 233
 GS 29, 235
@@ -1443,24 +1469,10 @@ GS 30, 745
 GS 30, 745
 GS 30, 745
 GS 30, 745
-
-geändert
-
 GS 30, 745
-
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-
 GS 30, 745
+GS 30, 749
+GS 30, 749
 GS 30, 749
 GS 30, 749
 GS 30, 749
@@ -1476,32 +1488,32 @@ GS 30, 749
 Beschluss
 26.08.2010
 26.08.2010
-26.08.2010
-26.08.2010
+09.06.2013
+09.06.2013
 
 Inkrafttreten
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
+15.06.2013
+15.06.2013
 
 Element
-§ 58 Abs. 1
-§ 58 Abs. 2
 § 60
 § 77 Abs. 2
+§ 78 Abs. 2
+§ 78 Abs. 3
 
 Änderung
-geändert
-geändert
 aufgehoben
+geändert
+geändert
 geändert
 
 GS Fundstelle
 GS 30, 749
 GS 30, 749
-GS 30, 749
-GS 30, 749
+GS 2013/023
+GS 2013/023
 
 25
 
@@ -1509,6 +1521,7 @@ GS 30, 749
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 §5
 § 6 Abs. 1
 § 9 Abs. 1
@@ -1532,10 +1545,8 @@ Element
 § 27 Abs. 3
 § 28
 § 29
-§ 31 Abs. 1, d),
-4.
-§ 31 Abs. 1, d),
-4.
+§ 31 Abs. 1, d), 4.
+§ 31 Abs. 1, d), 4.
 § 33
 § 34
 § 35
@@ -1545,10 +1556,12 @@ Element
 § 40 Abs. 2
 § 41 Abs. 1
 § 41 Abs. 1, g)
+§ 41 Abs. 1, h)
 
 26
 
 Beschluss
+31.01.1894
 28.06.1990
 26.08.2010
 26.08.2010
@@ -1573,8 +1586,20 @@ Beschluss
 04.09.1980
 25.10.1954
 28.03.1996
+28.09.2006
+28.06.1990
+28.06.1990
+28.06.1990
+28.05.1914
+28.09.2006
+30.01.1997
+28.06.1990
+28.06.1990
+06.05.2010
+06.05.2010
 
 Inkrafttreten
+28.07.1894
 01.01.1991
 01.01.2011
 01.01.2011
@@ -1599,8 +1624,20 @@ Inkrafttreten
 01.01.1982
 01.07.1955
 01.01.1997
+30.06.2007
+01.01.1991
+01.01.1991
+01.01.1991
+26.07.1914
+30.06.2007
+01.01.1998
+01.01.1991
+01.01.1991
+28.11.2010
+28.11.2010
 
 Änderung
+Erstfassung
 unbekannt
 geändert
 geändert
@@ -1625,8 +1662,20 @@ unbekannt
 unbekannt
 unbekannt
 unbekannt
+geändert
+aufgehoben
+unbekannt
+unbekannt
+unbekannt
+geändert
+aufgehoben
+aufgehoben
+unbekannt
+geändert
+aufgehoben
 
 GS Fundstelle
+GS 7, 362 (SH I, 3)
 GS 24, 179
 GS 30, 741
 GS 30, 741
@@ -1651,45 +1700,7 @@ GS 29, 233
 GS 22, 91
 GS 17, 192
 GS 25, 287
-
-28.09.2006
-
-30.06.2007
-
-geändert
-
 GS 29, 233
-
-28.06.1990
-28.06.1990
-28.06.1990
-28.05.1914
-28.09.2006
-30.01.1997
-28.06.1990
-28.06.1990
-06.05.2010
-
-01.01.1991
-01.01.1991
-01.01.1991
-26.07.1914
-30.06.2007
-01.01.1998
-01.01.1991
-01.01.1991
-28.11.2010
-
-aufgehoben
-unbekannt
-unbekannt
-unbekannt
-geändert
-aufgehoben
-aufgehoben
-unbekannt
-geändert
-
 GS 24, 155
 GS 24, 155
 GS 24, 155
@@ -1699,17 +1710,14 @@ GS 25, 619
 GS 24, 159
 GS 24, 159
 GS 30, 739
+GS 30, 739
 
 111.1
 Element
-§ 41 Abs. 1, h)
 § 41 Abs. 1, l)
-§ 41 Abs. 1, l),
-1.
-§ 41 Abs. 1, l),
-3.
-§ 41 Abs. 1, l),
-5.
+§ 41 Abs. 1, l), 1.
+§ 41 Abs. 1, l), 3.
+§ 41 Abs. 1, l), 5.
 § 41 Abs. 1, n)
 § 41 Abs. 1, p)
 § 45 Abs. 1
@@ -1742,43 +1750,15 @@ Titel 3.4.7.
 § 60
 § 62
 § 63 Abs. 1
+§ 63 Abs. 2
+§ 64
+§ 65
 
 Beschluss
-06.05.2010
 30.09.1999
 30.09.1999
-
-Inkrafttreten
-28.11.2010
-01.01.2000
-01.01.2000
-
-Änderung
-aufgehoben
-unbekannt
-unbekannt
-
-GS Fundstelle
-GS 30, 739
-GS 26, 583, 585
-GS 26, 583, 585
-
 26.08.2010
-
-01.01.2011
-
-geändert
-
-GS 30, 745
-
 26.08.2010
-
-01.01.2011
-
-geändert
-
-GS 30, 745
-
 01.09.1994
 29.01.2009
 28.06.1990
@@ -1811,7 +1791,15 @@ GS 30, 745
 26.08.2010
 28.06.1990
 28.06.1990
+01.09.1994
+22.07.1940
+22.07.1940
 
+Inkrafttreten
+01.01.2000
+01.01.2000
+01.01.2011
+01.01.2011
 01.01.1995
 27.09.2009
 01.01.1991
@@ -1844,7 +1832,15 @@ GS 30, 745
 01.01.2011
 01.01.1991
 01.01.1991
+01.01.1995
+26.03.1941
+26.03.1941
 
+Änderung
+unbekannt
+unbekannt
+geändert
+geändert
 unbekannt
 aufgehoben
 geändert
@@ -1877,7 +1873,15 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 
+GS Fundstelle
+GS 26, 583, 585
+GS 26, 583, 585
+GS 30, 745
+GS 30, 745
 GS 24, 533
 GS 30, 277
 GS 24, 159
@@ -1910,14 +1914,14 @@ GS 24, 161
 GS 30, 749
 GS 24, 159
 GS 24, 161
+GS 24, 531
+GS 14, 379
+GS 14, 379
 
 27
 
 111.1
 Element
-§ 63 Abs. 2
-§ 64
-§ 65
 § 66
 § 67
 § 68
@@ -1945,6 +1949,8 @@ Titel 3.5.5.
 § 78 Abs. 1, b)
 § 78 Abs. 1, c)
 § 78 Abs. 1, c)
+§ 78 Abs. 2
+§ 78 Abs. 3
 § 78 Abs. 3
 § 78 Abs. 4
 § 78 Abs. 5
@@ -1959,9 +1965,6 @@ Titel 6.
 28
 
 Beschluss
-01.09.1994
-22.07.1940
-22.07.1940
 22.07.1940
 22.07.1940
 22.07.1940
@@ -1989,7 +1992,9 @@ Beschluss
 28.09.2006
 04.09.1980
 28.09.2006
+09.06.2013
 25.01.2001
+09.06.2013
 04.09.1980
 04.09.1980
 28.06.1990
@@ -2001,9 +2006,6 @@ Beschluss
 28.06.1990
 
 Inkrafttreten
-01.01.1995
-26.03.1941
-26.03.1941
 26.03.1941
 26.03.1941
 26.03.1941
@@ -2031,7 +2033,9 @@ Inkrafttreten
 30.06.2007
 01.01.1982
 17.06.2007
+15.06.2013
 01.01.2002
+15.06.2013
 01.01.1982
 01.01.1982
 01.01.1991
@@ -2043,9 +2047,6 @@ Inkrafttreten
 01.01.1991
 
 Änderung
-eingefügt
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2072,6 +2073,8 @@ geändert
 geändert
 geändert
 unbekannt
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -2085,9 +2088,6 @@ eingefügt
 eingefügt
 
 GS Fundstelle
-GS 24, 531
-GS 14, 379
-GS 14, 379
 GS 14, 379
 GS 14, 379
 GS 14, 379
@@ -2115,7 +2115,9 @@ GS 30, 749
 GS 29, 233
 GS 22, 91
 GS 29, 235
+GS 2013/023
 GS 27, 391
+GS 2013/023
 GS 22, 91
 GS 22, 91
 GS 24, 155
