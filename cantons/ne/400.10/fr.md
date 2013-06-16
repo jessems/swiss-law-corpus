@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.10"
 title: "Règlement général sur l'accueil des enfants"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/53681/fr"
+version: "2013-06-17"
+source: "https://www.lexfind.ch/tolv/53682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10098"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 général sur l'accueil des enfants (REGAE)
 
 Etat au
-er
-1 janvier 2012
+17 juin 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 316 du code civil suisse (CC), du 10 décembre 19071);
@@ -46,7 +45,7 @@ Autorités
 compétentes:
 1. Département
 
-Art. 2 Le Département de la santé et des affaires sociales exerce la
+Art. 26) Le Département de la justice, de la sécurité et des finances exerce la
 surveillance générale en matière de protection d'enfants pris en charge hors du
 milieu familial.
 
@@ -60,8 +59,6 @@ service) est l'organe d'exécution du département.
 Définitions
 
 Art. 4 On entend par:
-a) parents nourriciers: personnes qui offrent des places d'accueil avec
-hébergement chez elles, contre rémunération ou non;
 
 o
 
@@ -76,10 +73,15 @@ RSN 211.1
 RSN 152.150
 5)
 RSN 400.1
+6)
+Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat et A
+provisoire du 17 juin 2013 (FO 2013 N° 25) avec effet immédiat
 
 1
 
 400.10
+a) parents nourriciers: personnes qui offrent des places d'accueil avec
+hébergement chez elles, contre rémunération ou non;
 b) parents d'accueil de jour: personnes qui offrent des places d'accueil de jour
 chez elles contre rémunération;
 c) structure d'accueil parascolaire: institution qui accueille les enfants dès leur
@@ -120,20 +122,16 @@ a) les institutions d’enseignement public soumises à surveillance d’une aut
 autorité;
 b) les institutions spécialisées soumises à la loi sur l’aide financière aux
 établissements spécialisés pour enfants et adolescents du canton (LESEA),
-du 22 novembre 19676), et à la loi sur les mesures en faveur des invalides,
-du 11 décembre 19727);
+du 22 novembre 19677), et à la loi sur les mesures en faveur des invalides,
+du 11 décembre 19728);
 c) les organisations de jeunesse, notamment mouvement scout, unions
 chrétiennes de jeunes gens, organisations de vacances et de camps,
 mouvements de jeunesse des églises reconnues, clubs sportifs et culturels,
 groupements musicaux, ainsi que celles qui sont réservées exclusivement
 aux membres d’une association.
-2Les
 
-bâtiments abritant des camps et colonies de vacances ne sont pas
-soumis à autorisation.
-
-6)
 7)
+8)
 
 2
 
@@ -141,6 +139,10 @@ RSN 832.10
 RSN 820.221
 
 400.10
+2Les
+
+bâtiments abritant des camps et colonies de vacances ne sont pas
+soumis à autorisation.
 3Les institutions non soumises à autorisation, au sens du présent règlement,
 
 sont tenues de prendre toutes mesures utiles et nécessaires au respect et à la
@@ -213,14 +215,16 @@ en charge de jour non-ouvertes en continu doivent avoir une capacité d'accueil
 d'au moins 6 places pour des enfants âgés de 0 à 12 ans.
 
 Conditions
-Art. 15 1L’espace, la lumière et les équipements doivent être suffisants pour
-environnementales permettre aux enfants d’évoluer, aux parents d’être accueillis et au personnel
+Art. 15
+environnementales
 
-de travailler.
+1L’espace, la lumière et les équipements doivent être suffisants pour
 
 3
 
 400.10
+permettre aux enfants d’évoluer, aux parents d’être accueillis et au personnel
+de travailler.
 2Pour
 
 les enfants de moins de trois ans, un lieu de repos séparé doit être
@@ -291,10 +295,10 @@ Art. 20 En tout temps, au moins deux tiers du personnel travaillant
 directement avec les enfants dans les institutions de prise en charge de jour
 doivent être au bénéfice d’un diplôme d’éducatrice ou d’éducateur de
 l'enfance, d’un certificat fédéral de capacité d'assistant socio-éducatif ou
-d'assistante socio-éducative (CFC ASE) délivré par une école reconnue ou
-d’un titre jugé équivalent.
 
 400.10
+d'assistante socio-éducative (CFC ASE) délivré par une école reconnue ou
+d’un titre jugé équivalent.
 Formation du
 directeur ou de la
 directrice
@@ -378,7 +382,6 @@ d'accueil de jour ou l'organisme responsable du lieu d'accueil doivent, en tout
 temps, communiquer au service toute modification ayant une incidence sur
 l’autorisation telle que l’activité, l’organisation, le personnel et le nombre
 d'enfants.
-
 5
 
 400.10
@@ -438,10 +441,18 @@ structures
 d'accueil
 préscolaire
 
+6
+
 Art. 35 1Pour être subventionnées, les structures d'accueil préscolaire doivent
 accueillir les enfants au moins 11 heures par jour durant 240 jours par année
 civile.
+2
 
+Les structures d'accueil préscolaire doivent former des apprentis sous réserve
+des conditions fixées par l'ordonnance fédérale de formation ASE et par
+l'autorité cantonale compétente.
+
+400.10
 3. Conditions
 spécifiques aux
 structures
@@ -453,21 +464,10 @@ continu
 Art. 36 1Pour être subventionnées intégralement, les structures d'accueil
 parascolaire ouvertes en continu doivent accueillir les enfants au moins 11
 heures par jour ouvrable durant au moins 225 jours par année civile.
-
-6
-
-2
-
-Les structures d'accueil préscolaire doivent former des apprentis sous réserve
-des conditions fixées par l'ordonnance fédérale de formation ASE et par
-l'autorité cantonale compétente.
-
 2
 
 Si l'accueil est inférieur à 225 jours par année civile, la subvention est réduite
 proportionnellement.
-
-400.10
 3
 
 Les structures d'accueil parascolaire ouvertes en continu doivent former des
@@ -541,6 +541,9 @@ pour les
 structures d'accueil extrafamilial (ci-après: le fonds), dans les 3 mois qui
 suivent l'encaissement, déduction faite des frais administratifs.
 
+7
+
+400.10
 Réduction de la
 contribution
 
@@ -551,10 +554,6 @@ places d'accueil dans le canton.
 
 La réduction de la contribution au fonds ne peut être supérieure aux 100% de
 ladite contribution.
-
-7
-
-400.10
 3
 
 La demande de réduction est adressée au conseil de gestion du fonds
@@ -630,13 +629,13 @@ le mode de fréquentation de l'enfant, le barème et les plafonds
 mensuels s'appliquent comme suit, en pourcent du prix de référence de
 facturation:
 a) journée complète avec repas de midi, tarif à 100%;
+8
+
+400.10
 b) journée complète sans repas de midi, tarif à 85%;
 c) demi-journée avec repas de midi, tarif à 75%;
 d) demi-journée sans repas de midi, tarif à 60%;
 e) bloc-horaire de midi, tarif à 50%;
-8
-
-400.10
 f) bloc horaire du matin (avant l'école) ou bloc horaire de l'après-midi (après
 l'école), tarif à 30%;
 g) tarif-horaire, 17%.
@@ -706,15 +705,16 @@ barèmes
 Art. 56 1Les barèmes prévus pour chaque type d'accueil s'appliquent à
 chacun des enfants selon sa place dans la fratrie pour autant que chaque
 enfant soit accueilli en structure d'accueil préscolaire ou parascolaire.
+
+9
+
+400.10
 2
 
 Lorsque le premier enfant n'est plus accueilli en structure d'accueil, c'est l'ainé
 des enfants placés en structure d'accueil qui sera considéré comme le premier
 enfant.
 
-9
-
-400.10
 CHAPITRE 6
 Structures d'accueil extrafamilial
 Facturation du
@@ -773,27 +773,25 @@ Les textes suivants sont abrogés:
 
 a) règlement d'application de l'ordonnance réglant le placement d'enfants à
 des fins d'entretien et en vue d'adoption (RAOPEE), du 13 novembre
-20028);
+20029);
 b) règlement d'application de la loi sur les structures d'accueil de la petite
-enfance (RALSAPE), du 5 juin 20029);
-c) arrêté fixant le montant des subventions forfaitaires octroyées aux
-structures d'accueil de la petite enfance, du 27 mars 200610);
+enfance (RALSAPE), du 5 juin 200210);
 
-8)
-
-FO 2002 N° 87
-FO 2002 N° 42
-10)
-FO 2006 N° 24
 9)
+10)
 
 10
 
+FO 2002 N° 87
+FO 2002 N° 42
+
 400.10
+c) arrêté fixant le montant des subventions forfaitaires octroyées aux
+structures d'accueil de la petite enfance, du 27 mars 200611);
 d) arrêté fixant le prix de référence de la journée pour les structures d'accueil
-de la petite enfance, du 5 juin 200211);
+de la petite enfance, du 5 juin 200212);
 e) arrêté fixant le prix de référence de la journée pour les structures d'accueil
-parascolaire, du 10 janvier 201112).
+parascolaire, du 10 janvier 201113).
 Dispositions
 transitoires
 1. Subventionnement des
@@ -843,10 +841,12 @@ Le présent règlement sera publié dans la Feuille officielle et inséré au Re
 de la législation neuchâteloise.
 
 11)
-12)
 
+FO 2006 N° 24
 FO 2002 N° 42
+13)
 FO 2011 N° 2
+12)
 
 11
 
