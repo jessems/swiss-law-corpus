@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.105"
 title: "Arrêté fixant la procédure en matière de contestations relative à l'assurance-maladie sociale et aux assurances complémentaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57894/fr"
+version: "2013-06-17"
+source: "https://www.lexfind.ch/tolv/57896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10956"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ relative à l'assurance-maladie sociale et aux assurances
 complémentaires
 
 Etat au
-er
-1 janvier 2011
+17 juin 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -54,8 +53,8 @@ Autorités de
 recours
 
 Art. 25) 1Les décisions sur opposition rendues par le SAM peuvent faire l'objet
-d'un recours dans les trente jours auprès du Département de la santé et des
-affaires sociales, puis à la Cour de droit public.
+d'un recours dans les trente jours auprès du Département de l'économie, puis
+à la Cour de droit public.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
@@ -76,9 +75,10 @@ RS 961.01
 4)
 RSN 821.10
 5)
-Teneur selon A du 13 avril 2005 (FO 2005 N° 29), A du 24 mai 2006 (FO 2006 N° 39) et A
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 22 décembre 2010 (FO 2010 N° 51)
 er
-du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+avec effet au 1 janvier 2011 et A provisoire du 17 juin 2013 (FO 2013 N° 25) avec effet
+immédiat
 6)
 RSN 152.130
 
