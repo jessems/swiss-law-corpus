@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convenzione del 26 settembre 1986 relativa all'assistenza in caso di incidente nucleare o di situazione di emergenza radiologica"
 lang: "it"
-version: "2010-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20100415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20100415-it-pdf-a.pdf"
+version: "2013-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20130619/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20130619-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 3 marzo 19882
 Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
 Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 15 aprile 2010)
+(Stato 19 giugno 2013)
 
 Gli Stati Parte alla presente Convenzione,
 essendo a conoscenza che in un certo numero di Stati vengono svolte attività
@@ -34,7 +34,7 @@ radiologica, al fine di attenuarne le conseguenze;
 vista l’utilità delle intese bilaterali e multilaterali sulla mutua assistenza in questo
 settore;
 prendendo atto delle attività dell’Agenzia Internazionale dell’Energia Atomica
-relative all’elaborazione di direttive sulle intese per la mutua assistenza di emergenza in caso di incidente nucleare o di situazione di emergenza radiologica;
+relative all’elaborazione di direttive sulle intese per la mutua assistenza di emergenza in caso di incidente nucleare o di situazione di emergenza radiologica,
 hanno convenuto quanto segue:
 Art. 1
 
@@ -584,7 +584,7 @@ Adottata dalla Conferenza generale dell’Agenzia Internazionale dell’Energia 
 
 Energia
 
-Campo d'applicazione il 15 aprile 20103
+Campo d’applicazione il 19 giugno 20133
 Stati partecipanti
 
 Ratifica
@@ -592,7 +592,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
 Albania
 Algeria*
@@ -606,6 +606,7 @@ Belarus*
 Belgio
 Bolivia*
 Bosnia e Erzegovina
+Botswana
 Brasile
 Bulgaria
 Camerun
@@ -614,14 +615,14 @@ Ceca, Repubblica
 Cile
 Cina*
 Cipro
-Colombia
-Comunità Europea dell'Energia
+Colombia*
+Comunità Europea dell’Energia
 Atomica (CEEA/EURATOM)*
 Corea (Sud)*
 Costa Rica
 Croazia
 Cuba*
-Danimarca
+Danimarca* a
 Egitto*
 El Salvador*
 Emirati Arabi Uniti*
@@ -642,6 +643,7 @@ Francia*
 4 gennaio
 22 agosto
 30 giugno
+11 novembre
 4 dicembre
 24 febbraio
 17 gennaio
@@ -651,7 +653,6 @@ Francia*
 10 settembre
 4 gennaio
 23 giugno
-14 novembre
 
 2003 A
 2004
@@ -665,6 +666,7 @@ Francia*
 1999
 2003 A
 1998 S
+2011 A
 1990
 1988
 2006
@@ -674,7 +676,6 @@ Francia*
 1987
 1989 A
 2005 A
-2006 A
 
 31 maggio
 15 febbraio
@@ -688,6 +689,7 @@ Francia*
 4 febbraio
 21 settembre
 1° marzo
+11 dicembre
 4 gennaio
 26 marzo
 16 febbraio
@@ -697,7 +699,6 @@ Francia*
 11 ottobre
 4 febbraio
 23 luglio
-14 dicembre
 
 2003
 2004
@@ -711,6 +712,7 @@ Francia*
 1999
 2003
 1992
+2011
 1991
 1988
 2006
@@ -720,8 +722,8 @@ Francia*
 1987
 1989
 2005
-2006
 
+14 novembre
 8 giugno
 16 settembre
 29 settembre
@@ -735,6 +737,7 @@ Francia*
 27 novembre
 6 marzo
 
+2006 A
 1990 A
 1991
 1992 S
@@ -748,6 +751,7 @@ Francia*
 1990
 1989
 
+14 dicembre
 9 luglio
 17 ottobre
 8 ottobre
@@ -761,6 +765,7 @@ Francia*
 28 dicembre
 6 aprile
 
+2006
 1990
 1991
 1991
@@ -780,8 +785,10 @@ Francia*
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631 e
+2013 2311.
+Una versione del campo d’applicazione aggiornata è pubblicata sul Sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.732.321.2
 
@@ -795,7 +802,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
 Gabon
 19 febbraio
@@ -805,7 +812,7 @@ Giappone*
 9 giugno
 Giordania
 11 dicembre
-Grecia
+Grecia*
 6 giugno
 Guatemala
 8 agosto
@@ -825,8 +832,12 @@ Israele*
 25 maggio
 Italia*
 25 ottobre
+Kazakistan
+10 marzo
 Kuwait
 13 maggio
+Laos
+10 maggio
 Lettonia
 28 dicembre
 Libano
@@ -847,6 +858,8 @@ Mali
 1° ottobre
 Marocco
 7 ottobre
+Mauritania
+19 settembre
 Maurizio*
 17 agosto
 Messico
@@ -872,7 +885,6 @@ Nuova Zelanda*
 Oman*
 9 luglio
 Organizzazione delle Nazioni Unite 19 ottobre
-per l'Alimentazione e l'Agricoltura (FAO)*
 
 Entrata in vigore
 
@@ -890,7 +902,9 @@ Entrata in vigore
 2006
 1989
 1990
+2010 A
 2003 A
+2013 A
 1992 A
 1997
 1990 A
@@ -901,6 +915,7 @@ Entrata in vigore
 1987 F
 2007
 1993
+2011 A
 1992 A
 1988
 1998 A
@@ -929,17 +944,20 @@ Entrata in vigore
 26 febbraio
 25 giugno
 25 novembre
+9 aprile
 13 giugno
+9 giugno
 28 gennaio
 18 maggio
 28 luglio
 20 maggio
-22 settembre
+22 ottobre
 27 ottobre
 17 novembre
 2 ottobre
 31 ottobre
 7 novembre
+19 ottobre
 17 settembre
 10 giugno
 7 giugno
@@ -968,7 +986,9 @@ Entrata in vigore
 2006
 1989
 1990
+2010
 2003
+2013
 1993
 1997
 1990
@@ -979,6 +999,7 @@ Entrata in vigore
 1987
 2007
 1993
+2011
 1992
 1988
 1998
@@ -992,29 +1013,27 @@ Entrata in vigore
 1987
 2009
 1990
-
 13
 
 0.732.321.2
 
-Energia
-
 Stati partecipanti
 
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva
-di ratificazione (F)
-
+per l’Alimentazione e
+l’Agricoltura (FAO)*
 Organizzazione Meteorologica
 Mondiale (OMM)*
 Organizzazione mondiale della
 sanità (OMS)*
-Paesi Bassi
+Paesi Bassi*
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan*
 Panama
+Paraguay
 Perù*
 Polonia
 Portogallo
@@ -1034,6 +1053,7 @@ Stati Uniti*
 Sudafrica*
 Svezia*
 Svizzera
+Tagikistan
 Tanzania
 Thailandia*
 Tunisia
@@ -1041,7 +1061,18 @@ Turchia*
 Ucraina*
 Ungheria
 Uruguay
-Vietnam*
+14
+
+Energia
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratifica (F)
+
+Entrata in vigore
 
 17 aprile
 
@@ -1052,16 +1083,30 @@ Vietnam*
 1990
 
 10 agosto
+23 settembre
+23 settembre
+10 ottobre
 
 1988 A
+1991
+1991
+2010
 
 10 settembre
+24 ottobre
+24 ottobre
+10 ottobre
 
 1988
+1991
+1991
+2010
 
-23 settembre
+10 ottobre
+10 ottobre
 11 settembre
 1° aprile
+6 febbraio
 17 luglio
 24 marzo
 23 ottobre
@@ -1081,6 +1126,7 @@ Vietnam*
 10 agosto
 24 giugno
 31 maggio
+23 settembre
 27 gennaio
 21 marzo
 24 febbraio
@@ -1088,11 +1134,12 @@ Vietnam*
 26 gennaio
 10 marzo
 21 dicembre
-29 settembre
 
-1991
+2010
+2010
 1989 A
 1999
+2013
 1995 A
 1988
 2003
@@ -1112,6 +1159,7 @@ Vietnam*
 1987
 1992
 1988
+2011 A
 2005 A
 1989
 1989
@@ -1119,11 +1167,12 @@ Vietnam*
 1987
 1987
 1989 A
-1987 A
 
-24 ottobre
+10 ottobre
+10 ottobre
 12 ottobre
 2 maggio
+8 marzo
 17 agosto
 24 aprile
 23 novembre
@@ -1143,6 +1192,7 @@ Vietnam*
 10 settembre
 25 luglio
 1° luglio
+23 ottobre
 26 febbraio
 21 aprile
 27 marzo
@@ -1150,11 +1200,12 @@ Vietnam*
 26 febbraio
 10 aprile
 21 gennaio
-30 ottobre
 
-1991
+2010
+2010
 1989
 1999
+2013
 1995
 1988
 2003
@@ -1174,6 +1225,7 @@ Vietnam*
 1987
 1992
 1988
+2011
 2005
 1989
 1989
@@ -1181,16 +1233,48 @@ Vietnam*
 1987
 1987
 1990
-1987
+
+0.732.321.2
+
+Assistenza in caso di incidente nucleare o di situazione
+di emergenza radiologica. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratifica (F)
+
+Vietnam*
+
+29 settembre
 
 *
 
-14
+a
 
 Entrata in vigore
 
+1987 A
+
+30 ottobre
+
+1987
+
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
-consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA):
-www.iaea.org (http://ola.iaea.org/OLA) oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA)
+www.iaea.org/Publications/Documents/Conventions/ oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non si applica alle Isole Faeroer e alla Groenlandia.
+
+15
+
+0.732.321.2
+
+16
+
+Energia
