@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 09.04"
 title: "Règlement sur le service de protection de l’adulte"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/179246/fr"
+version: "2013-06-19"
+source: "https://www.lexfind.ch/tolv/179247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31787"
 format: "pdf"
 ---
@@ -22,19 +22,22 @@ du 9 avril 2008
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les titres dizième, onzième et douzième du code civil suisse, du 10 décembre 1907,
 arrête :
-Art. 1 Service de protection de l’adulte (2)
-1 Il est institué un service de protection de l’adulte (2) (ci-après : service), dépendant du département de la solidarité et de l'emploi.
-2 Les collaborateurs du service peuvent être nommés par le Tribunal tutélaire en qualité de tuteurs ou de curateurs.
-3 Les collaborateurs nommés par le Tribunal tutélaire ne peuvent exciper des causes de dispense prévues par l'article 383 du code civil suisse.
-Art. 2 Compétences
-Le service exécute les mandats conformément aux dispositions des articles 360 et suivants du code civil suisse. Il en rend compte au Tribunal tutélaire en application de l'article 423 du
-code civil suisse.
-Art. 2A (1) Affiliation en matière d’assurance obligatoire des soins des personnes qui font l'objet d'un mandat tutélaire confié au service (2)
-Le service s’assure que les affiliations des personnes qui font l'objet d'un mandat tutélaire qui lui est confié soient réparties entre les assureurs-maladie selon des critères fixés par le
-service de l’assurance-maladie. Ces critères garantissent une répartition équitable et le respect du principe de neutralité concurrentielle de l’Etat.
-Art. 3 Responsabilité
-1 La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est applicable aux actes effectués par les collaborateurs du service en exécution de leur mission.
-2 Le principe et l'étendue de la responsabilité s'apprécient au regard des règles posées par les articles 360 et suivants du code civil suisse.
+Art. 1 (3) Service de protection de l’adulte
+1 Le service de protection de l'adulte (ci-après : service) dépend du département de la solidarité et de l'emploi.
+2 Les collaborateurs du service peuvent être nommés par le Tribunal de protection de l'adulte et de l'enfant en qualité de curateurs officiels, conformément à l'article 85 de la loi
+d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.
+3 Les collaborateurs du service ont l'obligation d'accepter les mandats qui leur sont confiés par le Tribunal de protection de l'adulte et de l'enfant.
+Art. 2 (3) Compétences
+Les collaborateurs du service exécutent les mandats conformément aux dispositions des titres onzième et douzième du code civil suisse et aux directives internes. Ils en rendent
+compte au Tribunal de protection de l'adulte et de l'enfant en application des articles 410 et 411 du code civil suisse.
+Art. 2A (3) Affiliation en matière d'assurance obligatoire des soins des personnes qui font l'objet d'un mandat de curatelle confié au service
+Le service s'assure que les affiliations des personnes qui font l'objet d'un mandat de curatelle qui implique un pouvoir de représentation en matière d'assurance-maladie sont réparties
+entre les assureurs-maladie selon des critères fixés par le service de l'assurance-maladie. Ces critères garantissent une répartition équitable et le respect du principe de neutralité
+concurrentielle de l'Etat.
+Art. 3 (3) Responsabilité
+1 La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est applicable aux actes professionnels effectués par les collaborateurs du service.
+2 Lorsque les collaborateurs du service agissent dans le cadre de l'exécution d'un mandat de curatelle, le principe et l'étendue de la responsabilité s'apprécient au regard des règles
+posées par les articles 454 et suivants du code civil suisse et de l'article 92 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.
 Art. 4 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -60,7 +63,12 @@ Entrée en vigueur
 15.02.2012
 01.05.2013
 
+12.06.2013
+
+19.06.2013
+
 Modifications :
 1. n. : 2A
 2. n.t. : intitulé du règlement;
 Remplacement de « service des tutelles d'adultes » par « service de protection de l’adulte » : 1 (note), 1/1, 2A (note)
+3. n.t. : 1, 2, 2A, 3
