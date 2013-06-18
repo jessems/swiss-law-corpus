@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.24"
 title: "Règlement relatif au contrôle sanitaire des piscines et bains publics"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/172404/fr"
+version: "2013-06-19"
+source: "https://www.lexfind.ch/tolv/172405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31142"
 format: "pdf"
 ---
@@ -85,43 +85,12 @@ d) toute remarque pouvant intéresser les fonctionnaires chargés du contrôle s
 Art. 10 Frais
 Les frais de contrôle et d’analyses prévus aux articles 5 et 7 ainsi que les frais de désinfection et des autres mesures prises suite à l’application de l’article 8 sont à la charge de
 l’établissement en cause.
-Art. 11 Exigences de qualité
-Les exigences de qualité physico-chimique et bactériologique requises pour l’eau des piscines sont les suivantes :
-A. Exigences physico-chimiques
-Déchets : absence de déchets visibles.
-Couleur : l’eau ne doit pas présenter de coloration visible.
-Turbidité visuelle : l’eau doit être suffisamment limpide pour que le fond du bassin soit visible de tous les points de son pourtour.
-Valeur de pH : 7,3 à 7,8; exceptionnellement 8.
-
-Teneur résiduelle en produit désinfectant :
-1° Chlore : la teneur en chlore, en relation avec la valeur pH de l’eau de la piscine, doit se situer dans les limites indiquées ci-après :
-Limites pour l’eau du bassin
-pH
-
-de 7,3 à 7,7
-
-de 7,7 à 8,0
-
-Chlore actif libre
-
-de 0,2 à 0,5 mg/l
-
-de 0,3 à 0,5 mg/l
-
-Dans les piscines de plein air, le matin de bonne heure, une teneur de chlore allant jusqu’à 0,8 mg/l de chlore actif libre est admissible si les conditions météorologiques et
-l’affluence probable de baigneurs le justifient.
-Dans les bassins chauffés au-delà de 30°C et équipés de systèmes de massage, la teneur en chlore libre doit être comprise entre 0,7 mg/l et 1,0 mg/l.
-2° Bioxyde de chlore : la teneur en bioxyde de chlore de l’eau du bassin doit se situer entre 0,05 et 0,10 mg ClO2/l, ce qui correspond à 0,13 et 0,26 mg chlore actif/l,
-3° brome : la teneur en brome de l’eau du bassin doit se situer entre 0,5 et 0,8 mg Br2/l,
-4° ozone : la teneur en ozone de l’eau du bassin doit atteindre au maximum 0,02 mg 03/l,
-5° composés organiques chloro-bromés : la teneur en composés organiques chloro-bromés dans l’eau du bassin doit se situer entre 0,5 et 1,0 mg/l, calculée comme pour du
-brome actif libre.
-B. Exigences bactériologiques
-Germes totaux : nombre de colonies dans 1 ml, inférieur ou égal à 1000 après 3 jours d’incubation à 30°C.
-Familles des entérobactéries : Coliformes (germes lactose positifs) : nombre de colonies inférieur ou égal à 10/100 ml. Escherichia coli : nombre de colonies égal à 0/100 ml.
+Art. 11(8) Exigences de qualité de l'eau
+La qualité de l'eau des piscines doit correspondre aux exigences fixées dans la norme SIA 385/9, édition 2011.
 
 Chapitre III Contrôle des bains publics
 Art. 12 Contrôles et prélèvements
+
 1 En ce qui concerne les établissements et emplacements de bains publics, le service de l'écologie de l'eau procède à des contrôles et à des prélèvements quand et aussi souvent qu'il
 le juge nécessaire.(4)
 2 Les prélèvements sont soumis à des analyses microbiologiques. Si le service de l'écologie de l'eau le juge nécessaire, des analyses physico-chimiques peuvent être effectuées.
@@ -171,6 +140,7 @@ Entrée en vigueur
 n.t. : 1°cons., 2°cons., 1/4f, 1/4g, 3, 4, 5/1, 5/2, 6, 7/1, 8 (note), 8/2 phr. 1, 9, 16/2;
 a. : 17
 7. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 7/2
+8. n.t. : 11
 
 22.12.1993
 28.02.2006
@@ -187,7 +157,9 @@ a. : 17
 01.01.2012
 
 24.04.2013
+12.06.2013
 
 01.05.2013
+19.06.2013
 
 Modifications :
