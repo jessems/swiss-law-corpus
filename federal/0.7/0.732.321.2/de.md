@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Übereinkommen vom 26. September 1986 über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen"
 lang: "de"
-version: "2010-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20100415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20100415-de-pdf-a.pdf"
+version: "2013-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20130619/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20130619-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 15. April 2010)
+(Stand am 19. Juni 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in dem Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt werden,
@@ -563,7 +563,7 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 Energie
 
-Geltungsbereich am 15. April 20103
+Geltungsbereich am 19. Juni 20133
 Vertragsstaaten
 
 Ratifikation
@@ -594,6 +594,8 @@ Bolivien*
 22. August
 Bosnien und Herzegowina
 30. Juni
+Botsuana
+11. November
 Brasilien
 4. Dezember
 Bulgarien
@@ -604,7 +606,7 @@ China*
 10. September
 Costa Rica
 16. September
-Dänemark
+Dänemark* a
 26. September
 Deutschland*
 14. September
@@ -623,7 +625,7 @@ Frankreich*
 6. März
 Gabun
 19. Februar
-Griechenland
+Griechenland*
 6. Juni
 Guatemala
 8. August
@@ -637,8 +639,7 @@ Iran*
 9. Oktober
 Irland*
 13. September
-Island
-27. Januar
+
 3
 
 12
@@ -656,6 +657,7 @@ Inkrafttreten
 1999
 2003 B
 1998 N
+2011 B
 1990
 1988
 2004
@@ -685,6 +687,7 @@ Inkrafttreten
 21. September 2003
 1. März
 1992
+11. Dezember 2011
 4. Januar
 1991
 26. März
@@ -720,7 +723,6 @@ Inkrafttreten
 1988
 2000
 1991
-2006
 
 19. November 1990
 6. April
@@ -738,11 +740,9 @@ Inkrafttreten
 9. November 2000
 14. Oktober
 1991
-26. Februar
-2006
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631 und
+2013 2311. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
 
@@ -754,110 +754,107 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Island
+27. Januar
 Israel*
-Italien*
-Japan*
-Jordanien
-Kamerun
-Kanada*
-Katar
-Kolumbien
-Korea (Süd-)*
-Kroatien
-Kuba*
-Kuwait
-Lettland
-Libanon
-Libyen
-Liechtenstein
-Litauen
-Luxemburg
-Malaysia*
-Mali
-Marokko
-Mauritius*
-Mazedonien
-Mexiko
-Moldau
-Monaco*
-Mongolei
-Montenegro
-Mosambik
-Neuseeland*
-Nicaragua*
-Niederlande
-Nigeria
-Norwegen*
-Oman*
-Österreich*
-Pakistan*
-Panama
-Peru*
-Philippinen
-Polen
-Portugal
-Rumänien*
-
 25. Mai
+Italien*
 25. Oktober
+Japan*
 9. Juni
+Jordanien
 11. Dezember
+Kamerun
 17. Januar
+Kanada*
 12. August
+Kasachstan
+10. März
+Katar
 4. November
+Kolumbien*
 23. Juni
+Korea (Süd-)*
 8. Juni
+Kroatien
 29. September
+Kuba*
 8. Januar
+Kuwait
 13. Mai
-28. Dezember
-17. April
-27. Juni
-19. April
-21. September
-26. September
-1. September
-1. Oktober
-7. Oktober
-17. August
-20. September
+Laos
 10. Mai
-7. Mai
-19. Juli
-11. Juni
-21. März
-30. Oktober
-11. März
-11. November
-23. September
-10. August
+Lettland
+28. Dezember
+Libanon
+17. April
+Libyen
+27. Juni
+Liechtenstein
+19. April
+Litauen
+21. September
+Luxemburg
 26. September
-9. Juli
-21. November
-11. September
-1. April
-17. Juli
-5. Mai
-24. März
-23. Oktober
-12. Juni
+Malaysia*
+1. September
+Mali
+1. Oktober
+Marokko
+7. Oktober
+Mauretanien
+19. September
+Mauritius*
+17. August
+Mazedonien
+20. September
+Mexiko
+10. Mai
+Moldau
+7. Mai
+Monaco*
+19. Juli
+Mongolei
+11. Juni
+Montenegro
+21. März
+Mosambik
+30. Oktober
+Neuseeland*
+11. März
+Nicaragua*
+11. November
+Niederlande*
+23. September
+Aruba
+23. September
+Curaçao
+10. Oktober
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+10. Oktober
+Sint Maarten
+10. Oktober
 
 0.732.321.2
 
 Inkrafttreten
 
+2006
 1989
 1990
 1987
 1987
 2006
 2002
+2010 B
 2005 B
 2005 B
 1990 B
 1992 N
 1991
 2003 B
+2013 B
 1992 B
 1997
 1990 B
@@ -867,6 +864,7 @@ Inkrafttreten
 1987 U
 2007
 1993
+2011 B
 1992 B
 1996 N
 1988
@@ -878,18 +876,11 @@ Inkrafttreten
 1987 B
 1993 B
 1991
-1990
-1986 U
-2009 B
-1989
-1989 B
-1999
-1995 B
-1997 B
-1988
-2003
-1990 B
+1991
+2010
 
+26. Februar
+2006
 25. Juni
 1989
 25. November 1990
@@ -900,6 +891,8 @@ Inkrafttreten
 16. Februar
 2006
 12. September 2002
+9. April
+2010
 4. Dezember 2005
 23. Juli
 2005
@@ -911,6 +904,8 @@ Inkrafttreten
 1991
 13. Juni
 2003
+9. Juni
+2013
 28. Januar
 1993
 18. Mai
@@ -919,7 +914,8 @@ Inkrafttreten
 1990
 20. Mai
 1994
-22. September 2000
+22. Oktober
+2000
 27. Oktober
 2000
 2. Oktober
@@ -927,6 +923,8 @@ Inkrafttreten
 31. Oktober
 2007
 7. November 1993
+19. Oktober
+2011
 17. September 1992
 17. November 1991
 10. Juni
@@ -945,25 +943,20 @@ Inkrafttreten
 12. Dezember 1993
 24. Oktober
 1991
-10. September 1990
-26. Februar
-1987
-8. August
-2009
-22. Dezember 1989
-12. Oktober
-1989
-2. Mai
-1999
-17. August
-1995
-5. Juni
-1997
-24. April
-1988
-23. November 2003
-13. Juli
-1990
+24. Oktober
+1991
+10. Oktober
+2010
+
+2010
+2010
+
+10. Oktober
+10. Oktober
+
+2010
+2010
+
 13
 
 0.732.321.2
@@ -978,6 +971,18 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Nigeria
+Norwegen*
+Oman*
+Österreich*
+Pakistan*
+Panama
+Paraguay
+Peru*
+Philippinen
+Polen
+Portugal
+Rumänien*
 Russland*
 Saudi-Arabien*
 Schweden*
@@ -991,6 +996,7 @@ Spanien*
 Sri Lanka*
 St. Vincent und die Grenadinen
 Südafrika*
+Tadschikistan
 Tansania
 Thailand*
 Tschechische Republik
@@ -1005,10 +1011,19 @@ Vereinigtes Königreich*
 Vietnam*
 Weltgesundheitsorganisation
 (WHO)*
-Weltorganisation für
-Meteorologie (WMO)*
-Zypern
 
+10. August
+26. September
+9. Juli
+21. November
+11. September
+1. April
+6. Februar
+17. Juli
+5. Mai
+24. März
+23. Oktober
+12. Juni
 23. Dezember
 3. November
 24. Juni
@@ -1022,6 +1037,7 @@ Zypern
 11. Januar
 18. September
 10. August
+23. September
 27. Januar
 21. März
 24. März
@@ -1035,6 +1051,18 @@ Zypern
 9. Februar
 29. September
 
+1990
+1986 U
+2009 B
+1989
+1989 B
+1999
+2013
+1995 B
+1997 B
+1988
+2003
+1990 B
 1986
 1989 B
 1992
@@ -1048,6 +1076,7 @@ Zypern
 1991 B
 2001 B
 1987
+2011 B
 2005 B
 1989
 1993 N
@@ -1061,6 +1090,27 @@ Zypern
 1990
 1987 B
 
+10. September 1990
+26. Februar
+1987
+8. August
+2009
+22. Dezember 1989
+12. Oktober
+1989
+2. Mai
+1999
+8. März
+2013
+17. August
+1995
+5. Juni
+1997
+24. April
+1988
+23. November 2003
+13. Juli
+1990
 26. Februar
 1987
 4. Dezember 1989
@@ -1085,6 +1135,8 @@ Zypern
 19. Oktober
 2001
 10. September 1987
+23. Oktober
+2011
 26. Februar
 2005
 21. April
@@ -1115,8 +1167,33 @@ Zypern
 
 10. September 1988
 
+14
+
+Inkrafttreten
+
+Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
+
+Vertragsstaaten
+
+Weltorganisation für
+Meteorologie (WMO)*
+Zypern
+*
+
+a
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
 17. April
 4. Januar
+
+0.732.321.2
+
+Inkrafttreten
 
 1990 B
 1989 B
@@ -1124,16 +1201,20 @@ Zypern
 18. Mai
 4. Februar
 
-*
-
-14
-
-Inkrafttreten
-
 1990
 1989
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische
-Text kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA):
-www.iaea.org (http://ola.iaea.org/OLA) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA)
+www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen gilt nicht für die Färöer und Grönland.
+
+15
+
+0.732.321.2
+
+16
+
+Energie

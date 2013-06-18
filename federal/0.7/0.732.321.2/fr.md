@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convention du 26 septembre 1986 sur l'assistance en cas d'accident nucléaire ou de situation d'urgence radiologique"
 lang: "fr"
-version: "2010-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20100415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20100415-fr-pdf-a.pdf"
+version: "2013-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20130619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20130619-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 3 mars 19881
 Instrument de ratification déposé par la Suisse le 31 mai 1988
 Entrée en vigueur pour la Suisse le 1er juillet 1988
 
-(Etat le 15
+(Etat le 19
 
-avril 2010)
+juin 2013)
 
 Les Etats Parties à la présente Convention,
 sachant que des activités nucléaires sont menées dans un certain nombre d’Etats,
@@ -97,7 +97,7 @@ d’urgence radiologique:
 2
 
 Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique – conv.
+ou de situation d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -223,7 +223,7 @@ convenue.
 4
 
 Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique – conv.
+ou de situation d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -337,7 +337,7 @@ l’objet d’une notification, ainsi que du matériel et des biens utilisés po
 6
 
 Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique – conv.
+ou de situation d’urgence radiologique. Conv.
 
 Art. 10
 
@@ -369,9 +369,9 @@ judiciaires mentionnées à l’al. b);
 d)
 
 verse une réparation à la partie qui fournit l’assistance ou aux personnes
-physiques ou morales agissant pour son compte en cas
+physiques ou morales agissant pour son compte en cas:
 i) de décès ou blessure de membres du personnel de la partie qui fournit
-l’assistance, ou de personnes physiques agissant pour son compte;
+l’assistance, ou de personnes physiques agissant pour son compte,
 ii) de perte de matériel ou de matériaux durables utilisés pour fournir
 l’assistance, ou de dommage à ceux-ci;
 sauf en cas de faute intentionnelle de ceux qui ont causé le décès, la blessure,
@@ -450,7 +450,7 @@ douze mois, si celle-ci est plus longue.
 8
 
 Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique – conv.
+ou de situation d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -464,15 +464,15 @@ Etat trente jours après la date à laquelle le consentement a été exprimé.
 5. a)
 
 la présente Convention est ouverte, conformément aux dispositions du présent article, à l’adhésion des organisations internationales et des organisations d’intégration régionale constituées par des Etats souverains, qui sont
-habilitées à négocier, conclure et appliquer des accords internationaux relatifs aux questions couvertes par la présente Convention.
+habilitées à négocier, conclure et appliquer des accords internationaux relatifs aux questions couvertes par la présente Convention;
 
 b)
 
-pour les questions qui relèvent de leur compétence, ces organisations, agissant pour leur propre compte, exercent les droits et remplissent les obligations que la présente Convention attribue aux Etats Parties.
+pour les questions qui relèvent de leur compétence, ces organisations, agissant pour leur propre compte, exercent les droits et remplissent les obligations que la présente Convention attribue aux Etats Parties;
 
 c)
 
-lorsqu’elle dépose son instrument d’adhésion, une telle organisation communique au dépositaire une déclaration indiquant l’étendue de sa compétence pour ce qui est des questions couvertes par la présente Convention.
+lorsqu’elle dépose son instrument d’adhésion, une telle organisation communique au dépositaire une déclaration indiquant l’étendue de sa compétence pour ce qui est des questions couvertes par la présente Convention;
 
 d)
 
@@ -560,7 +560,7 @@ certifiées aux Etats Parties et à tous les autres Etats.
 10
 
 Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique – conv.
+ou de situation d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -575,7 +575,7 @@ quatre-vingt-six.
 
 Energie
 
-Champ d’application le 15 avril 20102
+Champ d’application le 19 juin 20132
 Etats parties
 
 Ratification
@@ -600,6 +600,7 @@ Bélarus*
 Belgique
 Bolivie*
 Bosnie et Herzégovine
+Botswana
 Brésil
 Bulgarie
 Cameroun
@@ -607,21 +608,19 @@ Canada*
 Chili
 Chine*
 Chypre
-Colombie
+Colombie*
 Communauté européenne de
 l’énergie atomique
-(CEEA/EURATOM) *
+(CEEA/EURATOM)*
 Corée (Sud)*
 Costa Rica
 Croatie
 Cuba*
-Danemark
+Danemark* a
 Egypte*
 El Salvador*
 Emirats arabes unis*
 Espagne*
-Estonie
-Etats-Unis*
 
 10 août
 30 avril
@@ -637,6 +636,7 @@ Etats-Unis*
 4 janvier
 22 août
 30 juin
+11 novembre
 4 décembre
 24 février
 17 janvier
@@ -645,12 +645,6 @@ Etats-Unis*
 10 septembre
 4 janvier
 23 juin
-
-2
-
-12
-
-Entrée en vigueur
 
 1987
 2003 A
@@ -666,6 +660,7 @@ Entrée en vigueur
 1999
 2003 A
 1998 S
+2011 A
 1990
 1988
 2006
@@ -689,6 +684,7 @@ Entrée en vigueur
 4 février
 21 septembre
 1er mars
+11 décembre
 4 janvier
 26 mars
 16 février
@@ -712,6 +708,7 @@ Entrée en vigueur
 1999
 2003
 1992
+2011
 1991
 1988
 2006
@@ -721,24 +718,27 @@ Entrée en vigueur
 1989
 2005
 
-14 novembre 2006 A
+14 novembre
 8 juin
-1990 A
-16 septembre 1991
-29 septembre 1992 S
+16 septembre
+29 septembre
 8 janvier
-1991
-26 septembre 2008
+26 septembre
 17 octobre
-1988
 28 juillet
-2005 A
 2 octobre
+13 septembre
+
+2006 A
+1990 A
+1991
+1992 S
+1991
+2008
+1988
+2005 A
 1987 A
-13 septembre 1989
-9 mai
-1994 A
-19 septembre 1988
+1989
 
 14 décembre
 9 juillet
@@ -750,8 +750,6 @@ Entrée en vigueur
 27 août
 2 novembre
 14 octobre
-9 juin
-20 octobre
 
 2006
 1990
@@ -763,14 +761,20 @@ Entrée en vigueur
 2005
 1987
 1989
-1994
-1988
 
+2
+
+12
+
+Entrée en vigueur
+
+RO 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631,
+2013 2311.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique – conv.
+ou de situation d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -786,10 +790,12 @@ réserve de ratification
 
 Entrée en vigueur
 
+Estonie
+Etats-Unis*
 Finlande*
 France*
 Gabon
-Grèce
+Grèce*
 Guatemala
 Hongrie
 Inde*
@@ -802,7 +808,9 @@ Israël*
 Italie*
 Japon*
 Jordanie
+Kazakhstan
 Koweït
+Laos
 Lettonie
 Liban
 Libye
@@ -814,6 +822,7 @@ Malaisie*
 Mali
 Maroc
 Maurice*
+Mauritanie
 Mexique
 Moldova
 Monaco*
@@ -822,10 +831,10 @@ Monténégro
 Mozambique
 Nicaragua*
 Nigéria
-Norvège*
-Nouvelle-Zélande*
-Oman*
 
+9 mai
+1994 A
+19 septembre 1988
 27 novembre 1990
 6 mars
 1989
@@ -854,8 +863,12 @@ Oman*
 9 juin
 1987
 11 décembre 1987
+10 mars
+2010 A
 13 mai
 2003 A
+10 mai
+2013 A
 28 décembre 1992 A
 17 avril
 1997
@@ -873,6 +886,7 @@ Oman*
 1993
 17 août
 1992 A
+19 septembre 2011 A
 10 mai
 1988
 7 mai
@@ -888,12 +902,9 @@ Oman*
 11 novembre 1993 A
 10 août
 1990
-26 septembre 1986 Si
-11 mars
-1987 A
-9 juillet
-2009 A
 
+9 juin
+20 octobre
 28 décembre
 6 avril
 20 mars
@@ -910,18 +921,21 @@ Oman*
 25 novembre
 10 juillet
 11 janvier
+9 avril
 13 juin
+9 juin
 28 janvier
 18 mai
 28 juillet
 20 mai
-22 septembre
+22 octobre
 27 octobre
 17 novembre
 2 octobre
 31 octobre
 7 novembre
 17 septembre
+19 octobre
 10 juin
 7 juin
 19 août
@@ -930,10 +944,9 @@ Oman*
 29 novembre
 12 décembre
 10 septembre
-26 février
-11 avril
-8 août
 
+1994
+1988
 1990
 1989
 2008
@@ -950,7 +963,9 @@ Oman*
 1990
 1987
 1988
+2010
 2003
+2013
 1993
 1997
 1990
@@ -962,6 +977,7 @@ Oman*
 2007
 1993
 1992
+2011
 1988
 1998
 1989
@@ -970,16 +986,25 @@ Oman*
 2009
 1993
 1990
-1987
-1987
-2009
-
 13
 
 0.732.321.2
 
+Energie
+
 Etats parties
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Norvège*
+Nouvelle-Zélande*
+Oman*
 Organisation des Nations Unies
 pour l’alimentation et
 l’agriculture (FAO)*
@@ -989,7 +1014,13 @@ Organisation mondiale de la santé
 (OMS)*
 Pakistan*
 Panama
-Pays-Bas
+Paraguay
+Pays-Bas*
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou*
 Philippines
 Pologne
@@ -1008,28 +1039,27 @@ Slovénie
 Sri Lanka*
 Suède*
 Suisse
+Tadjikistan
 Tanzanie
 Thaïlande*
 Tunisie
 Turquie*
-Ukraine*
-Uruguay
-Vietnam*
-*
 
-14
+26 septembre
+11 mars
+9 juillet
 
-Energie
+1986 Si
+1987 A
+2009 A
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-Signature sans
-réserve de ratification
-(Si)
+26 février
+11 avril
+8 août
 
-Entrée en vigueur
+1987
+1987
+2009
 
 19 octobre
 
@@ -1050,7 +1080,37 @@ Entrée en vigueur
 10 août
 11 septembre
 1er avril
+6 février
 23 septembre
+23 septembre
+10 octobre
+
+1988 A
+1989 A
+1999
+2013
+1991
+1991
+2010
+
+10 septembre
+12 octobre
+2 mai
+8 mars
+24 octobre
+24 octobre
+10 octobre
+
+1988
+1989
+1999
+2013
+1991
+1991
+2010
+
+10 octobre
+10 octobre
 17 juillet
 5 mai
 24 mars
@@ -1069,18 +1129,14 @@ Entrée en vigueur
 11 janvier
 24 juin
 31 mai
+23 septembre
 27 janvier
 21 mars
 24 février
 3 janvier
-26 janvier
-21 décembre
-29 septembre
 
-1988 A
-1989 A
-1999
-1991
+2010
+2010
 1995 A
 1997 A
 1988
@@ -1099,18 +1155,14 @@ Entrée en vigueur
 1991 A
 1992
 1988
+2011 A
 2005 A
 1989
 1989
 1991
-1987
-1989 A
-1987 A
 
-10 septembre
-12 octobre
-2 mai
-24 octobre
+10 octobre
+10 octobre
 17 août
 5 juin
 24 avril
@@ -1129,18 +1181,14 @@ Entrée en vigueur
 11 février
 25 juillet
 1er juillet
+23 octobre
 26 février
 21 avril
 27 mars
 3 février
-26 février
-21 janvier
-30 octobre
 
-1988
-1989
-1999
-1991
+2010
+2010
 1995
 1997
 1988
@@ -1159,17 +1207,68 @@ Entrée en vigueur
 1991
 1992
 1988
+2011
 2005
 1989
 1989
 1991
+
+14
+
+Entrée en vigueur
+
+0.732.321.2
+
+Assistance en cas d’accident nucléaire
+ou de situation d’urgence radiologique. Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Ukraine*
+Uruguay
+Vietnam*
+
+26 janvier
+21 décembre
+29 septembre
+
+*
+
+a
+
+Entrée en vigueur
+
+1987
+1989 A
+1987 A
+
+26 février
+21 janvier
+30 octobre
+
 1987
 1990
 1987
 
 Réserves et déclarations.
-Les réserves et déclarations, ne sont pas publiées au RO. Les textes en anglais pourront être
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA) http://www.iaea.org (http://ola.iaea.org/OLA/treaties/multi.asp) ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+(AIEA) www.iaea.org/Publications/Documents/Conventions/ ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+La Convention ne s’applique pas aux îles Féroé et au Groenland
+
+15
+
+0.732.321.2
+
+16
+
+Energie
