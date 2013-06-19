@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protokoll vom 3. Dezember 1982 zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2010-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20100811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20100811-de-pdf-a.pdf"
+version: "2013-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20130620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20130620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Paris am 3. Dezember 1982
 Von der Schweiz unterzeichnet am 30. Mai 19842
 In Kraft getreten für die Schweiz am 1. Oktober 1986
 
-(Stand am 11. August 2010)
+(Stand am 20. Juni 2013)
 
 Die Vertragsparteien,
 in der Erwägung, dass es für die Wirksamkeit des am 2. Februar 19713 in Ramsar
@@ -149,15 +149,14 @@ SR 0.120
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 11. August 20086
+Geltungsbereich am 20. Juni 20136
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Ägypten
 Albanien
@@ -175,6 +174,7 @@ Barbados
 Belarus
 Belize
 Benin
+Bhutan
 Bolivien
 Botsuana
 Brasilien
@@ -211,6 +211,7 @@ Fidschi
 10. September
 22. April
 24. Januar
+7. Mai
 27. Juni
 9. Dezember
 24. Mai
@@ -253,6 +254,7 @@ Inkrafttreten
 1999 N
 1998 B
 2000 B
+2012 B
 1990 B
 1996 B
 1993 B
@@ -289,6 +291,7 @@ Inkrafttreten
 21. Dezember
 22. August
 24. Mai
+7. September
 27. Oktober
 9. April
 24. September
@@ -325,6 +328,7 @@ Inkrafttreten
 1991
 1998
 2000
+2012
 1990
 1997
 1993
@@ -345,9 +349,11 @@ Inkrafttreten
 1994
 2006
 
-AS 1987 390 1008, 1989 185, 1990 1193, 1991 969, 2004 3247, 2005 1523, 2006 4253,
-2008 2175 und 2010 3637. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1987 380 1008, 1989 185, 1990 1193, 1991 969, 2004 3247, 2005 1523, 2006 4253,
+2008 2175, 2010 3637 und 2013 2299. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+0.451.451
 
 Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
 
@@ -357,8 +363,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Finnland
 Frankreich
@@ -366,6 +371,7 @@ Gabun
 Gambia
 Georgien
 Ghana
+Grenada
 Griechenland
 Guatemala
 Guinea
@@ -400,6 +406,8 @@ Lesotho
 Lettland
 Libanon
 Liberia
+Libyen
+Liechtenstein
 
 15. Mai
 26. Juli
@@ -407,6 +415,7 @@ Liberia
 16. September
 7. Februar
 22. Februar
+22. Mai
 2. Juni
 26. Juni
 18. November
@@ -441,8 +450,8 @@ Liberia
 25. Juli
 16. April
 2. Juli
-
-0.451.451
+5. April
+6. August
 
 Inkrafttreten
 
@@ -452,6 +461,7 @@ Inkrafttreten
 1996
 1997 B
 1988 B
+2012
 1988 B
 1990 B
 1992 B
@@ -486,6 +496,8 @@ Inkrafttreten
 1995 B
 1999 B
 2003 B
+2000 B
+1991 B
 
 1. Oktober
 1. Oktober
@@ -493,6 +505,7 @@ Inkrafttreten
 16. Januar
 7. Juni
 22. Juni
+22. September
 2. Juni
 26. Oktober
 18. März
@@ -527,6 +540,8 @@ Inkrafttreten
 25. November
 16. August
 2. November
+5. August
+6. Dezember
 
 1986
 1986
@@ -534,6 +549,7 @@ Inkrafttreten
 1997
 1997
 1988
+2012
 1988
 1990
 1993
@@ -568,7 +584,8 @@ Inkrafttreten
 1995
 1999
 2003
-
+2000
+1991
 5
 
 0.451.451
@@ -581,11 +598,8 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
-Libyen
-Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
@@ -609,7 +623,11 @@ Neuseeland
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete
+(Bonaire, Sint Eustatius
+und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -626,8 +644,6 @@ Portugal
 Ruanda
 Rumänien
 
-5. April
-6. August
 20. August
 15. April
 25. September
@@ -650,9 +666,9 @@ Rumänien
 9. Februar
 30. Juli
 12. Oktober
+12. Oktober
+12. Oktober
 
-2000 B
-1991 B
 1993 B
 1998
 1998 B
@@ -675,47 +691,9 @@ Rumänien
 1987 U
 1997 B
 1983
-
-12. Oktober
-30. April
-2. Oktober
-3. Dezember
-18. Dezember
-13. August
-18. Oktober
-26. November
-16. März
-7. Juni
-30. März
-8. Juli
-8. Februar
-18. Dezember
-1. Dezember
-21. Mai
-
 1983
-1987 U
-2000 B
-1982 U
-1992
-1985 B
-2002 B
-1990 B
-1993 B
-1995
-1992
-1994 B
-1984 B
-1984 B
-2005 B
-1991 B
+1983
 
-6
-
-Inkrafttreten
-
-5. August
-6. Dezember
 20. Dezember
 15. August
 25. Januar
@@ -740,24 +718,7 @@ Inkrafttreten
 1. Oktober
 1. Oktober
 1. Oktober
-30. August
-2. Februar
-1. Oktober
-18. Dezember
-1. Oktober
-18. Februar
-26. November
-16. Juli
-7. Oktober
-30. März
-8. November
-1. Oktober
-1. Oktober
-1. April
-21. Mai
 
-2000
-1991
 1993
 1998
 1999
@@ -782,6 +743,63 @@ Inkrafttreten
 1986
 1986
 1986
+
+12. Oktober
+12. Oktober
+30. April
+2. Oktober
+3. Dezember
+18. Dezember
+13. August
+18. Oktober
+26. November
+16. März
+7. Juni
+30. März
+8. Juli
+8. Februar
+18. Dezember
+1. Dezember
+21. Mai
+
+1983
+1983
+1987 U
+2000 B
+1982 U
+1992
+1985 B
+2002 B
+1990 B
+1993 B
+1995
+1992
+1994 B
+1984 B
+1984 B
+2005 B
+1991 B
+
+1. Oktober
+1. Oktober
+30. August
+2. Februar
+1. Oktober
+18. Dezember
+1. Oktober
+18. Februar
+26. November
+16. Juli
+7. Oktober
+30. März
+8. November
+1. Oktober
+1. Oktober
+1. April
+21. Mai
+
+1986
+1986
 1987
 2001
 1986
@@ -798,6 +816,10 @@ Inkrafttreten
 2006
 1991
 
+6
+
+Inkrafttreten
+
 0.451.451
 
 Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
@@ -808,106 +830,108 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-Russland
-11. Februar
-St. Lucia
-19. Februar
-Sambia
-28. August
-Samoa
-6. Oktober
-Schweden
-3. Mai
-Schweiz
-30. Mai
-Senegal
-15. Mai
-Seychellen
-22. November
-Sierra Leone
-13. Dezember
-Slowakei
-31. März
-Slowenien
-13. April
-Spanien
-27. Mai
-Sri Lanka
-15. Juni
-Südafrika
-26. Mai
-Syrien
-5. März
-São Tomé und Príncipe
-21. August
-Tadschikistan
-18. Juli
-Tansania
-13. April
-Thailand
-13. Mai
-Togo
-4. Juli
-Trinidad und Tobago
-21. Dezember
-Tschad
-13. Juni
-Tschechische Republik
-26. März
-Tunesien
-15. Mai
-Turkmenistan
-3. März
-Türkei
-13. Juli
-Uganda
-4. März
-Ukraine
-15. Juli
-Ungarn
-28. August
-Usbekistan
-8. Oktober
-Venezuela
-23. November
-Vereinigte Arabische Emirate 29. August
-Vereinigte Staaten
-18. Dezember
-Vereinigtes Königreich*
-19. April
-Akrotiri und Dhekelia
-28. Juni
-Bermudas
-19. April
-Britisches Territorium im
-Indischen Ozean
-8. September
-Falkland-Inseln und
-abhängige Gebiete (Südgeorgien und Südliche
-Sandwich-Inseln)
-19. April
+Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Russland
+Sambia
+Samoa
+São Tomé und Príncipe
+Schweden
+Schweiz
+Senegal
+Seychellen
+Sierra Leone
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Lucia
+Südafrika
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Turkmenistan
+Türkei
+Uganda
+Ukraine
+Ungarn
+Usbekistan
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich*
+Akrotiri und Dhekelia
+Bermudas
+Britisches Territorium im
+Indischen Ozean
+Falkland-Inseln und
+abhängige Gebiete
+(Südgeorgien und Südliche Sandwich-Inseln)
+
+11. Februar
+28. August
+6. Oktober
+21. August
+3. Mai
+30. Mai
+15. Mai
+22. November
+13. Dezember
+3. Januar
+31. März
+13. April
+27. Mai
+15. Juni
+19. Februar
+26. Mai
+5. März
+18. Juli
+13. April
+13. Mai
+4. Juli
+21. Dezember
+13. Juni
+26. März
+15. Mai
+3. März
+13. Juli
+4. März
+15. Juli
+28. August
+8. Oktober
+23. November
+29. August
+18. Dezember
+19. April
+28. Juni
+19. April
+
 1992 B
-2002 B
 1991 B
 2004 B
+2006
 1984 U
 1984 U
 1985
 2004 B
 1999 B
+2013 B
 1993 N
 2004 B
 1987
 1990 B
+2002 B
 1983 U
 1998 B
-2006
 2001 B
 2000 B
 1998
@@ -930,21 +954,22 @@ Inkrafttreten
 1984
 
 11. Februar
-19. Juni
 28. Dezember
 6. Februar
+21. Dezember
 1. Oktober
 1. Oktober
 1. Oktober
 22. März
 13. April
+3. Mai
 1. Januar
 13. August
 27. Mai
 15. Oktober
+19. Juni
 1. Oktober
 5. Juli
-21. Dezember
 18. November
 13. August
 13. September
@@ -967,21 +992,22 @@ Inkrafttreten
 1. Oktober
 
 1992
-2002
 1991
 2005
+2006
 1986
 1986
 1986
 2005
 2000
+2013
 1993
 2004
 1987
 1990
+2002
 1986
 1998
-2006
 2001
 2000
 1998
@@ -1003,11 +1029,15 @@ Inkrafttreten
 2002
 1986
 
+8. September
+
 1998
 
 8. Januar
 
 1999
+
+19. April
 
 1984
 
@@ -1026,8 +1056,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Gibraltar
 19. April
@@ -1044,8 +1073,8 @@ Oeno, Henderson und
 Pitcairn)
 19. April
 St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
+(Ascension und Tristan
+da Cunha)
 19. April
 Turks- und Caicosinseln
 19. April
@@ -1054,6 +1083,7 @@ Vietnam
 Zentralafrikanische Republik 5. Dezember
 Zypern
 11. Juli
+*
 
 a
 
