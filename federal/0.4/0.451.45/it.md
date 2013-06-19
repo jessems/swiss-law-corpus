@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Convenzione del 2 febbraio 1971 sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri"
 lang: "it"
-version: "2010-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20100811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20100811-it-pdf-a.pdf"
+version: "2013-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20130620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20130620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,23 +21,23 @@ Approvata dall’Assemblea federale il 19 giugno 19752
 Istrumento di ratificazione depositato dalla Svizzera il 16 gennaio 1976
 Entrata in vigore per la Svizzera il 16 maggio 1976
 
-(Stato 11 agosto 2010)
+(Stato 20 giugno 2013)
 
 Le Parti contraenti,
-Riconosciuta l’interdipendenza dell’Uomo e del suo ambiente,
-Considerate le funzioni ecologiche fondamentali delle zone umide come regolatori
+riconosciuta l’interdipendenza dell’Uomo e del suo ambiente;
+considerate le funzioni ecologiche fondamentali delle zone umide come regolatori
 dei cicli idrici e come habitat di una flora e una fauna caratteristiche, segnatamente
-degli uccelli acquatici e palustri,
-Convinte che le zone umide costituiscono una risorsa di grande valore economico,
-culturale, scientifico e ricreativo, la cui perdita sarebbe irreparabile,
-Animate dal desiderio di frenare, presentemente e in futuro, le invasioni progressive
-e la perdita di queste zone umide,
-Riconosciuto che gli uccelli acquatici e palustri, nelle loro migrazioni stagionali,
+degli uccelli acquatici e palustri;
+convinte che le zone umide costituiscono una risorsa di grande valore economico,
+culturale, scientifico e ricreativo, la cui perdita sarebbe irreparabile;
+animate dal desiderio di frenare, presentemente e in futuro, le invasioni progressive e
+la perdita di queste zone umide;
+riconosciuto che gli uccelli acquatici e palustri, nelle loro migrazioni stagionali,
 possono traversare i confini e, conseguentemente, devono essere considerati una
-risorsa internazionale,
-Persuase che la conservazione delle zone umide, della loro flora e della loro fauna
+risorsa internazionale;
+persuase che la conservazione delle zone umide, della loro flora e della loro fauna
 può essere garantita combinando politiche nazionali previdenti con un’azione internazionale coordinata,
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 Art. 1
 1. Giusta la presente Convenzione, le zone umide sono distese di paludi, di stagni,
 di torbiere o di acque naturali o artificiali, permanenti o temporanee, in cui l’acqua è
@@ -309,7 +309,8 @@ disdetta ha effetto quattro mesi dopo il giorno in cui la notificazione sarà st
 6
 
 Introdotto dall’art. 1 del Prot. del 3 dic. 1982, in vigore per la Svizzera dal 1° ott. 1986
-(RU 1987 380).
+(RU 1987 380). In vigore solo nei rapporti tra gli Stati che vi hanno aderito, vedi dunque
+il campo d’applicazione del Prot. (RS 0.451.451).
 
 Zone umide d’importanza internazionale segnatamente
 come habitat degli uccelli acquatici e palustri
@@ -358,7 +359,7 @@ Nuovo testo giusta l’art. 2 del Prot. del 3 dic. 1982, in vigore per la Svizze
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione l'11 agosto 201014
+Campo d’applicazione il 20 giugno 201314
 Stati partecipanti
 
 Ratifica
@@ -366,10 +367,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
 Albania
 Algeria
+Andorra
 Antigua e Barbuda
 Argentina
 Armenia
@@ -383,6 +385,7 @@ Belarus
 Belgio*
 Belize
 Benin
+Bhutan
 Bolivia
 Bosnia e Erzegovina
 Brasile
@@ -399,13 +402,10 @@ Cile
 Cina
 Hong Konga
 Cipro
-Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 31 ottobre
 4 novembre
+23 luglio
 2 giugno
 4 maggio
 6 luglio
@@ -419,6 +419,7 @@ Congo (Kinshasa)
 4 marzo
 22 aprile
 24 gennaio
+7 maggio
 27 giugno
 24 settembre
 24 maggio
@@ -435,10 +436,6 @@ Congo (Kinshasa)
 31 marzo
 9 giugno
 11 luglio
-18 giugno
-9 febbraio
-18 giugno
-18 gennaio
 
 14
 
@@ -448,6 +445,7 @@ Entrata in vigore
 
 1995 A
 1983 A
+2012
 2005 A
 1992
 1993 A
@@ -461,6 +459,7 @@ Entrata in vigore
 1986
 1998 A
 2000 A
+2012 A
 1990 A
 2001 S
 1993 A
@@ -477,13 +476,10 @@ Entrata in vigore
 1992 A
 1997
 2001 A
-1998 A
-1995 A
-1998 A
-1996 A
 
 29 febbraio
 4 marzo
+23 novembre
 2 ottobre
 4 settembre
 6 novembre
@@ -497,6 +493,7 @@ Entrata in vigore
 4 luglio
 22 agosto
 24 maggio
+7 settembre
 27 ottobre
 1° marzo
 24 settembre
@@ -513,13 +510,10 @@ Entrata in vigore
 31 luglio
 1° luglio
 11 novembre
-18 ottobre
-9 giugno
-18 ottobre
-18 maggio
 
 1996
 1984
+2012
 2005
 1992
 1993
@@ -533,6 +527,7 @@ Entrata in vigore
 1986
 1998
 2000
+2012
 1990
 1992
 1993
@@ -549,15 +544,12 @@ Entrata in vigore
 1992
 1997
 2001
-1998
-1995
-1998
-1996
 
-RU 1976 1145, 1978 306, 1981 460, 1983 142, 1984 1064, 1985 1602, 1987 1007, 1989
-184, 1990 1192, 1991 968, 2004 3243, 2005 1521, 2006 4251, 2008 2173 e 2010 3635.
+RU 1976 1139, 1978 306, 1981 460, 1983 142, 1984 1064, 1985 1602, 1987 1007, 1989
+184, 1990 1192, 1991 968, 2004 3243, 2005 1521, 2006 4251, 2008 2173, 2010 3635 e
+2013 2297.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.451.45
 
@@ -571,8 +563,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Côte d'Ivoire
@@ -599,6 +595,7 @@ Giappone
 Gibuti
 Giordania
 Grecia
+Grenada
 Guatemala
 Guinea
 Guinea equatoriale
@@ -606,15 +603,11 @@ Guinea-Bissau
 Honduras
 India
 Indonesia
-Iran
-Iraq
-Irlanda
-Islanda
-Isole Marshall
-Israele
-Italia
-Kazakstan
 
+18 giugno
+9 febbraio
+18 giugno
+18 gennaio
 28 marzo
 27 dicembre
 27 febbraio
@@ -641,6 +634,7 @@ Kazakstan
 22 novembre
 10 gennaio
 21 agosto
+22 maggio
 26 giugno
 18 novembre
 2 giugno
@@ -648,17 +642,13 @@ Kazakstan
 23 giugno
 1° ottobre
 8 aprile
-23 giugno
-17 ottobre
-15 novembre
-2 dicembre
-13 luglio
-12 novembre
-14 dicembre
-2 gennaio
 
 Entrata in vigore
 
+1998 A
+1995 A
+1998 A
+1996 A
 1997 A
 1991
 1996 A
@@ -685,6 +675,7 @@ Entrata in vigore
 2002 A
 1977 A
 1975 A
+2012 A
 1990 A
 1992 A
 2003 A
@@ -692,15 +683,11 @@ Entrata in vigore
 1993 A
 1981 A
 1992 A
-1975
-2007 A
-1984
-1977 A
-2004 A
-1996
-1976
-2007 A
 
+18 ottobre
+9 giugno
+18 ottobre
+18 maggio
 28 luglio
 27 aprile
 27 giugno
@@ -727,6 +714,7 @@ Entrata in vigore
 22 marzo
 10 maggio
 21 dicembre
+22 settembre
 26 ottobre
 18 marzo
 2 ottobre
@@ -734,15 +722,11 @@ Entrata in vigore
 23 ottobre
 1° febbraio
 8 agosto
-21 dicembre
-17 febbraio
-15 marzo
-2 aprile
-13 novembre
-12 marzo
-14 aprile
-2 maggio
 
+1998
+1995
+1998
+1996
 1997
 1992
 1996
@@ -769,6 +753,7 @@ Entrata in vigore
 2003
 1977
 1975
+2012
 1990
 1993
 2003
@@ -776,14 +761,7 @@ Entrata in vigore
 1993
 1982
 1992
-1975
-2008
-1985
-1978
-2004
-1997
-1977
-2007
+
 9
 
 0.451.45
@@ -797,10 +775,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
+Iran
+Iraq
+Irlanda
+Islanda
+Isole Marshall
+Israele
+Italia
+Kazakstan
 Kenya
 Kirghizistan
+Kiribati
 Lesotho
 Lettonia
 Libano
@@ -828,22 +815,18 @@ Myanmar
 Namibia
 Nepal
 Nicaragua
-Niger
-Nigeria
-Norvegia
-Nuova Zelanda
-Isole Cook
-Niue
-Tokelau
-Paesi Bassi
-Antille olandesi
-Aruba
-Pakistan
-Palau
-Panama
 
+23 giugno
+17 ottobre
+15 novembre
+2 dicembre
+13 luglio
+12 novembre
+14 dicembre
+2 gennaio
 5 giugno
 12 novembre
+3 aprile
 1° luglio
 25 luglio
 16 aprile
@@ -871,26 +854,22 @@ Panama
 23 agosto
 17 dicembre
 30 luglio
-30 aprile
-2 ottobre
-9 luglio
-13 agosto
-13 agosto
-13 agosto
-13 agosto
-23 maggio
-23 maggio
-1° gennaio
-23 luglio
-18 ottobre
-26 novembre
 
 10
 
 Entrata in vigore
 
+1975
+2007 A
+1984
+1977 A
+2004 A
+1996
+1976
+2007 A
 1990 A
 2002 A
+2013 A
 2004 A
 1995 A
 1999 A
@@ -918,24 +897,27 @@ Entrata in vigore
 1995 A
 1987 A
 1997 A
-1987 F
-2000 A
-1974 F
-1976 F
-1976 F
-1976 F
-1976 F
-1980
-1980
-1986
-1976
-2002 A
-1990 A
 
+21 dicembre 1975
+17 febbraio
+2008
+15 marzo
+1985
+2 aprile
+1978
+13 novembre 2004
+12 marzo
+1997
+14 aprile
+1977
+2 maggio
+2007
 5 ottobre
 1990
 12 marzo
 2003
+3 agosto
+2013
 1° novembre 2004
 25 novembre 1995
 16 agosto
@@ -976,22 +958,6 @@ Entrata in vigore
 17 aprile
 1988
 30 novembre 1997
-30 agosto
-1987
-2 febbraio
-2001
-21 dicembre 1975
-13 dicembre 1976
-13 dicembre 1976
-13 dicembre 1976
-13 dicembre 1976
-23 settembre 1980
-23 settembre 1980
-1° gennaio 1986
-23 novembre 1976
-18 febbraio
-2003
-26 novembre 1990
 
 0.451.45
 
@@ -1005,8 +971,41 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
+Niger
+30 aprile
+Nigeria
+2 ottobre
+Norvegia
+9 luglio
+Nuova Zelanda
+13 agosto
+Isole Cook
+13 agosto
+Niue
+13 agosto
+Tokelau
+13 agosto
+Oman
+19 aprile
+Paesi Bassi
+23 maggio
+Aruba
+23 maggio
+Curaçao
+23 maggio
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+23 maggio
+Sint Maarten
+23 maggio
+Pakistan
+23 luglio
+Palau
+18 ottobre
+Panama
+26 novembre
 Papua Nuova Guinea
 16 marzo
 Paraguay
@@ -1036,7 +1035,8 @@ Isola di Man
 1° giugno
 Isole Caimane
 5 gennaio
-Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole Sadwich
 del Sud)
 5 gennaio
 Isole Turche e Caicos
@@ -1047,44 +1047,50 @@ Jersey
 5 gennaio
 Montserrat
 5 gennaio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-5 gennaio
-Territorio britannico dell'Oceano
-Indiano
-8 settembre
-Rep. Centrafricana
-5 ottobre
-Romania
-21 maggio
-Ruanda
-1° dicembre
-Russia*
-11 ottobre
-Saint Lucia
-19 febbraio
-Samoa
-6 ottobre
-São Tomé e Príncipe
-21 agosto
-Seicelle
-22 novembre
-Senegal
-11 luglio
-Serbia
-3 luglio
-Sierra Leone
-13 dicembre
-Siria
-5 marzo
-Slovacchia
-31 marzo
-Slovenia
-5 novembre
-Spagna
-4 maggio
 
 Entrata in vigore
 
+1987 F
+2000 A
+1974 F
+1976 F
+1976 F
+1976 F
+1976 F
+2013 A
+1980
+1980
+1980
+
+30 agosto
+2 febbraio
+21 dicembre
+13 dicembre
+13 dicembre
+13 dicembre
+13 dicembre
+19 agosto
+23 settembre
+23 settembre
+23 settembre
+
+1987
+2001
+1975
+1976
+1976
+1976
+1976
+2013
+1980
+1980
+1980
+
+1980
+1980
+1976
+2002 A
+1990 A
 1993 A
 1995
 1992
@@ -1096,6 +1102,11 @@ Entrata in vigore
 1976
 1976
 
+23 settembre
+23 settembre
+23 novembre
+18 febbraio
+26 novembre
 16 luglio
 7 ottobre
 30 marzo
@@ -1107,6 +1118,11 @@ Entrata in vigore
 5 maggio
 5 maggio
 
+1980
+1980
+1976
+2003
+1990
 1993
 1995
 1992
@@ -1151,6 +1167,102 @@ Entrata in vigore
 1976
 1976
 
+11
+
+0.451.45
+
+Stati partecipanti
+
+Protezione della natura e del paesaggio
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratifica (F)
+
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha)
+5 gennaio
+Territorio britannico dell'Oceano
+Indiano
+8 settembre
+Rep. Centrafricana
+5 ottobre
+Romania
+21 maggio
+Ruanda
+1° dicembre
+Russia*
+11 ottobre
+Saint Lucia
+19 febbraio
+Samoa
+6 ottobre
+São Tomé e Príncipe
+21 agosto
+Seicelle
+22 novembre
+Senegal
+11 luglio
+Serbia
+3 luglio
+Sierra Leone
+13 dicembre
+Siria
+5 marzo
+Slovacchia
+31 marzo
+Slovenia
+5 novembre
+Spagna
+4 maggio
+Sri Lanka
+15 giugno
+Stati Uniti
+18 dicembre
+Sudafrica
+12 marzo
+Sudan
+7 gennaio
+Suriname
+22 luglio
+Svezia
+5 dicembre
+Svizzera
+16 gennaio
+Swaziland
+15 febbraio
+Tagikistan
+18 luglio
+Tanzania
+13 aprile
+Thailandia
+13 maggio
+Togo
+4 luglio
+Trinidad e Tobago
+21 dicembre
+Tunisia
+24 novembre
+Turchia
+13 luglio
+Turkmenistan
+3 marzo
+Ucraina
+15 luglio
+Uganda
+4 marzo
+Ungheria*
+11 aprile
+Uruguay
+22 maggio
+
+12
+
+Entrata in vigore
+
 1976
 
 5 maggio
@@ -1173,6 +1285,26 @@ Entrata in vigore
 1993 S
 1992 S
 1982 A
+1990 A
+1986
+1975 F
+2005 A
+1985 A
+1974 F
+1976
+2013
+2001 A
+2000 A
+1998 F
+1995 A
+1992 A
+1980 A
+1994 A
+0209 A
+1997 S
+1988
+1979 A
+1984 A
 
 8 gennaio
 5 aprile
@@ -1190,6 +1322,26 @@ Entrata in vigore
 1° gennaio
 25 giugno
 4 settembre
+15 ottobre
+18 dicembre
+21 dicembre
+7 maggio
+22 novembre
+21 dicembre
+16 maggio
+15 giugno
+18 novembre
+13 agosto
+13 settembre
+4 novembre
+21 aprile
+24 marzo
+13 novembre
+3 luglio
+11 febbraio
+4 luglio
+11 agosto
+22 settembre
 
 1999
 2006
@@ -1207,129 +1359,6 @@ Entrata in vigore
 1993
 1991
 1982
-11
-
-0.451.45
-
-Protezione della natura e del paesaggio
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva
-di ratificazione (F)
-
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria*
-Uruguay
-Uzbekistan
-Venezuela
-Vietnam*
-Yemen
-Zambia
-
-15 giugno
-18 dicembre
-12 marzo
-7 gennaio
-22 luglio
-5 dicembre
-16 gennaio
-18 luglio
-13 aprile
-13 maggio
-4 luglio
-21 dicembre
-24 novembre
-13 luglio
-3 marzo
-15 luglio
-4 marzo
-11 aprile
-22 maggio
-8 ottobre
-23 novembre
-20 settembre
-8 ottobre
-28 agosto
-
-*
-
-a
-
-12
-
-Entrata in vigore
-
-1990 A
-1986
-1975 F
-2005 A
-1985 A
-1974 F
-1976
-2001 A
-2000 A
-1998 F
-1995 A
-1992 A
-1980 A
-1994 A
-0209 A
-1997 S
-1988
-1979 A
-1984 A
-2001 A
-1988 S
-1988 A
-2007 A
-1991 A
-
-15 ottobre
-18 dicembre
-21 dicembre
-7 maggio
-22 novembre
-21 dicembre
-16 maggio
-18 novembre
-13 agosto
-13 settembre
-4 novembre
-21 aprile
-24 marzo
-13 novembre
-3 luglio
-11 febbraio
-4 luglio
-11 agosto
-22 settembre
-8 febbraio
-23 marzo
-20 gennaio
-8 febbraio
-28 dicembre
-
 1990
 1986
 1975
@@ -1337,6 +1366,7 @@ Entrata in vigore
 1985
 1975
 1976
+2013
 2001
 2000
 1998
@@ -1349,19 +1379,77 @@ Entrata in vigore
 1988
 1979
 1984
+
+0.451.45
+
+Zone umide d’importanza internazionale segnatamente
+come habitat degli uccelli acquatici e palustri
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratifica (F)
+
+Uzbekistan
+Venezuela
+Vietnam*
+Yemen
+Zambia
+Zimbabwe
+
+8 ottobre
+23 novembre
+20 settembre
+8 ottobre
+28 agosto
+3 gennaio
+
+*
+
+a
+
+Entrata in vigore
+
+2001 A
+1988 S
+1988 A
+2007 A
+1991 A
+2013 A
+
+8 febbraio
+23 marzo
+20 gennaio
+8 febbraio
+28 dicembre
+3 maggio
+
 2002
 1989
 1989
 2008
 1991
+2013
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francese e inglese
 possono essere consultati sul sito Internet dell’UNESCO:
-http://www.unesco.org/new/en/unesco/ o richiesti alla Direzione del diritto internazionale
+www.unesco.org/new/en/unesco/ o richiesti alla Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 1° ott. 1986 al 30 giu. 1997 il Prot. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 9 giu. 1997, il Prot. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
+
+13
+
+0.451.45
+
+14
+
+Protezione della natura e del paesaggio
