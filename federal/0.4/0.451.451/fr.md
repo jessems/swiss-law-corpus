@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protocole du 3 décembre 1982 en vue d'amender la convention relative aux zones humides d'importance internationale particulièrement comme habitats de la sauvagine (avec annexe)"
 lang: "fr"
-version: "2010-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20100811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20100811-fr-pdf-a.pdf"
+version: "2013-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20130620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20130620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,14 @@ Conclu à Paris le 3 décembre 1982
 Signé par la Suisse le 30 mai 19841
 Entré en vigueur pour la Suisse le 1er octobre 1986
 
-(Etat le 11
+(Etat le 20
 
-août 2010)
+juin 2013)
 
 Les Parties contractantes,
-Considérant que l’efficacité de la Convention relative aux zones humides d’importance internationale particulièrement comme habitats de la sauvagine adoptée à
-Ramsar le 2 février 19712 (appelée ci-après «la Convention») requiert d’augmenter
-le nombre de Parties contractantes;
+Considérant que l’efficacité de la Convention relative aux zones humides d’importance internationale particulièrement comme habitats de la sauvagine à Ramsar le 2
+février 19712 (appelée ci-après «la Convention») requiert d’augmenter le nombre de
+Parties contractantes;
 consciente de ce que l’addition de versions authentiques faciliterait une participation
 plus large à la Convention;
 considérant, de plus, que le texte de la Convention ne prévoit pas de procédure
@@ -51,7 +51,7 @@ Sans réserve de ratification.
 2
 RS 0.451.45
 3
-La modification peut être consultée au RO 1987 380.
+La mod. peut être consultée au RO 1987 380.
 
 1
 
@@ -106,7 +106,7 @@ Protocole entre en vigueur à la date déterminée par le par. 1 ci-dessus.
 
 2
 
-Zones humides comme habitats de la sauvagine. Prot. d’amendement
+Zones humides comme habitats des oiseaux d’eau. Prot. d’amendement
 
 0.451.451
 
@@ -162,11 +162,11 @@ Texte corrigé de la version originale française
 
 La correction peut être consultée au RO 1987 380.
 
+Zones humides comme habitats des oiseaux d’eau. Prot. d’amendement
+
 0.451.451
 
-Zones humides comme habitats de la sauvagine. Prot. d’amendement
-
-Champ d’application le le 11 août 20106
+Champ d’application le 20 juin 20136
 Etats parties
 
 Ratification
@@ -192,6 +192,7 @@ Barbade
 Bélarus
 Belize
 Bénin
+Bhoutan
 Bolivie
 Botswana
 Brésil
@@ -204,14 +205,13 @@ Canada
 Cap-Vert
 Chili
 Chine
-Hong Konga
+Hong Kong a
 Chypre
 Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
-Costa Rica
 
 26 mai
 31 octobre
@@ -229,6 +229,7 @@ Costa Rica
 10 septembre
 22 avril
 24 janvier
+7 mai
 27 juin
 9 décembre
 24 mai
@@ -248,7 +249,6 @@ Costa Rica
 18 juin
 18 janvier
 28 mars
-27 décembre
 
 6
 
@@ -270,6 +270,7 @@ Entrée en vigueur
 1999 S
 1998 A
 2000 A
+2012 A
 1990 A
 1996 A
 1993 A
@@ -289,7 +290,6 @@ Entrée en vigueur
 1998 A
 1996 A
 1997 A
-1991
 
 1er octobre
 29 février
@@ -307,6 +307,7 @@ Entrée en vigueur
 21 décembre
 22 août
 24 mai
+7 septembre
 27 octobre
 9 avril
 24 septembre
@@ -326,7 +327,6 @@ Entrée en vigueur
 18 octobre
 18 mai
 28 juillet
-27 avril
 
 1986
 1996
@@ -344,6 +344,7 @@ Entrée en vigueur
 1991
 1998
 2000
+2012
 1990
 1997
 1993
@@ -363,12 +364,11 @@ Entrée en vigueur
 1998
 1996
 1997
-1992
 
 RO 1987 390 1008, 1989 185, 1990 1193, 1991 969, 2004 3247, 2005 1523, 2006 4253,
-2008 2175 et 2010 3637.
+2008 2175, 2010 3637, 2013 2299.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites)
 
 5
 
@@ -385,6 +385,7 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Costa Rica
 Côte d’Ivoire
 Cuba
 Danemark
@@ -404,6 +405,7 @@ Gambie
 Géorgie
 Ghana
 Grèce
+Grenade
 Guatemala
 Guinée
 Guinée équatoriale
@@ -425,9 +427,8 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
-Lesotho
-Lettonie
 
+27 décembre
 27 février
 12 avril
 3 décembre
@@ -447,6 +448,7 @@ Lettonie
 7 février
 22 février
 2 juin
+22 mai
 26 juin
 18 novembre
 2 juin
@@ -468,13 +470,12 @@ Lettonie
 2 janvier
 5 juin
 12 novembre
-1er juillet
-25 juillet
 
 6
 
 Entrée en vigueur
 
+1991
 1996 A
 2001
 1982 Si
@@ -494,6 +495,7 @@ Entrée en vigueur
 1997 A
 1988 A
 1988 A
+2012
 1990 A
 1992 A
 2003 A
@@ -515,9 +517,8 @@ Entrée en vigueur
 2007 A
 1990 A
 2002 A
-2004 A
-1995 A
 
+27 avril
 27 juin
 12 août
 1er octobre
@@ -537,6 +538,7 @@ Entrée en vigueur
 7 juin
 22 juin
 2 juin
+22 septembre
 26 octobre
 18 mars
 2 octobre
@@ -558,9 +560,8 @@ Entrée en vigueur
 2 mai
 5 octobre
 12 février
-1er novembre
-25 novembre
 
+1992
 1996
 2001
 1986
@@ -580,6 +581,7 @@ Entrée en vigueur
 1997
 1988
 1988
+2012
 1990
 1993
 2003
@@ -601,12 +603,10 @@ Entrée en vigueur
 2007
 1990
 2003
-2004
-1995
+
+Zones humides comme habitats des oiseaux d’eau. Prot. d’amendement
 
 0.451.451
-
-Zones humides comme habitats de la sauvagine. Prot. d’amendement
 
 Entrée en vigueur
 
@@ -619,6 +619,8 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Lesotho
+Lettonie
 Liban
 Libéria
 Libye
@@ -654,14 +656,14 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
-Pérou
-Philippines
-Pologne
-Portugal
-République centrafricaine
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 
+1er juillet
+25 juillet
 16 avril
 2 juillet
 5 avril
@@ -698,7 +700,10 @@ République centrafricaine
 7 juin
 12 octobre
 12 octobre
+12 octobre
 
+2004 A
+1995 A
 1999 A
 2003 A
 2000 A
@@ -735,19 +740,10 @@ République centrafricaine
 1995
 1983
 1983
+1983
 
-30 mars
-8 juillet
-8 février
-18 décembre
-5 décembre
-
-1992
-1994 A
-1984 A
-1984 A
-2005 A
-
+1er novembre
+25 novembre
 16 août
 2 novembre
 5 août
@@ -785,12 +781,9 @@ République centrafricaine
 1er octobre
 1er octobre
 1er octobre
-30 mars
-8 novembre
-1er octobre
-1er octobre
-5 avril
 
+2004
+1995
 1999
 2003
 2000
@@ -828,11 +821,18 @@ République centrafricaine
 1986
 1986
 1986
-1992
-1994
+
+12 octobre
+12 octobre
+
+1983
+1983
+
+1er octobre
+1er octobre
+
 1986
 1986
-2006
 7
 
 0.451.451
@@ -848,6 +848,16 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Pérou
+30 mars
+Philippines
+8 juillet
+Pologne
+8 février
+Portugal
+18 décembre
+République centrafricaine
+5 décembre
 République dominicaine
 15 mai
 République tchèque
@@ -879,8 +889,9 @@ Jersey
 19 avril
 Montserrat
 19 avril
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
+Sainte-Hélène et
+dépendances (Ascension et
+Tristan da Cunha)
 19 avril
 Territoire britannique de
 l’Océan Indien
@@ -915,20 +926,15 @@ Suisse
 30 mai
 Syrie
 5 mars
-Tadjikistan
-18 juillet
-Tanzanie
-13 avril
-Tchad
-13 juin
-Thaïlande
-13 mai
-Togo
-4 juillet
 8
 
 Entrée en vigueur
 
+1992
+1994 A
+1984 A
+1984 A
+2005 A
 2002 A
 1993 S
 1991 A
@@ -939,6 +945,11 @@ Entrée en vigueur
 1998
 1984
 
+30 mars
+8 novembre
+1er octobre
+1er octobre
+5 avril
 15 septembre
 1er janvier
 21 mai
@@ -949,6 +960,11 @@ Entrée en vigueur
 8 janvier
 1er octobre
 
+1992
+1994
+1986
+1986
+2006
 2002
 1993
 1991
@@ -1002,11 +1018,6 @@ Entrée en vigueur
 1984 Si
 1984 Si
 1998 A
-2001 A
-2000 A
-1990
-1998
-1995 A
 
 8 janvier
 11 février
@@ -1024,11 +1035,6 @@ Entrée en vigueur
 1er octobre
 1er octobre
 5 juillet
-18 novembre
-13 août
-13 octobre
-13 septembre
-4 novembre
 
 1999
 1992
@@ -1046,15 +1052,8 @@ Entrée en vigueur
 1986
 1986
 1998
-2001
-2000
-1990
-1998
-1995
 
-0.451.451
-
-Zones humides comme habitats de la sauvagine. Prot. d’amendement
+Zones humides comme habitats des oiseaux d’eau. Prot. d’amendement
 
 Etats parties
 
@@ -1065,6 +1064,11 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Togo
 Trinité-et-Tobago
 Tunisie
 Turkménistan
@@ -1074,7 +1078,13 @@ Venezuela
 Vietnam
 Yémen
 Zambie
+Zimbabwe
 
+18 juillet
+13 avril
+13 juin
+13 mai
+4 juillet
 21 décembre
 15 mai
 3 mars
@@ -1084,13 +1094,21 @@ Zambie
 20 septembre
 8 octobre
 28 août
+3 janvier
 
 *
 
 a
 
+0.451.451
+
 Entrée en vigueur
 
+2001 A
+2000 A
+1990
+1998
+1995 A
 1992 A
 1987 A
 2009 A
@@ -1100,7 +1118,13 @@ Entrée en vigueur
 1988 A
 2008 A
 1991 A
+2013 A
 
+18 novembre
+13 août
+13 octobre
+13 septembre
+4 novembre
 21 avril
 15 mai
 3 juillet
@@ -1110,7 +1134,13 @@ Entrée en vigueur
 20 janvier
 8 février
 28 décembre
+3 mai
 
+2001
+2000
+1990
+1998
+1995
 1993
 1987
 2009
@@ -1120,12 +1150,12 @@ Entrée en vigueur
 1989
 2008
 1991
+2013
 
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l'UNESCO:
-http://www.unesco.org/new/fr/unesco/
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne
+anglais peuvent être consultés à l’adresse du site Internet de l'UNESCO:
+www.unesco.org/new/fr/unesco/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 Du 1er oct. 1986 au 30 juin 1997, le protocole était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
