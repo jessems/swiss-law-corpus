@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Convention du 2 février 1971 relative aux zones humides d'importance internationale particulièrement comme habitats des oiseaux d'eau"
 lang: "fr"
-version: "2010-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20100811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20100811-fr-pdf-a.pdf"
+version: "2013-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20130620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20130620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvée par l’Assemblée fédérale le 19 juin 19752
 Instrument de ratification déposé par la Suisse le 16 janvier 1976
 Entrée en vigueur pour la Suisse le 16 mai 1976
 
-(Etat le 11
+(Etat le 20
 
-août 2010)
+juin 2013)
 
 Les Parties contractantes,
 Reconnaissant l’interdépendance de l’homme et de son environnement,
@@ -48,7 +48,7 @@ l’existence dépend, écologiquement, des zones humides.
 
 RO 1976 1139, 1987 384; FF 1974 II 553
 1
-Texte corrigé de la version originale française selon l’art. 3 du prot. du 3 déc. 1982, en
+Texte corrigé de la version originale française selon l’art. 3 du Prot. du 3 déc. 1982, en
 vigueur pour la Suisse depuis le 1er oct. 1986 (RO 1987 380)
 2
 Art. 1 al. 1 de l’AF du 19 juin 1975 (RO 1095 2221)
@@ -92,10 +92,10 @@ que possible, l’utilisation rationnelle des zones humides de leur territoire.
 
 2
 
-Modifications rédactionnelles du texte officiel français, entrées en vigueur
-le 4 juillet 1990 (RO 2005 1521).
-Modifications rédactionnelles du texte officiel français, entrées en vigueur
-le 4 juillet 1990 (RO 2005 1521).
+Mod. rédactionnelles du texte officiel français, en vigueur depuis le 4 juil. 1990
+(RO 2005 1521).
+Mod. rédactionnelles du texte officiel français, en vigueur depuis le 4 juil. 1990
+(RO 2005 1521).
 
 Zones humides comme habitats des oiseaux d’eau
 
@@ -174,9 +174,7 @@ elle adopte le budget pour l’exercice suivant à une majorité des deux tiers 
 contractantes présentes et votantes.11
 
 5
-
 6
-
 7
 8
 9
@@ -185,22 +183,20 @@ contractantes présentes et votantes.11
 
 4
 
-Nouvelle teneur selon les Amendements du 28 mai 1987, approuvés par l’Ass. féd.
-le 16 déc. 1988 et en vigueur pour la Suisse depuis le ler mai 1994 (RO 1995 65 64;
-FF 1988 II 1).
-Nouvelle teneur selon les Amendements du 28 mai 1987, approuvés par l’Ass. féd.
-le 16 déc. 1988 et en vigueur pour la Suisse depuis le ler mai 1994 (RO 1995 65 64;
-FF 1988 II 1).
-Modifications rédactionnelles du texte officiel français, entrées en vigueur
-le 4 juillet 1990 (RO 2005 1521).
-Introduite par les Amendements du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc.
-1988 et en vigueur pour la Suisse depuis le 1er mai 1994 (RO 1995 65 64; FF 1988 II 1).
-Modifications rédactionnelles du texte officiel français, entrées en vigueur
-le 4 juillet 1990 (RO 2005 1521).
-Introduit par les Amendements du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc. 1988
-et en vigueur pour la Suisse depuis le 1er mai 1994 (RO 1995 65 64; FF 1988 II 1).
-Introduit par les Amendements du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc. 1988
-et en vigueur pour la Suisse depuis le 1er mai 1994 (RO 1995 65 64; FF 1988 II 1).
+Nouvelle teneur selon les Am. du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc. 1988,
+en vigueur pour la Suisse depuis le ler mai 1994 (RO 1995 65 64; FF 1988 II 1).
+Nouvelle teneur selon les Am. du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc. 1988
+et en vigueur pour la Suisse depuis le ler mai 1994 (RO 1995 65 64; FF 1988 II 1).
+Mod. rédactionnelles du texte officiel français, en vigueur depuis le 4 juil. 1990
+(RO 2005 1521).
+Introduite par les Am. du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc. 1988, en
+vigueur pour la Suisse depuis le 1er mai 1994 (RO 1995 65 64; FF 1988 II 1).
+Mod. rédactionnelles du texte officiel français, en vigueur depuis le 4 juil. 1990
+(RO 2005 1521).
+Introduit par les Am. du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc. 1988, en
+vigueur pour la Suisse depuis le 1er mai 1994 (RO 1995 65 64; FF 1988 II 1).
+Introduit par les Am. du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc. 1988, en
+vigueur pour la Suisse depuis le 1er mai 1994 (RO 1995 65 64; FF 1988 II 1).
 
 Zones humides comme habitats des oiseaux d’eau
 
@@ -247,10 +243,10 @@ e)
 d’informer la Partie contractante intéressée des recommandations des conférences en ce qui concerne les modifications à la liste ou les changements
 dans les caractéristiques des zones humides inscrites.
 
-Introduit par les Amendements du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc. 1988
-et en vigueur pour la Suisse depuis le 1er mai 1994 (RO 1995 65 64; FF 1988 II 1).
-Nouvelle teneur selon les Amendements du 28 mai 1987, approuvés par l’Ass. féd.
-le 16 déc. 1988 et en vigueur pour la Suisse depuis le ler mai 1994 (RO 1995 65 64;
+Introduit par les Am. du 28 mai 1987, approuvés par l’Ass. féd. le 16 déc. 1988, en
+vigueur pour la Suisse depuis le 1er mai 1994 (RO 1995 65 64; FF 1988 II 1).
+Nouvelle teneur selon les Am. du 28 mai 1987, approuvés par l’Ass. féd.
+le 16 déc. 1988, en vigueur pour la Suisse depuis le ler mai 1994 (RO 1995 65 64;
 FF 1988 II 1).
 
 5
@@ -286,7 +282,7 @@ Parties contractantes à la Convention conformément aux dispositions du par. 2 
 l’art. 9.
 2. Par la suite, la Convention entrera en vigueur, pour chacune des Parties contractantes, quatre mois après la date de sa signature sans réserve de ratification, ou du
 dépôt de son instrument de ratification ou d’adhésion.
-Art. 10bis15
+Art. 10bis 15
 1. La présente Convention peut être amendée à une réunion des Parties contractantes convoquée à cet effet en conformité avec le présent article.
 2. Des propositions d’amendement peuvent être présentées par toute Partie contractante.
 3. Le texte de toute proposition d’amendement et les motifs de cette proposition
@@ -303,8 +299,8 @@ commentaires reçus à cette date.
 6
 
 RS 0.193.501
-Introduit par l’art. 1 du prot. du 3 déc. 1982, en vigueur pour la Suisse depuis
-le 1er oct. 1986 (RO 1987 380).
+Introduit par l’art. 1 du Prot. du 3 déc. 1982, en vigueur pour la Suisse depuis le
+1er oct. 1986 (RO 1987 380). Ce Prot. ne lie que les Etats l’ayant ratifié. Voir par conséquent son champ d’application (RS 0.451.451).
 
 Zones humides comme habitats des oiseaux d’eau
 
@@ -372,14 +368,14 @@ conformes à toutes les Parties contractantes.17
 
 8
 
-Nouvelle teneur selon l’art. 2 du prot. du 3 déc. 1982, en vigueur pour la Suisse depuis le
+Nouvelle teneur selon l’art. 2 du Prot. du 3 déc. 1982, en vigueur pour la Suisse depuis le
 1er oct. 1986 (RO 1987 380).
 
 0.451.45
 
 Zones humides comme habitats des oiseaux d’eau
 
-Champ d’application le 11 août 201018
+Champ d’application le 20 juin 201318
 Etats parties
 
 Ratification
@@ -391,8 +387,9 @@ de ratification (Si)
 
 Afrique du Sud
 Albanie
-Algérie
+Algérie*
 Allemagne*
+Andorre
 Antigua-et-Barbuda
 Argentine
 Arménie
@@ -406,6 +403,7 @@ Bélarus
 Belgique*
 Belize
 Bénin
+Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Brésil
@@ -418,16 +416,16 @@ Canada
 Cap-Vert
 Chili
 Chine
-Hong Konga
+Hong Kong a
 Chypre
 Colombie
 Comores
-Congo (Brazzaville)
 
 12 mars
 31 octobre
 4 novembre
 25 février
+23 juillet
 2 juin
 4 mai
 6 juillet
@@ -441,6 +439,7 @@ Congo (Brazzaville)
 4 mars
 22 avril
 24 janvier
+7 mai
 27 juin
 24 septembre
 24 mai
@@ -457,7 +456,6 @@ Congo (Brazzaville)
 11 juillet
 18 juin
 9 février
-18 juin
 
 18
 
@@ -467,6 +465,7 @@ Entrée en vigueur
 1995 A
 1983 A
 1976
+2012
 2005 A
 1992
 1993 A
@@ -480,6 +479,7 @@ Entrée en vigueur
 1986
 1998 A
 2000 A
+2012 A
 1990 A
 2001 S
 1993 A
@@ -496,12 +496,12 @@ Entrée en vigueur
 2001 A
 1998 A
 1995 A
-1998 A
 
 21 décembre
 29 février
 4 mars
 25 juin
+23 novembre
 2 octobre
 4 septembre
 6 novembre
@@ -515,6 +515,7 @@ Entrée en vigueur
 4 juillet
 22 août
 24 mai
+7 septembre
 27 octobre
 1er mars
 24 septembre
@@ -531,12 +532,12 @@ Entrée en vigueur
 11 novembre
 18 octobre
 9 juin
-18 octobre
 
 1975
 1996
 1984
 1976
+2012
 2005
 1992
 1993
@@ -550,6 +551,7 @@ Entrée en vigueur
 1986
 1998
 2000
+2012
 1990
 1992
 1993
@@ -566,12 +568,12 @@ Entrée en vigueur
 2001
 1998
 1995
-1998
 
-RO 1976 1145, 1978 306, 1981 460, 1983 142, 1984 1064, 1985 1602, 1987 1007, 1989
-184, 1990 1192, 1991 968, 2004 3243, 2005 1521, 2006 4251, 2008 2173 et 2010 3635.
+RO 1976 1145, 1978 306, 1981 460, 1983 142, 1984 1064, 1985 1602, 1987 1007,
+1989 184, 1990 1192, 1991 968, 2004 3243, 2005 1521, 2006 4251, 2008 2173,
+2010 3635. 2013 2297
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 9
 
@@ -588,6 +590,7 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
@@ -611,6 +614,7 @@ Gambie
 Géorgie
 Ghana
 Grèce
+Grenade
 Guatemala
 Guinée
 Guinée équatoriale
@@ -628,9 +632,8 @@ Israël
 Italie
 Jamaïque
 Japon
-Jordanie
-Kazakhstan
 
+18 juin
 18 janvier
 28 mars
 27 décembre
@@ -654,6 +657,7 @@ Kazakhstan
 7 février
 22 février
 21 août
+22 mai
 26 juin
 18 novembre
 2 juin
@@ -671,13 +675,12 @@ Kazakhstan
 14 décembre
 7 octobre
 17 juin
-10 janvier
-2 janvier
 
 10
 
 Entrée en vigueur
 
+1998 A
 1996 A
 1997 A
 1991
@@ -701,6 +704,7 @@ Entrée en vigueur
 1997 A
 1988 A
 1975 A
+2012 A
 1990 A
 1992 A
 2003 A
@@ -718,9 +722,8 @@ Entrée en vigueur
 1976
 1997 A
 1980 A
-1977 A
-2007 A
 
+18 octobre
 18 mai
 28 juillet
 27 avril
@@ -744,6 +747,7 @@ Entrée en vigueur
 7 juin
 22 juin
 21 décembre
+22 septembre
 26 octobre
 18 mars
 2 octobre
@@ -761,9 +765,8 @@ Entrée en vigueur
 14 avril
 7 février
 17 octobre
-10 mai
-2 mai
 
+1998
 1996
 1997
 1992
@@ -787,6 +790,7 @@ Entrée en vigueur
 1997
 1988
 1975
+2012
 1990
 1993
 2003
@@ -804,8 +808,6 @@ Entrée en vigueur
 1977
 1998
 1980
-1977
-2007
 
 0.451.45
 
@@ -820,8 +822,11 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
 Lesotho
 Lettonie
 Liban
@@ -856,15 +861,15 @@ Nouvelle-Zélande
 Iles Cook
 Nioué
 Tokelau
+Oman
 Ouganda
 Ouzbékistan
-Pakistan
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
 
+10 janvier
+2 janvier
 5 juin
 12 novembre
+3 avril
 1er juillet
 25 juillet
 16 avril
@@ -899,17 +904,17 @@ Papouasie-Nouvelle-Guinée
 13 août
 13 août
 13 août
+19 avril
 4 mars
 8 octobre
-23 juillet
-18 octobre
-26 novembre
-16 mars
 
 Entrée en vigueur
 
+1977 A
+2007 A
 1990 A
 2002 A
+2013 A
 2004 A
 1995 A
 1999 A
@@ -944,15 +949,15 @@ Entrée en vigueur
 1976 Si
 1976 Si
 1976 Si
+2013 A
 1988
 2001 A
-1976
-2002 A
-1990 A
-1993 A
 
+10 mai
+2 mai
 5 octobre
 12 mars
+3 août
 1er novembre
 25 novembre
 16 août
@@ -987,15 +992,15 @@ Entrée en vigueur
 13 décembre
 13 décembre
 13 décembre
+19 août
 4 juillet
 8 février
-23 novembre
-18 février
-26 novembre
-16 juillet
 
+1977
+2007
 1990
 2003
+2013
 2004
 1995
 1999
@@ -1030,12 +1035,9 @@ Entrée en vigueur
 1976
 1976
 1976
+2013
 1988
 2002
-1976
-2003
-1990
-1993
 11
 
 0.451.45
@@ -1051,14 +1053,27 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Pakistan
+23 juillet
+Palaos
+18 octobre
+Panama
+26 novembre
+Papouasie-Nouvelle-Guinée
+16 mars
 Paraguay
 7 juin
 Pays-Bas
 23 mai
-Antilles néerlandaises
-23 mai
 Aruba
-1er janvier
+23 mai
+Curaçao
+23 mai
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+23 mai
+Sint Maarten
+23 mai
 Pérou
 30 mars
 Philippines
@@ -1106,36 +1121,47 @@ Jersey
 5 janvier
 Montserrat
 5 janvier
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
+Sainte-Hélène et dépendances (Ascension et Tristan da
+Cunha)
 5 janvier
 Territoire britannique de
 l’Océan Indien
 8 septembre
 Russie*
 11 octobre
-Rwanda
-1er décembre
-Sainte-Lucie
-19 février
-Samoa
-6 octobre
-Sao Tomé-et-Principe
-21 août
-Sénégal
-11 juillet
-Serbie
-3 juillet
-Seychelles
-22 novembre
 12
 
 Entrée en vigueur
 
+1976
+2002 A
+1990 A
+1993 A
 1995
 1980
 1980
-1986
+1980
+
+23 novembre
+18 février
+26 novembre
+16 juillet
+7 octobre
+23 septembre
+23 septembre
+23 septembre
+
+1976
+2003
+1990
+1993
+1995
+1980
+1980
+1980
+
+1980
+1980
 1992
 1994 A
 1977 A
@@ -1153,10 +1179,8 @@ Entrée en vigueur
 1992
 1976
 
-7 octobre
 23 septembre
 23 septembre
-1er janvier
 30 mars
 8 novembre
 22 mars
@@ -1174,10 +1198,8 @@ Entrée en vigueur
 1er octobre
 5 mai
 
-1995
 1980
 1980
-1986
 1992
 1994
 1978
@@ -1227,33 +1249,12 @@ Entrée en vigueur
 
 1998
 1976
-2005 A
-2002 A
-2004 A
-2006 A
-1977 A
-2001 S
-2004 A
 
 8 janvier
 11 février
-1er avril
-19 juin
-6 février
-21 décembre
-11 novembre
-27 avril
-22 mars
 
 1999
 1977
-2006
-2002
-2005
-2006
-1977
-1992
-2005
 
 0.451.45
 
@@ -1268,6 +1269,13 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Rwanda
+Sainte-Lucie
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
 Sierra Leone
 Slovaquie
 Slovénie
@@ -1276,6 +1284,7 @@ Sri Lanka
 Suède
 Suisse
 Suriname
+Swaziland
 Syrie
 Tadjikistan
 Tanzanie
@@ -1292,7 +1301,15 @@ Venezuela
 Vietnam*
 Yémen
 Zambie
+Zimbabwe
 
+1er décembre
+19 février
+6 octobre
+21 août
+11 juillet
+3 juillet
+22 novembre
 13 décembre
 31 mars
 5 novembre
@@ -1301,6 +1318,7 @@ Zambie
 5 décembre
 16 janvier
 22 juillet
+15 février
 5 mars
 18 juillet
 13 avril
@@ -1317,6 +1335,7 @@ Zambie
 20 septembre
 8 octobre
 28 août
+3 janvier
 
 *
 
@@ -1324,6 +1343,13 @@ a
 
 Entrée en vigueur
 
+2005 A
+2002 A
+2004 A
+2006 A
+1977 A
+2001 S
+2004 A
 1999 A
 1993 S
 1992 S
@@ -1332,6 +1358,7 @@ Entrée en vigueur
 1974 Si
 1976
 1985 A
+2013
 1998 A
 2001 A
 2000 A
@@ -1348,7 +1375,15 @@ Entrée en vigueur
 1988 A
 2007 A
 1991 A
+2013 A
 
+1er avril
+19 juin
+6 février
+21 décembre
+11 novembre
+27 avril
+22 mars
 13 avril
 1er janvier
 25 juin
@@ -1357,6 +1392,7 @@ Entrée en vigueur
 21 décembre
 16 mai
 22 novembre
+15 juin
 5 juillet
 18 novembre
 13 août
@@ -1373,7 +1409,15 @@ Entrée en vigueur
 20 janvier
 8 février
 28 décembre
+3 mai
 
+2006
+2002
+2005
+2006
+1977
+1992
+2005
 2000
 1993
 1991
@@ -1382,6 +1426,7 @@ Entrée en vigueur
 1975
 1976
 1985
+2013
 1998
 2001
 2000
@@ -1398,13 +1443,13 @@ Entrée en vigueur
 1989
 2008
 1991
+2013
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l'UNESCO:
-http://www.unesco.org/new/fr/unesco/
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne
+anglais peuvent être consultés à l’adresse du site Internet de l'UNESCO:
+www.unesco.org/new/fr/unesco/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 Du 10 sept. 1979 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
@@ -1415,6 +1460,17 @@ est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 
 0.451.45
 
+Etats parties
+
 14
 
 Protection de la nature et du paysage
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans réserve
+de ratification (Si)
+
+Entrée en vigueur
