@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Übereinkommen vom 2. Februar 1971 über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2010-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20100811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20100811-de-pdf-a.pdf"
+version: "2013-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20130620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20130620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19751
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Januar 1976
 In Kraft getreten für die Schweiz am 16. Mai 1976
 
-(Stand am 11. August 2010)
+(Stand am 20. Juni 2013)
 
 Die Vertragsparteien,
 in der Erkenntnis der wechselseitigen Abhängigkeit des Menschen und seiner Umwelt;
@@ -294,13 +294,13 @@ haben, am ersten Tag des vierten Monats nach dem Zeitpunkt in Kraft, zu dem zwei
 Drittel der Vertragsparteien eine Annahmeurkunde beim Verwahrer hinterlegt
 haben. Für jede Vertragspartei, die eine Annahmeurkunde nach dem Zeitpunkt
 hinterlegt, zu dem zwei Drittel der Vertragsparteien Annahmeurkunden hinterlegt
-
 10
 
 6
 
 Eingefügt durch Art. 1 des Prot. vom 3. Dez. 1982, in Kraft für die Schweiz seit
-1. Okt. 1986 (AS 1987 380).
+1. Okt. 1986 (AS 1987 380). Gilt nur im Verhältnis zu jenen Staaten, die ihm beigetreten
+sind. Siehe deshalb seinen eigenen Geltungsbereich (SR 0.451.451).
 
 Feuchtgebiete als Lebensraum für Wasser- und Watvögel
 
@@ -354,19 +354,19 @@ Schweiz seit 1. Okt. 1986 (AS 1987 380).
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 11. August 201013
+Geltungsbereich am 20. Juni 201313
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Ägypten
 Albanien
 Algerien
+Andorra
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
@@ -380,6 +380,7 @@ Belarus
 Belgien*
 Belize
 Benin
+Bhutan
 Bolivien
 Bosnien und Herzegowina
 Brasilien
@@ -398,11 +399,11 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Fidschi
 
 9. September
 31. Oktober
 4. November
+23. Juli
 2. Juni
 2. Juni
 4. Mai
@@ -416,6 +417,7 @@ Fidschi
 4. März
 22. April
 24. Januar
+7. Mai
 27. Juni
 24. September
 24. Mai
@@ -434,7 +436,6 @@ Fidschi
 7. September
 22. Januar
 29. März
-11. April
 
 13
 
@@ -445,6 +446,7 @@ Inkrafttreten
 1988
 1995 B
 1983 B
+2012
 2005 B
 2003 B
 1992
@@ -458,6 +460,7 @@ Inkrafttreten
 1986
 1998 B
 2000 B
+2012 B
 1990 B
 2001 N
 1993 B
@@ -476,11 +479,11 @@ Inkrafttreten
 1990 B
 1999
 1994
-2006 B
 
 9. Januar
 29. Februar
 4. März
+23. November
 2. Oktober
 2. Oktober
 4. September
@@ -494,6 +497,7 @@ Inkrafttreten
 4. Juli
 22. August
 24. Mai
+7. September
 27. Oktober
 1. März
 24. September
@@ -512,11 +516,11 @@ Inkrafttreten
 7. Januar
 22. Mai
 29. Juli
-11. August
 
 1989
 1996
 1984
+2012
 2005
 2003
 1992
@@ -530,6 +534,7 @@ Inkrafttreten
 1986
 1998
 2000
+2012
 1990
 1992
 1993
@@ -548,11 +553,11 @@ Inkrafttreten
 1991
 1999
 1994
-2006
 
-AS 1976 1145, 1978 306, 1981 460, 1983 142, 1984 1064, 1985 1602, 1987 1007,
-1989 184, 1990 1192, 1991 968, 2004 3243, 2005 1521, 2006 4251, 2008 2173 und
-2010 3635. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1976 1139, 1978 306, 1981 460, 1983 142, 1984 1064, 1985 1602, 1987 1007,
+1989 184, 1990 1192, 1991 968, 2004 3243, 2005 1521, 2006 4251, 2008 2173,
+2010 3635 und 2013 2297. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.451.45
 
@@ -564,15 +569,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Fidschi
 Finnland
 Frankreich
 Gabun
 Gambia
 Georgien
 Ghana
+Grenada
 Griechenland
 Guatemala
 Guinea
@@ -597,6 +603,7 @@ Kap Verde
 Kasachstan
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -607,15 +614,15 @@ Kuba
 Lesotho
 Lettland
 Libanon
-Liberia
-Libyen
 
+11. April
 28. Mai
 1. Dezember
 30. Dezember
 16. September
 7. Februar
 22. Februar
+22. Mai
 21. August
 26. Juni
 18. November
@@ -640,6 +647,7 @@ Libyen
 2. Januar
 5. Juni
 12. November
+3. April
 18. Juni
 9. Februar
 18. Juni
@@ -650,17 +658,17 @@ Libyen
 1. Juli
 25. Juli
 16. April
-2. Juli
-5. April
 
 Inkrafttreten
 
+2006 B
 1974
 1986
 1986 U
 1996
 1997 B
 1988 B
+2012 B
 1975 B
 1990 B
 1992 B
@@ -685,6 +693,7 @@ Inkrafttreten
 2007 B
 1990 B
 2002 B
+2013 B
 1998 B
 1995 B
 1998 B
@@ -695,15 +704,15 @@ Inkrafttreten
 2004 B
 1995 B
 1999 B
-2003 B
-2000 B
 
+11. August
 21. Dezember
 9. Januar
 30. April
 16. Januar
 7. Juni
 22. Juni
+22. September
 21. Dezember
 26. Oktober
 18. März
@@ -728,6 +737,7 @@ Inkrafttreten
 2. Mai
 5. Oktober
 12. März
+3. August
 18. Oktober
 9. Juni
 18. Oktober
@@ -738,15 +748,15 @@ Inkrafttreten
 1. November
 25. November
 16. August
-2. November
-5. August
 
+2006
 1975
 1989
 1987
 1997
 1997
 1988
+2012
 1975
 1990
 1993
@@ -771,6 +781,7 @@ Inkrafttreten
 2007
 1990
 2003
+2013
 1998
 1995
 1998
@@ -781,113 +792,111 @@ Inkrafttreten
 2004
 1995
 1999
-2003
-2000
 9
 
 0.451.45
 
-Natur- und Heimatschutz
-
 Vertragsstaaten
+
+Natur- und Heimatschutz
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Liberia
+2. Juli
+Libyen
+5. April
 Liechtenstein
-Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Mali
-Malta
-Marokko
-Marshallinseln
-Mauretanien
-Mauritius
-Mazedonien
-Mexiko
-Moldau
-Monaco
-Mongolei
-Montenegro
-Mosambik
-Myanmar
-Namibia
-Nepal
-Neuseeland
-Cook-Inseln
-Niue
-Tokelau
-Nicaragua
-Niederlande
-Aruba
-Niederländische Antillen
-Niger
-Nigeria
-Norwegen
-Österreich
-Pakistan
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-
 6. August
+Litauen
 20. August
+Luxemburg
 15. April
+Madagaskar
 25. September
+Malawi
 14. November
+Malaysia
 10. November
+Mali
 25. Mai
+Malta
 30. September
+Marokko
 20. Juni
+Marshallinseln
 13. Juli
+Mauretanien
 22. Oktober
+Mauritius
 30. Mai
+Mazedonien
 4. April
+Mexiko
 4. Juli
+Moldau
 20. Juni
+Monaco
 20. August
+Mongolei
 8. Dezember
+Montenegro
 26. April
+Mosambik
 3. August
+Myanmar
 17. November
+Namibia
 23. August
+Nepal
 17. Dezember
+Neuseeland
 13. August
+Cook-Inseln
 13. August
+Niue
 13. August
+Tokelau
 13. August
+Nicaragua
 30. Juli
+Niederlande
 23. Mai
-1. Januar
+Aruba
 23. Mai
+Curaçao
+23. Mai
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+23. Mai
+Sint Maarten
+23. Mai
+Niger
 30. April
+Nigeria
 2. Oktober
+Norwegen
 9. Juli
+Oman
+19. April
+Österreich
 16. Dezember
+Pakistan
 23. Juli
+Palau
 18. Oktober
+Panama
 26. November
-16. März
-7. Juni
-30. März
-8. Juli
-22. November
-
 10
 
 Inkrafttreten
 
+2003 B
+2000 B
 1991 B
 1993 B
 1998
@@ -916,21 +925,11 @@ Inkrafttreten
 1976 U
 1997 B
 1980
-1986
 1980
-1987 U
-2000 B
-1974 U
-1982 B
-1976
-2002 B
-1990 B
-1993 B
-1995
-1992
-1994 B
-1977 B
+1980
 
+2. November
+5. August
 6. Dezember
 20. Dezember
 15. August
@@ -959,21 +958,11 @@ Inkrafttreten
 13. Dezember
 30. November
 23. September
-1. Januar
 23. September
-30. August
-2. Februar
-21. Dezember
-16. April
-23. November
-18. Februar
-26. November
-16. Juli
-7. Oktober
-30. März
-8. November
-22. März
+23. September
 
+2003
+2000
 1991
 1993
 1998
@@ -1002,20 +991,41 @@ Inkrafttreten
 1976
 1997
 1980
-1986
+1980
+1980
+
+1980
+1980
+1987 U
+2000 B
+1974 U
+2013 B
+1982 B
+1976
+2002 B
+1990 B
+
+23. September
+23. September
+30. August
+2. Februar
+21. Dezember
+19. August
+16. April
+23. November
+18. Februar
+26. November
+
+1980
 1980
 1987
 2001
 1975
+2013
 1983
 1976
 2003
 1990
-1993
-1995
-1992
-1994
-1978
 
 0.451.45
 
@@ -1027,31 +1037,37 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
 Portugal
 Ruanda
 Rumänien
 Russland*
-St. Lucia
 Sambia
 Samoa
+São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
 Serbien
 Seychellen
 Sierra Leone
+Simbabwe
 Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Lucia
 Südafrika
 Sudan
 Suriname
+Swasiland
 Syrien
-São Tomé und Príncipe
 Tadschikistan
 Tansania
 Thailand
@@ -1066,35 +1082,36 @@ Uganda
 Ukraine
 Ungarn*
 Uruguay
-Usbekistan
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
-Akrotiri und Dhekelia
 
+16. März
+7. Juni
+30. März
+8. Juli
+22. November
 24. November
 1. Dezember
 21. Mai
 11. Oktober
-19. Februar
 28. August
 6. Oktober
+21. August
 5. Dezember
 16. Januar
 11. Juli
 3. Juli
 22. November
 13. Dezember
+3. Januar
 31. März
 5. November
 4. Mai
 15. Juni
+19. Februar
 12. März
 7. Januar
 22. Juli
+15. Februar
 5. März
-21. August
 18. Juli
 13. April
 13. Mai
@@ -1109,37 +1126,38 @@ Akrotiri und Dhekelia
 15. Juli
 11. April
 22. Mai
-8. Oktober
-23. November
-29. August
-18. Dezember
-5. Januar
-28. Juni
 
 Inkrafttreten
 
+1993 B
+1995
+1992
+1994 B
+1977 B
 1980
 2005 B
 1991 B
 1976
-2002 B
 1991 B
 2004 B
+2006 B
 1974 U
 1976
 1977 B
 2001 N
 2004 B
 1999 B
+2013 B
 1993 N
 1992 N
 1982 B
 1990 B
+2002 B
 1975 U
 2005 B
 1985 B
+2013
 1998 B
-2006 B
 2001 B
 2000 B
 1998 U
@@ -1154,35 +1172,36 @@ Inkrafttreten
 1997 N
 1979 B
 1984 B
-2001 B
-1988 N
-2007 B
-1986
-1976
-2002 B
 
+16. Juli
+7. Oktober
+30. März
+8. November
+22. März
 24. März
 1. April
 21. September
 11. Februar
-19. Juni
 28. Dezember
 6. Februar
+21. Dezember
 21. Dezember
 16. Mai
 11. November
 27. April
 22. März
 13. April
+3. Mai
 1. Januar
 25. Juni
 4. September
 15. Oktober
+19. Juni
 21. Dezember
 7. Mai
 22. November
+15. Juni
 5. Juli
-21. Dezember
 18. November
 13. August
 13. September
@@ -1197,35 +1216,36 @@ Inkrafttreten
 11. Februar
 11. August
 22. September
-8. Februar
-23. März
-29. Dezember
-18. Dezember
-5. Mai
-28. Oktober
 
+1993
+1995
+1992
+1994
+1978
 1981
 2006
 1991
 1977
-2002
 1991
 2005
+2006
 1975
 1976
 1977
 1992
 2005
 2000
+2013
 1993
 1991
 1982
 1990
+2002
 1975
 2005
 1985
+2013
 1998
-2006
 2001
 2000
 1998
@@ -1240,12 +1260,6 @@ Inkrafttreten
 1977
 1979
 1984
-2002
-1989
-2007
-1986
-1976
-2002
 11
 
 0.451.45
@@ -1258,9 +1272,19 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Usbekistan
+8. Oktober
+Venezuela
+23. November
+Vereinigte Arabische Emirate 29. August
+Vereinigte Staaten
+18. Dezember
+Vereinigtes Königreich
+5. Januar
+Akrotiri und Dhekelia
+28. Juni
 Anguilla
 15. Februar
 Bermudas
@@ -1270,8 +1294,10 @@ Britische Jungferninseln
 Britisches Territorium im
 Indischen Ozean
 8. September
-Falkland-Inseln und abhängige Gebiete (Südgeorgien
-und Südliche SandwichInseln)
+Falkland-Inseln und
+abhängige Gebiete
+(Südgeorgien und
+Südliche Sandwich-Inseln)
 5. Januar
 Gibraltar
 5. Januar
@@ -1308,14 +1334,32 @@ a
 
 Inkrafttreten
 
+2001 B
+1988 N
+2007 B
+1986
+1976
+2002 B
 1991
 1976
 1991
 
+8. Februar
+23. März
+29. Dezember
+18. Dezember
+5. Mai
+28. Oktober
 15. Juni
 5. Mai
 15. Juni
 
+2002
+1989
+2007
+1986
+1976
+2002
 1991
 1976
 1991
@@ -1375,7 +1419,8 @@ Inkrafttreten
 2001
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der UNESCO eingesehen werden:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der UNESCO eingesehen werden:
 http://www.unesco.org/new/en/unesco/
 Vom 10. Sept. 1979 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
