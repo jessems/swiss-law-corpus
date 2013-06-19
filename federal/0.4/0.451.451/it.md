@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protocollo del 3 dicembre 1982 che modifica la Convenzione sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri"
 lang: "it"
-version: "2010-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20100811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20100811-it-pdf-a.pdf"
+version: "2013-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20130620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20130620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conchiuso a Parigi il 3 dicembre 1982
 Firmato dalla Svizzera il 30 maggio 19842
 Entrato in vigore per la Svizzera il 1° ottobre 1986
 
-(Stato 11 agosto 2010)
+(Stato 20 giugno 2013)
 
 Le Parti contraenti,
 considerato che per l’efficacia della Convenzione sulle zone umide d’importanza
@@ -33,13 +33,12 @@ emendamento, per cui risulterebbe ardua qualsiasi modificazione del testo eventu
 hanno convenuto quanto segue:
 Art. 1
 Tra gli articoli 10 e 11 della Convenzione è inserito l’articolo seguente:
+Art. 10bis
 …4
 Art. 2
 Alla locuzione «il testo inglese servendo da riferimento in caso di divergenze
 d’interpretazione», contenuta nella clausola seguente l’articolo 12 della Convenzione, è sostituita la locuzione «tutti i testi essendo parimenti autentici».
-Art. 3
-Il testo rettificato della versione originale francese della Convenzione è riprodotto in
-allegato al presente Protocollo.
+
 RU 1987 380
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -49,7 +48,7 @@ Senza riserva di ratificazione.
 3
 RS 0.451.145
 4
-Il testo della modifica può essere consultato alla ru 1987 380..
+Il testo della mod. può essere consultato alla RU 1987 380.
 
 1
 
@@ -57,6 +56,9 @@ Il testo della modifica può essere consultato alla ru 1987 380..
 
 Protezione della natura e del paesaggio
 
+Art. 3
+Il testo rettificato della versione originale francese della Convenzione è riprodotto in
+allegato al presente Protocollo.
 Art. 4
 Il presente Protocollo è aperto alla firma, dal 3 dicembre 1982, alla sede
 dell’UNESCO a Parigi.
@@ -98,8 +100,6 @@ ratificazione, accettazione o approvazione oppure della ratificazione, accettazi
 approvazione o adesione.
 3. Per quanto concerne qualsiasi Stato che diventa Parte contraente del presente
 Protocollo nel modo descritto nei numeri 1 e 2 dell’articolo 5 durante il periodo
-intercorrente tra l’apertura alla firma e l’entrata in vigore del presente Protocollo,
-quest’ultimo entra in vigore alla data stabilita nel numero I.
 
 2
 
@@ -108,6 +108,8 @@ degli uccelli acquatici e palustri. Prot.
 
 0.451.451
 
+intercorrente tra l’apertura alla firma e l’entrata in vigore del presente Protocollo,
+quest’ultimo entra in vigore alla data stabilita nel numero I.
 Art. 7
 1. Il testo originale del presente Protocollo nelle lingue inglese e francese, ciascuna
 versione essendo parimente autentica, sarà affidato al Depositario, il quale ne rilascerà copie certificate conformi a tutte le Parti che l’avranno firmato o che avranno
@@ -147,7 +149,7 @@ RS 0.120
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione l'11 agosto 20106
+Campo d’applicazione il 20 giugno 20136
 Stati partecipanti
 
 Ratifica
@@ -155,7 +157,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
 Albania
 Antigua e Barbuda
@@ -171,6 +173,7 @@ Barbados
 Belarus
 Belize
 Benin
+Bhutan
 Bolivia
 Botswana
 Brasile
@@ -185,12 +188,13 @@ Ceca, Repubblica
 Ciad
 Cile
 Cina
-Hong Kong
+Hong Kong a
 Cipro
 Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corea (Sud)
 
 31 ottobre
 2 giugno
@@ -206,6 +210,7 @@ Congo (Kinshasa)
 10 settembre
 22 aprile
 24 gennaio
+7 maggio
 27 giugno
 9 dicembre
 24 maggio
@@ -226,6 +231,7 @@ Congo (Kinshasa)
 9 febbraio
 18 giugno
 18 gennaio
+28 marzo
 
 6
 
@@ -247,6 +253,7 @@ Entrata in vigore
 1999 S
 1998 A
 2000 A
+2012 A
 1990 A
 1996 A
 1993 A
@@ -267,6 +274,7 @@ Entrata in vigore
 1995 A
 1998 A
 1996 A
+1997 A
 
 29 febbraio
 2 ottobre
@@ -282,6 +290,7 @@ Entrata in vigore
 21 dicembre
 22 agosto
 24 maggio
+7 settembre
 27 ottobre
 9 aprile
 24 settembre
@@ -302,6 +311,7 @@ Entrata in vigore
 9 giugno
 18 ottobre
 18 maggio
+28 luglio
 
 1996
 2005
@@ -317,6 +327,7 @@ Entrata in vigore
 1991
 1998
 2000
+2012
 1990
 1997
 1993
@@ -337,11 +348,12 @@ Entrata in vigore
 1995
 1998
 1996
+1997
 
-RU 1987 390 1008, 1989 185, 1990 1193, 1991 969, 2004 3247, 2005 1523, 2006 4253,
-2008 2175 e 2010 3637.
+RU 1987 380 1008, 1989 185, 1990 1193, 1991 969, 2004 3247, 2005 1523, 2006 4253,
+2008 2175, 2010 3637 e 2013 2299.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 Zone umide d’importanza internazionale segnatamente come habitat
 degli uccelli acquatici e palustri. Prot.
@@ -353,9 +365,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
-Corea (Sud)
 Costa Rica
 Côte d'Ivoire
 Cuba
@@ -380,6 +391,7 @@ Giappone
 Gibuti
 Giordania
 Grecia
+Grenada
 Guatemala
 Guinea
 Guinea equatoriale
@@ -394,8 +406,9 @@ Islanda
 Isole Marshall
 Israele
 Italia
+Kazakstan
+Kenya
 
-28 marzo
 27 dicembre
 27 febbraio
 12 aprile
@@ -420,6 +433,7 @@ Italia
 22 novembre
 15 marzo
 2 giugno
+22 maggio
 26 giugno
 18 novembre
 2 giugno
@@ -434,12 +448,13 @@ Italia
 13 luglio
 12 novembre
 27 luglio
+2 gennaio
+5 giugno
 
 0.451.451
 
 Entrata in vigore
 
-1997 A
 1991
 1996 A
 2001
@@ -464,6 +479,7 @@ Entrata in vigore
 2002 A
 1984 F
 1988 A
+2012
 1990 A
 1992 A
 2003 A
@@ -478,8 +494,9 @@ Entrata in vigore
 2004 A
 1996
 1987
+2007 A
+1990 A
 
-28 luglio
 27 aprile
 27 giugno
 12 agosto
@@ -504,6 +521,7 @@ Entrata in vigore
 22 marzo
 1° ottobre
 2 giugno
+22 settembre
 26 ottobre
 18 marzo
 2 ottobre
@@ -518,8 +536,9 @@ Entrata in vigore
 13 novembre
 12 marzo
 27 luglio
+2 maggio
+5 ottobre
 
-1997
 1992
 1996
 2001
@@ -544,6 +563,7 @@ Entrata in vigore
 2003
 1986
 1988
+2012
 1990
 1993
 2003
@@ -558,7 +578,8 @@ Entrata in vigore
 2004
 1997
 1987
-
+2007
+1990
 5
 
 0.451.451
@@ -572,10 +593,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
-Kazakstan
-Kenya
 Kirghizistan
 Lesotho
 Lettonia
@@ -607,16 +626,18 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Palau
 Panama
 Papua Nuova Guinea
 Paraguay
+Perù
 
-2 gennaio
-5 giugno
 12 novembre
 1° luglio
 25 luglio
@@ -649,9 +670,8 @@ Paraguay
 9 febbraio
 12 ottobre
 12 ottobre
+12 ottobre
 
-2007 A
-1990 A
 2002 A
 2004 A
 1995 A
@@ -684,27 +704,8 @@ Paraguay
 1987 F
 1983
 1983
+1983
 
-13 agosto
-18 ottobre
-26 novembre
-16 marzo
-7 giugno
-
-1985 A
-2002 A
-1990 A
-1993 A
-1995
-
-6
-
-Entrata in vigore
-
-2 maggio
-2007
-5 ottobre
-1990
 12 febbraio
 2003
 1° novembre 2004
@@ -760,15 +761,46 @@ Entrata in vigore
 1986
 1° ottobre
 1986
-1° ottobre
-1986
-18 febbraio
-2003
-26 novembre 1990
-16 luglio
-1993
-7 ottobre
+
+12 ottobre
+12 ottobre
+13 agosto
+18 ottobre
+26 novembre
+16 marzo
+7 giugno
+30 marzo
+
+1983
+1983
+1985 A
+2002 A
+1990 A
+1993 A
 1995
+1992
+
+1° ottobre
+1° ottobre
+1° ottobre
+18 febbraio
+26 novembre
+16 luglio
+7 ottobre
+30 marzo
+
+6
+
+Entrata in vigore
+
+1986
+1986
+1986
+2003
+1990
+1993
+1995
+1992
 
 0.451.451
 
@@ -782,10 +814,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
-Perù
-30 marzo
 Polonia
 8 febbraio
 Portogallo
@@ -816,7 +846,7 @@ Jersey
 Montserrat
 19 aprile
 Sant'Elena e dipendenze
-(Ascension e Tristan da Cunha)19 aprile
+(Ascension e Tristan da Cunha) 19 aprile
 Territorio britannico dell'Oceano
 Indiano
 8 settembre
@@ -856,10 +886,15 @@ Sudafrica
 26 maggio
 Sudan
 7 gennaio
+Svezia
+3 maggio
+Svizzera
+30 maggio
+Tagikistan
+18 luglio
 
 Entrata in vigore
 
-1992
 1984 A
 1984 A
 1984
@@ -867,7 +902,6 @@ Entrata in vigore
 1984
 1984
 
-30 marzo
 1° ottobre
 1° ottobre
 1° ottobre
@@ -875,7 +909,6 @@ Entrata in vigore
 1° ottobre
 1° ottobre
 
-1992
 1986
 1986
 1986
@@ -935,6 +968,9 @@ Entrata in vigore
 1986
 1983 F
 2005 A
+1984 F
+1984 F
+2001 A
 
 8 gennaio
 5 aprile
@@ -955,6 +991,9 @@ Entrata in vigore
 18 dicembre
 1° ottobre
 7 maggio
+1° ottobre
+1° ottobre
+18 novembre
 
 1999
 2006
@@ -975,7 +1014,9 @@ Entrata in vigore
 1986
 1986
 2005
-
+1986
+1986
+2001
 7
 
 0.451.451
@@ -989,11 +1030,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
-di ratificazione (F)
+di ratifica (F)
 
-Svezia
-Svizzera
-Tagikistan
 Tanzania
 Thailandia
 Togo
@@ -1009,10 +1047,8 @@ Venezuela
 Vietnam
 Yemen
 Zambia
+Zimbabwe
 
-3 maggio
-30 maggio
-18 luglio
 13 aprile
 13 maggio
 4 luglio
@@ -1028,16 +1064,16 @@ Zambia
 20 settembre
 8 ottobre
 28 agosto
+3 gennaio
 
 *
+
+a
 
 8
 
 Entrata in vigore
 
-1984 F
-1984 F
-2001 A
 2000 A
 1998
 1995 A
@@ -1053,10 +1089,8 @@ Entrata in vigore
 1988 A
 2008 A
 1991 A
+2013 A
 
-1° ottobre
-1° ottobre
-18 novembre
 13 agosto
 13 settembre
 4 novembre
@@ -1072,10 +1106,8 @@ Entrata in vigore
 20 gennaio
 8 febbraio
 28 dicembre
+3 maggio
 
-1986
-1986
-2001
 2000
 1998
 1995
@@ -1091,9 +1123,15 @@ Entrata in vigore
 1989
 2008
 1991
+2013
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francese e inglese
 possono essere consultati sul sito Internet dell’UNESCO:
-http://www.unesco.org/new/en/unesco/ o richiesti alla Direzione del diritto internazionale
+www.unesco.org/new/en/unesco/ o richiesti alla Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Dal 1° ott. 1986 al 30 giu. 1997 il Prot. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 9 giu. 1997, il Prot. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
