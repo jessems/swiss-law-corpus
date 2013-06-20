@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.100"
 title: "Regolamento delle borse di studio"
 lang: "it"
-version: "2012-09-28"
-source: "https://www.lexfind.ch/tolv/121117/it"
+version: "2013-06-21"
+source: "https://www.lexfind.ch/tolv/121119/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21909"
 format: "pdf"
 ---
@@ -65,8 +65,6 @@ Limite d’età
 Art. 3
 d’inizio della formazione per la quale è richiesta la borsa di studio, non hanno ancora compiuto o
 non compiano il quarantesimo anno d’età.
-
-1
 
 2Fanno eccezione i richiedenti per una formazione professionale di base o per una riqualificazione
 
@@ -134,8 +132,6 @@ unità di riferimento;
 –
 spese per interessi passivi privati ed aziendali secondo la LT, per un massimo di
 fr. 3’000.– annuali per unità di riferimento.
-
-2
 
 3Determinante è l’ultima tassazione annuale emanata, risalente al massimo ai tre anni precedenti
 
@@ -208,8 +204,6 @@ Art. 10
 minimo vitale (COSAS), per il richiedente che durante la formazione vive fuori dall’abitazione
 familiare;
 
-3
-
 –
 
 supplemento d’integrazione (COSAS) se il richiedente è coniugato, convivente o vincolato da
@@ -280,8 +274,6 @@ comprovate necessità sportive o artistiche che non possono essere soddisfatte c
 Ticino e, per gli sportivi d’élite, di un’attestazione rilasciata dalle federazioni sportive sullo statuto
 di sportivo d’élite.
 
-4
-
 2La Divisione della scuola, per il tramite dell’Ufficio dell’educazione fisica scolastica e la Divisione
 
 della formazione professionale sono competenti per definire la qualifica di sportivo d’élite e per
@@ -340,8 +332,6 @@ se è concomitante o segue la frequenza di un corso linguistico. La durata del c
 deve essere di almeno 12 settimane e la durata totale (stage + corso) non deve superare le 48
 settimane. A fine periodo il richiedente deve documentare l’attestato di partecipazione al corso,
 allo stage ed il certificato d’esame conseguito.
-
-5
 
 6La mancata trasmissione della documentazione richiesta potrà comportare la modifica della
 
@@ -419,8 +409,6 @@ il finanziamento dell’istruzione dei figli.
 l’intero ciclo di formazione, ritenuto che un determinato anno può essere ripetuto o comportare
 una formazione di pari grado una sola volta.
 
-6
-
 7Il prestito di studio è concesso da un importo minimo di fr. 1’000.– annuali fino ad un massimo di
 
 fr. 50’000.– per l’assolvimento dell’intera formazione.
@@ -484,8 +472,6 @@ in caso di tutela, dal tutore.
 
 Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
 
-7
-
 2La domanda deve essere presentata prima dell’inizio della formazione per la quale è richiesto il
 
 contributo. Se la domanda è presentata a formazione iniziata, il contributo sarà calcolato pro rata
@@ -509,7 +495,10 @@ pratica rimane sospesa. L’Ufficio assegna al richiedente un ultimo termine di 
 trasmettere quanto richiesto. Se, scaduto questo termine, la documentazione e le autorizzazioni
 chieste sono ancora insufficienti, la domanda viene respinta, riservato il capoverso 4.
 4Ove il richiedente fosse oggettivamente impossibilitato a produrre tutta la documentazione e le
-autorizzazioni chieste, l’Ufficio può chiedere le informazioni mancanti all’autorità tributaria ticinese.
+autorizzazioni chieste, l’Ufficio può chiedere le informazioni mancanti all’autorità tributaria. Qualora
+ciò fosse inattuabile o la richiesta risultasse infruttuosa, a titolo eccezionale la decisione può
+4
+essere presa sulla base dei soli dati disponibili.
 5Il richiedente di borsa di studio ha l’obbligo di comunicare all’Ufficio ogni cambiamento negli studi
 o nella condizione economica.
 Elaborazione dei dati fiscali
@@ -543,16 +532,16 @@ Una decisione anteriore, cresciuta in giudicato, è sottoposta a riesame qualora
 richiedente sia venuto a conoscenza di fatti nuovi rilevanti che non potevano essere prodotti in
 precedenza.
 Capitolo dodicesimo
-Disposizioni transitorie e finali
-Norma transitoria
 2
-3
 
 Nota marginale modificata dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
 Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
+4
+Cpv. modificato dal R 18.6.2013; in vigore dal 21.6.2013 - BU 2013, 282.
+3
 
-8
-
+Disposizioni transitorie e finali
+Norma transitoria
 1Il richiedente che ha già ricevuto un assegno di studio per una formazione in corso per
 Art. 34
 l’anno 2011/2012 può ottenere dei prestiti speciali di transizione qualora l’assegno calcolato
@@ -565,7 +554,6 @@ fr. 2’000.–.
 ciclo di studio iniziato prima dell’entrata in vigore del presente regolamento.
 4L'importo totale del prestito speciale di transizione cumulato al prestito di cui all’art. 24 non potrà
 superare il massimo di fr. 50’000.– (art. 24 cpv. 7).
-
 Abrogazione
 Art. 35
 
@@ -577,5 +565,3 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 esecutivi ed entra in vigore il 1° maggio 2012, con effetto per l’anno scolastico 2012/2013.
 
 Pubblicato nel BU 2012, 158.
-
-9
