@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.860"
 title: "Arrêté concernant la médecine scolaire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54595/fr"
+version: "2013-06-21"
+source: "https://www.lexfind.ch/tolv/54597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10262"
 format: "pdf"
 ---
@@ -18,10 +18,10 @@ Arrêté
 concernant la médecine scolaire
 
 Etat au
-24 mai 2006
+21 juin 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la lutte contre la tuberculose, du 13 juin 19281);
+vu la loi fédérale sur la lutte contre la tuberculose, du 13 juin 1928 1);
 vu la loi de santé, du 6 février 19952);
 vu la loi sur les vaccinations, du 28 février 19613);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
@@ -55,7 +55,9 @@ Elle est consultée notamment pour:
 – assurer la mise à jour des documents et outils liés à la médecine scolaire;
 – mettre en œuvre des activités de prévention et de promotion de la santé
 dans le cadre scolaire.
-FO 2005 No 7
+o
+
+FO 2005 N 7
 1)
 RS 818.102
 2)
@@ -83,9 +85,10 @@ Elle rédige un rapport annuel à l'intention du département.
 6
 
 Les membres de la commission de médecine scolaire, à l'exception du
-représentant du service cantonal de la santé publique, reçoivent pour leur
-présence aux séances des indemnités équivalentes à celles prévues par la loi
-d'organisation du Grand Conseil, du 22 mars 19937).
+service cantonal de la santé publique, reçoivent les indemnités prévues par
+l'arrêté concernant les indemnités de présence et de déplacement des
+membres des commissions administratives, consultatives, d'examens ou
+d'experts, du 26 décembre 19727).
 Art. 3 Les prestations obligatoires qui doivent être fournies dans le cadre de
 la médecine scolaire font l'objet de directives édictées par le département.
 Art. 4 1La commission scolaire, le cas échéant la direction de l'école, passe
@@ -122,16 +125,16 @@ Art. 6 Les textes suivants sont abrogés:
 –
 
 l'arrêté concernant la médecine scolaire, du 10 janvier 19928);
-l'arrêté complémentaire relatif à la médecine scolaire, du 6 janvier 19889);
+l'arrêté complémentaire relatif à la médecine scolaire, du 6 janvier 1988 9);
 le tarif de la médecine scolaire, du 16 mars 199210);
-la décision modifiant le tarif de la médecine scolaire, du 4 janvier 199311).
+la décision modifiant le tarif de la médecine scolaire, du 4 janvier 1993 11).
 
 Art. 7
 2005.
 
 1
 
-Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
+Le présent arrêté entre en vigueur avec effet rétroactif au 1 er janvier
 
 2
 
@@ -140,7 +143,7 @@ législation neuchâteloise.
 
 7)
 
-RSN 151.10
+RSN 152.72
 RLN XVI 194
 9)
 RLN XIII 203
