@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/174459/fr"
+version: "2013-06-22"
+source: "https://www.lexfind.ch/tolv/174460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -494,7 +494,7 @@ La direction du degré secondaire II et du degré tertiaire ne relevant pas des 
 directrice générale dont le mandat est fixé dans un cahier des charges.
 Art. 46(130)
 Art. 47(132) Conditions d'admission, de promotion et d'obtention des titres
-1 Les conditions d'admission, de promotion et, aux degrés secondaire II et tertiaire, d’obtention des titres, sont fixées ou précisées par voie règlementaire.
+1 Les conditions d'admission, de promotion et, aux degrés secondaire II et tertiaire, d’obtention des titres, sont fixées ou précisées par voie réglementaire.
 2 La répétition d'une année scolaire ne constitue pas un droit au degré secondaire II et au degré tertiaire ne relevant pas des hautes écoles; pour le degré secondaire I, l’article 54D est
 applicable. Les conditions de son autorisation sont fixées par règlement.
 Art. 48(53) Certificats annuels
@@ -511,7 +511,7 @@ b) certificat fédéral de capacité;
 c) certificat fédéral de maturité professionnelle délivré par les centres.
 3 Les centres de formation professionnelle peuvent délivrer des diplômes d’école supérieure au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002. Ils
 peuvent également assurer des cours préparatoires à un examen professionnel fédéral ou professionnel fédéral supérieur conduisant à un brevet ou à un diplôme. Ils peuvent être
-autorisés par voie règlementaire à offrir des formations reconnues par le canton conduisant à l'obtention d'un brevet cantonal.
+autorisés par voie réglementaire à offrir des formations reconnues par le canton conduisant à l'obtention d'un brevet cantonal.
 Art. 49A(112)
 Art. 50(53) Taxes
 1 Les taxes scolaires sont fixées par règlements.
