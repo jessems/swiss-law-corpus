@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130601-fr-pdf-a.pdf"
+version: "2013-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130624-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er juin 2013)
+du 26 octobre 2011 (Etat le 24 juin 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -9170,13 +9170,15 @@ Semences de taureaux (doses ou unités d’utilisation)
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
 20
+
 21
 
 62
 
-Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437) et le ch. I de l’O de
-l’OFAG du 12 avril 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1099).
-Applicable à partir du 1er juil. 2012
+Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I des O de
+l’OFAG du 12 avril 2013 (RO 2013 1099) et du 10 juin 2013, en vigueur depuis le
+24 juin 2013 (RO 2013 1735).
+Applicable à partir du 1er juil. 2012.
 
 Ordonnance sur les importations agricoles
 
@@ -9488,6 +9490,7 @@ Numéro du contingent tarifaire
 14
 14.1
 14.1.1
+14.1.2
 14.2
 
 Désignation de la marchandise
@@ -9498,6 +9501,8 @@ semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
 Augmentation temporaire du contingent tarifaire
 pour 201322
+Augmentation temporaire du contingent tarifaire
+pour 2013
 Produits à base de pommes de terre
 
 Contingent tarifaire
@@ -9507,6 +9512,7 @@ Contingent tarifaire
 22 250
 18 250
 6 000
+3 000
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9545,8 +9551,6 @@ Désignation de la marchandise
 
 Légumes congelés
 
-10. Marché des fruits frais
-
 22
 
 66
@@ -9560,6 +9564,9 @@ Contingent tarifaire
 
 Ordonnance sur les importations agricoles
 
+916.01
+
+10. Marché des fruits frais
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
@@ -9576,8 +9583,6 @@ Abricots, cerises, prunes et prunelles
 19
 
 Autres fruits, frais
-
-916.01
 
 Contingent tarifaire
 (en tonnes)
@@ -9632,14 +9637,14 @@ Contingent tarifaire
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
-12. Marchés du blé dur, du blé panifiable et des
-céréales secondaires destinés à l’alimentation humaine
 67
 
 916.01
 
 Agriculture
 
+12. Marchés du blé dur, du blé panifiable et des
+céréales secondaires destinés à l’alimentation humaine
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
