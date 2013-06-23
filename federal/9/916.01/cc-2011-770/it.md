@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130601-it-pdf-a.pdf"
+version: "2013-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130624/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130624-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° giugno 2013)
+del 26 ottobre 2011 (Stato 24 giugno 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -9526,8 +9526,8 @@ Volume del contingente doganale (capi)
 20
 21
 
-Aggiornato dai n. I delle O dell’UFAG del 23 mag. 2012 (RU 2012 3437) e del 12 apr.
-2013, in vigore dal 1° mag. 2013 (RU 2013 1099).
+Aggiornato dai n. I delle O dell’UFAG del 23 mag. 2012 (RU 2012 3437), del 12 apr.
+2013 (RU 2013 1099) e del 10 giu. 2013, in vigore dal 24 giu. 2013 (RU 2013 1735).
 con effetto dal 1° lug. 2012
 
 63
@@ -9868,10 +9868,13 @@ di patate, di cui:
 Patate, comprese patate da semina
 Aumento temporaneo del contingente doganale
 per il 201322
+Aumento temporaneo del contingente doganale
+per il 2013
 Prodotti a base di patate
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 Volume del contingente doganale
@@ -9881,6 +9884,7 @@ Volume del contingente doganale
 22 250
 18 250
 6 000
+3 000
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni
