@@ -3,343 +3,237 @@ jurisdiction: "AI"
 number: "850.010"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2005-10-31"
-source: "https://www.lexfind.ch/tolv/187827/de"
+version: "2013-06-24"
+source: "https://ai.clex.ch/api/de/texts_of_law/850.010/versions/1381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/817"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-1
+850.010
 
-989
+Verordnung über die öffentliche Sozialhilfe \*
 
-Verordnung
-über die öffentliche Sozialhilfe (ShiV)
-vom 1. Oktober 20011
+(ShiV)
+
+vom 01.10.2001 (Stand 24.06.2013)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-in Ausführung von Art. 2 und 29 des Gesetzes über die öffentliche Sozialhilfe vom
-29. April 2001 (Sozialhilfegesetz, ShiG) sowie gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+in Ausführung von Art. 2 und 29 des Gesetzes über die öffentliche Sozialhilfe vom 29. April 2001 (Sozialhilfegesetz, ShiG) sowie gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-l. Allgemeine Bestimmungen
 
-Art. 13
-1
+# l. Allgemeine Bestimmungen
 
-Die Aufsicht über den Vollzug des Sozialhilfegesetzes und der dazugehörigen Ausführungsbestimmungen obliegt der Standeskommission.
+###### Art. 1 \* Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Die Aufsicht über den Vollzug des Sozialhilfegesetzes und der dazugehörigen Ausführungsbestimmungen obliegt der Standeskommission.
 
-2
+<sup>2</sup> Der Vollzug obliegt, wenn nicht anders festgelegt wird, dem Gesundheits- und Sozialdepartement (nachfolgend Departement genannt).
 
-Der Vollzug obliegt, wenn nicht anders festgelegt wird, dem Gesundheits- und Sozialdepartement (nachfolgend Departement genannt).
-Art. 24
-Das Sozialamt ist, soweit nicht andere Amtsstellen oder Institutionen zuständig sind,
-Vollzugsstelle der kantonalen Sozialhilfe sowie die zuständige kantonale Behörde im
-Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger
-vom 24. Juni 1977 (Zuständigkeitsgesetz, ZUG).
+###### Art. 2 \* Kantonales Sozialamt
 
-Kantonales Sozialamt
+<sup>1</sup> Das Sozialamt ist, soweit nicht andere Amtsstellen oder Institutionen zuständig sind, Vollzugsstelle der kantonalen Sozialhilfe sowie die zuständige kantonale Behörde im Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 (Zuständigkeitsgesetz, ZUG).
 
-Art. 35
-Die Gewährung von Sozialhilfe an Asylsuchende, Flüchtlinge, Schutzbedürftige,
-vorläufig Aufgenommene und Staatenlose richtet sich ebenfalls nach dem Sozialhilfegesetz und dieser Verordnung. Vorbehalten bleiben eidgenössische Bestimmungen.
+###### Art. 3 \* Asylsuchende, Flüchtlinge, Schutzbedürftige, vorläufig Aufgenommene und Staatenlose
 
-1 Mit Revision vom 25. Oktober 2004 und 31. Oktober 2005.
-2 Titel abgeändert durch GrRB vom 25. Oktober 2004 und 31. Oktober 2005.
-3 Abgeändert durch GrRB vom 31. Oktober 2005.
-4 Abgeändert durch GrRB vom 31. Oktober 2005.
-5 Abgeändert durch GrRB vom 31. Oktober 2005.
+<sup>1</sup> Die Gewährung von Sozialhilfe an Asylsuchende, Flüchtlinge, Schutzbedürftige, vorläufig Aufgenommene und Staatenlose richtet sich ebenfalls nach dem Sozialhilfegesetz und dieser Verordnung. Vorbehalten bleiben eidgenössische Bestimmungen.
 
-Asylsuchende,
-Flüchtlinge,
-Schutzbedürftige, vorläufig Aufgenommene und
-Staatenlose
+###### Art. 4 Private Institutionen
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+<sup>1</sup> Die öffentliche Sozialhilfe fördert die private soziale Tätigkeit und strebt die Zusammenarbeit mit privaten Sozialinstitutionen an.
 
-989
+# II. Materielle Hilfe
 
-2
+###### Art. 5 Art und Mass
 
-Art. 4
-Private Institutionen
+<sup>1</sup> Art und Mass der wirtschaftlichen Hilfe richten sich nach den Vorschriften des Sozialhilfegesetzes und dieser Verordnung sowie nach den örtlichen und persönlichen Verhältnissen, wobei das Sozialamt nach pflichtgemässem Ermessen entscheidet. \*
 
-Die öffentliche Sozialhilfe fördert die private soziale Tätigkeit und strebt die Zusammenarbeit mit privaten Sozialinstitutionen an.
-II. Materielle Hilfe
+<sup>2</sup> Die Standeskommission legt verbindliche Richtlinien für die Bemessung der materiellen Hilfe fest.
 
-Art. 51
-Art und Mass
+<sup>3</sup> Materielle Hilfe wird insbesondere mit der Auszahlung von Bargeld, der Begleichung von Rechnungen, bzw. durch Erteilung von Kostengutsprachen erbracht. \*
 
-1
+###### Art. 6 \* Übernahme von Schulden
 
-Art und Mass der wirtschaftlichen Hilfe richten sich nach den Vorschriften des Sozialhilfegesetzes und dieser Verordnung sowie nach den örtlichen und persönlichen
-Verhältnissen, wobei das Sozialamt nach pflichtgemässem Ermessen entscheidet.
-2
+<sup>1</sup> Wirtschaftliche Hilfe wird in der Regel nur für die laufenden Bedürfnisse des Hilfeempfängers gewährt. Schulden, insbesondere Mietzinsen und Krankenkassenprämien können ausnahmsweise übernommen werden, wenn dadurch eine bestehende oder drohende Notlage behoben werden kann (Art. 11 Abs. 2 ShiG).
 
-Die Standeskommission legt verbindliche Richtlinien für die Bemessung der materiellen Hilfe fest.
-3
+<sup>2</sup> Übersteigt die zu übernehmende Schuld den Betrag von Fr. 20'000.-- ist die Zustimmung der Standeskommission erforderlich (Art. 11 Abs. 3 ShiG).
 
-Materielle Hilfe wird insbesondere mit der Auszahlung von Bargeld, der Begleichung
-von Rechnungen, bzw. durch Erteilung von Kostengutsprachen erbracht.
-Art. 62
-Übernahme von
-Schulden
+# III. Andere Hilfsangebote
 
-1
+###### Art. 7 Persönliche Hilfe
 
-Wirtschaftliche Hilfe wird in der Regel nur für die laufenden Bedürfnisse des Hilfeempfängers gewährt. Schulden, insbesondere Mietzinsen und Krankenkassenprämien können ausnahmsweise übernommen werden, wenn dadurch eine bestehende
-oder drohende Notlage behoben werden kann (Art. 11 Abs. 2 ShiG).
-2
+<sup>1</sup> Wer in einer persönlichen Notlage der Hilfe bedarf, kann um Beratung und Betreuung nachsuchen.
 
-Übersteigt die zu übernehmende Schuld den Betrag von Fr. 20'000.-- ist die Zustimmung der Standeskommission erforderlich (Art. 11 Abs. 3 ShiG).
-III. Andere Hilfsangebote
+<sup>2</sup> Die persönliche Hilfe umfasst:
 
-Art. 7
-Persönliche Hilfe
+- a) Beratung und Betreuung durch eine geeignete Person oder Stelle;
+- b) ärztliche oder therapeutische Untersuchung oder Behandlung;
+- c) Einkommensverwaltung durch eine geeignete Person oder Stelle;
+- d) Weisungen über die richtige Verwendung der wirtschaftlichen Hilfe oder über die Aufnahme einer zumutbaren Arbeit.
 
-1
+###### Art. 8 Beschäftigungsprogramme
 
-Wer in einer persönlichen Notlage der Hilfe bedarf, kann um Beratung und Betreuung nachsuchen.
-2
+<sup>1</sup> Für Arbeitslose, die ihre Ansprüche auf Taggelder der Arbeitslosenversicherung ausgeschöpft haben oder keine Taggeldansprüche besitzen, kann das Sozialamt allein oder zusammen mit anderen öffentlichen oder privaten Trägern Beschäftigungsprogramme durchführen oder unterstützen.
 
-Die persönliche Hilfe umfasst:
+<sup>2</sup> Die Kostenübernahme für die Teilnahme an einem Beschäftigungsprogramm gilt als materielle Hilfe.
 
-a.
-b.
-c.
-d.
+<sup>3</sup> Hilfsbedürfige können für die Teilnahme an einem Beschäftigungsprogramm verpflichtet werden. Bei Weigerung wird die Unterstützung gekürzt.
 
-Beratung und Betreuung durch eine geeignete Person oder Stelle;
-ärztliche oder therapeutische Untersuchung oder Behandlung;
-Einkommensverwaltung durch eine geeignete Person oder Stelle;
-Weisungen über die richtige Verwendung der wirtschaftlichen Hilfe oder über die
-Aufnahme einer zumutbaren Arbeit.
+###### Art. 9 Kostengutsprache
 
-1 Abgeändert (Abs. 1 und 3) durch GrRB vom 31. Oktober 2005.
-2 Abgeändert durch GrRB vom 31. Oktober 2005.
+<sup>1</sup> Bedarf der Hilfsbedürftige einer Behandlung durch einen Arzt[^1] oder Zahnarzt, benötigt er Medikamente oder ist ein Eintritt in ein Spital, eine Klinik oder ein Heim erforderlich, so kann die Unterstützung durch eine Kostengutsprache geleistet werden.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-3
+###### Art. 10 Subsidiäre Kostengutsprache
 
-989
+<sup>1</sup> In dringenden Fällen kann das Sozialamt für Personen in unsicheren oder schlechten finanziellen Verhältnissen eine subsidiäre Kostengutsprache leisten.
 
-Art. 8
-1
+# IV. Suchthilfe
 
-Für Arbeitslose, die ihre Ansprüche auf Taggelder der Arbeitslosenversicherung
-ausgeschöpft haben oder keine Taggeldansprüche besitzen, kann das Sozialamt
-allein oder zusammen mit anderen öffentlichen oder privaten Trägern Beschäftigungsprogramme durchführen oder unterstützen.
+###### Art. 11 Therapieaufenthalte suchtmittelabhängiger Personen
 
-Beschäftigungsprogramme
+<sup>1</sup> Die Kosten des Aufenthaltes suchtmittelabhängiger Personen in einer Therapieeinrichtung werden als materielle Hilfe übernommen, wenn die Therapieeinrichtung im Sinne von Art. 12 dieser Verordnung anerkannt ist.
 
-2
+<sup>2</sup> Das Gesuch um Kostengutsprache ist vor Eintritt in die Therapieeinrichtung zu stellen. Über Ausnahmen entscheidet das Departement.
 
-Die Kostenübernahme für die Teilnahme an einem Beschäftigungsprogramm gilt als
-materielle Hilfe.
-3
+<sup>3</sup> Der Entscheid über die Kostengutsprache stützt sich auf die Abklärungen und Empfehlungen medizinischer und anderer Fachstellen, welche dabei die Bedürfnisse der hilfesuchenden Person berücksichtigen.
 
-Hilfsbedürfige können für die Teilnahme an einem Beschäftigungsprogramm verpflichtet werden. Bei Weigerung wird die Unterstützung gekürzt.
-Art. 9
-Bedarf der Hilfsbedürftige einer Behandlung durch einen Arzt oder Zahnarzt, benötigt
-er Medikamente oder ist ein Eintritt in ein Spital, eine Klinik oder ein Heim erforderlich, so kann die Unterstützung durch eine Kostengutsprache geleistet werden.
+###### Art. 12 Therapieeinrichtungen
 
-Kostengutsprache
+<sup>1</sup> Therapieeinrichtungen auf dem Gebiet des Kantons Appenzell I.Rh. gelten als anerkannt, wenn sie vom Departement bewilligt sind und mit dem Kanton einen Leistungsvertrag abgeschlossen haben. \*
 
-Art. 10
-In dringenden Fällen kann das Sozialamt für Personen in unsicheren oder schlechten finanziellen Verhältnissen eine subsidiäre Kostengutsprache leisten.
+<sup>2</sup> Vom Standortkanton anerkannte ausserkantonale Therapieeinrichtungen sind den anerkannten kantonalen Therapieeinrichtungen gleichgestellt. Dasselbe gilt für andere Therapieeinrichtungen, welche die Bedingungen grundsätzlich erfüllen und die Unterbringung in einer solchen Einrichtung einem besonderen Bedürfnis entspricht.
 
-Subsidiäre Kostengutsprache
+# V. Betagten- und Behindertenhilfe
 
-IV. Suchthilfe
+###### Art. 13 Bedarfsplanung
 
-Art. 11
-1
+<sup>1</sup> Das Departement erstellt für die stationären Betagten- und Behinderteneinrichtungen eine Bedarfsplanung.
 
-Die Kosten des Aufenthaltes suchtmittelabhängiger Personen in einer Therapieeinrichtung werden als materielle Hilfe übernommen, wenn die Therapieeinrichtung im
-Sinne von Art. 12 dieser Verordnung anerkannt ist.
-2
+<sup>2</sup> Die Institutionen erhalten über Art und Umfang der Angebote einen Leistungsauftrag.
 
-Das Gesuch um Kostengutsprache ist vor Eintritt in die Therapieeinrichtung zu stellen. Über Ausnahmen entscheidet das Departement.
+###### Art. 14 Fachkommissionen
 
-Therapieaufenthalte suchtmittelabhängiger Personen
+<sup>1</sup> Die Standeskommission kann für Alters- und Behindertenfragen eine Fachkommission einsetzen.
 
-3
+<sup>2</sup> Diese berät die zuständigen Instanzen in: \*
 
-Der Entscheid über die Kostengutsprache stützt sich auf die Abklärungen und Empfehlungen medizinischer und anderer Fachstellen, welche dabei die Bedürfnisse der
-hilfesuchenden Person berücksichtigen.
-Art. 121
-1
+- a) Angelegenheiten der ambulanten und stationären Betreuung;
+- b) der Koordination der öffentlichen und privaten Institutionen der Alters- und Behindertenpolitik.
 
-Therapieeinrichtungen auf dem Gebiet des Kantons Appenzell I.Rh. gelten als anerkannt, wenn sie vom Departement bewilligt sind und mit dem Kanton einen Leistungsvertrag abgeschlossen haben.
-2
+# VI. Heime und Einrichtungen
 
-Vom Standortkanton anerkannte ausserkantonale Therapieeinrichtungen sind den
-anerkannten kantonalen Therapieeinrichtungen gleichgestellt. Dasselbe gilt für ande-
+###### Art. 15 \* Bewilligung
 
-1 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005.
+<sup>1</sup> Der Bewilligungspflicht im Sinne von Art. 27 Abs. 1 ShiG unterstehen insbesondere: \*
 
-Therapieeinrichtungen
+- a) private Kinderheime;
+- b) private Alters- und Pflegeheime;
+- c) private Wohnheime und Werkstätten für Behinderte;
+- d) Institutionen der Drogenrehabilitation.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+<sup>2</sup> … \*
 
-989
+<sup>3</sup> Die Betriebsbewilligung wird erstmals längstens für zwei Jahre erteilt.
 
-4
+<sup>4</sup> Für Kinderheime, die Aufnahme von Pflegekindern und die Tagespflege bleiben die eidgenössischen Bestimmungen vorbehalten.
 
-re Therapieeinrichtungen, welche die Bedingungen grundsätzlich erfüllen und die
-Unterbringung in einer solchen Einrichtung einem besonderen Bedürfnis entspricht.
-V. Betagten- und Behindertenhilfe
+###### Art. 16 Voraussetzungen
 
-Art. 13
-Bedarfsplanung
+<sup>1</sup> Die baulichen und betrieblichen Voraussetzungen für eine Bewilligung im Sinne von Art. 27 ShiG gelten als erfüllt, wenn: \*
 
-1
+- a) die Leitung und Führung des Heimes fachlich und charakterlich geeignet ist;
+- b) genügend geeignetes Personal vorhanden ist;
+- c) die ärztliche Betreuung gewährleistet ist;
+- d) die baulichen und betrieblichen Einrichtungen der Zweckbestimmung des Heimes genügen und ein ausreichender Brandschutz vorhanden ist;
+- e) der Nachweis einer gesicherten finanziellen Grundlage erbracht werden kann und eine genügende Haftpflichtversicherung vorliegt.
 
-Das Departement erstellt für die stationären Betagten- und Behinderteneinrichtungen eine Bedarfsplanung.
-2
+<sup>2</sup> Für Betreuungs- und Pflegeangebote gemäss Art. 15 Abs. 2 dieser Verordnung gelten die Voraussetzungen von Abs. 1 dieses Artikels sinngemäss. Sie werden im Einzelfall vom Departement festgelegt. \*
 
-Die Institutionen erhalten über Art und Umfang der Angebote einen Leistungsauftrag.
-Art. 141
-Fachkommissionen
+###### Art. 17 Meldung der Veränderungen
 
-1
+<sup>1</sup> Wesentliche bauliche und betriebliche Veränderungen sowie zahlenmässige Änderungen bei den Bewohnern und beim Personal gegenüber der Betriebsbewilligung sind dem Departement mitzuteilen.
 
-Die Standeskommission kann für Alters- und Behindertenfragen eine Fachkommission einsetzen.
-2
+###### Art. 18 Kontrollen
 
-Diese berät die zuständigen Instanzen in:
-a. Angelegenheiten der ambulanten und stationären Betreuung;
-b. der Koordination der öffentlichen und privaten Institutionen der Alters- und Behindertenpolitik.
-VI. Heime und Einrichtungen
+<sup>1</sup> Die bewilligungspflichtigen Heime und privaten Betreuungs- und Pflegeangebote sind vom Departement, nötigenfalls unter Beizug von Fachleuten, periodisch zu kontrollieren. \*
 
-Art. 152
-Bewilligung
+<sup>2</sup> Fallen Voraussetzungen, die der Erteilung der Bewilligung zu Grunde lagen, dahin oder werden Bedingungen und Auflagen nach erfolgter Mahnung nicht erfüllt, wird die Bewilligung entzogen.
 
-1
+###### Art. 19 Bedürfnisse, Beiträge
 
-Der Bewilligungspflicht im Sinne von Art. 27 Abs. 1 ShiG unterstehen insbesondere:
-a. private Kinderheime;
-b. private Alters- und Pflegeheime;
-c. private Wohnheime und Werkstätten für Behinderte;
-d. Institutionen der Drogenrehabilitation.
-2
+<sup>1</sup> Sofern ein Heim oder eine stationäre Einrichtung einem ausgewiesenen Bedürfnis entspricht, für den Vollzug des Sozialhilfegesetzes notwendig ist oder für die Erfüllung der Aufgabe ein Leistungsauftrag besteht, können deren Träger mit Beiträgen an den Bau, den Umbau, den Ausbau, die Erneuerung, die Ausstattung und den Betrieb (Ausgabenüberschüsse der Betriebsrechnung) unterstützt werden. \*
 
-Der Bewilligungspflicht unterstehen zudem private Betreuungs- und Pflegeangebote, in denen Personen ab dem 15. Altersjahr entgeltlich oder unentgeltlich Unterkunft,
-Verpflegung, Betreuung oder weitere Dienstleistungen gewährt werden.
-3
+<sup>2</sup> Die Beiträge werden im Rahmen des Budgets oder durch einen separaten Beschluss des Grossen Rates zugesprochen.
 
-Die Betriebsbewilligung wird erstmals längstens für zwei Jahre erteilt.
+###### Art. 20 Ausserkantonale Heime und Einrichtungen
 
-4
+<sup>1</sup> Ausserkantonalen Heimen und anderen stationären Einrichtungen mit sozialer Zweckbestimmung können Beiträge gestützt auf Art. 27 Abs. 2 ShiG gewährt werden, sofern diese Heime oder Einrichtungen für den Vollzug des Sozialhilfegesetzes notwendig sind, allen Kantonseinwohnern offen stehen und innerhalb des Kantons gleichwertige Einrichtungen nicht genügend vorhanden sind. \*
 
-Für Kinderheime, die Aufnahme von Pflegekindern und die Tagespflege bleiben die
-eidgenössischen Bestimmungen vorbehalten.
+<sup>2</sup> Die Gewährung von Beiträgen aufgrund interkantonaler Vereinbarungen bleibt vorbehalten.
 
-1 Abgeändert (Einleitungssatz von Abs. 2) durch GrRB vom 31. Oktober 2005.
-2 Neuer Abs. 2 eingefügt und bisherige Abs. 2 und 3 werden zu Abs. 3 und 4 durch GrRB vom
-25. Oktober 2004. Abgeändert (Einleitungssatz Abs. 1) durch GrRB vom 31. Oktober 2005.
+###### Art. 21 Bedingungen, Auflagen, Rückerstattungen
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-5
+<sup>1</sup> Die Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden, namentlich über die bauliche Gestaltung, Betriebsführung, Betreuung, Taxgestaltung, Organisation und Stellenpläne, Schaffung von Praktikumsplätzen, Aus-, Fort- und Weiterbildung des Personals, Aufnahme von Kantonseinwohnern, Leistungsaufträge und Aufnahme von Vertretern des Kantons in die Aufsichtsorgane.
 
-989
+<sup>2</sup> Unrechtmässig bezogene oder zweckentfremdete Beiträge werden mit Zinsen zurückgefordert. Der Rückforderungsanspruch verjährt 20 Jahre nach Ausrichtung der Beiträge.
 
-Art. 161
-1
+# VII. Inkrafttreten
 
-Die baulichen und betrieblichen Voraussetzungen für eine Bewilligung im Sinne von
-Art. 27 ShiG gelten als erfüllt, wenn:
-a. die Leitung und Führung des Heimes fachlich und charakterlich geeignet ist;
-b. genügend geeignetes Personal vorhanden ist;
-c. die ärztliche Betreuung gewährleistet ist;
-d. die baulichen und betrieblichen Einrichtungen der Zweckbestimmung des Heimes genügen und ein ausreichender Brandschutz vorhanden ist;
-e. der Nachweis einer gesicherten finanziellen Grundlage erbracht werden kann
-und eine genügende Haftpflichtversicherung vorliegt.
+###### Art. 22 Inkrafttreten und Aufhebung bisherigen Rechts
 
-Voraussetzungen
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft. \*
 
-2
+cGS -
 
-Für Betreuungs- und Pflegeangebote gemäss Art. 15 Abs. 2 dieser Verordnung
-gelten die Voraussetzungen von Abs. 1 dieses Artikels sinngemäss. Sie werden im
-Einzelfall vom Departement festgelegt.
-Art. 17
-Wesentliche bauliche und betriebliche Veränderungen sowie zahlenmässige Änderungen bei den Bewohnern und beim Personal gegenüber der Betriebsbewilligung
-sind dem Departement mitzuteilen.
+# Änderungstabelle – Nach Beschluss
 
-Meldung der
-Veränderungen
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 01.10.2001 | 01.10.2001 | Erlass | Erstfassung | - |
+| 25.10.2004 | 25.10.2004 | Erlasstitel | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 15 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 16 Abs. 2 | eingefügt | - |
+| 25.10.2004 | 25.10.2004 | Art. 18 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Erlasstitel | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 2 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 3 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 5 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 5 Abs. 3 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 6 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 12 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 14 Abs. 2 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 15 Abs. 1 | geändert | - |
+| 31.10.2005 | 25.10.2004 | Art. 16 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 19 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 20 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 22 Abs. 1 | geändert | - |
+| 24.06.2013 | 24.06.2013 | Art. 15 Abs. 2 | aufgehoben | - |
 
-Art. 182
-1
+# Änderungstabelle – Nach Artikel
 
-Die bewilligungspflichtigen Heime und privaten Betreuungs- und Pflegeangebote
-sind vom Departement, nötigenfalls unter Beizug von Fachleuten, periodisch zu kontrollieren.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 01.10.2001 | 01.10.2001 | Erstfassung | - |
+| Erlasstitel | 25.10.2004 | 25.10.2004 | geändert | - |
+| Erlasstitel | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 2 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 3 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 5 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 5 Abs. 3 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 6 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 12 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 14 Abs. 2 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 15 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 15 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 15 Abs. 2 | 24.06.2013 | 24.06.2013 | aufgehoben | - |
+| Art. 16 Abs. 1 | 31.10.2005 | 25.10.2004 | geändert | - |
+| Art. 16 Abs. 2 | 25.10.2004 | 25.10.2004 | eingefügt | - |
+| Art. 18 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 19 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 20 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 22 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
 
-Kontrollen
-
-2
-
-Fallen Voraussetzungen, die der Erteilung der Bewilligung zu Grunde lagen, dahin
-oder werden Bedingungen und Auflagen nach erfolgter Mahnung nicht erfüllt, wird die
-Bewilligung entzogen.
-Art. 193
-1
-
-Sofern ein Heim oder eine stationäre Einrichtung einem ausgewiesenen Bedürfnis
-entspricht, für den Vollzug des Sozialhilfegesetzes notwendig ist oder für die Erfüllung der Aufgabe ein Leistungsauftrag besteht, können deren Träger mit Beiträgen
-an den Bau, den Umbau, den Ausbau, die Erneuerung, die Ausstattung und den Betrieb (Ausgabenüberschüsse der Betriebsrechnung) unterstützt werden.
-2
-
-Die Beiträge werden im Rahmen des Budgets oder durch einen separaten Beschluss des Grossen Rates zugesprochen.
-
-1 Neuer Abs. 2 angefügt durch GrRB vom 25. Oktober 2004. Abgeändert (Einleitungssatz von Abs. 1)
-durch GrRB vom 31. Oktober 2005.
-2 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
-3 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005.
-
-Bedürfnisse,
-Beiträge
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-989
-
-6
-
-Art. 201
-Ausserkantonale
-Heime und Einrichtungen
-
-1
-
-Ausserkantonalen Heimen und anderen stationären Einrichtungen mit sozialer
-Zweckbestimmung können Beiträge gestützt auf Art. 27 Abs. 2 ShiG gewährt werden, sofern diese Heime oder Einrichtungen für den Vollzug des Sozialhilfegesetzes
-notwendig sind, allen Kantonseinwohnern offen stehen und innerhalb des Kantons
-gleichwertige Einrichtungen nicht genügend vorhanden sind.
-2
-
-Die Gewährung von Beiträgen aufgrund interkantonaler Vereinbarungen bleibt vorbehalten.
-Art. 21
-Bedingungen,
-Auflagen, Rückerstattungen
-
-1
-
-Die Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden, namentlich über die bauliche Gestaltung, Betriebsführung, Betreuung, Taxgestaltung, Organisation und Stellenpläne, Schaffung von Praktikumsplätzen, Aus-,
-Fort- und Weiterbildung des Personals, Aufnahme von Kantonseinwohnern, Leistungsaufträge und Aufnahme von Vertretern des Kantons in die Aufsichtsorgane.
-2
-
-Unrechtmässig bezogene oder zweckentfremdete Beiträge werden mit Zinsen zurückgefordert. Der Rückforderungsanspruch verjährt 20 Jahre nach Ausrichtung der
-Beiträge.
-VII. Inkrafttreten
-
-Art. 222
-Inkrafttreten und
-Aufhebung bisherigen Rechts
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
-
-1 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005.
-2 Zweiter Satz aufgehoben durch GrRB vom 31. Oktober 2005.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
