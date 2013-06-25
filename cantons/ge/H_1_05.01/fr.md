@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170921/fr"
+version: "2013-06-26"
+source: "https://www.lexfind.ch/tolv/170922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1(9) Autorités compétentes
-1 Le département de l’intérieur, de la mobilité et de l'environnement(22) (ci-après : département) est l'autorité d'exécution de la loi fédérale sur la circulation routière, du 19 décembre
+1 Le département de l’intérieur, de la mobilité et de l’environnement(22) (ci-après : département) est l'autorité d'exécution de la loi fédérale sur la circulation routière, du 19 décembre
 
 1958, et de ses dispositions d'application, pour autant que la législation fédérale ou cantonale ne désigne pas une autre autorité.(12)
 2 Le département est également l’autorité compétente pour accorder toutes autorisations ou prendre toutes décisions ne concernant pas les conducteurs et les véhicules au sens de
@@ -132,6 +132,65 @@ en zone bleue et aux endroits où la durée de parcage est contrôlée au moyen 
 
 5 Les articles 7C, alinéa 4, 7D et 7F sont réservés.
 
+Chapitre IIB(23) Gestion de la compensation
+Art. 7H(23) Définitions
+1 Par prise en compte de la structure et du contexte géographique du quartier, il faut entendre que l'application du principe de compensation doit s'effectuer selon la situation du quartier
+concerné, à savoir son caractère principal (par exemple : résidentiel, commercial ou mixte).
+2 Par possibilités de mutualisation, il faut entendre tout moyen permettant des usages différenciés d’une seule et même place de stationnement.
+3 L’adaptation de la typologie désigne toute mutation du régime d’une place de stationnement vers un autre régime (par exemple : durée, tarification).
+
+Art. 7I(23) Equivalence
+1 La compensation, au sens de l'article 7B, alinéa 1, lettre b, de la loi doit permettre le stationnement d’un nombre équivalent d’usagers. Elle s'exerce par :
+a) le marquage de nouvelles places de stationnement sur voirie;
+b) la création de places en ouvrage;
+c) la modification, dans un parking privé en ouvrage, de la typologie des places à usage privé en places à usage public, places dont les propriétaires auront préalablement accepté la
+mise à disposition;
+d) la prise en compte de places de stationnement disponibles en surface et dans les parkings existants publics ou privés à usage public ou privé et selon les modalités énoncées à
+l'article 7J.
+2 Une compensation peut combiner deux ou plusieurs modes énoncés à l’alinéa précédent.
+3 Le changement de typologie d'une place de stationnement ne constitue pas une suppression de place.
+
+4 La compensation ne s'applique pas lorsque la suppression intervient de manière temporaire dans le cadre de travaux dûment autorisés par les autorités compétentes. Une
+
+communication est faite par le requérant sur les possibilités de parcage dans le périmètre d'influence concerné pendant la période, étant entendu que ces places supprimées à titre
+provisoire sont à restituer à la fin des travaux.
+5 La compensation de places supprimées dans le cadre de projets urbains à l'essai s'effectue tel que mentionné à l'article 7J, alinéa 1, mais n'entre pas dans le 1% autorisé chaque année
+tel que prévu par l'article 7J, alinéa 2.
+6 En cas de compensation par du stationnement destiné aux véhicules deux-roues motorisés, 1 place voiture équivaut à 4 places deux-roues motorisés.
+
+Art. 7J(23) Modalités de prise en compte de places de stationnement disponibles dans des parkings en ouvrage publics ou privés à usage public existants
+1 S'agissant de la prise en compte du nombre de places disponibles dans les parkings en ouvrage publics ou privés à usage public existants utile pour la compensation, ce nombre est
+déterminé annuellement pour chaque parking sur la base d’une analyse détaillée de son taux d’occupation moyen pendant les jours ouvrables (du lundi au vendredi). La compensation
+dans de tels parkings n’intervient que si le taux d’occupation ne dépasse pas 80% sur la période horaire 8 h 00 - 18 h 00.
+2 Le nombre de places qu'il est possible de compenser dans de tels parkings en ouvrage existants ne doit pas excéder 1% de l'offre de référence par année.
+3 S'agissant de la prise en compte des places dans des parkings privés à usage privé, la compensation s'exerce sur la base des places vacantes communiquées par les différents
+propriétaires immobiliers ou leurs représentants. Une base de données est établie par le département et est mise à jour annuellement.
+Art. 7K (23) Zones denses
+Les zones denses sont représentées par le plan figurant en annexe 2. Le Conseil d'Etat adapte son périmètre en fonction de l'évolution du nombre de logements et d’emplois.
+Art. 7L(23) Offre de référence
+L'offre de référence 2011 est constituée de 22 289 places de stationnement existantes en surface sur domaine public et situées dans la zone dense. Elle comprend les places en zones
+bleues et les places blanches munies ou non de parcomètres.
+Art. 7M(23) Recensement des places disponibles
+1 Un recensement des places disponibles est effectué chaque année par le département et est constitué des places disponibles en surface, ainsi que de celles en ouvrage entrant dans la
+comptabilité de la compensation pour l’année écoulée. Le résultat du recensement doit correspondre à l’offre de référence 2011.
+2 Le département tient à jour un tableau de bord, prévoyant notamment les projets urbains, le nombre de places à compenser, les modes et lieux de compensation selon les indications
+communiquées par le maître d'ouvrage.
+
+Art. 7N(23) Simultanéité
+1 Lors de la réalisation de projets urbains supprimant des places à usage public sur voirie, la compensation intervient en principe immédiatement, selon les modes énoncés à l'article 7I,
+alinéa 1.
+2 Lorsque la compensation s’opère par la création de places en ouvrage, elle intervient au plus tôt au démarrage des travaux de terrassement du parking, sous réserve de circonstances
+particulières préalablement communiquées au comité de suivi, au sens de l’article 7O, alinéa 2. La suppression des places de stationnement à usage public sur voirie n’intervient qu'à ce
+moment.
+
+Art. 7O(23) Comité de suivi
+1 Un comité de suivi sous l’égide du département, comprenant les villes de Genève et de Carouge, les membres du Conseil des déplacements, la Fondation des parkings, Socopark, des
+représentants de la Gérance immobilière municipale et de la Caisse de prévoyance de l’Etat de Genève, se réunit 2 fois par an pour examiner la mise en œuvre du principe de
+compensation. Sa composition évolue en fonction de l'extension de la zone dense.
+2 Le comité de suivi a un rôle consultatif et a pour mission d'examiner, suivant les projets urbains qui lui sont soumis, le dispositif de compensation à mettre en œuvre parmi les modes
+énoncés à l'article 7I, alinéa 1.
+3 Le choix de la compensation incombe au département.
+
 Chapitre III Utilisation de la voie publique
 Art. 8 Enlèvement de véhicules
 1 En prévision de travaux ou d’une manifestation, les véhicules parqués sur la voie publique aux endroits où la durée de parcage n’est pas limitée, peuvent être enlevés sur ordre de la
@@ -153,10 +212,7 @@ non compris.(11)
 Chapitre IIIA(3) Conducteurs et véhicules
 Art. 9A(3) Tarifs des leçons de conduite obligatoires
 1 Le prix perçu par un moniteur ou une école de conduite pour les leçons de conduite obligatoires ne peut excéder :
-a) pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des quatre doubles leçons
-
-52 F(5)
-
+a) pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des quatre doubles leçons 52 F(5)
 b) pour l’instruction pratique de base pour motocyclistes (8 h) : chacune des quatre doubles leçons
 
 62 F(5)
@@ -168,6 +224,7 @@ b) pour l’instruction pratique de base pour motocyclistes (8 h) : chacune des 
 Chapitre IV Organismes consultatifs
 Art. 10(20)
 Art. 11(10) Conseil des déplacements
+
 1 Le Conseil des déplacements est formé de 12 membres titulaires. Il est composé de :
 a) 4 personnes désignées par le Groupement transports et économie;
 b) 4 personnes désignées par la Coordination transports;
@@ -209,7 +266,6 @@ b) 0,30 F pour 30 minutes.
 Modification du 18 décembre 2002
 
 3 Les recours interjetés avant le 1er janvier 2003 contre les décisions prises sur requête pendants devant le Conseil d'Etat sont transmis d'office au Tribunal administratif. Toutefois, le
-
 Conseil d'Etat reste saisi si toutes les parties en font la demande et que la cause est en état d'être jugée; l'arrêté par lequel il tranche le recours est alors sujet à recours au Tribunal
 administratif.(9)
 Modification du 17 décembre 2003
@@ -224,7 +280,9 @@ Modification du 30 janvier 2008
 possibilité d'acquérir ladite vignette dès le 1er janvier de l'année de sa mise à disposition. La diminution du montant est de 5 F par mois de retard et intervient dès le 2e jour de chaque
 mois. Les principales associations de défense des intérêts des personnes handicapées sont dûment informées de la date de mise à disposition de la vignette, au plus tard deux semaines
 avant cette date.(15)
-Annexe(12)
+Annexe 1(12)
+
+Annexe 2(23)
 
 Date
 d'adoption
@@ -306,7 +364,7 @@ chap. V, 12
 06.05.2004
 
 12. n. : 7G;
-n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe
+n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe 1
 
 29.03.2006
 
@@ -382,3 +440,9 @@ Modifications :
 03.09.2012
 
 03.09.2012
+
+23. n. : chap. IIB, 7H, 7I, 7J, 7K, 7L, 7M, 7N, 7O, annexe 2
+
+19.06.2013
+
+26.06.2013
