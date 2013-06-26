@@ -4,8 +4,8 @@ sr: "0.211.112.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/904_904_904"
 title: "Convention du 5 septembre 1980 relative à la délivrance d'un certificat de capacité matrimoniale (avec annexe)"
 lang: "fr"
-version: "2004-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/904_904_904/20040913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-904_904_904-20040913-fr-pdf-a.pdf"
+version: "2013-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/904_904_904/20130627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-904_904_904-20130627-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à Munich le 5 septembre 1980
 Instrument de ratification déposé par la Suisse le 19 mars 1990
 Entrée en vigueur pour la Suisse le 1er juin 1990
 
-(Etat le 15 février 2005)
+(Etat le 27 juin 2013)
 
 Les Etats signataires de la présente Convention,
 membres de la Commission internationale de l’Etat Civil,
@@ -110,17 +110,16 @@ délivré et la langue française.
 des langues officielles de chacun des Etats qui, au moment de la signature de la
 présente Convention, sont membres de la Commission Internationale de l’Etat Civil,
 ainsi que dans la langue anglaise.
+3. Au verso de chaque certificat doivent figurer:
+–
 
 2
+
+une référence à la Convention, dans les langues indiquées au deuxième paragraphe du présent article;
 
 Délivrance d’un certificat de capacité matrimoniale
 
 0.211.112.15
-
-3. Au verso de chaque certificat doivent figurer:
-–
-
-une référence à la Convention, dans les langues indiquées au deuxième paragraphe du présent article;
 
 –
 
@@ -152,6 +151,9 @@ Art. 11
 La présente Convention sera ratifiée, acceptée ou approuvée et les instruments de
 ratification, d’acceptation ou d’approbation seront déposés auprès du Conseil fédéral
 suisse.
+Art. 12
+1. La présente Convention entrera en vigueur le premier jour du troisième mois qui
+suit celui du dépôt du troisième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
 1
 
@@ -164,9 +166,6 @@ civil, 3003 Berne.
 
 Droit civil
 
-Art. 12
-1. La présente Convention entrera en vigueur le premier jour du troisième mois qui
-suit celui du dépôt du troisième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 2. A l’égard de l’Etat qui ratifiera, acceptera, approuvera ou adhérera après son
 entrée en vigueur, la Convention prendra effet le premier jour du troisième mois qui
 suit celui du dépôt par cet Etat de l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
@@ -193,15 +192,11 @@ vigueur de la Convention à son égard. La dénonciation sera notifiée au Conse
 fédéral suisse et prendra effet le premier jour du sixième mois qui suit celui de la
 réception de cette notification. La Convention restera en vigueur entre les autres
 Etats.
+Art. 17
+1. Le Conseil fédéral suisse notifiera aux Etats membres de la Commission Internationale de l’Etat Civil et à tout autre Etat ayant adhéré à la présente Convention:
 
 4
 
-Délivrance d’un certificat de capacité matrimoniale
-
-0.211.112.15
-
-Art. 17
-1. Le Conseil fédéral suisse notifiera aux Etats membres de la Commission Internationale de l’Etat Civil et à tout autre Etat ayant adhéré à la présente Convention:
 a)
 
 le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou
@@ -210,6 +205,10 @@ d’adhésion;
 b)
 
 toute date d’entrée en vigueur de la Convention;
+
+Délivrance d’un certificat de capacité matrimoniale
+
+0.211.112.15
 
 c)
 
@@ -292,9 +291,9 @@ Nomi
 Geschlecht
 Sexe
 Sesso
-Staatsangehörigkeit •
-Nationalité •
-Cittadinanza •
+Staatsangehörigkeit 
+Nationalité 
+Cittadinanza 
 Tag und Ort der Geburt
 Date et lieu de naissance
 Data e luogo di nascita
@@ -350,9 +349,9 @@ Nomi
 Geschlecht
 Sexe
 Sesso
-Staatsangehörigkeit •
-Nationalité •
-Cittadinanza •
+Staatsangehörigkeit 
+Nationalité 
+Cittadinanza 
 Tag und Ort der Geburt
 Date et lieu de naissance
 Data e luogo di nascita
@@ -398,9 +397,9 @@ a
 
 An
 
-• Einzutragen ist für einen Flüchtling REF und für einen Staatenlosen APA
-• Mettre REF pour réfugié et APA pour apatride
-• Scrivere REF per rifugiato e APA per apolide
+ Einzutragen ist für einen Flüchtling REF und für einen Staatenlosen APA
+ Mettre REF pour réfugié et APA pour apatride
+ Scrivere REF per rifugiato e APA per apolide
 
 SYMBOLES/ZEICHEN/ SIMBOLI
 Jo: Jour/Tag/ Giorno
@@ -494,7 +493,7 @@ Internazionale dello Stato Civile.
 
 Droit civil
 
-Champ d’application de la convention le 13 septembre 2004
+Champ d’application de la convention le 27 juin 20133
 Etats parties
 
 Ratification
@@ -505,9 +504,12 @@ Autriche
 Espagne
 Italie
 Luxembourg
+Moldova
 Pays-Bas
-Antilles néerlandaises
-Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Portugal
 Suisse
 Turquie
@@ -517,49 +519,67 @@ Turquie
 2 mars
 24 avril
 14 juin
+8 mars
 5 octobre
 5 octobre
-5 octobre
-20 novembre
-19 mars
-10 mars
-
-8
-
-Entrée en vigueur
 
 1997 A
 1985
 1988
 1985
 1982
+2010 A
 1984
 1984
-1984
-1984
-1990
-1989
 
 1er novembre
 1er octobre
 1er juin
 1er juillet
 1er février
-1er février
-1er février
-1er février
-1er février
 1er juin
-1er juin
+1er février
+1er février
 
 1997
 1985
 1988
 1985
 1985
+2010
 1985
+1985
+
+5 octobre
+5 octobre
+20 novembre
+19 mars
+10 mars
+
+1984
+1984
+1984
+1990
+1989
+
+1er février
+1er février
+1er février
+1er juin
+1er juin
+
 1985
 1985
 1985
 1990
 1989
+
+3
+
+8
+
+Entrée en vigueur
+
+RO 1990 904, 2005 997, 2013 2287.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
