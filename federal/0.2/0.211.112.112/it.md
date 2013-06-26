@@ -4,8 +4,8 @@ sr: "0.211.112.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/669_669_669"
 title: "Convenzione dell'8 settembre 1976 relativa al rilascio di estratti plurilingue di atti di stato civile"
 lang: "it"
-version: "2009-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20090506/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20090506-it-pdf-a.pdf"
+version: "2013-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20130627/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20130627-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclusa a Vienna l’8 settembre 1976
 Istrumenti di ratificazione depositati dalla Svizzera il 19 marzo 1990
 Entrata in vigore per la Svizzera il 18 aprile 1990
 
-(Stato 6 maggio 2009)
+(Stato 27 giugno 2013)
 
 Gli Stati firmatari della presente Convenzione,
 desiderosi dì migliorare le norme relative al rilascio di estratti plurilingue di alcuni
@@ -904,7 +904,7 @@ dall’Assemblea generale della Commissione Internazionale dello Stato Civile.
 
 Estratti plurilingue di atti di stato civile
 
-Campo d'applicazione il 6 maggio 20095
+Campo d’applicazione il 27 giugno 20135
 Stati partecipanti
 
 Ratifica
@@ -916,15 +916,19 @@ Austria
 Belgio
 Bosnia e Erzegovina
 Croazia
+Estonia
 Francia
 Germania
 Italia
+Lituania
 Lussemburgo
 Macedonia
+Moldova
 Montenegro
 Paesi Bassia
 Polonia
 Portogallo
+Romania
 Serbia
 Slovenia
 Spagna
@@ -935,15 +939,19 @@ Turchia
 2 giugno
 11 ottobre
 22 settembre
+24 novembre
 17 dicembre
 18 giugno
 14 agosto
+30 dicembre
 28 aprile
+15 aprile
 15 aprile
 26 marzo
 27 marzo
 2 ottobre
 30 giugno
+6 maggio
 16 ottobre
 1° dicembre
 25 marzo
@@ -959,15 +967,19 @@ Entrata in vigore
 1997
 1995 S
 1993 A
+2011 A
 1986
 1997 A
 1979
+2009 A
 1978
 1994 S
+2008 A
 2007 S
 1987
 2003 A
 1983
+2013 A
 2001 S
 1992 A
 1980
@@ -982,15 +994,20 @@ Entrata in vigore
 1992
 22 ottobre
 1993
+24 dicembre 2011
 16 gennaio
 1987
 18 luglio
 1997
 30 luglio
 1983
+29 gennaio
+2010
 30 luglio
 1983
 8 settembre 1991
+15 maggio
+2008
 3 giugno
 2006
 26 aprile
@@ -998,6 +1015,8 @@ Entrata in vigore
 1° novembre 2003
 30 luglio
 1983
+5 giugno
+2013
 27 aprile
 1992
 31 dicembre 1992
@@ -1019,8 +1038,9 @@ filiazione d’origine.
 
 5
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1990 669, 1994 1146, 2005 995, 2009 3147 e 2013 2285.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 13
 
