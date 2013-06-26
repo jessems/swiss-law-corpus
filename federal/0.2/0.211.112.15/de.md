@@ -4,8 +4,8 @@ sr: "0.211.112.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/904_904_904"
 title: "Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen (mit Anhang)"
 lang: "de"
-version: "2004-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/904_904_904/20040913/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-904_904_904-20040913-de-pdf-a.pdf"
+version: "2013-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/904_904_904/20130627/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-904_904_904-20130627-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in München am 5. September 1980
 Schweizerische Ratifikationsurkunde hinterlegt am 19. März 1990
 In Kraft getreten für die Schweiz am 1. Juni 1990
 
-(Stand am 15. Februar 2005)
+(Stand am 27. Juni 2013)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 Mitglieder der Internationalen Kommission für das Zivilstandswesen,
@@ -62,8 +62,7 @@ das Zeugnis ausstellt.
 3. Es sind ausschliesslich folgende Zeichen zu verwenden:
 –
 
-zur Bezeichnung des männlichen Geschlechts der Buchstabe M, zur
-Bezeichnung des weiblichen Geschlechts der Buchstabe F;
+zur Bezeichnung des männlichen Geschlechts der Buchstabe M, zur Bezeichnung des weiblichen Geschlechts der Buchstabe F;
 
 –
 
@@ -233,8 +232,7 @@ zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinte
 Nationen3.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu München am 5. September 1980 in einer Urschrift in französischer
-Sprache, die im Archiv des Schweizerischen Bundesrats hinterlegt wird; eine
-beglaubigte Abschrift wird jedem Mitgliedstaat der Internationalen Kommission für
+Sprache, die im Archiv des Schweizerischen Bundesrats hinterlegt wird; eine beglaubigte Abschrift wird jedem Mitgliedstaat der Internationalen Kommission für
 das Zivilstandswesen und den beitretenden Staaten auf diplomatischem Weg zugeleitet. Ferner wird eine beglaubigte Abschrift dem Generalsekretär der Internationalen Kommission für das Zivilstandswesen übersandt.
 (Es folgen die Unterschriften)
 
@@ -292,9 +290,9 @@ Nomi
 Geschlecht
 Sexe
 Sesso
-Staatsangehörigkeit •
-Nationalité •
-Cittadinanza •
+Staatsangehörigkeit 
+Nationalité 
+Cittadinanza 
 Tag und Ort der Geburt
 Date et lieu de naissance
 Data e luogo di nascita
@@ -350,9 +348,9 @@ Nomi
 Geschlecht
 Sexe
 Sesso
-Staatsangehörigkeit •
-Nationalité •
-Cittadinanza •
+Staatsangehörigkeit 
+Nationalité 
+Cittadinanza 
 Tag und Ort der Geburt
 Date et lieu de naissance
 Data e luogo di nascita
@@ -398,9 +396,9 @@ a
 
 An
 
-• Einzutragen ist für einen Flüchtling REF und für einen Staatenlosen APA
-• Mettre REF pour réfugié et APA pour apatride
-• Scrivere REF per rifugiato e APA per apolide
+ Einzutragen ist für einen Flüchtling REF und für einen Staatenlosen APA
+ Mettre REF pour réfugié et APA pour apatride
+ Scrivere REF per rifugiato e APA per apolide
 
 SYMBOLES/ZEICHEN/ SIMBOLI
 Jo: Jour/Tag/ Giorno
@@ -494,7 +492,7 @@ Internazionale dello Stato Civile.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich des Übereinkommens am 13. September 2004
+Geltungsbereich am 27. Juni 20134
 Vertragsstaaten
 
 Ratifikation
@@ -503,11 +501,15 @@ Beitritt (B)
 Deutschland
 Italien
 Luxemburg
+Moldau
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Österreich
-Portugal*
+Portugal
 Schweiz
 Spanien
 Türkei
@@ -515,37 +517,52 @@ Türkei
 6. August
 24. April
 14. Juni
+8. März
 5. Oktober
 5. Oktober
 5. Oktober
-9. Juli
-20. November
-19. März
-2. März
-10. März
 
-*
+4
 
 8
 
-In-Kraft-Treten
+Inkrafttreten
 
 1997 B
 1985
 1982
+2010 B
 1984
 1984
 1984
+
+5. Oktober
+1984
+5. Oktober
+1984
+9. Juli
 1985
-1984
+20. November 1984
+19. März
 1990
+2. März
 1988
+10. März
 1989
 
-1. November
+1. November 1997
 1. Juli
+1985
 1. Februar
+1985
+1. Juni
+2010
 1. Februar
+1985
+1. Februar
+1985
+1. Februar
+1985
 1. Februar
 1. Februar
 1. Oktober
@@ -554,10 +571,6 @@ In-Kraft-Treten
 1. Juni
 1. Juni
 
-1997
-1985
-1985
-1985
 1985
 1985
 1985
@@ -566,8 +579,5 @@ In-Kraft-Treten
 1988
 1989
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der französische
-Text kann auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+AS 1990 904, 2005 997 und 2013 2287. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
