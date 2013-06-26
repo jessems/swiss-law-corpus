@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Patentrechtsvertrag vom 1. Juni 2000"
 lang: "de"
-version: "2011-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20111114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20111114-de-pdf-a.pdf"
+version: "2013-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20130627/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20130627-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 14. November 2011)
+(Stand am 27. Juni 2013)
 
 Art. 1
 
@@ -57,8 +57,7 @@ die Anmeldung einreicht oder die Anmeldung weiterverfolgt;
 
 AS 2008 2681; BBl 2006 1
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 des BB vom 22. Juni 2007 (AS 2008 2677)
 
@@ -1063,7 +1062,7 @@ registrieren.
 
 Patentrechtsvertrag
 
-Geltungsbereich am 14. November 20116
+Geltungsbereich am 27. Juni 20136
 Vertragsstaaten
 
 Ratifikation
@@ -1074,17 +1073,21 @@ Inkrafttreten
 Albanien
 Australien
 Bahrain
+Bosnien und Herzegowina
 Dänemark
 Estland
 Finnland
 Frankreich
+Irland
 Kasachstan
 Kirgisistan
 Kroatien
 Lettland
 Liechtenstein
+Litauen
 Mazedonien
 Moldau
+Montenegro
 Niederlande
 Curaçao
 Karibische Gebiete (Bonaire,
@@ -1094,6 +1097,7 @@ Nigeria
 Oman
 Rumänien
 Russland
+Saudi-Arabien
 Schweden
 Schweiz
 Serbien
@@ -1109,6 +1113,8 @@ Insel Man
 2010
 16. Dezember 2008 B
 15. September 2005 B
+9. Februar
+2012 B
 16. März
 2004
 14. April
@@ -1116,6 +1122,8 @@ Insel Man
 6. Dezember 2005 B
 5. Oktober
 2009
+27. Februar
+2012
 19. Juli
 2011 B
 24. April
@@ -1124,9 +1132,11 @@ Insel Man
 12. März
 2010
 18. September 2009 B
+3. November 2011 B
 22. Januar
 2010 B
 27. September 2001
+9. Dezember 2011 B
 27. September 2010
 27. September 2010
 
@@ -1135,6 +1145,8 @@ Insel Man
 16. März
 2009
 15. Dezember 2005
+9. Mai
+2012
 28. April
 2005
 28. April
@@ -1143,6 +1155,8 @@ Insel Man
 2006
 5. Januar
 2010
+27. Mai
+2012
 19. Oktober
 2011
 28. April
@@ -1152,10 +1166,14 @@ Insel Man
 12. Juni
 2010
 18. Dezember 2009
+3. Februar
+2012
 22. April
 2010
 28. April
 2005
+9. März
+2012
 27. Dezember 2010
 27. Dezember 2010
 
@@ -1168,6 +1186,8 @@ Insel Man
 2005
 12. Mai
 2009 B
+3. Mai
+2013 B
 27. September 2007
 31. März
 2008
@@ -1195,6 +1215,8 @@ Insel Man
 2005
 12. August
 2009
+3. August
+2013
 27. Dezember 2007
 1. Juli
 2008
@@ -1217,8 +1239,9 @@ Insel Man
 
 6
 
-AS 2008 2701, 2010 1521 und 2012 99. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2008 2701, 2010 1521, 2012 99 und 2013 2293.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 21
 
