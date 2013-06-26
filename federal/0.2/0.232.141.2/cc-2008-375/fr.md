@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Traité du 1<sup>er</sup> juin 2000 sur le droit des brevets"
 lang: "fr"
-version: "2011-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20111114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20111114-fr-pdf-a.pdf"
+version: "2013-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20130627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20130627-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l’Assemblée fédérale le 22 juin 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 14 novembre 2011)
+(Etat le 27 juin 2013)
 
 Art. 1
 
@@ -1095,27 +1095,32 @@ l’Organisation des Nations Unies.
 
 Propriété industrielle
 
-Champ d’application le 14 novembre 20115
+Champ d’application le 27 juin 20135
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
+Arabie Saoudite
 Australie
 Bahreïn
+Bosnie et Herzégovine
 Croatie
 Danemark
 Estonie
 Finlande
 France
 Hongrie
+Irlande
 Kazakhstan
 Kirghizistan
 Lettonie
 Liechtenstein
+Lituanie
 Macédoine
 Moldova
+Monténégro
 Nigéria
 Oman
 Ouzbékistan
@@ -1136,20 +1141,25 @@ Suisse
 Ukraine
 
 17 février
+3 mai
 16 décembre
 15 septembre
+9 février
 20 décembre
 16 mars
 14 avril
 6 décembre
 5 octobre
 12 décembre
+27 février
 19 juillet
 24 avril
 12 mars
 18 septembre
+3 novembre
 22 janvier
 27 septembre
+9 décembre
 19 décembre
 16 juillet
 19 avril
@@ -1157,20 +1167,25 @@ Ukraine
 27 septembre
 
 2010
+2013 A
 2008 A
 2005 A
+2012 A
 2004
 2004
 2003
 2005 A
 2009
 2007
+2012
 2011 A
 2002
 2010
 2009 A
+2011 A
 2010 A
 2001
+2011 A
 2002
 2007 A
 2006 A
@@ -1178,20 +1193,25 @@ Ukraine
 2010
 
 17 mai
+3 août
 16 mars
 15 décembre
+9 mai
 28 avril
 28 avril
 28 avril
 6 mars
 5 janvier
 12 mars
+27 mai
 19 octobre
 28 avril
 12 juin
 18 décembre
+3 février
 22 avril
 28 avril
+9 mars
 28 avril
 16 octobre
 19 juillet
@@ -1199,20 +1219,25 @@ Ukraine
 27 décembre
 
 2010
+2013
 2009
 2005
+2012
 2005
 2005
 2005
 2006
 2010
 2008
+2012
 2011
 2005
 2010
 2009
+2012
 2010
 2005
+2012
 2005
 2007
 2006
@@ -1277,5 +1302,5 @@ Ukraine
 
 Entrée en vigueur
 
-RO 2008 2700, 2010 1521 et 2012 99. Une version du champ d’application mise à jour
-est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2008 2700, 2010 1521, 2012 99, 2013 2293. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
