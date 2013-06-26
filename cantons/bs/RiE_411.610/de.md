@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.610"
 title: "Reglement für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2012-07-19"
-source: "https://www.lexfind.ch/tolv/21361/de"
+version: "2013-06-27"
+source: "https://www.lexfind.ch/tolv/21362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4875"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ RiE 411.610
 
 Reglement für die Schulen der Gemeinden Bettingen und
 Riehen (Schulreglement)
-Vom 16. Juni 2009 (Stand 19. Juli 2012)
+Vom 16. Juni 2009 (Stand 27. Juni 2013)
 Der Gemeinderat Riehen
 erlässt gestützt auf die Ordnung für die Schulen der Gemeinden
 Bettingen und Riehen vom 25. März 2009 1) folgendes Reglement:
@@ -91,11 +91,8 @@ Zuständigkeit
 
 Die Leitung Gemeindeschulen verfügt für die Schülerinnen und
 Schüler in Anwendung des kantonalen Rechts
-a)
-die vorzeitige Einschulung in die Primarschule;
-b)
-die Rückstellung vom Eintritt in den Kindergarten oder in die
-Primarschule;
+a) 8) die sprachliche Förderung in Deutsch vor der Einschulung;
+b) 9) die vorzeitige Aufnahme und die Rückstellung von der Aufnahme in den Kindergarten;
 c)
 die Zuteilung zu einem Schulstandort;
 d)
@@ -130,29 +127,34 @@ Sie ergreift gegebenenfalls Massnahmen und sorgt für Beratung und
 Unterstützung.
 1
 
-6)
-7)
-
-2
-
 § 3 geändert durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
 § 4 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+§ 4 Abs. 1 lit. a in der Fassung des GB vom 18. 6. 2013 (wirksam seit 27. 6.
+2013).
+9)
+§ 4 Abs. 1 lit. b in der Fassung des GB vom 18. 6. 2013 (wirksam seit 27. 6.
+2013).
+6)
+7)
+8)
+
+2
 
 Schulreglement
 
 RiE 411.610
 
-Sie genehmigt als Anstellungsinstanz gemäss § 7 des Personalreglements. 8)
-a) 9) auf Antrag der Schulleitungen die Begründung, Änderung
+Sie genehmigt als Anstellungsinstanz gemäss § 7 des Personalreglements. 10)
+a) 11) auf Antrag der Schulleitungen die Begründung, Änderung
 und Beendigung der Arbeitsverhältnisse mit den Lehrpersonen sowie den Fachpersonen und Mitarbeiterinnen und Mitarbeitern der Schulverwaltung, die den Schulleitungen direkt
 unterstellt sind;
 b)
 den Antrag der Schulleitungen gemäss § 93 Abs. 2 des Schulgesetzes betreffend die Anstellungsfähigkeit von Lehrpersonen.
 5
 Sie ist zuständig für die Versetzung von Lehrpersonen oder Fachpersonen aus betrieblichen Gründen an eine andere Schule der gleichen
-Altersstufe. 10)
+Altersstufe. 12)
 6
-Sie genehmigt Massnahmen gemäss den §§ 42 und 43 der Personalordnung, sofern die Versetzung einer Lehrperson oder einer Fachperson in eine andere Schule angeordnet werden muss. 11)
+Sie genehmigt Massnahmen gemäss den §§ 42 und 43 der Personalordnung, sofern die Versetzung einer Lehrperson oder einer Fachperson in eine andere Schule angeordnet werden muss. 13)
 4
 
 § 6.
@@ -162,7 +164,8 @@ Weitere Aufgaben
 
 Die Leitung Gemeindeschulen hat insbesondere folgende Aufgaben:
 a)
-Strategische Weiterentwicklung der Gemeindeschulen in Zusammenarbeit mit der kantonalen Volksschulleitung;
+Strategische Weiterentwicklung der Gemeindeschulen in
+Zusammenarbeit mit der kantonalen Volksschulleitung;
 b)
 Leitung schulübergreifender Projekte;
 c)
@@ -182,28 +185,28 @@ Die Schulleitungen sind für Entscheide zuständig, sofern nicht die
 Leitung Gemeindeschulen gemäss den §§ 4 bis 6 zuständig ist.
 1
 
-§ 8. 12)
+§ 8.
 
 Personalverantwortung Schulleitungen
 
 Die Schulleitungen haben die Personalverantwortung für die Lehrpersonen sowie für die ihnen direkt unterstellten Fachpersonen und
 Mitarbeiterinnen und Mitarbeiter der Schulverwaltung und sind für
-deren Personalentwicklung zuständig.
+deren Personalentwicklung zuständig. 14)
 1
 
 § 5 Abs. 4 in der Fassung des GB vom 14. 12. 2010 (wirksam seit 30. 12.
 2010).
 § 5 Abs. 4 lit. a geändert durch GB vom 10. 7. 2012 (wirksam seit 17. 7. 2012).
-10)
+12)
 § 5 Abs. 5 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-11)
+13)
 § 5 Abs. 6 eingefügt durch GB vom 14. 12. 2010 (wirksam seit 30. 12. 2010)
 und geändert durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-12)
-§ 8 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-8)
+14)
+§ 8 Abs. 1 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+10)
 
-9)
+11)
 
 3
 
@@ -213,31 +216,37 @@ Riehen: Einwohnergemeinde
 
 Sie sind Vorgesetzte der Lehrpersonen sowie der ihnen direkt unterstellten Fachpersonen und Mitarbeiterinnen und Mitarbeiter der
 Schulverwaltung. Sie führen mit ihnen die jährlichen Mitarbeitergespräche und nehmen die weiteren Aufgaben gemäss Personalrecht
-wahr.
+wahr. 15)
 3
 Sie ergreifen gegebenenfalls Massnahmen und sorgen für Beratung
-und Unterstützung.
+und Unterstützung. 16)
 4
 Sie machen bei den Lehrpersonen und den Fachpersonen Logopädie
-und Psychomotorik Unterrichtsbesuche.
+und Psychomotorik in der Regel einmal jährlich, mindestens aber alle
+zwei Jahre Unterrichtsbesuche. 17)
 5
 Sie entscheiden als Anstellungsinstanz gemäss § 7 Personalreglement
 auf Antrag der direkten Vorgesetzten über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Fachpersonen
 und den Mitarbeiterinnen und Mitarbeitern der Schulverwaltung, die
-ihnen nicht direkt unterstellt sind.
+ihnen nicht direkt unterstellt sind. 18)
 2
 
-§ 9.
+§ 9. 19)
 
-Schulsitzungen
+Schulsitzungen und Präsenzzeiten
 
 Die Schulsitzungen gehören zur unterrichtsfreien Arbeitszeit.
 2
 Die Lehrpersonen, die Fachpersonen und die Mitarbeiterinnen und
 Mitarbeiter der Schulverwaltung sind Mitglieder der Schulsitzung.
-Die Teilnahme wird geregelt. 13)
 3
-Die Leitung Gemeindeschulen erlässt dazu Richtlinien.
+Die Schulleitungen regeln für ihren Standort die Teilnahme an den
+Schulsitzungen und legen nach Anhörung des Kollegiums die Präsenzzeit der Lehr- und Fachpersonen fest.
+4
+Sie verständigen sich mit den Lehr- und Fachpersonen darüber, wie
+sie neben dem Unterricht die weiteren im Berufsauftrag definierten
+Arbeitsfelder und die jährlichen Schwerpunkte erfüllen und wie die
+Teamarbeit im pädagogischen Team erfolgen soll.
 1
 
 3. Schulräte
@@ -253,13 +262,59 @@ b) drei bis fünf schulexterne Mitglieder:
 c) zwei schulinterne Mitglieder:
 – eine Vertretung der Schulleitung;
 – eine Vertretung der Lehrpersonen.
-2
+1
+
+§ 8 Abs. 2 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+§ 8 Abs. 3 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+§ 8 Abs. 4 in der Fassung des GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+18)
+§ 8 Abs. 5 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+19)
+§ 9 samt Titel in der Fassung des GB vom 18. 6. 2013 (wirksam seit 27. 6.
+2013).
+15)
+16)
+17)
+
+4
+
+Schulreglement
+
+RiE 411.610
+
 Der Elternrat ernennt die Elterndelegierten für den Schulrat gemäss
 den kantonalen Bestimmungen. Elterndelegierte können bis Ende
 der vierjährigen Amtsperiode im Amt bleiben, auch wenn ihre Kinder
 die betreffende Schule nicht mehr besuchen.
 3
 Die Entschädigung der schulexternen Mitglieder der Schulräte richtet sich nach kantonalem Recht.
+2
+
+§ 10a. 20)
+
+Berichterstattung und Verschwiegenheit
+
+Die Weitergabe von Informationen oder Personendaten richtet sich
+nach dem Informations- und Datenschutzgesetz.
+2
+Die Vertretungen der Elternschaft, der Lehrpersonen und der Schulleitung informieren ihre eigenen Gruppierungen in angemessener
+Weise. Der Schulrat beschliesst die Art und Weise der Information.
+3
+Die Protokolle des Schulrats sind nicht öffentlich zugänglich.
+4
+Bei Konflikten in der Schule sind die Präsidien und die Schulratsmitglieder zur Verschwiegenheit verpflichtet.
+5
+Nach Beendigung des Amts übergeben sie alle Dokumente, die sie
+im Zusammenhang mit ihrem Amt erhalten haben, der Leitung Gemeindeschulen. Sie sind weiterhin zur Verschwiegenheit verpflichtet.
+1
+
+§ 10b. 21)
+
+Treffen der Präsidien und der Schulratsmitglieder
+
+Die Leitung Gemeindeschulen lädt alle Präsidentinnen und Präsidenten der Schulräte einmal pro Semester und die weiteren Schulratsmitglieder einmal pro Jahr zu einem Treffen ein.
+2
+Diese Treffen dienen dem gegenseitigen Austausch von Informationen und der Diskussion von gemeinsamen Fragen der Schulentwicklung.
 1
 
 § 11.
@@ -270,34 +325,37 @@ Bei persönlicher Betroffenheit oder bei Befangenheit aus anderen
 Gründen gilt die Ausstandspflicht.
 1
 
-13)
-
-4
-
-§ 9 Abs. 2 geändert durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-
-Schulreglement
-
 § 12.
-
-RiE 411.610
 
 Amtsenthebung
 
 Auf schriftliches Begehren eines oder mehrerer Mitglieder eines
 Schulrats oder des Schulausschusses kann der zuständige Gemeinderat die Präsidentin oder den Präsidenten sowie die schulexternen Mitglieder aus dem Amt entlassen.
 2
-Als Grund für eine Amtsenthebung gilt insbesondere die Nichterfüllung der Aufgaben und Pflichten.
+Als Grund für eine Amtsenthebung gelten insbesondere die Nichterfüllung der Aufgaben sowie schwerwiegende Pflichtverletzungen. 22)
 3
 Vor dem Entscheid des zuständigen Gemeinderats ist der betreffenden Person Gelegenheit zur Stellungnahme zu gewähren.
 1
+
+§ 10a eingefügt durch GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+§ 10b eingefügt durch GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+22)
+§ 12 Abs. 2 in der Fassung des GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+20)
+21)
+
+5
+
+RiE 411.610
+
+Riehen: Einwohnergemeinde
 
 II. Betrieb der Gemeindeschulen
 § 13.
 
 Schulgeld für auswärtige Schülerinnen und Schüler
 
-Die Höhe des Schulgeldes für die Aufnahme von auswärtigen Schülerinnen und Schülern richtet sich nach dem geltenden Tarif des regionalen Schulabkommens. 14)
+Die Höhe des Schulgeldes für die Aufnahme von auswärtigen Schülerinnen und Schülern richtet sich nach dem geltenden Tarif des regionalen Schulabkommens. 23)
 2
 Besondere Vereinbarungen betreffend Schülerinnen oder Schüler
 aus der Stadt Basel oder aus deutschen Nachbargemeinden bleiben
@@ -337,17 +395,7 @@ Gesuch an die Schulleitung weiter, falls der Entscheid nicht in ihrer
 Kompetenz liegt.
 1
 
-14)
-
-Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. 11. 2007 (SG
-419.700).
-
-5
-
-RiE 411.610
 § 17.
-
-Riehen: Einwohnergemeinde
 
 Schulausflüge, Lager und Wintersportveranstaltungen
 
@@ -359,9 +407,20 @@ Die Gesuche sind bei der Klassenlehrperson einzureichen, welche
 das Gesuch an die Schulleitung weiterleitet.
 1
 
+23)
+
+6
+
+Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. 11. 2007 (SG
+419.700).
+
+Schulreglement
+
+RiE 411.610
+
 III. Besondere Bestimmungen zum Arbeitsverhältnis im
 Schulbereich
-(III.)1. Personalrechtliche Regelungen 15)
+(III.)1. Personalrechtliche Regelungen 24)
 § 18.
 
 Anstellungsinstanzen
@@ -384,7 +443,7 @@ Die Entscheidbefugnisse für alle übrigen personalrechtlichen Fragen
 richten sich nach den Bestimmungen des Personalrechts.
 1
 
-§ 19. 16)
+§ 19. 25)
 
 Ferien
 
@@ -392,7 +451,7 @@ Die Fachpersonen sowie die Mitarbeiterinnen und Mitarbeiter der
 Schulverwaltung müssen ihre Ferien in der Regel während den Schulferien beziehen.
 1
 
-§ 20. 17)
+§ 20. 26)
 
 Kompensation
 
@@ -402,21 +461,6 @@ nur während den Schulferien kompensieren. Die Kompensation ist
 stunden- oder tageweise möglich.
 1
 
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
--ziffern.
-§ 19 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-17)
-§ 20 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-15)
-
-16)
-
-6
-
-Schulreglement
-
-RiE 411.610
-
 (III.)2. Besondere personalrechtliche Regelungen für die
 Lehrpersonen
 § 21.
@@ -424,12 +468,28 @@ Lehrpersonen
 Dauer des Arbeitsverhältnisses
 
 Die Dauer des Arbeitsverhältnisses richtet sich nach § 7 der Personalordnung.
-2
-Lehrpersonen werden in der Regel während den ersten zwei Jahren
-mit einem befristeten Arbeitsvertrag von jeweils einem Jahr angestellt.
 1
 
-§ 21a. 18)
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
+-ziffern.
+§ 19 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+26)
+§ 20 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+24)
+
+25)
+
+7
+
+RiE 411.610
+
+Riehen: Einwohnergemeinde
+
+Lehrpersonen werden in der Regel während den ersten zwei Jahren
+mit einem befristeten Arbeitsvertrag von jeweils einem Jahr angestellt.
+2
+
+§ 21a. 27)
 
 Lektionenzuteilung und Mehrleistungen
 
@@ -456,6 +516,14 @@ Zur Führung eines Kindergartens oder einer Schulklasse können
 auch zwei Lehrpersonen in Teilpensen eingesetzt werden.
 1
 
+§ 23a. 28)
+
+Krankheit und Unfall in den Schulferien
+
+Bei Krankheit und Unfall während den Schulferien entsteht kein
+Anspruch auf Ersatz der betroffenen Ferientage.
+1
+
 § 24.
 
 Urlaubskonto
@@ -477,34 +545,50 @@ Bei Beendigung des Arbeitsverhältnisses bei den Gemeindeschulen
 wird das Guthaben bezogen oder ausbezahlt.
 1
 
-18)
-
-§ 21a eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-
-7
-
-RiE 411.610
 § 25.
-
-Riehen: Einwohnergemeinde
 
 Bezug des Urlaubskontos als Unterrichtsentlastung oder
 als Time-Out
 
-Das auf dem Urlaubskonto aufgelaufene Zeitguthaben kann in folgender Form bezogen werden:
+Das auf dem Urlaubskonto aufgelaufene Zeitguthaben kann in folgender Form bezogen werden: 29)
 a)
-Es kann in Jahreslektionen umgerechnet und als Unterrichtsentlastung bezogen werden.
+als in Jahreslektionen umgerechnete Unterrichtsentlastung;
+1
+
+§ 21a eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+§ 23a eingefügt durch GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+29)
+§ 25 Abs. 1 in der Fassung des GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+27)
+28)
+
+8
+
+Schulreglement
+
+RiE 411.610
+
 b)
-Es kann als Time-Out bezogen werden, wenn das Guthaben
-in der Regel mindestens sieben volle Wochen beträgt. Über
-Ausnahmen von dieser Regelung entscheidet die Leitung Gemeindeschulen
+
+als Time-Out, wenn das Guthaben in der Regel mindestens
+sieben volle Wochen beträgt. Über Ausnahmen von dieser
+Regelung entscheidet die Leitung Gemeindeschulen;
+c)
+als Verlängerung eines Mutterschaftsurlaubs.
 2
-Das Time-Out ist am Stück zwischen den Schulferienblöcken zu beziehen. Die Wahl des Zeitpunkts für den Bezug sowie die Modalitäten sind mit der Schulleitung nach Rücksprache mit der Leitung Gemeindeschulen zu vereinbaren. Die Interessen des Schulbetriebs sind
-zu berücksichtigen.
+Das Time-Out gemäss Abs. 1 Bst. b ist am Stück zwischen den Schulferienblöcken zu beziehen. Die Wahl des Zeitpunkts für den Bezug
+sowie die Modalitäten sind mit der Schulleitung nach Rücksprache
+mit der Leitung Gemeindeschulen zu vereinbaren. Die Interessen des
+Schulbetriebs sind zu berücksichtigen. 30)
 3
 Wenn das Urlaubskonto den Wert eines Semesters erreicht hat,
 muss die erste Tranche des Guthabens von mindestens sieben Wochen am Stück bezogen werden. Sie ist spätestens innerhalb von zwölf
 Monaten zu beziehen. Die Modalitäten richten sich nach Abs. 2.
+§ 25a. 31)
+
+Unbezahlter Urlaub
+
+Die Leitung der zuständigen Verwaltungsabteilung regelt die Modalitäten zum Bezug eines unbezahlten Urlaubs.
 1
 
 § 26.
@@ -543,13 +627,18 @@ minimal einem bis maximal sechs Monaten vereinbart werden.
 Die Kündigung ist jeweils auf Ende eines Schulsemesters möglich.
 1
 
-8
+30)
+31)
 
-Schulreglement
+§ 25 Abs. 2 geändert durch GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+§ 25a eingefügt durch GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
 
-§ 28a. 19)
+9
 
 RiE 411.610
+§ 28a. 32)
+
+Riehen: Einwohnergemeinde
 
 Lehrpersonen mit einem besonderen Auftrag
 
@@ -565,16 +654,16 @@ Entschädigung für Stellvertretungen durch Lehrpersonen
 Bei der Übernahme von Unterrichtslektionen durch eine bei den
 Gemeindeschulen angestellte Lehrperson erhält diese Lehrperson für
 die zusätzlich erteilten Lektionen den gleichen Lohnansatz wie bei ihrem ordentlichen Arbeitsverhältnis, sofern sie eine Lehrperson mit
-der gleichen Funktion bzw. im gleichen Anforderungsniveau vertritt. 20)
+der gleichen Funktion bzw. im gleichen Anforderungsniveau vertritt. 33)
 1bis
 Vertritt sie eine Lehrperson mit einer Funktion, welche einem
-tieferen Anforderungsniveau zugeordnet ist, so wird die Entschädigung auf der Basis des tieferen Anforderungsniveaus berechnet. 21)
+tieferen Anforderungsniveau zugeordnet ist, so wird die Entschädigung auf der Basis des tieferen Anforderungsniveaus berechnet. 34)
 2
 Wird die Stellvertretung durch eine externe Lehrperson wahrgenommen, so richtet sich die Entschädigung nach den Lohnansätzen, welche die Gemeindeverwalterin oder der Gemeindeverwalter in Absprache mit der Leitung Gemeindeschulen und der Leitung Personelles in einer Richtlinie festlegt.
 3
 Bei Stellvertretungen nach Abs. 1 und 1bis können die geleisteten Unterrichtslektionen auch kompensiert werden, sofern es die Interessen
 des Schulbetriebs zulassen. Die Schulleitung entscheidet nach Rücksprache mit der betroffenen Lehrperson über Entschädigung oder
-Kompensation. 22)
+Kompensation. 35)
 1
 
 § 30.
@@ -585,7 +674,7 @@ Die Entschädigungen für Aushilfen ohne entsprechenden Abschluss
 legt die Gemeindeverwalterin oder der Gemeindeverwalter in Absprache mit der Leitung Gemeindeschulen und der Leitung Personelles in einer Richtlinie fest.
 1
 
-§ 31. 23)
+§ 31. 36)
 
 Entschädigung für Arbeitseinsätze in Schulen mit Tagesstrukturen
 
@@ -597,21 +686,22 @@ werden bis 20% dieses Pensums zum Ansatz ihres Lohns als Lehrperson angerechnet.
 § 29 Abs. 1 geändert durch GB vom 14. 12. 2010 (wirksam seit 30. 12. 2010).
 § 29 Abs. 1bis eingefügt durch GB vom 14. 12. 2010 (wirksam seit 30. 12.
 2010).
-22)
+35)
 § 29 Abs. 3 geändert durch GB vom 14. 12. 2010 (wirksam seit 30. 12. 2010).
-23)
+36)
 § 31 samt Titel in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7.
 2012).
-19)
-20)
-21)
+32)
+33)
+34)
 
-9
+10
+
+Schulreglement
+
+§ 31a. 37)
 
 RiE 411.610
-§ 31a. 24)
-
-Riehen: Einwohnergemeinde
 
 Entschädigung für Stellvertretungen und Aushilfen in
 Schulen mit Tagesstrukturen
@@ -648,8 +738,8 @@ Schulausflügen, Exkursionen, Lagern und sportlichen Veranstaltungen gemäss kom
 1
 
 (III.)4. Besondere personal- und lohnrechtliche Regelungen für
-Fachpersonen Logopädie und Psychomotorik 25)
-§ 34a. 26)
+Fachpersonen Logopädie und Psychomotorik 38)
+§ 34a. 39)
 
 Dauer des Arbeitsverhältnisses und Kündigungsfrist
 
@@ -657,7 +747,7 @@ Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 21,
 26 und 28 sinngemäss.
 1
 
-§ 34b. 27)
+§ 34b. 40)
 
 Entschädigung für Stellvertretung, Aushilfe, Teilnahme
 in Arbeitsgruppen und für Arbeitseinsätze in Schulen mit
@@ -670,28 +760,28 @@ Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 29–
 § 31a samt Titel in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7.
 2012).
 4. Titel eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-26)
+39)
 § 34a eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-27)
+40)
 § 34b eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-24)
+37)
 
-25)
+38)
 
-10
-
-Schulreglement
+11
 
 RiE 411.610
 
+Riehen: Einwohnergemeinde
+
 IV. Verschiedene Bestimmungen
 (IV.)1. Bearbeitung von Personendaten
-§ 35.
+§ 35. 41)
 
-Lehrpersonen sowie Mitarbeiterinnen und Mitarbeiter
-der Schulverwaltung
+Personal der Gemeindeschulen
 
-Für die Erhebung, Aufbewahrung und Vernichtung von Personendaten über die Lehrpersonen und die Mitarbeiterinnen und Mitarbeiter der Schulverwaltung gilt § 5a der Personalordnung.
+Für die Erhebung, Aufbewahrung und Vernichtung von Personendaten der Lehrpersonen, Fachpersonen sowie der Mitarbeiterinnen
+und Mitarbeiter der Schulverwaltung gilt § 5a der Personalordnung.
 1
 
 § 36.
@@ -705,23 +795,12 @@ erhoben werden.
 3
 Die Gemeindeverwalterin oder der Gemeindeverwalter erlässt gemeinsam mit der Leitung Gemeindeschulen und in Absprache mit der
 Datenschutzberaterin oder dem Datenschutzberater der Gemeinde
-Richtlinien über die Datenbearbeitung, insbesondere bei Leistungstests. 28)
+Richtlinien über die Datenbearbeitung, insbesondere bei Leistungstests. 42)
 1
 
-§ 37.
+§ 37. 43)
 
 Schulräte
-
-Die Mitglieder der Schulräte wahren den Datenschutz.
-Die Akteneinsicht richtet sich nach § 39 Abs. 2.
-3
-Sie übergeben im Zeitpunkt der Beendigung ihres Amts alle Dokumente und Akten, die sie im Zusammenhang mit ihrem Amt erhalten
-haben, der Leitung Gemeindeschulen.
-4
-Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit
-verpflichtet.
-1
-2
 
 (IV.)2. Akteneinsicht
 § 38.
@@ -729,30 +808,39 @@ verpflichtet.
 Betroffene Personen
 
 Die Akteneinsicht betroffener Personen in die eigenen Daten richtet
-sich nach dem kantonalen Datenschutzrecht.
+sich nach dem kantonalen Informations- und Datenschutzrecht. 44)
 2
 Im Rahmen eines Schulrekurses richtet sich die Akteneinsicht nach
 § 44 Abs. 3.
 1
 
-28)
-
+§ 35 samt Titel in der Fassung des GB vom 18. 6. 2013 (wirksam seit 27. 6.
+2013).
 § 36 Abs. 3 geändert durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+43)
+§ 37 aufgehoben durch GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+44)
+§ 38 Abs. 1 geändert durch GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+41)
 
-11
+42)
+
+12
+
+Schulreglement
+
+§ 39. 45)
 
 RiE 411.610
-§ 39.
 
-Riehen: Einwohnergemeinde
+Akteneinsicht im Rahmen der Aufgabenerfüllung
 
-Aufgabenerfüllung
-
-Der zuständigen Verwaltungsabteilung, der Verwaltungsleitung, der
-Leitung Gemeindeschulen sowie den Schulleitungen wird die zu ihrer
-Aufgabenerfüllung notwendige Akteneinsicht gewährt.
+Der Leitung der zuständigen Verwaltungsabteilung, der Verwaltungsleitung, der Leitung Gemeindeschulen, den Schulleitungen sowie den Mitgliedern des Schulausschusses Bettingen und Riehen wird
+die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt.
 2
-Die Mitglieder der Schulräte erhalten nur in Ausnahmefällen Akteneinsicht, wenn ein Bericht der Schulleitung für ihre Aufgabenerfüllung nicht ausreicht.
+Der Schulrat stützt sich bei seiner Aufgabenerfüllung in der Regel
+auf Informationen der Schulleitung. Bei der Vermittlung von Konflikten erhält er in Ausnahmefällen Akteneinsicht, wenn die Informationen der Schulleitung nicht ausreichen. Die Akteneinsicht erfolgt
+durch das Präsidium.
 3
 Die Akteneinsicht der Mitglieder der Schulrekurskommission richtet
 sich nach § 44 Abs. 1 und 2.
@@ -766,7 +854,7 @@ Grundsatz
 Die Schulrekurskommission entscheidet gemäss §§ 31 und 32 der
 Schulordnung über Rekurse gegen Verfügungen der Gemeindeverwaltung.
 2
-Das Verfahren ist kostenlos. Es wird keine Parteientschädigung zugesprochen. 29)
+Das Verfahren ist kostenlos. Es wird keine Parteientschädigung zugesprochen. 46)
 1
 
 § 41.
@@ -790,13 +878,30 @@ fest. Sie entscheidet in freier Kognition mit mindestens drei Mitgliedern. Die P
 Ihre Entscheide fasst sie nach geheimer Beratung mit einfacher
 Stimmenmehrheit. Bei Stimmengleichheit hat die Präsidentin oder
 der Präsident den Stichentscheid.
+2bis
+Die Protokolle werden nur den Mitgliedern der Schulrekurskommission zugestellt und sind nicht öffentlich zugänglich. 47)
 3
 Der Entscheid ist möglichst rasch schriftlich zu eröffnen.
 4
 Er ist den Gemeinderäten von Bettingen und Riehen mitzuteilen.
 1
 
+§ 39 samt Titel in der Fassung des GB vom 18. 6. 2013 (wirksam seit 27. 6.
+2013).
+§ 40 Abs. 2 zweiter Satz beigefügt durch GB vom 14. 12. 2010 (wirksam seit
+30. 12. 2010).
+47)
+§ 42 Abs. 2bis eingefügt durch GB vom 18. 6. 2013 (wirksam seit 27. 6. 2013).
+45)
+
+46)
+
+13
+
+RiE 411.610
 § 43.
+
+Riehen: Einwohnergemeinde
 
 Datenschutz
 
@@ -809,18 +914,7 @@ Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit
 verpflichtet.
 1
 
-29)
-
-§ 40 Abs. 2 zweiter Satz beigefügt durch GB vom 14. 12. 2010 (wirksam seit
-30. 12. 2010).
-
-12
-
-Schulreglement
-
 § 44.
-
-RiE 411.610
 
 Akteneinsicht
 
@@ -836,7 +930,7 @@ deren Eltern richtet sich nach dem kantonalen Organisationsgesetz.
 1
 
 VI. Übergangsbestimmungen
-(VI.)1. Kommunalisierung der Primarschule 30)
+(VI.)1. Kommunalisierung der Primarschule 48)
 § 45.
 
 Zuordnung der Kindergärten
@@ -861,7 +955,17 @@ sind.
 Die §§ 7 bis 9 gelten analog für die Quartierleitungen.
 1
 
+48)
+
+1. Titel eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+
+14
+
+Schulreglement
+
 § 47.
+
+RiE 411.610
 
 Kindergartenkommission
 
@@ -879,16 +983,7 @@ Schulräte
 
 Die Amtsdauer von vier Jahren beginnt erstmals am 1. August 2009.
 
-30)
-
-1. Titel eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-
-13
-
-RiE 411.610
 § 49.
-
-Riehen: Einwohnergemeinde
 
 Ferienregelung bei den Lehrpersonen
 
@@ -903,7 +998,7 @@ Lehrpersonen jener der übrigen Mitarbeiterinnen und Mitarbeiter der
 Gemeindeverwaltung.
 1
 
-§ 50. 31)
+§ 50. 49)
 
 Frei- und Feiertagsregelung
 
@@ -929,11 +1024,24 @@ Ein Abzug erfolgt auch bei Unterbrechungen des Arbeitsverhältnisses.
 4
 Der Bezug des Dienstaltersgeschenks in Ferientagen muss innert
 fünf Jahren seit dem ersten Dienstjubiläum bei den Gemeindeschulen
-erfolgen. 32)
-5
-Über den Bezug entscheidet die Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten. Ist nur ein teilweiser Bezug in
-Ferientagen möglich, wird der nicht bezogene Teil des Dienstaltersgeschenks ausbezahlt. 33)
+erfolgen. 50)
 1
+
+49)
+50)
+
+§ 50 aufgehoben durch GB vom 14. 12. 2010 (wirksam seit 30. 12. 2010).
+§ 52 Abs. 4 eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+
+15
+
+RiE 411.610
+
+Riehen: Einwohnergemeinde
+
+Über den Bezug entscheidet die Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten. Ist nur ein teilweiser Bezug in
+Ferientagen möglich, wird der nicht bezogene Teil des Dienstaltersgeschenks ausbezahlt. 51)
+5
 
 § 53.
 
@@ -942,26 +1050,12 @@ Besitzstand Dienstaltersjahre der Lehrpersonen der Kindergärten der Gemeinden B
 Lehrpersonen der Kindergärten der Gemeinden Bettingen und Riehen können Treueprämien gemäss § 18 Lohnordnung aufgrund der
 rückwirkend anzurechnenden Dienstjahre gemäss § 44 Abs. 2 Schulordnung in Abweichung von § 53 Lohnreglement bis längstens zum
 30. Juli 2010 bei der Leitung Gemeindeschulen geltend machen.
-1
-
-§ 50 aufgehoben durch GB vom 14. 12. 2010 (wirksam seit 30. 12. 2010).
-§ 52 Abs. 4 eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-33)
-§ 52 Abs. 5 eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-31)
-32)
-
-14
-
-Schulreglement
-
-RiE 411.610
-
+2
 Für die Berechnung der Dienstjahre gilt § 52 analog.
+3
 Über den Bezug der Treueprämien in Ferientagen entscheidet die
 Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten.
-2
-3
+1
 
 § 54.
 
@@ -984,23 +1078,37 @@ Davon ausgenommen sind Arbeitsverhältnisse, welche mit einem
 Funktionswechsel bei den Gemeindeschulen verbunden sind. Für diese gilt § 21.
 1
 
-(VI.)2. Schulharmonisierung 34)
-§ 55a. 35)
+(VI.)2. Schulharmonisierung 52)
+§ 55a. 53)
 
 Lektionenkonto, Guthaben von Mehrleistungen und Ferien
 
 Die Guthaben von Lehrpersonen, welche diese gemäss § 45l der
 Schulordnung bei der Übernahme in die Gemeindeschulen mitbringen, sind in den Gemeindeschulen mit Kompensation oder Urlaub
 abzubauen.
-2
+1
+
+§ 52 Abs. 5 eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+2. Titel eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+53)
+§ 55a eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+51)
+52)
+
+16
+
+Schulreglement
+
+RiE 411.610
+
 Die betroffenen Lehrpersonen und die zuständige Schulleitung vereinbaren den Abbau der Guthaben.
 3
 Ist eine Kompensation oder der Bezug von Urlaub aus betrieblichen
 Gründen nicht möglich, genehmigt die Leitung Gemeindeschulen auf
 Antrag der Schulleitung eine finanzielle Vergütung der Guthaben.
-1
+2
 
-§ 55b. 36)
+§ 55b. 54)
 
 Besitzstand Dienstaltersjahr
 
@@ -1008,19 +1116,7 @@ Für die Berechnung und den Bezug der Dienstaltersjahre gilt § 52
 sinngemäss.
 1
 
-2. Titel eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-§ 55a eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-36)
-§ 55b eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-34)
-35)
-
-15
-
-RiE 411.610
-§ 55c. 37)
-
-Riehen: Einwohnergemeinde
+§ 55c. 55)
 
 Beim Kanton befristet angestellte Lehrpersonen
 
@@ -1031,20 +1127,18 @@ einen befristeten Jahresarbeitsvertrag im vierten Jahr in Folge, erhalten sie ei
 auch für längere Befristungen.
 b)
 Haben sie beim Kanton im Schuljahr vor der Übernahme
-einen befristeten Jahresarbeitsvertrag im zweiten oder dritten
-Jahr in Folge, erhalten sie vorerst einen auf ein Jahr befriste ten Arbeitsvertrag. Im Falle der Weiterbeschäftigung in den
-Gemeindeschulen wird ihr Arbeitsvertrag ab dem zweiten
-Jahr in einen unbefristeten Arbeitsvertrag überführt.
+einen befristeten Jahresarbeitsvertrag im zweiten oder dritten Jahr in Folge, erhalten sie vorerst einen auf ein Jahr befristeten Arbeitsvertrag. Im Falle der Weiterbeschäftigung in
+den Gemeindeschulen wird ihr Arbeitsvertrag ab dem zweiten Jahr in einen unbefristeten Arbeitsvertrag überführt.
 c)
 Haben sie beim Kanton vor der Übernahme erstmals einen
 befristeten Jahresarbeitsvertrag, erhalten sie einen auf ein
 Jahr befristeten Arbeitsvertrag, welcher im Falle der Weiterbeschäftigung bei den Gemeindeschulen nochmals um ein
-Jahr verlängert wird. Wird anschliessend das Arbeitsverhältnis weiter geführt, wird ihr Arbeitsvertrag ab dem dritten Jahr
-in einen unbefristeten Arbeitsvertrag überführt.
+Jahr verlängert wird. Wird anschliessend das Arbeitsverhältnis weiter geführt, wird ihr Arbeitsvertrag ab dem dritten
+Jahr in einen unbefristeten Arbeitsvertrag überführt.
 1
 
-(VI.)3. Übernahme von Fachpersonen Logopädie 38)
-§ 55d. 39)
+(VI.)3. Übernahme von Fachpersonen Logopädie 56)
+§ 55d. 57)
 
 Erstmalige Einreihung der Fachpersonen Logopädie
 
@@ -1059,38 +1153,35 @@ Die jährliche Entlöhnung entspricht mindestens der zum Zeitpunkt
 der Übernahme vergüteten bisherigen individuellen Entlöhnung.
 1
 
-§ 55e. 40)
+§ 55b eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+§ 55c eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+3. Titel eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+57)
+§ 55d eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+54)
+55)
+56)
+
+17
+
+RiE 411.610
+§ 55e. 58)
+
+Riehen: Einwohnergemeinde
 
 Besitzstand und Lohnentwicklung bei einer Positionierung unter der Lohnkurve C
 
 Die §§ 40 und 41 der Schulordnung gelten auch für die Fachpersonen Logopädie.
 1
 
-§ 55f. 41)
+§ 55f. 59)
 
 Arbeitsverhältnis
 
 Beim Kanton unbefristet angestellte Fachpersonen Logopädie erhalten bei der Übernahme einen unbefristeten Arbeitsvertrag.
 1
 
-§ 55c eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-3. Titel eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-§ 55d eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-40)
-§ 55e eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-41)
-§ 55f eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
-37)
-38)
-39)
-
-16
-
-Schulreglement
-
-§ 55g. 42)
-
-RiE 411.610
+§ 55g. 60)
 
 Besitzstand Beschäftigungsgrad
 
@@ -1101,7 +1192,7 @@ Für Abweichungen vom Beschäftigungsgrad gemäss Abs. 1 gilt § 45e
 der Schulordnung sinngemäss.
 1
 
-§ 55h. 43)
+§ 55h. 61)
 
 Besitzstand auf Guthaben aus Mehrleistungen, Ferien,
 Dienstaltersjahre und altrechtlichem Dienstaltersgeschenk des Kantons Basel-Stadt
@@ -1116,9 +1207,9 @@ VII. Schlussbestimmungen
 Änderung bisherigen Rechts
 
 Das Reglement des Kindergartenwesens der Gemeinde Riehen
-(Kindergartenreglement) vom 25. Juni 2002 44) wird wie folgt geändert: 45)
+(Kindergartenreglement) vom 25. Juni 2002 62) wird wie folgt geändert: 63)
 2
-Das Personalreglement vom 16. Juli 2002 46) wird wie folgt geändert: 47)
+Das Personalreglement vom 16. Juli 2002 64) wird wie folgt geändert: 65)
 1
 
 § 57.
@@ -1131,17 +1222,21 @@ Für Lehrpersonen der Kindergärten der Gemeinde Riehen werden
 die §§ 29 bis 34 und die §§ 51 bis 55 per 1. Juli 2009 wirksam.
 1
 
+§ 55e eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+§ 55f eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
 § 55g eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+61)
 § 55h eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
+62)
 RiE 412.210.
-45)
+63)
 § 56 Abs. 1: Die Änderung wird hier nicht abgedruckt.
-46)
+64)
 RiE 162.100.
-47)
+65)
 § 56 Abs. 2: Die Änderung wird hier nicht abgedruckt.
-42)
-43)
-44)
+58)
+59)
+60)
 
-17
+18
