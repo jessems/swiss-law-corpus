@@ -4,8 +4,8 @@ sr: "0.211.112.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/904_904_904"
 title: "Convenzione del 5 settembre 1980 relativa al rilascio di un certificato di capacità matrimoniale (con All.)"
 lang: "it"
-version: "2004-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/904_904_904/20040913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-904_904_904-20040913-it-pdf-a.pdf"
+version: "2013-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/904_904_904/20130627/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-904_904_904-20130627-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,12 @@ Conclusa a Monaco il 5 settembre 1980
 Istrumento di ratificazione depositato dalla Svizzera il 19 marzo 1990
 Entrata in vigore per la Svizzera il 1° giugno 1990
 
-(Stato 15 febbraio 2005)
+(Stato 27 giugno 2013)
 
 Gli Stati firmatari della presente Convenzione,
-membri della Commissione Internazionale dello Stato Civile,
+membri della Commissione Internazionale dello Stato Civile;
 desiderosi di fissare norme comuni relative al rilascio di un certificato di capacità
-matrimoniale ai loro cittadini per la celebrazione del matrimonio all’estero,
+matrimoniale ai loro cittadini per la celebrazione del matrimonio all’estero;
 tenendo presente la Raccomandazione relativa al diritto di matrimonio adottata a
 Vienna l’8 settembre 1976 dall’Assemblea generale della Commissione Internazionale dello Stato Civile,
 hanno convenuto le seguenti disposizioni:
@@ -285,9 +285,9 @@ Nomi
 Geschlecht
 Sexe
 Sesso
-Staatsangehörigkeit •
-Nationalité •
-Cittadinanza •
+Staatsangehörigkeit 
+Nationalité 
+Cittadinanza 
 Tag und Ort der Geburt
 Date et lieu de naissance
 Data e luogo di nascita
@@ -329,9 +329,9 @@ Nomi
 Geschlecht
 Sexe
 Sesso
-Staatsangehörigkeit •
-Nationalité •
-Cittadinanza •
+Staatsangehörigkeit 
+Nationalité 
+Cittadinanza 
 Tag und Ort der Geburt
 Date et lieu de naissance
 Data e luogo di nascita
@@ -377,11 +377,11 @@ a
 
 An
 
-• Einzutragen ist für einen Flüchtling REF und für einen Staatenlosen APA
-• Mettre REF pour réfugié et APA pour apatride
-• Scrivere REF per rifugiato e APA per apolide
+ Einzutragen ist für einen Flüchtling REF und für einen Staatenlosen APA
+ Mettre REF pour réfugié et APA pour apatride
+ Scrivere REF per rifugiato e APA per apolide
 
-SYMBOLES/ZEICHEN/SYMBOLS/SÍMBOLOS/ΣΥΜΒΟΛΑ/SIMBOLI/SYMBOLEN/SÍMBOLOS/ISARETLER
+SYMBOLES/ZEICHEN/SYMBOLS/SÍMBOLOS//SIMBOLI/SYMBOLEN/SÍMBOLOS/ISARETLER
 Jo: Jour/Tag/Giorno
 Mo: Mois/Monat/Mese
 An: Année/Jahr/Anno
@@ -486,7 +486,7 @@ Internazionale dello Stato Civile.
 
 Diritto civile
 
-Campo d’applicazione della convenzione il 13 settembre 2004
+Campo d’applicazione il 27 giugno 20134
 Stati partecipanti
 
 Ratifica
@@ -496,9 +496,13 @@ Austria
 Germania
 Italia
 Lussemburgo
+Moldova
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Portogallo
 Spagna
 Svizzera
@@ -508,7 +512,32 @@ Turchia
 6 agosto
 24 aprile
 14 giugno
+8 marzo
 5 ottobre
+5 ottobre
+5 ottobre
+
+1985
+1997 A
+1985
+1982
+2010 A
+1984
+1984
+1984
+
+1° ottobre
+1985
+1° novembre 1997
+1° luglio
+1985
+1° febbraio 1985
+1° giugno
+2010
+1° febbraio 1985
+1° febbraio 1985
+1° febbraio 1985
+
 5 ottobre
 5 ottobre
 20 novembre
@@ -516,15 +545,6 @@ Turchia
 19 marzo
 10 marzo
 
-8
-
-Entrata in vigore
-
-1985
-1997 A
-1985
-1982
-1984
 1984
 1984
 1984
@@ -532,11 +552,6 @@ Entrata in vigore
 1990
 1989
 
-1° ottobre
-1° novembre
-1° luglio
-1° febbraio
-1° febbraio
 1° febbraio
 1° febbraio
 1° febbraio
@@ -544,11 +559,16 @@ Entrata in vigore
 1° giugno
 1° giugno
 
-1985
-1997
-1985
-1985
-1985
+4
+
+8
+
+Entrata in vigore
+
+RU 1990 904, 2005 997 e 2013 2287.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 1985
 1985
 1985
