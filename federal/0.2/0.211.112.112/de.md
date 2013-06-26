@@ -4,8 +4,8 @@ sr: "0.211.112.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/669_669_669"
 title: "Übereinkommen vom 8. September 1976 über die Ausstellung mehrsprachiger Auszüge aus Zivilstandsregistern"
 lang: "de"
-version: "2009-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20090506/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20090506-de-pdf-a.pdf"
+version: "2013-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20130627/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20130627-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Wien am 8. September 1976
 Schweizerische Ratifikationsurkunde hinterlegt am 19. März 1990
 In Kraft getreten für die Schweiz am 18. April 1990
 
-(Stand am 6. Mai 2009)
+(Stand am 27. Juni 2013)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, die Regeln über die Ausstellung mehrsprachiger Auszüge aus
@@ -100,8 +100,8 @@ Sprachen,
 
 –
 
-die Übersetzung des unveränderlichen Wortlauts der Auszüge in den in
-Absatz 2 angegebenen Sprachen, soweit diese nicht bereits auf der Vorderseite verwendet sind,
+die Übersetzung des unveränderlichen Wortlauts der Auszüge in den in Absatz 2 angegebenen Sprachen, soweit diese nicht bereits auf der Vorderseite
+verwendet sind,
 
 –
 
@@ -122,8 +122,7 @@ Die Auszüge sind mit dem Datum ihrer Ausstellung sowie mit der Unterschrift und
 dem Amtsstempel der ausstellenden Behörde zu versehen. Sie haben die gleiche
 Kraft wie die nach den innerstaatlichen Rechtsvorschriften des betreffenden Staates
 ausgestellten Auszüge.
-Sie sind ohne Legalisation, Beglaubigung oder gleichwertige Förmlichkeit im
-Hoheitsgebiet jedes durch dieses Übereinkommen gebundenen Staates anzunehmen.
+Sie sind ohne Legalisation, Beglaubigung oder gleichwertige Förmlichkeit im Hoheitsgebiet jedes durch dieses Übereinkommen gebundenen Staates anzunehmen.
 Art. 9
 Vorbehaltlich internationaler Übereinkünfte über die kostenlose Ausstellung von
 Abschriften oder Auszügen aus Zivilstandsregistern dürfen für Auszüge, die nach
@@ -155,8 +154,7 @@ Art. 13
 Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der fünften
 Notifikation in Kraft; es wird von diesem Zeitpunkt an für die fünf Staaten wirksam,
 die diese Förmlichkeit erfüllt haben.
-Für jeden Vertragsstaat, der die in Artikel 12 vorgesehene Förmlichkeit später
-erfüllt, wird dieses Übereinkommen am dreissigsten Tag nach Hinterlegung seiner
+Für jeden Vertragsstaat, der die in Artikel 12 vorgesehene Förmlichkeit später erfüllt, wird dieses Übereinkommen am dreissigsten Tag nach Hinterlegung seiner
 Notifikation wirksam.
 Nach dem Inkrafttreten dieses Übereinkommens übermittelt die Verwahrregierung
 seinen Wortlaut dem Sekretariat der Vereinten Nationen zur Registrierung und
@@ -198,8 +196,7 @@ Hoheitsgebiete nicht mehr anzuwenden ist.
 Der Schweizerische Bundesrat setzt alle Vertragsstaaten und den Generalsekretär
 der Internationalen Kommission für das Zivilstandswesen von der neuen Notifikation in Kenntnis.
 Für das betreffende Hoheitsgebiet ist das Übereinkommen mit dem sechzigsten Tag
-nach Eingang der Notifikation beim Schweizerischen Bundesrat nicht mehr
-anwendbar.
+nach Eingang der Notifikation beim Schweizerischen Bundesrat nicht mehr anwendbar.
 Art. 17
 Jeder Staat kann diesem Übereinkommen nach seinem Inkrafttreten beitreten. Die
 Beitrittsurkunde wird beim Schweizerischen Bundesrat hinterlegt. Dieser setzt alle
@@ -210,9 +207,8 @@ Art. 18
 Dieses Übereinkommen gilt für unbegrenzte Zeit. Jeder Vertragsstaat kann es aber
 jederzeit durch eine an den Schweizerischen Bundesrat gerichtete schriftliche Notifikation kündigen; dieser setzt die anderen Vertragsstaaten und den Generalsekretär
 der Internationalen Kommission für das Zivilstandswesen davon in Kenntnis.
-Dieses Kündigungsrecht kann von einem Staat erst nach Ablauf eines Jahres,
-gerechnet von dem Tag an, mit dem das Übereinkommen für ihn in Kraft getreten
-ist, ausgeübt werden.
+Dieses Kündigungsrecht kann von einem Staat erst nach Ablauf eines Jahres, gerechnet von dem Tag an, mit dem das Übereinkommen für ihn in Kraft getreten ist,
+ausgeübt werden.
 Die Kündigung wird sechs Monate nach dem Tag wirksam, an dem die in Absatz 1
 vorgesehene Notifikation beim Schweizerischen Bundesrat eingegangen ist.
 
@@ -330,7 +326,7 @@ Madre
 
 An
 
-SYMBOLES / ZEICHEN / SYMBOLS / SÍMBOLOS / ΣΥΜΒΟΛΑ / SIMBOLI / SYMBOLEN / SÍMBOLOS /
+SYMBOLES / ZEICHEN / SYMBOLS / SÍMBOLOS /  / SIMBOLI / SYMBOLEN / SÍMBOLOS /
 ISARETLER / SIMBOLI
 – Jo: Jour / Tag / Giorno
 – Mo: Mois / Monat / Mese
@@ -562,7 +558,7 @@ An
 
 An
 
-SYMBOLES / ZEICHEN / SYMBOLS / SÍMBOLOS / ΣΥΜΒΟΛΑ / SIMBOLI / SYMBOLEN / SÍMBOLOS /
+SYMBOLES / ZEICHEN / SYMBOLS / SÍMBOLOS /  / SIMBOLI / SYMBOLEN / SÍMBOLOS /
 ISARETLER / SIMBOLI
 – Jo: Jour / Tag / Giorno
 – Mo: Mois / Monat / Mese
@@ -791,7 +787,7 @@ Mo
 
 An
 
-SYMBOLES / ZEICHEN / SYMBOLS / SÍMBOLOS / ΣΥΜΒΟΛΑ / SIMBOLI / SYMBOLEN / SÍMBOLOS / ISARETLER
+SYMBOLES / ZEICHEN / SYMBOLS / SÍMBOLOS /  / SIMBOLI / SYMBOLEN / SÍMBOLOS / ISARETLER
 / SIMBOLI
 – Jo: Jour / Tag / Giorno
 – Mo: Mois / Monat / Mese
@@ -896,33 +892,36 @@ dall’Assemblea generale della Commissione Internazionale dello Stato Civile.
 
 12
 
-0.211.112.112
-
 Mehrsprachige Auszüge aus Zivilstandsregistern
 
-Geltungsbereich des Übereinkommens am 6. Mai 20095
+0.211.112.112
+
+Geltungsbereich am 27. Juni 20135
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
 Belgien
 Bosnien und Herzegowina
 Deutschland
+Estland
 Frankreich
 Italien
 Kroatien
+Litauen
 Luxemburg
 Mazedonien
+Moldau
 Montenegro
 Niederlandea
 Österreich
 Polen
 Portugal
+Rumänien
 Schweiz*
 Serbien
 Slowenien
@@ -935,14 +934,18 @@ Türkei
 1995 N
 18. Juni
 1997 B
+24. November 2011 B
 17. Dezember 1986
 14. August
 1979
 22. September 1993 B
+30. Dezember 2009 B
 28. April
 1978
 15. April
 1994 N
+15. April
+2008 B
 26. März
 2007 N
 27. März
@@ -953,6 +956,8 @@ Türkei
 2003 B
 30. Juni
 1983
+6. Mai
+2013 B
 19. März
 1990
 16. Oktober
@@ -969,15 +974,20 @@ Türkei
 1992
 18. Juli
 1997
+24. Dezember 2011
 16. Januar
 1987
 30. Juli
 1983
 22. Oktober
 1993
+29. Januar
+2010
 30. Juli
 1983
 8. September 1991
+15. Mai
+2008
 3. Juni
 2006
 26. April
@@ -987,6 +997,8 @@ Türkei
 1. November 2003
 30. Juli
 1983
+5. Juni
+2013
 18. April
 1990
 27. April
@@ -1011,8 +1023,9 @@ adoptierte Kinder, deren leibliche Abstammung rechtlich fortbesteht, nicht anzuw
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1990 669, 1994 1146, 2005 995, 2009 3147 und 2013 2285.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 13
 

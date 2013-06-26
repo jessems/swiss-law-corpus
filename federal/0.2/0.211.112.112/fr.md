@@ -4,8 +4,8 @@ sr: "0.211.112.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/669_669_669"
 title: "Convention du 8 septembre 1976 relative à la délivrance d'extraits plurilingues d'actes de l'état civil"
 lang: "fr"
-version: "2009-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20090506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20090506-fr-pdf-a.pdf"
+version: "2013-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20130627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20130627-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Conclue à Vienne le 8 septembre 1976
 Instrument de ratification déposé par la Suisse le 19 mars 1990
 Entrée en vigueur pour la Suisse le 18 avril 1990
 
-(Etat le 6
+(Etat le 27
 
-mai 2009)
+juin 2013)
 
 Les Etats signataires de la présente Convention,
 désireux d’améliorer les règles relatives à la délivrance d’extraits plurilingues de
@@ -899,7 +899,7 @@ dall’Assemblea generale della Commissione Internazionale dello Stato Civile.
 
 Droit civil
 
-Champ d’application le 6 mai 20094
+Champ d’application le 27 juin 20134
 Etats parties
 
 Ratification
@@ -913,14 +913,18 @@ Belgique
 Bosnie et Herzégovine
 Croatie
 Espagne
+Estonie
 France
 Italie
+Lituanie
 Luxembourg
 Macédoine
+Moldova
 Monténégro
-Pays-Basa
+Pays-Bas a
 Pologne
 Portugal
+Roumanie
 Serbie
 Slovénie
 Suisse*
@@ -932,14 +936,18 @@ Turquie
 11 octobre
 22 septembre
 25 mars
+24 novembre
 17 décembre
 14 août
+30 décembre
 28 avril
+15 avril
 15 avril
 26 mars
 27 mars
 2 octobre
 30 juin
+6 mai
 16 octobre
 1er décembre
 19 mars
@@ -956,14 +964,18 @@ Entrée en vigueur
 1995 S
 1993 A
 1980
+2011 A
 1986
 1979
+2009 A
 1978
 1994 S
+2008 A
 2007 S
 1987
 2003 A
 1983
+2013 A
 2001 S
 1992 A
 1990
@@ -975,14 +987,18 @@ Entrée en vigueur
 6 mars
 22 octobre
 30 juillet
+24 décembre
 16 janvier
 30 juillet
+29 janvier
 30 juillet
 8 septembre
+15 mai
 3 juin
 26 avril
 1er novembre
 30 juillet
+5 juin
 27 avril
 31 décembre
 18 avril
@@ -994,14 +1010,18 @@ Entrée en vigueur
 1992
 1993
 1983
+2011
 1987
 1983
+2010
 1983
 1991
+2008
 2006
 1987
 2003
 1983
+2013
 1992
 1992
 1990
@@ -1019,5 +1039,6 @@ de ne pas appliquer la présente convention aux extraits d’actes de naissance 
 
 12
 
+RO 1990 669, 1994 1146, 2005 995, 2009 3147, 2013 2285.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
