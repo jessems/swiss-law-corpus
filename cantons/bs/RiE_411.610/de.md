@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.610"
 title: "Reglement für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2012-07-19"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.610/versions/2265/show_as_json"
+version: "2013-06-27"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.610/versions/2619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4875"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement für die Schulen der Gemeinden Bettingen und Riehen
 
 (Schulreglement)
 
-Vom 16. Juni 2009 (Stand 19. Juli 2012)
+Vom 16. Juni 2009 (Stand 27. Juni 2013)
 
 Der Gemeinderat Riehen
 
@@ -55,8 +55,8 @@ erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und 
 
 <sup>1</sup> Die Leitung Gemeindeschulen verfügt für die Schülerinnen und Schüler in Anwendung des kantonalen Rechts
 
-- a) die vorzeitige Einschulung in die Primarschule;
-- b) die Rückstellung vom Eintritt in den Kindergarten oder in die Primarschule;
+- a) \* die sprachliche Förderung in Deutsch vor der Einschulung;
+- b) \* die vorzeitige Aufnahme und die Rückstellung von der Aufnahme in den Kindergarten;
 - c) die Zuteilung zu einem Schulstandort;
 - d) die Versetzung an einen anderen Schulstandort;
 - e) die verstärkten Massnahmen;
@@ -101,25 +101,27 @@ erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und 
 
 <sup>1</sup> Die Schulleitungen sind für Entscheide zuständig, sofern nicht die Leitung Gemeindeschulen gemäss den §§ 4 bis 6 zuständig ist.
 
-###### § 8 \* Personalverantwortung Schulleitungen
+###### § 8 Personalverantwortung Schulleitungen
 
-<sup>1</sup> Die Schulleitungen haben die Personalverantwortung für die Lehrpersonen sowie für die ihnen direkt unterstellten Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung und sind für deren Personalentwicklung zuständig.
+<sup>1</sup> Die Schulleitungen haben die Personalverantwortung für die Lehrpersonen sowie für die ihnen direkt unterstellten Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung und sind für deren Personalentwicklung zuständig. \*
 
-<sup>2</sup> Sie sind Vorgesetzte der Lehrpersonen sowie der ihnen direkt unterstellten Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung. Sie führen mit ihnen die jährlichen Mitarbeitergespräche und nehmen die weiteren Aufgaben gemäss Personalrecht wahr.
+<sup>2</sup> Sie sind Vorgesetzte der Lehrpersonen sowie der ihnen direkt unterstellten Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung. Sie führen mit ihnen die jährlichen Mitarbeitergespräche und nehmen die weiteren Aufgaben gemäss Personalrecht wahr. \*
 
-<sup>3</sup> Sie ergreifen gegebenenfalls Massnahmen und sorgen für Beratung und Unterstützung.
+<sup>3</sup> Sie ergreifen gegebenenfalls Massnahmen und sorgen für Beratung und Unterstützung. \*
 
-<sup>4</sup> Sie machen bei den Lehrpersonen und den Fachpersonen Logopädie und Psychomotorik Unterrichtsbesuche.
+<sup>4</sup> Sie machen bei den Lehrpersonen und den Fachpersonen Logopädie und Psychomotorik in der Regel einmal jährlich, mindestens aber alle zwei Jahre Unterrichtsbesuche. \*
 
-<sup>5</sup> Sie entscheiden als Anstellungsinstanz gemäss § 7 Personalreglement auf Antrag der direkten Vorgesetzten über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Fachpersonen und den Mitarbeiterinnen und Mitarbeitern der Schulverwaltung, die ihnen nicht direkt unterstellt sind.
+<sup>5</sup> Sie entscheiden als Anstellungsinstanz gemäss § 7 Personalreglement auf Antrag der direkten Vorgesetzten über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Fachpersonen und den Mitarbeiterinnen und Mitarbeitern der Schulverwaltung, die ihnen nicht direkt unterstellt sind. \*
 
-###### § 9 Schulsitzungen
+###### § 9 \* Schulsitzungen und Präsenzzeiten
 
 <sup>1</sup> Die Schulsitzungen gehören zur unterrichtsfreien Arbeitszeit.
 
-<sup>2</sup> Die Lehrpersonen, die Fachpersonen und die Mitarbeiterinnen und Mitarbeiter der Schulverwaltung sind Mitglieder der Schulsitzung. Die Teilnahme wird geregelt. \*
+<sup>2</sup> Die Lehrpersonen, die Fachpersonen und die Mitarbeiterinnen und Mitarbeiter der Schulverwaltung sind Mitglieder der Schulsitzung.
 
-<sup>3</sup> Die Leitung Gemeindeschulen erlässt dazu Richtlinien.
+<sup>3</sup> Die Schulleitungen regeln für ihren Standort die Teilnahme an den Schulsitzungen und legen nach Anhörung des Kollegiums die Präsenzzeit der Lehr- und Fachpersonen fest.
+
+<sup>4</sup> Sie verständigen sich mit den Lehr- und Fachpersonen darüber, wie sie neben dem Unterricht die weiteren im Berufsauftrag definierten Arbeitsfelder und die jährlichen Schwerpunkte erfüllen und wie die Teamarbeit im pädagogischen Team erfolgen soll.
 
 ## 3. Schulräte
 
@@ -145,6 +147,24 @@ c) zwei schulinterne Mitglieder:
 
 <sup>3</sup> Die Entschädigung der schulexternen Mitglieder der Schulräte richtet sich nach kantonalem Recht.
 
+###### § 10a \* Berichterstattung und Verschwiegenheit
+
+<sup>1</sup> Die Weitergabe von Informationen oder Personendaten richtet sich nach dem Informations- und Datenschutzgesetz.
+
+<sup>2</sup> Die Vertretungen der Elternschaft, der Lehrpersonen und der Schulleitung informieren ihre eigenen Gruppierungen in angemessener Weise. Der Schulrat beschliesst die Art und Weise der Information.
+
+<sup>3</sup> Die Protokolle des Schulrats sind nicht öffentlich zugänglich.
+
+<sup>4</sup> Bei Konflikten in der Schule sind die Präsidien und die Schulratsmitglieder zur Verschwiegenheit verpflichtet.
+
+<sup>5</sup> Nach Beendigung des Amts übergeben sie alle Dokumente, die sie im Zusammenhang mit ihrem Amt erhalten haben, der Leitung Gemeindeschulen. Sie sind weiterhin zur Verschwiegenheit verpflichtet.
+
+###### § 10b \* Treffen der Präsidien und der Schulratsmitglieder
+
+<sup>1</sup> Die Leitung Gemeindeschulen lädt alle Präsidentinnen und Präsidenten der Schulräte einmal pro Semester und die weiteren Schulratsmitglieder einmal pro Jahr zu einem Treffen ein.
+
+<sup>2</sup> Diese Treffen dienen dem gegenseitigen Austausch von Informationen und der Diskussion von gemeinsamen Fragen der Schulentwicklung.
+
 ###### § 11 Ausstand
 
 <sup>1</sup> Bei persönlicher Betroffenheit oder bei Befangenheit aus anderen Gründen gilt die Ausstandspflicht.
@@ -153,7 +173,7 @@ c) zwei schulinterne Mitglieder:
 
 <sup>1</sup> Auf schriftliches Begehren eines oder mehrerer Mitglieder eines Schulrats oder des Schulausschusses kann der zuständige Gemeinderat die Präsidentin oder den Präsidenten sowie die schulexternen Mitglieder aus dem Amt entlassen.
 
-<sup>2</sup> Als Grund für eine Amtsenthebung gilt insbesondere die Nichterfüllung der Aufgaben und Pflichten.
+<sup>2</sup> Als Grund für eine Amtsenthebung gelten insbesondere die Nichterfüllung der Aufgaben sowie schwerwiegende Pflichtverletzungen. \*
 
 <sup>3</sup> Vor dem Entscheid des zuständigen Gemeinderats ist der betreffenden Person Gelegenheit zur Stellungnahme zu gewähren.
 
@@ -235,6 +255,10 @@ c) zwei schulinterne Mitglieder:
 
 <sup>1</sup> Zur Führung eines Kindergartens oder einer Schulklasse können auch zwei Lehrpersonen in Teilpensen eingesetzt werden.
 
+###### § 23a \* Krankheit und Unfall in den Schulferien
+
+<sup>1</sup> Bei Krankheit und Unfall während den Schulferien entsteht kein Anspruch auf Ersatz der betroffenen Ferientage.
+
 ###### § 24 Urlaubskonto
 
 <sup>1</sup> Für jede Lehrperson wird ein Urlaubskonto geführt, auf welchem zusätzlich gewährte Frei- oder Ferientage gutgeschrieben werden.
@@ -251,14 +275,19 @@ c) zwei schulinterne Mitglieder:
 
 ###### § 25 Bezug des Urlaubskontos als Unterrichtsentlastung oder als Time-Out
 
-<sup>1</sup> Das auf dem Urlaubskonto aufgelaufene Zeitguthaben kann in folgender Form bezogen werden:
+<sup>1</sup> Das auf dem Urlaubskonto aufgelaufene Zeitguthaben kann in folgender Form bezogen werden: \*
 
-- a) Es kann in Jahreslektionen umgerechnet und als Unterrichtsentlastung bezogen werden.
-- b) Es kann als Time-Out bezogen werden, wenn das Guthaben in der Regel mindestens sieben volle Wochen beträgt. Über Ausnahmen von dieser Regelung entscheidet die Leitung Gemeindeschulen
+- a) als in Jahreslektionen umgerechnete Unterrichtsentlastung;
+- b) als Time-Out, wenn das Guthaben in der Regel mindestens sieben volle Wochen beträgt. Über Ausnahmen von dieser Regelung entscheidet die Leitung Gemeindeschulen;
+- c) als Verlängerung eines Mutterschaftsurlaubs.
 
-<sup>2</sup> Das Time-Out ist am Stück zwischen den Schulferienblöcken zu beziehen. Die Wahl des Zeitpunkts für den Bezug sowie die Modalitäten sind mit der Schulleitung nach Rücksprache mit der Leitung Gemeindeschulen zu vereinbaren. Die Interessen des Schulbetriebs sind zu berücksichtigen.
+<sup>2</sup> Das Time-Out gemäss Abs. 1 Bst. b ist am Stück zwischen den Schulferienblöcken zu beziehen. Die Wahl des Zeitpunkts für den Bezug sowie die Modalitäten sind mit der Schulleitung nach Rücksprache mit der Leitung Gemeindeschulen zu vereinbaren. Die Interessen des Schulbetriebs sind zu berücksichtigen. \*
 
 <sup>3</sup> Wenn das Urlaubskonto den Wert eines Semesters erreicht hat, muss die erste Tranche des Guthabens von mindestens sieben Wochen am Stück bezogen werden. Sie ist spätestens innerhalb von zwölf Monaten zu beziehen. Die Modalitäten richten sich nach Abs. 2.
+
+###### § 25a \* Unbezahlter Urlaub
+
+<sup>1</sup> Die Leitung der zuständigen Verwaltungsabteilung regelt die Modalitäten zum Bezug eines unbezahlten Urlaubs.
 
 ###### § 26 Weiterbildung
 
@@ -338,9 +367,9 @@ c) zwei schulinterne Mitglieder:
 
 ## (IV.)1. Bearbeitung von Personendaten
 
-###### § 35 Lehrpersonen sowie Mitarbeiterinnen und Mitarbeiter der Schulverwaltung
+###### § 35 \* Personal der Gemeindeschulen
 
-<sup>1</sup> Für die Erhebung, Aufbewahrung und Vernichtung von Personendaten über die Lehrpersonen und die Mitarbeiterinnen und Mitarbeiter der Schulverwaltung gilt § 5a der Personalordnung.
+<sup>1</sup> Für die Erhebung, Aufbewahrung und Vernichtung von Personendaten der Lehrpersonen, Fachpersonen sowie der Mitarbeiterinnen und Mitarbeiter der Schulverwaltung gilt § 5a der Personalordnung.
 
 ###### § 36 Schülerinnen, Schüler und Eltern
 
@@ -350,29 +379,21 @@ c) zwei schulinterne Mitglieder:
 
 <sup>3</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter erlässt gemeinsam mit der Leitung Gemeindeschulen und in Absprache mit der Datenschutzberaterin oder dem Datenschutzberater der Gemeinde Richtlinien über die Datenbearbeitung, insbesondere bei Leistungstests. \*
 
-###### § 37 Schulräte
-
-<sup>1</sup> Die Mitglieder der Schulräte wahren den Datenschutz.
-
-<sup>2</sup> Die Akteneinsicht richtet sich nach § 39 Abs. 2.
-
-<sup>3</sup> Sie übergeben im Zeitpunkt der Beendigung ihres Amts alle Dokumente und Akten, die sie im Zusammenhang mit ihrem Amt erhalten haben, der Leitung Gemeindeschulen.
-
-<sup>4</sup> Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit verpflichtet.
+###### § 37 \* …
 
 ## (IV.)2. Akteneinsicht
 
 ###### § 38 Betroffene Personen
 
-<sup>1</sup> Die Akteneinsicht betroffener Personen in die eigenen Daten richtet sich nach dem kantonalen Datenschutzrecht.
+<sup>1</sup> Die Akteneinsicht betroffener Personen in die eigenen Daten richtet sich nach dem kantonalen Informations- und Datenschutzrecht. \*
 
 <sup>2</sup> Im Rahmen eines Schulrekurses richtet sich die Akteneinsicht nach § 44 Abs. 3.
 
-###### § 39 Aufgabenerfüllung
+###### § 39 \* Akteneinsicht im Rahmen der Aufgabenerfüllung
 
-<sup>1</sup> Der zuständigen Verwaltungsabteilung, der Verwaltungsleitung, der Leitung Gemeindeschulen sowie den Schulleitungen wird die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt.
+<sup>1</sup> Der Leitung der zuständigen Verwaltungsabteilung, der Verwaltungsleitung, der Leitung Gemeindeschulen, den Schulleitungen sowie den Mitgliedern des Schulausschusses Bettingen und Riehen wird die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt.
 
-<sup>2</sup> Die Mitglieder der Schulräte erhalten nur in Ausnahmefällen Akteneinsicht, wenn ein Bericht der Schulleitung für ihre Aufgabenerfüllung nicht ausreicht.
+<sup>2</sup> Der Schulrat stützt sich bei seiner Aufgabenerfüllung in der Regel auf Informationen der Schulleitung. Bei der Vermittlung von Konflikten erhält er in Ausnahmefällen Akteneinsicht, wenn die Informationen der Schulleitung nicht ausreichen. Die Akteneinsicht erfolgt durch das Präsidium.
 
 <sup>3</sup> Die Akteneinsicht der Mitglieder der Schulrekurskommission richtet sich nach § 44 Abs. 1 und 2.
 
@@ -395,6 +416,8 @@ c) zwei schulinterne Mitglieder:
 <sup>1</sup> Die Schulrekurskommission stellt den Sachverhalt von Amtes wegen fest. Sie entscheidet in freier Kognition mit mindestens drei Mitgliedern. Die Präsidentin oder der Präsident führt den Vorsitz.
 
 <sup>2</sup> Ihre Entscheide fasst sie nach geheimer Beratung mit einfacher Stimmenmehrheit. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+
+<sup>2<sup>bis</sup></sup> Die Protokolle werden nur den Mitgliedern der Schulrekurskommission zugestellt und sind nicht öffentlich zugänglich. \*
 
 <sup>3</sup> Der Entscheid ist möglichst rasch schriftlich zu eröffnen.
 
@@ -574,8 +597,10 @@ KB 24.06.2009
 | 10.07.2012 | 19.07.2012 | § 4 | totalrevidiert | - |
 | 10.07.2012 | 17.07.2012 | § 5 Abs. 4, lit. a) | geändert | - |
 | 10.07.2012 | 19.07.2012 | § 5 Abs. 5 | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 8 | totalrevidiert | - |
-| 10.07.2012 | 19.07.2012 | § 9 Abs. 2 | geändert | - |
+| 10.07.2012 | 19.07.2012 | § 8 Abs. 1 | geändert | - |
+| 10.07.2012 | 19.07.2012 | § 8 Abs. 2 | geändert | - |
+| 10.07.2012 | 19.07.2012 | § 8 Abs. 3 | geändert | - |
+| 10.07.2012 | 19.07.2012 | § 8 Abs. 5 | geändert | - |
 | 10.07.2012 | 19.07.2012 | § 19 | totalrevidiert | - |
 | 10.07.2012 | 19.07.2012 | § 20 | totalrevidiert | - |
 | 10.07.2012 | 19.07.2012 | § 21a | eingefügt | - |
@@ -599,6 +624,22 @@ KB 24.06.2009
 | 10.07.2012 | 19.07.2012 | § 55g | eingefügt | - |
 | 10.07.2012 | 19.07.2012 | § 55h | eingefügt | - |
 | 14.11.2012 | 30.12.2012 | § 5 Abs. 6 | eingefügt | - |
+| 18.06.2013 | 27.06.2013 | § 4 Abs. 1, lit. a) | geändert | - |
+| 18.06.2013 | 27.06.2013 | § 4 Abs. 1, lit. b) | geändert | - |
+| 18.06.2013 | 27.06.2013 | § 8 Abs. 4 | geändert | - |
+| 18.06.2013 | 27.06.2013 | § 9 | totalrevidiert | - |
+| 18.06.2013 | 27.06.2013 | § 10a | eingefügt | - |
+| 18.06.2013 | 27.06.2013 | § 10b | eingefügt | - |
+| 18.06.2013 | 27.06.2013 | § 12 Abs. 2 | geändert | - |
+| 18.06.2013 | 27.06.2013 | § 23a | eingefügt | - |
+| 18.06.2013 | 27.06.2013 | § 25 Abs. 1 | geändert | - |
+| 18.06.2013 | 27.06.2013 | § 25 Abs. 2 | geändert | - |
+| 18.06.2013 | 27.06.2013 | § 25a | eingefügt | - |
+| 18.06.2013 | 27.06.2013 | § 35 | totalrevidiert | - |
+| 18.06.2013 | 27.06.2013 | § 37 | aufgehoben | - |
+| 18.06.2013 | 27.06.2013 | § 38 Abs. 1 | geändert | - |
+| 18.06.2013 | 27.06.2013 | § 39 | totalrevidiert | - |
+| 18.06.2013 | 27.06.2013 | § 42 Abs. 2<sup>bis</sup> | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -609,15 +650,28 @@ KB 24.06.2009
 | § 1 | 10.07.2012 | 19.07.2012 | eingefügt | - |
 | § 3 Abs. 1 | 10.07.2012 | 19.07.2012 | geändert | - |
 | § 4 | 10.07.2012 | 19.07.2012 | totalrevidiert | - |
+| § 4 Abs. 1, lit. a) | 18.06.2013 | 27.06.2013 | geändert | - |
+| § 4 Abs. 1, lit. b) | 18.06.2013 | 27.06.2013 | geändert | - |
 | § 5 Abs. 4 | 14.12.2010 | 30.12.2010 | eingefügt | - |
 | § 5 Abs. 4, lit. a) | 10.07.2012 | 17.07.2012 | geändert | - |
 | § 5 Abs. 5 | 10.07.2012 | 19.07.2012 | eingefügt | - |
 | § 5 Abs. 6 | 14.11.2012 | 30.12.2012 | eingefügt | - |
-| § 8 | 10.07.2012 | 19.07.2012 | totalrevidiert | - |
-| § 9 Abs. 2 | 10.07.2012 | 19.07.2012 | geändert | - |
+| § 8 Abs. 1 | 10.07.2012 | 19.07.2012 | geändert | - |
+| § 8 Abs. 2 | 10.07.2012 | 19.07.2012 | geändert | - |
+| § 8 Abs. 3 | 10.07.2012 | 19.07.2012 | geändert | - |
+| § 8 Abs. 4 | 18.06.2013 | 27.06.2013 | geändert | - |
+| § 8 Abs. 5 | 10.07.2012 | 19.07.2012 | geändert | - |
+| § 9 | 18.06.2013 | 27.06.2013 | totalrevidiert | - |
+| § 10a | 18.06.2013 | 27.06.2013 | eingefügt | - |
+| § 10b | 18.06.2013 | 27.06.2013 | eingefügt | - |
+| § 12 Abs. 2 | 18.06.2013 | 27.06.2013 | geändert | - |
 | § 19 | 10.07.2012 | 19.07.2012 | totalrevidiert | - |
 | § 20 | 10.07.2012 | 19.07.2012 | totalrevidiert | - |
 | § 21a | 10.07.2012 | 19.07.2012 | eingefügt | - |
+| § 23a | 18.06.2013 | 27.06.2013 | eingefügt | - |
+| § 25 Abs. 1 | 18.06.2013 | 27.06.2013 | geändert | - |
+| § 25 Abs. 2 | 18.06.2013 | 27.06.2013 | geändert | - |
+| § 25a | 18.06.2013 | 27.06.2013 | eingefügt | - |
 | § 28a | 14.12.2010 | 30.12.2010 | totalrevidiert | - |
 | § 29 Abs. 1 | 14.12.2010 | 30.12.2010 | geändert | - |
 | § 29 Abs. 1<sup>bis</sup> | 14.12.2010 | 30.12.2010 | eingefügt | - |
@@ -627,8 +681,13 @@ KB 24.06.2009
 | Titel (III.)4. | 10.07.2012 | 19.07.2012 | eingefügt | - |
 | § 34a | 10.07.2012 | 19.07.2012 | eingefügt | - |
 | § 34b | 10.07.2012 | 19.07.2012 | eingefügt | - |
+| § 35 | 18.06.2013 | 27.06.2013 | totalrevidiert | - |
 | § 36 Abs. 3 | 10.07.2012 | 19.07.2012 | geändert | - |
+| § 37 | 18.06.2013 | 27.06.2013 | aufgehoben | - |
+| § 38 Abs. 1 | 18.06.2013 | 27.06.2013 | geändert | - |
+| § 39 | 18.06.2013 | 27.06.2013 | totalrevidiert | - |
 | § 40 Abs. 2 | 14.12.2010 | 30.12.2010 | eingefügt | - |
+| § 42 Abs. 2<sup>bis</sup> | 18.06.2013 | 27.06.2013 | eingefügt | - |
 | Titel (VI.)1. | 10.07.2012 | 19.07.2012 | eingefügt | - |
 | § 50 | 14.12.2010 | 30.12.2010 | aufgehoben | - |
 | § 52 Abs. 4 | 10.07.2012 | 19.07.2012 | eingefügt | - |
