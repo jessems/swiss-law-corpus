@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Trattato del 1° giugno 2000 sul diritto dei brevetti"
 lang: "it"
-version: "2011-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20111114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20111114-it-pdf-a.pdf"
+version: "2013-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20130627/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20130627-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 22 giugno 20072
 Strumento di ratificazione depositato dalla Svizzera il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 14 novembre 2011)
+(Stato 27 giugno 2013)
 
 Art. 1
 
@@ -1092,26 +1092,31 @@ dell’Organizzazione delle Nazioni Unite.
 
 Proprietà industriale
 
-Campo di applicazione il 14 novembre 20116
+Campo d’applicazione il 27 giugno 20136
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
+Arabia Saudita
 Australia
 Bahrein
+Bosnia ed Erzegovina
 Croazia
 Danimarca
 Estonia
 Finlandia
 Francia
+Irlanda
 Kazakistan
 Kirghizistan
 Lettonia
 Liechtenstein
+Lituania
 Macedonia
 Moldova
+Montenegro
 Nigeria
 Oman
 Paesi Bassi
@@ -1133,76 +1138,96 @@ Ungheria
 Uzbekistan
 
 17 febbraio
+3 maggio
 16 dicembre
 15 settembre
+9 febbraio
 20 dicembre
 16 marzo
 14 aprile
 6 dicembre
 5 ottobre
+27 febbraio
 19 luglio
 24 aprile
 12 marzo
 18 settembre
+3 novembre
 22 gennaio
 27 settembre
+9 dicembre
 19 dicembre
 16 luglio
 27 settembre
 27 settembre
 
 2010
+2013 A
 2008 A
 2005 A
+2012 A
 2004
 2004
 2003
 2005 A
 2009
+2012
 2011 A
 2002
 2010
 2009 A
+2011 A
 2010 A
 2001
+2011 A
 2002
 2007 A
 2010
 2010
 
 17 maggio
+3 agosto
 16 marzo
 15 dicembre
+9 maggio
 28 aprile
 28 aprile
 28 aprile
 6 marzo
 5 gennaio
+27 maggio
 19 ottobre
 28 aprile
 12 giugno
 18 dicembre
+3 febbraio
 22 aprile
 28 aprile
+9 marzo
 28 aprile
 16 ottobre
 27 dicembre
 27 dicembre
 
 2010
+2013
 2009
 2005
+2012
 2005
 2005
 2005
 2006
 2010
+2012
 2011
 2005
 2010
 2009
+2012
 2010
 2005
+2012
 2005
 2007
 2010
@@ -1274,6 +1299,6 @@ Uzbekistan
 
 Entrata in vigore
 
-RU 2008 2700, 2010 1521 e 2012 99.
+RU 2008 2681, 2010 1521, 2012 99 e 2013 2293.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
