@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "943.210"
 title: "Decreto esecutivo concernente gli stabilimenti balneari"
 lang: "it"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/101882/it"
+version: "2013-06-28"
+source: "https://www.lexfind.ch/tolv/101883/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19808"
 format: "pdf"
 ---
@@ -61,23 +61,23 @@ capienza sino a 300 persone: fr. 1 000 000.- per sinistro;
 capienza da 301 a 1000 persone: fr. 2 000 000.- per sinistro;
 capienza oltre 1000 persone: fr. 3 000 000.- per sinistro.
 Decisione
-1Il municipio decide sentito preliminarmente il medico delegato ed accertata la
+1Il Municipio decide dopo aver accertato l’esistenza dei requisiti previsti dal presente
 Art. 4
-esistenza dei requisiti previsti dal presente decreto.
+3
+decreto.
 2Il municipio accerta periodicamente la esistenza dei requisiti che determinarono il rilascio
 dell’autorizzazione.
 Titolare
 Art. 5
 Il titolare dell’autorizzazione può essere una persona fisica, una persona giuridica o una
 unione di persone.
-
 1
-2
 
 Lett. abrogata dal DL 27.4.2004; in vigore dal 1.6.2004 - BU 2004, 209.
 Cpv. introdotto dal DL 27.4.2004; in vigore dal 1.6.2004 - BU 2004, 209.
-
-1
+3
+Cpv. modificato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291.
+2
 
 Requisiti del titolare
 1Il titolare o titolari dell’autorizzazione, rispettivamente il rappresentante della persona
@@ -119,18 +119,20 @@ a) con la rinuncia del titolare;
 b) con la morte del titolare, lo scioglimento della persona morale o la divisione dell’unione di
 persone;
 c) la revoca.
-Capienza dello stabilimento balneare
-3
 Art. 13
-Per la capienza dello stabilimento balneare fanno stato le prescrizioni speciali emanate
-dal Laboratorio cantonale.
+
+4
+
+…
+
 Contenuto particolare dell’autorizzazione
+5
 Art. 14
-Il municipio, tenuto conto della capienza dello stabilimento balneare, stabilisce
-nell’autorizzazione:
-a) il numero minimo dei bagnini;
-b) il numero dei locali da adibire a pronto soccorso e la relativa attrezzatura;
-c) per le spiagge-lido il numero dei natanti da destinare alla sorveglianza e al salvataggio.
+Il Municipio stabilisce nell’autorizzazione:
+a) il numero massimo di bagnanti che possono essere ospitati nello stabilimento balneare;
+b) il numero minimo di bagnini;
+c) il numero dei locali da adibire a pronto soccorso e la relativa attrezzatura;
+d) per le spiagge-lido il numero dei natanti da destinare alla sorveglianza e al salvataggio.
 Attrezzatura dello stabilimento
 Art. 15
 Ogni stabilimento balneare deve essere dotato:
@@ -143,12 +145,12 @@ Art. 16
 2Le acque residuali provenienti dai servizi e dalle piscine devono essere trattate ed eliminate
 conformemente alle prescrizioni vigenti in materia di protezione delle acque.
 Bagnino
+4
 
-3
-
-Art. modificato dal DL 27.4.2004; in vigore dal 1.6.2004 - BU 2004, 209.
-
-2
+Art. abrogato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291; precedente modifica: BU 2004,
+209.
+5
+Art. modificato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291.
 
 1Durante le ore di apertura, nello stabilimento balneare devono essere costantemente
 Art. 17
@@ -156,21 +158,21 @@ presenti, qualora previsto nell’autorizzazione, uno o più bagnini facilmente 
 pubblico.
 2Il bagnino deve essere in possesso di un brevetto di salvataggio I valido.
 3Il municipio può riconoscere la validità di certificati o brevetti equivalenti rilasciati all’estero.
-4
+6
 
 Balneabilità delle acque
-5
+7
 Art. 18
 I requisiti di balneabilità delle acque ed i relativi controlli sono disciplinati dal
-Regolamento sull’igiene delle acque balneabili del 13 aprile 1994.
+regolamento sull’igiene delle acque balneabili del 12 luglio 2011.
 Art. 19
 
-6
+8
 
 ...
 
 Inquinamento
-7
+9
 Art. 20
 Il titolare dell’autorizzazione, il gerente, i municipi nonché gli agenti delle polizie
 cantonali e comunali devono segnalare alla Divisione dell’ambiente ogni caso di inquinamento.
@@ -219,18 +221,16 @@ a) quando viene meno temporaneamente uno dei requisiti previsti dal presente dec
 b) quando il titolare o il gerente contravviene gravemente o ripetutamente alle norme del
 presente decreto;
 c) quando il titolare non ha effettuato il pagamento della tassa.
-4
+6
 
 Nota marginale modificata dal R 13.4.1994; in vigore dal 19.4.1994 - BU 1994, 117.
-Art. modificato dal DL 27.4.2004; in vigore dal 1.6.2004 - BU 2004, 209; precedente modifica: BU 1994,
-117.
-6
+Art. modificato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291; precedenti modifiche: BU
+1994, 117; BU 2004, 209.
+8
 Art. abrogato dal R 13.4.1994; in vigore dal 19.4.1994 - BU 1994, 117.
-7
+9
 Art. modificato dal DE 13.11.1995; in vigore dal 17.11.1995 - BU 1995, 560.
-5
-
-3
+7
 
 Revoca
 Art. 29
@@ -281,13 +281,11 @@ stabilimenti balneari aperti al pubblico dell’8 novembre 1966.
 Entrata in vigore
 Art. 34
 Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
-8
+10
 entra immediatamente in vigore .
 
 Pubblicato nel BU 1987, 99.
 
-8
+10
 
 Entrata in vigore: 7 aprile 1987 - BU 1987, 99.
-
-4
