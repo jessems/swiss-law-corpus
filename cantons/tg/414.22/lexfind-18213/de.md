@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.22"
 title: "Reglement über den Masterstudiengang Frühe Kindheit der Pädagogischen Hochschule Thurgau und der Universität Konstanz"
 lang: "de"
-version: "2011-10-08"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.22/versions/656/show_as_json"
+version: "2013-06-29"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.22/versions/718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18213"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über den Masterstudiengang Frühe Kindheit der Pädagogischen Hochschule Thurgau und der Universität Konstanz
 
-vom 12.09.2011 (Stand 08.10.2011)
+vom 12.09.2011 (Stand 29.06.2013)
 
 # 1. Allgemeine Bestimmungen
 
@@ -103,7 +103,7 @@ vom 12.09.2011 (Stand 08.10.2011)
 
 ###### § 12 Leistungsbeurteilung
 
-<sup>1</sup> Die zuständige Dozentin oder der zuständige Dozent der PHTG beurteilt die Leistung anhand der Bewertungsskala des Europäischen Systems zur Anrechnung von Studienleistungen (ECTS). Für Leistungsnachweise, die an der Universität Konstanz abgelegt werden, gilt deren Bewertungsskala.
+<sup>1</sup> Die zuständige Dozentin oder der zuständige Dozent der PHTG beurteilt die Leistung anhand der schweizerischen Bewertungsskala. Für Leistungsnachweise, die an der Universität Konstanz abgelegt werden, gilt deren Bewertungsskala. \*
 
 <sup>2</sup> Die ECTS- Skala sieht folgende Bewertungen vor:
 
@@ -163,7 +163,7 @@ vom 12.09.2011 (Stand 08.10.2011)
 
 ###### § 19 Bewertung
 
-<sup>1</sup> Die Masterarbeit wird nach der ECTS-Bewertungsskala beurteilt.
+<sup>1</sup> Die Masterarbeit wird nach der schweizerischen Bewertungsskala beurteilt. \*
 
 <sup>2</sup> Besonders herausragende Arbeiten können prämiert und im Einverständnis mit der Autorin oder dem Autor publiziert werden.
 
@@ -174,7 +174,7 @@ vom 12.09.2011 (Stand 08.10.2011)
 <sup>2</sup> Die Masterarbeiten gelten als angenommen, wenn sie
 
 - 1. fristgerecht abgegeben und
-- 2. mindestens mit der Bewertung E beurteilt wurden.
+- 2. \* mindestens mit der Bewertung 4 beurteilt wurden.
 
 <sup>3</sup> Masterarbeiten werden nicht angenommen, wenn sie ohne wichtigen Grund nach Ablauf der gesetzten Frist abgegeben werden oder wenn unerlaubte Hilfsmittel verwendet wurden.
 
@@ -206,7 +206,7 @@ vom 12.09.2011 (Stand 08.10.2011)
 
 <sup>3</sup> Mit dem Zeugnis wird eine Urkunde ausgehändigt, mit der die Verleihung des akademischen Mastergrades (Master of Arts) beurkundet wird. In der Urkunde für die Masterprüfung wird das Studienfach mit „Frühe Kindheit“ angegeben.
 
-<sup>4</sup> Zeugnis und Urkunde werden von der Rektorin oder dem Rektor der PHTG und der Rektorin oder dem Rektor der Universität Konstanz unterzeichnet. Als Datum ist der Tag anzugeben, an dem die letzte Prüfungsleistung erbracht wurde.
+<sup>4</sup> Zeugnis und Urkunde werden von der Rektorin oder dem Rektor der PHTG und der Prorektorin oder dem Prorektor für Lehre der Universität Konstanz unterzeichnet. Als Datum ist der Tag anzugeben, an dem die letzte Prüfungsleistung erbracht wurde. \*
 
 <sup>5</sup> Dem Zeugnis und der Urkunde wird ein Diploma Supplement gemäss European Diploma Supplement Model sowie auf Antrag eine englischsprachige Übersetzung von Zeugnis und Urkunde beigefügt.
 
@@ -231,5 +231,9 @@ ABl. 40/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 12.09.2011 | 08.10.2011 | Erstfassung | ABl. 40/2011 |
+| § 12 Abs. 1 | 06.05.2013 | 29.06.2013 | geändert | 26/2013 |
+| § 19 Abs. 1 | 06.05.2013 | 29.06.2013 | geändert | 26/2013 |
+| § 20 Abs. 2, 2. | 06.05.2013 | 29.06.2013 | geändert | 26/2013 |
+| § 23 Abs. 4 | 06.05.2013 | 29.06.2013 | geändert | 26/2013 |
 
 [^1]: Vom Regierungsrat genehmigt am 4. Oktober 2011, in Kraft getreten am 8. Oktober 2011.
