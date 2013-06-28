@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2013-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20130327/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20130327-it-pdf-a.pdf"
+version: "2013-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20130629/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20130629-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 19 gennaio 2011 (Stato 27 marzo 2013)
+del 19 gennaio 2011 (Stato 29 giugno 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -3702,8 +3702,8 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 60
 
-Non pubblicato nella RU (vedi RU 2013 255 e 955). È possibile ordinare il contenuto
-degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+Non pubblicato nella RU (vedi RU 2013 255, 955 e 2155). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
 economica esterna > Sanzioni / Embarghi.
 
 59
