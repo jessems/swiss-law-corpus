@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Verordnung vom 23. Februar 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (VFBF)"
 short: "VFBF"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20120101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Führerinnen
 514.31
 
 (VFBF)
-vom 23. Februar 2005 (Stand am 1. Januar 2012)
+vom 23. Februar 2005 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -68,12 +68,12 @@ SR 510.10
 
 Ausrüstung
 
-2 Die
+2 Die Beschaffung und die Ausserdienststellung von Militärfahrzeugen richten sich
 
-Beschaffung, Instandhaltung, Ausserdienststellung und Verwendung von
-Militärfahrzeugen richtet sich nach der Verordnung vom 25. April 19865 über die
-Beschaffung von Armeematerial und der Verordnung vom 11. Februar 20046 über
-den militärischen Strassenverkehr (VMSV).
+nach der Armeematerialverordnung vom 6. Dezember 20075.6
+3 Die militärische Verwendung und die Instandhaltung von Militärfahrzeugen rich-
+
+ten sich nach der Verordnung vom 11. Februar 20047 über den militärischen Strassenverkehr (VMSV).8
 Art. 2
 
 Geltungsbereich
@@ -88,7 +88,7 @@ vom 21. März 1997;
 b.
 
 die Parlamentsdienste nach Artikel 64 des Parlamentsgesetzes vom
-13. Dezember 20027;
+13. Dezember 20029;
 
 c.
 
@@ -102,16 +102,25 @@ die Gerichte des Bundes.
 
 a.
 
-das militärische Personal mit persönlichen Dienstfahrzeugen;
+Fahrzeugführer und Fahrzeugführerinnen, die im Militärdienst oder für ausserdienstliche militärische Tätigkeiten eingesetzt werden;
 
 b.
+
+militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer
+beruflichen Tätigkeit Militärfahrzeuge führen;
+
+c.
+
+das militärische Personal mit persönlichen Dienstfahrzeugen;
+
+d.
 
 im Ausland eingesetzte und immatrikulierte Fahrzeuge des Eidgenössischen
 Departements für auswärtige Angelegenheiten und deren Führer und Führerinnen;
 
-c.
+e.
 
-den ETH-Bereich.
+den ETH-Bereich.10
 
 Art. 3
 
@@ -123,6 +132,8 @@ Es gelten:
 6
 7
 8
+9
+10
 
 2
 
@@ -136,10 +147,21 @@ als Verwaltungsfahrzeuge die Fahrzeuge, die für die Stellen nach Artikel 2
 Absatz 1 und ihre Angestellten beschafft oder diesen zur Verfügung gestellt
 werden;
 
-c.
+SR 514.20
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+SR 510.710
+Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+SR 171.10
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
 
-als Militärfahrzeuge die Fahrzeuge, die für die Armee gekauft, gemietet, geliehen oder requiriert werden (Art. 4 Bst. a VMSV8);
+Fahrzeuge des Bundes und ihre Führer und Führerinnen
 
+514.31
+
+c.11 als Militärfahrzeuge die Fahrzeuge, die für die Armee gekauft, gemietet, geleast, geliehen oder requiriert werden (Art. 4 Bst. a VMSV12);
 d.
 
 als Repräsentationsfahrzeuge die Bundesfahrzeuge, die nach Artikel 14 für
@@ -150,16 +172,7 @@ e.
 als Angestellte des Bundes Personen, die auf Grund eines befristeten oder
 unbefristeten Vertrages in einem Arbeitsverhältnis mit dem Bund stehen.
 
-[AS 1986 910. AS 2007 6801 Art. 35 Bst. a, 2008 547]. Siehe heute: die Armeematerialverordnung vom 6. Dez. 2007 (SR 514.20).
-SR 510.710
-SR 171.10
-SR 510.710
-
-Fahrzeuge des Bundes und ihre Führer und Führerinnen
-
 Art. 4
-
-514.31
 
 Abkürzungen
 
@@ -179,9 +192,7 @@ für die Logistikbasis der Armee;
 
 c.
 
-EFV
-
-für die Eidgenössische Finanzverwaltung;
+…13
 
 d.
 
@@ -196,14 +207,14 @@ a.
 
 ADR
 
-für das Übereinkommen vom 30. September 19579 über die
+für das Übereinkommen vom 30. September 195714 über die
 internationale Beförderung gefährlicher Güter auf der Strasse;
 
 b.
 
 VEMZ
 
-für die Verordnung vom 8. Dezember 199710 über den Einsatz
+für die Verordnung vom 8. Dezember 199715 über den Einsatz
 militärischer Mittel für zivile und ausserdienstliche Tätigkeiten;
 
 c.
@@ -218,6 +229,13 @@ Prioritätenordnung für Dienstreisen und Transporte
 
 Dienstreisen und Transporte sind in erster Linie an ökologischen und ökonomischen
 Grundsätzen auszurichten. Daher gilt die folgende Prioritätenordnung:
+
+11
+12
+13
+14
+15
+
 1.
 
 Benützung der öffentlichen Verkehrs- bzw. Transportmittel;
@@ -234,7 +252,20 @@ Beanspruchung von Leih- und Mietfahrzeugen;
 
 für Distanzen bis rund 150 km Benützung von Privatfahrzeugen der Angestellten, sofern kein Fahrzeug der betreffenden Stelle zur Verfügung steht.
 
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+SR 510.710
+Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1871).
+SR 0.741.621
+SR 513.74
+
+3
+
+514.31
 Art. 6
+
+Ausrüstung
 
 Betreuung der Fahrzeugflotte
 
@@ -249,27 +280,14 @@ Abgabe von Verwaltungsfahrzeugen
 1 Die Stellen nach Artikel 2 Absatz 1 sind für die Abgabe der Fahrzeuge an ihre
 
 Angestellten zuständig.
-
-9
-10
-
-SR 0.741.621
-SR 513.74
-
-3
-
-514.31
-
-Ausrüstung
-
 2 Sie machen die Fahrzeugführer und Fahrzeugführerinnen auf ihre Pflichten gemäss
 
 dieser Verordnung aufmerksam und erlassen die Weisungen für die Verwendung der
 Fahrzeuge.
 3 In begründeten Ausnahmefällen können Verwaltungsfahrzeuge an Dritte abgege-
 
-ben werden, wenn die EFV der Abgabe zustimmt, ein schriftlicher Vertrag vorliegt
-und ein Sachzusammenhang mit der Aufgabenerfüllung des Bundes besteht.
+ben werden, wenn ein schriftlicher Vertrag vorliegt und ein Sachzusammenhang mit
+der Aufgabenerfüllung des Bundes besteht.16
 4 Die Zuteilung von persönlichen Dienstfahrzeugen richtet sich nach dem Bundes-
 
 personalrecht.
@@ -279,29 +297,46 @@ Abgabe von Militärfahrzeugen
 
 1 Die LBA kann Militärfahrzeuge an die Stellen nach Artikel 2 Absatz 1 sowie an
 
-Dritte abgeben. Werden die Fahrzeuge länger als einen Monat beansprucht, bedarf
-es einer Zustimmung der EFV.
-2 Die LBA erlässt im Einvernehmen mit der EFV Weisungen für die Abgabe von
+Dritte abgeben, sofern die Fahrzeuge und ihre Einrichtungen den Vorschriften und
+technischen Anforderungen für zivile Fahrzeuge entsprechen. Für die Abgabe an
+Verwaltungseinheiten der Gruppe Verteidigung und der Armasuisse gelten diese
+Voraussetzungen nicht.17
+2 Überschreitet die Abgabedauer an Stellen ausserhalb der Gruppe Verteidigung und
 
-Militärfahrzeugen.
+der Armasuisse 30 Tage, so müssen diese Stellen die Militärfahrzeuge mit zivilen
+Kontrollschildern versehen.18
 3 Die Abgabe von Kampffahrzeugen und Systemen mit sensiblem oder klassifizier-
 
 tem Inhalt bedarf einer Bewilligung durch den Chef der Armee.
-Art. 9
 
-Führerausweis
+16
+17
+18
 
-1 Bundesfahrzeuge dürfen nur mit dem entsprechenden schweizerischen Lernfahr-
+4
 
-oder Führerausweis geführt werden.
-2 Für
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
 
-die Beförderung gefährlicher Güter mit Bundesfahrzeugen ist eine ADRBescheinigung des SVSAA erforderlich.
+Fahrzeuge des Bundes und ihre Führer und Führerinnen
 
-3 Für das Führen von gepanzerten Rad- und Raupenfahrzeugen auf öffentlichen
+Art. 919
 
-Strassen ist der zivile Führerausweis der entsprechenden Führerausweiskategorie
+514.31
+
+Beförderung gefährlicher Güter
+
+1 Für die Beförderung gefährlicher Güter mit Bundesfahrzeugen über der Freigrenze
+
+nach Unterabschnitt 1.1.3.6 ADR20 ist eine gültige ADR-Schulungsbescheinigung
 erforderlich.
+2 Für die Beförderung gefährlicher Güter mit Bundesfahrzeugen unter dieser Frei-
+
+grenze genügt eine Unterweisung nach Kapitel 1.3 und Abschnitt 8.2.3 ADR.
 Art. 10
 
 Kontrolle der Betriebssicherheit
@@ -316,19 +351,12 @@ Mitfahrende
 keine Drittpersonen mitgeführt werden.
 2 Drittpersonen dürfen im direkten Zusammenhang mit dem Zweck der Dienstfahrt
 
-sowie in Notfällen, zur Hilfeleistung oder im Rahmen von bewilligten Truppeneinsätzen gemäss VEMZ11 mitgeführt werden. Das Mitführen zu anderen Zwecken
-bedarf der Zustimmung des SVSAA.
-11
+sowie in Notfällen, zur Hilfeleistung oder an Besuchstagen mitgeführt werden. Das
+Mitführen zu anderen Zwecken bedarf der Zustimmung des SVSAA.21
+3 Der Personentransport ist untersagt, sofern die Fahrzeuge und ihre Einrichtungen
 
-4
-
-SR 513.74
-
-Fahrzeuge des Bundes und ihre Führer und Führerinnen
-
+den Vorschriften und technischen Anforderungen für zivile Fahrzeuge nicht entsprechen.22
 Art. 12
-
-514.31
 
 Fahrtenkontrolle
 
@@ -338,30 +366,47 @@ und die Fahrleistung täglich einzutragen.
 2 Bei der Rückgabe des Fahrzeugs sind die während der Fahrt am Fahrzeug fest-
 
 gestellten Mängel der verantwortlichen Person gemäss Artikel 6 zu melden.
-3 Die Fahrtenkontrolle muss jährlich abgeschlossen werden. Dabei ist der durch-
+3 …23
 
-schnittliche Treibstoffverbrauch je 100 km zu errechnen.
+19
+20
+21
+22
+23
+
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+SR 0.741.621
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1871).
+
+5
+
+514.31
 Art. 13
+
+Ausrüstung
 
 Treibstoff
 
 1 Treibstoff für Bundesfahrzeuge ist an den Tankstellen des Bundes gemäss dem
 
-Verzeichnis der LBA zu beziehen.
+Verzeichnis der LBA oder an zivilen Tankstellen, die mit dem Bund unter Vertrag
+stehen (Vertragstankstellen), zu beziehen.24
 2 Jeder Bezug von Treibstoff erfolgt mit der Betriebsstoffbezugskarte des Bundes.
-3 Kann der Treibstoff nicht bei einer Tankstelle des Bundes bezogen werden, können
+3 Kann der Treibstoff nicht bei einer Tankstelle des Bundes oder einer Vertragstank-
 
-die Auslagen für den an zivilen Tankstellen in der Schweiz bezogenen Treibstoff bei
-der betreffenden Stelle nach Artikel 2 Absatz 1 zurückgefordert werden. Der Preis
-der Rückvergütung richtet sich nach den ermittelten Durchschnittspreisen der LBA
-für die bundeseigenen Tankstellen.
+stelle bezogen werden, so können die Auslagen für den an zivilen Tankstellen in der
+Schweiz bezogenen Treibstoff bei der betreffenden Stelle nach Artikel 2 Absatz 1
+zurückgefordert werden. Der Preis der Rückvergütung richtet sich nach den ermittelten Durchschnittspreisen der LBA für die bundeseigenen Tankstellen.25
 4 Treibstoffbezüge im Ausland werden vollumfänglich durch die betreffende Stelle
 
 nach Artikel 2 Absatz 1 zurückerstattet. Berechnungsbasis ist der in der Benützungsperiode geltende Wechselkurs.
-5 Die Stellen nach Artikel 2 Absatz 1 überwachen den Treibstoffverbrauch und
-
-melden diesen, unter Angabe der gefahrenen Kilometer und der Einsatztage, jährlich
-der EFV.
+5 Die Stellen nach Artikel 2 Absatz 1 überwachen den Treibstoffverbrauch.26
 
 3. Abschnitt: Einsatz von Repräsentationsfahrzeugen
 Art. 14
@@ -389,11 +434,11 @@ Repräsentationen in Fällen, in denen der Einsatz eines Repräsentationsfahrzeu
 Bundesverwaltung stehenden Personen Repräsentationsfahrzeuge mit Führern oder
 Führerinnen zur Verfügung gestellt werden:
 
-5
+24
+25
+26
 
-514.31
-
-Ausrüstung
+6
 
 a.
 
@@ -402,6 +447,17 @@ dem Präsidenten oder der Präsidentin des Nationalrates und des Ständerates;
 b.
 
 dem Generalsekretär oder der Generalsekretärin der Bundesversammlung;
+
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+
+Fahrzeuge des Bundes und ihre Führer und Führerinnen
+
+514.31
 
 c.
 
@@ -436,17 +492,34 @@ mentsvorsteher und Departementsvorsteherinnen sowie des Bundeskanzlers oder der
 Bundeskanzlerin als Repräsentationsfahrzeuge einsetzen.
 3 Die Fahrzeugführer und Fahrzeugführerinnen von Repräsentationsfahrzeugen sind
 
-in der Regel aus den Verwaltungseinheiten des Bundes sowie aus Verbänden der
-Armee zur rekrutieren. Die Einsatzstelle kann externe Fahrzeugführer und Fahrzeugführerinnen beiziehen.
+in der Regel aus den Verwaltungseinheiten des Bundes zu rekrutieren. Die Einsatzstelle kann externe Fahrzeugführer und Fahrzeugführerinnen beiziehen.27
 4 Die Einsatzstelle ist verantwortlich für die Ausbildung der Fahrzeugführer und
 
 Fahrzeugführerinnen.
+5 Militärisches Personal als Fahrzeugführer oder Fahrzeugführerin von Repräsenta-
+
+tionsfahrzeugen verrichtet die Fahraufträge grundsätzlich unter Mitführung der
+Dienstwaffe. Diese darf ausschliesslich zur Notwehr oder zur Notwehrhilfe eingesetzt werden. Einschränkungen durch die Einsatzstelle bleiben vorbehalten.28
 Art. 16
 
 Aufsicht
 
 Die Bundeskanzlei nimmt in Zusammenarbeit mit der Generalsekretärenkonferenz
 und mit den Gerichten des Bundes die Aufsicht wahr.
+
+27
+28
+
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+
+7
+
+514.31
+
+Ausrüstung
 
 4. Abschnitt:
 Ausbildung der Fahrzeugführer und Fahrzeugführerinnen
@@ -460,12 +533,6 @@ anderen dafür zuständigen Stelle auf Bundesfahrzeugen ausgebildet werden.
 2 Eine Zustimmung ist nicht erforderlich für die Ausbildung von Lehrlingen; es
 
 gelten die Vereinbarungen gemäss Lehrvertrag.
-6
-
-Fahrzeuge des Bundes und ihre Führer und Führerinnen
-
-514.31
-
 3 Angestellte des Bundes dürfen zu Lasten des Bundes als Fahrzeugführer und Fahr-
 
 zeugführerinnen nur ausgebildet werden, wenn dafür ein zwingendes dienstliches
@@ -488,86 +555,111 @@ dem Bund vor Ablauf von vier Jahren nach Abschluss der Ausbildung aufgelöst
 wird.
 
 5. Abschnitt: Verkehrsunfälle
-Art. 19
+Art. 1929
 
 Beizug der Polizei
 
-1 Zusätzlich zu Artikel 51 SVG ist die Polizei beizuziehen, wenn bei einem Ver-
+Zusätzlich zu Artikel 51 SVG ist die Polizei beizuziehen, wenn bei einem Verkehrsunfall oder einem Schadenfall mit oder an Bundesfahrzeugen:
 
-kehrsunfall oder einem Schadenfall mit Bundesfahrzeugen der Schaden für den
-Bund oder für Dritte 5000 Franken übersteigt.
-2 Die Polizei ist zudem beizuziehen, wenn der Sachverhalt unklar oder bestritten ist.
+29
 
-Art. 20
-
-Unfall- und Schadenmeldungen
-
-1 Verkehrsunfälle und Schadenfälle sind innert fünf Tagen zu melden:
+8
 
 a.
 
-dem Generalsekretariat VBS (Schadenzentrum);
+die Schadensumme 5000 Franken übersteigt; oder
 
 b.
 
-dem zuständigen militärischen Untersuchungsrichter oder der zuständigen
-militärischen Untersuchungsrichterin bei angeordneter vorläufiger Beweisaufnahme oder Voruntersuchung, sofern Beteiligte dem Militärstrafrecht unterstehen.
+der Sachverhalt unklar oder bestritten ist.
 
-2 Die Meldung hat mit dem Formular «Unfallmeldung/Schadenanzeige» zu erfolgen.
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
 
-Das Formular ist auch einzureichen, wenn eine polizeiliche Tatbestandsaufnahme
-erfolgt ist oder ein Untersuchungsrichter oder eine Untersuchungsrichterin beigezogen wurde.
-3 Schäden an Bundesfahrzeugen und dienstlich verwendeten Privatfahrzeugen müs-
+Fahrzeuge des Bundes und ihre Führer und Führerinnen
 
-sen nicht gemeldet werden, wenn die Reparatur voraussichtlich den Betrag von
-1000 Franken bei Radfahrzeugen und den Betrag von 2000 Franken bei Raupenfahrzeugen nicht übersteigt, ausser wenn:
+Art. 2030
 
-7
+514.31
+
+Unfall- und Schadenmeldungen
+
+1 Verkehrsunfälle und Schadenfälle sind stets der vorgesetzten Person zu melden.
+2 Die vorgesetzte Person leitet Meldungen über Verkehrsunfälle und Schadenfälle
+
+mit und an Bundesfahrzeugen und dienstlich verwendeten Privatfahrzeugen weiter,
+wenn:
+a.
+
+mit einer Schadensumme von mehr als 1000 Franken bei Radfahrzeugen
+oder mehr als 2000 Franken bei Raupenfahrzeugen zu rechnen ist;
+
+b.
+
+grobfahrlässige oder vorsätzliche Handlungsweise vermutet wird; oder
+
+c.
+
+ein Schaden durch Dritte verursacht worden ist.
+
+3 Sie leitet die Meldung mit dem Formular «Unfallmeldung/Schadenanzeige» innert
+
+fünf Tagen weiter:
+a.
+
+an das Schadenzentrum VBS;
+
+b.
+
+an den zuständigen militärischen Untersuchungsrichter oder die zuständige
+militärische Untersuchungsrichterin bei angeordneter vorläufiger Beweisaufnahme oder Voruntersuchung, sofern Beteiligte dem Militärstrafrecht unterstehen.
+
+4 Bei der dienstlichen Verwendung von Privatfahrzeugen hat der Fahrzeugführer
+
+oder die Fahrzeugführerin zudem die private Motorfahrzeugversicherung zu informieren.
+Art. 21
+
+Schadenregulierung
+
+1 Die Schadenregulierung erfolgt durch das Schadenzentrum VBS. Bei der bewillig-
+
+ten dienstlichen Verwendung von Privatfahrzeugen erfolgt die Schadenregulierung
+vorgängig über die private Motorfahrzeugversicherung.31
+2 Das Schadenzentrum VBS entscheidet erstinstanzlich über Rückgriffe und Scha-
+
+densbeteiligungen gegenüber Angestellten des Bundes aus Schadenfällen im Zusammenhang mit Bundesfahrzeugen.32
+3 Fahrzeugführerinnen und Fahrzeugführer des Bundes dürfen keine Schuldanerken-
+
+nung unterschreiben.
+Art. 2233
+
+Instandsetzung
+
+Unfallfahrzeuge dürfen nur mit dem Einverständnis des Schadenzentrums VBS
+instand gesetzt werden. Vorbehalten bleiben anderslautende Weisungen der Untersuchungsorgane oder des SVSAA.
+30
+31
+32
+33
+
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+
+9
 
 514.31
 
 Ausrüstung
 
-a.
-
-grobfahrlässige oder vorsätzliche Handlungsweise vorliegt;
-
-b.
-
-ein Schaden durch Dritte verursacht worden ist.
-
-4 Im Zusammenhang mit dienstlich verwendeten Privatfahrzeugen hat der Fahrzeug-
-
-führer oder die Fahrzeugführerin zusätzlich zur Unfall- oder Schadenmeldung die
-eigene Motorfahrzeughaftpflichtversicherung zu informieren.
-Art. 21
-
-Schadenregulierung
-
-1 Die Schadenregulierung erfolgt, ausser bei Miet- und Privatfahrzeugen, durch das
-
-Generalsekretariat VBS (Schadenzentrum). Vorbehalten bleiben vertragliche Regelungen mit Versicherungen. Bei der bewilligten dienstlichen Verwendung von
-Privatfahrzeugen erfolgt die Schadenregulierung unter Einbezug des Generalsekretariats VBS (Schadenzentrum).
-2 Das
-
-Generalsekretariat VBS (Schadenzentrum) entscheidet erstinstanzlich über
-Rückgriffe und Schadensbeteiligungen gegenüber Angestellten des Bundes aus
-Schadenfällen im Zusammenhang mit Bundesfahrzeugen. ...12
-
-3 Fahrzeugführerinnen und Fahrzeugführer des Bundes dürfen keine Schuldanerken-
-
-nung unterschreiben.
-Art. 22
-
-Instandsetzung
-
-Unfallfahrzeuge dürfen nur mit dem Einverständnis des Generalsekretariats VBS
-(Schadenzentrum) instand gesetzt werden. Vorbehalten bleiben anders lautende
-Weisungen der Untersuchungsorgane oder des SVSAA.
-
 6. Abschnitt:
 Beschaffung, Zulassung und Instandhaltung von Bundesfahrzeugen
-Art. 2313
+Art. 2334
 
 Beschaffung von Verwaltungsfahrzeugen
 
@@ -580,29 +672,13 @@ betreffenden Stellen belastet.
 sich diese Beschaffungsarten als ökonomisch und ökologisch sinnvoller erweisen.
 3 Die Fahrzeuge sind nach ökonomischen und ökologischen Grundsätzen auszuwäh-
 
-len, insbesondere nach dem Grundsatz der Energieeffizienz. Nicht gestattet ist die
-
-12
-
-13
-
-8
-
-Zweiter Satz aufgehoben durch Ziff. II 39 der V vom 8. Nov. 2006 über die Anpassung
-von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung
-seit 1. Jan. 2007 (AS 2006 4705).
-Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 793).
-
-Fahrzeuge des Bundes und ihre Führer und Führerinnen
-
-514.31
-
-Beschaffung von Fahrzeugen der Energieeffizienz-Kategorien E, F und G (Anhang
-3.6 der Energieverordnung vom 7. Dez. 199814).
+len, insbesondere nach dem Grundsatz der Energieeffizienz. Die Stellen nach Artikel 2 Absatz 1 haben die Bestellung von Fahrzeugen der Energieeffizienz-Kategorien C und D zu begründen. Nicht gestattet ist die Beschaffung von Fahrzeugen der
+Energieeffizienz-Kategorien E, F und G (Anhang 3.6 der Energieverordnung vom
+7. Dez. 199835). Über Ausnahmen entscheiden die Generalsekretariate der Stellen
+nach Artikel 2 Absatz 1.36
 4 Die Beschaffung persönlicher Dienstfahrzeuge richtet sich nach Artikel 71 der
 
-Bundespersonalverordnung vom 3. Juli 200115.
+Bundespersonalverordnung vom 3. Juli 200137.
 Art. 24
 
 Zulassung und Prüfung von Verwaltungsfahrzeugen
@@ -618,23 +694,45 @@ zuständigen Zulassungsbehörde des Standortkantons.
 Artikel 2 Absatz 1 direkt bei den kantonalen Zulassungsbehörden erledigt.
 4 Die Kosten für die Erstzulassung und für alle weiteren Mutationen bei den kanto-
 
-nalen Zulassungsbehörden trägt die betreffende Stelle.
+nalen Zulassungsbehörden trägt die betreffende Stelle nach Artikel 2 Absatz 1.38
 5 Bei kantonal immatrikulierten Verwaltungsfahrzeugen ist der jeweilige Standort-
 
 kanton für die Einzelprüfung vor der Erstzulassung, die periodische und die ausserordentliche Prüfung zuständig.
+
+34
+35
+36
+37
+38
+
+10
+
+Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 793).
+SR 730.01
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+SR 172.220.111.3
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+
+Fahrzeuge des Bundes und ihre Führer und Führerinnen
+
 Art. 25
+
+514.31
 
 Instandhaltung von Verwaltungsfahrzeugen
 
 1 Die Stellen nach Artikel 2 Absatz 1 sind für die Instandhaltung ihrer Verwaltungs-
 
-fahrzeuge verantwortlich. Sie beauftragen für die Instandhaltungsarbeiten die offiziellen Markenvertretungen. Entsprechende Kredite sind im Rahmen des Voranschlages der betreffenden Stellen einzustellen.16
+fahrzeuge verantwortlich. Sie beauftragen für die Instandhaltungsarbeiten die offiziellen Markenvertretungen. Entsprechende Kredite sind im Rahmen des Voranschlages der betreffenden Stellen einzustellen.39
 2 Die Logistikbetriebe der LBA erbringen gegenüber den zivilen Stellen nach Arti-
 
 kel 2 Absatz 1 grundsätzlich keine Dienstleistungen. In begründeten Fällen oder für
 Fahrzeuge mit sensiblen oder klassifizierten Ausrüstungen können sie Ausnahmen
 bewilligen.
-Art. 2617
+Art. 2640
 
 Ausserdienststellung von Verwaltungsfahrzeugen
 
@@ -644,25 +742,7 @@ lich.
 2 Sie verwerten die ausser Dienst gestellten Fahrzeuge nach marktüblichen Kriterien
 
 und Preisen.
-
-14
-15
-16
-17
-
-SR 730.01
-SR 172.220.111.3
-Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 793).
-Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 793).
-
-9
-
-514.31
-Art. 2718
-
-Ausrüstung
+Art. 2741
 
 Zulassung von Motorfahrrädern
 
@@ -674,7 +754,8 @@ Militärfahrzeuge
 
 1 Militärfahrzeuge
 
-und Fahrzeuge des Grenzwachtkorps, der Zolluntersuchungsbehörden sowie der armasuisse werden durch das SVSAA mit Militärkontrollschildern immatrikuliert.
+und Fahrzeuge des Grenzwachtkorps, der Zolluntersuchungsbehörden, des Nachrichtendienstes des Bundes sowie der Armasuisse werden durch
+das SVSAA mit Militärkontrollschildern immatrikuliert.42
 
 2 Für die Prüfung von Fahrzeugen mit Militärkontrollschildern ist die LBA zustän-
 
@@ -688,24 +769,40 @@ Art. 29
 Verwaltungsfahrzeuge sind spätestens bis zum 1. Oktober 2005 bei der Zulassungsbehörde des Standortkantons unter Vorlage des Fahrzeugausweises anzumelden. Bis
 zur kantonalen Immatrikulation dürfen sie mit den bisherigen Fahrzeugausweisen
 und Kontrollschildern verkehren.
+39
+40
+41
+42
+
+Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 793).
+Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 793).
+Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4923).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1871).
+
+11
+
+514.31
 Art. 30
+
+Ausrüstung
 
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und Änderung bisherigen Rechts ist im Anhang geregelt.
-Art. 3119
+Art. 3143
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. März 2005 in Kraft.
 
-18
-19
+43
 
-10
+12
 
-Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4923).
 AS 2005 1635
 
 Fahrzeuge des Bundes und ihre Führer und Führerinnen
@@ -719,43 +816,43 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 31. März 197120 über die Motorfahrzeuge des Bundes und
+Verordnung vom 31. März 197144 über die Motorfahrzeuge des Bundes und
 ihre Führer (VMBF);
 
 2.
 
-Verordnung vom 5. Dezember 197821 über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
+Verordnung vom 5. Dezember 197845 über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
 
 3.
 
-Verordnung vom 21. November 199022 über die Benützung von Leih- und
+Verordnung vom 21. November 199046 über die Benützung von Leih- und
 Repräsentationsfahrzeugen durch Bedienstete des Bundes;
 
 4.
 
-Verordnung vom 20. Dezember 197823 über Beiträge an armeetaugliche
+Verordnung vom 20. Dezember 197847 über Beiträge an armeetaugliche
 Motorfahrzeuge;
 
 5.
 
-Bundesratsbeschluss vom 29. November 194924 über die Abgabe von
+Bundesratsbeschluss vom 29. November 194948 über die Abgabe von
 Dienstmotorfahrzeugen;
 
 6.
 
-Verfügung des EMD vom 16. Januar 196725 über die Abgabe von Dienstmotorfahrzeugen.
+Verfügung des EMD vom 16. Januar 196749 über die Abgabe von Dienstmotorfahrzeugen.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-...26
+…50
 
-20
-21
-22
-23
-24
-25
-26
+44
+45
+46
+47
+48
+49
+50
 
 [AS 1971 399, 1983 627 Art. 88 Ziff. 2, 1985 907, 1989 937, 1990 1838 Art. 8,
 1994 2211 Art. 63 Ziff. 2, 1998 1796 Art. 1 Ziff. 16, 1999 891]
@@ -766,10 +863,10 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [AS 1967 86]
 Die Änderungen können unter AS 2005 1167 konsultiert werden.
 
-11
+13
 
 514.31
 
-12
+14
 
 Ausrüstung
