@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 der obersten Kader und Leitungsorgane von Unternehmen
 und Anstalten des Bundes
 (Kaderlohnverordnung)
-vom 19. Dezember 2003 (Stand am 1. Januar 2013)
+vom 19. Dezember 2003 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6a und 15 Absatz 6 des Bundespersonalgesetzes
@@ -102,14 +102,13 @@ vergleichbarer Höhe entlöhnte Personal. Der Begriff des obersten Kaders umfass
 Folgenden beide Personalkategorien.
 2 Sie gilt auch für die Mitglieder des für die strategische Führung und die unternehmerische Aufsicht verantwortlichen obersten Leitungsorgans.
 
-2. Abschnitt: Leistungen des Arbeitgebers
-Art. 3
+Art. 2a17
 
-Entlöhnung
+Vertretung der Sprachgemeinschaften
 
-1 Die Entlöhnung des obersten Kaders umfasst, jeweils in Bruttobeträgen, den Lohn
-
-nach Absatz 2 und die Nebenleistungen nach Artikel 5.
+Die Unternehmen und Anstalten streben in ihren obersten Leitungsorganen gemäss
+Artikel 2 Absatz 2 eine Verteilung der Sprachgemeinschaften an, die der Verteilung
+der Landessprachen in der ständigen Wohnbevölkerung der Schweiz entspricht.
 
 11
 12
@@ -117,6 +116,7 @@ nach Absatz 2 und die Nebenleistungen nach Artikel 5.
 14
 15
 16
+17
 
 2
 
@@ -131,11 +131,21 @@ Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6677).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6677).
+Eingefügt durch Ziff. III 1 der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1515).
 
 Kaderlohnverordnung
 
 172.220.12
 
+2. Abschnitt: Leistungen des Arbeitgebers
+Art. 3
+
+Entlöhnung
+
+1 Die Entlöhnung des obersten Kaders umfasst, jeweils in Bruttobeträgen, den Lohn
+
+nach Absatz 2 und die Nebenleistungen nach Artikel 5.
 2 Zum Lohn gehören:
 
 a.
@@ -197,6 +207,11 @@ und der weiteren Vertragsbedingungen insbesondere:
 a.
 
 das unternehmerische Risiko;
+3
+
+172.220.12
+
+Bundespersonal
 
 b.
 
@@ -210,12 +225,8 @@ Branche;
 d.
 
 die Entlöhnung und die weiteren Vertragsbedingungen der obersten Kaderfunktionen des Bundes.
-3
 
-172.220.12
 Art. 8
-
-Bundespersonal
 
 Bonifikationen
 
@@ -229,14 +240,14 @@ Leistungen an die berufliche Vorsorge
 
 1 Bei der beruflichen Vorsorge wird höchstens das Zweieinhalbfache des oberen
 
-Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 198217 über
+Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 198218 über
 die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge im Leistungsprimat
 versichert.
 2 Der Arbeitgeber übernimmt in der Regel keine Eintritts- oder zusätzlichen Ein-
 
 kaufsleistungen an die berufliche Vorsorge. Ist im Einzelfall die Übernahme von
 Leistungen notwendig, so beteiligt er sich höchstens zur Hälfte daran.
-3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 199318 ist in jedem Fall
+3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 199319 ist in jedem Fall
 anwendbar.
 
 Art. 10
@@ -261,7 +272,19 @@ Nebenbeschäftigungen
 
 a.
 
+18
+19
+
+4
+
 die Ausübung eines politischen Mandates;
+
+SR 831.40
+SR 831.42
+
+Kaderlohnverordnung
+
+172.220.12
 
 b.
 
@@ -276,18 +299,6 @@ die Ausübung einer Beratungstätigkeit.
 
 licher Nebenbeschäftigungen nach Absatz 1 der vorgesetzten Stelle. Stellt das oberste Leitungsorgan fest, dass die Nebenbeschäftigung die Leistungsfähigkeit im Sinne
 von Absatz 3 vermindern würde oder zu Interessenkonflikten nach Absatz 4 führen
-17
-18
-
-4
-
-SR 831.40
-SR 831.42
-
-Kaderlohnverordnung
-
-172.220.12
-
 könnte, so leitet es die Meldung an das zuständige Departement weiter. Dieses
 beurteilt, ob eine Zustimmung des Bundesrats erforderlich ist.
 3 Die Leistungsfähigkeit gilt als vermindert, wenn die gesamte zeitliche Beanspru-
@@ -328,7 +339,12 @@ Angaben sind in Lohn, Honorar, Bonifikationen und die anderen Nebenleistungen
 zu gliedern.
 3 Das EFD regelt die Gliederung der Berichte und koordiniert die Berichterstattung.
 
+5
+
+172.220.12
 Art. 14
+
+Bundespersonal
 
 Veröffentlichung
 
@@ -339,20 +355,13 @@ zugänglich. Sie kommentieren die Abweichungen zu den Angaben des Vorjahres.
 2 Als oberste Kaderfunktionen der Bundesverwaltung nach Artikel 15 Absatz 6 BPG
 
 gelten die in die Lohnklassen 34–38 eingereihten Funktionen.
-
-5
-
-172.220.12
-
-Bundespersonal
-
 3 Auf Verlangen bekannt zu geben sind die an die obersten Kaderfunktionen ausge-
 
 richteten:
 a.
 
 Ortszuschläge nach Artikel 43 der Bundespersonalverordnung vom 3. Juli
-200119 (BPV);
+200120 (BPV);
 
 b.
 
@@ -384,7 +393,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2004 in Kraft.
 
-19
+20
 
 6
 
