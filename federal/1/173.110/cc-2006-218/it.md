@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Legge del 17 giugno 2005 sul Tribunale federale (LTF)"
 short: "LTF"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20130201-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale federale
 173.110
 
 (LTF)
-del 17 giugno 2005 (Stato 1° febbraio 2013)
+del 17 giugno 2005 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 188–191c della Costituzione federale1;
@@ -294,23 +294,23 @@ Commissione amministrativa
 
 1 La Commissione amministrativa è composta:
 
-4
-
 a.
 
+4
+
 del presidente del Tribunale federale;
+
+Tribunale federale
 
 b.
 
 del vicepresidente del Tribunale federale;
 
-Tribunale federale
-
 c.
 
-173.110
-
 di altri tre giudici al massimo.
+
+173.110
 
 2 Il segretario generale partecipa con voto consultivo alle sedute della Commissione
 
@@ -488,7 +488,8 @@ Art. 26
 
 Segretariato generale
 
-Il segretario generale dirige l’amministrazione del Tribunale, compresi i servizi
+1 Il segretario generale dirige l’amministrazione del Tribunale, compresi i servizi
+
 scientifici. Dirige inoltre il segretariato della Corte plenaria, della Conferenza dei
 presidenti e della Commissione amministrativa.
 5
@@ -508,9 +509,13 @@ RS 172.010
 7
 
 173.110
-Art. 27
 
 Autorità giudiziarie federali
+
+2 Il segretario generale e il suo sostituto sono nominati per la durata della carica. La
+durata della carica corrisponde a quella dei giudici.8
+
+Art. 27
 
 Informazione
 
@@ -523,7 +528,7 @@ Art. 28
 
 Principio di trasparenza
 
-1 La legge del 17 dicembre 20048 sulla trasparenza si applica per analogia al Tribu-
+1 La legge del 17 dicembre 20049 sulla trasparenza si applica per analogia al Tribu-
 
 nale federale laddove esso svolga compiti amministrativi o mansioni connesse alla
 vigilanza sul Tribunale amministrativo federale o sul Tribunale penale federale.
@@ -562,11 +567,13 @@ Questioni pregiudiziali
 
 Se è competente nel merito, il Tribunale federale giudica anche sulle questioni
 pregiudiziali.
+8
+9
 
 8
 
-8
-
+Introdotto dal n. 1 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
 RS 152.3
 
 Tribunale federale
@@ -716,7 +723,7 @@ Patrocinatori
 
 1 Nelle cause civili e penali sono ammessi come patrocinatori dinanzi al Tribunale
 
-federale soltanto gli avvocati che la legge del 23 giugno 20009 sugli avvocati o un
+federale soltanto gli avvocati che la legge del 23 giugno 200010 sugli avvocati o un
 trattato internazionale autorizza a esercitare la rappresentanza in giudizio in Svizzera.
 2 I patrocinatori devono giustificare il loro mandato mediante procura.
 
@@ -744,7 +751,7 @@ sioni, i motivi e l’indicazione dei mezzi di prova ed essere firmati.
 
 diritto. Qualora il ricorso sia ammissibile soltanto se concerne una questione di
 diritto di importanza fondamentale o un caso particolarmente importante ai sensi
-dell’articolo 84 o 84a, occorre spiegare perché la causa adempie siffatta condizione.10
+dell’articolo 84 o 84a, occorre spiegare perché la causa adempie siffatta condizione.11
 3 Se sono in possesso della parte, i documenti indicati come mezzi di prova devono
 
 essere allegati; se l’atto scritto è diretto contro una decisione, anche questa deve
@@ -767,8 +774,8 @@ lingua ufficiale possono essere del pari rinviati al loro autore affinché li mo
 7 Gli atti scritti dovuti a condotta processuale da querulomane o altrimenti abusiva
 
 sono inammissibili.
-9
 10
+11
 
 RS 935.61
 Nuovo testo giusta il n. 1 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa
@@ -839,9 +846,9 @@ dal 18 dicembre al 2 gennaio incluso.
 2 Questa disposizione non si applica nei procedimenti concernenti l’effetto sospen-
 
 sivo e altre misure provvisionali, né nell’esecuzione cambiaria e nel campo dell’assistenza giudiziaria internazionale in materia penale e dell’assistenza amministrativa
-in materia fiscale.11
+in materia fiscale.12
 
-11
+12
 
 12
 
@@ -983,7 +990,7 @@ Principio
 1 La
 
 procedura probatoria è retta dagli articoli 36, 37 e 39–65 della legge del
-4 dicembre 194712 di procedura civile federale (PC).
+4 dicembre 194713 di procedura civile federale (PC).
 
 2 Il giudice dell’istruzione può prendere lui stesso le misure probatorie necessarie o
 
@@ -1039,7 +1046,7 @@ pubblici.
 
 buoni costumi o se lo giustifica l’interesse di un partecipante al procedimento, il
 Tribunale federale può ordinare che si proceda in tutto o in parte a porte chiuse.
-12
+13
 
 RS 273
 
@@ -1164,7 +1171,7 @@ risultanti da un rapporto di lavoro, sempreché il valore litigioso non superi
 
 d.
 
-secondo gli articoli 7 e 8 della legge del 13 dicembre 200213 sui disabili.
+secondo gli articoli 7 e 8 della legge del 13 dicembre 200214 sui disabili.
 
 5 Se motivi particolari lo giustificano, il Tribunale federale può aumentare tali im-
 
@@ -1177,7 +1184,7 @@ Onere e ripartizione delle spese giudiziarie
 1 Di regola, le spese giudiziarie sono addossate alla parte soccombente. Se le circo-
 
 stanze lo giustificano, il Tribunale federale può ripartirle in modo diverso o rinunciare ad addossarle alle parti.
-13
+14
 
 RS 151.3
 
@@ -1232,9 +1239,9 @@ Art. 69
 Sentenze che impongono una prestazione pecuniaria
 
 Le sentenze che impongono il pagamento di una somma di denaro o la prestazione
-di garanzie pecuniarie sono eseguite conformemente alla legge federale dell’11 aprile 188914 sull’esecuzione e sul fallimento.
+di garanzie pecuniarie sono eseguite conformemente alla legge federale dell’11 aprile 188915 sull’esecuzione e sul fallimento.
 
-14
+15
 
 18
 
@@ -1256,28 +1263,28 @@ stesso modo di quelle passate in giudicato dei loro tribunali.
 
 a.
 
-articoli 41–43 della legge federale del 20 dicembre 196815 sulla procedura
+articoli 41–43 della legge federale del 20 dicembre 196816 sulla procedura
 amministrativa, se il Tribunale federale le ha pronunciate in una causa che in
 prima istanza è di competenza di un’autorità amministrativa federale;
 
 b.
 
-articoli 74–78 PC16, se il Tribunale federale le ha pronunciate su azione;
+articoli 74–78 PC17, se il Tribunale federale le ha pronunciate su azione;
 
 c.
 
-articoli 74 e 75 della legge del 19 marzo 201017 sull’organizzazione delle
+articoli 74 e 75 della legge del 19 marzo 201018 sull’organizzazione delle
 autorità penali, se il Tribunale federale le ha pronunciate in una causa penale
-che sottostà alla giurisdizione federale.18
+che sottostà alla giurisdizione federale.19
 
-3 …19
+3 …20
 4 In caso di esecuzione viziata può essere interposto ricorso al Consiglio federale.
 
 Quest’ultimo adotta le misure necessarie.
 
 Sezione 12: Disposizioni suppletive
 Art. 71
-Nei casi per i quali la presente legge non prevede disposizioni speciali sulla procedura si applicano per analogia le prescrizioni della PC20.
+Nei casi per i quali la presente legge non prevede disposizioni speciali sulla procedura si applicano per analogia le prescrizioni della PC21.
 
 Capitolo 3: Il Tribunale federale giurisdizione ordinaria di ricorso
 Sezione 1: Ricorso in materia civile
@@ -1292,12 +1299,12 @@ civile.
 
 a.
 
-15
 16
 17
 18
 19
 20
+21
 
 le decisioni in materia di esecuzione e fallimento;
 
@@ -1325,10 +1332,10 @@ le decisioni in rapporto diretto con il diritto civile pronunciate in applicazio
 brevetti d’invenzione, varietà vegetali e topografie,
 3. sull’autorizzazione al cambiamento del nome,
 4. in materia di vigilanza sulle fondazioni, eccettuati gli istituti di previdenza e di libero passaggio,
-5.21 in materia di vigilanza sugli esecutori testamentari e altri rappresentanti
+5.22 in materia di vigilanza sugli esecutori testamentari e altri rappresentanti
 previsti dal diritto successorio,
-6.22 in materia di protezione dei minori e degli adulti,
-7. …23
+6.23 in materia di protezione dei minori e degli adulti,
+7.24 …
 Eccezione
 
 Il ricorso è inammissibile contro le decisioni pronunciate nell’ambito della procedura di opposizione alla registrazione di un marchio.
@@ -1354,15 +1361,15 @@ a.
 
 se la controversia concerne una questione di diritto di importanza fondamentale;
 
-b.24 se una legge federale prevede un’istanza cantonale unica;
-
-21
+b.25 se una legge federale prevede un’istanza cantonale unica;
 
 22
 
 23
 
 24
+
+25
 
 20
 
@@ -1400,13 +1407,13 @@ ultima istanza e dal Tribunale amministrativo federale.
 2 I Cantoni istituiscono tribunali superiori quali autorità cantonali di ultima istanza.
 
 Tali tribunali giudicano su ricorso, salvo nei casi in cui:
-a.25 una legge federale prevede un’istanza cantonale unica;
+a.26 una legge federale prevede un’istanza cantonale unica;
 b.
 
 un tribunale specializzato nelle controversie di diritto commerciale giudica
 in istanza cantonale unica;
 
-c.26 è proposta loro direttamente, con il consenso di tutte le parti, un’azione con
+c.27 è proposta loro direttamente, con il consenso di tutte le parti, un’azione con
 un valore litigioso di almeno 100 000 franchi.
 Art. 76
 
@@ -1419,28 +1426,28 @@ a.
 ha partecipato al procedimento dinanzi all’autorità inferiore o è stato privato
 della possibilità di farlo; e
 
-b.27 è particolarmente toccato dalla decisione impugnata e ha un interesse degno
+b.28 è particolarmente toccato dalla decisione impugnata e ha un interesse degno
 di protezione all’annullamento o alla modifica della stessa.
 2 Il diritto di ricorrere contro le decisioni di cui all’articolo 72 capoverso 2 spetta
 
 inoltre alla Cancelleria federale, ai dipartimenti federali o, in quanto lo preveda il
-diritto federale, ai servizi loro subordinati, se la decisione impugnata viola la legislazione federale nella sfera dei loro compiti.28
+diritto federale, ai servizi loro subordinati, se la decisione impugnata viola la legislazione federale nella sfera dei loro compiti.29
 Art. 77
 
-Giurisdizione arbitrale29
+Giurisdizione arbitrale30
 
 1 Contro le decisioni arbitrali è ammesso il ricorso in materia civile:
 
 a.
 
-25
 26
 27
 28
 29
 30
+31
 
-nella giurisdizione arbitrale internazionale, alle condizioni di cui agli articoli 190–192 della legge federale del 18 dicembre 198730 sul diritto internazionale privato;
+nella giurisdizione arbitrale internazionale, alle condizioni di cui agli articoli 190–192 della legge federale del 18 dicembre 198731 sul diritto internazionale privato;
 Nuovo testo giusta il n. II 2 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. II 2 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
@@ -1460,13 +1467,13 @@ b.
 
 Autorità giudiziarie federali
 
-nella giurisdizione arbitrale nazionale, alle condizioni di cui agli articoli 389–395 del Codice di procedura civile del 19 dicembre 200831.32
+nella giurisdizione arbitrale nazionale, alle condizioni di cui agli articoli 389–395 del Codice di procedura civile del 19 dicembre 200832.33
 
 2 In questi casi non sono applicabili gli articoli 48 capoverso 3, 90–98, 103 capover-
 
 so 2, 105 capoverso 2 e 106 capoverso 1, nonché l’articolo 107 capoverso 2 per
 quanto quest’ultimo permetta al Tribunale federale di giudicare esso stesso nel
-merito.33
+merito.34
 3 Il Tribunale federale esamina soltanto quelle censure che sono state sollevate e
 
 motivate nel ricorso.
@@ -1505,14 +1512,14 @@ e contro le decisioni del Tribunale penale federale.
 2 I Cantoni istituiscono tribunali superiori quali autorità cantonali di ultima istanza.
 
 Tali tribunali giudicano su ricorso. Sono fatti salvi i casi in cui secondo il Codice di
-procedura penale del 5 ottobre 200734 (CPP) si pronuncia, quale istanza cantonale
-unica, un giudice dei provvedimenti coercitivi o un altro giudice.35
+procedura penale del 5 ottobre 200735 (CPP) si pronuncia, quale istanza cantonale
+unica, un giudice dei provvedimenti coercitivi o un altro giudice.36
 
-31
 32
 33
 34
 35
+36
 
 22
 
@@ -1546,18 +1553,18 @@ ha un interesse giuridicamente protetto all’annullamento o alla modifica della
 1. l’imputato,
 2. il rappresentante legale dell’accusato,
 3. il pubblico ministero,
-4. …36
-5.37 l’accusatore privato, se la decisione impugnata può influire sul giudizio
+4.37 …
+5.38 l’accusatore privato, se la decisione impugnata può influire sul giudizio
 delle sue pretese civili,
 6. il querelante, per quanto trattasi del diritto di querela come tale,
-7.38 nelle cause penali amministrative secondo la legge federale del
-22 marzo 197439 sul diritto penale amministrativo, il pubblico ministero
+7.39 nelle cause penali amministrative secondo la legge federale del
+22 marzo 197440 sul diritto penale amministrativo, il pubblico ministero
 della Confederazione e l’amministrazione interessata.
 
 2 Il pubblico ministero della Confederazione è inoltre legittimato a ricorrere se il
 
 diritto federale prevede che la decisione deve essergli comunicata, o essere comunicata a un’altra autorità federale, o se lui stesso ha delegato alle autorità cantonali
-l’istruzione e il giudizio della causa penale.40
+l’istruzione e il giudizio della causa penale.41
 3 Il diritto di ricorrere contro le decisioni di cui all’articolo 78 capoverso 2 lettera b
 
 spetta inoltre alla Cancelleria federale, ai dipartimenti federali o, in quanto lo preveda il diritto federale, ai servizi loro subordinati, se la decisione impugnata viola la
@@ -1570,12 +1577,12 @@ Principio
 
 Il Tribunale federale giudica i ricorsi:
 
-36
 37
 38
-
 39
+
 40
+41
 
 a.
 
@@ -1612,13 +1619,13 @@ Eccezioni
 
 Il ricorso è inammissibile contro:
 
-41
-
 42
 
 43
 
 44
+
+45
 
 24
 
@@ -1641,14 +1648,14 @@ diritto internazionale conferiscono un diritto,
 3. l’ammissione provvisoria,
 4. l’espulsione fondata sull’articolo 121 capoverso 2 della Costituzione
 federale e l’allontanamento,
-5.41 le deroghe alle condizioni d’ammissione,
-6.42 la proroga del permesso per frontalieri, il cambiamento di Cantone, il
+5.42 le deroghe alle condizioni d’ammissione,
+6.43 la proroga del permesso per frontalieri, il cambiamento di Cantone, il
 cambiamento d’impiego del titolare di un permesso per frontalieri, nonché il rilascio di documenti di viaggio a stranieri privi di documenti;
 
 d.
 
 le decisioni in materia d’asilo pronunciate:
-1.43 dal Tribunale amministrativo federale, salvo quelle che concernono
+1.44 dal Tribunale amministrativo federale, salvo quelle che concernono
 persone contro le quali è pendente una domanda d’estradizione presentata dallo Stato che hanno abbandonato in cerca di protezione,
 2. da un’autorità cantonale inferiore e concernenti un permesso o un’autorizzazione al cui ottenimento né il diritto federale né il diritto internazionale conferiscono un diritto;
 
@@ -1661,7 +1668,7 @@ f.
 
 le decisioni in materia di acquisti pubblici se:
 1. il valore stimato della commessa non raggiunge la soglia determinante
-secondo la legge federale del 16 dicembre 199444 sugli acquisti pubblici
+secondo la legge federale del 16 dicembre 199445 sugli acquisti pubblici
 
 Nuovo testo giusta il n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
 normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
@@ -1677,17 +1684,20 @@ RS 172.056.1
 Tribunale federale
 
 2.
-g.
 
 173.110
 
-o secondo l’Accordo del 21 giugno 199945 tra la Confederazione Svizzera e la Comunità europea su alcuni aspetti relativi agli appalti pubblici;
+o secondo l’Accordo del 21 giugno 199946 tra la Confederazione Svizzera e la Comunità europea su alcuni aspetti relativi agli appalti pubblici,
 non si pone alcuna questione di diritto d’importanza fondamentale;
+
+fbis.47 le decisioni del Tribunale amministrativo federale concernenti decisioni
+secondo l’articolo 32i della legge del 20 marzo 200948 sul trasporto di viaggiatori;
+g.
 
 le decisioni in materia di rapporti di lavoro di diritto pubblico, in quanto
 concernano una controversia non patrimoniale, ma non la parità dei sessi;
 
-h.46 le decisioni concernenti l’assistenza amministrativa internazionale, eccettuata l’assistenza amministrativa in materia fiscale;
+h.49 le decisioni concernenti l’assistenza amministrativa internazionale, eccettuata l’assistenza amministrativa in materia fiscale;
 i.
 
 le decisioni in materia di servizio militare, civile o di protezione civile;
@@ -1719,24 +1729,22 @@ o.
 le decisioni in materia di circolazione stradale concernenti l’omologazione
 del tipo di veicoli;
 
-p.47 le decisioni del Tribunale amministrativo federale in materia di traffico delle
-telecomunicazioni, radiotelevisione e poste concernenti:48
+p.50 le decisioni del Tribunale amministrativo federale in materia di traffico delle
+telecomunicazioni, radiotelevisione e poste concernenti:51
 1. concessioni oggetto di una pubblica gara,
-2. controversie secondo l’articolo 11a della legge del 30 aprile 199749 sulle telecomunicazioni;
-3.50 controversie secondo l’articolo 8 della legge del 17 dicembre 201051
-sulle poste;
-q.
-45
+2. controversie secondo l’articolo 11a della legge del 30 aprile 199752 sulle telecomunicazioni;
 46
 47
 48
 49
 50
 51
-
-le decisioni in materia di medicina dei trapianti concernenti:
+52
 
 RS 0.172.052.68
+Introdotta dal n. I 2 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+RS 745.1
 Nuovo testo giusta il n. 1 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa
 fiscale, in vigore dal 1° feb. 2013 (RU 213 231; FF 2011 5587).
 Nuovo testo giusta l’art. 106 n. 3 della LF del 24 mar. 2006 sulla radiotelevisione,
@@ -1744,26 +1752,26 @@ in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
 Nuovo testo giusta il n. II 1 dell’all. alla LF del 17 dic. 2010 sulle poste, in vigore dal
 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
 RS 784.10
-Introdotto dal n. II 1 dell’all. alla LF del 17 dic. 2010 sulle poste, in vigore dal
-1° ott. 2012 (RU 2012 4993; FF 2009 4493).
-RS 783.0
 
 25
 
 173.110
-1.
-2.
 
 Autorità giudiziarie federali
 
-l’iscrizione nella lista d’attesa,
-l’attribuzione di organi;
+3.53 controversie secondo l’articolo 8 della legge del 17 dicembre 201054
+sulle poste;
+q.
+
+le decisioni in materia di medicina dei trapianti concernenti:
+1. l’iscrizione nella lista d’attesa,
+2. l’attribuzione di organi;
 
 r.
 
 le decisioni in materia di assicurazione malattie pronunciate dal Tribunale
-amministrativo federale in virtù dell’articolo 3452 della legge del 17 giugno
-200553 sul Tribunale amministrativo federale (LTAF);
+amministrativo federale in virtù dell’articolo 3455 della legge del 17 giugno
+200556 sul Tribunale amministrativo federale (LTAF);
 
 s.
 
@@ -1777,9 +1785,9 @@ le decisioni concernenti l’esito di esami e di altre valutazioni della capacit
 segnatamente nei settori della scuola, del perfezionamento e dell’esercizio
 della professione;
 
-u.54 le decisioni in materia di offerte pubbliche di acquisto (art. 22 segg. della L
-del 24 mar. 199555 sulle borse);
-v. 56 le decisioni del Tribunale amministrativo federale concernenti divergenze
+u.57 le decisioni in materia di offerte pubbliche di acquisto (art. 22 segg. della L
+del 24 mar. 199558 sulle borse);
+v. 59 le decisioni del Tribunale amministrativo federale concernenti divergenze
 d’opinione tra autorità in materia di assistenza amministrativa o giudiziaria a
 livello nazionale.
 Art. 84
@@ -1795,26 +1803,21 @@ sfera segreta e si tratti di un caso particolarmente importante.
 
 ritenere che sono stati violati elementari principi procedurali o che il procedimento
 all’estero presenta gravi lacune.
-Art. 84a57
 
-Assistenza amministrativa in materia fiscale
-
-Contro le decisioni nel campo dell’assistenza amministrativa internazionale in
-materia fiscale il ricorso è ammissibile soltanto se concerne una questione di diritto
-di importanza fondamentale o se si tratta per altri motivi di un caso particolarmente
-importante ai sensi dell’articolo 84 capoverso 2.
-
-52
 53
 54
-
 55
 56
-
 57
+
+58
+59
 
 26
 
+Introdotto dal n. II 1 dell’all. alla LF del 17 dic. 2010 sulle poste, in vigore dal
+1° ott. 2012 (RU 2012 4993; FF 2009 4493).
+RS 783.0
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 RS 173.32. Quest’art. è abrogato. Vedi ora: l’art. 33 lett. i LTAF in connessione con
 l’art. 53 cpv. 1 della LF del 18 marzo 1994 sull’assicurazione malattie (RS 832.10).
@@ -1825,13 +1828,20 @@ RS 954.1
 Introdotta dal n. 3 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
 vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
 FF 2006 2625).
-Introdotto dal n. 1 dell’all. alla LF del 28 set. 2012 sull’assistenza amministrativa internazionale in materia fiscale, in vigore dal 1° feb. 2013 (RU 213 231; FF 2011 5587).
 
 Tribunale federale
 
-Art. 85
+Art. 84a60
 
 173.110
+
+Assistenza amministrativa in materia fiscale
+
+Contro le decisioni nel campo dell’assistenza amministrativa internazionale in
+materia fiscale il ricorso è ammissibile soltanto se concerne una questione di diritto
+di importanza fondamentale o se si tratta per altri motivi di un caso particolarmente
+importante ai sensi dell’articolo 84 capoverso 2.
+Art. 85
 
 Valore litigioso minimo
 
@@ -1893,7 +1903,17 @@ Autorità inferiori in caso di ricorsi contro atti normativi
 2 Se il diritto cantonale prevede un rimedio giuridico contro gli atti normativi, si
 
 applica l’articolo 86.
+
+60
+
+Introdotto dal n. 1 dell’all. alla LF del 28 set. 2012 sull’assistenza amministrativa internazionale in materia fiscale, in vigore dal 1° feb. 2013 (RU 213 231; FF 2011 5587).
+
+27
+
+173.110
 Art. 88
+
+Autorità giudiziarie federali
 
 Autorità inferiori in materia di diritti politici
 
@@ -1908,12 +1928,6 @@ b.
 
 in materia federale, contro le decisioni della Cancelleria federale e dei
 Governi cantonali.
-
-27
-
-173.110
-
-Autorità giudiziarie federali
 
 2 I Cantoni prevedono un rimedio giuridico contro gli atti delle autorità che possono
 
@@ -1971,14 +1985,18 @@ Art. 90
 Decisioni finali
 
 Il ricorso è ammissibile contro le decisioni che pongono fine al procedimento.
+
+28
+
+Tribunale federale
+
 Art. 91
+
+173.110
 
 Decisioni parziali
 
 Il ricorso è ammissibile contro una decisione che:
-
-28
-
 a.
 
 concerne soltanto talune conclusioni, se queste possono essere giudicate
@@ -1988,11 +2006,7 @@ b.
 
 pone fine al procedimento soltanto per una parte dei litisconsorti.
 
-Tribunale federale
-
 Art. 92
-
-173.110
 
 Decisioni pregiudiziali e incidentali sulla competenza
 e la ricusazione
@@ -2019,7 +2033,7 @@ finale consentendo di evitare una procedura probatoria defatigante o dispendiosa
 
 2 Le decisioni pregiudiziali e incidentali nel campo dell’assistenza giudiziaria inter-
 
-nazionale in materia penale e nel campo dell’asilo non sono impugnabili.58 Rimangono salvi i ricorsi contro le decisioni sulla carcerazione in vista d’estradizione
+nazionale in materia penale e nel campo dell’asilo non sono impugnabili.61 Rimangono salvi i ricorsi contro le decisioni sulla carcerazione in vista d’estradizione
 come anche sul sequestro di beni e valori, sempreché siano adempiute le condizioni
 di cui al capoverso 1.
 3 Se il ricorso in virtù dei capoversi 1 e 2 non è ammissibile o non è stato interposto,
@@ -2039,8 +2053,17 @@ Art. 95
 Diritto svizzero
 
 Il ricorrente può far valere la violazione:
+61
 
-58
+Nuovo testo giusta il n. I 2 della LF del 1° ott. 2010 sul coordinamento tra la procedura
+d’asilo e la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925;
+FF 2010 1295).
+
+29
+
+173.110
+
+Autorità giudiziarie federali
 
 a.
 
@@ -2061,16 +2084,8 @@ delle disposizioni cantonali in materia di diritto di voto dei cittadini e di el
 e.
 
 del diritto intercantonale.
-Nuovo testo giusta il n. I 2 della LF del 1° ott. 2010 sul coordinamento tra la procedura
-d’asilo e la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925;
-FF 2010 1295).
 
-29
-
-173.110
 Art. 96
-
-Autorità giudiziarie federali
 
 Diritto estero
 
@@ -2095,7 +2110,7 @@ l’eliminazione del vizio può essere determinante per l’esito del procedimen
 2 Se il ricorso è diretto contro una decisione d’assegnazione o rifiuto di prestazioni
 
 pecuniarie dell’assicurazione militare o dell’assicurazione contro gli infortuni, può
-essere censurato qualsiasi accertamento inesatto o incompleto dei fatti giuridicamente rilevanti.59
+essere censurato qualsiasi accertamento inesatto o incompleto dei fatti giuridicamente rilevanti.62
 Art. 98
 
 Limitazione dei motivi di ricorso
@@ -2110,6 +2125,17 @@ Art. 99
 la decisione dell’autorità inferiore.
 2 Non sono ammissibili nuove conclusioni.
 
+62
+
+30
+
+Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
+(RU 2006 2003; FF 2005 2751).
+
+Tribunale federale
+
+173.110
+
 Sezione 4: Termine di ricorso
 Art. 100
 
@@ -2122,28 +2148,17 @@ entro 30 giorni dalla notificazione del testo integrale della decisione.
 
 a.
 
-59
-
-30
-
 delle autorità cantonali di vigilanza in materia di esecuzione e fallimento;
 
-Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
-(RU 2006 2003; FF 2005 2751).
-
-Tribunale federale
-
-173.110
-
-b.60 nel campo dell’assistenza giudiziaria internazionale in materia penale e
-dell’assistenza amministrativa internazionale in materia fiscale
+b.63 nel campo dell’assistenza giudiziaria internazionale in materia penale e
+dell’assistenza amministrativa internazionale in materia fiscale;
 c.
 
 in materia di ritorno di un minore secondo la Convenzione del 25 ottobre
-198061 sugli aspetti civili del rapimento internazionale di minori;
+198064 sugli aspetti civili del rapimento internazionale di minori;
 
-d.62 del Tribunale federale dei brevetti in materia di rilascio di una licenza
-secondo l’articolo 40d della legge del 25 giugno 195463 sui brevetti.
+d.65 del Tribunale federale dei brevetti in materia di rilascio di una licenza
+secondo l’articolo 40d della legge del 25 giugno 195466 sui brevetti.
 3 Il termine è di cinque giorni per i ricorsi contro le decisioni:
 
 a.
@@ -2162,7 +2177,7 @@ ricorsi concernenti le elezioni al Consiglio nazionale.
 
 al più tardi dal giorno in cui in ciascun Cantone sono state pronunciate decisioni
 impugnabili mediante ricorso al Tribunale federale.
-6 …64
+6 …67
 7 Il ricorso per denegata o ritardata giustizia può essere interposto in ogni tempo.
 
 Art. 101
@@ -2171,22 +2186,11 @@ Ricorso contro atti normativi
 
 Il ricorso contro un atto normativo deve essere depositato presso il Tribunale federale entro 30 giorni dalla pubblicazione di tale atto secondo il diritto cantonale.
 
-Sezione 5: Altre disposizioni di procedura
-Art. 102
-
-Scambio di scritti
-
-1 Se necessario, il Tribunale federale notifica il ricorso all’autorità inferiore e a
-
-eventuali altre parti, altri partecipanti al procedimento o autorità legittimate a ricorrere impartendo loro un termine per esprimersi in merito.
-2 L’autorità inferiore gli trasmette gli atti entro tale termine.
-3 Di regola non si procede a un ulteriore scambio di scritti.
-
-60
-61
-62
 63
 64
+65
+66
+67
 
 Nuovo testo giusta il n. 1 dell’all. alla L del 28 set. 2012 sull’assistenza amministrativa
 fiscale, in vigore dal 1° feb. 2013 (RU 213 231; FF 2011 5587).
@@ -2200,9 +2204,21 @@ dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 31
 
 173.110
-Art. 103
 
 Autorità giudiziarie federali
+
+Sezione 5: Altre disposizioni di procedura
+Art. 102
+
+Scambio di scritti
+
+1 Se necessario, il Tribunale federale notifica il ricorso all’autorità inferiore e a
+
+eventuali altre parti, altri partecipanti al procedimento o autorità legittimate a ricorrere impartendo loro un termine per esprimersi in merito.
+2 L’autorità inferiore gli trasmette gli atti entro tale termine.
+3 Di regola non si procede a un ulteriore scambio di scritti.
+
+Art. 103
 
 Effetto sospensivo
 
@@ -2245,8 +2261,20 @@ dell’articolo 95.
 
 pecuniarie dell’assicurazione militare o dell’assicurazione contro gli infortuni, il
 Tribunale federale non è vincolato dall’accertamento dei fatti operato dall’autorità
-inferiore.65
+inferiore.68
+
+68
+
+32
+
+Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
+(RU 2006 2003; FF 2005 2751).
+
+Tribunale federale
+
 Art. 106
+
+173.110
 
 Applicazione del diritto
 
@@ -2259,18 +2287,6 @@ Art. 107
 Sentenza
 
 1 Il Tribunale federale non può andare oltre le conclusioni delle parti.
-
-65
-
-32
-
-Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
-(RU 2006 2003; FF 2005 2751).
-
-Tribunale federale
-
-173.110
-
 2 Se accoglie il ricorso, giudica esso stesso nel merito o rinvia la causa all’autorità
 
 inferiore affinché pronunci una nuova decisione. Può anche rinviare la causa
@@ -2282,7 +2298,7 @@ materia fiscale, il Tribunale federale prende la decisione di non entrare nel me
 entro 15 giorni dalla chiusura di un eventuale scambio di scritti. Nel campo
 dell’assistenza giudiziaria internazionale non è tenuto a rispettare tale termine se la
 procedura d’estradizione concerne una persona sulla cui domanda d’asilo non è
-ancora stata pronunciata una decisione finale passata in giudicato.66
+ancora stata pronunciata una decisione finale passata in giudicato.69
 
 Sezione 6: Procedura semplificata
 Art. 108
@@ -2319,6 +2335,16 @@ su ricorsi che non sollevano una questione di diritto di importanza fondamentale
 non riguardano un caso particolarmente importante, se il ricorso è ammissibile
 soltanto a una condizione siffatta (art. 74 e 83–85). L’articolo 58 capoverso 1 lettera b non è applicabile.
 2 Le corti decidono nella stessa composizione, con voto unanime, su:
+69
+
+Nuovo testo giusta il n. 1 dell’all. alla LF del 28 set. 2012 sull’assistenza amministrativa
+internazionale in materia fiscale, in vigore dal 1° feb. 2013 (RU 213 231; FF 2011 5587).
+
+33
+
+173.110
+
+Autorità giudiziarie federali
 
 a.
 
@@ -2333,17 +2359,6 @@ motivo di riesaminare tale giurisprudenza.
 3 La decisione è motivata sommariamente. Può rimandare in tutto od in parte alla
 
 decisione impugnata.
-
-66
-
-Nuovo testo giusta il n. 1 dell’all. alla LF del 28 set. 2012 sull’assistenza amministrativa
-internazionale in materia fiscale, in vigore dal 1° feb. 2013 (RU 213 231; FF 2011 5587).
-
-33
-
-173.110
-
-Autorità giudiziarie federali
 
 Sezione 7: Procedura cantonale
 Art. 110
@@ -2365,7 +2380,7 @@ avvalersi dei rimedi giuridici previsti dal diritto cantonale e, in quanto ne fa
 richiesta, partecipare ai procedimenti dinanzi alle autorità cantonali inferiori.
 3 L’autorità di grado immediatamente inferiore al Tribunale federale deve poter
 
-esaminare almeno le censure di cui agli articoli 95–98. …67
+esaminare almeno le censure di cui agli articoli 95–98. …70
 Art. 112
 
 Notificazione delle decisioni
@@ -2393,17 +2408,8 @@ in cui la presente legge prevede un valore litigioso minimo.
 
 2 Se il diritto cantonale lo prevede, l’autorità può notificare la sua decisione senza
 motivarla. In tal caso le parti possono chiedere, entro 30 giorni, il testo integrale
-della decisione. La decisione non può essere eseguita finché tale termine non scade
-infruttuoso o il testo integrale della stessa non è notificato.
-3 Se una decisione non soddisfa le esigenze di cui al capoverso 1, il Tribunale fede-
 
-rale può rinviarla all’autorità cantonale affinché la completi o annullarla.
-4 Nei campi in cui autorità federali hanno diritto di ricorrere al Tribunale federale, il
-
-Consiglio federale determina quali decisioni devono essere loro notificate dalle
-autorità cantonali.
-
-67
+70
 
 34
 
@@ -2413,6 +2419,16 @@ effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Tribunale federale
 
 173.110
+
+della decisione. La decisione non può essere eseguita finché tale termine non scade
+infruttuoso o il testo integrale della stessa non è notificato.
+3 Se una decisione non soddisfa le esigenze di cui al capoverso 1, il Tribunale fede-
+
+rale può rinviarla all’autorità cantonale affinché la completi o annullarla.
+4 Nei campi in cui autorità federali hanno diritto di ricorrere al Tribunale federale, il
+
+Consiglio federale determina quali decisioni devono essere loro notificate dalle
+autorità cantonali.
 
 Capitolo 5: Ricorso sussidiario in materia costituzionale
 Art. 113
@@ -2462,7 +2478,13 @@ Fatti determinanti
 2 Può rettificare o completare d’ufficio l’accertamento dei fatti operato dall’autorità
 
 inferiore se è stato svolto in violazione del diritto ai sensi dell’articolo 116.
+
+35
+
+173.110
 Art. 119
+
+Autorità giudiziarie federali
 
 Ricorso ordinario simultaneo
 
@@ -2475,19 +2497,13 @@ medesima istanza.
 
 ricorso.
 
-35
-
-173.110
-
-Autorità giudiziarie federali
-
-Capitolo 5a:68
+Capitolo 5a:71
 Revisione di decisioni delle corti penali del Tribunale penale federale
 Art. 119a
 1 Il Tribunale federale giudica le istanze di revisione delle decisioni delle corti penali
 
 del Tribunale penale federale.
-2 La procedura di revisione è retta dal CPP69; l’articolo 413 capoverso 2 lettera b
+2 La procedura di revisione è retta dal CPP72; l’articolo 413 capoverso 2 lettera b
 
 CPP non è applicabile.
 
@@ -2504,33 +2520,22 @@ b.
 le controversie di diritto civile e di diritto pubblico tra la Confederazione e i
 Cantoni o tra Cantoni;
 
-c.70 le pretese di risarcimento del danno o di indennità a titolo di riparazione
+c.73 le pretese di risarcimento del danno o di indennità a titolo di riparazione
 morale risultanti dall’attività ufficiale delle persone di cui all’articolo 1
-capoverso 1 lettere a–cbis della legge del 14 marzo 195871 sulla responsabilità.
+capoverso 1 lettere a–cbis della legge del 14 marzo 195874 sulla responsabilità.
 2 L’azione è inammissibile se un’altra legge federale abilita un’altra autorità a pro-
 
 nunciare su tali controversie. La decisione di questa autorità è impugnabile in ultima
 istanza con ricorso al Tribunale federale.
-3 La procedura in sede di azione è retta dalla PC72.
-
-Capitolo 7: Revisione, interpretazione e rettifica
-Sezione 1: Revisione
-Art. 121
-
-Violazione di norme procedurali
-
-La revisione di una sentenza del Tribunale federale può essere domandata se:
-a.
-68
-69
-70
+3 La procedura in sede di azione è retta dalla PC75.
 71
 72
+73
+74
+75
 
 36
 
-sono state violate le norme concernenti la composizione del Tribunale o la
-ricusazione;
 Introdotto dal n. II 5 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 RS 312.0
@@ -2542,6 +2547,18 @@ RS 273
 Tribunale federale
 
 173.110
+
+Capitolo 7: Revisione, interpretazione e rettifica
+Sezione 1: Revisione
+Art. 121
+
+Violazione di norme procedurali
+
+La revisione di una sentenza del Tribunale federale può essere domandata se:
+a.
+
+sono state violate le norme concernenti la composizione del Tribunale o la
+ricusazione;
 
 b.
 
@@ -2562,7 +2579,7 @@ Art. 122
 
 Violazione della Convenzione europea dei diritti dell’uomo
 
-La revisione di una sentenza del Tribunale federale per violazione della Convenzione del 4 novembre 195073 per la salvaguardia dei diritti dell’uomo e delle libertà
+La revisione di una sentenza del Tribunale federale per violazione della Convenzione del 4 novembre 195076 per la salvaguardia dei diritti dell’uomo e delle libertà
 fondamentali (CEDU) può essere domandata se:
 a.
 
@@ -2593,16 +2610,27 @@ in materia civile e di diritto pubblico, se l’instante, dopo la pronuncia dell
 sentenza, viene a conoscenza di fatti rilevanti o ritrova mezzi di prova decisivi che non ha potuto addurre nel procedimento precedente, esclusi i fatti e i
 mezzi di prova posteriori alla sentenza;
 
-b.74 in materia penale, se sono adempiute le condizioni di cui all’articolo 410 capoversi 1 lettere a e b e 2 CPP75.
+b.77 in materia penale, se sono adempiute le condizioni di cui all’articolo 410 capoversi 1 lettere a e b e 2 CPP78.
+
+76
+77
+78
+
+RS 0.101
+Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura penale del 5 ott. 2007,
+in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+RS 312.0
+
+37
+
+173.110
 Art. 124
+
+Autorità giudiziarie federali
 
 Termine
 
 1 La domanda di revisione deve essere depositata presso il Tribunale federale:
-
-73
-74
-75
 
 a.
 
@@ -2614,20 +2642,9 @@ b.
 per violazione di altre norme procedurali, entro 30 giorni dalla notificazione
 del testo integrale della sentenza;
 
-RS 0.101
-Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura penale del 5 ott. 2007,
-in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-RS 312.0
-
-37
-
-173.110
-
-Autorità giudiziarie federali
-
 c.
 
-per violazione della CEDU76, entro 90 giorni da quello in cui la sentenza
+per violazione della CEDU79, entro 90 giorni da quello in cui la sentenza
 della Corte europea dei diritti dell’uomo diviene definitiva ai sensi
 dell’articolo 44 CEDU;
 
@@ -2675,26 +2692,23 @@ Sentenza
 1 Se ammette il motivo di revisione invocato dall’instante, il Tribunale federale
 
 annulla la sentenza precedente e ne pronuncia una nuova.
+
+79
+
+38
+
+RS 0.101
+
+Tribunale federale
+
+173.110
+
 2 Se annulla una sentenza di rinvio della causa all’autorità inferiore, il Tribunale
 federale determina gli effetti di tale annullamento nei riguardi della nuova decisione
 eventualmente già pronunciata dall’autorità inferiore.
 3 Se pronuncia una nuova sentenza in una causa penale, si applica per analogia
 
-l’articolo 415 CPP77.78
-76
-77
-78
-
-38
-
-RS 0.101
-RS 312.0
-Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura penale del 5 ott. 2007,
-in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-
-Tribunale federale
-
-173.110
+l’articolo 415 CPP80.81
 
 Sezione 2: Interpretazione e rettifica
 Art. 129
@@ -2711,7 +2725,7 @@ soltanto se l’autorità inferiore non ha ancora pronunciato la nuova decisione
 3 Si applicano per analogia gli articoli 126 e 127.
 
 Capitolo 8: Disposizioni finali
-Art. 13079
+Art. 13082
 
 Disposizioni cantonali di esecuzione
 
@@ -2731,6 +2745,24 @@ garanzia della via giudiziaria di cui all’articolo 29a della Costituzione fede
 diritto processuale civile unificato non è ancora vigente sei anni dopo l’entrata in
 vigore della presente legge, il Consiglio federale, previa consultazione dei Cantoni,
 stabilisce il termine per l’emanazione delle disposizioni di esecuzione.
+
+80
+81
+82
+
+RS 312.0
+Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura penale del 5 ott. 2007,
+in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+Nuovo testo giusta il n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione
+totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213;
+FF 2006 2849).
+
+39
+
+173.110
+
+Autorità giudiziarie federali
+
 3 Entro due anni dall’entrata in vigore della presente legge, i Cantoni emanano le
 
 disposizioni di esecuzione concernenti la competenza, l’organizzazione e la procedura delle giurisdizioni inferiori nelle cause di diritto pubblico ai sensi degli articoli 86 capoversi 2 e 3 e 88 capoverso 2, incluse le disposizioni necessarie alla garanzia della via giudiziaria di cui all’articolo 29a della Costituzione federale.
@@ -2739,23 +2771,11 @@ disposizioni di esecuzione concernenti la competenza, l’organizzazione e la pr
 all’emanazione della legislazione esecutiva, i Cantoni possono emanare
 disposizioni di esecuzione in forma di atti normativi non sottostanti a referendum,
 sempre che sia necessario per il rispetto dei termini di cui ai capoversi 1–3.
-
-79
-
-Nuovo testo giusta il n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione
-totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213;
-FF 2006 2849).
-
-39
-
-173.110
 Art. 131
-
-Autorità giudiziarie federali
 
 Abrogazione e modifica del diritto vigente
 
-1 La legge federale del 16 dicembre 194380 sull’organizzazione giudiziaria è abroga-
+1 La legge federale del 16 dicembre 194383 sull’organizzazione giudiziaria è abroga-
 
 ta.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -2775,25 +2795,18 @@ decisione impugnata è stata pronunciata dopo la sua entrata in vigore.
 
 nunciate dal Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni per quanto concerne la seconda fase della realizzazione della NFTA
-(art. 10bis cpv. 1 lett. b del DF del 4 ott. 199181 concernente la costruzione di una
+(art. 10bis cpv. 1 lett. b del DF del 4 ott. 199184 concernente la costruzione di una
 ferrovia transalpina) sono direttamente impugnabili mediante ricorso al Tribunale
 federale. In tali casi, il Tribunale federale può esaminare liberamente i fatti.
 3 I giudici ordinari e i giudici supplenti eletti in base alla legge del 16 dicembre
 
-194382 sull’organizzazione giudiziaria o al decreto federale del 23 marzo 198483
-concernente l’aumento del numero dei giudici supplenti del Tribunale federale e
-quelli eletti nel 2007 e nel 2008 restano in carica fino al 31 dicembre 2008.84
-4 La limitazione del numero dei giudici supplenti secondo l’articolo 1 capoverso 4 si
-applica dal 2009.85
+194385 sull’organizzazione giudiziaria o al decreto federale del 23 marzo 198486
 
-80
-
-81
-82
 83
-84
 
+84
 85
+86
 
 40
 
@@ -2811,28 +2824,37 @@ all. n. II 1, 2005 5685 all. n. 7]
 RS 742.104
 CS 3 499
 [RU 1984 748, 1992 339, 1993 879]
-Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale
-dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213;
-FF 2006 2849).
-Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale
-dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213;
-FF 2006 2849).
 
 Tribunale federale
 
-Art. 133
-
 173.110
+
+concernente l’aumento del numero dei giudici supplenti del Tribunale federale e
+quelli eletti nel 2007 e nel 2008 restano in carica fino al 31 dicembre 2008.87
+4 La limitazione del numero dei giudici supplenti secondo l’articolo 1 capoverso 4 si
+applica dal 2009.88
+
+Art. 133
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200786
+Data dell’entrata in vigore: 1° gennaio 200789
 
-86
+87
 
+88
+
+89
+
+Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale
+dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213;
+FF 2006 2849).
+Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale
+dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213;
+FF 2006 2849).
 Art. 1 lett. a dell’O del 1° mar. 2006 (RU 2006 1069).
 
 41
@@ -2845,9 +2867,9 @@ Allegato
 (art. 131 cpv. 2)
 
 Modifica del diritto vigente
-…87
+…90
 
-87
+90
 
 42
 
