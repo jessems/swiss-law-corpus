@@ -5,17 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/737"
 title: "Loi fédérale du 19 décembre 2008 sur le transport de marchandises par des entreprises de chemin de fer, de transport à câbles ou de navigation (Loi sur le transport de marchandises, LTM)"
 short: "LTM"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/737/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-737-20100101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/737/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-737-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 742.41
 Loi fédérale
 sur le transport de marchandises par des entreprises
-de chemin de fer, de transport à câbles ou de navigation∗
+de chemin de fer, de transport à câbles ou de navigation
 (Loi sur le transport de marchandises, LTM)
-du 19 décembre 2008 (Etat le 1er janvier 2010)
+du 19 décembre 2008 (Etat le 1er juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 87 et 122 de la Constitution1,
@@ -54,7 +54,7 @@ n’en dispose autrement.
 accords internationaux n’en disposent autrement.
 
 RO 2009 6019
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -113,7 +113,7 @@ buer à des investissements au moyen d’aides financières ou de prêts sans in
 4 Les dispositions de la loi du 20 mars 2009 sur le transport de voyageurs8 concer-
 
 nant l’établissement des comptes s’appliquent par analogie, pour autant que le
-Conseil fédéral les déclare applicables. 9
+Conseil fédéral les déclare applicables.9
 Art. 5
 
 Transport de marchandises dangereuses
@@ -159,19 +159,7 @@ Responsabilité extracontractuelle
 
 Les art. 40b à 40f LCdF10 s’appliquent à la responsabilité extracontractuelle des
 entreprises.
-Art. 8
-
-Obligations du détenteur du véhicule
-
-1 Quiconque est inscrit comme détenteur dans le registre des véhicules admis au sens
-
-de l’art. 17a LCdF11 est responsable de l’entretien du véhicule et doit veiller à ce
-qu’il soit muni d’une marque d’identification univoque. Le Conseil fédéral règle
-cette identification.
-2 Si aucun détenteur n’est inscrit dans le registre, les obligations incombent à la
-
-personne qui, comme ayant droit, utilise durablement à des fins commerciales le
-véhicule en tant que moyen de transport, ou au propriétaire du véhicule.
+Art. 811
 
 Section 2
 
@@ -200,12 +188,22 @@ Contrat de transport
 
 une marchandise à destination et à la remettre au destinataire.
 2 Le contrat de transport ne nécessite aucune forme particulière pour être valable.
+3 Dans le cadre du transport national et international, le contrat de transport est, pour
+
+le reste, régi par l’appendice B (règles uniformes concernant les contrats de transport
+international ferroviaire des marchandises – CIM) de la Convention relative aux
+transports internationaux ferroviaires (COTIF) du 9 mai 1980 dans la version du
+protocole de modification du 3 juin 199913.
+
 10
 11
 12
+13
 
 RS 742.101
-RS 742.101
+Abrogé par le ch. I 5 de la LF du 16 mars 2012 sur la deuxième partie de la réforme des
+chemins de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+RS 0.742.403.12
 RS 0.742.403.12
 
 3
@@ -214,12 +212,6 @@ RS 0.742.403.12
 
 Chemins de fer
 
-3 Dans le cadre du transport national et international, le contrat de transport est, pour
-
-le reste, régi par l’appendice B (règles uniformes concernant les contrats de transport
-international ferroviaire des marchandises – CIM) de la Convention relative aux
-transports internationaux ferroviaires (COTIF) du 9 mai 1980 dans la version du
-protocole de modification du 3 juin 199913.
 4 Le Conseil fédéral peut édicter des dispositions dérogatoires pour le transport
 
 national.
@@ -266,12 +258,6 @@ Poursuite d’office
 
 Les actes punissables en vertu du code pénal14 sont poursuivis d’office s’ils ont été
 commis contre les personnes suivantes durant l’exercice de leurs fonctions:
-
-13
-14
-
-4
-
 a.
 
 l’employé d’une entreprise au sens de l’art. 1, al. 1;
@@ -280,20 +266,24 @@ b.
 
 quiconque s’est vu confier une tâche à la place d’un employé visé à la let. a.
 
-RS 0.742.403.12
-RS 311.0
-
-Loi sur le transport de marchandises
-
 Art. 16
-
-742.41
 
 Compétence
 
 1 La poursuite et le jugement des infractions visées dans la présente section relèvent
 
 de la compétence des cantons.
+
+14
+
+4
+
+RS 311.0
+
+Loi sur le transport de marchandises
+
+742.41
+
 2 Après leur promulgation, les jugements et les ordonnances de non-lieu sont com-
 
 muniqués sans délai, intégralement et gratuitement, au Ministère Public de la Confédération à l’intention du Conseil fédéral.
@@ -314,11 +304,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er janvier 201015
+Date de l’entrée en vigueur: 1er janvier 201015
 
 15
 
-ACF du 4 nov. 2009 (RO 2009 6023).
+ACF du 4 nov. 2009
 
 5
 
