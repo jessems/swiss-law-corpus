@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/786"
 title: "Ordinanza del 26 ottobre 2011 sulla protezione dei dati personali del personale federale (OPDPers)"
 short: "OPDPers"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20120101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,12 @@ del personale federale
 172.220.111.4
 
 (OPDPers)
-del 26 ottobre 2011 (Stato 1° gennaio 2012)
+del 26 ottobre 2011 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
-visti gli articoli 27 capoverso 2, 27a capoverso 6 e 27c capoverso 7 della legge del
-24 marzo 20001 sul personale federale (LPers),
+visti gli articoli 27 capoverso 2, 27a capoverso 6, 27c capoverso 7, 27d capoverso 6
+e 28 capoverso 1quater della legge del 24 marzo 20001 sul personale federale
+(LPers),2
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -32,12 +33,12 @@ Oggetto e campo d’applicazione
 
 1 La presente ordinanza disciplina il trattamento dei dati personali dei candidati,
 
-degli impiegati e degli ex dipendenti dell’Amministrazione federale di cui all’articolo 1 capoversi 1 e 2 lettere a e d dell’ordinanza del 3 luglio 20012 sul personale
+degli impiegati e degli ex dipendenti dell’Amministrazione federale di cui all’articolo 1 capoversi 1 e 2 lettere a e d dell’ordinanza del 3 luglio 20013 sul personale
 federale.
 2 Il
 
 trattamento dei dati raccolti nel quadro dei controlli di sicurezza è retto
-dall’ordinanza del 4 marzo 20113 sui controlli di sicurezza relativi alle persone.
+dall’ordinanza del 4 marzo 20114 sui controlli di sicurezza relativi alle persone.
 
 Art. 2
 
@@ -56,8 +57,11 @@ RU 2011 5589
 1
 RS 172.220.1
 2
-RS 172.220.111.3
+Nuovo testo giusta il n. I dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1617).
 3
+RS 172.220.111.3
+4
 RS 120.4
 
 1
@@ -76,11 +80,11 @@ Sicurezza dei dati
 
 a.
 
-dall’ordinanza del 14 giugno 19934 relativa alla legge federale sulla protezione dei dati (OLPD);
+dall’ordinanza del 14 giugno 19935 relativa alla legge federale sulla protezione dei dati (OLPD);
 
 b.
 
-dagli articoli 8 e 9 dell’ordinanza del 26 settembre 20035 sull’informatica
+dagli articoli 8 e 9 dell’ordinanza del 26 settembre 20036 sull’informatica
 nell’Amministrazione federale; e
 
 c.
@@ -105,7 +109,7 @@ Diritto d’accesso ai dati, alla loro rettifica e alla loro cancellazione
 alla cancellazione dei dati presso il competente servizio del personale o centro di
 prestazione di servizi in materia di personale, la Consulenza sociale del personale
 dell’Amministrazione federale (CSPers) o il servizio medico. Sono fatti salvi gli
-articoli 22, 35 e 39.
+articoli 22, 35 e 38.7
 2 I dati inesatti sono rettificati d’ufficio.
 
 Sezione 3: Comunicazione di dati
@@ -117,22 +121,27 @@ Pubblicazione
 
 informati della prevista pubblicazione dei loro dati relativi all’attività professionale
 in Intranet, in un organo di pubblicazione interno o su un albo.
-2 L’informazione indica la natura della pubblicazione prevista e menziona che gli
-impiegati che si oppongono alla pubblicazione possono segnalarlo per scritto in
-qualsiasi momento.
 
-4
 5
+6
+
+7
 
 2
 
 RS 235.11
-RS 172.010.58
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
+art. 29 cpv 1]. Vedi ora l’O del 9 dic. 2011 concernente l’informatica e la telecomunicazione nell’Amministrazione federale, in vigore dal 1° gan. 2012 (RS 172.010.58).
+Nuovo testo giusta il n. I dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1617).
 
 Protezione dei dati personali
 
 172.220.111.4
 
+2 L’informazione indica la natura della pubblicazione prevista e menziona che gli
+impiegati che si oppongono alla pubblicazione possono segnalarlo per scritto in
+qualsiasi momento.
 3 La pubblicazione di dati personali degni di particolare protezione necessita del
 
 consenso scritto della persona interessata.
@@ -193,6 +202,12 @@ f.
 
 sviluppo del personale per la pianificazione della carriera e dello sviluppo;
 
+3
+
+172.220.111.4
+
+Personale federale
+
 g.
 
 gestione delle indennità per la pianificazione e la determinazione della retribuzione;
@@ -200,12 +215,6 @@ gestione delle indennità per la pianificazione e la determinazione della retrib
 h.
 
 gestione degli eventi per l’amministrazione di manifestazioni e corsi;
-
-3
-
-172.220.111.4
-
-Personale federale
 
 i.
 
@@ -253,7 +262,7 @@ il sistema d’informazione poggia su una base legale;
 b.
 
 il sistema d’informazione è stato notificato all’Incaricato federale della protezione dei dati e della trasparenza, ad eccezione delle collezioni di dati di
-cui all’articolo 18 OLPD6;
+cui all’articolo 18 OLPD8;
 
 c.
 
@@ -265,15 +274,8 @@ dei dati.
 
 colare protezione dei loro impiegati ai fini dell’amministrazione del personale nel
 loro ambito.
-Art. 12
 
-Trasferimento del diritto d’accesso ai dati
-
-Quando un impiegato cambia unità all’interno dell’Amministrazione federale, il
-diritto d’accesso ai dati di BV PLUS che lo riguardano è soppresso per l’unità di
-provenienza e trasferito alla nuova unità, ad eccezione dei dati di cui all’articolo 27a
-capoverso 3 lettera g LPers.
-6
+8
 
 4
 
@@ -281,9 +283,17 @@ RS 235.11
 
 Protezione dei dati personali
 
-Art. 13
+Art. 12
 
 172.220.111.4
+
+Trasferimento del diritto d’accesso ai dati
+
+Quando un impiegato cambia unità all’interno dell’Amministrazione federale, il
+diritto d’accesso ai dati di BV PLUS che lo riguardano è soppresso per l’unità di
+provenienza e trasferito alla nuova unità, ad eccezione dei dati di cui all’articolo 27a
+capoverso 3 lettera g LPers.
+Art. 13
 
 Conservazione
 
@@ -325,7 +335,13 @@ Trattamento dei dati
 I servizi del personale, i centri di prestazione di servizi in materia di personale e le
 persone responsabili della selezione dei candidati trattano nel loro ambito i dossier
 dei candidati.
+
+5
+
+172.220.111.4
 Art. 18
+
+Personale federale
 
 Informazione sui test della personalità
 
@@ -342,12 +358,6 @@ l’utilizzazione dei risultati dei test; e
 c.
 
 la cerchia di persone che viene informata di questi risultati.
-
-5
-
-172.220.111.4
-
-Personale federale
 
 Sezione 2: Sistema d’informazione per i dossier di candidatura
 Art. 19
@@ -392,7 +402,13 @@ Verbalizzazione
 lizzati.
 2 I verbali sono conservati per due anni dall’UFPER.
 
+6
+
+Protezione dei dati personali
+
 Art. 24
+
+172.220.111.4
 
 Responsabilità
 
@@ -401,14 +417,7 @@ Responsabilità
 
 salva la responsabilità dei dipartimenti per i propri centri di prestazione di servizi in
 materia di personale.
-
-6
-
-Protezione dei dati personali
-
 Art. 25
-
-172.220.111.4
 
 Distruzione dei dati
 
@@ -450,6 +459,12 @@ lungo se una controversia concernente pretese derivanti dal rapporto di lavoro l
 giustifica. In un simile caso sono conservati al più tardi fino alla conclusione della
 procedura e poi distrutti.
 
+7
+
+172.220.111.4
+
+Personale federale
+
 Sezione 2: Sistema d’informazione per gli atti del personale
 Art. 29
 
@@ -458,13 +473,7 @@ Scopo
 Il sistema d’informazione per gli atti del personale dell’Amministrazione federale
 (atti del personale BV) serve ad amministrare, gestire e archiviare elettronicamente i
 dati personali degli impiegati.
-
-7
-
-172.220.111.4
 Art. 30
-
-Personale federale
 
 Sistema d’informazione per gli atti del personale
 dell’Aggruppamento Difesa
@@ -475,7 +484,7 @@ sport gestisce un proprio sistema d’informazione per gli atti del personale
 dell’Aggruppamento Difesa.
 2 Questo sistema è disciplinato negli articoli 34a–34f dell’ordinanza del 16 dicembre
 
-20097 sui sistemi d’informazione militari.
+20099 sui sistemi d’informazione militari.
 Art. 31
 
 Dati ripresi da BV PLUS
@@ -513,14 +522,7 @@ salva la responsabilità dei dipartimenti per i propri centri di prestazione di 
 materia di personale. I servizi responsabili badano all’esattezza dei dati.
 3 L’UFIT è responsabile della gestione tecnica del sistema atti del personale BV.
 
-Art. 35
-
-Diritto d’accesso
-
-I servizi del personale consentono un accesso limitato nel tempo ai dati del sistema
-atti del personale BV agli impiegati che chiedono di consultare i propri atti.
-
-7
+9
 
 8
 
@@ -528,45 +530,121 @@ RS 510.911
 
 Protezione dei dati personali
 
+Art. 35
+
 172.220.111.4
 
-Capitolo 5:
-Fascicoli della Consulenza sociale del personale dell’Amministrazione
-federale
-Art. 36
-1 La CSPers tratta i dati necessari all’adempimento dei propri compiti, in particolare
+Diritto d’accesso
 
-i dati concernenti la situazione finanziaria e familiare degli impiegati.
-2 I fascicoli concernenti le misure d’assistenza sociale sono conservati presso la
+I servizi del personale consentono un accesso limitato nel tempo ai dati del sistema
+atti del personale BV agli impiegati che chiedono di consultare i propri atti.
+
+Capitolo 5:10
+Fascicoli della Consulenza sociale del personale
+dell’Amministrazione federale
+Sezione 1: Disposizioni generali
+Art. 36
+
+Contenuto
+
+I dati contenuti nei fascicoli della CSPers figurano nell’allegato 4.
+Art. 36a
+
+Conservazione e distruzione
+
+1 Dopo la conclusione dei casi, i dati dei fascicoli sono conservati presso la CSPers.
+2 Il termine di conservazione dei dati è di cinque anni per:
+
+a.
+
+consigliare e sostenere nell’ambito lavorativo, sociale, della salute e delle
+finanze;
+
+b.
+
+la gestione dei casi (Case Management).
+
+3 Esso è di dieci anni per:
+
+a.
+
+consigliare e sostenere nell’ambito della gestione dei redditi e della regolazione dei debiti;
+
+b.
+
+decidere in merito alle domande di prestazioni previste dall’ordinanza del
+18 dicembre 200211 concernente il fondo di soccorso del personale federale;
+
+c.
+
+attribuire i fondi per l’integrazione professionale dei disabili nell’Amministrazione federale.
+
+4 Le richieste di attribuzione dei fondi secondo il capoverso 3 lettera c sono conser-
+
+vate presso l’UFPER per dieci anni dopo la conclusione dell’attribuzione dei fondi.
+5 Allo scadere del termine di conservazione dei dati, si propone all’Archivio federale
+
+di custodirli. I dati considerati senza valore archivistico dall’Archivio federale sono
+distrutti.
+
+10
+11
+
+Nuovo testo giusta il n. I dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1617).
+RS 172.222.023
+
+9
+
+172.220.111.4
+
+Personale federale
+
+Sezione 2: Sistema d’informazione della CSPers
+Art. 36b
+
+Scopo
+
+Il sistema d’informazione della CSPers serve ad amministrare, gestire e archiviare
+elettronicamente i dati delle persone che le si rivolgono.
+Art. 36c
+
+Diritti d’accesso
+
+La CSPers assegna alle persone e ai servizi di cui all’articolo 27d capoverso 4 LPers,
+in singoli casi, un diritto d’accesso limitato nel tempo e nel contenuto.
+Art. 36d
+
+Verbalizzazione
+
+1 Gli accessi e le modifiche nel sistema d’informazione della CSPers sono costante-
+
+mente verbalizzati.
+2 I verbali sono conservati per due anni dall’UFIT.
+
+Art. 36e
+
+Responsabilità
+
+1 La CSPers è responsabile del sistema d’informazione della CSPers.
+2 L’UFIT è responsabile della gestione tecnica del sistema d’informazione della
 
 CSPers.
-3 Essi sono conservati per cinque anni dopo l’attuazione delle misure e poi distrutti.
 
-Capitolo 6: Dati relativi alla salute
+Capitolo 6:12 Dati relativi alla salute
+Sezione 1: Disposizioni generali
 Art. 37
 
 Contenuto dei documenti medici
 
-I documenti medici comprendono il questionario d’assunzione, i rapporti e i certificati medici, gli accertamenti medici del servizio medico nonché la valutazione del
-rischio d’invalidità e di morbilità necessari a valutare l’attitudine dei candidati al
-momento dell’assunzione e degli impiegati nel corso del rapporto di lavoro.
+I documenti medici possono contenere in particolare i dati menzionati nell’allegato 5.
 Art. 38
-
-Trattamento dei dati
-
-1 I documenti medici sono tenuti su supporto cartaceo. Taluni dati, quali il nome
-
-dell’impiegato e la diagnosi, possono essere trattati in un sistema d’informazione a
-fini di fatturazione o di allestimento di statistiche.
-2 Il sistema d’informazione dei dati medici deve rimanere un sistema chiuso.
-
-Art. 39
 
 Diritto d’accesso
 
 Se ritiene che le informazioni contenute nei documenti medici possano essere pregiudizievoli per l’impiegato, il servizio medico può comunicare i dati a un medico di
 fiducia designato dall’impiegato.
-Art. 40
+Art. 39
 
 Comunicazione di dati a terzi
 
@@ -574,26 +652,79 @@ Comunicazione di dati a terzi
 
 comunicate al servizio del personale. Il contenuto dei documenti medici è comunicato al servizio del personale o a terzi soltanto se l’impiegato ha dato previamente il
 suo consenso scritto.
+12
+
+10
+
+Nuovo testo giusta il n. I dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1617).
+
+Protezione dei dati personali
+
+172.220.111.4
+
 2 Se l’impiegato non dà il suo consenso, il servizio giuridico dell’UFPER può auto-
 
 rizzare il servizio medico a trasmettere dati relativi alla salute o documenti medici ai
 servizi interessati (art. 28 cpv. 3 e 4 LPers).
-
-9
-
-172.220.111.4
-Art. 41
-
-Personale federale
+Art. 40
 
 Conservazione
 
 1 I documenti medici dei candidati e degli impiegati sono conservati presso il servi-
 
-zio medico designato dal Dipartimento federale delle finanze.
-2 Essi sono conservati per i 40 anni seguenti la cessazione del rapporto di lavoro.
+zio medico.
+2 I documenti medici degli impiegati sono conservati per i 40 anni seguenti la cessa-
 
-Allo scadere di questo termine, sono distrutti.
+zione del rapporto di lavoro.
+3 I documenti medici dei candidati che non sono stati assunti sono conservati per
+
+dieci anni.
+4 Le unità amministrative informano il servizio medico sulla cessazione del rapporto
+
+di lavoro degli impiegati e sulla non assunzione di candidati.
+5 Allo scadere del termine di conservazione dei dati, si propone all’Archivio federale
+
+di custodirli. I dati considerati senza valore archivistico dall’Archivio federale sono
+distrutti.
+
+Sezione 2: Sistema d’informazione del servizio medico
+Art. 41
+
+Scopo
+
+Il sistema d’informazione del servizio medico serve ad amministrare, gestire e
+archiviare elettronicamente i documenti medici degli impiegati e dei candidati.
+Art. 41a
+
+Diritti d’accesso
+
+Il servizio medico assegna ai suoi collaboratori a seconda della loro funzione e del
+loro ruolo nell’applicazione, in singoli casi, un diritto d’accesso limitato nel tempo e
+nel contenuto.
+Art. 41b
+
+Verbalizzazione
+
+1 Gli accessi e le modifiche nel sistema informatico del servizio medico sono costan-
+
+temente verbalizzati.
+2 I verbali sono conservati per due anni dal servizio medico.
+
+Art. 41c
+
+Responsabilità
+
+1 Il servizio medico è responsabile del sistema informatico del servizio medico.
+2 La divisione Informatica del proprietario del servizio medico è responsabile della
+
+gestione tecnica del sistema informatico del servizio medico e adotta misure organizzative e tecniche atte a garantire la sicurezza dei dati personali.
+
+11
+
+172.220.111.4
+
+Personale federale
 
 Capitolo 7: Disposizioni finali
 Art. 42
@@ -602,9 +733,10 @@ Abrogazione e modifica del diritto vigente
 
 1 L’ordinanza
 
-del 3 luglio 20018 concernente la protezione dei dati personali
+del 3 luglio 200113 concernente la protezione dei dati personali
 nell’Amministrazione federale è abrogata.
-2 ... 9
+
+2 ... 14
 
 Art. 43
 
@@ -612,10 +744,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-8
-9
+13
+14
 
-10
+12
 
 [RU 2001 2251, 2009 5101 art. 17]
 La mod. può essere consultata alla RU 2011 5589.
@@ -624,7 +756,7 @@ La mod. può essere consultata alla RU 2011 5589.
 
 Protezione dei dati personali
 
-Allegato 1
+Allegato 115
 (art. 8 e 10 cpv. 4)
 
 BV PLUS
@@ -641,7 +773,12 @@ M2)
 M3)
 M
 S
-G
+
+Mutazione solo su mandato scritto UA
+Mutazione solo per emergenze aziendali
+Mutazione solo mediante portale RU
+Mutazione
+Lettura
 
 A
 B
@@ -654,16 +791,24 @@ E
 3
 4
 5
+
+Gestione del personale
+Controlling/Approvazione
+Revisioni
+Controlling
+Sostegno della gestione
+
+G
+
+Approvazione
+
 6
 
-11
+Servizio tecnico
 
-Mutazione solo su mandato scritto UA
-Mutazione solo per emergenze aziendali
-Mutazione solo mediante portale RU
-Mutazione
-Lettura
-Approvazione
+15
+
+13
 
 Intera Amministrazione federale
 Più settori contabili su mandato
@@ -672,23 +817,95 @@ Propri dati
 Propri dati e dati dei collaboratori
 subordinati
 
-Gestione del personale
-Controlling/Approvazione
-Revisioni (limitate nel tempo)
-Controlling
-Sostegno della gestione
-Servizio tecnico
+Nuovo testo giusta il n. II cpv. 1 dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1617).
 
 172.220.111.4
+
+14
+
+3
+A
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+3
+A
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+Servizi delle finanze
+
+Servizi del personale
+
+S
+
+Superiori
 
 M2)
 6
 A
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
 
-3
+Revisori
+
+CDF
+
+S
+M1)
+5
 A
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
 
-Azioni in materia di personale
+Collaboratori
+
+Solo via portale
+Solo lettura
+Mutazione
+Scopo
+Portata
+Misure in materia di personale
 Attribuzione organizzativa
 Dati personali
 Stato del conteggio
@@ -700,73 +917,6 @@ Retribuzione di base
 Relazioni bancarie
 Versamenti esterni
 Retribuzione e deduzioni ricorrenti
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-12
-
-S
-
-Servizi delle finanze
-
-Servizi del personale
-
-S
-
-Superiori
-
-M1)
-5
-A
-
-Collaboratori
-
-Solo via portale
-Solo lettura
-Mutazione
-Scopo
-Portata
-
-Revisori
-
-CDF
 
 UFIT-CCSAP (supporto)
 
@@ -784,15 +934,13 @@ S, G, M3)
 
 1
 D
+S
+S
+M3)
+M3)
 
 1, 2
 E
-
-S
-S
-M3)
-M3)
-
 S
 S
 M3)
@@ -810,44 +958,25 @@ S
 S
 
 S
-
-3
-A
-
 M
 1
 B
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
 
 M
 1
 C
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
 M
 M
 M
@@ -865,15 +994,8 @@ M
 C
 S
 
-13
+15
 
-S
-
-S
-
-S
-S
-S
 S
 
 S
@@ -903,7 +1025,7 @@ M
 M
 M
 M
-EDA
+DFAE
 M
 M
 M
@@ -946,6 +1068,19 @@ M1)
 M1)
 M1)
 
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 S
 S
 S
@@ -977,7 +1112,7 @@ UFIT-CCSAP (supporto)
 
 Pagamenti complementari
 Elementi del contratto
-Gestione delle trasferte
+Privilegi concernenti i viaggi
 Osservanza dei termini
 Famiglia / persona di riferimento
 Formazione
@@ -986,9 +1121,9 @@ Qualifiche
 Valutazioni
 Ripartizione dei costi
 Procure
-Dati interni
+Dati interni all’azienda
 Statistiche
-Funzioni interne
+Funzioni aziendali
 Istruzioni
 Assicurazione sociale svizzera
 Assicurazioni
@@ -1031,7 +1166,7 @@ S
 
 172.220.111.4
 
-14
+16
 
 Revisori
 
@@ -1161,7 +1296,7 @@ Indicazioni sulla data
 Prestiti / mutui
 Statuto di dimora
 Informazione rilevazione presenze
-Adesioni
+Affiliazioni
 Versamenti di prestiti / mutui
 Servizio militare / civile
 Compensazione diritti al congedo
@@ -1169,7 +1304,7 @@ Comunicazione
 Messaggi
 Dati base Cassa pensioni
 Valori individuali Cassa pensioni
-Azioni complementari
+Misure complementari
 Valori default foglio del tempo di lavoro
 Occupazione accessoria
 
@@ -1205,104 +1340,52 @@ S
 
 172.220.111.4
 
-15
-
-Revisori
-
-Centri di prestazione di servizi
-
-Servizi del personale
-
-M2)
-
-S
-
-S
-
-M
-
-M
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-S
-S
-S
-S
-
-S
-S
-S
-S
-
-S
-S
-S
-S
-S
-S
-
-S
-S
-S
-S
-S
-S
-
-M
-M
-M
-M
-S
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-M
-S
-M
-M
-M
-M
-M
-M
-
-M1)
-M1)
+17
 
 M2)
 M2)
 
 S
 S
+
+M
+
+M
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+M
+M
+M
+M
+S
+M
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+S
+M
+M
+M
+M
+M
+M
 
 S
 S
@@ -1315,11 +1398,63 @@ M
 
 Superiori
 
-CDF
+M1)
+M1)
+
+S
+
+Collaboratori
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
+Servizi del personale
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+Centri di prestazione di servizi
+
+M2)
+
+Revisori
 
 M1)
 
-Collaboratori
+CDF
 
 UFIT-CCSAP (supporto)
 
@@ -1329,16 +1464,16 @@ Informazione sulla trasmissione di dati
 Indennità di residenza Ufficio
 Pianificazione costi del personale
 Spese di formazione e perfezionamento Svizzera
-Oggetto (Unità organizzativa, posti in organico)
+Oggetto (Unità organizzativa, posto in organico)
 Oggetto (posto)
 Collegamento
-Descrizione verbale (Unità organizzativa, posti in organico)
-Stato maggiore (Unità organizzativa, posti in organico)
+Descrizione verbale (Unità organizzativa, posto in organico)
+Stato maggiore (Unità organizzativa, posto in organico)
 Pagamento teorico
 Vacante
-Caratteristiche contabilizzazione (Unità organizzativa, posti in
+Caratteristiche contabilizzazione (Unità organizzativa, posto in
 organico)
-Tempo di lavoro (Unità organizzativa, posti in organico)
+Tempo di lavoro (Unità organizzativa, posto in organico)
 Gruppo / cerchia di collaboratori
 
 UFPER-CCRU (supporto)
@@ -1369,10 +1504,27 @@ S
 
 172.220.111.4
 
-16
+18
 
 S
 S
+S
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
 S
 
 M
@@ -1397,85 +1549,79 @@ S
 Superiori
 
 S
-S
-S
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-S
 
 Collaboratori
 
 S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 
 Servizi delle finanze
 
-S
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
 
 Servizi del personale
 
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
+CDF
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
 
 Revisori
 
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-CDF
-
 UFIT-CCSAP (supporto)
 
-Ripartizione dei costi (Unità organizzativa, posti in organico)
+Ripartizione dei costi (Unità organizzativa, posto in organico)
 Indirizzi (Unità organizzativa)
 Categoria di personale
 Assenze
 Presenze
-Reperibilità
+Disponibilità
 Monte ore assenze
 Monte ore presenze
-Giustificativi controprestazione
+Giustificativi retribuzione
 Eventi tempo
 Default trasferimento tempo
 Correzione monte ore
@@ -1542,7 +1688,7 @@ Lettera di motivazione
 Curriculum vitae
 Attestati, diplomi, referenze e altri documenti
 
-17
+19
 
 172.220.111.4
 
@@ -1668,7 +1814,7 @@ Valutazione dell’idoneità medica
 
 Certificati medici
 
-18
+20
 
 Protezione dei dati personali
 
@@ -1762,10 +1908,149 @@ Formalità del passaggio
 
 Determinate categorie di personale
 
-19
+21
 
 172.220.111.4
 
-20
+Personale federale
+
+Allegato 416
+(art. 36)
+
+Dati dei fascicoli della CSPers
+1
+
+Dati di base
+
+1.1
+
+Dati personali
+
+1. 2
+
+Relazioni
+
+1. 3
+
+Rapporto di lavoro
+
+1. 4
+
+Rendite
+
+1.5
+
+Settori della consulenza
+
+2
+
+Dati dei casi
+
+2.1
+
+Diario
+
+2.2
+
+Analisi della situazione
+
+2.3
+
+Dati di base Gestione dei casi (Case Management)
+
+2.4
+
+Piano d’integrazione (compresa la valutazione nel quadro della gestione dei
+casi (Case Management) CSPers)
+
+2.5
+
+Continuazione del pagamento dello stipendio/incapacità lavorativa
+
+2.6
+
+Attribuzione dei fondi per l’integrazione professionale
+
+2.7
+
+Domanda al fondo di soccorso del personale federale
+
+16
+
+22
+
+Introdotto dal n. II cpv. 2 dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1617).
+
+Protezione dei dati personali
+
+172.220.111.4
+Allegato 517
+(art. 37)
+
+Dati dei documenti medici
+1.
+
+Dati di base
+
+1.1
+
+Dati personali (cognome, nome, data di nascita, numero AVS, professione,
+qualifica, funzione, superiore ecc.)
+
+1.2
+
+Medici, ospedali
+
+1.3
+
+Categorie professionali
+
+1.4
+
+Servizi e luoghi di servizi
+
+1.5
+
+Assunzione dei costi
+
+2.
+
+Casi concreti
+
+2.1
+
+Corrispondenza (servizi, rapporti medici, collaboratori o i loro rappresentanti come avvocato, sindacato ecc.)
+
+2.2
+
+Registrazione delle prestazioni
+
+2.3
+
+Fissazione dei termini
+
+2.4
+
+Risultati delle analisi
+
+2.5
+
+Diagnosi
+
+2.6
+
+Idoneità medica
+
+17
+
+Introdotto dal n. II cpv. 2 dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1617).
+
+23
+
+172.220.111.4
+
+24
 
 Personale federale
