@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130601-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juni 2013)
+vom 4. April 2007 (Stand am 1. Juli 2013)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -676,7 +676,6 @@ Tiere der Schweinegattung, lebend
 Zugeschnittene Rindsbinden, ausge30 99 beint, frisch oder gekühlt
 0202.
 Zugeschnittene Rindsbinden, ausge30 99 beint, gefroren
-
 14
 
 15
@@ -732,7 +731,8 @@ der V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 201
 (AS 2012 5419), vom 28. Nov. 2012 (AS 2012 6799), der V des EFD vom 9. Nov. 2012
 (AS 2012 6289), der V der OZD vom 19. Dez. 2012 (AS 2013 25), vom 25. Jan. 2013
 (AS 2013 393), vom 25. März 2013 (AS 2013 941), vom 24. April 2013 (AS 2013 1251)
-und vom 24. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1539).
+und vom 24. Mai 2013 (AS 2013 1539) und vom 24. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 2063).
 SR 632.10 Anhang
 
 631.012
@@ -1025,7 +1025,8 @@ Hartweizen
 19 39 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflich10 00
+und gemäss Verwendungsverpflichtung verwendet werden.
+10 00
 20 90
 90 10
 90 29
@@ -1083,10 +1084,18 @@ Tarifnummer
 
 Warenbezeichnung
 
+Verwendung
+
 1001.
 
-tung verwendet werden.
 Weichweizen
+
+zur Herstellung von
+Quellmehl
+zur Herstellung von
+Kaffeesurrogaten
+zur Herstellung von
+Stärke
 
 1001.
 
@@ -1148,15 +1157,6 @@ Hirse
 Kanariensaat
 Fonio (Digitaria spp.)
 
-Verwendung
-
-zur Herstellung von
-Quellmehl
-zur Herstellung von
-Kaffeesurrogaten
-zur Herstellung von
-Stärke
-
 zur Herstellung, durch
 Extrusion, von aufgeblähten Paniermehlersatz oder Binde-/ Füllmaterial der
 Tarifnummer 1904.1090
@@ -1212,7 +1212,7 @@ frei
 1.50
 frei
 1.50
-1.––
+5.––
 
 631.012
 
@@ -1315,9 +1315,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-1.––
-2.––
-1.––
+5.––
+6.––
+5.––
 20.—
 20.—
 20.—
@@ -1534,7 +1534,7 @@ Zwecken
 40.—
 10.—
 ––.35
-7.20
+11.40
 10.—
 10.—
 10.—
