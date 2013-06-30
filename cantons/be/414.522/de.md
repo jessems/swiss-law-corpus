@@ -3,228 +3,127 @@ jurisdiction: "BE"
 number: "414.522"
 title: "Verordnung über die Entschädigungen für pfarramtliche Funktionen bei Stellvertretungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117959/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/253513/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21440"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-414.522
-10. September 2008
+Verordnung über die Entschädigungen für pfarramtliche Funktionen bei Stellvertretungen (Stellvertretungsentschädigungsverordnung, StEV)
 
-Verordnung
-über die Entschädigungen für pfarramtliche Funktionen bei
-Stellvertretungen (Stellvertretungsentschädigungsverordnung, StEV)
+vom 10.09.2008 (Stand 01.07.2013)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 80 Absatz 3 des Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen [BSG
-410.11] sowie Artikel 76 und Artikel 77 Absatz 1 des Personalgesetzes vom 16. September 2004 (PG)
-[BSG 153.01],
+
+gestützt auf Artikel 80 Absatz 3 des Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen[^1] sowie Artikel 76 und Artikel 77 Absatz 1 des Personalgesetzes vom 16. September 2004 (PG)[^2],
+
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
 
-Art. 1
-Grundsatz
-1 Der Kanton leistet für pfarramtliche Funktionen eine Entschädigung bei Stellvertretungen infolge
+###### Art. 1 Grundsatz
 
-Abwesenheit der Inhaberin oder des Inhabers einer vom Kanton besoldeten Pfarrstelle wegen Krankheit,
-Unfall, Militär-, Zivil- oder Zivilschutzdienst, Care-Team-Einsatz, Mutterschaftsurlaub, Urlaub als
-Treueprämie, unbezahlten Urlaubs oder Vakanz.
-2 Die Stellvertretungskosten für alle übrigen Abwesenheiten gehen zulasten der Kirchgemeinden.
-3 Die für evangelisch-reformierte Kirchgemeinden vom Kanton zu entschädigenden Stellvertretungen sind
+<sup>1</sup> Der Kanton leistet für pfarramtliche Funktionen eine Entschädigung bei Stellvertretungen infolge Abwesenheit der Inhaberin oder des Inhabers einer vom Kanton besoldeten Pfarrstelle wegen Krankheit, Unfall, Militär-, Zivil- oder Zivilschutzdienst, Care-Team-Einsatz, Mutterschaftsurlaub, Urlaub als Treueprämie, unbezahlten Urlaubs oder Vakanz.
 
-über das Regionalpfarramt zu organisieren.
-Art. 2
-Funktionsentschädigungen, Verweserschaft
-1 Leistet der Kanton Stellvertretungsentschädigungen nach Artikel 1 für eine Dauer von bis zu sechs
+<sup>2</sup> Die Stellvertretungskosten für alle übrigen Abwesenheiten gehen zulasten der Kirchgemeinden.
 
-Wochen, werden die Entschädigungen für die einzelnen Funktionen nach dem Anhang bestimmt.
-2 Dauert die Abwesenheit mindestens sieben zusammenhängende Wochen, kann eine Verweserschaft
+<sup>3</sup> Die für evangelisch-reformierte Kirchgemeinden vom Kanton zu entschädigenden Stellvertretungen sind über das Regionalpfarramt zu organisieren.
 
-errichtet werden. Deren Umfang wird auf der Grundlage des Stellenbeschriebs festgelegt.
-3 Art und Umfang der Stellvertretung bedürfen der Genehmigung der oder des Beauftragten für kirchliche
+###### Art. 2 Funktionsentschädigungen, Verweserschaft
 
-Angelegenheiten.
-Art. 3
-Entschädigung für Bereitschaftsdienst
-1 Der Kanton leistet eine Entschädigung für Bereitschaftsdienst für Kirchgemeinden mit nur einer oder
+<sup>1</sup> Leistet der Kanton Stellvertretungsentschädigungen nach Artikel 1 für eine Dauer von bis zu sechs Wochen, werden die Entschädigungen für die einzelnen Funktionen nach dem Anhang bestimmt.
 
-einem durch den Kanton besoldeten Pfarrerin oder Pfarrer.
-2 In Kirchgemeinden mit mehr als einer oder einem durch den Kanton besoldeten Pfarrerin oder Pfarrer ist
+<sup>2</sup> Dauert die Abwesenheit mindestens sieben zusammenhängende Wochen, kann eine Verweserschaft errichtet werden. Deren Umfang wird auf der Grundlage des Stellenbeschriebs festgelegt.
 
-der Bereitschaftsdienst innerhalb der Kirchgemeinde sicherzustellen, während die einzelnen
-Dienstleistungen gemäss Artikel 1 und Artikel 2 Absatz 1 abgerechnet werden können.
-Art. 4
-Abweichung
-In begründeten Einzelfällen kann die oder der Beauftragte für kirchliche Angelegenheiten Abweichungen
-von den Bestimmungen gemäss Artikel 2 und 3 bewilligen.
-Art. 5
-Spesenvergütungen
-1 Bei Benützung der öffentlichen Verkehrsmittel wird für die Reisekosten der Preis der Fahrkarte zweiter
+<sup>3</sup> Art und Umfang der Stellvertretung bedürfen der Genehmigung der oder des Beauftragten für kirchliche Angelegenheiten.
 
-Klasse bzw. der Fahrkarte erster Klasse mit Halbtaxabonnement vergütet.
-2 Bei Benützung des eigenen Motorfahrzeuges gelten die Ansätze gemäss dem Regierungsratsbeschluss
+###### Art. 3 \* Entschädigung für Bereitschaftsdienst
 
-über die Festsetzung der Gehälter, Entschädigungen und des Wertes der Naturalien für das
-Kantonspersonal. Dabei gilt:
-a
+<sup>1</sup> In Kirchgemeinden, die über weniger als 150 Pfarrstellenprozente für vom Kanton besoldete Pfarrerinnen und Pfarrer verfügen, leistet der Kanton eine Entschädigung für den Bereitschaftsdienst, sofern eine vom Kanton besoldete Pfarrerin oder ein vom Kanton besoldeter Pfarrer wegen eines Grundes nach Artikel 1 Absatz 1 abwesend ist.
 
-Im Berner Oberland werden für eine einfache Wegstrecke höchstens 90 Kilometer, im übrigen
-Kantonsgebiet höchstens 50 Kilometer entschädigt.
+<sup>2</sup> In Kirchgemeinden, die über 150 oder mehr Stellenprozente für vom Kanton besoldete Pfarrerinnen und Pfarrer verfügen, ist der Bereitschaftsdienst innerhalb der Kirchgemeinde sicherzustellen, während die einzelnen Dienstleistungen gemäss Artikel 1 und Artikel 2 Absatz 1 abgerechnet werden können.
 
-b
+###### Art. 4 Abweichung
 
-Für Dienstfahrten ist der kürzeste Weg zu berechnen, die Kilometerzahl für eine Dienstfahrt ist in
-der Abrechnung anzugeben.
+<sup>1</sup> In begründeten Einzelfällen kann die oder der Beauftragte für kirchliche Angelegenheiten Abweichungen von den Bestimmungen gemäss Artikel 2 und 3 bewilligen.
 
-3 Übernachtungen und Verpflegungen, die aus dienstlichen Gründen nötig sind, gehen zulasten der
+###### Art. 5 Spesenvergütungen
 
-Kirchgemeinde. Ausnahmen können durch die Beauftragte oder den Beauftragten für kirchliche
-Angelegenheiten im Rahmen der vom Regierungsrat für das Kantonspersonal festgesetzten Ansätze
-bewilligt werden.
-Art. 6
-Anspruchsberechtigung
-1 Anspruch auf eine Stellvertretungsentschädigung gemäss dieser Verordnung haben Personen, die
+<sup>1</sup> Bei Benützung der öffentlichen Verkehrsmittel wird für die Reisekosten der Preis der Fahrkarte zweiter Klasse bzw. der Fahrkarte erster Klasse mit Halbtaxabonnement vergütet.
 
-a
+<sup>2</sup> Bei Benützung des eigenen Motorfahrzeuges gelten die Ansätze gemäss dem Regierungsratsbeschluss über die Festsetzung der Gehälter, Entschädigungen und des Wertes der Naturalien für das Kantonspersonal. Dabei gilt:
 
-für theologische Aufgaben von der kirchlichen Oberbehörde zur Übernahme entsprechender
-Funktionen ermächtigt worden sind oder
+- a Im Berner Oberland werden für eine einfache Wegstrecke höchstens 90 Kilometer, im übrigen Kantonsgebiet höchstens 50 Kilometer entschädigt.
+- b Für Dienstfahrten ist der kürzeste Weg zu berechnen, die Kilometerzahl für eine Dienstfahrt ist in der Abrechnung anzugeben.
 
-b
+<sup>3</sup> Übernachtungen und Verpflegungen, die aus dienstlichen Gründen nötig sind, gehen zulasten der Kirchgemeinde. Ausnahmen können durch die Beauftragte oder den Beauftragten für kirchliche Angelegenheiten im Rahmen der vom Regierungsrat für das Kantonspersonal festgesetzten Ansätze bewilligt werden.
 
-für administrative Aufgaben über eine genügende Ausbildung verfügen.
+###### Art. 6 Anspruchsberechtigung
 
-2 Ausnahmen können auf begründetes Gesuch hin bewilligt werden.
-3 Anspruch auf Entschädigung für Bereitschaftsdienst gemäss Artikel 3 haben nur Personen ohne feste
+<sup>1</sup> Anspruch auf eine Stellvertretungsentschädigung gemäss dieser Verordnung haben Personen, die
 
-Anstellung oder mit einem Beschäftigungsgrad von unter hundert Prozent. Keinen Anspruch auf
-Entschädigung für Bereitschaftsdienst haben Pfarrerinnen und Pfarrer, die in der gleichen Kirchgemeinde
-eine Anstellung haben.
-Art. 7
-Abrechnungen
-1 Durch den Kanton zu entschädigende Stellvertretungen sind monatlich unter Angabe der Gründe mit der
+- a für theologische Aufgaben von der kirchlichen Oberbehörde zur Übernahme entsprechender Funktionen ermächtigt worden sind oder
+- b für administrative Aufgaben über eine genügende Ausbildung verfügen.
 
-oder dem Beauftragten für kirchliche Angelegenheiten abzurechnen. Diese oder dieser veranlasst die
-Auszahlung nach Überprüfung der in der Regel durch das zuständige Regionalpfarramt bzw. durch die
-zuständige Dekanatsleitung visierten Abrechnungen.
-2 Falls eine krankheits- oder unfallbedingte Abwesenheit länger als fünf Tage dauert, ist der oder dem
+<sup>2</sup> Ausnahmen können auf begründetes Gesuch hin bewilligt werden.
 
-Beauftragten für kirchliche Angelegenheiten ein Arztzeugnis zuzustellen.
-3 Vom Kanton besoldete Stelleninhaberinnen und Stelleninhaber stellen die Soldmeldekarte für
+<sup>3</sup> Anspruch auf Entschädigung für Bereitschaftsdienst gemäss Artikel 3 haben nur Personen ohne feste Anstellung oder mit einem Beschäftigungsgrad von unter hundert Prozent. Keinen Anspruch auf Entschädigung für Bereitschaftsdienst haben Pfarrerinnen und Pfarrer, die in der gleichen Kirchgemeinde eine Anstellung haben.
 
-geleisteten Militär-, Zivil- oder Zivilschutzdienst oder Care-Team-Einsatz der oder dem Beauftragten für
-kirchliche Angelegenheiten zu, auch wenn der Kanton keine Stellvertretungsentschädigung zu leisten hat.
-Art. 8
-Aufhebung eines Erlasses
-Die Verordnung vom 15. August 2001 über die Entschädigungen für pfarramtliche Funktionen bei
-Stellvertretungen (Stellvertretungsentschädigungsverordnung, StEV) (BSG 414.522) wird aufgehoben.
-Art. 9
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2009 in Kraft.
-Bern, 10. September 2008
-Im Namen des Regierungsrates
-Die Präsidentin: Egger-Jenzer
-Der Staatsschreiber: Nuspliger
-Anhang 1
-Zu Artikel 2
-Funktionsentschädigungen für die einzelnen pfarramtlichen Funktionen:
-Art der Stellvertretung
+###### Art. 7 Abrechnungen
 
-CHF
+<sup>1</sup> Durch den Kanton zu entschädigende Stellvertretungen sind monatlich unter Angabe der Gründe mit der oder dem Beauftragten für kirchliche Angelegenheiten abzurechnen. Diese oder dieser veranlasst die Auszahlung nach Überprüfung der in der Regel durch das zuständige Regionalpfarramt bzw. durch die zuständige Dekanatsleitung visierten Abrechnungen.
 
-1.
+<sup>2</sup> Falls eine krankheits- oder unfallbedingte Abwesenheit länger als fünf Tage dauert, ist der oder dem Beauftragten für kirchliche Angelegenheiten ein Arztzeugnis zuzustellen.
 
-Gottesdienste aller Art (inkl.
-Abendmahl oder Messe)
+<sup>3</sup> Vom Kanton besoldete Stelleninhaberinnen und Stelleninhaber stellen die Soldmeldekarte für geleisteten Militär-, Zivil- oder Zivilschutzdienst oder Care-Team-Einsatz der oder dem Beauftragten für kirchliche Angelegenheiten zu, auch wenn der Kanton keine Stellvertretungsentschädigung zu leisten hat.
 
-250.-
+###### Art. 8 Aufhebung eines Erlasses
 
-2.
+<sup>1</sup> Die Verordnung vom 15. August 2001 über die Entschädigungen für pfarramtliche Funktionen bei Stellvertretungen (Stellvertretungsentschädigungsverordnung, StEV) (BSG 414.522) wird aufgehoben.
 
-Jugend-/KUW-Gottesdienst
+###### Art. 9 Inkrafttreten
 
-180.-
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-3.
+# A1 Anhang 1 zu Artikel 2: Funktionsentschädigungen für die einzelnen pfarramtlichen Funktionen
 
-Zweiter Gottesdienst am gleichen 80.Wochenende in gleicher
-Kirchgemeinde mit gleicher
-Predigt, je Wiederholung
+###### Art. A1-1
 
-4.
+1
 
-Urnenbeisetzung (falls nicht
-unmittelbar vor oder nach dem
-Trauergottesdienst stattfindend)
+|  |  | Art der Stellvertretung |  | CHF |  |
+|---|---|---|---|---|---|
+| 1 |  | Gottesdienste aller Art (inkl. Abendmahl oder Messe) |  | 250 |  |
+| 2 |  | Jugend-/KUW-Gottesdienst |  | 180 |  |
+| 3 |  | Zweiter Gottesdienst am gleichen Wochenende in gleicher Kirchgemeinde mit gleicher Predigt, je Wiederholung |  | 80 |  |
+| 4 |  | Urnenbeisetzung (falls nicht unmittelbar vor oder nach dem Trauergottesdienst stattfindend) |  | 60 |  |
+| 5 |  | Tauf-, Trau- und Trauergespräch |  | 50 |  |
+| 6 |  | Andacht in Heim oder Spital bzw. Messfeier |  | 110 |  |
+| 7 |  | Seelsorgegespräche (Krankensalbung, Haus- und Spitalbesuche, Beichthören), je Stunde |  | 40 |  |
+| 8 |  | Kirchlicher Unterricht (inkl. Vorbereitung), je Lektion |  | 75 |  |
+| 9 |  | Elternabend (inkl. Vorbereitung) |  | 75 |  |
+| 10 |  | Firm-, Konfirmanden- oder Jugendlager (inkl. Vorbereitung), je Tag (wenn für Planung und Durchführung verantwortlich) |  | 350 |  |
+| 11 |  | Bereitschaftsdienst, je Tag |  | 30 |  |
+| 12 |  | Administrative oder ähnliche Aufgaben, je Stunde |  | 22 |  |
+| 13 |  | Funktionszulage, je Woche (7 Tage) (röm.-kath. Pastoralassistenten mit temporärer Gemeindeleitung) |  | 100 |  |
+| 14 |  | Altersnachmittag |  | 75 |  |
+|  |  | Vorbereitung |  | 75 |  |
 
-5.
+Bern, 10. September 2008 Im Namen des Regierungsrates Die Präsidentin: Egger-Jenzer Der Staatsschreiber: Nuspliger
 
-Tauf-, Trau- und Trauergespräch 50.-
+Änderungstabelle - nach Beschluss
 
-6.
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 10.09.2008 | 01.01.2009 | Erlass | Erstfassung | 08-106 |
+| 24.04.2013 | 01.07.2013 | Art. 3 | geändert | 13-41 |
 
-Andacht in Heim oder Spital bzw. 110.Messfeier
+Änderungstabelle - nach Artikel
 
-7.
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.09.2008 | 01.01.2009 | Erstfassung | 08-106 |
+| Art. 3 | 24.04.2013 | 01.07.2013 | geändert | 13-41 |
 
-Seelsorgegespräche
-(Krankensalbung, Haus- und
-Spitalbesuche, Beichthören), je
-Stunde
-
-40.-
-
-8.
-
-Kirchlicher Unterricht (inkl.
-Vorbereitung), je Lektion
-
-75.-
-
-9.
-
-Elternabend (inkl. Vorbereitung)
-
-75.-
-
-10.
-
-Firm-, Konfirmanden- oder
-350.Jugendlager (inkl. Vorbereitung),
-je Tag (wenn für Planung und
-Durchführung verantwortlich)
-
-11.
-
-Bereitschaftsdienst, je Tag
-
-30.-
-
-12.
-
-Administrative oder ähnliche
-Aufgaben, je Stunde
-
-22.-
-
-13.
-
-Funktionszulage, je Woche (7
-Tage) (röm.-kath.
-Pastoralassistenten mit
-temporärer Gemeindeleitung)
-
-100.-
-
-14.
-
-Altersnachmittag
-Vorbereitung
-
-75.75.-
-
-Anhang 2
-10.9.2008 V
-BAG 08–106, in Kraft am 1. 1. 2009
-
-60.-
+[^1]: BSG 410.11
+[^2]: BSG 153.01
