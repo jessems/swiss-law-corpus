@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "127.11"
 title: "Verordnung über das Anwaltsregister"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/127.11/versions/3726/show_as_json"
+version: "2013-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/127.11/versions/4173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15003"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Anwaltsregister
 
-Vom 25.09.2000 (Stand 01.01.2011)
+Vom 25.09.2000 (Stand 01.07.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -118,7 +118,7 @@ beschliesst:
 <sup>1</sup> Die Berufshaftpflichtversicherung (Art. 12 lit. f BGFA) muss folgende Anforderungen erfüllen:
 
 - a) Versicherer ist eine der Aufsicht des Bundes unterstehende Versicherungseinrichtung;
-- b) die Versicherungssumme beträgt pro Schadenereignis mindestens 1 Million Franken;
+- b)\* die Versicherungssumme beträgt pro Jahr und Rechtsanwalt oder Rechtsanwältin oder pro Schadenereignis mindestens 1 Million Franken;
 - c) ein allfällig vereinbarter Selbstbehalt für Vermögensschäden kann vom Versicherer dem Geschädigten gegenüber nicht geltend gemacht werden;
 - d) der Versicherungsschutz besteht für Schäden, die während der Dauer der Berufsausübung verursacht werden, auch wenn sie erst nach deren Beendigung bekannt und angemeldet werden;
 - e) die Versicherung verpflichtet sich, das Aussetzen oder Aufhören des Versicherungsschutzes dem Sekretariat mitzuteilen.
@@ -148,6 +148,7 @@ GS 95, 267
 | 28.05.2002 | 01.08.2002 | § 8 Abs. 1 | geändert | - |
 | 12.08.2003 | 01.11.2003 | § 5 Abs. 2 | eingefügt | - |
 | 28.09.2010 | 01.01.2011 | § 1 Abs. 2 | geändert | - |
+| 19.02.2013 | 01.07.2013 | § 10 Abs. 1, b) | geändert | GS 2013, 4 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -160,6 +161,7 @@ GS 95, 267
 | Titel 3. | 28.05.2002 | 01.08.2002 | geändert | - |
 | § 7 | 28.05.2002 | 01.08.2002 | totalrevidiert | - |
 | § 8 Abs. 1 | 28.05.2002 | 01.08.2002 | geändert | - |
+| § 10 Abs. 1, b) | 19.02.2013 | 01.07.2013 | geändert | GS 2013, 4 |
 
 [^1]: BGS 127.10.
 [^2]: Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 (SR 935.61).
