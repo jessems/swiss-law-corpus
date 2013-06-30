@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2013-05-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/2583/show_as_json"
+version: "2013-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/2613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt
 
 (Polizeigesetz, PolG[^1])
 
-Vom 13. November 1996 (Stand 26. Mai 2013)
+Vom 13. November 1996 (Stand 1. Juli 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -268,6 +268,41 @@ auf Verlangen Rechtsschutz gewähren.
 ###### § 33 Legitimation
 
 <sup>1</sup> Wird die Uniform getragen, so gilt diese grundsätzlich als Legitimation. Uniformierte tragen ein Namensschild; der Regierungsrat bestimmt auf dem Verordnungsweg, wann anstelle des Namensschildes eine andere individualisierende Kennzeichnung oder in besonderen Fällen keine solche Kennzeichnung getragen wird. Korpsangehörige in Zivil haben sich, sofern es die Umstände zulassen, vor Amtshandlungen unaufgefordert auszuweisen.
+
+###### § 33a \* Verdeckte Fahndung
+
+<sup>1</sup> Verdeckte Fahndung nach diesem Gesetz hat zum Zweck, mit Angehörigen der Polizei, deren wahre Identität und Funktion nicht erkennbar ist, im Rahmen kurzer Einsätze ohne Verwendung einer Legende die Vorbereitung von Verbrechen und Vergehen zu erkennen oder Straftaten zu verhindern.
+
+<sup>2</sup> Die Kantonspolizei kann eine verdeckte Fahndung anordnen, wenn
+
+- a) hinreichende Anzeichen bestehen, dass es zu strafbaren Handlungen kommen könnte; und
+- b) andere Massnahmen erfolglos geblieben sind oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>3</sup> Die Anordnung erfolgt durch die zuständige Gruppenchefin oder den zuständigen Gruppenchef und bedarf innert 48 Stunden der Genehmigung durch eine Polizeioffizierin oder einen Polizeioffizier.
+
+<sup>4</sup> Es werden ausschliesslich vereidigte Angehörige der Kantonspolizei sowie Mitarbeitende der Ermittlungsbehörden zur verdeckten Fahndung eingesetzt. Für die Aufgaben der verdeckten Fahnderinnen und Fahnder gelten die Art. 293 und 294 StPO sinngemäss.
+
+<sup>5</sup> Die Beendigung des Einsatzes erfolgt analog den Bestimmungen von Art. 297 Abs. 1 und 3 und Art. 298 StPO. Wurde der Einsatz nach Abs. 7 durch das Zwangsmassnahmengericht genehmigt, ist diesem die Beendigung zu melden.
+
+<sup>6</sup> Sobald sich im Rahmen einer verdeckten Fahndung ein konkreter Tatverdacht gegen eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Art. 306 StPO einzuleiten und, falls die Voraussetzungen nach Art. 307 Abs. 1 StPO erfüllt sind, die Staatsanwaltschaft zu informieren.
+
+<sup>7</sup> Eine verdeckte Fahndung darf 30 Tage nach Beginn ihrer Ausführung nur mit Genehmigung des Zwangsmassnahmengerichts fortgesetzt werden.
+
+<sup>8</sup> Art. 141 StPO ist sinngemäss anwendbar.
+
+###### § 33b \* Verdeckte Ermittlung
+
+<sup>1</sup> Zur Verhinderung von Verbrechen oder Vergehen kann die Kantonspolizei eine verdeckte Ermittlung anordnen, wenn
+
+- a) eine in Art. 286 Abs. 2 StPO genannte Straftat vor der Ausführung steht;
+- b) die Schwere dieser Straftat die verdeckte Ermittlung rechtfertigt und
+- c) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>2</sup> Die Anordnung erfolgt durch die Polizeikommandantin oder den Polizeikommandanten. Sie oder er kann verdeckte Ermittlerinnen und Ermittler mit einer Legende ausstatten, die ihre wahre Identität verschleiert.
+
+<sup>3</sup> Der Einsatz einer verdeckten Ermittlerin oder eines verdeckten Ermittlers bedarf der Genehmigung durch das Zwangsmassnahmengericht. Die Kantonspolizei stellt den Antrag innert 24 Stunden seit der Anordnung der verdeckten Ermittlung.
+
+<sup>4</sup> Die Art. 141, 151 und 286 bis 298 StPO sind sinngemäss anwendbar.
 
 ###### § 34 Personen- und Fahrzeugkontrolle
 
@@ -709,6 +744,8 @@ KB 16.11.1996
 | 11.11.2009 | 01.05.2010 | § 43a Abs. 1 | eingefügt | - |
 | 11.11.2009 | 01.05.2010 | § 43a Abs. 2 | eingefügt | - |
 | 12.09.2012 | 01.01.2013 | § 37c Abs. 3 | geändert | - |
+| 16.01.2013 | 01.07.2013 | § 33a | eingefügt | - |
+| 16.01.2013 | 01.07.2013 | § 33b | eingefügt | - |
 | 10.04.2013 | 26.05.2013 | § 43a Abs. 3 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
@@ -716,6 +753,8 @@ KB 16.11.1996
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.11.1996 | 01.07.1997 | Erstfassung | KB 16.11.1996 |
+| § 33a | 16.01.2013 | 01.07.2013 | eingefügt | - |
+| § 33b | 16.01.2013 | 01.07.2013 | eingefügt | - |
 | § 37a | 21.03.2007 | 01.07.2007 | eingefügt | - |
 | § 37b | 21.03.2007 | 01.07.2007 | eingefügt | - |
 | § 37c | 21.03.2007 | 01.07.2007 | eingefügt | - |
