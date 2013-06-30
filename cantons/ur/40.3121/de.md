@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.3121"
 title: "REGLEMENT über die Ausübung der Jagd"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/89799/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/89801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18111"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Ausübung der Jagd
 (Jagdbetriebsvorschriften)
-(vom 19. Juni 2001 1 ; Stand am 1. August 2012)
+(vom 19. Juni 2001 1 ; Stand am 1. Juli 2013)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 25 und 36 Absatz 3 der Verordnung vom 14. Dezember
@@ -321,8 +321,7 @@ Abschusszeiten
 Der Abschuss darf nur zu folgenden Tageszeiten erfolgen:
 a)
 auf der Hochwildjagd
-von 06.00 bis 20.00 Uhr
-(auf Hirsche bis 20.30 Uhr) 16
+von 06.00 bis 20.00 Uhr 16
 b)
 auf der Niederwildjagd
 von 07.00 bis 19.00 Uhr
@@ -332,11 +331,12 @@ von 17.30 bis 06.30 Uhr
 d)
 auf der Wasserwildjagd
 von 08.00 bis 17.00 Uhr
+
 ___________
 16
 
-Fassung gemäss RRB vom 1. Juni 2010, in Kraft gesetzt auf den 1. Juli 2010
-(AB vom 11. Juni 2010).
+Fassung gemäss RRB vom 7. Mai 2013, in Kraft gesetzt auf den 1. Juli 2013
+(AB vom 17. Mai 2013).
 
 5
 
