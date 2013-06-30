@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130608-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 8 juin 2013)
+du 16 mai 2007 (Etat le 1er juillet 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -224,20 +224,20 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
-modifié en dernier lieu par le règlement d’exécution
-(UE) no 482/2013, JO L 139 du 25.5.2013, p. 6.
+modifié en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision d’exécution
-2012/489/UE, JO L 231 du 28.8.2012, p. 13.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2013/161/UE, JO L 90 du 28.3.2013, p. 99.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 2. produits à base de viande;
 estomacs, vessies et boyaux
@@ -250,24 +250,25 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifiée en dernier lieu par la décision d’exécution
-2013/217/UE, JO L 129 du 14.5.2013, p. 38.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
+Décision 2007/453/CE de la Commission du 29 juin 2007
+déterminant le statut au regard de l’ESB des États membres ou
+des pays tiers, ou de leurs régions, en fonction de leur risque
+d’ESB, JO L 172 du 30.6.2007, p. 84;
 
 18
 
 4
 
-Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097). Mise
-à jour selon le ch. I des O de l’OVF du 3 août 2011 (RO 2011 3729), du 29 déc. 2011
-(RO 2012 375), du 16 janv. 2012 (RO 2012 461), du 5 févr. 2013 (RO 2013 681), le ch. II
-de l’O du DFI du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OVF du 29 mars 2012
-(RO 2012 1607), du 16 mai 2012 (RO 2012 2857), du 11 juin 2012 (RO 2012 3469), du
-19 nov. 2012 (RO 2012 6435), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
-12 déc. 2012 (RO 2012 7179), du 28 fév. 2013 (RO 2013 801), du 26 mars 2013
-(RO 2013 1061), du 4 avril 2013 (RO 2013 1065), le ch. I al. 1 de l’O de l’OVF du
-22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 21 mai 2013 (RO 2013 1541),
-du 14 mai 2013 (RO 2013 1363), du 31 mai 2013 (RO 2013 1575), du 5 juin 2013
-(RO 2013 1755) et du 6 juin 2013, en vigueur depuis le 8 juin 2013 (RO 2013 1757).
+Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097).
+Mise à jour selon le ch. I des O de l’OVF du 29 déc. 2011 (RO 2012 375), du
+16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFI du 13 fév. 2012 (RO 2012 807), le
+ch. I des O de l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai 2012 (RO 2012 2857),
+du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
+28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061), le ch. I al. 1 de l’O de
+l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 5 juin 2013
+(RO 2013 1755) et du 26 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2129).
 
 Ordonnance sur les contrôles OITE
 
@@ -277,18 +278,14 @@ Catégorie
 
 Texte législatif de l’UE
 
-Décision 2007/453/CE de la Commission du 29 juin 2007
-déterminant le statut au regard de l’ESB des États membres ou
-des pays tiers, ou de leurs régions, en fonction de leur risque
-d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision d’exécution
-2012/489/UE, JO L 231 du 28.8.2012, p. 13.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2013/161/UE, JO L 90 du 28.3.2013, p. 99.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 3. équidés; sperme, ovules et
 embryons de l’espèce équine
 
@@ -298,8 +295,8 @@ ces pays en provenance desquels les Etats membres autorisent
 les importations d’équidés vivants et de sperme, d’ovules et
 d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
-modifiée en dernier lieu par la décision d’exécution
-2013/259/UE, JO L 150 du 4.6.2013, p. 28.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -315,8 +312,8 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
-modifié en dernier lieu par le règlement d’exécution
-(UE) no 437/2013, JO L 129 du 14.5.2013, p. 25.
+modifié en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -327,8 +324,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2013/161/UE, JO L 90 du 28.3.2013, p. 99.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 5. embryons d’animaux
 de l’espèce bovine
@@ -338,8 +335,17 @@ Décision 2006/168/CE de la Commission du 4 janvier 2006
 vétérinaire relatives à l’importation dans la Communauté
 d’embryons de bovin et abrogeant la décision 2005/217/CE,
 JO L 57 du 28.2.2006, p. 19;
-modifiée en dernier lieu par la décision d’exécution
-2012/414/UE, JO L 194 du 21.7.2012, p. 12.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
+
+6. sperme d’animaux domestiques de l’espèce bovine
+
+Décision d’exécution 2011/630/UE de la Commission du
+20 septembre 2011 relative aux importations dans l’Union de
+sperme d’animaux domestiques de l’espèce bovine, JO L 247
+du 24.9.2011, p. 32;
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 5
 
@@ -350,15 +356,6 @@ Agriculture
 Catégorie
 
 Texte législatif de l’UE
-
-6. sperme d’animaux domestiques de l’espèce bovine
-
-Décision d’exécution 2011/630/UE de la Commission du
-20 septembre 2011 relative aux importations dans l’Union de
-sperme d’animaux domestiques de l’espèce bovine, JO L 247
-du 24.9.2011, p. 32;
-modifiée en dernier lieu par la décision d’exécution
-2012/415/UE, JO L 194 du 21.7.2012, p. 26.
 
 7. sperme de porcs
 domestiques
@@ -376,8 +373,8 @@ Décision 2010/472/UE de la Commission du 26 août 2010
 relative aux importations dans l’Union de sperme, d’ovules et
 d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010,
 p. 74;
-modifiée en dernier lieu par la décision d’exécution
-2012/411/UE, JO L 192 du 20.7.2012, p. 16.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 9. ovules et embryons de
 l’espèce porcine
@@ -400,8 +397,8 @@ relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par la décision d’exécution
-2012/248/UE, JO L 123 du 9.5.2012, p. 42.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 11. viandes de lapins
 d’élevage, de léporidés
@@ -421,18 +418,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2013/161/UE, JO L 90 du 28.3.2013, p. 99.
-
-6
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif de l’UE
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 12. escargots, cuisses de
 grenouilles, gélatine, miel et
@@ -444,15 +431,25 @@ Décision 2003/812/CE de la Commission du
 l’importation de certains produits destinés à la consommation
 humaine visés par la directive 92/118/CEE du Conseil,
 JO L 305 du 22.11.2003, p. 17;
+
+6
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif de l’UE
+
 modifiée en dernier lieu par la décision 2006/696/CE, JO L 295
 du 25.10.2006, p. 1.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2013/161/UE, JO L 90 du 28.3.2013, p. 99.
-
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 13. sous-produits animaux
 
 Règlement (CE) no 1069/2009 du Parlement européen et du
@@ -477,8 +474,6 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision d’exécution
-2012/489/UE, JO L 231 du 28.8.2012, p. 13.
 
 14. lait et produits laitiers
 
@@ -488,25 +483,25 @@ sanitaire ainsi que les exigences en matière de certification
 vétérinaire pour l’introduction dans l’Union européenne de lait
 cru et de produits laitiers destinés à la consommation humaine,
 JO L 175 du 10.7.2010, p. 1;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 300/2013, JO L 90 du 28.3.2013, p. 71.
+modifié en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74..
 
 7
 
 916.443.106
 
-Catégorie
-
 Agriculture
+
+Catégorie
 
 Texte législatif de l’UE
 
-modifiée en dernier lieu par la décision d’exécution
-2013/161/UE, JO L 90 du 28.3.2013, p. 99.
 15. poissons, mollusques,
 crustacés d’aquaculture,
 produits de ces animaux et
@@ -519,8 +514,8 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 1012/2012, JO L 306 du 6.11.2012, p. 1.
+modifié en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2008/946/CE de la Commission du
 12 décembre 2008 portant application de la directive
 2006/88/CE du Conseil en ce qui concerne les exigences liées
@@ -530,8 +525,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2013/161/UE, JO L 90 du 28.3.2013, p. 99.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 16. produits de la pêche,
 mollusques bivalves,
@@ -542,8 +537,8 @@ Décision 2006/766/CE de la Commission du 6 novembre 2006
 établissant les listes des pays tiers et territoires en provenance
 desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits de
 la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
-modifiée en dernier lieu par la décision d’exécution
-2012/692/UE, JO L 308 du 8.11.2012, p. 25.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 17. chiens, chats et furets
 
@@ -605,8 +600,8 @@ du Conseil du 29 avril 2004 fixant les règles spécifiques
 d’organisation des contrôles officiels concernant les produits
 d’origine animale destinés à la consommation humaine,
 JO L 139 du 30.4.2004, p. 206;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 739/2011, JO L 196 du 28.7.2011, p. 3.
+modifié en dernier lieu par le règlement (UE) no 517/2013,
+JO L 158 du 10.6.2013, p. 1.
 
 4. sperme d’animaux domestiques de l’espèce bovine
 
@@ -631,8 +626,8 @@ caprins
 
 Décision 2010/472/UE de la Commission du 26 août 2010
 relative aux importations dans l’Union de sperme, d’ovules et
-d’embryons d’ovins et de caprins, version du JO L 228 du
-31.8.2010, p. 74.
+d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010,
+p. 74;
 
 9
 
@@ -644,14 +639,14 @@ Agriculture
 
 Texte législatif de l’UE
 
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Directive 92/65/CEE du Conseil du 13 juillet 1992 définissant
 les conditions de police sanitaire régissant les échanges et les
 importations dans la Communauté d’animaux, de spermes,
 d’ovules et d’embryons non soumis, en ce qui concerne les
 conditions de police sanitaire, aux réglementations communautaires spécifiques visées à l’annexe A section I de la directive
 90/425/CEE, JO L 268 du 14.9.1992, p. 54;
-modifiée en dernier lieu par la décision d’exécution
-2012/112/UE, JO L 50 du 23.2.2012, p. 51.
 7. oiseaux, à l’exclusion
 des volailles
 
@@ -706,7 +701,7 @@ les règles de police sanitaire relatives à l’importation et
 au transit, dans la Communauté, de certains ongulés vivants,
 modifiant les directives 90/426/CEE et 92/65/CEE et
 abrogeant la directive 72/462/CEE, JO L 139 du 30.4.2004,
-p. 320;
+p. 321;
 modifiée en dernier lieu par la décision d’exécution
 2012/253/UE, JO L 125 du 12.5.2012, p. 51.
 Règlement (UE) no 206/2010 de la Commission du
@@ -716,8 +711,8 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
-modifié en dernier lieu par le règlement d’exécution
-(UE) no 482/2013, JO L 139 du 25.5.2013, p. 6.
+modifié en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
@@ -730,7 +725,9 @@ modifiée en dernier lieu par la décision d’exécution
 
 Directive 2009/156/CE du Conseil du 30 novembre 2009
 relative aux conditions de police sanitaire régissant les mouvements d’équidés et les importations d’équidés en provenance
-des pays tiers, version du JO L 192 du 23.7.2010, p. 1.
+des pays tiers, JO L 192 du 23.7.2010, p. 1 ;
+modifiée en dernier lieu par la directive 2013/20/UE, JO L 158
+du 10.6.2013, p. 234.
 Décision 2010/57/UE de la Commission du 3 février 2010
 établissant des garanties sanitaires pour le transit des équidés
 transportés à travers les territoires mentionnés à l’annexe I de
@@ -743,8 +740,8 @@ Décision 92/260/CEE de la Commission, du 10 avril 1992,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour l’admission temporaire de chevaux enregistrés,
 JO L 130 du 15.5.1992, p. 67;
-modifiée en dernier lieu par la décision 2010/463/UE,
-JO L 220 du 21.8.2010, p. 74.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2008/698/CE de la Commission du 8 août 2008
 concernant l’admission temporaire et les importations dans la
 Communauté de chevaux enregistrés en provenance d’Afrique
@@ -770,13 +767,8 @@ relative aux conditions sanitaires et à la certification sanitaire
 requises pour la réadmission de chevaux enregistrés en vue des
 courses, de la compétition et de manifestations culturelles
 après exportation temporaire, JO L 86 du 6.4.1993, p. 1;
-modifiée en dernier lieu par la décision 2010/463/UE de la
-Commission du 20 août 2010 modifiant les décisions
-92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
-qui concerne l’admission temporaire, la réadmission après
-exportation temporaire et l’importation de chevaux enregistrés
-ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte, JO L 220 du 21.8.2010,
-p. 74.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 5. équidés de boucherie
 
@@ -784,17 +776,8 @@ Décision 93/196/CEE de la Commission du 5 février 1993,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour les importations d’équidés de boucherie, JO L 86
 du 6.4.1993, p. 7;
-modifiée en dernier lieu par le règlement (CE) no 1792/2006
-de la Commission du 23 octobre 2006 portant adaptation de
-certains règlements et décisions adoptés dans les domaines de
-la libre circulation des marchandises, de la libre circulation des
-personnes, de la politique de la concurrence, de l’agriculture
-(législation vétérinaire et phytosanitaire), de la pêche, de la
-politique des transports, de la fiscalité, des statistiques, de la
-politique sociale et de l’emploi, de l’environnement, de l’union
-douanière et des relations extérieures, en raison de l’adhésion
-de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006,
-p. 1.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 6. équidés enregistrés;
 équidés d’élevage et
@@ -804,13 +787,8 @@ Décision 93/197/CEE de la Commission du 5 février 1993,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour les importations d’équidés enregistrés ainsi que
 d’équidés d’élevage et de rente, JO L 86 du 6.4.1993, p. 16;
-modifiée en dernier lieu par la décision 2010/463/UE de la
-Commission du 20 août 2010 modifiant les décisions
-92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
-qui concerne l’admission temporaire, la réadmission après
-exportation temporaire et l’importation de chevaux enregistrés
-ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte, JO L 220 du 21.8.2010,
-p. 74.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 7. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -826,12 +804,35 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
-modifié en dernier lieu par le règlement d’exécution
-(UE) no 437/2013, JO L 129 du 14.5.2013, p. 25.
+modifié en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
 en Suisse, JO L 166 du 27.6.2009, p. 74;
+modifiée en dernier lieu par la décision d’exécution
+2012/248/UE, JO L 123 du 9.5.2012, p. 42.
+
+8. embryons de bovin
+
+Décision 2006/168/CE de la Commission du 4 janvier 2006
+établissant les conditions de police sanitaire et la certification
+vétérinaire relatives à l’importation dans la Communauté
+d’embryons de bovin et abrogeant la décision 2005/217/CE,
+JO L 57 du 28.2.2006, p. 19;
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
+
+9. sperme d’animaux
+domestiques de l’espèce
+bovine
+
+Décision d’exécution 2011/630/UE de la Commission du
+20 septembre 2011 relative aux importations dans l’Union de
+sperme d’animaux domestiques de l’espèce bovine, JO L 247
+du 24.9.2011, p. 32.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 12
 
@@ -843,28 +844,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-modifiée en dernier lieu par la décision d’exécution
-2012/248/UE, JO L 123 du 9.5.2012, p. 42.
-8. embryons de bovin
-
-Décision 2006/168/CE de la Commission du 4 janvier 2006
-établissant les conditions de police sanitaire et la certification
-vétérinaire relatives à l’importation dans la Communauté
-d’embryons de bovin et abrogeant la décision 2005/217/CE,
-JO L 57 du 28.2.2006, p. 19;
-modifiée en dernier lieu par la décision d’exécution
-2012/414/UE, JO L 194 du 21.7.2012, p. 12.
-
-9. sperme d’animaux
-domestiques de l’espèce
-bovine
-
-Décision d’exécution 2011/630/UE de la Commission du
-20 septembre 2011 relative aux importations dans l’Union de
-sperme d’animaux domestiques de l’espèce bovine, JO L 247
-du 24.9.2011, p. 32.
-modifiée en dernier lieu par la décision d’exécution
-2012/415/UE, JO L 194 du 21.7.2012, p. 26.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
@@ -872,7 +851,6 @@ porcine en provenance du Canada et modifiant la décision
 2004/639/CE, JO L 93 du 12.4.2005, p. 34;
 modifiée en dernier lieu par la décision d’exécution
 2011/630/UE, JO L 247 du 24.9.2011, p. 32.
-
 10. sperme de porcs domestiques
 
 Décision d’exécution 2012/137/UE de la Commission du
@@ -911,6 +889,21 @@ du 7 janvier 2013 fixant les conditions de police sanitaire
 applicables aux importations de certains oiseaux dans l’Union
 et les conditions de quarantaine qui leur sont applicables,
 version du JO L 47 du 20.2.2013, p. 1.
+Décision 2007/25/CE de la Commission du 22 décembre 2006
+relative à certaines mesures de protection en relation avec
+l’influenza aviaire hautement pathogène et l’introduction dans
+la Communauté d’oiseaux de compagnie accompagnant leur
+propriétaire, JO L 8 du 13.1.2007, p. 29;
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
+
+14. chiens, chats et furets
+
+Décision 2005/64/CE de la Commission du 26 janvier 2005
+portant modalités d’application de la directive 92/65/CEE en ce
+qui concerne les conditions d’importation des chats, chiens ou
+furets destinés à des organismes, instituts ou centres agréés,
+version du JO L 27 du 29.1.2005, p. 48.
 
 13
 
@@ -922,20 +915,6 @@ Agriculture
 
 Texte législatif de l’UE
 
-Décision 2007/25/CE de la Commission du 22 décembre 2006
-relative à certaines mesures de protection en relation avec
-l’influenza aviaire hautement pathogène et l’introduction dans
-la Communauté d’oiseaux de compagnie accompagnant leur
-propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par la décision 2010/734/UE,
-JO L 123 du 9.5.2012, p. 42.
-14. chiens, chats et furets
-
-Décision 2005/64/CE de la Commission du 26 janvier 2005
-portant modalités d’application de la directive 92/65/CEE en ce
-qui concerne les conditions d’importation des chats, chiens ou
-furets destinés à des organismes, instituts ou centres agréés,
-version du JO L 27 du 29.1.2005, p. 48.
 Décision d’exécution 2011/874/UE de la Commission du
 15 décembre 2011 établissant la liste des pays tiers et des
 territoires en provenance desquels les importations de chiens,
@@ -944,7 +923,6 @@ ou de furets supérieur à cinq sont autorisés, et établissant les
 modèles de certificats pour l’importation et les mouvements
 non commerciaux de ces animaux à destination de l’Union,
 version du JO L 343 du 23.12.2011, p. 65.
-
 15. viandes de lapins
 d’élevage, de léporidés
 sauvages et de mammifères
@@ -971,8 +949,8 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifiée en dernier lieu par la décision d’exécution
-2013/217/UE, JO L 129 du 14.5.2013, p. 38.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 17. préparations de viandes
 
@@ -984,16 +962,6 @@ de pays tiers et abrogeant la décision 97/29/CE, JO L 240 du
 23.9.2000, p. 19;
 modifiée en dernier lieu par le règlement d’exécution
 (UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
-
-14
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif de l’UE
 
 18. gélatine destinée à la
 consommation humaine,
@@ -1016,6 +984,16 @@ no 854/2004, JO L 338 du 22.12.2005, p. 27;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1012/2012, JO L 306 du 6.11.2012, p. 1.
 
+14
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 19. lait et produits laitiers
 
 Règlement (UE) no 605/2010 de la Commission du
@@ -1024,8 +1002,8 @@ sanitaire ainsi que les exigences en matière de certification
 vétérinaire pour l’introduction dans l’Union européenne de lait
 cru et de produits laitiers destinés à la consommation humaine,
 JO L 175 du 10.7.2010, p. 1;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 300/2013, JO L 90 du 28.3.2013, p. 71.
+modifié en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 20. boyaux d’animaux pour
 enveloppes à saucisses
@@ -1033,8 +1011,8 @@ enveloppes à saucisses
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention, le
 contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
-modifié en dernier lieu par le règlement (UE) no 56/2013,
-JO L 21 du 24.1.2013, p. 3.
+modifié en dernier lieu par le règlement (UE) no 517/2013,
+JO L 158 du 10.6.2013, p. 1.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
 établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en
 provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
@@ -1045,8 +1023,8 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision d’exécution
-2012/489/UE, JO L 231 du 28.8.2012, p. 13.
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 
 21. sous-produits animaux
 
@@ -1061,17 +1039,6 @@ Règlement (UE) no 142/2011 de la Commission du
 25 février 2011 portant application du règlement (CE)
 no 1069/2009 du Parlement européen et du Conseil établissant
 des règles sanitaires applicables aux sous-produits animaux et
-
-15
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif de l’UE
-
 produits dérivés non destinés à la consommation humaine et
 portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des
@@ -1079,6 +1046,17 @@ contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1;
 modifié en dernier lieu par le règlement (UE) no 294/2013,
 JO L 98 du 6.4.2013, p. 1.
+
+15
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif de l’UE
+
 22. poissons, mollusques
 crustacés d’aquaculture et
 produits de ces animaux et
@@ -1091,8 +1069,8 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 1012/2012, JO L 306 du 6.11.2012, p. 1.
+modifié en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision 2008/946/CE de la Commission du 12 décembre
 2008 portant application de la directive 2006/88/CE du Conseil
 en ce qui concerne les exigences liées à la mise en quarantaine
@@ -1138,6 +1116,17 @@ no 854/2004, JO L 338 du 22.12.2005, p. 27;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1012/2012, JO L 306 du 6.11.2012, p. 1.
 
+25. sperme, ovules et
+embryons d’ovins et de
+caprins
+
+Décision 2010/472/UE de la Commission du 26 août 2010
+relative aux importations dans l’Union de sperme, d’ovules et
+d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010,
+p. 74;
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
+
 16
 
 Ordonnance sur les contrôles OITE
@@ -1147,17 +1136,6 @@ Ordonnance sur les contrôles OITE
 Catégorie
 
 Texte législatif de l’UE
-
-25. sperme, ovules et
-embryons d’ovins et de
-caprins
-
-Décision 2010/472/UE de la Commission du 26 août 2010
-relative aux importations dans l’Union de sperme, d’ovules et
-d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010,
-p. 74;
-modifiée en dernier lieu par la décision d’exécution
-2012/411/UE, JO L 192 du 20.7.2012, p. 16.
 
 26. miel et autres produits de
 l’apiculture
@@ -1206,12 +1184,6 @@ l’importation d’animaux vivants et de produits animaux en
 provenance de Nouvelle-Zélande, JO L 338 du 5.12.2006,
 p. 45.
 
-17
-
-916.443.106
-
-Agriculture
-
 5. Mesures de protection concernant la santé animale et
 la sécurité alimentaire
 Catégorie
@@ -1226,6 +1198,17 @@ Décision 2002/994/CE de la Commission du
 JO L 348 du 21.12.2002, p. 154;
 modifiée en dernier lieu par la décision d’exécution
 2012/482/UE, JO L 226 du 22.8.2012, p. 5.
+
+17
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif de l’UE
+
 Règlement d’exécution (UE) no 996/2012 de la Commission
 du 26 octobre 2012 imposant des conditions particulières à
 l’importation de denrées alimentaires et d’aliments pour
@@ -1235,7 +1218,6 @@ abrogeant le règlement d’exécution (UE) no 284/2012,
 JO L 299 du 27.10.2012, p. 31;
 modifié en dernier lieu par le règlement d’exécution
 (UE) no 495/2013, JO L 143 du 30.5.2013, p. 3.
-
 2. viandes fraîches de
 volaille, de ratites et de
 gibier à plumes d’élevage et
@@ -1280,6 +1262,13 @@ Décision 2004/225/CE de la Commission du 2 mars 2004
 relative à des mesures de protection à l’égard de certains
 animaux vivants et produits animaux originaires ou en provenance d’Albanie, version du JO L 68 du 6.3.2004, p. 34.
 Décision 2007/82/CE de la Commission du 2 février 2007
+relative à des mesures d’urgence aux fins de la suspension des
+importations de produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée,
+version du JO L 28 du 3.2.2007, p. 25.
+Décision 2007/642/CE de la Commission du 4 octobre 2007
+relative à des mesures d’urgence applicables aux produits de
+la pêche importés d’Albanie et destinés à la consommation
+humaine, version du JO L 260 du 5.10.2007, p. 21.
 
 18
 
@@ -1291,13 +1280,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-relative à des mesures d’urgence aux fins de la suspension des
-importations de produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée,
-version du JO L 28 du 3.2.2007, p. 25.
-Décision 2007/642/CE de la Commission du 4 octobre 2007
-relative à des mesures d’urgence applicables aux produits de
-la pêche importés d’Albanie et destinés à la consommation
-humaine, version du JO L 260 du 5.10.2007, p. 21.
 Décision 2008/630/CE de la Commission du 24 juillet 2008
 relative à des mesures d’urgence applicables aux crustacés
 importés du Bangladesh et destinés à la consommation
@@ -1348,16 +1330,6 @@ Décision 2003/459/CE de la Commission du 20 juin 2003
 concernant certaines mesures de protection contre le virus de la
 variole du singe, version du JO L 154 du 21.6.2003, p. 112.
 
-19
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
-
 9. ruminants, leur sperme,
 leurs ovules et leurs embryons
 
@@ -1377,6 +1349,16 @@ relative aux conditions spéciales régissant les viandes et
 produits à base de viande d’équidés importés du Mexique et
 destinés à la consommation humaine, version du JO L 19 du
 24.1.2006, p. 30.
+
+19
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif de l’UE
 
 11. roussettes, chiens et
 chats
@@ -1627,7 +1609,8 @@ du lait ou des produits de
 la laiterie
 
 Introduite par le ch. II de l’O du DFI du 8 avril 2009, en vigueur depuis le 1er mai 2009
-(RO 2009 1619).
+(RO 2009 1619). Mise à jour selon le ch. I de l’O de l’OVF du 26 juin 2013, en vigueur
+depuis le 1er juil. 2013 (RO 2013 2129).
 
 916.443.106
 
@@ -1799,8 +1782,6 @@ Produits
 
 Origine
 
-Conditions
-
 a. Lait en poudre pour nourrissons, aliments pour nourrissons et denrées alimentaires spéciales requises pour
 des raisons médicales pour l’homme
 et l’animal, à condition:
@@ -1815,12 +1796,14 @@ cours d’utilisation.
 b. Poissons frais éviscérés et produits à
 base de poisson
 
-Croatie, îles Féroé,
-Groenland, Islande
-
-au maximum 10 kg
+Iles Féroé, Groenland, au maximum 10 kg
 par personne ou par
+Islande
 animal emporté avec soi
+
+26
+
+Conditions
 
 autres pays tiers
 
@@ -1838,8 +1821,6 @@ entier éviscéré sans
 limitation de poids par
 personne
 
-26
-
 916.443.106
 
 Ordonnance sur les contrôles OITE
@@ -1848,24 +1829,21 @@ Produits
 
 Origine
 
-c. Denrées alimentaires non mentionnées Croatie, îles Féroé,
-sous les ch. I, II ou III, let. a et b, telles Groenland, Islande
-que œufs et miel
-autres pays tiers
-Croatie, îles Féroé,
-d. Denrées alimentaires mentionnées
-sous le ch. I, let. b. et sous-produits ani- Groenland, Islande
-maux destinés à l’alimentation
-des animaux de compagnie
-
 Conditions
 
-au maximum 10 kg par
+c. Denrées alimentaires non mentionnées Iles Féroé, Groenland, au maximum 10 kg par
+sous les ch. I, II ou III, let. a et b, telles Islande
 personne
+que œufs et miel
+autres pays tiers
 au maximum 2 kg
 par personne
-au maximum 10 kg par
-personne
+Iles Féroé, Groenland, au maximum 10 kg
+d. Denrées alimentaires mentionnées
+sous le ch. I, let. b. et sous-produits ani- Islande
+par personne
+maux destinés à l’alimentation
+des animaux de compagnie
 
 27
 
