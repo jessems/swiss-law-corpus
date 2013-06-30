@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.52"
 title: "Verordnung über die reformierte Spitalseelsorge"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/127710/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/127713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22791"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ krank, und ihr habt mich besucht».
 Grundauftrag her und im Sinn ihres Ordinationsgelübdes die Würde
 des Menschen besonders in Krisen- und Grenzsituationen wahr. Sie
 engagieren sich in der Diskussion um ethisch-theologische Grundfragen, die sich im Gesundheitswesen stellen.
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 1
 
@@ -133,7 +133,7 @@ e. Pflegezentren,
 f. Spitäler und Pflegezentren der Stadt Zürich,
 g. Epilepsie-Zentrum Zürich.
 
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 3
 
@@ -170,7 +170,8 @@ b. Ernennung der Leitenden Pfarrerinnen und Pfarrer,
 c. Aufsicht über die Spitalpfarrämter.
 Abteilung
 
-§ 16.3 1 Die Abteilung Diakonie und Seelsorge der Gesamtkirchlichen Dienste leitet die Reformierte Spitalseelsorge.
+§ 16.3 1 Die Abteilung Seelsorge6 der Gesamtkirchlichen Dienste
+leitet die Reformierte Spitalseelsorge.
 2 Der Abteilung kommen namentlich folgende Aufgaben zu:
 a. bei Stellenbesetzungen Vorbereitung des Anstellungsentscheids
 des Kirchenrates,
@@ -207,44 +208,34 @@ d. Koordination der Seelsorge innerhalb des Seelsorgebereichs sowie
 zwischen diesem und den Gemeindepfarrämtern,
 e. Organisation der Stellvertretungen bei Abwesenheiten,
 f. Organisation des Bereitschaftsdienstes,
-g. Erstellen des Budgets zuhanden der Abteilung Diakonie und Seelsorge sowie Verwaltung des Spendgutes und Führen der Kollektenkasse,
+g. Erstellen des Budgets zuhanden der Abteilung Seelsorge6 sowie
+Verwaltung des Spendgutes und Führen der Kollektenkasse,
 h. Sicherstellen der Zusammenarbeit der Spitalpfarrämter mit der
 Ärzteschaft, dem Pflegepersonal, dem Sozialdienst und der Verwaltung der Institution,
 i. Vertretung des Seelsorgebereichs gegenüber den verantwortlichen
 Gremien der Institution,
 j. Förderung und Organisation der interkonfessionellen und interreligiösen Zusammenarbeit.
-§ 17 a.2 1 Im Seelsorgebereich Krankenhäuser und Pflegezentren Stadt Zürich
-der Stadt Zürich erfüllt die Kommission für das reformierte Spitalpfarramt der Stadt Zürich die Aufgaben der Leitenden Pfarrerin oder
-des Leitenden Pfarrers.
-2 Die Leiterin oder der Leiter der Abteilung Diakonie und Seelsorge führt bei Stellenbesetzungen den Vorsitz in der Kommission für
-das reformierte Spitalpfarramt der Stadt Zürich und ist dabei antragsund stimmberechtigt.
-§ 17 b.2 1 Die Besetzung von Spitalseelsorgestellen der Refor- Stellenmierten Spitalseelsorge erfolgt unter der Leitung der Abteilung Dia- besetzungen
-konie und Seelsorge in Zusammenarbeit mit der Leitenden Pfarrerin
-oder dem Leitenden Pfarrer des betreffenden Seelsorgebereichs und
-einer Vertretung der betreffenden Institution. Gemäss den örtlichen
-Verhältnissen können namentlich der entsprechende Beirat Spitalpfarramt, die Bezirkskirchenpflegen und die Pfarrkapitel miteinbezogen werden.
+§ 17 a.7
+§ 17 b.2 1 Die Besetzung von Spitalseelsorgestellen der Reformier- Stellenten Spitalseelsorge erfolgt unter der Leitung der Abteilung Seelsorge6 besetzungen
+in Zusammenarbeit mit der Leitenden Pfarrerin oder dem Leitenden
+Pfarrer des betreffenden Seelsorgebereichs und einer Vertretung der
+betreffenden Institution. Gemäss den örtlichen Verhältnissen können
+namentlich der entsprechende Beirat Spitalpfarramt, die Bezirkskirchenpflegen und die Pfarrkapitel miteinbezogen werden.
+2 . . .7
+§ 18.3 Erfolgt die Spitalseelsorge in einem Spitalpfarramt durch Stellvertretung
+mehrere Spitalpfarrerinnen und Spitalpfarrer, ist die Stellvertretung
+kollegial zu regeln. Ist dies nicht möglich oder ist in einem Spitalpfarramt nur eine Spitalpfarrerin oder ein Spitalpfarrer tätig, so kann der
+Kirchenrat im Fall von Ferien, Krankheit, Militärdienst, Mutterschaft
+oder besonders bewilligtem Urlaub weitere Pfarrerinnen oder Pfarrer
+vertretungsweise einsetzen.
 
-1. 1. 12 - 75
+1. 7. 13 - 81
 
 5
 
 181.52
 
 Verordnung über die reformierte Spitalseelsorge
-
-2 Im Seelsorgebereich Krankenhäuser der Stadt Zürich wirken
-anstelle der Leitenden Pfarrerin oder des Leitenden Pfarrers je zwei
-Vertreterinnen und Vertreter der Kommission für das reformierte Spitalpfarramt der Stadt Zürich sowie des Konventes des reformierten
-Spitalpfarramtes der Stadt Zürich mit.
-
-Stellvertretung
-
-§ 18.3 Erfolgt die Spitalseelsorge in einem Spitalpfarramt durch
-mehrere Spitalpfarrerinnen und Spitalpfarrer, ist die Stellvertretung
-kollegial zu regeln. Ist dies nicht möglich oder ist in einem Spitalpfarramt nur eine Spitalpfarrerin oder ein Spitalpfarrer tätig, so kann der
-Kirchenrat im Fall von Ferien, Krankheit, Militärdienst, Mutterschaft
-oder besonders bewilligtem Urlaub weitere Pfarrerinnen oder Pfarrer
-vertretungsweise einsetzen.
 
 V. Schlussbestimmungen
 Inkrafttreten
@@ -262,6 +253,10 @@ Eingefügt durch B vom 24. Juni 2009 (OS 64, 569). In Kraft seit 1. Januar 2010.
 2010.
 5 Aufgehoben durch Vollzugsverordnung zur Personalverordnung vom 6. Juli
 2011 (OS 66, 680; ABl 2011, 2129). In Kraft seit 1. Januar 2012.
+6 Fassung gemäss B vom 27. März 2013 (OS 68, 206; ABl 2013-04-12). In Kraft
+seit 1. Juli 2013.
+7 Aufgehoben durch B vom 27. März 2013 (OS 68, 206; ABl 2013-04-12). In
+Kraft seit 1. Juli 2013.
 2
 
 6
