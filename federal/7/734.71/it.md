@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20130301-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.71
 
 (OAEl)
-del 14 marzo 2008 (Stato 1° marzo 2013)
+del 14 marzo 2008 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 capoverso 2 della legge del 23 marzo 20071
@@ -146,9 +146,9 @@ Approvvigionamento elettrico. O
 
 734.71
 
-3 In caso di controversie in relazione all’attribuzione di consumatori finali, produttori di energia e gestori di reti nonché all’indennizzo in caso di cambiamento di
-allacciamento decide la Commissione dell’energia elettrica (ElCom).
+3 In caso di controversie in relazione all’attribuzione di consumatori finali, produtto-
 
+ri di energia e gestori di reti nonché all’indennizzo in caso di cambiamento di allacciamento decide la Commissione dell’energia elettrica (ElCom).
 Art. 4
 
 Tariffe per l’energia elettrica e contabilità per unità finali
@@ -780,9 +780,11 @@ almeno alle rimunerazioni secondo le appendici 1.1 fino a 1.5 dell’ordinanza d
 3 Può rifiutarsi di rimunerare l’elettricità ritirata ai sensi degli articoli 7a della legge
 del 26 giugno 1998 sull’energia, se il produttore non presenta in tempo utile le
 informazioni richieste o se infrange le regole.
-4 Elabora i piani previsionali e li consegna agli altri gruppi di bilancio e alla società
+4
 
+Elabora i piani previsionali e li consegna agli altri gruppi di bilancio e alla società
 nazionale di rete.
+
 5 I gruppi di bilancio sono tenuti secondo il piano previsionale a ritirare l’elettricità
 
 del gruppo di bilancio per le energie rinnovabili proporzionalmente all’energia
@@ -850,6 +852,97 @@ prezzi dell’energia di compensazione si basano su quelli dell’energia di reg
 Se dalla vendita di energia di compensazione risulta un guadagno, il relativo importo
 deve essere preso in considerazione nel calcolo dei costi di cui all’articolo 15 capoverso 2 lettera a.
 
+Capitolo 4a:26
+Informazioni sul mercato all’ingrosso dell’energia elettrica
+Art. 26a
+
+Obbligo d’informazione
+
+1 Chi ha sede o domicilio in Svizzera, opera in un mercato all’ingrosso dell’energia
+
+elettrica dell’UE ed è tenuto a rilasciare informazioni alle autorità dell’UE o degli
+Stati membri ai sensi del Regolamento (UE) n. 1227/2011 (Regolamento UE
+REMIT)27 deve fornire contemporaneamente le medesime informazioni, nella stessa
+forma, anche alla ElCom.
+2 Alla ElCom devono essere forniti, in particolare, dati concernenti:
+
+a.
+25
+26
+27
+
+le transazioni di prodotti all’ingrosso;
+RS 730.0
+Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° lug. 2013 (RU 2013 559).
+R (UE) n. 1227/2011 del Parlamento europeo e del Consiglio del 25 ott. 2011 concernente
+l’integrità e la trasparenza del mercato dell’energia all’ingrosso, testo conformemente a
+GU L 326 dell’8.12.2011, pag. 1.
+
+13
+
+734.71
+b.
+
+Energia
+
+la capacità, la disponibilità e l’indisponibilità, nonché l’impiego di impianti
+per la produzione e il trasporto di energia elettrica.
+
+3 Alla ElCom devono inoltre essere fornite le informazioni privilegiate pubblicate ai
+
+sensi del Regolamento UE REMIT. La ElCom può stabilire il momento della fornitura di questi dati.
+4 Inoltre devono essere comunicate alla ElCom la ditta o il nome, la forma giuridica
+
+nonché la sede o il domicilio. In alternativa, può essere fornito anche l’insieme di
+dati richiesto nell’UE per la registrazione in conformità al Regolamento UE REMIT.
+5 La
+
+ElCom può consentire eccezioni all’obbligo d’informazione, in particolare
+quando si può presumere che i dati in questione siano di importanza marginale per i
+mercati dell’energia elettrica.
+
+6 Sono considerati prodotti energetici all’ingrosso i seguenti contratti e derivati,
+
+indipendentemente dal fatto che siano negoziati in borsa o in altro modo:
+a.
+
+i contratti relativi al trasporto e alla fornitura di energia elettrica che non
+riguardino direttamente l’impiego di tale energia elettrica da parte dei consumatori finali;
+
+b.
+
+i derivati relativi alla produzione, al commercio, alla fornitura e al trasporto
+dell’energia elettrica.
+
+Art. 26b
+
+Elaborazione dei dati da parte della ElCom
+
+1 La ElCom può elaborare i dati ricevuti dalle persone soggette all’obbligo d’infor-
+
+mazione.
+2 La ElCom stabilisce il momento della prima fornitura dei dati.
+
+Art. 26c
+
+Sistema informativo
+
+1 La ElCom gestisce un sistema informativo per i dati e lo struttura secondo le
+
+categorie di cui all’articolo 26a capoverso 2 lettere a e b, nonché capoversi 3 e 4.
+2 Garantisce un esercizio sicuro del sistema e protegge i dati contro qualsiasi accesso
+
+non autorizzato mediante misure organizzative e tecniche.
+3 Conserva i dati fino a quando ne ha bisogno, comunque non oltre dieci anni dalla
+loro fornitura. Successivamente, li mette a disposizione dell’Archivio federale. I dati
+di cui l’Archivio federale non ritiene necessaria l’archiviazione sono cancellati.
+
+14
+
+Approvvigionamento elettrico. O
+
+734.71
+
 Capitolo 5: Disposizioni finali
 Sezione 1: Esecuzione
 Art. 27
@@ -861,25 +954,17 @@ cui non sia affidata a un’altra autorità.
 
 vigore della presente ordinanza, riferisce al Consiglio federale sull’adeguatezza,
 efficacia e efficienza dei provvedimenti previsti nella LAEl e nella presente ordinanza.
-4 Prima di emanare le direttive di cui agli articoli 3 capoversi 1 e 2, 7 capoverso 2, 8
+4
 
+Prima di emanare le direttive di cui agli articoli 3 capoversi 1 e 2, 7 capoverso 2, 8
 capoverso 2, 12 capoverso 2, 13 capoverso 1, 17 e 23 capoverso 2, i gestori di rete
-25
-
-RS 730.0
-
-13
-
-734.71
-
-Energia
-
 consultano in particolare i rappresentanti dei consumatori finali e dei produttori.
 Pubblicano le direttive su un unico sito Internet liberamente accessibile. Se non
 riescono ad accordarsi su queste direttive in tempo utile o se queste non sono adeguate, l’UFE può emanare disposizioni di esecuzione in questi settori.
+
 5 Per il ricorso a organizzazioni private si applicano per analogia gli articoli 23–25
 
-dell’ordinanza del 7 dicembre 199826 sull’energia.
+dell’ordinanza del 7 dicembre 199828 sull’energia.
 
 Sezione 2: Modifica del diritto vigente
 Art. 28
@@ -892,9 +977,21 @@ Misurazione del profilo di carico con trasmissione automatica
 dei dati
 
 I produttori con condizioni di raccordo di cui all’articolo 28a della legge del
-26 giugno 199827 sull’energia sono esentati dall’obbligo di installazione di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati di
+26 giugno 199829 sull’energia sono esentati dall’obbligo di installazione di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati di
 cui all’articolo 8 capoverso 5, indipendentemente dalla loro potenza di allacciamento.
+
+28
+29
+
+RS 730.01
+RS 730.0
+
+15
+
+734.71
 Art. 30
+
+Energia
 
 Adeguamento dei contratti esistenti
 
@@ -915,19 +1012,7 @@ ElCom secondo l’articolo 20 capoverso 1 deve riportare gli altri costi nella r
 trasporto e illustrare in che modo questi non sono coperti dal corrispettivo per
 l’utilizzazione della rete.
 
-26
-27
-
-14
-
-RS 730.01
-RS 730.0
-
-Approvvigionamento elettrico. O
-
-734.71
-
-Sezione 4:28
+Sezione 4:30
 Disposizioni transitorie della modifica del 12 dicembre 2008
 Art. 31a
 
@@ -947,7 +1032,7 @@ per questi impianti possa essere computato senza la riduzione di cui al capovers
 3 Se il corrispettivo per l’utilizzazione della rete per il 2009 è inferiore a quello
 
 dichiarato per il 2008, la ElCom può approvare per il 2009 l’applicazione del corrispettivo del 2008.
-Art. 31b29
+Art. 31b31
 Art. 31c
 
 Applicazione delle nuove tariffe, pubblicazione e rimborso
@@ -956,6 +1041,18 @@ Applicazione delle nuove tariffe, pubblicazione e rimborso
 
 probabili tariffe risultanti dagli articoli 13, 31a e 31b.
 2 Pubblicano queste tariffe secondo l’articolo 10 al più tardi entro il 1° aprile 2009.
+30
+31
+
+16
+
+Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+Abrogato dal n. I dell’O del 30 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 559).
+
+Approvvigionamento elettrico. O
+
+734.71
+
 3 Rimborsano al più presto la differenza rispetto alle tariffe fatturate fino alla fine di
 
 marzo 2009, al più tardi nel conteggio definitivo successivo al 1° luglio 2009.
@@ -972,32 +1069,18 @@ agli organi giudiziari.
 possono essere adeguate agli articoli 13 capoverso 4, 15 capoverso 2 lettera a, 31a–
 31c, se l’interesse pubblico per l’applicazione di queste disposizioni prevale sull’interesse privato per l’attuazione della decisione.
 
-28
-29
-
-Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-Abrogato dal n. I dell’O del 30 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 559).
-
-15
-
-734.71
-
-Energia
-
-Sezione 5: Entrata in vigore30
+Sezione 5: Entrata in vigore32
 Art. 32
 
-…31
+…33
 
 1 Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° aprile 2008.
 2 L’articolo 11 capoversi 1 e 4 entra in vigore il 1° gennaio 2009.
 3 L’articolo 2 capoverso 2 lettera d entra in vigore il 1° gennaio 2010.
 4 Il numero 2 dell’allegato (ordinanza sull’energia) entra in vigore come segue:
 
-30
-31
-
-16
+32
+33
 
 a.
 
@@ -1016,11 +1099,13 @@ le altre disposizioni del numero 2 dell’allegato entrano in vigore il 1° genn
 Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
 Abrogata dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
 
+17
+
 734.71
 
-Approvvigionamento elettrico. O
+Energia
 
-Allegato 132
+Allegato 134
 (art. 13 cpv. 3bis)
 
 Determinazione del costo medio ponderato del capitale
@@ -1086,15 +1171,15 @@ rischi per il capitale di terzi. Se quest’ultimo è uguale o inferiore al 2 pe
 cento, il valore del supplemento di solvibilità è determinato in base alla
 media degli ultimi cinque anni. Se il tasso d’interesse esente da rischi per il
 
-32
+34
+
+18
 
 Introdotto dal n. II dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
 
-17
+Approvvigionamento elettrico. O
 
 734.71
-
-Energia
 
 capitale di terzi è superiore al 2 per cento, il valore del supplemento di solvibilità è determinato in base alla media annua dell’anno civile precedente.
 2.4
@@ -1166,16 +1251,14 @@ del 5,5 per cento,
 5,0 per cento;
 c. uguale o maggiore del 5,5 per cento,
 5,5 per cento.
-
-18
+19
 
 734.71
-
-Approvvigionamento elettrico. O
-
 4.4
 
 5
+
+Energia
 
 I valori limite il cui superamento, in senso positivo o negativo, deve essere
 preso in considerazione (n. 2.2) sono: 4,5 e 5,5 per cento.
@@ -1241,6 +1324,8 @@ del 4,0 per cento,
 f. uguale o maggiore del 4,0 per cento e minore
 del 4,5 per cento,
 
+20
+
 2,00 per cento;
 2,25 per cento;
 2,75 per cento;
@@ -1248,11 +1333,7 @@ del 4,5 per cento,
 3,75 per cento;
 4,25 per cento;
 
-19
-
-734.71
-
-Energia
+Approvvigionamento elettrico. O
 
 g.
 h.
@@ -1260,6 +1341,8 @@ h.
 uguale o maggiore del 4,5 per cento e minore
 del 5,0 per cento,
 uguale o maggiore del 5,0 per cento,
+
+734.71
 
 4,75 per cento;
 5,00 per cento.
@@ -1310,28 +1393,23 @@ e. uguale o maggiore dell’1,375 per cento,
 I valori limite il cui superamento, in senso positivo o negativo, deve essere
 preso in considerazione (n. 2.3) sono: 0,625, 0,875, 1,125 e 1,375 per cento.
 
-20
-
-Approvvigionamento elettrico. O
-
-734.71
-Allegato 233
-(art. 28)
-
-Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
-…34
-
-33
-34
-
-Originario allegato
-Le mod. possono essere consultate alla RU 2008 1223.
-
 21
 
 734.71
 
+Energia
+
+Allegato 235
+(art. 28)
+
+Modifica del diritto vigente
+Le ordinanze qui appresso sono modificate come segue:
+…36
+
+35
+36
+
 22
 
-Energia
+Originario allegato
+Le mod. possono essere consultate alla RU 2008 1223.
