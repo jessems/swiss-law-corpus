@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Zivilstandsverordnung vom 28. April 2004 (ZStV)"
 short: "ZStV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zivilstandsverordnung
 211.112.2
 
 (ZStV)
-vom 28. April 2004 (Stand am 1. Januar 2013)
+vom 28. April 2004 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 40, 43a, 44 Absatz 2, 45a Absatz 3, 48, 103 und Schlusstitel
@@ -249,8 +249,8 @@ Erhebung von Gebühren.
 gen kantonalen Ausländerbehörde Tatsachen, die darauf hindeuten, dass mit einer
 beabsichtigten oder erfolgten Eheschliessung oder Begründung einer eingetragenen
 Partnerschaft eine Umgehung der Bestimmungen über Zulassung und Aufenthalt
-von Ausländerinnen und Ausländer bezweckt wird (Art. 82 Abs. 2 und 3 der V vom
-24. Okt. 200714 über Zulassung, Aufenthalt und Erwerbstätigkeit, VZAE).
+von Ausländerinnen und Ausländern bezweckt wird (Art. 82 Abs. 2 und 3 der V
+vom 24. Okt. 200714 über Zulassung, Aufenthalt und Erwerbstätigkeit, VZAE).
 3 Das EAZW erlässt die nötigen Weisungen und übt die Aufsicht aus.
 
 11
@@ -809,12 +809,10 @@ vollständig und auf dem neusten Stand sind.
 2 Die beteiligten Personen haben die erforderlichen Dokumente vorzulegen. Diese
 dürfen nicht älter als sechs Monate sein. Ist die Beschaffung solcher Dokumente
 unmöglich oder offensichtlich unzumutbar, sind in begründeten Fällen ältere Dokumente zulässig.
-3 …45
 
 42
 43
 44
-45
 
 12
 
@@ -824,13 +822,12 @@ Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6463).
 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 2923).
-Aufgehoben durch Ziff. I der V vom 28. Juni 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 2923).
 
 Zivilstandsverordnung
 
 211.112.2
 
+3 …45
 4 Personenstandsdaten, die im System abrufbar sind, müssen nicht mit Dokumenten
 
 nachgewiesen werden.46
@@ -841,11 +838,17 @@ mitwirken.
 6 Wird eine ausländische Person nach Artikel 15a Absatz 2 in das Personenstands-
 
 register aufgenommen, so können die Kantone vorsehen, dass die Akten der Aufsichtsbehörde zur Prüfung zu unterbreiten sind.47
-7 Besteht der begründete Verdacht, dass Dokumente gefälscht oder unrechtmässig
+7 Die Zivilstandsbehörde zeigt den zuständigen kantonalen Strafverfolgungsbehör-
 
-verwendet worden sind, so werden diese zuhanden der zuständigen kantonalen
-Strafverfolgungsbehörde eingezogen.
-Art. 16a48
+den Straftaten an, die sie bei ihrer amtlichen Tätigkeit feststellt (Art. 43a Abs. 3bis
+ZGB). Sie zieht zuhanden der zuständigen Behörde die Dokumente ein, bei denen
+der begründete Verdacht besteht, dass sie gefälscht oder unrechtmässig verwendet
+worden sind. Die zuständigen Behörden treffen umgehend die nötigen Schutzmassnahmen.48
+8 Meldet die Zivilstandsbehörde der für die Klage auf Ungültigerklärung zuständi-
+
+gen Behörde, dass bei einer Ehe oder eingetragenen Partnerschaft Anlass zur Annahme eines Ungültigkeitsgrundes besteht (Art. 106 Abs. 1 zweiter Satz ZGB, Art. 9
+Abs. 2 zweiter Satz PartG), so informiert sie die Aufsichtsbehörde darüber.49
+Art. 16a50
 
 Richtigkeitsbestätigung
 
@@ -863,11 +866,39 @@ bei der Prüfung des Standes der im System abrufbaren Daten.
 2 Vor der Entgegennahme der Richtigkeitsbestätigung macht die Zivilstandsbeamtin
 
 oder der Zivilstandsbeamte auf die strafrechtlichen Folgen der Erschleichung einer
-falschen Beurkundung aufmerksam (Art. 253 Strafgesetzbuch49). Ausfertigung und
+falschen Beurkundung aufmerksam (Art. 253 Strafgesetzbuch51). Ausfertigung und
 Entgegennahme sind kostenfrei.
 3 Die Richtigkeitsbestätigung ist von der betroffenen Person oder der Person, die sie
 
-gesetzlich vertritt, zu unterschreiben. Ausser in besonders begründeten Ausnahmefällen ist die Unterschrift in Gegenwart einer Zivilstandsbeamtin oder eines Zivilstandsbeamten anzubringen.
+gesetzlich vertritt, zu unterschreiben. Ausser in besonders begründeten Ausnahme45
+46
+47
+48
+49
+50
+51
+
+Aufgehoben durch Ziff. I der V vom 28. Juni 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 2923).
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+SR 311.0
+
+13
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+fällen ist die Unterschrift in Gegenwart einer Zivilstandsbeamtin oder eines Zivilstandsbeamten anzubringen.
 4 Die Richtigkeitsbestätigung wird zusammen mit den Belegen zum Beurkundungs-
 
 vorgang archiviert.
@@ -881,27 +912,10 @@ Personenstand durch Abgabe einer Erklärung vor der Zivilstandsbeamtin oder dem
 Zivilstandsbeamten unter folgenden Voraussetzungen bewilligen:
 a.
 
-46
-47
-48
-49
-
 Die zur Mitwirkung verpflichtete Person weist nach, dass es ihr nach hinreichenden Bemühungen unmöglich oder unzumutbar ist, die entsprechenden
 Urkunden zu beschaffen; und
-Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-SR 311.0
 
-13
-
-211.112.2
 b.
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 die Angaben sind nach den zur Verfügung stehenden Unterlagen und Informationen nicht streitig.
 
@@ -910,14 +924,20 @@ die Angaben sind nach den zur Verfügung stehenden Unterlagen und Informationen 
 zur Wahrheit, weist sie auf die Straffolgen einer falschen Erklärung hin und beglaubigt ihre Unterschrift.
 3 Erklärt sich die Aufsichtsbehörde für unzuständig, so erlässt sie eine formelle
 
-Verfügung und fordert die betroffene Person auf, zur Feststellung des Personenstandes das zuständige Gericht anzurufen.50
-Art. 1851
+Verfügung und fordert die betroffene Person auf, zur Feststellung des Personenstandes das zuständige Gericht anzurufen.52
+Art. 1853
 
 Unterschrift
 
 1 Eigenhändig und in Gegenwart der Person, die für die Entgegennahme oder Beur-
 
 kundung zuständig ist, sind zu unterschreiben die:
+
+52
+53
+
+14
+
 a.
 
 Zustimmung zur Anerkennung (Art. 11 Abs. 4);
@@ -948,11 +968,17 @@ g.
 
 Namenserklärung nach Artikel 8a Schlusstitel ZGB (Art. 14a Abs. 2);
 
-h.52
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
 
-Namenserklärung nach Artikel 13d Schlusstitel ZGB oder Artikel 37a PartG
+Zivilstandsverordnung
+
+211.112.2
+
+h.54 Namenserklärung nach Artikel 13d Schlusstitel ZGB oder Artikel 37a PartG
 (Art. 14b Abs. 2);
-
 i.
 
 Bestätigung der Richtigkeit der Angaben (Art. 16a);
@@ -969,43 +995,24 @@ l.
 
 Zustimmung des Kindes zur Namensänderung (Art. 37b Abs. 2);
 
-m. Erklärung über die Voraussetzungen für die Eheschliessung (Art. 65 Abs. 1);
-
-50
-51
-52
-
-14
-
+m.55 Erklärung über die Voraussetzungen für die Eheschliessung (Art. 65 Abs. 1
+und 2);
 n.
 
 Bestätigung der Trauung (Art. 71 Abs. 4);
 
-o.
-
-Erklärung über die Voraussetzungen für die Begründung einer eingetragenen
-Partnerschaft (Art. 75d Abs. 1);
-
+o.56 Erklärung über die Voraussetzungen für die Begründung einer eingetragenen
+Partnerschaft (Art. 75d Abs. 1 und 2);
 p.
 
 Erklärung über die Begründung der eingetragenen Partnerschaft (Art. 75k
 Abs. 2).
 
-Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-In Kraft vom 1. Jan. 2013 bis zum 31. Dez. 2013.
-
-Zivilstandsverordnung
-
-211.112.2
-
 2 Ist eine unterschriftsbereite Person ausserstande zu unterschreiben, so wird dies
 
 von der nach Artikel 4 oder 5 zuständigen Amtsperson mit einer Begründung
 schriftlich festgehalten.
-Art. 18a53
+Art. 18a57
 
 Beglaubigung
 
@@ -1018,12 +1025,34 @@ vergewissert sie sich über deren Identität.
 
 der zuständigen Behörde ausgefertigt worden ist, so kann sie die Beglaubigung
 durch die zuständige Amtsstelle im Inland oder Ausland verlangen.
-Art. 1954
+Art. 1958
 
 Frist für die Beurkundung von Personenstandsdaten
 
 Nachgewiesene Personenstandsdaten sind unverzüglich zu beurkunden.
-Art. 19a55
+
+54
+55
+56
+57
+58
+
+In Kraft vom 1. Jan. 2013 bis zum 31. Dez. 2013.
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+
+15
+
+211.112.2
+Art. 19a59
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Fehler
 
@@ -1036,7 +1065,7 @@ Fehler zu melden.
 vor der Behebung der Fehler anzuhören.
 
 2. Abschnitt: Zuständigkeit
-Art. 2056
+Art. 2060
 
 Geburt
 
@@ -1048,34 +1077,14 @@ beurkundet, in dem die Mutter das Fahrzeug verlassen hat.
 
 Geburt eines Findelkindes wird im Zivilstandskreis des Auffindungsortes
 beurkundet; die Beurkundung umfasst Angaben über Ort, Zeit und Umstände der
-
-53
-54
-55
-56
-
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-15
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 Auffindung, das Geschlecht des Kindes sowie sein vermutliches Alter und allfällige
 körperliche Kennzeichen.
+
 4 Werden Abstammung, Geburtsort und Geburtszeit eines Findelkindes später fest-
 
 gestellt, so wird die nach Absatz 3 durchgeführte Beurkundung auf Verfügung der
 Aufsichtsbehörde gelöscht und die Geburt neu beurkundet.
-Art. 20a57
+Art. 20a61
 
 Tod
 
@@ -1093,6 +1102,24 @@ vilstandskreis gestorben ist, so wird die nach Absatz 3 durchgeführte Beurkundu
 auf Verfügung der Aufsichtsbehörde gelöscht und der Tod vom zuständigen Zivilstandsamt neu beurkundet. Vorbehalten bleibt die Bereinigung der Angaben über
 Todesort, Todesdatum und Todeszeit von Amtes wegen oder, wenn der Nachweis
 streitig ist, auf Anordnung des Gerichtes.
+
+59
+60
+61
+
+16
+
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+
+Zivilstandsverordnung
+
+211.112.2
+
 5 Kann die Person innert einer absehbaren Frist nicht identifiziert werden, so werden
 Ort, Datum und Zeit des Todes oder der Auffindung der Leiche, das Geschlecht, das
 mutmassliche Alter, allfällige körperliche Kennzeichen und Angaben über die
@@ -1101,34 +1128,15 @@ Umstände des Todes oder der Auffindung der Leiche beurkundet.
 
 Absatz 5 durchgeführte Beurkundung auf Verfügung der Aufsichtsbehörde mit
 einem Hinweis ergänzt, um wen es sich handelt, und der Tod neu beurkundet.
-Art. 20b58
+Art. 20b62
 
 Besondere Fälle von Geburt und Tod
 
 1 Die Zuständigkeit für die Beurkundung der Geburten und Todesfälle, die sich an
 
 Bord eines Luftfahrzeuges oder eines Seeschiffes ereignen, richtet sich nach den
-Artikeln 18 und 19 der Verordnung vom 22. Januar 196059 über die Rechte und
-Pflichten des Kommandanten eines Luftfahrzeuges und nach Artikel 56 des Seeschifffahrtgesetzes vom 23. September 195360.
-
-57
-58
-59
-60
-
-16
-
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-SR 748.225.1
-SR 747.30
-
-Zivilstandsverordnung
-
-211.112.2
-
+Artikeln 18 und 19 der Verordnung vom 22. Januar 196063 über die Rechte und
+Pflichten des Kommandanten eines Luftfahrzeuges und nach Artikel 56 des Seeschifffahrtgesetzes vom 23. September 195364.
 2 Erscheint der Tod einer Person als sicher, obwohl niemand die Leiche gesehen hat,
 
 so wird er gestützt auf eine gerichtliche Verfügung im Zivilstandskreis des wahrscheinlichen Todesortes beurkundet (Art. 34 und 42 ZGB).
@@ -1136,18 +1144,46 @@ so wird er gestützt auf eine gerichtliche Verfügung im Zivilstandskreis des wa
 
 beigebracht werden können, werden gestützt auf eine gerichtliche Verfügung durch
 das Zivilstandsamt am Sitz des nach kantonalem Recht zuständigen Gerichts beurkundet (Art. 40 Abs. 1 Bst. a).
-Art. 2161
+Art. 2165
 
-Trauungen und Erklärungen62
+Trauungen und Erklärungen66
 
 1 Die Trauung und die Erklärungen über die Begründung der eingetragenen Partner-
 
 schaft, über die Anerkennung eines Kindes sowie über die Namensführung werden
-vom Zivilstandsamt beurkundet, das die Amtshandlung durchgeführt hat.63
+vom Zivilstandsamt beurkundet, das die Amtshandlung durchgeführt hat.67
 2 Ist die Erklärung über die Anerkennung eines Kindes oder über die Namensfüh-
 
 rung von einer Vertretung der Schweiz im Ausland entgegengenommen worden, so
-richtet sich die Zuständigkeit für die Beurkundung sinngemäss nach Artikel 23.64
+richtet sich die Zuständigkeit für die Beurkundung sinngemäss nach Artikel 23.68
+
+62
+63
+64
+65
+66
+67
+68
+
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+SR 748.225.1
+SR 747.30
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+
+17
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 3 Die Anerkennung eines Kindes vor Gericht oder durch letztwillige Verfügung wird
 
 vom Zivilstandsamt am Sitz des Gerichts oder am Ort der Testamentseröffnung
@@ -1174,26 +1210,7 @@ Aufsichtsbehörde ist dafür verantwortlich, dass die mitgeteilten Personenstand
 
 4 Das kantonale Recht regelt die internen Zuständigkeiten.
 
-61
-62
-63
-64
-
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-
-17
-
-211.112.2
-Art. 2365
-
-Ergänzungs- und Ausführungserlasse zum ZGB
+Art. 2369
 
 Ausländische Entscheidungen und Urkunden über den Zivilstand
 
@@ -1222,26 +1239,35 @@ wenn eine Zuständigkeit nach Buchstabe a oder b entfällt: im Geburtskanton.
 3 Die Aufsichtsbehörde meldet der zuständigen kantonalen Ausländerbehörde am
 
 Aufenthaltsort der betroffenen Person anlässlich der Verfügung nach Artikel 32
-Absatz 1 IPRG66 Tatsachen, die im Zusammenhang mit einer im Ausland erfolgten
-Eheschliessung oder Begründung einer eingetragenen Partnerschaft auf eine Umgehung der Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und
-Ausländern hindeuten (Art. 82 Abs. 2 und 3 VZAE67). Sie teilt ihr auch das Resultat
+Absatz 1 IPRG70 Tatsachen, die im Zusammenhang mit einer im Ausland erfolgten
+Eheschliessung oder Begründung einer eingetragenen Partnerschaft auf eine Umge69
+70
+
+18
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+SR 291
+
+Zivilstandsverordnung
+
+211.112.2
+
+hung der Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und
+Ausländern hindeuten (Art. 82 Abs. 2 und 3 VZAE71). Sie teilt ihr auch das Resultat
 allfälliger Abklärungen sowie die Verweigerung oder Anerkennung mit.
 4 Das kantonale Recht regelt die Zuständigkeit für die Beurkundung nach Artikel 2
 
 Absatz 2 Buchstabe a oder Absatz 3.
-Art. 23a68
+5 Die Anzeige der festgestellten Straftaten und die Schutzmassnahmen richten sich
+
+nach Artikel 16 Absatz 7. Die Meldung an die Behörde, die für die Klage auf Ungültigerklärung einer Ehe oder eingetragenen Partnerschaft zuständig ist, richtet sich
+nach Artikel 16 Absatz 8.72
+Art. 23a73
 
 Vorsorgeauftrag
 
 Jedes Zivilstandsamt ist auf Antrag zuständig für:
-
-65
-66
-67
-68
-
-18
-
 a.
 
 die Eintragung der Tatsache, dass ein Vorsorgeauftrag errichtet worden ist,
@@ -1255,17 +1281,6 @@ c.
 
 die Löschung einer Eintragung.
 
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-SR 291
-SR 142.201
-Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-
-Zivilstandsverordnung
-
-211.112.2
-
 3. Abschnitt: Erfassen
 Art. 24
 
@@ -1273,7 +1288,7 @@ Namen
 
 1 Namen werden so erfasst, wie sie in den Zivilstandsurkunden oder, wenn solche
 
-fehlen, in anderen massgebenden Ausweisen geschrieben sind, soweit es der Standardzeichensatz (Art. 80) erlaubt.69
+fehlen, in anderen massgebenden Ausweisen geschrieben sind, soweit es der Standardzeichensatz (Art. 80) erlaubt.74
 2 Als Ledigname einer Person wird der Name erfasst, den sie:
 
 a.
@@ -1282,7 +1297,7 @@ unmittelbar vor ihrer ersten Eheschliessung oder Begründung einer eingetragenen
 
 b.
 
-gestützt auf einen Namensänderungsentscheid als neuen Ledignamen erworben hat.70
+gestützt auf einen Namensänderungsentscheid als neuen Ledignamen erworben hat.75
 
 3 Amtliche Namen, die weder Familiennamen noch Vornamen sind, werden als
 
@@ -1290,12 +1305,33 @@ gestützt auf einen Namensänderungsentscheid als neuen Ledignamen erworben hat.
 4 Namen dürfen weder weggelassen noch übersetzt noch in ihrer Reihenfolge geän-
 
 dert werden.
+71
+72
+73
+74
+75
+
+SR 142.201
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+
+19
+
+211.112.2
 Art. 25
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Titel und Grade
 
 Titel und Grade werden nicht erfasst.
-Art. 2671
+Art. 2676
 
 Ortsnamen
 
@@ -1316,11 +1352,6 @@ Art. 27
 Ausländische Staatsangehörigkeit und Staatenlosigkeit
 
 Erfasst werden:
-
-69
-70
-71
-
 a.
 
 ausländische Staatsangehörigkeiten, wenn eine Person das Schweizer Bürgerrecht nicht besitzt;
@@ -1328,19 +1359,6 @@ ausländische Staatsangehörigkeiten, wenn eine Person das Schweizer Bürgerrech
 b.
 
 die Staatenlosigkeit.
-
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-19
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 4. Abschnitt: Abschliessen
 Art. 28
@@ -1361,11 +1379,25 @@ Durch die Zivilstandsbehörden
 
 Artikel 43 ZGB erfolgt auf Verfügung der Aufsichtsbehörde; vor der Beurkundung
 eines neuen Zivilstandsereignisses festgestellte Ungenauigkeiten können jedoch
-durch das fehlbare Zivilstandsamt in eigener Verantwortung behoben werden.72
+durch das fehlbare Zivilstandsamt in eigener Verantwortung behoben werden.77
+76
+77
+
+20
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+
+Zivilstandsverordnung
+
+211.112.2
+
 2 Sind mehrere Aufsichtsbehörden betroffen, so ist für die Bereinigung nach den
 
 Weisungen des EAZW vorzugehen.
-3 und 4 …73
+3 und 4 …78
 
 Art. 30
 
@@ -1374,7 +1406,7 @@ Durch die Gerichte
 1 Unter Vorbehalt von Artikel 29 entscheiden die Gerichte über die Bereinigung der
 
 Beurkundung von Personenstandsdaten (Art. 42 ZGB).
-2 …74
+2 …79
 
 6. Abschnitt: Belege
 Art. 31
@@ -1383,25 +1415,7 @@ Ablage
 
 Die Kantone sorgen für eine zweckmässige Ablage der Belege zur Beurkundung der
 Personenstandsdaten (Art. 7).
-
-72
-73
-74
-
-20
-
-Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 3061).
-Aufgehoben durch Ziff. II 2 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, mit Wirkung seit 1. Jan. 2011
-(AS 2010 3053).
-
-Zivilstandsverordnung
-
 Art. 32
-
-211.112.2
 
 Aufbewahrungsfrist
 
@@ -1423,11 +1437,29 @@ zurückgegeben werden. Sie sind durch beglaubigte Kopien zu ersetzen.
 
 4. Kapitel: Meldepflichten
 1. Abschnitt: Geburt und Tod
-Art. 3475
+Art. 3480
 
 Geburt
 
 Zur Meldung der Geburt verpflichtet sind:
+78
+79
+
+80
+
+Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 3061).
+Aufgehoben durch Ziff. II 2 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, mit Wirkung seit 1. Jan. 2011
+(AS 2010 3053).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+
+21
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 a.
 
 wenn das Kind in einem Spital, einem Geburtshaus oder einer vergleichbaren Einrichtung geboren worden ist, die Leitung der Einrichtung; sie kann
@@ -1447,7 +1479,7 @@ d.
 
 wenn die Geburt nicht gemeldet worden ist, jede Behörde, welcher die Geburt zur Kenntnis kommt.
 
-Art. 34a76
+Art. 34a81
 
 Tod
 
@@ -1455,22 +1487,9 @@ Tod
 
 a.
 
-75
-76
-
 wenn die Person in einem Spital, in einem Alters- und Pflegeheim oder einer
 vergleichbaren Einrichtung gestorben ist, die Leitung der Einrichtung; sie
 kann unter Wahrung der Verantwortung Mitarbeitende mit der Meldung beauftragen;
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-21
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 b.
 
@@ -1490,7 +1509,7 @@ Meldung des Todes bevollmächtigen.
 3 Wer beim Tod einer unbekannten Person zugegen war oder die Leiche einer unbe-
 
 kannten Person findet, hat unverzüglich die Polizeibehörde zu benachrichtigen.
-Diese leitet die Meldung an das Zivilstandsamt weiter.77
+Diese leitet die Meldung an das Zivilstandsamt weiter.82
 Art. 35
 
 Zuständige Behörde, Form und Frist der Meldung
@@ -1499,7 +1518,24 @@ Zuständige Behörde, Form und Frist der Meldung
 
 Tagen dem Zivilstandsamt schriftlich oder durch persönliche Vorsprache zu melden.
 Der Tod einer unbekannten Person und das Auffinden der Leiche einer unbekannten
-Person sind innert zehn Tagen zu melden.78
+Person sind innert zehn Tagen zu melden.83
+81
+82
+83
+
+22
+
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+
+Zivilstandsverordnung
+
+211.112.2
+
 2 Das Zivilstandsamt nimmt auch eine verspätete Meldung entgegen. Liegen zwischen der Geburt oder dem Todesfall einerseits und der Meldung andererseits mehr
 als dreissig Tage, so ersucht es die Aufsichtsbehörde um eine Verfügung.
 3 Es zeigt der Aufsichtsbehörde die Personen an, die ihrer Meldepflicht nicht recht-
@@ -1510,7 +1546,7 @@ zeitig nachgekommen sind (Art. 91 Abs. 2).
 satz 1 Buchstabe b den Tod durch Vermittlung einer Amtsstelle der Wohngemeinde
 der verstorbenen Person melden können. Die von der meldepflichtigen Person
 unterschriebene Meldung ist dem zuständigen Zivilstandsamt unverzüglich und im
-Original zuzustellen.79
+Original zuzustellen.84
 5 Wird der Tod oder eine Totgeburt gemeldet, so ist eine ärztliche Bescheinigung
 
 einzureichen.
@@ -1524,29 +1560,12 @@ oder ein Leichenpass ausgestellt werden.
 2 In Ausnahmefällen kann die nach kantonalem Recht zuständige Stelle die Bestat-
 
 tung erlauben oder den Leichenpass ausstellen, ohne dass ihr eine Bestätigung der
-77
-78
-79
-
-22
-
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-Zivilstandsverordnung
-
-211.112.2
-
 Anmeldung eines Todesfalles vorliegt. In diesem Fall muss sie unverzüglich Meldung an das Zivilstandsamt erstatten.
 3 Hat die Bestattung oder die Ausstellung des Leichenpasses vor der Meldung ohne
 
 behördliche Bewilligung stattgefunden, so darf die Eintragung nur mit Bewilligung
 der Aufsichtsbehörde vorgenommen werden.
-Art. 3780
+Art. 3785
 
 Name des Kindes miteinander verheirateter Eltern
 
@@ -1562,6 +1581,21 @@ Zivilstandsbeamten, welchen ihrer Ledignamen ihre Kinder tragen sollen.
 Kinder tragen sollen, so können sie mit der Geburtsmeldung des ersten Kindes oder
 innerhalb eines Jahres seit dessen Geburt gemeinsam schriftlich erklären, dass das
 Kind den Ledignamen des andern Elternteils tragen soll (Art. 270 Abs. 2 ZGB).
+
+84
+85
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+
+23
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 4 Die Erklärung kann in der Schweiz jeder Zivilstandsbeamtin oder jedem Zivil-
 
 standsbeamten abgegeben werden. Im Ausland kann sie der Vertretung der Schweiz
@@ -1569,7 +1603,7 @@ abgegeben werden.
 5 Die Unterschriften werden beglaubigt, wenn die Erklärung nach Absatz 3 nicht mit
 
 der Geburtsmeldung erfolgt.
-Art. 37a81
+Art. 37a86
 
 Name des Kindes nicht miteinander verheirateter Eltern
 
@@ -1591,20 +1625,7 @@ standsbeamten abgegeben werden. Im Ausland kann sie der Vertretung der Schweiz
 abgegeben werden.
 5 Die Unterschriften werden beglaubigt.
 
-80
-81
-
-Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-
-23
-
-211.112.2
-Art. 37b82
-
-Ergänzungs- und Ausführungserlasse zum ZGB
+Art. 37b87
 
 Zustimmung des Kindes
 
@@ -1615,7 +1636,7 @@ werden, wenn es zustimmt (Art. 270b ZGB).
 
 der Schweiz jeder Zivilstandsbeamtin oder jedem Zivilstandsbeamten abgeben. Im
 Ausland kann es die Zustimmung der Vertretung der Schweiz abgeben.
-Art. 37c83
+Art. 37c88
 
 Vornamen des Kindes
 
@@ -1626,7 +1647,23 @@ sofern die Eltern die elterliche Sorge nicht gemeinsam ausüben.
 2 Die Vornamen sind dem Zivilstandsamt mit der Geburtsmeldung mitzuteilen.
 3 Die Zivilstandsbeamtin oder der Zivilstandsbeamte weist Vornamen zurück, welche die Interessen des Kindes offensichtlich verletzen.
 
+86
+87
+88
+
+24
+
+Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Ursprünglich: Art. 37.
+
+Zivilstandsverordnung
+
 Art. 38
+
+211.112.2
 
 Findelkind
 
@@ -1647,25 +1684,14 @@ Schweizerinnen und Schweizer sowie ausländische Staatsangehörige, die zu
 Schweizerinnen oder Schweizern in einem familienrechtlichen Verhältnis stehen,
 haben ausländische Ereignisse, Erklärungen und Entscheidungen, die den Personenstand betreffen, der zuständigen Vertretung der Schweiz im Ausland zu melden.
 
-82
-83
-
-24
-
-Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Ursprünglich: Art. 37.
-
-Zivilstandsverordnung
-
-211.112.2
-
 5. Kapitel: Amtliche Mitteilungspflichten
 Art. 40
 
 Gerichte
 
 1 Die Gerichte teilen folgende Urteile mit:
+
+89
 
 a.
 
@@ -1679,11 +1705,14 @@ c.
 
 Verschollenerklärung und ihre Aufhebung;
 
-d.84 Ehescheidung (Art. 111 ff. ZGB) und Eheungültigerklärung (Art. 104 ff.
+d.89
+
+Ehescheidung (Art. 111 ff. ZGB) und Eheungültigerklärung (Art. 104 ff.
 ZGB), gegebenenfalls mit dem Hinweis, dass die Ungültigerklärung gestützt
 auf Artikel 105 Ziffer 4 ZGB erfolgte und dass damit das Kindesverhältnis
 zu allfälligen während der Ehe geborenen Kindern aufgehoben wird (Art. 109
 Abs. 3 ZGB);
+
 e.
 
 Namenssachen (Art. 29 und 30 ZGB);
@@ -1701,46 +1730,28 @@ h.
 
 Aufhebung der Anerkennung (Art. 259 Abs. 2 und 260a ZGB);
 
-i.
-
-Aufhebung der Adoption (Art. 269 ff. ZGB);
-
-j.85
-
-Geschlechtsänderung und damit verbundene Vornamensänderung;
-
-k.86 Feststellung des Personenstandes, sowie Berichtigung und Löschung von
-Personenstandsdaten (Art. 42 ZGB);
-l.87 Feststellung einer eingetragenen Partnerschaft;
-m.88 Auflösung (Art. 29 ff. PartG) und Ungültigerklärung (Art. 9 ff. PartG) einer
-eingetragenen Partnerschaft.
-2 Die amtliche Mitteilungspflicht umfasst auch die vor dem Gericht erfolgte Aner-
-
-kennung eines Kindes (Art. 260 Abs. 3 ZGB).
-
-84
-85
-86
-87
-88
-
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5625).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
 
 25
 
 211.112.2
-Art. 41
+i.
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+Aufhebung der Adoption (Art. 269 ff. ZGB);
+
+j.90 Geschlechtsänderung und damit verbundene Vornamensänderung;
+k.91 Feststellung des Personenstandes, sowie Berichtigung und Löschung von
+Personenstandsdaten (Art. 42 ZGB);
+l.92 Feststellung einer eingetragenen Partnerschaft;
+m.93 Auflösung (Art. 29 ff. PartG) und Ungültigerklärung (Art. 9 ff. PartG) einer
+eingetragenen Partnerschaft.
+2 Die amtliche Mitteilungspflicht umfasst auch die vor dem Gericht erfolgte Aner-
+
+kennung eines Kindes (Art. 260 Abs. 3 ZGB).
+Art. 41
 
 Verwaltungsbehörden
 
@@ -1753,10 +1764,10 @@ b.
 
 Erwerb und Verlust des Schweizer Bürgerrechts;
 
-c.89 Namensänderung (Art. 30 Abs. 1 ZGB);
-d.90 Namensänderung mit Bürgerrechtsänderung (Art. 271 Abs. 2 ZGB);
-e.91 Bürgerrechtsfeststellung (Art. 49 Abs. 1 des Bürgerrechtsgesetzes vom
-29. Sept. 195292).
+c.94 Namensänderung (Art. 30 Abs. 1 ZGB);
+d.95 Namensänderung mit Bürgerrechtsänderung (Art. 271 Abs. 2 ZGB);
+e.96 Bürgerrechtsfeststellung (Art. 49 Abs. 1 des Bürgerrechtsgesetzes vom
+29. Sept. 195297).
 Art. 42
 
 Weitere Fälle
@@ -1764,6 +1775,18 @@ Weitere Fälle
 1 Die nach kantonalem Recht zuständigen Gerichte und Verwaltungsbehörden teilen
 
 folgende Urteile oder Verfügungen mit:
+
+90
+91
+92
+93
+94
+95
+96
+97
+
+26
+
 a.
 
 Adoption (Art. 264 ff. ZGB);
@@ -1772,10 +1795,30 @@ b.
 
 testamentarische Anerkennung eines Kindes (Art. 260 Abs. 3 ZGB);
 
-c.93 Errichtung einer umfassenden Beistandschaft oder Feststellung der Wirksamkeit eines Vorsorgeauftrags für eine dauernd urteilsunfähige Person
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+SR 141.0
+
+Zivilstandsverordnung
+
+211.112.2
+
+c.98 Errichtung einer umfassenden Beistandschaft oder Feststellung der Wirksamkeit eines Vorsorgeauftrags für eine dauernd urteilsunfähige Person
 (Art. 449c ZGB) sowie Aufhebung der Beistandschaft (Art. 399 Abs. 2
 ZGB);
-d.94 Sperrung der Bekanntgabe der Daten und Aufhebung der Sperrung (Art. 46).
+d.99 Sperrung der Bekanntgabe der Daten und Aufhebung der Sperrung (Art. 46).
 2 Die Mitteilung nach Absatz 1 Buchstabe b erfolgt durch die das Testament eröff-
 
 nende Behörde (Art. 557 Abs. 1 ZGB) in der Form eines Testamentsauszuges.
@@ -1785,38 +1828,9 @@ Zuständige Behörde, Form und Frist der Mitteilung
 
 1 Die Mitteilung wird an die Aufsichtsbehörde am Sitz des Gerichts oder der Ver-
 
-waltungsbehörde gerichtet. Die Aufsichtsbehörde leitet sie an das für die Beurkundung zuständige Zivilstandsamt weiter.95
+waltungsbehörde gerichtet. Die Aufsichtsbehörde leitet sie an das für die Beurkundung zuständige Zivilstandsamt weiter.100
 2 Bundesgerichtsurteile sind der Aufsichtsbehörde am Sitz der ersten Instanz, Verwaltungsverfügungen des Bundes der Aufsichtsbehörde des Heimatkantons der
 betroffenen Person mitzuteilen.
-
-89
-90
-91
-92
-93
-94
-95
-
-26
-
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-SR 141.0
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-Zivilstandsverordnung
-
-211.112.2
-
 3 Bezeichnet das kantonale Recht intern eine andere Behörde (Art. 2), so sind die
 
 Mitteilungen nach den Absätzen 1 und 2 direkt dieser zuzustellen.
@@ -1831,16 +1845,42 @@ Abs. 1 Bst. c, bei einer verheirateten Person, sowie Bst. d, g, h und i);
 b.
 
 der Kindesschutzbehörde des Wohnsitzes der Mutter zur Zeit der Geburt des
-Kindes (Art. 40 Abs. 1 Bst. f und 2).96
+Kindes (Art. 40 Abs. 1 Bst. f und 2).101
 
 5 Die Mitteilung erfolgt unverzüglich, nachdem der Entscheid rechtskräftig gewor-
 
 den ist. Sie hat die Form eines Auszuges, der die vollständigen Personenstandsdaten
 auf Grund von Zivilstandsurkunden, das Dispositiv sowie das Datum des Eintritts
-der Rechtskraft enthält.97
+der Rechtskraft enthält.102
 6 Erfolgt die Mitteilung in Form einer Kopie, so bescheinigt die mitteilende Amts-
 
-stelle deren Übereinstimmung mit dem Originaldokument.98
+stelle deren Übereinstimmung mit dem Originaldokument.103
+
+98
+99
+100
+101
+102
+103
+
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+
+27
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 6. Kapitel: Bekanntgabe der Daten
 1. Abschnitt: Allgemeines
@@ -1855,7 +1895,7 @@ des Dienstverhältnisses weiter.
 2 Vorbehalten bleibt die Bekanntgabe von Personenstandsdaten auf Grund besonde-
 
 rer Vorschriften.
-Art. 44a99
+Art. 44a104
 
 Zuständigkeit für die Bekanntgabe
 
@@ -1867,28 +1907,8 @@ das die Beurkundung durchgeführt hat.
 folgender Zivilstandsämter:
 a.
 
-96
-97
-98
-99
-
 Urkunden über Zivilstandsereignisse werden vom Zivilstandsamt ausgestellt,
 das den Vorgang beurkundet hat.
-
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-27
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 b.
 
@@ -1907,7 +1927,7 @@ Art. 45
 
 Voraussetzungen der Bekanntgabe
 
-1 …100
+1 …105
 2 Personenstandsdaten, die noch nicht rechtsgültig beurkundet (Art. 28), zu bereini-
 
 gen (Art. 29 und 30) oder gesperrt (Art. 46) sind, dürfen nur mit Bewilligung der
@@ -1919,21 +1939,37 @@ Sperrung der Bekanntgabe
 1 Die Aufsichtsbehörde veranlasst die Sperrung der Bekanntgabe von Personen-
 
 standsdaten:
+104
+
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+105 Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 3061).
+
+28
+
+Zivilstandsverordnung
+
 a.
+
+211.112.2
 
 auf Antrag oder von Amtes wegen, sofern dies zum Schutz der betroffenen
 Person unerlässlich oder gesetzlich vorgesehen ist;
 
-b.101 aufgrund einer gerichtlichen Verfügung;
-c.102 im Hinblick auf eine gerichtliche Entscheidung als superprovisorische
+b.106 aufgrund einer gerichtlichen Verfügung;
+c.107 im Hinblick auf eine gerichtliche Entscheidung als superprovisorische
 Massnahme; ein eingelegtes Rechtsmittel hat keine aufschiebende Wirkung.
+1bis Als superprovisorische Massnahme nach Absatz 1 Buchstabe c veranlasst die
+
+Aufsichtsbehörde die Sperrung insbesondere, wenn ein Verfahren auf Ungültigerklärung der Ehe oder Partnerschaft eingeleitet wird.108
 2 Entfallen die Voraussetzungen für die Sperrung, so veranlasst die Aufsichtsbehör-
 
 de die Aufhebung der Sperrung.
 3 Vorbehalten bleibt das Recht des Adoptivkindes auf Auskunft über die Personalien
 
 der leiblichen Eltern (Art. 268c ZGB).
-Art. 46a103
+Art. 46a109
 
 Sperrung der Verwendung
 
@@ -1943,27 +1979,10 @@ Aufsichtsbehörde sperrt die Verwendung der abrufbaren Daten über den
 Personenstand, wenn sie die Gefahr der Erschleichung einer falschen Beurkundung
 vermutet.
 
-100
-
-Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 3061).
-101 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-102 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-103 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-28
-
-Zivilstandsverordnung
-
-211.112.2
-
 2 Sie hebt die Sperrung auf, sobald sie eine missbräuchliche Verwendung der Daten
 
 ausschliessen kann.
-Art. 47104
+Art. 47110
 
 Form der Bekanntgabe
 
@@ -1973,6 +1992,13 @@ auf den dafür vorgesehenen Zivilstandsformularen bekanntgegeben (Art. 6).
 2 Ist kein Formular vorgesehen oder ist dessen Verwendung nicht zweckmässig, so
 
 erfolgt die Bekanntgabe:
+
+106
+107
+108
+109
+110
+
 a.
 
 durch eine schriftliche Bestätigung oder Bescheinigung;
@@ -1990,7 +2016,23 @@ d.
 auf Verlangen der ZAS gemäss den spezialgesetzlichen Bestimmungen des
 Bundesrechts;
 
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+
+29
+
+211.112.2
 e.
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 mündlich an Zivilstandsämter und Aufsichtsbehörden, wenn die anfragende
 Person zweifelsfrei identifiziert werden kann.
@@ -2010,27 +2052,13 @@ Beweiskraft
 Die Dokumente nach Artikel 47 haben die gleiche Beweiskraft wie die Datenträger
 (Personenstandsregister und Belege), aus denen Personenstandsdaten bekannt gegeben werden.
 
-2. Abschnitt: Bekanntgabe von Amtes wegen105
-Art. 48a106
+2. Abschnitt: Bekanntgabe von Amtes wegen111
+Art. 48a112
 
 Zeitpunkt der Bekanntgabe
 
 Die Bekanntgabe von Amtes wegen erfolgt unverzüglich.
-
-104
-
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-105 Ursprünglich vor Art. 49
-106 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-29
-
-211.112.2
-Art. 49107
-
-Ergänzungs- und Ausführungserlasse zum ZGB
+Art. 49113
 
 An die Gemeindeverwaltung des Wohnsitzes oder Aufenthaltsortes
 
@@ -2060,7 +2088,22 @@ Eintragung und Löschung einer umfassenden Beistandschaft oder einer Feststellun
 betroffenen Person zugewiesen worden ist (Art. 8a).
 3 Die Datenlieferungen erfolgen automatisiert und in elektronischer Form.
 
-Art. 49a108
+111
+112
+
+Ursprünglich vor Art. 49
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+113 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+
+30
+
+Zivilstandsverordnung
+
+Art. 49a114
+
+211.112.2
 
 An das Zivilstandsamt des Heimatortes
 
@@ -2085,39 +2128,22 @@ die Bereinigung von Personenstandsdaten.
 
 Art. 50
 
-An die Kindesschutzbehörde109
+An die Kindesschutzbehörde115
 
 1 Das für die Beurkundung zuständige Zivilstandsamt teilt der Kindesschutzbehörde
 
-mit:110
+mit:116
 a.
-
-107
 
 die Geburt eines Kindes, dessen Eltern nicht miteinander verheiratet sind,
 sowie dessen Tod, sofern dieser innerhalb des ersten Lebensjahres erfolgt
 und in diesem Zeitpunkt kein Kindesverhältnis zum Vater besteht;
 
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-108 Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679). Fassung gemäss Ziff. I
-der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-109 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-110 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-
-30
-
-Zivilstandsverordnung
-
 b.
-
-211.112.2
 
 die Geburt eines innert 300 Tagen nach dem Tod oder der Verschollenerklärung des Ehemannes der Mutter geborenen Kindes;
 
-c.111 die Anerkennung eines minderjährigen Kindes;
+c.117 die Anerkennung eines minderjährigen Kindes;
 d.
 
 den Tod eines die elterliche Sorge ausübenden Elternteils;
@@ -2126,20 +2152,50 @@ e.
 
 das Auffinden eines Findelkindes;
 
-f.112 die Adoption eines Kindes im Ausland.
-2 Die Mitteilung erfolgt an die Kindesschutzbehörde:113
+f.118 die Adoption eines Kindes im Ausland.
+2 Die Mitteilung erfolgt an die Kindesschutzbehörde:119
 
 a.
 
 des Wohnsitzes der Mutter zur Zeit der Geburt des Kindes (Abs. 1 Bst. a
 und c);
 
-b.114 des Wohnsitzes des Kindes (Abs. 1 Bst. b, d und f);
+b.120 des Wohnsitzes des Kindes (Abs. 1 Bst. b, d und f);
 c.
+114
+115
+116
+117
+118
+119
+120
 
 des Auffindungsortes (Abs. 1 Bst. e).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679). Fassung gemäss Ziff. I
+der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
 
-Art. 51115
+31
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+3 Die Aufsichtsbehörde teilt den Eingang eines Gesuchs um Anerkennung einer im
+
+Ausland mit einer minderjährigen Person geschlossenen Ehe der Kindesschutzbehörde an deren Wohnsitz mit.121
+Art. 51122
 
 An das Bundesamt für Migration
 
@@ -2173,36 +2229,10 @@ An das Bundesamt für Statistik
 
 1 Das Bundesamt für Statistik erhält die statistischen Angaben nach der Verordnung
 
-vom 30. Juni 1993116 über die Durchführung von statistischen Erhebungen des Bundes.
-2 Die Datenlieferungen erfolgen automatisiert und in elektronischer Form.117
-111
-112
-113
-114
-115
-116
-117
+vom 30. Juni 1993123 über die Durchführung von statistischen Erhebungen des Bundes.
+2 Die Datenlieferungen erfolgen automatisiert und in elektronischer Form.124
 
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-SR 431.012.1
-Eingefügt durch Anhang Ziff. 2 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-
-31
-
-211.112.2
-Art. 53118
-
-Ergänzungs- und Ausführungserlasse zum ZGB
+Art. 53125
 
 An die AHV-Behörde
 
@@ -2224,8 +2254,29 @@ c.
 bei der Verschollenerklärung oder beim Tod die Daten nach Artikel 8 Buchstaben a Ziffer 1, c, d, e Ziffern 1 und 3, f, g, l, m und n Ziffern 1 und 2.
 
 2 Die Daten werden automatisch und in elektronischer Form geliefert.
+121
+122
+123
+124
+125
+
+32
+
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+SR 431.012.1
+Eingefügt durch Anhang Ziff. 2 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+
+Zivilstandsverordnung
 
 Art. 54
+
+211.112.2
 
 An ausländische Behörden
 
@@ -2248,13 +2299,10 @@ Todesmeldungen an ausländische Vertretungen
 1 Das Zivilstandsamt des Todesortes meldet alle von ihm zu beurkundenden Todes-
 
 fälle von ausländischen Staatsangehörigen der Vertretung des Heimatstaates, in
-deren Konsularkreis der Todesfall eingetreten ist (Art. 37 Bst. a des Wiener Übereink. vom 24. April 1963119 über konsularische Beziehungen).
+deren Konsularkreis der Todesfall eingetreten ist (Art. 37 Bst. a des Wiener Übereink. vom 24. April 1963126 über konsularische Beziehungen).
 2 Die Meldung erfolgt unverzüglich und enthält die folgenden Angaben, soweit sie
 
 verfügbar sind:
-
-118
-
 a.
 
 Familiennamen;
@@ -2275,17 +2323,7 @@ e.
 
 Ort und Datum des Todes.
 
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-119 SR 0.191.02
-
-32
-
-Zivilstandsverordnung
-
 Art. 56
-
-211.112.2
 
 An andere Stellen
 
@@ -2294,17 +2332,32 @@ An andere Stellen
 auf Grund des Rechts des Bundes oder der Kantone.
 2 Personen mit einem Burger- oder Korporationsrecht werden im Register auf Grund
 
-der Angaben der zuständigen kantonalen Stellen als solche gekennzeichnet.120
+der Angaben der zuständigen kantonalen Stellen als solche gekennzeichnet.127
 3 Für die Behörden, welche die Mitteilungen oder Meldungen erhalten, gelten die
 
-Grundsätze der Geheimhaltung ebenfalls (Art. 44).121
+Grundsätze der Geheimhaltung ebenfalls (Art. 44).128
+
+126
+127
+
+SR 0.191.02
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5679).
+128 Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5679).
+
+33
+
+211.112.2
 Art. 57
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Veröffentlichung von Zivilstandsfällen
 
 1 Die Kantone können vorsehen, dass die Geburten, die Todesfälle, die Trauungen
 
-und die Eintragungen von Partnerschaften veröffentlicht werden.122
+und die Eintragungen von Partnerschaften veröffentlicht werden.129
 2 Den Verzicht auf die Veröffentlichung verlangen können:
 
 a.
@@ -2319,7 +2372,7 @@ c.
 
 bei Trauungen die Braut oder der Bräutigam;
 
-d.123 bei Eintragungen von Partnerschaften eine der Partnerinnen oder einer der
+d.130 bei Eintragungen von Partnerschaften eine der Partnerinnen oder einer der
 Partner.
 
 3. Abschnitt: Bekanntgabe auf Anfrage
@@ -2335,24 +2388,7 @@ An Private
 
 Privaten, die ein unmittelbares und schutzwürdiges Interesse nachweisen, werden
 Personenstandsdaten bekannt gegeben, wenn die Beschaffung bei den direkt betroffenen Personen nicht möglich oder offensichtlich nicht zumutbar ist.
-
-120
-
-Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5679).
-121 Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5679).
-122 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-123 Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-
-33
-
-211.112.2
-Art. 60124
-
-Ergänzungs- und Ausführungserlasse zum ZGB
+Art. 60131
 
 An Forschende
 
@@ -2363,6 +2399,9 @@ ist; die Datenbekanntgabe erfolgt gestützt auf eine Bewilligung der Aufsichtsbe
 2 Die Datenbekanntgabe erfolgt unter den Auflagen des Datenschutzes; insbesondere
 
 sind die Forschenden verpflichtet:
+
+129
+
 a.
 
 die Daten zu anonymisieren, sobald es der Zweck der Bearbeitung erlaubt;
@@ -2374,6 +2413,19 @@ die Daten nur mit Zustimmung der Zivilstandsbeamtin oder des Zivilstandsbeamten 
 c.
 
 im Falle der Veröffentlichung der Ergebnisse sicherzustellen, dass die betroffenen Personen nicht identifizierbar sind.
+
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+130 Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+131 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+
+34
+
+Zivilstandsverordnung
+
+211.112.2
 
 3 Erfolgt die Datenbekanntgabe zum Zweck der personenbezogenen Forschung, so
 
@@ -2410,22 +2462,10 @@ sie den Grundsatz der Gegenseitigkeit beachtet.
 4 Ist der Nachweis erbracht oder handelt es sich um eine Todesurkunde, die von
 
 einer Behörde eines Vertragsstaates des Wiener Übereinkommens vom 24. April
-1963125 über die konsularischen Beziehungen für einen eigenen Staatsangehörigen
+1963132 über die konsularischen Beziehungen für einen eigenen Staatsangehörigen
 verlangt wird, so bestellt das EAZW den entsprechenden Auszug direkt beim Zivilstandsamt. Dieses übermittelt das Dokument direkt dem Eidgenössischen Amt
 zuhanden der ausländischen Vertretung.
 5 Es werden keine Gebühren erhoben.
-
-124
-
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-125 SR 0.191.02
-
-34
-
-Zivilstandsverordnung
-
-211.112.2
 
 7. Kapitel: Vorbereitung der Eheschliessung und Trauung
 1. Abschnitt: Vorbereitungsverfahren
@@ -2434,6 +2474,8 @@ Art. 62
 Zuständigkeit
 
 1 Zuständig für die Durchführung des Vorbereitungsverfahrens ist:
+
+132
 
 a.
 
@@ -2445,6 +2487,14 @@ b.
 das Zivilstandsamt, das die Trauung durchführen soll, wenn beide Verlobten
 im Ausland wohnen.
 
+SR 0.191.02
+
+35
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 2 Ein
 
 nachträglicher Wohnsitzwechsel hebt die einmal begründete Zuständigkeit
@@ -2453,7 +2503,7 @@ nicht auf.
 3 Schwebt eine verlobte Person in Todesgefahr, so kann die Zivilstandsbeamtin oder
 
 der Zivilstandsbeamte an ihrem Aufenthaltsort auf ärztliche Bestätigung hin das
-Vorbereitungsverfahren durchführen und die Trauung vornehmen.126
+Vorbereitungsverfahren durchführen und die Trauung vornehmen.133
 Art. 63
 
 Einreichung des Gesuchs
@@ -2464,53 +2514,34 @@ beim zuständigen Zivilstandsamt ein.
 2 Verlobte, die sich im Ausland aufhalten, können das Gesuch durch Vermittlung der
 
 zuständigen Vertretung der Schweiz einreichen.
-Art. 64
+Art. 64134
 
 Dokumente
 
-1 Die Verlobten legen dem Gesuch folgende Dokumente bei:127
+1 Die Verlobten legen dem Gesuch folgende Dokumente bei:
 
 a.
 
 Ausweise über den aktuellen Wohnsitz;
 
-b.128 Dokumente
+b.
 
-über Geburt, Geschlecht, Namen, Abstammung, Zivilstand
+Dokumente über Geburt, Geschlecht, Namen, Abstammung, Zivilstand
 (Verlobte, die verheiratet gewesen sind oder in eingetragener Partnerschaft
 gelebt haben: Datum der Eheauflösung oder der Auflösung der eingetragenen Partnerschaft) sowie Heimatorte und Staatsangehörigkeit, wenn die Angaben über den aktuellen Personenstand im System noch nicht beurkundet
 worden sind oder wenn die abrufbaren Daten nicht richtig, nicht vollständig
 oder nicht auf dem neusten Stand sind;
 
-c.129 Dokumente über Geburt, Geschlecht, Namen und Abstammung gemeinsamer Kinder, wenn das Kindesverhältnis im System noch nicht beurkundet
-126
+c.
 
-Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-127 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-128 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-129 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-
-35
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
+Dokumente über Geburt, Geschlecht, Namen und Abstammung gemeinsamer Kinder, wenn das Kindesverhältnis im System noch nicht beurkundet
 worden ist oder wenn die abrufbaren Daten nicht richtig, nicht vollständig
 oder nicht auf dem neusten Stand sind.
-2 …130
-2bis Verlobte, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, legen
-zusätzlich ein Dokument zum Nachweis der Rechtmässigkeit ihres Aufenthaltes in
-der Schweiz bis zum voraussichtlichen Zeitpunkt der Trauung bei.131
-3 Sind
 
-beide Verlobte ausländische Staatsangehörige und fehlt nach schweizerischem Recht eine Voraussetzung der Eheschliessung (Art. 94–96 ZGB), so legen sie
-zusätzlich die Eheanerkennungserklärung des Heimatstaates der oder des Verlobten
-und die Bewilligung der Aufsichtsbehörde (Art. 74) bei.
+2 Verlobte, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, legen zu-
+
+sätzlich ein Dokument zum Nachweis der Rechtmässigkeit ihres Aufenthaltes in der
+Schweiz bis zum voraussichtlichen Zeitpunkt der Trauung bei.
 Art. 65
 
 Erklärungen
@@ -2518,6 +2549,9 @@ Erklärungen
 1 Die Verlobten erklären vor der Zivilstandsbeamtin oder dem Zivilstandsbeamten,
 
 dass:
+
+133
+
 a.
 
 die Angaben im Gesuch und die vorgelegten Dokumente auf dem neuesten
@@ -2525,58 +2559,71 @@ Stand, vollständig und richtig sind;
 
 b.
 
-…132
+…135
 
-c.133 sie weder durch leibliche Abstammung noch durch Adoption miteinander in
-gerader Linie verwandt und nicht Geschwister oder Halbgeschwister sind;
-d.134 sie keine bestehende Ehe oder eingetragene Partnerschaft verschwiegen haben.
-1bis Die Zivilstandsbeamtin oder der Zivilstandsbeamte macht die Verlobten darauf
-aufmerksam, dass die Eheschliessung ihren freien Willen voraussetzt.135
-2 Die
-
-Zivilstandsbeamtin oder der Zivilstandsbeamte ermahnt die Verlobten zur
-Wahrheit, weist sie auf die Straffolgen einer falschen Erklärung hin und beglaubigt
-ihre Unterschriften.
-
-3 In begründeten Fällen kann die Erklärung nach Absatz 1 ausserhalb der Amts-
-
-räume entgegengenommen werden.136
-
-130
-131
-132
-133
-134
-135
-136
+Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+134 Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+135 Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 6463).
 
 36
 
-Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013
-(AS 2012 6463).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013
-(AS 2012 6463).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5679).
-Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
 Zivilstandsverordnung
 
-Art. 66
-
 211.112.2
+
+c.136 sie weder durch leibliche Abstammung noch durch Adoption miteinander in
+gerader Linie verwandt und nicht Geschwister oder Halbgeschwister sind;
+d.137 sie keine bestehende Ehe oder eingetragene Partnerschaft verschwiegen haben.
+1bis Die Zivilstandsbeamtin oder der Zivilstandsbeamte macht die Verlobten darauf
+aufmerksam, dass die Eheschliessung ihren freien Willen voraussetzt.138
+2 Die
+
+Zivilstandsbeamtin oder der Zivilstandsbeamte ermahnt die Verlobten zur
+Wahrheit und informiert sie über die Straffolgen:
+a.
+
+einer Zwangsheirat (Art. 181a des Strafgesetzbuches139; StGB);
+
+b.
+
+einer strafbaren Handlung gegen die sexuelle Integrität (Art. 187–200
+StGB);
+
+c.
+
+eines Verbrechens oder Vergehens gegen die Familie (Art. 213–220 StGB);
+
+d.
+
+einer Urkundenfälschung (Art. 251–257 StGB);
+
+e.
+
+einer Widerhandlung gegen die Artikel 115–122 des Ausländergesetzes vom
+16. Dezember 2005140.141
+
+2bis Die Zivilstandsbeamtin oder der Zivilstandsbeamte beglaubigt die Unterschriften.142
+3 In begründeten Fällen kann die Erklärung nach Absatz 1 ausserhalb der Amts-
+
+räume entgegengenommen werden.143
+Art. 66
 
 Prüfung des Gesuchs
 
 1 Das Zivilstandsamt führt die Prüfung nach Artikel 16 durch.
 2 Zusätzlich prüft es, ob:
+
+136
+137
+138
+139
+140
+141
+142
+143
 
 a.
 
@@ -2590,41 +2637,19 @@ c.
 
 die Ehefähigkeit beider Verlobten feststeht (Art. 94 ZGB);
 
-d.137 keine Ehehindernisse vorliegen (Art. 95, 96 ZGB und 26 PartG: keine durch
-Verwandtschaft, bestehende Ehe oder eingetragene Partnerschaft begründeten Ehehindernisse);
-e.138 die Verlobten, die nicht Schweizerbürgerinnen oder Schweizerbürger sind,
-ihren rechtmässigen Aufenthalt in der Schweiz während des Vorbereitungsverfahrens nachgewiesen haben (Art. 98 Abs. 4 ZGB).
-3 Das Zivilstandsamt kann die Rechtmässigkeit des Aufenthaltes gestützt auf das
-
-Zentrale Migrationsinformationssystem überprüfen. Im Zweifelsfall kann es sie
-durch Rückfrage bei der zuständigen Ausländerbehörde am Wohnsitz oder Aufenthaltsort der Verlobten überprüfen lassen. Diese Behörde ist verpflichtet, die Auskunft gebührenfrei und unverzüglich zu erteilen.139
-Art. 67140
-
-Abschluss des Vorbereitungsverfahrens
-
-1 Die Zivilstandsbeamtin oder der Zivilstandsbeamte stellt das Ergebnis des Vorbe-
-
-reitungsverfahrens fest.
-2 Sind alle Ehevoraussetzungen nach den Artikeln 94–96 ZGB erfüllt und haben die
-
-Verlobten, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, ihren rechtmässigen Aufenthalt in der Schweiz nachgewiesen, so eröffnet das Zivilstandsamt
-den Verlobten schriftlich den Entscheid, dass die Trauung stattfinden kann. Es vereinbart die Einzelheiten des Vollzugs oder verweist die Verlobten an das Zivilstandsamt, das sie für die Trauung gewählt haben.
-3 Sind die Ehevoraussetzungen nicht erfüllt, bleiben erhebliche Zweifel bestehen
-oder vermögen die Verlobten, die nicht Schweizerbürgerinnen oder Schweizerbürger
-sind, ihren rechtmässigen Aufenthalt in der Schweiz nicht nachzuweisen, so verweigert das Zivilstandsamt die Trauung.
-4 Der Entscheid der Zivilstandsbeamtin oder des Zivilstandsbeamten über die Ver-
-
-weigerung der Eheschliessung wird den Verlobten schriftlich mitgeteilt; er enthält
-eine Rechtsmittelbelehrung.
-137
-
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5679).
 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 2923).
-138 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 3061).
-139 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-140 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+SR 311.0
+SR 142.20
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 3061).
 
 37
@@ -2633,9 +2658,68 @@ Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+d.144 keine Ehehindernisse vorliegen (Art. 95, 96 ZGB und 26 PartG: keine durch
+Verwandtschaft, bestehende Ehe oder eingetragene Partnerschaft begründeten Ehehindernisse);
+e.145 die Verlobten, die nicht Schweizerbürgerinnen oder Schweizerbürger sind,
+ihren rechtmässigen Aufenthalt in der Schweiz während des Vorbereitungsverfahrens nachgewiesen haben (Art. 98 Abs. 4 ZGB);
+f.146 kein Umstand erkennen lässt, dass das Gesuch offensichtlich nicht dem freien Willen der Verlobten entspricht (Art. 99 Abs. 1 Ziff. 3 ZGB).
+3 Das Zivilstandsamt kann die Rechtmässigkeit des Aufenthaltes gestützt auf das
+
+Zentrale Migrationsinformationssystem überprüfen. Im Zweifelsfall kann es sie
+durch Rückfrage bei der zuständigen Ausländerbehörde am Wohnsitz oder Aufenthaltsort der Verlobten überprüfen lassen. Diese Behörde ist verpflichtet, die Auskunft gebührenfrei und unverzüglich zu erteilen.147
+Art. 67148
+
+Abschluss des Vorbereitungsverfahrens
+
+1 Die Zivilstandsbeamtin oder der Zivilstandsbeamte stellt das Ergebnis des Vorbe-
+
+reitungsverfahrens fest.
+2 Sind die Voraussetzungen nach Artikel 66 Absatz 2 erfüllt, so eröffnet das Zi-
+
+vilstandsamt den Verlobten schriftlich den Entscheid, dass die Trauung stattfinden
+kann. Es vereinbart die Einzelheiten des Vollzugs oder verweist die Verlobten an
+das Zivilstandsamt, das sie für die Trauung gewählt haben.149
+3 Sind die Ehevoraussetzungen nicht erfüllt oder bleiben erhebliche Zweifel bestehen, so verweigert das Zivilstandsamt die Trauung.150
+4 Der Entscheid der Zivilstandsbeamtin oder des Zivilstandsbeamten über die Ver-
+
+weigerung der Eheschliessung wird den Verlobten schriftlich mitgeteilt; er enthält
+eine Rechtsmittelbelehrung.
+
+144
+145
+146
+147
+148
+149
+150
+
+38
+
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+
+Zivilstandsverordnung
+
+211.112.2
+
 5 Das Zivilstandsamt teilt der zuständigen Ausländerbehörde am Aufenthaltsort der
 
 betroffenen Person die Identität von Verlobten mit, die ihren rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.
+6 Die Anzeige der festgestellten Widerhandlungen und die Schutzmassnahmen rich-
+
+ten sich nach Artikel 16 Absatz 7.151
 Art. 68
 
 Fristen
@@ -2648,7 +2732,7 @@ statt.
 
 bei Beachtung der Frist von zehn Tagen nicht mehr möglich ist, so kann die Zivilstandsbeamtin oder der Zivilstandsbeamte des Zivilstandskreises, in dem das Vorbereitungsverfahren durchgeführt oder der für die Trauung gewählt worden ist, auf
 ärztliche Bestätigung hin die Frist verkürzen oder die Trauung unverzüglich vornehmen.
-Art. 69141
+Art. 69152
 
 Mitwirkung
 
@@ -2671,34 +2755,34 @@ Ort
 1 Die Trauung findet im Trauungslokal des Zivilstandskreises statt, den die Verlob-
 
 ten gewählt haben (Art. 67 Abs. 2).
+
+151
+
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+152 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+
+39
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 2 Weisen die Verlobten nach, dass es für sie offensichtlich unzumutbar ist, sich in
 
 das Trauungslokal zu begeben, so kann die Zivilstandsbeamtin oder der Zivilstandsbeamte die Trauung in einem andern Lokal durchführen.
 3 Wurde das Vorbereitungsverfahren in einem anderen Zivilstandskreis durchge-
 
-führt, so haben die Verlobten die Trauungsermächtigung vorzulegen.142
-
-141
-
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-142 Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-
-38
-
-Zivilstandsverordnung
-
+führt, so haben die Verlobten die Trauungsermächtigung vorzulegen.153
 Art. 71
-
-211.112.2
 
 Form der Trauung
 
 1 Die Trauung ist öffentlich und findet in Anwesenheit von zwei volljährigen und
 
 urteilsfähigen Zeuginnen und Zeugen statt. Diese müssen von den Verlobten gestellt
-werden.143
+werden.154
 2 Die Trauung wird vollzogen, indem die Zivilstandsbeamtin oder der Zivilstands-
 
 beamte an die Braut und den Bräutigam einzeln die Frage richtet:
@@ -2712,6 +2796,12 @@ standsbeamte:
 
 Trauung von den Ehegatten, den Zeuginnen oder Zeugen und der Zivilstandsbeamtin
 oder dem Zivilstandsbeamten unterzeichnet.
+5 Lassen
+
+die Umstände erkennen, dass das Eheschliessungsgesuch offensichtlich
+nicht dem freien Willen der Verlobten entspricht, so verweigert die Zivilstandsbeamtin oder der Zivilstandsbeamte die Trauung und hebt die Trauungsermächtigung durch schriftliche Eröffnung des Entscheids an die Verlobten und an die
+Zivilstandsbeamtin oder den Zivilstandsbeamten auf, die oder der das Vorbereitungsverfahren durchgeführt hat. Sie oder er zeigt die Tatsachen den Strafverfolgungsbehörden an (Art. 16 Abs. 7).155
+
 Art. 72
 
 Besondere organisatorische Vorschriften
@@ -2720,6 +2810,22 @@ Besondere organisatorische Vorschriften
 
 den Personen aus Ordnungsgründen beschränken. Wer die Trauhandlung stört, wird
 weggewiesen.
+
+153
+
+Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+154 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+155 Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+
+40
+
+Zivilstandsverordnung
+
+211.112.2
+
 2 Die Trauung mehrerer Paare zur gleichen Zeit darf nur erfolgen, wenn alle Verlob-
 
 ten damit einverstanden sind.
@@ -2735,7 +2841,7 @@ Wohnsitz im Ausland
 1 Die Aufsichtsbehörde entscheidet über Gesuche um Bewilligung der Eheschlies-
 
 sung zwischen ausländischen Verlobten, die beide nicht in der Schweiz wohnen
-(Art. 43 Abs. 2 IPRG144).
+(Art. 43 Abs. 2 IPRG156).
 2 Das Gesuch ist beim Zivilstandsamt einzureichen, das die Trauung durchführen
 
 soll. Beizulegen sind:
@@ -2744,35 +2850,12 @@ a.
 die Eheanerkennungserklärung des Heimat- oder Wohnsitzstaates beider
 Verlobten (Art. 43 Abs. 2 IPRG);
 
-b.
-
-die Dokumente nach Artikel 64 ausser der Bewilligung nach Artikel 74.
-
-143
-
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-144 SR 291
-
-39
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
+b.157 die Dokumente nach Artikel 64.
 3 Gleichzeitig mit dem Entscheid über das Gesuch entscheidet die Aufsichtsbehörde
 
-allenfalls über eine Bewilligung der Eheschliessung nach dem Heimatrecht der oder
-des Verlobten (Art. 74) und über die schriftliche Durchführung des Vorbereitungsverfahrens (Art. 69).
-Art. 74
-
-Ehevoraussetzungen nach ausländischem Recht
-
-Sind die Voraussetzungen einer Eheschliessung zwischen ausländischen Staatsangehörigen nach schweizerischem Recht (Art. 94–96 ZGB) nicht gegeben, so bewilligt
-die Aufsichtsbehörde die Eheschliessung, wenn diese nach den Voraussetzungen des
-Heimatrechts der oder des Verlobten stattfinden kann (Art. 44 Abs. 2 IPRG145) und
-die Ehe mit dem schweizerischen Ordre public vereinbar ist.
-Art. 74a146
+über die schriftliche Durchführung des Vorbereitungsverfahrens (Art. 69).158
+Art. 74159
+Art. 74a160
 
 Umgehung des Ausländerrechts
 
@@ -2786,6 +2869,26 @@ von Ausländerinnen und Ausländern umgehen will (Art. 97a ZGB).
 Ausnahmsweise werden die Verlobten gemeinsam angehört, wenn dies für die
 Abklärung des Sachverhalts besser geeignet erscheint. Die Verlobten haben die
 Möglichkeit, Dokumente einzureichen.
+
+156
+157
+
+SR 291
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+158 Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+159 Aufgehoben durch Ziff. I der V vom 27. März 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1045).
+160 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5625).
+
+41
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 3 Die Zivilstandsbeamtin oder der Zivilstandsbeamte fordert das Dossier der Aus-
 
 länderbehörden an; sie oder er kann auch bei anderen Behörden und bei Drittpersonen Auskünfte einholen.
@@ -2799,10 +2902,6 @@ werden protokolliert.
 
 das Gesuch um Ehevorbereitung nicht eingetreten oder die Trauung verweigert wird,
 folgenden Personen und Stellen schriftlich mit:
-
-145
-146
-
 a.
 
 den Verlobten; der Entscheid enthält eine Rechtsmittelbelehrung;
@@ -2814,27 +2913,19 @@ das Schweizer Bürgerrecht besitzt;
 
 c.
 
-der Aufsichtsbehörde des Wohnsitzkantons der Braut und des Bräutigams.147
-
-SR 291
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5625).
-147 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-40
-
-Zivilstandsverordnung
-
-211.112.2
+der Aufsichtsbehörde des Wohnsitzkantons der Braut und des Bräutigams.161
 
 7 Das Zivilstandsamt meldet der kantonalen Ausländerbehörde am Aufenthaltsort
 
 der betroffenen Person Tatsachen, die darauf hindeuten, dass mit der beabsichtigten
 oder erfolgten Eheschliessung eine Umgehung der Bestimmungen über Zulassung
 und Aufenthalt von Ausländerinnen und Ausländern bezweckt wird (Art. 82 Abs. 2
-und 3 VZAE148). Zudem teilt es ihr das Resultat allfälliger Abklärungen, seinen
-Entscheid und den allfälligen Rückzug des Gesuches mit.149
+und 3 VZAE162). Zudem teilt es ihr das Resultat allfälliger Abklärungen, seinen
+Entscheid und den allfälligen Rückzug des Gesuches mit.163
+8 Die
+
+Anzeige der festgestellten Widerhandlungen und die Schutzmassnahmen
+richten sich nach Artikel 16 Absatz 7.164
 
 4. Abschnitt: Ehefähigkeitszeugnisse
 Art. 75
@@ -2844,10 +2935,28 @@ Ausland notwendiges Ehefähigkeitszeugnis wird auf Gesuch beider Verlobten
 ausgestellt.
 2 Zuständigkeit und Verfahren richten sich sinngemäss nach den Vorschriften über
 
-das Vorbereitungsverfahren für eine Eheschliessung in der Schweiz (Art. 62–67 und
-69). Besteht kein Wohnsitz in der Schweiz, so ist das Zivilstandsamt des Heimatortes der Braut oder des Bräutigams zuständig.
+das Vorbereitungsverfahren für eine Eheschliessung in der Schweiz (Art. 62–67, 69
 
-7a. Kapitel:150 Eingetragene Partnerschaft
+161
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+162 SR 142.201
+163 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+164 Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+
+42
+
+Zivilstandsverordnung
+
+211.112.2
+
+und 74a). Besteht kein Wohnsitz in der Schweiz, so ist das Zivilstandsamt des
+Heimatortes der Braut oder des Bräutigams zuständig.165
+
+7a. Kapitel:166 Eingetragene Partnerschaft
 1. Abschnitt: Vorverfahren
 Art. 75a
 
@@ -2863,7 +2972,7 @@ oder eines der Partner;
 b.
 
 das Zivilstandsamt, das die Eintragung durchführen soll, wenn beide Partnerinnen oder Partner im Ausland wohnen und eine oder einer von ihnen das
-Schweizer Bürgerrecht besitzt (Art. 43 und 65a IPRG151).
+Schweizer Bürgerrecht besitzt (Art. 43 und 65a IPRG167).
 
 2 Ein
 
@@ -2875,23 +2984,7 @@ nicht auf.
 Zivilstandsbeamtin oder der Zivilstandsbeamte am Aufenthaltsort dieser Person auf
 ärztliche Bestätigung hin das Vorverfahren durchführen und die Eintragung der
 Partnerschaft vornehmen.
-
-148
-149
-
-SR 142.201
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-150 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5625).
-151 SR 291
-
-41
-
-211.112.2
 Art. 75b
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 Einreichung des Gesuchs
 
@@ -2918,15 +3011,29 @@ Dokumente über Geburt, Geschlecht, Namen, Abstammung, Zivilstand
 (Partnerinnen oder Partner, die in eingetragener Partnerschaft gelebt haben
 oder verheiratet gewesen sind: Datum der Auflösung der eingetragenen
 Partnerschaft oder der Eheauflösung) sowie Heimatorte und Staatsangehörigkeit, wenn die Angaben über den aktuellen Personenstand im System
+
+165
+
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+166 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5625).
+167 SR 291
+
+43
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 noch nicht beurkundet worden sind oder wenn die abrufbaren Daten nicht
 richtig, nicht vollständig oder nicht auf dem neusten Stand sind.
-
-2 …152
+2 …168
 3 Partnerinnen oder Partner, die nicht Schweizerbürgerinnen oder Schweizerbürger
 
 sind, legen zusätzlich ein Dokument zum Nachweis der Rechtmässigkeit ihres
 Aufenthaltes in der Schweiz bis zum voraussichtlichen Zeitpunkt der Beurkundung
-der eingetragenen Partnerschaft bei.153
+der eingetragenen Partnerschaft bei.169
 Art. 75d
 
 Erklärungen
@@ -2934,9 +3041,6 @@ Erklärungen
 1 Die beiden Partnerinnen oder Partner erklären vor der Zivilstandsbeamtin oder
 
 dem Zivilstandsbeamten, dass:
-
-152
-
 a.
 
 die Angaben im Gesuch und die vorgelegten Dokumente auf dem neuesten
@@ -2944,7 +3048,7 @@ Stand, vollständig und richtig sind;
 
 b.
 
-…154
+…170
 
 c.
 
@@ -2955,29 +3059,66 @@ d.
 
 sie keine eingetragene Partnerschaft oder bestehende Ehe verschwiegen haben.
 
+1bis Die Zivilstandsbeamtin oder der Zivilstandsbeamte macht die Partnerinnen oder
+Partner darauf aufmerksam, dass die Begründung der eingetragenen Partnerschaft
+ihren freien Willen voraussetzt.171
+2 Die Zivilstandsbeamtin oder der Zivilstandsbeamte ermahnt die Partnerinnen oder
+
+Partner zur Wahrheit und informiert sie über die Straffolgen:
+
+168
+169
+170
+171
+172
+173
+174
+
+44
+
+a.
+
+einer erzwungenen eingetragenen Partnerschaft (Art. 181a StGB172);
+
+b.
+
+einer strafbaren Handlung gegen die sexuelle Integrität (Art. 187–200
+StGB);
+
+c.
+
+eines Verbrechens oder Vergehens gegen die Familie (Art. 213–220 StGB);
+
+d.
+
+einer Urkundenfälschung (Art. 251–257 StGB);
+
+e.
+
+einer Widerhandlung gegen die Artikel 115–122 des Ausländergesetzes vom
+16. Dezember 2005173.174
+
 Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013
 (AS 2012 6463).
-153 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 3061).
-154 Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013
+Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013
 (AS 2012 6463).
-
-42
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+SR 311.0
+SR 142.20
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
 
 Zivilstandsverordnung
 
 211.112.2
 
-1bis Die Zivilstandsbeamtin oder der Zivilstandsbeamte macht die Partnerinnen oder
-Partner darauf aufmerksam, dass die Begründung der eingetragenen Partnerschaft
-ihren freien Willen voraussetzt.155
-2 Die Zivilstandsbeamtin oder der Zivilstandsbeamte ermahnt die Partnerinnen oder
-
-Partner zur Wahrheit, weist sie auf die Straffolgen einer falschen Erklärung hin und
-beglaubigt ihre Unterschriften.
+2bis Die Zivilstandsbeamtin oder der Zivilstandsbeamte beglaubigt die Unterschriften.175
 3 In begründeten Fällen kann die Erklärung nach Absatz 1 ausserhalb der Amts-
 
-räume entgegengenommen werden.156
+räume entgegengenommen werden.176
 Art. 75e
 
 Prüfung des Gesuchs
@@ -2993,16 +3134,19 @@ b.
 
 die nötigen Dokumente und Erklärungen vorliegen;
 
-c.157 die Voraussetzungen für die Beurkundung der eingetragenen Partnerschaft
+c.177 die Voraussetzungen für die Beurkundung der eingetragenen Partnerschaft
 erfüllt sind und keine Eintragungshindernisse vorliegen (Art. 3, 4 und 26
 PartG);
-d.158 Partnerinnen oder Partner, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, ihren rechtmässigen Aufenthalt in der Schweiz während des
-Vorverfahrens nachgewiesen haben (Art. 5 Abs. 4 PartG).
+d.178 Partnerinnen oder Partner, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, ihren rechtmässigen Aufenthalt in der Schweiz während des
+Vorverfahrens nachgewiesen haben (Art. 5 Abs. 4 PartG);
+e.179 kein Umstand erkennen lässt, dass das Eintragungsgesuch offensichtlich
+nicht dem freien Willen der Partnerinnen oder Partner entspricht (Art. 6
+Abs. 1 PartG).
 3 Das Zivilstandsamt kann die Rechtmässigkeit des Aufenthaltes gestützt auf das
 
 Zentrale Migrationsinformationssystem überprüfen. Im Zweifelsfall kann es sie
-durch Rückfrage bei der zuständigen Ausländerbehörde am Wohnsitz oder Aufenthaltsort der Partnerinnen oder Partner überprüfen lassen. Diese Behörde ist verpflichtet, die Auskunft gebührenfrei und unverzüglich zu erteilen.159
-Art. 75f160
+durch Rückfrage bei der zuständigen Ausländerbehörde am Wohnsitz oder Aufenthaltsort der Partnerinnen oder Partner überprüfen lassen. Diese Behörde ist verpflichtet, die Auskunft gebührenfrei und unverzüglich zu erteilen.180
+Art. 75f181
 
 Abschluss des Vorverfahrens
 
@@ -3010,38 +3154,43 @@ Abschluss des Vorverfahrens
 
 fahrens fest.
 
-155
-156
-157
-158
-159
-160
+175
+176
+177
+178
+179
+180
+181
 
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 3061).
 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6463).
 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 3061).
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 3061).
 
-43
+45
 
 211.112.2
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-2 Sind alle Voraussetzungen erfüllt und haben die Partnerinnen oder Partner, die
-nicht Schweizerbürgerinnen oder Schweizerbürger sind, ihren rechtmässigen Aufenthalt in der Schweiz nachgewiesen, so eröffnet das Zivilstandsamt ihnen schriftlich den Entscheid, dass die Beurkundung stattfinden kann. Es vereinbart die Einzelheiten des Vollzugs oder verweist das Paar an das Zivilstandsamt, das es für die
-Beurkundung gewählt hat.
-3 Sind die Voraussetzungen nicht erfüllt, bleiben erhebliche Zweifel bestehen oder
-vermögen die Partnerinnen oder Partner, die nicht Schweizerbürgerinnen oder
-Schweizerbürger sind, ihren rechtmässigen Aufenthalt in der Schweiz nicht nachzuweisen, so verweigert das Zivilstandsamt die Beurkundung.
+2 Sind die Voraussetzungen nach Artikel 75e Absatz 2 erfüllt, so eröffnet das Zi-
+
+vilstandsamt den Partnerinnen oder Partnern schriftlich den Entscheid, dass die
+Beurkundung stattfinden kann. Es vereinbart die Einzelheiten des Vollzugs oder
+verweist das Paar an das Zivilstandsamt, das es für die Beurkundung gewählt hat.182
+3 Sind die Voraussetzungen nicht erfüllt oder bleiben erhebliche Zweifel bestehen,
+
+so verweigert das Zivilstandsamt die Beurkundung.183
 4 Der Entscheid der Zivilstandsbeamtin oder des Zivilstandsbeamten über die Ver-
 
 weigerung der Beurkundung der Partnerschaft wird den Partnerinnen oder Partnern
@@ -3050,6 +3199,9 @@ schriftlich mitgeteilt; er enthält eine Rechtsmittelbelehrung.
 
 betroffenen Person die Identität von Partnerinnen oder Partnern mit, die ihren
 rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.
+6 Die Anzeige der festgestellten Widerhandlungen und die Schutzmassnahmen rich-
+
+ten sich nach Artikel 16 Absatz 7.184
 Art. 75g
 
 Zeitpunkt der Beurkundung
@@ -3057,7 +3209,7 @@ Zeitpunkt der Beurkundung
 Die Beurkundung der eingetragenen Partnerschaft kann unmittelbar nach Mitteilung
 des Entscheids über das positive Ergebnis des Vorverfahrens stattfinden; sie muss
 spätestens drei Monate nach diesem Entscheid erfolgen.
-Art. 75h161
+Art. 75h185
 
 Mitwirkung
 
@@ -3071,19 +3223,25 @@ Mitwirkung des Zivilstandsamtes am Aufenthaltsort verlangt werden.
 nach Artikel 75d Absatz 1 bei einer Vertretung der Schweiz abgeben. In begründeten Ausnahmefällen kann die Erklärung mit Bewilligung der Zivilstandsbeamtin
 oder des Zivilstandsbeamten auch bei einer ausländischen Urkundsperson abgegeben werden, welche die Unterschrift beglaubigt.
 
-161
+182
 
-44
-
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+183 Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+184 Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+185 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 3061).
+
+46
 
 Zivilstandsverordnung
 
 211.112.2
 
-2. Abschnitt: Begründung der eingetragenen Partnerschaft162
-Art. 75i163
+2. Abschnitt: Begründung der eingetragenen Partnerschaft186
+Art. 75i187
 
 Ort
 
@@ -3101,18 +3259,48 @@ anderen Lokal entgegennehmen.
 eine Ermächtigung zur Begründung der Partnerschaft vorgelegt werden.
 Art. 75k
 
-Form der Begründung164
+Form der Begründung188
 
 1 Die Entgegennahme der Erklärung über die Begründung der eingetragenen Part-
 
-nerschaft ist öffentlich.165
+nerschaft ist öffentlich.189
 2 Die Zivilstandsbeamtin oder der Zivilstandsbeamte nimmt die übereinstimmende
 
 Erklärung der beiden Partnerinnen oder Partner entgegen, eine eingetragene Partnerschaft begründen zu wollen, lässt die Partnerschaftsurkunde von beiden Partnerinnen
-oder Partnern unterschreiben und beurkundet sie anschliessend.166
+oder Partnern unterschreiben und beurkundet sie anschliessend.190
 3 Die Unterschriften sind zu beglaubigen.
+4 Lassen die Umstände erkennen, dass das Eintragungsgesuch offensichtlich nicht
 
-Art. 75l167
+dem freien Willen der Partnerinnen oder Partner entspricht, so verweigert die Zivilstandsbeamtin oder der Zivilstandsbeamte die Beurkundung und hebt die Ermächtigung zur Begründung der Partnerschaft durch schriftliche Eröffnung des Entscheids an die Partnerinnen oder Partner und an die Zivilstandsbeamtin oder den
+Zivilstandsbeamten auf, die oder der das Vorverfahren durchgeführt hat. Sie oder er
+zeigt die Tatsachen den Strafverfolgungsbehörden an (Art. 16 Abs. 7).191
+
+186
+187
+188
+189
+190
+191
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+
+47
+
+211.112.2
+Art. 75l192
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Besondere organisatorische Vorschriften
 
@@ -3123,33 +3311,7 @@ den Personen aus Ordnungsgründen beschränken. Wer die Begründung einer einget
 
 Feiertagen dürfen keine eingetragenen Partnerschaften begründet werden.
 
-162
-163
-164
-165
-166
-167
-
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-45
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-3. Abschnitt:168
+3. Abschnitt:193
 Eingetragene Partnerschaft von ausländischen Staatsangehörigen
 Art. 75m
 1 Die Zivilstandsbeamtin oder der Zivilstandsbeamte, die oder der für die Durchfüh-
@@ -3177,6 +3339,9 @@ Auskünfte werden protokolliert.
 das Gesuch um Durchführung des Vorverfahrens zur Begründung der eingetragenen
 Partnerschaft nicht eingetreten oder die Entgegennahme der Erklärung über die
 Begründung verweigert wird, folgenden Personen und Stellen schriftlich mit:
+
+192
+
 a.
 
 den Partnerinnen oder Partnern; der Entscheid enthält eine Rechtsmittelbelehrung;
@@ -3186,33 +3351,33 @@ b.
 der Aufsichtsbehörde des Heimatkantons, wenn eine der Partnerinnen oder
 einer der Partner das Schweizer Bürgerrecht besitzt;
 
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+193 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5625).
+
+48
+
+Zivilstandsverordnung
+
 c.
 
-der Aufsichtsbehörde des Wohnsitzkantons der Partnerinnen oder der Partner.169
+211.112.2
+
+der Aufsichtsbehörde des Wohnsitzkantons der Partnerinnen oder der Partner.194
 
 7 Das Zivilstandsamt meldet der kantonalen Ausländerbehörde am Aufenthaltsort
 
 der betroffenen Person Tatsachen, die darauf hindeuten, dass mit der beabsichtigten
 oder erfolgten Begründung der eingetragenen Partnerschaft eine Umgehung der
 Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern
-bezweckt wird (Art. 82 Abs. 2 und 3 VZAE170). Zudem teilt es ihr das Resultat
-
-168
-
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5625).
-169 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-170 SR 142.201
-
-46
-
-Zivilstandsverordnung
-
-211.112.2
-
+bezweckt wird (Art. 82 Abs. 2 und 3 VZAE195). Zudem teilt es ihr das Resultat
 allfälliger Abklärungen, seinen Entscheid und den allfälligen Rückzug des Gesuches
-mit.171
+mit.196
+8 Die
+
+Anzeige der festgestellten Widerhandlungen und die Schutzmassnahmen
+richten sich nach Artikel 16 Absatz 7.197
 
 8. Kapitel: Zentrale Datenbank Infostar
 Art. 76
@@ -3221,12 +3386,12 @@ Verantwortliche Organe
 
 1 Das Bundesamt für Justiz betreibt beim Informatik Service Center (Leistungs-
 
-erbringer) des EJPD172 die zentrale Datenbank Infostar.
+erbringer) des EJPD198 die zentrale Datenbank Infostar.
 2 Es trägt die Verantwortung für die zentrale Datenbank und prüft die Begehren von
 
 Behörden ausserhalb des Zivilstandswesens um Zugriff im Abrufverfahren. Es trifft
 insbesondere Massnahmen, die zur Gewährleistung des Datenschutzes und der
-Datensicherheit notwendig sind.173
+Datensicherheit notwendig sind.199
 3 Die Stellen, die Infostar benutzen, sind in ihrem Bereich für solche Massnahmen
 
 verantwortlich.
@@ -3238,6 +3403,32 @@ Finanzierung, Bedarfsermittlung und Abrechnung
 2 Das Bundesamt für Justiz rechnet den Betrieb und allfällige Neuinvestitionen über
 
 ein Abrechnungskonto ausserhalb der Finanzrechnung ab.
+
+194
+195
+196
+197
+198
+199
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+SR 142.201
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1045).
+Ausdruck gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+
+49
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 3 Es ermittelt den jährlichen Bedarf und erstellt die Abrechnung über die tatsäch-
 
 lichen Kosten.
@@ -3269,21 +3460,6 @@ c.
 
 Einbringen von Vorschlägen für die Weiterentwicklung;
 
-171
-
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-172 Ausdruck gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-173 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-
-47
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 d.
 
 Stellungnahme zu Vorschlägen des Bundes für die Weiterentwicklung;
@@ -3309,12 +3485,26 @@ dieser Verordnung festgelegten Rechten und Pflichten der beteiligten Behörden.
 3 Sie werden ausschliesslich auf Veranlassung des EAZW eingerichtet, geändert
 
 oder gelöscht.
-Art. 80174
+Art. 80200
 
 Zeichensatz
 
 Die Daten werden nach dem hinterlegten Standardzeichensatz erfasst (ISO-Norm
-8859-15175).
+8859-15201).
+
+200
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+201 Die Norm kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29,
+8400 Winterthur, erhältlich gemacht werden. Sie ist auch im Internet auf der Homepage
+der Internationalen Organisation für Normung (www.iso.org) abrufbar.
+
+50
+
+Zivilstandsverordnung
+
+211.112.2
 
 9. Kapitel: Datenschutz und Datensicherheit
 Art. 81
@@ -3326,7 +3516,7 @@ Auskunftsrecht
 über die Daten verlangen, die über sie geführt werden.
 2 Die Auskunft wird in der Form eines Registerauszuges oder einer Bestätigung
 
-erteilt. Die Kosten richten sich nach der Verordnung vom 27. Oktober 1999176 über
+erteilt. Die Kosten richten sich nach der Verordnung vom 27. Oktober 1999202 über
 die Gebühren im Zivilstandswesen.
 Art. 82
 
@@ -3343,21 +3533,6 @@ Zivilstandsämter, die Aufsichtsbehörden und das EAZW treffen in ihrem
 Bereich die notwendigen organisatorischen und technischen Massnahmen zur Sicherung der Personenstandsdaten und zur Aufrechterhaltung der Beurkundung des
 Personenstandes bei einem Systemausfall.
 
-174
-
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-175 Die Norm kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29,
-8400 Winterthur, erhältlich gemacht werden. Sie ist auch im Internet auf der Homepage
-der Internationalen Organisation für Normung (www.iso.org) abrufbar.
-176 SR 172.042.110
-
-48
-
-Zivilstandsverordnung
-
-211.112.2
-
 3 Das EAZW erlässt auf der Grundlage der Vorschriften des Bundesrates sowie des
 
 EJPD über die Informatiksicherheit Weisungen über die Anforderungen an die
@@ -3372,7 +3547,7 @@ schutzes und die Gewährleistung der Datensicherheit im Rahmen ihrer Aufsichtsun
 Datenschutz und bei der Datensicherheit so rasch als möglich behoben werden.
 2 Das EAZW zieht den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftrag-
 
-ten177 sowie das Informatikstrategieorgan des Bundes bei.
+ten203 sowie das Informatikstrategieorgan des Bundes bei.
 
 10. Kapitel: Aufsicht
 Art. 84
@@ -3385,9 +3560,22 @@ Behörden
 wesens in ihrem Kanton besorgt. Mehrere Kantone können eine Aufgabenteilung
 vorsehen oder ihre Aufsichtsbehörden zusammenlegen. Sie treffen im Einvernehmen
 mit dem EAZW die nötigen Vereinbarungen.
+202
+203
+
+SR 172.042.110
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+51
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 3 Das EAZW ist zur selbstständigen Erledigung folgender Geschäfte ermächtigt:
 
-a.178 Erlass von Weisungen über die Beurkundung des Personenstandes, die Vorbereitung der Eheschliessung und die Trauung, die Vorbereitung und die
+a.204 Erlass von Weisungen über die Beurkundung des Personenstandes, die Vorbereitung der Eheschliessung und die Trauung, die Vorbereitung und die
 Eintragung einer Partnerschaft sowie die Sicherstellung der Register und Belege;
 b.
 
@@ -3413,20 +3601,7 @@ inspizieren. Bietet ein Zivilstandsamt keine Gewähr für einen fachlich zuverl�
 Vollzug seiner Aufgaben, so veranlassen sie die Inspektionen so oft wie nötig mit
 dem Ziel, die Mängel umgehend zu beheben.
 
-177
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-178 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-
-49
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-2 Die Aufsichtsbehörden berichten dem EJPD jährlich über:179
+2 Die Aufsichtsbehörden berichten dem EJPD jährlich über:205
 
 a.
 
@@ -3448,7 +3623,7 @@ e.
 
 die Erfüllung von Aufgaben, für die eine besondere Pflicht zur Berichterstattung besteht, wie die Einhaltung des Datenschutzes, die Gewährleistung der
 Datensicherheit sowie Massnahmen zur Integration Behinderter (Art. 18 des
-Behindertengleichstellungsgesetzes vom 13. Dez. 2002180);
+Behindertengleichstellungsgesetzes vom 13. Dez. 2002206);
 
 f.
 
@@ -3466,6 +3641,20 @@ Einschreiten von Amtes wegen
 
 Amtsführung der ihnen untergeordneten Amtsstellen ein und treffen die erforderlichen Massnahmen, gegebenenfalls auf Kosten der Gemeinden, der Bezirke oder
 des Kantons.
+204
+
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+205 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+206 SR 151.3
+
+52
+
+Zivilstandsverordnung
+
+211.112.2
+
 2 Die gleichen Befugnisse stehen dem EJPD zu, wenn die kantonale Aufsichtsbe-
 
 hörde trotz Aufforderung keine oder ungenügende Massnahmen trifft.
@@ -3484,22 +3673,7 @@ oder auf Antrag des EAZW ihres Amtes zu entheben oder gegebenenfalls von der
 Wiederwahl auszuschliessen.
 2 Das Verfahren und die Rechtsmittel richten sich nach den Artikeln 89 und 90.
 
-Art. 88181
-
-179
-
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-180 SR 151.3
-181 Aufgehoben durch Ziff. II 1 der V vom 12. Sept. 2007 über die Aufhebung und
-Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
-
-50
-
-Zivilstandsverordnung
-
-211.112.2
+Art. 88207
 
 11. Kapitel: Verfahren und Rechtsmittel
 Art. 89
@@ -3511,19 +3685,37 @@ Verfahrensgrundsätze
 ren vor den Zivilstandsämtern und den kantonalen Aufsichtsbehörden nach kantonalem Recht.
 2 Das Verfahren vor den Bundesbehörden richtet sich nach den allgemeinen Be-
 
-stimmungen über die Bundesrechtspflege.182
+stimmungen über die Bundesrechtspflege.208
 3 Mitarbeiterinnen
 
 und Mitarbeiter der Zivilstandsämter und ihre Hilfspersonen,
 insbesondere sprachlich vermittelnde Personen, die bei Amtshandlungen mitwirken
 oder Dokumente übersetzen (Art. 3 Abs. 2–6), oder Ärztinnen und Ärzte, die Bescheinigungen über den Tod oder die Totgeburt ausstellen (Art. 35 Abs. 5), treten in
-den Ausstand, wenn:183
+den Ausstand, wenn:209
 a.
 
 sie persönlich betroffen sind;
 
-b.184 ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner oder
+b.210 ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner oder
 eine Person betroffen ist, mit der sie eine faktische Lebensgemeinschaft führen;
+207
+
+Aufgehoben durch Ziff. II 1 der V vom 12. Sept. 2007 über die Aufhebung und
+Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
+208 Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+209 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+210 Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+
+53
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 c.
 
 Verwandte und Verschwägerte in gerader Linie oder bis zum dritten Grade
@@ -3536,7 +3728,7 @@ Vertreter oder im Rahmen eines privatrechtlichen Auftragsverhältnisses vertrete
 
 e.
 
-sie aus anderen Gründen Unabhängigkeit und Unparteilichkeit nicht gewährleisten können, namentlich im Fall einer engen Freundschaft oder persönlichen Feindschaft.185
+sie aus anderen Gründen Unabhängigkeit und Unparteilichkeit nicht gewährleisten können, namentlich im Fall einer engen Freundschaft oder persönlichen Feindschaft.211
 
 Art. 90
 
@@ -3547,58 +3739,51 @@ Rechtsmittel
 der Aufsichtsbehörde Beschwerde geführt werden.
 2 Gegen Verfügungen und Beschwerdeentscheide der Aufsichtsbehörde kann bei
 
-den zuständigen kantonalen Behörden Beschwerde geführt werden.186
-
-182
-
-183
-184
-185
-186
-
-Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5679).
-Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-
-51
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
+den zuständigen kantonalen Behörden Beschwerde geführt werden.212
 3 Die
 
 Beschwerde gegen Verfügungen und Beschwerdeentscheide von Bundesbehörden oder letzten kantonalen Instanzen richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 4 Das Bundesamt für Justiz kann gegen Entscheide in Zivilstandssachen bei den
 
-kantonalen Rechtsmittelinstanzen Beschwerde führen, gegen letztinstanzliche kantonale Entscheide Beschwerde beim Bundesgericht.187
+kantonalen Rechtsmittelinstanzen Beschwerde führen, gegen letztinstanzliche kantonale Entscheide Beschwerde beim Bundesgericht.213
 5 Kantonale Beschwerdeentscheide sind dem EAZW zuhanden des Bundesamtes für
 
-Justiz zu eröffnen. Auf Verlangen dieser Behörden sind erstinstanzliche Verfügungen ebenso zu eröffnen.188
+Justiz zu eröffnen. Auf Verlangen dieser Behörden sind erstinstanzliche Verfügungen ebenso zu eröffnen.214
 
 12. Kapitel: Strafbestimmung
 Art. 91
 1 Mit Busse bis zu 500 Franken wird bestraft, wer gegen die in den Artikeln 34–39
 genannten Meldepflichten vorsätzlich oder fahrlässig verstösst.
+
+211
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5679).
+212 Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+213 Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+214 Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+
+54
+
+Zivilstandsverordnung
+
+211.112.2
+
 2 Die Zivilstandsämter zeigen die Verstösse der Aufsichtsbehörde an.
 3 Die Kantone bestimmen die für die Beurteilung der Verstösse zuständigen Behörden.
 
 13. Kapitel: Schlussbestimmungen
-Art. 92189
+Art. 92215
 
 Weiterverwendung bisheriger Informatikmittel
 
 Nach der Einführung des Beurkundungssystems Infostar dürfen für die Beurkundung keine anderen Informatikmittel mehr eingesetzt werden. Das EAZW regelt
 deren übergangsrechtliche Verwendung.
-Art. 92a190
+Art. 92a216
 
 Zugang zu den in Papierform geführten Zivilstandsregistern
 
@@ -3606,22 +3791,6 @@ Zugang zu den in Papierform geführten Zivilstandsregistern
 
 dem nach kantonalem Recht zuständigen Zivilstandsamt mindestens für folgende
 Zeiträume zugänglich sein:
-
-187
-
-Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-188 Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-189 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-190 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-52
-
-Zivilstandsverordnung
-
 a.
 
 Geburtsregister ab dem 1. Januar 1900;
@@ -3638,8 +3807,6 @@ d.
 
 Familienregister und Anerkennungsregister ab ihrer Einführung.
 
-211.112.2
-
 2 Anstelle der Originale können elektronische Datenträger oder lesbare Kopien auf
 
 Mikrofilm benützt werden.
@@ -3647,7 +3814,7 @@ Mikrofilm benützt werden.
 
 lich, so müssen die Hinweise nach Artikel 93 Absatz 1 und die Änderungen nach
 Artikel 98 nur in der elektronischen Registerversion nachgeführt werden.
-Art. 92b191
+Art. 92b217
 
 Bekanntgabe von Daten aus den in Papierform
 geführten Zivilstandsregistern und den Belegen
@@ -3662,6 +3829,22 @@ werden in der Form nach Artikel 47 bekanntgegeben.
 werden, sind vor der Unterzeichnung auf ihre Übereinstimmung mit den Angaben in
 den in Papierform geführten Registern zu überprüfen. Vorbehalten bleiben die
 Hinweise und Änderungen nach Artikel 92a Absatz 3.
+
+215
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+216 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+217 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+
+55
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 3 Die Geburtsurkunde für eine adoptierte Person wird aufgrund des anlässlich der
 
 Adoption im Geburtsregister eingefügten Deckblattes ausgefertigt.
@@ -3669,7 +3852,7 @@ Adoption im Geburtsregister eingefügten Deckblattes ausgefertigt.
 
 Belegen einsehen, sofern eine andere Form der Bekanntgabe offensichtlich nicht
 zumutbar ist.
-Art. 92c192
+Art. 92c218
 
 Sicherung der in Papierform geführten Zivilstandsregister
 
@@ -3684,26 +3867,13 @@ aufbewahrt werden.
 3 Artikel 32 Absatz 2 regelt die Sicherung der Belege zu den in Papierform geführ-
 
 ten Zivilstandsregistern.
-
-191
-
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-192 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-53
-
-211.112.2
 Art. 93
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 Rückerfassung von Personenstandsdaten
 
 1 Personenstandsdaten aus den in Papierform geführten Zivilstandsregistern werden
 
-in folgenden Fällen in die zentrale Datenbank Infostar übertragen:193
+in folgenden Fällen in die zentrale Datenbank Infostar übertragen:219
 a.
 
 bei aktuellen Ereignissen, Erklärungen und Entscheidungen, die den Personenstand betreffen;
@@ -3717,19 +3887,37 @@ c.
 
 auf Anordnung der Aufsichtsbehörde;
 
-d.194 bei Antrag auf Eintragung der Tatsache, dass ein Vorsorgeauftrag errichtet
+d.220 bei Antrag auf Eintragung der Tatsache, dass ein Vorsorgeauftrag errichtet
 worden ist.
 2 Das EAZW erlässt die nötigen Weisungen.
 
-Art. 94195
+Art. 94221
+
+218
+
+Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+219 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+220 Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+221 Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 3061).
+
+56
+
+Zivilstandsverordnung
+
 Art. 95
 
-Eidgenössischer Fachausweis196
+211.112.2
+
+Eidgenössischer Fachausweis222
 
 1 Zivilstandsbeamtinnen und Zivilstandsbeamte, die vor Inkrafttreten dieser Verord-
 
 nung ernannt oder gewählt worden sind, müssen den Fachausweis nur dann erwerben (Art. 4 Abs. 3 Bst. c), wenn sie das Amt nach dem 30. Juni 2001 angetreten
-haben.197
+haben.223
 2 Die Frist für den Erwerb beträgt drei Jahre ab Inkrafttreten dieser Verordnung.
 3 In begründeten Ausnahmefällen kann die Aufsichtsbehörde die Frist nach Absatz 2
 
@@ -3743,15 +3931,6 @@ Trauung durch Mitglieder einer Gemeindeexekutive
 exekutive zu ausserordentlichen Zivilstandsbeamtinnen oder ausserordentlichen
 Zivilstandsbeamten mit der ausschliesslichen Befugnis, Trauungen zu vollziehen,
 ernannt werden, wenn:
-
-193
-194
-195
-196
-197
-
-54
-
 a.
 
 die Trauung durch diese Personen der Tradition entspricht und in der Bevölkerung fest verankert ist; und
@@ -3760,26 +3939,11 @@ b.
 
 die erforderliche Aus- und Weiterbildung sichergestellt ist.
 
-Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-Zivilstandsverordnung
-
-211.112.2
-
 2 Die Aufsichtsbehörde berichtet dem EJPD im Rahmen ihrer Berichterstattungs-
 
 pflicht (Art. 85 Abs. 2) über die ernannten Personen.
-Art. 97198
-Art. 98199
+Art. 97224
+Art. 98225
 
 Randanmerkungen und Löschungen
 
@@ -3815,7 +3979,23 @@ g.
 
 Vornamensänderungen;
 
+222
+
+Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+223 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+224 Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 3061).
+225 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3061).
+
+57
+
+211.112.2
 h.
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Geschlechtsänderungen.
 
@@ -3863,19 +4043,6 @@ c.
 die Einbürgerung einer Ausländerin oder eines Ausländers, wenn sie nichtig
 erklärt worden ist.
 
-198
-
-Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 3061).
-199 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
-
-55
-
-211.112.2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 5 Die Löschungen nach Absatz 4 werden begründet; dadurch ungültig gewordene
 
 Blätter werden gelöscht.
@@ -3891,17 +4058,32 @@ Aufhebung und Änderung bisherigen Rechts
 
 1.
 
-Verordnung vom 22. Dezember 1980200 über den Heimatschein;
+Verordnung vom 22. Dezember 1980226 über den Heimatschein;
 
 2.
 
-Zivilstandsverordnung vom 1. Juni 1953201 mit Ausnahme der Artikel 130–
+Zivilstandsverordnung vom 1. Juni 1953227 mit Ausnahme der Artikel 130–
 132. Die Artikel 130–132 der Zivilstandsverordnung vom 1. Juni 1953 werden mit der Inkraftsetzung der Artikel 22 und 43 Absätze 1–3 der Zivilstandsverordnung vom 28. April 2004 durch das EJPD aufgehoben (Art. 100
 Abs. 3).
 
-2 …202
+2 …228
 
-Art. 99a203
+226
+227
+
+[AS 1981 34, 2000 2028]
+[AS 1953 797, 1977 265, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
+1999 3028 3480 Art. 17 Ziff. 3, 2001 3068, 2004 2915 Art. 99 Abs. 1 Ziff. 2.
+AS 2005 1823]
+228 Die Änderungen können unter AS 2004 2915 konsultiert werden.
+
+58
+
+Zivilstandsverordnung
+
+Art. 99a229
+
+211.112.2
 
 Übergangsbestimmung zur Änderung vom 21. November 2007
 
@@ -3914,41 +4096,13 @@ geführten Personen der ZAS gemeldet.
 Person der ZAS gemeldet.
 3 Das
 
-Verfahren für die Zuweisung, Verifizierung und Bekanntgabe der AHVVersichertennummer richtet sich nach den Artikeln 133bis und 134quater der Verordnung vom 31. Oktober 1947204 über die Alters und Hinterlassenenversicherung.
-Art. 99b205
+Verfahren für die Zuweisung, Verifizierung und Bekanntgabe der AHVVersichertennummer richtet sich nach den Artikeln 133bis und 134quater der Verordnung vom 31. Oktober 1947230 über die Alters und Hinterlassenenversicherung.
+Art. 99b231
 
 Übergangsbestimmung zur Änderung vom 7. November 2012
 
 Fehlen bei der Gemeindeverwaltung des Wohnsitzes oder Aufenthaltsortes der betroffenen Person die Voraussetzungen für die Datenlieferung nach Artikel 49 Absatz 3, so werden die Angaben bis 31. Dezember 2014 noch in Papierform mitgeteilt.
-
-200
-201
-
-202
-203
-
-204
-205
-
-56
-
-[AS 1981 34, 2000 2028]
-[AS 1953 797, 1977 265, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
-1999 3028 3480 Art. 17 Ziff. 3, 2001 3068, 2004 2915 Art. 99 Abs. 1 Ziff. 2.
-AS 2005 1823]
-Die Änderungen können unter AS 2004 2915 konsultiert werden.
-Eingefügt durch Anhang Ziff. 2 der Registerharmonisierungsverordnung vom
-21. Nov. 2007 (AS 2007 6719). Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft
-seit 1. Jan. 2011 (AS 2010 3061).
-SR 831.101
-Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6463).
-
-Zivilstandsverordnung
-
 Art. 100
-
-211.112.2
 
 Inkrafttreten
 
@@ -3958,20 +4112,26 @@ Kraft.
 2 Artikel 9 Absatz 2 tritt am 1. Januar 2005 in Kraft.
 3 Das EJPD bestimmt das Datum des Inkrafttretens der Artikel 22 und 43 Absätze 1–
 
-3.206
+3.232
 
-206
+229
 
-Die Art. 22 und 43 Abs. 1–3 traten am 1. Juli 2005 in Kraft (V des EJPD vom
+Eingefügt durch Anhang Ziff. 2 der Registerharmonisierungsverordnung vom
+21. Nov. 2007 (AS 2007 6719). Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft
+seit 1. Jan. 2011 (AS 2010 3061).
+230 SR 831.101
+231 Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6463).
+232 Die Art. 22 und 43 Abs. 1–3 traten am 1. Juli 2005 in Kraft (V des EJPD vom
 11. April 2005 – AS 2005 1823).
 
-57
+59
 
 211.112.2
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-Anhang207
+Anhang233
 (Art. 79)
 
 Zugriffsrechte
@@ -4017,18 +4177,18 @@ Eintragungsart
 U
 Eintragungsstatus
 U
-Verzeichnisse (Gemeinden, Zivilstandskreise, A208
+Verzeichnisse (Gemeinden, Zivilstandskreise, A234
 Staaten, Adressen)
 
 E
 E
-A209
+A235
 
 A
 A
 A
 A
-A210 E
+A236 E
 
 2
 
@@ -4118,18 +4278,18 @@ A
 A
 A
 
-207
+233
 
 EAZW +
 erm. St.
 
 Fassung gemäss Ziff. II der V vom 28. Juni 2006 (AS 2006 2923). Bereinigt gemäss
 Ziff. II der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
-208 E für Adressen auf Stufe ZA.
-209 E für Adressen auf Stufe ZA.
-210 E für Adressen auf Stufe KAB.
+234 E für Adressen auf Stufe ZA.
+235 E für Adressen auf Stufe ZA.
+236 E für Adressen auf Stufe KAB.
 
-58
+60
 
 211.112.2
 
@@ -4410,10 +4570,10 @@ A
 15.2
 15.3
 
-59
+61
 
 211.112.2
 
-60
+62
 
 Ergänzungs- und Ausführungserlasse zum ZGB
