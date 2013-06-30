@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Legge federale del 18 giugno 2004 sull'unione domestica registrata di coppie omosessuali (Legge sull'unione domestica registrata, LUD)"
 short: "LUD"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di coppie omosessuali
 211.231
 
 (Legge sull’unione domestica registrata, LUD)
-del 18 giugno 2004 (Stato 1° gennaio 2013)
+del 18 giugno 2004 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 38 capoverso 2, 112 capoverso 1, 113 capoverso 1, 119 capoverso 2,
@@ -102,34 +102,37 @@ Art. 6
 
 Esame
 
-1 L’ufficio dello stato civile competente esamina se sono soddisfatte le condizioni e
+1 L’ufficio dello stato civile competente esamina se sono soddisfatte le condizioni di
 
-se non sussistono impedimenti.
+registrazione e se non sussistono impedimenti né circostanze secondo cui la
+domanda non corrisponde manifestamente alla libera volontà dei partner.5
 2 L’ufficiale dello stato civile si rifiuta di procedere se uno dei partner manifesta-
 
-mente non intende creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.5
+mente non intende creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.6
 3 Nei casi di cui al capoverso 2, l’ufficiale dello stato civile sente i partner e può
 
-sollecitare informazioni da altre autorità o terzi.6
+sollecitare informazioni da altre autorità o terzi.7
 4 L’ufficio dello stato civile comunica all’autorità competente l’identità dei partner
 
-che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.7
-
+che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.8
 4
 
 5
 6
 7
+8
 
 2
 
 Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
 caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
 2159).
-Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen.
-2008 (RU 2007 5437; FF 2002 3327).
-Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen.
-2008 (RU 2007 5437; FF 2002 3327).
+Nuovo testo giusta il n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni
+forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
+1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
+1° gen. 2008 (RU 2007 5437; FF 2002 3327).
 Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
 caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
 2159).
@@ -172,12 +175,41 @@ b.
 
 l’unione domestica è stata registrata in violazione dell’articolo 4;
 
-c.8 uno dei partner non intendeva creare una comunione di vita bensì eludere le
-disposizioni relative all’ammissione e al soggiorno degli stranieri.
+c.9 uno dei partner non intendeva creare una comunione di vita bensì eludere le
+disposizioni relative all’ammissione e al soggiorno degli stranieri;
+d.10 l’unione domestica registrata non corrispondeva alla libera volontà di uno
+dei partner;11
+e.12 uno dei partner è minorenne, salvo che interessi preponderanti dello stesso
+impongano il proseguimento dell’unione.
 2 Durante l’unione domestica registrata l’azione di annullamento è promossa d’uffi-
 
-cio dall’autorità competente nel domicilio dei partner.
+cio dall’autorità competente nel domicilio dei partner. Compatibilmente con i loro
+compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere
+nulla un’unione domestica registrata ne informano l’autorità competente per promuovere l’azione.13
+
+9
+10
+11
+12
+13
+
+Introdotta dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
+1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+Introdotta dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
+vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+Introdotta dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
+vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+Per. introdotto dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati,
+in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+
+3
+
+211.231
 Art. 10
+
+Disposizioni di complemento e d’applicazione del CC
 
 Annullabilità relativa
 
@@ -205,16 +237,6 @@ relativa sentenza.
 
 per analogia le disposizioni concernenti gli effetti dello scioglimento giudiziale
 dell’unione domestica registrata.
-8
-
-Introdotta dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen.
-2008 (RU 2007 5437; FF 2002 3327).
-
-3
-
-211.231
-
-Disposizioni di complemento e d’applicazione del CC
 
 Capitolo 3: Effetti dell’unione domestica registrata
 Sezione 1: Diritti e doveri generali
@@ -223,7 +245,7 @@ Art. 12
 Assistenza e rispetto
 
 I partner si devono assistenza e rispetto reciproci.
-Art. 12a9
+Art. 12a14
 
 Cognome
 
@@ -244,7 +266,19 @@ parte, i contributi pecuniari per il mantenimento dell’unione domestica. Tali 
 3 Se un partner non adempie il proprio obbligo di mantenimento, il giudice può
 
 ordinare ai suoi debitori che facciano i loro pagamenti, in tutto o in parte, all’altro.
+
+14
+
+4
+
+Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
+1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+
+Unione domestica registrata
+
 Art. 14
+
+211.231
 
 Abitazione comune
 
@@ -278,17 +312,6 @@ il proprio consenso per malattia, assenza o analoghi motivi.
 3 Con i propri atti ciascun partner obbliga sé stesso e, in quanto non ecceda il potere
 
 di rappresentanza in modo riconoscibile dai terzi, solidalmente anche l’altro.
-9
-
-4
-
-Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
-1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-
-Unione domestica registrata
-
-211.231
-
 4 Se un partner eccede il suo potere di rappresentare l’unione domestica o se ne
 
 dimostra incapace, il giudice, ad istanza dell’altro, può privarlo in tutto o in parte
@@ -329,6 +352,12 @@ valido motivo.
 
 le misure prese.
 
+5
+
+211.231
+
+Disposizioni di complemento e d’applicazione del CC
+
 Sezione 2: Rapporti patrimoniali
 Art. 18
 
@@ -353,13 +382,6 @@ Inventario
 1 Ciascun partner può in ogni tempo chiedere all’altro di concorrere alla compilazio-
 
 ne per atto pubblico di un inventario dei loro beni rispettivi.
-
-5
-
-211.231
-
-Disposizioni di complemento e d’applicazione del CC
-
 2 Questo inventario si presume esatto se compilato entro un anno dal conferimento
 
 dei beni.
@@ -399,7 +421,13 @@ Se un bene è in comproprietà dei partner, il partner che provi d’avere un in
 preponderante può, al momento dello scioglimento dell’unione domestica registrata
 e oltre alle altre misure legali, chiedere che tale bene gli sia attribuito per intero
 contro compenso all’altro partner.
+6
+
+Unione domestica registrata
+
 Art. 25
+
+211.231
 
 Convenzione patrimoniale
 
@@ -407,7 +435,7 @@ Convenzione patrimoniale
 
 tazione speciale per il caso in cui l’unione domestica registrata sia sciolta. Possono
 segnatamente convenire che i beni siano divisi secondo le norme del regime della
-partecipazione agli acquisti (art. 196–219 del Codice civile10, CC).
+partecipazione agli acquisti (art. 196–219 del Codice civile15, CC).
 2 Tali convenzioni non devono pregiudicare la porzione legittima dei discendenti di
 
 un partner.
@@ -415,16 +443,6 @@ un partner.
 
 se del caso, dal rappresentante legale.
 4 Gli articoli 185 e 193 CC si applicano per analogia.
-
-10
-
-6
-
-RS 210
-
-Unione domestica registrata
-
-211.231
 
 Sezione 3: Effetti particolari
 Art. 26
@@ -442,7 +460,7 @@ del suo obbligo di mantenimento e nell’esercizio dell’autorità parentale e 
 salvaguardati.
 2 In caso di sospensione della vita comune o di scioglimento dell’unione domestica
 
-registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274a CC11, conferire il diritto di intrattenere relazioni personali.
+registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274a CC16, conferire il diritto di intrattenere relazioni personali.
 Art. 28
 
 Adozione e medicina riproduttiva
@@ -461,6 +479,18 @@ Richiesta comune
 ca registrata, il giudice li sente ed esamina se hanno presentato la richiesta dopo
 matura riflessione e per libera scelta e stipulato una convenzione sugli effetti dello
 scioglimento che può essere omologata.
+15
+16
+
+RS 210
+RS 210
+
+7
+
+211.231
+
+Disposizioni di complemento e d’applicazione del CC
+
 2 Se tali condizioni sono adempiute, il giudice pronuncia lo scioglimento dell’unione
 
 domestica registrata.
@@ -476,18 +506,8 @@ Un partner può domandare lo scioglimento dell’unione domestica registrata se 
 momento della proposizione dell’azione i partner vivono separati da almeno un
 anno.
 
-11
-
-RS 210
-
-7
-
-211.231
-
-Disposizioni di complemento e d’applicazione del CC
-
 Sezione 2: Effetti
-Art. 30a12
+Art. 30a17
 
 Cognome
 
@@ -522,7 +542,18 @@ partner, mediante rate equivalenti alla pigione mensile.
 
 di cui al capoverso 1, attribuire all’altro un diritto d’abitazione per una durata limitata e contro adeguata indennità o imputazione sul contributo di mantenimento. Il
 diritto d’abitazione è limitato o soppresso ove lo esigano fatti nuovi rilevanti.
+17
+
+8
+
+Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
+1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+
+Unione domestica registrata
+
 Art. 33
+
+211.231
 
 Previdenza professionale
 
@@ -539,18 +570,6 @@ partner provvede da sé al proprio mantenimento.
 2 Il partner che ha limitato la sua attività lucrativa, o non ne ha esercitata alcuna, a
 
 causa della ripartizione dei compiti durante l’unione domestica registrata può esigere
-
-12
-
-8
-
-Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
-1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-
-Unione domestica registrata
-
-211.231
-
 dall’altro adeguati contributi di mantenimento finché non sia in grado di provvedere
 da sé al proprio mantenimento grazie all’esercizio di un’attività lucrativa.
 3 Un partner può inoltre esigere contributi di mantenimento adeguati se si trova in
@@ -559,10 +578,8 @@ stato di bisogno in seguito allo scioglimento dell’unione domestica registrata
 può ragionevolmente pretendere dall’altro, dato l’insieme delle circostanze, il versamento di contributi di mantenimento.
 4 Per il rimanente si applicano per analogia gli articoli 125 capoverso 3 e 126–132
 
-CC13 concernenti l’obbligo di mantenimento dopo il divorzio.
-
-Sezione 3: …
-Art. 3514
+CC18 concernenti l’obbligo di mantenimento dopo il divorzio.
+Art. 3519
 
 Capitolo 5: Disposizioni finali
 Art. 36
@@ -574,8 +591,8 @@ Art. 37
 
 Coordinamento con modifiche di altre leggi
 
-…15
-Art. 37a16
+…20
+Art. 37a21
 
 Disposizione transitoria della modifica del 30 settembre 2011
 
@@ -583,18 +600,10 @@ Se l’unione domestica è stata registrata prima dell’entrata in vigore della
 del 30 settembre 2011 del Codice civile, i partner possono, entro un anno dall’entrata in vigore di tale modifica, dichiarare all’ufficiale dello stato civile di voler
 assumere un cognome comune; possono scegliere tra il cognome da celibe o nubile
 di uno di loro.
-Art. 38
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 2007
-13
-14
-15
-16
+18
+19
+20
+21
 
 RS 210
 Abrogato dal n. II 4 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
@@ -606,18 +615,37 @@ dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 9
 
 211.231
+Art. 38
 
 Disposizioni di complemento e d’applicazione del CC
 
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà a referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 2007
+
+10
+
+Unione domestica registrata
+
+211.231
 Allegato
 (art. 36)
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
-…17
+…22
 
-17
-
-10
+22
 
 Le mod. possono essere consultate alla RU 2005 5685.
+
+11
+
+211.231
+
+12
+
+Disposizioni di complemento e d’applicazione del CC
