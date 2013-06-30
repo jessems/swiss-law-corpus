@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.25"
 title: "Reglement über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (Finanzreglement)"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129401/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/129405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23036"
 format: "pdf"
 ---
@@ -41,10 +41,10 @@ f. den Finanzausgleich zwischen den Kirchgemeinden.
 § 3. Zweckverbände von Kirchgemeinden mit einheitlichem Steuer- Steuerfuss und zentralem Steuerbezug gelten als Kirchgemeinden im Sinne zweckverbände
 dieses Reglements.
 § 4. Soweit die Kirchenordnung3, dieses Reglement und dazu- Finanzhaushalt
-gehörige Beschlüsse des Synodalrates keine Regelung enthalten, ist das der Kirchgemeinden
-kantonale Recht über den Gemeindehaushalt subsidiär anwendbar.
+gehörige Beschlüsse des Synodalrates keine Regelung enthalten, ist der Kirchdas kantonale Recht über den Gemeindehaushalt subsidiär anwend- gemeinden
+bar.
 
-1. 1. 10 - 67
+1. 10. 13 - 82
 
 1
 
@@ -139,7 +139,8 @@ c. Quellensteuern,
 d. aktiven Steuerausscheidungen,
 e. Nach- und Strafsteuern,
 f. Zinseinnahmen.
-1. 1. 10 - 67
+
+1. 10. 13 - 82
 
 3
 
@@ -230,7 +231,7 @@ Voranschlag nicht enthalten ist, getätigt, so ist dies zu begründen.
 und nicht die einzelne Unterposition massgebend.
 3 Budgetüberschreitungen bis 3% werden zur Kompetenzenberechnung gemäss § 24 nicht einbezogen.
 
-1. 1. 10 - 67
+1. 10. 13 - 82
 
 5
 
@@ -324,7 +325,7 @@ Berichterstattung der zuständigen Direktion des Regierungsrates ein.
 3 Er unterbreitet der Synode das Tätigkeitsprogramm und die
 Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode im Jahr der Einreichung zur Kenntnisnahme.
 
-1. 1. 10 - 67
+1. 10. 13 - 82
 
 7
 
@@ -362,9 +363,8 @@ periodisch.
 
 Verfahren
 
-§ 42. Die Kirchgemeinden erheben jährlich bei den Gemeindesteuerämtern die Erträge aus den Kirchensteuern der juristischen
-Personen. Sie verwenden dafür das vom Synodalrat zur Verfügung
-gestellte Formular.
+§ 42. Die Kirchgemeinden erheben jährlich bei den Gemeindesteuerämtern die Erträge aus den Kirchensteuern der juristischen Personen. Sie verwenden dafür das vom Synodalrat zur Verfügung gestellte
+Formular.
 
 8
 
@@ -383,8 +383,9 @@ Zweck
 
 § 44. 1 Diese Ziele werden mit einem Ausgleich des angemesse- Instrumente
 nen Grundbedarfs der Kirchgemeinden erreicht (Normaufwandsausgleich).
-2 Zur Finanzierung wird ein Finanzausgleichsfonds eingerichtet
-und durch die kantonale Körperschaft verwaltet. Dessen Alimentierung erfolgt durch die Beiträge der Kirchgemeinden mit überdurchschnittlicher Steuerkraft (Steuerkraftabschöpfungen).
+2 Zur Finanzierung wird ein Finanzausgleichsfonds eingerichtet und
+durch die kantonale Körperschaft verwaltet. Dessen Alimentierung
+erfolgt durch die Beiträge der Kirchgemeinden mit überdurchschnittlicher Steuerkraft (Steuerkraftabschöpfungen).
 
 B. Normaufwandsausgleich
 § 45. Die Kirchgemeinden, deren Normaufwand den Normertrag Normaufwandsübersteigt, erhalten jährlich einen Beitrag zur Deckung dieser Diffe- ausgleich
@@ -408,7 +409,7 @@ a. Behörden und Verwaltung (Gemeindeaufbau und Leitung),
 b. Gottesdienst,
 c. Diakonie,
 
-1. 1. 10 - 67
+1. 10. 13 - 82
 
 9
 
@@ -426,8 +427,7 @@ wird der mitgliederproportionale Zuschlag um 10%, ab 8001 Mitgliedern um 20% gek
 Pfarrei ein Siebtel der gesamten Mitgliederzahl von Winterthur angerechnet.
 4 Kirchgemeinden mit weniger als 2000 Mitgliedern und mehreren
 Territorialpfarreien kann für die weiteren Pfarreien ein zusätzlicher
-Grundbeitrag von höchstens 50% des ordentlichen Grundbeitrags
-angerechnet werden.
+Grundbeitrag von höchstens 50% des ordentlichen Grundbeitrags angerechnet werden.
 5 Die Ausrichtung eines Vielfachen des Grundbeitrags an weitere
 Kirchgemeinden mit mehreren Territorialpfarreien erfolgt auf Antrag
 des Synodalrates durch die Synode.
@@ -450,8 +450,8 @@ allfällige weitere Aufwendungen gehören nicht zum Normaufwand.
 
 Sonderaufwendungen
 
-§ 50. 1 In Ausnahmefällen kann die Synode auf Antrag des Synodalrates den Normaufwand einer Kirchgemeinde um Sonderaufwendungen erhöhen. Diese können insbesondere übergemeindliche Aufgaben oder ausserordentliche Sanierungsleistungen enthalten, wie
-z. B. Abschreibungen Bilanzfehlbetrag.
+§ 50. 1 In Ausnahmefällen kann die Synode auf Antrag des Synodalrates den Normaufwand einer Kirchgemeinde um Sonderaufwendungen erhöhen. Diese können insbesondere übergemeindliche Aufgaben oder ausserordentliche Sanierungsleistungen enthalten, wie z. B.
+Abschreibungen Bilanzfehlbetrag.
 
 10
 
@@ -462,8 +462,9 @@ Finanzreglement
 2 Sonderaufwendungen können auf Gesuch hin dem Normaufwand
 auch angerechnet werden, wenn zur Erfüllung des seelsorgerischen
 Auftrags die Kirchgemeinde einen Steuerfuss erheben muss, der mehr
-als drei Prozentpunkte über dem Normsteuerfuss liegt. Der Synodalrat überprüft zusammen mit der Kirchenpflege und dem Seelsorgeteam die Finanzsituation der Kirchgemeinde und entscheidet im Einvernehmen mit dem Generalvikar über die Höhe eines anrechenbaren
-Sonderbeitrags.
+als drei Prozentpunkte über dem Normsteuerfuss liegt. Der Synodalrat
+überprüft zusammen mit der Kirchenpflege und dem Seelsorgeteam
+die Finanzsituation der Kirchgemeinde und entscheidet im Einvernehmen mit dem Generalvikar über die Höhe eines anrechenbaren Sonderbeitrags.
 
 § 51. 1 Der Normaufwand wird jährlich festgelegt und berück- Berechnungsgrundlagen
 sichtigt die Durchschnittsaufwendungen der Kirchgemeinden.
@@ -475,9 +476,9 @@ grund der Steuerkraft von natürlichen und juristischen Personen. Diese
 gesamte Steuerkraft wird mit dem für das betreffende Jahr festgelegten Normsteuerfuss multipliziert.
 § 53. Der Synodalrat setzt jährlich den Normsteuerfuss fest. Er Normsteuerfuss
 berücksichtigt dabei das gewogene Mittel der Steuerfüsse aller Kirchgemeinden und allenfalls die Steuererwartungen des laufenden Jahrs.
-§ 54. Der Synodalrat teilt den Kirchgemeinden die Normauf- Fristen
-wandsausgleichsbeiträge bis spätestens zum 15. September mit und
-bezahlt diese bis zum 15. Dezember. Akontozahlungen sind möglich.
+§ 54. Der Synodalrat teilt den Kirchgemeinden die Normaufwands- Fristen
+ausgleichsbeiträge bis spätestens zum 15. September mit und bezahlt
+diese bis zum 15. Dezember. Akontozahlungen sind möglich.
 § 55. 1 Der Synodalrat kürzt oder verweigert den Normaufwands- Beitragsausgleichsbeitrag, wenn die Kirchgemeinde diesen nicht ihrem Auftrag kürzung und
 entsprechend verwenden kann oder ihren Steuerfuss unter dem Norm- -verweigerung
 steuerfuss ansetzt.
@@ -488,16 +489,20 @@ um 0,5 bis 1,0 Prozentpunkte unterschreitet,
 b. um 55%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
 um 1,1 bis 2,0 Prozentpunkte unterschreitet,
 c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
-um mehr als 2,0 Prozentpunkte unterschreitet.
-3 Die Kürzung erfolgt nachträglich im Zusammenhang mit der Aufarbeitung der Rechnungswerte der Kirchgemeinden für die Publikation der Berechnungsgrundlagen für den Finanzausgleich.
+um mehr als 2,0 Prozentpunkte unterschreitet,
+d.4 um 50%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2-Fache überschreitet,
 
-1. 1. 10 - 67
+1. 10. 13 - 82
 
 11
 
 182.25
 
 Finanzreglement
+
+e.4 um 100%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2,5-Fache
+überschreitet.
+3 Die Kürzung erfolgt nachträglich im Zusammenhang mit der Aufarbeitung der Rechnungswerte der Kirchgemeinden für die Publikation der Berechnungsgrundlagen für den Finanzausgleich.
 
 C. Steuerkraftabschöpfung
 Steuerkraftabschöpfung
@@ -537,16 +542,17 @@ a. um 30%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
 um 0,5 bis 1,0 Prozentpunkte überschreitet,
 b. um 60%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
 um 1,1 bis 2,0 Prozentpunkte überschreitet,
-c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
-um mehr als 2,0 Prozentpunkte überschreitet.
-3 Der Abschöpfungsbeitrag wird unabhängig vom Kirchgemeindesteuerfuss so weit gekürzt, als er den Betrag von 1,5 Steuerprozenten
-der betreffenden Kirchgemeinde übersteigen würde.
 
 12
 
 Finanzreglement
 
 182.25
+
+c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
+um mehr als 2,0 Prozentpunkte überschreitet.
+3 Der Abschöpfungsbeitrag wird unabhängig vom Kirchgemeindesteuerfuss so weit gekürzt, als er den Betrag von 1,5 Steuerprozenten
+der betreffenden Kirchgemeinde übersteigen würde.
 
 D. Weiteres
 § 61. 1 Die Zentralkasse führt einen Finanzausgleichsfonds, um Finanzauskurzfristige Unterschiede zwischen Normaufwandsausgleichsbeiträgen gleichsfonds
@@ -569,8 +575,10 @@ Gesetzgebung und Finanzreglement (§§ 29–32) für das Jahr 2009 ausgerichtet 
 OS 64, 815.
 LS 180.1.
 3 LS 182.10.
+4 Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-07-19). In Kraft
+seit 1. Juli 2013.
 2
 
-1. 1. 10 - 67
+1. 10. 13 - 82
 
 13
