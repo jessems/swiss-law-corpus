@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Legge federale del 20 marzo 2009 sul trasporto di viaggiatori (Legge sul trasporto di viaggiatori, LTV)"
 short: "LTV"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20121201-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasporto di viaggiatori
 745.1
 
 (Legge sul trasporto di viaggiatori, LTV)
-del 20 marzo 20091 (Stato 1° dicembre 2012)
+del 20 marzo 20091 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 87, 92, 95 capoverso 1 e 122 della Costituzione federale2;
@@ -130,13 +130,16 @@ alle prescrizioni legali e della concessione.
 3 La concessione è accordata per 25 anni al massimo. Può essere trasferita, modifi-
 
 cata e rinnovata.
-4 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
+4 L’Ufficio federale dei trasporti (UFT) è competente per il rilascio, il trasferimento,
 
-cazioni (DATEC) è l’autorità competente per il rilascio delle concessioni, ad eccezione delle concessioni degli impianti di trasporto a fune. L’Ufficio federale dei
-trasporti (UFT) è competente per il rilascio delle concessioni degli impianti di trasporto a fune, nonché per il trasferimento, la modifica, il ritiro, la revoca e il rinnovo
-di tutte le concessioni.
+la modifica, il rinnovo, il ritiro, l’annullamento e la revoca delle concessioni.6
+
+6
 
 2
+
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 
 745.1
 
@@ -159,12 +162,12 @@ per altre offerte di trasporto scarsamente rilevanti.
 modificata e rinnovata.
 Art. 8
 
-Traffico internazionale viaggiatori6
+Traffico internazionale viaggiatori7
 
 1 Il DATEC può rilasciare autorizzazioni per il trasporto esclusivamente internazio-
 
 nale di viaggiatori.
-2 Per conseguire un’uniformità legislativa nel traffico internazionale viaggiatori7, il
+2 Per conseguire un’uniformità legislativa nel traffico internazionale viaggiatori8, il
 
 Consiglio federale può emanare disposizioni che derogano alla presente legge.
 3 Il Consiglio federale può concludere con altri Stati accordi che prevedano il reciproco riconoscimento delle autorizzazioni e delle disposizioni che derogano alla
@@ -186,8 +189,8 @@ dell’autorizzazione prevista dal diritto cantonale per l’uso della via pubbl
 della posa degli impianti elettrici.
 2 L’impresa deve dimostrare che:
 
-6
 7
+8
 
 a.
 
@@ -214,18 +217,25 @@ RS 171.10).
 
 Trasporto di viaggiatori
 
-3 L’autorità che rilascia la concessione o l’autorizzazione può:
+3 L’UFT può ritirare la concessione o l’autorizzazione se l’impresa:
 
 a.
 
-ritirare la concessione o l’autorizzazione qualora l’impresa violi ripetutamente o gravemente gli obblighi ad essa imposti dalla legge, dalla concessione o dall’autorizzazione;
+non esercita o esercita solo parzialmente i diritti che le sono conferiti; o
 
 b.
 
-revocare la concessione o l’autorizzazione qualora interessi pubblici preponderanti lo giustifichino, in particolare per soddisfare in modo adeguato ed
-economico le esigenze di trasporto; in questo caso l’impresa deve essere
-indennizzata adeguatamente.
+viola ripetutamente o gravemente gli obblighi che le sono imposti dalla
+legge, dalla concessione o dall’autorizzazione.9
 
+4 Nel caso di offerte di trasporto oggetto di ordinazione, l’UFT può inoltre ritirare la
+
+concessione se l’impresa non adempie, in più punti o in un punto essenziale, una
+convenzione sugli obiettivi (art. 33) o una convenzione in materia di aggiudicazione
+(art. 32k).10
+5 L’UFT revoca la concessione o l’autorizzazione se interessi pubblici importanti lo
+
+giustificano. L’impresa è indennizzata adeguatamente.11
 Art. 10
 
 Agevolazioni per motivi gravi
@@ -238,6 +248,13 @@ Altre condizioni per le offerte nel traffico interno
 senza una funzione di collegamento
 
 In caso di offerte senza una funzione di collegamento, la concessione o l’autorizzazione è rilasciata solo se sono soddisfatte le altre condizioni seguenti:
+
+9
+10
+11
+
+4
+
 a.
 
 la localizzazione, il genere di offerta e le prestazioni di trasporto previste
@@ -268,14 +285,23 @@ il finanziamento previsto e il risultato economico prevedibile lasciano presumer
 oggetto di una manutenzione conforme alle esigenze di sicurezza e di
 ammortamenti sufficienti.
 
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+745.1
+
+Legge
+
 Sezione 3: Obblighi fondamentali delle imprese
 Art. 12
 
 Obbligo di trasporto
 
 1 Le imprese eseguono ogni trasporto, purché:
-
-4
 
 a.
 
@@ -285,10 +311,6 @@ b.
 
 il trasporto sia possibile con il personale e i mezzi di trasporto sufficienti per
 il traffico normale;
-
-Legge
-
-745.1
 
 c.
 
@@ -312,9 +334,10 @@ secondo l’articolo 8 sono tenute ad allestire orari.
 
 disposizione del pubblico in una raccolta comune. La diffusione degli orari contenuti
 nella raccolta non può essere sottoposta a limiti o soggetta a tassa.
-3 Il Consiglio federale disciplina la procedura di allestimento e pubblicazione degli
+3 Il Consiglio federale disciplina la procedura di allestimento e di pubblicazione
 
-orari. Nella procedura, prevede una consultazione dei Cantoni.
+degli orari tenendo conto delle prescrizioni e dei termini internazionali pertinenti.
+Nella procedura, prevede una consultazione dei Cantoni.12
 Art. 14
 
 Obbligo d’esercizio
@@ -326,19 +349,56 @@ possono ovviare.
 2 Se un’impresa contravviene all’obbligo d’esercizio, l’avente diritto può chiedere il
 
 risarcimento del danno.
-Art. 15
+Art. 1513
 
 Obblighi relativi alle tariffe
 
-1 Le imprese fissano le tariffe per le loro prestazioni. Le tariffe precisano i presuppo-
+1 Le imprese fissano le tariffe per le loro prestazioni. Le tariffe stabiliscono le condi-
 
-sti e le condizioni per l’applicazione di un determinato prezzo di trasporto e delle
-altre prestazioni connesse.
-2 Le tariffe sono applicabili a tutti allo stesso modo. Devono essere pubblicate.
-3 Le imprese possono concedere, mediante accordi speciali, riduzioni di prezzo o
+zioni alle quali si applica un determinato prezzo del trasporto e delle altre prestazioni
+connesse.
 
-altre agevolazioni. Agli utenti che si trovano in situazioni simili devono essere
-concesse condizioni simili.
+12
+13
+
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+5
+
+745.1
+
+Trasporto di viaggiatori
+
+2 Le tariffe sono definite in funzione della portata e della qualità della prestazione,
+
+nonché dei costi dell’offerta. Hanno lo scopo di permettere la realizzazione di ricavi
+adeguati.
+3 Le tariffe prevedono condizioni simili per gli utenti che si trovano in situazioni
+
+simili. Non possono limitare in modo sproporzionato la scelta tra le singole offerte
+di prestazioni.
+4 Le imprese possono fissare le tariffe in modo da permettere di:
+
+a.
+
+ottenere la compensazione tra i ricavi di linee diverse dello stesso settore;
+
+b.
+
+attenuare i picchi della domanda ed equilibrare i gradi di utilizzo dei veicoli
+e dell’infrastruttura, fermo restando che i titoli di trasporto della tariffa normale devono essere validi per tutte le categorie di un mezzo di trasporto,
+indipendentemente dalla fascia oraria.
+
+5 Le tariffe sono applicabili a tutti allo stesso modo. Esse sono pubblicate.
+6 Le imprese possono concedere, mediante accordi speciali, riduzioni di prezzo o
+
+altre agevolazioni.
+7 Su richiesta, le imprese presentano all’UFT le basi di calcolo, segnatamente i conti
+
+economici delle singole linee.
 Art. 16
 
 Trasporto diretto
@@ -349,12 +409,7 @@ regola all’utente un unico contratto di trasporto per gli itinerari che passan
 regionali l’offerta del trasporto diretto è obbligatoria.
 2 A tal fine le imprese stabiliscono tariffe e titoli di trasporto comuni.
 
-5
-
-745.1
 Art. 17
-
-Trasporto di viaggiatori
 
 Organizzazione
 
@@ -375,7 +430,7 @@ la ripartizione delle spese amministrative comuni;
 
 d.
 
-la ripartizione dei ricavi8 del trasporto;
+la ripartizione dei ricavi14 del trasporto;
 
 e.
 
@@ -387,6 +442,17 @@ esigenze organizzative.
 3 Le convenzioni sul trasporto diretto e sulla responsabilità possono tener conto degli
 
 interessi particolari di singole imprese soltanto per quanto non pregiudichino gli
+14
+
+6
+
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+
+745.1
+
+Legge
+
 interessi generali del trasporto pubblico. Tali convenzioni devono essere sottoposte
 per approvazione all’UFT.
 4 Se le imprese non provvedono per tempo ad allestire un trasporto diretto conforme
@@ -421,31 +487,17 @@ pagamento i viaggiatori da una stazione all’altra.
 2 Il contratto conferisce al viaggiatore il diritto di utilizzare le corse pubblicate nel-
 
 l’orario e le corse speciali accessibili al pubblico.
-3 Nel traffico internazionale viaggiatori9 ai sensi dell’articolo 8 l’impresa consegna a
+3 Nel traffico internazionale viaggiatori15 ai sensi dell’articolo 8 l’impresa consegna
 
-ogni viaggiatore un titolo di trasporto individuale o collettivo. L’UFT stabilisce gli
+a ogni viaggiatore un titolo di trasporto individuale o collettivo. L’UFT stabilisce gli
 standard minimi.
-8
-9
-
-6
-
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-
-745.1
-
-Legge
-
 Art. 20
 
 Viaggiatori senza titolo di trasporto
 
 1 Il viaggiatore che non presenta un titolo di trasporto valido deve dimostrare la
 
-propria identità e pagare, oltre al prezzo del trasporto, un supplemento.10 Se non
+propria identità e pagare, oltre al prezzo del trasporto, un supplemento.16 Se non
 paga subito, deve fornire una garanzia corrispondente. Altrimenti può essere escluso
 dal proseguimento del viaggio.
 2 Nelle tariffe le imprese fissano l’ammontare del supplemento. Vi regolano inoltre
@@ -455,9 +507,24 @@ le eccezioni e il rimborso.
 
 a.
 
-dalla perdita di ricavo11 presunta causata dal viaggiatore senza titolo di trasporto valido;
+15
+16
+17
 
+dalla perdita di ricavo17 presunta causata dal viaggiatore senza titolo di trasporto valido;
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+
+7
+
+745.1
 b.
+
+Trasporto di viaggiatori
 
 dalle spese che il viaggiatore causa all’impresa.
 
@@ -499,20 +566,6 @@ Prescrizioni sull’uso
 
 come anche sul contegno dei viaggiatori durante la corsa. Nelle tariffe le imprese
 possono prevedere supplementi in caso di violazioni di tali prescrizioni.
-10
-11
-
-Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
-delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-
-7
-
-745.1
-
-Trasporto di viaggiatori
-
 2 Il viaggiatore risponde del danno causato agli impianti e veicoli dell’impresa nella
 
 misura in cui gliene è imputabile la colpa.
@@ -539,6 +592,11 @@ colpa.
 3 Il viaggiatore è responsabile di tutti i danni causati dal bagaglio a mano se non
 
 prova che non gli è imputabile alcuna colpa.
+8
+
+745.1
+
+Legge
 
 Sezione 5: Trasporto dei bagagli
 Art. 24
@@ -580,13 +638,6 @@ carico, al trasbordo e allo scarico dei bagagli o presti aiuto in tali operazion
 
 tenuto a risarcire il danno causato all’impresa se non prova che non gli è imputabile
 alcuna colpa.
-
-8
-
-745.1
-
-Legge
-
 Art. 26
 
 Modalità del trasporto
@@ -611,19 +662,28 @@ bagaglio o dall’inosservanza del termine di consegna.
 
 è dovuto a una colpa imputabile al danneggiato o a circostanze che non poteva
 evitare e alle cui conseguenze non poteva ovviare.
+
+9
+
+745.1
+
+Trasporto di viaggiatori
+
 3 Se si è verificato un danno, si presume che sia dovuto al trasporto. Tuttavia, se
 
 dimostra l’esistenza di circostanze particolari, definite dal Consiglio federale, indicanti un’altra origine del danno, l’impresa è responsabile soltanto in quanto il danneggiato provi che il danno non è dovuto a tali circostanze.
 
-Sezione 6: Offerta di trasporto oggetto di ordinazione
+Sezione 6:
+Offerta di trasporto oggetto di ordinazione: disposizioni generali18
 Art. 28
 
 Indennità dei costi non coperti dell’offerta di trasporto oggetto
 di ordinazione
 
-1 La Confederazione e i Cantoni indennizzano le imprese di trasporto per i costi non
+1 La Confederazione e i Cantoni (i committenti) indennizzano le imprese di trasporto
 
-coperti, pianificati in quanto tali, dell’offerta di trasporto da essi ordinata congiuntamente nell’ambito del traffico regionale viaggiatori12.
+per i costi non coperti, pianificati in quanto tali, dell’offerta di trasporto da essi
+ordinata congiuntamente nell’ambito del traffico regionale viaggiatori.19
 2 Le offerte del traffico locale e quelle senza funzione di collegamento sono escluse
 
 dalle prestazioni federali.
@@ -635,32 +695,23 @@ relative all’offerta di trasporto, quando esse giovano o sono accessibili a tu
 imprese.
 4 La Confederazione, i Cantoni e i Comuni possono ordinare ulteriori offerte o il
 
-miglioramento di quelle esistenti o agevolazioni tariffali13. Ne assumono i costi non
+miglioramento di quelle esistenti o agevolazioni tariffali20. Ne assumono i costi non
 coperti, pianificati in quanto tali.
+5 ...21
 
-12
-13
-
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-
-9
-
-745.1
-
-Trasporto di viaggiatori
-
-5 La Confederazione e i Cantoni possono determinare con le imprese, mediante
-
-convenzioni14 pluriennali sugli obiettivi, sistemi di bonus-malus sulla qualità e sugli
-indicatori finanziari.
 Art. 29
 
 Condizioni
 
 1 La Confederazione indennizza unicamente le imprese:
+
+18
+19
+20
+21
+22
+
+10
 
 a.
 
@@ -672,7 +723,22 @@ la cui contabilità è suddivisa in settori e attesta i costi non coperti di ogn
 
 c.
 
-che gestiscono come settori distinti almeno il traffico internazionale viaggiatori15 e l’eventuale infrastruttura ferroviaria;
+che gestiscono come settori distinti almeno il traffico internazionale viaggiatori22 e l’eventuale infrastruttura ferroviaria;
+
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+Abrogato dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+
+745.1
+
+Legge
 
 d.
 
@@ -687,33 +753,91 @@ amministrativa coinvolta in tale procedura.
 2 La Confederazione può accordare agevolazioni alle imprese a traffico ridotto e alle
 
 imprese straniere con poche linee in Svizzera.
-Art. 30
+Art. 3023
+
+Ripartizione finanziaria
+
+1 La Confederazione assume una quota pari al 50 per cento dell’indennità comples-
+
+siva per l’offerta di trasporto nel traffico regionale viaggiatori ordinata congiuntamente dalla Confederazione e dai Cantoni.
+2 Il Consiglio federale stabilisce almeno ogni quattro anni le quote di indennità
+
+dovute dalla Confederazione e dai singoli Cantoni. Consulta previamente i Cantoni e
+tiene conto delle loro condizioni strutturali.
+3 Il Consiglio federale stabilisce lo scarto temporaneo massimo ammesso dalla quota
+
+federale di cui al capoverso 1.
+4 Salvo accordo contrario, se più Cantoni partecipano al finanziamento di una linea
+
+le loro quote sono calcolate in funzione dell’entità del servizio delle stazioni e della
+lunghezza della linea (lunghezza esercitata) sul rispettivo territorio.
+5 I Cantoni stabiliscono se i Comuni o altri enti partecipano all’indennità.
+
+Art. 30a24
+
+Limite di spesa
+
+1 L’Assemblea federale determina, di volta in volta per quattro anni, il limite di
+
+spesa per l’indennità dei costi non coperti dell’offerta di trasporto oggetto di ordinazione e la sua ripartizione nel tempo.
+2 Le deliberazioni annuali sul preventivo della Confederazione tengono conto del
+limite di spesa approvato.
+
+Art. 3125
+
+Aiuti finanziari
+
+1 Se un’impresa investe nel settore dei trasporti, la Confederazione può fornire una
+
+garanzia nei confronti del creditore ove lo esiga l’interesse dei committenti. L’UFT
+disciplina nei particolari la forma e le condizioni della garanzia.
+2 In casi particolari, segnatamente per promuovere soluzioni innovative, la Confederazione può accordare contributi e mutui senza interessi per l’acquisto di veicoli e la
+costruzione di impianti e installazioni.
+
+23
+24
+25
+
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+11
+
+745.1
+
+Trasporto di viaggiatori
+
+3 Per il finanziamento di investimenti sostitutivi e di investimenti di rinnovo nel
+
+settore dei trasporti, la Confederazione può convertire i mutui rimborsabili in mutui
+condizionalmente rimborsabili o sospenderne il rimborso.
+Art. 31a26
 
 Offerta di trasporto e procedura di ordinazione
 
-1 L’offerta di trasporto e l’indennità dei diversi settori sono convenute anticipata-
+1 L’offerta di trasporto e l’indennità nel traffico regionale viaggiatori sono conve-
 
-mente per scritto e in modo vincolante dalla Confederazione, dai Cantoni partecipanti e dalle imprese interessate, sulla scorta dei conti di previsione delle imprese. Il
-Consiglio federale disciplina d’intesa con i Cantoni la procedura di ordinazione,
-nonché i principi dell’offerta di trasporto e dell’indennità. L’autonomia delle
-imprese nel corso della fase esecutiva rimane intatta.
-2 L’offerta di trasporto e l’indennità sono determinate tenendo conto innanzitutto
+nute anticipatamente per scritto tra i committenti e l’impresa in una convenzione
+sull’offerta di prestazioni, sulla scorta dei conti di previsione dell’impresa. I conti di
+previsione si fondano sulla convenzione sugli obiettivi o sulla convenzione in materia di aggiudicazione conclusa tra i committenti e l’impresa.
+2 Il Consiglio federale disciplina d’intesa con i Cantoni la procedura di ordinazione,
+
+nonché i principi dell’offerta di trasporto e dell’indennità. Può stabilire una procedura di ordinazione semplificata se esiste una convenzione in materia di aggiudicazione. Tutela l’autonomia delle imprese in materia di gestione.
+3 L’offerta di trasporto e l’indennità sono determinate tenendo conto innanzitutto
 
 della domanda. Inoltre si considerano:
-
-14
-15
-
-10
-
 a.
 
-collegamenti basilari adeguati;
+la messa a disposizione di collegamenti basilari adeguati;
 
 b.
 
-gli imperativi della politica regionale, in particolare i bisogni inerenti allo
-sviluppo economico delle regioni sfavorite;
+gli imperativi della politica regionale, in particolare le esigenze inerenti allo
+sviluppo economico delle regioni periferiche e di montagna;
 
 c.
 
@@ -727,16 +851,7 @@ e.
 
 le esigenze dei disabili.
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-
-745.1
-
-Legge
-
-3 La convenzione disciplina in particolare:
+4 La convenzione sull’offerta di prestazioni disciplina in particolare:
 
 a.
 
@@ -754,78 +869,441 @@ d.
 
 le tariffe.
 
-4 La conclusione della convenzione conferisce alle imprese un diritto a sé stante
+5 La conclusione della convenzione sull’offerta di prestazioni conferisce alle imprese
 
-all’indennità nei confronti di ogni committente (Confederazione, Cantoni, terzi).
-5 Se le autorità federali, i Cantoni e le imprese non riescono ad accordarsi su una
+interessate un diritto a sé stante all’indennità nei confronti di ogni committente.
+6 Se i committenti e le imprese non riescono ad accordarsi su una convenzione
 
-convenzione ai sensi del capoverso 1 o sulla sua applicazione, l’UFT determina
-l’offerta di trasporto e l’indennità tenendo conto dei principi di cui al capoverso 2.
-Art. 31
+sull’offerta di prestazioni o sulla sua applicazione, l’UFT determina l’offerta di trasporto e l’indennità tenendo conto dei principi di cui al capoverso 3.
+Art. 31b27
 
 Periodicità della procedura di ordinazione
 
-La procedura di ordinazione è eseguita ogni due anni. L’UFT armonizza la periodicità dell’orario con la procedura di ordinazione.
-Art. 32
+La procedura di ordinazione è svolta ogni due anni. L’UFT armonizza la procedura
+di ordinazione con la periodicità dell’orario.
+26
+27
 
-Determinazione dell’indennità
+12
 
-Se la gestione dell’impresa non è razionale la Confederazione può, sentiti i Cantoni
-interessati, fissare un’indennità inferiore rispetto a quanto chiesto dall’impresa nella
-procedura di ordinazione.
-Art. 33
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 
-Ripartizione finanziaria
+745.1
 
-1 La quota di partecipazione della Confederazione all’indennità globale delle offerte
+Legge
 
-di trasporto nel traffico regionale viaggiatori16, ordinate congiuntamente dalla Confederazione e dai Cantoni, ammonta al 50 per cento.
-1bis Nell’ambito di programmi di sostegno all’economia, la Confederazione può
-versare unilateralmente un’indennità supplementare. Le convenzioni sull’offerta
-esistenti possono essere debitamente adeguate.17
-2 Il Consiglio federale stabilisce almeno ogni quattro anni le quote di indennità
+Art. 31c28
 
-dovute dalla Confederazione e dai singoli Cantoni. Consulta previamente i Cantoni e
-tiene conto delle loro condizioni strutturali.
-3 Il Consiglio federale stabilisce lo scarto temporaneo massimo dalla quota federale
+Pianificazione della messa a concorso
 
-di cui al capoverso 1.
+1 I committenti pianificano la messa a concorso relativa al traffico regionale viag-
 
-16
-17
+giatori su strada e su rotaia; in particolare stabiliscono i motivi e la data della messa
+a concorso di un’offerta di trasporto. A tal fine tengono conto delle esigenze locali e
+regionali. Includono nella pianificazione anche le linee che mettono a concorso congiuntamente ma che non ordinano congiuntamente.
+2 La pianificazione della messa a concorso avviene per Cantone. La responsabilità
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-Introdotto dal n. I 2 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco
-e migliorare la competitività, in vigore dal 1° ott. 2011 al 30 set. 2012 (RU 2011 4497;
-FF 2011 6005).
+incombe ai Cantoni. L’UFT provvede a una pianificazione unitaria e al coordinamento fra i Cantoni.
+3 La pianificazione della messa a concorso
 
-11
+Sezione 6a:
+Offerta di trasporto oggetto di ordinazione: procedura di messa
+a concorso29
+Art. 3230
+
+Messa a concorso
+
+1 I committenti mettono a concorso di comune intesa le offerte ordinate congiun-
+
+tamente nell’ambito del traffico regionale viaggiatori su strada.
+2 Non vi è messa a concorso se:
+
+a.
+
+è stata conclusa una convenzione sugli obiettivi con un’impresa e quest’ultima adempie tali obiettivi;
+
+b.
+
+l’importo dell’indennità non raggiunge un determinato ammontare;
+
+c.
+
+la messa a concorso non è pianificata;
+
+d.
+
+la nuova offerta di trasporto è parte integrante di una rete regionale esistente;
+
+e.
+
+per l’offerta di trasporto in questione non vi è da attendersi la presentazione
+di più di un’offerta, sia per motivi di natura tecnica od operativa sia per le
+caratteristiche della regione interessata;
+
+f.
+
+si tratta della modifica di una concessione esistente; o
+
+g.
+
+una concessione è trasferita senza modifiche a una nuova impresa.
+
+3 I committenti possono mettere a concorso di comune intesa le offerte ordinate con-
+
+giuntamente nell’ambito del traffico regionale viaggiatori su rotaia.
+4 Le offerte di trasporto esistenti possono essere messe a concorso unicamente previa
+
+iscrizione nella pianificazione della messa a concorso.
+
+28
+29
+30
+
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+13
 
 745.1
 
 Trasporto di viaggiatori
 
-4 Salvo accordo contrario, se più Cantoni partecipano al finanziamento di una linea
+5 I committenti possono mettere a concorso congiuntamente le offerte di trasporto
 
-le loro quote sono calcolate in funzione di come le stazioni sono servite e della
-lunghezza della tratta sul loro territorio.
-5 I Cantoni stabiliscono se i Comuni o altre collettività partecipano all’indennità.
+anche se queste sono ordinate unicamente dai Cantoni senza la partecipazione della
+Confederazione.
+Art. 32a31
 
-Art. 34
+Messa a concorso di offerte di trasporto con tratti di linea
+in Stati confinanti
 
-Aiuti finanziari
+1 La messa a concorso di offerte di trasporto con tratti di linea situati in Stati confi-
 
-1 Se un’impresa investe nel settore dei trasporti, la Confederazione può fornire una
+nanti è coordinata con le procedure di messa a concorso di questi Stati.
+2 Il Consiglio federale può disciplinare la messa a concorso di tali offerte in conven-
 
-garanzia nei confronti del creditore quando lo esiga l’interesse dei committenti.
-L’UFT disciplina nei particolari la forma e le condizioni della garanzia.
-2 In casi particolari, soprattutto per promuovere soluzioni innovative, la Confederazione può accordare contributi e mutui senza interessi per l’acquisto di veicoli e la
-costruzione di impianti e installazioni.
-3 Per il finanziamento di investimenti sostitutivi e di investimenti di rinnovo nel
+zioni concluse con gli Stati confinanti.
+3 In assenza di una convenzione, l’UFT può rinunciare a una messa a concorso e
 
-settore dei trasporti, la Confederazione può convertire i mutui rimborsabili in mutui
-condizionalmente rimborsabili o sospenderne il rimborso.
+ordinare l’offerta all’impresa che nella procedura di messa a concorso ha ottenuto
+l’aggiudicazione per il tratto di linea situato nello Stato confinante.
+Art. 32b32
+
+Coordinamento con la concessione
+
+1 La procedura di messa a concorso è coordinata con la procedura di rilascio o di
+
+rinnovo della concessione. La decisione di aggiudicazione presa in seguito alla
+procedura di messa a concorso e il rilascio o il rinnovo della concessione fanno parte
+della stessa decisione.
+2 La durata della concessione corrisponde alla durata di validità dell’offerta di tra-
+
+sporto prevista nella documentazione relativa alla messa a concorso.
+Art. 32c33
+
+Disposizioni speciali per la messa a concorso di offerte
+di trasporto su strada
+
+1 Un’offerta di trasporto del traffico regionale viaggiatori su strada ordinata congiun-
+
+tamente è messa a concorso quando è previsto il rilascio di una nuova concessione.
+2 Nel periodo di durata della concessione i committenti mettono a concorso l’offerta
+
+di trasporto oggetto di ordinazione se l’impresa:
+
+31
+32
+33
+
+14
+
+a.
+
+non esercita i diritti che le sono conferiti o li esercita solo parzialmente
+oppure viola ripetutamente o gravemente gli obblighi che le sono imposti
+dalla legge o dalla concessione;
+
+b.
+
+non adempie, in diversi punti o in un punto importante, una convenzione
+sugli obiettivi, sempreché la convenzione per questo caso preveda quale sanzione la messa a concorso;
+
+c.
+
+non soddisfa una richiesta di miglioramento dei prezzi, della qualità o della
+quantità dell’offerta di trasporto stabilita in una convenzione in materia di
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+745.1
+
+Legge
+
+aggiudicazione, sempreché la convenzione per questo caso preveda quale
+sanzione la messa a concorso.
+3 In occasione del rinnovo di una concessione, i committenti mettono a concorso
+
+l’offerta di trasporto oggetto di ordinazione se ciò è previsto dalla loro pianificazione della messa a concorso.
+Art. 32d34
+
+Principi procedurali
+
+1 Nella procedura di messa a concorso i committenti osservano i seguenti principi:
+
+a.
+
+in tutte le fasi della procedura assicurano la parità di trattamento delle
+imprese;
+
+b.
+
+aggiudicano l’offerta di trasporto soltanto a un’impresa che garantisce il
+rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera; i committenti definiscono le disposizioni
+determinanti nella documentazione relativa alla messa a concorso e tengono
+conto di convenzioni esistenti;
+
+c.
+
+aggiudicano l’offerta di trasporto soltanto a un’impresa che garantisce la
+parità tra uomo e donna in ambito salariale;
+
+d.
+
+tutelano la natura confidenziale dei dati delle imprese.
+
+2 Le imprese devono osservare i seguenti principi:
+
+a.
+
+l’offerta è inoltrata entro il termine previsto ed è completa;
+
+b.
+
+la messa in esercizio avviene entro il termine previsto; se la messa in esercizio è ritardata in seguito a ricorso, l’impresa è liberata da tale impegno.
+
+Art. 32e35
+
+Idoneità
+
+1 I committenti possono esigere dalle imprese la prova della loro idoneità finan-
+
+ziaria, economica, tecnica e gestionale. A tal fine, precisano i criteri di idoneità.
+2 I requisiti per la prova e i criteri di idoneità sono resi noti nella documentazione
+
+relativa alla messa a concorso.
+Art. 32f36
+
+Esclusione dalla procedura di messa a concorso
+
+I committenti possono escludere un’impresa dalla procedura di messa a concorso, in
+particolare se:
+
+34
+35
+36
+
+a.
+
+non adempie i criteri di idoneità;
+
+b.
+
+ha dato ai committenti indicazioni false;
+
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+15
+
+745.1
+
+Trasporto di viaggiatori
+
+c.
+
+non ha pagato imposte o oneri sociali;
+
+d.
+
+viola i principi procedurali;
+
+e.
+
+ha pattuito comportamenti tali da impedire un’effettiva libera concorrenza o
+da ostacolarla in modo rilevante;
+
+f.
+
+nei suoi confronti è pendente una procedura di fallimento.
+
+Art. 32g37
+
+Decisione di aggiudicazione
+
+1 I committenti aggiudicano l’offerta di trasporto messa a concorso all’impresa che
+
+ha presentato l’offerta più favorevole dal profilo economico.
+2 L’offerta più favorevole dal profilo economico è determinata considerando in par-
+
+ticolare la qualità, la concezione dell’offerta, i proventi, i costi e la compatibilità
+ambientale.
+3 L’offerta di trasporto è aggiudicata per la durata di validità prevista nella documen-
+
+tazione relativa alla messa a concorso.
+Art. 32h38
+
+Revoca della decisione di aggiudicazione
+
+I committenti possono revocare la decisione di aggiudicazione per gli stessi motivi
+per cui possono escludere un’impresa dalla procedura.
+Art. 32i39
+
+Decisioni
+
+1 L’UFT decide:
+
+a.
+
+la messa a concorso;
+
+b.
+
+l’esclusione dalla procedura di messa a concorso;
+
+c.
+
+l’interruzione della procedura di messa a concorso;
+
+d.
+
+l’aggiudicazione;
+
+e.
+
+la rinuncia alla messa a concorso in virtù di un’eccezione secondo l’articolo 32 capoverso 2.
+
+2 L’UFT può notificare la decisione di cui al capoverso 1 lettera b assieme alla deci-
+
+sione di cui al capoverso 1 lettera c o d.
+
+37
+38
+39
+
+16
+
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+745.1
+
+Legge
+
+Art. 32j40
+
+Pubblicazione
+
+1 L’UFT pubblica le decisioni di cui all’articolo 32i capoverso 1 lettere a, c, d, e.
+2 Il Consiglio federale disciplina le eccezioni e designa l’organo incaricato della
+pubblicazione.
+
+Art. 32k41
+
+Convenzione in materia di aggiudicazione
+
+1 Non appena la decisione di aggiudicazione è passata in giudicato, i committenti
+
+concludono con l’impresa una convenzione in materia di aggiudicazione.
+2 La convenzione stabilisce essenzialmente, in base all’offerta, la durata di validità,
+
+l’offerta di trasporto, la qualità, i costi, i proventi, i meccanismi di adattamento e la
+supervisione.
+Art. 32l42
+
+Cambiamento dell’impresa incaricata
+
+1 Se un’offerta del traffico regionale viaggiatori è ordinata presso una nuova impresa
+
+in seguito a una messa a concorso, su richiesta dei committenti l’impresa precedentemente incaricata deve trasferire alla nuova impresa, al valore contabile residuo, i
+mezzi d’esercizio acquisiti appositamente per l’offerta di trasporto, sempreché tali
+mezzi d’esercizio siano di importanza fondamentale per le linee del traffico regionale viaggiatori oggetto del concorso.
+2 Su richiesta dell’impresa precedentemente incaricata o dei committenti, la nuova
+
+impresa deve riprendere tali mezzi d’esercizio al valore contabile residuo.
+3 La nuova impresa deve offrire ai dipendenti dell’impresa precedentemente incari-
+
+cata, alle condizioni usuali del settore, i posti di lavoro supplementari necessari per
+eseguire l’offerta di trasporto.
+
+Sezione 6b:
+Offerta di trasporto oggetto di ordinazione: disposizioni speciali
+per le offerte non messe a concorso43
+Art. 3344
+
+Convenzione sugli obiettivi
+
+1 Per le offerte di trasporto oggetto di ordinazione che non sono messe a concorso, i
+
+committenti possono concludere una convenzione sugli obiettivi con l’impresa interessata.
+40
+41
+42
+43
+44
+
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+17
+
+745.1
+
+Trasporto di viaggiatori
+
+2 La convenzione sugli obiettivi può comprendere in particolare obiettivi di presta-
+
+zione riguardanti la qualità, la quantità, i proventi e i costi dell’offerta di trasporto
+che l’impresa deve raggiungere in un determinato periodo. Può prevedere misure nel
+caso in cui gli obiettivi non siano raggiunti.
+3 La convenzione sugli obiettivi può contemplare un sistema di bonus-malus appli-
+
+cabile alla qualità e agli indicatori finanziari.
+4 La convenzione sugli obiettivi è conclusa per una durata minima di due periodi
+
+d’orario.
+Art. 33a45
+
+Determinazione dell’indennità
+
+Se la gestione dell’impresa non è economicamente razionale, l’UFT, sentiti i Cantoni interessati, può fissare un’indennità inferiore rispetto a quella chiesta dall’impresa nella procedura di ordinazione.
+Art. 3446
 
 Sezione 7: Contabilità
 Art. 35
@@ -835,14 +1313,14 @@ Principi
 1 Consultati il Dipartimento federale delle finanze e i Cantoni, il DATEC disciplina
 
 mediante ordinanza la presentazione dei conti delle imprese titolari di una concessione secondo l’articolo 6 della presente legge o secondo l’articolo 5 della legge
-federale del 20 dicembre 195718 sulle ferrovie.
+federale del 20 dicembre 195747 sulle ferrovie.
 2 Il
 
 DATEC può in particolare emanare ulteriori prescrizioni sull’allibramento,
 l’iscrizione a bilancio e gli ammortamenti, nonché disposizioni sugli accantonamenti, il conto di costruzione, la suddivisione in settori, il conto economico per ogni
 linea e l’obbligo d’informare la Confederazione e i Cantoni.
 
-3 Del rimanente si applicano le disposizioni del Codice delle obbligazioni19 sulla
+3 Del rimanente si applicano le disposizioni del Codice delle obbligazioni48 sulla
 contabilità commerciale.
 
 Art. 36
@@ -851,15 +1329,20 @@ Presentazione dei risultati conseguiti nei singoli settori
 
 1 L’impresa che non può coprire i costi globali di un settore di trasporto per mezzo
 
-dei suoi ricavi20 e delle prestazioni finanziarie della Confederazione e dei Cantoni
+dei suoi ricavi49 e delle prestazioni finanziarie della Confederazione e dei Cantoni
 risponde essa stessa del suo disavanzo. Essa lo riporta nel nuovo esercizio.
+45
+46
+47
+48
+49
 
 18
-19
-20
 
-12
-
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Abrogato dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 RS 742.101
 RS 220
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
@@ -869,7 +1352,7 @@ RS 171.10).
 
 Legge
 
-2 Se i ricavi21 e le prestazioni finanziarie della Confederazione e dei Cantoni superano i costi globali di un settore di trasporto che dà diritto all’indennità, l’impresa
+2 Se i ricavi50 e le prestazioni finanziarie della Confederazione e dei Cantoni superano i costi globali di un settore di trasporto che dà diritto all’indennità, l’impresa
 attribuisce almeno due terzi di tale eccedenza alla riserva speciale per la copertura di
 disavanzi futuri dei settori di trasporto che danno diritto all’indennità. Se la riserva
 speciale dei settori di trasporto raggiunge il 25 per cento della cifra d’affari annuale
@@ -878,7 +1361,7 @@ disporre liberamente dell’utile.
 3 Se l’impresa cessa la sua attività nel settore di trasporto che dà diritto all’indennità,
 
 la riserva speciale deve essere sciolta.
-4 Se i ricavi22 di un settore del traffico concessionario che non dà diritto all’indennità
+4 Se i ricavi51 di un settore del traffico concessionario che non dà diritto all’indennità
 
 superano i costi globali di tale settore, l’impresa può disporre liberamente dell’eccedenza dei ricavi. Essa può accantonarla integralmente o in parte per la copertura di
 disavanzi futuri dello stesso settore. Se cessa la sua attività nel settore concessionario, l’impresa deve sciogliere l’accantonamento.
@@ -914,15 +1397,15 @@ articoli 35–37, l’UFT, sentita l’impresa, prende i provvedimenti necessari
 l’utile netto, la somma litigiosa è disponibile solo dopo che la controversia sia stata
 risolta con decisione passata in giudicato.
 
-21
-22
+50
+51
 
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
 
-13
+19
 
 745.1
 Art. 39
@@ -931,7 +1414,7 @@ Trasporto di viaggiatori
 
 Ufficio di revisione
 
-Indipendentemente dalla sua forma giuridica, l’impresa designa un ufficio di revisione secondo le disposizioni del Codice delle obbligazioni23 sull’ufficio di revisione della società anonima.
+Indipendentemente dalla sua forma giuridica, l’impresa designa un ufficio di revisione secondo le disposizioni del Codice delle obbligazioni52 sull’ufficio di revisione della società anonima.
 
 Sezione 8:
 Prestazioni particolari a favore di amministrazioni pubbliche
@@ -974,9 +1457,9 @@ Sono nulle le disposizioni tariffali e le convenzioni tra l’impresa e gli uten
 escludono anticipatamente, del tutto o in parte, la responsabilità dell’impresa o che
 attribuiscono l’onere della prova all’utente. Per il rimanente, il contratto di trasporto
 rimane valido.
-23
+52
 
-14
+20
 
 RS 220
 
@@ -1064,7 +1547,7 @@ quando l’annuncio immediato di cui al capoverso 2 non è possibile perché la
 stazione è incustodita e l’impresa non mette a disposizione installazioni per
 comunicare con una stazione custodita.
 
-15
+21
 
 745.1
 Art. 48
@@ -1099,26 +1582,26 @@ si trova in possesso dell’impresa o di un terzo al quale può chiederne la res
 Sezione 10: Responsabilità extracontrattuale
 Art. 51
 1 La responsabilità extracontrattuale delle imprese titolari di una concessione è retta
-dagli articoli 40b–40f della legge federale del 20 dicembre 195724 sulle ferrovie.
+dagli articoli 40b–40f della legge federale del 20 dicembre 195753 sulle ferrovie.
 2 Ai veicoli a motore si applicano le disposizioni sulla responsabilità della legge
 
-federale del 19 dicembre 195825 sulla circolazione stradale.
+federale del 19 dicembre 195854 sulla circolazione stradale.
 
 Sezione 11: Vigilanza
 Art. 52
 
 Autorità di vigilanza
 
-Il trasporto pubblico di viaggiatori26 sottostà alla vigilanza dell’UFT. Esso può
+Il trasporto pubblico di viaggiatori55 sottostà alla vigilanza dell’UFT. Esso può
 abrogare le decisioni e le istruzioni di organi o servizi delle imprese o a impedirne
 l’applicazione se infrangono la presente legge, la concessione, l’autorizzazione o
 accordi internazionali oppure ledono importanti interessi nazionali.
 
-24
-25
-26
+53
+54
+55
 
-16
+22
 
 RS 742.101
 RS 741.01
@@ -1135,10 +1618,11 @@ Trattamento di dati da parte dell’UFT
 
 1 Nell’ambito della sua attività di vigilanza, l’UFT è autorizzato a rilevare i dati
 
-necessari presso le imprese e a elaborarli.
-2 L’UFT può rilevare dati che servono per allestire una licenza presso le persone
+necessari presso le imprese e a elaborarli. Le imprese forniscono i dati necessari per
+la statistica ufficiale dei trasporti.56
+2 L’UFT può raccogliere i dati che servono per allestire una licenza presso le per-
 
-interessate e elaborarli.
+sone interessate e trattarli ulteriormente.57
 3 Ai fini della pianificazione dei trasporti, l’UFT può chiedere alle imprese di rile-
 
 vare e trasmettergli dati relativi alle tratte. Può divulgarli nella misura necessaria per
@@ -1164,7 +1648,7 @@ Trattamento di dati da parte delle imprese
 
 1 Per le loro attività che rientrano nella concessione o nell’autorizzazione, le imprese
 
-sottostanno agli articoli 16–25bis della legge federale del 19 giugno 199227 sulla
+sottostanno agli articoli 16–25bis della legge federale del 19 giugno 199258 sulla
 protezione dei dati (LPD). Se agiscono secondo il diritto privato, sottostanno invece
 agli articoli 12–15 LPD.
 2 Le imprese possono trattare dati personali degni di particolare protezione e profili
@@ -1182,6 +1666,23 @@ Videosorveglianza
 1 A tutela dei viaggiatori, dell’esercizio e dell’infrastruttura, le imprese possono
 
 installare una videosorveglianza.
+
+56
+57
+58
+
+Per. introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+RS 235.1
+
+23
+
+745.1
+
+Trasporto di viaggiatori
+
 2 Le imprese possono affidare la videosorveglianza a terzi ai quali hanno affidato il
 
 servizio di sicurezza. Le imprese sono responsabili del rispetto delle disposizioni
@@ -1189,16 +1690,6 @@ della legislazione sulla protezione dei dati.
 3 I segnali video possono essere registrati. Di principio devono essere analizzati al
 
 più tardi il giorno feriale successivo alla registrazione.
-27
-
-RS 235.1
-
-17
-
-745.1
-
-Trasporto di viaggiatori
-
 4 Dopo l’analisi, i segnali video devono essere conservati in un luogo a prova di
 
 furto. I segnali video conservati devono essere protetti dagli abusi e distrutti al più
@@ -1223,7 +1714,10 @@ civile.
 2 Alle rimanenti controversie si applicano le disposizioni sulla giurisdizione ammini-
 
 strativa federale.
-Art. 5728
+3 Nella procedura di ricorso contro le decisioni prese conformemente all’articolo 32i
+
+non può essere invocata l’inadeguatezza.59
+Art. 5760
 
 Contravvenzioni
 
@@ -1247,9 +1741,19 @@ trasporta viaggiatori senza la relativa concessione o autorizzazione.
 
 genza:
 
-28
+59
+60
 
-18
+24
+
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+
+Legge
+
+745.1
 
 a.
 
@@ -1269,13 +1773,6 @@ d.
 
 adopera la sala d’aspetto senza esservi autorizzato;
 
-Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
-delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-
-Legge
-
-745.1
-
 e.
 
 abusa dei dispositivi di sicurezza del veicolo, segnatamente del freno
@@ -1285,7 +1782,7 @@ f.
 
 insudicia gli impianti o i veicoli.
 
-Art. 5829
+Art. 5861
 
 Delitti
 
@@ -1300,7 +1797,7 @@ Art. 59
 
 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale30 sono perseguiti d’ufficio se sono commessi
+I reati previsti dal Codice penale62 sono perseguiti d’ufficio se sono commessi
 contro le seguenti persone durante il loro servizio:
 a.
 
@@ -1311,7 +1808,7 @@ b.
 
 le persone incaricate di un compito in luogo degli impiegati di cui alla lettera a.
 
-Art. 6031
+Art. 6063
 
 Competenze
 
@@ -1321,10 +1818,28 @@ competono all’UFT.
 2 Il perseguimento e il giudizio delle infrazioni di cui agli articoli 57 capoverso 2
 
 e 58 competono ai Cantoni.
-3 La procedura dinanzi all’UFT è retta dalla legge federale del 22 marzo 197432 sul
+3 La procedura dinanzi all’UFT è retta dalla legge federale del 22 marzo 197464 sul
 
 diritto penale amministrativo.
+
+61
+62
+63
+64
+
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+RS 311.0
+Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+RS 313.0
+
+25
+
+745.1
 Art. 61
+
+Trasporto di viaggiatori
 
 Misure amministrative
 
@@ -1342,24 +1857,6 @@ non ci si attiene alle limitazioni o agli oneri connessi al rilascio.
 2 L’UFT e l’autorità di rilascio ritirano autorizzazioni, permessi e attestati qualora le
 
 condizioni legali per il rilascio non siano più adempite.
-29
-30
-31
-32
-
-Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
-delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-RS 311.0
-Nuovo testo giusta il n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma
-delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-RS 313.0
-
-19
-
-745.1
-
-Trasporto di viaggiatori
-
 3 Su
 
 richiesta dell’UFT, gli impiegati, gli incaricati o i membri degli organi
@@ -1396,22 +1893,47 @@ Art. 64
 
 Diritto previgente: abrogazione
 
-La legge del 18 giugno 199333 sul trasporto viaggiatori è abrogata.
+La legge del 18 giugno 199365 sul trasporto viaggiatori è abrogata.
 Art. 65
 
 Disposizione transitoria
 
 I consigli di amministrazione o i membri di organi analoghi che non adempiono le
 condizioni di cui all’articolo 29 capoverso 1 lettera e possono rimanere in carica fino
-a tre anni dopo l’entrata in vigore della presente legge, senza che l’impresa perda il
-diritto alle indennità.
-Data dell’entrata in vigore: 1° gennaio 2010
-L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 201234
 
-33
-34
+65
 
-20
+26
 
 [RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2]
+
+745.1
+
+Legge
+
+a tre anni dopo l’entrata in vigore della presente legge, senza che l’impresa perda il
+diritto alle indennità.
+Art. 6666
+
+Disposizione transitoria della modifica del 16 marzo 2012
+
+Il Consiglio federale sottopone all’Assemblea federale il primo limite di spesa
+secondo l’articolo 30a entro sei mesi dall’adozione del messaggio sul prossimo
+programma di legislatura.
+Data dell’entrata in vigore: 1° gennaio 2010
+L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 201267
+
+66
+67
+
+Introdotto dal n. I 7 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 DCF del 4 nov. 2009 (RU 2009 5629).
+
+27
+
+745.1
+
+28
+
+Trasporto di viaggiatori
