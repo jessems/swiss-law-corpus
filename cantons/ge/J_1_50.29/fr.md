@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.29"
 title: "Convention collective de travail pour les métiers de la serrurerie et constructions métalliques dans le canton de Genève"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/177336/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/177337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31592"
 format: "pdf"
 ---
@@ -1116,16 +1116,13 @@ Pour le surplus, le règlement de l’assurance est applicable.
 En cas d’accident reconnu par la SUVA, l’assurance paie, sans supplément de prime, 80% du salaire brut dès la survenance de l’accident et les deux premiers jours suivant le jour de
 l’accident.
 En outre, l’assurance prend en charge les heures perdues lors d’accidents bagatelles.
-b) Assurance frais médicaux, pharmaceutiques et d’hospitalisation
-L’affiliation à l’assurance-maladie collective de la métallurgie du bâtiment en Suisse romande (SYMPANY) pour l’assurance de base est recommandée pour tous les travailleurs liés
-par la présente convention collective pour autant qu’ils résident sur territoire suisse.
-Les prestations sont celles prévues par la loi fédérale sur l’assurance-maladie (couverture de base).
+b) (2)
 c) Primes
-Les primes totales pour l’assurance perte de salaire s’élèvent à 2,7% du salaire brut total des travailleurs liés par la convention collective de travail.
-Elles sont versées par chaque employeur à la caisse d’assurance par l’intermédiaire de la Caisse de compensation prévue à l’article 6.02.
-L’employeur prend à sa charge au moins 62,96% de la prime.
-Une cotisation de 1,0% est retenue sur la paie de chaque travailleur; le solde de 1,7% est à la charge de l’employeur.
-Les primes pour l’assurance frais médicaux, pharmaceutiques et d’hospitalisation sont encaissées directement auprès des assurés par la Caisse-maladie SYMPANY.
+Les primes totales pour l’assurance perte de salaire s’élèvent à 2,75% du salaire AVS des travailleurs liés par la convention collective de travail, à l’exclusion du 13 e salaire, des
+bonus et des gratifications.
+Elles sont versées par chaque employeur à la Caisse d’assurance par l’intermédiaire de la Caisse de compensation prévue à l’article 6.02.
+L’employeur prend à sa charge au moins 65,45% de la prime.
+Une cotisation de 0,95% est retenue sur la paie de chaque travailleur; le solde de 1,8% est à la charge de l’employeur. (2)
 Art. 4.07
 
 Assurance-accidents
@@ -1277,6 +1274,7 @@ Commission paritaire professionnelle
 
 Une Commission paritaire professionnelle est instituée. Elle comprend un nombre égal de représentants des employeurs et des travailleurs, désignés par les parties signataires de la
 présente convention collective.
+
 Pour être valables, ses décisions doivent être prises à la majorité des voix de chaque délégation.
 Ses tâches et compétences sont définies à l’article 7.01.
 Art. 6.02
@@ -1528,10 +1526,13 @@ vigueur
 01.02.2011
 
 18.05.2011
+24.04.2013
 
 01.08.2011
+01.07.2013
 
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
-Modification :
+Modifications :
 1. n.t. : 3.01, annexe I/2.
+2. n.t. : 4.06/c; a. : 4.06/b
