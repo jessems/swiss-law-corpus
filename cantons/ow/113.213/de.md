@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.213"
 title: "Ausführungsbestimmungen über die wirtschaftliche Sozialhilfe für Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig aufgenommene Personen in Bundeszuständigkeit"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69759/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/227532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13676"
 format: "pdf"
 ---
@@ -15,31 +15,29 @@ Ausführungsbestimmungen
 Asylsuchende, Schutzbedürftige ohne
 Aufenthaltsbewilligung und vorläufig
 aufgenommene Personen in Bundeszuständigkeit
-vom 21. Dezember 20101
-
+vom 21. Dezember 2010 (Stand 1. Juli 2013)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 4 Absatz 2 und Artikel 22 Absatz 2 Buchstabe c der
-Verordnung zum Ausländerrecht vom 30. November 20072,
+Verordnung zum Ausländerrecht vom 30. November 2007 1),
 beschliesst:
 Art. 1
 
 Grundsatz
 
-Soweit diese Ausführungsbestimmungen nichts Abweichendes regeln, sind
-für die Ausgestaltung und Bemessung der wirtschaftlichen Sozialhilfe für
-Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig
-aufgenommene Personen in Bundeszuständigkeit die Sozialhilfegesetzgebung, die Richtlinien der Schweizerischen Konferenz für Sozialhilfe
-(SKOS) und die Empfehlungen gemäss dem Obwaldner Handbuch
-Sozialwesen sinngemäss anwendbar.
+Soweit diese Ausführungsbestimmungen nichts Abweichendes regeln,
+sind für die Ausgestaltung und Bemessung der wirtschaftlichen Sozialhilfe
+für Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig aufgenommene Personen in Bundeszuständigkeit die Sozialhilfegesetzgebung, die Richtlinien der Schweizerischen Konferenz für Sozialhilfe
+(SKOS) und die Empfehlungen gemäss dem Obwaldner Handbuch Sozialwesen sinngemäss anwendbar.
+1
+
 Art. 2
 
 Tarif bei voller Unterstützung
 
-1
-
 Für Personen und Haushalte ohne Erwerbseinkommen kommt folgender
 Tarif für die wirtschaftliche Sozialhilfe zur Deckung des Grundbedarfs für
-den Lebensunterhalt zu Anwendung:
+den Lebensunterhalt zu Anwendung (Beträge in Fr.):
+1
 
 Haushaltgrösse
 1 Person
@@ -49,53 +47,54 @@ Haushaltgrösse
 5 Personen
 6 Personen
 7 Personen
+
+1)
+
+GDB 113.21
+
+OGS 2010, 95
+
+Betrag je Tag
+10.70 *
+20.00 *
+29.00 *
+37.00 *
+42.60 *
+47.00 *
+52.60 *
+
+113.213
+Haushaltgrösse
 8 Personen
 9 Personen
 je weitere Person zusätzlich
 
 Betrag je Tag
-Fr.
-10.60
-19.75
-28.70
-36.65
-42.25
-46.55
-52.10
-57.60
-63.00
-5.10
-
-2
+58.10 *
+63.60 *
+5.20 *
 
 Für die Integrationszulage gemäss den Richtlinien der SKOS gelten die
-folgenden maximalen Ansätze:
+folgenden maximalen Ansätze (Beträge in Fr.):
+2
 
 Haushaltgrösse
 1 Person
 ab 2 Personen
 
-1
-2
-
-ABl 2010, 2451
-GDB 113.21
+Art. 3
 
 Betrag je Tag
-Fr.
 3.00
 6.00
 
-AB über die wirtschaftliche Sozialhilfe für Asylsuchende,
-Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig
-aufgenommene Personen in Bundeszuständigkeit
-Art. 3
 Tarif bei teilweiser Unterstützung
 
-113.213
-
 Bei Personen und Haushalten mit Erwerbseinkommen werden für die
-Berechnung der wirtschaftlichen Sozialhilfe folgende Tarife angewendet:
+Berechnung der wirtschaftlichen Sozialhilfe folgende Tarife angewendet
+(Beträge in Fr.):
+1
+
 Haushaltgrösse
 1 Person
 2 Personen
@@ -109,33 +108,29 @@ Haushaltgrösse
 je weitere Person zusätzlich
 
 Grundbedarf je Monat
-Fr.
-732.60
-1 121.05
-1 362.95
-1 567.45
-1 772.75
-1 978.00
-2 183.30
-2 388.60
-2 593.85
-205.30
-
-2
+739.00 *
+1 131.00 *
+1 375.00 *
+1 581.00 *
+1 788.00 *
+1 995.00 *
+2 202.00 *
+2 409.00 *
+2 616.00 *
+207.00 *
 
 Für die Integrationszulage inkl. Einkommensfreibetrag gemäss den
 Richtlinien der SKOS gelten die folgenden maximalen Ansätze:
+2
 
 Haushaltgrösse
-
-Betrag je Monat
-
 1 Person
 2 Personen
 ab 3 Personen
-Art. 5
 
-Fr.
+Art. 4
+
+Betrag je Monat
 425.00
 722.00
 800.00
@@ -143,15 +138,556 @@ Fr.
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über die wirtschaftliche Sozialhilfe für
-Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig
-aufgenommene Personen in Bundeszuständigkeit vom 12. Februar 20083
-werden aufgehoben.
-Art. 4
+Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig aufgenommene Personen in Bundeszuständigkeit vom 12. Februar
+20082) werden aufgehoben.
+1
+
+2)
+
+2
+
+OGS 2008, 18
+
+113.213
+Art. 5
+1
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2010, 95
+geändert durch:
+- Nachtrag vom 18. Juni 2013, in Kraft seit 1. Juli 2013 (OGS 2013, 31)
+
 3
 
-ABl 2008, 278
+113.213
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+21.12.2010
+18.06.2013
+
+01.01.2011
+01.07.2013
+
+Erstfassung
+geändert
+
+OGS 2010, 95
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+Erlass
+Art. 2 Abs. 1,
+Tabelle, "1 Person" / "Betrag
+je Tag"
+Art. 2 Abs. 1,
+Tabelle, "2 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "3 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "4 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "5 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "6 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "7 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "8 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "9 Personen" / "Betrag je Tag"
+
+geändert
+
+OGS 2013, 31
+
+4
+
+113.213
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+Art. 2 Abs. 1,
+Tabelle, "je weitere Person zusätzlich" / "Betrag je Tag"
+Art. 3 Abs. 1,
+Tabelle, "1 Person" / "Grundbedarf je Monat"
+Art. 3 Abs. 1,
+Tabelle, "2 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "3 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "4 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "5 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "6 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "7 Personen" /
+"Grundbedarf je
+Monat"
+
+geändert
+
+OGS 2013, 31
+
+5
+
+113.213
+Beschluss
+
+Inkrafttreten
+
+Element
+
+18.06.2013
+
+01.07.2013
+
+18.06.2013
+
+01.07.2013
+
+18.06.2013
+
+01.07.2013
+
+Art. 3 Abs. 1,
+geändert
+Tabelle, "8 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+geändert
+Tabelle, "9 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+geändert
+Tabelle, "je weitere Person zusätzlich" /
+"Grundbedarf je
+Monat"
+
+6
+
+Änderung
+
+Fundstelle
+OGS 2013, 31
+
+OGS 2013, 31
+
+OGS 2013, 31
+
+113.213
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+Art. 2 Abs. 1,
+Tabelle, "1 Person" / "Betrag
+je Tag"
+Art. 2 Abs. 1,
+Tabelle, "2 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "3 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "4 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "5 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "6 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "7 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "8 Personen" / "Betrag je Tag"
+Art. 2 Abs. 1,
+Tabelle, "9 Personen" / "Betrag je Tag"
+
+21.12.2010
+18.06.2013
+
+01.01.2011
+01.07.2013
+
+Erstfassung
+geändert
+
+OGS 2010, 95
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+7
+
+113.213
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 2 Abs. 1,
+Tabelle, "je weitere Person zusätzlich" / "Betrag je Tag"
+Art. 3 Abs. 1,
+Tabelle, "1 Person" / "Grundbedarf je Monat"
+Art. 3 Abs. 1,
+Tabelle, "2 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "3 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "4 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "5 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "6 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+Tabelle, "7 Personen" /
+"Grundbedarf je
+Monat"
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+8
+
+113.213
+Element
+
+Beschluss
+
+Art. 3 Abs. 1,
+18.06.2013
+Tabelle, "8 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+18.06.2013
+Tabelle, "9 Personen" /
+"Grundbedarf je
+Monat"
+Art. 3 Abs. 1,
+18.06.2013
+Tabelle, "je weitere Person zusätzlich" /
+"Grundbedarf je
+Monat"
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+01.07.2013
+
+geändert
+
+OGS 2013, 31
+
+9
