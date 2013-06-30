@@ -1,66 +1,103 @@
 ---
 jurisdiction: "NE"
 number: "418.110.0"
-title: "Règlement d'application relatif aux modalités d'octroi des bourses de reconversion professionnelle"
+title: "Arrêté relatif aux montants déterminants pour l'octroi d'aides à la formation"
 lang: "fr"
-version: "1995-10-05"
-source: "https://www.lexfind.ch/tolv/56280/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/56282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10595"
 format: "pdf"
 ---
 
 418.110.0
-5
-octobre
-1995
+3
+juillet
+2013
 
-Règlement d'application
-relatif aux modalités d'octroi
-des bourses de reconversion professionnelle
+Arrêté
+relatif aux montants déterminants pour l'octroi d'aides à la
+formation (ALAF)
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 30, 31 et 32 de la loi sur les bourses d'études et de formation,
-du 1er février 19941);
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi sur les aides à la formation, du 19 février 20131);
+vu la loi sur loi sur l'harmonisation et la coordination des prestations sociales,
+du 23 février 20052);
+vu le règlement d’application de la loi sur les aides à la formation et du décret
+sur le fonds pour l'encouragement des études et de la formation
+professionnelle, du 3 juillet 20133);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
-Article premier Les présentes dispositions tiennent lieu de règlement
-d'application des articles 30, 31 et 32 de la loi sur les bourses d'études et de
-formation, du 1er février 1994.
-Art. 2 Peuvent bénéficier des bourses de reconversion professionnelle les
-personnes qui n'ont acquis qu'une première formation professionnelle
-réglementée ou reconnue et qui doivent entreprendre une nouvelle formation
-afin de:
-– changer d'activité professionnelle pour des motifs d'ordre économique ou
-médical;
-– reprendre une activité professionnelle interrompue pour des raisons
-familiales ou d'autres motifs reconnus.
-Art. 3 Pour faire valoir un motif économique à l'appui d'une demande de
-bourse de reconversion professionnelle, les requérants doivent:
-– avoir perdu l'emploi qu'ils exerçaient dans la profession apprise, sans qu'ils
-soient responsables de leur licenciement;
-– avoir bénéficié, en règle générale, des prestations de l'assurance-chômage
-durant les 12 mois précédant le début de leur nouvelle formation;
-– avoir, durant leur période de chômage, entrepris des recherches adéquates
-en vue de retrouver un travail convenable au sens de la loi fédérale sur
-l'assurance-chômage.
-Art. 4 Les raisons médicales invoquées à l'appui d'une demande de bourse
-de reconversion professionnelle doivent être attestées par un certificat médical
-détaillé.
+But
 
-FO 1995 No 78
+Article premier Les montants déterminants pour l'octroi d'aides à la
+formation, tels que prévus par le règlement d’application de la loi sur les aides
+à la formation et du décret sur le fonds pour l'encouragement des études et de
+la formation professionnelles (ci-après: RLAF), sont arrêtés comme suit.
+
+Frais d'entretien
+(art. 24 RLAF)
+
+Art. 2 Les frais d'entretien retenus dans le cadre des aides à la formation
+équivalent aux 105% des montants prévus au titre du forfait pour l'entretien,
+selon l'arrêté du Conseil d’Etat fixant les normes pour le calcul de l'aide
+matérielle, du 4 novembre 19984).
+
+Franchise sur les
+revenus et les
+gains accessoires
+(art. 36 et 37
+RLAF)
+
+Art. 3 1La franchise applicable à la prise en compte des revenus liés à la
+formation et aux gains accessoires est de:
+– 4.800 francs pour une formation de niveau tertiaire;
+– 3.000 francs pour les autres formations.
+2
+
+Lorsque la personne en formation réalise à la fois un revenu lié à la formation
+et un gain accessoire, la franchise n'est appliquée que sur le revenu lié à la
+formation.
+Logement sur le
+lieu de formation
+(art. 40 RLAF)
+
+Art. 4 Les frais de logement sur le lieu de formation sont pris en compte à
+concurrence d'un maximum de 6.000 francs annuel, charges comprises.
+
+Frais de repas
+(art. 42 RLAF)
+
+Art. 5 La participation aux frais de repas de midi s'élève à 10 francs par jour,
+à concurrence d'un maximum de:
+– 180 jours par an, pour les étudiants en formation en école;
+o
+
+FO 2013 N 27
 1)
 RSN 418.10
+2)
+RSN 831.4
+3)
+RSN 418.110
+4)
+RSN 831.02
 
 1
 
 418.110.0
-Art. 5 Les formations pour lesquelles des bourses de reconversion
-professionnelle sont accordées doivent garantir aux requérants une
-amélioration réelle de leurs possibilités d'emploi, compte tenu du marché du
-travail, de leurs aptitudes et de leur expérience professionnelle.
-Art. 6 Le présent règlement entre en vigueur immédiatement. Il sera publié
+– 220 jours par an, pour les personnes suivant une formation en emploi
+(apprentis).
+Maximum des frais Art. 6 Le forfait annuel maximal pouvant être retenu par l'Office au titre des
+de formation (art. frais de formation est de 4.000 francs.
+44, al. 2 RLAF)
+
+Art. 7 1Le présent arrêté entre en vigueur en même temps que le règlement
+d’application de la loi sur les aides à la formation et du décret sur le fonds pour
+l'encouragement des études et de la formation professionnelle. Il est publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+2
+
+Le Département de l'économie est chargé de son application.
 
 2
