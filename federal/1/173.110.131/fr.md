@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Règlement du 20 novembre 2006 du Tribunal fédéral (RTF)"
 short: "RTF"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130501-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal fédéral
 173.110.131
 
 (RTF)
-du 20 novembre 2006 (Etat le 1er mai 2013)
+du 20 novembre 2006 (Etat le 1er juillet 2013)
 
 Le Tribunal fédéral,
 vu les art. 13 et 15, al. 1, let. a de la loi du 17 juin 2005 sur le Tribunal fédéral
@@ -71,7 +71,7 @@ RO 2006 5635
 1
 RS 173.110
 2
-Dans le présent règlement, le masculin générique est utilisé pour désigner les deux sexes.
+Dans le présent R, le masculin générique est utilisé pour désigner les deux sexes.
 
 1
 
@@ -952,10 +952,6 @@ d.
 
 assurance-maladie;
 
-e.
-
-prévoyance professionnelle (art. 73 et 74 de la LF du 25 juin 1982 sur la
-prévoyance professionnelle, vieillesse, survivants et invalidité33);
 Nouvelle teneur selon le ch. I de l’O du TF du 8 oct. 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6977).
 Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le
@@ -977,8 +973,12 @@ Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis
 13
 
 173.110.131
+e.
 
 Autorités judiciaires fédérales
+
+prévoyance professionnelle (art. 73 et 74 de la LF du 25 juin 1982 sur la
+prévoyance professionnelle, vieillesse, survivants et invalidité33);
 
 f.34 prestations complémentaires.
 
@@ -1001,7 +1001,7 @@ concernées se mettent d’accord.
 3 En cas de divergences de vues entre les cours, le président du Tribunal fédéral
 
 tranche.
-4 ...35
+4 …35
 
 Art. 37
 
@@ -1033,9 +1033,6 @@ Position et tâches
 (art. 24 LTF)
 
 1 Chaque juge ordinaire a droit à ce qu’un greffier lui soit attribué à titre personnel.
-2 Les greffiers prêtent serment devant la cour de remplir fidèlement leurs devoirs. Le
-
-serment peut être remplacé par une promesse solennelle.
 33
 34
 35
@@ -1052,6 +1049,9 @@ Règlement du Tribunal fédéral
 
 173.110.131
 
+2 Les greffiers prêtent serment devant la cour de remplir fidèlement leurs devoirs. Le
+
+serment peut être remplacé par une promesse solennelle.
 3 Ils accomplissent les tâches suivantes:
 
 a.
@@ -1129,15 +1129,17 @@ Composition des cours appelées à statuer
 2 Il tient compte, en plus des dispositions légales impératives, notamment des critè-
 
 res et circonstances suivants:
-a.
 
-équilibre de la charge de travail des juges; à cet égard, le surcroît de travail
-résultant d’autres fonctions est pris en considération (par exemple la présidence du Tribunal fédéral);
 15
 
 173.110.131
 
 Autorités judiciaires fédérales
+
+a.
+
+équilibre de la charge de travail des juges; à cet égard, le surcroît de travail
+résultant d’autres fonctions est pris en considération (par exemple la présidence du Tribunal fédéral);
 
 b.
 
@@ -1194,9 +1196,6 @@ Préparation des séances
 (art. 58 LTF)
 
 1 Les présidents des cours convoquent les séances en fixant l’ordre du jour.
-2 En règle générale, l’ordre du jour est envoyé au moins six jours ouvrables avant la
-
-séance.
 
 36
 37
@@ -1215,9 +1214,12 @@ Règlement du Tribunal fédéral
 
 173.110.131
 
-3 Les dossiers doivent être mis à disposition des juges au plus tard au moment de
-l’envoi de l’ordre du jour.
+2 En règle générale, l’ordre du jour est envoyé au moins six jours ouvrables avant la
 
+séance.
+3 Les dossiers doivent être mis à disposition des juges au plus tard au moment de
+
+l’envoi de l’ordre du jour.
 Art. 44
 
 Placement et délibération
@@ -1419,19 +1421,18 @@ Art. 54
 
 Commission de recours
 Composition
-
-(art. 35, al. 1, LPers43; art. 28, al. 2, LTF)
+(art. 28, al. 2, LTF)43
 
 1 La Commission de recours se compose de trois juges ordinaires.
-2 Pour les recours prévus à l’art. 81 de l’ordonnance du 27 août 2001 sur le person-
+2 …44
 
-nel du Tribunal fédéral44, la Commission de recours se compose de trois juges et de
-deux représentants nommés par le personnel.
 43
 44
 
-Loi du 24 mars 2000 sur le personnel de la Confédération (RS 172.220.1)
-RS 172.220.114
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2461).
+Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
+(RO 2013 2461).
 
 19
 
@@ -1444,14 +1445,11 @@ Autorités judiciaires fédérales
 Art. 55
 
 Compétence
-
-(art. 35, al. 1, LPers45; art. 13 et 28, al. 2, LTF)
+(art. 13 et 28, al. 2, LTF)45
 
 La Commission de recours statue sur les litiges prévus aux dispositions suivantes:
-a.
-
-art. 81 de l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral46;
-
+a.46 art. 10, al. 2, 2e phrase du règlement du 31 mars 2006 sur les émoluments
+administratifs du Tribunal fédéral47 et contre les autres décisions du Secrétariat général en matière de recouvrement.
 b.
 
 art. 28 LTF et art. 64 du présent règlement relatif à la transparence dans
@@ -1460,19 +1458,19 @@ l’administration;
 c.
 
 art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant
-application de la loi fédérale sur l’archivage47;
+application de la loi fédérale sur l’archivage48;
 
 d.
 
-art. 1548 des directives du 6 novembre 2006 concernant la chronique de
-l’activité judiciaire du Tribunal fédéral49.
+art. 1549 des directives du 6 novembre 2006 concernant la chronique de
+l’activité judiciaire du Tribunal fédéral50.
 
 Art. 56
 
 Procédure
 (art. 13 LTF)
 
-La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative50 (art. 1, al. 2, let. b, et 44 ss).
+La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative51 (art. 1, al. 2, let. b, et 44 ss).
 
 Titre 4
 
@@ -1504,20 +1502,23 @@ communications aux médias.
 2 Il informe les médias sur les affaires en cours et sur les événements spéciaux de
 
 manière appropriée.
-
 45
 46
 47
 48
 49
 50
+51
 
 20
 
-Loi du 24 mars 2000 sur le personnel de la Confédération (RS 172.220.1)
-RS 172.220.114
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2461).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2461).
+RS 173.110.210.2
 RS 152.21
-Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les
+Le renvoi a été adapté en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur les
 publications officielles (RS 170.512).
 RS 173.110.133
 RS 172.021
@@ -1606,7 +1607,7 @@ Principe de la transparence
 
 1 Le service compétent pour établir un document officiel administratif peut en auto-
 
-riser l’accès conformément à la loi du 17 décembre 2004 sur la transparence51.
+riser l’accès conformément à la loi du 17 décembre 2004 sur la transparence52.
 2 En règle générale, il est répondu oralement aux demandes orales et par écrit aux
 
 demandes écrites.
@@ -1617,17 +1618,17 @@ transmise sans délai au secrétariat général.
 5 Le secrétariat général se prononce sur une demande écrite par une décision sou-
 
 mise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative52.
+procédure administrative53.
 6 L’autorité de recours est la Commission de recours du Tribunal fédéral. Sa déci-
 
 sion est définitive.
 7 Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transpa-
 
-rence53 est la personne chargée de la protection des données du Tribunal fédéral.
+rence54 est la personne chargée de la protection des données du Tribunal fédéral.
 Elle est également compétente pour la rédaction du rapport.
-8 Les émoluments sont fixés conformément au règlement du 31 mars 2006 du Tribu-
+8 Les émoluments sont fixés conformément au règlement du 31 mars 2006 sur les
 
-nal fédéral sur les émoluments administratifs54. Lorsque celui-ci ne contient pas de
+émoluments administratifs du Tribunal fédéral 55. Lorsque celui-ci ne contient pas de
 dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de
 l’annexe 1 de l’ordonnance sur la transparence.
 9 Pour le surplus, l’ordonnance du 24 mai 2006 sur la transparence est applicable par
@@ -1645,15 +1646,15 @@ Abrogation du droit en vigueur
 Les règlements suivants sont abrogés:
 1.
 
-51
 52
 53
 54
 55
+56
 
 22
 
-Règlement du 14 décembre 1978 du Tribunal fédéral55;
+Règlement du 14 décembre 1978 du Tribunal fédéral56;
 
 RS 152.3
 RS 172.021
@@ -1668,17 +1669,17 @@ Règlement du Tribunal fédéral
 
 2.
 
-Règlement du 16 novembre 1999 du Tribunal fédéral des assurances56;
+Règlement du 16 novembre 1999 du Tribunal fédéral des assurances57;
 
 3.
 
 Règlement du 22 février 1993 sur les activités accessoires des membres du
-Tribunal fédéral57;
+Tribunal fédéral58;
 
 4.
 
 Règlement du 16 mars 1993 sur les activités accessoires des membres du
-Tribunal fédéral des assurances58.
+Tribunal fédéral des assurances59.
 
 Art. 66
 
@@ -1696,9 +1697,9 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2007.
 
-56
 57
 58
+59
 
 [RO 1999 3019, 2001 965 3287 art. 13]
 [RO 1993 1352]
