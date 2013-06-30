@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)"
 short: "BehiG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20070101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Menschen mit Behinderungen
 151.3
 
 (Behindertengleichstellungsgesetz, BehiG)
-vom 13. Dezember 2002 (Stand am 13. Juni 2006)
+vom 13. Dezember 2002 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 8 Absatz 4, 87, 92 Absatz 1 und 112 Absatz 6
@@ -51,8 +51,7 @@ tatsächlichen Gleichstellung Behinderter und nicht Behinderter notwendig ist.
 3 Eine Benachteiligung beim Zugang zu einer Baute, einer Anlage, einer Wohnung
 
 oder einer Einrichtung oder einem Fahrzeug des öffentlichen Verkehrs liegt vor,
-wenn der Zugang für Behinderte aus baulichen Gründen nicht oder nur unter
-erschwerenden Bedingungen möglich ist.
+wenn der Zugang für Behinderte aus baulichen Gründen nicht oder nur unter erschwerenden Bedingungen möglich ist.
 
 AS 2003 4487
 1
@@ -140,18 +139,16 @@ Behindertengleichstellungsgesetz
 
 151.3
 
-e.
-
-grundsätzlich von jedermann beanspruchbare Dienstleistungen Privater, der
-Schweizerischen Bundesbahnen (SBB), weiterer konzessionierter Unternehmen und des Gemeinwesens;
-
+e.9 grundsätzlich von jedermann beanspruchbare Dienstleistungen Privater, der
+Unternehmen, die eine Infrastrukturkonzession nach Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195710 oder eine Personenbeförderungskonzession nach Artikel 6 des Personenbeförderungsgesetzes vom 20. März
+200911 benötigen (konzessionierte Unternehmen), und des Gemeinwesens;
 f.
 
 Aus- und Weiterbildung;
 
 g.
 
-Arbeitsverhältnisse nach dem Bundespersonalgesetz vom 24. März 20009.
+Arbeitsverhältnisse nach dem Bundespersonalgesetz vom 24. März 200012.
 
 Art. 4
 
@@ -189,7 +186,23 @@ Neubaus oder einer Erneuerung einer Baute oder Anlage im Sinne von Artikel 3
 Buchstaben a, c und d:
 a.
 
+9
+10
+11
+12
+
 während des Baubewilligungsverfahrens von der zuständigen Behörde verlangen, dass die Benachteiligung unterlassen wird;
+
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+SR 742.101
+SR 745.1
+SR 172.220.1
+
+3
+
+151.3
+
+Grundrechte
 
 b.
 
@@ -200,26 +213,14 @@ nicht erkennbar war.
 2 Wer im Sinne von Artikel 2 Absatz 3 benachteiligt wird, kann im Falle einer
 
 Einrichtung oder eines Fahrzeuges des öffentlichen Verkehrs im Sinne von Artikel 3
-Buchstabe b bei der zuständigen Behörde verlangen, dass die SBB oder ein anderes
-konzessioniertes Unternehmen die Benachteiligung beseitigt oder unterlässt.
-9
-
-SR 172.220.1
-
-3
-
-151.3
-
-Grundrechte
-
+Buchstabe b bei der zuständigen Behörde verlangen, dass das konzessionierte Unternehmen die Benachteiligung beseitigt oder unterlässt.13
 Art. 8
 
 Rechtsansprüche bei Dienstleistungen
 
-1 Wer durch die SBB, andere konzessionierte Unternehmen oder das Gemeinwesen
+1 Wer durch ein konzessioniertes Unternehmen oder das Gemeinwesen im Sinne von
 
-im Sinne von Artikel 2 Absatz 4 benachteiligt wird, kann beim Gericht oder bei der
-Verwaltungsbehörde verlangen, dass der Anbieter der Dienstleistung die Benachteiligung beseitigt oder unterlässt.
+Artikel 2 Absatz 4 benachteiligt wird, kann beim Gericht oder bei der Verwaltungsbehörde verlangen, dass der Anbieter der Dienstleistung die Benachteiligung beseitigt oder unterlässt.14
 2 Wer durch das Gemeinwesen im Sinne von Artikel 2 Absatz 5 benachteiligt wird,
 
 kann beim Gericht oder bei der Verwaltungsbehörde verlangen, dass das Gemeinwesen die Benachteiligung beseitigt oder unterlässt.
@@ -237,9 +238,6 @@ die sich auf eine grosse Zahl Behinderter auswirken, geltend machen.
 2 Der Bundesrat bezeichnet die zur Beschwerde berechtigten Organisationen.
 3 Diesen Organisationen steht ein Beschwerderecht zu:
 
-10
-11
-12
 13
 14
 15
@@ -248,8 +246,7 @@ die sich auf eine grosse Zahl Behinderter auswirken, geltend machen.
 
 a.
 
-bei Zivilverfahren zur Feststellung einer Diskriminierung im Sinne von
-Artikel 6;
+bei Zivilverfahren zur Feststellung einer Diskriminierung im Sinne von Artikel 6;
 
 b.
 
@@ -259,31 +256,32 @@ c.
 
 bei Verfahren der Bundesbehörden zur Plangenehmigung sowie zur Zulassung oder Prüfung von Fahrzeugen nach:
 1. Artikel 13 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember
-195810,
-2. Artikel 18 und 18w des Eisenbahngesetzes vom 20. Dezember 195711,
-3. Artikel 11 und 13 des Bundesgesetzes vom 29. März 195012 über die
-Trolleybusunternehmungen,
-4. Artikel 8 des Bundesgesetzes vom 3. Oktober 197513 über die Binnenschifffahrt,
-5. Artikel 37 des Luftfahrtgesetzes vom 21. Dezember 194814,
-6. Artikel 27 der Seilbahnverordnung vom 10. März 198615;
+195815,
 
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 741.01
-SR 742.101
-SR 744.21
-SR 747.201
-SR 748.0
-SR 743.12
 
 Behindertengleichstellungsgesetz
 
-d.
-
 151.3
+
+2.
+3.
+
+Artikel 18 und 18w des Eisenbahngesetzes vom 20. Dezember 195716,
+Artikel 11 und 13 des Bundesgesetzes vom 29. März 195017 über die
+Trolleybusunternehmungen,
+4. Artikel 8 des Bundesgesetzes vom 3. Oktober 197518 über die Binnenschifffahrt,
+5. Artikel 37 des Luftfahrtgesetzes vom 21. Dezember 194819,
+6.20 Artikel 9 des Seilbahngesetzes vom 23. Juni 200621;
+
+d.
 
 gegen Verfügungen der Bundesbehörden über die Erteilung von Konzessionen nach:
 1. Artikel 28 und 30 des Luftfahrtgesetzes vom 21. Dezember 1948,
-2. Artikel 14 des Fernmeldegesetzes vom 30. April 199716.
-3. Artikel 10 des Bundesgesetzes vom 21. Juni 199117 über Radio und
+2. Artikel 14 des Fernmeldegesetzes vom 30. April 199722.
+3. Artikel 10 des Bundesgesetzes vom 21. Juni 199123 über Radio und
 Fernsehen.
 
 4 Die Behörde eröffnet Verfügungen nach Absatz 3 Buchstaben c und d, die Gegen-
@@ -306,7 +304,36 @@ Unentgeltlichkeit des Verfahrens
 auferlegt werden.
 3 Für das Verfahren vor dem Bundesgericht richten sich die Gerichtskosten nach
 
-dem Bundesgerichtsgesetz vom 17. Juni 200518.19
+dem Bundesgerichtsgesetz vom 17. Juni 200524.25
+
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+
+SR 742.101
+SR 744.21
+SR 747.201
+SR 748.0
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+SR 743.01
+SR 784.10
+SR 784.40
+SR 173.110
+Fassung gemäss Anhang Ziff. 5 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+5
+
+151.3
+
+Grundrechte
 
 3. Abschnitt: Verhältnismässigkeit
 Art. 11
@@ -332,23 +359,6 @@ zu Anliegen der Verkehrs- und Betriebssicherheit.
 
 den Umständen, der Schwere der Diskriminierung und dem Wert der Dienstleistung
 Rechnung. Die Entschädigung beträgt höchstens 5000 Franken.
-16
-17
-18
-19
-
-SR 784.10
-SR 784.40
-SR 173.110
-Fassung gemäss Anhang Ziff. 5 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-5
-
-151.3
-
-Grundrechte
-
 Art. 12
 
 Besondere Fälle
@@ -364,9 +374,20 @@ Artikel 11 Absatz 1 den Übergangsfristen für Anpassungen im öffentlichen Verk
 (Art. 22) Rechnung; dabei sind auch das Umsetzungskonzept des Bundes für die
 Ausrichtung der Finanzhilfen (Art. 23 Abs. 3) und die darauf gestützte Betriebs- und
 Investitionsplanung der Unternehmen des öffentlichen Verkehrs zu beachten.
-3 Das Gericht oder die Verwaltungsbehörde verpflichtet die SBB, das vom Bund
+3 Das Gericht oder die Verwaltungsbehörde verpflichtet das konzessionierte Unter-
 
-konzessionierte Unternehmen oder das Gemeinwesen, eine angemessene Ersatzlösung anzubieten, wenn es nach Artikel 11 Absatz 1 darauf verzichtet, die Beseitigung einer Benachteiligung anzuordnen.
+nehmen oder das Gemeinwesen, eine angemessene Ersatzlösung anzubieten, wenn
+es oder sie nach Artikel 11 Absatz 1 darauf verzichtet, die Beseitigung einer Benachteiligung anzuordnen.26
+
+26
+
+6
+
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+Behindertengleichstellungsgesetz
+
+151.3
 
 4. Abschnitt: Besondere Bestimmungen für den Bund
 Art. 13
@@ -375,13 +396,11 @@ Massnahmen im Personalbereich
 
 1 Der Bund setzt als Arbeitgeber alles daran, Behinderten gleiche Chancen wie nicht
 
-Behinderten anzubieten. Bei allen Arbeitsverhältnissen und auf allen Ebenen,
-namentlich jedoch bei den Anstellungen, trifft der Bund die zur Umsetzung des
-Gesetzes erforderlichen Massnahmen.
+Behinderten anzubieten. Bei allen Arbeitsverhältnissen und auf allen Ebenen, namentlich jedoch bei den Anstellungen, trifft der Bund die zur Umsetzung des Gesetzes erforderlichen Massnahmen.
 2 Absatz 1
 
 gilt für Arbeitgeber nach Artikel 3 des Bundespersonalgesetzes vom
-24. März 200020.
+24. März 200027.
 
 Art. 14
 
@@ -398,19 +417,9 @@ nötigen technischen Vorschriften. Er kann technische Normen privater Organisati
 
 a.
 
-20
-
-6
-
 die Massnahmen der Kantone zur Förderung der schulischen und der beruflichen Ausbildung Sprach- oder Hörbehinderter in der Gebärden- und Lautsprache sowie zur Förderung der Sprachkenntnisse Sehbehinderter unterstützen;
 
-SR 172.220.1
-
-Behindertengleichstellungsgesetz
-
 b.
-
-151.3
 
 nicht gewinnorientierte Organisationen und Institutionen von gesamtschweizerischer Bedeutung unterstützen, die sich um sprach- und verständigungspolitische Anliegen Sprach-, Hör- oder Sehbehinderter bemühen.
 
@@ -423,7 +432,11 @@ Vorschriften über technische Normen
 
 1 Um ein behindertengerechtes öffentliches Verkehrssystem sicherzustellen, erlässt
 
-der Bundesrat für die SBB sowie für weitere Unternehmen, die einer bundesrechtlichen Konzession bedürfen, Vorschriften über die Gestaltung:
+der Bundesrat für die konzessionierten Unternehmen Vorschriften über die Gestaltung:28
+
+27
+28
+
 a.
 
 der Bahnhöfe und Haltestellen sowie der Flugplätze;
@@ -434,7 +447,16 @@ der Kommunikationssysteme und der Billettausgabe;
 
 c.
 
-der Fahrzeuge;
+der Fahrzeuge.
+
+SR 172.220.1
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+7
+
+151.3
+
+Grundrechte
 
 2 Der Bundesrat erlässt für Bauten und Anlagen, die der Bund erstellt oder mitfinan-
 
@@ -484,13 +506,7 @@ Sport.
 3 Der Bund kann sich an solchen Programmen gesamtschweizerischer oder sprach-
 
 regionaler Organisationen beteiligen, insbesondere mit Finanzhilfen.
-
-7
-
-151.3
 Art. 17
-
-Grundrechte
 
 Pilotversuche zur Integration im Erwerbsleben
 
@@ -511,7 +527,14 @@ zu erhöhen und um den betroffenen Kreisen die verschiedenen Handlungsmöglichke
 
 ken. Er kann auch die Auswirkungen von Massnahmen untersuchen, die andere
 Gemeinwesen oder Privatpersonen ergreifen.
+
+8
+
+Behindertengleichstellungsgesetz
+
 Art. 19
+
+151.3
 
 Büro für die Gleichstellung von Menschen mit Behinderungen
 
@@ -546,12 +569,6 @@ Kindes oder Jugendlichen dient, mit entsprechenden Schulungsformen die Integrati
 Kinder und Jugendliche und ihnen besonders nahe stehenden Personen eine auf die
 Behinderung abgestimmte Kommunikationstechnik erlernen können.
 
-8
-
-Behindertengleichstellungsgesetz
-
-151.3
-
 6. Abschnitt: Schlussbestimmungen
 Art. 21
 
@@ -572,7 +589,12 @@ Inkrafttreten dieses Gesetzes behindertengerecht angeboten werden.
 
 öffentlichen Verkehrs einen Anspruch darauf, dass ihre auf das Umsetzungskonzept
 des Bundes für die Ausrichtung der Finanzhilfen (Art. 23 Abs. 3) gestützte Betriebsund Investitionsplanung beachtet wird.
+9
+
+151.3
 Art. 23
+
+Grundrechte
 
 Finanzhilfen
 
@@ -590,73 +612,29 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:21
+Datum des Inkrafttretens:29
 Anhang Ziff. 2 und 3: 1. Jan. 2005
 alle übrigen Bestimmungen: 1. Jan. 2004
 
-21
+29
 
-BRB vom 25. Juni 2003 (AS 2003 4496)
+10
 
-9
+BRB vom 25. Juni 2003
+
+Behindertengleichstellungsgesetz
 
 151.3
-
-Grundrechte
-
 Anhang
 (Art. 21)
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
+…30
 
-1. Bundesstatistikgesetz vom 9. Oktober 199222
-Art. 3 Abs. 2 Bst. d
-...
+30
 
-2. Bundesgesetz vom 14. Dezember 199023 über die direkte
-Bundessteuer
-Art. 33 Abs. 1 Bst. h und hbis
-...
-
-3. Bundesgesetz vom 14. Dezember 199024 über die Harmonisierung
-der direkten Steuern der Kantone und Gemeinden
-Art. 9 Abs. 2 Bst. h und hbis
-...
-
-4. Strassenverkehrsgesetz vom 19. Dezember 195825
-Art. 3 Abs. 4, erster Satz
-...
-Art. 8 Abs. 2, zweiter Satz
-...
-
-22
-23
-24
-25
-
-10
-
-SR 431.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 642.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 741.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Behindertengleichstellungsgesetz
-
-151.3
-
-5. Fernmeldegesetz vom 30. April 199726
-Art. 16 Abs. 1 Bst. e und Abs. 1bis
-e.
-
-Aufgehoben
-
-...
-
-26
-
-SR 784.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2003 4487 konsultiert werden.
 
 11
 
