@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Bundesgesetz vom 4. Oktober 1991 über die Eidgenössischen Technischen Hochschulen (ETH-Gesetz)"
 lang: "de"
-version: "2013-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20130215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20130215-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 414.110
 
 (ETH-Gesetz)
-vom 4. Oktober 1991 (Stand am 15. Februar 2013)
+vom 4. Oktober 1991 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 63a Absatz 1 und 64 Absatz 3 der Bundesverfassung1,
@@ -441,11 +441,9 @@ mit ausländischem Vorbildungsausweis
 
 der Schulleitung die Zulassung Studierender mit ausländischem Vorbildungsausweis
 in ein höheres Semester des Bachelorstudiums oder in das Masterstudium beschränken.
-2 Die
+2 Die Beschränkungen können sich auf einzelne Fachrichtungen oder auf die Ge-
 
-Beschränkungen können sich auf einzelne Fachrichtungen oder auf die
-Gesamtzahl der Studienplätze der ETH beziehen.
-
+samtzahl der Studienplätze der ETH beziehen.
 3 Die Beschlüsse des ETH-Rates werden im Bundesblatt veröffentlicht.
 
 22
@@ -497,17 +495,17 @@ erlassen; diese Vorschriften bedürfen der Genehmigung des Bundesrates.
 ETH-Rat kann in begründeten Ausnahmefällen mit einem Professor eine
 Anstellung über die Altersgrenze von Artikel 21 des Bundesgesetzes vom
 20. Dezember 194629 über die Alters- und Hinterlassenenversicherung hinaus vereinbaren.
-5 Das
+5 Das Personal ist bei der Pensionskasse des Bundes (PUBLICA) versichert. Für den
 
-Personal ist bei der Pensionskasse des Bundes versichert. Für den ETHBereich ist der ETH-Rat Arbeitgeber im Sinne des PKB-Gesetzes vom 23. Juni
-2000.
-Art. 17a30
+ETH-Bereich ist der ETH-Rat Arbeitgeber im Sinne des PUBLICA-Gesetzes vom
+20. Dezember 200630.31
+Art. 17a32
 
 Lehraufträge
 
 1 Die externen Lehrbeauftragten werden mit einem Arbeitsvertrag nach Obligatio-
 
-nenrecht31 angestellt, wenn nichts anderes vereinbart wird.
+nenrecht33 angestellt, wenn nichts anderes vereinbart wird.
 2 Der Arbeitsvertrag kann über eine Gesamtdauer von längstens fünf Jahren wieder-
 
 holt befristet abgeschlossen werden. Wird diese Gesamtdauer überschritten, so gilt
@@ -520,6 +518,8 @@ der Arbeitsvertrag als unbefristet.
 29
 30
 31
+32
+33
 
 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
@@ -527,6 +527,9 @@ SR 172.220.1
 [AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821. AS 2007 2239
 Art. 27]. Siehe heute: das PUBLICA-Gesetz vom 20. Dez. 2006 (SR 172.222.1).
 SR 831.10
+SR 172.222.1
+Fassung gemäss Anhang Ziff. 2 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Aug. 2008
 (AS 2008 431; BBl 2007 1223).
 SR 220
@@ -534,9 +537,39 @@ SR 220
 7
 
 414.110
-Art. 1832
+Art. 17b34
 
 Hochschule
+
+Dauer des Arbeitsverhältnisses
+
+1 Das
+
+Arbeitsverhältnis ist unbefristet, wenn der Arbeitsvertrag keine Befristung
+vorsieht.
+
+2 Das Arbeitsverhältnis darf wiederholt befristet werden für:
+
+a.
+
+Assistenzprofessoren während maximal acht Jahren;
+
+b.
+
+Assistenten sowie die Oberassistenten und weitere Angestellte mit gleichartiger Funktion während maximal sechs Jahren; bei einem Wechsel von einer
+Assistenten- zu einer Oberassistentenstelle werden die Assistentenjahre nicht
+angerechnet;
+
+c.
+
+Angestellte in Lehr- und Forschungsprojekten sowie Personen in Projekten,
+die mit Drittmitteln finanziert werden, während maximal neun Jahren;
+
+d.
+
+die übrigen Angestellten während maximal fünf Jahren.
+
+Art. 1835
 
 Wissenschaftliche Veröffentlichungen
 
@@ -551,7 +584,7 @@ a.
 
 Diplome;
 
-abis.33 Bachelor- und Mastertitel;
+abis.36 Bachelor- und Mastertitel;
 b.
 
 Doktorate;
@@ -569,10 +602,30 @@ Titularprofessoren und Ehrendoktoren
 
 1 Der ETH-Rat kann besonders verdienten Privatdozenten, Maîtres d’enseignement
 
-et de recherche und Lehrbeauftragten den Titel eines Professors verleihen.34
+et de recherche und Lehrbeauftragten den Titel eines Professors verleihen.37
 2 Die ETH können Personen, die sich um die Wissenschaft besonders verdient ge-
 
 macht haben, die Würde eines Ehrendoktors verleihen.
+
+34
+35
+36
+37
+
+8
+
+Eingefügt durch Anhang Ziff. 2 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+
+414.110
+
+ETH-Gesetz
 
 3. Kapitel: Forschungsanstalten
 Art. 21
@@ -588,25 +641,7 @@ nische Dienstleistungen.
 3 Sie stehen nach ihren Möglichkeiten Hochschulen für Lehre und Forschung zur
 
 Verfügung.
-
-32
-33
-34
-
-8
-
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-
-414.110
-
-ETH-Gesetz
-
-Art. 2235
+Art. 2238
 
 Errichtung und Aufhebung
 
@@ -621,7 +656,7 @@ gelten die Vorschriften über die ETH sinngemäss.
 
 4. Kapitel: Organisation
 1. Abschnitt: ETH-Rat
-Art. 2436
+Art. 2439
 
 Zusammensetzung
 
@@ -651,14 +686,24 @@ fünf weitere Mitglieder.
 3 Die Schulpräsidenten gehören dem Rat von Amtes wegen an.
 4 Der ETH-Rat kann Ausschüsse bilden.
 
+38
+39
+
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+
+9
+
+414.110
 Art. 25
+
+Hochschule
 
 Aufgaben
 
 1 Der ETH-Rat:
-
-35
-36
 
 a.
 
@@ -677,23 +722,10 @@ d.
 genehmigt die Entwicklungspläne des ETH-Bereichs und überwacht ihre
 Verwirklichung;
 
-e.
-
-nimmt die in seine Zuständigkeit fallenden Wahlen vor;
-
+e.40 nimmt die in seine Zuständigkeit fallenden Anstellungen und Wahlen vor;
 f.
 
 übt die Aufsicht über den ETH-Bereich aus;
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-
-9
-
-414.110
-
-Hochschule
 
 g.
 
@@ -705,7 +737,7 @@ gibt sich eine Geschäftsordnung;
 
 i.
 
-erfüllt die weiteren Aufgaben, die ihm durch dieses Gesetz übertragen werden.37
+erfüllt die weiteren Aufgaben, die ihm durch dieses Gesetz übertragen werden.41
 
 2 Er unterbreitet die Anträge und Vorschläge zu Geschäften aus dem ETH-Bereich
 
@@ -714,7 +746,7 @@ stellt es einen eigenen Antrag, so hört es den ETH-Rat an.
 3 Er informiert die Angehörigen der Hochschulen und der Forschungsanstalten über
 
 alle sie betreffenden Geschäfte.
-Art. 2638
+Art. 2642
 
 Präsident des ETH-Rates
 
@@ -723,12 +755,33 @@ Präsident des ETH-Rates
 durch die Geschäftsordnung übertragenen Entscheide.
 2 Er vertritt den ETH-Bereich nach aussen.
 
-Art. 26a39
+Art. 26a43
 
 Beirat
 
 Der ETH-Rat kann einen wissenschaftlichen Beirat bestellen.
-Art. 26b40
+
+40
+41
+42
+43
+
+10
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+
+414.110
+
+ETH-Gesetz
+
+Art. 26b44
 
 Stab
 
@@ -742,34 +795,63 @@ Gliederung
 1 Die ETH gliedern sich in die Schulleitung, die Hochschulversammlung, die zentra-
 
 len Organe und in Unterrichts- und Forschungseinheiten.
-2 Der ETH-Rat legt die Organisation der ETH in ihren Grundzügen fest.41
-3 Die Schulpräsidenten werden auf Antrag des ETH-Rates vom Bundesrat gewählt;
+2 Der ETH-Rat legt die Organisation der ETH in ihren Grundzügen fest.45
+3 …46
 
-der ETH-Rat wählt die übrigen Mitglieder der Schulleitungen. Die Amtsdauer beträgt vier Jahre; Wiederwahl ist möglich.42
-37
-38
-39
-40
-41
+Art. 2847
 
-10
+Schulleitung
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
+1 Die Schulpräsidenten werden auf Antrag des ETH-Rates vom Bundesrat gewählt.
+
+Die Amtsdauer beträgt vier Jahre. Die Wiederwahl ist möglich.
+2 Die Wahl und die Nichtwiederwahl erfolgen nach Ermessen der Wahlbehörde. Eine
+
+Nichtwiederwahl ist vier Monate im Voraus anzukündigen. Die gewählte Person
+kann nach Artikel 14 Absatz 2 Buchstabe d des Bundespersonalgesetzes vom 24.
+März 200048 unter Einhaltung einer viermonatigen Frist auf das Ende jedes Monats
+um Auflösung des Arbeitsverhältnisses nachsuchen.
+3 Der Bundesrat regelt die Voraussetzungen für die Ausrichtung einer Entschädigung
+
+bei unverschuldeter Auflösung des Arbeitsverhältnisses und bei Beendigung im
+gegenseitigen Einvernehmen.
+4 Die übrigen Mitglieder der Schulleitungen werden vom ETH-Rat angestellt. Die
+
+Leitungsfunktion kann durch einen separat kündbaren Zusatzvertrag zu einem bestehenden Arbeitsvertrag begründet werden. Der Arbeitsvertrag kann eine ordentliche
+Kündigung aus Gründen der Aufrechterhaltung der funktionsfähigen Führung vorsehen. Als Grund für eine ordentliche Kündigung kann auch der Wegfall der gedeihlichen Zusammenarbeit mit dem Schulpräsidenten vorgesehen werden.
+5 Der ETH-Rat erlässt die Ausführungsbestimmungen zu Absatz 4. Er regelt darin
+
+die Voraussetzungen für die Ausrichtung einer Entschädigung bei unverschuldeter
+Auflösung des Arbeitsverhältnisses und bei Beendigung im gegenseitigen Einvernehmen.
+
+44
+45
+46
+47
+48
+
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
+Aufgehoben durch Anhang Ziff. 2 des BG vom 14. Dez. 2012, mit Wirkung seit
+1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+Fassung gemäss Anhang Ziff. 2 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
+SR 172.220.1
+
+11
 
 414.110
 
-ETH-Gesetz
+Hochschule
 
-Art. 2843
+6 Die Höhe der Entschädigung entspricht mindestens einem Monatslohn und höchs-
+
+tens einem Jahreslohn.
+7 Die Absätze 1–6 gelten sinngemäss für die Mitglieder der Direktionen der For-
+
+schungsanstalten.
 Art. 29
 
 Schulpräsident
@@ -781,7 +863,7 @@ Schulpräsident trägt die Gesamtverantwortung für die Führung der Hochschule.
 2 Er ist zuständig für alle Angelegenheiten der Hochschule, die nicht einem anderen
 
 Organ zugewiesen sind.
-Art. 3044
+Art. 3049
 
 Konferenz der Mitglieder des Lehrkörpers
 
@@ -817,35 +899,28 @@ zu Struktur- und Mitwirkungsfragen.
 3 Sie nimmt zuhanden des ETH-Rates Stellung zum jährlichen Geschäftsbericht des
 
 Schulpräsidenten, überwacht die Mitwirkung und gibt sich eine Geschäftsordnung.
-Der ETH-Rat kann ihr durch Verordnung weitere Befugnisse zuteilen.45
+Der ETH-Rat kann ihr durch Verordnung weitere Befugnisse zuteilen.50
 4 Anträge der Hochschulversammlung, die in die Entscheidungskompetenz übergeordneter Organe fallen, werden diesen über die Schulleitung zugeleitet. Im ETHRat kann die Hochschulversammlung ihre Anträge durch einen Vertreter begründen
 lassen.
 5 Schulleitung und ETH-Rat fassen die Beschlüsse, die von allgemeinem Interesse
 
 für die Hochschule sind, nach Konsultierung der Hochschulversammlung und der
 Gruppen der Hochschulangehörigen.
-42
-43
+49
+50
 
-44
-45
+12
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465). Berichtigt von der Redaktionskommission der BVers
-(Art. 33 Abs. 1 GVG - AS 1992 2344).
 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
 
-11
-
 414.110
-Art. 32
 
-Hochschule
+ETH-Gesetz
+
+Art. 32
 
 Mitwirkungsrechte
 
@@ -867,9 +942,9 @@ gen. Diese und die Organisationen der ehemaligen Studierenden können allen Orga
 
 Vertretern aller betroffenen Gruppen der Hochschulangehörigen zusammengesetzt
 sind.
-4 Der ETH-Rat regelt im Übrigen Umfang und Ausgestaltung der Mitwirkung.46
+4 Der ETH-Rat regelt im Übrigen Umfang und Ausgestaltung der Mitwirkung.51
 
-5. Kapitel:47 Leistungsauftrag und Finanzen
+5. Kapitel:52 Leistungsauftrag und Finanzen
 Art. 33
 
 Leistungsauftrag
@@ -890,25 +965,25 @@ die Mittel den ETH und den Forschungsanstalten zugewiesen werden.
 
 auftrag während der Geltungsdauer ändern. Er konsultiert vorgängig die zuständigen
 Legislativkommissionen.
+
+51
+52
+
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+
+13
+
+414.110
 Art. 33a
+
+Hochschule
 
 Umsetzung
 
 Der ETH-Rat schliesst mit den ETH und den Forschungsanstalten Zielvereinbarungen ab und teilt die Bundesmittel zu; er stützt sich dabei insbesondere auf die Budgetanträge der ETH und der Forschungsanstalten.
-46
-47
-
-12
-
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-
-414.110
-
-ETH-Gesetz
-
 Art. 34
 
 Berichterstattung
@@ -958,6 +1033,13 @@ Gebühren
 4 Für Dienstleistungen setzen die ETH und Forschungsanstalten marktübliche Preise
 
 fest.
+
+14
+
+414.110
+
+ETH-Gesetz
+
 Art. 34e
 
 Andere Abgaben
@@ -968,13 +1050,6 @@ gestatten, angemessene und sozialverträgliche Gebühren für Leistungen zu erhe
 die sie im Interesse der ETH, der Forschungsanstalten oder ihrer Angehörigen
 erbringen. Die Gebühren sind in einem Reglement festzulegen; dieses bedarf der
 Genehmigung durch die ETH beziehungsweise die Forschungsanstalten.
-
-13
-
-414.110
-
-Hochschule
-
 2 Die
 
 ETH können von allen Studierenden und Doktoranden sozialverträgliche
@@ -1000,8 +1075,8 @@ Finanzaufsicht
 
 trolle revidiert.
 
-6. Kapitel: Grundstücke und Immaterialgüterrechte48
-Art. 35b49
+6. Kapitel: Grundstücke und Immaterialgüterrechte53
+Art. 35b54
 
 Grundstücke
 
@@ -1013,7 +1088,7 @@ Grundstücke.
 2 Der ETH-Rat koordiniert die Bewirtschaftung der Grundstücke und sorgt für deren
 
 Wert- und Funktionserhaltung.
-Art. 3650
+Art. 3655
 
 Rechte an Immaterialgütern
 
@@ -1021,18 +1096,9 @@ Rechte an Immaterialgütern
 
 alle Rechte an Immaterialgütern, die von Personen in einem Arbeitsverhältnis nach
 Artikel 17 in Ausübung ihrer dienstlichen Tätigkeit geschaffen worden sind.
-2 Bei
-
-Computerprogrammen, die von Personen in einem Arbeitsverhältnis nach
-Artikel 17 in Ausübung ihrer dienstlichen Tätigkeit geschaffen worden sind, liegen
-die ausschliesslichen Verwendungsbefugnisse bei den ETH und den Forschungsanstalten. Für die Übertragung von Rechten im Bereich der übrigen urheberrechtlichen Werkkategorien können die ETH und die Forschungsanstalten vertragliche
-Regelungen mit den Rechtsinhabern treffen.
-
-48
-49
-50
-
-14
+53
+54
+55
 
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
@@ -1041,9 +1107,18 @@ Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
 
+15
+
 414.110
 
-ETH-Gesetz
+Hochschule
+
+2 Bei
+
+Computerprogrammen, die von Personen in einem Arbeitsverhältnis nach
+Artikel 17 in Ausübung ihrer dienstlichen Tätigkeit geschaffen worden sind, liegen
+die ausschliesslichen Verwendungsbefugnisse bei den ETH und den Forschungsanstalten. Für die Übertragung von Rechten im Bereich der übrigen urheberrechtlichen Werkkategorien können die ETH und die Forschungsanstalten vertragliche
+Regelungen mit den Rechtsinhabern treffen.
 
 3 Die Personen, welche die Immaterialgüter im Sinne der Absätze 1 und 2 geschaffen
 haben, sind am allfälligen Gewinn, der durch eine Verwertung entsteht, angemessen
@@ -1052,8 +1127,248 @@ zu beteiligen.
 
 der Genehmigung durch den Bundesrat.
 
-7. Kapitel: Rechtsschutz und Strafbestimmungen51
-Art. 3752
+6a. Kapitel:56 Datenbearbeitung
+Art. 36a
+
+Personalinformationssysteme
+
+1 Der ETH-Rat, die ETH und die Forschungsanstalten betreiben je ein Personal-
+
+informationssystem, in welchem auch besonders schützenswerte Personendaten und
+Persönlichkeitsprofile bearbeitet werden können. Der ETH-Rat kann die Bearbeitung
+seiner Daten in einem Personalinformationssystem einer ETH oder einer Forschungsanstalt übertragen.
+2 Die Personalinformationssysteme dienen der Erfüllung der Aufgaben nach dem
+
+BPG, insbesondere:
+a.
+
+der Verwaltung der Personendaten der Angestellten und der Bewirtschaftung
+dieser Daten;
+
+b.
+
+der Bearbeitung der Lohndaten und der Durchführung von Evaluationen,
+Budgetsimulationen und Personalkostenplanungen;
+
+c.
+
+der Integration der Datenverwaltung in das System für das Finanz- und
+Rechnungswesen;
+
+d.
+
+der Verwaltung von für die Kaderförderung und Managemententwicklung
+relevanten Daten.
+
+3 In den Personalinformationssystemen werden folgende Datenkategorien bearbeitet,
+
+soweit es zur Erfüllung der unter Absatz 2 genannten Aufgaben notwendig ist:
+
+56
+
+16
+
+a.
+
+Muttersprache und Geburtsdatum;
+
+b.
+
+Staatsangehörigkeit;
+
+c.
+
+Funktion und Lohn, Erfahrungsjahre, Lohnnebenleistungen;
+
+d.
+
+alle Informationen zur Umsetzung der Quellenbesteuerung;
+
+Eingefügt durch Anhang Ziff. 2 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
+
+ETH-Gesetz
+
+414.110
+
+e.
+
+alle Informationen zur Umsetzung des Familienzulagengesetzes vom
+24. März 200657;
+
+f.
+
+Elternurlaub;
+
+g.
+
+öffentliche Ämter und Nebenbeschäftigungen;
+
+h.
+
+im Rahmen der Arbeitssicherheit nötige Gesundheitsprüfungen und deren
+Resultate;
+
+i.
+
+Arbeitszeit, inklusive Absenzen aller Art;
+
+j.
+
+Verhaltens- und Fachkompetenzen sowie Ausbildung;
+
+k.
+
+die Beurteilungsstufe, gestützt auf die Leistungsbeurteilung, sowie die Auswertung der Leistungsbeurteilung;
+
+l.
+
+Daten zur Personalentwicklung, insbesondere zur Kaderförderung, Managemententwicklung und Potenzialerfassung;
+
+m. Lohnpfändungen, Scheidungsurteile, Straf- und Betreibungsregisterauszüge,
+Verrechnungen mit dem Lohn für Schulden gegenüber dem Arbeitgeber;
+n.
+
+Reduktion der Erwerbsfähigkeit;
+
+o.
+
+medizinisch bedingte Pensionierung;
+
+p.
+
+Ansprüche aus der Sozialversicherungsgesetzgebung;
+
+q.
+
+Austrittsgründe;
+
+r.
+
+weitere in den Ausführungsbestimmungen bezeichnete Daten.
+
+4 Der ETH-Rat, die ETH und die Forschungsanstalten erfassen die Daten ihrer Ange-
+
+stellten. Sie sind für den Schutz und die Sicherheit der Daten verantwortlich.
+5 Die Personaldienste, die Finanzdienste und die für den technischen Support ver-
+
+antwortlichen Dienststellen erhalten je an ihrer Institution Zugriff auf das Personalinformationssystem, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.
+6 Der ETH-Rat erlässt Ausführungsbestimmungen über:
+
+57
+
+a.
+
+die Organisation und den Betrieb der Personalinformationssysteme;
+
+b.
+
+die Bearbeitung der Daten, insbesondere die Beschaffung, Aufbewahrung,
+Bekanntgabe, Archivierung und Vernichtung;
+
+c.
+
+die Berechtigungen zur Datenbearbeitung;
+
+d.
+
+die Datenkataloge;
+
+e.
+
+die Datensicherheit und den Datenschutz;
+
+f.
+
+die Bekanntgabe von nicht besonders schützenswerten Daten aus den Personalinformationssystemen an Organisationen und Personen ausserhalb des
+ETH-Bereichs im Abrufverfahren.
+
+SR 836.2
+
+17
+
+414.110
+Art. 36b
+
+Hochschule
+
+Studienadministrationssysteme
+
+1 Jede ETH betreibt für die Verwaltung der Daten der Studienanwärter, Studieren-
+
+den, Doktoranden und Hörer ein Informationssystem, in welchem auch besonders
+schützenswerte Personendaten und Persönlichkeitsprofile bearbeitet werden können.
+2 Die Informationssysteme dienen:
+
+a.
+
+der Zulassung der Studienanwärter zum Studium und zur Immatrikulation;
+
+b.
+
+der Identifizierung der Studierenden und der Kontrolle des Studienfortschritts;
+
+c.
+
+der Bescheinigung von Studienleistungen, der Ausstellung von Diplomen
+und der Erteilung von akademischen Titeln;
+
+d.
+
+der Erbringung studienbezogener Leistungen;
+
+e.
+
+der Planung sowie der Erstellung von Statistiken.
+
+3 In den Informationssystemen werden insbesondere Daten zur Person, zur Immatri-
+
+kulation, zum Studienfach, zum Studienverlauf, zu Prüfungsergebnissen, Studienleistungen (credits), Diplomen und akademischen Titeln, zu Stipendien und bezahlten Gebühren sowie zu Disziplinar- und anderen Verwaltungsverfahren bearbeitet.
+4 Die Daten können ausschliesslich elektronisch verwaltet werden. In diesem Fall
+
+werden Dokumente in Papierform nach deren Eingabe in das Informationssystem
+zurückgegeben oder vernichtet.
+5 Die in den Informationssystemen enthaltenen Daten können, soweit es zur Erfül-
+
+lung der unter Absatz 2 genannten Aufgaben notwendig ist, durch ein Abrufverfahren bekannt gegeben werden. Die Bekanntgabe besonders schützenswerter Daten
+und von Persönlichkeitsprofilen durch ein Abrufverfahren ist nur an die für die
+Studienadministration zuständigen Stellen innerhalb jeder ETH gestattet.
+6 Die ETH erlassen Ausführungsbestimmungen über:
+
+18
+
+a.
+
+die in den Informationssystemen enthaltenen Daten;
+
+b.
+
+die Bearbeitung der Daten, insbesondere die Beschaffung, Aufbewahrung,
+Bekanntgabe, Archivierung und Vernichtung;
+
+c.
+
+die Nutzung der Daten;
+
+d.
+
+die Berechtigungen zur Datenbearbeitung;
+
+e.
+
+die Zugriffsberechtigungen innerhalb der ETH;
+
+f.
+
+die Bekanntgabe von nicht besonders schützenswerten Daten aus den Informationssystemen an Organisationen und Personen ausserhalb der ETH im
+Abrufverfahren.
+
+414.110
+
+ETH-Gesetz
+
+7. Kapitel: Rechtsschutz und Strafbestimmungen58
+Art. 3759
 
 Rechtsschutz
 
@@ -1067,11 +1382,11 @@ Instanz verfügt haben. Die Hochschulversammlungen sind zur Beschwerde gegen
 Verfügungen über Gegenstände der Mitwirkung berechtigt.
 3 Gegen Verfügungen der ETH und der Forschungsanstalten kann bei der ETH-
 
-Beschwerdekommission Beschwerde geführt werden. Ausgenommen sind Verfügungen, die sich auf das Verantwortlichkeitsgesetz vom 14. März 195853 stützen.54
+Beschwerdekommission Beschwerde geführt werden. Ausgenommen sind Verfügungen, die sich auf das Verantwortlichkeitsgesetz vom 14. März 195860 stützen.61
 4 Mit der Beschwerde gegen Verfügungen über das Ergebnis von Prüfungen und
 
 Promotionen kann die Unangemessenheit nicht gerügt werden.
-Art. 37a55
+Art. 37a62
 
 ETH-Beschwerdekommission
 
@@ -1087,12 +1402,26 @@ eigenes Sekretariat.
 
 keit des Präsidenten in dringlichen Fällen und in Fällen von untergeordneter Bedeutung
 sowie die Bildung von Kammern mit selbstständiger Entscheidungsbefugnis.
+Art. 38
 
-51
-52
-53
-54
-55
+Schutz der ETH-Titel
+
+1 Mit Busse wird bestraft, wer:63
+
+58
+59
+60
+61
+62
+63
+
+a.
+
+sich als Dozent einer ETH ausgibt, ohne dass er dazu ernannt worden ist;
+
+b.
+
+einen ETH-Titel führt, ohne dass er ihm verliehen worden ist;
 
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
@@ -1103,38 +1432,26 @@ Fassung gemäss Ziff. II des BG vom 25. Sept. 2009, in Kraft seit 1. März 2010
 (AS 2010 651; BBl 2009 469).
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 
-15
+19
 
 414.110
-Art. 38
+c.
 
 Hochschule
-
-Schutz der ETH-Titel
-
-1 Mit Busse wird bestraft, wer:56
-
-a.
-
-sich als Dozent einer ETH ausgibt, ohne dass er dazu ernannt worden ist;
-
-b.
-
-einen ETH-Titel führt, ohne dass er ihm verliehen worden ist;
-
-c.
 
 einen Titel verwendet, der den Eindruck erweckt, er sei ihm von einer ETH
 verliehen worden.
 
 2 Die Strafverfolgung ist Sache der Kantone.
 
-8. Kapitel:57 Schlussbestimmungen
-1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen58
+8. Kapitel:64 Schlussbestimmungen
+1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen65
 Art. 39
 
-…59
+…66
 
 1 Der Bundesrat übt die Oberaufsicht über die ETH und die Forschungsanstalten aus.
 2 Er erlässt die Ausführungsvorschriften. Er kann die Regelung von Einzelheiten an
@@ -1148,30 +1465,33 @@ Verträge abschliessen.
 rechtlicher Verträge den ETH-Rat an. Vor dem Erlass dienstrechtlicher Vorschriften
 sind die Personalverbände anzuhören.
 
-2. Abschnitt: Änderung bisherigen Rechts60
+2. Abschnitt: Änderung bisherigen Rechts67
 Art. 40
 
-Aufhebung und Änderung bisherigen Rechts61
+Aufhebung und Änderung bisherigen Rechts68
 
 1 Es werden aufgehoben:
 
+64
+65
+66
+67
+68
+69
+70
+
+20
+
 1.
 
-56
-57
-58
-59
-60
-61
-62
-
-16
-
-Das Bundesgesetz vom 7. Februar 185462 betreffend die Errichtung einer
+Das Bundesgesetz vom 7. Februar 185469 betreffend die Errichtung einer
 eidgenössischen polytechnischen Schule.
 
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+2.
+
+Das Bundesgesetz vom 11. Dezember 196470 über die Zuständigkeit zur
+Festsetzung der Leistungen des Bundes an ehemalige Professoren der Eidgenössischen Technischen Hochschulen und an ihre Hinterbliebenen.
+
 Ursprünglich 6. Kap.
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
@@ -1182,26 +1502,22 @@ Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
 [BS 4 103; AS 1959 535, 1970 1089 Art. 17; 1979 114 Art. 70]
+[AS 1965 417]
 
 414.110
 
 ETH-Gesetz
 
-2.
-
-Das Bundesgesetz vom 11. Dezember 196463 über die Zuständigkeit zur
-Festsetzung der Leistungen des Bundes an ehemalige Professoren der Eidgenössischen Technischen Hochschulen und an ihre Hinterbliebenen.
-
 3.
 
-Die Bundesbeschlüsse vom 24. Juni 197064, vom 20. Juni 197565, vom
-21. März 198066 und vom 26. Juni 198567 über die Eidgenössischen Technischen Hochschulen (Übergangsregelung).
+Die Bundesbeschlüsse vom 24. Juni 197071, vom 20. Juni 197572, vom
+21. März 198073 und vom 26. Juni 198574 über die Eidgenössischen Technischen Hochschulen (Übergangsregelung).
 
 2 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…68
+…75
 
-3. Abschnitt:69
+3. Abschnitt:76
 Übergangsbestimmungen zur Änderung vom 21. März 2003
 Art. 40a
 
@@ -1235,16 +1551,20 @@ Art. 40c
 
 Der Bundesrat bezeichnet auf dem Verordnungsweg den Zeitpunkt, an dem die
 Mobilien auf die ETH und Forschungsanstalten zu Eigentum übergehen.
+Art. 40d
 
-63
-64
-65
-66
-67
-68
-69
+Übergangsbestimmungen zum Rechtsschutz
 
-[AS 1965 417]
+1 Der ETH-Rat erlässt innert eines Jahres seit Inkrafttreten dieses Gesetzes die Ge-
+
+schäftsordnung der ETH-Beschwerdekommission.
+71
+72
+73
+74
+75
+76
+
 [AS 1970 1089, 1975 1759, 1980 886, 1991 2276]
 [AS 1975 1759]
 [AS 1980 886]
@@ -1253,18 +1573,12 @@ Die Änderungen können unter AS 2003 4265 konsultiert werden.
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
 
-17
+21
 
 414.110
-Art. 40d
 
 Hochschule
 
-Übergangsbestimmungen zum Rechtsschutz
-
-1 Der ETH-Rat erlässt innert eines Jahres seit Inkrafttreten dieses Gesetzes die Ge-
-
-schäftsordnung der ETH-Beschwerdekommission.
 2 Bis zum Inkrafttreten der Geschäftsordnung bleibt für Beschwerden nach Arti-
 
 kel 37 Absatz 1 der ETH-Rat zuständig.
@@ -1272,14 +1586,14 @@ kel 37 Absatz 1 der ETH-Rat zuständig.
 
 Beschwerden in die Zuständigkeit der ETH-Beschwerdekommission über.
 
-3a. Abschnitt:70
+3a. Abschnitt:77
 Übergangsbestimmungen zur Änderung vom 5. Oktober 2007
 Art. 40e
 Artikel 17a gilt für alle externen Lehraufträge, die ab Inkrafttreten der Änderung
-dieses Gesetzes vom 5. Oktober 200771 erteilt werden. Alle im Zeitpunkt des Inkrafttretens bestehenden externen Lehrauftragsverhältnisse müssen spätestens für das
+dieses Gesetzes vom 5. Oktober 200778 erteilt werden. Alle im Zeitpunkt des Inkrafttretens bestehenden externen Lehrauftragsverhältnisse müssen spätestens für das
 darauf folgende Semester angepasst werden.
 
-3b. Abschnitt:72 Übergangsbestimmungen für das Jahr 2012
+3b. Abschnitt:79 Übergangsbestimmungen für das Jahr 2012
 Art. 40f
 
 Zahlungsrahmen nach Artikel 34b
@@ -1304,12 +1618,18 @@ verlängert und gilt auch für 2012.
 
 stalten gestützt auf Artikel 33a abgeschlossenen Zielvereinbarungen gelten auch für
 das Jahr 2012. Der ETH-Rat kann sie ergänzen.
+Art. 40h
 
-70
-71
-72
+Wahl des ETH-Rates nach Artikel 24
 
-18
+Der Bundesrat wählt in Abweichung von Artikel 24 Absatz 1 die Mitglieder des
+ETH-Rates auf den 1. Januar 2012 für eine fünfjährige Periode.
+
+77
+78
+79
+
+22
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Aug. 2008
 (AS 2008 431; BBl 2007 1223).
@@ -1321,37 +1641,40 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 15. Nov. 2011
 
 ETH-Gesetz
 
-Art. 40h
+3c. Abschnitt:80
+Übergangsbestimmung zur Änderung vom 14. Dezember 2012
+Art. 40i
+Laufende Amtsperioden der übrigen Mitglieder der Schulleitungen (Art. 28 Abs. 4)
+enden mit der Ausstellung des neuen Arbeitsvertrages, spätestens aber ein Jahr nach
+Inkrafttreten des geänderten Artikels 28.
 
-Wahl des ETH-Rates nach Artikel 24
-
-Der Bundesrat wählt in Abweichung von Artikel 24 Absatz 1 die Mitglieder des
-ETH-Rates auf den 1. Januar 2012 für eine fünfjährige Periode.
-
-4. Abschnitt: Referendum und Inkrafttreten73
+4. Abschnitt: Referendum und Inkrafttreten81
 Art. 41
 
-…74
+…82
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 199375
+Datum des Inkrafttretens: 1. Februar 199383
 
-73
-74
-75
+80
+81
+82
+83
 
+Eingefügt durch Anhang Ziff. 2 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
 Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4265; BBl 2002 3465).
 BRB vom 13. Jan. 1993
 
-19
+23
 
 414.110
 
-20
+24
 
 Hochschule
