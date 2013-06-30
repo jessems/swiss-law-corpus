@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite (OCEl-PCPP)"
 short: "OCEl-PCPP"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20110101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,15 @@ en matière de poursuite pour dettes et de faillite
 
 272.1
 
-du 18 juin 2010 (Etat le 1er janvier 2011)
+(OCEl-PCPP)1
+du 18 juin 2010 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 130, al. 2, 139, al. 2, et 400, al. 1, du code de procédure civile
-du 19 décembre 2008 (CPC)1,
+du 19 décembre 2008 (CPC)2,
 vu les art. 15, al. 2, 33a, al. 2, et 34, al. 2, de la loi fédérale du 11 avril 1889
-sur la poursuite pour dettes et la faillite (LP)2,
-vu les art. 110, al. 2, et 445 du code de procédure pénale du 5 octobre 2007 (CPP)3,
+sur la poursuite pour dettes et la faillite (LP)3,
+vu les art. 110, al. 2, et 445 du code de procédure pénale du 5 octobre 2007 (CPP)4,
 arrête:
 
 Section 1
@@ -49,7 +50,7 @@ Peut être reconnue toute plateforme de messagerie sécurisée qui:
 a.
 
 utilise pour la signature et le chiffrement des clés basées sur des certificats
-délivrés par un fournisseur de services de certification reconnu conformément à la loi du 19 décembre 2003 sur la signature électronique4 (fournisseur
+délivrés par un fournisseur de services de certification reconnu conformément à la loi du 19 décembre 2003 sur la signature électronique5 (fournisseur
 reconnu);
 
 b.
@@ -57,20 +58,19 @@ b.
 délivre sans délai une quittance lors du dépôt d’écrits sur la plateforme et
 lors de leur remise au destinataire avec indication du moment de la réception
 des écrits ou de leur remise par la plateforme; cette quittance et le moment
-de la réception des écrits ou de leur remise, attestée par un horodateur synchronisé doivent être munies d’une signature électronique basée sur un certificat émanant d’un fournisseur reconnu;
-
-c.
-
-établit quels documents ont été transmis;
+de la réception des écrits ou de leur remise, attestée par un horodateur syn-
 
 RO 2010 3105
 1
-RS 272
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1535).
 2
-RS 281.1
+RS 272
 3
-RS 312.0
+RS 281.1
 4
+RS 312.0
+5
 RS 943.03
 
 1
@@ -78,6 +78,11 @@ RS 943.03
 272.1
 
 Procédure civile
+
+chronisé doivent être munies d’une signature électronique basée sur un certificat émanant d’un fournisseur reconnu;
+c.
+
+établit quels documents ont été transmis;
 
 d.
 
@@ -105,10 +110,10 @@ Art. 3
 
 Procédure de reconnaissance
 
-1 Le Département fédéral des finances (DFF) statue sur les demandes de reconnais-
+1 Le Département fédéral de justice et police (DFJP) statue sur les demandes de
 
-sance. Il peut régler les modalités de la procédure de reconnaissance et notamment
-définir:
+reconnaissance. Il peut régler les modalités de la procédure de reconnaissance et
+notamment définir:6
 a.
 
 les exigences à remplir sous l’angle fonctionnel et opérationnel;
@@ -127,7 +132,7 @@ les informations à joindre à la demande.
 conditions énumérées à l’art. 2 ne sont plus remplies.
 3 L’émolument dû pour la décision est calculé en fonction du temps consacré; le tarif
 
-horaire s’élève à 250 francs. Au demeurant, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments5 sont applicables.
+horaire s’élève à 250 francs. Au demeurant, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments7 sont applicables.
 
 Section 2
 
@@ -140,10 +145,13 @@ Ecrits
 Les écrits peuvent être communiqués à une autorité à l’adresse de cette dernière sur
 la plateforme reconnue qu’elle utilise.
 
-5
+6
+7
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1535).
 RS 172.041.1
 
 Communication électronique dans le cadre de procédures civiles et pénales
@@ -181,10 +189,10 @@ Art. 6
 Format
 
 1 Les parties communiquent leurs écrits et les pièces annexées dans le format PDF.
-2 Le Département fédéral de justice et police (DFJP) peut, par voie d’ordonnance,
+2 Le DFJP peut, par voie d’ordonnance, autoriser les parties à communiquer les
 
-autoriser les parties à communiquer sous une forme structurée les données afférentes
-à la procédure et l’écrit s’y rapportant, sous une forme structurée. Il fixe les spécifications techniques et le format des données.
+données afférentes à la procédure et l’écrit s’y rapportant, sous une forme structurée.
+Il fixe les spécifications techniques et le format des données.8
 Art. 7
 
 Signature
@@ -215,8 +223,11 @@ faire enregistrer sur une plateforme reconnue.
 2 Les parties qui se sont fait enregistrer sur la plateforme peuvent recevoir les com-
 
 munications par voie électronique, à condition qu’elles aient accepté cette forme de
-notification dans la procédure en cause ou, de manière générale, dans le cadre de
-l’ensemble des procédures se déroulant devant une autorité déterminée.
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1535).
 
 3
 
@@ -224,6 +235,8 @@ l’ensemble des procédures se déroulant devant une autorité déterminée.
 
 Procédure civile
 
+notification dans la procédure en cause ou, de manière générale, dans le cadre de
+l’ensemble des procédures se déroulant devant une autorité déterminée.
 3 Toute personne qui est régulièrement partie à une procédure devant une autorité
 
 déterminée ou qui représente régulièrement des parties devant elle peut demander à
@@ -285,16 +298,16 @@ b.
 
 l’identité du signataire;
 
+Communication électronique dans le cadre de procédures civiles et pénales
+et de procédures en matière de poursuite pour dettes et de faillite
+
+272.1
+
 c.
 
 la validité et la qualité de la signature électronique, y compris celles d’éventuels attributs ayant une portée juridique;
 
-Communication électronique dans le cadre de procédures civiles et pénales
-et de procédures en matière de poursuite pour dettes et de faillite
-
 d.
-
-272.1
 
 la date et l’heure de la signature électronique, y compris la qualité de ces
 informations.
@@ -326,22 +339,26 @@ Section 6
 
 Dispositions finales
 
-Art. 15
+Art. 159
 
 Disposition transitoire
 
-1 Sur demande, le DFF peut, jusqu’au 31 décembre 2013, reconnaître provisoirement
+1 Sur demande, le DFJP peut reconnaître provisoirement une plateforme si, après un
 
-une plateforme si, après un examen sommaire, il ressort de la demande qu’elle
-remplit probablement les conditions énoncées à l’art. 2.
-2 La reconnaissance provisoire est valable jusqu’à la décision définitive, mais pour
+examen sommaire, il ressort de la demande qu’elle remplit probablement les conditions énoncées à l’art. 2.
+2 Les reconnaissances provisoires au sens de l’al. 1 et de l’ancien droit sont valables
 
-deux ans au maximum.
+jusqu’à la décision définitive, mais jusqu’au 31 décembre 2015 au plus tard.
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
+
+9
+
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1535).
 
 5
 
