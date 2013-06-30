@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG)"
 short: "FINMAG"
 lang: "de"
-version: "2012-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20121220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20121220-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 956.1
 
 (Finanzmarktaufsichtsgesetz, FINMAG)
-vom 22. Juni 2007 (Stand am 20. Dezember 2012)
+vom 22. Juni 2007 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 und 98 der Bundesverfassung1,
@@ -346,19 +346,27 @@ Revisionsstelle
 
 Die Eidgenössische Finanzkontrolle ist die externe Revisionsstelle und erstattet dem
 Verwaltungsrat und dem Bundesrat über das Ergebnis ihrer Prüfung Bericht.
-Art. 13
+Art. 1312
 
 Personal
 
 1 Die FINMA stellt ihr Personal öffentlich-rechtlich an.
-2 Der Verwaltungsrat regelt das Anstellungsverhältnis in einer Verordnung. Diese
-
-enthält namentlich Vorschriften über Entlöhnung, Nebenleistungen, Arbeitszeit,
-Treuepflicht und Kündigung. Sie bedarf der Genehmigung des Bundesrates.
-3 Artikel 6a des Bundespersonalgesetzes vom 24. März 200012 gilt sinngemäss.
-4 Die berufliche Vorsorge des Personals richtet sich nach der Gesetzgebung über die
+2 Artikel 6a des Bundespersonalgesetzes vom 24. März 200013 gilt sinngemäss.
+3 Die berufliche Vorsorge des Personals richtet sich nach der Gesetzgebung über die
 
 Pensionskasse des Bundes.
+4 Der Verwaltungsrat regelt in einer Verordnung:
+
+a.
+
+das Arbeitsverhältnis des Personals, insbesondere Entlöhnung, Nebenleistungen, Arbeitszeit, Treuepflicht und Kündigung;
+
+b.
+
+die Zusammensetzung, das Wahlverfahren und die Organisation des paritätischen Organs des Vorsorgewerks der FINMA.
+
+5 Er unterbreitet die Verordnung dem Bundesrat zur Genehmigung.
+
 Art. 14
 
 Amtsgeheimnis
@@ -379,16 +387,11 @@ Aufgaben beziehen.
 suchungsbeauftragte, Sanierungsbeauftragte, Liquidatoren, Sachwalter, beigezogene
 Dritte).
 
-2. Abschnitt: Finanzierung und Finanzhaushalt
-Art. 15
-
-Finanzierung
-
-1 Die FINMA erhebt Gebühren für Aufsichtsverfahren im Einzelfall und für Dienst-
-
-leistungen. Zudem erhebt sie von den Beaufsichtigten jährlich pro Aufsichtsbereich
 12
+13
 
+Fassung gemäss Anhang Ziff. 4 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
 SR 172.220.1
 
 5
@@ -397,32 +400,40 @@ SR 172.220.1
 
 Finanzmarktaufsicht
 
+2. Abschnitt: Finanzierung und Finanzhaushalt
+Art. 15
+
+Finanzierung
+
+1 Die FINMA erhebt Gebühren für Aufsichtsverfahren im Einzelfall und für Dienst-
+
+leistungen. Zudem erhebt sie von den Beaufsichtigten jährlich pro Aufsichtsbereich
 eine Aufsichtsabgabe für die Kosten der FINMA, die durch die Gebühren nicht
 gedeckt sind.
 2 Die Aufsichtsabgabe wird nach folgenden Kriterien bemessen:
 
 a.
 
-Für die Beaufsichtigten nach dem Bankengesetz vom 8. November 193413,
-dem Börsengesetz vom 24. März 199514 und dem Pfandbriefgesetz vom
-25. Juni 193015 sind Bilanzsumme und Effektenumsatz massgebend.
+Für die Beaufsichtigten nach dem Bankengesetz vom 8. November 193414,
+dem Börsengesetz vom 24. März 199515 und dem Pfandbriefgesetz vom
+25. Juni 193016 sind Bilanzsumme und Effektenumsatz massgebend.
 
 b.
 
 Für die Beaufsichtigten nach dem Kollektivanlagengesetz vom 23. Juni
-200616 sind die Höhe des verwalteten Vermögens, der Bruttoertrag und die
+200617 sind die Höhe des verwalteten Vermögens, der Bruttoertrag und die
 Betriebsgrösse massgebend.
 
 c.
 
 Für ein Versicherungsunternehmen nach dem Versicherungsaufsichtsgesetz
-vom 17. Dezember 200417 ist sein Anteil an den gesamten Prämieneinnahmen aller Versicherungsunternehmen massgebend; für Versicherungsvermittlerinnen und -vermittler nach Artikel 43 Absatz 1 des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004 sind ihre Anzahl und die
+vom 17. Dezember 200418 ist sein Anteil an den gesamten Prämieneinnahmen aller Versicherungsunternehmen massgebend; für Versicherungsvermittlerinnen und -vermittler nach Artikel 43 Absatz 1 des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004 sind ihre Anzahl und die
 Betriebsgrösse massgebend.
 
 d.
 
 Für die Selbstregulierungsorganisationen nach dem Geldwäschereigesetz
-vom 10. Oktober 199718 sind Bruttoertrag und Anzahl Mitglieder massgebend; für die der FINMA direkt unterstellten Finanzintermediäre nach Artikel 2 Absatz 3 des Geldwäschereigesetzes vom 10. Oktober 1997 sind
+vom 10. Oktober 199719 sind Bruttoertrag und Anzahl Mitglieder massgebend; für die der FINMA direkt unterstellten Finanzintermediäre nach Artikel 2 Absatz 3 des Geldwäschereigesetzes vom 10. Oktober 1997 sind
 Bruttoertrag und Betriebsgrösse massgebend.
 
 e.
@@ -434,6 +445,15 @@ Prüfung von Beaufsichtigten erzielten Honorare massgebend.
 
 und eine variable Zusatzabgabe vorsehen.
 4 Er regelt die Einzelheiten, namentlich:
+
+14
+15
+16
+17
+18
+19
+
+6
 
 a.
 
@@ -447,21 +467,6 @@ c.
 
 die Aufteilung der durch die Aufsichtsabgabe zu finanzierenden Kosten unter den Aufsichtsbereichen.
 
-Art. 16
-
-Reserven
-
-Die FINMA bildet innert angemessener Frist für die Ausübung ihrer Aufsichtstätigkeit Reserven im Umfang eines Jahresbudgets.
-
-13
-14
-15
-16
-17
-18
-
-6
-
 SR 952.0
 SR 954.1
 SR 211.423.4
@@ -471,9 +476,14 @@ SR 955.0
 
 Finanzmarktaufsichtsgesetz
 
-Art. 17
+Art. 16
 
 956.1
+
+Reserven
+
+Die FINMA bildet innert angemessener Frist für die Ausübung ihrer Aufsichtstätigkeit Reserven im Umfang eines Jahresbudgets.
+Art. 17
 
 Tresorerie
 
@@ -510,8 +520,8 @@ Verantwortlichkeit
 
 Verantwortlichkeit der FINMA, ihrer Organe, ihres Personals sowie der
 von der FINMA Beauftragten richtet sich unter Vorbehalt von Absatz 2 nach dem
-Verantwortlichkeitsgesetz vom 14. März 195819. Die Verantwortlichkeit der privatrechtlich eingesetzten Prüfgesellschaften richtet sich nach den Bestimmungen des
-Aktienrechts (Obligationenrecht20 Art. 752–760).
+Verantwortlichkeitsgesetz vom 14. März 195820. Die Verantwortlichkeit der privatrechtlich eingesetzten Prüfgesellschaften richtet sich nach den Bestimmungen des
+Aktienrechts (Obligationenrecht21 Art. 752–760).
 2 Die FINMA und die von ihr Beauftragten haften nur, wenn:
 
 a.
@@ -531,21 +541,11 @@ Steuerbefreiung
 meinden befreit.
 2 Vorbehalten bleibt das Bundesrecht über:
 
-19
-20
-
 a.
+20
+21
 
 die Mehrwertsteuer;
-
-b.
-
-die Verrechnungssteuer;
-
-c.
-
-die Stempelabgaben.
-
 SR 170.32
 SR 220
 
@@ -554,6 +554,14 @@ SR 220
 956.1
 
 Finanzmarktaufsicht
+
+b.
+
+die Verrechnungssteuer;
+
+c.
+
+die Stempelabgaben.
 
 3. Abschnitt: Unabhängigkeit und Aufsicht
 Art. 21
@@ -645,7 +653,7 @@ Zulassungsvoraussetzungen
 
 a.
 
-nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200521 beaufsichtigt
+nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200522 beaufsichtigt
 ist;
 
 b.
@@ -679,7 +687,7 @@ Berichterstattung und Massnahmen
 
 Beaufsichtigten sowie der FINMA Bericht über ihre Prüfungen.
 
-21
+22
 
 SR 221.302
 
@@ -790,7 +798,7 @@ aufsichtsrechtlicher Bestimmungen einen Verlust vermieden hat.
 
 unverhältnismässigem Aufwand ermitteln, so kann die FINMA ihn schätzen.
 4 Das Recht zur Einziehung verjährt nach sieben Jahren.
-5 Die strafrechtliche Einziehung nach den Artikeln 70–72 des Strafgesetzbuches22
+5 Die strafrechtliche Einziehung nach den Artikeln 70–72 des Strafgesetzbuches23
 
 geht der Einziehung nach dieser Bestimmung vor.
 6 Die eingezogenen Vermögenswerte gehen an den Bund, soweit sie nicht Geschä-
@@ -809,7 +817,7 @@ abzuklären oder von ihr angeordnete aufsichtsrechtliche Massnahmen umzusetzen
 
 suchungsbeauftragten. Sie legt fest, in welchem Umfang die oder der Untersuchungsbeauftragte an Stelle der Organe der Beaufsichtigten handeln darf.
 
-22
+23
 
 SR 311.0
 
@@ -926,7 +934,7 @@ den weitergeleitet werden sollen und die Rechtshilfe in Strafsachen ausgeschloss
 wäre. Sie entscheidet im Einvernehmen mit dem Bundesamt für Justiz.
 4 Betreffen die von der FINMA zu übermittelnden Informationen einzelne Kunden,
 
-so ist das Bundesgesetz vom 20. Dezember 196823 über das Verwaltungsverfahren
+so ist das Bundesgesetz vom 20. Dezember 196824 über das Verwaltungsverfahren
 anwendbar.
 Art. 43
 
@@ -936,7 +944,7 @@ Grenzüberschreitende Prüfungen
 
 ausländischen Niederlassungen von Beaufsichtigten, für deren konsolidierte Aufsicht sie im Rahmen der Herkunftslandkontrolle verantwortlich ist, selber vornehmen oder durch Prüfgesellschaften oder beigezogene Dritte vornehmen lassen.
 
-23
+24
 
 SR 172.021
 
@@ -1103,7 +1111,7 @@ Widerhandlungen in Geschäftsbetrieben
 
 Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer
 Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden (Art. 7 des
-BG vom 22. März 197424 über das Verwaltungsstrafrecht), wenn:
+BG vom 22. März 197425 über das Verwaltungsstrafrecht), wenn:
 a.
 
 die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom
@@ -1120,7 +1128,7 @@ Zuständigkeit
 
 1 Für die Widerhandlungen gegen die Strafbestimmungen dieses Gesetzes oder der
 
-Finanzmarktgesetze ist das Bundesgesetz vom 22. März 197425 über das Verwaltungsstrafrecht anwendbar, soweit das vorliegende Gesetz oder die Finanzmarktgesetze nichts anderes bestimmen. Verfolgende und urteilende Behörde ist das
+Finanzmarktgesetze ist das Bundesgesetz vom 22. März 197426 über das Verwaltungsstrafrecht anwendbar, soweit das vorliegende Gesetz oder die Finanzmarktgesetze nichts anderes bestimmen. Verfolgende und urteilende Behörde ist das
 Eidgenössische Finanzdepartement.
 2 Ist
 
@@ -1141,8 +1149,8 @@ Vereinigung der Strafverfolgung
 
 departements als auch der Bundesgerichtsbarkeit oder der kantonalen Gerichtsbarkeit gegeben, so kann das Eidgenössische Finanzdepartement die Vereinigung der
 Strafverfolgung in der Hand der bereits mit der Sache befassten Strafverfolgungsbehörde anordnen, sofern ein enger Sachzusammenhang besteht, die Sache noch
-24
 25
+26
 
 16
 
@@ -1171,7 +1179,7 @@ Art. 53
 Verwaltungsverfahren
 
 Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom
-20. Dezember 196826 über das Verwaltungsverfahren.
+20. Dezember 196827 über das Verwaltungsverfahren.
 Art. 54
 
 Rechtsschutz
@@ -1198,7 +1206,7 @@ Vollzug
 
 Die FINMA ist zuständig für den Vollzug dieses Gesetzes und der Finanzmarktgesetze.
 
-26
+27
 
 SR 172.021
 
@@ -1279,14 +1287,14 @@ Art. 61
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:27
+Datum des Inkrafttretens:28
 Artikel 4, 7, 8, 9 Absatz 1 Buchstaben a–e und g–j sowie Absätze 2–5, Art. 10–14, 17–20,
 21 Absätze 3 und 4, 53–55, 58 Absatz 2 zweiter Satz, 59 Absätze 2–4; Anhang: Ziffer 4
 (Verwaltungsgerichtsgesetz): Gliederungstitel vor Artikel 31 und 33 Buchstabe b:
 1. Februar 2008
 Übrige Bestimmungen: 1. Januar 2009
 
-27
+28
 
 AS 2008 5205
 
@@ -1301,9 +1309,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…28
+…29
 
-28
+29
 
 20
 
