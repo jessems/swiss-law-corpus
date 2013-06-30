@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.142"
 title: "Verordnung über die Prüfung der Kandidatinnen und Kandidaten für den Dienst in der christkatholischen Landeskirche des Kantons Bern"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118063/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/118072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21451"
 format: "pdf"
 ---
@@ -158,22 +158,22 @@ Les conditions d'admission au stage, son contenu, son accomplissement et les cri
 réglementés par les dispositions de l'Eglise catholique chrétienne de la Suisse.
 Art. 9
 Durée du stage
-1 Le stage dure au moins douze mois. Il doit en principe être effectué dans deux paroisses ou plus de
+1 Le stage dure au moins douze mois. Il doit être effectué dans une ou plusieurs paroisses de l'Eglise
 
-l’Eglise catholique chrétienne de la Suisse. [Teneur du 21. 10. 2009]
+catholique chrétienne de la Suisse. [Teneur du 24. 4. 2013]
 2 Le stage doit être effectué en règle générale à temps complet. Dans des cas particuliers, l'organe
 
 ecclésial compétent pour les stages peut admettre une réglementation dérogatoire.
-3 Les interruptions de stage de plus de cinq semaines au total pour cause de grossesse, de service
+3 Les interruptions de stage de plus de deux semaines au total pour cause de congé de maternité, de
 
-militaire, de service civil, de service dans la protection civile, de vacances, de maladie ou pour d’autres
-motifs ne sont pas prises en compte dans la durée prescrite à l’alinéa 1. [Teneur du 21. 10. 2009]
+service militaire, de service civil, de service dans la protection civile, de maladie ou pour d'autres motifs ne
+sont pas prises en compte dans la durée prescrite à l'alinéa 1. [Teneur du 24. 4. 2013]
 5. Examen d'Etat
 Art. 10
 Déroulement et structure de l'examen
-1 L'examen d'Etat a lieu deux fois par année. Il est composé d'épreuves écrites et orales ainsi que de
+1 L'examen d'Etat a lieu au moins une fois par année. Il est composé d'épreuves écrites et orales ainsi
 
-l'accomplissement d'actes pastoraux.
+que de l'accomplissement d'actes pastoraux. [Teneur du 24. 4. 2013]
 2 La commission d'examen établit le programme de l'examen et le rend public au moins quatre semaines
 
 avant le début des épreuves.
@@ -297,8 +297,8 @@ dimension homilétique, portant sur la genèse de la prédication,
 
 b
 
-une leçon d'instruction religieuse sanctionnée par l'appréciation suffisante au moins ainsi qu'un
-commentaire didactique écrit comportant une esquisse du déroulement de la leçon.
+une leçon d'instruction religieuse ainsi qu'un commentaire didactique écrit comportant une
+esquisse du déroulement de la leçon. [Teneur du 24. 4. 2013]
 
 Art. 20
 Durée
@@ -308,11 +308,10 @@ Durée
 
 des bases légales importantes pour le ministère pastoral 15 minutes. L'exposé de théologie catholique
 chrétienne, au sens de l'article 18, alinéa 2, dure 45 minutes.
-Art. 21
+Art. 21 [Teneur du 24. 4. 2013]
 Résultats
 Le candidat ou la candidate a réussi l'examen lorsque la moyenne des notes dans les différentes
-épreuves, actes pastoraux compris, est de 4,0 au minimum et qu'il ou elle n'a pas obtenu plus de deux
-notes insuffisantes. Les actes pastoraux doivent eux aussi obtenir la note minimale de 4,0.
+épreuves est de 4,0 au minimum et qu'il ou elle n'a pas obtenu plus d'une note insuffisante.
 7. Emoluments
 Art. 22
 1 L'émolument dû pour l'examen d'Etat est de 700 [Teneur du 9. 11. 2011] francs.
@@ -368,8 +367,8 @@ Abrogation d'un acte législatif
 L'ordonnance du 14 février 1990 concernant la formation et les examens des candidats et des candidates
 au ministère de l'Eglise nationale catholique chrétienne du canton de Berne (RSB 414.142) est abrogée.
 Art. 26
-
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er mars 2003.
 Berne, le 29 janvier 2003
 Au nom du Conseil-exécutif,
@@ -384,3 +383,5 @@ ROB 09–128; en vigueur dès le 1. 1. 2010
 9.11.2011 O
 ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O sur les émoluments; OEmo);
 en vigueur dès le 1. 1. 2012
+24.4.2013 O
+ROB 13–39; en vigueur dès le 1. 7. 2013

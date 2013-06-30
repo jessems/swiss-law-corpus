@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.142"
 title: "Verordnung über die Prüfung der Kandidatinnen und Kandidaten für den Dienst in der christkatholischen Landeskirche des Kantons Bern"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118063/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/118072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21451"
 format: "pdf"
 ---
@@ -161,22 +161,22 @@ Das Lernvikariat wird hinsichtlich Zulassungsbedingungen, Inhalten, Vollzug und 
 Bestehen durch die Bestimmungen der christkatholischen Kirche der Schweiz geregelt.
 Art. 9
 Dauer des Lernvikariates
-1 Das Lernvikariat dauert mindestens zwölf Monate. Es ist in der Regel in zwei oder mehr Kirchgemeinden
+1 Das Lernvikariat dauert mindestens zwölf Monate. Es ist in einer oder mehreren Kirchgemeinden der
 
-der christkatholischen Kirche der Schweiz zu absolvieren. [Fassung vom 21. 10. 2009]
+christkatholischen Kirche der Schweiz zu absolvieren. [Fassung vom 24. 4. 2013]
 2 Das Lernvikariat hat in der Regel vollzeitlich zu erfolgen. In besonderen Fällen kann das für das
 
 Lernvikariat zuständige kirchliche Organ eine abweichende Regelung bewilligen.
-3 Unterbrechungen des Lernvikariats wegen Schwangerschaft, Militär-, Zivilschutz- oder Zivildienst,
+3 Unterbrechungen des Lernvikariats wegen Mutterschaftsurlaub, Militär-, Zivilschutz- oder Zivildienst,
 
-Ferien, Krankheit oder aus andern Gründen von insgesamt mehr als fünf Wochen pro Jahr werden nicht
-an die in Absatz 1 vorgeschriebene Dauer angerechnet. [Fassung vom 21. 10. 2009]
+Krankheit oder aus anderen Gründen von insgesamt mehr als zwei Wochen werden nicht an die in Absatz
+1 vorgeschriebene Dauer angerechnet. [Fassung vom 24. 4. 2013]
 5. Staatsexamen
 Art. 10
 Durchführung und Gliederung des Staatsexamens
-1 Das Staatsexamen findet halbjährlich einmal statt. Es besteht aus schriftlichen und mündlichen
+1 Das Staatsexamen findet mindestens einmal pro Jahr statt. Es besteht aus schriftlichen und mündlichen
 
-Prüfungen sowie aus Praxisvollzügen.
+Prüfungen sowie aus Praxisvollzügen. [Fassung vom 24. 4. 2013]
 2 Die Prüfungskommission legt das Prüfungsprogramm fest und gibt dieses mindestens vier Wochen vor
 
 Prüfungsbeginn bekannt.
@@ -283,8 +283,8 @@ homiletisch reflektierten Kommentars zur Genese der Predigt,
 
 b
 
-eine mindestens als genügend bewertete Unterrichtslektion einschliesslich eines schriftlichen
-didaktischen Kommentars mit einer Skizze des Ablaufs der Lektion.
+eine Unterrichtslektion einschliesslich eines schriftlichen didaktischen Kommentars mit einer
+Skizze des Ablaufs der Lektion. [Fassung vom 24. 4. 2013]
 
 Art. 20
 
@@ -294,11 +294,10 @@ Dauer
 
 die Grundzüge der für das Pfarramt relevanten rechtlichen Grundlagen 15 Minuten und das Kolloquium in
 christkatholischer Theologie gemäss Artikel 18 Absatz 2 45 Minuten.
-Art. 21
+Art. 21 [Fassung vom 24. 4. 2013]
 Ergebnis
-Die Prüfung ist bestanden, wenn der Notendurchschnitt der einzelnen Prüfungsbestandteile inklusive
-Praxisvollzüge mindestens 4,0 beträgt und nicht mehr als zwei ungenügende Bewertungen vorliegen.
-Dabei müssen auch die Praxisvollzüge mindestens mit Note 4,0 bewertet sein.
+Die Prüfung ist bestanden, wenn der Notendurchschnitt der einzelnen Prüfungsbestandteile mindestens
+4,0 beträgt und nicht mehr als eine ungenügende Bewertung vorliegt.
 7. Gebühren
 Art. 22
 1 Die Gebühr für das Staatsexamen beträgt 700 Franken. [Fassung vom 9. 11. 2011]
@@ -350,8 +349,8 @@ Aufhebung eines Erlasses
 Die Verordnung vom 14. Februar 1990 über die Ausbildung und Prüfung der Kandidatinnen und
 Kandidaten für den Dienst der christkatholischen Landeskirche des Kantons Bern (BSG 414.142) wird
 aufgehoben.
-
 Art. 26
+
 Inkrafttreten
 Diese Verordnung tritt am 1. März 2003 in Kraft.
 Bern, 29. Januar 2003
@@ -366,3 +365,5 @@ BAG 03–23, in Kraft am 1. 3. 2003
 BAG 09–128, in Kraft am 1. 1. 2010
 9.11.2011 V
 über die Gebühren der Kantonsverwaltung, BAG 11–134 (II.), in Kraft am 1. 1. 2012
+24.4.2013 V
+BAG 13–39, in Kraft am 1. 7. 2013
