@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.180"
 title: "Regolamento concernente la formazione continua degli impiegati"
 lang: "it"
-version: "2012-11-30"
-source: "https://www.lexfind.ch/tolv/117243/it"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/117250/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21336"
 format: "pdf"
 ---
@@ -80,8 +80,6 @@ Nota marginale modificata dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 61
 Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
 2
 
-1
-
 a)
 b)
 c)
@@ -133,9 +131,12 @@ c) procedura
 1I congedi pagati sono decisi:
 Art. 10
 a) fino a 5 giorni, dal funzionario dirigente;
-b) fino a 20 giorni, dal Direttore della Divisione;
-c) oltre 20 giorni, dal Consiglio di Stato e per esso dal Centro di formazione e sviluppo su proposta
-del competente Direttore di Divisione, sentiti i rispettivi funzionari dirigenti.
+13
+b) fino a 20 giorni, dal Direttore della Divisione o dal Segretario generale;
+c) oltre 20 giorni, dal Consiglio di Stato e per esso dal Centro di formazione e sviluppo su
+proposta del competente Direttore di Divisione o del Segretario generale, sentiti i rispettivi
+14
+funzionari dirigenti.
 2Copia delle decisioni di autorizzazione va trasmessa al Centro di formazione e sviluppo e alla
 Sezione delle risorse umane.
 3Per corsi particolarmente impegnativi, il funzionario dirigente e il Centro di formazione e sviluppo
@@ -143,11 +144,7 @@ possono richiedere un rapporto scritto sui contenuti e sulla qualità del corso.
 Formazione senza partecipazione
 finanziaria del datore di lavoro
 a) in generale
-1I funzionari dirigenti possono autorizzare la partecipazione a corsi facoltativi di
-Art. 11
-formazione e perfezionamento durante l’orario di lavoro con congedo non pagato se i seguenti
-presupposti sono adempiuti cumulativamente:
-a) esiste un interesse per l’Amministrazione;
+
 7
 
 Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
@@ -160,18 +157,24 @@ Nota marginale modificata dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 61
 Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
 12
 Art. modificato dal R 28.11.2012; in vigore dal 30.11.2012 - BU 2012, 563.
+13
+Lett. modificata dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 296.
+14
+Lett. modificata dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 296.
 8
 
-2
-
-b)
-
-le condizioni di servizio lo permettono, segnatamente per quanto concerne la sostituzione
+1I funzionari dirigenti possono autorizzare la partecipazione a corsi facoltativi di
+Art. 11
+formazione e perfezionamento durante l’orario di lavoro con congedo non pagato se i seguenti
+presupposti sono adempiuti cumulativamente:
+a) esiste un interesse per l’Amministrazione;
+b) le condizioni di servizio lo permettono, segnatamente per quanto concerne la sostituzione
 interna o la supplenza;
 c) l’impiegato dimostra impegno nello svolgimento delle proprie mansioni.
 2Per questi congedi non è riconosciuta alcuna partecipazione alle spese di ogni genere.
+
 b) esami e soggiorni linguistici
-13
+15
 Art. 12
 Per la preparazione e lo svolgimento di esami ai fini dell’ottenimento di diplomi non
 richiesti per l’esercizio della funzione svolta e per i soggiorni linguistici può essere concesso
@@ -180,15 +183,18 @@ c) procedura
 1I congedi non pagati sono decisi:
 Art. 13
 a) fino a 1 mese dal funzionario dirigente;
-b) fino a 3 mesi dal Direttore di Divisione;
+16
+b) fino a 3 mesi dal Direttore di Divisione o dal Segretario generale;
 c) oltre dal Consiglio di Stato, e per esso dal Centro di formazione e sviluppo con il preavviso del
-competente Direttore di Divisione, sentiti i rispettivi funzionari dirigenti.
+competente Direttore di Divisione o del Segretario generale, sentiti i rispettivi funzionari
+17
+dirigenti.
 2Copia delle decisioni di autorizzazione va trasmessa al Centro di formazione e sviluppo, all’Ufficio
 degli stipendi e delle assicurazioni e alla Sezione delle risorse umane.
 Casi particolari
 1La partecipazione a congressi, simposi e giornate di studio da parte di funzionari, se
 Art. 14
-14
+18
 autorizzata, è considerata a tutti gli effetti missione d’ufficio.
 2La decisione è di competenza del funzionario dirigente.
 Attività professionale esterna
@@ -199,25 +205,42 @@ svolto:
 a) a tempo pieno o parziale per un periodo variabile tra i 6 e i 18 mesi;
 b) presso altre Amministrazioni pubbliche o società private.
 2Le modalità vengono decise di volta in volta dal Consiglio di Stato, su proposta del funzionario
-dirigente almeno a livello di Divisione, sentiti la Sezione delle risorse umane e il Centro di
-formazione e sviluppo.
+dirigente almeno a livello di Divisione o di Segreteria generale, sentiti la Sezione delle risorse
+19
+umane e il Centro di formazione e sviluppo.
 Ricupero delle spese e dei giorni di congedo
-15
+20
 a) principio
-16
+21
 1In caso di scioglimento del rapporto d'impiego con lo Stato, per dimissioni come da
 Art. 16
 art. 58 lett. b) LORD, o per disdetta come da art. 60 cpv. 1 lett. c), d), e), f), g) e cpv. 5 LORD,
 prima della scadenza di un termine di 3 anni dalla fine di un corso, il Consiglio di Stato e per esso
 il Centro di formazione e sviluppo chiederà il rimborso di parte delle spese e dei giorni di congedo
 concessi.
-Se il congedo è stato concesso per il conseguimento di una certificazione, il termine decorre a
+2Se il congedo è stato concesso per il conseguimento di una certificazione, il termine decorre a
 partire dall’ottenimento della stessa.
-2Ai fini del ricupero delle spese sono computati solo i congedi pagati superiori ai 20 giorni
-lavorativi. Per questi corsi l’impiegato deve sottoscrivere una dichiarazione d’impegno preventiva
-alla concessione del congedo di formazione.
 b) calcolo
+
+15
+
+Art. modificato dal R 28.11.2012; in vigore dal 30.11.2012 - BU 2012, 563.
+Lett. modificata dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 296.
 17
+Lett. modificata dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 296.
+18
+Cpv. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
+19
+Cpv. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 296.
+20
+Nota marginale modificata dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
+21
+Art. modificato dal R 28.11.2012; in vigore dal 30.11.2012 - BU 2012, 563; precedente modifica: BU
+2011, 611.
+16
+
+22
+
 1L’ammontare del rimborso dei giorni di congedo e delle spese è espresso
 Art. 17
 percentualmente ed è in funzione della durata del rapporto d’impiego, così calcolato a partire dalla
@@ -230,33 +253,19 @@ da 6 mesi e 1 giorno fino a 12 mesi, il 75%;
 da 12 mesi e 1 giorno fino a 18 mesi, il 50%;
 –
 da 18 mesi e 1 giorno fino a 24 mesi, il 35%;
-13
-
-Art. modificato dal R 28.11.2012; in vigore dal 30.11.2012 - BU 2012, 563.
-Cpv. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
-15
-Nota marginale modificata dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
-16
-Art. modificato dal R 28.11.2012; in vigore dal 30.11.2012 - BU 2012, 563; precedente modifica: BU
-2011, 611.
-17
-Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
-14
-
-3
-
 –
 da 24 mesi e 1 giorno fino a 30 mesi, il 20%;
-18
+23
 –
 da 30 mesi e 1 giorno fino a 36 mesi, il 10%.
 2Il Centro di formazione e sviluppo, su segnalazione della Sezione delle risorse umane, è
 responsabile del ricupero del rimborso.
+
 Entrata in vigore
 1Questo Regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
 Art. 18
 esecutivi del Cantone Ticino.
-2Esso entra in vigore con effetto immediato 19 e abroga il Regolamento concernente la formazione
+2Esso entra in vigore con effetto immediato 24 e abroga il Regolamento concernente la formazione
 permanente degli impiegati del 23 dicembre 1996.
 
 Norma transitoria
@@ -265,10 +274,10 @@ l’entrata in vigore del presente regolamento, si applicano le norme più favor
 
 Pubblicato nel BU 2003, 163.
 
-18
-19
+22
 
+Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
 Cpv. modificato dal R 28.11.2012; in vigore dal 30.11.2012 - BU 2012, 563.
+24
 Entrata in vigore: 2 maggio 2003 - BU 2003, 163.
-
-4
+23
