@@ -4,8 +4,8 @@ sr: "0.641.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/444"
 title: "Abkommen vom 26. Oktober 2004 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über den automatischen Informationsaustausch über Finanzkonten zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten (mit Anhängen, Prot., Memorandum und Erkl.)"
 lang: "de"
-version: "2009-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20090529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20090529-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen am 26. Oktober 2004
 Von der Bundesversammlung genehmigt am 17. Dezember 20041
 In Kraft getreten durch Notenaustausch am 1. Juli 20052
 
-(Stand am 29. Mai 2009)
+(Stand am 1. Juli 2013)
 
 Die Schweizerische Eidgenossenschaft,
 im Folgenden «Schweiz» genannt,
@@ -214,8 +214,7 @@ auf ein Konto eingezahlte oder einem Konto gutgeschriebene Zinsen, die mit
 Forderungen jeglicher Art zusammenhängen, einschliesslich Zinsen, die von
 schweizerischen Zahlstellen zugunsten des Nutzungsberechtigten im Sinne
 des Artikels 4 auf Treuhandkonten gezahlt werden, unabhängig davon, ob
-sie hypothekarisch gesichert sind oder nicht und ob sie ein Recht auf Beteiligung am Gewinn des Schuldners beinhalten oder nicht, insbesondere
-Erträge aus Staatspapieren, Anleihen und Schuldverschreibungen einschliesslich der mit diesen Papieren, Anleihen oder Schuldverschreibungen
+sie hypothekarisch gesichert sind oder nicht und ob sie ein Recht auf Beteiligung am Gewinn des Schuldners beinhalten oder nicht, insbesondere Erträge aus Staatspapieren, Anleihen und Schuldverschreibungen einschliesslich der mit diesen Papieren, Anleihen oder Schuldverschreibungen
 verbundenen Prämien und Gewinne, nicht aber Zinsen für Darlehen zwischen natürlichen Personen, die nicht im Rahmen ihrer Geschäftstätigkeit
 handeln. Zuschläge für verspätete Zahlungen gelten nicht als Zinszahlung;
 
@@ -238,8 +237,7 @@ Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
 in einem Mitgliedstaat niedergelassenen Organismen für gemeinsame
 Anlagen,
 (ii) in einem Mitgliedstaat niedergelassenen Einrichtungen, die von der
-Wahlmöglichkeit des Artikels 4 Absatz 3 der Richtlinie Gebrauch
-gemacht haben und die Zahlstelle hiervon unterrichten,
+Wahlmöglichkeit des Artikels 4 Absatz 3 der Richtlinie Gebrauch gemacht haben und die Zahlstelle hiervon unterrichten,
 (iii) ausserhalb des Gebiets der Vertragsparteien errichteten Organismen für
 gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds, die zum Zeitpunkt des Inkrafttretens dieses Abkommens oder zu einem späteren Zeitpunkt von der schweizerischen Verrechnungssteuer auf ihre Zahlungen an in einem Mitgliedstaat
@@ -253,8 +251,7 @@ im Sinne des Buchstabens a anlegen:
 (i) in einem Mitgliedstaat niedergelassene Organismen für gemeinsame
 Anlagen,
 (ii) in einem Mitgliedstaat niedergelassene Einrichtungen, die von der
-Wahlmöglichkeit des Artikels 4 Absatz 3 der Richtlinie Gebrauch
-gemacht haben und die Zahlstelle hiervon unterrichten,
+Wahlmöglichkeit des Artikels 4 Absatz 3 der Richtlinie Gebrauch gemacht haben und die Zahlstelle hiervon unterrichten,
 (iii) ausserhalb des Gebiets der Vertragsparteien errichtete Organismen für
 gemeinsame Anlagen,
 (iv) schweizerische Anlagefonds, die zum Zeitpunkt des Inkrafttretens dieses Abkommens oder zu einem späteren Zeitpunkt von der Schweizerischen Verrechnungssteuer auf ihre Zahlungen an in einem Mitgliedstaat
@@ -339,9 +336,7 @@ Delikt darstellt. Der Verdacht des ersuchenden Staates, dass Steuerbetrug oder e
 ähnliches Delikt vorliegt, kann sich stützen auf:
 a)
 
-beglaubigte oder nicht beglaubigte Dokumente, darunter unter anderem
-Geschäftsunterlagen, Buchführungsunterlagen oder Informationen über
-Bankkonten;
+beglaubigte oder nicht beglaubigte Dokumente, darunter unter anderem Geschäftsunterlagen, Buchführungsunterlagen oder Informationen über Bankkonten;
 
 b)
 
@@ -472,10 +467,9 @@ nach den Doppelbesteuerungsabkommen mit Drittstaaten keine der Gesellschaften in
 
 alle Gesellschaften im Besonderen auf Zinsen und Lizenzgebühren unbeschränkt der Körperschaftssteuer unterliegen und jede die Form einer Kapitalgesellschaft4 aufweist.
 
-Sieht jedoch die Richtlinie 2003/49/EG des Rates vom 3. Juni 2003 über eine
-gemeinsame Steuerregelung für Zahlungen von Zinsen und Lizenzgebühren zwischen verbundenen Unternehmen verschiedener Mitgliedstaaten für einen Mitgliedstaat eine Übergangszeit vor, so wendet dieser Mitgliedstaat die oben beschriebene
-Regelung für Zahlungen von Zinsen und Lizenzgebühren erst nach Ablauf dieser
-Übergangszeit an.
+Sieht jedoch die Richtlinie 2003/49/EG des Rates vom 3. Juni 2003 über eine gemeinsame Steuerregelung für Zahlungen von Zinsen und Lizenzgebühren zwischen
+verbundenen Unternehmen verschiedener Mitgliedstaaten für einen Mitgliedstaat
+eine Übergangszeit vor, so wendet dieser Mitgliedstaat die oben beschriebene Regelung für Zahlungen von Zinsen und Lizenzgebühren erst nach Ablauf dieser Übergangszeit an.
 3. Bestehende Doppelbesteuerungsabkommen zwischen der Schweiz und den Mitgliedstaaten, die zum Zeitpunkt des Inkrafttretens dieses Abkommens eine günsti3
 
 4
@@ -577,8 +571,7 @@ gegenseitig über den Abschluss dieser Verfahren. Das Abkommen tritt am ersten
 Tag des zweiten Monats nach der letzten Notifikation in Kraft.
 2. Nach Massgabe der verfassungsrechtlichen Bestimmungen der Schweiz und der
 Bestimmungen des Gemeinschaftsrechts in Bezug auf den Abschluss internationaler
-Abkommen und unbeschadet des Artikels 18 wird jede Vertragspartei dieses
-Abkommen ab dem 1. Januar 2005 umsetzen bzw. anwenden und dies der anderen
+Abkommen und unbeschadet des Artikels 18 wird jede Vertragspartei dieses Abkommen ab dem 1. Januar 2005 umsetzen bzw. anwenden und dies der anderen
 Partei notifizieren.
 3. Dieses Abkommen bleibt in Kraft, bis es von einer Vertragspartei gekündigt
 wird.
@@ -598,8 +591,7 @@ den in der Richtlinie oder in diesem Abkommen vorgesehenen Regelungen mit
 Ausnahme von Artikel 15 dieses Abkommens entsprechen oder ihnen gleichwertig
 sind, und diese zum selben Zeitpunkt anwenden.
 2. Die Vertragsparteien entscheiden einvernehmlich mindestens sechs Monate vor
-dem in Artikel 17 Absatz 2 genannten Zeitpunkt, ob die in Absatz 1 genannte
-Bedingung für das Inkrafttreten der relevanten Regelungen in den betroffenen Drittstaaten und den betroffenen abhängigen oder assoziierten Gebieten erfüllt ist. Stellen
+dem in Artikel 17 Absatz 2 genannten Zeitpunkt, ob die in Absatz 1 genannte Bedingung für das Inkrafttreten der relevanten Regelungen in den betroffenen Drittstaaten und den betroffenen abhängigen oder assoziierten Gebieten erfüllt ist. Stellen
 die Vertragsparteien fest, dass die Anforderungen nicht erfüllt sind, legen sie für die
 Zwecke von Artikel 17 Absatz 2 einvernehmlich ein neues Datum fest.
 3. Unbeschadet der Absätze 1 und 2 des vorliegenden Artikels wird Artikel 15 in
@@ -629,9 +621,7 @@ Art. 19
 
 Ansprüche und Schlussabrechnung
 
-1. Im Falle einer Kündigung oder einer Aussetzung der Anwendung dieses
-Abkommens oder von Teilen davon bleiben die Ansprüche natürlicher Personen
-gemäss Artikel 9 unberührt.
+1. Im Falle einer Kündigung oder einer Aussetzung der Anwendung dieses Abkommens oder von Teilen davon bleiben die Ansprüche natürlicher Personen gemäss Artikel 9 unberührt.
 2. In diesem Fall erstellt die Schweiz bei Ende der Anwendbarkeit dieses Abkommens eine Schlussabrechnung und tätigt eine abschliessende Zahlung an die Mitgliedstaaten.
 Art. 20
 
@@ -720,18 +710,15 @@ in Estland: Rahandusminister oder ein Beauftragter,
 
 g)
 
-in der Griechischen Republik: Ο Υπουργός των Οικονομικών oder ein
-Beauftragter,
+in der Griechischen Republik: Ο Υπουργός των Οικονομικών oder ein Beauftragter,
 
 h)
 
-im Königreich Spanien: El Ministro de Economía y Hacienda oder ein
-Beauftragter,
+im Königreich Spanien: El Ministro de Economía y Hacienda oder ein Beauftragter,
 
 i)
 
-in der Französischen Republik: Le Ministre chargé du budget oder ein
-Beauftragter,
+in der Französischen Republik: Le Ministre chargé du budget oder ein Beauftragter,
 
 j)
 
@@ -772,8 +759,8 @@ r)
 
 Im Königreich der Niederlande: De Minister van Financiën oder ein Beauftragter,
 
-Bereinigt gemäss Briefwechsel vom 19./29. Mai 2009, in Kraft seit 29. Mai 2009
-(AS 2011 1557).
+Bereinigt gemäss Briefwechsel vom 19./29. Mai 2009 (AS 2011 1557) und vom
+15. Okt. 2013, in Kraft seit 1. Juli 2013 (AS 2014 4343).
 
 Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
 
@@ -781,8 +768,7 @@ s)
 
 0.641.926.81
 
-in der Republik Österreich: Der Bundesminister für Finanzen oder ein
-Beauftragter,
+in der Republik Österreich: Der Bundesminister für Finanzen oder ein Beauftragter,
 
 t)
 
@@ -808,20 +794,18 @@ im Königreich Schweden: Chefen för Finansdepartementet oder ein Beauftragter,
 
 z)
 
-im Vereinigten Königreich Grossbritannien und Nordirland und den europäischen Hoheitsgebieten, für deren Aussenbeziehungen das Vereinigte
-Königreich verantwortlich ist: die Commissioners of Inland Revenue oder
-ihre ermächtigten Vertreter und die zuständige Behörde in Gibraltar, welche
-das Vereinigte Königreich benennen wird, gemäss dem am 19. April 2000
-den Mitgliedstaaten und den Organen der Europäischen Union mitgeteilten
-Abkommen bezüglich der Behörden von Gibraltar in Hinsicht der EU- und
-EG-Instrumente und damit in Beziehung stehende Verträge, von dem der
+im Vereinigten Königreich Grossbritannien und Nordirland und den europäischen Hoheitsgebieten, für deren Aussenbeziehungen das Vereinigte Königreich verantwortlich ist: die Commissioners of Inland Revenue oder ihre
+ermächtigten Vertreter und die zuständige Behörde in Gibraltar, welche das
+Vereinigte Königreich benennen wird, gemäss dem am 19. April 2000 den
+Mitgliedstaaten und den Organen der Europäischen Union mitgeteilten Abkommen bezüglich der Behörden von Gibraltar in Hinsicht der EU- und EGInstrumente und damit in Beziehung stehende Verträge, von dem der
 Schweiz eine Kopie durch das Generalsekretariat des Rates der Europäischen Union notifiziert wird, und welches auf das vorliegende Abkommen
 Anwendung findet,
 
 aa) in Bulgarien: Изпълнителнлят директор на Националната агенция за
 приходите oder sein bevollmächtigter Vertreter,
 ab) in Rumänien: Preşedintele Agenţiei Naţionale de Administrare Fiscală oder
-sein bevollmächtigter Vertreter.
+sein bevollmächtigter Vertreter,
+ac) Kroatien: Ministar financija oder sein bevollmächtigter Vertreter.
 
 15
 
@@ -967,9 +951,8 @@ Einrichtung.
 2.
 
 Eine solche öffentliche Einrichtung ist ein Nichtmarktproduzent, der eine
-Reihe von Tätigkeiten verwaltet und finanziert, in erster Linie für das
-Gemeinwohl bestimmte Nichtmarktgüter und -dienstleistungen bereitstellt
-und tatsächlich vom Staat kontrolliert wird.
+Reihe von Tätigkeiten verwaltet und finanziert, in erster Linie für das Gemeinwohl bestimmte Nichtmarktgüter und -dienstleistungen bereitstellt und
+tatsächlich vom Staat kontrolliert wird.
 
 3.
 
@@ -1021,8 +1004,8 @@ sind wie folgt übereingekommen:
 
 Einleitung
 Die Schweiz und die Gemeinschaft schliessen ein Abkommen über Regelungen, die den in der Richtlinie 2003/48/EG des Rates vom 3. Juni 2003 im
-Bereich der Besteuerung von Zinserträgen (im Folgenden «Richtlinie»
-genannt) festgelegten Regelungen gleichwertig sind. Dieses Einverständliche Memorandum ergänzt das Abkommen.
+Bereich der Besteuerung von Zinserträgen (im Folgenden «Richtlinie» genannt) festgelegten Regelungen gleichwertig sind. Dieses Einverständliche
+Memorandum ergänzt das Abkommen.
 
 2.
 

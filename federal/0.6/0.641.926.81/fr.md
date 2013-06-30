@@ -4,8 +4,8 @@ sr: "0.641.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/444"
 title: "Accord du 26 octobre 2004 entre la Confédération suisse et l'Union européenne sur l'échange automatique d'informations relatives aux comptes financiers en vue d'améliorer le respect des obligations fiscales au niveau international (avec annexes, prot., mémorandum d'entente et décl.)"
 lang: "fr"
-version: "2009-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20090529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20090529-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu le 26 octobre 2004
 Approuvé par l’Assemblée fédérale le 17 décembre 20041
 Entré en vigueur par échange de notes le 1er juillet 20052
 
-(Etat le 29 mai 2009)
+(Etat le 1er juillet 2013)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse»,
@@ -48,16 +48,16 @@ Accord, l’expression «établissement stable» a le sens que lui confère la c
 en vue d’éviter les doubles impositions applicable entre la Suisse et l’Etat de résidence du débiteur. En l’absence d’une telle convention, l’expression «établissement
 stable» désigne une installation fixe d’affaires par l’intermédiaire de laquelle le
 débiteur exerce tout ou partie de son activité.
+
 RO 2005 2571; FF 2004 5593
 1
 Art. 1 al. 1 let. a de l'AF du 17 déc. 2004 (RO 2005 2557)
 2
-Appliqué à partir du 1er juillet 2005 selon le dernier par. de l’Ac. sous forme d’échange
-de lettres du 26 oct. 2004 entre la Communauté européenne et la Confédération suisse sur
-la date de l’application de l’ac. entre la Communauté européenne et la Confédération
-suisse prévoyant les mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil du 3 juin 2003 en matière de fiscalité des revenus de l’épargne sous forme de
-paiements d’intérêts (RS 0.641.926.811).
+Appliqué à partir du 1er juil. 2005 selon le dernier par. de l’Ac. sous forme d’échange de
+lettres du 26 oct. 2004 entre la CE et la Suisse sur la date de l’application de l’Ac. entre la
+CE et la Suisse prévoyant les mesures équivalentes à celles prévues dans la directive
+2003/48/CE du Conseil du 3 juin 2003 en matière de fiscalité des revenus de l’épargne
+sous forme de paiements d’intérêts (RS 0.641.926.811).
 
 1
 
@@ -119,7 +119,7 @@ aux revenus similaires provenant de cet Etat.
 2
 
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 Art. 3
 
@@ -164,11 +164,11 @@ paiement d’intérêts est attribué, sauf si elle fournit la preuve que ce pai
 physique n’est pas considérée comme le bénéficiaire effectif:
 a)
 
-si elle agit en tant qu’agent payeur au sens de l’art. 6, ou
+si elle agit en tant qu’agent payeur au sens de l’art. 6; ou
 
 b)
 
-si elle agit pour le compte d’une personne morale, d’un fonds d’investissement ou d’un organisme de placement collectif en valeurs mobilières comparable ou équivalent, ou
+si elle agit pour le compte d’une personne morale, d’un fonds d’investissement ou d’un organisme de placement collectif en valeurs mobilières comparable ou équivalent; ou
 
 c)
 
@@ -196,7 +196,7 @@ effectuée en l’absence de relations contractuelles, à compter du 1er janvier
 pour les personnes physiques présentant un passeport ou une carte d’identité officielle délivré par un Etat membre et qui déclarent être résidentes d’un Etat autre qu’un
 Etat membre ou que la Suisse, la résidence est établie sur la base d’un certificat de
 résidence fiscale délivré par l’autorité compétente de l’Etat dans lequel la personne
-physique déclare être résidente. À défaut de production de ce certificat, il est considéré que la résidence est située dans l’Etat membre qui a délivré le passeport ou tout
+physique déclare être résidente. A défaut de production de ce certificat, il est considéré que la résidence est située dans l’Etat membre qui a délivré le passeport ou tout
 autre document d’identité officiel.
 Art. 6
 
@@ -238,18 +238,18 @@ les revenus provenant de paiements d’intérêts, soit directement soit par
 l’intermédiaire d’une entité visée à l’art. 4, par. 2, de la directive
 2003/48/CE du Conseil du 3 juin 2003 en matière de fiscalité des revenus de
 l’épargne sous forme de paiements d’intérêts, ci-après dénommée «la directive», distribués par:
-(i) des organismes de placement collectif domiciliés dans un Etat membre;
+(i) des organismes de placement collectif domiciliés dans un Etat membre,
 
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 0.641.926.81
 
 (ii) des entités domiciliées dans un Etat membre qui ont recours à l’option
 prévue à l’art. 4, par. 3, de la directive, et qui en informent l’agent
-payeur;
+payeur,
 (iii) des organismes de placement collectif établis en dehors du territoire des
-Parties contractantes;
+Parties contractantes,
 (iv) des fonds de placement suisses qui, à la date de l’entrée en vigueur du
 présent Accord ou à une date ultérieure, sont exonérés de l’impôt anticipé suisse sur leurs paiements à des personnes physiques qui sont résidentes d’un Etat membre;
 d)
@@ -258,12 +258,12 @@ les revenus réalisés lors de la cession, du remboursement ou du rachat de
 parts ou d’unités dans les organismes et entités suivants, lorsque ceux-ci
 investissent directement ou indirectement par l’intermédiaire d’autres organismes de placement collectif ou entités visés ci-après plus de 40 % de leurs
 actifs dans les créances visées à la let. a):
-(i) des organismes de placement collectif domiciliés dans un Etat membre;
+(i) des organismes de placement collectif domiciliés dans un Etat membre,
 (ii) des entités domiciliées dans un Etat membre qui ont recours à l’option
 prévue à l’art. 4, par. 3, de la directive et qui en informent l’agent
-payeur;
+payeur,
 (iii) des organismes de placement collectif établis en dehors du territoire des
-Parties contractantes;
+Parties contractantes,
 (iv) des fonds de placement suisses qui, à la date de l’entrée en vigueur du
 présent Accord ou à une date ultérieure, sont exonérés de l’impôt anticipé suisse sur leurs paiements à des personnes physiques qui sont résidentes d’un Etat membre.
 
@@ -277,7 +277,7 @@ par le bénéficiaire effectif, le revenu est considéré comme étant le produi
 cession, du remboursement ou du rachat des parts ou unités.
 4. Les revenus provenant d’organismes ou d’entités qui ont investi jusqu’à 15 % de
 leurs actifs dans des créances au sens du par. 1, let. a), ne sont pas considérés comme un paiement d’intérêts au sens du par. 1, let. c) et d).
-5. À compter du 1er janvier 2011, le pourcentage visé au par. 1, let. d), et au par. 3
+5. A compter du 1er janvier 2011, le pourcentage visé au par. 1, let. d), et au par. 3
 sera de 25 %.
 6. Les pourcentages visés au par. 1, let. d), et au par. 4 sont fixés en fonction de la
 politique en matière d’investissement telle qu’elle est définie dans le règlement ou
@@ -338,7 +338,7 @@ dans ces conventions.
 6
 
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 0.641.926.81
 
@@ -428,17 +428,17 @@ imposés dans l’Etat de la source lorsque:
 –
 
 la société mère détient directement au moins 25 % du capital de la filiale
-pendant au moins deux ans, et que
+pendant au moins deux ans; et que
 
 –
 
-une société a sa résidence fiscale dans un Etat membre et l’autre a sa résidence fiscale en Suisse, et que
+une société a sa résidence fiscale dans un Etat membre et l’autre a sa résidence fiscale en Suisse; et que
 
 –
 
 aux termes d’une convention en vue d’éviter les doubles impositions conclue
 avec un Etat tiers, aucune de ces sociétés n’a sa résidence fiscale dans cet
-Etat tiers, et que
+Etat tiers; et que
 
 –
 
@@ -458,13 +458,13 @@ ou leurs établissements stables ne sont pas imposés dans l’Etat de la source
 
 En ce qui concerne la Suisse, l’expression «société de capitaux» couvre:
 – société anonyme/Aktiengesellschaft/società anonima;
-– société à responsabilité limitée/Gesellschaft mit beschränker Haftung/
-società a responsabilità limitata;
+– société à responsabilité limitée/Gesellschaft mit beschränker Haftung/società a
+responsabilità limitata;
 – société en commandite par actions/Kommanditaktiengesellschaft/
 società in accomandita per azioni.
 
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 0.641.926.81
 
@@ -474,18 +474,18 @@ ces sociétés sont liées par une participation directe d’au moins 25 % penda
 au moins deux ans ou sont toutes deux détenues par une société tierce qui
 détient directement une participation d’au moins 25 % dans le capital de la
 première société et dans le capital de la seconde société pendant au moins
-deux ans, et que
+deux ans; et que
 
 –
 
 une société a sa résidence fiscale, ou un établissement stable est situé dans
-un Etat membre et que l’autre société a sa résidence fiscale, ou un autre établissement stable situé en Suisse et que
+un Etat membre et que l’autre société a sa résidence fiscale, ou un autre établissement stable situé en Suisse; et que
 
 –
 
 aux termes d’une convention en vue d’éviter les doubles impositions conclue
 avec un Etat tiers, aucune de ces sociétés n’a sa résidence fiscale ni aucun de
-ces établissements stables n’est situé dans cet Etat tiers, et que
+ces établissements stables n’est situé dans cet Etat tiers; et que
 
 –
 
@@ -534,11 +534,11 @@ Toutefois, aussi longtemps qu’au moins l’un des Etats membres applique égal
 des dispositions similaires, les dispositions du présent article continuent à s’appliquer au-delà du 31 décembre 2010 à l’égard des titres de créance négociables:
 –
 
-qui contiennent des clauses de montant brut («gross-up») et de remboursement anticipé, et
+qui contiennent des clauses de montant brut («gross-up») et de remboursement anticipé; et
 
 –
 
-lorsque l’agent payeur, tel qu’il est défini à l’art. 6, est établi en Suisse, et
+lorsque l’agent payeur, tel qu’il est défini à l’art. 6, est établi en Suisse; et
 
 –
 
@@ -551,11 +551,11 @@ les dispositions du présent article ne continuent à s’appliquer qu’à l’
 de créance négociables:
 –
 
-qui contiennent des clauses de montant brut («gross-up») et de remboursement anticipé, et
+qui contiennent des clauses de montant brut («gross-up») et de remboursement anticipé; et
 
 –
 
-lorsque l’agent payeur de l’émetteur est établi en Suisse, et
+lorsque l’agent payeur de l’émetteur est établi en Suisse; et
 
 –
 
@@ -586,7 +586,7 @@ mettent en œuvre et appliquent effectivement le présent Accord à partir du
 10
 
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 0.641.926.81
 
@@ -678,7 +678,7 @@ titre que les langues visées au par. 1.
 12
 
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 0.641.926.81
 
@@ -711,56 +711,56 @@ Aux fins du présent Accord, on entend par «autorités compétentes»:
 a)
 
 en Suisse, le Directeur de l’Administration fédérale des contributions/der
-Direktor der Eidgenössischen Steuerverwaltung/il Direttore dell’Amministrazione federale delle contribuzioni ou son suppléant ou agent,
+Direktor der Eidgenössischen Steuerverwaltung/il Direttore dell’Amministrazione federale delle contribuzioni ou son suppléant ou agent;
 
 b)
 
 dans le Royaume de Belgique: De Minister van Financiën/Le Ministre des
-Finances ou un représentant agréé,
+Finances ou un représentant agréé;
 
 c)
 
-dans la République tchèque: Ministr financi ou un représentant autorisé,
+dans la République tchèque: Ministr financi ou un représentant autorisé;
 
 d)
 
-dans le Royaume du Danemark: Skatteministeren ou un représentant agréé,
+dans le Royaume du Danemark: Skatteministeren ou un représentant agréé;
 
 e)
 
 dans la République fédérale d’Allemagne: Der Bundesminister der Finanzen
-ou un représentant agréé,
+ou un représentant agréé;
 
 f)
 
-en Estonie: Rahandusminister ou un représentant autorisé,
+en Estonie: Rahandusminister ou un représentant autorisé;
 
 g)
 
-dans la République hellénique: Ο Υπουργός των Οικονομικών ou un représentant agréé,
+dans la République hellénique: Ο Υπουργός των Οικονομικών ou un représentant agréé;
 
 h)
 
 dans le Royaume d’Espagne: El Ministro de Hacienda ou un représentant
-agréé,
+agréé;
 
 i)
 
-dans la République française: Le Ministre chargé du budget ou un représentant agréé,
+dans la République française: Le Ministre chargé du budget ou un représentant agréé;
 
 j)
 
-en Irlande: The Revenue Commissioners ou leur représentant agréé,
+en Irlande: The Revenue Commissioners ou leur représentant agréé;
 
 k)
 
-dans la République italienne: Il Capo del Dipartimento per le Politiche Fiscali ou un représentant agréé,
+dans la République italienne: Il Capo del Dipartimento per le Politiche Fiscali ou un représentant agréé;
 
 l)
 
-à Chypre: Υπουργός Οικονομικών ou un représentant autorisé,
+à Chypre: Υπουργός Οικονομικών ou un représentant autorisé;
 
-m) en Lettonie: Finanšu ministrs ou un représentant autorisé,
+m) en Lettonie: Finanšu ministrs ou un représentant autorisé;
 
 6
 
@@ -768,59 +768,61 @@ m) en Lettonie: Finanšu ministrs ou un représentant autorisé,
 
 n)
 
-en Lituanie: Finansų ministras ou un représentant autorisé,
+en Lituanie: Finansų ministras ou un représentant autorisé;
 
 o)
 
 au Grand-Duché de Luxembourg: Le Ministre des Finances ou un représentant agréé; cependant, pour l’application de l’art. 10, l’autorité compétente
-est le Procureur Général d’Etat luxembourgeois,
+est le Procureur Général d’Etat luxembourgeois;
 
 p)
 
-en Hongrie: A pénzügyminiszter ou un représentant autorisé,
+en Hongrie: A pénzügyminiszter ou un représentant autorisé;
 
 q)
 
-à Malte: Il-Ministru responsabbli għall-Finanzi ou un représentant autorisé,
+à Malte: Il-Ministru responsabbli għall-Finanzi ou un représentant autorisé;
 
 r)
 
-dans le Royaume des Pays-Bas: De Minister van Financiën ou un représentant agréé,
+dans le Royaume des Pays-Bas: De Minister van Financiën ou un représentant agréé;
+
+Mise à jour selon l’échange de lettres des 19/29 mai 2009 (RO 2011 1557) et la lettre du
+15 oct. 2013 de la Commission européenne, en vigueur depuis le 1er juil. 2013
+(RO 2013 4343).
+
+Mesures équivalentes à celles prévues dans la directive 2003/48/CE
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 s)
 
-dans la République d’Autriche: Der Bundesminister für Finanzen ou un
-représentant agréé,
-Mise à jour selon l’échange de lettres des 19/29 mai 2009, en vigueur depuis le
-29 mai 2009 (RO 2011 1557).
-
-Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
-
 0.641.926.81
+
+dans la République d’Autriche: Der Bundesminister für Finanzen ou un
+représentant agréé;
 
 t)
 
-en Pologne: Minister Finansów ou un représentant autorisé,
+en Pologne: Minister Finansów ou un représentant autorisé;
 
 u)
 
 dans la République portugaise: O Ministro das Finanças ou un représentant
-agréé,
+agréé;
 
 v)
 
-en Slovénie: Minister za financií ou un représentant autorisé,
+en Slovénie: Minister za financií ou un représentant autorisé;
 
-w) en Slovaquie: Minister financií ou un représentant autorisé,
+w) en Slovaquie: Minister financií ou un représentant autorisé;
 x)
 
 dans la République de Finlande: Valtiovarainministeriö/Finansministeriet ou
-un représentant agréé,
+un représentant agréé;
 
 y)
 
-dans le Royaume de Suède: Finansdepartementet ou un représentant agréé,
+dans le Royaume de Suède: Finansdepartementet ou un représentant agréé;
 
 z)
 
@@ -834,9 +836,10 @@ l’Union européenne et dont une copie sera notifiée à la Suisse par le Secr�
 Accord.
 
 aa) en Bulgarie: Изпълнителнлят директор на Националната агенция за
-приходите ou un représentant officiel,
-bb) en Roumanie: Preşedintele Agenţiei Naţionale de Administrare Fiscală ou un
-représentant officiel,
+приходите ou un représentant officiel;
+ab) en Roumanie: Preşedintele Agenţiei Naţionale de Administrare Fiscală ou un
+représentant officiel;
+ac) Croatie: Ministar financija ou un représentant autorisé.
 
 15
 
@@ -850,6 +853,7 @@ Liste des entités assimilées
 Aux fins de l’art. 16 du présent Accord, les entités suivantes seront considérées
 comme des «entités assimilées agissant en tant qu’autorité publique ou dont le rôle
 est reconnu par un traité international»:
+
 Entités au sein de l’Union européenne
 Belgique
 Vlaams Gewest (Région flamande)
@@ -872,8 +876,6 @@ Govern de les Illes Balears (gouvernement de la communauté autonome des îles
 Baléares)
 Generalitat de Catalunya (gouvernement de la communauté autonome de Catalogne)
 Generalitat de Valencia (gouvernement de la communauté autonome de Valence)
-Diputación General de Aragón (gouvernement de la communauté autonome
-d’Aragon)
 
 7
 
@@ -883,10 +885,12 @@ Mise à jour selon l’échange de lettres des 19/29 mai 2009, en vigueur depuis
 29 mai 2009 (RO 2011 1557).
 
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 0.641.926.81
 
+Diputación General de Aragón (gouvernement de la communauté autonome
+d’Aragon)
 Gobierno de las Islas Canarias (gouvernement de la communauté autonome des îles
 Canaries)
 Gobierno de Murcia (gouvernement de la communauté autonome de Murcie)
@@ -919,14 +923,14 @@ Entreprise minière et chimique (EMC)
 Italie
 Régions
 Provinces
-Communes
-Cassa Depositi e Prestiti (caisse de dépôts et de prêts)
 17
 
 0.641.926.81
 
 Impôts indirects
 
+Communes
+Cassa Depositi e Prestiti (caisse de dépôts et de prêts)
 Lettonie
 Pašvaldības (gouvernements locaux)
 Pologne
@@ -952,22 +956,23 @@ mestá a obce (municipalités)
 Štátny fond cestného hospodárstva(Fonds national de gestion des routes)
 Slovenské elektrárne (centrales électriques slovaques)
 Vodohospodárska výstavba (Société d’utilisation rationnelle des eaux)
+
 Entités internationales
 Banque européenne pour la reconstruction et le développement
 Banque européenne d’investissement
 Banque asiatique de développement
 Banque africaine de développement
-Banque mondiale/BIRD/FMI
-Société financière internationale
-Banque interaméricaine de développement
 
 18
 
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 0.641.926.81
 
+Banque mondiale/BIRD/FMI
+Société financière internationale
+Banque interaméricaine de développement
 Fonds de développement social du Conseil de l’Europe
 EURATOM
 Communauté européenne
@@ -979,6 +984,7 @@ Banque de développement des Caraïbes
 Les dispositions de l’art. 16 sont sans préjudice de tout engagement international
 auquel les Parties contractantes pourraient avoir souscrit en ce qui concerne les
 entités internationales susmentionnées.
+
 Entités dans les Etats tiers
 Les entités qui satisfont aux critères suivants:
 1.
@@ -1009,6 +1015,7 @@ n’effectuera pas de remboursement anticipé en cas de clause de montant brut
 Impôts indirects
 
 Mémorandum d’entente
+
 La Confédération suisse,
 ci-après dénommée «la Suisse»,
 et
@@ -1049,28 +1056,24 @@ paiements d’intérêts (ci-après dénommée «la directive»). Le présent m�
 
 2.
 
-Assistance administrative dans les cas de fraude fiscale et d’infractions
-équivalentes
-Dès que l’accord est signé, la Suisse et chaque Etat membre de l’Union
-européenne engagent des négociations bilatérales en vue:
-
 20
 
+Assistance administrative dans les cas de fraude fiscale et d’infractions
+équivalentes
+
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
-
-–
-
-–
-3.
+du Conseil en matière de fiscalité de l'épargne. Ac. avec la CE
 
 0.641.926.81
 
-d’inclure dans leurs conventions respectives de double imposition concernant le revenu et la fortune des dispositions sur l’assistance administrative sous la forme d’un échange de renseignements sur demande
+Dès que l’accord est signé, la Suisse et chaque Etat membre de l’Union
+européenne engagent des négociations bilatérales en vue:
+– d’inclure dans leurs conventions respectives de double imposition concernant le revenu et la fortune des dispositions sur l’assistance administrative sous la forme d’un échange de renseignements sur demande
 concernant tous les cas administratifs, civils ou pénaux de fraude fiscale
 au regard de la législation de l’Etat requis, ou les infractions équivalentes portant sur des éléments de revenu ne relevant pas de l’accord mais
 couverts par leurs conventions respectives;
-de définir les catégories de cas constituant des «infractions équivalentes» au regard de la procédure d’imposition appliquée par ces Etats.
+– de définir les catégories de cas constituant des «infractions équivalentes» au regard de la procédure d’imposition appliquée par ces Etats.
+3.
 
 Négociations avec d’autres Etats tiers en vue de l’adoption de mesures
 équivalentes
