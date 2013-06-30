@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV)"
 short: "EHtV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
