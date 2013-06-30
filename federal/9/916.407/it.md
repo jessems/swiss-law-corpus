@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20120101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente l’assegnazione di contributi ai costi
 per l’eliminazione dei sottoprodotti di origine animale
-del 10 novembre 2004 (Stato 1° gennaio 2012)
+del 10 novembre 2004 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 53 capoverso 1 e 62 capoverso 3 della legge del 1° luglio 19661
@@ -54,9 +54,6 @@ dati sul traffico di animali ha ricevuto la notifica di macellazione dell’anim
 
 zione deve essere registrata nella banca dati sul traffico di animali la notifica di
 nascita.
-3 Trattandosi di animali della specie bovina, al momento della notifica di macella-
-
-zione deve essere registrata nella banca dati sul traffico di animali la vita completa
 
 RU 2004 4925
 1
@@ -79,38 +76,19 @@ Introdotto dal n. 3 dell’all. all’O del 19 ago. 2009, in vigore dal 1° gen.
 
 Agricoltura
 
-dell’animale. Quest’ultima comprende, per ogni azienda nella quale l’animale è stato
-detenuto:
-a.
-
-il numero di identificazione dell’azienda;
-
-b.
-
-l’indirizzo dell’azienda;
-
-c.
-
-la forma di detenzione;
-
-d.
-
-la notifica di nascita; e
-
-e.
-
-tutte le date di arrivo nell’azienda e di partenza dalla stessa.
-
+3 Trattandosi di animali della specie bovina, lo stato della storia dell’animale secondo
+l’articolo 3 capoverso 1bis dell’ordinanza BDTA del 26 ottobre 20116 al momento
+della notifica di macellazione dev’essere «OK» o «provvisoriamente OK».7
 4 I contributi ai macelli sono assegnati soltanto se i sottoprodotti derivati da animali
 
-delle specie bovina, ovina, caprina e suina sono eliminati in stabilimenti d’eliminazione e soddisfano i requisiti di cui all’articolo 36 capoverso 2 OESA6.7
-Art. 38
+delle specie bovina, ovina, caprina e suina sono eliminati in stabilimenti d’eliminazione e soddisfano i requisiti di cui all’articolo 36 capoverso 2 OESA8.9
+Art. 310
 
 Versamento e compensazione dei contributi
 
 Il gestore della banca dati sul traffico di animali stila un conteggio e versa i contributi.
 Può compensare tali contributi con emolumenti dovuti all’azienda in virtù
-dell’ordinanza del 16 giugno 20069 sugli emolumenti per il traffico di animali.
+dell’ordinanza del 16 giugno 200611 sugli emolumenti per il traffico di animali.
 Art. 4
 
 Rimedi giuridici
@@ -121,9 +99,9 @@ federale dell’agricoltura di emanare una decisione.
 2 Il
 
 ricorso contro tale decisione è retto dalle disposizioni generali concernenti
-l’organizzazione giudiziaria.10
+l’organizzazione giudiziaria.12
 
-3 …11
+3 …13
 
 Art. 5
 
@@ -136,17 +114,27 @@ necessaria la notifica di nascita secondo l’articolo 2 capoverso 2.
 
 necessaria la registrazione della vita completa dell’animale secondo l’articolo 2
 capoverso 3.
+Art. 6
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 6
 7
 8
 9
 10
-
 11
+12
+
+13
 
 2
 
+RS 916.404.1
+Nuovo testo giusta il n. II dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1753).
 RS 916.441.22
 Nuovo testo giusta il n. II 5 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione dei
 sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
@@ -159,22 +147,3 @@ federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Abrogato dal n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
 Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
 effetto dal 1° gen. 2007 (RU 2006 4705).
-
-Assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti
-di origine animale
-
-Art. 6
-
-916.407
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2005.
-
-3
-
-916.407
-
-4
-
-Agricoltura
