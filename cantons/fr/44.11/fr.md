@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/19583/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/19585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
@@ -98,7 +98,7 @@ e) la pension alimentaire fixée par décision judiciaire.
 proprement dits et les frais de logement font partie du budget de la famille
 auquel s’ajoutent d’éventuels frais de repas pris à l’extérieur, dont les
 montants maximaux sont fixés dans l’annexe, et, pour la personne en
-formation de plus de 25 ans, un forfait de 25 % du total des frais d’entretien
+formation de plus de 25 ans, un forfait de 15 % du total des frais d’entretien
 proprement dits et des frais de logement.
 
 2
@@ -485,7 +485,7 @@ montants sont ajoutés au revenu déterminant des parents ;
 c) les éventuelles pensions alimentaires et prestations complémentaires.
 Toutefois, si la personne en formation loge chez ses parents, ces
 montants sont ajoutés au revenu déterminant des parents ;
-d) une participation minimale de 1500 francs pour les personnes en
+d) une participation minimale de 2000 francs pour les personnes en
 formation secondaire du deuxième degré et de 3000 francs pour les
 personnes en formation de degré tertiaire. En cas d’un revenu dépassant
 le double de la participation minimale, 65 % du montant excédentaire
