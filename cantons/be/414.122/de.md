@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.122"
 title: "Verordnung über das Staatsexamen für den Dienst in der evangelisch-reformierten Landeskirche des Kantons Bern"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118105/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/118108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21457"
 format: "pdf"
 ---
@@ -84,17 +84,18 @@ Dauer des Lernvikariates
 1 Das Lernvikariat dauert zwölf Monate und ist in einer evangelisch-reformierten Kirchgemeinde des
 
 evangelisch-reformierten Synodalverbandes Bern-Jura-Solothurn zu absolvieren.
-2 Es hat gemäss den Bestimmungen der Verordnung vom 7. Juni 1995 über das Dienstverhältnis der
+2 Es hat gemäss den Bestimmungen der Verordnung vom 24. April 2013 über das Arbeitsverhältnis der
 
-evangelisch-reformierten Lernvikarinnen und Lernvikare [BSG 414.312] vollzeitlich zu erfolgen.
+evangelisch-reformierten und christkatholischen Lernvikarinnen und Lernvikare [BSG 414.312] vollzeitlich
+zu erfolgen. [Fassung vom 24. 4. 2013]
 3 In besonderen Fällen kann das für das Lernvikariat zuständige Organ der evangelisch-reformierten
 
 Landeskirche mit Zustimmung des oder der Beauftragten für kirchliche Angelegenheiten eine abweichende
 Regelung bewilligen.
-4 Unterbrechungen des Lernvikariats wegen Schwangerschaft, Militär-, Zivilschutz- oder Zivildienst,
+4 Unterbrechungen des Lernvikariats wegen Mutterschaftsurlaub, Militär-, Zivilschutz- oder Zivildienst,
 
-Ferien, Krankheit oder aus andern Gründen von insgesamt mehr als fünf Wochen werden nicht an die in
-den Absätzen 1 und 2 vorgeschriebene Dauer angerechnet.
+Krankheit oder aus anderen Gründen von insgesamt mehr als zwei Wochen werden nicht an die in den
+Absätzen 1 und 2 vorgeschriebene Dauer angerechnet. [Fassung vom 24. 4. 2013]
 Art. 7
 Weitere Bestimmungen zum Lernvikariat
 Die evangelisch-reformierte Landeskirche des Kantons Bern regelt die Zulassung zum Lernvikariat,
@@ -212,6 +213,7 @@ Art. 14
 (KUW) geprüft. Die Prüfungslektion ist Teil einer von der Kandidatin oder dem Kandidaten in Absprache
 mit der Lehrpfarrerin oder dem Lehrpfarrer ausgewählten Unterrichtssequenz. Im Lernprozess muss ein
 biblischer Text eingebaut sein.
+
 2 Die Kandidatin oder der Kandidat stellt den Expertinnen oder den Experten spätestens eine Woche vor
 
 der Prüfungslektion einen detaillierten Ablauf der Lektion mit didaktischem Kommentar und eine Skizze
@@ -302,8 +304,8 @@ beeinflusst oder zu beeinflussen versucht, hat die Prüfungen des Staatsexamens 
 2 Die Aufsichtspersonen melden Unregelmässigkeiten der Präsidentin oder dem Präsidenten der
 
 Prüfungskommission. Diese oder dieser entscheidet über den Ausschluss der Kandidatin oder des
-Kandidaten von den weiteren Prüfungen.
 
+Kandidaten von den weiteren Prüfungen.
 Art. 20
 Wiederholung und Prüfungsabbruch
 1 Die Prüfungen des Staatsexamens können im Rahmen der ordentlichen Prüfungstermine einmal, jedoch
@@ -362,7 +364,6 @@ Präsidenten kann bei der Justiz-, Gemeinde- und Kirchendirektion Beschwerde gef
 3 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
 
 9. Übergangs- und Schlussbestimmungen
-
 Art. 25
 Übergangsbestimmung
 Für Absolventinnen und Absolventen des Lernvikariats, die ihr Lernvikariat am 1. August 2009 begonnen
@@ -385,3 +386,9 @@ BAG 09–103, in Kraft am 1. 1. 2010
 Änderungen
 9.11.2011 V
 über die Gebühren der Kantonsverwaltung, BAG 11–134 (II.), in Kraft am 1. 1. 2012
+24.4.2013 V
+über die Prüfung der Kandidatinnen und Kandidaten für den Dienst in der christkatholischen Landeskirche
+des Kantons Bern, BAG 13–39 (II.), in Kraft am 1. 7. 2013
+24.4.2013 V
+über das Arbeitsverhältnis der evangelisch-reformierten und christkatholischen Lernvikarinnen und
+Lernvikare, BAG 13–40 (Art. 10), in Kraft am 1. 7. 2013
