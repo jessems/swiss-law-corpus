@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 1. Januar 2013)
+vom 7. Dezember 1998 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -464,7 +464,7 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6265).
 Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
 (AS 2004 3443).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+Fassung gemäss Ziff. I der V des BLW vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5551).
 
 7
@@ -505,16 +505,17 @@ Periode für die Einfuhr zum Kontingentszollansatz
 10 000 Pflanzen
 10 000 Pflanzen
 
-1. Februar bis 31. Dezember
-2. März bis 31. Dezember
-2. November bis 31. Dezember
-29. November bis 31. Dezember
+3. Februar bis 31. Dezember
+3. März bis 31. Dezember
+4. November bis 31. Dezember
+2. Dezember bis 31. Dezember.
 
 41
 
 42
 43
 44
+45
 
 8
 
@@ -526,6 +527,10 @@ Aufgehoben durch Ziff. I der V vom 26. Juni 2002, mit Wirkung seit 1. Okt. 2002
 Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss
 Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Febr. 2010 (AS 2009 6361).
 SR 632.421.0
+Fassung gemäss Ziff. I der V vom 28. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1945).
+
+45
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
@@ -533,7 +538,7 @@ Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 3. Kapitel: Vollzugsbestimmungen
 1. Abschnitt: Aufgaben und Kompetenzen
-Art. 1945
+Art. 1946
 
 Bundesamt für Landwirtschaft
 
@@ -548,7 +553,7 @@ Konformitätskontrollstelle
 
 1 Das Bundesamt beauftragt eine private Organisation mit der Kontrolle der Kon-
 
-formität mit den Normen der Europäischen Gemeinschaft.46
+formität mit den Normen der Europäischen Gemeinschaft.47
 2 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf ein Mandat für die Durchführung
@@ -564,16 +569,16 @@ erheben. Diese müssen für alle Gebührenpflichtigen gleich hoch sein.
 Organisation.
 
 2. Abschnitt: Notwendige Daten
-Art. 2147
+Art. 2148
 
 Datenerhebung
 
-Die Kantone sind für die Erhebung der Daten nach Artikel 49 der Agrareinfuhrverordnung vom 26. Oktober 201148 verantwortlich.
+Die Kantone sind für die Erhebung der Daten nach Artikel 49 der Agrareinfuhrverordnung vom 26. Oktober 201149 verantwortlich.
 
-45
 46
 47
 48
+49
 
 Fassung gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
 Kraft seit 1. Jan. 2012 (AS 2011 5325).
@@ -597,7 +602,7 @@ Koordinationsstellen
 tone nach Artikel 21 beauftragen und ihnen weitere Aufgaben zuteilen.
 2 Es kann die Koordinationsstellen mit der Erhebung der Daten nach Artikel 49 der
 
-Agrareinfuhrverordnung vom 26. Oktober 201149 beauftragen.50
+Agrareinfuhrverordnung vom 26. Oktober 201150 beauftragen.51
 3 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrages.
@@ -605,7 +610,7 @@ Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungs
 5 Es beaufsichtigt die Stellen nach Absatz 1.
 
 3. Abschnitt: Verwaltungsmassnahmen
-Art. 2351
+Art. 2352
 Inhaberinnen und Inhaber einer GEB, die die Auflagen nach Artikel 6 Absatz 2 nicht
 einhalten, müssen auf der eingeführten Ware den AKZA entrichten.
 
@@ -615,17 +620,17 @@ Art. 24
 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 2552
+Art. 2553
 Art. 26
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-49
 50
 51
 52
+53
 
 10
 
@@ -641,13 +646,13 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
-Anhang 153
+Anhang 154
 (Art. 1 und 9)
 
 Gemüse und Obst
 Die Vermarktungsnormen der Europäischen Union für die unten aufgeführten
 Waren sind in der Durchführungsverordnung (EU) Nr. 543/2011 der Kommission
-vom 7. Juni 201154 mit Durchführungsbestimmungen zur Verordnung (EG)
+vom 7. Juni 201155 mit Durchführungsbestimmungen zur Verordnung (EG)
 Nr. 1234/2007 des Rates für die Sektoren Obst und Gemüse und Verarbeitungserzeugnisse aus Obst und Gemüse festgelegt.
 Tarifnummer
 
@@ -704,9 +709,9 @@ Position 0802.1100, Mandeln ohne Schale der Position
 Walnüsse ohne Schale der Position 0802.32, Pistazien der
 Positionen 0802.51 und 0802.52, Macadamia-Nüsse der
 
-53
-
 54
+
+55
 
 Ursprünglich: Anhang 2. Fassung gemäss Ziff. I der V vom 5. Okt. 2011 (AS 2011 5695).
 Bereinigt gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
@@ -789,7 +794,7 @@ Johannisbrot, frisch
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
-Anhang 255
+Anhang 256
 (Art. 4)
 Marktordnung
 Tarifnummern-Gruppe (Bezeichnung)
@@ -817,7 +822,7 @@ Frisches Gemüse und frisches Obst
 0709.4010/4019
 0709.4020/4029
 
-55
+56
 
 Ursprünglich Anhang 3. Eingefügt durch Ziff. II Abs. 2 der V vom 9. Juni 2006, in Kraft
 seit 1. Jan. 2007 (AS 2006 2527).
