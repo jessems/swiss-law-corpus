@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.03.1"
 title: "RÈGLEMENT d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/136135/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/136137/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24296"
 format: "pdf"
 ---
 
-Adopté le 30.05.2012, entrée en vigueur le 01.01.2013 - Etat au 01.01.2013 (en vigueur)
+Adopté le 30.05.2012, entrée en vigueur le 01.01.2013 - Etat au 01.07.2013 (en vigueur)
 
 RÈGLEMENT
 850.03.1
@@ -55,20 +55,28 @@ Procédure de demande de prestations catégorielles
 1
 La procédure de demande de prestations catégorielles est la suivante :
 1.
+2.
+
+3.
+4.
+5.
+6.
 
 L’autorité qui est saisie d’une demande de prestation catégorielle, recueille les informations nécessaires à la
 détermination du RDU du requérant.
-2. Elle informe le requérant sur les prestations catégorielles qui se trouvent en amont de la prestation requise selon
+Elle informe le requérant sur les prestations catégorielles qui se trouvent en amont de la prestation requise selon
 l’ordre établi à l’article 2 lettre a de la loi Aet dont il pourrait bénéficier et lui indique que ces prestations seront
 prises en compte dans le calcul du RDU.
-3. Le requérant indique à l’autorité les prestations qu’il requiert parmi celles prises en compte au sens du
+Le requérant indique à l’autorité les prestations qu’il requiert parmi celles prises en compte au sens du
 chiffre 2.
-4. Il signe une demande globale qui précise les prestations requises.
-5. Chaque autorité compétente évalue le droit à la prestation et le montant de cette dernière et renseigne le SI
+Il signe une demande globale qui précise les prestations requises.
+Chaque autorité compétente évalue le droit à la prestation et le montant de cette dernière et renseigne le SI
 RDU. Elle transmet sa décision au requérant, en lui indiquant les voies de droit.
-6. D’éventuelles réclamations ou recours contre des décisions d’octroi d’une prestation en amont n'affectent pas
+D’éventuelles réclamations ou recours contre des décisions d’octroi d’une prestation en amont n'affectent pas
 les procédures d'octroi des prestations en aval.
+
 2
+
 Pour les subsides aux primes de l’assurance-maladie, la législation spéciale est applicable en ce qui concerne la procédure
 lors du renouvellement annuel de la prestation.
 Art. 3
@@ -82,6 +90,11 @@ Les prestations complémentaires au sens de la loi sur les prestations compléme
 cantonales de la rente-pont Bne sont pas prises en compte pour le calcul du revenu déterminant, à l’exception de celui pour
 les subsides aux primes d’assurance-maladie et les prestations d’aide et de maintien à domicile au sens de l’article 4a de la
 loi sur l’aide aux personnes recourant à l’action médico-sociale C.
+
+850.03.1
+
+R. d'applic. LHPS
+
 3
 
 La perte commerciale de l'activité indépendante, ainsi que la perte commerciale non compensée et la perte sur
@@ -90,13 +103,8 @@ Art. 4
 Fortune 1
 1
 Pour le calcul de la fortune déterminante, des franchises équivalentes aux seuils d'imposition au sens des
-articles 58 et 60 de la loi sur les impôts directs cantonaux (ci-après : LI) A sont déduites de la fortune. Les dettes ne sont pas
+articles 58 et 60 de la loi sur les impôts directs cantonaux (ci-après : LI) Asont déduites de la fortune. Les dettes ne sont pas
 déduites de la fortune.
-
-850.03.1
-
-R. d'applic. LHPS
-
 2
 
 Les franchises sont appliquées à la fortune des personnes seules et à celle additionnée des conjoints et des partenaires
@@ -164,6 +172,11 @@ l’enfant.
 
 Lorsque la garde est partagée, en parts égales, entre les père et mère, les législations spéciales peuvent prévoir de prendre
 en considération l'enfant mineur du côté des deux parents, notamment pour l'octroi de la prestation.
+
+850.03.1
+
+Politique et organisation sociale
+
 Art. 9
 Attribution des enfants majeurs à l’unité économique de référence d’un parent séparé ou divorcé
 1
@@ -182,11 +195,6 @@ Attribution des enfants mineurs vivant dans des institutions ou des familles d�
 1
 L’enfant mineur économiquement dépendant vivant dans une institution ou une famille d’accueil est attribué à l’unité
 économique des parents mariés et non séparés.
-
-Politique et organisation sociale
-
-850.03.1
-
 2
 
 Si les parents sont séparés ou divorcés, l’enfant est attribué au parent qui a l’autorité parentale. En cas d’autorité parentale
@@ -219,10 +227,14 @@ Le ménage commun peut être établi sur la base des déclarations du requérant
 3
 
 Le ménage commun est présumé si :
+a.
+b.
 
-a. le requérant a un ou plusieurs enfants communs avec son partenaire et s’il vit avec lui dans le même ménage ou
-b. le requérant et son partenaire vivent dans le même ménage depuis au moins cinq ans.
+le requérant a un ou plusieurs enfants communs avec son partenaire et s’il vit avec lui dans le même ménage ou
+le requérant et son partenaire vivent dans le même ménage depuis au moins cinq ans.
+
 4
+
 Les législations spéciales peuvent prévoir que les alinéas 2 et 3 s’appliquent aux personnes ayant un lien de parenté avec
 le requérant qui vivent en ménage commun avec son partenaire.
 Art. 13
@@ -230,64 +242,28 @@ Enfants majeurs économiquement dépendants
 1
 Est considéré comme enfant majeur économiquement dépendant au sens de l’article 10, alinéa 1, lettre e de la loi Ala
 personne qui cumulativement :
-a. est âgée de moins de 26 ans durant l’année civile où la prestation est demandée,
-b. est en 1 èreformation,
-c. a un revenu mensuel net moyen de moins de Fr. 1'500.-.
+a.
+b.
+c.
 2
-Est considérée comme 1 èreformation au sens de l'alinéa 1 celle qui mène à l’obtention d’un titre reconnu par la
+
+est âgée de moins de 26 ans durant l’année civile où la prestation est demandée,
+est en 1 èreformation,
+a un revenu mensuel net moyen de moins de Fr. 1'500.-.
+
+Est considérée comme 1
 Confédération ou le Canton.
 3
+
+ère
+
+formation au sens de l'alinéa 1 celle qui mène à l’obtention d’un titre reconnu par la
 
 Sont également considérées comme 1 èreformation les mesures de transition reconnues qui préparent à une formation.
 
 Art. 14
 Données répertoriées dans le SI RDU
-1
-Le SI RDU contient pour l’UER dans son ensemble et pour les personnes composant l’UER les données suivantes :
-numéro d’assuré au sens de l’article 50c LAVS A ;
-numéro d’identification RDU ;
-noms, prénoms et adresses ;
-date de naissance et de décès ;
-sexe ;
-date de début, de fin et type d’autorisation de séjour ;
-nationalité ;
-état civil ;
-liens unissant les membres de l’UER (art. 10 LHPS B) ;
-éléments détaillés de la dernière décision de taxation des membres de l'UER ;
-montant des prestations catégorielles actuellement octroyées, limité à l'entretien s'agissant des bourses d'étude ;
-prestations suivantes actuellement octroyées:
-1. prestations complémentaires AVS/AI ;
-2. prestations complémentaires pour familles ;
-3. prestations cantonales de la rente pont ;
-4. revenu d’insertion ;
-5. prestations circonstancielles ;
-m. suivi des demandes ;
-n. noms et coordonnées du curateur ;
-o. montant du RDU ;
-p. informations financières supplémentaires nécessaires au calcul du revenu déterminant pour la prestation
-demandée ;
-q. versions numérisées des documents établissant les droits aux prestations ;
-r. autres informations nécessaires pour établir le droit aux prestations, selon une typologie décidée par le chef du
-département en charge du SI RDU, après validation par l’organe d’exploitation du SI RDU.
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
-l.
-
-850.03.1
-
-R. d'applic. LHPS
-
 2
-
 Les éléments détaillés de la décision de taxation mentionnés au 1 eralinéa, complémentaires aux éléments de base
 nécessaires pour le calcul du revenu déterminant unifié (revenu net, primes et cotisations OPP3, frais d'entretien
 d'immeubles excédentaires, déduction forfaitaire sur la fortune imposable, quinzième de la fortune imposable, fortune
@@ -298,8 +274,12 @@ b.
 pour les situations de taxation particulières et en cas d’actualisation de la situation financière (art. 5 et 6 du
 présent règlement)
 dans d’autres situations qui le nécessitent pour attribuer la prestation, par exemple si des déductions sur le
-revenu sont prévues par la législation spéciale.
 
+850.03.1
+
+R. d'applic. LHPS
+
+revenu sont prévues par la législation spéciale.
 Art. 15
 Accès différenciés par les utilisateurs aux données du SI RDU
 1
@@ -345,14 +325,18 @@ Les documents numérisés et les autres données contenus dans le SI RDU sont co
 modalités suivantes :
 a.
 
+b.
+
 Demandes de prestations, fichiers contenus dans la gestion électronique des documents (certificats de
 formation, jugements et conventions de divorce etc.), données concernant le calcul du revenu et des
 prestations :
 – 10 ans depuis la date du dernier octroi de la prestation.
-b. Décisions en rapport avec l’octroi, le refus et le remboursement de prestations, fichiers en rapport avec une
+Décisions en rapport avec l’octroi, le refus et le remboursement de prestations, fichiers en rapport avec une
 procédure de recours :
 – 10 ans dès l’entrée en force des décisions.
+
 2
+
 Les autorités signalent sans délai à l’organe d’exploitation du SI RDU si des données doivent exceptionnellement être
 conservées au-delà de la durée mentionnée au premier alinéa, notamment en matière de remboursement des prestations
 indûment perçues.
@@ -380,14 +364,15 @@ institutions cantonales, fédérales et communales et à des tiers.
 
 Pour le surplus, la loi sur la statistique cantonale As’applique.
 
-Politique et organisation sociale
-
-850.03.1
-
 Art. 21
 Organe responsable pour l’organisation et la gestion du SI RDU
 1
 L’organe responsable pour l’organisation et la gestion du SI RDU est la Direction des systèmes d’information.
+
+Politique et organisation sociale
+
+850.03.1
+
 Art. 22
 Organe d’exploitation du SI RDU
 1
@@ -398,6 +383,7 @@ SG du département) qui y associe les autorités au sens de l’article 12 de la
 Il a pour tâche de surveiller l’application conforme des règles régissant le SI RDU, à savoir notamment de
 a.
 b.
+
 c.
 d.
 e.
@@ -446,14 +432,14 @@ Les décisions relatives aux prestations au sens de l'article 2 de la loi Arendu
 règlement gardent leur validité jusqu'au renouvellement périodique de la prestation à partir du 1 erjanvier 2013. Sont
 réservées des demandes d'actualisation de la part du requérant déposées durant la période de validité.
 Art. 26
-Entrée en vigueur
+Entrée en vigueur2
 1
-Le Département de la santé et de l'action sociale est chargé de l'exécution de présent règlement qui entre en vigueur le 1
-er
+Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
 janvier 2013, sauf en ce qui concerne les prestations catégorielles d'aides aux études et à la formation professionnelle au
-sens de l'article 2, alinéa 1, lettre a) de la loi, pour lesquelles l'entrée en vigueur est fixée au 1 eraoût 2013, ainsi que les
+sens de l'article 2, alinéa 1, lettre a) de la loi, pour lesquelles l'entrée en vigueur est fixée au 1er août 2014, sous réserve de
+l'entrée en vigueur pour ces prestations des articles 14 à 24 du présent règlement avec effet au 1er août 2013, ainsi que les
 prestations circonstancielles d'offre d'accueil de jour des enfants au sens de l'article 2, alinéa 1, lettre b) de la loi, pour
-lesquelles l'entrée en vigueur est fixée au 1 erjanvier 2014.
+lesquelles l'entrée en vigueur est fixée au 1er août 2015.
 
 Accès des autorités et autres instances d'application aux données du SI RDU (art. 15, 1er al. du règlement RHPS)
 
@@ -941,12 +927,12 @@ O
 
 (1) et (2) en référence à l'article 14, alinéa 2 du règlement d'application LHPS
 
+en vigueur
+Etat au 01.07.2013
+
 Tableau des modifications ( RLHPS )
 
 850.03.1
-
-en vigueur
-Etat au 01.01.2013
 
 Règlement d’application de la loi du 9 novembre 2010 sur
 l’harmonisation et la coordination de l’octroi des prestations
@@ -975,19 +961,48 @@ bloc le 12.12.2012
 Actes liés
 Art.
 3
-4
 
 Alinéa(s)
 3
+
+4
+
+1
+
+850.03.1-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+
+historique
+
+Modification
+
+historique
+
+(RA/FAO 05.07.2013)
+
+ev le 01.07.2013
+
+(RA/FAO 05.07.2013)
+
+bloc le 26.06.2013
+Actes liés
+Art.
+26
+
+Alinéa(s)
 1
 
 En vigueur le
 
 Etat
-Introduction
 Modification
 
-historique
 historique
 
 850.03.1
@@ -1002,6 +1017,7 @@ Règlement d’application de la loi du 9 novembre 2010 sur l’harmonisation et
 coordination de l’octroi des prestations sociales et d’aide à la formation et au
 logement cantonales vaudoises (RLHPS)
 du 30.05.2012
+
 Préambule
 Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
