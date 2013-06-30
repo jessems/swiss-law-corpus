@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Ordonnance du 19 novembre 2003 sur le domaine des écoles polytechniques fédérales (Ordonnance sur le domaine des EPF)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le domaine des écoles polytechniques fédérales
 414.110.3
 
 (Ordonnance sur le domaine des EPF)
-du 19 novembre 2003 (Etat le 1er janvier 2013)
+du 19 novembre 2003 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 39, al. 2, de la loi du 4 octobre 1991 sur les EPF1,
@@ -94,20 +94,46 @@ Président
 
 1 La naissance et la fin des rapports de travail du président du Conseil des EPF sont
 
-régies par l’art. 2, al. 1 et 3, et l’art. 3 de l’ordonnance du 17 octobre 2001 sur la
-durée de fonction2.
+régies par l’art. 14, al. 2 et 3, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)2.3
 2 Les rapports de travail du président prennent fin à l’âge limite fixé à l’art. 21 de la
-loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)3.
+loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)4.
 Exceptionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà
 de l’âge ordinaire de la retraite, d’entente avec le président.
-3 ...4
-4 La rémunération est régie par l’art. 4, al. 1, de l’ordonnance du 17 octobre 2001 sur
+3 La rémunération se base sur la classe de salaire du secrétaire d’Etat du Secrétariat
 
-la durée de fonction.
+d’Etat à la formation, à la recherche et à l’innovation (SEFRI).5
+4 Le chef du Département fédéral des finances (DFF) procède à l’évaluation. Cette
+
+dernière est soumise à l’approbation de la Délégation des finances des Chambres
+fédérales (DélFin).6
 5 Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du
 
-domaine des EPF5 s’appliquent par analogie.
+domaine des EPF7 s’appliquent par analogie.
+
+2
+3
+4
+5
+6
+7
+
+2
+
+RS 172.220.1
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1797).
+RS 831.10
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1797).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1797).
+RS 172.220.113
+
+Domaine des EPF
+
 Art. 4
+
+414.110.3
 
 Planification, pilotage et controlling stratégique
 (art. 25, al. 1, let. a et c, loi sur les EPF)
@@ -118,29 +144,12 @@ niveau stratégique (controlling stratégique).
 2 Le controlling stratégique se réfère notamment au mandat de prestations et aux
 
 contrats d’objectifs.
-
-2
-3
-4
-5
-
-2
-
-RS 172.220.111.6
-RS 831.10
-Abrogé par le ch. I de l’O du 21 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6709).
-RS 172.220.113
-
-Domaine des EPF
-
 Art. 5
-
-414.110.3
 
 Propositions
 
 Le Conseil des EPF soumet au Département fédéral de l’économie, de la formation
-et de la recherche6 (DEFR) ses propositions à l’intention du Conseil fédéral, en
+et de la recherche8 (DEFR) ses propositions à l’intention du Conseil fédéral, en
 particulier en ce qui concerne:
 a.
 
@@ -166,7 +175,7 @@ la création et la suppression d’établissements de recherche.
 
 Art. 6
 
-Auditions7
+Auditions9
 
 Avant de prendre des décisions sur des affaires mentionnées à l’art. 5, let. a, c et e, le
 Conseil des EPF prend connaissance de l’avis des EPF et des établissements de
@@ -176,37 +185,28 @@ Section 3
 
 Direction des écoles et des établissements de recherche
 
-Art. 7
+Art. 710
 
 Rapports de travail des présidents des écoles et des directeurs
 des établissements de recherche
 (art. 17, al. 1, loi sur les EPF)
 
-1 Le Conseil fédéral fixe la date de l’entrée en fonction dans sa décision de nomina-
+1 Le Conseil fédéral fixe la date de l’entrée en fonction dans sa décision de nomi-
 
-tion.
-2 La naissance et la fin des rapports de travail sont régies par l’art. 2, al. 1 et 3, et
+nation.
 
-l’art. 3 de l’ordonnance du 17 octobre 2001 sur la durée de fonction8.
-3 Les rapports de travail prennent fin à l’âge limite fixé à l’art. 21 LAVS9. Exceptionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà de
-l’âge ordinaire de la retraite, d’entente avec la personne concernée.
-4 La rémunération est régie par l’art. 4, al. 1, de l’ordonnance du 17 octobre 2001 sur
-
-la durée de fonction.
-
-6
-
-7
 8
+
 9
+10
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007
 (RO 2007 355).
-RS 172.220.111.6
-RS 831.10
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1797).
 
 3
 
@@ -214,41 +214,120 @@ RS 831.10
 
 Haute école
 
-5 Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du
+2 La naissance et la fin des rapports de travail des présidents des écoles et des direc-
 
-domaine des EPF10 s’appliquent par analogie.
-6 Dans des cas particuliers dûment motivés, le Conseil fédéral peut procéder à un
+teurs des établissements de recherche sont régies par l’art. 14, al. 2 et 3, LPers11;
+sont réservées les dispositions de l’art. 28, al. 2, de la loi du 4 octobre 1991 sur les
+EPF.
+3 Les rapports de travail prennent fin à l’âge limite fixé à l’art. 21 LAVS12. Excep-
 
-engagement selon le code des obligations11.
-Art. 812
+tionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà de
+l’âge ordinaire de la retraite, d’entente avec la personne concernée.
+4 En cas de résiliation des rapports de travail sans qu’il y ait faute de l’employé ou
+
+d’un commun accord entre les parties, une indemnisation équivalant à une année de
+salaire au maximum peut être octroyée. Lors du calcul de l’indemnité, il faut plus
+particulièrement tenir compte des critères suivants:
+a.
+
+les motifs de résiliation;
+
+b.
+
+l’âge;
+
+c.
+
+la situation professionnelle et personnelle;
+
+d.
+
+la durée des rapports de travail.
+
+5 La rémunération se base sur la classe de salaire du Secrétaire d’Etat du SEFRI.
+6 Le chef du DFF procède aux évaluations. Ces dernières sont soumises à l’appro-
+
+bation de la DélFin.
+7 Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du
+
+domaine des EPF13 s’appliquent par analogie.
+8 Dans des cas particuliers dûment motivés, le Conseil fédéral peut procéder à un
+
+engagement basé sur le code des obligations14.
+Art. 7a15
+
+Activités accessoires
+
+1 Les activités accessoires rémunérées exercées par les présidents des écoles et par
+
+les directeurs des établissements de recherche sont régies par les dispositions de
+l’art. 11 de l’ordonnance du 19 décembre 2003 sur les salaires des cadres16.
+2 L’activité accessoire non rémunérée envisagée doit être notifiée au Conseil des
+
+EPF:
+
+11
+12
+13
+14
+15
+16
+
+4
+
+a.
+
+si elle est susceptible de compromettre les prestations au sens de l’art. 11,
+al. 3, de l’ordonnance du 19 décembre 2003 sur les salaires des cadres;
+
+b.
+
+si elle est susceptible de générer des conflits d’intérêts au sens de l’art. 11,
+al. 4, de l’ordonnance du 19 décembre 2003 sur les salaires des cadres.
+
+RS 172.220.1
+RS 831.10
+RS 172.220.113
+RS 220
+Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1797).
+RS 172.220.12
+
+Domaine des EPF
+
+414.110.3
+
+3 Lorsqu’elle est susceptible de nuire à la réputation du domaine des EPF, l’activité
+
+accessoire envisagée doit également être notifiée.
+4 Le Conseil des EPF peut interdire l’exercice d’une activité accessoire soumise à
+
+autorisation ou l’assortir de charges et de conditions; sont réservées les compétences
+définies à l’art. 11, al. 2, de l’ordonnance du 19 décembre 2003 sur les salaires des
+cadres.
+5 Si la part du revenu provenant d’activités accessoires doit être remise à l’em-
+
+ployeur aux termes de l’art. 11, al. 5, de l’ordonnance du 19 décembre 2003 sur les
+salaires des cadres, c’est l’EPF ou l’établissement de recherche dont relève la personne considérée qui en est le bénéficiaire.
+6 Le Conseil fédéral peut décider, sur demande, de lever entièrement ou partielle-
+
+ment l’obligation de remettre à l’employeur la part du revenu provenant d’activités
+accessoires.
+7 Le Conseil des EPF peut édicter des instructions sur la procédure de notification et
+
+le contrôle du respect des dispositions relatives aux activités accessoires.
+Art. 817
 
 Droit de proposition
 
-Les présidents des écoles et les directeurs des établissements de recherche proposent
-au Conseil des EPF respectivement la nomination des autres membres de la direction
-de leur école et l’engagement des autres membres de la direction de leur établissement.
-Art. 9
-
-Motif particulier justifiant la résiliation du contrat de travail
-des autres membres de la direction
-
-1 Le contrat de travail conclu avec les autres membres de la direction des EPF et des
-
-établissements de recherche prévoit que la cessation de toute collaboration fructueuse avec le président de l’école ou le directeur d’établissement constitue un motif
-de résiliation ordinaire du contrat selon l’art. 12, al. 6, let. f, de la loi du 24 mars
-2000 sur le personnel de la Confédération (LPers)13.
-2 Avant la décision, la personne concernée est entendue par le Conseil des EPF.
-3 Si le contrat est résilié pour le motif visé à l’al. 1, une indemnité peut être versée
-
-selon l’art. 19, al. 5, LPers. L’indemnité correspond au moins à un salaire mensuel et
-ne peut dépasser deux salaires annuels.
+Les présidents des écoles et les directeurs des établissements de recherche soumettent au Conseil des EPF une proposition en vue de l’engagement des autres membres
+de la direction de leur école ou de leur établissement de recherche.
+Art. 918
 
 Section 4
-
-Mandat de prestations et réalisation
-
 Art. 10
 
+Mandat de prestations et réalisation
 Préparation du mandat de prestations
 (art. 33 loi sur les EPF)
 
@@ -266,27 +345,22 @@ Modification du mandat de prestations
 1 Le Conseil des EPF peut proposer au DEFR des modifications du mandat de
 
 prestations.
-10
-11
-12
-13
-
-4
-
-RS 172.220.113
-RS 220
-Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007
-(RO 2007 355).
-RS 172.220.1
-
-Domaine des EPF
-
-414.110.3
-
 2 Les dispositions de l’art. 10 s’appliquent par analogie aux modifications du mandat
 
 de prestations.
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1797).
+Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1797).
+
+5
+
+414.110.3
 Art. 12
+
+Haute école
 
 Contrats d’objectifs et allocation des ressources
 (art. 33a loi sur les EPF)
@@ -326,9 +400,11 @@ prestations sur la base d’évaluations et des rapports annuels. Dans ce cadre 
 de prestations de la période suivante.
 
 Section 5
-Art. 15
 
 Finances du domaine des EPF
+
+Art. 15
+
 Budget et comptes
 (art. 35, al. 1, loi sur les EPF)
 
@@ -339,12 +415,13 @@ que le comptes annuels consolidés.
 
 annexe du budget et du compte d’Etat de la Confédération.
 
-5
+6
 
-414.110.3
+Domaine des EPF
+
 Art. 16
 
-Haute école
+414.110.3
 
 Présentation
 (art. 35, al. 1, loi sur les EPF)
@@ -419,13 +496,12 @@ l’Administration fédérale des finances et le domaine des EPF.
 2 Le trafic des paiements du domaine des EPF se fait par l’intermédiaire de comptes
 
 ouverts auprès d’instituts financiers de droit privé ou public.
-6
-
-Domaine des EPF
-
-Art. 19a14
+7
 
 414.110.3
+Art. 19a19
+
+Haute école
 
 Gestion des risques
 
@@ -494,22 +570,22 @@ Dispositions transitoires
 domaine des EPF au 1er janvier 2005 et passent au patrimoine des EPF et des établissements de recherche.
 2 Les dispositions promulguées sur la base de l’ordonnance du 6 décembre 1999 sur
 
-le domaine des EPF15 restent en vigueur jusqu’à leur remplacement par de nouvelles
+le domaine des EPF20 restent en vigueur jusqu’à leur remplacement par de nouvelles
 
-14
-15
+19
+20
 
-Introduit par le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007 (RO 2007
-355).
+8
+
+Introduit par le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007
+(RO 2007 355).
 [RO 2000 198]
 
-7
+Domaine des EPF
 
 414.110.3
 
-Haute école
-
-dispositions fondées sur la modification du 21 mars 200316 de la loi sur les EPF ou
+dispositions fondées sur la modification du 21 mars 200321 de la loi sur les EPF ou
 sur la présente ordonnance.
 3 Les dispositions de la législation sur les finances fédérales s’appliquent subsidiai-
 
@@ -521,15 +597,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-16
-
-8
+21
 
 RO 2003 4265
 
-Domaine des EPF
+9
 
 414.110.3
+
+Haute école
+
 Annexe
 (art. 20)
 
@@ -539,42 +616,44 @@ Sont abrogées:
 1.
 
 l’ordonnance du 6 décembre 1999 sur le domaine des écoles polytechniques
-fédérales17;
+fédérales22;
 
 2.
 
-l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales18;
+l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales23;
 
 3.
 
-l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux19;
+l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux24;
 
 4.
 
-l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer20;
+l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer25;
 
 5.
 
 l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral de recherches
-sur la forêt, la neige et le paysage21;
+sur la forêt, la neige et le paysage26;
 
 6.
 
 l’ordonnance du 13 janvier 1993 concernant le Laboratoire fédéral d’essai
-des matériaux et de recherche22.
+des matériaux et de recherche27.
 
 II
 Les ordonnances suivantes sont modifiées comme suit:
 
-…23
+…28
 
-17
-18
-19
-20
-21
 22
 23
+24
+25
+26
+27
+28
+
+10
 
 [RO 2000 198, 2001 2197 annexe ch. II 5]
 [RO 1993 832, 1995 3852]
@@ -583,11 +662,3 @@ Les ordonnances suivantes sont modifiées comme suit:
 [RO 1993 849]
 [RO 1993 853, 2002 1619]
 Les mod. peuvent être consultées au RO 2004 305.
-
-9
-
-414.110.3
-
-10
-
-Haute école
