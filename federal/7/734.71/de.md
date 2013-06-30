@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20130301-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Stromversorgungsverordnung
 734.71
 
 (StromVV)
-vom 14. März 2008 (Stand am 1. März 2013)
+vom 14. März 2008 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 20071
@@ -90,8 +90,7 @@ bzw. den Bezug von elektrischer Energie in einem bestimmten Zeitraum;
 b.
 
 Ausgleichsenergie: Elektrizität, die zum Ausgleich der Differenz zwischen
-dem effektiven Bezug bzw. der Lieferung einer Bilanzgruppe und deren
-Bezug bzw. deren Lieferung nach Fahrplan in Rechnung gestellt wird;
+dem effektiven Bezug bzw. der Lieferung einer Bilanzgruppe und deren Bezug bzw. deren Lieferung nach Fahrplan in Rechnung gestellt wird;
 
 c.
 
@@ -99,11 +98,8 @@ Ein- bzw. Ausspeisepunkt: Netzpunkt, an welchem ein eingehender bzw. ausgehender
 
 d.
 
-Bilanzmanagement: Gesamtheit der technischen, organisatorischen und
-abrechnungstechnischen Massnahmen zur ständigen Aufrechterhaltung der
-elektrischen Energie- und Leistungsbilanz im Elektrizitätssystem; dazu
-gehören insbesondere Fahrplanmanagement, Messdatenmanagement und
-Bilanzausgleichsmanagement;
+Bilanzmanagement: Gesamtheit der technischen, organisatorischen und abrechnungstechnischen Massnahmen zur ständigen Aufrechterhaltung der
+elektrischen Energie- und Leistungsbilanz im Elektrizitätssystem; dazu gehören insbesondere Fahrplanmanagement, Messdatenmanagement und Bilanzausgleichsmanagement;
 
 e.
 
@@ -150,11 +146,9 @@ Stromversorgungsverordnung
 
 734.71
 
-2 Sie
+2 Sie legen entsprechende Richtlinien für die Abgeltung beim Wechsel von An-
 
-legen entsprechende Richtlinien für die Abgeltung beim Wechsel von
-Anschlüssen fest.
-
+schlüssen fest.
 3 Über Streitfälle betreffend die Zuordnung von Endverbrauchern, Elektrizitätser-
 
 zeugern und Netzbetreibern sowie die Abgeltung beim Wechsel von Anschlüssen
@@ -221,8 +215,7 @@ Energie
 
 4 Bei einer Gefährdung des stabilen Netzbetriebs hat die nationale Netzgesellschaft
 
-von Gesetzes wegen alle Massnahmen zu treffen oder anzuordnen, die für die
-Gewährleistung der Netzsicherheit notwendig sind (Artikel 20 Absatz 2 Buchstabe c
+von Gesetzes wegen alle Massnahmen zu treffen oder anzuordnen, die für die Gewährleistung der Netzsicherheit notwendig sind (Artikel 20 Absatz 2 Buchstabe c
 StromVG). Wird eine Anordnung der nationalen Netzgesellschaft nicht befolgt, so
 kann diese auf Kosten des Adressaten der Anordnung eine Ersatzmassnahme treffen.
 5 Pflichten aus Vereinbarungen nach den Absätzen 2 und 3 und die Überbindung
@@ -850,6 +843,98 @@ und Regelleistungsvorhaltung besteht und Missbräuche verhindert werden. Die
 Preise für Ausgleichsenergie orientieren sich an den Kosten für Regelenergie. Resultiert aus dem Verkauf von Ausgleichsenergie ein Gewinn, ist er mit den Kosten nach
 Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
 
+4a. Kapitel:25 Informationen zum Elektrizitätsgrosshandelsmarkt
+Art. 26a
+
+Informationspflicht
+
+1 Wer Sitz oder Wohnsitz in der Schweiz hat, an einem Elektrizitätsgrosshandels-
+
+markt in der EU teilnimmt und aufgrund der Verordnung (EU) Nr. 1227/2011 (EUREMIT-Verordnung)26 verpflichtet ist, den Behörden der EU oder der Mitgliedstaaten Informationen zu liefern, muss die gleichen Informationen gleichzeitig und in
+gleicher Form auch der ElCom liefern.
+24
+25
+26
+
+SR 730.0
+Eingefügt durch Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. Juli 2013
+(AS 2013 559).
+Verordnung (EU) Nr. 1227/2011 des Europäischen Parlaments und des Rates vom
+25. Okt. 2011 über die Integrität und Transparenz des Energiegrosshandelsmarkts,
+Fassung gemäss ABl. L 326 vom 8.12.2011, S. 1.
+
+13
+
+734.71
+
+Energie
+
+2 Der ElCom zu liefern sind insbesondere Angaben:
+
+a.
+
+zu Transaktionen von Grosshandelsprodukten;
+
+b.
+
+über die Kapazität, die Verfüg- und Nichtverfügbarkeit und die Nutzung von
+Anlagen zur Produktion und zur Übertragung von Elektrizität.
+
+3 Der ElCom sind überdies diejenigen Insiderinformationen zu liefern, die aufgrund
+
+der EU-REMIT-Verordnung veröffentlicht worden sind. Die ElCom kann den
+Zeitpunkt für die Lieferung dieser Daten bestimmen.
+4 Zusätzlich sind gegenüber der ElCom Firma oder Name, Rechtsform sowie Sitz
+
+oder Wohnsitz anzugeben. Statt dieser Angaben kann auch der Datensatz geliefert
+werden, der in der EU gemäss der EU-REMIT-Verordnung für die Registrierung
+erforderlich ist.
+5 Die ElCom kann Ausnahmen von der Informationspflicht gestatten, insbesondere
+
+wenn von den fraglichen Angaben zu erwarten ist, dass sie für die Elektrizitätsmärkte von marginaler Bedeutung sind.
+6 Als Grosshandelsprodukte gelten, unabhängig davon, ob sie an der Börse oder auf
+
+andere Weise gehandelt werden:
+a.
+
+Verträge betreffend die Übertragung und die Lieferung von Elektrizität, bei
+denen es nicht unmittelbar um die Nutzung durch Endverbraucher geht;
+
+b.
+
+Derivate betreffend die Erzeugung, den Handel, die Lieferung und den
+Transport von Elektrizität.
+
+Art. 26b
+
+Bearbeitung durch die ElCom
+
+1 Die ElCom kann die von den informationspflichtigen Personen erhaltenen Daten
+
+bearbeiten.
+2 Sie bestimmt den Zeitpunkt der erstmaligen Datenlieferung.
+
+Art. 26c
+
+Informationssystem
+
+1 Die ElCom betreibt für die Daten ein Informationssystem, das sie nach Artikel 26a
+
+Absätze 2 Buchstaben a und b sowie 3 und 4 gliedert.
+2 Sie gewährleistet einen sicheren Betrieb des Systems und schützt die Daten mit
+
+organisatorischen und technischen Mitteln vor unberechtigtem Zugriff.
+3 Sie bewahrt die Daten so lange auf, wie sie sie braucht, längstens aber zehn Jahre
+
+nach der Datenlieferung. Danach bietet sie sie dem Bundesarchiv an. Daten, die das
+Bundesarchiv nicht für archivierungswürdig hält, werden gelöscht.
+
+14
+
+Stromversorgungsverordnung
+
+734.71
+
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 27
@@ -859,17 +944,6 @@ de zugewiesen ist.
 2 Es erlässt die notwendigen technischen und administrativen Vorschriften.
 3 Es erstattet dem Bundesrat regelmässig, erstmals spätestens vier Jahre nach Inkrafttreten der Verordnung, Bericht über die Zweckmässigkeit, Wirksamkeit und
 Wirtschaftlichkeit der Massnahmen des StromVG und der Verordnung.
-
-24
-
-SR 730.0
-
-13
-
-734.71
-
-Energie
-
 4 Die Netzbetreiber konsultieren vor dem Erlass von Richtlinien nach Artikel 3
 
 Absätze 1 und 2, 7 Absatz 2, 8 Absatz 2, 12 Absatz 2, 13 Absatz 1, 17 und 23 Absatz 2 insbesondere die Vertreter der Endverbraucher und der Erzeuger. Sie veröffentlichen die Richtlinien über eine einzige frei zugängliche Adresse im Internet.
@@ -878,7 +952,7 @@ einigen oder sind diese nicht sachgerecht, so kann das BFE in diesen Bereichen
 Ausführungsbestimmungen erlassen.
 5 Für den Beizug von privaten Organisationen gelten die Artikel 23–25 der Energie-
 
-verordnung vom 7. Dezember 199825 sinngemäss.
+verordnung vom 7. Dezember 199827 sinngemäss.
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 28
@@ -890,7 +964,7 @@ Art. 29
 Lastgangmessung mit automatischer Datenübermittlung
 
 Erzeuger mit Anschlussbedingungen nach Artikel 28a des Energiegesetzes vom
-26. Juni 199826 sind unabhängig von ihrer Anschlussleistung von der Pflicht zur
+26. Juni 199828 sind unabhängig von ihrer Anschlussleistung von der Pflicht zur
 Installation einer Lastgangmessung mit automatischer Datenübermittlung nach
 Artikel 8 Absatz 5 befreit.
 Art. 30
@@ -900,6 +974,19 @@ Anpassung bestehender Vertragverhältnisse
 1 Verstossen Bestimmungen von bestehenden Verträgen gegen die Vorschriften über
 
 den Netzzugang oder das Netznutzungsentgelt, sind sie ungültig.
+
+27
+28
+
+SR 730.01
+SR 730.0
+
+15
+
+734.71
+
+Energie
+
 2 Führt das Wegfallen von nicht mehr rechtmässigen Bestimmungen zu einer unver-
 
 hältnismässigen Benachteiligung der einen Vertragspartei, so hat sie Anspruch auf
@@ -909,19 +996,7 @@ Die Verwendung von Einnahmen aus marktorientierten Zuteilungsverfahren gemäss
 Artikel 32 StromVG bedarf einer Bewilligung der ElCom. Der Antrag nach Artikel 20 Absatz 1 an die ElCom muss die weiteren Kosten im Übertragungsnetz ausweisen und darlegen, inwiefern diese nicht durch das Netznutzungsentgelt gedeckt
 sind.
 
-25
-26
-
-14
-
-SR 730.01
-SR 730.0
-
-Stromversorgungsverordnung
-
-734.71
-
-4. Abschnitt:27
+4. Abschnitt:29
 Übergangsbestimmungen zur Änderung vom 12. Dezember 2008
 Art. 31a
 
@@ -942,7 +1017,7 @@ ohne die Reduktion nach Absatz 1 verrechnet werden darf.
 3 Ist das Netznutzungsentgelt für das Jahr 2009 kleiner als das ausgewiesene Netz-
 
 nutzungsentgelt für das Jahr 2008, so kann die ElCom für das Jahr 2009 die Anwendung des Netznutzungsentgelts des Jahres 2008 genehmigen.
-Art. 31b28
+Art. 31b30
 Art. 31c
 
 Anwendung der neuen Tarife, Veröffentlichung und Rückerstattung
@@ -951,6 +1026,21 @@ Anwendung der neuen Tarife, Veröffentlichung und Rückerstattung
 
 aus Artikel 13, 31a und 31b ergebenden voraussichtlichen Tarife.
 2 Sie veröffentlichen diese Tarife gemäss Artikel 10 bis spätestens zum 1. April 2009.
+
+29
+30
+
+16
+
+Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6467).
+Aufgehoben durch Ziff. I der V vom 30. Jan. 2013, mit Wirkung seit 1. März 2013
+(AS 2013 559).
+
+Stromversorgungsverordnung
+
+734.71
+
 3 Sie erstatten die Differenz zu den bis Ende März 2009 in Rechnung gestellten
 
 Tarifen so schnell als möglich, spätestens mit der nach dem 1. Juli 2009 folgenden
@@ -966,34 +1056,18 @@ Verfahren.
 2 Verfügungen von Behörden, gegen die kein Rechtsmittel ergriffen wurde, können
 auf Antrag oder von Amtes wegen an die Artikel 13 Absatz 4, 15 Absatz 2 Buchstabe a, 31a–31c angepasst werden, wenn das öffentliche Interesse an der Anwendbarkeit dieser Bestimmungen das private Interesse am Bestand der Verfügung überwiegt.
 
-27
-28
-
-Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6467).
-Aufgehoben durch Ziff. I der V vom 30. Jan. 2013, mit Wirkung seit 1. März 2013
-(AS 2013 559).
-
-15
-
-734.71
-
-Energie
-
-5. Abschnitt: Inkrafttreten29
+5. Abschnitt: Inkrafttreten31
 Art. 32
 
-…30
+…32
 
 1 Diese Verordnung tritt unter Vorbehalt der Absätze 2–4 am 1. April 2008 in Kraft.
 2 Artikel 11 Absätze 1 und 4 tritt am 1. Januar 2009 in Kraft.
 3 Artikel 2 Absatz 2 Buchstabe d tritt am 1. Januar 2010 in Kraft.
 4 Anhang Ziff. 2 (Energieverordnung) tritt wie folgt in Kraft:
 
-29
-30
-
-16
+31
+32
 
 a.
 
@@ -1013,11 +1087,13 @@ Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
 (AS 2008 6467).
 
+17
+
 734.71
 
-Stromversorgungsverordnung
+Energie
 
-Anhang 131
+Anhang 133
 (Art. 13 Abs. 3bis)
 
 Bestimmung des durchschnittlichen Kapitalkostensatzes
@@ -1078,16 +1154,16 @@ der Höhe des risikolosen Zinssatzes für das Fremdkapital festgelegt. Liegt
 dieser bei 2 Prozent oder darunter, so kommt für den Bonitätszuschlag ein
 5-Jahres-Durchschnitt zur Anwendung. Liegt er über 2 Prozent, so wird der
 
-31
+33
+
+18
 
 Eingefügt durch Ziff. II der V vom 30. Jan. 2013, in Kraft seit 1. März 2013
 (AS 2013 559).
 
-17
+Stromversorgungsverordnung
 
 734.71
-
-Energie
 
 Bonitätszuschlag über den Jahresdurchschnitt des vorangegangenen Kalenderjahres ermittelt.
 2.4
@@ -1153,13 +1229,13 @@ c. 5,5 Prozent oder mehr:
 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist
 (Ziff. 2.2), liegen bei 4,5 und 5,5 Prozent.
 
-18
+19
 
-Stromversorgungsverordnung
+734.71
 
 5
 
-734.71
+Energie
 
 Levered Beta
 
@@ -1222,11 +1298,11 @@ h. 5,0 Prozent oder mehr:
 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist
 (Ziff. 2.3), liegen bei 2,0, 2,5, 3,0, 3,5, 4,0, 4,5 und 5,0 Prozent.
 
-19
+20
+
+Stromversorgungsverordnung
 
 734.71
-
-Energie
 
 7
 
@@ -1261,28 +1337,23 @@ e. 1,375 Prozent und mehr:
 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist
 (Ziff. 2.3), liegen bei 0,625, 0,875, 1,125 und 1,375 Prozent.
 
-20
-
-Stromversorgungsverordnung
-
-734.71
-Anhang 232
-(Art. 28)
-
-Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-…33
-
-32
-33
-
-Usprünglich: Anhang.
-Die Änderungen können unter AS 2008 1223 konsultiert werden.
-
 21
 
 734.71
 
+Energie
+
+Anhang 234
+(Art. 28)
+
+Änderung bisherigen Rechts
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…35
+
+34
+35
+
 22
 
-Energie
+Usprünglich: Anhang.
+Die Änderungen können unter AS 2008 1223 konsultiert werden.
