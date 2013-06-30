@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/12527/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/12529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -19,15 +19,15 @@ Vom 23. Oktober 1984
 
 GS 28.710
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983 2 und § 6 der Verordnung vom
-6. Juni 1983 3 zum Verwaltungsorganisationsgesetz, beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983 2 und § 6 des Dekrets vom
+6. Juni 1983 3 zum Verwaltungsorganisationsgesetz, beschliesst:4
 A.
 
 Allgem eine Bestimmungen
 
 §1
 Aufgaben
-In den Geschäftsbereich der Sicherheitsdirektion (kurz: Direktion) fallen namentlich:4
+In den Geschäftsbereich der Sicherheitsdirektion (kurz: Direktion) fallen namentlich:5
 a. im Bereich des Justizwesens:
 1.
 juristische Vorbereitung der Gesetzgebung,
@@ -36,38 +36,37 @@ Begutachtung der vom Regierungsrat zugewiesenen Rechtsfragen,
 3.
 Massnahmen staatsrechtlicher Natur im Verkehr mit anderen Kantonen, dem Bund oder dem Ausland,
 4.
-Aufsicht über die Erbschafts-, Grundbuch-, Betreibungs- und Konkursämter sowie über das Notariatswesen und das Handels- und Güterrechtsregister5 ;
-6
+Aufsicht über die Erbschafts-, Grundbuch-, Betreibungs- und Konkursämter sowie über das Notariatswesen und das Handels- und Güterrechtsregister6 ;
+7
 5.
 Kindes- und Erwachsenenschutz,
-6.7
-administrative Aufsicht über die Staatsanwaltschaft,
+6.8
+administrative und organisatorische Aufsicht über die Staatsanwaltschaft,
 7.
 Aufsicht über die Stiftungen und die Einrichtungen der beruflichen
 Vorsorge,
-8.8 Bürgerrechtswesen,
-9.9 Aufsicht über den Datenschutz;
-10.10 Zivilstandswesen
+8.9 Bürgerrechtswesen,
+9.10 Aufsicht über den Datenschutz;
 1 Fassung vom 27. Mai 2008 (GS 36.663), in Kraft seit 1. Juli 2008.
-2 SGS 140, GS 28.436
-3 SGS 140.1, GS 28.448
-4 Fassung vom 27. Mai 2008 (GS 36.663), in Kraft seit 1. Juli 2008.
-5 Fassung vom 26. Januar 1999 (GS 33.584), in Kraft seit 1. Februar 1999.
-6 Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
-7 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-8 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-9 Ergänzung vom 13. August 1991 (GS 30.639), in Kraft seit 1. Januar 1992.
-10 Ergänzung vom 26. Januar 1999 (GS 33.584), in Kraft seit 1. Februar 1999.
+2 GS 28.436, SGS 140
+3 GS 28.448, SGS 140.1
+4 Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+5 Fassung vom 27. Mai 2008 (GS 36.663), in Kraft seit 1. Juli 2008.
+6 Fassung vom 26. Januar 1999 (GS 33.584), in Kraft seit 1. Februar 1999.
+7 Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
+8 Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+9 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+10 Ergänzung vom 13. August 1991 (GS 30.639), in Kraft seit 1. Januar 1992.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 2
 
 145.11
 
-b.3
+b.4
 
-c.5
+c.6
 
 1
 2
@@ -76,8 +75,9 @@ c.5
 5
 6
 
-11.1 Integrationsfragen
-12.2 Kindesschutz- und Familienfragen.
+10.1 Zivilstandswesen
+11.2 Integrationsfragen
+12.3 Kindesschutz- und Familienfragen.
 im Bereich des Polizeiwesens:
 1.
 Sicherheits-, Kriminal- und Verkehrspolizei,
@@ -103,7 +103,8 @@ Identitätskarten),
 12. Bewilligungen, Vollzug und Aufsicht im Bereich des Reisendengewerbes,
 13. Bewilligungen, Vollzug und Aufsicht im Bereich des Gastgewerbes und
 des Alkoholverkaufs,
-14.4 Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Spielautomaten, der Geschicklichkeitsspiele und der Unterhaltungsspiele (Tombola, Lottospiele, andere Unterhaltungsspiele,
+5
+14. Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Spielautomaten, der Geschicklichkeitsspiele und der Unterhaltungsspiele (Tombola, Lottospiele, andere Unterhaltungsspiele,
 Totalisatorwetten);
 15. Aufsicht über das Filmwesen,
 16. Verwaltung des Lotteriefonds,
@@ -118,22 +119,23 @@ Vollzug der Vorschriften über den W ehrpflichtersatz,
 4.
 Aufsicht über das Schiesswesen ausser Dienst und Ernennung der
 kantonalen Schiesskommission,
-5.6 Aufsicht über den W affenplatz Liestal,
 
+Ergänzung vom 26. Januar 1999 (GS 33.584), in Kraft seit 1. Februar 1999.
 Ergänzung vom 29. Mai 2007 (GS 36.125), in Kraft seit 1. August 2007.
 Ergänzung vom 27. Mai 2008 (GS 36.663), in Kraft seit 1. Juli 2008.
 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 Fassung vom 15. Juni 2010 (GS 37.165), in Kraft seit 1. Juli 2010.
 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-Fassung vom 27. Mai 2008 (GS 36.663), in Kraft seit 1. Juli 2008.
 
 3
 
 145.11
+5.7
 6.
 7.
 8.
 
+Aufsicht über den W affenplatz Liestal,
 Vollzug der Gesetzgebung über den Bevölkerungsschutz und den
 Zivilschutz,
 Leitung und Sicherstellung der Einsatzbereitschaft des Kantonalen
@@ -142,12 +144,12 @@ Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandos.
 
 §2
 Dienststellen
-1 1
+1 2
 Die Direktion umfasst folgende Dienststellen:
 a. Generalsekretariat,
 b. Amt für Migration,
 c. Amt für Militär und Bevölkerungsschutz,
-d.2 Massnahmezentrum für junge Erwachsene Arxhof
+d.3 Massnahmezentrum für junge Erwachsene Arxhof
 e. Bezirksschreibereien (6),
 f. Jugendanwaltschaft,
 g. Motorfahrzeugkontrolle,
@@ -155,11 +157,11 @@ h. Polizei Basel-Landschaft,
 i. Rechtsdienst des Regierungsrates,
 k. Staatsanwaltschaft.
 2
-
-Die Motorfahrzeugprüfstation beider Basel ist der Direktion administrativ zugeordnet.3
+Die Motorfahrzeugprüfstation beider Basel ist der Direktion administrativ zugeordnet.4
 3
-...4
-§ 2a5
+...5
+
+§ 2a6
 Bereiche
 1
 Die Dienststellen sind folgenden Bereichen zugeordnet:
@@ -171,37 +173,36 @@ und Bevölkerungsschutz und die Motorfahrzeugkontrolle
 d. Bereich Sicherheit 2: umfassend die Jugendanwaltschaft, das Massnahmenzentrum für junge Erwachsene Arxhof und die Staatsanwaltschaft,
 e. Bereich Zivilrecht: umfassend die Bezirksschreiberei Arlesheim, die Bezirksschreiberei Binningen, die Bezirksschreiberei Laufen, die Bezirksschreiberei
 Liestal, die Bezirksschreiberei Sissach und die Bezirksschreiberei W aldenburg.
-2
 
 1
 2
 3
 4
 5
+6
 
-Der Rechtsdienst des Regierungsrates ist keinem Bereich zugeordnet.
-
+Fassung vom 27. Mai 2008 (GS 36.663), in Kraft seit 1. Juli 2008.
 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 Fassung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
 Fassung vom 13. Dezember 1988 (GS 29.794), in Kraft seit 1. Januar 1989.
 Aufgehoben am 23. Oktober 2007 (GS 36.329), rückwirkend ab 1. Oktober 2007.
 Ergänzung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 4
+2
 
 145.11
+Der Rechtsdienst des Regierungsrates ist keinem Bereich zugeordnet.
 
 § 31
 Direktionsvorsteherin oder Direktionsvorsteher
+1
 Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Pflichtenhefte
 für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung.
 2
 Sie oder er oder die Generalsekretärin oder der Generalsekretär als Beauftragte/er überweist den Bereichen die in ihren Geschäftsbereich fallenden Aufgaben.
-
-1
-
 § 3a2
 Bereichsleiterinnen und Bereichsleiter
 1
@@ -313,13 +314,14 @@ Aufgehoben am 7. Januar 1986 (GS 29.188), mit Wirkung ab 1. Januar 1986.
 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 Fassung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 6
 
 145.11
 
-gilt die Verordnung des Landrats vom 1. Juni 1993 1 über das Massnahmezentrum für junge Erwachsene Arxhof.
+gilt die Verordnung vom 1. Juni 1993 1 über das Massnahmezentrum für junge
+Erwachsene Arxhof.2
 § 12
 Bezirksschreibereien
 Die Bezirksschreibereien haben die Befugnisse, die ihnen die Gesetzgebung
@@ -329,8 +331,8 @@ b. Grundbuchführung,
 c. Verschreibungsprotokoll für Viehverpfändungen,
 d. Eigentumsvorbehaltsregister,
 e. Betreibungs- und Konkurswesen,
-f.2 Erbschaftswesen,
-g.3 Öffentliche Grundstücksversteigerungen.
+f.3 Erbschaftswesen,
+g.4 Öffentliche Grundstücksversteigerungen.
 
 1
 
@@ -348,16 +350,16 @@ Der Bezirksschreiberei Arlesheim sind überdies zugeordnet:
 a. die Zivilrechtsabteilung 1, bestehend aus den Ressorts:
 1. Adoptionen und Namensänderungen
 2. Bürgerrechtswesen
-3.5 Kindes- und Erwachsenenschutz
+3.6 Kindes- und Erwachsenenschutz
 3. Kantonales Vormundschaftsamt und Amtsvormundschaften
 4. Zivilstandswesen, einschliesslich Zivilstandsämter
-5. ...6
+5. ...7
 b. die Zivilrechtsabteilung 2, bestehend aus den Ressorts:
 1. Handelsregisteramt
-2. ...7
-4 4
+2. ...8
+4 5
 
-§ 12a 8
+§ 12a 9
 
 Selbständige Aufgabenerledigung durch Zivilrechtsabteilungen
 1 und 2
@@ -369,8 +371,10 @@ Der Bezirksschreiberei Arlesheim werden die folgenden Aufgaben der Sicher1
 6
 7
 8
+9
 
 GS 31.246, SGS 266.11
+Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 Ergänzung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 Ergänzung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
@@ -436,7 +440,7 @@ Ergänzung vom 8. November 2011 (GS 37.684), in Kraft seit 1. Januar 2012.
 SR 210
 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 
-90 - 1.1.2013
+91 - 1.9.2013
 
 8
 
@@ -457,29 +461,93 @@ Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetzgebung
 Sie besteht aus der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, den Jugendanwältinnen und Jugendanwälten, den Untersuchungsbeauftragten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat.2
 § 15 3
 Polizei Basel-Landschaft
-Die Organisation, Aufgaben und Befugnisse der Polizei Basel-Landschaft richten
-sich nach dem Polizeigesetz4 und der Verordnung zum Polizeigesetz 5 .
-§ 166
+1
+Die Aufgaben und Befugnisse der Polizei Basel-Landschaft richten sich nach
+der Polizei- und Strafprozessgesetzgebung.
+2
+Die Polizei Basel-Landschaft gliedert sich wie folgt:
+a. Leitung (Polizeikommandantin oder Polizeikommandant),
+b. Hauptabteilung Sicherheit und Ordnung,
+c. Hauptabteilung Kriminalitätsbekämpfung,
+d. Hauptabteilung Verkehrssicherheit,
+e. Support,
+f. Human Resources.
+3
+
+Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet seine Stellvertreterin oder seinen Stellvertreter.
+§ 164
 § 17
 Motorfahrzeugkontrolle
 Die Motorfahrzeugkontrolle hat die Befugnisse, die ihr die Gesetzgebung beim
 Vollzug der Bundesvorschriften über den Strassenverkehr und der Vorschriften
 über die Verkehrsabgaben überträgt.
-2 7
+2 5
 Sie umfasst folgende Bereiche:
 a. Dienste,
 b. Kassen- und Rechnungswesen,
 c. Fahrzeugvorführungen,
 d. Schilderwesen,
 e. Führerausweise,
-f. Lernfahrausweise,
-g. Fahrzeuge.
 
 1
 
-§ 188
-Rechtsdienst des Regierungsrates
-Die Organisation, Aufgaben und Befugnisse des Rechtsdienstes des Regierungsrates richten sich nach der Dienstordnung des Rechtsdienstes des Regierungsrates 9 .
+1
+2
+3
+4
+5
+
+Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+Fassung vom 8. November 2011 (GS 37.684), in Kraft seit 1. Januar 2012.
+Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+Aufgehoben am 17. Dezember 2002 (GS 34.760), mit Wirkung ab 1. Januar 2003.
+Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+
+9
+f.
+g.
+
+145.11
+Lernfahrausweise,
+Fahrzeuge.
+
+§ 18 1
+Rechtsdienst des Regierungsrats
+1
+Aufgaben des Rechtsdienstes des Regierungsrats sind insbesondere:
+a. die Beschwerdeinstruktion im Rahmen der Vorbereitung von Beschwerdeentscheiden des Regierungsrats, soweit diese Aufgabe nicht von der sachlich
+zuständigen Direktion wahrgenommen wird;
+b. die Mitwirkung bei der Ausarbeitung von Rechtserlassen;
+c. die Ausarbeitung von juristischen Gutachten und Mitberichten zu Handen des
+Landrates, des Regierungsrats und der Direktionen;
+d. die Ausarbeitung von Rechtsschriften an das Kantonsgericht und an die
+Bundesbehörden in verfassungs- und verwaltungsrechtlichen Verfahren
+sowie die Vertretung des Regierungsrats und des Landrats vor dem Kantonsgericht in solchen Verfahren, soweit diese Aufgaben nicht von der sachlich
+zuständigen Dienststelle oder Direktion wahrgenommen werden.
+2
+Der Landrat, der Regierungsrat und die Direktionsvorsteherin oder der Direktionsvorsteher können dem Rechtsdienst weitere Aufgaben rechtlicher Natur
+übertragen.
+3
+Die Sekretariatsarbeiten für den Rechtsdienst des Regierungsrats besorgt das
+Sekretariat des Generalsekretariats der Sicherheitsdirektion.
+
+§ 192
+§ 19a 3
+Aufgaben der Staatsanwaltschaft
+Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen
+Strafprozessordnung4 sowie dem Einführungsgesetz zur Schweizerischen
+Strafprozessordnung5 .
+§ 19b6
+Administrative Zuordnung sowie Leitung
+Die Staatsanwaltschaft ist administrativ und organisatorisch der Sicherheitsdirektion zugeordnet.
+2
+Sie wird von der Ersten Staatsanwältin oder vom Ersten Staatsanwalt personell,
+betrieblich und fachlich geleitet.
+1
+
+§ 19c 7
+Stellvertretung
+Die Direktionsvorsteherin oder der Direktionsvorsteher bezeichnet auf Antrag der
 1
 2
 3
@@ -487,47 +555,140 @@ Die Organisation, Aufgaben und Befugnisse des Rechtsdienstes des Regierungsrates
 5
 6
 7
-8
-9
 
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-Fassung vom 8. November 2011 (GS 37.684), in Kraft seit 1. Januar 2012.
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-GS 32.778, SGS 700
-GS 33.605, SGS 700.11
-Aufgehoben am 17. Dezember 2002 (GS 34.760), mit Wirkung ab 1. Januar 2003.
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-GS 33.1461, SGS 145.15
+Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+Aufgehoben am 4. Juni 2013 (GS 38.138), mit Wirkung ab 1. Juli 2013.
+Ergänzung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+SR 312.0
+GS 37.85, SGS 250
+Ergänzung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+Ergänzung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
 
-9
+91 - 1.9.2013
+
+10
 
 145.11
 
-§ 19 1
-Staatsanwaltschaft
-Die Aufgaben und Befugnisse der Staatsanwaltschaft richten sich nach dem
-Bundesrecht und dem Einführungsgesetz zur Schweizerischen Strafprozessordnung2 .
+Ersten Staatsanwältin oder des Ersten Staatsanwalts eine Stellvertreterin oder
+einen Stellvertreter aus dem Kreis der Leitenden Staatsanwältinnen und Leitenden Staatsanwälte.
+§ 19d1
+Organisation
+Die Staatsanwaltschaft gliedert sich wie folgt:
+a. Leitung,
+b. Hauptabteilung Arlesheim,
+c. Hauptabteilung Laufen,
+d. Hauptabteilung Liestal,
+e. Hauptabteilung Sissach,
+f. Hauptabteilung W aldenburg,
+g. Hauptabteilung Organisierte Kriminalität und Wirtschaftskriminalität (OK/WK).
+§ 19e 2
+Geschäftsleitung
+1
+Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich
+nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung3 .
 2
-Die Organisation der Staatsanwaltschaft richtet sich nach der Dienstordnung
-der Staatsanwaltschaft3 .
+Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten
+Staatsanwalt geleitet.
+§ 19f4
+Örtliche Zuständigkeit
+1
+Jede Hauptabteilung ist grundsätzlich für die Verfolgung der in ihrem Bezirk
+begangenen Delikte zuständig, unter Vorbehalt von § 19h Absatz 3.
+2
+Die Hauptabteilung Organisierte Kriminalität und W irtschaftskriminalität
+(OK/WK) ist für das ganze Kantonsgebiet zuständig.
+3
+Das Ressort Geschwindigkeitskontrollen der Hauptabteilung Sissach ist für das
+ganze Kantonsgebiet zuständig.
+§ 19g 5
+Sachliche Zuständigkeit
+1
+Die sachliche Zuständigkeit der Hauptabteilungen erstreckt sich über alle
+Delikte des Schweizerischen Strafgesetzbuchs6 , des kantonalen Übertretungsstrafrechts sowie des Nebenstrafrechts.
+2
+Für die Verfolgung von Straftaten in den Bereichen W irtschaftskriminalität und
+Organisierte Kriminalität ist die Hauptabteilung Organisierte Kriminalität und
+W irtschaftskriminalität (OK/WK) zuständig.
 
 1
+2
+3
+4
+5
+6
 
-§ 204
+Ergänzung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+Ergänzung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+GS 37.85, SGS 250
+Ergänzung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+Ergänzung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+SR 311.0
 
+11
+
+145.11
+
+a. Als Straftaten im Bereich der W irtschaftskriminalität gelten insbesondere
+Verbrechen und Vergehen, die auf dem Gebiet des kaufmännischen Verkehrs begangen worden sind und
+1. denen umfangreiche, komplizierte oder schwerwiegende Vorgänge zu
+Grunde liegen oder
+2. deren Untersuchung besondere wirtschaftliche oder buchhalterische
+Kenntnisse erfordert.
+b. Als Straftaten im Bereich der Organisierten Kriminalität gelten - unter Vorbehalt der Zuständigkeit der Bundesanwaltschaft 1. Straftaten, die typischerweise dem organisierten Verbrechen zugeordnet
+werden können, namentlich umfangreiche Betäubungsmittelverfahren
+sowie
+2. Verfahren, in denen eine verdeckte Ermittlung angeordnet wird.
+3
+
+Für Geschwindigkeitskontrollen ist ausschliesslich die Hauptabteilung Sissach
+zuständig.
+§ 19h1
+Interne Zuständigkeiten
+1
+Die Hauptabteilungen verständigen sich im Einzelfall direkt über die Zuständigkeit für die Durchführung eines Verfahrens.
+2
+Kommt keine Einigung zustande, entscheidet die Erste Staatsanwältin oder der
+Erste Staatsanwalt endgültig.
+3
+Die Erste Staatsanwältin oder der Erste Staatsanwalt kann jederzeit Strafverfahren abweichend von der in dieser Verordnung festgelegten örtlichen oder
+sachlichen Zuständigkeit einer Hauptabteilung oder einer bestimmten Staatsanwältin oder einem bestimmten Staatsanwalt zuweisen oder zur eigenen Bearbeitung an sich ziehen.
+§ 19i2
+Erlass von Strafbefehlen
+1
+Der Erlass eines Strafbefehls obliegt den Staatsanwältinnen und Staatsanwälten.
+2
+Die Erste Staatsanwältin oder der Erste Staatsanwalt kann Untersuchungsbeauftragten oder Sachbearbeiterinnen und Sachbearbeitern die Bewilligung
+erteilten, unter der Verantwortung einer Staatsanwältin oder eines Staatsanwalts
+Strafbefehle in Übertretungsstrafsachen zu erlassen.
+§ 203
+
+1
+2
+3
+
+Ergänzung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+Ergänzung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
+Aufgehoben am 17. Dezember 2002 (GS 34.760), mit Wirkung ab 1. Januar 2003.
+
+91 - 1.9.2013
+
+12
 C.
 
+145.11
 Schlussbestimmungen
 
 § 21
 Änderungen bisherigen Rechts
-1
 Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung
-vom 19. September 1978 5 wird wie folgt geändert: ...6
+vom 19. September 1978 1 wird wie folgt geändert: ...2
 2
 Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom
-10. Dezember 1974 7 wird wie folgt geändert: ...8
+10. Dezember 1974 3 wird wie folgt geändert: ...4
+
+1
+
 § 22
 Inkrafttreten
 Diese Ordnung tritt am 1. November 1984 in Kraft.
@@ -536,22 +697,17 @@ Diese Ordnung tritt am 1. November 1984 in Kraft.
 2
 3
 4
-5
-6
-7
-8
 
-Fassung vom 8. November 2011 (GS 37.684), in Kraft seit 1. Januar 2012.
-GS 37.85, SGS 250
-GS 37.681, SGS 145.17
-Aufgehoben am 17. Dezember 2002 (GS 34.760), mit Wirkung ab 1. Januar 2003.
 SGS 145.51, GS 26.779
 GS 28.717, SGS
 SGS 145.31, GS 25.671
 GS 28.717
 
-90 - 1.1.2013
+13
 
+145.11
+
+Vademekum
 Erlasstitel
 
 Dienstordnung
@@ -576,6 +732,8 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2013
+1. Juli 2013
 
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
+
+91 - 1.9.2013
