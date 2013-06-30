@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "211.1"
 title: "Loi concernant l'introduction du code civil suisse"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/62036/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/62038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11724"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 concernant l'introduction du code civil suisse (LI-CC)1)
 
 Etat au
-er
-1 février 2013
+1er juillet 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -65,9 +64,7 @@ décembre 2008.
 
 1)
 
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 RLN I 170
 2)
 Teneur selon L du 7 avril 1925, avec effet au 19 juillet 1925 et L du 2 novembre 2010 (FO
@@ -80,8 +77,7 @@ er
 Teneur selon L du 5 octobre 1987 avec effet au 1 janvier 1988, L du 2 novembre 2010 (FO
 er
 2010 N° 45) avec effet au 1 janvier 2011 et L du 6 novembre 2012 (FO 2012 N° 46) avec
-er
-effet au 1 janvier 2013
+effet au 1er janvier 2013
 
 1
 
@@ -130,8 +126,7 @@ er
 Abrogé par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
 2013
 6)
-er
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 7)
 er
 Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du 2
@@ -143,27 +138,23 @@ RSN 214.10
 er
 Introduit par L du 2 septembre 2003 (FO 2003 N° 69) avec effet au 1 janvier 2004, modifié
 par L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 2 novembre
-er
-2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 10)
 Teneur selon L du 5 octobre 1987 (RLN XIII 205), L du 17 novembre 1999 (FO 1999 N° 92)
 er
 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 11)
-er
-Abrogé par L du 2 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2012
+Abrogé par L du 2 novembre 2011 (FO 2011 N° 45) avec effet au 1 er janvier 2012
 12)
 Abrogé par L du 17 novembre 1999 (FO 1999 N° 92)
 13)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 14)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005, L du 2
 er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011, L du 6
+novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du 6 novembre 2012
 er
-novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013 et L du 2
-er
-octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+(RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
 
 2
 
@@ -174,8 +165,8 @@ Abrogé.
 
 3
 
-Abrogé.
-
+Le contrôle du tirage au sort des lettres de rente émis en série (art. 882 CC)
+est assuré par le département en charge des finances.
 Art. 1215)
 1.
 
@@ -222,29 +213,23 @@ CC).
 
 Il est l'autorité cantonale unique en matière de placements d'enfants en vue
 d'adoption (art. 316, al. 1bis CC).
-3
 
-Il est l'autorité cantonale en matière d'information sur l'identité des parents
-biologiques (art. 268c CC).
 15)
 
 Teneur selon L du 5 octobre 1987 (RLN XIII 258) et L du 2 novembre 2011 (FO 2011 N° 45)
 er
 avec effet au 1 janvier 2012
 16)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 17)
 er
 Abrogé par L du 2 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2012
 18)
 Abrogé par L du 17 novembre 1999 (FO 1999 N° 92)
 19)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 20)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 21)
 er
 Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
@@ -255,12 +240,15 @@ novembre 1999 (FO 1999 N° 92)
 23)
 Teneur selon L du 17 novembre 1999 (FO 1999 N° 92), L du 2 novembre 2010 (FO 2010 N°
 45) avec effet au 1er janvier 2011 et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46)
-er
-avec effet au 1 janvier 2013
+avec effet au 1er janvier 2013
 
 3
 
 211.1
+3
+
+Il est l'autorité cantonale en matière d'information sur l'identité des parents
+biologiques (art. 268c CC).
 Art. 12c24) L'office de recouvrement et d'avances des contributions d'entretien
 prête son aide au recouvrement des contributions d'entretien (art. 131 et 290
 CC).
@@ -275,7 +263,7 @@ cas de crise et la procédure sont régis par la loi sur la police neuchâtelois
 (LPol), du 20 février 2007 .
 
 Art. 1427) La Banque cantonale neuchâteloise est l'autorité compétente pour
-recevoir les consignations (art. 851 CC).
+recevoir les consignations (art. 861 CC).
 Fondations
 
 Art. 14a28) 1L'Autorité de surveillance LPP et des fondations de Suisse
@@ -305,7 +293,6 @@ par insertion dans la Feuille officielle du canton.
 
 Sont exceptées les publications relatives au pouvoir de représentation de
 l'union conjugale (art. 174) et les sommations faites par les prêteurs sur gages
-
 24)
 
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
@@ -313,9 +300,7 @@ Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 20
 26)
 RSN 561.1
 27)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du
-er
-2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 28)
 Introduit par L du 2 novembre 2011 (FO 2011 N° 45) avec effet au 1er janvier 2012
 29)
@@ -386,8 +371,7 @@ Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 j
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
 34)
-er
-Abrogés par L du 2 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2012
+Abrogés par L du 2 novembre 2011 (FO 2011 N° 45) avec effet au 1 er janvier 2012
 
 5
 
@@ -433,9 +417,7 @@ plusieurs des héritiers sont absents ou mineurs ou en cas de découverte d'un
 testament (art. 552 CC).
 35)
 
-er
-
-Teneur selon L du 5 octobre 1987, avec effet au 1 janvier 1988 (RLN XIII 205)
+Teneur selon L du 5 octobre 1987, avec effet au 1er janvier 1988 (RLN XIII 205)
 er
 Abrogées par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
 2013
@@ -452,12 +434,10 @@ Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 201
 er
 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
 40)
-er
-Abrogés par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
+Abrogés par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier
 2013
 41)
-er
-Abrogé par L du 5 octobre 1987, avec effet au 1 janvier 1988 (RLN XIII 205)
+Abrogé par L du 5 octobre 1987, avec effet au 1er janvier 1988 (RLN XIII 205)
 42)
 Teneur selon L du 7 avril 1925, L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er
 er
@@ -486,7 +466,7 @@ La procédure est régie par les dispositions du chapitre 7 du présent titre.
 2
 
 L'inventaire dressé conformément à la loi instituant un impôt sur les
-successions et sur les donations entre vifs (LSucc), du 1er octobre 200244), en
+successions et sur les donations entre vifs (LSucc), du 1 er octobre 200244), en
 tient lieu.
 Art. 5145) 1L'ouverture des actes à cause de mort, le bénéfice d'inventaire et
 la délivrance des certificats d'hérédité sont régis par la LACDM.
@@ -911,11 +891,7 @@ par enchères publiques. Même sur une seule enchère, l'adjudication est
 
 58)
 
-o
-
-er
-
-Introduit par L du 23 juin 1997 (FO 1997 N 50) avec effet au 1 janvier 1998
+Introduit par L du 23 juin 1997 (FO 1997 No 50) avec effet au 1er janvier 1998
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 60)
 Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
@@ -930,8 +906,7 @@ Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 20
 65)
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 66)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 59)
 
 14
@@ -994,112 +969,90 @@ Abrogé par L du 29 octobre 1964
 15
 
 211.1
-Art. 98 (art. 828 et 829 du code civil suisse) Les dispositions du code civil
+Art. 98 (art. 828 et 829 du code civil suisse). Les dispositions du code civil
 suisse concernant la purge hypothécaire sont applicables dans le canton.
-Hypothèques
-légales (art. 836
-CC)
-
-Art. 9976) 1Peuvent être garanties par une hypothèque légale inscrite au
-registre foncier les créances suivantes dérivant du droit public:
-1. la part des impôts sur le revenu et la fortune, sur le bénéfice et le capital,
-qui se rapporte à des immeubles, de même que l'impôt foncier et l'impôt sur
-les gains immobiliers, en application de l'article 247 de la loi sur les
-contributions directes (LCdir), du 21 mars 200077);
-2. les primes et contributions des deux années écoulées lors de la réquisition
-de vente ou l'ouverture de la faillite et les primes et la contribution courantes
-dues à l'établissement cantonal de prévention et d'assurance des
-dommages dus à l’incendie et aux éléments naturels, en application de
-l'article 56 de la loi sur la préservation et l'assurance des bâtiments (LAB),
-du 29 avril 200378);
-3. les contributions d'équipement et les taxes d'équipement dues à la
-commune et les contributions de plus-value dues à l'Etat, en application de
-l'article 123 de la loi cantonale sur l'aménagement du territoire (LCAT), du 2
-octobre 199179);
-4. Abrogé;
-5. Abrogé;
-6. les avances ou les frais dus par les propriétaires au syndicat d'améliorations
-foncières, en application de l'article 37 de la loi sur les améliorations
-structurelles dans l'agriculture (LASA), du 10 novembre 199980);
-7. Abrogé;
+Art. 9976) 1Sont garanties par une hypothèque légale, sans inscription, les
+créances suivantes dérivant du droit public:
+1. La part des impôts sur le revenu et la fortune, sur le bénéfice et le capital,
+qui se rapporte à des immeubles, de même que l'impôt foncier, l'impôt sur
+les gains immobiliers et les lods;
+2. les contributions des deux années écoulées lors de la réquisition de vente
+ou l'ouverture de la faillite et les contributions courantes dues à
+l'établissement cantonal de prévention et d'assurance des dommages dus à
+l’incendie et aux éléments naturels;
+3. la contribution aux frais d'équipement due par les propriétaires aux
+communes ainsi que les contributions de plus-value due à l'Etat en
+application de la loi cantonale sur l'aménagement du territoire, du 2 octobre
+199177);
+4. les indemnités de plus-value dues à l'Etat ou à la commune par les
+propriétaires de terrains compris dans un dessèchement décrété d'intérêt
+public;
+5. les frais d'établissement du registre foncier;
+6. les avances ou les frais dus par les propriétaires aux syndicats
+d'améliorations foncières;
+7. la contribution due à la commune par les propriétaires d'immeubles
+bénéficiant d'une plus-value à la suite de leur raccordement à l'énergie de
+réseau;
 8. l'indemnité due par le propriétaire d'un immeuble à la collectivité de droit
 public lorsque la restriction légale apportée au droit de propriété à la suite
 d'une expropriation matérielle pour cause d'utilité publique est supprimée ou
-atténuée, en application de l'article 108 de la loi sur l'expropriation pour
-cause d'utilité publique (LEXUP), du 26 janvier 198781);
-9. 82)les dépenses supportées par les communes ou les créanciers
+atténuée;
+9.78)les dépenses supportées par les communes ou les créanciers
 hypothécaires par suite des mesures ordonnées par substitution en
-application de la loi sur la police du feu (LFP), du 7 février 199683), en
-application de l'article 25 de la loi sur la police du feu (LPF), du 7 février
-1996;
-10.84)les frais supportés par l’Etat par suite des mesures ordonnées par
+application de la loi sur la prévention et la défense contre les incendies et
+les éléments naturels, ainsi que les secours (LPDIENS), du 27 juin 2012 79);
+10.80)les frais supportés par l’Etat par suite des mesures ordonnées par
 substitution en application de la loi concernant le traitement des déchets
+(LTD), du 13 octobre 198681).
+2
+
+Toutes ces hypothèques légales sont de même rang et priment les gages
+immobiliers inscrits.
+3
+
+Elles peuvent faire l'objet d'une mention au registre foncier.
 
 75)
 
 Teneur selon L du 4 mai 1920
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du
-er
-2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 77)
-RSN 631.0
-78)
-RSN 863.10
-79)
 RSN 701.0
-80)
-RSN 913.1
-81)
-RSN 710
-82)
+78)
 Introduit par L du 7 février 1996 (RSN 861.10)
-83)
+79)
 RSN 861.10
-84)
+80)
 Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+81)
+RSN 805.30
 76)
 
 16
 
 211.1
-(LTD), du 13 octobre 198685), en application de l'article 16g de la loi sur le
-traitement des déchets (LTD), du 13 octobre 1986;
-11. les frais d'exécution par substitution supportés par l'Etat ou les communes,
-en application de l'article 50 de la loi sur les constructions (LConstr.), du 25
-mars 199686);
-12. les lods dus à l'Etat, en application de l'article 20 de la loi sur la perception
-de droits de mutation sur les transferts immobiliers (LDMI), du 20 novembre
-199187);
-13. les frais avancés par l'Etat pour les mesures provisoires nécessaires, en
-application de l'article 28 de la loi sur la protection des biens culturels
-(LCPBC), du 27 mars 199588).
+Art. 10082) 1Les immeubles que leurs propriétaires se proposent de grever de
+lettres de rente sont estimés:
+1. s'il s'agit d'un immeuble agricole, par l'autorité compétente prévue par la loi
+d'introduction de la loi fédérale sur le droit foncier rural, du 4 octobre 1993;
+2. s'il s'agit d'un immeuble non agricole, par l'autorité compétente prévue par
+la loi sur la préservation et l'assurance des bâtiments (LAB) du 29 avril
+200383).
 2
 
-Abrogé.
-
-3
-
-Abrogé.
-
-Rang et taux
-d'intérêt
-
-Art. 99a89) 1Les hypothèques légales énumérées à l'article 99 sont inscrites
-en rang privilégié et priment les gages immobiliers et les autres droits inscrits.
-2
-
-Le taux d'intérêt maximal est défini par le Conseil d'Etat.
-
-Art. 10090)
-Art. 10191)
-Art. 10292) Le registre public constatant l'engagement du bétail (art. 885 CC)
+Les dispositions concernant la convocation, la procédure et la rémunération
+des commissions d'expertise chargées de l'évaluation des bâtiments, sont
+applicables.
+Art. 101 L'estimation est valable pour six mois; elle doit avoir lieu de nouveau
+si la lettre de rente n'est pas constituée dans ce délai.
+Art. 10284) Le registre public constatant l'engagement du bétail (art. 885 CC)
 est tenu par l'office des poursuites.
-Art. 10393)
+Art. 10385)
 Art. 104
 
 1
 
-Le registre foncier sera introduit dans le canton le 1er janvier 1912.
+Le registre foncier sera introduit dans le canton le 1 er janvier 1912.
 
 2
 
@@ -1114,35 +1067,7 @@ au registre du cadastre ou des hypothèques.
 
 En application de l'article 52 du titre final du code civil suisse, le Conseil d'Etat
 édictera, par voie d'arrêtés, les dispositions et règlements nécessaires.
-
-85)
-
-RSN 805.30
-RSN 720.0
-87)
-RSN 635.0
-88)
-RSN 461.30
-89)
-er
-Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
-90)
-er
-Abrogé par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
-91)
-er
-Abrogé par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
-92)
-Teneur selon L du 22 décembre 1954 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet
-au 1er janvier 2011
-93)
-Abrogé par L du 30 septembre 1991 (RLN XVI 559)
-86)
-
-17
-
-211.1
-Art. 104a94) (art. 970a du code civil suisse) 1Les acquisitions de propriété
+Art. 104a86) (art. 970a du code civil suisse) 1Les acquisitions de propriété
 immobilière, à l'exception de celles faites par voie de succession, sont publiées
 dans la Feuille officielle.
 2
@@ -1159,7 +1084,24 @@ d) les parts de copropriété et de propriété par étages.
 
 Les acquisitions de petites surfaces ou de parts de copropriété ou de
 propriété par étages d'importance minime ne sont pas publiées.
-Art. 104b95)
+82)
+
+Teneur selon L du 4 octobre 1993 (RSN 215.111) et L du 2 novembre 2010 (FO 2010 N° 45)
+avec effet au 1er janvier 2011
+83)
+RSN 863.10
+84)
+Teneur selon L du 22 décembre 1954 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet
+au 1er janvier 2011
+85)
+Abrogé par L du 30 septembre 1991 (RLN XVI 559)
+86)
+Introduit par L du 29 juin 1993 (FO 1993 No 51)
+
+17
+
+211.1
+Art. 104b87)
 
 1
 
@@ -1172,67 +1114,41 @@ propriété par étages d'importance minime qui n'ont pas à être publiées.
 
 CHAPITRE 6
 Des obligations
-Art. 10596)
-Art. 10697)
+Art. 10588)
+Art. 10689)
 
-CHAPITRE 798)
+CHAPITRE 790)
 Des règles propres à la juridiction gracieuse
-Section 1: Des scellés et de l'inventaire99)
+Section 1: Des scellés et de l'inventaire91)
 Dispositions
 communes
 1. Généralités
 
-Art. 107100) Dans les cas prévus par la loi, le Tribunal civil charge le greffier,
+Art. 10792) Dans les cas prévus par la loi, le Tribunal civil charge le greffier,
 d'office ou sur requête, de procéder à l'apposition des scellés et à l'inventaire.
 
 2. Présence des
 intéressés
 
-Art. 108101) Autant que possible, les intéressés ou leurs mandataires sont
+Art. 10893) Autant que possible, les intéressés ou leurs mandataires sont
 invités à assister aux opérations.
 
 3. En cas de
 contestation
 
-Art. 109102) 1Les scellés sont apposés et l'inventaire dressé nonobstant toute
+Art. 10994) 1Les scellés sont apposés et l'inventaire dressé nonobstant toute
 contestation.
 2S'il rencontre de la résistance, ou si les lieux sont fermés, le greffier requiert le
 
 Tribunal civil d'ordonner les mesures qui lui permettent de remplir son office.
-94)
-
-o
-
-Introduit par L du 29 juin 1993 (FO 1993 N 51)
-o
-Introduit par L du 29 juin 1993 (FO 1993 N 51)
-96)
-Abrogé par D du 20 mars 1970
-97)
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-98)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-99)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-100)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-101)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-102)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-95)
-
-18
-
-211.1
 4. Procès-verbal
 
-Art. 110103) Il est dressé un procès-verbal sommaire des opérations.
+Art. 11095) Il est dressé un procès-verbal sommaire des opérations.
 
 Scellés
 1. Apposition
 
-Art. 111104) 1Le greffier place sous scellés les espèces, titres, documents,
+Art. 11196) 1Le greffier place sous scellés les espèces, titres, documents,
 objets de prix et autres choses mobilières de valeur qui se prêtent à cette
 mesure; il les fait enfermer dans les locaux ou dans des meubles auxquels il
 appose les scellés.
@@ -1241,39 +1157,69 @@ appose les scellés.
 été apposés.
 2. Revendication
 
-Art. 112105)
+Art. 11297)
+
+87)
 
 1Le greffier indique les revendications au procès-verbal.
 
+o
+
+Introduit par L du 29 juin 1993 (FO 1993 N 51)
+Abrogé par D du 20 mars 1970
+89)
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+90)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+91)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+92)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+93)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+94)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+95)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+96)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+97)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+88)
+
+18
+
+211.1
 2Suivant
 
 les circonstances, il peut remettre aux intéressés les objets
 revendiqués, au besoin moyennant sûretés.
 3. Levée
 
-Art. 113106)
+Art. 11398)
 
 1Les scellés sont levés aussitôt que possible.
 
 2Le greffier en constate préalablement l'état.
-3S'il y a rupture de sceau ou indice de fraude, le greffier en fait mention au
+3S'il y a rupture
 
+de sceau ou indice de fraude, le greffier en fait mention au
 procès-verbal et avise immédiatement le Tribunal civil.
 4. Contestations
 
-Art. 114107) En cas de contestation au sujet de l'apposition ou de la levée des
+Art. 11499) En cas de contestation au sujet de l'apposition ou de la levée des
 scellés, ou des mesures qui en découlent, le Tribunal civil statue selon les
 règles de la procédure sommaire.
 
 Inventaire
 1. Principe
 
-Art. 115108) Tous les biens doivent être portés à l'inventaire.
+Art. 115100) Tous les biens doivent être portés à l'inventaire.
 
 2. Mode de
 procéder
 
-Art. 116109) 1Chaque objet, muni d'un numéro d'ordre au fur et à mesure des
+Art. 116101) 1Chaque objet, muni d'un numéro d'ordre au fur et à mesure des
 inscriptions, est désigné spécialement dans l'inventaire, avec indication de sa
 valeur s'il y a lieu à estimation.
 2Les collections et les assortiments qui forment économiquement un tout sont
@@ -1287,63 +1233,63 @@ classés ensemble.
 l'indication des récoltes, s'il y a lieu.
 3. Experts
 
-Art. 117110) Pour estimer la valeur des biens à inventorier, le greffier peut
+Art. 117102) Pour estimer la valeur des biens à inventorier, le greffier peut
 requérir l'avis d'experts.
 
 4. Revendications
 
-Art. 118111) 1Les objets à revendiquer et qui se trouvent en mains tierces sont
+Art. 118103) 1Les objets à revendiquer et qui se trouvent en mains tierces sont
 portés à l'inventaire.
-103)
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-105)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-106)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-107)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-108)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-109)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-110)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-111)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-104)
-
-19
-
-211.1
 2Il en est de même des objets revendiqués par des tiers. La revendication est
 
 notée en marge de l'article.
 5. Biens hors du
 canton
 
-Art. 119112) S'il y a des biens hors du canton, ils sont mentionnés à
+Art. 119104) S'il y a des biens hors du canton, ils sont mentionnés à
 l'inventaire sous les désignations et avec les indications que le greffier a pu se
 procurer.
 
-Section 2: Des visas et des légalisations113)
+Section 2: Des visas et des légalisations 105)
 Visa
 
-Art. 120114) 1Le visa est l'acte par lequel un magistrat de l'ordre judiciaire ou
+Art. 120106) 1Le visa est l'acte par lequel un magistrat de l'ordre judiciaire ou
 un officier public certifie qu'une pièce lui a été présentée.
+98)
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+100)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+101)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+102)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+103)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+104)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+105)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+106)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+99)
+
+19
+
+211.1
 2La formule du visa, la date et la signature sont apposées au pied de la pièce.
 
 Légalisation
 
-Art. 121115) 1La légalisation est la déclaration par laquelle un magistrat de
+Art. 121107) 1La légalisation est la déclaration par laquelle un magistrat de
 l'ordre judiciaire ou un officier public atteste l'authenticité d'une signature
 apposée sur un acte.
 2La légalisation est faite à la suite de la signature.
 
 Compétence
 
-Art. 122116) 1Les juges du Tribunal d'instance et les notaires ont seuls qualité
+Art. 122108) 1Les juges du Tribunal d'instance et les notaires ont seuls qualité
 pour viser et légaliser.
 2
 
@@ -1351,7 +1297,7 @@ La chancellerie d'Etat légalise la signature des fonctionnaires et des officier
 publics.
 Registre spécial
 
-Art. 123117) 1Les visas et les légalisations sont consignés dans un registre
+Art. 123109) 1Les visas et les légalisations sont consignés dans un registre
 spécial contenant les rubriques suivantes:
 a) un numéro d'ordre;
 b) la nature de la pièce présentée;
@@ -1362,7 +1308,7 @@ e) la date du visa ou de la légalisation.
 
 notaires ne tiennent pas de registre spécial. Ils se conforment aux
 dispositions qui régissent le notariat.
-Art. 124 à 144118)
+Art. 124 à 144110)
 
 TITRE III
 Dispositions transitoires
@@ -1370,37 +1316,36 @@ Art. 145 1Les droits de survie attribués au conjoint par les articles 1204 à
 1223 du code civil neuchâtelois, dépendent du droit de succession et
 conséquemment ne pourront plus être exercés dans les successions qui
 s'ouvriront dès le 1er janvier 1912.
-112)
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-114)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-115)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-116)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-117)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-118)
-Abrogés par le code de procédure civile, du 7 avril 1925
-113)
-
-20
-
-211.1
 2
 
 Les renonciations aux droits de survie, qui auraient été stipulées,
 conformément au code civil neuchâtelois, déploieront d'ailleurs leurs effets
-dans les successions ouvertes dès le 1er janvier 1912.
+dans les successions ouvertes dès le 1 er janvier 1912.
 3
 
 Il en est de même des modifications conventionnelles de ces droits, à moins
 que la libéralité n'excède la quotité disponible fixée par le code civil suisse,
 auquel cas elle sera réduite à cette mesure.
-Art. 146 à 154119)
-Art. 155120)
+Art. 146 à 154111)
+Art. 155112)
+
+107)
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+109)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+110)
+Abrogés par le code de procédure civile, du 7 avril 1925
+111)
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+112)
+Abrogé par le code de procédure civile, du 7 avril 1925
+108)
+
+20
+
+211.1
 Art. 156 Sont abrogés dès l'entrée en vigueur de la présente loi:
 1. le code civil neuchâtelois, du 27 janvier 1855;
 2. les articles 1 à 183, 201 à 216 du code rural, du 15 mai 1899;
@@ -1415,22 +1360,18 @@ arrêtés qui s'y rapportent;
 ou règlements antérieurs.
 Art. 157 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
 formalités du référendum, à la promulgation et à l'exécution de la présente loi,
-qui entrera en vigueur le 1er janvier 1912.
+qui entrera en vigueur le 1 er janvier 1912.
 
-Loi promulguée par le Conseil d'Etat, le 1er juillet 1910 et approuvée par le
+Loi promulguée par le Conseil d'Etat, le 1 er juillet 1910 et approuvée par le
 Conseil fédéral le 6 août 1910.
 
-Disposition transitoire à la modification du 17 décembre 1984121)
+Disposition transitoire à la modification du 17 décembre 1984113)
 Les procédures en cours lors de l'entrée en vigueur de la présente loi restent
 soumises au droit ancien.
 
-119)
+113)
 
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-Abrogé par le code de procédure civile, du 7 avril 1925
-121)
 RLN X 504
-120)
 
 21
 
@@ -1446,7 +1387,7 @@ Compétence et procédure
 
 CHAPITRE 1
 
-Autorités judiciaires .............................................................................
+Autorités judiciaires ..........................................................................
 1à8
 
 Section 1
@@ -1458,7 +1399,7 @@ Abrogée
 
 CHAPITRE 2
 
-Autorités administratives ...................................................................
+Autorités administratives .................................................................
 9 à 14a
 
 TITRE II
@@ -1467,17 +1408,17 @@ Dispositions organiques et droit civil cantonal
 
 CHAPITRE 1
 
-Dispositions générales .......................................................................
+Dispositions générales ....................................................................
 15 à 19
 
 CHAPITRE 2
 
-Droit des personnes ............................................................................
+Droit des personnes .........................................................................
 20 à 21
 
 CHAPITRE 3
 
-Droit de la famille..................................................................................
+Droit de la famille...............................................................................
 24 à 47
 
 Section 1
@@ -1490,7 +1431,7 @@ De l'administration de la curatelle
 
 CHAPITRE 4
 
-Des successions ..................................................................................
+Des successions ...............................................................................
 48 à 61
 
 Section 1
@@ -1503,7 +1444,7 @@ Du partage
 
 CHAPITRE 5
 
-Des droits réels.....................................................................................
+Des droits réels .................................................................................
 62 à 104b
 
 Section 1
@@ -1524,12 +1465,12 @@ Dispositions diverses
 
 CHAPITRE 6
 
-Abrogé ....................................................................................................
+Abrogé ................................................................................................
 105 à 106
 
 CHAPITRE 7
 
-Des règles propres à la juridiction gracieuse ...................................
+Des règles propres à la juridiction gracieuse ..................................
 107 à 144
 
 Section 1
@@ -1542,7 +1483,7 @@ Des visas et des légalisations
 
 TITRE III
 
-Dispositions transitoires ....................................................................
+Dispositions transitoires ..................................................................
 145 à 157
 
 Section 2
