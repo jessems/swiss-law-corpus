@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/741"
 title: "Verordnung vom 11. November 2009 über die Abgeltung des regionalen Personenverkehrs (ARPV)"
 short: "ARPV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-741-20100101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-741-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 745.16
 
 (ARPV)
-vom 11. November 2009 (Stand am 1. Januar 2010)
+vom 11. November 2009 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 1 und 63 Absatz 1 des Personenbeförderungsgesetzes vom 20. März 20091 (PBG),
@@ -35,10 +35,7 @@ a.
 die Abgeltung der ungedeckten Kosten der von Bund und Kantonen gemeinsam bestellten Verkehrsangebote im regionalen Personenverkehr sowie das
 Bestellverfahren;
 
-b.
-
-die Bestellung von weiteren Angeboten, Angebotsverbesserungen und Tariferleichterungen von Bund, Kantonen, Gemeinden oder Dritten;
-
+b.4 die Bestellung von weiteren Angeboten, Angebotsverbesserungen und Tariferleichterungen von Bund, Kantonen oder Gemeinden;
 c.
 
 die Gewährung von Finanzhilfen.
@@ -64,6 +61,9 @@ SR 745.1
 SR 742.101
 3
 SR 743.01
+4
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
 
 1
 
@@ -114,12 +114,12 @@ Art. 6
 Kantonen abgegolten, wenn:
 a.
 
-4
+5
 
 2
 
 die Linie eine Erschliessungsfunktion nach Artikel 5 der Verordnung vom
-4. November 20094 über die Personenbeförderung (VPB) hat;
+4. November 20095 über die Personenbeförderung (VPB) hat;
 
 SR 745.11
 
@@ -147,11 +147,15 @@ eine minimale Wirtschaftlichkeit der Linie gegeben ist;
 f.
 
 die Vorgaben der Besteller zur Qualität und Sicherheit des Verkehrsangebots
-sowie zur Stellung der Beschäftigten eingehalten werden; und
+sowie zur Stellung der Beschäftigten eingehalten werden;
 
 g.
 
-der direkte Verkehr nach Artikel 16 PBG gewährleistet ist.
+der direkte Verkehr nach Artikel 16 PBG gewährleistet ist; und
+
+h.6
+
+für das Angebot eine Konzession oder ein Staatsvertrag vorliegt.
 
 2 Die Kantone können betreffend die Erfüllung der Erschliessungsfunktion für ihr
 
@@ -184,18 +188,21 @@ destens 32 Personen pro Tag befördert, so stellen Bund und Kantone eine Mindest
 
 a.
 
+6
+
 dies aus Kapazitätsgründen notwendig ist und soweit eine genügende Auslastung vorliegt;
-
-b.
-
-es die Ziele der Raumordnung oder des Umweltschutzes verlangen, namentlich wenn sich dadurch wesentliche zusätzliche Marktpotenziale erschliessen
-lassen.
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
 
 3
 
 745.16
+b.
 
 Personenbeförderung
+
+es die Ziele der Raumordnung oder des Umweltschutzes verlangen, namentlich wenn sich dadurch wesentliche zusätzliche Marktpotenziale erschliessen
+lassen.
 
 5 Vom Angebotsumfang nach den Absätzen 2–4 kann abgewichen werden, wenn die
 
@@ -218,15 +225,12 @@ eine neue Linie eingerichtet werden soll;
 
 b.
 
-eine Zielvereinbarung abgeschlossen wurde;
+eine Vergabevereinbarung oder eine Zielvereinbarung abgeschlossen wurde;
+oder
 
 c.
 
-die betreffende Linie ausgeschrieben wurde; oder
-
-d.
-
-es für die öffentliche Hand aus anderen Gründen von Vorteil ist.
+es für die öffentliche Hand aus anderen Gründen von Vorteil ist.7
 
 Art. 8
 
@@ -253,7 +257,19 @@ Es bezieht dabei die Kantone und die Transportunternehmen ein.
 
 Qualität ihrer Angebote und Leistungen für den regionalen Personenverkehr messen,
 auswerten und dokumentieren sowie allenfalls im Rahmen der Angebotsvereinbarung verbessern.
+
+7
+
+4
+
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
+
+Abgeltung des regionalen Personenverkehrs
+
 Art. 10
+
+745.16
 
 Tarifausgleich
 
@@ -265,11 +281,6 @@ zu wesentlich höheren Tarifen führen.
 2 Die Transportunternehmen können den Einheimischen im Einvernehmen mit Bund
 
 und Kantonen im bisherigen Rahmen vergünstigte Tarife anbieten.
-4
-
-Abgeltung des regionalen Personenverkehrs
-
-745.16
 
 4. Abschnitt: Bestellverfahren
 Art. 11
@@ -318,6 +329,13 @@ Regionale Zusammenarbeit
 
 Bund, Kantone und Transportunternehmen schaffen geeignete Organisationen zur
 rechtzeitigen regionalen Koordination der Angebote, deren Einpassung in den übergeordneten Verkehr und für die übrigen mit dem Bestellverfahren zusammenhängenden Fragen. Sie pflegen auch ausserhalb des Bestellverfahrens einen dauernden
+
+5
+
+745.16
+
+Personenbeförderung
+
 Austausch über die Weiterentwicklung der Angebote. Andere Betroffene sind in
 geeigneter Weise einzubeziehen.
 Art. 14
@@ -334,12 +352,6 @@ im Entwurf für den jährlichen Voranschlag;
 b.
 
 in der mehrjährigen Finanzplanung.
-
-5
-
-745.16
-
-Personenbeförderung
 
 2 Das BAV teilt die Mittel den Kantonen in Fortschreibung der bisherigen Leistun-
 
@@ -372,23 +384,35 @@ Aufforderung zur Offertstellung
 spätestens 12 Monate vor Beginn einer Fahrplanperiode über die für den regionalen
 Personenverkehr bereitgestellten Mittel und fordern sie zur Offertstellung auf. Sie
 teilen ihnen gleichzeitig mit, wie das Angebot verändert werden soll. Bei interkantonal tätigen Transportunternehmen koordinieren die Kantone ihre Vorgaben.
-2 In der Aufforderung zur Offertstellung wird gegebenenfalls auf die Absicht der
+2 Die
 
-Besteller hingewiesen, eine Zielvereinbarung abzuschliessen oder weiterzuführen.
-Die Transportunternehmen erstellen ihre Offerten gegebenenfalls aufgrund der
-Zielvereinbarungen.
+Besteller können in der Aufforderung zur Offertstellung auf ihre Absicht
+hinweisen, eine Vergabevereinbarung oder eine Zielvereinbarung abzuschliessen
+oder weiterzuführen. Die Transportunternehmen erstellen ihre Offerten gegebenenfalls aufgrund der Vergabevereinbarungen oder der Zielvereinbarungen.8
+
+8
+
+6
+
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
+
+Abgeltung des regionalen Personenverkehrs
+
+745.16
+
 3 Wollen die Besteller ein Verkehrsangebot so ändern, dass ein Transportunterneh-
 
 men sein Betriebskonzept von Grund auf überarbeiten muss, so informieren sie
 dieses spätestens drei Jahre vor der Einführung des neuen Verkehrsangebotes.
 4 Wollen die zur Offertstellung aufgeforderten Transportunternehmen keine Offerte
 
-erstellen, so müssen sie dies den Bestellern innert Monatsfrist mitteilen.
-5 Die
-
-Besteller können von den Transportunternehmen vor dem Einreichen der
+erstellen, so müssen sie dies den Bestellern innert Monatsfrist mitteilen. Transportunternehmen, die eine Vergabevereinbarung abgeschlossen haben, müssen für die
+davon betroffenen Linien eine Offerte einreichen.9
+5 Die Besteller können von den Transportunternehmen vor dem Einreichen der
 Offerten Richtofferten verlangen. Die Richtofferten dienen der Angebotsplanung
 und sind nicht verbindlich.
+
 Art. 17
 
 Offerteinreichung
@@ -397,12 +421,6 @@ Offerteinreichung
 
 einer Fahrplanperiode nach Vorliegen der Betriebskosten- und Leistungsrechnung
 des Vorjahres, spätestens jedoch Ende April, einzureichen.
-6
-
-Abgeltung des regionalen Personenverkehrs
-
-745.16
-
 2 Die Offerte ist nach Linien zu gliedern. Nach Vorgabe der Besteller sind mehrere
 
 Linien in einer Offertlinie zusammenzufassen.
@@ -416,11 +434,7 @@ b.
 
 je eine verbindliche Planrechnung für die einzelnen Fahrplanjahre der Fahrplanperiode;
 
-c.
-
-Begründungen für Abweichungen gegenüber bisherigen Planungen und
-gegenüber der letzten Jahresrechnung;
-
+c.10 Begründungen für Abweichungen gegenüber bisherigen Planungen, Vergabevereinbarungen, Zielvereinbarungen und letzter Jahresrechnung;
 d.
 
 einen Mittelfristplan;
@@ -455,10 +469,30 @@ k.
 
 Angaben zum Tarifsystem und Tarifniveau.
 
+3bis Liegt eine Vergabevereinbarung vor, so müssen für die ersten zwei Fahrplanpe-
+
+rioden die Unterlagen nach Absatz 3 Buchstaben d, e, g, j und k nicht eingereicht
+
+9
+10
+
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
+
+7
+
+745.16
+
+Personenbeförderung
+
+werden. Für die nachfolgenden Offerten können die Besteller diese Unterlagen
+einfordern.11
 4 Die Besteller können weitere Unterlagen verlangen, insbesondere Nachweise zur
 
 Qualität der Leistungserbringung, zu den Anstellungsbedingungen des Personals und
-zum Stand der Umsetzung des Behindertengleichstellungsgesetzes vom 13. Dezember 20025.
+zum Stand der Umsetzung des Behindertengleichstellungsgesetzes vom 13. Dezember 200212.
 5 Die Unterlagen können in elektronischer Form eingereicht werden. Die Offerte ist
 
 in jedem Fall mit rechtsgültiger Unterschrift einzureichen.
@@ -478,27 +512,58 @@ verlangen.
 
 portunternehmen an. Es berücksichtigt bei der Prüfung insbesondere unterschiedliche Finanzierungskosten der Investitionen. Lassen sich die abweichenden Kennzahlen nicht rechtfertigen, so fordert es das Transportunternehmen zu einer
 Anpassung der Offerte an das Niveau der Kennzahlen vergleichbarer Transportunternehmen auf.
-5
-
-SR 151.3
-
-7
-
-745.16
-Art. 19
-
-Personenbeförderung
+Art. 1913
 
 Investitionen
 
 1 Transportunternehmen können Investitionsfolgekosten in die Planrechnung einer
 
 Offerte aufnehmen, wenn die Besteller der Aufnahme vor der Investition zugestimmt haben.
-2 Überträgt bei einer Betriebsmittelübertragung nach Artikel 28 Absatz 2 das bishe-
+2 Überträgt bei einer Betriebsmittelübertragung nach Artikel 32l Absatz 2 PBG das
 
-rige Transportunternehmen das für die Finanzierung dieser Betriebsmittel aufgenommene Fremdkapital nicht mit allen Rechten und Pflichten auf das neue Transportunternehmen, so muss dieses dem bisherigen Transportunternehmen den
-Bilanzwert vergüten. Die Besteller vergüten dem bisherigen Transportunternehmen
-die gegenüber dem Darlehensgeber nicht abgesicherten Ausstiegskosten.
+bisherige Transportunternehmen das für die Finanzierung dieser Betriebsmittel
+aufgenommene Fremdkapital nicht mit allen Rechten und Pflichten auf das neue
+Transportunternehmen, so muss dieses dem bisherigen Transportunternehmen den
+Restbuchwert vergüten. Die Besteller vergüten dem bisherigen Transportunternehmen die gegenüber dem Darlehensgeber nicht abgesicherten Ausstiegskosten.
+3 Bei Betriebsmitteln, die auf Eisenbahnlinien mit einem Kostendeckungsgrad von
+
+unter 30 Prozent eingesetzt werden sollen, prüfen die Besteller vor der Zustimmung
+nach Absatz 1, ob alternative Angebote mit einem besseren Kosten-Nutzen-Verhältnis möglich sind.
+4 Bei der Prüfung berücksichtigen sie neben der Wirtschaftlichkeit insbesondere:
+11
+12
+13
+
+8
+
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
+SR 151.3
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
+
+Abgeltung des regionalen Personenverkehrs
+
+a.
+
+die Anliegen nach Artikel 31a Absatz 3 PBG;
+
+b.
+
+die Kosten der Infrastruktur der betreffenden Strecken;
+
+c.
+
+die Auslastung der Linie während den Hauptverkehrszeiten;
+
+d.
+
+die Auswirkungen auf die Qualität der Erschliessung.
+
+745.16
+
+5 Die Prüfung wird spätestens nach zehn Jahren wiederholt.
+
 Art. 20
 
 Kennzahlensystem
@@ -514,14 +579,17 @@ Abschluss von Angebotsvereinbarungen
 
 nehmen eine Angebotsvereinbarung ab. Eine Angebotsvereinbarung kommt
 zustande, wenn alle Besteller die Offerte angenommen haben. Das Transportunternehmen teilt den Bestellern innerhalb von 14 Tagen das Zustandekommen mit.
-2 Die Transportunternehmen haben keinen Rechtsanspruch auf eine Bestellung.
+2 Die Transportunternehmen haben nur dann einen Rechtsanspruch auf eine Bestel-
+
+lung, wenn die Linien Gegenstand einer Vergabevereinbarung sind.14
 3 Die Besteller können den Abschluss einer Angebotsvereinbarung bei besonderen
 
 Fällen vom Vorliegen einer rechtsgültigen Zielvereinbarung abhängig machen.
 4 Die Angebotsvereinbarung gilt für eine Fahrplanperiode.
-5 Die für das zweite Jahr und allenfalls weitere Jahre einer Fahrplanperiode verein-
+5 Die für mehr als ein Jahr vereinbarten Abgeltungen des Bundes und der Kantone
 
-barten Abgeltungen des Bundes stehen unter dem Vorbehalt der Budgetgenehmigung durch die eidgenössischen Räte und die kantonalen Instanzen.
+stehen unter dem Vorbehalt der Budgetgenehmigung. Werden die Abgeltungen in
+der Folge reduziert, so sind die Transportunternehmen berechtigt, das Verkehrsangebot in Absprache mit den Bestellern entsprechend anzupassen.15
 Art. 22
 
 Vorbehalte
@@ -534,13 +602,21 @@ wird. Die Aufnahme von Vorbehalten bedarf der Zustimmung des BAV.
 
 gen der folgenden Periode verrechnet.
 
-8
+14
+15
 
-Abgeltung des regionalen Personenverkehrs
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
 
-Art. 23
+9
 
 745.16
+
+Personenbeförderung
+
+Art. 23
 
 Nachverhandlungen
 
@@ -607,11 +683,11 @@ Bonus-Malus-System
 2 Bonus-Malus-Systeme dürfen die Transportunternehmen nicht in ihrem Bestand
 
 gefährden.
-9
+10
+
+Abgeltung des regionalen Personenverkehrs
 
 745.16
-
-Personenbeförderung
 
 3 Das
 
@@ -620,59 +696,357 @@ Ertrag und die Maluszahlung als ausserordentlichen Aufwand.
 
 4 Der Bonus steht dem Transportunternehmen zur freien Verfügung.
 
-8. Abschnitt: Ausschreibung, Übertragung
+8. Abschnitt:16
+Ausschreibung, Vergabe und Übertragung von Verkehrsangeboten
 Art. 27
 
-Ausschreibung
+Ausschreibungsplanung
 
-1 Bestellungen für bestimmte Verkehrsangebote können unter den dafür geeigneten
+1 Jeder Kanton erstellt eine Ausschreibungsplanung über die gemeinsam mit dem
 
-Transportunternehmen ausgeschrieben werden, wenn:
+Bund auszuschreibenden Verkehrsangebote. Diese enthält mindestens folgende
+Angaben:
 a.
 
-grössere Veränderungen geplant sind, die mehrere Linien betreffen;
+Verkehrsangebote, die der Kanton gemeinsam mit dem Bund ausschreibt;
 
 b.
 
-die Offerten eines bestimmten Transportunternehmens nicht befriedigen.
+allfällige weitere Verkehrsangebote, die der Kanton ohne Bundesbeteiligung
+ausschreibt;
 
-2 Sie können generell in bestimmten Zeitabständen ausgeschrieben werden, wenn
+c.
 
-der Kanton dies vorsieht.
+Zeitpunkt der Ausschreibung;
+
+d.
+
+Datum der Betriebsaufnahme;
+
+e.
+
+Vergabedauer;
+
+f.
+
+bei bestehenden Verkehrsangeboten die Konzessionärin und das Ende der
+Konzession;
+
+g.
+
+Art des Verkehrsträgers (Strasse oder Schiene);
+
+h.
+
+Grund der Ausschreibung;
+
+i.
+
+Status der Ausschreibung.
+
+2 Soll
+
+ein bestehendes Verkehrsangebot ausgeschrieben werden, so muss dieses
+spätestens zwölf Monate vor der Ausschreibung in die Ausschreibungsplanung
+aufgenommen werden. Soll eine Konzession für ein Verkehrsangebot des regionalen
+Personenverkehrs auf der Strasse neu erteilt werden, so kann dieses Verkehrsangebot zur Information in die Ausschreibungsplanung aufgenommen werden.
+
+3 Die Ausschreibungsplanung bedarf der Genehmigung des BAV und der betroffe-
+
+nen Kantone.
+4 Das BAV sorgt dafür, dass die kantonalen Ausschreibungsplanungen aufeinander
+
+abgestimmt werden. Insbesondere überprüft es, ob sie bei gemeinsam auszuschreibenden Verkehrsangeboten dieselben Informationen enthalten. Es veröffentlicht eine
+Übersicht über die Ausschreibungsplanungen.
+Art. 27a
+
+Schwellenwerte
+
+1 Der Schwellenwert des Abgeltungsbetrages, ab welchem die Besteller Verkehrsan-
+
+gebote auf der Strasse nach Artikel 32 Absatz 2 Buchstabe b PBG ausschreiben,
+16
+
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
+
+11
+
+745.16
+
+Personenbeförderung
+
+richtet sich bei Verkehrsangeboten, für die eine Konzession neu erteilt werden soll,
+nach Artikel 6 Absatz 1 Buchstabe b des Bundesgesetzes vom 16. Dezember 199417
+über das öffentliche Beschaffungswesen.
+2 Bei bestehenden Verkehrsangeboten beträgt der Schwellenwert ohne Mehrwert-
+
+steuer 500 000 Franken.
+3 In Fällen nach Artikel 32c Absatz 2 PBG schreiben die Besteller das Verkehrsan-
+
+gebot auch bei einem Abgeltungsbetrag unterhalb des Schwellenwertes aus.
+Art. 27b
+
+Neues Verkehrsangebot in einem bestehenden regionalen Netz
+
+Ein neues Verkehrsangebot gilt dann als Bestandteil eines bestehenden regionalen
+Netzes nach Artikel 32 Absatz 2 Buchstabe d PBG, wenn in der Region nur ein
+Transportunternehmen mehrere miteinander verknüpfte Buslinien betreibt und sich
+das neue Verkehrsangebot so in das bestehende Netz einfügen lässt, dass sich
+betriebliche Synergien mit den bestehenden Linien ergeben.
+Art. 27c
+
+Koordination des Ausschreibungsverfahrens
+mit dem Konzessionsverfahren
+
+1 Soll mit der Ausschreibung eines Verkehrsangebots eine Konzession neu erteilt
+
+werden, so müssen die Unternehmen das Konzessionsgesuch zusammen mit der
+Ausschreibungsofferte einreichen. Artikel 12 Absatz 4 VPB18 ist anwendbar.
+2 Die Anhörung nach Artikel 13 VPB wird im Rahmen des Ausschreibungsverfah-
+
+rens durchgeführt. Sie wird nach Bekanntgabe der Vergabeabsicht nach Artikel 27i
+Absatz 4 eröffnet.
+3 Nach Abschluss der Anhörung verfügt das BAV den Vergabeentscheid sowie die
+
+Erteilung oder Erneuerung der Konzession.
+Art. 27d
+
+Ausschreibung mit mehreren beteiligten Kantonen
+
+1 Beteiligen sich mehrere Kantone an einer Ausschreibung, so einigen sie sich vor
+
+Beginn der Ausschreibung auf einen Kanton, der die Federführung übernimmt
+(federführender Kanton), sowie auf die Aufteilung der Ausschreibungskosten.
+2 Der federführende Kanton übernimmt die Aufgaben des Kantons nach den Arti-
+
+keln 27e, 27h, 27i und 27m.
+Art. 27e
+
+Ausschreibungsverfahren
+
+1 Der Kanton erstellt die Ausschreibungsunterlagen. Diese enthalten:
+
+17
+18
+
+12
+
+a.
+
+die für die Einreichung der Ausschreibungsofferten massgebenden Angaben;
+
+b.
+
+die Anforderungen an die Ausschreibungsofferten;
+
+c.
+
+die Kriterien zur Bewertung der Eignung der offerierenden Unternehmen;
+SR 172.056.1
+SR 745.11
+
+Abgeltung des regionalen Personenverkehrs
+
+745.16
+
+d.
+
+die Kriterien zur Bewertung der Ausschreibungsofferten;
+
+e.
+
+die Fristen für die Einreichung der Ausschreibungsofferten und des Konzessionsgesuchs;
+
+f.
+
+die Dauer, während welcher die Unternehmen an ihre Offerten gebunden
+sind.
+
+2 Die Frist für die Einreichung der Ausschreibungsofferten und der Konzessionsge-
+
+suche beträgt mindestens 60 Tage nach der Ausschreibung. Die Unternehmen sind
+während höchstens 12 Monaten ab Ende der Einreichungsfrist an ihre Ausschreibungsofferten gebunden.
+3 Der Kanton unterbreitet die Ausschreibungsunterlagen sowie Änderungen dieser
+
+Unterlagen dem BAV sowie den Beteiligten Kantonen zur Genehmigung und
+schreibt danach das Verkehrsangebot aus.
+4 Nach der Ausschreibung veröffentlicht der Kanton:
+
+a.
+
+Änderungen der Ausschreibungsunterlagen unverzüglich nach deren Genehmigung;
+
+b.
+
+die Fragen der interessierten Unternehmen und die Antworten der Besteller
+in anonymisierter Form.
+
+5 Er stellt die Ausschreibungsunterlagen interessierten Unternehmen auf Verlangen
+
+zu und gibt diesen Unternehmen auch die Angaben nach Absatz 4 bekannt.
+6 Beteiligen sich mehrere Kantone an einer Ausschreibung, so unterbreitet der feder-
+
+führende Kanton die Ausschreibungsunterlagen sowie Änderungen dieser Unterlagen den beteiligten Kantonen zur Genehmigung.
+7 Die Besteller legen fest, ob die Unternehmen in den Ausschreibungsofferten die
+
+ungedeckten Kosten (Nettoausschreibungen) oder die geplanten Kosten ausweisen
+müssen (Bruttoausschreibungen).
+Art. 27f
+
+Vergütung
+
+Es besteht kein Anspruch auf die Vergütung der Kosten der Ausschreibungsofferten.
+Art. 27g
+
+Teile und Kombinationen des Verkehrsangebots,
+Unternehmensvarianten
+
+1 In der Ausschreibung kann vorgesehen werden, dass die Unternehmen:
+
+a.
+
+Ausschreibungsofferten für Teile oder Kombinationen des Verkehrsangebots
+einreichen können;
+
+b.
+
+Unternehmensvarianten einreichen können.
+
+2 Die Rahmenbedingungen werden in den Ausschreibungsunterlagen festgehalten.
+
+Art. 27h
+
+Öffnung der Ausschreibungsofferten
+
+1 Mindestens je eine Vertreterin oder ein Vertreter des Kantons und des BAV öffnen
+
+die Ausschreibungsofferten gemeinsam.
+13
+
+745.16
+
+Personenbeförderung
+
+2 Sie erstellen über die Öffnung der Offerten ein Protokoll und halten darin mindestens folgende Angaben fest:
+
+a.
+
+die Namen der anwesenden Personen;
+
+b.
+
+die Namen der offerierenden Unternehmen;
+
+c.
+
+das Einreichungsdatum;
+
+d.
+
+die ungedeckten Kosten der Verkehrsangebote;
+
+e.
+
+Offerten nach Artikel 27g.
+
+3 Der Kanton stellt das Protokoll den offerierenden Unternehmen unter Wahrung des
+
+Geschäftsgeheimnisses zu. Bei mehreren beteiligten Kantonen stellt der federführende Kanton das Protokoll auch den übrigen beteiligten Kantonen zu.
+Art. 27i
+
+Bereinigung und Bewertung der Ausschreibungsofferten
+
+1 Der Kanton bereinigt die Angaben der Ausschreibungsofferten in technischer und
+
+rechnerischer Hinsicht so, dass sie objektiv vergleichbar sind. Kontaktiert er hierfür
+ein offerierendes Unternehmen, so hält er den Ablauf und das Ergebnis der Kontaktaufnahme fest.
+2 Die Besteller können über ein offerierendes Unternehmen Erkundigungen ein-
+
+holen, insbesondere wenn:
+a.
+
+der Verdacht auf einen Ausschlussgrund nach Artikel 32f PBG besteht; oder
+
+b.
+
+die ungedeckten Kosten des Verkehrsangebots aussergewöhnlich niedrig
+sind.
+
+3 Das BAV und der Kanton bewerten die Offerten mittels einer Nutzwertanalyse
+oder eines gleichwertigen Bewertungssystems und ermitteln gemeinsam das wirtschaftlich günstigste Angebot.
+4 Das BAV gibt die Vergabeabsicht den beteiligten Kantonen und den offerierenden
+
+Unternehmen bekannt.
+Art. 27j
+
+Entscheidkompetenz des BAV
+
+Liegt neun Monate vor der Betriebsaufnahme eines Verkehrsangebots kein rechtskräftiger Vergabeentscheid vor, so entscheidet das BAV über den Betrieb des Verkehrsangebots.
+Art. 27k
+
+Abbruch des Ausschreibungsverfahrens
+
+Die Besteller brechen das Ausschreibungsverfahren aus wichtigen Gründen ab,
+insbesondere wenn:
+
+14
+
+a.
+
+die Voraussetzungen der Ausschreibung sich grundlegend geändert haben;
+
+b.
+
+kein Angebot die in den Ausschreibungsunterlagen festgelegten Anforderungen und Kriterien erfüllt.
+
+Abgeltung des regionalen Personenverkehrs
+
+Art. 27l
+
+745.16
+
+Veröffentlichung
+
+1 Die Veröffentlichungen erfolgen auf der Internetplattform für öffentliche Beschaf-
+
+fungen19.
+2 Nicht
+
+veröffentlicht werden Verfügungen in Fällen nach Artikel 32 Absatz 2
+Buchstaben a, f und g PBG.
+Art. 27m
+
+Vergabevereinbarung
+
+1 Der Kanton und das BAV erstellen die Vergabevereinbarung gemeinsam.
+2 Das BAV, die beteiligten Kantone und das Unternehmen schliessen die Vereinba-
+
+rung für die im Vergabeentscheid festgelegte Dauer ab.
+3 In der Vereinbarung werden die Abgeltungsbeträge für die ersten zwei Fahrplan-
+
+perioden festgelegt sowie die Anpassung der Folgejahre geregelt.
+4 Bei wesentlichen Änderungen der Verhältnisse können die Parteien die Vereinba-
+
+rung im gegenseitigen Einvernehmen anpassen.
 Art. 28
 
-Übertragung der Aufgabe auf ein anderes Transportunternehmen
+Wechsel des beauftragten Transportunternehmens
 
-1 Die Besteller können eine Aufgabe gegen den Willen des bisher damit betrauten
+1 Das bisher beauftragte Transportunternehmen kann die Übertragung der Betriebs-
 
-Transportunternehmens nur einem anderen Transportunternehmen übertragen, wenn
-sich für sie längerfristige Vorteile ergeben.
-2 Das neu beauftragte Unternehmen muss vom bisherigen Unternehmen eigens für
+mittel auf das neu beauftragte Transportunternehmen verlangen. Wurde die Beschaffung dieser Betriebsmittel nicht von den Bestellern nach Artikel 19 Absatz 1
+genehmigt und seit dem 1. Januar 1996 durchgeführt, so benötigt es dafür das Einverständnis der Besteller.
+2 Stellt das neu beauftragte Transportunternehmen Arbeitnehmerinnen und Arbeit-
 
-das bisher bestellte Verkehrsangebot angeschaffte Betriebsmittel zum Bilanzwert
-übernehmen, wenn dieses es verlangt und die Beschaffung seinerzeit von Bund und
-Kantonen genehmigt worden oder vor dem 1. Januar 1996 erfolgt ist. Die Übertragung von Betriebsmitteln kann auch verlangen, wer für die Anschaffung Finanzhilfen gewährt hat. Allfällige Darlehen sind abzulösen.
-3 Das neu beauftragte Unternehmen muss, soweit es die betrieblichen Umstände
-
-erlauben, die für das neu bestellte Verkehrsangebot notwendigen zusätzlichen Stellen den Arbeitnehmerinnen und Arbeitnehmern des bisherigen Unternehmens zu
-üblichen Bedingungen anbieten.
-4 Erklärt das bisherige Unternehmen, das Angebot ohne Abgeltung weiterzuführen,
-
-so kann für die betreffende Linie keine neue Angebotsvereinbarung abgeschlossen
-werden.
+nehmer des bisher beauftragten Transportunternehmens aufgrund von Artikel 32l
+Absatz 3 PBG an, so handelt es sich dabei nicht um einen Übergang des Arbeitsverhältnisses nach Artikel 333 des Obligationenrechts20.
 
 9. Abschnitt: Rechnungswesen
 Art. 29
 1 Transportunternehmen mit abgeltungsberechtigten Verkehrsangeboten führen
 mindestens für die Ist-Rechnung neben ihrer Finanzrechnung eine nach Sparten
 gegliederte Betriebskosten- und Leistungsrechnung.
-
-10
-
-Abgeltung des regionalen Personenverkehrs
-
-745.16
-
 2 Kosten und Erlöse des abgeltungsberechtigten Personenverkehrs sind pro Linie
 
 nachvollziehbar auszuweisen. Dazu sind neben der Sparte regionaler Personenverkehr die weiteren von Bund, Kantonen oder Gemeinden bestellten Verkehrsangebote
@@ -681,9 +1055,21 @@ und die übrigen Tätigkeiten des Unternehmens in eigenen Sparten abzubilden.
 
 BAV kann schweizerische Transportunternehmen, die eine einzige Linie
 betreiben, und ausländische Transportunternehmen von der Pflicht zur Führung
+
+19
+20
+
+www.simap.ch
+SR 220
+
+15
+
+745.16
+
+Personenbeförderung
+
 einer Betriebskosten- und Leistungsrechnung befreien, sofern sich die ungedeckten
 Kosten des regionalen Personenverkehrs einwandfrei nachweisen lassen.
-
 4 Die Betriebskosten- und Leistungsrechnung kann als Planrechnung dazu verwen-
 
 det werden, in der Offerte die geplanten ungedeckten Kosten pro Linie auszuweisen.
@@ -725,18 +1111,20 @@ Tariferleichterungen
 Tariferleichterungen können bestellt und abgegolten werden, wenn sie geeignet sind,
 den Anteil des öffentlichen Verkehrs am Gesamtverkehr zu erhöhen. Die Besteller von
 Tariferleichterungen entschädigen den Transportunternehmen die Einnahmenausfälle.
-11
-
-745.16
 Art. 32
-
-Personenbeförderung
 
 Tarifverbünde
 
 In Tarifverbünden können Angebote auf Linien des regionalen Personenverkehrs
 ohne separate Entschädigung für Einnahmenausfälle gemeinsam von Bund und
 Kantonen bestellt und abgegolten werden, wenn:
+
+16
+
+Abgeltung des regionalen Personenverkehrs
+
+745.16
+
 a.
 
 zwischen den Transportunternehmen eine nachfrageabhängige Einnahmenverteilung aufgrund der Personenkilometer und der Anzahl der Einsteigenden vereinbart wird;
@@ -792,11 +1180,11 @@ Zuständigkeit
 ist mindestens drei Monate vor Beginn der beantragten Geltungsdauer zu
 beantragen.
 
-12
-
-Abgeltung des regionalen Personenverkehrs
+17
 
 745.16
+
+Personenbeförderung
 
 2. Abschnitt: Umwandlung von Darlehen und Sistierung von
 Rückzahlungen
@@ -849,12 +1237,13 @@ Für Investitionen von Seilbahnen kann der Bund im Rahmen der bewilligten Kredit
 unverzinsliche Darlehen und Beiträge nach den Artikeln 49–58 EBG gewähren,
 soweit die Investitionen nicht aus Abschreibungsmitteln finanziert werden können.
 
-13
+18
 
-745.16
+Abgeltung des regionalen Personenverkehrs
+
 Art. 43
 
-Personenbeförderung
+745.16
 
 Voraussetzungen und Auflagen
 
@@ -901,7 +1290,7 @@ Art. 46
 
 Rückzahlungspflicht
 
-Das BAV verlangt die Rückzahlung der Darlehen zusätzlich zur vereinbarten Rückzahlung in den nach Artikel 29 des Subventionsgesetzes vom 5. Oktober 19906
+Das BAV verlangt die Rückzahlung der Darlehen zusätzlich zur vereinbarten Rückzahlung in den nach Artikel 29 des Subventionsgesetzes vom 5. Oktober 199021
 vorgesehenen Fällen.
 
 5. Kapitel: Schlussbestimmungen
@@ -915,30 +1304,34 @@ eingereicht sind, richtet sich nach dem im Zeitpunkt der Offerteinreichung gelte
 Recht.
 2 Das Bestellverfahren für das Fahrplanjahr 2011 richtet sich nach bisherigem Recht.
 
-6
-
-14
+21
 
 SR 616.1
 
-Abgeltung des regionalen Personenverkehrs
+19
 
 745.16
+
+Personenbeförderung
 
 3 Kleinluftseilbahnen mit Erschliessungsfunktion sind bis zum Ablauf ihrer kanto-
 
 nalen Bewilligung zur Personenbeförderung den Transportunternehmen nach Artikel
 2 Absatz 1 gleichgestellt.
+Art. 47a22
+
+Übergangsbestimmung zur Änderung vom 29. Mai 2013
+
+Liegen Offerten für Angebote der Fahrplanperiode 2014/2015 bereits vor Inkrafttreten dieser Änderung vor, so sind diese Angebote nicht mehr auszuschreiben.
 Art. 48
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-15
+22
 
-745.16
+20
 
-16
-
-Personenbeförderung
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1701).
