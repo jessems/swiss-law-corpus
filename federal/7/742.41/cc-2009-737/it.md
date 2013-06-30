@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/737"
 title: "Legge federale del 19 dicembre 2008 sul trasporto di merci per ferrovia o idrovia (Legge sul trasporto di merci, LTM)"
 short: "LTM"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/737/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-737-20100101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/737/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-737-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasporto di merci per ferrovia o idrovia
 742.41
 
 (Legge sul trasporto di merci, LTM)
-del 19 dicembre 2008 (Stato 1° gennaio 2010)
+del 19 dicembre 2008 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 87 e 122 della Costituzione federale1;
@@ -96,8 +96,8 @@ Promovimento del traffico merci interno
 1 L’Assemblea federale può stanziare mezzi finanziari per promuovere il trasporto di
 
 merci per ferrovia se lo richiede l’approvvigionamento su tutto il territorio o il
-trasferimento del traffico merci attraverso le Alpi (art. 1 e 3 della legge del 19 dic.
-20087 sul trasferimento del traffico merci).
+trasferimento del traffico merci attraverso le Alpi (art. 1 e 3 della L del 19 dic. 20087
+sul trasferimento del traffico merci).
 2 La Confederazione, i Cantoni e i Comuni possono, in quanto committenti, concor-
 
 dare con le imprese prestazioni che le stesse non offrirebbero nell’ambito di una
@@ -152,16 +152,7 @@ Responsabilità extracontrattuale
 
 La responsabilità extracontrattuale delle imprese è retta dagli articoli 40b–40f
 Lferr10.
-Art. 8
-
-Obblighi del detentore del veicolo
-
-1 Chi è registrato come detentore di un veicolo nel registro pubblico dei veicoli
-
-omologati di cui all’articolo 17a Lferr11 è responsabile della manutenzione del
-veicolo e dell’apposizione sullo stesso dei contrassegni richiesti. Il Consiglio federale stabilisce tali contrassegni.
-2 Se nel registro non è indicato un detentore, tali obblighi incombono alla persona
-che ha il diritto di disporre del veicolo e lo utilizza economicamente in modo durevole, o al proprietario del veicolo.
+Art. 811
 
 Sezione 2: Contratto d’utilizzazione di veicoli e contratto di trasporto
 Art. 9
@@ -186,12 +177,22 @@ Contratto di trasporto
 
 oneroso al luogo di destinazione ed a consegnarla ivi al destinatario.
 2 Il contratto di trasporto non richiede per la sua validità forma speciale.
+3 Per altro, ai contratti di trasporto nel traffico nazionale e internazionale si applica
+
+l’appendice B (Regole uniformi concernenti il contratto di trasporto internazionale
+per ferrovia delle merci – CIM) della Convenzione del 9 maggio 1980 relativa ai
+trasporti internazionali per ferrovia (COTIF) nella versione del Protocollo del
+3 giugno 199913.
+
 10
 11
 12
+13
 
 RS 742.101
-RS 742.101
+Abrogato dal n. I 5 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
+ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+RS 0.742.403.12
 RS 0.742.403.12
 
 3
@@ -200,12 +201,6 @@ RS 0.742.403.12
 
 Ferrovie
 
-3 Per altro, ai contratti di trasporto nel traffico nazionale e internazionale si applica
-
-l’appendice B (Regole uniformi concernenti il contratto di trasporto internazionale
-per ferrovia delle merci – CIM) della Convenzione del 9 maggio 1980 relativa ai
-trasporti internazionali per ferrovia (COTIF) nella versione del Protocollo del
-3 giugno 199913.
 4 Il Consiglio federale può prevedere deroghe per il traffico interno.
 
 Sezione 3: Vigilanza, rimedi giuridici e disposizioni penali
@@ -243,12 +238,6 @@ Perseguimento d’ufficio
 
 I reati previsti dal Codice penale14 sono perseguiti d’ufficio se sono commessi
 contro le seguenti persone durante il loro servizio:
-
-13
-14
-
-4
-
 a.
 
 gli impiegati delle imprese ai sensi dell’articolo 1 capoverso 1;
@@ -257,21 +246,23 @@ b.
 
 le persone incaricate di un compito in luogo degli impiegati di cui alla lettera a.
 
-RS 0.742.403.12
+Art. 16
+1 Il
+
+Competenza
+
+perseguimento e il giudizio delle infrazioni alle disposizioni della presente
+sezione competono ai Cantoni.
+
+14
+
+4
+
 RS 311.0
 
 Legge sul trasporto di merci
 
-Art. 16
-
 742.41
-
-Competenza
-
-1 Il
-
-perseguimento e il giudizio delle infrazioni alle disposizioni della presente
-sezione competono ai Cantoni.
 
 2 Le sentenze e i decreti di abbandono emessi sono trasmessi senza indugio, gratuita-
 
@@ -295,7 +286,7 @@ Data dell’entrata in vigore: 1° gennaio 201015
 
 15
 
-DCF del 4 nov. 2009 (RU 2009 6023).
+DCF del 4 nov. 2009.
 
 5
 
