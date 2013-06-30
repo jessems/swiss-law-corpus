@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Verordnung vom 18. Juni 2010 über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren (VeÜ-ZSSV)"
 short: "VeÜ-ZSSV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20110101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,15 +17,16 @@ von Schuldbetreibungs- und Konkursverfahren
 
 272.1
 
-vom 18. Juni 2010 (Stand am 1. Januar 2011)
+(VeÜ-ZSSV)1
+vom 18. Juni 2010 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 130 Absatz 2, 139 Absatz 2 und 400 Absatz 1
-der Zivilprozessordnung vom 19. Dezember 20081 (ZPO),
+der Zivilprozessordnung vom 19. Dezember 20082 (ZPO),
 auf die Artikel 15 Absatz 2, 33a Absatz 2 und 34 Absatz 2 des Bundesgesetzes
-vom 11. April 18892 über Schuldbetreibung und Konkurs (SchKG)
+vom 11. April 18893 über Schuldbetreibung und Konkurs (SchKG)
 und auf die Artikel 110 Absatz 2 und 445 der Strafprozessordnung
-vom 5. Oktober 20073 (StPO),
+vom 5. Oktober 20074 (StPO),
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -47,24 +48,26 @@ Eine Plattform für die sichere Zustellung (Zustellplattform) wird anerkannt, we
 a.
 
 für Signatur und Verschlüsselung Schlüsselpaare einsetzt, die auf Zertifikaten einer anerkannten Anbieterin von Zertifizierungsdiensten nach dem
-Bundesgesetz vom 19. Dezember 20034 über die elektronische Signatur
+Bundesgesetz vom 19. Dezember 20035 über die elektronische Signatur
 (anerkannte Anbieterin) basieren;
 
 b.
 
 unverzüglich eine Quittung ausstellt mit dem Zeitpunkt des Eingangs einer
 Eingabe auf der Zustellplattform oder der Übergabe durch die Plattform an
-die Adressatin oder den Adressaten; diese Quittung und der von einem synchronisierten Zeitstempeldienst bestätigte Zeitpunkt ist mit einer elektronischen Signatur zu versehen, die auf einem Zertifikat einer anerkannten
-Anbieterin basiert;
+die Adressatin oder den Adressaten; diese Quittung und der von einem syn-
 
 AS 2010 3105
 1
-SR 272
+Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1535).
 2
-SR 281.1
+SR 272
 3
-SR 312.0
+SR 281.1
 4
+SR 312.0
+5
 SR 943.03
 
 1
@@ -73,6 +76,8 @@ SR 943.03
 
 Zivilrechtspflege
 
+chronisierten Zeitstempeldienst bestätigte Zeitpunkt ist mit einer elektronischen Signatur zu versehen, die auf einem Zertifikat einer anerkannten
+Anbieterin basiert;
 c.
 
 nachweist, welche Dokumente übermittelt wurden;
@@ -105,9 +110,10 @@ Art. 3
 
 Anerkennungsverfahren
 
-1 Das
+1 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) entscheidet über Aner-
 
-Eidgenössische Finanzdepartement (EFD) entscheidet über Anerkennungsgesuche. Es kann die Einzelheiten des Anerkennungsverfahrens regeln und insbesondere bestimmen:
+kennungsgesuche. Es kann die Einzelheiten des Anerkennungsverfahrens regeln und
+insbesondere bestimmen:6
 a.
 
 welche funktionalen und betrieblichen Anforderungen zu erfüllen sind;
@@ -126,7 +132,7 @@ welche Angaben mit dem Gesuch einzureichen sind.
 hin feststellt, dass die Voraussetzungen nach Artikel 2 nicht mehr erfüllt sind.
 3 Die Entscheidgebühr wird nach Zeitaufwand berechnet; der Stundenansatz beträgt
 
-250 Franken. Im Übrigen sind die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20045 anwendbar.
+250 Franken. Im Übrigen sind die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20047 anwendbar.
 
 2. Abschnitt: Eingaben an eine Behörde
 Art. 4
@@ -134,23 +140,26 @@ Art. 4
 Eingaben
 
 Eingaben an eine Behörde sind an die Adresse auf der von ihr verwendeten anerkannten Zustellplattform zu senden.
-Art. 5
 
-Verzeichnis
-
-1 Die Bundeskanzlei veröffentlicht im Internet ein Verzeichnis der Behördenadressen.
-
-5
+6
+7
 
 2
 
+Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1535).
 SR 172.041.1
 
 Elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
 von Schuldbetreibungs- und Konkursverfahren
 
+Art. 5
+
 272.1
 
+Verzeichnis
+
+1 Die Bundeskanzlei veröffentlicht im Internet ein Verzeichnis der Behördenadressen.
 2 Das Verzeichnis führt für jede Behörde auf:
 
 a.
@@ -174,10 +183,10 @@ Format
 1 Die Verfahrensbeteiligten haben ihre Eingaben einschliesslich Beilagen im Format
 
 PDF zu übermitteln.
-2 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) kann durch Verord-
+2 Das EJPD kann durch Verordnung festlegen, dass die Verfahrensdaten zusammen
 
-nung festlegen, dass die Verfahrensdaten zusammen mit der Eingabe in strukturierter Form eingereicht werden können. Es regelt die technischen Vorgaben und das
-Datenformat.
+mit der Eingabe in strukturierter Form eingereicht werden können. Es regelt die
+technischen Vorgaben und das Datenformat.8
 Art. 7
 
 Signatur
@@ -205,11 +214,11 @@ Zustellplattform einzutragen.
 2 Verfahrensbeteiligten, die sich auf der Zustellplattform eingetragen haben, können
 
 die Mitteilungen auf elektronischem Weg zugestellt werden, sofern sie dieser Art
-der Zustellung entweder für das konkrete Verfahren oder generell für sämtliche
-Verfahren vor einer bestimmten Behörde zugestimmt haben.
-3 Eine Person, die regelmässig Partei in einem Verfahren vor einer bestimmten
 
-Behörde ist oder regelmässig Parteien vor einer bestimmten Behörde vertritt, kann
+8
+
+Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1535).
 
 3
 
@@ -217,6 +226,11 @@ Behörde ist oder regelmässig Parteien vor einer bestimmten Behörde vertritt, 
 
 Zivilrechtspflege
 
+der Zustellung entweder für das konkrete Verfahren oder generell für sämtliche
+Verfahren vor einer bestimmten Behörde zugestimmt haben.
+3 Eine Person, die regelmässig Partei in einem Verfahren vor einer bestimmten
+
+Behörde ist oder regelmässig Parteien vor einer bestimmten Behörde vertritt, kann
 dieser Behörde mitteilen, dass ihr in einem oder in allen Verfahren die Mitteilungen
 auf elektronischem Weg zu eröffnen sind.
 4 Die Zustimmung kann jederzeit widerrufen werden.
@@ -270,6 +284,11 @@ Papierausdruck einer elektronischen Eingabe
 
 4
 
+Elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
+von Schuldbetreibungs- und Konkursverfahren
+
+272.1
+
 a.
 
 Integrität des Dokuments;
@@ -277,11 +296,6 @@ Integrität des Dokuments;
 b.
 
 Identität der unterzeichnenden Person;
-
-Elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
-von Schuldbetreibungs- und Konkursverfahren
-
-272.1
 
 c.
 
@@ -314,23 +328,26 @@ ronische Signatur, die auf einem Zertifikat einer anerkannten Anbieterin basiert
 plattform ein Postfach eingerichtet.
 
 6. Abschnitt: Schlussbestimmungen
-Art. 15
+Art. 159
 
 Übergangsbestimmung
 
-1 Bis am 31. Dezember 2013 kann das EFD auf Verlangen eine Zustellplattform
+1 Das EJPD kann auf Verlangen eine Zustellplattform vorläufig anerkennen, wenn
 
-vorläufig anerkennen, wenn aus dem Anerkennungsgesuch nach summarischer
-Prüfung ersichtlich ist, dass die Voraussetzungen nach Artikel 2 wahrscheinlich
-erfüllt sind.
-2 Die vorläufige Anerkennung gilt bis zum definitiven Entscheid, längstens aber
+aus dem Anerkennungsgesuch nach summarischer Prüfung ersichtlich ist, dass die
+Voraussetzungen nach Artikel 2 wahrscheinlich erfüllt sind.
+2 Vorläufige Anerkennungen nach Absatz 1 sowie solche nach bisherigem Recht
 
-zwei Jahre.
+gelten bis zum definitiven Entscheid, längstens aber bis zum 31. Dezember 2015.
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+9
+
+Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1535).
 
 5
 

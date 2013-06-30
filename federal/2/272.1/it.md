@@ -5,27 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Ordinanza del 18 giugno 2010 sulla comunicazione per via elettronica nell'ambito di procedimenti civili e penali nonché di procedure d'esecuzione e fallimento (OCE-PCPE)"
 short: "OCE-PCPE"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20110101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-sulla comunicazione per via elettronica nell’ambito
-di procedimenti civili e penali nonché di procedure
-d’esecuzione e fallimento
-
 272.1
-
-del 18 giugno 2010 (Stato 1° gennaio 2011)
+Ordinanza
+sulla comunicazione per via elettronica
+nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento
+(OCE-PCPE)1
+del 18 giugno 2010 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 130 capoverso 2, 139 capoverso 2 e 400 capoverso 1
-del Codice di procedura civile del 19 dicembre 20081 (CPC);
+del Codice di procedura civile del 19 dicembre 20082 (CPC);
 visti gli articoli 15 capoverso 2, 33a capoverso 2 e 34 capoverso 2 della legge
-federale dell’11 aprile 18892 sulla esecuzione e sul fallimento (LEF);
+federale dell’11 aprile 18893 sulla esecuzione e sul fallimento (LEF);
 visti gli articoli 110 capoverso 2 e 445 del Codice di procedura penale
-del 5 ottobre 20073 (CPP),
+del 5 ottobre 20074 (CPP),
 ordina:
 
 Sezione 1:
@@ -51,17 +49,20 @@ a.
 
 per la firma e il criptaggio applica codici basati su certificati rilasciati da un
 prestatore di servizi di certificazione riconosciuto secondo la legge federale
-del 19 dicembre 20034 sui servizi di certificazione nel campo della firma
+del 19 dicembre 20035 sui servizi di certificazione nel campo della firma
 elettronica (prestatore riconosciuto);
 
 RU 2010 3105
 1
-RS 272
+Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1535).
 2
-RS 281.1
+RS 272
 3
-RS 312.0
+RS 281.1
 4
+RS 312.0
+5
 RS 943.03
 
 1
@@ -104,9 +105,11 @@ Art. 3
 
 Procedura di riconoscimento
 
-1 Il Dipartimento federale delle finanze (DFF) decide in merito alle domande di
+1 Il
 
-riconoscimento. Può disciplinare più dettagliatamente la procedura di riconoscimento e in particolare stabilire:
+Dipartimento federale di giustizia e polizia (DFGP) decide in merito alle
+domande di riconoscimento. Può disciplinare più dettagliatamente la procedura di
+riconoscimento e in particolare stabilire:6
 a.
 
 le esigenze funzionali e d’esercizio che devono essere adempite;
@@ -126,7 +129,19 @@ zioni di cui all’articolo 2 non sono più adempite.
 3 L’emolumento per la decisione è calcolato in base al dispendio di tempo; la tariffa
 
 oraria ammonta a 250 franchi. Per il rimanente, si applicano le disposizioni
-dell’ordinanza generale dell’8 settembre 20045 sugli emolumenti.
+dell’ordinanza generale dell’8 settembre 20047 sugli emolumenti.
+
+6
+7
+
+2
+
+Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1535).
+RS 172.041.1
+
+Comunicazione per via elettronica nell’ambito di procedimenti civili
+e penali nonché di procedure d’esecuzione e fallimento
 
 Sezione 2:
 
@@ -136,19 +151,10 @@ Art. 4
 
 Atti scritti
 
-Gli atti scritti destinati a un’autorità sono inviati all’indirizzo indicato sulla piattaforma di trasmissione riconosciuta da essa utilizzata.
-5
-
-2
-
-RS 172.041.1
-
-Comunicazione per via elettronica nell’ambito
-di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento
-
-Art. 5
-
 272.1
+
+Gli atti scritti destinati a un’autorità sono inviati all’indirizzo indicato sulla piattaforma di trasmissione riconosciuta da essa utilizzata.
+Art. 5
 
 Lista
 
@@ -176,10 +182,10 @@ Art. 6
 Formato
 
 1 Le parti trasmettono i loro atti scritti e gli allegati nel formato PDF.
-2 Il Dipartimento federale di giustizia e polizia (DFGP) può stabilire in un’ordinanza
+2 Il DFGP può stabilire in un’ordinanza che i dati sul procedimento devono essere
 
-che i dati sul procedimento devono essere comunicati in forma strutturata insieme
-all’atto scritto. Disciplina le prescrizioni tecniche e il formato dei dati.
+comunicati in forma strutturata insieme all’atto scritto. Disciplina le prescrizioni
+tecniche e il formato dei dati.8
 Art. 7
 
 Firma
@@ -194,6 +200,17 @@ Certificato
 Se non è accessibile sulla piattaforma di trasmissione utilizzata dall’autorità né
 figura nella lista del prestatore riconosciuto, il certificato qualificato munito del
 codice per la verifica della firma deve essere allegato all’invio.
+
+8
+
+Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1535).
+
+3
+
+272.1
+
+Procedura civile
 
 Sezione 3:
 
@@ -211,13 +228,6 @@ cazioni) per via elettronica deve registrarsi in una piattaforma di trasmissione
 in una piattaforma di trasmissione che hanno acconsentito a tale tipo di notificazione
 per il procedimento in questione o, in generale, per tutti i procedimenti dinanzi a una
 determinata autorità.
-
-3
-
-272.1
-
-Procedura civile
-
 3 Chi è regolarmente parte in un procedimento dinanzi a una determinata autorità
 
 oppure rappresenta regolarmente parti dinanzi a detta autorità può comunicare a
@@ -262,6 +272,14 @@ per via elettronica
 1 Le parti possono chiedere che l’autorità trasmetta loro successivamente per via
 
 elettronica le decisioni e le sentenze che sono state loro notificate in altro modo.
+
+4
+
+Comunicazione per via elettronica nell’ambito di procedimenti civili
+e penali nonché di procedure d’esecuzione e fallimento
+
+272.1
+
 2 L’autorità allega al documento elettronico l’attestazione che esso coincide con la
 
 decisione o la sentenza.
@@ -271,8 +289,6 @@ Stampa su carta di un atto scritto in forma elettronica
 
 1 L’autorità verifica la firma elettronica in merito:
 
-4
-
 a.
 
 all’integrità del documento;
@@ -280,11 +296,6 @@ all’integrità del documento;
 b.
 
 all’identità del firmatario;
-
-Comunicazione per via elettronica nell’ambito
-di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento
-
-272.1
 
 c.
 
@@ -317,26 +328,34 @@ Sezione 6:
 
 Disposizioni finali
 
-Art. 15
+Art. 159
 
 Disposizione transitoria
 
-1 Fino al 31 dicembre 2013 il DFF può, su richiesta, riconoscere provvisoriamente
+1 Il DFGP può, su richiesta, riconoscere provvisoriamente una piattaforma di tra-
 
-una piattaforma di trasmissione se da un esame sommario della domanda di riconoscimento risulta che le condizioni dell’articolo 2 sono probabilmente adempite.
-2 Il riconoscimento provvisorio è valido fino alla decisione definitiva, ma al mas-
+smissione se da un esame sommario della domanda di riconoscimento risulta che le
+condizioni dell’articolo 2 sono probabilmente adempite.
 
-simo due anni.
+9
+
+Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1535).
+
+5
+
+272.1
+
+Procedura civile
+
+2 I riconoscimenti provvisori secondo il capoverso 1 nonché quelli secondo il diritto
+
+anteriore sono validi fino alla decisione definitiva, ma al massimo fino al
+31 dicembre 2015.
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-5
-
-272.1
-
 6
-
-Procedura civile
