@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordonnance du 19 décembre 2003 sur la rémunération et sur d'autres conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et les membres des organes dirigeants des entreprises et des établissements de la Confédération (Ordonnance sur les salaires des cadres)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20130101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ convenues avec les cadres du plus haut niveau hiérarchique et
 les membres des organes dirigeants des entreprises et
 des établissements de la Confédération
 (Ordonnance sur les salaires des cadres)
-du 19 décembre 2003 (Etat le 1er janvier 2013)
+du 19 décembre 2003 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 6a et 15, al. 6, de la loi du 24 mars 2000 sur le personnel
@@ -107,25 +107,21 @@ plus haut niveau hiérarchique comprend ces deux catégories de personnel.
 2 La présente ordonnance s’applique également aux membres des organes de direc-
 
 tion responsables de la conduite stratégique et de la surveillance de l’entreprise.
+Art. 2a17
 
-Section 2
+Représentation des communautés linguistiques
 
-Prestations de l’employeur
-
-Art. 3
-
-Rémunération
-
-1 La rémunération des cadres du plus haut niveau hiérarchique comprend les mon-
-
-tants bruts du salaire visé à l’al. 2 et les prestations annexes visées à l’art. 5.
-2 Les composantes du salaire sont les suivantes:
+Les entreprises et les établissements s’efforcent d’assurer une représentation des
+communautés linguistiques conforme à la répartition des langues nationales dans la
+population résidante permanente de Suisse dans les organes de direction visés à
+l’art. 2, al. 2.
 11
 12
 13
 14
 15
 16
+17
 
 2
 
@@ -141,10 +137,25 @@ Introduite par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv.
 (RO 2012 6677).
 Introduite par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6677).
+Introduit par le ch. III 1 de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
 
 Salaires des cadres
 
+Section 2
+
+Prestations de l’employeur
+
+Art. 3
+
+Rémunération
+
 172.220.12
+
+1 La rémunération des cadres du plus haut niveau hiérarchique comprend les mon-
+
+tants bruts du salaire visé à l’al. 2 et les prestations annexes visées à l’art. 5.
+2 Les composantes du salaire sont les suivantes:
 
 a.
 
@@ -196,6 +207,12 @@ c.
 
 les délais de résiliation du contrat de travail.
 
+3
+
+172.220.12
+
+Personnel fédéral
+
 Section 3
 Principes régissant l’évaluation des prestations et la rétrocession
 de revenus accessoires
@@ -217,12 +234,8 @@ c.
 
 de la rémunération et des autres conditions contractuelles d’usage dans la
 branche;
-3
 
-172.220.12
 d.
-
-Personnel fédéral
 
 de la rémunération et des autres conditions contractuelles propres aux fonctions de cadre du plus haut niveau hiérarchique de la Confédération.
 
@@ -239,13 +252,13 @@ Prestations affectées à la prévoyance professionnelle
 
 1 Le montant assuré selon la primauté des prestations dans le cadre de la prévoyance
 
-professionnelle ne doit pas dépasser deux fois et demie le montant de la limite supérieure fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité17.
+professionnelle ne doit pas dépasser deux fois et demie le montant de la limite supérieure fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité18.
 2 En règle générale, l’employeur ne prend pas en charge de prestations d’entrée ni de
 
 prestations de rachat d’années supplémentaires pour la prévoyance professionnelle.
 Dans les cas particuliers où une telle prise en charge s’avère nécessaire, il y participe
 au maximum à raison de la moitié.
-3 L’art. 7 de la loi fédérale du 17 décembre 1993 sur le libre passage18 s’applique
+3 L’art. 7 de la loi fédérale du 17 décembre 1993 sur le libre passage19 s’applique
 dans tous les cas.
 
 Art. 10
@@ -258,6 +271,18 @@ en cas de sortie
 3 Si exceptionnellement une indemnité de départ se justifie, on tiendra compte pour
 
 la calculer des motifs du départ, de l’âge, de la situation professionnelle et personnelle de la personne concernée ainsi que de la durée de l’engagement. Si la personne
+18
+19
+
+4
+
+RS 831.40
+RS 831.42
+
+Salaires des cadres
+
+172.220.12
+
 concernée a été libérée d’autres prestations de travail pendant le délai de résiliation,
 la durée de cette suspension est prise en considération pour le calcul de l’indemnité
 de départ.
@@ -270,11 +295,6 @@ Activités accessoires
 
 1 Sont en particulier réputées activités accessoires:
 
-17
-18
-
-4
-
 a.
 
 l’exercice d’un mandat politique;
@@ -284,14 +304,7 @@ b.
 l’exercice d’une activité en qualité de membre d’un organe de direction
 d’une autre entreprise ou d’un autre établissement de droit public ou privé;
 
-RS 831.40
-RS 831.42
-
-Salaires des cadres
-
 c.
-
-172.220.12
 
 l’exercice d’une activité de conseil.
 
@@ -332,7 +345,15 @@ Rapports
 
 1 Les entreprises et les établissements rendent compte chaque année, sous une forme
 
-standardisée de l’application de la présente ordonnance, aux départements compétents, à l’intention du Conseil fédéral et de la Délégation des finances des Chambres
+standardisée de l’application de la présente ordonnance, aux départements compé-
+
+5
+
+172.220.12
+
+Personnel fédéral
+
+tents, à l’intention du Conseil fédéral et de la Délégation des finances des Chambres
 fédérales.
 2 Ces rapports indiquent en particulier le montant total des honoraires et des presta-
 
@@ -342,12 +363,7 @@ Conseil fédéral. Les prestations versées à la présidence de l’organe de d
 qu’au président de la direction sont présentées séparément. Les indications sont subdivisées en salaires, honoraires, bonifications et autres prestations annexes.
 3 Le DFF édicte les règles de présentation des rapports et coordonne leur rédaction.
 
-5
-
-172.220.12
 Art. 14
-
-Personnel fédéral
 
 Publication
 
@@ -362,7 +378,7 @@ commentent les écarts par rapport aux chiffres de l’exercice précédent.
 versées aux cadres du plus haut niveau hiérarchique au titre:
 a.
 
-d’indemnités de résidence selon l’art. 43 de l’O du 3 juillet 2001 sur le personnel de la Confédération (OPers)19;
+d’indemnités de résidence selon l’art. 43 de l’O du 3 juillet 2001 sur le personnel de la Confédération (OPers)20;
 
 b.
 
@@ -397,7 +413,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2004.
 
-19
+20
 
 6
 
