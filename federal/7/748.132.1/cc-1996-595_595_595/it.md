@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/595_595_595"
 title: "Ordinanza del 18 dicembre 1995 concernente il servizio della sicurezza aerea (OSA)"
 short: "OSA"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20110801-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,22 +16,22 @@ concernente il servizio della sicurezza aerea
 748.132.1
 
 (OSA)
-del 18 dicembre 1995 (Stato 1° agosto 2011)
+del 18 dicembre 1995 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
-visti gli articoli 40–40g, 49, 101b e 108a capoverso 3 della legge federale del
-21 dicembre 19481 sulla navigazione aerea (LNA)
-e gli articoli 37a–37f della legge federale del 22 marzo 19852 concernente
-l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (LUMin),
+visti gli articoli 40–40g, 49, 101b, 107a capoverso 4 e 108a capoverso 3 della legge
+federale del 21 dicembre 19481 sulla navigazione aerea (LNA);
+visti gli articoli 37a–37f della legge federale del 22 marzo 19852 concernente
+l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e della tassa
+per l’utilizzazione delle strade nazionali (LUMin);
 in esecuzione della Convenzione del 7 dicembre 19443 relativa all’aviazione civile
 internazionale (Convenzione di Chicago),
-dell’Accordo multilaterale del 12 febbraio 19814 sulle tasse di rotta,
-dell’allegato all’Accordo del 21 giugno 19995 tra la Confederazione Svizzera e
-la Comunità europea sul trasporto aereo (Accordo aereo),
-in particolare del regolamento (CE) numero 549/20046, del regolamento (CE)
-numero 550/20047 e del regolamento (CE) numero 1794/20068 nella versione
-ogni volta vincolante per la Svizzera conformemente al numero 5 dell’allegato
-all’Accordo,9
+dell’accordo multilaterale del 12 febbraio 19814 sulle tasse di rotta e dell’accordo
+del 21 giugno 19995 tra la Confederazione Svizzera e la Comunità europea sul
+trasporto aereo,
+in particolare del regolamento (CE) n. 549/20046, del regolamento (CE)
+n. 550/20047 e del regolamento (CE) n. 1794/20068 nella versione vincolante per la
+Svizzera conformemente al numero 5 dell’allegato all’Accordo,9
 ordina:
 
 Capitolo 1:10 Disposizioni generali
@@ -53,39 +53,34 @@ RS 0.748.112.12
 5
 RS 0.748.127.192.68
 6
-Regolamento (CE) n. 549/2004 del Parlamento europeo e del Consiglio, del 10 mar. 2004,
-che stabilisce i principi generali per l’istituzione del cielo unico europeo («Regolamento
-quadro»).
+Regolamento (CE) n. 549/2004 del Parlamento europeo e del Consiglio, del 10 marzo
+2004, che stabilisce i principi generali per l’istituzione del cielo unico europeo («Regolamento quadro»).
 7
-Regolamento (CE) n. 550/2004 del Parlamento europeo e del Consiglio, del 10 mar. 2004,
-sulla fornitura di servizi di navigazione aerea nel cielo unico europeo («Regolamento
-sulla fornitura dei servizi»).
+Regolamento (CE) n. 550/2004 del Parlamento europeo e del Consiglio, del 10 marzo
+2004, sulla fornitura di servizi di navigazione aerea nel cielo unico europeo («Regolamento sulla fornitura dei servizi»).
 8
-Regolamento (CE) n. 1794/2006 della Commissione, del 6 dic. 2006, che istituisce un
-sistema di tariffazione comune per i servizi di navigazione aerea.
+Regolamento (CE) n. 1794/2006 della Commissione, del 6 dicembre 2006, che istituisce
+un sistema di tariffazione comune per i servizi di navigazione aerea.
 9
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
-(RU 2011 3503).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1919).
 10
 L’unità di partizione «Sezione» è stata sostituita da «Capitolo» in tutto il presente testo
 giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
 11
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
 
 1
 
 748.132.1
+a.
 
 Aviazione
 
-a.
-
 il servizio del controllo della circolazione aerea;
 
-b.
-
-...12
-
+b.12 ...
 c.
 
 il servizio d’informazione di volo;
@@ -130,7 +125,7 @@ Competenze
 
 consultazione delle Forze aeree, l’Ufficio federale dell’aviazione civile
 (UFAC) emana istruzioni sui dettagli tecnici e amministrativi del servizio della
-sicurezza aerea. Dopo aver consultato le Forze aeree e Skyguide l’UFAC (art. 62a
+sicurezza aerea. Dopo aver consultato le Forze aeree e Skyguide, l’UFAC (art. 62a
 e 62b della L del 21 mar. 199718 sull’organizzazione del Governo e dell’Amministrazione) definisce la struttura e le classi dello spazio aereo e le pubblica nella
 Pubblicazione d’informazioni aeronautiche. È competente per la cura dei servizi di
 cui all’articolo 1 capoverso 1 lettera h.19
@@ -138,7 +133,6 @@ cui all’articolo 1 capoverso 1 lettera h.19
 Società Anonima Svizzera per i Servizi della Navigazione Aerea civili e militari»
 (Skyguide) che è ATS-Authority ai sensi degli allegati 2 e 11 della Convenzione del
 7 dicembre 194420 relativa all’aviazione civile internazionale (OACI, all. 2 e 11). I
-compiti della sicurezza aerea sono descritti nell’allegato 1.21 Sotto la propria responsabilità, Skyguide può affidare a terzi singoli compiti.
 12
 13
 14
@@ -148,27 +142,29 @@ compiti della sicurezza aerea sono descritti nell’allegato 1.21 Sotto la propr
 18
 19
 20
-21
 
 2
 
-Abrogata dal n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Abrogato dal n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
+Abrogata dal n. I dell’O del 24 gen. 2001, con effetto dal 1° gen. 2001 (RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+Abrogato dal n. I dell’O del 24 gen. 2001, con effetto dal 1° gen. 2001 (RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
 RS 172.010
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
 (RU 2011 3503).
 RS 0.748.0
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
-(RU 2011 3503).
 
 Servizio della sicurezza aerea
 
 748.132.1
 
+compiti della sicurezza aerea sono descritti nell’allegato 1.21 Sotto la propria responsabilità, Skyguide può affidare a terzi singoli compiti.
 3 Dopo aver consultato Skyguide e aver determinato l’onere dei costi, l’UFAC22 può
 d’intesa con le Forze aeree23 obbligare Skyguide a fornire temporaneamente e in
 singoli casi altre prestazioni in materia di sicurezza aerea.
@@ -210,34 +206,33 @@ civili e militari nazionali.
 
 zioni concernenti la precedenza di utilizzazione degli spazi aerei e delle rotte ATS
 per disciplinare i conflitti d’interessi.
+
+21
+22
+23
+24
+
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3503).
+Nuova espr. giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3503). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3503). Di detta mod. é tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001 (RU 2001 514).
+
+3
+
+748.132.1
 Art. 325
+
+Aviazione
 
 Prescrizioni d’esercizio
 
 1 Le norme e raccomandazioni dell’Organizzazione dell’aviazione civile internazio-
 
 nale (OACI), stipulate negli allegati determinanti della Convenzione del 7 dicembre
-194426 relativa all’aviazione civile internazionale (Convenzione) nonché le prescri22
-23
-24
-25
-26
-
-Nuova espr. giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
-(RU 2011 3503). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuova espr. giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
-(RU 2011 3503). Di detta mod. é tenuto conto in tutto il presente testo.
-Introdotto dal n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-RS 0.748.0
-
-3
-
-748.132.1
-
-Aviazione
-
-zioni tecniche che vi si riferiscono e le prescrizioni vincolanti dell’Organizzazione
+194426 relativa all’aviazione civile internazionale (Convenzione) nonché le prescrizioni tecniche che vi si riferiscono e le prescrizioni vincolanti dell’Organizzazione
 europea per la sicurezza della navigazione aerea (Eurocontrol)27 sono direttamente
 applicabili per l’attuazione dei servizi di sicurezza aerea e per il disciplinamento
 delle tasse. Sono fatte salve le deroghe autorizzate dall’UFAC o notificate dalla
@@ -271,6 +266,24 @@ spese per voli esenti da tasse sono iscritte nel preventivo dell’UFAC nella
 misura in cui non siano comprese nelle basi di calcolo per la determinazione delle
 tasse.
 
+25
+26
+27
+28
+
+4
+
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+RS 0.748.0
+Questi documenti possono essere ottenuti presso l’Ufficio federale dell’aviazione civile,
+Maulbeerstrasse 9, 3003 Berna.
+Introdotto dal n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001 (RU 2001 514).
+
+Servizio della sicurezza aerea
+
+748.132.1
+
 Capitolo 2: Skyguide29
 Art. 5
 
@@ -278,25 +291,6 @@ Consiglio d’amministrazione e gestione delle azioni30
 
 1 I membri del Consiglio d’amministrazione e il presidente di Skyguide sono designati dall’assemblea generale.31
 2 L’UFAC gestisce le azioni della Confederazione.
-
-27
-28
-29
-30
-31
-
-4
-
-Questi documenti possono essere ottenuti presso l’Ufficio federale dell’aviazione civile,
-Maulbeerstrasse 9, 3003 Berna.
-Introdotto dal n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-
-Servizio della sicurezza aerea
-
-748.132.1
 
 Art. 632
 Art. 7
@@ -322,6 +316,9 @@ Finanziamento
 
 Skyguide finanzia i suoi compiti segnatamente per mezzo:
 
+29
+30
+31
 32
 33
 34
@@ -341,6 +338,29 @@ c.
 
 dei contributi della Confederazione per la copertura delle perdite di proventi
 all’estero (art. 12):
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+Abrogato dal n. I dell’O del 29 giu. 2011, con effetto dal 1° ago. 2011 (RU 2011 3503).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 19 mag. 1999, in vigore il 1° giu. 1999
+(RU 1999 1722).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3503).
+
+5
+
+748.132.1
+
+Aviazione
 
 d.
 
@@ -353,20 +373,6 @@ degli indennizzi della Confederazione per i voli militari (art. 37);
 f.
 
 degli introiti provenienti da altre prestazioni.
-
-Abrogato dal n. I dell’O del 29 giu. 2011, con effetto dal 1° ago. 2011 (RU 2011 3503).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 19 mag. 1999 (RU 1999 1722).
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 514).
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
-(RU 2011 3503).
-
-5
-
-748.132.1
-
-Aviazione
 
 Capitolo 3:38 Finanziamento del servizio della sicurezza aerea
 Sezione 1: Disposizioni generali
@@ -411,15 +417,6 @@ delle perdite di proventi presumibili.
 federale del 16 dicembre 200539 sull’abilitazione e la sorveglianza dei revisori e
 l’UFAC esaminano l’ammontare effettivo delle perdite di proventi al termine
 dell’esercizio. I costi dell’esame sono a carico di Skyguide.
-3 Se
-
-dall’esame risulta che nell’anno considerato la Confederazione ha versato
-indennizzi più elevati delle perdite di proventi effettive, la differenza è addebitata a
-Skyguide nell’anno successivo.
-
-4 Skyguide comunica all’UFAC su richiesta tutte le informazioni necessarie per
-
-determinare l’importo da versare.
 
 38
 39
@@ -434,6 +431,15 @@ Servizio della sicurezza aerea
 
 748.132.1
 
+3 Se
+
+dall’esame risulta che nell’anno considerato la Confederazione ha versato
+indennizzi più elevati delle perdite di proventi effettive, la differenza è addebitata a
+Skyguide nell’anno successivo.
+
+4 Skyguide comunica all’UFAC su richiesta tutte le informazioni necessarie per
+
+determinare l’importo da versare.
 5 L’UFAC conclude con Skyguide ogni anno un accordo d’indennizzo. Tale accordo
 
 disciplina in particolare i contributi che la Confederazione è tenuta a versare
@@ -493,7 +499,12 @@ Debitori di tasse di sicurezza aerea
 1 Le tasse di sicurezza aerea sono dovute dal detentore dell’aeromobile.
 2 Se il detentore è ignoto, le tasse sono dovute dal proprietario dell’aeromobile.
 
+7
+
+748.132.1
 Art. 17
+
+Aviazione
 
 Provvedimenti in caso di mancato pagamento delle tasse
 
@@ -502,13 +513,6 @@ Provvedimenti in caso di mancato pagamento delle tasse
 primo richiamo, l’organo responsabile del finanziamento dei servizi della sicurezza
 aerea può, d’intesa con l’UFAC, negare a tale debitore la fornitura di servizi di
 sicurezza aerea.
-
-7
-
-748.132.1
-
-Aviazione
-
 2 Skyguide può su richiesta di Eurocontrol negare prestazioni a detentori di aeromo-
 
 bili, se questi allo scadere del termine del primo richiamo non hanno ancora pagato
@@ -554,24 +558,19 @@ una tassa di rotta per ogni volo.
 Skyguide compila e trasmette all’UFAC le tabelle di rapportazione consolidate di
 cui agli allegati II e III dei Princìpi per fissare la base di costo per le tasse dei servizi
 di rotta e per il calcolo delle quote unitarie di Eurocontrol (Principes d’établissement
-de l’assiette des coûts pour les redevances des services de route et principes de
-calcul des taux unitaires41).
-
 40
-41
 
 8
 
 L’AIP può essere richiesta gratuitamente presso Skyguide, Casella postale 23,
 8602 Wangen bei Dübendorf.
-I Princìpi possono essere richiesti gratuitamente presso Eurocontrol (www.eurocontrol.int
-oppure Rue de la Fusée 96, 1130 Bruxelles, Belgio) oppure possono essere consultati
-presso l’UFAC.
 
 Servizio della sicurezza aerea
 
 748.132.1
 
+de l’assiette des coûts pour les redevances des services de route et principes de
+calcul des taux unitaires41).
 4I
 
 fornitori dei singoli servizi della sicurezza aerea nella zona di tariffazione
@@ -617,6 +616,12 @@ attengono alle scadenze fissate da Skyguide.
 
 fornitore dei servizi di navigazione aerea. Questi può delegare l’incasso all’esercente
 dell’aerodromo.
+
+41
+
+I Princìpi possono essere richiesti gratuitamente presso Eurocontrol (www.eurocontrol.int
+oppure Rue de la Fusée 96, 1130 Bruxelles, Belgio) oppure possono essere consultati
+presso l’UFAC.
 
 9
 
@@ -806,9 +811,6 @@ b.
 
 i voli di ricerca e soccorso secondo l’ORSA46;
 
-c.
-
-i voli svolti esclusivamente per verificare e collaudare equipaggiamenti utilizzati o da essere utilizzati come ausili terrestri alla navigazione aerea; non
 Secondo il n. 5 dell’all. 5 dell’Acc. del 21 giu. 1999 tra la Confederazione Svizzera e la
 Comunità europea sul trasporto aereo.
 RS 748.126.1
@@ -816,10 +818,14 @@ RS 748.126.1
 
 Servizio della sicurezza aerea
 
+c.
+
 748.132.1
 
+i voli svolti esclusivamente per verificare e collaudare equipaggiamenti utilizzati o da essere utilizzati come ausili terrestri alla navigazione aerea; non
 sono tuttavia esonerati i voli del relativo aeromobile verso un determinato
 luogo d’impiego.
+
 Art. 34
 
 Assunzione dei costi da parte della Confederazione
@@ -862,10 +868,6 @@ Approvazione delle tasse di avvicinamento e di decollo
 1 Il DATEC approva le tariffe delle tasse applicando per analogia l’articolo 15 della
 
 legge del 20 dicembre 198548 sulla sorveglianza dei prezzi.
-2 L’organo incaricato di fissare la tassa presenta una richiesta motivata all’UFAC
-
-all’indirizzo del DATEC al più tardi due mesi e mezzo prima dell’entrata in vigore
-prevista per la tassa.
 
 47
 48
@@ -880,6 +882,10 @@ RS 942.20
 
 Aviazione
 
+2 L’organo incaricato di fissare la tassa presenta una richiesta motivata all’UFAC
+
+all’indirizzo del DATEC al più tardi due mesi e mezzo prima dell’entrata in vigore
+prevista per la tassa.
 3 La richiesta deve contenere tutte le indicazioni e i documenti necessari per valutare
 
 l’ammontare delle tasse, in particolare:
@@ -933,10 +939,6 @@ sugli emolumenti dell’Ufficio federale dell’aviazione civile.
 
 costi presumibili delle loro prestazioni al fornitore dei servizi della navigazione
 aerea entro il termine impartito da quest’ultimo.
-4 Essi rendono conto dei loro costi nell’ambito della procedura di consultazione
-
-prescritta per la fissazione delle tasse.
-
 49
 
 14
@@ -945,9 +947,12 @@ RS 748.112.11
 
 Servizio della sicurezza aerea
 
-Art. 39
-
 748.132.1
+
+4 Essi rendono conto dei loro costi nell’ambito della procedura di consultazione
+
+prescritta per la fissazione delle tasse.
+Art. 39
 
 Fornitore dei servizi della circolazione aerea
 
@@ -967,7 +972,230 @@ presenta una panoramica su costi e proventi totali dei servizi della sicurezza a
 forniti nello spazio aereo svizzero. Gli organi responsabili del finanziamento dei
 servizi della sicurezza aerea comunicano all’UFAC le informazioni necessarie.
 
-Capitolo 4:50 Disposizioni transitorie
+Capitolo 4:50
+Registrazione di conversazioni di fondo nel servizio della sicurezza
+aerea
+Art. 40a
+
+Responsabilità e settore d’utilizzo
+
+1 Il fornitore dei servizi di navigazione aerea per il traffico aereo civile può registra-
+
+re, mediante un sistema idoneo (Ambient Voice Recording Equipment, AVRE),
+conversazioni e rumori di fondo negli ambienti adibiti al traffico aereo ai fini delle
+inchieste sugli infortuni aeronautici e gli incidenti gravi ai sensi dell’articolo 1
+dell’ordinanza del 23 novembre 199451 concernente le inchieste sugli infortuni
+aeronautici e incidenti gravi.
+2 Esso gestisce la collezione di dati allestita con l’AVRE ed è il servizio responsabile
+
+della protezione dei dati.
+3 Esso può impiegare l’AVRE unicamente nei posti di lavoro di persone che forni-
+
+scono i servizi di controllo del traffico aereo (controllori del traffico aereo interessati).
+4 Esso assicura che per i controllori del traffico aereo interessati, oltre a detti posti di
+
+lavoro, siano disponibili uffici e locali di riposo non sorvegliati.
+
+50
+51
+
+Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1919).
+RS 748.126.3
+
+15
+
+748.132.1
+Art. 40b
+
+Aviazione
+
+Obbligo di informare
+
+1 Il fornitore dei servizi di navigazione aerea deve informare il proprio personale
+
+dell’utilizzo di un AVRE prima di metterlo in servizio o prima che il personale
+assuma un impiego quale controllore del traffico aereo interessato.
+2 Esso informa il proprio personale in merito ai cambiamenti dell’ambito di utilizza-
+
+zione del sistema di registrazione.
+Art. 40c
+
+Disponibilità e durata di conservazione delle registrazioni
+
+1 Il fornitore dei servizi di navigazione aerea provvede alla completa disponibilità
+
+delle registrazioni dell’AVRE nel caso di un infortunio aeronautico o di un incidente
+grave.
+2 Esso è tenuto a conservare le registrazioni per 30 giorni.
+3 Esso cancella le registrazioni non appena scaduta la durata di conservazione. Se
+avviene un infortunio aeronautico o un incidente grave, le registrazioni che verosimilmente sono legate all’evento possono essere cancellate soltanto con il nullaosta
+del Servizio d’inchiesta svizzero sugli infortuni (SISI).
+
+Art. 40d
+
+Accesso alle registrazioni
+
+1 Il fornitore dei servizi di navigazione aerea può accedere alle registrazioni e ai
+
+pertinenti dati marginali dell’AVRE soltanto:
+a.
+
+per renderli accessibili al SUSI per i fini menzionati nell’articolo 40a capoverso 1;
+
+b.
+
+se ciò è indispensabile ai fini della manutenzione.
+
+2 Se si tratta di registrazioni di un impianto militare, dopo l’avvenuto nullaosta da
+
+parte delle Forze aeree il fornitore dei servizi di navigazione aerea rende accessibili i
+dati al SUSI, per quanto ciò sia possibile per ragioni di tutela del segreto militare.
+Art. 40e
+
+Servizio di mediazione
+
+1 Il fornitore dei servizi di navigazione aerea designa un servizio di mediazione. A
+
+tale scopo consulta preliminarmente le associazioni del personale dei controllori del
+traffico aereo interessati. Comunica all’UFAC e al SUSI la designazione del servizio
+di mediazione.
+2 Il servizio di mediazione è un interlocutore e un intermediario neutrale per questio-
+
+ni inerenti all’AVRE.
+3 Nel caso di una procedura di valutazione, esso funge da intermediario tra il forni-
+
+tore dei servizi di navigazione aerea e i controllori del traffico aereo interessati.
+Art. 40f
+
+Valutazione
+
+1 Le registrazioni dell’AVRE possono essere valutate soltanto dal SUSI. Esso valuta
+
+le registrazioni unicamente per i bisogni dell’inchiesta su un infortunio aeronautico o
+su un incidente grave.
+16
+
+Servizio della sicurezza aerea
+
+748.132.1
+
+2 Il fornitore dei servizi di navigazione aerea, i controllori del traffico aereo interes-
+
+sati e il servizio di mediazione hanno diritto di prendere parte alla procedura di
+valutazione delle registrazioni. Lo stesso vale per le Forze aeree, se l’infortunio
+aeronautico o l’incidente grave concerne velivoli od organi militari.
+3 I controllori del traffico aereo interessati possono farsi accompagnare da un rappre-
+
+sentante della loro associazione del personale negli atti procedurali.
+4 Il fornitore dei servizi di navigazione aerea è tenuto a sostenere sotto il profilo
+
+tecnico i lavori di valutazione del SUSI. A tale scopo, in caso di necessità e nei limiti
+delle possibilità aziendali, mette a disposizione la propria infrastruttura, in particolare per l’ascolto delle registrazioni.
+5 Le informazioni e le conoscenze acquisite nell’ambito della procedura di valuta-
+
+zione possono essere utilizzate unicamente per provvedimenti volti a migliorare la
+sicurezza del volo o dell’esercizio. Le informazioni che non servono a tali scopi, in
+particolare quelle riguardanti la vita professionale e privata che non sono legate
+all’evento oggetto dell’inchiesta, nonché le informazioni soggette alla tutela del
+segreto militare non possono essere utilizzate in nessun caso.
+Art. 40g
+
+Provvedimenti di protezione tecnici e organizzativi
+
+1 Il fornitore dei servizi di navigazione aerea provvede affinché l’AVRE garantisca,
+
+conformemente allo stato della tecnica, la disponibilità, l’integrità, la completezza e
+la confidenzialità per l’intera durata dell’esercizio. I lavori di sviluppo e manutenzione possono pregiudicarne l’esercizio soltanto per breve tempo.
+2 Il fornitore dei servizi di navigazione aerea protegge le registrazioni dell’AVRE
+
+contro la perdita, l’accesso di terzi non autorizzati e le manipolazioni.
+3 Stabilisce in un regolamento le condizioni tecniche e organizzative dell’AVRE
+
+prima di metterlo in servizio. A tale scopo consulta preliminarmente le associazioni
+del personale dei controllori del traffico aereo interessati.
+4 Il regolamento disciplina in particolare:
+
+a.
+
+i posti di lavoro e le aree di funzionamento nei quali verrà installato
+l’AVRE;
+
+b.
+
+le autorizzazioni di installazione e di manutenzione del sistema;
+
+c.
+
+le autorizzazioni di cancellazione delle registrazioni;
+
+d.
+
+la tenuta di verbali sulla verificabilità di tutte le modifiche apportate al
+sistema e alle sue registrazioni;
+
+e.
+
+le autorizzazioni di accesso in caso di infortunio aeronautico o incidente grave;
+
+f.
+
+la designazione e il finanziamento del servizio di mediazione;
+
+g.
+
+il coordinamento con il SUSI nella procedura di valutazione.
+
+5 Le autorizzazioni di cui al capoverso 4 lettere b, c ed e possono essere rilasciate
+
+unicamente a impiegati del fornitore dei servizi di navigazione aerea.
+
+17
+
+748.132.1
+Art. 40h
+
+Aviazione
+
+Confidenzialità
+
+Tutte le persone che si occupano dell’installazione, della manutenzione, della
+gestione, della valutazione e della cancellazione di registrazioni dell’AVRE devono
+trattare in modo confidenziale le informazioni e i dati marginali acquisiti, in particolare le dichiarazioni e i contenuti delle intercettazioni.
+Art. 40i
+
+Rapporto
+
+Il fornitore dei servizi di navigazione aerea presenta ogni anno all’UFAC un rapporto sull’utilizzo dell’AVRE.
+Art. 40j
+
+Deroga in caso di altre disposizioni legali in materia di trasmissione,
+valutazione e conservazione di registrazioni
+
+In deroga alle disposizioni del presente capitolo, le autorità competenti possono in
+particolare disporre la trasmissione, la valutazione o la conservazione di registrazioni dell’AVRE, sempreché una legge lo preveda.
+Art. 40k
+
+Disposizioni penali
+
+Ai sensi dell’articolo 91 capoverso 1 lettera i LNA, è punito chiunque:
+a.
+
+manipola registrazioni;
+
+b.
+
+non rispetta le prescrizioni sulla durata di conservazione e sulla cancellazione;
+
+c.
+
+accede a registrazioni senza esserne autorizzato, utilizza o trasmette registrazioni, informazioni o dati marginali, oppure viola l’obbligo di trattare questi
+ultimi in modo confidenziale;
+
+d.
+
+non rispetta le prescrizioni sui provvedimenti di protezione tecnici e organizzativi.
+
+Capitolo 5:52 Disposizioni transitorie
 Art. 41
 1 Tutti gli aerodromi della categoria II ai quali Skyguide, o una società che opera
 
@@ -977,6 +1205,17 @@ deroga all’articolo 27 Skyguide è responsabile del finanziamento dei servizi 
 sicurezza di avvicinamento e di decollo in questa zona di tariffazione. In deroga
 all’articolo 30 gli aiuti finanziari concessi a questa zona di tariffazione conformemente all’articolo 29 sono versati fino al 31 dicembre 2015 a titolo d’indennizzo a
 Skyguide. L’UFAC conclude a questo scopo un accordo d’indennizzo con Skyguide.
+52
+
+18
+
+Originario Cap. 4. Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal
+1° ago. 2011 (RU 2011 3503).
+
+Servizio della sicurezza aerea
+
+748.132.1
+
 2 In deroga all’articolo 11 l’UFAC può autorizzare su richiesta di Skyguide fino al
 
 31 dicembre 2015 sovvenzioni incrociate tra la categoria di aerodromi I e la zona di
@@ -991,34 +1230,23 @@ della categoria I per gli aeromobili fino a un peso massimo al decollo di 30 ton
 
 allestisce per la prima volta il conto della sicurezza aerea svizzera
 (art. 40) per l’esercizio 2016.
-
-50
-
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
-(RU 2011 3503).
-
-15
-
-748.132.1
 Art. 42
-
-Aviazione
 
 Diritto previgente: abrogazione
 
 Sono abrogate:
 a.
 
-l’ordinanza del 18 maggio 198851 concernente il servizio della sicurezza
+l’ordinanza del 18 maggio 198853 concernente il servizio della sicurezza
 aerea;
 
 b.
 
-l’ordinanza del 10 settembre 198652 istitutiva della tassa federale di sicurezza aerea;
+l’ordinanza del 10 settembre 198654 istitutiva della tassa federale di sicurezza aerea;
 
 c.
 
-l’ordinanza del 23 agosto 198953 concernente la creazione di zone regolamentate intorno ad aerodromi militari.
+l’ordinanza del 23 agosto 198955 concernente la creazione di zone regolamentate intorno ad aerodromi militari.
 
 Art. 43
 
@@ -1027,21 +1255,21 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° gennaio 1996.
 2 L’articolo 12 è valido fino al 31 marzo 2020.
 
-51
-52
 53
-
-16
+54
+55
 
 [RU 1988 940, 1992 2399]
 [RU 1986 1683]
 [RU 1989 1761]
 
+19
+
 748.132.1
 
-Servizio della sicurezza aerea
+Aviazione
 
-Allegato 154
+Allegato 156
 (art. 2 cpv. 2)
 
 Compiti di sicurezza aerea affidati a Skyguide
@@ -1093,7 +1321,9 @@ delle unità AIS aerodromo
 nello svolgimento di questo
 compito
 
-54
+56
+
+20
 
 4
 
@@ -1124,18 +1354,15 @@ la manutenzione delle apparecchiature di
 sicurezza aerea nonché di altri apparecchi
 installati da MeteoSvizzera.
 
-Originario: allegato. Introdotto dal n. II dell’O del 24 gen. 2001 (RU 2001 514).
+Originario: all. Introdotto dal n. II dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
+(RU 2001 514).
 
-17
-
-748.132.1
+Servizio della sicurezza aerea
 
 10 Servizio di valutazione delle
 procedure di volo
 
-18
-
-Aviazione
+748.132.1
 
 valutazione sistematica delle procedure
 di rotta, di avvicinamento e di decollo
@@ -1148,10 +1375,13 @@ vengano effettuati da Skyguide o su
 incarico di quest’ultima. Nel dubbio, la
 decisione spetta all’UFAC.
 
-Servizio della sicurezza aerea
+21
 
 748.132.1
-Allegato 255
+
+Aviazione
+
+Allegato 257
 (art. 22 e 25)
 
 Categorie di aerodromo
@@ -1168,7 +1398,9 @@ aeroporto nazionale di Zurigo.
 Categoria II
 I seguenti aerodromi rientrano nella categoria II conformemente all’articolo 25:
 
-55
+57
+
+22
 
 a.
 
@@ -1204,13 +1436,11 @@ aerodromo regionale di San Gallo-Altenrhein.
 
 Introdotto dal n. II dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
 
-19
-
 748.132.1
 
-Aviazione
+Servizio della sicurezza aerea
 
-Allegato 356
+Allegato 358
 (art. 29 cpv. 5)
 
 Formula per la ripartizione degli aiuti finanziari
@@ -1241,31 +1471,24 @@ IFR) in un determinato aerodromo e la somma dei voli IFR di tutti gli aerodromi 
 G = rapporto tra il totale dei movimenti di volo in un determinato aerodromo
 e la somma dei movimenti di voli di tutti gli aerodromi che hanno chiesto un
 aiuto finanziario.
+
+58
+
+Introdotto dal n. II dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
+
+23
+
+748.132.1
 b)
+
+Aviazione
 
 Passo 2:
 
 Nel caso in cui, in base al calcolo secondo il passo 1, risulta che a un
 aerodromo spetterebbe un importo più elevato dell’insufficienza di copertura presumibile (i costi meno i proventi delle tasse e meno i contributi secondo gli articoli 31
 e 34) nel settore dei servizi della sicurezza aerea, l’eccedenza sarà ripartita in proporzione, in base alla formula esposta al passo 1, tra gli altri aerodromi che hanno
-
-56
-
-20
-
-Introdotto dal n. II dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
-
-Servizio della sicurezza aerea
-
-748.132.1
-
 chiesto un aiuto finanziario e che dopo la prima ripartizione non hanno ancora una
 copertura sufficiente.
 
-21
-
-748.132.1
-
-22
-
-Aviazione
+24
