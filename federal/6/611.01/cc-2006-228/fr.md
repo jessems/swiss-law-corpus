@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordonnance du 5 avril 2006 sur les finances de la Confédération (OFC)"
 short: "OFC"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20120501-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,12 @@ sur les finances de la Confédération
 611.01
 
 (OFC)
-du 5 avril 2006 (Etat le 1er mai 2012)
+du 5 avril 2006 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 7 octobre 2005 sur les finances de la Confédération (LFC)1,
+vu la loi du 7 octobre 2005 sur les finances de la Confédération (LFC)1,
+vu l’art. 27e, al. 7, de la loi du 24 mars 2000 sur le personnel de la Confédération
+(LPers)2,3
 arrête:
 
 Chapitre 1
@@ -38,8 +40,8 @@ ou l’ordonnance n’en disposent autrement.
 
 fédéral des finances (Contrôle des finances), du Ministère public de la Confédération
 et de l’Autorité de surveillance du Ministère public de la Confédération, au sens de
-l’art. 142, al. 2 et 3, de la loi du 13 décembre 2002 sur le Parlement (LParl)2, est
-réservé.3
+l’art. 142, al. 2 et 3, de la loi du 13 décembre 2002 sur le Parlement (LParl)4, est
+réservé.5
 Art. 2
 
 Comptes spéciaux
@@ -58,21 +60,19 @@ c.
 
 le fonds pour les grands projets ferroviaires;
 
-d.4
-
-le fonds d’infrastructure.
-
 RO 2006 1295
 1
 RS 611.0
 2
-RS 171.10
+RS 172.220.1
 3
+Nouvelle teneur selon le ch. III de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1617).
+4
+RS 171.10
+5
 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er mai 2011
 (RO 2011 1387).
-4
-Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6455).
 
 1
 
@@ -80,6 +80,7 @@ Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv.
 
 Gestion financière
 
+d.6 le fonds d’infrastructure.
 Art. 3
 
 Annexe des comptes annuels
@@ -111,8 +112,8 @@ f.
 
 les participations de la Confédération à des entreprises ou à des établissements (tableau des participations);
 
-g.5 les provisions;
-h.6 les régularisations dans le temps.
+g.7 les provisions;
+h.8 les régularisations dans le temps.
 
 Chapitre 2
 Section 1
@@ -131,8 +132,9 @@ besoins financiers à moyen terme ainsi que les charges. La planification tient 
 de l’évolution de la conjoncture économique et indique comment les besoins financiers pourront être couverts par les revenus présumés.
 2 La planification financière doit:
 
-5
 6
+7
+8
 
 2
 
@@ -150,7 +152,8 @@ c.
 
 montrer, selon un ordre de priorité, comment les tâches de l’Etat peuvent
 être financées.
-
+Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
 Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
@@ -250,11 +253,11 @@ Plan financier de la législature
 
 des finances) assurent conjointement la coordination par objet et par échéance des
 grandes lignes de la politique gouvernementale et du plan financier de la législature
-(art. 146, al. 2, LParl7).
+(art. 146, al. 2, LParl9).
 2 En règle générale, le Conseil fédéral soumet à l’Assemblée fédérale les arrêtés
 
 financiers pluriannuels et périodiques de grande portée au plus tard six mois après le
-message sur le programme de la législature.8
+message sur le programme de la législature.10
 Art. 8
 
 Scénarios prévisionnels
@@ -299,8 +302,8 @@ Définitions
 projets similaires, des dépenses jusqu’à concurrence du plafond autorisé.
 2 Le crédit additionnel complète un crédit d’engagement jugé insuffisant.
 
-7
-8
+9
+10
 
 4
 
@@ -387,7 +390,7 @@ Gestion financière
 2 Les demandes de crédits d’engagement pour des biens-fonds ou des constructions
 
 se fondent sur l’ordonnance de l’Assemblée fédérale du 18 juin 2004 concernant la
-soumission des demandes de crédits d’engagement destinés à l’acquisition de biensfonds ou à des constructions9.
+soumission des demandes de crédits d’engagement destinés à l’acquisition de biensfonds ou à des constructions11.
 3 En
 
 l’absence de dispositions découlant d’actes spéciaux, l’Administration des
@@ -446,7 +449,7 @@ Crédits additionnels
 ses ne soient engagées, dans la mesure où ils ne servent pas à compenser le renchérissement ou des fluctuations des taux de change.
 2 Ils sont en règle générale autorisés selon la même procédure que le crédit d’engagement initial.
 
-9
+11
 
 6
 
@@ -456,7 +459,7 @@ Finances de la Confédération. O
 
 611.01
 
-Art. 1710
+Art. 1712
 
 Section 3
 Art. 18
@@ -482,7 +485,7 @@ tenir compte des objectifs budgétaires de l’Assemblée fédérale.
 
 3 L’Administration des finances édicte, conjointement avec l’Office du personnel
 
-(OFPER) et l’Unité de pilotage informatique de la Confédération (UPIC), des instructions techniques relatives à la procédure applicable aux demandes budgétaires.11
+(OFPER) et l’Unité de pilotage informatique de la Confédération (UPIC), des instructions techniques relatives à la procédure applicable aux demandes budgétaires.13
 Art. 19
 
 Principes
@@ -490,8 +493,8 @@ Principes
 
 Le budget et ses suppléments sont établis selon les principes suivants:
 
-10
-11
+12
+13
 
 a.
 
@@ -499,17 +502,17 @@ le produit brut: les charges sont inscrites au budget séparément des revenus
 et les dépenses d’investissement séparément des recettes d’investissement,
 sans aucune compensation, chacun d’entre eux y figurant pour son montant
 intégral. L’Administration des finances peut, en accord avec le Contrôle des
-finances, accorder des dérogations dans les cas d’espèce.
+finances, accorder des dérogations dans les cas d’espèce;
 
 b.
 
 l’universalité: l’ensemble des charges, des revenus, des dépenses d’investissement et des recettes d’investissement prévus sont portés au budget. Ils ne
-peuvent être comptabilisés directement sur des provisions ou des financements spéciaux.
+peuvent être comptabilisés directement sur des provisions ou des financements spéciaux;
 
 c.
 
 l’annualité: l’exercice budgétaire coïncide avec l’année civile. Les crédits
-inutilisés expirent à la fin de l’exercice budgétaire.
+inutilisés expirent à la fin de l’exercice budgétaire;
 
 Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er mai 2011 (RO 2011 1387).
 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 9 déc. 2011 sur l’informatique dans
@@ -521,7 +524,7 @@ l’administration fédérale, en vigueur depuis le 1er janv. 2012 (RO 2011 6093
 
 Gestion financière
 
-d.12 la spécialité: les charges et les revenus ainsi que les dépenses d’investissement et les recettes d’investissement sont présentés par unité administrative, par groupe spécifique du plan comptable général et, lorsque cela paraît
+d.14 la spécialité: les charges et les revenus ainsi que les dépenses d’investissement et les recettes d’investissement sont présentés par unité administrative, par groupe spécifique du plan comptable général et, lorsque cela paraît
 indiqué, par mesure et selon leur affectation. L’Administration des finances
 décide de la structure des crédits dans le projet de message après avoir
 consulté le département responsable. Les crédits ouverts ne peuvent être
@@ -570,10 +573,10 @@ supplémentaire au-delà du montant autorisé par l’Assemblée fédérale.
 7 Le report de crédit permet au Conseil fédéral de reporter à l’année suivante des
 
 crédits budgétaires ouverts par l’Assemblée fédérale qui n’ont pas été entièrement
-utilisés.13
+utilisés.15
 
-12
-13
+14
+15
 
 8
 
@@ -619,7 +622,7 @@ Examen des demandes budgétaires
 
 demandes budgétaires des unités administratives sont conformes aux principes
 mentionnés à l’art. 12, al. 4, LFC, ainsi qu’aux directives et exigences au sens des
-art. 18 et 21.14
+art. 18 et 21.16
 2 Ils s’emploient à éliminer les divergences autant que possible directement avec les
 
 unités administratives, en tenant compte de l’avis des départements. Si des divergences subsistent, le Conseil fédéral statue à leur endroit.
@@ -645,7 +648,7 @@ Crédits supplémentaires
 fédérale lors de la session d’été (premier supplément) ou de la session d’hiver
 (second supplément).
 
-14
+16
 
 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 9 déc. 2011 sur l’informatique dans
 l’administration fédérale, en vigueur depuis le 1er janv. 2012 (RO 2011 6093).
@@ -659,8 +662,8 @@ Gestion financière
 2 Avec l’assentiment préalable de la Délégation des finances, le Conseil fédéral
 
 autorise les charges et les dépenses d’investissement urgentes sous la forme de
-crédits provisoires, sous réserve de l’art. 34, al. 3, LFC.15
-Art. 2516
+crédits provisoires, sous réserve de l’art. 34, al. 3, LFC.17
+Art. 2518
 
 Urgence
 (art. 34 LFC)
@@ -679,7 +682,7 @@ l’adoption des messages sur les deux suppléments budgétaires.
 2 Le Conseil fédéral reprend telles quelles les demandes de l’Assemblée fédérale,
 
 des tribunaux fédéraux, du Contrôle des finances, du Ministère public de la Confédération et de l’Autorité de surveillance du Ministère public de la Confédération
-portant sur le report de crédits approuvés avec leurs budgets.17
+portant sur le report de crédits approuvés avec leurs budgets.19
 3 Si la rallonge nécessaire est supérieure à l’éventuel solde non utilisé de l’exercice
 
 précédent, il y a lieu de solliciter un crédit supplémentaire pour la totalité du montant.
@@ -701,9 +704,9 @@ supplémentaire, un report de crédit ou un dépassement de crédit.
 pales bases de calcul (prix, quantité, cours de change, etc.). La demande indique
 pourquoi:
 
-15
-16
 17
+18
+19
 
 10
 
@@ -729,7 +732,7 @@ Finances de la Confédération. O
 
 611.01
 
-3 En cas de demande de crédit provisoire, l’urgence doit être dûment attestée.18
+3 En cas de demande de crédit provisoire, l’urgence doit être dûment attestée.20
 4 Les dépassements de crédits pour des charges non budgétisées au sens de l’art. 35,
 
 let. a, LFC doivent être justifiés par les unités administratives lors de la clôture des
@@ -778,7 +781,7 @@ Date de la comptabilisation
 
 La comptabilisation doit avoir lieu:
 
-18
+20
 
 a.
 
@@ -871,7 +874,7 @@ Finances de la Confédération. O
 2 L’inventaire comptable indique les immobilisations et les stocks inscrits à l’actif,
 
 tandis que l’inventaire matériel contient les immobilisations et les stocks non inscrits
-à l’actif.19
+à l’actif.21
 3 Un inventaire matériel est en règle générale tenu pour les collections et les objets
 
 d’art.
@@ -903,7 +906,7 @@ Contrôle des finances et après consultation des départements.
 3 Les directeurs des unités administratives sont responsables de l’introduction, de
 
 l’utilisation et de la supervision du système de contrôle dans leur domaine de compétence.
-Art. 3720
+Art. 3722
 
 Signature des pièces justificatives
 (art. 39 LFC)
@@ -915,8 +918,8 @@ visées par deux personnes; l’Administration des finances peut autoriser les r
 
 a.
 
-19
-20
+21
+22
 
 lorsque la commande et la facturation sont gérées par un système électronique, pour autant:
 1. que la commande soit visée par deux personnes,
@@ -949,14 +952,14 @@ c.
 
 lorsque le montant total de la facture ne dépasse pas 500 francs;
 
-d.21
+d.23
 
 pour l’approbation d’un décompte de frais.
 
 2bis Les unités administratives vérifient mensuellement à l’aide d’un extrait du jour-
 
 nal la plausibilité du montant total des décomptes de frais autorisés pour chaque
-collaborateur.22
+collaborateur.24
 3 L’Administration des finances édicte, en accord avec le Contrôle des finances, des
 directives sur les marges de tolérance au sens de l’al. 2, let. a, ch. 3.
 4 Aucune signature n’est exigée lorsque les conditions énumérées à l’al. 2, let. a,
@@ -964,7 +967,7 @@ directives sur les marges de tolérance au sens de l’al. 2, let. a, ch. 3.
 sont remplies et que de surcroît la livraison:
 a.
 
-est vérifiée par le système qui en saisit la valeur et le volume, et
+est vérifiée par le système qui en saisit la valeur et le volume; et
 
 b.
 
@@ -974,7 +977,7 @@ facture.
 5 La personne qui signe les pièces justificatives atteste ce faisant leur régularité et
 
 leur exactitude.
-Art. 37a23
+Art. 37a25
 
 Signature en cas d’autorisation d’exécuter des ordres de paiement
 et de bonification entre unités administratives
@@ -992,9 +995,9 @@ suffit.
 
 à un centre de services de l’administration fédérale.
 
-21
-22
 23
+24
+25
 
 14
 
@@ -1007,7 +1010,7 @@ Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 
 
 Finances de la Confédération. O
 
-Art. 37b24
+Art. 37b26
 
 611.01
 
@@ -1068,7 +1071,7 @@ le compte annuel de la Confédération a été établi et clôturé conformémen
 dispositions légales et qu’il fournit une présentation conforme à la réalité de l’état de
 la fortune, des finances et des revenus.
 
-24
+26
 
 Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Nouvelle teneur selon le ch. I
 de l’O du 21 mars 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1599).
@@ -1250,7 +1253,7 @@ c.
 
 de garanties bancaires;
 
-d.25
+d.27
 
 de cédules hypothécaires et d’hypothèques;
 
@@ -1277,7 +1280,7 @@ de compétence selon les directives du Conseil fédéral.
 
 patrimoine et supporte les conséquences de son activité.
 
-25
+27
 
 18
 
@@ -1334,7 +1337,7 @@ Leasing
 cela est nécessaire pour une utilisation économique des moyens financiers.
 2 L’Administration des finances règle les détails dans des directives.
 
-Art. 52a26
+Art. 52a28
 
 Collaboration avec des partenaires privés
 («Public Private Partnership»)
@@ -1346,7 +1349,7 @@ lieu, la possibilité de collaborer à plus long terme, sur des bases contractue
 des partenaires privés.
 2 L’Administration des finances règle les détails dans des directives.
 
-26
+28
 
 Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
@@ -1459,16 +1462,16 @@ c.
 pour les immobilisations incorporelles: à partir de 100 000 francs.
 
 2 Des provisions doivent être constituées à partir d’un montant de 500 000 francs.
-3 Des régularisations dans le temps sont opérées:27
+3 Des régularisations dans le temps sont opérées:29
 
 a.
 
 dans le domaine propre de l’administration: à partir d’un montant de
 100 000 francs;
 
-b.28 dans le domaine des subventions: à partir d’un montant d’un million de
+b.30 dans le domaine des subventions: à partir d’un montant d’un million de
 francs, en accord avec l’Administration des finances;
-c.29 dans le domaine des recettes fiscales: à partir d’un montant d’un million de
+c.31 dans le domaine des recettes fiscales: à partir d’un montant d’un million de
 francs.
 Art. 57
 
@@ -1489,7 +1492,7 @@ b.
 
 les paramètres applicables à l’évaluation, en particulier la durée d’utilisation.
 
-Art. 5830
+Art. 5832
 
 Participations importantes
 (art. 50, al. 2, let. b, LFC)
@@ -1498,10 +1501,10 @@ Les participations sont considérées comme importantes si elles représentent a
 moins 20 % et si la part détenue par la Confédération dans le capital propre (valeur
 de mise en équivalence) s’élève à 100 millions de francs au moins.
 
-27
-28
 29
 30
+31
+32
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
@@ -1558,7 +1561,7 @@ Section 3
 
 Modes de financement spéciaux
 
-Art. 6131
+Art. 6133
 
 Fonds spéciaux
 (art. 52 LFC)
@@ -1579,7 +1582,7 @@ crites au bilan sous le capital propre lorsque la loi laisse expressément une m
 manœuvre quant aux modalités et au moment de leur utilisation.
 2 Dans les autres cas, elles sont inscrites au bilan sous les capitaux de tiers.
 
-31
+33
 
 22
 
@@ -1647,18 +1650,18 @@ aux services qui lui sont subordonnés.
 
 plus être réalisée, l’organe compétent statue sur l’utilisation des fonds.
 
-Section 432
+Section 434
 
 Compte consolidé
 
-Art. 64a33
+Art. 64a35
 
 Exclusion de la consolidation
 (art. 55, al. 2, let. a, LFC)
 
 La caisse de pensions de la Confédération PUBLICA et la corporation Suisse Tourisme sont exclues de la présentation consolidée des comptes.
-32
-33
+34
+35
 
 Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
@@ -1736,7 +1739,7 @@ gations de paiement.
 
 Finances de la Confédération. O
 
-Art. 65a34
+Art. 65a36
 
 611.01
 
@@ -1750,7 +1753,7 @@ si l’identification, l’authentification et l’autorisation des personnes qu
 
 b.
 
-si la traçabilité de l’approbation est assurée, et
+si la traçabilité de l’approbation est assurée; et
 
 c.
 
@@ -1782,7 +1785,7 @@ Délais de paiement et mises en demeure
 (art. 57 LFC)
 
 Les délais de paiement et les mises en demeure sont régis par l’art. 12, al. 2 à 4, de
-l’ordonnance générale du 8 septembre 2004 sur les émoluments35.
+l’ordonnance générale du 8 septembre 2004 sur les émoluments37.
 Art. 68
 
 Office central d’encaissement
@@ -1795,8 +1798,8 @@ biens. Elle peut autoriser d’autres unités administratives à accomplir ces t
 leur domaine.
 2 Les tribunaux fédéraux assurent eux-mêmes l’encaissement dans leur domaine.
 
-34
-35
+36
+37
 
 Introduit par le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1599).
@@ -1844,7 +1847,7 @@ ration.
 cés auprès de la Confédération, à moins qu’ils ne soient fixés par voie législative,
 réglementaire ou contractuelle. Elle tient compte, ce faisant, de l’état du marché
 ainsi que de la nature et de la durée des avoirs.
-Art. 70a36
+Art. 70a38
 
 Risques de change
 (art. 60 LFC)
@@ -1861,7 +1864,7 @@ la somme totale des paiements excède l’équivalent de 50 millions de francs;
 b.
 
 une partie au moins des paiements est imputée aux décisions de crédit des
-années suivantes, et
+années suivantes; et
 
 c.
 
@@ -1871,7 +1874,7 @@ le montant des paiements annuels est connu à l’avance ou peut être planifié
 
 compétente décide de l’assurance selon le principe d’économie, en accord avec
 l’Administration des finances.
-36
+38
 
 26
 
@@ -1902,16 +1905,41 @@ vraisemblable sa qualité de propriétaire.
 3 Les titres doivent être encaissés dans les vingt ans, les coupons d’intérêts dans les
 
 dix ans, qui suivent l’échéance.
-Art. 72
+Art. 7239
 
 Caisse d’épargne du personnel fédéral
 (art. 60 LFC)
 
-1 L’Administration des finances gère, dans les limites de la trésorerie fédérale, une
+1 L’Administration des finances gère, dans le cadre de la trésorerie fédérale, une
 
-caisse d’épargne pour le compte du personnel de l’administration générale de la
-Confédération et pour d’autres groupes de personnes rattachés à la Confédération.
-2 Le Département des finances édicte un règlement régissant la caisse d’épargne.
+caisse d’épargne pour le personnel de l’administration fédérale et pour d’autres
+groupes de personnes rattachés à la Confédération.
+2 Le Département des finances édicte un règlement pour la Caisse d’épargne du
+
+personnel fédéral (CEPF), qui définit les principes de ses activités.
+3 La CEPF gère un système d’information qui peut contenir notamment les données
+
+suivantes:
+a.
+
+coordonnées;
+
+b.
+
+numéro d’identification non personnel;
+
+c.
+
+numéro de compte;
+
+d.
+
+toutes les données requises en vertu de la loi du 10 octobre 1997 sur le blanchiment d’argent40, y compris les données concernant les procurations et les
+ayant droit économiques;
+
+e.
+
+données concernant toutes les prestations déjà acquises et en cours d’utilisation.
 
 Art. 73
 
@@ -1922,6 +1950,19 @@ Unités administratives rattachées
 
 et des avances aux unités administratives rattachées afin de garantir les liquidités.
 2 Les prêts et avances sont pris en compte dans le patrimoine financier.
+
+39
+40
+
+Nouvelle teneur selon le ch. III de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1617).
+RS 955.0
+
+27
+
+611.01
+
+Gestion financière
 
 Art. 74
 
@@ -1939,12 +1980,6 @@ qu’ils soient effectués dans des créances selon l’al. 1.
 
 du produit des placements est du ressort exclusif de l’Administration des finances. Les unités administratives ne sont pas habilitées à utiliser le
 produit des placements pour couvrir des charges ou des dépenses d’investissement.
-
-27
-
-611.01
-
-Gestion financière
 
 Chapitre 6
 
@@ -1978,10 +2013,13 @@ e.
 
 sur le système de contrôle interne (art. 36, al. 2);
 
-f.37
-
-sur les marges de tolérance et les exigences techniques relatives à l’approbation et à l’autorisation par voie électronique d’exécuter des opérations de
+f.41 sur les marges de tolérance et les exigences techniques relatives à l’approbation et à l’autorisation par voie électronique d’exécuter des opérations de
 paiement (art. 37, al. 3, 37b et 65a);
+
+41
+42
+
+28
 
 g.
 
@@ -2001,9 +2039,21 @@ j.
 
 sur la prise en charge des risques et le règlement des sinistres (art. 50, al. 3);
 
-k.38 sur la conclusion de contrats de leasing (art. 52, al. 2) et sur la collaboration
+k.42
+
+sur la conclusion de contrats de leasing (art. 52, al. 2) et sur la collaboration
 avec des partenaires privés (art. 52a, al. 2);
+
+Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1599).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+Finances de la Confédération. O
+
 l.
+
+611.01
 
 sur la possibilité d’effectuer l’inscription à l’actif et au passif de façon groupée (art. 55, al. 3);
 
@@ -2017,46 +2067,30 @@ o.
 sur la présentation des informations dans l’annexe des comptes annuels
 (art. 60);
 
-obis.39sur les rapports relatifs au compte consolidé (art. 64d);
+obis.43sur les rapports relatifs au compte consolidé (art. 64d);
 p.
 
 sur l’encaissement et l’exécution forcée (art. 67 à 69);
 
-q.40 sur l’assurance contre les risques de change (art. 70a).
+q.44
 
-37
-38
-39
-
-28
-
-Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 1599).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6455).
-Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6455).
-
-Finances de la Confédération. O
+sur l’assurance contre les risques de change (art. 70a).
 
 Art. 76
 
-611.01
-
 Abrogation du droit en vigueur
 
-L’ordonnance du 11 juin 1990 sur les finances de la Confédération41 est abrogée.
+L’ordonnance du 11 juin 1990 sur les finances de la Confédération45 est abrogée.
 Art. 77
 
 Modification du droit en vigueur
 
-...42
-
+…46
 Art. 78
 
 Disposition transitoire
 
-L’ordonnance du 11 juin 1990 sur les finances de la Confédération43 reste applicable:
+L’ordonnance du 11 juin 1990 sur les finances de la Confédération47 reste applicable:
 a.
 
 à l’exécution du dernier budget et des ses suppléments adoptés avant l’entrée
@@ -2072,11 +2106,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2006.
 
-40
-41
-42
 43
+44
+45
+46
+47
 
+Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
 Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
@@ -2091,7 +2128,7 @@ annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 447
 
 Gestion financière
 
-Annexe 144
+Annexe 148
 (art. 33)
 
 Plan comptable général de la Confédération (classification par nature)
@@ -2109,7 +2146,7 @@ Patrimoine financier
 107
 109
 
-44
+48
 
 30
 
@@ -2355,7 +2392,7 @@ Compte des investissements
 
 Gestion financière
 
-Annexe 245
+Annexe 249
 (art. 53, al. 2)
 
 Compte de la Confédération:
@@ -2438,7 +2475,7 @@ Le matériel d’armement et de
 protection civile n’est pas inscrit à
 l’actif.
 
-45
+49
 
 32
 
@@ -2524,7 +2561,7 @@ Evaluation des instruments
 financiers en général
 
 Directives de la Commission 25 mars 2004
-fédérale des banques46 sur les
+fédérale des banques50 sur les
 dispositions régissant
 l’établissement des comptes
 (art. 23 à 27 OB) (DEC-CFB)
@@ -2536,7 +2573,7 @@ financiers dérivés
 
 Ch. 23b DEC-CFB
 
-46
+50
 
 34
 
@@ -2550,7 +2587,7 @@ Aujourd’hui: Autorité fédérale de surveillance des marchés financiers.
 
 Finances de la Confédération. O
 
-Annexe 347
+Annexe 351
 (art. 64c, al. 2)
 
 Compte consolidé de la Confédération:
@@ -2583,7 +2620,7 @@ accounting).
 
 3
 
-47
+51
 
 N°
 
@@ -2605,7 +2642,7 @@ compte consolidé de la Confédération.
 
 Introduite par le ch. II al. 2 de l’O du 5 déc. 2008 (RO 2008 6455). Mise à jour selon le
 ch. I de l’O du 20 janv. 2010 (RO 2010 445) et le ch. II de l’O du 21 mars 2012,
-en vigueur depuis le 1er mai 2012 (RO 2012 1599)..
+en vigueur depuis le 1er mai 2012 (RO 2012 1599).
 
 35
 
@@ -2726,7 +2763,7 @@ Evaluation des instruments
 financiers en général
 
 Directives de la Commission 25 mars 2004
-fédérale des banques48 sur les
+fédérale des banques52 sur les
 dispositions régissant
 l’établissement des comptes
 (art. 23 à 27 OB) (DEC-CFB)
@@ -2745,7 +2782,7 @@ Norme comptable internationale (IAS) 39, Instruments
 financiers: comptabilisation
 et évaluation
 
-48
+52
 
 Etat
 
