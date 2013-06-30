@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20120701-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,25 +15,25 @@ Texte original
 
 Accord international
 sur les céréales de 1995
-(Etat le 1er juillet 2012)
+(Etat le 1er juillet 2013)
 
 Préambule
 Les signataires du présent Accord,
-Considérant que l’Accord international sur le blé de 19491 a été révisé, renouvelé,
+considérant que l’Accord international sur le blé de 19491 a été révisé, renouvelé,
 mis à jour ou reconduit à diverses reprises, aboutissant à la conclusion de l’Accord
 international sur le blé de 19862,
-Considérant que les dispositions de l’Accord international sur le blé de 1986, composé de la Convention sur le commerce du blé de 19863, d’une part, et de la Convention relative à l’aide alimentaire de 19864, d’autre part, telles qu’elles ont été prorogées, viendront à expiration le 30 juin 1995 et qu’il est souhaitable de conclure un
+considérant que les dispositions de l’Accord international sur le blé de 1986, composé de la Convention sur le commerce du blé de 19863, d’une part, et de la Convention relative à l’aide alimentaire de 19864, d’autre part, telles qu’elles ont été prorogées, viendront à expiration le 30 juin 1995 et qu’il est souhaitable de conclure un
 accord pour une nouvelle période,
-Sont convenus que l’Accord international sur le blé de 1986 sera actualisé et intitulé
+sont convenus que l’Accord international sur le blé de 1986 sera actualisé et intitulé
 l’Accord international sur les céréales de 1995, lequel comprendra deux instruments
 juridiques distincts
 a)
 
-la Convention sur le commerce des céréales de 1995 et
+la Convention sur le commerce des céréales de 1995; et
 
 b)
 
-la Convention relative à l’aide alimentaire de 1995,
+la Convention relative à l’aide alimentaire de 1995;
 
 et que chacune de ces deux Conventions, ou l’une des deux, suivant qu’il conviendra, sera soumise, conformément à leurs procédures constitutionnelles ou institutionnelles, à la signature et à la ratification, l’acceptation ou l’approbation des gouvernements intéressés.
 
@@ -100,8 +100,10 @@ b)
 
 «Conseil» désigne le Conseil international des céréales constitué par l’Accord international sur le blé de 1949 et maintenu en existence par l’art. 9;
 i)
+ii)
 
 «membre» désigne une partie à la présente Convention,
+«membre exportateur» désigne un membre auquel ce statut a été conféré en vertu de l’art. 12,
 
 RO 1996 2643
 5
@@ -113,9 +115,6 @@ Ac. international sur les céréales
 
 0.916.111.311
 
-ii)
-
-«membre exportateur» désigne un membre auquel ce statut a été conféré en vertu de l’art. 12,
 iii) «membre importateur» désigne un membre auquel ce statut a été conféré en vertu de l’art. 12;
 c)
 
@@ -169,13 +168,15 @@ Information, rapports et études
 
 1) Aux fins de faciliter la réalisation des objectifs énoncés à l’article premier, de
 rendre possible un échange de vues plus complet aux sessions du Conseil et d’assurer un apport continu de renseignements dans l’intérêt général des membres, des dispositions sont prises en vue d’assurer, régulièrement, la préparation de rapports et un
+échange de renseignements ainsi que, lorsqu’il y a lieu, la préparation d’études spé-
+
 3
 
 0.916.111.311
 
 Agriculture
 
-échange de renseignements ainsi que, lorsqu’il y a lieu, la préparation d’études spéciales. Ces rapports, échanges de renseignements et études ont trait aux céréales et
+ciales. Ces rapports, échanges de renseignements et études ont trait aux céréales et
 portent essentiellement sur:
 a)
 
@@ -881,26 +882,26 @@ qu’il le faut pour procéder à sa liquidation et il dispose alors des pouvoir
 les fonctions nécessaires à cette fin.
 5) Le Conseil notifie au dépositaire toute décision prise au titre du par. 2 ou du
 par. 3 du présent article.
-
-6
-
-Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréales des
-13/14 juin 2005 (RO 2005 2597), jusqu’au 30 juin 2009 par la D du Conseil
-international des céréales du 11 juin 2007 (RO 2007 3349), jusqu'au 30 juin 2011 par la D
-du Conseil international des céréales du 8 juin 2009 (RO 2009 5385) et jusqu’au 30 juin
-2013 par la D du Conseil international des céréales du 6 juin 2011 (RO 2011 3313).
-
-17
-
-0.916.111.311
 Art. 34
-
-Agriculture
 
 Rapports entre le Préambule et la Convention
 
 La présente Convention comprend le Préambule de l’Accord international sur les
 céréales de 1995.
+6
+
+Prorogée par les D du Conseil international des céréales des 13/14 juin 2005, jusqu’au
+30 juin 2007 (RO 2005 2597), D du 11 juin 2007, jusqu’au 30 juin 2009 (RO 2007 3349),
+D du 8 juin 2009, jusqu’au 30 juin 2011 (RO 2009 5385), D du 6 juin 2011, jusqu’au
+30 juin 2013 (RO 2011 3313) et D des 10/11 juin 2013, jusqu’au 30 juin 2015
+(RO 2013 2313).
+
+17
+
+0.916.111.311
+
+Agriculture
+
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leur gouvernement,
 ont signé la présente Convention à la date qui figure en regard de leur signature.
 Etabli à Londres, le septième jour de décembre mille neuf cent quatre-vingt-quatorze, les textes de la présente Convention en langues anglaise, espagnole, française
