@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20130101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de fruits et de plantes horticoles
 916.121.10
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 1er janvier 2013)
+du 7 décembre 1998 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 21, al. 2 et 4, 177, 180, al. 3, 181, al. 3, et 185, al. 3, de la loi
@@ -72,7 +72,7 @@ RS 916.01
 916.121.10
 Art. 39
 
-Agriculture
+Production agricole
 
 Condition particulière requise pour l’attribution d’une part
 de contingent tarifaire
@@ -100,7 +100,7 @@ a.
 durant la période non soumise au taux hors contingent (THC) conformément
 à l’annexe 1 du tarif douanier11;
 
-b. 12 durant les périodes soumises au THC conformément à l’annexe 1 du tarif
+b.12 durant les périodes soumises au THC conformément à l’annexe 1 du tarif
 douanier (période administrée), à partir des dates et jusqu’aux dates fixées
 par l’office. Les dates limites sont fixées en fonction de l´offre présumée des
 marchandises suisses du même genre et de qualité marchande. Sont réputées
@@ -115,9 +115,9 @@ Art. 5
 
 Autorisations à l’importation des parties de contingents tarifaires
 
-1 L’office autorise à l’importation des parties de contingents tarifaires dans la mesu-
+1 L’office autorise à l’importation des parties de contingents tarifaires dans la me-
 
-re de la demande à satisfaire lorsque l’offre d’une marchandise suisse du même
+sure de la demande à satisfaire lorsque l’offre d’une marchandise suisse du même
 genre et de qualité marchande ne suffit à satisfaire les besoins hebdomadaires présumés. Lors de la libération, la clé statistique ne sert de critère indiquant qu’une
 9
 10
@@ -140,7 +140,7 @@ agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 2527).
 
-Importation et exportation de légumes, de fruits et de plantes horticoles
+Importation et exportation de légumes, de fruits et de plantes horticoles. O
 
 916.121.10
 
@@ -204,7 +204,7 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009
 (RO 2009 2591).
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
 (RO 2000 392).
@@ -215,7 +215,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1e
 
 916.121.10
 
-Agriculture
+Production agricole
 
 2 Les parties d’un contingent tarifaire autorisées à l’importation selon l’art. 5, al. 3,
 
@@ -286,7 +286,7 @@ Introduit par le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douane
 depuis le 1er mai 2007 (RO 2007 1469).
 RS 631.01
 
-Importation et exportation de légumes, de fruits et de plantes horticoles
+Importation et exportation de légumes, de fruits et de plantes horticoles. O
 
 916.121.10
 
@@ -354,7 +354,7 @@ agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 916.121.10
 Art. 1132
 
-Agriculture
+Production agricole
 
 Attribution des parts de contingent tarifaire
 
@@ -419,7 +419,7 @@ de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4599).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 936).
 
-Importation et exportation de légumes, de fruits et de plantes horticoles
+Importation et exportation de légumes, de fruits et de plantes horticoles. O
 
 Art. 14
 
@@ -489,16 +489,16 @@ Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2
 916.121.10
 Art. 16
 
-Agriculture
+Production agricole
 
 Attribution des parts des contingents tarifaires nos 20 et 21
 
 1 L’office répartit les contingents tarifaires nos 20 et 21 selon la procédure de la mise
 
 aux enchères.
-2 Il attribue les parts du contingent tarifaire du contingent n° 20 au cours du deuxiè-
+2 Il attribue les parts du contingent tarifaire du contingent n° 20 au cours du deu-
 
-me semestre.42
+xième semestre.42
 Art. 1743
 
 Attribution des parts du contingent tarifaire no 31
@@ -531,14 +531,15 @@ Partie de contingent tarifaire
 Période réservée à l’importation au taux du contingent
 
 20 000 plants
+
+3 février au 31 décembre
+3 mars au 31 décembre
+4 novembre au 31 décembre
+2 décembre au 31 décembre
+
 20 000 plants
 10 000 plants
 10 000 plants
-
-1er février au 31 décembre
-2 mars au 31 décembre
-2 novembre au 31 décembre
-29 novembre au 31 décembre
 
 42
 43
@@ -546,8 +547,11 @@ Période réservée à l’importation au taux du contingent
 44
 45
 46
+47
 
 8
+
+.47
 
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5551).
@@ -559,8 +563,10 @@ Abrogé par le ch. I de l’O du 26 juin 2002, avec effet au 1er oct. 2002 (RO 2
 Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Nouvelle teneur selon le
 ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er fév. 2010 (RO 2009 6361).
 RS 632.421.0
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 28 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1945).
 
-Importation et exportation de légumes, de fruits et de plantes horticoles
+Importation et exportation de légumes, de fruits et de plantes horticoles. O
 
 Chapitre 3
 Section 1
@@ -568,7 +574,7 @@ Section 1
 Dispositions d’exécution
 Tâches et compétences
 
-Art. 1947
+Art. 1948
 
 Office fédéral de l’agriculture
 
@@ -586,7 +592,7 @@ Service du contrôle de conformité
 
 1 L’office charge une organisation privée de l’exécution du contrôle de conformité
 
-aux normes de la Communauté européenne.48
+aux normes de la Communauté européenne.49
 2 Le mandat de prestation est attribué par contrat, pour une période maximum de
 
 quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de contrôle de
@@ -602,12 +608,12 @@ Section 2
 
 Données nécessaires
 
-Art. 2149
+Art. 2150
 
 Relevé des données
 
 Les cantons répondent du relevé des données prévues à l’art. 49 de l’ordonnance du
-26 octobre 2011 sur les importations agricoles50.
+26 octobre 2011 sur les importations agricoles51.
 Art. 22
 
 Services de coordination
@@ -616,10 +622,10 @@ Services de coordination
 
 l’art. 21 et d’effectuer d’autres tâches.
 
-47
 48
 49
 50
+51
 
 Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
@@ -633,12 +639,12 @@ RS 916.01
 
 916.121.10
 
-Agriculture
+Production agricole
 
 2 Il
 
 peut charger les services de coordination de relever les données prévues à
-l’art. 49 de l’ordonnance du 26 octobre 2011 sur les importations agricoles51.52
+l’art. 49 de l’ordonnance du 26 octobre 2011 sur les importations agricoles52.53
 
 3 Le mandat de prestation est attribué par contrat, pour une période maximum de
 
@@ -650,7 +656,7 @@ Section 3
 
 Mesures administratives
 
-Art. 2353
+Art. 2354
 Le titulaire d’un PGI qui ne respecte pas les charges prescrites à l’art. 6, al. 2, doit
 acquitter le THC sur la marchandise importée.
 
@@ -663,17 +669,17 @@ Art. 24
 Exécution
 
 L’office est chargé de l’exécution de la présente ordonnance.
-Art. 2554
+Art. 2555
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-51
 52
 53
 54
+55
 
 10
 
@@ -685,16 +691,16 @@ en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Abrogé par le ch. IV 65 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-Importation et exportation de légumes, de fruits et de plantes horticoles
+Importation et exportation de légumes, de fruits et de plantes horticoles. O
 
 916.121.10
-Annexe 155
+Annexe 156
 (art. 1 et 9)
 
 Légumes et fruits
 Les normes de commercialisation communautaires pour les marchandises énumérées
 ci-après sont fixées dans le règlement d’exécution (UE) no 543/2011 de la Commission du 7 juin 2011 portant modalités d’application du règlement (CE) no 1234/2007
-du Conseil en ce qui concerne les secteurs des fruits et légumes et des fruits et légumes transformés56.
+du Conseil en ce qui concerne les secteurs des fruits et légumes et des fruits et légumes transformés57.
 No du tarif
 
 Désignation des marchandises
@@ -742,16 +748,9 @@ doux et des câpres de la position 0709.9999 ainsi que des
 germes comestibles issus de la germination de semences de la
 position 0709
 
-ex 0802
-
-Autres fruits à coques, frais ou secs, même sans leurs coques
-ou décortiqués, à l’exclusion des amandes amères de la position 0802.1100, des amandes sans coques de la position
-0802.1200, des noisettes sans coques de la position 0802.22,
-des noix communes sans coques de la position 0802.32, des
-
-55
-
 56
+
+57
 
 Anciennement annexe 2. Nouvelle teneur selon le ch. I de l’O de l’OFAG du 5 oct. 2011
 (RO 2011 5695). Mise à jour selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les
@@ -762,16 +761,23 @@ JO L 157 du 15.6.2011, p. 1.
 
 916.121.10
 
-No du tarif
+Production agricole
 
-Agriculture
+No du tarif
 
 Désignation des marchandises
 
+ex 0802
+
+Autres fruits à coques, frais ou secs, même sans leurs coques
+ou décortiqués, à l’exclusion des amandes amères de la position 0802.1100, des amandes sans coques de la position
+0802.1200, des noisettes sans coques de la position 0802.22,
+des noix communes sans coques de la position 0802.32, des
 pistaches des positions 0802.51 et 0802.52, des noix macadamia des positions 0802.61 et 0802.62, des noix de cola
 (Cola spp.) de la position 0802.7000, des noix d’arec de la
 position 0802.8000 et des autres fruits à coques de la
 position 0802.90
+
 ex 0803.1000
 
 Plantains frais
@@ -824,10 +830,10 @@ Caroubes, frais
 
 12
 
-Importation et exportation de légumes, de fruits et de plantes horticoles
+Importation et exportation de légumes, de fruits et de plantes horticoles. O
 
 916.121.10
-Annexe 257
+Annexe 258
 (art. 4)
 
 Organisation de marché
@@ -856,7 +862,7 @@ Légumes frais et fruits frais
 0709.4010/4019
 0709.4020/4029
 
-57
+58
 
 Anciennement annexe 3. Introduite par le ch. II al. 2 de l’O du 9 juin 2006, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2527).
@@ -867,4 +873,4 @@ depuis le 1er janv. 2007 (RO 2006 2527).
 
 14
 
-Agriculture
+Production agricole
