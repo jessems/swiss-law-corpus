@@ -1,644 +1,623 @@
 ---
 jurisdiction: "NE"
 number: "418.10"
-title: "Loi sur les bourses d'études et de formation"
+title: "Loi sur les aides à la formation"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/55976/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/55978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10541"
 format: "pdf"
 ---
 
 418.10
-1er
+19
 février
-1994
+2013
 
 Loi
-sur les bourses d'études et de formation
+sur les aides à la formation (LAF)
 
 Etat au
-1er janvier 2013
+er
+1 juillet 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 23 décembre 1992, et d'une
-commission spéciale,
+vu l'accord intercantonal de la Conférence suisse des directeurs cantonaux de
+l'instruction publique (CDIP), sur l'harmonisation des régimes de bourses
+d'études, du 18 juin 2009 (ci-après: l'Accord CDIP);
+vu le décret du Grand Conseil portant adhésion à l'accord intercantonal de la
+CDIP sur l'harmonisation des régimes de bourses d'études, du 3 novembre
+20101);
+sur la proposition du Conseil d'Etat, du 31 octobre 2012,
 décrète:
 
-CHAPITRE PREMIER
-Dispositions générales
-But
+TITRE I
+Disposition générales
+Buts
 
-Article premier La présente loi a pour but d'encourager, par une aide
-financière directe, les études et formations de toutes celles et de tous ceux qui
-ont les aptitudes nécessaires à une formation sans disposer des ressources
-financières suffisantes.
+Article premier 1La présente loi a pour but d'encourager les études et
+formations de toutes celles et de tous ceux qui ont les aptitudes requises sans
+disposer des ressources financières suffisantes.
+2
 
+A cette fin, des aides à la formation sont octroyées, avec pour corollaire
+l'amélioration de la fréquentation des filières de formation à disposition au sein
+du canton et dans l'ensemble de la Suisse, notamment en:
+a) promouvant l'égalité des chances;
+b) facilitant l'accès à la formation;
+c) contribuant à assurer les conditions de vie minimales durant la formation;
+d) garantissant le libre choix de la formation et de l'institution formatrice,
+encourageant ainsi la mobilité.
+Collaboration
+
+Art. 2 1Dans la perspective d'harmoniser le système des aides à la formation,
+le canton encourage la collaboration et l'échange d'informations et
+d'expériences avec les autres cantons, la Confédération et les organes
+nationaux concernés.
+2
+
+Il prête assistance administrative à ces organes dans la mesure où la
+réciprocité lui est assurée.
+3
+
+Lorsque les informations communiquées ne sont pas anonymes, elles sont
+transmises dans le respect des législations en matière de protection des
+données applicables au cas d'espèce.
 Nature de l'aide
 
-Art. 2 1L'aide financière consiste principalement en l'octroi de bourses
-d'études et d'apprentissage. Elle comprend en outre des bourses de
-perfectionnement et de reconversion professionnels.
+Art. 3 1L'aide à la formation sous forme de prestation financière consiste
+principalement en l'octroi de bourses d'études et d'apprentissage. Elle
+
+o
+
+FO 2013 N 10
+1)
+RSN 418.5
+
+1
+
+418.10
+comprend en outre des bourses de perfectionnement et de reconversion
+professionnels.
 2
 
 A titre accessoire ou complémentaire, des prêts d'études, d'apprentissage, de
 perfectionnement et de reconversion professionnels peuvent être accordés.
-3
+Formes d'aides
+exclues
 
-Le département compétent dresse la liste des formations reconnues.
-
-Autres formes
-d'aide
-
-Art. 3
-
-1
-
-Ne sont pas visés par la présente loi:
-
-a) les bourses d'échange octroyées à des étudiants étrangers fréquentant
-l'Université de Neuchâtel;
-b) les subsides destinés à favoriser la recherche scientifique, littéraire ou
-artistique.
+Art. 4 1Ne sont pas visés par la présente loi les subsides destinés à favoriser
+la recherche scientifique, littéraire ou artistique.
 2
 
-Ces formes d'aide font l'objet d'une réglementation spéciale.
+Ces formes d'aides font l'objet d'une réglementation spéciale.
 
-CHAPITRE 2
-Des bourses d'études et d'apprentissage
-Section 1
-Définition
-Définition
+Information
 
-Art. 4 1La bourse est une prestation périodique accordée à fonds perdu et
-destinée à permettre aux bénéficiaires d'entreprendre, de poursuivre ou de
-terminer des études ou un apprentissage.
-
-FO 1994 No 12
-
-1
-
-418.10
-2
-
-En règle générale, elle est attribuée et renouvelée pour la durée d'une année,
-sur demande de l'ayant droit. Si ce dernier est mineur, l'accord du représentant
-légal est requis.
-3
-
-La bourse peut être allouée pour la durée normale de formation, telle qu'elle
-est définie par l'établissement fréquenté, augmentée au maximum de deux
-semestres.
-
-Section 2
-Des bénéficiaires
-Domicile
-
-Art. 51)
-
-1
-
-Peuvent bénéficier d'une bourse d'études et d'apprentissage:
-
-a) les élèves, étudiants et apprentis, célibataires ou mariés, de nationalité
-suisse dont les parents ou les représentants légaux sont domiciliés dans le
-canton;
-b) les élèves, étudiants et apprentis, célibataires ou mariés, de nationalité
-étrangère dont les parents ou les représentants légaux sont domiciliés dans
-le canton depuis plus de trois ans;
-c) les élèves, étudiants et apprentis, célibataires ou mariés, d'origine
-neuchâteloise dont les parents ou les représentants légaux sont domiciliés
-à l'étranger;
-d) les étudiants et apprentis majeurs, célibataires ou mariés, de nationalité
-suisse, qui sont domiciliés légalement dans le canton depuis au moins deux
-ans et qui, durant cette période, ont été indépendants financièrement par
-l'exercice ininterrompu d'une activité lucrative complète. Pour les élèves et
-étudiants de nationalité étrangère, ce délai est porté à trois ans;
-e) les élèves, étudiants et apprentis, célibataires ou mariés, qui ont obtenu le
-statut de réfugié politique en Suisse, alors qu'ils étaient domiciliés dans le
-canton.
-2
-
-L’alinéa 1 s’applique par analogie aux élèves, étudiants et apprentis liés par
-un partenariat enregistré fédéral ou cantonal.
-Situation
-financière
-
-Art. 62) 1L'attribution d'une bourse suppose que le requérant et sa famille ne
-disposent pas de ressources financières suffisantes pour subvenir seuls aux
-frais d'études et d'apprentissage.
-2
-
-La situation financière est appréciée en fonction des ressources et de la
-fortune du requérant et de ses parents, du nombre d'enfants à charge des
-parents et des frais effectifs qu'entraîne la formation projetée.
-3
-
-La situation financière des parents est prise en compte de façon atténuée
-lorsque:
-a) le requérant débute sa formation après l'âge de 25 ans révolus;
-b) le requérant peut être considéré comme indépendant financièrement de ses
-parents après l'obtention d'une première formation suivie d'une activité
-lucrative durant trois ans au moins.
-
-1)
-2)
-
-2
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au début de l'année scolaire
-2001-2002
-
-418.10
-Aptitudes
-
-Art. 7 Le bénéficiaire d'une bourse doit avoir les aptitudes, au besoin les
-diplômes nécessaires pour accéder à la formation qu'il désire acquérir. Si tel
-n'est par le cas, l'attribution ou le renouvellement d'une bourse peut être
-refusé.
-
-Section 3
-Des écoles reconnues
-Principe
-
-Art. 83) L'attribution des bourses d'études et d'apprentissage incombe à l'Etat.
-
-Ecoles reconnues
-
-Art. 94)
-
-1
-
-L'Etat accorde des bourses:
-
-a) aux élèves et étudiants des écoles cantonales;
-b) aux élèves et étudiants des écoles communales;
-c) aux élèves et étudiants des écoles privées situées dans le canton;
-d) aux élèves et étudiants des écoles officielles et privées situées hors du
-canton, parce qu'elles n'ont pas d'équivalent dans le canton ou pour toute
-autre raison valable;
-e) aux apprentis formés dans le canton, éventuellement hors du canton
-conformément à la loi fédérale sur la formation professionnelle.
-2
-
-Le département compétent dresse la liste des écoles privées entrant en
-considération.
-Subsides
-particuliers
-
-3
-
-Le Conseil d'Etat peut instituer des subsides particuliers en faveur des
-étudiants neuchâtelois de la formation initiale secondaire I et II de la HEPBEJUNE, durant la première année de leur formation pédagogique.
-Art. 105)
-
-Section 4
-De l'information
-Organisation
-
-Art. 116) Sont chargés d'informer, pendant et après la scolarité obligatoire, les
-élèves, étudiants et apprentis, ainsi que les autres intéressés, sur l'aide
-financière qui peut leur être accordée dans leur formation:
+Art. 5 Sont chargés d'informer, pendant et après la scolarité obligatoire, les
+élèves, étudiants et apprenants, ainsi que les autres intéressés, au sujet des
+aides à la formation qui peuvent leur être accordées pour leur formation:
 a) le département compétent qui veille à ce que cette information soit
-complète, générale et qui la coordonne au besoin;
-b) l'office cantonal d'orientation scolaire et professionnelle, ainsi que le service
-de l'emploi;
-c) les autorités communales, les directions des écoles, le secrétariat général
-de l'Université et, s'il y a lieu, les membres du corps enseignant, dûment
-renseignés dans ce domaine;
-3)
-4)
+complète, générale et qui en assure la coordination;
+b) l'entité compétente en matière d'orientation scolaire et professionnelle, ainsi
+que le service de l'emploi;
+c) les guichets sociaux régionaux, les directions des centres scolaires
+régionaux et des établissements de formation postobligatoire, le secrétariat
+général de l'Université et, s'il y a lieu, les membres du corps enseignant,
+dûment renseignés dans ce domaine.
 
-5)
-6)
+TITRE II
+Aides à la formation
+CHAPITRE PREMIER
+Principes et définitions
+Subsidiarité
 
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au début de l'année scolaire
-2001-2002
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+Art. 6 L'aide à la formation est allouée dans la mesure où la capacité
+financière de la personne intéressée, celle de ses parents et d'autres
+personnes légalement tenues de subvenir à son entretien ainsi que les
+prestations d'autres tiers sont insuffisantes.
 
-3
+Ayants droit
 
-418.10
-Section 5
-Du montant des bourses
-Barème
+Art. 7 Peuvent bénéficier d’une aide à la formation pour autant que leur
+domicile déterminant au sens de l'article 8 soit dans le canton de Neuchâtel:
+a) les personnes de nationalité suisse;
+b) les citoyennes et citoyens suisses dont les parents vivent à l'étranger ou qui
+vivent à l'étranger sans leur parents, pour des formations en Suisse, si ces
+personnes n’ont pas droit à une aide en leur lieu de domicile étranger, ou si
+les montants alloués sont insuffisants par rapport aux standards
+neuchâtelois;
+c) les personnes de nationalité étrangère bénéficiaires d'un permis
+d'établissement ou les personnes titulaires d'un permis de séjour si elles
+séjournent légalement en Suisse depuis cinq ans ou depuis plus de trois
+ans dans le canton de Neuchâtel;
+d) les personnes domiciliées en Suisse et reconnues par la Suisse comme
+ayant la qualité de réfugiées ainsi que les personnes admises à titre
+provisoire domiciliées depuis plus de sept ans en Suisse et trois au moins
+dans le canton de Neuchâtel;
 
-Art. 12 Le montant des bourses d'études et d'apprentissage est fixé selon
-des barèmes établis par le Conseil d'Etat qui s'entoure des avis nécessaires.
-
-Section 6
-De la procédure
-Demande
-
-Art. 137) 1Chaque demande de bourse d'études et d'apprentissage doit être
-présentée par écrit à l'autorité compétente. Elle doit être accompagnée de tous
-les documents requis et comporter toutes les indications nécessaires à son
-examen.
 2
 
-Si le requérant est mineur ou sous curatelle de portée générale, la demande
-doit être contresignée par l'un des détenteurs de l'autorité parentale, par le
-tuteur ou par le curateur.
-3
+418.10
+e) les ressortissantes et ressortissants des Etats membres de l'UE/AELE dans
+la mesure où, conformément à l'accord de libre circulation entre la
+Confédération suisse et la Communauté européenne et ses Etats membres
+ou à la convention AELE, ils sont traités à égalité avec les citoyennes et
+citoyens suisses en matière d'aides à la formation, ainsi que les citoyennes
+et citoyens d'Etats avec lesquels la Suisse a conclu des accords
+internationaux à ce sujet.
+Domicile
+déterminant
 
-Le renouvellement de la bourse fait également l'objet d'une demande.
-
-Autorité
-compétente
-
-Art. 148)
+Art. 8
 
 1
 
-La demande doit être adressée au département compétent.
+Vaut domicile déterminant le droit à une aide:
 
+a) le domicile civil des parents ou le siège de la dernière autorité tutélaire
+compétente, sous réserve de la lettre d;
+b) le canton d'origine, sous réserve de la lettre d, pour les citoyennes et
+citoyens suisses dont les parents ne sont pas domiciliés en Suisse ou qui
+sont établis à l'étranger sans leurs parents;
+c) le domicile civil, sous réserve de la lettre d, pour les personnes réfugiées et
+les personnes apatrides majeures reconnues par la Suisse et dont les
+parents ont leur domicile à l'étranger, ou encore qui sont orphelines; cette
+règle s'applique aux personnes réfugiées pour autant que leur prise en
+charge incombe à un canton signataire de l'accord;
+d) le canton dans lequel les personnes majeures ont élu domicile pendant au
+moins deux ans et où elles ont exercé une activité lucrative garantissant
+leur indépendance financière, après avoir terminé une première formation
+donnant accès à un métier et avant de commencer la formation pour
+laquelle elles sollicitent une bourse ou un prêt d'études.
 2
 
-Les directions des écoles publiques peuvent se voir confier la tâche de
-recueillir les demandes de bourses.
-Enquête
-
-Art. 159) 1Les demandes de bourses d'études et d'apprentissage sont
-instruites sans délai.
-2
-
-Elles peuvent faire l'objet d'une enquête au cours de laquelle le requérant
-pourra être entendu.
-Décision
-
-Art. 16 1La décision est communiquée au requérant, le cas échéant à son
-représentant légal.
-2
-
-Si la demande est rejetée, l'autorité de décision indique les motifs du refus.
-
-Plan de versement Art. 17
-
-Le paiement de la bourse s'effectue en principe par acomptes, selon
-un plan de versement communiqué au boursier.
-
-Modifications
-
-Art. 18 1En cas de réduction ou de suppression de la bourse allouée,
-l'intéressé, le cas échéant son représentant légal, en est avisé.
-2
-
-Ceux-ci peuvent demander à être entendus.
-
+Lorsque les parents n'ont pas leur domicile civil dans le même canton, on
+retiendra le domicile civil de celui des deux qui exerce l'autorité parentale, le
+cas échéant le domicile du dernier détenteur de l'autorité parentale, et lorsque
+celle-ci est exercée conjointement, le domicile du parent qui exerce
+principalement la garde de la personne en formation ou de celui qui l'a exercée
+en dernier. Si les parents élisent leur domicile dans des cantons différents
+après la majorité de la personne sollicitant une aide à la formation, on retiendra
+le canton dans lequel est domicilié le parent chez lequel celle-ci réside
+principalement.
 3
 
-Il en va de même en cas de non-renouvellement de la bourse.
-
-Examen
-automatique
-
-Art. 1910) Si les circonstances le justifient, le Conseil d'Etat peut instaurer
-l'examen automatique.
-7)
-
-8)
-9)
-
+S'il y a plusieurs cantons d'origine, on retiendra celui du droit de cité le plus
+récent.
 4
 
-Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier
-2013
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+Une fois acquis, le domicile déterminant reste valable tant qu'un nouveau
+domicile n'est pas constitué.
+Durée du droit
 
-418.10
-Recours
-
-Art. 2011) Les décisions prises par le département compétent en matière de
-bourses d'études et d'apprentissage peuvent faire l'objet d'un recours au
-Tribunal cantonal, selon la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197912).
-
-Section 7
-Des obligations du boursier
-Renseignements
-initiaux
-
-Art. 21 Tout requérant doit fournir, à la demande de l'autorité compétente, les
-renseignements nécessaires à l'attribution d'une bourse et à la fixation de son
-montant.
-
-Avis de
-changement de
-situation
-
-Art. 22 1Tout changement dans la situation du bénéficiaire et de sa famille
-doit être annoncé à l'autorité compétente.
+Art. 9 1L'aide à la formation est accordée et renouvelée pour la durée d’une
+année; si la filière de formation dure plusieurs années, l'aide peut être octroyée
+pour deux semestres au plus au-delà de la durée réglementaire de la
+formation.
 2
 
-Les faits nouveaux peuvent notamment concerner les études, l'état civil, le
-domicile, la situation de fortune et le revenu du requérant et de sa famille.
+En cas de changement de filière, le droit à une aide est maintenu en principe
+une fois. La durée de ce droit s'établit en règle générale sur la base de la
+nouvelle formation.
 3
 
-Ces éléments conduisent à un nouvel examen du dossier.
+Le Conseil d'Etat fixe les conditions exceptionnelles auxquelles l'aide peut
+encore être accordée en cas de second changement de filière.
 
-Rapport d'études
+3
 
-Art. 23 1L'autorité compétente peut en outre exiger la présentation périodique
-d'un rapport d'études.
+418.10
+Premières,
+deuxièmes
+formations,
+perfectionnements,
+reconversions
+
+Art. 10 1Des aides sont versées au moins pour la première formation qui y
+donne droit.
 2
 
-Elle fixe le genre, l'étendue et la fréquence de ces rapports.
+Des aides peuvent être allouées pour une deuxième formation.
 
-Refus de la bourse Art. 24 1Le
-ou sanction
-renouvelé:
+3
 
-service de la bourse peut être refusé, suspendu ou non
+La fréquentation d’établissements ou de cours reconnus qui permettent
+d’accéder à un degré plus élevé dans la formation acquise peut donner droit à
+des aides.
+4
 
-a) en cas de fraude ou d'erreur dans les renseignements fournis à l'autorité
-compétente;
-b) en cas de non-présentation du rapport d'études prévu à l'article 23 de la
-présente loi;
-c) en cas de non-inscription aux cours ou de fréquentation insuffisante des
-cours;
-d) en cas de retard injustifié dans la présentation aux examens;
-e) en cas d'échec répété aux mêmes examens;
-f) en cas de rupture du contrat d'apprentissage.
+Des aides peuvent être accordées pour les reconversions professionnelles
+imposées par le marché du travail ou par d’autres raisons de force majeure
+dans la mesure où les frais n’en sont pas couverts par les prestations d’une
+assurance sociale.
+Exercice d'une
+activité
+professionnelle
+
+Art. 11 1Quatre années d'exercice d'une activité professionnelle assurant
+l'indépendance financière de la personne sollicitant une aide valent première
+formation donnant accès à un métier.
 2
 
-Lorsque des prestations ont été touchées indûment, l'autorité compétente
-peut en exiger le remboursement dans un délai de cinq ans.
+Valent aussi comme activité professionnelle la tenue de son ménage avec des
+mineurs ou des personnes nécessitant des soins, le service militaire, le service
+civil et le chômage.
+Age limite
 
-Section 8
-Des obligations des autorités et des fonctionnaires
-Discrétion
+Art. 12 1Une bourse d'études est refusée si la personne qui la sollicite est
+âgée de plus de 35 ans au début de sa formation.
+2
 
-Art. 25 1Les membres des autorités et les fonctionnaires chargés de la
-gestion des dossiers de bourses sont tenus à la discrétion:
-10)
+Un prêt d'études peut être accordé si la personne qui le sollicite est âgée de
+plus de 35 ans.
 
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 27 janvier 2010 (FO 2010 N° 5)
-er
-avec effet au 1 janvier 2011
-12)
-RSN 152.130
-11)
+CHAPITRE 2
+Conditions d'obtention du droit
+Généralités
+
+Art. 13 Est réputé satisfaire au droit à une aide quiconque remplit les
+conditions d'admission et de promotion relatives à la filière choisie, pour peu
+qu'elle soit reconnue au sens de l'article 14.
+
+Formations
+reconnues
+
+Art. 14 1Une formation est reconnue lorsqu'elle se termine par un diplôme
+reconnu au plan suisse par la Confédération ou par les cantons signataires de
+l'Accord CDIP.
+2
+
+Une formation qui prépare à un diplôme reconnu à l'échelon fédéral ou
+cantonal peut être reconnue par les cantons signataires.
+3
+
+Le département compétent dresse la liste des autres formations reconnues
+pour ses ayants droits.
+Filières de
+formation
+reconnues
+
+Art. 15 1Les filières de formation et d'études reconnues et donnant droit à une
+aide sont en tous cas les suivantes:
+a) la formation du degré secondaire II ou tertiaire exigée pour exercer la
+profession visée, et
+b) les mesures obligatoires de préparation aux études du degré secondaire II
+et du degré tertiaire, de même que les programmes passerelles et les
+solutions transitoires.
+2
+
+Le droit à une allocation échoit à l'obtention:
+
+a) au degré tertiaire A, d'un bachelor ou d'un master consécutif;
+4
+
+418.10
+b) au degré tertiaire B, de l'examen professionnel fédéral, de l'examen
+professionnel fédéral supérieur ou d'un diplôme d'école supérieure.
+3
+
+Les études dans une haute école qui suivent un diplôme du degré tertiaire B
+donnent également droit à une aide.
+Libre choix de
+l'établissement et
+du lieu de
+formation
+
+Art. 16 1L'octroi d'aides à la formation ne doit pas restreindre le libre choix
+d'une filière de formation reconnue.
+2
+
+Pour les formations à l'étranger, la condition requise est que la personne en
+formation remplisse en principe les conditions exigées en Suisse pour une
+formation équivalente.
+3
+
+Si la filière librement choisie d'une formation reconnue n'est pas la meilleure
+marché, un montant approprié peut être déduit. L'aide prend toutefois en
+compte au moins les frais personnels qui auraient également découlé de la
+formation la meilleure marché.
+Formations à
+structures
+particulières
+
+Art. 17 1Si les filières d'études comportent des particularités quant à leur
+organisation dans le temps, à la langue de leur enseignement ou à leur
+contenu, il convient d'en tenir dûment compte lors de l'octroi des aides.
+2
+
+Il y a lieu de prolonger proportionnellement la durée des études donnant droit
+à une aide lorsque la formation ne peut être suivie qu'à temps partiel pour des
+raisons sociales, familiales ou de santé.
+
+CHAPITRE 3
+Calcul et montant maximal des bourses d'études
+Principe
+
+Art. 18 Les aides à la formation ne couvrent pas l'entier des coûts, mais elles
+constituent une participation aux besoins financiers, entretien et frais de
+formation, de la personne bénéficiaire.
+
+Appréciation de la
+situation
+financière:
+principes
+
+Art. 19 1La situation financière du requérant est appréciée, tenant compte de
+ses charges, de ses prestations propres exigibles, ainsi que de celles de tiers,
+à savoir parents, personnes légalement tenues ou autres tiers.
+2
+
+La situation de ces tiers peut être appréciée séparément pour l'établissement
+de leur disponible et de leur prestation exigible.
+3
+
+La loi sur l’harmonisation et la coordination des prestations sociales
+(LHaCoPS), du 23 février 20052) est applicable.
+Appréciation de la Art. 20 1Le Conseil d'Etat détermine les conditions auxquelles une prestation
+situation
+est exigible des tiers, la coordination et le calcul de cette prestation.
+financière:
+conditions et mode 2Il tient compte d'une prestation réduite des parents,
+de calcul
+
+a) lorsque le requérant a atteint l'âge de 25 ans, ou
+b) lorsqu'il a déjà terminé une première formation donnant accès à un métier
+et a été financièrement indépendant pendant deux ans.
+3
+
+Il détermine les charges à prendre en compte et peut fixer des forfaits ou des
+charges maximales admissibles.
+
+2)
+
+RSN 831.4
 
 5
 
 418.10
-a) sur les constatations faites dans l'exercice de leurs fonctions;
-b) sur les renseignements fournis par les requérants;
-c) sur les décisions et mesures prises.
-2
+Montant maximal
+d'une aide
+complète
 
-Demeurent réservées les communications prévues par la présente loi.
-
-3
-
-Il est interdit à toute autorité et tout fonctionnaire de faire état des noms des
-bénéficiaires d'une bourse dans des rapports ou des comptes publiés devant
-un organe législatif ou lors de séances officielles auxquelles le public est
-admis.
-Gratuité
-
-Art. 26 1Les autorités et l'office des bourses ne perçoivent aucun émolument
-auprès des boursiers.
-2
-
-L'autorité compétente supporte les débours.
-
-CHAPITRE 3
-Des bourses de perfectionnement
-Principe
-
-Art. 27 L'Etat peut allouer des bourses à des personnes désirant parfaire leur
-première formation et justifiant des aptitudes nécessaires.
-
-Modalités
-
-Art. 28 1Pour pouvoir bénéficier d'une bourse de perfectionnement, les
-requérants doivent fréquenter des écoles ou des cours de formation donnant
-accès à un niveau plus élevé dans la profession préalablement apprise et
-permettant l'obtention d'un diplôme reconnu.
-2
-
-Pour le surplus, la procédure et les modalités de calcul relatives aux bourses
-d'études et d'apprentissage sont applicables.
-Barème particulier
-
-Art. 29 1Le montant des bourses de perfectionnement octroyées à des
-bénéficiaires qui effectuent leur formation en cours d'emploi est fixé selon un
-barème particulier établi par le Conseil d'Etat.
-2
-
-Pour le surplus, la procédure et les modalités relatives aux bourses d'études
-et d'apprentissage sont applicables.
-
-CHAPITRE 4
-Des bourses de reconversion professionnelle
-Principe
-
-Art. 30 Des bourses peuvent être également accordées par l'Etat à des
-personnes opérant une reconversion professionnelle.
-
-Définition
-
-Art. 31 Par reconversion professionnelle, l'on entend la nécessité pour le
-requérant d'entreprendre une formation pour lui permettre de:
-a) changer d'activité professionnelle pour des raisons d'ordre médical ou
-économique;
-b) reprendre une activité professionnelle interrompue pour des raisons
-familiales ou d'autres motifs reconnus.
-
-Modalités
-
-6
-
-Art. 32 1La bourse de reconversion professionnelle ne peut être accordée
-que pour une seule formation et pour autant que les frais inhérents à celle-ci
-ne soient pas couverts par une assurance.
-
-418.10
-2
-
-Pour le surplus, la procédure et les modalités de calcul relatives aux bourses
-d'étude et d'apprentissage sont applicables.
-
-CHAPITRE 5
-Des prêts d'études, d'apprentissage, de perfectionnement et de
-reconversion professionnels
-Bénéficiaires
-
-Art. 3313) 1Des prêts peuvent être accordés par l'Etat, à titre complémentaire
-ou accessoire:
-a) à des élèves, étudiants ou apprentis, dont la bourse, à son montant
-maximum, ne suffit pas, en raison de circonstances personnelles, à couvrir
-les frais d'entretien;
-b) à des élèves, étudiants ou apprentis qui ne remplissent pas les conditions
-de la présente loi mais qui se trouvent dans l'impossibilité matérielle de
-poursuivre leur formation.
-2
-
-Des prêts peuvent en outre compléter les bourses de perfectionnement et de
-reconversion professionnels.
-Modalités
-
-Art. 34 1Les prêts d'études, d'apprentissage, de perfectionnement et de
-reconversion professionnels sont octroyés uniquement sur demande avec
-l'accord de l'intéressé.
-2
-
-Ils sont en principe accordés pour une année et peuvent être renouvelés.
-
-3
-
-Pour le surplus, la procédure et les modalités de calcul relatives aux bourses
-sont applicables.
-Remboursement
-
-Art. 35
+Art. 21
 
 1
 
-Les prêts ne portent pas d'intérêts.
+Le montant annuel d'une aide complète est de 24'000 francs.
 
 2
 
-Ils sont remboursables dès la fin de la formation dans un délai de huit ans au
-plus, à des conditions fixées d'un commun accord entre le bénéficiaire et
-l'autorité compétente.
+Le montant annuel prévu au premier alinéa augmente de 6'000 francs par
+enfant à la charge de la personne en formation.
+3
+
+Ces montants peuvent être adaptés par le Conseil d'Etat au renchérissement
+dans la même proportion que la Conférence des cantons signataires le décide
+pour le montant de base fixé dans l’accord CDIP. Ils ne peuvent pas être
+inférieurs aux montants fixés par l'accord CDIP.
+
+CHAPITRE 4
+Les prêts d'études
+Définition
+
+Art. 22 1Les aides peuvent être allouées sous forme de prêts sans intérêts en
+particulier pour:
+a) le temps de formation dépassant la durée maximale d'octroi d'une bourse;
+b) les formations du degré tertiaires subséquentes;
+c) des compléments de formation;
+d) le financement d'une formation dans des cas de rigueur.
+
+Montant maximal
+et exclusion
+
+Art. 23
+
+1
+
+Le Conseil d'Etat fixe un montant maximum pour les prêts.
+
+2
+
+Aucun prêt n'est accordé si le requérant est légalement domicilié hors de
+Suisse, ou si son remboursement futur apparaît improbable ou trop difficile à
+obtenir.
+Art. 24 1Les prêts sont remboursables dès l'achèvement ou l'interruption des
+études.
+2
+
+Le Conseil d'Etat détermine les autres conditions à prévoir pour le
+remboursement.
+3
+
+En cas de décès, d'invalidité ou pour d'autres motifs graves, l'autorité
+compétente peut renoncer à tout ou partie du remboursement du prêt.
+
+CHAPITRE 5
+Procédure
+Autorités
+compétentes et
+procédure
+
+Art. 25 1Le Conseil d'Etat désigne les autorités compétentes pour l'application
+de la présente loi.
+2
+
+La LHaCoPS s'applique notamment à la procédure, à l'instruction et à
+l'échange d'informations.
+Demande
+
+Art. 26 1Chaque demande d'aide à la formation est présentée par écrit à
+l'autorité compétente. Elle est accompagnée de tous les documents requis et
+comporte toutes les indications nécessaires à son examen.
+2
+
+Le renouvellement de l'aide à la formation fait également l'objet d'une
+demande.
+3
+
+La demande du requérant majeur financièrement dépendant de ses parents
+est présumée connue d’eux.
+
+6
+
+418.10
+Plan de versement Art. 27
+
+Le paiement de l'aide à la formation s'effectue en principe par
+acomptes.
+
+Modifications
+ultérieures
+
+Art. 28 1En cas de réduction ou de suppression de l'aide à la formation, un
+délai suffisant est laissé à l'intéressé pour faire valoir son droit d'être entendu.
+2
+
+Il en va de même en cas de non-renouvellement de l'aide à la formation.
+
+Gratuité de la
+procédure
+
+Art. 29 Le traitement des demandes d'aides à la formation et les recours
+interjetés en application de la présente loi sont gratuits; aucun émolument ni
+débours ne sont perçus auprès des requérants et bénéficiaires. Il n'est pas
+alloué de dépens.
+
+Voies de droit
+
+Art. 30 1Les décisions de l'autorité compétente peuvent faire l'objet d'un
+recours, dans un délai de trente jours, auprès du département désigné par le
+Conseil d'Etat, puis, dans le même délai, auprès du Tribunal cantonal.
+2
+
+La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19793).
 
 CHAPITRE 6
-De l'organisation de l'office des bourses
-Office des bourses Art. 3614)
-Département
-compétent
+Obligations du requérant et de l'autorité compétente
+Obligation de
+collaborer
 
-Le Conseil d'Etat organise l'office des bourses.
-
-Art. 3715) 1Le Conseil d'Etat désigne le département compétent au sens des
-articles 9, 11, 14 et 20 de la présente loi.
+Art. 31 1Outre les éléments requis initialement, tout requérant fournit, à
+l'autorité qui le demande, les renseignements nécessaires au traitement de sa
+demande d'aide.
 2
 
-Celui-ci décide de l'attribution des bourses et des prêts qui incombent à l'Etat
-selon les articles 9 et 33 de la présente loi.
-Art. 3816)
-Art. 3917)
-13)
+Il annonce à cette autorité tout changement dans sa situation personnelle et
+familiale, notamment concernant les études, l'état civil, le domicile, la situation
+financière du bénéficiaire et de sa famille.
+3
 
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-15)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-16)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-17)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-14)
+Il fournit également, à la demande de l'autorité compétente, qui en fixe le
+genre, l'étendue et la fréquence, un rapport d'études périodique.
+Devoir de réserve
+et de discrétion
+
+Art. 32 1Les membres des autorités et les personnes chargés de l'application
+de la présente loi sont tenus à un devoir général de réserve et de discrétion.
+2
+
+Ils ne peuvent en particulier divulguer d'informations sur:
+
+a) les constatations faites dans l'exercice de leurs fonctions;
+b) les renseignements fournis par les requérants;
+c) les décisions et mesures prises; et
+d) l'identité des bénéficiaires d'une aide à la formation, que ce soit dans des
+rapports ou des comptes publiés, y compris devant un organe législatif, ou
+lors de séances officielles ouvertes au public.
+3
+
+Demeurent réservées les communications prévues par la loi.
+
+3)
+
+RSN 152.130
 
 7
 
 418.10
 CHAPITRE 7
-Répartition des charges
-Art. 4018)
+Refus, suspension, non renouvellement ou restitution de l'aide à la
+formation et prescription
+Refus, suspension
+ou non
+renouvellement
 
-CHAPITRE 8
-Couverture des charges
-Bourses
+Art. 33 L'aide à la formation peut être refusée, suspendue ou non renouvelée
+notamment dans les cas suivants:
+a) fraude ou erreur dans les renseignements fournis;
+b) non présentation du rapport d'études prévu à l'article 31, alinéa 3, de la
+présente loi;
+c) non inscription aux cours ou fréquentation insuffisante des cours;
+d) retard injustifié dans la présentation aux examens;
+e) erreur de l'autorité compétente en matière d'aides à la formation;
+f) en cas d'échec répété aux mêmes examens;
+g) en cas de rupture du contrat d'apprentissage.
 
-Art. 4119) Le montant total des dépenses liées à l'octroi de bourses d'études
-et de formation est pris en charge par le budget de l'Etat, sous réserve des
-subventions fédérales acquises.
+Restitution
 
-Prêts
-
-Art. 4220) Les prêts accordés par l'Etat en vertu de la présente loi sont
-prélevés sur le fonds pour l'encouragement des études et de la formation
-professionnelle.
-Art. 4321)
-
-CHAPITRE 9
-Dispositions transitoires
-Art. 44
-
-1
-
-Les apprentis:
-
-– qui effectuent leur apprentissage dans une entreprise privée ou publique en
-fréquentant simultanément une école professionnelle;
-– qui poursuivent un apprentissage à plein temps dans une école de métiers
-ou d'arts appliqués dispensant la formation pratique et l'enseignement
-professionnel;
-– qui, avant l'entrée en vigueur de la présente loi, ont été mis au bénéfice de
-subsides particuliers pour les frais de déplacements et de repas en vertu de
-l'article 36 de la loi sur la formation professionnelle, du 23 juin 198122),
-conserveront leur droit à ces subsides jusqu'à la fin de leur formation, en
-application des barèmes en vigueur.
+Art. 34 1Lorsque des prestations ont été touchées indûment, l'autorité
+compétente en matière d'aides à la formation en exige le remboursement dans
+un délai de cinq ans après le dernier versement.
 2
 
-Les élèves de l'Ecole normale qui, avant l'entrée en vigueur de la présente loi,
-ont été mis au bénéfice de subsides particuliers pour les frais de
-déplacements, de repas ou de logement en vertu de l'article 31 de la loi sur la
-formation du personnel enseignant, du 18 décembre 1985 23), conserveront leur
-droit à ces subsides jusqu'à la fin de leur formation, en application des
-barèmes en vigueur.
-3
+Il est renoncé à la restitution en tout ou partie lorsque l'intéressé était de
+bonne foi et que cette mesure le mettrait dans une situation difficile.
 
-Les élèves de l'Ecole d'ingénieurs du canton de Neuchâtel, ETS, Le Locle, qui
-avant l'entrée en vigueur de la présente loi, ont été mis au bénéfice de
-subsides particuliers pour les frais de déplacements, de repas ou de logement
-en vertu de l'article 36 de la loi sur la formation professionnelle, du 23 juin
+TITRE III
+Dispositions financières
+Financement
 
-18)
+Art. 35 1Le montant total des dépenses liées à l'octroi d'aides à la formation
+est pris en charge par le budget de l'Etat.
+2
 
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-20)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-21)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-22)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
-23)
-RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
-19)
+Les subventions fédérales acquises sont réservées.
+
+TITRE IV
+Dispositions d'exécution, transitoire et finales
+Exécution
+
+Art. 36 Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution de
+la présente loi.
+
+Disposition
+transitoire
+
+Art. 37 1L'ancien droit reste applicable à l'octroi d'aides relatives à des
+périodes de formation antérieures à l'entrée en vigueur du nouveau droit.
+2
+
+Les procédures de recours pendantes sont régies par l'ancien droit.
+
+Abrogation
+et modification du
+droit en vigueur
+
+Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 19944),
+est abrogée.
+2
+
+Sont remplacés par le terme "loi sur les aides à la formation", le terme "loi sur
+les bourses" figurant à l'article 2, alinéa 5, de la loi sur le fonds pour la
+formation et le perfectionnement professionnels, du 17 août 19995), et le terme
+"loi sur les bourses d'études et d'apprentissage" aux articles 2, lettre b, 4,
+
+4)
+5)
 
 8
 
+FO 1994 N° 12
+RSN 414.111
+
 418.10
-1981, conserveront leur droit à ces subsides jusqu'à la fin de leur formation, en
-application des barèmes en vigueur.
-
-CHAPITRE 10
-Dispositions finales
-Dispositions
-abrogées
-
-Art. 45 Sont abrogés à partir de l'entrée en vigueur de la présente loi:
-
-Dispositions
-modifiées
-
-Art. 46 Les articles 31 et 32 de la loi sur la formation du personnel
-enseignant, du 18 décembre 198529), sont abrogés et remplacés par les
-dispositions suivantes:
-
-– la loi sur les bourses d'études et d'apprentissage, du 24 février 1969 24);
-– le décret sur le fonds cantonal des apprentissages, du 29 juillet 1896 25),
-dont l'appellation a été modifiée par décision du 24 février 196926) en "fonds
-pour l'encouragement du perfectionnement professionnel";
-– le décret sur le fonds pour l'encouragement des études, du 24 février
-196927);
-– l'article 36 de la loi sur la formation professionnelle, du 23 juin 1981 28).
-
-Art. 3130)
-Art. 3231)
+alinéa 1, et 7 du décret sur le fonds pour l'encouragement des études et de la
+formation professionnelle, du 3 février 19936).
 Entrée en vigueur
 
-Art. 47
+Art. 39
 
 1
 
@@ -646,187 +625,14 @@ La présente loi est soumise au référendum facultatif.
 
 2
 
-Elle entrera en vigueur avec effet au 1 er août 1994.
+Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
+fixe la date de son entrée en vigueur.
 
-3
+Loi promulguée par le Conseil d'Etat en date du 8 avril 2013.
+L'entrée en vigueur est fixée avec effet au 1er juillet 2013.
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+6)
 
-Loi promulguée par le Conseil d'Etat le 30 mars 1994.
-L'entrée en vigueur est fixée avec effet au 1er août 1994.
-
-24)
-
-RLN IV 208
-Abrogé antérieurement
-26)
-Abrogé antérieurement
-27)
-Abrogé antérieurement
-28)
-RSN 414.10
-29)
-RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
-30)
-Texte inséré dans ladite loi
-31)
-Texte inséré dans ladite loi
-25)
+RSN 418.11
 
 9
-
-418.10
-TABLE DES MATIERES
-
-Loi sur les bourses d'études et de formation
-CHAPITRE PREMIER
-Dispositions générales
-But ..................................................................................................
-Nature de l'aide ...............................................................................
-Autres formes d'aide .......................................................................
-CHAPITRE 2
-Des bourses d'études et d'apprentissage
-Section 1
-Définition .......................................................................................
-Section 2
-Des bénéficiaires
-Domicile ..........................................................................................
-Situation financière .........................................................................
-Aptitudes .........................................................................................
-Section 3
-Des bourses cantonales et communales
-Principe ...........................................................................................
-Ecoles reconnues ...........................................................................
-Abrogé ............................................................................................
-Section 4
-De l'information
-Organisation ...................................................................................
-Section 5
-Du montant des bourses
-Barème ...........................................................................................
-Section 6
-De la procédure
-Demande ........................................................................................
-Autorité compétente ........................................................................
-Enquête ..........................................................................................
-Décision ..........................................................................................
-Plan de versement ..........................................................................
-Modifications ...................................................................................
-Examen automatique ......................................................................
-Recours ..........................................................................................
-Section 7
-Des obligations du boursier
-Renseignements initiaux .................................................................
-Avis de changement de situation .....................................................
-Rapport d'études .............................................................................
-Refus de la bourse ou sanction .......................................................
-Section 8
-Des obligations des autorités et des fonctionnaires
-Discrétion ........................................................................................
-
-10
-
-Article
-1
-2
-3
-
-4
-
-5
-6
-7
-
-8
-9
-10
-
-11
-
-12
-
-13
-14
-15
-16
-17
-18
-19
-20
-
-21
-22
-23
-24
-
-25
-
-418.10
-Gratuité ...........................................................................................
-CHAPITRE 3
-Des bourses de perfectionnement
-Principe ...........................................................................................
-Modalités ........................................................................................
-Barème particulier ...........................................................................
-CHAPITRE 4
-Des bourses de reconversion professionnelle
-Principe ...........................................................................................
-Définition .........................................................................................
-Modalités ........................................................................................
-CHAPITRE 5
-Des prêts d'études, d'apprentissage, de perfectionnement et de
-reconversion professionnels
-Bénéficiaires ...................................................................................
-Modalités ........................................................................................
-Remboursement .............................................................................
-CHAPITRE 6
-De l'organisation de l'office des bourses
-Office de bourse ..............................................................................
-Département compétent ..................................................................
-Abrogés ..........................................................................................
-CHAPITRE 7
-Répartition des charges
-Abrogé ............................................................................................
-CHAPITRE 8
-Couverture des charges
-Bourses ...........................................................................................
-Prêts ...............................................................................................
-Abrogé ............................................................................................
-CHAPITRE 9
-Dispositions transitoires
-CHAPITRE 10
-Dispositions finales
-Dispositions abrogées .....................................................................
-Dispositions modifiées ....................................................................
-Entrée en vigueur ............................................................................
-
-26
-
-27
-28
-29
-
-30
-31
-32
-
-33
-34
-35
-
-36
-37
-38, 39
-
-40
-
-41
-42
-43
-44
-
-45
-46
-47
-
-11
