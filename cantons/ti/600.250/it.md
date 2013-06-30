@@ -3,22 +3,23 @@ jurisdiction: "TI"
 number: "600.250"
 title: "Regolamento del controllo cantonale delle finanze"
 lang: "it"
-version: "2012-07-27"
-source: "https://www.lexfind.ch/tolv/101046/it"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/101052/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19704"
 format: "pdf"
 ---
 
-2.5.1.1.2
+600.250
+
 Regolamento
-del controllo cantonale delle finanze (RCCF)
+del controllo cantonale delle finanze
+(RCCF)
 (del 21 dicembre 2004)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 Visto l’art. 36 cpv. 6 della Legge sulla gestione e sul controllo finanziario dello Stato del 20
 gennaio 1986 (LGF) e l’art. 21 cpv. 6 del Regolamento sulla gestione finanziaria dello Stato del 21
-1
-dicembre 2004;
+dicembre 2004;1
 decreta:
 Statuto (art. 36, cpv 1 e 2 LGF)
 1Il Controllo cantonale delle finanze è l’organo specialistico di sorveglianza finanziaria e
@@ -30,8 +31,7 @@ amministrativamente al direttore del Dipartimento delle Istituzioni.
 definire le modalità di programmazione e di conduzione dei controlli, senza specifiche direttive e
 influenze da parte dell’esecutivo o del legislativo.
 Principi di controllo
-2
-(art. 2, 9, 36, 36a e 39 LGF)
+(art. 2, 9, 36, 36a e 39 LGF)2
 1Il Controllo cantonale delle finanze esercita la sorveglianza finanziaria e
 Art. 2
 amministrativa dello Stato assicurando il rispetto dei principi espressi nella legge sulla gestione e
@@ -48,44 +48,34 @@ finanziaria nonché alle norme e direttive specifiche:
 a) applicazioni e relativi ambienti informatici, sia in fase di progettazione (sviluppo), sia in fase di
 esercizio (produzione);
 b) gestione e conservazione dei dati;
-3
-c) sicurezza informatica.
+c) sicurezza informatica.3
 5Per la verifica di conformità alle basi legali e procedurali, come pure alle normative sulla
-4
-protezione dei dati, il Controllo cantonale delle finanze si avvale del suo settore giuridico.
+protezione dei dati, il Controllo cantonale delle finanze si avvale del suo settore giuridico.4
 Modalità d’intervento:
 a. pianificata
-5
-(art. 36a, cpv. 10 LGF)
-1
+(art. 36a, cpv. 10 LGF)5
+1Il Controllo cantonale delle finanze esegue le verifiche secondo un programma
 Art. 3
-Il Controllo cantonale delle finanze esegue le verifiche secondo un programma
 annuale di lavoro. Di principio, su un periodo di quattro anni, viene svolto almeno un controllo di
 tutte le entità secondo le priorità d’intervento stabilite da una precedente analisi dei rischi.
 2Il Controllo cantonale delle finanze trasmette il suo programma di lavoro al Consiglio di Stato
 nonché al Presidente della Commissione della gestione e delle finanze al più tardi entro il 31
 gennaio dell’anno di attività.
-b. non pianificata
-1
-
 Ingresso modificato dal R 16.11.2011; in vigore dal 1.12.2011 - BU 2011, 554.
 Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-3
-Lett. modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-4
-Cpv. introdotto dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-5
-Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+3 Lett. modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+4 Cpv. introdotto dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+5 Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+1
 2
 
 1
 
-6
-
-(art. 36a, cpv 3 e cpv. 4 LGF)
-7
+600.250
+b. non pianificata
+(art. 36a, cpv 3 e cpv. 4 LGF)6
 1Delle verifiche particolari possono essere attribuite al Controllo cantonale delle finanze
-Art. 4
+Art. 47
 dal Consiglio di Stato, dalla Commissione della gestione e delle finanze del Gran Consiglio previa
 informazione al Consiglio di Stato, che ne può completare il mandato. Tali compiti devono tenere conto
 delle risorse a disposizione e dell’attività annuale pianificata.
@@ -132,38 +122,29 @@ finanze informa dapprima l’Autorità cantonale di vigilanza (l’Incaricato ca
 dei dati), la quale fornirà in tempi brevi il suo preavviso; se le verifiche necessitano di un intervento
 immediato o in presenza di divergenze tra l’autorità citata e il Controllo cantonale delle finanze,
 quest’ultimo si rivolgerà direttamente al Consiglio di Stato e, se necessario, al Presidente della
-8
-Commissione della gestione e delle finanze.
+Commissione della gestione e delle finanze.8
 3Il Controllo cantonale delle finanze tiene un registro degli accessi alle diverse raccolte di dati
 personali.
 Collaborazione con altri organi
-9
-di controllo
-
-6
+di controllo9
 
 Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
 Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-8
-Cpv. modificato dal R 17.9.2008; in vigore dal 1.10.2008 - BU 2008, 556.
-9
-Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+8 Cpv. modificato dal R 17.9.2008; in vigore dal 1.10.2008 - BU 2008, 556.
+9 Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+6
 7
 
 2
 
-10
-
-Art. 9
+600.250
+Art. 910
 Previa informazione del Direttore amministrativo del Controllo cantonale delle finanze, se
 l’interesse pubblico lo giustifica e nell’ambito della collaborazione con altri organi di controllo e autorità
 federali, i rapporti o degli estratti possono essere divulgati.
 Mandati esterni
-11
-(art. 36a, cpv. 6 LGF)
-12
-Art. 10
-Il Controllo cantonale delle finanze può ricorrere a specialisti esterni nel quadro dei
+(art. 36a, cpv. 6 LGF)11
+Art. 1012 Il Controllo cantonale delle finanze può ricorrere a specialisti esterni nel quadro dei
 controlli che esigono delle conoscenze particolari. Il Controllo cantonale delle finanze sceglie gli
 specialisti secondo le modalità previste dalla legge sulle commesse pubbliche del 20 febbraio
 2001 e dal relativo regolamento di applicazione.
@@ -204,30 +185,24 @@ regola, con le medesime persone che hanno partecipato alla prima riunione. Lo sc
 è di presentare le constatazioni e le raccomandazioni nonché di discutere le misure correttive
 proposte e le modalità di attuazione previste.
 Processo di revisione
-13
-f) Redazione del rapporto finale
-14
-1Il Controllo cantonale delle finanze elabora in forma scritta il rapporto definitivo,
-Art. 16
+f) Redazione del rapporto finale13
+Art. 1614 1Il Controllo cantonale delle finanze elabora in forma scritta il rapporto definitivo,
 strutturato in funzione degli obiettivi della revisione. Il rapporto è firmato, di regola, da chi ha
 eseguito la verifica congiuntamente al Direttore del Controllo cantonale delle finanze o, in sua
 assenza, all’Aggiunto di Direzione.
 2Di regola e compatibilmente con le esigenze del singolo mandato, il rapporto di revisione non
 presenta riferimenti riconducibili direttamente alle singole persone.
+Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+12 Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+13 Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+14 Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
 10
-
-Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-12
-Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-13
-Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-14
-Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
 11
 
 3
 
+600.250
 Tipo di rapporto:
 a. normale
 1Il rapporto di tipo normale è allestito d’ufficio nell’ambito dei compiti generali assegnati
@@ -240,19 +215,15 @@ c) alla Sezione delle finanze del Dipartimento delle finanze e dell’economia n
 rapporti di valenza finanziaria;
 d) in copia per conoscenza al direttore del Dipartimento delle Istituzioni al quale il Controllo
 cantonale delle finanze è attribuito amministrativamente;
-15
-e) su richiesta, alla segreteria della Commissione della gestione e delle finanze.
+e) su richiesta, alla segreteria della Commissione della gestione e delle finanze.15
 2Il rapporto di tipo normale può essere trasmesso, integralmente o in estratto, alle entità
 suscettibili di essere attivamente interessate dai riscontri in esso contenuti.
 3Nell’ambito dei compiti generali assegnati dalla Legge sulla gestione e sul controllo finanziario
 dello Stato, le verifiche mirate a singole tematiche della gestione contabile sono presentate in
 specifici rapporti di controllo e sono trattati come i rapporti di revisione di tipo normale.
 Tipo di rapporto:
-16
-b. speciale
-17
-1Il rapporto di tipo speciale è allestito su mandato legislativo oppure su mandato
-Art. 18
+b. speciale16
+Art. 1817 1Il rapporto di tipo speciale è allestito su mandato legislativo oppure su mandato
 specifico del Consiglio di Stato o della Commissione della gestione e delle finanze.
 2Esso è trasmesso ai destinatari designati dal mandante e ai servizi interessati dalla revisione,
 fatto salve eventuali disposizioni delle autorità giudiziarie.
@@ -279,39 +250,31 @@ assicura la completezza degli atti della revisione, sia in forma cartacea, sia i
 alla conclusione della revisione, procede alla trasmissione completa della documentazione alla
 segreteria del Controllo cantonale delle finanze per l’archiviazione centralizzata definitiva.
 Applicazione delle raccomandazioni
-18
-(art. 41, cpv. 2 e 3 LGF)
-19
-1
-Art. 21
-Il Controllo cantonale delle finanze propone alle entità verificate l’adozione di
+(art. 41, cpv. 2 e 3 LGF)18
+Art. 2119 1Il Controllo cantonale delle finanze propone alle entità verificate l’adozione di
 opportuni provvedimenti di miglioramento del controllo interno e della gestione finanziaria.
 2Le prese di posizione dell’entità verificata relative a ogni singola osservazione sono presentate al
-Controllo cantonale delle finanze, in forma scritta e cartacea, entro due mesi dalla data del
-rapporto, e inviate in copia per conoscenza a tutti i destinatari del rapporto. Per i servizi
-15
-
+Controllo cantonale delle finanze, in forma scritta, entro due mesi dalla data del rapporto, e inviate
+in copia per conoscenza a tutti i destinatari del rapporto. Per i servizi dell’Amministrazione
 Lett. introdotta dal R 16.11.2011; in vigore dal 1.12.2011 - BU 2011, 554.
 Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-17
-Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361; precedente modifica: BU
+17 Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361; precedente modifica: BU
 2011, 554.
-18
-Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-19
-Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+18 Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+19 Art. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+15
 16
 
 4
 
-dell’Amministrazione cantonale le risposte devono essere firmate anche dal Direttore di divisione
-cui il servizio è subordinato.
+600.250
+cantonale le risposte devono essere firmate anche dal Direttore di divisione cui il servizio è
+subordinato o dal Segretario generale.20
 3Sulla base delle osservazioni da parte dell’entità revisionata, il Controllo cantonale delle finanze
 registra le varie pendenze di revisione, le cui attuazioni sono periodicamente verificate e/o
 accertate durante la successiva revisione e presentate nel relativo rapporto di revisione.
 Rapporto attività Controllo cantonale delle finanze
-20
-(art. 36a, cpv. 10 LGF)
+(art. 36a, cpv. 10 LGF)21
 Art. 22
 Il Controllo cantonale delle finanze trasmette al Consiglio di Stato e alla Commissione
 della gestione e delle finanze il suo rapporto d’attività, redatto semestrale, contenente:
@@ -334,22 +297,18 @@ organo di revisione esterno.
 2Il mandato deve essere affidato ad un professionista del ramo fiduciario.
 3Il rapporto di revisione è indirizzato al Direttore amministrativo del Controllo cantonale delle
 finanze che lo trasmette al Consiglio di Stato, nonché al Direttore del Controllo cantonale delle
-21
-finanze che a sua volta ne trasmette una copia alla Commissione della gestione e delle finanze.
+finanze che a sua volta ne trasmette una copia alla Commissione della gestione e delle finanze.22
 Disposizione finale
 Art. 24
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-22
-esecutivi ed entra immediatamente in vigore.
-
+esecutivi ed entra immediatamente in vigore.23
 Pubblicato nel BU 2005, 8.
 
-20
-
+Cpv. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 302.
 Nota marginale modificata dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-Cpv. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
-22
-Entrata in vigore: 4 gennaio 2005 - BU 2005, 1.
+22 Cpv. modificato dal R 22.5.2012; in vigore dal 27.7.2012 - BU 2012, 361.
+23 Entrata in vigore: 4 gennaio 2005 - BU 2005, 1.
+20
 21
 
 5
