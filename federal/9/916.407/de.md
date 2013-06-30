@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Verordnung vom 10. November 2004 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20120101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Entsorgung von tierischen Nebenprodukten
 
 916.407
 
-vom 10. November 2004 (Stand am 1. Januar 2012)
+vom 10. November 2004 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 53 Absatz 1 und 62 Absatz 3 des Tierseuchengesetzes
@@ -80,40 +80,21 @@ Landwirtschaft
 2 Für Tiere der Rindergattung muss bei der Meldung der Schlachtung die Meldung
 
 der Geburt in der Tierverkehrsdatenbank registriert sein.
-3 Für Tiere der Rindergattung muss bei der Meldung der Schlachtung die Tier-
+3 Für Tiere der Rindergattung muss bei der Meldung der Schlachtung der Tierge-
 
-geschichte lückenlos in der Tierverkehrsdatenbank registriert sein. Die Tiergeschichte beinhaltet je Betrieb, in dem sich das Tier befunden hat:
-a.
-
-die Identifikationsnummer des Betriebes;
-
-b.
-
-die Betriebsadresse;
-
-c.
-
-die Art der Tierhaltung;
-
-d.
-
-die Meldung der Geburt
-
-e.
-
-die Zugangs- und Abgangsdaten.
-
+schichtenstatus nach Artikel 3 Absatz 1bis der TVD-Verordnung vom 26. Oktober
+20117 «OK» oder «provisorisch OK» sein.8
 4 Die Beiträge an die Schlachtbetriebe werden nur ausgerichtet, wenn die tierischen
 
 Nebenprodukte von Tieren der Rinder-, Schaf-, Ziegen- und Schweinegattung in
 Entsorgungsbetrieben entsorgt und die Anforderungen nach Artikel 36 Absatz 2
-VTNP7 erfüllt worden sind.8
-Art. 39
+VTNP9 erfüllt worden sind.10
+Art. 311
 
 Auszahlung und Verrechnung der Beiträge
 
 Die Betreiberin der Tierverkehrsdatenbank erstellt eine Abrechnung und zahlt die
-Beiträge aus. Sie kann diese mit den Gebühren, welche die Betriebe nach der Verordnung vom 16. Juni 200610 über die Gebühren für den Tierverkehr schulden,
+Beiträge aus. Sie kann diese mit den Gebühren, welche die Betriebe nach der Verordnung vom 16. Juni 200612 über die Gebühren für den Tierverkehr schulden,
 verrechnen.
 Art. 4
 
@@ -124,19 +105,35 @@ Rechtsmittel
 desamt für Landwirtschaft eine Verfügung verlangen.
 2 Die Verfügung unterliegt der Beschwerde nach den allgemeinen Bestimmungen
 
-über die Bundesrechtspflege.11
-3 …12
+über die Bundesrechtspflege.13
+3 …14
+
+Art. 5
+
+Übergangsbestimmungen
+
+1 Für Tiere der Rindergattung, die vor dem 1. Dezember 1999 geboren wurden, ist
+
+die Meldung der Geburt nach Artikel 2 Absatz 2 nicht erforderlich.
+2 Für Tiere der Rindergattung, die vor dem 1. April 2004 geboren wurden, ist die
+
+Tiergeschichte nach Artikel 2 Absatz 3 nicht erforderlich.
 
 7
 8
 9
 10
 11
-
 12
+13
+
+14
 
 2
 
+SR 916.404.1
+Fassung gemäss Ziff. II der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1753).
 SR 916.441.22
 Fassung gemäss Anhang 8 Ziff. II 5 der V vom 25. Mai 2011 über die Entsorgung von
 tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
@@ -151,19 +148,9 @@ Aufgehoben durch Ziff. II 103 der V vom 8. Nov. 2006 über die Anpassung von Bun
 Ausrichtung von Beiträgen an die Kosten der
 Entsorgung von tierischen Nebenprodukten
 
-Art. 5
+Art. 6
 
 916.407
-
-Übergangsbestimmungen
-
-1 Für Tiere der Rindergattung, die vor dem 1. Dezember 1999 geboren wurden, ist
-
-die Meldung der Geburt nach Artikel 2 Absatz 2 nicht erforderlich.
-2 Für Tiere der Rindergattung, die vor dem 1. April 2004 geboren wurden, ist die
-
-Tiergeschichte nach Artikel 2 Absatz 3 nicht erforderlich.
-Art. 6
 
 Inkrafttreten
 
