@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Loi fédérale du 18 juin 2004 sur le partenariat enregistré entre personnes du même sexe (Loi sur le partenariat, LPart)"
 short: "LPart"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20130101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ du même sexe
 211.231
 
 (Loi sur le partenariat, LPart)
-du 18 juin 2004 (Etat le 1er janvier 2013)
+du 18 juin 2004 (Etat le 1er juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 38, al. 2, 112, al. 1, 113, al. 1, 119, al. 2, 121, al. 1, 122, al. 1, 123, al. 1,
@@ -110,29 +110,35 @@ Art. 6
 
 Examen
 
-1 L’office de l’état civil compétent vérifie que les conditions sont remplies et qu’il
+1 L’office de l’état civil compétent vérifie que les conditions auxquelles est subor-
 
-n’existe pas de motifs d’empêchement.
+donné l’enregistrement sont remplies et qu’il n’existe pas de motif d’empêchement
+ni aucun élément permettant de conclure que la demande d’enregistrement n’est
+manifestement pas l’expression de la libre volonté des partenaires.5
 2 L’officier de l’état civil refuse son concours lorsque l’un des partenaires ne veut
 
 manifestement pas mener une vie commune, mais éluder les dispositions sur
-l’admission et le séjour des étrangers.5
+l’admission et le séjour des étrangers.6
 3 Dans les cas visés à l’al. 2, il entend les partenaires et peut demander des rensei-
 
-gnements auprès d’autres autorités ou de tiers.6
+gnements auprès d’autres autorités ou de tiers.7
 4 L’office de l’état civil communique à l’autorité compétente l’identité des partenai-
 
-res qui n’ont pas établi la légalité de leur séjour en Suisse. 7
-
+res qui n’ont pas établi la légalité de leur séjour en Suisse. 8
 4
 5
+
 6
 7
+8
 
 2
 
 Introduit par le ch. II 2 de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour
 irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
+Nouvelle teneur selon le ch. I 4 de la LF du 15 juin 2012 concernant les mesures de lutte
+contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035;
+FF 2011 2045).
 Introduit par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
 Introduit par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur
@@ -178,14 +184,19 @@ b.
 
 le partenariat a été enregistré en violation de l’art. 4;
 
-c.8
+c.9
 
 l’un des partenaires ne veut pas mener une vie commune, mais éluder les
-dispositions sur l’admission et le séjour des étrangers.
+dispositions sur l’admission et le séjour des étrangers;
 
+d.10 le partenariat a été enregistré en violation de la libre volonté d’un des partenaires;
+e.11 l’un des partenaires est mineur, à moins que l’intérêt supérieur de ce dernier
+ne commande de maintenir le partenariat enregistré.
 2 Pendant la durée du partenariat enregistré, l’autorité compétente du domicile des
 
-partenaires intente d’office l’action en annulation.
+partenaires intente d’office l’action en annulation. Dans la mesure où cela est compatible avec leurs attributions, les autorités fédérales ou cantonales informent
+l’autorité compétente pour intenter action lorsqu’elles ont des raisons de croire
+qu’un partenariat enregistré est entaché d’un vice entraînant la nullité.12
 Art. 10
 
 Causes relatives
@@ -193,6 +204,27 @@ Causes relatives
 1 Chacun des partenaires peut demander l’annulation du partenariat enregistré auprès
 
 du juge pour vice du consentement.
+9
+10
+11
+12
+
+Introduite par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+Introduite par le ch. I 4 de la LF du 15 juin 2012 concernant les mesures de lutte contre
+les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
+Introduite par le ch. I 4 de la LF du 15 juin 2012 concernant les mesures de lutte contre
+les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
+Phrase introduite par le ch. I 4 de la LF du 15 juin 2012 concernant les mesures de lutte
+contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035;
+FF 2011 2045).
+
+3
+
+211.231
+
+Dispositions complémentaires et d’exécution du CC
+
 2 Le demandeur doit intenter l’action en annulation dans les six mois à compter du
 
 jour où il a découvert le vice du consentement, mais en tout cas dans les cinq ans qui
@@ -210,17 +242,6 @@ l’annulation.
 
 tions sur la dissolution judiciaire du partenariat enregistré s’appliquent par analogie.
 
-8
-
-Introduite par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-
-3
-
-211.231
-
-Dispositions complémentaires et d’exécution du CC
-
 Chapitre 3
 Section 1
 
@@ -232,7 +253,7 @@ Art. 12
 Assistance et respect
 
 Les partenaires se doivent l’un à l’autre assistance et respect.
-Art. 12a9
+Art. 12a13
 
 Nom
 
@@ -257,7 +278,19 @@ l’introduction de la requête.
 
 communauté, le juge peut prescrire à ses débiteurs d’opérer tout ou partie de leurs
 paiements entre les mains de l’autre.
+
+13
+
+4
+
+Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis
+le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+
+Loi sur le partenariat
+
 Art. 14
+
+211.231
 
 Logement commun
 
@@ -279,20 +312,9 @@ pendant la vie commune.
 
 a.
 
-9
-
-4
-
 lorsqu’il y a été autorisé par son partenaire ou par le juge; ou
 
-Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis
-le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
-
-Loi sur le partenariat
-
 b.
-
-211.231
 
 lorsque l’affaire ne souffre aucun retard et que son partenaire est empêché de
 donner son consentement par la maladie, l’absence ou d’autres causes analogues.
@@ -337,6 +359,13 @@ règle l’utilisation du logement et du mobilier de ménage.
 3 La requête peut aussi être formée par l’un des partenaires lorsque l’autre refuse la
 
 vie commune sans y être fondé.
+
+5
+
+211.231
+
+Dispositions complémentaires et d’exécution du CC
+
 4 Lorsque des faits nouveaux le commandent, le juge, à la requête de l’un des parte-
 
 naires, ordonne des modifications ou lève les mesures prises.
@@ -359,13 +388,6 @@ Preuve
 1 Quiconque allègue qu’un bien appartient à l’un ou à l’autre des partenaires est tenu
 
 d’en établir la preuve.
-
-5
-
-211.231
-
-Dispositions complémentaires et d’exécution du CC
-
 2 A défaut de preuve, le bien est présumé appartenir en copropriété aux deux parte-
 
 naires.
@@ -408,7 +430,13 @@ celles-ci l’expose à des difficultés graves, il peut solliciter des délais 
 pour autant qu’ils puissent raisonnablement être imposés au partenaire créancier.
 2 Il doit être astreint à fournir des sûretés si les circonstances l’exigent.
 
+6
+
+Loi sur le partenariat
+
 Art. 24
+
+211.231
 
 Attribution d’un bien en copropriété
 
@@ -423,17 +451,7 @@ Convention sur les biens
 
 le cas de la dissolution du partenariat enregistré. Ils peuvent notamment convenir
 que les biens seront partagés selon les règles du régime de la participation aux
-acquêts (art. 196 à 219 du code civil, CC10).
-10
-
-6
-
-RS 210
-
-Loi sur le partenariat
-
-211.231
-
+acquêts (art. 196 à 219 du code civil, CC14).
 2 La convention ne peut porter atteinte à la réserve des descendants de l’un ou l’autre
 
 des partenaires.
@@ -463,13 +481,25 @@ droits des parents sont garantis dans tous les cas.
 2 En cas de suspension de la vie commune ou en cas de dissolution du partenariat
 
 enregistré, un partenaire peut se voir accorder par l’autorité tutélaire le droit d’entretenir des relations personnelles avec l’enfant de l’autre partenaire en vertu de
-l’art. 274a CC11.
+l’art. 274a CC15.
 Art. 28
 
 Adoption et procréation médicalement assistée
 
 Les personnes liées par un partenariat enregistré ne sont pas autorisées à adopter un
 enfant ni à recourir à la procréation médicalement assistée.
+
+14
+15
+
+RS 210
+RS 210
+
+7
+
+211.231
+
+Dispositions complémentaires et d’exécution du CC
 
 Chapitre 4
 Section 1
@@ -488,17 +518,6 @@ mûre réflexion et de leur plein gré et qu’une convention sur les effets de 
 2 Si ces conditions sont réalisées, le juge prononce la dissolution du partenariat
 
 enregistré.
-
-11
-
-RS 210
-
-7
-
-211.231
-
-Dispositions complémentaires et d’exécution du CC
-
 3 Les partenaires peuvent demander au juge par requête commune qu’il règle, dans
 
 le jugement qui prononce la dissolution, les effets de la dissolution sur lesquels
@@ -514,7 +533,7 @@ Section 2
 
 Effets
 
-Art. 30a12
+Art. 30a16
 
 Nom
 
@@ -543,15 +562,8 @@ autant que cette décision puisse raisonnablement être imposée à l’autre pa
 
 partenaire qui n’est plus locataire répond solidairement du loyer jusqu’à
 l’expiration du bail ou jusqu’au terme de congé prévu par le contrat ou la loi, mais
-dans tous les cas pour deux ans au plus. Lorsque sa responsabilité a été engagée pour
-le paiement du loyer, il peut compenser le montant versé avec la contribution
-d’entretien due à son partenaire, par acomptes limités au montant du loyer mensuel.
 
-3 Aux conditions de l’al. 1, le juge peut attribuer à l’un des partenaires un droit
-
-d’habitation de durée limitée sur le logement commun qui appartient à l’autre partenaire, moyennant une indemnité équitable ou une déduction équitable de la contribution d’entretien. Lorsque des faits nouveaux importants l’exigent, le droit d’habitation est restreint ou supprimé.
-
-12
+16
 
 8
 
@@ -560,9 +572,15 @@ le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
 
 Loi sur le partenariat
 
-Art. 33
-
 211.231
+
+dans tous les cas pour deux ans au plus. Lorsque sa responsabilité a été engagée pour
+le paiement du loyer, il peut compenser le montant versé avec la contribution
+d’entretien due à son partenaire, par acomptes limités au montant du loyer mensuel.
+3 Aux conditions de l’al. 1, le juge peut attribuer à l’un des partenaires un droit
+
+d’habitation de durée limitée sur le logement commun qui appartient à l’autre partenaire, moyennant une indemnité équitable ou une déduction équitable de la contribution d’entretien. Lorsque des faits nouveaux importants l’exigent, le droit d’habitation est restreint ou supprimé.
+Art. 33
 
 Prévoyance professionnelle
 
@@ -588,15 +606,10 @@ outre, un partenaire peut demander une contribution d’entretien équitable
 lorsqu’il tombe dans le dénuement en raison de la dissolution du partenariat enregistré et que le versement de la contribution peut être raisonnablement imposé à son
 ex-partenaire, compte tenu des circonstances.
 
-4 Au demeurant, les art. 125, al. 3, et 126 à 132 CC13 concernant l’entretien après le
+4 Au demeurant, les art. 125, al. 3, et 126 à 132 CC17 concernant l’entretien après le
 
 divorce sont applicables par analogie.
-
-Section 3
-
-…
-
-Art. 3514
+Art. 3518
 
 Chapitre 5
 
@@ -607,27 +620,25 @@ Art. 36
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 37
 
-Coordination avec la modification d’autres actes législatifs
-
-…15
-
-13
-14
-15
+17
+18
 
 RS 210
 Abrogé par le ch. II 4 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011
 (RO 2010 1739; FF 2006 6841).
-Les disp. de coordination peuvent être consultées au RO 2005 5685.
 
 9
 
 211.231
-Art. 37a16
+Art. 37
 
 Dispositions complémentaires et d’exécution du CC
+
+Coordination avec la modification d’autres actes législatifs
+
+…19
+Art. 37a20
 
 Disposition transitoire relative à la modification du
 30 septembre 2011
@@ -644,13 +655,15 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200717
+Date de l’entrée en vigueur: 1er janvier 200721
 
-16
-17
+19
+20
+21
 
 10
 
+Les disp. de coordination peuvent être consultées au RO 2005 5685.
 Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis
 le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
 ACF du 9 déc. 2005
@@ -662,9 +675,9 @@ Annexe
 (art. 36)
 
 Modification du droit en vigueur
-…18
+…22
 
-18
+22
 
 Les mod. peuvent être consultées au RO 2005 5685.
 
