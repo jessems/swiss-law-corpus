@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/169_169_169"
 title: "Verordnung vom 18. Dezember 1995 über die Anteile der Kantone an den Abgeltungen und Finanzhilfen im Regionalverkehr (KAV)"
 short: "KAV"
 lang: "de"
-version: "2011-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20111211/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20111211-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,30 +17,28 @@ und Finanzhilfen im Regionalverkehr
 742.101.2
 
 (KAV)
-vom 18. Dezember 1995 (Stand am 11. Dezember 2011)
+vom 18. Dezember 1995 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 57 und 97 des Eisenbahngesetzes vom 20. Dezember 19571
-(EBG),
-auf die Artikel 33 und 63 des Personenbeförderungsgesetzes vom 20. März 20092
-(PBG)
-und auf Artikel 18a des Seilbahngesetzes vom 23. Juni 20063,4
+gestützt auf die Artikel 57 Absatz 2 und 97 des Eisenbahngesetzes
+vom 20. Dezember 19571 (EBG)
+und die Artikel 30 Absätze 2 und 3 sowie 63 Absatz 1 des Personenbeförderungsgesetzes vom 20. März 20092 (PBG),3
 verordnet:
-Art. 15
+Art. 14
 
 Gegenstand
 
 Diese Verordnung legt fest, welche Anteile die Kantone an die Abgeltung der durch
 Bund und Kantone gemeinsam bestellten Angebote im regionalen Personenverkehr
 und an die Finanzierung der Eisenbahn- und Seilbahn-Infrastruktur des Regionalverkehrs leisten müssen.
-Art. 26
+Art. 25
 
 Berechnung des Kantonsanteils
 
 Der Kantonsanteil ist das Produkt aus der Kantonsbeteiligung und dem kantonalen
 Anteil an einer Linie oder Strecke nach interkantonalem Verteiler, ausgedrückt in
 Prozenten und gerundet auf eine Stelle nach dem Komma.
-Art. 37
+Art. 36
 
 Berechnung der Kantonsbeteiligung
 
@@ -49,23 +47,22 @@ Berechnung der Kantonsbeteiligung
 regionalen Personenverkehr (A) und an der Finanzierung der Infrastruktur des Regionalverkehrs (I) wird, unter Berücksichtigung der strukturellen Voraussetzungen,
 nach folgender Formel berechnet, wobei das Resultat auf ganze Prozent gerundet
 wird:
+
 AS 1996 169
 1
 SR 742.101
 2
 SR 745.1
 3
-SR 743.01
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1641).
 4
 Fassung gemäss Ziff. I 3 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 5
-Fassung gemäss Ziff. I 3 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
-in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-6
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 11. Dez. 2011
 (AS 2011 5261).
-7
+6
 Fassung gemäss Ziff. I 3 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
@@ -75,7 +72,7 @@ in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
 Eisenbahnen
 
-a.8 Kantonsbeteiligung (A) = MSI(A)3 × 0.525425 + 0.2
+a.7 Kantonsbeteiligung (A) = MSI(A)3 × 0.525425 + 0.2
 b.
 
 Kantonsbeteiligung (I) = MSI(I)4 × 0.733 + 0.15
@@ -84,14 +81,14 @@ MSI = Masszahl-Strukturindices nach Artikel 6 Absatz 2.
 2 Die Kantonsbeteiligungen werden mindestens alle vier Jahre neu berechnet. Sie
 
 sind im Anhang zu dieser Verordnung aufgeführt.
-Art. 49
+Art. 48
 
 Maximale jährliche Abweichung vom Bundesanteil
 
 Der jährliche Bundesanteil an der Abgeltung der gemeinsam bestellten Angebote im
-regionalen Personenverkehr kann höchstens 5 Prozent vom Bundesanteil nach
-Artikel 33 Absatz 1 PBG abweichen.
-Art. 510
+regionalen Personenverkehr kann höchstens 5 Prozentpunkte vom Bundesanteil nach
+Artikel 30 Absatz 1 PBG abweichen.
+Art. 59
 
 Strukturelle Voraussetzungen
 
@@ -116,9 +113,9 @@ SI(I) = 0.3 × IBD + 0.7× IBL
 IBD = Index der Bevölkerungsdichte, ausgedrückt als Kehrwert für einen Kanton im Verhältnis zum schweizerischen Durchschnitt, wobei die Bevölkerungsdichte dem Quotienten der Bevölkerungszahl gemäss Volkszählung und der produktiven Fläche entspricht.
 IBL
 
+7
 8
 9
-10
 
 2
 
@@ -130,8 +127,8 @@ gelten.
 
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 11. Dez. 2011
 (AS 2011 5261).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 11. Dez. 2011
-(AS 2011 5261).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1641).
 Fassung gemäss Ziff. I 3 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
@@ -148,7 +145,7 @@ MSI(A) = {600 % – SI(A)} / 600 %;
 
 b.
 
-MSI(I) = {665 % – SI(I)} / 665 %.11
+MSI(I) = {665 % – SI(I)} / 665 %.10
 
 Art. 7
 
@@ -156,7 +153,7 @@ Berechnung des Interkantonalen Verteilers
 
 1 Berührt eine Linie oder Strecke das Gebiet mehrerer Kantone, so legen die Kan-
 
-tone für die Aufteilung der Kosten einen Verteilschlüssel fest.12
+tone für die Aufteilung der Kosten einen Verteilschlüssel fest.11
 2 Können sich die Kantone nicht auf einen interkantonalen Verteilschlüssel einigen,
 
 so legt ihn das Bundesamt für Verkehr fest. Dabei berücksichtigt es:
@@ -167,7 +164,7 @@ Verkehrsbedienung der Stationen;
 
 b.
 
-bei der Finanzierung der Infrastruktur des Regionalverkehrs die Streckenlänge auf Kantonsgebiet und die Anzahl der Stationen.13
+bei der Finanzierung der Infrastruktur des Regionalverkehrs die Streckenlänge auf Kantonsgebiet und die Anzahl der Stationen.12
 
 3 Die Verkehrsbedienung der Stationen entspricht der Anzahl der fahrplanmässigen
 
@@ -178,7 +175,7 @@ Kantons dienen. Die Verteilung erfolgt in Vierteln.
 4 Linienlängen und Streckenlängen werden ab Kantonsgrenze gemessen. Linien- und
 
 Streckenabschnitte ohne Station, die dem betreffenden Kanton dient, werden nicht
-mitgerechnet.14
+mitgerechnet.13
 5 Sind die ungedeckten Kosten nur von mehreren Linien zusammen bekannt, so
 
 werden die ungedeckten Kosten im Verhältnis der Kurskilometer aufgeteilt.
@@ -186,19 +183,19 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 3. März 197515 über den Vollzug von Artikel 60 des Eisenbahngesetzes wird aufgehoben.
+Die Verordnung vom 3. März 197514 über den Vollzug von Artikel 60 des Eisenbahngesetzes wird aufgehoben.
 Art. 9
 
 Übergangsbestimmungen
 
 1 Die Schlüssel gemäss dieser Verordnung werden erstmals angewendet auf:
 
-11
+10
 
+11
 12
 13
 14
-15
 
 Fassung gemäss Ziff. I 11 der V vom 7. Nov. 2007 über die Neugestaltung des
 Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft
@@ -223,7 +220,7 @@ Angebotsvereinbarungen für das Fahrplanjahr 1998/99;
 
 b.
 
-Investitionsvereinbarungen, deren Antrag nach Artikel 19 Absatz 2 des Subventionsgesetzes vom 5. Oktober 199016 nach dem 1. Januar 1996 unterbreitet wird.
+Investitionsvereinbarungen, deren Antrag nach Artikel 19 Absatz 2 des Subventionsgesetzes vom 5. Oktober 199015 nach dem 1. Januar 1996 unterbreitet wird.
 
 2 Für Angebotsvereinbarungen beziehungsweise Abgeltungen für die Zeit zwischen
 
@@ -235,7 +232,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-16
+15
 
 4
 
@@ -245,10 +242,10 @@ SR 616.1
 
 Anteile der Kantone an die Abgeltungen und Finanzhilfen im Regionalverkehr
 
-Anhang17
+Anhang16
 (Art. 3 Abs. 2)
 
-Kantonsbeteiligungen18
+Kantonsbeteiligungen17
 (in Prozent)
 Kanton
 
@@ -286,8 +283,8 @@ NE
 GE
 JU
 
+16
 17
-18
 
 66
 45
