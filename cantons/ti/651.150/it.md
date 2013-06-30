@@ -1,106 +1,107 @@
 ---
 jurisdiction: "TI"
 number: "651.150"
-title: "Regolamento per l'esecuzione della legge federale sulla tassa d'esenzione dall'obbligo militare"
+title: "Regolamento per l’esecuzione della legge federale sulla tassa d’esenzione dall’obbligo militare"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/112285/it"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/112289/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20823"
 format: "pdf"
 ---
 
-1.5.3.1
+651.150
+
 Regolamento
-per l'esecuzione della legge federale sulla tassa
-d'esenzione dall'obbligo militare
-(del 17 giugno 1997)
+per l’esecuzione della legge federale sulla tassa d’esenzione
+dall’obbligo militare
+(del 25 giugno 2013)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-in applicazione dell'art. 22 cpv. 4, della legge federale 12 giugno 1959 sulla tassa d'esenzione
-dall'obbligo militare e vista l'ordinanza federale d'esecuzione del 30 agosto 1995;
-richiamato l'art. 323 della legge tributaria del 21 giugno 1994,
+in applicazione dell’art. 22 cpv. 4 della legge federale 12 giugno 1959 sulla tassa d’esenzione
+dall’obbligo militare del 12 giugno 1959 e vista l’ordinanza sulla tassa d’esenzione dall’obbligo
+militare del 30 agosto 1995;
+richiamato l’art. 323 della legge tributaria del 21 giugno 1994,
 decreta:
-Autorità di vigilanza
+Autorità cantonale della tassa
 Art. 1
-Il Dipartimento delle finanze e dell'economia, per il tramite della Divisione delle
-contribuzioni, esercita la vigilanza sull'applicazione della legge federale sulla tassa d'esenzione
-dall'obbligo militare.
-Amministrazione cantonale della tassa d'esenzione
-1
+La Divisione delle contribuzioni è designata quale autorità cantonale della tassa
+d’esenzione dall’obbligo militare.
+Autorità di accertamento e tassazione ordinaria
 Art. 2
-L’Ufficio cantonale della tassa militare è competente per la tassazione e l’incasso della
-tassa d’esenzione dell’obbligo militare. In quest’ultimo caso si avvale della collaborazione
-dell’Ufficio esazione e condoni.
-Commissione di ricorso
+L’Ispettorato fiscale, per il tramite del Servizio della tassa militare, è l’autorità
+competente per tutte le decisioni di accertamento e di tassazione ordinaria in materia di tassa
+d’esenzione dall’obbligo militare, come pure per le decisioni di rimborso della tassa a seguito di
+ricupero del servizio obbligatorio.
+Autorità di riscossione e garanzia
+1L’Ufficio esazione e condoni è l’autorità competente per la riscossione e la garanzia
 Art. 3
-La Camera di diritto tributario del Tribunale di Appello è designata quale istanza di
-ricorso.
-Assistenza fra Autorità
-1La Divisione delle contribuzioni comunica all'Ufficio della tassa militare per ogni
+della tassa d’esenzione dall’obbligo militare e per l’esazione delle relative multe. Esso è inoltre
+competente per decidere in merito alla restituzione delle tasse pagate per errore.
+2L’Ufficio esazione e condoni è competente inoltre per chiedere il blocco dei documenti ai sensi
+dell’art. 49 cpv. 2 dell’ordinanza sulla tassa d’esenzione dall’obbligo militare del 30 agosto 1995
+(OTEO). L’istanza va presentata al Pretore del domicilio dell’assoggettato secondo la procedura
+sommaria di cui agli articoli 248 e seguenti del Codice di diritto processuale civile svizzero del 19
+dicembre 2008. La decisione del Pretore è impugnabile con ricorso alla Commissione di ricorso.
+L’articolo 31 della legge federale sulla tassa d’esenzione dall’obbligo militare (LTEO) è applicabile
+per analogia.
+Autorità di condono
+1L’Ufficio esazione e condoni è l’autorità competente per statuire sulle istanze di
 Art. 4
-persona assoggettata alla tassa d'esenzione dall'obbligo militare i seguenti dati:
-a) i dati dell'imposta federale diretta necessari ai fini della decisione di tassazione. Qualora i dati
-dell'imposta federale diretta non fossero disponibili, saranno comunicati i corrispondenti dati
-relativi all'imposta cantonale;
-b) i risultati delle decisioni di revisione relative all’imposta federale diretta o all’imposta
-2
-cantonale;
-c) le decisioni ed il risultato delle procedure di ricupero d'imposta concernenti l'imposta federale
-diretta o l'imposta cantonale.
-2La Divisione delle contribuzioni autorizza l'Ufficio della tassa militare a consultare gli incarti fiscali
-concernenti gli assoggettati alla tassa d'esenzione e permette l'accesso a tutti i dati utili per la
-tassazione e per il relativo incasso.
-Tassa di diffida
-3
+condono della tassa d’esenzione dall’obbligo militare.
+2La domanda di condono va presentata per iscritto all’autorità di condono, corredata dai mezzi di
+prova necessari e convenientemente motivata. Per un medesimo periodo fiscale può essere
+presentata una sola domanda di condono.
+3Contro la decisione di condono è data facoltà di reclamo entro 30 giorni all’autorità di condono. È
+applicabile per analogia l’articolo 30 LTEO.
+4Contro la decisione su reclamo è data facoltà di ricorso alla Camera di diritto tributario del
+Tribunale di appello che statuisce come istanza unica (art. 52 cpv. 2 OTEO). L’articolo 31
+capoversi 1-2bis LTEO è applicabile per analogia.
+Autorità per l’azione e il giudizio penale
+1L’Ufficio delle procedure speciali e il Ministero pubblico cantonale sono le autorità
 Art. 5
-Per la diffida è riscossa una tassa di fr. 30.--.
-Dilazione e condono
+competenti per il perseguimento penale ai sensi della legislazione in materia di tassa d’esenzione
+dall’obbligo militare. L’Ufficio delle procedure speciali è inoltre competente per il giudizio penale
+amministrativo dei reati, ai sensi della legislazione federale in materia di tassa d’esenzione
+dall’obbligo militare, nei casi in cui non sono adempiute le condizioni per infliggere una pena
+privativa della libertà.
+2Le autorità competenti per statuire sulle azioni del Ministero pubblico cantonale e sulla richiesta di
+una decisione giudiziaria (art. 44 cpv. 4 LTEO) sono regolate dal Codice di diritto processuale
+penale svizzero del 5 ottobre 2007 e dalla legge sull’organizzazione giudiziaria del 10 maggio
+2006.
+1
+
+651.150
+
+Autorità per l’esazione complementare
+della tassa sottratta
 Art. 6
-L'Ufficio della tassa militare è competente per concedere dilazioni e condoni relativi alla
-tassa ed alle relative spese.
-Azione penale
+L’Ufficio delle procedure speciali è l’autorità competente per le decisioni di tassazione
+relative all’esazione complementare della tassa non riscossa, rimborsata o condonata a torto.
+Commissione di ricorso
 Art. 7
-Il Ministero pubblico cantonale è designato quale autorità competente per l'azione
-penale ordinaria a norma dell'art. 44 cpv. 2 della legge. Nel caso di richiesta di decisione giudiziaria
-nei confronti di una decisione amministrativa penale (art. 44, cpv. 4 della legge), la competenza
-spetta:
-a) alle assise correzionali nei casi di frode (art. 40 della legge) quando la multa pronunciata è
-superiore a fr. 2000.--;
-1
-
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 343.
-Lett. modificata dal R 22.10.2002; in vigore dal 1.1.2003 - BU 2002, 349.
-3
-Art. reintrodotto dal R 31.08.2004; in vigore dal 1.1.2005 - BU 2004, 323; precedente abrogazione: BU
-2003, 343.
-2
-
-serie II/97
-
-1
-
-1
-
-0
-
-R
-
-b)
-
-al Pretore negli altri casi di frode, nonché in tutti i casi di contravvenzione (artt. 41 e 43 della
-legge).
-
+La Camera di diritto tributario del Tribunale di appello è designata quale commissione
+di ricorso per tutte le decisioni a questa impugnabili delle autorità menzionate agli articoli 2, 3 e 6.
+Assistenza fra Autorità fiscali
+1Gli uffici della Divisione delle contribuzioni incaricati dell’esecuzione delle leggi
+Art. 8
+cantonali e federali sulle imposte dirette prestano assistenza alle autorità incaricate
+dell’esecuzione della legislazione federale in materia di tassa d’esenzione dall’obbligo militare
+comunicando a queste i dati necessari per l’adempimento dei loro compiti.
+2Le autorità incaricate dell’esecuzione della legislazione federale in materia di tassa d’esenzione
+dall’obbligo militare si prestano vicendevolmente assistenza comunicandosi i dati necessari per
+l’espletamento delle loro funzioni menzionate agli articoli 1-6.
+Autorità competente per le certificazioni sulla crescita in giudicato delle decisioni
+Art. 9
+Ogni autorità incaricata dell’esecuzione della LTEO e della OTEO è competente a
+certificare la crescita in giudicato delle proprie decisioni. Per le decisioni oggetto di una procedura
+esecutiva la certificazione è rilasciata dall’Ufficio esazione e condoni.
 Disposizioni finali
 1Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-Art. 8
-del Cantone ed entra in vigore con effetto retroattivo al 1° gennaio 1997.
-2È abrogato il regolamento per l'esecuzione della legge federale sulla tassa militare del 2 febbraio
-1978.
+Art. 10
+ed entra in vigore con effetto al 1° luglio 2013.
+2È abrogato il regolamento per l’esecuzione della legge federale sulla tassa d’esenzione
+dall’obbligo militare del 17 giugno 1997.
 
-Pubblicato nel BU 1997, 296.
-
-serie II/97
-
-2
+Pubblicato nel BU 2013, 294.
 
 2
