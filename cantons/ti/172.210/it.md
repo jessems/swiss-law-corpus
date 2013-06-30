@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.210"
 title: "Regolamento sull’organizzazione del Consiglio di Stato e dell’Amministrazione"
 lang: "it"
-version: "2001-05-04"
-source: "https://www.lexfind.ch/tolv/128098/it"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/128101/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22844"
 format: "pdf"
 ---
@@ -69,8 +69,6 @@ pubblici o privati degni di particolare protezione.
 Capitolo II
 I membri del Consiglio di Stato
 
-1
-
 Direttori di Dipartimento
 1Ciascun membro del Consiglio di Stato dirige un Dipartimento.
 Art. 5
@@ -131,8 +129,6 @@ Capitolo IV
 Sedute e decisioni
 Convocazione
 
-2
-
 1Il Consiglio di Stato si riunisce secondo un calendario periodico preventivamente
 Art. 12
 stabilito ed ogni qualvolta gli affari lo richiedano.
@@ -181,8 +177,9 @@ l’adozione di decisioni per via di circolazione degli atti, per telefono, per 
 video conferenza.
 2Le decisioni prese con procedura straordinaria sono equiparate a quelle adottate in procedura
 ordinaria.
-3Rimangono riservate le decisioni adottate in stato di necessità conformemente alla legge per lo
-stato di necessità del 15 aprile 1996.
+3Rimangono riservate le decisioni adottate in stato di necessità conformemente alla legge sulla
+1
+protezione della popolazione del 26 febbraio 2007.
 c) Modalità di voto
 1Per ogni decisione del Consiglio di Stato occorre la maggioranza assoluta dei suoi
 Art. 18
@@ -192,13 +189,15 @@ ancora di parità, il voto del Presidente prevale.
 2Per ogni revoca, sospensione o modifica di atti individuali e concreti occorre il voto concorde di
 almeno quattro membri.
 Protocollo
+
+1
+
+Cpv. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 298.
+
 1Tutte le decisioni del Consiglio di Stato sono consegnate a protocollo, firmato dal
 Art. 19
 Presidente e dal Cancelliere dello Stato. Il protocollo contiene la data, il nome del Presidente,
 quello degli altri Consiglieri di Stato presenti e l’indicazione delle decisioni prese.
-
-3
-
 2Ogni membro del Consiglio di Stato può far iscrivere la sua opinione divergente.
 
 Firma
@@ -248,36 +247,32 @@ quella esterna.
 Capitolo VI
 L’Amministrazione cantonale
 I Dipartimenti
-1Il Consiglio di Stato, mediante decreti esecutivi, organizza ed esercita l’attività per
+2
+1Il Consiglio di Stato organizza ed esercita l’attività per mezzo dei Dipartimenti e della
 Art. 25
-mezzo dei Dipartimenti e della sua Cancelleria.
+sua Cancelleria.
 2I Dipartimenti comprendono:
 a) la direzione;
-b) i collaboratori personali e di staff;
-c) il coordinatore del Dipartimento con compiti di staff;
-d) le divisioni, articolate in unità amministrative (sezioni, uffici).
+b) i collaboratori personali;
+2
+
+Art. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 298.
+
+c) il segretario generale e/o il coordinatore del Dipartimento;
+d) le divisioni e altre ripartizioni, articolate in unità amministrative (sezioni, uffici).
+3La struttura dei Dipartimenti e della Cancelleria dello Stato è definita nell’allegato.
 I Direttori dei Dipartimenti
 Art. 26
 Il Direttore del Dipartimento esercita in particolare le seguenti funzioni:
-
-4
-
-a)
-b)
-c)
-d)
-e)
-
-la fissazione periodica di compiti e obiettivi del Dipartimento e delle divisioni, verificandone
+a) la fissazione periodica di compiti e obiettivi del Dipartimento e delle divisioni, verificandone
 l’attuazione;
-la direzione del Dipartimento, la presa di decisioni ed il coordinamento dell’attività delle unità
+b) la direzione del Dipartimento, la presa di decisioni ed il coordinamento dell’attività delle unità
 amministrative a lui immediatamente subordinate;
-l’informazione costante del Consiglio di Stato circa gli oggetti dipartimentali importanti e la
+c) l’informazione costante del Consiglio di Stato circa gli oggetti dipartimentali importanti e la
 preparazione delle decisioni che competono al Consiglio di Stato;
-la supervisione della preparazione e l’osservanza del preventivo dei centri di responsabilità
+d) la supervisione della preparazione e l’osservanza del preventivo dei centri di responsabilità
 budgetaria del Dipartimento;
-la periodica verifica ed adeguamento dell’organizzazione del Dipartimento.
-
+e) la periodica verifica ed adeguamento dell’organizzazione del Dipartimento.
 La collaborazione interdipartimentale
 1Il Consiglio di Stato si avvale del Gruppo di coordinamento per assicurare la
 Art. 27
@@ -300,13 +295,11 @@ E’ abrogato il regolamento del Consiglio di Stato del 22 marzo 1855.
 Entrata in vigore
 Art. 30
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-1
+3
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2001, 106.
 
-1
+3
 
 Entrata in vigore: 4 maggio 2001 - BU 2001, 105.
-
-5
