@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "981"
 title: "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/57130/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/57132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10817"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über das Gastgewerbe, den Handel
 mit alkoholischen Getränken und die Fasnacht
 (Gastgewerbeverordnung)
-vom 30. Januar 1998* (Stand 1. Januar 2013)
+vom 30. Januar 1998* (Stand 1. Juli 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997 1,
@@ -104,10 +104,9 @@ Die Prüfungskommission entscheidet, ob in den einzelnen Fächern schriftlich od
 mündlich geprüft wird.
 3
 
-3
-
 Die Prüfungen sind nicht öffentlich und werden in deutscher Sprache abgenommen.
 
+3
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurden die Bezeichnungen «Volkswirtschaftsdepartement» bzw. «Wirtschaftsdepartement»
 durch «Justiz- und Sicherheitsdepartement» ersetzt.
@@ -277,8 +276,8 @@ Künstliche Belüftung
 Ständig nutzbare Wirtschaftsräume und Küchen müssen über branchenübliche mechanische Ventilationsanlagen verfügen. Nebenräume, die nicht ausreichend natürlich belüftet werden können, sind mechanisch zu entlüften.
 2
 
-Die Frischluftmenge in Wirtschaftsräumen hat pro Person und Stunde 30–40 m3 zu
-betragen.
+Die Frischluftmenge in Wirtschaftsräumen hat pro Quadratmeter Bodenfläche und
+Stunde 20–40 m3 zu betragen. 7
 3
 
 Ausnahmen sind für Verpflegungsstände im Freien gemäss § 6 Absatz 1d des Gesetzes
@@ -327,10 +326,10 @@ räumlich-technischen Vorschriften anwendbar, soweit deren Befolgung technisch m
 Rechtsverweis
 
 Für die räumlich-technischen Voraussetzungen gelten im übrigen die Bestimmungen des
-kantonalen Planungs- und Baugesetzes 7.
+kantonalen Planungs- und Baugesetzes 8.
 7
 
-SRL Nr. 735
+Fassung gemäss Änderung vom 4. Juni 2013, in Kraft seit dem 1. Juli 2013 (G 2013 273).
 
 6
 
@@ -351,13 +350,13 @@ Werden Nebenräume (Kücheneinrichtungen, Lagerräume, Personalräume usw.) von
 mehreren Betrieben gemeinsam benützt, sind der Luzerner Polizei entsprechende
 schriftliche Vereinbarungen vorzulegen.
 
-§ 20 8
+§ 20 9
 
 Dauernde Ausnahmen von der Schliessungszeit
 
 Dauernde Ausnahmen von der Schliessungszeit gemäss § 25 Absatz 1 des Gesetzes liegen vor, wenn jährlich mehr als 52 Verlängerungen bewilligt werden.
 
-§ 21 9
+§ 21 10
 
 Regelmässige Tanz- und Tanzdarbietungsbetriebe
 
@@ -370,6 +369,33 @@ Verpflegungsstände
 Als Verpflegungsstände im Sinn von § 6 Absatz 1d des Gesetzes gelten Betriebe mit einem beschränkten Sortiment und einer nutzbaren Wirtschaftsfläche von höchstens
 25 m2.
 
+§ 22a 11
+
+Gästekontrolle
+
+1
+
+Die Meldescheine der Gästekontrolle sind durch die Beherbergungsbetriebe während
+fünf Jahren aufzubewahren.
+2
+
+Sie sind der Luzerner Polizei auf Verlangen zur Verfügung zu stellen.
+
+8
+
+SRL Nr. 735
+Fassung gemäss Änderung vom 8. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 80).
+Fassung gemäss Änderung vom 8. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 80).
+11
+Eingefügt durch Änderung vom 4. Juni 2013, in Kraft seit dem 1. Juli 2013 (G 2013 273).
+9
+
+10
+
+Nr. 981
+
+7
+
 V. Bestimmungen über die Fasnacht
 § 23
 
@@ -380,6 +406,7 @@ Durchführung fasnächtlicher Anlässe
 Fasnächtliches Treiben und Anlässe mit Maskentragen sind an den allgemeinen Fasnachtstagen, an der Alten Fasnacht und in Ortschaften mit einem Fasnachtsumzug am
 Umzugstag gestattet.
 2
+
 Zunftmeisterabholungen und ähnliche Anlässe mit Maskentragen dürfen von Zünften
 oder anderen Fasnachtsorganisationen in der Zeit vom 2. Januar bis Güdisdienstag
 durchgeführt werden.
@@ -387,16 +414,6 @@ durchgeführt werden.
 
 Fasnachtsumzüge dürfen in der Zeit vom 2. Januar bis Güdisdienstag durchgeführt
 werden.
-8
-9
-
-Fassung gemäss Änderung vom 8. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 80).
-Fassung gemäss Änderung vom 8. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 80).
-
-Nr. 981
-
-7
-
 4
 
 Maskenbälle dürfen vom 2. Januar bis Güdisdienstag und an der Alten Fasnacht durchgeführt werden.
@@ -404,11 +421,12 @@ Maskenbälle dürfen vom 2. Januar bis Güdisdienstag und an der Alten Fasnacht 
 § 24
 
 Bewilligungspflicht
-Fasnachtsumzüge, die ausserhalb der Zeit vom Schmutzigen Donnerstag bis Güdisdienstag durchgeführt werden, sind bewilligungspflichtig. Die Bewilligung darf nur mit
-Zustimmung der örtlichen Gemeinde und der zuständigen Polizeiorgane erteilt werden.
-Die Bewilligung ist gebührenfrei. 10
+
 1
 
+Fasnachtsumzüge, die ausserhalb der Zeit vom Schmutzigen Donnerstag bis Güdisdienstag durchgeführt werden, sind bewilligungspflichtig. Die Bewilligung darf nur mit
+Zustimmung der örtlichen Gemeinde und der zuständigen Polizeiorgane erteilt werden.
+Die Bewilligung ist gebührenfrei. 12
 2
 
 Für fasnächtliche Anlässe gemäss § 23 Absätze 1–4 ist eine Bewilligung im Sinn von
@@ -423,11 +441,21 @@ Gesuchseingaben
 1
 
 Baugesuche für neue gastgewerbliche Betriebe oder für Umbauten und Erweiterungen
-sind der zuständigen Gemeinde zur Weiterleitung an die Luzerner Polizei einzureichen. 11
+sind der zuständigen Gemeinde zur Weiterleitung an die Luzerner Polizei einzureichen. 13
 2
-
 Gesuche um Erteilung einer Bewilligung gemäss § 6 Absätze 1a–d und 2 sowie § 25
 Absatz 1 des Gesetzes sind vor Betriebsaufnahme der Luzerner Polizei einzureichen.
+
+12
+13
+
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+8
+
+Nr. 981
+
 3
 Gesuche um Erteilung einer Bewilligung für Einzelanlässe gemäss § 6 Absatz 1e des
 Gesetzes und um Erteilung einer Bewilligung für frühere Öffnungszeiten gemäss § 24
@@ -439,21 +467,9 @@ Alle weiteren Gesuche, einschliesslich Gesuche um Bewilligung besonderer Schlies
 § 26
 
 Gesuchsbeilagen
-
 Dem Gesuch für die Führung eines gastgewerblichen Betriebs oder eines Getränkehandelbetriebs sind beizulegen:
 a. Handlungsfähigkeitszeugnis,
 b. Strafregisterauszug,
-
-10
-11
-
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-
-8
-
-Nr. 981
-
 c. soweit notwendig der Nachweis der gastgewerblichen Kenntnisse gemäss § 11 Absatz 1 des Gesetzes,
 d. bei Gerantenverhältnissen die schriftliche Bestätigung, dass der Betrieb vom Gesuchsteller oder der Gesuchstellerin persönlich geführt wird.
 
@@ -465,18 +481,30 @@ Vernehmlassungen
 
 Gesuche um Erteilung einer Bewilligung für Einzelanlässe gemäss § 6 Absatz 1e des
 Gesetzes werden in der Regel der zuständigen Gemeinde und der Gebäudeversicherung
-Luzern 12 zur Stellungnahme unterbreitet. 13
-2
+Luzern 14 zur Stellungnahme unterbreitet. 15
 
+2
 Gesuche um Erteilung einer Bewilligung für Neu- und Umbauten gastgewerblicher Betriebe werden in der Regel dem kantonalen Lebensmittelinspektorat zur Stellungnahme
 unterbreitet.
 3
-
 Gesuche um Bewilligung einer dauernden Ausnahme von der Schliessungszeit gemäss
-§ 25 Absatz 1 des Gesetzes sind der Gemeinde zur Vernehmlassung zu unterbreiten. 14
+§ 25 Absatz 1 des Gesetzes sind der Gemeinde zur Vernehmlassung zu unterbreiten. 16
 
-VII. Testkäufe 15
-§ 27a 16
+14
+
+Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde
+die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
+15
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+16
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+
+Nr. 981
+
+9
+
+VII. Testkäufe 17
+§ 27a 18
 
 Vorbereitung und Durchführung von Testkäufen
 
@@ -490,37 +518,23 @@ Nach der Durchführung von Testkäufen werden die betroffenen Betriebe über das
 
 VIII. Übergangs- und Schlussbestimmungen
 § 28
+
 Amtsdauer der bisherigen Wirteprüfungskommission
+
 Die nach bisherigem Recht gewählte Wirteprüfungskommission bleibt für die Abnahme
 allfälliger Nachprüfungen, die nach bisherigem Recht zu absolvieren sind, bis Ende
 1998 im Amt.
-12
-
-Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde
-die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
-13
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-14
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-15
-Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
-16
-Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
-
-Nr. 981
 
 § 29
 
-9
 Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
-a. Vollzugsverordnung zum Wirtschaftsgesetz vom 30. Dezember 1974 17,
-b. Reglement über die Wirteprüfungen vom 28. Dezember 1981 18,
-c. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 1987 19.
+a. Vollzugsverordnung zum Wirtschaftsgesetz vom 30. Dezember 1974 19,
+b. Reglement über die Wirteprüfungen vom 28. Dezember 1981 20,
+c. Verordnung zum Gesetz über das Tanzen und die Fasnacht vom 26. Mai 1987 21.
 
 § 30
-
 Inkrafttreten
 Die Verordnung tritt am 15. Februar 1998 in Kraft. Sie ist zu veröffentlichen.
 
@@ -528,11 +542,14 @@ Luzern, 30. Januar 1998
 Im Namen des Regierungsrates
 Der Schultheiss: Paul Huber
 Der Staatsschreiber: Viktor Baumeler
-
 17
+
+Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
+Eingefügt durch Änderung vom 25. August 2009, in Kraft seit dem 1. September 2009 (G 2009 271).
+VXIII 973 (SRL Nr. 981)
+20
+G 1982 12 (SRL Nr. 982)
+21
+G 1987 151 (SRL Nr. 995)
 18
 19
-
-VXIII 973 (SRL Nr. 981)
-G 1982 12 (SRL Nr. 982)
-G 1987 151 (SRL Nr. 995)
