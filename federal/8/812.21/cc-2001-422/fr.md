@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh)"
 short: "LPTh"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20130101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments et les dispositifs médicaux
 812.21
 
 (Loi sur les produits thérapeutiques, LPTh)
-du 15 décembre 2000 (Etat le 1er janvier 2013)
+du 15 décembre 2000 (Etat le 1er juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 118, al. 2, de la Constitution1,
@@ -1977,6 +1977,10 @@ Forme juridique et statut
 Art. 68
 1 La Confédération gère l’institut avec le concours des cantons.
 2 L’institut est un établissement de droit public, doté de la personnalité juridique.
+3 Il est autonome dans son organisation et sa gestion; il s’autofinance et tient une
+
+comptabilité propre.
+4 Il peut faire appel à des particuliers pour accomplir certaines tâches.
 
 27
 
@@ -1984,10 +1988,6 @@ Art. 68
 
 Substances thérapeutiques
 
-3 Il est autonome dans son organisation et sa gestion; il s’autofinance et tient une
-
-comptabilité propre.
-4 Il peut faire appel à des particuliers pour accomplir certaines tâches.
 5 Il peut instituer des commissions consultatives et mandater des experts.
 
 Section 2
@@ -2051,6 +2051,9 @@ Les cantons peuvent proposer la nomination de trois membres au plus. L’art. 6a
 al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération25 s’applique
 par analogie aux honoraires et aux autres conditions contractuelles convenues avec
 les membres du conseil de l’institut.26
+3 Le Conseil fédéral nomme le directeur après avoir entendu le conseil de l’institut et
+désigne l’organe de révision.
+
 25
 26
 
@@ -2064,12 +2067,9 @@ Confédération, en vigueur depuis le 1er fév. 2004 (RO 2004 297; FF 2002 6972 
 
 Médicaments et les dispositifs médicaux
 
-812.21
-
-3 Le Conseil fédéral nomme le directeur après avoir entendu le conseil de l’institut et
-désigne l’organe de révision.
-
 Art. 72
+
+812.21
 
 Conseil de l’institut
 
@@ -2179,14 +2179,11 @@ l’autonomie nécessaire à l’institut pour accomplir ses tâches. L’art. 6
 la loi du 24 mars 2000 sur le personnel de la Confédération28 s’applique par analogie
 au salaire et aux autres conditions contractuelles convenues avec les cadres directeurs de l’institut et les autres membres du personnel qui sont rémunérés de manière
 comparable.29
-Art. 76
+Art. 7630
 
 Caisse de pensions
 
-1 Le personnel est assuré à la Caisse fédérale de pensions.
-2 L’institut peut, avec l’accord du Conseil fédéral, gérer sa propre caisse de pensions
-
-ou s’affilier à d’autres institutions de prévoyance.
+Le personnel de l’institut est assuré à la Caisse fédérale de pensions.
 
 Section 5
 
@@ -2225,9 +2222,12 @@ Comptes
 
 L’institut établit son budget et tient ses comptes indépendamment de ceux de la
 Confédération.
+
 27
 28
 29
+
+30
 
 30
 
@@ -2237,6 +2237,8 @@ Phrase introduite par le ch. I 4 de la LF du 20 juin 2003 sur la rémunération 
 d’autres conditions contractuelles convenues avec les cadres du plus haut niveau
 hiérarchique et les membres des organes dirigeants des entreprises et établissements de la
 Confédération, en vigueur depuis le 1er fév. 2004 (RO 2004 297; FF 2002 6972 6990).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1493; FF 2011 6171).
 
 Médicaments et les dispositifs médicaux
 
@@ -2259,7 +2261,7 @@ Art. 80
 Responsabilité
 
 L’institut répond de ses engagements. Pour le surplus, l’art. 19 de la loi du 14 mars
-1958 sur la responsabilité30 est applicable.
+1958 sur la responsabilité31 est applicable.
 Art. 81
 
 Exonération d’impôts
@@ -2310,7 +2312,7 @@ qui ne sont pas expressément attribuées à la Confédération.
 
 duits thérapeutiques.
 
-30
+31
 
 RS 170.32
 
@@ -2326,20 +2328,20 @@ Procédure administrative et voies de droit
 
 Art. 84
 
-…31
+…32
 
 1 A moins que la présente loi n’en dispose autrement, la procédure administrative et
 
-les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative32, par la loi du 17 juin 2005 sur le Tribunal administratif fédéral33
-et par la loi du 17 juin 2005 sur le Tribunal fédéral34.35
+les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative33, par la loi du 17 juin 2005 sur le Tribunal administratif fédéral34
+et par la loi du 17 juin 2005 sur le Tribunal fédéral35.36
 2 L’institut est habilité à utiliser les voies de recours du droit cantonal et du droit
 
-fédéral contre les décisions rendues par les autorités cantonales et le Tribunal administratif fédéral en application de la présente loi et de ses dispositions d’exécution.36
-Art. 8537
+fédéral contre les décisions rendues par les autorités cantonales et le Tribunal administratif fédéral en application de la présente loi et de ses dispositions d’exécution.37
+Art. 8538
 
 Chapitre 8
 
-Dispositions pénales38
+Dispositions pénales39
 
 Art. 86
 
@@ -2347,24 +2349,24 @@ Délits
 
 1 Est passible de l’emprisonnement ou d’une amende de 200 000 francs au plus, à
 
-moins qu’il n’ait commis une infraction plus grave au sens du code pénal39 ou de la
-loi du 3 octobre 1951 sur les stupéfiants40, quiconque met intentionnellement en
+moins qu’il n’ait commis une infraction plus grave au sens du code pénal40 ou de la
+loi du 3 octobre 1951 sur les stupéfiants41, quiconque met intentionnellement en
 danger la santé d’êtres humains du fait qu’il:
 
-31
 32
 33
 34
 35
-
 36
 
 37
-38
 
+38
 39
+
 40
 41
+42
 
 32
 
@@ -2381,7 +2383,7 @@ d’autres dispositions de la présente loi;
 
 c.
 
-remet des produits thérapeutiques41 sans y être habilité;
+remet des produits thérapeutiques42 sans y être habilité;
 Abrogé par le ch. 89 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 172.021
@@ -2458,7 +2460,7 @@ collaborer;
 e.
 
 enfreint l’obligation de garder le secret, à moins qu’il y ait infraction aux
-art. 162, 320 ou 321 du code pénal42;
+art. 162, 320 ou 321 du code pénal43;
 
 f.
 
@@ -2478,7 +2480,7 @@ l’emprisonnement de six mois au plus et une amende de 100 000 francs au plus.
 
 condamnation.
 
-42
+43
 
 RS 311.0
 
@@ -2491,7 +2493,7 @@ Substances thérapeutiques
 
 Application d’autres dispositions pénales
 
-Les dispositions pénales de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce43 s’appliquent aux faux, aux constatations fausses, à l’obtention
+Les dispositions pénales de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce44 s’appliquent aux faux, aux constatations fausses, à l’obtention
 frauduleuse de constatations fausses, à l’utilisation d’attestations fausses ou inexactes, à l’établissement non autorisé de déclarations de conformité, à l’apposition et à
 l’utilisation non autorisées de signes de conformité ainsi qu’aux avantages patrimoniaux acquis de façon illicite au sens des art. 23 à 29 de ladite loi.
 Art. 89
@@ -2499,7 +2501,7 @@ Art. 89
 Droit pénal administratif
 
 Les art. 6 et 7 (infractions commises dans une entreprise) de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif44 s’appliquent également à la poursuite
+22 mars 1974 sur le droit pénal administratif45 s’appliquent également à la poursuite
 pénale cantonale.
 Art. 90
 
@@ -2508,7 +2510,7 @@ Poursuite pénale
 1 La poursuite pénale dans le domaine d’exécution de la Confédération est assurée
 
 par l’institut, conformément aux dispositions de la loi fédérale du 22 mars 1974 sur
-le droit pénal administratif45.
+le droit pénal administratif46.
 2 La poursuite pénale dans le domaine d’exécution des cantons relève de la compé-
 
 tence de ceux-ci.
@@ -2542,9 +2544,9 @@ Département fédéral de l’intérieur.
 2 Le Département fédéral de l’intérieur procède à la première nomination des autres
 
 membres de la direction. Leur nomination sera confirmée par le conseil de l’institut
-43
 44
 45
+46
 
 34
 
@@ -2593,7 +2595,7 @@ en vigueur de la présente loi.
 2 Les autorisations cantonales de médicaments sont valables jusqu’au 31 décembre
 
 2013; les médicaments peuvent être autorisés par l’institut dans les deux ans suivant
-l’échéance du délai transitoire.46 Sont réservés:
+l’échéance du délai transitoire.47 Sont réservés:
 a.
 
 la révocation d’une autorisation par le canton;
@@ -2608,7 +2610,7 @@ n’étaient soumis à une telle autorisation ni par le droit cantonal ni par le
 délai d’une année à compter de la date de l’entrée en vigueur de la présente loi. Ces
 médicaments peuvent continuer d’être mis sur le marché jusqu’à ce que l’institut ait
 pris une décision.
-46
+47
 
 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 4873; FF 2007 2245).
@@ -2632,7 +2634,7 @@ caments (art. 24 et 25) doivent cesser d’en remettre dans le délai de sept an
 possèdent une formation appropriée suffisante.
 7 Les mesures administratives prises par l’institut et visées à l’art. 66 sont réservées.
 
-Art. 95a47
+Art. 95a48
 
 Disposition transitoire de la modification du 13 juin 2008
 
@@ -2648,11 +2650,11 @@ Art. 96
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:48 1er janv. 2002
+Date de l’entrée en vigueur:49 1er janv. 2002
 art. 71 et 72: 1er oct. 2001
 
-47
 48
+49
 
 36
 
@@ -2667,13 +2669,13 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-La loi du 6 octobre 1989 sur la pharmacopée49 est abrogée.
+La loi du 6 octobre 1989 sur la pharmacopée50 est abrogée.
 II
 Le droit en vigueur est modifié comme suit:
-... 50
+... 51
 
-49
 50
+51
 
 [RO 1990 570]
 Les modifications peuvent être consultées au RO 2001 2790.
