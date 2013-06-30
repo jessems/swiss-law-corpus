@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Legge federale del 22 giugno 2007 concernente l'Autorità federale di vigilanza sui mercati finanziari (Legge sulla vigilanza dei mercati finanziari, LFINMA)"
 short: "LFINMA"
 lang: "it"
-version: "2012-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20121220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20121220-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sui mercati finanziari
 956.1
 
 (Legge sulla vigilanza dei mercati finanziari, LFINMA1)
-del 22 giugno 2007 (Stato 20 dicembre 2012)
+del 22 giugno 2007 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 e 98 della Costituzione federale2;
@@ -344,22 +344,30 @@ Art. 12
 Ufficio di revisione
 
 Il Controllo federale delle finanze è l’ufficio di revisione esterno e informa il consiglio di amministrazione e il Consiglio federale sul risultato delle sue verifiche.
-Art. 13
+Art. 1313
 
 Personale
 
 1 La FINMA assume il suo personale conformemente al diritto pubblico.
-2 Il
+2 L’articolo 6a della legge del 24 marzo 200014 sul personale federale si applica per
 
-consiglio d’amministrazione disciplina il rapporto d’impiego mediante ordinanza, fatta salva l’approvazione del Consiglio federale. L’ordinanza regola in
-particolare la retribuzione, le prestazioni accessorie, il tempo di lavoro, l’obbligo di
-fedeltà e la disdetta.
-
-3 L’articolo 6a della legge del 24 marzo 200013 sul personale federale è applicabile
-per analogia.
-4 La previdenza professionale del personale è disciplinata dalla legislazione sulla
+analogia.
+3 La previdenza professionale del personale è disciplinata dalla legislazione sulla
 
 Cassa pensioni della Confederazione.
+4 Il consiglio d’amministrazione disciplina mediante ordinanza:
+
+a.
+
+il rapporto di lavoro del personale, in particolare la retribuzione, le prestazioni accessorie, il tempo di lavoro, l’obbligo di fedeltà e la disdetta;
+
+b.
+
+la composizione, la procedura di nomina e l’organizzazione dell’organo
+paritetico della cassa di previdenza della FINMA.
+
+5 Esso sottopone per approvazione l’ordinanza al Consiglio federale.
+
 Art. 14
 
 Segreto d’ufficio
@@ -387,9 +395,12 @@ Finanziamento
 
 zioni di servizi. Inoltre, per ambito di vigilanza, riscuote ogni anno dagli assoggettati
 alla vigilanza una tassa di vigilanza per i costi non coperti dagli emolumenti.
-
+2 La tassa di vigilanza è calcolata in funzione dei seguenti criteri:
 13
+14
 
+Nuovo testo giusta il n. 4 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
 RS 172.220.1
 
 5
@@ -398,29 +409,27 @@ RS 172.220.1
 
 Vigilanza dei mercati finanziari
 
-2 La tassa di vigilanza è calcolata in funzione dei seguenti criteri:
-
 a.
 
-per gli assoggettati alla vigilanza in virtù della legge dell’8 novembre 193414
-sulle banche, della legge del 24 marzo 199515 sulle borse e della legge del
-25 giugno 193016 sulle obbligazioni fondiarie sono determinanti la somma di
+per gli assoggettati alla vigilanza in virtù della legge dell’8 novembre 193415
+sulle banche, della legge del 24 marzo 199516 sulle borse e della legge del
+25 giugno 193017 sulle obbligazioni fondiarie sono determinanti la somma di
 bilancio e il volume dei valori trattati;
 
 b.
 
-per gli assoggettati alla vigilanza in virtù della legge del 23 giugno 200617
+per gli assoggettati alla vigilanza in virtù della legge del 23 giugno 200618
 sugli investimenti collettivi sono determinanti l’entità del patrimonio gestito,
 il reddito lordo e le dimensioni aziendali;
 
 c.
 
-per un’impresa di assicurazione ai sensi della legge del 17 dicembre 200418
+per un’impresa di assicurazione ai sensi della legge del 17 dicembre 200419
 sulla sorveglianza degli assicuratori è determinante la sua quota di partecipazione al volume complessivo di premi incassati da tutte le imprese di assicurazione; per gli intermediari d’assicurazioni ai sensi dell’articolo 43 capoverso 1 della legge del 17 dicembre 2004 sulla sorveglianza degli assicuratori sono determinanti il loro numero e loro dimensioni aziendali;
 
 d.
 
-per gli organismi di autodisciplina ai sensi della legge del 10 ottobre 199719
+per gli organismi di autodisciplina ai sensi della legge del 10 ottobre 199720
 sul riciclaggio di denaro sono determinanti il reddito lordo e il numero di
 membri; per gli intermediari finanziari direttamente sottoposti alla FINMA
 ai sensi dell’articolo 2 capoverso 3 della legge del 10 ottobre 1997 sul riciclaggio di denaro sono determinanti il reddito lordo e le dimensioni aziendali;
@@ -452,13 +461,19 @@ Art. 16
 Riserve
 
 Per svolgere la sua attività di vigilanza la FINMA costituisce entro un congruo termine riserve in volume pari al suo preventivo annuale.
+Art. 17
 
-14
+Tesoreria
+
+1 L’Amministrazione federale delle finanze gestisce le liquidità della FINMA nel
+
+quadro della sua tesoreria centrale.
 15
 16
 17
 18
 19
+20
 
 6
 
@@ -473,13 +488,6 @@ RS 955.0
 
 Legge
 
-Art. 17
-
-Tesoreria
-
-1 L’Amministrazione federale delle finanze gestisce le liquidità della FINMA nel
-
-quadro della sua tesoreria centrale.
 2 Per garantirne la disponibilità di pagamento, essa concede alla FINMA mutui alle
 
 condizioni di mercato.
@@ -506,9 +514,9 @@ Responsabilità
 1 Fatto salvo il capoverso 2, la responsabilità della FINMA, dei suoi organi, del suo
 
 personale e delle persone da essa incaricate è disciplinata dalla legge del 14 marzo
-195820 sulla responsabilità. La responsabilità delle società di audit impiegate in base
+195821 sulla responsabilità. La responsabilità delle società di audit impiegate in base
 al diritto privato è retta dalle disposizioni del diritto della società anonima (art. 752–
-760 del Codice delle obbligazioni21).22
+760 del Codice delle obbligazioni22).23
 2 La FINMA e le persone da essa incaricate sono responsabili soltanto se:
 
 a.
@@ -528,9 +536,9 @@ Esenzione fiscale
 Comuni.
 2 È fatta salva la legislazione federale in materia di:
 
-20
 21
 22
+23
 
 a.
 
@@ -644,7 +652,7 @@ Condizioni di abilitazione
 
 a.
 
-è sottoposta a vigilanza conformemente alla legge del 16 dicembre 200523
+è sottoposta a vigilanza conformemente alla legge del 16 dicembre 200524
 sui revisori;
 
 b.
@@ -682,7 +690,7 @@ supremo della persona sottoposta a vigilanza e alla FINMA.
 
 golarità, la società di audit impartisce alla persona sottoposta a vigilanza un congruo
 termine per il ripristino della situazione conforme. In caso di inosservanza del termine, ne informa la FINMA.
-23
+24
 
 RS 221.302
 
@@ -784,7 +792,7 @@ disposizioni legali in materia di vigilanza.
 essere soltanto con un dispendio sproporzionato, la FINMA può effettuare una
 stima.
 4 Il diritto di confisca si prescrive in sette anni.
-5 La confisca penale ai sensi degli articoli 70–72 del Codice penale24 ha il primato
+5 La confisca penale ai sensi degli articoli 70–72 del Codice penale25 ha il primato
 
 sulla confisca di cui alla presente disposizione.
 6 I valori patrimoniali confiscati sono devoluti alla Confederazione, sempreché non
@@ -811,7 +819,7 @@ all’adempimento dei suoi compiti.
 
 lanza. Su ordine della FINMA la persona sottoposta a vigilanza versa un anticipo dei
 costi.
-24
+25
 
 RS 311.0
 
@@ -918,7 +926,7 @@ autorità penali e sia esclusa l’assistenza giudiziaria in materia penale. Ess
 d’intesa con l’Ufficio federale di giustizia.
 4 Se le informazioni che la FINMA deve trasmettere concernono singoli clienti è
 
-applicabile la legge federale del 20 dicembre 196825 sulla procedura amministrativa.
+applicabile la legge federale del 20 dicembre 196826 sulla procedura amministrativa.
 Art. 43
 
 Verifiche transfrontaliere
@@ -933,7 +941,7 @@ base consolidata essa è responsabile nel quadro del controllo nel Paese d’ori
 effettuare verifiche dirette presso stabili organizzazioni svizzere di istituti esteri, a
 condizione che tali autorità:
 
-25
+26
 
 a.
 
@@ -1097,7 +1105,7 @@ Art. 49
 Infrazioni commesse nell’azienda
 
 Si può prescindere dalla determinazione delle persone punibili e condannare in loro
-vece l’azienda al pagamento della multa (art. 7 della LF del 22 mar. 197426 sul
+vece l’azienda al pagamento della multa (art. 7 della LF del 22 mar. 197427 sul
 diritto penale amministrativo), se:
 a.
 
@@ -1113,7 +1121,7 @@ Art. 50
 
 Competenza
 
-1 La legge federale del 22 marzo 197427 sul diritto penale amministrativo è applica-
+1 La legge federale del 22 marzo 197428 sul diritto penale amministrativo è applica-
 
 bile alle infrazioni alle disposizioni penali della presente legge o delle leggi sui mercati finanziari, sempreché la presente legge o le leggi sui mercati finanziari non
 prevedano altrimenti. Il Dipartimento federale delle finanze è l’autorità di perseguimento e di giudizio.
@@ -1144,8 +1152,8 @@ riunione non ritardi in misura insostenibile la procedura in corso.
 della Confederazione o le autorità cantonali sono decise dalla Corte dei reclami
 penali del Tribunale penale federale.
 
-26
 27
+28
 
 16
 
@@ -1169,7 +1177,7 @@ Art. 53
 Procedura amministrativa
 
 La procedura è disciplinata dalle disposizioni della legge federale del 20 dicembre
-196828 sulla procedura amministrativa.
+196829 sulla procedura amministrativa.
 Art. 54
 
 Tutela giurisdizionale
@@ -1201,7 +1209,7 @@ Sezione 2: Modifica del diritto vigente
 Art. 57
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-28
+29
 
 RS 172.021
 
@@ -1279,13 +1287,13 @@ Art. 61
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:29
+Data dell’entrata in vigore:30
 Art. 4, 7, 8, 9 cpv. 1 lett. a–e e g–j, nonché cpv. 2–5, art. 10–14, 17–20, 21 cpv. 3 e 4, 53–55,
 58 cpv. 2 secondo per., 59 cpv. 2–4, all. n. 4 (L sul Tribunale amministrativo federale), tit.
 prima dell’art. 31 e 33 lett. b: 1° febbraio 2008
 Tutte le altre disposizioni: 1° gennaio 2009
 
-29
+30
 
 RU 2008 5205
 
@@ -1300,9 +1308,9 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
-…30
+…31
 
-30
+31
 
 20
 
