@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4495/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/4498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Gewährleistung der öffentlichen Sicherheit
 (Polizeigesetz, PolG)
-Vom 6. Dezember 2005 (Stand 1. Januar 2013)
+Vom 6. Dezember 2005 (Stand 1. Juli 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 27 und 89 Abs. 2 lit. a der Verfassung des Kantons Aargau vom
@@ -35,10 +35,10 @@ und die Polizeikräfte der Gemeinden, sofern das Gesetz keine Unterscheidung tri
 oder sich die Unterscheidung nicht auf Grund der unterschiedlichen Aufgaben zwingend ergibt.
 § 2
 Auftrag und Verantwortung
-1
 Der Kanton und die Gemeinden gewährleisten gemeinsam die öffentliche Sicherheit und Ordnung im Polizeibereich.
 2
 Die Kantonspolizei nimmt die Führungsfunktion bei der allgemeinen Polizeitätigkeit im Kanton wahr. Sie kann zur Sicherstellung der Koordination und der einheitlichen Praxis der Polizeitätigkeit Weisungen erlassen.
+1
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2006 S. 77
@@ -54,6 +54,7 @@ liegen Verantwortung und Befehlsgewalt bei der Kantonspolizei.
 Der Regierungsrat kann für die Kantonspolizei Schwerpunkte der Kriminalitätsbekämpfung festlegen. *
 § 3
 Aufgaben der Kantonspolizei
+1
 Die Aufgaben der Kantonspolizei sind
 a)
 die Sicherheits-, Verkehrs- und Verwaltungspolizei, soweit nicht die Zuständigkeit der Gemeinden nach § 4 vorliegt,
@@ -73,22 +74,35 @@ h)
 die Unterstützung und Beratung der Behörden, Amtsstellen und Gemeinden in
 Sicherheitsfragen,
 i)
-die Aufsicht über private Sicherheitsdienste.
-k) * die Anordnung von Rayonverboten, Meldeauflagen und Polizeigewahrsam
-gemäss den Art. 4–9 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 1) sowie die Antragstellung für Ausreisebeschränkungen gemäss Art. 24c des Bundesgesetzes
-über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997 2).
+die Aufsicht über private Sicherheitsdienste,
+k) * die Antragstellung für Ausreisebeschränkungen gemäss Art. 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom
+21. März 1997 1),
+l) * die Bewilligungen und Massnahmen gemäss Art. 13 des Konkordats über
+Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 2).
 2
 Die Kantonspolizei erfüllt im Rahmen von mehrjährigen Vereinbarungen gegen
 kostendeckende Entschädigung qualifizierte und definierte polizeiliche Aufgaben
 der Gemeinden.
-1
-
+3
+Der Regierungsrat regelt das Verfahren der Bewilligungen gemäss Absatz 1 lit. l
+durch Verordnung. *
 § 4
 Aufgaben der Gemeinden
 1
 Die Gemeinden gewährleisten nach Massgabe von § 19 die lokale Sicherheit auf
 dem Gemeindegebiet.
+
+1)
+2)
+
 2
+
+SR 120
+SAR 533.100
+
+531.200
+2
+
 Die lokale Sicherheit umfasst
 a)
 die Gewährleistung der öffentlichen Sicherheit, Ruhe und Ordnung,
@@ -100,18 +114,7 @@ die Überwachung und Kontrolle des ruhenden Strassenverkehrs auf dem ganzen Geme
 Gemeindestrassen ausserorts,
 d)
 verwaltungspolizeiliche Aufgaben.
-
-1)
-2)
-
-2
-
-SAR 533.100
-SR 120
-
-531.200
 3
-
 Die Kantonspolizei kann in Ausnahmefällen durch Vereinbarung geeigneten Polizeikorps der Gemeinden gegen kostendeckende Entschädigung kriminalpolizeiliche
 Aufgaben übertragen, sofern die Gemeinde die Aufgaben gemäss Absatz 2 umfassend erfüllt und die notwendigen personellen Kräfte zur Verfügung stehen.
 4
@@ -128,21 +131,23 @@ die kostenpflichtigen Unterstützungsleistungen zu Gunsten der Gemeinden und bes
 
 § 6
 Begriff und Legitimation
+1
 Die Verwendung der Bezeichnung «Polizei» in der deutschen oder in einer anderen
 Sprache ist den berechtigten Bundesstellen, der Kantonspolizei und den Polizeikräften der Gemeinden vorbehalten. Uniformen privater Sicherheitsdienste dürfen nicht
 zu Verwechslungen führen.
 2
 Korpsangehörige in Zivil weisen sich vor jeder Amtshandlung aus, falls dies die
 Umstände zulassen. Uniformierte Korpsangehörige weisen sich auf Verlangen aus.
-1
-
 § 7
 Information der Öffentlichkeit
+1
 Die Kantonspolizei und die Gemeinden informieren im Rahmen ihrer Zuständigkeit die Bevölkerung, wenn öffentliche Interessen dies gebieten und keine überwiegenden schützenswerten privaten Interessen entgegenstehen.
 2
 Für die Informationstätigkeit im Rahmen des Strafverfahrens gelten die Bestimmungen des Strafprozessrechts.
-1
 
+3
+
+531.200
 1.2. Innerkantonale und überkantonale Zusammenarbeit
 § 8
 Grundsatz
@@ -153,10 +158,6 @@ des Auslands zusammen.
 2
 Der Regierungsrat ist im Rahmen der Finanzhoheit des Grossen Rats zuständig für
 den Abschluss von Polizeiverträgen mit anderen Kantonen und mit dem Bund.
-
-3
-
-531.200
 § 9
 Innerkantonale Zusammenarbeit
 1
@@ -167,6 +168,7 @@ Zur Bewältigung ausserordentlicher Situationen kann der Regierungsrat die Kanto
 Aufwands in Anspruch zu nehmen.
 § 10
 Interkantonaler Polizeieinsatz
+1
 Der Regierungsrat stellt bei Bedarf das Gesuch um polizeiliche Hilfe zu Gunsten
 des Kantons. Er erteilt auf Gesuch und gegen Aufwandentschädigung die Bewilligung für polizeiliche Hilfe zu Gunsten anderer Kantone.
 2
@@ -174,8 +176,6 @@ In dringenden Fällen entscheidet die Polizeikommandantin oder der Polizeikomman
 Departements.
 3
 Bei interkantonalen Polizeieinsätzen im Aargau gilt das Recht des Einsatzortes.
-1
-
 § 11
 Amts- und Vollzugshilfe
 Die Kantonspolizei und die Polizeikräfte der Gemeinden leisten den Verwaltungsund Justizbehörden Amts- und Vollzugshilfe.
@@ -187,6 +187,9 @@ oder das kantonale Recht die Unentgeltlichkeit vorsehen.
 Die entsprechende Regelung gilt auch für die Amts- und Vollzugshilfe durch Polizeikräfte der Gemeinden.
 1
 
+4
+
+531.200
 1.3. Organisation und Dienstrecht der Kantonspolizei
 § 12
 Grundsatz
@@ -196,15 +199,9 @@ Die Kantonspolizei ist der Vorsteherin oder dem Vorsteher des zuständigen Depar
 Die Polizeikommandantin oder der Polizeikommandant ist zuständig für die administrative Leitung, den Einsatz sowie die Aus- und Weiterbildung der Kantonspolizei.
 § 13
 Zusammensetzung und Bestand
-Das kantonale Polizeikorps setzt sich aus der zur Erfüllung seiner Aufgaben erforderlichen Zahl von Offizierinnen und Offizieren, Unteroffizierinnen und Unteroffizieren sowie Polizistinnen und Polizisten zusammen.
-
 1
-
-4
-
-531.200
+Das kantonale Polizeikorps setzt sich aus der zur Erfüllung seiner Aufgaben erforderlichen Zahl von Offizierinnen und Offizieren, Unteroffizierinnen und Unteroffizieren sowie Polizistinnen und Polizisten zusammen.
 2
-
 Der Mindestbestand des Kantonspolizeikorps richtet sich nach der jeweiligen Anzahl der Kantonsbevölkerung. Pro 700 Kantonseinwohner ist mindestens eine Polizistin beziehungsweise ein Polizist erforderlich (personelle Verhältniszahl 1:700).
 Mitgezählt für die Bestimmung der Grösse des Kantonspolizeikorps nach der festgelegten Verhältniszahl werden dabei auch Polizistinnen und Polizisten von Gemeinden oder Gemeindezweckverbänden, sofern sie über die anerkannte Berufsausbildung als Polizistin/Polizist verfügen. Die Anzahl Polizistinnen und Polizisten
 wird aufgrund der Zahl von Normalarbeitszeitpensen ermittelt.
@@ -221,6 +218,14 @@ PersG) vom 16. Mai 2000 1). Der Regierungsrat kann für Korpsangehörige abweich
 die Rotation im Korps, das Disziplinarwesen, die Dienstbeschwerde und die Pflichten ausser Dienst.
 2
 Bei Eröffnung eines Strafverfahrens gegen Korpsangehörige wegen einer Handlung, die sie in Ausübung ihres Dienstes begangen haben, kann ihnen die Polizeikommandantin oder der Polizeikommandant auf Kosten des Kantons einen Rechtsbeistand zur Verfügung stellen.
+
+1)
+
+SAR 165.100
+
+5
+
+531.200
 § 15
 Uniform, Ausrüstung und Bewaffnung
 Die Kantonspolizei wird auf Kosten des Kantons uniformiert, ausgerüstet und bewaffnet.
@@ -230,19 +235,10 @@ Die Verwendung von Uniform und Waffen erfolgt nach Anweisung der Polizeikommanda
 
 § 16
 Ausbildung
+1
 Die Ausbildung für Angehörige des Polizeikorps erfolgt in der aargauischen oder
 einer gleichwertigen Polizeischule. Die Polizeikommandantin oder der Polizeikommandant kann für bestimmte Funktionen eine andere Ausbildung der Polizeischule
 gleichsetzen.
-
-1
-
-1)
-
-SAR 165.100
-
-5
-
-531.200
 § 17
 Aufnahme in die Polizeischule
 1
@@ -253,6 +249,7 @@ Bürgerrecht besitzt, charakterlich, geistig und körperlich geeignet ist sowie 
 der Polizeikommandant.
 § 18
 Rückerstattung von Ausbildungskosten
+1
 Das zuständige Departement fordert die Rückerstattung eines angemessenen Teils
 der Ausbildungskosten bei
 a)
@@ -268,7 +265,10 @@ Als Ausbildungskosten gelten die Aufwendungen für das Lehrpersonal, die Ausrüs
 3
 Bei Vorliegen wichtiger Gründe für die Beendigung des Arbeitsverhältnisses kann
 auf die Rückerstattung verzichtet werden.
-1
+
+6
+
+531.200
 
 1.4. Öffentliche Sicherheit in den Gemeinden
 § 19
@@ -286,50 +286,45 @@ Sie können qualifizierte private Sicherheitsdienste beiziehen, soweit es sich n
 um die Erfüllung hoheitlicher polizeilicher Aufgaben im Sinne von § 27 Abs. 2 handelt.
 § 20
 Anforderungen an Polizeikräfte und Sicherheitsdienste
+1
 Polizeikräfte der Gemeinden, die hoheitliche Aufgaben wahrnehmen, weisen eine
 vom Bund anerkannte polizeiliche Grundausbildung auf und werden durch die Gemeinden direkt angestellt. Diese sorgen für die bedarfsgerechte Weiterbildung.
 2
 Die Ausübung von Nebentätigkeiten, die zu Interessenkollisionen führen können,
 ist unzulässig.
-1
-
-6
-
-531.200
 3
-
 Der Beizug privater Sicherheitsdienste durch die Gemeinden bedarf der Zustimmung durch das zuständige Departement. Dieses prüft, ob die Tätigkeit durch Private wahrgenommen werden darf und ob die privaten Sicherheitskräfte die gestellten
 Anforderungen erfüllen.
 § 21
 Einsatz von Zivilschutz und Feuerwehr
+1
 Organe des Zivilschutzes und der Feuerwehr dürfen, soweit dies im Einzelfall
 geboten ist, subsidiär für polizeiliche Einsätze eingesetzt werden.
-
-1
-
 § 22
 Einsatz der Kantonspolizei
+1
 Die Kantonspolizei erfüllt die Aufgaben der lokalen Sicherheit nach Massgabe von
 § 3 Abs. 2. Sie wird auch tätig, wenn eine Gemeinde ihre polizeilichen Aufgaben
 weder mit eigenen Kräften noch durch Zusammenarbeit mit der Kantonspolizei, mit
 anderen Gemeinden oder mit Privaten wahrnimmt.
-
-1
-
 § 23
 Abgeltung
+1
 Gemeinden, die für die Gewährleistung der lokalen Sicherheit die Dienste der Kantonspolizei in Anspruch nehmen, leisten dem Kanton eine Vergütung.
 2
 Der Regierungsrat bestimmt nach Anhörung der Gemeinden die Vergütungsansätze durch Verordnung. Diese decken die Kosten der Kantonspolizei und
 bemessen sich nach dem Umfang der Leistungen, der Siedlungsform sowie der Einwohnerzahl.
+
+7
+
+531.200
 3
+
 Ausserordentliche Dienstleistungen stellt die Kantonspolizei nach Aufwand in
 Rechnung.
-1
 
 § 24
 Zuständigkeitskonflikte
-1
 Bei Zuständigkeitskonflikten zwischen Kantonspolizei und Gemeindepolizei entscheidet das zuständige Departement. Der Rechtsweg an den Regierungsrat bleibt
 vorbehalten.
 2
@@ -337,14 +332,8 @@ Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltu
 2007 1). *
 3
 Bis zum Entscheid gilt die Anweisung der Kantonspolizei.
+1
 
-1)
-
-SAR 271.200
-
-7
-
-531.200
 2. Materielle Bestimmungen
 2.1. Grundsätze des polizeilichen Handelns
 § 25
@@ -371,6 +360,13 @@ a)
 Massnahmen gegen die pflichtigen Personen gemäss Absatz 1 nicht rechtzeitig möglich und erfolgversprechend sind und
 b)
 die anderen Personen ohne deren erhebliche Gefährdung in Anspruch genommen werden können.
+1)
+
+8
+
+SAR 271.200
+
+531.200
 § 27
 Gewaltmonopol
 Die Übertragung hoheitlicher polizeilicher Befugnisse an Private, insbesondere
@@ -386,11 +382,7 @@ Geltung
 1
 Die Bestimmungen über die polizeilichen Massnahmen und den polizeilichen
 Zwang gelten für jede polizeiliche Tätigkeit der Kantonspolizei und der Polizeikräfte der Gemeinden.
-8
-
-531.200
 2
-
 Im Rahmen eines Strafverfahrens gelten die Bestimmungen des Strafprozessrechts.
 
 2.2.1. Polizeiliche Massnahmen
@@ -401,7 +393,8 @@ In begründeten Fällen kann die Polizei Personen zur Verhinderung oder Aufdecku
 Personalien überprüfen und abklären, ob nach ihnen oder nach Sachen, die sich in
 ihrem Gewahrsam befinden, gefahndet wird.
 2
-Die kontrollierten Personen sind verpflichtet, auf Verlangen ihre Personalien anzugeben, mitgeführte Ausweise vorzulegen, Sachen in ihrem Gewahrsam vorzuzeigen und zu diesem Zweck Behältnisse sowie Fahrzeuge zu öffnen.
+Die kontrollierten Personen sind verpflichtet, auf Verlangen ihre Personalien anzugeben, mitgeführte Ausweise vorzulegen, Sachen in ihrem Gewahrsam vorzuzeigen
+und zu diesem Zweck Behältnisse sowie Fahrzeuge zu öffnen.
 3
 Die Polizei kann die kontrollierten Personen auf den Polizeiposten führen wenn
 a)
@@ -419,7 +412,12 @@ Vorladung und Vorführung
 1
 Die Polizei kann Personen schriftlich oder mündlich und unter Angabe des Zwecks
 vorladen, wenn dies für die Durchführung einer Befragung oder einer erkennungsdienstlichen Massnahme erforderlich ist.
+
+9
+
+531.200
 2
+
 Leistet die Person der Vorladung ohne hinreichenden Grund keine Folge, kann die
 Polizei sie vorführen. In der Vorladung muss auf die Möglichkeit der Vorführung
 hingewiesen werden.
@@ -429,6 +427,7 @@ im Verzug ist und befürchtet werden muss, dass der Vorladung nicht Folge geleis
 wird.
 § 31
 Polizeigewahrsam
+1
 Die Polizei kann Personen in Gewahrsam nehmen, die
 a)
 andere Personen ernsthaft und unmittelbar gefährden und die Gefahr nicht auf
@@ -439,13 +438,7 @@ Gefährdung darstellen oder öffentliches Ärgernis erregen.
 2
 Die zuständige Untersuchungsbehörde ist über die Massnahme zu informieren.
 Beim Gewahrsam von Minderjährigen ist die Jugendanwaltschaft zu benachrichtigen.
-1
-
-9
-
-531.200
 3
-
 Im Rahmen des Gewahrsams ist auch die vorübergehende Einschliessung zulässig,
 sofern dies zur Sicherung oder Fortsetzung der Massnahme erforderlich ist.
 4
@@ -454,11 +447,13 @@ sofort zu informieren und über ihre Rechte zu belehren. Sie dürfen nicht läng
 unbedingt notwendig, längstens aber 24 Stunden, in Gewahrsam gehalten werden.
 § 32
 Befragung
-1
 Die Polizei kann Personen befragen, soweit dies zur Erfüllung einer polizeilichen
 Aufgabe von Bedeutung ist.
+1
+
 § 33
 Ausschreibung
+1
 Die Polizei kann Personen mit unbekanntem Aufenthaltsort ausschreiben, wenn
 a)
 die Voraussetzungen für die Vorführung oder den polizeilichen Gewahrsam
@@ -472,10 +467,14 @@ sie vermisst werden.
 2
 Die Ausschreibung wird von Amtes wegen oder auf Antrag widerrufen, sobald der
 Grund dafür weggefallen ist.
-1
+
+10
+
+531.200
 
 § 34
 Wegweisung und Fernhaltung
+1
 Die Polizei kann Personen vorübergehend von einem Ort wegweisen oder fernhalten, wenn diese
 a)
 die öffentliche Sicherheit und Ordnung erheblich gefährden oder stören,
@@ -492,12 +491,6 @@ der Anordnung anzuhören, soweit dies möglich ist.
 3
 Die Wegweisung und Fernhaltung bei häuslicher Gewalt wird schriftlich eröffnet
 und dauert bis zu einem richterlichen Entscheid über eine Schutzmassnahme, längstens aber 20 Tage.
-1
-
-10
-
-531.200
-
 § 35
 Observation und verdeckte Ermittlung *
 1
@@ -523,6 +516,14 @@ Gefahrenabwehr vor Eröffnung eines Strafverfahrens den Einsatz verdeckter Ermit
 zusichern. Die Oberstaatsanwaltschaft ist über die Anordnung der verdeckten Ermittlung zu informieren. Im Übrigen gelten Art. 286–298 der Schweizerischen
 Strafprozessordnung (StPO) vom 5. Oktober 2007 1)) sinngemäss. Der Regierungsrat kann für die verdeckten Ermittlungspersonen besondere Dienstvorschriften durch
 Verordnung festlegen. *
+
+1)
+
+SR 312.0
+
+11
+
+531.200
 § 36
 Überwachung bei öffentlichen Veranstaltungen
 1
@@ -534,20 +535,10 @@ bearbeitet werden, wenn Delikte begangen worden sind, und sind zu vernichten,
 sobald der Grund für die Aufzeichnung weggefallen ist.
 § 37
 Erkennungsdienstliche Massnahmen
+1
 Die Polizei kann, wenn dies zur Erfüllung ihrer Aufgaben notwendig ist, erkennungsdienstliche Massnahmen vornehmen an Personen, deren Identität sich auf
 andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt.
-
-1
-
-1)
-
-SR 312.0
-
-11
-
-531.200
 2
-
 Zulässige erkennungsdienstliche Massnahmen sind
 a)
 die Abnahme von Finger- und Handflächenabdrücken,
@@ -582,6 +573,7 @@ Die Durchsuchung ist nach Möglichkeit von einer Person gleichen Geschlechts
 vorzunehmen.
 § 39
 b) von Sachen
+1
 Die Polizei kann Fahrzeuge oder andere bewegliche Sachen durchsuchen, wenn
 a)
 diese von Personen mitgeführt werden, die gemäss § 38 durchsucht werden
@@ -592,17 +584,16 @@ eine Person befindet, die widerrechtlich festgehalten wird oder die in Gewahrsam
 c)
 der Verdacht besteht, dass sich im Fahrzeug oder in der beweglichen Sache
 ein Gegenstand befindet, der sicherzustellen ist.
-2
-Private Grundstücke und Liegenschaften sowie öffentliche Gebäude dürfen betreten und durchsucht werden, soweit es zur Abwehr einer unmittelbar drohenden Gefahr notwendig ist oder wenn der Verdacht besteht, dass sich dort eine Person befindet, die in Gewahrsam genommen werden darf.
-3
-Die Durchsuchung wird soweit möglich in Anwesenheit jener Personen durchgeführt, welche die Sachherrschaft ausüben. Sind diese Personen abwesend, muss eine
-Ersatzperson beigezogen werden.
-1
 
 12
 
 531.200
+2
 
+Private Grundstücke und Liegenschaften sowie öffentliche Gebäude dürfen betreten und durchsucht werden, soweit es zur Abwehr einer unmittelbar drohenden Gefahr notwendig ist oder wenn der Verdacht besteht, dass sich dort eine Person befindet, die in Gewahrsam genommen werden darf.
+3
+Die Durchsuchung wird soweit möglich in Anwesenheit jener Personen durchgeführt, welche die Sachherrschaft ausüben. Sind diese Personen abwesend, muss eine
+Ersatzperson beigezogen werden.
 § 40
 
 Sicherstellungen
@@ -620,14 +611,14 @@ Der Grund der Sicherstellung ist der Person, bei der die Sache sichergestellt wi
 unverzüglich mitzuteilen.
 § 41
 b) Herausgabe
+1
 Sind die Voraussetzungen für die Sicherstellung weggefallen, ist die Sache derjenigen Person herauszugeben, bei der sie sichergestellt worden ist.
 2
 Nach Verwertung der Sache ist der Erlös nach Abzug der Kosten herauszugeben.
 Für rechtmässig vernichtete Sachen besteht kein Anspruch auf Ersatz.
-1
-
 § 42
 c) Verwertung und Vernichtung
+1
 Eine sichergestellte Sache darf verwertet werden, wenn
 a)
 sie von der berechtigten Person trotz Aufforderung nicht innert drei Monaten
@@ -646,21 +637,21 @@ sie verwertet werden dürfte, die Kosten für die Aufbewahrung und Verwertung de
 b)
 die Vernichtung zur Abwehr einer Gefahr für die öffentliche Sicherheit und
 Ordnung erforderlich erscheint.
-1
-
 § 43
 d) Kosten
+1
 Die Kosten für die Sicherstellung, Aufbewahrung, Verwertung und Vernichtung
 von Sachen sind von der gemäss § 26 verantwortlichen Person zu tragen.
-2
-Die Herausgabe der Sache kann von der Zahlung der Kosten abhängig gemacht
-werden. Wird die Zahlung nach Ablauf einer gesetzten Frist nicht geleistet, können
-die Sache verwertet und die Kosten vom Erlös in Abzug gebracht werden.
-1
 
 13
 
 531.200
+2
+
+Die Herausgabe der Sache kann von der Zahlung der Kosten abhängig gemacht
+werden. Wird die Zahlung nach Ablauf einer gesetzten Frist nicht geleistet, können
+die Sache verwertet und die Kosten vom Erlös in Abzug gebracht werden.
+
 2.2.2. Polizeilicher Zwang
 § 44
 Unmittelbarer Zwang
@@ -672,6 +663,7 @@ Androhung kann unterbleiben, wenn die Abwehr der Gefahr oder der Zweck der
 Massnahme dadurch vereitelt würde.
 § 45
 Fesselung
+1
 Die Polizei darf Personen fesseln, wenn sie polizeilich angehalten, in polizeilichem
 Gewahrsam, vorläufig festgenommen oder verhaftet sind und der Verdacht besteht,
 a)
@@ -679,8 +671,6 @@ dass sie Menschen angreifen oder Widerstand leisten, Tiere verletzen oder
 Sachen beschädigen werden oder
 b)
 dass sie fliehen wollen oder befreit werden sollen.
-1
-
 § 46
 Einsatz von Waffen
 1
@@ -708,19 +698,18 @@ zur Verhinderung einer unmittelbar drohenden schweren Straftat.
 Dem Waffengebrauch hat ein deutlicher Warnruf vorauszugehen, wenn der Zweck
 und die Umstände es zulassen. Ein Warnschuss darf nur abgegeben werden, wenn
 die Umstände die Wirkung eines Warnrufs vereiteln.
-3
-Der durch den Gebrauch der Waffe verletzten Person ist die nötige Hilfe zu leisten.
-
 14
 
 531.200
-4
+3
 
+Der durch den Gebrauch der Waffe verletzten Person ist die nötige Hilfe zu leisten.
 Über den Gebrauch der Waffe ist der zuständigen Polizeikommandantin beziehungsweise dem zuständigen Polizeikommandanten unverzüglich Meldung zu erstatten. Sind beim Waffeneinsatz Personen verletzt oder getötet worden, ist die zuständige Untersuchungsbehörde zu informieren.
 5
 Der Regierungsrat regelt die Einzelheiten des Waffengebrauchs, insbesondere die
 Frage der Zulässigkeit der Verwendung von besonderer Munition und des Einsatzes
 von Reizstoffen oder Gummigeschossen.
+4
 
 2.2.3. Strafbestimmungen
 § 47
@@ -736,14 +725,14 @@ Für das Verfahren gelten die Bestimmungen des Strafprozessrechts.
 Rechtsschutz; Allgemeines *
 1
 Betroffene Personen können gegen die Anordnung und Durchführung von polizeilichen Massnahmen und von polizeilichem Zwang Beschwerde erheben.
+1bis
+Gegen Bewilligungsentscheide gemäss Art. 3a des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen können die betroffenen
+Klubs Beschwerde erheben. *
 2
 Das Verfahren richtet sich nach den Bestimmungen des VRPG. *
 § 48bis * Rechtsschutz; Besonderes
-Gegen Massnahmen gemäss den Art. 4–9 des Konkordats über Massnahmen gegen
-Gewalt anlässlich von Sportveranstaltungen kann die betroffene Person Beschwerde
-bei der zuständigen Kammerpräsidentin oder dem zuständigen Kammerpräsidenten
-des Verwaltungsgerichts als einziger und letzter kantonaler Instanz erheben. *
 1
+Gegen Massnahmen gemäss den Art. 3b–9 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen kann die betroffene Person Beschwerde bei der zuständigen Kammerpräsidentin oder dem zuständigen Kammerpräsidenten des Verwaltungsgerichts als einziger und letzter kantonaler Instanz erheben. *
 
 2.3. Bearbeitung von Personendaten
 § 49
@@ -753,21 +742,24 @@ Die Polizei kann zur Erfüllung ihrer Aufgaben Daten beschaffen und bearbeiten.
 2
 Privaten, die polizeiliche Aufgaben wahrnehmen, darf der Zugriff auf besonders
 schützenswerte Personendaten nicht gewährt werden.
-3
-Es gelten die Bestimmungen des eidgenössischen und kantonalen Datenschutzrechts.
-
 15
 
 531.200
+3
+
+Es gelten die Bestimmungen des eidgenössischen und kantonalen Datenschutzrechts.
+
 § 50
 Datenbearbeitungssysteme
-1
 Die Polizei kann zur Erfüllung ihrer Aufgaben Datenbearbeitungssysteme betreiben.
 2
 Die Daten der Kriminalpolizei und des präventiven Staatsschutzes sind getrennt zu
 halten.
+1
+
 § 51
 Bekanntgabe von Daten
+1
 Zwischen Polizei- und Verwaltungsstellen der Gemeinden, des Kantons, der Kantone und des Bundes können Daten ausgetauscht werden, soweit dies zur Erfüllung
 der Aufgaben erforderlich ist.
 2
@@ -782,8 +774,6 @@ Erfüllung der Aufgabe dient und im erklärten oder, wenn eine Erklärung innert
 4
 Für die Bekanntgabe von polizeilichen Daten an Dritte kann ein Entgelt verlangt
 werden.
-1
-
 § 52
 Auskunftsrecht
 1
@@ -794,10 +784,8 @@ Die Auskunft darf nur verweigert werden, wenn dies auf Grund eines überwiegende
 Bekanntgabe nicht möglich oder nicht zumutbar ist.
 § 53
 Berichtigung
-Fehlerhafte Daten sind von Amtes wegen oder auf Antrag zu berichtigen.
-
 1
-
+Fehlerhafte Daten sind von Amtes wegen oder auf Antrag zu berichtigen.
 § 54
 Vernichtung von Daten
 Daten sind von Amtes wegen zu vernichten, wenn sie zur Erfüllung der gesetzlichen Aufgaben sowie zu Sicherungs- und Beweiszwecken nicht mehr benötigt werden.
@@ -829,13 +817,13 @@ Der Umfang des Kostenersatzes entspricht in der Regel den Vollkosten des Aufwand
 Für die kommunalen Gebühren erlassen die Gemeinden ein Reglement.
 § 56
 Verantwortlichkeit
+4
 Die Gemeinde haftet für Schädigungen durch Einsätze von beauftragten privaten
 Sicherheitsdiensten sowie von Organen des Zivilschutzes und der Feuerwehr für die
 Gewährleistung der lokalen Sicherheit.
 5
 Personen, die den Polizeiorganen Hilfe geleistet haben und dabei Schaden erleiden,
 können vom zuständigen Gemeinwesen für den erlittenen Schaden entschädigt werden.
-4
 
 3. Private Sicherheitsdienste
 § 57
@@ -869,6 +857,7 @@ Die Bewilligung wird durch das zuständige Departement für die Dauer von maxima
 Gleichwertige nicht aargauische Bewilligungen werden anerkannt. Über die Anerkennung entscheidet das zuständige Departement.
 § 58
 Aufsicht und Entzug der Bewilligung
+1
 Die Tätigkeit der privaten Sicherheitsdienste unterliegt der Aufsicht der Kantonspolizei.
 2
 Die Bewilligung wird durch das zuständige Departement entzogen, wenn
@@ -882,14 +871,13 @@ Angestellte mit Sicherheitsaufgaben beschäftigt werden, die für die Aufgabe
 nicht geeignet sind.
 3
 Vor dem Entzug der Bewilligung ergeht in der Regel eine Verwarnung.
-1
-
 § 59
 Verhältnis zur Polizei
-1
 Private Sicherheitskräfte verfügen über keine hoheitlichen Befugnisse.
 2
 Sie sind bei gemeinsamen Einsätzen zur zumutbaren Zusammenarbeit mit der Polizei verpflichtet.
+1
+
 § 60
 Tragen von Waffen
 1
@@ -897,6 +885,7 @@ Das Tragen von Waffen ist nach Massgabe der Waffengesetzgebung des Bundes
 zulässig.
 § 61
 Strafbestimmung
+1
 Selbständigerwerbende, Personengesellschaften und juristische Personen werden
 mit Busse bis Fr. 20'000.– bestraft, wenn sie ohne Bewilligung eine der Bewilligungspflicht unterstehende Tätigkeit ausüben oder wenn sie gegen weitere gesetzliche Bestimmungen oder gegen die mit der Bewilligung verbundenen Auflagen und
 Bedingungen verstossen.
@@ -904,7 +893,6 @@ Bedingungen verstossen.
 Strafbar ist die vorsätzliche und fahrlässige Begehung.
 3
 Für das Verfahren gelten die Bestimmungen des Strafprozessrechts.
-1
 
 18
 
@@ -917,17 +905,13 @@ Dieses Gesetz ist nach unbenutztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 § 63
 Aufhebung bisherigen Rechts
+1
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der
 Kantonspolizei vom 8. März 1955 1) aufgehoben.
-1
-
 § 64
 Änderung bisherigen Rechts
 Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember
 1978 2) wird wie folgt geändert:
-
-1
-
 Text im betreffenden Erlass eingefügt.
 2
 Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958 3) wird wie folgt geändert:
@@ -936,17 +920,21 @@ Text im betreffenden Erlass eingefügt.
 Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997 4) wird
 wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+1
+
 § 65
 Übergangsbestimmung
+1
 Polizeikräfte der Gemeinden, welche die Anforderungen gemäss § 20 nicht erfüllen, müssen die notwendige Ausbildung innert zwei Jahren seit Inkrafttreten des
 Gesetzes beziehungsweise Aufnahme der Tätigkeit absolvieren. Das zuständige
 Departement kann in begründeten Fällen Ausnahmen bewilligen, insbesondere wenn
 die nachträgliche Absolvierung der Ausbildung wegen des Alters der betroffenen
 Polizeikraft unverhältnismässig wäre, sofern die Qualität der Polizeiarbeit auf Grund
 der langen Berufserfahrung gewährleistet ist.
-
-1
-
+2
+Gemeinden ohne eigene Polizeikräfte oder mit noch nicht ausreichenden Strukturen leisten dem Kanton ab Inkrafttreten dieses Gesetzes eine Vergütung gemäss § 23
+beziehungsweise im Umfang der für die Übergangszeit notwendigen zusätzlichen
+Leistungen der Kantonspolizei.
 1)
 2)
 
@@ -965,12 +953,8 @@ AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19
 19
 
 531.200
-2
-
-Gemeinden ohne eigene Polizeikräfte oder mit noch nicht ausreichenden Strukturen leisten dem Kanton ab Inkrafttreten dieses Gesetzes eine Vergütung gemäss § 23
-beziehungsweise im Umfang der für die Übergangszeit notwendigen zusätzlichen
-Leistungen der Kantonspolizei.
 3
+
 Mit den Mitteln gemäss Absatz 2 wird der Bestand der Kantonspolizei bis zum
 Aufbau ausreichender kommunaler Strukturen zur Gewährleistung der lokalen Sicherheit vorübergehend erhöht.
 4
@@ -1014,6 +998,11 @@ Beschluss
 16.03.2010
 06.12.2011
 06.12.2011
+05.03.2013
+05.03.2013
+05.03.2013
+05.03.2013
+05.03.2013
 
 Inkrafttreten
 01.01.2009
@@ -1031,6 +1020,11 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
 
 Element
 § 24 Abs. 2
@@ -1048,6 +1042,11 @@ Element
 § 35 Abs. 5
 § 17 Abs. 1
 § 48bis Abs. 1
+§ 3 Abs. 1, lit. k)
+§ 3 Abs. 1, lit. l)
+§ 3 Abs. 3
+§ 48 Abs. 1bis
+§ 48bis Abs. 1
 
 Änderung
 geändert
@@ -1064,6 +1063,11 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 
 AGS Fundstelle
@@ -1082,6 +1086,11 @@ AGS 2010/5-3
 AGS 2010/5-3
 AGS 2012/6-3
 AGS 2012/5-2
+AGS 2013/3-4
+AGS 2013/3-4
+AGS 2013/3-4
+AGS 2013/3-4
+AGS 2013/3-4
 
 21
 
@@ -1091,14 +1100,19 @@ AGS 2012/5-2
 Element
 § 2 Abs. 4
 § 3 Abs. 1, lit. k)
+§ 3 Abs. 1, lit. k)
+§ 3 Abs. 1, lit. l)
+§ 3 Abs. 3
 § 17 Abs. 1
 § 24 Abs. 2
 § 35
 § 35 Abs. 2
 § 35 Abs. 5
 § 48
+§ 48 Abs. 1bis
 § 48 Abs. 2
 § 48bis
+§ 48bis Abs. 1
 § 48bis Abs. 1
 § 51 Abs. 2bis
 § 56 Abs. 1
@@ -1110,15 +1124,20 @@ Element
 Beschluss
 16.03.2010
 30.06.2009
+05.03.2013
+05.03.2013
+05.03.2013
 06.12.2011
 04.12.2007
 16.03.2010
 16.03.2010
 16.03.2010
 30.06.2009
+05.03.2013
 04.12.2007
 30.06.2009
 06.12.2011
+05.03.2013
 08.01.2008
 24.03.2009
 24.03.2009
@@ -1127,15 +1146,20 @@ Beschluss
 Inkrafttreten
 01.01.2011
 01.01.2010
+01.07.2013
+01.07.2013
+01.07.2013
 01.01.2013
 01.01.2009
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2010
+01.07.2013
 01.01.2009
 01.01.2010
 01.01.2013
+01.07.2013
 01.07.2009
 01.03.2010
 01.03.2010
@@ -1145,13 +1169,18 @@ Inkrafttreten
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
 geändert
 Titel geändert
 geändert
 geändert
 Titel geändert
+eingefügt
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -1161,15 +1190,20 @@ geändert
 AGS Fundstelle
 AGS 2010/5-3
 AGS 2009 S. 314
+AGS 2013/3-4
+AGS 2013/3-4
+AGS 2013/3-4
 AGS 2012/6-3
 AGS 2008 S. 367
 AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
 AGS 2009 S. 314
+AGS 2013/3-4
 AGS 2008 S. 367
 AGS 2009 S. 314
 AGS 2012/5-2
+AGS 2013/3-4
 AGS 2009 S. 100
 AGS 2010 S. 18
 AGS 2010 S. 18
