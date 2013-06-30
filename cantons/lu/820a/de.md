@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "820a"
 title: "Personalreglement für das Luzerner Kantonsspital"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/58900/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/58903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11145"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 820a
 Personalreglement
 für das Luzerner Kantonsspital
-vom 20. November 2007* (Stand 1. Januar 2013)
+vom 20. November 2007* (Stand 1. Juli 2013)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -54,7 +54,6 @@ SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Nr. 820a
 
 2
-
 Die folgenden Grundsätze der Personalpolitik sind massgebend für die Gestaltung der
 Führung und der Zusammenarbeit im Luzerner Kantonsspital (LUKS):
 a. Die Überzeugung des LUKS ist: Es sind die Menschen, die mit ihren Leistungen das
@@ -83,6 +82,7 @@ l. Das LUKS sorgt dafür, dass Frauen und Männer die gleichen Chancen für die 
 wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen.
 m. Mitarbeitenden, die das LUKS verlassen, wird dieselbe Wertschätzung entgegengebracht, die sie bis dahin erfahren haben.
 n. Das LUKS pflegt mit dem Personal ein sozialpartnerschaftliches Verhältnis.
+
 Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitenden.
 Der Spitalrat, der Direktor oder die Direktorin und die Geschäftsleitung überwachen die
 Einhaltung mit geeigneten Instrumenten.
@@ -130,7 +130,7 @@ auf das Dienstaltersgeschenk.
 
 § 4a 4
 
-Ruhezeit (in Kraft ab dem 1. Juli 2013)
+Ruhezeit
 Den Angestellten ist eine tägliche Ruhezeit von mindestens elf aufeinanderfolgenden
 Stunden zu gewähren.
 1
@@ -141,7 +141,7 @@ sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten wir
 
 4
 
-Eingefügt durch Änderung vom 8. November 2012, in Kraft ab dem 1. Juli 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Juli 2013 (G 2012 312).
 
 4
 
@@ -149,7 +149,7 @@ Nr. 820a
 
 § 4b 5
 
-Nachtarbeit (in Kraft ab dem 1. Juli 2013)
+Nachtarbeit
 
 1
 
@@ -212,7 +212,7 @@ b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fro
 
 5
 
-Eingefügt durch Änderung vom 8. November 2012, in Kraft ab dem 1. Juli 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Juli 2013 (G 2012 312).
 Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
 Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
 8
@@ -242,6 +242,7 @@ der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
 
 Der positive Arbeitszeitsaldo darf Ende Jahr 100 Stunden nicht überschreiten. Ein
 höherer Saldo ist weder vom Dezember auf den Januar übertragbar noch wird er ausbezahlt. In begründeten Fällen kann die Direktion Ausnahmen bewilligen.
+
 3
 
 Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten. In
@@ -257,7 +258,6 @@ Angestellten unbesoldeten Urlaub bewilligen.
 Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder Schichtplan auf Anordnung durch die vorgesetzte Person, oder mit nachträglicher Bewilligung
 innert nützlicher Frist, über die persönliche Arbeitsverpflichtung hinaus geleistet wird.
 Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
-
 2
 Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald das
 betrieblich möglich ist. In begründeten Fällen und im Einvernehmen mit den Angestellten ist auch eine Auszahlung mit Zuschlag von 25 Prozent möglich.
@@ -487,14 +487,15 @@ Im Weiteren gilt das Reglement über die Aus-, Weiter- und Fortbildungsfonds.
 
 2.6 Forschungstätigkeit
 1
-
 Das Luzerner Kantonsspital fördert im Rahmen seiner Möglichkeiten die Forschungstätigkeiten der Chefärztinnen und -ärzte.
 2
 
 Die Chefärztinnen und -ärzte können in ihrem Zuständigkeitsbereich insoweit forschen, als dadurch der Dienstbetrieb nicht beeinträchtigt wird.
 3
+
 Beanspruchen sie die betriebliche Infrastruktur und das Personal in grösserem Umfang,
 haben sie die Bewilligung des Direktors oder der Direktorin einzuholen.
+
 4
 
 Forschungsvorhaben am Menschen unterliegen den Richtlinien der Schweizerischen
@@ -522,15 +523,16 @@ Die Chefärztinnen und -ärzte pflegen im Interesse einer optimalen medizinische
 
 2.9 Konsilien und konsiliarische Beratungen
 1
-
 Die Chefärztinnen und -ärzte übernehmen auf Ersuchen der Chefärztinnen und -ärzte,
 der Co-Chef-Ärztinnen und -Ärzte sowie der Leitenden Ärztinnen und Ärzte Konsilien
 und konsiliarische Beratungen in anderen internen Bereichen.
 2
+
 Externe Konsilien und konsiliarische Beratungen sind in Einzelfällen erlaubt. Regelmässige Konsilien und konsiliarische Beratungen bedürfen der Bewilligung des Direktors oder der Direktorin.
 
 2.10 Arzneimittelversorgung
 1
+
 Die Chefärztinnen und -ärzte haben alle stationären Patientinnen und Patienten über
 die Spitalapotheke mit Arzneimitteln zu versorgen.
 2
@@ -628,6 +630,7 @@ a. die Übernahme einer Funktion in der Geschäftsleitung,
 b. die Absolvierung von Diensten, sofern die dafür aufgewendete Zeit nicht durch
 Freizeit im gleichen Ausmass ausgeglichen werden kann; der Hintergrunddienst ist
 mit dem Grundlohn gemäss 2.15 abgegolten.
+
 2
 
 Die Summe aller Zulagen eines Chefarztes oder einer Chefärztin darf pro Jahr gesamthaft 30 000 Franken nicht übersteigen.
@@ -727,6 +730,7 @@ handelt.
 Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte beteiligen sich an der Aus-, Weiter- und Fortbildung der ihnen unterstellten Ärztinnen und
 Ärzte sowie der Unterassistentinnen und Unterassistenten ihrer Klinik oder Abteilung,
 ihres Instituts oder Dienstes.
+
 2
 
 Sie beteiligen sich an den Aus-, Weiter- und Fortbildungsveranstaltungen für das
@@ -738,6 +742,7 @@ medizinische Fach- und Hilfspersonal sowie für das Pflegepersonal. Insbesondere
 Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte haben
 in ihrem Aufgabenbereich gegenüber ihren Chefärztinnen und Chefärzten ein Antragsrecht für Anschaffungen, für die Errichtung und Besetzung von ärztlichen Stellen sowie
 für bauliche Veränderungen.
+
 2
 
 Die Chefärztinnen und Chefärzte vertreten die Anträge der Co-Chefärztinnen und CoChefärzte und der Leitenden Ärztinnen und Ärzte vor der zuständigen Stelle und geben
@@ -854,7 +859,6 @@ Die Gebühren für die medizin-technischen und die ärztlichen Leistungen, die i
 Zusammenhang mit der privatärztlichen Tätigkeit erbracht werden, stehen dem Spital zu
 (exkl. Gutachter-Honorare, siehe Reglement Aus-, Weiter- und Fortbildungsfonds). Die
 Bewilligungsinhaberinnen und Bewilligungsinhaber werden für die persönlich erbrachten privatärztlichen Leistungen mit dem variablen Lohn gemäss 2.16 bzw. 3.9 entschädigt. Für die Berechnung der Gebühren gilt das Tarifreglement des Luzerner Kantonsspitals.
-
 6
 Die Verwaltung des Spitals stellt für alle Leistungen aus der privatärztlichen Tätigkeit
 Rechnung und besorgt das Inkasso. Die Bewilligungsinhaberinnen und -inhaber haben
