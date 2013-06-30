@@ -3,850 +3,796 @@ jurisdiction: "BS"
 number: "390.110"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2012-03-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/390.110/versions/2292/show_as_json"
+version: "2013-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/390.110/versions/2611/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3128"
 format: "lexwork"
 ---
 
 390.110
 
-Verordnung über das Bestattungs- und Friedhofwesen[^1]
+Verordnung über das Bestattungs- und Friedhofwesen
 
 (Friedhofordnung)
 
-Vom 30. März 1999 (Stand 11. März 2012)
+Vom 18. Juni 2013 (Stand 1. Juli 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 31 des Gesetzes betreffend die Bestattungen vom 9. Juli 1931[^2],
+gestützt auf § 31 des Gesetzes betreffend die Bestattungen vom 9. Juli 1931[^1],
 
-erlässt folgende Verordnung:
+beschliesst:
 
-# I. Organisation und Aufgaben des Bestattungs- und Friedhofwesens
+# 1. Organisation und Aufgaben des Bestattungs- und Friedhofwesens
 
-###### § 1 \* Behörden
+## 1.1. Organisation
 
-<sup>1</sup> Zur Erfüllung der Aufgaben des Bestattungs- und Friedhofwesens steht dem Bau- und Verkehrsdepartement die Stadtgärtnerei, dem Justiz- und Sicherheitsdepartement das Zivilstandsamt (Bestattungsbüro) zur Verfügung.
+###### § 1 Bestattungs- und Friedhofwesen im Kanton Basel-Stadt
 
-###### § 2 Aufgaben der Stadtgärtnerei und der Gemeinde Riehen
+<sup>1</sup> Die Gemeinden Bettingen und Riehen übernehmen den Betrieb, den Unterhalt und die Verwaltung der Gottesäcker Bettingen und Riehen (nachfolgend Friedhöfe genannt) auf eigene Kosten und vorbehältlich der Aufsicht des Kantons in eigener Regie und auf eigene Verantwortung.
 
-<sup>1</sup> Die Abteilung Bestattungswesen ist zuständig für: \*
+<sup>2</sup> Sie können damit auch die zuständige kantonale Behörde gemäss § 3 dieser Verordnung gegen entsprechende Vergütung beauftragen.
 
-- a) die Verwaltung, den Unterhalt und den Betrieb des Friedhofs am Hörnli und der Gottesäcker Wolf, Riehen und Bettingen, soweit diese Aufgaben nicht von den Gemeinden selbst wahrgenommen werden;
-- b) die Aufsicht über den israelitischen Friedhof.
+<sup>3</sup> Können in den Friedhöfen in den Gemeinden Bettingen und Riehen keine weiteren Bestattungen mehr vorgenommen werden, so sorgen Bettingen und Riehen für einen Ersatzfriedhof oder beteiligen sich im entsprechenden Umfang an den Betriebskosten der vom Kanton betriebenen Friedhöfe.
 
-<sup>2</sup> Insbesondere ist die Abteilung Bestattungswesen, auf dem Gottesacker Riehen die Gemeinde Riehen, zuständig für: \*
+###### § 2 Anwendbarkeit
 
-- a) die Bestattungen;
-- b) die Abgabe von Familiengräbern;
-- c) die Führung der Grabregister und Belegungspläne;
-- d) die Friedhofplanung;
-- e) die Rechnungsführung des gesamten Bestattungs- und Friedhofwesens sowie die Entgegennahme und Verwaltung der Vorauszahlungen für Grabunterhalt;
-- f) \* …
-- g) die Entscheide über Beitragsgesuche entsprechend einem einfachen Sarg;
-- h) die Führung des Bestattungsregisters.
+<sup>1</sup> Die Bestimmungen dieser Verordnung betreffend den Betrieb, den Unterhalt und die Verwaltung gelten für den Friedhof am Hörnli, den Wolfgottesacker und sinngemäss auch für die Friedhöfe in den Gemeinden Bettingen und Riehen, sofern diese dafür keine eigenen Bestimmungen erlassen.
 
-###### § 3 Aufgaben des Zivilstandsamtes (Bestattungsbüro)
+<sup>2</sup> Die Gemeinden Bettingen und Riehen hören die Stadtgärtnerei vor Erlass oder Änderung ihrer eigenen Bestimmungen an.
 
-<sup>1</sup> Das Zivilstandsamt ist zuständig für:
+<sup>3</sup> Aufsichtsrechtliche Bestimmungen dieser Verordnung gelten für den Friedhof am Hörnli, den Wolfgottesacker und auch für die Friedhöfe in den Gemeinden Bettingen und Riehen und können von diesen nicht abgeändert werden.
 
-- a) die Entgegennahme der Bestattungsanmeldungen;
-- b) die Vereinbarung der für die Bestattung erforderlichen Anordnungen und Massnahmen mit den Angehörigen;
-- c) die Sicherstellung des Vollzugs dieser Anordnungen und Massnahmen bis zur Überführung der Leiche auf einen Friedhof bzw. Gottesacker oder bis zu deren Ausfuhr;
-- d) die Entgegennahme von Erklärungen für Erd- oder Feuerbestattungen;
-- e) \* …
+###### § 3 Behörden
 
-###### § 4 Grabmalbewilligungsstelle
+<sup>1</sup> Zur Erfüllung der Aufgaben des Bestattungs- und Friedhofwesens steht dem Bau- und Verkehrsdepartement die Stadtgärtnerei, dem Justiz- und Sicherheitsdepartement das Zivilstandsamt zur Verfügung.
 
-<sup>1</sup> Die Grabmalbewilligungsstelle ist zuständig für die Bewilligung der Gesuche für die Errichtung und die Änderungen von Grabmälern auf den vom Kanton betriebenen Friedhöfen.
+<sup>2</sup> Die Gemeinden Bettingen und Riehen legen die zuständigen Behörden in der Gemeinde für den Betrieb, den Unterhalt und die Verwaltung der Friedhöfe in Bettingen und Riehen gemäss § 1 Abs. 1 dieser Verordnung selber fest.
 
-<sup>2</sup> Die Bewilligungsstelle steht dem Publikum zur Auskunftserteilung und Beratung über alle Fragen, die sich auf die Grabmäler beziehen, unentgeltlich zur Verfügung.
-
-###### § 5 Friedhofkommission
+###### § 4 Friedhofkommission
 
 <sup>1</sup> Die Friedhofkommission berät das zuständige Bau- und Verkehrsdepartement bezüglich wichtiger Fragen des Bestattungs- und Friedhofwesens. Nach Bedarf kommuniziert sie dazu begründete Stellungnahmen an die zuständigen Vollzugsorgane.
 
-<sup>2</sup> Die Friedhofkommission wird durch den Leiter bzw. die Leiterin der Stadtgärtnerei präsidiert. Die übrigen sechs bis acht Mitglieder werden vom Regierungsrat auf Vorschlag des Bau- und Verkehrsdepartements gewählt
+<sup>2</sup> Die Friedhofkommission wird durch die Leiterin bzw. den Leiter der Stadtgärtnerei präsidiert. Die übrigen sechs bis acht Mitglieder werden vom Regierungsrat auf Vorschlag des Bau- und Verkehrsdepartements gewählt.
 
-<sup>3</sup> Für bestimmte Sachbereiche kann die Kommission Fachausschüsse bilden.
+<sup>3</sup> Für bestimmte Sachbereiche kann die Friedhofkommission Fachausschüsse bilden.
 
-# II. Leichenschau
+## 1.2. Aufgaben der Stadtgärtnerei
 
-###### § 6
+###### § 5 Aufsicht
 
-<sup>1</sup> Bei Eintritt eines Todesfalles hat eine Ärztin oder ein Arzt die Leichenschau vorzunehmen und die ärztliche Todesbescheinigung gemäss Art. 82 der eidgenössischen Zivilstandsverordnung zuhanden des Zivilstandsamtes auszustellen.
+<sup>1</sup> Die Stadtgärtnerei ist für die Aufsicht über den Israelitischen Friedhof und die Friedhöfe in Bettingen und Riehen zuständig.
+
+###### § 6 Betrieb, Unterhalt und Verwaltung
+
+<sup>1</sup> Die Stadtgärtnerei ist zuständig für den Betrieb, den Unterhalt und die Verwaltung des Friedhofs am Hörnli und des Wolfgottesackers.
+
+<sup>2</sup> Zum Betrieb und Unterhalt und zur Verwaltung gehören insbesondere:
+
+- a) der Betrieb des Krematoriums;
+- b) die Vornahme der Bestattungen;
+- c) die Abgabe von Gräbern;
+- d) die Führung der Grab-, Bestattungs- und Friedhofregister und der Belegungspläne;
+- e) die Friedhofplanung;
+- f) die Rechnungsführung des gesamten Bestattungs- und Friedhofwesens;
+- g) die Bewilligung der Errichtung und Änderung von Grabmälern sowie die Auskunftserteilung und Beratung über alle Fragen, die sich auf die Grabmäler beziehen (Grabmalbewilligungsstelle).
+
+###### § 7 Bestattungsanmeldung
+
+<sup>1</sup> Die Stadtgärtnerei ist zuständig für:
+
+- a) die Entgegennahme der Bestattungsanmeldungen inklusive Erklärungen für Erd- oder Urnenbestattungen;
+- b) die Vereinbarung der für die Bestattung erforderlichen Anordnungen und Massnahmen mit den Angehörigen;
+- c) die Sicherstellung des Vollzugs dieser Anordnungen und Massnahmen bis zur Überführung der Leiche auf einen Friedhof oder bis zu deren Ausfuhr;
+- d) die Entgegennahme und Aufbewahrung von Bestattungserklärungen sowie deren Berücksichtigung im Todesfall;
+- e) Entscheide über Beitragsgesuche für einen einfachen Sarg.
+
+# 2. Leichenschau
+
+###### § 8 Leichenschau
+
+<sup>1</sup> Bei Eintritt eines Todesfalles hat eine Ärztin oder ein Arzt die Leichenschau vorzunehmen und die ärztliche Todesbescheinigung gemäss Art. 35 Abs. 5 der eidgenössischen Zivilstandsverordnung der Stadtgärtnerei einzureichen, welche diese an das Zivilstandsamt weiterleitet.
 
 <sup>2</sup> Zur Vornahme der Leichenschau und zur Ausstellung der ärztlichen Todesbescheinigung sind die zur Ausübung der ärztlichen Praxis im Kanton Basel-Stadt oder in einem umliegenden Kanton zugelassene Ärztinnen und Ärzte berechtigt. Tritt der Tod in einem Spital ein, sind die Spitalärztinnen und Spitalärzte zur Vornahme der Leichenschau und zur Ausstellung der ärztlichen Todesbescheinigung befugt.
 
-<sup>3</sup> Liegt gewaltsamer Tod oder die Möglichkeit eines solchen vor, oder erscheint die Todesursache als zweifelhaft, hat die ärztliche Person, die den Tod festgestellt hat, das Institut für Rechtsmedizin beizuziehen.
+<sup>3</sup> Liegt ein gewaltsamer Tod oder die Möglichkeit eines solchen vor, oder erscheint die Todesursache als zweifelhaft, hat die Ärztin oder der Arzt, die oder der den Tod festgestellt hat, das Institut für Rechtsmedizin beizuziehen.
 
-<sup>4</sup> Das Institut für Rechtsmedizin ordnet in allen ihm von den Ärztinnen oder Ärzten oder vom Zivilstandsamt gemeldeten Todesfällen die ihm notwendig erscheinenden Massnahmen an.
+<sup>4</sup> Das Institut für Rechtsmedizin ordnet in allen ihm von den Ärztinnen oder Ärzten oder von der Stadtgärtnerei gemeldeten Todesfällen die ihm notwendig erscheinenden Massnahmen an.
 
-<sup>5</sup> Die Ärztin oder der Arzt darf keine Todesbescheinigung ausstellen, wenn es sich bei dem Toten bzw. der Toten handelt um[^3]
+# 3. Die Anmeldung der Todesfälle
 
-\*
+###### § 9 Anmeldeverfahren
 
-- a) ihren Verlobten bzw. seine Verlobte, Ehegatten, ihre eingetragene Partnerin oder seinen eingetragenen Partner, die in faktischer Lebensgemeinschaft lebende Person,
-- b) Blutsverwandte in gerader Linie, Geschwister, Halbgeschwister oder deren Ehegatten, eingetragene Partnerin oder eingetragenen Partner oder in faktischer Lebensgemeinschaft lebende Person sowie
-- c) Personen, die zu ihr bzw. ihm im Mündel- oder Adoptionsverhältnis stehen.
+<sup>1</sup> Der Todesfall einer im Kanton wohnhaften Person ist bei der Stadtgärtnerei innert 2 Tagen anzumelden unter Vorlage der ärztlichen Todesbescheinigung sowie gegebenenfalls der schriftlichen Spitalanzeige und von Ausweispapieren der verstorbenen Person (Familienbüchlein bzw. Familienausweis, Niederlassungsausweis oder Aufenthaltsbewilligung).
 
-# III. Die Anmeldung der Todesfälle
+<sup>2</sup> Mit der Anmeldung des Todesfalles ist die Stadtgärtnerei über eine allfällige Belassung der Leiche im Sterbehaus in Kenntnis zu setzen. Sie informiert ihrerseits den Kantonsärztlichen Dienst.
 
-###### § 7 \* Anmeldeverfahren
+<sup>3</sup> Die Meldung des Todesfalles wird mit allen Unterlagen zur Beurkundung an das Zivilstandsamt weitergeleitet.
 
-<sup>1</sup> Der Todesfall ist unverzüglich beim Zivilstandsamt anzumelden unter Vorlage der ärztlichen Todesbescheinigung sowie gegebenenfalls der schriftlichen Spitalanzeige und von Ausweispapieren der verstorbenen Person (Familienbüchlein bzw. Familienausweis, Niederlassungsausweis oder Aufenthaltsbewilligung).
+###### § 10 Zur Anmeldung verpflichtete Personen
 
-<sup>2</sup> Mit der Anmeldung des Todesfalles ist das Zivilstandsamt über eine allfällige Belassung der Leiche im Sterbehaus in Kenntnis zu setzen. Es informiert seinerseits den Kantonsärztlichen Dienst. \*
+<sup>1</sup> Zur Anmeldung der Todesfälle bei der Stadtgärtnerei sind diejenigen Personen verpflichtet, denen nach den Bestimmungen der Eidgenössischen Zivilstandsverordnung die Pflicht zur Anzeige obliegt.
 
-###### § 8 Zur Anmeldung verpflichtete Personen
+###### § 11 Anordnung für die Bestattung
 
-<sup>1</sup> Zur Anmeldung der Todesfälle beim Zivilstandsamt sind diejenigen Personen verpflichtet, denen nach den Bestimmungen der Eidgenössischen Verordnung über das Zivilstandswesen die Pflicht zur Anzeige obliegt.
+<sup>1</sup> Bei der Anmeldung des Todesfalls sind die für die Bestattung erforderlichen Anordnungen zu treffen.
 
-###### § 9 Anordnungen für die Bestattung
+<sup>2</sup> Die Stadtgärtnerei bestimmt in der Regel den Zeitpunkt der Überführung der Leiche auf den Friedhof und setzt die Bestattungszeit fest, wobei den Wünschen der Angehörigen soweit als möglich Rechnung getragen wird.
 
-<sup>1</sup> Bei der Anmeldung des Todesfalles sind die für die Bestattung erforderlichen Anordnungen zu treffen.
-
-<sup>2</sup> Das Zivilstandsamt bestimmt in der Regel den Zeitpunkt der Überführung der Leiche auf den Friedhof und setzt die Bestattungszeit fest, wobei den Wünschen der Angehörigen soweit als möglich Rechnung getragen wird.
-
-<sup>3</sup> Die zur Anzeige des Todes verpflichtete Person hat insbesondere über nachfolgende Fragen verbindliche Erklärungen abzugeben, soweit keine Erklärung der verstorbenen Person über Anordnung und Durchführung der Bestattung gemäss § 20 des Bestattungsgesetzes vorliegt;
+<sup>3</sup> Die zur Anzeige des Todes verpflichtete Person hat insbesondere über nachfolgende Fragen verbindliche Erklärung abzugeben, soweit keine Erklärung der verstorbenen Person über Anordnung und Durchführung der Bestattung gemäss § 20 des Bestattungsgesetzes vorliegt:
 
 - a) welche Bestattungsart (Erdbestattung oder Kremation) gewünscht wird;
 - b) ob ein unentgeltlicher Sarg beansprucht wird;
 - c) ob ein unentgeltliches Leichenhemd beansprucht wird;
-- d) ob und wo die Leiche aufgebahrt und besichtigt werden darf, unter der Voraussetzung, dass eine Besichtigung aus sanitarischen oder ästhetischen Gründen möglich ist;
-- e) ob eine öffentliche oder eine stille Bestattung gewünscht wird und nach welcher Art diese gewünscht wird;
+- d) ob und wo die Leiche aufgebahrt und besichtigt werden darf, unter der Voraussetzung, dass eine Besichtigung aus hygienischen oder ästhetischen Gründen möglich ist;
+- e) ob eine öffentliche oder eine stille Bestattung gewünscht wird;
 - f) ob mit der Bestattung eine Trauerfeier verbunden werden soll;
-- g) ob der Sarg oder die Urne in einem unentgeltlichen Reihengrab, in einem Gemeinschaftsgrab, in einer Familienbeisetzungsstätte oder, gestützt auf eine entsprechende Bewilligung der zuständigen Behörde, ausserhalb der Basler Friedhöfe beigesetzt werden soll.
+- g) ob der Sarg oder die Urne in einem Reihengrab, in einem Gemeinschaftsgrab, in einem Familiengrab oder, gestützt auf eine entsprechende Bewilligung der zuständigen Behörde, ausserhalb der Basler Friedhöfe beigesetzt werden soll.
 
-<sup>4</sup> Sind keine Verwandten vorhanden, so können die unter Abs. 3 genannten Vereinbarungen mit einer der verstorbenen Person sonstwie nahe stehenden Person getroffen werden. In diesen Fällen ist jedoch, falls keine Erklärung der verstorbenen Person für Erdbestattung vorliegt und auch kein entsprechender Wille der verstorbenen Person anderweitig glaubhaft gemacht werden kann, Kremation und Beisetzung in einem Gemeinschaftsgrab anzuordnen.
+<sup>4</sup> Sind keine Verwandten vorhanden, so können die unter Abs. 3 genannten Vereinbarungen mit einer der verstorbenen Person sonstwie nahe stehende Person getroffen werden. In diesen Fällen ist jedoch, falls keine Erklärung der verstorbenen Person für eine Erdbestattung vorliegt und auch kein entsprechender Wille der verstorbenen Person anderweitig glaubhaft gemacht werden kann, eine Kremation und die Bestattung in einem anonymen Gemeinschaftsgrab anzuordnen, sofern dies nicht aus Gründen der Religionszugehörigkeit ausgeschlossen ist.
 
-<sup>5</sup> Nimmt sich niemand der Leiche an, so hat das Zivilstandsamt von sich aus die für die Bestattung erforderlichen Anordnungen zu treffen.
+<sup>5</sup> Nimmt sich niemand der Leiche an, so hat die Stadtgärtnerei von sich aus die für die Bestattung erforderlichen Anordnung zu treffen.
 
-###### § 10 Wahl der Bestattungsart
+###### § 12 Wahl der Bestattungsart
 
 <sup>1</sup> Jede im Kantonsgebiet wohnhafte über 16 Jahre alte urteilsfähige Person ist berechtigt zu bestimmen, ob im Falle ihres Ablebens bzw. der Bestattung im Kantonsgebiet ihre Leiche beerdigt oder kremiert werden soll.
 
-<sup>2</sup> Sie kann zu diesem Zweck entweder beim Zivilstandsamt unter Vorweisung ihrer Ausweisschriften eine entsprechende gebührenpflichtige Erklärung persönlich unterschreiben oder dem Zivilstandsamt eine solche Erklärung mit beglaubigter Unterschrift oder in Form einer eigenhändigen letztwilligen Verfügung einsenden.
+<sup>2</sup> Sie kann zu diesem Zweck entweder bei der Stadtgärtnerei unter Vorweisung ihrer Ausweisschriften eine entsprechende Erklärung persönlich unterschreiben oder der Stadtgärtnerei eine solche Erklärung mit beglaubigter Unterschrift oder in Form einer eigenhändigen letztwilligen Verfügung einsenden.
 
-<sup>3</sup> Das Zivilstandsamt hat bei der Anmeldung eines Todesfalles nachzusehen, ob eine solche Erklärung abgegeben wurde; gegebenenfalls hat es die von der verstorbenen Person gewünschte Bestattungsart anzuordnen.
+<sup>3</sup> Die Stadtgärtnerei hat bei der Anmeldung eines Todesfalles nachzusehen, ob eine solche Erklärung abgegeben wurde; gegebenenfalls hat es die von der verstorbenen Person gewünschte Bestattungsart anzuordnen.
 
-<sup>4</sup> Eine beim Zivilstandsamt hinterlegte Erklärung kann von der Person, die sie abgegeben hat, unter Vorweisung ihrer Ausweisschriften oder durch eine Rückzugserklärung jederzeit widerrufen werden.
+<sup>4</sup> Eine bei der Stadtgärtnerei hinterlegte Erklärung kann von der Person, die sie abgegeben hat, unter Vorweisung ihrer Ausweisschriften oder durch eine Rückzugserklärung jederzeit widerrufen werden.
 
-# IV. Einsargung
+# 4. Einsargung
 
-###### § 11 Särge
+###### § 13 Särge
 
-<sup>1</sup> Für jede Leiche stellt das Zivilstandsamt eine Sargkarte aus, die an der Kopfseite des Sarges anzubringen ist.
+<sup>1</sup> Für jede Leiche stellt die Stadtgärtnerei eine Sargkarte aus, die an der Kopfseite des Sarges anzubringen ist.
 
-<sup>2</sup> Wird ein unentgeltlicher Sarg beansprucht, so stellt das Zivilstandsamt den entsprechenden Gutschein aus.
+<sup>2</sup> Wird ein unentgeltlicher Sarg beansprucht, so stellt die Stadtgärtnerei den entsprechenden Gutschein aus.
 
-<sup>3</sup> Alle Särge sollen aus biologisch leicht abbaubarem Holzmaterial bestehen und mit Einschluss der Ausladungen in der Regel folgende Masse nicht überschreiten:
+<sup>3</sup> Alle Särge sollen aus biologisch leicht abbaubarem Holzmaterial (Weichholz) bestehen und mit Einschluss der Ausladungen in der Regel folgende Masse nicht überschreiten:
 
-|  | Für Kinder unter 2 Jahren | für Kinder von 2–14 Jahren | für Personen über 14 Jahre |
+|  | für Kinder unter 2 Jahren | für Kinder von 2-14 Jahren | für Personen über 14 Jahren |
 |---|---|---|---|
 | Länge | 1,00 m | 1,60 m | 2,00 m |
 | Breite | 0,40 m | 0,50 m | 0,70 m |
 | Höhe | 0,30 m | 0,40 m | 0,55 m |
 
-<sup>4</sup> Die Querleisten am Boden sollen 5 cm hoch sein bei Särgen für Erdbestattung und 2 cm hoch bei solchen für Feuerbestattung.
+<sup>4</sup> Die Querleisten am Boden sollen 5 cm hoch sein bei Särgen für Erdbestattungen und 2 cm hoch bei solchen für Kremationen.
 
-<sup>5</sup> Verlangen die Körpermasse der verstorbenen Person ein Überschreiten der obigen Masse, so hat dies die Sarglieferfirma der Stadtgärtnerei sofort mitzuteilen.
+<sup>5</sup> Verlangen die Körpermasse der verstorbenen Person ein Überschreiten der obigen Masse, so hat dies die Stadtgärtnerei der Sarglieferfirma sofort mitzuteilen.
 
-<sup>6</sup> Die Särge für die zu kremierenden Leichen dürfen ausser den Nägeln keinerlei metallene Bestandteile sowie keinerlei Einlagen (Polsterung, Stoffe, Federn, Kränze, Haare und dgl.) enthalten und dürfen nur mit Wasserfarbe angestrichen sein.
+<sup>6</sup> Die Särge für die zu kremierenden Leichen dürfen ausser Nägeln keinerlei metallene Bestandteile oder unübliche Sargbeigaben wie z.B. technische Geräte enthalten und dürfen nicht lackiert sein.
 
-<sup>7</sup> Eine Leiche, die von auswärts in einem Sarg aus Hartholz oder Holzsarg mit Metalleinlage eingeführt wird, muss in einem Sarg aus biologisch leicht abbaubarem Holzmaterial umgesargt werden. Soll sie kremiert werden, so ist eine Umsargung in einen Holzsarg erforderlich, wenn sie in einem Metallsarg eingeführt wurde oder der Holzsarg den obengenannten Bestimmungen nicht entspricht. Die Kosten der Umsargung und des Sarges aus biologisch leicht abbaubarem Holzmaterial gehen zu Lasten der Angehörigen. Mit der Umsargung ist eine private Bestattungsfirma zu beauftragen.
+<sup>7</sup> Allfällige Metalleinlagen in Särgen oder unübliche Sargbeigaben müssen entfernt werden.
 
-###### § 12 Ankleiden und Einsargen der Leiche
+<sup>8</sup> Entspricht ein Sarg nicht den vorangehend genannten Bestimmungen ist eine Umsargung notwendig. Mit der Umsargung ist ein Bestattungsunternehmen zu beauftragen. Die entstehenden Kosten gehen zu Lasten der Angehörigen.
 
-<sup>1</sup> Leichen sollen bekleidet sein, zu diesem Zweck wird ein unentgeltliches Leichenhemd abgegeben. Das bei einer Aufbahrung übliche Kopfkissen und die Decke müssen aus einem leicht abbaubaren natürlichen Rohstoff gefertigt sein.
+###### § 14 Ankleiden und Einsargen
 
-<sup>2</sup> Die Einsargung darf erst nach erfolgter ärztlicher Leichenschau vorgenommen werden; sie erfolgt bei Abgabe eines unentgeltlichen Sarges zu Lasten des Staates.
+<sup>1</sup> Leichen müssen bekleidet sein. Wird vom Recht der unentgeltlichen Bestattung Gebrauch gemacht, gibt die Stadtgärtnerei ein unentgeltliches Leichenhemd ab. Allfällige Kopfkissen und Decken müssen aus einem leicht abbaubaren natürlichen Rohstoff gefertigt sein.
 
-# V. Die Überführung auf einen Friedhof und Aufbahrung zu Hause
+<sup>2</sup> Die Einsargung darf erst nach erfolgter ärztlicher Leichenschau vorgenommen werden. Wird vom Recht der unentgeltlichen Bestattung Gebrauch gemacht, wird die Einsargung durch ein von der Stadtgärtnerei bestimmtes Bestattungsunternehmen durchgeführt.
 
-###### § 13 Überführung auf einen baselstädtischen Friedhof; Aufbahrung in Sterbehaus
+# 5. Die Überführung auf einen Friedhof und Aufbahrung zu Hause
 
-<sup>1</sup> Die Überführung einer verstorbenen Person auf einen baselstädtischen Friedhof oder an einen geeigneten Aufbahrungsort soll in der Regel möglichst umgehend und auf direktem Wege erfolgen.
+###### § 15 Überführung auf einen Friedhof; Aufbahrung im Sterbehaus
 
-<sup>2</sup> Eine verstorbene Person kann unter den Voraussetzungen von § 27 des Bestattungsgesetzes zu Hause aufgebahrt werden. Der Kantonsärztliche Dienst kann die Belassung im Sterbehaus aus hygienischen Gründen untersagen. \*
+<sup>1</sup> Die Überführung einer verstorbenen Person auf einen Friedhof oder an einen geeigneten Aufbahrungsort soll in der Regel möglichst umgehend und auf direktem Wege erfolgen.
 
-<sup>3</sup> Die Überführung der Leiche nach dem betreffenden Friedhof muss spätestens zwei Stunden vor der Bestattung erfolgen.
+<sup>2</sup> Eine verstorbene Person kann unter der Voraussetzung des § 27 des Bestattungsgesetzes bis zur Bestattung zu Hause aufgebahrt werden. Der Kantonsärztliche Dienst kann die Belassung im Sterbehaus aus hygienischen Gründen untersagen.
 
-###### § 14 Aufbahrung einer verstorbenen Person
+<sup>3</sup> Die Überführung der Leiche nach dem betreffenden Friedhof muss spätestens am Abend vor der Bestattung erfolgen. Ausnahmen müssen mit der Stadtgärtnerei besprochen werden.
 
-<sup>1</sup> Jede verstorbene Person wird in der Regel in einem gekühlten Aufbahrungsraum aufgebahrt.
+###### § 16 Aufbahrung einer verstorbenen Person
+
+<sup>1</sup> In der Regel wird die verstorbene Person in eine Kühlzelle gelegt. Auf Wunsch erfolgt eine Aufbahrung in einem Aufbahrungsraum.
 
 <sup>2</sup> Stark verstümmelte oder zersetzte Leichen oder Leichen von Verstorbenen, die an einer übertragbaren Krankheit litten, sind bis zu ihrer Bestattung in einem von den übrigen Leichen getrennten Raum aufzubahren.
 
-<sup>3</sup> Muss eine Leiche in eine Tiefkühlzelle gelegt werden, ist eine Gebühr zu entrichten.
+# 6. Die Ausfuhr und Einfuhr von Leichen und Urnen
 
-# VI. Die Ausfuhr und Einfuhr von Leichen und Urnen
+###### § 17 Ausfuhr von Leichen ins Ausland
 
-###### § 15 \* Ausfuhr von Leichen und Urnen ins Ausland
+<sup>1</sup> Wird für die Ausfuhr einer Leiche ins Ausland ein Leichenpass verlangt, wird dieser von der Stadtgärtnerei gegen eine Gebühr ausgestellt. Der Leichenpass darf erst ausgestellt werden, wenn die eidgenössischen Vorschriften über den Leichentransport erfüllt sind.
 
-<sup>1</sup> Wird für die Ausfuhr einer Leiche ins Ausland ein Leichenpass verlangt, wird dieser vom Zivilstandsamt gegen eine Gebühr ausgestellt. Der Leichenpass darf erst ausgestellt werden, wenn die eidgenössischen Vorschriften über den Leichentransport erfüllt sind.
+<sup>2</sup> Ist zusätzlich eine Einsargungsbescheinigung erforderlich, wird sie durch die Stadtgärtnerei ausgestellt.
 
-<sup>2</sup> Ist zusätzlich eine Einsargungsbescheinigung erforderlich, wird sie durch das Zivilstandsamt ausgestellt.
+###### § 18 Ausfuhr von Leichen in andere Kantone
 
-###### § 16 Ausfuhr von Leichen in andere Kantone
+<sup>1</sup> Wird die Leiche zur Kremation aus dem Kanton ausgeführt, bedarf es einer Bescheinigung des Institutes für Rechtsmedizin, dass gegen die Einäscherung der Leiche keine rechtlichen Bedenken bestehen.
 
-<sup>1</sup> … \*
+<sup>2</sup> Zur Ausfuhr einer ansteckungsgefährlichen Leiche bedarf es aufgrund der eidgenössischen Vorschriften einer Bewilligung der Kantonsärztin oder des Kantonsarztes.
 
-<sup>2</sup> Wird die Leiche zur Kremation aus dem Kanton ausgeführt, bedarf es einer Bescheinigung des Institutes für Rechtsmedizin, dass gegen die Einäscherung der Leiche im Hinblick auf die Strafverfolgung keine Bedenken bestehen.
+###### § 19 Ausfuhr von Urnen
 
-<sup>3</sup> Zur Ausfuhr einer ansteckungsgefährlichen Leiche bedarf es aufgrund der eidgenössischen Vorschriften einer Bewilligung des Kantonsarztes.
+<sup>1</sup> Zur Ausfuhr der Asche einer kremierten Leiche bedarf es einer Kremationsbescheinigung der Stadtgärtnerei. Die Ausfuhr darf nur in plombierten oder fest verschlossenen Urnen erfolgen.
 
-###### § 17 Ausfuhr von Urnen
+###### § 20 Einfuhr von Leichen
 
-<sup>1</sup> Zur Ausfuhr der Asche einer kremierten Leiche bedarf es einer gebührenpflichtigen Kremationsbescheinigung der Stadtgärtnerei. Die Ausfuhr darf nur in plombierten Urnen erfolgen.
+<sup>1</sup> In folgenden Fällen darf die Leiche einer ausserhalb des Kantonsgebietes verstorbenen Person eingeführt werden:
 
-###### § 18 Überführung von Leichen in den Kanton
+- a) wenn die verstorbene Person gemäss § 14 des Bestattungsgesetzes Anspruch auf unentgeltliche Bestattung hat;
+- b) wenn die verstorbene Person in einem bestehenden Familien- oder Reihengrab bestattet werden kann;
+- c) wenn für die verstorbene Person ein Familien- oder Reihengrab auf dem Friedhof am Hörnli, auf dem Wolfsgottesacker oder auf den Friedhöfen Bettingen oder Riehen erworben wird;
+- d) wenn die Leiche lediglich zu Zwecken der Kremation überführt, die Urne jedoch auswärts beigesetzt werden soll.
 
-<sup>1</sup> In folgenden Fällen darf die Leiche einer ausserhalb des Kantonsgebiets verstorbenen Person eingeführt werden: \*
+<sup>2</sup> Wird eine Leiche gemäss Abs. 1 lit. a bis d eingeführt, ist die Stadtgärtnerei vorgängig zu informieren.
 
-- a) Wenn die verstorbene Person gemäss § 14 des Gesetzes betreffend die Bestattungen Anspruch auf unentgeltliche Bestattung hat;
-- b) Wenn die verstorbene Person in einem bestehenden Familien- oder Reihengrab bestattet werden kann;
-- c) Wenn im Kanton wohnhafte Angehörige der verstorbenen Person ein Familien- oder Reihengrab auf dem Friedhof am Hörnli oder auf dem Gottesacker Riehen oder ein Familiengrab auf dem Gottesacker Wolf erwerben;
-- d) Wenn die Leiche lediglich zu Zwecken der Kremation überführt, die Urne jedoch auswärts beigesetzt werden soll.
+<sup>3</sup> Die für die Überführung verantwortliche Person hat eine amtliche Todesurkunde beizubringen. Soll die in den Kanton zu überführende Leiche kremiert werden, sind ferner beizubringen:
 
-<sup>2</sup> Wird eine Leiche gemäss Abs. 1 lit. a bis c eingeführt, ist das Zivilstandsamt vorgängig zu informieren. Bei Überführungen gemäss Abs. 1 lit. d ist die vorgängige Information an die Abteilung Bestattungswesen zu richten. \*
+- a) eine Erklärung der verstorbenen Person, dass sie die Kremation wünschte, oder eine solche der nächsten Angehörigen, dass sie die Kremation wünschen und dass ein gegenteiliger Wunsch der verstorbenen Person nicht geäussert wurde;
+- b) eine Bescheinigung der zuständigen Behörde des Sterbeortes, dass gegen die Kremation keine rechtlichen Bedenken bestehen.
 
-<sup>3</sup> Die für die Überführung verantwortliche Person hat eine amtliche Todesbescheinigung beizubringen. Soll die in den Kanton zu überführende Leiche kremiert werden, sind ferner beizubringen: \*
-
-- a) eine Erklärung der verstorbenen Person, dass sie Kremation wünschte, oder eine solche der nächsten Angehörigen, dass sie Kremation wünschen und dass ein gegenteiliger Wunsch der verstorbenen Person nicht geäussert wurde;
-- b) eine Bescheinigung der zuständigen Polizeibehörde des Sterbeortes, dass gegen die Kremation keine rechtlichen Bedenken bestehen.
-
-<sup>4</sup> Die Gesuchstellerinnen oder Gesuchsteller haben eine amtliche Todesbescheinigung beizubringen. Soll die in den Kanton zu überführende Leiche kremiert werden, sind ferner beizubringen:
-
-- a) eine Erklärung der verstorbenen Person, dass sie Kremation wünschte, oder eine solche der nächsten Angehörigen, dass sie Kremation wünschen und dass ein gegenteiliger Wunsch der verstorbenen Person nicht geäussert wurde;
-- b) eine Bescheinigung der zuständigen Polizeibehörde des Sterbeortes, dass gegen die Kremation keine rechtlichen Bedenken bestehen.
-
-###### § 19 \* Gebühren für eingeführte Leichen
-
-<sup>1</sup> Für eingeführte Leichen von Personen, denen nach § 14 des Gesetzes betreffend die Bestattungen kein Anspruch auf unentgeltliche Bestattung zusteht, sind folgende Gebühren zu entrichten:
-
-- a) eine Bestattungsgebühr für die Kosten der Aufbahrung der eingesargten Leiche im Leichenhause, der Benützung der Friedhofeinrichtungen sowie der Bestattung der Leiche in einem Sarggrab oder ihrer Einäscherung nebst der Beisetzung der Urne;
-- b) eine Gebühr für die Einäscherung einer Leiche einer auswärts verstorbenen Person im Krematorium, wenn die Urne unmittelbar nachher auswärts beigesetzt wird.
-
-###### § 20 \* Einfuhr von Urnen
+###### § 21 Einfuhr von Urnen
 
 <sup>1</sup> In folgenden Fällen dürfen Urnen eingeführt werden:
 
-- a) Wenn die verstorbene Person gemäss § 14 des Gesetzes betreffend die Bestattungen Anspruch auf unentgeltliche Bestattung hat;
-- b) Wenn die Urne in einem bestehenden Familien- oder Reihengrab bestattet werden kann;
-- c) Wenn im Kanton wohnhafte Angehörige der verstorbenen Person ein Familien- oder Reihengrab auf dem Friedhof am Hörnli oder auf dem Gottesacker Riehen oder ein Familiengrab auf dem Gottesacker Wolf erwerben.
+- a) wenn die verstorbene Person gemäss Bestattungsgesetz Anspruch auf unentgeltliche Bestattung hat;
+- b) wenn die Urne in einem bestehenden Familien- oder Reihengrab bestattet werden kann;
+- c) wenn für die verstorbene Person ein Familien- oder ein Reihengrab auf dem Friedhof am Hörnli, auf dem Wolfgottesacker oder auf den Friedhöfen Bettingen oder Riehen erworben wird.
 
-<sup>2</sup> Urnen dürfen nur in fest verschlossenem Zustand eingeführt werden.
+<sup>2</sup> Urnen dürfen nur in plombiertem oder fest verschlossenem Zustand eingeführt werden.
 
-<sup>3</sup> Die Abteilung Bestattungswesen ist vorgängig über die Einfuhr zu informieren.
+<sup>3</sup> Die Stadtgärtnerei ist vorgängig über die Einfuhr zu informieren.
 
-<sup>4</sup> Die für die Einfuhr verantwortliche Person hat einen amtlichen Todesschein und eine Kremationsbescheinigung beizubringen.
+<sup>4</sup> Die für die Einfuhr verantwortliche Person hat eine amtliche Todesurkunde und eine Kremationsbescheinigung beizubringen.
 
-###### § 21 \* Gebühren für eingeführte Urnen
+# 7. Die Bestattung
 
-<sup>1</sup> Für die Beisetzung eingeführter Urnen, für die nach § 14 des Gesetzes betreffend die Bestattungen kein Anspruch auf unentgeltliche Bestattung besteht, ist eine Beisetzungsgebühr zu entrichten.
-
-###### § 22 Umfang der unentgeltlichen Bestattung bei Ein- und Ausfuhr von Leichen und Urnen
-
-<sup>1</sup> Werden die Leichen von Personen, denen nach § 14 des Gesetzes betreffend die Bestattungen ein Anspruch auf unentgeltliche Bestattung im Kantonsgebiet zusteht, ein- oder ausgeführt, so erfährt dieser Anspruch folgende Einschränkungen:
-
-- a) wird bei einer auswärts verstorbenen, auf einem baselstädtischen Friedhof beigesetzten Person ein Anspruch auf einen Beitrag an einen einfachen Sarg geltend gemacht (§ 15 Abs. 2 BestattungsG), wird dieser auf entsprechendes Gesuch an die Stadtgärtnerei ausgerichtet;
-- b) soll die im Todeszeitpunkt im Kanton wohnhaft gewesene und hier verstorbene Person nicht im Kanton Basel-Stadt beigesetzt werden, besteht lediglich Anspruch auf unentgeltliche Lieferung des einfachen Sarges inklusive Einsargung und eines einfachen Leichenhemdes (§ 15 Abs. 3 BestattungsG). Wird ein privater Sarg gekauft, gehen dessen Kosten vollumfänglich zu Lasten der Hinterlassenschaft.
-
-<sup>2</sup> Soll die Urne einer Person, die Anspruch auf unentgeltliche Bestattung hatte, ausgeführt werden, so erfolgen alle Massnahmen bis und mit der Übergabe der plombierten Urne im Krematorium unentgeltlich. Die Kosten des Transportes nach dem auswärtigen Beisetzungsort und der dortigen Beisetzung gehen zu Lasten der Hinterlassenschaft.
-
-<sup>3</sup> Soll die Asche einer Person, die Anspruch auf unentgeltliche Bestattung hatte und auswärts kremiert wurde, im Kanton beigesetzt werden, so gehen die Kosten aller Massnahmen bis zur Übergabe der plombierten Urne auf dem hiesigen Friedhof zu Lasten der Angehörigen. Die Beisetzung der Urne erfolgt kostenlos.
-
-# VII. Die Bestattung
-
-###### § 23 Ort der Bestattung
+###### § 22 Ort der Bestattung
 
 <sup>1</sup> In der Regel erfolgen die Bestattungen auf dem Friedhof am Hörnli.
 
-<sup>2</sup> Auf dem Gottesacker Wolf können Bestattungen erfolgen, wenn ein bestehendes Familiengrab benützt werden kann oder ein solches neu erworben wird.
+<sup>2</sup> Auf dem Wolfgottesacker können Bestattungen erfolgen, wenn ein bestehendes Familiengrab benutzt werden kann oder ein solches neu erworben wird.
 
-<sup>3</sup> Einwohnerinnen und Einwohner sowie im Kanton wohnhafte Bürgerinnen und Bürger von Riehen können auf dem Gottesacker Riehen bestattet werden. In allen anderen Fällen wird die Bewilligung zur Bestattung nur erteilt, wenn ein bestehendes Reihen- oder Familiengrab benützt werden kann, oder wenn im Kanton wohnhafte Angehörige ein Familiengrab erwerben.
+<sup>3</sup> Die Gemeinden Bettingen und Riehen bestimmen im Rahmen der Vorschriften des Bestattungsgesetzes, wer auf ihren Friedhöfen bestattet werden darf.
 
-<sup>4</sup> Einwohnerinnen und Einwohner sowie Bürgerinnen und Bürger von Bettingen wie auch in dieser Gemeinde verstorbene Personen können auf dem Gottesacker Bettingen bestattet werden. In allen anderen Fällen wird die Bewilligung zur Bestattung nur erteilt, wenn ein bestehendes Reihengrab benützt werden kann.
+<sup>4</sup> Zur Bestattung auf dem Israelitischen Friedhof ist die Bewilligung der Israelitischen Gemeinde erforderlich.
 
-<sup>5</sup> Zur Bestattung auf dem Israelitischen Friedhof ist die Bewilligung der Israelitischen Gemeinde erforderlich.
+<sup>5</sup> Nichtmeldepflichtige Totgeburten können auf Wunsch in einem bestehenden Reihengrab, in einem anonymen Gemeinschaftsgrab für Totgeburten oder in einem Familiengrab beigesetzt werden. Die Bestattung erfolgt in einem speziellen Kleinstsarg.
 
-<sup>6</sup> Nichtmeldepflichtige Totgeburten können auf Wunsch in einem Kinderreihengrab, in einem bestehenden Reihengrab, in einem bestehenden oder neuen Familiengrab oder in einem besonderen anonymen Gemeinschaftsgrab beigesetzt werden. Die Bestattung erfolgt in einem speziellen Kleinstsarg.
+###### § 23 Zeitpunkt der Bestattung
 
-###### § 24 Zeitpunkt der Bestattung
-
-<sup>1</sup> Die Bestattung darf erst erfolgen, wenn das Zivilstandsamt aufgrund der ordentlich ausgefüllten Todesbescheinigung der Ärztin oder des Arztes bzw. des gerichtsärztlichen Dienstes die Bewilligung dazu erteilt hat.
+<sup>1</sup> Die Bestattung darf erst erfolgen, wenn die Stadtgärtnerei aufgrund der ordentlich ausgefüllten Todesbescheinigung der Ärztin oder des Arztes bzw. des gerichtsärztlichen Dienstes die Bewilligung dazu erteilt hat.
 
 <sup>2</sup> Die Bestattung soll in der Regel innert längstens 72 Stunden nach eingetretenem Tode stattfinden, wobei allfällige Anordnungen der verstorbenen Person zu berücksichtigen sind.
 
-<sup>3</sup> An Samstagen und gesetzlichen Ruhetagen werden in der Regel keine Bestattungen vorgenommen.
+<sup>3</sup> An Samstagen und gesetzlichen Ruhetagen werden keine Bestattungen vorgenommen.
 
-<sup>4</sup> Die Bestattungszeiten werden von der zuständigen Friedhofbehörde festgelegt, unter Berücksichtigung der Wünsche der Hinterbliebenen.
+<sup>4</sup> Die Bestattungszeiten werden von der Stadtgärtnerei festgelegt.
 
-###### § 25 Trauerfeier
+###### § 24 Trauerfeier
 
-<sup>1</sup> Soll bei der Bestattung eine Trauerfeier abgehalten werden, so wird der dazu erforderliche Raum unentgeltlich zur Verfügung gestellt. Nichtberechtigte bezahlen eine Gebühr.
+<sup>1</sup> Soll bei der Bestattung eine Trauerfeier abgehalten werden, so wird der dazu erforderliche Raum für eine beschränkte Dauer zur Verfügung gestellt.
 
-<sup>2</sup> Die musikalische Gestaltung von Abdankungsfeiern erfolgt in dem vom Bau- und Verkehrsdepartement bezeichneten Rahmen unentgeltlich. Die für den Orgeldienst zugelassenen Organisten und Organistinnen werden nach einem vom Bau- und Verkehrsdepartement festgelegten Tarif entschädigt.
+<sup>2</sup> Für einen allfälligen Orgeldienst im Rahmen einer Trauerfeier sind die von der Stadtgärtnerei zugelassenen Organistinnen und Organisten beizuziehen.
 
 <sup>3</sup> Der Beizug einer geistlichen Person oder einer Abdankungsrednerin bzw. eines Abdankungsredners ist im Rahmen der Anordnungen der verstorbenen Person Sache der Angehörigen.
 
-###### § 26 Verfahren bei Erdbestattungen
+###### § 25 Verfahren bei Erdbestattungen
 
-<sup>1</sup> Bei Erdbestattungen wird der Sarg spätestens eine halbe Stunde vor der Trauerfeier geschlossen. Von der Aufbahrungshalle aus erfolgt die Überführung des Sarges nach dem Grab unter Anschluss des Trauergeleites. Auf Wunsch der Angehörigen erfolgt die Überführung des Sarges nach dem Grabe während der Trauerfeier in der Kapelle.
+<sup>1</sup> Bei Erdbestattungen wird der Sarg spätestens eine halbe Stunde vor der Trauerfeier geschlossen. Nach der Trauerfeier erfolgt die Überführung des Sarges zum Grab unter Anschluss des Trauergeleites. Auf Wunsch der Angehörigen erfolgt die Überführung des Sarges zum Grab während der Trauerfeier in der Kapelle.
 
-<sup>2</sup> Sofern keine sanitarischen Bedenken dagegen bestehen, kann auf Wunsch die Leiche im geschlossenen Sarg während der Trauerfeier in einer hierzu eingerichteten Kapelle aufgebahrt werden. Der Sarg wird mit einem Sargtuch zugedeckt.
+<sup>2</sup> Sofern keine hygienischen Bedenken dagegen bestehen, kann auf Wunsch die Leiche im geschlossenen Sarg während der Trauerfeier in einer hierzu eingerichteten Kapelle aufgebahrt werden. Der Sarg wird mit einem Sargtuch zugedeckt. Beim Vorliegen wichtiger Gründe kann die Stadtgärtnerei Ausnahmen zulassen.
 
-<sup>3</sup> Nach erfolgter Versenkung des Sarges in das Grab wird dieses zugefüllt, in ordentlichen Zustand gebracht und bis zur Setzung eines definitiven Grabmales, längstens aber auf die Dauer von sieben Monaten, durch die befristete Anbringung einer Tafel mit dem Namen der verstorbenen Person oder einem einfachen Holzkreuz gekennzeichnet. Die Stadtgärtnerei regelt deren zulässige Masse.
+<sup>3</sup> Nach erfolgter Versenkung des Sarges in das Grab wird dieses zugefüllt, in ordentlichen Zustand gebracht bis zur Setzung eines definitiven Grabmales, längstens aber auf die Dauer von zwölf Monaten, durch die befristete Anbringung einer Tafel mit dem Namen der verstorbenen Person gekennzeichnet. Die Angehörigen können während der gleichen Frist statt der Tafel ein provisorisches privates Holzkreuz gemäss den Vorschriften der Stadtgärtnerei anbringen.
 
-###### § 27 Verfahren bei Kremationen
+###### § 26 Verfahren bei Kremationen
 
-<sup>1</sup> Bei Kremationen wird, sofern keine sanitarischen Bedenken dagegen bestehen, der spätestens eine halbe Stunde vorher geschlossene Sarg während der Feier im Abdankungsraum aufgebahrt und mit einem Sargtuch zugedeckt.
+<sup>1</sup> Bei Kremationen wird, sofern keine hygienischen Bedenken dagegen bestehen, der spätestens eine halbe Stunde vorher geschlossene Sarg während der Feier im Abdankungsraum aufgebahrt. Der Sarg wird mit einem Sargtuch zugedeckt. Beim Vorliegen wichtiger Gründe kann die Stadtgärtnerei Ausnahmen zulassen.
 
 <sup>2</sup> Nach der Kremation der Leiche wird die Asche in eine Urne gefüllt. Die Urne wird plombiert und mit einem Plättchen versehen, auf welchem der Name der verstorbenen Person eingraviert ist.
 
-<sup>3</sup> Bei Urnenfeiern wird die Urne während der Feier im Abdankungsraum aufgestellt und mit einem Tuch zugedeckt. Vom Abdankungsraum aus erfolgt die Überführung der Urne nach einem Grab unter Anschluss des Trauergeleits.
+<sup>3</sup> Bei Urnenfeiern wird die Urne während der Feier im Abdankungsraum aufgestellt. Die Urne wird mit einem Tuch zugedeckt. Beim Vorliegen wichtiger Gründe kann die Stadtgärtnerei Ausnahmen zulassen. Vom Abdankungsraum aus erfolgt die Überführung der Urne zum Grab unter Anschluss des Trauergeleites.
 
-###### § 28 Beisetzung der Urnen
+###### § 27 Beisetzung der Urnen
 
-<sup>1</sup> Die Beisetzung der Urne auf dem Friedhof erfolgt in der Regel am Tage nach der Kremation zu einer mit den Angehörigen vereinbarten Zeit.
+<sup>1</sup> Die Beisetzung der Urne auf dem Friedhof erfolgt zu einem mit den Angehörigen vereinbarten Zeitpunkt.
 
-<sup>2</sup> Die Urne wird in dem für sie vorgesehenen Grab beigesetzt. Bis zur Setzung eines definitiven Grabmales, längstens aber für die Dauer von vier Monaten, wird das Grab durch die befristete Anbringung einer Tafel mit dem Namen der verstorbenen Person oder einem einfachen Holzkreuz gekennzeichnet. Die Stadtgärtnerei regelt deren zulässige Masse.
+<sup>2</sup> Die Urne wird in dem für sie vorgesehenen Grab beigesetzt. Bis zur Setzung eines definitiven Grabmales, längstens aber für die Dauer von zwölf Monaten, wird das Grab durch die befristete Anbringung einer Tafel mit dem Namen der verstorbenen Person gekennzeichnet. Die Angehörigen können während der gleichen Frist statt der Tafel ein provisorisches privates Holzkreuz gemäss den Vorschriften der Stadtgärtnerei anbringen.
 
-<sup>3</sup> Urnen können dem Friedhof zur Aufbewahrung im Krematorium bis auf die Dauer von sechs Monaten übergeben werden. Wird nach Ablauf dieser Frist nicht darüber verfügt, werden sie in einem Gemeinschaftsgrab beigesetzt.
+<sup>3</sup> Urnen können dem Friedhof am Hörnli zur Aufbewahrung für eine Dauer von maximal sechs Monaten übergeben werden. Wird nach Ablauf dieser Frist nicht darüber verfügt, werden sie in einem anonymen Gemeinschaftsgrab beigesetzt.
 
-<sup>4</sup> Urnen können in bestehenden Gräbern beigesetzt werden, sofern die Benützungsdauer noch mindestens zehn Jahre beträgt. Für eine Benützungsdauer von fünf bis zehn Jahren muss eine Bescheinigung unterzeichnet werden, die auf dem Bestattungsbüro zu hinterlegen ist.
+<sup>4</sup> Urnen können in bestehenden Gräbern beigesetzt werden, sofern die Benutzungsdauer noch mindestens zehn Jahre beträgt oder wenn die Angehörigen bei einer Benutzungsdauer von fünf bis zehn Jahren eine Bescheinigung betreffend Beschränkung der Ruhezeit unterzeichnet haben, die bei der Stadtgärtnerei zu hinterlegen ist.
 
-###### § 29 Andere Beisetzungsformen
+###### § 28 Andere Beisetzungsformen
 
-<sup>1</sup> Erfolgt die Bestattung einer verstorbenen Person mit entsprechend zuvor eingeholter Bewilligung ausserhalb eines öffentlichen Friedhofs, müssen sämtliche gesetzlichen Erfordernisse erfüllt sein. Die Verantwortung für eine ordnungsgemässe Beisetzung liegt bei den Hinterbliebenen. Die Stadtgärtnerei des Bau- und Verkehrsdepartementes übt die Kontrolle aus.
+<sup>1</sup> Erfolgt die Bestattung einer verstorbenen Person mit entsprechend zuvor eingeholter Bewilligung ausserhalb eines öffentlichen Friedhofs, müssen sämtliche Erfordernisse erfüllt sein. Die Verantwortung für eine ordnungsgemässe Bestattung liegt bei den Hinterbliebenen. Die Stadtgärtnerei übt die Kontrolle aus.
 
-<sup>2</sup> Soll die Asche einer verstorbenen Person ausserhalb eines Friedhofs verstreut oder aufbewahrt werden, geht die Verantwortung für die Urne nach der Übergabe auf dem Friedhof am Hörnli an die Angehörigen auf diese über. Wird eine Bestattungsfirma mit dieser Aufgabe betraut, trägt diese die Verantwortung für einen ordnungsgemässen Ablauf.
+<sup>2</sup> Soll die Asche einer verstorbenen Person ausserhalb eines Friedhofes verstreut oder aufbewahrt werden, geht die Verantwortung für die Urne nach der Übergabe auf dem Friedhof am Hörnli an die Angehörigen über. Wird ein Bestattungsunternehmen mit dieser Aufgabe betraut, trägt dieses die Verantwortung für einen ordnungsgemässen Ablauf.
 
-# VIII. Die Beisetzungsstätten
+# 8. Die Beisetzungsstätten
 
-## a) unentgeltliche Gräber
+## 8.1. Reihengräber
 
-###### § 30 Die unentgeltlichen Gräber bei Erdbestattungen
+###### § 29 Erdreihengräber
 
-<sup>1</sup> Für die Beisetzung eingesargter Leichen werden je nach Alter der Verstorbenen folgende Arten von Sargreihengräbern zur Verfügung gestellt:
+<sup>1</sup> Für die Bestattung eingesargter Leichen werden je nach Alter der Verstorbenen folgende Arten von Erdreihengräbern zur Verfügung gestellt:
 
-- a) Reihengräber für Kinder;
-- b) Reihengräber für Erwachsene.
+- a) Erdreihengräber für Kinder;
+- b) Erdreihengräber für Erwachsene.
 
-<sup>2</sup> Jedes Reihengrab soll für die Besorgung zugänglich sein. Ebenso soll bei jedem Reihengrab ein Grabmal aufgestellt werden können.
+<sup>2</sup> In einem mit einer eingesargten Leiche belegten Erdreihengrab kann nur eine zusätzliche Urne beigesetzt werden.
 
-###### § 31 Unentgeltliche Gräber bei Kremationen
+<sup>3</sup> Jedes Erdreihengrab soll für die Besorgung zugänglich sein. Ebenso soll bei jedem Erdreihengrab ein Grabmal aufgestellt werden können.
 
-<sup>1</sup> Für die Beisetzung von Urnen werden Urnenreihengräber zur Verfügung gestellt.
+###### § 30 Urnenreihengräber
 
-<sup>2</sup> Urnen können auch in einem bereits belegten Reihengrab beigesetzt werden. Dadurch wird die Ruhefrist des Grabes nicht verlängert.
+<sup>1</sup> Für die Beisetzung von Urnen werden folgende Arten von Urnenreihengräber zur Verfügung gestellt:
 
-<sup>3</sup> Urnen können auch in einem Gemeinschaftsgrab beigesetzt werden, sofern von der verstorbenen Person oder deren Angehörigen keine anderslautenden Verfügungen getroffen worden sind.
+- a) Urnenreihengräber mit Bepflanzung;
+- b) Urnenreihengräber ohne Bepflanzung (Wiesengräber).
 
-###### § 32 Zuteilung der unentgeltlichen Gräber
+<sup>2</sup> In einem mit einer Urne einfach belegten Urnenreihengrab kann höchstens eine weitere Urne beigesetzt werden.
 
-<sup>1</sup> Die Zuteilung der unentgeltlichen Beisetzungsstätten auf den einzelnen jeweils in Benützung stehenden Abteilungen des Friedhofes erfolgt durch die Stadtgärtnerei bzw. die Gemeinden.
+<sup>3</sup> Jedes Urnenreihengrab soll für die Besorgung zugänglich sein. Ebenso soll bei jedem Urnenreihengrab ein Grabmal aufgestellt werden können.
 
-<sup>2</sup> Beisetzungen sollen in fortlaufender Reihenfolge stattfinden.
+###### § 31 Zuteilung der Reihengräber
 
-###### § 33 Benützungsdauer der unentgeltlichen Gräber
+<sup>1</sup> Die Zuteilung der Reihengräber erfolgt durch die Stadtgärtnerei.
 
-<sup>1</sup> Das Recht zur Benützung eines unentgeltlichen Grabes erstreckt sich auf die Dauer einer Ruhefrist von normalerweise 20 Jahren.
+<sup>2</sup> Die Bestattungen finden in fortlaufender Reihenfolge statt.
 
-###### § 34 Gemeinschaftsgräber
+###### § 32 Benutzungsdauer der Reihengräber
 
-<sup>1</sup> Für die anonyme Beisetzung von Urnen besteht ein Gemeinschaftsgrab. Angehörige der hier Bestatteten haben keine Möglichkeit, ein Grabmal zu stellen, eine Beschriftung und eine Anpflanzung oder Ähnliches anzubringen. Ausschmückung und Unterhalt dieses Gemeinschaftsgrabes sind Sache der Stadtgärtnerei.
+<sup>1</sup> Das Recht zur Benutzung eines Reihengrabes erstreckt sich auf die Dauer einer Ruhefrist von 20 Jahren.
 
-<sup>2</sup> Urnen von Verstorbenen, für die gemäss § 9 Abs. 4 und 5 dieser Verordnung die Kremation angeordnet wurde, werden in diesem Grabe beigesetzt.
+<sup>2</sup> Durch eine zusätzliche Urnenbestattung wird die Ruhefrist gemäss Abs. 1 nicht verlängert.
 
-<sup>3</sup> Sterbliche Überreste von Menschen, die ihren Körper der Lehre und Forschung zur Verfügung stellen, werden im Gemeinschaftsgrab des Anatomischen Institutes beigesetzt, sofern nichts anderes angeordnet wurde.
+## 8.2. Gemeinschaftsgräber
 
-###### § 35 Gemeinschaftsgrab mit Namensnennung
+###### § 33 Anonyme Gemeinschaftsgräber
 
-<sup>1</sup> Mit der Möglichkeit der Namensnennung kann ein Gemeinschaftsgrab für Urnen erstellt und unterhalten werden.
+<sup>1</sup> Urnen können auch in einem anonymen Gemeinschaftsgrab beigesetzt werden, sofern von der verstorbenen Person oder deren Angehörigen keine anders lautenden Verfügungen getroffen worden sind. Angehörige der hier Bestatteten haben keine Möglichkeit, bei der Beisetzung dabei zu sein, ein Grabmal zu stellen, eine Beschriftung und eine Anpflanzung oder Ähnliches anzubringen. Die Ausschmückung und der Unterhalt dieses anonymen Gemeinschaftsgrabes sind Sache der Stadtgärtnerei.
 
-## b) entgeltliche Gräber
+<sup>2</sup> Urnen von Verstorbenen, für die gemäss § 11 Abs. 4 und 5 dieser Verordnung die Kremation angeordnet wurde, werden in diesem Grabe beigesetzt.
 
-###### § 36 Arten der Familiengräber
+<sup>3</sup> Sterbliche Überreste von Menschen, die ihren Körper der Lehre und Forschung zur Verfügung stellen, werden in einem besonderen anonymen Gemeinschaftsgrab auf dem Friedhof am Hörnli beigesetzt, sofern nichts anderes angeordnet wurde.
 
-<sup>1</sup> Für die Beisetzung eingesargter Leichen und von Urnen werden, soweit dies die jeweiligen Verhältnisse zulassen, gegen Bezahlung folgende Arten von Familiengräbern abgegeben:
+<sup>4</sup> Nicht meldepflichtige Totgeburten werden in einem besonderen, anonymen Gemeinschaftsgrab auf dem Friedhof am Hörnli beigesetzt, sofern nichts anderes angeordnet wurde.
 
-- a) ausgemauerte Familiengräber für Leichen;
-- b) unausgemauerte Familiengräber für Leichen;
-- c) Familienurnengräber und -urnennischen;
-- d) grössere Familienbeisetzungsstätten an geeigneten Stellen des Friedhofes.
+###### § 34 Gemeinschaftsgrab mit Namensnennung
 
-###### § 37 Dimensionen und Anzahl der Belegungen der Familiengräber
+<sup>1</sup> Die Stadtgärtnerei kann ein Gemeinschaftsgrab für Urnen mit der Möglichkeit der Namensnennung erstellen und unterhalten.
 
-<sup>1</sup> Die Ausführungsbestimmungen über die Grösse der Familiengräber werden vom Bau- und Verkehrsdepartement auf Vorschlag der Stadtgärtnerei bzw. von der Gemeinde Riehen erlassen
+<sup>2</sup> Angehörige der hier Bestatteten haben die Möglichkeit, bei der Beisetzung dabei zu sein.
 
-<sup>2</sup> In allen Familiengräbern kann auf Gesuch hin über die Zahl der zulässigen Leichen hinaus, soweit der verfügbare Raum dies zulässt und die gesetzliche Ruhefrist gewährleistet ist, für jede eingesargte Leiche, seit deren Beisetzung mindestens 20 Jahre verflossen sind, eine neue beigesetzt werden. Für die Bewilligung wird eine Gebühr verlangt. Der Entscheid darüber wird von der Stadtgärtnerei bzw. der Gemeinde Riehen getroffen, wobei in erster Linie die hygienischen und sanitarischen Aspekte zu berücksichtigen sind.
+## 8.3 Familiengräber
 
-<sup>3</sup> In den Erdbestattungs-Familiengräbern können auch Urnen beigesetzt werden, soweit der Raum ausreicht.
+###### § 35 Arten der Familiengräber
 
-<sup>4</sup> Die Kosten für die allfällige Tieferlegung der Gebeine müssen von den Angehörigen übernommen werden.
+<sup>1</sup> Soweit es die Verhältnisse zulassen, werden für die Bestattung eingesargter Leichen und Urnen, auf Wunsch von Familiengemeinschaften und anderen, mit der verstorbenen Person verbundenen Gemeinschaften, gegen Bezahlung folgende Arten von Familiengräbern abgegeben:
 
-<sup>5</sup> Für Schäden, die an benachbarten Grabstätten und Anlagen durch weitere Beisetzungen entstehen, haben die Angehörigen aufzukommen.
+- a) ausgemauerte Familiengräber;
+- b) unausgemauerte Familiengräber;
+- c) Familienurnengräber und offene oder geschlossene Familienurnennischen ausschliesslich für Urnen;
+- d) grössere Familiengräber für Gemeinschaften jeglicher Art nach Festlegung der Stadtgärtnerei für Leichen und Urnen;
+- e) spezielle Beisetzungsstätten.
 
-###### § 38 Erwerb von Familiengräbern
+###### § 36 Dimensionen und Anzahl der Belegungen der Familiengräber
 
-<sup>1</sup> Im Voraus können Familiengräber nur von im Kanton wohnhaften Personen erworben werden.
+<sup>1</sup> Die Ausführungsbestimmungen über die Grösse der Familiengräber werden von der Stadtgärtnerei erlassen.
 
-<sup>2</sup> Der Anspruch auf unentgeltliche Bestattung schliesst das Recht ein, anstelle eines unentgeltlichen Reihengrabes ein Familiengrab käuflich erwerben zu können
+<sup>2</sup> Die Stadtgärtnerei legt für alle Familiengräber die zulässige Zahl der eingesargten Leichen resp. Urnen fest, welche dort bestattet werden können.
 
-<sup>3</sup> Zur Beisetzung einer auswärts verstorbenen Person, die keinen Anspruch auf unentgeltliche Bestattung hat, kann nach Massgabe des vorhandenen Bodens ein Nutzungsrecht für ein Familiengrab nur abgegeben werden, wenn der Kauf durch im Kanton wohnhafte Angehörige erfolgt.
+<sup>3</sup> In Familiengräbern können auf Gesuch hin über die Zahl der zulässigen eingesargten Leichen hinaus, weitere eingesargte Leichen beigesetzt werden, wenn die Ruhefrist von 20 Jahren auch von der zuletzt beigesetzten Leiche eingehalten ist.
 
-<sup>4</sup> Ebenso kann für Verlegungen nach Ablauf der gesetzlichen Ruhefrist ein Nutzungsrecht für ein Familiengrab nur von im Kanton wohnhaften Angehörigen der verstorbenen Person käuflich erworben werden.
+<sup>4</sup> Die Kosten für die allfällige Tieferlegungen der Gebeine müssen von den Angehörigen übernommen werden.
 
-###### § 39 Familienurnengräber
+<sup>5</sup> Für Schäden, die an benachbarten Gräber und Anlagen durch weitere Bestattungen entstehen, haben die Angehörigen aufzukommen.
 
-<sup>1</sup> Zur ausschliesslichen Beisetzung von Urnen werden gegen Bezahlung der Nutzungsgebühr Familienurnengräber abgegeben.
+###### § 37 Abgabe von Familiengräbern
 
-<sup>2</sup> Ferner werden zur ausschliesslichen Beisetzung von Urnen bei Friedhöfen mit Urnennischen gegen Bezahlung der Nutzungsgebühr offene oder geschlossene Urnennischen abgegeben.
+<sup>1</sup> Das Nutzungsrecht für Familiengräber kann von Einzelpersonen, Familien, Erbgemeinschaften oder anderen, mit der verstorbenen Person verbundenen Gemeinschaften, im Voraus oder bei Todesfall gegen Bezahlung erworben werden, sofern die Platzverhältnisse dies zulassen.
 
-###### § 40 Grössere Gräber
+<sup>2</sup> Zur Bestattung einer auswärts verstorbenen Person, die keinen Anspruch auf unentgeltliche Bestattung hat, kann gegen Bezahlung ein Familiengrab abgegeben werden, sofern die Platzverhältnisse dies zulassen.
 
-<sup>1</sup> An geeigneten Stellen der Friedhöfe (auf Wiesenplätzen, in Baumalleen und Waldlichtungen) können an Familien und Gemeinschaften Gräber gegen Bezahlung abgegeben werden. Die Stadtgärtnerei bzw. die Gemeinden Bettingen und Riehen bestimmen die Eignung des Platzes und die maximale Zahl der eingesargten Leichen, die in diesen Gräbern beigesetzt werden dürfen.
+###### § 38 Spezielle Beisetzungsstätten
 
-<sup>2</sup> Urnen können in diesen Gräbern ebenfalls bestattet werden, soweit der Raum ausreicht.
+<sup>1</sup> An geeigneten Stellen der Friedhöfe können gegen Bezahlung spezielle Beisetzungsstätten zur Verfügung gestellt werden.
 
-###### § 41 Benützungsdauer
+###### § 39 Nutzungsdauer der Familiengräber
 
-<sup>1</sup> Die Familiengräber werden je nach Wahl für eine Benützungsdauer von 20 oder 40 Jahren abgegeben. Sofern Angehörige nach Ablauf dieser Frist eine Verlängerung wünschen, kann diese gegen Bezahlung für eine weitere Anzahl von Jahren gewährt werden.
+<sup>1</sup> Die Familiengräber werden je nach Wahl für eine Nutzungsdauer von 20 bis 40 Jahren, endend jeweils auf Abschluss eines Kalenderjahres, in besonderen Fällen für eine längere Dauer abgegeben.
 
-<sup>2</sup> Die in § 40 genannten grösseren Gräber werden nur auf Friedhofdauer abgegeben.
+<sup>2</sup> Die Nutzungsdauer darf nicht kürzer sein als die Dauer der Ruhefrist der Bestatteten.
 
-###### § 42 Preise der Nutzungsrechte für Familiengräber, Graburkunde
+<sup>3</sup> Soweit die gewählte Nutzungsdauer für die Einhaltung der Ruhefrist nicht ausreicht, muss die Nutzungsdauer entsprechend verlängert werden. Der Betrag der pro rata Nachzahlung wird aufgrund der bei der Verlängerung geltenden Grabpreise errechnet.
 
-<sup>1</sup> Der Preis eines Nutzungsrechtes für ein Familiengrab richtet sich nach der Grösse, Lage und Benützungsdauer und wird vom Bau- und Verkehrsdepartement auf Antrag der Stadtgärtnerei für jede einzelne Grabart bzw. von der Gemeinde Riehen bestimmt.
+<sup>4</sup> Nach Ablauf der Nutzungsdauer kann das Nutzungsrecht gegen entsprechende Bezahlung für weitere 10 Jahre oder länger gewährt werden.
 
-<sup>2</sup> Allfällige Kosten für bauliche Einrichtung (Ausmauerung) und die Kosten der gärtnerischen Anlage sind von der Erwerberin bzw. dem Erwerber eines Familiengrabes zu übernehmen.
+<sup>5</sup> Wird nach Ablauf der Nutzungsdauer oder durch Verzicht auf das Nutzungsrecht an einem Familiengrab dieses geräumt, werden die noch vorhanden Gebeine tiefer gelegt oder in einem nicht zugänglichen Sammelgrab beigesetzt. Urnen werden im vorerwähnten Sammelgrab ausgeschüttet.
 
-<sup>3</sup> Der Erwerberin bzw. dem Erwerber eines Nutzungsrechtes für ein Familiengrab wird eine Urkunde ausgestellt.
+###### § 40 Preise der Nutzungsrechte für Familiengräber
 
-###### § 43 Allgemeine Bedingungen
+<sup>1</sup> Der Preis eines Nutzungsrechts für ein Familiengrab richtet sich nach der Grösse, Lage und Nutzungsdauer der einzelnen Grabarten. Er wird von der Stadtgärtnerei bestimmt.
 
-<sup>1</sup> Die Gebühren für Familiengräber sind bei deren Erwerb für die ganze Benützungsdauer zu entrichten.
+<sup>2</sup> Im Preis des Nutzungsrechts beim erstmaligen Erwerb sind die Kosten für bauliche Einrichtungen (Ausmauerung und Fundament), für die Daueranpflanzung, für das Wiederherrichten der Grabstätte nach der ersten Bestattung und für den minimalen gärtnerischen Unterhalt der Grabstätte inbegriffen.
 
-<sup>2</sup> Werden in einem auf 20 Jahre erworbenen Familiengrab während der Benützungsdauer nach der ersten Beisetzung weitere eingesargte Leichen beigesetzt, so ist die Benützungsdauer durch Nachzahlung eines pro rata-Betrages auf eine neue 20jährige Dauer zu verlängern. Dieser Betrag wird aufgrund der bei der Verlängerung geltenden Grabpreise errechnet. Wird nach Ablauf der Benützungsdauer ein Familiengrab geräumt, werden die noch vorhandenen Gebeine in einem gemeinsamen Grab beigesetzt oder tiefer gelegt.
+<sup>3</sup> Im Preis des Nutzungsrechts bei einer Verlängerung des Nutzungsrechts sind die Kosten für den minimalen gärtnerischen Unterhalt der Grabstätte inbegriffen.
 
-<sup>3</sup> Urnen können gemäss § 28 Abs. 4 ohne Nachzahlung der Benützungsdauer beigesetzt werden.
+###### § 41 Allgemeine Bedingungen, Graburkunde
 
-###### § 44 Besondere Bedingungen
+<sup>1</sup> Die Stadtgärtnerei legt die Zahlungsbedingungen fest. Nach Eingang der jeweils festgelegten Zahlung wird der Erwerberin resp. dem Erwerber eines Nutzungsrechts an einem Familiengrab eine Graburkunde ausgestellt. Der Preis für ein Familiengrab ist bei deren Erwerb für die ganze Nutzungsdauer zu entrichten. Die Bezahlung muss vor der ersten Bestattung erfolgen.
 
-<sup>1</sup> Soweit dies zur Wahrung des ästhetischen Charakters der Friedhofanlage notwendig ist, kann das Bau- und Verkehrsdepartement auf Antrag der Stadtgärtnerei bzw. der Gemeinde Riehen oder Bettingen an die Abgabe von Familiengräbern Bedingungen über Grösse, Form und Material der Grabmäler und über die Art der Anpflanzung knüpfen.
+<sup>2</sup> Beim Erwerb eines Nutzungsrechts an einem Familiengrab wird in dringlichen Fällen vor der ersten Bestattung eine Vorauszahlung in bar verlangt.
 
-<sup>2</sup> Zum gleichen Zweck kann es bzw. sie die Bedingung stellen, dass für derartige Gräber die Lieferung des Materials für das Grabmal und die Anpflanzung, sowie der gärtnerische Unterhalt der Stadtgärtnerei bzw. der Gemeindegärtnerei übertragen werden. Für die Kosten der gärtnerischen Arbeiten kann eine Sicherstellung auf die Dauer der Benützung des Grabes verlangt werden.
+###### § 42 Besondere Bedingungen
 
-###### § 45 Übertragung von Nutzungsrechten für Familiengräber
+<sup>1</sup> Soweit dies zur Wahrung des ästhetischen Charakters der Friedhofanlage notwendig ist, kann die Stadtgärtnerei an die Abgabe von Familiengräbern Bedingungen über Grösse, Form und Material der Grabmäler und über die Art der Anpflanzung knüpfen.
 
-<sup>1</sup> Umschreibungen oder Übertragungen von Familiengräbern sind nur an Familienangehörige oder der Familie nahe stehende Personen erlaubt. Sie müssen bei der Stadtgärtnerei bzw. bei den Gemeinden Riehen oder Bettingen beantragt werden und sind gebührenpflichtig. Der private Weiterverkauf und der Handel mit Nutzungsrechten ist nicht erlaubt.
+<sup>2</sup> Zum gleichen Zweck kann diese die Bedingung stellen, dass für derartige Gräber die Lieferung des Materials für das Grabmal, die Anpflanzung sowie der gärtnerische Unterhalt der Stadtgärtnerei übertragen werden. Für die Kosten der gärtnerischen Arbeiten wird eine Sicherstellung auf die Dauer der Benutzung des Grabes verlangt.
 
-<sup>2</sup> Als verfügungsberechtigte Person über ein Familiengrab gilt im Zweifelsfall die Inhaberin oder der Inhaber der Graburkunde.
+###### § 43 Übertragung von Nutzungsrechten und Verzicht auf Nutzungsrechte an Familiengräbern
 
-<sup>3</sup> Familiengräber, die infolge Verzichts der Berechtigten frei werden, fallen ohne Entschädigungsanspruch an die Stadtgärtnerei bzw. an die Gemeinde Riehen oder Bettingen zurück.
+<sup>1</sup> Übertragungen von Nutzungsrechten an Familiengräbern sind auf Familienangehörige, die verbleibende Partnerin resp. den verbleibenden Partner einer eingetragenen Partnerschaft oder einer der verstorbenen Person erwiesenermassen nahestehenden Person möglich. Die Übertragungen müssen bei der Stadtgärtnerei beantragt werden und sind gebührenpflichtig. Der private Weiterverkauf und der Handel mit Nutzungsrechten sind nicht erlaubt.
 
-###### § 45a \* Übergabe einer Urne nach Ablauf der Ruhezeit an die Hinterbliebenen
+<sup>2</sup> Als verfügungsberechtigte Person gilt die im Friedhofsregister eingetragene Person. Im Zweifelsfall ist der Nachweis der Berechtigung am Nutzungsrecht von den Gesuchstellenden zu erbringen. Ist dies bis zu einer allfälligen Bestattung nicht möglich, hat die gesuchstellende Person eine Erklärung zu unterzeichnen, mit welcher sie den Kanton von allfälligen Haftungsansprüchen von Dritten vollumfänglich frei stellt.
 
-<sup>1</sup> Nach Ablauf der Ruhezeit können noch vorhandene Urnen mit Bewilligung der Abteilung Bestattungswesen bzw. der Landgemeinde Bettingen oder Riehen den Hinterbliebenen zur Aufbewahrung übergeben werden.
+<sup>3</sup> Wenn eine Übertragung bewilligt wird, wird das Nutzungsrecht an einem Familiengrab den im Zeitpunkt der Übertragung geltenden rechtlichen Bestimmungen angepasst.
 
-<sup>2</sup> Auf spezielles Gesuch hin kann vom Bau- und Verkehrsdepartement bzw. vom zuständigen Gemeinderat die Beisetzung oder Ausschüttung einer Urne ausserhalb eines Friedhofareales gestattet werden. Im Gesuch ist nachzuweisen, dass die geplante Beisetzung oder Ausschüttung die Pietät bewahrt.
+<sup>4</sup> Im Falle des Verzichts der Nutzungsberechtigten auf ein Nutzungsrecht an einem Familiengrab fällt das Grab ohne Entschädigungsanspruch an die Stadtgärtnerei zurück.
 
-# IX. Ausgrabungen und Verlegungen von Urnen und Leichen
+# 9. Ausgrabungen und Verlegungen von Urnen und Leichen
 
-###### § 46 Ausgrabung von Urnen
+###### § 44 Ausgrabung von Urnen
 
-<sup>1</sup> In folgenden Fällen wird eine Urne auf Verlangen der berechtigten Personen von der Abteilung Bestattungswesen ausgegraben und verlegt: \*
+<sup>1</sup> In folgenden Fällen wird eine Urne auf Verlangen der berechtigten Personen von der Stadtgärtnerei ausgegraben und verlegt:
 
-- a) Wenn eine Urne aus einem Reihengrab in ein anderes bestehendes Reihengrab eines Angehörigen, in ein Familiengrab oder nach einem anderen Friedhof verlegt werden soll;
-- b) Wenn die Urne nach Ablauf der Ruhezeit und gestützt auf eine entsprechende Bewilligung den Angehörigen zur Aufbewahrung zu Hause oder zur Ausschüttung ausgehändigt wird.
+- a) wenn eine Urne aus einem Reihengrab in ein anderes bestehendes Reihengrab eines Angehörigen, in ein Familiengrab oder auf einen anderen Friedhof verlegt werden soll;
+- b) wenn die Urne nach Ablauf der Ruhezeit und gestützt auf eine entsprechende Bewilligung den Angehörigen zur Aufbewahrung zu Hause oder zur Ausschüttung ausgehändigt wird.
 
-<sup>2</sup> Die Abteilung Bestattungswesen nimmt die Ausgrabung und Verlegung vor, wenn dem Vorhaben nichts entgegensteht. \*
+<sup>2</sup> Ausgrabungen und Verlegungen werden ausschliesslich von der Stadtgärtnerei vorgenommen. Die Stadtgärtnerei prüft, ob dem Vorhaben nichts entgegensteht.
 
 <sup>3</sup> Die Verlegung von Urnen aus Gemeinschaftsgräbern ist ausgeschlossen.
 
 <sup>4</sup> Wurden Urnen aus abbaubarem Material (Holz, ungebrannter Ton, usw.) verwendet, können keine Verlegungen vorgenommen werden.
 
-###### § 47 Ausgrabung von Gebeinen
+###### § 45 Übergabe einer Urne nach Ablauf der Ruhefrist
+
+<sup>1</sup> Nach Ablauf der Ruhefrist können noch vorhandene Urnen mit Bewilligung der Stadtgärtnerei den Hinterbliebenen zur Aufbewahrung übergeben werden.
+
+<sup>2</sup> Auf spezielles Gesuch hin kann von der Stadtgärtnerei die Beisetzung oder Ausschüttung einer Urne ausserhalb eines Friedhofareals gestattet werden. Im Gesuch ist nachzuweisen, dass die geplante Beisetzung oder Ausschüttung die Pietät bewahrt.
+
+###### § 46 Ausgrabung von Leichen
 
 <sup>1</sup> Die Ausgrabung und Verlegung einer Leiche vor Ablauf der Ruhefrist ist unzulässig, es sei denn, sie werde von einer Gerichts- oder Polizeibehörde verlangt.
 
-<sup>2</sup> Nach Ablauf der Ruhefrist nimmt die Abteilung Bestattungswesen auf Verlangen der berechtigten Personen eine Ausgrabung und Verlegung vor, wenn dafür triftige Gründe vorliegen. Die Abteilung Bestattungswesen bestimmt das entsprechende Vorgehen. \*
+<sup>2</sup> Nach Ablauf der Ruhefrist nimmt die Stadtgärtnerei auf Verlangen der berechtigten Person eine Ausgrabung und Verlegung vor, wenn dafür triftige Gründe vorliegen. Die Stadtgärtnerei bestimmt das entsprechende Vorgehen.
 
-<sup>3</sup> Die Abteilung Bestattungswesen nimmt die Ausgrabung und Verlegung vor, wenn dem Vorhaben nichts entgegensteht. \*
+<sup>3</sup> Ausgrabungen und Verlegungen werden ausschliesslich von der Stadtgärtnerei vorgenommen.
 
-###### § 48 Gebühren und Kosten für Ausgrabungen und Verlegungen
+###### § 47 Unterhaltsgebühr bei Ausgrabung und Verlegung
 
-<sup>1</sup> Für die Vornahme der Ausgrabung und Verlegung von Urnen oder Gebeinen werden Gebühren erhoben. \*
+<sup>1</sup> Im Falle einer Ausgrabung resp. Verlegung gemäss den §§ 44–46 dieser Verordnung ist für das leer gewordene Reihengrab der Stadtgärtnerei eine Unterhaltsgebühr für die restliche Laufzeit der 20-jährigen Ruhefrist im Voraus zu bezahlen.
 
-<sup>2</sup> Sollen ausgegrabene Gebeine nachträglich kremiert werden, so ist eine weitere Gebühr zu entrichten.
+# 10. Grabmäler
 
-<sup>3</sup> Für das leer gewordene Reihengrab ist der Abteilung Bestattungswesen bzw. der Gemeinde Bettingen oder Riehen eine Unterhaltstaxe für die restliche Zeit der 20jährigen Ruhefrist im Voraus zu bezahlen. \*
-
-<sup>4</sup> Die Kosten eines neuen Sarges und des Transportes der Gebeine oder Urne nach dem neuen Beisetzungsort gehen zu Lasten der die Ausgrabung und Verlegung veranlassenden Person. \*
-
-# X. Grabmäler
-
-###### § 49 Einschränkung des Geltungsbereiches
+###### § 48 Einschränkung des Geltungsbereichs
 
 <sup>1</sup> Die Bestimmungen betreffend die Grabmäler gelten für den Wolfgottesacker nur insoweit, als keine besonderen Vorschriften aufgestellt worden sind, welche die Erfordernisse des Denkmalschutzes besonders berücksichtigen.
 
-<sup>2</sup> Für den Gottesacker Riehen und den Gottesacker Bettingen kann der jeweilige Gemeinderat Vorschriften über die Grabmäler erlassen. Macht er von diesem Recht keinen Gebrauch, gelten sinngemäss die entsprechenden Bestimmungen dieser Verordnung.
+###### § 49 Erstellung, Austausch und Verlegung eines Grabmals
 
-###### § 50 Bewilligungspflicht für Grabmäler
+<sup>1</sup> Vor der Ausführung eines neuen Grabmals sowie eines Austauschs oder einer Verlegung eines bestehenden Grabmals ist bei der Stadtgärtnerei eine Bewilligung einzuholen.
 
-<sup>1</sup> Vor der Ausführung eines Grabmales ist bei der Stadtgärtnerei bzw. bei der jeweiligen Landgemeinde eine Bewilligung einzuholen. Für die Bewilligung kann eine Gebühr verlangt werden.
+<sup>2</sup> Dem Antrag für ein neues Grabmal ist eine Zeichnung im Massstab 1:10 in doppelter Fertigung beizufügen. Diese Zeichnung muss das Grabmal auch in Schrift und Ornament eindeutig wiedergeben. Ebenso ist die vorgesehene Fundierung anzugeben. Auf Verlangen sind auch andere ergänzende Unterlagen vorzulegen.
 
-<sup>2</sup> Dem Antrag ist eine Zeichnung im Massstab 1:10 in doppelter Fertigung beizufügen. Diese Zeichnung muss das Grabmal auch in Schrift und Ornament eindeutig wiedergeben. Sodann ist die vorgesehene Fundierung anzugeben.
-
-<sup>3</sup> In besonderen Fällen können die Stadtgärtnerei bzw. die Landgemeinden Materialmuster, Zeichnungen im Massstab 1:1, die Vorlage eines Modelles oder das Aufstellen einer Umrissschablone auf der Grabstätte verlangen.
+<sup>3</sup> In besonderen Fällen kann die Stadtgärtnerei Materialmuster, Zeichnungen im Massstab 1:1, die Vorlage eines Modells oder das Aufstellen einer Umrissschablone auf der Grabstätte verlangen.
 
 <sup>4</sup> Die schriftliche Bewilligung kann mit zwingenden Auflagen verbunden werden.
 
-<sup>5</sup> Wird das Grabmal nicht innert eines Jahres nach Erteilen der Bewilligung aufgestellt, erlischt die Bewilligung, sofern nicht vorgängig eine Verlängerung beantragt wurde.
+<sup>5</sup> Wird das Grabmal nicht innert eines Jahres nach Erteilen der Bewilligung aufgestellt resp. ausgetauscht oder verlegt, erlischt die Bewilligung, sofern nicht vorgängig eine Verlängerung beantragt wurde.
 
-<sup>6</sup> Die Bewilligung kann verweigert werden, wenn das Grabmal nicht den Vorschriften dieser Verordnung entspricht.
+<sup>6</sup> Wird ein Grabmal ohne Bewilligung gesetzt, ausgetauscht oder verlegt, erfolgt eine Überweisung mit Antrag gemäss § 80 dieser Verordnung.
 
-<sup>7</sup> Gegen Entscheide der Grabmalbewilligungsstelle kann Einsprache an die Stadtgärtnerei erhoben werden. Diese ist innert 30 Tagen seit der Bewilligungserteilung schriftlich und begründet im Doppel einzureichen.
+<sup>7</sup> Gegen die Verfügung der Stadtgärtnerei kann innerhalb von 30 Tagen seit der Eröffnung des Verfügungsentscheids schriftlich begründet Einsprache bei der Leiterin oder dem Leiter der Stadtgärtnerei erhoben werden.
 
-###### § 51 Arten von Grabmälern
+<sup>8</sup> Die Stadtgärtnerei kann vor ihrem Entscheid über die Einsprache eine Fachkommission beiziehen.
 
-<sup>1</sup> Auf einem Grab darf in der Regel nur ein Grabmal errichtet werden. Folgende Arten von Grabmälern sind zugelassen:
+<sup>9</sup> Bei wiederholter Zuwiderhandlung gegen Vorschriften kann die Stadtgärtnerei die für die Zuwiderhandlung verantwortliche Fachperson von der Möglichkeit des Erstellens und Bearbeitens von Grabmälern auf Basler Friedhöfen ausschliessen.
+
+###### § 50 Arten von Grabmälern
+
+<sup>1</sup> Auf einem Grab darf nur ein Grabmal errichtet werden. Folgende Arten von Grabmälern sind zugelassen:
 
 - a) stehende Grabmäler;
 - b) liegende Grabmäler;
-- c) Plastiken;
-- d) Grabmäler für Gemeinschaftsgräber.
+- c) Plastiken oder Skulpturen.
 
-<sup>2</sup> Wird ein Grabmal in freier, künstlerischer Form, insbesondere in Form einer Figur oder Plastik aufgestellt, besteht die Möglichkeit, als Schriftträger eine separate Liegeplatte zu verwenden.
+<sup>2</sup> Wird ein Grabmal speziell künstlerisch gestaltet, besteht die Möglichkeit, als Schriftträger eine separate Liegeplatte zu verwenden.
 
-###### § 52 Material
+<sup>3</sup> Aus Gründen der Religionszugehörigkeit kann die Stadtgärtnerei besondere Vorschriften erlassen.
 
-<sup>1</sup> Als Werkstoffe für Grabmäler sind zugelassen: Naturstein, Holz und Metall
+###### § 51 Material
 
-<sup>2</sup> Sollen andere, oben nicht genannte Materialien verwendet werden, ist die Bewilligung der Friedhofverwaltung einzuholen.
+<sup>1</sup> Als Werkstoffe für Grabmäler sind zugelassen: Naturstein europäischer Herkunft, Holz und Metall.
 
-###### § 53 Bearbeitung
+<sup>2</sup> Oben nicht genannte Materialien dürfen nur mit der ausdrücklichen Zustimmung der Stadtgärtnerei verwendet werden.
+
+###### § 52 Bearbeitung
 
 <sup>1</sup> Politur bei Steinen ist nicht zulässig. Geschliffene Flächen aller Art dürfen weder glänzen noch spiegeln.
 
-###### § 54 Gestaltung
+<sup>2</sup> Der Einsatz von Farben ist nur zur Ausmalung von eingravierten Schriften oder eingravierten Symbolen gestattet. Die Farbregelung soll dezent und monochrom sein.
+
+###### § 53 Gestaltung
 
 <sup>1</sup> Das Grabmal soll in Form, Bearbeitung, Schrift und Symbol künstlerisch und handwerklich gestaltet sein. Steine mit willkürlich unregelmässiger Umrissform sowie in der Vorderfläche oder Kopfpartie eingeschweiften und vergleichbaren Erscheinungsformen sind unzulässig.
 
-###### § 55 Motive
+###### § 54 Motive
 
 <sup>1</sup> Die dargestellten Motive und die künstlerische Qualität der Darstellung sollen der Würde des Ortes entsprechen.
 
-<sup>2</sup> Industriell und massenweise hergestellte Reliefs und Plastiken können untersagt werden.
+<sup>2</sup> Die Form, die als Giessvorlage für eine Plastik dient, muss ein Unikat sein. Im Weiteren sind massenweise hergestellte Reliefs sowie Fotografien nicht gestattet.
 
-###### § 56 Grösse der Grabmäler
+###### § 55 Grösse
 
-<sup>1</sup> Stehende Grabmäler auf Urnenreihengräbern dürfen höchstens eine Höhe von 100 cm aufweisen. Die Frontfläche darf nicht mehr als 0,405 m² und der Kubikinhalt nicht mehr als 0,0625 m³ betragen.
+<sup>1</sup> Für stehende Grabmäler auf Reihengräbern gelten folgende Masse:
 
-<sup>2</sup> Stehende Grabmäler auf Erdreihengräbern dürfen höchstens eine Höhe von 120 cm aufweisen. Die Frontfläche darf nicht mehr als 0,50 m² und der Kubikinhalt nicht mehr als 0,0750 m³ betragen.
+|  | mindestens | maximal |
+|---|---|---|
+| Höhe | 60 cm | 120 cm |
+| Breite | 25 cm | 50 cm |
+| Ansichtsfläche |  | 0,45 m² |
+| Kubikinhalt |  | 0,075 m³ |
 
-<sup>3</sup> Die Dicke von Grabmälern aus Stein soll im Allgemeinen nicht weniger als 12 cm betragen.
+<sup>2</sup> Die Dicke von stehenden Grabmälern aus Stein soll im Allgemeinen nicht weniger als 12 cm betragen.
 
-<sup>4</sup> Für liegende Platten auf Reihengräbern gelten folgende Masse:
+<sup>3</sup> Für liegende Platten auf Reihengräbern gelten folgende Masse:
 
-|  | Länge | Breite | Dicke |
-|---|---|---|---|
-| Urnenreihengräber |  |  |  |
-|  | maximal 70 cm | 50 cm (bei Platten bis zu 15 cm Dicke) | mindestens 8 cm |
-| Erdbestattungsreihengräber |  |  |  |
-|  | maximal 80 cm | maximal 60 cm | mindestens 8 cm |
+| Länge | maximal 80 cm |
+|---|---|
+| Breite | maximal 50 cm |
+| Dicke | mindestens 8 cm |
+| Ansichtsfläche | maximal 0,40 m² |
+| Kubikinhalt | maximal 0,068 m³ |
 
-<sup>5</sup> Das Bau- und Verkehrsdepartement kann für einzelne Grabfelder oder Sektionen ergänzende spezielle Vorschriften erlassen. Die Käuferin oder der Käufer eines Familiengrabrechtes wird beim Erwerb des Nutzungsrechtes auf allfällige besondere Bestimmungen hingewiesen.
+<sup>4</sup> Für die Bemessung der Höhe gilt als Fixpunkt der Plattenweg vor dem Grab.
 
-###### § 57 Inschriften
+<sup>5</sup> Die Stadtgärtnerei kann für einzelne Grabfelder oder Sektionen ergänzende spezielle Vorschriften erlassen.
 
-<sup>1</sup> Die Schrift muss sich in Grösse, Art, Gestaltung und Farbgebung dem Grabmal harmonisch einfügen.
+<sup>6.</sup> Die Käuferin oder der Käufer eines Nutzungsrechts wird beim Erwerb desselben auf allfällige besondere Bestimmungen hingewiesen.
+
+###### § 56 Inschriften
+
+<sup>1</sup> Die Schrift muss sich in Grösse, Art, Gestaltung und Farbgebung in das Grabmal harmonisch einfügen.
 
 <sup>2</sup> Die Schrift ist handwerklich auszuführen. Maschinell mit Pantograph hergestellte Schablonenschriften oder nur sandgestrahlte Schriften sind unzulässig.
 
 <sup>3</sup> Für aufgesetzte Schriften darf nur wetterbeständiges Metall verwendet werden. Die Zulassung von Metallschriften bleibt jedoch auf Grabmäler aus Hartgestein beschränkt.
 
-<sup>4</sup> Bei Findlingen, Felsen und felsenähnlichen Steinen sind nur eingravierte Schriften zulässig.
+<sup>4</sup> Auf naturbelassenen, gespaltenen oder uneben gearbeiteten Steinoberflächen sind nur eingravierte Schriften zulässig.
 
-<sup>5</sup> Die Erstellerin oder der Ersteller eines Grabmales darf mit ausdrücklicher Zustimmung der Auftraggeberin oder des Auftraggebers ihren bzw. seinen Namen unauffällig anbringen. Solche Inschriften dürfen höchstens 25 cm über dem Boden seitlich eingehauen oder eingraviert, nicht aber patiniert oder angeschliffen werden. Die Verwendung von Namensplaketten ist nicht gestattet.
+<sup>5</sup> Nachschriften müssen auf das bestehende Grabmal platziert werden und müssen in der gleichen Technik und Grösse wie die bestehenden Inschriften ausgeführt werden. Fehlt dazu der Platz, kann eine zusätzliche Liegeplatte – im gleichen Material wie das bestehende Grabmal – bewilligt werden.
 
-###### § 58 Ausnahmen
+<sup>6</sup> Die Erstellerin oder der Ersteller eines Grabmals darf mit ausdrücklicher Zustimmung der Auftraggeberin oder des Auftraggebers ihren bzw. seinen Namen unauffällig anbringen. Solche Inschriften dürfen höchstens 25 cm über dem Boden seitlich eingehauen oder eingraviert, nicht aber patiniert oder angeschliffen werden. Die Verwendung von Namensplaketten ist nicht gestattet.
 
-<sup>1</sup> Ausnahmen von den Bestimmungen der §§ 51–57 können von der Stadtgärtnerei bewilligt werden, sofern eine künstlerische Gestaltung vorliegt.
+###### § 57 Ausnahmen
+
+<sup>1</sup> Ausnahmen von den Bestimmungen der §§ 50–56 dieser Verordnung können von der Stadtgärtnerei bewilligt werden, sofern eine künstlerische Gestaltung vorliegt.
 
 <sup>2</sup> Für den Wolfgottesacker erlässt die Stadtgärtnerei besondere Regelungen.
 
-###### § 59 Setzen von Grabmälern
+###### § 58 Setzen von Grabmälern
 
-<sup>1</sup> Grabmäler dürfen frühestens zu dem in der Bewilligung festgesetzten Termin gesetzt werden, bei Erdbestattungen in der Regel sechs Monate nach erfolgter Planie. Bei Familiengräbern besteht keine Wartefrist. Das Grabmal kann sofort nach Erwerb des Grabnutzungsrechts gesetzt werden, auch wenn noch keine Bestattung in diesem Grab stattgefunden hat.
+<sup>1</sup> Grabmäler dürfen frühestens nach Ablauf der nachfolgenden in der Bewilligung festgesetzten Fristen gesetzt werden:
 
-<sup>2</sup> Arbeiten dürfen nur während der ordentlichen Arbeitszeit des Friedhofpersonals ausgeführt werden. Ausgenommen sind Freitagnachmittag und der einem Feiertag vorausgehende Werktag. Die Stadtgärtnerei kann zusätzliche Sperrfristen erlassen.
+- a) bei Erdreihengräbern darf das Grabmal in der Regel sechs Monate nach der Bestattung gesetzt werden, jedoch frühestens nach erfolgter Verlegung des Plattenwegs entlang der gesamten Grabreihe;
+- b) bei Urnenreihengräbern darf das Grabmal in der Regel drei Monate nach der Bestattung gesetzt werden, jedoch frühestens nach erfolgter Planie des Grabfelds;
+- c) bei Familiengräbern dürfen liegende Grabmäler frühestens neun Monate nach der Erdbestattung gesetzt werden.
 
-<sup>3</sup> Grabmäler und Grabausstattungen müssen so beschaffen sein, dass ein gefahrloses Pflegen der Gräber und ein gefahrloses Begehen der Grabfelder möglich ist.
+<sup>2</sup> Arbeiten dürfen während der ordentlichen Arbeitszeit des Friedhofpersonals ausgeführt werden. Ausgenommen sind Freitagnachmittage und der einem Feiertag vorausgehende Werktag. Die Stadtgärtnerei erlässt zusätzliche Sperrfristen.
 
-<sup>4</sup> Bei allen anfallenden Arbeiten auf den Gräbern sind Beschädigungen benachbarter Gräber und Grabmäler, sowie die Beschädigung der gärtnerischen Gesamtanlage zu vermeiden.
+<sup>3</sup> Grabmäler und Grabausstattungen müssen so beschaffen sein, dass ein gefahrloses Pflegen der Gräber und ein gefahrloses Begehen der Grabfelder möglich sind. Die Stadtgärtnerei erlässt zusätzliche Weisungen.
 
-<sup>5</sup> Auf Bestattungen bzw. Beisetzungen ist gebührend Rücksicht zu nehmen.
+<sup>4</sup> Bei allen anfallenden Arbeiten auf den Gräbern sind Beschädigungen benachbarter Gräber und Grabmäler sowie die Beschädigung der gärtnerischen Gesamtanlage zu vermeiden.
+
+<sup>5</sup> Auf Bestattungen ist gebührend Rücksicht zu nehmen.
 
 <sup>6</sup> Bei gefrorenem, schneebedecktem und stark aufgeweichtem Boden ist das Setzen von Grabmälern nicht gestattet.
 
-###### § 60 Fundierung
+###### § 59 Fundamentierung
 
-<sup>1</sup> Für eine ausreichende und fachlich richtige Fundierung der Grabmäler ist zu sorgen. Die Stadtgärtnerei kann weitere Vorschriften im Detail erlassen.
+<sup>1</sup> Eine ausreichende und fachlich richtige Fundamentierung der Grabmäler obliegt der Erstellerin oder dem Ersteller. Die Kosten sind von der Auftraggeberin oder dem Auftraggeber zu bezahlen. Die Stadtgärtnerei kann weitere Vorschriften erlassen.
 
 <sup>2</sup> Die Grabmäler sind auf die von der Stadtgärtnerei bestimmten Linien zu setzen. Stehende Grabmäler müssen mindestens 10 cm in die Erde reichen.
 
-###### § 61 Kontrolle
+###### § 60 Kontrolle
 
-<sup>1</sup> Frisch gesetzte Grabmäler werden einer Nachkontrolle unterzogen. Beanstandungen werden der Erstellerin oder dem Ersteller und der Eigentümerin oder dem Eigentümer des Grabmales zur Kenntnis gegeben und die Abänderung oder Wegnahme des Grabmales veranlasst.
+<sup>1</sup> Frisch gesetzte Grabmäler werden einer Nachkontrolle unterzogen. Beanstandungen werden der Erstellerin oder dem Ersteller und der Eigentümerin oder dem Eigentümer des Grabmales zur Kenntnis gebracht und die Abänderung oder Wegnahme des Grabmales verlangt. Unterbleibt die fachgerechte Behebung des Mangels trotz erfolgter schriftlicher Mahnung, kann die Stadtgärtnerei eine Fachperson mit der Vornahme der notwendigen Arbeiten beauftragen. Die Kosten dieser Ersatzvornahme trägt die Eigentümerin resp. der Eigentümer des Grabmals.
 
-<sup>2</sup> Die Überwachung der Standfestigkeit der Grabmäler ist Sache der Angehörigen. Schrägstehende oder umgefallene Steine sind sofort in ordnungsgemässen Zustand zu bringen. Die Angehörigen haben unverzüglich Abhilfe zu schaffen, wenn die Verkehrssicherheit gefährdet ist.
+<sup>2</sup> Die Überwachung der Standfestigkeit der Grabmäler ist Sache der Eigentümerin resp. des Eigentümers des Grabmals. Schrägstehende oder umgefallene Steine sind sofort in ordnungsgemässen Zustand zu bringen. Unterbleibt die fachgerechte Behebung des Mangels trotz erfolgter schriftlicher Mahnung kann die Stadtgärtnerei eine Fachperson mit der Wiederherstellung des ordnungsgemässen Zustandes oder der Ablegung oder Entfernung des Grabmals beauftragen. Die Kosten dieser Ersatzvornahme trägt die Eigentümerin resp. der Eigentümer des Grabmals.
 
-<sup>3</sup> Stellt die Stadtgärtnerei mangelnde Verkehrssicherheit fest, so wird der oder die Grabnutzungsberechtigte schriftlich auf den Mangel hingewiesen. Dieser oder diese ist verpflichtet, den Mangel umgehend fachgerecht beheben zu lassen. Unterbleibt die fachgerechte Behebung des Mangels trotz schriftlicher Mahnung, kann die Stadtgärtnerei eine Bildhauerfirma mit der Vornahme der notwendigen Arbeiten beauftragen. Die Kosten dieser Ersatzvornahme tragen die zum Unterhalt des Grabes verpflichteten Personen.
+###### § 61 Entfernen von Grabmälern
 
-###### § 62 Entfernen von Grabmälern
-
-<sup>1</sup> Die Entfernung von Grabmälern, welche nicht im Rahmen einer ordentlichen Grababräumung nach Ablauf der gesetzlichen Ruhefrist von 20 Jahren erfolgt, bedarf einer Bewilligung der Abteilung Bestattungswesen. Die beauftragte Bildhauerfirma hat eine Bescheinigung der Auftraggeberin oder des Auftraggebers im Doppel einzureichen, aus welcher der erteilte Auftrag klar ersichtlich ist. \*
+<sup>1</sup> Die Entfernung von Grabmälern, welche nicht im Rahmen einer ordentlichen Grababräumung nach Ablauf der gesetzlichen Ruhefrist von 20 Jahren erfolgt, bedarf einer Bewilligung der Stadtgärtnerei. Die oder der Beauftragte hat eine Bescheinigung der Auftraggeberin oder des Auftraggebers im Doppel einzureichen, aus welcher der erteilte Auftrag klar ersichtlich ist.
 
 <sup>2</sup> Auf Verlangen ist die erteilte Bewilligung dem Friedhofpersonal vorzuweisen.
 
-<sup>3</sup> Wird ein Grabmal im Rahmen einer ordentlichen Grababräumung nach Ablauf der gesetzlichen Ruhefrist von 20 Jahren entfernt, genügt eine vorgängige Meldung an die Abteilung Bestattungswesen. \*
+<sup>3</sup> Wird ein Grabmal im Rahmen einer ordentlichen Grababräumung nach Ablauf der gesetzlichen Ruhefrist von 20 Jahren entfernt, genügt eine vorgängige Meldung an die Stadtgärtnerei.
 
-<sup>4</sup> Die Entfernung eines Grabmals zur Anbringung einer Nach- und Inschrift untersteht der Meldepflicht gemäss § 62a. \*
+<sup>4</sup> Die Entfernung eines Grabmals zur Anbringung einer Nach- und Inschrift untersteht der Meldepflicht gemäss § 62 dieser Verordnung.
 
-###### § 62a \* Änderungen an bestehenden Grabmälern
+###### § 62 Änderungen an bestehenden Grabmälern
 
-<sup>1</sup> Änderungen an bestehenden Grabmälern, ausgenommen Nach- und Inschriften, bedürfen einer Bewilligung der Abteilung Bestattungswesen. Die beauftragte Bildhauerfirma hat eine Bescheinigung der Auftraggeberin oder des Auftraggebers im Doppel einzureichen, aus welcher der erteilte Auftrag klar ersichtlich ist.
+<sup>1</sup> Änderungen an bestehenden Grabmälern, ausgenommen Nach- und Inschriften, bedürfen einer Bewilligung der Stadtgärtnerei. Die oder der Beauftragte hat eine Beschreibung der Auftraggeberin resp. des Auftraggebers im Doppel einzureichen, aus welcher der erteilte Auftrag klar ersichtlich ist.
 
-<sup>2</sup> Geplante Nach- und Inschriften müssen der Abteilung Bestattungswesen zusammen mit einer Bescheinigung der Auftraggeberin oder des Auftraggebers vorgängig gemeldet werden. Die Arbeiten dürfen erst ausgeführt werden, wenn eine Bestätigung der Abteilung Bestattungswesen vorliegt, dass dem Vorhaben nichts entgegensteht.
+<sup>2</sup> Geplante Nach- und Inschriften müssen der Stadtgärtnerei zusammen mit einer Bescheinigung der Auftraggeberin oder des Auftraggebers vorgängig gemeldet werden. Die Arbeiten dürfen erst ausgeführt werden, wenn eine Bestätigung der Stadtgärtnerei vorliegt, dass dem Vorhaben nichts entgegensteht.
 
 <sup>3</sup> Die Befreiung von der Bewilligungspflicht entbindet nicht von der Pflicht, die Vorschriften des materiellen Rechts einzuhalten.
 
-<sup>4</sup> Beanstandungen werden der Erstellerin oder dem Ersteller und der Eigentümerschaft des Grabmales zur Kenntnis gegeben und es wird die Abänderung oder Wegnahme des Grabmals veranlasst.
+<sup>4</sup> Beanstandungen werden der Erstellerin resp. dem Ersteller und der Eigentümerschaft des Grabmales zur Kenntnis gegeben und es wird die Abänderung oder Wegnahme des Grabmals veranlasst. Unterbleibt die fachgerechte Behebung des Mangels trotz erfolgter schriftlicher Mahnung, kann die Stadtgärtnerei eine Fachperson mit der Wiederherstellung des ordnungsgemässen Zustandes beauftragen. Die Kosten dieser Ersatzvornahme trägt die Eigentümerin resp. der Eigentümer des Grabmals.
 
-# XI. Anpflanzung, Ausschmückung und gärtnerischer Unterhalt der Gräber
+# 11. Anpflanzung, Ausschmückung und gärtnerischer Unterhalt der Gräber
 
 ###### § 63 Allgemeines
 
-<sup>1</sup> Die allgemeine Bepflanzung der einzelnen Grabfelder ist einheitlich zu gestalten. Für die Beratung über die Bepflanzung der einzelnen Gräber steht das Personal der Stadtgärtnerei zur Verfügung. Erwünscht ist auch eine möglichst gepflegte und einheitliche Bepflanzung der Gräber.
+<sup>1</sup> Die Daueranpflanzung der einzelnen Grabfelder auf dem Friedhof am Hörnli ist einheitlich zu gestalten. Für die Beratung über die Bepflanzung der einzelnen Gräber steht das Personal der Stadtgärtnerei zur Verfügung. Erwünscht ist eine möglichst gepflegte und einheitliche Bepflanzung der Gräber.
 
-<sup>2</sup> Soweit dies zur Wahrung der guten Wirkung der Friedhofanlagen notwendig ist, kann das Bau- und Verkehrsdepartement für einen ganzen Friedhof oder einzelne Abteilungen besondere Vorschriften über die Art der Anpflanzung und die dabei zu verwendenden Pflanzen, sowie über die übrige Ausschmückung der Gräber erlassen.
+<sup>2</sup> Soweit dies zur Wahrung der guten Wirkung der Friedhofanlagen notwendig ist, kann die Stadtgärtnerei für den Friedhof am Hörnli und den Wolfgottesacker oder einzelne Abteilungen besondere Vorschriften über die Art der Anpflanzung und die dabei zu verwendenden Pflanzen sowie über die übrige Ausschmückung der Gräber erlassen.
 
-<sup>3</sup> Für die Anpflanzung und den gärtnerischen Unterhalt der Familiengräber bleiben die Bestimmungen von § 44 Abs. 2 vorbehalten.
+<sup>3</sup> Für die Anpflanzung und den gärtnerischen Unterhalt der Familiengräber bleiben die Bestimmungen von § 42 Abs. 2 dieser Verordnung vorbehalten.
 
-<sup>4</sup> Für den Gottesacker Riehen und Bettingen kann der Gemeinderat Vorschriften über die Anpflanzung, Ausschmückung und den gärtnerischen Unterhalt der Gräber erlassen. Macht er von diesem Recht keinen Gebrauch, gelten sinngemäss die entsprechenden Bestimmungen dieser Verordnung.
+###### § 64 Anpflanzung und Pflege (Unterhalt)
 
-###### § 64 Berechtigung zur Anpflanzung und Unterhaltsverpflichtung
+<sup>1</sup> Die Anpflanzung und Pflege (Unterhalt) der Gräber können mit Ausnahme der Fälle in § 42 Abs. 2 dieser Verordnung von den Angehörigen der bestatteten Personen selbst besorgt werden. Die Weisungen der Stadtgärtnerei über die zu verwendenden Pflanzen sind zu beachten.
 
-<sup>1</sup> Die Anpflanzung und Pflege der unentgeltlichen Gräber kann von den Angehörigen der bestatteten Personen selbst besorgt werden. Die Weisungen der Stadtgärtnerei über die zu verwendenden Pflanzen sind zu beachten.
+<sup>2</sup> Die Anpflanzung und Pflege (Unterhalt) können auch der Stadtgärtnerei übertragen werden. Diese übernimmt die Arbeiten entweder im Einzelauftrag gegen Verrechnung der effektiven Kosten oder gegen jährliche in Rechungsstellung der Pauschaltarife gemäss Anhang zur Verordnung über die Gebühren im Bestattungswesen.
 
-<sup>2</sup> Anpflanzungen und Pflege (Unterhalt) können auch der Stadtgärtnerei übertragen werden. Diese übernimmt die Arbeiten entweder gegen Verrechnung der effektiven Kosten oder gegen eine vereinbarte pauschale Summe. Die Vorauszahlungen sind für mindestens fünf Jahre im Voraus zu entrichten.
+<sup>3</sup> Für Unterhalts- oder Anpflanzungsaufträge können Vorauszahlungen für 5 bis 20 Jahre getätigt werden. Diese berechnen sich aufgrund der zu erwartenden Kosten (Einzelauftrag) oder aufgrund der Pauschaltarife gemäss Anhang zur Verordnung über die Gebühren im Bestattungswesen, zuzüglich einer Abgeltung der zu erwartenden Teuerung.
 
-<sup>3</sup> Die Vorauszahlungen berechnen sich aufgrund des durchschnittlichen jährlichen Pauschalbetrages für Anpflanzung und Unterhalt im Zeitpunkt des Vertragsabschlusses.
+###### § 65 Unterhaltsverpflichtung
 
-<sup>4</sup> Das weitere Verfahren wird durch ein Reglement des Bau- und Verkehrsdepartements geregelt.
-
-###### § 65 Gärtnerischer Unterhalt
-
-<sup>1</sup> Alle Gräber sind gärtnerisch zu pflegen.
+<sup>1</sup> Gräber, bei welchen die Pflege nicht gemäss § 64 dieser Verordnung der Stadtgärtnerei übertragen wurde, sind von den Angehörigen selbst gärtnerisch zu pflegen und zu unterhalten. Sofern der Unterhalt und die Pflege von den Angehörigen nicht gebührend vorgenommen werden, kann die Stadtgärtnerei nach vorgängiger Mahnung auf Kosten der Angehörigen eine Ersatzvornahme tätigen.
 
 <sup>2</sup> Bei den Arbeiten ist jede Beschädigung der benachbarten Gräber oder der allgemeinen Anlagen zu vermeiden.
 
 <sup>3</sup> Alle Personen, die auf Gräbern irgendwelche Arbeiten zu verrichten haben, sind verpflichtet, die sich dabei ergebenden Abfälle ordnungsgemäss zu beseitigen und sie in die dafür vorgesehenen Behälter zu werfen.
 
-<sup>4</sup> Während der Dauer einer Beisetzung sind die Arbeiten auf den benachbarten Gräbern zu unterbrechen.
+<sup>4</sup> Während der Dauer einer Beisetzung sind Arbeiten auf den benachbarten Gräbern zu unterbrechen.
 
-###### § 66 \* Anpflanzung durch private Gärtner
+<sup>5</sup> Folgende Gräber sind durch die Stadtgärtnerei zu unterhalten:
 
-<sup>1</sup> Gärtnereien, die sich gewerbsmässig mit den Anpflanzungen auf den Basler Friedhöfen befassen wollen, haben dies der Abteilung Bestattungswesen zu melden.
+- a) Gräber, welche an die Stadtgärtnerei zurückgefallen sind, bis zum Zeitpunkt ihres Wiederverkaufs;
+- b) Gräber, welche an die Stadtgärtnerei zurückgefallen sind und aus denkmalschützerischen Gründen nicht wiederverkauft werden können;
+- c) Gräber, welche nach § 72 Abs. 3 dieser Verordnung im Kantonsblatt veröffentlicht wurden, sofern sich keine Nutzungsberechtigten feststellen lassen.
 
-<sup>2</sup> Die zugelassenen Gärtnereien haben die ihnen zur Besorgung übertragenen Gräber unter Vorlage einer schriftlichen Auftragsbescheinigung der Angehörigen der verstorbenen Person bei der Abteilung Bestattungswesen anzumelden. Ihre Tätigkeit auf dem Friedhof steht unter der Oberaufsicht der Stadtgärtnerei, die ihren Angestellten Weisungen erteilen kann.
+###### § 66 Anpflanzung durch private Gärtnereien
+
+<sup>1</sup> Gärtnereien, die sich gewerbsmässig mit den Anpflanzungen auf den Basler Friedhöfen befassen wollen, haben dies der Stadtgärtnerei zu melden.
+
+<sup>2</sup> Ihre Tätigkeit auf dem Friedhof steht unter der Oberaufsicht der Stadtgärtnerei, die den Mitarbeitenden der Gärtnereien Weisungen erteilen kann. Diese Arbeiten sollen von Montag bis Freitag vorgenommen werden.
 
 <sup>3</sup> Bei wiederholter Zuwiderhandlung gegen Vorschriften kann die Stadtgärtnerei die für die Zuwiderhandlung verantwortliche Gärtnerei von der Möglichkeit zur gewerbsmässigen Anpflanzung auf den Basler Friedhöfen ausschliessen.
 
-###### § 67 Bepflanzungen und Einfassungen
+###### § 67 Einfassungen und Daueranpflanzungen
 
-<sup>1</sup> Auf den Reihengräbern kann die Stadtgärtnerei eine zusammenhängende einheitliche, unentgeltliche Einfassung erstellen, die nicht entfernt werden darf.
+<sup>1</sup> Bei Reihengräbern erstellt die Stadtgärtnerei ausserhalb der individuellen Anpflanzfläche gemäss § 69 dieser Verordnung eine zusammenhängende, einheitliche, unentgeltliche Einfassung und Daueranpflanzung, die nicht entfernt werden dürfen.
 
-<sup>2</sup> Die Erstellung der Einfassungen von Familiengräbern sowie deren Unterhalt wird den Angehörigen berechnet.
+<sup>2</sup> Die Erstellung der Einfassungen und die Daueranpflanzungen auf Familiengräbern werden den Angehörigen berechnet.
 
-###### § 68 Beginn der Anpflanzung
+###### § 68 Definitive Grabgestaltung und Beginn der Anpflanzung
 
-<sup>1</sup> Nach Auffüllung des Grabes können auf ihm Kränze und Blumenspenden niedergelegt werden. Die Stadtgärtnerei ist befugt, diese nach ihrem Verwelken zu entfernen.
+<sup>1</sup> Nach Auffüllung des Grabes können auf ihm Kränze und Blumenspenden niedergelegt werden. Die Stadtgärtnerei ist befugt, diese frühestens nach zwei Wochen zu entfernen und zu entsorgen.
 
-<sup>2</sup> Mit der Anpflanzung soll erst begonnen werden, wenn das Grab von der Stadtgärtnerei planiert worden ist.
+<sup>2</sup> Die definitive Grabgestaltung der Reihengräber mit Ausnahme der individuellen Anpflanzfläche gemäss § 69 dieser Verordnung wird durch die Stadtgärtnerei vorgenommen. Diese erfolgt in der Regel bei Erdreihengräbern acht Monate, bei Urnenreihengräbern fünf Monate und bei Familiengräbern zwölf Monate nach der Bestattung.
 
-###### § 69 Anpflanzfläche
+<sup>3</sup> Mit der definitiven Anpflanzung der individuellen Anpflanzfläche gemäss § 69 dieser Verordnung darf erst begonnen werden, wenn die Grabgestaltung gemäss Abs. 2 erfolgt ist. Provisorische Anpflanzungen nach der Bestattung sind erlaubt.
 
-<sup>1</sup> Die Fläche für die Anpflanzung der Gräber wird von der Stadtgärtnerei bestimmt.
+###### § 69 Individuelle Anpflanzfläche
+
+<sup>1</sup> Die Grösse und Form der Fläche zur individuellen Anpflanzung auf den Gräbern wird von der Stadtgärtnerei bestimmt.
 
 ###### § 70 Arten der Anpflanzung
 
-<sup>1</sup> Pflanzen auf Reihengräbern dürfen die Höhe von 60 cm nicht überschreiten.
+<sup>1</sup> Pflanzen auf Reihengräbern dürfen die Höhe von 60 cm, auf Familiengräbern die Höhe des Grabmals nicht überschreiten.
 
-<sup>2</sup> Auf Familiengräbern dürfen in der Regel Pflanzen bis zur halben Höhe der einzelnen Grabbreite verwendet werden.
+<sup>2</sup> Pflanzen, welche die erlaubten Höhen überschreiten, die Nachbargräber oder allgemein die gärtnerischen Anlagen beeinträchtigen, können durch die Stadtgärtnerei ohne vorherige Ankündigung und ohne Entschädigungsfolge zurückgeschnitten oder entfernt und entsorgt werden.
 
-<sup>3</sup> Pflanzen, welche die Nachbargräber oder allgemein die gärtnerischen Anlagen beeinträchtigen, werden durch die Stadtgärtnerei zurückgeschnitten oder sind zu entfernen.
-
-<sup>4</sup> Säulenförmige Gehölze wie Scheinzypressen, Zypressen, Lebensbäume usw. sind nicht gestattet. Die Stadtgärtnerei kann für den Wolfgottesacker Ausnahmen gestatten.
+<sup>3</sup> Säulenförmige Gehölze wie Scheinzypressen, Zypressen, Lebensbäume usw. sowie andere Pflanzen, die den Charakter des Friedhofes stören, sind nicht gestattet. Die Stadtgärtnerei kann für den Wolfgottesacker Ausnahmen gestatten.
 
 ###### § 71 Bewegliche Gegenstände auf den Gräbern
 
-<sup>1</sup> Das Anbringen von beweglichen Gegenständen auf den Gräbern ist erlaubt. Die Grabausstattung muss aber so beschaffen sein, dass ein gefahrloses Pflegen der Gräber möglich ist. Leicht zerbrechliche Gläser sind unzulässig.
+<sup>1</sup> Pro Grabstätte ist eine Ausstattung mit einer Grablaterne, einem Weihwasserbecken und einem weiteren Gegenstand erlaubt. Diese Gegenstände dürfen je eine maximale Höhe von 30 cm nicht überschreiten.
 
-<sup>2</sup> Überdachungen oder Abdeckungen von Grabmälern sind nicht zulässig. Dagegen ist das Zudecken der Gräber mit Tannästen im Winter gestattet.
+<sup>2</sup> Ausgeschlossen sind Gegenstände wie etwa künstliche Pflanzen, die den Charakter des Friedhofes stören sowie leicht zerbrechliche Gegenstände. Die Pflege der Gräber darf durch die Grabausstattung nicht behindert werden.
 
-###### § 72 Abräumung vernachlässigter Gräber
+<sup>3</sup> Das Abdecken der individuellen Anpflanzfläche gemäss § 69 dieser Verordnung mit Kies, Steinsplittern usw. sowie das Anbringen von Zement-, Stein-, Kunststein- oder Plastikbelägen sind untersagt. Dagegen ist das Zudecken der individuellen Anpflanzfläche mit Tannästen im Winter gestattet.
 
-<sup>1</sup> Gräber, die gärtnerisch nicht unterhalten werden, sind durch die Stadtgärtnerei gegen Berechnung abzuräumen, anzusäen oder zu bepflanzen.
+<sup>4</sup> Einfassungen und Überdachungen der Grabfläche sind nicht zulässig.
 
-<sup>2</sup> Lassen sich bei Familiengräbern keine Nutzungsberechtigte feststellen, und sind die Grabstellen während mindestens zwei Jahren gärtnerisch nicht unterhalten worden, so sind diese im Kantonsblatt auszuschreiben. Werden innerhalb eines Jahres seit der öffentlichen Aufforderung keine Ansprüche geltend gemacht, fallen diese Gräber entschädigungslos an die Stadtgärtnerei zurück, welche unter Berücksichtigung allfälliger Ruhefristen über diese Gräber verfügen kann.
+###### § 72 Verwahrloste Gräber
+
+<sup>1</sup> Verwahrloste Gräber werden für die Dauer von einem Jahr ausgeschildert.
+
+<sup>2</sup> Nach Ablauf dieser Frist räumt die Stadtgärtnerei auf Kosten der Angehörigen die individuelle Anpflanzfläche von Reihengräbern gemäss § 69 dieser Verordnung und kann dort eine Dauerbepflanzung anlegen.
+
+<sup>3</sup> Lassen sich bei Familiengräbern trotz der Ausschilderung keine Nutzungsberechtigte feststellen und sind die Gräber während mindestens einem Jahr gärtnerisch nicht unterhalten worden, so sind diese im Kantonsblatt auszuschreiben. Werden innerhalb eines Jahres seit der öffentlichen Aufforderung keine Ansprüche geltend gemacht, fallen diese Gräber entschädigungslos an die Stadtgärtnerei zurück, welche unter Berücksichtigung allfälliger Ruhefristen über diese Gräber verfügen kann.
 
 ###### § 73 Beseitigung vorschriftswidriger Anpflanzungen und Gegenstände
 
-<sup>1</sup> Die Stadtgärtnerei ist befugt, Anpflanzungen und Gegenstände, welche den Vorschriften nicht entsprechen, ohne Entschädigung der Angehörigen beseitigen zu lassen.
+<sup>1</sup> Die Stadtgärtnerei ist befugt, Anpflanzungen und Gegenstände, welche den Vorschriften nicht entsprechen, ohne vorherige Ankündigung und ohne Entschädigungsfolge der Angehörigen zu entfernen und zu entsorgen.
 
-# XII. Der Verkehr auf den Friedhöfen
+# 12. Der Verkehr auf den Friedhöfen
 
-###### § 74 Öffnungszeiten
+###### § 74 Allgemeines
 
-<sup>1</sup> Die Öffnungszeiten werden von der Stadtgärtnerei bzw. von den Gemeinden geregelt.
+<sup>1</sup> Die Friedhöfe dürfen nur durch die hierzu bestimmten Eingänge betreten und verlassen werden.
 
-###### § 75 Allgemeines
+<sup>2</sup> Kindern ist der Zutritt zu den Friedhofanlagen nur in Begleitung Erwachsener gestattet.
 
-<sup>1</sup> Die Friedhöfe dürfen nur durch die hiezu bestimmten Eingänge betreten und verlassen werden.
+<sup>3</sup> Das Mitnehmen von Hunden ist verboten; ausgenommen sind Blindenhunde.
 
-<sup>2</sup> Kindern ist der Zutritt zu den Friedhofanlagen nur in Begleitung Erwachsener gestattet. Das Mitnehmen von Hunden ist verboten; ausgenommen sind Blindenhunde.
+<sup>4</sup> Das Abreissen von Blumen und Zweigen auf fremden Gräbern oder in den allgemeinen Anlagen sowie das Wegnehmen von Topfpflanzen oder anderen beweglichen Gegenständen sind verboten.
 
-<sup>3</sup> Das Abreissen von Blumen und Zweigen auf fremden Gräbern oder in den allgemeinen Anlagen sowie das Wegnehmen von Topfpflanzen oder anderen beweglichen Gegenständen ist verboten.
+###### § 75 Öffnungszeiten
 
-###### § 76 Allgemeines, Grabmäler, Grabmallieferanten
+<sup>1</sup> Die Öffnungszeiten der Friedhöfe werden von der Stadtgärtnerei geregelt.
 
-<sup>1</sup> Damit die Friedhofanlagen sauber und aufgeräumt sind, dürfen während folgenden Zeiten keine Steine gestellt oder verstellt und keine Fundamente betoniert werden:
+###### § 76 Sperrzeiten für Arbeiten an Grabmälern
+
+<sup>1</sup> Damit die Friedhofanlagen sauber und aufgeräumt sind sowie die nötige Ruhe gewährleistet ist, dürfen während folgenden Zeiten keine Grabmäler gestellt oder verstellt und keine Fundamente betoniert werden:
 
 - a) freitags ab 12.00 Uhr und an Vortagen von Feiertagen;
 - b) an Samstagen, Sonntagen und Feiertagen;
 - c) mittags zwischen 12.00 und 13.30 Uhr und abends nach 17.00 Uhr;
-- d) bei schlechtem Wetter, d. h. während und unmittelbar nach langandauernden Regenfällen, bei Frost und bei Schneefall, sowie während der von der Stadtgärtnerei bzw. von den Gemeinden Bettingen und Riehen verfügten Sperrzeiten.
+- d) bei schlechtem Wetter, d. h. während und unmittelbar nach lang andauernden Regenfällen, bei Frost und bei Schneefall sowie während der von der Stadtgärtnerei verfügten Sperrzeiten.
 
 ###### § 77 Besondere Feiern
 
-<sup>1</sup> Totengedenkfeiern und andere, nicht mit einer Bestattung zusammenhängende Feiern bedürfen einer besonderen Bewilligung der Stadtgärtnerei bzw. der Gemeinden Bettingen und Riehen. Sie sind mindestens eine Woche vorher anzumelden.
+<sup>1</sup> Totengedenkfeiern und andere nicht mit einer Bestattung zusammenhängende Feiern bedürfen einer besonderen Bewilligung der Stadtgärtnerei. Sie sind mindestens eine Woche vorher anzumelden.
 
-<sup>2</sup> Die der Friedhofverwaltung oder den Gemeinden Bettingen und Riehen aus solchen Feiern erwachsenden Kosten gehen zu Lasten der Veranstalter.
+<sup>2</sup> Die der Stadtgärtnerei aus solchen Feiern erwachsenden Kosten gehen zu Lasten der Veranstaltenden.
 
 ###### § 78 Fahrverkehr
 
-<sup>1</sup> Der Fahrverkehr innerhalb der Friedhofareale wird von der Stadtgärtnerei bzw. den Gemeinden Bettingen und Riehen geregelt.
+<sup>1</sup> Der Fahrverkehr innerhalb der Friedhofareale wird von der Stadtgärtnerei geregelt.
 
 <sup>2</sup> Personenwagen von Besuchern sind auf den gekennzeichneten Parkplätzen abzustellen.
 
-<sup>3</sup> Jeglicher Fahrzeugverkehr ausserhalb der gekennzeichneten Zufahrten ist untersagt.
+<sup>3</sup> Jeglicher Fahrzeugverkehr ausserhalb der gekennzeichneten Zufahrten sowie die Zufahrt an Samstagen, Sonntagen und Feiertagen sind untersagt.
 
-# XIII. Verschiedene Bestimmungen
+# 13. Verschiedene Bestimmungen
 
 ###### § 79 Haftung
 
-<sup>1</sup> Die Stadtgärtnerei und die Gemeinden Bettingen und Riehen übernehmen keinerlei Haftung für Grabmäler, Pflanzen, Einfassungen, Kränze und sonstige Gegenstände und leisten keinen Ersatz, wenn diese von Dritten oder durch Naturereignisse beschädigt werden oder abhanden kommen.
+<sup>1</sup> Die Stadtgärtnerei übernimmt keinerlei Haftung für Grabmäler, Pflanzen, Einfassungen, Kränze und sonstige Gegenstände und leistet keinen Ersatz, wenn diese von Dritten oder durch Naturereignisse beschädigt werden oder abhanden kommen.
 
-<sup>2</sup> Die Stadtgärtnerei und die Gemeinden Bettingen und Riehen übernehmen keinerlei Haftung für Unfälle und Schäden, die durch den privaten Fahrverkehr verursacht werden.
+<sup>2</sup> Die Stadtgärtnerei übernimmt keinerlei Haftung für Unfälle und Schäden, die durch den privaten Fahrverkehr verursacht werden.
 
 ###### § 80 Strafbestimmungen
 
 <sup>1</sup> Widerhandlungen gegen Bestimmungen dieser Verordnung werden gemäss § 46 des Kantonalen Übertretungsstrafgesetzes geahndet.
 
-###### § 81 Anwendbarkeit
-
-<sup>1</sup> Diese Verordnung gilt für den Friedhof am Hörnli und den Gottesacker Wolf. Sofern die Gemeinden Bettingen und Riehen keine eigene Bestimmungen erlassen, gilt diese Verordnung sinngemäss auch für die Gottesäcker Riehen und Bettingen.
-
-###### § 82 Ergänzende Reglemente und Verfügungen
+###### § 81 Ergänzende Reglemente und Verfügungen
 
 <sup>1</sup> Das Bau- und Verkehrsdepartement wird ermächtigt, die für den Betrieb der Friedhöfe erforderlichen ergänzenden Reglemente und Verfügungen zu erlassen.
 
-###### § 83 Aufhebung bisherigen Rechts
+###### § 82 Änderung anderer Erlasse
 
-<sup>1</sup> Mit dem Erlass dieser Verordnung wird die Verordnung über das Bestattungs- und Friedhofwesen vom 19. Februar 1980 aufgehoben.
+<sup>1</sup> Mit dem Erlass dieser Verordnung wird die Verordnung über Gebühren im Bestattungswesen vom 14. Dezember 2004[^2] wie folgt geändert:[^3]
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4]
+Schlussbestimmung
 
-KB 08.04.1999
+Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 2013 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über das Bestattungs- und Friedhofwesen (Friedhofordnung) vom 30. März 1999 aufgehoben.
+
+KB 22.06.2013
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 30.03.1999 | 08.04.1999 | Erlass | Erstfassung | KB 08.04.1999 |
-| 11.07.2006 | 10.12.2006 | § 6 Abs. 5 | geändert | - |
-| 09.12.2008 | 01.01.2009 | § 1 | totalrevidiert | - |
-| 23.03.2010 | 29.01.2012 | § 2 Abs. 1 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 2 Abs. 2 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 2 Abs. 2, lit. f) | aufgehoben | - |
-| 23.03.2010 | 29.01.2012 | § 3 Abs. 1, lit. e) | aufgehoben | - |
-| 23.03.2010 | 29.01.2012 | § 7 | totalrevidiert | - |
-| 23.03.2010 | 11.03.2012 | § 7 Abs. 2 | eingefügt | - |
-| 23.03.2010 | 11.03.2012 | § 13 Abs. 2 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 15 | totalrevidiert | - |
-| 23.03.2010 | 29.01.2012 | § 16 Abs. 1 | aufgehoben | - |
-| 23.03.2010 | 29.01.2012 | § 18 Abs. 1 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 18 Abs. 2 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 18 Abs. 3 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 19 | totalrevidiert | - |
-| 23.03.2010 | 29.01.2012 | § 20 | totalrevidiert | - |
-| 23.03.2010 | 29.01.2012 | § 21 | totalrevidiert | - |
-| 23.03.2010 | 29.01.2012 | § 45a | eingefügt | - |
-| 23.03.2010 | 29.01.2012 | § 46 Abs. 1 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 46 Abs. 2 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 47 Abs. 2 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 47 Abs. 3 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 48 Abs. 1 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 48 Abs. 3 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 48 Abs. 4 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 62 Abs. 1 | geändert | - |
-| 23.03.2010 | 29.01.2012 | § 62 Abs. 3 | eingefügt | - |
-| 23.03.2010 | 29.01.2012 | § 62 Abs. 4 | eingefügt | - |
-| 23.03.2010 | 29.01.2012 | § 62a | eingefügt | - |
-| 23.03.2010 | 29.01.2012 | § 66 | totalrevidiert | - |
+| 18.06.2013 | 01.07.2013 | Erlass | Erstfassung | KB 22.06.2013 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 30.03.1999 | 08.04.1999 | Erstfassung | KB 08.04.1999 |
-| § 1 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
-| § 2 Abs. 1 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 2 Abs. 2 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 2 Abs. 2, lit. f) | 23.03.2010 | 29.01.2012 | aufgehoben | - |
-| § 3 Abs. 1, lit. e) | 23.03.2010 | 29.01.2012 | aufgehoben | - |
-| § 6 Abs. 5 | 11.07.2006 | 10.12.2006 | geändert | - |
-| § 7 | 23.03.2010 | 29.01.2012 | totalrevidiert | - |
-| § 7 Abs. 2 | 23.03.2010 | 11.03.2012 | eingefügt | - |
-| § 13 Abs. 2 | 23.03.2010 | 11.03.2012 | geändert | - |
-| § 15 | 23.03.2010 | 29.01.2012 | totalrevidiert | - |
-| § 16 Abs. 1 | 23.03.2010 | 29.01.2012 | aufgehoben | - |
-| § 18 Abs. 1 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 18 Abs. 2 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 18 Abs. 3 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 19 | 23.03.2010 | 29.01.2012 | totalrevidiert | - |
-| § 20 | 23.03.2010 | 29.01.2012 | totalrevidiert | - |
-| § 21 | 23.03.2010 | 29.01.2012 | totalrevidiert | - |
-| § 45a | 23.03.2010 | 29.01.2012 | eingefügt | - |
-| § 46 Abs. 1 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 46 Abs. 2 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 47 Abs. 2 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 47 Abs. 3 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 48 Abs. 1 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 48 Abs. 3 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 48 Abs. 4 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 62 Abs. 1 | 23.03.2010 | 29.01.2012 | geändert | - |
-| § 62 Abs. 3 | 23.03.2010 | 29.01.2012 | eingefügt | - |
-| § 62 Abs. 4 | 23.03.2010 | 29.01.2012 | eingefügt | - |
-| § 62a | 23.03.2010 | 29.01.2012 | eingefügt | - |
-| § 66 | 23.03.2010 | 29.01.2012 | totalrevidiert | - |
+| Erlass | 18.06.2013 | 01.07.2013 | Erstfassung | KB 22.06.2013 |
 
-[^1]: Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 42 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 2 samt Titel, 5 Abs. 1 und 2, 11 Abs. 5, 17, 22 Abs. 1 lit a, 25 Abs. 2, 26 Abs. 3, 28 Abs. 2, 29 Abs. 1, 32 Abs. 1, 34 Abs. 1, 37 Abs. 1 und 2, 40 Abs. 1, 42 Abs. 1, 44 Abs. 1 und 2, 45 Abs. 1 und 3, 46 Abs. 1, 47 Abs. 2, 48 Abs. 1 und 3, 50 Abs. 1, 3 und 7, 56 Abs. 5, 58 Abs. 1 und 2, 59 Abs. 2, 60, 61 Abs. 3, 62 Abs. 1, 63 Abs. 1, 64 Abs. 1, 2 und 4, 66, 67 Abs. 1, 68, 69, 70 Abs. 3 und 4, 72, 73, 74, 76 lit. d, 77, 78 Abs. 1, 79, 81 und 82).
-[^2]: SG 390.100.
-[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^4]: Wirksam seit 8. 4. 1999.
+[^1]: SG 390.100.
+[^2]: SG 390.500.
+[^3]: Diese Änderungen werden hier nicht abgedruckt.
