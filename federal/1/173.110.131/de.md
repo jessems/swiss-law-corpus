@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Reglement vom 20. November 2006 für das Bundesgericht (BGerR)"
 short: "BGerR"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130501-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesgericht
 173.110.131
 
 (BGerR)
-vom 20. November 2006 (Stand am 1. Mai 2013)
+vom 20. November 2006 (Stand am 1. Juli 2013)
 
 Das Bundesgericht,
 gestützt auf die Artikel 13 und 15 Absatz 1 Buchstabe a des Bundesgerichtsgesetzes
@@ -405,7 +405,8 @@ oder an Kongressen und Fachtagungen teilnehmen will.
 
 6
 
-Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche
+Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der
+nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche
 Reisen der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen
 (BBl 2007 187)
 
@@ -1487,41 +1488,32 @@ Reglement für das Bundesgericht
 Art. 54
 
 Zusammensetzung
-
-(Art. 35 Abs. 1 BPG42, Art. 28 Abs. 2 BGG)
+(Art. 28 Abs. 2 BGG)42
 
 1 Die Rekurskommission besteht aus drei ordentlichen Richtern oder Richterinnen.
-2 Bei Beschwerden nach Artikel 81 der Personalverordnung des Bundesgerichts vom
-
-27. August 2001 43 setzt sich die Rekurskommission aus den drei Richtern oder
-Richterinnen sowie aus zwei vom Personal gewählten Vertretern oder Vertreterinnen
-zusammen.
+2 …43
 3 Den Vorsitz führt der Richter oder die Richterin mit dem höchsten Amtsalter.
 
 Art. 55
 
 Zuständigkeit
-
-(Art. 35 Abs. 1 BPG44, Art. 13 und 28 Abs. 2 BGG)
+(Art. 13 und 28 Abs. 2 BGG)44
 
 Die Rekurskommission beurteilt Streitigkeiten nach folgenden Bestimmungen:
-a.
-
-Artikel 81 der Personalverordnung des Bundesgerichts vom 27. August
-200145;
-
+a.45 Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 200646 über
+die Verwaltungsgebühren des Bundesgerichts; sie beurteilt auch Streitigkeiten betreffend andere Verfügungen des Generalsekretariats über den Kosteneinzug;
 b.
 
 Artikel 28 BGG und Artikel 64 dieses Reglements betreffend das Öffentlichkeitsprinzip in der Verwaltung;
 
 c.
 
-Artikel 16 der Verordnung des Bundesgerichts vom 27. September 199746
+Artikel 16 der Verordnung des Bundesgerichts vom 27. September 199747
 zum Archivierungsgesetz;
 
 d.
 
-Artikel 15 47 der Richtlinien vom 6. November 2006 48 betreffend die Gerichtsberichterstattung am Bundesgericht.
+Artikel 15 48 der Richtlinien vom 6. November 2006 49 betreffend die Gerichtsberichterstattung am Bundesgericht.
 
 Art. 56
 
@@ -1529,7 +1521,7 @@ Verfahren
 (Art. 13 BGG)
 
 Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes
-vom 20. Dezember 196849 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
+vom 20. Dezember 196850 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
 Art. 44 ff.).
 
 42
@@ -1540,11 +1532,17 @@ Art. 44 ff.).
 47
 48
 49
+50
 
-Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1)
-SR 172.220.114
-Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1)
-SR 172.220.114
+Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 2461).
+Aufgehoben durch Ziff. I der V des BGer vom 24. Juni 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 2461).
+Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 2461).
+Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 2461).
+SR 173.110.210.2
 SR 152.21
 Der Verweis wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom
 18. Juni 2004 (SR 170.512) angepasst.
@@ -1677,7 +1675,7 @@ Art. 64
 
 1 Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses
 
-Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004 50
+Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004 51
 gewähren.
 2 In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich
 
@@ -1689,10 +1687,10 @@ Gesuch unverzüglich dem Generalsekretariat übermittelt.
 5 Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in
 
 Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom
-20. Dezember 196851 über das Verwaltungsverfahren.
+20. Dezember 196852 über das Verwaltungsverfahren.
 
-50
 51
+52
 
 SR 152.3
 SR 172.021
@@ -1708,11 +1706,11 @@ Eidgenössische richterliche Behörden
 endgültig.
 7 Berater oder Beraterin im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom
 
-24. Mai 2006 52 ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der
+24. Mai 2006 53 ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der
 Berater oder die Beraterin ist auch für die Berichterstattung zuständig.
 8 Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 31. März
 
-2006 53 über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine
+2006 54 über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine
 Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif in Anhang 1
 der Öffentlichkeitsverordnung vom 24. Mai 2006.
 9 Im
@@ -1728,19 +1726,19 @@ Aufhebung bisherigen Rechts
 Folgende Reglemente werden aufgehoben:
 1.
 
-Reglement vom 14. Dezember 197854 für das Schweizerische Bundesgericht;
+Reglement vom 14. Dezember 197855 für das Schweizerische Bundesgericht;
 
 2.
 
-Reglement vom 16. November 1999 55 für das Eidgenössische Versicherungsgericht;
+Reglement vom 16. November 1999 56 für das Eidgenössische Versicherungsgericht;
 
 3.
 
-Reglement vom 22. Februar 199356 über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
+Reglement vom 22. Februar 199357 über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
 
 4.
 
-Reglement vom 16. März 199357 über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
+Reglement vom 16. März 199358 über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
 
 Art. 66
 
@@ -1760,12 +1758,12 @@ Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 
-52
 53
 54
 55
 56
 57
+58
 
 24
 
