@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH)"
 short: "OPers-PDHH"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20110101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel affecté à la promotion de la paix,
 au renforcement des droits de l’homme
 et à l’aide humanitaire
 (OPers-PDHH)
-du 2 décembre 2005 (Etat le 1er janvier 2011)
+du 2 décembre 2005 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 37, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -63,7 +63,7 @@ du 24 mars 2006 sur la coopération avec les Etats d’Europe de l’Est (RS 974
 6
 RS 193.9
 7
-Nouvelle teneur selon le ch. I 1 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I 1 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5971).
 
 1
@@ -79,10 +79,10 @@ Droit applicable
 
 Art. 28
 
-1 Outre les dispositions de la présente ordonnance, les art. 3, 9, 25, 27, 29 à 31, 36,
+1 Outre les dispositions de la présente ordonnance, les art. 3, 9, 25, 27, 29 à 31a, 36,
 
-44, 51, 56 à 63, 77, 88a, 88b, 91 à 103, 110, 112 et 113 de l’ordonnance du 3 juillet
-2001 sur le personnel de la Confédération (OPers)9 sont applicables par analogie.
+38a, 44, 44a, 51, 56 à 63, 77, 88a, 88b, 91 à 103a et 113 de l’ordonnance du 3 juillet
+2001 sur le personnel de la Confédération (OPers)9 sont applicables par analogie.10
 2 Si une organisation internationale ou des tiers règlent les conditions de travail du
 personnel mis à disposition, l’autorité compétente détermine, dans le contrat de travail, le droit applicable.
 
@@ -104,17 +104,8 @@ Autorités compétentes
 1 Les départements suivants désignent les autorités compétentes pour prendre les
 
 décisions de l’employeur et gérer le personnel:
-a.10 le Département fédéral des affaires étrangères (DFAE): pour les engagements civils, y inclus les engagements de personnel policier, et la partie
+a.11 le Département fédéral des affaires étrangères (DFAE): pour les engagements civils, y inclus les engagements de personnel policier, et la partie
 civile des engagements civilo-militaires;
-
-8
-
-9
-10
-11
-
-2
-
 b.
 
 le Département fédéral de la défense, de la protection de la population et des
@@ -122,22 +113,30 @@ sports (DDPS): pour les engagements militaires et la partie militaire des
 engagements civilo-militaires, à l’exception des membres de l’armée engagés dans le service de promotion de la paix au sens de l’art. 65a, al. 1, de la
 loi fédérale du 3 février 1995 sur l’armée et l’administration militaire;
 
-c.
-
-...11
-
+c.12 …
 d.
+
+8
+
+9
+10
+11
+12
+
+2
 
 le Département fédéral des finances (DFF), en accord avec le DFAE: pour
 les engagements de gardes-frontière et de personnel des douanes.
 
 Nouvelle teneur selon le ch. II 4 de l’O du 21 mai 2008 modifiant le droit fédéral à la
 suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
-1er juillet 2008 (RO 2008 2181).
+1er juil. 2008 (RO 2008 2181).
 RS 172.220.111.3
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 15 juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1631).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 15 juil. 2010
 (RO 2010 2945).
-Abrogée par le ch. I de l'O du 30 juin 2010, avec effet au 15 juillet 2010 (RO 2010 2945).
+Abrogée par le ch. I de l’O du 30 juin 2010, avec effet au 15 juil. 2010 (RO 2010 2945).
 
 Promotion de la paix, renforcement des droits de l’homme
 et aide humanitaire
@@ -166,13 +165,13 @@ les crédits-cadres.
 2 Les offices suivants peuvent, chacun dans son domaine, conclure des traités inter-
 
 nationaux portant sur des détails techniques et administratifs:
-a. 12 la Direction politique du DFAE: dans les domaines de la promotion civile de
+a.13 la Direction politique du DFAE: dans les domaines de la promotion civile de
 la paix et du renforcement des droits de l’homme, y inclus l’envoi de spécialistes dans le cadre d’engagements internationaux de police;
 b.
 
 la Direction du développement et de la coopération (DDC): en vertu de
 l’art. 21 de l’ordonnance du 12 décembre 1977 concernant la coopération au
-développement et l’aide humanitaire internationales13 et de l’art. 11 de
+développement et l’aide humanitaire internationales14 et de l’art. 11 de
 l’arrêté fédéral du 24 décembre 1995 concernant la coopération avec les
 Etats d’Europe de l’Est;
 
@@ -186,9 +185,7 @@ d.
 la Direction générale des douanes: pour les engagements de gardes-frontière
 et de personnel des douanes;
 
-e.
-
-... 14
+e.15 …
 
 Chapitre 2
 
@@ -203,14 +200,14 @@ Formation
 l’engagement, sa nature et son urgence, cette préparation peut consister en une mise
 au courant ou en une formation.
 
-12
 13
 14
+15
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 15 juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 15 juil. 2010
 (RO 2010 2945).
 RS 974.01
-Abrogée par le ch. I de l'O du 30 juin 2010, avec effet au 15 juillet 2010 (RO 2010 2945).
+Abrogée par le ch. I de l’O du 30 juin 2010, avec effet au 15 juil. 2010 (RO 2010 2945).
 
 3
 
@@ -298,7 +295,7 @@ et aide humanitaire
 3 Elle peut exploiter les fichiers informatisés comme un système fermé ne disposant
 
 d’aucune interface avec d’autres fichiers ou systèmes ou encore prévoir une interface avec le système System BV Plus au sens de l’art. 29, al. 3, de l’ordonnance du
-3 juillet 2001 concernant la protection des données personnelles dans l’administration fédérale15.
+3 juillet 2001 concernant la protection des données personnelles dans l’administration fédérale16.
 4 Elle peut aussi permettre à d’autres autorités compétentes de consulter des données
 
 personnelles en ligne et leur donner le droit d’introduire des données qui ne sont ni
@@ -315,7 +312,7 @@ Examens médicaux
 
 Toute personne engagée doit remplir un questionnaire médical. Elle doit se faire
 examiner par un médecin et prendre des mesures de prévention et de traitement si le
-service médical de l’administration fédérale16 ou l’autorité compétente pour
+service médical de l’administration fédérale17 ou l’autorité compétente pour
 l’engagement le juge nécessaire.
 
 Chapitre 3
@@ -340,13 +337,15 @@ Conditions particulières
 1 L’autorité compétente peut lier le contrat de travail à la condition que la personne
 
 engagée ne soit pas suivie par des membres de sa famille lorsqu’elle est en mission.
-Elle tient compte à cet effet des conditions de vie et de travail ainsi que des possibilités de formation pour les enfants. La possibilité d’un regroupement familial doit
-être expressément mentionnée dans le contrat de travail.
+Elle tient compte à cet effet des conditions de vie et de travail ainsi que des possibi-
 
-15
 16
 
-RS 172.220.111.4
+17
+
+[RO 2001 2251, 2009 5101 art. 17. RO 2011 5589 art 42 al. 2]. Voir actuellement l’O du
+26 oct. 2011 concernant la protection des données personnelles du personnel de la
+Confédération (RS 172.220.111.4).
 MedicalService (AeD)
 
 5
@@ -355,6 +354,8 @@ MedicalService (AeD)
 
 Personnel fédéral
 
+lités de formation pour les enfants. La possibilité d’un regroupement familial doit
+être expressément mentionnée dans le contrat de travail.
 2 L’autorité compétente peut limiter le recrutement aux personnes de nationalité
 
 suisse si l’accomplissement de tâches impliquant l’exercice de la puissance publique
@@ -420,10 +421,10 @@ et aide humanitaire
 
 2 Les augmentations de salaire ne doivent pas dépasser la progression du salaire
 
-correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers17. L’autorité
+correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers18. L’autorité
 compétente peut déroger à cette règle si la personne engagée assume une fonction
 affectée à une classe de salaire supérieure et que son salaire soit trop bas, compte
-tenu de la valeur de la fonction.18
+tenu de la valeur de la fonction.19
 3 Pour les employés de la Confédération visés à l’art. 12, al. 2, une augmentation de
 
 salaire selon l’al. 2 n’est accordée que si l’engagement se prolonge au-delà de la
@@ -473,8 +474,8 @@ accrus pour la vie ou l’intégrité corporelle.
 
 montant de l’indemnité de risques. Celle-ci ne peut être supérieure à 800 francs par
 mois.
-17
 18
+19
 
 RS 172.220.111.3
 Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2008 sur l’optimisation du système
@@ -495,13 +496,13 @@ Indemnités versées par des tiers
 
 Si un Etat, une organisation internationale ou des tiers versent des indemnités,
 l’autorité compétente doit en être immédiatement avisée. Ces indemnités sont imputées sur les primes et allocations versées en vertu de la présente ordonnance et des
-art. 44 et 51 de l’OPers19.
+art. 44 et 51 de l’OPers20.
 
 Section 3
 
 Prestations sociales
 
-Art. 2120
+Art. 2121
 
 Caisse de pensions
 
@@ -509,7 +510,7 @@ Caisse de pensions
 
 la Caisse fédérale de pensions PUBLICA selon les dispositions du règlement de
 prévoyance du 15 juin 2007 pour les employés et les bénéficiaires de rente de la
-Caisse de prévoyance de la Confédération21.
+Caisse de prévoyance de la Confédération22.
 2 Si le salaire annuel déterminant d’une personne personne employée par la Confé-
 
 dération change, en raison de son engagement, le montant assuré est nouvellement
@@ -529,24 +530,24 @@ Assurances
 
 1 La personne engagée est assurée contre la maladie, les accidents et l’invalidité
 
-conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire22.
+conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire23.
 2 Le DFAE coordonne, en entente avec le DFF, la conclusion d’éventuelles assuran-
 
 ces complémentaires couvrant les frais médicaux, l’invalidité et le décès qui vont
 au-delà des prestations de l’assurance militaire.
 
-19
 20
-
 21
+
 22
+23
 
 8
 
 RS 172.220.111.3
 Nouvelle teneur selon le ch. II 4 de l’O du 21 mai 2008 modifiant le droit fédéral à la
 suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
-1er juillet 2008 (RO 2008 2181).
+1er juil. 2008 (RO 2008 2181).
 Pas encore publié.
 RS 833.1
 
@@ -708,9 +709,8 @@ Frais de voyage
 
 1 L’autorité compétente assume les frais des trajets d’aller et de retour directs. Ces
 
-frais sont calculés conformément aux art. 45, 46 et 47, al. 1, de l’ordonnance du DFF
-du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération
-(O-OPers)23.
+frais sont calculés conformément aux art. 45, 46 et 47, al. 1 et 2, de l’ordonnance du
+DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)24.25
 2 Si les frais effectifs, y compris les nuitées et les repas, d’un voyage effectué, avec
 
 autorisation, en véhicule privé sont supérieurs à ceux d’un vol direct, l’autorité compétente rembourse au maximum le prix du billet d’avion conformément à l’al. 1.
@@ -745,13 +745,13 @@ d’un hébergement raisonnable et adapté sur place.
 
 jours de l’engagement. Il peut être dérogé à ce principe pour des raisons de sécurité
 ou lorsque les circonstances l’exigent.
-3 L’autorité compétente peut verser une indemnité journalière pour les repas qui cor-
 
-responde aux prix locaux en usage. Elle peut la réduire après 60 jours d’engagement.
-
-23
+24
+25
 
 RS 172.220.111.31
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1631).
 
 11
 
@@ -759,6 +759,9 @@ RS 172.220.111.31
 
 Personnel fédéral
 
+3 L’autorité compétente peut verser une indemnité journalière pour les repas qui cor-
+
+responde aux prix locaux en usage. Elle peut la réduire après 60 jours d’engagement.
 4 Elle rembourse partiellement ou ne rembourse pas du tout les frais d’hébergement
 
 et de repas lorsque la personne engagée transfère son domicile au lieu d’affectation.
@@ -775,10 +778,10 @@ Frais de formation des enfants
 1 L’autorité compétente assume les frais effectifs de la formation des enfants jusqu’à
 
 un montant maximal de 24 000 francs par année et par enfant à condition que le
-contrat de travail mentionne expressément le regroupement familial et qu’une allocation pour charge d’assistance selon l’art. 51 OPers24 soit versée.
+contrat de travail mentionne expressément le regroupement familial et qu’une allocation familiale selon l’art. 51 OPers26 soit versée.27
 2 Les art. 128 et 129 de l’ordonnance du DFAE du 20 septembre 2002 concernant
 
-l’ordonnance sur le personnel de la Confédération (OPers-DFAE)25 sont applicables
+l’ordonnance sur le personnel de la Confédération (OPers-DFAE)28 sont applicables
 par analogie.
 Art. 34
 
@@ -805,12 +808,15 @@ cas d’usage d’un véhicule privé pour les voyages de service s’appliquent
 pour les frais de bureaux ou de cabinet qui continuent à courir pendant leur engagement s’ils sont dûment attestés. Elle en fixe, dans le cas d’espèce, le montant mensuel. Celui-ci ne peut être supérieur à 5000 francs et n’est versé que pendant une
 année.
 
-24
-25
+26
+27
+28
 
 12
 
 RS 172.220.111.3
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1631).
 RS 172.220.111.343.3
 
 Promotion de la paix, renforcement des droits de l’homme
@@ -837,8 +843,8 @@ Responsabilité
 La responsabilité découlant d’un dommage et la responsabilité pénale sont régies,
 pour le personnel engagé dans des actions militaires, par la loi fédérale du 3 février
 1995 sur l’armée et l’administration militaire et par le code pénal militaire du 13 juin
-192726; pour tous les autres engagements, elles sont régies par la loi du 14 mars
-1958 sur la responsabilité27.
+192729; pour tous les autres engagements, elles sont régies par la loi du 14 mars
+1958 sur la responsabilité30.
 Art. 38
 
 Secret de fonction
@@ -858,8 +864,8 @@ Taxe d’exemption de l’obligation de servir
 En cas d’engagement militaire, l’autorité compétente prend à sa charge le paiement
 de la taxe d’exemption de l’obligation de servir des personnes non astreintes au service militaire pour:
 
-26
-27
+29
+30
 
 a.
 
@@ -894,12 +900,12 @@ Art. 41
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions de
-maintien de la paix et de bons offices28 est abrogée.
+maintien de la paix et de bons offices31 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
 
-…29
+…32
 Art. 43
 
 Dispositions transitoires
@@ -923,13 +929,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-28
-29
+31
+32
 
 14
 
 [RO 1996 1343, 1999 2449, 2001 121]
-Les modifications peuvent être consultées au RO 2005 5607.
+Les mod. peuvent être consultées au RO 2005 5607.
 
 172.220.111.9
 
