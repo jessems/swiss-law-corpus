@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "822.411"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/6741/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/6743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1861"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Einführungsgesetz zum Bundesgesetz
 über die Familienzulagen
 (V zum FamZG)
-vom 16. Dezember 2008 (Stand 1. Januar 2011)
+vom 16. Dezember 2008 (Stand 1. Juli 2013)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Einführungsgesetz vom 1. Dezember 2008 zum Bundesgesetz über die Familienzulagen1),
@@ -42,25 +42,23 @@ Verfahren (Art. 11 Abs. 2 EG zum FamZG)
 1
 
 Anerkennungen von Familienausgleichskassen werden per 1. Januar ausgesprochen. Gesuche um Anerkennung sind bis zum 31. August des Vorjahres einzureichen. Die Gesuche haben vollständige Angaben über Organisation, Organe und Finanzen der gesuchstellenden Kasse sowie deren Reglement zu enthalten.
-
-1)
-
-EG zum FamZG (bGS 822.41)
-
-1099
-
-1
-
-822.411
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Sämtliche nach der Anerkennung eingetretenen Änderungen in Belangen,
 welche eine Grundlage bildeten für die Anerkennung, sind dem Departement
 mitzuteilen.
+1)
+
+EG zum FamZG (bGS 822.41)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1099
+
+1
+
+822.411
 Art. 3
+
+Ausserrhodische Gesetzessammlung
 
 Widerruf der Anerkennung (Art. 12 EG zum FamZG)
 
@@ -101,20 +99,14 @@ der Familienausgleichskasse geltend.
 Arbeitgebenden melden die anspruchsberechtigten Arbeitnehmenden der
 Familienausgleichskasse.
 Art. 6
-1
 
 Verfügung
 
+1
+
 Die Familienausgleichskasse entscheidet über den Anspruch in Form einer
 Verfügung.
-
-2
-
-Ausserrhodische Gesetzessammlung
-
 Art. 7
-
-822.411
 
 Auszahlung
 
@@ -123,7 +115,14 @@ Auszahlung
 Die Zulagen für Arbeitnehmende werden jeweils auf Ende des Monats fällig. Sie werden durch den Arbeitgebenden ausgerichtet und auf der Lohnabrechnung separat aufgeführt.
 2
 
-Die Arbeitgebenden haben periodisch mit der Familienausgleichskasse abzurechnen.
+Die Arbeitgebenden haben periodisch mit der Familienausgleichskasse
+abzurechnen.
+2
+
+Ausserrhodische Gesetzessammlung
+
+822.411
+
 3
 
 Die Zulagen für Selbständigerwerbende werden durch die Familienausgleichskasse in der Regel vierteljährlich ausgerichtet. Die Verrechnung mit
@@ -166,18 +165,21 @@ Grundsatz (Art. 19 und 20 EG zum FamZG)
 
 Die Familienausgleichskassen stellen dem Departement innert drei Monaten unentgeltlich die geprüfte Jahresrechnung, den Revisionsbericht sowie
 die notwendigen statistischen Angaben zu.
-
-3
-
-822.411
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenversicherung1) über die Kassenrevisionen und Arbeitgeberkontrollen gelten
 sinngemäss.
+
+1)
+
+AHVG (SR 831.10)
+
+3
+
+822.411
 Art. 11
+
+Ausserrhodische Gesetzessammlung
 
 Register
 
@@ -185,7 +187,7 @@ Register
 
 Die Familienausgleichskassen führen ein Verzeichnis der ihnen angeschlossenen Arbeitgebenden, der Nichterwerbstätigen, der Selbständigerwerbenden sowie der Arbeitnehmenden ohne beitragspflichtige Arbeitgebende.
 
-V. Familienausgleichskasse Appenzell Ausserrhoden 2)
+V. Familienausgleichskasse Appenzell Ausserrhoden 1)
 Art. 12
 
 (5.)
@@ -194,14 +196,14 @@ Organisation
 
 1
 
-Die Verordnung über die Organisation der Ausgleichskasse3) findet sinngemäss Anwendung.
+Die Verordnung über die Organisation der Ausgleichskasse2) findet sinngemäss Anwendung.
 Art. 13
 
 Abrechnungsstellen
 
 1
 
-Die Familienausgleichskasse Appenzell Ausserrhoden kann Verbandsausgleichskassen im Sinne der Art. 53 ff. des Bundesgesetzes über die Altersund Hinterlassenenversicherung4), denen im Kanton Appenzell Ausserrhoden domizilierte Arbeitgebende und bzw. oder Selbständigerwerbende
+Die Familienausgleichskasse Appenzell Ausserrhoden kann Verbandsausgleichskassen im Sinne der Art. 53 ff. des Bundesgesetzes über die Altersund Hinterlassenenversicherung3), denen im Kanton Appenzell Ausserrhoden domizilierte Arbeitgebende und bzw. oder Selbständigerwerbende
 angeschlossen sind, die Erhebung der Beiträge und die Ausrichtung der Zulagen übertragen. Die Einzelheiten sind jeweils in einer Vereinbarung zu regeln.
 Art. 14
 
@@ -211,26 +213,9 @@ Beitragssätze (Art. 6 Abs. 3 EG zum FamZG)
 
 Der Beitragssatz beträgt 1.4 Prozent für Arbeitgebende und 1.7 Prozent für
 Selbständigerwerbende. *
-
-1)
-
-AHVG (SR 831.10)
-Art. 13 EG zum FamZG
-3)
-bGS 831.1
-4)
-AHVG (SR 831.10)
-2)
-
-4
-
-Ausserrhodische Gesetzessammlung
-
 Art. 15
 
-822.411
-
-Nichterwerbstätige (Art. 8 Abs. 3 EG zum FamZG)
+Nichterwerbstätige (Art. 8 Abs. 1 und 3 EG zum FamZG) *
 
 1
 
@@ -238,10 +223,27 @@ Die Ausgleichskasse stellt dem Kanton bis zum 15. Dezember Rechnung
 für:
 a)
 b)
+1)
+2)
+3)
+
+4
 
 die im laufenden Jahr an die Nichterwerbstätigen ausgerichteten Zulagen abzüglich der Beiträge der Nichterwerbstätigen;
 die Durchführungskosten.
 
+Art. 13 EG zum FamZG
+bGS 831.1
+AHVG (SR 831.10)
+
+Ausserrhodische Gesetzessammlung
+
+822.411
+
+2
+
+Der Anteil, den Nichterwerbstätige gemäss Art. 8 Abs. 1 EG zum FamZG
+zu leisten haben, beträgt 20 Prozent. *
 Art. 16
 
 Kassenrevision
@@ -292,6 +294,7 @@ des Bundesrechts1).
 
 Das Departement kann diese Aufgabe ganz oder teilweise der Familienausgleichskasse Appenzell Ausserrhoden übertragen. Diese wird dafür
 durch den Kanton entschädigt.
+
 1)
 
 Art. 20 Familienzulagenverordnung (FamZV; SR 836.21)
@@ -338,19 +341,28 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 29.06.2010
+18.06.2013
+18.06.2013
 
 Inkrafttreten
 01.01.2011
+01.07.2013
+01.07.2013
 
 Element
 Art. 14 Abs. 1
+Art. 15
+Art. 15 Abs. 2
 
 Änderung
 geändert
+Titel geändert
+eingefügt
 
-Fundstelle
-1163 / Abl.
-2010, S. 837
+Lf. Nr. / Abl.
+1163 / 2010, S. 837
+1256 / 2013, 472
+1256 / 2013, 472
 
 7
 
@@ -361,18 +373,27 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 14 Abs. 1
+Art. 15
+Art. 15 Abs. 2
 
 8
 
 Beschluss
 29.06.2010
+18.06.2013
+18.06.2013
 
 Inkrafttreten
 01.01.2011
+01.07.2013
+01.07.2013
 
 Änderung
 geändert
+Titel geändert
+eingefügt
 
-Fundstelle
-1163 / Abl.
-2010, S. 837
+Lf. Nr. / Abl.
+1163 / 2010, S. 837
+1256 / 2013, 472
+1256 / 2013, 472
