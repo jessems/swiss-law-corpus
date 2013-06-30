@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20130301-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.71
 
 (OApEl)
-du 14 mars 2008 (Etat le 1er mars 2013)
+du 14 mars 2008 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 30, al. 2, de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
@@ -200,19 +200,14 @@ Mesures visant à assurer un réseau sûr, performant et efficace
 teurs et les autres acteurs concernés prennent les mesures préventives nécessaires
 pour assurer l’exploitation sûre du réseau. Pour ce faire, ils tiennent compte des
 dispositions contraignantes ainsi que:
+a.
 
 4
 5
 
-a.
-
 des réglementations, des normes et des recommandations des organisations
 techniques reconnues, notamment de l’European Network of Transmission
 System Operators for Electricity (ENTSO-E);
-
-b.
-
-des recommandations de l’Inspection fédérale de la sécurité nucléaire.6
 
 Nouvelle teneur selon le ch. I de l’O du 30 janv. 2013, en vigueur depuis le 1er mars 2013
 (RO 2013 559).
@@ -222,8 +217,11 @@ Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1
 3
 
 734.71
+b.
 
 Energie
+
+des recommandations de l’Inspection fédérale de la sécurité nucléaire.6
 
 2 La société nationale du réseau de transport règle de façon uniforme, dans une
 
@@ -879,9 +877,10 @@ RS 730.0
 13
 
 734.71
-Art. 26
 
 Energie
+
+Art. 26
 
 Energie de réglage et d’ajustement
 
@@ -898,6 +897,94 @@ réserve de puissance de réglage dans tout le pays et à empêcher les abus. Le
 l’énergie d’ajustement sont définis en fonction des coûts de l’énergie de réglage. Si
 la vente d’énergie d’ajustement se solde par un bénéfice, le montant en question est
 pris en compte dans le calcul des coûts selon l’art. 15, al. 2, let. a.
+
+Chapitre 4a25
+Informations relatives au marché de gros de l’électricité
+Art. 26a
+
+Devoir d’information
+
+1 Quiconque a son siège ou son domicile en Suisse, participe à un marché de gros de
+
+l’électricité dans l’UE et est tenu, en vertu du règlement (UE) no 1227/201126, de
+fournir des informations aux autorités de l’UE ou des Etats membres, doit communiquer, simultanément et sous la même forme, les mêmes informations à l’ElCom.
+2 Doivent notamment être fournies à l’ElCom les indications concernant:
+
+a.
+
+les transactions de produits de gros;
+
+b.
+
+la capacité, la disponibilité, l’indisponibilité et l’utilisation des installations
+pour la production et le transport d’électricité.
+
+3 Doivent en outre être fournies à l’ElCom les informations privilégiées qui ont été
+
+publiées sur la base du règlement (UE) no 1227/2011. L’ElCom peut fixer le
+moment auquel ces données doivent lui être fournies.
+4 La raison sociale ou le nom, la forme juridique ainsi que le siège ou le domicile
+
+doivent également être communiqués à l’ElCom. Il est possible de communiquer, en
+lieu et place de ces indications, les données requises dans l’UE pour l’enregistrement
+en vertu du règlement (UE) no 1227/2011.
+5 L’ElCom peut autoriser des exceptions au devoir d’information, notamment lors-
+
+qu’on peut considérer que les données en question sont d’une importance marginale
+pour les marchés de l’électricité.
+
+25
+26
+
+14
+
+Introduit par le ch. I de l’O du 30 janv. 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 559).
+R (UE) no 1227/2011 du Parlement européen et du Conseil du 25 oct. 2011 concernant
+l’intégrité et la transparence du marché de gros de l’énergie (REMIT), version du JO L
+326 du 8.12.2011, p. 1.
+
+Approvisionnement en électricité. O
+
+734.71
+
+6 Sont considérés comme produits de gros, indépendamment du fait qu’ils soient
+
+négociés à la bourse ou d’une autre manière:
+a.
+
+les contrats concernant le transport et la fourniture d’électricité n’impliquant
+pas directement son utilisation par des consommateurs finaux;
+
+b.
+
+les produits dérivés concernant la production, le commerce, la livraison et le
+transport d’électricité.
+
+Art. 26b
+
+Traitement par l’ElCom
+
+1 L’ElCom peut traiter les données qu’elle a reçues des personnes soumises au
+
+devoir d’information.
+2 Elle détermine quand elles sont fournies pour la première fois.
+
+Art. 26c
+
+Système d’information
+
+1 L’ElCom
+
+exploite pour les données un système d’information structuré selon
+l’art. 26a, al. 2, let. a et b, al. 3 et 4.
+
+2 Elle assure la sécurité d’exploitation du système et garantit, par des moyens techniques et organisationnels, la protection des données contre tout accès non autorisé.
+3 Elle conserve les données aussi longtemps qu’elle en a besoin, mais pendant dix
+
+ans au maximum à compter de la date où elles ont été fournies. Elle les propose
+ensuite aux Archives fédérales. Les données que les Archives fédérales considèrent
+comme dépourvues de valeur archivistique sont effacées.
 
 Chapitre 5
 Section 1
@@ -918,7 +1005,14 @@ après l’entrée en vigueur de l’ordonnance, sur l’opportunité, l’effic
 représentants des consommateurs finaux et des producteurs. Ils publient les directives sur un site internet unique librement accessible. S’ils ne peuvent pas s’entendre
 en temps utile sur les directives à adopter ou si celles-ci ne sont pas appropriées,
 l’OFEN peut fixer des dispositions d’exécution dans les domaines concernés.
-5 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie25 sont applica3F
+
+15
+
+734.71
+
+Energie
+
+5 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie27 sont applica3F
 
 bles par analogie à la collaboration d’organisations privées.
 
@@ -928,16 +1022,6 @@ Modification du droit actuel
 
 Art. 28
 La modification du droit en vigueur est réglée en annexe.
-
-25
-
-14
-
-RS 730.01
-
-Approvisionnement en électricité. O
-
-734.71
 
 Section 3
 
@@ -949,7 +1033,7 @@ Mesure de la courbe de charge avec transmission automatique des
 données
 
 Les producteurs ayant des conditions de raccordement selon l’art. 28a de la loi du
-26 juin 1998 sur l’énergie26 sont libérés de l’obligation d’installer un système de
+26 juin 1998 sur l’énergie28 sont libérés de l’obligation d’installer un système de
 mesure de la courbe de charge avec transmission automatique des données au sens
 de l’art. 8, al. 5, quelle que soit leur puissance de raccordement.
 Art. 30
@@ -975,7 +1059,19 @@ proposition visée à l’art. 20, al. 1, doit faire état des autres coûts à 
 réseau de transport et expliquer dans quelle mesure ils ne sont pas couverts par la
 rémunération perçue pour l’utilisation du réseau.
 
-Section 427
+27
+28
+
+16
+
+RS 730.01
+RS 730.0
+
+Approvisionnement en électricité. O
+
+734.71
+
+Section 429
 Dispositions transitoires relatives à la modification 12 décembre 2008
 Art. 31a
 
@@ -990,19 +1086,6 @@ et facteur de correction
 
 ont été amorties sur une durée d’utilisation, uniforme et appropriée fixée en vertu de
 l’art. 13, al. 1, ou qui ont été amorties de façon linéaire sur une période plus longue
-26
-27
-
-RS 730.0
-Introduite par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6467).
-
-15
-
-734.71
-
-Energie
-
 peuvent demander à l’ElCom que le taux d’intérêt sans la réduction prévue à l’al. 1
 leur soit appliqué.
 3 Si la rémunération de l’utilisation du réseau pour l’année 2009 est inférieure à la
@@ -1010,7 +1093,7 @@ rémunération perçue pour l’utilisation du réseau en 2008, l’ElCom peut a
 l’application à l’année 2009 de la rémunération perçue pour l’utilisation du réseau
 en 2008.
 
-Art. 31b28
+Art. 31b30
 Art. 31c
 
 Application des nouveaux tarifs, publication et remboursement
@@ -1037,13 +1120,26 @@ n’a été interjeté, peuvent être adaptées sur demande ou d’office aux ar
 al. 2, let. a, et 31a à 31c si l’intérêt public à l’applicabilité de la présente disposition
 prime l’intérêt privé au maintien de la décision.
 
+29
+30
+
+Introduite par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6467).
+Abrogé par le ch. I de l’O du 30 janv. 2013, avec effet au 1er mars 2013 (RO 2013 559).
+
+17
+
+734.71
+
+Energie
+
 Section 5
 
-Entrée en vigueur29
+Entrée en vigueur31
 
 Art. 32
 
-...30
+...32
 
 1 La présente ordonnance entre en vigueur le 1er avril 2008, sous réserve des al. 2 à 4
 ci-après.
@@ -1051,24 +1147,14 @@ ci-après.
 3 L’art. 2, al. 2, let. d, entre en vigueur le 1er janvier 2010.
 4 Le ch. 2 de l’annexe (ordonnance sur l’énergie) entre en vigueur comme suit:
 
+31
+32
+
+18
+
 a.
 
-28
-29
-30
-
-16
-
 l’art. 1d, al. 1 et 5, et l’appendice 2.1 entrent en vigueur le 1er avril 2008,
-
-Abrogé par le ch. I de l’O du 30 janv. 2013, avec effet au 1er mars 2013 (RO 2013 559).
-Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6467).
-Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6467).
-
-Approvisionnement en électricité. O
-
-734.71
 
 b.
 
@@ -1080,13 +1166,15 @@ c.
 les autres dispositions du ch. 2 de l’annexe entrent en vigueur le 1er janvier
 2009.
 
-17
+Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6467).
+Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6467).
 
 734.71
 
-Energie
+Approvisionnement en électricité. O
 
-Annexe 131
+Annexe 133
 (art. 13, al. 3bis)
 
 Détermination du coût moyen pondéré du capital
@@ -1151,16 +1239,16 @@ les valeurs limites définies. La prime de risque d’insolvabilité est fixée 
 fonction du taux d’intérêt sans risque pour les fonds étrangers. Si ce dernier
 est inférieur ou égal à 2 %, la prime de risque d’insolvabilité est calculée sur
 
-31
-
-18
+33
 
 Introduite par le ch. II de l’O du 30 janv. 2013, en vigueur depuis le 1er mars 2013
 (RO 2013 559).
 
-Approvisionnement en électricité. O
+19
 
 734.71
+
+Energie
 
 la moyenne des cinq années précédentes. S’il est supérieur à 2 %, la prime
 de risque d’insolvabilité est déterminée en fonction de la moyenne annuelle
@@ -1232,13 +1320,13 @@ c. 5,5 % ou plus:
 Les valeurs limites (ch. 2.2) à prendre en compte pour ce paramètre sont les
 suivantes: 4,5 % et 5,5 %.
 
-19
+20
 
-734.71
+Approvisionnement en électricité. O
 
 5
 
-Energie
+734.71
 
 Bêta levered
 
@@ -1307,11 +1395,11 @@ h. 5,0 % ou plus:
 Les valeurs limites (ch. 2.3) à prendre en compte pour ce paramètre sont les
 suivantes: 2,0 %, 2,5 %, 3,0 %, 3,5 %, 4,0 %, 4,5 % et 5,0 %.
 
-20
-
-Approvisionnement en électricité. O
+21
 
 734.71
+
+Energie
 
 7
 
@@ -1345,23 +1433,28 @@ e. 1,375 % et plus:
 Les valeurs limites (ch. 2.3) à prendre en compte pour ce paramètre sont les
 suivantes: 0,625 %, 0,875 %, 1,125 % et 1,375 %.
 
-21
+22
+
+Approvisionnement en électricité. O
 
 734.71
-
-Energie
-
-Annexe 232
+Annexe 234
 (art. 28)
 
 Modification du droit actuel
 Les actes législatifs fédéraux ci-après sont modifiés comme suit:
-…33
+…35
 
-32
-33
-
-22
+34
+35
 
 Anciennement annexe unique.
 Les mod. peuvent être consultées au RO 2008 1223.
+
+23
+
+734.71
+
+24
+
+Energie
