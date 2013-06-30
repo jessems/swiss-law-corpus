@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20130201-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’une activité lucrative
 142.201
 
 (OASA)
-du 24 octobre 2007 (Etat le 1er février 2013)
+du 24 octobre 2007 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -2414,8 +2414,9 @@ la poursuite du séjour en Suisse s’impose pour des raisons personnelles majeu
 
 2 Les raisons personnelles majeures visées à l’al. 1, let. b, sont notamment données
 
-lorsque le conjoint est victime de violence conjugale et que la réintégration sociale
-dans le pays de provenance semble fortement compromise.
+lorsque le conjoint est victime de violence conjugale ou lorsque le mariage a été
+conclu en violation de la libre volonté d’un des époux ou que la réintégration sociale
+dans le pays de provenance semble fortement compromise.57
 3 Le délai d’octroi de l’autorisation d’établissement se fonde sur l’art. 34 LEtr.
 4 L’étranger s’est bien intégré au sens de l’al. 1, let. a, et de l’art. 50, al. 1, let. a,
 
@@ -2446,29 +2447,30 @@ les rapports de police;
 c.
 
 les plaintes pénales;
-
-d.
-
-les mesures au sens de l’art. 28b du code civil57, ou
-
-RS 210
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1041).
 
 33
 
 142.201
-e.
 
 Migration
+
+d.
+
+les mesures au sens de l’art. 28b du code civil58, ou
+
+e.
 
 les jugements pénaux prononcés à ce sujet.
 
 6bis Lors de l’examen des raisons personnelles majeures visées à l’al. 1, let. b, et à
 
 l’art. 50, al. 1, let. b, LEtr, les autorités compétentes tiennent compte des indications
-et des renseignements fournis par des services spécialisés.58
+et des renseignements fournis par des services spécialisés.59
 7 Les dispositions prévues aux al. 1 à 6bis s’appliquent par analogie aux partenariats
 
-enregistrés entre personnes du même sexe.59
+enregistrés entre personnes du même sexe.60
 
 Chapitre 7
 
@@ -2485,7 +2487,7 @@ quitter la Suisse volontairement et dans les délais prescrits pour rentrer dans
 d’origine, l’Etat de provenance ou un Etat tiers.
 2 Les art. 62 à 78 de l’ordonnance 2 du 11 août 1999 sur l’asile relative au finance-
 
-ment60 s’appliquent par analogie.
+ment61 s’appliquent par analogie.
 Art. 79
 
 Extinction de l’autorisation
@@ -2507,6 +2509,7 @@ Atteinte à la sécurité et à l’ordre publics
 58
 59
 60
+61
 
 34
 
@@ -2524,7 +2527,7 @@ c.
 en cas d’apologie publique d’un crime contre la paix, d’un crime de guerre,
 d’un crime contre l’humanité ou d’actes de terrorisme, ou en cas d’incitation
 à de tels crimes ou d’appel à la haine contre certaines catégories de population.
-
+RS 210
 Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5855).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
@@ -2578,9 +2581,9 @@ enregistrés entre personnes du même sexe.
 autorités chargées de verser des prestations d’aide sociale communiquent
 spontanément aux autorités cantonales compétentes en matière d’étrangers le versement de prestations de l’aide sociale à des étrangers. La communication n’est pas
 nécessaire lorsque la personne concernée possède une autorisation d’établissement et
-séjourne en Suisse depuis plus de quinze ans (art. 63, al. 2, LEtr).61
+séjourne en Suisse depuis plus de quinze ans (art. 63, al. 2, LEtr).62
 
-61
+62
 
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6273).
@@ -2631,23 +2634,23 @@ limitée en Suisse.
 approbation de principe pour certaines catégories de personnes et de demandes, dans
 des cas concrets selon l’al. 1, let. c, et l’al. 2.
 
-Art. 83a62
+Art. 83a63
 
 Reconnaissance des décisions de renvoi prononcées
 par des Etats étrangers
 
 1 Les étrangers qui ont déjà été renvoyés d’un Etat lié par les accords d’association à
 
-Schengen63 parce qu’ils ne répondaient pas aux conditions d’entrée visées à l’art. 5,
-al. 1, du code frontières Schengen64, sont invités de manière informelle par les
+Schengen64 parce qu’ils ne répondaient pas aux conditions d’entrée visées à l’art. 5,
+al. 1, du code frontières Schengen65, sont invités de manière informelle par les
 autorités cantonales compétentes en matière d’étrangers à quitter la Suisse et sont, si
-nécessaire, renvoyés, conformément à la directive 2001/40/CE65.
+nécessaire, renvoyés, conformément à la directive 2001/40/CE66.
 
-62
 63
 64
-
 65
+
+66
 
 36
 
@@ -2666,7 +2669,7 @@ Admission, séjour et exercice d’une activité lucrative
 
 2 Les frais d’exécution occasionnés par cette procédure sont compensés selon l’art. 7
 
-de la directive 2001/40/CE et en vertu de la décision 2004/191/CE66. L’ODM est le
+de la directive 2001/40/CE et en vertu de la décision 2004/191/CE67. L’ODM est le
 point de contact national au sens de cette décision.
 Art. 84
 
@@ -2716,7 +2719,7 @@ Procédure d’approbation
 1 L’ODM peut refuser son approbation ou l’assortir de conditions.
 2 Il refuse d’approuver
 
-66
+67
 
 a.
 
@@ -2759,7 +2762,7 @@ l’autorisation initiale de séjour ou de courte durée. Sont exceptées les au
 visées à l’art. 85, al. 2.
 
 4 L’approbation de l’ODM demeure valable en cas de changement de canton.
-5 Le titre de séjour ne peut être établi que lorsque l’ODM a donné son approbation.67
+5 Le titre de séjour ne peut être établi que lorsque l’ODM a donné son approbation.68
 
 Chapitre 10 Protection des données
 Art. 87
@@ -2782,26 +2785,26 @@ photos;
 c.
 
 profils d’ADN conformément à l’art. 33 de la loi fédérale du 8 octobre 2004
-sur l’analyse génétique humaine68.
+sur l’analyse génétique humaine69.
 
 2 La transmission et l’enregistrement des empreintes digitales, de même que le
 traitement des données personnelles correspondantes, sont effectués conformément
 aux dispositions des art. 4, let. b, e et f, 8, let. e, 12, 13, al. 1, et 17, al. 2, de
-l’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques69.
+l’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques70.
 3 Le traitement, la communication et l’enregistrement des données, ainsi que la
 
 sécurité des données sont régis par les dispositions correspondantes de l’ordonnance
 du 12 avril 2006 sur le système d’information central sur la migration (ordonnance
-SYMIC)70, notamment les art. 2, 4, 9, 11, 16 à 19 de l’ordonnance SYMIC.
+SYMIC)71, notamment les art. 2, 4, 9, 11, 16 à 19 de l’ordonnance SYMIC.
 4 Les empreintes digitales des deux doigts et l’image du visage sont utilisées pour
 
-l’émission d’un titre de séjour en conformité au règlement (CE) no 1030/200271.
-L’accès à ces données est régi par l’ordonnance SYMIC (annexe 1).72
-67
+l’émission d’un titre de séjour en conformité au règlement (CE) no 1030/200272.
+L’accès à ces données est régi par l’ordonnance SYMIC (annexe 1).73
 68
 69
 70
 71
+72
 
 38
 
@@ -2832,7 +2835,7 @@ Art. 89
 Directives de l’ODM
 
 L’ODM édicte les directives nécessaires à l’exécution de la présente ordonnance.
-Art. 89a73
+Art. 89a74
 
 Communication de données personnelles à un Etat qui n’est lié
 à aucun des accords d’association à Schengen
@@ -2842,8 +2845,8 @@ lorsque des garanties suffisantes résultant notamment de clauses contractuelles
 portant sur les données transmises et leur traitement sont fournies sur les points
 suivants:
 
-72
 73
+74
 
 a.
 
@@ -2906,12 +2909,12 @@ Calcul des délais
 Lors du calcul des délais pour la déclaration d’arrivée, le jour de l’arrivée en Suisse
 est compté.
 
-Chapitre 11a74 Dispositions pénales
+Chapitre 11a75 Dispositions pénales
 (art. 120, al. 2, LEtr)
 
 Art. 90a
 Est puni d’une amende de 1000 francs au plus quiconque contrevient, intentionnellement ou par négligence, à l’obligation, visée à l’art. 63 ou 72, de présenter ou de
-remettre son titre de séjour.75
+remettre son titre de séjour.76
 
 Chapitre 12 Dispositions finales
 Art. 91
@@ -2920,39 +2923,39 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-74
 75
 76
 77
 78
 79
 80
+81
 
 40
 
 1.
 
 le règlement d’exécution du 1er mars 1949 de la loi fédérale sur le séjour et
-l’établissement des étrangers76;
+l’établissement des étrangers77;
 
 2.
 
 l’ordonnance du 20 avril 1983 sur la procédure d’approbation en droit des
-étrangers77;
+étrangers78;
 
 3.
 
 l’ordonnance du 20 janvier 1971 concernant la déclaration du départ des
-étrangers78;
+étrangers79;
 
 4.
 
 l’ordonnance du 19 janvier 1965 concernant l’assurance de l’autorisation de
-séjour pour prise d’emploi79;
+séjour pour prise d’emploi80;
 
 5.
 
-l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers80.
+l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers81.
 
 Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6273).
@@ -2973,14 +2976,14 @@ Admission, séjour et exercice d’une activité lucrative
 
 142.201
 
-Art. 91a81
+Art. 91a82
 Art. 92
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-81
+82
 
 Introduit par le ch. I de l’O du 18 juin 2008 (RO 2008 2737). Abrogé par le ch. I de l’O
 du 4 déc. 2009, avec effet au 1er janv. 2010 (RO 2009 6413).
@@ -2991,7 +2994,7 @@ du 4 déc. 2009, avec effet au 1er janv. 2010 (RO 2009 6413).
 
 Migration
 
-Annexe 182
+Annexe 183
 (art. 19 et 19a)
 
 Nombre maximum d’autorisations de séjour de courte durée
@@ -3062,7 +3065,7 @@ Nombre maximum pour la Confédération: 2500
 
 2. Ces maximums sont valables du 1er janvier au 31 décembre 2013.
 3. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre
-201183 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
+201184 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
 4. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux
 personnes visées à l’art. 19a est fixé à 3000 au total:
 1er janvier–31 mars
@@ -3086,8 +3089,8 @@ personnes visées à l’art. 19a est fixé à 3000 au total:
 2011 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
 être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année
 suivante.
-82
 83
+84
 
 42
 
@@ -3099,7 +3102,7 @@ RO 2011 5855
 
 Admission, séjour et exercice d’une activité lucrative
 
-Annexe 284
+Annexe 285
 (art. 20 et 20a)
 
 Nombre maximum d’autorisations de séjour
@@ -3170,7 +3173,7 @@ Nombre maximum pour la Confédération: 1750
 
 2. Ces maximums sont valables du 1er janvier au 31 décembre 2013.
 3. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre
-201185 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
+201186 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
 4. Le nombre maximum d’autorisations de séjour délivrées aux personnes visées à
 l’art. 20a est fixé à 500 au total:
 1er janvier–31 mars
@@ -3194,8 +3197,8 @@ l’art. 20a est fixé à 500 au total:
 2011 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
 être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année
 suivante.
-84
 85
+86
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6943).
@@ -3207,18 +3210,18 @@ RO 2011 5855
 
 Migration
 
-Annexe 386
+Annexe 387
 (art. 1, al. 2)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-86
 87
 88
 89
 90
 91
+92
 
 44
 
@@ -3226,13 +3229,13 @@ a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)87;
+Schengen (AAS)88;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs88;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs89;
 
 c.
 
@@ -3240,13 +3243,13 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège89;
+d’asile introduite en Suisse, en Islande ou en Norvège90;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne90;
+instituant la Communauté européenne91;
 
 e.
 
@@ -3254,7 +3257,7 @@ Protocole du 28 février 2008 entre l’Union européenne, la Communauté
 européenne, la Confédération suisse et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur
 l’association de la Confédération suisse à la mise en œuvre, à l’application et
-au développement de l’acquis de Schengen91.
+au développement de l’acquis de Schengen92.
 
 Introduite par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20130201-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° febbraio 2013)
+del 24 ottobre 2007 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -2371,8 +2371,8 @@ gravi motivi personali rendono necessario un ulteriore soggiorno in Svizzera.
 
 2 Sussistono gravi motivi personali secondo il capoverso 1 lettera b segnatamente se
 
-il coniuge è stato vittima di violenza nel matrimonio e il reinserimento sociale nel
-Paese d’origine appare fortemente compromesso.
+il coniuge è stato vittima di violenza nel matrimonio, se il matrimonio contratto non
+
 54
 
 RS 142.311
@@ -2383,6 +2383,8 @@ RS 142.311
 
 Cittadinanza. Domicilio. Dimora
 
+è espressione della libera volontà di uno degli sposi o se il reinserimento sociale nel
+Paese d’origine appare fortemente compromesso.55
 3 Il termine per il rilascio del permesso di domicilio è retto dall’articolo 34 LStr.
 4 L’integrazione è avvenuta con successo ai sensi del capoverso 1 lettera a nonché
 
@@ -2415,7 +2417,7 @@ le denunce penali;
 
 d.
 
-i provvedimenti ai sensi dell’articolo 28b del Codice civile55; o
+i provvedimenti ai sensi dell’articolo 28b del Codice civile56; o
 
 e.
 
@@ -2424,10 +2426,10 @@ le corrispondenti condanne penali.
 6bis Nell’esame dei gravi motivi personali secondo il capoverso 1 lettera b e secondo
 
 l’articolo 50 capoverso 1 lettera b LStr è tenuto conto delle indicazioni e delle
-informazioni di servizi specializzati.56
+informazioni di servizi specializzati.57
 7 Le disposizioni dei capoversi 1–6bis sono applicabili per analogia all’unione dome-
 
-stica registrata di coppie omosessuali.57
+stica registrata di coppie omosessuali.58
 
 Capitolo 7: Fine del soggiorno
 Art. 78
@@ -2439,16 +2441,19 @@ Aiuto al ritorno e alla reintegrazione
 
 volontarie e obbligatorie verso il Paese d’origine o di provenienza o verso uno Stato
 terzo.
-2 Gli articoli 62–78 dell’ordinanza 2 sull’asilo dell’11 agosto 199958 sono applicabili
+2 Gli articoli 62–78 dell’ordinanza 2 sull’asilo dell’11 agosto 199959 sono applicabili
 per analogia.
 
 55
 56
 57
 58
+59
 
 34
 
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1041).
 RS 210
 Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5855).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
@@ -2538,7 +2543,7 @@ stica registrata di coppie omosessuali.
 
 cano spontaneamente alle autorità cantonali competenti in materia di migrazione il
 ritiro di tali prestazioni da parte di stranieri. Una tale comunicazione non ha luogo se
-lo straniero in questione è titolare del permesso di domicilio e se soggiorna in Svizzera da oltre 15 anni (art. 63 cpv. 2 LStr).59
+lo straniero in questione è titolare del permesso di domicilio e se soggiorna in Svizzera da oltre 15 anni (art. 63 cpv. 2 LStr).60
 
 Capitolo 9:
 Decisione preliminare delle autorità cantonali preposte al mercato
@@ -2579,7 +2584,7 @@ la durata di un’attività lucrativa temporanea in Svizzera.
 
 lettera c e il capoverso 2 può essere concessa un’approvazione generale per determinate categorie di stranieri e di domande.
 
-59
+60
 
 36
 
@@ -2588,7 +2593,7 @@ Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 200
 
 Ammissione, soggiorno ed attività lucrativa
 
-Art. 83a60
+Art. 83a61
 
 142.201
 
@@ -2596,12 +2601,12 @@ Riconoscimento delle decisioni di allontanamento estere
 
 1 Le autorità cantonali degli stranieri impongono senza formalità, in base alla diretti-
 
-va 2001/40/CE61, la partenza dalla Svizzera, e se necessario il rinvio coatto, agli
-stranieri che sono già stati allontanati da uno Stato vincolato dagli Accordi di associazione alla normativa di Schengen62 perché non adempievano le condizioni
-d’entrata secondo l’articolo 5 paragrafo 1 del Codice frontiere Schengen63.
+va 2001/40/CE62, la partenza dalla Svizzera, e se necessario il rinvio coatto, agli
+stranieri che sono già stati allontanati da uno Stato vincolato dagli Accordi di associazione alla normativa di Schengen63 perché non adempievano le condizioni
+d’entrata secondo l’articolo 5 paragrafo 1 del Codice frontiere Schengen64.
 2 La compensazione delle spese d’esecuzione risultanti da detta procedura è retta
 
-dall’articolo 7 della direttiva 2001/40/CE e dalla decisione 2004/191/CE64. L’UFM è
+dall’articolo 7 della direttiva 2001/40/CE e dalla decisione 2004/191/CE65. L’UFM è
 l’organo di contatto ai sensi di detta decisione
 Art. 84
 
@@ -2642,13 +2647,13 @@ permesso di dimora (art. 33 LStr) con attività lucrativa, la decisione prelimin
 delle autorità cantonali preposte al mercato del lavoro (art. 83) va sottoposta
 all’UFM per approvazione. Fanno eccezione le decisioni preliminari sui permessi
 secondo l’articolo 19 capoverso 4 nonché su quelli per gli artisti di cabaret (art. 34).
-60
 61
-
 62
-63
 
+63
 64
+
+65
 
 Introdotto dal n. I 3 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
@@ -2722,7 +2727,7 @@ tenti possono, nel contesto dell’esame delle condizioni d’entrata in Svizzer
 procedura nell’ambito del diritto in materia di stranieri, rilevare i seguenti dati
 biometrici:
 
-65
+66
 
 38
 
@@ -2737,7 +2742,7 @@ fotografie;
 c.
 
 profili del DNA secondo l’articolo 33 della legge federale dell’8 ottobre
-200465 sugli esami genetici sull’essere umano.
+200466 sugli esami genetici sull’essere umano.
 RS 810.12
 
 Ammissione, soggiorno ed attività lucrativa
@@ -2748,15 +2753,15 @@ Ammissione, soggiorno ed attività lucrativa
 
 dati personali corrispondenti sono effettuati secondo gli articoli 4 lettere b, e ed f,
 8 lettera e, 12, 13 capoverso 1 e 17 capoverso 2 dell’ordinanza del 21 novembre
-200166 sul trattamento dei dati segnaletici.
+200167 sul trattamento dei dati segnaletici.
 3 Il trattamento, la comunicazione e la registrazione dei dati nonché la loro sicurezza
 
-sono retti dalle pertinenti disposizioni dell’ordinanza del 12 aprile 200667 concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC), in
+sono retti dalle pertinenti disposizioni dell’ordinanza del 12 aprile 200668 concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC), in
 particolare dagli articoli 2, 4, 9, 11, nonché 16–19 dell’ordinanza SIMIC.
 4 Le due impronte digitali e l’immagine del volto sono utilizzate per rilasciare una
 
-carta di soggiorno conformemente al Regolamento (CE) n. 103/200268. L’accesso a
-tali dati è disciplinato dall’ordinanza SIMIC (allegato 1).69
+carta di soggiorno conformemente al Regolamento (CE) n. 103/200269. L’accesso a
+tali dati è disciplinato dall’ordinanza SIMIC (allegato 1).70
 
 Capitolo 11: Competenze, comunicazioni e termini
 Art. 88
@@ -2775,18 +2780,18 @@ Art. 89
 Istruzioni dell’UFM
 
 L’UFM emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
-Art. 89a70
+Art. 89a71
 
 Comunicazione di dati personali a uno Stato non vincolato da
 nessuno degli Accordi di associazione alla normativa di Schengen
 
 È data una protezione adeguata dello straniero in questione ai sensi dell’articolo 102c capoverso 3 LAsi se sono fornite garanzie sufficienti, risultanti segnatamente dalle clausole contrattuali, sui punti seguenti:
 
-66
 67
 68
 69
 70
+71
 
 a.
 
@@ -2853,7 +2858,7 @@ Calcolo dei termini
 
 Nel calcolo dei termini di notificazione è computato il giorno dell’arrivo in Svizzera.
 
-Capitolo 11a:71 Disposizioni penali
+Capitolo 11a:72 Disposizioni penali
 (art. 120 cpv. 2 LStr)
 
 Art. 90a
@@ -2867,25 +2872,25 @@ Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
 
-71
 72
 73
 74
+75
 
 40
 
 1.
 
-l’ordinanza d’esecuzione del 1° marzo 194972 della legge federale concernente la dimora e il domicilio degli stranieri;
+l’ordinanza d’esecuzione del 1° marzo 194973 della legge federale concernente la dimora e il domicilio degli stranieri;
 
 2.
 
-l’ordinanza del 20 aprile 198373 concernente la procedura di approvazione
+l’ordinanza del 20 aprile 198374 concernente la procedura di approvazione
 nel diritto in materia di stranieri;
 
 3.
 
-l’ordinanza del 20 gennaio 197174 concernente la notificazione degli stranieri partenti;
+l’ordinanza del 20 gennaio 197175 concernente la notificazione degli stranieri partenti;
 
 Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
 [RU 1949 233, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 cpv. 2, 1987 1669 art. 13
@@ -2900,23 +2905,23 @@ Ammissione, soggiorno ed attività lucrativa
 
 4.
 
-l’ordinanza del 19 gennaio 196575 concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
+l’ordinanza del 19 gennaio 196576 concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
 
 5.
 
-l’ordinanza del 6 ottobre 198676 che limita l’effettivo degli stranieri.
+l’ordinanza del 6 ottobre 198677 che limita l’effettivo degli stranieri.
 
-Art. 91a77
+Art. 91a78
 Art. 92
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-75
 76
-
 77
+
+78
 
 [RU 1965 62, 1996 2243 n. I 34, 2002 1741 art. 35 n. 1]
 [RU 1986 1791, 1987 518 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
@@ -2932,7 +2937,7 @@ Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Abrogato dal n. I 
 
 Cittadinanza. Domicilio. Dimora
 
-Allegato 178
+Allegato 179
 (art. 19 e 19a)
 
 Contingenti dei permessi di soggiorno di breve durata
@@ -3002,7 +3007,7 @@ Giura
 Contingente a disposizione della Confederazione: 2500
 
 2. I contingenti sono validi dal 1° gennaio 2013 al 31 dicembre 2013.
-3. I contingenti liberati in virtù della modifica del 23 novembre 201179 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+3. I contingenti liberati in virtù della modifica del 23 novembre 201180 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di soggiorno di breve durata per le persone di cui
 all’articolo 19a sono stabiliti complessivamente a 3000:
@@ -3028,8 +3033,8 @@ trimestralmente.
 ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
 sul primo trimestre dell’anno successivo.
 
-78
 79
+80
 
 42
 
@@ -3041,7 +3046,7 @@ RU 2011 5855
 
 Ammissione, soggiorno ed attività lucrativa
 
-Allegato 280
+Allegato 281
 (art. 20 e 20a)
 
 Contingenti dei permessi di dimora
@@ -3111,7 +3116,7 @@ Giura
 Contingente a disposizione della Confederazione: 1750
 
 2. I contingenti sono validi dal 1° gennaio 2013 al 31 dicembre 2013.
-3. I contingenti liberati in virtù della modifica del 23 novembre 201181 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+3. I contingenti liberati in virtù della modifica del 23 novembre 201182 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di dimora per le persone di cui all’articolo 20a sono
 stabiliti complessivamente a 500:
@@ -3137,8 +3142,8 @@ trimestralmente.
 ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
 sul primo trimestre dell’anno successivo.
 
-80
 81
+82
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6943).
@@ -3150,49 +3155,49 @@ RU 2011 5855
 
 Cittadinanza. Domicilio. Dimora
 
-Allegato 382
+Allegato 383
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Schengen
 Gli Accordi di associazione alla normativa di Schengen comprendono gli accordi
 seguenti:
 
-82
 83
 84
 85
 86
 87
+88
 
 44
 
 a.
 
-Accordo del 26 ottobre 200483 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 200484 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-Accordo del 26 ottobre 200484 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200485 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Accordo del 17 dicembre 200485 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200486 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-Accordo del 28 aprile 200586 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200587 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-Protocollo del 28 febbraio 200887 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
+Protocollo del 28 febbraio 200888 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
 sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante
 l’associazione della Confederazione Svizzera all’attuazione, all’applicazione
 e allo sviluppo dell’acquis di Schengen.
