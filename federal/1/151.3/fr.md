@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Loi fédérale du 13 décembre 2002 sur l'élimination des inégalités frappant les personnes handicapées (Loi sur l'égalité pour les handicapés, LHand)"
 short: "LHand"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20070101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ handicapées
 151.3
 
 (Loi sur l’égalité pour les handicapés, LHand)
-du 13 décembre 2002 (Etat le 13 juin 2006)
+du 13 décembre 2002 (Etat le 1er juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 8, al. 4, 87, 92, al. 1, et 112, al. 6, de la Constitution (Cst.)1,
@@ -93,16 +93,6 @@ Art. 3
 Champ d’application
 
 La présente loi s’applique:
-
-3
-4
-5
-6
-7
-8
-
-2
-
 a.
 
 aux constructions et installations accessibles au public pour lesquelles
@@ -134,28 +124,41 @@ aux bâtiments de plus de 50 places de travail pour lesquels l’autorisation de
 construire ou de rénover est accordée après l’entrée en vigueur de la présente
 loi;
 
-e.
+e.9 aux prestations accessibles au public qui sont fournies par des particuliers,
+par les entreprises titulaires d’une concession d’infrastructure au sens de
+3
+4
+5
+6
+7
+8
+9
 
-aux prestations accessibles au public qui sont fournies par des particuliers,
-par les Chemins de fer fédéraux (CFF), par d’autres entreprises concessionnaires ou par des collectivités publiques;
+2
 
-f.
-
-à la formation et à la formation continue;
 RS 742.101
 RS 742.31
 RS 744.10
 RS 744.21
 RS 747.201
 RS 748.0
+Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
+2013 1603; FF 2011 857).
 
-Egalité pour les handicapés - Loi
-
-g.
+Egalité pour les handicapés. LF
 
 151.3
 
-aux rapports de travail régis par la loi fédérale du 24 mars 2000 sur le personnel de la Confédération9.
+l’art. 5 de la loi fédérale du 20 décembre 1957 sur les chemins de fer10 ou
+d’une concession de transport de voyageurs au sens de l’art. 6 de la loi fédérale du 20 mars 2009 sur le transport de voyageurs11 (entreprises concessionnaires) ou par des collectivités publiques;
+f.
+
+à la formation et à la formation continue;
+
+g.
+
+aux rapports de travail régis par la loi fédérale du 24 mars 2000 sur le personnel de la Confédération12.
 
 Art. 4
 
@@ -193,6 +196,10 @@ d’équipements ou de véhicules
 construction ou de rénovation d’une construction ou d’une installation au sens de
 l’art. 3, let. a, c ou d:
 
+10
+11
+12
+
 a.
 
 demander à l’autorité compétente, dans la procédure d’autorisation de construire, qu’on s’abstienne de l’inégalité;
@@ -203,13 +210,8 @@ b.
 l’absence des mesures légalement requises ne pouvait être constatée lors de
 la procédure d’autorisation de construire.
 
-2 Toute personne qui subit une inégalité au sens de l’art. 2, al. 3, peut, dans le cas
-
-d’un équipement ou d’un véhicule des transports publics au sens de l’art. 3, let. b,
-demander à l’autorité compétente que les CFF ou une autre entreprise concessionnaire élimine l’inégalité ou s’en abstienne.
-
-9
-
+RS 742.101
+RS 745.1
 RS 172.220.1
 
 3
@@ -218,15 +220,19 @@ RS 172.220.1
 
 Droits fondamentaux
 
+2 Toute personne qui subit une inégalité au sens de l’art. 2, al. 3, peut, dans le cas
+
+d’un équipement ou d’un véhicule des transports publics au sens de l’art. 3, let. b,
+demander à l’autorité compétente que l’entreprise concessionnaire élimine l’inégalité ou qu’elle s’en abstienne.13
 Art. 8
 
 Droits subjectifs en matière de prestations
 
-1 Toute personne qui subit une inégalité au sens de l’art. 2, al. 4, du fait des CFF,
+1 Toute personne qui subit une inégalité au sens de l’art. 2, al. 4, du fait d’une entre-
 
-d’une autre entreprise concessionnaire ou d’une collectivité publique peut demander
-au tribunal ou à l’autorité administrative d’ordonner que le prestataire élimine
-l’inégalité ou qu’il s’en abstienne.
+prise concessionnaire ou d’une collectivité publique peut demander au tribunal ou à
+l’autorité administrative d’ordonner que le prestataire élimine l’inégalité ou qu’il
+s’en abstienne.14
 2 Toute personne qui subit une inégalité au sens de l’art. 2, al. 5, du fait d’une col-
 
 lectivité publique peut demander au tribunal ou à l’autorité administrative d’ordonner que le prestataire élimine l’inégalité ou qu’il s’en abstienne.
@@ -243,12 +249,12 @@ elles existent depuis dix ans au moins, qualité pour agir ou pour recourir en l
 2 Le Conseil fédéral désigne les organisations qui disposent de ce droit.
 3 Ce droit comprend:
 
-10
-11
-12
 13
+
 14
+
 15
+16
 
 4
 
@@ -266,32 +272,37 @@ c.
 la qualité pour recourir contre les décisions d’approbation des plans et
 d’admission ou de contrôle des véhicules prises par les autorités fédérales en
 vertu:
-1. de l’art. 13, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière10;
-2. des art. 18 et 18w de la loi fédérale du 20 décembre 1957 sur les chemins de fer11;
-3. des art. 11 et 13 de la loi fédérale du 29 mars 1950 sur les entreprises de
-trolleybus12;
-4. de l’art. 8 de la loi fédérale du 3 octobre 1975 sur la navigation intérieure13;
-5. de l’art. 37 de la loi fédérale du 21 décembre 1948 sur l’aviation14;
-6. de l’art. 27 de l’ordonnance du 10 mars 1986 sur les installations de
-transport à câbles15;
+1. de l’art. 13, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière15,
+2. des art. 18 et 18w de la loi fédérale du 20 décembre 1957 sur les chemins de fer16,
+
+Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
+2013 1603; FF 2011 857).
+Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
+2013 1603; FF 2011 857).
 RS 741.01
 RS 742.101
-RS 744.21
-RS 747.201
-RS 748.0
-RS 743.12
 
-Egalité pour les handicapés - Loi
-
-d.
+Egalité pour les handicapés. LF
 
 151.3
+
+3.
+
+des art. 11 et 13 de la loi fédérale du 29 mars 1950 sur les entreprises de
+trolleybus17,
+4. de l’art. 8 de la loi fédérale du 3 octobre 1975 sur la navigation intérieure18,
+5. de l’art. 37 de la loi fédérale du 21 décembre 1948 sur l’aviation19,
+6.20 de l’art. 9 de la loi du 23 juin 2006 sur les installations à câbles21;
+
+d.
 
 la qualité pour recourir contre les décisions des autorités fédérales accordant
 une concession en vertu:
 1. des art. 28 et 30 de la loi fédérale du 21 décembre 1948 sur l’aviation,
-2. de l’art. 14 de la loi fédérale du 30 avril 1997 sur les télécommunications16,
-3. de l’art. 10 de la loi fédérale du 21 juin 1991 sur la radio et la télévision17.
+2. de l’art. 14 de la loi fédérale du 30 avril 1997 sur les télécommunications22,
+3. de l’art. 10 de la loi fédérale du 21 juin 1991 sur la radio et la télévision23.
 
 4 Si une décision au sens de l’al. 3, let. c et d, peut faire l’objet d’un recours par des
 
@@ -312,7 +323,37 @@ Gratuité de la procédure
 téméraire ou témoigne de légèreté.
 3 Pour la procédure devant le Tribunal fédéral, les frais judiciaires sont régis par la
 
-loi du 17 juin 2005 sur le Tribunal fédéral18.19
+loi du 17 juin 2005 sur le Tribunal fédéral24.25
+
+17
+18
+19
+20
+
+21
+22
+23
+24
+25
+
+RS 744.21
+RS 747.201
+RS 748.0
+Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
+2013 1603; FF 2011 857).
+RS 743.01
+RS 784.10
+RS 784.40
+RS 173.110
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+5
+
+151.3
+
+Droits fondamentaux
 
 Section 3
 
@@ -341,23 +382,6 @@ l’atteinte qui serait portée à la sécurité du trafic ou de l’exploitatio
 
 tances, de la gravité de la discrimination et de la valeur de la prestation en cause.
 L’indemnité est de 5000 francs au maximum.
-16
-17
-18
-19
-
-RS 784.10
-RS 784.40
-RS 173.110
-Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-5
-
-151.3
-
-Droits fondamentaux
-
 Art. 12
 
 Cas particuliers
@@ -374,8 +398,8 @@ l’autorité administrative tiennent compte des délais d’adaptation fixés p
 transports publics (art. 22); ils respectent les modalités de l’octroi des aides financières (art. 23, al. 3) ainsi que les plans d’exploitation et d’investissement qui en résultent pour les entreprises de transport publics.
 3 S’ils n’ordonnent pas l’élimination de l’inégalité en application de l’art. 11, al. 1, le
 
-tribunal ou l’autorité administrative ordonnent aux CFF, à l’entreprise concessionnaire ou à la collectivité publique mise en cause de prévoir une solution de rechange
-appropriée.
+tribunal ou l’autorité administrative ordonnent à l’entreprise concessionnaire ou à la
+collectivité publique mise en cause de prévoir une solution de rechange appropriée.26
 
 Section 4
 
@@ -390,9 +414,22 @@ Mesures dans le domaine du personnel
 pose pour assurer des chances égales aux personnes handicapées. Elle prend les
 mesures propres à mettre en œuvre la présente loi dans les rapports de travail à tous
 les échelons, en particulier lors de l’engagement de son personnel.
+
+26
+
+6
+
+Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
+2013 1603; FF 2011 857).
+
+Egalité pour les handicapés. LF
+
+151.3
+
 2 L’al. 1 s’applique aux employeurs au sens de l’art. 3 de la loi fédérale du 24 mars
 
-2000 sur le personnel de la Confédération20.
+2000 sur le personnel de la Confédération27.
 Art. 14
 
 Mesures en faveur des personnes handicapées de la parole,
@@ -409,21 +446,11 @@ normes techniques établies par des organisations privées.
 
 a.
 
-20
-
-6
-
 soutenir les mesures prises par les cantons pour encourager l’utilisation du
 langage des signes et du langage articulé dans la formation scolaire et professionnelle des handicapés de la parole ou de l’ouïe et pour encourager les
 connaissances linguistiques des handicapés de la vue;
 
-RS 172.220.1
-
-Egalité pour les handicapés - Loi
-
 b.
-
-151.3
 
 soutenir les organisations et les institutions à but non lucratif d’importance
 nationale qui s’occupent de problèmes de langage et de compréhension rencontrés par les handicapés de la parole, de l’ouïe ou de la vue.
@@ -437,8 +464,8 @@ Prescriptions sur les normes techniques
 
 1 Afin d’assurer aux personnes handicapées des transports publics adaptés à leurs
 
-besoins, le Conseil fédéral édicte, à l’intention des CFF et des autres entreprises au
-bénéfice d’une concession fédérale, des prescriptions sur l’aménagement:
+besoins, le Conseil fédéral édicte, à l’intention des entreprises concessionnaires, des
+prescriptions sur l’aménagement:28
 a.
 
 des gares, des haltes et des arrêts ainsi que des aéroports;
@@ -462,6 +489,20 @@ d’autres règles établies par des organisations privées.
 4 Le Conseil fédéral consulte les milieux concernés avant d’édicter les prescriptions
 
 visées aux al. 1 et 2.
+27
+28
+
+RS 172.220.1
+Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
+2013 1603; FF 2011 857).
+
+7
+
+151.3
+
+Droits fondamentaux
+
 5 Des prescriptions différentes peuvent être édictées selon que des constructions, des
 
 installations, des systèmes de communication et d’émission des billets ou des véhicules sont existants ou nouveaux.
@@ -502,13 +543,6 @@ le sport.
 
 tion d’aide aux personnes handicapées œuvrant au niveau national ou au niveau
 d’une région linguistique, notamment en lui accordant des aides financières.
-
-7
-
-151.3
-
-Droits fondamentaux
-
 Art. 17
 
 Projets pilotes destinés à favoriser l’intégration professionnelle
@@ -538,6 +572,13 @@ Bureau de l’égalité pour les personnes handicapées
 
 Le Conseil fédéral institue un Bureau de l’égalité pour les personnes handicapées.
 Celui-ci est chargé de promouvoir notamment:
+
+8
+
+Egalité pour les handicapés. LF
+
+151.3
+
 a.
 
 l’information sur les bases légales et les directives visant à prévenir, à
@@ -573,9 +614,6 @@ et serve le bien de l’enfant ou de l’adolescent handicapé.
 
 de perception ou d’articulation ainsi que leur proche entourage puissent apprendre
 une technique de communication adaptée à ces difficultés.
-8
-
-Egalité pour les handicapés - Loi
 
 Section 6
 
@@ -584,8 +622,6 @@ Dispositions finales
 Art. 21
 
 Modification du droit en vigueur
-
-151.3
 
 Le droit en vigueur est modifié conformément à l’annexe.
 Art. 22
@@ -604,7 +640,13 @@ vigueur de la présente loi.
 
 publics ont droit à ce que leurs plans d’exploitation et d’investissement fondés sur
 les modalités de l’octroi des aides financières (art. 23, al. 3) soient respectés.
+
+9
+
+151.3
 Art. 23
+
+Droits fondamentaux
 
 Aides financières
 
@@ -623,71 +665,27 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur21: 1er janvier 2004
+Date de l’entrée en vigueur29: 1er janvier 2004
 Annexe ch. 2 et 3: 1er janvier 2005
 
-21
+29
 
-ACF du 25 juin 2003 (RO 2003 4496).
+10
 
-9
+ACF du 25 juin 2003
+
+Egalité pour les handicapés. LF
 
 151.3
-
-Droits fondamentaux
-
 Annexe
 (art. 21)
 
 Modification du droit en vigueur
-Les lois suivantes sont modifiées comme suit:
+…30
 
-1. Loi du 9 octobre 1992 sur la statistique fédérale22
-Art. 3, al. 2, let. d
-...
+30
 
-2. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct23
-Art. 33, al. 1, let. h et hbis
-...
-
-3. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes24
-Art. 9, al. 2, let. h et hbis
-...
-
-4. Loi fédérale du 19 décembre 1958 sur la circulation routière25
-Art. 3, al. 4, 1re phrase
-...
-Art. 8, al. 2, 2e phrase
-...
-
-22
-23
-24
-25
-
-10
-
-RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 642.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 642.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 741.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Egalité pour les handicapés - Loi
-
-151.3
-
-5. Loi fédérale du 30 avril 1997 sur les télécommunications26
-Art. 16, al. 1, let. e, et al. 1bis
-e.
-
-abrogée
-
-...
-
-26
-
-RS 784.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Les mod. peuvent être consultées au RO 2003 4487.
 
 11
 
