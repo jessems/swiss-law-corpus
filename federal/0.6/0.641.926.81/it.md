@@ -4,8 +4,8 @@ sr: "0.641.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/444"
 title: "Accordo del 26 ottobre 2004 tra la Confederazione Svizzera e l'Unione europea sullo scambio automatico di informazioni finanziarie per migliorare l'adempimento fiscale interna¬zionale (con allegati, prot., memorandum d'intesa e dichiarazioni)"
 lang: "it"
-version: "2009-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20090529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20090529-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Concluso il 26 ottobre 2004
 Approvato dall’Assemblea federale il 17 dicembre 20041
 Entrato in vigore tramite scambio di note il 1° luglio 20052
 
-(Stato 29 maggio 2009)
+(Stato 1° luglio 2013)
 
 La Confederazione Svizzera,
 di seguito designata «Svizzera»,
@@ -840,8 +840,8 @@ autorizzato,
 s)
 
 nella Repubblica d’Austria: Der Bundesminister für Finanzen o un rappresentante autorizzato,
-Aggiornato dallo Scambio di note del 19/29 mag. 2009, in vigore dal 29 mag. 2009
-(RU 2011 1557).
+Aggiornato dagli Scambi di note del 19/29 mag. 2009 (RU 2011 1557) e del 15 ott. 2013, in
+vigore dal 1° lug. 2013 (RU 2013 4343).
 
 Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
 in materia di tassazione dei redditi da risparmio. Acc. con la CE
@@ -882,12 +882,13 @@ agli Accordi conclusi con riguardo alle autorità di Gibilterra nel contesto deg
 strumenti dell’UE e della CE e dei relativi trattati, come notificati agli Stati
 membri e alle istituzioni dell’Unione europea il 19 aprile 2000, una copia dei
 quali viene notificata alla Svizzera dal Segretario generale del Consiglio
-dell’Unione europea ai fini dell’applicazione anche al presente accordo.
+dell’Unione europea ai fini dell’applicazione anche al presente accordo,
 
 aa) per la Bulgaria: Изпълнителнлят директор на Националната агенция за
 приходите o il suo rappresentante autorizzato,
 ab) per la Romania: Preşedintele Agenţiei Naţionale de Administrare Fiscală o il
 suo rappresentante autorizzato,
+ac) Croazia: Ministar financija o un rappresentante autorizzato.
 
 15
 
