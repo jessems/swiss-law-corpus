@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2013-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20130129/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20130129-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale l’8 ottobre 19872
 Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987
 Entrata in vigore il 1° gennaio 1988
 
-(Stato 1° dicembre 2012)
+(Stato 1° luglio 2013)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,
 il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito
@@ -503,10 +503,7 @@ a)
 
 le modifiche alle appendici;
 
-b)
-
-...32
-
+b)32 ...
 c)
 
 le altre modifiche alla presente convenzione, rese necessarie dalle modifiche
@@ -4843,11 +4840,12 @@ all’allegato A6.
 
 Nuovo testo giusta l’art. 1 cpv. 6 e 7 della Dec. 1/2008 del Comitato congiunto del
 16 giu. 2008 (RU 2009 1325). Aggiornata dagli art. 1 delle Dec. n. 3/2012 del Comitato
-congiunto del 26 giu. 2012 (RU 2013 81) e n. 4/2012 del Comitato congiunto del 26 giu.
-2012, in vigore per la Svizzera dal 1° dic. 2012 (RU 2013 827).
+congiunto del 26 giu. 2012 (RU 2013 81), n. 4/2012 del Comitato congiunto
+del 26 giu. 2012 (RU 2013 827) e n. 1/2013 del Comitato congiunto del 1° lug. 2013, in
+vigore dal 1° lug. 2013 (RU 2014 293).
 I formulari basati sui formulari tipo di cui agli allegati C1, C2, C3, C4, C5 e C6
-dell’appendice III possono continuare ad essere utilizzati con i necessari adattamenti geografici e di elezione di domicilio o di indirizzo del mandatario fino al termine del dodicesimo mese successivo alla data di applicazione della presente decisione (vedi art. cpv. 2 di
-detta modifica).
+dell’appendice III possono continuare ad essere utilizzati con i necessari adattamenti geografici e di elezione di domicilio o di indirizzo del mandatario fino al termine del dodicesimo mese successivo alla data di applicazione della presente decisione (vedi art. 2 della
+mod. del 1° lug. 2013, RU 2014 293).
 
 Regime comune di transito
 
@@ -8259,82 +8257,82 @@ cifre della nomenclatura combinata.
 Altre sottocaselle
 Da compilare, se del caso, utilizzando altri codici specifici delle parti contraenti (da
 indicare cominciando subito dopo la prima sottocasella).
-Casella 51: Uffici di passaggio previsti (e Paesi)
-Indicazione dei Paesi
-Il codice relativo ai Paesi è il codice ISO alfa 2 dei Paesi (ISO 3166).
+Casella 51: Uffici di passaggio previsti
+Codici dei paesi
+Il codice relativo ai paesi è il codice ISO alfa-2 (ISO 3166-1).
 L’elenco dei codici da utilizzare è il seguente:
-Belgio
-Bulgaria
-Repubblica ceca
-Danimarca
-Germania
-Estonia
-Grecia
-Spagna
-Francia
-Irlanda
-Italia
-Cipro
-Lettonia
-Lituania
-Ungheria
-Lussemburgo
-132
-
+AT
 BE
 BG
-CZ
-DK
-DE
-EE
-GR
-ES
-FR
-IE
-IT
+CH
 CY
-LV
-LT
+CZ
+DE
+DK
+EE
+ES
+FI
+FR
+GB
+GR
+HR
 HU
-LU
+132
 
-0.631.242.04
+Austria
+Belgio
+Bulgaria
+Svizzera
+Cipro
+Repubblica ceca
+Germania
+Danimarca
+Estonia
+Spagna
+Finlandia
+Francia
+Regno Unito
+Grecia
+Croazia
+Ungheria
 
 Regime comune di transito
 
-Malta
-Paesi Bassi
-Austria
-Polonia
-Portogallo
-Romania
-Slovenia
-Slovacchia
-Finlandia
-Svezia
-Regno Unito
-Croazia
-Islanda
-Norvegia
-Svizzera
-Turchia
-
+IE
+IS
+IT
+LT
+LU
+LV
 MT
 NL
-AT
+NO
 PL
 PT
 RO
+SE
 SI
 SK
-FI
-SE
-GB
-HR
-IS
-NO
-CH
 TR
+
+0.631.242.04
+
+Irlanda
+Islanda
+Italia
+Lituania
+Lussemburgo
+Lettonia
+Malta
+Paesi Bassi
+Norvegia
+Polonia
+Portogallo
+Romania
+Svezia
+Slovenia
+Slovacchia
+Turchia
 
 Casella 53: Ufficio di destinazione (e Paese)
 Si utilizzano i codici previsti per la casella 51.
@@ -8964,11 +8962,11 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
 HU
-MT
 148
 
 Versioni linguistiche delle diciture
@@ -8983,11 +8981,11 @@ Piiratud kehtivus
 Περιορισμένη ισχύς
 Validez limitada
 Validité limitée
+Valjanost ograničena
 Validità limitata
 Ierobežots derīgums
 Galiojimas apribotas
 Korlátozott érvényű
-Validità limitata
 
 Validità limitata – 99200
 
@@ -8999,6 +8997,7 @@ Versioni linguistiche delle diciture
 
 Codici
 
+MT
 NL
 PL
 PT
@@ -9008,11 +9007,11 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
 
+Validità limitata
 Beperkte geldigheid
 Ograniczona ważność
 Validade limitada
@@ -9022,7 +9021,6 @@ Obmedzená platnosť
 Voimassa rajoitetusti
 Begränsad giltighet
 Limited validity
-Valjanost ograničena
 Takmarkað gildissvið
 Begrenset gyldighet
 Sınırlı Geçerli
@@ -9035,6 +9033,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9049,7 +9048,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9062,6 +9060,7 @@ Loobumine
 Απαλλαγή
 Dispensa
 Dispense
+Oslobođeno
 Dispensa
 Derīgs bez zīmoga
 Leista neplombuoti
@@ -9076,7 +9075,6 @@ Oslobodenie
 Vapautettu
 Befrielse
 Waiver
-Oslobođeno
 Undanþegið
 Fritak
 Vazgeçme
@@ -9110,6 +9108,7 @@ Codici
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9124,7 +9123,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9132,6 +9130,7 @@ TR
 Εναλλακτική απόδειξη
 Prueba alternativa
 Preuve alternative
+Alternativni dokaz
 Prova alternativa
 Alternatīvs pierādījums
 Alternatyvusis įrodymas
@@ -9146,7 +9145,6 @@ Alternatívny dôkaz
 Vaihtoehtoinen todiste
 Alternativt bevis
 Alternative proof
-Alternativni dokaz
 Önnur sönnun
 Alternativt bevis
 Alternatif Kanıt
@@ -9174,11 +9172,11 @@ Diferencias: mercancías presentadas en la
 oficina ……… (nombre y país)
 Différences: marchandises présentées au
 bureau ……… (nom et pays)
+Razlike: Carinarnica kojoj je roba
+podnesena … (naziv i zemlja)
 Differenze: ufficio al quale sono state
 presentate le merci ……… (nome e
 Paese)
-Atšķirības: muitas iestāde, kurā preces
-tika uzrādītas (nosaukums un valsts)
 
 CS
 DA
@@ -9187,8 +9185,8 @@ EE
 EL
 ES
 FR
+HR
 IT
-LV
 
 150
 
@@ -9198,6 +9196,7 @@ Regime comune di transito
 
 Versioni linguistiche delle diciture
 
+LV
 LT
 HU
 MT
@@ -9217,10 +9216,11 @@ TR
 BG
 CS
 DA
-DE
 
 Codici
 
+Atšķirības: muitas iestāde, kurā preces
+tika uzrādītas (nosaukums un valsts)
 Skirtumai: įstaiga, kuriai pateiktos prekės
 (pavadinimas ir valstybė)
 Eltérések: hivatal, ahol az áruk bemutatása megtörtént ……… (név és ország)
@@ -9249,28 +9249,30 @@ land)
 Forskjell: det tollsted hvor varene ble
 fremlagt ……… (navn og land)
 Değişiklikler: Eşyanın sunulduğu idare…....(adı ve ülkesi)
-Uscita da …… soggetta a
 Излизането от ……… подлежи на
-restrizioni o a imposizioni a
+Uscita da …… soggetta a
 ограничения или такси съгласно
-Регламент/Директива/Решение № …, norma del(la) regolamento/direttiva/decisione n. … –
-Výstup ze ……… podléhá omezením
-99204
+restrizioni o a imposizioni a
+Регламент/Директива/Решение № …, norma del(la) regolamenVýstup ze ……… podléhá omezením
+to/direttiva/decisione n. … –
 nebo dávkám podle nařízení/směrnice/
+99204
 rozhodnutí č …
 Udpassage fra ……… undergivet restriktioner eller afgifter i henhold til forordning/direktiv/afgørelse nr. …
-Ausgang aus ……… – gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen.
+
 151
 
 0.631.242.04
 
 Versioni linguistiche delle diciture
 
+DE
 EE
 EL
 
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9281,11 +9283,10 @@ NL
 
 PL
 PT
-RO
-SL
 
 152
 
+Ausgang aus ……… – gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen.
 Väljumine ……… on aluseks piirangutele
 ja/või maksudele vastavalt määrusele/
 direktiivile/otsusele nr. …
@@ -9297,6 +9298,9 @@ Salida de ……… sometida a restricciones
 o imposiciones en virtud del (de la)
 Reglamento/Directiva/Decisión no …
 Sortie de ……… soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n° …
+Izlaz iz … podliježe ograničenjima
+ili pristojbama temeljem
+Uredbe/Direktive/Odluke br…
 Uscita da ……… soggetta a restrizioni o
 ad imposizioni a norma del(la) regolamento/direttiva/decisione n. …
 Izvešana no ………, piemērojot ierobežojumus vai maksājumus saskaņā ar Regulu/Direktīvu/Lēmumu No …,
@@ -9311,10 +9315,6 @@ Bij uitgang uit de ……… zijn de beperkingen of heffingen van Verordening/Ri
 Wyprowadzenie z……… podlega ograniczeniom lub opłatom zgodnie z rozporządzeniem/dyrektywą/decyzją nr …
 Saída da ……… sujeita a restrições ou a
 imposições pelo(a) Regulamento/Directiva/Decisão n.º …
-Ieşire din……… supusă restricţiilor sau
-impuunerilor în temeiul Regulamentului/Directivei/Deciziei nr …
-Iznos iz ……… zavezan omejitvam ali
-obveznim dajatvam na podlagi uredbe/direktive/odločbe št …
 
 Ordinamento generale
 
@@ -9326,11 +9326,12 @@ Regime comune di transito
 
 Versioni linguistiche delle diciture
 
+RO
+SL
 SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9343,18 +9344,19 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
 HU
 MT
-NL
-PL
-PT
-RO
 
 Codici
 
+Ieşire din……… supusă restricţiilor sau
+impuunerilor în temeiul Regulamentului/Directivei/Deciziei nr …
+Iznos iz ……… zavezan omejitvam ali
+obveznim dajatvam na podlagi uredbe/direktive/odločbe št …
 Výstup z……… podlieha obmedzeniam
 alebo platbám podľa nariadenia/smernice/rozhodnutia č …"
 ……… vientiin sovelletaan asetuksen/
@@ -9366,9 +9368,6 @@ förordning/direktiv/beslut nr …
 Exit from ……… subject to restrictions
 or charges under Regulation/Directive/
 Decision No …
-Izlaz iz …… podliježe ograničenjima ili
-pristojbama temeljem Uredbe/Direktive/
-Odluke br. …
 Útflutningur frá ……… háð takmörkunum eða gjöldum samkvæmt reglugerð/
 fyrirmælum/ákvörðun nr. …
 Utførsel fra ……… underlagt restriksjoner eller avgifter i henhold til forordning/direktiv/vedtak nr. …
@@ -9389,21 +9388,22 @@ Ettenähtud marsruudist loobutud
 συγκεκριμένης διαδρομής
 Dispensa de itinerario obligatorio
 Dispense d’itinéraire contraignant
+Oslobođeno od propisanog plana puta
 Dispensa dall’itinerario vincolante
 Atļauts novirzīties no noteiktā maršruta
 Leista nenustatyti maršruto
 Előírt útvonal alól mentesítve
 Tneħħija ta` l-itinerarju preskitt
-Geen verplichte route
-Zwolniony z wiążącej trasy przewozu
-Dispensa de itinerário vinculativo
-Dispensă de la itinerarul obligatoriu
 153
 
 0.631.242.04
 
 Versioni linguistiche delle diciture
 
+NL
+PL
+PT
+RO
 SL
 SK
 FI
@@ -9414,18 +9414,20 @@ Codici
 
 SV
 EN
-HR
 IS
 NO
 TR
 
+Geen verplichte route
+Zwolniony z wiążącej trasy przewozu
+Dispensa de itinerário vinculativo
+Dispensă de la itinerarul obligatoriu
 Opustitev predpisane poti
 Oslobodenie od predpísanej trasy
 Vapautettu sitovan kuljetusreitin
 noudattamisesta
 Befrielse från bindande färdväg
 Prescribed itinerary waived
-Oslobođeno od propisanog plana puta
 Undanþága frá bindandi flutningsleið
 Fritak for bindende reiserute
 Zorunlu Güzergahtan Vazgeçme
@@ -9438,6 +9440,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9452,7 +9455,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9465,6 +9467,7 @@ Volitatud kaubasaatja
 Εγκεκριμένος αποστολέας
 Expedidor autorizado
 Expéditeur agréé
+Ovlašteni pošiljatelj
 Speditore autorizzato
 Atzītais nosūtītājs
 Įgaliotas siuntėjas
@@ -9479,7 +9482,6 @@ Schválený odosielateľ
 Valtuutettu lähettäjä
 Godkänd avsändare
 Authorised consignor
-Ovlašteni pošiljatelj
 Viðurkenndur sendandi
 Autorisert avsender
 İzinli Gönderici
@@ -9489,9 +9491,6 @@ CS
 DA
 DE
 EE
-EL
-ES
-FR
 
 Освободен от подпис
 Dispensa dalla firma – 99207
@@ -9499,9 +9498,6 @@ Podpis se nevyžaduje
 Fritaget for underskrift
 Freistellung von der Unterschriftsleistung
 Allkirjanõudest loobutud
-Δεν απαιτείται υπογραφή
-Dispensa de firma
-Dispense de signature
 
 154
 
@@ -9515,6 +9511,10 @@ Versioni linguistiche delle diciture
 
 Codici
 
+EL
+ES
+FR
+HR
 IT
 LV
 LT
@@ -9529,11 +9529,14 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
 
+Δεν απαιτείται υπογραφή
+Dispensa de firma
+Dispense de signature
+Oslobođeno potpisa
 Dispensa dalla firma
 Derīgs bez paraksta
 Leista nepasirašyti
@@ -9548,7 +9551,6 @@ Oslobodenie od podpisu
 Vapautettu allekirjoituksesta
 Befrielse från underskrift
 Signature waived
-Oslobođeno potpisa
 Undanþegið undirskrift
 Fritatt for underskrift
 İmzadan Vazgeçme
@@ -9568,6 +9570,8 @@ KEELATUD
 ΕΓΓΥΗΣΗ
 GARANTÍA GLOBAL PROHIBIDA
 GARANTIE GLOBALE INTERDITE
+ZABRANJENO ZAJEDNIČKO
+JAMSTVO
 GARANZIA GLOBALE VIETATA
 VISPĀRĒJS GALVOJUMS AIZLIEGTS
 NAUDOTI BENDRĄJĄ GARANTIJĄ
@@ -9579,11 +9583,6 @@ DOORLOPENDE ZEKERHEID
 VERBODEN
 ZAKAZ KORZYSTANIA Z
 GWARANCJI GENERALNEJ
-GARANTIA GLOBAL PROIBIDA
-GARANŢIA GLOBALĂ INTERZISĂ
-PREPOVEDANO SKUPNO
-ZAVAROVANJE
-ZÁKAZ CELKOVEJ ZÁRUKY
 
 CS
 DA
@@ -9592,6 +9591,40 @@ EE
 EL
 ES
 FR
+HR
+IT
+LV
+LT
+HU
+MT
+NL
+PL
+
+155
+
+0.631.242.04
+
+Versioni linguistiche delle diciture
+
+PT
+RO
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+BG
+CS
+DA
+DE
+EE
+ΕL
+ES
+FR
+HR
 IT
 LV
 LT
@@ -9603,54 +9636,34 @@ PT
 RO
 SL
 SK
-
-155
-
-0.631.242.04
-
-Versioni linguistiche delle diciture
-
 FI
 SV
 EN
-HR
 IS
 NO
 TR
-BG
+
+156
 
 Ordinamento generale
 
 Codici
 
+GARANTIA GLOBAL PROIBIDA
+GARANŢIA GLOBALĂ INTERZISĂ
+PREPOVEDANO SKUPNO
+ZAVAROVANJE
+ZÁKAZ CELKOVEJ ZÁRUKY
 YLEISVAKUUDEN KÄYTTÖ
 KIELLETTY
 SAMLAD SÄKERHET FÖRBJUDEN
 COMPREHENSIVE GUARANTEE
 PROHIBITED
-ZABRANJENO ZAJEDNIČKO
-JAMSTVO
 ALLSHERJARTRYGGING BÖNNUÐ
 FORBUD MOT BRUK AV
 UNIVERSALGARANTI
 KAPSAMLI TEMINAT
 YASAKLANMIŞTIR
-
-MT
-NL
-PL
-PT
-RO
-SL
-SK
-FI
-SV
-EN
-HR
-IS
-NO
-TR
-
 ИЗПОЛЗВАНЕ БЕЗ
 UTILIZZAZIONE NON
 ОГРАНИЧЕНИЯ
@@ -9662,6 +9675,7 @@ PIIRAMATU KASUTAMINE
 ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗ
 UTILIZACIÓN NO LIMITADA
 UTILISATION NON LIMITEE
+NEOGRANIČENA UPORABA
 UTILIZZAZIONE NON LIMITATA
 NEIEROBEŽOTS IZMANTOJUMS
 NEAPRIBOTAS NAUDOJIMAS
@@ -9677,36 +9691,9 @@ NEOBMEDZENÉ POUŽITIE
 KÄYTTÖÄ EI RAJOITETTU
 OBEGRÄNSAD ANVÄNDNING
 UNRESTRICTED USE
-NEOGRANIČENA UPORABA
 ÓTAKMÖRKUÐ NOTKUN
 UBEGRENSET BRUK
 KISITLANMAMIŞ KULLANIM
-
-BG
-CS
-DA
-DE
-
-Издаден впоследствие
-Vystaveno dodatečně
-Udstedt efterfølgende
-Nachträglich ausgestellt
-
-CS
-DA
-DE
-EE
-ΕL
-ES
-FR
-IT
-LV
-LT
-HU
-
-156
-
-Rilasciato a posteriori – 99210
 
 0.631.242.04
 
@@ -9714,10 +9701,17 @@ Regime comune di transito
 
 Versioni linguistiche delle diciture
 
+Codici
+
+BG
+CS
+DA
+DE
 EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9732,15 +9726,19 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
 
+Издаден впоследствие
+Vystaveno dodatečně
+Udstedt efterfølgende
+Nachträglich ausgestellt
 Välja antud tagasiulatuvalt
 Εκδοθέν εκ των υστέρων
 Expedido a posteriori
 Délivré a posteriori
+Izdano naknadno
 Rilasciato a posteriori
 Izsniegts retrospektīvi
 Retrospektyvusis išdavimas
@@ -9755,10 +9753,11 @@ Vyhotovené dodatočne
 Annettu jälkikäteen
 Utfärdat i efterhand
 Issued retroactively
-Izdano naknadno
 Útgefið eftir á
 Utstedt i etterhånd
 Sonradan Düzenlenmiştir
+
+Rilasciato a posteriori – 99210
 
 BG
 CS
@@ -9768,6 +9767,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9778,11 +9778,6 @@ PL
 PT
 RO
 SL
-SK
-FI
-SV
-EN
-HR
 
 Разни
 Různí
@@ -9792,6 +9787,7 @@ Erinevad
 διάφορα
 Varios
 Divers
+Razni
 Vari
 Dažādi
 Įvairūs
@@ -9802,13 +9798,6 @@ Różne
 Diversos
 Diverse
 Razno
-Rôzni
-Useita
-Flera
-Various
-Razni
-
-Codici
 
 Vari – 99211
 
@@ -9822,10 +9811,18 @@ Ordinamento generale
 
 Codici
 
+SK
+FI
+SV
+EN
 IS
 NO
 TR
 
+Rôzni
+Useita
+Flera
+Various
 Ýmis
 Diverse
 Çeşitli
@@ -9838,6 +9835,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9852,7 +9850,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9865,6 +9862,7 @@ Pakendamata
 χύμα
 A granel
 Vrac
+Rasuto
 Alla rinfusa
 Berams
 Nesupakuota
@@ -9879,7 +9877,6 @@ Voľne
 Irtotavaraa
 Bulk
 Bulk
-Rasuto
 Vara í lausu
 Bulk
 Dökme
@@ -9894,13 +9891,9 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
-LT
-HU
-MT
-NL
-PL
 
 Изпращач
 Odesílatel
@@ -9910,13 +9903,9 @@ Saatja
 αποστολέας
 Expedidor
 Expéditeur
+Pošiljatelj
 Speditore
 Nosūtītājs
-Siuntėjas
-Feladó
-Min jikkonsenja
-Afzender
-Nadawca
 
 Speditore – 99213
 
@@ -9928,6 +9917,11 @@ Regime comune di transito
 
 Versioni linguistiche delle diciture
 
+LT
+HU
+MT
+NL
+PL
 PT
 RO
 SL
@@ -9935,13 +9929,17 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
 
 Codici
 
+Siuntėjas
+Feladó
+Min jikkonsenja
+Afzender
+Nadawca
 Expedidor
 Expeditor
 Pošiljatelj
@@ -9949,7 +9947,6 @@ Odosielateľ
 Lähettäjä
 Avsändare
 Consignor
-Pošiljatelj
 Sendandi
 Avsender
 Gönderici
@@ -9983,16 +9980,22 @@ le caselle 32 «Numero dell’articolo», 33 «Codice delle merci», 35 «Massa
 lorda (kg)», 38 «Massa netta (kg)» e 44 «Menzioni speciali, documenti presentati, certificati e autorizzazioni» del formulario della dichiarazione di
 transito utilizzato vanno sbarrate e la casella 31 «Colli e designazione delle
 merci» non può essere compilata per indicare i marchi, i numeri, la quantità
-e la natura dei colli, nonché la designazione delle merci. Un riferimento al
-numero d’ordine e alla sigla dei diversi formulari complementari è apposto
-nella casella 31 «Colli e designazione delle merci» del formulario della
-dichiarazione di transito utilizzato.
 159
 
 0.631.242.04
 
 Ordinamento generale
 
+e la natura dei colli, nonché la designazione delle merci. Un riferimento al
+numero d’ordine e alla sigla dei diversi formulari complementari è apposto
+nella casella 31 «Colli e designazione delle merci» del formulario della
+dichiarazione di transito utilizzato.
+
+160
+
+Regime comune di transito
+
+0.631.242.04
 Allegato B7
 
 Modello di timbro per la procedura di riserva
@@ -10005,11 +10008,11 @@ AVVIATA IL
 
 (dimensioni 26 x 59 mm. inchiostro rosso)
 
-160
+161
 
 0.631.242.04
 
-Regime comune di transito
+Ordinamento generale
 
 Allegato B8
 
@@ -10035,11 +10038,11 @@ Data del passaggio
 Timbro
 dell'ufficio
 
-161
+162
 
 0.631.242.04
 
-Ordinamento generale
+Regime comune di transito
 
 Allegato B9
 
@@ -10065,11 +10068,11 @@ Timbro speciale speditore autorizzato
 5. Speditore autorizzato
 6. Autorizzazione
 
-162
+163
 
 0.631.242.04
 
-Regime comune di transito
+Ordinamento generale
 
 Allegato B10
 
@@ -10091,12 +10094,11 @@ dell'ufficio
 
 (1) Cancellare le diciture non pertinenti.
 
-163
+164
+
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
-
 Allegato B11
 
 Etichetta
@@ -10104,11 +10106,12 @@ Etichetta
 
 Colori: nero su verde
 
-164
-
-Regime comune di transito
+165
 
 0.631.242.04
+
+Ordinamento generale
+
 Allegato C1
 
 Regime di transito comune/transito comunitario
@@ -10120,28 +10123,29 @@ residente a55 ..................................................................
 si costituisce garante in solido, presso l’ufficio di garanzia di .....................................
 a concorrenza di un importo massimo di ......................................................................
 nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica
-di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica italiana, dalla
-Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal
-Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno
-dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla
-Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia, dal Regno Unito
-di Gran Bretagna e Irlanda del Nord) nonché nei confronti della Repubblica di
-Croazia, della Repubblica d’Islanda, del Regno di Norvegia, della Confederazione
+di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica di Croazia,
+dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia,
+dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla
+Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla
+Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno
+di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord), nonché nei confronti della Repubblica d’Islanda, del Regno di Norvegia, della Confederazione
 elvetica, della Repubblica di Turchia, del Principato di Andorra e della Repubblica
 di San Marino56, per tutte le somme di cui57 ................................................................
 è o diventi debitore nei confronti di detti Paesi, sia per il debito principale e addizionale che per spese ed accessori, ad esclusione delle pene pecuniarie, a titolo di dazi e
 altri diritti e tributi applicabili alle merci descritte di seguito, vincolate al regime di
 transito comune/comunitario presso l’ufficio di partenza di ........................................
 .......................................................................................................................................
-a destinazione dell’ufficio di ........................................................................................
+a destinazione dell’ufficio di .........................................................................................
 .......................................................................................................................................
-Designazione delle merci: ............................................................................................
+Designazione delle merci: .............................................................................................
 2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle
 autorità competenti dei Paesi di cui al paragrafo 1, il pagamento delle somme richie54
 55
 56
 
 57
+
+166
 
 Cognome e nome o ragione sociale.
 Indirizzo completo.
@@ -10150,11 +10154,9 @@ San Marino) il cui territorio non sarà attraversato. I riferimenti al Principat
 alla Repubblica di San Marino riguardano soltanto le operazioni di transito comunitario.
 Cognome e nome, o ragione sociale, e indirizzo completo dell’obbligato principale.
 
-165
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
 
 ste e senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta,
 a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima
@@ -10204,12 +10206,8 @@ compiute per iscritto presso uno dei domicili eletti, saranno accettate e a lui(
 debitamente comunicate.
 Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha eletto
 domicilio.
-Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
-modificare uno o più domicili eletti, ad informare preventivamente l’ufficio di
-garanzia.
-58
 
-166
+58
 
 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali
 Paesi, il garante designa, in questo Paese, un mandatario autorizzato a ricevere ogni
@@ -10218,13 +10216,18 @@ comma, devono essere stipulati mutatis mutandis. I giudici dei luoghi di domicil
 garante e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente
 garanzia.
 
-Regime comune di transito
-
-Fatto a .................................................... ,
+167
 
 0.631.242.04
 
-addì .........................................................
+Ordinamento generale
+
+Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
+modificare uno o più domicili eletti, ad informare preventivamente l’ufficio di
+garanzia.
+Fatto a .................................................... ,
+
+addì ........................................................
 
 (firma)59 ........................................................................................................................
 II. Accettazione dell’ufficio di garanzia
@@ -10239,17 +10242,16 @@ rilasciata il ..................................................................
 
 60
 
+168
+
 Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta:
 «Buono a titolo di garanzia per l’importo di ...................................», indicando l’importo
 in lettere.
 Da completare a cura dell’ufficio di partenza»
 
-167
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
-
 Allegato C2
 
 Regime di transito comune/transito comunitario
@@ -10260,13 +10262,12 @@ I. Impegno del garante
 residente a62 ...................................................................................................................
 si costituisce garante in solido, presso l’ufficio di garanzia di .....................................
 nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica
-di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica italiana, dalla
-Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal
-Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno
-dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla
-Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia, dal Regno Unito
-di Gran Bretagna e Irlanda del Nord), nonché nei confronti della Repubblica di
-Croazia, della Repubblica d’Islanda, del Regno di Norvegia, della Confederazione
+di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica di Croazia,
+dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia,
+dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla
+Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla
+Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno
+di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord), nonché nei confronti della Repubblica d’Islanda, del Regno di Norvegia, della Confederazione
 elvetica, della Repubblica di Turchia, del Principato di Andorra e della Repubblica
 di San Marino63, per tutte le somme di cui un obbligato principale è o diventi debitore nei confronti di detti Paesi, sia per il debito principale e addizionale che per
 spese ed accessori, ad esclusione delle pene pecuniarie, a titolo di dazi e altri diritti e
@@ -10288,15 +10289,15 @@ richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenut
 62
 63
 
-168
-
 Cognome e nome o ragione sociale.
 Indirizzo completo.
 Unicamente per le operazioni di transito comunitario.
 
+169
+
 0.631.242.04
 
-Regime comune di transito
+Ordinamento generale
 
 effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione
 di tale termine supplementare, ed in particolare gli interessi, devono essere calcolati
@@ -10343,13 +10344,15 @@ modificare uno o più domicili eletti, ad informare preventivamente l’ufficio 
 garanzia.
 Fatto a .................................................... ,
 
-addì .........................................................
+addì ........................................................
 
 (firma)65 .........................................................................................................................
 
 64
 
 65
+
+170
 
 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali
 Paesi, il garante designa, in questo Paese, un mandatario autorizzato a ricevere ogni
@@ -10360,11 +10363,9 @@ garanzia
 Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta:
 «Buono a titolo di garanzia».
 
-169
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
 
 II. Accettazione dell’ufficio di garanzia
 Ufficio di garanzia di ....................................................................................................
@@ -10373,11 +10374,11 @@ Impegno del garante accettato il ...............................................
 ..........................................................................................................................
 (Timbro e firma)
 
-170
+171
 
 0.631.242.04
 
-Regime comune di transito
+Ordinamento generale
 
 Allegato C3
 (recto)
@@ -10416,17 +10417,16 @@ dall'ufficio di ………………………………………………………�
 ……………………………………
 Timbro
 
+(1) Cancellare le diciture non pertinenti
+
+172
+
 ……………………………………….
 Firma
 
-(1) Cancellare le diciture non pertinenti
-
-171
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
-
 Allegato C4
 
 Regime di transito comune/transito comunitario
@@ -10440,13 +10440,13 @@ a concorrenza di un importo massimo di .........................................
 che rappresenta il 100/50/30 %68 dell’importo di riferimento nei confronti
 dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria,
 dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal
-Regno di Spagna, dalla Repubblica francese, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei
-Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica
-slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia, dal Regno Unito di
-Gran Bretagna e Irlanda del Nord) nonché nei confronti della Repubblica di Croazia,
-della Repubblica d’Islanda, del Regno di Norvegia, della Confederazione elvetica,
-della Repubblica di Turchia, del Principato di Andorra e della Repubblica di San
-Marino69, per tutte le somme di cui70 ...........................................................................
+Regno di Spagna, dalla Repubblica francese, dalla Repubblica di Croazia, dalla
+Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla
+Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla
+Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno
+di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord), nonché nei confronti della Repubblica d’Islanda, del Regno di Norvegia, della Confederazione
+elvetica, della Repubblica di Turchia, del Principato di Andorra e della Repubblica
+di San Marino69, per tutte le somme di cui70 ................................................................
 è o diventi debitore nei confronti di detti Paesi sia per il debito principale e addizionale che per spese ed accessori, ad esclusione delle pene pecuniarie, a titolo di dazi e
 altri diritti e tributi applicabili alle merci vincolate al regime di transito comune/comunitario.
 2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle
@@ -10461,8 +10461,6 @@ soddisfazione delle autorità competenti, che l’operazione si è conclusa.
 
 70
 
-172
-
 Cognome e nome o ragione sociale.
 Indirizzo completo.
 Cancellare la dicitura inutile.
@@ -10471,9 +10469,11 @@ San Marino) il cui territorio non sarà attraversato. I riferimenti al Principat
 alla Repubblica di San Marino riguardano soltanto le operazioni di transito comunitario.
 Cognome e nome, o ragione sociale, e indirizzo completo dell’obbligato principale.
 
-Regime comune di transito
+173
 
 0.631.242.04
+
+Ordinamento generale
 
 Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni
 ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della
@@ -10526,6 +10526,8 @@ domicilio.
 
 71
 
+174
+
 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali
 paesi, il garante designa, in questo paese, un mandatario autorizzato a ricevere ogni
 comunicazione a lui(lei) destinata e gli impegni previsti al paragrafo 4, secondo e quarto
@@ -10533,18 +10535,16 @@ comma, devono essere stipulati mutatis mutandis. I giudici dei luoghi di domicil
 garante e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente
 garanzia.
 
-173
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
 
 Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
 modificare uno o più domicili eletti, ad informare preventivamente l’ufficio di
 garanzia.
 Fatto a .................................................... ,
 
-addì ........................................................
+addì .........................................................
 
 (firma)72 .........................................................................................................................
 II. Accettazione dell’ufficio di garanzia
@@ -10555,23 +10555,24 @@ Impegno del garante accettato il ...............................................
 
 72
 
-174
-
 Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta:
 «Buono a titolo di garanzia per l’importo di …», indicando l’importo in lettere.
 
+175
+
 0.631.242.04
 
-Regime comune di transito
+Ordinamento generale
 
 Allegato C5
 TC31 – Certificato di garanzia globale
 (recto)
-(recto)
+Giorno
 
-TC31 - CERTIFICATO DI GARANZIA GLOBALE
 1. Ultimo giorno di validità
-Giorno Mese
+
+Mese
+
 Anno
 
 2. Numero
@@ -10591,24 +10592,43 @@ in cifre:
 
 in lettere:
 
-7. L'ufficio di garanzia certifica che l'obbligato principale sopra designato ha costituito una garanzia globale valida per le
+7. L'ufficio di garanzia certifica che l'obbligato principa le sopra designato ha costituito una garanzia globale valida per le
 operazioni di transito comunitario/comune che comportano l'attraversamento dei territori doganali in appresso elencati
 il cui nome non è barrato:
-COMUNITÀ EUROPEA, CROAZIA, ISLANDA, NORVEGIA, SVIZZERA, TURCHIA, ANDORRA (*), SAN MARINO (*)
+COMUNITÀ
+ISLANDA,
+NORVEGIA,
+SVIZZERA,
+TURCHIA,
+ANDORRA
+(*), SAN
+MARINO
+(*)SAN MARINO (*)
+COMUNITEUROPEA,
+À EUROPEA,
+CROAZIA
+, ISLANDA,
+NORVEGIA,
+SVIZZERA,
+TURCHIA,
+ANDORRA
+(*),
+
 8. Menzioni particolari
+8. Mentions particulières
 
 9. Termine di validità prorogato fino al
-Giorno Mese
 Anno
+Giorno Mese
 inclus
 
 A ………………………………, il ……………………
-(luogo)
 (data)
+(luogo)
 
 A ………………………., il ………………………
-(luogo)
 (data)
+(luogo)
 (firma del funzionario e timbro dell'ufficio di garanzia)
 
 (firma del funzionario e timbro dell'ufficio di garanzia)
@@ -10617,17 +10637,16 @@ A ………………………., il ………………………
 
 10. Persone abilitate a firmare le dichiarazioni di transito comunitario/comune per
 l’obbligato principale
-(verso)
 
-175
+176
 
 0.631.242.04
+
+Regime comune di transito
 
 11. Cognome, nome e facsimile
 della firma della persona
 abilitata
-
-Ordinamento generale
 
 12. Firma dell'obbligato
 principale (1)
@@ -10639,29 +10658,32 @@ p
 della firma della persona
 abilitata
 
+(verso)
 (
+
+)
+
 12. Firma dell'obbligato
 principale (1)
 
 (1) Quando l’obbligato principale è una persona giuridica, la firma nella casella 12 deve essere seguita dall’indicazione del cognome,
 nome e qualifica di chi firma.
 
-176
-
-)
+177
 
 0.631.242.04
 
-Regime comune di transito
+Ordinamento generale
 
 Allegato C6
 TC33 – Certificato di esonero dalla garanzia
 (recto)
-(recto)
-
-TC33 - CERTIFICATO DI ESONERO DALLA GARANZIA
 1. Ultimo giorno di validità
-Giorno Mese
+
+Giorno
+
+Mese
+
 Anno
 
 2. Numero
@@ -10670,7 +10692,7 @@ Anno
 nome o ragione sociale, indirizzo
 completo e paese)
 4. Ufficio di garanzia (designazione,
-indirizzo completo e paese)
+indiri zzo completo e paese)
 5. Importo di riferimento
 
 in cifre:
@@ -10678,17 +10700,20 @@ in cifre:
 in lettere:
 
 Codice valuta:
-6. L'ufficio di garanzia certifica che l'obbligato princip
-ale sopra indicato beneficia di un esonero dalla garanzia per le operazioni
-comune da lui effettuate che comportano l'attraversamento dei territori doganali in appresso elencati il
-di transito comunitario/
+6. L'ufficio di garanzia certifica che l'obbligato principale sopra indicato beneficia di un esonero dalla garanzia per le operazioni
+di transito comunitario/comune da lui effettuate che comportano l'attraversamento dei territori doganali in appresso elencati il
 cui nome non è barrato:
-COMUNITÀ EUROPEA, CROAZIA, ISLANDA, NORVEGIA, SVIZZERA, TURCHIA, ANDORRA (*), SAN MARINO (*)
+COMUNITÀ
+COMUNITÀ EUROPEA,
+EUROPEA,ISLANDA, NORVEGIA, SVIZZERA, TURCHIA, ANDORRA (*), SAN MARINO (*)
+
+CROAZIA, ISLANDA, NORVEGIA, SVIZZERA, TURCHIA, ANDORRA (*), SAN MARINO (*)
+
 7. Menzioni particolari
 
 8. Termine di validità prorogato fino al
-Giorno Mese
 Anno
+Giorno Mese
 incluso
 
 A ………………………………, il ……………………
@@ -10696,8 +10721,8 @@ A ………………………………, il ……………………
 (data)
 
 A ……………………….., il …………………….
-(luogo)
 (data)
+(luogo)
 (firma del funzionario e timbro dell'ufficio di garanzia)
 
 (firma del funzionario e timbro dell'ufficio di garanzia)
@@ -10706,16 +10731,16 @@ A ……………………….., il …………………….
 
 9. Persone abilitate a firmare le dichiarazioni di transito comunitario/comune per
 l’obbligato principale
-(verso)
 
-177
+178
 
 0.631.242.04
 
+Regime comune di transito
+
+(verso)
 10. Cognome, nome e facsimile
 della firma della persona
-
-Ordinamento generale
 
 11. Firma dell'obbligato
 principale (1)
@@ -10733,11 +10758,12 @@ abilitata
 (1) Quando l'obbligato principale è una persona giuridica, la firma nella casella 11 deve essere seguita dall'indicazione
 del cognome, nome e qualifica di chi firma.
 
-178
-
-Regime comune di transito
+179
 
 0.631.242.04
+
+Ordinamento generale
+
 Allegato C7
 
 Istruzioni relative ai certificati di garanzia globale
@@ -10802,23 +10828,25 @@ nome di una persona autorizzata, fatta sul verso del certificato.
 
 La persona che figura sul verso di un certificato presentato a un ufficio di
 partenza è il rappresentante autorizzato dell’obbligato principale.
-179
-
-0.631.242.04
-
-3.
-
-Ordinamento generale
-
-Utilizzo del certificato in caso di deroga al divieto di ricorso
-alla garanzia globale
-Le modalità e diciture figurano nell’allegato IV, punto 4, dell’appendice I.
 
 180
 
 Regime comune di transito
 
+3.
+
 0.631.242.04
+
+Utilizzo del certificato in caso di deroga al divieto di ricorso
+alla garanzia globale
+Le modalità e diciture figurano nell’allegato IV, punto 4, dell’appendice I.
+
+181
+
+0.631.242.04
+
+Ordinamento generale
+
 Appendice IV73
 
 Assistenza mutuale per la riscossione dei crediti
@@ -10858,15 +10886,15 @@ Art. 4
 (1) L’autorità adita fornisce all’autorità richiedente, su sua richiesta, tutte le informazioni utili per il recupero di un credito.
 73
 
+182
+
 Introdotta dall’Acc. del 22 nov. 1996, approvato dall’Assemblea federale il 7 dic. 1995 e
 in vigore dal 1° lug. 1996 (RU 1997 1055 1054; FF 1995 III 317). Aggiornata giusta l’art.
 6 della Dec. n. 1 /2000 della Commissione mista del 20 dic. 2000 (RU 2001 542).
 
-181
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
 
 Al fine di ottenere queste informazioni, l’autorità adita esercita i poteri previsti dalle
 disposizioni legislative, regolamentari o amministrative applicabili per il recupero di
@@ -10914,11 +10942,11 @@ decisione sono stati trasmessi al destinatario.
 4. La domanda di notifica è redatta secondo il modello di cui all’allegato III della
 presente appendice.
 
-182
-
-Regime comune di transito
+183
 
 0.631.242.04
+
+Ordinamento generale
 
 Esecuzione delle domande
 Art. 6
@@ -10961,11 +10989,11 @@ Art. 8
 Il titolo esecutivo per il recupero del credito è, all’occorrenza e secondo le disposizioni in vigore nel paese in cui ha sede l’autorità adita, omologato, riconosciuto,
 completato o sostituito con un titolo che ne permetta l’esecuzione nel suo territorio.
 
-183
+184
+
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
 
 All’omologazione, al riconoscimento, al completamento o alla sostituzione del titolo
 si deve provvedere quanto prima a decorrere dalla data di ricevimento della domanda di recupero. Essi non possono essere rifiutati quando il titolo che permette l’esecuzione nel paese in cui ha sede l’autorità richiedente sia formalmente regolare.
@@ -10998,11 +11026,11 @@ parte dell’autorità richiedente o da parte dell’interessato, essa sospende 
 di esecuzione in attesa della decisione dell’organo competente in materia. Se lo
 ritiene necessario, e fatto salvo l’articolo 13, essa può ricorrere a provvedimenti
 
-184
-
-Regime comune di transito
+185
 
 0.631.242.04
+
+Ordinamento generale
 
 cautelari per garantire il recupero, se le disposizioni legislative o regolamentari in
 vigore nel paese in cui essa ha sede lo consentono per crediti analoghi.
@@ -11045,11 +11073,11 @@ credito stesso.
 
 L’autorità adita informa l’autorità richiedente dei motivi che ostano all’accoglimento
 della domanda di assistenza.
-185
+186
+
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
 
 Art. 15
 1. I problemi concernenti la prescrizione sono disciplinati esclusivamente dalle
@@ -11089,11 +11117,11 @@ presente appendice.
 Tuttavia, il paese in cui ha sede l’autorità richiedente resta responsabile, nei confronti del paese in cui ha sede l’autorità adita, delle conseguenze pecuniarie di azioni
 riconosciute non fondate quanto alla realtà del credito o alla validità del titolo emesso dall’autorità richiedente.
 
-186
-
-Regime comune di transito
+187
 
 0.631.242.04
+
+Ordinamento generale
 
 Autorità abilitate
 Art. 19
@@ -11111,12 +11139,11 @@ extragiudiziari.
 Art. 24 a 26
 (La presente appendice non contiene gli articoli 24 a 26).
 
-187
+188
+
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
-
 Allegato I
 
 Disposizioni d’applicazione
@@ -11150,11 +11177,11 @@ all’altra delle persone designate al comma precedente sono detenuti da una ter
 Art. 4
 L’autorità adita accusa per iscritto (ed es.: via telex o telefax) ricevuta della domanda di informazioni entro il più breve termine e, in ogni caso, nei sette giorni successivi alla data di ricezione della domanda medesima.
 
-188
-
-Regime comune di transito
+189
 
 0.631.242.04
+
+Ordinamento generale
 
 Art. 5
 1. L’autorità adita trasmette all’autorità richiedente le informazioni richieste man
@@ -11190,11 +11217,11 @@ timbro ufficiale dell’autorità richiedente ed è firmata da un agente dell’
 stessa debitamente autorizzato a formulare tale domanda.
 Deve essere allegato alla domanda prevista dal comma precedente, in duplice esemplare, l’atto (o la decisione) di cui è chiesta la notifica.
 
-189
+190
+
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
 
 Art. 9
 La domanda di notifica può riguardare ogni persona fisica o giuridica che, in conformità delle disposizioni vigenti nel paese in cui ha sede l’autorità richiedente, deve
@@ -11236,11 +11263,11 @@ disposizioni in vigore nel paese in cui l’autorità richiedente ha sede.
 alle persone di cui al paragrafo 1 che, per quanto risulta all’autorità richiedente, sono
 detenuti da una terza persona.
 
-190
-
-Regime comune di transito
+191
 
 0.631.242.04
+
+Ordinamento generale
 
 Art. 13
 1. L’autorità richiedente indica gli importi del credito da recuperare tanto nella
@@ -11277,11 +11304,11 @@ senza oggetto in seguito al pagamento del credito, all’annullamento di quest�
 o per qualsiasi altro motivo, l’autorità richiedente ne informa immediatamente per
 iscritto (ad es.: via telex o telefax) l’autorità adita affinché quest’ultima possa interrompere l’azione intrapresa.
 
-191
+192
+
+Regime comune di transito
 
 0.631.242.04
-
-Ordinamento generale
 
 2. Se l’importo del credito oggetto della domanda di recupero e/o di adozione di
 provvedimenti cautelari risulta modificato per una qualunque ragione, l’autorità
@@ -11313,11 +11340,11 @@ Art. 20
 1. L’autorità richiedente può formulare una domanda di assistenza per un solo o
 diversi crediti allorché questi siano a carico di una stessa persona.
 
-192
-
-Regime comune di transito
+193
 
 0.631.242.04
+
+Ordinamento generale
 
 2. Le informazioni previste negli allegati II, III e IV possono essere fornite su
 documenti stabiliti su carta bianca con dei mezzi informatici che rispettino le condizioni di forma dei formulari ripresi negli allegati.
@@ -11326,11 +11353,11 @@ Le informazioni e gli altri dati comunicati dall’autorità adita all’autorit
 sono redatti nella lingua ufficiale o in una delle lingue ufficiali del paese in cui ha
 sede l’autorità adita.
 
-193
+194
 
 0.631.242.04
 
-Ordinamento generale
+Regime comune di transito
 
 Convenzione del 20 maggio 1987
 relativa a un regime comune di transito
@@ -11393,14 +11420,14 @@ Altre autorità adite
 1
 2
 
-194
-
 Persona fisica o giuridica
 Cancellare la menzione inutile
 
+195
+
 0.631.242.04
 
-Regime comune di transito
+Ordinamento generale
 
 Convenzione del 20 maggio 1987
 relativa a un regime comune di transito
@@ -11439,8 +11466,9 @@ indirizzo
 
 1
 
-{ noto
-presunto1
+noto
+{ presunto
+1
 
 b) Nome e indirizzo del debitore
 principale se diverso da quello
@@ -11473,14 +11501,14 @@ crediti
 1
 2
 
+196
+
 Cancellare la menzione inutile
 Persona fisica o giuridica
 
-195
-
 0.631.242.04
 
-Ordinamento generale
+Regime comune di transito
 
 Allegato III dell’Appendice IV
 (verso)
@@ -11502,16 +11530,16 @@ motivi76:
 75
 76
 
-196
-
 Cancellare la menzione inutile.
 Indicare con precisione se la notifica è stata fatta personalmente al destinatario o secondo
 un’altra procedura.
 Cancellare la menzione inutile.
 
+197
+
 0.631.242.04
 
-Regime comune di transito
+Ordinamento generale
 
 Convenzione del 20 maggio 1987
 relativa a un regime comune di transito
@@ -11567,10 +11595,6 @@ moneta del paese in
 cui ha sede l’autorità
 adita
 
-Altre informazioni
-
-Importo somma capitale dovuto1
-
 Data a decorrere
 dalla quale è
 possibile
@@ -11595,8 +11619,6 @@ Beni del debitore
 detenuti da una
 terza persona
 
-a)
-
 Nome e
 indirizzo
 
@@ -11606,6 +11628,14 @@ Totale
 
 Dettaglio dei documenti annessi
 
+198
+
+Altre informazioni
+
+Importo somma capitale dovuto1
+
+a)
+
 1
 2
 3
@@ -11614,19 +11644,11 @@ Tasso di
 cambio
 utilizzato
 
-(Firma)
-
-(Timbro
-ufficiale)
-
 Cancellare la menzione inutile
 Persona fisica o giuridica
 In caso di titolo esecutivo globale, indicare l’importo dei crediti di natura differente.
 
-197
+(Firma)
 
-0.631.242.04
-
-198
-
-Ordinamento generale
+(Timbro
+ufficiale)
