@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/169_169_169"
 title: "Ordinanza del 18 dicembre 1995 sulle quote cantonali di partecipazione alle indennità e agli aiuti finanziari destinati al traffico regionale (OQC)"
 short: "OQC"
 lang: "it"
-version: "2011-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20111211/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20111211-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,30 +18,29 @@ destinati al traffico regionale
 742.101.2
 
 (OQC)
-del 18 dicembre 1995 (Stato 11 dicembre 2011)
+del 18 dicembre 1995 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
-visti gli articoli 57 e 97 della legge federale del 20 dicembre 19571 sulle ferrovie
-(Lferr);
-visti gli articoli 33 e 63 della legge del 20 marzo 20092 sul trasporto di viaggiatori
-(LTV);
-visto l’articolo 18a della legge del 23 giugno 20063 sugli impianti a fune,4
+visti gli articoli 57 capoverso 2 e 97 della legge federale del 20 dicembre 19571 sulle
+ferrovie (Lferr);
+visti gli articoli 30 capoversi 2 e 3 e 63 capoverso 1 della legge del 20 marzo 20092
+sul trasporto di viaggiatori (LTV),3
 ordina:
-Art. 15
+Art. 14
 
 Oggetto
 
 La presente ordinanza fissa le quote versate dai Cantoni per l’indennità per l’offerta
 ordinata congiuntamente da Confederazione e Cantoni nell’ambito del traffico regionale viaggiatori e per il finanziamento dell’infrastruttura ferroviaria del traffico
 regionale nonché di quella relativa agli impianti a fune del traffico regionale.
-Art. 26
+Art. 25
 
 Calcolo della quota cantonale
 
 La quota cantonale equivale al prodotto della partecipazione cantonale e la quota di
 un Cantone a una linea o una tratta secondo la chiave di ripartizione intercantonale;
 essa si esprime sotto forma di percentuale arrotondata alla prima cifra decimale.
-Art. 37
+Art. 36
 
 Calcolo della partecipazione cantonale
 
@@ -50,23 +49,22 @@ Calcolo della partecipazione cantonale
 l’offerta ordinata congiuntamente nell’ambito del traffico regionale viaggiatori (ind.)
 e al finanziamento dell’infrastruttura del traffico regionale (inf.) è calcolata secondo
 la seguente formula, restando inteso che il risultato è arrotondato all’unità:
+
 RU 1996 169
 1
 RS 742.101
 2
 RS 745.1
 3
-RS 743.01
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1641).
 4
 Nuovo testo giusta il n. I 3 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 5
-Nuovo testo giusta il n. I 3 dell’O del 4 nov. 2009 (prima fase della Riforma delle
-ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
-6
 Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dall’11 dic. 2011
 (RU 2011 5261).
-7
+6
 Nuovo testo giusta il n. I 3 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 
@@ -76,7 +74,7 @@ ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 
 Ferrovie
 
-a.8 partecipazione cantonale (ind.) = CIS (ind.)3 × 0,525425 + 0,2
+a.7 partecipazione cantonale (ind.) = CIS (ind.)3 × 0,525425 + 0,2
 b.
 
 partecipazione cantonale (inf.) = CIS (inf.)4 × 0,733 + 0,15
@@ -85,14 +83,14 @@ CIS = coefficienti degli indici strutturali conformemente all’articolo 6 capov
 2 Le partecipazioni cantonali sono ricalcolate almeno ogni quattro anni. Figurano
 nell’allegato della presente ordinanza.
 
-Art. 49
+Art. 48
 
 Variazione annuale massima della quota della Confederazione
 
-La quota annuale della Confederazione all’indennità per l’offerta ordinata congiuntamente nell’ambito del traffico regionale viaggiatori può variare al massimo del
-5 per cento della quota della Confederazione secondo l’articolo 33 capoverso 1
-LTV.
-Art. 510
+La quota annuale della Confederazione all’indennità per l’offerta ordinata congiuntamente nell’ambito del traffico regionale viaggiatori può variare al massimo di
+5 punti percentuali rispetto alla quota della Confederazione secondo l’articolo 30
+capoverso 1 LTV.
+Art. 59
 
 Condizioni strutturali
 
@@ -128,16 +126,16 @@ espressa in percentuale; il 100 per cento è dato da 0,3 m per abitante.
 
 nei seguenti coefficienti:
 
+7
 8
 9
-10
 
 2
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dall’11 dic. 2011
 (RU 2011 5261).
-Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dall’11 dic. 2011
-(RU 2011 5261).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1641).
 Nuovo testo giusta il n. I 3 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 
@@ -150,7 +148,7 @@ CIS (ind.) = {600 % – IS (ind.)} / 600 %
 
 b.
 
-CIS (inf.) = {665 % – IS (inf.)} / 665 %11
+CIS (inf.) = {665 % – IS (inf.)} / 665 %10
 
 Art. 7
 
@@ -160,7 +158,7 @@ Calcolo della chiave di ripartizione intercantonale
 
 1 Se la linea o la tratta passa sul territorio di più Cantoni, questi ultimi fissano la
 
-chiave di ripartizione dei costi.12
+chiave di ripartizione dei costi.11
 2 Se i Cantoni non giungono ad un accordo, l’Ufficio federale dei trasporti fissa la
 
 chiave di ripartizione. Esso tiene conto:
@@ -172,7 +170,7 @@ di ciascun Cantone e dell’entità del servizio delle stazioni;
 b.
 
 per il finanziamento dell’infrastruttura del traffico regionale, della lunghezza
-della tratta sul territorio di ciascun Cantone e del numero delle stazioni.13
+della tratta sul territorio di ciascun Cantone e del numero delle stazioni.12
 
 3 L’entità del servizio delle stazioni equivale al numero di partenze in base all’orario
 
@@ -183,7 +181,7 @@ cantonale e servono agli abitanti di quel Cantone. La ripartizione dei costi avv
 per quarti.
 4 La lunghezza della linea o della tratta si misura dal confine cantonale. Non sono
 
-compresi i tratti privi di stazione che servono al rispettivo Cantone.14
+compresi i tratti privi di stazione che servono al rispettivo Cantone.13
 5 Se i costi non coperti sono noti solo per un insieme di linee, la loro ripartizione è
 
 proporzionale ai chilometri percorsi.
@@ -191,7 +189,7 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 3 marzo 197515 concernente l’esecuzione dell’articolo 60 della
+L’ordinanza del 3 marzo 197514 concernente l’esecuzione dell’articolo 60 della
 legge sulle ferrovie è abrogata.
 Art. 9
 
@@ -202,12 +200,12 @@ Disposizioni transitorie
 volta:
 a.
 
-11
+10
 
+11
 12
 13
 14
-15
 
 alle convenzioni sull’offerta per l’anno d’orario 1998/99;
 
@@ -230,7 +228,7 @@ b.
 Ferrovie
 
 alle convenzioni in materia di investimenti per le quali la proposta di cui
-all’articolo 19 capoverso 2 della legge del 5 ottobre 199016 sui sussidi è presentata dopo il 1° gennaio 1996.
+all’articolo 19 capoverso 2 della legge del 5 ottobre 199015 sui sussidi è presentata dopo il 1° gennaio 1996.
 
 2 Alle convenzioni sull’offerta e sulle indennità per il periodo tra il 1° gennaio 1996
 e il cambiamento d’orario 1998 si applicano le partecipazioni cantonali che figurano
@@ -242,7 +240,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-16
+15
 
 4
 
@@ -253,10 +251,10 @@ destinati al traffico regionale
 
 742.101.2
 
-Allegato17
+Allegato16
 (art. 3 cpv. 2)
 
-Partecipazioni cantonali18
+Partecipazioni cantonali17
 (in per cento)
 Cantoni
 
@@ -294,8 +292,8 @@ NE
 GE
 JU
 
+16
 17
-18
 
 66
 45
