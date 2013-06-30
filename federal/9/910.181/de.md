@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20130301-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des WBF
 
 910.181
 
-vom 22. September 1997 (Stand am 1. März 2013)
+vom 22. September 1997 (Stand am 1. Juli 2013)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 11 Absatz 2, 12 Absatz 2, 13 Absatz 3bis, 15 Absatz 2, 16a
@@ -1615,6 +1615,7 @@ zulässig
 E 153
 
 57
+
 58
 
 24
@@ -1627,10 +1628,10 @@ nur für Fleischerzeugnisse
 zulässig
 E 250: Richtwert für die
 Zugabemenge, ausgedrückt in NaNO2:
-80 mg/kg
 
-Fassung gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012, in Kraft seit
-1. Jan. 2013 (AS 2012 6357).
+Fassung gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012 (AS 2012 6357).
+Bereinigt gemäss Ziff. I der V des WBF vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS
+2013 1731).
 SR 817.022.31
 
 910.181
@@ -1747,6 +1748,7 @@ zulässig
 
 tierischen Ursprungs
 
+80 mg/kg
 E 252: Richtwert für die
 Zugabemenge, ausgedrückt in NaNO3:
 80 mg/kg
@@ -2045,14 +2047,18 @@ oder kolloidale Lösung
 Aktivkohle
 Talkum
 
-Cellulose
+Bentonit
+
+Kaolin
 
 zulässig
 nur in Einklang mit den
 spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 553b zulässig
-nur als Verdickungsmittel
-für Met und in Einklang mit
-den spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 558 zulässig
+nur in Einklang mit den
+spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 558 zulässig
+
+Cellulose
+
 nur in Einklang mit den
 spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 559 zulässig
 zulässig
@@ -2074,10 +2080,6 @@ zulässig
 zulässig
 nur als Trennmittel zulässig
 nur als Trennmittel zulässig
-
-Bentonit
-
-Kaolin
 
 28
 
@@ -2101,8 +2103,10 @@ nicht zulässig
 nicht zulässig
 nicht zulässig
 
-nur in Einklang mit den
-spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 558 zulässig
+nur als Verdickungsmittel
+für Met und in Einklang mit
+den spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff
+E 558 zulässig
 nicht zulässig
 
 nur für die Gelatineherstellung zulässig
@@ -2462,18 +2466,19 @@ Agropecuarios Orgánicos SRL (Argencert), www.argencert.com
 – Letis S.A., www.letis.com.ar
 – Organización Internacional Agropecuaria (OIA), www.oia.com.ar
 
-Fassung gemäss Ziff. I Abs. 3 der V des WBF vom 14. Dez. 2000 (AS 2001 252). Bereinigt gemäss Ziff. I der V des WBF vom 13. März 2001 (AS 2001 1322), Ziff. II der V des
-WBF, im Einvernehmen mit dem EDI, vom 7. Nov. 2001 (AS 2002 228), Ziff. II
+Fassung gemäss Ziff. I Abs. 3 der V des WBF vom 14. Dez. 2000 (AS 2001 252).
+Bereinigt gemäss Ziff. I der V des WBF vom 13. März 2001 (AS 2001 1322), Ziff. II der
+V des WBF, im Einvernehmen mit dem EDI, vom 7. Nov. 2001 (AS 2002 228), Ziff. II
 Abs. 2 der V des WBF vom 25. Nov. 2002 (AS 2002 4292), Ziff. I der V des WBF vom
-18. Juni 2003 (AS 2003 1854), Ziff. II Abs. 1 der V des WBF vom 26. Nov. 2003
-(AS 2003 5357), vom 10. Nov. 2004 (AS 2004 4895), Ziff. I der V des WBF vom
-9. Juni 2006 (AS 2006 2491), vom 2. Nov. 2006 (AS 2006 5165), vom 26. Mai 2008
-(AS 2008 2907), Ziff. II der V des WBF vom 1. Mai 2009 (AS 2009 2577), Ziff. II Abs. 2
-der V des WBF vom 18. Nov. 2009 (AS 2009 6337), Ziff. II der V des WBF vom
-25. Mai 2011 (AS 2011 2369), Ziff. III der V des WBF vom 1. Dez. 2011
-(AS 2011 5975) und Ziff. I der V des WBF vom 23. Mai 2012 (AS 2012 3427), Ziff. III
-Abs. 1 der V des WBF vom 31. Okt. 2012 (AS 2012 6357) und Ziff. I der V des WBF
-vom 12. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 575).
+18. Juni 2003 (AS 2003 1854), Ziff. II Abs. 1 der V des WBF vom 26. Nov. 2003 (AS
+2003 5357), vom 10. Nov. 2004 (AS 2004 4895), Ziff. I der V des WBF vom 9. Juni 2006
+(AS 2006 2491), vom 2. Nov. 2006 (AS 2006 5165), vom 26. Mai 2008 (AS 2008 2907),
+Ziff. II der V des WBF vom 1. Mai 2009 (AS 2009 2577), Ziff. II Abs. 2 der V des WBF
+vom 18. Nov. 2009 (AS 2009 6337), Ziff. II der V des WBF vom 25. Mai 2011 (AS 2011
+2369), Ziff. III der V des WBF vom 1. Dez. 2011 (AS 2011 5975) und Ziff. I der V des
+WBF vom 23. Mai 2012 (AS 2012 3427), Ziff. III Abs. 1 der V des WBF vom 31. Okt.
+2012 (AS 2012 6357), Ziff. I der V des WBF vom 12. Febr. 2013 (AS 2013 575) und vom
+15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1731).
 
 Biologische Landwirtschaft. V des WBF
 
@@ -2483,7 +2488,7 @@ Kontrollbescheinigungserteilende Stelle: wie unter Punkt 5.
 
 7.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2013.
+Befristung der Aufnahme: Bis zum 31. Dezember 2018.
 
 910.181
 
@@ -2524,7 +2529,7 @@ Kontrollbescheinigungserteilende Stelle: wie unter Punkt 5.
 
 7.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2013.
+Befristung der Aufnahme: Bis zum 31. Dezember 2018.
 
 Costa Rica
 1.
@@ -2565,9 +2570,9 @@ Kontrollbescheinigungserteilende Stelle: Ministerio de Agricultura y Ganadería.
 
 7.
 
-Befristung der Aufnahme: bis zum 30. Juni 2013.
+Befristung der Aufnahme: Bis zum 31. Dezember 2018.
 
-EG-Mitgliedstaaten
+EU-Mitgliedstaaten
 
 66
 
@@ -2581,36 +2586,29 @@ Produkte:
 a. nicht verarbeitete pflanzliche und tierische Agrarerzeugnisse sowie
 Nutztiere im Sinne von Artikel 1 Absatz 1 Buchstabe a der Bio-Verordnung, mit Ausnahme von Kaninchen und unverarbeiteten Erzeugnissen aus Kaninchen,
 b. verarbeitete, für den menschlichen Verzehr bestimmte pflanzliche und
-tierische Agrarerzeugnisse im Sinne von Artikel 1 Absatz 1 Buchstabe
-b der Bio-Verordnung, mit Ausnahme von Erzeugnissen, deren aus
-ökologischem Landbau stammende Bestandteile Produkte aus Kaninchen enthalten, welche in der EG erzeugt wurden;
+tierische Agrarerzeugnisse im Sinne von Artikel 1 Absatz 1 Buchstabe b der Bio-Verordnung, mit Ausnahme von Erzeugnissen, deren
+aus ökologischem Landbau stammende Bestandteile Produkte aus
+Kaninchen enthalten, die in der EU erzeugt wurden;
 
 2.
 
-Herkunft: Die Erzeugnisse unter Punkt 1 Buchstabe a und die aus ökologischem Landbau stammenden Bestandteile der Erzeugnisse unter Punkt 1
-Buchstabe b müssen in der EG erzeugt oder in die EG eingeführt worden
-sein:
+Herkunft: Die Erzeugnisse unter Ziffer 1 Buchstabe a und die aus ökologischem Landbau stammenden Bestandteile der Erzeugnisse unter Ziffer 1
+Buchstabe b müssen in der EU erzeugt worden sein oder sie müssen in die
+EU eingeführt worden sein:
 a. aus der Schweiz, oder
 b. aus einem nach den Artikeln 33 Absatz 2, 38 Buchstabe d und 40 der
 Verordnung (EG) Nr. 834/200766 in Verbindung mit Anhang III der
 Verordnung (EG) Nr. 1235/200867 anerkannten Drittland, sofern diese
 Anerkennung für das betreffende Erzeugnis gilt, oder
-c. aus einem Drittland, sofern eine Genehmigung eines EG-Mitgliedstaates zum Inverkehrbringen des betreffenden Erzeugnisses nach Artikel
-19 der Verordnung (EG) Nr. 1235/2008 vorliegt.
+c. aus einem Drittland; die Erzeugnisse müssen von einer Kontrollbehörde
+oder einer Kontrollstelle zertifiziert sein, die von der EU gemäss Artikel
+33 Absatz 3 der Verordnung (EG) Nr. 834/2007 in Verbindung mit Anhang IV der Verordnung (EG) Nr. 1235/2008 als gleichwertig anerkannt ist, und diese Anerkennung muss für die betreffende Produktkategorie und den geografischen Geltungsbereich gelten, oder
+d. aus einem Drittland, sofern eine Genehmigung eines EU-Mitgliedstaates zum Inverkehrbringen des betreffenden Erzeugnisses nach Artikel 19 der Verordnung (EG) Nr. 1235/2008 vorliegt;
 
 3.
 
 Produktionsvorschriften: Verordnung (EG) Nr. 834/2007 des Rates vom
 28. Juni 2007
-
-4.
-
-Zuständige Behörde: European Commission, Agriculture Directorate-General, Unit B3
-
-5.
-
-Zertifizierungsstellen:
-Nach Artikel 27 der Verordnung (EG) Nr. 834/2007 vorgesehene Kontrollstellen und -behörden
 
 Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen
 Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom
@@ -2624,24 +2622,33 @@ Biologische Landwirtschaft. V des WBF
 
 910.181
 
+4.
+
+Zuständige Behörde: European Commission, Agriculture Directorate-General, Unit B3
+
+5.
+
+Zertifizierungsstellen:
+Nach Artikel 27 der Verordnung (EG) Nr. 834/2007 vorgesehene Kontrollstellen und -behörden
+
 6.
 
 Kontrollbescheinigung: Es ist keine Kontrollbescheinigung notwendig.
 
 7.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2013.
+Befristung der Aufnahme: Bis zum 31. Dezember 2018.
 
 Indien
 1.
 
-Produkte: Pflanzliche Erzeugnisse sowie Lebensmittel, die im wesentlichen
-solche Erzeugnisse enthalten, nach Artikel 1 der Bio-Verordnung.
+Produkte: Nicht verarbeitete pflanzliche Agrarerzeugnisse im Sinne von
+Artikel 1 Absatz 1 Buchstabe a der Bio-Verordnung.
 
 2.
 
-Herkunft: Die pflanzlichen Erzeugnisse und die aus der biologischen Landwirtschaft stammenden Bestandteile der Lebensmittel, die im wesentlichen
-solche Erzeugnisse enthalten, müssen in Indien angebaut worden sein.
+Herkunft: Die Erzeugnisse unter Ziffer 1 müssen in Indien erzeugt worden
+sein.
 
 3.
 
@@ -2677,9 +2684,18 @@ www.rajasthankrishi.gov.in/Departments/SeedCert/index_eng.asp
 www.tnocd.net
 – TUV India Pvt. Ltd.,
 www.tuvindia.co.in/0_mngmt_sys_cert/orgcert.htm
-– Uttaranchal State Organic Certification Agency (USOCA),
+
+37
+
+910.181
+–
+–
+
+Landwirtschaft
+
+Uttaranchal State Organic Certification Agency (USOCA),
 www.organicuttarakhand.org/products_certification.htm
-– Vedic Organic Certification Agency, www.vediccertification.com
+Vedic Organic Certification Agency, www.vediccertification.com
 
 6.
 
@@ -2687,12 +2703,7 @@ Kontrollbescheinigungserteilende Stelle: wie unter Punkt 5.
 
 7.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2014.
-37
-
-910.181
-
-Landwirtschaft
+Befristung der Aufnahme: Bis zum 31. Dezember 2014.
 
 Israel
 1.
@@ -2734,22 +2745,30 @@ Kontrollbescheinigungserteilende Stelle: wie unter Punkt 5.
 
 7.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2013.
+Befristung der Aufnahme: Bis zum 31. Dezember 2018.
 
 Japan
+1.
 
 38
-
-1.
 
 Produkte:
 a. unverarbeitete pflanzliche Erzeugnisse und vegetatives Vermehrungsmaterial und Saatgut für den Anbau;
 b. für die Verwendung als Lebensmittel bestimmte verarbeitete landwirtschaftliche Erzeugnisse, die im Wesentlichen aus einer oder mehreren
 Zutaten pflanzlichen Ursprungs bestehen.
 
+Biologische Landwirtschaft. V des WBF
+
+910.181
+
 2.
 
-Herkunft: Die Erzeugnisse unter Punkt 1 Buchstabe a und die aus biologischer Produktion stammenden Zutaten der Erzeugnisse unter Punkt 1 Buchstabe b müssen in Japan erzeugt worden sein.
+Herkunft: Die Erzeugnisse unter Ziffer 1 Buchstabe a und die aus biologischer Produktion stammenden Zutaten der Erzeugnisse unter Ziffer 1 Buchstabe b müssen in Japan erzeugt worden sein oder sie müssen nach Japan
+eingeführt worden sein:
+a. aus der Schweiz; oder
+b. aus einem Drittland, dessen Produktions- und Kontrollvorschriften von
+Japan als denen des japanischen Rechts gleichwertig anerkannt worden
+sind.
 
 3.
 
@@ -2757,10 +2776,6 @@ Produktionsvorschriften: Japanese Agricultural Standard for Organic Plants
 (Notification No. 1605 of the MAFF of October 27, 2005) sowie Japanese
 Agricultural Standard for Organic Processed Foods (Notification No. 1606
 of MAFF of October 27, 2005).
-
-Biologische Landwirtschaft. V des WBF
-
-910.181
 
 4.
 
@@ -2795,25 +2810,33 @@ www.hyoyuken.org
 – Japan Eco-system Farming Association, www.npo-jefa.com
 – Japan Organic and Natural Foods Association,
 http://jona-japan.org/organic
-– Minkan Inasaku Kenkyujo Ninsyo Center, http://inasaku.or.tv/center/
-– NPO Kagoshima Organic Agriculture Association, www.koaa.or.jp
-– OCIA Japan, www.ocia-jp.com
-– Ooita Prefecture Organic Agricultural Research Center,
-www.d-b.ne.jp/oitayuki
-– Organic Certification Association, www.yuukinin.jimdo.com
-– Organic Certification Organization Co. Ltd, www.oco45.net
-– Organic Farming Promotion Association, www3.ocn.ne.jp/~yusuikyo
-– Overseas Merchandise Inspection Co. Ltd.,
-www.omicnet.com/index.html.en
 
 39
 
 910.181
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
 
 Landwirtschaft
 
+Minkan Inasaku Kenkyujo Ninsyo Center, http://inasaku.or.tv/center/
+NPO Kagoshima Organic Agriculture Association, www.koaa.or.jp
+OCIA Japan, www.ocia-jp.com
+Ooita Prefecture Organic Agricultural Research Center,
+www.d-b.ne.jp/oitayuki
+Organic Certification Association, www.yuukinin.jimdo.com
+Organic Certification Organization Co. Ltd, www.oco45.net
+Organic Farming Promotion Association, www3.ocn.ne.jp/~yusuikyo
+Overseas Merchandise Inspection Co. Ltd.,
+www.omicnet.com/index.html.en
 SGS Japan Incorporation., www.jp.sgs.com/ja/home_jp_v2.htm
 Tokushima Organic Certified Association,
 www.tokukaigi.or.jp/yuuki/
@@ -2824,7 +2847,7 @@ Kontrollbescheinigungserteilende Stelle: wie unter Punkt 5.
 
 7.
 
-Befristung der Aufnahme: bis zum 30. Juni 2013.
+Befristung der Aufnahme: Bis zum 31. Dezember 2016.
 
 Kanada
 
@@ -2864,14 +2887,6 @@ www.certifiedorganic.bc.ca
 – Consorzio per il Controllo dei Prodotti Biologici Società a responsabilità limitata (CCPB SRL), www.ccpb.it
 – Ecocert Canada, www.ecocertcanada.com
 – Fraser Valley Organic Producers Association (FVOPA), www.fvopa.ca
-– Global Organic Alliance, www.goa-online.org
-– International Certification Services Incorporated (ICS), www.icsintl.com
-– LETIS S.A., www.letis.com.ar
-– Oregon Tilth Incorporated (OTCO), http://tilth.org
-– Organic Certifiers, www.organiccertifiers.com
-– Organic Crop Improvement Association (OCIA), www.ocia.org/
-– Organic Producers Association of Manitoba Co-operative Incorporated
-(OPAM), www.opam-mb.com
 
 Canadian
 
@@ -2891,9 +2906,24 @@ Biologische Landwirtschaft. V des WBF
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
 
 910.181
 
+Global Organic Alliance, www.goa-online.org
+International Certification Services Incorporated (ICS), www.icsintl.com
+LETIS S.A., www.letis.com.ar
+Oregon Tilth Incorporated (OTCO), http://tilth.org
+Organic Certifiers, www.organiccertifiers.com
+Organic Crop Improvement Association (OCIA), www.ocia.org/
+Organic Producers Association of Manitoba Co-operative Incorporated
+(OPAM), www.opam-mb.com
 Pacific Agricultural Certification Society (PACS), www.pacscertifiedorganic.ca
 Pro-Cert Organic Systems Ltd. (Pro-Cert), www.ocpro.ca
 Quality Assurance International Incorporated (QAI), www.qai-inc.com
@@ -2929,11 +2959,16 @@ a. aus der Schweiz;
 b. aus einem nach diesem Anhang anerkannten Drittland; oder
 c. aus einem Drittland, dessen Produktions- und Kontrollvorschriften auf
 der Grundlage der Garantien und Informationen, die von der zuständigen Behörde des betreffenden Landes gemäss den vom MPI aufgestellten Vorschriften geliefert wurden, als dem MPI-Programm «Food Official Organic Assurance Programme» gleichwertig anerkannt worden
+41
+
+910.181
+
+Landwirtschaft
+
 sind. Nur die aus ökologischem Landbau stammenden Zutaten, die dazu
 bestimmt sind, mit einem Höchstanteil von 5 Prozent an den Erzeugnissen landwirtschaftlichen Ursprungs in den in Neuseeland aufbereiteten
 Erzeugnissen der Kategorie unter Punkt 1 Buchstabe b enthalten zu
 sein, dürfen eingeführt werden.
-
 3.
 
 Produktionsvorschriften: MPI Official Organic Assurance Programme Technical Rules for Organic Production
@@ -2943,9 +2978,6 @@ Produktionsvorschriften: MPI Official Organic Assurance Programme Technical Rule
 Zuständige Behörde: New Zealand Ministry for Primary Industries (MPI),
 www.mpi.govt.nz
 
-41
-
-910.181
 5.
 
 Zertifizierungsstellen:
@@ -2958,9 +2990,7 @@ Kontrollbescheinigungserteilende Stelle: wie unter Punkt 4.
 
 7.
 
-Befristung der Aufnahme: bis zum 30. Juni 2013.
-
-Landwirtschaft
+Befristung der Aufnahme: Bis zum 31. Dezember 2018.
 
 Tunesien
 
@@ -3003,13 +3033,20 @@ Zertifizierungsstellen:
 
 Kontrollbescheinigungserteilende Stelle: wie unter Punkt 5.
 
-7.
-
-Befristung der Aufnahme: bis zum 30. Juni 2013.
-
 Biologische Landwirtschaft. V des WBF
 
+7.
+
 910.181
+
+Befristung der Aufnahme: Bis zum 31. Dezember 2014.
+
+43
+
+910.181
+
+Landwirtschaft
+
 Anhang 568
 (Art. 4a Abs. 1)
 
@@ -3074,13 +3111,13 @@ SR 910.132.4
 
 69
 
-43
+44
 
-910.181
+Biologische Landwirtschaft. V des WBF
 
 13
 
-Landwirtschaft
+910.181
 
 Geflügel
 
@@ -3145,13 +3182,13 @@ Teich oder einem See, wenn die klimatischen Bedingungen dies gestatten.
 Geflügel muss während mindestens einem Drittel seines Lebens Zugang zu
 den Auslaufflächen haben, soweit die Witterungsbedingungen dies erlauben.
 
-44
+45
 
-Biologische Landwirtschaft. V des WBF
+910.181
 
 2
 
-910.181
+Landwirtschaft
 
 Fütterung
 
@@ -3191,11 +3228,11 @@ für die in Bezug auf die vorgenannten Kategorien genannten Zwecke verwendet wer
 Futtermittel, Futtermittel-Ausgangserzeugnisse, Mischfuttermittel, Futtermittelzusatzstoffe, Verarbeitungshilfsstoffe für die Futtermittelherstellung
 und bestimmte Erzeugnisse für die Tierernährung dürfen nicht unter Verwendung von gentechnisch veränderte Organismen oder von deren Derivaten hergestellt worden sein oder solche enthalten.
 
-45
+46
 
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft. V des WBF
 
 Anhang 670
 (Art. 4a Abs. 2)
@@ -3243,16 +3280,17 @@ Die Anforderungen nach Anhang 2 der Ethoprogrammverordnung vom 25. Juni
 
 71
 
-46
-
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung
 gemäss Ziff. I 2 der V des WBF vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5829).
 SR 910.132.4
 
-Biologische Landwirtschaft. V des WBF
+47
 
 910.181
+
+Landwirtschaft
+
 Anhang 772
 (Art. 4b)
 
@@ -3342,6 +3380,8 @@ Zellen inaktiviert oder abgetötet wurden:
 
 72
 
+48
+
 –
 
 Saccharomyces cerevisiae
@@ -3353,11 +3393,9 @@ Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassun
 gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6357).
 
-47
-
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft. V des WBF
 
 Teil B
 Futtermittelzusatzstoffe
@@ -3464,14 +3502,14 @@ Steatiten und Chlorit
 73
 74
 
-48
-
 SR 916.307
 SR 916.307.1
 
+49
+
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Landwirtschaft
 
 Code
 
@@ -3548,6 +3586,8 @@ Nur Extrakte aus landwirtschaftlichen Erzeugnissen
 Funktionsgruppe: a) Vitamine und Provitamine
 Code
 
+50
+
 Kategorie/
 Funktionsgruppe
 
@@ -3567,13 +3607,11 @@ dürfen für Monogastriden nur
 diejenigen verwendet werden,
 die mit aus landwirtschaftlichen Erzeugnissen gewonnenen Vitaminen identisch sind
 
-49
-
 910.181
 
-Code
+Biologische Landwirtschaft. V des WBF
 
-Landwirtschaft
+Code
 
 Kategorie/
 Funktionsgruppe
@@ -3607,6 +3645,11 @@ Kobalt
 
 3b
 
+E4
+Kupfer
+
+3b
+
 – Eisen(III)-oxid
 – Eisen(II)-carbonat
 – Eisen(II)-sulphat, Heptahydrat
@@ -3627,11 +3670,6 @@ Monohydrat
 – Zinksulphat, Monohydrat
 – Zinksulphat, Heptahydrat
 – Natriummolybdat
-
-E4
-Kupfer
-
-3b
 
 3b
 
@@ -3664,16 +3702,17 @@ Funktionsgruppe
 
 Stoff
 
-Enzyme und Mikroorganismen
-
-50
-
 Beschreibung,
 Verwendungsbedingungen
 
-Biologische Landwirtschaft. V des WBF
+Enzyme und Mikroorganismen
+
+51
 
 910.181
+
+Landwirtschaft
+
 Anhang 875
 (Art. 4c)
 
@@ -3751,6 +3790,8 @@ Kalk
 
 76
 
+52
+
 –
 
 Produkte auf Jodbasis als Zitzendesinfektionsmittel
@@ -3767,11 +3808,9 @@ Die Liste der notifizierten Wirkstoffe kann bei der Anmeldestelle für Chemikali
 3003 Bern, gegen Verrechnung bezogen oder kostenlos unter der Internetadresse
 www.cheminfo.ch abgerufen werden.
 
-51
-
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft. V des WBF
 
 Anhang 977
 (Art. 16c und 16f)
@@ -3828,8 +3867,6 @@ Verkehrsbezeichnung der Ware
 
 77
 
-52
-
 14. gemeldete Menge
 in entsprechenden
 Einheiten (Kilogramm, Liter usw.)
@@ -3841,9 +3878,11 @@ des WBF vom 1. Mai 2009 (AS 2009 2577), Ziff. II Abs. 2 der V des WBF vom
 18. Nov. 2009 (AS 2009 6337) und Ziff. II der V des WBF vom 25. Mai 2011, in Kraft
 seit 1. Juli 2011 (AS 2011 2369).
 
+53
+
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Landwirtschaft
 
 15. Erklärung der in Feld 1 angegebenen Stelle oder Behörde
 Hiermit wird bestätigt, dass die Produkte nach Feld 12 gemäss den Bestimmungen der
@@ -3876,17 +3915,17 @@ Name und Unterschrift der bevollmächtigten Person
 
 78
 
+54
+
 Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/
 biologische Produktion und die Kennzeichnung von ökologischen/biologischen
 Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom
 20.7.2007 S. 1; zuletzt geändert durch die Verordnung (EG) Nr. 967/2008 des Rates vom
 29. Sept. 2008, ABl. L 264 vom 3.10.2008, S. 1.
 
-53
-
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft. V des WBF
 
 Teil B: Teilkontrollbescheinigung
 Schweizerische Eidgenossenschaft
@@ -3954,11 +3993,11 @@ Datum:
 Name und Unterschrift der bevollmächtigten Person
 Stempel der zuständigen Stelle
 
-54
-
-Biologische Landwirtschaft. V des WBF
+55
 
 910.181
+
+Landwirtschaft
 
 15. Erklärung des Empfängers der Partie
 Hiermit wird bestätigt, dass die Annahme der Partie gemäss Anhang 1 Ziffer 8.5
@@ -3967,11 +4006,11 @@ Name des Unternehmens
 Datum:
 Name und Unterschrift der bevollmächtigten Person
 
-55
+56
 
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft. V des WBF
 
 Anhang 1079
 (Art. 16i)
@@ -3981,26 +4020,21 @@ zur Zeit noch kein Eintrag
 
 79
 
-56
-
 Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 26. Okt. 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 5357).
-
-Biologische Landwirtschaft. V des WBF
-
-910.181
-Anhang 1180
-
-80
-
-Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 18. Nov. 2009 (AS 2009 6337).
-Aufgehoben durch Ziff. II Abs. 2 der V des WBF vom 27. Nov. 2010, mit Wirkung seit
-1. Jan. 2011 (AS 2010 5863).
 
 57
 
 910.181
 
+Landwirtschaft
+
+Anhang 1180
+
+80
+
 58
 
-Landwirtschaft
+Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 18. Nov. 2009 (AS 2009 6337).
+Aufgehoben durch Ziff. II Abs. 2 der V des WBF vom 27. Nov. 2010, mit Wirkung seit
+1. Jan. 2011 (AS 2010 5863).

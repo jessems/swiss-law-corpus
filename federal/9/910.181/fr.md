@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20130301-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 1er mars 2013)
+du 22 septembre 1997 (Etat le 1er juillet 2013)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 11, al. 2, 12, al. 2, 13, al. 3bis, 15, al. 2, 16a, al. 1 et 2, 16h, 16k, al. 1,
@@ -203,7 +203,7 @@ Introduit par le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6357).
 RS 817.022.110
-OBAlc n’est pas une abréviation officielle, elle n’est utilisée que dans la présente ordonnance.
+OBAlc n’est pas une abréviation officielle, elle n’est utilisée que dans la présente O.
 
 3
 
@@ -657,7 +657,7 @@ de l’ordonnance du 14 novembre 2007 sur l’élevage32.33
 
 utilisés de préférence des procédés de sélection et de multiplication naturels. Il sera
 tenu compte, en l’occurrence, de la fièvre d’essaimage. L’utilisation d’abeilles
-génétiquement modifiées est interdite. 34
+génétiquement modifiées est interdite.34
 4 L’élimination du couvain de faux-bourdons n’est autorisée que pour endiguer la
 
 varroase.
@@ -1183,7 +1183,8 @@ Nouvelle teneur selon le ch. II al. 1 de l’O du DEFR du 25 nov. 2002 (RO 2002 
 Mise à jour selon le ch. II al. 1 de l’O du DEFR du 9 nov. 2005 (RO 2005 5531), le ch. I
 des O du DEFR du 2 nov. 2006 (RO 2006 5165), du 26 mai 2008 (RO 2008 2907), le
 ch. I 1 de l’O du DEFR du 12 nov. 2008 (RO 2008 5829), le ch. II al. 1 de l’O du DEFR
-du 27 oct. 2010 (RO 2010 5863) et le ch. III al. 1 de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6357).
+du 27 oct. 2010 (RO 2010 5863) et le ch. III al. 1 de l’O du DEFR du 31 oct. 2012, en
+vigueur depuis le 1er janv. 2013 (RO 2012 6357).
 
 17
 
@@ -1364,8 +1365,8 @@ sur le Livre des engrais (RO 2001 722), le ch. I de l’O du DEFR du 13 mars 200
 (RO 2001 1322), l’annexe 3 de l’O du DEFR du 16 nov. 2007 sur le Livre des engrais,
 (RO 2007 6311, 2008 4447) et le ch. II al. 1 de l’O du DEFR du 27 oct. 2010, en vigueur
 depuis le 1er janv. 2011 (RO 2010 5863).
-Les dispositions de l’O du 10 janv. 2001 sur les engrais (RS 916.171) et de l’O du
-16 nov. 2007 sur le Livre des engrais (RS 916.171.1) sont réservées.
+Les disp. de l’O du 10 janv. 2001 sur les engrais (RS 916.171) et de l’O du 16 nov. 2007
+sur le Livre des engrais (RS 916.171.1) sont réservées.
 
 910.181
 
@@ -1706,6 +1707,7 @@ Admis
 E 153
 
 57
+
 58
 
 Disulfite de potassium
@@ -1716,8 +1718,9 @@ Admis uniquement dans
 les produits à base de
 viande
 
-Nouvelle teneur selon le ch. III al. 2 de l’O du DEFR du 31 oct. 2012, en vigueur depuis
-le 1er janv. 2013 (RO 2012 6357).
+Nouvelle teneur selon le ch. III al. 2 de l’O du DEFR du 31 oct. 2012 (RO 2012 6357).
+Mise à jour selon le ch. I de l’O du DEFR du 15 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1731).
 RS 817.022.31
 
 25
@@ -2189,18 +2192,22 @@ de dioxyde de silicium
 Charbon activé
 Talc
 
-Cellulose
+Bentonite
+
+Caolin
 
 Admis
 Admis uniquement en
 conformité avec le critère
 de pureté spécifique pour
 l’additif alimentaire E 553b
-Admis uniquement comme
-agent colloïdal pour hydromel et en conformité
-avec le critère de pureté
-spécifique pour l’additif
-alimentaire E 558
+Admis uniquement en
+conformité avec le critère
+de pureté spécifique pour
+l’additif alimentaire E 558
+
+Cellulose
+
 Admis uniquement en
 conformité avec le critère
 de pureté spécifique pour
@@ -2226,10 +2233,6 @@ agent antiadhérent
 Admis uniquement comme
 agent antiadhérent
 
-Bentonite
-
-Caolin
-
 Cire de carnauba
 
 Non admis
@@ -2242,10 +2245,12 @@ Non admis
 Non admis
 Non admis
 
-Admis uniquement en
-conformité avec le critère
-de pureté spécifique pour
-l’additif alimentaire E 553b
+Admis uniquement comme
+agent colloïdal pour
+hydromel et en conformité
+avec le critère de pureté
+spécifique pour l’additif
+alimentaire E 558
 Non admis
 
 Admis uniquement pour
@@ -2616,7 +2621,7 @@ Autorité délivrant le certificat de contrôle: comme au ch. 5.
 
 7.
 
-Admission valable jusqu’au 30 juin 2013.
+Admission valable jusqu’au 31 décembre 2018.
 
 Nouvelle teneur selon le ch. I al. 3 de l’O du DEFR du 14 déc. 2000 (RO 2001 252).
 Mise à jour selon le ch. I de l’O du DEFR du 13 mars 2001 (RO 2001 1322), le ch. II
@@ -2628,9 +2633,9 @@ le ch. II al. 1 des O du DEFR du 26 nov. 2003 (RO 2003 5357), du 10 nov. 2004,
 1er mai 2009 (RO 2009 2577), le ch. II al. 2 de l’O du DEFR du 18 nov. 2009
 (RO 2009 6337), le ch. II de l’O du DEFR du 25 mai 2011 (RO 2011 2369), le ch. III de
 l’O du DEFR du 1er déc. 2011 (RO 2011 5975), le ch. I de l’O du DEFR du 23 mai 2012,
-(RO 2012 3427), le ch. III al. 1 de l’O du DEFR du 31 oct. 2012 (RO 2012 6357)
-et le ch. I de l’O du DEFR du 12 février 2013, en vigueur depuis le 1er mars 2013
-(RO 2013 575).
+(RO 2012 3427), le ch. III al. 1 de l’O du DEFR du 31 oct. 2012 (RO 2012 6357), le ch. I
+de l’O du DEFR du 12 février 2013 (RO 2013 575) et le ch. I de l’O du DEFR du 15 mai
+2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1731).
 
 35
 
@@ -2676,7 +2681,7 @@ Autorité délivrant le certificat de contrôle: comme au ch. 5.
 
 7.
 
-Admission valable jusqu’au 30 juin 2013.
+Admission valable jusqu’au 31 décembre 2018.
 
 Costa Rica
 
@@ -2722,7 +2727,7 @@ Ganadería.
 
 7.
 
-Admission valable jusqu’au 30 juin 2013.
+Admission valable jusqu’au 31 décembre 2018.
 
 Etats membres de l’UE
 
@@ -2737,22 +2742,25 @@ a. les produits agricoles végétaux non transformés, les animaux de rente et
 les produits d’origine animale non transformés au sens de l’art. 1, al. 1,
 let. a, de l’ordonnance sur l’agriculture biologique, à l’exception des
 lapins et de leurs produits dérivés non transformés,
-b. les produits agricoles transformés, d’origine végétale et animale, destinés à l’alimentation humaine au sens de l’art. 1, al. 1, let. b, de l’ordonnance sur l’agriculture biologique, à l’exception des produits dont les
-composants, issus d’un mode de production écologique, comportent des
-dérivés de lapins, manufacturés dans l’UE;
+b. les produits agricoles transformés, d’origine végétale et animale, destinés à l’alimentation humaine au sens de l’art. 1, al. 1, let. b de l’ordonnance sur l’agriculture biologique, à l’exception des produits dont les
+composants, issus d’un mode de production écologique, comprennent
+des dérivés de lapins, manufacturés dans l’UE;
 
 2.
 
-Provenance: les produits visés au point 1, let. a, et les composants, issus
-d’un mode de production écologique, des produits visés au point 1, let. b,
-doivent provenir de l’UE ou y avoir été importés:
-a. de Suisse, ou
+Provenance: les produits visés au ch. 1, let. a, et les composants, issus d’un
+mode de production écologique, des produits visés au ch. 1, let. b, doivent
+provenir de l’UE ou y avoir été importés:
+a. de Suisse; ou
 b. d’un pays tiers reconnu en vertu des art. 33, al. 2, 38, let. d, et 40 du
 règlement (CE) no 834/200766, en relation avec l’annexe III du règlement (CE) no 1235/200867, dans la mesure où cette reconnaissance est
-applicable au produit concerné, ou
-c. d’un pays tiers, dans la mesure où un pays membre de l’UE a autorisé la
-commercialisation du produit concerné en application de l’art. 19 du
-règlement (CE) no 1235/2008 de la Commission.
+applicable au produit concerné; ou
+c. d’un pays tiers, les produits doivent avoir été certifiés par une autorité
+ou un organisme de contrôle reconnus comme équivalents par l’UE en
+application de l’art. 33, al. 3, du règlement (CE) n° 834/2007, en relation avec l’annexe IV du règlement (CE) n° 1235/2008, et cette reconnaissance doit être applicable à la catégorie de produits et au rayon
+géographique de validité concernés; ou
+d. d’un pays tiers, dans la mesure où un pays membre de l’UE a autorisé la
+commercialisation du produit concerné en application de l’art. 19 du règlement (CE) n° 1235/2008 de la commission.
 
 3.
 
@@ -2762,20 +2770,6 @@ Prescriptions de production: Règlement (CEE) no 834/2007 du Conseil du
 4.
 
 Autorité compétente: European Commission, Agriculture Directorate-General, Unit B3
-
-5.
-
-Organismes de certification:
-services ou autorités de contrôle prévus à l’art. 27 du règlement (CEE)
-no 834/2007.
-
-6.
-
-Certificat de contrôle: Aucun certificat de contrôle n’est requis.
-
-7.
-
-Admission valable jusqu’au 30 juin 2013.
 
 R (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production
 biologique et à l’étiquetage des produits biologiques et abrogeant le R (CEE)
@@ -2791,20 +2785,32 @@ biologiques en provenance des pays tiers, JO L 334 du 12.12.2008, p. 25.
 
 Agriculture
 
+5.
+
+Organismes de certification:
+services ou autorités de contrôle prévus à l’art. 27 du règlement (CEE)
+no 834/2007.
+
+6.
+
+Certificat de contrôle: Aucun certificat de contrôle n’est requis.
+
+7.
+
+Admission valable jusqu’au 31 décembre 2018.
+
 Inde
 
 38
 
 1.
 
-Produits: produits végétaux et denrées alimentaires qui contiennent pour
-l’essentiel lesdits produits, selon l’art. 1 de l’ordonnance sur l’agriculture
-biologique.
+Produits: produits agricoles végétaux non transformés au sens de l’art. 1,
+al. 1, let. a, de l’ordonnance sur l’agriculture biologique.
 
 2.
 
-Provenance: les produits végétaux ainsi que les composants, issus de l’agriculture biologique, des denrées alimentaires qui contiennent pour l’essentiel
-des produits végétaux doivent avoir été produits en Inde.
+Provenance: les produits visés au ch. 1 ont été cultivés en Inde.
 
 3.
 
@@ -2848,13 +2854,13 @@ www.organicuttarakhand.org/products_certification.htm
 
 Autorité délivrant le certificat de contrôle: comme au ch. 5.
 
-7.
-
-Admission valable jusqu’au 30 juin 2014.
-
 Agriculture biologique. O du DEFR
 
+7.
+
 910.181
+
+Admission valable jusqu’au 31 décembre 2014.
 
 Israël
 1.
@@ -2899,7 +2905,7 @@ Autorité délivrant le certificat de contrôle: comme au ch. 5.
 
 7.
 
-Admission valable jusqu’au 30 juin 2013.
+Admission valable jusqu’au 31 décembre 2018.
 
 Japon
 1.
@@ -2911,9 +2917,24 @@ b. produits agricoles transformés destinés à l’alimentation humaine, compos
 
 2.
 
-Origine: les produits visés au ch. 1, let. a, et les ingrédients obtenus selon le
-mode de production biologique entrant dans la composition des produits
-visés au ch. 1, let. b, qui ont été cultivés au Japon.
+Provenance: les produits visés au ch. 1, let. a, et les ingrédients obtenus
+selon le mode de production biologique entrant dans la composition des
+produits visés au ch. 1, let. b, qui ont été produits au Japon ou y ont été
+importés:
+a. de Suisse; ou
+
+39
+
+910.181
+b.
+
+40
+
+Agriculture
+
+d’un pays tiers dont le Japon a reconnu que les produits avaient été
+obtenus et contrôlés dans ce pays tiers selon des règles équivalentes à
+celles prévues par la législation japonaise.
 
 3.
 
@@ -2921,14 +2942,6 @@ Prescriptions de production: Japanese Agricultural Standard for Organic
 Plants (Notification No. 1605 du MAFF du 27 octobre, 2005) et Japanese
 Agricultural Standard for Organic Processed Foods (Notification No. 1606
 du MAFF du 27 octobre 27, 2005).
-
-39
-
-910.181
-
-40
-
-Agriculture
 
 4.
 
@@ -2969,19 +2982,24 @@ http://jona-japan.org/organic
 – OCIA Japan, www.ocia-jp.com
 – Ooita Prefecture Organic Agricultural Research Center,
 www.d-b.ne.jp/oitayuki
-– Organic Certification Association, www.yuukinin.jimdo.com
-– Organic Certification Organization Co. Ltd, www.oco45.net
-– Organic Farming Promotion Association, www3.ocn.ne.jp/~yusuikyo
-– Overseas Merchandise Inspection Co. Ltd.,
-www.omicnet.com/index.html.en
-– SGS Japan Incorporation., www.jp.sgs.com/ja/home_jp_v2.htm
 
 910.181
 
 Agriculture biologique. O du DEFR
 
 –
+–
+–
+–
+–
+–
 
+Organic Certification Association, www.yuukinin.jimdo.com
+Organic Certification Organization Co. Ltd, www.oco45.net
+Organic Farming Promotion Association, www3.ocn.ne.jp/~yusuikyo
+Overseas Merchandise Inspection Co. Ltd.,
+www.omicnet.com/index.html.en
+SGS Japan Incorporation., www.jp.sgs.com/ja/home_jp_v2.htm
 Tokushima Organic Certified Association,
 www.tokukaigi.or.jp/yuuki/
 
@@ -2991,7 +3009,7 @@ Autorité délivrant le certificat de contrôle: comme au ch. 5.
 
 7.
 
-Admission valable jusqu’au 30 juin 2013.
+Admission valable jusqu’au 31 décembre 2016.
 
 Canada
 1.
@@ -3033,11 +3051,6 @@ www.certifiedorganic.bc.ca
 – International Certification Services Incorporated (ICS), www.icsintl.com
 – LETIS S.A., www.letis.com.ar
 – Oregon Tilth Incorporated (OTCO), http://tilth.org
-– Organic Certifiers, www.organiccertifiers.com
-– Organic Crop Improvement Association (OCIA), www.ocia.org/
-– Organic Producers Association of Manitoba Co-operative Incorporated
-(OPAM), www.opam-mb.com
-– Pacific Agricultural Certification Society (PACS), www.pacscertifiedorganic.ca
 
 Canadian
 
@@ -3058,15 +3071,24 @@ Agriculture
 –
 –
 –
-–
-–
 
+Organic Certifiers, www.organiccertifiers.com
+Organic Crop Improvement Association (OCIA), www.ocia.org/
+Organic Producers Association of Manitoba Co-operative Incorporated
+(OPAM), www.opam-mb.com
+Pacific Agricultural Certification Society (PACS), www.pacscertifiedorganic.ca
 Pro-Cert Organic Systems Ltd (Pro-Cert), www.ocpro.ca/
 Quality Assurance International Incorporated (QAI), www.qai-inc.com
 Quality Certification Services (QCS), www.qcsinfo.org
 Organisme de Certification Québec Vrai (OCQV), www.quebecvrai.org
 SAI Global Certification Services Limited, www.saiglobal.co
 
+–
+–
+–
+–
+–
+–
 6.
 
 Autorité délivrant le certificat de contrôle: comme au ch. 5.
@@ -3096,8 +3118,8 @@ de leur transformation.
 
 Provenance: les produits visés au ch. 1, let. a, et les ingrédients biologiques
 des produits visés au ch. 1, let. b, doivent avoir été produits en NouvelleZélande ou importés en Nouvelle-Zélande :
-a. de Suisse,
-b. d’un pays tiers reconnu conformément à la présente annexe, ou
+a. de Suisse;
+b. d’un pays tiers reconnu conformément à la présente annexe; ou
 c. d’un pays tiers dont les prescriptions relatives à la production et au
 contrôle ont été reconnues équivalentes à celles du programme MPI
 «Official Organic Assurance Programme» sur la base des garanties et
@@ -3111,6 +3133,10 @@ entrant à leur tour dans la composition des produits de la catégorie définie 
 Prescriptions de production: MPI Official Organic Assurance Programme
 Technical Rules for Organic Production
 
+Agriculture biologique. O du DEFR
+
+910.181
+
 4.
 
 Autorité compétente: New Zealand Ministry for Primary Industries (MPI),
@@ -3122,17 +3148,13 @@ Organismes de certification:
 – AsureQuality Limited, www.organiccertification.co.nz
 – BioGro New Zealand, www.biogro.co.nz
 
-Agriculture biologique. O du DEFR
-
 6.
 
 Autorité délivrant le certificat de contrôle: comme au ch. 4.
 
 7.
 
-Admission valable jusqu’au 30 juin 2013.
-
-910.181
+Admission valable jusqu’au 31 décembre 2018.
 
 Tunisie
 1.
@@ -3176,7 +3198,7 @@ Autorité délivrant le certificat de contrôle: comme au ch. 5.
 
 7.
 
-Admission valable jusqu’au 30 juin 2013.
+Admission valable jusqu’au 31 décembre 2014.
 
 43
 
@@ -3919,6 +3941,7 @@ les produits à base de iode pour la désinfection des trayons
 
 les produits détergents et désinfectants destinés aux installations de traite
 mentionnés dans la liste des produits biocides pour machines à traire76.
+
 Introduite par le ch. II de l’O du DEFR du 23 août 2000 (RO 2000 2508). Mise à jour
 selon le ch. II al. 1 de l’O du DEFR du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5863).
