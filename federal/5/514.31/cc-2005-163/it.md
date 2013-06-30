@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordinanza del 23 febbraio 2005 concernente i veicoli della Confederazione e i loro conducenti (OVCC)"
 short: "OVCC"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20120101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i loro conducenti
 514.31
 
 (OVCC)
-del 23 febbraio 2005 (Stato 1° gennaio 2012)
+del 23 febbraio 2005 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge federale del 21 marzo 19971 sull’organizzazione
@@ -74,11 +74,12 @@ RS 510.10
 
 Equipaggiamento
 
-2 L’acquisizione, la manutenzione, la messa fuori servizio e l’utilizzazione di veicoli
+2 L’acquisizione e la messa fuori servizio di veicoli militari sono rette dall’ordinanza
 
-militari sono rette dall’ordinanza del 25 aprile 1986 5 concernente l’acquisto di
-materiale dell’esercito e dall’ordinanza dell’11 febbraio 2004 6 sulla circolazione
-stradale militare (OCSM).
+del 6 dicembre 20075 sul materiale dell’esercito.6
+3 L’utilizzazione per scopi militari e la manutenzione di veicoli militari sono rette
+
+dall’ordinanza dell’11 febbraio 20047 sulla circolazione stradale militare (OCSM).8
 Art. 2
 
 Campo d’applicazione
@@ -93,7 +94,7 @@ dell’articolo 2 capoversi 1 a 3 della legge del 21 marzo 1997 sull’organizza
 b.
 
 Servizi del Parlamento ai sensi dell’articolo 64 della legge del 13 dicembre
-20027 sul Parlamento;
+20029 sul Parlamento;
 
 c.
 
@@ -107,16 +108,26 @@ tribunali della Confederazione.
 
 a.
 
-al personale militare cui è assegnato un veicolo di servizio personale;
+ai conducenti impiegati in servizio militare o per attività militari fuori del
+servizio;
 
 b.
+
+al personale militare e agli insegnanti specialisti che nell’ambito della loro
+attività professionale conducono veicoli militari;
+
+c.
+
+al personale militare cui è assegnato un veicolo di servizio personale;
+
+d.
 
 ai veicoli del Dipartimento federale degli affari esteri immatricolati all’estero
 e ivi impiegati nonché ai loro conducenti;
 
-c.
+e.
 
-nel settore dei Politecnici federali.
+nel settore dei Politecnici federali.10
 
 Art. 3
 
@@ -128,6 +139,8 @@ S’intende:
 6
 7
 8
+9
+10
 
 2
 
@@ -142,11 +155,21 @@ per veicoli dell’amministrazione, i veicoli acquisiti per i servizi di cui
 all’articolo 2 capoverso 1 e per i loro impiegati o che vengono messi a loro
 disposizione;
 
-c.
+RS 514.20
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+RS 510.710
+Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
+RS 171.10
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
 
-per veicoli militari, i veicoli che vengono acquistati, noleggiati, prestati o
-requisiti a favore dell’esercito (art. 4 cpv. a OCSM8);
+Veicoli della Confederazione e loro conducenti
 
+514.31
+
+c.11 per veicoli militari, i veicoli che sono acquistati, noleggiati, presi in leasing,
+prestati o requisiti a favore dell’esercito (art. 4 lett. a OCSM12);
 d.
 
 per veicoli di rappresentanza, i veicoli della Confederazione impiegati per il
@@ -157,17 +180,7 @@ e.
 per impiegati federali, le persone legate alla Confederazione da un rapporto di
 lavoro in virtù di un contratto a tempo determinato o indeterminato.
 
-[RU 1986 910. RU 2007 6801 art. 35 lett. a, 2008 547]. Vedi ora: l’O del 6 dic. 2007 sul
-materiale dell’esercito (RS 514.20).
-RS 510.710
-RS 171.10
-RS 510.710
-
-Veicoli della Confederazione e loro conducenti
-
 Art. 4
-
-514.31
 
 Abbreviazioni
 
@@ -186,11 +199,9 @@ BLEs
 
 Base logistica dell’esercito;
 
-c.
+c.13
 
-AFF
-
-Amministrazione federale delle finanze;
+...
 
 d.
 
@@ -204,14 +215,14 @@ a.
 
 ADR
 
-Accordo europeo del 30 settembre 19579 relativo al trasporto
+Accordo europeo del 30 settembre 195714 relativo al trasporto
 internazionale su strada delle merci pericolose;
 
 b.
 
 OIMC
 
-Ordinanza dell’8 dicembre 1997 10 concernente l’impiego di
+Ordinanza dell’8 dicembre 1997 15 concernente l’impiego di
 mezzi militari a favore di attività civili e attività fuori del
 servizio;
 
@@ -229,6 +240,12 @@ Per i viaggi di servizio e i trasporti, ci si deve basare anzitutto su considera
 ecologia ed economia. Pertanto, si applica il seguente ordine di priorità:
 1.
 
+11
+12
+13
+14
+15
+
 utilizzazione dei mezzi pubblici di trasporto;
 
 2.
@@ -244,7 +261,19 @@ ricorso a veicoli in prestito e a noleggio;
 per distanze fino a 150 chilometri all’incirca, utilizzazione dei veicoli privati
 degli impiegati, se non dovessero essere disponibili veicoli del servizio interessato.
 
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+RS 510.710
+Abrogata dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1871).
+RS 0.741.621
+RS 513.74
+
+3
+
+514.31
 Art. 6
+
+Equipaggiamento
 
 Cura del parco veicoli
 
@@ -259,27 +288,13 @@ Consegna di veicoli dell’amministrazione
 1 I servizi di cui all’articolo 2 capoverso 1 sono competenti per la consegna dei veicoli
 
 ai propri impiegati.
-
-9
-10
-
-RS 0.741.621
-RS 513.74
-
-3
-
-514.31
-
-Equipaggiamento
-
 2 Essi rendono attenti i conducenti agli obblighi che incombono loro in base alla
 
 presente ordinanza ed emanano istruzioni per l’impiego dei loro veicoli.
 3 In casi eccezionali e per giustificati motivi, i veicoli dell’amministrazione possono
 
-essere affidati a terzi, a condizione che l’AFF acconsenta alla consegna, che esista un
-contratto scritto e che intercorra un nesso oggettivo con l’adempimento di compiti
-della Confederazione.
+essere affidati a terzi, a condizione che esista un contratto scritto e che intercorra un
+nesso oggettivo con l’adempimento di compiti della Confederazione.16
 4 L’attribuzione di veicoli di servizio personali è retta dalla normativa applicabile al
 personale federale.
 
@@ -289,25 +304,45 @@ Consegna di veicoli militari
 
 1 La BLEs può consegnare veicoli militari ai servizi di cui all’articolo 2 capoverso 1 e
 
-a terzi. Se i veicoli devono essere attribuiti per oltre un mese, è necessario il consenso
-dell’AFF.
-2 La BLEs, d’intesa con l’AFF, emana istruzioni sulla consegna di veicoli militari.
+a terzi, a condizione che i veicoli e le loro installazioni siano conformi alle prescrizioni e alle esigenze tecniche per i veicoli civili. Queste condizioni non si applicano
+alla consegna alle unità amministrative dell’Aggruppamento Difesa e ad armasuisse.17
+2 Se i veicoli militari vengono consegnati a servizi esterni all’Aggruppamento Difesa
+
+e ad armasuisse per una durata superiore ai 30 giorni, tali servizi devono munirli di
+targhe civili.18
 3 La consegna di veicoli da combattimento e di sistemi a contenuto sensibile o
 
 classificato dev’essere autorizzata dal capo dell’esercito.
-Art. 9
 
-Licenza di condurre
+16
+17
+18
 
-1 La guida dei veicoli della Confederazione è affidata soltanto a persone titolari di una
+4
 
-licenza di condurre o di allievo conducente svizzera corrispondente.
-2 Per trasportare merci pericolose a bordo di veicoli della Confederazione bisogna
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
 
-possedere un certificato ADR dell’UCNEs.
-3 Per guidare veicoli blindati ruotati e cingolati sulle strade pubbliche bisogna pos-
+Veicoli della Confederazione e loro conducenti
 
-sedere la licenza di condurre civile della categoria corrispondente.
+Art. 919
+
+514.31
+
+Trasporto di merci pericolose
+
+1 Per trasportare merci pericolose a bordo di veicoli della Confederazione oltre il
+
+limite libero secondo il paragrafo 1.1.3.6 ADR20 bisogna possedere un certificato di
+formazione del conducente ADR valido.
+2 Per trasportare merci pericolose a bordo di veicoli della Confederazione sotto tale
+
+limite libero è sufficiente un’istruzione secondo il capitolo 1.3 e la sezione 8.2.3
+ADR.
 Art. 10
 
 Controllo della sicurezza
@@ -322,21 +357,13 @@ Passeggeri
 
 sportare terze persone, salvo nei casi previsti al capoverso 2 della presente disposizione.
 2 È permesso trasportare terze persone se la cosa è direttamente legata allo scopo del
-viaggio di servizio, e così pure in caso d’urgenza, per prestare soccorso o nel quadro
-di impieghi della truppa autorizzati conformemente all’OIMC11. Per trasportare terze
-persone ad altri fini è necessario il consenso dell’UCNEs.
+viaggio di servizio, e così pure in caso d’urgenza, per prestare soccorso o in occasione
+di giornate informative. Per trasportare terze persone ad altri fini è necessario il
+consenso dell’UCNEs.21
+3 Il trasporto di persone è vietato se i veicoli e le loro installazioni non sono conformi
 
-11
-
-4
-
-RS 513.74
-
-Veicoli della Confederazione e loro conducenti
-
+alle prescrizioni e alle esigenze tecniche per i veicoli civili.22
 Art. 12
-
-514.31
 
 Controllo delle corse
 
@@ -346,33 +373,49 @@ il numero di chilometri percorsi.
 2 Al momento della riconsegna del veicolo, i difetti riscontrati durante il viaggio
 
 devono essere annunciati alla persona responsabile ai sensi dell’articolo 6.
-3 Il controllo delle corse dev’essere chiuso una volta l’anno. Nella circostanza occorre
+3 ...23
 
-calcolare il consumo medio di carburante ogni 100 chilometri.
 Art. 13
 
 Carburante
 
 1 Il carburante per i veicoli della Confederazione è fornito dai distributori figuranti
 
-nell’elenco dei distributori di carburanti della Confederazione allestito dalla BLEs.
+nell’elenco dei distributori di carburante della Confederazione allestito dalla BLEs o
+
+19
+20
+21
+22
+23
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+RS 0.741.621
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
+Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1871).
+
+5
+
+514.31
+
+Equipaggiamento
+
+dai distributori di carburante civili che hanno concluso un contratto con la Confederazione (distributori di carburante convenzionati).24
 2 La fornitura di carburante si effettua utilizzando ogni volta la tessera per il riforni-
 
 mento di carburante rilasciata dalla Confederazione (BEBECO-CARD).
 3 Se il rifornimento di carburante non può essere effettuato presso un distributore di
 
-carburante della Confederazione, il rimborso delle spese sostenute per il rifornimento
-presso stazioni di benzina civili può essere chiesto al rispettivo servizio ai sensi
-dell’articolo 2 capoverso 1. L’ammontare del rimborso sarà calcolato sulla base dei
-prezzi medi determinati dalla BLEs per i distributori della Confederazione.
+carburante della Confederazione né presso un distributore di carburante convenzionato, il rimborso delle spese sostenute per il rifornimento presso i distributori di
+carburante civili può essere chiesto al servizio interessato di cui all’articolo 2 capoverso 1. L’ammontare del rimborso sarà calcolato sulla base dei prezzi medi determinati dalla BLEs per i distributori della Confederazione.25
 4 Il servizio interessato secondo l’articolo 2 capoverso 1 rimborsa integralmente le
 
 spese sostenute per il rifornimento di carburante all’estero prendendo come base di
 calcolo il tasso di cambio applicato nel periodo di utilizzazione.
-5 I servizi di cui all’articolo 2 capoverso 1 sorvegliano il consumo di carburante e lo
-
-notificano annualmente all’AFF, con indicazione dei chilometri percorsi e dei giorni
-d’impiego.
+5 I servizi di cui all’articolo 2 capoverso 1 sorvegliano il consumo di carburante.26
 
 Sezione 3: Impiego di veicoli di rappresentanza
 Art. 14
@@ -400,11 +443,11 @@ relative istruzioni.
 veicoli di rappresentanza con autista a disposizione delle persone seguenti, estranee
 all’Amministrazione federale:
 
-5
+24
+25
+26
 
-514.31
-
-Equipaggiamento
+6
 
 a.
 
@@ -423,7 +466,18 @@ d.
 ex membri del Consiglio federale o membri delle direzioni degli uffici che
 agiscono su mandato del Consiglio federale;
 
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+
+Veicoli della Confederazione e loro conducenti
+
 e.
+
+514.31
 
 rappresentanti di Stati stranieri, organi direttivi di organizzazioni internazionali e ufficiali stranieri con rango di generale in visita ufficiale in Svizzera.
 
@@ -445,11 +499,15 @@ loro conducenti.
 
 impiegare come veicoli di rappresentanza anche veicoli di servizio dei capi dei
 Dipartimenti e del Cancelliere della Confederazione.
-3 Di norma, i conducenti di veicoli di rappresentanza vengono reclutati tra il personale
+3 Di regola, i conducenti di veicoli di rappresentanza sono reclutati tra il personale
 
-delle unità amministrative della Confederazione e delle formazioni dell’esercito.
-L’organo di coordinamento può anche far capo ad autisti esterni.
+delle unità amministrative della Confederazione. L’organo di coordinamento può
+anche far capo a conducenti esterni.27
 4 L’organo di coordinamento è responsabile della formazione dei conducenti.
+5 In linea di massima, il personale militare impiegato come conducente di veicoli di
+rappresentanza esegue i mandati di trasporto portando con sé l’arma di servizio.
+L’arma può essere utilizzata esclusivamente per legittima difesa o aiuto in caso di
+legittima difesa altrui. Sono fatte salve le restrizioni stabilite dall’organo di coordinamento.28
 
 Art. 16
 
@@ -474,12 +532,18 @@ accordi previsti nel contratto di tirocinio.
 3 Gli impiegati federali possono essere istruiti come conducenti a spese della Con-
 
 federazione solamente se esiste un’imperiosa necessità di servizio.
+27
+28
 
-6
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1871).
 
-Veicoli della Confederazione e loro conducenti
+7
 
 514.31
+
+Equipaggiamento
 
 4 Per gli impiegati che devono guidare veicoli della Confederazione per ragioni di
 
@@ -502,93 +566,103 @@ rapporto di lavoro che lo lega alla Confederazione è disdetto prima che siano t
 quattro anni dal momento in cui l’istruzione è terminata.
 
 Sezione 5: Incidenti della circolazione
-Art. 19
+Art. 1929
 
 Intervento della polizia
 
-1 La polizia dev’essere avvertita, oltre che nei casi previsti all’articolo 51 LCStr,
+La polizia dev’essere avvertita, oltre che nei casi previsti all’articolo 51 LCStr,
+quando in un incidente della circolazione o in un sinistro in cui sono coinvolti veicoli
+della Confederazione:
+a.
 
-quando l’ammontare dei danni causati alla Confederazione o a terzi da un incidente
-della circolazione o un sinistro in cui sono coinvolti veicoli della Confederazione è
-superiore a 5000 franchi.
-2 La polizia dev’essere avvertita anche quando i fatti sono poco chiari oppure sono
+l’ammontare del danno è superiore a 5000 franchi; o
 
-contestati.
-Art. 20
+b.
+
+i fatti sono poco chiari oppure sono contestati.
+
+Art. 2030
 
 Notifica d’incidente e avviso di sinistro
 
-1 Gli incidenti della circolazione e i sinistri devono essere notificati entro cinque
+1 Gli incidenti della circolazione e i sinistri devono essere sempre notificati al supe-
 
-giorni:
+riore.
+2 Il superiore inoltra le notifiche concernenti gli incidenti della circolazione e i sinistri
+
+causati o subiti da veicoli della Confederazione e da veicoli privati utilizzati per
+ragioni di servizio, se:
+
+29
+30
+
+8
+
 a.
 
-alla Segreteria generale del DDPS (Centro danni);
+l’ammontare del danno è stimato a oltre 1000 franchi nel caso di veicoli
+ruotati o a oltre 2000 franchi nel caso di veicoli cingolati;
 
 b.
 
-al competente giudice istruttore militare se sono coinvolte persone sottoposte
-al diritto penale militare ed è stata ordinata l’assunzione preliminare delle
-prove o l’istruzione preparatoria.
+si presume negligenza grave o intenzionalità; o
 
-2 La notifica dev’essere effettuata utilizzando il formulario «Notifica di inciden-
+c.
 
-te/avviso di danno». Il formulario dev’essere inoltrato anche in caso di accertamento
-dei fatti da parte della polizia o di intervento di un giudice istruttore.
-3 Se la riparazione con ogni probabilità non costerà più di 1000 franchi trattandosi di
+un danno è stato causato da terzi.
 
-veicoli ruotati, e di 2000 franchi trattandosi di veicoli cingolati, i danni subiti da
-veicoli della Confederazione e veicoli privati utilizzati per ragioni di servizio devono
-essere notificati soltanto:
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
 
-7
+Veicoli della Confederazione e loro conducenti
 
 514.31
 
-Equipaggiamento
+3 Il superiore inoltra la notifica entro cinque giorni mediante il modulo «Notifica
 
+d’incidente/notifica di danno per autoveicoli della Confederazione»:
 a.
 
-in caso di grave negligenza o di dolo;
+al Centro danni DDPS;
 
 b.
 
-se i danni sono stati causati da terzi.
+al giudice istruttore militare competente se sono coinvolte persone sottoposte
+al diritto penale militare ed è stata ordinata l’assunzione preliminare delle
+prove o l’istruzione preparatoria.
 
-4 Se si tratta di veicoli privati utilizzati per ragioni di servizio, il conducente, oltre a
+4 In caso di utilizzo di veicoli privati per ragioni di servizio, il conducente deve inoltre
 
-procedere alla notifica d’incidente/all’avviso di danno, deve anche informare la
-propria assicurazione di responsabilità civile veicoli a motore.
+informare l’assicurazione dei veicoli a motore privata.
 Art. 21
 
 Liquidazione dei sinistri
 
-1 La liquidazione dei danni avviene esclusivamente per il tramite della Segreteria
+1 La liquidazione dei sinistri avviene per il tramite del Centro danni DDPS. Se si tratta
 
-generale del DDPS (Centro danni), tranne per i veicoli a noleggio e i veicoli privati.
-Sono fatte salve le regolamentazioni contrattuali convenute con le assicurazioni. Se si
-tratta di veicoli privati di cui è stato autorizzato l’impiego per ragioni di servizio, la
-Segreteria generale del DDPS (Centro danni) dev’essere coinvolta nella liquidazione
-del sinistro.
-2 La Segreteria generale del DDPS (Centro danni) decide in prima sede in merito alle
+di veicoli privati di cui è stato autorizzato l’impiego per ragioni di servizio, la liquidazione del sinistro avviene in primo luogo per il tramite dell’assicurazione dei
+veicoli a motore privata.31
+2 Il Centro danni DDPS decide in prima sede in merito alle azioni di rivalsa nei
 
-azioni di rivalsa nei confronti di impiegati della Confederazione e alla loro partecipazione alle spese per i sinistri in cui sono coinvolti veicoli della Confederazione. ...12
+confronti di impiegati della Confederazione e alla loro partecipazione alle spese per i
+sinistri in cui sono coinvolti veicoli della Confederazione.32
 3 Ai
 
 conducenti di veicoli della Confederazione non è consentito firmare alcun
 riconoscimento di colpa.
-Art. 22
+Art. 2233
 
 Riparazione
 
-I veicoli accidentati possono essere riparati soltanto con il benestare della Segreteria
-generale del DDPS (Centro danni), salvo diversa disposizione degli organi inquirenti
-o dell’UCNEs.
+I veicoli accidentati possono essere riparati soltanto con il benestare del Centro danni
+DDPS, salvo diversa disposizione degli organi inquirenti o dell’UCNEs.
 
 Sezione 6:
 Acquisizione, ammissione alla circolazione e manutenzione
 dei veicoli della Confederazione
-Art. 2313
+Art. 2334
 
 Acquisizione di veicoli dell’amministrazione
 
@@ -596,34 +670,37 @@ Acquisizione di veicoli dell’amministrazione
 
 cui hanno bisogno presso armasuisse. I costi d’acquisizione vanno a carico dei crediti
 dei servizi interessati.
-2 Occorre dare la preferenza al noleggio o al leasing, piuttosto che all’acquisto di
 
-veicoli, se tali modalità d’acquisizione risultano più convenienti dal profilo economico ed ecologico.
+31
+32
+33
+34
 
-12
-
-13
-
-8
-
-Per. abrogato dal n. II 39 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze
-del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
 Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007
 (RU 2006 793).
 
-Veicoli della Confederazione e loro conducenti
+9
 
 514.31
 
+Equipaggiamento
+
+2 Occorre dare la preferenza al noleggio o al leasing, piuttosto che all’acquisto di
+
+veicoli, se tali modalità d’acquisizione risultano più convenienti dal profilo economico ed ecologico.
 3 La scelta dei veicoli dev’essere fondata su principi economici ed ecologici, e in
 
-particolare sul principio di efficienza energetica. Non è permessa l’acquisizione di
-veicoli classificati dall’etichetta Energia nelle classi E, F e G (Appendice 3.6 dell’O
-del 7 dic. 199814 sull’energia).
+particolare sul principio di efficienza energetica. I servizi di cui all’articolo 2 capoverso 1 devono motivare l’ordinazione di veicoli delle categorie di efficienza energetica C e D. Non è permessa l’acquisizione di veicoli delle categorie di efficienza
+energetica E, F e G (Appendice 3.6 dell’O del 7 dic. 199835 sull’energia). Le Segreterie generali dei servizi di cui all’articolo 2 capoverso 1 decidono in merito a eccezioni.36
 4 L’acquisizione di veicoli di servizio personali è retta dall’articolo 71 dell’ordinanza
 
-del 3 luglio 200115 sul personale federale.
+del 3 luglio 200137 sul personale federale.
 Art. 24
 
 Immatricolazione ed esame dei veicoli dell’amministrazione
@@ -643,7 +720,8 @@ provvede direttamente a tutte le mutazioni successive presso l’autorità canto
 immatricolazione.
 4 Le spese per la prima messa in circolazione e per tutte le mutazioni successive
 
-effettuate presso le competenti autorità cantonali sono a carico del servizio interessato.
+effettuate presso le competenti autorità cantonali sono a carico del servizio interessato
+di cui all’articolo 2 capoverso 1.38
 5 L’esame singolo preliminare alla prima messa in circolazione nonché gli esami
 
 periodici ed eccezionali dei veicoli dell’amministrazione immatricolati nei Cantoni
@@ -656,28 +734,34 @@ Manutenzione dei veicoli dell’amministrazione
 
 veicoli dell’amministrazione che hanno in dotazione. Incaricano i concessionari
 ufficiali di tutti i lavori di manutenzione. I crediti corrispondenti devono essere iscritti
-nel preventivo del servizio interessato.16
+nel preventivo del servizio interessato.39
+35
+36
+37
+38
+39
+
+10
+
+RS 730.01
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+RS 172.220.111.3
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007
+(RU 2006 793).
+
+Veicoli della Confederazione e loro conducenti
+
+514.31
+
 2 In linea di massima, gli esercizi logistici della BLEs non forniscono prestazioni ai
 
 servizi civili di cui all’articolo 2 capoverso 1; tuttavia, possono concedere delle
 eccezioni in presenza di giustificati motivi oppure per veicoli equipaggiati con
 strumenti sensibili o classificati.
-
-14
-15
-16
-
-RS 730.01
-RS 172.220.111.3
-Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007
-(RU 2006 793).
-
-9
-
-514.31
-Art. 2617
-
-Equipaggiamento
+Art. 2640
 
 Messa fuori servizio di veicoli dell’amministrazione
 
@@ -687,7 +771,7 @@ vizio.
 2 Essi realizzano i veicoli messi fuori servizio secondo i criteri e le tariffe usuali di
 
 mercato.
-Art. 2718
+Art. 2741
 
 Messa in circolazione di motocicli
 
@@ -699,8 +783,8 @@ Veicoli militari
 
 1 L’UCNEs immatricola i veicoli militari nonché i veicoli del Corpo delle guardie di
 
-confine, delle autorità inquirenti doganali e di armasuisse con targhe di controllo
-militari.
+confine, delle autorità inquirenti doganali, del Servizio delle attività informative della
+Confederazione e di armasuisse con targhe di controllo militari.42
 2 La BLEs provvede al collaudo di veicoli immatricolati con targhe di controllo
 
 militari ed emana le relative necessarie istruzioni.
@@ -720,28 +804,39 @@ Art. 30
 Abrogazione e modifica del diritto previgente
 
 L’abrogazione e la modifica del diritto previgente sono regolate nell’appendice.
-Art. 31
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 15 marzo 200519.
-
-17
-18
-19
-
-10
+40
+41
+42
 
 Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007
 (RU 2006 793).
 Nuovo testo giusta il n. I dell'O del 12 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4923).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1871).
+
+11
+
+514.31
+Art. 31
+
+Equipaggiamento
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 15 marzo 200543.
+
+43
+
+12
+
 RU 2005 1635
 
 Veicoli della Confederazione e loro conducenti
 
 514.31
-Appendice20
+Appendice44
 (art. 30)
 
 Abrogazione e modifica del diritto previgente
@@ -749,43 +844,43 @@ I
 Sono abrogati:
 1.
 
-l’ordinanza del 31 marzo 1971 21 concernente gli autoveicoli della Confederazione e i loro conducenti (OACC);
+l’ordinanza del 31 marzo 1971 45 concernente gli autoveicoli della Confederazione e i loro conducenti (OACC);
 
 2.
 
-l’ordinanza del 5 dicembre 197822 concernente gli autoveicoli del Servizio di
+l’ordinanza del 5 dicembre 197846 concernente gli autoveicoli del Servizio di
 sicurezza dell’esercito e i loro conducenti;
 
 3.
 
-l’ordinanza del 21 novembre 1990 23 concernente l’impiego di veicoli di
+l’ordinanza del 21 novembre 1990 47 concernente l’impiego di veicoli di
 noleggio e di rappresentanza da parte di agenti della Confederazione;
 
 4.
 
-l’ordinanza del 20 dicembre 197824 concernente la concessione di sussidi per
+l’ordinanza del 20 dicembre 197848 concernente la concessione di sussidi per
 i veicoli a motore utilizzabili dall’esercito;
 
 5.
 
-il decreto del Consiglio federale del 29 novembre 194925 che regola la consegna di autoveicoli di servizio;
+il decreto del Consiglio federale del 29 novembre 194949 che regola la consegna di autoveicoli di servizio;
 
 6.
 
-l’ordinanza del Dipartimento militare federale del 16 gennaio 196726 concernente la consegna di autoveicoli di servizio.
+l’ordinanza del Dipartimento militare federale del 16 gennaio 196750 concernente la consegna di autoveicoli di servizio.
 
 II
 Le ordinanze in appresso sono modificate come segue:
-...27
+...51
 
-20
-21
-22
-23
-24
-25
-26
-27
+44
+45
+46
+47
+48
+49
+50
+51
 
 RU 2005 1587
 [RU 1971 399, 1983 627 art. 88 n. 2, 1985 907, 1989 937, 1990 1838 art. 8,
@@ -797,10 +892,10 @@ RU 2005 1587
 [RU 1967 88]
 Le mod. possono essere consultate alla RU 2005 1167.
 
-11
+13
 
 514.31
 
-12
+14
 
 Equipaggiamento

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)"
 short: "OVCC"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20120101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les véhicules automobiles de la Confédération
 et leurs conducteurs
 (OVCC)
-du 23 février 2005 (Etat le 1er janvier 2012)
+du 23 février 2005 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -74,9 +74,14 @@ RS 510.10
 
 Equipement
 
-2 L’acquisition, l’entretien, la mise hors service et l’utilisation de véhicules militaires sont régis par l’ordonnance du 25 avril 1986 concernant l’acquisition de matériel
-d’armée5 et l’ordonnance du 11 février 2004 sur la circulation militaire (OCM)6.
+2 L’acquisition
 
+et la mise hors service de véhicules militaires sont régies par
+l’ordonnance du DDPS du 6 décembre 2007 sur le matériel de l’armée5.6
+
+3 L’utilisation militaire et la maintenance de véhicules militaires sont régies par
+
+l’ordonnance du 11 février 2004 sur la circulation militaire (OCM)7.8
 Art. 2
 
 Champ d’application
@@ -92,7 +97,7 @@ l’art. 2, al. 1 à 3, de la loi du 21 mars 1997 sur l’organisation du gouver
 b.
 
 les Services du Parlement selon l’art. 64 de la loi du 13 décembre 2002 sur
-le Parlement7;
+le Parlement9;
 
 c.
 
@@ -106,16 +111,26 @@ les tribunaux de la Confédération.
 
 a.
 
-au personnel militaire disposant de véhicules de service personnels;
+aux conducteurs qui sont engagés pendant le service militaire ou lors
+d’activités militaires hors du service;
 
 b.
+
+au personnel militaire et aux enseignants spécialisés, qui conduisent des
+véhicules militaires durant leurs activités professionnelles;
+
+c.
+
+au personnel militaire disposant de véhicules de service personnels;
+
+d.
 
 aux véhicules du Département fédéral des affaires étrangères immatriculés et
 engagés à l’étranger ainsi qu’à leurs conducteurs;
 
-c.
+e.
 
-au domaine des EPF.
+au domaine des EPF.10
 
 Art. 3
 
@@ -127,6 +142,8 @@ On entend par:
 6
 7
 8
+9
+10
 
 2
 
@@ -138,10 +155,22 @@ b.
 
 véhicules de l’administration: les véhicules acquis pour les services mentionnés à l’art. 2, al. 1, et pour leurs employés ou mis à leur disposition;
 
-c.
+RS 514.20
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+RS 510.710
+Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+RS 171.10
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
 
-véhicules militaires: les véhicules qui ont été achetés, loués, prêtés ou réquisitionnés pour l’armée (art 4, let. a, OCM8);
+Véhicules automobiles de la Confédération et leurs conducteurs
 
+514.31
+
+c.11 véhicules militaires: les véhicules qui ont été achetés, loués, pris en leasing,
+prêtés ou réquisitionnés pour l’armée (art. 4, let. a, OCM12);
 d.
 
 véhicules officiels: les véhicules de la Confédération qui sont utilisés pour le
@@ -151,17 +180,7 @@ e.
 
 employés de la Confédération: les personnes qui travaillent pour la Confédération sur la base d’un contrat de durée déterminée ou indéterminée.
 
-[RO 1986 910. RO 2007 6801 art. 35 let. a, 2008 547]. Voir actuellement l’O du DDPS
-du 6 déc. 2007 sur le matériel de l’armée (RS 514.20).
-RS 510.710
-RS 171.10
-RS 510.710
-
-Véhicules automobiles de la Confédération et leurs conducteurs
-
 Art. 4
-
-514.31
 
 Sigles
 
@@ -180,11 +199,9 @@ BLA
 
 pour la Base logistique de l’armée;
 
-c.
+c.13
 
-AFF
-
-pour l’Administration fédérale des finances;
+…
 
 d.
 
@@ -199,14 +216,14 @@ a.
 
 ADR
 
-pour l’accord européen du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route9;
+pour l’accord européen du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route14;
 
 b.
 
 OEMC
 
 pour l’ordonnance du 8 décembre 1997 réglant l’engagement
-de moyens militaires dans le cadre d’activités civiles et d’activités hors du service10;
+de moyens militaires dans le cadre d’activités civiles et d’activités hors du service15;
 
 c.
 
@@ -222,6 +239,13 @@ Ordre de priorité pour les voyages de service et les transports
 Les voyages de service et les transports doivent répondre en premier lieu à des
 principes écologiques et économiques. S’applique à cet effet l’ordre de priorité
 suivant:
+
+11
+12
+13
+14
+15
+
 1.
 
 utilisation de moyens de transport et de circulation publics;
@@ -239,24 +263,24 @@ utilisation de véhicules en prêt et de véhicules de location;
 pour des distances jusqu’à environ 150 km, utilisation des véhicules privés
 des employés pour autant qu’aucun véhicule du service concerné ne soit disponible.
 
-Art. 6
-
-Entretien de la flotte de véhicules
-
-Tout service cité à l’art. 2, al. 1, qui utilise des véhicules de la Confédération désigne
-une personne responsable de l’entretien de sa flotte de véhicules.
-
-9
-10
-
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+RS 510.710
+Abrogée par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1871).
 RS 0.741.621
 RS 513.74
 
 3
 
 514.31
+Art. 6
 
 Equipement
+
+Entretien de la flotte de véhicules
+
+Tout service cité à l’art. 2, al. 1, qui utilise des véhicules de la Confédération désigne
+une personne responsable de l’entretien de sa flotte de véhicules.
 
 Section 2
 
@@ -274,8 +298,8 @@ leurs employés.
 ordonnance et édictent les directives concernant l’utilisation des véhicules.
 3 Dans des cas exceptionnels et motivés, les véhicules de l’administration peuvent
 
-être remis à des tiers pour autant que l’AFF donne son accord, qu’il y ait un contrat
-écrit et qu’il existe un lien intrinsèque avec l’exécution des tâches de la Confédération.
+être remis à des tiers pour autant qu’il y ait un contrat écrit et qu’il existe un lien
+intrinsèque avec l’exécution des tâches de la Confédération.16
 4 L’attribution de véhicules de service personnels est régie par la législation sur le
 
 personnel de la Confédération.
@@ -285,26 +309,52 @@ Remise de véhicules militaires
 
 1 La BLA peut remettre des véhicules militaires aux services cités à l’art. 2, al. 1,
 
-ainsi qu’à des tiers. La remise de véhicules pour une période supérieure à un mois
-nécessite l’accord de l’AFF.
-2 La BLA édicte les directives concernant la remise de véhicules militaires en accord
-avec l’AFF.
+ainsi qu’à des tiers, dans la mesure où ces véhicules et leurs équipements satisfont
+aux prescriptions et aux exigences techniques en vigueur pour les véhicules civils.
+Ces conditions ne s’appliquent pas à la remise de véhicules à des unités administratives du Groupement Défense et d’armasuisse.17
+2 Si
+
+la remise à des services externes au Groupement Défense et à armasuisse
+dépasse 30 jours, lesdits services doivent munir les véhicules militaires de plaques
+de contrôle civiles.18
+
 3 La remise de véhicules de combat et de systèmes au contenu sensible ou classifié
 
 requiert l’autorisation préalable du chef de l’armée.
-Art. 9
+Art. 919
 
-Permis de conduire
+Transport de marchandises dangereuses
 
-1 Les véhicules de la Confédération sont conduits par des titulaires du permis de
+1 Un certificat de formation ADR valide est requis pour le transport, avec des véhi-
 
-conduire ou du permis d’élève conducteur suisses correspondants.
-2 Une attestation ADR de l’OCRNA est requise pour le transport de marchandises
+cules de la Confédération, de marchandises dangereuses au-delà de la limite libre
+selon la sous-section 1.1.3.6 ADR20.
+16
+17
+18
+19
+20
 
-dangereuses avec des véhicules de la Confédération.
-3 Le permis de conduire civil correspondant est requis pour la conduite de véhicules
+4
 
-blindés à roues ou à chenilles sur des routes publiques.
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+RS 0.741.621
+
+Véhicules automobiles de la Confédération et leurs conducteurs
+
+514.31
+
+2 La formation visée au chapitre 1.3 et à la section 8.2.3 ADR suffit pour le transport
+
+de marchandises dangereuses en deçà de la limite libre avec des véhicules de la
+Confédération.
 Art. 10
 
 Contrôle de l’état de marche
@@ -318,19 +368,15 @@ Passagers
 1 Sous réserve de l’al. 2, il est interdit de prendre avec soi des tierces personnes lors
 
 de déplacements de service avec des véhicules de la Confédération.
-
-4
-
-Véhicules automobiles de la Confédération et leurs conducteurs
-
-514.31
-
 2 Des tierces personnes peuvent être emmenées si elles sont en relation directe avec
-le but du déplacement de service ainsi que dans les cas d’urgence, dans le but de
-prêter assistance ou dans le cadre d’engagements de troupes autorisés conformément
-à l’OEMC11. Le transport de tierces personnes pour un autre but requiert l’accord de
-l’OCRNA.
 
+le but du déplacement de service ainsi que dans les cas d’urgence, dans le but de
+prêter assistance ou lors de journées de visite. Le transport de tierces personnes dans
+un autre but requiert l’autorisation de l’OCRNA.21
+3 Le transport de personnes est interdit dans la mesure où les véhicules et leurs
+
+équipements ne satisfont pas aux prescriptions et aux exigences techniques en
+vigueur pour les véhicules civils.22
 Art. 12
 
 Contrôle des courses
@@ -341,33 +387,51 @@ quotidiennement le kilométrage.
 2 Lors de la remise du véhicule, il doit signaler à la personne responsable selon
 
 l’art. 6 toute défectuosité constatée en cours de route.
-3 Le
+3 …23
 
-contrôle des courses doit être bouclé chaque année. A cette occasion, la
-consommation moyenne de carburant aux 100 km doit être calculée.
 Art. 13
 
 Carburant
 
 1 Les carburants destinés aux véhicules de la Confédération sont fournis par les
 
-stations d’essence de la Confédération indiquées sur la liste de la BLA.
+stations d’essence de la Confédération indiquées sur la liste de la BLA ou par des
+stations d’essence civiles qui ont conclu un contrat avec la Confédération (stations
+d’essence contractantes).24
 2 La carte de ravitaillement en carburants de la Confédération est utilisée pour tout
 
 approvisionnement en carburants.
+
+21
+22
+23
+24
+
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+
+5
+
+514.31
+
+Equipement
+
 3 Si le carburant ne peut pas être prélevé auprès d’une station d’essence de la Confé-
 
-dération, les dépenses concernant le carburant prélevé aux stations d’essence civiles
-peuvent être recouvrées auprès du service compétent cité à l’art. 2, al. 1. Le prix du
-remboursement suit les prix moyens fixés par la BLA pour les stations d’essence
-appartenant à la Confédération.
+dération ou d’une station d’essence contractante, les dépenses concernant le carburant prélevé aux stations d’essence civiles en Suisse peuvent alors être recouvrées
+auprès du service compétent cité à l’art. 2, al. 1. Le prix du remboursement suit les
+prix moyens fixés par la BLA pour les stations d’essence appartenant à la Confédération.25
 4 Les prélèvements de carburant à l’étranger sont remboursés entièrement par le
 
 service compétent cité à l’art. 2, al. 1. La base de calcul est le cours de change valable pendant la période d’utilisation.
-5 Les services mentionnés à l’art. 2, al. 1, contrôlent la consommation en carburant
+5 Les services mentionnés à l’art. 2, al. 1, contrôlent la consommation de carbu-
 
-et la communiquent chaque année à l’AFF en indiquant les kilomètres parcourus et
-les jours d’utilisation.
+rant.26
 
 Section 3
 
@@ -382,17 +446,7 @@ Remise et utilisation de véhicules officiels
 des tâches de service suivantes:
 a.
 
-11
-
 assistance d’hôtes étrangers qui séjournent en Suisse pour une visite officielle;
-
-RS 513.74
-
-5
-
-514.31
-
-Equipement
 
 b.
 
@@ -408,6 +462,12 @@ directives correspondantes.
 
 peuvent être mis à la disposition des personnes ci-après, qui ne font pas partie de
 l’administration fédérale:
+
+25
+26
+
+6
+
 a.
 
 la présidente ou le président du Conseil national ou du Conseil des Etats;
@@ -430,6 +490,15 @@ e.
 les femmes ou hommes d’Etat étrangers, les organes de direction d’organisations internationales ainsi que les officiers étrangers ayant le rang de général
 en visite officielle en Suisse.
 
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+
+Véhicules automobiles de la Confédération et leurs conducteurs
+
+514.31
+
 3 Les départements désignent dans leur domaine de compétences les services qui
 
 peuvent annoncer auprès du poste d’engagement les requêtes de transport.
@@ -450,19 +519,20 @@ ment et de la chancelière ou du chancelier de la Confédération peuvent égale
 être utilisés comme véhicules officiels.
 3 Les chauffeurs de véhicules officiels sont généralement recrutés parmi les unités
 
-administratives de la Confédération et les formations de l’armée. Le poste d’engagement peut faire appel à des chauffeurs externes.
+administratives de la Confédération. Le poste d’engagement peut faire appel à des
+chauffeurs externes.27
 4 Le poste d’engagement est responsable de l’instruction des conducteurs.
+5 Le personnel militaire engagé pour conduire des véhicules officiels effectue en
 
+principe les missions de transport en emportant l’arme de service. L’utilisation de
+cette dernière est réservée à la légitime défense et à l’assistance aux personnes en
+danger. Les restrictions décidées par le poste d’engagement demeurent réservées.28
 Art. 16
 
 Surveillance
 
 La Chancellerie fédérale assure la surveillance en collaboration avec la Conférence
 des secrétaires généraux et les tribunaux de la Confédération.
-
-6
-
-Véhicules automobiles de la Confédération et leurs conducteurs
 
 Section 4
 
@@ -471,8 +541,6 @@ Instruction des conducteurs
 Art. 17
 
 Instruction
-
-514.31
 
 1 Les employés de la Confédération ne peuvent être instruits sur des véhicules de la
 
@@ -483,6 +551,21 @@ convenus selon le contrat d’apprentissage sont applicables.
 3 Les employés de la Confédération ne peuvent être instruits comme conducteur aux
 
 frais de la Confédération que pour les besoins impérieux du service.
+
+27
+28
+
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+
+7
+
+514.31
+
+Equipement
+
 4 Si
 
 les employés doivent conduire des véhicules de la Confédération pour les
@@ -508,101 +591,101 @@ Section 5
 
 Accidents de la circulation
 
-Art. 19
+Art. 1929
 
 Recours à la police
 
-1 Outre les dispositions de l’art. 51 LCR, il faut faire appel à la police lorsque les
-
-dommages causés à des tiers ou à la Confédération lors d’un accident de la circulation ou d’un incident impliquant des véhicules de la Confédération se montent à plus
-de 5000 francs.
-2 Il faut en outre faire appel à la police lorsque les circonstances de l’accident ne
-
-sont pas claires ou sont contestées.
-Art. 20
-
-Avis de sinistre et de dommages
-
-1 Les accidents de la circulation et les sinistres doivent être signalés dans les cinq
-
-jours:
-
-7
-
-514.31
-
-Equipement
-
+Outre les dispositions de l’art. 51 LCR, il faut faire appel à la police si, en cas
+d’accident ou d’autre sinistre impliquant des véhicules de la Confédération:
 a.
 
-au Secrétariat général du DDPS (Centre de dommages);
+le montant des dommages dépasse 5000 francs; ou
 
 b.
 
-au juge d’instruction militaire compétent lors d’une enquête ordonnée en
-complément de preuves ou lors d’une enquête ordinaire, pour autant que le
-droit pénal militaire s’applique aux personnes concernées.
+les faits sont peu clairs ou contestés.
 
-2 L’annonce s’effectue au moyen du formulaire «Avis de sinistre». Le formulaire
+Art. 2030
 
-doit également être présenté lorsqu’un constat de police est effectué ou lorsqu’il est
-fait appel au juge d’instruction.
-3 Les dommages causés à des véhicules de la Confédération et à des véhicules privés
+Déclaration d’accident et avis de sinistre
 
-utilisés pour les besoins du service ne doivent pas être annoncés lorsque les frais de
-réparation ne dépassent pas, selon toute probabilité, 1000 francs pour les véhicules à
-roues et 2000 francs pour les véhicules à chenilles, sauf si:
+1 Les accidents de la circulation et les sinistres doivent toujours être annoncés au
+
+supérieur.
+2 Le supérieur transmet les déclarations concernant les accidents de la circulation et
+
+les sinistres avec et sur des véhicules de la Confédération et des véhicules civils
+utilisés pour les besoins du service lorsque:
 a.
 
-il existe une négligence grave ou une action intentionnelle;
+le montant des dommages escompté dépasse 1000 francs pour les véhicules
+à roues et 2000 francs pour les véhicules à chenilles;
 
 b.
+
+une négligence grave ou une action intentionnelle est supposée; ou
+
+c.
 
 un dommage a été causé par des tiers.
 
-4 Le conducteur doit en outre informer sa propre assurance responsabilité civile pour
+3 Le supérieur transmet la déclaration dans les cinq jours au moyen du formulaire
 
-véhicules automobiles en ce qui concerne les véhicules privés utilisés pour les
-besoins du service.
+«Déclaration d’accident/Avis de sinistre»:
+a.
+29
+30
+
+8
+
+au Centre de dommages du DDPS;
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+
+Véhicules automobiles de la Confédération et leurs conducteurs
+
+b.
+
+514.31
+
+au juge d’instruction militaire compétent lorsqu’une enquête en complément
+de preuves ou une enquête ordinaire a été ordonnée, pour autant que le droit
+pénal militaire s’applique aux personnes concernées.
+
+4 Lorsqu’un véhicule privé est utilisé pour les besoins du service, son conducteur
+
+doit en outre informer l’assurance automobile privée.
 Art. 21
 
 Règlement des sinistres
 
-1 Le Secrétariat général du DDPS (Centre de dommages) est chargé du règlement
+1 Le règlement des dommages se fait par le Centre de dommages du DDPS. En cas
 
-des sinistres, sauf pour les véhicules privés ou de location. Sont réservées les réglementations contractuelles avec des assurances. Lors de l’utilisation autorisée de
-véhicules privés pour les besoins du service, le règlement des sinistres s’effectue de
-concert avec le Secrétariat général du DDPS (Centre de dommages).
-2 En cas de sinistre en rapport avec des véhicules de la Confédération, le Secrétariat
+d’utilisation autorisée d’un véhicule privé à des fins de service, le règlement des
+dommages s’effectue au préalable par l’assurance automobile privée.31
+2 Le
 
-général du DDPS (Centre de dommages) prend une décision de première instance à
-l’égard des employés de la Confédération en ce qui concerne les recours et la participation aux frais. ...12
+Centre de dommages du DDPS statue en première instance à l’égard des
+employés de la Confédération sur les recours et la participation aux frais découlant
+de sinistres en rapport avec des véhicules de la Confédération.32
+
 3 Les conducteurs de la Confédération ne doivent signer aucune reconnaissance de
 
 responsabilité.
-Art. 22
+Art. 2233
 
 Remise en état
 
-Les véhicules accidentés ne peuvent être remis en état qu’avec l’accord du Secrétariat général du DDPS (Centre de dommages). Les directives d’une autre teneur
-édictées par les organes d’instruction ou l’OCRNA sont réservées.
-
-12
-
-8
-
-Phrase abrogée par le ch. II 39 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-
-Véhicules automobiles de la Confédération et leurs conducteurs
-
-514.31
+Les véhicules accidentés ne peuvent être remis en état qu’avec l’accord du Centre de
+dommages du DDPS. Les directives d’une autre teneur édictées par les organes
+d’instruction ou l’OCRNA sont réservées.
 
 Section 6
 Acquisition, immatriculation et entretien de véhicules
 de la Confédération
-Art. 2313
+Art. 2334
 
 Acquisition de véhicules de l’administration
 
@@ -615,12 +698,34 @@ services concernés.
 quement plus judicieux, il faut préférer ces types d’acquisition à l’achat du véhicule.
 3 Les véhicules doivent être choisis selon des critères économiques et écologiques,
 
-notamment selon le principe du rendement énergétique. L’acquisition de véhicules
-pourvus d’étiquettes Energie des classes E, F et G (appendice 3.6 de l’O du 7 déc.
-1998 sur l’énergie14) est interdite.
+notamment selon le principe du rendement énergétique. Les services cités à l’art. 2,
+al. 1, doivent justifier la commande de véhicules pourvus d’étiquettes Energie des
+31
+32
+33
+34
+
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 793).
+
+9
+
+514.31
+
+Equipement
+
+classes C et D. L’acquisition de véhicules pourvus d’étiquettes Energie des classes
+E, F et G (appendice 3.6 de l’O du 7 déc. 1998 sur l’énergie35) est interdite. Les
+secrétariats généraux des services cités à l’art. 2, al. 1, se prononcent sur les exceptions.36
 4 L’acquisition de véhicules personnels de service est régie par l’art. 71 de l’ordon-
 
-nance du 3 juillet 2001 sur le personnel de la Confédération15.
+nance du 3 juillet 2001 sur le personnel de la Confédération37.
 Art. 24
 
 Immatriculation et contrôle de véhicules de l’administration
@@ -639,37 +744,44 @@ l’office cité à l’art. 2, al. 1, directement auprès des autorités canton
 4 Les frais pour la première immatriculation et toutes les autres mutations effectuées
 
 auprès des autorités cantonales d’immatriculation sont à la charge du service
-concerné.
+concerné mentionné à l’art. 2, al. 1.38
 5 Pour les véhicules de l’administration immatriculés sur le plan cantonal, le canton
 
 de stationnement est responsable du contrôle individuel précédant la première immatriculation ainsi que du contrôle périodique et du contrôle extraordinaire.
-
-13
-14
-15
-
-Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 793).
-RS 730.01
-RS 172.220.111.3
-
-9
-
-514.31
 Art. 25
-
-Equipement
 
 Entretien de véhicules de l’administration
 
 1 Les services cités à l’art. 2, al. 1, sont responsables de l’entretien de leurs véhicules
 
-de l’administration. Ils mandatent les agences officielles pour les travaux d’entretien. Les crédits d’entretien doivent être inscrits au budget du service concerné.16
+de l’administration. Ils mandatent les agences officielles pour les travaux d’entretien. Les crédits d’entretien doivent être inscrits au budget du service concerné.39
 2 Les exploitations logistiques de la BLA ne fournissent en principe aucune presta-
 
 tion aux services civils cités à l’art. 2, al. 1. Dans des cas motivés ou pour les véhicules disposant d’un équipement sensible ou classifié, elles peuvent autoriser des
 exceptions.
-Art. 2617
+
+35
+36
+37
+38
+39
+
+10
+
+RS 730.01
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+RS 172.220.111.3
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
+Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 793).
+
+Véhicules automobiles de la Confédération et leurs conducteurs
+
+Art. 2640
+
+514.31
 
 Mise hors service de véhicules de l’administration
 
@@ -677,7 +789,7 @@ Mise hors service de véhicules de l’administration
 2 Ils réalisent les véhicules mis hors service selon les critères et tarifs usuels du
 
 marché.
-Art. 2718
+Art. 2741
 
 Immatriculation de cyclomoteurs
 
@@ -689,8 +801,8 @@ Véhicules militaires
 
 1 Les véhicules militaires et les véhicules du Corps des gardes-frontière, des autori-
 
-tés de visite douanière ainsi que d’armasuisse sont immatriculés par l’OCRNA avec
-des plaques de contrôle militaires.
+tés de visite douanière, du Service de renseignement de la Confédération ainsi que
+d’armasuisse sont immatriculés par l’OCRNA avec des plaques de contrôle militaires.42
 2 La BLA est responsable de l’examen des véhicules équipés de plaques de contrôle
 
 militaires. Elle édicte les directives requises.
@@ -707,25 +819,7 @@ Les véhicules de l’administration doivent être annoncés d’ici au 1er octo
 auprès de l’autorité d’immatriculation du canton de stationnement avec le permis de
 circulation. Ils peuvent être conduits avec les permis de circulation et les plaques de
 contrôle actuels jusqu’à l’immatriculation cantonale.
-
-16
-17
-18
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 793).
-Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 793).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4923).
-
-Véhicules automobiles de la Confédération et leurs conducteurs
-
 Art. 30
-
-514.31
 
 Abrogation et modification du droit en vigueur
 
@@ -734,10 +828,19 @@ Art. 31
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 15 mars 2005.19
+La présente ordonnance entre en vigueur le 15 mars 2005.43
 
-19
+40
+41
+42
+43
 
+Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 793).
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4923).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1871).
 RO 2005 1635
 
 11
@@ -755,43 +858,43 @@ Sont abrogés:
 1.
 
 l’ordonnance du 31 mars 1971 concernant les véhicules automobiles de la
-Confédération et leurs conducteurs (OVCC)20;
+Confédération et leurs conducteurs (OVCC)44;
 
 2.
 
 l’ordonnance du 5 décembre 1978 sur les véhicules du Service de sécurité de
-l’armée et leurs conducteurs21;
+l’armée et leurs conducteurs45;
 
 3.
 
 l’ordonnance du 21 novembre 1990 relative à l’utilisation de véhicules de
-location et de véhicules de la flotte officielle par des agents de la Confédération22;
+location et de véhicules de la flotte officielle par des agents de la Confédération46;
 
 4.
 
 l’ordonnance du 20 décembre 1978 sur l’octroi de subventions pour les
-véhicules à moteur utilisables par l’armée23;
+véhicules à moteur utilisables par l’armée47;
 
 5.
 
-l’arrêté du Conseil fédéral du 29 novembre 1949 réglant la remise de véhicules à moteur de service24;
+l’arrêté du Conseil fédéral du 29 novembre 1949 réglant la remise de véhicules à moteur de service48;
 
 6.
 
 l’ordonnance du DMF du 16 janvier 1967 concernant la remise de véhicules
-à moteur de service25.
+à moteur de service49.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...26
+…50
 
-20
-21
-22
-23
-24
-25
-26
+44
+45
+46
+47
+48
+49
+50
 
 12
 
