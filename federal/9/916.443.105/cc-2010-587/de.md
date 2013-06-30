@@ -4,22 +4,22 @@ sr: "916.443.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/587"
 title: "Verordnung des BLV vom 13. September 2010 über Massnahmen zur Bekämpfung der infektiösen Anämie der Einhufer bei Equiden aus Rumänien"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/587/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-587-20101001-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/587/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-587-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.443.105
-Verordnung des BVET
+Verordnung des BLV
 über Massnahmen zur Bekämpfung
 der infektiösen Anämie der Einhufer bei Equiden
 aus Rumänien
-vom 13. September 2010 (Stand am 1. Oktober 2010)
+vom 13. September 2010 (Stand am 1. Juli 2013)
 
-Das Bundesamt für Veterinärwesen (BVET),
+Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)1,
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
-vom 1. Juli 19661
-und Artikel 33 Absatz 2 Buchstaben a und c der Verordnung vom 18. April 20072
+vom 1. Juli 19662
+und Artikel 33 Absatz 2 Buchstaben a und c der Verordnung vom 18. April 20073
 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten,
 verordnet:
 Art. 1
@@ -29,11 +29,9 @@ Zweck, Gegenstand und Geltungsbereich
 1 Mit dieser Verordnung soll eine Verschleppung der infektiösen Anämie von Equi-
 
 den verhindert werden.
-
 2 Die Verordnung regelt die Einfuhr und die Wiederausfuhr von Equiden und deren
 
 Produkten aus Rumänien.
-
 3 Sie gilt nicht für Equiden, die aus Betrieben ausserhalb Rumäniens stammen und
 
 die durch Rumänien ohne Unterbrechung auf Hauptverkehrsstrassen oder Autobahnen durchgeführt werden.
@@ -59,18 +57,20 @@ d.
 
 Erzeugnisse aus Equidenblut.
 
-2 Das BVET kann Einfuhren erlauben, wenn die Importeurin oder der Importeur
+2 Das BLV kann Einfuhren erlauben, wenn die Importeurin oder der Importeur
 
 nachweist, dass die Voraussetzungen der Artikel 2–5 des Beschlusses 2010/346/EU
 in der Fassung gemäss Anhang erfüllt sind.
-3 Entsprechende Gesuche sind dem BVET mindestens zehn Tage vor der geplanten
+3 Entsprechende Gesuche sind dem BLV mindestens zehn Tage vor der geplanten
 
 Einfuhr schriftlich einzureichen.
-
 AS 2010 4045
 1
-SR 916.40
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
+SR 916.40
+3
 SR 916.443.10
 
 1
@@ -78,30 +78,28 @@ SR 916.443.10
 916.443.105
 Art. 3
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Massnahmen nach der Einfuhr
 
 1 Equiden müssen nach der Einfuhr direkt in den Bestimmungsbetrieb verbracht
 
 werden.
-
 2 Zucht- und Nutzequiden müssen im Bestimmungsbetrieb unter amtstierärztlicher
 
 Aufsicht mindestens 30 Tage isoliert gehalten werden. Die Tiere müssen in einem
 Abstand von mindestens 200 m zu anderen Equiden oder unter vektorgeschützten
 Bedingungen gehalten werden.
-
 3 Zucht- und Nutzequiden müssen einem Coggins-Test unterzogen werden. Dieser
 
 muss an einer Blutprobe durchgeführt werden, die ab dem 28. Tag nach Beginn der
 Isolation entnommen wurde. Die Isolation dauert bis zum Vorliegen eines Resultats
 des Coggins-Tests fort. Bei einem positiven Befund wird nach Artikel 206 der
-Tierseuchenverordnung vom 27. Juni 19953 verfahren.
+Tierseuchenverordnung vom 27. Juni 19954 verfahren.
 4 Pferde, die nach Artikel 2 Buchstabe b der Richtlinie 90/427/EWG in der Fassung
+
 gemäss Anhang registriert sind und in der Schweiz an internationalen Pferdesportveranstaltungen teilnehmen, sind von den Anforderungen nach den Absätzen 2
 und 3 befreit.
-
 Art. 4
 
 Wiederausfuhr
@@ -121,7 +119,6 @@ in den letzten 10 Tagen vor der Wiederausfuhr ein Coggins-Test mit negativem Erg
 
 des mindestens 36 Stunden vor dem Ankunftszeitpunkt über TRACES gemeldet
 werden.
-
 3 Die Sendung muss von einer Tiergesundheitsbescheinigung gemäss dem Muster in
 
 Anhang III der Richtlinie 2009/156/EG in der Fassung gemäss Anhang begleitet
@@ -132,18 +129,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2010 in Kraft.
 
-3
+4
 
 2
 
 SR 916.401
 
 Massnahmen zur Bekämpfung der infektiösen Anämie der Einhufer
-bei Equiden aus Rumänien
+bei Equiden aus Rumänien. V des BLV
 
 916.443.105
 
-Anhang
+Anhang5
 (Art. 2 Abs. 2, 3 Abs. 4 und 4 Abs. 3)
 
 Erlasse der Europäischen Union betreffend Massnahmen
@@ -179,15 +176,22 @@ Richtlinie 90/427/EWG des Rates vom 26. Juni 1990 zur Festlegung der
 tierzüchterischen und genealogischen Vorschriften für den innergemeinschaftlichen Handel mit Equiden, ABl. L 224 vom 18.8.1990, S. 55; zuletzt
 geändert durch Richtlinie 2008/73/EG, ABl. L 219 vom 14.8.2008, S. 40
 Anstelle der in der Richtlinie 90/427/EWG angegebenen Richtlinie
-90/426/EWG des Rates vom 26. Juni 1990 zur Festlegung der tierseuchenrechtlichen Vorschriften für das Verbringen von Equiden von einem Mitgliedstaat in einen anderen und für ihre Einfuhr aus Drittländern gilt die
-Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur Festlegung
-der tierseuchenrechtlichen Vorschriften für das Verbringen von Equiden und
+90/426/EWG des Rates vom 26. Juni 1990 zur Festlegung der tierseuchenrechtlichen Vorschriften für das Verbringen von Equiden von einem Mit-
+
+5
+
+Bereinigt gemäss Ziff. I der V des BLV vom 26. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 2127).
+
 3
 
 916.443.105
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
+gliedstaat in einen anderen und für ihre Einfuhr aus Drittländern gilt die
+Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur Festlegung
+der tierseuchenrechtlichen Vorschriften für das Verbringen von Equiden und
 für ihre Einfuhr aus Drittländern, in der Fassung gemäss ABl. L 192 vom
 23.7.2010, S. 1
 Für die in der Richtlinie 90/427/EWG angegebene Richtlinie 88/661/EWG
@@ -197,21 +201,21 @@ Für die in der Richtlinie 90/427/EWG angegebene Richtlinie 88/661/EWG
 
 Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur Festlegung
 der tierseuchenrechtlichen Vorschriften für das Verbringen von Equiden und
-für ihre Einfuhr aus Drittländern, in der Fassung gemäss ABl. Nr. L 192
-vom 23.7.2010, S. 1
+für ihre Einfuhr aus Drittländern, ABl. L 192 vom 23.7.2010, S. 1; zuletzt
+geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom 10.6.2013, S. 234
 Für die in der Richtlinie 2009/156/EG angegebene Richtlinie 90/427/EWG
 des Rates vom 26. Juni 1990 zur Festlegung der tierzüchterischen und genealogischen Vorschriften für den innergemeinschaftlichen Handel mit
 Equiden gilt die Fassung gemäss ABl. L 224 vom 18.8.1990, S. 55; zuletzt
 geändert durch Richtlinie 2008/73/EG, ABl. L 219 vom 14.8.2008, S. 40
 Für die in der Richtlinie 2009/156/EG angegebene Richtlinie 92/35/EWG
 des Rates vom 29. April 1992 zur Festlegung von Kontrollregeln und Massnahmen zur Bekämpfung der Pferdepest gilt die Fassung gemäss ABl. L 157
-vom 10.6.1992; S. 19 zuletzt geändert durch Richtlinie 2008/73/EG, ABl. L
+vom 10.6.1992, S. 19; zuletzt geändert durch Richtlinie 2008/73/EG, ABl. L
 219 vom 14.8.2008, S. 40
 Für die in der Richtlinie 2009/156/EG angegebene Richtlinie 64/432/EWG
 des Rates vom 26. Juni 1964 zur Regelung viehseuchenrechtlicher Fragen
 beim innergemeinschaftlichen Handelsverkehr mit Rindern und Schweinen
 gilt die Fassung gemäss ABl. 121 vom 29.7.1964, S. 1977; zuletzt geändert
-durch den Beschluss 2009/976/EU, ABl. L 336 vom 18.12.2009, S. 36
+durch Richtlinie 2013/20/EU, ABl. L 158 vom 10.6.2013, S. 234
 Für die in der Richtlinie 2009/156/EG angegebene Verordnung (EG)
 Nr. 1/2005 des Rates vom 22. Dezember 2004 über den Schutz von Tieren
 beim Transport und damit zusammenhängenden Vorgängen sowie zur Änderung der Richtlinien 64/432/EWG und 93/119/EG und der Verordnung (EG)
