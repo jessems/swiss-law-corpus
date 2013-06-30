@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/19583/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/19585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
@@ -119,7 +119,7 @@ e) die gerichtlich festgelegten Unterhaltsbeiträge.
 Unterhaltskosten und die Wohnkosten Teil des Familienbudgets.
 Hinzugerechnet werden die Kosten für allfällige auswärtige Mahlzeiten,
 deren Höchstbeträge im Anhang festgelegt sind, sowie ein Pauschalbeitrag
-von 25 % des Gesamtbetrags der eigentlichen Unterhaltskosten und der
+von 15 % des Gesamtbetrags der eigentlichen Unterhaltskosten und der
 Wohnkosten für Personen in Ausbildung, die über 25 Jahre alt sind.
 2
 
@@ -300,12 +300,9 @@ Rückerstattung (Art. 15 StiG)
 1 Die Rückerstattung von bezogenen Ausbildungsbeiträgen hat innert 30
 
 Tagen ab Zustellung des Rückforderungsentscheids des Amtes zu erfolgen.
-wird ein neuer Beitrag für ein
+2 Wird diese Frist nicht eingehalten und wird ein neuer Beitrag für ein
 weiteres Ausbildungsjahr gewährt, so wird der geschuldete Betrag vom
 neuen Ausbildungsbeitrag abgezogen.
-
-2 Wird diese Frist nicht eingehalten und
-
 4. KAPITEL
 Berechnung der Stipendien
 1. Berechnung des festgestellten Fehlbetrags (Art. 12 und 13 StiG)
@@ -531,7 +528,7 @@ Beträge zum anrechenbaren Einkommen der Eltern hinzugerechnet;
 c) allfälligen Unterhaltsbeiträgen und Ergänzungsleistungen; wohnt die
 Person in Ausbildung jedoch bei ihren Eltern, so werden diese Beträge
 zum anrechenbaren Einkommen der Eltern hinzugerechnet;
-d) einer minimalen Beteiligung von 1500 Franken für Personen in
+d) einer minimalen Beteiligung von 2000 Franken für Personen in
 Ausbildung auf Sekundarstufe II und von 3000 Franken für Personen in
 Ausbildung auf Tertiärstufe; übersteigt das Einkommen das Doppelte
 der
@@ -703,8 +700,11 @@ g) Berufs-, Studien- und Laufbahnberatung.
 eine andere Person kann mit beratender Stimme an den Sitzungen
 teilnehmen.
 Art. 40
+
 Sitzungen
+
 1 Die Kommission tritt jährlich mindestens einmal auf Einberufung durch
+
 den Präsidenten zusammen.
 2 Sie ist entscheidungsfähig, wenn die Mehrheit der Mitglieder anwesend
 ist.
