@@ -1,145 +1,69 @@
 ---
 jurisdiction: "TG"
 number: "188.26"
-title: "Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche"
+title: "Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche (PKL)"
 lang: "de"
-version: "1985-01-01"
-source: "https://www.lexfind.ch/tolv/85863/de"
+version: "2013-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/188.26/versions/2359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17464"
-format: "pdf"
+format: "lexwork"
 ---
 
 188.26
 
-Verordnung der Katholischen Synode des Kantons
-Thurgau über die Pensionskasse der Katholischen
-Landeskirche
-vom 5. Dezember 1984 1)
+Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche (PKL)
 
-Die Synode, gestützt auf § 21 Ziffern 9 und 12 des Kirchenorganisationsgesetzes 2),
-beschliesst:
-§ 1
-1 Unter dem Namen «Pensionskasse der Katholischen Landeskirche»
-(«PKL») besteht eine öffentlich-rechtliche Versicherungskasse der Katholischen Landeskirche im Sinne von § 34 des Einführungsgesetzes zum
-schweizerischen Zivilgesetzbuch 3).
-2 Sie ist Rechtsnachfolgerin der Emeritenfondsstiftung für die römischkatholische Geistlichkeit des Kantons Thurgau.
-3 Die Landeskirche sorgt dafür, dass die Kasse jederzeit in der Lage ist,
-ihrer Aufgabe zu genügen.
-§ 2
-1 Die Pensionskasse bezweckt, die Arbeitnehmer der Katholischen
-Landeskirche und der katholischen Kirchgemeinden mindestens im
-Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (BVG) 4) zu versichern.
-2 Der Beitritt ist für die Arbeitnehmer der Landeskirche und der Kirchgemeinden obligatorisch.
-3 Mit Zustimmung des Kirchenrates können auch Arbeitnehmer von
-Körperschaften, die der Katholischen Landeskirche nahestehen, aufgenommen werden.
+vom 17.06.2013 (Stand 01.07.2013)
 
-Öffentlichrechtliche
-Versicherung
+Die Katholische Synode des Kantons Thurgau, nach Einsicht in die Botschaft des Katholischen Kirchenrats vom 20. Mai 2013, gestützt auf § 21 Ziff. 9 und Ziff. 12 KOG, beschliesst:
 
-Zweck
+###### § 1 Name und Rechtsstellung
 
-1) In Kraft gesetzt auf den 1. Januar 1985.
-2) 188.21
-3) Jetzt § 37 EG ZGB vom 3. Juli 1991; 210.
-4) SR 831.40
+<sup>1</sup> Unter dem Namen «Pensionskasse der Katholischen Landeskirche des Kantons Thurgau» (PKL) besteht eine öffentlich-rechtliche Körperschaft im Sinne von § 7 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch (EG ZGB)[^1].
 
-1/2000
+###### § 2 Zweck
 
-1
+<sup>1</sup> Die PKL bezweckt, die Arbeitnehmenden der Katholischen Landeskirche und der katholischen Kirchgemeinden des Kantons Thurgau im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^2] zu versichern.
 
-188.26
+<sup>2</sup> Die Katholische Landeskirche und die katholischen Kirchgemeinden des Kantons Thurgau sind verpflichtet, ihre Arbeitnehmenden bei der PKL zu versichern.
 
-Pensionskasse der Katholischen Landeskirche – V der Kath. Synode
+<sup>3</sup> Die Verwaltungskommission kann mit weiteren Körperschaften, die der Katholischen Landeskirche des Kantons Thurgau nahestehen, Vereinbarungen über deren Anschluss an die PKL abschliessen und aufheben.
 
-Selbständige
-Verwaltung
+###### § 3 Selbständige Verwaltung
 
-§ 3
-1 Die Kasse wird selbständig und vom Vermögen der Landeskirche
-getrennt verwaltet.
-2 Für ihre Verbindlichkeiten haftet ihr Vermögen.
+<sup>1</sup> Die PKL wird selbständig und vom Vermögen der Landeskirche getrennt verwaltet.
 
-Finanzierung
+<sup>2</sup> Für ihre Verbindlichkeiten haftet ihr Vermögen.
 
-Organe
+<sup>3</sup> Die Liquidation der PKL bedarf der Genehmigung durch die Synode.
 
-Verwaltungskommission
+###### § 4 Finanzierung
 
-Kontrollstelle
+<sup>1</sup> Die reglementarischen Beiträge und allfällige Sanierungsbeiträge entfallen maximal zu drei Fünftel auf die Arbeitgeberinnen oder Arbeitgeber. Die PKL wird im Vollkapitalisierungsverfahren geführt.
 
-2
+###### § 5 Organe
 
-§ 4
-1 Die ordentlichen Jahresbeiträge entfallen zu zwei Fünftel auf die Versicherten und zu drei Fünftel auf die Arbeitgeber. Die Nachzahlungen für
-Besoldungserhöhungen werden im Verhältnis ein Drittel zu zwei Drittel
-auf die Versicherten und den Arbeitgeber aufgeteilt. Der Kirchenrat setzt
-die höchstmögliche beitragspflichtige Besoldung fest.
-2 Die Landeskirche übernimmt ein Drittel der ordentlichen ArbeitgeberJahresbeiträge.
-3 Einkaufssummen sind vom Versicherten zu übernehmen. Eine einvernehmliche Regelung mit dem Arbeitgeber bleibt vorbehalten.
-§ 5
-1 Organe der Kasse sind die Verwaltungskommission, der Geschäftsführer
-und die Kontrollstelle.
-2 Die Aufsicht über die Kasse wird dem Kirchenrat übertragen.
-§ 6
-1 Die Verwaltungskommission
-besteht aus sechs Mitgliedern und zwei
-Suppleanten. Die Synode wählt zwei Vertreter der Kirchenvorsteherschaften und drei Vertreter der Versicherten, sowie aus jeder Gruppe
-einen Suppleanten. Der Kirchenrat stellt Antrag. Ein Mitglied bestimmt
-der Kirchenrat aus seiner Mitte.
-2 Die Verwaltungskommission wird nach jeder Erneuerungswahl der
-Synode auf eine Amtsdauer von vier Jahren neu gewählt. Sie konstituiert
-sich selbst.
-3 Die Verwaltungskommission leitet die Kasse und nimmt die Wahl des
-Geschäftsführers vor. Sie ist befugt, Experten beizuziehen. Sie orientiert
-die Versicherten jährlich über ihre Tätigkeit.
-§ 7
-Die Kontrollstelle wird vom Kirchenrat bestimmt. Sie erstattet jährlich
-Bericht über die Geschäftsführung, das Rechnungswesen und die Vermögenslage.
+<sup>1</sup> Organe der PKL sind die Verwaltungskommission und die Geschäftsführerin oder der Geschäftsführer.
 
-1/2000
+<sup>2</sup> Die Aufsicht über die PKL liegt bei der Ostschweizer BVG- und Stiftungsaufsicht.
 
-Pensionskasse der Katholischen Landeskirche – V der Kath. Synode
+###### § 6 Verwaltungskommission
 
-§ 8
-Die Synode genehmigt den Jahresbericht und die Jahresrechnung.
-§ 9
-Das Reglement der Pensionskasse wird vom Kirchenrat erlassen. Die
-Verwaltungskommission hat das Vorschlagsrecht.
-§ 10
-1 Mindestens alle fünf Jahre ist über die finanzielle Lage der Kasse ein
-versicherungstechnisches Gutachten einzuholen.
-2 Reglementsänderungen, die erhebliche finanzielle Auswirkungen haben,
-dürfen nur nach Einholung eines Gutachtens beschlossen werden.
-§ 11
-Einsprachen gegen die Beschlüsse der Kassenorgane werden vom Kirchenrat entschieden. Vorbehalten bleibt ein Weiterzug gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 1).
-§ 12
-1 Der Kirchenrat bestimmt den Zeitpunkt des Inkrafttretens dieser Verordnung. Auf denselben Zeitpunkt wird die Verordnung der Katholischen
-Synode über die Altersvorsorge der Geistlichen vom 6. Juli 1970 aufgehoben.
-2 Der Kirchenrat erlässt die Übergangsbestimmungen für diejenigen
-Mitglieder der bisherigen Priesterpensionskasse, die nicht mehr vollumfänglich nach den Bestimmungen des neuen Reglementes versichert
-werden.
-3 Er kann Zusatzrenten für Versicherte beschliessen, die am 1. Januar
-1985 das 65. Altersjahr zurückgelegt haben. Das Budgetrecht der Synode
-bleibt vorbehalten.
-4 Bis zur Wahl der neuen Verwaltungskommission führt die bisherige
-Verwaltungskommission die Geschäfte weiter.
+<sup>1</sup> Die Verwaltungskommission besteht aus sechs Mitgliedern, die zur Hälfte aus dem Kreis der Arbeitgeberinnen oder Arbeitgeber und jenem der Arbeitnehmenden gewählt werden. Der Kirchenrat ist mit mindestens einer Person in der Verwaltungskommission vertreten.
 
-188.26
+<sup>2</sup> Zusammensetzung, Auswahlverfahren, Konstituierung und Aufgaben der Verwaltungskommission sind in einem Organisationsreglement zu regeln, das von der Verwaltungskommission erlassen wird.
 
-Oberaufsicht
+###### § 7 Inkrafttreten
 
-Reglement
+<sup>1</sup> Diese Verordnung tritt per 1. Juli 2013 in Kraft und ersetzt die Verordnung vom 5. Dezember 1984. Bis zur Wahl der neuen Verwaltungskommission führt die bisherige Verwaltungskommission die Geschäfte weiter. Die Wahl der neuen Verwaltungskommission ist bis zum 1. September 2013 vorzunehmen.
 
-Periodische
-Begutachtung
+26/2013
 
-Rechtspflege
+# Änderungstabelle - Nach Paragraph
 
-Inkrafttreten,
-Übergangsbestimmung
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 17.06.2013 | 01.07.2013 | Erstfassung | 26/2013 |
 
-1) SR 831.40
-
-1/2000
-
-3
+[^1]: RB 210.1
+[^2]: SR 831.40
