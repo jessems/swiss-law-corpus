@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "822.41"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/822.41/versions/229/show_as_json"
+version: "2013-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.41/versions/818/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1863"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Familienzulagen
 
 (EG zum FamZG)
 
-vom 01.12.2008 (Stand 01.01.2009)
+vom 01.12.2008 (Stand 01.07.2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -39,8 +39,8 @@ beschliesst:
 
 - a) alle Arbeitgebende, die nach Art. 12 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^3] beitragspflichtig sind, soweit der rechtliche Sitz des Unternehmens im Kanton Appenzell Ausserrhoden ist oder wenn sich bei Fehlen eines solchen Sitzes der Wohnsitz der Arbeitgebenden im Kanton Appenzell Ausserrhoden befindet,
 - b) Arbeitnehmende nicht beitragspflichtiger Arbeitgebender nach Art. 6 AHVG, soweit sie im Kanton Appenzell Ausserrhoden für die AHV erfasst sind,
-- c) Nichterwerbstätige nach Art. 19 Abs. 1 FamZG, die im Kanton Appenzell Ausserrhoden Wohnsitz haben,
-- d) Personen, die nach dem AHVG als Selbständigerwerbende gelten und deren Geschäftssitz sich im Kanton Appenzell Ausserrhoden befindet.
+- c) \* Nichterwerbstätige im Sinne des Bundesrechts, die im Kanton Appenzell Ausserrhoden Wohnsitz haben,
+- d) \* alle Personen, die als Selbständigerwerbende obligatorisch in der AHV versichert sind, soweit der rechtliche Sitz des Unternehmens im Kanton Appenzell Ausserrhoden ist oder wenn sich bei Fehlen eines solchen Sitzes der Wohnsitz der Selbständigerwerbenden im Kanton Appenzell Ausserrhoden befindet.
 
 ###### Art. 3 Zweigniederlassungen
 
@@ -64,9 +64,12 @@ beschliesst:
 
 ###### Art. 6 Zulagen für Arbeitnehmende und Selbständigerwerbende
 
-<sup>1</sup> Die Zulagen für Arbeitnehmende und Selbständigerwerbende werden mit Beiträgen der Arbeitgebenden und Selbständigerwerbenden finanziert. Der jeweilige Beitragssatz beträgt höchstens drei Prozent des AHV-pflichtigen Einkommens.
+<sup>1</sup> Die Zulagen für Arbeitnehmende und Selbständigerwerbende werden mit Beiträgen der Arbeitgebenden und Selbständigerwerbenden finanziert. Der jeweilige Beitragssatz beträgt höchstens drei Prozent \*
 
-<sup>2</sup> Die Familienausgleichskassen erheben die Beiträge in Prozent des AHV-pflichtigen Einkommens. Sie legen ihre Beitragssätze so fest, dass sie mittelfristig eine ausgeglichene Rechnung ausweisen unter Berücksichtigung ihres Bedarfs für
+- a) \* des AHV-pflichtigen Einkommens bei den Arbeitnehmenden;
+- b) \* auf dem Teil des Einkommens der Selbständigerwerbenden, der dem in der obligatorischen Unfallversicherung höchstens versicherten Verdienst entspricht.
+
+<sup>2</sup> Die Familienausgleichskassen erheben die Beiträge in Prozent des massgeblichen Einkommens nach Abs. 1. Sie legen ihre Beitragssätze so fest, dass sie mittelfristig eine ausgeglichene Rechnung ausweisen unter Berücksichtigung ihres Bedarfs für \*
 
 - a) die Zulagen,
 - b) die Äufnung der Schwankungsreserve sowie für
@@ -80,7 +83,7 @@ beschliesst:
 
 ###### Art. 8 Zulagen für Nichterwerbstätige
 
-<sup>1</sup> Nichterwerbstätige haben einen Anteil von 20 Prozent auf ihren AHV-Beiträgen, welche den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^5] übersteigen, zu leisten.
+<sup>1</sup> Nichterwerbstätige haben einen Anteil von höchstens 20 Prozent auf ihren AHV-Beiträgen, welche den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^5] übersteigen, zu leisten. Der Regierungsrat legt den Anteil fest. \*
 
 <sup>2</sup> Der Kanton trägt die übrigen Kosten, einschliesslich der Verwaltungskosten für die Durchführung der Zulagen für Nichterwerbstätige.
 
@@ -231,12 +234,26 @@ Lf. Nr. / Abl. 1098
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 01.12.2008 | 01.01.2009 | Erlass | Erstfassung | 1098 |
+| 11.02.2013 | 01.07.2013 | Art. 2 Abs. 1, c) | geändert | 1255 / 2013, S. 553 |
+| 11.02.2013 | 01.07.2013 | Art. 2 Abs. 1, d) | geändert | 1255 / 2013, S. 553 |
+| 11.02.2013 | 01.07.2013 | Art. 6 Abs. 1 | geändert | 1255 / 2013, S. 553 |
+| 11.02.2013 | 01.07.2013 | Art. 6 Abs. 1, a) | eingefügt | 1255 / 2013, S. 553 |
+| 11.02.2013 | 01.07.2013 | Art. 6 Abs. 1, b) | eingefügt | 1255 / 2013, S. 553 |
+| 11.02.2013 | 01.07.2013 | Art. 6 Abs. 2 | geändert | 1255 / 2013, S. 553 |
+| 11.02.2013 | 01.07.2013 | Art. 8 Abs. 1 | geändert | 1255 / 2013, S. 553 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 01.12.2008 | 01.01.2009 | Erstfassung | 1098 |
+| Art. 2 Abs. 1, c) | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
+| Art. 2 Abs. 1, d) | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
+| Art. 6 Abs. 1 | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
+| Art. 6 Abs. 1, a) | 11.02.2013 | 01.07.2013 | eingefügt | 1255 / 2013, S. 553 |
+| Art. 6 Abs. 1, b) | 11.02.2013 | 01.07.2013 | eingefügt | 1255 / 2013, S. 553 |
+| Art. 6 Abs. 2 | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
+| Art. 8 Abs. 1 | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
 
 [^1]: Familienzulagengesetz (FamZG; SR 836.2)
 [^2]: KV (bGS 111.1)
