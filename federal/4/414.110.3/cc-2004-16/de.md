@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Verordnung vom 19. November 2003 über den Bereich der Eidgenössischen Technischen Hochschulen (Verordnung ETH-Bereich)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Technischen Hochschulen
 414.110.3
 
 (Verordnung ETH-Bereich)
-vom 19. November 2003 (Stand am 1. Januar 2013)
+vom 19. November 2003 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 39 Absatz 2 des ETH-Gesetzes vom 4. Oktober 19911,
@@ -88,22 +88,48 @@ Präsident oder Präsidentin
 
 1 Für die Begründung und die Beendigung des Arbeitsverhältnisses des Präsidenten
 
-oder der Präsidentin der ETH-Rates gelten Artikel 2 Absätze 1 und 3 sowie Artikel 3
-der Amtsdauerverordnung vom 17. Oktober 20012.
+oder der Präsidentin des ETH-Rates gilt Artikel 14 Absätze 2 und 3 des Bundespersonalgesetzes vom 24. März 20002 (BPG).3
 2 Das Arbeitsverhältnis des Präsidenten oder der Präsidentin endet beim Erreichen
 
-der Altersgrenze nach Artikel 21 des Bundesgesetzes vom 20. Dezember 19463 über
+der Altersgrenze nach Artikel 21 des Bundesgesetzes vom 20. Dezember 19464 über
 die Alters- und Hinterlassenenversicherung (AHVG). In Ausnahmefällen kann der
 Bundesrat das Arbeitsverhältnis im Einverständnis mit dem Präsidenten oder der
 Präsidentin verlängern.
-3 …4
-4 Der Lohn richtet sich nach Artikel 4 Absatz 1 der Amtsdauerverordnung 17. Okto-
+3 Der Lohn richtet sich nach der Einstufung des Staatssekretärs oder der Staatssekre-
 
-ber 2001.
+tärin des Staatssekretariats für Bildung, Forschung und Innovation (SBFI).5
+4 Die Bewertung erfolgt durch die Vorsteherin oder den Vorsteher des Eidgenössi-
+
+schen Finanzdepartements (EFD). Sie bedarf der Zustimmung der Finanzdelegation
+der eidgenössischen Räte (FinDel).6
 5 Im Übrigen finden die Vorschriften der Personalverordnung ETH-Bereich vom
 
-15. März 20015 sinngemäss Anwendung.
+15. März 20017 sinngemäss Anwendung.
+
+2
+3
+4
+5
+6
+7
+
+2
+
+SR 172.220.1
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1797).
+SR 831.10
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1797).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1797).
+SR 172.220.113
+
+Verordnung ETH-Bereich
+
 Art. 4
+
+414.110.3
 
 Planung, Steuerung und strategisches Controlling
 (Art. 25 Abs. 1 Bst. a und c ETH-Gesetz)
@@ -114,30 +140,12 @@ Controlling).
 2 Das strategische Controlling bezieht sich insbesondere auf den Leistungsauftrag
 
 und die Zielvereinbarungen.
-
-2
-3
-4
-5
-
-2
-
-SR 172.220.111.6
-SR 831.10
-Aufgehoben durch Ziff. I der V vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6709).
-SR 172.220.113
-
-Verordnung ETH-Bereich
-
 Art. 5
-
-414.110.3
 
 Anträge
 
 Der ETH-Rat stellt dem Eidgenössischen Departement für Wirtschaft, Bildung und
-Forschung (WBF)6 zuhanden des Bundesrates insbesondere Antrag zu folgenden
+Forschung (WBF)8 zuhanden des Bundesrates insbesondere Antrag zu folgenden
 Geschäften:
 a.
 
@@ -162,39 +170,26 @@ Schaffung und Aufhebung von Forschungsanstalten.
 
 Art. 6
 
-Anhörung7
+Anhörung9
 
 Vor der Beschlussfassung über Geschäfte nach Artikel 5 Buchstaben a, c und e hört
 der ETH-Rat die betroffenen ETH und Forschungsanstalten und die Gruppen der
 Hochschulangehörigen sowie die Hochschulversammlungen an.
 
 3. Abschnitt: Schulleitungen und Direktionen der Forschungsanstalten
-Art. 7
+Art. 710
 
 Arbeitsverhältnis der Schulpräsidenten und -präsidentinnen sowie
 der Direktoren und Direktorinnen der Forschungsanstalten
 (Art. 17 Abs. 1 ETH-Gesetz)
 
 1 Die Wahlverfügung des Bundesrates enthält den Beginn der Amtsdauer.
-2 Für die Begründung und die Beendigung des Arbeitsverhältnisses gelten Artikel 2
+2 Für die Begründung und die Beendigung des Arbeitsverhältnisses der Schulpräsi-
 
-Absätze 1 und 3 sowie Artikel 3 der Amtsdauerverordnung 17. Oktober 20018.
-3 Das Arbeitsverhältnis endet beim Erreichen der Altersgrenze nach Artikel 21 des
+denten und Schulpräsidentinnen der ETH und der Direktoren und Direktorinnen der
 
-AHVG9. In Ausnahmefällen kann der Bundesrat das Arbeitsverhältnis im Einverständnis mit den betroffenen Personen verlängern.
-4 Der
-
-Lohn richtet sich nach Artikel 4 Absatz 1 der Amtsdauerverordnung
-17. Oktober 2001.
-
-5 Im Übrigen finden die Vorschriften der Personalverordnung ETH-Bereich vom
-
-15. März 200110 sinngemäss Anwendung.
-
-6
-
-7
 8
+
 9
 10
 
@@ -202,9 +197,8 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 31. Jan. 2007, in Kraft seit 1. Febr. 2007
 (AS 2007 355).
-SR 172.220.111.6
-SR 831.10
-SR 172.220.113
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1797).
 
 3
 
@@ -212,31 +206,110 @@ SR 172.220.113
 
 Hochschule
 
-6 Der Bundesrat kann in begründeten Einzelfällen das Arbeitsverhältnis dem Obliga-
+Forschungsanstalten gilt Artikel 14 Absätze 2 und 3 BPG11; vorbehalten bleibt
+Artikel 28 Absatz 2 des ETH-Gesetzes vom 4. Oktober 1991.
+3 Das Arbeitsverhältnis endet beim Erreichen der Altersgrenze nach Artikel 21
+AHVG12. In Ausnahmefällen kann der Bundesrat das Arbeitsverhältnis im Einverständnis mit den betroffenen Personen verlängern.
+4 Bei unverschuldeter Auflösung des Arbeitsverhältnisses und bei Beendigung im
 
-tionenrecht11 unterstellen.
-Art. 812
+gegenseitigen Einvernehmen kann eine Entschädigung im Umfang von höchstens
+einem Jahreslohn ausgerichtet werden. Bei der Bemessung der Entschädigung sind
+insbesondere zu berücksichtigen:
+a.
+
+die Gründe des Austritts;
+
+b.
+
+das Alter;
+
+c.
+
+die berufliche und persönliche Situation;
+
+d.
+
+die Dauer der Anstellung.
+
+5 Der Lohn richtet sich nach der Einstufung des Staatssekretärs oder der Staatssekre-
+
+tärin des SBFI.
+6 Die Bewertungen erfolgen durch die Vorsteherin oder den Vorsteher des EFD. Sie
+
+bedürfen der Zustimmung der FinDel.
+7 Im Übrigen finden die Vorschriften der Personalverordnung ETH-Bereich vom
+
+15. März 200113 sinngemäss Anwendung.
+8 Der Bundesrat kann in begründeten Einzelfällen das Arbeitsverhältnis dem Obliga-
+
+tionenrecht14 unterstellen.
+Art. 7a15
+
+Nebenbeschäftigungen
+
+1 Für die Ausübung entgeltlicher Nebenbeschäftigungen durch die Schulpräsidenten
+
+und -präsidentinnen der ETH sowie die Direktoren und Direktorinnen der Forschungsanstalten gilt Artikel 11 der Kaderlohnverordnung vom 19. Dezember
+200316.
+2 Die vorgesehene Ausübung unentgeltlicher Nebenbeschäftigungen ist dem ETH-
+
+Rat zu melden, wenn diese:
+
+11
+12
+13
+14
+15
+16
+
+4
+
+a.
+
+die Leistungsfähigkeit im Sinne von Artikel 11 Absatz 3 der Kaderlohnverordnung vom 19. Dezember 2003 vermindern würden;
+
+b.
+
+zu Interessenkonflikten nach Artikel 11 Absatz 4 der Kaderlohnverordnung
+vom 19. Dezember 2003 führen könnten.
+
+SR 172.220.1
+SR 831.10
+SR 172.220.113
+SR 220
+Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1797).
+SR 172.220.12
+
+Verordnung ETH-Bereich
+
+414.110.3
+
+3 Zu melden ist auch die vorgesehene Ausübung von Nebenbeschäftigungen, die den
+
+Ruf des ETH-Bereichs beeinträchtigen könnten.
+4 Der ETH-Rat kann die Ausübung meldepflichtiger Nebenbeschäftigungen unter-
+
+sagen oder mit Auflagen und Bedingungen verknüpfen; vorbehalten bleiben die
+Zuständigkeiten gemäss Artikel 11 Absatz 2 der Kaderlohnverordnung vom
+19. Dezember 2003.
+5 Soweit gemäss Artikel 11 Absatz 5 der Kaderlohnverordnung vom 19. Dezember
+
+2003 das Einkommen aus Nebenbeschäftigungen abzuliefern ist, erfolgt die Ablieferung an diejenige ETH oder Forschungsanstalt, der die betroffene Person angehört.
+6 Der Bundesrat entscheidet auf Gesuch hin über den ganzen oder teilweisen Ver-
+
+zicht auf Ablieferung des Einkommens aus Nebenbeschäftigungen.
+7 Der ETH-Rat kann Weisungen zum Meldeverfahren und zur Kontrolle über die
+
+Einhaltung der Bestimmungen über die Nebenbeschäftigungen erlassen.
+Art. 817
 
 Antragsrecht
 
 Die Schulpräsidenten und -präsidentinnen sowie die Direktoren und Direktorinnen
-der Forschungsanstalten stellen dem ETH-Rat Antrag zur Wahl der übrigen Mitglieder ihrer Schulleitung beziehungsweise zur Anstellung der übrigen Mitglieder ihrer
-Direktion.
-Art. 9
-
-Besonderer Kündigungsgrund für die übrigen Mitglieder der
-Schulleitungen beziehungsweise der Direktionen
-
-1 Der Arbeitsvertrag mit den übrigen Mitgliedern der Schulleitungen beziehungs-
-
-weise der Direktionen der Forschungsanstalten hält den Wegfall der gedeihlichen
-Zusammenarbeit mit dem Schulpräsidenten oder der Schulpräsidentin beziehungsweise mit dem Direktor oder der Direktorin der Forschungsanstalt als Grund für eine
-ordentliche Kündigung nach Artikel 12 Absatz 6 Buchstabe f des Bundespersonalgesetzes vom 24. März 2000 (BPG)13 fest.
-2 Vor dem Entscheid hört der ETH-Rat die betroffene Person an.
-3 Wird aus dem in Absatz 1 genannten Grund eine Kündigung ausgesprochen, so
-
-kann eine Entschädigung nach Artikel 19 Absatz 5 BPG zugesprochen werden. Die
-Entschädigung entspricht mindestens einem Monatslohn und höchstens zwei Jahreslöhnen.
+der Forschungsanstalten stellen dem ETH-Rat Antrag auf Anstellung der übrigen
+Mitglieder ihrer Schulleitung oder ihrer Direktion.
+Art. 918
 
 4. Abschnitt: Leistungsauftrag und Umsetzung
 Art. 10
@@ -260,22 +333,21 @@ Art. 11
 2 Für die Änderung des Leistungsauftrages gelten die Bestimmungen von Artikel 10
 
 sinngemäss.
-11
-12
-13
 
-4
+17
+18
 
-SR 220
-Fassung gemäss Ziff. I der V vom 31. Jan. 2007, in Kraft seit 1. Febr. 2007
-(AS 2007 355).
-SR 172.220.1
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1797).
+Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1797).
 
-Verordnung ETH-Bereich
-
-Art. 12
+5
 
 414.110.3
+Art. 12
+
+Hochschule
 
 Zielvereinbarungen und Mittelzuteilung
 (Art. 33a ETH-Gesetz)
@@ -327,12 +399,13 @@ schlag und die jährliche konsolidierte Rechnung.
 
 Voranschlag und Rechnung der Eidgenossenschaft zum Beschluss unterbreitet.
 
-5
+6
 
-414.110.3
+Verordnung ETH-Bereich
+
 Art. 16
 
-Hochschule
+414.110.3
 
 Gliederung
 (Art. 35 Abs. 1 ETH-Gesetz)
@@ -407,13 +480,12 @@ rerievereinbarung ab.
 2 Der Zahlungsverkehr des ETH-Bereiches erfolgt über Konten bei privat- oder
 
 öffentlichrechtlichen Finanzinstituten.
-6
-
-Verordnung ETH-Bereich
-
-Art. 19a14
+7
 
 414.110.3
+Art. 19a19
+
+Hochschule
 
 Risikomanagement
 
@@ -480,20 +552,20 @@ Art. 21
 unentgeltlich dem ETH-Bereich zugewiesen beziehungsweise ins Eigentum der
 ETH und der Forschungsanstalten überführt.
 
-14
+19
+
+8
 
 Eingefügt durch Ziff. I der V vom 31. Jan. 2007, in Kraft seit 1. Febr. 2007
 (AS 2007 355).
 
-7
+Verordnung ETH-Bereich
 
 414.110.3
 
-Hochschule
-
 2 Bestimmungen, die gestützt auf die Verordnung ETH-Bereich vom 6. Dezember
 
-199915 erlassen worden sind, bleiben solange in Kraft, bis sie durch neue Bestimmungen ersetzt worden sind, die gestützt auf die Änderung vom 21. März 200316 des
+199920 erlassen worden sind, bleiben solange in Kraft, bis sie durch neue Bestimmungen ersetzt worden sind, die gestützt auf die Änderung vom 21. März 200321 des
 ETH-Gesetzes oder gestützt auf die vorliegende Verordnung erlassen werden.
 3 Bis zum Inkrafttreten der Verordnung des ETH-Rates zum Rechnungswesen gelten
 
@@ -504,17 +576,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-15
-16
-
-8
+20
+21
 
 [AS 2000 198]
 AS 2003 4265
 
-Verordnung ETH-Bereich
+9
 
 414.110.3
+
+Hochschule
+
 Anhang
 (Art. 20)
 
@@ -523,39 +596,41 @@ I
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung ETH-Bereich vom 6. Dezember 199917;
+Verordnung ETH-Bereich vom 6. Dezember 199922;
 
 2.
 
-ETH-Verordnung vom 13. Januar 199318;
+ETH-Verordnung vom 13. Januar 199323;
 
 3.
 
-EAWAG-Verordnung vom 13. Januar 199319;
+EAWAG-Verordnung vom 13. Januar 199324;
 
 4.
 
-PSI-Verordnung vom 13. Januar 199320;
+PSI-Verordnung vom 13. Januar 199325;
 
 5.
 
-WSL-Verordnung vom 13. Januar 199321;
+WSL-Verordnung vom 13. Januar 199326;
 
 6.
 
-EMPA-Verordnung vom 13. Januar 199322.
+EMPA-Verordnung vom 13. Januar 199327.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…23
+…28
 
-17
-18
-19
-20
-21
 22
 23
+24
+25
+26
+27
+28
+
+10
 
 [AS 2000 198, 2001 2197 Anhang Ziff. II 5]
 [AS 1993 832, 1995 3852]
@@ -564,11 +639,3 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [AS 1993 849]
 [AS 1993 853, 2002 1619]
 Die Änderungen können unter AS 2004 305 konsultiert werden.
-
-9
-
-414.110.3
-
-10
-
-Hochschule
