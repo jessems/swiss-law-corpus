@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2013-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130624/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130624-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 24 giugno 2013)
+del 26 ottobre 2011 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -8372,24 +8372,24 @@ lordi
 0.70
 3.70
 0.00
-2.00 *
-4.00 *
+10.00 *
+12.00 *
 28.35
 51.50
-0.90 *
-0.60 *
+2.55 *
+1.65 *
 45.90
 43.00
-4.00 *
-4.00 *
+12.00 *
+12.00 *
 0.00
 3.35
-4.00 *
-4.00 *
-4.00 *
-4.00 *
-4.00 *
-4.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
 
 4.70
 0.00
@@ -8414,24 +8414,24 @@ lordi
 0.00
 3.70
 11.90
-0.20 *
-2.00 *
-4.00 *
+1.00 *
+10.00 *
+12.00 *
 0.95
 51.00
 42.00
-4.00 *
+12.00 *
 0.85
 2.00
 0.00
 3.35
-4.00 *
+12.00 *
 1.70
 3.00
 0.00
 3.00
-2.00 *
-2.00 *
+10.00 *
+10.00 *
 
 0.00
 2.00
@@ -8457,23 +8457,23 @@ lordi
 0.00
 3.35
 40.00
-0.20 *
-2.00 *
-2.00 *
-4.00 *
+1.00 *
+10.00 *
+5.50 *
+12.00 *
 0.95
 0.00
 0.50
 0.20
 0.95
-4.00 *
+12.00 *
 0.00
 0.05
 0.10
 0.00
 0.10
-0.05 *
-0.05 *
+0.30 *
+0.30 *
 
 0508.0091
 0708.9010
@@ -8630,17 +8630,17 @@ lordi
 0.00
 0.00
 3.70
-4.00 *
+12.00 *
 28.35
 55.00
-0.20 *
-0.10
-4.00 *
+1.00 *
+0.35 *
+11.00 *
 0.00
 0.00
 45.90
 0.95
-4.00 *
+12.00 *
 0.00
 0.95
 0.95
@@ -8650,8 +8650,8 @@ lordi
 0.95
 57.00
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 21 mag. 2013, in vigore dal 1° giu. 2013
-(RU 2013 1457).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 18 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1941).
 
 916.01
 
@@ -8737,8 +8737,8 @@ lordi
 
 28.35
 0.95
-7.00 *
-7.00 *
+15.00 *
+15.00 *
 4.85
 4.85
 10.35
@@ -8789,20 +8789,20 @@ lordi
 50.05
 10.70
 
-4.00 *
-4.00 *
-4.00 *
-5.00 *
-7.00 *
+12.00 *
+12.00 *
+12.00 *
+13.00 *
+15.00 *
 7.00
 7.70
-9.00 *
-8.00 *
+17.00 *
+16.00 *
 10.70
-12.00 *
+19.00 *
 10.70
-6.00 *
-12.00 *
+14.00 *
+19.00 *
 2.70
 10.70
 0.00
@@ -8843,8 +8843,8 @@ lordi
 42.90
 0.10
 
-4.00 *
-2.00 *
+12.00 *
+10.00 *
 4.00
 1.70
 38.00
@@ -9066,20 +9066,20 @@ lordi
 (CHF)
 [1]
 
-0.40 *
-0.05 *
-7.00 *
-7.00 *
-7.00 *
-8.00 *
+1.20 *
+0.30 *
+15.00 *
+15.00 *
+15.00 *
+16.00 *
 0.00
-7.00 *
-9.00 *
-7.00 *
-13.00 *
+15.00 *
+17.00 *
+15.00 *
+21.00 *
 9.70
 0.70
-12.00 *
+20.00 *
 0.00
 0.00
 0.00
@@ -9204,8 +9204,8 @@ lordi
 0.00
 0.00
 0.00
-0.60 *
-0.60 *
+4.05 *
+4.05 *
 0.00
 
 1207.9987
@@ -9357,12 +9357,12 @@ lordi
 8.70
 0.00
 0.00
-2.00 *
+0.00 *
 0.00
 0.00
 0.00
-6.00 *
-160.55 *
+4.00 *
+160.95 *
 11.70
 0.00
 
@@ -9440,7 +9440,7 @@ lordi
 0.00
 2.70
 0.00
-0.60 *
+4.05 *
 17.70
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
