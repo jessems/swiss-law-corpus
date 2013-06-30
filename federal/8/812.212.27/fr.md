@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20120101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments vétérinaires
 812.212.27
 
 (OMédV)
-du 18 août 2004 (Etat le 1er janvier 2012)
+du 18 août 2004 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, let. b, 42, al. 3, 44 et 82, al. 2, de la loi du 15 décembre 2000
@@ -592,11 +592,12 @@ Art. 16
 
 Prescription et instructions d’utilisation
 
-1 Si un vétérinaire prescrit un prémélange pour aliments médicamenteux ou un ali-
+1 Si
 
-ment médicamenteux pour le traitement d’un groupe d’animaux par voie orale, il
-doit utiliser à cet effet la formule officielle d’ordonnance de l’institut et inscrire les
-données suivantes:
+un vétérinaire prescrit un prémélange pour aliments médicamenteux ou un
+aliment médicamenteux pour le traitement d’un groupe d’animaux par voie orale, il
+doit utiliser à cet effet la formule officielle d’ordonnance de l’OVF et inscrire les
+données suivantes:23
 a.
 
 les nom et adresse du détenteur d’animaux;
@@ -636,13 +637,19 @@ par écrit sur la même formule officielle que l’ordonnance.
 
 rinaire et le vétérinaire cantonal reçoivent chacun une copie. Le vétérinaire conserve
 une copie dans le dossier médical.
-4 L’institut peut mettre à disposition la formule officielle d’ordonnance sous forme
+4 L’OVF peut mettre la formule officielle d’ordonnance à disposition sous forme
 
-électronique.
+électronique.24
 
 22
+23
+24
 
 RS 916.401
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
 
 9
 
@@ -668,7 +675,7 @@ installations d’exploitation
 
 à l’aide de ses propres installations techniques doit être titulaire d’une autorisation
 de fabrication de l’institut conformément aux dispositions de l’ordonnance du
-17 octobre 2001 sur les autorisations dans le domaine des médicaments23.24
+17 octobre 2001 sur les autorisations dans le domaine des médicaments25.26
 2 Aucune autorisation de fabrication n’est requise pour l’exploitation agricole qui,
 
 pour son propre cheptel:
@@ -718,8 +725,8 @@ et veille en particulier à ce que les médicaments soient manipulés de manièr
 correcte des aliments médicamenteux fabriqués dans l’exploitation. Il est habilité à
 donner des instructions dans son domaine d’activité.
 
-23
-24
+25
+26
 
 10
 
@@ -776,7 +783,7 @@ qu’elles soient faciles à nettoyer.
 tion avant sa mise en service et fournit au détenteur d’animaux de rente les instructions nécessaires à son utilisation correcte.
 3 Sont réservées les conditions de mise sur le marché conformément aux dispositions
 
-de la loi fédérale du 12 juin 2009 sur la sécurité des produits (LSPro)25.26
+de la loi fédérale du 12 juin 2009 sur la sécurité des produits (LSPro)27.28
 
 Chapitre 3
 Devoir de diligence et devoir de communication des détenteurs
@@ -788,12 +795,12 @@ Devoir de diligence
 Quiconque détient des animaux de rente est tenu de conserver et de classer, dans des
 conditions sûres et hygiéniquement irréprochables, les médicaments vétérinaires
 dont il dispose sur site, conformément aux dispositions de conservation et de stockage figurant dans l’information sur le médicament et dans les instructions
-25
-26
+27
+28
 
 RS 930.11
 Nouvelle teneur selon le ch. II 3 de l’annexe 4 à l’O du 19 mai 2010 sur la sécurité des
-produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
 
 11
 
@@ -826,12 +833,12 @@ journal des traitements et d’y consigner la maladie ou la blessure dont il s�
 3 S’agissant des animaux à onglons, ces données doivent être consignées dans le
 
 document d’accompagnement au sens de l’art. 12 de l’ordonnance du 27 juin 1995
-sur les épizooties27; s’agissant des équidés, considérés comme animaux de rente,
+sur les épizooties29; s’agissant des équidés, considérés comme animaux de rente,
 elles doivent être consignées dans le passeport équin. Pour les équidés qui sont
 abattus avant le 31 décembre de leur année de naissance, ces indications doivent
 figurer dans la confirmation d’enregistrement visée à l’art. 22, al. 2, de l’ordonnance
 du 26 octobre 2011 relative à la banque de données sur le trafic des animaux
-(BDTA)28.29
+(BDTA)30.31
 Art. 24
 
 Devoirs de diligence particuliers pour l’obtention de denrées
@@ -842,17 +849,17 @@ alimentaires
 être utilisés comme denrées alimentaires tant que le délai d’attente du médicament
 vétérinaire utilisé n’est pas échu pour les animaux correspondants. Sont réservées les
 dispositions de l’art. 10, al. 2, de l’ordonnance du 23 novembre 2005 concernant
-l’abattage d’animaux et le contrôle des viandes30.31
+l’abattage d’animaux et le contrôle des viandes32.33
 2 Le lait produit avant l’échéance du délai d’attente peut être utilisé comme aliment
 
 pour animaux de rente. Toute utilisation de ce lait doit être consignée à titre de traitement médicamenteux pour les animaux abreuvés. Il y a lieu de respecter les
 mêmes délais d’attente que pour le médicament correspondant.
 
-27
-28
 29
 30
 31
+32
+33
 
 12
 
@@ -892,7 +899,7 @@ b.
 
 les médicaments vétérinaires pour lesquels un délai d’attente doit être respecté;
 
-c.32 les médicaments utilisés selon les art. 6 et 12, sauf les médicaments visés à
+c.34 les médicaments utilisés selon les art. 6 et 12, sauf les médicaments visés à
 l’art. 13, al. 5;
 d.
 
@@ -935,7 +942,7 @@ pour des animaux de compagnie, la documentation doit indiquer de manière suffis
 naires doit consigner en outre l’ordonnance vétérinaire ou, si aucune prescription
 n’est requise, les nom et adresse du destinataire.
 
-32
+34
 
 Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
 alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RO 2005 5451).
@@ -958,7 +965,7 @@ Détenteurs d’animaux de rente
 1 Il incombe au détenteur d’animaux de rente de veiller à ce que les personnes qui
 
 utilisent un médicament vétérinaire visé à l’art. 26 consignent, dans un journal des
-traitements, les données suivantes:33
+traitements, les données suivantes:35
 a.
 
 la date de la première et de la dernière utilisation;
@@ -1020,13 +1027,13 @@ Durée d’archivage
 1 Les documents visés aux art. 10, 19 et 26 à 28, ainsi que l’original et les copies de
 
 l’ordonnance pour aliments médicamenteux et prémélanges pour aliments médicamenteux, doivent être archivés pendant trois ans, mais au moins jusqu’à la fin de
-la procédure en cours.34
+la procédure en cours.36
 2 Sont réservées les durées d’archivage plus longues stipulées par d’autres actes légi-
 
 slatifs.
 
-33
-34
+35
+36
 
 14
 
@@ -1051,7 +1058,7 @@ Compétences et attributions
 
 1 Les vétérinaires cantonaux sont responsables des contrôles et de l’exécution de la
 
-législation sur les produits thérapeutiques:35
+législation sur les produits thérapeutiques:37
 a.
 
 dans les pharmacies vétérinaires privées;
@@ -1060,7 +1067,7 @@ b.
 
 dans les commerces de détail dont l’assortiment médicamenteux est majoritairement constitué de médicaments vétérinaires;
 
-c.36 dans les exploitations enregistrées conformément à l’art. 3, al. 3, de l’ordonnance du 23 novembre 2005 sur la production primaire37.
+c.38 dans les exploitations enregistrées conformément à l’art. 3, al. 3, de l’ordonnance du 23 novembre 2005 sur la production primaire39.
 2 Ils sont notamment habilités:
 
 a.
@@ -1074,7 +1081,7 @@ b.
 présente ordonnance, ainsi que les comptabilités, et à mettre en sûreté les
 pièces justificatives;
 
-c.38 à prescrire, dans des cas particuliers, des visites des exploitations supplémentaires à celles qui sont prévues par la convention Médvét lorsque des
+c.40 à prescrire, dans des cas particuliers, des visites des exploitations supplémentaires à celles qui sont prévues par la convention Médvét lorsque des
 contrôles font apparaître des manquements compromettant la sécurité alimentaire ou la santé des animaux;
 d.
 
@@ -1096,10 +1103,10 @@ tels animaux.
 
 aux vétérinaires cantonaux, à leur demande, les données relatives aux quantités de
 médicaments vétérinaires remises aux différents acheteurs dans leurs secteurs respectifs de contrôle.
-35
-36
 37
 38
+39
+40
 
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
 contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
@@ -1115,14 +1122,16 @@ contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 
 Substances thérapeutiques
 
-4 Après entente avec l’OVF, l’OFAG, l’Office fédéral de la santé publique (OFSP),
+4 L’OVF fixe la forme et le contenu des contrôles dans des directives techniques
 
-le Service d’accréditation suisse (SAS) et les organes de contrôle, l’institut fixe dans
-une directive technique la forme et le contenu des contrôles. En collaboration avec
-les offices fédéraux compétents, il veille à ce que les contrôles prévus par la présente
-ordonnance soient coordonnés avec les contrôles relevant de la compétence desdits
-offices.
-Art. 3139
+après avoir consulté l’Office fédéral de l’agriculture (OFAG), l’Office fédéral de la
+santé publique (OFSP), le Service d’accréditation suisse (SAS) et les organes de
+contrôle. Il veille, en collaboration avec ces services, à ce que les contrôles prévus
+par la présente ordonnance soient coordonnés avec ceux relevant de la compétence
+de ces services.41
+5 Il veille à une exécution uniforme de la présente ordonnance par les cantons.42
+
+Art. 3143
 
 Fréquence et délégation des contrôles
 
@@ -1135,12 +1144,12 @@ dix ans au minimum.
 3 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
 
 ves aux contrôles des exploitations actives dans la production primaire sont régis par
-l’ordonnance du 26 octobre 2011 sur la coordination des contrôles40.
+l’ordonnance du 26 octobre 2011 sur la coordination des contrôles44.
 4 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
 
 à la norme ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents
-types d’organismes procédant à l’inspection»41 et à l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation42.
+types d’organismes procédant à l’inspection»45 et à l’ordonnance du 17 juin 1996
+sur l’accréditation et la désignation46.
 Art. 32
 
 Obligation de collaborer
@@ -1167,18 +1176,35 @@ les assister lors du prélèvement d’échantillons.
 
 2 La collaboration au contrôle ne donne droit à aucun dédommagement.
 
-Art. 33
-
-Comptes rendus périodiques à l’institut
-
-1 Les organes de contrôle rendent compte périodiquement à l’institut:
-
-39
-40
 41
 42
+43
+44
+45
+46
 
 16
+
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+RS 910.15
+Le texte de cette norme peut être consulté et obtenu auprès de l’Association suisse de
+normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+RS 946.512
+
+Médicaments vétérinaires
+
+Art. 33
+
+812.212.27
+
+Comptes rendus périodiques47
+
+1 Les organes de contrôle rendent compte périodiquement à l’OVF:48
 
 a.
 
@@ -1188,15 +1214,6 @@ b.
 
 du nombre et du type de contestations;
 
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
-contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
-RS 910.15
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-RS 946.512
-
-Médicaments vétérinaires
-
 c.
 
 des mesures administratives ordonnées;
@@ -1205,28 +1222,26 @@ d.
 
 des plaintes pénales déposées.
 
-812.212.27
+2 L’OVF évalue ces comptes rendus et les publie sous une forme appropriée.49
+3 Les organes de contrôle peuvent transmettre les rapports à l’office vétérinaire
 
-2 L’institut évalue ces comptes rendus et les publie sous une forme appropriée.
-3 Les organes de contrôle peuvent transmettre à l’office vétérinaire cantonal les
-
-rapports pour saisie dans le système d’information central au sens de l’art. 65a de
-l’ordonnance du 27 juin 1995 sur les épizooties43.44
-Art. 3445
+cantonal pour saisie dans le système d’information central au sens de l’art. 54a de la
+loi du 1er juillet 1966 sur les épizooties50.51
+Art. 3452
 
 Exigences auxquelles doivent satisfaire les organes de contrôle
 
 1 Les organes qui procèdent à des contrôles en vertu de la présente ordonnance
 
 doivent disposer d’un système d’assurance-qualité conforme aux normes internationales reconnues et être accrédités conformément à l’ordonnance du 17 juin 1996 sur
-l’accréditation et la désignation46.
+l’accréditation et la désignation53.
 2 Les contrôleurs doivent justifier de qualifications professionnelles adéquates et
 
 d’une expérience pratique; ils doivent au surplus suivre régulièrement une formation
 continue.
 3 Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans
 
-les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative47, ils doivent se récuser.
+les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative54, ils doivent se récuser.
 
 Section 2
 Exigences relatives au traitement des données de consommation
@@ -1234,13 +1249,35 @@ Art. 35
 
 Devoir de communication
 
-L’institut peut demander la mise à disposition des données suivantes:
-
-43
-44
-45
-46
+1 L’OVF peut demander la mise à disposition des données suivantes:55
 47
+48
+49
+50
+51
+52
+53
+54
+
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+RS 916.40
+Introduit par le ch. 3 de l’annexe à l’O du 15 nov. 2006 (RO 2006 5217). Nouvelle teneur
+selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1455).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+RS 946.512
+RS 172.021
+
+17
+
+812.212.27
+
+Substances thérapeutiques
 
 a.
 
@@ -1259,36 +1296,30 @@ c.
 s’agissant des autorités et des organismes concernés: les données nécessaires
 à l’exécution de la présente ordonnance.
 
-RS 916.401
-Introduit par le ch. 3 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
-1er janv. 2009 (RO 2006 5217, 2008 5587 al. let. b).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
-contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
-RS 946.512
-RS 172.021
+2 L’institut
 
-17
+transmet périodiquement à l’OVF les données relatives aux ventes
+d’antibiotiques.56
 
-812.212.27
 Art. 36
-
-Substances thérapeutiques
 
 Collections de données
 
-1 L’institut traite les données personnelles dont il dispose dans le cadre des art. 33 et
+1 L’OVF traite les données personnelles mises à sa disposition en application des
 
-35. Il établit notamment une statistique de la consommation des médicaments vétérinaires afin de surveiller l’évolution de la résistance aux antibiotiques.
+art. 33 et 35. Il s’en sert notamment pour élaborer une statistique des quantités de
+médicaments vétérinaires consommées afin de surveiller la situation en matière de
+résistance aux antibiotiques.57
 2 Les organes de contrôle compétents en vertu de la présente ordonnance sont autori-
 
 sés à traiter les données personnelles de leur propre chef.
-3 L’institut peut mettre les données recueillies à la disposition de l’OFSP, de l’OVF
+3 L’OVF et l’institut peuvent se transmettre les données collectées et les mettre à la
 
-et de l’OFAG.
+disposition de l’OFSP et de l’OFAG.58
 4 Les données peuvent être publiées sous forme anonymisée.
 5 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données48.
+sur la protection des données59.
 
 Chapitre 6
 
@@ -1305,15 +1336,37 @@ Modification de l’annexe 2
 
 Le Département fédéral de l’intérieur procède régulièrement à l’adaptation de
 l’annexe 2 en fonction des connaissances techniques et scientifiques.
+55
+56
+57
+58
+59
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1455).
+RS 235.1
+
+Médicaments vétérinaires
+
 Art. 39
+
+812.212.27
 
 Dispositions transitoires
 
-1 …49
+1 …60
 2 Les organes de contrôle doivent satisfaire aux exigences fixées à l’art. 34 dans un
 
 délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance.
-3 …50
+3 …61
 4 Les prémélanges pour aliments médicamenteux dont l’information n’indique pas si
 
 le mélange est adapté au procédé de préparation prévu (art. 19, let. c) peuvent encore
@@ -1322,23 +1375,7 @@ le mélange est adapté au procédé de préparation prévu (art. 19, let. c) pe
 habilitée à remettre des médicaments doivent être étiquetés et munis d’instructions
 d’utilisation conformément aux art. 4 et 5.
 
-48
-49
-50
-
-18
-
-RS 235.1
-Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
-les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
-Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
-les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
-
-Médicaments vétérinaires
-
 Art. 40
-
-812.212.27
 
 Entrée en vigueur
 
@@ -1348,6 +1385,14 @@ al. 2 à 4.
 2 Les art. 16, al. 1, et 25 à 29 entrent en vigueur le 1er janvier 2005.
 3 Les art. 9 et 18 à 21 entrent en vigueur le 1er juillet 2005.
 4 Les art. 8, al. 2, et 11, al. 2, let. c, entrent en vigueur le 1er janvier 2006.
+
+60
+61
+
+Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
+Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
 
 19
 
@@ -1430,7 +1475,7 @@ consignée.
 
 Substances thérapeutiques
 
-Annexe 251
+Annexe 262
 (art. 12 à 14)
 
 Liste des principes actifs en médecine vétérinaire qui,
@@ -1458,7 +1503,7 @@ K
 Tr
 V
 
-51
+62
 
 22
 
@@ -2021,8 +2066,8 @@ Plante entière D3 ou supérieure
 Lobaria pulmonaria (= Sticta
 Lichen entier
 pulmonaria)
-Ecorce
 Okoubaka aubrevillei
+Ecorce
 Phytolacca americana (= P. decandra)
 Racine
 D3 ou supérieure
@@ -2691,9 +2736,9 @@ Annexe 3
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...52
+...63
 
-52
+63
 
 32
 
@@ -2702,7 +2747,7 @@ Les mod. peuvent être consultées au RO 2004 4057
 Médicaments vétérinaires
 
 812.212.27
-Annexe 453
+Annexe 464
 (art. 10a)
 
 Substances et préparations dont l’administration
@@ -2710,7 +2755,7 @@ aux animaux de rente est interdite
 Il est interdit d’administrer aux animaux de rente les substances et les préparations
 suivantes:
 
-53
+64
 
 a.
 
