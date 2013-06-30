@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/786"
 title: "Ordonnance du 26 octobre 2011 concernant la protection des données personnelles du personnel de la Confédération (OPDC)"
 short: "OPDC"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20120101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ personnelles du personnel de la Confédération
 172.220.111.4
 
 (OPDC)
-du 26 octobre 2011 (Etat le 1er janvier 2012)
+du 26 octobre 2011 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
-vu les art. 27, al. 2, 27a, al. 6, et 27c, al. 7, de la loi du 24 mars 2000 sur
-le personnel de la Confédération (LPers)1,
+vu les art. 27, al. 2, 27a, al. 6, 27c, al. 7, 27d, al. 6, et 28, al. 1quater,
+de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)1,2
 arrête:
 
 Chapitre 1
@@ -38,10 +38,10 @@ Objet et champ d’application
 
 candidats à un emploi, aux employés et aux anciens employés de l’administration
 fédérale visés à l’art. 1, al. 1 et 2, let. a et d, de l’ordonnance du 3 juillet 2001 sur le
-personnel de la Confédération2.
+personnel de la Confédération3.
 2 Le traitement des données recueillies lors des contrôles de sécurité est régi par
 
-l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes3.
+l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes4.
 Art. 2
 
 Information des employés
@@ -59,8 +59,11 @@ RO 2011 5589
 1
 RS 172.220.1
 2
-RS 172.220.111.3
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1617).
 3
+RS 172.220.111.3
+4
 RS 120.4
 
 1
@@ -83,12 +86,12 @@ Sécurité des données
 a.
 
 par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
-des données (OLPD)4;
+des données (OLPD)5;
 
 b.
 
 par les art. 8 et 9 de l’ordonnance du 26 septembre 2003 sur l’informatique
-dans l’administration fédérale5, et
+dans l’administration fédérale6; et
 
 c.
 
@@ -111,7 +114,7 @@ Droit d’accès, de rectification et d’effacement
 d’effacement des données auprès du service du personnel ou du centre de services
 spécialisés dans la gestion du personnel concernés, de la Consultation sociale du
 personnel de l’administration fédérale (CSPers) ainsi que du service médical. Les
-art. 22, 35 et 39 sont réservés.
+art. 22, 35 et 38 sont réservés.7
 2 Les données incorrectes doivent être corrigées d’office.
 
 Section 3
@@ -129,13 +132,16 @@ préalable des employés dont les données liées à l’activité professionnel
 publiées sur Intranet, dans un organe de publication interne ou sur un tableau
 d’affichage.
 
-4
 5
+6
+7
 
 2
 
 RS 235.11
 RS 172.010.58
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1617).
 
 Protection des données personnelles
 
@@ -268,7 +274,7 @@ le système d’information repose sur une base légale;
 b.
 
 le système d’information a été annoncé au préposé fédéral à la protection des
-données, à l’exception des fichiers visés à l’art. 18 OLPD6;
+données, à l’exception des fichiers visés à l’art. 18 OLPD8;
 
 c.
 
@@ -287,7 +293,7 @@ fédérale, l’accès aux données de BV PLUS qui le concernent est supprimé p
 l’unité dont il relevait et transféré à la nouvelle unité, à l’exception des données
 visées à l’art. 27a, al. 3, let. g, LPers.
 
-6
+8
 
 4
 
@@ -363,7 +369,7 @@ du but du test;
 
 b.
 
-de l’usage qui sera fait des résultats du test, et
+de l’usage qui sera fait des résultats du test; et
 
 c.
 
@@ -503,7 +509,7 @@ Groupement Défense
 sports exploite son propre système d’information concernant les dossiers du personnel du Groupement Défense.
 2 Ce système est régi par les art. 34a à 34f de l’ordonnance du 16 décembre 2009 sur
 
-les systèmes d’information de l’armée7.
+les systèmes d’information de l’armée9.
 Art. 31
 
 Données contenues dans BV PLUS
@@ -547,7 +553,7 @@ Droit d’accès
 Les services du personnel confèrent aux employés qui demandent à consulter leur
 dossier un accès temporaire à leurs données dans E-Dossier BV.
 
-7
+9
 
 8
 
@@ -557,74 +563,207 @@ Protection des données personnelles
 
 172.220.111.4
 
-Chapitre 5
-Dossier de la Consultation sociale du personnel de
-l’administration fédérale
+Chapitre 510
+Dossier de la Consultation sociale du personnel
+de l’administration fédérale
+Section 1
+Dispositions générales
 Art. 36
-1 La CSPers traite les données nécessaires à l’exercice de ses tâches, notamment les
 
-données qui concernent la situation financière et familiale des employés.
-2 Les dossiers concernant les mesures d’aide sociale sont conservés par la CSPers.
-3 Ils sont conservés pendant cinq ans après la fin de l’application de la mesure, puis
+Contenu
 
-détruits.
+Les données contenues dans le dossier de la CSPers sont énumérées à l’annexe 4.
+Art. 36a
 
-Chapitre 6
+Conservation et destruction
 
-Données relatives à la santé
+1 Au terme de la clôture d’un cas, les données contenues dans les dossiers sont
 
+conservées par la CSPers.
+2 La durée de conservation est de cinq ans dans les cas suivants:
+
+a.
+
+conseils et soutien dans les domaines du travail, des questions sociales, de la
+santé et des questions financières;
+
+b.
+
+gestion de cas.
+
+3 Elle est de dix ans dans les cas suivants:
+
+a.
+
+conseils et soutien dans les domaines de la gestion des revenus et du règlement des dettes;
+
+b.
+
+décisions concernant les demandes de prestations au sens de l’ordonnance
+du 18 décembre 2002 concernant le fonds de secours du personnel de la
+Confédération11;
+
+c.
+
+affectations des moyens financiers destinés à l’intégration professionnelle de
+personnes handicapées dans l’administration fédérale.
+
+4 Les demandes d’affectation des moyens financiers au sens de l’al. 3, let. c, sont
+
+conservées par l’OFPER dix ans au terme de l’affectation des moyens financiers.
+5 A l’issue de leur durée de conservation, les données sont proposées aux Archives
+
+fédérales. Les données jugées sans valeur archivistique par les Archives fédérales
+sont détruites.
+
+Section 2
+
+Système d’information de la CSPers
+
+Art. 36b
+
+But
+
+Le système d’information de la CSPers sert à la gestion, à l’exploitation et à
+l’archivage électroniques des données des personnes faisant appel à ses services.
+
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1617).
+RS 172.222.023
+
+9
+
+172.220.111.4
+Art. 36c
+
+Personnel fédéral
+
+Droits d’accès
+
+La CSPers octroie dans chaque cas d’espèce, aux personnes et aux services au sens
+de l’art. 27d, al. 4, LPers, un droit d’accès temporaire et limité à une partie du
+contenu.
+Art. 36d
+
+Journalisation
+
+1 Les accès au système d’information de la CSPers et les modifications qui y sont
+
+apportées font en permanence l’objet d’un procès-verbal.
+2 Les procès-verbaux sont conservés pendant deux ans par l’OFIT.
+
+Art. 36e
+
+Responsabilité
+
+1 La CSPers est responsable du système d’information de la CSPers.
+2 L’OFIT est responsable de l’exploitation technique du système d’information de la
+
+CSPers.
+
+Chapitre 612 Données relatives à la santé
+Section 1
+Dispositions générales
 Art. 37
 
 Contenu du dossier médical
 
-Le dossier médical renferme le questionnaire d’engagement, les rapports et certificats médicaux, les constats médicaux établis par le service médical et l’évaluation
-du risque d’invalidité et de morbidité, qui sont nécessaires à l’appréciation de
-l’aptitude du candidat lors de l’engagement et de l’employé dans la suite des
-rapports de travail.
+Le dossier médical peut contenir notamment les données mentionnées à l’annexe 5.
 Art. 38
-
-Traitement des données
-
-1 Le dossier médical est exploité manuellement. Certaines données, tels le nom de
-
-l’employé et le diagnostic, peuvent être traitées dans un système d’information à des
-fins de facturation ou d’établissement des statistiques.
-2 Le système d’information sur les données médicales doit être un système fermé.
-
-Art. 39
 
 Droit d’accès
 
 Si le service médical estime que les renseignements contenus dans le dossier médical sont préjudiciables à l’employé, il peut communiquer les données à un médecin
 de confiance désigné par l’employé.
-Art. 40
+Art. 39
 
 Communication de données à des tiers
 
 1 Seules les conclusions des constats médicaux établis par le service médical sont
 
-communiquées au service du personnel. Le contenu du dossier médical n’est
-communiqué au service du personnel ou à des tiers que si l’employé a donné préalablement son consentement écrit.
+communiquées au service du personnel. Le contenu du dossier médical n’est communiqué au service du personnel ou à des tiers que si l’employé a donné préalablement son consentement écrit.
 2 Si l’employé ne donne pas son consentement, le service juridique de l’OFPER est
 
 habilité à autoriser le service médical à communiquer des données relatives à sa
 santé ou son dossier médical aux services compétents (art. 28, al. 3 et 4, LPers).
 
-9
+12
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1617).
+
+Protection des données personnelles
+
+Art. 40
 
 172.220.111.4
-Art. 41
-
-Personnel fédéral
 
 Conservation
 
 1 Le dossier médical des candidats ainsi que des employés est conservé par le service
 
-médical désigné par le Département fédéral des finances.
-2 Il est conservé pendant les 40 ans qui suivent la cessation des rapports de travail. A
+médical.
+2 Le dossier médical des employés est conservé durant les 40 ans qui suivent la
 
-l’expiration de ce délai, le dossier est détruit.
+cessation des rapports de travail.
+3 Le dossier médical des candidats qui n’ont pas été engagés est conservé durant dix
+
+ans.
+4 Les unités administratives informent le service médical de la cessation des rapports
+
+de travail des employés et du non-recrutement de candidats.
+5 A l’issue de leur durée de conservation, les données sont proposées aux Archives
+
+fédérales. Les données jugées sans valeur archivistique par les Archives fédérales
+sont détruites.
+
+Section 2
+
+Système informatique du service médical
+
+Art. 41
+
+But
+
+Le système informatique du service médical sert à la gestion, à l’exploitation et à
+l’archivage électroniques des dossiers des employés et des candidats.
+Art. 41a
+
+Droits d’accès
+
+Le service médical octroie dans chaque cas d’espèce à ses collaborateurs, selon leur
+fonction et leur rôle dans l’application, un droit d’accès temporaire et limité à une
+partie du contenu.
+Art. 41b
+
+Journalisation
+
+1 Les accès au système informatique du service médical et les modifications qui y
+
+sont apportées font en permanence l’objet d’un procès-verbal.
+2 Les procès-verbaux sont conservés pendant deux ans par le service médical.
+
+Art. 41c
+
+Responsabilité
+
+1 Le service médical est responsable du système informatique du service médical.
+2 La division informatique du propriétaire du service médical est responsable de
+
+l’exploitation technique du système informatique du service médical et prend des
+mesures organisationnelles et techniques appropriées pour sécuriser les données
+personnelles.
+
+11
+
+172.220.111.4
+
+Personnel fédéral
 
 Chapitre 7
 
@@ -636,8 +775,8 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 3 juillet 2001 concernant la protection des données personnelles
 
-dans l’administration fédérale8 est abrogée.
-2 …9
+dans l’administration fédérale13 est abrogée.
+2 …14
 
 Art. 43
 
@@ -645,16 +784,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-26 octobre 2011
+13
+14
 
-Au nom du Conseil fédéral suisse:
-La présidente de la Confédération, Micheline Calmy-Rey
-La chancelière de la Confédération, Corina Casanova
-
-8
-9
-
-10
+12
 
 [RO 2001 2251, 2009 5101]
 Les mod. peuvent être consultées au RO 2011 5589.
@@ -663,65 +796,161 @@ Les mod. peuvent être consultées au RO 2011 5589.
 
 Protection des données personnelles du personnel de la Condédération
 
-Annexe 1
+Annexe 115
 (art. 8 et 10, al. 4)
 
 BV PLUS
 Données, étendue de l’accès et autorisation de traitement des données
 Légende
 Remarque
+
+Etendue
+
+But
+
 M1)
 M2)
-M3)
-M
-S
-G
-
-11
 
 Mutation, sur demande écrite de l’UA
 Mutation en cas d’urgence technique
-Mutation, seulement via le portail RH
-Mutation
-Lecture
-Approbation
 
-Etendue
 A
 B
+
+1
+2
+
+Gestion du personnel
+Contrôle de gestion/approbation
+
+M3)
+M
+S
+
+Mutation via le portail RH seulement
+Mutation
+Lecture
+
 C
 D
 E
 
-But
-
-Toute l’administration fédérale
-1
-Plusieurs BUKR, sur demande
-2
-Propre BUKR
 3
-Propres données
 4
-Propres données et celles des subordonnés 5
-6
+5
 
-Gestion du personnel
-Contrôle de gestion/Approbation
-Révisions (limitées dans le temps)
+Révisions
 Contrôle de gestion
 Assistance opérationnelle
+
+G
+
+Approbation
+
+6
+
 Exploitation technique
 
+15
+
+13
+
+Toute l’administration fédérale
+Plusieurs circonscriptions comptables,
+sur demande
+Propre circonscription comptable
+Propres données
+Propres données et celles des
+subordonnés
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1617).
+
 172.220.111.4
+
+14
+
+3
+A
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+3
+A
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+Services financiers
+
+Services du personnel
+
+S
+
+Supérieurs hiérarchiques
 
 M2)
 6
 A
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
 
-3
+Réviseurs
+
+CDF
+
+S
+M1)
+5
 A
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
 
+Collaborateurs
+
+Via le portail seulement
+Lecture seulement
+Mutation
+But
+Etendue
 Mesures concernant le personnel
 Affectation organisationnelle
 Données sur la personne
@@ -733,74 +962,11 @@ Durée théorique du travail
 Rémunération de base
 Coordonnées bancaires
 Virements externes
+Indemnités et retenues permanentes
 
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
+OFIT-CCSAP (Support)
 
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-12
-
-S
-
-Services financiers
-
-Services du personnel
-
-S
-
-Responsables hiérarchiques
-
-M1)
-5
-A
-
-Collaborateurs
-
-Via le portail seulement
-Lecture seulement
-Mutation
-But
-Etendue
-
-Réviseurs
-
-CDF
-
-OFIT-CCSAP (support)
-
-OFPER-CCHR (support)
+OFPPER-CCHR (Support)
 
 Dénomination
 
@@ -814,15 +980,13 @@ S, G, M3)
 
 1
 D
+S
+S
+M3)
+M3)
 
 1, 2
 E
-
-S
-S
-M3)
-M3)
-
 S
 S
 M3)
@@ -840,42 +1004,26 @@ S
 S
 
 S
-
-3
-A
-
 M
 1
 B
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
 
 M
 1
 C
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
 M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
 M
 M
 M
@@ -892,16 +1040,11 @@ M
 C
 S
 
-13
+15
 
 S
 
 S
-
-S
-S
-S
-
 S
 
 M
@@ -921,7 +1064,6 @@ M
 M
 M
 
-M
 M
 M
 M
@@ -938,6 +1080,7 @@ M
 M
 M
 M
+M
 
 Collaborateurs
 
@@ -951,8 +1094,8 @@ M2)
 M2)
 M2)
 M2)
+M2)
 
-S
 S
 S
 S
@@ -969,7 +1112,20 @@ M1)
 M1)
 M1)
 M1)
+M1)
 
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 S
 S
 S
@@ -978,7 +1134,6 @@ S
 
 Centres de services spécialisés
 
-M2)
 M2)
 M2)
 M2)
@@ -996,20 +1151,18 @@ M1)
 M1)
 M1)
 M1)
-M1)
 
 CDF
 
-OFIT-CCSAP (support)
+OFIT-CCSAP (Support)
 
-Indemnités et retenues permanentes
 Paiements complémentaires
 Eléments du contrat
 Gestion des déplacements
 Suivi des échéances
-Famille / Personnes de référence
+Famille / personnes de référence
 Formation
-Autres / Précédents employeurs
+Autres / précédents employeurs
 Qualifications
 Evaluations
 Ventilation des coûts
@@ -1019,8 +1172,9 @@ Statistiques
 Fonction interne
 Instructions
 Assurances sociales suisses
+Assurances
 
-OFPER-CCHR (support)
+OFPPER-CCHR (Support)
 
 Dénomination
 
@@ -1031,7 +1185,7 @@ S
 
 S
 
-Responsables hiérarchiques
+Supérieurs hiérarchiques
 
 172.220.111.4
 
@@ -1058,7 +1212,7 @@ S
 
 172.220.111.4
 
-14
+16
 
 Réviseurs
 
@@ -1156,7 +1310,7 @@ M
 M
 M
 
-Responsables hiérarchiques
+Supérieurs hiérarchiques
 
 CDF
 
@@ -1180,9 +1334,8 @@ M1)
 
 Collaborateurs
 
-OFIT-CCSAP (support)
+OFIT-CCSAP (Support)
 
-Assurances
 Données fiscales suisses
 Prêts de matériel
 Dates de gestion
@@ -1191,16 +1344,17 @@ Statut de séjour
 Information de saisie des temps
 Affiliations
 Remboursements de prêts
-Service militaire/civil
-Compensation des droits au congé
+Service militaire / civil
+Compensation des droits de congé
 Communication
 Messages
 Données de base de la caisse de pensions
 Valeurs individuelles de la caisse de pensions
 Mesures complémentaires
 Valeurs par défaut de la feuille de saisie des temps
+Activité accessoire
 
-OFPER-CCHR (support)
+OFPPER-CCHR (Support)
 
 Dénomination
 
@@ -1232,87 +1386,12 @@ S
 
 172.220.111.4
 
-15
-
-Réviseurs
-
-Centres de services spécialisés
-
-Services du personnel
-
-M2)
-
-S
-
-S
+17
 
 M
 
 M
 
-M1)
-
-M2)
-
-S
-
-S
-
-M
-
-M
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-S
-S
-S
-S
-
-S
-S
-S
-S
-
-S
-S
-S
-S
-S
-S
-S
-S
-
-S
-S
-S
-S
 S
 S
 S
@@ -1323,6 +1402,7 @@ M
 M
 M
 S
+M
 M
 M
 M
@@ -1345,18 +1425,88 @@ M
 M
 M
 M
+M
 
-Responsables hiérarchiques
+S
+S
+S
+S
+S
+S
+S
+S
+S
 
-CDF
+S
 
-M1)
+Supérieurs hiérarchiques
+
+S
 
 Collaborateurs
 
-OFIT-CCSAP (support)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
 
-Activité accessoire
+Services du personnel
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+Centres de services spécialisés
+
+M2)
+
+Réviseurs
+
+M1)
+
+CDF
+
+OFIT-CCSAP (Support)
+
 Statut d’exportation
 Compensations du contingent horaire
 Information sur la transmission des données
@@ -1372,9 +1522,10 @@ Rémunération théorique
 Poste vacant
 Caractéristiques d’imputation (unité d’organisation, poste)
 Durée du travail (unité d’organisation, poste)
-Catégorie/Statut de salariés
+Catégorie / statut de salariés
+Répartition des coûts (unité d’organisation, poste)
 
-OFPER-CCHR (support)
+OFPPER-CCHR (Support)
 
 Dénomination
 
@@ -1402,13 +1553,8 @@ S
 
 172.220.111.4
 
-16
+18
 
-S
-S
-S
-
-M
 M
 M
 M
@@ -1425,13 +1571,12 @@ M
 M
 S
 
-Responsables hiérarchiques
+Supérieurs hiérarchiques
 
 S
 S
 S
 
-M
 M
 M
 M
@@ -1451,14 +1596,23 @@ S
 Collaborateurs
 
 S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 
 Services financiers
 
-S
-
-Services du personnel
-
-M2)
 M2)
 M2)
 M2)
@@ -1475,30 +1629,30 @@ M2)
 M2)
 M2)
 
-Réviseurs
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
+Services du personnel
 
 CDF
 
-OFIT-CCSAP (support)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
 
-Répartition des coûts (unité d’organisation, poste)
+Réviseurs
+
+OFIT-CCSAP (Support)
+
 Adresses (unité d’organisation)
 Catégorie de personnel
 Absences
@@ -1515,7 +1669,7 @@ Droits à l’étranger
 Informations complémentaires sur la rémunération de base
 Autorisations
 
-OFPER-CCHR (support)
+OFPPER-CCHR (Support)
 
 Dénomination
 
@@ -1547,8 +1701,6 @@ M3)
 
 S
 G
-
-S
 
 Protection des données personnelles du personnel de la Confédération
 
@@ -1575,7 +1727,7 @@ Lettre de motivation
 Curriculum vitae
 Certificats, diplômes, références et autres documents
 
-17
+19
 
 172.220.111.4
 
@@ -1702,7 +1854,7 @@ Evaluation de l’aptitude médicale
 
 Certificats médicaux
 
-18
+20
 
 Protection des données personnelles du personnel de la Confédération
 
@@ -1796,10 +1948,149 @@ Formalités de transfert
 
 Catégories de personnel déterminées
 
-19
+21
 
 172.220.111.4
 
-20
+Administration fédérale
+
+Annexe 416
+(art. 36)
+
+Données du dossier de la CSPers
+1
+
+Données de base
+
+1.1
+
+Coordonnées
+
+1.2
+
+Relations
+
+1.3
+
+Rapports de travail
+
+1.4
+
+Rentes
+
+1.5
+
+Domaines de conseil
+
+2
+
+Cas concrets
+
+2.1
+
+Journal
+
+2.2
+
+Analyse de la situation
+
+2.3
+
+Données de base de la gestion de cas
+
+2.4
+
+Plan d’intégration (y compris évaluation dans le cadre de la gestion de cas
+par la CSPers)
+
+2.5
+
+Versement du salaire / incapacité de travail
+
+2.6
+
+Allocation de moyens financiers destinés à l’intégration professionnelle
+
+2.7
+
+Demande au fonds de secours du personnel de la Confédération
+
+16
+
+22
+
+Introduite par le ch. II al. 2 de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1617).
+
+Protection des données personnelles du personnel de la Confédération
+
+172.220.111.4
+Annexe 517
+(art. 37)
+
+Données du dossier médical
+1
+
+Données de base
+
+1.1
+
+Coordonnées (nom, prénom, date de naissance, numéro AVS, profession,
+qualifications, fonction, supérieur hiérarchique, etc.)
+
+1.2
+
+Médecins et hôpitaux
+
+1.3
+
+Catégories professionnelles
+
+1.4
+
+Services et lieux de service
+
+1.5
+
+Unité d’imputation
+
+2
+
+Cas concrets
+
+2.1
+
+Correspondance (services, rapports médicaux, collaborateurs ou leurs représentants, par ex. avocat, syndicat, etc.)
+
+2.2
+
+Saisie des prestations
+
+2.3
+
+Fixations de dates
+
+2.4
+
+Résultats des examens
+
+2.5
+
+Diagnostics
+
+2.6
+
+Aptitude médicale
+
+17
+
+Introduite par le ch. II al. 2 de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1617).
+
+23
+
+172.220.111.4
+
+24
 
 Administration fédérale

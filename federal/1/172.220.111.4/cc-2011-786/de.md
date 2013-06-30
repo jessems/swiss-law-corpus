@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/786"
 title: "Verordnung vom 26. Oktober 2011 über den Schutz von Personendaten des Bundespersonals (BPDV)"
 short: "BPDV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20120101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,8 +20,8 @@ des Bundespersonals
 vom 26. Oktober 2011 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 27 Absatz 2, 27a Absatz 6 und 27c Absatz 7 des
-Bundespersonalgesetzes vom 24. März 20001 (BPG),
+gestützt auf die Artikel 27 Absatz 2, 27a Absatz 6, 27c Absatz 7, 27d Absatz 6 und
+28 Absatz 1quater des Bundespersonalgesetzes vom 24. März 20001 (BPG),2
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -32,10 +32,10 @@ Gegenstand und Geltungsbereich
 
 1 Diese Verordnung regelt die Bearbeitung der Personendaten von Bewerberinnen
 
-und Bewerbern sowie von Angestellten und ehemaligen Angestellten der Bundesverwaltung nach Artikel 1 Absätze 1 und 2 Buchstaben a und d der Bundespersonalverordnung vom 3. Juli 20012.
+und Bewerbern sowie von Angestellten und ehemaligen Angestellten der Bundesverwaltung nach Artikel 1 Absätze 1 und 2 Buchstaben a und d der Bundespersonalverordnung vom 3. Juli 20013.
 2 Die Bearbeitung der Daten, die im Rahmen der Sicherheitsprüfungen erhoben wer-
 
-den, richtet sich nach der Verordnung vom 4. März 20113 über die Personensicherheitsprüfungen.
+den, richtet sich nach der Verordnung vom 4. März 20114 über die Personensicherheitsprüfungen.
 Art. 2
 
 Information der Angestellten
@@ -51,8 +51,10 @@ AS 2011 5589
 1
 SR 172.220.1
 2
-SR 172.220.111.3
+Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1617).
 3
+SR 172.220.111.3
+4
 SR 120.4
 
 1
@@ -71,12 +73,12 @@ Datensicherheit
 
 a.
 
-der Verordnung vom 14. Juni 19934 zum Bundesgesetz über den Datenschutz (VDSG);
+der Verordnung vom 14. Juni 19935 zum Bundesgesetz über den Datenschutz (VDSG);
 
 b.
 
 den Artikeln 8 und 9 der Bundesinformatikverordnung vom 26. September
-20035; und
+20036; und
 
 c.
 
@@ -97,7 +99,7 @@ Auskunfts-, Berichtigungs- und Löschungsrecht
 
 recht beim jeweiligen Personaldienst oder Fachdienstleistungszentrum Personal, bei
 der Personal- und Sozialberatung der Bundesverwaltung (PSB) sowie dem ärztlichen
-Dienst geltend machen. Vorbehalten bleiben die Artikel 22, 35 und 39.
+Dienst geltend machen. Vorbehalten bleiben die Artikel 22, 35 und 38.7
 2 Unrichtige Daten sind von Amtes wegen zu berichtigen.
 
 3. Abschnitt: Bekanntgabe von Daten
@@ -115,13 +117,15 @@ am Anschlagbrett veröffentlicht werden sollen.
 Angestellte, die mit der Veröffentlichung nicht einverstanden sind, dies jederzeit
 schriftlich mitteilen können.
 
-4
 5
+6
+7
 
 2
 
 SR 235.11
 SR 172.010.58
+Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1617).
 
 Schutz von Personendaten
 
@@ -242,7 +246,7 @@ für das Informationssystem eine Rechtsgrundlage vorhanden ist;
 
 b.
 
-das Informationssystem beim Eidgenössischen Datenschutzbeauftragten angemeldet ist, mit Ausnahme der Datensammlungen nach Artikel 18 VDSG6;
+das Informationssystem beim Eidgenössischen Datenschutzbeauftragten angemeldet ist, mit Ausnahme der Datensammlungen nach Artikel 18 VDSG8;
 
 c.
 
@@ -261,7 +265,7 @@ auf das BV PLUS für alle Daten, die diese Angestellten betreffen, entzogen und 
 neuen Verwaltungseinheit übertragen, mit Ausnahme der Daten nach Artikel 27a
 Absatz 3 Buchstabe g BPG.
 
-6
+8
 
 4
 
@@ -459,7 +463,7 @@ Verteidigung
 betreibt ein eigenes Informationssystem für die Personaldossiers der Gruppe Verteidigung.
 2 Dieses System wird in den Artikeln 34a–34f der Verordnung vom 16. Dezember
 
-20097 über die militärischen Informationssysteme geregelt.
+20099 über die militärischen Informationssysteme geregelt.
 Art. 31
 
 Daten aus BV PLUS
@@ -506,7 +510,7 @@ Die Personaldienste gewähren den Angestellten, die Einsicht in ihr Personaldoss
 verlangen, einen zeitlich beschränkten Zugriff auf ihre Daten im E-Personaldossier
 BV.
 
-7
+9
 
 8
 
@@ -516,44 +520,109 @@ Schutz von Personendaten
 
 172.220.111.4
 
-5. Kapitel:
+5. Kapitel:10
 Dossier der Personal- und Sozialberatung der Bundesverwaltung
+1. Abschnitt: Allgemeine Bestimmungen
 Art. 36
-1 Die PSB bearbeitet die zur Erfüllung ihrer Aufgaben erforderlichen Daten, insbe-
 
-sondere diejenigen über die finanzielle und familiäre Situation der Angestellten.
-2 Die Dossiers über Sozialmassnahmen werden bei der PSB aufbewahrt.
-3 Die Dossiers werden nach der Umsetzung der Massnahmen während fünf Jahren
+Inhalt
 
-aufbewahrt und anschliessend vernichtet.
+Die im Dossier der PSB enthaltenen Daten sind in Anhang 4 aufgeführt.
+Art. 36a
 
-6. Kapitel: Gesundheitsdaten
+Aufbewahrung und Vernichtung
+
+1 Die Daten des Dossiers werden nach Fallabschluss bei der PSB aufbewahrt.
+2 Die Aufbewahrungsfrist beträgt fünf Jahre bei:
+
+a.
+
+Beratungen und Unterstützung in den Bereichen Arbeit, Soziales, Gesundheit und Finanzen;
+
+b.
+
+Fallführung (Case Management).
+
+3 Sie beträgt zehn Jahre bei:
+
+a.
+
+Beratungen und Unterstützung im Bereich Einkommensverwaltung und bei
+Schuldenregulierungen;
+
+b.
+
+Entscheiden über Leistungsgesuche nach der Verordnung vom 18. Dezember 200211 über den Unterstützungsfonds für das Bundespersonal;
+
+c.
+
+Mittelzuteilungen für die berufliche Integration von Menschen mit Behinderungen in die Bundesverwaltung.
+
+4 Die Anträge um Mittelzuteilung nach Absatz 3 Buchstabe c werden beim EPA
+
+nach Abschluss der Mittelzuteilung zehn Jahre aufbewahrt.
+5 Nach Ablauf der Aufbewahrungsfrist werden die Daten dem Bundesarchiv zur
+
+Übernahme angeboten. Die vom Bundesarchiv als nicht archivwürdig bezeichneten
+Daten werden vernichtet.
+
+2. Abschnitt: Informationssystem der PSB
+Art. 36b
+
+Zweck
+
+Das Informationssystem der PSB dient der elektronischen Verwaltung, Bewirtschaftung und Ablage von Daten der Personen, die an sie gelangen.
+Art. 36c
+
+Zugriffsrechte
+
+Die PSB erteilt im Einzelfall den Personen und Stellen nach Artikel 27d Absatz 4
+BPG ein zeitlich und inhaltlich beschränktes Zugriffsrecht.
+
+10
+11
+
+Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1617).
+SR 172.222.023
+
+9
+
+172.220.111.4
+Art. 36d
+
+Bundespersonal
+
+Protokollierung
+
+1 Die Zugriffe und Änderungen im Informationssystem der PSB werden laufend
+
+protokolliert.
+2 Die Protokolle werden während zwei Jahren vom BIT aufbewahrt.
+
+Art. 36e
+
+Verantwortlichkeit
+
+1 Die PSB ist für das Informationssystem der PSB verantwortlich.
+2 Das BIT ist für den technischen Betrieb des Informationssystems der PSB verant-
+
+wortlich.
+
+6. Kapitel:12 Gesundheitsdaten
+1. Abschnitt: Allgemeine Bestimmungen
 Art. 37
 
 Inhalt der medizinischen Akten
 
-Die medizinischen Akten enthalten den Anstellungsfragebogen, die Arztberichte und
--zeugnisse, die ärztlichen Feststellungen des ärztlichen Dienstes sowie die Beurteilung des Invaliditäts- und Morbiditätsrisikos, die für die Eignungsbeurteilung der
-Bewerberinnen und Bewerber bei der Anstellung und der Angestellten während des
-Arbeitsverhältnisses notwendig sind.
+Die medizinischen Akten können insbesondere die in Anhang 5 aufgeführten Daten
+enthalten.
 Art. 38
-
-Datenbearbeitung
-
-1 Die medizinischen Akten werden in Papierform gesammelt. Bestimmte Daten, wie
-
-beispielsweise der Name der angestellten Person und die Diagnose, können zwecks
-Fakturierung oder im Hinblick auf die Erhebung statistischer Daten in einem Informationssystem bearbeitet werden.
-2 Das Informationssystem für medizinische Daten muss ein geschlossenes System
-sein.
-
-Art. 39
 
 Auskunftsrecht
 
 Ist der ärztliche Dienst der Ansicht, die Angaben in den medizinischen Akten könnten der angestellten Person schaden, so kann er die darin enthaltenen Daten einer
 von ihr bezeichneten Vertrauensärztin oder einem von ihr bezeichneten Vertrauensarzt mitteilen.
-Art. 40
+Art. 39
 
 Weitergabe von Daten an Dritte
 
@@ -562,39 +631,91 @@ Weitergabe von Daten an Dritte
 des ärztlichen Dienstes weitergegeben. Der Inhalt der medizinischen Akten wird
 dem Personaldienst oder Dritten nur dann weitergegeben, wenn die Betroffenen ihre
 schriftliche Einwilligung erteilt haben.
-
-9
-
-172.220.111.4
-
-Bundespersonal
-
 2 Wenn die Betroffenen ihre Einwilligung nicht erteilt haben, ist der Rechtsdienst
 
 des EPA befugt, dem ärztlichen Dienst die Erlaubnis zu geben, den zuständigen
 Stellen Gesundheitsdaten oder medizinische Akten weiterzugeben (Art. 28 Abs. 3
 und 4 BPG).
-Art. 41
+Art. 40
 
 Aufbewahrung
 
 1 Die medizinischen Akten der Bewerberinnen und Bewerber sowie der Angestellten
 
-werden bei dem vom Eidgenössischen Finanzdepartement bezeichneten ärztlichen
-Dienst aufbewahrt.
-2 Sie werden nach Beendigung des Arbeitsverhältnisses noch 40 Jahre aufbewahrt.
+werden beim ärztlichen Dienst aufbewahrt.
+2 Die medizinischen Akten der Angestellten werden nach Beendigung des Arbeits-
 
-Nach Ablauf dieser Frist werden die Akten vernichtet.
+verhältnisses 40 Jahre aufbewahrt.
+12
+
+10
+
+Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1617).
+
+Schutz von Personendaten
+
+172.220.111.4
+
+3 Die medizinischen Akten der Bewerberinnen und Bewerber, die nicht angestellt
+wurden, werden zehn Jahre aufbewahrt.
+4 Die Verwaltungseinheiten informieren den ärztlichen Dienst über die Beendigung
+
+des Arbeitsverhältnisses der Angestellten und über die Nichtanstellung von Bewerberinnen und Bewerbern.
+5 Nach Ablauf der Aufbewahrungsfrist werden die Daten dem Bundesarchiv zur
+
+Übernahme angeboten. Die vom Bundesarchiv als nicht archivwürdig bezeichneten
+Daten werden vernichtet.
+
+2. Abschnitt: Informatiksystem des ärztlichen Dienstes
+Art. 41
+
+Zweck
+
+Das Informatiksystem des ärztlichen Dienstes dient der elektronischen Verwaltung,
+Bewirtschaftung und Ablage von Akten der Angestellten sowie der Bewerberinnen
+und Bewerber.
+Art. 41a
+
+Zugriffsrechte
+
+Der ärztliche Dienst erteilt im Einzelfall seinen Mitarbeitenden nach ihrer Funktion
+und Rolle in der Applikation ein zeitlich und inhaltlich beschränktes Zugriffsrecht.
+Art. 41b
+
+Protokollierung
+
+1 Die Zugriffe und Änderungen im Informatiksystem des ärztlichen Dienstes werden
+
+laufend protokolliert.
+2 Die Protokolle werden während zwei Jahren vom ärztlichen Dienst aufbewahrt.
+
+Art. 41c
+
+Verantwortlichkeit
+
+1 Der ärztliche Dienst ist für das Informatiksystem des ärztlichen Dienstes verant-
+
+wortlich.
+2 Die Informatikabteilung des Eigners des ärztlichen Dienstes ist für den technischen
+
+Betrieb des Informatiksystems des ärztlichen Dienstes verantwortlich und trifft
+angemessene organisatorische und technische Massnahmen zur Sicherung der Personendaten.
+
+11
+
+172.220.111.4
+
+Bundespersonal
 
 7. Kapitel: Schlussbestimmungen
 Art. 42
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 3. Juli 20018 über den Schutz von Personaldaten in der
+1 Die Verordnung vom 3. Juli 200113 über den Schutz von Personaldaten in der
 
 Bundesverwaltung wird aufgehoben.
-2 …9
+2 …14
 
 Art. 43
 
@@ -602,10 +723,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-8
-9
+13
+14
 
-10
+12
 
 [AS 2001 2251, 2009 5101 Art. 17]
 Die Änderung kann unter AS 2011 5589 konsultiert werden.
@@ -614,7 +735,7 @@ Die Änderung kann unter AS 2011 5589 konsultiert werden.
 
 Schutz von Personaldaten in der Bundesverwaltung
 
-Anhang 1
+Anhang 115
 (Art. 8 und 10 Abs. 4)
 
 BV PLUS
@@ -628,7 +749,9 @@ M
 S
 G
 
-11
+15
+
+13
 
 Mutieren nur mit schriftl. Auftrag VE
 Mutieren nur für betriebliche Notfälle
@@ -655,27 +778,111 @@ E
 6
 
 Ganze BV
-Mehrere BUKR im Auftrag
-Eigener BUKR
+Mehrere Buchungskreise im Auftrag
+Eigener Buchungskreis
 Eigene Daten
 Eigene und Daten unterstellte MA
 
+Fassung gemäss Ziff. II Abs. 1 der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1617).
+
 Personalbewirtschaftung
 Controlling/Genehmigung
-Revisionen (zeitlich begrenzt)
+Revisionen
 Controlling
 Betriebsunterstützung
 Technischer Betrieb
 
 172.220.111.4
 
-M2)
-6
-A
+14
+
+Vorgesetzte
 
 3
 A
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 
+Mitarbeitende
+
+3
+A
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+Finanzdienste
+
+S
+
+Personaldienste
+
+S
+
+Fachdienstleistungszentren
+
+BIT-CCSAP (Support pflegen)
+
+M2)
+6
+A
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
+Revisoren
+
+M1)
+5
+A
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+EFK
+
+Nur via Portal
+Nur sichten
+Mutieren
+Zweck
+Umfang
 Personalmassnahmen
 Organisatorische Zuordnung
 Daten zur Person
@@ -687,74 +894,7 @@ Sollarbeitszeit
 Basisbezüge
 Bankverbindungen
 Externe Überweisungen
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-12
-
-S
-
-Finanzdienste
-
-Personaldienste
-
-Fachdienstleistungszentren
-
-S
-
-Vorgesetzte
-
-M1)
-5
-A
-
-Mitarbeitende
-
-Nur via Portal
-Nur sichten
-Mutieren
-Zweck
-Umfang
-
-Revisoren
-
-EFK
-
-BIT-CCSAP (Support pflegen)
+Wiederkehrende Be- und Abzüge
 
 EPA-CCHR (Support pflegen)
 
@@ -768,15 +908,13 @@ S, G, M3)
 
 1
 D
+S
+S
+M3)
+M3)
 
 1, 2
 E
-
-S
-S
-M3)
-M3)
-
 S
 S
 M3)
@@ -794,42 +932,26 @@ S
 S
 
 S
-
-3
-A
-
 M
 1
 B
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
 
 M
 1
 C
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
 M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
 M
 M
 M
@@ -846,16 +968,11 @@ M
 C
 S
 
-13
+15
 
 S
 
 S
-
-S
-S
-S
-
 S
 
 M
@@ -875,7 +992,6 @@ M
 M
 M
 
-M
 M
 M
 M
@@ -884,6 +1000,7 @@ M
 M
 M
 EDA
+M
 M
 M
 M
@@ -905,8 +1022,8 @@ M2)
 M2)
 M2)
 M2)
+M2)
 
-S
 S
 S
 S
@@ -923,7 +1040,20 @@ M1)
 M1)
 M1)
 M1)
+M1)
 
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 S
 S
 S
@@ -932,7 +1062,6 @@ S
 
 Fachdienstleistungszentren
 
-M2)
 M2)
 M2)
 M2)
@@ -950,13 +1079,11 @@ M1)
 M1)
 M1)
 M1)
-M1)
 
 EFK
 
 BIT-CCSAP (Support pflegen)
 
-Wiederkehrende Be- und Abzüge
 Ergänzende Zahlungen
 Vertragsbestandteile
 Reiseprivilegien
@@ -973,6 +1100,7 @@ Statistiken
 Betriebliche Funktionen
 Belehrungen
 Sozialversicherung Schweiz
+Versicherungen
 
 EPA-CCHR (Support pflegen)
 
@@ -1012,7 +1140,7 @@ S
 
 172.220.111.4
 
-14
+16
 
 Fachdienstleistungszentren
 
@@ -1138,7 +1266,6 @@ Finanzdienste
 
 BIT-CCSAP (Support pflegen)
 
-Versicherungen
 Steuerdaten CH
 Leihgaben
 Datumsangaben
@@ -1155,6 +1282,7 @@ Grunddaten Pensionskasse
 Individuelle Werte Pensionskasse
 Ergänzende Massnahmen
 Vorschlagswerte Arbeitszeitblatt
+Nebentätigkeit
 
 EPA-CCHR (Support pflegen)
 
@@ -1186,30 +1314,85 @@ S
 
 172.220.111.4
 
-15
+17
+
+M
+
+S
+S
+S
+S
+
+M
+M
+M
+M
+S
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+S
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+S
+
+Vorgesetzte
+
+M
+
+Mitarbeitende
+
+S
+
+Finanzdienste
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
 
 Personaldienste
 
-S
-
-S
-
-M
-
-M
-
 M1)
-
-M2)
-
-S
-
-S
-
-M
-
-M
-
 M1)
 M1)
 M1)
@@ -1224,30 +1407,6 @@ M1)
 M1)
 M1)
 
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-S
-S
-S
-S
-
-S
-S
-S
-S
-
 S
 S
 S
@@ -1256,7 +1415,6 @@ S
 S
 S
 S
-
 S
 S
 S
@@ -1265,68 +1423,35 @@ S
 S
 S
 S
-
-M
-M
-M
-M
 S
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-M
-S
-M
-M
-M
-M
-M
-M
-M
-M
-
-Vorgesetzte
 
 Fachdienstleistungszentren
 
 M2)
 
-Mitarbeitende
-
-Revisoren
+EFK
 
 M1)
 
-Finanzdienste
+Revisoren
 
-EFK
-
-Nebentätigkeit
 Exportstatus
 Zeitkontingentabgeltungen
 Datenübertragungsinformation
 Ortszuschlag Amt
 Planung Personalkosten
 Aus- und Weiterbildungskosten CH
-Objekt (Org-Einheit, Plste)
+Objekt (Org-Einheit, Planstelle)
 Objekt (Stelle)
 Verknüpfung
-Verbale Beschreibung (Org-Einheit, Plste)
-Abteilung Stab (Org-Einheit, Plste)
+Verbale Beschreibung (Org-Einheit, Planstelle)
+Abteilung Stab (Org-Einheit, Planstelle)
 Sollbezahlung
 Vakanz
-Kontierungsmerkmale (Org-Einheit, Plste)
-Arbeitszeit (Org-Einheit, Plste)
+Kontierungsmerkmale (Org-Einheit, Planstelle)
+Arbeitszeit (Org-Einheit, Planstelle)
 Mitarbeitergruppe / -kreis
+Kostenverteilung (Org-Einheit, Planstelle)
 
 BIT-CCSAP (Support pflegen)
 
@@ -1356,15 +1481,10 @@ S
 
 172.220.111.4
 
-16
+18
 
 Vorgesetzte
 
-S
-S
-S
-
-M
 M
 M
 M
@@ -1401,20 +1521,28 @@ M
 M
 M
 M
-M
 S
 
 Finanzdienste
 
 S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 
 Personaldienste
 
-S
-
-Fachdienstleistungszentren
-
-M2)
 M2)
 M2)
 M2)
@@ -1431,30 +1559,30 @@ M2)
 M2)
 M2)
 
-Revisoren
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
+Fachdienstleistungszentren
 
 EFK
 
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+Revisoren
+
 BIT-CCSAP (Support pflegen)
 
-Kostenverteilung (Org-Einheit, Plste)
 Adressen (Org-Einheit)
 Personalkategorie
 Abwesenheiten
@@ -1502,8 +1630,6 @@ M3)
 S
 G
 
-S
-
 Schutz von Personaldaten in der Bundesverwaltung
 
 172.220.111.4
@@ -1529,7 +1655,7 @@ Motivationsschreiben
 Lebenslauf
 Zeugnisse, Diplome, Referenzen und weitere Dokumente
 
-17
+19
 
 172.220.111.4
 
@@ -1655,7 +1781,7 @@ Beurteilung der medizinischen Tauglichkeit
 
 Arztzeugnisse
 
-18
+20
 
 Schutz von Personaldaten in der Bundesverwaltung
 
@@ -1749,10 +1875,148 @@ Austrittsformalitäten
 
 Besondere Personalkategorien
 
-19
+21
 
 172.220.111.4
 
-20
+Organisation der Bundesverwaltung
+
+Anhang 416
+(Art. 36)
+
+Daten des Dossiers der PSB
+1
+
+Stammdaten
+
+1.1
+
+Personalien
+
+1.2
+
+Beziehungen
+
+1.3
+
+Arbeitsverhältnis
+
+1.4
+
+Renten
+
+1.5
+
+Beratungsbereiche
+
+2
+
+Falldaten
+
+2.1
+
+Journal
+
+2.2
+
+Situationsanalyse
+
+2.3
+
+Grunddaten Case Management
+
+2.4
+
+Integrationsplan (inkl. Auswertung im Rahmen des Case Managements
+PSB)
+
+2.5
+
+Lohnfortzahlung/Arbeitsunfähigkeit
+
+2.6
+
+Mittelzuteilung berufliche Integration
+
+2.7
+
+Gesuch an den Unterstützungsfonds für das Bundespersonal
+
+16
+
+22
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1617).
+
+Schutz von Personaldaten in der Bundesverwaltung
+
+172.220.111.4
+Anhang 517
+(Art. 37)
+
+Daten der medizinischen Akten
+1
+
+Stammdaten
+
+1.1
+
+Personalien (Name, Vorname, Geburtsdatum, AHV-Nummer, Beruf, Qualifikation, Funktion, vorgesetzte Person etc.)
+
+1.2
+
+Ärztinnen und Ärzte, Spitäler
+
+1.3
+
+Berufskategorien
+
+1.4
+
+Dienststellen und -orte
+
+1.5
+
+Kostenträger
+
+2
+
+Falldaten
+
+2.1
+
+Korrespondenz (Dienststellen, Arztberichte, Mitarbeitende oder deren Vertretung, wie eine Anwältin oder ein Anwalt, eine Gewerkschaft etc.)
+
+2.2
+
+Leistungserfassung
+
+2.3
+
+Terminierungen
+
+2.4
+
+Untersuchungsresultate
+
+2.5
+
+Diagnosen
+
+2.6
+
+Medizinische Eignung
+
+17
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1617).
+
+23
+
+172.220.111.4
+
+24
 
 Organisation der Bundesverwaltung
