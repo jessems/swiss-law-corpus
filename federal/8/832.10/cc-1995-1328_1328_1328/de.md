@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)"
 short: "KVG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.10
 
 (KVG)
-vom 18. März 1994 (Stand am 1. Januar 2013)
+vom 18. März 1994 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34bis der Bundesverfassung1,2
@@ -1230,7 +1230,7 @@ Bundesgesetz
 
 m.80 Transport- und Rettungsunternehmen;
 n.81 Einrichtungen, die der ambulanten Krankenpflege durch Ärzte und Ärztinnen dienen.
-Art. 36
+Art. 3682
 
 Ärzte und Ärztinnen
 
@@ -1243,7 +1243,7 @@ wertigen wissenschaftlichen Befähigungsausweis.
 3 Zahnärzte und Zahnärztinnen sind für Leistungen nach Artikel 31 den Ärzten und
 
 Ärztinnen gleichgestellt.
-Art. 36a82
+Art. 36a83
 
 Einrichtungen, die der ambulanten Krankenpflege durch Ärzte
 und Ärztinnen dienen
@@ -1266,35 +1266,37 @@ einem gleichwertigen wissenschaftlichen Befähigungsausweis.
 3 Die Kantone bestimmen, unter welchen Voraussetzungen Ärzte und Ärztinnen mit
 
 einer kantonalen Bewilligung zur Führung einer Apotheke den zugelassenen Apothekern und Apothekerinnen gleichgestellt sind. Sie berücksichtigen dabei insbesondere die Zugangsmöglichkeiten der Patienten und Patientinnen zu einer Apotheke.
-Art. 3883
+Art. 3884
 
 Andere Leistungserbringer
 
 Der Bundesrat regelt die Zulassung der Leistungserbringer nach Artikel 35 Absatz 2
-Buchstaben c–g, i und m.84 Er hört zuvor die Kantone und die interessierten Organisationen an.
+Buchstaben c–g, i und m.85 Er hört zuvor die Kantone und die interessierten Organisationen an.
 80
 81
 82
 83
+
 84
 
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2305; BBl 1999 793).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2305; BBl 1999 793).
+Siehe auch die UeB Änd. 21.6.2013 am Ende dieses Textes.
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2305; BBl 1999 793).
+(AS 2000 2305; BBl 1999 793). Siehe auch die UeB Änd. 21.6.2013 am Ende dieses
+Textes.
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2305; BBl 1999 793).
-Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
-1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 
 19
 
 832.10
-Art. 39
 
 Krankenversicherung
+
+Art. 3986
 
 Spitäler und andere Einrichtungen
 
@@ -1325,19 +1327,19 @@ e.
 auf der nach Leistungsaufträgen in Kategorien gegliederten Spitalliste des
 Kantons aufgeführt sind.
 
-2 Die Kantone koordinieren ihre Planung.85
+2 Die Kantone koordinieren ihre Planung.87
 2bis Im Bereich der hochspezialisierten Medizin beschliessen die Kantone gemeinsam eine gesamtschweizerische Planung. Kommen sie dieser Aufgabe nicht zeitgerecht nach, so legt der Bundesrat fest, welche Spitäler für welche Leistungen auf
-den kantonalen Spitallisten aufzuführen sind.86
+den kantonalen Spitallisten aufzuführen sind.88
 2ter Der
 
 Bundesrat erlässt einheitliche Planungskriterien auf der Grundlage von
 Qualität und Wirtschaftlichkeit. Er hört zuvor die Kantone, die Leistungserbringer
-und die Versicherer an.87
+und die Versicherer an.89
 
 3 Die Voraussetzungen nach Absatz 1 gelten sinngemäss für Geburtshäuser sowie
 
 für Anstalten, Einrichtungen oder ihre Abteilungen, die der Pflege und medizinischen Betreuung sowie der Rehabilitation von Langzeitpatienten und -patientinnen
-dienen (Pflegeheim).88
+dienen (Pflegeheim).90
 Art. 40
 
 Heilbäder
@@ -1352,9 +1354,14 @@ erfüllen müssen.
 86
 87
 88
+89
+90
 
 20
 
+Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
+1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
+Siehe auch die UeB Änd. 21.6.2013 am Ende dieses Textes.
 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
@@ -1374,29 +1381,29 @@ Art. 41
 
 Leistungserbringern, die für die Behandlung ihrer Krankheit geeignet sind, frei
 wählen. Der Versicherer übernimmt die Kosten höchstens nach dem Tarif, der am
-Wohn- oder Arbeitsort der versicherten Person oder in deren Umgebung gilt.89
+Wohn- oder Arbeitsort der versicherten Person oder in deren Umgebung gilt.91
 1bis Die versicherte Person kann für die stationäre Behandlung unter den Spitälern
 frei wählen, die auf der Spitalliste ihres Wohnkantons oder jener des Standortkantons aufgeführt sind (Listenspital). Der Versicherer und der Wohnkanton übernehmen bei stationärer Behandlung in einem Listenspital die Vergütung anteilsmässig
-nach Artikel 49a höchstens nach dem Tarif, der in einem Listenspital des Wohnkantons für die betreffende Behandlung gilt.90
-1ter Absatz 1bis gilt sinngemäss für Geburtshäuser.91
+nach Artikel 49a höchstens nach dem Tarif, der in einem Listenspital des Wohnkantons für die betreffende Behandlung gilt.92
+1ter Absatz 1bis gilt sinngemäss für Geburtshäuser.93
 2 Beansprucht die versicherte Person bei einer ambulanten Behandlung aus medizi-
 
-nischen Gründen einen anderen Leistungserbringer, so richtet sich die Kostenübernahme nach dem Tarif, der für diesen Leistungserbringer gilt.92
+nischen Gründen einen anderen Leistungserbringer, so richtet sich die Kostenübernahme nach dem Tarif, der für diesen Leistungserbringer gilt.94
 3 Beansprucht die versicherte Person bei einer stationären Behandlung aus medizini-
 
 schen Gründen ein nicht auf der Spitalliste des Wohnkantons aufgeführtes Spital, so
 übernehmen der Versicherer und der Wohnkanton die Vergütung anteilsmässig nach
-Artikel 49a. Mit Ausnahme des Notfalls ist dafür eine Bewilligung des Wohnkantons notwendig.93
+Artikel 49a. Mit Ausnahme des Notfalls ist dafür eine Bewilligung des Wohnkantons notwendig.95
 3bis Medizinische Gründe nach den Absätzen 2 und 3 liegen bei einem Notfall vor
 oder wenn die erforderlichen Leistungen nicht angeboten werden:
 
-89
-90
-
 91
 92
+
 93
 94
+95
+96
 
 a.
 
@@ -1405,7 +1412,7 @@ bei ambulanter Behandlung am Wohn- oder Arbeitsort der versicherten Person oder 
 b.
 
 bei stationärer Behandlung in einem Spital, das auf der Spitalliste des
-Wohnkantons aufgeführt ist.94
+Wohnkantons aufgeführt ist.96
 
 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
@@ -1431,7 +1438,7 @@ Krankenversicherung
 
 Leistungserbringer beschränken, die der Versicherer im Hinblick auf eine kostengünstigere Versorgung auswählt (Art. 62 Abs. 1 und 3). Der Versicherer muss dann
 nur die Kosten für Leistungen übernehmen, die von diesen Leistungserbringern ausgeführt oder veranlasst werden; Absatz 2 gilt sinngemäss. Die gesetzlichen Pflichtleistungen sind in jedem Fall versichert.
-Art. 41a95
+Art. 41a97
 
 Aufnahmepflicht
 
@@ -1448,18 +1455,18 @@ Notfällen.
 3. Abschnitt: Schuldner der Vergütung; Rechnungstellung
 Art. 42
 
-Grundsatz96
+Grundsatz98
 
 1 Haben Versicherer und Leistungserbringer nichts anderes vereinbart, so schulden
 
 die Versicherten den Leistungserbringern die Vergütung der Leistung. Die Versicherten haben in diesem Fall gegenüber dem Versicherer einen Anspruch auf
 Rückerstattung (System des Tiers garant). In Abweichung von Artikel 22 Absatz 1
-ATSG97 kann dieser Anspruch dem Leistungserbringer abgetreten werden.98
+ATSG99 kann dieser Anspruch dem Leistungserbringer abgetreten werden.100
 2 Versicherer und Leistungserbringer können vereinbaren, dass der Versicherer die
 
 Vergütung schuldet (System des Tiers payant). Im Falle der stationären Behandlung
 schuldet der Versicherer, in Abweichung von Absatz 1, den auf ihn entfallenden
-Anteil an der Vergütung.99
+Anteil an der Vergütung.101
 3 Der Leistungserbringer muss dem Schuldner eine detaillierte und verständliche
 
 Rechnung zustellen. Er muss ihm auch alle Angaben machen, die er benötigt, um die
@@ -1467,49 +1474,46 @@ Berechnung der Vergütung und die Wirtschaftlichkeit der Leistung überprüfen z
 können. Im System des Tiers payant erhält die versicherte Person eine Kopie der
 Rechnung, die an den Versicherer gegangen ist. Bei stationärer Behandlung weist
 
-95
-96
 97
-98
-
-99
-
-22
 
 Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
+98
 Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausgleich),
 in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
+99
 SR 830.1
-Dritter Satz eingefügt durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+100 Dritter Satz eingefügt durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
+101 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
+
+22
 
 832.10
 
 Bundesgesetz
 
 das Spital die auf Kanton und Versicherer entfallenden Anteile je gesondert aus. Der
-Bundesrat regelt die Einzelheiten.100
+Bundesrat regelt die Einzelheiten.102
 3bis Die Leistungserbringer haben auf der Rechnung nach Absatz 3 die Diagnosen
 und Prozeduren nach den Klassifikationen in den jeweiligen vom zuständigen Departement herausgegebenen schweizerischen Fassungen codiert aufzuführen. Der
-Bundesrat erlässt ausführende Bestimmungen zur Erhebung, Bearbeitung und Weitergabe der Daten unter Wahrung des Verhältnismässigkeitsprinzips.101
-4 Der Versicherer kann zusätzliche Auskünfte medizinischer Natur verlangen.102
+Bundesrat erlässt ausführende Bestimmungen zur Erhebung, Bearbeitung und Weitergabe der Daten unter Wahrung des Verhältnismässigkeitsprinzips.103
+4 Der Versicherer kann zusätzliche Auskünfte medizinischer Natur verlangen.104
 5 Der Leistungserbringer ist in begründeten Fällen berechtigt und auf Verlangen der
 
 versicherten Person in jedem Fall verpflichtet, medizinische Angaben nur dem Vertrauensarzt oder der Vertrauensärztin des Versicherers nach Artikel 57 bekannt zu
 geben.
 6 In Abweichung von Artikel 29 Absatz 2 ATSG ist für die Anmeldung von Leis-
 
-tungsansprüchen kein Formular nötig.103
-Art. 42a104
+tungsansprüchen kein Formular nötig.105
+Art. 42a106
 
 Versichertenkarte
 
 1 Der Bundesrat kann bestimmen, dass jede versicherte Person für die Dauer ihrer
 
-Unterstellung unter die obligatorische Krankenpflegeversicherung eine Versichertenkarte erhält. Diese enthält den Namen der versicherten Person und die Versichertennummer der Alters- und Hinterlassenenversicherung (AHV).105
+Unterstellung unter die obligatorische Krankenpflegeversicherung eine Versichertenkarte erhält. Diese enthält den Namen der versicherten Person und die Versichertennummer der Alters- und Hinterlassenenversicherung (AHV).107
 2 Diese Karte mit Benutzerschnittstelle wird für die Rechnungsstellung der Leistun-
 
 gen nach diesem Gesetz verwendet.
@@ -1522,13 +1526,13 @@ die von dazu befugten Personen abrufbar sind. Der Bundesrat legt nach Anhören d
 interessierten Kreise den Umfang der Daten fest, die auf der Karte gespeichert
 werden dürfen. Er regelt den Zugriff auf die Daten und deren Bearbeitung.
 
-100
-101
 102
 103
-
 104
 105
+
+106
+107
 
 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
@@ -1597,7 +1601,7 @@ lichen Tarifstruktur beruhen. Können sich die Tarifpartner nicht einigen, so le
 Bundesrat diese Tarifstruktur fest.
 5bis Der Bundesrat kann Anpassungen an der Tarifstruktur vornehmen, wenn sie sich
 als nicht mehr sachgerecht erweist und sich die Parteien nicht auf eine Revision
-einigen können.106
+einigen können.108
 6 Die Vertragspartner und die zuständigen Behörden achten darauf, dass eine quali-
 
 tativ hoch stehende und zweckmässige gesundheitliche Versorgung zu möglichst
@@ -1607,7 +1611,7 @@ günstigen Kosten erreicht wird.
 gerechte Struktur sowie für die Anpassung der Tarife aufstellen. Er sorgt für die
 Koordination mit den Tarifordnungen der anderen Sozialversicherungen.
 
-106
+108
 
 24
 
@@ -1695,7 +1699,7 @@ de, so setzt die Kantonsregierung nach Anhören der Beteiligten den Tarif fest.
 Wohn- oder Arbeitsortes oder deren Umgebung oder für die stationäre Behandlung
 einer versicherten Person ausserhalb ihres Wohnkantons kein Tarifvertrag, so setzt
 die Regierung des Kantons, in dem die ständige Einrichtung des Leistungserbringers
-liegt, den Tarif fest.107
+liegt, den Tarif fest.109
 3 Können sich Leistungserbringer und Versicherer nicht auf die Erneuerung eines
 
 Tarifvertrages einigen, so kann die Kantonsregierung den bestehenden Vertrag um
@@ -1718,7 +1722,7 @@ Rahmen ohne Rücksicht auf den früheren Vertragstarif neu festsetzen.
 kann die Genehmigungsbehörde auf Antrag der Parteien einen Rahmentarif festlegen.
 4 Für Parteien, die einen neuen Tarifvertrag abgeschlossen haben, tritt der Rahmentarif mit der Vertragsgenehmigung ausser Kraft.
 
-Art. 49108
+Art. 49110
 
 Tarifverträge mit Spitälern
 
@@ -1726,19 +1730,19 @@ Tarifverträge mit Spitälern
 
 die Vergütung der stationären Behandlung einschliesslich Aufenthalt und
 Pflegeleistungen in einem Spital (Art. 39 Abs. 1) oder einem Geburtshaus (Art. 29)
-vereinbaren die Vertragsparteien Pauschalen.109 In der Regel sind Fallpauschalen
+vereinbaren die Vertragsparteien Pauschalen.111 In der Regel sind Fallpauschalen
 festzulegen. Die Pauschalen sind leistungsbezogen und beruhen auf gesamtschweizerisch einheitlichen Strukturen. Die Vertragsparteien können vereinbaren, dass
 besondere diagnostische oder therapeutische Leistungen nicht in der Pauschale
 enthalten sind, sondern getrennt in Rechnung gestellt werden. Die Spitaltarife orientieren sich an der Entschädigung jener Spitäler, welche die tarifierte obligatorisch
 versicherte Leistung in der notwendigen Qualität effizient und günstig erbringen.
 
-107
+109
 
 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
-108 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
+110 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
-109 Fassung gemäss Ziff. I 3 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, in Kraft seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
+111 Fassung gemäss Ziff. I 3 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, in Kraft seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
 
 26
 
@@ -1752,7 +1756,7 @@ die Erarbeitung und Weiterentwicklung sowie die Anpassung und Pflege der Struktu
 Beitrag pro abgerechnetem Fall erhoben werden. Die Spitäler haben der Organisation die dazu notwendigen Kosten- und Leistungsdaten abzuliefern. Fehlt eine
 derartige Organisation, so wird sie vom Bundesrat für die Tarifpartner verpflichtend
 eingesetzt. Die von der Organisation erarbeiteten Strukturen sowie deren Anpassungen werden von den Tarifpartnern dem Bundesrat zur Genehmigung unterbreitet.
-Können sich diese nicht einigen, so legt der Bundesrat die Strukturen fest.110
+Können sich diese nicht einigen, so legt der Bundesrat die Strukturen fest.112
 3 Die Vergütungen nach Absatz 1 dürfen keine Kostenanteile für gemeinwirtschaft-
 
 liche Leistungen enthalten. Dazu gehören insbesondere:
@@ -1783,7 +1787,7 @@ Diese beinhalten alle für die Beurteilung der Wirtschaftlichkeit, für Betriebs
 
 vergleiche zwischen Spitälern an, insbesondere zu Kosten und medizinischer Ergebnisqualität. Die Spitäler und die Kantone müssen dafür die nötigen Unterlagen
 liefern. Der Bundesrat veröffentlicht die Betriebsvergleiche.
-Art. 49a111
+Art. 49a113
 
 Abgeltung der stationären Leistungen
 
@@ -1791,10 +1795,10 @@ Abgeltung der stationären Leistungen
 
 rern anteilsmässig übernommen.
 
-110
+112
 
 Siehe auch: die UeB Änd. 22.10.2008 der V vom 22. Juni 1995 über die Krankenversicherung (SR 832.102).
-111 Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
+113 Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551). Siehe auch die UeB dieser Änd. am
 Schluss dieses Textes.
 
@@ -1817,7 +1821,7 @@ Spital beide Anteile überweist. Die Rechnungsstellung zwischen Spital und Versi
 4 Mit Spitälern oder Geburtshäusern, welche nach Artikel 39 nicht auf der Spitalliste
 
 stehen, aber die Voraussetzungen nach den Artikeln 38 und 39 Absatz 1 Buchstaben a–c erfüllen, können die Versicherer Verträge über die Vergütung von Leistungen aus der obligatorischen Krankenpflegeversicherung abschliessen. Diese Vergütung darf nicht höher sein als der Anteil an den Vergütungen nach Absatz 2.
-Art. 50112
+Art. 50114
 
 Kostenübernahme im Pflegeheim
 
@@ -1830,7 +1834,7 @@ Globalbudget für Spitäler und Pflegeheime
 1 Der Kanton kann als finanzielles Steuerungsinstrument einen Gesamtbetrag für die
 
 Finanzierung der Spitäler oder der Pflegeheime festsetzen. Die Kostenaufteilung
-nach Artikel 49a bleibt vorbehalten.113
+nach Artikel 49a bleibt vorbehalten.115
 2 Der Kanton hört die Leistungserbringer und die Versicherer vorher an.
 
 Art. 52
@@ -1842,7 +1846,7 @@ Analysen und Arzneimittel, Mittel und Gegenstände
 Grundsätze nach den Artikeln 32 Absatz 1 und 43 Absatz 6:
 a.
 
-112
+114
 
 erlässt das Departement:
 1. eine Liste der Analysen mit Tarif,
@@ -1851,7 +1855,7 @@ oder der Apothekerin,
 3. Bestimmungen über die Leistungspflicht und den Umfang der Vergütung bei Mitteln und Gegenständen, die der Untersuchung oder Behandlung dienen;
 
 Fassung gemäss Ziff. I 3 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, in Kraft seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
-113 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
+115 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 
 28
@@ -1867,15 +1871,15 @@ konfektionierten Arzneimittel mit Preisen (Spezialitätenliste). Diese hat auch
 die mit den Originalpräparaten austauschbaren preisgünstigeren Generika zu
 enthalten.
 
-2 Für Geburtsgebrechen (Art. 3 Abs. 2 ATSG114) werden die zum Leistungskatalog
+2 Für Geburtsgebrechen (Art. 3 Abs. 2 ATSG116) werden die zum Leistungskatalog
 
 der Invalidenversicherung gehörenden therapeutischen Massnahmen in die Erlasse
-und Listen nach Absatz 1 aufgenommen.115
+und Listen nach Absatz 1 aufgenommen.117
 3 Analysen, Arzneimittel und der Untersuchung oder der Behandlung dienende Mit-
 
 tel und Gegenstände dürfen höchstens nach den Tarifen, Preisen und Vergütungsansätzen gemäss Absatz 1 verrechnet werden. Der Bundesrat bezeichnet die im Praxislabor des Arztes oder der Ärztin vorgenommenen Analysen, für die der Tarif
 nach den Artikeln 46 und 48 festgesetzt werden kann.
-Art. 52a116
+Art. 52a118
 
 Substitutionsrecht
 
@@ -1884,7 +1888,7 @@ durch die billigeren Generika dieser Liste ersetzen, wenn nicht der Arzt oder di
 Ärztin beziehungsweise der Chiropraktor oder die Chiropraktorin ausdrücklich die
 Abgabe des Originalpräparates verlangt. Im Falle einer Substitution informieren sie
 die verschreibende Person über das abgegebene Präparat.
-Art. 53117
+Art. 53119
 
 Beschwerde an das Bundesverwaltungsgericht
 
@@ -1893,15 +1897,15 @@ Beschwerde an das Bundesverwaltungsgericht
 47, 48 Absätze 1–3, 51, 54, 55 und 55a kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 2 Das Beschwerdeverfahren richtet sich nach dem Verwaltungsgerichtsgesetz vom
 
-17. Juni 2005118 und dem Bundesgesetz vom 20. Dezember 1968119 über das Verwaltungsverfahren (VwVG). Vorbehalten bleiben folgende Ausnahmen:
-
-114
-115
+17. Juni 2005120 und dem Bundesgesetz vom 20. Dezember 1968121 über das Verwaltungsverfahren (VwVG). Vorbehalten bleiben folgende Ausnahmen:
 
 116
 117
+
 118
 119
+120
+121
 
 a.
 
@@ -1912,11 +1916,6 @@ unzulässig.
 b.
 
 Die Artikel 22a und 53 VwVG sind nicht anwendbar.
-
-c.
-
-Zur Einreichung einer Vernehmlassung setzt das Bundesverwaltungsgericht
-eine Frist von höchstens 30 Tagen. Diese kann nicht erstreckt werden.
 
 SR 830.1
 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
@@ -1934,6 +1933,11 @@ SR 172.021
 832.10
 
 Krankenversicherung
+
+c.
+
+Zur Einreichung einer Vernehmlassung setzt das Bundesverwaltungsgericht
+eine Frist von höchstens 30 Tagen. Diese kann nicht erstreckt werden.
 
 d.
 
@@ -1972,6 +1976,8 @@ in der jährlichen Zuwachsrate mehr als 50 Prozent gemessen an der allgemeinen
 Preis- und Lohnentwicklung beträgt.
 2 Zuständig ist:
 
+30
+
 a.
 
 der Bundesrat bezüglich der von ihm genehmigten Tarifverträge nach Artikel 46 Absatz 4;
@@ -1986,18 +1992,45 @@ c.
 die Kantonsregierung bezüglich der von ihr genehmigten Tarifverträge nach
 Artikel 46 Absatz 4.
 
-Art. 55a120
-
-120
-
-30
-
-Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793). In
-Kraft bis 31. Dez. 2011.
-
 832.10
 
 Bundesgesetz
+
+Art. 55a122
+
+Einschränkung der Zulassung zur Tätigkeit
+zulasten der Krankenversicherung
+
+1 Der Bundesrat kann die Zulassung von folgenden Personen zur Tätigkeit zulasten
+
+der obligatorischen Krankenpflegeversicherung von einem Bedürfnis abhängig
+machen:
+a.
+
+Ärztinnen und Ärzte nach Artikel 36, ob sie nun ihre Tätigkeit selbstständig
+oder unselbstständig ausüben;
+
+b.
+
+Ärztinnen und Ärzte, die ihre Tätigkeit in Einrichtungen nach Artikel 36a
+oder im ambulanten Bereich von Spitälern nach Artikel 39 ausüben.
+
+2 Kein
+
+Bedürfnisnachweis ist erforderlich für Personen, welche mindestens drei
+Jahre an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben.
+
+3 Der Bundesrat legt die Kriterien fest, die für den Bedürfnisnachweis massgeblich
+
+sind; vorgängig hört er die Kantone sowie die Verbände der Leistungserbringer, der
+Versicherer sowie der Patientinnen und Patienten an.
+4 Die Kantone bestimmen die Personen nach Absatz 1. Sie können deren Zulassung
+
+an Bedingungen knüpfen.
+5 Eine Zulassung verfällt, wenn nicht innert einer bestimmten Frist von ihr Gebrauch
+
+gemacht wird, ausser wenn die Frist aus berechtigten Gründen wie Krankheit, Mutterschaft oder Weiterbildung nicht eingehalten werden kann. Der Bundesrat legt die
+Frist fest.
 
 6. Abschnitt:
 Kontrolle der Wirtschaftlichkeit und der Qualität der Leistungen
@@ -2024,6 +2057,19 @@ im System des Tiers payant (Art. 42 Abs. 2) der Versicherer.
 3 Der Leistungserbringer muss dem Schuldner der Vergütung die direkten oder indi-
 
 rekten Vergünstigungen weitergeben, die ihm:
+122
+
+Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Vorübergehende Wiedereinführung
+der bedarfsabhängigen Zulassung), in Kraft vom 1. Juli 2013 bis zum 30. Juni 2016
+(AS 2013 2065; BBl 2012 9439).
+
+31
+
+832.10
+
+Krankenversicherung
+
 a.
 
 ein anderer in seinem Auftrag tätiger Leistungserbringer gewährt;
@@ -2041,7 +2087,7 @@ Sicherstellung der Wirtschaftlichkeit der Leistungen vor. Sie sorgen insbesonder
 dafür, dass diagnostische Massnahmen nicht unnötig wiederholt werden, wenn Versicherte mehrere Leistungserbringer konsultieren.
 6 Leistungserbringer und Versicherer legen vertraglich eine Methode zur Kontrolle
 
-der Wirtschaftlichkeit fest.121
+der Wirtschaftlichkeit fest.123
 Art. 57
 
 Vertrauensärzte und Vertrauensärztinnen
@@ -2056,19 +2102,6 @@ gewesen sein.
 sollen, müssen im Einvernehmen mit der Ärztegesellschaft des Kantons bestellt
 werden, in dem der Versicherer seinen Hauptsitz oder der Verband der Versicherer
 seinen Sitz hat.
-
-121
-
-Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Jan. 2013
-(AS 2012 4087; BBl 2011 2519 2529). Siehe auch die UeB dieser Änd. am Schluss dieses
-Textes.
-
-31
-
-832.10
-
-Krankenversicherung
-
 3 Eine kantonale Ärztegesellschaft kann einen Vertrauensarzt oder eine Vertrauens-
 
 ärztin aus wichtigen Gründen ablehnen; in diesem Fall entscheidet das Schiedsgericht nach Artikel 89.
@@ -2085,12 +2118,25 @@ zur Erfüllung ihrer Aufgaben nach Absatz 4 notwendigen Angaben liefern. Ist es
 nicht möglich, diese Angaben anders zu erlangen, so können Vertrauensärzte und
 Vertrauensärztinnen Versicherte auch persönlich untersuchen; sie müssen den behandelnden Arzt oder die behandelnde Ärztin vorher benachrichtigen und nach der
 Untersuchung über das Ergebnis informieren. Können sie sich mit ihrem Versicherer
-nicht einigen, so entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG122 das
-Schiedsgericht nach Artikel 89.123
+
+123
+
+32
+
+Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Jan. 2013
+(AS 2012 4087; BBl 2011 2519 2529). Siehe auch die UeB dieser Änd. am Schluss dieses
+Textes.
+
+832.10
+
+Bundesgesetz
+
+nicht einigen, so entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG124 das
+Schiedsgericht nach Artikel 89.125
 7 Die Vertrauensärzte und Vertrauensärztinnen geben den zuständigen Stellen der
 
 Versicherer nur diejenigen Angaben weiter, die notwendig sind, um über die Leistungspflicht zu entscheiden, die Vergütung festzusetzen, den Risikoausgleich zu
-berechnen oder eine Verfügung zu begründen. Dabei wahren sie die Persönlichkeitsrechte der Versicherten.124
+berechnen oder eine Verfügung zu begründen. Dabei wahren sie die Persönlichkeitsrechte der Versicherten.126
 8 Die eidgenössischen Dachverbände der Ärzte und Ärztinnen sowie der Versicherer
 
 regeln die Weitergabe der Angaben nach Absatz 7 sowie die Weiterbildung und die
@@ -2110,22 +2156,6 @@ richtungen übertragen.
 3 Er regelt, mit welchen Massnahmen die Qualität oder der zweckmässige Einsatz
 
 der Leistungen zu sichern oder wiederherzustellen ist. Er kann insbesondere vorsehen, dass:
-
-122
-123
-
-SR 830.1
-Fassung des Satzes gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-124 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit
-1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
-
-32
-
-832.10
-
-Bundesgesetz
-
 a.
 
 vor der Durchführung bestimmter, namentlich besonders kostspieliger Diagnose- oder Behandlungsverfahren die Zustimmung des Vertrauensarztes
@@ -2138,7 +2168,7 @@ von der obligatorischen Krankenpflegeversicherung nur vergütet werden,
 wenn sie von dafür qualifizierten Leistungserbringern durchgeführt werden.
 Er kann die Leistungserbringer näher bezeichnen.
 
-Art. 59125
+Art. 59127
 
 Verletzung der Anforderungen bezüglich Wirtschaftlichkeit und
 Qualität der Leistungen
@@ -2147,6 +2177,24 @@ Qualität der Leistungen
 
 lichkeits- und Qualitätsanforderungen (Art. 56 und 58) oder gegen vertragliche
 Abmachungen verstossen, werden Sanktionen ergriffen. Diese umfassen:
+
+124
+125
+
+SR 830.1
+Fassung des Satzes gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+126 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit
+1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
+127 Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausgleich),
+in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
+
+33
+
+832.10
+
+Krankenversicherung
+
 a.
 
 die Verwarnung;
@@ -2171,9 +2219,6 @@ Versicherers oder eines Verbandes der Versicherer.
 3 Verstösse gegen gesetzliche Anforderungen oder vertragliche Abmachungen nach
 
 Absatz 1 sind insbesondere:
-
-125
-
 a.
 
 die Nichtbeachtung des Wirtschaftlichkeitsgebotes nach Artikel 56 Absatz 1;
@@ -2201,15 +2246,6 @@ f.
 die betrügerische Manipulation von Abrechnungen oder die Ausstellung von
 unwahren Bestätigungen.
 
-Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausgleich),
-in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
-
-33
-
-832.10
-
-Krankenversicherung
-
 5. Kapitel: Finanzierung
 1. Abschnitt: Finanzierungsverfahren und Rechnungslegung
 Art. 60
@@ -2228,15 +2264,26 @@ Leistungen für Krankheit und für Unfälle sind getrennt auszuweisen.
 4 Die Versicherer erstellen für jedes Geschäftsjahr einen Geschäftsbericht, der sich
 
 aus Jahresbericht und Jahresrechnung zusammensetzt. Der Bundesrat legt fest, in
-welchen Fällen zusätzlich eine Konzernrechnung zu erstellen ist.126
-5 Der Geschäftsbericht ist nach den Vorschriften des Obligationenrechts127 über die
+welchen Fällen zusätzlich eine Konzernrechnung zu erstellen ist.128
+128
 
-Aktiengesellschaften und nach den Bestimmungen dieses Gesetzes zu erstellen.128
+34
+
+Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausgleich),
+in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
+
+832.10
+
+Bundesgesetz
+
+5 Der Geschäftsbericht ist nach den Vorschriften des Obligationenrechts129 über die
+
+Aktiengesellschaften und nach den Bestimmungen dieses Gesetzes zu erstellen.130
 6 Der Bundesrat erlässt die notwendigen Vorschriften, insbesondere über die Rech-
 
 nungsführung, die Rechnungsablage, die Rechnungskontrolle, den Geschäftsbericht,
 die Reservebildung und die Kapitalanlagen. Er legt fest, wie der Geschäftsbericht zu
-veröffentlichen oder der Öffentlichkeit zugänglich zu machen ist.129
+veröffentlichen oder der Öffentlichkeit zugänglich zu machen ist.131
 
 2. Abschnitt: Prämien der Versicherten
 Art. 61
@@ -2248,18 +2295,30 @@ Grundsätze
 keine Ausnahme vorsieht, erhebt der Versicherer von seinen Versicherten die gleichen Prämien.
 2 Der Versicherer kann die Prämien nach den ausgewiesenen Kostenunterschieden
 
-kantonal und regional abstufen. Massgebend ist der Wohnort der versicherten Person. Das Bundesamt legt die Regionen für sämtliche Versicherer einheitlich fest.130
+kantonal und regional abstufen. Massgebend ist der Wohnort der versicherten Person. Das Bundesamt legt die Regionen für sämtliche Versicherer einheitlich fest.132
+3 Für Versicherte bis zum vollendeten 18. Altersjahr (Kinder) hat der Versicherer
 
-126
-127
-128
+eine tiefere Prämie festzusetzen als für ältere Versicherte (Erwachsene). Er ist berechtigt, dies auch für die Versicherten zu tun, die das 25. Altersjahr noch nicht
+vollendet haben (junge Erwachsene).133
+3bis Der Bundesrat kann die Prämienermässigungen nach Absatz 3 festlegen.134
+4 Für Versicherte, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in
+
+Island oder in Norwegen wohnen, sind die Prämien je Wohnsitzstaat zu berechnen.
+Der Bundesrat erlässt Vorschriften, wie die Prämien dieser Versicherten und das
+Inkasso zu gestalten sind.135
+5 Die
+
+Prämientarife der obligatorischen Krankenpflegeversicherung bedürfen der
+Genehmigung durch den Bundesrat. Vor der Genehmigung können die Kantone zu
+
 129
 130
+131
+132
+133
+134
+135
 
-34
-
-Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausgleich),
-in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
 SR 220
 Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausgleich),
 in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
@@ -2267,28 +2326,24 @@ Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausg
 in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2305; BBl 1999 793).
+Fassung gemäss Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
+1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
+Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2305; BBl 1999 793).
+Eingefügt durch Ziff. I 9 des BG vom 8. Okt. 1999 zum Abk. zwischen der
+Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
+andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss
+Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit
+1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+
+35
 
 832.10
 
-Bundesgesetz
+Krankenversicherung
 
-3 Für Versicherte bis zum vollendeten 18. Altersjahr (Kinder) hat der Versicherer
-
-eine tiefere Prämie festzusetzen als für ältere Versicherte (Erwachsene). Er ist berechtigt, dies auch für die Versicherten zu tun, die das 25. Altersjahr noch nicht
-vollendet haben (junge Erwachsene).131
-3bis Der Bundesrat kann die Prämienermässigungen nach Absatz 3 festlegen.132
-4 Für Versicherte, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in
-
-Island oder in Norwegen wohnen, sind die Prämien je Wohnsitzstaat zu berechnen.
-Der Bundesrat erlässt Vorschriften, wie die Prämien dieser Versicherten und das
-Inkasso zu gestalten sind.133
-5 Die
-
-Prämientarife der obligatorischen Krankenpflegeversicherung bedürfen der
-Genehmigung durch den Bundesrat. Vor der Genehmigung können die Kantone zu
-den für ihre Bevölkerung vorgesehenen Prämientarifen Stellung nehmen; das Genehmigungsverfahren darf dadurch nicht verzögert werden.134 135
-
-Art. 61a136
+den für ihre Bevölkerung vorgesehenen Prämientarifen Stellung nehmen; das Genehmigungsverfahren darf dadurch nicht verzögert werden.136 137
+Art. 61a138
 
 Prämienerhebung für Versicherte mit Wohnort
 in einem Mitgliedstaat der Europäischen Gemeinschaft,
@@ -2309,38 +2364,9 @@ des Leistungserbringers nach Artikel 41 Absatz 4 vermindern.
 denen:
 a.
 
-131
-132
-133
-
-134
-135
-136
-
 die Versicherten die Möglichkeit erhalten, sich gegen eine Prämienermässigung stärker als nach Artikel 64 an den Kosten zu beteiligen;
-Fassung gemäss Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
-1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
-Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2305; BBl 1999 793).
-Eingefügt durch Ziff. I 9 des BG vom 8. Okt. 1999 zum Abk. zwischen der
-Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
-andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss
-Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA, in Kraft seit
-1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-Satz eingefügt durch Ziff. I des BG vom 18. Dez. 1998, in Kraft seit 1. Juli 1999
-(AS 1999 2041; BBl 1998 1335 1342).
-Ursprünglich Abs. 4.
-Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083).
-Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
 
-35
-
-832.10
 b.
-
-Krankenversicherung
 
 die Höhe der Prämie der Versicherten sich danach richtet, ob sie während
 einer bestimmten Zeit Leistungen in Anspruch genommen haben oder nicht.
@@ -2348,10 +2374,29 @@ einer bestimmten Zeit Leistungen in Anspruch genommen haben oder nicht.
 2bis Die Kostenbeteiligung wie auch der Verlust der Prämienermässigung bei Versicherungsformen nach Absatz 2 dürfen weder bei einer Krankenkasse noch bei
 einer privaten Versicherungseinrichtung versichert werden. Ebenso ist es Vereinen,
 Stiftungen oder anderen Institutionen verboten, die Übernahme der Kosten, die sich
-aus diesen Versicherungsformen ergeben, vorzusehen. Von diesem Verbot ausgenommen ist die Übernahme von Kostenbeteiligungen auf Grund öffentlichrechtlicher Vorschriften des Bundes oder der Kantone.137
+aus diesen Versicherungsformen ergeben, vorzusehen. Von diesem Verbot ausgenommen ist die Übernahme von Kostenbeteiligungen auf Grund öffentlichrechtlicher Vorschriften des Bundes oder der Kantone.139
 3 Der
 
 Bundesrat regelt die besonderen Versicherungsformen näher. Er legt insbesondere aufgrund versicherungsmässiger Erfordernisse Höchstgrenzen für die Prämienermässigungen und Mindestgrenzen für die Prämienzuschläge fest. Der Risikoausgleich nach Artikel 105 bleibt in jedem Fall vorbehalten.
+
+136
+
+Satz eingefügt durch Ziff. I des BG vom 18. Dez. 1998, in Kraft seit 1. Juli 1999
+(AS 1999 2041; BBl 1998 1335 1342).
+137 Ursprünglich Abs. 4.
+138 Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083).
+Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
+die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
+in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+139 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+36
+
+832.10
+
+Bundesgesetz
+
 Art. 63
 
 Entschädigungen an Dritte
@@ -2359,8 +2404,8 @@ Entschädigungen an Dritte
 1 Übernimmt ein Arbeitgeberverband, ein Arbeitnehmerverband oder eine Fürsorge-
 
 behörde Aufgaben zur Durchführung der Krankenversicherung, so hat ihnen der
-Versicherer dafür eine angemessene Entschädigung auszurichten. Dies gilt in Abweichung von Artikel 28 Absatz 1 ATSG138 auch, wenn ein Arbeitgeber solche
-Aufgaben übernimmt.139
+Versicherer dafür eine angemessene Entschädigung auszurichten. Dies gilt in Abweichung von Artikel 28 Absatz 1 ATSG140 auch, wenn ein Arbeitgeber solche
+Aufgaben übernimmt.141
 2 Der Bundesrat legt Höchstgrenzen für die Entschädigungen fest.
 
 3. Abschnitt: Kostenbeteiligung
@@ -2384,21 +2429,6 @@ lichen Höchstbetrag fest.
 des Selbstbehaltes. Sind mehrere Kinder einer Familie beim gleichen Versicherer
 versichert, so sind für sie zusammen höchstens die Franchise und der Höchstbetrag
 des Selbstbehaltes für eine erwachsene Person zu entrichten.
-137
-
-Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-138 SR 830.1
-139 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-
-36
-
-Bundesgesetz
-
-832.10
-
 5 Die Versicherten leisten zudem einen nach der finanziellen Belastung der Familie
 
 abgestuften Beitrag an die Kosten des Aufenthalts im Spital. Der Bundesrat setzt den
@@ -2420,8 +2450,24 @@ die Kostenbeteiligung bei einer Versicherung mit eingeschränkter Wahl des
 Leistungserbringers nach Artikel 41 Absatz 4 aufheben, wenn sie sich als
 nicht zweckmässig erweist;
 
-d.140 einzelne Leistungen der medizinischen Prävention von der Franchise ausnehmen. Dabei handelt es sich um Leistungen, die im Rahmen von national
+d.142 einzelne Leistungen der medizinischen Prävention von der Franchise ausnehmen. Dabei handelt es sich um Leistungen, die im Rahmen von national
 oder kantonal organisierten Präventionsprogrammen durchgeführt werden.
+140
+141
+
+SR 830.1
+Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+142 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2305; BBl 1999 793).
+
+37
+
+832.10
+
+Krankenversicherung
+
 7 Auf den Leistungen bei Mutterschaft darf der Versicherer keine Kostenbeteiligung
 
 erheben.
@@ -2429,11 +2475,11 @@ erheben.
 
 Versicherungseinrichtung versichert werden. Ebenso ist es Vereinen, Stiftungen oder
 anderen Institutionen verboten, die Übernahme dieser Kosten vorzusehen. Von diesem Verbot ausgenommen ist die Übernahme von Kostenbeteiligungen auf Grund
-öffentlich-rechtlicher Vorschriften des Bundes oder der Kantone.141
+öffentlich-rechtlicher Vorschriften des Bundes oder der Kantone.143
 
-3a. Abschnitt:142
+3a. Abschnitt:144
 Nichtbezahlung von Prämien und Kostenbeteiligungen
-Art. 64a143
+Art. 64a145
 1 Bezahlt die versicherte Person fällige Prämien oder Kostenbeteiligungen nicht, so
 
 hat der Versicherer ihr, nach mindestens einer schriftlichen Mahnung, eine Zahlungsaufforderung zuzustellen, ihr eine Nachfrist von 30 Tagen einzuräumen und sie
@@ -2443,23 +2489,6 @@ auf die Folgen des Zahlungsverzuges (Abs. 2) hinzuweisen.
 teiligungen und Verzugszinse nicht innert der gesetzten Frist, so muss der Versicherer die Betreibung anheben. Der Kanton kann verlangen, dass der Versicherer der
 zuständigen kantonalen Behörde die Schuldnerinnen und Schuldner, die betrieben
 werden, bekannt gibt.
-140
-
-Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2305; BBl 1999 793).
-141 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-142 Eingefügt durch Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
-1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
-143 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
-(AS 2011 3523; BBl 2009 6617 6631).
-
-37
-
-832.10
-
-Krankenversicherung
-
 3 Der Versicherer gibt der zuständigen kantonalen Behörde die betroffenen Versi-
 
 cherten sowie, pro Schuldner und Schuldnerin, den Gesamtbetrag der Forderungen
@@ -2471,12 +2500,28 @@ bezeichnete Revisionsstelle, die Richtigkeit der Daten, die er dem Kanton bekann
 gegeben hat, zu bestätigen und übermittelt die Bestätigung dem Kanton.
 4 Der Kanton übernimmt 85 Prozent der Forderungen, die Gegenstand der Bekannt-
 
-gabe nach Absatz 3 waren.144
+gabe nach Absatz 3 waren.146
 5 Der Versicherer bewahrt die Verlustscheine und die gleichwertigen Rechtstitel bis
 
 zur vollständigen Bezahlung der ausstehenden Forderungen auf. Sobald die versicherte Person ihre Schuld vollständig oder teilweise gegenüber dem Versicherer
 beglichen hat, erstattet dieser 50 Prozent des von der versicherten Person erhaltenen
 Betrages an den Kanton zurück.
+143
+
+Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+144 Eingefügt durch Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
+1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
+145 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
+(AS 2011 3523; BBl 2009 6617 6631).
+146 Siehe auch die UeB Änd. 19.3.2010 am Schluss dieses Textes.
+
+38
+
+832.10
+
+Bundesgesetz
+
 6 In Abweichung von Artikel 7 kann die säumige versicherte Person den Versicherer
 
 nicht wechseln, solange sie die ausstehenden Prämien und Kostenbeteiligungen
@@ -2494,19 +2539,9 @@ sowie der Zahlungen der Kantone an die Versicherer.
 
 Kostenbeteiligungen der versicherungspflichtigen Personen, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder in Norwegen wohnen.
 
-144
-
-38
-
-Siehe auch die UeB Änd. 19.3.2010 am Schluss dieses Textes.
-
-832.10
-
-Bundesgesetz
-
 4. Abschnitt:
 Prämienverbilligung durch Beiträge der öffentlichen Hand
-Art. 65145
+Art. 65147
 
 Prämienverbilligung durch die Kantone
 
@@ -2514,13 +2549,33 @@ Prämienverbilligung durch die Kantone
 
 nissen Prämienverbilligungen. Sie bezahlen den Beitrag für die Prämienverbilligung
 direkt an die Versicherer, bei denen diese Personen versichert sind. Der Bundesrat
-kann die Anspruchsberechtigung auf versicherungspflichtige Personen ohne Wohnsitz in der Schweiz ausdehnen, die sich längere Zeit in der Schweiz aufhalten.146
+kann die Anspruchsberechtigung auf versicherungspflichtige Personen ohne Wohnsitz in der Schweiz ausdehnen, die sich längere Zeit in der Schweiz aufhalten.148
 1bis Für untere und mittlere Einkommen verbilligen die Kantone die Prämien von
-Kindern und jungen Erwachsenen in Ausbildung um mindestens 50 Prozent.147
+Kindern und jungen Erwachsenen in Ausbildung um mindestens 50 Prozent.149
 2 Der Datenaustausch zwischen den Kantonen und den Versicherern erfolgt nach
 
 einem einheitlichen Standard. Der Bundesrat regelt die Einzelheiten nach Anhörung
-der Kantone und der Versicherer.148
+der Kantone und der Versicherer.150
+
+147
+
+Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+148 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
+(AS 2011 3523; BBl 2009 6617 6631). Siehe auch die UeB dieser Änd. am Schluss des
+Textes.
+149 Eingefügt durch Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
+1. Jan. 2006 (AS 2005 3587; BBl 2004 4327). Siehe auch die SchlB dieser Änd. am
+Schluss dieses Textes.
+150 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
+(AS 2011 3523; BBl 2009 6617 6631).
+
+39
+
+832.10
+
+Krankenversicherung
+
 3 Die Kantone sorgen dafür, dass bei der Überprüfung der Anspruchsvoraussetzungen,
 
 insbesondere auf Antrag der versicherten Person, die aktuellsten Einkommens- und
@@ -2531,45 +2586,12 @@ mienverbilligung.
 4bis Der Kanton meldet dem Versicherer die Versicherten, die Anspruch auf eine
 
 Prämienverbilligung haben, und die Höhe der Verbilligung so früh, dass der Versicherer die Prämienverbilligung bei der Prämienfakturierung berücksichtigen kann.
-Der Versicherer informiert die anspruchsberechtigte Person spätestens bei der nächsten Fakturierung über die tatsächliche Prämienverbilligung.149
+Der Versicherer informiert die anspruchsberechtigte Person spätestens bei der nächsten Fakturierung über die tatsächliche Prämienverbilligung.151
 5 Die Versicherer sind verpflichtet, bei der Prämienverbilligung über die Bestim-
 
-mungen betreffend die Amts- und Verwaltungshilfe nach Artikel 82 hinaus mitzuwirken.150
-
-145
-146
-
-147
-
-148
-149
-150
-
-Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2305; BBl 1999 793). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
-(AS 2011 3523; BBl 2009 6617 6631). Siehe auch die UeB dieser Änd. am Schluss des
-Textes.
-Eingefügt durch Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
-1. Jan. 2006 (AS 2005 3587; BBl 2004 4327). Siehe auch die SchlB dieser Änd. am
-Schluss dieses Textes.
-Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
-(AS 2011 3523; BBl 2009 6617 6631).
-Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
-(AS 2011 3523; BBl 2009 6617 6631).
-Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
-(AS 2011 3523; BBl 2009 6617 6631).
-
-39
-
-832.10
-
-Krankenversicherung
-
-6 Die Kantone machen dem Bund zur Überprüfung der sozial- und familienpoliti-
-
-schen Ziele anonymisierte Angaben über die begünstigten Versicherten. Der Bundesrat erlässt die notwendigen Vorschriften dazu.151
-Art. 65a152
+mungen betreffend die Amts- und Verwaltungshilfe nach Artikel 82 hinaus mitzuwirken.152
+6 Die Kantone machen dem Bund zur Überprüfung der sozial- und familienpolitischen Ziele anonymisierte Angaben über die begünstigten Versicherten. Der Bundesrat erlässt die notwendigen Vorschriften dazu.153
+Art. 65a154
 
 Prämienverbilligung durch die Kantone für Versicherte,
 die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island
@@ -2578,6 +2600,9 @@ oder in Norwegen wohnen
 Die Kantone gewähren folgenden Versicherten in bescheidenen wirtschaftlichen
 Verhältnissen, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island
 oder in Norwegen wohnen, Prämienverbilligungen:
+
+151
+
 a.
 
 den Grenzgängern und Grenzgängerinnen sowie deren Familienangehörigen;
@@ -2591,7 +2616,24 @@ c.
 
 den Bezügern und Bezügerinnen einer Leistung der schweizerischen Arbeitslosenversicherung sowie deren Familienangehörigen.
 
-Art. 66153
+Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
+(AS 2011 3523; BBl 2009 6617 6631).
+152 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
+(AS 2011 3523; BBl 2009 6617 6631).
+153 Fassung gemäss Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
+1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
+154 Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083).
+Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
+die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
+in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+
+40
+
+832.10
+
+Bundesgesetz
+
+Art. 66155
 
 Bundesbeitrag
 
@@ -2605,44 +2647,16 @@ Krankenpflegeversicherung.
 
 deren Wohnbevölkerung sowie nach der Anzahl der Versicherten nach Artikel 65a
 Buchstabe a fest.
-Art. 66a154
+Art. 66a156
 
 Prämienverbilligung durch den Bund für Versicherte,
 die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island
-oder in Norwegen wohnen155
+oder in Norwegen wohnen157
 
 1 Der Bund gewährt den Versicherten in bescheidenen wirtschaftlichen Verhältnissen,
 
 die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder in Norwegen
-151
-152
-
-153
-
-154
-155
-
-40
-
-Fassung gemäss Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
-1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
-Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083).
-Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-Fassung gemäss Ziff. II 26 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Juni 2002
-(AS 2002 858; BBl 2000 4083).
-Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-
-832.10
-
-Bundesgesetz
-
-wohnen und eine schweizerische Rente beziehen, Prämienverbilligungen; die Verbilligung wird auch ihren in der Schweiz versicherten Familienangehörigen gewährt.156
+wohnen und eine schweizerische Rente beziehen, Prämienverbilligungen; die Verbilligung wird auch ihren in der Schweiz versicherten Familienangehörigen gewährt.158
 2 Die Finanzierung der Beiträge zur Prämienverbilligung an die Versicherten nach
 
 Absatz 1 erfolgt durch den Bund.
@@ -2663,6 +2677,26 @@ kenpflegeversicherung.
 3 Die Taggeldversicherung kann als Kollektivversicherung abgeschlossen werden.
 
 Kollektivversicherungen können abgeschlossen werden von:
+
+155
+
+Fassung gemäss Ziff. II 26 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+156 Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Juni 2002
+(AS 2002 858; BBl 2000 4083).
+157 Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
+die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
+in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+158 Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
+die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
+in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
+
+41
+
+832.10
+
+Krankenversicherung
+
 a.
 
 Arbeitgebern für sich und ihre Arbeitnehmer und Arbeitnehmerinnen;
@@ -2686,7 +2720,7 @@ zum Beitritt berechtigte Person aufnehmen.
 2 Das Departement anerkennt auch Krankenkassen, die ihre Tätigkeit auf die Tag-
 
 geldversicherung für Angehörige eines Betriebes oder Berufsverbandes beschränken, wenn sie die entsprechenden Voraussetzungen der Artikel 12 und 13 erfüllen.
-3 Die Artikel 11–16157 gelten sinngemäss.158
+3 Die Artikel 11–16159 gelten sinngemäss.160
 
 Art. 69
 
@@ -2695,22 +2729,6 @@ Versicherungsvorbehalt
 1 Die Versicherer können Krankheiten, die bei der Aufnahme bestehen, durch einen
 
 Vorbehalt von der Versicherung ausschliessen. Das gleiche gilt für frühere Krankheiten, die erfahrungsgemäss zu Rückfällen führen können.
-156
-
-Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
-157 Heute: die Art. 11–15.
-158 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-
-41
-
-832.10
-
-Krankenversicherung
-
 2 Der Versicherungsvorbehalt fällt spätestens nach fünf Jahren dahin. Die Versicher-
 
 ten können vor Ablauf dieser Frist den Nachweis erbringen, dass der Vorbehalt nicht
@@ -2729,6 +2747,12 @@ Wechsel des Versicherers
 1 Der neue Versicherer darf keine neuen Vorbehalte anbringen, wenn die versicherte
 
 Person den Versicherer wechselt, weil:
+
+159
+160
+
+42
+
 a.
 
 die Aufnahme oder die Beendigung ihres Arbeitsverhältnisses dies verlangt;
@@ -2741,6 +2765,15 @@ sie aus dem Tätigkeitsbereich des bisherigen Versicherers ausscheidet; oder
 c.
 
 der bisherige Versicherer die soziale Krankenversicherung nicht mehr durchführt.
+
+Heute: die Art. 11–15.
+Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+
+832.10
+
+Bundesgesetz
 
 2 Der neue Versicherer kann Vorbehalte des bisherigen Versicherers bis zum Ablauf
 
@@ -2766,13 +2799,6 @@ höhere Leistungen versichert, dürfen keine neuen Versicherungsvorbehalte angeb
 Recht zum Übertritt in die Einzelversicherung aufgeklärt wird. Unterlässt er dies, so
 bleibt die versicherte Person in der Kollektivversicherung. Sie hat ihr Übertrittsrecht
 innert drei Monaten nach Erhalt der Mitteilung geltend zu machen.
-
-42
-
-832.10
-
-Bundesgesetz
-
 Art. 72
 
 Leistungen
@@ -2782,7 +2808,7 @@ Leistungen
 Sie können die Deckung auf Krankheit und Mutterschaft beschränken.
 2 Der Taggeldanspruch entsteht, wenn die versicherte Person mindestens zur Hälfte
 
-arbeitsunfähig (Art. 6 ATSG159) ist.160 Ist nichts anderes vereinbart, so entsteht der
+arbeitsunfähig (Art. 6 ATSG161) ist.162 Ist nichts anderes vereinbart, so entsteht der
 Anspruch am dritten Tag nach der Erkrankung. Der Leistungsbeginn kann gegen
 eine entsprechende Herabsetzung der Prämie aufgeschoben werden. Wird für den
 Anspruch auf Taggeld eine Wartefrist vereinbart, während welcher der Arbeitgeber
@@ -2790,57 +2816,16 @@ zur Lohnfortzahlung verpflichtet ist, so kann die Mindestbezugsdauer des Taggeld
 um diese Frist verkürzt werden.
 3 Das Taggeld ist für eine oder mehrere Erkrankungen während mindestens 720 Ta-
 
-gen innerhalb von 900 Tagen zu leisten. Artikel 67 ATSG ist nicht anwendbar.161
-4 Bei teilweiser Arbeitsunfähigkeit wird ein entsprechend gekürztes Taggeld wäh-
-
-rend der in Absatz 3 vorgesehenen Dauer geleistet. Der Versicherungsschutz für die
-restliche Arbeitsfähigkeit bleibt erhalten.
-5 Bei Kürzung des Taggeldes infolge Überentschädigung nach Artikel 78 dieses
-
-Gesetzes und Artikel 69 ATSG hat die arbeitsunfähige versicherte Person Anspruch
-auf den Gegenwert von 720 vollen Taggeldern.162 Die Fristen für den Bezug des
-Taggeldes verlängern sich entsprechend der Kürzung.
-6 Artikel 19 Absatz 2 ATSG kommt nur zur Anwendung, wenn der Arbeitgeber die
-
-Taggeldversicherung mitfinanziert hat. Vorbehalten bleiben andere vertragliche
-Abreden.163
-Art. 73
-
-Koordination mit der Arbeitslosenversicherung
-
-1 Arbeitslosen
-
-ist bei einer Arbeitsunfähigkeit (Art. 6 ATSG164) von mehr als
-50 Prozent das volle Taggeld und bei einer Arbeitsunfähigkeit von mehr als 25, aber
-höchstens 50 Prozent das halbe Taggeld auszurichten, sofern die Versicherer auf
-Grund ihrer Versicherungsbedingungen oder vertraglicher Vereinbarungen bei
-einem entsprechenden Grad der Arbeitsunfähigkeit grundsätzlich Leistungen erbringen.165
-
-159
-160
+gen innerhalb von 900 Tagen zu leisten. Artikel 67 ATSG ist nicht anwendbar.163
 
 161
-
 162
 
-163
-164
-165
-
 SR 830.1
 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-SR 830.1
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+163 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
@@ -2849,6 +2834,31 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 832.10
 
 Krankenversicherung
+
+4 Bei teilweiser Arbeitsunfähigkeit wird ein entsprechend gekürztes Taggeld wäh-
+
+rend der in Absatz 3 vorgesehenen Dauer geleistet. Der Versicherungsschutz für die
+restliche Arbeitsfähigkeit bleibt erhalten.
+5 Bei Kürzung des Taggeldes infolge Überentschädigung nach Artikel 78 dieses
+
+Gesetzes und Artikel 69 ATSG hat die arbeitsunfähige versicherte Person Anspruch
+auf den Gegenwert von 720 vollen Taggeldern.164 Die Fristen für den Bezug des
+Taggeldes verlängern sich entsprechend der Kürzung.
+6 Artikel 19 Absatz 2 ATSG kommt nur zur Anwendung, wenn der Arbeitgeber die
+
+Taggeldversicherung mitfinanziert hat. Vorbehalten bleiben andere vertragliche
+Abreden.165
+Art. 73
+
+Koordination mit der Arbeitslosenversicherung
+
+1 Arbeitslosen
+
+ist bei einer Arbeitsunfähigkeit (Art. 6 ATSG166) von mehr als
+50 Prozent das volle Taggeld und bei einer Arbeitsunfähigkeit von mehr als 25, aber
+höchstens 50 Prozent das halbe Taggeld auszurichten, sofern die Versicherer auf
+Grund ihrer Versicherungsbedingungen oder vertraglicher Vereinbarungen bei
+einem entsprechenden Grad der Arbeitsunfähigkeit grundsätzlich Leistungen erbringen.167
 
 2 Arbeitslose Versicherte haben gegen angemessene Prämienanpassung Anspruch
 
@@ -2865,6 +2875,25 @@ mindestens 270 Tagen und ohne Unterbrechung von mehr als drei Monaten versichert
 2 Das Taggeld ist während 16 Wochen zu leisten, wovon mindestens acht Wochen
 
 nach der Niederkunft liegen müssen. Es darf nicht auf die Dauer der Bezugsberechtigung nach Artikel 72 Absatz 3 angerechnet werden und ist auch nach deren Ausschöpfung zu leisten.
+
+164
+
+Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+165 Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
+166 SR 830.1
+167 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+
+44
+
+832.10
+
+Bundesgesetz
+
 Art. 75
 
 Finanzierungsverfahren und Rechnungsablage
@@ -2891,7 +2920,7 @@ Prämien entsprechend zu reduzieren.
 3 Der Versicherer kann die Prämien nach dem Eintrittsalter und nach Regionen
 
 abstufen.
-4 Artikel 61 Absätze 2 und 4166 gelten sinngemäss.
+4 Artikel 61 Absätze 2 und 4168 gelten sinngemäss.
 5 Der Bundesrat kann für die Prämienreduktion nach Absatz 2 und für die Prämien-
 
 abstufungen nach Absatz 3 nähere Vorschriften erlassen.
@@ -2902,17 +2931,7 @@ Prämien in der Kollektivversicherung
 Die Versicherer können in der Kollektivversicherung von der Einzelversicherung
 abweichende Prämien vorsehen. Diese sind so festzusetzen, dass die Kollektivversicherung mindestens selbsttragend ist.
 
-166
-
-44
-
-Heute: Art. 61 Abs. 2 und 5.
-
-832.10
-
-Bundesgesetz
-
-4. Titel:167
+4. Titel:169
 Besondere Bestimmungen zur Koordination, zur Haftung
 und zum Rückgriff
 Art. 78
@@ -2923,67 +2942,99 @@ Der Bundesrat kann die Koordination des Taggeldes regeln und sorgt dafür, dass 
 Versicherten oder die Leistungserbringer durch die Leistungen der sozialen Krankenversicherung oder durch deren Zusammentreffen mit den Leistungen anderer
 Sozialversicherungen nicht überentschädigt werden, insbesondere beim Aufenthalt
 in einem Spital.
+
+168
+169
+
+Heute: Art. 61 Abs. 2 und 5.
+Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+
+45
+
+832.10
 Art. 78a
+
+Krankenversicherung
 
 Haftung für Schäden
 
 Ersatzansprüche der gemeinsamen Einrichtung, von Versicherten und Dritten nach
-Artikel 78 ATSG168 sind beim Versicherer geltend zu machen; dieser entscheidet
+Artikel 78 ATSG170 sind beim Versicherer geltend zu machen; dieser entscheidet
 darüber durch Verfügung.
 Art. 79
 
 Einschränkung des Rückgriffs
 
-Die Einschränkung des Rückgriffs nach Artikel 75 Absatz 2 ATSG169 ist nicht
+Die Einschränkung des Rückgriffs nach Artikel 75 Absatz 2 ATSG171 ist nicht
 anwendbar.
-Art. 79a170
+Art. 79a172
 
 Rückgriffsrecht des Wohnkantons
 
-Das Rückgriffsrecht nach Artikel 72 ATSG171 gilt sinngemäss für den Wohnkanton
+Das Rückgriffsrecht nach Artikel 72 ATSG173 gilt sinngemäss für den Wohnkanton
 für die Beiträge, die er nach den Artikeln 41 und 49a geleistet hat.
 
-167
+5. Titel:
+Besondere Bestimmungen zum Verfahren und zur Rechtspflege,
+Strafbestimmungen174
+Art. 80
 
-168
-169
+Formloses Verfahren175
+
+1 Versicherungsleistungen werden im formlosen Verfahren nach Artikel 51 ATSG176
+
+gewährt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Leistungen.177
+2 …178
+3 Der Versicherer darf den Erlass einer Verfügung nicht von der Erschöpfung eines
+
+internen Instanzenzuges abhängig machen.
+
 170
 171
+172
+173
+174
 
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+175
+
+176
+177
+
+178
+
+46
+
 SR 830.1
 SR 830.1
 Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 SR 830.1
-
-45
+Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+SR 830.1
+Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 832.10
 
-Krankenversicherung
+Bundesgesetz
 
-5. Titel:
-Besondere Bestimmungen zum Verfahren und zur Rechtspflege,
-Strafbestimmungen172
-Art. 80
-
-Formloses Verfahren173
-
-1 Versicherungsleistungen werden im formlosen Verfahren nach Artikel 51 ATSG174
-gewährt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Leistungen.175
-2 …176
-3 Der Versicherer darf den Erlass einer Verfügung nicht von der Erschöpfung eines
-
-internen Instanzenzuges abhängig machen.
-Art. 81177
-Art. 82178
+Art. 81179
+Art. 82180
 
 Besondere Amts- und Verwaltungshilfe
 
-In Abweichung von Artikel 33 ATSG179 geben die Versicherer den zuständigen
+In Abweichung von Artikel 33 ATSG181 geben die Versicherer den zuständigen
 Behörden auf Anfrage kostenlos die notwendigen Auskünfte und Unterlagen für:
 a.
 
@@ -2993,64 +3044,31 @@ b.
 
 die Festsetzung der Prämienverbilligung.
 
-Art. 83180
+Art. 83182
 
 Versichertennummer der AHV
 
 Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Versichertennummer der
-AHV nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946181 über
-172
-
-173
-
-174
-175
-
-176
-
-177
-
-178
-179
-180
-181
-
-46
-
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-SR 830.1
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-SR 830.1
-Fassung gemäss Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-SR 831.10
-
-832.10
-
-Bundesgesetz
-
+AHV nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946183 über
 die Alters- und Hinterlassenenversicherung für die Erfüllung ihrer gesetzlichen
 Aufgaben systematisch zu verwenden.
-Art. 84182
+Art. 84184
 
 Bearbeiten von Personendaten
 
 Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu bearbeiten oder
-bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:183
+bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:185
+
+179
+
+180
+181
+182
+183
+184
+185
+186
+
 a.
 
 für die Einhaltung der Versicherungspflicht zu sorgen;
@@ -3065,8 +3083,28 @@ Leistungsansprüche zu beurteilen sowie Leistungen zu berechnen, zu gewähren un
 
 d.
 
-den Anspruch auf Prämienverbilligungen nach Artikel 65184 zu beurteilen
+den Anspruch auf Prämienverbilligungen nach Artikel 65186 zu beurteilen
 sowie die Verbilligungen zu berechnen und zu gewähren;
+
+Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
+SR 830.1
+Fassung gemäss Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+SR 831.10
+Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2755; BBl 2000 255).
+Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit
+1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
+Heute: nach Art. 65 und 65a.
+
+47
+
+832.10
+
+Krankenversicherung
 
 e.
 
@@ -3080,46 +3118,16 @@ g.
 
 Statistiken zu führen;
 
-h.185 die Versichertennummer der AHV zuzuweisen oder zu verifizieren;
-i.186 den Risikoausgleich zu berechnen.
-Art. 84a187
+h.187 die Versichertennummer der AHV zuzuweisen oder zu verifizieren;
+i.188 den Risikoausgleich zu berechnen.
+Art. 84a189
 
 Datenbekanntgabe
 
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit
 
 der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses
-Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG188 bekannt geben:189
-
-182
-183
-184
-185
-186
-187
-188
-189
-
-Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2755; BBl 2000 255).
-Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit
-1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
-Heute: nach Art. 65 und 65a.
-Eingefügt durch Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit
-1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
-Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2755; BBl 2000 255).
-SR 830.1
-Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
-1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
-
-47
-
-832.10
-
-Krankenversicherung
-
+Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG190 bekannt geben:191
 a.
 
 anderen mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung
@@ -3131,41 +3139,60 @@ b.
 Organen einer anderen Sozialversicherung, wenn sich in Abweichung von
 Artikel 32 Absatz 2 ATSG eine Pflicht zur Bekanntgabe aus einem Bundesgesetz ergibt;
 
-bbis.190Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
-c.
+bbis.192Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
 
-den für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und
-100 des Bundesgesetzes vom 14. Dezember 1990191 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
-
-d.
-
-den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom
-9. Oktober 1992192;
-
-e.
-
-Stellen, die mit der Führung von Statistiken zur Durchführung dieses Gesetzes betraut sind, wenn die Daten für die Erfüllung dieser Aufgabe erforderlich sind und die Anonymität der Versicherten gewahrt bleibt;
-
-f.193 den zuständigen kantonalen Behörden, wenn es sich um Daten nach Artikel 22a handelt und diese für die Planung der Spitäler und Pflegeheime sowie für die Beurteilung der Tarife erforderlich sind;
-g.
-
-den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung
-eines Verbrechens die Datenbekanntgabe erfordert;
-
-gbis.194 dem Nachrichtendienst des Bundes (NDB) oder die Sicherheitsorganen
-der Kantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a
-des Bundesgesetzes vom 21. März 1997195 über Massnahmen zur Wahrung
-der inneren Sicherheit (BWIS) erfüllt sind;
-h.
-
+187
+188
+189
 190
 191
 192
 193
 194
-195
 
 48
+
+c.
+
+den für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und
+100 des Bundesgesetzes vom 14. Dezember 1990193 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
+
+d.
+
+den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom
+9. Oktober 1992194;
+
+e.
+
+Stellen, die mit der Führung von Statistiken zur Durchführung dieses Gesetzes betraut sind, wenn die Daten für die Erfüllung dieser Aufgabe erforderlich sind und die Anonymität der Versicherten gewahrt bleibt;
+
+Eingefügt durch Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit
+1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2755; BBl 2000 255).
+SR 830.1
+Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
+1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
+Eingefügt durch Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+SR 642.11
+SR 431.01
+
+Bundesgesetz
+
+832.10
+
+f.195 den zuständigen kantonalen Behörden, wenn es sich um Daten nach Artikel 22a handelt und diese für die Planung der Spitäler und Pflegeheime sowie für die Beurteilung der Tarife erforderlich sind;
+g.
+
+den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung
+eines Verbrechens die Datenbekanntgabe erfordert;
+
+gbis.196 dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen
+der Kantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a
+des Bundesgesetzes vom 21. März 1997197 über Massnahmen zur Wahrung
+der inneren Sicherheit (BWIS) erfüllt sind;
+h.
 
 im Einzelfall und auf schriftlich begründetes Gesuch hin:
 1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung
@@ -3174,41 +3201,60 @@ oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerec
 erbrechtlichen Streitfalles erforderlich sind,
 3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die
 Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
+4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889198 über Schuldbetreibung und Konkurs,
+199
+5. den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB200,
+6.201 dem NDB oder den Sicherheitsorganen der Kantone zuhanden des
+NDB, wenn die Voraussetzungen von Artikel 13a BWIS erfüllt sind.202
 
-Eingefügt durch Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-SR 642.11
-SR 431.01
+2 …203
+3 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
+
+Gesetzes beziehen, dürfen in Abweichung von Artikel 33 ATSG veröffentlicht
+werden. Die Anonymität der Versicherten muss gewahrt bleiben.204
+
+195
+196
+197
+198
+199
+200
+201
+202
+203
+204
+
 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
 (AS 2012 3745; BBl 2007 5037, 2010 7841).
 SR 120
+SR 281.1
+Eingefügt durch Anhang Ziff. 28 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+SR 210
+Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
+Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan.
+2003 (AS 2002 3453; BBl 2002 803).
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
 
-Bundesgesetz
+49
 
 832.10
 
-4.
+Krankenversicherung
 
-Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889196 über Schuldbetreibung und Konkurs,
-5.197 den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB198,
-199
-6. dem NDB oder den Sicherheitsorganen der Kantone zuhanden des
-NDB, wenn die Voraussetzungen von Artikel 13a BWIS erfüllt sind.200
-
-2 …201
-3 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
-
-Gesetzes beziehen, dürfen in Abweichung von Artikel 33 ATSG veröffentlicht
-werden. Die Anonymität der Versicherten muss gewahrt bleiben.202
 4 Die Versicherer sind in Abweichung von Artikel 33 ATSG befugt, den Sozial-
 
 hilfebehörden oder anderen für Zahlungsausstände der Versicherten zuständigen
 kantonalen Stellen die erforderlichen Daten bekannt zu geben, wenn Versicherte
-fällige Prämien oder Kostenbeteiligungen nach erfolgloser Mahnung nicht bezahlen.203
+fällige Prämien oder Kostenbeteiligungen nach erfolgloser Mahnung nicht bezahlen.205
 5 In den übrigen Fällen dürfen Daten in Abweichung von Artikel 33 ATSG an Dritte
 
-wie folgt bekannt gegeben werden:204
+wie folgt bekannt gegeben werden:206
 a.
 
 nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
@@ -3225,105 +3271,61 @@ den Zweck erforderlich sind.
 7 Der Bundesrat regelt die Modalitäten der Bekanntgabe und die Information der
 
 betroffenen Person.
-
-196
-197
-198
-199
-200
-201
-202
-203
-204
-
-SR 281.1
-Eingefügt durch Anhang Ziff. 28 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-SR 210
-Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan.
-2003 (AS 2002 3453; BBl 2002 803).
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-
-49
-
-832.10
-
-Krankenversicherung
-
 8 Die Daten werden in der Regel schriftlich und kostenlos bekannt gegeben. Der
 
 Bundesrat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige
 Arbeiten erforderlich sind.
-Art. 84b205
+Art. 84b207
 
 Sicherstellung des Datenschutzes durch die Versicherer
 
 Die Versicherer treffen die erforderlichen technischen und organisatorischen Massnahmen zur Sicherstellung des Datenschutzes; sie erstellen insbesondere die gemäss
-Verordnung vom 14. Juni 1993206 zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente. Diese werden dem oder der Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten zur Beurteilung vorgelegt und sind öffentlich zugänglich.
-…207
-Art. 85208
+Verordnung vom 14. Juni 1993208 zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente. Diese werden dem oder der Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten zur Beurteilung vorgelegt und sind öffentlich zugänglich.
+Art. 85209
 
-Einsprache (Art. 52 ATSG209)
+Einsprache (Art. 52 ATSG210)
 
 Der Versicherer darf den Erlass eines Einspracheentscheides nicht von der Erschöpfung eines internen Instanzenzuges abhängig machen.
-Art. 86210
-
-Beschwerde (Art. 56 ATSG211)
-
-Die Versicherer dürfen das Recht der Versicherten, Beschwerde bei einem kantonalen Versicherungsgericht zu erheben, nicht von der Erschöpfung eines internen
-Instanzenzuges abhängig machen.
-Art. 87212
-
-Streitigkeiten unter Versicherern
-
-Bei Streitigkeiten der Versicherer unter sich ist das Versicherungsgericht desjenigen
-Kantons zuständig, in dem der beklagte Versicherer seinen Sitz hat.
 
 205
 206
 207
-
 208
-
 209
-210
 
-211
-212
+210
 
 50
 
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
 Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), in Kraft seit
 1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
 SR 235.11
-Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 830.1
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-SR 830.1
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 832.10
 
 Bundesgesetz
 
-Art. 88213
+Art. 86211
+
+Beschwerde (Art. 56 ATSG212)
+
+Die Versicherer dürfen das Recht der Versicherten, Beschwerde bei einem kantonalen Versicherungsgericht zu erheben, nicht von der Erschöpfung eines internen
+Instanzenzuges abhängig machen.
+Art. 87213
+
+Streitigkeiten unter Versicherern
+
+Bei Streitigkeiten der Versicherer unter sich ist das Versicherungsgericht desjenigen
+Kantons zuständig, in dem der beklagte Versicherer seinen Sitz hat.
+Art. 88214
 Art. 89
 
 Kantonales Schiedsgericht
@@ -3351,38 +3353,19 @@ gericht stellt unter Mitwirkung der Parteien die für den Entscheid erheblichen 
 6 Die Entscheide werden, versehen mit einer Begründung und einer Rechtsmittel-
 
 belehrung sowie mit den Namen der Mitglieder des Gerichts, schriftlich eröffnet.
-Art. 90214
-Art. 90a215
 
-Bundesverwaltungsgericht
+211
 
-1 Über Beschwerden gegen die auf Grund von Artikel 18 Absätze 2bis und 2ter erlas-
-
-senen Verfügungen und Einspracheentscheide der gemeinsamen Einrichtung entscheidet in Abweichung von Artikel 58 Absatz 2 ATSG216 das Bundesverwaltungsgericht. Es entscheidet auch über Beschwerden gegen die auf Grund von Artikel 18
-Absatz 2quinquies erlassenen Verfügungen der gemeinsamen Einrichtung.
-2 Das Bundesverwaltungsgericht beurteilt Beschwerden gegen Beschlüsse der Kan-
-
-tonsregierungen nach Artikel 53.217
-
-213
-
-214
-215
-
-216
-217
-
-Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+212 SR 830.1
+213 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+214 Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrecht , mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Aufgehoben durch Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
-Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083).
-Fassung gemäss Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in
-Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
-SR 830.1
-Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
-1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 
 51
 
@@ -3390,19 +3373,31 @@ Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft
 
 Krankenversicherung
 
-Art. 91218
+Art. 90215
+Art. 90a216
+
+Bundesverwaltungsgericht
+
+1 Über Beschwerden gegen die auf Grund von Artikel 18 Absätze 2bis und 2ter erlas-
+
+senen Verfügungen und Einspracheentscheide der gemeinsamen Einrichtung entscheidet in Abweichung von Artikel 58 Absatz 2 ATSG217 das Bundesverwaltungsgericht. Es entscheidet auch über Beschwerden gegen die auf Grund von Artikel 18
+Absatz 2quinquies erlassenen Verfügungen der gemeinsamen Einrichtung.
+2 Das Bundesverwaltungsgericht beurteilt Beschwerden gegen Beschlüsse der Kan-
+
+tonsregierungen nach Artikel 53.218
+Art. 91219
 
 Bundesgericht
 
-Gegen Entscheide des kantonalen Schiedsgerichts kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005219 beim Bundesgericht Beschwerde geführt
+Gegen Entscheide des kantonalen Schiedsgerichts kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005220 beim Bundesgericht Beschwerde geführt
 werden.
 Art. 92
 
 Vergehen
 
 Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe
-bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches220 vorliegt, wird bestraft
-wer:221
+bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches221 vorliegt, wird bestraft
+wer:222
 a.
 
 sich durch unwahre oder unvollständige Angaben oder in anderer Weise der
@@ -3418,31 +3413,28 @@ c.
 als Durchführungsorgan im Sinne dieses Gesetzes seine Pflichten, namentlich die Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter,
 zum eigenen Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht;
 
-d.222 Vergünstigungen nach Artikel 56 Absatz 3 nicht weitergibt.
-Art. 93
+d.223 Vergünstigungen nach Artikel 56 Absatz 3 nicht weitergibt.
+215
+216
 
-Übertretungen
-
-Mit Busse wird bestraft, wer vorsätzlich:223
-a.
-
-in Verletzung der Auskunftspflicht unwahre Auskunft erteilt oder die Auskunft verweigert;
-
-b.224 sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG225
-und nach Artikel 82 des vorliegenden Gesetzes entzieht;
-
+217
 218
 219
 220
 221
 222
 223
-224
-
-225
 
 52
 
+Aufgehoben durch Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083).
+Fassung gemäss Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in
+Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
+SR 830.1
+Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
+1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 Fassung gemäss Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in
 Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
 SR 173.110
@@ -3451,24 +3443,29 @@ Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG 
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 Eingefügt durch Anhang Ziff. II 8 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
 1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-SR 830.1
 
 832.10
 
 Bundesgesetz
 
+Art. 93
+
+Übertretungen
+
+Mit Busse wird bestraft, wer vorsätzlich:224
+a.
+
+in Verletzung der Auskunftspflicht unwahre Auskunft erteilt oder die Auskunft verweigert;
+
+b.225 sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG226
+und nach Artikel 82 des vorliegenden Gesetzes entzieht;
 c.
 
 sich einer von der Aufsichtsbehörde angeordneten Kontrolle widersetzt oder
 diese auf eine andere Weise verunmöglicht;
 
-d.226 gegen das Verbot in Artikel 62 Absatz 2bis oder 64 Absatz 8 verstösst.
-Art. 93a227
+d.227 gegen das Verbot in Artikel 62 Absatz 2bis oder 64 Absatz 8 verstösst.
+Art. 93a228
 
 Ordnungswidrigkeiten
 
@@ -3500,16 +3497,17 @@ f.
 
 die Erfüllung von internationalen Abkommen über Soziale Sicherheit beeinträchtigen.
 
-2 In Abweichung von Artikel 79 ATSG228 verfolgt und beurteilt das Bundesamt
-diese Widerhandlungen nach dem Bundesgesetz vom 22. März 1974229 über das
-Verwaltungsstrafrecht.230
+2 In Abweichung von Artikel 79 ATSG229 verfolgt und beurteilt das Bundesamt
+diese Widerhandlungen nach dem Bundesgesetz vom 22. März 1974230 über das
+Verwaltungsstrafrecht.231
 
 Art. 94
 
 Widerhandlung in Geschäftsbetrieben
 
-Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974231 über das Verwaltungsstrafrecht sind anwendbar.
-Art. 95232
+Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974232 über das Verwaltungsstrafrecht sind anwendbar.
+224
+225
 
 226
 227
@@ -3519,6 +3517,12 @@ Art. 95232
 231
 232
 
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+SR 830.1
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2305; BBl 1999 793).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
@@ -3528,9 +3532,6 @@ SR 313.0
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3453; BBl 2002 803).
 SR 313.0
-Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 53
 
@@ -3538,25 +3539,22 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 Krankenversicherung
 
-6. Titel:233 Verhältnis zum europäischen Recht
-Art. 95a234
-1 Für die in Artikel 2 der Verordnung Nr. 1408/71235 bezeichneten Personen und in
+Art. 95233
+
+6. Titel:234 Verhältnis zum europäischen Recht
+Art. 95a235
+1 Für die in Artikel 2 der Verordnung Nr. 1408/71236 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
-a.236 das Abkommen vom 21. Juni 1999237 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 2004238 und vom
-27. Mai 2008239 über die Ausdehnung des Freizügigkeitsabkommens auf die
+a.237 das Abkommen vom 21. Juni 1999238 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 2004239 und vom
+27. Mai 2008240 über die Ausdehnung des Freizügigkeitsabkommens auf die
 neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
-Nr. 1408/71 und Nr. 574/72240 in ihrer angepassten Fassung;
-b.241 das Übereinkommen vom 4. Januar 1960242 zur Errichtung der Europäischen
+Nr. 1408/71 und Nr. 574/72241 in ihrer angepassten Fassung;
+b.242 das Übereinkommen vom 4. Januar 1960243 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
-zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
-2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
-
-päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
-das in Absatz 1 Buchstabe a genannte Abkommen gilt.
-233
+zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu An233
 
 234
 
@@ -3565,15 +3563,20 @@ das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 236
 
 237
+
 238
 239
 240
-
 241
+
 242
+243
 
 54
 
+Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Eingefügt durch Ziff. I 9 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits
 über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
 Fassung gemäss Art. 2 Ziff. 11 des BB vom 17. Dez. 2004 über die Genehmigung und
@@ -3601,7 +3604,13 @@ SR 0.632.31
 
 Bundesgesetz
 
-7. Titel:243 Schlussbestimmungen
+hang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
+2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
+
+päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
+das in Absatz 1 Buchstabe a genannte Abkommen gilt.
+
+7. Titel:244 Schlussbestimmungen
 1. Kapitel: Vollzug
 Art. 96
 Der Bundesrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er erlässt die Ausführungsbestimmungen.
@@ -3622,12 +3631,12 @@ Art. 98
 
 Fortführung der Versicherung durch anerkannte Krankenkassen
 
-1 Die nach dem Bundesgesetz vom 13. Juni 1911244 anerkannten Krankenkassen,
+1 Die nach dem Bundesgesetz vom 13. Juni 1911245 anerkannten Krankenkassen,
 
 welche die Krankenversicherung nach dem vorliegenden Gesetz fortführen wollen,
 haben dies dem Bundesamt spätestens sechs Monate vor dem Inkrafttreten dieses
 Gesetzes mitzuteilen. Gleichzeitig haben sie die Prämientarife für die obligatorische
-Krankenpflegeversicherung und die freiwillige Taggeldversicherung zur Genehmigung nach den Artikeln 61 Absatz 4 und 76 Absatz 4245 einzureichen.
+Krankenpflegeversicherung und die freiwillige Taggeldversicherung zur Genehmigung nach den Artikeln 61 Absatz 4 und 76 Absatz 4246 einzureichen.
 2 Krankenkassen,
 
 deren Tätigkeitsbereich sich nach bisherigem Recht auf einen
@@ -3637,18 +3646,10 @@ weiterhin in diesem beschränkten Rahmen durchführen. Sie haben dies in der Mit
 3 Der
 
 Bundesrat erlässt Bestimmungen über die Aufteilung des bisherigen Vermögens der Krankenkassen auf die nach neuem Recht weitergeführten Versicherungen.
-Art. 99
 
-Verzicht auf die Fortführung der sozialen Krankenversicherung
-
-1 Krankenkassen, welche die Krankenversicherung nicht nach diesem Gesetz fort-
-
-führen, verlieren mit dem Zeitpunkt des Inkrafttretens dieses Gesetzes ihre Anerkennung. Sie haben dies ihren Mitgliedern und dem Bundesamt spätestens sechs Monate
-vor Inkrafttreten dieses Gesetzes schriftlich mitzuteilen.
-
-243
 244
 245
+246
 
 Ursprünglich 6. Tit.
 [BS 8 281]
@@ -3657,19 +3658,26 @@ Heute: den Art. 61 Abs. 5 und 76 Abs. 4.
 55
 
 832.10
+Art. 99
 
 Krankenversicherung
 
+Verzicht auf die Fortführung der sozialen Krankenversicherung
+
+1 Krankenkassen, welche die Krankenversicherung nicht nach diesem Gesetz fort-
+
+führen, verlieren mit dem Zeitpunkt des Inkrafttretens dieses Gesetzes ihre Anerkennung. Sie haben dies ihren Mitgliedern und dem Bundesamt spätestens sechs Monate
+vor Inkrafttreten dieses Gesetzes schriftlich mitzuteilen.
 2 Sind diese Krankenkassen bei Inkrafttreten dieses Gesetzes nicht im Besitze einer
 
-Bewilligung zum Betrieb von Versicherungen im Sinne des VAG246, so haben sie
-sich aufzulösen. Vorbehalten bleibt die auf einen Betrieb oder Berufsverband beschränkte Durchführung einer Krankengeldversicherung. Das Bundesamt entscheidet nach Rücksprache mit der FINMA, welcher Teil des Vermögens dieser Krankenkassen nach Absatz 3 zu verwenden ist.247
+Bewilligung zum Betrieb von Versicherungen im Sinne des VAG247, so haben sie
+sich aufzulösen. Vorbehalten bleibt die auf einen Betrieb oder Berufsverband beschränkte Durchführung einer Krankengeldversicherung. Das Bundesamt entscheidet nach Rücksprache mit der FINMA, welcher Teil des Vermögens dieser Krankenkassen nach Absatz 3 zu verwenden ist.248
 3 Wird das Vermögen einer aufgelösten Krankenkasse nicht durch Fusion auf einen
 
 anderen Versicherer im Sinne von Artikel 11 dieses Gesetzes übertragen, so fällt ein
 allfälliger Vermögensüberschuss bei privatrechtlich organisierten Krankenkassen in
 den Insolvenzfonds der gemeinsamen Einrichtung (Art. 18).
-Art. 100248
+Art. 100249
 Art. 101
 
 Leistungserbringer, Vertrauensärzte und Vertrauensärztinnen
@@ -3696,17 +3704,13 @@ Bestehende Versicherungsverhältnisse
 
 pflege- und Krankengeldversicherungen nach neuem Recht fort, so gilt für diese
 Versicherungen mit dem Inkrafttreten dieses Gesetzes das neue Recht.
-2 Bestimmungen der Krankenkassen über Leistungen bei Krankenpflege, die über
-
-den Leistungsumfang nach Artikel 34 Absatz 1 hinausgehen (statutarische Leistungen, Zusatzversicherungen), sind innert eines Jahres nach Inkrafttreten dieses Gesetzes dem neuen Recht anzupassen. Bis zur Anpassung richten sich Rechte und Pflichten der Versicherten nach dem bisherigen Recht. Die Krankenkasse ist verpflichtet,
-ihren Versicherten Versicherungsverträge anzubieten, die mindestens den bisherigen
-246
 247
+248
 
 SR 961.01
 Fassung des dritten Satzes gemäss Anhang Ziff. 12 des Finanzmarktaufsichtsgesetzes
 vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-248 Aufgehoben durch Ziff. II 43 des BG vom 20. März 2008 zur formellen Bereinigung des
+249 Aufgehoben durch Ziff. II 43 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3427; BBl 2007 6121).
 
 56
@@ -3715,10 +3719,14 @@ Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3427; BBl 2007 6121).
 
 Bundesgesetz
 
+2 Bestimmungen der Krankenkassen über Leistungen bei Krankenpflege, die über
+
+den Leistungsumfang nach Artikel 34 Absatz 1 hinausgehen (statutarische Leistungen, Zusatzversicherungen), sind innert eines Jahres nach Inkrafttreten dieses Gesetzes dem neuen Recht anzupassen. Bis zur Anpassung richten sich Rechte und Pflichten der Versicherten nach dem bisherigen Recht. Die Krankenkasse ist verpflichtet,
+ihren Versicherten Versicherungsverträge anzubieten, die mindestens den bisherigen
 Umfang des Versicherungsschutzes gewähren. Die unter dem früheren Recht zurückgelegten Versicherungszeiten sind bei der Festsetzung der Prämien anzurechnen.
 3 Nach bisherigem Recht bestehende Versicherungsverhältnisse bei Krankenkassen,
 
-die ihre Anerkennung verlieren und das Versicherungsgeschäft als Versicherungseinrichtung im Sinne des VAG249 fortführen (Art. 99), fallen mit Inkrafttreten dieses
+die ihre Anerkennung verlieren und das Versicherungsgeschäft als Versicherungseinrichtung im Sinne des VAG250 fortführen (Art. 99), fallen mit Inkrafttreten dieses
 Gesetzes dahin. Die Versicherten können jedoch ihre Fortführung verlangen, wenn
 die Versicherungseinrichtung die entsprechende Versicherung weiterhin anbietet.
 4 Nach bisherigem Recht bestehende Versicherungsverträge mit anderen Versiche-
@@ -3750,11 +3758,8 @@ gehoben. Der Bundesrat bestimmt, bis wann sie an das neue Recht anzupassen sind.
 
 aufnehmen, haben ein Recht auf Beitritt zu Tarifverträgen, die unter dem bisherigen
 Recht von Krankenkassenverbänden abgeschlossen worden sind (Art. 46 Abs. 2).
-3 Der Bundesrat bestimmt den Zeitpunkt, von dem an Spitäler und Pflegeheime
 
-Artikel 49 Absätze 6 und 7 einzuhalten haben.
-
-249
+250
 
 Siehe heute: das BG vom 17. Dez. 2004 (SR 961.01).
 
@@ -3764,9 +3769,12 @@ Siehe heute: das BG vom 17. Dez. 2004 (SR 961.01).
 
 Krankenversicherung
 
-Art. 104a250
-Art. 105251
-Art. 105a252
+3 Der Bundesrat bestimmt den Zeitpunkt, von dem an Spitäler und Pflegeheime
+
+Artikel 49 Absätze 6 und 7 einzuhalten haben.
+Art. 104a251
+Art. 105252
+Art. 105a253
 
 Versichertenbestand im Risikoausgleich
 
@@ -3782,7 +3790,7 @@ Versicherten nach Absatz 1 notwendig sind.
 3 Zur Erfüllung seiner Aufgaben nach diesem Gesetz kann das Bundesamt von den
 Versicherern Daten zu den Versicherten nach Absatz 1 verlangen.
 
-Art. 106253
+Art. 106254
 
 3. Kapitel: Referendum und Inkrafttreten
 Art. 107
@@ -3790,16 +3798,16 @@ Art. 107
 2 Der Bundesrat bestimmt das Inkrafttreten. Er kann die Fristen in den Artikeln 98
 
 Absatz 1, 99 Absatz 1 und 100 verkürzen.
-Datum des Inkrafttretens: 1. Januar 1996254
-Art. 11–14, 18, 61 Abs. 4, 76 Abs. 4, 97–104 und 107 Abs. 2: 1. Juni 1995255
-
-250
+Datum des Inkrafttretens: 1. Januar 1996255
+Art. 11–14, 18, 61 Abs. 4, 76 Abs. 4, 97–104 und 107 Abs. 2: 1. Juni 1995256
 
 251
+
 252
 253
 254
 255
+256
 
 58
 
@@ -3820,7 +3828,7 @@ Bundesgesetz
 
 832.10
 
-Schlussbestimmungen der Änderung vom 24. März 2000256
+Schlussbestimmungen der Änderung vom 24. März 2000257
 1 Soweit die in den Artikeln 7 Absatz 7, 62 Absatz 2bis und 64 Absatz 8 erwähnten
 
 Verträge, Vereinbarungen oder statutarischen Ansprüche von der vorliegenden
@@ -3831,31 +3839,30 @@ bestimmungen zu Artikel 65. Ist der Erlass der definitiven Regelung zu Artikel 6
 nicht fristgerecht möglich, so kann die Kantonsregierung eine provisorische Regelung treffen.
 
 Übergangsbestimmung der Änderung vom 8. Oktober 2004
-(Pflegetarife)257
-…
-
-Schlussbestimmungen zur Änderung vom 18. März 2005258
+(Pflegetarife)258
+Schlussbestimmungen zur Änderung vom 18. März 2005259
 (Prämienverbilligung)
 Das in Artikel 65 Absatz 1bis festgesetzte System der Prämienverbilligung für Kinder und junge Erwachsene in Ausbildung wird innert einem Jahr nach Inkrafttreten
 dieser Änderung durch die Kantone umgesetzt.
 
 Übergangsbestimmungen der Änderung vom 20. Dezember 2006
-(Pflegetarife)259
+(Pflegetarife)260
 1 Bis zum Inkrafttreten einer neuen Regelung für die Kostenübernahme der Leitun-
 
-gen der Krankenpflege zu Hause, ambulant oder im Pflegeheim dürfen in Abweichung von Artikel 25 Absatz 2 Buchstabe a260 die auf Grund von Artikel 104a261
+gen der Krankenpflege zu Hause, ambulant oder im Pflegeheim dürfen in Abweichung von Artikel 25 Absatz 2 Buchstabe a261 die auf Grund von Artikel 104a262
 vom Departement festgesetzten Rahmentarife nicht überschritten werden. Vorbehalten sind dabei diejenigen Tarife und Tarifverträge, die am 1. Januar 2004 bereits die
 Rahmentarife überschritten haben. Sie werden auf der am 1. Januar 2004 geltenden
 Höhe begrenzt. Vorbehalten bleiben die vom Departement vorgenommenen Anpassungen an die Teuerungsentwicklung gemäss dem Landesindex der Konsumentenpreise.
 2 Die Tarife werden erstmals per 1. Januar 2007 und danach jährlich der Teuerung
 
 angepasst.
-256
+
 257
 258
 259
 260
 261
+262
 
 AS 2000 2305; BBl 1999 793
 AS 2004 4375; BBl 2004 4259. Aufgehoben durch Ziff. I des BG vom 20. Dez. 2006
@@ -3872,7 +3879,7 @@ Dieser Art. ist heute aufgehoben.
 Krankenversicherung
 
 Übergangsbestimmungen zur Änderung vom 21. Dezember 2007
-(Spitalfinanzierung)262
+(Spitalfinanzierung)263
 1 Die Einführung der leistungsbezogenen Pauschalen nach Artikel 49 Absatz 1 sowie
 
 die Anwendung der Finanzierungsregelung nach Artikel 49a mit Einschluss der
@@ -3904,17 +3911,18 @@ Erwachsene unterschreitet, können ihren Vergütungsanteil zwischen 45 und 55 Pr
 6 Die Umsetzung der Regelung nach Artikel 41 Absatz 1bis erfolgt ebenfalls im Einführungszeitpunkt nach Absatz 1.
 
 Übergangsbestimmungen zur Änderung vom 21. Dezember 2007
-(Risikoausgleich)263
+(Risikoausgleich)264
 1. Weiterführung des bisherigen Risikoausgleichs
 Bis zum Inkrafttreten der Änderung vom 21. Dezember 2007 (Risikoausgleich) gilt
-der bisherige Risikoausgleich nach Artikel 105264.
+der bisherige Risikoausgleich nach Artikel 105265.
 2. Neuer Risikoausgleich
 1 Versicherer, die unter ihren Versicherten weniger Frauen, ältere Personen und
 
 Personen mit einem erhöhten Krankheitsrisiko haben als der Durchschnitt aller
-Versicherer, müssen der gemeinsamen Einrichtung (Art. 18) zugunsten von Versi262
+Versicherer, müssen der gemeinsamen Einrichtung (Art. 18) zugunsten von Versicherern mit überdurchschnittlich vielen Frauen, älteren Personen und Personen mit
 263
 264
+265
 
 60
 
@@ -3926,7 +3934,6 @@ Bundesgesetz
 
 832.10
 
-cherern mit überdurchschnittlich vielen Frauen, älteren Personen und Personen mit
 einem erhöhten Krankheitsrisiko Abgaben entrichten, welche die durchschnittlichen
 Risikounterschiede zwischen den massgebenden Risikogruppen in vollem Umfang
 ausgleichen.
@@ -3969,13 +3976,14 @@ die Frist, nach deren Ablauf die gemeinsame Einrichtung eine Neuberechnung des R
 rung vom 21. Dezember 2007 (Risikoausgleich) befristet.
 
 Übergangsbestimmungen zur Änderung vom 13. Juni 2008
-(Pflegefinanzierung)265
+(Pflegefinanzierung)266
 1 Die Beiträge an die Pflegeleistungen gemäss Artikel 25a Absatz 1 sind erstmals so
 
 festzulegen, dass sie der Summe der Vergütungen für die im dem Inkrafttreten
 vorangehenden Jahr ambulant und im Pflegeheim erbrachten Pflegeleistungen entsprechen. Kann diese Regelung im ersten Jahr nach Inkrafttreten dieser Gesetzesänderung nicht eingehalten werden, so nimmt der Bundesrat in den nachfolgenden
 Jahren die erforderlichen Anpassungen vor.
-265
+
+266
 
 AS 2009 3517 6487 Ziff. I; BBl 2005 2033
 
@@ -3990,10 +3998,8 @@ Krankenversicherung
 bei Inkrafttreten dieser Änderung geltenden Tarife und Tarifverträge sind
 innert drei Jahren an die vom Bundesrat festgesetzten Beiträge an die Pflegeleistungen anzugleichen. Die Kantonsregierungen regeln die Angleichung.
 
-Übergangsbestimmung zur Änderung vom 12. Juni 2009266
-…
-
-Übergangsbestimmungen zur Änderung vom 19. März 2010267
+Übergangsbestimmung zur Änderung vom 12. Juni 2009267
+Übergangsbestimmungen zur Änderung vom 19. März 2010268
 1 Der Versicherer vergütet die Leistungen an die versicherte Person (tiers garant), an
 den Leistungserbringer (tiers payant) oder an den Kanton, wenn der Kanton folgende
 Kosten übernimmt:
@@ -4021,14 +4027,14 @@ das System der Prämienverbilligung nach Artikel 65 Absatz 1 ein. Solange die
 Prämienverbilligung direkt an die versicherte Person ausgerichtet wird, übernimmt
 der Kanton anstatt 85 Prozent 87 Prozent der Forderungen nach Artikel 64a Absatz 4.
 
-Übergangsbestimmung zur Änderung vom 23. Dezember 2011268
+Übergangsbestimmung zur Änderung vom 23. Dezember 2011269
 Für die Leistungserbringer nach Artikel 35 Absatz 2 Buchstabe a legt der Bundesrat
 die Methode zur Kontrolle der Wirtschaftlichkeit nach Artikel 56 Absatz 6 fest,
 wenn Versicherer und Leistungserbringer sich nicht innert 12 Monaten nach Inkrafttreten der vorliegenden Änderung vertraglich auf eine Methode geeinigt haben.
 
-266
 267
 268
+269
 
 62
 
@@ -4039,25 +4045,44 @@ AS 2012 4087; BBl 2011 2519 2529
 Bundesgesetz
 
 832.10
-Anhang
 
-Aufhebung und Änderung von Bundesgesetzen
-1. Das Bundesgesetz vom 13. Juni 1911269 über die
-Krankenversicherung wird aufgehoben.
-2.‒6.
-…270
+Übergangsbestimmungen zur Änderung vom 21. Juni 2013270
+(Vorübergehende Wiedereinführung der bedarfsabhängigen
+Zulassung)
+1 Kein Bedürfnisnachweis ist erforderlich für Ärztinnen und Ärzte, die vor Inkraft-
 
-269
+treten der Änderung vom 21. Juni 2013 nach Artikel 36 zugelassen wurden und in
+eigener Praxis zulasten der obligatorischen Krankenpflegeversicherung tätig waren.
+2 Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung vom 21. Juni 2013 ihre
 
-[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
-1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
-Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511]
-270 Die Änderungen können unter AS 1995 1328 konsultiert werden.
+Tätigkeit in einer Einrichtung nach Artikel 36a oder im ambulanten Bereich eines
+Spitals nach Artikel 39 ausgeübt haben, müssen den Bedürfnisnachweis nicht
+erbringen, wenn sie ihre Tätigkeit in der gleichen Einrichtung oder im ambulanten
+Bereich des gleichen Spitals weiter ausüben.
+
+270
+
+AS 2013 2065; BBl 2012 9439. In Kraft bis 30. Juni 2016.
 
 63
 
 832.10
 
-64
-
 Krankenversicherung
+
+Anhang
+
+Aufhebung und Änderung von Bundesgesetzen
+1. Das Bundesgesetz vom 13. Juni 1911271 über die
+Krankenversicherung wird aufgehoben.
+2.‒6.
+…272
+
+271
+
+[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
+1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
+Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511]
+272 Die Änderungen können unter AS 1995 1328 konsultiert werden.
+
+64
