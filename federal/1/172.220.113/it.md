@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF)"
 short: "OPers PF"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei politecnici federali
 172.220.113
 
 (Ordinanza sul personale del settore dei PF, OPers PF)1
-del 15 marzo 2001 (Stato 1° gennaio 2013)
+del 15 marzo 2001 (Stato 1° luglio 2013)
 Approvata dal Consiglio federale il 25 aprile 2001
 
 Il Consiglio dei PF,
@@ -81,26 +81,27 @@ Competenze
 
 rapporti di lavoro, come pure per tutte le decisioni attinenti ai rapporti di lavoro
 concernenti:
-a.
-
-i membri delle direzioni degli istituti;
-
+a.9 i membri delle direzioni degli istituti, esclusi i presidenti delle scuole e i
+direttori degli istituti di ricerca (altri membri delle direzioni degli istituti);
 b.
 
 i collaboratori del Consiglio dei PF;
 
-c.9 i collaboratori della segreteria della Commissione di ricorso dei PF; le decisioni sono prese d’intesa con il presidente della Commissione.
+c.10
+
+i collaboratori della segreteria della Commissione di ricorso dei PF; le decisioni sono prese d’intesa con il presidente della Commissione.
+
 2 Il Consiglio dei PF può delegare le competenze di cui al capoverso 1 lettere b e c al
 
-suo presidente o al suo segretario generale.10
+suo presidente o al suo segretario generale.11
 3 Le direzioni dei PF e i direttori degli istituti di ricerca sono competenti per l’avvio,
 
 la modifica e la cessazione dei rapporti di lavoro dei loro collaboratori, nonché per
-tutte le decisioni attinenti a tali rapporti di lavoro.11
+tutte le decisioni attinenti a tali rapporti di lavoro.12
 4 Il Consiglio dei PF è competente per l’applicazione della presente ordinanza ai
 
 suoi collaboratori.
-5 …12
+5 …13
 
 Art. 3
 
@@ -119,6 +120,7 @@ dettaglio.
 10
 11
 12
+13
 
 2
 
@@ -126,6 +128,8 @@ dettaglio.
 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 ed all. n. 1,
 1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1].
 Attualmente «LF del 13 dic. 2002» (RS 412.10).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
 Introdotta dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23
 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
@@ -199,7 +203,7 @@ Art. 7
 
 Personale federale
 
-Colloquio di valutazione
+Colloquio di valutazione e di promozione14
 (art. 4 cpv. 3 LPers)
 
 1 I superiori svolgono almeno una volta all’anno un colloquio di valutazione con i
@@ -221,13 +225,16 @@ c.
 
 le possibilità e le misure di sviluppo;
 
-d.13 l’avvio di misure appropriate concernenti la funzione o il rapporto di lavoro.
+d.15 l’avvio di misure appropriate concernenti la funzione o il rapporto di lavoro.
 3 La prestazione dei collaboratori è valutata secondo criteri stabiliti.
 4 I collaboratori si esprimono sul modo di agire dei superiori. I loro riscontri servono
 
 ai superiori per lo sviluppo dell’unità organizzativa.
-5 …14
+5 Con i collaboratori che sono impiegati a tempo determinato da più di cinque anni
 
+ai sensi dell’articolo 17b della legge del 4 ottobre 199116 sui PF deve essere redatta
+al massimo entro quattro anni una pianificazione scritta della carriera. Il documento
+deve essere rielaborato al massimo dopo tre anni.17
 Art. 8
 
 Sviluppo delle capacità gestionali
@@ -250,9 +257,27 @@ nino, impediscono attentati inammissibili alla personalità dei singoli collabor
 quali in particolare:
 a.
 
+14
+15
+16
+17
+
+4
+
 il rilevamento sistematico di dati riguardanti le prestazioni individuali all’insaputa degli interessati;
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+Introdotta dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
+il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+RS 414.110
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+
+Ordinanza sul personale del settore dei PF
 
 b.
+
+172.220.113
 
 la perpetrazione o la tolleranza di aggressioni o atti lesivi della dignità
 personale e professionale.
@@ -260,21 +285,7 @@ personale e professionale.
 3 I due PF e gli istituti di ricerca designano un servizio incaricato di offrire consu-
 
 lenza e sostegno ai collaboratori che si sentono sfavoriti o discriminati. Nell’adempimento dei propri compiti, tale servizio non è vincolato da direttive.
-13
-14
-
-4
-
-Introdotta dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
-Abrogato dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4795).
-
-Ordinanza sul personale del settore dei PF
-
 Art. 10
-
-172.220.113
 
 Parità di trattamento
 (art. 4 cpv. 2 lett. d LPers)
@@ -336,6 +347,12 @@ b.
 
 i costi del personale;
 
+5
+
+172.220.113
+
+Personale federale
+
 c.
 
 il grado di soddisfazione nel lavoro;
@@ -344,21 +361,10 @@ d.
 
 l’esito dei colloqui di valutazione;
 
-e.15 l’applicazione del sistema salariale.
-15
-
-Introdotta dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
-
-5
-
-172.220.113
-
-Personale federale
-
+e.18 l’applicazione del sistema salariale.
 4 Il Consiglio dei PF valuta i rapporti e ne rende conto al Dipartimento federale
 
-dell’economia, della formazione e della ricerca16.
+dell’economia, della formazione e della ricerca19.
 
 Sezione 4: Partecipazione e collaborazione con le parti sociali
 Art. 13
@@ -398,7 +404,22 @@ Art. 15
 Condizioni di assunzione
 
 L’assunzione è subordinata alle esigenze conformi al settore d’attività.
+18
+19
+
+6
+
+Introdotta dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
+il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013.
+
+Ordinanza sul personale del settore dei PF
+
 Art. 16
+
+172.220.113
 
 Contratto di lavoro
 (art. 8 LPers)
@@ -406,18 +427,6 @@ Contratto di lavoro
 1 Il rapporto di lavoro nasce al momento della firma del contratto di lavoro da parte
 
 del servizio competente e della persona che si intende assumere.
-16
-
-6
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2013.
-
-Ordinanza sul personale del settore dei PF
-
-172.220.113
-
 2 Il contratto di lavoro disciplina almeno i seguenti punti:
 
 a.
@@ -456,19 +465,19 @@ Modifica del contratto di lavoro
 (art. 13 LPers)
 
 1 Ogni modifica del contratto di lavoro necessita della forma scritta.
-2 In caso di modifiche del contratto, ci si sforza in linea di principio di addivenire a
+2 In caso di modifiche del contratto, si cerca di trovare soluzioni consensuali. Se il
 
-soluzioni consensuali. Se il collaboratore si oppone alla modifica del contratto,
-quest’ultima può essere intrapresa solo per via di disdetta ai sensi dell’articolo 12
-LPers.
+collaboratore rifiuta la modifica del contratto, quest’ultima può essere attuata solo
+tramite disdetta ai sensi dell’articolo 20a.20
 Art. 18
 
 Periodo di prova
 (art. 8 cpv. 2 LPers)
 
-1 Il periodo di prova è, di regola, di tre mesi per tutti i rapporti di lavoro. In casi
+1 Il periodo di prova dura di regola tre mesi. Per il personale scientifico e il perso-
 
-fondati, può essere prolungato fino a un massimo di sei mesi.
+nale con funzioni speciali di supporto esso può durare fino a un massimo di sei
+mesi.21
 2 In caso di cambiamento di posto all’interno del settore dei PF o di rapporti di
 
 lavoro di durata determinata, il periodo di prova può essere ridotto o soppresso.
@@ -478,67 +487,68 @@ Rapporti di lavoro di durata determinata
 (art. 9 LPers)
 
 1 Il rapporto di lavoro è, di regola, di durata indeterminata.
-2 I rapporti di lavoro di durata determinata concernono:
+2 ... 22
 
-a.
+20
+21
+22
 
-gli assistenti;
-
-b.
-
-gli assistenti in capo;
-
-c.
-
-gli assistenti ausiliari;
-
-d.
-
-i collaboratori scientifici impiegati nell’insegnamento e in progetti di ricerca;
-
-e.
-
-i collaboratori impiegati per compiti infrastrutturali di durata limitata.
-
-3 I rapporti di lavoro di durata determinata non possono essere conclusi allo scopo di
-
-eludere le disposizioni relative alla protezione contro la disdetta di cui all’articolo 14
-LPers.
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+Abrogato dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu.
+2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
 
 7
 
 172.220.113
-Art. 20
 
 Personale federale
 
-Durata dei rapporti di lavoro a tempo determinato
-(art. 9 LPers)
+3 I rapporti di lavoro di durata determinata non possono essere conclusi allo scopo di
 
-1 I rapporti di lavoro di durata determinata si tramutano in rapporti di lavoro di
+eludere le disposizioni relative alla protezione contro la disdetta di cui all’articolo 10
+LPers.23
+Art. 2024
+Art. 20a25
 
-durata indeterminata conformemente alle disposizioni dell’articolo 9 capoverso 2
-LPers.
-2 Gli assistenti sono impiegati per un periodo di sei anni al massimo.
-3 Gli assistenti in capo sono impiegati per un periodo di sei anni al massimo.
-4 I collaboratori scientifici impegnati nell’insegnamento, in progetti di ricerca e in
+Termini di disdetta
 
-progetti scientifici di ampia portata possono essere impiegati nel complesso per un
-periodo di nove anni al massimo.17
-5 …18
-6 I rapporti di lavoro di durata determinata che contemplano unicamente compiti
+1 Durante il periodo di prova il rapporto di lavoro può essere disdetto regolarmente:
 
-infrastrutturali non possono superare nel complesso una durata di cinque anni.
-7 I collaboratori che sono impiegati a tempo determinato per più di cinque anni
+a.
 
-elaborano insieme ai loro diretti superiori un piano di carriera scritto al più tardi
-dopo quattro anni. Quest’ultimo viene riesaminato al più tardi dopo tre anni.
+nei primi due mesi con un termine di disdetta di sette giorni;
+
+b.
+
+a partire dal terzo mese con un termine di disdetta di un mese, entro la fine
+del mese successivo alla disdetta.
+
+2 Al termine del periodo di prova il rapporto di lavoro può essere disdetto regolar-
+
+mente entro la fine di ogni mese. Si applicano i seguenti termini di disdetta:
+a.
+
+un mese nel primo anno di servizio;
+
+b.
+
+tre mesi a partire dal secondo anno di servizio.
+
+3 In singoli casi è possibile concordare un termine di disdetta più lungo. Tale termine
+
+non deve essere superiore a sei mesi.
+4 In singoli casi il datore di lavoro può concedere agli impiegati un termine di disdet-
+
+ta più breve se non vi si oppongono interessi fondamentali.
 
 Sezione 2: Ristrutturazioni
 Art. 21
 
 Misure in caso di ristrutturazioni
-(art. 12, 19, 31 e 33 LPers)
+(art. 10, 19, 31 e 33 LPers) 26
 
 1 I due PF e gli istituti di ricerca procedono a ristrutturazioni socialmente sostenibili.
 
@@ -546,22 +556,38 @@ I collaboratori contribuiscono alla realizzazione e alla buona riuscita delle ri
 dell’iniziativa individuale.
 2 Hanno priorità rispetto al licenziamento:
 
-a.
+a.27 ...
 
-il mantenimento in servizio dei collaboratori mediante misure di riorganizzazione del tempo di lavoro;
+23
+24
+25
+26
+27
+
+8
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+Abrogato dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu.
+2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
+Introdotto dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu.
+2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+Abrogata dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu.
+2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
+
+Ordinanza sul personale del settore dei PF
 
 b.
 
+172.220.113
+
 la mutazione dei collaboratori a un altro posto adeguato all’interno del settore dei PF;
 
-c.
-
-il collocamento in posti adeguati al di fuori del settore dei PF;
-
-d.
-
-la riqualificazione e il perfezionamento professionale;
-
+c.28 il sostegno in caso di riorientamento professionale o ricerca di un altro posto
+ritenuto ragionevolmente esigibile all'esterno del settore dei PF;
+d.29 il sostegno in caso di formazione professionale continua;
 e.
 
 il pensionamento anticipato.
@@ -569,21 +595,6 @@ il pensionamento anticipato.
 3 I due PF e gli istituti di ricerca informano i loro collaboratori e le parti sociali in
 
 modo trasparente, esaustivo e tempestivo.
-
-17
-18
-
-8
-
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
-il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-Abrogato dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
-il 23 giu. 2004, con effetto dal 1° lug. 2004 (RU 2004 3301).
-
-Ordinanza sul personale del settore dei PF
-
-172.220.113
-
 4 Il Consiglio dei PF è competente per l’elaborazione e la firma del piano sociale con
 
 le associazioni del personale.
@@ -595,7 +606,7 @@ Prestazioni in caso di pensionamento anticipato
 1 Nel quadro di ristrutturazioni, i collaboratori possono essere pensionati anticipata-
 
 mente al più presto a 58 anni compiuti, a condizione che non abbiano rifiutato un
-altro posto di lavoro adeguato.19
+altro posto di lavoro adeguato.30
 2 È condizione indispensabile al pensionamento anticipato che:
 
 a.
@@ -614,25 +625,24 @@ il posto sia soppresso nel quadro di un’azione di solidarietà a favore di col
 3 Al collaboratore pensionato anticipatamente vengono corrisposte una pensione di
 
 vecchiaia da PUBLICA e una pensione transitoria che non deve essere rimborsata
-conformemente all’articolo 64 del regolamento di previdenza del 9 novembre 200720
+conformemente all’articolo 64 del regolamento di previdenza del 9 novembre 200731
 della Cassa di previdenza del settore dei PF per i collaboratori del settore dei PF
 (RP-PF 1). Questa rendita di vecchiaia è calcolata come una rendita d’invalidità
-secondo l’articolo 57 RP-PF 1.21
+secondo l’articolo 57 RP-PF 1.32
 4 I due PF e gli istituti di ricerca versano alla Cassa pensioni della Confederazione le
 
 lacune di copertura derivanti dal pensionamento anticipato.
-Art. 23
 
-Prestazioni supplementari del datore di lavoro
-(art. 31 cpv. 3 e 5 LPers)
+28
+29
+30
+31
+32
 
-Per evitare situazioni difficili, i due PF e gli istituti di ricerca possono fornire altre
-prestazioni.
-
-19
-20
-21
-
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 Non pubblicato nella RU (vedi FF 2008 5254).
@@ -642,13 +652,20 @@ il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 9
 
 172.220.113
+Art. 23
 
 Personale federale
 
+Prestazioni supplementari del datore di lavoro
+(art. 31 cpv. 3 e 5 LPers)
+
+Per evitare situazioni difficili, i due PF e gli istituti di ricerca possono fornire altre
+prestazioni.
+
 Capitolo 4: Prestazioni
 Sezione 1: Stipendio e supplementi
-Art. 2422
-Art. 2523
+Art. 2433
+Art. 2534
 
 Classificazione della funzione
 (art. 15 LPers)
@@ -662,7 +679,7 @@ della funzione.
 2 I collaboratori che non sono d’accordo con la classificazione possono adire la
 commissione paritetica di riesame delle valutazioni delle funzioni nel settore dei PF.
 
-Art. 2624
+Art. 2635
 
 Stipendio iniziale
 (art. 15 LPers)
@@ -676,6 +693,12 @@ massimo previsto per il relativo livello di funzione.
 rienza e del mercato del lavoro.
 3 Su proposta del PF o dell’istituto di ricerca competente, il Consiglio dei PF può:
 
+33
+34
+35
+
+10
+
 a.
 
 escludere categorie di collaboratori di cui all’articolo 19 capoverso 2 dai
@@ -688,25 +711,8 @@ concedere in singoli casi stipendi fino al 10 per cento superiori all’importo
 massimo del relativo livello di funzione per reclutare o mantenere al proprio
 servizio collaboratori particolarmente qualificati.
 
-Art. 2725
-
-Evoluzione dello stipendio
-(art. 4 cpv. 3 e art. 15 LPers)
-
-1 L’evoluzione dello stipendio poggia, nei limiti consentiti dalle risorse disponibili,
-
-su una valutazione annuale delle prestazioni e sull’esperienza.
-22
-23
-24
-25
-
-10
-
 Abrogato dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4795).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
@@ -714,8 +720,16 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 
 Ordinanza sul personale del settore dei PF
 
+Art. 2736
+
 172.220.113
 
+Evoluzione dello stipendio
+(art. 4 cpv. 3 e art. 15 LPers)
+
+1 L’evoluzione dello stipendio poggia, nei limiti consentiti dalle risorse disponibili,
+
+su una valutazione annuale delle prestazioni e sull’esperienza.
 2 Le prestazioni dei collaboratori sono valutate nel modo seguente:
 
 a.
@@ -740,7 +754,7 @@ adempie parte delle esigenze;
 
 f.
 
-non adempie le esigenze.26
+non adempie le esigenze.37
 
 3 Se è inferiore allo stipendio corrispondente alla prestazione attuale del collaborato-
 
@@ -748,7 +762,7 @@ re, lo stipendio individuale è aumentato nei limiti consentiti dalle risorse di
 Se è superiore, rimane invariato.
 4 Se un collaboratore non adempie le esigenze, il superiore avvia misure appropriate
 
-concernenti la funzione o il rapporto di lavoro.27
+concernenti la funzione o il rapporto di lavoro.38
 5 Su proposta del PF o dell’istituto di ricerca competente, il Consiglio dei PF può:
 
 a.
@@ -765,7 +779,7 @@ capoversi 1–3 se uno degli obiettivi principali dell’assunzione è la formaz
 6 I due PF e gli istituti di ricerca designano un organo interno che i dipendenti pos-
 
 sono adire in caso di divergenze sulla valutazione delle prestazioni.
-Art. 2828
+Art. 2839
 
 Adeguamento della scala salariale
 (art. 16 LPers)
@@ -774,13 +788,14 @@ Adeguamento della scala salariale
 
 livelli della scala salariale di cui all’allegato 2 e, se del caso, li adegua nei limiti
 consentiti dalle risorse disponibili.
-2 Per l’adeguamento della scala salariale si tiene conto, in particolare, del mercato
-del lavoro e del rincaro.
 
-26
-27
-28
+36
+37
+38
+39
 
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
+il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
@@ -791,9 +806,13 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 11
 
 172.220.113
-Art. 2929
 
 Personale federale
+
+2 Per l’adeguamento della scala salariale si tiene conto, in particolare, del mercato
+del lavoro e del rincaro.
+
+Art. 2940
 
 Indennità di funzione
 (art. 15 LPers)
@@ -803,8 +822,10 @@ Indennità di funzione
 che non giustificano tuttavia il passaggio a un livello di funzione superiore, è possibile corrispondere un’indennità di funzione.
 2 L’importo dell’indennità si conforma al livello di funzione cui corrisponde la
 particolare esigenza o sollecitazione richiesta.
+3 Per l’esercizio della funzione come altro membro della direzione di un istituto può
 
-Art. 3030
+essere versata un’indennità di funzione.41
+Art. 3042
 
 Premi speciali
 (art. 15 LPers)
@@ -816,7 +837,7 @@ possono essere versati premi speciali.
 3 Il valore dei premi speciali non può essere superiore al 10 per cento dell’importo
 
 massimo del livello di funzione di cui all’allegato 2.
-Art. 3131
+Art. 3143
 
 Indennità temporanea in funzione del mercato del lavoro
 
@@ -824,33 +845,29 @@ Per tenere conto di condizioni speciali sul mercato del lavoro, il Consiglio dei
 può fissare, per determinate funzioni, un’indennità temporanea in funzione del
 mercato del lavoro non superiore al 10 per cento dell’importo massimo previsto per
 il relativo livello di funzione.
-Art. 3232
+Art. 3244
 Art. 33
 
 Indennità
 (art. 15 LPers)
 
 Possono essere versate indennità per:
-
-29
-30
-31
-32
+a.
+40
+41
+42
+43
+44
 
 12
 
-a.
-
 lavoro domenicale e notturno;
-
-b.
-
-lavoro a turni e servizio di picchetto.
-
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+Introdotto dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu.
+2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set.
+2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Abrogato dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
@@ -858,9 +875,13 @@ il 23 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4795).
 
 Ordinanza sul personale del settore dei PF
 
-Art. 3433
+b.
 
 172.220.113
+
+lavoro a turni e servizio di picchetto.
+
+Art. 3445
 
 Occupazione a tempo parziale
 (art. 15 LPers)
@@ -874,7 +895,7 @@ Disposizioni speciali
 1 Qualora non fosse possibile definire il livello di una funzione conformemente
 
 all’articolo 25, è consentito versare uno stipendio forfetario. L’ammontare dello
-stipendio forfetario deve essere conforme alle norme dei finanziatori e alla percentuale del tempo di lavoro effettivamente dedicato all’istituto.34
+stipendio forfetario deve essere conforme alle norme dei finanziatori e alla percentuale del tempo di lavoro effettivamente dedicato all’istituto.46
 2 In caso di occupazione irregolare è possibile stabilire stipendi giornalieri o orari.
 
 Sezione 2: Prestazioni sociali
@@ -885,8 +906,8 @@ Diritto allo stipendio in caso di malattia o infortunio
 
 1 I collaboratori, che in seguito a malattia o infortunio non possono lavorare, hanno
 
-diritto a percepire l’intero stipendio. Le prestazioni delle assicurazioni sono corrisposte al datore di lavoro e compensate con il diritto allo stipendio.35
-1bis Il diritto si rinnova in caso di una nuova malattia o di un nuovo infortunio.36
+diritto a percepire l’intero stipendio. Le prestazioni delle assicurazioni sono corrisposte al datore di lavoro e compensate con il diritto allo stipendio.47
+1bis Il diritto si rinnova in caso di una nuova malattia o di un nuovo infortunio.48
 2 Il diritto allo stipendio può essere ridotto qualora un collaboratore abbia contratto
 
 una malattia o sia incorso in un infortunio intenzionalmente o per grave negligenza,
@@ -901,10 +922,10 @@ privati.
 
 un medico di fiducia.
 
-33
-34
-35
-36
+45
+46
+47
+48
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
@@ -918,7 +939,7 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 13
 
 172.220.113
-Art. 36a37
+Art. 36a49
 
 Personale federale
 
@@ -971,7 +992,7 @@ diritto alla totalità dello stipendio.
 caso di servizio volontario lo stipendio può essere pagato per al massimo
 10 giorni di lavoro all’anno.
 
-37
+49
 
 14
 
@@ -994,7 +1015,7 @@ Prestazioni in caso di infortunio professionale
 
 1 In caso di invalidità dovuta a infortunio professionale o ad altra malattia professio-
 
-nale equivalente si ha diritto:38
+nale equivalente si ha diritto:50
 a.
 
 al 100 per cento dello stipendio determinante in caso di incapacità lavorativa
@@ -1003,23 +1024,23 @@ totale fino al decesso;
 b.
 
 alla quota corrispondente al grado di invalidità ai sensi della legge federale
-del 20 marzo 198139 sull’assicurazione contro gli infortuni in caso di incapacità lavorativa parziale.
+del 20 marzo 198151 sull’assicurazione contro gli infortuni in caso di incapacità lavorativa parziale.
 
-2 …40
+2 …52
 3 Sono computate le prestazioni assicurative.
 
-Art. 39a41
+Art. 39a53
 
 Invalidità professionale
 (art. 32j cpv. 2 LPers)
 
-Il collaboratore ha diritto a una prestazione di invalidità professionale conformemente al RP-PF 142 se:
+Il collaboratore ha diritto a una prestazione di invalidità professionale conformemente al RP-PF 154 se:
 
-38
-39
-40
-41
-42
+50
+51
+52
+53
+54
 
 a.
 
@@ -1051,7 +1072,7 @@ Non pubblicato nella RU ( vedi FF 2008 5254).
 15
 
 172.220.113
-Art. 4043
+Art. 4055
 
 Personale federale
 
@@ -1067,7 +1088,7 @@ defunto nei cinque anni prima del decesso.
 3 L’assegno per il sostegno a congiunti previsto dall’articolo 41b è versato nella
 
 stessa misura.
-Art. 4144
+Art. 4156
 
 Diritto all’assegno familiare
 (art. 31 cpv. 1–3 LPers)
@@ -1080,10 +1101,10 @@ Diritto all’assegno familiare
 piono il 25° anno d’età.
 3 Per i figli che presentano un’incapacità al guadagno (art. 7 della LF del 6 ott.
 
-200045 sulla parte generale del diritto delle assicurazioni sociali) è versato al massimo fino alla fine del mese in cui compiono il 20° anno d’età.
+200057 sulla parte generale del diritto delle assicurazioni sociali) è versato al massimo fino alla fine del mese in cui compiono il 20° anno d’età.
 4 L’assegno familiare è adeguato al rincaro.
 
-Art. 41a46
+Art. 41a58
 
 Prestazioni che integrano l’assegno familiare
 (art. 31 cpv. 1–3 LPers)
@@ -1103,19 +1124,19 @@ c.
 
 3218 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
 compiuto il 16° anno d’età e segue una formazione o presenta un’incapacità
-al guadagno.47
+al guadagno.59
 
 2 L’importo delle prestazioni integrative corrisponde alla differenza tra l’importo di
 
-cui al capoverso 1 e gli importi minimi stabiliti nella legge del 24 marzo 200648
+cui al capoverso 1 e gli importi minimi stabiliti nella legge del 24 marzo 200660
 sugli assegni familiari (LAFam). Nel calcolo sono aggiunti all’assegno familiare:
 
-43
-44
-45
-46
-47
-48
+55
+56
+57
+58
+59
+60
 
 16
 
@@ -1150,7 +1171,7 @@ non conseguono lo stipendio minimo previsto per gli assegni per i figli (art. 13
 cpv. 3 LAFam) non ricevono le prestazioni integrative.
 4 Le prestazioni che integrano l’assegno familiare sono adeguate al rincaro.
 
-Art. 41b49
+Art. 41b61
 
 Assegno per il sostegno a congiunti
 (art. 31 cpv. 1–3 LPers)
@@ -1162,7 +1183,7 @@ dell’assegno di cui all’articolo 41a capoverso 1 lettera a ai collaboratori 
 
 2 L’assegno per il sostegno a congiunti è adeguato al rincaro.
 
-Art. 4250
+Art. 4262
 
 Previdenza professionale
 (art. 32g cpv. 5 LPers)
@@ -1170,7 +1191,7 @@ Previdenza professionale
 1 I collaboratori del settore dei PF sono assicurati presso PUBLICA conformemente
 
 alle disposizioni sulla previdenza professionale della LPers e della legge del
-20 dicembre 200651 su PUBLICA.
+20 dicembre 200663 su PUBLICA.
 2 Sono considerati stipendio determinante e assicurati presso PUBLICA, nel quadro
 
 delle disposizioni regolamentari, lo stipendio e le componenti dello stipendio di cui
@@ -1179,12 +1200,12 @@ agli articoli 26, 27, 29, 31 e 35.
 
 se, in occasione di una nuova assunzione, la previdenza sembra inadeguata rispetto
 all’importanza della funzione e delle qualifiche della persona da assumere.
-4 Per il resto si applicano le disposizioni del RP-PF 152.
+4 Per il resto si applicano le disposizioni del RP-PF 164.
 
-49
-50
-51
-52
+61
+62
+63
+64
 
 Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
@@ -1196,7 +1217,7 @@ Non pubblicato nella RU (vedi FF 2008 5254).
 17
 
 172.220.113
-Art. 42a53
+Art. 42a65
 
 Personale federale
 
@@ -1205,7 +1226,7 @@ Pensione transitoria
 
 1 Se una persona percepisce una pensione transitoria intera o una mezza pensione
 
-transitoria conformemente al RP-PF 154, il datore di lavoro assume una parte dei
+transitoria conformemente al RP-PF 166, il datore di lavoro assume una parte dei
 costi per il finanziamento della pensione transitoria effettivamente percepita.
 L’importo della partecipazione del datore di lavoro è disciplinato nell’allegato 5.
 2 Il diritto alla partecipazione del datore di lavoro non si applica se la durata del rap-
@@ -1253,8 +1274,8 @@ in metà mese di congedo pagato o in metà mese di stipendio. Dopo il 20° anno 
 impiego è corrisposto un premio di fedeltà consistente in un mese di congedo pagato
 o in un mese di stipendio.
 
-53
-54
+65
+66
 
 18
 
@@ -1270,7 +1291,7 @@ Ordinanza sul personale del settore dei PF
 corrisposto un premio di fedeltà consistente in una settimana di congedo pagato.
 3 Il congedo pagato deve essere preso entro cinque anni, in seguito il diritto deca-
 
-de.55
+de.67
 Art. 46
 
 Servizi particolari
@@ -1296,7 +1317,7 @@ Servizio medico
 
 I due PF e gli istituti di ricerca si avvalgono delle prestazioni di un servizio medico
 per chiarimenti d’ordine medico e misure di medicina del lavoro.
-Art. 47a56
+Art. 47a68
 
 Provvedimenti d’integrazione
 (art. 4 cpv. 2 lett. g LPers)
@@ -1316,8 +1337,8 @@ e le spese ripetibili ai collaboratori che in virtù della loro attività profes
 coinvolti o intentano legittimamente un procedimento civile, amministrativo o
 penale se:
 
-55
-56
+67
+68
 
 a.
 
@@ -1341,15 +1362,14 @@ Personale federale
 2 Fintanto che la sentenza non è pronunciata vengono fornite unicamente garanzie
 
 relative ai costi.
-Art. 49
+Art. 4969
 
-Indennità di uscita
-(art. 19 cpv. 2 e 5 LPers)
+Indennità
+(art. 19 cpv. 3 e 5 LPers)
 
 1 In caso di disdetta del rapporto di lavoro senza colpa da parte del collaboratore
 
-interessato, quest’ultimo riceve un’indennità di uscita se è soddisfatta una delle
-condizioni seguenti:
+interessato, quest’ultimo percepisce un’indennità se è soddisfatta una delle condizioni seguenti:
 a.
 
 il rapporto di lavoro presso un datore di lavoro di cui all’articolo 3 LPers è
@@ -1359,37 +1379,61 @@ b.
 
 il collaboratore ha compiuto il 50° anno di età;
 
-c.57
+c.
 
-il collaboratore esercita una professione per la quale non vi è alcuna o soltanto una debole richiesta;
+il collaboratore esercita una professione per la quale la domanda è scarsa o
+inesistente;
 
-d.
+2 In
 
-la risoluzione del contratto di lavoro si rivela nulla.
+caso di cessazione consensuale del rapporto di lavoro può essere versata
+un’indennità.
 
-2 L’indennità di uscita è pari almeno a uno stipendio mensile e al massimo a uno
+3 L’indennità è pari ad almeno uno stipendio mensile e al massimo a uno stipendio
 
-stipendio annuo.58
-3 Non è corrisposta alcuna indennità di uscita:
+annuo.
+4 Per il calcolo dell’indennità occorre considerare in particolare:
 
 a.
 
-in caso di reimpiego presso un datore di lavoro ai sensi dell’articolo 3 LPers.
-È fatto salvo l’articolo 19 capoverso 4 LPers;
+i motivi della conclusione del rapporto di lavoro;
 
 b.
 
-se la persona interessata riceve una rendita di invalidità o di vecchiaia ai
-sensi della legge sulla CPC59;
+l’età;
 
 c.
 
-in caso di cessazione del rapporto di lavoro secondo l’articolo 29 LPers.
+la situazione personale e lavorativa;
 
-4 I collaboratori che entro due anni ritrovano impiego presso un datore di lavoro di
+d.
 
-cui all’articolo 3 LPers sono tenuti a rifondere proporzionalmente l’indennità di
-uscita.
+la durata dell’impiego.
+
+5 Non è corrisposta alcuna indennità in caso di reimpiego immediatamente successi-
+
+vo all’attuale rapporto presso un datore di lavoro ai sensi dell’articolo 3 LPers. È
+fatto salvo l’articolo 34c capoverso 2 LPers.
+6 I collaboratori che entro un anno vengono reimpiegati da un datore di lavoro di cui
+
+all’articolo 3 LPers sono tenuti a rifondere l’indennità in misura proporzionale.
+7 La risoluzione senza colpa e la cessazione consensuale del contratto di lavoro degli
+
+altri membri delle direzioni degli istituti sono rette dall’articolo 7 capoverso 4
+dell’ordinanza del 19 novembre 200370 sul settore dei PF.
+
+69
+70
+
+20
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+RS 414.110.3
+
+172.220.113
+
+Ordinanza sul personale del settore dei PF
 
 Sezione 4: Vacanze e congedi
 Art. 50
@@ -1397,25 +1441,7 @@ Art. 50
 Giorni festivi
 
 Durante i giorni festivi abituali nel luogo di servizio non si lavora.
-
-57
-58
-59
-
-20
-
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
-il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
-il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[RU 2001 707, 2004 5265, 2006 2197 all. n. 13, 2007 2181. RU 2008 2239 art. 27].
-Vedi ora la L del 20 dic. 2006 su PUBLICA (RS 172.222.1).
-
-Ordinanza sul personale del settore dei PF
-
 Art. 51
-
-172.220.113
 
 Vacanze
 (art. 17 LPers)
@@ -1439,20 +1465,23 @@ civile, infortunio o malattia di durata superiore a tre mesi entro uno stesso an
 civile, il diritto annuale alle vacanze è ridotto di 1/12 per ogni mese di assenza supplementare. In caso di assenza prolungata a causa di malattia o infortunio, il diritto
 annuale alle vacanze è ridotto di 1/12 per ogni mese di assenza a partire dal secondo
 anno civile. In caso di congedo non pagato, il diritto alle vacanze è ridotto a partire
-dal secondo mese.60
+dal secondo mese.71
 8 Per gli impiegati a tempo parziale, il diritto alle vacanze è commisurato al grado
 
 d’occupazione.
 Art. 52
 
 Congedi
-(art. 17 LPers)
+
+(art. 17 e 17a cpv. 4 LPers)72
 
 1 In casi particolari e dietro richiesta motivata, è possibile accordare ai collaboratori
-
 un congedo pagato, parzialmente pagato o non pagato a condizione che ciò non pregiudichi oltre il dovuto il normale andamento del lavoro. Il tempo di lavoro pagato è
 commisurato al pertinente grado d’occupazione.
 2 Sono computati come tempo di lavoro:
+
+71
+72
 
 a.
 
@@ -1466,29 +1495,28 @@ per il matrimonio di parenti
 
 1 giorno
 
-c.61 per la nascita di un figlio proprio (congedo paternità)
-d.
-
-60
-61
-
-per la cura di malati all’interno della propria economia
-domestica, a condizione che non vi siano altre possibilità di custodia
-
-5 giorni
-fino a 5 giorni
-per anno civile
-
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
-il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
 
 21
 
 172.220.113
 
+c.73 per la nascita di un figlio proprio (congedo paternità)
+
 Personale federale
+
+10 giorni
+
+d.
+
+per la cura di malati all’interno della propria economia
+domestica, a condizione che non vi siano altre possibilità di custodia
+
+fino a 5 giorni
+per anno civile
 
 e.
 
@@ -1506,13 +1534,13 @@ per trasloco
 1 giorno
 per anno civile
 
-g.62 per la conduzione e l’accompagnamento di corsi di
+g.74 per la conduzione e l’accompagnamento di corsi di
 Gioventù e Sport o corsi di sport per disabili
 
 fino a 5 giorni per
 anno civile
 
-h.63 per il reclutamento, l’ispezione e la consegna
+h.75 per il reclutamento, l’ispezione e la consegna
 dell’equipaggiamento
 
 il tempo necessario
@@ -1527,53 +1555,45 @@ per interventi ed esercitazioni del corpo pompieri
 il tempo
 necessario
 
-j.64 per il decesso di un familiare stretto o di una persona
+j.76 per il decesso di un familiare stretto o di una persona
 appartenente alla propria economia domestica
 
 5 giorni
 
-k.65 per il decesso di un familiare o di un parente non
+k.77 per il decesso di un familiare o di un parente non
 appartenente alla propria economia domestica
 
 1–3 giorni secondo
 l’impegno
 
-l.66 per la partecipazione alle esequie di una persona vicina il tempo necessao di un collega di lavoro
+l.78 per la partecipazione alle esequie di una persona vicina il tempo necessao di un collega di lavoro
 rio, ma al massimo
 ½ giornata
+
+73
+74
+75
+76
+77
+78
+79
+
+22
+
 m. per la partecipazione a manifestazioni culturali
 organizzate da sindacati
 
 6 giorni
 su 2 anni civili
 
-n.67 per attività in associazioni del personale
+n.79 per attività in associazioni del personale
 
 fino a 30 giorni
 previa intesa con le
 parti sociali
 
-o.
-
-fino a 15 giorni
-per anno civile.
-
-per l’esercizio di incarichi pubblici
-
-3 Le assenze pianificabili sono considerate tempo di lavoro solo se l’attività in que-
-
-stione non può essere svolta nel tempo non lavorativo o nel quadro del tempo flessibile. Fra queste rientrano le visite mediche, le terapie, la citazione da parte di
-un’autorità per faccende non private.
-
-62
-63
-64
-65
-66
-67
-
-22
-
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
@@ -1589,12 +1609,23 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 
 Ordinanza sul personale del settore dei PF
 
+o.
+
+per l’esercizio di incarichi pubblici
+
 172.220.113
 
-4 Per il disbrigo di faccende private non è accordato alcun congedo pagato.
-5 …68
+fino a 15 giorni
+per anno civile.
 
-Art. 52a69
+3 Le assenze pianificabili sono considerate tempo di lavoro solo se l’attività in que-
+
+stione non può essere svolta nel tempo non lavorativo o nel quadro del tempo flessibile. Fra queste rientrano le visite mediche, le terapie, la citazione da parte di
+un’autorità per faccende non private.
+4 Per il disbrigo di faccende private non è accordato alcun congedo pagato.
+5 …80
+
+Art. 52a81
 
 Congedo non pagato o parzialmente pagato
 (art. 17 e 31 cpv. 5 LPers)
@@ -1628,7 +1659,21 @@ Adempimento dei compiti
 
 I collaboratori sono tenuti ad adempiere in modo competente e responsabile i compiti stabiliti nel contratto di lavoro, ad attenersi alle direttive del servizio e agli ordini
 dei superiori e a comportarsi in modo cooperativo e leale nei confronti dei colleghi.
+
+80
+81
+
+Abrogato dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
+il 14 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2293).
+Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
+il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
+
+23
+
+172.220.113
 Art. 54
+
+Personale federale
 
 Tempo di lavoro
 (art. 17 LPers)
@@ -1639,20 +1684,6 @@ tempo pieno. Per i collaboratori impiegati a tempo parziale è pari al grado d�
 2 I servizi responsabili possono concordare con i collaboratori o i rappresentanti del
 
 personale una specifica organizzazione del tempo di lavoro.
-68
-69
-
-Abrogato dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
-il 14 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2293).
-Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
-il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
-
-23
-
-172.220.113
-
-Personale federale
-
 3 In caso di viaggi di servizio in Svizzera, i tempi di trasferta contano come tempo di
 
 lavoro. In caso di viaggi di servizio all’estero è computato il tempo di lavoro convenuto.
@@ -1694,32 +1725,25 @@ riportate all’anno civile seguente al massimo 100 ore.
 6 Il pagamento delle ore supplementari e del lavoro straordinario può essere escluso
 
 nel contratto di lavoro dei quadri.
-Art. 5670
-
-Occupazioni al di fuori del rapporto di lavoro
-(art. 23 LPers)
-
-1 Sono considerate occupazioni al di fuori del rapporto di lavoro con un PF o un
-
-istituto di ricerca in particolare gli obblighi d’insegnamento esterni, le attività di
-consulenza, i mandati in consigli d’amministrazione, l’esercizio di incarichi pubblici
-
-70
 
 24
 
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
-il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-
 Ordinanza sul personale del settore dei PF
+
+Art. 5682
 
 172.220.113
 
-e altri servizi o prestazioni che i collaboratori di un PF o di un istituto di ricerca
-svolgono gratuitamente o a pagamento a titolo personale o a nome di terzi.
-2 I collaboratori devono richiedere un’autorizzazione per le occupazioni al di fuori
+Occupazioni accessorie dei collaboratori
 
-del rapporto di lavoro in caso di:
+1 Sono considerate occupazioni accessorie in particolare gli obblighi d’insegnamento
+
+esterni, le attività di consulenza, i mandati in consigli d’amministrazione, l’esercizio
+di incarichi pubblici e altri servizi o prestazioni che i collaboratori di un PF o di un
+istituto di ricerca svolgono gratuitamente o a pagamento per conto proprio o di terzi.
+2 I collaboratori devono richiedere un’autorizzazione per le occupazioni accessorie
+
+in caso di:
 a.
 
 eventuale conflitto con gli interessi del PF o dell’istituto di ricerca;
@@ -1746,21 +1770,50 @@ assunzione di un mandato in un consiglio d’amministrazione.
 tempo utile prima dell’inizio dell’occupazione. Nella domanda è precisato:
 a.
 
-il genere dell’occupazione;
+il tipo di occupazione accessoria;
 
 b.
 
-l’onere previsto in termini di tempo;
+l’onere temporale previsto;
 
 c.
 
-il genere e l’estensione dell’impiego dell’infrastruttura;
+il tipo e l’estensione dell’utilizzo dell’infrastruttura;
 
 d.
 
 la durata del mandato nel consiglio d’amministrazione.
 
-Art. 56a71
+Art. 56a83
+
+Occupazioni accessorie degli altri membri delle direzioni
+degli istituti
+
+1 Per l’esercizio delle occupazioni accessorie da parte degli altri membri delle direzioni degli istituti si applica l’articolo 7a dell’ordinanza del 19 novembre 200384 sul
+settore dei PF.
+2 Su richiesta il Consiglio dei PF decide in merito alla rinuncia totale o parziale alla
+
+consegna della parte di reddito da occupazioni accessorie secondo l’articolo 11
+capoverso 5 dell’ordinanza del 19 dicembre 200385 sulla retribuzione dei quadri.
+
+82
+83
+84
+85
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
+14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+Introdotto dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu.
+2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+RS 414.110.3
+RS 172.220.12
+
+25
+
+172.220.113
+Art. 56b86
+
+Personale federale
 
 Accettazione di vantaggi
 (art. 21 cpv. 3 LPers)
@@ -1786,28 +1839,17 @@ procedimenti giudiziari su constatazioni fatte nell’esercizio del loro mandato
 nell’adempimento della propria funzione e che si riferiscono a compiti lavorativi, i
 collaboratori possono esprimersi solo se ne hanno ricevuto l’autorizzazione del servizio competente.
 
-71
-
-Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
-il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-
-25
-
-172.220.113
-
-Personale federale
-
-Capitolo 5a: Violazione degli obblighi professionali72
-Art. 5873
+Capitolo 5a: Violazione degli obblighi professionali87
+Art. 5888
 
 Inchiesta amministrativa
 (art. 25 LPers)
 
 Un’inchiesta amministrativa è avviata dall’autorità competente ai sensi dell’articolo 2 quando occorre accertare se sussiste un fatto che esige un intervento d’ufficio
 per salvaguardare l’interesse pubblico. Gli articoli 27a–27j dell’ordinanza del
-25 novembre 199874 sull’organizzazione del Governo e dell’Amministrazione si
+25 novembre 199889 sull’organizzazione del Governo e dell’Amministrazione si
 applicano per analogia.
-Art. 58a75
+Art. 58a90
 
 Inchiesta disciplinare
 (Art. 25 LPers)
@@ -1816,12 +1858,34 @@ Inchiesta disciplinare
 
 designa la persona incaricata di svolgerla. L’inchiesta può essere affidata a persone
 esterne al settore dei PF.
+86
+87
+88
+89
+90
+
+26
+
+Originario art. 56a. Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008,
+approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
+il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
+il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+RS 172.010.1
+Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
+il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+
+Ordinanza sul personale del settore dei PF
+
+172.220.113
+
 2 Con la cessazione del rapporto di lavoro termina anche l’inchiesta disciplinare.
 3 Se non sussiste alcun motivo di disdetta ai sensi dell’articolo 12 LPers, l’autorità
 
 competente ai sensi dell’articolo 2 può, sulla base dell’esito dell’inchiesta, disporre
 le seguenti misure:
-a.76 in caso di violazione degli obblighi per negligenza: ammonizione o modifica
+a.91 in caso di violazione degli obblighi per negligenza: ammonizione o modifica
 dell’ambito d’attività;
 b.
 
@@ -1839,30 +1903,7 @@ penale.
 massimo tre anni dopo l’ultima violazione degli obblighi, non è più consentito
 ordinare alcuna misura. La prescrizione è sospesa finché dura il procedimento penale promosso per il medesimo fatto oppure finché non è stato deciso su rimedi di
 diritto esercitati in un’inchiesta disciplinare.
-
-72
-73
-74
-75
-76
-
-26
-
-Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
-il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
-il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-RS 172.010.1
-Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
-il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
-il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-
-Ordinanza sul personale del settore dei PF
-
-Art. 58b77
-
-172.220.113
+Art. 58b92
 
 Trasmissione degli atti al Ministero pubblico della Confederazione
 (Art. 25 LPers)
@@ -1881,8 +1922,27 @@ Competenze
 
 1 I due PF e gli istituti di ricerca provvedono affinché siano osservate le disposizioni
 
-della legge federale del 19 giugno 199278 sulla protezione dei dati (LPD) e dell’ordinanza del 14 giugno 199379 relativa alla legge federale sulla protezione dei dati
+della legge federale del 19 giugno 199293 sulla protezione dei dati (LPD) e dell’ordinanza del 14 giugno 199394 relativa alla legge federale sulla protezione dei dati
 (OLPD).
+
+91
+92
+93
+94
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
+il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
+il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+RS 235.1
+RS 235.11
+
+27
+
+172.220.113
+
+Personale federale
+
 2 I due PF e gli istituti di ricerca designano per il proprio settore i servizi competenti
 
 per il trattamento:
@@ -1915,7 +1975,7 @@ dei dati relativi a procedimenti amministrativi.
 sono consultati gli impiegati o le associazioni del personale che li rappresentano.
 4 I due PF e gli istituti di ricerca notificano autonomamente per registrazione all’In-
 
-caricato federale della protezione dei dati e della trasparenza80 tutte le collezioni di
+caricato federale della protezione dei dati e della trasparenza95 tutte le collezioni di
 dati prima che queste ultime siano rese operative (art. 11 LPD, art. 3 OLPD).
 Art. 60
 
@@ -1924,25 +1984,6 @@ Principi in materia di trattamento
 1 I dati di cui all’articolo 59 capoverso 2 lettere c-f possono essere trattati solo nella
 
 misura in cui ve ne sia una necessità.
-
-77
-78
-79
-80
-
-Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
-il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-RS 235.1
-RS 235.11
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art.
-16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 172.512.1).
-
-27
-
-172.220.113
-
-Personale federale
-
 2 I profili della personalità possono essere trattati solo se sono necessari ai fini dello
 
 sviluppo del personale e se le persone interessate vi hanno acconsentito per scritto.
@@ -1953,6 +1994,10 @@ particolare protezione possono essere trattati solo in casi eccezionali se sono 
 
 verso 2. Le collezioni di dati manuali devono essere tenute sotto chiave.
 5 Per la conservazione dei dati valgono i seguenti termini:
+
+95
+
+28
 
 a.
 
@@ -1972,9 +2017,16 @@ d.
 per profili della personalità: cinque anni dopo il rilevamento dei dati se la
 persona interessata non ha acconsentito per scritto a una durata di conservazione più lunga.
 
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art.
+16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 172.512.1).
+
+Ordinanza sul personale del settore dei PF
+
+172.220.113
+
 6 Decorso il termine di conservazione si procede conformemente agli articoli 21 e 22
 
-LPD81. In singoli casi motivati il Consiglio dei PF può prolungare, dietro richiesta
+LPD96. In singoli casi motivati il Consiglio dei PF può prolungare, dietro richiesta
 del servizio competente, i termini di cui al capoverso 3.
 7 I due PF e gli istituti di ricerca disciplinano le questioni di dettaglio relative al
 
@@ -1988,7 +2040,7 @@ superstiti: dati necessari all’aggiornamento dei conti individuali;
 
 b.
 
-…82
+…97
 
 c.
 
@@ -2007,20 +2059,6 @@ Dati relativi alla salute
 
 cati medici, nonché le valutazioni del servizio medico necessarie per valutare le
 attitudini dell’impiegato al momento dell’assunzione e durante il rapporto di lavoro.
-
-81
-82
-
-28
-
-RS 235.1
-Abrogata dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
-il 18 feb. 2009, con effetto dal 1° gen. 2009 (RU 2009 809).
-
-Ordinanza sul personale del settore dei PF
-
-172.220.113
-
 I documenti medici sono conservati presso il servizio medico conformemente
 all’articolo 47.
 2 I documenti medici sono costituiti su carta. Taluni dati, quali il nome dell’impie-
@@ -2035,8 +2073,21 @@ dati.
 medico. Il contenuto dei documenti medici è comunicato al servizio del personale o
 a terzi soltanto se l’impiegato interessato vi ha previamente acconsentito. Se l’impiegato non dà il suo consenso, il Consiglio dei PF può dare l’autorizzazione a comunicare dati relativi alla salute.
 
+96
+97
+
+RS 235.1
+Abrogata dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
+il 18 feb. 2009, con effetto dal 1° gen. 2009 (RU 2009 809).
+
+29
+
+172.220.113
+
+Personale federale
+
 Sezione 2: Ricorsi
-Art. 6283
+Art. 6298
 
 Autorità interna di ricorso e procedura
 (Art. 35 cpv. 1 LPers)
@@ -2046,14 +2097,14 @@ Autorità interna di ricorso e procedura
 istituti di ricerca è la Commissione di ricorso dei PF.
 2 Contro le decisioni del Consiglio dei PF e della Commissione di ricorso dei PF può
 
-essere interposto ricorso al Tribunale amministrativo federale.84
+essere interposto ricorso al Tribunale amministrativo federale.99
 Art. 63
 
 Prescrizione
 (art. 34 LPers)
 
 I termini di prescrizione per pretese derivanti dal rapporto di lavoro si conformano
-agli articoli 127 e 128 del Codice delle obbligazioni (CO)85.
+agli articoli 127 e 128 del Codice delle obbligazioni (CO)100.
 
 Sezione 3: Modifica e abrogazione di testi normativi
 Art. 64
@@ -2063,12 +2114,35 @@ Abrogazione del diritto vigente
 Sono abrogati:
 1.
 
-83
-84
-85
-86
+l’ordinanza del 25 febbraio 1987101 sui rapporti di servizio speciali nei Politecnici federali e negli istituti annessi;
 
-l’ordinanza del 25 febbraio 198786 sui rapporti di servizio speciali nei Politecnici federali e negli istituti annessi;
+2.
+
+l’ordinanza sugli assistenti dei PF del 23 gennaio 1991102 sui rapporti di servizio degli assistenti dei Politecnici federali;
+
+3.
+
+il regolamento del 14 novembre 1969103 sull’assunzione di assistenti ausiliari presso i politecnici federali;
+
+4.
+
+l’ordinanza del 31 marzo 1993104 sulla nomina degli agenti nel settore dei PF;
+
+5.105 l’ordinanza del 19 settembre 2002106 sull’assicurazione del personale del
+settore dei politecnici federali nella Cassa pensioni della Confederazione
+PUBLICA.
+
+98
+99
+100
+101
+102
+103
+104
+105
+106
+
+30
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
 il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
@@ -2076,80 +2150,36 @@ Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 RS 220
 [RU 1987 812]
-
-29
-
-172.220.113
-
-Personale federale
-
-2.
-
-l’ordinanza sugli assistenti dei PF del 23 gennaio 199187 sui rapporti di servizio degli assistenti dei Politecnici federali;
-
-3.
-
-il regolamento del 14 novembre 196988 sull’assunzione di assistenti ausiliari
-presso i politecnici federali;
-
-4.
-
-l’ordinanza del 31 marzo 199389 sulla nomina degli agenti nel settore dei PF;
-
-5.90 l’ordinanza del 19 settembre 200291 sull’assicurazione del personale del settore dei politecnici federali nella Cassa pensioni della Confederazione
-PUBLICA.
-Art. 65
-
-Modifica del diritto vigente
-
-Sono modificate le seguenti ordinanze:
-…92
-
-Sezione 3a:93
-Disposizione transitoria relativa alla modifica del 29 giugno 2005
-Art. 65a
-1 Gli stipendi attuali, compresa l’indennità di residenza, sono mantenuti e trasferiti
-
-nel nuovo sistema salariale.
-2 I collaboratori sono assegnati in base alla loro funzione a un livello di funzione e
-
-classificati in base alla loro esperienza entro la fascia salariale del relativo livello di
-funzione. L’esperienza è calcolata in base all’allegato 3; modalità di calcolo divergenti sono possibili soltanto nei casi in cui lo esiga la parità di trattamento giuridica.
-3 Se lo stipendio percepito finora si situa al di sotto della fascia salariale di cui al
-
-capoverso 2, il nuovo stipendio è adeguato al limite inferiore di tale fascia.
-4 I collaboratori sono informati per scritto sulla loro classificazione.
-5 I due PF e gli istituti di ricerca applicano l’articolo 27 capoversi 1–3 al più tardi a
-
-partire dal 1° gennaio 2009. Fino all’entrata in vigore della nuova norma, la valutazione C funge da base per l’evoluzione dello stipendio.
-
-87
-88
-89
-90
-91
-92
-93
-
-30
-
 [RU 1991 806]
 Non pubblicato nella RU (vedi FF 2008 5254).
 [RU 1994 2262]
 Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 [RU 2002 4153, 2005 11 4795, 2007 463 art. 6 n. 3]
-Le mod. possono essere consultate alla RU 2001 1789.
-Introdotta dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
-il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 
 Ordinanza sul personale del settore dei PF
 
+Art. 65
+
 172.220.113
+
+Modifica del diritto vigente
+
+Sono modificate le seguenti ordinanze:
+…107
+Art. 65a108
 
 Sezione 4: Entrata in vigore
 Art. 66
 La presente ordinanza entra in vigore il 1° gennaio 2002.
+
+107
+108
+
+Le mod. possono essere consultate alla RU 2001 1789.
+Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvato dal CF
+il 23 set. 2005 (RU 2005 4795). Abrogato dal n. I dell’O del Consiglio dei PF del 6 mar.
+2013, approvata dal CF il 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
 
 31
 
@@ -2157,7 +2187,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 
 Personale federale
 
-Allegato 194
+Allegato 1109
 (art. 25 cpv. 1)
 
 Griglia delle funzioni del settore dei PF
@@ -2253,7 +2283,7 @@ Profilo dei requisiti II
 Profilo dei requisiti III
 Profilo dei requisiti IV
 
-94
+109
 
 32
 
@@ -2471,7 +2501,7 @@ Livello
 
 Personale federale
 
-Allegato 295
+Allegato 2110
 (art. 26 cpv. 1, 28 cpv. 1, 30 cpv. 3)
 
 Scala salariale del settore dei PF 2013
@@ -2494,7 +2524,7 @@ esperienza
 12
 13
 
-95
+110
 
 34
 
@@ -4026,319 +4056,14 @@ federale
 OPers PF
 
 172.220.113
-Allegato 396
+Allegato 3111
 (art. 65a cpv. 2)
 
-Calcolo dell’esperienza utile
+111
 
-Tabella 1
-
-Età minima tabellare per assumere una funzione
-Numero
-principale N. del profilo Designazione del profilo
-griglia
-101 1011-06
-102 1021-07
-1022-08
-1023-09
-1024-10
-103 1031-10
-1032-11
-1033-12
-1034-13
-111 1111-09
-1112-10
-1113-11
-112 1121-11
-1122-12
-1123-13
-201 2011-01
-2012-02
-2013-03
-202 2021-03
-2022-04
-2023-05
-203 2031-05
-2032-06
-2033-07
-204 2041-07
-2042-08
-2043-09
-2044-10
-301 3011-01
-3012-02
-3013-03
-302 3021-03
-3022-04
-3023-05
-303 3031-05
-3032-06
-3033-07
-304 3041-07
-3042-08
-3043-09
-3044-10
-402 4021-03
-4022-04
-4023-05
-403 4031-05
-4032-06
-4033-07
-404 4041-07
-4042-08
-4043-09
-4044-10
-501 5011-04
-5012-05
-5013-06
-502 5021-06
-5022-07
-5023-08
-5024-09
-503 5031-09
-5032-10
-5033-11
-5034-12
-601 6011-11
-6012-12
-6013-13
-6014-14
-602 6021-11
-6022-12
-6023-13
-6024-14
-603 6031-13
-6032-14
-6033-15
-
-96
-
-Assistente scientifico
-Collaboratore scientifico e collaboratore scientifico superiore
-Collaboratore scientifico e collaboratore scientifico superiore
-Collaboratore scientifico e collaboratore scientifico superiore
-Collaboratore scientifico e collaboratore scientifico superiore
-Collaboratore scientifico con compiti direttivi (Senior Scientist/MER)
-Collaboratore scientifico con compiti direttivi (Senior Scientist/MER)
-Collaboratore scientifico con compiti direttivi (Senior Scientist/MER)
-Collaboratore scientifico con compiti direttivi (Senior Scientist/MER)
-Responsabile di gruppo scientifico
-Responsabile di gruppo scientifico
-Responsabile di gruppo scientifico
-Responsabile di unità scientifica
-Responsabile di unità scientifica
-Responsabile di unità scientifica
-Collaboratore amministrativo
-Collaboratore amministrativo
-Collaboratore amministrativo
-Addetto amministrativo
-Addetto amministrativo
-Addetto amministrativo
-Specialista amministrativo I
-Specialista amministrativo I
-Specialista amministrativo I
-Specialista amministrativo II
-Specialista amministrativo II
-Specialista amministrativo II
-Specialista amministrativo II
-Collaboratore tecnico
-Collaboratore tecnico
-Collaboratore tecnico
-Addetto tecnico
-Addetto tecnico
-Addetto tecnico
-Specialista tecnico I
-Specialista tecnico I
-Specialista tecnico I
-Specialista tecnico II
-Specialista tecnico II
-Specialista tecnico II
-Specialista tecnico II
-Supporto informatico (1° livello)
-Supporto informatico (1° livello)
-Supporto informatico (1° livello)
-Supporto informatico avanzato (2° livello) / programmazione
-Supporto informatico avanzato (2° livello) / programmazione
-Supporto informatico avanzato (2° livello) / programmazione
-Specialista di sistema (3° livello) / software engineering
-Specialista di sistema (3° livello) / software engineering
-Specialista di sistema (3° livello) / software engineering
-Specialista di sistema (3° livello) / software engineering
-Responsabile di gruppo
-Responsabile di gruppo
-Responsabile di gruppo
-Responsabile di unità
-Responsabile di unità
-Responsabile di unità
-Responsabile di unità
-Responsabile di settore
-Responsabile di settore
-Responsabile di settore
-Responsabile di settore
-Specialista (con funzioni direttive)
-Specialista (con funzioni direttive)
-Specialista (con funzioni direttive)
-Specialista (con funzioni direttive)
-Funzione direttiva (con consulenza strategica allo stato maggiore)
-Funzione direttiva (con consulenza strategica allo stato maggiore)
-Funzione direttiva (con consulenza strategica allo stato maggiore)
-Funzione direttiva (con consulenza strategica allo stato maggiore)
-Funzione direttiva (diversi settori)
-Funzione direttiva (diversi settori)
-Funzione direttiva (diversi settori)
-
-Livello di funzione
-6
-7
-8
-9
-10
-10
-11
-12
-13
-9
-10
-11
-11
-12
-13
-1
-2
-3
-3
-4
-5
-5
-6
-7
-7
-8
-9
-10
-1
-2
-3
-3
-4
-5
-5
-6
-7
-7
-8
-9
-10
-3
-4
-5
-5
-6
-7
-7
-8
-9
-10
-4
-5
-6
-6
-7
-8
-9
-9
-10
-11
-12
-11
-12
-13
-14
-11
-12
-13
-14
-13
-14
-15
-
-Età minima
-24.5
-29.0
-30.0
-30.0
-32.0
-32.5
-32.5
-33.5
-34.5
-30.5
-32.5
-32.5
-32.0
-32.0
-34.0
-16.5
-17.0
-19.0
-19.0
-21.5
-21.5
-21.0
-23.0
-24.5
-24.0
-25.0
-27.0
-29.0
-16.5
-18.0
-19.0
-20.0
-22.0
-22.0
-22.0
-23.0
-26.0
-24.0
-25.0
-25.0
-29.0
-19.0
-22.0
-23.0
-24.0
-25.0
-27.0
-24.0
-25.0
-27.0
-29.0
-22.0
-23.0
-23.0
-24.0
-25.0
-26.0
-26.0
-25.0
-28.5
-30.0
-30.0
-29.0
-30.0
-32.0
-32.0
-29.0
-30.0
-32.0
-32.0
-32.0
-32.0
-33.0
-
-Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
-23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvato dal CF
+il 23 set. 2005 (RU 2005 4795). Abrogato dal n. I dell’O del Consiglio dei PF del 6 mar.
+2013, approvata dal CF il 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
 
 39
 
@@ -4346,105 +4071,21 @@ Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata da
 
 Personale federale
 
-Tabella 2
-Conversione in esperienza utile
+Allegato 4112
 
-*
+112
 
 40
-
-Anni
-lavorativi*
-
-Esperienza
-utile
-
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-
-0
-1
-2
-3
-4
-5
-6
-6
-7
-7
-8
-8
-9
-9
-10
-10
-11
-11
-11
-12
-12
-12
-13
-13
-13
-14
-14
-14
-15
-15
-15
-
-Calcolo degli «anni lavorativi»:
-età attuale meno età minima tabellare
-
-OPers PF
-
-172.220.113
-Allegato 497
-
-97
 
 Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005 (RU 2005 4795). Abrogato dal n. II cpv. 2 dell’O del Consiglio dei PF
 dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, con effetto dal 1° gen. 2009
 (RU 2009 809).
 
-41
+OPers PF
 
 172.220.113
-
-Personale federale
-
-Allegato 598
+Allegato 5113
 (art. 42a)
 
 Partecipazione del datore di lavoro al finanziamento
@@ -4458,9 +4099,7 @@ pensionamento
 63
 64
 
-98
-
-42
+113
 
 Piano standard
 (livello di funzione)
@@ -4510,3 +4149,11 @@ Piano per quadri 1 Piano per quadri 2
 
 Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il
 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
+
+41
+
+172.220.113
+
+42
+
+Personale federale
