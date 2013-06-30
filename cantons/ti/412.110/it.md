@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/106564/it"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/106567/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
@@ -68,8 +68,6 @@ a) la sede di servizio corrisponde al luogo in cui viene svolto il maggior numer
 
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 391; precedente modifica: BU
 2002, 195.
-
-1
 
 ogni anno l’Ufficio dell’insegnamento medio definisce la sede di servizio; qualora l’attività
 prevalente fosse quella dell’esperto, la sede è fissata in un istituto di scuola media centrale
@@ -138,8 +136,6 @@ lavori del Collegio e tratta le pratiche correnti.
 
 Cpv. modificato dal R 3.7.2007; in vigore dal 1.9.2007 - BU 2007, 520.
 
-2
-
 Capigruppo del servizio di
 sostegno pedagogico
 3
@@ -205,8 +201,6 @@ facciano richiesta almeno 1/5 dei suoi membri o il consiglio di direzione della 
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 Lett. introdotta dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 
-3
-
 5Il direttore partecipa regolarmente alle riunioni della commissione.
 
 Comprensori
@@ -264,25 +258,20 @@ l'organizzazione del trasporto degli allievi e della refezione.
 per ogni sede scolastica. Nel limite del possibile i trasporti avvengono tramite i mezzi pubblici. Nel
 caso di trasporti speciali, il Dipartimento stipula le relative convenzioni con imprese di trasporto. In
 casi eccezionali possono entrare in considerazione anche trasporti privati.
-3L’ammontare della partecipazione alle spese da parte delle famiglie è di 50 fr. annui; le direzioni
+3L’ammontare della partecipazione alle spese da parte delle famiglie è di 75 fr. annui; le direzioni
 7
 scolastiche provvedono all’incasso.
-
 5
 
 Cpv. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472.
 Art. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
 7
-Cpv. introdotto dal R 5.8.1997; in vigore dall’8.8.1997 - BU 1997, 425.
+Cpv. modificato dal R 26.9.2012; in vigore dal 1.7.2013 - BU 2012, 461; precedente modifica: BU 1997,
+425.
 6
 
-4
+4…8
 
-4L’ammontare della partecipazione alle spese da parte dei comuni è pari a 1/3 della spesa totale
-
-annua, dedotta la partecipazione delle famiglie, ed è ripartito in base al numero di allievi del
-8
-Comune che frequentano la scuola media.
 b) Modalità
 1La refezione degli allievi che non possono rientrare a casa a mezzogiorno è
 Art. 20
@@ -359,11 +348,11 @@ II
 1
 
 –
-
 –
-
 33
 
+–
+–
 33
 
 Classi
@@ -416,15 +405,17 @@ e un’ora di educazione fisica è spostata dalla II alla IV classe.
 Educazione alle arti plastiche ed
 12
 educazione alimentare
-1
+1Nelle classi I e II, il corso di educazione alle arti plastiche ha luogo quando la sezione
 Art. 22
-Nelle classi I e II, il corso di educazione alle arti plastiche ha luogo quando la sezione
 13
 ha più di 15 allievi per mezze sezioni miste.
-
+2Il corso di educazione alimentare e cucina per mezze sezioni, della durata di 12 settimane (48 ore
+in totale comprese 2 ore settimanali fuori orario per i pasti) è incluso nelle ore di scienze della
+14
+classe III. Le mezze sezioni libere sono impegnate nel laboratorio scientifico.
 8
 
-Cpv. introdotto dal R 5.8.1997; in vigore dall’8.8.1997 - BU 1997, 425.
+Cpv. abrogato dal R 26.9.2012; in vigore dal 1.7.2013 - BU 2012, 461.
 Titolo modificato dal R 3.12.1996; in vigore dal 10.12.1996 - BU 1996, 416.
 10
 Art. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472.
@@ -437,13 +428,6 @@ Nota marginale modificata dal R 25.5.2010; in vigore dal 1.8.2010 - BU 2010, 189
 Cpv. modificato dal R 25.5.2010; in vigore dal 1.8.2010 - BU 2010, 189.
 9
 
-5
-
-2Il corso di educazione alimentare e cucina per mezze sezioni, della durata di 12 settimane (48 ore
-
-in totale comprese 2 ore settimanali fuori orario per i pasti) è incluso nelle ore di scienze della
-14
-classe III. Le mezze sezioni libere sono impegnate nel laboratorio scientifico.
 Insegnamento differenziato
 nei cicli d’orientamento
 15
@@ -494,7 +478,10 @@ Art. 25
 cantonali, la realizzazione di ricerche e indagini atte a valutare gli effetti dell'insegnamento e della
 vita d'istituto per quanto attiene agli aspetti educativi, cognitivi e all'orientamento scolasticoprofessionale.
 2La valutazione consente di orientare i processi di innovazione e sperimentazione.
+Prove cantonali
 14
+
+20
 
 Cpv. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472.
 Art. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472;
@@ -509,14 +496,12 @@ scolatico 2003-04 - BU 2002, 165.
 Art. introdotto dal R 30.6.2009; in vigore dal 1.9.2009 - BU 2009, 305.
 19
 Cpv. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472.
+20
+Nota marginale modificata dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
 15
 
-6
-
-20
-
-Prove cantonali
 21
+
 1L’UIM organizza delle prove cantonali per verificare il raggiungimento degli obiettivi
 Art. 26
 previsti dal programma e regolare le attività d’insegnamento.
@@ -531,6 +516,7 @@ iniziative formative.
 5L’UIM allestisce la pianificazione quadriennale delle materie e delle classi da includere
 annualmente nelle prove cantonali tenendo conto delle prove programmate a livello nazionale o
 internazionale.
+
 CAPITOLO IV
 Compiti e funzionamento degli istituti
 Compiti degli istituti
@@ -574,9 +560,9 @@ Ogni istituto stabilisce, al di fuori dell'orario scolastico, un tempo di almeno
 settimanali destinato alle attività degli organi dell'istituto (collegio dei docenti, consigli di classe,
 gruppi di materia, altri organi d'istituto). I docenti sono tenuti a essere disponibili secondo il
 programma e le disposizioni del consiglio di direzione.
-20
+Allievi e genitori
+21
 
-Nota marginale modificata dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273; precedente modifica: BU 2000,
 270.
 22
@@ -585,17 +571,14 @@ Lett. introdotta dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 Cpv. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 24
 Art. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
-21
 
-7
-
-Allievi e genitori
 1Gli allievi e i genitori hanno il diritto di essere informati sull'insegnamento e sulla vita
 Art. 31
 della classe e dell'istituto. Essi possono esprimere in proposito le loro osservazioni e proposte al
 docente di classe o di materia e al consiglio di direzione.
 2Gli organi di rappresentanza degli allievi e dei genitori possono esprimere le loro osservazioni e
 proposte sul progetto d'istituto, sul regolamento interno e sui documenti di valutazione dell'istituto.
+
 Assemblea degli allievi
 1Le modalità di costituzione dell'assemblea degli allievi sono definite nel regolamento
 Art. 32
@@ -663,11 +646,10 @@ N° sezioni
 
 Nel passaggio dalla I alla II, le sezioni non vengono rifuse salvo nei casi di una diminuzione
 marcata degli effettivi.
-
-8
-
 Costituzione dei gruppi d’insegnamento
+
 25
+
 1Nelle classi III e IV i gruppi d’insegnamento sono costituiti secondo i seguenti
 Art. 37
 parametri:
@@ -700,6 +682,7 @@ Totale ore
 dei laboratori di italiano e di scienze ha luogo per mezze classi, ritenuto un numero minimo di 15
 27
 allievi per sezione.
+
 Insegnamento religioso
 1Per l'insegnamento della religione cattolica, le sezioni vengono rifuse, di regola,
 Art. 38
@@ -715,10 +698,13 @@ differenziazione curricolare
 1Per il servizio di sostegno pedagogico e la differenziazione curricolare ogni istituto
 Art. 39
 dispone complessivamente di:
-a) fino a 14 sezioni: 1.5 posti, di cui almeno 1 per il sostegno pedagogico;
-b) da 15 a 20 sezioni: 2 posti, di cui almeno 1.5 per il sostegno pedagogico;
-c) da 21 a 26 sezioni: 2.5 posti, di cui almeno 1.5 per il sostegno pedagogico;
-d) oltre 26 sezioni: 3.5 posti, di cui almeno 2.5 per il sostegno pedagogico.
+a) fino a 8 sezioni: 1 posto, di cui almeno 0.5 per il sostegno pedagogico
+b) da 9 a 14 sezioni: 1.5 posti, di cui almeno 1 per il sostegno pedagogico
+c) da 15 a 18 sezioni: 2 posti, di cui almeno 1.5 per il sostegno pedagogico
+d) da 19 a 23 sezioni: 2.5 posti, di cui almeno 2 per il sostegno pedagogico
+e) da 24 a 26 sezioni: 3 posti, di cui almeno 2.5 per il sostegno pedagogico
+31
+f) oltre 26 sezioni: 3.5 posti, di cui almeno 2.5 per il sostegno pedagogico.
 2In casi particolari, la distribuzione dei tempi tra il sostegno pedagogico e la differenziazione
 curricolare è decisa di comune accordo tra la direzione e il capogruppo; in caso di disaccordo la
 decisione spetta all’UIM.
@@ -726,7 +712,7 @@ decisione spetta all’UIM.
 alle risorse supplementari attribuite alla Divisione della scuola per questo scopo o a quelle previste
 dall’art. 53c.
 Altri compiti
-31
+32
 Art. 40
 Ogni istituto dispone di un riconoscimento di:
 a) 1 ora per sezione per la funzione di docente di classe;
@@ -747,10 +733,10 @@ Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273
 30
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 31
+Cpv. modificato dal R 18.6.2013; in vigore dal 21.6.2013 - BU 2013, 281.
+32
 Art. modificato dal R 30.6.2009; in vigore dal 1.9.2009 - BU 2009, 305; precedenti modifiche: BU 1999,
 161; BU 2001, 176.
-
-9
 
 c)
 
@@ -782,7 +768,7 @@ e dei docenti. L'elenco è aggiornato annualmente entro la fine di aprile.
 3L'UIM può autorizzare l'utilizzazione sperimentale di un libro di testo fuori dell'elenco ufficiale da
 parte di un docente o di un gruppo di docenti.
 4Nei casi di perdita o di danneggiamenti, gli allievi sono tenuti a sostituire i materiali e i testi a loro
-32
+33
 spese.
 Attrezzature e materiali didattici
 1Il consiglio di direzione, con la collaborazione dei docenti, tiene aggiornato
@@ -791,7 +777,7 @@ annualmente l'elenco delle attrezzature e dei materiali didattici in dotazione.
 2Nel caso di danni per negligenza alle attrezzature e al materiale in dotazione, i responsabili sono
 tenuti a risarcirne i costi.
 Programmazione d'istituto
-33
+34
 Art. 45
 Il consiglio di direzione, sentito il collegio dei docenti, elabora entro la fine di settembre
 un programma annuale di massima delle attività dell’istituto.
@@ -818,13 +804,11 @@ conoscenza delle attività scolastiche da parte dei genitori.
 3Nell'attribuzione delle attività a domicilio occorre seguire criteri di moderazione, specialmente nelle
 prime classi, e di concertazione tra i docenti.
 4Le attività di studio personale sono adeguatamente preparate in classe sul piano metodologico.
-32
 33
+34
 
 Cpv. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
 Art. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
-
-10
 
 Adattamenti del curricolo scolastico
 1Nel caso di allievi:
@@ -832,9 +816,9 @@ Art. 48
 a) con problemi di salute o difficoltà sensoriali o motorie, attestati da certificati medici,
 b) con una preparazione scolastica antecedente molto inferiore o diversa da quella prevista dalle
 scuole ticinesi, senza possibilità ragionevoli di recupero,
-34
-c) con elevate difficoltà d’apprendimento e/o di comportamento;
 35
+c) con elevate difficoltà d’apprendimento e/o di comportamento;
+36
 d) con un alto potenziale cognitivo.
 2Tali adattamenti sono decisi con la collaborazione del docente di sostegno pedagogico e, se del
 caso, del docente di lingua e di integrazione e devono avere il consenso delle famiglie interessate.
@@ -843,9 +827,9 @@ Art. 49
 Le modalità organizzative dei corsi di lingua e delle attività d'integrazione sono
 disciplinate dall'apposito regolamento.
 Iscrizione ai corsi attitudinali e
-36
-ai corsi opzionali in III
 37
+ai corsi opzionali in III
+38
 1
 Art. 50
 L’iscrizione ai corsi attitudinali e ai corsi opzionali ha luogo alla fine della seconda
@@ -861,17 +845,19 @@ condizione che la media delle note nelle materie obbligatorie alla fine della se
 almeno 4,5.
 Iscrizione ai corsi attitudinali
 e opzionali in IV
-38
+39
 1L’iscrizione nella IV classe ai corsi attitudinali di matematica e di tedesco può aver
 Art. 51
-luogo se, alla fine della III, l’allievo ha ottenuto la nota 4 nel corso attitudinale: l’iscrizione ai corsi
-opzionali di francese e di latino è concessa se, alla fine della III, l’allievo ha ottenuto la sufficienza.
+luogo se, alla fine della III, l’allievo ha ottenuto la nota 4 nel corso attitudinale; l’iscrizione ai corsi
+opzionali di francese e di latino è concessa se, alla fine della III, l’allievo ha ottenuto la
+40
+sufficienza.
 2Sulla base della valutazione complessiva del profitto e dell’impegno, il consiglio di classe può
 concedere una sola deroga alla norma del capoverso precedente, ritenuto comunque che il profilo
 delle note alla fine della III non può ammettere più di una insufficienza nei corsi in questione e che
 la nota ottenuta nel corso di base corrispondente non sia inferiore a 4,5.
 Cambiamento di curricolo
-39
+41
 1Nelle classi III e IV è possibile modificare le scelte iniziali in tedesco e matematica
 Art. 52
 entro la fine di febbraio, per decisione concorde del consiglio di classe e della famiglia. In caso di
@@ -879,30 +865,29 @@ disaccordo il passaggio non può aver luogo.
 2Salvo casi eccezionali, la scelta delle opzioni è vincolante per l’intero anno scolastico.
 CAPITOLO VI
 Servizio di sostegno pedagogico
-Scopo
 
-34
+35
 
 Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 Lett. introdotta dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
-36
+37
 Nota marginale modificata dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004,
 472.
-37
+38
 Art. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472;
 precedente modifica: BU 2000, 270.
-38
+39
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273; precedenti modifiche: BU 2000,
 270; BU 2004, 472.
-39
+40
+Cpv. modificato dal R 18.6.2013; in vigore dal 21.6.2013 - BU 2013, 281.
+41
 Art. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472;
 precedente modifica: BU 2000, 270.
-35
+36
 
-11
-
-40
-
+Scopo
+42
 1Il servizio di sostegno pedagogico è un’istituzione interna alla scuola media e svolge la
 Art. 53
 sua attività negli ambiti definiti dalla legge della scuola del 1° febbraio 1990.
@@ -911,16 +896,15 @@ sua attività negli ambiti definiti dalla legge della scuola del 1° febbraio 19
 informazione ai genitori.
 4L’ammissione di un allievo alle attività previste dal sostegno pedagogico e dal corso pratico è
 accompagnata da un’adeguata informazione dei genitori.
-
 Ripartizione regionale
-41
+43
 Art. 53a Il servizio è organizzato in gruppi regionali secondo un piano stabilito dal Dipartimento.
 Composizione dei gruppi
-42
+44
 Art. 53b I gruppi regionali comprendono un capogruppo, docenti di sostegno pedagogico,
 docenti o operatori della differenziazione curricolare, educatori, logopedisti.
 Situazioni particolari
-43
+45
 Art. 53c 1Per la gestione di situazioni particolarmente difficili o complesse è possibile far capo, in
 aggiunta alle normali dotazioni del servizio, ad altre figure professionali.
 2Negli istituti per queste specifiche situazioni è istituito un gruppo operativo composto dal direttore,
@@ -936,7 +920,7 @@ all'interno dell'istituto e promuovendo, in accordo con il consiglio di direzion
 appropriate;
 b) esamina le situazioni degli allievi segnalati o in difficoltà e, in collaborazione con altre istanze,
 realizza appropriati interventi volti a sostenere l’allievo nelle sue attività di apprendimento e
-44
+46
 nell’adattamento alla vita scolastica.
 2L'intervento diretto con gli allievi può aver luogo singolarmente, per piccoli gruppi o, previo
 accordo con i docenti interessati, durante le lezioni regolari. Il consiglio di classe è coinvolto nel
@@ -946,7 +930,7 @@ con la direzione per la formazione delle prime classi, così come collabora con 
 esterni all'istituto.
 Compiti dei docenti o degli operatori
 della differenziazione curricolare
-45
+47
 Art. 54a Il docente, o l’operatore della differenziazione curricolare:
 a) assicura le misure formative per gli allievi che beneficiano di una differenziazione curricolare;
 b) elabora un progetto d’intervento individualizzato in collaborazione con il Consiglio di classe e il
@@ -958,27 +942,24 @@ aziendali, informazioni sulle professioni, stages pre-professionali in collabora
 l’orientatore scolastico e professionale;
 e) partecipa alle attività del servizio.
 Compiti dell’educatore
-46
-Art. 54b 1L’educatore:
-40
+42
 
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
-42
-Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
-43
-Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 44
-Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 45
 Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
-41
+46
+Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+47
+Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+43
 
-12
+48
 
-a)
-
-collabora nella realizzazione dei progetti educativi elaborati dal consiglio permanente del
+Art. 54b 1L’educatore:
+a) collabora nella realizzazione dei progetti educativi elaborati dal consiglio permanente del
 disadattamento;
 b) attua le misure di ordine socio-educativo per gli allievi con gravi difficoltà d’adattamento
 scolastico e di comportamento nel quadro dei progetti decisi dal consiglio permanente del
@@ -988,17 +969,17 @@ c) partecipa alle attività del servizio.
 disponibilità contingenti.
 3Il capogruppo stabilisce le priorità e l’attribuzione dell’educatore ai singoli istituti scolastici.
 Compiti del logopedista
-47
+49
 Art. 54c 1Il logopedista svolge interventi diretti e indiretti con singoli allievi o con piccoli gruppi di
 allievi aventi difficoltà nella comunicazione e nel linguaggio orale e scritto.
 2Valgono per analogia le disposizioni dell’art. 82 cpv. 2 del regolamento della legge sulla scuola
 dell’infanzia e sulla scuola elementare del 3 luglio 1996.
 3L’UIM stabilisce il piano per l’impiego dei logopedisti nella scuola media facendo capo alle risorse
 attribuite per le scuole dell’infanzia ed elementari.
-48
+50
 
 La differenziazione curricolare
-49
+51
 1La differenziazione curricolare, per le situazioni indicate nell’art. 48 cpv. 1 del presente
 Art. 55
 regolamento, è realizzata da un docente o da un operatore della differenziazione curricolare
@@ -1012,9 +993,9 @@ consenso della famiglia.
 4Alla fine dell’anno scolastico, gli allievi che beneficiano della differenziazione curricolare ricevono
 una valutazione numerica.
 Onere di lavoro dei docenti di sostegno pedagogico
-50
+52
 e dei docenti della differenziazione curricolare
-51
+53
 1
 Art. 56
 L’orario d’insegnamento dei docenti di sostegno pedagogico e dei docenti della
@@ -1028,33 +1009,30 @@ gruppo regionale o cantonale è compresa nel loro onere di lavoro.
 Onere di lavoro del capogruppo, dell’operatore
 della differenziazione curricolare, dell’educatore
 e del logopedista
-52
+54
 Art. 56a 1L’onere di lavoro del capogruppo è quello previsto per gli impiegati dello Stato.
 2L’onere di lavoro dell’operatore della differenziazione, dell’educatore e del logopedista è quello
 previsto dall’art. 79b della legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15
 marzo 1995 e comprende tutte le attività dirette e indirette a favore degli allievi seguiti, nonché la
 partecipazione ai lavori del gruppo regionale o cantonale.
 Onere di lavoro delle altre figure professionali
-
-46
-
-Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
-Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 48
-Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
-49
-Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+
+Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+Art. introdotto dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 50
 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 51
 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 52
-Art. introdotto dal R 26.6.2012; in vigore dal 1.8. 2012 - BU 2012, 273.
-47
-
-13
-
+Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 53
+Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+54
+Art. introdotto dal R 26.6.2012; in vigore dal 1.8. 2012 - BU 2012, 273.
+49
+
+55
 
 Art. 56b Per i docenti che si occupano della gestione dei casi difficili, l’attività rientra nel loro
 onere di lavoro mentre per il personale appositamente assunto il rapporto d’impiego è quello
@@ -1077,14 +1055,14 @@ la collaborazione degli organi cantonali.
 allievo attraverso le note da 2 a 6; 4 è la nota di sufficienza; sono ammesse le note intermedie 4,5
 e 5,5. È pure attribuita la nota concernente il comportamento.
 3La nota delle materie in cui l’insegnamento è attribuito a due docenti è concordata tra i docenti
-54
+56
 interessati.
 Passaggio da una classe all'altra
 1Di regola un allievo è promosso alla classe successiva; sono tuttavia riservate le
 Art. 59
 disposizioni concernenti l’ammissione ai corsi attitudinali o a corsi opzionali. In ogni modo è
 promosso l’allievo che presenta, al termine di una classe intermedia, note con non più di due
-55
+57
 insufficienze, di cui al massimo una nota 2.
 2Il consiglio di classe, sentiti preliminarmente la famiglia e l’allievo, può decidere la ripetizione di
 una classe solo quando, cumulativamente:
@@ -1092,52 +1070,50 @@ a) le insufficienze siano ritenute superabili attraverso la ripetizione della cl
 esame delle cause delle difficoltà e delle possibilità di sviluppo delle attitudini e del
 comportamento dell’allievo;
 b) la ripetizione della classe risulti la soluzione più appropriata per permettere all’allievo di
-56
+58
 riprendere un corso di studi regolare.
 3La decisione di ripetizione può essere presa una sola volta nel quadriennio, riservate le
 disposizioni dell’art. 60. Una seconda ripetizione può essere decisa solo nel caso di assenze
-57
+59
 prolungate.
 4Per le decisioni di passaggio da una classe all’altra e di rilascio della licenza votano solo i docenti
 dei corsi frequentati dai singoli allievi; il docente che insegna più materie ha diritto ad un solo
-58
+60
 voto.
 5I docenti di sostegno pedagogico, i docenti o gli operatori della differenziazione curricolare, gli
 educatori e i docenti di lingua e integrazione partecipano regolarmente ai consigli di classe e hanno
-59
+61
 diritto di voto per gli allievi seguiti.
 Altri casi di ripetizione di classi
 1Nel caso di promozione di classe con una o più insufficienze, i genitori possono
 Art. 60
 chiedere di far ripetere la classe con motivazione scritta al consiglio di direzione, a cui spetta
-60
+62
 decidere.
 2Un allievo ammesso in III, senza la possibilità d’iscrizione ad almeno un corso attitudinale, può
-61
+63
 ripetere la II per decisione della famiglia.
-53
+55
 
 Art. introdotto dal R 26.6.2012; in vigore dal 1.8. 2012 - BU 2012, 273.
 Cpv. introdotto dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
-55
-Cpv. modificato dal R 3.12.1996; in vigore dal 10.12.1996 - BU 1996, 416.
-56
-Cpv. modificato dal R 3.12.1996; in vigore dal 10.12.1996 - BU 1996, 416.
 57
-Cpv. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
+Cpv. modificato dal R 3.12.1996; in vigore dal 10.12.1996 - BU 1996, 416.
 58
-Cpv. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
+Cpv. modificato dal R 3.12.1996; in vigore dal 10.12.1996 - BU 1996, 416.
 59
-Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+Cpv. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
 60
+Cpv. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
+61
+Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+62
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 391; precedente modifica: BU
 2000, 270.
-54
-
-14
+56
 
 3Un allievo promosso dalla classe III o dalla classe IV senza insufficienze e con corsi di base può
-62
+64
 
 ripetere la stessa classe scegliendo due corsi attitudinali.
 4L'allievo che ripete la quarta classe, può essere tenuto, per evitare la formazione di nuove sezioni,
@@ -1169,16 +1145,16 @@ Art. 63
 hanno ottenuto la sufficienza in tutte le materie di studio obbligatorie, più la materia scelta
 nell’opzione capacità espressive e tecniche. Essa è pure concessa nei casi di una o due note 3 o
 di una nota 2 purché la media delle note nelle materie obbligatorie più la materia scelta
-63
+65
 nell’opzione capacità espressive e tecniche sia di almeno 4.
 2Nei casi
 a) del cpv. 1, ma con la media inferiore a 4, oppure;
 b) di tre note 3 o di una nota 3 e una nota 2, indipendentemente dalla media ottenuta, il consiglio
 di classe può concedere, a maggioranza, la licenza, alla condizione che il giudizio
-64
+66
 complessivo sull’attività scolastica dell’allievo sia positivo.
 Licenza per gli allievi esonerati da una o più
-65
+67
 materie d’insegnamento
 Art. 64
 Per gli allievi che alla fine della quarta classe non ottengono la nota in una o più materie
@@ -1187,36 +1163,34 @@ a) l’assenza della nota di educazione fisica o di altre materie dovuta a esone
 non compromette l’ottenimento della licenza;
 b) nel caso di esoneri o di frequenza delle attività proposte nell’ambito della differenziazione
 curricolare, attestata positivamente, il consiglio di classe può concedere la licenza a
-66
+68
 condizione che la somma delle note mancanti o di quelle insufficienti sia al massimo di tre;
-c) nel caso di esoneri sostituiti con la frequenza delle attività manuali proposte nell’ambito della
-differenziazione curricolare, la valutazione assegnata dal docente o dall’operatore della
-67
-differenziazione curricolare, se positiva, compensa l’assenza di una nota.
-61
+c) nel caso di due o più esoneri sostituiti con la frequenza delle attività manuali proposte
+nell’ambito della differenziazione curricolare, la valutazione assegnata dal docente o
+69
+dall’operatore della differenziazione curricolare, se positiva, compensa l’assenza di una nota.
+63
 
 Cpv. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472.
 Cpv. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472;
 precedente modifica: BU 2000, 270.
-63
+65
 Cpv. modificato dal R 21.12.2004; entrata in vigore vedi nota a fine regolamento - BU 2004, 472;
 precedente modifica: BU 1996, 416.
-64
-Cpv. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
-65
-Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
 66
-Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+Cpv. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
 67
-Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273; precedente modifica: BU 2000,
-270.
-62
-
-15
+Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+68
+Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 273.
+69
+Lett. modificata dal R 18.6.2013; in vigore dal 21.6.2013 - BU 2013, 281; precedenti modifiche: BU
+2000, 270; BU 2012, 273.
+64
 
 Iscrizione nelle scuole medie superiori
 senza esami d'ammissione
-68
+70
 1Il diritto d’iscrizione alle scuole medie superiori senza esami d’ammissione è concesso
 Art. 65
 agli allievi licenziati dalla scuola media alle seguenti condizioni:
@@ -1241,7 +1215,7 @@ dei corsi di latino e di francese e le note ottenute, è regolata dalle norme pr
 medie superiori.
 Iscrizione nelle scuole medie superiori
 con esami d'ammissione
-69
+71
 Art. 66
 Gli allievi che non rispondono ai requisiti dell'art. 65 possono ancora iscriversi nelle
 scuole medie superiori tramite esame d'ammissione, secondo le norme previste da queste scuole.
@@ -1268,26 +1242,26 @@ a) richiamo scritto alla famiglia;
 b) obbligo di svolgere delle attività a scuola fuori orario;
 c) obbligo di risarcire i danni arrecati;
 d) esclusione da uscite scolastiche e da altre iniziative particolari, sostituite da altra attività;
-70
 e) sospensione dell’insegnamento o dalla scuola fino a dieci giorni, con comunicazione all’UIM.
-Provvedimenti disciplinari
-68
+72
+Durante la sospensione la scuola può predisporre delle attività educative alternative.
+
+70
 
 Art. modificato dal R 30.6.2009; in vigore dal 1.9.2009 - BU 2009, 305 e 372; precedente modifica: BU
 2004, 472.
-69
+71
 Art. modificato dal R 3.12.1996; in vigore dal 10.12.1996 - BU 1996, 416.
-70
-Lett. modificata dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 310; precedente modifica: BU 2007,
-641.
+72
+Lett. modificata dal R 18.6.2013; in vigore dal 21.6.2013 - BU 2013, 281; precedenti modifiche: BU
+2007, 641; BU 2009, 310.
 
-16
-
+Provvedimenti disciplinari
 di competenza dell'UIM
 1Quando il comportamento di un allievo pregiudica manifestamente la regolarità della
 Art. 70
 vita scolastica, l’UIM può sospendere un allievo per una durata superiore a dieci giorni e, secondo i
-71
+73
 casi, chiedere l’intervento delle autorità di vigilanza sui minorenni o di servizi specialistici.
 2La proposta di sospensione deve essere formulata per iscritto dal consiglio di direzione, previo
 colloquio con la famiglia, in collaborazione con il servizio di sostegno pedagogico.
@@ -1318,7 +1292,7 @@ matematica (scritto e orale);
 inglese (orale; prova scritta in alternativa a quella di tedesco);
 tedesco (orale; prova scritta in alternativa a quella di inglese);
 storia e geografia (orale);
-72
+74
 scienze naturali (orale).
 2Per ogni materia gli esperti della scuola media elaborano un programma d'esame fondato sui
 contenuti essenziali dei programmi della scuola media.
@@ -1341,14 +1315,11 @@ quando ciò si rendesse necessario per ottenere la licenza e a condizione che il
 insufficienze non sia superiore a due materie.
 3Nel caso di insuccesso gli esami possono essere ripetuti negli anni seguenti una sola volta.
 Attestato di licenza
-
-71
-72
+73
+74
 
 Cpv. modificato dal R 10.10.2007; in vigore dal 1.9.2007 - BU 2007, 641.
 Cpv. modificato dal R 10.10.2007; in vigore dal 1.9.2007 - BU 2007, 641.
-
-17
 
 Art. 75
 I candidati che soddisfano le condizioni sopra esposte ricevono dal Dipartimento un
@@ -1408,8 +1379,6 @@ cpv. 3; 37 cpv. 1, 2 classe IV media; 51 cpv. 1 classe IV media; 52 cpv. 1, 2 cl
 media; 63 cpv. 1 classe IV media; 65 cpv. 1, 3, 4 classe IV media.
 Regolamento
 della scuola media del 18 settembre 1996; modifica
-
-18
 
 (del 21 dicembre 2004)
 Norme provvisoriamente ancora in vigore come alla
@@ -1528,7 +1497,7 @@ di educazione fisica è spostata dalla II alla IV classe.
 alimentare e cucina, per mezze sezioni (salvo per impedimenti d’ordine logistico), della durata di 12
 settimane (48 ore in totale, comprese 2 ore settimanali fuori orario per i pasti). Le mezze sezioni
 libere sono impegnate nel laboratorio scientifico.
-73
+75
 
 1Nelle classi III e IV, gli allievi possono scegliere, secondo le disposizioni degli art.
 – Art. 23
@@ -1550,11 +1519,9 @@ dall’opzione 3. In entrambe le classi, un’ora è posta fuori orario.
 base delle indicazioni specifiche contenute nei programmi d’insegnamento.
 2…
 
-73
+75
 
 Art. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
-
-19
 
 1Nelle classi III e IV i gruppi d’insegnamento sono costituiti secondo i seguenti
 – Art. 37
@@ -1565,7 +1532,7 @@ b) corsi di matematica, francese e tedesco: massimo 18 allievi nei corsi di base
 attitudinali;
 c) corsi di latino e inglese: massimo 25 allievi per gruppo;
 d) opzioni, ad esclusione di latino e inglese; ogni istituto ha diritto per la IV classe a un numero
-74
+76
 complessivo di ore calcolato secondo la seguente formula: (numero delle sezioni × 7) + 4.
 2L’insegnamento obbligatorio delle attività manuali e tecniche e di educazione alimentare ha luogo
 per mezze classi, salvo impedimenti di natura logistica.
@@ -1578,7 +1545,7 @@ informazione dei genitori e degli allievi.
 3…
 4Una sola deroga può essere concessa dal consiglio di classe, su richiesta della famiglia, a
 condizione che la media delle note nelle materie obbligatorie alla fine della seconda classe sia di
-75
+77
 almeno 4,5.
 1L’iscrizione nella IV classe ai corsi attitudinali di matematica, francese, tedesco e nel
 – Art. 51
@@ -1589,7 +1556,7 @@ attitudinale, o almeno la nota 5 nel corso di base corrispondente.
 obbligatorie.
 4In casi particolari di allievi di lingua materna non italiana, il corso d’inglese può essere sostitutivo
 del corso di francese o di tedesco. La decisione spetta al consiglio di direzione.
-76
+78
 
 1Nelle classi III e IV è possibile modificare le scelte iniziali in francese, tedesco e
 – Art. 52
@@ -1601,14 +1568,14 @@ In caso di disaccordo il passaggio non può aver luogo.
 2Un allievo ammesso in III, ma senza la possibilità d’iscrizione in almeno due corsi attitudinali, può
 ripetere la II per decisione della famiglia.
 3Un allievo promosso dalla classe III o dalla classe IV senza insufficienze e con corsi di base può
-77
+79
 ripetere la stessa classe scegliendo due corsi attitudinali.
 4…
 1La licenza dalla scuola media è data agli allievi che al termine della quarta classe
 – Art. 63
 hanno ottenuto la sufficienza in tutte le materie di studio obbligatorie, più la materia scelta
 nell’opzione 3. Essa è pure concessa nei casi di una o due note 3 o di una nota 2 purché la media
-78
+80
 delle note nelle materie obbligatorie più la materia scelta nell’opzione 3 sia di almeno 4.
 2…
 1Il diritto d’iscrizione alle scuole medie superiori senza esami d’ammissione è
@@ -1620,19 +1587,17 @@ b) frequenza dei corsi attitudinali di matematica, francese e tedesco;
 c) una nota sufficiente in almeno uno dei seguenti corsi opzionali: corsi supplementari di italiano
 e di scienze naturali, di latino e di inglese.
 2…
-74
+76
 
 Lett. modificata dal R 6.7.1999; in vigore dal 9.7.1999 - BU 1999, 161.
 Cpv. modificati dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
-76
-Art. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
-77
-Cpv. modificati dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
 78
+Art. modificato dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
+79
+Cpv. modificati dal R 11.7.2000; in vigore dal 14.7.2000 - BU 2000, 270.
+80
 Cpv. modificato dal R 3.12.1996; in vigore dal 10.12.1996 - BU 1996, 416.
-75
-
-20
+77
 
 3Se l’allievo non ha seguito il corso attitudinale di francese o di tedesco, può ottenere il diritto se ha
 
@@ -1640,5 +1605,3 @@ ottenuto almeno la nota 5 nel rispettivo corso di base e se sono rispettate le a
 4Le possibilità di iscrizione nei diversi curricoli delle scuole medie superiori secondo la frequenza
 dei corsi di latino e di inglese e le note ottenute è regolata dalle norme previste dalle scuole medie
 superiori.
-
-21
