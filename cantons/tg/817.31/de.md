@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "817.31"
 title: "Verordnung des Regierungsrates über die öffentlichen Bäder und Duschanlagen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/90282/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/90291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18188"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die öffentlichen
 Bäder und Duschanlagen
-vom 19. Februar 2008 (Stand 1. Januar 2012)
+vom 19. Februar 2008 (Stand 1. Juli 2013)
 
 § 1
 Geltungsbereich
@@ -29,7 +29,7 @@ Sportanlagen.
 § 2
 Kantonales Laboratorium
 1 Der Vollzug dieser Verordnung obliegt dem Kantonalen Laboratorium. Es führt
-Kontrollen durch, erteilt die vorgesehenen Bewilligungen und ordnet die notwendi gen Massnahmen an. Es kann in schwerwiegenden Fällen die Schliessung von öffentlichen Anlagen gemäss § 1 Absatz 1 Ziffern 1 und 2 anordnen und gegen die Betreiber und Betreiberinnen Strafanzeige erstatten.
+Kontrollen durch, erteilt die vorgesehenen Bewilligungen und ordnet die notwendigen Massnahmen an. Es kann in schwerwiegenden Fällen die Schliessung von öffentlichen Anlagen gemäss § 1 Absatz 1 Ziffern 1 und 2 anordnen und gegen die Betreiber und Betreiberinnen Strafanzeige erstatten.
 2 Es ist befugt, die Öffentlichkeit über die Qualität des Badewassers zu informieren.
 § 3
 Grundsatz
@@ -47,12 +47,12 @@ RRV Öffentliche Bäder und Duschanlagen
 
 § 4
 Anforderungen
-1 Das Badewasser der Bäder mit künstlichem Becken sowie die Raumluft der Hallenbäder müssen die im Anhang 1 festgelegten Anforderungen erfüllen. Duschwas ser muss die Anforderung gemäss Anhang 2 erfüllen. Bei öffentlichen Badestellen
+1 Das Badewasser der Bäder mit künstlichem Becken sowie die Raumluft der Hallenbäder müssen die im Anhang 1 festgelegten Anforderungen erfüllen. Duschwasser muss die Anforderung gemäss Anhang 2 erfüllen. Bei öffentlichen Badestellen
 an Seen, Weihern und Flüssen haben die Betreiber und Betreiberinnen bei einer
 möglichen oder nicht auszuschliessenden gesundheitlichen Beeinträchtigung durch
 das Badewasser unverzüglich und gut sichtbar die in Anhang 3 festgelegten Empfehlungen anzubringen.
 2 Das Departement für Finanzen und Soziales kann die Anhänge anpassen.
-3 Die bauliche Beurteilung der Wasseraufbereitung und der für die Hygiene relevanten Teile von Badeanlagen richtet sich nach der entsprechenden Norm des Schwei zerischen Ingenieur- und Architekten-Vereins (SIA-Norm).
+3 Die bauliche Beurteilung der Wasseraufbereitung und der für die Hygiene relevan ten Teile von Badeanlagen richtet sich nach der entsprechenden Norm des Schweize rischen Ingenieur- und Architekten-Vereins (SIA-Norm).
 § 5
 Wasseraufbereitungsanlagen
 1 Neu- und Umbauten sowie der Betrieb von Wasseraufbereitungsanlagen in öffentlichen Bädern sind bewilligungspflichtig. Der Betrieb einer neuen oder geänderten
@@ -140,7 +140,32 @@ Inkrafttreten
 
 RRV Öffentliche Bäder und Duschanlagen
 
-Anhang 11
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+Anhang 3
+
+Beschluss
+19.02.2008
+13.06.2013
+
+Inkrafttreten
+01.03.2008
+01.07.2013
+
+Änderung
+Erstfassung
+Inhalt geändert
+
+Amtsblatt
+ABl. 8/2008
+ABl 25/2013
+
+5
+
+817.31
+
+Anhang 11)
 Bäder mit künstlichem Becken (§ 1 Absatz 1 Ziffer 1)
 
 1. Mikrobiologische
@@ -150,17 +175,17 @@ Toleranzwert
 
 Aerobe mesophile Keime (30°C)
 
-1000 KBE5/ ml
+1000 KBE5)/ ml
 
 Escherichia coli
 
 nicht nachweisbar / 100 ml
 
-Pseudomonas aeruginosa2
+Pseudomonas aeruginosa2)
 
 nicht nachweisbar / 100 ml
 
-Legionella pneumophila im Beckenwasser3 4
+Legionella pneumophila im Beckenwasser3) 4)
 
 nicht nachweisbar / 100 ml
 
@@ -177,58 +202,49 @@ Desinfektionsmittel im Beckenwasser
 0.2 - 0.8 mg/l
 Freies Chlor - allgemein
 0.7 - 1.5 mg/l
-Freies Chlor - Warmsprudelbecken6
+Freies Chlor - Warmsprudelbecken6)
 0.2 mg/l
 Gebundenes Chlor
 0.02 mg/l
-Ozon7
+Ozon7)
 Desinfektionsmittel in der Raumluft:
 Chlor
 Ozon
-
-Oxidierbarkeit des Beckenwassers8:
-KMnO4-Verbrauch
-KMnO4-Verbrauch–Freibäder
-TOC (Total organic carbon)
 
 0.5 ml/m³
 (ppm)
 0.1 ml/m³
 (ppm)
+
+1)
+
+Fassung gemäss Entscheid vom 22. November 2011, in Kraft gesetzt auf den 1. Januar
+2012.
+2) Zu bestimmen bei Bedarf (z.B. bei Störungen)
+3) Zu bestimmen bei Bedarf (z.B. bei Störungen)
+4) Warmsprudelbecken sowie Becken und Einrichtungen mit Badewasser über 23°C mit aerosolbildenden Kreisläufen
+5) KBE = Koloniebildende Einheiten
+6) Warmsprudelbecken sowie Becken und Einrichtungen mit Badewasser über 23°C mit aerosolbildenden Kreisläufen
+7) Nur in Ausnahmefällen zulässig, z.B. Sole- oder Mineralbäder
+
+1
+
+817.31
+Oxidierbarkeit des Beckenwassers1):
+KMnO4-Verbrauch
+KMnO4-Verbrauch–Freibäder
+TOC (Total organic carbon)
+pH - Wert
+Sicherheit:
+Trübung/Klarheit
+Trihalogenmethane (Thm), berechnet als Chlorophorm
+
 5 mg/l
 
 10 mg/l
 15 mg/l
 
 3.0 mg C/l
-
-1 Fassung gemäss Entscheid vom 22. November 2011, in Kraft gesetzt auf den 1. Januar 2012.
-2 Zu bestimmen bei Bedarf (z.B. bei Störungen)
-3
-Zu bestimmen bei Bedarf (z.B. bei Störungen)
-4 Warmsprudelbecken sowie Becken und Einrichtungen mit Badewasser über 23°C mit aero-
-
-solbildenden Kreisläufen
-
-5 KBE = Koloniebildende Einheiten
-6 Warmsprudelbecken sowie Becken und Einrichtungen mit Badewasser über 23°C mit aero-
-
-solbildenden Kreisläufen
-
-7 Nur in Ausnahmefällen zulässig, z.B. Sole- oder Mineralbäder
-8
-
-über dem Wert des Frischwassers. In Freibädern sind höhere Werte zulässig.
-
-1
-
-817.31
-pH - Wert
-Sicherheit:
-Trübung/Klarheit
-Trihalogenmethane (Thm), berechnet als Chlorophorm
-
-RRV Öffentliche Bäder und Duschanlagen
 
 6.8 - 7.6
 einwandfreie Sicht über den
@@ -240,11 +256,13 @@ Toleranzwert: Wert oder Wertebereich, bei dessen Nichteinhaltung Massnahmen zu e
 sind.
 Grenzwert: Wert, bei dessen Überschreiten mit einer gesundheitlichen Gefährdung gerechnet werden muss. Der Badebetrieb ist unverzüglich einzustellen, bis die Störung behoben ist.
 
+1)
+
 2
 
-817.31
+über dem Wert des Frischwassers. In Freibädern sind höhere Werte zulässig.
 
-RRV Öffentliche Bäder und Duschanlagen
+817.31
 
 Anhang 2
 Duschwasser (§ 1 Absatz 1 Ziffer 2)
@@ -262,77 +280,66 @@ Grenzwert: Wert, bei dessen Überschreiten mit einer gesundheitlichen Gefährdun
 
 817.31
 
-RRV Öffentliche Bäder und Duschanlagen
+Anhang 31)
+Bäder an Seen, Weihern und Flüssen (§ 1 Absatz 1 Ziffer 3)2)
+Qualitätsklasse
 
-Anhang 3
-Bäder an Seen, Weihern und Flüssen (§ 1 Absatz 1 Ziffer 3)
-Qualitätsklassen
+E. Coli
+KBE/100ml
+
+Enterokokken
+KBE/100ml
+
 A
-
 B
+
+< 100
+100 - 1000
+≤ 1000
+≤ 1000
+
+< 100
+< 100
+100 - 300
+> 300
+
+> 1000
+
+≤ 300
+
+> 1000
+
+> 300
 
 C
 
 D
 
-< 100
+1)
+2)
 
-100 - 1000
+Beurteilung
+Eine gesundheitliche Beeinträchtigung durch
+Badewasser ist
+nicht zu erwarten
+nicht zu erwarten
+nicht auszuschliessen
 
-< 1000
+möglich
 
-> 1000
-
-> 1000
-
-nicht
-nachweisbar
-
-nicht nachweisbar
-
-nachweisbar
-
-nicht
-nachweisbar
-
-nachweisbar
-
-2. Beurteilung:
+Empfehlung
 
 keine
-Beanstandung
-
 keine
-Beanstandung
-
-zu beanstanden
-
-3. Empfehlung:
-
-keine
-
-keine
-
-nicht tauchen, nach
-dem Baden gründlich duschen
-
-1. Keimarten:
-Escherichia coli
-[KBE / 100 ml]
-Salmonellen / l
-
-zu
-beanstanden
-
-Warnung:
-aus gesundheitlichen
+nicht Tauchen,
+nach dem Baden
+gründlich duschen
+Warnung: aus
+gesundheitlichen
 Gründen wird
-vom Baden
-abgeraten
+vom Baden abgeraten
 
-Erläuterungen:
-A/B: Eine gesundheitliche Beeinträchtigung durch Badewasser ist nicht zu erwarten
-C: Eine gesundheitliche Beeinträchtigung durch Badewasser ist nicht auszuschliessen
-D: Eine gesundheitliche Beeinträchtigung durch Badewasser ist möglich
+Fassung Departement für Finanzen und Soziales, Änderung per 1. Juli 2013.
+Empfehlung zur Erhebung und Beurteilung der Badewasserqualität von See- und Flussbädern des Bundesamtes für Umwelt BAFU vom 1. Mai 2013.
 
 1
