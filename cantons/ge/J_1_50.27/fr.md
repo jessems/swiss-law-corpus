@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.27"
 title: "Convention collective de travail pour le métier d’installateur en chauffage, ventilation et climatisation ainsi que pour le métier d’isoleur dans le canton de Genève"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/171669/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/171670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31056"
 format: "pdf"
 ---
@@ -1079,17 +1079,14 @@ Pour le surplus, le règlement de l’assurance est applicable.
 En cas d’accident reconnu par la SUVA, l’assurance paie, sans supplément de prime, 80% du salaire brut dès la survenance de l’accident et les deux premiers jours suivant le jour de
 l’accident.
 En outre, l’assurance prend en charge les heures perdues lors d’accidents bagatelles.
-b) Assurance frais médicaux, pharmaceutiques et d’hospitalisation
-L’affiliation à l’assurance-maladie collective de la métallurgie du bâtiment en Suisse romande (SYMPANY) pour l’assurance de base est recommandée pour tous les travailleurs liés
-par la présente convention collective pour autant qu’ils résident sur territoire suisse.
-Les prestations sont celles prévues par la loi fédérale sur l’assurance-maladie, du 18 mars 1994 (couverture de base).
+b) (2)
 c) Primes
-Les primes totales pour l’assurance perte de salaire s’élèvent à 2,7% du salaire brut total des travailleurs liés par la convention collective de travail.
+Les primes totales pour l’assurance perte de salaire s’élèvent à 2,75% du salaire AVS des travailleurs liés par la convention collective de travail, à l’exclusion du 13 e salaire, des
+bonus et des gratifications.
 Elles sont versées par chaque employeur à la Caisse d’assurance par l’intermédiaire de la Caisse de compensation prévue à l’article 6.02.
+L’employeur prend à sa charge au moins 65,45% de la prime.
 
-L’employeur prend à sa charge au moins 62,96% de la prime.
-Une cotisation de 1,0% est retenue sur la paie de chaque travailleur; le solde de 1,7% est à la charge de l’employeur.
-Les primes pour l’assurance frais médicaux, pharmaceutiques et d’hospitalisation sont encaissées directement auprès des assurés par la Caisse-maladie SYMPANY.
+Une cotisation de 0,95% est retenue sur la paie de chaque travailleur; le solde de 1,8% est à la charge de l’employeur. (2)
 Art. 4.07
 
 Assurance-accidents
@@ -1220,10 +1217,10 @@ e) de faire son possible pour que les locaux de travail et les chantiers de mont
 préjudice à la santé des travailleurs;
 f) de s’assurer de l’existence et du bon état des installations sanitaires.
 Le travailleur est tenu :
-
 a) d’exécuter les travaux qui lui sont confiés conformément aux instructions de l’employeur ou de son représentant, selon toutes les règles de l’art. En cas d’inobservation des
 instructions ou de malfaçons, de remettre en ordre ou faire mettre en ordre à ses frais les travaux mal exécutés et de prendre à sa charge la réparation des dégâts dus à sa
 négligence;
+
 b) d’établir avec soin et d’après les indications de l’employeur les rapports exigés sur les travaux exécutés;
 c) d’avoir soin des matériaux et de l’outillage qui lui sont confiés, d’entretenir régulièrement cet outillage et de remplacer immédiatement à ses frais les outils perdus ou manquants;
 d) de rendre, après la fin des travaux, les plans, descriptifs, etc., qui les concernent et qui lui ont été confiés;
@@ -1324,9 +1321,9 @@ Le montant de la peine est arrêté notamment selon les critères suivants :
 – faute commise (intention, négligence grave, négligence légère, etc.);
 – violation unique ou multiple des dispositions conventionnelles;
 – gravité de cette violation;
-
 – récidive;
 – réparation totale ou partielle par le fautif avant le prononcé de la peine conventionnelle;
+
 – taille de l’entreprise / nombre d’ouvriers.
 Les infractions à la présente convention collective sont passibles d’une amende de 10 000 F au plus par cas. Ce montant peut être porté à 20 000 F en cas de récidive ou de violation
 grave des dispositions de la présente convention.
@@ -1491,10 +1488,13 @@ vigueur
 01.02.2011
 
 18.05.2011
+24.04.2013
 
 01.08.2011
+01.07.2013
 
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
-Modification :
+Modifications :
 1. n.t. : 3.01, annexe I/2.
+2. n.t. : 4.06/c; a. : 4.06/b
