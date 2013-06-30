@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordonnance du 18 avril 2007 concernant l'importation d'animaux de compagnie (OIAC)"
 short: "OIAC"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
