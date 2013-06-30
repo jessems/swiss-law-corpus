@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 1° gennaio 2013)
+del 7 dicembre 1998 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e
@@ -500,9 +500,11 @@ Liberazione del contingente di piantimi di alberi da frutta
 
 dell’ordinanza del 18 giugno 200845 sul libero scambio 1 è liberato in più parti
 scaglionate nel tempo. L’Ufficio federale può modificare l'inizio del periodo affinché non coincida con un giorno festivo ufficiale, un sabato o una domenica.
-2 Il contingente doganale è liberato per l’importazione nella misura delle parti se-
+2 Il
 
-guenti:
+contingente doganale è liberato per l’importazione nella misura delle parti
+seguenti:
+
 Parte del contingente doganale
 
 Periodo per l’importazione all’aliquota di dazio
@@ -513,10 +515,10 @@ del contingente
 10 000 piante
 10 000 piante
 
-1° febbraio – 31 dicembre
-2 marzo – 31 dicembre
-2 novembre – 31 dicembre
-29 novembre – 31 dicembre
+3 febbraio – 31 dicembre
+3 marzo – 31 dicembre
+4 novembre – 31 dicembre
+2 dicembre – 31 dicembre.46
 
 41
 42
@@ -524,6 +526,7 @@ del contingente
 43
 44
 45
+46
 
 8
 
@@ -537,6 +540,8 @@ Abrogato dal n. I dell’O del 26 giu. 2002, con effetto dal 1° ott. 2002 (RU 2
 Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
 dell’O del 18 nov. 2009, in vigore dal 1° feb. 2010 (RU 2009 6361).
 RS 632.421.0
+Nuovo testo giusta il n. I dell’O dell’UFAG del 28 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1945).
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
@@ -544,7 +549,7 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 Capitolo 3: Disposizioni d’esecuzione
 Sezione 1: Compiti e competenze
-Art. 1946
+Art. 1947
 
 Ufficio federale dell’agricoltura
 
@@ -561,7 +566,7 @@ Servizio del controllo di conformità
 
 1 L’Ufficio federale affida ad un’organizzazione privata l’esecuzione del controllo di
 
-conformità alle norme della Comunità europea.47
+conformità alle norme della Comunità europea.48
 2 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un mandato di
@@ -577,11 +582,11 @@ riscuotere tasse. Il loro importo dev’essere uguale per tutti gli assoggettati
 trolli.
 
 Sezione 2: Dati necessari
-Art. 2148
+Art. 2149
 
 Rilevazione dei dati
 
-I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 49 dell’ordinanza del 26 ottobre 201149 sulle importazioni agricole.
+I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 49 dell’ordinanza del 26 ottobre 201150 sulle importazioni agricole.
 Art. 22
 
 Servizi di coordinazione
@@ -589,10 +594,10 @@ Servizi di coordinazione
 1 L’Ufficio federale può incaricare determinati servizi di coordinare l’attività dei
 
 Cantoni conformemente all’articolo 21 e assegnare loro altri compiti.
-46
 47
 48
 49
+50
 
 Nuovo testo giusta il n. 7 dell’all. 7 dell’O del 26 ott. 2011 sulle importazioni agricole, in
 vigore dal 1° gen. 2012 (RU 2011 5325).
@@ -610,7 +615,7 @@ Agricoltura
 
 2 Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente
 
-all’articolo 49 dell’ordinanza del 26 ottobre 201150 sulle importazioni agricole.51
+all’articolo 49 dell’ordinanza del 26 ottobre 201151 sulle importazioni agricole.52
 3 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato
@@ -619,7 +624,7 @@ di prestazione.
 5 Esso sorveglia i servizi di cui al capoverso 1.
 
 Sezione 3: Provvedimenti amministrativi
-Art. 2352
+Art. 2353
 Il titolare del PGI che non osserva gli oneri di cui all’articolo 6 capoverso 2 deve
 versare l’ADFC sulla merce importata.
 
@@ -629,17 +634,17 @@ Art. 24
 Esecuzione
 
 L’Ufficio federale è incaricato di eseguire la presente ordinanza.
-Art. 2553
+Art. 2554
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-50
 51
 52
 53
+54
 
 10
 
@@ -655,13 +660,13 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-Allegato 154
+Allegato 155
 (art. 1 e 9)
 
 Legumi e frutti
 Le norme di commercializzazione comunitarie per le merci di seguito elencate sono
 fissate nel regolamento di esecuzione (UE) n. 543/2011 della Commissione, del
-7 giugno 201155, recante modalità di applicazione del regolamento (CE)
+7 giugno 201156, recante modalità di applicazione del regolamento (CE)
 n. 1234/2007 del Consiglio nei settori degli ortofrutticoli freschi e degli ortofrutticoli
 trasformati.
 Voce di tariffa
@@ -711,9 +716,9 @@ germinazione di semi della voce 0709.
 
 ex 0802
 
-54
-
 55
+
+56
 
 Altre frutta a guscio, fresche o secche, anche sgusciate o
 decorticate, escluse le mandorle amare della voce
@@ -797,7 +802,7 @@ Carrube, fresche
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
-Allegato 256
+Allegato 257
 (art. 4)
 Organizzazione del mercato
 Gruppo delle voci di tariffa (designazione)
@@ -825,7 +830,7 @@ Legumi freschi e frutti freschi
 0709.4010/4019
 0709.4020/4029
 
-56
+57
 
 Originario all. 3. Introdotto dal n. II cpv. 2 dell’O del 9 giu. 2006, in vigore dal
 1° gen. 2007 (RU 2006 2527).
