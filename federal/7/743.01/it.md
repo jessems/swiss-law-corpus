@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Legge federale del 23 giugno 2006 sugli impianti a fune adibiti al trasporto di persone (Legge sugli impianti a fune, LIFT)"
 short: "LIFT"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20100101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti a fune adibiti al trasporto di persone
 743.01
 
 (Legge sugli impianti a fune, LIFT)
-del 23 giugno 2006 (Stato 1° gennaio 2010)
+del 23 giugno 2006 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 87 della Costituzione federale1;
@@ -138,10 +138,11 @@ che i requisiti essenziali siano adempiuti.
 
 2
 
-RS 744.10
+[RU 1993 3128, 1997 2452 all. ch. 6, 1998 2859, 2000 2877 ch. I 2. RU 2009 5631
+art. 64]. Vedi ora: la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
 Nuova espr. giusta il n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
 in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457). Di detta
-modifica é stato tenuto conto in tutto il presente testo.
+mod. é tenuto conto in tutto il presente testo.
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
@@ -429,9 +430,20 @@ Art. 18a13
 
 Diritto applicabile
 
-Per l’esercizio di attività rilevanti ai fini della sicurezza del personale, per il finanziamento dell’infrastruttura e per l’inchiesta indipendente in caso di incidenti si
-applicano per analogia le relative prescrizioni della legge federale del 20 dicembre
-195714 sulle ferrovie.
+La legge federale del 20 dicembre 195714 sulle ferrovie (Lferr) si applica per analogia a:
+a.
+
+l’inchiesta indipendente in caso di incidenti (art. 15 Lferr);
+
+b.
+
+il finanziamento dell’infrastruttura (art. 49–57 Lferr);
+
+c.
+
+l’esercizio da parte del personale di attività rilevanti per la sicurezza
+(art. 81–85, 87–88a Lferr).
+
 Art. 19
 
 Smantellamento dell’impianto a fune
@@ -457,6 +469,12 @@ curativa contro le conseguenze della responsabilità civile con un’impresa d�
 dall’autorità di sorveglianza sulle assicurazioni.
 2 Fanno eccezione all’obbligo di assicurazione:
 
+13
+
+14
+15
+16
+
 a.
 
 le pretese del proprietario e del gestore dell’impianto a fune;
@@ -471,21 +489,13 @@ le pretese derivanti da danni materiali subiti dai seguenti congiunti della pers
 c.
 
 le pretese derivanti da danni materiali alle cose trasportate.
-
-3 I contratti d’assicurazione e le loro successive modifiche devono essere notificati
-
-all’autorità competente. L’assicuratore è tenuto a rilasciare un certificato di assicurazione a destinazione dell’autorità competente.
-
-13
-14
-15
-16
-
-Introdotto dal n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+Introdotto dal n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2
+(RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I 6 della LF del
+16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013
+(RU 2012 5619, 2013 1603; FF 2011 823).
 RS 742.101
 Nuovo testo giusta il n. I 4 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti),
-in vigore dal 1° gen. 2010 (RU 2009 5973 5980; FF 2007 3997).
+in vigore dal 1° gen. 2010 (RU 2009 5973; FF 2007 3997).
 RS 742.101
 
 7
@@ -494,6 +504,9 @@ RS 742.101
 
 Funivie e funicolari
 
+3 I contratti d’assicurazione e le loro successive modifiche devono essere notificati
+
+all’autorità competente. L’assicuratore è tenuto a rilasciare un certificato di assicurazione a destinazione dell’autorità competente.
 4 L’assicuratore deve comunicare all’autorità competente la sospensione o la cessa-
 
 zione dell’assicurazione.
@@ -544,25 +557,24 @@ attività di esame e di controllo.
 
 Sezione 6: Disposizioni penali
 Art. 25
-1 Chiunque, intenzionalmente o per negligenza:
-
-8
+1 Chiunque, intenzionalmente:
 
 a.
 
+8
+
 costruisce o fa costruire un impianto a fune senza la necessaria approvazione
-dei piani (art. 9) o in violazione della stessa o, se se si tratta d’impianto a
-fune non soggetto a concessione federale, senza la necessaria autorizzazione
-cantonale o in violazione della stessa;
-
-b.
-
-gestisce o fa gestire un impianto a fune senza l’autorizzazione d’esercizio
-(art. 17) o in violazione della stessa;
+dei piani (art. 9) o in violazione della stessa o, se si tratta d’impianto a fune
 
 Legge sugli impianti a fune
 
 743.01
+
+non soggetto a concessione federale, senza la necessaria autorizzazione cantonale o in violazione della stessa;
+b.
+
+gestisce o fa gestire un impianto a fune senza l’autorizzazione d’esercizio
+(art. 17) o in violazione della stessa;
 
 c.
 
@@ -580,8 +592,10 @@ contravviene a una decisione intimatagli in virtù della presente legge o di
 una prescrizione d’esecuzione e sotto comminatoria di una pena ai sensi del
 presente articolo
 
-è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
-2 ...17
+è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.17
+2 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 ali-
+
+quote giornaliere.18
 3 Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai Can-
 
 toni.
@@ -616,24 +630,29 @@ Delega di compiti di vigilanza
 Il Consiglio federale può delegare compiti di vigilanza a servizi tecnici di controllo
 indipendenti.
 
+17
+
+18
+
+Nuovo testo della comminatoria giusta il n. I 6 della LF del 16 mar. 2012 sulla seconda
+fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603;
+FF 2011 823).
+Nuovo testo giusta il n. I 6 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+9
+
+743.01
+
+Funivie e funicolari
+
 Sezione 8: Disposizioni finali
 Art. 28
 
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-
-17
-
-Abrogato dal n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
-
-9
-
-743.01
 Art. 29
-
-Funivie e funicolari
 
 Disposizioni transitorie
 
@@ -650,13 +669,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200718
+Data dell’entrata in vigore: 1° gennaio 200719
 
-18
+19
 
 10
 
-DCF del 21 dic. 2006 (RU 2006 5762).
+DCF del 21 dic. 2006.
 
 Legge sugli impianti a fune
 
@@ -665,29 +684,11 @@ Allegato
 (art. 28)
 
 Modifica del diritto vigente
-Le seguenti leggi sono modificate come segue:
+…20
 
-1. Legge federale del 20 dicembre 195719 sulle ferrovie
-Art. 2 cpv. 1
-…
-
-2. Legge del 18 giugno 199320 sul trasporto viaggiatori
-Art. 1 cpv. 2
-…
-Art. 4 cpv. 1bis e 4, frase introduttiva
-…
-Art. 4a
-…
-Art. 4b
-Ex art. 4a
-Art. 18a
-…
-
-19
 20
 
-RS 742.101. La modifica qui appresso é inserita nella L menzionata.
-[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2. RU 2009 5631 art. 64].
+Le mod. possono essere consultate alla RU 2006 5753.
 
 11
 

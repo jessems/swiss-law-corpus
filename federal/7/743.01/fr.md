@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Loi fédérale du 23 juin 2006 sur les installations à câbles transportant des personnes (Loi sur les installations à câbles, LICa)"
 short: "LICa"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20100101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur les installations à câbles transportant des personnes*
 (Loi sur les installations à câbles, LICa)
-du 23 juin 2006 (Etat le 1er janvier 2010)
+du 23 juin 2006 (Etat le 1er juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 87 de la Constitution1,
@@ -149,8 +149,8 @@ exigences essentielles.
 [RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2. RO 2009 5631
 art. 64]. Voir actuellement la loi du 20 mars 2009 (RS 745.1).
 Nouvelle expression selon le ch. II 18 de la loi du 20 mars 2009 sur la réforme des
-chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005
-2269, 2007 2517). Il a été tenu compte de cette modification dans tout le présent texte.
+chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
+2007 2517). Il a été tenu compte de cette mod. dans tout le texte.
 
 Loi sur les installations à câbles
 
@@ -437,9 +437,21 @@ Art. 18a12
 
 Droit applicable
 
-Les dispositions correspondantes de la loi fédérale du 20 décembre 1957 sur les
-chemins de fer13 s’appliquent par analogie à l’accomplissement par les employés des
-tâches relevant de la sécurité, au financement de l’infrastructure et à l’enquête indépendante en cas d’accident.
+La loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)13 s’applique par
+analogie:
+a.
+
+aux enquêtes indépendantes en cas d’accident (art. 15, LCdF);
+
+b.
+
+au financement de l’infrastructure (art. 49 à 57, LCdF);
+
+c.
+
+à l’exercice par le personnel d’activités déterminantes pour la sécurité
+(art. 81 à 85 et 87 à 88a, LCdF).
+
 Art. 19
 
 Démantèlement de l’installation
@@ -469,6 +481,12 @@ couvrir sa responsabilité civile.
 
 2 Il est dispensé d’assurer:
 
+12
+
+13
+14
+15
+
 a.
 
 les prétentions du propriétaire et de l’exploitant de l’installation à câbles;
@@ -484,22 +502,13 @@ personne tenue de réparer le dommage, à savoir:
 c.
 
 les prétentions découlant de dommages causés à des biens transportés.
-
-3 Les contrats d’assurance responsabilité civile et leurs avenants doivent être com-
-
-muniqués à l’autorité compétente. L’entreprise d’assurance établit une attestation
-d’assurance à l’attention de l’autorité compétente.
-
-12
-13
-14
-15
-
-Introduit par le ch. II 18 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en
-vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+Introduit par le ch. II 18 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2
+(RO 2009 5597; FF 2005 2269, 2007 2517). Nouvelle teneur selon le ch. I 6 de la LF du
+16 mars 2012 sur la deuxième partie de la réforme des chemins de fer 2, en vigueur
+depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 RS 742.101
-Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2008 sur les modifications du droit
-des transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973 5980; FF 2007 4147).
+Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2008 sur les mod. du droit des
+transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973; FF 2007 4147).
 RS 742.101
 
 7
@@ -508,6 +517,10 @@ RS 742.101
 
 Téléphériques et funiculaires
 
+3 Les contrats d’assurance responsabilité civile et leurs avenants doivent être com-
+
+muniqués à l’autorité compétente. L’entreprise d’assurance établit une attestation
+d’assurance à l’attention de l’autorité compétente.
 4 L’entreprise d’assurance doit annoncer à l’autorité compétente la suspension ou la
 
 cessation de l’assurance.
@@ -558,17 +571,20 @@ d’une installation à câbles doit être annoncé sans délai à l’autorité
 les documents requis. Il lui donne libre accès à toutes les parties de l’installation et
 lui prête gratuitement assistance lors de ses contrôles.
 
+8
+
+Loi sur les installations à câbles
+
 Section 6
+
+743.01
 
 Dispositions pénales
 
 Art. 25
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une amende
 
-quiconque, intentionnellement ou par négligence:
-
-8
-
+quiconque, intentionnellement:16
 a.
 
 construit ou fait construire une installation à câbles sans disposer de
@@ -579,10 +595,6 @@ sans disposer de l’autorisation cantonale on en contradiction avec celle-ci;
 b.
 
 exploite ou fait exploiter une installation à câbles sans disposer d’une autorisation d’exploiter (art. 17) ou en contradiction avec celle-ci;
-
-Loi sur les installations à câbles
-
-743.01
 
 c.
 
@@ -599,7 +611,9 @@ e.
 ne se conforme pas à une décision fondée sur la présente loi ou une disposition d’exécution qui lui a été signifiée sous la menace de la peine prévue au
 présent article.
 
-2 ...16
+2 Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-
+
+amende au plus.17
 3 La poursuite et le jugement des infractions selon la présente loi incombent aux
 
 cantons.
@@ -616,6 +630,11 @@ Art. 26
 Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution après avoir entendu les cantons et les milieux intéressés. Il édicte en outre des dispositions concernant:
+
+16
+
+17
+
 a.
 
 la planification, la construction, l’exploitation et la surveillance des installations à câbles;
@@ -625,7 +644,19 @@ b.
 la procédure de vérification de la conformité des installations à câbles, des
 sous-systèmes et des composants de sécurité aux exigences essentielles;
 
+Nouvelle teneur selon le ch. I 6 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
+2013 1603; FF 2011 857).
+Nouvelle teneur selon le ch. I 6 de la LF du 16 mars 2012 sur la deuxième partie de la
+réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
+2013 1603; FF 2011 857).
+
+9
+
+743.01
 c.
+
+Téléphériques et funiculaires
 
 la procédure de reconnaissance des services indépendants chargés d’effectuer les évaluations de conformité.
 
@@ -652,17 +683,6 @@ Dispositions transitoires
 1 Les demandes pendantes lors de l’entrée en vigueur de la présente loi sont jugées
 
 selon l’ancien droit par l’autorité compétente selon l’ancien droit.
-16
-
-Abrogé par le ch. II 18 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-
-9
-
-743.01
-
-Téléphériques et funiculaires
-
 2 Les concessions fédérales fondées sur l’ancien droit restent valables jusqu’à leur
 
 expiration. L’art. 17, al. 4, s’applique aux autorisations d’exploiter fondées sur
@@ -674,13 +694,13 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200717
+Date de l’entrée en vigueur: 1er janvier 200718
 
-17
+18
 
 10
 
-ACF du 21 déc. 2006 (RO 2006 5762).
+ACF du 21 déc. 2006
 
 Loi sur les installations à câbles
 
@@ -689,30 +709,11 @@ Annexe
 (art. 28)
 
 Modification du droit en vigueur
-Les lois mentionnées ci-après sont modifiées comme suit:
+…19
 
-1. Loi fédérale du 20 décembre 1957 sur les chemins de fer18
-Art. 2, al. 1
-…
-
-2. Loi du 18 juin 1993 sur le transport de voyageurs19
-Art. 1, al. 2
-…
-Art. 4, al. 1bis et 4, phrase introductive
-…
-Art. 4a
-…
-Art. 4b
-Ancien art. 4a
-Art. 18a
-…
-
-18
 19
 
-RS 742.101. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2. RO 2009 5631
-art. 64]
+Les mod. peuvent être consultées au RO 2006 5753.
 
 11
 

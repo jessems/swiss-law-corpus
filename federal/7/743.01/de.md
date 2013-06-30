@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Bundesgesetz vom 23. Juni 2006 über Seilbahnen zur Personenbeförderung (Seilbahngesetz, SebG)"
 short: "SebG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20100101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 743.01
 
 (Seilbahngesetz, SebG)
-vom 23. Juni 2006 (Stand am 1. Januar 2010)
+vom 23. Juni 2006 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 87 der Bundesverfassung1,
@@ -42,11 +42,10 @@ Art. 2
 
 Geltungsbereich
 
-1 Dieses
+1 Dieses Gesetz gilt für alle Seilbahnen, die der Personenbeförderung dienen, na-
 
-Gesetz gilt für alle Seilbahnen, die der Personenbeförderung dienen,
-namentlich Luftseilbahnen, Standseilbahnen, Skilifte sowie ähnliche Transportanlagen mit Seilantrieb (Seilbahnen).
-
+mentlich Luftseilbahnen, Standseilbahnen, Skilifte sowie ähnliche Transportanlagen
+mit Seilantrieb (Seilbahnen).
 2 Es gilt nicht für:
 
 a.
@@ -84,10 +83,9 @@ Seilbahnen
 
 Grundsätze
 
-1 Wer
+1 Wer eine Seilbahn bauen oder betreiben will, die für die regelmässige und ge-
 
-eine Seilbahn bauen oder betreiben will, die für die regelmässige und
-gewerbsmässige Personenbeförderung bestimmt ist und für die nach dem Personenbeförderungsgesetz vom 18. Juni 19933 eine Personenbeförderungskonzession notwendig ist (Seilbahn mit Bundeskonzession), benötigt vom Bundesamt für Verkehr
+werbsmässige Personenbeförderung bestimmt ist und für die nach dem Personenbeförderungsgesetz vom 18. Juni 19933 eine Personenbeförderungskonzession notwendig ist (Seilbahn mit Bundeskonzession), benötigt vom Bundesamt für Verkehr
 (BAV4):
 a.
 
@@ -134,24 +132,25 @@ eine Seilbahn, ein Teilsystem oder ein Sicherheitsbauteil einer Seilbahn
 entsprechend den technischen Normen erstellt oder hergestellt, so wird vermutet,
 dass die grundlegenden Anforderungen erfüllt werden.
 
-3 Wer eine Seilbahn in Betrieb nimmt oder Teilsysteme oder Sicherheitsbauteile
-
-einer Seilbahn in Verkehr bringen will, die den technischen Normen nicht entsprechen, muss nachweisen können, dass die grundlegenden Anforderungen auf andere
-Weise erfüllt werden.
 3
 4
 
 2
 
-SR 744.10
+[AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2. AS 2009
+5631 Art. 64]. Siehe heute: das BG vom 20. März 2009 (SR 745.1).
 Abkürzung gemäss Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2, in
-Kraft seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681). Die Anpassung
+Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681). Die Anpassung
 wurde im ganzen Text vorgenommen.
 
 743.01
 
 Seilbahngesetz
 
+3 Wer eine Seilbahn in Betrieb nimmt oder Teilsysteme oder Sicherheitsbauteile
+
+einer Seilbahn in Verkehr bringen will, die den technischen Normen nicht entsprechen, muss nachweisen können, dass die grundlegenden Anforderungen auf andere
+Weise erfüllt werden.
 4 Sind keine grundlegenden Anforderungen festgelegt worden, so muss nachgewie-
 
 sen werden können, dass die Seilbahn, das Teilsystem oder das Sicherheitsbauteil
@@ -236,8 +235,7 @@ und
 
 c.
 
-die Voraussetzungen zur Erteilung der Personenbeförderungskonzession
-erfüllt sind.
+die Voraussetzungen zur Erteilung der Personenbeförderungskonzession erfüllt sind.
 
 4 Die Bedürfnisse der Menschen mit Behinderungen sind im Sinne des Behinderten-
 
@@ -316,8 +314,7 @@ Vereinfachtes Verfahren
 
 a.
 
-Änderung oder Umnutzung einer Seilbahn, die deren äusseres Erscheinungsbild nicht wesentlich verändert, keine schutzwürdigen Interessen Dritter
-berührt und sich nur unerheblich auf Raum und Umwelt auswirkt;
+Änderung oder Umnutzung einer Seilbahn, die deren äusseres Erscheinungsbild nicht wesentlich verändert, keine schutzwürdigen Interessen Dritter berührt und sich nur unerheblich auf Raum und Umwelt auswirkt;
 
 b.
 
@@ -427,7 +424,20 @@ Art. 18a12
 
 Anwendbares Recht
 
-Für die Ausübung sicherheitsrelevanter Tätigkeiten des Personals, für die Finanzierung der Infrastruktur und für die unabhängige Unfalluntersuchung gelten die entsprechenden Vorschriften des Eisenbahngesetzes vom 20. Dezember 195713 sinngemäss.
+Das Eisenbahngesetz vom 20. Dezember 195713 (EBG) gilt sinngemäss für:
+a.
+
+die unabhängige Unfalluntersuchung (Art. 15 EBG);
+
+b.
+
+die Finanzierung der Infrastruktur (Art. 49–57 EBG);
+
+c.
+
+die Ausübung sicherheitsrelevanter Tätigkeiten des Personals (Art. 81–85,
+87–88a EBG).
+
 Art. 19
 
 Beseitigung der Seilbahn
@@ -451,6 +461,12 @@ zum Geschäftsbetrieb zugelassenen Versicherungsunternehmen oder einer anderen
 von der Versicherungsaufsichtsbehörde anerkannten Einrichtung genügend zu versichern gegen die Folgen der Haftpflicht.
 2 Von der Versicherungspflicht sind ausgenommen:
 
+12
+
+13
+14
+15
+
 a.
 
 Ansprüche des Eigentümers oder der Eigentümerin und des Betreibers oder
@@ -467,19 +483,12 @@ c.
 
 Ansprüche aus Sachschäden an beförderten Sachen.
 
-3 Die Versicherungsverträge und deren nachträgliche Änderungen sind der zuständi-
-
-gen Behörde mitzuteilen. Das Versicherungsunternehmen hat zuhanden der zuständigen Behörde einen Versicherungsnachweis auszustellen.
-
-12
-13
-14
-15
-
-Eingefügt durch Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+Eingefügt durch Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2
+(AS 2009 5597; BBl 2005 2415, 2007 2681). Fassung gemäss Ziff. I 6 des BG vom 16.
+März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013
+(AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 742.101
-Fassung gemäss Ziff. I 4 des BG vom 19. Dez. 2009 über Änderungen des Transportrechts, in Kraft seit 1. Jan. 2010 (AS 2009 5973 5980; BBl 2007 4377).
+Fassung gemäss Ziff. I 4 des BG vom 19. Dez. 2009 über Änderungen des Transportrechts, in Kraft seit 1. Jan. 2010 (AS 2009 5973; BBl 2007 4377).
 SR 742.101
 
 7
@@ -488,6 +497,9 @@ SR 742.101
 
 Seilbahnen
 
+3 Die Versicherungsverträge und deren nachträgliche Änderungen sind der zuständi-
+
+gen Behörde mitzuteilen. Das Versicherungsunternehmen hat zuhanden der zuständigen Behörde einen Versicherungsnachweis auszustellen.
 4 Das Versicherungsunternehmen muss der zuständigen Behörde melden, wenn eine
 
 Versicherung ausgesetzt oder beendet wird.
@@ -535,21 +547,21 @@ der Aufsichtsbehörde umgehend gemeldet werden.
 
 erteilen und sämtliche Dokumente herauszugeben. Er oder sie hat der Aufsichtsbehörde freien Zutritt zu allen Teilen der Seilbahn zu gewähren und sie bei der Prüfund Kontrolltätigkeit kostenlos zu unterstützen.
 
-6. Abschnitt: Strafbestimmungen
-Art. 25
-1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich
-
-oder fahrlässig:
-a.
-
 8
-
-eine Seilbahn ohne die dafür erforderliche Plangenehmigung (Art. 9) oder,
-bei Seilbahnen ohne Bundeskonzession, ohne die dafür erforderliche kantonale Bewilligung oder in Widerspruch dazu baut oder bauen lässt;
 
 743.01
 
 Seilbahngesetz
+
+6. Abschnitt: Strafbestimmungen
+Art. 25
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
+
+lich:16
+a.
+
+eine Seilbahn ohne die dafür erforderliche Plangenehmigung (Art. 9) oder,
+bei Seilbahnen ohne Bundeskonzession, ohne die dafür erforderliche kantonale Bewilligung oder in Widerspruch dazu baut oder bauen lässt;
 
 b.
 
@@ -570,7 +582,7 @@ gegen eine an ihn gerichtete Verfügung verstösst, welche auf dieses Gesetz
 oder eine Ausführungsbestimmung gestützt ist und auf die Strafandrohung
 dieses Artikels hinweist.
 
-2 …16
+2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.17
 3 Die Verfolgung und Beurteilung strafbarer Handlungen nach diesem Gesetz ist
 
 Sache der Kantone.
@@ -585,6 +597,10 @@ Vorschriften des Bundesrates
 
 Der Bundesrat erlässt, nach Anhörung der Kantone und der interessierten Kreise, die
 Ausführungsbestimmungen. Darüber hinaus erlässt er Vorschriften über:
+
+16
+17
+
 a.
 
 Planung, Bau, Betrieb und Aufsicht von Seilbahnen;
@@ -597,7 +613,15 @@ c.
 
 das Verfahren zur Anerkennung von unabhängigen Stellen, die Konformitätsbewertungen durchführen.
 
+Fassung gemäss Ziff. I 6 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 6 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+9
+
+743.01
 Art. 27
+
+Seilbahnen
 
 Übertragung von Aufsichtsaufgaben
 
@@ -610,18 +634,7 @@ Art. 28
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-
-16
-
-Aufgehoben durch Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2,
-mit Wirkung seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-
-9
-
-743.01
 Art. 29
-
-Seilbahnen
 
 Übergangsbestimmungen
 
@@ -638,46 +651,27 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200717
+Datum des Inkrafttretens: 1. Januar 200718
 
-17
+18
 
 10
 
-BRB vom 21. Dez. 2006 (AS 2006 5762)
-
-743.01
+BRB vom 21. Dez. 2006
 
 Seilbahngesetz
 
+743.01
 Anhang
 (Art. 28)
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
+…19
 
-1. Eisenbahngesetz vom 20. Dezember 195718
-Art. 2 Abs. 1
-…
-
-2. Personenbeförderungsgesetz vom 18. Juni 199319
-Art. 1 Abs. 2
-…
-Art. 4 Abs. 1bis sowie 4 Einleitungssatz
-…
-Art. 4a
-…
-Art. 4b
-Bisheriger Art. 4a
-Art. 18a
-…
-
-18
 19
 
-SR 742.101. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
-[AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2.
-AS 2009 5631 Art. 64]
+Die Änderungen können unter AS 2006 5753 konsultiert werden.
 
 11
 
