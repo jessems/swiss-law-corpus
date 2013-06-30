@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "610.15"
 title: "LOI sur les subventions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f0eb8731-e76f-4b7b-81f8-327b1b48baa6/html"
+version: "2013-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bebbff53-9263-4641-9d35-e79f1aff0da7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18761"
 format: "portal-html"
 ---
@@ -80,7 +80,8 @@ décrète
 - d. les prix ou récompenses attribués à des projets ou à des oeuvres lors de concours ;
 - e. les exonérations fiscales ;
 - f. les parties d'impôts, taxes, amendes revenant aux communes ;
-- g. les montants versés dans le cadre de péréquation financière intercantonale ou intracantonale.
+- g. les montants versés dans le cadre de péréquation financière intercantonale ou intracantonale ;
+- h. les exonérations accordées en application de la loi sur la facturation des prestations matérielles fournies par les services de l'Etat lors de manifestations.
 
 ###### Art. 9 Inventaire
 
