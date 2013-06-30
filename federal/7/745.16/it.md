@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/741"
 title: "Ordinanza dell' 11 novembre 2009 sulle indennità per il traffico regionale viaggiatori (OITRV)"
 short: "OITRV"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-741-20100101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-741-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle indennità per il traffico regionale viaggiatori
 745.16
 
 (OITRV)
-dell’11 novembre 2009 (Stato 1° gennaio 2010)
+dell’11 novembre 2009 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 1 e 63 capoverso 1 della legge del 20 marzo 20091
@@ -36,11 +36,7 @@ a.
 l’indennità per i costi non coperti dell’offerta di trasporto nel traffico regionale viaggiatori ordinata da Confederazione e Cantoni, nonché la procedura
 di ordinazione;
 
-b.
-
-l’ordinazione di ulteriori offerte, il miglioramento di quelle esistenti e le
-agevolazioni tariffali da parte di Confederazione, Cantoni, Comuni o terzi;
-
+b.4 l’ordinazione di ulteriori offerte, il miglioramento di quelle esistenti e le agevolazioni tariffali da parte di Confederazione, Cantoni o Comuni;
 c.
 
 la concessione di aiuti finanziari.
@@ -66,6 +62,9 @@ RS 745.1
 RS 742.101
 3
 RS 743.01
+4
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
 
 1
 
@@ -113,14 +112,14 @@ Art. 6
 1 Un’offerta del traffico regionale viaggiatori viene indennizzata congiuntamente
 dalla Confederazione e dai Cantoni, se:
 
-4
+5
 
 2
 
 a.
 
 la linea ha una funzione di collegamento secondo l’articolo 5 dell’ordinanza
-del 4 novembre 20094 sul trasporto di viaggiatori (OTV);
+del 4 novembre 20095 sul trasporto di viaggiatori (OTV);
 
 b.
 
@@ -147,12 +146,13 @@ la linea garantisce una redditività minima;
 f.
 
 le prescrizioni del committente relative alla qualità e alla sicurezza
-dell’offerta di trasporto e allo statuto degli occupati sono rispettate; e
+dell’offerta di trasporto e allo statuto degli occupati sono rispettate;
 
 g.
 
-il trasporto diretto ai sensi dell’articolo 16 LTV viene garantito.
+il trasporto diretto ai sensi dell’articolo 16 LTV viene garantito; e
 
+h.6 l’offerta è oggetto di una concessione o di un accordo internazionale.
 2 Per quanto concerne l’adempimento della funzione di collegamento, i Cantoni
 
 possono prevedere per il loro territorio un numero minimo di abitanti residenti in
@@ -195,6 +195,9 @@ lo richiedono gli obiettivi della pianificazione del territorio o della protezio
 5 Sono possibili deroghe alla portata dell’offerta di cui ai capoversi 2–4 se le condi-
 
 zioni generali d’esercizio e la situazione dei costi della linea lo giustificano.
+6
+
+Introdotta dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1701).
 
 3
 
@@ -219,15 +222,11 @@ occorre creare una nuova linea;
 
 b.
 
-è stata stipulata una convenzione sugli obiettivi;
+è stata stipulata una convenzione in materia di aggiudicazione o una convenzione sugli obiettivi; oppure
 
 c.
 
-la linea in questione è stata messa a concorso; oppure
-
-d.
-
-per altri motivi, l’ente pubblico ne trae vantaggio.
+per altri motivi, l’ente pubblico ne trae vantaggio.7
 
 Art. 8
 
@@ -267,7 +266,12 @@ per altri motivi non giustificano tariffe notevolmente più elevate.
 
 nuare a offrire agevolazioni tariffali agli indigeni.
 
+7
+
 4
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
 
 Indennità per il traffico regionale viaggiatori
 
@@ -372,30 +376,38 @@ tardi dodici mesi prima dell’inizio di un periodo d’orario, in merito ai mez
 un’offerta. Nel contempo i Cantoni comunicano alle imprese come deve essere
 modificata l’offerta. Per le imprese di trasporto attive sul piano intercantonale i
 Cantoni coordinano le loro prescrizioni.
-2 Nell’invito a presentare un’offerta si menziona, se occorre, l’intenzione del com-
+2 Nell’invito a presentare un’offerta i committenti possono menzionare l’intenzione
 
-mittente di concludere o di prorogare una convenzione sugli obiettivi. In questo caso
-le imprese di trasporto presentano le loro offerte sulla base delle convenzioni sugli
-obiettivi.
+di concludere o di prorogare una convenzione in materia di aggiudicazione o una
+convenzione sugli obiettivi. In questo caso le imprese di trasporto elaborano le
+offerte sulla base di dette convenzioni.8
 3 Se i committenti intendono modificare un’offerta di trasporto in modo tale che
 
 un’impresa di trasporto sia obbligata a rielaborare sostanzialmente il piano
 d’esercizio, devono informarne l’impresa al più tardi tre anni prima dell’introduzione della nuova offerta di trasporto.
 4 Se le imprese di trasporto invitate a presentare un’offerta non intendono presen-
 
-tarla, devono comunicarlo ai committenti entro un mese.
+tarla, devono comunicarlo ai committenti entro un mese. Le imprese di trasporto che
+hanno concluso una convenzione in materia di aggiudicazione sono tenute ad inoltrare un’offerta per le linee interessate.9
+8
+9
+
+6
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+
+Indennità per il traffico regionale viaggiatori
+
+745.16
+
 5 Prima dell’inoltro dell’offerta i committenti possono richiedere alle imprese di
 
 trasporto un’offerta indicativa. Le offerte indicative servono a pianificare l’offerta e
 non sono vincolanti.
-
-6
-
-Indennità per il traffico regionale viaggiatori
-
 Art. 17
-
-745.16
 
 Inoltro delle offerte
 
@@ -417,11 +429,9 @@ b.
 
 un conto di previsione vincolante per ogni singolo anno del periodo d’orario;
 
-c.
-
-le motivazioni delle differenze rispetto alle pianificazioni precedenti e
+c.10 le motivazioni delle differenze rispetto alle pianificazioni precedenti, alle
+convenzioni in materia di aggiudicazioni, alle convenzioni sugli obiettivi e
 all’ultimo conto annuale;
-
 d.
 
 un piano a medio termine;
@@ -430,10 +440,7 @@ e.
 
 un piano d’investimento;
 
-f.5
-
-per le linee ferroviarie, il calcolo dei prezzi delle tracce per linea;
-
+f.11 per le linee ferroviarie, il calcolo dei prezzi delle tracce per linea;
 g.
 
 una panoramica dei veicoli impiegati;
@@ -456,10 +463,33 @@ k.
 
 le indicazioni relative al sistema tariffale e al livello delle tariffe.
 
+3bis Se
+
+ha concluso una convenzione in materia di aggiudicazione, l’impresa di
+trasporto non è tenuta a inoltrare i documenti di cui al capoverso 3 lettere d, e, g, j
+e k per i primi due periodi d’orario. I committenti possono richiedere questi documenti per le offerte successive.12
 4 I committenti possono richiedere ulteriori documenti, in particolare le prove rela-
 
 tive alla qualità della fornitura di prestazioni, alle condizioni di assunzione del
-personale e allo stato di attuazione della legge del 13 dicembre 20026 sui disabili.
+personale e allo stato di attuazione della legge del 13 dicembre 200213 sui disabili.
+
+10
+11
+12
+13
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+RU 2011 343
+Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1701).
+RS 151.3
+
+7
+
+745.16
+
+Trasporto di viaggiatori
+
 5 I documenti possono essere trasmessi in formato elettronico. L’offerta va in ogni
 
 caso inoltrata con una firma giuridicamente valida.
@@ -475,41 +505,62 @@ trasporto di inoltrare varianti.
 trasporto che si trovano in condizioni simili e se l’impresa in questione non può
 giustificare tali divergenze in modo soddisfacente, i Cantoni possono esigere un
 esame da parte dell’UFT.
-
-5
-6
-
-RU 2011 343
-RS 151.3
-
-7
-
-745.16
-
-Trasporto di viaggiatori
-
 3 In vista dell’esame l’UFT sente i Cantoni e le imprese di trasporto interessati.
 
 Tiene conto in particolare dei diversi costi di finanziamento degli investimenti. Se le
 divergenze tra gli indicatori non possono essere giustificate, l’UFT chiede
 all’impresa di trasporto interessata di adeguare l’offerta al livello degli indicatori
 delle imprese che si trovano in condizioni simili.
-Art. 19
+Art. 1914
 
 Investimenti
 
 1 Le imprese di trasporto possono integrare i costi supplementari degli investimenti
 
 nel conto di previsione di un’offerta se i committenti li hanno previamente approvati.
-2 In caso di un trasferimento dei mezzi d’esercizio ai sensi dell’articolo 28 capo-
+2 In caso di un trasferimento dei mezzi d’esercizio ai sensi dell’articolo 32l capo-
 
-verso 2, se l’impresa di trasporto inizialmente incaricata non trasferisce il capitale di
-terzi ripreso per il finanziamento di questi mezzi con tutti i diritti e gli obblighi che
-ne derivano alla nuova impresa di trasporto, quest’ultima deve rimunerare
-all’impresa inizialmente incaricata il valore di bilancio. I committenti rimunerano
-all’impresa inizialmente incaricata i costi di uscita non assicurati dai committenti nei
-confronti del mutuante.
+verso 2 LTV, se l’impresa di trasporto inizialmente incaricata non trasferisce il
+capitale di terzi ripreso per il finanziamento di questi mezzi con tutti i diritti e gli
+obblighi che ne derivano alla nuova impresa di trasporto, quest’ultima deve rimunerare all’impresa inizialmente incaricata il valore contabile residuo. I committenti
+rimunerano all’impresa inizialmente incaricata i costi di uscita non assicurati dai
+committenti nei confronti del mutuante.
+3 Se i mezzi d’esercizio sono destinati a linee ferroviarie con un grado di copertura
+
+dei costi inferiore al 30 per cento, i committenti verificano, prima di dare il loro
+consenso secondo il capoverso 1, se sono possibili offerte alternative con un rapporto costi-benefici migliore.
+4 In sede di verifica considerano, oltre all’economicità, in particolare:
+
+a.
+
+i requisiti di cui all’articolo 31a capoverso 3 LTV;
+
+b.
+
+i costi dell’infrastruttura delle tratte interessate;
+
+c.
+
+il grado di sfruttamento della linea negli orari di punta;
+
+d.
+
+le ripercussioni sulla qualità del collegamento.
+
+5 La verifica è ripetuta al più tardi dopo dieci anni.
+
+14
+
+8
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+
+Indennità per il traffico regionale viaggiatori
+
 Art. 20
+
+745.16
 
 Sistema di indicatori
 
@@ -527,23 +578,19 @@ Conclusione di convenzioni sull’offerta
 l’impresa di trasporto. Una convenzione sull’offerta è considerata conclusa quando
 tutti i committenti hanno accettato l’offerta. L’impresa di trasporto comunica ai
 committenti la conclusione della convenzione entro 14 giorni.
-2 Le imprese di trasporto non possono far valere un diritto a un’ordinazione.
+2 Le imprese di trasporto possono far valere un diritto a un’ordinazione solo se le
+
+linee sono oggetto di una convenzione in materia di aggiudicazione.15
 3 In casi particolari, i committenti possono vincolare la conclusione di una conven-
 
 zione sull’offerta all’esistenza di una convenzione sugli obiettivi valida.
 4 La convenzione sull’offerta è valida per un periodo d’orario.
-5 Le indennità federali convenute per il secondo anno e, se necessario, per gli anni
+5 Le indennità federali e cantonali convenute per un periodo superiore a un anno
 
-successivi di un periodo d’orario sottostanno all’approvazione del preventivo da
-parte delle Camere federali e delle autorità cantonali.
-
-8
-
-Indennità per il traffico regionale viaggiatori
-
+sottostanno all’approvazione del preventivo. Se in seguito le indennità convenute
+vengono ridotte, le imprese di trasporto possono adeguare l’offerta di trasporto
+d’intesa con i committenti.16
 Art. 22
-
-745.16
 
 Riserve
 
@@ -566,6 +613,19 @@ in merito alla convenzione.
 
 soltanto con l’approvazione di tutti i committenti e di regola soltanto per motivi
 indipendenti dalla volontà delle imprese di trasporto.
+15
+16
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+
+9
+
+745.16
+
+Trasporto di viaggiatori
 
 Sezione 7: Convenzioni sugli obiettivi
 Art. 24
@@ -614,12 +674,6 @@ le misure in caso di non raggiungimento degli obiettivi.
 2 Le convenzioni sugli obiettivi sono valide per l’intera rete dell’impresa di tra-
 
 sporto, salvo se contengono disposizioni contrarie.
-9
-
-745.16
-
-Trasporto di viaggiatori
-
 Art. 26
 
 Sistema di bonus-malus
@@ -633,52 +687,367 @@ di trasporto.
 come onere straordinario.
 4 L’impresa di trasporto può decidere liberamente in merito all’impiego del bonus.
 
-Sezione 8: Bando pubblico, trasferimento del mandato
-Art. 27
-
-Bando pubblico
-
-1 Le ordinazioni per determinate prestazioni di trasporto possono essere oggetto di
-
-un bando pubblico tra le imprese di trasporto idonee, se:
-a.
-
-sono previste importanti modifiche che concernono più linee;
-
-b.
-
-le offerte inoltrate da una determinata impresa di trasporto non sono soddisfacenti.
-
-2 In generale, se il Cantone lo prevede, si può organizzare un bando pubblico a
-
-determinati intervalli di tempo.
-Art. 28
-
-Trasferimento del mandato a un’altra impresa di trasporto
-
-1 I committenti possono trasferire il mandato dall’impresa a cui è stato conferito
-
-inizialmente a un’altra, contro la volontà della prima, solo se possono trarne vantaggi a lungo termine.
-2 La nuova impresa incaricata è tenuta a riprendere al valore di bilancio i mezzi
-
-d’esercizio acquisiti appositamente per fornire le prestazioni in questione dall’impresa cui è stato conferito inizialmente il mandato, sempre che quest’ultima lo
-richieda e l’acquisto sia stato approvato a suo tempo dalla Confederazione e dai
-Cantoni o sia stato effettuato prima del 1° gennaio 1996. Anche chi ha concesso
-aiuti finanziari per l’acquisizione dei mezzi d’esercizio può esigere il trasferimento
-degli stessi. Gli eventuali mutui devono essere estinti.
-3 Nella misura in cui le condizioni d’esercizio lo permettono, la nuova impresa
-incaricata deve offrire ai dipendenti dell’impresa inizialmente incaricata i posti di
-lavoro supplementari necessari per la nuova offerta, garantendo condizioni usuali.
-4 Se l’impresa inizialmente incaricata dichiara di voler mantenere l’offerta di presta-
-
-zioni senza percepire indennità, per la linea in questione non può essere conclusa
-una nuova convenzione sull’offerta.
-
 10
 
 Indennità per il traffico regionale viaggiatori
 
 745.16
+
+Sezione 8:17
+Messa a concorso, aggiudicazione e trasferimento di offerte di trasporto
+Art. 27
+
+Pianificazione della messa a concorso
+
+1 Ogni Cantone pianifica i bandi pubblici per le offerte di trasporto da mettere a con-
+
+corso congiuntamente alla Confederazione. La pianificazione contempla almeno le
+seguenti indicazioni:
+a.
+
+offerte di trasporto che il Cantone mette a concorso congiuntamente alla
+Confederazione;
+
+b.
+
+eventuali altre offerte di trasporto che il Cantone mette a concorso senza la
+partecipazione della Confederazione;
+
+c.
+
+momento della messa a concorso;
+
+d.
+
+data di avvio dell’esercizio;
+
+e.
+
+durata dell’aggiudicazione;
+
+f.
+
+titolari delle concessioni per offerte di trasporto esistenti e data di scadenza
+delle concessioni;
+
+g.
+
+vettore di trasporto (strada o ferrovia);
+
+h.
+
+motivo della messa a concorso;
+
+i.
+
+stato della procedura di messa a concorso.
+
+2 Se è prevista la messa a concorso di un’offerta di trasporto, questa dev’essere
+
+integrato nella pianificazione almeno dodici mesi prima della messa a concorso. Se è
+previsto il rilascio di una nuova concessione per un’offerta di trasporto regionale di
+viaggiatori su strada, tale offerta può essere integrata nella pianificazione a titolo
+informativo.
+3 La pianificazione della messa a concorso richiede l’approvazione dell’UFT e dei
+
+Cantoni interessati.
+4 L’UFT
+
+garantisce il coordinamento delle pianificazioni cantonali. Verifica in
+particolare che le pianificazioni dei servizi di trasporto da mettere a concorso contengano le stesse informazioni. Pubblica un compendio delle pianificazioni.
+Art. 27a
+
+Valori soglia
+
+1 Il valore soglia dell’importo dell’indennità a partire dal quale i committenti met-
+
+tono a concorso offerte di trasporto su strada secondo l’articolo 32 capoverso 2
+lettera b LTV è retto, per le offerte di trasporto per i quali va rilasciata una nuova
+concessione, dall’articolo 6 capoverso 1 lettera b della legge federale del 16 dicembre 199418 sugli acquisti pubblici.
+
+17
+18
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+RS 172.056.1
+
+11
+
+745.16
+
+Trasporto di viaggiatori
+
+2 Per le offerte di trasporto esistenti il valore soglia senza imposta sul valore aggiun-
+
+to ammonta a 500 000 franchi.
+3 Nei casi contemplati all’articolo 32c capoverso 2 LTV i committenti mettono a
+
+concorso l’offerta di trasporto anche se l’importo dell’indennità è inferiore al valore
+soglia.
+Art. 27b
+
+Nuova offerta di trasporto in una rete regionale esistente
+
+Una nuova offerta di trasporto è considerata parte integrante di una rete regionale
+esistente secondo l’articolo 32 capoverso 2 lettera d LTV se, in una regione, una sola
+impresa di trasporto gestisce più autolinee interconnesse e se la nuova offerta di
+trasporto può essere integrata nella rete esistente in modo da creare sinergie operative con le linee esistenti.
+Art. 27c
+
+Coordinamento delle procedure di messa a concorso e di rilascio
+della concessione
+
+1 Se con la messa a concorso di un’offerta di trasporto viene rilasciata una nuova
+
+concessione, le imprese sono tenute a presentare la loro domanda di concessione
+unitamente all’offerta per il servizio messo a concorso. L’articolo 12 capoverso 4
+OTV19 è applicabile.
+2 La consultazione di cui all’articolo 13 OTV ha luogo nell’ambito della procedura
+
+di messa a concorso. Ha inizio dopo la comunicazione dell’avviso di aggiudicazione
+secondo l’articolo 27i capoverso 4.
+3 Al termine della consultazione l’UFT emana una decisione in merito all’aggiu-
+
+dicazione e al rilascio o al rinnovo della concessione.
+Art. 27d
+
+Messa a concorso con la partecipazione di più Cantoni
+
+1 Se più Cantoni partecipano a una messa a concorso, prima dell’inizio della pro-
+
+cedura designano di comune accordo un Cantone incaricato del coordinamento e
+definiscono la ripartizione dei costi della messa a concorso.
+2 Il Cantone incaricato del coordinamento assume i compiti di cui agli articoli 27e,
+
+27h, 27i e 27m.
+Art. 27e
+
+Procedura di messa a concorso
+
+1 Il Cantone allestisce la documentazione per la messa a concorso. La documenta-
+
+zione contempla:
+
+19
+
+12
+
+a.
+
+le indicazioni determinanti per la presentazione dell’offerta;
+
+b.
+
+i requisiti che l’offerta deve soddisfare;
+
+c.
+
+i criteri di valutazione dell’idoneità delle imprese che partecipano alla messa
+a concorso;
+RS 745.11
+
+Indennità per il traffico regionale viaggiatori
+
+745.16
+
+d
+
+i criteri di valutazione delle offerte;
+
+e
+
+i termini per l’inoltro delle offerte e della domanda di concessione;
+
+f.
+
+il periodo durante il quale le imprese sono vincolate all’offerta presentata.
+
+2 Il termine per l’inoltro dell’offerta e della domanda di concessione è di almeno
+
+60 giorni dopo la messa a concorso. Le imprese restano vincolate all’offerta presentata per al massimo 12 mesi dalla scadenza del termine di inoltro.
+3 Il Cantone sottopone all’UFT nonché ai Cantoni partecipanti per approvazione la
+
+documentazione per la messa a concorso e le sue eventuali modifiche e, in seguito,
+mette a concorso l’offerta di trasporto.
+4 Dopo la messa a concorso il Cantone pubblica:
+
+a.
+
+le modifiche della documentazione per la messa a concorso subito dopo la
+loro approvazione;
+
+b.
+
+in forma anonimizzata, le domande di chiarimento delle imprese interessate
+e le risposte dei committenti.
+
+5 Invia alle imprese interessate che ne fanno richiesta la documentazione per la
+
+messa a concorso e comunica loro le informazioni di cui al capoverso 4.
+6 Se più Cantoni partecipano a una messa a concorso, il Cantone incaricato del
+
+coordinamento sottopone la documentazione per la messa a concorso e le eventuali
+modifiche agli altri Cantoni per approvazione.
+7 I committenti possono stabilire se le imprese di trasporto sono tenute a documen-
+
+tare nelle offerte i costi scoperti (offerte al netto) o i costi previsti (offerte al lordo).
+Art. 27f
+
+Indennizzo
+
+Le imprese offerenti non hanno diritto all’indennizzo dei costi sostenuti per l’allestimento dell’offerta.
+Art. 27g
+
+Parti e combinazioni dell’offerta di trasporto, varianti
+
+1 Nella messa a concorso si può prevedere che le imprese:
+
+a.
+
+possano inoltrare offerte per parti o combinazioni dell’offerta di trasporto;
+
+b.
+
+possano inoltrare varianti.
+
+2 Le condizioni quadro sono definite nella documentazione per la messa a concorso.
+
+Art. 27h
+
+Apertura delle offerte
+
+1 Le offerte sono aperte congiuntamente da almeno un rappresentante del Cantone e
+
+da uno dell’UFT.
+2 I rappresentanti stilano un verbale di apertura delle offerte nel quale sono riportate
+
+almeno le seguenti informazioni:
+a.
+
+il nome delle persone presenti;
+
+b.
+
+il nome delle imprese offerenti;
+13
+
+745.16
+
+Trasporto di viaggiatori
+
+c.
+
+la data di inoltro delle offerte;
+
+d.
+
+i costi non coperti delle offerte di trasporto;
+
+e.
+
+le offerte di cui all’articolo 27g.
+
+3 Il
+
+Cantone invia il verbale alle imprese concorrenti garantendo il rispetto del
+segreto d’affari. Se più Cantoni partecipano alla messa a concorso, il Cantone incaricato del coordinamento invia il verbale anche agli altri Cantoni partecipanti.
+Art. 27i
+
+Verifica e valutazione delle offerte
+
+1 Il Cantone verifica i dati delle offerte dal profilo tecnico e contabile per assicurare
+
+che siano oggettivamente comparabili. Se contatta a questo proposito un’impresa
+offerente, registra lo svolgimento e il contenuto della presa di contatto.
+2 I committenti possono chiedere informazioni su un’impresa offerente in particolare
+
+se:
+a.
+
+sospettano l’esistenza di un motivo di esclusione secondo l’articolo 32f;
+oppure
+
+b.
+
+i costi scoperti dell’offerta di trasporto sono particolarmente bassi.
+
+3 L’UFT e il Cantone valutano le offerte fondandosi sull’analisi costo-utilità o su un
+
+sistema di valutazione equivalente e determinano congiuntamente l’offerta economicamente più vantaggiosa.
+4 L’UFT comunica ai Cantoni partecipanti e alle imprese offerenti l’avviso di aggiudicazione.
+
+Art. 27j
+
+Competenza decisionale dell’UFT
+
+Se nove mesi prima dell’entrata in esercizio di un’offerta di trasporto la decisione di
+aggiudicazione non è ancora definitiva, l’UFT decide in merito all’esercizio.
+Art. 27k
+
+Interruzione della procedura di messa a concorso
+
+I committenti interrompono la procedura di messa a concorso se sussistono motivi
+gravi, in particolare se:
+a.
+
+i presupposti della messa a concorso sono cambiati in modo sostanziale;
+
+b.
+
+nessuna offerta adempie i criteri e i requisiti definiti nella documentazione
+per la messa a concorso.
+
+Art. 27l
+
+Pubblicazione
+
+1 Le decisioni sono pubblicate sulla piattaforma Internet per gli appalti pubblici20.
+2 Le decisioni non vengono pubblicate nei casi di cui all’articolo 32 capoverso 2
+
+lettere a, f e g LTV.
+
+20
+
+14
+
+www.simap.ch
+
+Indennità per il traffico regionale viaggiatori
+
+Art. 27m
+
+745.16
+
+Convenzione in materia di aggiudicazione
+
+1 Il Cantone e l’UFT elaborano congiuntamente la convenzione in materia di aggiu-
+
+dicazione.
+2 L’UFT, i Cantoni partecipanti e l’impresa aggiudicataria concludono la conven-
+
+zione per il periodo definito nella decisione di aggiudicazione.
+3 La convenzione stabilisce l’importo delle indennità per i primi due periodi d’orario
+
+e ne disciplina l’adeguamento per quelli successivi.
+4 In caso di cambiamento sostanziale delle condizioni, le parti possono adeguare di
+
+comune accordo la convenzione.
+Art. 28
+
+Cambiamento dell’impresa incaricata
+
+1 L’impresa
+
+precedentemente incaricata può esigere il trasferimento dei mezzi
+d’esercizio alla nuova impresa di trasporto aggiudicataria. Se l’acquisto dei mezzi
+d’esercizio non è stato approvato dai committenti conformemente all’articolo 19
+capoverso 1 e se l’acquisto è avvenuto dopo il 1° gennaio 1996, è necessario il consenso dei committenti.
+
+2 Non si prefigura un trasferimento del rapporto di lavoro secondo l’articolo 333 del
+
+Codice delle obbligazioni21 se la nuova impresa aggiudicataria impiega i dipendenti
+dell’impresa precedentemente incaricata in virtù dell’articolo 32l capoverso 3 LTV.
 
 Sezione 9: Contabilità
 Art. 29
@@ -699,7 +1068,17 @@ nonché le imprese di trasporto straniere dall’obbligo di tenere una contabili
 documentare nell’offerta i previsti costi non coperti per linea.
 5 Al fine di indennizzare la vendita e la distribuzione come offerta autonoma, i
 
-committenti possono esigere dalle imprese di trasporto che la vendita e la distribuzione siano contabilizzate separatamente nel conto di previsione e nella contabilità
+committenti possono esigere dalle imprese di trasporto che la vendita e la distribu21
+
+RS 220
+
+15
+
+745.16
+
+Trasporto di viaggiatori
+
+zione siano contabilizzate separatamente nel conto di previsione e nella contabilità
 analitica.
 6 Nel caso degli impianti a fune, il traffico regionale viaggiatori, l’infrastruttura e il
 
@@ -717,12 +1096,6 @@ ricavi accessori ai settori che danno diritto a un’indennità.
 cazioni disciplina i dettagli sulla conduzione della contabilità analitica e del conto di
 previsione. Esso disciplina in particolare la ripartizione dei costi e dei ricavi comuni
 tra i settori e la ripartizione dei ricavi in funzione dei principali tipi di titolo di trasporto.
-
-11
-
-745.16
-
-Trasporto di viaggiatori
 
 Capitolo 3:
 Ordinazione e indennità per ulteriori prestazioni, miglioramenti
@@ -745,6 +1118,9 @@ Comunità tariffarie
 
 Nelle comunità tariffarie, la Confederazione e i Cantoni possono ordinare congiuntamente prestazioni sulle linee del traffico regionale viaggiatori e indennizzarle
 senza una compensazione separata per le perdite di entrate, se:
+
+16
+
 a.
 
 sulla base dei viaggiatori-chilometro e del numero di passeggeri, tra le
@@ -760,7 +1136,11 @@ c.
 investimenti speciali delle comunità tariffarie che interessano diversi settori
 sono finanziati separatamente.
 
+Indennità per il traffico regionale viaggiatori
+
 Art. 33
+
+745.16
 
 Estensioni provvisorie dell’offerta
 
@@ -776,14 +1156,7 @@ Principio
 
 La Confederazione può concedere una garanzia, nei limiti dei crediti approvati, per
 il finanziamento degli investimenti nel traffico regionale viaggiatori.
-
-12
-
-Indennità per il traffico regionale viaggiatori
-
 Art. 35
-
-745.16
 
 Condizioni e obblighi
 
@@ -820,7 +1193,13 @@ Art. 38
 
 Condizioni e obblighi
 
-Le conversioni di mutui o le sospensioni di rimborsi sono concesse per gli investimenti relativi a prestazioni che danno diritto a un’indennità e i cui costi supplementari possono essere integrati nel conto di previsione di un’offerta in virtù
+Le conversioni di mutui o le sospensioni di rimborsi sono concesse per gli investimenti relativi a prestazioni che danno diritto a un’indennità e i cui costi supplemen17
+
+745.16
+
+Trasporto di viaggiatori
+
+tari possono essere integrati nel conto di previsione di un’offerta in virtù
 dell’articolo 19 capoverso 1. L’UFT decide in merito alle deroghe.
 Art. 39
 
@@ -839,11 +1218,6 @@ sono subordinate.
 
 10 milioni di franchi l’UFT agisce d’intesa con l’Amministrazione federale delle
 finanze.
-13
-
-745.16
-
-Trasporto di viaggiatori
 
 Sezione 3: Contributi e mutui senza interessi
 Art. 41
@@ -880,6 +1254,13 @@ Forma dei contributi agli investimenti
 
 interessi; per i costi di costruzione che non sono iscrivibili all’attivo sono concessi
 contributi a fondo perso.
+
+18
+
+Indennità per il traffico regionale viaggiatori
+
+745.16
+
 2 La
 
 Confederazione può partecipare anche al capitale sociale di un’impresa di
@@ -901,19 +1282,12 @@ finanziari nonché gli obblighi cui sono subordinati tali aiuti.
 
 scadenza del termine di pagamento concordato contrattualmente, da tale momento è
 dovuto un interesse di mora annuo pari al 5 per cento.
-
-14
-
-Indennità per il traffico regionale viaggiatori
-
 Art. 46
-
-745.16
 
 Obbligo di rimborso
 
 Oltre al rimborso convenuto, l’UFT esige il rimborso dei mutui nei casi previsti
-all’articolo 29 della legge del 5 ottobre 19907 sui sussidi.
+all’articolo 29 della legge del 5 ottobre 199022 sui sussidi.
 
 Capitolo 5: Disposizioni finali
 Art. 47
@@ -930,20 +1304,28 @@ diritto previgente.
 3 Le piccole funivie con funzione di collegamento sono equiparate alle imprese di
 
 trasporto ai sensi dell’articolo 2 capoverso 1 fino alla scadenza della loro autorizzazione cantonale per il trasporto di viaggiatori.
+Art. 47a23
+
+Disposizione transitoria concernente la modifica del 29 maggio 2013
+
+La messa a concorso non è necessaria se prima dell’entrata in vigore della presente
+modifica sono state presentate offerte per il periodo d’orario 2014/2015.
 Art. 48
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-7
+22
+23
 
 RS 616.1
+Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1701).
 
-15
+19
 
 745.16
 
-16
+20
 
 Trasporto di viaggiatori
