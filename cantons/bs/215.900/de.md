@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.900"
 title: "Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/14948/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/224743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3548"
 format: "pdf"
 ---
@@ -13,78 +13,71 @@ Obligationenrecht: Spezielle Erlasse
 
 215.900
 
-Regierungsratsbeschluss betreffend
-Allgemeinverbindlicherklärung von Bestimmungen des
-Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im
-Kanton Basel-Stadt 1)
-Vom 10. November 2009 (Stand 1. Februar 2012)
-Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September
-1956 2),
-beschliesst:
+Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von
+Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe
+im Kanton Basel-Stadt
+1)
 
-§ 1.
+Vom 10. November 2009 (Stand 1. Juli 2013)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Ge samtarbeitsverträgen vom 28. September 1956 2),
+beschliesst:
+§ 1
 
 Gegenstand
 
-Die im Anhang wiedergegebenen Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt
-2010–2013, abgeschlossen am 24. Juni 2009, werden allgemeinverbindlich erklärt.
+Die im Anhang wiedergegebenen Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt 2010–2013, abgeschlossen am 24. Juni 2009, werden allgemeinverbindlich erklärt.
 1
 
-§ 2.
+§ 2
 
 Geltungsbereich
 
-Die Allgemeinverbindlicherklärung gilt für das Gipsergewerbe auf
-dem Gebiet des Kantons Basel-Stadt.
+Die Allgemeinverbindlicherklärung gilt für das Gipsergewerbe auf dem Gebiet des Kantons BaselStadt.
 2
-Die Allgemeinverbindlicherklärung gilt für alle im räumlichen Geltungsbereich erfassten Betriebe und Betriebsteile, die Gipserarbeiten
-ausführen oder ausführen lassen und zum Berufsbild der Gipserin
-oder des Gipsers gehören. Als Gipserarbeiten gelten: Wand-, Decken- und Bodenkonstruktionen, Verkleidungen, Isolationen aller
-Art, Innenund Aussenputze und Stukkaturen, Sanieren von Bauten
-und Schützen, von Bauteilen sowie von Werkstücken gegen physikalische und chemische Einflüsse und gegen gefährliche Werkstoffe.
+Die Allgemeinverbindlicherklärung gilt für alle im räumlichen Geltungsbereich erfassten Betriebe
+und Betriebsteile, die Gipserarbeiten ausführen oder ausführen lassen und zum Berufsbild der Gipserin
+oder des Gipsers gehören. Als Gipserarbeiten gelten: Wand-, Decken- und Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innenund Aussenputze und Stukkaturen, Sanieren von Bauten und
+Schützen, von Bauteilen sowie von Werkstücken gegen physikalische und chemische Einflüsse und
+gegen gefährliche Werkstoffe.
 3
-Mit Ausnahme des kaufmännischen Personals, der Chauffeusen
-oder Chauffeure, Magazinerinnen oder Magaziner und der Berufsangehörigen in höherer leitender Stellung gilt die Allgemeinverbindlicherklärung für sämtliche in den oben genannten Betrieben beschäftigten Arbeitnehmerinnen und Arbeitnehmer, einschliesslich der Gruppenführerinnen und -führer, Vorarbeiterinnen und Vorarbeiter, Lernenden und Attestlernenden.
+Mit Ausnahme des kaufmännischen Personals, der Chauffeusen oder Chauffeure, Magazinerinnen
+oder Magaziner und der Berufsangehörigen in höherer leitender Stellung gilt die Allgemeinverbindlicherklärung für sämtliche in den oben genannten Betrieben beschäftigten Arbeitnehmerinnen und
+Arbeitnehmer, einschliesslich der Gruppenführerinnen und -führer, Vorarbeiterinnen und Vorarbeiter,
+Lernenden und Attestlernenden.
+4
+Die allgemeinverbindlich erklärten Bestimmungen des GAV über die Arbeits- und Lohnbedingungen
+im Sinne von Art. 2 Abs. 1 des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen
+und Arbeitnehmer sowie Art. 1 und 2 der dazugehörigen Verordnung gelten auch für Arbeitgeberinnen
+und Arbeitgeber mit Sitz in der Schweiz, aber ausserhalb des Kantons Basel-Stadt, sowie ihre Arbeit nehmerinnen und Arbeitnehmer, sofern sie im Kanton Basel-Stadt Arbeiten ausführen.
 1
+
+1)
+2)
 
 Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 8. Dezember 2009.
-2)
 SR 221.215.311.
-1)
 
 1
+
+Obligationenrecht: Spezielle Erlasse
+
+§ 3
 
 215.900
 
-Gesamtarbeitsvertrag: Gipsergewerbe
-
-Die allgemeinverbindlich erklärten Bestimmungen des GAV über
-die Arbeits- und Lohnbedingungen im Sinne von Art. 2 Abs. 1 des
-Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie Art. 1 und 2 der dazugehörigen Verordnung gelten auch für Arbeitgeberinnen und Arbeitgeber mit Sitz in
-der Schweiz, aber ausserhalb des Kantons Basel-Stadt, sowie ihre Arbeitnehmerinnen und Arbeitnehmer, sofern sie im Kanton BaselStadt Arbeiten ausführen.
-4
-
-§ 3.
-
 Auflagen
 
-Über den Einzug und die Verwendung der Vollzugskostenbeiträge
-(Art. 23 GAV) und der Lastenausgleichsbeiträge (Art. 32.6 GAV)
-sind dem Amt für Wirtschaft und Arbeit Basel-Stadt jährlich die Abrechnung über die vergangene Geschäftsperiode sowie das Budget für
-die nächste Geschäftsperiode zuzustellen. Den Abrechnungen ist jeweils der Bericht einer anerkannten Revisionsstelle beizulegen. Die
-Führung der entsprechenden Kassen muss nach den von der Direktion für Arbeit des Staatssekretariats für Wirtschaft (SECO) aufgestellten Grundsätzen erfolgen und über das Ende der Allgemeinverbindlicherklärung (AVE) hinaus fortgesetzt werden, soweit es die Erledigung pendenter oder anderer Fälle erfordert, die in die Geltungszeit
-der AVE fallen. Das AWA Basel-Stadt kann weitere Auskünfte und
-Unterlagen zur Einsichtnahme verlangen sowie auf Kosten der Vertragsparteien Überprüfungen vornehmen lassen.
+Über den Einzug und die Verwendung der Vollzugskostenbeiträge (Art. 23 GAV) und der Lastenausgleichsbeiträge (Art. 32.6 GAV) sind dem Amt für Wirtschaft und Arbeit Basel-Stadt jährlich die Abrechnung über die vergangene Geschäftsperiode sowie das Budget für die nächste Geschäftsperiode
+zuzustellen. Den Abrechnungen ist jeweils der Bericht einer anerkannten Revisionsstelle beizulegen.
+Die Führung der entsprechenden Kassen muss nach den von der Direktion für Arbeit des Staatssekretariats für Wirtschaft (SECO) aufgestellten Grundsätzen erfolgen und über das Ende der Allgemein verbindlicherklärung (AVE) hinaus fortgesetzt werden, soweit es die Erledigung pendenter oder anderer Fälle erfordert, die in die Geltungszeit der AVE fallen. Das AWA Basel-Stadt kann weitere Auskünfte und Unterlagen zur Einsichtnahme verlangen sowie auf Kosten der Vertragsparteien Überprüfungen vornehmen lassen.
 1
 
-§ 4.
+§ 4
 
 Geltungsdauer
 
-Dieser Beschluss wird nach der Genehmigung durch den Bund und
-der anschliessenden Veröffentlichung im Kantonsblatt des Kantons
-Basel-Stadt am (1. Januar 2010) wirksam und gilt bis zum 31. Dezember 2013.
+Dieser Beschluss wird nach der Genehmigung durch den Bund und der anschliessenden Veröffentli chung im Kantonsblatt des Kantons Basel-Stadt am (1. Januar 2010) wirksam und gilt bis zum 31. Dezember 2013.
 1
 
 2
@@ -733,6 +726,29 @@ Die Gesamtlohnsumme der dem GAV unterstellten, voll leistungsfähigen Arbeitnehm
 
 Obligationenrecht: Spezielle Erlasse
 
+Anhang 4
+
+215.900
+
+Anhang 4: Lohnvereinbarung 2013
+Art. 1 Lohnanpassung
+a)
+
+b)
+
+Die Gesamtlohnsumme der dem GAV unterstellten, voll leistungsfähigen Arbeitnehmer wird mit Wirkung ab 1. Januar
+2013 um 0,7 Prozent angehoben, wovon 0,5 Prozent generell
+und 0,2 Prozent individuell zu gewähren sind.
+Sofern der Landesindex der Konsumentenpreise (Stand 31.
+Dezember 2012) eine Teuerung gegenüber dem Vorjahresmonat von unter 0,2 oder über 1,2 Prozent aufweist, so ist die
+Differenz ausserhalb dieser Bandbreite von der vorstehenden
+Lohnerhöhung (0,7 Prozent) in Abzug zu bringen bzw. zu dieser hinzuzurechnen. Liegt die Teuerung innerhalb obgenannter Bandbreite, so ist die Lohnerhöhung gemäss lit. a) hiervor
+zu gewähren.
+
+1
+
+Obligationenrecht: Spezielle Erlasse
+
 Anhang 5
 
 215.900
@@ -857,23 +873,190 @@ von ausländischen Arbeitskräften beantragt werden.
 
 Obligationenrecht: Spezielle Erlasse
 
-Anhang 4
+Anhang 6 215.900
 
-215.900
+Regierungsratsbeschluss betreffend
+Allgemeinverbindlicherklärung von Bestimmungen des
+Anhangs 6 zum Gesamtarbeitsvertrag (GAV) für das
+Gipsergewerbe im Kanton Basel-Stadt, abgeschlossen am
+24. Juni 2009
+Vom 23. April 2013 1 )
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September
+1956 2 ),
+beschliesst:
+§ 1.
 
-Anhang 4: Lohnvereinbarung 2013
-Art. 1 Lohnanpassung
-a)
-
-b)
-
-Die Gesamtlohnsumme der dem GAV unterstellten, voll leistungsfähigen Arbeitnehmer wird mit Wirkung ab 1. Januar
-2013 um 0,7 Prozent angehoben, wovon 0,5 Prozent generell
-und 0,2 Prozent individuell zu gewähren sind.
-Sofern der Landesindex der Konsumentenpreise (Stand 31.
-Dezember 2012) eine Teuerung gegenüber dem Vorjahresmonat von unter 0,2 oder über 1,2 Prozent aufweist, so ist die
-Differenz ausserhalb dieser Bandbreite von der vorstehenden
-Lohnerhöhung (0,7 Prozent) in Abzug zu bringen bzw. zu dieser hinzuzurechnen. Liegt die Teuerung innerhalb obgenannter Bandbreite, so ist die Lohnerhöhung gemäss lit. a) hiervor
-zu gewähren.
+Gegenstand
 
 1
+
+Nachfolgende Bestimmungen des Anhangs 6 (Kautionspflicht) zu den
+mit Regierungsratsbeschlüssen vom 10. November 2009 und 20. Dezember 2011 allgemeinverbindlicherklärten Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt,
+abgeschlossen am 24. Juni 2009, werden allgemeinverbindlich erklärt.
+§ 2.
+
+Geltungsdauer
+
+1
+
+Dieser Beschluss ist zu publizieren. Er wird nach der Genehmigung
+durch den Bund 3 ) am 1. Juli 2013 wirksam und gilt bis zum 31. Dezember
+2013.
+
+1)
+
+Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 14. 6. 2013.
+SR 221.225.311.
+3)
+Bei einer Genehmigung des Bundes bis zum 15. des Monats wird er am 1. Tag
+des auf die anschliessende Veröffentlichung im Kantonsblatt des Kantons BaselStadt folgenden Monats wirksam. Erfolgt die Genehmigung des Bundes nach
+dem 15. des Monats, wird er nach der anschliessenden Veröffentlichung im Kantonsblatt des Kantons Basel-Stadt am 1. Tag des übernächsten, auf die Genehmigung folgenden Monats wirksam.
+2)
+
+1
+
+215.900 Anhang 6
+
+Gesamtarbeitsvertrag: Gipsergewerbe
+
+Anhang 6 (gemäss Art. 3 GAV vom 24. Juni 2009)
+
+Art. 3 Kautionspflicht
+3.1 Grundsatz
+3.1.1 Zur Sicherung der (...) Vollzugskostenbeiträge gemäss Art. 22 GAV
+sowie der gesamtarbeitsvertraglichen Ansprüche der gemäss Art. 13ff.
+GAV eingesetzten Paritätischen Kommission (PK), hat jeder im Geltungsbereich des GAV ansässige Arbeitgeber sowie jeder Arbeitgeber,
+welcher Arbeitnehmende in den Geltungsbereich des GAV entsendet, zu
+Gunsten der gemäss Art. 13ff. GAV eingesetzten Paritätischen Kommission (PK) eine Kaution in Schweizerfranken (CHF) oder einem gleichwertigen Betrag in Euro gemäss nachfolgender Abstufung zu stellen:
+Auftragswert
+bis
+
+CHF 2’000
+
+ab
+ab
+ab
+ab
+
+CHF 2’001
+CHF 15’001
+CHF 25’001
+CHF 40’001
+
+bis CHF 15’000
+bis CHF 25’000
+bis CHF 40’000
+
+Kautionshöhe
+keine
+Kautionspflicht
+CHF 5’000
+CHF 10’000
+CHF 15’000
+CHF 20’000
+
+3.1.2 Als Auftragswert gilt die im Geltungsbereich des GAV innerhalb
+eines Kalenderjahres gesamthaft erzielte Werklohnsumme. Bei im Geltungsbereich des GAV ansässigen Arbeitgebern wird davon ausgegangen, dass diese innerhalb eines Kalenderjahres einen Auftragswert von
+gesamthaft mindestens CHF 40'000 erreichen. Macht ein betroffener
+Arbeitgeber geltend, dass er diesen Auftragswert innerhalb eines Kalenderjahres nicht erreicht, so hat er dies der PK mittels geeigneter Dokumente nachzuweisen.
+3.1.3 Ein Arbeitgeber mit Sitz ausserhalb des räumlichen Geltungsbereichs des GAV, welcher Arbeitnehmende in den Geltungsbereich des
+GAV entsendet (Entsendebetriebe), hat der PK die Werklohnsumme
+jedes einzelnen Auftrags mittels Vorlage geeigneter Dokumente (z.B.
+verbindliches schriftliches Angebot, Auftragsbestätigung, Werkvertrag)
+solange nachzuweisen, als der vom betreffenden Arbeitgeber erzielte
+Auftragswert im Sinne von Art. 3.1.2 vorstehend unter CHF 40'000 liegt.
+3.1.4 Von der Regelung gemäss Art. 3.1.3 vorstehend ausgenommen sind
+jene Entsendebetriebe, welche bereits bei ihrer ersten Entsendung die
+Maximalkaution von CHF 20'000 leisten. Die Stellung einer solchen
+Maximalkaution ist auf freiwilliger Basis auch dann möglich, wenn der
+dafür massgebliche Auftragswert gemäss Art. 3.1.1 vorstehend noch nicht
+erreicht ist.
+
+2
+
+Obligationenrecht: Spezielle Erlasse
+
+Anhang 6 215.900
+
+3.1.5 Ist vom Arbeitgeber auf dem Gebiet der Schweizerischen Eidgenossenschaft gestützt auf einen allgemeinverbindlich erklärten GAV
+bereits eine Kaution geleistet worden, wird diese Kaution an die gemäss
+vorliegendem GAV geregelte Kautionspflicht angerechnet (...). Weist die
+bereits geleistete Kaution einen tieferen Betrag aus, als dies der vorliegende GAV in Art. 3.1.1 vorstehend vorschreibt, so ist vom Arbeitgeber
+nur noch die Differenz dazu sicherzustellen. Die Beweislast für eine
+bereits erfolgte Leistung einer Kaution liegt beim Arbeitgeber.
+3.1.6 Die Kaution muss vor Beginn der Arbeitsaufnahme im räumlichen
+Geltungsbereich des GAV gestellt werden und muss den Anforderungen
+gemäss Art. 3.2 nachstehend genügen.
+3.2 Anforderungen an die Kaution
+3.2.1 Sämtliche Kautionen müssen in Form einer unwiderruflichen
+Garantieerklärung eines dem Schweizerischen Bankengesetz unterstehenden Finanzinstituts gestellt werden. Die PK kann für die Stellung der
+Kautionen, sofern die Gleichwertigkeit der Garantieleistung in Bezug auf
+die vorerwähnten Institutionen und Garantieerklärungen belegt ist, auch
+andere Institutionen und deren adäquate Garantieerklärungen zulassen.
+Anstelle einer Garantieerklärung kann die Kaution bei der PK oder
+einer von ihr zu bezeichnenden Stelle auch in bar hinterlegt werden.
+3.2.2 Als unwiderrufliche Garantieerklärung gilt eine Erklärung, welche
+Zahlungen bis zum Maximalbetrag der Garantieerklärung auf erste
+Aufforderung hin und unter Verzicht auf jegliche Einwendungen und
+Einreden gewährleistet.
+3.2.3 Die Garantieerklärung muss in einer schweizerischen Amtssprache
+(Deutsch, Französisch, Italienisch) oder in Englisch abgefasst sein.
+3.2.4 Die Garantieerklärung hat schweizerischem Recht zu unterstehen.
+Als Gerichtsstand ist ausdrücklich Basel zu bezeichnen.
+3.3 Zugriff auf Kaution
+Die Kaution kann von der PK in Anspruch genommen werden bei Missachtung von Aufforderungen der PK an den Arbeitgeber zur Zahlung
+von allfälligen Kontroll- und Verfahrenskosten, Konventionalstrafen
+oder Weiterbildungs- und Vollzugskostenbeiträgen Massgeblich sind die
+entsprechenden Regelungen im vorliegenden GAV.
+3.4 Verfahren
+3.4.1 Stellt die PK fest, dass der Arbeitgeber Vorschriften missachtet hat,
+für deren Erfüllung gemäss Art. 3.1 vorstehend die Kaution als Sicherheit dient, teilt die Kommission dem Arbeitgeber die Höhe der an die PK
+zu leistenden Zahlungen mit entsprechender Begründung mit und setzt
+ihm eine Frist zur Stellungnahme innert 15 Tagen. Nach Ablauf dieser
+Frist eröffnet die PK dem Arbeitgeber ihren begründeten Entscheid und
+stellt ihm Rechnung mit einer Zahlungsfrist von 15 Tagen. Erfolgt die
+Zahlung nicht innert der gesetzten Frist von 15 Tagen, so kann die PK
+die Kaution in Anspruch nehmen.
+
+3
+
+215.900 Anhang 6
+
+Gesamtarbeitsvertrag: Gipsergewerbe
+
+3.4.2 Nach erfolgter Inanspruchnahme der Kaution durch die PK informiert diese den Arbeitgeber innert 10 Tagen schriftlich über den Zeitpunkt und den Umfang der Inanspruchnahme. Gleichzeitig legt sie dem
+Arbeitgeber in einem schriftlichen Bericht dar, aus welchen Gründen die
+Inanspruchnahme erfolgt ist und wie sich dieselbe der Höhe nach zusammensetzt.
+3.4.3 Die PK hat den Arbeitgeber schriftlich darauf hinzuweisen, dass
+gegen die Inanspruchnahme der Kaution Klage beim Zivilgericht des
+Kantons Basel-Stadt eingereicht werden kann.
+3.5 Aufstockung der Kaution nach erfolgtem Zugriff
+Wurde die Kaution von der PK in Anspruch genommen, so ist der Arbeitgeber verpflichtet, spätestens innert 30 Tagen seit Mitteilung der
+Inanspruchnahme gemäss Art. 3.4.2 vorstehend, in jedem Falle aber vor
+erneuter Aufnahme der Arbeit im Geltungsbereich des GAV, die Kaution erneut zu stellen.
+3.6 Freigabe der Kaution
+3.6.1 Arbeitgeber bzw. Entsendebetriebe, welche zu Gunsten der PK
+eine Kaution gestellt haben, können bei der PK schriftlich Antrag auf
+Freigabe dieser Kaution stellen,
+1.
+wenn der im Geltungsbereich des GAV ansässige Arbeitgeber
+seine Tätigkeit nachweislich definitiv (rechtlich und faktisch)
+eingestellt hat;
+2.
+wenn der im Geltungsbereich des GAV tätige Entsendebetrieb
+längstens sechs Monate nach Beendigung des Auftrags (im Sinne
+von Art. 3.1.3 vorstehend) folgende, kumulativ geltende Voraussetzungen erfüllt:
+a) Die Vollzugskostenbeiträge gemäss Art. 22 GAV sind ordnungsgemäss bezahlt.
+b) Sämtliche Kontrollverfahren sind abgeschlossen.
+3.7 Sanktionen bei Nichtleistung der Kaution
+Leistet ein Arbeitgeber trotz erfolgter Mahnung die Kaution nicht, so
+stellt dies einen schwerwiegenden Verstoss gegen den GAV dar, welcher
+auch mit einer Konventionalstrafe und der Auferlegung der Verfahrenskosten geahndet wird.
+3.8 Kautionsbewirtschaftung
+Die PK kann die Bewirtschaftung der Kaution teilweise oder vollumfänglich delegieren.
+3.9 Gerichtsstand
+Im Streitfall sind die ordentlichen Gerichte am Sitz der PK in Basel
+zuständig. Es kommt ausschliesslich Schweizerisches Recht zur Anwendung.
+
+4
