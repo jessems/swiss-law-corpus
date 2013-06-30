@@ -4,8 +4,8 @@ sr: "916.404.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/775"
 title: "Verordnung vom 26. Oktober 2011 über die Tierverkehrsdatenbank (TVD-Verordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.404.1
 
 (TVD-Verordnung)
-vom 26. Oktober 2011 (Stand am 1. Januar 2013)
+vom 26. Oktober 2011 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15a Absatz 4, 16 und 53 Absatz 1
@@ -141,13 +141,29 @@ f.
 
 bei Equiden: Name und Adresse der aktuellen Eigentümerin oder des aktuellen Eigentümers.
 
-2 Das Tierdetail umfasst die folgenden Daten eines einzelnen Tiers:
+1bis Die Vollständigkeit und Fehlerlosigkeit der Tiergeschichte eines Tiers der Rin-
+
+dergattung wird mit dem Tiergeschichtenstatus angezeigt. Ist die Tiergeschichte
+vollständig und fehlerlos, so hat sie den Status «OK». Ist sie unvollständig oder
+fehlerhaft, so hat sie den Status «fehlerhaft». Stehen Meldungen innerhalb der
 
 3
 4
 5
 
 2
+
+SR 916.401
+Richtlinien der Universal Equine Life Number: www.ueln.net
+www.agate.ch
+
+TVD-Verordnung
+
+916.404.1
+
+Meldefrist und der entsprechenden Versandzeit aus, so hat die Tiergeschichte den
+Status «provisorisch OK».6
+2 Das Tierdetail umfasst die folgenden Daten eines einzelnen Tiers:
 
 a.
 
@@ -160,13 +176,6 @@ Identifikationsnummer des Mutter- und des Vatertiers;
 c.
 
 Mehrlingsgeburten;
-SR 916.401
-Richtlinien der Universal Equine Life Number: www.ueln.net
-www.agate.ch
-
-TVD-Verordnung
-
-916.404.1
 
 d.
 
@@ -176,7 +185,7 @@ e.
 
 bei Equiden: Mikrochipnummer, rudimentäres verbales Signalement sowie
 Verwendungszweck nach Artikel 15 der Tierarzneimittelverordnung vom
-18. August 20046.
+18. August 20047.
 
 2. Abschnitt: Inhalt der Datenbank und Meldepflichten
 Art. 4
@@ -186,8 +195,8 @@ Von den Kantonen zu meldende Daten
 1 Die Kantone melden die folgenden Daten und ihre Änderungen dem Bundesamt
 
 für Landwirtschaft (BLW):
-a.7 kantonale Identifikationsnummer der Tierhaltungen mit Klauentieren nach
-Artikel 7 Absatz 2 TSV8 und der Tierhaltungen mit Equiden nach Artikel 18a Absatz 4 TSV;
+a.8 kantonale Identifikationsnummer der Tierhaltungen mit Klauentieren nach
+Artikel 7 Absatz 2 TSV9 und der Tierhaltungen mit Equiden nach Artikel 18a Absatz 4 TSV;
 b.
 
 Name, Adresse und kantonale Identifikationsnummer der Tierhalterin oder
@@ -208,7 +217,7 @@ gehaltene Klauentiergattungen und Equiden;
 f.
 
 Gemeindenummer nach Artikel 19 Absatz 1 Buchstabe a der Verordnung
-vom 21. Mai 20089 über die geografischen Namen;
+vom 21. Mai 200810 über die geografischen Namen;
 
 g.
 
@@ -217,9 +226,29 @@ bei Tieren der Schweinegattung: Haltungsform (ohne Auslauf, planbefestigter Ausl
 2 Das BLW übermittelt die Daten nach Absatz 1 der Betreiberin.
 3 Die Kantone melden die folgenden Daten und ihre Änderungen der Betreiberin:
 
+6
+7
+8
+9
+10
+
+Eingefügt durch Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1753).
+SR 812.212.27
+Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6859).
+SR 916.401
+SR 510.625
+
+3
+
+916.404.1
+
+Landwirtschaft
+
 a.
 
-Ergebnisse der Schlachttier- und Fleischuntersuchung nach Artikel 60 Absatz 2 der Verordnung vom 23. November 200510 über das Schlachten und
+Ergebnisse der Schlachttier- und Fleischuntersuchung nach Artikel 60 Absatz 2 der Verordnung vom 23. November 200511 über das Schlachten und
 die Fleischkontrolle;
 
 b.
@@ -229,26 +258,7 @@ bei Tieren der Rindergattung und Tierhaltungen mit solchen Tieren: BVDStatus der
 4 Die Daten nach Absatz 3 Buchstabe b sind innert einer Woche nach Vorliegen der
 
 Laborergebnisse zu melden.
-
-6
-7
-8
-9
-10
-
-SR 812.212.27
-Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6859).
-SR 916.401
-SR 510.625
-SR 817.190
-
-3
-
-916.404.1
 Art. 5
-
-Landwirtschaft
 
 Daten zu Tieren der Rindergattung
 
@@ -299,6 +309,11 @@ Daten zu Tieren der Ziegen- und der Schafgattung
 
 Für Tierhaltungen mit Tieren der Ziegen- oder der Schafgattung müssen die Tierhalterinnen und Tierhalter der Betreiberin die folgenden Daten und ihre Änderungen
 melden:
+
+11
+
+4
+
 a.
 
 Telefonnummer und Korrespondenzsprache;
@@ -307,7 +322,13 @@ b.
 
 Post- oder Bankverbindung.
 
+SR 817.190
+
+TVD-Verordnung
+
 Art. 8
+
+916.404.1
 
 Daten zu Equiden
 
@@ -320,24 +341,10 @@ die Eigentümerin oder der Eigentümer eines Equiden;
 
 b.
 
-die Person, die den Equiden nach Artikel 15a Absatz 2 TSV11 kennzeichnet;
+die Person, die den Equiden nach Artikel 15a Absatz 2 TSV12 kennzeichnet;
 
-c.12 die Person, die den Equiden identifiziert (Art. 15b Abs. 1bis oder 15f Abs. 1
+c.13 die Person, die den Equiden identifiziert (Art. 15b Abs. 1bis oder 15f Abs. 1
 TSV).
-
-11
-12
-
-4
-
-SR 916.401
-Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6859).
-
-TVD-Verordnung
-
-916.404.1
-
 2 Für Equiden müssen die Eigentümerinnen und Eigentümer der Betreiberin die
 Daten nach Anhang 1 Ziffer 3 Buchstaben a–g melden.
 3 Bei einem Eigentümerwechsel muss die bisherige Eigentümerin oder der bisherige
@@ -357,7 +364,7 @@ vornimmt, der Betreiberin die Daten nach Anhang 1 Ziffer 3 Buchstabe l melden.
 7 Bei
 
 der Ausstellung des Equidenpasses muss die passausstellende Stelle der
-Betreiberin die Daten nach Anhang 1 Ziffer 3 Buchstabe m melden.13
+Betreiberin die Daten nach Anhang 1 Ziffer 3 Buchstabe m melden.14
 
 Art. 9
 
@@ -375,42 +382,41 @@ melden. Dazu muss sie ihm die Agate-Nummern der beauftragten Personen melden.
 Adresse, ihre E-Mail-Adresse, ihre Telefonnummer und ihre Korrespondenzsprache
 sowie Änderungen dieser Daten melden.
 
+12
+13
+14
+
+SR 916.401
+Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6859).
+Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6859).
+
+5
+
+916.404.1
 Art. 10
+
+Landwirtschaft
 
 Daten zu Tieren der Rindergattung zum Vollzug
 der Landwirtschaftsgesetzgebung
 
 Die Betreiberin muss aus den Daten nach Artikel 5 jährlich die folgenden Daten
 berechnen oder ermitteln und in der Datenbank speichern:
-
-13
-14
-15
-
 a.
 
-der nach Artikel 29 der Direktzahlungsverordnung vom 7. Dezember 199814
+der nach Artikel 29 der Direktzahlungsverordnung vom 7. Dezember 199815
 berechnete massgebende Bestand an Tieren der Rindergattung und an Wasserbüffeln pro Tierhaltung mit Auflistung aller Einzeltiere;
 
 b.
 
-die Bestände an Tieren der Rindergattung und an Wasserbüffeln nach Tierkategorien pro Tierhaltung am Stichtag nach Artikel 5 Absatz 1 der Landwirtschaftlichen Datenverordnung vom 7. Dezember 199815;
-
-Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6859).
-SR 910.13
-SR 919.117.71
-
-5
-
-916.404.1
-
-Landwirtschaft
+die Bestände an Tieren der Rindergattung und an Wasserbüffeln nach Tierkategorien pro Tierhaltung am Stichtag nach Artikel 5 Absatz 1 der Landwirtschaftlichen Datenverordnung vom 7. Dezember 199816;
 
 c.
 
 die Bestände an Tieren der Rindergattung und an Wasserbüffeln nach Tierkategorien pro Tierhaltung auf Sömmerungs-, Gemeinschaftsweide- und
-Hirtenbetrieben nach Artikel 24 Absatz 3 der Sömmerungsbeitragsverordnung vom 14. November 200716;
+Hirtenbetrieben nach Artikel 24 Absatz 3 der Sömmerungsbeitragsverordnung vom 14. November 200717;
 
 d.
 
@@ -432,7 +438,7 @@ Jahres bei der Betreiberin mit schriftlicher Begründung beantragen.
 3 Den Gesuchen zur Berichtigung von Daten nach Anhang 1 Ziffer 1 Buchsta-
 
 ben c–e und Ziffer 2 Buchstaben b und c sind die Begleitdokumente nach Artikel 12
-TSV17 beizulegen.
+TSV18 beizulegen.
 
 3. Abschnitt: Zugriffsberechtigungen
 Art. 12
@@ -440,6 +446,13 @@ Art. 12
 Allgemeine Berechtigung
 
 1 Jede Person kann Einsicht nehmen in die Daten zu ihrer eigenen Person sowie in:
+
+15
+16
+17
+18
+
+6
 
 a.
 
@@ -449,15 +462,27 @@ b.
 
 das Tierdetail eines einzelnen Tiers;
 
-c.
+SR 910.13
+SR 919.117.71
+SR 910.133
+SR 916.401
 
-bei Tieren der Rindergattung: den BVD-Status eines einzelnen Tiers;
+TVD-Verordnung
 
+916.404.1
+
+c.19 bei Tieren der Rindergattung: den BVD-Status, den Tiergeschichtenstatus
+und das Geburtsdatum eines einzelnen Tiers;
 d.
 
 bei Tierhaltungen mit Tieren der Rindergattung: den BVD-Status einer Tierhaltung.
 
-2 Je Person und Tag sind bis zu 30 Abfragen zulässig; diese sind kostenlos.
+2 Je Person und Tag sind bis zu 30 Abfragen nach Absatz 1 Buchstaben a, b und d
+
+möglich; diese sind kostenlos.20
+2bis Abfragen nach Absatz 1 Buchstabe c sind unbeschränkt möglich und kosten-
+
+los.21
 3 Die TVD-Nummer der Tierhaltung oder die Identifikationsnummer des Tiers dient
 
 als Schlüssel für die Einsichtnahme in die Daten. Die Anwenderin oder der Anwender beschafft die Schlüssel selber.
@@ -468,18 +493,6 @@ Amtsstellen
 1 Das BLW kann die Daten nach den Artikeln 4–8 bearbeiten. Es hat Einsicht in die
 
 Daten nach den Artikeln 9 und 10.
-16
-17
-
-6
-
-SR 910.133
-SR 916.401
-
-TVD-Verordnung
-
-916.404.1
-
 2 Die Bundesämter für Veterinärwesen, für Statistik, für Gesundheit und für wirt-
 
 schaftliche Landesversorgung sowie das Eidgenössische Büro für Konsumentenfragen, die Eidgenössische Zollverwaltung und das Schweizerische Heilmittelinstitut
@@ -489,7 +502,7 @@ benötigen, bei der Betreiberin beschaffen und verwenden.
 
 sie für den Vollzug der Tierseuchen-, Tierschutz-, Lebensmittel-, Heilmittel- und
 Landwirtschaftsgesetzgebung benötigen, bei der Betreiberin beschaffen und verwenden.
-4 Das Bearbeiten der Daten ist für die Amtsstellen kostenlos.18
+4 Das Bearbeiten der Daten ist für die Amtsstellen kostenlos.22
 
 Art. 14
 
@@ -499,6 +512,12 @@ sowie Tiergesundheitsdienste
 1 Die Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste
 
 können folgende Daten ihrer Mitglieder bei der Betreiberin beschaffen und verwenden:
+
+19
+20
+21
+22
+
 a.
 
 TVD-Nummer, Standortadresse und Koordinaten von Tierhaltungen, Gemeindenummer sowie Auflistung des Tierbestands;
@@ -506,6 +525,21 @@ TVD-Nummer, Standortadresse und Koordinaten von Tierhaltungen, Gemeindenummer so
 b.
 
 Name und Adresse von Tierhalterinnen und Tierhaltern;
+
+Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1753).
+Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1753).
+Eingefügt durch Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1753).
+Eingefügt durch Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6859).
+
+7
+
+916.404.1
+
+Landwirtschaft
 
 c.
 
@@ -539,23 +573,12 @@ gegeben haben.
 
 können die übrigen Daten nach den Artikeln 4–8 ihrer Mitglieder bei der Betreiberin
 beschaffen und verwenden, sofern diese das nicht schriftlich verboten haben.
-
-18
-
-Eingefügt durch Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6859).
-
-7
-
-916.404.1
 Art. 15
-
-Landwirtschaft
 
 Vom BLW für die Ausstellung von Equidenpässen
 anerkannte Stellen
 
-Vom BLW für die Ausstellung von Equidenpässen anerkannte Stellen nach Artikel 15dbis TSV19 können die Daten nach Anhang 1 Ziffer 3 Buchstaben a, c, f–i, k
+Vom BLW für die Ausstellung von Equidenpässen anerkannte Stellen nach Artikel 15dbis TSV23 können die Daten nach Anhang 1 Ziffer 3 Buchstaben a, c, f–i, k
 und l bei der Betreiberin beschaffen und verwenden.
 Art. 16
 
@@ -565,6 +588,11 @@ Einsichtsberechtigte Personen
 
 und Tierhalter können unbeschränkt und ohne Kostenfolge in
 folgende Daten Einsicht nehmen, sie bei der Betreiberin beschaffen und verwenden:
+
+23
+
+8
+
 a.
 
 Daten über die eigene Tierhaltung;
@@ -582,6 +610,12 @@ befunden haben:
 2. Tierdetail,
 3. bei Tieren der Rindergattung: BVD-Status,
 4. bei Tieren der Rindergattung: Ergebnisse bei der neutralen Qualitätseinstufung.
+
+SR 916.401
+
+TVD-Verordnung
+
+916.404.1
 
 2 Eigentümerinnen und Eigentümer von Equiden können unbeschränkt und ohne
 
@@ -612,18 +646,8 @@ nehmen, sie bei der Betreiberin beschaffen und verwenden wie die Personen nach
 Artikel 16.
 2 Für die Einsichtnahme und die Datenbeschaffung werden die Gebühren nach den
 
-Ansätzen im Anhang Ziffer 8 der Verordnung vom 16. Juni 200620 über die Gebühren für den Tierverkehr erhoben.
-19
-
-8
-
-SR 916.401
-
-TVD-Verordnung
-
+Ansätzen im Anhang Ziffer 8 der Verordnung vom 16. Juni 200624 über die Gebühren für den Tierverkehr erhoben.
 Art. 18
-
-916.404.1
 
 Einsichtnahme für Zuchtzwecke oder wissenschaftliche
 Untersuchungszwecke
@@ -643,7 +667,16 @@ Organisationen und Unternehmen der Vieh-, Equiden- und Fleischwirtschaft sowie
 von ihren Hauptlieferanten.
 2 Die Betreiberin untersteht der Aufsicht des BLW.
 
+24
+
+SR 916.404.2
+
+9
+
+916.404.1
 Art. 20
+
+Landwirtschaft
 
 Aufgaben der Betreiberin
 
@@ -663,26 +696,16 @@ Auskunftserteilung über den Tierverkehr, zur Datenkorrektur und zur Beratung.
 
 Dabei sind die Daten so darzustellen, dass keine Rückschlüsse auf einzelne Tierhaltungen, Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste
 möglich sind. Entsprechende Publikationen müssen allgemein zugänglich sein.
+6 Sie aktualisiert nach jeder Meldung zu einem Tier der Rindergattung dessen Tier-
+
+geschichtenstatus.25
 Art. 21
 
 Aufgaben der Betreiberin zum Vollzug
 der Landwirtschaftsgesetzgebung
 
 1 Die Betreiberin stellt den Tierhalterinnen und Tierhaltern jeweils am 20. Mai auf
-elektronischem Weg ein Verzeichnis ihrer Tiere der Rindergattung und ihrer Wasserbüffel mitsamt den Angaben nach Artikel 10 Buchstaben a und b und den Angaben zur Nutzungsart nach Absatz 3 zur Verfügung.21
-20
-21
-
-SR 916.404.2
-Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6859).
-
-9
-
-916.404.1
-
-Landwirtschaft
-
+elektronischem Weg ein Verzeichnis ihrer Tiere der Rindergattung und ihrer Wasserbüffel mitsamt den Angaben nach Artikel 10 Buchstaben a und b und den Angaben zur Nutzungsart nach Absatz 3 zur Verfügung.26
 2 Sie stellt den zuständigen kantonalen Stellen, dem BLW und dem Bundesamt für
 
 Statistik die Daten nach Artikel 10 gemäss den Vorgaben des BLW zur Verfügung.
@@ -701,14 +724,29 @@ beim Zugang aufgrund der bisherigen Nutzungsart des Tiers.
 
 Absatz 3 ein Instrument zur Verfügung, mit dem sie für einen wählbaren Zeitraum
 von maximal einem Jahr den Bestand an Tieren der Rindergattung und an Wasserbüffeln in Grossvieheinheiten berechnen können.
+
+25
+26
+
+10
+
+Eingefügt durch Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1753).
+Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6859).
+
+TVD-Verordnung
+
 Art. 22
+
+916.404.1
 
 Aufgaben der Betreiberin im Bereich Equiden
 
 1 Die Betreiberin teilt jedem Equiden die UELN aufgrund der Geburtsmeldung zu.
 
-Ausnahmen für im Ausland anerkannte Organisationen sind in Artikel 15f TSV22
-geregelt.23
+Ausnahmen für im Ausland anerkannte Organisationen sind in Artikel 15f TSV27
+geregelt.28
 2 Die Betreiberin stellt der Eigentümerin oder dem Eigentümer und der Tierhalterin
 
 oder dem Tierhalter im Anschluss an die Geburtsmeldung eine Aufnahmebestätigung mit folgenden Angaben zu:
@@ -729,9 +767,9 @@ Passausstellung (Art. 15c Abs. 1 TSV);
 d.
 
 einem Abschnitt zur Erfüllung der Mitteilungspflicht bei Halterwechsel nach
-Artikel 23 der Tierarzneimittelverordnung vom 18. August 200424 und der
+Artikel 23 der Tierarzneimittelverordnung vom 18. August 200429 und der
 Gesundheitsmeldung nach Artikel 24 der Verordnung vom 23. November
-200525 über das Schlachten und die Fleischkontrolle.
+200530 über das Schlachten und die Fleischkontrolle.
 
 Art. 23
 
@@ -748,23 +786,6 @@ Art. 24
 Archivierung der Daten
 
 1 Die Daten sind von der Betreiberin während 18 Jahren zu archivieren.
-22
-23
-24
-25
-
-10
-
-SR 916.401
-Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6859).
-SR 812.212.27
-SR 817.190
-
-TVD-Verordnung
-
-916.404.1
-
 2 Sobald die Betreiberin keine Vollzugsaufgaben des Bundes mehr erfüllt, sind die
 
 Daten dem Bundesarchiv anzubieten.
@@ -780,12 +801,29 @@ Aufgaben der Betreiberin ausserhalb des Datenbankbetriebs
 1 Die Betreiberin nimmt die Bestellungen von Ohrmarken entgegen und beliefert die
 
 Tierhalterinnen und Tierhalter mit Ohrmarken.
+27
+28
+29
+30
+
+SR 916.401
+Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6859).
+SR 812.212.27
+SR 817.190
+
+11
+
+916.404.1
+
+Landwirtschaft
+
 2 Sie bereitet Tierpässe für Tiere der Rindergattung vor, die für die Ausfuhr be-
 
 stimmt sind.
 3 Sie bereitet Equidenpässe vor oder stellt die dazu nötigen Daten den passausstel-
 
-lenden Stellen nach Artikel 15dbis TSV26 zur Verfügung.
+lenden Stellen nach Artikel 15dbis TSV31 zur Verfügung.
 4 Beim Wechsel des Verwendungszwecks eines Equiden von Nutztier zu Heimtier
 
 stellt sie der Eigentümerin oder dem Eigentümer den entsprechenden Kleber für den
@@ -829,16 +867,6 @@ zur Genehmigung vorzulegen.
 
 nach den Artikeln 4–10 getrennt bearbeitet werden.
 
-26
-
-SR 916.401
-
-11
-
-916.404.1
-
-Landwirtschaft
-
 6. Abschnitt: Schlussbestimmungen
 Art. 27
 
@@ -849,11 +877,25 @@ Vollzug
 3 Das Bundesamt für Veterinärwesen legt die Art der Kontrollen bei den Tierhaltungen durch die Vollzugsorgane der Tierseuchengesetzgebung fest.
 4 Die Kontrollfrequenz, die Koordination der Kontrollen sowie die Erfassung der
 
-Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom 26. Oktober 201127.
+Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom 26. Oktober 201132.
 5 Die Kantone können zur Kontrolle Stellen beiziehen, die nach der europäischen
 
-Norm ISO/IEC 1702028 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199629 akkreditiert sind.
+Norm ISO/IEC 1702033 «Allgemeine Kriterien für den Betrieb verschiedener Typen
+31
+32
+33
+
+12
+
+SR 916.401
+SR 910.15
+Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur (www.snv.ch) bezogen werden.
+
+TVD-Verordnung
+
+916.404.1
+
+von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199634 akkreditiert sind.
 Art. 28
 
 Aufhebung und Änderung bisherigen Rechts
@@ -871,14 +913,6 @@ sie oder er sich nach Artikel 8 Absatz 1 bei der Betreiberin registrieren lassen
 
 registriert sind, muss die Eigentümerin oder der Eigentümer der Betreiberin bis zum
 31. Dezember 2012 folgende Daten melden:
-
-27
-28
-29
-30
-
-12
-
 a.
 
 die Agate-Nummer der Eigentümerin oder des Eigentümers;
@@ -909,14 +943,7 @@ die Rasse und Farbe sowie das Geschlecht des Tiers;
 
 h.
 
-den Verwendungszweck (Nutztier, Heimtier) nach Artikel 3 der Tierarzneimittelverordnung vom 18. August 200430;
-
-SR 910.15
-Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur (www.snv.ch) bezogen werden.
-SR 946.512
-SR 812.212.27
-
-TVD-Verordnung
+den Verwendungszweck (Nutztier, Heimtier) nach Artikel 3 der Tierarzneimittelverordnung vom 18. August 200435;
 
 i.
 
@@ -925,8 +952,6 @@ die Art (Pferd, Esel, Maultier, Maulesel);
 j.
 
 ob für den Equiden bereits ein Equidenpass ausgestellt wurde.
-
-916.404.1
 
 3 Muss ein Ereignis nach Anhang 1 Ziffer 3 gemeldet werden, so ist dieser Equide
 
@@ -937,20 +962,26 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
+34
+35
+
+SR 946.512
+SR 812.212.27
+
 13
 
 916.404.1
 
 Landwirtschaft
 
-Anhang 131
+Anhang 136
 (Art. 5, 6, 8, 9, 11, 14, 15, 22 und 29)
 
 Der Betreiberin zu meldende Daten
 1. Daten zu Tieren der Rindergattung
 Zu Tieren der Rindergattung sind folgende Daten zu melden:
 
-31
+36
 
 14
 
@@ -1009,7 +1040,7 @@ bei der Schlachtung eines Tiers:
 4. das Schlachtdatum,
 5. das Datum der Meldung,
 6. das Ergebnis der neutralen Qualitätseinstufung nach Artikel 3 Absatz 1
-der Schlachtviehverordnung vom 26. November 200332;
+der Schlachtviehverordnung vom 26. November 200337;
 
 f.
 
@@ -1043,7 +1074,7 @@ bei der Änderung der Nutzungsart eines Muttertiers:
 Zu Tieren der Schweinegattung sind folgende Daten zu melden:
 a.
 
-32
+37
 
 bei der Einfuhr von Tieren:
 1. das Herkunftsland und die Identifikationsnummer der Tierhaltung im
@@ -1124,12 +1155,12 @@ die Rasse und Farbe sowie das Geschlecht des Tiers gemäss Equidenpass,
 7. eine allfällige Kastration gemäss Equidenpass,
 8. das Einfuhrdatum,
 9. den Verwendungszweck nach Artikel 3 der Tierarzneimittelverordnung
-vom 18. August 200433:
+vom 18. August 200438:
 – Nutztier
 – Heimtier, gemäss Equidenpass,
 10. die Art (Pferd, Esel, Maultier, Maulesel);
 
-33
+38
 
 c.
 
@@ -1238,13 +1269,13 @@ Anhang 2
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 23. November 200534 über die Tierverkehr-Datenbank (TVDVerordnung) wird aufgehoben.
+Die Verordnung vom 23. November 200539 über die Tierverkehr-Datenbank (TVDVerordnung) wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…35
+…40
 
-34
-35
+39
+40
 
 [AS 2005 5573, 2007 4477 Ziff. IV 75 4659 6167 Anhang Ziff. 3, 2008 2275 Ziff. II 2
 3579 5879, 2009 4255 Anhang Ziff. I, 2010 2531]
