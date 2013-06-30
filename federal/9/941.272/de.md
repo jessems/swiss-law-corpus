@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Verordnung vom 21. November 2012 über das Eidgenössische Institut für Metrologie (EIMV)"
 short: "EIMV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 941.272
 
 (EIMV)
-vom 21. November 2012 (Stand am 1. Januar 2013)
+vom 21. November 2012 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 3 Absätze 4 und 5, 4 Absatz 2, 7, 9 Absatz 2
@@ -177,6 +177,13 @@ Arbeitsverhältnisses mit dem METAS bei einem Arbeitgeber nach Artikel 3 BPG
 angestellt, so muss die Entschädigung entsprechend der in dieses Jahr fallenden
 Anzahl Anstellungsmonate beim neuen Arbeitgeber dem METAS anteilsmässig
 zurückerstattet werden.
+Art. 6a6
+
+Befristete Arbeitsverhältnisse
+
+Mit Mitarbeitenden in Projekten, die mit zeitlich befristeten Mitteln finanziert
+werden, darf ein befristetes Arbeitsverhältnis für eine Vertragsdauer von längstens
+fünf Jahren geschlossen werden.
 Art. 7
 
 Änderung bisherigen Rechts
@@ -195,8 +202,11 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 5
+6
 
 SR 172.220.1
+Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 2143).
 
 3
 
@@ -209,9 +219,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…6
+…7
 
-6
+7
 
 4
 
