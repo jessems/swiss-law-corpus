@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.122"
 title: "Verordnung über das Staatsexamen für den Dienst in der evangelisch-reformierten Landeskirche des Kantons Bern"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118105/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/118108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21457"
 format: "pdf"
 ---
@@ -85,20 +85,21 @@ La formation pratique des pasteurs et des pasteures comprend le stage ainsi que 
 pratique.
 Art. 6
 Durée du stage
-1 Le stage dure douze mois et doit être effectué dans une paroisse réformée évangélique de l’Union
+1 Le stage dure douze mois et doit être effectué dans une paroisse réformée évangélique de l'Union
 
 synodale évangélique réformée de Berne, du Jura et de Soleure.
-2 Il doit être effectué à temps complet, conformément aux dispositions de l’ordonnance du 7 juin 1995 sur
+2 Il doit être effectué à temps complet, conformément aux dispositions de l'ordonnance du 24 avril 2013
 
-les rapports de service des stagiaires de l’Eglise réformée évangélique [RSB 414.312].
-3 Dans des cas particuliers, l’organe compétent pour les stages de l’Eglise nationale réformée
+sur les rapports de travail des stagiaires de l'Eglise réformée évangélique et de l'Eglise catholique
+chrétienne [RSB 414.312]. [Teneur du 24. 4. 2013]
+3 Dans des cas particuliers, l'organe compétent pour les stages de l'Eglise nationale réformée
 
-évangélique peut admettre une réglementation dérogatoire avec l’accord du délégué ou de la déléguée
+évangélique peut admettre une réglementation dérogatoire avec l'accord du délégué ou de la déléguée
 aux affaires ecclésiastiques.
-4 Les interruptions de stage de plus de cinq semaines au total pour cause de grossesse, de service
+4 Les interruptions de stage de plus de deux semaines au total pour cause de congé de maternité, de
 
-militaire, de protection civile ou de service civil, de vacances, de maladie ou pour d’autres motifs ne sont
-pas prises en compte dans la durée prescrite aux alinéas 1 et 2.
+service militaire, de service civil, de service dans la protection civile, de maladie ou pour d'autres motifs ne
+sont pas prises en compte dans la durée prescrite aux alinéas 1 et 2. [Teneur du 24. 4. 2013]
 Art. 7
 Autres dispositions concernant le stage
 L’Eglise nationale réformée évangélique du canton de Berne réglemente les conditions d’admission au
@@ -215,7 +216,6 @@ Art. 14
 de la nouvelle catéchèse. La leçon d’examen consiste en une partie d’une séquence d’enseignement
 choisie par le candidat ou la candidate en accord avec le pasteur maître de stage ou la pasteure maîtresse
 de stage. Un texte biblique doit être incorporé dans le processus d’enseignement.
-
 2 Le candidat ou la candidate remet aux experts ou expertes, au moins une semaine avant la leçon
 
 d’examen, un plan détaillé de la leçon, avec un commentaire didactique et une esquisse de la séquence
@@ -306,7 +306,6 @@ moyens non autorisés, est considéré comme ayant échoué à l’examen d’Et
 2 Les personnes chargées de surveiller les examens signalent les irrégularités au président ou à la
 
 présidente de la commission d’examen. Ce dernier ou cette dernière statue sur l’exclusion du candidat ou
-
 de la candidate pour le reste des examens.
 Art. 20
 Possibilité de repasser l’examen et interruption de l’examen
@@ -362,11 +361,11 @@ des titres obtenus en dehors du canton de Berne en vue de l'admission dans le cl
 attestations et d'autres documents de ce type qui ne sont pas compris dans l'émolument d'examen.
 8. Voies de droit
 Art. 24
+
 1 Les décisions de la commission d’examen ainsi que les décisions de son président ou de sa présidente
 
 sont susceptibles de recours auprès de la Direction de la justice, des affaires communales et des affaires
 ecclésiastiques.
-
 2 Un recours formé contre le résultat d’un examen ne peut invoquer qu’une violation du droit.
 3 Pour le surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
 
@@ -392,7 +391,14 @@ le chancelier: Nuspliger
 Appendice
 9.9.2009 O
 ROB 09–103; en vigueur dès le 1. 1. 2010
-Modification
+Modifications
 9.11.2011 O
 ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O sur les émoluments; OEmo);
 en vigueur dès le 1. 1. 2012
+24.4.2013 O
+ROB 13–39 (II.); O sur les examens des candidats et candidates au ministère de l'Eglise nationale
+catholique chrétienne du canton de Berne; en vigueur dès le 1. 7. 2013
+24.4.2013 O
+ROB 13–40 (art. 10); O sur les rapports de travail des stagiaires de l'Eglise réformée évangélique et de
+l'Eglise catholique chrétienne (O sur les rapports de travail des stagiaires au sein de l'Eglise, ORSE); en
+vigueur dès le 1. 7. 2013
