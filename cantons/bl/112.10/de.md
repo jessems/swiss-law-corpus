@@ -1,150 +1,135 @@
 ---
 jurisdiction: "BL"
 number: "112.10"
-title: "Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer"
+title: "Verordnung zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/13441/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/13452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3258"
 format: "pdf"
 ---
 
-1
-
 112.10
 
+1
+
 Verordnung
-zum Bundesgesetz über Ausländerinnen und Ausländer1
-Vom 12. Dezember 2000
+zum Bundesgesetz über die Ausländerinnen und
+Ausländer
+Vom 14. Mai 2013 (Stand 1. Juli 2013)
 
-GS 33.1458
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf Artikel 98 Absatz 3 des Bundesgesetzes vom 16. Dezember 20052 über die Ausländerinnen
-und Ausländer, Artikel 88 Absatz 1 der Verordnung vom 24. Oktober 2007 3 über
-Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) sowie § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 4 , beschliesst:5
-
-I.
-
-Zuständigkeit und Organisation
-
-§ 16
-Amt für Migration
-Das Amt für Migration regelt die Anwesenheit der Ausländerinnen und Ausländer, sofern keine andere Behörde zuständig ist.
-2
-Es erstattet die dem Kanton gemäss Verordnung des Bundesrates vom 23.
-November 1994 7 über das Zentrale Ausländerregister (ZAR-Verordnung) übertragenen Meldungen der Angaben über den Status der Anwesenheit und die
-Berufsverhältnisse der Ausländerinnen und Ausländer.
-
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf Art. 98 Absatz 3 des Bundesgesetzes vom 16. Dezember 20051)
+über die Ausländerinnen und Ausländer, Art. 88 Absatz 1 der Verordnung vom
+24. Oktober 20072) über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)
+sowie § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19843),
+beschliesst:
+§ 1
+Kantonale Zuständigkeiten
 1
-
-§2
-Kantonales Amt für Industrie, Gewerbe und Arbeit
-Das Kantonale Amt für Industrie, Gewerbe und Arbeit (KIGA) ist Arbeitsmarktbehörde im Sinne des Bundesgesetzes.
-§3
-Gemeinde
-Die Gemeinde führt die Einwohnerkontrolle über die in ihrem Gebiet wohnenden Ausländerinnen und Ausländer.
-2
-Sie erstattet:
-
+Für den Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer4) und dessen Ausführungsverordnungen sind zuständig:
+a.
+das Amt für Migration als kantonale Ausländerbehörde;
+b.
+das Kantonale Amt für Industrie, Gewerbe und Arbeit (KIGA) als kantonale Arbeitsmarktbehörde.
+§ 2
+Meldewesen der Gemeinden
 1
-
+Das Meldewesen zwischen dem Bund, dem Kanton und den Gemeinden
+richtet sich nach der Verordnung vom 12. April 20065) des Bundesrats über das
+Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) und den gestützt
+darauf erlassenen Wegleitungen des Bundesamts für Migration.
+§ 3
+Aufhebung bisherigen Rechts
 1
-2
-3
-4
-5
-6
-7
+Die Verordnung vom 12. Dezember 2000 6) zum Bundesgesetz über die Ausländerinnen und Ausländer wird aufgehoben.
 
-Fassung vom 15. Januar 2013 (wg. GS 38.12), in Kraft seit 1. März 2013.
+1)
+2)
+3)
+4)
+5)
+6)
+
 SR 142.20
 SR 142.201
 GS 29.276, SGS 100
-Fassung vom 15. Januar 2013 (wg. GS 38.12), in Kraft seit 1. März 2013.
-Fassung vom 3. Juni 2003 (GS 34.1072), rückwirkend in Kraft seit 1. Juni 2003.
-SR 142.215
+SR 142.20
+SR 142.513
+GS 33.1458, SGS 112.10
 
-91 - 1.9.2013
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0125
 
 2
 
 112.10
 
-a.
-
-die ihr gemäss Verordnung des Bundesrates vom 23. November 1994 1 über
-das Zentrale Ausländerregister (ZAR-Verordnung) übertragene Meldung der
-Angaben über die W ohnverhältnisse und die Identität der Ausländerinnen
-und Ausländer;
-die ihr gemäss Verordnung des Bundesrates vom 20. Januar 1971 2 über die
-Meldung wegziehender Ausländer übertragene Meldung der Angaben über
-die W egzüge der Ausländerinnen und Ausländer. Die Register sind dabei zu
-bereinigen.
-
-b.
-
-3
-
-Das Amt für Migration erlässt die erforderlichen W eisungen.3
-
-§§ 4 – 104
-
-VI.
-
-Schlussbestimmungen
-
-§ 11
-Aufhebung bisherigen Rechts
-Die Verordnung vom 1. März 19885 zum Bundesgesetz über Aufenthalt und
-Niederlassung der Ausländer wird aufgehoben.
-§ 12
+§ 4
 Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2001 in Kraft.
-
 1
-2
+Diese Verordnung tritt am 1. Juli 2013 in Kraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0125
+
+112.10
+
 3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+14.05.2013
+
+01.07.2013
+
+Erlass
+
+Erstfassung
+
+GS 38.0125
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0125
+
+112.10
+
 4
-5
 
-SR 142.215
-SR 142.212
-Fassung vom 3. Juni 2003 (GS 34.1072), rückwirkend in Kraft seit 1. Juni 2003.
-Aufgehoben am 15. Januar 2013 (wg. GS 38.12), mit Wirkung ab 1. März 2013.
-GS 29.577, SGS 112.10
+Änderungstabelle - Nach Artikel
+Element
 
-3
+Beschluss
 
-112.10
+Inkraft seit
 
-Vademekum
-Erlasstitel
+Wirkung
 
-Verordnung
-zum Bundesgesetz über Ausländerinnen und Ausländer
+Publiziert mit
 
-SGS-Nr.
+Erlass
 
-112.10
+14.05.2013
 
-GS-Nr.
+01.07.2013
 
-33.1458
+Erstfassung
 
-Erlass-Datum
+GS 38.0125
 
-12. Dezember 2000
+* Änderungstabellen am Schluss des Erlasses
 
-In Kraft seit
-
-1. Januar 2001
-
-Inkrafttreten der
-letzten Änderung
-
-1. März 2013
-
-> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
-
-91 - 1.9.2013
+GS 38.0125
