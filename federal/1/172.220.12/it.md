@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordinanza del 19 dicembre 2003 sulla retribuzione e su altre condizioni contrattuali stipulate con i quadri superiori e gli organi direttivi di imprese e istituti della Confederazione (Ordinanza sulla retribuzione dei quadri)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla retribuzione e su altre condizioni contrattuali
 stipulate con i quadri superiori e gli organi direttivi
 di imprese e istituti della Confederazione
 (Ordinanza sulla retribuzione dei quadri)
-del 19 dicembre 2003 (Stato 1° gennaio 2013)
+del 19 dicembre 2003 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6a e 15 capoverso 6 della legge del 24 marzo 20001 sul personale
@@ -102,15 +102,12 @@ con importi paragonabili. Di seguito, per quadri superiori s’intendono ambedue
 2 La presente ordinanza si applica anche agli organi direttivi superiori responsabili
 
 della condotta strategica e della vigilanza aziendale.
+Art. 2a17
 
-Sezione 2: Prestazioni del datore di lavoro
-Art. 3
+Rappresentanza delle comunità linguistiche
 
-Retribuzione
-
-1 La retribuzione dei quadri superiori comprende lo stipendio lordo ai sensi del
-
-capoverso 2 e le prestazioni accessorie lorde ai sensi dell’articolo 5.
+Le imprese e gli istituti si adoperano affinché le comunità linguistiche siano rappresentate in seno ai loro organi direttivi superiori di cui all’articolo 2 capoverso 2 in
+modo corrispondente alla ripartizione delle lingue nazionali nella popolazione residente permanente della Svizzera.
 
 11
 12
@@ -118,6 +115,7 @@ capoverso 2 e le prestazioni accessorie lorde ai sensi dell’articolo 5.
 14
 15
 16
+17
 
 2
 
@@ -131,11 +129,21 @@ Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati
 in vigore dal 1° gen. 2009 (RU 2008 5363).
 Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6677).
 Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6677).
+Introdotto dal n. III 1 dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1515).
 
 Retribuzione dei quadri
 
 172.220.12
 
+Sezione 2: Prestazioni del datore di lavoro
+Art. 3
+
+Retribuzione
+
+1 La retribuzione dei quadri superiori comprende lo stipendio lordo ai sensi del
+
+capoverso 2 e le prestazioni accessorie lorde ai sensi dell’articolo 5.
 2 Lo stipendio è composto di:
 
 a.
@@ -196,6 +204,12 @@ Retribuzione e altre condizioni contrattuali
 
 Per fissare la retribuzione e definire le altre condizioni contrattuali le imprese e gli
 istituti tengono conto in particolare:
+3
+
+172.220.12
+
+Personale federale
+
 a.
 
 dei rischi aziendali;
@@ -203,12 +217,6 @@ dei rischi aziendali;
 b.
 
 delle dimensioni dell’azienda;
-
-3
-
-172.220.12
-
-Personale federale
 
 c.
 
@@ -231,12 +239,12 @@ Prestazioni alla previdenza professionale
 1 Per quanto concerne la previdenza professionale, viene assicurato secondo il pri-
 
 mato delle prestazioni l’importo limite superiore di cui all’articolo 8 capoverso 1
-della legge federale del 25 giugno 198217 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
+della legge federale del 25 giugno 198218 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
 2 Il datore di lavoro non si assume di regola prestazioni d’entrata o prestazioni sup-
 
 plementari di riscatto per la previdenza professionale. Se in singoli casi l’assunzione
 di prestazioni è necessaria, esso vi partecipa al massimo per la metà.
-3 L’articolo 7 della legge federale del 17 dicembre 199318 sul libero passaggio è in
+3 L’articolo 7 della legge federale del 17 dicembre 199319 sul libero passaggio è in
 
 ogni caso applicabile.
 Art. 10
@@ -257,14 +265,21 @@ Occupazioni accessorie
 
 1 Per occupazioni accessorie s’intendono in particolare:
 
-17
+a.
+
 18
+19
 
 4
 
-a.
-
 l’esercizio di un mandato politico;
+
+RS 831.40
+RS 831.42
+
+Retribuzione dei quadri
+
+172.220.12
 
 b.
 
@@ -274,13 +289,6 @@ pubblico o privato;
 c.
 
 l’esercizio di un’attività di consulenza.
-
-RS 831.40
-RS 831.42
-
-Retribuzione dei quadri
-
-172.220.12
 
 2 I membri dei quadri superiori comunicano all’autorità superiore la prevista assun-
 
@@ -324,20 +332,18 @@ le prestazioni sono suddivisi in stipendio, onorario, provvigioni e altre presta
 accessorie.
 3 Il DFF disciplina la struttura dei rapporti e ne coordina la presentazione.
 
+5
+
+172.220.12
 Art. 14
+
+Personale federale
 
 Pubblicazione
 
 1 Le aziende e gli istituti pubblicano le informazioni di cui all’articolo 13 capover-
 
 so 2 nel loro rapporto annuale o in un organo d’informazione equivalente. Commentano i dati che si scostano da quelli dell’anno precedente.
-
-5
-
-172.220.12
-
-Personale federale
-
 2 Le funzioni superiori dei quadri dell’Amministrazione federale ai sensi dell’arti-
 
 colo 15 capoverso 6 sono equiparate alle funzioni inserite nelle classi di stipendio 34–38.
@@ -346,7 +352,7 @@ colo 15 capoverso 6 sono equiparate alle funzioni inserite nelle classi di stipe
 superiori dei quadri:
 a.
 
-indennità di residenza ai sensi dell’articolo 43 dell’O del 3 luglio 200119 sul
+indennità di residenza ai sensi dell’articolo 43 dell’O del 3 luglio 200120 sul
 personale federale (OPers);
 
 b.
@@ -379,7 +385,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2004.
 
-19
+20
 
 6
 
