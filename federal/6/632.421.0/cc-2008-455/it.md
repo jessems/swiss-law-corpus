@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordinanza del 18 giugno 2008 sulle aliquote di dazio per le merci nel traffico con gli Stati membri dell'UE e dell'AELS (Ordinanza sul libero scambio 1)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ con gli Stati membri dell’UE e dell’AELS
 632.421.0
 
 (Ordinanza sul libero scambio 1)
-del 18 giugno 2008 (Stato 1° gennaio 2013)
+del 18 giugno 2008 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure
@@ -253,7 +253,7 @@ Allegato 220
 (art. 1)
 
 Aliquote di dazio all’importazione: merci e aliquote
-Voce di tariffa21
+Voce di tariffa
 
 Aliquota preferenziale
 UE
@@ -262,23 +262,26 @@ applicabile
 0101. 2110
 2911
 2991
-0106. 1900
-0204. 1010
-2210
-2310
-3010
-4110
-4210
-4310
-5010
-0205. 0010
-0207. 1481
-1491
-2781
+0102. 2911
+2991
+3911
+3991
+9012
+9092
+0103. 9110
+9120
+9210
+9220
+0104. 1010
+1020
+2010
+2020
+0105. 1100/1500
 20
-21
 
 6
+
+esente
 
 aliquota
 normale meno
@@ -288,44 +291,33 @@ AELS
 
 applicabile
 
-esente
-esente
-
-40.—
-
 aliquota
 normale meno
 
-10.—
-
 esente
-esente
+80.—
 
 contingente doganale n. 119
-animali da pelliccia
 
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
+esente
+85.—
+esente
+85.—
+esente
+85.—
+esente
+esente
+30.—
+esente
+30.—
+20.—
+40.—
+esente
 
-contingente doganale n. 151
+5.—
+3.—
 
-9.—
-15.—
-15.—
-15.—
-
-contingente doganale n. 120
-contingente doganale n. 121
-contingente doganale n. 122
-
-Aggiornato dal n. 10 dell’all. 3 all’O del 22 giu. 2011 (modifica della tariffa doganale) (RU 2011 3331) e dal n. I cpv. 4 dell’O del 26 ott. 2011 (cereali per
-l’alimentazione di animali), in vigore dal 1° gen. 2012 (RU 2011 5249).
-RS 632.10 all.
+Nuovo testo giusta il n. I cpv. 1 dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1879).
 
 632.421.0
 
@@ -337,20 +329,311 @@ Aliquota preferenziale
 UE
 applicabile
 
-2791
+0106. 1100/3200
+3990/9000
+0201. 1011
+1091
+2011
+2091
+3011
+3091
+0202. 1011
+1091
+2011
+2091
+3011
+3091
+0203. 1110
+1191
+1210
+1291
+1910
+1981
+2110
+2191
+2210
+2291
+2910
+2981
+0204. 1010
+2110
+
+7
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+esente
+esente
+85.—
+
+85.—
+
+esente
+30.—
+esente
+40.—
+esente
+40.—
+esente
+30.—
+esente
+40.—
+esente
+40.—
+esente
+esente
+
+aliquota
+normale meno
+
+9.—
+38.—
+56.—
+38.—
+56.—
+9.—
+38.—
+56.—
+38.—
+56.—
+
+632.421.0
+
+Tariffe doganali
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+2210
+2310
+3010
+4110
 4210
+4310
+5010
+
+40.—
+
+0205. 0010
+0206. 1011
+1021
+1091
+2110
+2210
+2910
+3010
+3091
+4110
+4191
+4910
+4991
+8010
+9010
+0207. 1110
+1210
+1481
+
+15.—
+
+1491
+
+15.—
+
+8
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+aliquota
+normale meno
+
+esente
+esente
+esente
+esente
+esente
+esente
+
+contingente doganale n. 151
+
+20.—
+esente
+100.—
+50.—
+100.—
+esente
+40.—
+esente
+38.—
+esente
+38.—
+
+20.—
+40.—
+80.—
+
+9.—
+10.—
+15.—
+15.—
+15.—
+15.—
+
+contingente doganale n. 120
+contingente doganale n. 121
+
+632.421.0
+
+Ordinanza sul libero scambio 1
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+2410
+2510
+2781
+
+15.—
+
+2791
+
+15.—
+
+4110
+4210
+
+15.—
+
 4300
+
+9.50
+
+4510
 4591
+
+15.—
+
+5110
+5210
 5300
+
+9.50
+
+5510
 5591
+
+15.—
+
+6011
+6021
 6051
 6091
+
+9.50
+15.—
+
 0208. 1000
-4000
+
+11.—
+
+3000/4000
+6000
+
+9
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+aliquota
+normale meno
+
+6.—
+6.—
+15.—
+30.—
+6.—
+15.—
+esente
+esente
+30.—
+6.—
+15.—
+esente
+esente
+30.—
+6.—
+15.—
+30.—
+11.—
+esente
+esente
+
+contingente doganale n. 122
+contingente doganale n. 123
+contingente doganale n. 124
+contingente doganale n. 125
+contingente doganale n. 126
+
+contingente doganale n. 125
+contingente doganale n. 126
+
+contingente doganale n. 125
+contingente doganale n. 126
+contingente doganale n. 127
+
+632.421.0
+
+Tariffe doganali
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
 9010
-0210. 1191
+
+esente
+
+9090
+0210. 1110
+1191
+
+esente
+
+1910
 1991
+
+esente
+esente
+
 2010
+
+esente
+
+9911
 0301. 1100/
 0308.9000
 0403. 1010
@@ -363,23 +646,7 @@ applicabile
 9079
 0405. 2011
 2091
-
-7
-
-15.—
-15.—
-9.50
-15.—
-9.50
-15.—
-9.50
-15.—
-11.—
-esente
-esente
-esente
-esente
-esente
+0406. 1010/4010
 
 em
 em
@@ -391,6 +658,13 @@ em
 em
 em
 em
+esente
+
+4021
+
+esente
+
+10
 
 aliquota
 normale meno
@@ -401,7 +675,13 @@ AELS
 applicabile
 
 esente
-
+esente
+esente
+esente
+esente
+esente
+esente
+50.—
 esente
 em
 em
@@ -412,24 +692,114 @@ em
 em
 em
 
+esente
+
 aliquota
 normale meno
 
-contingente doganale n. 123
-contingente doganale n. 124
-contingente doganale n. 125
-contingente doganale n. 126
-contingente doganale n. 125
-contingente doganale n. 126
-contingente doganale n. 125
-contingente doganale n. 126
-contingente doganale n. 127
-carne di balena
 contingente doganale n. 128
+
 prosciutti e loro pezzi, non disossati; contingente doganale n. 101
 prosciutti e loro pezzi, disossati; contingente doganale n. 101
 coppa, prosciutto in vesciche e noce di prosciutto; contingente doganale n. 301
 carne secca; contingente doganale n. 102
+
+632.421.0
+
+Ordinanza sul libero scambio 1
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+4029/9099
+
+esente
+
+0407. 1110
+1910
+2110
+
+47.—
+
+2910
+
+47.—
+
+9010
+
+47.—
+
+0408. 9110
+9910
+0409. 0000
+0410. 0000
+0501. 0000/
+0502.9000
+0504. 0010
+0039/0090
+0505. 1010/1090
+9019/
+0508.0010
+0508. 0099/
+0510.0000
+0511. 1010
+9190
+
+11
+
+8.—
+26.—
+
+esente
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+esente
+47.—
+47.—
+47.—
+47.—
+47.—
+239.—
+71.—
+esente
+esente
+
+esente
+
+esente
+esente
+esente
+esente
+
+esente
+
+esente
+
+esente
+
+esente
+esente
+esente
+
+aliquota
+normale meno
+
+per il consumo; contingente doganale n. 129
+per il consumo; contingente doganale n. 129
+per il consumo; contingente doganale n. 129
+
+miele d’acacia; contingente doganale n. 130
+diverso dal miele d’acacia; contingente doganale n. 131
 
 632.421.0
 
@@ -441,44 +811,58 @@ Aliquota preferenziale
 UE
 applicabile
 
-0406. 1010/9099
+9980
+0601. 1010
+1090/2099
+0602. 1000
+2011/2039
 
 esente
+esente
 
-0407. 2110
-2910
-9010
-0409. 0000
-
-47.—
-47.—
-47.—
-8.—
-26.—
-
-0501. 0000/
-0502.9000
-0504. 0031/0090
-0505. 1010/1090
-9019/
-0508.0010
-0508. 0099/
-0510.0000
-0602. 1000
-2011/2049
+2041/2049
 2051/2059
 2071/2072
 2079
 2081/2082
-2089
-3000/4099
-9011/9099
-0603. 1110
-1210
-
-8
+2089/4010
+4091/4099
 
 esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+9011/9099
+0603. 1110
+
+esente
+esente
+
+1130
+1210
+
+esente
+
+1230
+1310
+
+esente
+
+1330
+1410
+
+esente
+
+1430
+1510
+
+esente
+
+12
 
 aliquota
 normale meno
@@ -488,56 +872,38 @@ AELS
 
 applicabile
 
-esente
-
-esente
-
-esente
-esente
-esente
-
-esente
-
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-esente
-
-esente
-
-esente
-esente
-esente
-
 aliquota
 normale meno
 
-contingente doganale n. 201 (attualmente senza provvedimenti di gestione)
-per il consumo; contingente doganale n. 129
-per il consumo; contingente doganale n. 129
-per il consumo; contingente doganale n. 129
-miele d’acacia; contingente doganale n. 130
-diverso dal miele d’acacia; contingente doganale n. 131
-
-contingente doganale n. 104
-contingente doganale n. 104
-contingente doganale n. 104
-
+esente
+esente
+esente
+esente
+esente
 esente
 esente
 
+20.—
+contingente doganale n. 104
+contingente doganale n. 104
+contingente doganale n. 104
+contingente doganale n. 104
+
+3.80
+esente
+esente
+esente
+esente
+esente
+20.—
+esente
+esente
+esente
+20.—
+
+contingente doganale n. 105
+contingente doganale n. 105
+contingente doganale n. 105
 contingente doganale n. 105
 contingente doganale n. 105
 
@@ -551,23 +917,20 @@ Aliquota preferenziale
 UE
 applicabile
 
-1310
-1410
-1510
 1530
 1911/1918
-1930
-1931/1938
-0604. 2010
-9011/9091
-0702. 0010
 
 esente
 esente
+
+1930/1938
+9010/9090
+0604. 2010/9099
+0701. 1010
+0702. 0010
+
 esente
-esente
-esente
-esente
+
 esente
 
 0020
@@ -589,14 +952,14 @@ esente
 1050/1051
 1060/1061
 1070/1071
-1080/2000
-0705. 1111
+1080/9011
+9020/9021
+9090
+0704. 1010/1011
+1020/1021
+1090/1091
 
-esente
-
-1120
-
-9
+13
 
 aliquota
 normale meno
@@ -607,40 +970,38 @@ AELS
 applicabile
 
 esente
+20.—
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
 aliquota
 normale meno
 
 contingente doganale n. 105
-contingente doganale n. 105
-contingente doganale n. 105
-contingente doganale n. 105
-
-esente
-esente
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 
 contingente doganale n. 106
 contingente doganale n. 106
 contingente doganale n. 106
 contingente doganale n. 106
-
-contingente doganale n. 107
 
 632.421.0
 
@@ -652,107 +1013,84 @@ Aliquota preferenziale
 UE
 applicabile
 
-1191
-2110
-0707. 0010
+2010/2011
+9011/9018
+9020/9021
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9063/9064
+9070/9071
+9080/9081
+9090
+0705. 1111
 
 esente
-5.—
 
-0020
-0030
+1118
+1120/1121
+1191/1198
+1910/1911
+1920/1921
+1930/1931
+1940/1941
+1950/1951
+1990/1991
+2110
 
-5.—
+esente
 
-0031
-0050
-0709. 3010
-5100
-5900
-6011
-6012
-9950
-0710. 4000
-8090
-0711. 2000
-9010
-9090
-0712. 2000
-9081/9089
-0713. 1011
-1019
-2019
-0802. 2190
-2290
-3290
+2111
+0706. 1010/1011
+1020/1021
+1030/1031
+9011/9018
 
-10
+14
 
 aliquota
 normale meno
-
-esente
-esente
-esente
-
-esente
-esente
-esente
-esente
-
-esente
-esente
-esente
-
-esente
-esente
-esente
-
-applicabile
-
-esente
-
-5.—
-3.50
-esente
-esente
-esente
-2.50
-5.—
-esente
-esente
-esente
-
-esente
 
 Contingenti doganali; disposizioni particolari
 AELS
 
-esente
-–.90
-esente
+applicabile
 
 aliquota
 normale meno
 
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+5.—
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+contingente doganale n. 107
+
 contingente doganale n. 108
-contingente doganale n. 152
-contingente doganale n. 132
-contingente doganale n. 133
-contingente doganale n. 134
-contingente doganale n. 109
-
-contingente doganale n. 135
-contingente doganale n. 110
-funghi commestibili
-olive nere
-contingente doganale n. 136
-contingente doganale n. 137
-aglio non mescolato
-contingente doganale n. 138
-contingente doganale n. 139
-
-contingente doganale n. 153
 
 632.421.0
 
@@ -764,79 +1102,549 @@ Aliquota preferenziale
 UE
 applicabile
 
-5100/5200
+9021/9028
+9030/9031
+9040/9041
+9050/9051
+9060/9061
 9090
-0805. 1000/2000
-5000
-0807. 1100/1900
-0809. 1011
-1091
-4013
-0810. 1010
-1011
-2011
-5000
-0811. 1000
+0707. 0010
 
+5.—
+
+0011
+0020/0021
+0030
+
+5.—
+
+0031
+
+5.—
+
+0040/0041
+0050
+
+3.50
+
+0708. 1010/1011
+1020/1021
+2010/2028
+2031/2038
+2041/2048
+2091/2098
+9080/9081
+9090
+0709. 2010/2011
+2090
+3010
+
+esente
+
+15
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+aliquota
+normale meno
+
+esente
+esente
+esente
+esente
+esente
+5.—
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+contingente doganale n. 152
+
+contingente doganale n. 132
+contingente doganale n. 133
+contingente doganale n. 134
+
+contingente doganale n. 109
+
+632.421.0
+
+Tariffe doganali
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+3011
+4010/4011
+4020/4021
+4090/4091
+5100/5900
+6011
+6012
+
+esente
+2.50
+5.—
+
+6090/7011
+7090
+9110/9120
+9200/9300
+9940/9941
+9950
+
+esente
+
+9951
+9980
+9999
+0710. 4000
+8090
+0711. 2000/5900
 9010
+9020
 9090
-0901. 1100/
-0903.0000
-0904. 1100/2100
-2200
 
 esente
 esente
 
-11
+0712. 2000
+
+esente
+
+3100/3900
+9021
+
+16
+
+esente
+esente
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+esente
+esente
+esente
+esente
+esente
+esente
+5.—
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+10.—
+
+aliquota
+normale meno
+
+contingente doganale n. 135
+
+contingente doganale n. 110
+
+funghi commestibili
+
+contingente doganale n. 136
+contingente doganale n. 137
+
+632.421.0
+
+Ordinanza sul libero scambio 1
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+9081/9089
+0713. 1011
+1019
+1099
+2019
+2099
+3119
+3199
+3219
+3299
+3319
+3399
+3419
+3499
+3519
+3599
+3919
+3999
+4019
+4099
+5015/5019
+5099
+6019
+6099
+9029
+9089
+0714. 1090
+2090
+
+17
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+aliquota
+normale meno
 
 applicabile
 
 esente
 esente
 
+–.90
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
 aliquota
 normale meno
 
-pinoli
+aglio, pomodori, cerfoglio, rucola, dragoncello, prezzemolo
+contingente doganale n. 138
+contingente doganale n. 139
+
+632.421.0
+
+Tariffe doganali
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+3090
+4090
+5090
+9080
+0801. 1100/3200
+0802. 1100/1200
+2190
+2290
+3190
+3290
+4100/9030
+9090
+0804. 1000/5000
+0805. 1000/2000
+4000/9000
+0806. 2000
+0807. 1100/1900
+2000
+0808. 1011
+1021/1022
+1031/1032
+3011
+3021/3022
+3031/3032
+4011
+4021/4022
+
+18
 
 esente
 esente
+esente
+esente
 
 esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-10.—
-10.—
 
-0910. 2000
-1001. 9931/9939
-1005. 9031/9039
+esente
 
 aliquota
 normale meno
-
-esente
-esente
-
-2090
 
 Contingenti doganali; disposizioni particolari
 AELS
 
+applicabile
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+aliquota
+normale meno
+
+contingente doganale n. 153
+pinoli
+
+632.421.0
+
+Ordinanza sul libero scambio 1
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+4031/4032
+0809. 1011
+
+esente
+
+1018
+1091
+
+esente
+
+1098
+2110/2111
+2910/2911
+4012
+4013
+
+esente
+
+4015/4093
+4095
+0810. 1010
+
+esente
+
+1011
+
+esente
+
+2010
+2011
+
+esente
+
+2020/2021
+2030/3022
+4000
+5000
+6000/9098
+0811. 1000
+
+esente
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+10.—
+15.—
+
+19
+
+aliquota
+normale meno
+
 contingente doganale n. 111
 contingente doganale n. 111
+
 contingente doganale n. 140
+
 contingente doganale n. 112
 contingente doganale n. 141
 contingente doganale n. 142
+
 senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione;
 contingente doganale n. 143
+
+632.421.0
+
+Tariffe doganali
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+2010
+2090
+
+10.—
+
+9010
+
+esente
+
+9021/9029
+9090
+
+esente
+
+0812. 9010
+9080
+0813. 1000/2090
+3000
+4011
+4019
+4089
+5019
+5029
+0814. 0000
+0901. 1100/2200
+9011
+9019/
+0902.4000
+0903. 0000
+0904. 1100/2100
+2200
+0905. 1000/
+
+20
+
+esente
+esente
+esente
+esente
+esente
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+26.—
+15.—
+esente
+esente
+esente
+esente
+3.50
+esente
+29.—
+7.60
+esente
+esente
+esente
+esente
+esente
+esente
+
+aliquota
+normale meno
+
 senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione;
 contingente doganale n. 144
 contingente doganale n. 145
@@ -844,18 +1652,93 @@ contingente doganale n. 146
 
 esente
 esente
-
-esente
-
 esente
 
 contingente doganale n. 147
 
+632.421.0
+
+Ordinanza sul libero scambio 1
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+0910.1200
+0910. 2000
+3000/9900
+1001. 1921
+9931/9939
+9990
+1002. 9090
+1003. 9090
+1004. 9090
+1005. 9031/9039
+9090
+1006. 1090
+2090
+3090
+4090
+1007. 1000
+9090
+1008. 1090/2100
+2990
+3090
+4090
+5090
+6090
+9024
+9090
+1101. 0090
+
+21
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+aliquota
+normale meno
+
+applicabile
+
+esente
+esente
+esente
+esente
+
 esente
 –.60
+
+esente
+esente
+esente
+esente
 –.50
 
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+aliquota
+normale meno
+
 contingente doganale n. 148
+
 contingente doganale n. 149
 
 632.421.0
@@ -868,19 +1751,168 @@ Aliquota preferenziale
 UE
 applicabile
 
-1207. 5091/5099
+1102. 2090
+9018
+9048
+9069
+1106. 1090
+2090
+3090
+1107. 1092/1093
+1099
+1108. 1190
+1290
+1390
+1490
+1919
+1999
+2090
+1202. 3000
+4191/4199
+4291/4299
+1203. 0090
+1204. 0091/0099
+1205. 1031/1039
+1061/1069
+9031/9039
+9061/9069
+1206. 0031/0039
+0061/0069
+
+22
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+aliquota
+normale meno
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+5.—
+5.—
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+632.421.0
+
+Ordinanza sul libero scambio 1
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+1207. 1091/2100
+2991/2999
+3091/3099
+4091/4099
+5091/5099
+6091/6099
+7091/7099
+9118/9119
+9927/9929
+9989
+1208. 1090
+9090
 1209. 1090/2500
-2919
-2960
+2919/2960
 2980/9100
-9999
+9999/
+1211.9000
 1212. 2100
 2990
+9190/9210
+9299
 9390
 9490
 9990
+1213. 0010
+1214. 1090
+9090
 1301. 2000/9080
-1302. 1100/3900
+
+23
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+aliquota
+normale meno
+
+632.421.0
+
+Tariffe doganali
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+1302. 1100
+1200/3900
 1401. 1000/
 1404.2090
 1404. 9080
@@ -889,17 +1921,30 @@ applicabile
 9091/9099
 1502. 1091/1099
 9091/9099
-1504. 1010
+1504. 1091
 1098/1099
+2010
 2091/2099
+3010
 3091/3099
+1505. 0019
+0099
+1506. 0091/0099
+1507. 1090
+1509. 1091
+1099
+9091
+9099
+1515. 9021
+9028/9029
 
-12
+24
 
 esente
 esente
-
 esente
+esente
+
 esente
 esente
 
@@ -931,18 +1976,26 @@ esente
 esente
 esente
 esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 
 per usi tecnici
 per usi tecnici
 per usi tecnici
+
 per usi tecnici
+per usi tecnici
+per usi tecnici
+
+per usi tecnici
+67.—
+
+54.55
+77.75
+54.55
+77.75
+esente
+
+12. —
+
 per usi tecnici
 
 632.421.0
@@ -955,21 +2008,13 @@ Aliquota preferenziale
 UE
 applicabile
 
-1505. 0019
-0099
-1506. 0091/0099
-1509. 1091
-1099
-9091
-9099
-1510. 0091/0099
-1515. 9021
-9028/9029
 1516. 1010
 1091/1099
 2010
 2092
+2093
 2097
+2098
 1517. 1062
 1067
 1072
@@ -981,10 +2026,33 @@ applicabile
 9020
 9062
 9067
+1518. 0019
+0081
+0089
+0092
+0093
+0097
+1520. 0000/
+1522.0000
+1601. 0011
 
-13
+25
 
 esente
+esente
+esente
+em
+em
+em
+em
+em
+em
+em
+em
+esente
+em
+em
+
 esente
 
 aliquota
@@ -995,46 +2063,51 @@ AELS
 
 applicabile
 
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+em
+em
+em
+em
+em
+em
+em
+em
+esente
+em
+em
+esente
+esente
+esente
+esente
+
+esente
+esente
+
 aliquota
 normale meno
 
-esente
-esente
-esente
+ottenuti esclusivamente da pesci o mammiferi marini
+per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini
+olio di ricino idrogenato («opal-wax»)
+per usi tecnici
+per usi tecnici
+
+5.—
 
 per usi tecnici
 
-54.55
-77.75
-54.55
-77.75
-esente
-esente
-esente
-esente
-esente
-em
-em
-em
-em
-em
-em
-em
-em
-esente
-em
-em
+40.—
 
 esente
 esente
-esente
-esente
 
-oli estratti da residui di olive mediante prodotti chimici, per usi tecnici
-12.—
-35.— fabbricati esclusivamente con pesci o mammiferi marini
-fabbricati esclusivamente con pesci o mammiferi marini
-olio di ricino idrogenato («opal-wax»)
+contingente doganale n. 301
 
 632.421.0
 
@@ -1046,35 +2119,55 @@ Aliquota preferenziale
 UE
 applicabile
 
-1518. 0081
-0089
-0092
-0093
-0097
-1520. 0000/
-1522.0000
-1601. 0011
 0021
-1602. 2010
+0031
+0049
+1602. 1010
+2010
+3110
+3210
+3910
 4910
+
+esente
+
+1704. 1010/9031
+9032
+9041/9093
+1801. 0000
+1803. 1000/
+1805.0000
+1806. 1010/9069
+
+26
+
+applicabile
+
+esente
+
+esente
+esente
+
+esente
+esente
+
+aliquota
+normale meno
+
+contingente doganale n. 301
+
+esente
+60.—
+110.—
+esente
+
+5011
+5091
 1603. 0000
 1604. 1100/
 1605.6900
 1702. 5000
 9024
-1704. 1010/1030
-9010/9031
-9032
-9041/9093
-1803. 1000/
-1805.0000
-1806. 1010/1020
-2011/2019
-2071/9069
-
-14
-
-esente
 
 aliquota
 normale meno
@@ -1082,57 +2175,38 @@ normale meno
 Contingenti doganali; disposizioni particolari
 AELS
 
-applicabile
-
-esente
-esente
-esente
-
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-5.—
-40.—
-
-esente
-contingente doganale n. 301
-contingente doganale n. 301
-esente
-esente
-
-esente
-esente
-em
-em
-em
-em
-
-esente
-esente
-esente
-em
-em
-esente
-em
-
-esente
-em
-em
-em
-
-esente
-em
-em
-em
+42.50
+25.—
+25.—
+25.—
 
 coppa; contingente doganale n. 301
-estratti di carne di balena, estratti e sughi di crostacei, molluschi o di altri invertebrati
-acquatici, sughi di pesci
+
+40.—
+40.—
+estratti e sughi di carne di balena, di pesci, di crostacei, molluschi o di altri invertebrati
+acquatici
+
+esente
+esente
+
+em
+em
+em
+
+esente
+em
+em
+em
+esente
+
+esente
+em
+
+esente
+em
+
+non destinati all'alimentazione di animali
 
 632.421.0
 
@@ -1182,7 +2256,7 @@ esente
 em
 esente
 em
-esente
+em
 em
 em
 em
@@ -1193,34 +2267,45 @@ em
 1905. 1010/4029
 9025/9039
 9040
-9071/9079
-9081/9089
-2001. 9020
+9071/9089
+2001. 9011
+9020
 9092
+9098
 2002. 1010
 1020
-9010
+9010/9029
+2003. 1000
 
 em
 em
 esente
 em
+
 em
+em
+esente
+em
+esente
+esente
 esente
 esente
 2.50
 4.50
 esente
 
-em
-em
+9010/9090
+
+27
+
 esente
-em
-em
+esente
+2.50
+4.50
+esente
 esente
 
-15
-
+esente
 esente
 
 aliquota
@@ -1230,10 +2315,7 @@ cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti 
 diversi dai cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti
 simili
 
-polpe, puré e concentrati di pomodori, in recipienti ermeticamente chiusi, il cui tenore in
-estratto secco è di 25 % in peso o più, composti di pomodori e acqua, anche con aggiunta di
-sale o di altri agenti di conservazione o di condimento; polpe, puré e concentrati di
-pomodori, in recipienti non ermeticamente chiusi
+contingente doganale n. 150
 
 632.421.0
 
@@ -1245,63 +2327,57 @@ Aliquota preferenziale
 UE
 applicabile
 
-9021
-9029
-2003. 1000
 2004. 1012
 1014
 1092
 1094
-2004. 9013
+9011
+9012
+9013
 9018
+9039
+9041
+9042
 9043
 9049
+
+em
+em
+em
+em
+esente
+
+17.50
+
+esente
+24.50
+
+9069
 2005. 2011/2012
-6010/6090
-7010/7090
+4090
+5190
+6010/7090
 8000
 9911
+
+esente
+esente
+17.50
+
+9939
 9941
-2006. 0020
-2007. 1000/9929
-2008. 1110
-1190
-3090
-5010
-5090
-7010/7090
-9100
-9998
 
-16
+24.50
+
+9969
+2006. 0010
+0020
 
 esente
-esente
-esente
+
+28
+
 em
-em
-em
-em
-esente
-17.50
-esente
-24.50
-em
-esente
-esente
-esente
-17.50
-24.50
-esente
-esente
-em
-esente
-esente
-10.—
-15.—
-esente
-esente
-esente
 
 aliquota
 normale meno
@@ -1311,33 +2387,41 @@ AELS
 
 applicabile
 
+em
+em
+em
+em
+20.60
+esente
+esente
+32.50
+32.50
+11.—
+esente
+esente
+45.50
+45.50
+em
+45.50
+45.50
+esente
+esente
+17.50
+17.50
+24.50
+24.50
+esente
+esente
+
 aliquota
 normale meno
 
-esente
-contingente doganale n. 150
-em
-em
-em
-em
-esente
-esente
-
-carciofi
 carciofi
 
-em
-esente
+carciofi
 
 capperi e carciofi
 capperi e carciofi
-
-esente
-em
-
-esente
-
-arachidi tostate
 
 632.421.0
 
@@ -1349,8 +2433,128 @@ Aliquota preferenziale
 UE
 applicabile
 
-2009. 3919
+0080
+2007. 1000
+9110
+9120
+9911/9919
+9921/9929
+2008. 1110
+1190
+1910
+1990
+2000
+3010
+3090
+5010
+5090
+7010/7090
+8000
+9100
+9310
+9390
+9711
+9799
+9911
+9919
+9996
+9997
+9998
+2009. 1110
+1120
+
+29
+
+esente
+esente
+esente
+esente
+esente
+em
+esente
+
+esente
+10.—
+15.—
+esente
+esente
+
+esente
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+9.50
+em
+esente
+em
+esente
+em
+em
+esente
+esente
+3.50
+esente
+5.50
+esente
+
+19.50
+esente
+13.—
+20.—
+esente
+8.—
+esente
+13.—
+esente
+20.—
+esente
+esente
+35.—
+
+aliquota
+normale meno
+
+arachidi tostate
+
+632.421.0
+
+Tariffe doganali
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
+1210
+1220
+1930
+1940
+2120
+2910
+2920
+3111
+3119
+3911
+3919
 3920
+4110/5000
+6910
+8110
+8120
+8910
+8981/8991
+8999
+9011
+9029
+9061/9069
+9098/9099
 2101. 1100
 1211
 1219
@@ -1358,6 +2562,74 @@ applicabile
 1299
 2011
 2019
+
+30
+
+6.—
+14.—
+
+esente
+em
+esente
+em
+esente
+em
+esente
+
+aliquota
+normale meno
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+applicabile
+
+esente
+35.—
+esente
+35.—
+35.—
+esente
+35.—
+esente
+6.—
+esente
+6.—
+14.—
+esente
+50.—
+esente
+45.50
+10.—
+esente
+45.50
+16.—
+13.—
+esente
+esente
+esente
+em
+esente
+em
+esente
+em
+esente
+
+aliquota
+normale meno
+
+concentrati
+
+632.421.0
+
+Ordinanza sul libero scambio 1
+
+Voce di tariffa
+
+Aliquota preferenziale
+UE
+applicabile
+
 2091
 2099
 3000
@@ -1373,38 +2645,47 @@ applicabile
 9000
 2104. 1000
 2000
-
-6.—
-14.—
-esente
-em
-esente
-em
-esente
-em
-esente
-em
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
 2105. 0010/0053
 2106. 1011
 1019
+9010
+9021/9023
 
+em
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+9024
+9029
+9030
+9040
+9050
+9060/9096
+9099
+
+esente
+esente
+esente
+esente
 em
 em
 esente
 
-17
+31
 
 esente
 esente
+esente
+esente
+em
+em
+em
 esente
 esente
 em
@@ -1420,14 +2701,6 @@ applicabile
 aliquota
 normale meno
 
-concentrati
-esente
-em
-esente
-em
-esente
-esente
-esente
 em
 esente
 esente
@@ -1439,6 +2712,15 @@ esente
 esente
 esente
 esente
+esente
+esente
+esente
+em
+em
+em
+esente
+esente
+em
 esente
 esente
 esente
@@ -1447,7 +2729,7 @@ em
 em
 esente
 
-prodotti di questa voce, esclusi quelli contenenti carne o frattaglie
+diversi dagli sciroppi di zucchero colorati o aromatizzati
 
 632.421.0
 
@@ -1459,52 +2741,17 @@ Aliquota preferenziale
 UE
 applicabile
 
-9010
-9021/9023
-9024
-9029
-9030
-9040
-9050
-9060/9096
-9099
 2201. 1000/9000
 2202. 1000
 9031
-
-esente
-em
-esente
-esente
-esente
-esente
-em
-em
-esente
-esente
-esente
-
-applicabile
-
-esente
-em
-esente
-esente
-esente
-esente
-em
-em
-esente
-esente
-esente
-4.—
-7.—
-
 9032
 9090
 2203. 0010/0039
-2204. 2121
+2204. 1000
+2121
 
+esente
+esente
 esente
 esente
 esente
@@ -1518,13 +2765,30 @@ esente
 
 esente
 
+2941/2942
 2950
-2205. 1010/9020
 
 8.50
+
+3000
+2205. 1010/9020
+2207. 1000
+2000
+2208. 2011/7000
+9010/9022
+9099
+2209. 0000
+2301. 1090
+
+esente
+esente
+esente
+esente
+esente
+esente
 esente
 
-18
+32
 
 aliquota
 normale meno
@@ -1532,18 +2796,33 @@ normale meno
 Contingenti doganali; disposizioni particolari
 AELS
 
+applicabile
+
+esente
+esente
+4.—
+7. —
+esente
+esente
+65.—
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 esente
 esente
 
 aliquota
 normale meno
 
-succhi di pesche, di mirtilli, di more o di ribes, diluiti con acqua, aventi tenore in succo
-naturale del 60 % o meno, nonché il succo di ribes nero diluito con acqua, con tenore in
-succo naturale di 35 % o meno
-succhi di pesche, di mirtilli, di more o di ribes, diluiti con acqua, aventi tenore in succo
-naturale del 60 % o meno, nonché il succo di ribes nero diluito con acqua, con tenore in
-succo naturale di 35 % o meno
+succhi di pesche, di mirtilli, di more e di uvaspina, diluiti con acqua
+succhi di pesche, di mirtilli, di more e di uvaspina, diluiti con acqua
 
 Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la
 descrizione nell’allegato 3
@@ -1553,7 +2832,6 @@ dell’accordo)
 Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la
 descrizione nell’allegato 3
 riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo
-esente
 
 632.421.0
 
@@ -1565,40 +2843,34 @@ Aliquota preferenziale
 UE
 applicabile
 
-2207. 1000/2000
-2208. 2011/7000
-9010
-9021
-9022
-9099
-2209. 0000
-2301. 1090
-2010
 2090
+2302. 1090
+3090
+4080
+4099
+5090
+2303. 1090
+2090
+3090
+2304. 0090
+2305. 0090
+2306. 1090
+2090
+3090
+4190
+4990
+5090
+6090
+9019
+9029
 2307. 0000
+2308. 0090
 2309. 1010
 1021/1029
+1091/9030
 9049
-2402. 1000/2010
-2020
-9000
-2403. 1100/9990
-2501. 0010/
-2905.4200
-2905. 4300
-4400/5990
-2906. 1110/
-3301.9090
 
-19
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
+33
 
 esente
 
@@ -1610,37 +2882,35 @@ AELS
 
 applicabile
 
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
 aliquota
 normale meno
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-em
-esente
-
-esente
-em
-esente
-
-esente
-
-esente
 
 contingente doganale n. 32
 
@@ -1654,33 +2924,34 @@ Aliquota preferenziale
 UE
 applicabile
 
-3302. 1000
-9000
-3303. 0000/
+9081/9090
+2401. 1010
+2010
+3010
+2402. 1000/9000
+2403. 9100/9940
+2501. 0010/
+2905.4200
+2905. 4300
+4400/
 3407.0000
 3501. 1010/1090
 9011
 9019
 9091
 9099
-3502. 1110
-1190
-1910
-1990
-2000
+3502. 2000
 9000
 3503. 0000/
 3504.0000
-3506. 1000/9190
-9910
-9990
-3507. 1010/
+3505. 2090
+3506. 1000/
 3808.9900
 3809. 1010
 3809. 1090/
 3822.0000
 
-20
+34
 
 Contingenti doganali; disposizioni particolari
 AELS
@@ -1692,9 +2963,15 @@ applicabile
 
 esente
 esente
+esente
+esente
+esente
+esente
+esente
+em
 
 esente
-esente
+em
 
 esente
 em
@@ -1704,12 +2981,8 @@ esente
 em
 
 esente
-em
-esente
-em
-esente
-em
 
+esente
 esente
 
 esente
@@ -1717,31 +2990,18 @@ esente
 
 esente
 esente
-esente
-esente
 
 esente
-esente
-esente
-esente
-
-esente
-
-80.—
-80.—
-80.—
-80.—
 
 esente
 4.50
+
+esente
 
 esente
 
 aliquota
 normale meno
-
-4.50
-esente
 
 632.421.0
 
@@ -1753,24 +3013,18 @@ Aliquota preferenziale
 UE
 applicabile
 
-3823. 1110
-1190
-1210
+3823. 1190
 1290
 1300
-1910
 1990/7000
-3824. 1010/9098
-3825. 1000/
-3826.0090
-3901. 1000/
+3824. 1010/
 5212.2500
-5301. 1000/3000
-5302. 1000/9000
+5301. 1000/
+5302.9000
 5303. 1000/
 9706.0000
 
-21
+35
 
 aliquota
 normale meno
@@ -1781,21 +3035,14 @@ AELS
 applicabile
 
 esente
-esente
 
 esente
-esente
-
-esente
-esente
-
 esente
 esente
 esente
 
 esente
 
-esente
 esente
 esente
 
@@ -1806,20 +3053,16 @@ esente
 aliquota
 normale meno
 
-5.—
-–.50
-–.50
-
 632.421.0
 
 Tariffe doganali
 
-Allegato 322
+Allegato 321
 (art. 2 cpv. 1)
 
 Contingenti doganali
 N. del
-Voce di tariffa23
+Voce di tariffa22
 contingente
 doganale
 
@@ -1831,10 +3074,11 @@ doganale
 
 105
 
-22
-23
+21
 
 22
+
+36
 
 Designazione della merce
 
@@ -1913,7 +3157,8 @@ doganale
 1 000 t nette
 
 Aggiornata dal n. 10 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa
-doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
+doganale (RU 2011 3331) e dal n. I cpv. 2 dell’O del 14 giu. 2013, in vigore dal
+1° lug. 2013 (RU 2013 1879).
 RS 632.10 all.
 
 Ordinanza sul libero scambio 1
@@ -2060,7 +3305,7 @@ doganale
 700 t nette
 20 t nette
 
-23
+37
 
 632.421.0
 
@@ -2191,7 +3436,7 @@ ex 0409.0000
 0810.2011
 ex 0811.1000
 
-24
+38
 
 1 700 t nette
 100 t nette
@@ -2232,7 +3477,6 @@ doganale
 151
 152
 153
-201
 301
 
 ex 0811.2090
@@ -2256,11 +3500,9 @@ di zuccheri o di altri dolcificanti
 0904.2200
 pimenti del genere Capsicum o Pimenta,
 tritati o polverizzati
-1001.9930
-frumento (grano) e frumento segalato (escluso
+1001.9931/9939 frumento (grano) e frumento segalato (escluso
 il grano duro), per l’alimentazione di animali
-1005.9030
-Granoturco, per l’alimentazione di animali
+1005.9031/9039 Granoturco, per l’alimentazione di animali
 2003.1000
 Funghi del genere Agaricus, preparati o conservati, ma non nell’aceto o nell’acido acetico
 0204.5010
@@ -2273,9 +3515,6 @@ dal 21 ottobre al 14 aprile
 Noci comuni, fresche o secche, sgusciate, anche
 decorticate, non atte per l’alimentazione di
 animali né per la fabbricazione di oli
-0406.1010/
-Formaggi e latticini, importati nei limiti del
-0406.9099 contingente doganale AELS esente da dazio
 ex0210.1991
 Coppa, prosciutto in vesciche e noce di
 prosciutto
@@ -2305,10 +3544,9 @@ doganale
 100 t nette
 200 t nette
 100 t nette
-90 t nette
 3715 t nette
 
-25
+39
 
 632.421.0
 
@@ -2337,7 +3575,7 @@ Voce di tariffa all’esportazione
 45
 46
 
-26
+40
 
 Aliquota
 UE
