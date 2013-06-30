@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.4"
 title: "Organisationsverordnung der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/133395/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/133399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23775"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b. Ämter: Amt für Verkehr (AFV) und Amt für Wirtschaft und Arbeit
 (AWA).
 2 Die Direktion des Zürcher Verkehrsverbundes (ZVV) ist administrativ angegliedert.
 
-1. 7. 11 - 73
+1. 7. 13 - 81
 
 1
 
@@ -93,9 +93,11 @@ Organisationsverordnung der Volkswirtschaftsdirektion
 
 e. leitet die direktionsinternen Koordinationsgremien in den Querschnittbereichen,
 f. übt die Aufsicht in den der Volkswirtschaftsdirektion von der Rechtsordnung zugewiesenen Sachgebieten aus.
-2 Das Generalsekretariat gliedert sich in Europafachstelle (EFS),
-Fach- und Rechtsdienst (FRD), Finanzen und Controlling (F&C), Informatik (VDI), Kommunikation (KOM) und Personal (PER). Deren Leiterinnen oder Leiter bilden zusammen mit der Generalsekretärin oder
-dem Generalsekretär die Geschäftsleitung des Generalsekretariats.
+2 Das Generalsekretariat gliedert sich in Fachstelle für grenzüberschreitende Zusammenarbeit (FGZ), Fach- und Rechtsdienst (FRD),
+Finanzen und Controlling (F&C), Informatik (VDI), Kommunikation
+(KOM) und Personal (PER). Deren Leiterinnen oder Leiter bilden
+zusammen mit der Generalsekretärin oder dem Generalsekretär die
+Geschäftsleitung des Generalsekretariats.10
 § 6. 1 Die Generalsekretärin oder der Generalsekretär unter- Generalstützt die Direktionsvorsteherin oder den Direktionsvorsteher, leitet sekretärin oder
 das Generalsekretariat und koordiniert die direktionsinterne sowie die Generalsekretär
 direktionsübergreifende Zusammenarbeit. Sie oder er wird durch das
@@ -120,7 +122,7 @@ direktionsinternen Projekten und Arbeitsgruppen.
 4 Sie oder er kann ihrer oder seiner Stellvertretung im Einvernehmen mit der Direktionsvorsteherin oder dem Direktionsvorsteher
 eigene Aufgaben zur selbstständigen Erledigung übertragen.
 
-1. 7. 11 - 73
+1. 7. 13 - 81
 
 3
 
@@ -139,9 +141,12 @@ Generalsekretär
 § 7. Die stellvertretende Generalsekretärin oder der stellvertretende Generalsekretär leitet den Fach- und Rechtsdienst (FRD), übernimmt von der Generalsekretärin oder dem Generalsekretär nach
 Absprache feste Stellvertretungsaufgaben und vertritt die Generalsekretärin oder den Generalsekretär bei deren oder dessen Verhinderung oder Abwesenheit.
 
-Europafachstelle (EFS)
+Fachstelle
+für grenzüberschreitende
+Zusammenarbeit (FGZ)
 
-§ 8. Die Europafachstelle erfüllt insbesondere folgende Aufgaben:
+§ 8. Die Fachstelle für grenzüberschreitende Zusammenarbeit
+erfüllt insbesondere folgende Aufgaben:10
 a. Kompetenzzentrum für europarechtliche und -politische Fragen,
 b. Führungsunterstützung direktionsintern bei Kontakten auf Direktionsebene mit dem Bund, den Kantonen, den Regionen und dem
 Ausland,
@@ -172,7 +177,6 @@ direktionsinternen Projekten und Arbeitsgruppen.
 die Sachbearbeitung zuständigen Person anfechtbare Verfügungen in
 den Aufgabenbereichen gemäss Abs. 1 lit. d im Namen der Direktion.
 Prozessleitende Anordnungen von untergeordneter Bedeutung unterzeichnen die Sachbearbeitenden im Namen der Direktion.
-
 4
 
 Organisationsverordnung der Volkswirtschaftsdirektion
@@ -216,7 +220,7 @@ und medialen Angelegenheiten,
 g. Gestaltung und Aktualisierung der Internet- und Intranetseite der
 Direktion,
 
-1. 7. 11 - 73
+1. 7. 13 - 81
 
 5
 
@@ -298,7 +302,7 @@ b. Unterstellungsverhältnisse und Stellvertretungen,
 c. Delegation von Aufgaben und Entscheidkompetenzen,
 d. Zeichnungsbefugnisse und Kompetenzen der Mitarbeitenden,
 e. Zuständigkeiten für die Kommunikation.
-1. 7. 11 - 73
+1. 7. 13 - 81
 
 7
 
@@ -379,7 +383,7 @@ b. Verkehr mit Regierungsmitgliedern des Bundes und anderer Kantone,
 c. Verkehr mit den anderen Mitgliedern des Regierungsrates,
 d. Verkehr mit dem Staatsschreiber oder der Staatsschreiberin,
 
-1. 7. 11 - 73
+1. 7. 13 - 81
 
 9
 
@@ -477,7 +481,7 @@ Veräusserungen von nicht mehr benötigten Vermögenswerten des Verwaltungsverm�
 4 Im Abwesenheitsfall wird die Direktionsvorsteherin oder der
 Direktionsvorsteher durch die Generalsekretärin oder den Generalsekretär vertreten.
 
-1. 7. 11 - 73
+1. 7. 13 - 81
 
 11
 
@@ -566,7 +570,7 @@ der Direktion erstellt.
 Erscheinung ihres Auftritts der Bedeutung der Angelegenheit und der
 Funktion der oder des Mitarbeitenden zu entsprechen.
 
-1. 7. 11 - 73
+1. 7. 13 - 81
 
 13
 
@@ -587,6 +591,16 @@ der Volkswirtschaftsdirektion betroffen, sprechen sich die Kommunikationsbeauftr
 § 30. Die Verwaltungseinheiten sind dafür verantwortlich, dass
 die Vorgaben des Öffentlichkeitsprinzips in ihrem Zuständigkeitsbereich erfüllt sind. Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten der
 Direktion, ist es dem Generalsekretariat zu überweisen. Das Generalsekretariat sorgt für eine einheitliche Umsetzung des Öffentlichkeitsprinzips in der Direktion.
+
+Verwendung
+von Informationen, die unter
+das Amtsgeheimnis fallen
+
+§ 30 a.9 Den Mitarbeitenden ist es untersagt, Informationen, die
+unter das Amtsgeheimnis fallen, zu verwenden, um einen persönlichen
+Vorteil für sich oder andere zu erlangen. Sie geben gestützt auf diese
+Informationen keine Empfehlungen oder Hinweise ab. Dies gilt insbesondere dann, wenn das Bekanntwerden nicht öffentlich bekannter
+Informationen den Wert von Effekten und Devisen in unvorhersehbarer Weise beeinflussen könnte.
 
 5. Teil: Schlussbestimmungen
 Umsetzung
@@ -610,8 +624,6 @@ LS 172.1.
 5 LS 611.2.
 6 LS 740.1.
 7 LS 740.4.
-8 Fassung gemäss Vfg. vom 10. März 2011 (OS 66, 356; ABl 2011, 901). In Kraft
-seit 1. Mai 2011.
 2
 
 14
@@ -619,6 +631,22 @@ seit 1. Mai 2011.
 Organisationsverordnung der Volkswirtschaftsdirektion
 
 172.110.4
+
+8
+
+Fassung gemäss Vfg. vom 10. März 2011 (OS 66, 356; ABl 2011, 901). In Kraft
+seit 1. Mai 2011.
+9 Eingefügt durch Vfg. vom 15. März 2013 (OS 68, 217; ABl 2013-03-28). In
+Kraft seit 1. Juli 2013.
+10 Fassung gemäss Vfg. vom 15. März 2013 (OS 68, 217; ABl 2013-03-28). In
+Kraft seit 1. Juli 2013.
+1. 7. 13 - 81
+
+15
+
+172.110.4
+
+Organisationsverordnung der Volkswirtschaftsdirektion
 
 Anhang 1: Gliederung der Ämter
 § 14 OV VD
@@ -659,9 +687,7 @@ des Staatsstrassenvorhabens aus dem Richtplan.
 2 In allen anderen Fällen entscheidet die Direktionsvorsteherin
 oder der Direktionsvorsteher.
 
-1. 7. 11 - 73
-
-15
+16
 
 172.110.4
 
@@ -766,4 +792,6 @@ Prozesse führen und
 Vergleiche abschliessen
 bis zum Streitwert von
 
-16
+1. 7. 13 - 81
+
+17
