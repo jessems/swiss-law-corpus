@@ -4,22 +4,177 @@ sr: "0.632.401.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/584"
 title: "Protocole n<sup>o</sup> 3 du 15 décembre 2005 relatif à la définition de la notion de «Produits originaires» et aux méthodes de coopération administrative de l'accord (avec annexes et déclarations communes)"
 lang: "fr"
-version: "2009-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/584/20090713/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-584-20090713-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/584/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-584-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.632.401.3
-
 Texte original
+
+0.632.401.3
 
 Protocole no 3
 relatif à la définition de la notion de «produits originaires»
 et aux méthodes de coopération administrative de l’accord
-Signé le 28 avril 20041
-Entré en vigueur le 28 avril 2004
+Signé le 15 décembre 20051
+Entré en vigueur le 15 décembre 2005
 
-(Etat le 13 juillet 2009)
+(Etat le 1er juillet 2013)
+
+Table des matières
+Titre I
+Dispositions générales
+Art. 1
+
+Définitions
+
+Titre II
+Définition de la notion de «produits originaires»
+Art. 2
+
+Conditions générales
+
+Art. 3
+
+Cumul dans la Communauté
+
+Art. 4
+
+Cumul en Suisse
+
+Art. 5
+
+Produits entièrement obtenus
+
+Art. 6
+
+Produits suffisamment ouvrés ou transformés
+
+Art. 7
+
+Ouvraisons ou transformations insuffisantes
+
+Art. 8
+
+Unité à prendre en considération
+
+Art. 9
+
+Accessoires, pièces de rechange et outillages
+
+Art. 10 Assortiments
+Art. 11 Eléments neutres
+
+Titre III
+Conditions territoriales
+Art. 12 Principe de territorialité
+Art. 13 Transport direct
+Art. 14 Expositions
+
+RO 2013 2833
+1
+D no 3/2005 du Comité mixte Suisse - UE, applicable à partir du 1er janv. 2006
+(RS 0.632.401.31).
+
+1
+
+0.632.401.3
+
+Tarifs douaniers
+
+Titre IV
+Ristourne ou exonération des droits de douane
+Art. 15 Interdiction des ristournes ou exonérations des droits de douane
+
+Titre V
+Preuve de l’origine
+Art. 16 Conditions générales
+Art. 17 Procédure de délivrance d’un certificat de circulation des marchandises
+EUR.1 ou EUR-MED
+Art. 18 Certificats de circulation des marchandises EUR.1 ou EUR-MED délivrés
+a posteriori
+Art. 19 Délivrance d’un duplicata du certificat de circulation des marchandises
+EUR.1 ou EUR-MED
+Art. 20 Délivrance de certificats de circulation des marchandises EUR.1 ou
+EUR-MED sur la base de la preuve de l’origine délivrée ou établie
+antérieurement
+Art. 21 Séparation comptable
+Art. 22 Conditions d’établissement d’une déclaration sur facture ou d’une
+déclaration sur facture EUR-MED
+Art. 23 Exportateur agréé
+Art. 24 Validité de la preuve de l’origine
+Art. 25 Production de la preuve de l’origine
+Art. 26 Importation par envois échelonnés
+Art. 27 Exemptions de la preuve de l’origine
+Art. 28 Documents probants
+Art. 29 Conservation des preuves de l’origine et des documents probants
+Art. 30 Discordances et erreurs formelles
+Art. 31 Montants exprimés en euros
+
+Titre VI
+Méthodes de coopération administrative
+Art. 32 Assistance mutuelle
+Art. 33 Contrôle de la preuve de l’origine
+Art. 34 Règlement des litiges
+Art. 35 Sanctions
+Art. 36 Zones franches
+2
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
+Titre VII
+Ceuta et melilla
+Art. 37 Application du protocole
+Art. 38 Conditions particulières
+
+Titre VIII
+Dispositions finales
+Art. 39 Modifications du protocole
+Art. 40 Dispositions transitoires relatives aux marchandises en transit ou en
+entrepôt
+
+Liste des annexes
+Annexe I:
+
+Notes introductives à la liste de l’annexe II
+
+Annexe II:
+
+Liste des ouvraisons ou des transformations à appliquer aux
+matières non originaires pour que le produit transformé puisse
+obtenir le caractère originaire
+
+Annexe III a:
+
+Modèles de certificat de circulation des marchandises EUR.1 et
+de demande de certificat de circulation des marchandises EUR.1
+
+Annexe III b:
+
+Modèles de certificat de circulation des marchandises EUR-MED
+et de demande de certificat de circulation des marchandises
+EUR-MED
+
+Annexe IV a:
+
+Texte de la déclaration sur facture
+
+Annexe IV b:
+
+Texte de la déclaration sur facture EUR-MED
+
+Déclarations communes
+Déclaration commune concernant la Principauté d’Andorre
+Déclaration commune concernant la République de Saint-Marin
+
+3
+
+0.632.401.3
+
+Tarifs douaniers
 
 Titre I
 Dispositions générales
@@ -27,7 +182,12 @@ Art. 1
 
 Définitions
 
-Aux fins du présent Protocole, on entend par:
+Aux fins du présent protocole, on entend par:
+
+2
+
+4
+
 a)
 
 «fabrication», toute ouvraison ou transformation, y compris l’assemblage ou
@@ -36,7 +196,7 @@ les opérations spécifiques;
 b)
 
 «matière», tout ingrédient, toute matière première, tout composant ou toute
-partie, etc. utilisé dans la fabrication du produit;
+partie, etc., utilisé dans la fabrication du produit;
 
 c)
 
@@ -50,12 +210,14 @@ e)
 
 «valeur en douane», la valeur déterminée conformément à l’accord de 1994
 relatif à la mise en œuvre de l’art. VII de l’accord général sur les tarifs
-douaniers et le commerce2 (accord sur la valeur en douane de l’OMC);
+douaniers et le commerce (accord sur la valeur en douane de l’OMC)2;
 
 f)
 
-«prix départ usine», le prix payé pour le produit au fabricant de la Communauté ou de la Suisse dans l’entreprise duquel s’est effectuée la dernière ouvraison ou transformation, y compris la valeur de toutes les matières mises
-en œuvre et déduction faite de toutes les taxes intérieures qui sont ou peuvent être restituées lorsque le produit obtenu est exporté;
+«prix départ usine», le prix payé pour le produit au fabricant de la Communauté ou de Suisse dans l’entreprise duquel s’est effectuée la dernière
+ouvraison ou transformation, y compris la valeur de toutes les matières
+mises en œuvre et déduction faite de toutes les taxes intérieures qui sont ou
+peuvent être restituées lorsque le produit obtenu est exporté;
 
 g)
 
@@ -69,44 +231,39 @@ h)
 «valeur des matières originaires», la valeur de ces matières telle que définie
 au point g) appliqué mutatis mutandis;
 
-RO 2005 3599
-1
-D 1/2004 du Comité mixte Suisse - UE, applicable à partir du 1er juillet 2002
-(RS 0.632.401.31).
-2
-RS 0.632.20 annexe 1A.1
-
-1
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
 i)
 
 «valeur ajoutée», le prix départ usine, diminué de la valeur en douane de
 toutes les matières utilisées qui sont originaires des autres pays visés aux
-art. 3 et 4, ou, si la valeur en douane n’est pas connue ou ne peut être établie,
-le premier prix vérifiable payé pour les matières dans la Communauté ou en
-Suisse.
+art. 3 et 4 avec lesquels le cumul est applicable, ou, si la valeur en douane
+n’est pas connue ou ne peut être établie, le premier prix vérifiable payé pour
+les matières dans la Communauté ou en Suisse;
 
 j)
 
 «chapitres» et «positions», les chapitres et les positions (à quatre chiffres)
-utilisés dans la nomenclature qui constitue le système harmonisé de désignation et de codification des marchandises, dénommé dans le présent Protocole
+utilisés dans la nomenclature qui constitue le système harmonisé de désignation et de codification des marchandises, dénommé dans le présent protocole
 «système harmonisé» ou «SH»;
 
 k)
 
-«classé», le terme faisant référence au classement d’un produit ou d’une matière dans une position déterminée;
+«classé», le terme faisant référence au classement d’un produit ou d’une
+matière dans une position déterminée;
 
 l)
 
 «envoi», les produits envoyés simultanément par un même exportateur à un
 même destinataire ou transportés sous le couvert d’un document de transport
+
+RS 0.632.20 annexe 1A.9
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
 unique de l’exportateur au destinataire ou, en l’absence d’un tel document,
 couverts par une facture unique;
-
 m) «territoires», les territoires, y compris les eaux territoriales.
 
 Titre II
@@ -115,8 +272,8 @@ Art. 2
 
 Conditions générales
 
-1. Pour l’application de l’accord, sont considérés comme produits originaires de la
-Communauté:
+1. Aux fins de l’application de l’accord, sont considérés comme produits originaires
+de la Communauté:
 a)
 
 les produits entièrement obtenus dans la Communauté au sens de l’art. 5;
@@ -131,25 +288,19 @@ au sens de l’art. 6;
 c)
 
 les marchandises originaires de l’Espace économique européen (EEE) au
-sens du protocole 4 de l’accord sur l’Espace économique européen.
+sens du protocole 4 à l’accord sur l’Espace économique européen.
 
-2. Pour l’application de l’accord, sont considérés comme produits originaires de
-Suisse:
-
-2
-
+2. Aux fins de l’application de l’accord, sont considérés comme produits originaires
+de Suisse:
 a)
 
 les produits entièrement obtenus en Suisse au sens de l’art. 5;
 
 b)
 
-les produits obtenus en Suisse et contenant des matières qui n’y ont pas été
-entièrement obtenues, à condition que ces matières aient fait l’objet en Suisse d’ouvraisons ou de transformations suffisantes au sens de l’art. 6.
-
-0.632.401.3
-
-Protocole no 3
+les produits obtenus en Suisse et contenant des matières qui n’y ont pas
+été entièrement obtenues, à condition que ces matières aient fait l’objet en
+Suisse d’ouvraisons ou de transformations suffisantes au sens de l’art. 6.
 
 Art. 3
 
@@ -157,85 +308,147 @@ Cumul dans la Communauté
 
 1.3 Sans préjudice des dispositions de l’art. 2, par. 1, des produits sont considérés
 comme originaires de la Communauté s’ils y sont obtenus en incorporant des matières originaires de Suisse (y compris le Liechtenstein)4, d’Islande, de Norvège, de
-Turquie5 ou de la Communauté, conformément aux dispositions du protocole relatif
-aux règles d’origine annexé aux accords entre la Communauté et chacun de ces
-pays, à condition que ces matières aient fait l’objet, dans la Communauté,
-d’ouvraisons ou de transformations allant au-delà des opérations visées à l’art. 7. Il
-n’est pas exigé que ces matières y aient fait l’objet d’ouvraisons ou de transformations suffisantes.
-2. Lorsque les ouvraisons ou transformations effectuées dans la Communauté ne
-vont pas au-delà des opérations visées à l’art. 7, le produit obtenu est considéré
-comme originaire de la Communauté uniquement lorsque la valeur ajoutée y apportée est supérieure à la valeur des matières utilisées originaires d’un des autres pays
-visés au par. 1. Si tel n’est pas le cas, le produit obtenu est considéré comme originaire du pays qui a fourni la plus forte valeur en matières originaires utilisées lors de
-la fabrication dans la Communauté.
-3. Les produits originaires d’un des pays mentionnés au par. 1, qui ne subissent
-aucune ouvraison ou transformation dans la Communauté, conservent leur origine
-lorsqu’ils sont exportés dans un de ces pays.
-4. Le cumul prévu au présent article ne peut être appliqué qu’aux matières et aux
-produits qui ont acquis leur caractère originaire par l’application de règles d’origine
-identiques à celles prévues dans le présent Protocole.
-La Communauté fournira à la Suisse, par l’intermédiaire de la Commission des
-Communautés européennes, les détails des accords et des règles d’origine correspondantes, qui sont appliqués avec les autres pays mentionnés au par. 1. La Commission des Communautés européennes publiera au Journal officiel des Communautés européennes (série C) la date à laquelle le cumul prévu dans le présent article
-peut être appliqué par les pays mentionnés au par. 1, qui ont rempli les conditions
-nécessaires.
-
-3
+Turquie ou de la Communauté, à condition que ces matières aient fait l’objet, dans la
+Communauté, d’ouvraisons ou de transformations allant au-delà des opérations
+visées à l’art. 7. Il n’est pas exigé que ces matières y aient fait l’objet d’ouvraisons
+ou de transformations suffisantes.
+2. Sans préjudice des dispositions de l’art. 2, par. 1, des produits sont considérés
+comme originaires de la Communauté s’ils y sont obtenus en incorporant des matières originaires des Îles Féroé ou d’un pays participant au partenariat euro-médi3
 
 4
+
+Mise à jour selon l’art. 1 ch. 1 de la D no 2/2009 du comité mixte Suisse-CE du
+13 juil. 2009, en vigueur depuis le 13 juil. 2009 (RO 2010 95). Cette mod. s’applique à
+compter du 1er janv. 2007.
+La Principauté de Liechtenstein est en union douanière avec la Suisse et est une partie
+contractante à l’accord sur l’Espace économique européen.
+
 5
 
-Mise à jour selon l'art. 1 ch. 1 des D du Comité mixte CE-Suisse no 2/2005 du
-17 mars 2005 (RS 0.632.401.32) et no 2/2009 du 13 juillet 2009, en vigueur depuis le
-13 juillet 2009 (RS 0.632.401.33). Cette modification s’applique à compter du
-1er janv. 2007.
-La principauté du Liechtenstein est en union douanière avec la Suisse et est une Partie
-Contractante à l’accord sur l’Espace économique européen.
-Le cumul prévu dans cet article ne s’applique pas aux matières originaires de la Turquie
-qui sont reprises dans la liste de l’Annexe V.
-
-3
-
 0.632.401.3
-Art. 4
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Tarifs douaniers
+
+terranéen, fondé sur la déclaration de Barcelone adoptée lors de la Conférence euroméditerranéenne de Barcelone des 27 et 28 novembre 1995, à l’exception de la
+Turquie5, à condition que ces matières aient fait l’objet, dans la Communauté,
+d’ouvraisons ou de transformations allant au-delà des opérations visées à l’art. 7. Il
+n’est pas exigé que ces matières y aient fait l’objet d’ouvraisons ou de transformations suffisantes.
+3. Lorsque les ouvraisons ou transformations effectuées dans la Communauté ne
+vont pas au-delà des opérations visées à l’art. 7, le produit obtenu est considéré
+comme originaire de la Communauté uniquement lorsque la valeur ajoutée y apportée est supérieure à la valeur des matières utilisées originaires d’un des autres pays
+visés aux par. 1 et 2. Si tel n’est pas le cas, le produit obtenu est considéré comme
+originaire du pays qui a fourni la plus forte valeur en matières originaires utilisées
+lors de la fabrication dans la Communauté.
+4. Les produits originaires d’un des pays mentionnés aux par. 1 et 2, qui ne subissent aucune ouvraison ou transformation dans la Communauté, conservent leur
+origine lorsqu’ils sont exportés dans un de ces pays.
+5. Le cumul prévu au présent article ne peut être appliqué qu’aux conditions suivantes:
+a)
+
+un accord commercial préférentiel conforme à l’art. XXIV de l’accord général sur les tarifs douaniers et le commerce (GATT)6 existe entre les pays participant à l’acquisition du caractère originaire et le pays de destination;
+
+b)
+
+les matières et produits ont acquis leur caractère originaire par l’application
+de règles d’origine identiques à celles qui figurent dans le présent protocole;
+et
+
+c)
+
+des avis précisant que les conditions nécessaires à l’application du cumul
+sont remplies ont été publiés au Journal officiel de l’Union européenne
+(série C) et en Suisse conformément à ses propres procédures.
+
+Le cumul prévu au présent article s’applique à partir de la date indiquée dans l’avis
+publié au Journal officiel de l’Union européenne (série C).
+La Communauté fournit à la Suisse, par l’intermédiaire de la Commission des
+Communautés européennes, les détails des accords, notamment leur date d’entrée en
+vigueur et les règles d’origine qui y correspondent, appliqués avec les autres pays
+mentionnés aux par. 1 et 2.
+Art. 4
 
 Cumul en Suisse
 
-1.6 Sans préjudice des dispositions de l’art. 2, par. 2, des produits sont considérés
-comme originaires de Suisse s’ils y sont obtenus en incorporant des matières originaires de Suisse (y compris le Liechtenstein)7, d’Islande, de Norvège, de Turquie8
-ou de la Communauté, conformément aux dispositions du protocole relatif aux
-règles d’origine annexé aux accords entre la Suisse et chacun de ces pays, à condition que ces matières aient fait l’objet, en Suisse, d’ouvraisons ou de transformations
-allant au-delà des opérations visées à l’art. 7. Il n’est pas exigé que ces matières y
-aient fait l’objet d’ouvraisons ou de transformations suffisantes.
-2. Lorsque les ouvraisons ou transformations effectuées en Suisse ne vont pas audelà des opérations visées à l’art. 7, le produit obtenu est considéré comme originaire de Suisse uniquement lorsque la valeur ajoutée y apportée est supérieure à la
-valeur des matières utilisées originaires d’un des autres pays visés au par. 1. Si tel
-n’est pas le cas, le produit obtenu est considéré comme originaire du pays qui a
+1.7 Sans préjudice des dispositions de l’art. 2, par. 2, des produits sont considérés
+comme originaires de Suisse s’ils y sont obtenus en incorporant des matières origi5
+6
+7
+
+6
+
+Algérie, Egypte, Israël, Jordanie, Liban, Maroc, Syrie, Suisse, Cisjordanie et bande de
+Gaza.
+RS 0.632.21
+Mise à jour selon l’art. 1 ch. 1 de la D no 2/2009 du comité mixte Suisse-CE du
+13 juil. 2009, en vigueur depuis le 13 juil. 2009 (RO 2010 95). Cette mod. s’applique à
+compter du 1er janv. 2007.
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
+naires de Suisse (y compris le Liechtenstein)8, d’Islande, de Norvège, de Turquie ou
+de la Communauté, à condition que ces matières aient fait l’objet, en Suisse,
+d’ouvraisons ou de transformations allant au-delà des opérations visées à l’art. 7. Il
+n’est pas exigé que ces matières y aient fait l’objet d’ouvraisons ou de transformations suffisantes.
+2. Sans préjudice des dispositions de l’art. 2, par. 2, des produits sont considérés
+comme originaires de Suisse s’ils y sont obtenus en incorporant des matières originaires des Îles Féroé ou d’un pays participant au partenariat euro-méditerranéen,
+fondé sur la déclaration de Barcelone adoptée lors de la Conférence euro-méditerranéenne de Barcelone des 27 et 28 novembre 1995, à l’exception de la Turquie9, à
+condition que ces matières aient fait l’objet, en Suisse, d’ouvraisons ou de transformations allant au-delà des opérations visées à l’art. 7. Il n’est pas exigé que ces
+matières y aient fait l’objet d’ouvraisons ou de transformations suffisantes.
+3. Lorsque les ouvraisons ou transformations effectuées en Suisse ne vont pas audelà des opérations visées à l’art. 7, le produit obtenu est considéré comme originaire de Suisse uniquement lorsque la valeur ajoutée y apportée est supérieure à la
+valeur des matières utilisées originaires d’un des autres pays visés aux par. 1 et 2. Si
+tel n’est pas le cas, le produit obtenu est considéré comme originaire du pays qui a
 fourni la plus forte valeur en matières originaires utilisées lors de la fabrication en
 Suisse.
-3. Les produits originaires d’un des pays mentionnés au par. 1, qui ne subissent
-aucune ouvraison ou transformation en Suisse, conservent leur origine lorsqu’ils
+4. Les produits originaires d’un des pays mentionnés aux par. 1 et 2, qui ne subissent aucune ouvraison ou transformation en Suisse, conservent leur origine lorsqu’ils
 sont exportés dans un de ces pays.
-4. Le cumul prévu au présent article ne peut être appliqué qu’aux matières et aux
-produits qui ont acquis le caractère originaire par l’application de règles d’origine
-identiques à celles prévues dans le présent Protocole.
-La Suisse fournira à la Communauté, par l’intermédiaire de la Commission des
-Communautés européennes les détails des accords et des règles d’origine correspondantes, qui sont appliqués avec les autres pays mentionnés au par. 1. La Commission
-des Communautés européennes publiera au Journal officiel des Communautés
-européennes (série C) la date à laquelle le cumul, prévu dans le présent article peut
-être appliqué par les pays mentionnés au par. 1, qui ont rempli les conditions nécessaires.
+5. Le cumul prévu au présent article ne peut être appliqué qu’aux conditions suivantes:
+a)
+
+un accord commercial préférentiel conforme à l’art. XXIV de l’accord général sur les tarifs douaniers et le commerce (GATT)10 existe entre les pays
+participant à l’acquisition du caractère originaire et le pays de destination;
+
+b)
+
+les matières et produits ont acquis leur caractère originaire par l’application
+de règles d’origine identiques à celles qui figurent dans le présent protocole;
+et
+
+c)
+
+des avis précisant que les conditions nécessaires à l’application du cumul
+sont remplies ont été publiés au Journal officiel de l’Union européenne
+(série C) et en Suisse conformément à ses propres procédures.
+
+Le cumul prévu au présent article s’applique à partir de la date indiquée dans l’avis
+publié au Journal officiel de l’Union européenne (série C).
+
+8
+9
+10
+
+La Principauté de Liechtenstein est en union douanière avec la Suisse et est une partie
+contractante à l’accord sur l’Espace économique européen.
+Algérie, Egypte, Israël, Jordanie, Liban, Maroc, Syrie, Suisse, Cisjordanie et bande de
+Gaza.
+RS 0.632.21
+
+7
+
+0.632.401.3
+
+Tarifs douaniers
+
+La Suisse fournit à la Communauté, par l’intermédiaire de la Commission des
+Communautés européennes, les détails des accords, notamment leur date d’entrée en
+vigueur et les règles d’origine qui y correspondent, appliqués avec les autres pays
+mentionnés aux par. 1 et 2.
 Art. 5
 
 Produits entièrement obtenus
 
 1. Sont considérés comme entièrement obtenus dans la Communauté ou en Suisse:
-
-6
-
-7
-8
-
-4
-
 a)
 
 les produits minéraux extraits de leurs sols ou de leurs fonds de mers ou
@@ -248,19 +461,6 @@ les produits du règne végétal qui y sont récoltés;
 c)
 
 les animaux vivants qui y sont nés et élevés;
-
-Mise à jour selon l'art. 1 ch. 1 des D du Comité mixte CE-Suisse no 2/2005 du
-17 mars 2005 (RS 0.632.401.32) et no 2/2009 du 13 juillet 2009, en vigueur depuis le
-13 juillet 2009 (RS 0.632.401.33). Cette modification s’applique à compter du
-1er janv. 2007.
-La principauté du Liechtenstein est en union douanière avec la Suisse et est une Partie
-Contractante à l’accord sur l’Espace économique européen
-Le cumul prévu dans cet article ne s’applique pas aux matières originaires de la Turquie
-qui sont reprises dans la liste de l’Annexe V.
-
-0.632.401.3
-
-Protocole no 3
 
 d)
 
@@ -290,7 +490,7 @@ les déchets provenant d’opérations manufacturières qui y sont effectuées;
 
 j)
 
-les produits extraits du sol ou du sous-sol marin situé hors de leurs eaux territoriales, pour autant qu’elles aient des droits exclusifs d’exploitation sur ce
+les produits extraits du sol ou du sous-sol marin situé hors de leurs eaux territoriales, pour autant qu’ils aient des droits exclusifs d’exploitation sur ce
 sol ou sous-sol;
 
 k)
@@ -298,8 +498,11 @@ k)
 les marchandises qui y sont fabriquées exclusivement à partir de produits
 visés aux points a) à j).
 
-2. Les expressions «leurs navires» et «leurs navires-usines» au par. 1 points f) et g)
-ne sont applicables qu’aux navires et navires-usines:
+2. Les expressions «leurs navires» et «leurs navires-usines» au par. 1, points f) et g),
+ne sont applicables qu’aux navires et aux navires-usines:
+
+8
+
 a)
 
 qui sont immatriculés ou enregistrés dans un Etat membre de la Communauté ou en Suisse;
@@ -311,43 +514,43 @@ qui battent pavillon d’un Etat membre de la Communauté ou de la Suisse;
 c)
 
 qui appartiennent au moins à 50 % à des ressortissants des Etats membres de
-la Communauté ou de la Suisse ou à une société dont le siège principal est
+la Communauté ou de Suisse ou à une société dont le siège principal est
 situé dans l’un de ces Etats, dont le ou les gérants, le président du conseil
 d’administration ou de surveillance et la majorité des membres de ces
 conseils sont des ressortissants des Etats membres de la Communauté ou de
-la Suisse et dont, en outre, en ce qui concerne les sociétés de personnes ou
-les sociétés à responsabilité limitée, la moitié du capital au moins appartient
-à ces Etats, à des collectivités publiques ou à des ressortissants desdits Etats;
+Suisse et dont, en outre, en ce qui concerne les sociétés de personnes ou les
+sociétés à responsabilité limitée, la moitié du capital au moins appartient à
+ces Etats, à des collectivités publiques ou à des ressortissants desdits Etats;
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 d)
 
+0.632.401.3
+
 dont l’état-major est composé de ressortissants des Etats membres de la
-Communauté ou de la Suisse; et
+Communauté ou de Suisse;
+et
 
 e)
 
-dont l’équipage est composé, dans une proportion de 75 % au moins, de ressortissants des Etats membres de la Communauté ou de la Suisse.
-
 Art. 6
 
+dont l’équipage est composé, dans une proportion de 75 % au moins, de ressortissants des Etats membres de la Communauté ou de Suisse.
 Produits suffisamment ouvrés ou transformés
 
 1. Pour l’application de l’art. 2, les produits non entièrement obtenus sont considérés comme suffisamment ouvrés ou transformés lorsque les conditions indiquées
 dans la liste de l’annexe II sont remplies.
 Les conditions visées ci-dessus indiquent, pour tous les produits couverts par
 l’accord, l’ouvraison ou la transformation qui doit être effectuée sur les matières non
-originaires mises en œuvre dans la fabrication de ces produits, et s’appliquent exclusivement à ces matières. Il s’ensuit que, si un produit qui a acquis le caractère origi5
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-naire en remplissant les conditions fixées dans la liste pour ce même produit est mis
+originaires mises en œuvre dans la fabrication de ces produits, et s’appliquent exclusivement à ces matières. Il s’ensuit que, si un produit qui a acquis le caractère originaire en remplissant les conditions fixées dans la liste pour ce même produit est mis
 en œuvre dans la fabrication d’un autre produit, les conditions applicables au produit
 dans lequel il est incorporé ne lui sont pas applicables, et il n’est pas tenu compte
 des matières non originaires qui peuvent avoir été mises en œuvre dans sa fabrication.
-2. Nonobstant le par. 1, les matières non originaires qui, conformément aux conditions fixées dans la liste pour un produit déterminé, ne doivent pas être mises en
-œuvre dans la fabrication de ce produit peuvent néanmoins l’être, à condition que:
+2. Nonobstant le par. 1, les matières non originaires qui, conformément aux conditions fixées dans la liste de l’annexe II pour un produit déterminé, ne doivent pas
+être mises en œuvre dans la fabrication de ce produit peuvent néanmoins l’être, à
+condition que:
 a)
 
 leur valeur totale n’excède pas 10 % du prix départ usine du produit;
@@ -358,19 +561,15 @@ l’application du présent paragraphe n’entraîne pas un dépassement du ou d
 pourcentages indiqués sur la liste en ce qui concerne la valeur maximale des
 matières non originaires.
 
-Le présent paragraphe ne s’applique pas aux produits relevant des chap. 50 à 63 du
-système harmonisé.
+Le présent paragraphe ne s’applique pas aux produits relevant des chapitres 50 à 63
+du système harmonisé.
 3. Les par. 1 et 2 s’appliquent sous réserve de l’art. 7.
 Art. 7
 
 Ouvraisons ou transformations insuffisantes
 
 1. Sans préjudice du par. 2, les opérations suivantes sont considérées comme des
-ouvraisons ou transformations insuffisantes pour conférer le caractère de produits
-originaires, que les conditions de l’art. 6 soient ou non remplies:
-
-6
-
+ouvraisons ou des transformations insuffisantes pour conférer le caractère de produits originaires, que les conditions de l’art. 6 soient ou non remplies:
 a)
 
 les manipulations destinées à assurer la conservation en l’état des produits
@@ -384,6 +583,12 @@ c)
 
 le lavage, le nettoyage, le dépoussiérage, l’enlèvement d’oxyde, d’huile, de
 peinture ou d’autres revêtements;
+
+9
+
+0.632.401.3
+
+Tarifs douaniers
 
 d)
 
@@ -424,10 +629,6 @@ l)
 
 l’apposition ou l’impression sur les produits ou sur leurs emballages de marques, d’étiquettes, de logos et d’autres signes distinctifs similaires;
 
-0.632.401.3
-
-Protocole no 3
-
 m) le simple mélange de produits, même d’espèces différentes;
 n)
 
@@ -436,7 +637,7 @@ démontage de produits en parties;
 
 o)
 
-le cumul de deux ou plusieurs opérations visées aux points (a) à (n);
+le cumul de deux ou de plusieurs opérations visées aux points a) à n);
 
 p)
 
@@ -450,7 +651,7 @@ Art. 8
 
 Unité à prendre en considération
 
-1. L’unité à prendre en considération pour l’application du présent Protocole est le
+1. L’unité à prendre en considération pour l’application du présent protocole est le
 produit retenu comme unité de base pour la détermination du classement fondée sur
 la nomenclature du système harmonisé.
 Il s’ensuit que:
@@ -463,12 +664,19 @@ b)
 
 lorsqu’un envoi est composé d’un certain nombre de produits identiques
 classés sous la même position du système harmonisé, les dispositions du
-présent Protocole s’appliquent à chacun de ces produits considérés individuellement.
+présent protocole s’appliquent à chacun de ces produits considérés individuellement.
 
 2. Lorsque, par application de la règle générale no 5 du système harmonisé, les
 emballages sont classés avec le produit qu’ils contiennent, ils doivent être considérés
 comme formant un tout avec le produit aux fins de la détermination de l’origine.
+10
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
 Art. 9
+
+0.632.401.3
 
 Accessoires, pièces de rechange et outillages
 
@@ -482,13 +690,7 @@ Les assortiments au sens de la règle générale no 3 du système harmonisé son
 non originaires est considéré comme originaire dans son ensemble, à condition que
 la valeur des articles non originaires n’excède pas 15 % du prix départ usine de
 l’assortiment.
-
-7
-
-0.632.401.3
 Art. 11
-
-Régime tarifaire selon les accords avec la CEE et la CECA
 
 Eléments neutres
 
@@ -525,9 +727,15 @@ considérées comme étant non originaires, à moins qu’il puisse être démon
 satisfaction des autorités douanières:
 a)
 
-que les marchandises retournées sont les mêmes que celles qui ont été exportées; et
+que les marchandises retournées sont les mêmes que celles qui ont été exportées;
+et
 
+11
+
+0.632.401.3
 b)
+
+Tarifs douaniers
 
 qu’elles n’ont pas subi d’opérations au-delà de ce qui est nécessaire pour assurer leur conservation en l’état pendant qu’elles étaient dans ce pays ou
 qu’elles étaient exportées.
@@ -535,59 +743,64 @@ qu’elles étaient exportées.
 3. L’acquisition du caractère originaire dans les conditions énoncées au titre II n’est
 pas affectée par une ouvraison ou transformation effectuée en dehors de la Communauté ou de Suisse sur les matières exportées de la Communauté ou de Suisse et
 ultérieurement réimportées, à condition que:
-
-8
-
 a)
 
 lesdites matières soient entièrement obtenues dans la Communauté ou en
 Suisse ou qu’elles y aient subi, avant leur exportation, une ouvraison ou
-transformation allant au-delà des opérations visées à l’art. 7; et
+transformation allant au-delà des opérations visées à l’art. 7;
 
+et
 b)
 
 qu’il puisse être démontré à la satisfaction des autorités douanières:
 i) que les marchandises réimportées résultent de l’ouvraison ou de la
-transformation des matières exportées; et
+transformation des matières exportées,
+et
 ii) que la valeur ajoutée totale acquise en dehors de la Communauté ou de
 Suisse par l’application du présent article n’excède pas 10 % du prix
 usine du produit final pour lequel le caractère originaire est allégué.
 
-0.632.401.3
-
-Protocole no 3
-
-4. Pour l’application du par. 3, les conditions énumérées au titre II et concernant
-l’acquisition du caractère originaire ne s’appliquent pas aux ouvraisons ou transformations effectuées en dehors de la Communauté ou de Suisse. Néanmoins, lorsque,
-dans la liste de l’annexe II, une règle fixant la valeur maximale de toutes matières
-non originaires mises en œuvre est appliquée pour la détermination du caractère
-originaire du produit final, la valeur totale des matières non-originaires mises en
-œuvre sur le territoire de la partie concernée et la valeur ajoutée totale acquise en
-dehors de la Communauté ou de Suisse par application du présent article ne doivent
-pas excéder le pourcentage indiqué.
-5. Pour l’application des par. 3 et 4, on entend par «valeur ajoutée totale»
-l’ensemble des coûts accumulés en dehors de la Communauté ou de Suisse, y compris la valeur des matières qui y sont ajoutées.
-6. Les par. 3 et 4 ne s’appliquent pas aux produits qui ne remplissent pas les conditions énoncées dans la liste de l’annexe II et qui ne peuvent être considérés comme
+4. Pour l’application du par. 3, les conditions énumérées au titre II concernant
+l’acquisition du caractère originaire ne s’appliquent pas aux ouvraisons ou aux
+transformations effectuées en dehors de la Communauté ou de Suisse. Néanmoins,
+lorsque, dans la liste de l’annexe II, une règle fixant la valeur maximale de toutes
+matières non originaires mises en œuvre est appliquée pour la détermination du
+caractère originaire du produit final, la valeur totale des matières non originaires
+mises en œuvre sur le territoire de la partie concernée et la valeur ajoutée totale
+acquise en dehors de la Communauté ou de Suisse par application du présent article
+ne doivent pas excéder le pourcentage indiqué.
+5. Pour l’application des par. 3 et 4, on entend par «valeur ajoutée totale» l’ensemble des coûts accumulés en dehors de la Communauté ou de Suisse, y compris la
+valeur des matières qui y sont ajoutées.
+6. Les par. 3 et 4 ne s’appliquent pas aux produits qui ne remplissent pas les conditions énoncées dans la liste de l’annexe II ou qui ne peuvent être considérés comme
 suffisamment ouvrés ou transformés qu’en application de la tolérance générale de
 l’art. 6, par. 2.
-7. Les par. 3 et 4 ne s’appliquent pas aux produits relevant des chap. 50 à 63 du
+7. Les par. 3 et 4 ne s’appliquent pas aux produits relevant des chapitres 50 à 63 du
 système harmonisé.
 8. Les ouvraisons ou transformations effectuées en dehors de la Communauté ou de
 Suisse, dans les conditions prévues par le présent article, sont réalisées sous couvert
 du régime de perfectionnement passif ou de régimes similaires.
+
+12
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
 Art. 13
+
+0.632.401.3
 
 Transport direct
 
 1. Le régime préférentiel prévu par l’accord est applicable uniquement aux produits
-remplissant les conditions du présent Protocole qui sont transportés directement
+remplissant les conditions du présent protocole qui sont transportés directement
 entre la Communauté et la Suisse ou en empruntant les territoires des autres pays
-visés aux art. 3 et 4. Toutefois, le transport de produits constituant un seul envoi peut
-s’effectuer en empruntant d’autres territoires, le cas échéant avec transbordement ou
-entreposage temporaire dans ces territoires, pour autant que les produits restent sous
-la surveillance des autorités douanières du pays de transit ou d’entreposage et qu’ils
-ne subissent pas d’autres opérations que le déchargement ou le rechargement ou
-toute autre opération destinée à assurer leur conservation en l’état.
+visés aux art. 3 et 4 avec lesquels le cumul est applicable. Toutefois, le transport de
+produits constituant un seul envoi peut s’effectuer en empruntant d’autres territoires,
+le cas échéant avec transbordement ou entreposage temporaire dans ces territoires,
+pour autant que les produits restent sous la surveillance des autorités douanières du
+pays de transit ou d’entreposage et qu’ils ne subissent pas d’autres opérations que le
+déchargement ou le rechargement ou toute autre opération destinée à assurer leur
+conservation en l’état.
 Le transport par canalisation des produits originaires peut s’effectuer en empruntant
 des territoires autres que ceux de la Communauté ou de la Suisse.
 2. La preuve que les conditions visées au par. 1 ont été réunies est fournie par la
@@ -596,19 +809,14 @@ a)
 
 soit d’un document de transport unique sous le couvert duquel s’est effectuée la traversée du pays de transit;
 
-9
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
 b)
 
 soit d’une attestation délivrée par les autorités douanières du pays de transit
 contenant:
-i) une description exacte des produits;
+i) une description exacte des produits,
 ii) la date du déchargement et du rechargement des produits, avec, le cas
-échéant, indication des navires ou autres moyens de transport utilisés; et
+échéant, indication des navires ou autres moyens de transport utilisés,
+et
 iii) la certification des conditions dans lesquelles les produits ont séjourné
 dans le pays de transit;
 
@@ -621,40 +829,35 @@ Art. 14
 Expositions
 
 1. Les produits originaires envoyés pour être exposés dans un pays autre que ceux
-visés aux art. 3 et 4 et qui sont vendus, à la fin de l’exposition, en vue d’être importés dans la Communauté ou en Suisse bénéficient à l’importation des dispositions de
-l’accord pour autant qu’il soit démontré à la satisfaction des autorités douanières:
-a)
+visés aux art. 3 et 4 avec lesquels le cumul est applicable et qui sont vendus, à la fin
+de l’exposition, en vue d’être importés dans la Communauté ou en Suisse bénéficient à l’importation des dispositions de l’accord pour autant qu’il soit démontré à la
+satisfaction des autorités douanières:
+a) qu’un exportateur a expédié ces produits de la Communauté ou de Suisse vers le pays de l’exposition et les y a exposés;
+b) que cet exportateur a vendu les produits ou les a cédés à un destinataire
+dans la Communauté ou en Suisse;
+c) que les produits ont été expédiés durant l’exposition ou immédiatement
+après dans l’état où ils ont été expédiés en vue de l’exposition;
+et
 
-qu’un exportateur a expédié ces produits de la Communauté ou de Suisse
-vers le pays de l’exposition et les y a exposés;
-
-b)
-
-que cet exportateur a vendu les produits ou les a cédés à un destinataire dans
-la Communauté ou en Suisse;
-
-c)
-
-que les produits ont été expédiés durant l’exposition ou immédiatement
-après dans l’état où ils ont été expédiés en vue de l’exposition; et
-
-d)
-
-que, depuis le moment où ils ont été expédiés en vue de l’exposition, les
-produits n’ont pas été utilisés à des fins autres que la présentation à cette exposition.
-
-2. Une preuve de l’origine doit être délivrée ou établie conformément aux dispositions du titre V et produite dans les conditions normales aux autorités douanières du
-pays d’importation. La désignation et l’adresse de l’exposition doivent y être indiquées. Au besoin, il peut être demandé une preuve documentaire supplémentaire de
-la nature des produits et des conditions dans lesquelles ils ont été exposés.
-3. Le par. 1 est applicable à toutes les expositions, foires ou manifestations publiques analogues à caractère commercial, industriel, agricole ou artisanal, autres que
-celles qui sont organisées à des fins privées dans des locaux ou magasins commerciaux et qui ont pour objet la vente de produits étrangers, pendant lesquelles les
-produits restent sous contrôle de la douane.
-
-10
+13
 
 0.632.401.3
+d)
 
-Protocole no 3
+Tarifs douaniers
+
+que, depuis le moment où ils ont été expédiés en vue de l’exposition,
+les produits n’ont pas été utilisés à des fins autres que la présentation à
+cette exposition.
+
+2. Une preuve de l’origine est délivrée ou établie conformément aux dispositions du
+titre V et produite dans les conditions normales aux autorités douanières du pays
+d’importation. La désignation et l’adresse de l’exposition y sont indiquées. Au
+besoin, il peut être demandé une preuve documentaire supplémentaire de la nature
+des produits et des conditions dans lesquelles ils ont été exposés.
+3. Le par. 1 est applicable à toutes les expositions, foires ou manifestations publiques analogues à caractère commercial, industriel, agricole ou artisanal, autres que
+celles qui sont organisées à des fins privées dans des locaux ou des magasins commerciaux et qui ont pour objet la vente de produits étrangers, pendant lesquelles les
+produits restent sous contrôle de la douane.
 
 Titre IV
 Ristourne ou exonération des droits de douane
@@ -672,34 +875,35 @@ sous quelque forme que ce soit.
 
 b)
 
-Les produits relevant du chap. 3 et des nºs 1604 et 1605 du système harmonisé et originaires de la Communauté comme prévu à l’art. 2, par. 1, point c),
-pour lesquels une preuve de l’origine est délivrée ou établie conformément
-aux dispositions du titre V, ne bénéficient pas dans la Communauté d’une
-ristourne ou d’une exonération des droits de douane sous quelque forme que
-ce soit.
+Les produits relevant du chapitre 3 et des nos 1604 et 1605 du système harmonisé et originaires de la Communauté comme prévu à l’art. 2, par. 1, point
+c), pour lesquels une preuve de l’origine est délivrée ou établie conformément aux dispositions du titre V, ne bénéficient pas dans la Communauté
+d’une ristourne ou d’une exonération des droits de douane sous quelque
+forme que ce soit.
 
-2. L’interdiction visée au par. 1 s’applique à tout arrangement en vue du remboursement, de la remise ou du non-paiement partiel ou total des droits de douane ou
+2. L’interdiction visée au par. 1 s’applique à tout arrangement en vue du remboursement, de la remise ou du non-paiement partiel ou total des droits de douane ou des
 taxes d’effet équivalent applicables dans la Communauté ou en Suisse aux matières
-mises en œuvre dans la fabrication ainsi qu’aux produits couverts par le par. 1,
-point b), si ce remboursement, cette remise ou ce non-paiement s’applique expressément ou en fait, lorsque les produits obtenus à partir desdites matières sont exportés et non destinés à la consommation nationale.
+mises en œuvre dans la fabrication ainsi qu’aux produits couverts par le par. 1, point
+b), si ce remboursement, cette remise ou ce non-paiement s’applique, expressément
+ou en fait, lorsque les produits obtenus à partir desdites matières sont exportés et non
+destinés à la consommation nationale.
 3. L’exportateur de produits couverts par une preuve de l’origine doit pouvoir
 produire à tout moment, à la demande des autorités douanières, tous les documents
 appropriés établissant qu’aucune ristourne n’a été obtenue pour les matières non
 originaires mises en œuvre dans la fabrication des produits concernés, et que tous les
 droits de douane ou taxes d’effet équivalent applicables à ces matières ont été effectivement acquittés.
-4. Les par. 1 à 3 s’appliquent également aux emballages au sens de l’art. 8, par. 2,
-aux accessoires, pièces de rechange et outillages au sens de l’art. 9 et aux produits
-d’assortiments au sens de l’art. 10, qui ne sont pas originaires.
-5. Les par. 1 à 4 s’appliquent uniquement aux matières couvertes par l’accord. En
-outre, elles ne font pas obstacle à l’application d’un système de restitutions à
-l’exportation pour les produits agricoles, applicable à l’exportation conformément
-aux dispositions de l’accord.
+14
 
-11
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+4. Les par. 1 à 3 s’appliquent également aux emballages au sens de l’art. 8, par. 2,
+aux accessoires, aux pièces de rechange et aux outillages au sens de l’art. 9 et aux
+produits d’assortiments au sens de l’art. 10, qui ne sont pas originaires.
+5. Les par. 1 à 4 s’appliquent uniquement aux matières couvertes par l’accord. En
+outre, ils ne font pas obstacle à l’application d’un système de restitutions à l’exportation pour les produits agricoles, applicable à l’exportation conformément aux
+dispositions de l’accord.
 
 Titre V
 Preuve de l’origine
@@ -709,319 +913,370 @@ Conditions générales
 
 1. Les produits originaires de la Communauté bénéficient des dispositions de
 l’accord à l’importation en Suisse, de même que les produits originaires de Suisse à
-l’importation dans la Communauté, sur présentation:
+l’importation dans la Communauté, sur présentation d’une des preuves de l’origine
+suivantes:
 a)
 
-soit d’un certificat de circulation des marchandises EUR.1, dont le modèle
-figure à l’annexe III;
+d’un certificat de circulation des marchandises EUR.1, dont le modèle figure
+à l’annexe III a;
 
 b)
 
-soit, dans les cas visés à l’art. 21, par. 1, d’une déclaration, ci-après dénommée «déclaration sur facture», établie par l’exportateur sur une facture, un
-bon de livraison ou tout autre document commercial, décrivant les produits
-concernés d’une manière suffisamment détaillée pour pouvoir les identifier.
-Le texte de cette «déclaration sur facture» figure en annexe IV.
+d’un certificat de circulation des marchandises EUR-MED, dont le modèle
+figure à l’annexe III b;
 
-2. Nonobstant le par. 1, dans les cas visés à l’art. 26, les produits originaires au sens
-du présent Protocole sont admis au bénéfice de l’accord sans qu’il soit nécessaire de
-produire aucun des documents visés ci-dessus.
+c)
+
+dans les cas visés à l’art. 22, par. 1, d’une déclaration, ci-après dénommée
+«déclaration sur facture» ou «déclaration sur facture EUR-MED», établie
+par l’exportateur sur une facture, un bon de livraison ou tout autre document
+commercial, décrivant les produits concernés d’une manière suffisamment
+détaillée pour pouvoir les identifier. Les textes des déclarations sur facture
+figurent aux annexes IV a et b.
+
+2. Nonobstant le par. 1, dans les cas visés à l’art. 27, les produits originaires au sens
+du présent protocole sont admis au bénéfice de l’accord sans qu’il soit nécessaire de
+produire aucune des preuves de l’origine visées ci-dessus.
 Art. 17
 
-Procédure de délivrance d’un certificat de circulation
-des marchandises EUR.1
+Procédure de délivrance d’un certificat de circulation des
+marchandises EUR.1 ou EUR-MED
 
-1. Le certificat de circulation des marchandises EUR.1 est délivré par les autorités
-douanières du pays d’exportation sur demande écrite établie par l’exportateur ou,
-sous la responsabilité de celui-ci, par son représentant habilité.
-2. À cet effet, l’exportateur ou son représentant habilité remplissent le certificat de
-circulation des marchandises EUR.1 et le formulaire de demande dont les modèles
-figurent à l’annexe III. Ces formulaires sont complétés dans l’une des langues dans
-lesquelles l’accord est rédigé, conformément aux dispositions du droit interne du
-pays d’exportation. Les formulaires remplis à la main doivent être complétés à
-l’encre et en caractères d’imprimerie. Les produits doivent être désignés dans la case
-réservée à cet effet, sans interligne. Lorsque la case n’est pas complètement remplie,
-un trait horizontal doit être tiré en dessous de la dernière ligne de la désignation,
-l’espace non utilisé devant être bâtonné.
-3. L’exportateur sollicitant la délivrance d’un certificat de circulation des marchandises EUR.1 doit pouvoir présenter à tout moment, à la demande des autorités douanières du pays d’exportation où le certificat de circulation des marchandises EUR.1
-est délivré, tous les documents appropriés prouvant le caractère originaire des produits concernés ainsi que le respect des autres conditions prévues par le présent
-Protocole.
-4. Un certificat de circulation des marchandises EUR.1 est délivré par les autorités
-douanières d’un Etat membre de la Communauté ou de la Suisse si les produits
-concernés peuvent être considérés comme des produits originaires de la Communauté, de Suisse ou de l’un des autres pays visés aux art. 3 et 4 et remplissent les autres
-conditions prévues par le présent Protocole.
-12
+1. Le certificat de circulation des marchandises EUR.1 ou EUR-MED est délivré
+par les autorités douanières du pays d’exportation sur demande écrite établie par
+l’exportateur ou, sous la responsabilité de celui-ci, par son représentant habilité.
+2. A cet effet, l’exportateur ou son représentant habilité remplit le certificat de
+circulation des marchandises EUR.1 ou EUR-MED et le formulaire de demande
+dont les modèles figurent aux annexes III a et b. Ces formulaires sont complétés
+dans l’une des langues dans lesquelles l’accord est rédigé, conformément aux dispositions du droit interne du pays d’exportation. Les formulaires remplis à la main sont
+complétés à l’encre et en caractères d’imprimerie. Les produits sont désignés dans la
+15
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
-5. Les autorités douanières délivrant des certificats de circulation des marchandises
-EUR.1 prennent toutes les mesures nécessaires afin de contrôler le caractère originaire des produits et le respect des autres conditions prévues par le présent Protocole. À cet effet, elles sont habilitées à exiger toutes les preuves et à effectuer tous les
-contrôles des comptes de l’exportateur ou tout autre contrôle qu’elles estiment utile.
-Elles doivent aussi veiller à ce que les formulaires visés au par. 2 soient dûment
-complétés. Elles vérifient notamment si le cadre réservé à la désignation des produits
-a été rempli de façon à exclure toute possibilité d’adjonctions frauduleuses.
-6. La date de délivrance du certificat de circulation des marchandises EUR.1 doit
-être indiquée dans la case 11 du certificat.
-7. Un certificat de circulation des marchandises EUR.1 est délivré par les autorités
-douanières et tenu à la disposition de l’exportateur dès que l’exportation réelle est
-effectuée ou assurée.
+case réservée à cet effet, sans interligne. Lorsque la case n’est pas complètement
+remplie, un trait horizontal est tiré en dessous de la dernière ligne de la désignation,
+l’espace non utilisé étant bâtonné.
+3. L’exportateur sollicitant la délivrance d’un certificat de circulation des marchandises EUR.1 ou EUR-MED doit pouvoir présenter à tout moment, à la demande des
+autorités douanières du pays d’exportation où le certificat de circulation des marchandises EUR.1 ou EUR-MED est délivré, tous les documents appropriés prouvant
+le caractère originaire des produits concernés ainsi que le respect des autres conditions prévues par le présent protocole.
+4. Sans préjudice du par. 5, un certificat de circulation des marchandises EUR.1 est
+délivré par les autorités douanières d’un Etat membre de la Communauté ou de
+Suisse dans les cas suivants:
+–
+
+si les produits concernés peuvent être considérés comme des produits originaires de la Communauté, de Suisse ou de l’un des autres pays visés à
+l’art. 3, par. 1, et à l’art. 4, par. 1, avec lesquels le cumul est applicable, sans
+application du cumul avec des matières originaires de l’un des autres pays
+visés à l’art. 3, par. 2, et à l’art. 4, par. 2, et remplissent les autres conditions
+prévues par le présent protocole;
+
+–
+
+si les produits concernés peuvent être considérés comme des produits originaires de l’un des pays visés à l’art. 3, par. 2, et à l’art. 4, par. 2, avec lesquels le cumul est applicable, sans application du cumul avec des matières
+originaires de l’un des pays visés aux art. 3 et 4, et remplissent les autres
+conditions prévues par le présent protocole, pour autant qu’un certificat de
+circulation des marchandises EUR-MED ou une déclaration sur facture
+EUR-MED ait été établi dans le pays d’origine.
+
+5. Un certificat de circulation des marchandises EUR-MED est délivré par les
+autorités douanières d’un Etat membre de la Communauté ou de Suisse si les produits concernés peuvent être considérés comme des produits originaires de la Communauté, de Suisse ou de l’un des autres pays visés aux art. 3 et 4 avec lesquels le
+cumul est applicable, s’ils remplissent les autres conditions prévues par le présent
+protocole et:
+–
+
+si le cumul a été appliqué avec des matières originaires de l’un des pays
+visés à l’art. 3, par. 2, et à l’art. 4, par. 2;
+
+–
+
+si les produits peuvent être mis en œuvre dans le cadre du cumul comme
+matières dans la fabrication de produits destinés à être exportés dans l’un des
+pays visés à l’art. 3, par. 2, et à l’art. 4, par. 2; ou
+
+–
+
+si les produits peuvent être réexportés du pays de destination dans l’un des
+pays visés à l’art. 3, par. 2, et à l’art. 4, par. 2.
+
+6. Le certificat de circulation des marchandises EUR-MED doit comporter l’une des
+déclarations suivantes, en anglais, dans la case 7:
+
+16
+
+–
+
+si l’origine a été obtenue par l’application du cumul avec des matières originaires d’un ou plusieurs des pays visés aux art. 3 et 4:
+
+–
+
+«CUMULATION APPLIED WITH …» (nom du/des pays);
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
+–
+
+si l’origine a été obtenue sans l’application du cumul avec des matières originaires d’un ou plusieurs des pays visés aux art. 3 et 4:
+
+–
+
+«NO CUMULATION APPLIED.»
+
+7. Les autorités douanières délivrant des certificats de circulation des marchandises
+EUR.1 ou EUR-MED prennent toutes les mesures nécessaires afin de contrôler le
+caractère originaire des produits et le respect des autres conditions prévues par le
+présent protocole. A cet effet, elles sont habilitées à exiger toutes les preuves et à
+effectuer tous les contrôles des comptes de l’exportateur ou tout autre contrôle
+qu’elles estiment utile. Elles doivent aussi veiller à ce que les formulaires visés au
+par. 2 soient dûment complétés. Elles vérifient notamment si le cadre réservé à la
+désignation des produits a été rempli de façon à exclure toute possibilité
+d’adjonctions frauduleuses.
+8. La date de délivrance du certificat de circulation des marchandises EUR.1 ou
+EUR-MED doit être indiquée dans la case 11 du certificat.
+9. Le certificat de circulation des marchandises EUR.1 ou EUR-MED est délivré
+par les autorités douanières et tenu à la disposition de l’exportateur dès que
+l’exportation réelle est effectuée ou assurée.
 Art. 18
 
-Certificats de circulation des marchandises EUR.1
+Certificats de circulation des marchandises EUR.1 ou EUR-MED
 délivrés a posteriori
 
-1. Nonobstant l’art. 17, par. 7, un certificat de circulation des marchandises EUR.1
-peut, à titre exceptionnel, être délivré après l’exportation des produits auxquels il se
-rapporte:
+1. Nonobstant l’art. 17, par. 9, un certificat de circulation des marchandises EUR.1
+ou EUR-MED peut, à titre exceptionnel, être délivré après l’exportation des produits
+auxquels il se rapporte:
 a)
 
 s’il n’a pas été délivré au moment de l’exportation par suite d’erreurs,
-d’omissions involontaires ou de circonstances particulières; ou
+d’omissions involontaires ou de circonstances particulières;
+ou
 
 b)
 
 s’il est démontré à la satisfaction des autorités douanières qu’un certificat de
-circulation des marchandises EUR.1 a été délivré, mais n’a pas été accepté à
-l’importation pour des raisons techniques.
+circulation des marchandises EUR.1 ou EUR-MED a été délivré, mais n’a
+pas été accepté à l’importation pour des raisons techniques.
 
-2. Pour l’application du par. 1, l’exportateur doit indiquer dans sa demande le lieu et
-la date de l’exportation des produits auxquels le certificat de circulation des marchandises EUR.1 se rapporte ainsi que les raisons de sa demande.
-3. Les autorités douanières ne peuvent délivrer un certificat de circulation des
-marchandises EUR.1 a posteriori qu’après avoir vérifié si les indications contenues
-dans la demande de l’exportateur sont conformes à celles du dossier correspondant.
-4. Les certificats EUR.1 délivrés a posteriori doivent être revêtus d’une des mentions
-suivantes:
-ES
-CS
-DA
-DE
-ET
-EL
-EN
-FR
-IT
-LV
+2. Nonobstant l’art. 17, par. 9, un certificat de circulation des marchandises EURMED peut être délivré après l’exportation des produits auxquels il se rapporte et
+pour lesquels un certificat de circulation des marchandises EUR.1 a été délivré au
+moment de l’exportation, pour autant qu’il soit démontré à la satisfaction des autorités douanières que les conditions visées à l’art. 17, par. 5, sont remplies.
+3. Pour l’application des par. 1 et 2, l’exportateur indique dans sa demande le lieu et
+la date de l’exportation des produits auxquels le certificat de circulation des marchandises EUR.1 ou EUR-MED se rapporte ainsi que les raisons de sa demande.
+4. Les autorités douanières ne peuvent délivrer un certificat de circulation des
+marchandises EUR.1 ou EUR-MED a posteriori qu’après avoir vérifié si les indications contenues dans la demande de l’exportateur sont conformes à celles du dossier
+correspondant.
 
-«EXPEDIDO A POSTERIORI»
-«VYSTAVENO DODATEČNĔ»
-«UDSTEDT EFTERFØLGENDE»
-«NACHTRÄGLICH AUSGESTELLT»
-«TAGANTJÄRELE VÄLJA ANTUD»
-«ΕΚΔΟΘΕΝ ΕΚ ΤΩΝ ΥΣΤΕΡΩΝ»
-«ISSUED RETROSPECTIVELY»
-«DÉLIVRÉ A POSTERIORI»
-«RILASCIATO A POSTERIORI»
-«IZSNIEGTS RETROSPEKTĪVI»
-13
+17
 
 0.632.401.3
 
-LT
-HU
-MT
-NL
-PL
-PT
-SL
-SK
-FI
-SV
+Tarifs douaniers
 
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-«RETROSPEKTYVUSIS IŠDAVIMAS»
-«KIADVA VISSZAMENŐLEGES HATÁLLYAL»
-«MAĦRUĠ RETROSPETTIVAMENT»
-«AFGEGEVEN A POSTERIORI»
-«WYSTAWIONE RETROSPEKTYWNIE»
-«EMITIDO A POSTERIORI»
-«IZDANO NAKNADNO»
-«VYSTAVENÉ DODATOČNE»
-«ANNETTU JÄLKIKÄTEEN»
-«UTFÄRDAT I EFTERHAND». 9
-
-5. La mention visée au par. 4 est apposée dans la case «Observations» du certificat
-de circulation des marchandises EUR.1.
+5. Les certificats de circulation des marchandises EUR.1 ou EUR-MED délivrés a
+posteriori sont revêtus de la mention suivante en anglais:
+«ISSUED RETROSPECTIVELY.»
+Les certificats de circulation des marchandises EUR-MED délivrés a posteriori en
+application du par. 2 sont revêtus de la mention suivante en anglais:
+«ISSUED RETROSPECTIVELY (Original EUR.1 No … [lieu et date de délivrance].»
+6. La mention visée au par. 5 est apposée dans la case 7 du certificat de circulation
+des marchandises EUR.1 ou EUR-MED.
 Art. 19
 
-Délivrance d’un duplicata du certificat de circulation
-des marchandises EUR.1
+Délivrance d’un duplicata du certificat de circulation des
+marchandises EUR.1 ou EUR-MED
 
-1. En cas de vol, de perte ou de destruction d’un certificat de circulation des marchandises EUR.1, l’exportateur peut réclamer un duplicata aux autorités douanières
-qui l’ont délivré sur la base des documents d’exportation qui sont en leur possession.
-2. Le duplicata ainsi délivré doit être revêtu d’une des mentions suivantes:
-ES
-CS
-DA
-DE
-ET
-EL
-EN
-FR
-IT
-LV
-LT
-HU
-MT
-NL
-PL
-PT
-SL
-
-9
-
-14
-
-«DUPLICADO»
-«DUPLIKÁT»
-«DUPLIKAT»
-«DUPLIKAT»
-«DUPLIKAAT»
-«ΑΝΤΙΓΡΑΦΟ»
-«DUPLICATE»
-«DUPLICATA»
-«DUPLICATO»
-«DUBLIKĀTS»
-«DUBLIKATAS»
-«MÁSODLAT»
-«DUPLIKAT»
-«DUPLICAAT»
-«DUPLIKAT»
-«SEGUNDA VIA»
-«DVOJNIK»
-
-Nouvelle teneur selon l'art. 1 ch. 2 de la D no 2/2005 du Comité mixte CE-Suisse du
-17 mars 2005 (RS 0.632.401.32).
-
-0.632.401.3
-
-Protocole no 3
-
-SK
-FI
-SV
-
-«DUPLIKÁT»
-«KAKSOISKAPPALE»
-«DUPLIKAT». 10
-
-3. La mention visée au par. 2 est apposée dans la case «Observations» du duplicata
-du certificat de circulation des marchandises EUR.1.
-4. Le duplicata, sur lequel doit être reproduite la date du certificat de circulation des
-marchandises EUR.1 original, prend effet à cette date.
+1. En cas de vol, de perte ou de destruction d’un certificat de circulation des
+marchandises EUR.1 ou EUR-MED, l’exportateur peut réclamer un duplicata aux
+autorités douanières qui l’ont délivré sur la base des documents d’exportation qui
+sont en leur possession.
+2. Le duplicata ainsi délivré est revêtu de la mention suivante en anglais:
+«DUPLICATE.»
+3. La mention visée au par. 2 est apposée dans la case 7 du duplicata du certificat de
+circulation des marchandises EUR.1 ou EUR-MED.
+4. Le duplicata, sur lequel est reproduite la date du certificat de circulation des
+marchandises EUR.1 ou EUR-MED original, prend effet à cette date.
 Art. 20
 
-Délivrance de certificats de circulation des marchandises EUR.1 sur
-la base de la preuve de l’origine délivrée ou établie antérieurement
+Délivrance de certificats de circulation des marchandises EUR.1 ou
+EUR-MED sur la base de la preuve de l’origine délivrée ou établie
+antérieurement
 
 Lorsque des produits originaires sont placés sous le contrôle d’un bureau de douane
 dans la Communauté ou en Suisse, il est possible de remplacer la preuve de l’origine
-initiale par un ou plusieurs certificats de circulation des marchandises EUR.1 aux
-fins de l’envoi de ces produits ou de certains d’entre eux ailleurs dans la Communauté ou en Suisse. Les certificats de circulation des marchandises EUR.1 de remplacement sont délivrés par le bureau de douane sous le contrôle duquel sont placés
-les produits.
-Art. 20bis
+initiale par un ou plusieurs certificats de circulation des marchandises EUR.1 ou
+EUR-MED aux fins de l’envoi de ces produits ou de certains d’entre eux ailleurs
+dans la Communauté ou en Suisse. Les certificats de circulation des marchandises
+EUR.1 ou EUR-MED de remplacement sont délivrés par le bureau de douane sous
+le contrôle duquel sont placés les produits.
+Art. 21
 
 Séparation comptable
 
 1. Lorsque la tenue de stocks distincts de matières originaires et non originaires qui
 sont identiques et interchangeables entraîne un coût ou des difficultés matérielles
 considérables, les autorités douanières peuvent, à la demande écrite des intéressés,
-autoriser le recours à la méthode dite de la «séparation comptable» pour gérer de tels
-stocks.
-2. Cette méthode doit pouvoir garantir que, pour une période de référence donnée,
-le nombre de produits obtenus qui peuvent être considérés comme «originaires» est
-identique à celui qui aurait été obtenu s’il y avait eu séparation physique des stocks.
-3. Les autorités douanières peuvent subordonner l’octroi de l’autorisation aux
-conditions qu’elles estiment appropriées.
-4. Cette méthode est consignée et appliquée conformément aux principes de comptabilité généralement admis qui sont applicables dans le pays où le produit a été
-fabriqué.
-5. Le bénéficiaire de cette facilité peut, selon le cas, établir ou demander des preuves de l’origine pour la quantité de produits qui peuvent être considérés comme
-originaires. À la demande des autorités douanières, le bénéficiaire est tenu de fournir
-une déclaration sur la façon dont ces quantités ont été gérées.
-6. Les autorités douanières contrôlent l’utilisation faite de l’autorisation et peuvent
-révoquer celle-ci à tout moment, dès lors que le bénéficiaire en fait un usage abusif
-de quelque façon que ce soit, ou ne remplit pas l’une des autres conditions fixées
-dans le présent Protocole.
-10
+autoriser le recours à la méthode dite de la «séparation comptable» (ci-après
+dénommée «la méthode») pour gérer de tels stocks.
 
-Nouvelle teneur selon l'art. 1 ch. 3 de la D no 2/2005 du Comité mixte CE-Suisse du
-17 mars 2005 (RS 0.632.401.32).
+18
 
-15
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
-Art. 21
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+2. La méthode doit pouvoir garantir que, pour une période de référence donnée, le
+nombre de produits obtenus qui peuvent être considérés comme «originaires» est
+identique à celui qui aurait été obtenu s’il y avait eu séparation physique des stocks.
+3. Les autorités douanières peuvent subordonner l’octroi de l’autorisation visée au
+par. 1 aux conditions qu’elles estiment appropriées.
+4. La méthode est appliquée et enregistrée conformément aux principes de comptabilité généralement admis qui sont applicables dans le pays où le produit a été
+fabriqué.
+5. Le bénéficiaire de la méthode peut, selon le cas, établir ou demander des preuves
+de l’origine pour la quantité de produits qui peuvent être considérés comme originaires. A la demande des autorités douanières, le bénéficiaire est tenu de fournir une
+déclaration sur la façon dont ces quantités ont été gérées.
+6. Les autorités douanières contrôlent l’utilisation faite de l’autorisation et peuvent
+révoquer celle-ci, dès lors que le bénéficiaire en fait un usage abusif de quelque
+façon que ce soit, ou ne remplit pas l’une des autres conditions fixées dans le présent
+protocole.
+Art. 22
 
-Conditions d’établissement d’une déclaration sur facture
+Conditions d’établissement d’une déclaration sur facture ou d’une
+déclaration sur facture EUR-MED
 
-1. La déclaration sur facture visée à l’art. 16, par. 1, point b) peut être établie:
+1. La déclaration sur facture ou la déclaration sur facture EUR-MED visée à
+l’art. 16, par. 1, point c), peut être établie:
 a)
 
-par un exportateur agréé au sens de l’art. 22; ou
+par un exportateur agréé au sens de l’art. 23;
 
 b)
 
-par tout exportateur pour tout envoi constitué d’un ou plusieurs colis contenant des produits originaires dont la valeur totale n’excède pas 6000 euros.
+par tout exportateur pour tout envoi constitué d’un ou de plusieurs colis
+contenant des produits originaires dont la valeur totale n’excède pas 6000
+EUR.
 
-2. Une déclaration sur facture peut être établie si les produits concernés peuvent être
-considérés comme des produits originaires de la Communauté, de Suisse ou de l’un
-des autres pays visés aux art. 3 et 4, et remplissent les autres conditions prévues par
-le présent Protocole.
-3. L’exportateur établissant une déclaration sur facture doit pouvoir présenter à tout
-moment, à la demande des autorités douanières du pays d’exportation, tous les
-documents appropriés prouvant le caractère originaire des produits concernés ainsi
-que le respect des autres conditions prévues par le présent Protocole.
-4. L’exportateur établit la déclaration sur facture en dactylographiant ou imprimant
-sur la facture, le bon de livraison ou tout autre document commercial la déclaration
-dont le texte figure à l’annexe IV, en utilisant l’une des versions linguistiques de
-cette annexe, conformément aux dispositions du droit interne du pays d’exportation.
-Si la déclaration est établie à la main, elle doit l’être à l’encre et en caractères
-d’imprimerie.
-5. Les déclarations sur facture portent la signature manuscrite originale de
-l’exportateur. Toutefois, un exportateur agréé au sens de l’art. 22 n’est pas tenu de
-signer ces déclarations, à condition de présenter aux autorités douanières du pays
-d’exportation un engagement écrit par lequel il accepte la responsabilité entière de
-toute déclaration sur facture l’identifiant, comme si elle avait été signée de sa propre
-main.
-6. Une déclaration sur facture peut être établie par l’exportateur au moment où les
-produits auxquels elle se rapporte sont exportés ou après exportation, pour autant
-que sa présentation dans l’Etat d’importation n’intervienne pas plus de deux ans
-après l’importation des produits auxquels elle se rapporte.
-Art. 22
+ou
 
-Exportateur agréé
+2. Sans préjudice du par. 3, une déclaration sur facture peut être établie dans les cas
+suivants:
+–
 
-1. Les autorités douanières de l’Etat d’exportation peuvent autoriser tout exportateur, ci-après dénommé «exportateur agréé», effectuant fréquemment des exportations de produits couverts par l’accord et offrant, à la satisfaction des autorités
-douanières, toutes les garanties pour contrôler le caractère originaire des produits
-ainsi que le respect de toutes les autres conditions du présent Protocole, à établir des
-déclarations sur facture, quelle que soit la valeur des produits concernés.
-2. Les autorités douanières peuvent subordonner l’octroi du statut d’exportateur
-agréé à toutes conditions qu’elles estiment appropriées.
-3. Les autorités douanières attribuent à l’exportateur agréé un numéro d’autorisation
-douanière, qui doit figurer sur la déclaration sur facture.
+si les produits concernés peuvent être considérés comme des produits originaires de la Communauté, de Suisse ou de l’un des autres pays visés à
+l’art. 3, par. 1, et à l’art. 4, par. 1, avec lesquels le cumul est applicable, sans
+application du cumul avec des matières originaires de l’un des autres pays
+visés à l’art. 3, par. 2, et à l’art. 4, par. 2, et remplissent les autres conditions
+prévues par le présent protocole;
 
-16
+–
+
+si les produits concernés peuvent être considérés comme des produits originaires de l’un des pays visés à l’art. 3, par. 2, et à l’art. 4, par. 2, avec lesquels le cumul est applicable, sans application du cumul avec des matières
+originaires de l’un des pays visés aux art. 3 et 4, et remplissent les autres
+conditions prévues par le présent protocole, pour autant qu’un certificat de
+circulation des marchandises EUR-MED ou une déclaration sur facture
+EUR-MED ait été établi dans le pays d’origine.
+
+19
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
+3. Une déclaration sur facture EUR-MED peut être établie si les produits concernés
+peuvent être considérés comme des produits originaires de la Communauté, de
+Suisse ou de l’un des autres pays visés aux art. 3 et 4 avec lesquels le cumul est
+applicable, s’ils remplissent les autres conditions prévues par le présent protocole et:
+–
+
+si le cumul a été appliqué avec des matières originaires de l’un des pays
+visés à l’art. 3, par. 2, et à l’art. 4, par. 2;
+
+–
+
+si les produits peuvent être mis en œuvre dans le cadre du cumul comme
+matières dans la fabrication de produits destinés à être exportés dans l’un des
+pays visés à l’art. 3, par. 2, et à l’art. 4, par. 2; ou
+
+–
+
+si les produits peuvent être réexportés du pays de destination dans l’un des
+pays visés à l’art. 3, par. 2, et à l’art. 4, par. 2.
+
+4. Une déclaration sur facture EUR-MED doit comporter l’une des déclarations
+suivantes en anglais:
+–
+
+si l’origine a été obtenue par l’application du cumul avec des matières originaires d’un ou de plusieurs des pays visés aux art. 3 et 4:
+
+–
+
+«CUMULATION APPLIED WITH …» (nom du/des pays);
+
+–
+
+si l’origine a été obtenue sans l’application du cumul avec des matières originaires d’un ou de plusieurs des pays visés aux art. 3 et 4:
+
+–
+
+«NO CUMULATION APPLIED.»
+
+5. L’exportateur établissant une déclaration sur facture ou une déclaration sur facture EUR-MED doit pouvoir présenter à tout moment, à la demande des autorités
+douanières du pays d’exportation, tous les documents appropriés prouvant le caractère originaire des produits concernés ainsi que le respect des autres conditions
+prévues par le présent protocole.
+6. L’exportateur établit la déclaration sur facture ou la déclaration sur facture EURMED en dactylographiant ou en imprimant sur la facture, le bon de livraison ou tout
+autre document commercial la déclaration dont le texte figure aux annexes IV a et b,
+en utilisant l’une des versions linguistiques de ces annexes, conformément aux
+dispositions du droit interne du pays d’exportation. Si la déclaration est établie à la
+main, elle doit l’être à l’encre et en caractères d’imprimerie.
+7. Les déclarations sur facture et les déclarations sur facture EUR-MED portent la
+signature manuscrite originale de l’exportateur. Toutefois, un exportateur agréé au
+sens de l’art. 23 n’est pas tenu de signer ces déclarations, à condition de présenter
+aux autorités douanières du pays d’exportation un engagement écrit par lequel il
+accepte la responsabilité entière de toute déclaration sur facture l’identifiant, comme
+si elle avait été signée de sa propre main.
+8. Une déclaration sur facture ou une déclaration sur facture EUR-MED peut être
+établie par l’exportateur au moment où les produits auxquels elle se rapporte sont
+exportés ou après exportation, pour autant que sa présentation dans l’Etat
+d’importation n’intervienne pas plus de deux ans après l’importation des produits
+auxquels elle se rapporte.
+
+20
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+Art. 23
+
+0.632.401.3
+
+Exportateur agréé
+
+1. Les autorités douanières de l’Etat d’exportation peuvent autoriser tout exportateur (ci-après dénommé «exportateur agréé») effectuant fréquemment des exportations de produits couverts par l’accord et offrant, à la satisfaction des autorités
+douanières, toutes les garanties pour contrôler le caractère originaire des produits
+ainsi que le respect de toutes les autres conditions du présent protocole, à établir des
+déclarations sur facture ou des déclarations sur facture EUR-MED, quelle que soit la
+valeur des produits concernés.
+2. Les autorités douanières peuvent subordonner l’octroi du statut d’exportateur
+agréé à toutes conditions qu’elles estiment appropriées.
+3. Les autorités douanières attribuent à l’exportateur agréé un numéro d’autorisation
+douanière, qui doit figurer sur la déclaration sur facture ou sur la déclaration sur
+facture EUR-MED.
 4. Les autorités douanières contrôlent l’usage qui est fait de l’autorisation par
 l’exportateur agréé.
 5. Les autorités douanières peuvent révoquer l’autorisation à tout moment. Elles
 doivent le faire lorsque l’exportateur agréé n’offre plus les garanties visées au par. 1,
 ne remplit plus les conditions visées au par. 2 ou abuse d’une manière quelconque de
 l’autorisation.
-Art. 23
+Art. 24
 
 Validité de la preuve de l’origine
 
 1. Une preuve de l’origine est valable pendant quatre mois à compter de la date de
-délivrance dans le pays d’exportation et doit être produite dans ce même délai aux
-autorités douanières du pays d’importation.
+délivrance dans le pays d’exportation et est produite dans ce même délai aux autorités douanières du pays d’importation.
 2. Les preuves de l’origine qui sont produites aux autorités douanières du pays
 d’importation après expiration du délai de présentation prévu au par. 1 peuvent être
 acceptées aux fins de l’application du régime préférentiel lorsque le non-respect du
@@ -1029,7 +1284,7 @@ délai est dû à des circonstances exceptionnelles.
 3. En dehors de ces cas de présentation tardive, les autorités douanières du pays
 d’importation peuvent accepter les preuves de l’origine lorsque les produits leur ont
 été présentés avant l’expiration dudit délai.
-Art. 24
+Art. 25
 
 Production de la preuve de l’origine
 
@@ -1039,17 +1294,23 @@ peuvent exiger la traduction d’une preuve de l’origine. Elles peuvent égale
 exiger que la déclaration d’importation soit accompagnée d’une déclaration par
 laquelle l’importateur atteste que les produits remplissent les conditions requises
 pour l’application de l’accord.
-Art. 25
+
+21
+
+0.632.401.3
+Art. 26
+
+Tarifs douaniers
 
 Importation par envois échelonnés
 
 Lorsque, à la demande de l’importateur et aux conditions fixées par les autorités
 douanières du pays d’importation, les produits démontés ou non montés, au sens de
 la règle générale no 2 a) du système harmonisé, relevant des sections XVI et XVII ou
-des no 7308 et 9406 du système harmonisé sont importés par envois échelonnés, une
-seule preuve de l’origine est produite aux autorités douanières lors de l’importation
-du premier envoi.
-Art. 26
+des nos 7308 et 9406 du système harmonisé sont importés par envois échelonnés,
+une seule preuve de l’origine est produite aux autorités douanières lors de
+l’importation du premier envoi.
+Art. 27
 
 Exemptions de la preuve de l’origine
 
@@ -1058,32 +1319,25 @@ preuve de l’origine, les produits qui font l’objet de petits envois adressé
 particuliers par des particuliers ou qui sont contenus dans les bagages personnels des
 voyageurs, pour autant qu’il s’agisse d’importations dépourvues de tout caractère
 commercial, dès lors qu’elles sont déclarées comme répondant aux conditions du
-présent Protocole et qu’il n’existe aucun doute quant à la sincérité d’une telle décla-
-
-17
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-ration. En cas d’envoi par la poste, cette déclaration peut être faite sur la déclaration
+présent protocole et qu’il n’existe aucun doute quant à la sincérité d’une telle déclaration. En cas d’envoi par la poste, cette déclaration peut être faite sur la déclaration
 en douane CN22/CN23 ou sur une feuille annexée à ce document.
 2. Sont considérées comme dépourvues de tout caractère commercial les importations qui présentent un caractère occasionnel et qui portent uniquement sur des
 produits réservés à l’usage personnel ou familial des destinataires ou des voyageurs,
 ces produits ne devant traduire, par leur nature et leur quantité, aucune préoccupation d’ordre commercial.
-3. En outre, la valeur globale de ces produits ne peut pas excéder 500 euros en ce
-qui concerne les petits envois ou 1200 euros en ce qui concerne le contenu des
-bagages personnels des voyageurs.
-Art. 27
+3. En outre, la valeur globale de ces produits ne peut pas excéder 500 EUR en ce
+qui concerne les petits envois ou 1200 EUR en ce qui concerne le contenu des bagages personnels des voyageurs.
+Art. 28
 
 Documents probants
 
-Les documents visés à l’art. 17, par. 3 et à l’art. 21, par. 3, destinés à établir que les
-produits couverts par un certificat de circulation des marchandises EUR.1 ou une
-déclaration sur facture peuvent être considérés comme des produits originaires de la
-Communauté, de Suisse ou de l’un des autres pays visés aux art. 3 et 4 et satisfont
-aux autres conditions du présent Protocole, peuvent notamment se présenter sous les
-formes suivantes:
+Les documents visés à l’art. 17, par. 3, et à l’art. 22, par. 5, destinés à établir que les
+produits couverts par un certificat de circulation des marchandises EUR.1 ou EURMED, une déclaration sur facture ou une déclaration sur facture EUR-MED peuvent
+être considérés comme des produits originaires de la Communauté, de Suisse ou de
+l’un des autres pays visés aux art. 3 et 4 et satisfont aux autres conditions du présent
+protocole, peuvent notamment se présenter sous les formes suivantes:
+
+22
+
 a)
 
 preuve directe des opérations effectuées par l’exportateur ou le fournisseur
@@ -1102,40 +1356,38 @@ documents établissant l’ouvraison ou la transformation des matières subie
 dans la Communauté ou en Suisse, établis ou délivrés dans la Communauté
 ou en Suisse où ces documents sont utilisés conformément au droit interne;
 
-d)
-
-certificats de circulation des marchandises EUR.1 ou déclarations sur facture
-établissant le caractère originaire des matières mises en œuvre, délivrés ou
-établis dans la Communauté ou en Suisse conformément au présent Protocole, ou dans un des autres pays visés aux art. 3 et 4 conformément à des règles
-d’origine identiques aux règles du présent Protocole;
-
-e)
-
-preuve appropriée concernant l’ouvraison ou la transformation effectuée à
-l’extérieur du territoire de la Communauté et de la Suisse en application de
-l’art. 12, prouvant que les exigences dudit article ont été respectées.
-
-Art. 28
-
-Conservation des preuves de l’origine et des documents probants
-
-1. L’exportateur sollicitant la délivrance d’un certificat de circulation des marchandises EUR.1 doit conserver pendant trois ans au moins les documents visés à
-l’art. 17, par. 3.
-2. L’exportateur établissant une déclaration sur facture doit conserver pendant trois
-ans au moins la copie de ladite déclaration sur facture, de même que les documents
-visés à l’art. 21, par. 3.
-18
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
 
-Protocole no 3
+d)
 
-3. Les autorités douanières du pays d’exportation qui délivrent un certificat de
-circulation des marchandises EUR.1 doivent conserver pendant trois ans au moins le
-formulaire de demande visé à l’art. 17, par. 2.
-4. Les autorités douanières du pays d’importation doivent conserver pendant trois
-ans au moins les certificats de circulation des marchandises EUR.1 et les déclarations sur facture qui leur sont présentés.
+certificats de circulation des marchandises EUR.1 ou EUR-MED, déclarations sur facture ou déclarations sur facture EUR-MED établissant le caractère originaire des matières mises en œuvre, délivrés ou établis dans la
+Communauté ou en Suisse conformément au présent protocole ou dans un
+des autres pays visés aux art. 3 et 4 conformément à des règles d’origine
+identiques aux règles du présent protocole;
+
+e)
+
+preuves appropriées concernant l’ouvraison ou la transformation subie en
+dehors de la Communauté ou de Suisse par application de l’art. 12, établissant que les conditions de cet article ont été satisfaites.
+
 Art. 29
+
+Conservation des preuves de l’origine et des documents probants
+
+1. L’exportateur sollicitant la délivrance d’un certificat de circulation des marchandises EUR.1 ou EUR-MED doit conserver pendant trois ans au moins les documents
+visés à l’art. 17, par. 3.
+2. L’exportateur établissant une déclaration sur facture ou une déclaration sur facture EUR-MED doit conserver pendant trois ans au moins la copie de ladite déclaration sur facture, de même que les documents visés à l’art. 22, par. 5.
+3. Les autorités douanières du pays d’exportation qui délivrent un certificat de
+circulation des marchandises EUR.1 ou EUR-MED doivent conserver pendant trois
+ans au moins le formulaire de demande visé à l’art. 17, par. 2.
+4. Les autorités douanières du pays d’importation doivent conserver pendant trois
+ans au moins les certificats de circulation des marchandises EUR.1 ou EUR-MED
+ainsi que les déclarations sur facture et les déclarations sur facture EUR-MED qui
+leur sont présentés.
+Art. 30
 
 Discordances et erreurs formelles
 
@@ -1144,23 +1396,31 @@ de l’origine et celles portées sur les documents produits au bureau de douane
 de l’accomplissement des formalités d’importation des produits n’entraîne pas ipso
 facto la non-validité de la preuve de l’origine, s’il est dûment établi que ce document
 correspond au produit présenté.
-2. Les erreurs formelles manifestes telles que les fautes de frappe dans une preuve de l’origine n’entraînent pas le refus du document si ces erreurs ne sont pas de
+2. Les erreurs formelles manifestes telles que les fautes de frappe dans une preuve
+de l’origine n’entraînent pas le refus du document si ces erreurs ne sont pas de
 nature à mettre en doute l’exactitude des déclarations contenues dans ledit document.
-Art. 30
+Art. 31
 
 Montants exprimés en euros
 
-1. Pour l’application des dispositions de l’art. 21, par. 1, point b) et de l’art. 26,
+1. Pour l’application des dispositions de l’art. 22, par. 1, point b), et de l’art. 27,
 par. 3, lorsque les produits sont facturés dans une monnaie autre que l’euro, les
-montants exprimés dans la monnaie nationale des Etats membres de la Communauté, de Suisse ou des autres pays visés aux art. 3 et 4, équivalents aux montants en
+montants exprimés dans la monnaie nationale des Etats membres de la Communauté, de la Suisse ou des autres pays visés aux art. 3 et 4, équivalents aux montants en
 euros, sont fixés annuellement par chacun des pays concernés.
-2. Un envoi bénéficie des dispositions de l’art. 21, par. 1, point b) ou de l’art. 26,
+23
+
+0.632.401.3
+
+Tarifs douaniers
+
+2. Un envoi bénéficie des dispositions de l’art. 22, par. 1, point b), ou de l’art. 27,
 par. 3, sur la base de la monnaie dans laquelle la facture est libellée, selon le montant
 fixé par le pays concerné.
 3. Les montants à utiliser dans une quelconque monnaie nationale sont la contrevaleur dans cette monnaie des montants exprimés en euros au premier jour ouvrable
-du mois d’octobre. Ces montants sont communiqués à la Commission des Communautés européennes avant le 15 octobre et sont appliqués au 1er janvier de l’année
-suivante. La Commission des Communautés européennes notifie les montants
-considérés à tous les pays concernés.
+du mois d’octobre, chaque année. Ces montants sont communiqués à la Commission
+des Communautés européennes avant le 15 octobre et sont appliqués au 1er janvier
+de l’année suivante. La Commission des Communautés européennes notifie les
+montants considérés à tous les pays concernés.
 4. Un pays peut arrondir au niveau supérieur ou inférieur le montant résultant de la
 conversion dans sa monnaie nationale d’un montant exprimé en euros. Le montant
 arrondi ne peut différer de plus de 5 % du montant résultant de la conversion. Un
@@ -1170,35 +1430,37 @@ la conversion de ce montant se traduit, avant toute opération d’arrondissemen
 une augmentation de moins de 15 % de sa contre-valeur en monnaie nationale. La
 contre-valeur en monnaie nationale peut être maintenue inchangée si la conversion
 se traduit par une diminution de cette contre-valeur.
-
-19
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
 5. Les montants exprimés en euros font l’objet d’un réexamen par le comité mixte
 sur demande de la Communauté ou de la Suisse. Lors de ce réexamen, le comité
 mixte examine l’opportunité de préserver les effets des limites concernées en termes
-réels. À cette fin, il est habilité à décider de modifier les montants exprimés en
+réels. A cette fin, il est habilité à décider de modifier les montants exprimés en
 euros.
 
 Titre VI
 Méthodes de coopération administrative
-Art. 31
+Art. 32
 
 Assistance mutuelle
 
-1. Les autorités douanières des Etats membres de la Communauté et de la Suisse se
+1. Les autorités douanières des Etats membres de la Communauté et de Suisse se
 communiquent mutuellement, par l’intermédiaire de la Commission européenne, les
 spécimens des empreintes des cachets utilisés dans leurs bureaux pour la délivrance
-des certificats de circulation des marchandises EUR.1, ainsi que les adresses des
-autorités douanières compétentes pour la vérification de ces certificats et des déclarations sur facture.
-2. Afin de garantir une application correcte du présent Protocole, la Communauté et
+des certificats de circulation des marchandises EUR.1 et EUR-MED, ainsi que les
+adresses des autorités douanières compétentes pour la vérification de ces certificats,
+des déclarations sur facture, des déclarations sur facture EUR-MED.
+2. Afin de garantir une application correcte du présent protocole, la Communauté et
 la Suisse se prêtent mutuellement assistance, par l’entremise de leurs administrations
-douanières respectives, pour le contrôle de l’authenticité des certificats de circulation des marchandises EUR.1 ou des déclarations sur facture et de l’exactitude des
-renseignements fournis dans lesdits documents.
-Art. 32
+douanières respectives, pour le contrôle de l’authenticité des certificats de circulation des marchandises EUR.1 ou EUR-MED, des déclarations sur facture, des déclarations sur facture EUR-MED et de l’exactitude des renseignements fournis dans
+lesdits documents.
+
+24
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+Art. 33
+
+0.632.401.3
 
 Contrôle de la preuve de l’origine
 
@@ -1206,48 +1468,46 @@ Contrôle de la preuve de l’origine
 chaque fois que les autorités douanières de l’Etat d’importation ont des doutes
 fondés en ce qui concerne l’authenticité de ces documents, le caractère originaire des
 produits concernés ou le respect des autres conditions prévues par le présent protocole.
-2. Pour l’application du par. 1, les autorités douanières du pays d’importation renvoient le certificat de circulation des marchandises EUR.1 et la facture, si elle a été
-présentée, la déclaration sur facture ou une copie de ces documents aux autorités
-douanières de l’Etat d’exportation en indiquant, le cas échéant, les motifs de fond ou
-de forme qui justifient une enquête. A l’appui de leur demande de contrôle a posteriori, elles fournissent tous les documents et tous les renseignements obtenus qui
-font penser que les mentions portées sur la preuve de l’origine sont inexactes.
+2. Pour l’application du par. 1, les autorités douanières du pays d’importation renvoient le certificat de circulation des marchandises EUR.1 ou EUR-MED et la
+facture, si elle a été présentée, la déclaration sur facture ou la déclaration sur facture
+EUR-MED, ou une copie de ces documents, aux autorités douanières de l’Etat
+d’exportation en indiquant, le cas échéant, les motifs de fond ou de forme qui justifient une enquête. A l’appui de leur demande de contrôle a posteriori, elles fournissent tous les documents et tous les renseignements obtenus qui font penser que les
+mentions portées sur la preuve de l’origine sont inexactes.
 3. Le contrôle est effectué par les autorités douanières du pays d’exportation. A cet
 effet, elles sont habilitées à exiger toutes les preuves et à effectuer tous les contrôles
 des comptes de l’exportateur ou tout autre contrôle qu’elles estiment utile.
 4. Si les autorités douanières du pays d’importation décident de surseoir à l’octroi
 du traitement préférentiel au produit concerné dans l’attente des résultats du contrôle, elles offrent à l’importateur la mainlevée des produits, sous réserve des mesures
 conservatoires jugées nécessaires.
-
-20
-
-0.632.401.3
-
-Protocole no 3
-
 5. Les autorités douanières sollicitant le contrôle sont informées dans les meilleurs
-délais de ses résultats. Ceux-ci doivent indiquer clairement si les documents sont
-authentiques et si les produits concernés peuvent être considérés comme des produits
-originaires de la Communauté, de Suisse ou de l’un des autres pays visés aux art. 3
-et 4, et remplissent les autres conditions prévues par le présent Protocole.
+délais de ses résultats. Ceux-ci indiquent clairement si les documents sont authentiques et si les produits concernés peuvent être considérés comme des produits originaires de la Communauté, de Suisse ou de l’un des autres pays visés aux art. 3 et 4,
+et remplissent les autres conditions prévues par le présent protocole.
 6. En cas de doutes fondés et en l’absence de réponse à l’expiration d’un délai de
-dix mois après la date de la demande de contrôle ou si la réponse ne comporte pas de
-renseignements suffisants pour déterminer l’authenticité du document en cause ou
-l’origine réelle des produits, les autorités douanières qui sollicitent le contrôle refusent le bénéfice des préférences sauf en cas de circonstances exceptionnelles.
-Art. 33
+dix mois après la date de la demande de contrôle, ou si la réponse ne comporte pas
+de renseignements suffisants pour déterminer l’authenticité du document en cause
+ou l’origine réelle des produits, les autorités douanières qui sollicitent le contrôle
+refusent le bénéfice des préférences sauf en cas de circonstances exceptionnelles.
+Art. 34
 
 Règlement des litiges
 
-Lorsque des litiges survenus à l’occasion des contrôles visés à l’art. 32 ne peuvent
+Lorsque des litiges survenus à l’occasion des contrôles visés à l’art. 33 ne peuvent
 pas être réglés entre les autorités douanières ayant sollicité le contrôle et les autorités
 douanières responsables de sa réalisation ou soulèvent une question d’interprétation
-du présent Protocole, ils sont soumis au comité mixte.
-Dans tous les cas, le règlement des litiges entre l’importateur et les autorités douanières du pays d’importation s’effectue conformément à la législation dudit pays.
-Art. 34
+du présent protocole, ils sont soumis au comité mixte.
+Dans tous les cas, le règlement des litiges entre l’importateur et les autorités douanières du pays d’importation s’effectue conformément à la législation de ce pays.
+
+25
+
+0.632.401.3
+Art. 35
+
+Tarifs douaniers
 
 Sanctions
 
 Des sanctions sont appliquées à toute personne qui établit ou fait établir un document contenant des données inexactes en vue de faire admettre un produit au bénéfice du régime préférentiel.
-Art. 35
+Art. 36
 
 Zones franches
 
@@ -1259,32 +1519,25 @@ usuelles destinées à assurer leur conservation en l’état.
 2. Par dérogation au par. 1, lorsque des produits originaires de la Communauté ou
 de Suisse importés dans une zone franche sous couvert d’une preuve de l’origine
 subissent un traitement ou une transformation, les autorités douanières compétentes
-délivrent un nouveau certificat de circulation des marchandises EUR.1 à la demande
-de l’exportateur, si le traitement ou la transformation auxquels il a été procédé sont
-conformes aux dispositions du présent Protocole.
-
-21
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
+délivrent un nouveau certificat de circulation des marchandises EUR.1 ou EURMED à la demande de l’exportateur, si le traitement ou la transformation auxquels il
+a été procédé sont conformes aux dispositions du présent protocole.
 
 Titre VII
-Ceuta et Melilla
-Art. 36
+Ceuta et melilla
+Art. 37
 
 Application du protocole
 
 1. L’expression «Communauté» utilisée dans l’art. 2 ne couvre pas Ceuta et Melilla.
 2. Les produits originaires de Suisse bénéficient à tous égards, lors de leur importation à Ceuta et Melilla, du même régime douanier que celui qui est appliqué aux
 produits originaires du territoire douanier de la Communauté en vertu du protocole
-no 2 de l’acte d’adhésion du royaume d’Espagne et de la République portugaise aux
+no 2 de l’acte d’adhésion du Royaume d’Espagne et de la République portugaise aux
 Communautés européennes. La Suisse accorde aux importations de produits couverts par l’accord et originaires de Ceuta et Melilla le même régime douanier que
 celui qu’elle accorde aux produits importés de la Communauté et originaires de
 celle-ci.
 3. Pour l’application du par. 2 en ce qui concerne les produits originaires de Ceuta
-et Melilla, le présent Protocole s’applique mutatis mutandis, sous réserve des conditions particulières définies à l’art. 37.
-Art. 37
+et Melilla, le présent protocole s’applique mutatis mutandis, sous réserve des conditions particulières définies à l’art. 38.
+Art. 38
 
 Conditions particulières
 
@@ -1292,77 +1545,105 @@ Conditions particulières
 sont considérés comme:
 1)
 
+26
+
 produits originaires de Ceuta et Melilla:
 a) les produits entièrement obtenus à Ceuta et Melilla;
-b) les produits obtenus à Ceuta et Melilla dans la fabrication desquels sont
-entrés des produits autres que ceux visés au point a) à condition que:
-i) ces produits aient fait l’objet d’ouvraisons ou de transformations
-suffisantes au sens de l’art. 6; ou que
-ii) ces produits soient originaires de Suisse ou de la Communauté, à
-condition qu’ils aient été soumis à des ouvraisons ou transformations allant au-delà des opérations visées à l’art. 7.
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+b)
 
 2)
+
+0.632.401.3
+
+les produits obtenus à Ceuta et Melilla dans la fabrication desquels sont
+entrés des produits autres que ceux visés au point a) à condition que:
+i) ces produits aient fait l’objet d’ouvraisons ou de transformations
+suffisantes au sens de l’art. 6,
+ou que
+ii) ces produits soient originaires de Suisse ou de la Communauté, à
+condition qu’ils aient été soumis à des ouvraisons ou à des transformations allant au-delà des opérations visées à l’art. 7.
 
 produits originaires de Suisse:
 a) les produits entièrement obtenus en Suisse;
 b) les produits obtenus en Suisse dans la fabrication desquels sont entrés
 des produits autres que ceux visés au point a) à condition que:
 i) ces produits aient fait l’objet d’ouvraisons ou de transformations
-suffisantes au sens de l’art. 6; ou que
-ii) ces produits soient originaires de Ceuta et Melilla ou de la Communauté, à condition qu’ils aient été soumis à des ouvraisons ou
-transformations allant au-delà des opérations visées à l’art. 7.
+suffisantes au sens de l’art. 6,
+ou que
+ii) ces produits soient originaires de Ceuta et Melilla ou de la Communauté, à condition qu’ils aient été soumis à des ouvraisons ou à
+des transformations allant au-delà des opérations visées à l’art. 7.
 
 2. Ceuta et Melilla sont considérés comme un seul territoire.
-
-22
-
-0.632.401.3
-
-Protocole no 3
-
 3. L’exportateur ou son représentant habilité est tenu d’apposer les mentions «Suisse» et «Ceuta et Melilla» dans la case 2 du certificat de circulation des marchandises
-EUR.1 ou dans la déclaration sur facture. De plus, dans le cas de produits originaires
-de Ceuta et Melilla, le caractère originaire doit être indiqué dans la case 4 du certificat de circulation des marchandises EUR.1 ou dans la déclaration sur facture.
+EUR.1 ou EUR-MED, dans la déclaration sur facture ou dans la déclaration sur
+facture EUR-MED. De plus, dans le cas de produits originaires de Ceuta et Melilla,
+le caractère originaire doit être indiqué dans la case 4 du certificat de circulation des
+marchandises EUR.1 ou EUR-MED, dans la déclaration sur facture ou dans la
+déclaration sur facture EUR-MED.
 4. Les autorités douanières espagnoles sont chargées d’assurer à Ceuta et Melilla
-l’application du présent Protocole.
+l’application du présent protocole.
 
 Titre VIII
 Dispositions finales
-Art. 38
+Art. 39
 
 Modifications du protocole
 
-Le comité mixte peut décider de modifier les dispositions du présent Protocole.
+Le comité mixte peut décider de modifier les dispositions du présent protocole.
+Art. 40
 
-23
+Dispositions transitoires relatives aux marchandises en transit ou
+en entrepôt
+
+Les marchandises qui satisfont aux dispositions du protocole et qui, à la date
+d’entrée en vigueur du présent protocole, sont en transit ou se trouvent en dépôt
+temporaire, en entrepôt douanier ou en zone franche dans la Communauté ou en
+Suisse peuvent être admises au bénéfice des dispositions du présent accord, sous
+réserve de la production, dans un délai de quatre mois à compter de cette date, aux
+27
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Tarifs douaniers
+
+autorités douanières de l’Etat d’importation, d’un certificat de circulation des marchandises EUR.1 ou EUR-MED établi a posteriori par les autorités douanières de
+l’Etat d’exportation ainsi que des documents justifiant du transport direct conformément à l’art. 13.
+
+28
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
 
 Annexe I
 
-Notes introductives à la liste de l’Annexe II
-Note 1
+Notes introductives à la liste de l’annexe ii
+Note 1:
 Dans la liste figurent, pour tous les produits, les conditions requises pour que ces
 produits puissent être considérés comme suffisamment ouvrés ou transformés au
-sens de l’art. 6.
-Note 2
+sens de l’art. 6 du protocole.
+Note 2:
 2.1
 
 Les deux premières colonnes de la liste décrivent le produit obtenu. La
-première colonne précise le numéro de la position ou du chapitre du système harmonisé et la seconde la désignation des marchandises figurant
-dans le système pour cette position ou ce chapitre. En face des mentions portées dans les deux premières colonnes, une règle est énoncée dans la colonne 3 (chap. 1–24 du Système Harmonisé) respectivement colonne 3 ou 4
-(chap. 25–97 du Système Harmonisé). Lorsque, dans certains cas, le numéro
-de la première colonne est précédé d’un «ex», cela indique que la règle figurant dans les colonnes 3 ou 4 ne s’applique qu’à la partie de la position décrite dans la colonne 2.
+première colonne précise le numéro de la position ou du chapitre du système
+harmonisé, et la seconde, la désignation des marchandises figurant dans le
+système pour cette position ou ce chapitre. En face des mentions portées
+dans les deux premières colonnes, une règle est énoncée dans les colonnes 3
+ou 4. Lorsque, dans certains cas, le numéro de la première colonne est précédé d’un «ex», cela indique que la règle figurant dans les colonnes 3 ou 4
+ne s’applique qu’à la partie de la position décrite dans la colonne 2.
 
 2.2
 
 Lorsque plusieurs numéros de position sont regroupés dans la colonne 1 ou
 qu’un numéro de chapitre y est mentionné, et que les produits figurant dans
-la colonne 2 sont, en conséquence, désignés en termes généraux, les règles
-correspondantes énoncées dans les colonnes 3 ou 4 s’appliquent à tous les
-produits qui, dans le cadre du système harmonisé, sont classés dans les différentes positions du chapitre ou dans les positions regroupées dans la colonne 1.
+la colonne 2 sont, en conséquence, désignés en termes généraux, la règle
+correspondante énoncée dans les colonnes 3 ou 4 s’applique à tous les produits qui, dans le cadre du système harmonisé, sont classés dans les différentes positions du chapitre concerné ou dans les positions qui y sont regroupées.
 
 2.3
 
@@ -1378,35 +1659,36 @@ une règle est prévue dans les colonnes 3 et 4, l’exportateur a le choix
 d’appliquer la règle énoncée dans la colonne 3 ou dans la colonne 4. Lorsque
 aucune règle n’est prévue dans la colonne 4, la règle énoncée dans la colonne 3 doit être appliquée.
 
-Note 3
+Note 3:
 3.1
 
-24
+Les dispositions de l’art. 6 du protocole concernant les produits qui ont
+acquis le caractère originaire et qui sont mis en œuvre dans la fabrication
+d’autres produits s’appliquent, que ce caractère ait été acquis dans l’usine où
+ces produits sont mis en œuvre ou dans une autre usine dans une des parties
+contractantes.
 
-Sont applicables les dispositions de l’art. 6 du protocole concernant les
-produits qui ont acquis le caractère originaire et qui sont mis en oeuvre dans
-la fabrication d’autres produits, que ce caractère ait été acquis dans l’usine
-où ces produits sont mis en œuvre ou dans une autre usine d’un Etat contractant.
-
-Protocole no 3
+29
 
 0.632.401.3
 
-Exemple:
-Un moteur du no 8407, pour lequel la règle prévoit que la valeur des matières non originaires susceptibles d’être mises en oeuvre ne doit pas excéder
-40 % du prix départ usine, est fabriqué à partir d’ébauches de forge en aciers
-alliés du no ex 7224.
-Si cette ébauche a été obtenue dans un Etat contractant par forgeage d’un
-lingot non originaire, elle a déjà acquis le caractère de produit originaire en
-application de la règle prévue dans la liste pour les produits du no ex 7224.
-Cette ébauche peut, dès lors, être prise en considération comme produit originaire dans le calcul de la valeur du moteur, qu’elle ait été fabriquée dans la
-même usine que le moteur ou dans une autre usine de l’Etat contractant
-concerné. La valeur du lingot non originaire ne doit donc pas être prise en
-compte lorsqu’il est procédé à la détermination de la valeur des matières non
-originaires utilisées.
+Tarifs douaniers
+
+Exemple
+Un moteur du no8407, pour lequel la règle prévoit que la valeur des matières
+non originaires susceptibles d’être mises en œuvre ne peut pas excéder 40 %
+du prix départ usine, est fabriqué à partir d’ébauches de forge en aciers alliés
+du noex7224.
+Si cette ébauche a été obtenue dans la Communauté par forgeage d’un lingot
+non originaire, elle a déjà acquis le caractère de produit originaire en application de la règle prévue dans la liste pour les produits du noex7224. Cette
+ébauche peut, dès lors, être prise en considération comme produit originaire
+dans le calcul de la valeur du moteur, qu’elle ait été fabriquée dans la même
+usine que le moteur ou dans une autre usine de la Communauté. La valeur du
+lingot non originaire ne doit donc pas être prise en compte lorsqu’il est procédé à la détermination de la valeur des matières non originaires utilisées.
 3.2
 
-La règle figurant dans la liste fixe le degré minimal d’ouvraison ou de transformation à effectuer; il en résulte que les ouvraisons ou transformations allant au-delà confèrent, elles aussi, le caractère originaire et que, à l’inverse,
+La règle figurant dans la liste fixe le degré minimal d’ouvraison ou de transformation à effectuer; il en résulte que les ouvraisons ou transformations
+allant au-delà confèrent, elles aussi, le caractère originaire et que, à l’inverse,
 les ouvraisons ou transformations restant en deçà de ce seuil ne confèrent
 pas l’origine. En d’autres termes, si une règle prévoit que des matières non
 originaires se trouvant à un stade d’élaboration déterminé peuvent être utilisées, l’utilisation de telles matières se trouvant à un stade moins avancé est,
@@ -1415,48 +1697,53 @@ stade plus avancé ne l’est pas.
 
 3.3
 
-Sans préjudice de la note 3.2, lorsqu’une règle utilise l’expression «Fabrication à partir de matières de toute position», les matières de toute position
-(même les matières de la même désignation et de la même position que le
-produit) peuvent être utilisées, sous réserve, toutefois, des restrictions particulières susceptibles d’être aussi énoncées dans la règle.
-Toutefois, lorsqu’une règle utilise l’expression «Fabrication à partir de matières de toute position, y compris à partir des autres matières du no …» ou
-«Fabrication à partir de matières de toutes positions, y compris à partir des
-autres matières de la même position que le produit», les matières de toutes
-positions peuvent être utilisées, à l’exclusion des matières de la même désignation que le produit telle qu’elle apparaît dans la colonne 2 de la liste.
+Sans préjudice de la note 3.2, lorsqu’une règle utilise l’expression «fabrication à partir de matières de toute position», les matières de toute(s) position(s) (même les matières de la même désignation et de la même position
+que le produit) peuvent être utilisées, sous réserve, toutefois, des restrictions
+particulières susceptibles d’être aussi énoncées dans la règle.
+Toutefois, lorsqu’une règle utilise l’expression «fabrication à partir de
+matières de toute position, y compris à partir des autres matières du no …»
+ou «fabrication à partir de matières de toute position, y compris à partir des
+autres matières de la même position que le produit», les matières de toute(s)
+position(s) peuvent être utilisées, à l’exclusion des matières de la même
+désignation que le produit telle qu’elle apparaît dans la colonne 2 de la liste.
 
 3.4
 
 Lorsqu’une règle de la liste précise qu’un produit peut être fabriqué à partir
-de plusieurs matières, cela signifie qu’une ou plusieurs de ces matières peuvent être utilisées; elle n’implique évidemment pas que toutes ces matières
-doivent être utilisées.
-Exemple:
-La règle applicable aux tissus des nos 5208 à 5212 prévoit que des fibres naturelles peuvent être utilisées et que des matières chimiques, entre autres,
+de plusieurs matières, cela signifie qu’une ou plusieurs de ces matières peuvent être utilisées. Elle n’implique évidemment pas que toutes ces matières
+doivent être utilisées simultanément.
+Exemple
+La règle applicable aux tissus des nos5208 à 5212 prévoit que des fibres
+naturelles peuvent être utilisées et que des matières chimiques, entre autres,
 peuvent l’être également. Cette règle n’implique pas que les fibres naturelles
+et les matières chimiques doivent être utilisées simultanément; il est possible
+d’utiliser l’une ou l’autre de ces matières ou même les deux ensemble.
 
-25
+30
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+3.5
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-et les matières chimiques doivent être utilisées simultanément; il est possible
-d’utiliser l’une ou l’autre de ces matières ou même les deux ensemble.
-3.5
-
 Lorsqu’une règle de la liste prévoit qu’un produit doit être fabriqué à partir
-d’une matière déterminée, cette condition n’empêche évidemment pas
-l’utilisation d’autres matières qui, en raison de leur nature même, ne peuvent
-pas satisfaire à la règle (voir également la note 6.2 ci-dessous en ce qui
-concerne les matières textiles).
-Exemple:
-La règle relative aux produits alimentaires préparés du no 1904 qui exclut
-expressément l’utilisation des céréales et de leurs dérivés n’interdit évidemment pas l’emploi de sels minéraux, de matières chimiques ou d’autres additifs dans la mesure où ils ne sont pas obtenus à partir de céréales.
-Toutefois, cette règle ne s’applique pas aux produits qui, bien qu’ils ne puissent pas être fabriqués à partir de matières spécifiées dans la liste, peuvent
-l’être à partir d’une matière de même nature à un stade antérieur de fabrication.
-Exemple:
-Dans le cas d’un vêtement de l’ex chap. 62 fabriqué à partir de non-tissés,
+d’une matière déterminée, cette condition n’empêche pas l’utilisation
+d’autres matières qui, en raison de leur nature même, ne peuvent pas satisfaire à la règle (voir également la note 6.2 ci-dessous en ce qui concerne les
+matières textiles).
+Exemple
+La règle relative aux produits alimentaires préparés du no 1904, qui exclut
+expressément l’utilisation des céréales et de leurs dérivés, n’interdit évidemment pas l’emploi de sels minéraux, de matières chimiques ou d’autres
+additifs dans la mesure où ils ne sont pas obtenus à partir de céréales.
+Toutefois, cette règle ne s’applique pas aux produits qui, bien qu’ils ne
+puissent pas être fabriqués à partir de matières spécifiées dans la liste, peuvent l’être à partir d’une matière de même nature à un stade antérieur de
+fabrication.
+Exemple
+Dans le cas d’un vêtement de l’ex-chapitre 62 fabriqué à partir de non-tissés,
 s’il est prévu que ce type d’article peut uniquement être obtenu à partir de
 fils non originaires, il n’est pas possible d’employer des tissus non tissés,
-même s’il est établi que les non tissés ne peuvent normalement être obtenus
+même s’il est établi que les non-tissés ne peuvent normalement être obtenus
 à partir de fils. Dans de tels cas, la matière qu’il convient d’utiliser est celle
 située à l’état d’ouvraison qui est immédiatement antérieur aux fils, c’est-àdire à l’état de fibres.
 
@@ -1465,9 +1752,10 @@ située à l’état d’ouvraison qui est immédiatement antérieur aux fils, c
 S’il est prévu, dans une règle de la liste, deux pourcentages concernant la
 valeur maximale de matières non originaires pouvant être utilisées, ces pourcentages ne peuvent pas être additionnés. Il s’ensuit que la valeur maximale
 de toutes les matières non originaires utilisées ne peut jamais excéder le plus
-élevé des pourcentages considérés. Il va de soi que les pourcentages spécifiques qui s’appliquent à des produits particuliers ne doivent pas être dépassés.
+élevé des pourcentages considérés. Il va de soi que les pourcentages spécifiques qui s’appliquent à des produits particuliers ne doivent pas être dépassés
+par suite de ces dispositions.
 
-Note 4
+Note 4:
 4.1
 
 L’expression «fibres naturelles», lorsqu’elle est utilisée dans la liste, se
@@ -1484,37 +1772,38 @@ nos 5002 et 5003, ainsi que la laine, les poils fins et les poils grossiers des
 nos 5101 à 5105, les fibres de coton des nos 5201 à 5203 et les autres fibres
 d’origine végétale des nos 5301 à 5305.
 
-26
-
-Protocole no 3
-
-0.632.401.3
-
 4.3
 
 Les expressions «pâtes textiles», «matières chimiques» et «matières destinées à la fabrication du papier» utilisées dans la liste désignent les matières
-non classées dans les chap. 50 à 63, qui peuvent être utilisées en vue de fabriquer des fibres ou des fils synthétiques ou artificiels ou des fibres ou des
-fils de papier.
+31
 
+0.632.401.3
+
+Tarifs douaniers
+
+non classées dans les chapitres 50 à 63, qui peuvent être utilisées en vue de
+fabriquer des fibres ou des fils synthétiques ou artificiels ou des fibres ou des
+fils de papier.
 4.4
 
 L’expression «fibres synthétiques ou artificielles discontinues» utilisée dans
 la liste couvre les câbles de filaments, les fibres discontinues et les déchets
 de fibres synthétiques ou artificielles discontinues des nos 5501 à 5507.
 
-Note 5
+Note 5:
 5.1
 
 Lorsqu’il est fait référence à la présente note introductive pour un produit
 déterminé de la liste, les conditions exposées dans la colonne 3 ne doivent
 pas être appliquées aux différentes matières textiles de base qui sont utilisées
 dans la fabrication de ce produit lorsque, considérées ensemble, elles représentent 10 % ou moins du poids total de toutes les matières textiles de base
-utilisées (voir également les notes 5.3 et 5.4 ci-dessous).
+utilisées (voir également les notes 5.3 et 5.4).
 
 5.2
 
-Toutefois, la tolérance mentionnée dans la note 5.1 s’applique uniquement
-aux produits mélangés qui ont été obtenus à partir de deux ou plusieurs matières textiles de base.
+Toutefois, la tolérance mentionnée dans la note 5.1 peut uniquement être
+appliquée aux produits mélangés qui ont été obtenus à partir de deux ou de
+plusieurs matières textiles de base.
 Les matières textiles de base sont les suivantes:
 – la soie,
 – la laine,
@@ -1532,46 +1821,51 @@ Les matières textiles de base sont les suivantes:
 – les filaments artificiels,
 – les filaments conducteurs électriques,
 – les fibres synthétiques discontinues de polypropylène,
-– les fibres synthétiques discontinues de polyester
+– les fibres synthétiques discontinues de polyester,
 – les fibres synthétiques discontinues de polyamide,
 – les fibres synthétiques discontinues de polyacrylonitrile,
 – les fibres synthétiques discontinues de polyimide,
 – les fibres synthétiques discontinues de polytétrafluoroéthylène,
 – les fibres synthétiques discontinues de poly(sulfure de phénylène),
 – les fibres synthétiques discontinues de poly(chlorure de vinyle),
-27
+
+32
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+–
+–
+–
+–
+–
+–
+
+–
 
 0.632.401.3
-–
-–
-–
-–
-–
-–
-
-–
-
-Régime tarifaire selon les accords avec la CEE et la CECA
 
 les autres fibres synthétiques discontinues,
 les fibres artificielles discontinues de viscose,
 les autres fibres artificielles discontinues,
 les fils de polyuréthanes segmentés avec des segments souples de polyéthers même guipés,
-les fils de polyuréthanes segmentés avec des segments souples de polyesters même guipés,
+les fils de polyuréthanes segmentés avec des segments souples de
+polyesters même guipés,
 les produits du no 5605 (filés métalliques et fils métallisés) formés
 d’une âme consistant soit en une bande mince d’aluminium, soit en une
-pellicule de matière plastique recouverte ou non de poudre d’aluminium, d’une largeur n’excédant pas 5 mm, cette âme étant insérée par
-collage entre deux pellicules de matière plastique à l’aide d’une colle
-transparente ou colorée,
+pellicule de matière plastique recouverte ou non de poudre
+d’aluminium, d’une largeur n’excédant pas 5 mm, cette âme étant insérée par collage entre deux pellicules de matière plastique à l’aide d’une
+colle transparente ou colorée,
 les autres produits du no 5605.
 
-Exemple:
+Exemple
 Un fil du no 5205 obtenu à partir de fibres de coton du no 5203 et de fibres
 synthétiques discontinues du no 5506 est un fil mélangé. C’est pourquoi des
-fibres synthétiques discontinues non originaires qui ne satisfont pas aux règles d’origine (qui exigent la fabrication à partir de matières chimiques ou
+fibres synthétiques discontinues non originaires qui ne satisfont pas aux
+règles d’origine (qui exigent la fabrication à partir de matières chimiques ou
 de pâtes textiles) peuvent être utilisées à condition que leur poids total
 n’excède pas 10 % du poids du fil.
-Exemple:
+Exemple
 Un tissu de laine du no 5112 obtenu à partir de fils de laine du no 5107 et de
 fils de fibres synthétiques discontinues du no 5509 est un tissu mélangé.
 C’est pourquoi des fils synthétiques qui ne satisfont pas aux règles d’origine
@@ -1579,20 +1873,21 @@ C’est pourquoi des fils synthétiques qui ne satisfont pas aux règles d’ori
 la fabrication à partir de fibres naturelles non cardées ni peignées ou autrement travaillées pour la filature) ou une combinaison de ces deux types de
 fils peuvent être utilisés à condition que leur poids total n’excède pas 10 %
 du poids du tissu.
-Exemple:
+Exemple
 Une surface textile touffetée du no 5802 obtenue à partir de fils de coton du
 no 5205 et d’un tissu de coton du no 5210 est considérée comme étant un
-produit mélangé uniquement si le tissu de coton est lui-même un tissu mélangé ayant été fabriqué à partir de fils classés dans deux positions différentes ou si les fils de coton utilisés sont eux-mêmes mélangés.
-Exemple:
+produit mélangé uniquement si le tissu de coton est lui-même un tissu
+mélangé ayant été fabriqué à partir de fils classés dans deux positions différentes ou si les fils de coton utilisés sont eux-mêmes mélangés.
+Exemple
 Si la même surface touffetée est fabriquée à partir de fils de coton du
 no 5205 et d’un tissu synthétique du no 5407, il est alors évident que les deux
 fils utilisés sont deux matières textiles différentes et que la surface textile
 touffetée est par conséquent un produit mélangé.
-28
-
-Protocole no 3
+33
 
 0.632.401.3
+
+Tarifs douaniers
 
 5.3
 
@@ -1609,61 +1904,61 @@ non de poudre d’aluminium, d’une largeur n’excédant pas 5 mm, cette âme
 d’une colle transparente ou colorée», cette tolérance est de 30 % en ce qui
 concerne cette âme.
 
-Note 6
+Note 6:
 6.1
 
 Pour les produits textiles confectionnés qui font l’objet, sur la liste, d’une
 note de bas de page renvoyant à la présente note introductive, les matières
-textiles, à l’exception des doublures et des toiles tailleurs, qui ne répondent
+textiles (à l’exception des doublures et des toiles tailleurs) qui ne répondent
 pas à la règle fixée dans la colonne 3 de la liste pour le produit confectionné
-concerné, peuvent être utilisées à condition qu’elles soient classées dans une
+concerné peuvent être utilisées à condition qu’elles soient classées dans une
 position différente de celle du produit et que leur valeur n’excède pas 8 % du
 prix départ usine du produit.
 
 6.2
 
 Sans préjudice de la note 6.3, les matières qui ne sont pas classées dans les
-chap. 50 à 63 peuvent être utilisées librement dans la fabrication des produits
-textiles, qu’elles contiennent ou non des matières textiles.
-Exemple:
-Si une règle de la liste prévoit pour un article particulier en matière textile,
-tel que des pantalons, que des fils doivent être utilisés, cela n’interdit pas
+chapitres 50 à 63 peuvent être utilisées librement dans la fabrication des
+produits textiles, qu’elles contiennent ou non des matières textiles.
+Exemple
+Si une règle de la liste prévoit pour un article particulier en matière textile
+(tel que des pantalons) que des fils doivent être utilisés, cela n’interdit pas
 l’utilisation d’articles en métal, tels que des boutons, puisque ces derniers ne
-sont pas classés dans les chap. 50 à 63. De même, cela n’interdit pas l’utilisation de fermetures à glissière, même si ces dernières contiennent normalement des matières textiles.
+sont pas classés dans les chapitres 50 à 63. De même, cela n’interdit pas
+l’utilisation de fermetures à glissière, même si ces dernières contiennent
+normalement des matières textiles.
 
 6.3
 
 Lorsqu’une règle de pourcentage s’applique, la valeur des matières qui ne
-sont pas classées dans les chap. 50 à 63 doit être prise en considération dans
-le calcul de la valeur des matières non originaires incorporées.
+sont pas classées dans les chapitres 50 à 63 doit être prise en considération
+dans le calcul de la valeur des matières non originaires incorporées.
 
-Note 7
+Note 7:
 7.1
 
-Les «traitements spécifiques», au sens des nos ex 2707, 2713 à 2715,
-ex 2901, ex 2902 et ex 3403, sont les suivants:
+34
+
+Les «traitements spécifiques», au sens des nos ex2707, 2713 à 2715, ex2901,
+ex2902 et ex3403, sont les suivants:
 a) la distillation sous vide;
 b) la redistillation par un procédé de fractionnement très poussé;
 c) le craquage;
 d) le reformage;
 e) l’extraction par solvants sélectifs;
+f) le traitement comportant l’ensemble des opérations suivantes: traitement à l’acide sulfurique concentré, à l’oléum ou à l’anhydride sulfurique, neutralisation par des agents alcalins, décoloration et épuration par
 
-29
-
-0.632.401.3
-f)
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 g)
 h)
 i)
 7.2
 
-30
+0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-le traitement comportant l’ensemble des opérations suivantes: traitement à l’acide sulfurique concentré ou à l’oléum ou à l’anhydride sulfurique, neutralisation par des agents alcalins, décoloration et épuration
-par la terre active par sa nature, la terre activée, le charbon actif ou la
+la terre active par sa nature, la terre activée, le charbon actif ou la
 bauxite;
 la polymérisation;
 l’alkylation;
@@ -1672,56 +1967,57 @@ l’isomérisation.
 Les «traitements spécifiques», au sens des nos 2710 à 2712, sont les suivants:
 a) la distillation sous vide;
 b) la redistillation par un procédé de fractionnement très poussé;
-c) le craquage
+c) le craquage;
 d) le reformage;
 e) l’extraction par solvants sélectifs;
-f) le traitement comportant l’ensemble des opérations suivantes: traitement à l’acide sulfurique concentré ou à l’oléum ou à l’anhydride sulfurique, neutralisation par des agents alcalins, décoloration et épuration
-par la terre active par sa nature, la terre activée, le charbon actif ou la
+f) le traitement comportant l’ensemble des opérations suivantes: traitement à l’acide sulfurique concentré, à l’oléum ou à l’anhydride sulfurique, neutralisation par des agents alcalins, décoloration et épuration par
+la terre active par sa nature, la terre activée, le charbon actif ou la
 bauxite;
 g) la polymérisation;
 h) l’alkylation;
-i) l’isomérisation;
+ij) l’isomérisation;
 k) la désulfuration, avec emploi d’hydrogène, uniquement en ce qui
-concerne les huiles lourdes relevant du no ex 2710, conduisant à une réduction d’au moins 85 % de la teneur en soufre des produits traités (méthode ASTM D 1266-59 T);
+concerne les huiles lourdes relevant du no ex2710, conduisant à une
+réduction d’au moins 85 % de la teneur en soufre des produits traités
+(méthode ASTM D 1266-59 T);
 l) le déparaffinage par un procédé autre que la simple filtration, uniquement en ce qui concerne les produits relevant du no 2710;
 m) le traitement à l’hydrogène, autre que la désulfuration, uniquement en
-ce qui concerne les huiles lourdes relevant du no ex 2710, dans lequel
+ce qui concerne les huiles lourdes relevant du no ex2710, dans lequel
 l’hydrogène participe activement à une réaction chimique réalisée à une
-pression supérieure à 20 bars et à une température supérieure à 250 °C à
-l’aide d’un catalyseur. Les traitements de finition à l’hydrogène
-d’huiles lubrifiantes relevant du no ex 2710 ayant notamment comme
-but d’améliorer la couleur ou la stabilité (par exemple hydrofinishing ou
-décoloration) ne sont, en revanche, pas considérés comme des traitements spécifiques;
+pression supérieure à 20 bars et à une température supérieure à 250 °C
+à l’aide d’un catalysateur. Les traitements de finition à l’hydrogène
+d’huiles lubrifiantes relevant du no ex2710 ayant notamment comme
+but d’améliorer la couleur ou la stabilité (par exemple hydrofinishing
+ou décoloration) ne sont, en revanche, pas considérés comme des traitements spécifiques;
 n) la distillation atmosphérique, uniquement en ce qui concerne les fuel
-oils relevant du no ex 2710, à condition que ces produits distillent en
-volume, y compris les pertes, moins de 30 % à 300 °C, d’après la méthode ASTM D 86;
-
-Protocole no 3
-
-o)
-p)
-
-7.3
+oils relevant du no ex2710, à condition que ces produits distillent en
+volume, y compris les pertes, moins de 30 % à 300 °C, d’après la
+méthode ASTM D 86;
+o) le traitement par l’effluve électrique à haute fréquence, uniquement en
+ce qui concerne les huiles lourdes autres que le gazole et les fuel oils du
+no ex2710;
+p) le déshuilage par cristallisation fractionnée, uniquement en ce qui
+concerne les produits du no ex2712, autres que la vaseline, l’ozokérite,
+35
 
 0.632.401.3
-le traitement par l’effluve électrique à haute fréquence, uniquement en
-ce qui concerne les huiles lourdes autres que le gazole et les fuel oils du
-no ex 2710.
-le déshuilage par cristallisation fractionnée, uniquement en ce qui
-concerne les produits du no ex 2712, autres que la vaseline, l’ozokérite,
+
+Tarifs douaniers
+
 la cire de lignite, la cire de tourbe ou la paraffine contenant en poids
 moins de 0,75 % d’huile.
+7.3
 
-Au sens des nos ex 2707, 2713 à 2715, ex 2901, ex 2902 et ex 3403, les
-opérations simples telles que le nettoyage, la décantation, le dessalage, la séparation de l’eau, le filtrage, la coloration, le marquage, l’obtention d’une
-teneur en soufre donné par mélange de produits ayant des teneurs en soufre
-différentes, toutes combinaisons de ces opérations ou des opérations similaires ne confèrent pas l’origine.
+36
 
-31
+Au sens des nos ex2707, 2713 à 2715, ex2901, ex2902 et ex3403, les opérations simples telles que le nettoyage, la décantation, le dessalage, la séparation de l’eau, le filtrage, la coloration, le marquage, l’obtention d’une teneur
+en soufre donné par mélange de produits ayant des teneurs en soufre différentes, toutes combinaisons de ces opérations ou des opérations similaires ne
+confèrent pas l’origine.
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Annexe II11
 
@@ -1733,6 +2029,9 @@ donc nécessaire de consulter les autres parties de l’accord.
 Position SH
 
 Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
 
 (1)
 
@@ -1788,10 +2087,6 @@ de fruits ou de cacao
 
 11
 
-32
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
 ou
 
 (4)
@@ -1813,14 +2108,18 @@ originaires
 – la valeur de toutes les
 matières du chap. 17
 utilisées ne doit pas
+excéder 30 % du prix
+départ usine du produit
 
-Nouvelle teneur selon l'art. 1 ch. 2 de la D no 2/2009 du Comité mixte CE-Suisse du
-13 juillet 2009, en vigueur depuis le 13 juillet 2009 (RS 0.632.401.33). Cette
-modification s’applique à compter du 1er janv. 2007.
+Nouvelle teneur selon l’art. 1 ch. 2 de la D no 2/2009 du comité mixte Suisse-CE du
+13 juil. 2009, en vigueur depuis le 13 juil. 2009 (RO 2010 95). Cette mod. s’applique à
+compter du 1er janv. 2007.
+
+37
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -1837,10 +2136,6 @@ originaires conférant le caractère de produit originaire
 
 ou
 
-(4)
-
-excéder 30 % du prix
-départ usine du produit
 ex Chapitre 5 Autres produits d’origine
 animale, non dénommés
 ni compris ailleurs; à
@@ -1904,6 +2199,9 @@ ex Chapitre 9 Café, thé, maté et épices;
 0901
 
 0902
+ex 0910
+
+38
 
 Fabrication dans laquelle
 toutes les matières du
@@ -1920,12 +2218,16 @@ les proportions du mélange
 Thé, même aromatisé
 Fabrication à partir de
 matières de toute position
+Mélanges d’épices
+Fabrication à partir de
+matières de toute position
 
-33
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -1939,13 +2241,6 @@ originaires conférant le caractère de produit originaire
 (2)
 
 (3)
-
-ex 0910
-
-Mélanges d’épices
-
-Fabrication à partir de
-matières de toute position
 
 Chapitre 10
 
@@ -1995,8 +2290,6 @@ par exemple), naturelles
 
 Chapitre 14
 
-34
-
 Sucs et extraits végétaux;
 matières pectiques,
 pectinates et pectates;
@@ -2012,6 +2305,8 @@ végétale, non dénommés
 ni compris ailleurs
 
 ou
+
+(4)
 
 Fabrication dans laquelle
 toutes les matières du
@@ -2036,11 +2331,11 @@ toutes les matières du
 chap. 14 utilisées doivent
 être entièrement obtenues
 
-(4)
+39
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -2085,6 +2380,8 @@ déchets
 
 1504
 
+40
+
 Graisses et huiles et leurs
 fraction, de poissons ou
 de mammifères marins,
@@ -2093,8 +2390,6 @@ chimiquement modifiées:
 – Fractions solides
 
 ou
-
-(4)
 
 Fabrication à partir de
 matières de toute position,
@@ -2133,11 +2428,12 @@ y compris à partir des
 autres matières du
 no 1504
 
-35
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -2179,8 +2475,6 @@ modifiées:
 
 1507 à 1515
 
-36
-
 Huiles végétales et leur
 fractions:
 – Huiles de soja,
@@ -2200,6 +2494,8 @@ l’huile de jojoba
 – Autres
 
 ou
+
+(4)
 
 Fabrication à partir de
 matières de toute position,
@@ -2224,11 +2520,11 @@ Fabrication dans laquelle
 toutes les matières végétales utilisées doivent être
 entièrement obtenues
 
-(4)
+41
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -2288,10 +2584,6 @@ des no 1507, 1508,
 
 Chapitre 16
 
-ou
-
-(4)
-
 Préparations de viande, de Fabrication:
 poissons ou de crustacés, – à partir des animaux du
 de mollusques ou d’autres
@@ -2305,6 +2597,10 @@ ex Chapitre 17 Sucres et sucreries; à
 l’exclusion des:
 
 ex 1701
+
+42
+
+ou
 
 Fabrication à partir de
 matières de toute position,
@@ -2323,11 +2619,12 @@ excéder 30 % du prix
 colorants
 départ usine du produit
 
-37
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -2401,15 +2698,24 @@ ex 1703
 
 1704
 
-38
+Chapitre 18
+
+Cacao et ses préparations
 
 ou
 
 (4)
 
+Fabrication:
+– à partir de matières de
+toute position, à l’exclusion des matières de
+la même position que
+
+43
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -2424,14 +2730,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-Chapitre 18
+ou
 
-Cacao et ses préparations
-
-Fabrication:
-– à partir de matières de
-toute position, à l’exclusion des matières de
-la même position que
 le produit, et
 – dans laquelle la valeur
 de toutes les matières
@@ -2439,8 +2739,11 @@ du chap. 17 utilisées ne
 doit pas excéder 30 %
 du prix départ usine du
 produit
-
 1901
+
+1902
+
+44
 
 Extrait de malt; préparations alimentaires de
 farines, gruaux, semoules,
@@ -2471,16 +2774,20 @@ du chap. 17 utilisées ne
 doit pas excéder 30 %
 du prix départ usine du
 produit
-
-ou
+Pâtes alimentaires, même
+cuites ou farcies (de
+viande ou d’autres substances) ou bien autrement
+préparées, telles que
+spaghetti, macaroni,
+nouilles, lasagnes, gnocchi, ravioli, cannelloni;
+couscous, même préparé:
 
 (4)
 
-39
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -2495,32 +2802,11 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-1902
-
-Pâtes alimentaires, même
-cuites ou farcies (de
-viande ou d’autres substances) ou bien autrement
-préparées, telles que
-spaghetti, macaroni,
-nouilles, lasagnes, gnocchi, ravioli, cannelloni;
-couscous, même préparé:
 – contenant en poids
 20 % ou moins de
 viandes, d’abats, de
 poissons, de crustacés
 ou de mollusques
-– contenant en poids plus
-de 20 % de viandes,
-d’abats, de poissons,
-de crustacés ou de mollusques
-
-1903
-
-1904
-
-40
-
-ou
 
 Fabrication dans laquelle
 tous les céréales et leurs
@@ -2542,6 +2828,19 @@ matières de toute position,
 de pommes de terre du
 no 1108
 
+– contenant en poids plus
+de 20 % de viandes,
+d’abats, de poissons,
+de crustacés ou de mollusques
+
+1903
+
+1904
+
+ou
+
+(4)
+
 Tapioca et ses succédanés
 préparés à partir de
 fécules, sous forme de
@@ -2556,9 +2855,7 @@ par exemple); céréales
 l’exclusion des matiè(autres que le maïs) en
 res du no 1806
 grains ou sous forme de
-–
-dans laquelle les
-flocons ou d’autres grains
+flocons ou d’autres grains – dans laquelle les
 céréales et la farine (à
 travaillés (à l’exception
 l’exclusion du blé dur
@@ -2578,11 +2875,11 @@ doit pas excéder 30 %
 du prix départ usine du
 produit
 
-(4)
+45
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -2653,6 +2950,8 @@ le produit
 
 2007
 
+46
+
 Confitures, gelées, marmelades, purées et pâtes
 de fruits, obtenues par
 cuisson, avec ou sans
@@ -2660,8 +2959,6 @@ addition de sucre ou
 d’autres édulcorants
 
 ou
-
-(4)
 
 Fabrication à partir de
 matières de toute position,
@@ -2686,11 +2983,12 @@ doit pas excéder 30 %
 du prix départ usine du
 produit
 
-41
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -2771,9 +3069,9 @@ ex Chapitre 21 Préparations alimentaires
 diverses; à l’exclusion
 des:
 
-42
-
 ou
+
+(4)
 
 Fabrication à partir de
 matières de toute position,
@@ -2781,11 +3079,11 @@ matières de toute position,
 de la même position que
 le produit
 
-(4)
+47
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -2863,15 +3161,16 @@ ex 2104
 
 2106
 
+48
+
 ou
 
 (4)
 
-43
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -2909,9 +3208,9 @@ dénaturé d’un titre alcoométrique volumique de
 éthylique et eaux-de-vie
 dénaturés de tous titres
 
-44
-
 ou
+
+(4)
 
 Fabrication:
 – à partir de matières de
@@ -2951,11 +3250,11 @@ dans une proportion
 n’excédant pas 5 % en
 volume
 
-(4)
+49
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -3032,9 +3331,9 @@ chap. 2 et 3 utilisées
 doivent être entièrement
 obtenues
 
-ou
+50
 
-(4)
+ou
 
 Fabrication dans laquelle
 tout le maïs utilisé doit
@@ -3050,11 +3349,12 @@ les mélasses, la viande
 ou le lait utilisés sont
 originaires, et
 
-45
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -3070,6 +3370,8 @@ originaires conférant le caractère de produit originaire
 (3)
 
 ou
+
+(4)
 
 – toutes les matières du
 chap. 3 utilisées sont
@@ -3146,13 +3448,11 @@ ex 2516
 
 ex 2518
 
-46
-
-(4)
+51
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -3214,9 +3514,9 @@ matières bitumineuses;
 cires minérales; à
 l’exclusion des:
 
-ou
+52
 
-(4)
+ou
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -3241,11 +3541,12 @@ matières de toute position,
 de la même position que
 le produit
 
-47
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -3281,8 +3582,6 @@ ex 2709
 
 12
 13
-
-48
 
 ou
 
@@ -3337,9 +3636,11 @@ produit
 Les traitements spécifiques sont exposés dans les notes introductives 7.1. et 7.3.
 Les traitements spécifiques sont exposés dans la note introductive 7.2.
 
+53
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -3408,6 +3709,8 @@ produit
 14
 15
 
+54
+
 ou
 
 (4)
@@ -3415,11 +3718,10 @@ ou
 Les traitements spécifiques sont exposés dans la note introductive 7.2.
 Les traitements spécifiques sont exposés dans la note introductive 7.2.
 
-49
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -3446,8 +3748,6 @@ bitumineux
 
 16
 17
-
-50
 
 ou
 
@@ -3492,9 +3792,11 @@ produit
 Les traitements spécifiques sont exposés dans les notes introductives 7.1. et 7.3.
 Les traitements spécifiques sont exposés dans les notes introductives 7.1. et 7.3.
 
+55
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -3576,6 +3878,8 @@ Trioxyde de soufre
 
 18
 
+56
+
 ou
 
 (4)
@@ -3598,11 +3902,10 @@ produit
 
 Les traitements spécifiques sont exposés dans les notes introductives 7.1. et 7.3.
 
-51
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -3654,8 +3957,6 @@ ex 2901
 
 19
 
-52
-
 ou
 
 (4)
@@ -3674,8 +3975,7 @@ Toutefois, la valeur de
 toutes les matières
 toutes les matières du
 utilisées ne doit pas
-o
-n 2909 utilisées ne doit
+no 2909 utilisées ne doit
 excéder 40 % du prix
 pas excéder 20 % du prix départ usine du
 départ usine du produit
@@ -3723,9 +4023,11 @@ produit
 
 Les traitements spécifiques sont exposés dans les notes introductives 7.1. et 7.3.
 
+57
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -3756,6 +4058,8 @@ des alcools de la présente
 position et de l’éthanol
 
 20
+
+58
 
 ou
 
@@ -3814,11 +4118,10 @@ produit
 
 Les traitements spécifiques sont exposés dans les notes introductives 7.1. et 7.3.
 
-53
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -3879,9 +4182,10 @@ toutes les matières
 chimique définie ou non; Toutefois, la valeur de
 utilisées ne doit pas
 autres composés hétérotoutes les matières des
+o
 excéder 40 % du prix
 cycliques
-no 2932, 2933 et 2934
+n 2932, 2933 et 2934
 utilisées ne doit pas
 départ usine du
 excéder 20 % du prix
@@ -3900,8 +4204,6 @@ départ usine du produit
 2934
 
 ex 2939
-
-54
 
 ou
 
@@ -3937,9 +4239,11 @@ excéder 40 % du prix
 départ usine du
 produit
 
+59
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -3957,6 +4261,8 @@ originaires conférant le caractère de produit originaire
 ex Chapitre 30 Produits pharmaceutiques; à l’exclusion des:
 
 3002
+
+60
 
 Sang humain; sang animal
 préparé en vue d’usages
@@ -3983,8 +4289,6 @@ vente au détail
 – Sang humain
 
 ou
-
-(4)
 
 Fabrication à partir de
 matières de toute position,
@@ -4022,11 +4326,12 @@ totale n’excède pas 20 %
 du prix départ usine du
 produit
 
-55
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -4057,65 +4362,65 @@ des sérumglobulines
 
 3003 et 3004
 
-56
+ou
+
+(4)
+
+Fabrication à partir de
+matières de toute position,
+y compris à partir des
+autres matières du
+no 3002. Toutefois, les
+matières visées ci-contre
+peuvent être utilisées, à
+condition que leur valeur
+totale n’excède pas 20 %
+du prix départ usine du
+produit
+Fabrication à partir de
+matières de toute position,
+y compris à partir des
+autres matières du
+no 3002. Toutefois, les
+matières visées ci-contre
+peuvent être utilisées, à
+condition que leur valeur
+totale n’excède pas 20 %
+du prix départ usine du
+produit
+Fabrication à partir de
+matières de toute position,
+y compris à partir des
+autres matières du
+no 3002. Toutefois, les
+matières visées ci-contre
+peuvent être utilisées, à
+condition que leur valeur
+totale n’excède pas 20 %
+du prix départ usine du
+produit
+Fabrication à partir de
+matières de toute position,
+y compris à partir des
+autres matières du
+no 3002. Toutefois, les
+matières visées ci-contre
+peuvent être utilisées, à
+condition que leur valeur
+totale n’excède pas 20 %
+du prix départ usine du
+produit
 
 Médicaments (à
 l’exclusion des produits
 des no 3002, 3005 ou
 3006):
 
-ou
-
-Fabrication à partir de
-matières de toute position,
-y compris à partir des
-autres matières du
-no 3002. Toutefois, les
-matières visées ci-contre
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-Fabrication à partir de
-matières de toute position,
-y compris à partir des
-autres matières du
-no 3002. Toutefois, les
-matières visées ci-contre
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-Fabrication à partir de
-matières de toute position,
-y compris à partir des
-autres matières du
-no 3002. Toutefois, les
-matières visées ci-contre
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-Fabrication à partir de
-matières de toute position,
-y compris à partir des
-autres matières du
-no 3002. Toutefois, les
-matières visées ci-contre
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-
-(4)
+61
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -4169,6 +4474,8 @@ son classement initial doit
 
 ex 3006
 
+62
+
 ou
 
 – Déchets pharmaceutiques visés à la
@@ -4195,11 +4502,10 @@ excéder 25 % du prix
 départ usine du
 produit
 
-57
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -4274,8 +4580,6 @@ usine du produit et
 
 21
 
-58
-
 (4)
 
 Fabrication dans
@@ -4297,9 +4601,11 @@ produit
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 
+63
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -4353,6 +4659,8 @@ ex 3201
 
 22
 
+64
+
 Tanins et leurs sels,
 éthers, esters et autres
 dérivés
@@ -4401,11 +4709,10 @@ des types utilisés pour colorer toute matière ou bien destinées à entrer com
 dans la fabrication de préparations colorantes, à condition qu’elles ne soient pas classées
 dans une autre position du chap. 32.
 
-59
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -4458,11 +4765,8 @@ Préparations lubrifiantes
 contenant en poids moins
 de 70 % d’huiles de
 pétrole ou d’huiles obtenues à partir de minéraux
-bitumineux
 23
 24
-
-60
 
 ou
 
@@ -4539,9 +4843,11 @@ On entend par groupe, toute partie du libellé de la présente position reprise 
 points-virgules.
 Les traitements spécifiques sont exposés dans les notes introductives 7.1. et 7.3.
 
+65
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -4556,9 +4862,7 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou
-
-(4)
+bitumineux
 
 Autres opérations, dans
 lesquelles toutes les
@@ -4573,6 +4877,7 @@ leur valeur totale
 n’excède pas 50 % du
 prix départ usine du
 produit
+
 3404
 
 Cires artificielles et cires
@@ -4583,6 +4888,8 @@ minéraux bitumineux,
 de résidus paraffineux
 
 – autres
+
+ou
 
 Fabrication à partir de
 matières de toute position,
@@ -4602,15 +4909,6 @@ matières de toute position,
 – huiles hydrogénées
 ayant le caractère des
 cires du no 1516,
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
-
 – acides gras de constitution chimique non définie et des alcools gras
 industriels ayant le
 caractère des cires du
@@ -4623,11 +4921,22 @@ totale n’excède pas 20 %
 du prix départ usine du
 produit
 
-61
+66
+
+(4)
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -4664,8 +4973,6 @@ d’amidons ou de fécules
 
 ex 3507
 
-62
-
 Enzymes préparées, non
 dénommées ni comprises
 ailleurs
@@ -4685,12 +4992,6 @@ totale n’excède pas 20 %
 du prix départ usine du
 produit
 
-Fabrication à partir de
-matières de toute position,
-y compris à partir des
-autres matières du
-no 3505
-
 (4)
 
 Fabrication dans
@@ -4700,6 +5001,12 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
+
+Fabrication à partir de
+matières de toute position,
+y compris à partir des
+autres matières du
+no 3505
 
 Fabrication dans
 laquelle la valeur de
@@ -4723,9 +5030,11 @@ matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
 
+67
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -4816,6 +5125,8 @@ produit
 
 3701
 
+68
+
 Plaques et films plans,
 photographiques, sensibilisés, non impressionnés,
 en autres matières que le
@@ -4831,11 +5142,10 @@ ou
 
 (4)
 
-63
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -4940,8 +5250,6 @@ l’exclusion des:
 
 ex 3801
 
-64
-
 ou
 
 (4)
@@ -4954,9 +5262,11 @@ excéder 40 % du prix
 départ usine du
 produit
 
+69
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -4993,6 +5303,8 @@ ex 3806
 ex 3807
 
 3808
+
+70
 
 ou
 
@@ -5058,11 +5370,10 @@ forme d’articles tels que
 rubans, mèches et bougies
 soufrés et papier tuemouches
 
-65
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -5130,9 +5441,9 @@ départ usine des produits
 
 3811
 
-66
-
 ou
+
+(4)
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -5152,11 +5463,11 @@ matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
 
-(4)
+71
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -5202,9 +5513,9 @@ départ usine du produit
 
 3820
 
-ou
+72
 
-(4)
+ou
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -5254,11 +5565,12 @@ matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
 
-67
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -5307,9 +5619,9 @@ départ usine du produit
 
 3824
 
-68
-
 ou
+
+(4)
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -5337,11 +5649,11 @@ en mélanges de produits
 naturels), non dénommés
 ni compris ailleurs:
 
-(4)
+73
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -5410,6 +5722,8 @@ totale n’excède pas 20 %
 du prix départ usine du
 produit
 
+74
+
 ou
 
 (4)
@@ -5422,11 +5736,10 @@ excéder 40 % du prix
 départ usine du
 produit
 
-69
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -5454,8 +5767,6 @@ départ usine du produit
 25
 
 26
-
-70
 
 ou
 
@@ -5518,9 +5829,11 @@ Pour les produits qui sont constitués de matières classées, d’une part, dan
 no 3901 à 3906 et, d’autre part, dans les positions no 3907 à 3911, la présente disposition
 s’applique uniquement à la catégorie des produits qui prédomine en poids.
 
+75
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -5596,6 +5909,8 @@ surface
 
 27
 
+76
+
 ou
 
 Fabrication dans laquelle
@@ -5619,11 +5934,10 @@ Pour les produits qui sont constitués de matières classées, d’une part, dan
 no 3901 à 3906 et, d’autre part, dans les positions no 3907 à 3911, la présente disposition
 s’applique uniquement à la catégorie des produits qui prédomine en poids.
 
-71
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -5651,7 +5965,8 @@ monomère représendu prix départ usine du
 te plus de 99 % en
 produit
 poids de la teneur
-– dans laquelle la valeur
+–
+dans laquelle la valeur
 totale du polymère
 de toutes les matières
 du chap. 39 utilisées ne
@@ -5678,8 +5993,6 @@ d’ionomères
 28
 
 29
-
-72
 
 (4)
 
@@ -5737,9 +6050,11 @@ Pour les produits qui sont constitués de matières classées, d’une part, dan
 no 3901 à 3906 et, d’autre part, dans les positions no 3907 à 3911, la présente disposition
 s’applique uniquement à la catégorie des produits qui prédomine en poids.
 
+77
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -5802,6 +6117,8 @@ ex 4001
 
 30
 
+78
+
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -5836,11 +6153,10 @@ Les bandes suivantes sont considérées comme hautement transparentes: bandes do
 le trouble optique – mesuré selon ASTM-D 1003-16 par le néphélomètre de Gardner
 (facteur de trouble) – est inférieur à 2 %.
 
-73
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -5884,6 +6200,8 @@ mais non autrement
 préparés
 
 ou
+
+(4)
 
 Fabrication à partir de
 matières de toute position,
@@ -5929,8 +6247,6 @@ prix départ usine du
 produit
 Chapitre 42
 
-74
-
 Ouvrages en cuir; articles
 de bourrellerie ou de
 sellerie; articles de voyage, sacs à mains et contenants similaires; ouvrages
@@ -5942,11 +6258,11 @@ matières de toute position,
 de la même position que
 le produit
 
-(4)
+79
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -6023,8 +6339,8 @@ d’une épaisseur excédant
 6 mm, rabotés, poncés ou
 collés par assemblage en
 bout
-Tranchage, rabotage,
 Feuilles pour placage (y
+Tranchage, rabotage,
 ponçage ou collage par
 compris celles obtenues
 par tranchage de bois
@@ -6040,13 +6356,14 @@ par assemblage en bout
 
 ex 4408
 
-(4)
+80
 
-75
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -6109,8 +6426,8 @@ peuvent être utilisés
 – Baguettes et moulures Transformation sous
 forme de baguettes ou de
 moulures
-Bois préparés pour
 Fabrication à partir de
+Bois préparés pour
 allumettes; chevilles en
 bois de toute position, à
 bois pour chaussures
@@ -6133,11 +6450,11 @@ liège; à l’exclusion des:
 
 4503
 
-76
-
 Ouvrages en liège naturel
 
 ou
+
+(4)
 
 Fabrication à partir de
 matières de toute position,
@@ -6147,11 +6464,11 @@ le produit
 Fabrication à partir du
 liège du no 4501
 
-(4)
+81
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -6247,18 +6564,30 @@ Fabrication à partir de
 produits servant à la
 fabrication du papier du
 chap. 47
+Boîtes, sacs, pochettes,
+Fabrication:
+cornets et autres emballa- – à partir de matières de
+ges en papier, carton,
+toute position, à
+ouate de cellulose ou
+l’exclusion des matiènappes de fibres de
+res de la même posicellulose
+tion que le produit, et
 
 4817
 
 ex 4818
 
-(4)
+ex 4819
 
-77
+82
+
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -6273,14 +6602,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 4819
-
-Boîtes, sacs, pochettes,
-cornets et autres emballages en papier, carton,
-ouate de cellulose ou
-nappes de fibres de
-cellulose
-
 ex 4820
 
 Blocs de papier à lettre
@@ -6292,25 +6613,6 @@ ouate de cellulose et
 nappes de fibres de
 cellulose découpés à
 format
-
-Fabrication:
-– à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
-– dans laquelle la valeur
-de toutes les matières
-utilisées ne doit pas
-excéder 50 % du prix
-départ usine du produit
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 50 % du prix
-départ usine du produit
-Fabrication à partir de
-produits servant à la
-fabrication du papier du
-chap. 47
 
 ex Chapitre 49 Produits de l’édition, de la
 presse ou des autres
@@ -6335,10 +6637,26 @@ dont le bloc interchangeable est monté sur un
 support qui n’est pas
 en papier ou en carton
 
-78
+– Autres
 
 ou
 
+(4)
+
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 50 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 50 % du prix
+départ usine du produit
+Fabrication à partir de
+produits servant à la
+fabrication du papier du
+chap. 47
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -6353,12 +6671,21 @@ Fabrication:
 – à partir de matières de
 toute position, à
 l’exclusion des matières de la même position que le produit, et
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 50 % du prix
+départ usine du produit
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des no 4909
+et 4911
 
-(4)
+83
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -6373,8 +6700,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-– Autres
-
 ex Chapitre 50 Soie, à l’exclusion des:
 
 ex 5003
@@ -6387,6 +6712,8 @@ ex 5006
 31
 32
 33
+
+84
 
 Déchets de soie (y compris les cocons non
 dévidables, les déchets de
@@ -6405,15 +6732,6 @@ ou
 
 (4)
 
-– dans laquelle la valeur
-de toutes les matières
-utilisées ne doit pas
-excéder 50 % du prix
-départ usine du produit
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des no 4909
-et 4911
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -6439,6 +6757,10 @@ simples32
 Fabrication à partir de33:
 – de fils de coco,
 – de fibres naturelles,
+– de fibres synthétiques
+ou artificielles discontinues non cardées
+ni peignées ou autrement travaillées pour la
+filature,
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -6446,12 +6768,11 @@ Les conditions particulières applicables aux produits constitués d’un mélan
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
-
-79
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -6470,10 +6791,6 @@ ou
 
 (4)
 
-– de fibres synthétiques
-ou artificielles discontinues non cardées
-ni peignées ou autrement travaillées pour la
-filature,
 – de matières chimiques
 ou de pâtes textiles, ou
 – de papier
@@ -6495,12 +6812,16 @@ grossiers; fils et tissus de
 crin; à l’exclusion des:
 5106 à 5110
 
-34
-
-80
-
 Fils de laine, de poils fins
 ou grossiers ou de crin
+
+5111 à 5113
+
+Tissus de laine, de poils
+fins ou grossiers ou de
+crin:
+
+34
 
 Fabrication à partir de
 matières de toute position,
@@ -6524,9 +6845,11 @@ fabrication du papier
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 
+85
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -6541,23 +6864,9 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5111 à 5113
-
-Tissus de laine, de poils
-fins ou grossiers ou de
-crin:
 – Incorporant des fils de
 caoutchouc
 – Autres
-
-ex Chapitre 52 Coton; à l’exclusion des:
-
-35
-36
-
-ou
-
-(4)
 
 Fabrication à partir de fils
 simples35
@@ -6584,22 +6893,33 @@ imprimés utilisés
 n’excède pas 47,5 % du
 prix départ usine du
 produit
+
+ex Chapitre 52 Coton; à l’exclusion des:
+
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
+35
+36
 
-81
+86
+
+ou
+
+(4)
+
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -6643,8 +6963,6 @@ caoutchouc
 38
 39
 
-82
-
 ou
 
 (4)
@@ -6670,9 +6988,11 @@ textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 
+87
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -6723,6 +7043,8 @@ caoutchouc
 40
 41
 
+88
+
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -6750,11 +7072,10 @@ textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 
-83
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -6807,6 +7128,7 @@ autrement travaillées
 pour la filature,
 – de matières chimiques
 ou de pâtes textiles, ou
+– de matières servant à la
 – Autres
 
 5401 à 5406
@@ -6814,16 +7136,16 @@ ou de pâtes textiles, ou
 42
 43
 
-84
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
+89
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -6838,19 +7160,22 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+5407 et 5408
+
+5501 à 5507
+5508 à 5511
+
+44
+45
+46
+
+90
+
 ou
 
 (4)
 
-– de matières servant à la
 fabrication du papier
-5407 et 5408
-
-5501 à 5507
-
-44
-45
-
 Tissus de fils de filaments
 synthétiques ou artificiels:
 – Incorporant des fils de Fabrication à partir de fils
@@ -6883,17 +7208,23 @@ Fabrication à partir de
 artificielles discontinues
 matières chimiques ou de
 pâtes textiles, ou
+Fils et fils à coudre
+Fabrication à partir de46:
+– de soie grège ou de
+déchets de soie cardée
+ou peignée ou autrement travaillée pour la
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
-
-85
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -6908,14 +7239,10 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5508 à 5511
+ou
 
-Fils et fils à coudre
+(4)
 
-Fabrication à partir de46:
-– de soie grège ou de
-déchets de soie cardée
-ou peignée ou autrement travaillée pour la
 filature,
 – de fibres naturelles non
 cardées ni peignées ou
@@ -6925,24 +7252,16 @@ pour la filature,
 ou de pâtes textiles, ou
 – de matières servant à la
 fabrication du papier
-
 5512 à 5516
+
+47
+48
 
 Tissus de fibres synthétiques ou artificielles
 discontinues:
 – Incorporant des fils de
 caoutchouc
 – Autres
-
-46
-47
-48
-
-86
-
-ou
-
-(4)
 
 Fabrication à partir de fils
 simples47
@@ -6963,17 +7282,22 @@ finissage (telles que
 lavage, blanchiment,
 mercerisage, thermofixage, lainage, calandrage,
 opération de rétrécissement, fini permanent,
+décatissage, imprégnation, stoppage et épincetage), à condition que la
+valeur des tissus non
+imprimés utilisés
+n’excède pas 47,5 % du
+prix départ usine du
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
+
+91
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -6992,11 +7316,6 @@ ou
 
 (4)
 
-décatissage, imprégnation, stoppage et épincetage), à condition que la
-valeur des tissus non
-imprimés utilisés
-n’excède pas 47,5 % du
-prix départ usine du
 produit
 ex Chapitre 56 Ouates, feutres et non
 tissés; fils spéciaux;
@@ -7007,6 +7326,9 @@ l’exclusion des:
 
 49
 50
+51
+
+92
 
 Fabrication à partir de49:
 – de fils de coco,
@@ -7043,17 +7365,22 @@ prix départ usine du
 produit.
 – Autres
 Fabrication à partir de51:
-
+– de fibres naturelles,
+– de fibres artificielles
+discontinues obtenues
+à partir de caséine, ou
+– de matières chimiques
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
-
-87
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -7068,26 +7395,21 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou
-
-(4)
-
-– de fibres naturelles,
-– de fibres artificielles
-discontinues obtenues
-à partir de caséine, ou
-– de matières chimiques
-ou de pâtes textiles
 5604
 
 5605
 
-51
+5606
+
 52
 53
+54
 
-88
+ou
 
+(4)
+
+ou de pâtes textiles
 Fils et cordes de caoutchouc, recouverts de
 textiles; fils textiles,
 lames et formes similaires
@@ -7127,17 +7449,30 @@ de poudres, ou recouverts
 de métal
 – de matières chimiques
 ou de pâtes textiles, ou
+– de matières servant à la
+fabrication du papier
+Fils guipés, lames et
+Fabrication à partir de54:
+formes similaires des
+– de fibres naturelles,
+no 5404 ou 5405 guipées,
+– de fibres synthétiques
+autres que ceux du
+ou artificielles disno 5605 et autres que les
+continues non cardées
+fils de crin guipés; fils de
+ni peignées ou autreLes conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
+93
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -7152,16 +7487,15 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5606
-
-Fils guipés, lames et
-formes similaires des
-no 5404 ou 5405 guipées,
-autres que ceux du
-no 5605 et autres que les
-fils de crin guipés; fils de
 chenille; fils dits «de
 chaînette»
+
+ment travaillées pour la
+filature,
+– de matières chimiques
+ou de pâtes textiles, ou
+– de matières servant à la
+fabrication du papier
 
 Chapitre 57
 
@@ -7169,25 +7503,16 @@ Tapis et autres revêtements de sol en matières
 textiles:
 – En feutre aiguilleté
 
-54
+– En autres feutres
+
 55
+56
+
+94
 
 ou
 
 (4)
-
-– de matières servant à la
-fabrication du papier
-Fabrication à partir de54:
-– de fibres naturelles,
-– de fibres synthétiques
-ou artificielles discontinues non cardées
-ni peignées ou autrement travaillées pour la
-filature,
-– de matières chimiques
-ou de pâtes textiles, ou
-– de matières servant à la
-fabrication du papier
 
 Fabrication à partir de55:
 – de fibres naturelles
@@ -7202,39 +7527,6 @@ no 5402,
 – des câbles de filaments
 de polypropylène du
 no 5501,
-
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-
-89
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-– En autres feutres
-
-– Autres
-
-ou
-
-(4)
-
 dont le titre de chaque
 fibre ou filament constitutif est, dans tous les cas,
 inférieur à 9 décitex,
@@ -7252,6 +7544,32 @@ autrement travaillées
 pour la filature ou
 – de matières chimiques
 ou de pâtes textiles
+
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+
+0.632.401.3
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+– Autres
+
 Fabrication à partir de57:
 – de fils de coco ou de
 jute,
@@ -7265,6 +7583,10 @@ filature.
 du tissu de jute peut être
 utilisé en tant que support.
 
+ou
+
+(4)
+
 ex Chapitre 58 Tissus spéciaux: surfaces
 textiles touffetées; dentelles; tapisseries; passementeries; broderies; à
 l’exclusion des:
@@ -7273,22 +7595,31 @@ caoutchouc
 simples58
 – Autres
 Fabrication à partir de59:
-56
+– de fibres naturelles,
+– de fibres synthétiques
+ou artificielles discontinues, non cardées
+ni peignées ou autrement travaillées pour la
+filature, ou
+– de matières chimiques
+ou de pâtes textiles
+ou
+
 57
 58
+59
 
-90
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
+95
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -7307,7 +7638,9 @@ originaires conférant le caractère de produit originaire
 
 5810
 
-59
+5901
+
+96
 
 Tapisseries tissées à la
 main (genre Gobelins,
@@ -7320,18 +7653,20 @@ même confectionnées
 Broderies en pièces, en
 bandes ou en motifs
 
+Tissus enduits de colle ou
+de matières amylacées,
+des types utilisés pour la
+reliure, le cartonnage, la
+gainerie ou usages similaires; toiles à calquer ou
+transparentes pour le
+dessin; toiles préparées
+pour la peinture; bougran
+et tissus similaires raidis
+des types utilisés pour la
+chapellerie
+
 ou
 
-(4)
-
-– de fibres naturelles,
-– de fibres synthétiques
-ou artificielles discontinues, non cardées
-ni peignées ou autrement travaillées pour la
-filature, ou
-– de matières chimiques
-ou de pâtes textiles
-ou
 Impression accompagnée
 d’au moins deux opérations de préparation ou de
 finissage (telles que
@@ -7354,15 +7689,19 @@ Fabrication:
 – à partir de matières de
 toute position, à
 l’exclusion des matières de la même position que le produit, et
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 50 % du prix
+départ usine du produit
+Fabrication à partir de fils
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-
-91
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -7377,25 +7716,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5901
-
 5902
 
-5903
-
-92
-
-Tissus enduits de colle ou
-de matières amylacées,
-des types utilisés pour la
-reliure, le cartonnage, la
-gainerie ou usages similaires; toiles à calquer ou
-transparentes pour le
-dessin; toiles préparées
-pour la peinture; bougran
-et tissus similaires raidis
-des types utilisés pour la
-chapellerie
 Nappes tramées pour
 pneumatiques obtenues à
 partir de fils à haute
@@ -7407,14 +7729,17 @@ viscose:
 moins en poids de matières textiles
 – Autres
 
+5903
+
+5904
+
+5905
+
+60
+
 ou
 
-– dans laquelle la valeur
-de toutes les matières
-utilisées ne doit pas
-excéder 50 % du prix
-départ usine du produit
-Fabrication à partir de fils
+(4)
 
 Fabrication à partir de fils
 
@@ -7437,12 +7762,28 @@ valeur des tissus non
 imprimés n’excède pas
 47,5 % du prix départ
 usine du produit.
+Linoléums, même décou- Fabrication à partir de
+fils60
+pés; revêtements de sol
+consistant en un enduit ou
+un recouvrement appliqué
+sur support de matières
+textiles, même découpés
+Revêtements muraux en
+matières textiles:
+– Imprégnés, enduits ou Fabrication à partir de fils
+recouverts de caoutchouc, de matière plastique ou d’autres matières, ou stratifiés avec
+du caoutchouc, de la
+matière plastique ou
+d’autres matières
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
-(4)
+97
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -7457,35 +7798,7 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5904
-
-Linoléums, même découpés; revêtements de sol
-consistant en un enduit ou
-un recouvrement appliqué
-sur support de matières
-textiles, même découpés
-Revêtements muraux en
-matières textiles:
-– Imprégnés, enduits ou
-recouverts de caoutchouc, de matière plastique ou d’autres matières, ou stratifiés avec
-du caoutchouc, de la
-matière plastique ou
-d’autres matières
 – Autres
-
-Fabrication à partir de
-fils60
-
-5905
-
-60
-61
-
-ou
-
-(4)
-
-Fabrication à partir de fils
 
 Fabrication à partir de61:
 – de fils de coco,
@@ -7507,54 +7820,17 @@ n’excède pas 47,5 % du
 prix départ usine du
 produit
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-
-93
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
 5906
+
+61
+62
+
+98
 
 Tissus caoutchoutés,
 autres que ceux du
 no 5902:
 – Etoffes de bonneterie
-
-5907
-
-62
-
-94
-
-– En tissus obtenus à
-partir de fils de filaments synthétiques,
-contenant plus de 90 %
-en poids de matières
-textiles
-– Autres
-Autres tissus imprégnés,
-enduits ou recouverts;
-toiles peintes pour décors
-de théâtres, fonds d’atelier
-ou usages analogues
 
 ou
 
@@ -7568,30 +7844,16 @@ ni peignées ou autrement travaillées pour la
 filature, ou
 – de matières chimiques
 ou de pâtes textiles
-Fabrication à partir de
-matières chimiques
 
-Fabrication à partir de fils
-Fabrication à partir de fils
-ou
-Impression accompagnée
-d’au moins deux opérations de préparation ou de
-finissage (telles que
-lavage, blanchiment,
-mercerisage, thermofixage, lainage, calandrage,
-opération de rétrécissement, fini permanent,
-décatissage, imprégnation, stoppage et épincetage) à condition que la
-valeur des tissus non
-imprimés n’excède pas
-47,5 % du prix départ
-usine du produit.
-
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 
 0.632.401.3
 
-Protocole no 3
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -7605,6 +7867,23 @@ originaires conférant le caractère de produit originaire
 (2)
 
 (3)
+
+– En tissus obtenus à
+partir de fils de filaments synthétiques,
+contenant plus de 90 %
+en poids de matières
+textiles
+– Autres
+Autres tissus imprégnés,
+enduits ou recouverts;
+toiles peintes pour décors
+de théâtres, fonds d’atelier
+ou usages analogues
+
+Fabrication à partir de
+matières chimiques
+
+5907
 
 5908
 
@@ -7622,27 +7901,24 @@ même imprégnés:
 
 5909 à 5911
 
-63
-64
-65
-
-Produits et articles textiles
-pour usages techniques:
-– Disques et couronnes à
-polir, autres qu’en feutre, du no 5911
-– Tissus feutrés ou non,
-des types communément utilisés sur les
-machines à papier ou
-pour d’autres usages
-techniques, même imprégnés ou enduits,
-tubulaires ou sans fin,
-à chaînes et/ou à trames simples ou multiples, ou tissés à plat, à
-chaînes et/ou à trames
-multiples du no 5911
-
 ou
 
 (4)
+
+Fabrication à partir de fils
+Fabrication à partir de fils
+ou
+Impression accompagnée
+d’au moins deux opérations de préparation ou de
+finissage (telles que
+lavage, blanchiment,
+mercerisage, thermofixage, lainage, calandrage,
+opération de rétrécissement, fini permanent,
+décatissage, imprégnation, stoppage et épincetage) à condition que la
+valeur des tissus non
+imprimés n’excède pas
+47,5 % du prix départ
+usine du produit.
 
 Fabrication à partir
 d’étoffes tubulaires
@@ -7653,33 +7929,18 @@ matières de toute position,
 de la même position que
 le produit
 
-Fabrication à partir de fils
-ou de déchets de tissus ou
+Produits et articles textiles
+pour usages techniques:
+– Disques et couronnes à Fabrication à partir de fils
+polir, autres qu’en feu- ou de déchets de tissus ou
 de chiffons du no 6310
-Fabrication à partir de63:
-– de fils de coco,
-– des matières suivantes:
-– de fils de polytétrafluoroéthylène64
-– de fils de polyamide, retors et enduits,
-imprégnés ou couverts de résine phénolique,
-– de fils de polyamide
-aromatique obtenu
-par polycondensation de métaphénylènediamine
-et d’acide isophtalique,
-– monofils en polytétrafluoroéthylène65,
+tre, du no 5911
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-L’utilisation de ce produit est limitée à la fabrication de tissus du type utilisé sur les
-machines à papier.
-L’utilisation de ce produit est limitée à la fabrication de tissus du type utilisé sur les
-machines à papier.
-
-95
+99
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Tarifs douaniers
 
 Position SH
 
@@ -7694,22 +7955,27 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-– Autres
+– Tissus feutrés ou non,
+des types communément utilisés sur les
+machines à papier ou
+pour d’autres usages
+techniques, même imprégnés ou enduits,
+tubulaires ou sans fin,
+à chaînes et/ou à trames simples ou multiples, ou tissés à plat, à
+chaînes et/ou à trames
+multiples du no 5911
 
-Chapitre 60
-
-66
-67
-68
-
-96
-
-Etoffes de bonneterie
-
-ou
-
-(4)
-
+Fabrication à partir de63:
+– de fils de coco,
+– des matières suivantes:
+– de fils de polytétrafluoroéthylène64
+– de fils de polyamide, retors et enduits,
+imprégnés ou couverts de résine phénolique,
+– de fils de polyamide
+aromatique obtenu
+par polycondensation de métaphénylènediamine
+et d’acide isophtalique,
+– monofils en polytétrafluoroéthylène65,
 – fils de fibres textiles
 synthétiques en
 poly(p-phénylènetéréphtalamide),
@@ -7723,6 +7989,49 @@ d’acide téréphtalique, de 1,4cyclohexanediéthanol et d’acide isophtalique
 discontinues non
 cardées ni peignées
 ou autrement travaillées pour la filature
+
+63
+64
+65
+66
+
+100
+
+ou
+
+(4)
+
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+L’utilisation de ce produit est limitée à la fabrication de tissus du type utilisé sur les
+machines à papier.
+L’utilisation de ce produit est limitée à la fabrication de tissus du type utilisé sur les
+machines à papier.
+L’utilisation de ce produit est limitée à la fabrication de tissus du type utilisé sur les
+machines à papier.
+
+0.632.401.3
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+– Autres
+
+ou
+
 – de matières chimiques ou de pâtes
 textiles
 Fabrication à partir de67:
@@ -7736,17 +8045,50 @@ filature, ou
 ou de pâtes textiles
 Fabrication à partir de68:
 – de fibres naturelles,
+– de fibres synthétiques
+ou artificielles discontinues non cardées
+ni peignées ou autrement travaillées pour la
+filature, ou
+– de matières chimiques
+ou de pâtes textiles
 
-L’utilisation de ce produit est limitée à la fabrication de tissus du type utilisé sur les
-machines à papier.
+Chapitre 60
+
+Etoffes de bonneterie
+
+Chapitre 61
+
+Vêtements et accessoires
+du vêtement, en bonneterie:
+– Obtenus par assembla- Fabrication à partir de
+ge par couture ou aufils69 70
+trement de deux ou
+plusieurs pièces de
+bonneterie qui ont été
+découpées en forme ou
+obtenues directement
+en forme
+
+67
+68
+69
+70
+
+(4)
+
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Voir note introductive 6.
+
+101
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -7761,29 +8103,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou
-
-(4)
-
-– de fibres synthétiques
-ou artificielles discontinues non cardées
-ni peignées ou autrement travaillées pour la
-filature, ou
-– de matières chimiques
-ou de pâtes textiles
-Chapitre 61
-
-Vêtements et accessoires
-du vêtement, en bonneterie:
-– Obtenus par assembla- Fabrication à partir de
-ge par couture ou aufils69 70
-trement de deux ou
-plusieurs pièces de
-bonneterie qui ont été
-découpées en forme ou
-obtenues directement
-en forme
 – Autres
+
 Fabrication à partir de71:
 – de fibres naturelles,
 – de fibres synthétiques
@@ -7797,8 +8118,8 @@ ex Chapitre 62 Vêtements et accessoires
 du vêtement, autres qu’en
 bonneterie; à l’exclusion
 des:
-Vêtements pour femmes,
 ex 6202,
+Vêtements pour femmes,
 ex 6204,
 fillettes et bébés, et autres
 ex 6206,
@@ -7808,48 +8129,6 @@ du vêtement pour bébés,
 ex 6211
 brodés
 
-69
-70
-71
-72
-73
-74
-
-Fabrication à partir de
-fils72 73
-Fabrication à partir de
-fils74
-ou
-
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Voir note introductive 6.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Voir note introductive 6.
-Voir note introductive 6.
-
-97
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
 ex 6210 et
 ex 6216
 
@@ -7858,6 +8137,33 @@ tissus recouverts d’une
 feuille de polyester
 aluminisée
 
+6213 et 6214
+
+Mouchoirs, pochettes,
+châles, écharpes, foulards,
+cache-nez, cache-col,
+mantilles, voiles et
+voilettes et articles similaires:
+
+71
+72
+73
+74
+75
+76
+77
+
+102
+
+ou
+
+(4)
+
+Fabrication à partir de
+fils72 73
+Fabrication à partir de
+fils74
+ou
 fabrication à partir de
 tissus non brodés dont la
 valeur n’excède pas 40 %
@@ -7872,14 +8178,36 @@ la valeur n’excède pas
 40 % du prix départ usine
 du produit77
 
-6213 et 6214
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Voir note introductive 6.
+Voir note introductive 6.
+Voir note introductive 6.
+Voir note introductive 6.
+Voir note introductive 6.
 
-Mouchoirs, pochettes,
-châles, écharpes, foulards,
-cache-nez, cache-col,
-mantilles, voiles et
-voilettes et articles similaires:
+0.632.401.3
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
 – Brodés
+
 Fabrication à partir de fils
 simples écrus78 79
 ou
@@ -7888,7 +8216,6 @@ tissus non brodés dont la
 valeur n’excède pas 40 %
 du prix départ usine du
 produit80
-– Autres
 Fabrication à partir de fils
 simples écrus81 82
 ou
@@ -7898,26 +8225,34 @@ d’au moins deux opérations de préparation ou de
 finissage (telles que
 lavage, blanchiment,
 mercerisage, thermofixage, lainage, calandrage,
-opération de rétrécisse-
+opération de rétrécissement, fini permanent,
+décatissage, imprégnation, stoppage et épincetage), à condition que la
+valeur de toutes les
+marchandises non imprimées des positions
+no 6213 et 6214 utilisées
+n’excède pas 47,5 % du
+prix départ usine du
+produit
 
-75
-76
-77
+– Autres
+
+6217
+
 78
 79
 80
 81
 82
 
-98
-
 ou
 
 (4)
 
-Voir note introductive 6.
-Voir note introductive 6.
-Voir note introductive 6.
+Autres accessoires
+confectionnés du vêtement; parties de vêtements ou d’accessoires du
+vêtement, autres que
+celles du no 6212:
+
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Voir note introductive 6.
@@ -7925,10 +8260,12 @@ Voir note introductive 6.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Voir note introductive 6.
+
+103
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -7947,26 +8284,8 @@ ou
 
 (4)
 
-ment, fini permanent,
-décatissage, imprégnation, stoppage et épincetage), à condition que la
-valeur de toutes les
-marchandises non imprimées des positions
-no 6213 et 6214 utilisées
-n’excède pas 47,5 % du
-prix départ usine du
-produit
-6217
-
-83
-84
-85
-86
-
-Autres accessoires
-confectionnés du vêtement; parties de vêtements ou d’accessoires du
-vêtement, autres que
-celles du no 6212:
 – Brodés
+
 Fabrication à partir de
 fils83
 ou
@@ -7995,17 +8314,49 @@ de toutes les matières
 utilisées ne doit pas
 excéder 40 % du prix
 départ usine du produit
+– Autres
+Fabrication à partir de
+fil87
+ex Chapitre 63 Autres articles textiles
+confectionnés; assortiments; friperie et chiffons; friperie et chiffons à
+l’exclusion des:
+6301 à 6304 Couvertures, linge de lit,
+etc.; vitrages, etc.; autres
+articles d’ameublement:
+– En feutre, en nontissés
+
+83
+84
+85
+86
+87
+88
+
+104
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+
+Manufacture from88:
+– de fibres naturelles
+– de matières chimiques
+ou de pâtes textiles
 
 Voir note introductive 6.
 Voir note introductive 6.
 Voir note introductive 6.
 Voir note introductive 6.
-
-99
+Voir note introductive 6.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -8021,26 +8372,24 @@ originaires conférant le caractère de produit originaire
 (3)
 
 – Autres
-
-Fabrication à partir de
-fil87
-
-ex Chapitre 63 Autres articles textiles
-confectionnés; assortiments; friperie et chiffons; friperie et chiffons à
-l’exclusion des:
-6301 à 6304 Couvertures, linge de lit,
-etc.; vitrages, etc.; autres
-articles d’ameublement:
-– En feutre, en nontissés
-
-– Autres
 – Brodés
 
 – Autres
 6305
 
-87
-88
+Sacs et sachets
+d’emballage
+
+6306
+
+Bâches et stores
+d’extérieur; tentes; voiles
+pour embarcations,
+planches à voile ou chars
+à voile; articles de campement:
+– En non-tissés
+
+– Autres
 89
 90
 
@@ -8048,26 +8397,13 @@ articles d’ameublement:
 92
 
 93
-
-100
-
-Sacs et sachets
-d’emballage
+94
+95
 
 ou
 
 (4)
 
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
-Manufacture from88:
-– de fibres naturelles
-– de matières chimiques
-ou de pâtes textiles
 Fabrication à partir de fils
 simples écrus89 90
 ou
@@ -8085,11 +8421,17 @@ Fabrication à partir de93:
 ou artificielles discontinues non cardées
 ni peignées ou autrement travaillées pour la
 filature, ou
+– de matières chimiques
+ou de pâtes textiles
+
+Fabrication à partir de94
+95:
+– de fibres naturelles, ou
+– de matières chimiques
+ou de pâtes textiles
+Fabrication à partir de fils
 
 Voir note introductive 6.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Voir note introductive 6.
 Voir note introductive 6 pour les articles en bonneterie non élastique ni caoutchoutée
 obtenus par couture ou assemblage de morceaux d’étoffes de bonneterie (découpés ou tricotés directement en forme).
 Voir note introductive 6.
@@ -8097,10 +8439,15 @@ Voir note introductive 6 pour les articles en bonneterie non élastique ni caout
 obtenus par couture ou assemblage de morceaux d’étoffes de bonneterie (découpés ou tricotés directement en forme).
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Voir note introductive 6.
+
+105
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -8119,33 +8466,13 @@ ou
 
 (4)
 
-– de matières chimiques
-ou de pâtes textiles
-6306
-
+simples écrus96 97
 6307
 
 6308
 
-Bâches et stores
-d’extérieur; tentes; voiles
-pour embarcations,
-planches à voile ou chars
-à voile; articles de campement:
-– En non-tissés
-
-Fabrication à partir de94
-95:
-– de fibres naturelles, ou
-– de matières chimiques
-ou de pâtes textiles
-– Autres
-Fabrication à partir de fils
-simples écrus96 97
 Fabrication dans laquelle
-Autres articles confecla valeur de toutes les
-tionnés, y compris les
-patrons de vêtements
+la valeur de toutes les
 matières utilisées ne doit
 pas excéder 40 % du prix
 départ usine du produit
@@ -8164,16 +8491,15 @@ valeur totale n’excède pas
 vente au détail
 15 % du prix départ usine
 de l’assortiment
+Autres articles confectionnés, y compris les
+patrons de vêtements
 
 ex Chapitre 64 Chaussures, guêtres et
 articles analogues; parties
 de ces objets; à
 l’exclusion des:
 
-94
-95
-96
-97
+6406
 
 Fabrication à partir de
 matières de toute position,
@@ -8181,19 +8507,40 @@ matières de toute position,
 de chaussures fixés aux
 semelles premières ou à
 d’autres parties inférieures du no 6406
+Fabrication à partir de
+Parties de chaussures (y
+compris les dessus même matières de toute position,
+fixés à des semelles autres à l’exclusion des matières
+que les semelles extérieu- de la même position que
+res); semelles intérieures le produit
+amovibles, talonnettes et
+articles similaires amovibles; guêtres, jambières et
+articles similaires, et leurs
+parties
+
+ex Chapitre 65 Coiffures et parties de
+coiffures; à l’exclusion
+des:
+
+96
+97
+
+106
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Voir note introductive 6.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Voir note introductive 6.
-
-101
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -8208,34 +8555,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-6406
+6505
 
-Parties de chaussures (y
-compris les dessus même
-fixés à des semelles autres
-que les semelles extérieures); semelles intérieures
-amovibles, talonnettes et
-articles similaires amovibles; guêtres, jambières et
-articles similaires, et leurs
-parties
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
-ou
-
-ex Chapitre 65 Coiffures et parties de
-coiffures; à l’exclusion
-des:
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
 Fabrication à partir de fils
 Chapeaux et autres
 coiffures en bonneterie ou ou de fibres textiles98
@@ -8248,7 +8569,7 @@ résilles et filets à cheveux
 en toutes matières, même
 garnis
 
-6505
+ou
 
 ex Chapitre 66 Parapluies, ombrelles,
 parasols, cannes, cannessièges, fouets, cravaches
@@ -8293,18 +8614,36 @@ matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
+Fabrication à partir
+d’ardoise travaillée
+
+ex 6803
+ex 6812
 
 98
 
-102
-
-Voir note introductive 6.
+Ouvrages en ardoise
+naturelle ou agglomérée
+(ardoisine)
+Ouvrages en amiante,
+Ouvrages en mélanges à
+base d’amiante ou en
+mélanges à base
+d’amiante et de carbonate
+de magnésium
 
 (4)
 
+Fabrication à partir de
+matières de toute position
+
+Voir note introductive 6.
+
+107
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -8319,33 +8658,28 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 6803
+ex 6814
 
-Ouvrages en ardoise
-naturelle ou agglomérée
-(ardoisine)
-Ouvrages en amiante,
-Ouvrages en mélanges à
-base d’amiante ou en
-mélanges à base
-d’amiante et de carbonate
-de magnésium
 Ouvrages en mica, y
 compris le mica aggloméré ou reconstitué, sur un
 support en papier, en
 carton ou en autres
 matières
 
-Fabrication à partir
-d’ardoise travaillée
-
-ex 6812
-
-ex 6814
+Fabrication à partir de
+mica travaillé (y compris
+le mica aggloméré ou
+reconstitué)
 
 Chapitre 69
 
 Produits céramiques
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
 
 ex Chapitre 70 Verre et ouvrages en
 verre; à l’exclusion des:
@@ -8357,7 +8691,12 @@ ex 7005
 
 7007
 
+7008
+7009
+
 99
+
+108
 
 Verre à couches non
 réfléchissantes
@@ -8375,24 +8714,16 @@ normes SEMII99
 – Autres
 Verre de sécurité, consistant en verres trempés ou
 formés de feuilles contrecollées
+Vitrages isolants à parois
+multiples
+Miroirs en verre, même
+encadrés, y compris les
+miroirs rétroviseurs
 
 ou
 
 (4)
 
-Fabrication à partir de
-matières de toute position
-
-Fabrication à partir de
-mica travaillé (y compris
-le mica aggloméré ou
-reconstitué)
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -8409,14 +8740,17 @@ Fabrication à partir des
 matières du no 7001
 Fabrication à partir des
 matières du no 7001
+Fabrication à partir des
+matières du no 7001
+Fabrication à partir des
+matières du no 7001
 
 SEMII – Semiconductor Equipment and Materials Institute Incorporated.
 
-103
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -8431,13 +8765,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-7008
+7010
 
-Vitrages isolants à parois
-multiples
-Miroirs en verre, même
-encadrés, y compris les
-miroirs rétroviseurs
 Bonbonnes, bouteilles,
 flacons, bocaux, pots,
 emballages tubulaires,
@@ -8447,21 +8776,13 @@ bocaux à conserves en
 verre; bouchons, couvercles et autres dispositifs
 de fermeture, en verre
 
-Fabrication à partir des
-matières du no 7001
-Fabrication à partir des
-matières du no 7001
-
-7009
-7010
-
 7013
 
 ex 7019
 
-104
-
 ou
+
+(4)
 
 Fabrication à partir de
 matières de toute position,
@@ -8486,7 +8807,8 @@ des appartements ou
 le produit
 usages similaires, autres
 ou
-que ceux des no 7010 ou
+o
+que ceux des n 7010 ou
 Taille d’objets en verre, à
 7018
 condition que la valeur de
@@ -8510,11 +8832,26 @@ des fils) en fibres de verre – mèches, stratifils
 colorés, coupés ou non
 – laine de verre
 
-(4)
+ex Chapitre 71 Perles fines ou de culture,
+pierres gemmes ou
+similaires, métaux précieux, plaqués ou doublés
+de métaux précieux et
+ouvrages en ces matières;
+bijouterie de fantaisie;
+monnaies; à l’exclusion
+des:
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+
+109
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -8529,25 +8866,28 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex Chapitre 71 Perles fines ou de culture,
-pierres gemmes ou
-similaires, métaux précieux, plaqués ou doublés
-de métaux précieux et
-ouvrages en ces matières;
-bijouterie de fantaisie;
-monnaies; à l’exclusion
-des:
 ex 7101
+
 Perles fines ou de culture
 assorties et enfilées
 temporairement pour la
 facilité du transport
+
 ex 7102,
 ex 7103 et
 ex 7104
 
 Pierres gemmes (précieuses ou fines) et pierres
 synthétiques ou reconstituées, travaillées
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 50 % du prix
+départ usine du produit
+Fabrication à partir de
+pierres gemmes (précieuses ou fines), ou pierres
+synthétiques ou reconstituées, brutes
 
 7106, 7108 et Métaux précieux:
 7110
@@ -8566,24 +8906,13 @@ ou de culture, en pierres
 gemmes ou en pierres
 synthétiques ou reconstituées
 
+7117
+
+Bijouterie de fantaisie
+
+110
+
 ou
-
-(4)
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 50 % du prix
-départ usine du produit
-Fabrication à partir de
-pierres gemmes (précieuses ou fines), ou pierres
-synthétiques ou reconstituées, brutes
 
 Fabrication à partir de
 matières de toute position,
@@ -8611,12 +8940,19 @@ la valeur de toutes les
 matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+ou
 
-105
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -8631,16 +8967,10 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-7117
-
-Bijouterie de fantaisie
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
 ou
+
+(4)
+
 Fabrication à partir de
 parties en métaux communs, non dorés, ni
 argentés, ni platinés, à
@@ -8648,7 +8978,6 @@ condition que la valeur de
 toutes les matières utilisées n’excède pas 50 %
 du prix départ usine du
 produit
-
 ex Chapitre 72 Fonte, fer et acier; à
 l’exclusion des:
 
@@ -8673,23 +9002,13 @@ ex 7218,
 ex 7224,
 7225 à 7228
 
-106
+7229
 
 Demi-produits, produits
 laminés plats, fil machine,
 barres et profilés en aciers
 inoxydables
 Fils en aciers inoxydables
-Demi-produits, produits
-laminés plats, barres et
-baguettes laminées à
-chaud, enroulé en couronnes irrégulières; Barres et
-profilés en autres aciers
-alliés; barres creuses pour
-le forage en aciers alliés
-ou non alliés
-
-ou
 
 Fabrication à partir de
 matières de toute position,
@@ -8718,11 +9037,32 @@ aciers en lingots ou autres
 formes primaires des
 no 7206, 7218 ou 7224
 
-(4)
+Demi-produits, produits
+laminés plats, barres et
+baguettes laminées à
+chaud, enroulé en couronnes irrégulières; Barres et
+profilés en autres aciers
+alliés; barres creuses pour
+le forage en aciers alliés
+ou non alliés
+Fils en autres aciers alliés Fabrication à partir des
+demi-produits en acier
+inoxydables du no 7224
+
+ex Chapitre 73 Ouvrages en fonte, fer ou
+acier; à l’exclusion des:
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+
+111
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -8737,28 +9077,12 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-7229
+ex 7301
 
-Fils en autres aciers alliés
-
-Fabrication à partir des
-demi-produits en acier
-inoxydables du no 7224
+Palplanches
 
 ou
 
-(4)
-
-ex Chapitre 73 Ouvrages en fonte, fer ou
-acier; à l’exclusion des:
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-ex 7301
-Palplanches
 Fabrication à partir des
 matières du no 7206
 7302
@@ -8812,12 +9136,18 @@ balustrades, par exemple),
 en fonte, fer ou acier, à
 l’exception des constructions préfabriquées du
 no 9406; tôles, barres,
+profilés, tubes et similaires, en fonte, fer ou acier,
+préparés en vue de leur
+utilisation dans la construction
 
-107
+112
+
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -8834,10 +9164,18 @@ originaires conférant le caractère de produit originaire
 
 ex 7315
 
-profilés, tubes et similaires, en fonte, fer ou acier,
-préparés en vue de leur
-utilisation dans la construction
 Chaînes antidérapantes
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières du no 7315
+utilisées ne doit pas
+excéder 50 % du prix
+départ usine du produit
+
+ou
+
+(4)
 
 ex Chapitre 74 Cuivre et ouvrages en
 cuivre; à l’exclusion des:
@@ -8848,16 +9186,9 @@ cuivre; à l’exclusion des:
 
 7403
 
-108
+7404
 
-ou
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières du no 7315
-utilisées ne doit pas
-excéder 50 % du prix
-départ usine du produit
+7405
 
 Fabrication:
 – à partir de matières de
@@ -8898,12 +9229,24 @@ cuivre affiné contenant cuivre affiné, sous forme
 d’autres éléments
 brute, ou de déchets et
 débris de cuivre
+Déchets et débris de
+Fabrication à partir de
+cuivre
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+Alliages mères de cuivre Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
 
-(4)
+113
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -8917,26 +9260,6 @@ originaires conférant le caractère de produit originaire
 (2)
 
 (3)
-
-7404
-
-Déchets et débris de
-cuivre
-
-7405
-
-Alliages mères de cuivre
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
 
 ex Chapitre 75 Nickel et ouvrages en
 nickel; à l’exclusion des:
@@ -8956,12 +9279,12 @@ l’exclusion des:
 
 7601
 
+114
+
 Aluminium sous forme
 brute
 
 ou
-
-(4)
 
 Fabrication:
 – à partir de matières de
@@ -8996,12 +9319,19 @@ le produit, et
 de toutes les matières
 utilisées ne doit pas
 excéder 50 % du prix
+départ usine du produit
+ou
+Fabrication par traitement
+thermique ou électrolytique à partir d’aluminium
+non allié ou de déchets et
+débris d’aluminium
 
-109
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -9031,24 +9361,6 @@ métalliques, de tôles ou
 bandes déployées, en
 aluminium
 
-Chapitre 77
-
-Réservé pour une utilisation future éventuelle
-dans le système harmonisé
-
-ex Chapitre 78 Plomb et ouvrages en
-plomb; à l’exclusion des:
-
-110
-
-ou
-
-départ usine du produit
-ou
-Fabrication par traitement
-thermique ou électrolytique à partir d’aluminium
-non allié ou de déchets et
-débris d’aluminium
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -9071,6 +9383,23 @@ utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
 
+Chapitre 77
+
+Réservé pour une utilisation future éventuelle
+dans le système harmonisé
+
+ex Chapitre 78 Plomb et ouvrages en
+plomb; à l’exclusion des:
+
+7801
+
+Plomb sous forme brute:
+– Plomb affiné
+
+ou
+
+(4)
+
 Fabrication:
 – à partir de matières de
 toute position, à
@@ -9080,12 +9409,14 @@ de toutes les matières
 utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
+Fabrication à partir de
+plomb d’œuvre
 
-(4)
+115
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -9100,11 +9431,21 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-7801
-
-Plomb sous forme brute:
-– Plomb affiné
 – Autres
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit. Toutefois, les
+déchets et débris du
+no 7802 ne peuvent pas
+être utilisés
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
 
 7802
 
@@ -9124,23 +9465,6 @@ Déchets et débris de zinc
 
 ou
 
-(4)
-
-Fabrication à partir de
-plomb d’œuvre
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit. Toutefois, les
-déchets et débris du
-no 7802 ne peuvent pas
-être utilisés
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
 Fabrication:
 – à partir de matières de
 toute position, à
@@ -9169,12 +9493,20 @@ ex Chapitre 80 Etain et ouvrages en étain; Fabrication:
 – à partir de matières de
 toute position, à
 l’exclusion des matières de la même position que le produit, et
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 50 % du prix
+départ usine du produit
 
-111
+116
+
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -9198,6 +9530,20 @@ Etain sous forme brute
 Déchets et débris d’étain;
 autres ouvrages en étain
 
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit. Toutefois, les
+déchets et débris du
+no 8002 ne peuvent pas
+être utilisés
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+
 Chapitre 81
 
 Autres métaux communs;
@@ -9220,28 +9566,9 @@ des no 8202 à 8205,
 conditionnés en assortiments pour la vente au
 détail
 
-112
-
 ou
 
-– dans laquelle la valeur
-de toutes les matières
-utilisées ne doit pas
-excéder 50 % du prix
-départ usine du produit
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit. Toutefois, les
-déchets et débris du
-no 8002 ne peuvent pas
-être utilisés
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
+(4)
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -9267,12 +9594,16 @@ no 8202 à 8205 peuvent
 être utilisés dans la
 composition de
 l’assortiment, à condition
+que leur valeur totale
+n’excède pas 15 % du
+prix départ usine de cet
+assortiment
 
-(4)
+117
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -9289,6 +9620,31 @@ originaires conférant le caractère de produit originaire
 
 8207
 
+Outils interchangeables
+pour outillage à main,
+mécaniques ou non, ou
+pour machines-outils (à
+emboutir, à estamper, à
+poinçonner, à tarauder, à
+fileter, à percer, à aléser, à
+brocher, à fraiser, à tourner, à visser, par exemple), y compris les filières
+pour l’étirage ou le filage
+(extrusion) des métaux,
+ainsi que les outils de
+forage ou de sondage
+Couteaux et lames tranchantes, pour machines ou
+pour appareils mécaniques
+
+Fabrication:
+– à partir de matières de
+toute position, à
+l’exclusion des matières de la même position que le produit, et
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du produit
+
 8208
 
 ex 8211
@@ -9297,49 +9653,23 @@ ex 8211
 
 8215
 
+118
+
 ou
 
-(4)
-
-que leur valeur totale
-n’excède pas 15 % du
-prix départ usine de cet
-assortiment
-Outils interchangeables
 Fabrication:
-pour outillage à main,
 – à partir de matières de
-mécaniques ou non, ou
 toute position, à
-pour machines-outils (à
-l’exclusion des matièemboutir, à estamper, à
-res de la même posipoinçonner, à tarauder, à
-tion que le produit, et
-fileter, à percer, à aléser, à
-brocher, à fraiser, à tour- – dans laquelle la valeur
-de toutes les matières
-ner, à visser, par exemutilisées ne doit pas
-ple), y compris les filières
-excéder 40 % du prix
-pour l’étirage ou le filage
-départ usine du produit
-(extrusion) des métaux,
-ainsi que les outils de
-forage ou de sondage
-Fabrication:
-Couteaux et lames tranchantes, pour machines ou – à partir de matières de
-pour appareils mécanitoute position, à
-ques
 l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
 excéder 40 % du prix
 départ usine du produit
-Couteaux (autres que
 Fabrication à partir de
-ceux du no 8208) à lame
+Couteaux (autres que
 matières de toute position,
+ceux du no 8208) à lame
 tranchante ou dentelée, y à l’exclusion des matières
 compris les serpettes
 de la même position que
@@ -9371,12 +9701,18 @@ spéciaux à poisson ou
 de la même position que
 à beurre, pinces à sucre
 le produit. Toutefois, des
+et articles
+manches en métaux
+similaires
+communs peuvent être
+utilisés
 
-113
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -9390,13 +9726,6 @@ originaires conférant le caractère de produit originaire
 (2)
 
 (3)
-
-et articles
-similaires
-
-manches en métaux
-communs peuvent être
-utilisés
 
 ou
 
@@ -9448,7 +9777,12 @@ appareils et engins mécaniques; parties de ces
 machines ou appareils; à
 l’exclusion des:
 
-114
+ex 8401
+
+100
+
+Eléments de combustible
+nucléaire
 
 Fabrication:
 – à partir de matières de
@@ -9459,6 +9793,11 @@ de toutes les matières
 utilisées ne doit pas
 excéder 40 % du prix
 départ usine du produit
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit100
 
 Fabrication dans
 laquelle la valeur de
@@ -9468,9 +9807,21 @@ excéder 30 % du prix
 départ usine du
 produit
 
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 30 % du prix
+départ usine du
+produit
+
+Cette règle est valable jusqu’au 31.12.2005.
+
+119
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -9484,17 +9835,6 @@ originaires conférant le caractère de produit originaire
 (2)
 
 (3)
-
-ex 8401
-
-Eléments de combustible
-nucléaire
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit100
 
 8402
 
@@ -9529,25 +9869,68 @@ ex 8404
 
 8406
 
+Turbines à vapeur
+
 8407
+
+Moteurs à piston alternatif
+ou rotatif, à allumage par
+étincelles (moteurs à
+explosion)
 
 8408
 
+Moteurs à piston, à
+allumage par compression
+(moteur diesel ou semidiesel)
+
 8409
 
-100
+Parties reconnaissables
+comme étant exclusivement ou principalement
+destinées aux moteurs des
+no 8407 ou 8408
+Turboréacteurs, turbopropulseurs et autres turbines
+à gaz
+
+8411
+
+120
 
 ou
 
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication:
+– à partir de matières de
+toute position, à
+l’exclusion des matières de la même position que le produit, et
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du produit
+
 (4)
 
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
 Fabrication dans
 laquelle la valeur de
 toutes les matières
@@ -9564,43 +9947,18 @@ excéder 40 % du prix
 départ usine du
 produit
 
-Turbines à vapeur
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-Moteurs à piston alternatif Fabrication dans laquelle
-ou rotatif, à allumage par la valeur de toutes les
-étincelles (moteurs à
-matières utilisées ne doit
-pas excéder 40 % du prix
-explosion)
-départ usine du produit
-Moteurs à piston, à
-Fabrication dans laquelle
-allumage par compression la valeur de toutes les
-(moteur diesel ou semimatières utilisées ne doit
-pas excéder 40 % du prix
-diesel)
-départ usine du produit
-Parties reconnaissables
-Fabrication dans laquelle
-comme étant exclusivela valeur de toutes les
-ment ou principalement
-matières utilisées ne doit
-destinées aux moteurs des pas excéder 40 % du prix
-no 8407 ou 8408
-départ usine du produit
-
-Cette règle est valable jusqu’au 31.12.2005.
-
-115
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -9615,20 +9973,21 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-8411
+8412
 
-Turboréacteurs, turbopro- Fabrication:
-pulseurs et autres turbines – à partir de matières de
-à gaz
-toute position, à
-l’exclusion des matières de la même position que le produit, et
-– dans laquelle la valeur
-de toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du produit
-Autres moteurs et machi- Fabrication dans laquelle
-nes motrices
+Autres moteurs et machines motrices
+
+ex 8413
+
+ex 8414
+
+8415
+
+8418
+
+ou
+
+Fabrication dans laquelle
 la valeur de toutes les
 matières utilisées ne doit
 pas excéder 40 % du prix
@@ -9656,30 +10015,37 @@ excéder 40 % du prix
 départ usine du produit
 Fabrication dans laquelle
 Machines et appareils
-la valeur de toutes les
 pour le conditionnement
-matières utilisées ne doit
+la valeur de toutes les
 de l’air comprenant un
+matières utilisées ne doit
 ventilateur à moteur et des pas excéder 40 % du prix
-départ usine du produit
 dispositifs propres à
+départ usine du produit
 modifier la température et
 l’humidité, y compris
 ceux dans lesquels le
 degré hygrométrique n’est
 pas réglable séparément
-
-8412
-
-ex 8413
-
-ex 8414
-
-8415
-
-116
-
-ou
+Fabrication:
+Réfrigérateurs, congélateurs-conservateurs et
+– à partir de matières de
+autres matériels, machines
+toute position, à
+et appareils pour la
+l’exclusion des matièproduction du froid, à
+res de la même posiéquipement électrique ou
+tion que le produit
+autre; pompes à chaleur
+–
+la valeur de toutes les
+autres que les machines et
+matières utilisées ne
+appareils pour le condidoit pas excéder 40 %
+tionnement de l’air du
+du prix départ usine du
+no 8415
+produit
 
 (4)
 
@@ -9707,9 +10073,11 @@ excéder 25 % du prix
 départ usine du
 produit
 
+121
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -9724,25 +10092,16 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-8418
+ex 8419
 
-Réfrigérateurs, congélaFabrication:
-teurs-conservateurs et
-– à partir de matières de
-autres matériels, machines
-toute position, à
-et appareils pour la
-l’exclusion des matièproduction du froid, à
-res de la même posiéquipement électrique ou
-tion que le produit
-autre; pompes à chaleur
-autres que les machines et – la valeur de toutes les
-matières utilisées ne
-appareils pour le condidoit pas excéder 40 %
-tionnement de l’air du
-du prix départ usine du
-no 8415
-produit
+8420
+
+8423
+
+122
+
+ou
+
 – la valeur de toutes les
 matières non originaires utilisées ne doit pas
 excéder la valeur de
@@ -9781,8 +10140,8 @@ sont utilisées ne doit
 pas excéder 25 % du
 prix départ usine du
 produit
-Appareils et instruments
 Fabrication:
+Appareils et instruments
 de pesage, y compris les
 – à partir de matières de
 bascules et balances à
@@ -9790,14 +10149,15 @@ toute position, à
 vérifier les pièces usinées,
 l’exclusion des matièmais à l’exclusion des
 res de la même posibalances sensibles à un
-
-ex 8419
-
-8420
-
-8423
-
-ou
+tion que le produit, et
+poids de 5 cg ou moins;
+–
+dans laquelle la valeur
+poids pour toutes balances
+de toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du produit
 
 (4)
 
@@ -9805,14 +10165,6 @@ Fabrication dans
 laquelle la valeur de
 toutes les matières
 utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
 excéder 30 % du prix
 départ usine du
 produit
@@ -9831,12 +10183,12 @@ toutes les matières
 utilisées ne doit pas
 excéder 25 % du prix
 départ usine du
-
-117
+produit
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -9853,21 +10205,6 @@ originaires conférant le caractère de produit originaire
 
 8425 à 8428
 
-8429
-
-8430
-
-118
-
-ou
-
-tion que le produit, et
-poids de 5 cg ou moins;
-poids pour toutes balances – dans laquelle la valeur
-de toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du produit
 Machines et appareils de Fabrication dans laquelle:
 levage, de chargement, de – la valeur de toutes les
 déchargement ou de
@@ -9919,142 +10256,31 @@ du prix départ usine du
 terre, des minéraux ou des
 produit
 minerais; sonnettes de
+–
+Toutefois, la valeur de
+battage et machines pour
+toutes les matières du
+l’arrachage des pieux;
+no 8431 utilisées ne
+chasse-neige
+doit pas excéder 10 %
+du prix départ usine du
 
-(4)
+8429
 
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
-
-0.632.401.3
-
-Protocole no 3
-
-Position SH
-
-Désignation du produit
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
+8430
 
 ou
 
 (4)
 
-battage et machines pour
-l’arrachage des pieux;
-chasse-neige
-
-ex 8431
-
-8439
-
-8441
-
-ex 8443
-
-8444 à 8447
-
-– Toutefois, la valeur de
-toutes les matières du
-no 8431 utilisées ne
-doit pas excéder 10 %
-du prix départ usine du
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 30 % du prix
+départ usine du
 produit
-Parties reconnaissables
-Fabrication dans laquelle
-comme étant exclusivela valeur de toutes les
-ment ou principalement
-matières utilisées ne doit
-pas excéder 40 % du prix
-destinées aux rouleaux
-départ usine du produit
-compresseurs
-Machines et appareils
-Fabrication dans laquelle:
-pour la fabrication de la
-– la valeur de toutes les
-pâte de matières fibreuses
-matières utilisées ne
-cellulosiques ou pour la
-doit pas excéder 40 %
-fabrication ou le finissage
-du prix départ usine du
-du papier ou du carton
-produit
-– dans la limite indiquée
-ci-dessus, la valeur de
-toutes les matières de
-la même position qui
-sont utilisées ne doit
-pas excéder 25 % du
-prix départ usine du
-produit
-Fabrication dans laquelle:
-Autres machines et
-appareils pour le travail
-– la valeur de toutes les
-de la pâte à papier, du
-matières utilisées ne
-papier ou du carton, y
-doit pas excéder 40 %
-compris les coupeuses de
-du prix départ usine du
-tous types
-produit
-– dans la limite indiquée
-ci-dessus, la valeur de
-toutes les matières de
-la même position qui
-sont utilisées ne doit
-pas excéder 25 % du
-prix départ usine du
-produit
-Imprimantes pour machi- Fabrication dans laquelle
-nes et appareils de bureau la valeur de toutes les
-(machines automatiques
-matières utilisées ne doit
-pas excéder 40 % du prix
-de traitement de
-départ usine du produit
-l’information, machines
-de traitement de texte,
-etc.)
-Machines de ces posiFabrication dans laquelle
-tions, utilisées dans
-la valeur de toutes les
-l’industrie textile
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
 
 Fabrication dans
 laquelle la valeur de
@@ -10072,11 +10298,11 @@ excéder 30 % du prix
 départ usine du
 produit
 
-119
+123
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Tarifs douaniers
 
 Position SH
 
@@ -10091,18 +10317,139 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+ex 8431
+
+Parties reconnaissables
+comme étant exclusivement ou principalement
+destinées aux rouleaux
+compresseurs
+Machines et appareils
+pour la fabrication de la
+pâte de matières fibreuses
+cellulosiques ou pour la
+fabrication ou le finissage
+du papier ou du carton
+
+8439
+
+8441
+
+Autres machines et
+appareils pour le travail
+de la pâte à papier, du
+papier ou du carton, y
+compris les coupeuses de
+tous types
+
+ex 8443
+
+Imprimantes pour machines et appareils de bureau
+(machines automatiques
+de traitement de
+l’information, machines
+de traitement de texte,
+etc.)
+Machines de ces positions, utilisées dans
+l’industrie textile
+
+8444 à 8447
+
 ex 8448
+
+124
 
 Machines et appareils
 auxiliaires pour les
 machines des no 8444 et
 8445
 
+ou
+
+produit
 Fabrication dans laquelle
 la valeur de toutes les
 matières utilisées ne doit
 pas excéder 40 % du prix
 départ usine du produit
+Fabrication dans laquelle:
+– la valeur de toutes les
+matières utilisées ne
+doit pas excéder 40 %
+du prix départ usine du
+produit
+– dans la limite indiquée
+ci-dessus, la valeur de
+toutes les matières de
+la même position qui
+sont utilisées ne doit
+pas excéder 25 % du
+prix départ usine du
+produit
+Fabrication dans laquelle:
+– la valeur de toutes les
+matières utilisées ne
+doit pas excéder 40 %
+du prix départ usine du
+produit
+– dans la limite indiquée
+ci-dessus, la valeur de
+toutes les matières de
+la même position qui
+sont utilisées ne doit
+pas excéder 25 % du
+prix départ usine du
+produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
+(4)
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 30 % du prix
+départ usine du
+produit
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 30 % du prix
+départ usine du
+produit
+
+0.632.401.3
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+Position SH
+
+Désignation du produit
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
 
 8452
 
@@ -10141,34 +10488,34 @@ la valeur de toutes les
 matières utilisées ne doit
 pas excéder 40 % du prix
 départ usine du produit
-Machines, machinesFabrication dans laquelle
+Fabrication dans laquelle
+Machines, machinesla valeur de toutes les
 outils et leurs parties et
-la valeur de toutes les
 accessoires, des no 8456 à matières utilisées ne doit
-pas excéder 40 % du prix
 8466
+pas excéder 40 % du prix
 départ usine du produit
 Machines et appareils de Fabrication dans laquelle
 bureau (machines à écrire, la valeur de toutes les
-matières utilisées ne doit
 machines à calculer,
+matières utilisées ne doit
 machines automatiques de pas excéder 40 % du prix
-traitement de l’informadépart usine du produit
-tion, duplicateurs, appareils à agrafer, par exemple)
+départ usine du produit
+traitement de l’information, duplicateurs, appareils à agrafer, par exemple)
 
 8456 à 8466
 
 8469 à 8472
 
-120
-
 ou
 
 (4)
 
+125
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -10210,6 +10557,8 @@ départ usine du produit
 
 ex 8486
 
+126
+
 Joints métalloplastiques;
 jeux ou assortiments de
 joints de composition
@@ -10249,6 +10598,12 @@ matières utilisées ne doit
 pas excéder 40 % du prix
 départ usine du produit
 
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
 (4)
 
 Fabrication dans
@@ -10259,17 +10614,10 @@ excéder 25 % du prix
 départ usine du
 produit
 
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-
-121
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -10285,8 +10633,6 @@ originaires conférant le caractère de produit originaire
 (3)
 
 8487
-
-122
 
 ou
 
@@ -10348,9 +10694,11 @@ excéder 30 % du prix
 départ usine du
 produit
 
+127
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -10400,6 +10748,8 @@ produit
 8502
 
 ex 8504
+
+128
 
 Fabrication:
 – à partir de matières de
@@ -10453,11 +10803,10 @@ excéder 30 % du prix
 départ usine du
 produit
 
-123
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -10553,8 +10902,6 @@ excéder la valeur des
 matières originaires
 utilisées
 
-124
-
 ou
 
 (4)
@@ -10591,9 +10938,11 @@ excéder 30 % du prix
 départ usine du
 produit
 
+129
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -10638,8 +10987,6 @@ départ usine du produit
 8523
 
 ou
-
-(4)
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -10686,6 +11033,14 @@ circuits électroniques
 la même position que
 intégrés ou davantage
 le produit, et
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit,
+
+130
+
+(4)
 
 Fabrication dans
 laquelle la valeur de
@@ -10710,12 +11065,11 @@ utilisées ne doit pas
 excéder 30 % du prix
 départ usine du
 produit
-
-125
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -10732,31 +11086,6 @@ originaires conférant le caractère de produit originaire
 
 – Cartes à puce comportant un circuit électronique intégré
 
-8525
-
-Appareils d’émission pour
-la radiodiffusion ou la
-télévision, même incorporant un appareil de réception ou un appareil
-d’enregistrement ou de
-reproduction du son; les
-caméras de télévision, les
-appareils photographiques
-numériques et les caméscopes
-
-8526
-
-Appareils de radiodétection et de radiosondage
-(radar), appareils de
-radionavigation et appareils de radiotélécommande
-
-126
-
-ou
-
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit,
 Fabrication dans laquelle:
 – la valeur de toutes les
 matières utilisées ne
@@ -10797,6 +11126,27 @@ produit
 – la valeur de toutes les
 matières non originaires utilisées ne doit pas
 excéder la valeur des
+matières originaires
+utilisées
+
+8525
+
+Appareils d’émission pour
+la radiodiffusion ou la
+télévision, même incorporant un appareil de réception ou un appareil
+d’enregistrement ou de
+reproduction du son; les
+caméras de télévision, les
+appareils photographiques
+numériques et les caméscopes
+
+8526
+
+Appareils de radiodétection et de radiosondage
+(radar), appareils de
+radionavigation et appareils de radiotélécommande
+
+ou
 
 (4)
 
@@ -10824,9 +11174,11 @@ excéder 25 % du prix
 départ usine du
 produit
 
+131
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -10843,14 +11195,6 @@ originaires conférant le caractère de produit originaire
 
 8527
 
-8528
-
-8529
-
-ou
-
-matières originaires
-utilisées
 Appareils récepteurs pour Fabrication dans laquelle:
 la radiodiffusion, même
 – la valeur de toutes les
@@ -10868,11 +11212,11 @@ matières non originaires utilisées ne doit pas
 excéder la valeur des
 matières originaires
 utilisées
-Fabrication dans laquelle
-– Moniteurs et projecla valeur de toutes les
+– Moniteurs et projecFabrication dans laquelle
 teurs, n’incorporant
-matières utilisées ne doit
-pas d’appareil de répas excéder 40 % du prix
+la valeur de toutes les
+pas d’appareil de rématières utilisées ne doit
+pas excéder 40 % du prix
 ception de télévision,
 départ usine du produit
 des types exclusivement ou principalement destinés à un système automatique de
@@ -10911,6 +11255,14 @@ tinées aux appareils
 d’enregistrement ou de départ usine du produit
 reproduction vidéophoniques
 
+8528
+
+8529
+
+132
+
+ou
+
 (4)
 
 Fabrication dans
@@ -10929,11 +11281,10 @@ excéder 25 % du prix
 départ usine du
 produit
 
-127
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -10996,7 +11347,8 @@ du prix départ usine du
 des circuits électriques
 produit
 pour une tension excédant
-– Toutefois, la valeur de
+–
+Toutefois, la valeur de
 1000 V
 toutes les matières du
 no 8538 utilisées ne
@@ -11014,9 +11366,7 @@ du prix départ usine du
 connexion des circuits
 produit
 électriques pour une
-–
-Toutefois, la valeur de
-tension n’excédant pas
+tension n’excédant pas – Toutefois, la valeur de
 toutes les matières du
 1000 V
 no 8538 utilisées ne
@@ -11035,8 +11385,6 @@ produit
 8535
 
 8536
-
-128
 
 ou
 
@@ -11058,9 +11406,11 @@ excéder 30 % du prix
 départ usine du
 produit
 
+133
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -11145,6 +11495,8 @@ départ usine du produit
 
 ex 8541
 
+134
+
 ou
 
 (4)
@@ -11165,11 +11517,10 @@ excéder 25 % du prix
 départ usine du
 produit
 
-129
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -11227,8 +11578,6 @@ produit
 toutes les matières des
 no 8541 et 8542 utilisées ne doit pas excéder 10 % du prix départ usine du produit
 
-130
-
 (4)
 
 Fabrication dans
@@ -11247,9 +11596,11 @@ excéder 25 % du prix
 départ usine du
 produit
 
+135
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -11298,9 +11649,9 @@ départ usine du produit
 
 8547
 
-ou
+136
 
-(4)
+ou
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -11329,11 +11680,12 @@ pièces de raccordement,
 en métaux communs,
 isolés intérieurement
 
-131
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -11412,8 +11764,6 @@ départ usine du produit
 portuaires ou aérodromes;
 leurs parties
 
-132
-
 (4)
 
 Fabrication dans
@@ -11432,9 +11782,11 @@ excéder 30 % du prix
 départ usine du
 produit
 
+137
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -11468,6 +11820,8 @@ leurs parties
 8710
 
 8711
+
+138
 
 ou
 
@@ -11543,11 +11897,10 @@ excéder 20 % du prix
 départ usine du
 produit
 
-133
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -11571,8 +11924,6 @@ ex 8712
 8715
 
 8716
-
-134
 
 Fabrication dans laquelle:
 – la valeur de toutes les
@@ -11664,9 +12015,11 @@ excéder 30 % du prix
 départ usine du
 produit
 
+139
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -11789,11 +12142,12 @@ excéder 30 % du prix
 départ usine du
 produit
 
-135
+140
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -11845,8 +12199,6 @@ départ usine du produit
 
 ex 9005
 
-136
-
 Jumelles, longues-vues,
 télescopes optiques et
 leurs bâtis
@@ -11887,9 +12239,11 @@ excéder 30 % du prix
 départ usine du
 produit
 
+141
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -11959,6 +12313,8 @@ produit
 
 9011
 
+142
+
 ou
 
 (4)
@@ -11987,11 +12343,10 @@ excéder 30 % du prix
 départ usine du
 produit
 
-137
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -12074,13 +12429,13 @@ pour tests visuels:
 
 9018
 
-138
-
 (4)
+
+143
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -12111,6 +12466,8 @@ no 9018
 
 9024
 
+144
+
 Fabrication:
 – à partir de matières de
 toute position, à
@@ -12136,7 +12493,7 @@ appareils de thérapie
 excéder 40 % du prix
 respiratoire
 départ usine du produit
-Autres appareils respiraFabrication:
+Autres appareils respira- Fabrication:
 toires et masques à gaz, à – à partir de matières de
 l’exclusion des masques
 toute position, à
@@ -12194,11 +12551,10 @@ excéder 25 % du prix
 départ usine du
 produit
 
-139
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -12264,33 +12620,33 @@ départ usine du produit
 
 9028
 
-140
-
 ou
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
 
 (4)
 
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
+145
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -12316,6 +12672,8 @@ originaires conférant le caractère de produit originaire
 9032
 
 9033
+
+146
 
 ou
 
@@ -12389,11 +12747,10 @@ excéder 30 % du prix
 départ usine du
 produit
 
-141
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -12418,8 +12775,6 @@ des:
 9109
 
 9110
-
-142
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -12496,9 +12851,11 @@ excéder 30 % du prix
 départ usine du
 produit
 
+147
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -12514,16 +12871,6 @@ originaires conférant le caractère de produit originaire
 (3)
 
 9111
-
-Boîtes de montres des
-no 9101 ou 9102 et leurs
-parties
-
-9112
-
-9113
-
-ou
 
 Fabrication:
 – à partir de matières de
@@ -12562,6 +12909,16 @@ matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
 
+9112
+
+9113
+
+ou
+
+Boîtes de montres des
+no 9101 ou 9102 et leurs
+parties
+
 Chapitre 92
 
 Instruments de musique;
@@ -12586,6 +12943,8 @@ matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
 
+148
+
 (4)
 
 Fabrication dans
@@ -12604,11 +12963,10 @@ excéder 30 % du prix
 départ usine du
 produit
 
-143
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -12642,8 +13000,6 @@ coton d’un poids maximal
 de 300 g/m2
 
 9405
-
-144
 
 ou
 
@@ -12706,9 +13062,11 @@ excéder 40 % du prix
 départ usine du
 produit
 
+149
+
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -12734,8 +13092,6 @@ pas excéder 50 % du prix
 départ usine du produit
 
 ou
-
-(4)
 
 ex Chapitre 95 Jouets, jeux, articles pour
 divertissements ou pour
@@ -12779,6 +13135,8 @@ divers; à l’exclusion des:
 ex 9601 et
 ex 9602
 
+150
+
 Ouvrages en matières
 animales, végétales ou
 minérales à tailler
@@ -12792,11 +13150,12 @@ Fabrication à partir de
 matières à tailler travaillées de la même position
 que le produit
 
-145
+(4)
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 Position SH
 
@@ -12844,9 +13203,9 @@ départ usine du produit
 
 9608
 
-146
-
 ou
+
+(4)
 
 Chaque article qui constitue l’assortiment doit
 respecter la règle qui s’y
@@ -12871,10 +13230,10 @@ utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
 Stylos et crayons à billes; Fabrication à partir de
-matières de toute position,
 stylos et marqueurs à
-à l’exclusion des matières
+matières de toute position,
 mèche feutre ou à autres
+à l’exclusion des matières
 pointes poreuses; stylos à de la même position que
 plumes et autres stylos;
 le produit. Toutefois, des
@@ -12888,11 +13247,11 @@ compris les capuchons et
 les agrafes) de ces articles, à l’exclusion de
 celles du no 9609
 
-(4)
+151
 
 0.632.401.3
 
-Protocole no 3
+Tarifs douaniers
 
 Position SH
 
@@ -12954,250 +13313,121 @@ matières de toute position,
 de la même position que
 le produit
 
+152
+
 ou
 
 (4)
 
-147
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Annexe IIIa
 
-Annexe III
-
-Modèles de certificat de circulation des marchandises EUR.1 et
+Modèles de certificat de circulation des marchandises eur.1 et
 de demande de certificat de circulation des marchandises EUR.1
 Règles d’impression
-1. Le format du certificat est de 210 x 297 millimètres, une tolérance maximale de
+1. Le format du certificat est de 210 × 297 millimètres, une tolérance maximale de
 5 millimètres en moins et de 8 millimètres en plus étant admise en ce qui concerne la
 longueur. Le papier à utiliser est un papier de couleur blanche sans pâtes mécaniques, collé pour écritures et pesant au minimum 25 grammes au mètre carré. Il est
 revêtu d’une impression de fond guillochée de couleur verte, rendant apparentes
 toutes les falsifications par moyens mécaniques ou chimiques.
-2. Les autorités compétentes des Etats membres de la Communauté et de la Suisse
-peuvent se réserver l’impression des certificats ou en confier le soin à des imprimeries ayant reçu leur agrément. Dans ce dernier cas, référence à cet agrément est faite
-sur chaque certificat. Chaque certificat est revêtu d’une mention indiquant le nom et
-l’adresse de l’imprimeur ou d’un signe permettant l’identification de celui-ci. Il
-porte en outre un numéro de série, imprimé ou non, destiné à l’individualiser.
+2. Les autorités compétentes des parties contractantes peuvent se réserver l’impression des certificats ou en confier le soin à des imprimeries ayant reçu leur agrément.
+Dans ce dernier cas, référence à cet agrément est faite sur chaque certificat. Chaque
+certificat est revêtu d’une mention indiquant le nom et l’adresse de l’imprimeur ou
+d’un signe permettant l’identification de celui-ci. Il porte en outre un numéro de
+série, imprimé ou non, destiné à l’individualiser.
 
-148
-
-0.632.401.3
-
-Protocole no 3
-
-CERTIFICAT DE CIRCULATION DES MARCHANDISES
-1. Exportateur (nom, adresse complète, pays)
-
-EUR.1
-
-Nr. A 000.000
-
-Consulter les notes au verso avant de remplir le formulaire
-2. Certificat utilisé dans les échanges préférentiels entre
-……………………………………………………………
-3. Destinataire (nom, adresse complète, pays)
-(mention facultative)
-
-et
-……………………………………………………………
-(indiquer les pays, groupes de pays ou territoires concernés)
-4. Pays, groupe de pays ou
-territoire dont les produits sont considéré
-comme originaires
-
-6. Informations relatives au transport
-
-7. Observations
-
-(mention facultative)
-
-8. Numéro d’ordre; marques, numéros, nombre et nature des colis(1),
-désignation des marchandises
-
-11. VISA DE LA DOUANE
-Déclaration certifiée conforme
-Document d’exportation(2)
-Modèle ………………………… No ………
-du ……………………………………………
-Bureau de douane ……………………………
-Pays ou territoire de délivrance ………………
-…………………………………………………
-(Lieu et date)
-…………………………………………………
-(Signature)
-
-5. Pays, groupe de pays ou
-territoire de destination
-
-9. Masse
-brute (kg) ou
-autre mesure
-(l, m3 etc.)
-
-10. Factures
-(Mention
-facultative)
-
-12. DECLARATION DE L’EXPORTATEUR
-Cachet
-
-Je soussigné déclare que les marchandises désignées ci-dessus
-remplissent les conditions requises pour l’obtention du présent
-certificat
-………………………………………………………………
-(Lieu et date)
-………………………………………………………………
-(Signature)
-
-149
+153
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+154
 
-13. DEMANDE DE CONTRÔLE, à envoyer à:
+Tarifs douaniers
 
-14. RESULTAT DU CONTROLE
-
-Le contrôle effectué a permis de constater que le présent
-certificat(1)
-a bien été délivré par le bureau de douane indiqué et que les
-mentions qu’il contient sont exactes.
-ne répond pas aux conditions d’authenticité et de régularité
-requises (voir les remarques ci-annexées).
-
-Le contrôle de l’authenticité et de la régularité du présent
-certificat est sollicité.
-
-……………………………………………
-(Lieu et date)
-
-………………………………………………
-(Lieu et date)
-
-Cachet
-Cachet
-……………………………………………
-(Signature)
-
-………………………………………………
-(Signature)
-
-(1) Marquer d’un X la mention applicable.
-
-NOTES
-1. Le certificat ne doit comporter ni grattages ni surcharges. Les modifications éventuelles qui y sont apportées doivent être
-effectuées en biffant les indications erronées et en ajoutant, le cas échéant, les indications voulues. Toute modification ainsi opérée
-doit être approuvée par celui qui a établi le certificat et visée par les autorités douanières du pays ou territoire de délivrance.
-2. Les articles indiqués sur le certificat doivent se suivre sans interligne et chaque article doit être précédé d’un numéro d’ordre.
-Immédiatement au dessous du dernier article doit être tracée une ligne horizontale. Les espaces doivent être bâtonnés de façon à
-rendre impossible une adjonction ultérieure.
-3. Les marchandises sont désignées selon les usages commerciaux avec les précisions suffisantes pour en permettre l’identification.
-
-(1)
-(2)
-
-150
-
-Pour les marchandises non emballées, indiquer le nombre d’objets ou mentionner «en
-vrac».
-A remplir seulement lorsque les règles nationales du pays ou territoire d’exportation
-l’exigent.
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
 
-Protocole no 3
-
-DEMANDE DE CERTIFICAT DE CIRCULATION DES MARCHANDISES
-1. Exportateur (nom, adresse complète, pays)
-
-EUR.1
-
-Nr. A 000.000
-
-Consulter les notes au verso avant de remplir le formulaire
-2. Demande de certificat utilisé dans les échanges préférentiels entre
-……………………………………………………………
-3.
-Destinataire (nom, adresse complète, pays)
-(mention facultative)
-
-et
-……………………………………………………………
-(indiquer les pays, groupes de pays ou territoires concernés)
-4. Pays, groupe de pays ou
-territoire dont les produits sont considéré
-comme originaires
-
-6. Informations relatives au transport (mention facultative)
-
-7. Observations
-
-8. Numéro d’ordre; marques, numéros, nombre et nature des colis(1),
-désignation des marchandises
-
-(1)
-
-5. Pays, groupe de pays ou
-territoire de destination
-
-9. Masse
-brute (kg) ou
-autre mesure
-(l, m3 etc.)
-
-10. Factures
-(Mention
-facultative)
-
-Pour les marchandises non emballées, indiquer le nombre d’objets ou mentionner «en
-vrac».
-
-151
+155
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+156
 
-DECLARATION DE L’EXPORTATEUR
+Tarifs douaniers
 
-Je soussigné, exportateur des marchandises désignées au recto,
-
-DECLARE que ces marchandises remplissent les conditions requises pour l’obtention du certificat ci-annexé;
-
-PRECISE les circonstances qui ont permis à ces marchandises de remplir ces conditions:
-
-PRESENTE les pièces justificatives suivantes (1):
-
-M’ENGAGE à présenter, à la demande des autorités compétentes, toutes justifications supplémentaires que celles-ci jugeraient
-nécessaires en vue de la délivrance du certificat ci-annexé, ainsi qu’à accepter, le cas échéant, tout contrôle par lesdites autorités de ma
-comptabilité et des circonstances de la fabrication des marchandises susvisées;
-
-DEMANDE la délivrance du certificat ci-annexé pour ces marchandises.
-
-…………………………………………………………
-(Lieu et date)
-
-…………………………………………………………
-(Signature)
-
-(1)
-
-152
-
-Par exemple: documents d’importation, certificats de circulation, factures, déclarations du
-fabricant, etc., se référant aux produits mis en œuvre ou aux marchandises réexportées en
-l’état.
-
-Protocole no 3
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
+
+157
+
+0.632.401.3
+
+Tarifs douaniers
+
+Annexe IIIb
+
+Modèles de certificat de circulation des marchandises eur-med
+et de demande de certificat de circulation des marchandises
+EUR-MED
+Règles d’impression
+1. Le format du certificat est de 210 × 297 millimètres, une tolérance maximale de
+5 millimètres en moins et de 8 millimètres en plus étant admise en ce qui concerne la
+longueur. Le papier à utiliser est un papier de couleur blanche sans pâtes mécaniques, collé pour écritures et pesant au minimum 25 grammes au mètre carré. Il est
+revêtu d’une impression de fond guillochée de couleur verte, rendant apparentes
+toutes les falsifications par moyens mécaniques ou chimiques.
+2. Les autorités compétentes des parties contractantes peuvent se réserver
+l’impression des certificats ou en confier le soin à des imprimeries ayant reçu leur
+agrément. Dans ce dernier cas, référence à cet agrément est faite sur chaque certificat. Chaque certificat est revêtu d’une mention indiquant le nom et l’adresse de
+l’imprimeur ou d’un signe permettant l’identification de celui-ci. Il porte en outre un
+numéro de série, imprimé ou non, destiné à l’individualiser.
+
+158
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
+159
+
+0.632.401.3
+
+160
+
+Tarifs douaniers
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
+161
+
+0.632.401.3
+
+162
+
+Tarifs douaniers
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
 Annexe IVa101
 
 Texte de la déclaration sur facture
-La déclaration sur facture, dont le texte figure ci-dessous, doit être faite conformément aux notes de bas de page. Cependant, les notes de bas de page ne doivent pas
-être reproduites.
+La déclaration sur facture, dont le texte figure ci-après, doit être établie compte tenu
+des notes figurant en bas de page. Il n’est toutefois pas nécessaire de reproduire ces
+notes.
 Version bulgare
 Износителят на продуктите, обхванати от този документ (митническо
 разрешение № …102) декларира, че освен кьдето е отбелязано друго, тези
@@ -13224,36 +13454,39 @@ Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …106) prohl
 
 107
 
-Anciennement "Annexe IV". Nouvelle teneur selon l'art. 1 ch. 3 de la D no 2/2009
-du Comité mixte CE-Suisse du 13 juillet 2009, en vigueur depuis le 13 juillet 2009
-(RS 0.632.401.33). Cette modification s’applique à compter du 1er janv. 2007.
+Anciennement annexe IV. Nouvelle teneur selon l’art. 1 ch. 1 de la D no 2/2014 du comité
+mixte UE-Suisse du 13 mai 2014, en vigueur depuis le 13 mai 2014, applicable depuis le
+1er juil. 2013 (2014 1717).
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
 laissé en blanc.
 L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
 déclaration est établie.
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
 laissé en blanc.
 L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
 déclaration est établie.
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
 laissé en blanc.
 L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
 déclaration est établie.
 
-153
+163
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Tarifs douaniers
 
 Version danoise
 Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
@@ -13267,10 +13500,7 @@ Version estonienne
 Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. …112)
 deklareerib, et need tooted on …113 sooduspäritoluga, välja arvatud juhul kui on
 selgelt näidatud teisiti.
-Version grecque
-Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια
-τελωνείου υπ΄αριθ. …114) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
-προϊόντα αυτά είναι προτιμησιακής καταγωγής …115.
+
 108
 
 109
@@ -13283,45 +13513,42 @@ Version grecque
 
 113
 
-114
-
-115
-
-154
+164
 
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
 laissé en blanc.
 L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
 déclaration est établie.
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
 laissé en blanc.
 L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
 déclaration est établie.
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
 laissé en blanc.
 L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
 déclaration est établie.
 
-Protocole no 3
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
 
+Version grecque
+Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια
+τελωνείου υπ΄αριθ. …114) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
+προϊόντα αυτά είναι προτιμησιακής καταγωγής …115.
 Version anglaise
 The exporter of the products covered by this document (customs authorization
 No …116) declares that, except where otherwise clearly indicated, these products are
@@ -13330,13 +13557,11 @@ Version française
 L’exportateur des produits couverts par le présent document (autorisation douanière
 no …118) déclare que, sauf indication claire du contraire, ces produits ont l’origine
 préférentielle …119.
-Version italienne
-L’esportatore delle merci contemplate nel presente documento (autorizzazione
-doganale n. …120) dichiara che, salvo indicazione contraria, le merci sono di origine
-preferenziale …121.
-Version lettone
-Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. …122),
-deklarē, ka, iznemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no …123.
+
+114
+
+115
+
 116
 
 117
@@ -13344,6 +13569,51 @@ deklarē, ka, iznemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir 
 118
 
 119
+
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+
+165
+
+0.632.401.3
+
+Tarifs douaniers
+
+Version croate
+Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br …120)
+izjavljuje da su, osim ako je drukčije izričito navedeno, ovi proizvodi…121 preferencijalnog podrijetla.
+Version italienne
+L’esportatore delle merci contemplate nel presente documento (autorizzazione
+doganale n. …122) dichiara che, salvo indicazione contraria, le merci sono di origine
+preferenziale …123.
+Version lettone
+To produktu eksportētājs, kuri ietverti šajā dokumentā (muitas atļauja Nr. …124),
+deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir preferenciāla izcelsme …125.
+Version lituanienne
+Šiame dokumente išvardytų prekių eksportuotojas (muitinės liudijimo Nr. …126)
+deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …127 preferencinės kilmės prekės.
 
 120
 
@@ -13353,53 +13623,6 @@ deklarē, ka, iznemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir 
 
 123
 
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-
-155
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Version lituanienne
-Šiame dokumente išvardintų prekių eksportuotojas (muitinès liudijimo Nr …124)
-deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …125 preferencinès kilmés prekés.
-Version hongroise
-A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …126) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …127 származásúak.
-Version maltaise
-L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana
-nru. …128 jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
-huma ta’ oriġini preferenzjali …129.
-Version néerlandaise
-De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. …130), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn131.
-
 124
 
 125
@@ -13407,6 +13630,59 @@ De exporteur van de goederen waarop dit document van toepassing is (douanevergun
 126
 
 127
+
+166
+
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
+Version hongroise
+A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …128) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …129 származásúak.
+Version maltaise
+L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana
+nru. …130 jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
+huma ta’ oriġini preferenzjali …131.
+Version néerlandaise
+De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. …132), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn133.
+Version polonaise
+Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych
+nr …134) oświadcza, że – jeśli wyraźnie nie określono inaczej – produkty te mają
+…135 pochodzenie preferencyjne.
 
 128
 
@@ -13416,58 +13692,6 @@ De exporteur van de goederen waarop dit document van toepassing is (douanevergun
 
 131
 
-156
-
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-
-Protocole no 3
-
-0.632.401.3
-
-Version polonaise
-Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych
-nr …132) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te
-mają …133 preferencyjne pochodzenie.
-Version portugaise
-O abaixo-assinado, exportador dos produtos abrangidos pelo presente documento
-(autorização aduaneira n°. …134), declara que, salvo indicação expressa em contrário, estes produtos são de origem preferencial …135.
-Version roumaine
-Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală
-nr. …136) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
-produse sunt de origine preferenţială …137.
-Version slovène
-Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …138)
-izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …139
-poreklo.
 132
 
 133
@@ -13475,6 +13699,61 @@ poreklo.
 134
 
 135
+
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+
+167
+
+0.632.401.3
+
+Tarifs douaniers
+
+Version portugaise
+O exportador dos produtos cobertos pelo presente documento (autorização aduaneira
+no. …136), declara que, salvo expressamente indicado em contrário, estes produtos
+são de origem preferencial …137.
+Version roumaine
+Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală
+nr. …138) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
+produse sunt de origine preferenţială …139.
+Version slovaque
+Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …140) vyhlasuje,
+že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v …141.
+Version slovène
+Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …142)
+izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …143
+poreklo.
 
 136
 
@@ -13484,63 +13763,6 @@ poreklo.
 
 139
 
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-
-157
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Version slovaque
-Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …140) vyhlasuje,
-že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v …141.
-Version finnoise
-Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …142) ilmoittaa, että
-nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja …
-alkuperätuotteita143.
-Version suédoise
-Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd
-nr. …144) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung145.
-146
-
-(lieu et date)
-147
-
-(Signature de l’exportateur et indication, en toutes lettres, du nom de la personne qui signe la
-déclaration)»
-
 140
 
 141
@@ -13549,23 +13771,70 @@ déclaration)»
 
 143
 
+168
+
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
+Version finnoise
+Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …144) ilmoittaa, että
+nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja …
+alkuperätuotteita145.
+Version suédoise
+Exportören av de varor som omfattas av detta dokument (tullmyn- dighetens tillstånd nr. …146) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung147.
+...................................................................................................................................148
+(lieu et date)
+
+...................................................................................................................................149
+(Signature de l’exportateur et indication, en toutes lettres, du nom de la personne qui signe la
+déclaration)»
+
 144
 
 145
 
 146
+
 147
 
-158
+148
+149
 
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
@@ -13586,133 +13855,60 @@ Ces indications sont facultatives si les informations figurent dans le document 
 Dans les cas où l’exportateur n’est pas tenu de signer, la dispense de signature dégage
 aussi de l’obligation d’indiquer le nom du signataire.
 
-Protocole no 3
+169
 
 0.632.401.3
-Annexe IVb148
 
-Déclaration sur facture EUR-MED
-La déclaration sur facture, dont le texte figure ci-après, doit être établie compte tenu
-des notes figurant en bas de page. Il n’est toutefois pas nécessaire de reproduire ces
-notes.
+Tarifs douaniers
+
+Annexe IVb150
+
+Texte de la déclaration sur facture EUR-MED
+La déclaration sur facture EUR-MED, dont le texte figure ci-après, doit être établie
+compte tenu des notes figurant en bas de page. Il n’est toutefois pas nécessaire de
+reproduire ces notes.
 Version bulgare
 Износителят на продуктите, обхванати от този документ (митническо
-разрешение № …149) декларира, че освен кьдето е отбелязано друго, тези
-продукти са с … преференциален произход150:
+разрешение № …151) декларира, че освен кьдето е отбелязано друго, тези
+продукти са с … преференциален произход152:
 –
 
-Cumul appliqué avec …… (nom du/des pays)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Aucun cumul appliqué151.
+no cumulation applied153.
 
 Version espagnole
 El exportador de los productos incluidos en el presente documento (autorización
-aduanera no … …152) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial …153:
+aduanera no …154) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial …155:
+–
 
-148
+cumulation applied with …… (name of the country/countries)
 
-149
+–
+
+no cumulation applied156.
 
 150
 
 151
+
 152
 
 153
-
 154
-
-–
-
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué154.
-
-Introduite par l'art. 1 ch. 3 de la D no 2/2009 du Comité mixte CE-Suisse du
-13 juillet 2009, en vigueur depuis le 13 juillet 2009 (RS 0.632.401.33). Cette
-modification s’applique à compter du 1er janv. 2007.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-A remplir et à supprimer selon le cas.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-A remplir et à supprimer selon le cas.
-
-159
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Version tchèque
-Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …155) prohlašuje,
-že kromě zřetelně označených, mají tyto výrobky preferenční původ v …156:
-–
-
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué157.
-
-Version danoise
-Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
-tilladelse nr. …158, erklærer, at varerne, medmindre andet tydeligt er angivet, har
-præferenceoprindelse i …159:
-–
-
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué160.
-
-Version allemande
-Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. …161) der Waren, auf die
-sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anderes
-angegeben, präferenzbegünstigte …162 Ursprungswaren sind:
-–
-
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué163.
 
 155
 
 156
 
-157
-158
+170
 
-159
-
-160
-161
-
-162
-
-163
-
-160
-
+Introduite par l’art. 1 ch. 3 de la D no 2/2009 du comité mixte Suisse-CE du
+13 juil. 2009 (RO 2010 95). Nouvelle teneur selon l’art. 1 ch. 2 de la D no 2/2014
+du comité mixte UE-Suisse du 13 mai 2014, en vigueur depuis le 13 mai 2014, applicable
+depuis le 1er juil. 2013 (2014 1717).
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
@@ -13731,159 +13927,151 @@ en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’
 tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
 déclaration est établie.
 A remplir et à supprimer selon le cas.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-A remplir et à supprimer selon le cas.
 
-Protocole no 3
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
 
-Version estonienne
-Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. …164)
-deklareerib, et need tooted on …165 sooduspäritoluga, välja arvatud juhul kui on
-selgelt näidatud teisiti:
+Version tchèque
+Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …157) prohlašuje,
+že kromě zřetelně označených, mají tyto výrobky preferenční původ v …158:
 –
 
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué166.
-
-Version grecque
-Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια
-τελωνείου υπ΄αριθ. …167) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
-προϊόντα αυτά είναι προτιμησιακής καταγωγής …168:
-–
-
-Cumul appliqué avec …… (nom du/des pays)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Aucun cumul appliqué169.
+no cumulation applied159.
 
-Version anglaise
-The exporter of the products covered by this document (customs authorization
-No …170) declares that, except where otherwise clearly indicated, these products are
-of …171 preferential origin:
+Version danoise
+Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
+tilladelse nr. …160, erklærer, at varerne, medmindre andet tydeligt er angivet, har
+præferenceoprindelse i …161:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied162.
+
+Version allemande
+Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. …163) der Waren, auf die
+sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anders
+angegeben, präferenzbegünstigte …164 Ursprungswaren sind:
+
+157
+
+158
+
+159
+160
+
+161
+
+162
+163
 
 164
 
 165
 
-166
-167
+–
 
-168
+cumulation applied with …… (name of the country/countries)
 
-169
-170
+–
+
+no cumulation applied165.
+
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+A remplir et à supprimer selon le cas.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+A remplir et à supprimer selon le cas.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+A remplir et à supprimer selon le cas.
 
 171
 
-172
-
-–
-
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué172.
-
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-A remplir et à supprimer selon le cas.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-A remplir et à supprimer selon le cas.
-Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
-exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
-exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
-laissé en blanc.
-L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
-en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
-tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
-déclaration est établie.
-A remplir et à supprimer selon le cas.
-
-161
-
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Tarifs douaniers
 
-Version française
-L’exportateur des produits couverts par le présent document (autorisation douanière
-no …173) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle …174:
+Version estonienne
+Käesoleva dokumendiga hõlmatud toodete eksportija (tolliamenti kinnitus nr. …166)
+deklareerib, et need tooted on …167 sooduspäritoluga, välja arvatud juhul kui on
+selgelt näidatud teisiti:
 –
 
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué175.
-
-Version italienne
-L’esportatore delle merci contemplate nel presente documento (autorizzazione
-doganale n. …176) dichiara che, salvo indicazione contraria, le merci sono di origine
-preferenziale …177:
-–
-
-Cumul appliqué avec …… (nom du/des pays)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Aucun cumul appliqué178.
+no cumulation applied168.
 
-Version lettone
-Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. …179),
-deklarē, ka, iznemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no …180:
+Version grecque
+Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια
+τελωνείου υπ΄αριθ. …169) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
+προϊόντα αυτά είναι προτιμησιακής καταγωγής …170:
 –
 
-Cumul appliqué avec …… (nom du/des pays)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Aucun cumul appliqué181.
+no cumulation applied171.
+
+Version anglaise
+The exporter of the products covered by this document (customs authorisation
+No …172) declares that, except where otherwise clearly indicated, these products are
+of …173 preferential origin:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied174.
+
+166
+
+167
+
+168
+169
+
+170
+
+171
+172
 
 173
 
 174
 
-175
-176
-
-177
-
-178
-179
-
-180
-
-181
-
-162
+172
 
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
@@ -13913,60 +14101,62 @@ tenu de les identifier clairement, au moyen du sigle «CM», dans le document su
 déclaration est établie.
 A remplir et à supprimer selon le cas.
 
-Protocole no 3
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
 
-Version lituanienne
-Šiame dokumente išvardintų prekių eksportuotojas (muitinès liudijimo Nr …182)
-deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …183 preferencinès kilmés prekés:
+Version française
+L’exportateur des produits couverts par le présent document (autorisation douanière
+no …175) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle …176:
 –
 
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué184.
-
-Version hongroise
-A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …185) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …186 származásúak:
-–
-
-Cumul appliqué avec …… (nom du/des pays)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Aucun cumul appliqué187.
+no cumulation applied177.
 
-Version maltaise
-L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana
-nru. …188) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
-huma ta’ oriġini preferenzjali …189:
+Version croate
+Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br …178
+izjavljuje da su, osim ako je drukčije izričito navedeno, ovi proizvodi…179 preferencijalnog podrijetla;
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied180
+
+Version italienne
+L’esportatore delle merci contemplate nel presente documento (autorizzazione
+doganale n. …181) dichiara che, salvo indicazione contraria, le merci sono di origine
+preferenziale …182:
+
+175
+
+176
+
+177
+178
+
+179
+
+180
+181
 
 182
 
 183
 
-184
-185
+–
 
-186
-
-187
-188
-
-189
-
-190
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué190.
-
+no cumulation applied183.
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
@@ -13995,63 +14185,61 @@ tenu de les identifier clairement, au moyen du sigle «CM», dans le document su
 déclaration est établie.
 A remplir et à supprimer selon le cas.
 
-163
+173
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Tarifs douaniers
 
-Version néerlandaise
-De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. …191), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn192:
+Version lettone
+To produktu eksportētājs, kuri ietverti šajā dokumentā (muitas atļauja Nr. …184),
+deklarē, ka, iznemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir preferenciāla izcelsme …185:
 –
 
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué193.
-
-Version polonaise
-Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych
-nr …194) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te
-mają …195 preferencyjne pochodzenie:
-–
-
-Cumul appliqué avec …… (nom du/des pays)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Aucun cumul appliqué196.
+no cumulation applied186.
 
-Version portugaise
-O abaixo-assinado, exportador dos produtos abrangidos pelo presente documento
-(autorização aduaneira n° …197), declara que, salvo indicação expressa em contrário,
-estes produtos são de origem preferencial …198:
+Version lituanienne
+Šiame dokumente išvardytų prekių eksportuotojas (muitinės liudijimo Nr. …187)
+deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …188 preferencinės kilmės prekės:
 –
 
-Cumul appliqué avec …… (nom du/des pays)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Aucun cumul appliqué199.
+no cumulation applied189.
+
+Version hongroise
+A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …190) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …191 származásúak:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied192.
+
+184
+
+185
+
+186
+187
+
+188
+
+189
+190
 
 191
 
 192
 
-193
-194
-
-195
-
-196
-197
-
-198
-
-199
-
-164
+174
 
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
@@ -14081,62 +14269,61 @@ tenu de les identifier clairement, au moyen du sigle «CM», dans le document su
 déclaration est établie.
 A remplir et à supprimer selon le cas.
 
-Protocole no 3
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
 
-Version roumaine
-Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală
-nr. …200) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
-produse sunt de origine preferenţială …201:
+Version maltaise
+L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana
+nru. …193) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
+huma ta’ oriġini preferenzjali …194:
 –
 
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué202.
-
-Version slovène
-Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …203)
-izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …204
-poreklo:
-–
-
-Cumul appliqué avec …… (nom du/des pays)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Aucun cumul appliqué205.
+no cumulation applied195.
 
-Version slovaque
-Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …206) vyhlasuje,
-že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v …207:
+Version néerlandaise
+De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. …196), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn197:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied198.
+
+Version polonaise
+Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych
+nr …199) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te
+mają …200 preferencyjne pochodzenie:
+
+193
+
+194
+
+195
+196
+
+197
+
+198
+199
 
 200
 
 201
 
-202
-203
+–
 
-204
-
-205
-206
-
-207
-
-208
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqu208.
-
+no cumulation applied201.
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
@@ -14165,56 +14352,64 @@ tenu de les identifier clairement, au moyen du sigle «CM», dans le document su
 déclaration est établie.
 A remplir et à supprimer selon le cas.
 
-165
+175
 
 0.632.401.3
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Tarifs douaniers
 
-Version finnoise
-Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …209) ilmoittaa, että
-nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja …
-alkuperätuotteita210:
+Version portugaise
+O abaixo-assinado, exportador dos produtos abrangidos pelo presente documento
+(autorização aduaneira no …202), declara que, salvo indicação expressa em contrário,
+estes produtos são de origem preferencial …203:
 –
 
-Cumul appliqué avec …… (nom du/des pays)
-
-–
-
-Aucun cumul appliqué211.
-
-Version suédoise
-Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd
-nr. …212) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung213:
-–
-
-Cumul appliqué avec …… (nom du/des pays)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-Aucun cumul appliqué214.
-215
+no cumulation applied204.
 
-(lieu et date)
-216
+Version roumaine
+Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală
+nr. …205) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
+produse sunt de origine preferenţială …206:
+–
 
-(Signature de l’exportateur et indication, en toutes lettres, du nom de la personne qui
-signe la déclaration)»
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied207.
+
+Version slovaque
+Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …208) vyhlasuje,
+že okrem zreteľne označených, tieto výrobky majú preferenčný pôvod v …209:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied210.
+
+202
+
+203
+
+204
+205
+
+206
+
+207
+208
 
 209
 
 210
 
-211
-212
-
-213
-
-214
-215
-216
-
-166
+176
 
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
@@ -14225,6 +14420,119 @@ en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’
 tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
 déclaration est établie.
 A remplir et à supprimer selon le cas.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+A remplir et à supprimer selon le cas.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+A remplir et à supprimer selon le cas.
+
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
+
+0.632.401.3
+
+Version slovène
+Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …211)
+izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …212
+poreklo:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied213.
+
+Version finnoise
+Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …214) ilmoittaa, että
+nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja …
+alkuperätuotteita215:
+
+211
+
+212
+
+213
+214
+
+215
+
+216
+
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied216.
+
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+A remplir et à supprimer selon le cas.
+Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
+exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
+exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
+laissé en blanc.
+L’origine des produits doit être indiquée. Au cas où la déclaration sur facture se rapporte,
+en totalité ou en partie, à des produits originaires de Ceuta et Melilla, l’exportateur est
+tenu de les identifier clairement, au moyen du sigle «CM», dans le document sur lequel la
+déclaration est établie.
+A remplir et à supprimer selon le cas.
+
+177
+
+0.632.401.3
+
+Tarifs douaniers
+
+Version suédoise
+Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd
+nr. …217) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung218:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied219.
+
+.................................................................................................................................. 220
+(lieu et date)
+
+.................................................................................................................................. 221
+(Signature de l’exportateur et indication, en toutes lettres, du nom de la personne qui signe la
+déclaration)»
+
+217
+
+218
+
+219
+220
+221
+
+178
+
 Si la déclaration sur facture est établie par un exportateur, le numéro d’autorisation de cet
 exportateur doit être mentionné ici. Si la déclaration sur facture n’est pas établie par un
 exportateur agréé, la mention figurant entre parenthèses est omise ou l’espace prévu est
@@ -14238,175 +14546,18 @@ Ces indications sont facultatives si les informations figurent dans le document 
 Dans les cas où l’exportateur n’est pas tenu de signer, la dispense de signature dégage
 aussi de l’obligation d’indiquer le nom du signataire.
 
-0.632.401.3
-
-Protocole no 3
-
-Annexe V
-
-Liste par chapitres et positions du Système Harmonisé (SH) des
-matières originaires de Turquie auxquelles les dispositions des
-art. 3 et 4 ne sont pas applicables
-Chapitre 1
-Chapitre 2
-Chapitre 3
-0401 à 0402
-ex 0403
-
-– Babeurre, lait et crème caillés, yoghourts, képhir et autres laits et
-crèmes fermentés ou acidifiés, même concentrés ou additionnés
-de sucre ou d’autres édulcorants
-
-0404 à 0410
-0504
-0511
-Chapitre 6
-0701 à 0709
-ex 0710
-
-Légumes, non cuits ou cuits à l’eau ou à la vapeur, congelés, à
-l’exclusion du mais doux du code 0704 40
-
-ex 0711
-
-– Légumes conservés provisoirement (au moyen de gaz sulfureux
-ou dans de l’eau salée, soufrée ou additionnée d’autres substances
-servant à assurer provisoirement leur conservation, par exemple),
-mais impropres à l’alimentation en l’état, à l’exclusion du maïs
-doux du code 07119030
-
-0712 à 0714
-Chapitre 8
-ex Chapitre 9 – Café, thé et épices, à l’exclusion du maté du code 0903
-Chapitre 10
-Chapitre 11
-Chapitre 12
-ex 1302
-
-– Matières pectines, pectinates et pectates
-
-1501 à 1514
-ex 1515
-
-– Autres graisses et huiles végétales (à l’exclusion de l’huile de
-jojoba et ses fractions) et leurs fractions, fixes, même raffinées,
-mais non chimiquement modifiés
-
-167
+Définition de la notion de «produits originaires» et méthodes
+de coopération administrative. Prot. no 3
 
 0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-ex 1516
-
-– Graisses et huiles animales ou végétales et leurs fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées
-ou élaïdinisées, même raffinées, mais non autrement préparées, à
-l’exclusion des huiles de ricin hydrogénées, dites «opalwax»
-
-ex 1517 et
-ex 1518
-
-Margarines, simili-saindoux et autres graisses alimentaires préparées
-
-ex 1522
-
-– Résidus provenant du traitement des corps gras ou des cires animales ou végétales, à l’exclusion des dégras
-
-Chapitre 16
-1701
-ex 1702
-
-– Autres sucres, y compris le lactose, le maltose, le glucose et le
-fructose (lévulose) chimiquement purs, à l’état solide; sirops de
-sucres sans addition d’aromatisants ou de colorants; succédanés
-du miel, même mélangés de miel naturel; sucres et mélasses caramélisés à l’exclusion des positions 1702 11 00, 1702 30 51,
-1702 30 59, 1702 50 00 et 1702 90 10
-
-1703
-1801 et 1802
-ex 1902
-
-– Pâtes alimentaires farcies contenant en poids plus de 20 % de
-poissons et crustacés, de mollusques et autres invertébrés aquatiques, de saucisses, saucissons et similaires, de viandes et d’abats
-de toutes espèces, y compris les graisses de toute nature
-
-ex 2001
-
-– Concombres et cornichons, oignons, Chutney de mangues, fruits
-du genre Capsicum autres que les piments doux ou poivrons,
-champignons et olives, préparés ou conservés au vinaigre ou à
-l’acide acétique
-
-2002 et 2003
-ex 2004
-
-– Autres légumes préparés ou conservés autrement qu’au vinaigre
-ou à l’acide acétique, congelés, autres que les produits du no 2006,
-à l’exclusion des pommes de terre sous forme de farines, semoules ou flocons et du maïs doux
-
-ex 2005
-
-– Autres légumes préparés ou conservés autrement qu’au vinaigre
-ou à l’acide acétique, non congelés, autres que les produits du
-no 2006, à l’exclusion des pommes de terre sous forme de farines,
-semoules ou flocons et du maïs doux
-
-2006 et 2007
-
-168
-
-0.632.401.3
-
-Protocole no 3
-
-ex 2008
-
-– Fruits et autres parties comestibles de plantes, autrement préparés
-ou conservés, avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non dénommés ni compris ailleurs, à l’exclusion
-du beurre d’arachide, des cœurs de palmier, du maïs, des ignames,
-patates douces et parties comestibles de plantes d’une teneur en
-poids d’amidon ou de fécule égale ou supérieur à 5 %, des feuilles
-de vigne, jets de houblon et autres parties comestibles similaires
-de plantes
-
-2009
-ex 2106
-
-– Sirops de sucre aromatisés ou additionnés de colorants
-
-2204
-2206
-ex 2207
-
-– Alcool éthylique non dénaturé d’un titre alcoométrique volumique
-de 80 % vol ou plus obtenu à partir de produits agricoles figurant
-dans la présente liste
-
-ex 2208
-
-– Alcool éthylique non dénaturé d’un titre alcoométrique volumique
-de moins de 80 % vol, obtenu à partir de produits agricoles figurant dans la présente liste
-
-2209
-Chapitre 23
-2401
-4501
-5301 et 5302
-
-169
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
 
 Déclaration commune
-concernant la principauté d’Andorre
+concernant la Principauté d’Andorre
 1.
 
 Les produits originaires d’Andorre et relevant des chap. 25 à 97 du système
 harmonisé sont acceptés par la Suisse comme produits originaires de la
-Communauté au sens du présent Accord.
+Communauté au sens de l’accord.
 
 2.
 
@@ -14414,280 +14565,21 @@ Le protocole no 3 s’applique mutatis mutandis pour la définition du caractèr
 originaire des produits mentionnés ci-dessus.
 
 Déclaration commune
-concernant la république de Saint-Marin
+concernant la République de Saint-Marin
 1.
 
 Les produits originaires de Saint-Marin sont acceptés par la Suisse comme
-produits originaires de la Communauté au sens du présent accord.
+produits originaires de la Communauté au sens de l’accord.
 
 2.
 
-Le protocole no3 s’applique mutatis mutandis pour la définition du caractère
+Le protocole no 3 s’applique mutatis mutandis pour la définition du caractère
 originaire des produits mentionnés ci-dessus.
 
-Déclaration commune
-concernant l’examen des aménagements apportés aux règles d’origine
-par suite des modifications introduites dans le système harmonisé
-Lorsque, par suite des modifications introduites dans la nomenclature, les aménagements apportés aux règles d’origine par la décision no 1/2004 affectent la teneur
-d’une règle qui existait avant cette décision, et qu’il apparaît qu’une situation préjudiciable aux intérêts des secteurs considérés en découle, un examen est effectué
-d’urgence, si une des parties contractantes en fait la demande au cours de la période
-allant jusqu’au 31 décembre 2004 inclus, par le Comité mixte, portant sur la nécessité de rétablir la règle en question telle qu’elle était formulée avant la décision
-no 1/2004.
-En tout état de cause, le Comité mixte décide de rétablir ou non la teneur de la règle
-considérée dans un délai de trois mois à compter de la demande qui lui en est faite
-par une des parties à l’accord.
-Si la teneur d’une règle est rétablie, les parties à l’accord adoptent aussi le dispositif
-réglementaire nécessaire pour garantir que les droits de douane éventuellement
-acquittés sur les produits en cause, importés après le 1er janvier 2002, puissent être
-remboursés.
-
-170
+179
 
 0.632.401.3
 
-Protocole no 3
+180
 
-Table des matières
-Titre I
-
-Dispositions générales
-
-Art. 1
-
-Définitions
-
-Titre II
-
-Définition de la notion de «produits originaires»
-
-Art. 2
-
-Conditions générales
-
-Art. 3
-
-Cumul dans la Communauté
-
-Art. 4
-
-Cumul en Suisse
-
-Art. 5
-
-Produits entièrement obtenus
-
-Art. 6
-
-Produits suffisamment ouvrés ou transformés
-
-Art. 7
-
-Ouvraisons ou transformations insuffisantes
-
-Art. 8
-
-Unité à prendre en considération
-
-Art. 9
-
-Accessoires, pièces de rechange et outillages
-
-Art. 10
-
-Assortiments
-
-Art. 11
-
-Eléments neutres
-
-Titre III
-
-Conditions territoriales
-
-Art. 12
-
-Principe de territorialité
-
-Art. 13
-
-Transport direct
-
-Art. 14
-
-Expositions
-
-Titre IV
-
-Ristourne ou exonération des droits de douane
-
-Art. 15
-
-Interdiction des ristournes ou exonérations des droits de douane
-
-Titre V
-
-Preuve de l’origine
-
-Art. 16
-
-Conditions générales
-
-Art. 17
-
-Procédure de délivrance d’un certificat de circulation des marchandises EUR.1
-
-Art. 18
-
-Certificats de circulation des marchandises EUR.1 délivrés a posteriori
-
-Art. 19
-
-Délivrance d’un duplicata du certificat de circulation des marchandises EUR.1
-171
-
-0.632.401.3
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Art. 20
-
-Délivrance de certificats de circulation des marchandises EUR.1 sur
-la base de la preuve de l’origine délivrée ou établie antérieurement
-
-Art. 20bis
-
-Séparation comptable
-
-Art. 21
-
-Conditions d’établissement d’une déclaration sur facture
-
-Art. 22
-
-Exportateur agréé
-
-Art. 23
-
-Validité de la preuve de l’origine
-
-Art. 24
-
-Production de la preuve de l’origine
-
-Art. 25
-
-Importation par envois échelonnés
-
-Art. 26
-
-Exemptions de la preuve de l’origine
-
-Art. 27
-
-Documents probants
-
-Art. 28
-
-Conservation des preuves de l’origine et des documents probants
-
-Art. 29
-
-Discordances et erreurs formelles
-
-Art. 30
-
-Montants exprimés en euros
-
-Titre VI
-
-Méthodes de coopération administrative
-
-Art. 31
-
-Assistance mutuelle
-
-Art. 32
-
-Contrôle de la preuve de l’origine
-
-Art. 33
-
-Règlement des litiges
-
-Art. 34
-
-Sanctions
-
-Art. 35
-
-Zones franches
-
-Titre VII
-
-Ceuta et Melilla
-
-Art. 36
-
-Application du protocole
-
-Art. 37
-
-Conditions particulières
-
-Titre VIII
-
-Dispositions finales
-
-Art. 38
-
-Modifications du protocole
-
-172
-
-0.632.401.3
-
-Protocole no 3
-
-Liste des annexes
-Annexe I:
-
-Notes introductives à la liste de l’annexe II
-
-Annexe II:
-
-Liste des ouvraisons ou transformations à appliquer aux matières
-non originaires pour que le produit transformé puisse obtenir le
-caractère originaire
-
-Annexe III:
-
-Modèles de certificat de circulation des marchandises EUR.1 et de
-demande de certificat de circulation des marchandises EUR.1
-
-Annexe IVa:
-
-Texte de la déclaration sur facture
-
-Annexe IVb:
-
-Déclaration sur facture EUR-MED
-
-Annexe V:
-
-Liste des chapitres et positions du système harmonisé (SH) des
-matières originaires de Turquie auxquelles les dispositions des art. 3
-et 4 ne sont pas applicables
-
-Déclarations communes
-Déclaration commune concernant la principauté d’Andorre
-Déclaration commune concernant la république de Saint-Marin
-Déclaration commune concernant le réexamen des changements apportés aux règles
-d’origine suite aux modifications apportées au système harmonisé
-
-173
-
-0.632.401.3
-
-174
-
-Régime tarifaire selon les accords avec la CEE et la CECA
+Tarifs douaniers
