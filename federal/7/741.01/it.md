@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale
 741.01
 
 (LCStr)
-del 19 dicembre 1958 (Stato 1° gennaio 2013)
+del 19 dicembre 1958 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 82 capoversi 1 e 2, 110 capoverso 1 lettera a, 122 capoverso 1 e
@@ -256,12 +256,16 @@ Art. 6a20
 Sicurezza
 dell’infrastruttura stradale
 
-1 ...
+1 Nella pianificazione, costruzione, manutenzione ed esercizio dell’in-
+
+frastruttura stradale, la Confederazione, i Cantoni e i Comuni tengono
+adeguatamente conto delle esigenze legate alla sicurezza della circolazione.
 2 In collaborazione con i Cantoni, la Confederazione emana prescri-
 
 zioni riguardanti l’assetto e le caratteristiche dei passaggi pedonali.
-3 e 4 ...
+3 La Confederazione, i Cantoni e i Comuni esaminano la loro rete stra-
 
+dale per individuare i tratti pericolosi e a rischio d’incidente ed elaborano un piano per il loro risanamento.
 19
 20
 
@@ -269,12 +273,16 @@ zioni riguardanti l’assetto e le caratteristiche dei passaggi pedonali.
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291;
-FF 2010 7455). I cpv. 1, 3 e 4 non sono ancora in vigore.
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013, i cpv. 1, 3 e 4
+entrano in vigore il 1° lug. 2013 (RU 2012 6291; FF 2010 7455).
 
 741.01
 
 Legge federale
+
+4 La Confederazione e i Cantoni nominano una persona di contatto
+
+responsabile della sicurezza stradale (addetto alla sicurezza).
 
 Titolo secondo: Veicoli e conducenti
 Capo primo: Veicoli a motore e loro conducenti
@@ -315,15 +323,7 @@ lunghezza massima consentita per le combinazioni di veicoli è di
 peso dei veicoli a motore e dei loro rimorchi. A tal fine tiene conto
 delle esigenze della sicurezza stradale, dell’economia e dell’ambiente,
 nonché delle normative internazionali.24
-2 Determina
 
-il carico per assi nonché un rapporto adeguato fra la
-potenza del motore e il peso totale del veicolo o della combinazione di
-veicoli.
-
-3 Sentiti i Cantoni, può prevedere eccezioni per i veicoli a motore e i
-
-rimorchi di linea e per i veicoli che, dato il loro uso speciale, devono
 21
 22
 
@@ -346,6 +346,15 @@ FF 2010 7455).
 
 Circolazione stradale
 
+2 Determina
+
+il carico per assi nonché un rapporto adeguato fra la
+potenza del motore e il peso totale del veicolo o della combinazione di
+veicoli.
+
+3 Sentiti i Cantoni, può prevedere eccezioni per i veicoli a motore e i
+
+rimorchi di linea e per i veicoli che, dato il loro uso speciale, devono
 necessariamente avere dimensioni o peso superiori. Esso stabilisce le
 condizioni alle quali altri veicoli di dimensioni o peso superiori possono, in singoli casi, compiere viaggi imposti dalle circostanze.25
 3bis Su domanda del detentore del veicolo, il peso totale massimo
@@ -382,22 +391,14 @@ stata stipulata la prescritta assicurazione per la responsabilità civile.
 
 corrisposto l’imposta o la tassa di circolazione dovuta per il veicolo.
 La licenza può essere rilasciata solo se è comprovato che:
-
+a.
 25
 26
 27
-28
 
 6
 
-a.
-
 il veicolo è stato sdoganato o esonerato dello sdoganamento;
-
-b.
-
-il veicolo è stato assoggettato all’imposta o esentato dall’imposta secondo la legge del 21 giugno 199628 sull’imposizione
-degli autoveicoli; e
 
 Nuovo testo del per. giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6291; FF 2010 7455).
@@ -405,11 +406,15 @@ Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003 (RU 2
 FF 1999 3837).
 Abrogato dal n. I della LF del 14 dic. 2001, con effetto dal 1° dic. 2005 (RU 2002 2767,
 2004 5053 art. 1 cpv. 2; FF 1999 3837).
-RS 641.51
 
 741.01
 
 Legge federale
+
+b.
+
+il veicolo è stato assoggettato all’imposta o esentato dall’imposta secondo la legge del 21 giugno 199628 sull’imposizione
+degli autoveicoli; e
 
 c.
 
@@ -426,8 +431,8 @@ Approvazione
 del tipo
 
 1 I veicoli a motore e i loro rimorchi fabbricati in serie sottostanno
-all’approvazione del tipo. Il Consiglio federale può parimenti sottoporre all’approvazione del tipo:
 
+all’approvazione del tipo. Il Consiglio federale può parimenti sottoporre all’approvazione del tipo:
 a.
 
 le parti staccate e gli accessori per veicoli a motore e velocipedi;
@@ -460,19 +465,14 @@ Cantoni.
 
 rilevamento dei dati, l’approvazione del tipo e la verifica successiva;
 disciplina la procedura e determina le tasse.
-Art. 13
-Esame dei
-veicoli
 
+28
 29
 30
 
 31
 
-1 Prima di rilasciare la licenza di circolazione, il veicolo deve essere
-
-sottoposto a un esame ufficiale.
-
+RS 641.51
 RS 641.81
 Nuovo testo giusta il n. II della LF del 5 ott. 2007 concernente misure atte a migliorare le
 procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni,
@@ -486,6 +486,13 @@ Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 200
 
 Circolazione stradale
 
+Art. 13
+Esame dei
+veicoli
+
+1 Prima di rilasciare la licenza di circolazione, il veicolo deve essere
+
+sottoposto a un esame ufficiale.
 2 Il Consiglio federale può prevedere la dispensa dall’esame singolo
 
 per i veicoli dei quali sia già stato approvato il tipo.32
@@ -553,17 +560,11 @@ b.
 dimostra di possedere le attitudini fisiche e psichiche necessarie per condurre con sicurezza veicoli a motore.
 
 2 La prova di cui al capoverso 1 lettera b è fornita:
-
-a.
-
 32
 33
 34
 
 8
-
-dai conducenti professionali di veicoli a motore: mediante un
-certificato di un medico di fiducia;
 
 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005
 (RU 2002 2767, 2004 5053 art. 1 cpv. 1; FF 1999 3837).
@@ -575,6 +576,11 @@ FF 2010 7455).
 741.01
 
 Legge federale
+
+a.
+
+dai conducenti professionali di veicoli a motore: mediante un
+certificato di un medico di fiducia;
 
 b.
 
@@ -618,6 +624,7 @@ prova
 autoveicoli è rilasciata in prova. Il periodo di prova è di tre anni.
 2 La licenza di condurre in prova è rilasciata se il richiedente:
 
+a.
 35
 36
 37
@@ -625,15 +632,8 @@ autoveicoli è rilasciata in prova. Il periodo di prova è di tre anni.
 39
 40
 41
-42
-
-a.
 
 ha frequentato la formazione prescritta; e
-
-b.
-
-ha superato l’esame pratico di conducente.42
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
@@ -649,14 +649,16 @@ Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 201
 (RU 2012 6291; FF 2010 7455).
 Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005 (RU 2002 2767,
 2004 5053 art. 1 cpv. 2; FF 1999 3837).
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6291; FF 2010 7455).
 
 9
 
 741.01
 
 Circolazione stradale
+
+b.
+
+ha superato l’esame pratico di conducente.42
 
 2bis I titolari di una licenza di condurre in prova sono tenuti a frequentare corsi di perfezionamento. Tali corsi, prevalentemente pratici,
 devono fornire ai partecipanti le capacità necessarie per riconoscere ed
@@ -702,21 +704,20 @@ validità delle
 licenze di
 condurre
 
-1 Le licenze di condurre hanno di norma una validità illimitata.
-2 Il Consiglio federale può prevedere eccezioni per le persone domici-
-
-liate all’estero.
-3 L’autorità cantonale può limitare la durata di validità delle licenze di
-
-condurre se l’idoneità alla guida di una persona è pregiudicata e deve
-quindi essere controllata a scadenze più ravvicinate.
-
+42
 43
 44
 45
 
 10
 
+1 Le licenze di condurre hanno di norma una validità illimitata.
+2 Il Consiglio federale può prevedere eccezioni per le persone domici-
+
+liate all’estero.
+
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6291; FF 2010 7455).
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291;
 FF 2010 7455).
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291;
@@ -728,6 +729,10 @@ FF 2010 7455).
 
 Legge federale
 
+3 L’autorità cantonale può limitare la durata di validità delle licenze di
+
+condurre se l’idoneità alla guida di una persona è pregiudicata e deve
+quindi essere controllata a scadenze più ravvicinate.
 Art. 15d46
 Accertamento
 dell’idoneità alla
@@ -3588,8 +3593,13 @@ nell’ambito di incidenti stradali.
 Consiglio federale può obbligare altri servizi a immettere nel
 sistema d’informazione i dati a loro disposizione relativi agli incidenti
 stradali, se questo favorisce l’adempimento dei compiti di cui all’articolo 89j.
+Art. 89j
+
+Scopo
 
 177
+
+Il sistema d’informazione serve all’adempimento dei seguenti compiti:
 
 Nuovo testo giusta il n. 73 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
@@ -3602,10 +3612,6 @@ FF 2010 7455). I Capi primo e terzo non sono ancora in vigore.
 
 Legge federale
 
-Art. 89j
-Scopo
-
-Il sistema d’informazione serve all’adempimento dei seguenti compiti:
 a.
 
 per mezzo del sistema di rilevazione: fornire assistenza alle
@@ -5062,25 +5068,25 @@ adeguare alla presente legge i contratti di assicurazione per la responsabilità
 
 particolare la legge federale del 15 marzo 1932237 sulla circolazione
 degli autoveicoli e dei velocipedi.
-Art. 108238
-Disposizione
-transitoria della
-revisione del
-1980
+
 236
 237
 
 RS 0.741.621
 [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1960 1205 art. 28 cpv. 1 n. 1, 1365
 art. 4 cpv. 6, 1962 art. 99 cpv. 3]
-238 Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1509;
-FF 1980 I 469).
 
 71
 
 741.01
 
 Circolazione stradale
+
+Art. 108238
+Disposizione
+transitoria della
+revisione del
+1980
 
 I nuovi articoli 76239 e 76a240 s’applicano, dalla loro entrata in vigore,
 anche ai sinistri accaduti prima e non ancora liquidati. Il Consiglio
@@ -5114,7 +5120,7 @@ modifica sono applicati in base al diritto previgente.
 
 verso 2 lettera e si applicano anche alle revoche di licenze di condurre
 secondo il previgente articolo 16 capoverso 3 lettera e.
-
+238
 239
 240
 241
@@ -5128,6 +5134,8 @@ secondo il previgente articolo 16 capoverso 3 lettera e.
 
 72
 
+Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1509;
+FF 1980 I 469).
 Questo art. ha ora un nuovo testo.
 I cpv. 1 – 3 hanno ora un nuovo testo.
 N. 4 del DCF del 25 ago. 1959 (RU 1959 725).
