@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2013-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20130129/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20130129-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1987
 In Kraft getreten am 1. Januar 1988
 
-(Stand am 1. Dezember 2012)
+(Stand am 1. Juli 2013)
 
 Die Republik Österreich, die Republik Finnland, die Republik Island,
 das Königreich Norwegen, das Königreich Schweden und die Schweizerische
@@ -103,7 +103,7 @@ hergestellt worden sind, ohne dass ihnen Waren mit Herkunft aus Drittländern od
 Fassung gemäss Anhang zur Empfehlung 1/ 91 des Gemischten Ausschusses
 vom 19. Sept. 1991, in Kraft seit 1. Jan. 1993 (AS 1992 2241).
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 –
 –
@@ -212,7 +212,7 @@ vom 20. Dez. 2000 (AS 2001 542).
 Fassung gemäss Anhang zur Empfehlung 1/ 91 des Gemischten Ausschusses
 vom 19. Sept. 1991, in Kraft seit 1. Jan. 1993 (AS 1992 2241).
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -312,7 +312,7 @@ vom 20. Dez. 2000 (AS 2001 542).
 Fassung gemäss Anhang zur Empfehlung 1/91 des Gemischten Ausschusses vom
 19. Sept. 1991, in Kraft seit 1. Jan. 1993 (AS 1992 2241).
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -437,7 +437,7 @@ vom 20. Dez. 2000 (AS 2001 542).
 Fassung gemäss Anhang zur Empfehlung 1/ 91 des Gemischten Ausschusses
 vom 19. Sept. 1991, in Kraft seit 1. Jan. 1993 (AS 1992 2241).
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -538,7 +538,7 @@ alle anderen Massnahmen, die zur Durchführung des Übereinkommens erforderlich 
 Eingefügt durch Abk. vom 22. Nov. 1996, von der BVers genehmigt am 7. Dez. 1995 und
 in Kraft getreten mit Wirkung ab 1. Juli 1996 (AS 1997 1055 1054; BBl 1995 III 337).
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -647,7 +647,7 @@ Eingefügt durch Abk. vom 25. Sept. 1995, von der BVers genehmigt am 22. März 1
 und in Kraft getreten mit Wirkung ab 1. Juli 1994 (AS 1996 1059 2112, 1048;
 BBl 1995 II 1).
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -722,7 +722,7 @@ Geschehen zu Interlaken am zwanzigsten Mai neunzehnhundertsiebenundachtzig.
 [AS 1978 235]
 [AS 1986 2035], [AS 1986 2042], [AS 1986 2028]
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anlage I50
@@ -830,7 +830,7 @@ j)
 Höhe des Bürgschaftsbetrags gemeinsam mit dem Hauptverpflichteten
 selbstschuldnerisch zu entrichten;
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -949,7 +949,7 @@ umfassen auch Massnahmen für die Kontrolle des Datenursprungs sowie für den
 
 18
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -1053,7 +1053,7 @@ b)
 
 eine Bürgschaft bei der Stelle der Bürgschaftsleistung.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -1167,7 +1167,7 @@ und abschreckender Ahndung.
 
 22
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -1263,7 +1263,7 @@ und die von derselben Abgangsstelle zu derselben Bestimmungsstelle befördert
 
 24
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -1376,7 +1376,7 @@ a)
 
 die Richtigkeit der in der Anmeldung gemachten Angaben;
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -1503,7 +1503,7 @@ angelegt werden können.
 eine Beförderung unter Verschluss.
 28
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -1611,7 +1611,7 @@ e)
 bei jedem Ereignis, Zwischenfall oder Unfall mit möglichen Auswirkungen
 auf die Einhaltung der Verpflichtungen des Hauptverpflichteten oder des Beförderers.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -1700,7 +1700,7 @@ Suchverfahren
 innerhalb von sechs Tagen nach Eingang der «Eingangsbestätigung» keine «Kontrollergebnisnachricht» eingegangen, so leiten sie ein Suchverfahren ein, um sich
 32
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -1798,7 +1798,7 @@ erfüllt, wie die Echtheit und die Richtigkeit der Angaben, auf die sich die Nac
 
 34
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -1931,7 +1931,7 @@ die Einhaltung aller Verpflichtungen im Zusammenhang mit der Überführung der
 Waren in das gemeinsame Versandverfahren.
 36
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -2038,7 +2038,7 @@ auf 30 % des Referenzbetrags, wenn der Hauptverpflichtete nachweislich
 über eine ausreichende Erfahrung bei der Anwendung des gemeinsamen
 Versandverfahrens verfügt und eng mit den zuständigen Behörden zusammenarbeitet.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -2137,7 +2137,7 @@ zusammen mit dem Tag ihres Wirksamwerdens von der Stelle der Bürgschaftsleistun
 
 40
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -2244,7 +2244,7 @@ zugelassenen Empfänger innerhalb der vorgeschriebenen Frist unverändert in sei
 
 42
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -2355,7 +2355,7 @@ ersetzt werden.
 
 44
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Art. 72
 
@@ -2455,7 +2455,7 @@ Exemplar Nr. 3.
 
 46
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -2570,7 +2570,7 @@ Exemplar für den Empfänger,
 
 48
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -2675,7 +2675,7 @@ In allen anderen Fällen kann das Beförderungsunternehmen den geänderten Frach
 
 50
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -2772,7 +2772,7 @@ Nrn. 1 und 2 unverzüglich zurück, nachdem sie diese mit ihrem Sichtvermerk ver
 
 52
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -2862,7 +2862,7 @@ versehen, in deren Bezirk der letzte mit der Durchführung des gemeinsamen Versa
 
 54
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -2971,7 +2971,7 @@ beziehen, die handelsübliche Bezeichnung der Waren mit den für ihre Identifizi
 
 56
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -3077,7 +3077,7 @@ f)
 
 Die zuständigen Behörden des Abgangsflughafens führen mittels Buchprüfung Kontrollen auf der Grundlage einer Risikoanalyse durch.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 g)
 
@@ -3167,7 +3167,7 @@ Die Vertragsparteien können bestimmen, in welchen Fällen Unterabsatz 2 Anwendu
 
 60
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -3286,7 +3286,7 @@ fort.
 der im vorstehenden Absatz genannten Dreimonatsfrist, ein neues Erhebungsverfahren ein und teilen dies den ersuchenden Behörden unverzüglich mit.
 62
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -3431,7 +3431,7 @@ Werden die Versandangaben elektronisch übermittelt, wird der Code der empfindli
 Ware in Spalte 4 zusätzlich zu dem in Spalte 1 angegebenen HS-Code verwendet, sofern
 mit letzterem die Waren der Spalte 2 nicht zweifelsfrei beschrieben werden können.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anhang II
@@ -3519,7 +3519,7 @@ oder
 c) indem er einen Vermittler einschaltet, der vertraglich an
 einen Beförderer gebunden ist, der einen hohen Sicherheitsstandard einhält.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -3595,7 +3595,7 @@ werden.
 
 68
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -3688,7 +3688,7 @@ in Feld 8 der Bürgschaftsbescheinigung den nachstehenden Vermerk an:
 
 70
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anhang V
@@ -3792,7 +3792,7 @@ folgende Verfahren angewendet:
 
 72
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 6.
 
@@ -3901,7 +3901,7 @@ wurden.
 
 74
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -4027,7 +4027,7 @@ verwenden, die nicht alle Voraussetzungen der Anlage III erfüllen.
 
 76
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -4147,7 +4147,7 @@ elektronischen oder automatischen Datenverarbeitung erstellten Versandanmeldunge
 
 78
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -4232,7 +4232,7 @@ mechanischen Anbringens eines Zollstempels und der Unterschrift des zuständigen
 
 80
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anlage II54
@@ -4335,7 +4335,7 @@ der Anlage I erfüllen, bewilligen, als Ladelisten Listen zu verwenden, die nich
 Voraussetzungen der Anlage III erfüllen.
 82
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -4444,7 +4444,7 @@ d)
 
 Entladeort der Waren.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -4570,7 +4570,7 @@ Vorausfertigung und Förmlichkeiten beim Abgang
 
 86
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -4688,7 +4688,7 @@ e)
 
 die zuständigen Behörden des Abgangshafens führen auf der Grundlage einer Risikoanalyse Kontrollen im Wege der Buchprüfung durch;
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 f)
 
@@ -4747,7 +4747,7 @@ veröffentlicht worden, so ist der Kurs des letzten Tages vor diesem Zeitpunkt a
 
 90
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anlage III55
@@ -4780,13 +4780,14 @@ ist gemäss den Erläuterungen in Anhang A6 zu erstellen und zu verwenden.
 
 55
 
-Fassung gemäss Art. 1 Ziff. 6 und 7 des Beschlusses Nr. 1/2008 des Gemischten Ausschusses vom 16. Juni 2008 (AS 2009 1325). Bereinigt gemäss Art. 1 des Beschlusses
-Nr. 3/2012 des Gemischten Ausschusses vom 26. Juni 2012 (AS 2013 81) und Nr. 4/2012
-des Gemischten Ausschusses vom 26. Juni 2012, in Kraft seit 1. Dez. 2012
-(AS 2013 827 977). Die in den Anhängen C1, C2, C3, C4, C5 und C6 der Anlage III wiedergegebenen Vordrucke dürfen höchstens bis zum Ende des zwölften Monats nach Beginn der Anwendbarkeit dieses Beschlusses weiter verwendet werden, sofern die notwendigen geografischen Änderungen und die Änderungen hinsichtlich eines Wahldomizils
-oder
-eines Zustellungsbevollmächtigten entsprechend vorgenommen werden (Art. 2 Abs. 2
-dieses Beschlusses).
+Fassung gemäss Art. 1 Ziff. 6 und 7 des Beschlusses Nr. 1/2008 des Gemischten Ausschusses vom 16. Juni 2008 (AS 2009 1325). Bereinigt gemäss Art. 1 der Beschlüsse
+des Gemischten Ausschusses Nr. 3/2012 vom 26. Juni 2012 (AS 2013 81), Nr. 4/2012
+vom 26. Juni 2012 (AS 2013 827 977) und Nr. 1/2013 vom 1. Juli 2013, in Kraft seit
+1. Juli 2013 (AS 2014 293).
+Gemäss Art. 2 dieses Beschlusses dürfen die in den Anhängen C1, C2, C3, C4, C5 und
+C6 von Anlage III des Übereinkommens wiedergegebenen Vordrucke höchstens bis zum
+Ende des zwölften Monats nach dem Inkrafttreten dieses Beschlusses weiter verwendet
+werden, sofern die notwendigen geografischen Änderungen vorgenommen werden.
 
 91
 
@@ -4832,7 +4833,7 @@ wenn sie in einer anderen Vertragspartei vorgelegt wird.
 
 92
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -4930,7 +4931,7 @@ Behörden des Landes bestimmt, zu dem die Stelle der Bürgschaftsleistung gehör
 5. Die Vordrucke dürfen weder Rasuren noch Übermalungen aufweisen. Änderungen sind so vorzunehmen, dass die unzutreffenden Eintragungen gestrichen und
 94
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -4991,7 +4992,7 @@ an
 
 alphanumerisch
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -5127,7 +5128,7 @@ n ..7
 
 (Feld 6)
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -5234,7 +5235,7 @@ Es ist der Ländercode in Anhang A2 zu verwenden.
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Kennzeichen bei Grenzüberschreitung
 Art/Länge:
@@ -5357,7 +5358,7 @@ gleichzeitig verwendet werden.
 
 102
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Rohmasse insgesamt
 Art/Länge:
@@ -5511,7 +5512,7 @@ Es sind die Ländercodes in Anhang A2 zu verwenden.
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Postleitzahl
 Art/Länge:
@@ -5637,7 +5638,7 @@ Feld nur ausgefüllt werden, wenn die vorausgehende Versandanmeldung die Warennu
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 In diesem Fall ist die auf den Exemplaren dieser Anmeldung angegebene Nummer
 einzutragen.
@@ -5785,7 +5786,7 @@ Das Attribut ist zu verwenden.
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 NAD SPR
 Art/Länge:
@@ -5928,7 +5929,7 @@ aufgeführten Codes für ein Vorpapier zu verwenden.
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Dokumentennummer des Vorpapiers
 Art/Länge:
@@ -6068,7 +6069,7 @@ verwenden, wenn das entsprechende Feld für freien Text verwendet wird.
 
 112
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Abgangsstelle
 Zahl:
@@ -6209,7 +6210,7 @@ Es ist der Code in Anhang A2 zu verwenden.
 
 114
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Bestimmungsstelle
 Zahl:
@@ -6349,7 +6350,7 @@ verwendet werden.
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Die von der Zollstelle der Bürgschaftsleistung zur Kennzeichnung jeder Sicherheit
 vergebene Garantie-Referenz-Nummer (GRN) ist folgendermassen aufgebaut:
@@ -6479,10 +6480,9 @@ nicht verwendet werden.
 
 118
 
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
+
 0.631.242.04
-
-Gemeinsame Versandverfahren
-
 Anhang A2
 
 Zusätzliche Codes für das EDV-gestützte Versandverfahren
@@ -6673,7 +6673,7 @@ CN
 HR
 CA
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Dose, zylindrisch
 Eimer
@@ -6876,7 +6876,7 @@ EF
 EG
 EH
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Kiste, Stahl
 Koffer
@@ -7064,7 +7064,9 @@ NG
 FC
 UC
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
+
+0.631.242.04
 
 Oxhoft
 Päckchen
@@ -7114,7 +7116,6 @@ Stäbe, im Bündel/Bund («Bars, in bundle/bunch/truss»)
 Stäbe, Stangen, im Bündel/Bund («Rods, in bundle/bunch/truss»)
 Stamm
 
-0.631.242.04
 HG
 PA
 IA
@@ -7264,7 +7265,7 @@ YW
 YS
 YT
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -7462,9 +7463,9 @@ Sonstige
 955
 ZZZ
 
-0.631.242.04
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
-Gemeinsame Versandverfahren
+0.631.242.04
 
 8. Codes für Verkehrszweig, Post- und sonstige Sendungen
 A. Einstelliger Code (obligatorisch)
@@ -7649,7 +7650,7 @@ Die Bestimmungsstellen sind in dem Verzeichnis der für das gemeinsame Versandve
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Anhang A3
 
@@ -7877,7 +7878,7 @@ Die MRN wird ausserdem als Strichcode nach dem Muster «Code 128», Schriftzeich
 
 132
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -7978,7 +7979,7 @@ erforderlich.
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Anhang A5
 
@@ -8109,10 +8110,9 @@ anzugeben.
 
 136
 
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
+
 0.631.242.04
-
-Gemeinsame Versandverfahren
-
 Anhang B1
 
 In den Vordrucken für die Ausstellung
@@ -8133,81 +8133,81 @@ anzugeben, wenn eine Gemeinschaftsbestimmung dies vorschreibt.
 Übrige Teilfelder
 Gegebenenfalls unter Verwendung anderer spezifischer Codes der Vertragsparteien
 auszufüllen (die Angabe muss unmittelbar nach dem ersten Teilfeld beginnen).
-Feld 51: Vorgesehene Durchgangszollstellen (und Land)
+Feld 51: Vorgesehene Durchgangszollstellen
 Angabe der Länder
-Der Ländercode ist der ISO-alpha-2Code (ISO 3166).
+Der Ländercode ist der ISO-alpha-2 Code (ISO 3166-1).
 Folgende Codes sind zu verwenden:
-Belgien
-Bulgarien
-Tschechische Republik
-Dänemark
-Deutschland
-Estland
-Griechenland
-Spanien
-Frankreich
-Irland
-Italien
-Zypern
-Lettland
-Litauen
-Ungarn
-Luxemburg
-
+AT
 BE
 BG
-CZ
-DK
-DE
-EE
-GR
-ES
-FR
-IE
-IT
+CH
 CY
-LV
-LT
+CZ
+DE
+DK
+EE
+ES
+FI
+FR
+GB
+GR
+HR
 HU
-LU
+
+Österreich
+Belgien
+Bulgarien
+Schweiz
+Zypern
+Tschechische Republik
+Deutschland
+Dänemark
+Estland
+Spanien
+Finnland
+Frankreich
+Vereinigtes Königreich
+Griechenland
+Kroatien
+Ungarn
 137
 
 0.631.242.04
-Malta
-Niederlande
-Österreich
-Polen
-Portugal
-Rumänien
-Slowenien
-Slowakei
-Finnland
-Schweden
-Vereinigtes Königreich
-Kroatien
-Island
-Norwegen
-Schweiz
-Türkei
-
-Zollordnung im Allgemeinen
-
+IE
+IS
+IT
+LT
+LU
+LV
 MT
 NL
-AT
+NO
 PL
 PT
 RO
+SE
 SI
 SK
-FI
-SE
-GB
-HR
-IS
-NO
-CH
 TR
+
+Zollordnung im Allgemeinen
+
+Irland
+Island
+Italien
+Litauen
+Luxemburg
+Lettland
+Malta
+Niederlande
+Norwegen
+Polen
+Portugal
+Rumänien
+Schweden
+Slowenien
+Slowakei
+Türkei
 
 Feld 53: Bestimmungsstelle (und Land)
 Es sind die für Feld 51 vorgesehenen Codes zu verwenden.
@@ -8216,7 +8216,7 @@ Siehe Anhang B6 Titel III
 
 138
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anhang B2
@@ -8298,7 +8298,7 @@ die Nummern der Container in diesem Feld anzugeben.
 
 140
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -8348,7 +8348,7 @@ Siehe Anhang B6 Titel III
 
 Zollordnung im Allgemeinen
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anhang B3
@@ -8397,7 +8397,7 @@ Im Auftrag
 
 144
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anhang B556
@@ -8508,7 +8508,7 @@ gehört.
 
 146
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -8571,7 +8571,7 @@ In diesem Fall ist der freie Raum hinter der Kurzbezeichnung T durchzustreichen.
 
 148
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -8651,7 +8651,7 @@ auszugehen.
 
 150
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -8731,7 +8731,7 @@ Eigenmasse, ausgedrückt in Kilogramm, der in dem zugehörigen Feld 31 beschrieb
 
 152
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -8813,9 +8813,9 @@ Wurden die Waren auf einen Auflieger verladen und wird während der Beförderung
 die Zugmaschine ohne Behandlung oder Umladung der Waren ausgewechselt, so
 154
 
-0.631.242.04
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
-Gemeinsame Versandverfahren
+0.631.242.04
 
 sind in diesem Feld Kennzeichen und Staatsangehörigkeit der neuen Zugmaschine
 anzugeben. In derartigen Fällen ist ein Sichtvermerk der zuständigen Behörden nicht
@@ -8835,6 +8835,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -8849,7 +8850,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -8862,6 +8862,7 @@ Piiratud kehtivus
 Περιορισμένη ισχύς
 Validez limitada
 Validité limitée
+Valjanost ograničena
 Validità limitata
 Ierobežots derīgums
 Galiojimas apribotas
@@ -8876,7 +8877,6 @@ Obmedzená platnosť
 Voimassa rajoitetusti
 Begränsad giltighet
 Limited validity
-Valjanost ograničena
 Takmarkað gildissvið
 Begrenset gyldighet
 Sınırlı Geçerli
@@ -8891,9 +8891,9 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
-LT
 
 Освободено
 Osvobození
@@ -8903,9 +8903,9 @@ Loobumine
 Απαλλαγή
 Dispensa
 Dispense
+Oslobođeno
 Dispensa
 Derīgs bez paraksta
-Leista neplombuoti
 
 Befreiung – 99201
 
@@ -8915,6 +8915,7 @@ Befreiung – 99201
 
 Sprachenvermerke
 
+LT
 HU
 MT
 NL
@@ -8926,11 +8927,11 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
 
+Leista neplombuoti
 Mentesség
 Tneħħija
 Vrijstelling
@@ -8942,7 +8943,6 @@ Oslobodenie
 Vapautettu
 Befrielse
 Waiver
-Oslobođeno
 Undanþegið
 Fritak
 Vazgeçme
@@ -8955,6 +8955,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -8969,7 +8970,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -8982,6 +8982,7 @@ Alternatiivsed tõendid
 Εναλλακτική απόδειξη
 Prueba alternativa
 Preuve alternative
+Alternativni dokaz
 Prova alternativa
 Alternatīvs pierādījums
 Alternatyvusis įrodymas
@@ -8996,7 +8997,6 @@ Alternatívny dôkaz
 Vaihtoehtoinen todiste
 Alternativt bevis
 Alternative proof
-Alternativni dokaz
 Önnur sönnun
 Alternativt bevis
 Alternatif Kanıt
@@ -9009,9 +9009,7 @@ Codes
 
 Alternativnachweis – 99202
 
-0.631.242.04
-
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Sprachenvermerke
 
@@ -9023,6 +9021,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9035,7 +9034,8 @@ RO
 SL
 SK
 FI
-SV
+
+0.631.242.04
 
 Codes
 
@@ -9060,6 +9060,8 @@ Diferencias: mercancías presentadas en la
 oficina ……… (nombre y país)
 Différences: marchandises présentées au
 bureau …… (nom et pays)
+Razlike: Carinarnica kojoj je roba
+podnesena … (naziv i zemlja)
 Differenze: ufficio al quale sono state
 presentate le merci ……… (nome e
 paese)
@@ -9085,15 +9087,14 @@ Nezrovnalosti: úrad, ktorému bol tovar
 dodaný ……… (názov a krajina)
 Muutos: toimipaikka, jossa tavarat esitetty
 ……… (nimi ja maa)
-Avvikelse: tullkontor där varorna anmäldes ……… (namn och land)
 157
 
 0.631.242.04
 
 Sprachenvermerke
 
+SV
 EN
-HR
 IS
 NO
 TR
@@ -9106,9 +9107,9 @@ EL
 
 ES
 FR
+HR
 IT
 LV
-LT
 
 158
 
@@ -9116,9 +9117,9 @@ Zollordnung im Allgemeinen
 
 Codes
 
+Avvikelse: tullkontor där varorna anmäldes ……… (namn och land)
 Unterschied: office where goods were
 presented ……… (name and country)
-Razlike: Carinarnica kojoj je roba podnesena …… (naziv i zemlja)
 Breying: tollstjóraskrifstofa þar sem
 vörum var framvísað ……… (nafn og
 land)
@@ -9148,20 +9149,19 @@ o imposiciones en virtud del (de la)
 Reglamento/Directiva/Decisión no …
 Sortie de ……… soumise à des restrictions ou à des impositions par le règlement
 ou la directive/décision n° …
+Izlaz iz … podliježe ograničenjima
+ili pristojbama temeljem
+Uredbe/Direktive/Odluke br…
 Uscita dalla ……… soggetta a restrizioni
 o ad imposizioni a norma del(la) regolamento/direttiva/decisione n. …
 Izvešana no ………, piemērojot ierobežojumus vai maksājumus saskaņā ar Regulu/
 Direktīvu/Lēmumu No …,
-Išvežimui iš ……… taikomi apribojimai
-arba mokesčiai, nustatytiReglamentu/
-Direktyva/Sprendimu Nr. …,
 
-0.631.242.04
-
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Sprachenvermerke
 
+LT
 HU
 
 MT
@@ -9175,12 +9175,16 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 
+0.631.242.04
+
 Codes
 
+Išvežimui iš ……… taikomi apribojimai
+arba mokesčiai, nustatytiReglamentu/
+Direktyva/Sprendimu Nr. …,
 A kilépés ……… területéről a … rendelet
 /irányelv/határozat szerinti korlátozás
 vagy teher megfizetésének kötelezettsége
@@ -9211,9 +9215,6 @@ forordning/direktiv/afgørelse nr. …
 Exit from ……… subject to restrictions
 or charges under Regulation/Directive/
 Decision No …
-Izlaz iz …… podliježe ograničenjima ili
-pristojbama temeljem
-Uredbe/Direktive/Odluke br. …
 Útflutningur frá ……… háð takmörkunum eða gjöldum samkvæmt reglugerð/
 fyrirmælum/ákvörðun nr. …
 Udpassage fra ……… undergivet
@@ -9241,7 +9242,6 @@ BG
 
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9259,6 +9259,7 @@ Ettenähtud marsruudist loobutud
 συγκεκριμένης διαδρομής
 Dispensa de itinerario obligatorio
 Dispense d’itinéraire contraignant
+Oslobođeno od propisanog plana puta
 Dispensa dall’itinerario vincolante
 Atļauts novirzīties no noteiktā maršruta
 Leista nenustatyti maršruto
@@ -9274,7 +9275,6 @@ Vapautettu sitovan kuljetusreitin
 noudattamisesta
 Befrielse från bindande färdväg
 Prescribed itinerary waived
-Oslobođeno od propisanog plana puta
 Undanþága frá bindandi flutningsleið
 Fritak for bindende reiserute
 Zorunlu Güzergahtan Vazgeçme
@@ -9287,8 +9287,8 @@ EE
 EL
 ES
 FR
+HR
 IT
-LV
 
 Одобрен изпращач
 Schválený odesílatel
@@ -9298,8 +9298,8 @@ Volitatud kaubasaatja
 Εγκεκριμένος αποστολέας
 Expedidor autorizado
 Expéditeur agréé
+Ovlašteni pošiljatelj
 Speditore autorizzato
-Atzītais nosūtītājs
 
 CS
 DA
@@ -9308,6 +9308,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9326,14 +9327,15 @@ FI
 Zugelassener Versender –
 99206
 
-0.631.242.04
-
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Sprachenvermerke
 
+0.631.242.04
+
 Codes
 
+LV
 LT
 HU
 MT
@@ -9346,11 +9348,11 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
 
+Atzītais nosūtītājs
 Įgaliotas siuntėjas
 Engedélyezett feladó
 Awtorizzat li jibgħat
@@ -9363,7 +9365,6 @@ Schválený odesílatel
 Valtuutettu lähettäjä
 Godkänd avsändare
 Authorised consignor
-Ovlašteni pošiljatelj
 Viðurkenndur sendandi
 Autorisert avsender
 İzinli Gönderici
@@ -9376,6 +9377,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9390,7 +9392,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9404,6 +9405,7 @@ Allkirjanõudest loobutud
 Δεν απαιτείται υπογραφή
 Dispensa de firma
 Dispense de signature
+Oslobođeno potpisa
 Dispensa dalla firma
 Derīgs bez paraksta
 Leista nepasirašyti
@@ -9418,7 +9420,6 @@ Oslobodenie od podpisu
 Vapautettu allekirjoituksesta
 Befrielse från underskrift
 Signature waived
-Oslobođeno potpisa
 Undanþegið undirskrift
 Fritaget for underskrift
 İmzadan Vazgeçme
@@ -9437,6 +9438,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9451,7 +9453,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9479,6 +9480,8 @@ KEELATUD
 ΕΓΓΥΗΣΗ
 GARANTÍA GLOBAL PROHIBIDA
 GARANTIE GLOBALE INTERDITE
+ZABRANJENO ZAJEDNIČKO
+JAMSTVO
 GARANZIA GLOBALE VIETATA
 VISPĀRĒJS GALVOJUMS AIZLIEGTS
 NAUDOTI BENDRĄJĄ GARANTIJĄ
@@ -9500,8 +9503,6 @@ KIELLETTY
 SAMLAD SÄKERHET FÖRBJUDEN
 COMPREHENSIVE GUARANTEE
 PROHIBITED
-ZABRANJENO ZAJEDNIČKO
-JAMSTVO
 ALLSHERJARTRYGGING BÖNNUÐ
 FORBUD MOT BRUK AV
 UNIVERSALGARANTI
@@ -9516,15 +9517,14 @@ UBEGRÆNSET ANVENDELSE
 UNBESCHRÄNKTE VERWENDUNG
 PIIRAMATU KASUTAMINE
 
-0.631.242.04
-
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Sprachenvermerke
 
 ΕL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9539,7 +9539,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9547,6 +9546,7 @@ TR
 ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗ
 UTILIZACIÓN NO LIMITADA
 UTILISATION NON LIMITEE
+NEOGRANIČENA UPORABA
 UTILIZZAZIONE NON LIMITATA
 NEIEROBEŽOTS IZMANTOJUMS
 NEAPRIBOTAS NAUDOJIMAS
@@ -9562,7 +9562,6 @@ NEOBMEDZENÉ POUŽITIE
 KÄYTTÖÄ EI RAJOITETTU
 OBEGRÄNSAD ANVÄNDNING
 UNRESTRICTED USE
-NEOGRANIČENA UPORABA
 ÓTAKMÖRKUÐ NOTKUN
 UBEGRENSET BRUK
 KISITLANMAMIŞ KULLANIM
@@ -9575,6 +9574,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9589,7 +9589,6 @@ SK
 FI
 SV
 EN
-HR
 
 Издаден впоследствие
 Vystaveno dodatečně
@@ -9599,6 +9598,7 @@ Välja antud tagasiulatuvalt
 Εκδοθέν εκ των υστέρων
 Expedido a posteriori
 Délivré a posteriori
+Izdano naknadno
 Rilasciato a posteriori
 Izsniegts retrospektīvi
 Retrospektyvusis išdavimas
@@ -9613,7 +9613,8 @@ Vyhotovené dodatočne
 Annettu jälkikäteen
 Utfärdat i efterhand
 Issued retroactively
-Izdano naknadno
+
+0.631.242.04
 
 Codes
 
@@ -9646,6 +9647,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9660,7 +9662,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9673,6 +9674,7 @@ Erinevad
 διάφορα
 Varios
 Divers
+Razni
 Vari
 Dažādi
 Įvairūs
@@ -9687,7 +9689,6 @@ Rôzni
 Useita
 Flera
 Various
-Razni
 Ýmis
 Diverse
 Çeşitli
@@ -9702,13 +9703,13 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
 HU
 MT
 NL
-PL
 
 Насипно
 Volnĕ loženo
@@ -9718,24 +9719,23 @@ Pakendamata
 χύμα
 A granel
 Vrac
+Rasuto
 Alla rinfusa
 Berams
 Nesupakuota
 Ömlesztett
 Bil-kwantitá
 Los gestort
-Luzem
 
 Unverpackte Waren – 99212
 
 164
 
-0.631.242.04
-
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Sprachenvermerke
 
+PL
 PT
 RO
 SL
@@ -9743,11 +9743,11 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
 
+Luzem
 A granel
 Vrac
 Razsuto
@@ -9755,7 +9755,6 @@ Voľne
 Irtotavaraa
 Bulk
 Bulk
-Rasuto
 Vara í lausu
 Bulk
 Dökme
@@ -9768,6 +9767,7 @@ EE
 EL
 ES
 FR
+HR
 IT
 LV
 LT
@@ -9782,7 +9782,6 @@ SK
 FI
 SV
 EN
-HR
 IS
 NO
 TR
@@ -9795,6 +9794,7 @@ Saatja
 αποστολέας
 Expedidor
 Expéditeur
+Pošiljatelj
 Speditore
 Nosūtītājs
 Siuntėjas
@@ -9809,10 +9809,11 @@ Odosielateľ
 Lähettäjä
 Avsändare
 Consignor
-Pošiljatelj
 Sendandi
 Avsender
 Gönderici
+
+0.631.242.04
 
 Codes
 
@@ -9857,7 +9858,7 @@ des für die Versandanmeldung verwendeten Vordrucks zu vermerken.
 
 166
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anhang B7
@@ -9901,10 +9902,9 @@ Behörde
 
 168
 
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
+
 0.631.242.04
-
-Gemeinsame Versandverfahren
-
 Anhang B9
 
 Sonderstempel zugelassener Versender
@@ -9957,7 +9957,7 @@ Behörde
 
 170
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anhang B11
@@ -9985,15 +9985,13 @@ leistet hiermit bei der Zollstelle der Bürgschaftsleistung ....................
 bis zum Höchstbetrag von .............................................................................................
 selbstschuldnerische Bürgschaft gegenüber der Europäischen Union, (bestehend aus
 dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem
-Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der
-Griechischen Republik, dem Königreich Spanien, der Französischen Republik,
-Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta,
-dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der
-Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen
-Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten
-Königreich Grossbritannien und Nordirland) sowie gegenüber der Republik Kroatien, der Republik Island, dem Königreich Norwegen, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Fürstentum Andorra und der Republik
-San Marino59, für die Beträge, die der Hauptverpflichtete60 ........................................
+Königreich Dänemark, der Bundesrepublik Deutschland, Irland, der Republik Estland, der Griechischen Republik, dem Königreich Spanien, der Französischen Republik, der Republik Kroatien, der Italienischen Republik, der Republik Zypern, der
+Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn,
+der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der
+Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien,
+der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden, dem
+Vereinigten Königreich Grossbritannien und Nordirland) sowie gegenüber der
+Republik Island, dem Königreich Norwegen, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Fürstentum Andorra und der Republik San Marino59, für die Beträge, die der Hauptverpflichtete60 .......................................................
 den genannten Ländern an Zöllen und anderen Abgaben sowohl bezüglich der
 Haupt- und Nebenverbindlichkeiten als auch der Kosten und der Zuschläge für die
 nachstehend bezeichneten Waren, die in das gemeinschaftliche/gemeinsame Versandverfahren bei der Abgangsstelle ............................................................................
@@ -10017,7 +10015,7 @@ Gebiet nicht berührt wird, ist zu streichen. Bezugnahmen auf das Fürstentum An
 oder die Republik San Marino gelten nur für Beförderungen im gemeinschaftlichen Versandverfahren.
 Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des Hauptverpflichteten.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -10104,7 +10102,7 @@ Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Für
 Worten anzugeben hat.
 Von der Abgangsstelle auszufüllen.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anhang C2
@@ -10118,19 +10116,16 @@ mit Wohnsitz (Sitz) in65 .......................................................
 leistet hiermit bei der Zollstelle der Bürgschaftsleistung .............................................
 selbstschuldnerische Bürgschaft gegenüber der Europäischen Union, bestehend aus
 dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem
-Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der
-Griechischen Republik, dem Königreich Spanien, der Französischen Republik,
-Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta,
-dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der
-Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen
-Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten
-Königreich Grossbritannien und Nordirland) sowie gegenüber der Republik Kroatien, der Republik Island, dem Königreich Norwegen, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Fürstentum Andorra und der Republik San
-Marino66 für die Beträge, die der Hauptverpflichtete den genannten Ländern an
-Zöllen und anderen Abgaben für die in das gemeinschaftliche/gemeinsame Versandverfahren überführten Waren sowohl bezüglich der Haupt- und Nebenverbindlichkeiten als auch der Kosten und der Zuschläge – mit Ausnahme von Geldstrafen oder
-Bussgeldern – schuldet oder schulden wird, für die der (die) Unterzeichnete durch
-Ausstellung von Sicherheitstiteln eine Bürgschaft bis zu einem Höchstbetrag von
-7000 EUR je Sicherheitstitel übernommen hat.
+Königreich Dänemark, der Bundesrepublik Deutschland, Irland, der Republik Estland, der Griechischen Republik, dem Königreich Spanien, der Französischen Republik, der Republik Kroatien, der Italienischen Republik, der Republik Zypern, der
+Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn,
+der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der
+Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien,
+der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden, dem
+Vereinigten Königreich Grossbritannien und Nordirland) sowie gegenüber der
+Republik Island, dem Königreich Norwegen, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Fürstentum Andorra und der Republik San Marino66 für die Beträge, die der Hauptverpflichtete den genannten Ländern an Zöllen
+und anderen Abgaben für die in das gemeinschaftliche/gemeinsame Versandverfahren überführten Waren sowohl bezüglich der Haupt- und Nebenverbindlichkeiten als
+auch der Kosten und der Zuschläge – mit Ausnahme von Geldstrafen oder Bussgeldern – schuldet oder schulden wird, für die der (die) Unterzeichnete durch Ausstellung von Sicherheitstiteln eine Bürgschaft bis zu einem Höchstbetrag von 7000 EUR
+je Sicherheitstitel übernommen hat.
 2. Der (die) Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen
 nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der in
 Absatz 1 genannten Staaten die geforderten Beträge bis zu dem angeführten Höchstbetrag von 7000 EUR je Sicherheitstitel ohne Aufschub zu zahlen, sofern er (sie)
@@ -10211,7 +10206,7 @@ Für Rechtsstreitigkeiten aus dieser Bürgschaft sind die Gerichte zuständig, i
 Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Für die
 Übernahme der Bürgschaft».
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -10248,18 +10243,20 @@ und in dem als Hauptverpflichteter ………………………………………
 
 …………………………………………
 (Unterschrift des Hauptverpflichteten (1)
-(1) Unterschrift freibleibend
-
-178
 
 ……………………………………..
 (Unterschrift und Stempel des Ausstellers)
 
-0.631.242.04
-
-Gemeinsame Versandverfahren
+(1) Unterschrift freibleibend
 
 (Rückseite)
+
+178
+
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
+
+0.631.242.04
+
 Von der Abgangsstelle auszufüllen
 Versandverfahren, durchgeführt mit Versandanmeldung T1, T2, T2F (1)
 eingetragen am…………………… unter der Nr. ……………………………..
@@ -10291,13 +10288,12 @@ leistet hiermit bei der Zollstelle der Bürgschaftsleistung ....................
 bis zum Höchstbetrag von .............................................................................................
 der 100 %/50 %/30 %71 des Referenzbetrags entspricht, selbstschuldnerische Bürgschaft gegenüber der Europäischen Union, bestehend aus dem Königreich Belgien,
 der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark,
-der Bundesrepublik Deutschland, der Republik Estland, der Griechischen Republik,
-dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen
-Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem
-Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der
-Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen
-Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der
-Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland sowie gegenüber der Republik Kroatien, der Republik
+der Bundesrepublik Deutschland, Irland, der Republik Estland, der Griechischen
+Republik, dem Königreich Spanien, der Französischen Republik, der Republik
+Kroatien, der Italienischen Republik, der Republik Zypern, der Republik Lettland,
+der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik
+Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik
+Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland sowie gegenüber der Republik
 Island, dem Königreich Norwegen, der Schweizerischen Eidgenossenschaft, der
 Republik Türkei, dem Fürstentum Andorra und der Republik San Marino72(4) für
 alle Beträge, die der Hauptverpflichtete73 ....................................................................
@@ -10324,7 +10320,7 @@ Gebiet nicht berührt wird, ist zu streichen. Bezugnahmen auf das Fürstentum An
 oder die Republik San Marino gelten nur für Beförderungen im gemeinschaftlichen Versandverfahren.
 Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des Hauptverpflichteten.
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -10409,11 +10405,11 @@ Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Für
 Übernahme der Bürgschaft in Höhe von ……………», wobei er den Betrag in Worten
 anzugeben hat.
 
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
+
 0.631.242.04
-
-Gemeinsame Versandverfahren
-
 Anhang C5
+
 TC31 – Bürgschaftsbescheinigung
 (Vorderseite)
 1. Gültig bis einschließlich
@@ -10445,7 +10441,7 @@ in Buchstaben
 7. Die Stelle der Bürgschaftsleistung bescheinigt, dass der oben genannte Hauptverpflichtete eine Gesamtbürgschaft geleistet
 hat, die für gemeinschaftliche/gemeinsame Versandverfahren in den nachstehenden Zollgebieten gültig ist, deren Namen
 nicht gestrichen sind:
-EUROPÄISCHE GEMEINSCHAFT, KROATIEN, ISLAND, NORWEGEN, SCHWEIZ, TÜRKEI, ANDORRA(*),
+EUROPÄISCHE GEMEINSCHAFT, ISLAND, NORWEGEN, SCHWEIZ, TÜRKEI, ANDORRA(*),
 SAN-MARINO(*)
 8. Besondere Vermerke
 
@@ -10493,11 +10489,11 @@ Stellung innerhalb der Firma anzugeben.
 
 184
 
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
+
 0.631.242.04
-
-Gemeinsame Versandverfahren
-
 Anhang C6
+
 TC 33 – Bescheinigung über die Befreiung von der Sicherheitsleistung
 (Vorderseite)
 1. Gültig bis einschließlich
@@ -10526,7 +10522,7 @@ Währungscode:
 6. Die Stelle der Bürgschaftsleistung bescheinigt, dass dem oben genannten Hauptverpflichteten
 für die von ihm durchgeführten gemeinschaftlichen/gemeinsamen Versandverfahren in den nachstehenden
 Zollgebieten, deren Namen nicht gestrichen sind, eine Befreiung von der Sicherheitsleistung bewilligt wurde:
-EUROPÄISCHE GEMEINSCHAFT, KROATIEN, ISLAND, NORWEGEN, SCHWEIZ, TÜRKEI, ANDORRA(*),
+EUROPÄISCHE GEMEINSCHAFT, ISLAND, NORWEGEN, SCHWEIZ, TÜRKEI, ANDORRA(*),
 SAN-MARINO(*)
 7. Besondere Vermerke
 
@@ -10569,7 +10565,7 @@ Vornamen und seine Stellung innerhalb der Firma anzugeben.
 11. Unterschrift des
 Hauptverpflichteten (1)
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anhang C7
@@ -10649,7 +10645,7 @@ Die entsprechenden Anweisungen und Vermerke sind in Anhang IV Nummer 4 der Anlag
 
 188
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 Anlage IV76
@@ -10741,7 +10737,7 @@ mit deren Vollstreckung zusammenhängenden und von dem Land, in dem die ersuchen
 2. Das Ersuchen um Zustellung enthält den Namen und die Anschrift des Empfängers, Angaben über die Art und den Gegenstand der zuzustellenden Verfügung oder
 190
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -10823,7 +10819,7 @@ Die ersuchte Behörde teilt der ersuchenden Behörde unverzüglich die Massnahme
 mit, die sie im Hinblick auf den Antrag auf Vollstreckung veranlasst hat.
 192
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -10912,7 +10908,7 @@ den mit den Rechtsstreitigkeiten über die Vollstreckung der Forderungen befasst
 
 194
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -10987,7 +10983,7 @@ nach dessen Eingang.
 
 196
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -11064,7 +11060,7 @@ ersuchende Behörde ihren Sitz hat, für die Erfüllung der Forderung haftet.
 
 198
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -11139,7 +11135,7 @@ bezeichneten Umrechnungskurses aus der Umrechnung des vollstreckten Betrages in
 der Währung des Landes ergibt, in dem die ersuchte Behörde ihren Sitz hat.
 200
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 0.631.242.04
 
@@ -11230,18 +11226,18 @@ Nichtzutreffendes streichen
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
-
-Übereinkommen vom 20. Mai 1987
-über ein gemeinsames Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Anhang III zu Anlage IV
 (Art. 5 der Anlage IV)
 (Vorderseite)
 
+Übereinkommen vom 20. Mai 1987
+über ein gemeinsames Versandverfahren
 (Name und Anschrift der ersuchenden
 Behörde, Telefonnummer, Telex,
 Bankverbindungen usw.)
+
 (Ort und Absendedatum des Ersuchens)
 (Gesch.-Z. der ersuchenden Behörde)
 
@@ -11339,7 +11335,7 @@ Nichtzutreffendes streichen
 
 0.631.242.04
 
-Gemeinsame Versandverfahren
+Gemeinsame Versandverfahren. Abk. der EFTA-Länder mit der EWG
 
 Anhang IV zu Anlage IV
 (Art. 6 bis 13 der Anlage IV)
