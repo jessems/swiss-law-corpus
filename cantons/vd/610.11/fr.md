@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "610.11"
 title: "LOI sur les finances"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/98743/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/98753/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19329"
 format: "pdf"
 ---
 
-Adopté le 20.09.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2008 (en vigueur)
+Adopté le 20.09.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2014 (en vigueur)
 
 LOI
 sur les finances
@@ -211,14 +211,21 @@ Art. 13
 Compétences particulières
 1
 Le Conseil d'Etat décide :
-a. de l'acquisition et de l'aliénation d'éléments du patrimoine financier et administratif dont la valeur vénale est
-égale ou inférieure à un million de francs, sous réserve de l'article 10, lettre b; lorsque cette valeur est inférieure
-ou égale à 200'000 francs, le Conseil d'Etat peut déléguer sa compétence à un chef de département;
-b. des dépassements du montant total du budget d'investissement dans les limites fixées à l'article 36, alinéa 5;
-c. de l'enregistrement dans le compte de pertes et profits des opérations portant sur un montant supérieur à
-100'000 francs. Il en informe la Commission des finances lors de la présentation des comptes de l'Etat;
-d. de la création de fonds;
-e. de l'acquisition et de l'aliénation de participations de l'Etat à des personnes morales relevant de ses compétences
+a.
+
+b.
+c.
+d.
+e.
+
+de l'acquisition et de l'aliénation d'éléments du patrimoine financier et administratif dont la valeur vénale est
+égale ou inférieure à un million de francs, sous réserve de l'article 10, lettre b ; lorsque cette valeur est
+inférieure ou égale à 200'000 francs, le Conseil d'Etat peut déléguer sa compétence à un chef de département ;
+des dépassements du montant total du budget d'investissement dans les limites fixées à l'article 36, alinéa 5 ;
+de l'enregistrement dans le compte de pertes et profits des opérations portant sur un montant supérieur
+à 100'000 francs. Il en informe la Commission des finances lors de la présentation des comptes de l'Etat ;
+de la création de fonds ;
+de l'acquisition et de l'aliénation de participations de l'Etat à des personnes morales relevant de ses compétences
 en vertu de la loi sur les participations.
 
 SECTION III
@@ -241,34 +248,46 @@ Le département en charge des finances gère les finances de l'Etat.
 2
 
 Il a notamment la compétence :
-a. de préparer le projet de planification financière;
-b. de préparer, en collaboration avec les autres départements et le Tribunal cantonal, l'avant-projet de budget à
-l'intention du Conseil d'Etat;
-c. d'informer périodiquement le Conseil d'Etat, par le suivi du budget, de la consommation du budget de
-fonctionnement et du budget d'investissement;
-d. d'enregistrer les opérations du compte de pertes et profits;
-e. de consolider les comptes et d'établir les comptes de l'Etat;
-f. de placer les liquidités disponibles, sous réserve de l'article 10, lettre b, et de gérer la trésorerie;
-g. de contracter les nouveaux emprunts à concurrence du montant limite fixé par le Grand Conseil;
-h. d'informer périodiquement la Commission des finances de l'état des emprunts à court et à long terme;
-i. d'évaluer les risques financiers;
-j. de préaviser les projets ayant une incidence financière;
-k. d'édicter des directives en matière de gestion financière, qu'il soumet au Conseil d'Etat pour ratification.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
 
 3
+4
+
+de préparer le projet de planification financière ;
+de préparer, en collaboration avec les autres départements et le Tribunal cantonal, l'avant-projet de budget à
+l'intention du Conseil d'Etat ;
+d'informer périodiquement le Conseil d'Etat, par le suivi du budget, de la consommation du budget de
+fonctionnement et du budget d'investissement ;
+d'enregistrer les opérations du compte de pertes et profits ;
+de consolider les comptes et d'établir les comptes de l'Etat ;
+de placer les liquidités disponibles, sous réserve de l'article 10, lettre b, et de gérer la trésorerie ;
+de contracter les nouveaux emprunts à concurrence du montant limite fixé par le Grand Conseil ;
+d'informer périodiquement la Commission des finances de l'état des emprunts à court et à long terme ;
+d'évaluer les risques financiers ;
+de préaviser les projets ayant une incidence financière ;
+d'édicter des directives en matière de gestion financière, qu'il soumet au Conseil d'Etat pour ratification.
 
 Il peut déléguer ces compétences au service en charge des finances.
-
-4
 
 Il peut prescrire des normes comptables et de présentation des comptes aux entités auxquelles l'Etat fournit une aide
 financière, a confié l'exécution de tâches publiques ou en faveur desquelles il a constitué des cautionnements ou d'autres
 garanties. Il soumet ces normes au Conseil d'Etat pour ratification.
 
 610.11
-SECTION IV
 
 L.finances
+
+SECTION IV
 
 SERVICES DE L'ADMINISTRATION, TRIBUNAUX ET AUTRES OFFICES JUDICIAIRES DÉPENDANT DU
 TRIBUNAL CANTONAL
@@ -277,19 +296,29 @@ Art. 16
 Services de l'administration et offices judiciaires
 1
 Les services de l'administration sont responsables :
-a. d'établir leurs comptes et leurs inventaires;
-b. d'établir leur projet de budget de fonctionnement et d'investissement;
-c. de s'assurer qu'ils disposent d'un crédit d'un montant suffisant avant d'engager une charge de fonctionnement ou
-une dépense d'investissement;
-d. de faire un usage économe et efficace des crédits mis à leur disposition;
-e. de mettre en place un système de contrôle interne;
-f. d'établir un suivi régulier de l'exploitation du budget de fonctionnement et du budget d'investissement et d'en
-informer leur département;
-g. de tenir à la disposition du département en charge des finances tous les documents nécessaires à la gestion
-financière;
-h. de gérer les fonds qui leur sont attribués conformément à l'article 48;
-i. d'établir des comparaisons intercantonales.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
 2
+
+d'établir leurs comptes et leurs inventaires ;
+d'établir leur projet de budget de fonctionnement et d'investissement ;
+de s'assurer qu'ils disposent d'un crédit d'un montant suffisant avant d'engager une charge de fonctionnement ou
+une dépense d'investissement ;
+de faire un usage économe et efficace des crédits mis à leur disposition ;
+de mettre en place un système de contrôle interne ;
+d'établir un suivi régulier de l'exploitation du budget de fonctionnement et du budget d'investissement et d'en
+informer leur département ;
+de tenir à la disposition du département en charge des finances tous les documents nécessaires à la gestion
+financière ;
+de gérer les fonds qui leur sont attribués conformément à l'article 48 ;
+d'établir des comparaisons intercantonales.
 
 Le Tribunal cantonal règle l'attribution aux offices judiciaires des compétences énumérées à l'alinéa premier.
 
@@ -651,31 +680,40 @@ Chapitre VI
 Les comptes de l'Etat
 
 Art. 39
-Présentation et examen
+Présentation et examen3
 1
 Le Conseil d'Etat arrête chaque année le résultat des comptes de l'Etat.
 2
-3
 
 Il présente les comptes de l'Etat au Grand Conseil pour approbation. Ces comptes sont rendus publics.
 
-Le Contrôle cantonal des finances vérifie les comptes de l'Etat et formule, à l'attention du Grand Conseil, une
-recommandation d'approbation, avec ou sans réserve, ou de renvoi au Conseil d'Etat.
+3
 
-610.11
-
-L.finances
+…
 
 Art. 40
 Structure
 1
 Les comptes de l'Etat se composent :
-a. du compte de fonctionnement;
-b. du compte de pertes et profits;
-c. du compte de résultat;
-d. du compte d'investissement;
-e. du bilan;
-f. des annexes aux comptes de l'Etat.
+a.
+b.
+c.
+d.
+e.
+
+du compte de fonctionnement ;
+du compte de pertes et profits ;
+du compte de résultat ;
+du compte d'investissement ;
+du bilan ;
+
+610.11
+f.
+
+L.finances
+
+des annexes aux comptes de l'Etat.
+
 Art. 41
 Compte de fonctionnement
 1
@@ -764,13 +802,9 @@ a. les fonds hors bilan;
 b. les cautions et les autres garanties;
 c. les constitutions de gage en faveur de tiers.
 
-Gestion financière en général
-
 3
 
-610.11
-
-Pour le surplus, le contenu de l'annexe est décrit par le règlement d'application A.
+Pour le surplus, le contenu de l'annexe est décrit par le règlement d'application.
 
 Art. 50
 Principes de tenue des comptes
@@ -780,6 +814,11 @@ Les comptes sont régulièrement tenus à jour conformément aux principes compt
 
 Ils sont ventilés par rubrique et service, respectivement office judiciaire, et sont clôturés au moins une fois par année
 civile.
+
+Gestion financière en général
+
+610.11
+
 Art. 51
 Principes d'évaluation
 1
@@ -834,152 +873,9 @@ deuxième année qui suit celle de leur adoption.
 
 Les prêts et participations sont amortis lorsque leur valeur économique est inférieure à leur prix de revient.
 
-Chapitre VII
+Chapitre VII 3
 
-Contrôle des finances
-
-Art. 55
-Mission 1
-1
-Le Contrôle cantonal des finances assure l'audit interne et l'audit des comptes de l'Etat, de même que les contrôles
-comptables et financiers des entités soumises à son champ de contrôle.
-2
-
-Le Contrôle cantonal des finances, en tant qu'organe spécialisé de la surveillance financière, est prioritairement à
-disposition du Conseil d'Etat pour les contrôles usuels et les mandats spéciaux.
-3
-
-Il est également à disposition des Commissions des finances, de gestion et du système d'information pour des mandats
-spéciaux. Le Grand Conseil alloue au Contrôle cantonal des finances les moyens nécessaires à l'exécution de ces mandats.
-4
-
-Le Contrôle cantonal des finances exerce son activité de manière autonome et indépendante, dans le respect des principes
-énoncés dans la présente loi et selon les principes généralement admis en matière d'audit.
-Art. 55a
-Principes de contrôle 1
-1
-Le Contrôle cantonal des finances exerce ses attributions en s'assurant du respect des principes de la légalité, de la
-régularité comptable et de l'efficacité.
-Art. 56
-Organisation administrative 1
-1
-Le Contrôle cantonal des finances est dirigé par un spécialiste de la révision. L'engagement ou la résiliation du contrat de
-celui-ci sont de la compétence du Conseil d'Etat après consultation des bureaux des Commissions des finances et de
-gestion.
-2
-
-Le Contrôle cantonal des finances est administrativement rattaché au Département présidentiel.
-
-3
-
-Le Conseil d'Etat arrête son règlement d'organisation.
-
-610.11
-
-L.finances
-
-4
-
-Les comptes et la gestion du Contrôle cantonal des finances sont contrôlés chaque année par un auditeur agréé externe
-désigné par le Conseil d'Etat.
-5
-
-L'auditeur agréé est mandaté pour une durée de deux ans. Son mandat est renouvelable deux fois.
-
-Art. 57
-Organisation du travail 1
-1
-Le Contrôle cantonal des finances élabore pour chaque exercice son programme de travail qu'il transmet au Conseil d'Etat,
-à la Commission des finances, à la Commission de gestion et à la Cour des comptes.
-2
-
-Deux fois par an au moins, la direction du Contrôle cantonal des finances se réunit avec les membres de la Cour des
-comptes, afin de coordonner leurs travaux respectifs.
-3
-
-Le Contrôle cantonal des finances peut s'adjoindre, dans le cadre de son budget, des spécialistes lorsqu'un mandat de
-contrôle nécessite des connaissances particulières ou que ses effectifs en personnel sont temporairement insuffisants.
-Art. 58
-Champ de contrôle 1
-1
-Sont soumises à la surveillance du Contrôle cantonal des finances :
-a. la comptabilité générale de l'Etat ;
-b. la comptabilité des départements et du Tribunal cantonal, ainsi que des services, établissements, offices et
-greffes qui en dépendent;
-c. les institutions, associations, fondations, sociétés et autres entités dépendant de l'Etat.
-2
-
-Le Contrôle cantonal des finances peut contrôler les corporations, établissements, associations, fondations, sociétés et
-autres entités auxquels le canton confie l'exécution d'une tâche publique, fournit des subventions, des aides financières ou
-des indemnités ou pour lesquels il constitue des cautionnements ou des garanties.
-Art. 59
-Attributions 1
-1
-Le Contrôle cantonal des finances est notamment compétent pour :
-a. la vérification annuelle des comptes et du bilan de l'Etat;
-b. l'audit interne de l'Etat;
-c. la vérification de la trésorerie;
-d. le contrôle des livres tenus par les services, établissements, offices et greffes;
-e. le contrôle des valeurs du patrimoine et des inventaires;
-f. la certification du système de contrôle interne de l'Etat;
-g. l'examen des applications informatiques du système comptable dans l'optique des besoins de la révision;
-h. la participation à l'élaboration de prescriptions sur les services de caisse, la tenue des inventaires, le contrôle, la
-révision et la comptabilité.
-2
-
-Le Contrôle cantonal des finances ne doit pas être chargé de tâches d'exécution.
-
-Art. 60
-Obligation de renseigner et de collaborer
-1
-Les membres du Contrôle cantonal des finances disposent de tout pouvoir d'investigation. Les organes soumis à la
-surveillance du Contrôle cantonal des finances sont tenus de donner aux membres de celui-ci tous renseignements, toutes
-pièces ainsi que d'autoriser tout accès à leur système informatique dans la mesure où cela est utile à l'exécution de leur
-tâche. Dans ce cadre, le secret de fonction ne peut leur être opposé.
-2
-
-La Chancellerie d'Etat remet au Contrôle cantonal des finances toutes les décisions du Grand Conseil et du Conseil d'Etat
-qui ont trait à la gestion financière de l'Etat. Les départements et le Tribunal cantonal lui communiquent les instructions
-édictées en vertu de ces décisions.
-Art. 61
-Rapports de contrôle 1
-1
-Le Contrôle cantonal des finances établit un rapport sur chaque contrôle qu'il effectue.
-2
-
-Le Contrôle cantonal des finances met en consultation son projet de rapport au département concerné. Il lui fixe un délai
-pour répondre à la consultation. Les organismes visés par l'article 58, alinéa 2 sont directement contactés. Les remarques
-effectuées par le département dans le cadre de la consultation, respectivement par les organismes précités, figurent dans le
-rapport.
-3
-
-Le Contrôle cantonal des finances consigne le résultat de ses examens par écrit et transmet ses rapports finals directement
-au président du Conseil d'Etat, au chef du département en charge des finances, au chef du département concerné, aux
-présidents de la Commission des finances, de la Commission de gestion et de la Commission du système d'information du
-Grand Conseil et à la Cour des comptes.
-
-Gestion financière en général
-
-610.11
-
-4
-
-Le Contrôle cantonal des finances fixe un délai pour répondre aux observations formulées ainsi qu'aux propositions
-émises par lui.
-5
-
-Lorsque le cas n'est pas réglé dans le délai fixé par le Contrôle cantonal des finances conformément à l'alinéa 4 ci-dessus,
-celui-ci le soumet, accompagné d'une proposition de mesure, au Conseil d'Etat qui décide définitivement et prend les
-dispositions nécessaires.
-6
-
-Si le Contrôle cantonal des finances découvre ou soupçonne une irrégularité à caractère pénal, il avise immédiatement le
-Conseil d'Etat, afin que toutes mesures utiles soient prises.
-Art. 62
-Rapport d'activité
-1
-Le Contrôle cantonal des finances établit, chaque année, à l'intention du Grand Conseil et du Conseil d'Etat, un rapport
-d'activité.
+…
 
 Chapitre VIII
 
@@ -1002,7 +898,7 @@ lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date
 Entrée en vigueur : 01.01.2006
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2014
 
 Tableau des modifications ( LFin )
 
@@ -1158,14 +1054,21 @@ ev le 01.07.2013
 bloc le 12.03.2013
 Actes liés
 Art.
-39
+C7
 
 Alinéa(s)
+
+39
+
 3
 
 En vigueur le
 
 Etat
+Abrogation
+
+historique
+
 Abrogation
 
 historique
@@ -1224,42 +1127,224 @@ Abrogation
 
 historique
 
+610.11-04
+
+modif. en
+
+(RA/FAO 18.12.2012)
+
+ev le 01.01.2014
+
+(RA/FAO 17.12.2013)
+
+bloc le 11.12.2013
+Actes liés
+Art.
+4
+
+Alinéa(s)
+1i
+
+4
+
+Etat
+Modification
+
+historique
+
+1k
+
+Introduction
+
+historique
+
+13
+
+1 c,d
+
+Modification
+
+historique
+
+15
+
+1,2 d
+
+Modification
+
+historique
+
+16
+
+1h
+
+Modification
+
+historique
+
+40
+
+1 a-d,f
+
+Modification
+
+historique
+
+40
+
+1g
+
+Introduction
+
+historique
+
+41
+
+t,1,3
+
+Modification
+
+historique
+
+41
+
+4
+
+Introduction
+
+historique
+
+42
+
+t,1
+
+Modification
+
+historique
+
+42
+
+1 a,b
+
+Abrogation
+
+historique
+
+43
+
+1
+
+Modification
+
+historique
+
+46
+
+1
+
+Modification
+
+historique
+
+47
+
+1
+
+Modification
+
+historique
+
+48
+
+t,1,3
+
+Modification
+
+historique
+
+48
+
+4
+
+Introduction
+
+historique
+
+49
+
+t,1,2
+
+Modification
+
+historique
+
+49
+
+3
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
+49a
+
+En vigueur le
+
+52
+
+1
+
+Modification
+
+historique
+
+54
+
+3
+
+Modification
+
+historique
+
 Tableau des commentaires (LFin)
 
 610.11
-
-en vigueur
-
 lien vers acte en vigueur
 
 Loi sur les finances (LFin)
 du 20.09.2005
 
 Préambule
-Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
+Comm. A :
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
+Comm. A :
 
 Art. 18
 
-lien vers article
-
-Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
-
-Art. 49
+Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 lien vers article
 
-Comm. A : Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des condamnés
-placés dans un établissement de détention avant jugement et les régimes de détention
-applicables ( RSV 340.02.5)
+Comm. A :
 
 Art. 63
 
+Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
+
+Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
+
 lien vers article
 
-Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
+Comm. A :
+
+Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
+
+en vigueur
