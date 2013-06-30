@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20120701-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,15 @@ Traduzione1
 
 Accordo internazionale sui cereali
 del 1995
-(Stato 1° luglio 2012)
+(Stato 1° luglio 2013)
 
 Preambolo
 I firmatari del presente Accordo,
-considerando che l’Accordo internazionale sul grano del 19492 è stato riveduto, rinnovato o prorogato più volte, per approdare alla conclusione dell’Accordo internazionale sul grano del 19863,
+considerando che l’Accordo internazionale sul grano del 19492 è stato riveduto, rinnovato o prorogato più volte, per approdare alla conclusione dell’Accordo internazionale sul grano del 19863;
 considerando che le disposizioni dell’Accordo internazionale sul grano del 1986,
 costituito, da un lato, dalla Convenzione sul commercio del grano del 19864 e,
 dall’altro, dalla Convenzione sull’aiuto alimentare del 19865, quali sono state prorogate, scadranno il 30 giugno 1995 e che è auspicabile concludere un accordo per un
-nuovo periodo,
+nuovo periodo;
 hanno convenuto che l’Accordo internazionale sul grano del 1986 sarà attualizzato
 e ridenominato Accordo internazionale sui cereali del 1995, comprendente due
 strumenti giuridici distinti:
@@ -352,16 +352,15 @@ per i cereali e i membri sono tenuti a comunicare al Consiglio tutte le informaz
 passaggio o trasbordo portuale in un Paese diverso da quello di cui il cereale è originario, i membri forniscono, per quanto è possibile, informazioni che consentano di
 registrare la spedizione quale spedizione dal Paese di origine verso il Paese di destinazione finale. In caso di rivendita, le disposizioni del presente paragrafo si applicano soltanto se il cereale ha lasciato il Paese di origine durante l’annata agricola in
 questione.
-
+5. Il Consiglio emana un regolamento concernente le notifiche e le registrazioni di
+cui al presente articolo. Detto regolamento determina la frequenza e le modalità in
+base alle quali tali notifiche devono essere effettuate e definisce gli obblighi dei
 6
 
 Acc. internazionale sui cereali
 
 0.916.111.311
 
-5. Il Consiglio emana un regolamento concernente le notifiche e le registrazioni di
-cui al presente articolo. Detto regolamento determina la frequenza e le modalità in
-base alle quali tali notifiche devono essere effettuate e definisce gli obblighi dei
 membri a tale riguardo. Il Consiglio adotta inoltre la procedura di modifica dei
 registri e degli estratti di cui assicura la tenuta, nonché le modalità di composizione
 di qualsiasi controversia che possa sorgere in materia. Quando uno qualsiasi dei
@@ -400,6 +399,9 @@ Poteri e funzioni del Consiglio
 1. Il Consiglio stabilisce il proprio regolamento interno.
 2. Il Consiglio tiene i registri previsti dalle disposizioni della presente Convenzione
 e può tenere tutti gli altri registri che ritenga opportuni.
+3. Per poter assolvere le proprie funzioni in virtù della presente Convenzione, il
+Consiglio può chiedere le statistiche e le informazioni di cui necessita e i membri si
+impegnano a fornirgliele, con riserva delle disposizioni dell’articolo 7 paragrafo 2.
 
 7
 
@@ -407,9 +409,6 @@ e può tenere tutti gli altri registri che ritenga opportuni.
 
 Produzione, importazione, esportazione e smercio
 
-3. Per poter assolvere le proprie funzioni in virtù della presente Convenzione, il
-Consiglio può chiedere le statistiche e le informazioni di cui necessita e i membri si
-impegnano a fornirgliele, con riserva delle disposizioni dell’articolo 7 paragrafo 2.
 4. Il Consiglio può, con votazione speciale, delegare ad uno qualsiasi dei propri
 comitati o al direttore esecutivo l’esercizio di poteri o funzioni diversi dai poteri e
 dalle funzioni seguenti:
@@ -475,6 +474,9 @@ previsione
 1. Ai fini dell’entrata in vigore della presente Convenzione, i calcoli da effettuare in
 virtù dell’articolo 28 paragrafo 1 sono basati sui voti censiti nella sezione A
 dell’allegato.
+2. Ai fini della determinazione delle quote conformemente all’articolo 21, i voti dei
+membri sono basati su quelli indicati nell’allegato, con riserva delle disposizioni del
+presente articolo e delle modalità connesse del regolamento interno.
 7
 
 8
@@ -485,9 +487,6 @@ Acc. internazionale sui cereali
 
 0.916.111.311
 
-2. Ai fini della determinazione delle quote conformemente all’articolo 21, i voti dei
-membri sono basati su quelli indicati nell’allegato, con riserva delle disposizioni del
-presente articolo e delle modalità connesse del regolamento interno.
 3. Ogniqualvolta la presente Convenzione è prorogata in virtù dell’articolo 33 paragrafo 2, il Consiglio riesamina e adegua il numero dei voti dei membri conformemente al presente articolo. Questi adeguamenti intendono fare in modo che la ripartizione dei voti rifletta più fedelmente la struttura degli scambi di cereali del
 momento e sono effettuati secondo i metodi stipulati nel regolamento interno.
 4. Se il Consiglio decide che la struttura degli scambi mondiali di cereali ha subito
@@ -518,13 +517,15 @@ membro importatore. Non esistono frazioni di voti.
 4. Dopo un periodo di 3 anni a decorrere dall’entrata in vigore della presente Convenzione, il Consiglio riesamina l’elenco dei membri esportatori e l’elenco dei membri importatori, tenendo conto dell’evoluzione della struttura dei loro scambi di
 cereali. A tale riesame si procede ogniqualvolta la Convenzione viene prorogata in
 virtù dell’articolo 33 paragrafo 2.
+5. Qualora un membro ne faccia richiesta, il Consiglio può, all’inizio di ogni esercizio, decidere con votazione speciale di trasferire tale membro dall’elenco dei mem-
+
 9
 
 0.916.111.311
 
 Produzione, importazione, esportazione e smercio
 
-5. Qualora un membro ne faccia richiesta, il Consiglio può, all’inizio di ogni esercizio, decidere con votazione speciale di trasferire tale membro dall’elenco dei membri esportatori all’elenco dei membri importatori o dall’elenco dei membri importatori all’elenco dei membri esportatori, secondo il caso.
+bri esportatori all’elenco dei membri importatori o dall’elenco dei membri importatori all’elenco dei membri esportatori, secondo il caso.
 6. Il Consiglio riesamina la ripartizione dei voti dei membri esportatori e quella dei
 membri importatori ogniqualvolta l’elenco dei membri esportatori e l’elenco dei
 membri importatori sono modificati in virtù delle disposizioni del paragrafo 4 o del
@@ -890,9 +891,10 @@ poteri e esercita le funzioni necessarie a tale scopo.
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2009 dalla Dec. del Consiglio
 internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2011 dalla
-Dec. del Consiglio internazionale dei cereali dell'8 giu. 2009 (RU 2009 5385) e fino al
-30 giu. 2013 dalla Dec. del il Consiglio internazionale dei cereali del 6 giu. 2011 (RU
-2011 3313).
+Dec. del Consiglio internazionale dei cereali dell'8 giu. 2009 (RU 2009 5385), fino al
+30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali del 6 giu. 2011 (RU 2011
+3313) e fino al 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali dei 10/11
+giu. 2013 (RU 2013 2313).
 
 17
 
@@ -1151,7 +1153,7 @@ Convenzione sull’aiuto alimentare del 199910
 10
 
 RU 2002 4110. Durante la centoseiesima sessione del Comitato dell’aiuto alimentare,
-tenutasi a Londra l’11 giug. 2012, gli Stati Parte hanno constatato che la Conv.
+tenutasi a Londra l’11 giu. 2012, gli Stati Parte hanno constatato che la Conv.
 sull’aiuto alimentare scade il 30 giu. 2012 e hanno convenuto di non prorogarla
 (vedi RU 2012 7485). Pertanto essa ha cessato di essere in vigore il 30 giu. 2012.
 La Conv. sull’assistenza alimentare del 25 apr. 2012, entra in vigore il 1° gen. 2013

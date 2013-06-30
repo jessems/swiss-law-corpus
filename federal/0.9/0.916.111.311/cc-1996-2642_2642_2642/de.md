@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20120701-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Internationales Getreide-Abkommen
 von 1995
-(Stand am 1. Juli 2012)
+(Stand am 1. Juli 2013)
 
 Präambel
 Die Unterzeichnerstaaten dieses Abkommens,
@@ -60,8 +60,7 @@ Ausgabe dieser Sammlung.
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
-Getreidehandels-Übereinkommen
-von 1995
+Getreidehandels-Übereinkommen von 1995
 Abgeschlossen in London am 7. Dezember 1994
 Von der Bundesversammlung genehmigt am 6. März 19966
 Schweizerische Ratifikationsurkunde hinterlegt am 16. April 1996
@@ -112,10 +111,6 @@ i) «Mitglied»: eine Vertragspartei des Übereinkommens;
 ii) «Ausfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
 iii) «Einfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
 
-6
-
-2
-
 c)
 
 «Exekutivausschuss»: den nach Artikel 15 eingesetzten Ausschuss;
@@ -123,6 +118,10 @@ c)
 d)
 
 «Ausschuss für die Marktlage»: den nach Artikel 16 eingesetzten Ausschuss;
+
+6
+
+2
 
 AS 1996 2641
 
@@ -181,18 +180,16 @@ a)
 
 Angebot, Nachfrage und Marktlage;
 
-3
-
-0.916.111.311
-
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
-
 b)
 
 Entwicklungen in der Politik der einzelnen Staaten und ihre Auswirkungen
 auf den internationalen Markt;
+3
 
+0.916.111.311
 c)
+
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Entwicklungen betreffend der Verbesserung und Ausweitung des Handels,
 der Verwendung, der Lagerung und des Transportes, insbesondere in den
@@ -287,7 +284,6 @@ beibehält. Bei der Festsetzung oder Anpassung dieser Menge sind der Umfang der
 kommerziellen Einfuhren während eines repräsentativen Zeitabschnitts, jüngste
 Trends in bezug auf Verwendung und Einfuhren sowie die Wirtschaftslage des
 Empfängerlandes, insbesondere seine Zahlungsbilanzlage, voll zu berücksichtigen.
-(3) Mitglieder, die Vorzugs-Ausfuhrgeschäfte tätigen, führen, vor Abschluss derartiger Abmachungen mit Empfängerländern, möglichst eingehende Konsultationen
 
 7
 
@@ -299,6 +295,7 @@ Organisation der Vereinten Nationen für Ernährung und Landwirtschaft.
 
 Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
+(3) Mitglieder, die Vorzugs-Ausfuhrgeschäfte tätigen, führen, vor Abschluss derartiger Abmachungen mit Empfängerländern, möglichst eingehende Konsultationen
 mit denjenigen Ausfuhrländern, deren kommerzielle Verkäufe durch diese Geschäfte
 beeinträchtigt werden könnten.
 (4) Das Sekretariat berichtet dem Rat regelmässig über die Entwicklung der Vorzugsgeschäfte mit Getreide.
@@ -339,14 +336,14 @@ Unterlagen als Lieferung zwischen dem Ursprungsland und dem Endbestimmungsland e
 Anwendung, wenn das Getreide während des betreffenden Erntejahres im Ursprungsland erzeugt wurde.
 (5) Der Rat schreibt Verfahrensregeln für die in diesem Artikel erwähnten Meldungen und Unterlagen vor. In diesen Regeln bestimmt er, wie oft und in welcher Weise
 diese Meldungen zu erfolgen haben, und welche Pflichten den Mitgliedern diesbezüglich obliegen. Der Rat sorgt ferner für die Änderung der von ihm geführten
-Unterlagen und Aufstellungen sowie für die Beilegung etwaiger in diesem Zusammenhang entstehender Streitigkeiten. Versäumt es ein Mitglied wiederholt und ohne
-ausreichenden Grund, die nach diesem Artikel erforderlichen Meldungen zu erstat6
+Unterlagen und Aufstellungen sowie für die Beilegung etwaiger in diesem Zusam6
 
 Internationales Getreide-Abkommen
 
 0.916.111.311
 
-ten, führt der Exekutivausschuss Konsultationen mit dem betreffenden Mitglied, um
+menhang entstehender Streitigkeiten. Versäumt es ein Mitglied wiederholt und ohne
+ausreichenden Grund, die nach diesem Artikel erforderlichen Meldungen zu erstatten, führt der Exekutivausschuss Konsultationen mit dem betreffenden Mitglied, um
 Abhilfe zu schaffen.
 Art. 8
 
@@ -870,8 +867,9 @@ nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
 Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005
 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007
 (AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009
-(AS 2009 5385) bis zum 30. Juni 2011 und durch den Beschluss vom 6. Juni 2011
-(AS 2011 3313) bis zum 30. Juni 2013.
+(AS 2009 5385) bis zum 30. Juni 2011, durch den Beschluss vom 6. Juni 2011
+(AS 2011 3313) bis zum 30. Juni 2013 und durch den Beschluss vom 10./11. Juni 2013
+(AS 2013 2313) bis zum 30. Juni 2015.
 
 17
 
