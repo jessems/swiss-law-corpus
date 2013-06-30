@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Verordnung vom 18. Juni 2008 über die Zollansätze für Waren im Verkehr mit EU- und EFTA-Mitgliedstaaten (Freihandelsverordnung 1)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit EU- und EFTA-Mitgliedstaaten
 632.421.0
 
 (Freihandelsverordnung 1)
-vom 18. Juni 2008 (Stand am 1. Januar 2013)
+vom 18. Juni 2008 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821
@@ -261,23 +261,26 @@ anwendbarer
 0101. 2110
 2911
 2991
-0106. 1900
-0204. 1010
-2210
-2310
-3010
-4110
-4210
-4310
-5010
-0205. 0010
-0207. 1481
-1491
-2781
-2791
+0102. 2911
+2991
+3911
+3991
+9012
+9092
+0103. 9110
+9120
+9210
+9220
+0104. 1010
+1020
+2010
+2020
+0105. 1100/1500
 20
 
 6
+
+frei
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -287,45 +290,33 @@ minus
 
 anwendbarer
 
-frei
-frei
-
-40.—
-
 Normalansatz
 minus
 
-10. —
-
 frei
-frei
+80.—
 
 Zollkontingent Nr. 119
-Pelztiere
 
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
+frei
+85.—
+frei
+85.—
+frei
+85.—
+frei
+frei
+30.—
+frei
+30.—
+20.—
+40.—
+frei
 
-Zollkontingent Nr. 151
+5.—
+3.—
 
-9.—
-15.—
-15.—
-15.—
-15.—
-
-Zollkontingent Nr. 120
-Zollkontingent Nr. 121
-Zollkontingent Nr. 122
-Zollkontingent Nr. 123
-
-Bereinigt gemäss Anhang 3 Ziff. 10 der V vom 22. Juni 2011 über die Änderung des Zolltarifs (AS 2011 3331) und Ziff. I Abs. 4 der V vom 26. Okt. 2011
-(Getreide zu Futterzwecken), in Kraft seit 1. Jan. 2012 (AS 2011 5249).
+Fassung gemäss Ziff. I Abs. 1 der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1879).
 
 632.421.0
 
@@ -337,19 +328,311 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+0106. 1100/3200
+3990/9000
+0201. 1011
+1091
+2011
+2091
+3011
+3091
+0202. 1011
+1091
+2011
+2091
+3011
+3091
+0203. 1110
+1191
+1210
+1291
+1910
+1981
+2110
+2191
+2210
+2291
+2910
+2981
+0204. 1010
+2110
+
+7
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+frei
+frei
+85.—
+
+85.—
+
+frei
+30.—
+frei
+40.—
+frei
+40.—
+frei
+30.—
+frei
+40.—
+frei
+40.—
+frei
+frei
+
+Normalansatz
+minus
+
+9.—
+38.—
+56.—
+38.—
+56.—
+9.—
+38.—
+56.—
+38.—
+56.—
+
+632.421.0
+
+Zolltarife
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+2210
+2310
+3010
+4110
 4210
+4310
+5010
+
+40.—
+
+0205. 0010
+0206. 1011
+1021
+1091
+2110
+2210
+2910
+3010
+3091
+4110
+4191
+4910
+4991
+8010
+9010
+0207. 1110
+1210
+1481
+
+15.—
+
+1491
+
+15.—
+
+8
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+Normalansatz
+minus
+
+frei
+frei
+frei
+frei
+frei
+frei
+
+Zollkontingent Nr. 151
+
+20.—
+frei
+100.—
+50.—
+100.—
+frei
+40.—
+frei
+38.—
+frei
+38.—
+
+20.—
+40.—
+80.—
+
+9.—
+10.—
+15.—
+15.—
+15.—
+15.—
+
+Zollkontingent Nr. 120
+Zollkontingent Nr. 121
+
+632.421.0
+
+Freihandelsverordnung 1
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+2410
+2510
+2781
+
+15.—
+
+2791
+
+15.—
+
+4110
+4210
+
+15.—
+
 4300
+
+9.50
+
+4510
 4591
+
+15.—
+
+5110
+5210
 5300
+
+9.50
+
+5510
 5591
+
+15.—
+
+6011
+6021
 6051
 6091
+
+9.50
+15.—
+
 0208. 1000
-4000
+
+11.—
+
+3000/4000
+6000
+
+9
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+Normalansatz
+minus
+
+6.—
+6.—
+15.—
+30.—
+6.—
+15.—
+frei
+frei
+30.—
+6.—
+15.—
+frei
+frei
+30.—
+6.—
+15.—
+30.—
+11.—
+frei
+frei
+
+Zollkontingent Nr. 122
+Zollkontingent Nr. 123
+Zollkontingent Nr. 124
+Zollkontingent Nr. 125
+Zollkontingent Nr. 126
+
+Zollkontingent Nr. 125
+Zollkontingent Nr. 126
+
+Zollkontingent Nr. 125
+Zollkontingent Nr. 126
+Zollkontingent Nr. 127
+
+632.421.0
+
+Zolltarife
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
 9010
-0210. 1191
+
+frei
+
+9090
+0210. 1110
+1191
+
+frei
+
+1910
 1991
+
+frei
+frei
+
 2010
+
+frei
+
+9911
 0301. 1100/
 0308.9000
 0403. 1010
@@ -362,23 +645,7 @@ anwendbarer
 9079
 0405. 2011
 2091
-0406. 1010/9099
-
-7
-
-15.—
-9.50
-15.—
-9.50
-15.—
-9.50
-15.—
-11.—
-frei
-frei
-frei
-frei
-frei
+0406. 1010/4010
 
 bT
 bT
@@ -390,6 +657,101 @@ bT
 bT
 bT
 bT
+frei
+
+4021
+
+frei
+
+10
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+50.—
+frei
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+
+frei
+
+Normalansatz
+minus
+
+Zollkontingent Nr. 128
+
+Schinken und Stücke davon, nicht ausgebeint; Zollkontingent Nr. 101
+Schinken und Stücke davon, ausgebeint; Zollkontingent Nr. 101
+Coppa, Blasenschinken und Lachsschinken; Zollkontingent Nr. 301
+Trockenfleisch; Zollkontingent Nr. 102
+
+632.421.0
+
+Freihandelsverordnung 1
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+4029/9099
+
+frei
+
+0407. 1110
+1910
+2110
+
+47.—
+
+2910
+
+47.—
+
+9010
+
+47.—
+
+0408. 9110
+9910
+0409. 0000
+0410. 0000
+0501. 0000/
+0502.9000
+0504. 0010
+0039/0090
+0505. 1010/1090
+9019/
+0508.0010
+0508. 0099/
+0510.0000
+0511. 1010
+9190
+
+11
+
+8.—
+26.—
+
 frei
 
 Zollkontingente; besondere Bestimmungen
@@ -401,38 +763,42 @@ minus
 anwendbarer
 
 frei
+47.—
+47.—
+47.—
+47.—
+47.—
+239.—
+71.—
+frei
+frei
+
+frei
+
+frei
+frei
+frei
+frei
+
+frei
+
+frei
+
+frei
+
+frei
+frei
+frei
 
 Normalansatz
 minus
 
-Zollkontingent Nr. 124
-Zollkontingent Nr. 125
-Zollkontingent Nr. 126
-Zollkontingent Nr. 125
-Zollkontingent Nr. 126
-Zollkontingent Nr. 125
-Zollkontingent Nr. 126
-Zollkontingent Nr. 127
-Fleisch von Walen
-Zollkontingent Nr. 128
-Schinken und Stücke davon, nicht ausgebeint; Zollkontingent Nr. 101
-Schinken und Stücke davon, ausgebeint; Zollkontingent Nr. 101
-Coppa, Blasenschinken und Lachsschinken; Zollkontingent Nr. 301
-Trockenfleisch; Zollkontingent Nr. 102
+Zum Konsum; Zollkontingent Nr. 129
+Zum Konsum; Zollkontingent Nr. 129
+Zum Konsum; Zollkontingent Nr. 129
 
-frei
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-
-frei
-
-Zollkontingent Nr. 201 (zurzeit ohne Bewirtschaftung)
+Akazienhonig; Zollkontingent Nr. 130
+anderer als Akazienhonig; Zollkontingent Nr. 131
 
 632.421.0
 
@@ -444,30 +810,58 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0407. 2110
-2910
-9010
-0409. 0000
-0501. 0000/
-0502.9000
-0504. 0031/0090
-0505. 1010/1090
-9019/
-0508.0010
-0508. 0099/
-0510.0000
+9980
+0601. 1010
+1090/2099
 0602. 1000
-2011/2049
+2011/2039
+
+frei
+frei
+
+2041/2049
 2051/2059
 2071/2072
 2079
 2081/2082
-2089
-3000/4099
+2089/4010
+4091/4099
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
 9011/9099
 0603. 1110
 
-8
+frei
+frei
+
+1130
+1210
+
+frei
+
+1230
+1310
+
+frei
+
+1330
+1410
+
+frei
+
+1430
+1510
+
+frei
+
+12
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -477,67 +871,37 @@ minus
 
 anwendbarer
 
-47.—
-47.—
-47.—
-8.—
-26.—
-frei
-
-Zum Konsum; Zollkontingent Nr. 129
-Zum Konsum; Zollkontingent Nr. 129
-Zum Konsum; Zollkontingent Nr. 129
-Akazienhonig; Zollkontingent Nr. 130
-anderer als Akazienhonig; Zollkontingent Nr. 131
-
-frei
-
-frei
-frei
-frei
-
-frei
-
-frei
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-frei
-frei
-
-1210
-
-frei
-
-1310
-
-frei
-
 Normalansatz
 minus
 
 frei
 frei
 frei
-
-Zollkontingent Nr. 104
-Zollkontingent Nr. 104
-Zollkontingent Nr. 104
-
+frei
 frei
 frei
 frei
 
+20.—
+Zollkontingent Nr. 104
+Zollkontingent Nr. 104
+Zollkontingent Nr. 104
+Zollkontingent Nr. 104
+
+3.80
+frei
+frei
+frei
+frei
+frei
+20.—
+frei
+frei
+frei
+20.—
+
+Zollkontingent Nr. 105
+Zollkontingent Nr. 105
 Zollkontingent Nr. 105
 Zollkontingent Nr. 105
 Zollkontingent Nr. 105
@@ -552,21 +916,18 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-1410
-1510
 1530
 1911/1918
-1930
-1931/1938
-0604. 2010/9011
-9091
-0702. 0010
 
 frei
 frei
-frei
-frei
-frei
+
+1930/1938
+9010/9090
+0604. 2010/9099
+0701. 1010
+0702. 0010
+
 frei
 
 0020
@@ -588,18 +949,16 @@ frei
 1050/1051
 1060/1061
 1070/1071
-1080/2000
-0705. 1111
+1080/9011
+9020/9021
+9090
+0704. 1010/1011
+1020/1021
+1090/1091
+
+13
 
 frei
-
-1120
-1191
-2110
-
-frei
-
-9
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -609,41 +968,39 @@ minus
 
 anwendbarer
 
+frei
+20.—
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
 Normalansatz
 minus
 
 Zollkontingent Nr. 105
-Zollkontingent Nr. 105
-Zollkontingent Nr. 105
-frei
-frei
-
-frei
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 
 Zollkontingent Nr. 106
 Zollkontingent Nr. 106
 Zollkontingent Nr. 106
 Zollkontingent Nr. 106
-
-Zollkontingent Nr. 107
-
-Zollkontingent Nr. 108
 
 632.421.0
 
@@ -655,74 +1012,413 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0707. 0010
-
-5.—
-
-0020
-0030
-
-5.—
-
-0031
-0050
-0709. 3010
-5100
-5900
-6011
-6012
-9950
-0710. 4000
-8090
-0711. 2000
-9010
+2010/2011
+9011/9018
+9020/9021
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9063/9064
+9070/9071
+9080/9081
 9090
-0712. 2000
-9081/9089
-0713. 1011
-1019
-2019
-0802. 2190
-2290
-3290
-5100/5200
-9090
+0705. 1111
 
-10
+frei
+
+1118
+1120/1121
+1191/1198
+1910/1911
+1920/1921
+1930/1931
+1940/1941
+1950/1951
+1990/1991
+2110
+
+frei
+
+2111
+0706. 1010/1011
+1020/1021
+1030/1031
+9011/9018
+
+14
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
 
 Normalansatz
 minus
 
 frei
-
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+5.—
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 frei
 frei
 frei
 frei
 
+Zollkontingent Nr. 107
+
+Zollkontingent Nr. 108
+
+632.421.0
+
+Freihandelsverordnung 1
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+9021/9028
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9090
+0707. 0010
+
+5.—
+
+0011
+0020/0021
+0030
+
+5.—
+
+0031
+
+5.—
+
+0040/0041
+0050
+
+3.50
+
+0708. 1010/1011
+1020/1021
+2010/2028
+2031/2038
+2041/2048
+2091/2098
+9080/9081
+9090
+0709. 2010/2011
+2090
+3010
+
 frei
-frei
-frei
+
+15
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+Normalansatz
+minus
 
 frei
 frei
 frei
 frei
+frei
+5.—
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+Zollkontingent Nr. 152
+
+Zollkontingent Nr. 132
+Zollkontingent Nr. 133
+Zollkontingent Nr. 134
+
+Zollkontingent Nr. 109
+
+632.421.0
+
+Zolltarife
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+3011
+4010/4011
+4020/4021
+4090/4091
+5100/5900
+6011
+6012
+
+frei
+2.50
+5.—
+
+6090/7011
+7090
+9110/9120
+9200/9300
+9940/9941
+9950
+
+frei
+
+9951
+9980
+9999
+0710. 4000
+8090
+0711. 2000/5900
+9010
+9020
+9090
+
+frei
+frei
+
+0712. 2000
+
+frei
+
+3100/3900
+9021
+
+16
+
+frei
+frei
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+frei
+frei
+frei
+frei
+frei
+frei
+5.—
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+10.—
+
+Normalansatz
+minus
+
+Zollkontingent Nr. 135
+
+Zollkontingent Nr. 110
+
+essbare Pilze
+
+Zollkontingent Nr. 136
+Zollkontingent Nr. 137
+
+632.421.0
+
+Freihandelsverordnung 1
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+9081/9089
+0713. 1011
+1019
+1099
+2019
+2099
+3119
+3199
+3219
+3299
+3319
+3399
+3419
+3499
+3519
+3599
+3919
+3999
+4019
+4099
+5015/5019
+5099
+6019
+6099
+9029
+9089
+0714. 1090
+2090
+
+17
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
 
 anwendbarer
 
 frei
 frei
 
-5.—
-3.50
+–.90
 frei
 frei
 frei
-2.50
-5.—
 frei
 frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+Normalansatz
+minus
+
+Knoblauch, Tomaten, Kerbel, Rauke, Estragon, Petersilie
+Zollkontingent Nr. 138
+Zollkontingent Nr. 139
+
+632.421.0
+
+Zolltarife
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+3090
+4090
+5090
+9080
+0801. 1100/3200
+0802. 1100/1200
+2190
+2290
+3190
+3290
+4100/9030
+9090
+0804. 1000/5000
+0805. 1000/2000
+4000/9000
+0806. 2000
+0807. 1100/1900
+2000
+0808. 1011
+1021/1022
+1031/1032
+3011
+3021/3022
+3031/3032
+4011
+4021/4022
+
+18
+
+frei
+frei
+frei
+frei
+
 frei
 
 frei
@@ -730,31 +1426,40 @@ frei
 Zollkontingente; besondere Bestimmungen
 EFTA
 
-frei
-–.90
-frei
+Normalansatz
+minus
 
+anwendbarer
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 frei
 frei
 
 Normalansatz
 minus
-
-Zollkontingent Nr. 152
-Zollkontingent Nr. 132
-Zollkontingent Nr. 133
-Zollkontingent Nr. 134
-Zollkontingent Nr. 109
-
-Zollkontingent Nr. 135
-Zollkontingent Nr. 110
-essbare Pilze
-schwarze Oliven
-Zollkontingent Nr. 136
-Zollkontingent Nr. 137
-Knoblauch, unvermischt
-Zollkontingent Nr. 138
-Zollkontingent Nr. 139
 
 Zollkontingent Nr. 153
 Pinienkerne
@@ -769,49 +1474,47 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0805. 1000/2000
-5000
-0807. 1100/1900
+4031/4032
 0809. 1011
+
+frei
+
+1018
 1091
+
+frei
+
+1098
+2110/2111
+2910/2911
+4012
 4013
+
+frei
+
+4015/4093
+4095
 0810. 1010
+
+frei
+
 1011
+
+frei
+
+2010
 2011
+
+frei
+
+2020/2021
+2030/3022
+4000
 5000
+6000/9098
 0811. 1000
 
 frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-10.—
-
-2090
-
-10.—
-
-9010
-9090
-0901. 1100/
-0903.0000
-0904. 1100/2100
-2200
-
-frei
-frei
-
-0910. 2000
-1001. 9931/9939
-1005. 9031/9039
-1207. 5091/5099
-1209. 1090/2500
-
-11
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -819,45 +1522,48 @@ EFTA
 Normalansatz
 minus
 
+anwendbarer
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 frei
 
-anwendbarer
+10.—
+15.—
+
+19
 
 Normalansatz
 minus
 
-frei
-frei
 Zollkontingent Nr. 111
 Zollkontingent Nr. 111
+
 Zollkontingent Nr. 140
+
 Zollkontingent Nr. 112
 Zollkontingent Nr. 141
 Zollkontingent Nr. 142
+
 ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung;
 Zollkontingent Nr. 143
-ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung;
-Zollkontingent Nr. 144
-Zollkontingent Nr. 145
-Zollkontingent Nr. 146
-
-frei
-frei
-
-frei
-
-frei
-
-Zollkontingent Nr. 147
-
-frei
-–.60
-–.50
-
-Zollkontingent Nr. 148
-Zollkontingent Nr. 149
-frei
-frei
 
 632.421.0
 
@@ -869,17 +1575,343 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-2919
-2960
+2010
+2090
+
+10.—
+
+9010
+
+frei
+
+9021/9029
+9090
+
+frei
+
+0812. 9010
+9080
+0813. 1000/2090
+3000
+4011
+4019
+4089
+5019
+5029
+0814. 0000
+0901. 1100/2200
+9011
+9019/
+0902.4000
+0903. 0000
+0904. 1100/2100
+2200
+0905. 1000/
+
+20
+
+frei
+frei
+frei
+frei
+frei
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+26.—
+15.—
+frei
+frei
+frei
+frei
+3.50
+frei
+29.—
+7.60
+frei
+frei
+frei
+frei
+frei
+frei
+
+Normalansatz
+minus
+
+ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung;
+Zollkontingent Nr. 144
+Zollkontingent Nr. 145
+Zollkontingent Nr. 146
+
+frei
+frei
+frei
+
+Zollkontingent Nr. 147
+
+632.421.0
+
+Freihandelsverordnung 1
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+0910.1200
+0910. 2000
+3000/9900
+1001. 1921
+9931/9939
+9990
+1002. 9090
+1003. 9090
+1004. 9090
+1005. 9031/9039
+9090
+1006. 1090
+2090
+3090
+4090
+1007. 1000
+9090
+1008. 1090/2100
+2990
+3090
+4090
+5090
+6090
+9024
+9090
+1101. 0090
+
+21
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+frei
+frei
+frei
+frei
+
+frei
+–.60
+
+frei
+frei
+frei
+frei
+–.50
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+Normalansatz
+minus
+
+Zollkontingent Nr. 148
+
+Zollkontingent Nr. 149
+
+632.421.0
+
+Zolltarife
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+1102. 2090
+9018
+9048
+9069
+1106. 1090
+2090
+3090
+1107. 1092/1093
+1099
+1108. 1190
+1290
+1390
+1490
+1919
+1999
+2090
+1202. 3000
+4191/4199
+4291/4299
+1203. 0090
+1204. 0091/0099
+1205. 1031/1039
+1061/1069
+9031/9039
+9061/9069
+1206. 0031/0039
+0061/0069
+
+22
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+Normalansatz
+minus
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+5.—
+5.—
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+632.421.0
+
+Freihandelsverordnung 1
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+1207. 1091/2100
+2991/2999
+3091/3099
+4091/4099
+5091/5099
+6091/6099
+7091/7099
+9118/9119
+9927/9929
+9989
+1208. 1090
+9090
+1209. 1090/2500
+2919/2960
 2980/9100
-9999
+9999/
+1211.9000
 1212. 2100
 2990
+9190/9210
+9299
 9390
 9490
 9990
+1213. 0010
+1214. 1090
+9090
 1301. 2000/9080
-1302. 1100/3900
+
+23
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+Normalansatz
+minus
+
+632.421.0
+
+Zolltarife
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+1302. 1100
+1200/3900
 1401. 1000/
 1404.2090
 1404. 9080
@@ -888,19 +1920,26 @@ anwendbarer
 9091/9099
 1502. 1091/1099
 9091/9099
-1504. 1010
+1504. 1091
 1098/1099
+2010
 2091/2099
+3010
 3091/3099
 1505. 0019
 0099
 1506. 0091/0099
+1507. 1090
+1509. 1091
+1099
+9091
+9099
+1515. 9021
+9028/9029
 
-12
+24
 
 frei
-frei
-
 frei
 frei
 frei
@@ -936,20 +1975,25 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
+
 zu technischen Zwecken
 zu technischen Zwecken
+zu technischen Zwecken
+
+zu technischen Zwecken
+67.—
+
+54.55
+77.75
+54.55
+77.75
+frei
+
+12. —
 
 zu technischen Zwecken
 
@@ -963,18 +2007,13 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-1509. 1091
-1099
-9091
-9099
-1510. 0091/0099
-1515. 9021
-9028/9029
 1516. 1010
 1091/1099
 2010
 2092
+2093
 2097
+2098
 1517. 1062
 1067
 1072
@@ -986,11 +2025,34 @@ anwendbarer
 9020
 9062
 9067
-1518. 0081
+1518. 0019
+0081
 0089
 0092
+0093
+0097
+1520. 0000/
+1522.0000
+1601. 0011
 
-13
+25
+
+frei
+frei
+frei
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+frei
+bT
+bT
+
+frei
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1000,47 +2062,51 @@ minus
 
 anwendbarer
 
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+frei
+bT
+bT
+frei
+frei
+frei
+frei
+
+frei
+frei
+
 Normalansatz
 minus
 
-54.55
-77.75
-54.55
-77.75
-frei
-frei
-
-frei
-frei
-frei
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-frei
-bT
-bT
-frei
-
-frei
-frei
-frei
-frei
-
-frei
-frei
-
-Öl, aus Olivenrückständen mit chemischen Mitteln extrahiert, zu technischen Zwecken
-12. —
-35. — ausschliesslich aus Fischen oder Meeressäugetieren hergestellt
-ausschliesslich aus Fischen oder Meeressäugetieren hergestellt
+vollständig aus Fischen oder Meeressäugetieren hergestellt
+zu technischen Zwecken, vollständig aus Fischen oder Meeressäugetieren hergestellt
 hydriertes Rizinusöl (sog. Opalwachs)
+zu technischen Zwecken
+zu technischen Zwecken
 
 5.—
+
+zu technischen Zwecken
+
+40.—
+
+frei
+frei
+
+Zollkontingent Nr. 301
 
 632.421.0
 
@@ -1052,36 +2118,27 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0093
-0097
-1520. 0000/
-1522.0000
-1601. 0011
 0021
-1602. 2010
+0031
+0049
+1602. 1010
+2010
+3110
+3210
+3910
 4910
-1603. 0000
-1604. 1100/
-1605.6900
-1702. 5000
-9024
-1704. 1010/1030
-9010/9031
+
+frei
+
+1704. 1010/9031
 9032
 9041/9093
+1801. 0000
 1803. 1000/
 1805.0000
-1806. 1010/1020
-2011/2019
-2071/9069
-1901. 1011/9096
-9099
-1902. 1110/4090
+1806. 1010/9069
 
-14
-
-Zollkontingente; besondere Bestimmungen
-EFTA
+26
 
 Normalansatz
 minus
@@ -1089,56 +2146,66 @@ minus
 anwendbarer
 
 frei
+
 frei
 frei
+
 frei
 frei
 
 Normalansatz
 minus
 
-40.—
-
-frei
 Zollkontingent Nr. 301
-Zollkontingent Nr. 301
-frei
-frei
 
 frei
+60.—
+110.—
 frei
-bT
-bT
-bT
-bT
 
-frei
-frei
-frei
-bT
-bT
-frei
-bT
+5011
+5091
+1603. 0000
+1604. 1100/
+1605.6900
+1702. 5000
+9024
 
-frei
-bT
-bT
-bT
-bT
-frei
-bT
+Zollkontingente; besondere Bestimmungen
+EFTA
 
-frei
-bT
-bT
-bT
-bT
-frei
-bT
+42.50
+25.—
+25.—
+25.—
 
 Coppa; Zollkontingent Nr. 301
-Extrakte aus Fleisch von Walen, Extrakte und Säfte von Krebstieren, Weichtieren oder
-anderen wirbellosen Wassertieren, Säfte von Fischen
+
+40.—
+40.—
+Extrakte und Säfte von Fleisch von Walen, von Fischen, von Krebstieren, Weichtieren oder
+anderen wirbellosen Wassertieren
+
+frei
+frei
+
+bT
+bT
+bT
+
+frei
+bT
+bT
+bT
+frei
+
+frei
+bT
+
+frei
+bT
+
+nicht zu Futterzwecken
 
 632.421.0
 
@@ -1150,6 +2217,9 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+1901. 1011/9096
+9099
+1902. 1110/4090
 1903. 0000
 1904. 1010
 1090
@@ -1159,6 +2229,21 @@ anwendbarer
 9020
 9090
 
+1905. 1010/4029
+9025/9039
+9040
+9071/9089
+2001. 9011
+9020
+9092
+9098
+2002. 1010
+1020
+9010/9029
+2003. 1000
+
+27
+
 Zollkontingente; besondere Bestimmungen
 EFTA
 
@@ -1167,6 +2252,9 @@ minus
 
 anwendbarer
 
+bT
+frei
+bT
 frei
 bT
 bT
@@ -1176,9 +2264,12 @@ bT
 frei
 4.80
 
+bT
 frei
 bT
 frei
+bT
+bT
 bT
 bT
 bT
@@ -1189,44 +2280,29 @@ bT
 
 bT
 
-1905. 1010/4029
-9025/9039
-9040
-9071/9079
-9081/9089
-2001. 9020
-9092
-2002. 1010
-1020
-9010
+bT
+bT
+frei
+bT
 
 bT
 bT
 frei
 bT
-bT
+frei
+frei
 frei
 frei
 2.50
 4.50
 frei
 
-bT
-bT
-frei
-bT
-bT
-frei
-
-9021
-9029
-
 frei
 frei
-
+2.50
+4.50
 frei
-
-15
+frei
 
 frei
 
@@ -1238,11 +2314,7 @@ dergleichen
 andere als Getreidekörner, gebrochen und zubereitet für die Herstellung von Cornflakes und
 dergleichen
 
-Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in luftdicht verschlossenen
-Behältnissen, mit einem Gehalt an Trockenstoff von 25 % des Gewichts oder mehr,
-aus Tomaten und Wasser bestehend, auch mit Salz oder andern Konservierungs- oder
-Würzzusätzen; Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in nicht luftdicht
-verschlossenen Behältnissen
+Zollkontingent Nr. 150
 
 632.421.0
 
@@ -1254,63 +2326,55 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-2003. 1000
+9010/9090
 2004. 1012
 1014
 1092
 1094
-2004. 9013
+9011
+9012
+9013
+frei
 9018
+9039
+9041
+9042
 9043
 9049
+
+bT
+bT
+bT
+bT
+
+17.50
+
+frei
+24.50
+
+9069
 2005. 2011/2012
-6010/6090
-7010/7090
+4090
+5190
+6010/7090
 8000
 9911
+
+frei
+frei
+17.50
+
+9939
 9941
-2006. 0020
-2007. 1000/9929
-2008. 1110
-1190
-3090
-5010
-5090
-7010/7090
-9100
-9998
-2009. 3919
-3920
 
-16
+24.50
 
-frei
+9969
+2006. 0010
+
+28
+
 bT
-bT
-bT
-bT
-frei
-17.50
-frei
-24.50
-bT
-frei
-frei
-frei
-17.50
-24.50
-frei
-frei
-bT
-frei
-frei
-10.—
-15.—
-frei
-frei
-frei
-6.—
-14.—
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1320,32 +2384,237 @@ minus
 
 anwendbarer
 
+frei
+bT
+bT
+bT
+bT
+20.60
+frei
+frei
+32.50
+32.50
+11.—
+frei
+frei
+45.50
+45.50
+bT
+45.50
+45.50
+frei
+frei
+17.50
+17.50
+24.50
+24.50
+frei
+
 Normalansatz
 minus
 
-Zollkontingent Nr. 150
-bT
-bT
-bT
-bT
-frei
-frei
-
-Artischocken
 Artischocken
 
-bT
-frei
+Artischocken
 
 Kapern und Artischocken
 Kapern und Artischocken
 
+632.421.0
+
+Freihandelsverordnung 1
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+0020
+0080
+2007. 1000
+9110
+9120
+9911/9919
+9921/9929
+2008. 1110
+1190
+1910
+1990
+2000
+3010
+3090
+5010
+5090
+7010/7090
+8000
+9100
+9310
+9390
+9711
+9799
+9911
+9919
+9996
+9997
+9998
+2009. 1110
+
+29
+
+frei
+frei
+frei
+frei
+frei
 frei
 bT
+frei
+
+frei
+10.—
+15.—
+frei
+frei
+
+frei
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+frei
+9.50
+bT
+frei
+bT
+frei
+bT
+bT
+frei
+frei
+3.50
+frei
+5.50
+frei
+
+19.50
+frei
+13.—
+20.—
+frei
+8.—
+frei
+13.—
+frei
+20.—
+frei
+frei
+
+Normalansatz
+minus
 
 geröstete Erdnüsse
 
+632.421.0
+
+Zolltarife
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+EU
+anwendbarer
+
+1120
+1210
+1220
+1930
+1940
+2120
+2910
+2920
+3111
+3119
+3911
+3919
+3920
+4110/5000
+6910
+8110
+8120
+8910
+8981/8991
+8999
+9011
+9029
+9061/9069
+9098/9099
+2101. 1100
+1211
+1219
+1291
+1299
+2011
+
+30
+
+6.—
+14.—
+
 frei
+bT
+frei
+bT
+frei
+bT
+
+Zollkontingente; besondere Bestimmungen
+EFTA
+
+Normalansatz
+minus
+
+anwendbarer
+
+35.—
+frei
+35.—
+frei
+35.—
+35.—
+frei
+35.—
+frei
+6.—
+frei
+6.—
+14.—
+frei
+50.—
+frei
+45.50
+10.—
+frei
+45.50
+16.—
+13.—
+frei
+frei
+frei
+bT
+frei
+bT
+frei
+bT
+
+Normalansatz
+minus
+
 eingedickt
 
 632.421.0
@@ -1358,12 +2627,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-2101. 1100
-1211
-1219
-1291
-1299
-2011
 2019
 2091
 2099
@@ -1380,38 +2643,46 @@ anwendbarer
 9000
 2104. 1000
 2000
-
-frei
-bT
-frei
-bT
-frei
-bT
-frei
-bT
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
 2105. 0010/0053
 2106. 1011
 1019
 9010
+9021/9023
 
+frei
+bT
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+9024
+9029
+9030
+9040
+9050
+9060/9096
+
+frei
+frei
+frei
+frei
 bT
 bT
-frei
-frei
 
-17
+31
 
 frei
 frei
+frei
+frei
+bT
+bT
+bT
 frei
 frei
 bT
@@ -1430,13 +2701,6 @@ minus
 frei
 bT
 frei
-bT
-frei
-frei
-frei
-bT
-frei
-frei
 frei
 frei
 frei
@@ -1451,11 +2715,18 @@ frei
 frei
 bT
 bT
+bT
 frei
 frei
+bT
+frei
+frei
+frei
+frei
+bT
+bT
 
-Waren dieser Nummer, ausgenommen solche, die Fleisch oder Schlachtnebenprodukte
-enthalten
+andere als gefärbte oder aromatisierte Zuckersirupe
 
 632.421.0
 
@@ -1467,53 +2738,19 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-9021/9023
-9024
-9029
-9030
-9040
-9050
-9060/9096
 9099
 2201. 1000/9000
 2202. 1000
 9031
-
-bT
-frei
-frei
-frei
-frei
-bT
-bT
-frei
-frei
-frei
-
 9032
-
-Normalansatz
-minus
-
-anwendbarer
-
-bT
-frei
-frei
-frei
-frei
-bT
-bT
-frei
-frei
-frei
-4.—
-7. —
-
 9090
 2203. 0010/0039
-2204. 2121
+2204. 1000
+2121
 
+frei
+frei
+frei
 frei
 frei
 frei
@@ -1527,31 +2764,63 @@ frei
 
 frei
 
+2941/2942
 2950
-2205. 1010/9020
-2207. 1000/2000
 
 8.50
+
+3000
+2205. 1010/9020
+2207. 1000
+2000
+2208. 2011/7000
+9010/9022
+9099
+2209. 0000
+
+frei
+frei
+frei
+frei
+frei
 frei
 frei
 
-18
+32
 
 Zollkontingente; besondere Bestimmungen
 EFTA
 
+Normalansatz
+minus
+
+anwendbarer
+
+frei
+frei
+frei
+4.—
+7. —
+frei
+frei
+65.—
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 frei
 frei
 
 Normalansatz
 minus
 
-Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser verdünnt, mit einem
-Saftanteil von 60 % oder weniger, sowie Saft von schwarzen Johannisbeeren (Cassis),
-mit Wasser verdünnt, mit einem Saftanteil von 35 % oder weniger
-Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser verdünnt, mit einem
-Saftanteil von 60 % oder weniger, sowie Saft von schwarzen Johannisbeeren (Cassis),
-mit Wasser verdünnt, mit einem Saftanteil von 35 % oder weniger
+Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser verdünnt
+Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser verdünnt
 
 Retsina (griechischer Weisswein), innerhalb des Zollkontingents Nr. 116 und gemäss
 Beschreibung im Anhang 3
@@ -1561,8 +2830,6 @@ Anhang 7 des Abkommens)
 Retsina (griechischer Weisswein), innerhalb des Zollkontingents Nr. 116 und gemäss
 Beschreibung im Anhang 3
 gilt nur für Erzeugnisse im Sinne von Anhang 7 des Abkommens
-frei
-frei
 
 632.421.0
 
@@ -1574,40 +2841,34 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-2208. 2011/7000
-9010
-9021
-9022
-9099
-2209. 0000
 2301. 1090
-2010
 2090
+2302. 1090
+3090
+4080
+4099
+5090
+2303. 1090
+2090
+3090
+2304. 0090
+2305. 0090
+2306. 1090
+2090
+3090
+4190
+4990
+5090
+6090
+9019
+9029
 2307. 0000
+2308. 0090
 2309. 1010
 1021/1029
-9049
-2402. 1000/2010
-2020
-9000
-2403. 1100/9990
-2501. 0010/
-2905.4200
-2905. 4300
-4400/5990
-2906. 1110/
-3301.9090
-3302. 1000
-9000
+1091/9030
 
-19
-
-frei
-frei
-frei
-frei
-frei
-frei
+33
 
 frei
 
@@ -1619,40 +2880,35 @@ minus
 
 anwendbarer
 
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
 Normalansatz
 minus
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-frei
-bT
-frei
-
-frei
-bT
-frei
-
-frei
-frei
-frei
-
-frei
-frei
-frei
 
 Zollkontingent Nr. 32
 
@@ -1666,35 +2922,34 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-3303. 0000/
+9049
+9081/9090
+2401. 1010
+2010
+3010
+2402. 1000/9000
+2403. 9100/9940
+2501. 0010/
+2905.4200
+2905. 4300
+4400/
 3407.0000
 3501. 1010/1090
 9011
 9019
 9091
 9099
-3502. 1110
-1190
-1910
-1990
-2000
+3502. 2000
 9000
 3503. 0000/
 3504.0000
-3506. 1000/9190
-9910
-9990
-3507. 1010/
+3505. 2090
+3506. 1000/
 3808.9900
 3809. 1010
 3809. 1090/
-3822.0000
-3823. 1110
-1190
-1210
-1290
 
-20
+34
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1702,16 +2957,22 @@ EFTA
 Normalansatz
 minus
 
-frei
-bT
-frei
-bT
-frei
-bT
-
 anwendbarer
 
 frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+bT
+
+frei
+bT
+
+frei
 bT
 frei
 bT
@@ -1725,36 +2986,17 @@ frei
 
 frei
 frei
+
 frei
 frei
 
 frei
-frei
-frei
-frei
-
-frei
-
-80.—
-80.—
-80.—
-80.—
 
 frei
 4.50
-
-frei
 
 Normalansatz
 minus
-
-4.50
-frei
-frei
-frei
-
-5.—
-–.50
 
 632.421.0
 
@@ -1766,20 +3008,23 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+3822.0000
+3823. 1190
+1290
 1300
-1910
 1990/7000
-3824. 1010/9098
-3825. 1000/
-3826.0090
-3901. 1000/
+3824. 1010/
 5212.2500
-5301. 1000/3000
-5302. 1000/9000
+5301. 1000/
+5302.9000
 5303. 1000/
 9706.0000
 
-21
+35
+
+frei
+frei
+frei
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -1790,18 +3035,9 @@ minus
 anwendbarer
 
 frei
-
-frei
-
-frei
-frei
-
 frei
 frei
 frei
-
-frei
-
 frei
 frei
 frei
@@ -1812,8 +3048,6 @@ frei
 
 Normalansatz
 minus
-
-–.50
 
 632.421.0
 
@@ -1837,7 +3071,7 @@ Zollkontingents
 
 21
 
-22
+36
 
 Bezeichnung der Ware
 
@@ -1912,7 +3146,8 @@ Zollkontingents
 1 000 t netto
 
 Bereinigt gemäss Anhang 3 Ziff. 10 der V vom 22. Juni 2011 über die Änderung des
-Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
+Zolltarifs (AS 2011 3331) und Ziff. I Abs. 2 der V vom 14. Juni 2013, in Kraft seit
+1. Juli 2013 (AS 2013 1879).
 
 632.421.0
 
@@ -2058,7 +3293,7 @@ ex 2204.2922
 600 t netto
 700 t netto
 
-23
+37
 
 632.421.0
 
@@ -2118,7 +3353,6 @@ und nicht zur Herstellung von Bier
 Pflaumen (einschliesslich Zwetschgen), frisch,
 in offener Packung, vom 1. Juli bis
 30. September
-Erdbeeren, frisch, vom 15. Mai bis 31. August
 
 0207.4300
 0207.5300
@@ -2179,11 +3413,7 @@ ex 0409.0000
 
 0809.4013
 
-141
-
-0810.1011
-
-24
+38
 
 Umfang des
 Zollkontingents
@@ -2207,7 +3437,6 @@ Zollkontingents
 1 000 t netto
 1 000 t netto
 600 t netto
-200 t netto
 
 632.421.0
 
@@ -2217,6 +3446,7 @@ Nr. des
 Tarif-Nr.
 Zollkontingents
 
+141
 142
 143
 
@@ -2232,13 +3462,14 @@ Zollkontingents
 151
 152
 153
-201
 301
 
+0810.1011
 0810.2011
 
 Bezeichnung der Ware
 
+Erdbeeren, frisch, vom 15. Mai bis 31. August
 Himbeeren, frisch, vom 1. Juni bis
 14. September
 ex 0811.1000
@@ -2263,11 +3494,9 @@ von Zucker oder anderen Süssstoffen
 0904.2200
 Früchte der Gattung Capsicum oder Pimenta,
 zerrieben oder in Pulverform
-1001.9930
-Weizen und Mengkorn (ausser Hartweizen),
+1001.9931/9939 Weizen und Mengkorn (ausser Hartweizen),
 zu Futterzwecken
-1005.9030
-Mais, zu Futterzwecken
+1005.9031/9039 Mais, zu Futterzwecken
 2003.1000
 Pilze der Gattung Agaricus, in anderer Weise als
 mit Essig zubereitet oder haltbar gemacht
@@ -2281,8 +3510,6 @@ Salatgurken; frisch oder gekühlt, vom
 Walnüsse, frisch oder getrocknet, ohne Schalen,
 auch enthäutet, nicht zu Futterzwecken oder zur
 Ölgewinnung
-Käse und Quark, innerhalb des EFTA0406.1010/
-0406.9099 Zollfreikontingents eingeführt
 ex 0210.1991
 Coppa, Blasenschinken und Lachsschinken
 1601.0011
@@ -2297,6 +3524,7 @@ Coppa
 Umfang des
 Zollkontingents
 
+200 t netto
 250 t netto
 1 000 t netto
 
@@ -2312,10 +3540,9 @@ Zollkontingents
 100 t netto
 200 t netto
 100 t netto
-90 t netto
 3715 t netto
 
-25
+39
 
 632.421.0
 
@@ -2344,7 +3571,7 @@ Nr. des Ausfuhrtarifs
 45
 46
 
-26
+40
 
 Zollansatz
 EU
