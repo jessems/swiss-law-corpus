@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordonnance du 18 mars 2004 relative à la loi fédérale sur la Banque nationale suisse (Ordonnance de la Banque nationale, OBN)"
 short: "OBN"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20120101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la Banque nationale suisse
 (Ordonnance de la Banque nationale, OBN)
-du 18 mars 2004 (Etat le 1er janvier 2012)
+du 18 mars 2004 (Etat le 1er juillet 2013)
 
 La Banque nationale suisse,
 vu les art. 15, al. 3, 17, al. 2, 18, al. 5, 20, al. 3, et 23, al. 1, de la loi
@@ -39,12 +39,7 @@ b.
 
 l’obligation faite aux banques de détenir des réserves minimales;
 
-c.
-
-la surveillance des systèmes de compensation et de règlement des paiements
-(systèmes de paiement) et des opérations sur instruments financiers, en particulier sur valeurs mobilières (systèmes de règlement des opérations sur
-titres).
-
+c.2 la surveillance des infrastructures des marchés financiers.
 Art. 2
 
 Définitions
@@ -54,27 +49,30 @@ Définitions
 a.
 
 banque: toute personne ou société ayant obtenu une autorisation au sens de
-l’art. 3 de la loi du 8 novembre 1934 sur les banques2;
+l’art. 3 de la loi du 8 novembre 1934 sur les banques3;
 
 b.
 
 négociant en valeurs mobilières: toute personne ou société ayant obtenu une
-autorisation au sens de l’art. 10 de la loi du 24 mars 1995 sur les bourses3;
+autorisation au sens de l’art. 10 de la loi du 24 mars 1995 sur les bourses4;
 
-c.4 direction d’un fonds de placement: toute société au sens de l’art. 28 de la loi
-du 23 juin 2006 sur les placements collectifs5;
+c.5 direction d’un fonds de placement: toute société au sens de l’art. 28 de la loi
+du 23 juin 2006 sur les placements collectifs6;
 
 RO 2004 2033
 1
 RS 951.11
 2
-RS 952.0
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
 3
-RS 954.1
+RS 952.0
 4
-Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2791).
+RS 954.1
 5
+Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur depuis le
+1er juil. 2007 (RO 2007 2791).
+6
 RS 951.31
 
 1
@@ -83,17 +81,14 @@ RS 951.31
 
 Instituts de crédit
 
-d.6 représentant d’un fonds de placement étranger: toute personne ou société au
+d.7 représentant d’un fonds de placement étranger: toute personne ou société au
 sens de l’art. 123 de la loi du 23 juin 2006 sur les placements collectifs;
-e.
-
-assurance: toute institution au sens de l’art. 3 de la loi du 23 juin 1978 sur la
-surveillance des assurances7;
-
+e.8 assurance: toute institution au sens de l’art. 2 de la loi du 17 décembre 2004
+sur la surveillance des assurances9;
 f.
 
-institution de prévoyance professionnelle: toute institution qui, conformément à l’art. 48 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité8, est inscrite dans le registre de la
-prévoyance professionnelle auprès de l’autorité de surveillance dont elle
+institution de prévoyance professionnelle: toute institution qui, conformément à l’art. 48 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité10, est inscrite dans le registre de
+la prévoyance professionnelle auprès de l’autorité de surveillance dont elle
 relève;
 
 g.
@@ -102,54 +97,112 @@ société de placement et société holding: toute personne morale, société ou
 corporation de droit public qui a pour but principal la gestion durable de participations et qui remplit les conditions fixées dans l’annexe à la présente
 ordonnance;
 
-h.
+h.11 infrastructure des marchés financiers: système de paiement, système de
+règlement des opérations sur titres, dépositaire central ou contrepartie centrale;
+i.12 système de paiement: tout dispositif qui repose sur des règles et procédures
+communes, formellement convenues, et sert à la compensation et au règlement de créances et engagements monétaires;
+j.13 système de règlement des opérations sur titres: tout dispositif qui repose sur
+des règles et procédures communes, formellement convenues, et sert à la
+compensation et au règlement d’opérations sur instruments financiers, en
+particulier sur titres;
+k.14 dépositaire central: tout dispositif qui repose sur des règles et procédures
+communes, formellement convenues, et sert à la conservation centralisée de
+titres;
+l.15 contrepartie centrale: tout dispositif qui repose sur des règles et procédures
+communes, formellement convenues, et intervient entre les parties à un
+contrat négocié sur un ou plusieurs marchés en se substituant au vendeur visà-vis de chaque acheteur et à l’acheteur vis-à-vis de chaque vendeur;
+7
+8
+9
+10
+11
+12
+13
+14
+15
 
-système: tout dispositif qui repose sur des règles et procédures communes,
-formellement convenues, et sert à la compensation et au règlement de créances et engagements monétaires (système de paiement) ou d’opérations sur
-instruments financiers, en particulier sur titres (système de règlement des
-opérations sur titres);
+2
 
-i.
+Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur depuis le
+1er juil. 2007 (RO 2007 2791).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+RS 961.01
+RS 831.40
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
 
-exploitant: toute personne ou société qui met à disposition un système de
-paiement ou un système de règlement des opérations sur titres;
+O de la Banque nationale
 
-j.
+951.131
 
-la Poste: La Poste Suisse selon la loi fédérale du 30 avril 1997 sur la poste9.
-
+m.16 exploitant: toute personne ou société qui exploite une infrastructure des marchés financiers;
+n.17 participant indirect: toute société qui recourt aux services d’une infrastructure des marchés financiers par l’intermédiaire d’un participant direct;
+o.18 risque opérationnel: risque de dysfonctionnement d’une infrastructure des
+marchés financiers ou de pertes financières lié à l’inadéquation ou à la
+défaillance de procédures internes, aux personnes ou aux systèmes ou encore
+à des facteurs externes;
+p.19 risque commercial général: risque de perte, pour l’exploitant d’une infrastructure des marchés financiers, qui n’est pas lié directement à la défaillance
+d’un participant ou à d’autres risques de crédit et de liquidité. Les risques
+commerciaux généraux comprennent également le risque de pertes financières découlant de risques opérationnels ou stratégiques;
+q.20 fonds propres: fonds propres de base pouvant être pris en compte au sens de
+l’art. 18 de l’ordonnance du 29 septembre 2006 sur les fonds propres21;
+r.22 liquidités nettes: actifs réalisables à court terme, déduction faite des engagements à court terme;
+s.23 conditions de marché extrêmes mais plausibles: conditions définies en tenant
+compte des fluctuations extrêmes de prix au cours des 30 dernières années,
+et des fluctuations de prix qui peuvent se produire à l’avenir.
 2 La Banque nationale définit d’autres termes dans l’annexe à la présente ordon-
 
 nance et dans les formules utilisées pour les enquêtes.
 3 Pour le reste, les définitions utilisées par l’Autorité fédérale de surveillance des
 
 marchés financiers (FINMA) dans ses dispositions relatives à l’établissement des
-comptes des banques10 sont déterminantes.11
+comptes des banques24 sont déterminantes.25
 
-6
-7
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
 
-8
-9
-10
-11
-
-2
-
-Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2791).
-[RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
-ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28,
-2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
-Voir actuellement la LF du 17 déc. 2004 (RS 961.01).
-RS 831.40
-RS 783.0
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+RS 952.03
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
 Art. 23 à 27 de l’O du 17 mai 1972 sur les banques et les caisses d’épargne
 (RS 952.02) et Circ.-FINMA 2008/2 Comptabilité – banques, du 20 nov. 2008.
-Nouvelle teneur selon le ch. I de l'O de la BNS du 3 sept. 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de la BNS du 3 sept. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6373).
 
-Ordonnance de la Banque nationale
+3
+
+951.131
+
+Instituts de crédit
 
 Chapitre 2
 Section 1
@@ -160,8 +213,6 @@ Champ d’application
 Art. 3
 
 Objet
-
-951.131
 
 La Banque nationale collecte les données statistiques nécessaires:
 a.
@@ -211,6 +262,8 @@ Enquêtes
 
 1 L’annexe à la présente ordonnance fixe pour chaque enquête:
 
+4
+
 a.
 
 la désignation de l’enquête;
@@ -233,11 +286,8 @@ si, dans le cas d’une personne constituée de plusieurs unités autonomes sur
 le plan de l’organisation, l’enquête porte sur l’ensemble des comptoirs (succursales) en Suisse, sur l’ensemble des comptoirs (succursales) en Suisse et
 à l’étranger ou sur l’ensemble du groupe (comptoirs et filiales en Suisse et à
 l’étranger),
-3
 
-951.131
-
-Instituts de crédit
+O de la Banque nationale
 
 f.
 
@@ -251,14 +301,15 @@ h.
 
 les autres modalités de l’enquête.
 
+951.131
+
 2 Si, pour remplir une tâche légale, la Banque nationale doit disposer d’urgence des
 
 données d’une enquête déterminée, elle fixe pour celle-ci, pendant une période
 limitée, un délai de remise et une fréquence s’écartant de ceux prévus dans l’annexe
 à la présente ordonnance.
-3 Les enquêtes statistiques que la Banque nationale mène auprès de la Poste sont
+3 …26
 
-régies par des dispositions spéciales, arrêtées à l’intention de cette entreprise.
 Art. 6
 
 Enquêtes complémentaires
@@ -288,8 +339,8 @@ d.
 des mesures prévues pour la protection des données.
 
 3 Si une personne soumise à l’obligation de renseigner en fait la demande, la Banque
-nationale rend une décision en application de l’art. 52 LBN sur l’obligation de renseigner, sur l’objet de cette obligation et sur son étendue.
 
+nationale rend une décision en application de l’art. 52 LBN sur l’obligation de renseigner, sur l’objet de cette obligation et sur son étendue.
 Art. 7
 
 Consultation des personnes soumises à l’obligation de renseigner
@@ -298,7 +349,7 @@ La Banque nationale donne aux personnes soumises à l’obligation de renseigner
 leurs associations la possibilité de prendre position avant qu’elle adapte la présente
 ordonnance en vue:
 
-4
+26
 
 a.
 
@@ -309,7 +360,14 @@ b.
 d’introduire une nouvelle enquête ou d’étendre sensiblement une enquête
 existante.
 
-Ordonnance de la Banque nationale
+Abrogé par le ch. I de l’O de la BNS du 10 juin 2013, avec effet au 1er juil. 2013
+(RO 2013 1987).
+
+5
+
+951.131
+
+Instituts de crédit
 
 Section 2
 
@@ -318,8 +376,6 @@ Exécution des enquêtes
 Art. 8
 
 Participation des personnes interrogées
-
-951.131
 
 1 Les personnes soumises à l’obligation de renseigner sont invitées par la Banque
 
@@ -353,7 +409,7 @@ nationale.
 3 Les tiers doivent démontrer qu’ils ont pris toutes les mesures techniques et organi-
 
 sationnelles nécessaires pour traiter ces données conformément à l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données12.
+14 juin 1993 relative à la loi fédérale sur la protection des données27.
 Art. 10
 
 Mode de communication des données
@@ -374,19 +430,19 @@ nées collectées de manière confidentielle. Elles veillent à ce que les donn�
 2 Les communications fournies par les personnes soumises à l’obligation de rensei-
 
 gner sont conservées, après leur exploitation, conformément à la loi fédérale du
-26 juin 1998 sur l’archivage13.
+26 juin 1998 sur l’archivage28.
 
-12
-13
+27
+28
+
+6
 
 RS 235.11
 RS 152.1
 
-5
-
 951.131
 
-Instituts de crédit
+O de la Banque nationale
 
 Chapitre 3
 
@@ -469,11 +525,11 @@ que les engagements déterminants ont atteints à la fin de chacun des trois moi
 
 période d’application qui va du 20 d’un mois au 19 du mois suivant.
 
-6
-
-Ordonnance de la Banque nationale
+7
 
 951.131
+
+Instituts de crédit
 
 3 La moyenne selon l’al. 2 est obtenue en divisant la somme des montants que les
 actifs prévus à l’art. 13 atteignent chaque jour, à la clôture, par le nombre de jours
@@ -499,182 +555,109 @@ Banque nationale pour le nombre de jours de la période d’application concern�
 taux d’intérêt est supérieur de 4 points à la moyenne, pour la période d’application
 concernée, du taux de l’argent au jour le jour en francs. Le SARON (fixing à la fin
 de la journée de négoce) sert de base de calcul. Un montant minimal de 500 francs
-est dû en cas de non-respect de l’exigence.14
+est dû en cas de non-respect de l’exigence.29
 2 La Banque nationale invite la banque à verser les intérêts au plus tard à la fin du
 
 deuxième mois qui suit l’achèvement de la période d’application. Si la banque
 n’accepte pas de verser les intérêts, elle peut demander, dans un délai de 30 jours,
 qu’une décision susceptible de recours soit rendue en vertu de l’art. 52 LBN.
 
-Chapitre 4
-Surveillance des systèmes de paiement et systèmes de règlement
-des opérations sur titres
-Section 1
-Détermination des systèmes de paiement et systèmes de règlement
-des opérations sur titres d’importance systémique
+Chapitre 4 Surveillance des infrastructures des marchés financiers30
+Section 131
+Détermination des infrastructures des marchés financiers
+et des processus opérationnels d’importance systémique
 Art. 18
 
 Obligation d’informer
 
-1 L’obligation d’informer au sens de l’art. 20, al. 1, LBN s’applique:
+1 L’obligation
 
-14
-
+d’informer au sens de l’art. 20, al. 1, LBN visantles exploitants
+d’infrastructures des marchés financiers, s’applique:
 a.
+
+29
+30
+31
+
+8
 
 aux exploitants de systèmes de paiement par lesquels des paiements pour
 une somme (brute) dépassant 25 milliards de francs sont réglés au cours
 d’un exercice annuel;
 
-b.
-
-aux exploitants de systèmes de règlement des opérations sur titres.
-
 Nouvelle teneur selon le ch. I de l’O de la BNS du 3 sept. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6373).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
 
-7
+O de la Banque nationale
+
+b.
 
 951.131
 
-Instituts de crédit
+aux exploitants de systèmes de règlement des opérations sur titres, de dépositaires centraux et de contreparties centrales.
 
-2 L’obligation d’informer s’applique avant même que le système n’entre en activité;
+2 L’obligation d’informer s’applique avant même que l’infrastructure des marchés
 
-les exploitants de systèmes de paiement sont soumis à cette exigence uniquement
-s’il faut s’attendre à ce que la somme prévue à l’al. 1, let. a, soit atteinte dans la
-première année qui suit le commencement de l’activité.
-3 L’obligation d’informer ne s’applique pas aux exploitants de systèmes de paiement
-
-servant à la compensation et au règlement internes de créances et engagements
-monétaires entre clients d’un seul et même intermédiaire financier (systèmes de
-paiement dits internes ou «inhouse»), si l’exploitant est soumis à une surveillance
-prudentielle.
+financiers n’entre en activité; les exploitants de systèmes de paiement sont soumis à
+cette exigence uniquement s’il faut s’attendre à ce que la somme prévue à l’al. 1,
+let. a, soit atteinte dans la première année qui suit le commencement de l’activité.
 Art. 19
 
 Procédure
 
-1 La Banque nationale examine si un système est important ou non pour la stabilité
+1 La Banque nationale établit:
 
-du système financier suisse au sens de l’art. 20, al. 2, LBN. A cette fin, elle demande
-à l’exploitant les informations et documents nécessaires, lui impartit un délai pour la
-remise de ces informations et documents et fixe la forme sous laquelle ils doivent
-être remis.
-2 Avant d’établir si un système est important pour la stabilité du système financier
-suisse et si l’exploitant doit remplir les exigences minimales, la Banque nationale
-donne à ce dernier la possibilité de prendre position et consulte la FINMA15.
-3 Elle informe par écrit l’exploitant de sa conclusion.
-4 Si un exploitant n’est pas d’accord avec la conclusion de la Banque nationale, il
+a.
 
-peut demander, dans un délai de 30 jours, qu’une décision susceptible de recours soit
-rendue en vertu de l’art. 52 LBN.
+si une infrastructure des marchés financiers est importante pour la stabilité
+du système financier suisse au sens de l’art. 20, al. 2, LBN; et
+
+b.
+
+quels processus opérationnels d’une infrastructure des marchés financiers
+d’importance systémique sont importants pour la stabilité du système financier suisse.
+
+2 Elle demande à l’exploitant de lui fournir les informations et documents nécessai-
+
+res dans un délai donné et fixe la forme sous laquelle ils doivent être remis.
+3 Avant d'établir le constat au sens de l’al. 1, elle donne à l’exploitant la possibilité
+
+de prendre position et consulte la FINMA.
+4 Elle informe par écrit l’exploitant de son constat au sens de l’al. 1.
+5 Si l’exploitant n’est pas d’accord avec le constat de la Banque nationale, il peut
+
+demander, dans un délai de 30 jours, qu’elle rende une décision sujette à recours, au
+sens de l’art. 52 LBN.
 Art. 20
 
-Critères définissant les systèmes de paiement et systèmes de
-règlement des opérations sur titres d’importance systémique
+Critères définissant les infrastructures des marchés financiers
+d’importance systémique
 
-1 Un système de paiement ou un système de règlement des opérations sur titres est
+1 Une infrastructure des marchés financiers est importante pour la stabilité du sys-
 
-important pour la stabilité du système financier suisse lorsque:
+tème financier suisse:
 a.
 
-des difficultés opérationnelles ou techniques de ce système peuvent causer
-de graves problèmes de crédit ou de liquidité à des intermédiaires financiers;
-ou que
+si sa non-disponibilité, découlant en particulier de problèmes techniques ou
+opérationnels ou de difficultés financières de l’exploitant, peut causer de
+lourdes pertes ou de graves problèmes de liquidités ou opérationnels à des
+intermédiaires financiers ou à d’autres infrastructures des marchés financiers, ou provoquer des perturbations graves sur les marchés financiers; ou
 
 b.
 
-des difficultés de paiement ou de livraison de certains participants peuvent,
-par le système, se transmettre à d’autres participants et, ainsi, engendrer de
-graves problèmes de crédit ou de liquidité chez des intermédiaires financiers.
+si des difficultés de paiement ou de livraison chez certains de ses participants peuvent se répercuter par cette infrastructure à d’autres participants ou
+à des infrastructures des marchés financiers liées, et peuvent causer à ceux-ci
+de lourdes pertes ou de graves problèmes de liquidités ou opérationnels, ou
+provoquer des perturbations graves sur les marchés financiers.
 
-2 La Banque nationale détermine si un système est important pour la stabilité du
+2 La Banque nationale détermine si une infrastructure des marchés financiers est
 
-système financier suisse en tenant compte en particulier:
-a.
-
-15
-
-8
-
-de la nature des opérations qui sont compensées ou réglées par le système; à
-cet effet, elle examine notamment s’il s’agit d’opérations en monnaies étrangères, d’opérations passées sur le marché monétaire ou sur le marché des
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-
-Ordonnance de la Banque nationale
-
-951.131
-
-capitaux ou d’opérations facilitant la mise en œuvre de la politique monétaire;
-b.
-
-de la somme et du nombre des opérations qui sont compensées ou réglées
-par le système, tant en moyenne qu’aux jours de pointe;
-
-c.
-
-du cercle des participants au système;
-
-d.
-
-des monnaies dans lesquelles des opérations sont compensées ou réglées
-dans le système;
-
-e.
-
-de la nature et du nombre des raccordements existant entre ce système et
-d’autres systèmes de paiement ou de règlement des opérations sur titres;
-
-f.
-
-de la possibilité, pour les participants, de recourir à court terme au système
-d’un autre exploitant pour le règlement d’opérations.
-
-Art. 21
-
-Exemption de l’obligation de respecter des exigences minimales
-
-L’exploitant d’un système de paiement ou d’un système de règlement des opérations
-sur titres ayant son siège à l’étranger est exempté totalement ou partiellement de
-l’obligation de respecter les exigences minimales, lorsque:
-a.
-
-ce système est soumis à une surveillance équivalente d’une autorité étrangère; et que
-
-b.
-
-cette autorité est prête à collaborer en vertu de l’art. 21 LBN.
-
-Section 2
-
-Exigences minimales
-
-Art. 22
-
-Organisation
-
-1 L’exploitant fixe de manière contraignante les buts de son entreprise et les direc-
-
-tives régissant la conduite de son entreprise. Les directives règlent en particulier la
-politique de sécurité, la gestion des risques et les exigences auxquelles doit satisfaire
-le personnel.
-2 L’exploitant
-
-dispose d’une structure d’organisation adaptée à la conduite de
-l’entreprise et aux buts qu’elle doit atteindre. Les tâches, les compétences et les responsabilités tant des organes chargés de la haute direction, de la surveillance et du
-contrôle que de la direction et du personnel doivent être fixées de manière contraignante.
-
-3 Les membres des organes de haute direction, de surveillance et de contrôle ainsi
-
-que ceux de la direction doivent avoir les capacités professionnelles nécessaires à
-l’accomplissement de leurs tâches et jouir d’une réputation irréprochable.
-4 L’exploitant recourt à des procédures propres à lui permettre d’atteindre les buts de
-
-l’entreprise. Parmi ces procédures figurent en particulier des directives claires pour
-l’élaboration et la mise en œuvre de la stratégie d’exploitation, de la politique de
-sécurité et de la gestion des risques, mais aussi des procédures de décision transparentes et une documentation de haute qualité.
+importante pour la stabilité du système financier suisse en tenant compte en particulier:
 
 9
 
@@ -682,148 +665,144 @@ sécurité et de la gestion des risques, mais aussi des procédures de décision
 
 Instituts de crédit
 
-5 L’exploitant veille à ce que les systèmes de contrôle interne et de gestion des risques soient adéquats et s’assure que les dispositions légales, les dispositions des
-autorités de surveillance et de contrôle et les prescriptions internes de l’entreprise
-soient respectées (compliance).
-6 L’exploitant fait vérifier périodiquement, par un organe interne ou externe qualifié,
-
-l’opportunité et le respect des procédures et des conceptions techniques, en particulier dans les domaines de la politique de sécurité et de la gestion des risques.16
-Art. 23
-
-Information du public
-
-1 L’exploitant rend publiques, à intervalles réguliers, toutes les affaires importantes
-
-qui le concernent.
-2 Il donne des informations en particulier sur sa situation patrimoniale, sur ses résul-
-
-tats d’exploitation, sur les grandes lignes de sa structure d’organisation et sur le
-contrôle des risques de crédit et de liquidité.
-Art. 24
-
-Bases contractuelles
-
-1 L’exploitant établit des bases contractuelles qui en particulier:
-
 a.
 
-fixent les conditions de participation au système et d’exclusion de participants;
+des opérations qui sont compensées ou réglées par cette infrastructure; à cet
+effet, elle examine notamment s’il s’agit d’opérations de change, si elles sont
+passées sur le marché monétaire ou sur le marché des capitaux, si elles portent sur des produits dérivés ou si elles facilitent la mise en œuvre de la politique monétaire;
 
 b.
 
-décrivent de manière exhaustive les droits et les obligations de l’exploitant et
-des participants;
+du nombre et du montant des opérations qui sont compensées ou réglées par
+cette infrastructure;
 
 c.
 
-fixent les règles et procédures régissant l’exploitation du système;
+des monnaies dans lesquelles les opérations sont compensées ou réglées par
+cette infrastructure;
 
 d.
 
-définissent le moment à partir duquel une opération est réglée de manière
-irrévocable et inconditionnelle (caractère définitif).
+du nombre, de la valeur nominale et de la monnaie d’émission des instruments financiers conservés de façon centralisée;
 
-2 Les bases contractuelles doivent permettre aux participants d’identifier et de com-
+e.
 
-prendre les risques liés à la participation au système.
-3 L’exploitant conclut des conventions avec les tiers dont les prestations sont essen-
+des participants;
 
-tielles à l’exploitation du système pour régler de manière exhaustive leurs droits et
-leurs obligations réciproques.
-4 L’exploitant vérifie périodiquement que les bases contractuelles portent effet et
+f.
 
-sont applicables conformément aux ordres juridiques concernés; il prend les mesures
-appropriées pour limiter d’éventuels risques juridiques.17
-Art. 25
+des liens existant avec d’autres infrastructures des marchés financiers;
 
-Contrôle des risques de crédit et de liquidité par l’exploitant
+g.
 
-1 L’exploitant s’assure que le caractère définitif des paiements et livraisons de titres
+de la possibilité, pour les participants, de recourir à court terme à une autre
+infrastructure des marchés financiers ou à d’autres processus de compensation et de règlement pour leurs opérations et des risques qui en découlent;
 
-réglés par le système est garanti en temps réel, mais au plus tard à la fin d’une journée de règlement.
-16
-17
+h.
+
+des risques de crédit et de liquidité liés à l’exploitation de cette infrastructure.
+
+Art. 20a
+
+Critères définissant les processus opérationnels
+d’importance systémique
+
+Un processus opérationnel d’une infrastructure des marchés financiers est d’importance systémique:
+a.
+
+si sa non-disponibilité peut causer de lourdes pertes ou de graves problèmes
+de liquidités ou opérationnels à des intermédiaires financiers ou à d’autres
+infrastructures des marchés financiers, ou provoquer des perturbations graves sur les marchés financiers; et
+
+b.
+
+si les participants ne peuvent lui substituer à court terme aucun autre processus opérationnel.
+
+Art. 21
+
+Exemption de l’obligation de respecter des exigences minimales
+
+La Banque nationale peut exempter totalement ou partiellement l’exploitant d’une
+infrastructure des marchés financiers ayant son siège à l’étranger de l'obligation de
+respecter les exigences minimales définies aux art. 22 à 34 et les obligations définies
+aux art. 35 à 37:
 
 10
 
-Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2791).
-Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2791).
+a.
 
-Ordonnance de la Banque nationale
+si cette infrastructure est soumise à une surveillance équivalente de la part
+d’une autorité étrangère; et
+
+b.
+
+si cette autorité est prête à collaborer avec la Banque nationale au sens de
+l’art. 21 LBN.
+
+O de la Banque nationale
 
 951.131
 
-2 Il doit pouvoir déterminer et limiter les risques de crédit et de liquidité des partici-
+Section 232
+Exigences minimales relatives aux infrastructures des marchés
+financiers d’importance systémique
+Art. 22
 
-pants. A cette fin, il surveille en permanence le déroulement, dans le système, des
-opérations de compensation et de règlement, ainsi que le respect des conditions
-régissant la participation au système.
-3 Si un exploitant prend lui-même des risques de crédit ou de liquidité, il doit dispo-
+Gestion d’entreprise et organisation
 
-ser de procédures et d’instruments qui lui permettent de déterminer, de limiter et de
-surveiller en permanence ces risques.
-Art. 26
+1 L’exploitant établit des règles et des procédures appropriées en matière de gestion
 
-Limitation des risques de crédit et de liquidité des participants
-
-1 L’exploitant permet aux participants de déterminer et de limiter en permanence
-
-les risques de crédit et de liquidité qui découlent de la participation au système. Il
-crée des incitations pour que les participants limitent leurs risques de crédit et de
-liquidité.
-2 Pour ce faire, plusieurs procédures et instruments entrent en ligne de compte,
-
-notamment:
+d’entreprise. Il met en place en particulier:
 a.
 
-des facilités pour surmonter des problèmes passagers de liquidités;
+une structure et des principes organisationnels réglant les tâches, les responsabilités, les compétences et les obligations de rendre compte du conseil
+d’administration, de la direction et de la révision interne;
 
 b.
 
-des mécanismes de file d’attente;
+une gestion des risques permettant d’identifier, de mesurer, de piloter et de
+surveiller les risques;
 
 c.
 
-des informations sur l’état actuel du compte, mais aussi, et en temps réel, sur
-les paiements ou livraisons de titres réglés ou en attente; ou
+un système de contrôle interne garantissant notamment le respect des dispositions légales, des dispositions des autorités de surveillance et de contrôle et
+des prescriptions internes de l’entreprise (compliance).
 
-d.
+2 Il se dote d’instruments permettant de déterminer les besoins des participants en
 
-la politique de tarification des opérations.
+matière de prestations de l’infrastructure des marchés financiers.
+3 La contrepartie centrale dispose d’un comité des risques comprenant des représen-
 
-Art. 27
+tants des participants directs et indirects et des membres non exécutifs du conseil
+d’administration.
+4 Les exigences selon les al. 1 à 3 ne s’appliquent pas si l’exploitant est soumis à la
 
-Exigences supplémentaires à l’égard des exploitants de
-systèmes particuliers
+surveillance de la FINMA et qu’il est de ce fait tenu d’appliquer des dispositions
+identiques.
+Art. 22a
 
-1 L’exploitant d’un système de compensation de créances réciproques («netting»)
+Conseil d’administration, direction et révision interne
 
-s’assure que le règlement des opérations est effectué en temps voulu, même si les
-deux participants ayant les plus gros montants d’engagements à régler dans le système ne peuvent s’acquitter de leurs obligations.
-2 Si un exploitant joue le rôle de contrepartie centrale, il prend des mesures appro-
+1 Les membres du conseil d’administration et de la direction jouissent d’une réputa-
 
-priées pour pouvoir couvrir ses propres pertes, dues à la défaillance de participants,
-et pour que le règlement des opérations soit effectué en temps voulu, même si les
-deux participants vis-à-vis desquels il a les plus grosses positions risque ne peuvent
-s’acquitter de leurs obligations.
-3 L’exploitant d’un système servant au règlement d’engagements réciproques découlant d’opérations sur titres ou d’opérations de change permet aux participants
-d’éviter de prendre des risques de règlement et crée à cet effet des incitations.
-4 Aux fins visées par le présent article, plusieurs procédures et instruments entrent en
+tion irréprochable et ont l’expérience et les qualifications nécessaires pour accomplir
+leurs tâches. Le conseil d’administration soumet régulièrement son activité à une
+évaluation.
+2 Le conseil d’administration comprend des membres qui n’appartiennent pas à la
+direction.
+3 Il définit les principes régissant la gestion des risques. Il approuve les plans au sens
+des art. 26 et 31, al. 4, ainsi que la stratégie et les plans de continuité de l’activité au
+sens de l’art. 32b, al. 4.
+4 La révision interne est indépendante de la direction et rend compte de son activité
 
-ligne de compte, notamment:
-a.
+au conseil d’administration ou à l’un de ses comités. Elle dispose de ressources
+suffisantes, d’un droit d’examen et d’un droit d’accès illimités pour l’ensemble des
+documents, supports de données et systèmes de traitement de l’information.
 
-des facilités pour surmonter des problèmes passagers de liquidités;
+32
 
-b.
-
-des limites de crédit convenues bilatéralement ou multilatéralement;
-
-c.
-
-des garanties constituées par les participants;
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
 
 11
 
@@ -831,264 +810,1019 @@ des garanties constituées par les participants;
 
 Instituts de crédit
 
-d.
+5 Les exigences selon les al. 1 à 4 ne s’appliquent pas si l’exploitant est soumis à la
 
-un fonds, une police d’assurance, une garantie fournie par un tiers ou une
-dotation en fonds propres; ou
+surveillance de la FINMA et qu’il est de ce fait tenu d’appliquer des dispositions
+identiques.
+Art. 22b
 
-e.
+Documentation et conservation
 
-le règlement des engagements réciproques selon le principe «livraison contre
-paiement» ou «livraison contre livraison», dans les opérations sur titres, et
-selon le principe «paiement contre paiement», dans les opérations de change.
+1 L’exploitant enregistre les principales prestations fournies et les principales activi-
 
-Art. 28
+tés exercées, et conserve la totalité des enregistrements pour une durée de dix ans.
+2 La contrepartie centrale assure notamment l’enregistrement standardisé de tous les
 
-Moyen de paiement
+détails des opérations qu’elle compense, des créances et engagements de ses participants, et de ses communications à des personnes morales qui collectent et conservent
+les enregistrements relatifs aux produits dérivés (référentiels centraux).
+3 Les exigences selon les al. 1 et 2 ne s’appliquent pas si l’exploitant est soumis à la
 
-1 Dans les systèmes de paiement et systèmes de règlement des opérations sur titres,
+surveillance de la FINMA et qu’il est de ce fait tenu d’appliquer des dispositions
+identiques.
+Art. 23
 
-les créances monétaires doivent être éteintes de préférence par le transfert d’avoirs à
-vue auprès d’une banque centrale.
-2 L’utilisation d’un autre moyen de paiement est admise à condition:
+Bases contractuelles
 
+1 Les bases contractuelles de l’infrastructure des marchés financiers fixent notam-
+
+ment:
 a.
 
-que, pour des raisons opérationnelles, techniques ou juridiques, le règlement
-avec des avoirs à vue auprès d’une banque centrale soit impossible ou difficilement possible; et
+les conditions régissant la participation et les critères de suspension et
+d’exclusion d’un participant;
 
 b.
 
-que le moyen de paiement utilisé offre, sous l’angle des risques de crédit et
-de liquidité, une sécurité proche de celle des avoirs à vue auprès d’une banque centrale.
+les droits et obligations de l’exploitant et des participants;
 
-Art. 29
+c.
 
-Sécurité
+les règles et procédures régissant l’exploitation de l’infrastructure des marchés financiers;
 
-1 Le système doit, pendant l’ensemble du processus de traitement des opérations,
+d.
 
-satisfaire à des exigences de sécurité élevées en matière de disponibilité, d’intégrité,
-de confidentialité et de reproductibilité. Les travaux de développement et d’entretien
-ne doivent pas nuire au respect de ces exigences.
-2 L’exploitant
+les règles et procédures applicables en cas de défaillance d’un participant;
 
-doit appliquer des normes reconnues en matière de sécurité de
-l’information. Tous les trois ans, il fait examiner de manière approfondie, par un
-organe externe qualifié, l’opportunité des normes choisies et le respect de celles-ci;
-les autres années, un organe externe ou interne qualifié et indépendant procède à cet
-examen en opérant des contrôles aléatoires.
-Art. 30
+e.
 
-Disponibilité du système
+les droits et obligations mutuels en cas de raccordement avec d’autres infrastructures des marchés financiers;
 
-1 L’exploitant définit, pour divers scénarios, la durée tolérable de l’atteinte à la dis-
+f.
 
-ponibilité du système.
-2 Il
+les obligations relatives à la livraison d’instruments physiques ou de matières premières.
 
-prend les mesures techniques et organisationnelles nécessaires pour rétablir
-l’exploitation ordinaire dans le laps de temps fixé et pour garantir la compensation et
-le règlement des opérations à la fin de la journée de règlement au plus tard. Une fois
-par année ou après d’importantes modifications apportées au système, la planification pour cas d’urgence et les procédures à appliquer en cas de difficultés opérationnelles ou techniques doivent être vérifiées et testées avec succès.
+2 L’exploitant vérifie périodiquement que les bases contractuelles portent effet et
+
+sont applicables conformément aux ordres juridiques concernés, il prend les mesures
+nécessaires pour limiter les risques juridiques.
+Art. 23a
+
+Transparence
+
+1 L’exploitant publie régulièrement les grandes lignes de toutes les informations
+
+importantes qui concernent l’infrastructure des marchés financiers, et notamment:
 
 12
 
-Ordonnance de la Banque nationale
+a.
+
+le fonctionnement de l’infrastructure des marchés financiers;
+
+b.
+
+la structure organisationnelle de l’exploitant;
+
+c.
+
+les droits et obligations des participants;
+
+d.
+
+les conditions régissant la participation et les critères de suspension et
+d’exclusion d’un participant;
+
+O de la Banque nationale
 
 951.131
 
-3 L’exploitant dispose d’un système principal et d’au moins un système de rempla-
+e.
 
-cement qui satisfait pour l’essentiel aux mêmes exigences que le système principal.
-Les emplacements du système principal et du système de remplacement sont déterminés sur la base d’une analyse de risques. Un passage du système principal au système de remplacement ou inversement doit pouvoir être effectué dans le laps de
-temps fixé et sans la perte d’opérations confirmées.
-Art. 31
+les règles et procédures applicables en cas de défaillance d’un participant;
 
-Intégrité et confidentialité des données
+f.
 
-1 L’exploitant prend les mesures propres à assurer l’intégrité des données afférentes
+les règles et procédures au sens de l’art. 24b qui lui permettent de détenir,
+d’enregistrer et de transférer de façon séparée les garanties et les créances et
+engagements de participants directs et indirects;
 
-aux opérations compensées ou réglées par son système. Par des mesures adéquates et
-des contrôles efficaces, il garantit le traitement exact et complet des opérations.
-2 L’exploitant prend les mesures propres à assurer la confidentialité des données, en
+g.
 
-particulier lors de leur transfert.
-Art. 32
+le nombre et le montant agrégés des opérations;
 
-Reproductibilité
+h.
 
-1 L’exploitant s’assure que les opérations sont enregistrées à toutes les étapes impor-
+le nombre, la valeur nominale et la monnaie d’émission des titres conservés
+de façon centralisée;
 
-tantes du traitement, en particulier à l’entrée et à la sortie de son système.
-2 Les interventions manuelles dans le système, telles que les modifications du logi-
+i.
 
-ciel ou des paramètres du système, doivent être enregistrées et surveillées.
-3 Les erreurs dans le traitement et les perturbations affectant le système doivent être
+la tarification des prestations fournies par l’infrastructure des marchés financiers, ainsi que les conditions d’octroi de réductions.
 
-enregistrées rapidement et de manière standardisée.
-Art. 33
+2 Il publie des informations conformément aux prescriptions des organismes interna-
 
-Principe du libre accès
+tionaux compétents.
+Art. 24
 
-1 La participation au système est ouverte à toutes les personnes sous réserve des al. 2
+Admission et exclusion
 
-et 3 ci-dessous.
-2 L’exploitant peut faire dépendre la participation de conditions telles que la néces-
+1 L’exploitant accorde un accès libre et non discriminatoire à ses prestations.
+2 Il peut limiter l’accès si une telle limitation permet de réduire les risques ou
 
-sité, pour le candidat, d’assurer une surveillance appropriée, de justifier de moyens
-financiers suffisants et de disposer de capacités suffisantes sur les plans technique et
-opérationnel.
-3 Il peut limiter l’accès au système si une telle limitation permet de réduire les ris-
+d’accroître l’efficacité de l’infrastructure des marchés financiers et que ces effets ne
+peuvent être atteints par d’autres mesures. Il peut notamment soumettre la participation à des critères opérationnels, techniques, financiers ou juridiques.
+3 S’il souhaite restreindre l’accès à ses prestations pour des raisons d’efficacité, la
 
-ques ou d’accroître l’efficacité et que ces effets ne peuvent être atteints par d’autres
-mesures. Si l’accès à un système est limité pour des raisons d’efficacité, la Banque
-nationale, lorsqu’elle examine le cas, consulte la Commission de la concurrence
-(COMCO).
-4 L’exploitant fixe les conditions de participation et les rend publiques.
+Banque nationale, lorsqu’elle examine le cas, consulte la Commission de la concurrence.
+4 Il surveille en permanence le respect des conditions de participation.
+5 Il fixe les critères et les modalités de suspension et d’exclusion des participants qui
 
-Art. 34
+ne remplissent plus les conditions.
+6 Il informe immédiatement le participant concerné de sa suspension ou de son
 
-Exclusion de participants
+exclusion.
+Art. 24a
 
-1 Les conditions de participation règlent les cas dans lesquels un participant est exclu
+Défaillance d’un participant
 
-temporairement ou durablement du système.
+1 L’exploitant établit des règles et des procédures permettant de gérer la défaillance
+
+d’un participant et de réduire au minimum les risques de crédit et de liquidité qui en
+résultent pour l’infrastructure des marchés financiers. Ces règles et procédures lui
+permettent de remplir ses engagements à leur échéance.
+2 Les règles et procédures prescrivent notamment:
+
+a.
+
+dans quel ordre l'exploitant recourt aux garanties et autres ressources financières pour couvrir les pertes (modèle en cascade);
+
+b.
+
+les critères de répartition des pertes qui ne sont pas couvertes par des garanties ou d’autres ressources financières;
+
+c.
+
+les critères de gestion des problèmes de liquidités;
 
 13
+
+951.131
+d.
+
+Instituts de crédit
+
+les modalités de reconstitution des garanties et autres ressources financières
+utilisés pour couvrir des pertes ou surmonter des problèmes de liquidités
+après la défaillance d’un participant.
+
+3 L’exploitant vérifie et teste ces règles et procédures au moins une fois par an.
+
+Art. 24b
+
+Séparation et transmissibilité
+
+1 La contrepartie centrale conserve des enregistrements et tient une comptabilité
+
+séparés qui lui permettent de distinguer:
+a.
+
+les garanties, créances et engagements de ses participants de ses propres actifs, créances et engagements;
+
+b.
+
+les garanties, créances et engagements d’un participant direct de ceux des
+autres participants directs;
+
+c.
+
+les garanties, créances et engagements détenus au nom d’un participant indirect de ceux du participant direct correspondant, pour autant que le participant direct ne fasse pas lui-même une telle distinction ou ne soit pas tenu de
+le faire.
+
+2 La
+
+contrepartie centrale propose à chaque participant direct de détenir et
+d’enregistrer ensemble (ségrégation collective des clients) ou séparément (ségrégation individuelle par client) les garanties, créances et engagements des participants
+indirects qui ont accès à elle par le participant direct.
+
+3 Elle prévoit des procédures permettant le transfert des garanties, créances et enga-
+
+gements détenus par un participant défaillant pour le compte d’un participant indirect vers un autre participant désigné par ce dernier pour autant:
+a.
+
+que la transmissibilité soit autorisée dans le cadre des ordres juridiques déterminants; et
+
+b.
+
+que l’autre participant se soit engagé par contrat vis-à-vis du participant indirect à reprendre ses garanties et ses créances et engagements.
+
+4 Si la transmissibilité aux termes de l’al. 3 n’est pas possible, les contreparties
+
+centrales prévoient une procédure qui offre une protection comparable des garanties
+et créances et engagements des participants indirects.
+5 Les dépositaires centraux de titres séparent, dans les titres dont ils assurent la
+
+conservation centralisée, ceux de chaque participant d’avec ceux de tous les autres et
+d’avec leurs propres actifs. Ils favorisent la séparation des titres de chaque participant direct d’avec ceux des participants indirects qui ont accès à eux par le participant direct.
+Art. 25
+
+Moyens de paiement
+
+1 L’infrastructure
+
+des marchés financiers règle les paiements en transférant des
+avoirs à vue auprès d’une banque centrale, si cela est possible et réalisable.
+
+14
+
+O de la Banque nationale
+
+951.131
+
+2 Dans le cas contraire, elle recourt à un moyen de paiement présentant des risques
+
+de crédit et de liquidité faibles ou inexistants. L’exploitant s’efforce de réduire ces
+risques au minimum et les surveille en permanence.
+Art. 25a
+
+Règlement définitif
+
+1 Les règles de l’infrastructure des marchés financiers fixent le moment à partir
+
+duquel:
+a.
+
+un ordre de paiement ou de transfert de titres ne peut plus être modifié ou
+révoqué;
+
+b.
+
+un paiement ou un transfert de titres est réglé.
+
+2 L’infrastructure des marchés financiers règle les paiements et les transferts de titres
+
+en temps réel, et au plus tard à la fin du jour de valeur.
+Art. 25b
+
+Infrastructures des marchés financiers pour le règlement
+d’engagements liés
+
+L’exploitant d’une infrastructure des marchés financiers destinée au règlement
+d’engagements liés entre eux permet aux participants d’éviter les risques de règlement; à cette fin, il garantit qu’un engagement n’est réglé que si le règlement de
+l’autre engagement est assuré.
+Art. 25c
+
+Dépositaires centraux de titres
+
+1 Les dépositaires centraux de titres établissent des règles, des procédures et des
+
+mécanismes de contrôle permettant de réduire au minimum les risques découlant de
+la conservation et du transfert de titres.
+2 Ils offrent à leurs participants la possibilité de détenir les titres sous une forme
+
+immobilisée ou sous une forme dématérialisée en les inscrivant dans un compte de
+titres.
+3 Pour les titres qu’ils conservent de façon centralisée, ils interdisent aux participants
+
+tout découvert sur les comptes de titres.
+4 Ils vérifient quotidiennement que le nombre des titres qui leur sont remis par un
+
+émetteur correspond à celui saisi dans les comptes de titres des participants.
+Art. 26
+
+Maintien et clôture de processus opérationnels
+d’importance systémique
+
+1 L’exploitant identifie les scénarios pouvant menacer la poursuite de l’activité et
+
+élabore un plan prévoyant:
+a.
+
+en cas de risque d’insolvabilité ou de tout scénario pouvant menacer la poursuite de l’activité, de maintenir les processus opérationnels d’importance
+systémique ou d’y mettre fin en bon ordre;
+
+b.
+
+en cas de cessation volontaire de l’activité, de mettre fin en bon ordre aux
+processus opérationnels d’importance systémique.
+15
 
 951.131
 
 Instituts de crédit
 
-2 L’exclusion d’un participant doit être annoncée immédiatement à ce dernier, aux
+2 Le plan comprend notamment une description des mesures que l’exploitant doit
 
-autres participants, à la Banque nationale et à l’autorité compétente en matière de
-surveillance des marchés financiers.
+prendre et des ressources nécessaires à la mise en œuvre de ces mesures. Il prévoit
+un délai approprié permettant aux participants de se raccorder à une autre infrastructure.
+Art. 27
 
-Section 3
-Vérification du respect des exigences minimales et procédure
-Art. 35
+Principes de la gestion des risques
 
-Obligation de renseigner imposée à l’exploitant
+1 L’exploitant
 
-1 L’exploitant doit fournir à la Banque nationale tous les renseignements et docu-
+établit une méthode d’identification, de mesure, de gestion et de
+surveillance intégrés des principaux risques, et particulièrement des risques juridiques, des risques opérationnels, des risques de crédit et des risques de liquidité.
 
-ments dont elle a besoin pour vérifier que les exigences minimales prévues aux
-art. 22 à 34 sont respectées.
-2 Il doit permettre à la Banque nationale, ou à un tiers que celle-ci a désigné,
+2 Il met en place des procédures et des instruments de gestion des risques de crédit et
 
-d’inspecter sur place toutes les installations dont il dispose si cette inspection est
-nécessaire à la vérification du respect des exigences minimales.
-Art. 36
+de liquidité en tenant compte de leurs incidences sur les participants et sur le
+système financier. Il s’efforce notamment d’éviter des effets procycliques.
+3 Il met à disposition des instruments et crée des incitations afin que les participants
 
-Remise de rapports et d’informations à la Banque nationale
+puissent gérer et limiter en permanence les risques auxquels eux-mêmes ou
+l’infrastructure des marchés financiers sont exposés.
+Art. 28
 
-1 L’exploitant remet chaque année un rapport à la Banque nationale sur le respect
+Gestion des risques de crédit
 
-des exigences minimales.
-2 Il lui remet également chaque année les documents ci-dessous:
+1 L’exploitant identifie, mesure, gère et surveille ses risques de crédit au moyen de
+
+procédures et d’instruments adéquats.
+2 Il dispose de garanties au sens de l’art. 28a en quantité suffisante pour couvrir, vis-
+
+à-vis de chaque participant, les risques de crédit, tant effectifs que potentiels, avec
+un niveau de confiance élevé. Il vérifie régulièrement que cette exigence est respectée.
+Art. 28a
+
+Garanties
+
+1 Pour couvrir les risques, l’exploitant accepte exclusivement des garanties liquides
+
+présentant de faibles risques de crédit et de marché.
+2 Il évalue les garanties avec prudence. Il applique des décotes qui sont appropriées
+
+même dans des conditions de marché extrêmes mais plausibles, et les valide régulièrement.
+3 Il évite toute concentration de risques liés aux garanties. Il fixe des limites de
+
+concentration afin de favoriser la diversification des garanties et vérifie que ces
+limites sont respectées. Il s’assure que les participants ne livrent pas de garanties
+susceptibles de subir de fortes pertes de valeur s’ils sont défaillants.
+4 Il veille à pouvoir disposer des garanties en temps opportun. Cela s’applique no-
+
+tamment aux garanties:
+
+16
 
 a.
 
-rapport de gestion;
+conservées à l’étranger;
 
 b.
 
-bases contractuelles;
+provenant d’émetteurs étrangers; ou
 
 c.
 
-fondements de l’organisation;
+libellées en monnaies étrangères.
+
+O de la Banque nationale
+
+Art. 28b
+
+951.131
+
+Ressources financières et modèle en cascade
+des contreparties centrales
+
+1 Les contreparties centrales limitent leurs risques de crédit vis-à-vis de leurs partici-
+
+pants en prélevant sur les garanties au sens de l’art. 28a des dépôts de garantie
+initiaux (initial margins), des marges de variation (variation margins) et des contributions au fonds de défaillance (default fund).
+2 Elles évaluent les garanties ainsi que les créances et engagements des participants
+
+aux prix actuels du marché et prélèvent au moins une fois par jour des marges
+(dépôts de garantie initiaux et marges de variation) si des seuils prédéfinis sont
+dépassés. Elles sont de plus habilitées à procéder à des appels de marge en cours de
+journée et sont en mesure de le faire.
+3 Les marges et les contributions au fonds de défaillance couvrent les risques de
+
+crédit, effectifs et potentiels, dans un grand nombre de scénarios. Ceux-ci comprennent notamment la défaillance, dans des conditions de marché extrêmes mais plausibles, du participant ou groupe de participants et des deux participants ou groupes de
+participants vis-à-vis desquels les contreparties centrales présentent les risques de
+crédit potentiels les plus élevés. Un groupe de participants comprend l’ensemble des
+participants appartenant à un même groupe d’entreprises.
+4 Pour
+
+couvrir les pertes éventuelles en cas de défaillance d’un participant, les
+contreparties centrales recourent aux garanties et aux fonds propres dans l’ordre
+suivant:
+a.
+
+marges du participant défaillant;
+
+b.
+
+contributions au fonds de défaillance du participant défaillant;
+
+c.
+
+fonds propres spécialement affectés de la contrepartie centrale concernée,
+dont la proportion par rapport au total de ses fonds propres doit être substantielle;
 
 d.
 
-rapports de l’organe de révision;
+contributions au fonds de défaillance des participants non défaillants.
+
+Art. 28c
+
+Calcul des marges des contreparties centrales
+
+1 Les dépôts de garantie initiaux d’un participant couvrent les risques de crédit
+
+auxquels serait exposée la contrepartie centrale concernée en cas de défaillance du
+participant, en raison des variations de prix de marché attendues sur une durée
+appropriée, avec un niveau de confiance d’au moins 99,5 % pour les produits dérivés
+négociés hors bourse et 99% pour les autres instruments financiers.
+2 La durée appropriée visée à l’al. 1 correspond à la durée écoulée entre le dernier
+
+versement de marge de variation et la date attendue pour la liquidation ou la couverture des créances et engagements en cas de défaillance d’un participant. Elle est d’au
+moins cinq jours ouvrables pour les produits dérivés négociés hors bourse et d’au
+moins deux jours ouvrables pour les autres instruments financiers.
+3 Pour calculer les dépôts de garantie initiaux, les contreparties centrales se réfèrent
+
+aux variations de prix de marché des instruments financiers sous-jacents aux créances et engagements, sur une période couvrant au moins les douze mois précédents.
+
+17
+
+951.131
+
+Instituts de crédit
+
+Elles peuvent choisir d’autres périodes, en sus ou à la place, s’il en résulte des
+dépôts de garantie initiaux plus élevés.
+4 Les contreparties centrales qui compensent les créances et les engagements d’un
+
+participant pour calculer le montant de ses dépôts de garantie initiaux, s’appuient, au
+sujet des corrélations des instruments financiers sous-jacents à ces créances et engagements, sur des hypothèses appropriées même en cas de conditions de marché
+extrêmes mais plausibles.
+5 Les marges de variation couvrent les risques de crédit en cours découlant des
+
+fluctuations effectives des prix du marché, compte tenu des seuils prédéfinis.
+Art. 28d
+
+Contrôle des risques par les contreparties centrales
+
+1 Les contreparties centrales vérifient:
+
+a.
+
+quotidiennement, à l’aide de contrôles a posteriori, que les dépôts de garantie initiaux demandés sont conformes aux dispositions de l’art. 28c, al. 1;
+
+b.
+
+quotidiennement, à l’aide de simulations de crise, que les dépôts de garantie
+initiaux et contributions au fonds de défaillance demandés sont conformes
+aux dispositions de l’art. 28b, al. 3;
+
+c.
+
+une fois par mois, comment évoluent les dépôts de garantie initiaux si l’on
+fait varier les hypothèses et paramètres de calcul retenus;
+
+d.
+
+une fois par mois, les scénarios, modèles, hypothèses et paramètres à la base
+des simulations de crise;
 
 e.
 
-indications sur les participants au système.
+au moins une fois par an, l’intégralité de leur modèle de gestion des risques
+de crédit et sa mise en œuvre.
 
-3 Il transmet à la Banque nationale, tous les trimestres et conformément à ses ins-
+2 Si elles constatent des lacunes lors des vérifications effectuées conformément à
 
-tructions, les données relatives:
+l’al. 1, elles prennent les mesures nécessaires pour satisfaire aux exigences.
+Art. 29
+
+Gestion des risques de liquidité
+
+1 L’exploitant identifie, mesure, gère et surveille ses risques de liquidité au moyen
+
+de procédures et d’instruments appropriés.
+2 Il dispose de liquidités au sens de l’al. 4 en quantité suffisante pour honorer ses
+
+obligations de paiement dans toutes les monnaies, à leur échéance, y compris dans
+différents scénarios de crise. Il applique des décotes sur les liquidités définies à
+l’al. 4, qui conviennent même dans des conditions de marché extrêmes mais plausibles.
+3 Il choisit les scénarios de crise en incluant les événements suivants dans des condi-
+
+tions de marché extrêmes mais plausibles:
 a.
 
-aux opérations compensées et réglées;
+18
+
+la défaillance d’un participant ou groupe de participants qui génèrerait pour
+l’infrastructure des marchés financiers l’obligation de paiement globale la
+plus élevée;
+
+O de la Banque nationale
+
+951.131
 
 b.
 
-au contrôle des risques de crédit et de liquidité de l’exploitant et des participants.
+en outre, pour une contrepartie centrale, la défaillance de deux participants
+ou groupes de participants qui génèrerait pour la contrepartie centrale
+l’obligation de paiement globale la plus élevée;
 
-4 Il transmet tous les mois à la Banque nationale:
+c.
 
+la défaillance du principal fournisseur de liquidités pour chacune des cinq
+monnaies dans lesquelles l’infrastructure des marchés financiers présente les
+obligations de paiement les plus élevées.
+
+4 Sont considérés comme liquidités au sens de l'al. 2 dans une monnaie dite de
+
+référence:
 a.
 
-les données relatives à la disponibilité du système, aux pannes et perturbations qu’il a subies, en précisant les causes et les mesures prises (statistique
-d’exploitation et rapport de production);
+les avoirs en espèces détenus dans cette monnaie auprès d’une banque centrale ou d’un établissement financier solvable;
 
 b.
 
-les résultats des tests sur les procédures de secours prévus à l’art. 30, al. 2.
+les avoirs en espèces qui sont libellés dans d’autres monnaies et qu’il est
+possible de convertir en temps opportun dans la monnaie de référence par
+des opérations de change;
 
-5 La Banque nationale fixe, en accord avec l’exploitant, les délais, les dates et le
+c.
 
-mode de remise des documents et des informations prévus aux al. 1 à 4.
-6 L’exploitant informe spontanément et immédiatement la Banque nationale:
+les limites non couvertes (lignes de crédit) fixées par contrat, ouvertes et utilisables sans nouvelle décision d’octroi de crédit, dans la monnaie de référence, auprès d’un établissement financier solvable;
 
-14
+d.
 
-Ordonnance de la Banque nationale
+les garanties, au sens de l’art. 28a, et actifs qu’il est possible de convertir en
+temps opportun, par des opérations de vente, en avoirs en espèces dans la
+monnaie de référence;
+
+e.
+
+les garanties, au sens de l’art. 28a, et actifs qu’il est possible, en temps
+opportun, de convertir en avoirs en espèces dans la monnaie de référence
+auprès de banques centrales ou d’établissements financiers solvables, au
+moyen de lignes de crédit couvertes fixées par contrat ou de limites pour
+pensions de titres fixées par contrat.
+
+5 L’exploitant diversifie ses fournisseurs de liquidités et évite la concentration de
+
+risques pour les garanties et les actifs au sens de l’al. 4, let. d et e.
+6 L’exploitant:
+
+a.
+
+contrôle quotidiennement, par des simulations de crise, si l’exigence au sens
+de l’al. 2 est remplie;
+
+b.
+
+examine au moins chaque trimestre la solvabilité et la capacité du fournisseur de liquidités d’honorer ses engagements.
+
+Art. 30
+
+Gestion des risques de conservation et de placement
+
+1 L’exploitant identifie, mesure, gère et surveille ses risques de conservation et de
+
+placement au moyen de procédures et d’instruments appropriés.
+2 S’il conserve auprès de tiers ses propres actifs ou des garanties et des actifs appar-
+
+tenant à des participants, il est tenu de réduire les risques y afférents. Il conserve
+notamment les garanties et les actifs auprès d’établissements financiers solvables
+faisant si possible l’objet d’une surveillance et prend les mesures nécessaires pour
+que ces garanties et ces actifs soient disponibles en cas de besoin.
+
+19
+
+951.131
+
+Instituts de crédit
+
+3 Sa stratégie de placement s’inscrit dans sa stratégie de gestion des risques et
+n’autorise que les placements liquides ne présentant que de faibles risques de crédit
+et de marché. Il évite la concentration de risques et informe ses participants de sa
+stratégie de placement, en particulier pour ce qui a trait à la réutilisation éventuelle
+de garanties fournies par ces derniers.
+
+Art. 31
+
+Gestion des risques commerciaux généraux
+
+1 L’exploitant identifie, mesure, gère et surveille ses risques commerciaux généraux
+
+au moyen de procédures et d’instruments appropriés.
+2 En vue de couvrir les pertes résultant des risques commerciaux généraux, il détient
+
+des fonds propres et des liquidités nettes. Ceux-ci doivent permettre la mise en
+œuvre du plan au sens de l’art. 26; les dépenses courantes d’exploitation doivent
+toutefois être couvertes pendant une période d’au moins six mois.
+3 Les garanties et autres ressources financières spécialement affectées, notamment
+
+les fonds propres au sens de l’art. 28b, al. 4, let. c, qui sont utilisées pour couvrir les
+pertes résultant de la défaillance de participants ou d’autres risques de crédit et de
+liquidité conformément aux art. 28, 28b, 28c et 29, ne sont pas prises en compte
+pour satisfaire à l’exigence définie à l’al. 2.
+4 L’exploitant établit un plan pour se procurer des fonds propres supplémentaires si
+
+ceux-ci ne remplissent plus l’exigence au sens de l’al. 2.
+Art. 32
+
+Gestion des risques opérationnels
+
+L’exploitant identifie, mesure, gère et surveille ses risques opérationnels au moyen
+de procédures et d’instruments appropriés en vue de garantir notamment la sécurité
+de l’information et la continuité des processus opérationnels. Ce faisant, il se base
+sur des normes reconnues.
+Art. 32a
+
+Sécurité de l’information
+
+1 L’exploitant met en place un système applicable à l’échelle de l’entreprise et une
+
+structure d’organisation appropriée lui permettant de planifier, d’exécuter, de surveiller et d’améliorer la gestion des tâches et des activités portant sur la sécurité de
+l’information (gestion de la sécurité de l’information).
+2 Il fixe des objectifs appropriés en ce qui concerne la disponibilité, l’intégrité, la
+
+confidentialité, la reproductibilité, l’authenticité, l’imputabilité et la non-répudiation
+des informations, notamment des données relatives aux opérations compensées ou
+réglées par l’intermédiaire de l’infrastructure des marchés financiers (objectifs de
+sécurité de l’information).
+3 Il prend des mesures organisationnelles et techniques afin d’atteindre les objectifs
+
+de sécurité de l’information, et ce tant en période normale d’exploitation que lors de
+travaux de développement et de maintenance ou si le nombre des transactions est
+provisoirement plus élevé. Il prend notamment les dispositions nécessaires pour:
+
+20
+
+O de la Banque nationale
 
 951.131
 
 a.
 
-des modifications qu’il envisage d’apporter aux buts de l’entreprise et à la
-stratégie, au sens de l’art. 22, al. 1 et 4, ainsi que des litiges d’une certaine
-importance;
+identifier, analyser et évaluer les menaces internes et externes à l’entreprise
+qui pèsent sur la sécurité de l’information et, au besoin, mettre en œuvre des
+mesures de protection;
 
 b.
 
-des événements qui ont restreint de manière importante la disponibilité du
-système selon l’art. 30.
-
-Art. 3718
-
-Modification des bases contractuelles
-
-1 L’exploitant
-
-informe suffisamment tôt la Banque nationale des modifications
-apportées aux bases contractuelles si ces modifications portent sur:
-a.
-
-la gestion des risques, en particulier les procédures de contrôle des risques
-de crédit et de liquidité;
-
-b.
-
-le moyen de paiement utilisé dans le système;
+garantir la sécurité physique des installations de traitement de l’information;
 
 c.
 
-les conditions régissant la participation au système;
+assurer l’exploitation sûre et continue des installations de traitement de
+l’information;
 
 d.
 
+régler, consigner et évaluer les accès aux informations et aux installations de
+traitement de l’information;
+
+e.
+
+protéger les données contre la perte, la fuite et l’accès non-autorisé, mais
+aussi contre tout autre risque de traitement comme la négligence, la fraude,
+une administration déficiente ou une conservation inappropriée;
+
+f.
+
+garantir la sécurité de la sauvegarde et de la transmission des données sensibles;
+
+g.
+
+assurer le traitement complet et correct des opérations;
+
+h.
+
+enregistrer et vérifier les opérations aux principaux stades de traitement, notamment lors de leur saisie dans le système de traitement de l’information,
+mais aussi lors de leur sortie;
+
+i.
+
+enregistrer et surveiller les interventions dans le système de traitement de
+l’information, telles que les adaptations de logiciels ou les modifications de
+paramètres;
+
+j.
+
+enregistrer et évaluer rapidement et de manière standardisée les erreurs de
+traitement et les perturbations affectant le système de traitement de l’information.
+
+4 L’exploitant réexamine régulièrement la pertinence et la réalisation des objectifs de
+sécurité de l’information au sens de l’al. 2.
+
+Art. 32b
+
+Continuité de l’activité
+
+1 L’exploitant met en place un système applicable à l’échelle de l’entreprise en cas
+
+de sinistres, permettant de maintenir les processus opérationnels, et notamment ceux
+d’importance systémique, ou de les rétablir en temps opportun.
+2 Il détermine les ressources nécessaires (immeubles, collaborateurs, installations
+
+techniques, données, prestataires externes) pour chaque domaine d’activité et évalue
+les conséquences d’une défaillance partielle ou complète de ces ressources sur les
+processus opérationnels, et notamment ceux d’importance systémique (analyse des
+incidences opérationnelles). Cette évaluation porte également sur les interdépendances entre domaines et les dépendances vis-à-vis de prestataires externes.
+3 L’exploitant détermine, sur la base de l’analyse des incidences opérationnelles, la
+
+durée maximale tolérable, en cas de survenance d’un sinistre, jusqu’au rétablissement des processus opérationnels, le degré requis de ce rétablissement (objectifs en
+matière de rétablissement des activités) et les ressources nécessaires. Pour les processus opérationnels d’importance systémique, la durée maximale tolérable, y com-
+
+21
+
+951.131
+
+Instituts de crédit
+
+pris en cas de sinistre grave (p. ex. non-disponibilité d’un immeuble important pour
+l’exploitation et du personnel qui y travaille) est de deux heures.
+4 L’exploitant définit les moyens à mettre en œuvre pour atteindre les objectifs au
+sens de l’al. 3 (stratégie de continuité de l’activité) et élabore des plans décrivant en
+détail la marche à suivre et les responsabilités (plans de continuité de l’activité).
+5 Il vérifie et teste l’actualité, la mise en œuvre et l’efficacité des plans de continuité
+
+de l’activité à la suite de changements substantiels, mais au moins une fois par an. Si
+nécessaire, il consulte à cette fin les participants et les prestataires importants.
+Art. 32c
+
+Centres de calcul
+
+1 L’exploitant dispose d’au moins deux centres de calcul, qui satisfont à des exigen-
+
+ces élevées, notamment pour ce qui concerne la sécurité physique, la protection
+contre les incendies, l’approvisionnement énergétique, les systèmes de refroidissement et l’infrastructure de télécommunications.
+2 Il choisit l’implantation des centres de calcul à l’aide d’une analyse des risques et
+
+veille à ce qu’ils disposent de profils de risque différents et offrent une protection
+même en cas de sinistre de grande ampleur.
+3 Les centres de calcul et les dispositions relatives à leur fonctionnement permettent
+
+d’atteindre les objectifs en matière de sécurité de l’information et de rétablissement
+des activités définis aux art. 32a et 32b. En cas de défaillance d’un centre de calcul,
+l’exploitant est, en particulier, en mesure de poursuivre dans un autre centre les
+processus opérationnels d’importance systémique, dans les deux heures suivant la
+défaillance et sans perte de données sur les opérations qui ont été confirmées aux
+participants.
+Art. 32d
+
+Externalisation
+
+1 Si l’exploitant externalise des fonctions essentielles, il sélectionne les prestataires
+
+avec soin et les instruit.
+2 Il tient compte des fonctions externalisées dans son système de contrôle interne et
+
+surveille en permanence les prestations qui lui sont fournies.
+3 Il garde la responsabilité, pour les fonctions externalisées, du respect des exigences
+
+minimales au sens des art. 22 à 34.
+4 Le contrat d’externalisation comprend notamment:
+
+22
+
+a.
+
+une liste des prestations à fournir;
+
+b.
+
+une disposition selon laquelle la Banque nationale, l’exploitant ou un organe
+extérieur mandaté ont la possibilité d’examiner intégralement et sans restriction les fonctions confiées au prestataire.
+
+O de la Banque nationale
+
+Art. 33
+
+951.131
+
+Gestion des risques découlant d’une participation indirecte
+
+Si une infrastructure des marchés financiers présente des participants indirects dont
+l’exploitant a connaissance, ce dernier identifie, mesure, gère et surveille les risques
+qui en découlent pour l’infrastructure.
+Art. 34
+
+Gestion des risques découlant de liens entre infrastructures
+des marchés financiers
+
+1 L’exploitant identifie, mesure, gère et surveille les risques découlant de liens avec
+
+d’autres infrastructures des marchés financiers.
+2 Si un dépositaire central ou un système de règlement des opérations sur titres
+
+établit des liens avec un autre dépositaire central ou un autre système de règlement
+des opérations sur titres:
+a.
+
+le premier dépositaire central ou système couvre avec un niveau de confiance élevé les risques de crédit découlant de tout crédit accordé au second
+dépositaire central ou système, par des mesures de couverture appropriées;
+
+b.
+
+le premier dépositaire central ou système n’autorise l’utilisation des titres
+reçus provisoirement du second dépositaire central ou système que si le
+transfert initial ne peut plus être modifié ou révoqué;
+
+c.
+
+l’exploitant du premier dépositaire central ou système identifie, mesure, gère
+et surveille, en cas de liens indirects, les risques découlant de l’intervention
+d’intermédiaires financiers.
+
+3 Si une contrepartie centrale établit des liens avec une autre contrepartie centrale,
+
+elle couvre les risques de crédit effectifs et potentiels qui en découlent avec un
+niveau de confiance élevé en prélevant des garanties sur les dépôts de l’autre
+conformément à l’art. 28a.
+
+Section 3
+
+Evaluation du respect des exigences minimales33
+
+Art. 3534
+
+Obligation de renseigner
+
+L’exploitant fournit à la Banque nationale ou à tout tiers désigné par elle tous les
+renseignements et documents nécessaires à celle-ci pour déterminer s’il respecte les
+exigences minimales.
+Art. 3635
+
+Remise de rapports et obligation d’informer
+
+1 L’exploitant fournit à la Banque nationale les documents et informations suivants:
+
+33
+34
+35
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+
+23
+
+951.131
+a.
+
+le rapport de gestion;
+
+b.
+
+les bases contractuelles;
+
+c.
+
+les fondements de l’organisation;
+
+d.
+
+les procès-verbaux des séances du conseil d’administration;
+
+Instituts de crédit
+
+e.
+
+les rapports des organes de révision internes et externes;
+
+f.
+
+des indications sur les participants;
+
+g.
+
+des données sur la compensation et le règlement des instruments financiers
+ainsi que sur la conservation de titres;
+
+h.
+
+le plan, au sens de l’art. 26, destiné à garantir le maintien des processus opérationnels d’importance systémique ou à y mettre fin en bon ordre, et le plan
+au sens de l’art. 31, al. 4, relatif à l’acquisition de fonds propres supplémentaires;
+
+i.
+
+les résultats du contrôle des risques au sens des art. 27 à 32a, ainsi que 33
+et 34;
+
+j.
+
+des informations sur la disponibilité, les pannes et les dysfonctionnements
+du système de traitement des informations, ainsi que sur les causes et les
+mesures prises (statistique d’exploitation et rapport de production);
+
+k.
+
+l’analyse des incidences opérationnelles, ainsi que la stratégie et les plans de
+continuité de l’activité au sens des dispositions de l’art. 32b, al. 2 à 4;
+
+l.
+
+les résultats des tests sur les plans de continuité de l’activité au sens de
+l’art. 32b, al. 5;
+
+m. un rapport sur le déroulement de la procédure d’exclusion, en cas de défaillance d’un participant;
+n.
+
+un rapport sur le respect des exigences minimales.
+
+2 L’exploitant
+
+informe suffisamment tôt la Banque nationale des modifications
+substantielles qu’il envisage dans les domaines suivants:
+
+24
+
+a.
+
+la propriété;
+
+b.
+
+les buts de l’entreprise, sa stratégie et les prestations qu’elle propose;
+
+c.
+
+la direction de l’entreprise et son organisation au sens de l’art. 22;
+
+d.
+
+le moyen de paiement utilisé;
+
+e.
+
+les conditions régissant la participation à l’infrastructure des marchés financiers;
+
+f.
+
+la gestion des risques, et particulièrement les procédures et instruments destinés à gérer les risques de crédit et de liquidité;
+
+g.
+
+la gestion des risques opérationnels, en particulier la stratégie de continuité
+de l’activité et les mesures organisationnelles et techniques prises pour
+atteindre les objectifs de sécurité de l’information;
+
+h.
+
 les conventions conclues avec des tiers dont les prestations sont essentielles
-à l’exploitation du système.
+au fonctionnement de l’infrastructure des marchés financiers.
 
-2 Si les modifications ne satisfont pas aux exigences minimales, la Banque nationale
+O de la Banque nationale
 
-adresse une recommandation à l’exploitant.
+951.131
+
+3 L’exploitant informe immédiatement la Banque nationale:
+
+a.
+
+de tout litige important;
+
+b.
+
+de tout événement pouvant entraver notablement la réalisation des objectifs
+de sécurité de l’information au sens de l’art. 32a;
+
+c.
+
+du non-respect des exigences applicables à la gestion des risques de crédit et
+de liquidité au sens des art. 28, 28b, 28c, 28d et 29.
+
+4 L’exploitant informe immédiatement la Banque nationale, la FINMA et, le cas
+
+échéant, d’autres autorités de surveillance compétentes de toute suspension ou
+exclusion d’un participant.
+5 La Banque nationale fixe, en accord avec l’exploitant, la fréquence et les dates de
+
+transmission, ainsi que le format des données et documents à communiquer en vertu
+des al. 1 à 4.
+Art. 3736
+
+Vérifications sur place
+
+1 La
+
+Banque nationale peut, afin d’évaluer le respect des exigences minimales,
+procéder à des vérifications dans les locaux de l’infrastructure des marchés financiers, ou charger un tiers de le faire.
+
+2 L’exploitant fait régulièrement vérifier l’opportunité et l’efficacité de sa gestion
+
+des risques par un organe interne ou externe qualifié. La Banque nationale peut
+édicter des prescriptions concernant l’étendue et le niveau des vérifications.
+3 L’exploitant
+
+fait vérifier une fois par an, par un organe externe qualifié,
+l’opportunité et l’efficacité des procédures et instruments utilisés pour gérer les
+risques opérationnels. La Banque nationale fixe, en accord avec l’exploitant, l’étendue et le niveau des vérifications.
 Art. 38
 
-Recommandations de la Banque nationale
+Recommandations37
 
-1 Si un système ne satisfait pas aux exigences minimales du présent chapitre, la
+1 Si une infrastructure des marchés financiers ne satisfait pas aux exigences minima-
 
-Banque nationale adresse une recommandation à l’exploitant.
+les du présent chapitre, la Banque nationale adresse une recommandation à l’exploitant.38
 2 Avant d’adresser une recommandation, la Banque nationale consulte la FINMA et
 
 donne à l’exploitant la possibilité de prendre position.
@@ -1100,21 +1834,27 @@ Décisions de la Banque nationale
 
 qu’une décision soit prise, la Banque nationale rend une décision en vertu de
 l’art. 52 LBN.
-2 Avant de rendre cette décision, la Banque nationale consulte la FINMA et donne à
-l’exploitant la possibilité de prendre position.
+36
+37
+38
 
-18
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
 
-Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avril 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2791).
-
-15
+25
 
 951.131
 
-Chapitre 5
-
 Instituts de crédit
+
+2 Avant de rendre cette décision, la Banque nationale consulte la FINMA et donne à
+l’exploitant la possibilité de prendre position.
+
+Chapitre 5
 
 Contrôle
 
@@ -1132,30 +1872,31 @@ Chapitre 6
 
 Dispositions finales
 
-Art. 41
+Art. 4139
 
 Dispositions transitoires
 
-1 L’obligation de détenir des réserves minimales visée aux art. 12 à 17 doit être rem-
-
-plie pour la première fois pour la période d’application allant du 20 janvier au
-19 février 2005.
-2 Les exploitants de systèmes de paiement visés à l’art. 18, al. 1, let. a, et les exploi-
-
-tants de systèmes de règlement des opérations sur titres doivent s’annoncer à la Banque nationale le 31 juillet 2004 au plus tard; ils doivent fournir un extrait du registre
-du commerce, ou un document équivalent, et leur dernier rapport de gestion.
+La Banque nationale fixe, en accord avec l’exploitant, l’entrée en vigueur de chacune des exigences minimales au sens des art. 22 à 34 et des obligations au sens des
+art. 35 et 36. Les exigences minimales doivent être satisfaites au plus tard douze
+mois après l’entrée en vigueur de la modification du 10 juin 2013.
 Art. 42
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-16
+39
 
-Ordonnance de la Banque nationale
+26
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
 
 951.131
-Annexe19
+
+O de la Banque nationale
+
+Annexe40
 
 Enquêtes
 Désignation de l’enquête:
@@ -1165,7 +1906,7 @@ Bilan mensuel détaillé
 Objet de l’enquête:
 
 postes du bilan et opérations fiduciaires sur la base
-des dispositions de la FINMA régissant l’établissement des comptes par les banques20; ventilation
+des dispositions de la FINMA régissant l’établissement des comptes par les banques41; ventilation
 selon la durée résiduelle, selon la monnaie (franc
 suisse, dollar des Etats-Unis, euro, yen), selon le
 siège ou le domicile des clients (Suisse ou étranger)
@@ -1205,19 +1946,19 @@ statistique monétaire)
 
 Dispositions particulières:
 
-19
+40
 
-20
+41
 
 –
 
 Nouvelle teneur selon le ch. II de l’O de la BNS du 3 sept. 2009 (RO 2009 6373). Mise à
-jour selon le ch. I de l’O de la BNS du 23 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5043).
+jour selon le ch. I de l’O de la BNS du 23 juin 2011 (RO 2011 5043) et le ch. II de l’O de
+la BNS du 10 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1987).
 Art. 23 à 27 de l’O du 17 mai 1972 sur les banques et les caisses d’épargne
 (RS 952.02) et Circ.-FINMA 2008/2 Comptabilité – banques, du 20 nov. 2008.
 
-17
+27
 
 951.131
 
@@ -1260,11 +2001,11 @@ Dispositions particulières:
 
 –
 
-18
-
-Ordonnance de la Banque nationale
+28
 
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -1273,7 +2014,7 @@ Statistique détaillée de fin d’année
 Objet de l’enquête:
 
 postes du bilan et opérations hors bilan sur la base
-des dispositions de la FINMA régissant l’établissement des comptes par les banques21; ventilation
+des dispositions de la FINMA régissant l’établissement des comptes par les banques42; ventilation
 selon la durée résiduelle, selon la monnaie (franc
 suisse, dollar des Etats-Unis, euro, yen), selon le
 siège ou le domicile des clients (Suisse ou étranger);
@@ -1315,12 +2056,12 @@ Dispositions particulières:
 
 –
 
-21
+42
 
 Art. 23 à 27 de l’O du 17 mai 1972 sur les banques et les caisses d’épargne
 (RS 952.02) et Circ.-FINMA 2008/2 Comptabilité – banques, du 20 nov. 2008.
 
-19
+29
 
 951.131
 
@@ -1368,11 +2109,11 @@ Dispositions particulières:
 
 –
 
-20
-
-Ordonnance de la Banque nationale
+30
 
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -1414,7 +2155,7 @@ Dispositions particulières:
 
 –
 
-21
+31
 
 951.131
 
@@ -1459,11 +2200,11 @@ Dispositions particulières:
 
 –
 
-22
-
-Ordonnance de la Banque nationale
+32
 
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -1511,7 +2252,7 @@ Dispositions particulières:
 
 –
 
-23
+33
 
 951.131
 
@@ -1560,11 +2301,11 @@ Dispositions particulières:
 
 –
 
-24
-
-Ordonnance de la Banque nationale
+34
 
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -1613,7 +2354,7 @@ Dispositions particulières:
 
 enquête annuelle: 3 mois
 
-25
+35
 
 951.131
 
@@ -1661,11 +2402,11 @@ Dispositions particulières:
 
 –
 
-26
-
-Ordonnance de la Banque nationale
+36
 
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -1696,7 +2437,7 @@ de renseigner:
 
 directions des fonds suisses, sociétés suisses pour
 placements collectifs de capitaux selon la loi du
-23 juin 2006 sur les placements collectifs22
+23 juin 2006 sur les placements collectifs43
 
 Niveau de consolidation:
 
@@ -1716,11 +2457,11 @@ Dispositions particulières:
 
 –
 
-22
+43
 
 RS 951.31
 
-27
+37
 
 951.131
 
@@ -1762,14 +2503,14 @@ de référence de l’enquête:
 
 Dispositions particulières:
 
-28
+38
 
 lorsque les conditions prévues à l’art. 5, al. 2, OBN
 sont remplies, le délai peut être ramené à 24 heures
 
-Ordonnance de la Banque nationale
-
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -1814,7 +2555,7 @@ Dispositions particulières:
 
 –
 
-29
+39
 
 951.131
 
@@ -1863,11 +2604,11 @@ Dispositions particulières:
 
 –
 
-30
-
-Ordonnance de la Banque nationale
+40
 
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -1909,7 +2650,7 @@ Dispositions particulières:
 
 –
 
-31
+41
 
 951.131
 
@@ -1957,11 +2698,11 @@ Dispositions particulières:
 
 –
 
-32
-
-Ordonnance de la Banque nationale
+42
 
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -1973,7 +2714,7 @@ Objet de l’enquête:
 négoce transfrontières de marchandises (sans le commerce extérieur, déjà recensé par la Direction générale des douanes) et de services, commerce de transit, revenus transfrontières de facteurs (travail et
 capitaux), transferts et mouvements de capitaux
 (flux) selon les règles du Fonds monétaire international (FMI) et les dispositions de l’accord bilatéral en
-matière de statistiques, conclu avec l’Union européenne (UE)23. Ventilation par pays, selon le genre
+matière de statistiques, conclu avec l’Union européenne (UE)44. Ventilation par pays, selon le genre
 de transactions et selon le secteur économique
 – enquête en vue de dresser la balance des transactions courantes (services, marchandises sélectionnées, revenus de capitaux et transferts) à l’aide de
 la formule d’enquête générale pour les entreprises
@@ -2013,7 +2754,7 @@ enquête annuelle: 3 mois
 
 Dispositions particulières:
 
-23
+44
 
 l’obligation de fournir des données est remplie également lorsque la banque participant au mouvement de
 fonds annonce la transaction
@@ -2021,7 +2762,7 @@ fonds annonce la transaction
 Ac. du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne relatif à
 la coopération dans le domaine statistique (RS 0.431.026.81).
 
-33
+43
 
 951.131
 
@@ -2039,7 +2780,7 @@ créances et engagements (état en fin de trimestre)
 vis-à-vis de l’étranger, investissements directs suisses à l’étranger et investissements directs étrangers
 en Suisse, selon les règles fixées par le Fonds monétaire international (FMI) et les dispositions de
 l’accord bilatéral en matière de statistiques, conclu
-avec l’Union européenne (UE)24; ventilation par
+avec l’Union européenne (UE)45; ventilation par
 pays, selon le genre et selon la branche économique;
 l’enquête sur les investissements directs contient
 également des données sur les effectifs des investisseurs directs et des entreprises d’investissement
@@ -2075,16 +2816,16 @@ Dispositions particulières:
 
 –
 
-24
+45
 
-34
+44
 
 Ac. du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne relatif à
 la coopération dans le domaine statistique (RS 0.431.026.81).
 
-Ordonnance de la Banque nationale
-
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -2127,7 +2868,7 @@ Dispositions particulières:
 
 –
 
-35
+45
 
 951.131
 
@@ -2173,11 +2914,11 @@ Dispositions particulières:
 
 –
 
-36
-
-Ordonnance de la Banque nationale
+46
 
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -2221,7 +2962,7 @@ Dispositions particulières:
 
 –
 
-37
+47
 
 951.131
 
@@ -2271,11 +3012,11 @@ Dispositions particulières:
 
 –
 
-38
-
-Ordonnance de la Banque nationale
+48
 
 951.131
+
+O de la Banque nationale
 
 Désignation de l’enquête:
 
@@ -2315,7 +3056,7 @@ Dispositions particulières:
 
 –
 
-39
+49
 
 951.131
 
@@ -2358,27 +3099,27 @@ Dispositions particulières:
 
 –
 
-40
-
-Ordonnance de la Banque nationale
+50
 
 951.131
 
+O de la Banque nationale
+
 Désignation de l’enquête:
 
-Paiements sans numéraire – Paiements de la
-clientèle auprès des banques et de PostFinance
+Paiements sans numéraire –
+Paiements de la clientèle auprès des banques
 
 Objet de l’enquête:
 
-paiements de la clientèle auprès des banques et de
-PostFinance au cours d’un trimestre; répartition en
-paiements entrants et en paiements sortants, ces deux
-catégories étant en outre ventilées en paiements
-intérieurs et en paiements transfrontières, mais aussi
-selon la monnaie; de plus, les paiements sortants qui
-sont effectués en francs suisses sont ventilés selon le
-type d’ordre
+paiements de la clientèle auprès des banques au
+cours d’un trimestre; répartition en paiements
+entrants et en paiements sortants, ces deux catégories
+étant en outre ventilées en paiements intérieurs et en
+paiements transfrontières, mais aussi selon
+la monnaie; de plus, les paiements sortants qui sont
+effectués en francs suisses sont ventilés selon
+le type d’ordre
 
 Type d’enquête:
 
@@ -2387,8 +3128,8 @@ enquête partielle
 Etablissements tenus
 de renseigner:
 
-les 25 banques les plus importantes dans le trafic des
-paiements en Suisse et PostFinance
+les 26 banques les plus importantes dans le trafic
+des paiements en Suisse
 
 Niveau de consolidation:
 
@@ -2408,7 +3149,7 @@ Dispositions particulières:
 
 –
 
-41
+51
 
 951.131
 
@@ -2450,4 +3191,4 @@ Dispositions particulières:
 
 –
 
-42
+52
