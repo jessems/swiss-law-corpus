@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.11"
 title: "LOI sur la police cantonale"
 lang: "fr"
-version: "2012-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/59439ee1-d655-4603-b81f-83346f5292a6/html"
+version: "2013-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/085e8f90-c4dd-47ea-ab37-0a1c35b357dc/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21548"
 format: "portal-html"
 ---
@@ -49,13 +49,15 @@ décrète
 
 <sup>1</sup> La police cantonale est autorisée à percevoir des frais pour son intervention, dans les cas où le comportement d'un administré contrevient aux règles fédérales et cantonales ou prévues par des dispositions communales. Cette perception est effectuée une fois que l'éventuel jugement est définitif et exécutoire.
 
-<sup>2</sup> Des frais sont également perçus lorsque l'intervention de la police cantonale résulte de circonstances ou de demandes particulières la rendant nécessaire. En principe, la perception de frais est exclue pour les manifestations à but idéal. L'alinéa premier de l'article 1b demeure réservé.
+<sup>2</sup> Des frais sont également perçus lorsque l'intervention de la police cantonale résulte de circonstances ou de demandes particulières la rendant nécessaire.
 
 <sup>3</sup> Les frais peuvent être perçus sous forme de forfait. Le montant maximal de celui-ci est de Fr. 3'000.–.
 
 <sup>4</sup> Dans les cas prévus par l'alinéa 2, la police cantonale calcule ses frais d'intervention selon les tarifs horaire et kilométrique en vigueur. Dans cette hypothèse, elle n'est pas limitée par le montant maximal arrêté par l'alinéa 3.
 
 <sup>5</sup> Les frais d'intervention de la police cantonale font l'objet de tarifs fixés par le Conseil d'Etat.
+
+<sup>6</sup> La loi sur la facturation des prestations matérielles fournies par les services de l'Etat lors de manifestations est applicable aux frais d'intervention de la police cantonale lors de manifestations publiques.
 
 ###### Art. 1c Subventions[^4]
 
