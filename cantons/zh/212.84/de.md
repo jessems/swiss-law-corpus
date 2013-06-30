@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.84"
 title: "Beschluss des Kantonsrates über die Zahl der Mitglieder und Ersatzmitglieder des Sozialversicherungsgerichts"
 lang: "de"
-version: "2010-02-01"
-source: "https://zh.odat.ch/cc/212.84-068.html"
+version: "2013-07-01"
+source: "https://zh.odat.ch/cc/212.84-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22628"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,21 +12,20 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Beschluss des Kantonsrates über die Zahl der Mitglieder und Ersatzmitglieder des Sozialversicherungsgerichts
 
-(vom 19. Juni 2000)[^1]
+(vom 19. November 2012)[^1]
 
 Der Kantonsrat,
 
-gestützt auf § 5 Abs. 1 Satz 2 des Gesetzes über das Sozialversicherungsgericht[^2],
+gestützt auf § 5 Abs. 1 Satz 2 des Gesetzes über das Sozialversicherungsgericht vom 7. März 1993[^2] und nach Einsichtnahme in den Antrag des Sozialversicherungsgerichts vom 23. März 2012[^3] sowie der Justizkommission vom 21. August 2012[^4],
 
 beschliesst:
 
-- I. Die Zahl der Stellen für voll- und teilamtliche Mitglieder des Sozialversicherungsgerichts wird auf insgesamt 900 Stellenprozente festgesetzt.
-- II. [^3] Die Zahl der ordentlichen Ersatzmitglieder wird bis zum Ende der Amtsdauer 2007–2013 auf acht erhöht.
-- III. Dieser Beschluss tritt gleichzeitig mit der Änderung des Gesetzes über das Sozialversicherungsgericht vom 19. Juni 2000 in Kraft[^4].
-- IV. Auf den gleichen Zeitpunkt wird der Beschluss des Kantonsrates über die Zahl der Mitglieder des Sozialversicherungsgerichts des Kantons Zürich vom 8. September 1997 aufgehoben.
-- V. Veröffentlichung in der Gesetzessammlung.
+- I. Die Summe der Stellenprozente der vollamtlichen und teilamtlichen Mitglieder des Sozialversicherungsgerichts beträgt 1000.
+- II. Die Zahl der Ersatzmitglieder des Sozialversicherungsgerichts beträgt sechs, für die Amtsdauer 2013–2019 wird sie auf acht erhöht.
+- III. Dieser Beschluss tritt am 1. Juli 2013 in Kraft.
+- IV. Der Beschluss des Kantonsrates über die Zahl der Mitglieder und Ersatzmitglieder des Sozialversicherungsgerichts vom 19. Juni 2000 wird aufgehoben.
 
-[^1]: OS 56, 291.
+[^1]: OS 68, 209.
 [^2]: LS 212.81.
-[^3]: Fassung gemäss KRB vom 1. Februar 2010 (OS 65, 118; ABl 2009, 2640). In Kraft seit 1. Februar 2010.
-[^4]: In Kraft seit 1. Oktober 2000 (OS 56, 290).
+[^3]: ABl 2012, 836.
+[^4]: ABl 2012-08-31.
