@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Ordinanza del 19 novembre 2003 sul settore dei politecnici federali (Ordinanza sul settore dei PF)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul settore dei politecnici federali
 414.110.3
 
 (Ordinanza sul settore dei PF)
-del 19 novembre 2003 (Stato 1° gennaio 2013)
+del 19 novembre 2003 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 39 capoverso 2 della legge del 4 ottobre 19911 sui PF,
@@ -83,21 +83,21 @@ Presidente
 
 1 La costituzione e la fine del rapporto di lavoro del presidente del Consiglio dei PF
 
-sono rette dall’articolo 2 capoversi 1 e 3 e dall’articolo 3 dell’ordinanza del
-17 ottobre 20012 sulla durata della funzione.
+sono rette dall’articolo 14 capoversi 2 e 3 della legge del 24 marzo 20002 sul personale federale (LPers).3
 2 Il rapporto di lavoro del presidente termina con il raggiungimento dei limiti d’età
-stabiliti nell’articolo 21 della legge federale del 20 dicembre 19463 su l’assicurazione
+stabiliti nell’articolo 21 della legge federale del 20 dicembre 19464 su l’assicurazione
 per la vecchiaia e per i superstiti (LAVS). In casi eccezionali il Consiglio federale può,
 con il consenso del presidente, prolungare il rapporto di lavoro.
-3 …4
-4 Lo
+3 Lo stipendio è calcolato in base alla classificazione del segretario di Stato della
 
-stipendio è calcolato in base all’articolo 4 capoverso 1 dell’ordinanza del
-17 ottobre 2001 sulla durata della funzione.
+Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI).5
+4 La valutazione è effettuata dal capo del Dipartimento federale delle finanze (DFF)
 
+e deve essere approvata dalla Delegazione delle finanze delle Camere federali
+(DelFin).6
 5 Per il resto si applicano per analogia le prescrizioni dell’ordinanza del 15 marzo
 
-20015 sul personale del settore dei PF.
+20017 sul personale del settore dei PF.
 Art. 4
 
 Pianificazione, gestione e supervisione strategica
@@ -106,32 +106,39 @@ Pianificazione, gestione e supervisione strategica
 1 Al Consiglio dei PF competono la pianificazione, la gestione e la supervisione a
 
 livello strategico (supervisione strategica).
-2 La supervisione strategica riguarda in particolare il mandato di prestazioni e gli
-
-accordi sugli obiettivi.
 
 2
 3
 4
 5
+6
+7
 
 2
 
-RS 172.220.111.6
+RS 172.220.1
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1797).
 RS 831.10
-Abrogato dal n. I dell’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6709).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1797).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1797).
 RS 172.220.113
 
 Settore dei politecnici federali
 
-Art. 5
-
 414.110.3
+
+2 La supervisione strategica riguarda in particolare il mandato di prestazioni e gli
+
+accordi sugli obiettivi.
+Art. 5
 
 Proposte
 
 Il Consiglio dei PF presenta proposte al Dipartimento federale dell'economia, della
-formazione e della ricerca (DEFR)6, a destinazione del Consiglio federale, segnatamente in merito:
+formazione e della ricerca (DEFR)8, a destinazione del Consiglio federale, segnatamente in merito:
 a.
 
 alla pianificazione della Confederazione, per quanto interessi il settore dei PF;
@@ -155,50 +162,46 @@ la creazione e la soppressione di istituti di ricerca.
 
 Art. 6
 
-Indagini conoscitive7
+Indagini conoscitive9
 
 Prima di decidere sugli affari di cui all’articolo 5 lettere a, c ed e, il Consiglio dei PF
 consulta i PF e gli istituti di ricerca interessati, i gruppi di membri dei PF e le
 assemblee universitarie.
 
 Sezione 3: Direttori delle scuole e degli istituti di ricerca
-Art. 7
+Art. 710
 
-Rapporto di lavoro dei presidenti delle scuole e dei direttori degli
-istituti di ricerca
+Rapporto di lavoro dei presidenti delle scuole e dei direttori
+degli istituti di ricerca
 (art. 17 cpv. 1 legge sui PF)
 
 1 Nella decisione di nomina, il Consiglio federale fissa la data di entrata in funzione.
-2 La costituzione e la fine del rapporto di lavoro sono rette dall’articolo 2 capoversi 1 e
-3 e dall’articolo 3 dell’ordinanza del 17 ottobre 20018 sulla durata della funzione.
+2 La costituzione e la fine del rapporto di lavoro dei presidenti delle scuole e dei
+
+direttori degli istituti di ricerca sono rette dall’articolo 14 capoversi 2 e 3 LPers11; è
+fatto salvo l’articolo 28 capoverso 2 della legge del 4 ottobre 1991 sui PF.
 3 Il
 
 rapporto di lavoro termina con il raggiungimento dei limiti d’età stabiliti
-nell’articolo 21 LAVS9. In casi eccezionali il Consiglio federale può, con il consenso della persona interessata, prolungare il rapporto di lavoro.
-4 Lo
+nell’articolo 21 LAVS12. In casi eccezionali il Consiglio federale può prolungare il
+rapporto di lavoro d’intesa con la persona interessata.
 
-stipendio è calcolato in base all’articolo 4 capoverso 1 dell’ordinanza del
-17 ottobre 2001 sulla durata della funzione.
-
-5 Per il resto, si applicano per analogia le prescrizioni dell’ordinanza del 15 marzo
-
-200110 sul personale del settore dei politecnici federali.
-
-6
-
-7
 8
+
 9
 10
+11
+12
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
 dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
 Nuovo testo giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007
 (RU 2007 355).
-RS 172.220.111.6
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1797).
+RS 172.220.1
 RS 831.10
-RS 172.220.113
 
 3
 
@@ -206,30 +209,105 @@ RS 172.220.113
 
 Scuola universitaria
 
-6 In casi motivati, il Consiglio federale può assoggettare il rapporto di lavoro al
+4 In caso di risoluzione senza colpa o di cessazione consensuale del rapporto di
 
-Codice delle obbligazioni11.
-Art. 812
+lavoro può essere versata un’indennità pari al massimo a uno stipendio annuo. Per il
+calcolo dell’indennità occorre considerare in particolare:
+a.
+
+i motivi della conclusione del rapporto di lavoro;
+
+b.
+
+l’età;
+
+c.
+
+la situazione personale e lavorativa;
+
+d.
+
+la durata dell’impiego.
+
+5 Lo stipendio è calcolato in base alla classificazione del segretario di Stato della
+
+SEFRI.
+6 Le valutazioni sono effettuate dal capo del DFF e devono essere approvate dalla
+
+DelFin.
+7 Per il resto, si applicano per analogia le prescrizioni dell’ordinanza del 15 marzo
+
+200113 sul personale del settore dei politecnici federali.
+8 In casi motivati, il Consiglio federale può assoggettare il rapporto di lavoro al
+
+Codice delle obbligazioni14.
+Art. 7a15
+
+Occupazioni accessorie
+
+1 L’esercizio
+
+di occupazioni accessorie remunerate da parte dei presidenti delle
+scuole e dei direttori degli istituti di ricerca è retto dall’articolo 11 dell’ordinanza del
+19 dicembre 200316 sulla retribuzione dei quadri.
+
+2 L’intenzione
+
+di esercitare occupazioni accessorie a titolo gratuito deve essere
+notificata al Consiglio dei PF se tali occupazioni:
+a.
+
+potrebbero ridurre la capacità di rendimento ai sensi dell’articolo 11 capoverso 3 dell’ordinanza del 19 dicembre 2003 sulla retribuzione dei quadri;
+
+b.
+
+potrebbero condurre a conflitti di interesse ai sensi dell’articolo 11 capoverso 4 dell’ordinanza del 19 dicembre 2003 sulla retribuzione dei quadri.
+
+3 Deve essere notificata anche l’intenzione di esercitare occupazioni accessorie che
+
+potrebbero danneggiare la reputazione del settore dei PF.
+4 Il
+
+Consiglio dei PF può vietare l’esercizio di occupazioni accessorie soggette
+all’obbligo di notifica oppure vincolarle a riserve e condizioni; sono fatte salve le
+competenze di cui all’articolo 11 capoverso 2 dell’ordinanza del 19 dicembre 2003
+sulla retribuzione dei quadri.
+
+5 La parte di reddito da attività accessorie che secondo l’articolo 11 capoverso 5
+
+dell’ordinanza del 19 dicembre 2003 sulla retribuzione dei quadri va consegnata al
+datore di lavoro, deve essere consegnata al PF o all’istituto di ricerca di cui la persona interessata fa parte.
+13
+14
+15
+16
+
+4
+
+RS 172.220.113
+RS 220
+Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
+RS 172.220.12
+
+Settore dei politecnici federali
+
+414.110.3
+
+6 Su
+
+richiesta, il Consiglio federale può decidere l’esonero totale o parziale
+dall’obbligo di consegna della parte di reddito da occupazioni accessorie.
+
+7 Il Consiglio dei PF può emanare direttive sulla procedura di notifica e sul controllo
+
+del rispetto delle disposizioni relative alle occupazioni accessorie.
+Art. 817
 
 Diritto di presentare proposte
 
-I presidenti delle scuole e i direttori degli istituti di ricerca sottopongono al Consiglio dei PF proposte per la nomina degli altri membri delle direzioni delle loro
-scuole, rispettivamente per l’assunzione degli altri membri delle loro direzioni.
-Art. 9
-
-Motivo particolare di disdetta del rapporto di lavoro di altri membri
-delle direzioni delle scuole o degli istituti di ricerca
-
-1 Il contratto di lavoro stipulato con altri membri delle direzioni delle scuole o degli
-
-istituti di ricerca stabilisce che il venir meno di una collaborazione proficua con il
-presidente della scuola o il direttore dell’istituto di ricerca costituisce un motivo di
-disdetta ordinaria ai sensi dell’articolo 12 capoverso 6 lettera f della legge del
-24 marzo 200013 sul personale federale (LPers).
-2 Prima di decidere, il Consiglio dei PF sente la persona interessata.
-3 Se il rapporto di lavoro è stato disdetto per il motivo di cui al capoverso 1, può essere
-accordata un’indennità conformemente all’articolo 19 capoverso 5 LPers. L’indennità
-minima corrisponde a uno stipendio mensile, quella massima a due stipendi annui.
+I presidenti delle scuole e i direttori degli istituti di ricerca sottopongono al Consiglio dei PF proposte per l’assunzione degli altri membri delle direzioni delle loro
+scuole o delle loro direzioni.
+Art. 918
 
 Sezione 4: Mandato di prestazioni e attuazione
 Art. 10
@@ -252,23 +330,7 @@ Modifica del mandato di prestazioni
 2 Alle modifiche al mandato di prestazioni si applicano per analogia le disposizioni
 
 dell’articolo 10.
-
-11
-12
-13
-
-4
-
-RS 220
-Nuovo testo giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007
-(RU 2007 355).
-RS 172.220.1
-
-Settore dei politecnici federali
-
 Art. 12
-
-414.110.3
 
 Accordi sugli obiettivi e ripartizione dei mezzi finanziari
 (art. 33a legge sui PF)
@@ -285,6 +347,19 @@ ripartizione dei mezzi finanziari tra i PF e gli istituti di ricerca.
 3 Prima di ripartire i mezzi finanziari tra i PF e gli istituti di ricerca, il Consiglio dei
 
 PF destina una parte della somma alla copertura delle proprie spese amministrative e
+17
+18
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1797).
+Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1797).
+
+5
+
+414.110.3
+
+Scuola universitaria
+
 delle spese di gestione della Commissione di ricorso dei PF, nonché al versamento
 di incentivi finanziari e di finanziamenti iniziali.
 4 I mezzi finanziari ripartiti annualmente devono corrispondere ai crediti stanziati.
@@ -323,13 +398,7 @@ e il consuntivo annuo consolidato.
 2 Il preventivo e il consuntivo del settore dei PF sono sottoposti per decisione alle
 
 Camere federali in allegato al preventivo e al consuntivo della Confederazione.
-
-5
-
-414.110.3
 Art. 16
-
-Scuola universitaria
 
 Struttura
 (art. 35 cpv. 1 legge sui PF)
@@ -360,6 +429,13 @@ l’allegato.
 
 le estraneo, fondi vincolati e capitale proprio). Il consuntivo deve essere pareggiato a
 medio termine.
+
+6
+
+Settore dei politecnici federali
+
+414.110.3
+
 3 Il conto economico comprende le spese e i proventi dell’esercizio contabile.
 Quest’ultimo inizia il 1° gennaio e termina il 31 dicembre.
 4 Il conto d’investimento comprende le spese che costituiscono immobilizzazioni e
@@ -401,14 +477,7 @@ L’Amministrazione federale delle finanze e il settore dei PF stipulano una con
 2 Il settore dei PF svolge i suoi pagamenti tramite conti gestiti da istituti finanziari di
 
 diritto pubblico o privato.
-
-6
-
-Settore dei politecnici federali
-
-Art. 19a14
-
-414.110.3
+Art. 19a19
 
 Gestione dei rischi
 
@@ -416,6 +485,9 @@ Gestione dei rischi
 2 Il Consiglio dei PF disciplina mediante istruzioni i principi della gestione dei
 
 rischi. Stabilisce in particolare:
+
+19
+
 a.
 
 gli obiettivi della politica di gestione dei rischi e le responsabilità nella sua
@@ -428,6 +500,14 @@ l’individuazione dei rischi;
 c.
 
 la valutazione dei rischi;
+
+Introdotto dal n. I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007 (RU 2007 355).
+
+7
+
+414.110.3
+
+Scuola universitaria
 
 d.
 
@@ -471,26 +551,11 @@ Disposizioni transitorie
 1 Il 1° gennaio 2005 i beni mobili acquisiti prima del 1° gennaio 2000 saranno trasferiti
 
 gratuitamente al settore dei PF e diverranno proprietà dei PF e degli istituti di ricerca.
-2 Le disposizioni emanate in virtù dell’ordinanza del 6 dicembre 199915 sul settore
+2 Le disposizioni emanate in virtù dell’ordinanza del 6 dicembre 199920 sul settore
 
 dei PF restano in vigore fintanto che non saranno sostituite da nuove disposizioni
-emanate in virtù della modifica del 21 marzo 200316 della legge sui PF o della
+emanate in virtù della modifica del 21 marzo 200321 della legge sui PF o della
 presente ordinanza.
-
-14
-15
-16
-
-Introdotto dal n. I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007 (RU 2007 355).
-[RU 2000 198]
-RU 2003 4265
-
-7
-
-414.110.3
-
-Scuola universitaria
-
 3 Fino all’entrata in vigore dell’ordinanza del Consiglio dei PF sulla contabilità, si
 
 applicano sussidiariamente alla presente ordinanza le disposizioni della legislazione
@@ -501,7 +566,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
+20
+21
+
 8
+
+[RU 2000 198]
+RU 2003 4265
 
 Settore dei politecnici federali
 
@@ -514,39 +585,39 @@ I
 Le seguenti ordinanze sono abrogate:
 1.
 
-Ordinanza del 6 dicembre 199917 sul settore dei PF,
+Ordinanza del 6 dicembre 199922 sul settore dei PF,
 
 2.
 
-Ordinanza del 13 gennaio 199318 sui PF,
+Ordinanza del 13 gennaio 199323 sui PF,
 
 3.
 
-Ordinanza del 13 gennaio 199319 sull’IFADPA,
+Ordinanza del 13 gennaio 199324 sull’IFADPA,
 
 4.
 
-Ordinanza IPS del 13 gennaio 199320,
+Ordinanza IPS del 13 gennaio 199325,
 
 5.
 
-Ordinanza del 13 gennaio 199321 sul FNP,
+Ordinanza del 13 gennaio 199326 sul FNP,
 
 6.
 
-Ordinanza del 13 gennaio 199322 sul LPMR.
+Ordinanza del 13 gennaio 199327 sul LPMR.
 
 II
 Le ordinanze qui appresso sono modificate come segue:
-…23
+…28
 
-17
-18
-19
-20
-21
 22
 23
+24
+25
+26
+27
+28
 
 [RU 2000 198, 2001 2197 all. n. II 5]
 [RU 1993 832, 1995 3852]
