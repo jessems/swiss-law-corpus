@@ -3,59 +3,61 @@ jurisdiction: "ZH"
 number: "837.11"
 title: "Verordnung zum Einführungsgesetz zum Arbeitslosenversicherungsgesetz"
 lang: "de"
-version: "2002-12-01"
-source: "https://zh.odat.ch/cc/837.11-039.html"
+version: "2013-07-01"
+source: "https://zh.odat.ch/cc/837.11-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23239"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung zum Einführungsgesetz zum Arbeitslosenversicherungsgesetz
+Verordnung zum Einführungsgesetz zum Arbeitslosenversicherungsgesetz (VO EG AVIG)
 
-(vom 26. Oktober 2000)[^1]
+(vom 5. März 2013)[^1][^2]
 
-Die Volkswirtschaftsdirektion,
-
-gestützt auf § 2 des Einführungsgesetzes zum Arbeitslosenversicherungsgesetz vom 27. September 1999[^2],
-
-verfügt:
+Der Regierungsrat beschliesst:
 
 ###### § 1 Zuständigkeit
 
-Zuständige kantonale Amtsstelle für den Vollzug des Arbeitslosenversicherungsgesetzes und für die Leistungen gemäss § 8 des Einführungsgesetzes[^2] ist das Amt für Wirtschaft und Arbeit (AWA).
+Das Amt für Wirtschaft und Arbeit (AWA) ist für den Vollzug des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^3] und für die Leistungen gemäss § 8 des Einführungsgesetzes zum Arbeitslosenversicherungsgesetz vom 27. September 1999 (EG AVIG)[^4]
 
-§§ 2–4.[^3]
+zuständig.
 
-###### § 5 Ausgesteuerten-programme – a) Ziele
+###### § 2 Ausgesteuertenprogramme – a. Ziele
 
-Weiterbildungs- und Beschäftigungsprogramme für Personen, die bei der Arbeitslosenversicherung nicht oder nicht mehr anspruchsberechtigt sind, sollen die Vermittlungsfähigkeit der Teilnehmenden erhalten und soweit möglich mit gezielten Massnahmen verbessern und dazu insbesondere die Fähigkeiten zur praktischen und sozialen Integration am Arbeitsplatz fördern.
+Weiterbildungs- und Beschäftigungsprogramme gemäss § 8 EG AVIG[^4] haben das Ziel, die für den Arbeitsmarkt erforderlichen Fähigkeiten der Teilnehmenden herzustellen, zu erhalten und zu verbessern. Sie befähigen insbesondere zur praktischen und sozialen Integration am Arbeitsplatz.
 
-###### § 6 b) Subventionen
+###### § 3 b. Subventionsvoraussetzungen
 
-Subventioniert wird die Teilnahme an Programmen, welche Gewähr bieten, dass die Ziele gemäss § 5 erreicht werden. Das AWA entscheidet über die Subventionsberechtigung.
+Der Kanton kann unter folgenden Voraussetzungen Subventionen an ein Programm ausrichten:
 
-Die Subventionen betragen maximal 50% der anrechenbaren Programmkosten. Anrechenbar sind Programmkosten, wie sie vom Bund für Programme der Arbeitslosenversicherung mit maximal zwei Bildungstagen festgesetzt werden. Diese Ansätze können bei erhöhtem Betreuungsaufwand um maximal 30% erhöht werden.
+- a. Das Programm entspricht den Zielen gemäss § 2.
+- b. Es entspricht einem Bedarf des Arbeitsmarktes, der nicht bereits durch andere Programme gedeckt wird.
+- c. Es weist einen Bildungsanteil von mindestens 20% eines Vollzeitpensums auf.
+- d. Die Programmanbieterin oder der Programmanbieter verfügt über eine Zertifizierung des Schweizerischen Verbandes der Organisatoren von Arbeitsmarktmassnahmen oder einen vergleichbaren, vom AWA anerkannten Qualitätsstandard.
 
-Subventionen werden nur für Personen mit reellen Wiedereingliederungschancen und pro teilnehmende Person für maximal sechs Monate innerhalb von 24 Monaten gewährt.
+###### § 4 c. Entscheid
 
-###### § 7 c) Qualitätssicherung
+Das AWA entscheidet unter Einbezug der zuständigen Gemeindeorgane, welche Programme subventioniert werden.
 
-Das AWA sorgt in Zusammenarbeit mit den Trägerschaften der Programme für die Qualitätssicherung.
+###### § 5 d. Subventionshöhe
 
-###### § 8 d) Abrechnung
+<sup>1</sup> Der Beitrag des Kantons beträgt 50% der anrechenbaren Programmkosten.
 
-Die Subventionen werden direkt an die Programmträgerschaften ausbezahlt. Diese reichen dem AWA jährlich eine detaillierte Abrechnung ein.
+<sup>2</sup> Das AWA legt die anrechenbaren Programmkosten pro Teilnehmerin und Teilnehmer mit dem Entscheid gemäss § 4 fest.
 
-Die Programmträgerschaften können im Verlaufe des Jahres Teilzahlungen entsprechend der Anzahl der Teilnehmenden verlangen.
+<sup>3</sup> Das AWA regelt das Nähere über die Abrechnung der Programmkosten.
 
-###### § 9 Inkrafttreten
+###### § 6 Programmteilnahme
 
-Diese Verordnung tritt am 1. Dezember 2000 in Kraft.
+<sup>1</sup> Über die Teilnahme einer Person an einem Programm entscheidet das AWA unter Einbezug der zuständigen Gemeindeorgane.
 
-Auf diesen Zeitpunkt wird das Geschäftsreglement für die Tripartiten Kommissionen der Regionalen Arbeitsvermittlungszentren vom 22. April 1997 aufgehoben. Die bestehenden Tripartiten Kommissionen der Städte Zürich und Winterthur werden spätestens Ende 2000 aufgehoben.
+<sup>2</sup> Der Kanton leistet Beiträge während insgesamt längstens sechs Monaten innerhalb einer Periode von zwei Jahren.
 
-§§ 5 bis 8 dieser Verordnung sind auf alle Programme des Jahres 2000 anwendbar.
+###### § 7 Qualitätssicherung
 
-[^1]: OS 56, 337.
-[^2]: 837.1.
-[^3]: Aufgehoben durch RRB vom 30. Oktober 2002 (OS 57, 315). Vom Bund genehmigt am 21. November 2002. In Kraft seit 1. Dezember 2002.
+Das AWA sorgt in Zusammenarbeit mit den Programmanbietenden für die Qualitätssicherung.
+
+[^1]: OS 68, 214; Begründung siehe ABl 2013-03-22.
+[^2]: Inkrafttreten: 1. Juli 2013.
+[^3]: SR 837.0.
+[^4]: LS 837.1.
