@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/732"
 title: "Verordnung vom 4. November 2009 über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur (KFEV)"
 short: "KFEV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/732/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-732-20100101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/732/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-732-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Eisenbahninfrastruktur
 742.120
 
 (KFEV)
-vom 4. November 2009 (Stand am 1. Januar 2010)
+vom 4. November 2009 (Stand am 1. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 6, 8, 57 Absatz 2 und 97 des Eisenbahngesetzes
@@ -503,6 +503,32 @@ gegebenenfalls Begründungen für Abweichungen gegenüber bisherigen Planungen u
 
 2 Die Unterlagen können in elektronischer Form eingereicht werden.
 
+Art. 19a6
+
+Prüfung alternativer Angebote
+
+1 Vor grösseren Investitionen in Strecken, die vorwiegend dem regionalen Perso-
+
+nenverkehr dienen, prüfen die Besteller, ob alternative Angebote mit einem besseren
+Kosten-Nutzen-Verhältnis möglich sind.
+2 Bei der Prüfung berücksichtigen sie neben der Wirtschaftlichkeit insbesondere:
+
+a.
+
+die Anliegen nach Artikel 31a Absatz 3 PBG7;
+
+b.
+
+die Kosten des Verkehrs der betreffenden Linie;
+
+c.
+
+die Auslastung der Linie während den Hauptverkehrszeiten;
+
+d.
+
+die Auswirkungen auf die Qualität der Erschliessung.
+
 Art. 20
 
 Finanzierungsvereinbarung
@@ -544,6 +570,20 @@ Berichterstattung und Überprüfung der Zielerreichung
 1 Das BAV hat zur Erfüllung seiner Aufgaben ein Einsichtsrecht in die Dokumente
 
 und Daten der Konzessionärinnen zur Sparte Infrastruktur.
+
+6
+7
+
+8
+
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1649).
+SR 745.1
+
+Konzessionierung und Finanzierung der Eisenbahninfrastruktur
+
+742.120
+
 2 Die Konzessionärinnen legen den Bestellern mindestens halbjährlich einen schrift-
 
 lichen Bericht über die Erreichung der Ziele und den Stand der vereinbarten Investitionsprojekte vor.
@@ -562,13 +602,7 @@ Voraussetzungen
 
 Finanzhilfen nach Artikel 59 EBG können ausgerichtet werden, wenn die Schadensbehebung die finanziellen Möglichkeiten der Konzessionärinnen und der beteiligten
 Kantone übersteigt.
-8
-
-Konzessionierung und Finanzierung der Eisenbahninfrastruktur
-
 Art. 24
-
-742.120
 
 Anrechnung anderer Leistungen
 
@@ -596,19 +630,32 @@ Art. 26
 Aufhebung bisherigen Rechts
 
 Die folgenden Verordnungen werden aufgehoben:
+
+8
+9
+
 a.
 
-Abgeltungsverordnung vom 18. Dezember 19956;
+Abgeltungsverordnung vom 18. Dezember 19958;
 
 b.
 
-Verordnung vom 25. November 19987 über Eisenbahninfrastrukturen, die
+Verordnung vom 25. November 19989 über Eisenbahninfrastrukturen, die
 dem Eisenbahngesetz nicht unterstellt sind (VUE);
 
-c.
+[AS 1996 443, 1999 1070 Art. 28 Ziff. 1]
+[AS 1999 688]
 
-Verordnung vom 25. November 19988 über die Konzessionierung von
+9
+
+742.120
+
+Eisenbahnen
+
+Verordnung vom 25. November 199810 über die Konzessionierung von
 Eisenbahninfrastrukturen (VKE).
+
+c.
 
 Art. 27
 
@@ -617,7 +664,8 @@ Art. 27
 1 Soll eine vor 1999 erteilte Konzession (Art. 91 Abs. 3 EBG) geändert oder über-
 
 tragen werden, so wird sie durch eine Infrastrukturkonzession nach EBG und eine
-Personenbeförderungskonzession nach PBG9 mit gleicher Geltungsdauer und gleichem Inhalt ersetzt.
+Personenbeförderungskonzession nach PBG11 mit gleicher Geltungsdauer und
+gleichem Inhalt ersetzt.
 2 Die in anderen Verfahren verfügten Einschränkungen der zugelassenen Verkehre
 
 oder der Betriebszeiten (Art. 6 Bst. h) sind innert fünf Jahren nach Inkrafttreten
@@ -626,26 +674,16 @@ Frist vermutet, dass alle Verkehre zulässig sind.
 3 Das Verfahren für Konzessionsgesuche, die bei Inkrafttreten dieser Verordnung
 
 hängig sind, richtet sich nach neuem Recht.
-
-6
-7
-8
-9
-
-[AS 1996 443, 1999 1070 Art. 28 Ziff. 1]
-[AS 1999 688]
-[AS 1999 689]
-SR 745.1
-
-9
-
-742.120
 Art. 28
-
-Eisenbahnen
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
 10
+11
+
+10
+
+[AS 1999 689]
+SR 745.1
