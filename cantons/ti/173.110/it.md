@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/106998/it"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/107000/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -76,8 +76,6 @@ Denominazione modificata in “Dipartimento dell’educazione, della cultura e d
 in vigore dal 12.7.2002 - BU 2002, 195.
 2
 Cpv. modificato dal R 7.5.2002; in vigore dal 1.9.2002 - BU 2002, 105.
-
-1
 
 6Nel caso in cui il passaggio dall’incarico alla nomina interviene dopo il secondo anno d’incarico, la
 
@@ -154,8 +152,6 @@ Cpv. introdotto dal R 7.5.2002; in vigore dal 1.9.2002 - BU 2002, 105.
 Art. introdotto dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 558.
 4
 
-2
-
 cantonale e i servizi centrali, è possibile il trasferimento temporaneo in altro settore per un periodo
 massimo di sei mesi a titolo di soprannumerario, nella forma dell’incarico ai sensi degli articoli 15 e
 16 LORD.
@@ -218,14 +214,16 @@ necessità. I documenti giustificativi devono essere conservati presso i rispett
 di 3 anni.
 3Le missioni d’ufficio all’estero come pure quelle che comportano l’uso dell’aereo, sono
 subordinate all’autorizzazione del rispettivo funzionario dirigente almeno a livello di direttore di
-divisione. Le missioni che prevedono l’utilizzazione dei voli Crossair devono essere
-preventivamente sottoposte alla Sezione del personale.
-Assenze per malattia e infortunio
-
-3
+divisione o di segretario generale. Le missioni che prevedono l’utilizzazione dell’aereo devono
+6
+essere preventivamente sottoposte alla Sezione delle risorse umane.
 
 6
 
+Cpv. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 297.
+
+Assenze per malattia e infortunio
+7
 1Il dipendente, in caso di malattia o di infortunio:
 Art. 20
 a) deve avvertire immediatamente e mantenere informato il funzionario dirigente;
@@ -261,7 +259,6 @@ sua abilità lavorativa.
 giustificata è considerata arbitraria. Resta riservata la procedura disciplinare ai sensi degli art. 32 e
 segg. LORD.
 9Il Consiglio di Stato può designare, a sostegno del Medico del personale, dei medici di fiducia.
-
 Servizio militare, di protezione civile e G+S;
 indennità perdita di guadagno (IPG)
 1In caso di servizio militare o di protezione civile obbligatorio, il dipendente deve
@@ -275,34 +272,38 @@ Occupazioni accessorie
 1L’autorizzazione per l’esercizio di un’occupazione accessoria e la definizione
 Art. 22
 dell’eventuale riversamento della relativa rimunerazione è di competenza del rispettivo funzionario
-dirigente almeno a livello di direttore di divisione. La rimunerazione deve essere concordata con i
-servizi centrali.
+dirigente almeno a livello di direttore di divisione o di segretario generale. La rimunerazione deve
+8
+essere concordata con i servizi centrali.
 2Per i docenti l’autorizzazione è di competenza del servizio centrale, sentiti i funzionari dirigenti.
 3La quota eccedente il 10% dello stipendio lordo annuo dev’essere in ogni caso riversata.
 Cariche pubbliche
 1L’autorizzazione per l’esercizio di una carica pubblica è di competenza del rispettivo
 Art. 23
-funzionario dirigente almeno a livello di direttore di divisione. È riservata la facoltà del Consiglio di
-Stato di revocare in ogni tempo l’autorizzazione se dovessero manifestarsi ragioni di opportunità
-contrarie.
+funzionario dirigente almeno a livello di direttore di divisione o di segretario generale. È riservata la
+facoltà del Consiglio di Stato di revocare in ogni tempo l’autorizzazione se dovessero manifestarsi
+9
+ragioni di opportunità contrarie.
 2L’esercizio di una carica pubblica durante il tempo libero non dà diritto a compenso o a recupero
 di sorta.
 Affari personali
+7
+
+Art. modificato dal R 13.11.2007; in vigore dal 1.1.2008 - BU 2007, 671; precedente modifica: BU 2006,
+141.
+8
+Cpv. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 297.
+9
+Cpv. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 297.
+
 1L’assenza degli impiegati per affari personali deve essere preventivamente autorizzata
 Art. 24
 dal funzionario dirigente; essa è dedotta dalle vacanze o compensata nei limiti del regolamento
 sull’orario flessibile.
-6
-
-Art. modificato dal R 13.11.2007; in vigore dal 1.1.2008 - BU 2007, 671; precedente modifica: BU 2006,
-141.
-
-4
-
 2Ai docenti delle scuole cantonali, in caso di assenza per affari personali autorizzata dal rispettivo
-
 funzionario dirigente, non viene effettuata alcuna riduzione sullo stipendio per le assenze fino ad un
 massimo di tre giorni, se nel corso dell’anno scolastico recuperano le ore perse d’insegnamento.
+
 Assenze arbitrarie
 Art. 25
 Le assenze arbitrarie sono computate sullo stipendio del mese successivo
@@ -310,7 +311,8 @@ all’accertamento; sono riservate le sanzioni disciplinari previste dagli art. 
 Competenza disciplinare
 1La competenza ad infliggere l’ammonimento spetta ai funzionari dirigenti, quella ad
 Art. 26
-infliggere la multa ai direttori di divisione.
+10
+infliggere la multa ai direttori di divisione o al segretario generale.
 2In caso di esclusione o di ricusazione, la competenza è attribuita al livello dirigente superiore o, se
 del caso, esercitata dal Consiglio di Stato.
 3Sono riservate le attribuzioni speciali di competenze previste da altre norme.
@@ -362,17 +364,17 @@ pagamento per vacanze non godute, fino ad un massimo di quattro settimane, solta
 interviene:
 a) nel corso del primo anno d’impiego;
 b) da aprile a giugno negli anni successivi.
+10
+
+Cpv. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 297.
+
 Congedi pagati
 1I congedi previsti dagli art. 46, 47 e 48 LORD non possono essere differiti. Se il fatto
 Art. 31
 che crea questo diritto si verifica quando il dipendente è già assente, non è ammesso il recupero.
 Fanno eccezione le circostanze di cui all’art. 46 LORD lett. g) e h).
-
-5
-
 2L’assenza deve essere notificata tempestivamente ai servizi centrali.
 3Il dipendente ha inoltre il diritto di assentarsi dal posto di lavoro il tempo strettamente necessario
-
 per partecipare ai funerali di un collega di lavoro o di un parente, a ispezioni militari o a comparse
 davanti ad autorità. In questi casi il permesso va chiesto al rispettivo funzionario dirigente.
 Congedi non pagati
@@ -381,7 +383,8 @@ Art. 32
 dirigente rispettivamente, una volta istruita dal servizio centrale, dal capo dell’ufficio
 d’insegnamento o di formazione, sentiti i direttori di sede interessati, per i docenti che operano in
 più sedi; per congedi superiori a 3 mesi consecutivi la decisione spetta al Direttore della rispettiva
-divisione.
+11
+divisione o al segretario generale.
 2Per i congedi non pagati richiesti per l’aggiornamento, il perfezionamento e la riqualificazione
 professionale, valgono le disposizioni delle specifiche leggi e regolamenti.
 3La domanda deve essere presentata non appena possibile.
@@ -431,6 +434,10 @@ due designati dalle Associazioni del personale e da un presidente designato di c
 successivo a quello dell’elezione del Consiglio di Stato e con effetto a contare dal 1° luglio.
 3Il presidente è tenuto ad indire entro un termine di 15 giorni un’udienza di conciliazione ed a
 comunicare al più presto all’Autorità di nomina se le parti hanno raggiunto un accordo.
+11
+
+Cpv. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 297.
+
 Durata del diritto allo stipendio
 1Il diritto allo stipendio e ad eventuali indennità decorre dal giorno dell’entrata in
 Art. 38
@@ -438,12 +445,7 @@ funzione e non dalla nomina o dal conferimento dell’incarico. I giorni festivi
 mese sono considerati giorni di servizio effettivo per il dipendente che inizia effettivamente il
 servizio il giorno lavorativo successivo al giorno festivo.
 2Esso si estingue al momento della cessazione del rapporto di impiego secondo l’art. 58 LORD.
-
-6
-
-3Esso
-
-è sospeso durante i periodi di sospensione dalla carica, congedo con deduzione di
+3Esso è sospeso durante i periodi di sospensione dalla carica, congedo con deduzione di
 stipendio, assenza per malattia e infortunio, superiori ai limiti stabiliti dall’art. 22 LStip e durante le
 assenze arbitrarie secondo l’art. 25 del presente regolamento.
 4Per gli impiegati le riduzioni di stipendio e il pagamento eccezionale di vacanze non godute sono
@@ -456,20 +458,20 @@ festivi infrasettimanali.
 giorni consecutivi di assenza x stipendio mensile
 23.75
 Nei giorni consecutivi di assenza sono computati quelli di assenza effettiva compresi tutti i festivi.
-7
+12
 
 Trattenuta e supplementi di stipendio
-8
+13
 1Sullo stipendio annuo riconosciuto alle docenti e ai docenti di scuola dell’infanzia con
 Art. 39
 refezione è applicata una trattenuta di fr. 1440.-- per il pranzo, ad esclusione dei docenti per i quali
-9
+14
 si applica l’art. 7 cpv. 3 della Legge stipendi.
 2Alle docenti e ai docenti di scuola elementare, speciale e media per l’assistenza alla refezione
 degli allievi è riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di fr. 16.-- per 1 ora
 effettiva di assistenza.
 Gratifica per anzianità di servizio
-10
+15
 1Per gli impiegati e i docenti il congedo pagato corrisponde ad un mese di gratifica, ed è
 Art. 40
 pari a 20 giorni lavorativi.
@@ -502,24 +504,23 @@ La concessione della gratifica straordinaria non conferisce alcun diritto acquis
 successivi.
 3La regolamentazione delle modalità di godimento della gratifica straordinaria è analoga a quanto
 previsto dall’art. 40 del presente regolamento.
+
+12
+
+Nota marginale modificata dal R 21.6.2005; in vigore dal 1.1.2005 - BU 2005, 200.
+Art. modificato dal R 15.9.1999; in vigore dal 21.9.1999 - BU 1999, 227.
+14
+Cpv. modificato dal R 21.6.2005; in vigore dal 1.1.2005 - BU 2005, 200.
+15
+Art. modificato dal R 23.2.1999; in vigore dal 1.1.1999 - BU 1999, 64.
+13
+
 4La gratifica di cui all’art. 7a cpv. 1 lett. c) LStip può essere concessa annualmente fino ad un
+
 massimo del 5% degli impiegati mentre l’aumento straordinario di stipendio di cui all’art. 7a cpv. 1
 lett. a) LStip può essere concesso fino ad un massimo del 25% degli impiegati globalmente.
 Promozione, avanzamento e riclassificazione
 a) In generale
-
-7
-
-Nota marginale modificata dal R 21.6.2005; in vigore dal 1.1.2005 - BU 2005, 200.
-Art. modificato dal R 15.9.1999; in vigore dal 21.9.1999 - BU 1999, 227.
-9
-Cpv. modificato dal R 21.6.2005; in vigore dal 1.1.2005 - BU 2005, 200.
-10
-Art. modificato dal R 23.2.1999; in vigore dal 1.1.1999 - BU 1999, 64.
-8
-
-7
-
 1La promozione consiste nel passaggio da una funzione ad un’altra di grado superiore,
 Art. 42
 ivi compresi i casi di funzioni alternative o, nell’ambito della medesima funzione, il passaggio nelle
@@ -528,7 +529,6 @@ classi indicate tra parentesi.
 medesima funzione.
 3La riclassificazione consiste nell’assegnazione di una nuova classe di stipendio ad una
 determinata funzione.
-
 b) Stipendio
 1Nei casi di promozione o di riclassificazione, il nuovo stipendio corrisponde almeno
 Art. 43
@@ -556,12 +556,14 @@ congedo.
 4La decisione di riduzione o di soppressione del diritto allo stipendio secondo l’art. 23 cpv. 8 LStip
 spetta alla Divisione delle risorse, sentiti i servizi centrali.
 Sostituzione
+16
 1Per periodi di assenza di impiegati inferiori a 90 giorni non viene concessa alcuna
 Art. 46
 sostituzione.
 2Per periodi superiori la sostituzione può essere concessa su richiesta motivata e preavvisata dal
-rispettivo direttore della divisione alla Sezione del personale.
-3Deroghe al cpv. 1 sono decise di volta in volta dalla Sezione del personale, sentite le divisioni.
+rispettivo direttore della divisione o dal segretario generale alla Sezione delle risorse umane.
+3Deroghe al cpv. 1 sono decise di volta in volta dalla Sezione delle risorse umane, sentite le
+divisioni o il segretario generale.
 Supplenze
 a) In generale
 1L’indennità per supplenza degli impiegati è subordinata all’autorizzazione dei servizi
@@ -579,7 +581,12 @@ Indennità d’uscita
 1Per il calcolo dell’indennità di uscita fanno stato gli anni interi di servizio prestati. I
 Art. 49
 congedi non pagati non vengono computati; l’attività professionale esterna è invece computata.
+16
+
+Art. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 297.
+
 2Nei casi di grado d’occupazione differenziato durante gli anni di servizio prestati, per il calcolo
+
 dell’indennità di uscita giusta l’art. 18 LStip, viene computato il grado di occupazione medio.
 3Le prestazioni di cui all’art. 18 LStip sono rifiutate nei casi in cui al dipendente o beneficiario venga
 offerto un posto di lavoro adeguato nel settore pubblico o privato.
@@ -589,11 +596,7 @@ differenza rispetto al posto precedentemente occupato.
 5La rendita di cui all’art. 18 cpv. 3 LStip è ridotta proporzionalmente al guadagno conseguito o
 presumibile, fino ad un massimo del 50% di riduzione, quando il posto di lavoro offerto è a tempo
 parziale oppure quando il dipendente o beneficiario intraprende un’attività indipendente.
-
-8
-
 6Per posto di lavoro adeguato ai sensi dell’art. 18a LStip si intende quello conforme alle capacità
-
 e/o alle qualifiche professionali del dipendente.
 7La rendita di cui all’art. 18 cpv. 3 LStip è sospesa quando il dipendente o il beneficiario accetta o
 trova un posto di lavoro nel settore privato; essa ricomincia a decorrere qualora l’interessato sia
@@ -626,13 +629,13 @@ Art. 53
 Quando il cambiamento di domicilio è imposto da esigenze di servizio, è concessa
 un’indennità per le spese effettive di trasloco fino ad un massimo di fr. 1000.—.
 Fumo
-11
+17
 1All’interno dell’Amministrazione cantonale e nei veicoli dello Stato è vietato fumare.
 Art. 54
 2È permesso fumare solo negli appositi spazi fumatori, separati fisicamente dal resto
 dell’ambiente, debitamente contrassegnati e adeguatamente ventilati.
 3Il divieto non si applica ai locali e uffici non frequentati dall’utenza che hanno carattere
-12
+18
 esclusivamente o prevalentemente individuale.
 Protezione giuridica
 1Nell’ambito di un procedimento penale aperto contro dipendenti dello Stato e magistrati
@@ -649,24 +652,25 @@ proscioglimento dall’accusa.
 4È riservata la facoltà del Consiglio di Stato di concedere acconti sulle spese di patrocinio penale.
 5Sono dipendenti dello Stato ai sensi del presente articolo:
 a) gli impiegati e i docenti ai sensi dell’art. 1 LORD;
-b) il personale ausiliario ai sensi dell’art. 20 LORD;
-c) i segretari generali dei dipartimenti e i collaboratori personali dei Consiglieri di Stato ai sensi
+17
+18
+
+Art. modificato dal R 27.3.2007; in vigore dal 30.3.2007 - BU 2007, 129.
+Cpv. introdotto dal R 12.6.2007; in vigore dal 15.6.2007 - BU 2007, 484.
+
+il personale ausiliario ai sensi dell’art. 20 LORD;
+i segretari generali dei dipartimenti e i collaboratori personali dei Consiglieri di Stato ai sensi
 dell’art. 19 LORD.
 6I cpv. 1 e 3 del presente articolo non si applicano agli agenti di polizia, per i quali fanno stato le
 norme sulla protezione giuridica fissate nel Regolamento sulla polizia del 6 marzo 1990.
+b)
+c)
+
 Abrogazione delle disposizioni precedenti
 Art. 56
 È abrogato il Regolamento dei dipendenti dello Stato del 16 dicembre 1987 e le
 risoluzioni governative n. 3634 dell’11.5.1993 (B17), 7409 del 30.8.78 (C1), 5937 del 7.10.80 (C1),
 3028 del 23.5.80 (C4), 2862 del 10.5.88 (C4), 2864 del 10.5.88 (C4), 2863 del 10.5.88 (C4), 7805
-11
-12
-
-Art. modificato dal R 27.3.2007; in vigore dal 30.3.2007 - BU 2007, 129.
-Cpv. introdotto dal R 12.6.2007; in vigore dal 15.6.2007 - BU 2007, 484.
-
-9
-
 dell’11.10.89 (C6), 949 del 10.2.93 (C7), 2063 del 22.4.86 (C8), 3374 del 31.5.88 (C12), 2514 del
 9.4.91 (C12), 6430 del 5.9.90 (C12), 3696 del 14.5.88 (C13), 1709 del 29.3.83 (C14), 3802 del
 15.6.88 (C17), 7215 del 4.9.91 (C50), 7860 del 16.12.86 (C51), 10703 del 19.12.78 (C55), 4172 del
@@ -682,7 +686,7 @@ l’abilitazione e l’aggiornamento.
 liberi dei docenti cantonali in possesso dei requisiti richiesti viene allestita sulla base dei risultati
 alle prove di abllitazione. A parità di risultato fa stato (di regola) l’anzianità di servizio. Gli organi di
 preavviso e l’autorità di nomina tengono adeguatamente conto delle condizioni personali e di altre
-13
+19
 fondate ragioni.
 Entrata in vigore
 Art. 58
@@ -692,8 +696,6 @@ per i docenti e dal 1° gennaio 1996 per tutti gli altri dipendenti.
 
 Pubblicato nel BU 1995, 600.
 
-13
+19
 
 Cpv. introdotto dal R 7.5.2002; in vigore dal 1.9.2002 - BU 2002, 105.
-
-10
