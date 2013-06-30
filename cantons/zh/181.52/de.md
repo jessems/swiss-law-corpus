@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.52"
 title: "Verordnung über die reformierte Spitalseelsorge"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/181.52-075.html"
+version: "2013-07-01"
+source: "https://zh.odat.ch/cc/181.52-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22791"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -137,7 +137,7 @@ Die auf der Spitalseelsorgeliste gemäss
 
 ###### § 16[^2] Abteilung
 
-<sup>1</sup> Die Abteilung Diakonie und Seelsorge der Gesamtkirchlichen Dienste leitet die Reformierte Spitalseelsorge.
+<sup>1</sup> Die Abteilung Seelsorge[^6] der Gesamtkirchlichen Dienste leitet die Reformierte Spitalseelsorge.
 
 <sup>2</sup> Der Abteilung kommen namentlich folgende Aufgaben zu:
 
@@ -160,22 +160,18 @@ Die auf der Spitalseelsorgeliste gemäss
 - d. Koordination der Seelsorge innerhalb des Seelsorgebereichs sowie zwischen diesem und den Gemeindepfarrämtern,
 - e. Organisation der Stellvertretungen bei Abwesenheiten,
 - f. Organisation des Bereitschaftsdienstes,
-- g. Erstellen des Budgets zuhanden der Abteilung Diakonie und Seelsorge sowie Verwaltung des Spendgutes und Führen der Kollektenkasse,
+- g. Erstellen des Budgets zuhanden der Abteilung Seelsorge[^6] sowie Verwaltung des Spendgutes und Führen der Kollektenkasse,
 - h. Sicherstellen der Zusammenarbeit der Spitalpfarrämter mit der Ärzteschaft, dem Pflegepersonal, dem Sozialdienst und der Verwaltung der Institution,
 - i. Vertretung des Seelsorgebereichs gegenüber den verantwortlichen Gremien der Institution,
 - j. Förderung und Organisation der interkonfessionellen und interreligiösen Zusammenarbeit.
 
-###### § 17a[^3] Stadt Zürich
-
-<sup>1</sup> Im Seelsorgebereich Krankenhäuser und Pflegezentren der Stadt Zürich erfüllt die Kommission für das reformierte Spitalpfarramt der Stadt Zürich die Aufgaben der Leitenden Pfarrerin oder des Leitenden Pfarrers.
-
-<sup>2</sup> Die Leiterin oder der Leiter der Abteilung Diakonie und Seelsorge führt bei Stellenbesetzungen den Vorsitz in der Kommission für das reformierte Spitalpfarramt der Stadt Zürich und ist dabei antrags- und stimmberechtigt.
+###### § 17a[^7]
 
 ###### § 17b[^3] Stellenbesetzungen
 
-<sup>1</sup> Die Besetzung von Spitalseelsorgestellen der Reformierten Spitalseelsorge erfolgt unter der Leitung der Abteilung Diakonie und Seelsorge in Zusammenarbeit mit der Leitenden Pfarrerin oder dem Leitenden Pfarrer des betreffenden Seelsorgebereichs und einer Vertretung der betreffenden Institution. Gemäss den örtlichen Verhältnissen können namentlich der entsprechende Beirat Spitalpfarramt, die Bezirkskirchenpflegen und die Pfarrkapitel miteinbezogen werden.
+<sup>1</sup> Die Besetzung von Spitalseelsorgestellen der Reformierten Spitalseelsorge erfolgt unter der Leitung der Abteilung Seelsorge[^6] in Zusammenarbeit mit der Leitenden Pfarrerin oder dem Leitenden Pfarrer des betreffenden Seelsorgebereichs und einer Vertretung der betreffenden Institution. Gemäss den örtlichen Verhältnissen können namentlich der entsprechende Beirat Spitalpfarramt, die Bezirkskirchenpflegen und die Pfarrkapitel miteinbezogen werden.
 
-<sup>2</sup> Im Seelsorgebereich Krankenhäuser der Stadt Zürich wirken anstelle der Leitenden Pfarrerin oder des Leitenden Pfarrers je zwei Vertreterinnen und Vertreter der Kommission für das reformierte Spitalpfarramt der Stadt Zürich sowie des Konventes des reformierten Spitalpfarramtes der Stadt Zürich mit.
+<sup>2</sup> ...[^7]
 
 ###### § 18[^2] Stellvertretung
 
@@ -192,3 +188,5 @@ Diese Verordnung ist vom Kirchenrat, gestützt auf Art. 193 der Kirchenordnung, 
 [^3]: Eingefügt durch B vom 24. Juni 2009 (OS 64, 569). In Kraft seit 1. Januar 2010.
 [^4]: Aufgehoben durch B vom 24. Juni 2009 (OS 64, 569). In Kraft seit 1. Januar 2010.
 [^5]: Aufgehoben durch Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011 (OS 66, 680; ABl 2011, 2129). In Kraft seit 1. Januar 2012.
+[^6]: Fassung gemäss B vom 27. März 2013 (OS 68, 206; ABl 2013-04-12). In Kraft seit 1. Juli 2013.
+[^7]: Aufgehoben durch B vom 27. März 2013 (OS 68, 206; ABl 2013-04-12). In Kraft seit 1. Juli 2013.
