@@ -3,234 +3,187 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/180694/de"
+version: "2013-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/5445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.21
-Reglement
-vom 20. Januar 1998
 
-über die Abfallbewirtschaftung (ABR)
+Reglement über die Abfallbewirtschaftung
+
+(ABR)
+
+vom 20.01.1998 (Fassung in Kraft getreten am 01.07.2013)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 13. November 1996 über die
-Abfallbewirtschaftung (ABG);
-gestützt auf die Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985,
-namentlich auf den Artikel 3;
+
+gestützt auf das Gesetz vom 13. November 1996 über die Abfallbewirtschaftung (ABG);
+
+gestützt auf die Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985, namentlich auf den Artikel 3;
+
 auf Antrag der Baudirektion,
 
 beschliesst:
-1. KAPITEL
-Allgemeine Bestimmungen
-Art. 1
-Richtlinien und branchenspezifische Normen
-1 Die Raumplanungs-, Umwelt- und Baudirektion (die Direktion) kann
-wenn nötig Richtlinien herausgeben, namentlich zur Definition bestimmter
-Abfallkategorien, zur Bewirtschaftung besonderer Abfälle und von
-Sonderabfällen, die in kleinen Mengen in den Haushalten anfallen.
-2 Sie kann ebenfalls die Anwendung verschiedener branchenspezifischer
-Normen vorschreiben.
-Art. 2
 
-Kantonale Abfallplanung
+# 1 Allgemeine Bestimmungen
 
-1
+###### Art. 1 Richtlinien und branchenspezifische Normen
 
-Das Verfahren nach den Artikeln 17 - 19 des Raumplanungs- und
-Baugesetzes vom 2. Dezember 2008 (RPBG) und den Artikeln 10–14 des
-Ausführungsreglements vom 1. Dezember 2009 zu diesem Gesetz (RPBR)
-gilt auch für die Annahme, die Änderung und die Revision der kantonalen
-Abfallplanung (die Abfallplanung).
-2 Wird die Abfallplanung geringfügig geändert, so werden nur die
-betroffenen Gemeinden angehört.
+<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion (die Direktion) kann wenn nötig Richtlinien herausgeben, namentlich zur Definition bestimmter Abfallkategorien, zur Bewirtschaftung besonderer Abfälle und von Sonderabfällen, die in kleinen Mengen in den Haushalten anfallen.
 
-1
+<sup>2</sup> Sie kann ebenfalls die Anwendung verschiedener branchenspezifischer Normen vorschreiben.
 
-Abfallbewirtschaftung – R
+###### Art. 2 Kantonale Abfallplanung
 
-Art. 3
+<sup>1</sup> Das Verfahren nach den Artikeln 17 - 19 des Raumplanungs- und Baugesetzes vom 2. Dezember 2008 (RPBG) und den Artikeln 10–14 des Ausführungsreglements vom 1. Dezember 2009 zu diesem Gesetz (RPBR) gilt auch für die Annahme, die Änderung und die Revision der kantonalen Abfallplanung (die Abfallplanung).
 
-810.21
+<sup>2</sup> Wird die Abfallplanung geringfügig geändert, so werden nur die betroffenen Gemeinden angehört.
 
-Koordinationskommission für die Abfallbewirtschaftung
+###### Art. 3 …
 
-Die Koordinationskommission für die Abfallbewirtschaftung ist ein
-Konsultativorgan. Sie nimmt zu jeder Revision der Abfallplanung Stellung
-und arbeitet an deren Umsetzung mit. Sie begutachtet die abfallrelevanten
-Objekte, welche ihr vorgelegt werden.
-Art. 4
-Amt für Umwelt
-Das Amt für Umwelt übt unter anderem folgende Aufgaben aus:
-a) Es begleitet die Anwendung der Abfallplanung.
-b) Es erhebt Daten und erstellt Statistiken.
-c) Es erstellt den Altlastenkataster.
-d) Es kontrolliert die Entsorgungsanlagen.
-e) Es begleitet die Sanierungen.
-f) Es sorgt für die Information und die Ausbildung.
-Art. 5
+###### Art. 4 Amt für Umwelt
 
-Entsorgung von ausser Gebrauch stehenden Fahrzeugen
+<sup>1</sup> Das Amt für Umwelt übt unter anderem folgende Aufgaben aus:
 
-...
-2. KAPITEL
-Bewilligungen
-Art. 6
+- a) Es begleitet die Anwendung der Abfallplanung.
+- b) Es erhebt Daten und erstellt Statistiken.
+- c) …
+- d) Es kontrolliert die Entsorgungsanlagen.
+- e) Es begleitet die Sanierungen.
+- f) Es sorgt für die Information und die Ausbildung.
 
-Abfallentsorgungsanlagen
-a) Fälle
-1 Folgende Anlagen brauchen eine Betriebsbewilligung:
-a) die Anlagen zur Verbrennung von Siedlungsabfällen und von
-Sonderabfällen;
-b) die Anlagen zur Verbrennung von Altholz, von Papier- und ähnlichen
-Abfällen;
-c) die Anlagen zur Zwischenlagerung, zur Sortierung, zur Verarbeitung
-oder zum Umschlag von Abfällen, mit Ausnahme der gemeindeeigenen
-Abfallsammelstellen;
-d) die Kompostieranlagen mit einer Behandlungskapazität von mehr als
-100 Tonnen Grünabfälle pro Jahr.
-2 Die für die Bewilligung von Deponien gültigen bundesrechtlichen
-Vorschriften bleiben vorbehalten.
+###### Art. 5 Einzugsgebiet
 
-2
+<sup>1</sup> Das Einzugsgebiet für nicht verwertete, brennbare Abfälle (Art. 20 Abs. 1 ABG) wird der Abfall- und Klärschlammverbrennungsanlage in der Gemeinde Hauterive (FR) zugeteilt.
 
-Abfallbewirtschaftung – R
+# 2 Bewilligungen
 
-Art. 7
+###### Art. 6 Abfallentsorgungsanlagen – Fälle
 
-810.21
+<sup>1</sup> Folgende Anlagen brauchen eine Betriebsbewilligung:
 
-b) Bewilligungsgesuch
+- a) die Anlagen zur Verbrennung von Siedlungsabfällen und von Sonderabfällen;
+- b) die Anlagen zur Verbrennung von Altholz, von Papier- und ähnlichen Abfällen;
+- c) die Anlagen zur Zwischenlagerung, zur Sortierung, zur Verarbeitung oder zum Umschlag von Abfällen, mit Ausnahme der gemeindeeigenen Abfallsammelstellen;
+- d) die Biomassenverarbeitungsanlagen, die mehr als 100 Tonnen pro Jahr verarbeiten.
 
-1 Das Betriebsbewilligungsgesuch muss der Direktion eingereicht werden
+<sup>2</sup> Die für die Bewilligung von Deponien gültigen bundesrechtlichen Vorschriften bleiben vorbehalten.
 
-und mindestens enthalten:
-a) die Begründung des Projektes, insbesondere dessen Übereinstimmung
-mit der Abfallplanung;
-b) die Beschreibung der Funktionsweise und die voraussichtliche
-Lebensdauer der Anlage;
-c) ein Betriebsreglement einschliesslich namentlich des Pflichtenheftes
-des Personals und Angaben über dessen Ausbildung;
-d) die Informationen nach Artikel 19 der Technischen Verordnung über
-Abfälle (TVA) vom 10. Dezember 1990.
-2 Die Behörde kann für bestimmte Fälle zusätzliche Informationen
-verlangen oder ein vereinfachtes Gesuch annehmen.
-Art. 8
+###### Art. 7 Abfallentsorgungsanlagen – Bewilligungsgesuch
 
-c) Entscheid
+<sup>1</sup> Das Betriebsbewilligungsgesuch muss der Direktion eingereicht werden und mindestens enthalten:
 
-1 Die Direktion entscheidet über die Erteilung oder die Verweigerung der
+- a) die Begründung des Projektes, insbesondere dessen Übereinstimmung mit der Abfallplanung;
+- b) die Beschreibung der Funktionsweise und die voraussichtliche Lebensdauer der Anlage;
+- c) ein Betriebsreglement einschliesslich namentlich des Pflichtenheftes des Personals und Angaben über dessen Ausbildung;
+- d) die Informationen nach Artikel 19 der Technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990.
 
-Bewilligung.
-2 Die Direktion kann die Bewilligung mit Auflagen oder Bedingungen für
-den Betrieb der Anlage und für die Dauer der Bewilligung versehen.
-3 Für den Fall einer Betriebsaufgabe kann die Direktion zur Sicherstellung
-der Entsorgung von Abfällen von Unternehmen, die Sonderabfälle
-behandeln, finanzielle Garantien verlangen.
-Art. 9
-d) Koordination
-Braucht die Anlage eine Baubewilligung, so wird die Betriebsbewilligung
-gemäss Artikel 1 Abs. 4 RPBR gleichzeitig mit der Baubewilligung erteilt.
-Art. 10
+<sup>2</sup> Die Behörde kann für bestimmte Fälle zusätzliche Informationen verlangen oder ein vereinfachtes Gesuch annehmen.
 
-Entleerung und Transport von Sonderabfällen
-a) Fälle
-1 Die Entleerung von Vorbehandlungs- und Reinigungsanlagen für
-Industrieabwasser und der Transport von Sonderabfällen, die innerhalb des
-Kantonsgebiets produziert oder angenommen werden, können nur durch die
-in diesen Bereichen spezialisierten Unternehmen oder durch entsprechend
-autorisierte Gemeinden durchgeführt werden.
-2 Für die Erteilung der Bewilligung müssen folgende Bedingungen erfüllt
-sein:
-a) Die Vorschriften des Bundes über die Beförderung gefährlicher Güter
-müssen eingehalten werden.
-b) Das Material muss dem Stand der Technik entsprechen.
-3
+###### Art. 8 Abfallentsorgungsanlagen – Entscheid
 
-Abfallbewirtschaftung – R
+<sup>1</sup> Die Direktion entscheidet über die Erteilung oder die Verweigerung der Bewilligung.
 
-810.21
+<sup>2</sup> Die Direktion kann die Bewilligung mit Auflagen oder Bedingungen für den Betrieb der Anlage und für die Dauer der Bewilligung versehen.
 
-c) Das Personal muss über eine den Anforderungen entsprechende
-Ausbildung verfügen.
-d) Ein genügender Versicherungsschutz muss abgeschlossen sein, damit
-die mit der Haftpflicht des Unternehmens verbundenen Risiken gedeckt
-sind.
-Art. 11
-b) Bewilligungsgesuch
-Das Bewilligungsgesuch muss folgende Angaben enthalten:
-a) einen Auszug aus dem Handelsregister;
-b) die Beschreibung der Aktivitäten des Unternehmens;
-c) die Beschreibung der technischen Vorrichtungen, die für allfällige
-Zwischenbehandlungen der Abfälle vorgesehen sind;
-d) die Beschreibung des Fahrzeugparks, der für die Entleerung und den
-Transport von Sonderabfällen vorgesehen ist;
-e) die Liste des Personals und seiner Qualifikationen;
-f) der Nachweis, dass die benutzen Anlagen und Einrichtungen den
-gesetzlichen Vorschriften und dem Stand der Technik entsprechen.
-Art. 12
+<sup>3</sup> Für den Fall einer Betriebsaufgabe kann die Direktion zur Sicherstellung der Entsorgung von Abfällen von Unternehmen, die Sonderabfälle behandeln, finanzielle Garantien verlangen.
 
-c) Entscheid
+###### Art. 9 …
 
-1 Die Direktion entscheidet über die Erteilung oder die Verweigerung der
+###### Art. 10 Entleerung und Transport von Sonderabfällen – Fälle
 
-Bewilligung.
-2 Die Direktion kann die Bewilligung mit Auflagen oder Bedingungen für
-den Betrieb der Anlage und für die Dauer der Bewilligung versehen.
-3. KAPITEL
-Finanzierung
-Art. 13
-...
+<sup>1</sup> Die Entleerung von Vorbehandlungs- und Reinigungsanlagen für Industrieabwasser und der Transport von Sonderabfällen, die innerhalb des Kantonsgebiets produziert oder angenommen werden, können nur durch die in diesen Bereichen spezialisierten Unternehmen oder durch entsprechend autorisierte Gemeinden durchgeführt werden.
 
-Entsorgung von ausser Gebrauch stehenden Fahrzeugen
+<sup>2</sup> Für die Erteilung der Bewilligung müssen folgende Bedingungen erfüllt sein:
 
-Art. 14
+- a) Die Vorschriften des Bundes über die Beförderung gefährlicher Güter müssen eingehalten werden.
+- b) Das Material muss dem Stand der Technik entsprechen.
+- c) Das Personal muss über eine den Anforderungen entsprechende Ausbildung verfügen.
+- d) Ein genügender Versicherungsschutz muss abgeschlossen sein, damit die mit der Haftpflicht des Unternehmens verbundenen Risiken gedeckt sind.
 
-Subventionen
+###### Art. 11 Entleerung und Transport von Sonderabfällen – Bewilligungsgesuch
 
-…
-4. KAPITEL
-Schlussbestimmungen
-Art. 15
+<sup>1</sup> Das Bewilligungsgesuch muss folgende Angaben enthalten:
 
-Übergangsrecht
+- a) einen Auszug aus dem Handelsregister;
+- b) die Beschreibung der Aktivitäten des Unternehmens;
+- c) die Beschreibung der technischen Vorrichtungen, die für allfällige Zwischenbehandlungen der Abfälle vorgesehen sind;
+- d) die Beschreibung des Fahrzeugparks, der für die Entleerung und den Transport von Sonderabfällen vorgesehen ist;
+- e) die Liste des Personals und seiner Qualifikationen;
+- f) der Nachweis, dass die benutzen Anlagen und Einrichtungen den gesetzlichen Vorschriften und dem Stand der Technik entsprechen.
 
-...
-4
+###### Art. 12 Entleerung und Transport von Sonderabfällen – Entscheid
 
-Abfallbewirtschaftung – R
+<sup>1</sup> Die Direktion entscheidet über die Erteilung oder die Verweigerung der Bewilligung.
 
-Art. 16
+<sup>2</sup> Die Direktion kann die Bewilligung mit Auflagen oder Bedingungen für den Betrieb der Anlage und für die Dauer der Bewilligung versehen.
 
-810.21
+# 3 Finanzierung
 
-Einzugsgebiet und Finanzausgleich
+###### Art. 13 …
 
-1 Das Einzugsgebiet für nicht verwertete, brennbare Abfälle wird erst dann
+###### Art. 14 …
 
-zur Anwendung kommen, wenn die Verbrennungskapazitäten verfügbar
-und die Standorte der Entsorgungsanlagen bekannt sind.
-2 Die Modalitäten der Festsetzung, der Erhebung und der Neuverteilung der
-Beiträge zum Ausgleich der Transportkosten werden später festgelegt.
-Art. 17
-Aufhebung bisherigen Rechts
-Der Beschluss vom 11. November 1996 über die Gebühr für die
-Beseitigung von ausser Gebrauch stehenden Fahrzeugen (SGF 812.17) wird
-aufgehoben.
-Art. 18
+# 4 Schlussbestimmungen
 
-Inkrafttreten und Veröffentlichung
+###### Art. 15 … (gegenstandslos gewordenes Übergangsrecht)
 
-1 Dieses Reglement tritt am 1. Februar 1998 in Kraft.
-2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+###### Art. 16 …
 
-aufgenommen und im Sonderdruck herausgegeben.
+###### Art. 17 Aufhebung bisherigen Rechts
 
-Anhang
-betreffend die Höchstgebühren zur Entsorgung von ausser
-Gebrauch stehenden Fahrzeugen
-...
+<sup>1</sup> Der Beschluss vom 11. November 1996 über die Gebühr für die Beseitigung von ausser Gebrauch stehenden Fahrzeugen (SGF 812.17) wird aufgehoben.
 
-5
+###### Art. 18 Inkrafttreten und Veröffentlichung
+
+<sup>1</sup> Dieses Reglement tritt am 1. Februar 1998 in Kraft.
+
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung aufgenommen und im Sonderdruck herausgegeben.
+
+# A1 ANHANG 1 ...
+
+BL/AGS 1998 f 25 / d 25
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 20.01.1998 | Erlass | Grunderlass | 01.02.1998 | BL/AGS 1998 f 25 / d 25 |
+| 15.11.1999 | Art. 5 | aufgehoben | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| 15.11.1999 | Art. 13 | aufgehoben | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| 15.11.1999 | Abschnitt A1 | aufgehoben | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
+| 01.12.2009 | Art. 2 | geändert | 01.01.2010 | 2009_133 |
+| 01.12.2009 | Art. 9 | geändert | 01.01.2010 | 2009_133 |
+| 21.06.2011 | Ingress | geändert | 01.07.2011 | 2011_061 |
+| 21.06.2011 | Art. 14 | aufgehoben | 01.07.2011 | 2011_061 |
+| 04.06.2013 | Art. 3 | aufgehoben | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 4 | geändert | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 5 | geändert | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 6 | geändert | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 9 | aufgehoben | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 16 | aufgehoben | 01.07.2013 | 2013_041 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 20.01.1998 | 01.02.1998 | BL/AGS 1998 f 25 / d 25 |
+| Ingress | geändert | 21.06.2011 | 01.07.2011 | 2011_061 |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 | geändert | 01.12.2009 | 01.01.2010 | 2009_133 |
+| Art. 3 | aufgehoben | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 | geändert | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 5 | aufgehoben | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| Art. 5 | geändert | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 6 | geändert | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 9 | geändert | 01.12.2009 | 01.01.2010 | 2009_133 |
+| Art. 9 | aufgehoben | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 13 | aufgehoben | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| Art. 14 | aufgehoben | 21.06.2011 | 01.07.2011 | 2011_061 |
+| Art. 16 | aufgehoben | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Abschnitt A1 | aufgehoben | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
