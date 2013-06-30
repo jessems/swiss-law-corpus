@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.11"
 title: "Verordnung über die Pflegeversorgung"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/855.11-072.html"
+version: "2013-07-01"
+source: "https://zh.odat.ch/cc/855.11-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22704"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -146,9 +146,7 @@ Das Standardangebot an Alltagsgestaltung und Betreuung bei stationärem Aufentha
 
 <sup>2</sup> Er trifft geeignete Massnahmen oder unterstützt die Gemeinde bei der Suche nach einem geeigneten Leistungserbringer. Soweit erforderlich, spricht er sich dazu mit der verordnenden Ärztin oder dem verordnenden Arzt ab.
 
-###### § 12 Staatsbeitragsberechtigung
-
-Staatsbeitragsberechtigt im Sinne von § 9 Abs. 4, § 10 Abs. 3 und § 13 Abs. 3 Pflegegesetz sind ausschliesslich die in §§ 4 und 7 aufgeführten Leistungen.
+###### § 12[^7]
 
 ###### § 13 Übergangsbestimmungen
 
@@ -160,3 +158,4 @@ Die Gemeinden erstellen das Versorgungskonzept gemäss § 3 Abs. 2 spätestens b
 [^4]: SR 832.112.31.
 [^5]: SR 832.102.
 [^6]: LS 813.13.
+[^7]: Aufgehoben durch Vfg. vom 8. April 2013 (OS 68, 220; ABl 2013-04-19). In Kraft seit 1. Juli 2013.
