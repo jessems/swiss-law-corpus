@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "175.11"
 title: "LOI sur les communes"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/09f806d3-d891-40a9-959d-bdd7247124ed/html"
+version: "2013-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/82135f7a-286e-4c48-bb28-74630acb38df/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21448"
 format: "portal-html"
 ---
@@ -66,47 +66,63 @@ décrète
 
 <sup>1</sup> Sauf disposition légale contraire, les communes peuvent confier l'exécution de leurs obligations de droit public à un tiers ou à une personne morale de droit privé ou de droit public moyennant l'autorisation du conseil général ou communal et du Conseil d'Etat.
 
+###### Art. 3b Terminologie[^6]
+
+<sup>1</sup> Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente loi s'applique indifféremment aux femmes et aux hommes.
+
 # Chapitre II Du conseil général et du conseil communal
 
-###### Art. 4 Attributions[^6]
+###### Art. 4 Attributions[^7]
 
 <sup>1</sup> Le conseil général ou communal délibère sur :
 
-| 1. | le contrôle de la gestion ; |
-|---|---|
-| 2. | le projet de budget et les comptes ; |
-| 3. | les propositions de dépenses extra-budgétaires ; |
-| 4. | le projet d'arrêté d'imposition ; |
-| 5. | ... |
-| 6. | l'acquisition et l'aliénation d'immeubles, de droits réels immobiliers et d'actions ou parts de sociétés immobilières. L'article 44, chiffre 1, est réservé. Le conseil peut accorder à la municipalité l'autorisation générale de statuer sur les aliénations et les acquisitions en fixant une limite ; |
-| 6 bis. | la constitution de sociétés commerciales, d'associations et de fondations, ainsi que l'acquisition de participations dans les sociétés commerciales. Pour de telles acquisitions, le conseil peut accorder à la municipalité une autorisation générale, le chiffre 6 s'appliquant par analogie. Une telle autorisation générale est exclue pour les sociétés et autres entités citées à l'article 3a ; |
-| 7. | l'autorisation d'emprunter, le conseil pouvant laisser dans les attributions de la municipalité le choix du moment ainsi que la détermination des modalités de l'emprunt ; |
-| 8. | l'autorisation de plaider (sous réserve d'autorisations générales qui peuvent être accordées à la municipalité) ; |
-| 9. | le statut des fonctionnaires communaux et la base de leur rémunération ; |
-| 10. | les placements (achats, ventes, remplois) de valeurs mobilières qui ne sont pas de la compétence de la municipalité en vertu de l'article 44, ch. 2 ; |
-| 11. | l'acceptation de legs et de donations (sauf s'ils ne sont affectés d'aucune condition ou charge), ainsi que l'acceptation de successions, lesquelles doivent au préalable avoir été soumises au bénéfice d'inventaire ; |
-| 12. | les reconstructions d'immeubles et les constructions nouvelles, ainsi que la démolition de bâtiments ; |
-| 13. | l'adoption des règlements, sous réserve de ceux que le conseil a laissés dans la compétence de la municipalité. |
+1. le contrôle de la gestion ;
 
-<sup>2</sup> Les délégations de compétence prévues aux chiffres 6, 6 bis et 8 sont accordées pour la durée d'une législature, à moins qu'elles ne figurent dans un règlement arrêté par le conseil. Ces décisions sont sujettes au référendum. La municipalité doit rendre compte, à l'occasion du rapport sur sa gestion, de l'emploi qu'elle a fait de ses compétences.
+2. le projet de budget et les comptes ;
+
+3. les propositions de dépenses extra-budgétaires ;
+
+4. le projet d'arrêté d'imposition ;
+
+5. ...
+
+6. l'acquisition et l'aliénation d'immeubles, de droits réels immobiliers et d'actions ou parts de sociétés immobilières. L'article 44, chiffre 1, est réservé. Le conseil peut accorder à la municipalité l'autorisation générale de statuer sur les aliénations et les acquisitions en fixant une limite ;
+
+6bis. la constitution de sociétés commerciales, d'associations et de fondations, ainsi que l'acquisition de participations dans les sociétés commerciales et l'adhésion à de telles entités. Pour de telles acquisitions ou adhésions, le conseil peut accorder à la municipalité une autorisation générale, le chiffre 6 s'appliquant par analogie. Une telle autorisation générale est exclue pour les sociétés et autres entités citées à l'article 3a ;
+
+7. l'autorisation d'emprunter et les cautionnements, le conseil pouvant laisser dans les attributions de la municipalité le choix du moment ainsi que la détermination des modalités de l'emprunt ;
+
+8. l'autorisation de plaider (sous réserve d'autorisations générales qui peuvent être accordées à la municipalité) ;
+
+9. le statut des collaborateurs communaux et la base de leur rémunération ;
+
+10. les placements (achats, ventes, remplois) de valeurs mobilières qui ne sont pas de la compétence de la municipalité en vertu de l'article 44, ch. 2 ;
+
+11. l'acceptation de legs et de donations (sauf s'ils ne sont affectés d'aucune condition ou charge), ainsi que l'acceptation de successions, lesquelles doivent au préalable avoir été soumises au bénéfice d'inventaire. Pour de telles acceptations, le conseil peut accorder à la municipalité une autorisation générale, le chiffre 6 s'appliquant par analogie ;
+
+12. les reconstructions d'immeubles et les constructions nouvelles, ainsi que la démolition de bâtiments ;
+
+13. l'adoption des règlements, sous réserve de ceux que le conseil a laissés dans la compétence de la municipalité.
+
+<sup>2</sup> Les délégations de compétences prévues aux chiffres 6, 6bis et 8 sont accordées pour la durée de la législature et jusqu'au 31 décembre de l'année du renouvellement intégral des autorités communales, à moins qu'elles ne figurent dans un règlement arrêté par le conseil. Ces décisions sont sujettes à référendum. La municipalité doit rendre compte, à l'occasion du rapport sur sa gestion, de l'emploi qu'elle a fait de ses compétences.
 
 ## Section I Du conseil général
 
-###### Art. 5 Qualité[^7]
+###### Art. 5 Qualité[^8]
 
 <sup>1</sup> Pour être admis au conseil général, il faut être électeur domicilié dans la commune et avoir prêté serment.
 
 <sup>2</sup> La durée des fonctions des membres du conseil général correspond à la législature.
 
-###### Art. 6[^8]
+###### Art. 6[^9]
 
 <sup>1</sup> Les communes ayant un conseil général dressent et tiennent à jour le tableau des membres de ce conseil.
 
-###### Art. 7[^9]
+###### Art. 7[^10]
 
 <sup>1</sup> Lorsqu'ils remplissent les conditions de l'article 5 ci-dessus, la municipalité informe les nouveaux citoyens qu'ils ont le droit de siéger au conseil général.
 
-###### Art. 8[^10]
+###### Art. 8[^11]
 
 <sup>1</sup> Les réclamations relatives à la perte ou à l'acquisition de la qualité de membre du conseil général sont portées devant la municipalité, avec recours au Conseil d'Etat. Les dispositions de la LEDP sont applicables par analogie.
 
@@ -114,10 +130,10 @@ décrète
 
 <sup>1</sup> Avant d'entrer en fonctions, les membres du conseil général prêtent le serment suivant :
 
-- "Vous promettez d'être fidèles à la constitution fédérale et à la constitution du canton de Vaud[^11] , de maintenir et de défendre la liberté et l'indépendance du pays."
+- "Vous promettez d'être fidèles à la constitution fédérale et à la constitution du canton de Vaud[^12] , de maintenir et de défendre la liberté et l'indépendance du pays."
 - "Vous promettez d'exercer votre charge avec conscience, diligence et fidélité, de contribuer au maintien de l'ordre, de la sûreté et de la tranquillité publics, d'avoir, dans tout ce qui sera discuté, la justice et la vérité devant les yeux, de veiller à la conservation des biens communaux et de remplir avec intégrité et exactitude les diverses fonctions que la loi vous attribue ou pourra vous attribuer."
 
-###### Art. 10 Bureau[^12]
+###### Art. 10 Bureau[^13]
 
 <sup>1</sup> Le conseil général nomme chaque année dans son sein :
 
@@ -129,13 +145,15 @@ décrète
 
 <sup>3</sup> Il définit la composition du bureau dont font partie au minimum le président et les deux scrutateurs.
 
-###### Art. 11[^13]
+###### Art. 11[^14]
 
 <sup>1</sup> Le président, le ou les vice-présidents et le secrétaire sont nommés au scrutin individuel secret; les scrutateurs sont élus au scrutin de liste, leurs suppléants également. Ces élections ont lieu à la majorité absolue au premier tour et à la majorité relative au second.
 
 <sup>2</sup> En cas d'égalité de suffrages, le sort décide.
 
-###### Art. 12[^14]
+<sup>3</sup> Lorsque le nombre de candidats est égal à celui des sièges à repourvoir, l'élection peut s'opérer tacitement. Mention en est faite au procès-verbal.
+
+###### Art. 12[^15]
 
 <sup>1</sup> Le secrétaire municipal n'est pas éligible aux diverses fonctions mentionnées à l'article 10. Il peut toutefois être élu secrétaire du conseil général.
 
@@ -159,15 +177,25 @@ décrète
 
 <sup>3</sup> La convocation doit être expédiée au moins 5 jours à l'avance, cas d'urgence réservés.
 
-###### Art. 15 Quorum Publicité[^15]
+###### Art. 15 Quorum[^16]
 
 <sup>1</sup> Le conseil général ne peut délibérer qu'autant que les membres présents forment le tiers du nombre total de ses membres.
 
-<sup>2</sup> Les séances du conseil sont publiques. L'assemblée peut toutefois décider le huis clos en cas de motifs suffisants, notamment dans l'intérêt des bonnes moeurs. En cas de huis clos, toute personne qui n'occupe pas une fonction officielle dans la salle doit se retirer.
+<sup>2</sup> …
 
-<sup>3</sup> Les personnes présentes sont tenues au secret des délibérations.
+<sup>3</sup> …
 
-###### Art. 16 Indemnités[^16]
+###### Art. 15a Publicité[^17]
+
+<sup>1</sup> Les séances du conseil général sont publiques.
+
+<sup>2</sup> L'assemblée peut décider le huis clos en cas de justes motifs, notamment en présence d'un intérêt public ou d'intérêts privés prépondérants.
+
+<sup>3</sup> En cas de huis clos, toute personne qui n'occupe pas une fonction officielle dans la salle doit se retirer.
+
+<sup>4</sup> En cas de huis clos, les personnes présentes sont tenues au secret des délibérations.
+
+###### Art. 16 Indemnités[^18]
 
 <sup>1</sup> Sur proposition de la municipalité, le conseil général fixe les indemnités du syndic et des membres de la municipalité.
 
@@ -177,7 +205,7 @@ décrète
 
 ## Section II Du conseil communal
 
-###### Art. 17[^17]
+###### Art. 17[^19]
 
 <sup>1</sup> Le nombre des membres du conseil communal est fixé selon l'effectif de la population de la commune issu du recensement annuel.
 
@@ -192,13 +220,13 @@ décrète
 
 <sup>3</sup> Le conseil communal peut modifier le nombre de ses membres au plus tard le 30 juin de l'année précédant le renouvellement intégral des autorités communales.
 
-###### Art. 18 …[^18]
+###### Art. 18 …[^20]
 
-###### Art. 19 …[^19]
+###### Art. 19 …[^21]
 
-###### Art. 20 …[^20]
+###### Art. 20 …[^22]
 
-###### Art. 21 …[^21]
+###### Art. 21 …[^23]
 
 ###### Art. 22 Serment
 
@@ -226,25 +254,29 @@ décrète
 
 <sup>3</sup> La convocation doit être expédiée au moins 5 jours à l'avance, cas d'urgence réservés.
 
-###### Art. 26 Quorum[^22]
+###### Art. 26 Quorum[^24]
 
 <sup>1</sup> Le conseil communal ne peut délibérer qu'autant que les membres présents forment la majorité absolue du nombre total de ses membres.
 
 <sup>2</sup> …
 
-###### Art. 27 Publicité[^23]
+###### Art. 27 Publicité[^25]
 
-<sup>1</sup> Les séances du conseil communal sont publiques. L'assemblée peut toutefois décider le huis clos en cas de motifs suffisants, notamment dans l'intérêt des bonnes moeurs. En cas de huis clos, toute personne qui n'occupe pas une fonction officielle dans la salle doit se retirer.
+<sup>1</sup> Les séances du conseil communal sont publiques.
 
-<sup>2</sup> Les personnes présentes sont tenues au secret des délibérations.
+<sup>2</sup> L'assemblée peut décider le huis clos en cas de justes motifs, notamment en présence d'un intérêt public ou d'intérêts privés prépondérants.
 
-###### Art. 28 Personnel communal[^24]
+<sup>3</sup> En cas de huis clos, toute personne qui n'occupe pas une fonction officielle dans la salle doit se retirer.
+
+<sup>4</sup> En cas de huis clos, les personnes présentes sont tenues au secret des délibérations.
+
+###### Art. 28 Personnel communal[^26]
 
 <sup>1</sup> Le personnel communal peut faire partie du conseil communal à l'exception des employés supérieurs.
 
 <sup>2</sup> Le règlement sur le statut du personnel communal ou à défaut le contrat d'engagement précise les fonctions supérieures au sens de l'alinéa premier.
 
-###### Art. 29 Indemnités[^25]
+###### Art. 29 Indemnités[^27]
 
 <sup>1</sup> Sur proposition de la municipalité, le conseil communal fixe les indemnités du syndic et des membres de la municipalité.
 
@@ -258,36 +290,53 @@ décrète
 
 <sup>1</sup> Au conseil général ou communal, le droit d'initiative appartient à tout membre de l'assemblée, ainsi qu'à la municipalité.
 
-###### Art. 31[^26]
+### Sous-section I Droit d'initiative des membres du conseil
+
+###### Art. 31[^28]
 
 <sup>1</sup> Chaque membre du conseil général ou communal peut exercer son droit d'initiative :
 
 - a. en déposant un postulat, c'est-à-dire en invitant la municipalité à étudier l'opportunité de prendre une mesure ou de faire une proposition dans un domaine particulier et de dresser un rapport ;
-- b. en déposant une motion, c'est-à-dire en chargeant la municipalité de présenter une étude sur un objet déterminé ou un projet de décision du conseil général ou communal ;
-- c. en proposant lui-même un projet de règlement ou un projet de décision du conseil.
+- b. en déposant une motion, c'est-à-dire en chargeant la municipalité de présenter une étude sur un objet déterminé ou un projet de décision de compétence du conseil général ou communal ;
+- c. en proposant lui-même un projet de règlement ou de modification d'un règlement ou de partie de règlement ou un projet de décision de compétence du conseil.
 
-###### Art. 32[^27]
+###### Art. 32 Droit d'initiative des membres du conseil[^29]
 
 <sup>1</sup> Lorsqu'un membre veut user de son droit d'initiative, il remet sa proposition par écrit au président.
 
 <sup>2</sup> La proposition est développée séance tenante ou dans la prochaine séance.
 
-###### Art. 33[^28]
+<sup>3</sup> Le conseil général ou communal examine si la proposition est recevable. Le règlement du conseil général ou communal précise la procédure à suivre.
 
-<sup>1</sup> Après avoir entendu la municipalité sur la proposition, l'assemblée statue immédiatement après délibération.
+<sup>4</sup> La proposition n'est notamment pas recevable lorsque :
 
-<sup>2</sup> Elle peut soit :
+- a. son contenu ne correspond pas à son intitulé, est incomplet ou ne permet pas à la municipalité de se déterminer sur les mesures, l'étude ou le projet requis ;
+- b. elle est rédigée en des termes incompréhensibles, inconvenants, injurieux ou illisibles ;
+- c. elle n'est pas signée ;
+- d. son objet est illicite, impossible ou contraire aux moeurs ;
+- e. elle est contraire au droit supérieur, au principe de l'unité de rang, au principe de l'unité de forme ou au principe de l'unité de la matière ; ou
+- f. elle porte sur une compétence qui n'entre pas dans les attributions de l'autorité communale concernée par le type de proposition ou sur une compétence exhaustivement attribuée par la loi à une autorité cantonale ou fédérale.
 
-- renvoyer la proposition à l'examen d'une commission chargée de préaviser sur la prise en considération et le renvoi à la municipalité. Le règlement du conseil fixe le nombre de membres nécessaires pour demander le renvoi à une commission ;
-- prendre en considération immédiatement la proposition et la renvoyer à la municipalité, éventuellement assortie d'un délai particulier.
+###### Art. 33 Procédure[^30]
 
-<sup>3</sup> L'auteur de la proposition peut la retirer jusqu'à ce que l'assemblée se prononce sur sa prise en considération.
+<sup>1</sup> Après avoir entendu l'auteur de la proposition, la municipalité et le président sur la proposition, le conseil statue immédiatement après délibération.
 
-<sup>4</sup> Une fois prise en considération, la proposition est impérative pour la municipalité. La municipalité doit présenter au conseil général ou communal :
+<sup>2</sup> Le conseil peut soit :
 
-- un rapport sur le postulat ;
-- l'étude ou le projet de décision demandé dans le cadre de la motion ; ou
-- un préavis sur le projet de règlement ou de décision proposé.
+- a. renvoyer la proposition à l'examen d'une commission chargée de préaviser sur la prise en considération et le renvoi à la municipalité. Le règlement du conseil fixe le nombre de membres nécessaires pour demander le renvoi à une commission ;
+- b. prendre en considération immédiatement la proposition et la renvoyer à la municipalité, éventuellement assortie d'un délai particulier.
+
+<sup>3</sup> L'auteur de la proposition peut la retirer ou la modifier jusqu'à ce que le conseil général ou communal se prononce sur sa prise en considération.
+
+<sup>4</sup> Une fois prise en considération, la municipalité doit impérativement la traiter et y répondre, dans le délai prévu par le règlement dudit conseil ou, à défaut, dans l'année qui suit le dépôt de la proposition, par :
+
+- a. un rapport sur le postulat ;
+- b. l'étude ou le projet de décision demandé dans le cadre de la motion ; ou
+- c. un préavis sur le projet de règlement ou de décision proposé.
+
+<sup>5</sup> La municipalité peut assortir d'un contre-projet les projets de décisions ou de règlements soumis au conseil en application de l'article 33, alinéa 4, lettres b et c de la présente loi.
+
+<sup>6</sup> Les propositions qui, selon la municipalité, contreviennent aux exigences prévues par l'article 32, alinéa 4 font l'objet d'un rapport de celle-ci.
 
 ###### Art. 34
 
@@ -299,19 +348,194 @@ décrète
 
 <sup>4</sup> La discussion qui suit se termine par l'adoption d'une résolution, laquelle ne doit pas contenir d'injonction, ou par le passage à l'ordre du jour.
 
-###### Art. 35[^29]
+###### Art. 34a Simple question ou voeu[^31]
 
-<sup>1</sup> Les propositions présentées par la municipalité au conseil général ou communal sont formulées par écrit. Elles sont nécessairement renvoyées à l'examen d'une commission. La municipalité peut, d'elle-même ou sur demande de la commission, se faire représenter dans cette commission, avec voix consultative, par un de ses membres ou, si le règlement du conseil l'y autorise, par un fonctionnaire.
+<sup>1</sup> Un membre du conseil peut adresser une simple question ou émettre un voeu à l'adresse de la municipalité.
 
-###### Art. 36 …[^30]
+<sup>2</sup> La municipalité y répond dans le délai prévu à l'article 34, alinéa 3. Il n'y a pas de vote ni de résolution.
 
-###### Art. 37 …[^31]
+### Sous-section II Pétition
 
-###### Art. 38 …[^32]
+###### Art. 34b Pétitions[^32]
 
-###### Art. 39 …[^33]
+<sup>1</sup> Le conseil général ou communal examine les pétitions qui lui sont adressées.
 
-###### Art. 40 …[^34]
+<sup>2</sup> Tout dépôt d'une pétition est annoncé au conseil lors de sa prochaine séance.
+
+<sup>3</sup> Les pétitions dont les termes sont incompréhensibles, inconvenants, injurieux ou illisibles sont classées sans suite.
+
+<sup>4</sup> Si la pétition porte sur une attribution de la municipalité ou sur une compétence exhaustivement attribuée par la loi à une autorité cantonale ou fédérale, elle est transmise sans délai à l'autorité compétente, sous réserve des dispositions prévues par l'article 34d, alinéa 2 de la présente loi.
+
+<sup>5</sup> Si la pétition relève de la compétence du conseil, elle est renvoyée à l'examen d'une commission.
+
+###### Art. 34c Procédure[^33]
+
+<sup>1</sup> La commission détermine l'objet de la pétition en recueillant tous renseignements utiles, le cas échéant après avoir sollicité l'avis de la municipalité.
+
+<sup>2</sup> Elle entend en règle générale le ou les pétitionnaires ou leurs représentants.
+
+<sup>3</sup> Elle demande le préavis de toute autre commission déjà chargée de traiter d'affaires en relation avec l'objet de la pétition. Elle peut se dessaisir de la pétition pour la transmettre à une autre commission moyennant le consentement de cette dernière.
+
+###### Art. 34d[^34]
+
+<sup>1</sup> Lorsque l'objet de la pétition entre dans les attributions du conseil général ou communal, la commission rapporte à ce dernier en proposant :
+
+- a. la prise en considération ; ou
+- b. le rejet de la prise en considération et le classement.
+
+<sup>2</sup> Lorsque la pétition concerne une attribution de la municipalité ou une compétence exhaustivement attribuée par la loi à une autorité cantonale ou fédérale, la commission rapporte au conseil en proposant le renvoi sans délai à l'autorité compétente. Dans ce cas, le conseil peut demander à la municipalité de l'informer de la suite donnée à la pétition.
+
+###### Art. 34e[^35]
+
+<sup>1</sup> Quelle que soit la suite donnée à la pétition, il y sera répondu.
+
+### Sous-section III Procédures et fonctionnement du conseil général et du conseil communal
+
+###### Art. 35 Droit d'initiative de la municipalité[^36]
+
+<sup>1</sup> Les propositions présentées par la municipalité au conseil général ou communal sont formulées par écrit. Elles prennent la forme d'un préavis. L'article 33, alinéa 4 est réservé.
+
+<sup>2</sup> Le préavis municipal doit comporter les éléments nécessaires permettant au conseil de prendre une décision en pleine connaissance de cause (considérants) et contenir des conclusions, en principe une par objet soumis à la discussion et au vote.
+
+<sup>3</sup> Les propositions présentées par la municipalité au conseil général ou communal sont nécessairement renvoyées à l'examen d'une commission.
+
+<sup>4</sup> La municipalité peut, d'elle-même ou sur demande d'une commission, se faire représenter dans cette commission, avec voix consultative, par un de ses membres ou, si le règlement du conseil l'y autorise, par un collaborateur.
+
+<sup>5</sup> La municipalité peut retirer ses propositions jusqu'au vote du conseil général ou communal sur le fond.
+
+<sup>6</sup> Les rapports des commissions ne sont pas soumis au vote. L'article 35a, alinéa 2 est réservé.
+
+###### Art. 35a Discussion[^37]
+
+<sup>1</sup> Les propositions de décisions ou de règlement portées devant le conseil général ou communal peuvent faire l'objet d'amendements. Les amendements peuvent faire l'objet d'amendements (sous-amendements).
+
+<sup>2</sup> Peuvent proposer des amendements ou des sous-amendements :
+
+- a. les commissions chargées d'examiner les propositions portées devant le conseil ;
+- b. les membres du conseil ;
+- c. la municipalité.
+
+###### Art. 35b Vote[^38]
+
+<sup>1</sup> La discussion close, le président passe au vote.
+
+<sup>2</sup> Les décisions soumises à la votation doivent être adoptées à la majorité simple, c'est-à-dire à la moitié des suffrages valablement exprimés, plus une voix.
+
+<sup>3</sup> Le vote se fait, en principe, à main levée. Le président n'y participe pas. En cas de doute, le président passe à la contre-épreuve. En cas d'égalité, il tranche.
+
+<sup>4</sup> Le vote électronique est assimilable au vote à main levée. Il peut être utilisé pour le vote à l'appel nominal.
+
+<sup>5</sup> En cas de vote à main levée, un nombre de membres du conseil défini par le règlement du conseil peut demander le vote à l'appel nominal. En cas d'égalité, le président tranche.
+
+<sup>6</sup> Un nombre de membres du conseil défini par le règlement du conseil peut demander que le vote ait lieu à bulletin secret, si le règlement du conseil ne l'exclut pas. En cas de vote à bulletin secret, le président prend part au vote. En cas d'égalité, l'objet soumis au vote est réputé refusé.
+
+###### Art. 36 …[^39]
+
+###### Art. 37 …[^40]
+
+###### Art. 38 …[^41]
+
+###### Art. 39 …[^42]
+
+###### Art. 40 …[^43]
+
+###### Art. 40a[^44]
+
+<sup>1</sup> Le conseil général ou communal s'organise librement.
+
+<sup>2</sup> Il édicte un règlement d'organisation et nomme des commissions.
+
+###### Art. 40b Groupes politiques[^45]
+
+<sup>1</sup> Le règlement du conseil général ou communal peut prévoir la création de groupes politiques.
+
+<sup>2</sup> Le règlement du conseil arrête le nombre minimum de personnes nécessaires à la création d'un groupe politique.
+
+###### Art. 40c Droit à l'information des membres du conseil général ou communal[^46]
+
+<sup>1</sup> Tout membre du conseil général ou communal peut avoir accès à l'information nécessaire à l'exercice de son mandat.
+
+<sup>2</sup> Un membre du conseil général ou communal peut se voir refuser les informations suivantes :
+
+- a. les documents internes sur lesquels la municipalité s'est directement fondée pour prendre une décision ;
+- b. les informations qui relèvent de la sécurité de la commune ;
+- c. les informations qui doivent rester confidentielles pour des motifs prépondérants tenant à la protection de la personnalité ou d'un secret protégé par la loi.
+
+<sup>3</sup> En cas de divergences entre un membre du conseil général ou communal et la municipalité quant à l'étendue du droit à l'information, le membre du conseil général ou communal ou la municipalité peut saisir le préfet du district, qui conduit la conciliation entre le conseiller et la municipalité. En cas d'échec de la conciliation, le préfet statue. Le recours prévu à l'article 145 est réservé.
+
+###### Art. 40d Secret de fonction[^47]
+
+<sup>1</sup> Les membres du conseil général ou communal et de la municipalité sont soumis au secret de fonction.
+
+<sup>2</sup> A ce titre, ils doivent traiter de manière confidentielle tout fait ou renseignement dont ils ont eu connaissance dans l'exercice de leur mandat et dont la divulgation :
+
+- a. est limitée en vertu de la loi ou d'une décision de l'autorité compétente ;
+- b. pourrait léser un intérêt public ou privé prépondérant ou les droits de la personnalité ;
+- c. interférerait dans une procédure judiciaire ou administrative en cours ; ou
+- d. est prohibée en vertu du huis clos prononcé par le conseil général ou communal.
+
+<sup>3</sup> Lorsqu'il constate que des faits couverts par le secret de fonction ont été divulgués, le bureau du conseil en informe le préfet du district qui instruit une enquête administrative. Lorsque cette enquête révèle des faits susceptibles de constituer une infraction au sens de la loi pénale, le préfet transmet le dossier au procureur de l'arrondissement concerné.
+
+###### Art. 40e Commissions[^48] – a) Principes
+
+<sup>1</sup> Il existe au sein du conseil général et du conseil communal différents types de commissions. Il s'agit des commissions instituées par la loi, des commissions de surveillance, des commissions ad hoc, des commissions thématiques.
+
+###### Art. 40f b) Définition[^49]
+
+<sup>1</sup> Constituent des commissions de surveillance :
+
+- a. la commission de gestion et
+- b. la commission des finances.
+
+<sup>2</sup> Ces commissions peuvent être regroupées en une seule commission (commission de gestion-finances).
+
+<sup>3</sup> Constituent des commissions ad hoc :
+
+- a. les commissions nommées de cas en cas et chargées d'examiner les propositions des membres du conseil et les pétitions ou de préaviser sur leur prise en considération et
+- b. les commissions nommées de cas en cas et chargées d'examiner les propositions de la municipalité.
+
+<sup>4</sup> Constituent notamment des commissions thématiques, les commissions nommées pour la durée de la législature, à l'exception de la commission de gestion et de la commission des finances.
+
+###### Art. 40g d) Fonctionnement[^50]
+
+<sup>1</sup> Le règlement du conseil définit le mode de désignation des membres des commissions et de leur président.
+
+<sup>2</sup> Les commissions délibèrent à huis clos.
+
+<sup>3</sup> Leurs décisions sont prises à la majorité absolue des membres présents. Le président prend part au vote. En cas d'égalité des voix, son vote est prépondérant.
+
+<sup>4</sup> Elles peuvent édicter un règlement d'organisation.
+
+<sup>5</sup> Sauf disposition contraire du règlement d'organisation du conseil :
+
+- a. lorsqu'un siège devient vacant, il reste acquis au groupe auquel appartenait le conseiller à remplacer ;
+- b. lorsqu'un membre d'une commission démissionne de son parti ou quitte son groupe politique ou en est exclu, il est réputé démissionnaire de la commission dans laquelle il représentait ce parti ou ce groupe.
+
+###### Art. 40h Droit à l'information des membres des commissions[^51]
+
+<sup>1</sup> L'article 40c de la présente loi régit le droit à l'information des commissions et de leurs membres, sous réserve de dispositions particulières ou contraires de la présente loi.
+
+<sup>2</sup> Après consultation préalable de la municipalité, une commission peut recevoir ou consulter des intervenants extérieurs pour l'objet traité. Lorsque la commission s'adresse directement à l'administration communale, la municipalité peut demander à être entendue avant que la commission ne procède à l'investigation envisagée et à y participer. En cas d'engagement financier, l'accord de la municipalité est nécessaire.
+
+###### Art. 40i Secret de fonction des membres des commissions[^52]
+
+<sup>1</sup> L'article 40d de la présente loi régit le secret de fonction des membres des commissions, sous réserve des alinéas 2 à 4 qui suivent.
+
+<sup>2</sup> Les commissions peuvent décider que tout ou partie de leurs travaux sont confidentiels, notamment pour le bon exercice de leurs tâches.
+
+<sup>3</sup> Les documents de travail des commissions, de même que tous documents ou renseignements qui leur sont soumis dans le cadre de leur mandat, ne sont pas confidentiels, sauf indication contraire de leurs auteurs. Dans ce dernier cas, les documents ou renseignements confidentiels ne peuvent être communiqués ou leur contenu révélé qu'à des membres du conseil général ou communal avec l'autorisation du président de la commission.
+
+<sup>4</sup> Tous les documents destinés à reproduire ou résumer les déclarations ou propos tenus en commission, telles que les notes de séances, sont confidentiels. De tels documents ne peuvent être transmis qu'aux membres de la commission.
+
+###### Art. 40j Récusation[^53]
+
+<sup>1</sup> Un membre du conseil général ou communal ne peut prendre part à une décision ou à une discussion lorsqu'il a un intérêt personnel ou matériel à l'affaire à traiter. Il doit se récuser spontanément ou, à défaut être récusé par un membre du conseil ou par le bureau. Le conseil statue sur la récusation.
+
+<sup>2</sup> Les décisions sur la récusation et sur l'affaire à traiter sont prises à la majorité des membres restants du conseil. Dans ce cas, les articles 15, alinéa 1 et 26, alinéa 1 de la présente loi ne sont pas applicables.
+
+<sup>3</sup> Il est fait mention de la récusation au procès-verbal et sur l'extrait de décision.
+
+<sup>4</sup> Le règlement du conseil peut instituer un registre des intérêts.
 
 # Chapitre III De la municipalité
 
@@ -323,16 +547,16 @@ décrète
 
 <sup>2</sup> Celle-ci ne peut, en aucun cas, suspendre de son chef cette exécution.
 
-###### Art. 42[^35]
+###### Art. 42[^54]
 
 <sup>1</sup> Les attributions des municipalités s'exercent dans les limites déterminées par les lois et par les règlements communaux. Elles concernent spécialement :
 
 - 1. l'administration des services publics, y compris celle des services industriels ;
 - 2. l'administration des biens communaux (voir art. 44), l'administration du domaine public et des biens affectés aux services publics ;
-- 3. la nomination des fonctionnaires et employés de la commune, la fixation de leur traitement et l'exercice du pouvoir disciplinaire (voir art. 4, ch. 9) ;
+- 3. la nomination des collaborateurs et employés de la commune, la fixation de leur traitement et l'exercice du pouvoir disciplinaire (voir art. 4, ch. 9) ;
 - 4. les tâches qui leur sont directement attribuées par la législation cantonale.
 
-###### Art. 43[^36]
+###### Art. 43[^55]
 
 <sup>1</sup> Dans les limites des compétences de la commune, la police a pour objet :
 
@@ -367,7 +591,7 @@ décrète
 - 10. les mesures à prendre en cas de sinistres causés par les forces naturelles ;
 - 11. la délivrance des déclarations, attestations et permis.
 
-###### Art. 44[^37]
+###### Art. 44[^56]
 
 <sup>1</sup> L'administration des biens de la commune comprend :
 
@@ -380,30 +604,30 @@ décrète
   - e. en obligations et bons de caisse de la Caisse fédérale et des CFF ;
   - f. en obligations des cantons suisses ;
   - g. en obligations des communes vaudoises ;
-  - h. en toutes autres valeurs reconnues pupillaires par le Conseil d'Etat[^38] ;
+  - h. en toutes autres valeurs reconnues pupillaires par le Conseil d'Etat[^57] ;
   - i. en actions de la Banque cantonale vaudoise ou de la Banque nationale suisse ;
   - j. en prêts hypothécaires en premier rang selon les normes pratiquées par la Banque cantonale vaudoise :
     - la municipalité peut réaliser des valeurs mobilières provenant de legs, donations ou successions, sauf les titres d'entreprises dans lesquelles la commune a un intérêt public ;
     - la municipalité doit déposer les disponibilités de la commune auprès de la Banque cantonale vaudoise, de la Banque nationale suisse ou encore de tout autre établissement agréé par le conseil général ou communal ;
 - 3. les dépenses relatives à l'administration de la commune, à la gestion du domaine public et privé et à celle des biens affectés aux services publics, dans le cadre du budget et des autres autorisations données par le conseil.
 
-###### Art. 45[^39]
+###### Art. 45[^58]
 
-<sup>1</sup> La municipalité est chargée de réprimer par des amendes l'inobservation des règlements de police et des autres contraventions dans la compétence des autorités communales. La procédure est réglée par la loi sur les contraventions[^40] .
+<sup>1</sup> La municipalité est chargée de réprimer par des amendes l'inobservation des règlements de police et des autres contraventions dans la compétence des autorités communales. La procédure est réglée par la loi sur les contraventions[^59] .
 
 ###### Art. 46
 
-<sup>1</sup> Le Conseil d'Etat fixe par voie d'arrêté[^41] les émoluments que peuvent percevoir les municipalités.
+<sup>1</sup> Le Conseil d'Etat fixe par voie d'arrêté[^60] les émoluments que peuvent percevoir les municipalités.
 
 ## Section II Organisation
 
-###### Art. 47 Nombre[^42]
+###### Art. 47 Nombre[^61]
 
 <sup>1</sup> Les municipalités sont composées de 3, 5, 7 ou 9 membres.
 
 <sup>2</sup> Le conseil général ou communal fixe ce nombre. Il peut le modifier pour la prochaine législature. Sa décision doit alors intervenir au plus tard le 30 juin de l'année précédant le renouvellement intégral des autorités communales.
 
-###### Art. 48 Qualité[^43]
+###### Art. 48 Qualité[^62]
 
 <sup>1</sup> Ne peuvent être simultanément membres d'une municipalité :
 
@@ -411,11 +635,13 @@ décrète
 - b. les oncles, tantes, neveux et nièces de sang, cousins et cousines germains, dans les communes dont la population excède 1'000 habitants ;
 - c. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle, dans les communes dont la population excède 1'000 habitants.
 
-###### Art. 49[^44]
+###### Art. 49[^63]
 
 <sup>1</sup> Les membres du personnel communal placés sous les ordres de la municipalité ne peuvent faire partie de cette autorité.
 
-###### Art. 50[^45]
+<sup>2</sup> Le boursier et le secrétaire, nommés par la municipalité, sont placés directement sous ses ordres.
+
+###### Art. 50[^64]
 
 <sup>1</sup> Le boursier ne peut ni faire partie de la municipalité ni être conjoint ou partenaire enregistré, parent ou allié en ligne directe ascendante ou descendante, ou frère ou soeur des membres de la municipalité, ni être une personne menant de fait une vie de couple avec l'un de ces membres.
 
@@ -427,29 +653,47 @@ décrète
 
 <sup>1</sup> Le secrétaire de la municipalité ne peut être parent ou allié au syndic au degré prohibé pour les conseillers municipaux par l'article 48 de la présente loi.
 
-###### Art. 52[^46]
+###### Art. 52[^65]
 
 <sup>1</sup> Les fonctions de secrétaire de la municipalité sont incompatibles avec celles de conseiller municipal.
 
 <sup>2</sup> Le département peut, sur demande de la municipalité, autoriser des dérogations à cette règle dans les communes de moins de 400 habitants, en cas de nécessité absolue.
 
-###### Art. 53 …[^47]
+###### Art. 52a[^66]
 
-###### Art. 54 …[^48]
+<sup>1</sup> Le secrétaire municipal est le premier collaborateur du syndic et de la municipalité.
 
-###### Art. 55 …[^49]
+<sup>2</sup> Il participe aux séances de la municipalité avec voix consultative et tient le procès verbal des séances.
 
-###### Art. 56 …[^50]
+###### Art. 52b[^67]
 
-###### Art. 57 …[^51]
+<sup>1</sup> Le secrétaire municipal est notamment en charge :
 
-###### Art. 58 …[^52]
+- a. de la coordination entre la municipalité et l'administration communale ;
+- b. de la co-signature des actes de la municipalité, au sens de l'article 67 de la présente loi ;
+- c. de la transmission des informations entre la municipalité et le conseil et entre celle-ci et les services de l'Etat ;
+- d. de la liaison avec le bureau du conseil ;
+- e. de l'exécution des décisions de la municipalité ;
+- f. des tâches que lui attribue la municipalité ;
+- g. de l'organisation de l'installation des autorités après le renouvellement intégral au sens de l'article 83.
 
-###### Art. 59 …[^53]
+###### Art. 53 …[^68]
 
-###### Art. 60 …[^54]
+###### Art. 54 …[^69]
 
-###### Art. 61 …[^55]
+###### Art. 55 …[^70]
+
+###### Art. 56 …[^71]
+
+###### Art. 57 …[^72]
+
+###### Art. 58 …[^73]
+
+###### Art. 59 …[^74]
+
+###### Art. 60 …[^75]
+
+###### Art. 61 …[^76]
 
 ###### Art. 62 Serment
 
@@ -457,15 +701,19 @@ décrète
 
 - "Vous promettez également d'administrer avec fidélité et impartialité les biens communaux ; de ne jamais taire les contraventions aux lois, ordonnances et règlements de police qui pourraient venir à votre connaissance ; de nommer toujours le plus éclairé et le plus propre à l'emploi dont il s'agira ; enfin de n'excéder jamais les attributions qui vous sont confiées."
 
-###### Art. 63 Vice-présidence[^56]
+###### Art. 63 Organisation[^77]
 
-<sup>1</sup> La municipalité s'organise librement et nomme en son sein un ou deux vice-présidents.
+<sup>1</sup> La municipalité s'organise librement.
 
-###### Art. 64 Séances[^57]
+<sup>2</sup> Elle peut édicter un règlement d'organisation. Elle nomme en son sein un ou deux vice-syndics.
+
+###### Art. 64 Séances[^78]
 
 <sup>1</sup> La municipalité se réunit périodiquement en séance ordinaire aux jours fixés par elle et, en outre, en séance extraordinaire convoquée conformément à l'article 73.
 
-<sup>2</sup> Les séances et les discussions de la municipalité ne sont pas publiques.
+<sup>2</sup> Les séances et les discussions de la municipalité ne sont pas publiques. Les procès-verbaux de ces séances ne sont pas communiqués à des tiers, sauf en cas de demande de l'autorité de surveillance ou d'une autorité judiciaire.
+
+<sup>3</sup> L'article 40c, alinéa 3 est applicable par analogie.
 
 ###### Art. 65 Quorum Majorités
 
@@ -473,15 +721,19 @@ décrète
 
 <sup>2</sup> Les décisions sont prises à la majorité; le président prend part au vote; en cas d'égalité, sa voix est prépondérante.
 
-###### Art. 65a Récusation[^58]
+###### Art. 65a Récusation[^79]
 
-<sup>1</sup> Un membre de la municipalité ne peut prendre part à une décision lorsqu'il a un intérêt personnel à l'affaire à traiter. Au besoin, la municipalité statue sur la récusation.
+<sup>1</sup> Un membre de la municipalité ne peut prendre part à une décision ou à une discussion lorsqu'il a un intérêt personnel ou matériel à l'affaire à traiter. Il doit se récuser spontanément ou, à défaut, être récusé par un membre de la municipalité ou par le collège. La municipalité statue sur la récusation.
 
 <sup>2</sup> Les décisions sur la récusation et sur l'affaire à traiter sont prises à la majorité des membres restants de la municipalité.
 
 <sup>3</sup> Il est fait mention de la récusation au procès-verbal et sur l'extrait de décision.
 
 <sup>4</sup> Si le nombre des membres restants de la municipalité est inférieur à la majorité absolue, l'article 139a s'applique.
+
+###### Art. 65b Collégialité[^80]
+
+<sup>1</sup> Sous réserve de l'article 65a, alinéa 2 de la présente loi, la municipalité fonctionne en collège.
 
 ###### Art. 66 Division de la municipalité
 
@@ -495,21 +747,29 @@ décrète
 
 ## Section III Règles diverses
 
-###### Art. 67 Actes de la municipalité[^59]
+###### Art. 67 Actes de la municipalité[^81]
 
-<sup>1</sup> Pour être réguliers en la forme, les actes de la municipalité doivent être donnés sous la signature du syndic et du secrétaire ou de leur remplaçant désigné par la municipalité, et munis du sceau de cette autorité ; s'ils sont pris en exécution d'une décision du conseil général ou communal, ils doivent mentionner cette décision, laquelle est jointe à l'acte ; les actes pris en vertu d'une délégation de pouvoirs doivent être donnés sous la signature du ou des membres de la municipalité ou de la personne au bénéfice de la délégation.
+<sup>1</sup> Pour être réguliers en la forme, les actes de la municipalité doivent être donnés sous la signature du syndic et du secrétaire ou de leur remplaçant désigné par la municipalité, et munis du sceau de cette autorité ; s'ils sont pris en exécution d'une décision du conseil général ou communal, ils doivent mentionner cette décision, laquelle est jointe à l'acte.
+
+<sup>2</sup> La municipalité peut, par décision, déléguer des pouvoirs de signature à l'un de ses membres, à un cadre ou un employé communal. La délégation s'opère par une procuration expresse donnée sous la signature du syndic et du secrétaire ou de leur remplaçant désigné par la municipalité, et munie du sceau de cette autorité.
+
+<sup>3</sup> La procuration peut être spéciale ou générale. Dans ce dernier cas, elle indique les limites et la durée du mandat.
+
+<sup>4</sup> Les actes pris en vertu d'une délégation de pouvoirs doivent être donnés sous la signature du ou des membres de la municipalité ou de la personne au bénéfice de la délégation.
+
+<sup>5</sup> Les décisions rendues sur la base d'une délégation sont susceptibles d'un recours administratif auprès de la municipalité. Le recours s'exerce conformément à la loi sur la procédure administrative.
 
 ###### Art. 68
 
 <sup>1</sup> Les actes réguliers en la forme, au sens de l'article 67, engagent la commune, à moins que celle-ci ne rapporte la preuve que le ou les signataires de l'acte, ou l'organe communal lui-même, ont excédé leurs pouvoirs d'une manière manifeste, reconnaissable par les tiers intéressés.
 
-<sup>2</sup> Est réservée la représentation, selon le droit civil, de la commune agissant comme personne de droit privé (art. 32 et ss CO)[^60] .
+<sup>2</sup> Est réservée la représentation, selon le droit civil, de la commune agissant comme personne de droit privé (art. 32 et ss CO)[^82] .
 
-###### Art. 68a …[^61]
+###### Art. 68a …[^83]
 
-###### Art. 69 Rapports et dénonciations[^62]
+###### Art. 69 Rapports et dénonciations[^84]
 
-<sup>1</sup> Les rapports des agents publics, ainsi que les dénonciations officielles des membres des autorités communales, se font au syndic, au conseiller municipal ou au fonctionnaire désigné par la municipalité.
+<sup>1</sup> Les rapports des agents publics, ainsi que les dénonciations officielles des membres des autorités communales, se font au syndic, au conseiller municipal ou au collaborateur désigné par la municipalité.
 
 <sup>2</sup> Il en est de même des plaintes et dénonciations émanant de particuliers, si l'affaire est de la compétence de la municipalité.
 
@@ -517,17 +777,21 @@ décrète
 
 <sup>4</sup> Les cas graves sont portés à la connaissance de la municipalité dans sa prochaine séance.
 
-###### Art. 70[^63]
+###### Art. 70[^85]
 
-<sup>1</sup> Les rapports des agents et fonctionnaires chargés de signaler les contraventions sont dressés, signés et datés, dans la mesure du possible immédiatement après que leur auteur aura eu connaissance de l'infraction. Ils sont transmis dans le délai le plus bref au syndic ou à l'autorité municipale désignée. Si cette règle n'est pas respectée, ces agents peuvent être punis disciplinairement.
+<sup>1</sup> Les rapports des agents et collaborateurs chargés de signaler les contraventions sont dressés, signés et datés, dans la mesure du possible immédiatement après que leur auteur aura eu connaissance de l'infraction. Ils sont transmis dans le délai le plus bref au syndic ou à l'autorité municipale désignée. Si cette règle n'est pas respectée, ces agents peuvent être punis disciplinairement.
 
-###### Art. 71[^64]
+###### Art. 71[^86]
 
 <sup>1</sup> Ces rapports sont présentés par écrit, avec inscription du jour et de l'heure du dépôt.
 
 <sup>2</sup> …
 
 <sup>3</sup> Les contrevenants, les lésés ou leurs mandataires peuvent, sans frais, prendre connaissance et copie des rapports dressés dans les affaires de la compétence répressive de la municipalité.
+
+###### Art. 71a Actes du conseil général ou communal[^87]
+
+<sup>1</sup> Pour être réguliers en la forme, les actes du conseil général ou communal doivent être donnés sous la signature du président et du secrétaire ou de leur remplaçant désigné par le conseil, et munis du sceau de cette autorité ; s'ils sont pris à la suite d'une décision ou d'une proposition de la municipalité, ils doivent mentionner cette décision ou cette proposition, laquelle est jointe à l'acte.
 
 # Chapitre IV Du syndic
 
@@ -555,17 +819,17 @@ décrète
 
 <sup>3</sup> Comme chef d'une direction ou membre d'une section, le syndic est assimilé aux autres conseillers municipaux.
 
-###### Art. 77[^65]
+###### Art. 77[^88]
 
 <sup>1</sup> Lorsqu'une infraction, commise sur le territoire de la commune et poursuivable d'office, vient à sa connaissance, le syndic est tenu de la signaler immédiatement au Ministère public.
 
 <sup>2</sup> Il prend les mesures conservatoires indispensables à la sauvegarde des preuves, surtout de celles dont les traces peuvent disparaître ; il en dresse un procès-verbal, qu'il remet sans délai au Ministère public.
 
-###### Art. 78 …[^66]
+###### Art. 78 …[^89]
 
-###### Art. 79 …[^67]
+###### Art. 79 …[^90]
 
-###### Art. 80 …[^68]
+###### Art. 80 …[^91]
 
 ###### Art. 81
 
@@ -577,11 +841,11 @@ décrète
 
 # Chapitre V De l'installation des autorités communales
 
-###### Art. 83 Installation[^69]
+###### Art. 83 Installation[^92]
 
-<sup>1</sup> Le conseil général ou communal ainsi que la municipalité sont installés le plus tôt possible par le préfet, mais une fois seulement écoulé le délai de dix jours dès l'élection du syndic.
+<sup>1</sup> Après les élections sur le renouvellement intégral, le conseil général ou communal ainsi que la municipalité sont installés le plus tôt possible par le préfet, une fois écoulé le délai de dix jours dès l'élection du syndic, dans tous les cas avant le 30 juin.
 
-###### Art. 84 …[^70]
+###### Art. 84 …[^93]
 
 ###### Art. 85
 
@@ -605,19 +869,19 @@ décrète
 
 <sup>2</sup> Le conseil nomme ensuite les autres membres du bureau.
 
-###### Art. 90[^71]
+###### Art. 90[^94]
 
-<sup>1</sup> Les membres du conseil général, du conseil communal et de la municipalité absents, de même que ceux élus après le renouvellement intégral, sont assermentés devant le conseil général ou communal par le président de ce corps, qui en informe le préfet.
+<sup>1</sup> Les membres du conseil général, du conseil communal et de la municipalité absents, de même que ceux élus après une élection complémentaire, sont assermentés devant le conseil général ou communal par le président de ce corps, qui en informe le préfet. Le président leur impartit un délai après l'échéance du délai de réclamation ou de recours prévu par la législation en matière d'exercice des droits politiques.
 
 <sup>2</sup> En cas d'urgence, ils peuvent prêter serment devant le bureau.
 
-<sup>3</sup> Le conseiller municipal ou le conseiller communal qui ne prête pas serment dans le délai imparti par le conseil est réputé démissionnaire.
+<sup>3</sup> Le conseiller municipal ou le conseiller communal qui ne prête pas serment dans le délai imparti par le président est réputé démissionnaire.
 
-###### Art. 91[^72]
+###### Art. 91[^95]
 
 <sup>1</sup> Le secrétaire municipal, le boursier et les autres membres du personnel communal appelés de par la loi ou le règlement à prêter serment sont installés par le syndic devant la municipalité.
 
-###### Art. 92[^73]
+###### Art. 92[^96]
 
 <sup>1</sup> L'installation du conseil général ou du conseil communal, la formation de son bureau et l'installation de la municipalité ont lieu avant le 30 juin suivant les élections générales. Ces autorités n'entrent cependant en fonction que le 1er juillet.
 
@@ -629,63 +893,81 @@ décrète
 
 # Chapitre VI Règles générales applicables aux autorités communales
 
-## Section I Budget, comptes et gestion[^74]
+## Section I Budget, comptes et gestion[^97]
 
-###### Art. 93a[^75]
+###### Art. 93a[^98]
 
 <sup>1</sup> Le Conseil d'Etat fixe par voie d'arrêté les règles relatives au budget et aux comptes communaux, lesquelles peuvent être différentes selon l'importance des communes.
 
-###### Art. 93b[^76]
+###### Art. 93b[^99]
 
 <sup>1</sup> Le Conseil d'Etat peut obliger les communes, les associations de communes, les ententes intercommunales et les autres regroupements de droit public à faire contrôler leurs comptes par un organe de révision.
 
 <sup>2</sup> Le Conseil d'Etat fixe par voie réglementaire les critères déterminant l'obligation de faire effectuer ce contrôle, les exigences relatives au réviseur, les modalités de la révision et sa périodicité, lesquelles peuvent être différentes selon l'importance des communes.
 
-###### Art. 93c[^77]
+###### Art. 93c[^100]
 
-<sup>1</sup> Le rapport de la municipalité sur la gestion, les comptes arrêtés au 31 décembre précédent, accompagnés cas échéant du rapport-attestation du réviseur, sont remis au conseil général ou communal au plus tard le 31 mai de chaque année et renvoyés à l'examen d'une commission.
+<sup>1</sup> La commission de gestion est compétente pour procéder à l'examen de la gestion et des comptes de la commune. Le règlement d'organisation du conseil peut confier l'examen des comptes et, cas échéant, du rapport et du rapport-attestation du réviseur à une commission des finances.
 
-###### Art. 93d[^78]
+<sup>2</sup> Le rapport de la municipalité sur la gestion, les comptes arrêtés au 31 décembre précédent, accompagnés cas échéant du rapport et du rapport-attestation du réviseur, sont remis au conseil général ou communal au plus tard le 31 mai de chaque année et renvoyés à l'examen de la commission de gestion. Les compétences de la commission des finances prévues par le règlement du conseil sont réservées.
 
-<sup>1</sup> Le rapport écrit et les observations éventuelles de cette commission, les réponses de la municipalité et les documents visés à l'article 93c sont soit communiqués en copie à chaque conseiller dix jours au moins avant la délibération, soit tenus pendant dix jours à la disposition des membres du conseil.
+###### Art. 93d[^101]
 
-###### Art. 93e[^79]
+<sup>1</sup> Le rapport écrit et les observations éventuelles de la commission et, le cas échéant, de la commission des finances, les réponses de la municipalité et les documents visés à l'article précité sont soit communiqués en copie à chaque conseiller dix jours au moins avant la délibération, soit tenus pendant dix jours à la disposition des membres du conseil.
 
-<sup>1</sup> La municipalité est tenue de fournir à la commission de gestion tous les documents et renseignements nécessaires.
+###### Art. 93e[^102]
 
-###### Art. 93f[^80]
+<sup>1</sup> Les restrictions prévues par l'article 40c de la présente loi ne sont pas opposables aux membres des commissions de surveillance dans le cadre de l'exercice de leur mandat de contrôle de la gestion et des comptes, sauf celles qui découlent d'un secret protégé par le droit supérieur.
+
+<sup>2</sup> Sous réserve des restrictions prévues par l'alinéa premier, la municipalité est tenue de fournir aux commissions de surveillance tous les documents et renseignements nécessaires à l'exercice de leur mandat. Constituent notamment de tels documents ou renseignements :
+
+- a. les comptes communaux, établis conformément aux règles fixées par le Conseil d'Etat selon l'article 93a ;
+- b. le rapport-attestation au sens de l'article 93c de la présente loi et le rapport de l'organe de révision ;
+- c. toutes les pièces comptables de l'exercice écoulé ;
+- d. toutes les pièces relatives à la gestion administrative de la municipalité ;
+- e. les extraits de procès-verbaux et les décisions issues des procès-verbaux de la municipalité ;
+- f. tous les renseignements portant sur l'exercice écoulé ;
+- g. l'interrogation directe des membres de tous dicastères ou services de la municipalité, mais en présence d'une délégation de cette autorité.
+
+<sup>3</sup> En cas de divergences entre un membre d'une commission de surveillance et la municipalité quant à l'étendue du droit à l'information, l'article 40c, alinéa 3 de la présente loi est applicable.
+
+###### Art. 93f[^103]
 
 <sup>1</sup> La municipalité est entendue sur la gestion et les comptes.
 
-###### Art. 93g[^81]
+###### Art. 93g[^104]
 
 <sup>1</sup> Les comptes de la commune, arrêtés par le conseil général ou communal, sont soumis à l'examen et au visa du préfet au plus tard le 15 juillet de chaque année, accompagnés du rapport de révision.
 
-###### Art. 93h[^82]
+###### Art. 93h[^105]
 
 <sup>1</sup> Sur demande, les municipalités communiquent au département ou au préfet toutes les données financières utiles à l'exercice de la surveillance de l'Etat et nécessaires à l'établissement des indicateurs de la gestion financière.
 
-## Section II Règles diverses[^83]
+###### Art. 93i Contrôle interne[^106]
 
-###### Art. 94 Règlements communaux[^84]
+<sup>1</sup> Le département en charge des relations avec les communes encourage les communes, associations de communes, ententes intercommunales et autres regroupements de droit public à mettre en œuvre un système de contrôle interne adapté à leur taille et à l'importance de leur budget.
+
+## Section II Règles diverses[^107]
+
+###### Art. 94 Règlements communaux[^108]
 
 <sup>1</sup> Les communes sont tenues d'avoir un règlement de police et les règlements imposés par la législation cantonale. Elles peuvent avoir d'autres règlements, notamment sur le fonctionnement des autorités et de l'administration communale.
 
-<sup>2</sup> Les règlements imposés par la législation cantonale de même que les règlements ou dispositions de règlements qui confèrent des droits ou obligations aux autorités ou aux particuliers les uns à l'égard des autres n'ont force de loi qu'après avoir été approuvés par le chef de département concerné. La décision d'approbation est publiée dans la Feuille des avis officiels.
+<sup>2</sup> Les règlements imposés par la législation cantonale de même que les règlements ou dispositions de règlements qui confèrent des droits ou obligations aux autorités ou aux particuliers les uns à l'égard des autres n'ont force de loi qu'après avoir été approuvés par le chef de département concerné. L'article 109 de la loi du 16 mai 1989 sur l'exercice des droits politiques[^109] est applicable pour le surplus.
 
 ###### Art. 95 Incompatibilités
 
-<sup>1</sup> Lorsqu'au cours d'une même élection, le choix des électeurs s'est porté sur deux citoyens se trouvant dans un cas d'incompatibilité, celui qui a obtenu le plus de suffrages est seul élu. En cas d'égalité, le sort décide. La procédure de tirage au sort est réglée par la LEDP[^85] .
+<sup>1</sup> Lorsqu'au cours d'une même élection, le choix des électeurs s'est porté sur deux citoyens se trouvant dans un cas d'incompatibilité, celui qui a obtenu le plus de suffrages est seul élu. En cas d'égalité, le sort décide. La procédure de tirage au sort est réglée par la LEDP[^110] .
 
-###### Art. 96[^86]
+###### Art. 96[^111]
 
 <sup>1</sup> Si une alliance au degré prohibé au sens des articles 12, alinéa 2, 48, 50 et 51 vient à se former en cours de période entre le président et le secrétaire d'un conseil général ou d'un conseil communal ou entre deux membres d'une municipalité ou entre le boursier et l'un des membres de la municipalité ou entre le syndic et le secrétaire municipal, le dernier arrivé est réputé démissionnaire.
 
-###### Art. 97 Domicile[^87]
+###### Art. 97 Obligation de domicile[^112]
 
-<sup>1</sup> Les membres des conseils généraux, des conseils communaux et des municipalités doivent avoir et conserver leur domicile, aux termes du Code civil , dans la commune où ils exercent leurs fonctions.
+<sup>1</sup> Les membres des conseils généraux, des conseils communaux et des municipalités doivent avoir et conserver leur domicile, aux termes du Code civil et de la législation en matière d'exercice des droits politiques[^109] , dans la commune où ils exercent leurs fonctions.
 
-<sup>2</sup> S'ils perdent la qualité d'électeurs, ils sont réputés démissionnaires ; la municipalité en informe immédiatement le bureau du conseil.
+<sup>2</sup> S'ils perdent la qualité d'électeurs, ils sont réputés démissionnaires ; la municipalité en informe immédiatement le bureau du conseil. La démission est effective à compter du jour où l'intéressé est radié du registre des électeurs.
 
 <sup>3</sup> …
 
@@ -701,31 +983,35 @@ décrète
 
 <sup>1</sup> Le bureau du conseil général ou communal, respectivement la municipalité, donne l'avertissement et prononce l'amende.
 
-###### Art. 100[^88]
+###### Art. 100[^113]
 
 <sup>1</sup> Lorsque le conseil général ou communal, la municipalité ou un membre de ces autorités est outragé par un tiers se trouvant dans la salle, le coupable est expulsé par les agents de la force publique.
 
 <sup>2</sup> S'il s'agit d'un fait paraissant constituer un délit, procès-verbal est dressé et transmis au Ministère public, la cause étant instruite et jugée selon les règles du Code de procédure pénale suisse .
 
-# Chapitre VII De la responsabilité civile des membres des autorités et des fonctionnaires communaux[^89]
+###### Art. 100a Interdiction d'accepter ou de solliciter des libéralités ou d'autres avantages[^114]
 
-###### Art. 101 …[^90]
+<sup>1</sup> Les membres du conseil général ou communal, de la municipalité et de l'administration communale ne doivent ni accepter, ni solliciter, ni se faire promettre des libéralités ou d'autres avantages directement ou indirectement liés à l'exercice de leur fonction, que ce soit pour eux-mêmes ou pour des tiers. Font exception les libéralités ou les avantages usuels et de faible valeur.
 
-###### Art. 102 …[^91]
+# Chapitre VII De la responsabilité civile des membres des autorités et des collaborateurs communaux[^115]
 
-###### Art. 103[^92]
+###### Art. 101 …[^116]
 
-<sup>1</sup> Le fonctionnaire attaqué pénalement pour une faute commise dans l'exercice de ses fonctions doit en aviser sans délai la municipalité.
+###### Art. 102 …[^117]
 
-<sup>2</sup> Si la municipalité estime l'action injustifiée, elle prend, aux frais de la commune, toutes mesures propres à assurer la défense du fonctionnaire.
+###### Art. 103[^118]
 
-# Chapitre VIII Territoire communal[^93]
+<sup>1</sup> Le collaborateur attaqué pénalement pour une faute commise dans l'exercice de ses fonctions doit en aviser sans délai la municipalité.
 
-###### Art. 104 Limites territoriales[^94] – a) En général
+<sup>2</sup> Si la municipalité estime l'action injustifiée, elle prend, aux frais de la commune, toutes mesures propres à assurer la défense du collaborateur.
+
+# Chapitre VIII Territoire communal[^119]
+
+###### Art. 104 Limites territoriales[^120] – a) En général
 
 <sup>1</sup> Les limites territoriales doivent coïncider, autant que possible, avec des limites naturelles ou avec des limites de propriété.
 
-###### Art. 104a b) Communes riveraines d'un cours d'eau[^95]
+###### Art. 104a b) Communes riveraines d'un cours d'eau[^121]
 
 <sup>1</sup> Lorsque la limite entre deux communes est formée par un cours d'eau, la ligne de démarcation suit le milieu du lit, sauf convention ou décision contraire au sens des articles 104c, 104d et 104e.
 
@@ -733,11 +1019,11 @@ décrète
 
 <sup>3</sup> Les autres déplacements naturels, de même que les déplacements artificiels du lit du cours d'eau, nécessitent une nouvelle détermination de la limite territoriale en application des articles 104c, 104d ou 104e. L'avis du Département des travaux publics (Service des eaux) est requis dans tous les cas.
 
-###### Art. 104b c) Communes riveraines d'un lac[^96]
+###### Art. 104b c) Communes riveraines d'un lac[^122]
 
 <sup>1</sup> Sur les lacs et autres nappes d'eau, les limites des communes sont déterminées graphiquement, conformément au plan d'ensemble du territoire cantonal prévu par la loi sur le registre foncier .
 
-###### Art. 104c Modification des limites[^97] – a) Modifications conventionnelles
+###### Art. 104c Modification des limites[^123] – a) Modifications conventionnelles
 
 <sup>1</sup> Sauf les exceptions prévues aux articles 104a, alinéas 1 et 2, 104e à 104g, toute modification des limites territoriales d'une commune exige une convention conclue par les communes intéressées.
 
@@ -749,7 +1035,7 @@ décrète
 
 <sup>5</sup> L'avis du Département des finances (Direction du cadastre) est requis dans tous les cas.
 
-###### Art. 104d[^98]
+###### Art. 104d[^124]
 
 <sup>1</sup> Des rectifications techniques et de minime importance peuvent être convenues par les municipalités des communes concernées, moyennant approbation du département en charge de la mensuration officielle . Le département en charge des relations avec les communes en est informé.
 
@@ -757,14 +1043,14 @@ décrète
 
 <sup>3</sup> Quand la rectification des limites territoriales est liée à une procédure d'expropriation, l'autorité cantonale qui ordonne l'expropriation est compétente pour assurer en même temps l'application du présent article.
 
-###### Art. 104e b) Modifications par décision de l'autorité cantonale[^99]
+###### Art. 104e b) Modifications par décision de l'autorité cantonale[^125]
 
 <sup>1</sup> Aux conditions fixées à l'article 104f, une modification des limites territoriales peut exceptionnellement être imposée à deux ou plusieurs communes dans les cas suivants :
 
 - 1. quand cette modification est étroitement liée à la réalisation de travaux qui présentent un intérêt général ;
 - 2. quand elle est indispensable pour prévenir ou pour faire cesser un conflit de compétence entre communes.
 
-###### Art. 104f[^100]
+###### Art. 104f[^126]
 
 <sup>1</sup> Toutefois, une modification des limites territoriales conforme à l'article 104e ne peut avoir lieu qu'aux conditions suivantes :
 
@@ -773,27 +1059,27 @@ décrète
 - 3. le ou les fragments de territoire qui passent d'une commune à une autre doivent être relativement minimes, tant en chiffres absolus que par rapport à la superficie totale de la commune cédante ; on tiendra compte, le cas échéant, de diminutions territoriales imposées à la commune ou consenties par elle antérieurement ;
 - 4. l'autorité compétente doit s'assurer que le ou les fragments de territoire dont il s'agit n'ont pas une valeur idéale pour la commune cédante, notamment en tant que site historique.
 
-###### Art. 104g[^101]
+###### Art. 104g[^127]
 
 <sup>1</sup> L'autorité compétente pour appliquer les deux articles qui précèdent est le Grand Conseil. La procédure est fixée par le Conseil d'Etat.
 
 <sup>2</sup> Le décret du Grand Conseil détermine les nouvelles limites territoriales et la compensation à laquelle la ou les communes intéressées pourraient avoir droit, conformément à l'article 104h.
 
-###### Art. 104h c) Compensation[^102]
+###### Art. 104h c) Compensation[^128]
 
 <sup>1</sup> En règle générale, la modification de la limite territoriale se fait par un échange de territoires, de façon à ne pas changer la superficie totale de la commune ou à ne la changer que dans une faible mesure.
 
 <sup>2</sup> Si la modification cause un préjudice financier appréciable à l'une des communes et procure à une autre commune un avantage correspondant, une compensation équitable peut être accordée à celle-là.
 
-###### Art. 104i d) Mesures provisionnelles[^103]
+###### Art. 104i d) Mesures provisionnelles[^129]
 
-<sup>1</sup> Lorsque des travaux publics ou privés ou un remaniement parcellaire sont de nature à entraîner une modification de limites territoriales, le département en charge des relations avec les communes[^104] , statuant d'office ou sur réquisition d'une autorité ou de toute personne intéressée, peut fixer un délai aux communes concernées pour procéder conformément aux articles 104c et 104d.
+<sup>1</sup> Lorsque des travaux publics ou privés ou un remaniement parcellaire sont de nature à entraîner une modification de limites territoriales, le département en charge des relations avec les communes[^130] , statuant d'office ou sur réquisition d'une autorité ou de toute personne intéressée, peut fixer un délai aux communes concernées pour procéder conformément aux articles 104c et 104d.
 
 <sup>2</sup> Sur proposition du département, le Conseil d'Etat peut interdire l'exécution de tout ou partie des travaux ou des opérations pendant la durée de ce délai.
 
 <sup>3</sup> Si, à l'expiration du délai, les communes n'ont pas conclu de convention approuvée par le Conseil d'Etat ou si, durant le cours du délai, l'une des communes fait savoir qu'elle ne peut ou ne veut pas conclure une telle convention, le Grand Conseil peut ordonner le déplacement des limites, conformément aux articles 104e à 104g. Dans ce cas, l'interdiction prévue à l'alinéa 2 ci-dessus peut être prolongée par le Conseil d'Etat jusqu'à ce que la décision cantonale entre en force.
 
-###### Art. 105[^105]
+###### Art. 105[^131]
 
 <sup>1</sup> Les noms des communes sont déterminés par la loi. La désignation du chef-lieu d'une commune ne peut être modifiée que par décret du Grand Conseil; la procédure est fixée par le Conseil d'Etat.
 
@@ -805,11 +1091,11 @@ décrète
 
 <sup>2</sup> Un tel fractionnement exige au préalable une décision du conseil général ou communal, que le Grand Conseil est appelé à ratifier par décret. Cette décision ne peut pas être soustraite au référendum.
 
-###### Art. 107 …[^106]
+###### Art. 107 …[^132]
 
-# Chapitre IXbis Collaboration intercommunale[^107]
+# Chapitre IXbis Collaboration intercommunale[^133]
 
-###### Art. 107a Principes[^108]
+###### Art. 107a Principes[^134]
 
 <sup>1</sup> Plusieurs communes peuvent collaborer pour accomplir ensemble des tâches d'intérêt commun. Elles veillent à choisir la forme de collaboration la plus appropriée.
 
@@ -824,53 +1110,78 @@ décrète
 
 <sup>3</sup> L'article 3a est réservé.
 
-###### Art. 107b Contrat de droit administratif[^109]
+###### Art. 107b Contrat de droit administratif[^135]
 
 <sup>1</sup> Une ou plusieurs municipalités peuvent déléguer certaines de leurs attributions à une autre municipalité, cas échéant à l'autorité exécutive d'une association de communes, d'une fédération de communes ou d'une agglomération. A cet effet, elles concluent un contrat de droit administratif (convention) dont la teneur est portée à la connaissance des conseils généraux ou communaux.
 
 <sup>2</sup> Un exemplaire est remis aux préfectures des districts concernés.
 
-# Chapitre X Ententes intercommunales[^110]
+# Chapitre X Ententes intercommunales[^136]
 
-###### Art. 108 …[^111]
+###### Art. 108 …[^137]
 
-###### Art. 109 …[^112]
+###### Art. 109 …[^138]
 
-###### Art. 110 Contenu et approbation[^113]
+###### Art. 109a Définition[^139]
 
-<sup>1</sup> L'entente intercommunale fait l'objet d'une convention écrite qui mentionne obligatoirement son but, son organisation, notamment les compétences et les responsabilités réciproques de l'administration du service commun et celles des administrations communales intéressées, le mode de répartition des frais, le statut des biens et les modalités de résiliation.
+<sup>1</sup> Par entente intercommunale, il faut entendre tout accord écrit entre deux ou plusieurs communes par lequel elles conviennent d'exercer en commun un service public ou une tâche d'intérêt public.
 
-<sup>2</sup> La convention doit être adoptée par le conseil général ou communal de chacune des communes intéressées. Elle ne peut pas être soustraite au référendum.
+###### Art. 110 Contenu et approbation[^140]
 
-<sup>3</sup> La convention n'a force exécutoire qu'après avoir été approuvée par le Conseil d'Etat qui en vérifie la légalité.
+<sup>1</sup> L'entente intercommunale fait l'objet d'une convention écrite.
 
-###### Art. 110a …[^114]
+<sup>2</sup> La convention doit déterminer :
 
-###### Art. 110b Règles de majorité[^115]
+- 1. les communes parties ;
+- 2. son but ;
+- 3. la commune boursière ;
+- 4. le ou les services ou la tâche d'intérêt public exercés en commun ;
+- 5. son organisation, notamment les compétences et les responsabilités réciproques de l'administration du service commun et celles des administrations communales intéressées ;
+- 6. le mode de répartition des frais ;
+- 7. le statut des biens ;
+- 8. les modalités de résiliation.
+
+<sup>3</sup> La convention doit être adoptée par le conseil général ou communal de chaque commune partie.
+
+<sup>4</sup> Avant de conclure ou de modifier la convention avec les municipalités des communes parties, la municipalité soumet l'avant-projet de texte au bureau du conseil, qui nomme une commission.
+
+<sup>5</sup> La commission nommée adresse à la municipalité sa réponse à la consultation.
+
+<sup>6</sup> La municipalité informe la commission de la suite donnée à ses prises de position dans le cadre du processus d'adoption du projet par les municipalités.
+
+<sup>7</sup> Le projet définitif présenté au conseil par la municipalité ne peut être amendé.
+
+<sup>8</sup> La convention n'a de force exécutoire qu'après avoir été approuvée par le Conseil d'Etat qui en vérifie la légalité. L'approbation est publiée dans la Feuille des avis officiels. La publication fait partir les délais légaux pour un éventuel dépôt d'une demande de référendum ou d'une requête à la Cour constitutionnelle du Tribunal cantonal.
+
+###### Art. 110a …[^141]
+
+###### Art. 110b Règles de majorité[^142]
 
 <sup>1</sup> La convention peut prévoir que les décisions relatives au budget et aux comptes sont valablement prises par une majorité déterminée des communes membres.
 
 <sup>2</sup> Ces décisions s'imposent à toutes les communes de l'entente.
 
-###### Art. 110c[^116]
+###### Art. 110c[^143]
 
 <sup>1</sup> Toute modification de la convention doit être adoptée par l'ensemble des conseils généraux ou communaux des communes membres puis soumise à l'approbation du Conseil d'Etat.
 
-###### Art. 110d Obligation de collaborer[^117]
+<sup>2</sup> La dissolution de l'entente est régie par l'article 127, alinéa 1 de la présente loi.
+
+###### Art. 110d Obligation de collaborer[^144]
 
 <sup>1</sup> L'article 126a s'applique par analogie aux ententes intercommunales.
 
 # Chapitre Xbis
 
-###### Art. 111 Tribunal arbitral[^118]
+###### Art. 111 Tribunal arbitral[^145]
 
-<sup>1</sup> Il est statué sur les difficultés résultant de l'interprétation et de l'application des contrats de droit administratif et des conventions des articles 104c, 107, 107b, 110, par un tribunal arbitral nommé, à la réquisition de la commune la plus diligente, conformément au Code de procédure civile suisse[^119] .
+<sup>1</sup> Il est statué sur les difficultés résultant de l'interprétation et de l'application des contrats de droit administratif et des conventions des articles 104c, 107, 107b, 110, par un tribunal arbitral nommé, à la réquisition de la commune la plus diligente, conformément au Code de procédure civile suisse[^146] .
 
 <sup>2</sup> Cette règle s'applique par analogie aux actes découlant de la décision de l'article 106, alinéa 2.
 
-# Chapitre XI Associations de communes[^120]
+# Chapitre XI Associations de communes[^147]
 
-###### Art. 112 Principe[^121]
+###### Art. 112 Principe[^148]
 
 <sup>1</sup> Les communes peuvent collaborer sous la forme d'une association de communes pour accomplir ensemble des tâches de compétence communale.
 
@@ -878,40 +1189,50 @@ décrète
 
 <sup>3</sup> Les communes membres ne supportent financièrement que les tâches auxquelles elles ont formellement accepté de participer.
 
-###### Art. 113 Approbation[^122]
+###### Art. 113 Approbation[^149]
 
-<sup>1</sup> Les statuts, élaborés d'entente entre les municipalités, seront soumis au vote du conseil général ou communal de chaque commune.
+<sup>1</sup> Les statuts, élaborés d'entente entre les municipalités, doivent être soumis au vote du conseil général ou communal de chaque commune.
 
-<sup>2</sup> Après que chaque commune aura adhéré aux statuts, ceux-ci seront soumis à l'approbation du Conseil d'Etat qui en vérifiera la légalité. Le Conseil d'Etat accorde ou refuse son approbation.
+<sup>1bis</sup> Avant d'adopter les statuts de l'association avec les municipalités des communes parties, la municipalité soumet l'avant-projet de texte au bureau du conseil, qui nomme une commission.
+
+<sup>1ter</sup> La commission nommée adresse à la municipalité sa réponse à la consultation.
+
+<sup>1quater</sup> La municipalité informe la commission de la suite donnée à ses prises de position dans le cadre du processus d'adoption du projet par les municipalités.
+
+<sup>1quinquies</sup> La présente procédure s'applique également en cas de modification des statuts dans le cas où le conseil communal ou général est compétent, selon l'article 126, alinéa 2 de la présente loi.
+
+<sup>1sexies</sup> Le projet définitif de statuts présenté au conseil par la municipalité ne peut être amendé.
+
+<sup>2</sup> Après que chaque commune a adopté les statuts, ceux-ci sont soumis à l'approbation du Conseil d'Etat qui en vérifie la légalité. L'approbation est publiée dans la Feuille des avis officiels. La publication fait partir les délais légaux pour un éventuel dépôt d'une demande de référendum ou d'une requête à la Cour constitutionnelle du Tribunal cantonal.
 
 <sup>3</sup> L'approbation du Conseil d'Etat donne existence légale à l'association et confère à celle-ci la personnalité morale de droit public.
 
-###### Art. 114 Droit applicable[^123]
+###### Art. 114 Droit applicable[^150]
 
-<sup>1</sup> Pour autant qu'elles ne soient pas en contradiction avec la présente loi, les dispositions concernant les communes et les autorités communales sont applicables par analogie à l'association.
+<sup>1</sup> Les dispositions concernant les communes et les autorités communales sont applicables par analogie à l'association, à la fédération de communes, à l'agglomération et à toute autre forme de corporation de droit public comprenant des communes prévue par la présente loi ou les lois spéciales, pour autant que ces dispositions ne soient pas en contradiction avec les lois précitées.
 
-###### Art. 115 Statuts[^124]
+###### Art. 115 Statuts[^151]
 
 <sup>1</sup> Les statuts doivent déterminer :
 
-- 1. Les communes membres de l'association ;
-- 2. Le nom de l'association, le but ou les buts poursuivis ;
-- 3. Le lieu où l'association a son siège ;
-- 4. La tâche ou les tâches principales assumées par l'ensemble des communes membres ;
-- 5. La tâche ou les tâches optionnelles et l'énumération des communes qui y participent ;
-- 6. La représentation des communes au conseil intercommunal et l'autorité de nomination des délégués et cas échéant de leurs suppléants (conseil général ou communal et/ou municipalité) ;
-- 7. Les règles relatives à la convocation des délégués ;
-- 8. La composition du comité de direction et la qualité de ses membres ;
-- 9. Les compétences respectives du conseil intercommunal et du comité de direction ;
-- 10. La proportion dans laquelle les communes associées participent à la constitution du capital de dotation et au bénéfice ou déficit éventuel de l'association ;
-- 11. Les ressources de l'association ;
-- 12. Le mode de répartition des charges financières entre les communes membres, selon qu'il s'agit de tâches principales ou de tâches optionnelles ;
-- 13. La possibilité pour l'association d'emprunter, le plafond des emprunts d'investissements devant toutefois être précisé ;
-- 14. La possibilité pour l'association d'offrir des prestations à d'autres associations, fédérations, agglomérations ou à d'autres communes par contrat de droit administratif ;
-- 15. Les conditions à observer pour l'admission de nouvelles communes et pour le retrait d'une commune, y compris les droits et obligations de la commune sortante ;
-- 16. Lesrègles concernant la dissolution de l'association, le sort des biens et celui de ses dettes.
+- 1. les communes membres de l'association ;
+- 2. le nom de l'association, le but ou les buts poursuivis ;
+- 3. le lieu où l'association a son siège ;
+- 4. la tâche ou les tâches principales assumées par l'ensemble des communes membres ;
+- 5. la tâche ou les tâches optionnelles et l'énumération des communes qui y participent ;
+- 6. la représentation des communes au conseil intercommunal et l'autorité de nomination des délégués et cas échéant de leurs suppléants (conseil général ou communal et/ou municipalité) ;
+- 7. les règles relatives à la convocation des délégués ;
+- 8. la composition du comité de direction et la qualité de ses membres ;
+- 9. les compétences respectives du conseil intercommunal et du comité de direction ;
+- 10. la proportion dans laquelle les communes associées participent à la constitution du capital de dotation et au bénéfice ou déficit éventuel de l'association ;
+- 11. les ressources de l'association ;
+- 12. le mode de répartition des charges financières entre les communes membres, selon qu'il s'agit de tâches principales ou de tâches optionnelles ;
+- 13. la possibilité pour l'association d'emprunter, le montant du plafond d'endettement au sens de l'article 143 devant toutefois être précisé ;
+- 14. la possibilité pour l'association d'offrir des prestations à d'autres associations, fédérations, agglomérations ou à d'autres communes par contrat de droit administratif ;
+- 15. les conditions à observer pour l'admission de nouvelles communes et pour le retrait d'une commune, y compris les droits et obligations de la commune sortante ;
+- 16. les règles concernant la dissolution de l'association, le sort des biens et celui de ses dettes.
 
-###### Art. 116 Organes[^125]
+###### Art. 116 Organes[^152]
 
 <sup>1</sup> Les organes de l'association sont :
 
@@ -921,7 +1242,9 @@ décrète
 
 <sup>2</sup> Les membres de ces organes doivent être des électeurs des communes membres de l'association.
 
-###### Art. 117 Conseil intercommunal[^126]
+<sup>3</sup> Les membres des organes de l'association sont installés avant le 30 septembre suivant les élections générales. Ils entrent en fonction dès leur assermentation. Pour le surplus, les articles 89 à 93 de la présente loi sont applicables.
+
+###### Art. 117 Conseil intercommunal[^153]
 
 <sup>1</sup> Le conseil intercommunal est composé de délégués des communes membres de l'association.
 
@@ -943,7 +1266,7 @@ décrète
 
 <sup>4</sup> Il peut déléguer certaines de ses attributions à une ou plusieurs commissions.
 
-###### Art. 120 Droit de vote[^127]
+###### Art. 120 Droit de vote[^154]
 
 <sup>1</sup> Pour les décisions relatives aux tâches principales, tous les délégués au conseil intercommunal prennent part au vote.
 
@@ -951,11 +1274,11 @@ décrète
 
 <sup>3</sup> Sauf disposition contraire des statuts, les décisions se prennent à la majorité simple.
 
-###### Art. 120a Initiative et référendum[^128]
+###### Art. 120a Initiative et référendum[^155]
 
-<sup>1</sup> Les droits d'initiative et de référendum s'exercent dans les cas et aux conditions prévus par la législation sur les droits politiques[^129] .
+<sup>1</sup> Les droits d'initiative et de référendum s'exercent dans les cas et aux conditions prévus par la législation sur les droits politiques[^156] .
 
-###### Art. 121 Comité de direction[^130]
+###### Art. 121 Comité de direction[^157]
 
 <sup>1</sup> Un comité de direction de trois membres au moins est choisi par le conseil intercommunal, pour la même durée que celui-ci.
 
@@ -975,7 +1298,7 @@ décrète
 
 <sup>5</sup> Les statuts de l'association peuvent autoriser une délégation de pouvoirs.
 
-###### Art. 123[^131]
+###### Art. 123[^158]
 
 <sup>1</sup> Les décisions que l'association prend, par l'organe de ses conseils, sont exécutoires sans l'approbation des communes membres.
 
@@ -983,7 +1306,7 @@ décrète
 
 <sup>3</sup> Les dispositions du chapitre XIII sont au surplus réservées.
 
-###### Art. 124 Ressources[^132]
+###### Art. 124 Ressources[^159]
 
 <sup>1</sup> …
 
@@ -991,19 +1314,19 @@ décrète
 
 <sup>3</sup> Les municipalités des communes associées peuvent être chargées de l'encaissement des taxes pour le compte de l'association.
 
-###### Art. 125 Comptes, budget, gestion[^133]
+###### Art. 125 Comptes, budget, gestion[^160]
 
-<sup>1</sup> L'association tient une comptabilité indépendante, soumise aux règles de la comptabilité communale[^134] .
+<sup>1</sup> L'association tient une comptabilité indépendante, soumise aux règles de la comptabilité communale[^161] .
 
 <sup>2</sup> Un centre budgétaire est ouvert dans la classification administrative pour chacune des tâches. Les frais communs ainsi que les frais financiers sont imputés à chaque tâche selon des clés de répartition fixées par le conseil intercommunal.
 
-###### Art. 125a[^135]
+###### Art. 125a[^162]
 
 <sup>1</sup> Les comptes sont examinés par la commission de gestion de l'association, qui fait rapport au conseil intercommunal et lui donne son préavis.
 
 <sup>2</sup> Le comité de direction fournit à la commission de gestion de l'association tous les documents et renseignements nécessaires à l'exercice de sa mission.
 
-###### Art. 125b[^136]
+###### Art. 125b[^163]
 
 <sup>1</sup> Le comité de direction établit un rapport de gestion, qu'il présente au conseil intercommunal en même temps que les comptes.
 
@@ -1011,7 +1334,7 @@ décrète
 
 <sup>3</sup> La municipalité informe annuellement le conseil général ou communal de l'activité de l'association.
 
-###### Art. 125c[^137]
+###### Art. 125c[^164]
 
 <sup>1</sup> Le budget doit être adopté par le conseil intercommunal trois mois avant le début de l'exercice.
 
@@ -1023,19 +1346,19 @@ décrète
 
 <sup>5</sup> Le budget et les comptes sont communiqués aux communes membres de l'association.
 
-###### Art. 126 Modification des statuts[^138]
+###### Art. 126 Modification des statuts[^165]
 
 <sup>1</sup> Les statuts peuvent être modifiés par décision du conseil intercommunal.
 
-<sup>2</sup> Cependant, la modification des buts principaux ou des tâches principales de l'association, la modification des règles de représentation des communes au sein des organes de l'association, l'augmentation du capital de dotation, la modification du mode de répartition des charges et l'élévation du plafond des emprunts d'investissements nécessitent l'approbation du conseil général ou communal de chacune des communes membres de l'association, à moins que les statuts ne prévoient une majorité simple ou qualifiée. L'adjonction, la modification ou la suppression de cette majorité est soumise au présent alinéa.
+<sup>2</sup> Cependant, la modification des buts principaux ou des tâches principales de l'association, la modification des règles de représentation des communes au sein des organes de l'association, l'augmentation du capital de dotation, la modification du mode de répartition des charges et l'élévation du montant du plafond d'endettement nécessitent l'approbation du conseil général ou communal de chacune des communes membres de l'association, à moins que les statuts ne prévoient une majorité qualifiée du conseil intercommunal ou de l'ensemble des conseils des communes membres de l'association. L'adjonction, la modification ou la suppression de cette majorité est soumise au présent alinéa.
 
 <sup>3</sup> Toute modification des statuts doit être soumise à l'approbation du Conseil d'Etat qui en vérifie la légalité.
 
-<sup>4</sup> Sauf dans les cas prévus à l'alinéa 2, les modifications des statuts doivent être communiquées dans les dix jours aux municipalités des communes associées. Dans un délai de vingt jours à compter de cette communication, chaque municipalité peut adresser au Conseil d'Etat des observations au sujet de ces modifications.
+<sup>4</sup> Les modifications des statuts par décision du conseil intercommunal doivent être communiquées dans les dix jours aux municipalités des communes associées. Dans un délai de vingt jours à compter de cette communication, chaque municipalité peut adresser au Conseil d'Etat des observations au sujet de ces modifications.
 
 <sup>5</sup> …
 
-###### Art. 126a Intérêt régional prépondérant[^139]
+###### Art. 126a Intérêt régional prépondérant[^166]
 
 <sup>1</sup> Lorsqu'un intérêt régional prépondérant le justifie, le Conseil d'Etat peut obliger une ou des communes à s'associer ou à adhérer à une association.
 
@@ -1045,9 +1368,9 @@ décrète
 
 <sup>4</sup> Dans tous les cas, il entend les intéressés et prend l'avis du préfet.
 
-###### Art. 127 Dissolution[^140]
+###### Art. 127 Dissolution[^167]
 
-<sup>1</sup> L'association est dissoute par la volonté de tous les conseils généraux ou communaux. Au cas où tous les conseils moins un prendraient la décision de renoncer à l'association, celle-ci serait également dissoute.
+<sup>1</sup> L'association est dissoute par la volonté de tous les conseils généraux ou communaux. Au cas où tous les conseils moins un prendraient la décision de renoncer à l'association, celle-ci serait également dissoute. La décision de dissolution est communiquée au Conseil d'Etat.
 
 <sup>2</sup> La liquidation s'opère par les soins des organes de l'association. Envers les tiers, les communes sont responsables solidairement des dettes de l'association.
 
@@ -1055,23 +1378,23 @@ décrète
 
 <sup>4</sup> L'alinéa 3 s'applique de même en cas de litige sur les droits et obligations d'une commune qui se retire d'une association.
 
-###### Art. 128 Groupement intercantonal de communes[^141]
+###### Art. 128 Groupement intercantonal de communes[^168]
 
 <sup>1</sup> Lorsqu'une ou des communes vaudoises ou une association de communes vaudoises désirent créer, avec une ou des communes d'un autre canton, un groupement analogue à une association au sens des articles 112 à 127, une convention intercantonale est nécessaire, laquelle détermine notamment le but et la forme du groupement, le mode de contrôle auquel sa gestion est soumise et les modalités de règlement des litiges éventuels.
 
 <sup>2</sup> Pour la conclusion d'ententes intercommunales, sans personnalité morale, au sens de l'article 110, avec une ou des communes d'un autre canton, l'approbation du Conseil d'Etat est nécessaire.
 
-# Chapitre XIbis Fédérations de communes[^142]
+# Chapitre XIbis Fédérations de communes[^169]
 
-###### Art. 128a Principe[^143]
+###### Art. 128a Principe[^170]
 
 <sup>1</sup> Les communes peuvent collaborer sous la forme d'une fédération de communes pour accomplir ensemble des tâches de compétence communale.
 
-###### Art. 128b Droit applicable[^144]
+###### Art. 128b Droit applicable[^171]
 
 <sup>1</sup> Les dispositions relatives aux associations de communes s'appliquent par analogie aux fédérations de communes, sous réserve des dispositions ci-après.
 
-###### Art. 128c Particularités[^145]
+###### Art. 128c Particularités[^172]
 
 <sup>1</sup> Les communes membres d'une fédération sont en principe contiguës.
 
@@ -1079,7 +1402,7 @@ décrète
 
 <sup>3</sup> Les communes membres d'une fédération doivent toutes lui déléguer la ou les mêmes tâches à accomplir.
 
-###### Art. 128d Organes et composition[^146]
+###### Art. 128d Organes et composition[^173]
 
 <sup>1</sup> Les organes de la fédération sont :
 
@@ -1093,19 +1416,19 @@ décrète
 
 <sup>4</sup> Les membres de la commission de gestion doivent être membres du conseil de fédération.
 
-###### Art. 128e Financement[^147]
+###### Art. 128e Financement[^174]
 
 <sup>1</sup> La fédération n'a pas le droit de lever des impôts et de percevoir des taxes à titre de ressources propres. Son financement est assuré par des contributions des communes membres.
 
 <sup>2</sup> La fédération peut être chargée de l'encaissement de taxes pour le compte de ses membres sur les usagers ou bénéficiaires du service qu'elle exploite. Elle peut également être chargée d'édicter les règlements et tarifs des taxes.
 
-###### Art. 128f Participation à une association de communes[^148]
+###### Art. 128f Participation à une association de communes[^175]
 
 <sup>1</sup> Une fédération peut être membre d'une association de communes. Les statuts de l'association déterminent notamment la représentation et la participation financière de la fédération.
 
 # Chapitre XIter Agglomérations
 
-###### Art. 128g Principe[^149]
+###### Art. 128g Principe[^176]
 
 <sup>1</sup> Les communes peuvent collaborer sous la forme d'une agglomération pour accomplir ensemble des tâches de compétence communale, en particulier des tâches propres au milieu urbain.
 
@@ -1114,7 +1437,7 @@ décrète
 - a. ont en commun une ville-centre au moins, et
 - b. sont étroitement liées entre elles, notamment des points de vue urbanistique, économique et socio-culturel.
 
-###### Art. 128h Organes[^150]
+###### Art. 128h Organes[^177]
 
 <sup>1</sup> Les organes de l'agglomération sont :
 
@@ -1122,17 +1445,17 @@ décrète
 - b. le comité d'agglomération, qui est l'autorité exécutive ;
 - c. la commission de gestion.
 
-###### Art. 128i Droit applicable[^151]
+###### Art. 128i Droit applicable[^178]
 
 <sup>1</sup> Au surplus, les dispositions relatives aux fédérations de communes, y compris l'article 128b, s'appliquent par analogie aux agglomérations.
 
 # Chapitre XIquater Associations et fondations de droit privé
 
-###### Art. 128j[^152]
+###### Art. 128j[^179]
 
 <sup>1</sup> Toute commune peut fonder une association à but idéal, conformément aux articles 60 et suivants du Code civil suisse , avec une ou d'autres communes ou avec des personnes privées. Elle peut aussi adhérer à une telle association.
 
-###### Art. 128k Création et dissolution[^153]
+###### Art. 128k Création et dissolution[^180]
 
 <sup>1</sup> Les communes peuvent créer des fondations de droit privé.
 
@@ -1181,13 +1504,13 @@ décrète
 
 <sup>1</sup> Les agents publics de la fraction de commune n'ont pas qualité d'agents de la commune.
 
-###### Art. 136[^154]
+###### Art. 136[^181]
 
 <sup>1</sup> Les dispositions qui régissent l'élection des organes de la commune s'appliquent par analogie à l'élection des organes de la fraction.
 
 # Chapitre XIII De la surveillance de l'Etat sur les communes
 
-###### Art. 137 Pouvoir de surveillance[^155]
+###### Art. 137 Pouvoir de surveillance[^182]
 
 <sup>1</sup> L'Etat veille à ce que les communes s'administrent de manière conforme à la loi.
 
@@ -1195,7 +1518,7 @@ décrète
 
 ###### Art. 138 Organes de surveillance
 
-<sup>1</sup> Le pouvoir de surveillance est exercé par le Conseil d'Etat, par le département en charge des relations avec les communes[^104] , par les préfets et par les autres autorités désignées par les lois spéciales.
+<sup>1</sup> Le pouvoir de surveillance est exercé par le Conseil d'Etat, par le département en charge des relations avec les communes[^130] , par les préfets et par les autres autorités désignées par les lois spéciales.
 
 ###### Art. 139
 
@@ -1207,33 +1530,46 @@ décrète
 
 <sup>4</sup> Ses décisions sont définitives.
 
-###### Art. 139a[^156]
+###### Art. 139a[^183]
 
 <sup>1</sup> Lorsque la municipalité ne peut être constituée ou n'est provisoirement plus constituée, le Conseil d'Etat repourvoit les sièges vacants; il s'adresse à cet effet de préférence à des électeurs domiciliés dans la commune. Il peut aussi, au besoin, prononcer la mise sous régie de la commune.
 
-###### Art. 139b Révocation[^157]
+###### Art. 139b Suspension et révocation[^184]
 
-<sup>1</sup> En présence de motifs graves, le Conseil d'Etat soumet la question de la révocation d'un ou de plusieurs membres de la municipalité au corps électoral de la commune concernée. La loi sur l'exercice des droits politiques règle la procédure.
+<sup>1</sup> En présence de motifs graves, sur requête de la municipalité ou de la majorité des deux tiers du conseil général ou communal, le Conseil d'Etat, peut suspendre un ou plusieurs membres de la municipalité ou du conseil général ou communal. Le Conseil d'Etat détermine la durée de la suspension, qui ne peut excéder une année. La décision est renouvelable dans le cas où une procédure pénale reste pendante.
+
+<sup>2</sup> Constituent des motifs graves toutes les circonstances qui, selon les règles de la bonne foi, ne permettent pas la continuation du mandat pour lequel le ou les membres de la municipalité ou du conseil général ou communal ont été élus ou sont de nature à compromettre la confiance ou l'autorité qu'impliquent leurs fonctions. Sont notamment considérés comme de tels motifs l'ouverture d'une instruction pénale à raison d'un crime ou d'un délit, une incapacité durable, une absence prolongée ou une violation des dispositions de la présente loi en matière de conflit d'intérêt ou d'interdiction d'accepter ou de solliciter des libéralités ou d'autres avantages (au sens des articles 65a et 100a de la présente loi).
+
+<sup>3</sup> Le Conseil d'Etat soumet la question de la révocation d'un ou de plusieurs membres de la municipalité ou du conseil communal au corps électoral de la commune concernée :
+
+- a. lorsque la durée de la suspension est échue et que l'intéressé se trouve encore en incapacité ou en absence ;
+- b. lorsque l'intéressé concerné a fait l'objet d'une décision pénale condamnatoire à raison d'un crime ou d'un délit, définitive et exécutoire ;
+- c. lorsqu'une enquête administrative a permis d'établir la responsabilité de l'intéressé dans le cas d'une perturbation des relations avec ses homologues et qu'une tentative de conciliation du préfet ou chef du département en relation avec les communes a échoué ;
+- d. lorsqu'une enquête administrative a permis d'établir la réalisation de l'un des cas visés aux articles 65a et 100a de la présente loi.
+
+<sup>4</sup> Lorsque de tels motifs concernent un ou plusieurs membres du conseil général, le Conseil d'Etat soumet la question de la révocation à ce corps. La loi sur l'exercice des droits politiques[^109] règle la procédure.
+
+<sup>5</sup> Si plusieurs membres de la municipalité ou du conseil communal sont suspendus, les articles 139 et 139a de la présente loi et 82, 86 à 87 de la loi du 16 mai 1989 sur l'exercice des droits politiques s'appliquent.
 
 ###### Art. 140
 
-<sup>1</sup> Le département en charge des relations avec les communes[^104] dirige l'activité des autorités inférieures de surveillance. Il coordonne l'activité des autres départements en matière de surveillance des communes.
+<sup>1</sup> Le département en charge des relations avec les communes[^130] dirige l'activité des autorités inférieures de surveillance. Il coordonne l'activité des autres départements en matière de surveillance des communes.
 
 <sup>2</sup> Il peut adresser aux autorités communales des recommandations ou des avertissements.
 
 <sup>3</sup> Il n'a de pouvoirs de décision et de direction que dans les cas expressément prévus par la loi.
 
-###### Art. 140a …[^158]
+###### Art. 140a …[^185]
 
-###### Art. 140b …[^159]
+###### Art. 140b …[^186]
 
-###### Art. 140c[^160]
+###### Art. 140c[^187]
 
-<sup>1</sup> Le Conseil d'Etat peut accorder une aide financière aux communes obérées, selon des critères qu'il fixe par voie d'arrêté, en tenant compte de la classification établie selon l'article 140a.
+<sup>1</sup> Le Conseil d'Etat peut accorder une aide financière aux communes obérées, selon des critères qu'il fixe par voie d'arrêté.
 
 ###### Art. 141
 
-<sup>1</sup> Les préfets surveillent régulièrement l'activité et la gestion des communes de leur district et font rapport au département en charge des relations avec les communes[^104] .
+<sup>1</sup> Les préfets surveillent régulièrement l'activité et la gestion des communes de leur district et font rapport au département en charge des relations avec les communes[^130] .
 
 <sup>2</sup> Ils peuvent participer aux séances des conseils généraux ou communaux, mais avec voix consultative seulement.
 
@@ -1241,7 +1577,7 @@ décrète
 
 <sup>4</sup> D'office ou à la requête du Conseil d'Etat ou du département en charge des relations avec les communes, ils peuvent en tout temps procéder à des enquêtes administratives et demander aux autorités communales des rapports sur des objets déterminés.
 
-###### Art. 142 Immeubles[^161]
+###### Art. 142 Immeubles[^188]
 
 <sup>1</sup> Les décisions communales portant aliénation d'immeubles ou de droits réels immobiliers doivent être communiquées au préfet. Il en est de même des décisions portant aliénation d'actions ou parts de sociétés immobilières.
 
@@ -1249,7 +1585,7 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 143 Emprunts[^162]
+###### Art. 143 Emprunts[^189]
 
 <sup>1</sup> Au début de chaque législature, les communes déterminent dans le cadre de la politique des emprunts un plafond d'endettement. Elles en informent le département en charge des relations avec les communes qui en prend acte.
 
@@ -1261,23 +1597,25 @@ décrète
 
 <sup>5</sup> Les cautionnements ou autres formes de garanties sont soumis aux mêmes règles d'application que les emprunts.
 
-###### Art. 144 Sanctions[^163]
+###### Art. 144 Sanctions[^190]
 
 <sup>1</sup> Lorsqu'une autorité communale néglige d'entreprendre une tâche ou d'accomplir un acte légalement obligatoires, le Conseil d'Etat peut, après une sommation au moins, prendre les mesures nécessaires ou en charger une autre autorité cantonale, à la place et aux frais de la commune défaillante.
 
 <sup>2</sup> Il peut aussi contraindre la commune défaillante à entrer dans une entente intercommunale ou dans une association de communes disposées à la recevoir, si le but de cette entente ou de cette association comporte des tâches ou des actes de la nature de ceux que la commune a négligés.
 
-###### Art. 145 Recours[^164]
+###### Art. 145 Recours[^191]
 
-<sup>1</sup> Les décisions prises par un conseil communal ou général peuvent faire l'objet d'un recours au Conseil d'Etat.
+<sup>1</sup> Les décisions prises par le conseil communal ou général, la municipalité ou le préfet revêtant un caractère politique prépondérant, de même que les contestations portant sur des vices de procédure ou d'autres irrégularités susceptibles d'avoir affecté la décision du conseil ou de la municipalité, peuvent faire l'objet d'un recours administratif au Conseil d'Etat.
 
-###### Art. 146[^165]
+<sup>2</sup> En cas de doute sur la nature de la décision, l'article 7 de la loi du 28 octobre 2008 sur la procédure administrative[^192] est applicable.
 
-<sup>1</sup> D'office ou à la requête du préfet ou du département intéressé, le Conseil d'Etat peut annuler pour illégalité toute décision qu'une autorité communale a prise en vertu de ses attributions de droit public et qui ne peut être portée devant une autorité spéciale de recours.
+###### Art. 146[^193]
 
-<sup>2</sup> Ce pouvoir doit s'exercer au plus tard dans les vingt jours dès la décision illégale.
+<sup>1</sup> Sous réserve de dispositions légales spéciales, d'office ou sur requête du chef du département en charge des relations avec les communes, du préfet ou d'un administré, le Conseil d'Etat peut annuler pour illégalité toute décision visée par l'article 145 qu'une autorité communale a prise en vertu de ses attributions de droit public en application de la présente loi.
 
-###### Art. 147 Surveillance de l'Etat sur les collaborations intercommunales et les fractions de communes[^166]
+<sup>2</sup> La requête doit être adressée au plus tard dans les trente jours dès la notification, la publication ou la reddition de la décision attaquée.
+
+###### Art. 147 Surveillance de l'Etat sur les collaborations intercommunales et les fractions de communes[^194]
 
 <sup>1</sup> Les dispositions du présent chapitre s'appliquent par analogie à la surveillance de l'Etat sur les fractions de communes, les associations et les fédérations de communes et les agglomérations.
 
@@ -1287,15 +1625,15 @@ décrète
 
 <sup>1</sup> La surveillance sur les fractions de communes incombe au préfet du district.
 
-###### Art. 149[^167]
+###### Art. 149[^195]
 
-<sup>1</sup> Les décisions prises en application de la présente loi peuvent faire l'objet d'un recours conformément aux règles sur la juridiction et la procédure administratives.
+<sup>1</sup> Sauf disposition contraire de la présente loi, les dispositions de la loi du 28 octobre 2008 sur la procédure administrative[^192] sont applicables.
 
 # Chapitre XIV De la mise sous régie et de la mise sous contrôle des communes
 
 ## Section I Mise sous régie
 
-###### Art. 150 Motifs[^168]
+###### Art. 150 Motifs[^196]
 
 <sup>1</sup> Le Conseil d'Etat, après enquête, met sous régie toute commune dont les autorités se sont écartées de leurs devoirs.
 
@@ -1329,15 +1667,15 @@ décrète
 
 ###### Art. 155
 
-<sup>1</sup> Le département en charge des relations avec les communes[^104] fixe la rétribution du conseil de régie. Exceptionnellement, il peut mettre une partie de cette rétribution à la charge de l'Etat.
+<sup>1</sup> Le département en charge des relations avec les communes[^130] fixe la rétribution du conseil de régie. Exceptionnellement, il peut mettre une partie de cette rétribution à la charge de l'Etat.
 
 ###### Art. 156
 
 <sup>1</sup> Sous peine des sanctions des articles 286 et 292 du code pénal , la municipalité remet au conseil de régie tous les papiers, titres, documents, livres et registres, valeurs pécuniaires et autres effets appartenant à la commune.
 
-<sup>2</sup> Cette remise s'effectue en présence du préfet du district, dans le délai et dans les formes fixés par le département en charge des relations avec les communes[^104] .
+<sup>2</sup> Cette remise s'effectue en présence du préfet du district, dans le délai et dans les formes fixés par le département en charge des relations avec les communes[^130] .
 
-###### Art. 157 Contrôle[^169]
+###### Art. 157 Contrôle[^197]
 
 <sup>1</sup> Le Conseil d'Etat contrôle l'activité du conseil de régie, par l'intermédiaire du département en charge des relations avec les communes. Ce département peut donner des directions au conseil de régie. Il peut en tout temps, mais sous réserve des droits des tiers, suspendre, annuler ou réformer, pour illégalité, les mesures prises par le conseil de régie.
 
@@ -1405,9 +1743,9 @@ décrète
 
 ###### Art. 169
 
-<sup>1</sup> Le département en charge des relations avec les communes[^104] fixe la rétribution de la commission de contrôle. Exceptionnellement, il peut mettre tout ou partie de cette rétribution à la charge de l'Etat.
+<sup>1</sup> Le département en charge des relations avec les communes[^130] fixe la rétribution de la commission de contrôle. Exceptionnellement, il peut mettre tout ou partie de cette rétribution à la charge de l'Etat.
 
-###### Art. 170 Contrôle[^170]
+###### Art. 170 Contrôle[^198]
 
 <sup>1</sup> Le Conseil d'Etat contrôle l'activité de la commission par l'intermédiaire du département en charge des relations avec les communes. Ce département peut donner les directions à la commission de contrôle. Il peut, en tout temps, mais sous réserve des droits des tiers, suspendre, annuler ou réformer, pour illégalité, les mesures prises par la commission de contrôle.
 
@@ -1461,7 +1799,7 @@ décrète
 
 ###### Art. 179 Recours
 
-<sup>1</sup> Les directions données par le département en charge des relations avec les communes[^104] aux autorités d'une commune sous régie ou sous contrôle sont obligatoires.
+<sup>1</sup> Les directions données par le département en charge des relations avec les communes[^130] aux autorités d'une commune sous régie ou sous contrôle sont obligatoires.
 
 <sup>2</sup> Ces directions ainsi que les décisions rendues par le département en charge des realtions avec les communes en vertu du présent chapitre peuvent faire l'objet d'un recours au Conseil d'Etat dans les dix jours dès leur communication.
 
@@ -1473,45 +1811,29 @@ décrète
 
 <sup>1</sup> Pendant la durée de la régie ou du contrôle, l'exercice du référendum communal est suspendu à l'égard des décisions visées aux articles 158 et suivants, ainsi qu'à l'article 172 de la présente loi.
 
-###### Art. 182 Responsabilité[^171]
+###### Art. 182 Responsabilité[^199]
 
-<sup>1</sup> Les membres du conseil de régie et de la commission de contrôle sont assimilés à des collaborateurs cantonaux au sens de la loi sur la responsabilité de l'Etat, des communes et de leurs agents[^172] et de la loi sur le personnel de l'Etat de Vaud[^173] .
+<sup>1</sup> Les membres du conseil de régie et de la commission de contrôle sont assimilés à des collaborateurs cantonaux au sens de la loi sur la responsabilité de l'Etat, des communes et de leurs agents[^200] et de la loi sur le personnel de l'Etat de Vaud[^201] .
 
 # Chapitre XV Dispositions finales et transitoires
 
-###### Art. 183[^174]
+###### Art. 183[^202]
 
 <sup>1</sup> Les hameaux de Payerne et les confréries du district du Gros-de-Vaud sont traités par analogie comme des fractions de commune, notamment au point de vue de la surveillance de leur gestion et des règles relatives à la disposition de leurs biens.
 
-###### Art. 183bis[^175]
+###### Art. 183bis[^203]
 
 <sup>1</sup> Les communes qui, au moment de l'entrée en vigueur de la loi, étaient au bénéfice d'une autorisation de substituer à leur conseil général un conseil communal, pourront être autorisées, sur demande motivée au Conseil d'Etat, à maintenir le nombre des membres du conseil communal à 45.
 
-###### Art. 184[^176]
+###### Art. 183ter[^204]
 
-<sup>1</sup> Le code rural du 22 novembre 1911 est complété comme il suit:
+<sup>1</sup> Le mandat des membres des organes des associations de communes installés avant le 30 septembre suivant les élections générales (article 116, alinéa 3 de la présente loi) de la législature 2011 à 2016 est prolongé jusqu'à la date précitée.
 
-- a. Dans le cas où l'on est menacé d'un dommage, le syndic peut permettre les travaux de la campagne les dimanches et jours de fêtes religieuses.
+###### Art. 184 …[^205]
 
-###### Art. 185[^177]
+###### Art. 185 …[^206]
 
-<sup>1</sup> La loi du 27 janvier 1920 sur les préfets est modifiée comme il suit:
-
-- a. Les préfets ont le droit d'assister aux délibérations des conseils communaux et généraux, mais avec voix consultative seulement.
-
-###### Art. 186[^178]
-
-<sup>1</sup> La loi sur l'exercice des droits politiques (LEDP) du 17 novembre 1948 est modifiée comme il suit :
-
-| Art. 55.- | Dans les communes qui ont un conseil communal, l'élection des membres et des suppléants a lieu en deux séries. Les membres du conseil sont élus au scrutin de liste à la majorité absolue au premier tour et à la majorité relative au second tour. En cas d'égalité des suffrages, le sort décide (art. 93). |
-|---|---|
-|  | Les suppléants sont élus en un tour unique de scrutin à la majorité relative. Il est pourvu aux vacances conformément à la loi sur les communes. Les articles 62 et suivants règlent le dépôt des listes, les articles 76 à 81 le dépouillement du scrutin et l'attribution des sièges, et les articles 94 et suivants la proclamation des résultats. |
-| Election tacite selon le système majoritaire |  |
-| Art. 60.- | Lors d'élections générales (deuxième tour de scrutin) et lors d'élections complémentaires (premier et deuxième tours de scrutin) ayant lieu selon le système majoritaire, si le nombre des candidats dont les noms ont été déposés est égal à celui des sièges à repourvoir, ces candidats sont proclamés élus tacitement. |
-|  | Lorsque le nombre des suppléants présentés aux élections générales ou complémentaires est égal ou inférieur au nombre de sièges à repourvoir, il n'y a pas lieu à élection. Le bureau de l'assemblée de commune pour les élections communales, le bureau de cercle pour les élections au Grand Conseil, et le Conseil d'Etat pour les autres élections les proclament élus. L'arrêté de convocation est rapporté par l'autorité qui l'a pris. Si le nombre des candidats de toutes les listes réunies est inférieur à celui des sièges à repourvoir, ces candidats sont proclamés élus tacitement. Les sièges restants font l'objet d'une élection complémentaire. Cette disposition ne s'applique pas aux élections des membres des municipalités des communes ayant un conseil général. |
-| Exceptions |  |
-| Art. 116.- | Ne sont pas susceptibles de référendum les décisions par lesquelles le conseil communal rejette un projet ou une proposition en maintenant l'état des chose existant et, en outre: |
-|  | 1) les nominations et les élections ; 1 bis) la détermination du nombre des membres de la municipalité ; 2) à 7) sans changements. |
+###### Art. 186 …[^207]
 
 ###### Art. 187
 
@@ -1533,189 +1855,216 @@ décrète
 [^3]: Historique: Modif. 5 du 25.11.1974 (Modification Al. 2 c; entrée en vigueur au 25.11.1974)
 [^4]: Voir loi du 25.11.1974 sur la circulation routière ( BLV 741.01) et son règlement d'application du 02.11.1977 ( BLV 741.01.1), ainsi que règlement du 04.02.2009 désignant et colloquant les communes autorisées à exercer la police de la circulation ( BLV 741.21.1)
 [^5]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 3a; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Art. 3a; entrée en vigueur au 01.07.2005)
-[^6]: Historique: Modif. 4 du 23.02.1972 (Modification Al. 1 ch.6; entrée en vigueur au 01.04.1972) / Modif. 6 du 27.05.1975 (Modification Al. 1 ch.6; entrée en vigueur au 10.06.1975; Introduction Al. 1 ch.6bis; entrée en vigueur au 10.06.1975) / Modif. 19 du 28.09.2004 (Abrogation Al. 1, ch.5; entrée en vigueur au 01.05.2005) / Modif. 21 du 03.05.2005 (Modification Al. 1 ch.6; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Modification Al. 1 ch.6bis, ch.7, ch.11, 2; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^7]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 5; entrée en vigueur au 01.07.2005)
-[^8]: Historique: Modif. 17 du 03.07.2001 (Modification Art. 6; entrée en vigueur au 02.04.2002) / Modif. 36 du 28.09.2021 (Introduction Art. 1a, Al. 4; entrée en vigueur au 01.01.2022; Introduction Al. 2; entrée en vigueur au 01.01.2022)
-[^9]: Historique: Modif. 10 du 07.03.1989 (Modification Art. 7; entrée en vigueur au 01.01.1990) / Modif. 17 du 03.07.2001 (Modification Art. 7; entrée en vigueur au 02.04.2002)
-[^10]: Historique: Modif. 10 du 07.03.1989 (Modification Art. 8; entrée en vigueur au 01.01.1990)
-[^11]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^12]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005)
-[^13]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^14]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 12; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
-[^15]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Modification Al. t,1; entrée en vigueur au 01.07.2013; Abrogation Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^16]: Historique: Modif. 15 du 02.11.1999 (Modification Art. 16; entrée en vigueur au 14.01.2001)
-[^17]: Historique: Modif. 9 du 20.09.1988 (Modification Art. 17; entrée en vigueur au 01.01.1989) / Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005)
-[^18]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 18; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 18; entrée en vigueur au 01.07.2005)
-[^19]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.07.2005)
-[^20]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 20; entrée en vigueur au 01.07.2005)
-[^21]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 21; entrée en vigueur au 01.07.2005)
-[^22]: Historique: Modif. 21 du 03.05.2005 (Abrogation Al. 2; entrée en vigueur au 01.07.2005)
-[^23]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Modification Al. 1,2; entrée en vigueur au 01.07.2013; Introduction Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^24]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 28; entrée en vigueur au 01.07.2005)
-[^25]: Historique: Modif. 15 du 02.11.1999 (Modification Art. 29; entrée en vigueur au 14.01.2001)
-[^26]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 31; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Modification Al. 1 b,c; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^27]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^28]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 33; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Modification Al. 1-4; entrée en vigueur au 01.07.2013; Introduction Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^29]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^30]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 36; entrée en vigueur au 10.06.1975)
-[^31]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 37; entrée en vigueur au 10.06.1975)
-[^32]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 38; entrée en vigueur au 10.06.1975)
-[^33]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 39; entrée en vigueur au 10.06.1975)
-[^34]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 40; entrée en vigueur au 10.06.1975)
-[^35]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Modification Al. 1 ch.3; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^36]: Historique: Modif. 22 du 24.05.2005 (Modification Al. 1 ch.6 a; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.6 e-g; entrée en vigueur au 01.01.2006)
-[^37]: Historique: Modif. 15 du 02.11.1999 (Modification Al. 1 ch.2 b,c,i,j; entrée en vigueur au 14.01.2001)
-[^38]: Règlement du 04.02.1997 sur la liste des établissements bancaires agréés pour le dépôt des fonds pupillaires et des établissements bancaires et négociants en valeurs mobilières agréées comme conseillers (RSV 211.255.3). Abrogé par arrêté du 18.12.2012
-[^39]: Historique: Modif. 3 du 17.11.1969 (Modification Art. 45; entrée en vigueur au 01.04.1970) / Modif. 27 du 19.05.2009 (Modification Art. 45; entrée en vigueur au 01.01.2011)
-[^40]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^41]: Voir arrêté du 12.03.1993 fixant les émoluments administratifs des communes (BLV 175.34.1)
-[^42]: Historique: Modif. 7 du 24.11.1980 (Introduction Al. 2; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
-[^43]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 1 a-b; entrée en vigueur au 01.07.2005; Abrogation Al. 1 c-d; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Art. 48; entrée en vigueur au 01.01.2007)
-[^44]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 49; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^45]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 1,2; entrée en vigueur au 01.07.2005; Abrogation Al. 3; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^46]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 52; entrée en vigueur au 01.07.2005)
-[^47]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 53; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 53; entrée en vigueur au 01.07.2005)
-[^48]: Historique: Modif. 17 du 03.07.2001 (Abrogation Art. 54; entrée en vigueur au 02.04.2002)
-[^49]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 55; entrée en vigueur au 01.07.2005)
-[^50]: Historique: Modif. 7 du 24.11.1980 (Introduction Al. 2; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Abrogation Art. 56; entrée en vigueur au 01.07.2005)
-[^51]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 57; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 57; entrée en vigueur au 01.07.2005)
-[^52]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 58; entrée en vigueur au 10.06.1975) / Modif. 7 du 24.11.1980 (Modification Art. 58; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 58; entrée en vigueur au 01.07.2005)
-[^53]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 59; entrée en vigueur au 01.07.2005)
-[^54]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 60; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Abrogation Art. 60; entrée en vigueur au 01.07.2005)
-[^55]: Historique: Modif. 7 du 24.11.1980 (Abrogation Art. 61; entrée en vigueur au 01.03.1981)
-[^56]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 63; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Modification Al. t,1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^57]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 64; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Modification Al. 2; entrée en vigueur au 01.07.2013; Introduction Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^58]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 65a; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^59]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^60]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^61]: Historique: Modif. 11 du 22.05.1989 (Introduction Art. 68a; entrée en vigueur au 25.07.1989) / Modif. 29 du 21.12.2010 (Modification Al. 2; entrée en vigueur au 01.03.2011) / Modif. 30 du 13.09.2011 (Abrogation Art. 68a; entrée en vigueur au 01.01.2012)
-[^62]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^63]: Historique: Modif. 3 du 17.11.1969 (Modification Art. 70; entrée en vigueur au 01.04.1970) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^64]: Historique: Modif. 27 du 19.05.2009 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^65]: Historique: Modif. 27 du 19.05.2009 (Modification Art. 77; entrée en vigueur au 01.01.2011)
-[^66]: Historique: Modif. 27 du 19.05.2009 (Abrogation Art. 78; entrée en vigueur au 01.01.2011)
-[^67]: Historique: Modif. 27 du 19.05.2009 (Abrogation Art. 79; entrée en vigueur au 01.01.2011)
-[^68]: Historique: Modif. 24 du 04.07.2006 (Abrogation Art. 80; entrée en vigueur au 01.01.2007)
-[^69]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 83; entrée en vigueur au 01.03.1981) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^70]: Historique: Modif. 7 du 24.11.1980 (Abrogation Art. 84; entrée en vigueur au 01.03.1981)
-[^71]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Modification Al. 1,3; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^72]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 91; entrée en vigueur au 01.07.2005)
-[^73]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 92; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Modification Art. 92; entrée en vigueur au 01.07.2005)
-[^74]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
-[^75]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93a; entrée en vigueur au 10.06.1975)
-[^76]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93b; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93b; entrée en vigueur au 01.01.2003)
-[^77]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93c; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93c; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^78]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93d; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93d; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^79]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93e; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93e; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^80]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93f; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93f; entrée en vigueur au 01.01.2003)
-[^81]: Historique: Modif. 18 du 12.03.2002 (Modification Art. 93g; entrée en vigueur au 01.01.2003)
-[^82]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 93h; entrée en vigueur au 01.07.2005)
-[^83]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
-[^84]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Modification Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013) / Modif. 36 du 28.09.2021 (Introduction Art. 1a, Al. 4; entrée en vigueur au 01.01.2022; Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022)
-[^85]: Art. 43 loi du 16.05.1989 sur l’exercice des droits politiques (BLV 160.01)
-[^86]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 96; entrée en vigueur au 01.07.2005)
-[^87]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005; Abrogation Al. 3; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Modification Al. t,1,2; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^88]: Historique: Modif. 27 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^89]: Historique: Modif. 33 du 20.11.2012 (Modification ; entrée en vigueur au 01.07.2013)
-[^90]: Historique: Modif. 2 du 16.05.1961 (Abrogation Art. 101; entrée en vigueur au 02.06.1961)
-[^91]: Historique: Modif. 2 du 16.05.1961 (Abrogation Art. 102; entrée en vigueur au 02.06.1961)
-[^92]: Historique: Modif. 2 du 16.05.1961 (Modification Al. 1; entrée en vigueur au 02.06.1961) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Modification Al. 1,2; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^93]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
-[^94]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 104; entrée en vigueur au 10.06.1975)
-[^95]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104a; entrée en vigueur au 10.06.1975)
-[^96]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104b; entrée en vigueur au 10.06.1975)
-[^97]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104c; entrée en vigueur au 10.06.1975)
-[^98]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104d; entrée en vigueur au 10.06.1975) / Modif. 31 du 08.05.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
-[^99]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104e; entrée en vigueur au 10.06.1975)
-[^100]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104f; entrée en vigueur au 10.06.1975)
-[^101]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104g; entrée en vigueur au 10.06.1975)
-[^102]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104h; entrée en vigueur au 10.06.1975)
-[^103]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104i; entrée en vigueur au 10.06.1975)
-[^104]: Mise à jour par la loi du 03.05.2005 modifiant la loi du 28.02.1956 sur les communes (FAO 24.05.2005)
-[^105]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 105; entrée en vigueur au 10.06.1975)
-[^106]: Historique: Modif. 6 du 27.05.1975 (Modification Al. 2; entrée en vigueur au 10.06.1975) / Modif. 20 du 07.12.2004 (Abrogation Art. 107; entrée en vigueur au 01.02.2005)
-[^107]: Historique: Modif. 14 du 20.05.1996 (Introduction ; entrée en vigueur au 01.08.1996)
-[^108]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 107a; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 1,2,t; entrée en vigueur au 01.07.2005)
-[^109]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 107b; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005)
-[^110]: Historique: Modif. 6 du 27.05.1975 (Modification ; entrée en vigueur au 10.06.1975)
-[^111]: Historique: Modif. 14 du 20.05.1996 (Abrogation Art. 108; entrée en vigueur au 01.08.1996)
-[^112]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 109; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Abrogation Art. 109; entrée en vigueur au 01.08.1996)
-[^113]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 110; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Art. 110; entrée en vigueur au 01.08.1996) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Modification Al. 1-3; entrée en vigueur au 01.07.2013; Introduction Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^114]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 110a; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Abrogation Art. 110a; entrée en vigueur au 01.08.1996)
-[^115]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 110b; entrée en vigueur au 01.08.1996)
-[^116]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 110c; entrée en vigueur au 01.08.1996) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^117]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 110d; entrée en vigueur au 01.07.2005)
-[^118]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 111; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Al. 1; entrée en vigueur au 01.08.1996) / Modif. 28 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^119]: Code de procédure civile suisse du 19.12.2008 (RS 272)
-[^120]: Historique: Modif. 6 du 27.05.1975 (Modification ; entrée en vigueur au 10.06.1975)
-[^121]: Historique: Modif. 14 du 20.05.1996 (Modification Art. 112; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. t,1; entrée en vigueur au 01.07.2005)
-[^122]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Modification Al. 1,2; entrée en vigueur au 01.07.2013; Introduction Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^123]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^124]: Historique: Modif. 6 du 27.05.1975 (Modification Al. 1; entrée en vigueur au 10.06.1975; Abrogation Al. 2; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Art. 115; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 1 ch.14; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Modification Al. 1 ch.13; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^125]: Historique: Modif. 14 du 20.05.1996 (Modification Art. 116; entrée en vigueur au 01.08.1996; Introduction Al. 2; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^126]: Historique: Modif. 14 du 20.05.1996 (Abrogation Al. 1 a,b; entrée en vigueur au 01.08.1996)
-[^127]: Historique: Modif. 14 du 20.05.1996 (Modification Art. 120; entrée en vigueur au 01.08.1996)
-[^128]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 120a; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Art. 120a; entrée en vigueur au 01.07.2005) / Modif. 26 du 27.05.2008 (Modification Art. 120a; entrée en vigueur au 01.09.2008)
-[^129]: Voir l'ensemble de la section 160
-[^130]: Historique: Modif. 14 du 20.05.1996 (Introduction Al. 3; entrée en vigueur au 01.08.1996)
-[^131]: Historique: Modif. 6 du 27.05.1975 (Abrogation Al. 2; entrée en vigueur au 10.06.1975)
-[^132]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 124; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Abrogation Al. 1; entrée en vigueur au 01.07.2005)
-[^133]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 125; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Art. 125; entrée en vigueur au 01.08.1996)
-[^134]: Règlement du 14.12.1979 sur la comptabilité des communes (BLV 175.31.1)
-[^135]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 125a; entrée en vigueur au 01.08.1996)
-[^136]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 125b; entrée en vigueur au 01.08.1996)
-[^137]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 125c; entrée en vigueur au 01.08.1996)
-[^138]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 126; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Al. 2,3; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005; Abrogation Al. 5; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Modification Al. 2,4; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^139]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 126a; entrée en vigueur au 01.08.1996)
-[^140]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 127; entrée en vigueur au 10.06.1975) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^141]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 128; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Al. 2; entrée en vigueur au 01.08.1996)
-[^142]: Historique: Modif. 21 du 03.05.2005 (Modification ; entrée en vigueur au 01.07.2005)
-[^143]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 128a; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Art. 128a; entrée en vigueur au 01.07.2005)
-[^144]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 128b; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Art. 128b; entrée en vigueur au 01.07.2005)
-[^145]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128c; entrée en vigueur au 01.07.2005)
-[^146]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128d; entrée en vigueur au 01.07.2005)
-[^147]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128e; entrée en vigueur au 01.07.2005)
-[^148]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128f; entrée en vigueur au 01.07.2005)
-[^149]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128g; entrée en vigueur au 01.07.2005)
-[^150]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128h; entrée en vigueur au 01.07.2005)
-[^151]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128i; entrée en vigueur au 01.07.2005)
-[^152]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128j; entrée en vigueur au 01.07.2005)
-[^153]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128k; entrée en vigueur au 01.07.2005)
-[^154]: Historique: Modif. 2 du 16.05.1961 (Abrogation Art. 136; entrée en vigueur au 02.06.1961) / Modif. 10 du 07.03.1989 (Modification Art. 136; entrée en vigueur au 01.01.1990)
-[^155]: Historique: Modif. 21 du 03.05.2005 (Abrogation Al. 2; entrée en vigueur au 01.07.2005)
-[^156]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 139a; entrée en vigueur au 01.07.2005)
-[^157]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 139b; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Modification Al. t,1; entrée en vigueur au 01.07.2013; Introduction Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^158]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 140a; entrée en vigueur au 10.06.1975) / Modif. 8 du 13.09.1988 (Modification Art. 140a; entrée en vigueur au 01.01.1989) / Modif. 23 du 28.06.2005 (Abrogation Art. 140a; entrée en vigueur au 01.01.2006)
-[^159]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 140b; entrée en vigueur au 10.06.1975) / Modif. 16 du 14.12.1999 (Introduction Art. 140b; entrée en vigueur au 01.01.2001) / Modif. 23 du 28.06.2005 (Abrogation Art. 140b; entrée en vigueur au 01.01.2006)
-[^160]: Historique: Modif. 16 du 14.12.1999 (Modification Art. 140c; entrée en vigueur au 01.01.2001) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^161]: Historique: Modif. 6 du 27.05.1975 (Modification Al. 1; entrée en vigueur au 10.06.1975; Abrogation Al. 3; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005; Abrogation Al. 2; entrée en vigueur au 01.07.2005)
-[^162]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 143; entrée en vigueur au 01.07.2005)
-[^163]: Historique: Modif. 6 du 27.05.1975 (Introduction Al. 2; entrée en vigueur au 10.06.1975)
-[^164]: Historique: Modif. 12 du 18.12.1989 (Modification Art. 145; entrée en vigueur au 01.01.1991) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^165]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Modification Al. 1-2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^166]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 147; entrée en vigueur au 01.07.2005)
-[^167]: Historique: Modif. 13 du 27.02.1991 (Modification Art. 149; entrée en vigueur au 01.01.1991) / Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
-[^168]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 3; entrée en vigueur au 01.07.2005)
-[^169]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 157; entrée en vigueur au 01.07.2005)
-[^170]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 170; entrée en vigueur au 01.07.2005)
-[^171]: Historique: Modif. 2 du 16.05.1961 (Modification Art. 182; entrée en vigueur au 02.06.1961) / Modif. 21 du 03.05.2005 (Modification Art. 182; entrée en vigueur au 01.07.2005)
-[^172]: Loi du 16.05.1961 sur la responsabilité de l’Etat, des communes et de leurs agents (BLV 170.11)
-[^173]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 173.31)
-[^174]: Historique: Modif. 32 du 12.06.2012 (Modification Al. 1; entrée en vigueur au 01.08.2012)
-[^175]: Historique: Modif. 1 du 02.09.1957 (Modification Art. 183bis; entrée en vigueur au 10.09.1957)
-[^176]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013; Abrogation Art. 184; entrée en vigueur au 01.07.2013)
-[^177]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013; Abrogation Art. 185; entrée en vigueur au 01.07.2013)
-[^178]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013; Introduction Art. 11, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 15a; entrée en vigueur au 01.07.2013; Introduction Art. 27, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 32, Al. 3,4; entrée en vigueur au 01.07.2013; Introduction Art. 33, Al. 5,6; entrée en vigueur au 01.07.2013; Introduction Art. 34a; entrée en vigueur au 01.07.2013; Introduction Art. 34b; entrée en vigueur au 01.07.2013; Introduction Art. 34c; entrée en vigueur au 01.07.2013; Introduction Art. 34d; entrée en vigueur au 01.07.2013; Introduction Art. 34e; entrée en vigueur au 01.07.2013; Introduction Art. 35, Al. 2-6; entrée en vigueur au 01.07.2013; Introduction Art. 35a; entrée en vigueur au 01.07.2013; Introduction Art. 35b; entrée en vigueur au 01.07.2013; Introduction Art. 40a; entrée en vigueur au 01.07.2013; Introduction Art. 40b; entrée en vigueur au 01.07.2013; Introduction Art. 40c; entrée en vigueur au 01.07.2013; Introduction Art. 40d; entrée en vigueur au 01.07.2013; Introduction Art. 40e; entrée en vigueur au 01.07.2013; Introduction Art. 40f; entrée en vigueur au 01.07.2013; Introduction Art. 40g; entrée en vigueur au 01.07.2013; Introduction Art. 40h; entrée en vigueur au 01.07.2013; Introduction Art. 40i; entrée en vigueur au 01.07.2013; Introduction Art. 40j; entrée en vigueur au 01.07.2013; Introduction Art. 49, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 52a; entrée en vigueur au 01.07.2013; Introduction Art. 52b; entrée en vigueur au 01.07.2013; Introduction Art. 63, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 64, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 65b; entrée en vigueur au 01.07.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 71a; entrée en vigueur au 01.07.2013; Introduction Art. 93c, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 93e, Al. 2,3; entrée en vigueur au 01.07.2013; Introduction Art. 93i; entrée en vigueur au 01.07.2013; Introduction Art. 100a; entrée en vigueur au 01.07.2013; Introduction Art. 109a; entrée en vigueur au 01.07.2013; Introduction Art. 110, Al. 4-8; entrée en vigueur au 01.07.2013; Introduction Art. 110c; entrée en vigueur au 01.07.2013; Introduction Art. 113, Al. 1bis-1sexies; entrée en vigueur au 01.07.2013; Introduction Art. 116, Al. 3; entrée en vigueur au 01.07.2013; Introduction Art. 139b, Al. 2-5; entrée en vigueur au 01.07.2013; Introduction Art. 145, Al. 2; entrée en vigueur au 01.07.2013; Introduction Art. 183ter; entrée en vigueur au 01.07.2013; Abrogation Art. 186; entrée en vigueur au 01.07.2013)
-[^179]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
-[^180]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-[^181]: Code pénal suisse du 21.12.1937, RS 311.0
-[^182]: Voir l'organigramme de l'Etat de Vaud
-[^183]: Code des obligations du 30 mars 1911, RS 220
-[^184]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^185]: Loi du 16.05.1989 sur l'exercice des droits politiques ( LOI du 05.10.2021 sur l'exercice des droits politiques (LEDP; BLV 160.01))
-[^186]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^187]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^188]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
-[^189]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
-[^190]: Code civil suisse du 10 décembre 1907, RS 210
-[^191]: Art. 43 loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^6]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013)
+[^7]: Historique: Modif. 4 du 23.02.1972 (Modification Al. 1 ch.6; entrée en vigueur au 01.04.1972) / Modif. 6 du 27.05.1975 (Modification Al. 1 ch.6; entrée en vigueur au 10.06.1975; Introduction Al. 1 ch.6bis; entrée en vigueur au 10.06.1975) / Modif. 19 du 28.09.2004 (Abrogation Al. 1, ch.5; entrée en vigueur au 01.05.2005) / Modif. 21 du 03.05.2005 (Modification Al. 1 ch.6; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1 ch.6bis, ch.7, ch.11, 2; entrée en vigueur au 01.07.2013)
+[^8]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 5; entrée en vigueur au 01.07.2005)
+[^9]: Historique: Modif. 17 du 03.07.2001 (Modification Art. 6; entrée en vigueur au 02.04.2002) / Modif. 36 du 28.09.2021 (Introduction Art. 1a, Al. 4; entrée en vigueur au 01.01.2022; Introduction Al. 2; entrée en vigueur au 01.01.2022)
+[^10]: Historique: Modif. 10 du 07.03.1989 (Modification Art. 7; entrée en vigueur au 01.01.1990) / Modif. 17 du 03.07.2001 (Modification Art. 7; entrée en vigueur au 02.04.2002)
+[^11]: Historique: Modif. 10 du 07.03.1989 (Modification Art. 8; entrée en vigueur au 01.01.1990)
+[^12]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^13]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005)
+[^14]: Historique: Modif. 33 du 20.11.2012 (Introduction Al. 3; entrée en vigueur au 01.07.2013)
+[^15]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 12; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
+[^16]: Historique: Modif. 33 du 20.11.2012 (Modification Al. t,1; entrée en vigueur au 01.07.2013; Abrogation Al. 2,3; entrée en vigueur au 01.07.2013)
+[^17]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 15a; entrée en vigueur au 01.07.2013)
+[^18]: Historique: Modif. 15 du 02.11.1999 (Modification Art. 16; entrée en vigueur au 14.01.2001)
+[^19]: Historique: Modif. 9 du 20.09.1988 (Modification Art. 17; entrée en vigueur au 01.01.1989) / Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005)
+[^20]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 18; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 18; entrée en vigueur au 01.07.2005)
+[^21]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.07.2005)
+[^22]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 20; entrée en vigueur au 01.07.2005)
+[^23]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 21; entrée en vigueur au 01.07.2005)
+[^24]: Historique: Modif. 21 du 03.05.2005 (Abrogation Al. 2; entrée en vigueur au 01.07.2005)
+[^25]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1,2; entrée en vigueur au 01.07.2013; Introduction Al. 3,4; entrée en vigueur au 01.07.2013)
+[^26]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 28; entrée en vigueur au 01.07.2005)
+[^27]: Historique: Modif. 15 du 02.11.1999 (Modification Art. 29; entrée en vigueur au 14.01.2001)
+[^28]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 31; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1 b,c; entrée en vigueur au 01.07.2013)
+[^29]: Historique: Modif. 33 du 20.11.2012 (Introduction Al. 3,4; entrée en vigueur au 01.07.2013)
+[^30]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 33; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1-4; entrée en vigueur au 01.07.2013; Introduction Al. 5,6; entrée en vigueur au 01.07.2013)
+[^31]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34a; entrée en vigueur au 01.07.2013)
+[^32]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34b; entrée en vigueur au 01.07.2013)
+[^33]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34c; entrée en vigueur au 01.07.2013)
+[^34]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34d; entrée en vigueur au 01.07.2013)
+[^35]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34e; entrée en vigueur au 01.07.2013)
+[^36]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2-6; entrée en vigueur au 01.07.2013)
+[^37]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 35a; entrée en vigueur au 01.07.2013)
+[^38]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 35b; entrée en vigueur au 01.07.2013)
+[^39]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 36; entrée en vigueur au 10.06.1975)
+[^40]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 37; entrée en vigueur au 10.06.1975)
+[^41]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 38; entrée en vigueur au 10.06.1975)
+[^42]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 39; entrée en vigueur au 10.06.1975)
+[^43]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 40; entrée en vigueur au 10.06.1975)
+[^44]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40a; entrée en vigueur au 01.07.2013)
+[^45]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40b; entrée en vigueur au 01.07.2013)
+[^46]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40c; entrée en vigueur au 01.07.2013)
+[^47]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40d; entrée en vigueur au 01.07.2013)
+[^48]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40e; entrée en vigueur au 01.07.2013)
+[^49]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40f; entrée en vigueur au 01.07.2013)
+[^50]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40g; entrée en vigueur au 01.07.2013) / Modif. 34 du 03.10.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018)
+[^51]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40h; entrée en vigueur au 01.07.2013)
+[^52]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40i; entrée en vigueur au 01.07.2013)
+[^53]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40j; entrée en vigueur au 01.07.2013)
+[^54]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1 ch.3; entrée en vigueur au 01.07.2013)
+[^55]: Historique: Modif. 22 du 24.05.2005 (Modification Al. 1 ch.6 a; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.6 e-g; entrée en vigueur au 01.01.2006)
+[^56]: Historique: Modif. 15 du 02.11.1999 (Modification Al. 1 ch.2 b,c,i,j; entrée en vigueur au 14.01.2001)
+[^57]: Règlement du 04.02.1997 sur la liste des établissements bancaires agréés pour le dépôt des fonds pupillaires et des établissements bancaires et négociants en valeurs mobilières agréées comme conseillers (RSV 211.255.3). Abrogé par arrêté du 18.12.2012
+[^58]: Historique: Modif. 3 du 17.11.1969 (Modification Art. 45; entrée en vigueur au 01.04.1970) / Modif. 27 du 19.05.2009 (Modification Art. 45; entrée en vigueur au 01.01.2011)
+[^59]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^60]: Voir arrêté du 12.03.1993 fixant les émoluments administratifs des communes (BLV 175.34.1)
+[^61]: Historique: Modif. 7 du 24.11.1980 (Introduction Al. 2; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
+[^62]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 1 a-b; entrée en vigueur au 01.07.2005; Abrogation Al. 1 c-d; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Art. 48; entrée en vigueur au 01.01.2007)
+[^63]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 49; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Al. 2; entrée en vigueur au 01.07.2013)
+[^64]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 1,2; entrée en vigueur au 01.07.2005; Abrogation Al. 3; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^65]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 52; entrée en vigueur au 01.07.2005)
+[^66]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 52a; entrée en vigueur au 01.07.2013)
+[^67]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 52b; entrée en vigueur au 01.07.2013)
+[^68]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 53; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 53; entrée en vigueur au 01.07.2005)
+[^69]: Historique: Modif. 17 du 03.07.2001 (Abrogation Art. 54; entrée en vigueur au 02.04.2002)
+[^70]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 55; entrée en vigueur au 01.07.2005)
+[^71]: Historique: Modif. 7 du 24.11.1980 (Introduction Al. 2; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Abrogation Art. 56; entrée en vigueur au 01.07.2005)
+[^72]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 57; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 57; entrée en vigueur au 01.07.2005)
+[^73]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 58; entrée en vigueur au 10.06.1975) / Modif. 7 du 24.11.1980 (Modification Art. 58; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 58; entrée en vigueur au 01.07.2005)
+[^74]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 59; entrée en vigueur au 01.07.2005)
+[^75]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 60; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Abrogation Art. 60; entrée en vigueur au 01.07.2005)
+[^76]: Historique: Modif. 7 du 24.11.1980 (Abrogation Art. 61; entrée en vigueur au 01.03.1981)
+[^77]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 63; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. t,1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013)
+[^78]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 64; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 2; entrée en vigueur au 01.07.2013; Introduction Al. 3; entrée en vigueur au 01.07.2013)
+[^79]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 65a; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^80]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 65b; entrée en vigueur au 01.07.2013)
+[^81]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2-5; entrée en vigueur au 01.07.2013)
+[^82]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^83]: Historique: Modif. 11 du 22.05.1989 (Introduction Art. 68a; entrée en vigueur au 25.07.1989) / Modif. 29 du 21.12.2010 (Modification Al. 2; entrée en vigueur au 01.03.2011) / Modif. 30 du 13.09.2011 (Abrogation Art. 68a; entrée en vigueur au 01.01.2012)
+[^84]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^85]: Historique: Modif. 3 du 17.11.1969 (Modification Art. 70; entrée en vigueur au 01.04.1970) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^86]: Historique: Modif. 27 du 19.05.2009 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^87]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 71a; entrée en vigueur au 01.07.2013)
+[^88]: Historique: Modif. 27 du 19.05.2009 (Modification Art. 77; entrée en vigueur au 01.01.2011)
+[^89]: Historique: Modif. 27 du 19.05.2009 (Abrogation Art. 78; entrée en vigueur au 01.01.2011)
+[^90]: Historique: Modif. 27 du 19.05.2009 (Abrogation Art. 79; entrée en vigueur au 01.01.2011)
+[^91]: Historique: Modif. 24 du 04.07.2006 (Abrogation Art. 80; entrée en vigueur au 01.01.2007)
+[^92]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 83; entrée en vigueur au 01.03.1981) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^93]: Historique: Modif. 7 du 24.11.1980 (Abrogation Art. 84; entrée en vigueur au 01.03.1981)
+[^94]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1,3; entrée en vigueur au 01.07.2013)
+[^95]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 91; entrée en vigueur au 01.07.2005)
+[^96]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 92; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Modification Art. 92; entrée en vigueur au 01.07.2005)
+[^97]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
+[^98]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93a; entrée en vigueur au 10.06.1975)
+[^99]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93b; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93b; entrée en vigueur au 01.01.2003)
+[^100]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93c; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93c; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013)
+[^101]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93d; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93d; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^102]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93e; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93e; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2,3; entrée en vigueur au 01.07.2013)
+[^103]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93f; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93f; entrée en vigueur au 01.01.2003)
+[^104]: Historique: Modif. 18 du 12.03.2002 (Modification Art. 93g; entrée en vigueur au 01.01.2003)
+[^105]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 93h; entrée en vigueur au 01.07.2005)
+[^106]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 93i; entrée en vigueur au 01.07.2013)
+[^107]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
+[^108]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 2; entrée en vigueur au 01.07.2013) / Modif. 36 du 28.09.2021 (Introduction Art. 1a, Al. 4; entrée en vigueur au 01.01.2022; Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022)
+[^109]: Loi du 16.05.1989 sur l'exercice des droits politiques ( LOI du 05.10.2021 sur l'exercice des droits politiques (LEDP; BLV 160.01))
+[^110]: Art. 43 loi du 16.05.1989 sur l’exercice des droits politiques (BLV 160.01)
+[^111]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 96; entrée en vigueur au 01.07.2005)
+[^112]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005; Abrogation Al. 3; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. t,1,2; entrée en vigueur au 01.07.2013)
+[^113]: Historique: Modif. 27 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^114]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 100a; entrée en vigueur au 01.07.2013)
+[^115]: Historique: Modif. 33 du 20.11.2012 (Modification ; entrée en vigueur au 01.07.2013)
+[^116]: Historique: Modif. 2 du 16.05.1961 (Abrogation Art. 101; entrée en vigueur au 02.06.1961)
+[^117]: Historique: Modif. 2 du 16.05.1961 (Abrogation Art. 102; entrée en vigueur au 02.06.1961)
+[^118]: Historique: Modif. 2 du 16.05.1961 (Modification Al. 1; entrée en vigueur au 02.06.1961) / Modif. 33 du 20.11.2012 (Modification Al. 1,2; entrée en vigueur au 01.07.2013)
+[^119]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
+[^120]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 104; entrée en vigueur au 10.06.1975)
+[^121]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104a; entrée en vigueur au 10.06.1975)
+[^122]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104b; entrée en vigueur au 10.06.1975)
+[^123]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104c; entrée en vigueur au 10.06.1975)
+[^124]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104d; entrée en vigueur au 10.06.1975) / Modif. 31 du 08.05.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
+[^125]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104e; entrée en vigueur au 10.06.1975)
+[^126]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104f; entrée en vigueur au 10.06.1975)
+[^127]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104g; entrée en vigueur au 10.06.1975)
+[^128]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104h; entrée en vigueur au 10.06.1975)
+[^129]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 104i; entrée en vigueur au 10.06.1975)
+[^130]: Mise à jour par la loi du 03.05.2005 modifiant la loi du 28.02.1956 sur les communes (FAO 24.05.2005)
+[^131]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 105; entrée en vigueur au 10.06.1975)
+[^132]: Historique: Modif. 6 du 27.05.1975 (Modification Al. 2; entrée en vigueur au 10.06.1975) / Modif. 20 du 07.12.2004 (Abrogation Art. 107; entrée en vigueur au 01.02.2005)
+[^133]: Historique: Modif. 14 du 20.05.1996 (Introduction ; entrée en vigueur au 01.08.1996)
+[^134]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 107a; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 1,2,t; entrée en vigueur au 01.07.2005)
+[^135]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 107b; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005)
+[^136]: Historique: Modif. 6 du 27.05.1975 (Modification ; entrée en vigueur au 10.06.1975)
+[^137]: Historique: Modif. 14 du 20.05.1996 (Abrogation Art. 108; entrée en vigueur au 01.08.1996)
+[^138]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 109; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Abrogation Art. 109; entrée en vigueur au 01.08.1996)
+[^139]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 109a; entrée en vigueur au 01.07.2013)
+[^140]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 110; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Art. 110; entrée en vigueur au 01.08.1996) / Modif. 33 du 20.11.2012 (Modification Al. 1-3; entrée en vigueur au 01.07.2013; Introduction Al. 4-8; entrée en vigueur au 01.07.2013)
+[^141]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 110a; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Abrogation Art. 110a; entrée en vigueur au 01.08.1996)
+[^142]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 110b; entrée en vigueur au 01.08.1996)
+[^143]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 110c; entrée en vigueur au 01.08.1996) / Modif. 33 du 20.11.2012 (Introduction Art. 110c; entrée en vigueur au 01.07.2013)
+[^144]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 110d; entrée en vigueur au 01.07.2005)
+[^145]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 111; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Al. 1; entrée en vigueur au 01.08.1996) / Modif. 28 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^146]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^147]: Historique: Modif. 6 du 27.05.1975 (Modification ; entrée en vigueur au 10.06.1975)
+[^148]: Historique: Modif. 14 du 20.05.1996 (Modification Art. 112; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. t,1; entrée en vigueur au 01.07.2005)
+[^149]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1,2; entrée en vigueur au 01.07.2013; Introduction Al. 1bis-1sexies; entrée en vigueur au 01.07.2013)
+[^150]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^151]: Historique: Modif. 6 du 27.05.1975 (Modification Al. 1; entrée en vigueur au 10.06.1975; Abrogation Al. 2; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Art. 115; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 1 ch.14; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1 ch.13; entrée en vigueur au 01.07.2013)
+[^152]: Historique: Modif. 14 du 20.05.1996 (Modification Art. 116; entrée en vigueur au 01.08.1996; Introduction Al. 2; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Al. 3; entrée en vigueur au 01.07.2013)
+[^153]: Historique: Modif. 14 du 20.05.1996 (Abrogation Al. 1 a,b; entrée en vigueur au 01.08.1996)
+[^154]: Historique: Modif. 14 du 20.05.1996 (Modification Art. 120; entrée en vigueur au 01.08.1996)
+[^155]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 120a; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Art. 120a; entrée en vigueur au 01.07.2005) / Modif. 26 du 27.05.2008 (Modification Art. 120a; entrée en vigueur au 01.09.2008)
+[^156]: Voir l'ensemble de la section 160
+[^157]: Historique: Modif. 14 du 20.05.1996 (Introduction Al. 3; entrée en vigueur au 01.08.1996)
+[^158]: Historique: Modif. 6 du 27.05.1975 (Abrogation Al. 2; entrée en vigueur au 10.06.1975)
+[^159]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 124; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Abrogation Al. 1; entrée en vigueur au 01.07.2005)
+[^160]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 125; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Art. 125; entrée en vigueur au 01.08.1996)
+[^161]: Règlement du 14.12.1979 sur la comptabilité des communes (BLV 175.31.1)
+[^162]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 125a; entrée en vigueur au 01.08.1996)
+[^163]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 125b; entrée en vigueur au 01.08.1996)
+[^164]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 125c; entrée en vigueur au 01.08.1996)
+[^165]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 126; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Al. 2,3; entrée en vigueur au 01.08.1996) / Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005; Abrogation Al. 5; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 2,4; entrée en vigueur au 01.07.2013)
+[^166]: Historique: Modif. 14 du 20.05.1996 (Introduction Art. 126a; entrée en vigueur au 01.08.1996)
+[^167]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 127; entrée en vigueur au 10.06.1975) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^168]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 128; entrée en vigueur au 10.06.1975) / Modif. 14 du 20.05.1996 (Modification Al. 2; entrée en vigueur au 01.08.1996)
+[^169]: Historique: Modif. 21 du 03.05.2005 (Modification ; entrée en vigueur au 01.07.2005)
+[^170]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 128a; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Art. 128a; entrée en vigueur au 01.07.2005)
+[^171]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 128b; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Art. 128b; entrée en vigueur au 01.07.2005)
+[^172]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128c; entrée en vigueur au 01.07.2005)
+[^173]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128d; entrée en vigueur au 01.07.2005)
+[^174]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128e; entrée en vigueur au 01.07.2005)
+[^175]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128f; entrée en vigueur au 01.07.2005)
+[^176]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128g; entrée en vigueur au 01.07.2005)
+[^177]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128h; entrée en vigueur au 01.07.2005)
+[^178]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128i; entrée en vigueur au 01.07.2005)
+[^179]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128j; entrée en vigueur au 01.07.2005)
+[^180]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 128k; entrée en vigueur au 01.07.2005)
+[^181]: Historique: Modif. 2 du 16.05.1961 (Abrogation Art. 136; entrée en vigueur au 02.06.1961) / Modif. 10 du 07.03.1989 (Modification Art. 136; entrée en vigueur au 01.01.1990)
+[^182]: Historique: Modif. 21 du 03.05.2005 (Abrogation Al. 2; entrée en vigueur au 01.07.2005)
+[^183]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 139a; entrée en vigueur au 01.07.2005)
+[^184]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 139b; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. t,1; entrée en vigueur au 01.07.2013; Introduction Al. 2-5; entrée en vigueur au 01.07.2013)
+[^185]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 140a; entrée en vigueur au 10.06.1975) / Modif. 8 du 13.09.1988 (Modification Art. 140a; entrée en vigueur au 01.01.1989) / Modif. 23 du 28.06.2005 (Abrogation Art. 140a; entrée en vigueur au 01.01.2006)
+[^186]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 140b; entrée en vigueur au 10.06.1975) / Modif. 16 du 14.12.1999 (Introduction Art. 140b; entrée en vigueur au 01.01.2001) / Modif. 23 du 28.06.2005 (Abrogation Art. 140b; entrée en vigueur au 01.01.2006)
+[^187]: Historique: Modif. 16 du 14.12.1999 (Modification Art. 140c; entrée en vigueur au 01.01.2001) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^188]: Historique: Modif. 6 du 27.05.1975 (Modification Al. 1; entrée en vigueur au 10.06.1975; Abrogation Al. 3; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005; Abrogation Al. 2; entrée en vigueur au 01.07.2005)
+[^189]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 143; entrée en vigueur au 01.07.2005)
+[^190]: Historique: Modif. 6 du 27.05.1975 (Introduction Al. 2; entrée en vigueur au 10.06.1975)
+[^191]: Historique: Modif. 12 du 18.12.1989 (Modification Art. 145; entrée en vigueur au 01.01.1991) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013)
+[^192]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^193]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1-2; entrée en vigueur au 01.07.2013)
+[^194]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 147; entrée en vigueur au 01.07.2005)
+[^195]: Historique: Modif. 13 du 27.02.1991 (Modification Art. 149; entrée en vigueur au 01.01.1991) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^196]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 3; entrée en vigueur au 01.07.2005)
+[^197]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 157; entrée en vigueur au 01.07.2005)
+[^198]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 170; entrée en vigueur au 01.07.2005)
+[^199]: Historique: Modif. 2 du 16.05.1961 (Modification Art. 182; entrée en vigueur au 02.06.1961) / Modif. 21 du 03.05.2005 (Modification Art. 182; entrée en vigueur au 01.07.2005)
+[^200]: Loi du 16.05.1961 sur la responsabilité de l’Etat, des communes et de leurs agents (BLV 170.11)
+[^201]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 173.31)
+[^202]: Historique: Modif. 32 du 12.06.2012 (Modification Al. 1; entrée en vigueur au 01.08.2012)
+[^203]: Historique: Modif. 1 du 02.09.1957 (Modification Art. 183bis; entrée en vigueur au 10.09.1957)
+[^204]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 183ter; entrée en vigueur au 01.07.2013)
+[^205]: Historique: Modif. 33 du 20.11.2012 (Abrogation Art. 184; entrée en vigueur au 01.07.2013)
+[^206]: Historique: Modif. 33 du 20.11.2012 (Abrogation Art. 185; entrée en vigueur au 01.07.2013)
+[^207]: Historique: Modif. 33 du 20.11.2012 (Abrogation Art. 186; entrée en vigueur au 01.07.2013)
+[^208]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
+[^209]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[^210]: Code pénal suisse du 21.12.1937, RS 311.0
+[^211]: Voir l'organigramme de l'Etat de Vaud
+[^212]: Code des obligations du 30 mars 1911, RS 220
+[^213]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^214]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^215]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^216]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
+[^217]: Code civil suisse du 10 décembre 1907, RS 210
+[^218]: Art. 43 loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
