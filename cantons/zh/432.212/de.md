@@ -3,255 +3,151 @@ jurisdiction: "ZH"
 number: "432.212"
 title: "Bibliotheksordnung der Zentralbibliothek Zürich"
 lang: "de"
-version: "1915-02-11"
-source: "https://www.lexfind.ch/tolv/122872/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/122874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22134"
 format: "pdf"
 ---
 
-Bibliotheksordnung der Zentralbibliothek
+Bibliotheksordnung der Zentralbibliothek Zürich
 
 432.212
 
 Bibliotheksordnung
 der Zentralbibliothek Zürich
-(vom 11. Februar 1915)1
+(vom 13. Juni 2013)1
+Die Bibliothekskommission der Zentralbibliothek Zürich,
+gestützt auf § 9 Abs. 4 des Vertrages zwischen dem Kanton Zürich und
+der Stadt Zürich betreffend die Errichtung einer Zentralbibliothek als
+öffentliche Stiftung vom 26. November / 16. Dezember 19103,
+beschliesst:
+
 I. Bibliothekskommission
-§ 1. Die Bibliothekskommission setzt sich zusammen aus den
+§ 1. 1 Die Bibliothekskommission setzt sich zusammen aus den
 Abgeordneten des Kantons und der Stadt Zürich als der Stifter der
-Bibliothek und den Abgeordneten von Vereinen oder anderen juristischen Personen, die jährlich mindestens Fr. 2000 in bar oder Sammlungsgegenständen einwerfen. Ihren Sitzungen wohnen der Direktor
-der Bibliothek und der Vizedirektor bei.
-Die nicht von den Stiftern gewählten Mitglieder haben beratende
+Bibliothek. Ihren Sitzungen wohnen der/die Direktor/in der Bibliothek
+und der/die Vizedirektor/in bei.
+2 Die nicht von den Stiftern gewählten Mitglieder haben beratende
 Stimme.
-§ 2. Die Bibliothekskommission wählt für eine Amtsdauer von
-drei Jahren5 einen Präsidenten und einen Vizepräsidenten. Aktuar ist
-der Direktor, Protokollführer der Vizedirektor.
-§ 3. Für Einberufung und für Abstimmungen der Bibliothekskommission und ihrer Organe gelten die Bestimmungen des zürcherischen Gemeindegesetzes4.
-Sie ist beschlussfähig bei Anwesenheit der Hälfte der stimmberechtigten Mitglieder.
-§ 4. Die Bibliothekskommission hat die Oberleitung der Bibliothek.
-Sie vertritt diese gegenüber den Stiftern und nach aussen, soweit
-dies nicht dem Direktor zufällt.
-Sie stellt die Grundsätze fest, nach denen die Bibliothek verwaltet
-werden soll, und entscheidet über deren Angelegenheiten gemäss den
-Bestimmungen des Stiftungsvertrages2, der Statuten3 und der Bibliotheksordnung.
-§ 5. Ihr steht vor allem zu:
-a) die Beschlussfassung über den Voranschlag, die Jahresrechnung
-und den Jahresbericht,
-b) der Erlass sämtlicher Verordnungen (Bibliotheksordnung, Benutzungsordnungen, Amtsordnungen für die Beamten und festen
-Angestellten usw.),
-c) die Festsetzung der Anstellungsverhältnisse der Beamten und festen Angestellten,
-1.4.00 - 28
+§ 2. Die Bibliothekskommission wählt für eine Amtsdauer von vier
+Jahren eine Präsidentin / einen Präsidenten und eine Vizepräsidentin /
+einen Vizepräsidenten. Aktuar/in ist die/der Direktor/in, Protokollführer/in die/der Vizedirektor/in.
+§ 3. 1 Die Bibliothekskommission tritt zwei Mal jährlich zu ordentlichen Stiftungsratssitzungen zusammen. Bei Bedarf können der/die
+Präsident/in oder drei stimmberechtigte Mitglieder zusätzlich ausserordentliche Sitzungen verlangen. Die Einladung zu einer Stiftungsratssitzung hat mindestens 10 Tage vor derselben zu erfolgen.
+2 Sie ist beschlussfähig bei Anwesenheit der Hälfte der stimmberechtigten Mitglieder. Die Beschlüsse werden mit einfachem Mehr gefasst.
+Bei Stimmengleichheit entscheidet die Präsidentin / der Präsident.
+3 Zirkularbeschlüsse sind zulässig. Sie bedürfen zu ihrer Gültigkeit
+der Zustimmung aller stimmberechtigten Mitglieder.
+§ 4. 1 Die Bibliothekskommission ist das strategische Führungsgremium der Bibliothek. Sie nimmt die unmittelbare Aufsicht über die
+Bibliothek wahr.
+
+1. 7. 14 - 85
 
 1
 
 432.212
 
-Bibliotheksordnung der Zentralbibliothek
+Bibliotheksordnung der Zentralbibliothek Zürich
 
-d) die Wahl der Beamten und festen Angestellten, und zwar die des
-Direktors und des Vizedirektors auf den Vorschlag des Ausschusses (§ 7), die der übrigen Beamten und festen Angestellten auf den
-Vorschlag der Bibliotheksleitung,
-e) die Behandlung von Rekursen,
-f) die Übernahme neuer Aufgaben, sei es infolge Übertragung durch
-die Stifter, sei es aus eigenem Antrieb, aber unter Zustimmung der
-Stifter.
-§ 6. Ausserdem liegt ihr ob die Beschlussfassung über:
-a) Verteilung der Geschäfte unter den Direktor, den Vizedirektor
-und die Bibliothekare (§ 10),
-b) Grundlagen der Katalogisierung und Aufstellung,
-c) Verteilung der einen Hälfte der Anschaffungskredite auf die Fakultäten der Universität (§ 24),
-d) Anschaffung einzelner Werke im einmaligen Betrag von mehr als
-Fr. 200 oder im jährlichen von mehr als Fr. 60 oder Ankauf ganzer
-Bibliotheken im Betrag von mehr als Fr. 1000,
-e) Veräusserung nur in einem Exemplar vorhandener Sammlungsgegenstände oder bedeutsamer Doubletten und Doublettenbestände,
-f) Versendung besonders wertvoller Sammlungsgegenstände nach
-auswärts,
-g) Vereinbarungen, die die Bibliothek in erheblichem Masse verpflichten,
-h) Herausgabe literarischer Publikationen (Neujahrsblatt oder ähnliche),
-i) Veranstaltung anderer Unternehmungen (Ausstellungen usw.),
-k) Angliederung neuer Sammlungsgebiete,
-l) Massregeln, die das Verhältnis zu anderen Bibliotheken des Kantons oder der Stadt Zürich oder die Ausgestaltung des Kataloges
-der Zentralbibliothek zum zentralen Katalog für Zürich betreffen,
-soweit solche Massregeln nicht in die Befugnis der Bibliotheksleitung fallen,
-m) grössere Dienstreisen der Bibliotheksbeamten,
-n) Ansetzung des ordentlichen Urlaubs des Direktors und Bewilligung ausserordentlicher Urlaubsgesuche der sämtlichen Beamten
-und festen Angestellten,
-o) Vermietung von Räumen der Zentralbibliothek an Anstalten ähnlichen Charakters,
-p) bauliche Veränderungen.
+2 Sie vertritt diese gegenüber den Stiftern und nach aussen, soweit
+dies nicht der Direktorin / dem Direktor zufällt.
+3 Sie stellt die Grundsätze fest, nach denen die Bibliothek geführt
+werden soll, und entscheidet über deren Angelegenheiten gemäss den
+Bestimmungen des Stiftungsvertrages, der Statuten und der Bibliotheksordnung.
+
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+§ 5. Ihr steht im Einzelnen zu:
+die Beschlussfassung über das Globalbudget, die Jahresrechnung
+einschliesslich Gewinnverwendung und den Jahresbericht,
+der Erlass der Bibliotheksordnung,
+die Wahl von Direktorin/Direktor und Vizedirektorin/Vizedirektor,
+die Behandlung von Rekursen,
+die Beschlussfassung bezüglich Übertragungen von Eigentum an
+Bibliotheksbeständen an Dritte,
+Stellenplanänderungen ab Lohnklasse 24,
+die Beschlussfassung bezüglich übergeordneter Sachgeschäfte mit
+weitreichender Innen- und/oder Aussenwirkung.
+
+§ 6. Die Bibliothekskommission bestellt:
+a. zur Überwachung des Finanz- und Rechnungswesens eine Rechnungskommission von drei Personen, wovon mindestens zwei Personen ordentliche Mitglieder der Bibliothekskommission sein müssen; die Rechnungskommission prüft aufgrund des Berichts einer
+anerkannten Revisionsstelle die Rechnung und stellt bezüglich Rechnung und Globalbudget Antrag an die Bibliothekskommission,
+b. zur Behandlung besonderer Geschäfte nach Bedarf weitere Subkommissionen.
+
+II. Personal und Leitung
+§ 7. 1 Das Personal besteht aus der Direktorin / dem Direktor und
+der Vizedirektorin / dem Vizedirektor, welche die Bibliotheksleitung
+bilden, sowie dem weiteren Personal gemäss einem grundsätzlich von
+der Bibliothekskommission erlassenen Stellenplan.
+2 Budgetneutrale Stellenplananpassungen können unter Beachtung der kantonalen Vorgaben und bis maximal Lohnklasse 23 von der
+Bibliotheksleitung vorgenommen werden.
+
 2
 
-Bibliotheksordnung der Zentralbibliothek
+Bibliotheksordnung der Zentralbibliothek Zürich
 
 432.212
 
-§ 7. Die Bibliothekskommission bestellt:
-a) zur Erledigung kleinerer oder besonders dringlicher sowie zur Vorberatung wichtigerer Geschäfte einen Ausschuss, der aus dem
-Präsidenten, dem Vizepräsidenten und zwei weiteren Mitgliedern
-besteht und dessen Sitzungen der Direktor und der Vizedirektor
-mit beratender Stimme beiwohnen,
-b) zur Überwachung des Finanz- und Rechnungswesens eine Rechnungskommission von drei Mitgliedern,
-c) zur Behandlung besonderer Geschäfte nach Bedarf weitere Subkommissionen.
+3 Vorgesetzte/r der Direktorin / des Direktors ist die Präsidentin /
+der Präsident der Bibliothekskommission. Vorgesetzte/r des Vizedirektors / der Vizedirektorin ist die Direktorin / der Direktor.
+4 Das weitere Personal der Zentralbibliothek wird von der Bibliotheksleitung angestellt.
 
-II. Personal
-§ 8. Das Personal besteht:
-a) aus dem Direktor, dem Vizedirektor und der nötigen Zahl weiterer
-Bibliothekare,
-b) aus den Beamten und festen Angestellten des mittleren und des
-unteren Dienstes,
-c) aus dem nötigen Hilfspersonal.
-§ 9. Dem Direktor steht die administrative und wissenschaftliche
-Leitung der Bibliothek zu. Der Vizedirektor ist sein Stellvertreter, mit
-dem er alle laufenden Geschäfte regelmässig bespricht.
-§ 10. Der Direktor vertritt innerhalb seiner Befugnisse die
-Bibliothek nach aussen und gegenüber der Bibliothekskommission
-und deren Organen.
-Er teilt sich mit dem Vizedirektor und den Bibliothekaren in die
-bibliothekarische Arbeit nach einem von der Bibliothekskommission
-in den Grundzügen zu genehmigenden Geschäftsverteilungsplan.
-Er bespricht mit ihnen, soweit es sich nicht um persönliche Angelegenheiten handelt, alle wichtigeren Geschäfte, zumal die Anschaffungen und die Anträge an die Oberbehörden, in Konferenzen, zu
-denen nach Bedarf auch mittlere Beamte zugezogen werden können.
-Über die Verhandlungen ist ein summarisches Protokoll zu führen.
-§ 11. Der Bibliotheksleitung liegen insbesondere ob:
-a) die Erhaltung, Vermehrung und Verwaltung der Sammlungen
-innerhalb der Bestimmungen der Bibliotheksordnung,
-b) die Anlage und Weiterführung der nötigen Inventare, Kataloge
-und Register,
-1.4.00 - 28
+§ 8. 1 Der Direktorin / dem Direktor steht die operative und fachliche Leitung der Bibliothek zu. Die Vizedirektorin / der Vizedirektor
+ist ihre/seine Stellvertretung, mit der sie/er alle wesentlichen Geschäfte
+regelmässig bespricht.
+2 Die Direktorin / der Direktor ist für alle weiteren Belange der Bibliothek zuständig, die nicht einem anderen Organ zugewiesen wurden.
+§ 9. Die Direktorin / der Direktor vertritt innerhalb ihrer/seiner
+Befugnisse die Bibliothek nach aussen und gegenüber der Bibliothekskommission und deren Organen.
+
+III. Finanz- und Rechnungswesen
+§ 10. Soweit die Statuten und die Bibliotheksordnung nichts anderes bestimmen, gelten die Bestimmungen über den kantonalen Finanzhaushalt.
+§ 11. 1 Die Bibliotheksleitung hat im Rahmen des jährlich von der
+Bibliothekskommission bewilligten Globalbudgets sowie hinsichtlich
+finanzieller Zuwendungen Dritter die umfassende Ausgabekompetenz.
+Sie kann diese Kompetenz in abgegrenzten Teilbereichen weiteren Mitarbeitenden delegieren.
+2 Das bestehende und durch Zuweisung allfälliger nicht verwendeter Betriebsmittel geäufnete Kapital der Zentralbibliothek dient in
+erster Linie der Sicherstellung der Liquidität der Stiftung. Es kann mit
+Bewilligung der Bibliothekskommission für aussergewöhnliche Bedürfnisse der Bibliothek verwendet werden, zum Beispiel für die Ergänzung
+der Einrichtung und die Vornahme kleiner Bauvorhaben, die Durchführung grösserer Projekte, die Erwerbung ganzer Bibliotheken und
+grosser Werke, die Ausfüllung von Lücken in den Beständen oder für
+Digitalisierungsvorhaben.
+
+1. 7. 14 - 85
 
 3
 
 432.212
 
-Bibliotheksordnung der Zentralbibliothek
-
-c) die Regelung der Benutzung in den Schranken der Benutzungsordnungen,
-d) der Tauschverkehr der Universität, der Kantonsschule und publizierender Vereinigungen,
-e) der Verkehr mit den übrigen Bibliotheken des Kantons und der
-Stadt Zürich und die Fürsorge für den Ausbau des Kataloges (§ 6
-lit. l),
-f) die Führung des Rechnungswesens mit Ausnahme der Verwaltung
-der Fonds (§ 14),
-g) die Vorbereitung der Geschäfte und die Ausführung der Beschlüsse der Bibliothekskommission, des Ausschusses und der
-übrigen Subkommissionen,
-h) die Aufstellung von Vorschlägen für die Wahl des gesamten fest
-angestellten Personals mit Ausnahme des Direktors und des Vizedirektors,
-i) die Einstellung von Hilfskräften innerhalb der bewilligten Kredite,
-k) die Verwendung und Überwachung des gesamten Personals,
-l) die Aufsicht über das Bibliotheksgebäude (§ 28),
-m) die Durchführung von Aufgaben irgendwelcher Art, die der Bibliotheksleitung von der Bibliothekskommission oder deren Organen
-übertragen werden.
-§ 12. Im Übrigen sind für das Personal die Amtsordnungen massgebend.
-
-III. Finanz- und Rechnungswesen
-§ 13. Die Aufsicht über das Rechnungswesen steht in erster Linie
-der Rechnungskommission zu. Sie überwacht die Rechnungsführung
-der Bibliotheksleitung, stellt der Bibliothekskommission Bericht und
-Antrag über die Kapital- und die Korrentrechnung und entscheidet
-über Neuanlagen.
-§ 14. Die Verwaltung der Fonds der Stiftung (Stammgutfonds,
-Fonds des Reservekapitals und weitere Fonds) wird von der Zürcher
-Kantonalbank besorgt.
-Die Zinsen des Stammkapitals sind ohne weiteres der Bibliotheksleitung zur Verfügung zu stellen, die Zinse anderer Fonds sowie
-Kapitalauszahlungen auf Weisung des Präsidenten der Rechnungskommission.
-
-4
-
-Bibliotheksordnung der Zentralbibliothek
-
-432.212
-
-§ 15. Eingänge für die Fonds werden von der Bibliotheksleitung
-der Fondsverwaltung überwiesen, unter Anzeige an den Präsidenten
-der Rechnungskommission.
-§ 16. Erlöse aus Doublettenverkäufen sind, unter Berücksichtigung von § 5 Abs. 3 der Statuten3, dem Fonds des Reservekapitals
-zuzuweisen.
-§ 17. Die Korrentrechnung wird von der Bibliotheksleitung
-geführt. Sie ist jeweilen auf 31. Dezember abzuschliessen.
-Die Prüfung auf ihre zahlenmässige Richtigkeit erfolgt durch die
-kantonale Finanzdirektion.
-§ 18. Die Jahresrechnung wird der Bibliothekskommission in
-dreifacher Ausfertigung vorgelegt und geht nach ihrer Abnahme an
-den Regierungsrat und den Stadtrat.
-§ 19. Für jedes Jahr sowie für jede Amtsdauer stellt der Ausschuss zuhanden der Bibliothekskommission einen von der Rechnungskommission zu begutachtenden Voranschlag auf.
+Bibliotheksordnung der Zentralbibliothek Zürich
 
 IV. Anschaffungen
-§ 20. Für die Anschaffungen ist nach folgenden Gesichtspunkten
-vorzugehen:
-Es sind vorzugsweise grössere Werke anzuschaffen, deren Ankauf
-für den Einzelnen zu teuer ist und die für ihr Gebiet von Bedeutung
-sind.
-Es ist hiebei Rücksicht zu nehmen auf die Bestände anderer hiesiger Bibliotheken, unter Umständen auch anderer schweizerischer
-Bibliotheken.
-Turicensia sollen vollständig, Helvetica in nötig erscheinendem
+§ 12. Für die Anschaffungen der Medien ist nach folgenden
+Gesichtspunkten vorzugehen:
+a. Die Zentralbibliothek betreibt eine qualitativ hochstehende, auf
+Kontinuität und Ausgewogenheit zielende Anschaffungspolitik.
+b. Das Schwergewicht liegt dabei bei wissenschaftlicher und für die
+Forschung relevanter Literatur bezüglich der an der Universität
+Zürich gelehrten Fächer.
+c. Die Bedürfnisse der Bevölkerung von Stadt und Kanton Zürich
+sind angemessen zu berücksichtigen.
+d. Turicensia sollen vollständig, Helvetica in nötig erscheinendem
 Umfang gesammelt werden.
-§ 21. Die Anschaffungen stehen, soweit sie nicht in die Befugnis
-der Bibliothekskommission fallen (§ 6 lit. d), der Bibliotheksleitung
-zu.
-§ 22. Von den Anschaffungskrediten steht die eine Hälfte zur unmittelbaren Verfügung der Bibliotheksorgane. Für die andere Hälfte
-werden von den Fakultäten der Universität Vorschläge eingeholt.
 
-1.4.00 - 28
-
-5
-
-432.212
-
-Bibliotheksordnung der Zentralbibliothek
-
-§ 23. Die Anschaffungen aus der ersten Kredithälfte werden von
-der Bibliotheksleitung entweder im Auftrag der Bibliothekskommission oder auf Grund der im allgemeinen Desiderienbuch oder sonstwie
-gemachten Vorschläge oder aus eigenem Ermessen vorgenommen.
-Für die Lehrkörper der höheren Mittelschulen des Kantons und
-der Stadt, soweit die Zentralbibliothek für deren Bedürfnisse aufzukommen hat, werden besondere Desiderienbücher geführt, die ihnen
-mindestens zweimal jährlich zugehen sollen.
-§ 24. Über die Verteilung der anderen Kredithälfte auf die Fakultäten fasst die Bibliothekskommission alle drei Jahre vor der Behandlung des Voranschlages Beschluss auf Grund eines Antrages des Senats der Universität.
-Die Anschaffungen erfolgen auf Grund von besonderen Fakultätsdesiderienbüchern, die den Fakultäten mindestens zweimal jährlich
-zugehen sollen. Die Vorschläge werden von der Bibliotheksleitung
-nach Möglichkeit ausgeführt.
-§ 25. Rekurse gegen die Entscheidungen der Bibliotheksleitung
-über Anschaffungen gehen an die Bibliothekskommission.
-§ 26. Werden der Bibliothek von Vereinen oder anderen juristischen Personen oder von Privaten Subventionen zugewendet für Anschaffungen überhaupt oder aus besonderen Gebieten, so dürfen die
-normalen Anschaffungskredite deswegen nicht vermindert werden.
-§ 27. Die Bibliotheksleitung erstattet der Bibliothekskommission
-halbjährlich Bericht über den Stand der beiden Kredithälften, und
-zwar mit Rücksicht auf deren Verwendung einesteils für Neuerscheinungen, Fortsetzungen, Zeitschriften und Antiquaria, andernteils für
-die Hauptanschaffungsgebiete: 1. Allgemeines, 2. Theologie, 3. Staatswissenschaften, 4. Medizin, 5. Veterinärwissenschaft, 6. Philosophie
-und Pädagogik, 7. Sprachen und Literaturen, 8. Geschichte und Kunstgeschichte, 9. Geographie und Ethnographie, 10. Naturwissenschaften,
-11. Helvetica, 12. Handschriften, 13. Grafische Blätter und ähnliche
-Gegenstände, 14. Münzen und Medaillen.
-
-V. Erhaltung des Gebäudes und der Bestände
-§ 28. Der bauliche Zustand des Bibliotheksgebäudes wird von
-der kantonalen Baudirektion regelmässig kontrolliert. Diese führt die
-nötigen Arbeiten aus nach den Aufträgen der Bibliothekskommission
-und auf Rechnung der Stiftung.
-6
-
-Bibliotheksordnung der Zentralbibliothek
-
-432.212
-
-§ 29. Über das Mobiliar ist ein besonderes Inventar zu führen,
-das alle drei Jahre zu revidieren ist.
-§ 30. Die Bestände sind nach Anordnung der Bibliothekskommission periodischen Revisionen zu unterziehen, über deren Ergebnis
-jeweilen Bericht zu erstatten ist.
-§ 31. Über die Massnahmen gegen Feuersgefahr (inbegriffen
-Versicherung des Gebäudes und der Bestände) ist alle drei Jahre der
-Bibliothekskommission Bericht zu erstatten.
-
-VI. Übergangsbestimmung
-§ 32. Die Bibliothekskommission setzt die Zeitpunkte fest, an
-denen die vorstehende Bibliotheksordnung ganz oder teilweise in
-Kraft treten soll.
+V. Übergangsbestimmungen
+§ 13. Die Bibliothekskommission setzt den Zeitpunkt fest, an dem
+die vorstehende Bibliotheksordnung in Kraft treten2 soll.
 
 1
 
-OS 30, 157 und GS III, 532. Von der Bibliothekskommission erlassen, vom
-Regierungsrat am 4. März 1915, vom Stadtrat Zürich am 7. Juli 1934 genehmigt.
-2 432.21.
-3 432.211.
-4 Heute G über die Wahlen und Abstimmungen vom 4. Dezember 1955 (161).
-5 Heute vier Jahre.
-1.4.00 - 28
+OS 69, 211; Begründung siehe ABl 2013-11-01.
+Inkrafttreten: 1. Juli 2013 (ABl 2014-03-14).
+3 LS 432.21.
+2
 
-7
+4
