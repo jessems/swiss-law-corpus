@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "610.15"
 title: "LOI sur les subventions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/94637/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/94641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18761"
 format: "pdf"
 ---
 
-Adopté le 22.02.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2011 (en vigueur)
+Adopté le 22.02.2005, entrée en vigueur le 01.01.2006 - Etat au 01.07.2013 (en vigueur)
 
 LOI
 sur les subventions
@@ -33,23 +33,24 @@ But et champ d'application
 1
 La présente loi a pour but de définir les règles applicables aux subventions accordées par l'Etat.
 2
-
 La présente loi s'applique à toutes les subventions octroyées directement ou indirectement par l'Etat.
-
 Art. 2
+1
+2
+
+Il n'existe pas de droit à l'octroi de la subvention.
+Les dispositions contraires expresses sont réservées.
+
+Art. 3
+1
 
 Principes
 a) Absence de droit à la subvention
-1
-Il n'existe pas de droit à l'octroi de la subvention.
-2
-
-Les dispositions contraires expresses sont réservées.
 
 b) Principes généraux
-Art. 3
-1
+
 Les subventions doivent notamment répondre aux principes de légalité, d'opportunité et de subsidiarité.
+
 Art. 4
 Principe de la légalité
 1
@@ -74,39 +75,38 @@ Types de subventions
 1
 Les subventions cantonales consistent en des indemnités ou des aides financières.
 2
-
 Les indemnités sont des prestations pécuniaires ou des avantages économiques, accordés à des bénéficiaires externes à
 l'administration cantonale, ayant pour but d'atténuer ou de compenser les charges financières résultant de l'accomplissement
 de tâches publiques déléguées par l'Etat.
 3
-
 Les aides financières sont des prestations pécuniaires ou des avantages économiques accordés à des bénéficiaires externes
 à l'administration cantonale afin d'assurer ou de promouvoir la réalisation de tâches d'intérêt public qu'ils ont décidé
 d'assumer.
+Art. 8
+Exceptions3
+1
+Ne sont pas considérées comme des subventions au sens de la présente loi :
+a. la redistribution de sommes versées par d'autres collectivités publiques, lorsque leurs conditions d'octroi sont régies
+par un droit supérieur ;
+b. les participations de l'Etat aux personnes morales ;
+c. les contributions pécuniaires ou avantages économiques accordés à des bénéficiaires externes à l'Etat qui
+n'impliquent pas l'accomplissement d'une tâche d'intérêt public par ceux-ci (aides individuelles) ;
 
 610.15
 
 L. subventions
 
-Art. 8
-Exceptions
-1
-Ne sont pas considérées comme des subventions au sens de la présente loi :
-a. la redistribution de sommes versées par d'autres collectivités publiques, lorsque leurs conditions d'octroi sont
-régies par un droit supérieur;
-b. les participations de l'Etat aux personnes morales;
-c. les contributions pécuniaires ou avantages économiques accordés à des bénéficiaires externes à l'Etat qui
-n'impliquent pas l'accomplissement d'une tâche d'intérêt public par ceux-ci (aides individuelles);
-d. les prix ou récompenses attribués à des projets ou à des oeuvres lors de concours;
-e. les exonérations fiscales;
-f. les parties d'impôts, taxes, amendes revenant aux communes;
-g. les montants versés dans le cadre de péréquation financière intercantonale ou intracantonale.
+d. les prix ou récompenses attribués à des projets ou à des oeuvres lors de concours ;
+e. les exonérations fiscales ;
+f. les parties d'impôts, taxes, amendes revenant aux communes ;
+g. les montants versés dans le cadre de péréquation financière intercantonale ou intracantonale ;
+h. les exonérations accordées en application de la loi sur la facturation des prestations matérielles fournies par les
+services de l'Etat lors de manifestations.
 Art. 9
 Inventaire
 1
 Les subventions sont répertoriées dans un inventaire.
 2
-
 Le Conseil d'Etat définit les règles applicables à la tenue de cet inventaire.
 
 Chapitre II
@@ -142,11 +142,9 @@ Les subventions peuvent être accordées sous forme de prestations pécuniaires,
 conditions préférentielles, de cautionnements ou autres garanties.
 
 Chapitre III
-
-Dispositions directement applicables aux subventions
-
 SECTION I
 
+Dispositions directement applicables aux subventions
 OCTROI
 
 Art. 13
@@ -154,19 +152,15 @@ Forme juridique
 1
 Une subvention peut être octroyée ou révoquée par une décision ou par une convention.
 2
-
 Toutefois, lorsque l'autorité compétente jouit d'une grande marge d'appréciation, ou qu'il y a lieu d'exclure que le
 bénéficiaire renonce unilatéralement à l'accomplissement de sa tâche, les subventions peuvent faire l'objet d'un contrat de
 droit public. Les conventions sont conclues par écrit et contiennent des clauses de résiliation. Le Conseil d'Etat en fixe les
 éléments essentiels dans le règlement A.
 3
-
 Sous réserve de la bonne foi, les modifications législatives ultérieures à la signature de la convention priment lesdites
 conventions. Les dispositions légales contraires sont réservées.
 4
-
 Demeurent en outre expressément réservées les modifications ou abrogations résultant de l'application de l'article 33.
-
 Art. 14
 Coûts pris en compte
 1
@@ -176,32 +170,28 @@ Art. 15
 Durée
 1
 Les subventions sont octroyées pour une durée limitée qui ne peut excéder cinq ans.
-
-Gestion financière en général
 2
-
-610.15
-
 Une subvention peut être octroyée pour une durée excédant cinq ans :
 a. si une disposition légale le prévoit expressément;
-b. si la tâche subventionnée nécessite de la part du bénéficiaire l'engagement de dépenses pendant une durée
-excédant cinq ans.
+b. si la tâche subventionnée nécessite de la part du bénéficiaire l'engagement de dépenses pendant une durée excédant
+cinq ans.
+
+Gestion financière en général
+
+610.15
 
 3
 
 Les subventions peuvent être renouvelées moyennant un réexamen selon les principes et conditions fixés dans la présente
 loi.
 4
-
 L'article 33 demeure en outre expressément réservé.
-
 Art. 16
 Subventions multiples
 1
 Au cas où un bénéficiaire touche plusieurs subventions pour une même prestation, les autorités concernées désignent celle
 qui a compétence pour assurer la coordination de la procédure et du suivi et du contrôle.
 2
-
 A défaut d'entente, l'autorité qui accorde la subvention la plus élevée est compétente pour assurer la coordination de la
 procédure et du suivi et du contrôle.
 Art. 17
@@ -209,7 +199,6 @@ Charges et conditions
 1
 L'autorité compétente peut impartir au bénéficiaire des charges et des conditions.
 2
-
 L'autorité compétente peut obliger le bénéficiaire à faire réviser ses comptes par un organe de révision. Le Conseil d'Etat
 détermine les conditions d'un tel contrôle, ainsi que les qualifications de l'organe de révision.
 Art. 18
@@ -218,22 +207,18 @@ Forme de la demande
 La demande de subvention doit être formulée par écrit et accompagnée de tous les documents utiles ou requis par
 l'autorité compétente.
 2
-
 Elle doit être dûment motivée par le requérant, qui doit démontrer que les principes et conditions de la présente loi sont
 respectés.
 3
-
 Le requérant doit en tous les cas joindre à la demande les documents suivants :
 a. ses comptes et ses budgets;
 b. un document énumérant toutes les subventions, aides et crédits obtenus.
-
 Art. 19
 Obligation de renseigner et de collaborer
 1
 L'autorité compétente est autorisée à consulter les dossiers et à accéder aux locaux ou aux établissements que le
 bénéficiaire utilise pour la réalisation de la tâche concernée par les subventions.
 2
-
 L'obligation de renseigner et de collaborer subsiste pendant toute la durée de la subvention et subsiste jusqu'à la fin du
 délai de prescription de l'article 34.
 Art. 20
@@ -248,16 +233,13 @@ Garanties de la part du bénéficiaire
 Le requérant doit démontrer qu'il tire pleinement parti de ses propres ressources, ainsi que des autres subventions et aides
 déjà accordées.
 2
-
 Sauf exception prévue par la loi, il doit démontrer être le bénéficiaire direct de la subvention.
-
 Art. 22
 Modifications
 1
 Le bénéficiaire ne peut procéder à d'importantes modifications des objets ou tâches pour lesquels il a obtenu des
 subventions sans l'accord préalable de l'autorité compétente.
 2
-
 Les biens acquis grâce aux subventions ne peuvent pas être engagés par le bénéficiaire en vue de garantir le financement
 d'autres activités sans l'accord préalable de l'autorité compétente.
 
@@ -271,34 +253,27 @@ Subventions à l'exploitation
 Les subventions à l'exploitation sont notamment octroyées par la prise en charge des frais financiers, de forfait ou de
 couverture du déficit.
 2
-
 Les subventions à l'exploitation se basent sur les états et prévisions financiers du bénéficiaire.
-
 3
-
 Les charges d'exploitation antérieures à la demande de subvention, ou engagées lors du dépôt de cette dernière, ne
 peuvent donner droit à une subvention.
 4
-
 Les règles applicables aux marchés publics doivent être respectées.
-
-610.15
-
-L. subventions
-
 Art. 24
 Règles particulières à l'investissement
 1
 Les subventions à l'investissement sont octroyées par un forfait ou, exceptionnellement, un pourcentage.
 2
-
 Lorsque les subventions sont allouées au moyen d'un pourcentage, le montant maximum des coûts à prendre en
 considération doit être défini à l'avance.
 3
-
 Les travaux ou acquisitions antérieurs à la demande de subvention, ou en cours lors du dépôt de cette dernière, ne peuvent
 donner droit à une subvention.
+
+610.15
 4
+
+L. subventions
 
 Les règles applicables aux marchés publics doivent être respectées.
 
@@ -307,15 +282,12 @@ Versement
 1
 Les subventions ne peuvent être versées au bénéficiaire que lorsque les dépenses sont imminentes.
 2
-
 En principe, la somme des acomptes versés n'excède pas 80 pour cent du montant total de la subvention.
-
 Art. 26
 Indexation
 1
 Sauf disposition légale expresse, les subventions ne sont pas indexées.
 2
-
 Sauf disposition contractuelle expresse contraire, il n'est servi aucun intérêt moratoire sur le versement des subventions.
 
 SECTION III
@@ -328,13 +300,10 @@ Par l'autorité compétente
 L'autorité compétente s'assure que les subventions accordées sont utilisées de manière conforme à l'affectation prévue et
 que les conditions et les charges auxquelles elles sont soumises sont respectées par le bénéficiaire.
 2
-
 L'autorité compétente met en place une procédure de suivi et de contrôle des subventions sous l'angle de leur adéquation
 aux principes définis par la loi.
 3
-
 Le système et la procédure de suivi et de contrôle sont documentés.
-
 Art. 28
 Par le Conseil d'Etat
 1
@@ -342,11 +311,8 @@ Les subventions sont examinées périodiquement, tous les cinq ans au moins, sou
 économie et efficacité. Cet examen porte également sur l'adéquation entre les dispositions légales régissant les subventions,
 ainsi que sur les décisions ou les conventions d'octroi des subventions, et les principes fixés par la présente loi.
 2
-
 Le Conseil d'Etat fixe les modalités d'application de cette disposition.
-
 3
-
 Il prend les mesures qui relèvent de sa compétence et, le cas échéant, propose au Grand Conseil l'adaptation ou la
 suppression des subventions qui ne répondent pas aux exigences énoncées à l'alinéa 1.
 
@@ -361,16 +327,13 @@ L'autorité supprime ou réduit la subvention ou en exige la restitution totale 
 a. lorsque le bénéficiaire n'utilise pas la subvention de manière conforme à l'affectation prévue,
 b. lorsque le bénéficiaire n'accomplit pas ou accomplit incorrectement la tâche subventionnée,
 c. lorsque les conditions ou charges auxquelles la subvention est subordonnée ne sont pas respectées ou
-d. lorsque les subventions ont été accordées indûment, que ce soit sur la base de déclarations inexactes ou
-incomplètes ou en violation du droit.
+d. lorsque les subventions ont été accordées indûment, que ce soit sur la base de déclarations inexactes ou incomplètes
+ou en violation du droit.
 2
-
 En cas de faute du bénéficiaire ou lorsque d'autres circonstances le justifient, un intérêt peut être requis à ce dernier, dont
 le taux est fixé par le Conseil d'Etat.
 3
-
 La réduction des subventions prévue à l'article 33 est expressément réservée.
-
 Art. 30
 Désaffectation et aliénation 2
 1
@@ -379,34 +342,29 @@ l'autorité compétente exige la restitution totale ou partielle des subventions
 de la durée pendant laquelle le bénéficiaire a effectivement utilisé le bien conformément à l'affectation prévue et, d'autre
 part, de la durée qui avait été fixée lors de l'octroi de la subvention.
 2
-3
-
 Le bénéficiaire informe sans tarder et par écrit l'autorité compétente de toute désaffectation ou aliénation.
-
+3
 La créance en restitution est garantie par une hypothèque légale privilégiée, conformément code de droit privé judiciaire
 vaudois A.
-
-Gestion financière en général
-
-610.15
-
 Art. 31
 Renonciation à la restitution
 1
 L'autorité compétente peut renoncer totalement ou partiellement au remboursement de la subvention lorsque :
-a. le bénéficiaire a pris, sur la base de la décision d'octroi de la subvention, des mesures importantes qui ne
-peuvent être annulées sans entraîner des pertes financières difficiles à supporter,
-b. il était difficile au bénéficiaire de déceler la violation du droit sur lequel la demande de subvention se fondait
-ou
+a. le bénéficiaire a pris, sur la base de la décision d'octroi de la subvention, des mesures importantes qui ne peuvent
+être annulées sans entraîner des pertes financières difficiles à supporter,
+b. il était difficile au bénéficiaire de déceler la violation du droit sur lequel la demande de subvention se fondait ou
 c. la constatation inexacte ou incomplète des faits ne lui est pas imputable.
 2
-
 Dans le cas où le repreneur des biens mobiliers ou immobiliers remplit les conditions d'octroi de la subvention et qu'il est
 en mesure d'assumer toutes les obligations du bénéficiaire précédent, l'autorité compétente peut renoncer au remboursement
 de la subvention. L'autorisation préalable de l'autorité compétente doit cependant être recueillie par le bénéficiaire avant
 l'aliénation des biens.
 
+Gestion financière en général
+
 SECTION V
+
+610.15
 
 GESTION DES SUBVENTIONS
 
@@ -420,15 +378,10 @@ Réduction de subventions
 Pour réaliser l'assainissement financier de l'Etat, le Grand Conseil peut, par voie de décret, réduire de manière linéaire et
 temporaire des subventions.
 2
-
 Le décret désigne les catégories des subventions touchées par la réduction, et arrête l'importance de cette réduction.
-
 3
-
 La durée du décret est de deux ans; il peut être renouvelé.
-
 4
-
 Si la réduction décidée ne permet plus au bénéficiaire d'exécuter la tâche visée par une subvention octroyée par décision,
 cette dernière est révoquée par l'autorité compétente. Si la subvention a été accordée par convention, cette dernière peut être
 résiliée par l'une ou l'autre des parties. Dans un cas comme dans l'autre, l'Etat et l'entité subventionnée négocient en vue
@@ -443,11 +396,9 @@ Prescription
 1
 Les créances afférentes aux subventions se prescrivent par cinq ans à compter de leur naissance.
 2
-
 Le droit au remboursement des subventions se prescrit par un an à compter du jour où l'autorité compétente a eu
 connaissance des motifs du remboursement, mais au plus tard dix ans après sa naissance.
 3
-
 Si le droit découle d'un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, ce dernier est
 applicable.
 Art. 35
@@ -456,15 +407,10 @@ Dispositions pénales
 Celui qui, intentionnellement ou par négligence grave, donne des indications inexactes ou incomplètes, ou tait des faits, en
 vue d'obtenir des subventions, ou pour les conserver, sera puni d'une amende jusqu'à 100'000 francs.
 2
-
 Si l'auteur du délit agit à son profit, l'amende s'élèvera à 500'000 francs au plus.
-
 3
-
 L'amende vient en sus du remboursement des subventions.
-
 4
-
 L'instigation et la complicité sont punissables.
 
 Chapitre V
@@ -477,11 +423,9 @@ Dispositions transitoires 1
 Dès son entrée en vigueur, la présente loi est applicable à toutes les demandes de subventions, y compris celles qui sont
 déjà en cours et n'ont pas encore fait l'objet d'une décision ou d'une convention.
 2
-
 Les dispositions légales régissant les subventions seront adaptées à la présente loi dans les 5 ans qui suivent son entrée en
 vigueur.
 3
-
 A l'expiration d'un délai de cinq ans après l'entrée en vigueur de la présente loi, les subventions qui ne reposent pas sur
 une base légale conforme à la présente loi ne pourront plus être octroyées.
 Art. 37
@@ -491,12 +435,12 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigeur : 01.01.2006
 
+en vigueur
+Etat au 01.07.2013
+
 Tableau des modifications ( LSubv )
 
 610.15
-
-en vigueur
-Etat au 01.01.2011
 
 Loi sur les subventions (LSubv)
 du 22.02.2005
@@ -521,6 +465,7 @@ EMPL :
 610.15-01
 
 modif. en
+bloc le 09.03.2010
 
 (RA/FAO 23.03.2010)
 
@@ -529,9 +474,8 @@ ev le 01.06.2010
 (RA/FAO 27.12.2005)
 
 (RA/FAO 14/18.05.2010)
-
-bloc le 09.03.2010
 Actes liés
+
 Art.
 36
 
@@ -543,6 +487,7 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 16.12.2009
 
 Etat
 Modification
@@ -554,9 +499,8 @@ historique
 ev le 01.01.2011
 
 (RA/FAO 27.04.2010)
-
-bloc le 16.12.2009
 Actes liés
+
 Art.
 30
 
@@ -567,6 +511,41 @@ En vigueur le
 
 Etat
 Modification
+
+610.15-03
+
+modif. en
+bloc le 19.03.2013
+
+(RA/FAO 05.04.2013)
+
+EMPL :
+Législature 2012-2017,
+TOME 4 Conseil d'Etat.341
+
+1er débat :
+TOME 4 Grand Conseil.215
+
+2ème débat :
+TOME 4 Grand Conseil.295
+
+Art.
+8
+
+En vigueur le
+
+Etat
+Introduction
+
+Alinéa(s)
+1h
+
+historique
+
+ev le 01.07.2013
+
+(RA/FAO 04.06.2013)
+Actes liés
 
 historique
 
@@ -580,6 +559,7 @@ lien vers acte en vigueur
 
 Loi sur les subventions (LSubv)
 du 22.02.2005
+
 Art. 13 lien vers article
 Comm. A : Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( RSV 610.15.1)
 
