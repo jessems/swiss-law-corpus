@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Legge del 26 giugno 1998 sull'asilo (LAsi)"
 short: "LAsi"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sull’asilo
 142.31
 
 (LAsi)
-del 26 giugno 1998 (Stato 1° gennaio 2013)
+del 26 giugno 1998 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 121 capoverso 1 della Costituzione federale1;2
@@ -971,9 +971,7 @@ all’esecuzione imminente di un’espulsione o di un allontanamento.
 2 Tale scopo è presunto se l’inoltro della domanda precede o segue di poco un arre-
 
 sto, un procedimento penale, l’esecuzione di una pena o l’emanazione di una decisione di allontanamento.
-3 Il capoverso 1 non è applicabile se:
 
-a.
 55
 56
 57
@@ -981,7 +979,6 @@ a.
 
 14
 
-l’inoltro della domanda non era possibile o non poteva ragionevolmente essere preteso prima; o
 Abrogata dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745
 2007 5573; FF 2002 6087).
 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
@@ -994,6 +991,12 @@ FF 2002 6087).
 142.31
 
 Legge sull’asilo
+
+3 Il capoverso 1 non è applicabile se:
+
+a.
+
+l’inoltro della domanda non era possibile o non poteva ragionevolmente essere preteso prima; o
 
 b.
 
@@ -1055,9 +1058,6 @@ Stralcio e non entrata nel merito dopo la ripresa della procedura
 1 La procedura d’asilo è ripresa se una persona la cui domanda d’asilo è stata stral-
 
 ciata presenta una nuova domanda d’asilo.
-2 Si entra nel merito della nuova domanda d’asilo di cui al capoverso 1 soltanto se vi
-
-siano indizi propri a motivare la qualità di rifugiato o determinanti per la concessione della protezione provvisoria.
 
 59
 60
@@ -1078,6 +1078,9 @@ Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 20
 
 Cittadinanza. Domicilio. Dimora
 
+2 Si entra nel merito della nuova domanda d’asilo di cui al capoverso 1 soltanto se vi
+
+siano indizi propri a motivare la qualità di rifugiato o determinanti per la concessione della protezione provvisoria.
 Art. 35
 
 Non entrata nel merito dopo la revoca della protezione provvisoria
@@ -1123,7 +1126,6 @@ sere presa di norma entro tre mesi dal deposito della domanda.
 4 Se il richiedente è incarcerato in vista d’estradizione, l’Ufficio federale decide con
 
 particolare celerità.66
-
 62
 63
 
@@ -1444,25 +1446,21 @@ Art. 51
 
 Asilo accordato a famiglie
 
-1 I coniugi o i partner registrati di rifugiati e i loro figli minorenni sono riconosciuti
+1 I coniugi di rifugiati e i loro figli minorenni sono riconosciuti come rifugiati e
 
-come rifugiati e ottengono l’asilo sempreché non vi si oppongano circostanze particolari.88
+ottengono l’asilo, sempre che non vi si oppongano circostanze particolari.88
+1bis Se nell’ambito della procedura d’asilo rileva indizi di una causa di nullità conformemente all’articolo 105 numero 5 o 6 del Codice civile89 (CC), l’Ufficio federale ne informa l’autorità competente secondo l’articolo 106 CC. La procedura è
+sospesa fino alla decisione di quest’autorità. Se l’autorità promuove un’azione, la
+procedura è sospesa sino al passaggio in giudicato della relativa sentenza.90
 2 Altri parenti prossimi di rifugiati che vivono in Svizzera possono essere inclusi
 
 nell’asilo accordato alle famiglie, se motivi particolari perorano il ricongiungimento
 familiare.
-3 I figli nati in Svizzera da genitori rifugiati sono anch’essi riconosciuti come rifugiati sempreché non vi si oppongano circostanze particolari.89
+3 I figli nati in Svizzera da genitori rifugiati sono anch’essi riconosciuti come rifugiati sempreché non vi si oppongano circostanze particolari.91
 4 Se gli aventi diritto di cui ai capoversi 1 e 2 sono stati separati in seguito alla fuga e
 
 si trovano all’estero, occorre autorizzarne, su domanda, l’entrata in Svizzera.
-5 …90
-
-Art. 52
-
-Ammissione in un Paese terzo
-
-1 …91
-2 ...92
+5 …92
 
 88
 89
@@ -1470,24 +1468,29 @@ Ammissione in un Paese terzo
 91
 92
 
-Nuovo testo giusta il n. 3 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 sulle misure contro i matrimoni
+forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+RS 210
+Introdotto dal n. I 2 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
+vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 (RU 2006 4745 2007 5573; FF 2002 6087).
 Abrogato dal n. I della LF del 16 dic. 2005, con effetto dal 1° gen. 2007 (RU 2006 4745;
 FF 2002 6087).
-Abrogato dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-Abrogato dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), con
-effetto dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6503).
-Vedi anche la disp. trans. di detta mod. alla fine del testo.
 
 21
 
 142.31
-Art. 53
+Art. 52
 
 Cittadinanza. Domicilio. Dimora
+
+Ammissione in un Paese terzo
+
+1 …93
+2 ...94
+
+Art. 53
 
 Indegnità
 
@@ -1529,6 +1532,22 @@ Decisione
 1 L’asilo è accordato a gruppi importanti di rifugiati con una decisione del Consiglio
 
 federale. Qualora si tratti di piccoli gruppi, la decisione spetta al Dipartimento.
+
+93
+94
+
+22
+
+Abrogato dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+Abrogato dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), con
+effetto dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6503).
+Vedi anche la disp. trans. di detta mod. alla fine del testo.
+
+142.31
+
+Legge sull’asilo
+
 2 L’Ufficio federale designa i rifugiati che fanno parte di un tale gruppo.
 
 Art. 57
@@ -1542,12 +1561,6 @@ della loro prima integrazione, la Confederazione può assegnare a
 gruppi di rifugiati un alloggio temporaneo, in particolare collocandoli in un centro di
 prima integrazione.
 
-22
-
-142.31
-
-Legge sull’asilo
-
 Sezione 3: Statuto dei rifugiati
 Art. 58
 
@@ -1555,12 +1568,12 @@ Principio
 
 Lo statuto dei rifugiati in Svizzera è retto dalla legislazione sugli stranieri, in quanto
 non siano applicabili disposizioni particolari, segnatamente quelle della presente
-legge o della convenzione del 28 luglio 195193 sullo statuto dei rifugiati.
+legge o della convenzione del 28 luglio 195195 sullo statuto dei rifugiati.
 Art. 59
 
 Effetti
 
-Le persone cui la Svizzera ha accordato asilo o che sono state ammesse provvisoriamente come rifugiati sono, riguardo a tutte le autorità federali e cantonali, considerate rifugiati ai sensi della presente legge e della convenzione del 28 luglio 195194
+Le persone cui la Svizzera ha accordato asilo o che sono state ammesse provvisoriamente come rifugiati sono, riguardo a tutte le autorità federali e cantonali, considerate rifugiati ai sensi della presente legge e della convenzione del 28 luglio 195196
 sullo statuto dei rifugiati.
 Art. 60
 
@@ -1572,33 +1585,22 @@ dimora nel Cantone in cui risiedono legalmente.
 2 Le persone cui la Svizzera ha accordato asilo e che vi risiedono legalmente da
 
 almeno cinque anni hanno diritto al permesso di domicilio purché:
+
+95
+96
+97
+98
+
 a.
 
 non siano state condannate in Svizzera o all’estero a una pena detentiva di
 lunga durata o nei loro confronti non sia stata ordinata una misura penale ai
-sensi degli articoli 61 o 64 del Codice penale95; o
+sensi degli articoli 61 o 64 del Codice penale97; o
 
 b.
 
 non abbiano violato in modo rilevante o ripetutamente o non espongano a
-pericolo la sicurezza e l’ordine pubblici in Svizzera o all’estero o non costituiscano una minaccia per la sicurezza interna o esterna della Svizzera.96
-
-Art. 61
-
-Attività lucrativa
-
-Le persone a cui la Svizzera ha accordato asilo o che sono state ammesse provvisoriamente come rifugiati sono autorizzate a esercitare un’attività lucrativa e a cambiare posto o professione.
-Art. 62
-
-Esami per le professioni mediche
-
-Le persone a cui la Svizzera ha accordato asilo sono ammesse agli esami federali per
-le professioni mediche; il Dipartimento federale dell’interno determina le condizioni.
-
-93
-94
-95
-96
+pericolo la sicurezza e l’ordine pubblici in Svizzera o all’estero o non costituiscano una minaccia per la sicurezza interna o esterna della Svizzera.98
 
 RS 0.142.30
 RS 0.142.30
@@ -1609,8 +1611,19 @@ Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 23
 
 142.31
+Art. 61
 
 Cittadinanza. Domicilio. Dimora
+
+Attività lucrativa
+
+Le persone a cui la Svizzera ha accordato asilo o che sono state ammesse provvisoriamente come rifugiati sono autorizzate a esercitare un’attività lucrativa e a cambiare posto o professione.
+Art. 62
+
+Esami per le professioni mediche
+
+Le persone a cui la Svizzera ha accordato asilo sono ammesse agli esami federali per
+le professioni mediche; il Dipartimento federale dell’interno determina le condizioni.
 
 Sezione 4: Fine dell’asilo
 Art. 63
@@ -1625,7 +1638,7 @@ se lo straniero ha ottenuto l’asilo o gli è stata riconosciuta la qualità di
 
 b.
 
-per i motivi menzionati nell’articolo 1 sezione C numeri 1–6 della convenzione del 28 luglio 195197 sullo statuto dei rifugiati.
+per i motivi menzionati nell’articolo 1 sezione C numeri 1–6 della convenzione del 28 luglio 195199 sullo statuto dei rifugiati.
 
 2 L’Ufficio federale revoca l’asilo al rifugiato che ha attentato alla sicurezza interna
 
@@ -1633,9 +1646,9 @@ o esterna della Svizzera, la compromette o ha commesso reati particolarmente rip
 3 La revoca dell’asilo o del riconoscimento della qualità di rifugiato è efficace rispet-
 
 to a tutte le autorità federali e cantonali.
-4 La revoca dell’asilo o del riconoscimento della qualità di rifugiato non si estende al
+4 La revoca dell’asilo o del riconoscimento della qualità di rifugiato non si estende
 
-coniuge o al partner registrato né ai figli.98
+né al coniuge né ai figli.100
 Art. 64
 
 Termine dell’asilo
@@ -1660,12 +1673,25 @@ d.
 è stata eseguita l’espulsione amministrativa o giudiziaria.
 
 2 In circostanze speciali l’Ufficio federale può prorogare il termine previsto nel
-
 capoverso 1 lettera a.
+
+99
+100
+
+24
+
+RS 0.142.30
+Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 sulle misure contro i matrimoni
+forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+
+142.31
+
+Legge sull’asilo
+
 3 Lo statuto di rifugiato e l’asilo hanno termine se lo straniero acquista la cittadinan-
 
 za svizzera conformemente all’articolo 1 sezione C numero 3 della convenzione del
-28 luglio 195199 sullo statuto dei rifugiati.100
+28 luglio 1951101 sullo statuto dei rifugiati.102
 Art. 65
 
 Espulsione
@@ -1673,23 +1699,6 @@ Espulsione
 I rifugiati possono essere espulsi soltanto se compromettono la sicurezza interna o
 esterna della Svizzera oppure hanno violato in modo grave l’ordine pubblico. È fatto
 salvo l’articolo 5.
-
-97
-98
-
-RS 0.142.30
-Nuovo testo giusta il n. 3 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-99
-RS 0.142.30
-100 Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-
-24
-
-142.31
-
-Legge sull’asilo
 
 Capitolo 4:
 Protezione provvisoria e statuto delle persone bisognose di protezione
@@ -1730,7 +1739,20 @@ Tiene conto del principio dell’unità della famiglia.
 decisione relativa alla concessione della protezione provvisoria può essere
 impugnata soltanto per violazione del principio dell’unità della famiglia.
 
-3 ... 101
+101
+102
+
+RS 0.142.30
+Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+
+25
+
+142.31
+
+Cittadinanza. Domicilio. Dimora
+
+3 ... 103
 
 Art. 69
 
@@ -1744,19 +1766,6 @@ persone bisognose di protezione che si trovano alla frontiera o in Svizzera.
 
 l’Ufficio federale determina, esperito l’interrogatorio presso il centro di registrazione
 conformemente all’articolo 26, chi appartiene a un gruppo di persone bisognose di
-
-101
-
-Abrogato dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), con
-effetto dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6503).
-Vedi anche la disp. trans. di detta mod. alla fine del testo.
-
-25
-
-142.31
-
-Cittadinanza. Domicilio. Dimora
-
 protezione e chi può beneficiare della protezione provvisoria in Svizzera. La concessione della protezione provvisoria non può essere impugnata.
 3 Se è accordata la protezione provvisoria, la procedura d’esame di un’eventuale
 
@@ -1778,9 +1787,9 @@ Art. 71
 
 Concessione della protezione provvisoria alle famiglie
 
-1 La protezione provvisoria è accordata anche ai coniugi o ai partner registrati delle
+1 La protezione provvisoria è accordata anche ai coniugi delle persone bisognose di
 
-persone bisognose di protezione e ai figli minorenni se:102
+protezione e ai figli minorenni se:104
 a.
 
 chiedono insieme la protezione e non vi sono motivi d’esclusione ai sensi
@@ -1791,6 +1800,28 @@ b.
 la famiglia è stata separata da avvenimenti ai sensi dell’articolo 4 e intende
 riunirsi in Svizzera, sempre che non si oppongano circostanze particolari.
 
+1bis Se nell’ambito della procedura per la concessione della protezione provvisoria
+rileva indizi di una causa di nullità conformemente all’articolo 105 numero 5 o 6
+CC105, l’Ufficio federale ne informa l’autorità competente secondo l’articolo 106
+CC. La domanda di ricongiungimento familiare è sospesa fino alla decisione di
+
+103
+
+Abrogato dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), con
+effetto dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6503).
+Vedi anche la disp. trans. di detta mod. alla fine del testo.
+104 Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 sulle misure contro i matrimoni
+forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+105 RS 210
+
+26
+
+142.31
+
+Legge sull’asilo
+
+quest’autorità. Se l’autorità promuove un’azione, la domanda è sospesa sino al
+passaggio in giudicato della relativa sentenza.106
 2 La protezione provvisoria è accordata anche ai figli nati in Svizzera.
 3 Deve essere autorizzata l’entrata in Svizzera degli aventi diritto che si trovano
 all’estero.
@@ -1809,17 +1840,6 @@ Motivi d’esclusione
 
 La protezione provvisoria non è accordata se la persona bisognosa di protezione
 adempie la fattispecie dell’articolo 53 o ha attentato all’ordine o alla sicurezza pubblici oppure li compromette gravemente.
-
-102
-
-26
-
-Nuovo testo giusta il n. 3 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-
-142.31
-
-Legge sull’asilo
 
 Sezione 3: Statuto
 Art. 74
@@ -1844,11 +1864,25 @@ Autorizzazione d’esercitare un’attività lucrativa
 
 protezione non hanno diritto d’esercitare un’attività lucrativa. Trascorso tale termine
 sono applicabili le condizioni di ammissione per l’esercizio di un’attività lucrativa
-previste dalla LStr103.104
+previste dalla LStr107.108
 2 Il
 
 Consiglio federale può stabilire condizioni più favorevoli per l’esercizio di
 un’attività lucrativa.
+
+106
+
+Introdotto dal n. I 2 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
+vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+107 RS 142.20
+108 Nuovo testo del per. giusta il n. II 1 dell’all. alla LF del 16 dic. 2005 sugli stranieri,
+in vigore dal 1° gen. 2008 (RU 2007 5437 2008 5405; FF 2002 3327).
+
+27
+
+142.31
+
+Cittadinanza. Domicilio. Dimora
 
 3 Le autorizzazioni preesistenti sono mantenute.
 4 Le persone bisognose di protezione, autorizzate a esercitare un’attività lucrativa
@@ -1871,23 +1905,10 @@ sione giusta il capoverso 1.
 
 cede a un’audizione in applicazione degli articoli 29 e 30. Se non risultano indizi di
 persecuzione, l’Ufficio federale decide secondo l’articolo 35.
-103
-104
-
-RS 142.20
-Nuovo testo del per. giusta il n. II 1 dell’all. alla LF del 16 dic. 2005 sugli stranieri,
-in vigore dal 1° gen. 2008 (RU 2007 5437 2008 5405; FF 2002 3327).
-
-27
-
-142.31
-
-Cittadinanza. Domicilio. Dimora
-
 4 L’Ufficio federale dispone l’allontanamento delle persone toccate dalla decisione
 
 che, avendo il diritto di essere sentite, non si esprimono. Per l’esecuzione dell’allontanamento sono applicabili per analogia gli articoli 10 capoverso 4 e 46–48 della
-presente legge nonché l’articolo 71 LStr105.106
+presente legge nonché l’articolo 71 LStr109.110
 Art. 77
 
 Ritorno
@@ -1898,6 +1919,11 @@ Art. 78
 Revoca
 
 1 L’Ufficio federale può revocare la protezione provvisoria se:
+
+109
+110
+
+28
 
 a.
 
@@ -1916,46 +1942,42 @@ d.
 
 la persona protetta è titolare di un’autorizzazione di soggiorno regolare, rilasciata da uno Stato terzo nel quale può ritornare.
 
-2 La protezione provvisoria non è revocata se la persona protetta si reca nel suo Stato
-
-d’origine o di provenienza con l’accordo delle autorità competenti.
-3 La revoca della protezione provvisoria non si estende né al coniuge o al partner
-
-registrato né ai figli, salvo se emerga che non siano bisognosi di protezione.107
-4 Prima di revocare la protezione provvisoria, si procede a un’audizione secondo gli
-
-articoli 29 e 30.
-Art. 79108
-
-Termine della protezione provvisoria
-
-La protezione provvisoria ha termine se la persona protetta trasferisce il centro della
-sua vita in un altro Paese, se rinuncia alla protezione provvisoria o se ha ottenuto un
-permesso di domicilio sulla base della LStr109.
-
-105
-106
-
 RS 142.20
 Nuovo testo giusta il n. II 1 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
 1° gen. 2008 (RU 2007 5437 2008 5405; FF 2002 3327).
-107 Nuovo testo giusta il n. 3 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-108 Nuovo testo giusta il n. II 1 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
-1° gen. 2008 (RU 2007 5437 2008 5405; FF 2002 3327).
-109 RS 142.20
-
-28
 
 142.31
 
 Legge sull’asilo
 
-Capitolo 5: Aiuto sociale e soccorso d’emergenza110
+2 La protezione provvisoria non è revocata se la persona protetta si reca nel suo Stato
+
+d’origine o di provenienza con l’accordo delle autorità competenti.
+3 La revoca della protezione provvisoria non si estende né al coniuge né ai figli,
+
+salvo se emerga che non siano bisognosi di protezione.111
+4 Prima di revocare la protezione provvisoria, si procede a un’audizione secondo gli
+
+articoli 29 e 30.
+Art. 79112
+
+Termine della protezione provvisoria
+
+La protezione provvisoria ha termine se la persona protetta trasferisce il centro della
+sua vita in un altro Paese, se rinuncia alla protezione provvisoria o se ha ottenuto un
+permesso di domicilio sulla base della LStr113.
+Art. 79a114
+
+Unione domestica registrata
+
+Le disposizioni dei capitoli 3 e 4 concernenti i coniugi si applicano per analogia in
+caso di unione domestica registrata di coppie omosessuali.
+
+Capitolo 5: Aiuto sociale e soccorso d’emergenza115
 Sezione 1:
 Concessione di prestazioni di aiuto sociale, di soccorso d’emergenza
-e di assegni per figli111
-Art. 80112
+e di assegni per figli116
+Art. 80117
 
 Competenza
 
@@ -1968,15 +1990,43 @@ Cantoni possono affidare tutti o parte di questi compiti a terzi, segnatamente a
 istituzioni di soccorso autorizzate secondo l’articolo 30 capoverso 2.
 2 Fintanto che tali persone si trovano in un centro di registrazione o in un centro di
 
-prima integrazione per gruppi di rifugiati, l’aiuto sociale è garantito dalla Confederazione. Quest’ultima può delegare a terzi l’adempimento di tutto o parte del compito.
-Art. 81113
+prima integrazione per gruppi di rifugiati, l’aiuto sociale è garantito dalla Confe111
+112
+113
+114
+115
+116
+117
+
+Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 sulle misure contro i matrimoni
+forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+Nuovo testo giusta il n. II 1 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
+1° gen. 2008 (RU 2007 5437 2008 5405; FF 2002 3327).
+RS 142.20
+Introdotto dal n. I 2 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
+vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+
+29
+
+142.31
+
+Cittadinanza. Domicilio. Dimora
+
+derazione. Quest’ultima può delegare a terzi l’adempimento di tutto o parte del compito.
+Art. 81118
 
 Diritto all’aiuto sociale o al soccorso d’emergenza
 
 Le persone che soggiornano in Svizzera in virtù della presente legge e non sono in
 grado di provvedere al proprio mantenimento ricevono le necessarie prestazioni
 d’aiuto sociale, sempreché nessun terzo sia tenuto a soccorrerle in virtù di un obbligo legale o contrattuale, nonché, su richiesta, un soccorso d’emergenza.
-Art. 82114
+Art. 82119
 
 Prestazioni d’aiuto sociale e soccorso d’emergenza
 
@@ -1993,30 +2043,6 @@ straordinaria di ricorso, i richiedenti l’asilo respinti ricevono, su richiest
 3 Il sostegno ai richiedenti l’asilo e alle persone bisognose di protezione non titolari
 di un permesso di dimora deve consistere, per quanto possibile, in prestazioni in
 natura. L’entità del sostegno può differire da quanto previsto per la popolazione
-
-110
-111
-112
-113
-114
-
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-
-29
-
-142.31
-
-Cittadinanza. Domicilio. Dimora
-
 indigena. La prestazione e la durata del soccorso d’emergenza devono essere giustificate nel singolo caso.
 4 Il soccorso d’emergenza è versato sotto forma di prestazioni in natura o di assegni
 
@@ -2024,7 +2050,7 @@ quotidiani in contanti nei luoghi designati dai Cantoni. Il versamento può esse
 limitato ai giorni lavorativi.
 5 Nel sostegno ai rifugiati e alle persone bisognose di protezione che hanno diritto a
 un permesso di dimora occorre tenere conto della loro situazione particolare; segnatamente se ne faciliterà l’integrazione professionale, sociale e culturale.
-Art. 82a115
+Art. 82a120
 
 Assicurazione malattie per richiedenti l’asilo e persone
 bisognose di protezione non titolari di un permesso di dimora
@@ -2032,7 +2058,24 @@ bisognose di protezione non titolari di un permesso di dimora
 1 Fatte salve le disposizioni seguenti, l’assicurazione malattie per richiedenti l’asilo e
 
 persone bisognose di protezione non titolari di un permesso di dimora si conforma ai
-principi della legge federale del 18 marzo 1994116 sull’assicurazione malattie (LAMal).
+principi della legge federale del 18 marzo 1994121 sull’assicurazione malattie (LAMal).
+
+118
+
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+119 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+120 Introdotto dal n. II della LF del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4823
+2007 5575; FF 2002 6087).
+121 RS 832.10
+
+30
+
+142.31
+
+Legge sull’asilo
+
 2 Per i richiedenti l’asilo e le persone bisognose di protezione non titolari di un
 
 permesso di dimora i Cantoni possono limitare la scelta dell’assicuratore e designare
@@ -2059,26 +2102,16 @@ sospeso fintanto che essi percepiscono, interamente o in parte, prestazioni di a
 sociale. Il diritto rinasce nel momento in cui tali persone sono riconosciute come
 rifugiati, hanno diritto a un permesso di dimora in quanto persone bisognose di
 protezione o non percepiscono più prestazioni di aiuto sociale.
-
-115
-
-Introdotto dal n. II della LF del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4823
-2007 5575; FF 2002 6087).
-116 RS 832.10
-
-30
-
-142.31
-
-Legge sull’asilo
-
 Art. 83
 
-Limitazioni delle prestazioni di aiuto sociale117
+Limitazioni delle prestazioni di aiuto sociale122
 
 1 I servizi competenti possono rifiutare, ridurre o sopprimere in tutto o in parte le
 
 prestazioni di aiuto sociale se il beneficiario:
+
+122
+
 a.
 
 le ha ottenute o ha tentato di ottenerle facendo dichiarazioni inesatte o incomplete;
@@ -2107,7 +2140,16 @@ f.
 
 utilizza abusivamente le prestazioni di aiuto sociale;
 
+Nuova espressione giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087). Di detta mod. è tenuto conto in tutto il
+presente testo.
+
+31
+
+142.31
 g.
+
+Cittadinanza. Domicilio. Dimora
 
 non si conforma agli ordini del servizio competente, pur sotto minaccia di
 soppressione delle prestazioni di aiuto sociale.
@@ -2116,52 +2158,28 @@ soppressione delle prestazioni di aiuto sociale.
 
 prestazioni di aiuto sociale ottenute indebitamente devono essere restituite
 integralmente. L’importo da restituire può segnatamente essere detratto da future
-prestazioni di aiuto sociale. Il Cantone fa valere la pretesa di restituzione. L’articolo 85 capoverso 3 è applicabile.118
+prestazioni di aiuto sociale. Il Cantone fa valere la pretesa di restituzione. L’articolo 85 capoverso 3 è applicabile.123
 
-Art. 83a119
+Art. 83a124
 
 Presupposti per il versamento del soccorso d’emergenza
 
 Lo straniero è tenuto a collaborare sia all’esecuzione di una decisione d’allontanamento passata in giudicato che risulti ammissibile, ragionevolmente esigibile e possibile, sia alle indagini volte a chiarire se i presupposti del soccorso d’emergenza
 sono adempiuti.
-Art. 84120
+Art. 84125
 
 Assegni per i figli
 
 Gli assegni per i figli che vivono all’estero sono trattenuti durante la procedura
 d’asilo. Essi sono versati se al richiedente è riconosciuta la qualità di rifugiato o
-concessa l’ammissione provvisoria secondo l’articolo 83 capoversi 3 e 4 LStr121.
+concessa l’ammissione provvisoria secondo l’articolo 83 capoversi 3 e 4 LStr126.
 
-117
-
-118
-119
-120
-121
-
-Nuova espressione giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087). Di detta mod. è tenuto conto in tutto il
-presente testo.
-Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. IV 1 della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-RS 142.20
-
-31
-
-142.31
-
-Cittadinanza. Domicilio. Dimora
-
-Sezione 2: Obbligo di rimborso e contributo speciale122
+Sezione 2: Obbligo di rimborso e contributo speciale127
 Art. 85
 
 Obbligo di rimborso
 
-1 In quanto ragionevolmente esigibile, le spese di aiuto sociale123, di partenza e di
+1 In quanto ragionevolmente esigibile, le spese di aiuto sociale128, di partenza e di
 
 esecuzione nonché i costi della procedura di ricorso devono essere rimborsati.
 2 La Confederazione fa valere il diritto al rimborso. Il Dipartimento può delegare
@@ -2169,11 +2187,40 @@ esecuzione nonché i costi della procedura di ricorso devono essere rimborsati.
 tale compito ai Cantoni.
 3 Il diritto al rimborso si prescrive in un anno a contare dal giorno in cui l’autorità
 
-competente ne ha avuto conoscenza, ma in ogni caso dieci anni dopo la sua insorgenza. Tali crediti non fruttano interesse.124
-4 Il Consiglio federale disciplina i dettagli e definisce le eccezioni all’obbligo di
-rimborso.125
+competente ne ha avuto conoscenza, ma in ogni caso dieci anni dopo la sua insorgenza. Tali crediti non fruttano interesse.129
 
-Art. 86126
+123
+124
+125
+126
+127
+128
+129
+
+32
+
+Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+Nuovo testo giusta il n. IV 1 della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+RS 142.20
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+Nuova espressione giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+
+142.31
+
+Legge sull’asilo
+
+4 Il Consiglio federale disciplina i dettagli e definisce le eccezioni all’obbligo di
+rimborso.130
+
+Art. 86131
 
 Contributo speciale
 
@@ -2198,31 +2245,7 @@ speciale.
 5 La Confederazione può affidare a terzi i compiti legati alla riscossione del contri-
 
 buto speciale.
-
-122
-123
-124
-125
-126
-
-32
-
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-Nuova espressione giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-
-142.31
-
-Legge sull’asilo
-
-Art. 87127
+Art. 87132
 
 Prelevamento di valori patrimoniali
 
@@ -2247,6 +2270,21 @@ c.
 possono dimostrare la provenienza dei valori patrimoniali, ma questi ultimi
 superano l’importo fissato dal Consiglio federale.
 
+130
+
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+131 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+132 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+
+33
+
+142.31
+
+Cittadinanza. Domicilio. Dimora
+
 3 Il Consiglio federale stabilisce in che misura i valori patrimoniali prelevati sono
 computati nel contributo speciale.
 4 Il prelevamento di valori patrimoniali non è più possibile dal momento in cui si
@@ -2259,7 +2297,7 @@ Svizzera entro sette mesi dal deposito della domanda d’asilo o della domanda d
 concessione della protezione provvisoria.
 
 Capitolo 6: Sussidi federali
-Art. 88128
+Art. 88133
 
 Indennizzo a titolo forfettario
 
@@ -2278,26 +2316,13 @@ comprendono inoltre un contributo alle spese d’assistenza e amministrative.
 4 Riguardo alle persone colpite da una decisione di allontanamento passata in giudi-
 
 cato e alle quali è stato impartito un termine di partenza, la somma forfettaria unica
-127
-
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-128 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-
-33
-
-142.31
-
-Cittadinanza. Domicilio. Dimora
-
 consiste in un’indennità per la concessione dell’aiuto sociale o del soccorso d’emergenza.
 5 Riguardo alle persone la cui domanda è stata respinta con una decisione di non
 
 entrata nel merito passata in giudicato, le somme forfettarie uniche consistono in
 un’indennità per la concessione del soccorso d’emergenza, nonché per l’esecuzione
 dell’allontanamento.
-Art. 89129
+Art. 89134
 
 Fissazione delle somme forfettarie
 
@@ -2307,6 +2332,20 @@ secondo soluzioni finanziariamente vantaggiose.
 2 Definisce l’assetto delle somme forfettarie, nonché la durata e le condizioni per il
 
 versamento. Può segnatamente:
+
+133
+
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+134 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+
+34
+
+142.31
+
+Legge sull’asilo
+
 a.
 
 fissare le somme forfettarie in funzione dello statuto e della durata della dimora;
@@ -2340,28 +2379,12 @@ Art. 91
 
 Altri sussidi
 
-1 e 2 …130
+1 e 2 …135
 2bis La Confederazione paga ai Cantoni un contributo forfettario alle spese amministrative per i richiedenti l’asilo e le persone bisognose di protezione non titolari di un
-permesso di dimora.131
-
-129
-
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-130 Abrogati dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-131 Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-
-34
-
-142.31
-
-Legge sull’asilo
-
+permesso di dimora.136
 2ter La Confederazione può versare ai Cantoni in cui è ubicato un centro di registra-
 
-zione o un centro speciale di cui all’articolo 26 capoverso 1bis un contributo forfettario alle spese per la sicurezza.132
+zione o un centro speciale di cui all’articolo 26 capoverso 1bis un contributo forfettario alle spese per la sicurezza.137
 3 Può versare sussidi a istituzioni che prendono a carico persone traumatizzate che
 soggiornano in Svizzera sulla base della presente legge.
 4 Può versare sussidi per favorire l’integrazione sociale, professionale e culturale dei
@@ -2369,10 +2392,27 @@ soggiornano in Svizzera sulla base della presente legge.
 rifugiati, delle persone bisognose di protezione titolari di un permesso di dimora e
 degli stranieri ammessi a titolo provvisorio; di regola, tali contributi sono concessi
 soltanto se i Cantoni, i Comuni o terzi partecipano adeguatamente alle spese. Il coordinamento e il finanziamento delle attività legate ai progetti possono essere affidati a
-terzi mediante mandato di prestazioni.133
+terzi mediante mandato di prestazioni.138
+135
+
+Abrogati dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+136 Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+137 Introdotto dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), in
+vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6503).
+138 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+
+35
+
+142.31
+
+Cittadinanza. Domicilio. Dimora
+
 4bis Può versare sussidi per lo svolgimento di programmi d’occupazione per persone
-che soggiornano in centri di registrazione della Confederazione o in un centro speciale di cui all’articolo 26 capoverso 1bis. A tal fine conclude convenzioni di prestazioni con i Cantoni e i Comuni in cui sono ubicati tali centri o con terzi incaricati.134
-5 …135
+che soggiornano in centri di registrazione della Confederazione o in un centro speciale di cui all’articolo 26 capoverso 1bis. A tal fine conclude convenzioni di prestazioni con i Cantoni e i Comuni in cui sono ubicati tali centri o con terzi incaricati.139
+5 …140
 6 La Confederazione rimborsa ai Cantoni le spese di personale nelle quali incorrono
 
 in occasione della preparazione delle decisioni giusta l’articolo 31.
@@ -2391,44 +2431,23 @@ Spese d’entrata e partenza
 dei rifugiati e delle persone bisognose di protezione.
 2 Essa si assume le spese di partenza dei richiedenti l’asilo, delle persone che hanno
 
-ritirato la propria domanda d’asilo o la cui domanda d’asilo è stata respinta o dichiarata irricevibile e delle persone da allontanare dopo la revoca della protezione provvisoria, se tali persone sono indigenti.136
+ritirato la propria domanda d’asilo o la cui domanda d’asilo è stata respinta o dichiarata irricevibile e delle persone da allontanare dopo la revoca della protezione provvisoria, se tali persone sono indigenti.141
 3 Essa può versare ai Cantoni contributi per le spese in rapporto diretto con l’orga-
 
 nizzazione della partenza.
-
-132
-133
-134
-135
-136
-
-Introdotto dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), in
-vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6503).
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-Introdotto dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), in
-vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6503).
-Abrogato dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-
-35
-
-142.31
-
-Cittadinanza. Domicilio. Dimora
-
 4 Il Consiglio federale disciplina condizioni e procedura di versamento e di conteg-
 
 gio dei contributi. Nella misura del possibile, fissa somme forfettarie.
-Art. 93137
+Art. 93142
 
 Aiuto al ritorno e prevenzione della migrazione irregolare
 
 1 La Confederazione fornisce un aiuto al ritorno. A tale scopo può prevedere le
 
 misure seguenti:
+
+139
+
 a.
 
 il finanziamento integrale o parziale di consultori per il ritorno;
@@ -2442,6 +2461,21 @@ c.
 il finanziamento integrale o parziale di programmi nel Paese d’origine o di
 provenienza o in uno Stato terzo per facilitare ed eseguire il ritorno, il rinvio
 e la reintegrazione (programmi all’estero);
+
+Introdotto dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), in
+vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6503).
+140 Abrogato dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+141 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+142 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+
+36
+
+142.31
+
+Legge sull’asilo
 
 d.
 
@@ -2471,7 +2505,7 @@ partecipazione all’audizione di cui all’articolo 30.
 3 Il Consiglio federale fissa l’ammontare dei sussidi giusta il capoverso 1 e le somme
 
 forfettarie giusta il capoverso 2.
-Art. 95138
+Art. 95143
 
 Vigilanza
 
@@ -2479,19 +2513,6 @@ Vigilanza
 
 diritto in materia e siano efficaci e che i conteggi siano allestiti secondo le prescrizioni. Può affidare tali compiti anche a terzi e avvalersi del sostegno dei servizi
 cantonali di controllo delle finanze.
-137
-
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-138 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-
-36
-
-142.31
-
-Legge sull’asilo
-
 2 Chi riceve sussidi federali è tenuto a rivelare la propria organizzazione, nonché i
 
 dati e le cifre concernenti spese e proventi nel settore dell’asilo.
@@ -2500,9 +2521,20 @@ dati e le cifre concernenti spese e proventi nel settore dell’asilo.
 trollo delle finanze vigilano sulle attività finanziarie conformemente alle loro prescrizioni. Stabiliscono il modo di procedere appropriato, coordinano le loro attività e
 si informano vicendevolmente in merito ai risultati.
 
+143
+
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+
+37
+
+142.31
+
+Cittadinanza. Domicilio. Dimora
+
 Capitolo 7: Trattamento di dati personali
-Sezione 1: Principi139
-Art. 96140
+Sezione 1: Principi144
+Art. 96145
 
 Trattamento di dati personali
 
@@ -2510,7 +2542,7 @@ Nella misura in cui lo esige il compimento del mandato legale, l’Ufficio feder
 autorità di ricorso e le organizzazioni private incaricate di compiti in virtù della
 presente legge possono trattare o fare trattare dati personali relativi a un richiedente
 l’asilo o una persona da proteggere e ai loro congiunti, compresi dati degni di particolare protezione o profili della personalità conformemente all’articolo 3 lettere c e d
-della legge federale del 19 giugno 1992141 sulla protezione dei dati (LPD).
+della legge federale del 19 giugno 1992146 sulla protezione dei dati (LPD).
 Art. 97
 
 Comunicazione di dati personali allo Stato d’origine
@@ -2520,42 +2552,25 @@ o di provenienza
 
 un richiedente l’asilo, a un rifugiato riconosciuto o a una persona bisognosa di
 protezione, qualora una tale comunicazione metta in pericolo la persona interessata o
-i suoi congiunti. È vietato comunicare dati relativi a una domanda d’asilo.142
+i suoi congiunti. È vietato comunicare dati relativi a una domanda d’asilo.147
 2 L’autorità competente per l’organizzazione della partenza può, allo scopo di procu-
 
 rarsi i documenti di viaggio necessari all’esecuzione della decisione d’allontanamento, prendere contatto con le autorità dello Stato d’origine o di provenienza se in
-prima istanza è stata negata la qualità di rifugiato.143
+prima istanza è stata negata la qualità di rifugiato.148
 3 In vista dell’esecuzione di un allontanamento verso lo Stato d’origine o di prove-
 
 nienza, l’autorità competente per l’organizzazione della partenza può comunicare
 alle autorità estere i dati seguenti:
-139
 
-140
+144
 
-141
-142
-143
+145
 
-Introdotta dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
-FF 2004 5273).
-Nuovo testo giusta l’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
-FF 2004 5273).
-RS 235.1
-Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
-(RU 2006 4745; FF 2002 6087).
-Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
-(RU 2006 4745; FF 2002 6087).
+146
+147
+148
 
-37
-
-142.31
-
-Cittadinanza. Domicilio. Dimora
+38
 
 a.
 
@@ -2575,6 +2590,24 @@ d.
 
 altri dati di documenti, necessari per identificare una persona;
 
+Introdotta dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
+FF 2004 5273).
+Nuovo testo giusta l’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
+FF 2004 5273).
+RS 235.1
+Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
+(RU 2006 4745; FF 2002 6087).
+Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
+(RU 2006 4745; FF 2002 6087).
+
+142.31
+
+Legge sull’asilo
+
 e.
 
 indicazioni sullo stato di salute, in quanto nell’interesse della persona interessata;
@@ -2587,8 +2620,8 @@ g.
 
 indicazioni su procedimenti penali, se necessario nel caso concreto per assicurare la riammissione e per salvaguardare la sicurezza e l’ordine pubblici
 nello Stato d’origine e sempreché non ne risulti un pericolo per la persona
-interessata; l’articolo 2 della legge federale del 20 marzo 1981144
-sull’assistenza internazionale in materia penale si applica per analogia.145
+interessata; l’articolo 2 della legge federale del 20 marzo 1981149
+sull’assistenza internazionale in materia penale si applica per analogia.150
 
 Art. 98
 
@@ -2601,11 +2634,6 @@ ricorso sono autorizzati a comunicare dati personali alle autorità estere e all
 l’organizzazione internazionale in questione garantisca una protezione equivalente
 dei dati trasmessi.
 2 Possono essere comunicati i dati seguenti:
-
-144
-145
-
-38
 
 a.
 
@@ -2641,20 +2669,26 @@ h.
 
 indicazioni sulle autorizzazioni di residenza e sui visti accordati;
 
-RS 351.1
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-
-142.31
-
-Legge sull’asilo
-
 i.
 
 indicazioni su una domanda d’asilo (luogo e data del deposito, stadio della
-procedura, dati sommari sul tenore di una decisione presa).146
+procedura, dati sommari sul tenore di una decisione presa).151
 
-Art. 98a147
+149
+150
+
+RS 351.1
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+151 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+
+39
+
+142.31
+Art. 98a152
+
+Cittadinanza. Domicilio. Dimora
 
 Collaborazione con le autorità preposte al perseguimento penale
 
@@ -2662,7 +2696,7 @@ L’Ufficio federale o il Tribunale amministrativo federale comunica alle compet
 autorità preposte al perseguimento penale le informazioni e i mezzi di prova concernenti richiedenti l’asilo seriamente sospettati di aver commesso un crimine contro il
 diritto internazionale, in particolare un crimine contro la pace, un crimine di guerra,
 un crimine contro l’umanità, genocidio o tortura.
-Art. 98b148
+Art. 98b153
 
 Dati biometrici
 
@@ -2672,7 +2706,7 @@ autorità competenti possono trattare dati biometrici.
 1bis L’Ufficio federale può incaricare terzi della rilevazione e valutazione dei dati
 
 biometrici. Esso controlla che i terzi incaricati osservino le prescrizioni relative alla
-protezione dei dati e alla sicurezza informatica.149
+protezione dei dati e alla sicurezza informatica.154
 2 Il Consiglio federale stabilisce quali dati biometrici possono essere rilevati e ne
 
 disciplina l’accesso.
@@ -2682,26 +2716,33 @@ Esame dattiloscopico
 
 1 Ai richiedenti l’asilo e alle persone bisognose di protezione sono rilevate le im-
 
-pronte di tutte le dita e scattate fotografie. Il Consiglio federale può stabilire eccezioni per minori di età inferiore ai 14 anni.150
+pronte di tutte le dita e scattate fotografie. Il Consiglio federale può stabilire eccezioni per minori di età inferiore ai 14 anni.155
 2 Le impronte digitali e le fotografie sono registrate, senza le corrispondenti genera-
 
-lità, in una banca dati gestita dall’Ufficio federale di polizia e dall’Ufficio federale.151
+lità, in una banca dati gestita dall’Ufficio federale di polizia e dall’Ufficio federale.156
 3 Le nuove impronte digitali sono confrontate con quelle della banca dati gestita
 
-dall’Ufficio federale di polizia.152
+dall’Ufficio federale di polizia.157
+4 Se
 
-146
-147
+constata una concordanza con un’impronta digitale già registrata, l’Ufficio
+federale di polizia ne informa l’Ufficio federale, nonché le autorità cantonali di
+polizia interessate e il Corpo delle guardie di confine, indicando le generalità della
+persona interessata (cognome, nome, pseudonimi, data di nascita, sesso, numero di
+riferimento, numero personale, cittadinanza, numero di controllo del processo e
+Cantone di attribuzione). Per i rilevamenti fatti dalla polizia si comunicano inoltre,
 
-148
-149
-
-150
-151
 152
 
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
+153
+154
+
+155
+156
+157
+
+40
+
 Introdotto dal n. I 3 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
 alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
 amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599 2007 5573;
@@ -2718,22 +2759,11 @@ Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 (RU 2006 4745 2007 5573; FF 2002 6087).
 
-39
-
 142.31
 
-Cittadinanza. Domicilio. Dimora
+Legge sull’asilo
 
-4 Se
-
-constata una concordanza con un’impronta digitale già registrata, l’Ufficio
-federale di polizia ne informa l’Ufficio federale, nonché le autorità cantonali di
-polizia interessate e il Corpo delle guardie di confine, indicando le generalità della
-persona interessata (cognome, nome, pseudonimi, data di nascita, sesso, numero di
-riferimento, numero personale, cittadinanza, numero di controllo del processo e
-Cantone di attribuzione). Per i rilevamenti fatti dalla polizia si comunicano inoltre,
-in forma cifrata, la data, il luogo e il motivo del rilevamento delle impronte digitali.153
-
+in forma cifrata, la data, il luogo e il motivo del rilevamento delle impronte digitali.158
 5 L’Ufficio federale utilizza queste indicazioni per:
 
 a.
@@ -2760,7 +2790,7 @@ facilitare l’assistenza amministrativa alle autorità di polizia.
 6 I dati personali comunicati secondo il capoverso 4 non possono essere resi noti
 
 all’estero senza il consenso del titolare della collezione di dati. È applicabile per
-analogia l’articolo 6 capoverso 1 della legge federale del 19 giugno 1992154 sulla
+analogia l’articolo 6 capoverso 1 della legge federale del 19 giugno 1992159 sulla
 protezione dei dati.
 7 I dati sono distrutti:
 
@@ -2773,23 +2803,9 @@ b.
 dieci anni al più tardi dopo il rifiuto, il ritiro o lo stralcio passati in giudicato
 di una domanda d’asilo o dopo una decisione di non entrata nel merito;
 
-c.155 per le persone bisognose di protezione, al più tardi dieci anni dopo la soppressione della protezione provvisoria.
+c.160 per le persone bisognose di protezione, al più tardi dieci anni dopo la soppressione della protezione provvisoria.
 
-153
-
-Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-154 RS 235.1
-155 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
-(RU 2006 4745 2007 5573; FF 2002 6087).
-
-40
-
-142.31
-
-Legge sull’asilo
-
-Sezione 1a:156
+Sezione 1a:161
 Sistema d’informazione per i centri di registrazione e di procedura
 e per gli alloggi negli aeroporti
 Art. 99a
@@ -2804,9 +2820,26 @@ di procedura e per gli alloggi negli aeroporti (MIDES).
 a.
 
 al trattamento dei dati personali relativi ai richiedenti l’asilo e alle persone
-bisognose di protezione, compresi i dati personali degni di particolare protezione e i profili della personalità secondo l’articolo 3 lettere c e d della legge
-federale del 19 giugno 1992157 sulla protezione dei dati; e
+bisognose di protezione, compresi i dati personali degni di particolare prote-
 
+158
+
+Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+159 RS 235.1
+160 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
+(RU 2006 4745 2007 5573; FF 2002 6087).
+161 Introdotto dall’ all. alla LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011
+(RU 2010 5755; FF 2009 7737).
+
+41
+
+142.31
+
+Cittadinanza. Domicilio. Dimora
+
+zione e i profili della personalità secondo l’articolo 3 lettere c e d della legge
+federale del 19 giugno 1992162 sulla protezione dei dati; e
 b.
 
 al controllo delle pratiche, allo svolgimento della procedura d’asilo nonché
@@ -2861,18 +2894,6 @@ c.
 
 i terzi incaricati di cui all’articolo 99c.
 
-156
-
-Introdotto dall’ all. alla LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011
-(RU 2010 5755; FF 2009 7737).
-157 RS 235.1
-
-41
-
-142.31
-
-Cittadinanza. Domicilio. Dimora
-
 Art. 99c
 
 Terzi incaricati
@@ -2885,6 +2906,17 @@ personali di cui all’articolo 99a capoverso 3 lettere a, c e d.
 2 L’Ufficio federale provvede affinché i terzi incaricati osservino le prescrizioni
 
 applicabili in materia di protezione dei dati e di sicurezza informatica.
+
+162
+
+42
+
+RS 235.1
+
+142.31
+
+Legge sull’asilo
+
 Art. 99d
 
 Vigilanza ed esecuzione
@@ -2918,10 +2950,10 @@ f.
 
 l’archiviazione e la distruzione dei dati allo scadere del termine di conservazione.
 
-Sezione 1b: Altri sistemi d’informazione158
-Art. 100159
+Sezione 1b: Altri sistemi d’informazione163
+Art. 100164
 
-Sistema d’informazione delle autorità di ricorso160
+Sistema d’informazione delle autorità di ricorso165
 
 1 Le autorità di ricorso gestiscono un sistema d’informazione per la registrazione dei
 
@@ -2929,35 +2961,46 @@ ricorsi, il controllo delle pratiche e l’allestimento di statistiche.
 2 Tali sistemi possono contenere dati degni di particolare protezione e profili della
 
 personalità nella misura necessaria all’adempimento del compito legale.
+2bis I dati inesatti sono rettificati d’ufficio. I costi della rettifica possono essere fattu-
 
-158
-
-Introdotto dall’ all. alla LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011
-(RU 2010 5755; FF 2009 7737).
-159 Nuovo testo giusta l’art. 18 n. 2 della LF del 20 giu. 2003 sul sistema d’informazione
-per il settore degli stranieri e dell’asilo, in vigore dal 29 mag. 2006 (RU 2006 1931;
-FF 2002 4181).
-160 Nuovo testo giusta l’all. alla LF del 18 giu. 2010 (Controllo di confine automatizzato,
-consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal
-1° gen. 2011 (RU 2010 5755; FF 2009 7737).
-
-42
-
-142.31
-
-Legge sull’asilo
-
-2bis I dati inesatti sono rettificati d’ufficio. I costi della rettifica possono essere fatturati alla persona che, violando l’obbligo di collaborare, ha provocato la registrazione
-inesatta dei dati.161
-
-Art. 101162
+rati alla persona che, violando l’obbligo di collaborare, ha provocato la registrazione
+inesatta dei dati.166
+Art. 101167
 
 Sistema di fascicoli personali e di documentazione
 
 L’Ufficio federale, in collaborazione con le autorità di ricorso della Confederazione
 e con le competenti autorità cantonali, può gestire un sistema informatizzato di
 fascicoli personali e di documentazione.
+163
+
+164
+
+165
+
+166
+167
+
+Introdotto dall’ all. alla LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011
+(RU 2010 5755; FF 2009 7737).
+Nuovo testo giusta l’art. 18 n. 2 della LF del 20 giu. 2003 sul sistema d’informazione
+per il settore degli stranieri e dell’asilo, in vigore dal 29 mag. 2006 (RU 2006 1931;
+FF 2002 4181).
+Nuovo testo giusta l’all. alla LF del 18 giu. 2010 (Controllo di confine automatizzato,
+consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal
+1° gen. 2011 (RU 2010 5755; FF 2009 7737).
+Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+Nuovo testo giusta l’art. 18 n. 2 della LF del 20 giu. 2003 sul sistema d’informazione
+per il settore degli stranieri e dell’asilo, in vigore dal 29 mag. 2006 (RU 2006 1931;
+FF 2002 4181).
+
+43
+
+142.31
 Art. 102
+
+Cittadinanza. Domicilio. Dimora
 
 Sistema di informazione e di documentazione
 
@@ -2968,12 +3011,12 @@ federale, un sistema di informazione e di documentazione automatizzato. Tale sis
 concernenti i compiti dell’Ufficio federale e del Tribunale amministrativo federale.
 Se necessario, è possibile memorizzare anche dati personali che figurano nei testi,
 segnatamente le generalità, nonché dati degni di particolare protezione e profili della
-personalità.163
+personalità.168
 
 2 Soltanto i collaboratori dell’Ufficio federale e del Tribunale amministrativo federa-
 
 le hanno accesso alle banche dati che contengono dati degni di particolare protezione
-e profili della personalità.164
+e profili della personalità.169
 3 L’accesso mediante procedura di richiamo alle banche dati che contengono soprat-
 
 tutto informazioni tecniche provenienti da fonti pubbliche può essere accordato
@@ -2981,7 +3024,7 @@ dietro richiesta a utenti esterni.
 4 Il Consiglio federale disciplina i dettagli, segnatamente l’accesso al sistema e la
 
 protezione dei dati personali che vi sono registrati.
-Art. 102a165
+Art. 102a170
 
 Statistica dei beneficiari dell’aiuto sociale
 
@@ -2990,32 +3033,22 @@ statistica comunica periodicamente all’Ufficio federale, in forma anonimizzata
 aggregata, i dati concernenti le persone soggette alla legislazione sull’asilo che
 ricevono prestazioni dell’aiuto sociale pubblico.
 
-161
-162
+168
 
-163
-164
-165
-
-Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-Nuovo testo giusta l’art. 18 n. 2 della LF del 20 giu. 2003 sul sistema d’informazione
-per il settore degli stranieri e dell’asilo, in vigore dal 29 mag. 2006 (RU 2006 1931;
-FF 2002 4181).
 Nuovo testo giusta il n. 4 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Nuovo testo giusta il n. 4 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+169 Nuovo testo giusta il n. 4 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
+170 Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
 2007 5573; FF 2002 6087).
 
-43
+44
 
 142.31
 
-Cittadinanza. Domicilio. Dimora
+Legge sull’asilo
 
-Sezione 2:166
+Sezione 2:171
 Trattamento dei dati nell’ambito degli accordi di associazione
 alla normativa di Dublino
 Art. 102abis
@@ -3024,7 +3057,7 @@ Eurodac
 
 1 L’Ufficio federale, insieme all’unità centrale del sistema Eurodac, è competente
 
-nell’ambito dell’applicazione degli accordi di associazione alla normativa di Dublino167.
+nell’ambito dell’applicazione degli accordi di associazione alla normativa di Dublino172.
 2 Trasmette all’unità centrale i dati seguenti:
 
 a.
@@ -3068,13 +3101,13 @@ accordo di associazione alla normativa di Dublino
 La comunicazione di dati personali alle autorità competenti di Stati vincolati da un
 accordo di associazione alla normativa di Dublino è parificata alla comunicazione di
 dati personali tra organi federali.
-166
+171
 
 Introdotta dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa
 di Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
 FF 2004 5273).
-167 Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la Comunità europea sui criteri e i
+172 Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la Comunità europea sui criteri e i
 meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo
 presentata in uno degli Stati membri o in Svizzera (RS 0.142.392.68);
 Prot. del 28 feb. 2008 sulla partecipazione del Regno di Danimarca all’accordo di
@@ -3084,11 +3117,11 @@ di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di S
 sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una
 domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32).
 
-44
+45
 
 142.31
 
-Legge sull’asilo
+Cittadinanza. Domicilio. Dimora
 
 Art. 102c
 
@@ -3120,35 +3153,35 @@ nali anche quando, nel caso specifico, garanzie sufficienti assicurano una prote
 adeguata della persona interessata.
 4 Il Consiglio federale definisce la portata delle garanzie da prestare e le relative modalità.
 
-Art. 102d168
+Art. 102d173
 Art. 102e
 
 Diritto d’accesso
 
-Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.169 Il detentore della collezione di dati fornisce inoltre le informazioni
+Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.174 Il detentore della collezione di dati fornisce inoltre le informazioni
 di cui dispone sull’origine dei dati.
-Art. 102f e 102g170
+Art. 102f e 102g175
 
-168
+173
 
 Abrogato dal n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
 quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della
 cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010
 (RU 2010 3387 3417; FF 2009 5873).
-169 Nuovo testo giusta il n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la
+174 Nuovo testo giusta il n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la
 decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito
 della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010
 (RU 2010 3387 3417; FF 2009 5873).
-170 Abrogati dal n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
+175 Abrogati dal n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
 quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della
 cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010
 (RU 2010 3387 3417; FF 2009 5873).
 
-45
+46
 
 142.31
 
-Cittadinanza. Domicilio. Dimora
+Legge sull’asilo
 
 Capitolo 8: Protezione giuridica
 Sezione 1: Procedura di ricorso a livello cantonale
@@ -3161,13 +3194,13 @@ cantonali prese sulla base della presente legge e delle relative disposizioni d�
 generali della procedura federale, a meno che la presente legge non disponga altrimenti.
 
 Sezione 2: Procedura di ricorso a livello federale
-Art. 104171
-Art. 105172
+Art. 104176
+Art. 105177
 
 Ricorsi contro le decisioni dell’Ufficio federale
 
 Contro le decisioni dell’Ufficio federale può essere interposto ricorso secondo la
-legge federale del 17 giugno 2005173 sul Tribunale amministrativo federale.
+legge federale del 17 giugno 2005178 sul Tribunale amministrativo federale.
 Art. 106
 
 Motivi di ricorso
@@ -3187,7 +3220,7 @@ c.
 
 l’inadeguatezza.
 
-2 Rimangono salvi gli articoli 27 capoverso 3 e 68 capoverso 2.174
+2 Rimangono salvi gli articoli 27 capoverso 3 e 68 capoverso 2.179
 
 Art. 107
 
@@ -3196,17 +3229,15 @@ Decisioni incidentali impugnabili
 1 Le
 
 decisioni incidentali prese in applicazione degli articoli 10 capoversi 1–3
-e 18–48 della presente legge nonché dell’articolo 71 LStr175 possono essere impu-
+e 18–48 della presente legge nonché dell’articolo 71 LStr180 possono essere impu-
 
-171
-172
+176
+177
 
-173
-174
+178
+179
 
-175
-
-46
+180
 
 Abrogato dal n. 4 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
@@ -3220,12 +3251,14 @@ normativi alle disposizioni della L sul Tribunale federale e della L sul Tribuna
 amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
 RS 142.20
 
+47
+
 142.31
 
-Legge sull’asilo
+Cittadinanza. Domicilio. Dimora
 
 gnate soltanto con ricorso contro la decisione finale. È fatto salvo il ricorso contro le
-decisioni prese in applicazione dell’articolo 27 capoverso 3.176
+decisioni prese in applicazione dell’articolo 27 capoverso 3.181
 2 Si possono inoltre impugnare con ricorso distinto, nella misura in cui possono cau-
 
 sare un pregiudizio irreparabile:
@@ -3238,9 +3271,9 @@ b.
 le decisioni con le quali si sospende la procedura, salvo quelle secondo
 l’articolo 69 capoverso 3.
 
-3 …177
+3 …182
 
-Art. 107a178
+Art. 107a183
 
 Procedura in base alla normativa di Dublino
 
@@ -3248,7 +3281,7 @@ Il ricorso interposto contro la decisione di non entrata nel merito della domand
 chiedere la concessione dell’effetto sospensivo. Il Tribunale amministrativo federale
 decide entro cinque giorni dalla ricezione della richiesta. Se l’effetto sospensivo non
 è accordato entro tale termine, l’allontanamento può essere eseguito.
-Art. 108179
+Art. 108184
 
 Termini di ricorso
 
@@ -3258,7 +3291,7 @@ tali, entro dieci giorni dalla notifica della decisione.
 2 Il termine di ricorso contro le decisioni di non entrata nel merito e contro le decisi-
 
 oni di cui agli articoli 23 capoverso 1 e 40 in combinato disposto con l’articolo 6a
-capoverso 2 lettera a è di cinque giorni lavorativi.180
+capoverso 2 lettera a è di cinque giorni lavorativi.185
 3 Il ricorso contro il rifiuto dell’entrata in Svizzera secondo l’articolo 22 capoverso 2
 
 può essere interposto fino al momento della notifica di una decisione secondo l’articolo 23 capoverso 1.
@@ -3266,12 +3299,14 @@ può essere interposto fino al momento della notifica di una decisione secondo l
 
 giorno all’aeroporto o in un altro luogo appropriato conformemente all’articolo 22
 
-176
-177
-178
+181
+182
+183
 
-179
-180
+184
+185
+
+48
 
 Nuovo testo giusta il n. II 1 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
 1° gen. 2008 (RU 2007 5437 2008 5405; FF 2002 3327).
@@ -3289,26 +3324,24 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012 (Modifiche urgenti della le
 sull’asilo), in vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889,
 2011 6503).
 
-47
-
 142.31
 
-Cittadinanza. Domicilio. Dimora
+Legge sull’asilo
 
-capoversi 3 e 4, nonché della carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5 LStr181 può essere chiesta in qualsiasi momento mediante ricorso.
+capoversi 3 e 4, nonché della carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5 LStr186 può essere chiesta in qualsiasi momento mediante ricorso.
 5 Gli atti scritti trasmessi per telefax sono considerati consegnati validamente se
 
 pervengono tempestivamente al Tribunale amministrativo federale e sono regolarizzati mediante l’invio ulteriore dell’originale firmato, conformemente alle norme
-dell’articolo 52 capoversi 2 e 3 della legge federale del 20 dicembre 1968182 sulla
-procedura amministrativa.183
-Art. 108a184
+dell’articolo 52 capoversi 2 e 3 della legge federale del 20 dicembre 1968187 sulla
+procedura amministrativa.188
+Art. 108a189
 
 Coordinamento con la procedura d’estradizione
 
 Se contro il richiedente è pendente una domanda d’estradizione ai sensi della legge
-del 20 marzo 1981185 sull’assistenza in materia penale, le autorità di ricorso decidono sul ricorso in materia d’asilo tenendo conto degli atti della procedura
+del 20 marzo 1981190 sull’assistenza in materia penale, le autorità di ricorso decidono sul ricorso in materia d’asilo tenendo conto degli atti della procedura
 d’estradizione.
-Art. 109186
+Art. 109191
 
 Termine d’evasione dei ricorsi
 
@@ -3316,7 +3349,7 @@ Termine d’evasione dei ricorsi
 
 sui ricorsi contro le decisioni di non entrata nel merito e contro le decisioni di cui
 agli articoli 23 capoverso 1 e 40 in combinato disposto con l’articolo 6a capoverso 2
-lettera a.187
+lettera a.192
 2 Il
 
 Tribunale amministrativo federale decide entro cinque giorni lavorativi sui
@@ -3325,25 +3358,23 @@ allo scambio di scritti e non sono necessari ulteriori atti processuali.
 
 3 Il Tribunale amministrativo federale decide senza indugio, di norma sulla base
 
-degli atti, sui ricorsi contro le decisioni di cui all’articolo 22 capoversi 2–4 e all’articolo 76 capoverso 1 lettera b numero 5 LStr188.
+degli atti, sui ricorsi contro le decisioni di cui all’articolo 22 capoversi 2–4 e all’articolo 76 capoverso 1 lettera b numero 5 LStr193.
 4 Il Tribunale amministrativo federale decide di norma entro due mesi sui ricorsi
 
 contro decisioni materiali che richiedono ulteriori chiarimenti secondo l’articolo 41.
 
-181
-182
-183
-
-184
-
-185
 186
-
 187
-
 188
 
-48
+189
+
+190
+191
+
+192
+
+193
 
 RS 142.20
 RS 172.021
@@ -3365,13 +3396,15 @@ sull’asilo), in vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF
 2011 6503).
 RS 142.20
 
+49
+
 142.31
 
-Legge sull’asilo
+Cittadinanza. Domicilio. Dimora
 
 5 Se il richiedente è incarcerato in vista d’estradizione, il Tribunale amministrativo
 
-federale decide con particolare celerità.189
+federale decide con particolare celerità.194
 Art. 110
 
 Termini di procedura
@@ -3379,7 +3412,7 @@ Termini di procedura
 1 Il termine supplementare per regolarizzare un ricorso è di sette giorni; è di soli tre
 
 giorni per i ricorsi contro le decisioni di non entrata nel merito e contro le decisioni
-di cui all’articolo 23 capoverso 1.190
+di cui all’articolo 23 capoverso 1.195
 2 Il termine per produrre le prove è di sette giorni se si tratta di mezzi di prova che si
 
 trovano in Svizzera e di 30 giorni se si tratta di mezzi di prova che si trovano
@@ -3397,21 +3430,23 @@ all’aeroporto secondo l’articolo 22 capoversi 2–4;
 b.
 
 l’ordine di carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5
-LStr191.192
+LStr196.197
 
-Art. 111193
+Art. 111198
 
 Competenza del giudice unico
 
 I giudici decidono in qualità di giudice unico in caso di:
 
-189
-190
-191
-192
-
-193
 194
+195
+196
+197
+
+198
+199
+
+50
 
 a.
 
@@ -3429,7 +3464,7 @@ e all’assegnazione di un luogo di soggiorno presso l’aeroporto;
 d.
 
 ordine di carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5
-LStr194;
+LStr199;
 
 e.
 
@@ -3448,25 +3483,25 @@ Nuovo testo giusta il n. I e IV 1 della L del 16 dic. 2005, in vigore dal 1° ge
 (RU 2006 4745 2007 5573; FF 2002 6087).
 RS 142.20
 
-49
-
 142.31
-Art. 111a195
 
-Cittadinanza. Domicilio. Dimora
+Legge sull’asilo
+
+Art. 111a200
 
 Procedura e decisione
 
-1 Il Tribunale amministrativo federale può rinunciare allo scambio di scritti.196
+1 Il Tribunale amministrativo federale può rinunciare allo scambio di scritti.201
 2 Le decisioni su ricorso secondo l’articolo 111 sono motivate solo sommariamente.
 
-Art. 112197
+Art. 112202
 
 Effetto di rimedi di diritto straordinari
 
 L’uso di rimedi di diritto o di mezzi d’impugnazione straordinari non sospende
 l’esecuzione, a meno che l’autorità competente per il disbrigo non decida altrimenti.
-Art. 112b198
+Art. 112a203
+Art. 112b204
 
 Procedura d’asilo nell’ambito di fasi di test
 
@@ -3477,7 +3512,7 @@ una fase di test prima di varare una modifica di legge.
 2 Il Consiglio federale disciplina i dettagli delle fasi di test mediante ordinanza. A tal
 
 fine, nel definire la procedura d’asilo di prima istanza e la procedura di allontanamento come pure le questioni finanziarie connesse può derogare alla presente legge
-e alla LStr199.
+e alla LStr205.
 3 Durante le fasi di test, il Consiglio federale può ridurre a dieci giorni il termine di
 
 ricorso di 30 giorni previsto dall’articolo 108 capoverso 1 se ai richiedenti l’asilo
@@ -3492,16 +3527,13 @@ Art. 113
 Collaborazione internazionale
 
 La Confederazione partecipa all’armonizzazione a livello internazionale della politica europea in materia di rifugiati e alla soluzione dei problemi dei rifugiati
-all’estero. Essa sostiene l’attività delle istituzioni internazionali di soccorso. Collabora segnatamente con l’Alto Commissariato delle Nazioni Unite per i rifugiati.
+200
+201
 
-195
-196
-
-197
-198
-199
-
-50
+202
+203
+204
+205
 
 Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
 2007 5573; FF 2002 6087).
@@ -3511,61 +3543,62 @@ amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599 2007 5573;
 FF 2006 7109).
 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 (RU 2006 4745 2007 5573; FF 2002 6087).
+Non ancora in vigore.
 Introdotto dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), in
 vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6503).
 RS 142.20
 
+51
+
 142.31
 
-Legge sull’asilo
+Cittadinanza. Domicilio. Dimora
 
+all’estero. Essa sostiene l’attività delle istituzioni internazionali di soccorso. Collabora segnatamente con l’Alto Commissariato delle Nazioni Unite per i rifugiati.
 Art 114
 
 Commissione consultiva
 
 Il Consiglio federale istituisce una commissione consultiva per le questioni dei rifugiati.
 
-Capitolo 10: Disposizioni penali200
-Sezione 1: Disposizioni penali concernenti il capitolo 5 sezione 2201
+Capitolo 10: Disposizioni penali206
+Sezione 1: Disposizioni penali concernenti il capitolo 5 sezione 2207
 Art. 115
 
 Delitti
 
 È punito con una pena pecuniaria fino a 180 aliquote giornaliere, se non si tratta di
 un crimine o di un delitto per il quale il Codice penale commina una pena più grave,
-chiunque:202
+chiunque:208
 a.
 
 ottiene abusivamente un vantaggio pecuniario per sé o altri, sulla base della
 presente legge, facendo dichiarazioni inveritiere o incomplete o in qualsiasi
 altro modo;
 
-b.203 si sottrae totalmente o in parte all’obbligo di versare il contributo speciale di
+b.209 si sottrae totalmente o in parte all’obbligo di versare il contributo speciale di
 cui all’articolo 86 facendo dichiarazioni inveritiere o incomplete o in qualsiasi altro modo;
-c. 204in qualità di datore di lavoro, deduce contributi speciali dal salario di un impiegato non usandoli per lo scopo previsto.
+c. 210in qualità di datore di lavoro, deduce contributi speciali dal salario di un impiegato non usandoli per lo scopo previsto.
 Art. 116
 
 Contravvenzioni
 
 È punito con la multa, a meno che il fatto non rientri nel campo d’applicazione
 dell’articolo 115, chiunque:
-
-200
-
-201
-
-202
-203
-204
-
 a.
+
+206
+
+207
+
+208
+209
+210
+
+52
 
 viola l’obbligo d’informare, facendo scientemente dichiarazioni inveritiere o
 rifiutando di fornire un’informazione;
-
-b.
-
-si oppone a un controllo ordinato dall’autorità competente o lo rende impossibile in qualsiasi altro modo.
 
 Nuovo testo giusta l’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
@@ -3583,12 +3616,15 @@ Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 1
 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 (RU 2006 4745 2007 5573; FF 2002 6087).
 
-51
-
 142.31
-Art. 116a205
 
-Cittadinanza. Domicilio. Dimora
+Legge sull’asilo
+
+b.
+
+si oppone a un controllo ordinato dall’autorità competente o lo rende impossibile in qualsiasi altro modo.
+
+Art. 116a211
 
 Multa disciplinare
 
@@ -3605,9 +3641,9 @@ Delitti e contravvenzioni commessi in un’azienda
 
 Delitti e contravvenzioni commessi nella gestione di una persona giuridica, di una
 società di persone o di una ditta individuale o nella gestione di un ente o di uno stabilimento di diritto pubblico sono retti dagli articoli 6 e 7 della legge federale del
-22 marzo 1974206 sul diritto penale amministrativo.
+22 marzo 1974212 sul diritto penale amministrativo.
 
-Sezione 2:207 Disposizioni penali concernenti il capitolo 7 sezione 2
+Sezione 2:213 Disposizioni penali concernenti il capitolo 7 sezione 2
 Art. 117a
 
 Trattamento indebito di dati personali
@@ -3617,22 +3653,19 @@ l’esame di una domanda d’asilo presentata da un cittadino di uno Stato terzo
 Stato cui si applicano gli accordi di associazione a Dublino, tratta dati personali
 registrati in Eurodac è punito con la multa.
 
-Sezione 3: Perseguimento penale208
+Sezione 3: Perseguimento penale214
 Art. 118
 
-…209
+…215
 
 Il perseguimento penale incombe ai Cantoni.
+211
+212
+213
 
-205
-206
-207
+214
 
-208
-
-209
-
-52
+215
 
 Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
 2007 5573; FF 2002 6087).
@@ -3650,9 +3683,11 @@ svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla
 Schengen e Dublino, con effetto dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
 FF 2004 5273).
 
+53
+
 142.31
 
-Legge sull’asilo
+Cittadinanza. Domicilio. Dimora
 
 Capitolo 11: Disposizioni finali
 Art. 119
@@ -3668,11 +3703,11 @@ Diritto previgente: abrogazione
 Sono abrogati:
 a.
 
-la legge sull’asilo del 5 ottobre 1979210;
+la legge sull’asilo del 5 ottobre 1979216;
 
 b.
 
-il decreto federale del 16 dicembre 1994211 concernente provvedimenti di
+il decreto federale del 16 dicembre 1994217 concernente provvedimenti di
 risparmio nel settore dell’asilo e degli stranieri.
 
 Art. 121
@@ -3691,7 +3726,7 @@ competenti in merito alle procedure di ricorso pendenti davanti ai loro servizi
 all’entrata in vigore della presente legge. È fatto salvo il capoverso 2.
 4 Con l’entrata in vigore della presente legge, gli stranieri ammessi provvisoriamente
 
-in gruppo in virtù dell’attuale articolo 14a capoverso 5 LDDS212 sottostanno alle
+in gruppo in virtù dell’attuale articolo 14a capoverso 5 LDDS218 sottostanno alle
 disposizioni del capitolo 4. La durata della presenza delle persone ammesse provvisoriamente in gruppo è computata per il calcolo dei termini previsti dall’articolo 74
 capoversi 2 e 3.
 5 Il versamento delle prestazioni assistenziali a rifugiati titolari di un permesso di
@@ -3699,27 +3734,27 @@ capoversi 2 e 3.
 dimora è retto dal diritto previgente durante due anni a contare dall’entrata in vigore
 della presente legge.
 
-210
+216
 
 [RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv.1, 1994 1634 n. I 8.1
 2876, 1995 146 n. II 1126 n. II 14356, 1997 2373 2394, 1998 1582]
-211 [RU 1994 2876]
-212 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
+217 [RU 1994 2876]
+218 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685
 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1,
 2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri
 (RS 142.20).
 
-53
+54
 
 142.31
 
-Cittadinanza. Domicilio. Dimora
+Legge sull’asilo
 
 Art. 122
 
-Rapporto con il decreto federale del 26 giugno 1998213 concernente
+Rapporto con il decreto federale del 26 giugno 1998219 concernente
 misure urgenti nel settore dell’asilo e degli stranieri
 
 Se il decreto federale del 26 giugno 1998 concernente misure urgenti nel settore
@@ -3745,7 +3780,7 @@ d.
 articolo 32 capoverso 2 lettera b (non entrata nel merito in caso di inganno
 sull’identità);
 in questo caso il testo dell’articolo 16 capoverso 1 lettera b nella versione
-conforme al numero I del decreto federale del 22 giugno 1990214 concernente la procedura d’asilo sostituisce la disposizione prevista dall’articolo 32
+conforme al numero I del decreto federale del 22 giugno 1990220 concernente la procedura d’asilo sostituisce la disposizione prevista dall’articolo 32
 capoverso 2 lettera b; e
 
 e.
@@ -3753,7 +3788,7 @@ e.
 articolo 45 capoverso 2 (esecuzione immediata in caso di decisione di non
 entrata nel merito);
 in questo caso il testo dell’articolo 17a capoverso 2 nella versione conforme
-al numero II della legge federale del 18 marzo 1994215 concernente misure
+al numero II della legge federale del 18 marzo 1994221 concernente misure
 coercitive in materia di diritto degli stranieri sostituisce l’articolo 45 capoverso 2, previo adeguamento dei rinvii agli articoli ivi citati.
 
 Art. 123
@@ -3763,30 +3798,30 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 1999216
+Data dell’entrata in vigore: 1° ottobre 1999222
 
-213
+219
 
 RU 1998 1582 n. III. Questo art. è senza oggetto a causa dell’accettazione di questo DF
 nella votazione popolare del 13 giu. 1999.
-214 RU 1990 938
-215 RU 1995 146 151
-216 DCF dell’11 agosto 1999
+220 RU 1990 938
+221 RU 1995 146 151
+222 DCF dell’11 agosto 1999
 
-54
-
-Legge sull’asilo
+55
 
 142.31
 
-Disposizioni finali della modifica del 19 dicembre 2003217
+Cittadinanza. Domicilio. Dimora
+
+Disposizioni finali della modifica del 19 dicembre 2003223
 1 Per le domande d’asilo presentate prima dell’entrata in vigore della presente modi-
 
 fica di legge, il termine di disbrigo è retto dall’ex articolo 37.
 2 Per le decisioni di prima istanza di non entrata nel merito di cui agli articoli 32–34
 
 emanate prima dell’entrata in vigore della presente modifica di legge, il termine di
-ricorso è retto dall’articolo 50 della legge federale del 20 dicembre 1968218 sulla
+ricorso è retto dall’articolo 50 della legge federale del 20 dicembre 1968224 sulla
 procedura amministrativa.
 3 Per i ricorsi contro decisioni di non entrata nel merito di cui agli articoli 32–34 pre-
 
@@ -3797,7 +3832,7 @@ nel merito di cui agli articoli 32–34 passate in giudicato prima dell’entrat
 della presente modifica di legge. I Cantoni che fino all’entrata in vigore della presente modifica di legge sono stati assistiti dall’Ufficio federale dei rifugiati
 nell’esecuzione dell’allontanamento ricevono nondimeno l’assistenza secondo l’articolo 88 capoverso 1 al massimo per nove mesi dopo l’entrata in vigore della presente modifica di legge.
 
-Disposizioni transitorie della modifica del 16 dicembre 2005219
+Disposizioni transitorie della modifica del 16 dicembre 2005225
 1 Ai procedimenti pendenti al momento dell’entrata in vigore della presente modifica
 
 è applicabile il nuovo diritto.
@@ -3805,8 +3840,9 @@ Disposizioni transitorie della modifica del 16 dicembre 2005219
 
 prima dell’entrata in vigore della presente modifica sorge un motivo per
 l’allestimento del conteggio finale secondo l’articolo 87 della legge nella versione
-del 26 giugno 1998220, il conteggio e il pagamento del saldo sono effettuati secondo
+del 26 giugno 1998226, il conteggio e il pagamento del saldo sono effettuati secondo
 il diritto previgente.
+
 3 Il Consiglio federale disciplina la procedura di conteggio; stabilisce l’entità e la
 
 durata del contributo speciale e del prelevamento di valori patrimoniali nei confronti
@@ -3819,69 +3855,72 @@ d’asilo o d’allontanamento passata in giudicato prima dell’entrata in vigo
 presente modifica, la Confederazione paga ai Cantoni una somma forfettaria unica di
 15 000 franchi, sempreché tali persone non abbiano ancora lasciato la Svizzera.
 
-217
-218
-219
+223
+224
+225
 
 RU 2004 1633; FF 2003 4857
 RS 172.021
 RU 2006 4745 2007 5573; FF 2002 6087. Il cpv. 1 è in vigore dal 1° gen. 2007,
 i cpv. 2–4 dal 1° gen. 2008.
-220 RU 1999 2262; FF 1996 II 1
+226 RU 1999 2262; FF 1996 II 1
 
-55
+56
+
+Legge sull’asilo
+
+142.31
+
+Disposizione transitoria della modifica del 28 settembre 2012227
+Le domande d’asilo depositate all’estero prima dell’entrata in vigore della modifica
+del 28 settembre 2012 della presente legge sono rette dagli articoli 12, 19, 20, 41
+capoverso 2, 52 e 68, nel tenore previgente.
+
+227
+
+RU 2012 5359; FF 2010 3889, 2011 6503
+
+57
 
 142.31
 
 Cittadinanza. Domicilio. Dimora
 
-Disposizione transitoria della modifica del 28 settembre 2012221
-Le domande d’asilo depositate all’estero prima dell’entrata in vigore della modifica
-del 28 settembre 2012 della presente legge sono rette dagli articoli 12, 19, 20, 41
-capoverso 2, 52 e 68, nel tenore previgente.
-
-221
-
-56
-
-RU 2012 5359; FF 2010 3889, 2011 6503
-
-Legge sull’asilo
-
-142.31
-Allegato 1222
+Allegato 1228
 (art. 21 cpv. 3)
 
 Accordi di associazione alla normativa di Dublino
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-222
+228
 
-223
-224
-225
-226
+229
+230
+231
+232
+
+58
 
 a.
 
-Accordo del 26 ottobre 2004223 tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente
+Accordo del 26 ottobre 2004229 tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente
 per l’esame di una domanda di asilo presentata in uno degli Stati membri o
 in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 2004224 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004230 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata
 in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 2008225 tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi
+Protocollo del 28 febbraio 2008231 tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi
 che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 2008226 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 2008232 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
 stati membri o in Svizzera.
@@ -3894,21 +3933,24 @@ RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
 
-57
+Legge sull’asilo
 
 142.31
-
-Cittadinanza. Domicilio. Dimora
-
-Allegato 2227
+Allegato 2233
 
 Modifica del diritto in vigore
-…228
+…234
 
-227
-228
-
-58
+233
+234
 
 Originario all.
 Le modifiche possono essere consultate alla RU 1999 2262.
+
+59
+
+142.31
+
+60
+
+Cittadinanza. Domicilio. Dimora
