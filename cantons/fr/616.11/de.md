@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/23014/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/23018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -34,6 +34,7 @@ Die Beiträge, die ausschliesslich von Dritten finanziert werden, sind
 namentlich:
 a) die Beiträge, die aus dem Anteil am Gewinn der Sport-TotoGesellschaft und der Gesellschaft der Loterie Romande finanziert
 werden;
+
 b) die Beiträge, die aus dem Anteil am Alkoholzehntel finanziert werden;
 c) die Beiträge für die berufliche Weiterbildung, die mit dem Ertrag aus
 den Betriebsabgaben für öffentliche Gaststätten finanziert werden;
@@ -74,10 +75,9 @@ die Begleittexte zu einem Gesuch um Ermächtigung, ein
 Vernehmlassungsverfahren zu eröffnen, werden mindestens zehn Tage vor
 dem Termin für die Aufnahme in die Traktandenliste des Staatsrats der
 Finanzverwaltung unterbreitet.
+
 Art. 6
-
 Vom Staatsrat vorgesehene Finanzhilfen (Art. 9 Abs. 2 SubG)
-
 Die Grenzbeträge nach Artikel 9 Abs. 2 des Gesetzes beziehen sich auf die
 Gesamthöhe der Beträge, die innerhalb eines Jahres gestützt auf dieselbe
 reglementarische Bestimmung als Finanzhilfen gewährt werden.
@@ -117,14 +117,20 @@ Steuerpotenzialindex.
 der Betriebs- und der Bestandesrechnung beurteilt. Rechnung getragen wird
 auch dem nutzbaren Ressourcen- und Sparpotenzial.
 Art. 9
+
 Zeitliche Beschränkung der Gewährung (Art. 19 SubG)
+
 Die Finanzhilfen sind wenn immer möglich als Starthilfen vorzusehen.
 Art. 10
 
 Anpassung an die finanziellen Möglichkeiten des Staates
 (Art. 21 Abs. 2 SubG)
-1 Die Nettosubventionen für Funktionsausgaben entsprechen den
+1 Die
+Nettosubventionen für Funktionsausgaben entsprechen
 Bruttosubventionen für Funktionsausgaben abzüglich:
+
+den
+
 a) der Beträge entsprechend den Ausnahmen nach Artikel 6 des Gesetzes;
 b) der Beteiligungen der Gemeinden und des Bundes an der Finanzierung
 der Subventionen;
@@ -199,11 +205,9 @@ Jahresendabrechnung ausgezahlt.
 Art. 16
 
 b) Subventionen für Investitionen
-
-1 Teilzahlungen
-
 von Subventionen für Investitionen werden gestützt auf
 Teilabrechnungen geleistet.
+1 Teilzahlungen
 
 4
 
@@ -222,7 +226,11 @@ Schlussabrechnung ausgezahlt.
 5. Organisation der periodischen Überprüfung der Subventionen (Art.
 35 SubG)
 Art. 17
+
 Staatsrat
+
+1 Der
+
 Staatsrat setzt eine Koordinationskommission für die periodische
 Überprüfung der Subventionen (die Kommission) ein und ernennt ihre
 Mitglieder. Diese Kommission ist administrativ der Finanzdirektion
@@ -230,14 +238,17 @@ angegliedert.
 2 Der Staatsrat genehmigt die von der Kommission vorgeschlagene Planung
 der Überprüfungen und legt auf Antrag der Finanzdirektion die
 Zielsetzungen fest.
-1 Der
-
 Art. 18
+
 Betroffene Direktionen
+
 1 Die betroffenen Direktionen haben die Überprüfung innerhalb des in der
+
 Planung festgesetzten Zeitraums durchzuführen.
+
 2 Sie schaffen zu diesem Zweck die geeigneten Strukturen.
 3 Sie legen der Kommission zu jeder durchgeführten Überprüfung einen
+
 Bericht vor (Prüfungsbericht).
 Art. 19
 
@@ -281,8 +292,13 @@ Finanzverwaltung
 1 Die Finanzverwaltung:
 
 a) führt das Sekretariat der Kommission;
-b) unterstützt die Direktionen beim methodischen Vorgehen zur
+b) unterstützt die Direktionen beim methodischen
 Durchführung der Überprüfungen;
+
+Vorgehen
+
+zur
+
 c) gewährleistet die Ausbildung der betroffenen Personen;
 d) begleitet und überwacht die Überprüfungen in Zusammenarbeit mit der
 Kommission.
@@ -316,10 +332,11 @@ Inkrafttreten und Veröffentlichung
 616.11
 
 Subventionsreglement
-2
 
 Es wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
+
+2
 
 und
 
@@ -336,21 +353,21 @@ Verzeichnis der Subventionen (Art. 4 SubR)
 (Subventionen in systematischer Reihenfolge nach Erlassen)
 Subventionskategorien
 FH:
+
 Finanzhilfe
+
 A:
+
 Abgeltung
+
 IB:
+
 Individualbeitrag
+
 114.22.2
 
 115.1
 115.6
-
-121.1
-
-130.5
-
-132.6
 
 Gesetz vom 24. März 2011 über die Integration der
 Migrantinnen
@@ -366,6 +383,15 @@ Gesetz vom 22. Juni 2001 über die finanzielle
 Beteiligung des Staates an den Wahlkampfkosten
 (BWKG)
 Art. 2: Beitrag an die Wahlkampfkosten
+
+121.1
+
+130.5
+
+132.6
+
+FH
+
 Grossratsgesetz vom 6. September 2006
 Art. 26 Abs. 4 und 169 sowie Buchstabe C des
 Anhangs: Beitrag an die Deckung der Sekretariats- und
@@ -376,16 +402,14 @@ Straftaten
 Art. 6 Abs. 1 und 2: Übernahme der Kosten der
 Institutionen, die Aufgaben auf dem Gebiet der Hilfe
 an Opfer von Straftaten erfüllen
+
+FH
+
+A
+
+A
+
 …
-
-FH
-
-FH
-
-A
-
-A
-
 7
 
 Subventionsreglement
@@ -508,6 +532,20 @@ kantonaler und nationaler Bedeutung durch den Staat
 Art. 9: Unterstützung von Sportveranstaltungen von
 kantonsübergreifender, nationaler oder internationaler
 Bedeutung durch den Staat
+
+616.11
+FH
+
+IB
+
+FH
+
+FH
+
+IB
+FH
+FH
+
 …
 Gesetz vom 24. Mai 1991 über die kulturellen
 Angelegenheiten
@@ -522,20 +560,6 @@ Kulturgüter
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Erhaltung geschützter Kulturgüter
 
-616.11
-FH
-
-IB
-
-FH
-
-FH
-
-IB
-FH
-
-FH
-
 FH
 
 FH
@@ -549,16 +573,6 @@ Subventionsreglement
 482.43
 
 514.2
-
-52.1
-616.12
-
-741.1
-
-743.0.1
-770.1
-
-780.1
 
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Restauration geschützter Kulturgüter
@@ -579,20 +593,50 @@ Erhaltung der geschützten Alphütten
 Gesetz vom 31. Dezember 1913 zur Subventionierung
 der Schiessübungen
 Art. 1: Subventionen für die Schiessübungen
+
+52.1
+616.12
+
+616.11
+FH
+
+A
+FH
+
+FH
+
+FH
+
 …
 Verordnung vom 10. Oktober 2006 über bestimmte
 geringfügige Subventionen
 Art. 1: Geringfügige Finanzhilfen
+
+FH
+
+741.1
+
 Strassengesetz vom 15. Dezember 1967
 Art. 136 Abs. 1: Beiträge des Staates an die Kosten für
 die Sanierung von gefährlichen Bahnübergängen
+
+FH
+
+743.0.1
+
 …
+
+770.1
+
 Energiegesetz vom 9. Juni 2000
 Art. 23 Abs. 2: Subventionen für Massnahmen zur
 sparsamen und rationellen Energienutzung und zur
 Nutzung erneuerbarer Energien
 Art. 24 Abs. 1 und 2: Subventionen für Forschung und
 Entwicklung im Energiebereich
+
+780.1
+
 Verkehrsgesetz vom 20. September 1994
 Art. 35 Bst. a: Beiträge für die Untersuchungen, die für
 die Erstellung der Rahmenentwürfe und die
@@ -606,20 +650,6 @@ Investitionen
 der
 Transportunternehmen des Regionalverkehrs
 
-616.11
-FH
-
-A
-FH
-
-FH
-
-FH
-
-FH
-
-FH
-
 FH
 FH
 
@@ -629,13 +659,9 @@ FH
 
 Subventionsreglement
 
+810.3
+
 812.1
-
-812.18
-821.0.1
-
-822.0.1
-823.1
 
 Art. 37: Beiträge für die von regionalen
 Verkehrsverbunden vorgesehenen Investitionen
@@ -653,6 +679,14 @@ Art. 42 Abs. 1: Beiträge an interkantonale
 Tarifverbunde
 Art. 43 Abs. 1: Beiträge zur Anschaffung von
 Spezialfahrzeugen für den Behindertentransport
+Gesetz vom 7. September 2011 über belastete
+Standorte
+Art. 28: Beiträge für die Untersuchung, Überwachung
+und Sanierung von ehemaligen Deponien
+Art. 29: Beiträge für die Untersuchung, Überwachung
+und Sanierung von Schiessanlagen
+Art. 31: Vorschüsse für die Kosten der
+Voruntersuchung
 Gewässergesetz vom 18. Dezember 2009 (GewG)
 Art.
 16
@@ -673,46 +707,48 @@ Art. 49: Zusätzliche Subventionen für die
 Revitalisierung und den Unterhalt von Fliessgewässern
 Art. 54: Beiträge an Bauwerke für die konzessionierte
 Schifffahrt
+
+812.18
+
 …
+
+821.0.1
+
 Gesundheitsgesetz vom 16. November 1999
 Art. 28 Abs. 2: Subventionen an Projekte zur
 Gesundheitsförderung und Prävention und an die auf
 diesem Gebiet tätigen Institutionen
+
+616.11
+FH
+A
+FH
+FH
+FH
+
+A
+A
+A
+
+A
+FH
+FH
+FH
+FH
+
+FH
+
+11
+
+Subventionsreglement
+
 Art. 98 Abs. 1: Subventionen für die Schulen und die
 Ausund
 Weiterbildungsprogramme
 im
 Gesundheitssektor
-…
-Gesetz vom 8. September 2005 über die Hilfe und
-Pflege zu Hause (HPflG)
-Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
-Hause
-
-616.11
-FH
-A
-
-FH
-FH
-FH
-
-A
-
-FH
-FH
-FH
-FH
-
-FH
-
-FH
-
-A
-
-11
-
-Subventionsreglement
+822.0.1
+823.1
 
 831.0.1
 
@@ -723,8 +759,11 @@ Subventionsreglement
 834.2.2
 835.1
 
-835.5
-
+…
+Gesetz vom 8. September 2005 über die Hilfe und
+Pflege zu Hause (HPflG)
+Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
+Hause
 Art. 17: Subventionen für weitere Massnahmen für den
 Verbleib zu Hause
 Sozialhilfegesetz vom 14. November 1991
@@ -747,12 +786,40 @@ Gesetz vom 23. März 2000 über Pflegeheime für
 Betagte
 Art. 22 Abs. 1: Beiträge an die Betreuungskosten in
 Pflegeheimen
+
+616.11
+
+FH
+
+A
+FH
+
+A
+A
+
+A
+IB
+
+FH
+
+IB
+
 Art. 27 Abs. 3: Finanzhilfen für die Tagesstätten
+
+FH
+
 ...
 Gesetz vom 9. Juni 2011 über die familienergänzenden
 Tagesbetreuungseinrichtungen (FBG)
 Art. 9 Abs. 1: Finanzieller Beitrag für vorschulische
 Betreuungseinrichtungen
+
+FH
+
+12
+
+Subventionsreglement
+
 Art. 13 Abs. 1 und 2: Finanzieller Beitrag für
 besondere Betreuung
 Art. 14 Abs. 1 und 15 Abs.1: Beiträge für die
@@ -762,30 +829,7 @@ Weiterbildung
 des
 pädagogischen Fachpersonals der familienergänzenden
 Tagesbetreuungseinrichtungen
-Jugendgesetz vom 12. Mai 2006 (JuG)
-
-616.11
-FH
-
-A
-A
-
-A
-IB
-
-FH
-
-IB
-FH
-
-FH
-FH
-
-FH
-
-12
-
-Subventionsreglement
+835.5
 
 836.1
 
@@ -798,9 +842,7 @@ Subventionsreglement
 842.2.4
 866.1.1
 
-866.1.4
-87.2
-
+Jugendgesetz vom 12. Mai 2006 (JuG)
 Art.
 11
 Bst.
@@ -840,38 +882,39 @@ Ausführungsgesetz vom 24. November 1995 zum
 Bundesgesetz über die Krankenversicherung (KVGG)
 Art. 10 Abs.1: Subventionen zur Prämienverbilligung
 in der Krankenversicherung
-…
-Gesetz vom 6. Oktober 2010 über die Beschäftigung
-und den Arbeitsmarkt (BAMG)
-Art. 79 Abs. 1: Subventionen für die kantonalen
-Massnahmen zur beruflichen Eingliederung von
-Stellensuchenden und Arbeitslosen
-…
-Gesetz vom 26. September 1985 über die
-Sozialwohnbauförderung
-Art. 5 Abs. 1: Zusatzhilfe zur Sozialwohnbauförderung
 
 616.11
 FH
 
 FH
 
-IB
-
-IB
-IB
-
-IB
-
-IB
-
+FH
 FH
 
-FH
+IB
+
+IB
+IB
+
+IB
+
+IB
+
+…
+Gesetz vom 6. Oktober 2010 über die Beschäftigung
+und den Arbeitsmarkt (BAMG)
 
 13
 
+616.11
+
 Subventionsreglement
+
+Art. 79 Abs. 1: Subventionen für die kantonalen
+Massnahmen zur beruflichen Eingliederung von
+Stellensuchenden und Arbeitslosen
+866.1.4
+87.2
 
 900.1
 
@@ -880,10 +923,19 @@ Subventionsreglement
 901.1
 910.1
 
-910.11
+…
+Gesetz vom 26. September
+Sozialwohnbauförderung
 
-914.10.6
+1985
 
+über
+
+FH
+
+die
+
+Art. 5 Abs. 1: Zusatzhilfe zur Sozialwohnbauförderung
 Gesetz
 vom
 3.
@@ -895,12 +947,18 @@ Wirtschaftsförderung (WFG)
 Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
 Gründung, die Ansiedlung und die Erweiterung von
 Unternehmen und für die Innovationsförderung
+
+FH
+
 Art. 9 Abs. 1: Verbürgung von Investitionskrediten
 Art. 14 Abs. 1: Investitionshilfe zur Verbesserung der
 regionalen Attraktivität
 Art. 15 Abs. 2: Beiträge für den Erwerb und die
 Erschliessung von Grundstücken, für den Erwerb, den
 Bau und die Bereitstellung von Gebäuden
+
+FH
+
 …
 Art. 19b Abs. 2: Finanzielle Beiträge für Initiativen,
 Programme und Projekte für die regionale Innovation
@@ -908,48 +966,46 @@ Dekret vom 20. November 1997 über die Förderung
 von regionalen Gründerzentren
 Art. 1 Abs. 1: Beiträge für die Schaffung von
 regionalen Gründerzentren
+
+FH
+
+FH
+FH
+
+FH
+
+FH
+
 …
 Gesetz vom 3. Oktober 2006 über die Landwirtschaft
 (LandwG)
 Art. 16 ff.: Landwirtschaftsfonds
 Art. 23 ff.: Förderung und wirtschaftliche
 Entwicklung
+
+FH
+
 Art. 30 ff.: Sömmerungsbeiträge
+
+FH
+
 Art. 35 ff.: Anbaumethoden und -techniken
+
+FH
+
 Art. 39: Betriebshilfen für Betriebe in Schwierigkeiten
-Landwirtschaftsreglement (LandwR) vom 27. März
-2007
-Art. 5: Marktentlastung
-Ausführungsgesetz vom 22. Mai 1997 zur
-Bundesgesetzgebung über die Entsorgung tierischer
-Abfälle
-Art. 14 Abs. 1: Beiträge an die Infrastruktur-, Betriebsund Entsorgungskosten tierischer Abfälle
-
-616.11
-
-FH
-FH
-FH
 
 FH
 
 FH
-
-FH
-
-FH
-FH
-FH
-FH
-FH
-
-FH
-
-A
 
 14
 
 Subventionsreglement
+
+910.11
+
+914.10.6
 
 914.20.1
 
@@ -957,8 +1013,15 @@ Subventionsreglement
 
 921.1
 
-923.1
+616.11
 
+Landwirtschaftsreglement (LandwR) vom 27. März
+2007
+Art. 5: Marktentlastung
+Ausführungsgesetz vom 22. Mai 1997 zur
+Bundesgesetzgebung über die Entsorgung tierischer
+Abfälle
+Art. 14 Abs. 1: Beiträge an die Infrastruktur-, Betriebsund Entsorgungskosten tierischer Abfälle
 Gesetz vom 13. Februar 2003 über die
 Nutztierversicherung (NTVG)
 Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
@@ -977,6 +1040,9 @@ Art. 179 Abs. 1: Ordentliche Subventionen für
 freiwillige Bodenverbesserungen
 Art. 179 Abs. 1: Ordentliche Subventionen für
 angeordnete Bodenverbesserungen
+
+FH
+
 Art. 179 Abs. 1: Subventionen für Hofdüngeranlagen
 Art. 188: Subventionen aus dem Fonds für
 Bodenverbesserungen
@@ -992,7 +1058,8 @@ Infrastrukturanlagen, Massnahmen zur Verbesserung
 der Bewirtschaftungsbedingungen, die Verhütung und
 Behebung von Schäden im Nichtschutzwald, die
 Förderung
-der vermehrten
+der
+vermehrten
 Verwendung
 von
 einheimischem
@@ -1002,32 +1069,29 @@ Beratung
 der
 Waldeigentümerinnen und Waldeigentümer und die
 Signalisation von Waldstrassen
-Art. 64b: Subventionen für den Schutz vor
-Naturereignissen
-Art. 64c: Subventionen für Schutzwälder
-Art. 64d: Subventionen für die biologische Vielfalt des
-Waldes
-Art. 64e: Subventionen für die Waldwirtschaft
-Gesetz vom 15. Mai 1979 über die Fischerei
+
+A
+
+A
+
+A
+
+FH
+A
+
+FH
+
+FH
+15
 
 616.11
 
-A
-
-FH
-A
-A
-FH
-
-FH
-A
-A
-FH
-FH
-
-15
-
 Subventionsreglement
+
+Art. 64b: Subventionen
+Naturereignissen
+
+923.1
 
 940.2
 
@@ -1035,6 +1099,27 @@ Subventionsreglement
 
 97.1
 
+für
+
+den
+
+Schutz
+
+vor
+
+A
+
+Art. 64c: Subventionen für Schutzwälder
+Art. 64d: Subventionen für die biologische Vielfalt des
+Waldes
+
+FH
+
+Art. 64e: Subventionen für die Waldwirtschaft
+
+FH
+
+Gesetz vom 15. Mai 1979 über die Fischerei
 Art. 41 Bst. d: Finanzielle Massnahmen zur Förderung
 des Absatzes inländischer Fische
 Gesetz vom 17. März 2010 über die Ausübung der
@@ -1056,7 +1141,8 @@ Art. 10: Finanzhilfen zur Unterstützung von Projekten
 privater und öffentlicher Institutionen, die den Zielen
 des Gesetzes entsprechen
 
-616.11
+A
+
 FH
 
 FH
@@ -1068,3 +1154,9 @@ FH
 FH
 
 16
+
+Subventionsreglement
+
+616.11
+
+17
