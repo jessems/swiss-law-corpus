@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Ordonnance du 21 novembre 2012 sur l'Institut fédéral de métrologie (OIFM)"
 short: "OIFM"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20130101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’Institut fédéral de métrologie
 941.272
 
 (OIFM)
-du 21 novembre 2012 (Etat le 1er janvier 2013)
+du 21 novembre 2012 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 3, al. 4 et 5, 4, al. 2, 7, 9, al. 2, et 12, al. 1, de la loi
@@ -154,7 +154,7 @@ dant à un an de salaire.
 
 2
 
-Le texte de l’Accord peut être consulté en français et en anglais auprès de l’Institut
+Le texte de l’Ac. peut être consulté en français et en anglais auprès de l’Institut
 fédéral de métrologie, Lindenweg 50, 3003 Berne-Wabern ou sur le site
 www.bipm.org/fr/cipm-mra/.
 RS 172.220.1
@@ -183,6 +183,12 @@ s’il perçoit une rente de vieillesse de la prévoyance professionnelle.
 l’année qui suit la résiliation des rapports de travail avec METAS doit rembourser à
 METAS l’indemnité qu’il a perçue au prorata du nombre de mois de travail déjà
 effectués au cours de cette année auprès du nouvel employeur.
+Art. 6a6
+
+Contrat de travail de durée déterminée
+
+Un contrat de durée déterminée peut être conclu, pour cinq ans au plus, avec les
+employés engagés dans des projets financés avec des moyens limités dans le temps.
 Art. 7
 
 Modification du droit en vigueur
@@ -200,6 +206,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
+6
+
+Introduit par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2143).
+
 3
 
 941.272
@@ -210,9 +221,9 @@ Annexe
 (art. 7)
 
 Modification du droit en vigueur
-…6
+…7
 
-6
+7
 
 4
 
