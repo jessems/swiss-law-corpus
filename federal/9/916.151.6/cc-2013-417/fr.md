@@ -1,0 +1,3046 @@
+---
+jurisdiction: "CH"
+sr: "916.151.6"
+eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
+title: "Ordonnance de l'OFAG du 12 juin 2013 sur les catalogues et les listes de variétés végétales utilisées à des fins agricoles (Ordonnance sur les variétés)"
+lang: "fr"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-417-20130701-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+916.151.6
+Ordonnance de l’OFAG
+sur les catalogues et les listes de variétés végétales utilisées
+à des fins agricoles
+(Ordonnance sur les variétés)
+du 12 juin 2013 (Etat le 1er juillet 2013)
+
+L’Office fédéral de l’agriculture (OFAG),
+vu les art. 4, al. 3, et 9, al. 3, de l’ordonnance du 7 décembre 1998 sur le matériel
+de multiplication1,
+arrête:
+Art. 1
+
+Catalogues et listes dans les annexes
+
+Les annexes de la présente ordonnance comprennent les catalogues et listes suivants:
+Catalogue / liste
+
+a. Variétés de céréales
+1. dont la production, la certification et la commercialisation
+des semences en tant que matériel certifié sont autorisées
+2. dont la production et la certification des semences,
+mais non leur commercialisation, sont autorisées
+
+Annexe
+
+Annexe 1, liste A
+Annexe 1, liste B
+
+b. Variétés de pommes de terre dont la certification et
+la commercialisation des plants en tant que matériel certifié
+sont autorisées
+
+Annexe 2
+
+c. Variétés de plantes fourragères dont la certification et la
+commercialisation des semences en tant que matériel certifié
+sont autorisées
+
+Annexe 3
+
+d. Variétés de plantes oléagineuses et à fibres dont la
+certifi-cation et la commercialisation des semences en tant
+que matériel certifié sont autorisées
+
+Annexe 4
+
+e. Variétés de betteraves dont la certification et la
+commercialisation des semences en tant que matériel certifié
+sont autorisées
+
+Annexe 5
+
+f. Variétés de légumes dont la certification et la commercialisation des semences en tant que matériel certifié et
+que matériel standard sont autorisées
+
+Annexe 6
+
+RO 2013 1947
+1
+RS 916.151
+
+1
+
+916.151.6
+
+Agriculture
+
+Catalogue / liste
+
+Annexe
+
+g. Variétés de fruits dont la certification et la
+commercialisation du matériel de multiplication en tant
+que matériel certifié sont autorisées
+
+Annexe 7
+
+h. Variétés de cépages
+1. dont la certification et la commercialisation du matériel de Annexe 8, liste A
+multiplication en tant que matériel certifié sont autorisées
+2. dont la production et la commercialisation du matériel de Annexe 8, liste B
+multiplication en tant que matériel standard sont autorisées
+i. Variétés qui ont été supprimées du catalogue, mais dont
+la commercialisation des semences est encore autorisée
+jusqu’à la date indiquée
+
+Annexe 9
+
+j. Responsables de la sélection conservatrice des variétés
+visées aux annexes 1 à 6
+
+Annexe 10
+
+Art. 2
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 7 décembre 1998 sur le catalogue des variétés2 est abrogée.
+Art. 3
+
+Modification du droit en vigueur
+
+…3
+Art. 4
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er juillet 2013.
+
+2
+3
+
+2
+
+[RO 1999 429, 2000 626, 2004 2711, 2012 2835]
+Les modification peuvent être consultée au RO 2013 1947.
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Annexe 1
+(art. 1, let. a)
+
+Catalogue des variétés de céréales
+Liste A:
+Variétés dont la production, la certification et la commercialisation
+des semences en tant que matériel certifié sont autorisées
+Dénomination
+de la variété
+
+Enregistre- Remarques
+ment
+
+Responsable de la
+sélection conservatrice
+
+1. Avoine/Avena sativa L.
+Ebène
+Expander
+President
+
+1990
+1995
+2003
+
+Avoine à grain noir, forme de printemps 134
+Avoine à grain jaune, forme de printemps 79
+Avoine à grain blanc, forme de printemps 156
+
+2. Orge/Hordeum vulgare L.
+Antonia
+Bacon
+Baretta
+Estérel
+Eunova
+Hiberna
+Jasmin
+Landi
+Plaisant
+Taiga
+
+1999
+1996
+1995
+1997
+2001
+1995
+1996
+1997
+1993
+1997
+
+Forme d’automne, 2 rangs
+Forme de printemps, 2 rangs
+Forme d’automne, 2 rangs
+Forme d’automne, 6 rangs
+Forme de printemps, 2 rangs
+Forme d’automne, 2 rangs
+Forme d’automne, 2 rangs
+Forme d’automne, 6 rangs
+Forme d’automne, 6 rangs
+Forme de printemps, 2 rangs
+
+131
+139
+129
+131
+154
+11
+120
+150
+54
+11
+
+Forme d’automne
+
+84
+
+3. Seigle/Secale cereale L.
+Picasso
+
+2000
+
+4. Blé tendre (blé)/Triticum aestivum L.
+Albis
+Aletsch
+Allalin
+Altare
+Arbola
+Arina
+Arolla
+Ataro
+Balmi
+Camadra
+Cambrena
+Campanin
+Campioni
+Carasso
+Caroti
+Casana
+Cassia
+Cervino
+Chaumont
+
+1983
+2004
+2004
+2010
+1994
+1981
+2003
+2004
+1994
+2012
+2009
+2010
+2011
+2005
+2010
+2006
+2007
+2011
+2012
+
+Forme de printemps
+Forme de printemps
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme de printemps
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme de printemps
+Forme d’automne
+
+41
+41
+41
+41
+41
+41
+41
+56
+41
+41
+41
+41
+41
+41
+265
+41
+56
+41
+41
+
+3
+
+916.151.6
+
+Agriculture
+
+Dénomination
+de la variété
+
+Enregistre- Remarques
+ment
+
+Responsable de la
+sélection conservatrice
+
+Chasseral
+CH Camedo
+CH Campala
+CH Claro
+CH Combin
+CH Matro
+CH Nara
+CH Rubli
+Ciavena
+Cimetta
+Clivio
+Corbetta
+Delloro
+Digana
+Fiorina
+Fluela
+Forel
+Galaxie
+Greina
+Hanswin
+Jazzi
+Lambro
+Laurin
+Levis
+Logia
+Lona
+Lorenzo
+Luteus
+Magno
+Mayen
+Moiry
+Molera
+Molinera
+Muretto
+Muveran
+Nadro
+Orsino
+Orzival
+Pegassos
+Piotta
+Pizol
+Pizza
+Pollux
+Prosa
+Rigi
+Runal
+Scaletta
+Scaro
+Segor
+Sella
+Sertori
+Siala
+Simano
+Soliat
+Stanga
+Suretta
+
+2012
+2007
+2008
+2007
+2007
+2009
+2007
+2007
+2013
+2007
+2007
+2012
+2007
+2011
+2001
+2006
+2007
+1991
+1994
+2013
+2011
+2013
+2006
+1997
+2006
+1994
+2011
+2010
+2011
+2007
+2013
+1997
+2010
+2007
+2004
+2002
+1997
+2010
+1998
+2004
+1997
+2013
+2004
+2011
+2004
+1995
+2005
+2006
+2003
+2007
+2009
+2005
+2011
+2010
+2011
+2009
+
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+56
+41
+41
+41
+41
+41
+41
+116
+41
+41
+41
+41
+56
+41
+41
+41
+41
+265
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+121
+41
+41
+56
+56
+41
+41
+41
+41
+56
+41
+41
+41
+41
+41
+41
+41
+41
+
+4
+
+Forme de printemps
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme de printemps
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme de printemps
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme alternative
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme de printemps
+Forme d’automne
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Dénomination
+de la variété
+
+Enregistre- Remarques
+ment
+
+Responsable de la
+sélection conservatrice
+
+Tamaro
+Taneda
+Tanelin
+Tengri
+Terri
+Terza
+Tirone
+Titlis
+Togano
+Toronit
+Trovat
+Vully
+Wiwa
+Zinal
+
+1992
+1997
+2011
+2007
+2010
+1996
+2002
+1996
+2004
+1996
+2008
+2012
+2005
+2003
+
+41
+41
+41
+56
+41
+41
+41
+41
+41
+41
+41
+41
+56
+41
+
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme de printemps
+Forme de printemps
+Forme de printemps
+Forme d’automne
+Forme d’automne
+
+5. Epeautre/Triticum spelta L.
+Alkor
+2002
+Balmegg
+1995
+Hubel
+1992
+1990
+Lueg
+Oberkulmer Rotkorn 1948
+1995
+Ostar
+Ostro
+1978
+Sertel
+1995
+Sirino
+2004
+Tauro
+2004
+Titan
+2005
+Zürcher Oberländer 2012
+Rotkorn
+
+56
+41
+41
+41
+41
+41
+41
+41
+56
+56
+56
+56
+
+6. Triticale/X Triticosecale Wittm.
+Bedretto
+Blenio
+Dorena
+Prader
+Sandro
+Sirius
+Timbo
+Trado
+Trialdo
+Tridel
+Villars
+
+2003
+2003
+2007
+1997
+1992
+1995
+1998
+1998
+2011
+1994
+2013
+
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme alternative
+Forme d’automne
+Forme d’automne
+Forme de printemps
+
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+
+7. Maïs/Zea mays L.
+Banguy
+
+1996
+
+Cecilia
+Ceresia
+Delcampo
+Delizia
+Farmgold
+Fox
+Maeva
+Poya
+
+1995
+2011
+2011
+2009
+2012
+2013
+2006
+2010
+
+M.G.
+M.E.
+M.G.
+M.G./M.E.
+M.G.
+M.E.
+M.G.
+M.E.
+M.E.
+M.E.
+
+N
+N
+S
+N
+N
+N
+N
+N
+N
+N
+
+mi-tardive
+mi-précoce
+tardive
+mi-précoce
+mi-tardive
+précoce
+précoce
+précoce
+précoce
+précoce
+
+132
+106
+41
+41
+255
+41
+41
+41
+
+5
+
+916.151.6
+
+Agriculture
+
+Dénomination
+de la variété
+
+Enregistre- Remarques
+ment
+
+Pralinia
+Stuard
+Tiago
+
+2008
+2007
+2009
+
+*
+**
+
+M.G.:
+M.E.:
+N:
+S:
+
+Responsable de la
+sélection conservatrice
+
+M.E.
+M.G.
+M.E.
+
+N
+N
+N
+
+précoce
+précoce
+précoce
+
+41
+78
+41
+
+admission sur la base des essais d’homologation comme maïs grains
+admission sur la base des essais d’homologation comme maïs d’ensilage
+aptitude à la culture principale testée au nord des Alpes
+aptitude à la culture principale testée au sud des Alpes
+
+Liste B:
+Variétés dont la production et la certification des semences,
+mais non leur commercialisation, sont autorisées
+Dénomination de la variété
+
+Enregistrement
+
+Responsable de la
+sélection conservatrice
+
+1. Blé tendre (blé)/Triticum aestivum L.
+Cornera
+Quantum
+Turelli
+Toretta
+Valbona
+
+2006
+1998
+2006
+2008
+2007
+
+Forme de printemps
+Forme de printemps
+Forme de printemps
+Forme de printemps
+Forme de printemps
+
+41
+41
+41
+41
+41
+
+Forme de printemps
+Forme de printemps
+Forme alternative
+Forme alternative
+Forme de printemps
+
+41
+41
+41
+41
+41
+
+2. Triticale/X Triticosecale Wittm.
+Abaco
+Activo
+Fangio
+Granador
+Vidor
+
+6
+
+1998
+1998
+2005
+2005
+2007
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Annexe 2
+(art. 1, let. b)
+
+Catalogue des variétés de pommes de terre
+Dénomination
+de la variété
+
+Enregistrement
+
+Remarques
+
+Responsable de la
+sélection conservatrice
+
+Pommes de terre/Solanum tuberosum
+Blaue St. Galler
+
+2007
+
+mi-précoce
+
+254
+
+7
+
+916.151.6
+
+Agriculture
+
+Annexe 3
+(art. 1, let. c)
+
+Catalogue des variétés de plantes fourragères
+Dénomination
+de la variété
+
+Enregistrement
+
+Remarques
+
+Responsable de la
+sélection conservatrice
+
+1. Graminées/Graminea
+Agrostide blanche/Agrostis gigantea Roth
+–
+Vulpin des prés/Alopecurus pratensis L.
+Alopex
+2006
+1988
+Vulpera
+
+162
+162
+
+Fromental/Arrhenatherum elatius L.
+–
+Bromus catharticus/Bromus catharticus Vahl
+–
+Bromus sitchensis/Bromus sitchensis Trin.
+–
+Dactyle/Dactylis glomerata L.
+Barexcel
+2004
+Beluga
+2008
+Foly
+2005
+2005
+Greenly
+Pizza
+2013
+Prato
+1986
+Reda
+1976
+
+précoce et mi-précoce
+mi-tardive et tardive
+mi-tardive et tardive
+mi-tardive et tardive
+mi-tardive et tardive
+mi-tardive et tardive
+précoce et mi-précoce
+
+Fétuque élevée/Festuca arundinacea Schreber
+Barolex
+2005
+Belfine
+2005
+Dulcia
+2005
+Molva
+2004
+Otaria
+2009
+
+193
+162
+116
+116
+192
+162
+162
+262
+162
+116
+162
+162
+
+Fétuque ovine/Festuca ovina L.
+–
+Fétuque des prés/Festuca pratensis Hudson
+Paradisia
+2007
+Pardus
+2006
+Pradel
+1998
+Praniza
+2012
+Preval
+1993
+Tetrax
+2013
+
+8
+
+162
+162
+162
+162
+162
+162
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Dénomination
+de la variété
+
+Enregistrement
+
+Remarques
+
+Responsable de la
+sélection conservatrice
+
+Fétuque rouge/Festuca rubra L.
+–
+Festulolium/x Festulolium braunii
+Felovia
+2009
+
+162
+
+Ray-grass d’Italie/Ray-Grass Westerwold/Lolium multiflorum Lam.
+Ray-grass d’Italie:
+Alces
+Axis
+Caribu
+Ellire
+Elvis
+Gemini
+Lipurus
+Meribel
+Midas
+Morunga
+Oryx
+Rangifer
+Vicugna
+Zebra
+Zebu
+
+2000
+1990
+2005
+1985
+2012
+2000
+1995
+1995
+2011
+2010
+2000
+2000
+1995
+2011
+2000
+
+162
+162
+162
+162
+263
+202
+162
+202
+162
+162
+162
+162
+162
+162
+162
+
+Ray-grass Westerwold:
+Adrenalin
+2010
+Peleton
+2001
+2001
+Speedyl
+
+116
+192
+116
+
+Ray-grass anglais/Lolium perenne L.
+2013
+précoce
+Algira
+Alligator
+2001
+tardive
+Allodia
+2013
+tardive
+précoce
+Arara
+2007
+Arcturus
+2013
+précoce
+précoce
+Arolus
+2007
+Artesia
+2006
+précoce
+Arvella
+2001
+précoce
+précoce
+Arvicola
+1996
+Calibra
+2001
+tardive
+Cavia
+1996
+précoce
+précoce
+Lacerta
+1996
+Lipresso
+2001
+précoce
+Premium
+2001
+tardive
+Proton
+2001
+tardive
+précoce
+Salamandra
+2001
+Salmo
+2013
+précoce
+2012
+tardive
+Soraya
+Vercade
+2013
+précoce
+
+162
+162
+162
+162
+162
+162
+162
+162
+162
+192
+162
+162
+182
+21
+192
+162
+162
+162
+205
+
+Ray-grass hybride/Lolium x boucheanum Kunth
+1995
+Antilope
+Daboya
+2010
+
+162
+162
+
+9
+
+916.151.6
+
+Agriculture
+
+Dénomination
+de la variété
+
+Enregistrement
+
+Delicial
+Dorcas
+Ibex
+Leonis
+Marmota
+Ocadia
+Palmata
+Redunca
+Rusa
+Sorex
+Tirna
+
+2000
+1995
+2000
+2005
+2001
+2010
+2011
+1995
+2000
+2011
+2000
+
+Remarques
+
+Fléole des prés/Phleum pratense L.
+Anjo
+2005
+1998
+Comer
+Moverdi
+2004
+
+Responsable de la
+sélection conservatrice
+
+116
+162
+162
+162
+162
+162
+162
+162
+162
+162
+21
+263
+202
+192
+
+Pâturin des prés/Poa pratensis L.
+–
+Avoine jaunâtre/Trisetum flavescens L.
+–
+
+2. Légumineuses/Leguminosae
+Lotier corniculé/Lotus corniculatus L.
+–
+Lupin blanc/Lupinus albus L.
+–
+Luzerne/Medicago sativa L.
+Cannelle
+2001
+Filla
+2001
+2001
+Fraver
+
+116
+209
+209
+
+Esparcette/Onobrychis viciifolia Scop.
+Perdix
+2011
+1992
+Perly
+
+162
+162
+
+Pois protéagineux/Pisum sativum L.
+–
+Trèfle d’Alexandrie/Trifolium alexandrinum L.
+Elite II
+2001
+1980
+pour 1 seule coupe
+Tabor
+2001
+Winner
+
+219
+222
+224
+
+Trèfle violet/Trifolium pratense L.
+1999
+Longue durée, tétraploïde
+Astur
+Carbo
+2010
+Longue durée, tétraploïde
+
+162
+162
+
+10
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Dénomination
+de la variété
+
+Enregistrement
+
+Remarques
+
+Responsable de la
+sélection conservatrice
+
+Corvus
+Dafila
+Formica
+Fregata
+Larus
+Lestris
+Maro
+Merula
+Merviot
+Milvus
+Monaco
+Pastor
+Pavo
+Tedi
+
+1999
+2008
+1993
+2008
+1999
+2009
+1998
+2004
+1988
+1993
+2012
+2011
+2003
+1998
+
+Longue durée, diploïde
+Longue durée, diploïde
+Longue durée, diploïde
+Longue durée, diploïde
+Longue durée, tétraploïde
+Longue durée, diploïde
+Courte durée, tétraploïde
+Longue durée, diploïde
+Courte durée, diploïde
+Longue durée, diploïde
+Courte durée, diploïde
+Longue durée, diploïde
+Longue durée, diploïde
+Courte durée, tétraploïde
+
+162
+162
+162
+162
+162
+162
+228
+162
+202
+162
+162
+162
+162
+193
+
+Grosses feuilles
+Grosses feuilles
+Grosses feuilles
+Feuilles petites à moyenness
+Feuilles petites à moyennes
+Grosses feuilles
+Grosses feuilles
+Feuilles petites à moyennes
+
+162
+162
+162
+139
+192
+231
+232
+234
+
+Trèfle blanc/Trifolium repens L.
+Apis
+2000
+Bombus
+2000
+Fiona
+2008
+Hebe
+2000
+2009
+Pepsi
+Regal
+1987
+Seminole
+1995
+2000
+Vysocan
+
+Trèfle de Perse/Trifolium resupinatum L.
+2001
+Lightning
+
+219
+
+Féverole/Vicia faba L.
+–
+
+3. Autres espèces de plantes fourragères
+Chou navet, rutabaga/Brassica napus L. var. napobrassica (L.) Rchb.
+–
+Chou fourrager/Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa Thell + var.
+viridis L.
+–
+
+11
+
+916.151.6
+
+Agriculture
+
+Annexe 4
+(art. 1, let. d)
+
+Catalogue des variétés de plantes oléagineuses et à fibres
+Dénomination
+de la variété
+
+Enregistrement
+
+Teneur en THC
+( 9-tétrahydrocannabinol)
+
+Responsable de la
+sélection conservatrice
+
+1. Chanvre/Cannabis sativa
+Dénomination de la variété
+
+Enregistrement
+
+Responsable de la
+sélection conservatrice
+
+2012
+2005
+2007
+2000
+2007
+2000
+2000
+2013
+2000
+2009
+2000
+2012
+2000
+2009
+2013
+2000
+2000
+2013
+2005
+
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+
+2. Soja/Glycine max.
+Amandine
+Aveline
+Bagera
+Batida
+Cataline
+Ceresia
+Estel
+Falbala
+Gallec
+Opaline
+Paradis
+Pollux
+Poya
+Protéix
+Protibus
+Sierra
+Toliman
+Tourmaline
+Vanessa
+
+3. Colza/Brassica napus L. (partim)
+V141OL
+Splendor
+
+2007
+2005
+
+4. Navette/Brassica rapa L. var. silvestris (Lam.) Briggs
+–
+
+12
+
+267
+167
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Annexe 5
+(art. 1, let. e)
+
+Catalogue des variétés de betteraves
+Dénomination de la variété
+
+Enregistrement
+
+Responsable de la sélection conservatrice
+
+–
+
+13
+
+916.151.6
+
+Agriculture
+
+Annexe 6
+(art. 1, let. f)
+
+Catalogue des variétés de légumes
+Dénomination de la variété
+
+–
+
+14
+
+Enregistrement
+
+Responsable de la sélection conservatrice
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Annexe 7
+(art. 1, let. g)
+
+Liste des variétés de fruits
+Liste des variétés admises à la certification
+Dénomination de la variété
+
+Clone
+
+Synonyme
+
+1. Porte-greffes
+1.1 Pomme (Malus Mill)
+J-OH-A
+J-TE-E
+J-TE-F
+M25
+M26
+M27
+M9
+Fleuren 56
+M9
+T-337
+MM111
+P-22
+Semis Malus
+Bittenfelder
+Budagovski B9-B233
+1.2 Poire (Pyrus L.) et coing (Cydonia oblonga)
+Coing Adams
+Coing BA29
+Semis Pyrus
+Kirchensaller
+Coing C
+Peters
+Coing A – EMA
+1.3 Cerise (Prunus avium)
+Prunus avium F12/1
+Prunus avium Alkavo
+Prunus Colt
+Prunus mahaleb
+Prunus Piku 1
+Prunus GiSelA 6
+Prunus GiSelA 5
+1.4 Prune (Prunus domestica), abricot (Prunus armeniaca) et pêche (Prunus persica)
+Prunus Jaspi Fereley
+Prunus St. Julien W 61
+Prunus St. Julien
+GF 655-2
+Prunus cerasifera
+Myrobolana
+Prunus St. Julien A
+Prunus St. Julien
+Wangenheims
+Prunus St. Julien Typ
+Wädenswil
+Prunus WaVit
+
+15
+
+916.151.6
+
+Dénomination de la variété
+
+Agriculture
+
+Clone
+
+2. Greffons
+2.1 Pomme (Malus Mill)
+Admiral
+Ambassy - Dalili
+Ananas Reinette
+Ariwa
+Arlet
+jaune
+Bellefleur
+Baron de Berlepsch
+rouge
+Rose de Berne
+Wädenswil
+Blauacher
+Bittenfelder Sämling
+Bohnapfel
+Boskoop
+Ordinaire
+Boskoop
+rouge
+Schmitz-Hübsch
+Boskoop
+Boskoop
+Bielaar
+Braeburn
+Hillwell
+Braeburn
+MaririRed
+Bramley’s Seedling
+Brettacher
+Champagner Reinette
+Cox Orange
+Korallo = T21
+Cox Orange
+Kummer
+Delgollune – Delbard
+Jubilé
+Discovery
+Dülmener Herbstrosenapfel
+Elstar
+Elshof
+Elstar
+Elstar
+Red Elstar
+Empire
+Engelberger Reinette
+Enterprise
+Fiesta
+Florina - Querina
+Frureru - Red Boy
+Gala
+Galaxy
+Gala
+Royal Gala
+Gala
+Schniga
+Gala
+Mondial
+Galmac
+Galiwa
+CH 101
+Gehrers Rambur
+Gewürzluikenapfel
+Glockenapfel
+Gloster
+Golden Delicious
+GD 85
+Golden Delicious
+Reinders
+Golden Delicious
+Smoothee
+Golden Delicious
+Klon B
+Golden Orange
+Goldlane
+Reine des Reinettes
+
+16
+
+Synonyme
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Dénomination de la variété
+
+Clone
+
+Synonyme
+
+Reine des Reinettes
+rouge
+Goldreinette von Blenheim
+Goldstar
+Goro
+Grahams Jubiläumsapfel
+Granny Smith
+Grauer Hordapfel
+Gravensteiner
+Oeschberg
+Gravensteiner
+Rellstab
+Hauxapfel
+Heimenhofer
+Heisei Fuji - Beni Shogun
+Idared
+Iduna
+Ingrid Marie
+Jakob Fischer
+Jakon Lebel
+James Grieve
+rouge
+Jerseyred
+Jonagold
+Wilmuta
+Jonagold
+Jonagold
+Novajo
+Jonagored
+Supra (10313)
+Jonathan
+Watson
+Julyred
+Kanadareinette, Weisse
+Kardinal Bea
+Karneval
+Kaiser Willhelm
+Kidd’s Orange
+Transparent blanche
+La Flamboyante - Mairac
+Ladina
+Landsberger Reinette
+Leipferdinger Langstiel
+Liberty
+Linsenhofer Sämling
+Luna
+Macintosh Spur
+Maigold
+Marina
+Maunzenapfel
+Milwa - Diwa
+Mira
+Moonlight
+Nela
+Ontario Reinette
+Opal
+Orion
+Otava
+Pilot
+Pinova
+Pinova
+Evelina (RoHo 3615)
+Piros
+Primerouge
+
+17
+
+916.151.6
+
+Dénomination de la variété
+
+Agriculture
+
+Clone
+
+Prinz Albrecht von
+Preussen
+Rajka
+Reanda
+Red Delicious
+Redspring
+Reka
+Renora
+Remo
+René
+Resi
+Retina
+Rheinischer Krummstiel
+Rheinischer Krummstiel
+Rondo
+Rubinette Rafzubin
+Rubinette Rosso - Rafzubex
+Rubinola
+Saturn
+rouge
+Sauergrauech
+Schneiderapfel
+Orange Suisse
+Shalimar
+Sirius
+Solaris
+Spartan
+Stark Earliest
+Sternenreinette, rote
+Stina Lohmann
+Summerred
+Thurgauer Weinapfel
+Topaz
+Red
+Topaz
+Usterapfel
+Vista Bella
+Zuccalmaglioreinette
+Cripps Pink - Pink Lady®
+2.2 Poire (Pyrus L.)
+Abbé Fétel
+Alexander Lukas
+Anjou
+Benita
+Bayerische Weinbirne
+Bunte Julibirne
+Cascade
+Champagner Bratbirne
+Champirac
+Clairgeaus Butterbirne
+Clapp’s Liebling
+Comice
+Concorde
+Conférence
+Conférence
+Doppelte Philippsbirne
+Dr. Jules Guyot
+
+18
+
+M 202
+
+Synonyme
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Dénomination de la variété
+
+Clone
+
+Synonyme
+
+Echte Knausbirne
+Edel Crassane
+Egnacher Mostbirne
+Morettini précoçe
+Précoçe von Trévoux
+Gelbmöstler
+Général Leclerc
+Giffards Butterbirne
+Gräfin von Paris
+Gute Graue
+Gute Luise
+Hardenponts
+Beurré Hardy
+Harrow Delight
+Harrow Sweet cov
+Herzogin Elsa
+Beurré - Bosc
+Karcherbirne
+Kirchensaller Mostbirne
+Knollbirne
+Köstliche von Charneu
+Luzerner Weinbirne
+Madame Verté
+Metzer Bratbirne
+Nägelische Birne
+Novembra (Nojabrskaja)
+Oberösterreichische
+Weinbirne
+Packhams Triumph
+Palmischbirne
+Paradiesbirne
+Paulsbirne
+Pastoren
+Pierre Corneille
+President Heron
+Schöne Helene
+Schweizer Hose
+Stuttgarter Geisshirtle
+Sülibirne
+Theilersbirne
+Triumph v. Vienne
+Uta
+Valérac
+Verdi
+Wahlsche Schnapsbirne
+Wasserbirne, Schweizer
+Wilde Eierbirne
+Williams
+Williams Christ rouge
+Williams
+Swiss Williams
+Winter Nelis
+2.3 Coing (Cydonia oblonga)
+Bereczki Birnenquitte
+Cydora Robusta
+Isfahan
+Konstantinopler Apfelquitte
+
+19
+
+916.151.6
+
+Dénomination de la variété
+
+Agriculture
+
+Clone
+
+Lescovas
+Portugiesische Birnenquitte
+Reas Mammouth
+Ronda
+Vranja
+2.4 Abricot (Prunus armeniaca)
+Bergeron
+Goldrich
+Hargrand
+Harlayne
+Heido
+Königsaprikose Royal
+Kuresia
+Luizet
+Orangered
+Tardif de Tain
+Ungarische Beste
+2.5 Cerise (Prunus avium)
+Adelise - Masdel
+Adriana
+Badacsony
+Baschimeiri
+Basler Adler
+Basler Langstieler
+Bellise®Bedel
+Benjaminler
+Bigarraux Souvenir de
+Charmes
+Burlat
+Büttners Rote Knorpelkirsche
+Carmen
+Christiana
+Dönissens Gelbe Bernsteinkirsche
+Dollenseppler DE
+Earlise
+Englische Morelle
+Gerema
+Giorgia
+Grace Star
+Grosse Prinzessinkirsche
+(Napoleon)
+Grosse Schwarze Knorpelkirsche (Diemitz)
+Hallauer Aemli
+Hedelfinger Abels Späte
+Heidegger
+Hemmiker
+Hudson
+Karina
+Karneol
+Königin Hortense
+
+20
+
+Synonyme
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Dénomination de la variété
+
+Clone
+
+Synonyme
+
+Kordia
+Lampnästler
+Lapins
+Ludwigs Frühe
+Magda
+Mandy
+Merchant
+Montmorency
+Morellenfeuer
+Morina
+Noire de Meched
+Oktavia
+Regina
+Rigikirsche (Lauerzer)
+Roter Lauber
+Safir
+Sam
+Samba
+Schattenmorelle
+Schauenburger
+Schneiders Späte Knorpel
+Nordwunder
+Schneiders Späte
+Knorpelkirsche
+Skeena
+Somerset
+Star
+Starking Hardy Giant
+Stella
+(1440 CS)
+Sumbigo
+Sumele
+(1437 CS) Satin
+Summit
+Sumpaca Celeste
+Sumste / Samba
+Sunburst
+Sylvia
+Tamara
+Techlovan
+Valery Chkalov
+Vanda
+Webers Sämling
+Weisse Herzkirsche
+Wölflinsteiner
+2.6 Pêche (Prunus persica)
+Amsden
+Benedicte
+Crimsongold
+Fairhaven
+Kernechter vom Vorgebirge
+Nectared 4
+Pêche de Vignie
+Red Haven
+Revita
+Roter Weinbergpfirsich
+South Haven
+Suncrest
+
+21
+
+916.151.6
+
+Dénomination de la variété
+
+Agriculture
+
+Clone
+
+2.7 Prune (Prunus domestica)
+Anna Späth
+Aprimira
+Auerbacher
+Bellamira
+Belle de Paris
+Bühler Frühzwetschge
+Cacaks Fruchtbare
+Cacaks Frühe
+Cacaks Schöne
+Cacaks Späte
+Dabrowice
+Elena
+Ersinger Frühzwetschge
+Ersinger Frühzwetschge Typ Kiefer
+Fellenberg
+FAW 2
+Fellenberg
+Grässli
+Richards Early
+Fellenberg
+Felsina
+Graf Althans Reineclaude
+Hanita
+Hauszwetschgen Rinklin
+Herman
+Jojo
+Kirkes
+Löhrpflaume
+Mirabelle von Nancy
+Presenta
+Reineclaude d’Oullins
+Reineclaude verte
+Tegera
+Katinka
+Kirkes
+Königin Viktoria
+Löhrpflaume
+Mirabelle von Nancy
+Miragrande
+Ontariopflaume
+Ortenauer
+Pitestan
+Pogauner
+Presenta
+President
+Reineclaude d’Oullins
+Reineclaude, Grosse
+Grüne
+Rheingold
+Ruth Gerstetter
+Schönenberger Zwetschge
+Schwabs Frühzwetschge
+Tegera
+The Czar
+Tophitplus
+Topking
+Toptaste
+Valjevka
+
+22
+
+Synonyme
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Dénomination de la variété
+
+Clone
+
+Wangenheim
+Ziebartle
+Ziebartle
+Zimmers
+
+bleu
+jaune
+
+Synonyme
+
+23
+
+916.151.6
+
+Agriculture
+
+Annexe 8
+(art. 1, let. h)
+
+Liste des cépages
+Liste A:
+Variétés de cépages dont la certification et la commercialisation du
+matériel de multiplication en tant que matériel certifié sont autorisées
+1. Porte-greffes
+Dénomination de la variété
+
+101.14
+125 AA
+161-49
+3309 C
+
+5BB
+
+5C
+
+Fercal
+Gravesac
+SO4
+
+24
+
+Clone
+
+3
+5 Gm
+198
+111
+143
+144
+173
+RAC 1
+13-13 Gm
+13-21 Gm
+137 Wü
+48 We
+FR 148
+RAC 3
+6-13 Gm
+6-16 Gm
+6-22 Gm
+ENTAV 242
+ENTAV 264
+102 Wü
+18 Wü
+2 Gm
+2 Wü
+31 Op
+6-13 Gm
+762
+FR 78
+
+Synonyme
+
+916.151.6
+
+Ordonnance sur les variétés
+
+2. Greffons
+Dénomination de la variété
+
+Amigne B
+Arvine B
+Carminoir N
+Chardonnay B
+
+Charmont B
+Chasselas B
+
+Diolinoir N
+Divico
+Doral B
+Galotta N
+Gamaret N
+Gamay N
+
+Gamay de Chaudenay N
+Garanoir N
+
+Clone
+
+RAC 32
+RAC 22
+
+ENTAV 76
+RAC 17
+RAC 26
+RMW 95-1
+RAC 27
+ENTAV 31
+RAC 4
+RAC 5
+RAC 6
+RAC 7
+RAC 8
+
+Gutedel
+
+RAC 16
+RMW 1
+RAC 40
+RAC 13
+RAC 29
+RAC 14
+RAC 9
+RAC 10
+RAC 23
+RAC 37
+
+Färbertraube/Gamay teinturier
+
+RAC 15
+RAC 25
+RMW 97-43
+
+Humagne rouge N
+
+Petite Arvine
+
+RAC 30
+
+Gewürztraminer RS
+
+Humagne blanc B
+
+Synonyme
+
+Roter Traminer/Savagnin rose aromatique/Traminer
+
+RAC 33
+RAC 38
+
+25
+
+916.151.6
+
+Dénomination de la variété
+
+Johanniter B
+
+Agriculture
+
+Clone
+
+FR 340
+
+Mara N
+RAC 31
+Marsanne B
+Merlot N
+
+Müller-Thurgau B
+
+RAC 35
+RAC 36
+
+FR1
+FR2
+FR3
+RMW 50/30
+FR 70
+RAC 28
+
+RAC 18
+RMW 95-8
+
+Pinot noir N
+FAW 1
+RAC 11
+RAC 12
+RMW 10/5-5
+RMW 89-3
+RMW Classic
+RMW M891
+RMW M903
+Pinotage N
+Rheinriesling B
+Savagnin blanc B
+Solaris B
+
+26
+
+Enregistrement provisoire conformément à
+l’art. 9, al. 6, de l’ordonnance du DEFR sur les
+plants de vigne (RS 916.151.3)
+Ermitage/Hermitage/Marsanne blanche
+
+ENTAV 181
+RAC 19
+RAC 20
+RAC 21
+RMW 97-34
+
+Pinot blanc B
+
+Pinot gris G
+
+Synonyme
+
+Rivaner
+
+Weissburgunder/Weisser Burgunder/
+Pinot bianco
+
+Grauburgunder/Pinot grigio/Malvoisie/Ruländer
+Blauburgunder/Blauer Burgunder/Blauer
+Spätburgunder/Clevner/Frühburgunder/Klevner/
+Pinot nero
+
+48C
+FR 52
+Gm 239-25
+RAC 34
+FR 240-75
+
+Weisser Riesling
+Heida/Païen/Weisser Traminer
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Dénomination de la variété
+
+Clone
+
+Synonyme
+
+Sylvaner B
+
+Gros Rhin/Grüner Sylvaner/
+Johannisberg/Rhin/Silvaner
+
+RAC 39
+Syrah N
+
+ENTAV 470
+
+Liste B:
+Variétés de cépages dont la production et la commercialisation du
+matériel de multiplication en tant que matériel standard sont autorisées
+Outre le matériel de multiplication des variétés suivantes, il est également permis de
+produire et de commercialiser le matériel de multiplication des greffons selon la liste
+A en tant que matériel standard:
+Dénomination de la variété
+
+Aligoté B
+Altesse B
+Ancelotta N
+Arneis B
+Aurora B
+Auxerrois B
+Bacchus B
+Bianca B
+Birstaler Muskat B
+Blauer St-Laurent N
+Bondola N
+Brachetto N
+Bronner B
+Buffalo N
+Cabernet blanc B
+Cabernet dorsa N
+Cabernet franc N
+Cabernet Jura N
+Cabernet-Sauvignon N
+Cabertin N
+Cardinal RG
+Cascade N
+Chambourcin N
+Chasselas rose RS
+Chenin blanc B
+Completer B
+Cornalin N
+Dakapo N
+Dirju Campbell early N
+Dornfelder N
+Dunkelfelder N
+Durize N
+Early Campbell N
+Elbling B
+Excelsior B
+Ferdinand de Lesseps B
+
+Synonyme
+
+VB 91-26-01
+
+VB 91-26-17
+
+Gutedel Rot
+Landroter/Rouge du pays
+
+27
+
+916.151.6
+
+Dénomination de la variété
+
+Freisa N
+Freisamer B
+Gamay de Bouze N
+Gamay Fréaux N
+Gf Ga 48-12 N
+Gouais B
+Himbertscha B
+Isabella N
+Kerner B
+Königliche Magdalenen B
+Lafnetscha B
+Limberger N
+Léon Millot N
+Magliasina N
+Malbec N
+Maréchal Foch N
+Mariafeld N
+Mondeuse N
+Muscat à petits grains blancs B
+Muscat bleu N
+Muscat dit du Pays B
+Muscat Olivier B
+Nero N
+New York B
+Ontario N
+Orion B
+Petit Verdot N
+Perle von Csaba B
+Pinotin N
+Pirovano 15 N
+Porza B
+Räuschling B
+Regent N
+Rèze B
+Riesling B
+Romulus B
+Roussanne B
+Sauvignon blanc B
+Sauvignon gris G
+Savagnin rose RS
+Scheurebe B
+Seibel 5455 N
+Seidentraube N
+Sémillon B
+Seyval blanc B
+Triumph vom Elsass N
+Trollinger N
+Verdelet 91-10 B
+Viognier B
+Zalagyöngye B
+Zweigelt N
+
+28
+
+Agriculture
+
+Synonyme
+
+Freiburger
+Färbertraube/Gamay teinturier
+Färbertraube/Gamay teinturier
+Gwäss
+
+Blauer Lemberger/Blaufränkisch/Lemberger
+
+Muscat blanc/Muscat en Valais
+Moscato giallo/Muscat en Valais
+
+VB 91-26-19
+
+Petit Rhin
+
+Klevner de Heiligenstein
+Plantet
+
+Blauer Trollinger/Schiava/Vernatsch
+Petit Viognier/Vionnier
+Zweigeltrebe
+
+916.151.6
+
+Ordonnance sur les variétés
+
+Annexe 9
+(art. 1, let. i)
+
+Variétés qui ont été supprimées du catalogue,
+mais dont la commercialisation des semences est encore autorisée
+jusqu’à la date indiquée
+Dénomination de la variété
+
+Commercialisable jusqu’au
+
+Orge/Hordeum vulgare L.
+Estana
+Lomerit
+
+1er juin 2014
+1er juin 2014
+
+Seigle/Secale cereale L.
+Matador
+
+1er juin 2014
+
+Blé tendre (blé)/Triticum aestivum L.
+Drifter
+
+1er juin 2014
+
+Triticale/X Triticosale Wittm
+Lamberto
+
+1er juin 2014
+
+Maïs/Zea mays L.
+Gavott
+Oldham
+PR35P12
+PR39G12
+
+1er juin 2014
+1er juin 2014
+1er juin 2014
+1er juin 2014
+
+Fétuque des prés/Festuca pratensis Hudson
+Merifest
+
+1er juin 2015
+
+Chanvre/Cannabis sativa
+Fédora 17
+
+1er juin 2014
+
+29
+
+916.151.6
+
+Agriculture
+
+Annexe 10
+(art. 1, let. j)
+
+Responsables de la sélection conservatrice des variétés visées
+aux annexes 1 à 6
+No
+
+Responsable de la sélection conservatrice
+
+3
+6
+11
+12
+14
+17
+18
+21
+25
+26
+27
+31
+32
+33
+35
+40
+41
+45
+46
+48
+
+Agrico, Emmeloord, NL
+APZ Anhaltische Pflanzenzucht GmbH Bernburg, Bernburg/Strenzfeld, DE
+Bayerische Pflanzenzuchtgesellschaft eG & Co. KG, München, DE
+Betrieb Realta, Rothenbrunnen, CH
+Böhm Nordkartoffel, Böhlendorf, DE
+Bretagne Plants, Hanvec, FR
+C. Meijer B.V., ZG Kruiningen, NL
+Innoseeds BV, Vlijmen, NL
+Ciba Geigy Semences S.A., Rueil-Malmaison Cedex, FR
+Ciba-Geigy AG, Basel, CH
+Coop de Pau, Lescar, FR
+Danko, Racot, PL
+De Vries, Sint-Annaparochie, NL
+De ZPC, BB Leeuwarden, NL
+Desprez Florimond Veuve & Fils, Templeuve, FR
+Dr. R.J. Mansholt’s Veredelingsbedrijf B.V., NL-Ulrum, NL
+DSP, Delley, CH
+Etablissements H. Demesmay, Sèvres, FR
+ETS Benoist Claude, Orgerus, FR
+Fédération des Syndicats Bretons des Producteurs de Semences de Pommes de terre,
+Quimper-Penhars, FR
+GAE (Groupement Agricole Essonnois), Maisse, FR
+Germicopa S.A., Quimper Cedex, FR
+Getreidezüchtung Peter Kunz, Hombrechtikon, CH
+Groetzner Pflanzenzucht GmbH & Co KG, Hamburg, DE
+KWS Potato B.V., Emmeloord. NL
+Saatzucht Schmidt, Landau, DE
+Hilleshög-NK S.A., Saint Sauveur, FR
+Hybro GbR Saatzucht Langenbrücken, Bad Schönborn, DE
+I.G.Saatzucht GmbH & Co KG, München, DE
+J.C. Dorst, NL
+Koninklijk Kweekbedrijfj en Zaadhandel D.J. Van der Have BV, AA Kapelle, NL
+KWS Saat AG, Einbeck, DE
+Landwirtschaftliche Fachschule Edelhof, Zwettl, AT
+Landwirtschaftliche Lehranstalten Triesdorf, Weidenbach, DE
+Limagrain Genetics France, Riom Cedex, FR
+Lochow-Petkus GmbH, Bergen, DE
+Matton Clovis N.V., Avelgem-Kerkhove, BE
+Nickerson Pflanzenzucht GmbH, Edemissen, DE
+Niederösterreichische Saatbaugenossenschaft reg. GmbH, Windigsteig, AT
+Nordkartoffel Zuchtgesellschaft mbH, Lüneburg, DE
+Nordsaat Saatzuchtgesellschaft mbH, Böhnshausen, DE
+Novartis Seeds SA, Saint Sauveur, FR
+Novartis Seeds SA, Lombez, FR
+Offereins H., Norg, NL
+PBI, UK-Cambridge CB2 ZLQ, GB
+Petersen P. H. (Inst. Asmus Sören Petersen), Lundsgaard, DE
+Pflanzenzucht Saka GbR, Hamburg, DE
+Pioneer Genetique SARL, Oucques, FR
+
+54
+55
+56
+59
+60
+61
+64
+65
+66
+75
+77
+78
+79
+80
+83
+84
+86
+88
+90
+92
+93
+94
+95
+97
+101
+102
+103
+106
+
+30
+
+Ordonnance sur les variétés
+
+No
+
+Responsable de la sélection conservatrice
+
+107
+108
+110
+111
+115
+116
+118
+120
+121
+122
+123
+124
+126
+129
+131
+132
+133
+134
+135
+136
+139
+140
+141
+142
+145
+147
+149
+150
+151
+152
+153
+154
+155
+156
+159
+160
+161
+162
+163
+164
+165
+166
+167
+168
+169
+170
+171
+172
+173
+174
+175
+176
+177
+178
+179
+180
+181
+
+Pioneer Hi-Bred, Freiburg Munzingen, DE
+Pioneer Hi-Bred International, Des Moines, IA, US
+Poznanska Hodowla Roslin PP, Tulce, PL
+Probstdorfer Saatzucht GmbH, Wien, AT
+RAGIS Kartoffelzucht, Lüneburg, DE
+R2n, Rodez Cedex 09, FR
+Rustica Semences, Blagnac, FR
+Saatzucht Dr. Hans Hege, Waldenburg, DE
+Strube GmbH & Co KG, Schöningen, DE
+Saatzucht Engelen-Büchling OHG, Oberschneiding, DE
+Saatzucht Firlbeck GmbH & Co KG, Atting, DE
+Saatzucht Hans Schweiger & Co OHG, Moosburg, DE
+Saatzucht Soltau-Bergen eG, Soltau, DE
+Saatzuchtgesellschaft Streng’s Erben Gmbh & Co. KG, Uffenheim, DE
+Secobra Recherches SA, Maule, FR
+Semences Nickerson SA, F-Longué, FR
+Semundo B.V., Ulrum, NL
+Serasem, Perenchies, FR
+SICA L.G. Services, Riom, FR
+SIS Forragera Societa Italiana Sementi S.P.A., Bologna (BO), IT
+Svalöf Weibull AB, Svalöv, SE
+Svalöf Weibull BV, Emmeloord, NL
+Uniplanta Saatzucht KG, Brunnen, DE
+Unisigma, Froissy, FR
+Verneuil Recherche/Semunion, Verneuil l’Etang, FR
+Zelder BV, Gennep, NL
+Innoseeds BV, Lelystad, NL
+Karl Schmidt, Landau, DE
+Lochow-Petkus GmbH, Northeim, DE
+Nickerson GmbH, Lehrte-Arpke, DE
+Nordsaat Saatzucht GmbH, Granskevitz-Rügen, DE
+Probstdorfer Saatzucht GesmbH, Probstdorf, AT
+Serasem, La Chapelle d’Armentières, FR
+Saatbau Linz reg. GenmbH., Linz, AT
+Hybritech Europe SNC, Bron Cedex, FR
+Secobra Saatzucht GmbH, Lemgo-Horstmar, DE
+JC Robinson Seeds Holding BV, Gennep, NL
+Agroscope Reckenholz-Tänikon ART, Zürich, CH
+Syngenta Seeds, Saint-Sauveur, FR
+Euralis Semences, Lescar, FR
+Cal/West Seeds, Woodland, CA, US
+Saatzucht Gleisdorf, Gleisdorf, AT
+Monsanto SAS, Toury, FR
+Instytut Krajowych Wlokien Naturalnych, Poznan, PL
+Ingeborg Loch, Berlin, DE
+FNPC, Le Mans Cedex, FR
+Dr. Peter Franck Pflanzenzucht Oberlimpurg, Schwäbisch Hall, DE
+Asmus Sören Petersen, Grundhof, DE
+Gödölloi Agrartudomanyi, Kompolt, HU
+Hempflax BV, Oude Pekela, NL
+Syngenta Seeds AB, Landskrona, SE
+Dairyland Seed Co, Sloughhouse, CA, US
+IG Saatzucht GmbH & Co KG, Biendorf, DE
+IG Saatzucht GmbH & Co KG, Bocksee, DE
+Advanta France, Nerac, FR
+Van der Have France S.A.R.L., Lectoure, FR
+ZNRO, PL
+
+916.151.6
+
+31
+
+916.151.6
+
+Agriculture
+
+No
+
+Responsable de la sélection conservatrice
+
+182
+183
+184
+185
+186
+187
+188
+189
+190
+191
+192
+193
+194
+195
+196
+197
+198
+199
+200
+201
+202
+203
+204
+205
+206
+207
+208
+209
+210
+211
+212
+213
+214
+215
+216
+217
+218
+219
+220
+221
+222
+223
+224
+226
+227
+228
+229
+230
+231
+232
+233
+234
+235
+236
+237
+238
+239
+
+Euro Grass Breeding, Lippstadt, DE
+OSEVA, CZ
+Saatzucht Steinach GmbH, Steinach, DE
+SSG, DE
+van Engelen, NL
+Limagrain Force, NL
+Grasslands Research Centre, Palmerston North, NZ
+Ministère de l’Agriculture – INRA, Paris Cedex 07, FR
+Pyne Gould, NZ
+IGER/AFRC, UK-Dyfed SY23 3EB, GB
+DLF-Trifolium A/S, Store Heddinge, DK
+Barenbrug Holland B.V., ZG Oosterhout (Gld), NL
+Advanta Seeds B.V., Rilland, NL
+Brasov, RO
+Agroscope Changins-Wädenswil ACW, Nyon, CH
+Raiffeisen Zentralgenossenschaft eG, Karlsruhe, DE
+Istituto Sperimentale per le Colture Foraggere, Lodi (Ml), IT
+Pickseed Canada Inc., Lindsay, CA
+Saatzucht Trebatsch GmbH, Trebatsch, DE
+Pickseed West Inc., Albany, Oregon, US
+Instituut voor Landbouw- en Visserijonderzoek, Melle, BE
+Boreal Kasvinjalostus Oy Boreal Plant Breeding, Jokioinen, FI
+Frøsenteret Hellerud, SNV, Skjetten, NO
+Carneau Frères S.A., Orchies, FR
+AMFO, FR
+VURV – Piest’any, SK
+SICA Caussade Semences, Caussade, FR
+H. Schmidt-Gambezza, Auterive, FR
+Agricultural Institute, Osijek, HU
+Prodana Seed A/S, St. Heddinge, DK
+KGL. Veterinær- og Landbohøjskole Landbrugets Plantekultur, Taastrup, DK
+Ministère de l’Agriculture (CDN), Ottawa, Ontario, CA
+A. Toft Grovvarer A/S, Roslev, DK
+Nickerson S.A., Garancieres, FR
+Danisco Seed, Holeby, DK
+D’Eugenio Sementi Srl, Sant’Omero, IT
+Instituto Nacional de Investigaçâo Agrária-Estaçâo Agronómica Nacional, Oeiras, PT
+Seedmark, Seed Technology & Marketing, Adelaide, AUS
+Institute for Crops and Pastures, Larissa, GR
+Miatello Sementi SNC, San Martino di Lupari (PD), IT
+Hazera Quality Seeds Ltd, Shikmim, IL
+Centro di Ricerca Miglioramento Genetico Piante Agrarie S.R.L., Tombolo (PD), IT
+Feldsaaten Freudenberger GmbH & Co KG, Krefeld, DE
+Norddeutsche Pflanzenzucht Hans-Georg Lembke KG, Insel Poel, DE
+Przedsiebiorstwo Hodowlano-Nasienne w, Lublinie Sp. z o.o., PL
+Norddeutsche Pflanzenzucht Hans-Georg Lembke KG, Hohenlieth, DE
+Norddeutsche Pflanzenzucht Hans-Georg Lembke KG, Insel Poel, DE
+Przedsiebiorstwo Hodowlano-Nasienne w, Lublinie Sp. z o.o., PL
+Alabama Agricultural Experiment Station, Auburn, US
+Sacramento Valleymilling CO., Orbend, US
+Szarvas Research Institute, Szarvas, HU
+Agrogen, Troubsko, CZ
+Saatzucht M. Herz, DE
+CFIAHPD, CA
+Asgrow Seed Co., Kalamazoo, Michigan, US
+Dekalb France C/O RAGT, Rodez Cedex 9, FR
+RAPS GbR, Grundhof, DE
+
+32
+
+Ordonnance sur les variétés
+
+No
+
+Responsable de la sélection conservatrice
+
+240
+241
+242
+245
+251
+253
+254
+255
+256
+257
+258
+259
+260
+261
+262
+263
+265
+266
+267
+271
+
+CPB Twyford Ltd., Royston, Hertfordshire, GB
+Saatzucht Bauer GmbH & Co. KG, Niedertraubling, DE
+Nordsaat Saatzuchtgesellschaft mbH, Gudow-Segrahn, DE
+Monsanto (Suisse) SA, Le Mont-sur-Lausanne, CH
+Pioneer Hi-Bred (Switzerland) SA, Manno, CH
+Saaten-Ring, Friedrichswerth, DE
+St.Gallische Saatzuchtgenossenschaft, Flawil, CH
+Freiherr von Moreau Saatzucht GmbH, Alburg, DE
+Maize Technologies International MTI, Neusiedl am See, AT
+GIE Grass, Saint-Sauvant, FR
+INRA, Guyancourt Cedex, FR
+Agriobtention, Guyancourt Cedex, SA
+AG Reliant Genetics, Chathan/Ontarion, CA
+Saatzucht Donau, Probstdorf, AT
+Barenbrug Research, Wolfheze, NL
+Ilvo-Plant, Melle, BE
+Prof. Dr. Wilhelm Jahn-Deesbach, Giessen, DE
+Saaten-Zentrum Schöndorf, Weimar/Thür., DE
+Monsanto SAS, St. Amand Longpré, FR
+Südwestsaat GbR, Rastatt, DE
+
+916.151.6
+
+33
+
+916.151.6
+
+34
+
+Agriculture
