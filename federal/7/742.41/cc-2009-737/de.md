@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/737"
 title: "Bundesgesetz vom 19. Dezember 2008 über den Gütertransport von Bahn- und Schifffahrtsunternehmen (Gütertransportgesetz, GüTG)"
 short: "GüTG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/737/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-737-20100101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/737/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-737-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schifffahrtsunternehmen
 742.41
 
 (Gütertransportgesetz, GüTG)
-vom 19. Dezember 2008 (Stand am 1. Januar 2010)
+vom 19. Dezember 2008 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 87 und 122 der Bundesverfassung1,
@@ -33,8 +33,7 @@ Geltungsbereich
 
 a.
 
-Eisenbahnunternehmen mit einer Konzession nach Artikel 5 oder einer
-Bewilligung nach Artikel 9 des Eisenbahngesetzes vom 20. Dezember 19573
+Eisenbahnunternehmen mit einer Konzession nach Artikel 5 oder einer Bewilligung nach Artikel 9 des Eisenbahngesetzes vom 20. Dezember 19573
 (EBG);
 
 b.4 Eisenbahn-, Seilbahn- und Schifffahrtsunternehmen mit einer Konzession
@@ -151,17 +150,7 @@ Ausservertragliche Haftung
 
 Für die ausservertragliche Haftung der Unternehmen gelten die Artikel 40b–40f
 EBG10.
-Art. 8
-
-Pflichten des Fahrzeughalters
-
-1 Wer im öffentlichen Verzeichnis der in der Schweiz zugelassenen Fahrzeuge nach
-
-Artikel 17a EBG11 als Halter eingetragen ist, ist für die Instandhaltung des Fahrzeugs verantwortlich und dafür besorgt, dass es eindeutig gekennzeichnet ist. Der
-Bundesrat regelt die Kennzeichnung.
-2 Ist im Verzeichnis kein Halter eingetragen, so gelten diese Pflichten für die Person,
-
-die als Verfügungsberechtigte das Fahrzeug dauerhaft als Beförderungsmittel wirtschaftlich nutzt, oder für den Eigentümer des Fahrzeugs.
+Art. 811
 
 2. Abschnitt: Wagenverwendungsvertrag und Beförderungsvertrag
 Art. 9
@@ -188,12 +177,15 @@ Beförderungsvertrag
 
 Entgelt zum Bestimmungsort zu transportieren und es dort dem Empfänger oder der
 Empfängerin abzuliefern.
+2 Der Beförderungsvertrag bedarf zu seiner Gültigkeit keiner besonderen Form.
+
 10
 11
 12
 
 SR 742.101
-SR 742.101
+Aufgehoben durch Ziff. I 5 des BG vom 16. März 2012 über den zweiten Schritt der
+Bahnreform 2, mit Wirkung seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 0.742.403.12
 
 3
@@ -202,7 +194,6 @@ SR 0.742.403.12
 
 Eisenbahnen
 
-2 Der Beförderungsvertrag bedarf zu seiner Gültigkeit keiner besonderen Form.
 3 Im Übrigen gilt für den Beförderungsvertrag im nationalen und im internationalen
 
 Verkehr Anhang B (Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern – CIM) zum Übereinkommen über den
@@ -253,13 +244,6 @@ werden:
 
 4
 
-SR 0.742.403.12
-SR 311.0
-
-Gütertransportgesetz
-
-742.41
-
 a.
 
 Angestellte von Unternehmen nach Artikel 1 Absatz 1;
@@ -269,7 +253,14 @@ b.
 Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe
 betraut sind.
 
+SR 0.742.403.12
+SR 311.0
+
+Gütertransportgesetz
+
 Art. 16
+
+742.41
 
 Zuständigkeit
 
@@ -299,7 +290,7 @@ Datum des Inkrafttretens: 1. Januar 201015
 
 15
 
-BRB vom 4. Nov. 2009 (AS 2009 6023).
+BRB vom 4. Nov. 2009
 
 5
 
