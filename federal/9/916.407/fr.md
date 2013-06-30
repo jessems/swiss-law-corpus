@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20120101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ les frais d’élimination des sous-produits animaux
 
 916.407
 
-du 10 novembre 2004 (Etat le 1er janvier 2012)
+du 10 novembre 2004 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 53, al. 1, et 62, al. 3, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -62,7 +62,7 @@ RS 916.40
 RS 916.441.22
 3
 Nouvelle teneur selon le ch. II 5 de l’annexe 8 à l’O du 25 mai 2011 concernant
-l’élimination des sous-produits animaux, en vigueur depuis le 1er juillet 2011
+l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
 (RO 2011 2699).
 4
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
@@ -77,44 +77,21 @@ Introduit par le ch. 3 de l’annexe à l’O du 19 août 2009, en vigueur depui
 
 Agriculture
 
-3 Pour les animaux de l’espèce bovine, l’historique complet de l’animal doit être
+3 Pour les animaux de l’espèce bovine, le statut de l’historique de l’animal doit être,
 
-enregistré dans la banque de données sur le trafic des animaux au moment où
-l’abattage est notifié. L’historique de l’animal comprend, pour chaque exploitation
-dans laquelle l’animal a séjourné:
-a.
-
-le numéro d’identification de l’exploitation;
-
-b.
-
-l’adresse de l’exploitation;
-
-c.
-
-la forme de la détention des animaux;
-
-d.
-
-l’annonce de la naissance; et
-
-e.
-
-les dates d’entrée et de sortie.
-
-4 Les contributions ne sont allouées aux abattoirs que s’ils ont fait éliminer les sous-
-
-produits animaux issus d’animaux des espèces bovine, ovine, caprine et porcine dans
+au moment de la notification de l’abattage, «OK» ou «provisoirement OK» conformément à l’art. 3, al. 1bis, de l’ordonnance du 26 octobre 2011 sur la BDTA6.7
+4 Les contributions ne sont allouées aux abattoirs que s’ils ont fait éliminer les sousproduits animaux issus d’animaux des espèces bovine, ovine, caprine et porcine dans
 des entreprises d’élimination et s’ils remplissent les conditions fixées à l’art. 36,
-al. 2, OESPA6.7
-Art. 38
+al. 2, OESPA8.9
+
+Art. 310
 
 Versement des contributions et compensation
 
 L’exploitant de la banque de données sur le trafic des animaux établit un décompte
 et verse les contributions. Il peut compenser au moyen de ces contributions les
 émoluments dus par les exploitations en vertu de l’ordonnance du 16 juin 2006
-concernant les émoluments liés au trafic des animaux9.
+concernant les émoluments liés au trafic des animaux11.
 Art. 4
 
 Voies de droit
@@ -124,37 +101,10 @@ Voies de droit
 l’Office fédéral de l’agriculture de rendre une décision.
 2 La décision est sujette à recours conformément aux dispositions générales de la
 
-procédure fédérale.10
-3 ...11
-
-6
-7
-
-8
-9
-10
-11
-
-2
-
-RS 916.441.22
-Nouvelle teneur selon le ch. II 5 de l’annexe 8 à l’O du 25 mai 2011 concernant
-l’élimination des sous-produits animaux, en vigueur depuis le 1er juillet 2011
-(RO 2011 2699).
-Nouvelle teneur selon le ch. III de l’O du 26 oct. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5475).
-RS 916.404.2
-Nouvelle teneur selon le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure
-fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-Abrogé par le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
-avec effet au 1er janv. 2007 (RO 2006 4705).
-
-Allocation de contributions pour payer les frais d’élimination
-des sous-produits animaux
+procédure fédérale.12
+3 …13
 
 Art. 5
-
-916.407
 
 Dispositions transitoires
 
@@ -170,10 +120,29 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-3
+6
+7
+8
+9
 
-916.407
+10
+11
+12
+13
 
-4
+2
 
-Agriculture
+RS 916.404.1
+Nouvelle teneur selon le ch. II de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1753).
+RS 916.441.22
+Nouvelle teneur selon le ch. II 5 de l’annexe 8 à l’O du 25 mai 2011 concernant
+l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
+(RO 2011 2699).
+Nouvelle teneur selon le ch. III de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5475).
+RS 916.404.2
+Nouvelle teneur selon le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure
+fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+Abrogé par le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
+avec effet au 1er janv. 2007 (RO 2006 4705).
