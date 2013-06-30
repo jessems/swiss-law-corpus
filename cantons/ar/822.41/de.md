@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "822.41"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/6752/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/6753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1863"
 format: "pdf"
 ---
@@ -14,10 +14,12 @@ format: "pdf"
 Einführungsgesetz
 zum Bundesgesetz über die Familienzulagen
 (EG zum FamZG)
-vom 1. Dezember 2008 (Stand 1. Januar 2009)
+vom 1. Dezember 2008 (Stand 1. Juli 2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
-gestützt auf das Bundesgesetz vom 24. März 2006 über die Familienzulagen1) und Art. 74 Abs. 2 der Verfassung des Kantons Appenzell Ausserrhoden vom 30. April 19952),
+gestützt auf das Bundesgesetz vom 24. März 2006 über die Familienzula1)
+gen und Art. 74 Abs. 2 der Verfassung des Kantons Appenzell Ausserrho2)
+den vom 30. April 1995 ,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -35,12 +37,12 @@ Dieses Gesetz regelt die Anwendung des Familienzulagengesetzes.
 Es regelt insbesondere die Arten und die Höhe der Zulagen, die Zuständigkeiten und die Organisation sowie die Finanzierung.
 
 1)
-2)
 
 Familienzulagengesetz (FamZG; SR 836.2)
 KV (bGS 111.1)
-
-1098
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1098
+2)
 
 1
 
@@ -60,20 +62,17 @@ Diesem Gesetz unterstehen:
 
 a)
 
+alle Arbeitgebende, die nach Art. 12 des Bundesgesetzes über die
+1)
+Alters- und Hinterlassenenversicherung beitragspflichtig sind, soweit
+der rechtliche Sitz des Unternehmens im Kanton Appenzell Ausserrhoden ist oder wenn sich bei Fehlen eines solchen Sitzes der Wohnsitz der Arbeitgebenden im Kanton Appenzell Ausserrhoden befindet,
 b)
-
-c)
-d)
-
-alle Arbeitgebende, die nach Art. 12 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung1) beitragspflichtig sind, soweit
-der rechtliche Sitz des Unternehmens im Kanton Appenzell Ausserrhoden ist oder wenn sich bei Fehlen eines solchen Sitzes der Wohnsitz
-der Arbeitgebenden im Kanton Appenzell Ausserrhoden befindet,
-Arbeitnehmende nicht beitragspflichtiger Arbeitgebender nach Art. 6
-AHVG, soweit sie im Kanton Appenzell Ausserrhoden für die AHV erfasst sind,
-Nichterwerbstätige nach Art. 19 Abs. 1 FamZG, die im Kanton Appenzell Ausserrhoden Wohnsitz haben,
-Personen, die nach dem AHVG als Selbständigerwerbende gelten und
-deren Geschäftssitz sich im Kanton Appenzell Ausserrhoden befindet.
-
+Arbeitnehmende nicht beitragspflichtiger Arbeitgebender nach
+Art. 6 AHVG, soweit sie im Kanton Appenzell Ausserrhoden für die
+AHV erfasst sind,
+c) * Nichterwerbstätige im Sinne des Bundesrechts, die im Kanton Appenzell Ausserrhoden Wohnsitz haben,
+d) * alle Personen, die als Selbständigerwerbende obligatorisch in der AHV
+versichert sind, soweit der rechtliche Sitz des Unternehmens im Kanton Appenzell Ausserrhoden ist oder wenn sich bei Fehlen eines solchen Sitzes der Wohnsitz der Selbständigerwerbenden im Kanton Appenzell Ausserrhoden befindet.
 Art. 3
 
 Zweigniederlassungen
@@ -89,13 +88,24 @@ Zweigniederlassungen abweichende Regelungen vereinbaren.
 
 III. Leistungen
 Art. 4
-1
-
-(3.)
 
 Arten von Zulagen
 
+1
+
 Es werden Kinder- und Ausbildungszulagen ausgerichtet.
+
+1)
+
+AHVG (SR 831.10)
+
+2
+
+(3.)
+
+822.41
+
+Ausserrhodische Gesetzessammlung
 
 Art. 5
 
@@ -105,15 +115,6 @@ Höhe der Zulagen
 
 Die Kinder- und Ausbildungszulagen entsprechen den Ansätzen gemäss
 Bundesrecht.
-1)
-
-2
-
-AHVG (SR 831.10)
-
-Ausserrhodische Gesetzessammlung
-
-822.41
 
 2
 
@@ -131,12 +132,15 @@ Zulagen für Arbeitnehmende und Selbständigerwerbende
 
 Die Zulagen für Arbeitnehmende und Selbständigerwerbende werden mit
 Beiträgen der Arbeitgebenden und Selbständigerwerbenden finanziert. Der
-jeweilige Beitragssatz beträgt höchstens drei Prozent des AHV-pflichtigen
-Einkommens.
+jeweilige Beitragssatz beträgt höchstens drei Prozent *
+a) * des AHV-pflichtigen Einkommens bei den Arbeitnehmenden;
+b) * auf dem Teil des Einkommens der Selbständigerwerbenden, der dem
+in der obligatorischen Unfallversicherung höchstens versicherten Verdienst entspricht.
+
 2
 
-Die Familienausgleichskassen erheben die Beiträge in Prozent des AHVpflichtigen Einkommens. Sie legen ihre Beitragssätze so fest, dass sie mittelfristig eine ausgeglichene Rechnung ausweisen unter Berücksichtigung
-ihres Bedarfs für
+Die Familienausgleichskassen erheben die Beiträge in Prozent des massgeblichen Einkommens nach Abs. 1. Sie legen ihre Beitragssätze so fest,
+dass sie mittelfristig eine ausgeglichene Rechnung ausweisen unter Berücksichtigung ihres Bedarfs für *
 a)
 b)
 c)
@@ -155,32 +159,34 @@ Zulagen für Arbeitnehmende nicht beitragspflichtiger Arbeitgebender
 
 1
 
-Arbeitnehmende nicht beitragspflichtiger Arbeitgebender1) sind nach Art. 6
+1)
+
+Arbeitnehmende nicht beitragspflichtiger Arbeitgebender sind nach Art. 6
 beitragspflichtig.
+
+1)
+
+Art. 12 Abs. 3 FamZG
+
+3
+
+822.41
 Art. 8
+
+Ausserrhodische Gesetzessammlung
 
 Zulagen für Nichterwerbstätige
 
 1
 
-Nichterwerbstätige haben einen Anteil von 20 Prozent auf ihren AHV-Beiträgen, welche den Mindestbeitrag nach Art. 10 des Bundesgesetzes über
-die Alters- und Hinterlassenenversicherung2) übersteigen, zu leisten.
+Nichterwerbstätige haben einen Anteil von höchstens 20 Prozent auf ihren
+AHV-Beiträgen, welche den Mindestbeitrag nach Art. 10 des Bundesgeset1)
+zes über die Alters- und Hinterlassenenversicherung übersteigen, zu leisten. Der Regierungsrat legt den Anteil fest. *
 2
 
-Der Kanton trägt die übrigen Kosten, einschliesslich der Verwaltungskosten
-für die Durchführung der Zulagen für Nichterwerbstätige.
-1)
-2)
-
-Art. 12 Abs. 3 FamZG
-AHVG (SR 831.10)
+Der Kanton trägt die übrigen Kosten, einschliesslich der Verwaltungskosten für die Durchführung der Zulagen für Nichterwerbstätige.
 
 3
-
-822.41
-3
-
-Ausserrhodische Gesetzessammlung
 
 Der Regierungsrat regelt das Verfahren.
 
@@ -193,6 +199,7 @@ Verwendung der Beiträge
 Die Beiträge sowie die Erträge aus Anlagen dürfen nur zur Finanzierung
 der Familienzulagen und zur Deckung der Verwaltungskosten verwendet
 werden.
+
 2
 
 Die Revisionsstelle der jeweiligen Familienausgleichskasse hat zu prüfen,
@@ -213,7 +220,8 @@ a)
 b)
 c)
 
-die vom Kanton anerkannten beruflichen oder zwischenberuflichen Familienausgleichskassen;
+die vom Kanton anerkannten beruflichen oder zwischenberuflichen
+Familienausgleichskassen;
 die kantonale Familienausgleichskasse;
 die von AHV-Ausgleichskassen geführten Familienausgleichskassen.
 
@@ -222,7 +230,18 @@ die von AHV-Ausgleichskassen geführten Familienausgleichskassen.
 Die Familienausgleichskassen gemäss Abs. 1 lit. a und c haben ihre Organisation, ihre Aufgaben, ihre Leistungen und deren Finanzierung in einem
 Reglement festzuhalten. Dieses Reglement sowie spätere Änderungen sind
 dem zuständigen Departement zur Genehmigung zu unterbreiten.
+
+1)
+
+4
+
+AHVG (SR 831.10)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 11
+
+822.41
 
 Anerkannte Familienausgleichskassen
 
@@ -232,8 +251,8 @@ Als Durchführungsorgane nach Art. 10 Abs. 1 lit. a werden Familienausgleichskas
 a)
 b)
 c)
+
 d)
-2
 
 ihnen mindestens fünf Arbeitgebende angehören,
 sie mindestens 1'000 Arbeitnehmende beschäftigen,
@@ -241,15 +260,10 @@ sie Gewähr bieten für eine rechtmässige Tätigkeit nach Bundesrecht
 sowie nach diesem Gesetz und,
 sie die Geschäftsführung ordnungsgemäss besorgen.
 
+2
+
 Der Regierungsrat regelt das Verfahren. Das zuständige Departement entscheidet über die Anerkennung.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
 Art. 12
-
-822.41
 
 Widerruf der Anerkennung
 
@@ -264,7 +278,8 @@ Kantonale Familienausgleichskasse
 
 1
 
-Unter dem Namen „Familienausgleichskasse Appenzell Ausserrhoden“ besteht eine kantonale Familienausgleichskasse als selbständige öffentlichrechtliche Anstalt mit Sitz in Herisau.
+Unter dem Namen „Familienausgleichskasse Appenzell Ausserrhoden“
+besteht eine kantonale Familienausgleichskasse als selbständige öffentlichrechtliche Anstalt mit Sitz in Herisau.
 2
 
 Die Führung der kantonalen Familienausgleichskasse ist der Ausgleichskasse Appenzell Ausserrhoden übertragen.
@@ -285,7 +300,13 @@ Den Familienausgleichskassen obliegt die Durchführung der Gesetzgebung über di
 2
 
 Die Familienausgleichskassen können die Auszahlung der Familienzulagen für Arbeitnehmende den Arbeitgebenden übertragen.
+
+5
+
+822.41
 Art. 16
+
+Ausserrhodische Gesetzessammlung
 
 Aufgaben der Arbeitgebenden
 
@@ -301,20 +322,14 @@ Anschluss an die kantonale Familienausgleichskasse
 
 Der kantonalen Familienausgleichskasse werden alle Arbeitgebenden und
 Selbständigerwerbenden angeschlossen, die nicht einer anderen Familienausgleichskasse angehören.
-
-5
-
-822.41
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Nichterwerbstätige sind der kantonalen Familienausgleichskasse unterstellt. Der Kanton und die Gemeinden sowie weitere Körperschaften, Betriebe und Anstalten des öffentlichen Rechts werden der kantonalen Familienausgleichkasse angeschlossen, sofern sie nicht der Familienausgleichskasse der Eidgenössischen Ausgleichskasse angehören.
 3
 
 Der Anschluss an eine andere Familienausgleichskasse ist nur möglich,
-wenn gleichzeitig eine Kassenzugehörigkeit gemäss Art. 64 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung1) gegeben ist.
+wenn gleichzeitig eine Kassenzugehörigkeit gemäss Art. 64 des Bundesge1)
+setzes über die Alters- und Hinterlassenenversicherung gegeben ist.
 Art. 18
 
 Auflösung von Familienausgleichskassen
@@ -334,24 +349,11 @@ Aufsicht
 1
 
 Das zuständige Departement übt die Aufsicht über die Durchführung dieses Gesetzes aus.
+
 2
 
 Die Familienausgleichskassen, die Arbeitgebenden sowie die dem Gesetz
 unterstellten Selbständigerwerbenden haben alle Auskünfte zu erteilen, welche für die Wahrnehmung der Aufsicht erforderlich sind.
-Art. 20
-1
-
-Kontrolle
-
-Die Familienausgleichskassen sind jährlich zu kontrollieren.
-
-2
-
-Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind
-periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
-3
-
-Der Regierungsrat erlässt Bestimmungen zur Revision der Familienausgleichskassen.
 
 1)
 
@@ -361,10 +363,25 @@ AHVG (SR 831.10)
 
 Ausserrhodische Gesetzessammlung
 
-Art. 21
+Art. 20
 1
 
 822.41
+
+Kontrolle
+
+Die Familienausgleichskassen sind jährlich zu kontrollieren.
+
+2
+
+Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind
+periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
+
+3
+
+Der Regierungsrat erlässt Bestimmungen zur Revision der Familienausgleichskassen.
+Art. 21
+1
 
 Steuerbefreiung
 
@@ -383,7 +400,9 @@ Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
 2
 
 Soweit dieses Gesetz nichts anderes bestimmt, finden die Bestimmungen
-des Bundesgesetzes über die Alters- und Hinterlassenenversicherung1) sinngemäss Anwendung, insbesondere für:
+1)
+des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
+sinngemäss Anwendung, insbesondere für:
 a)
 b)
 c)
@@ -398,7 +417,6 @@ k)
 l)
 m)
 n)
-
 1)
 
 Beiträge,
@@ -429,10 +447,9 @@ Amtshilfe
 
 1
 
-Die diesem Gesetz unterstellten Personen, die Arbeitgebenden, die Verwaltungs- und Rechtspflegeorgane, insbesondere die zuständigen Steuerbehörden und die AHV-Zweigstellen, sind verpflichtet, den zuständigen Organen kostenlos die für den Vollzug dieses Gesetzes erforderlichen Auskünfte
-zu erteilen und die erforderlichen Unterlagen einzureichen. Daten können
-den zuständigen Stellen elektronisch zur Verfügung gestellt oder von diesen
-beim Dateninhaber abgerufen werden.
+Die diesem Gesetz unterstellten Personen, die Arbeitgebenden, die Verwaltungs- und Rechtspflegeorgane, insbesondere die zuständigen Steuerbehörden und die AHV-Zweigstellen, sind verpflichtet, den zuständigen Organen kostenlos die für den Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen einzureichen. Daten
+können den zuständigen Stellen elektronisch zur Verfügung gestellt oder
+von diesen beim Dateninhaber abgerufen werden.
 
 VII. Schluss- und Übergangsbestimmungen
 Art. 24
@@ -461,6 +478,7 @@ Art. 26
 
 Leistungen, welche die Zeit vor Inkrafttreten dieses Gesetzes betreffen,
 werden nach bisherigem Recht nachbezahlt oder zurückgefordert.
+
 2
 
 Beiträge, welche für die Zeit vor Inkrafttreten dieses Gesetzes geschuldet
@@ -471,7 +489,7 @@ Aufhebung bisherigen Rechts
 
 1
 
-Das Gesetz über die Kinderzulagen vom 29. April 19841) wird aufgehoben.
+Das Gesetz über die Kinderzulagen vom 29. April 1984 wird aufgehoben.
 
 1)
 
@@ -479,21 +497,27 @@ bGS 822.41 (lf. Nr. 820)
 
 8
 
+1)
+
+822.41
+
 Ausserrhodische Gesetzessammlung
 
 Art. 28
-
-822.41
 
 Referendum und Inkrafttreten
 
 1
 
-Dieses Gesetz untersteht dem fakultativen Referendum.1)
+Dieses Gesetz untersteht dem fakultativen Referendum.
+
+1)
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten.2)
+Der Regierungsrat bestimmt das Inkrafttreten.
+
+2)
 
 1)
 
@@ -504,3 +528,107 @@ S. 179)
 vom 16. Dezember 2008, Abl. 2008, S. 1288).
 
 9
+
+822.41
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.02.2013
+11.02.2013
+11.02.2013
+11.02.2013
+11.02.2013
+11.02.2013
+11.02.2013
+
+10
+
+Inkrafttreten
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+
+Element
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 2
+Art. 8 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+
+Ausserrhodische Gesetzessammlung
+
+822.41
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 2
+Art. 8 Abs. 1
+
+Beschluss
+11.02.2013
+11.02.2013
+11.02.2013
+11.02.2013
+11.02.2013
+11.02.2013
+11.02.2013
+
+Inkrafttreten
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+1255 / 2013, S. 553
+
+11
