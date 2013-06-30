@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.1"
 title: "Loi d'application de la législation fédérale sur la protection de la population et sur la protection civile"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/56725/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/214826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10743"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'application de la législation fédérale sur la protection de
 la population et sur la protection civile (LA-LPPCi)1)
 
 Etat au
-er
-1 janvier 2011
+1er juillet 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la population et sur la protection civile, du
@@ -43,11 +42,11 @@ La présente loi a pour but dans les limites fixées par le droit
 a) de mettre sur pied un système de protection de la population en cas de
 catastrophe et de situation d'urgence, en assurant la coordination de l'action
 des organisations partenaires prévues à cet effet;
-b) de régler l'organisation, l'instruction, l'état de préparation et l'engagement
-des organisations partenaires au service de la protection de la population;
+b) de régler l'organisation, l'instruction, l'état de préparation et l'engagement des
+organisations partenaires au service de la protection de la population;
 c) d'assurer la conduite des opérations;
-d) de mettre en place la préparation de l'infrastructure de protection en
-fonction de l'évolution de la situation et des risques;
+d) de mettre en place la préparation de l'infrastructure de protection en fonction
+de l'évolution de la situation et des risques;
 e) de garantir l'approvisionnement de la population en biens vitaux.
 2
 
@@ -65,26 +64,20 @@ de la population et de la protection civile.
 
 Il réalise le système coordonné de protection de la population et désigne à cet
 effet l'organe de conduite cantonal.
-
-1)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-o
-FO 2004 N 80
-2)
-RS 520.1
-3)
-RS 520.11
-
-1
-
-521.1
 3
 
 En collaboration avec les communes, il crée des organisations de protection
 civile (OPC) dont il arrête le nombre, la composition et les missions.
+1)
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+FO 2004 No 80
+2) RS 520.1
+3) RS 520.11
+
+1
+
+521.1
 4
 
 Il veille à ce que les communes soient équitablement représentées au sein
@@ -93,21 +86,40 @@ du centre de secours et de l'OPC.
 5
 
 Il est autorisé à conclure des conventions avec d'autres cantons ou d'autres
-régions limitrophes, à participer ou à collaborer à des organisations
-particulières, publiques ou privées.
+régions limitrophes, à participer ou à collaborer à des organisations particulières,
+publiques ou privées.
+Conseil de la
+protection de la
+population
+
+Art. 2a4) 1Le Conseil d'Etat désigne un Conseil de la protection de la population
+au début de chaque période législative. Ce conseil compte notamment un
+représentant de l'ECAP, les responsables de la protection de la population des
+communes de plus de 10.000 habitants et des responsables d'entreprises
+présentant un risque important en matière de protection de la population.
+2
+
+Le Conseil de la protection de la population est un organe consultatif.
+
+3
+
+Il a notamment pour compétences de se prononcer sur les questions générales
+relatives à la sécurité publique dans le canton, d'émettre des recommandations
+et de créer des groupes de travail ou des questions spécifiques ayant trait à la
+protection de la population.
 Département
 
-Art. 3 1Le département désigné par le Conseil d'Etat (ci-après: le
-département) met en œuvre et coordonne la politique cantonale en matière de
-protection de la population et de la protection civile.
+Art. 3 1Le département désigné par le Conseil d'Etat (ci-après: le département)
+met en œuvre et coordonne la politique cantonale en matière de protection de
+la population et de la protection civile.
 2
 
 Il est chargé de l'exécution des lois, ordonnances, arrêtés et règlements
 fédéraux et cantonaux.
 3
 
-Pour l'exécution de ses tâches, le département dispose notamment d'un
-service spécialisé (ci-après: le service).
+Pour l'exécution de ses tâches, le département dispose notamment d'un service
+spécialisé (ci-après: le service).
 4
 
 Le département collabore avec les autres départements et services concernés
@@ -121,13 +133,13 @@ communes par la législation fédérale ou cantonale et qui ne sont pas dévolue
 2
 
 Il est en particulier tenu de participer à la mise en place d'une organisation
-d'intervention comprenant notamment des unités de police, de police du feu,
-de santé publique, de services techniques et de protection civile.
+d'intervention comprenant notamment des unités de police, de police du feu, de
+santé publique, de services techniques et de protection civile.
 3
 
-Les communes sont tenues de coopérer pour mettre en place une
-organisation collective d'intervention en désignant les membres ou les services
-auxquels elles délèguent une partie de leurs attributions.
+Les communes sont tenues de coopérer pour mettre en place une organisation
+collective d'intervention en désignant les membres ou les services auxquels
+elles délèguent une partie de leurs attributions.
 Service
 
 Art. 5 1Le service est l'organe d'exécution du département en matière de
@@ -139,9 +151,20 @@ tâches et ses attributions sont fixées par le Conseil d'Etat.
 Organe de
 conduite
 
-Art. 6 L'organe de conduite cantonal est l'instrument à la disposition du
+4)
+
+2
+
+Introduit par L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1er juillet 2013
+
+521.1
+Art. 65) 1L'organe de conduite cantonal est l'instrument à la disposition du
 Conseil d'Etat pour la conduite et la maîtrise d'événements extraordinaires ou
 de situations urgentes.
+2
+
+Il constitue également un élément de veille permanente pour détecter les
+événements pouvant menacer la sécurité du canton.
 
 CHAPITRE 3
 Protection de la population
@@ -151,36 +174,33 @@ Missions
 Art. 7 Les tâches de l'organe de conduite cantonal sont principalement les
 suivantes:
 a) évaluer les risques et menaces;
-
-2
-
-521.1
 b) préparer, planifier et coordonner les moyens et mesures nécessaires pour
-faire face aux menaces, aux catastrophes et aux situations extraordinaires
-et d'urgence;
+faire face aux menaces, aux catastrophes et aux situations extraordinaires et
+d'urgence;
 c) rendre efficaces et rapides les secours en cas de catastrophes;
-d) maintenir le fonctionnement de l'Etat dans les situations extraordinaires et
-en cas de conflit armé;
+d) maintenir le fonctionnement de l'Etat dans les situations extraordinaires et en
+cas de conflit armé;
 e) régir l'activité des organisations partenaires.
+
 Structure
 
-Art. 8 1Sous l'autorité de l'organe de conduite cantonal, le système
-coordonné de protection de la population regroupe des membres de la
-protection civile, des corps de police et des sapeurs-pompiers, des services de
-santé publique et des services techniques.
+Art. 8 1Sous l'autorité de l'organe de conduite cantonal, le système coordonné
+de protection de la population regroupe des membres de la protection civile, des
+corps de police et des sapeurs-pompiers, des services de santé publique et des
+services techniques.
 2
 
 Il peut faire appel à d'autres institutions, publiques ou privées par le biais de
 mandats de prestations.
 Conduite
 
-Art. 9 1Le Conseil d'Etat est chargé d'organiser la conduite de toute
+Art. 96) 1Le Conseil d'Etat est chargé d'organiser la conduite de toute
 intervention de façon différenciée selon l'importance ou la durée des
 événements à circonscrire.
 2
 
-Il veille à ce que chaque entité du système coordonné soit représentée au
-sein de l'organe de conduite cantonal.
+Il veille à ce que chaque entité du système coordonné soit représentée au sein
+de l'organe de conduite cantonal.
 3
 
 Il fixe les compétences respectives de l'organe de conduite cantonal et de la
@@ -188,7 +208,8 @@ direction générale des opérations sur place.
 4
 
 Au besoin, l'organe de conduite cantonal peut requérir l'aide de spécialistes
-issus du personnel des administrations cantonale et communale.
+issus du personnel des administrations cantonale, communales, ainsi que du
+secteur privé.
 Conduite régionale Art. 10
 
 1
@@ -198,8 +219,17 @@ conduite puisse être mobilisée en cas d'intervention régionale.
 2
 
 La composition de l'organe de conduite se détermine en fonction de
-l'événement intéressé et comprend les responsables des entités concernées
-par ce dernier.
+l'événement intéressé et comprend les responsables des entités concernées par
+ce dernier.
+5)
+6)
+
+Introduit par L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
+Teneur selon L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1er juillet 2013
+
+3
+
+521.1
 Collaboration
 intercantonale
 
@@ -216,8 +246,8 @@ Art. 12 1Le département organise des cours de base et de perfectionnement
 destinés à l'instruction des membres des organes de conduite cantonaux.
 2
 
-Il peut imposer à ces derniers la fréquentation des cours d'instruction
-proposés par la Confédération.
+Il peut imposer à ces derniers la fréquentation des cours d'instruction proposés
+par la Confédération.
 b) des
 organisations
 partenaires
@@ -226,30 +256,70 @@ Art. 13 Chaque organisation partenaire organise des cours pour dispenser
 l'instruction technique qui lui est spécifique en tenant compte de l'expérience et
 des connaissances acquises auprès des autres organisations.
 
-3
+c) aux membres
+des exécutifs
+cantonaux et
+communaux
 
-521.1
-Section 3: Information, alarme et état de préparation
-Information et
-alarme
-
-Art. 14 1Le Conseil d'Etat arrête les dispositions nécessaires pour informer la
-population des dangers auxquels elle est exposée ainsi que des possibilités et
-des mesures de protection existantes.
+Art. 13a7) 1Les membres des autorités exécutives cantonale et communales
+sont tenus de se former à la gestion des événements pour pouvoir, cas échéant,
+participer à la procédure de conduite en cas de catastrophes et de situations
+extraordinaires d'urgence.
 2
 
-Il institue les organes chargés de donner l'alerte, de transmettre l'alarme à la
-population et de diffuser les consignes sur le comportement à adopter.
+A cet effet, le département organise les cours de base et de perfectionnement.
+
+Section 3: alarme, information, centrales d'appels, état de préparation 8)
+Alarme et
+information à la
+population
+
+Art. 149) 1Le Conseil d'Etat est compétent pour transmettre l'alarme à la
+population et l'informer des dangers auxquels elle s'expose ainsi que des
+possibilités et des mesures de protection existantes, et ce pour l'ensemble des
+domaines du système coordonné de protection de la population.
+2
+
+Il institue les organes chargés de donner l'alerte et de diffuser les consignes sur
+le comportement à adopter.
+Alarme et
+engagement des
+forces
+d'intervention
+
+Art. 14a10) Le Conseil d'Etat arrête les dispositions nécessaires pour la
+transmission de l'alarme à l'ensemble des intervenants de la protection de la
+population et pour l'engagement de ces derniers en cas d'appels d'urgence.
+
+Centrales d'appels Art. 14b11) 1Le Conseil d'Etat met en place l'organisation et l'exploitation de
+d'urgence
+centrales d'appels d'urgence dans le domaine du feu et de la police.
+2
+
+Il peut à cet effet collaborer avec d'autres cantons.
+
 Etat de
 préparation
 
 Art. 15 1Le Conseil d'Etat est l'autorité compétente pour décider de l'état de
 préparation en cas de catastrophes et de situation d'urgence.
+Il crée les bases nécessaires à la mise en œuvre des moyens différenciés
+d'intervention en fonction de l'accroissement du danger, en ce qui concerne l'état
 2
 
-Il crée les bases nécessaires à la mise en œuvre des moyens différenciés
-d'intervention en fonction de l'accroissement du danger, en ce qui concerne
-l'état de préparation des systèmes d'alarme, des organes de conduite, des
+7)
+
+Introduit par L du 27 juin 2012 (RSN; 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
+Teneur selon L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1er juillet 2013
+9) Teneur selon L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1er juillet 2013
+10) Introduit par L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
+11) Introduit par L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
+8)
+
+4
+
+521.1
+de préparation des systèmes d'alarme, des organes de conduite, des
 organisations partenaires et des ouvrages de protection.
 
 CHAPITRE 4
@@ -303,10 +373,6 @@ a) en général
 
 Art. 19 1En cas de catastrophe, en situation d'urgence ou encore lors
 d'événements non exceptionnels, les membres des OPC sont convoqués:
-
-4
-
-521.1
 a) par le département, lorsqu'il s'agit d'intervenir sur le territoire cantonal, dans
 d'autres cantons ou à l'étranger dans une région frontalière;
 b) par l'organe compétent de l'OPC lorsqu'il s'agit d'intervenir sur le territoire
@@ -315,8 +381,8 @@ attribué à celle-ci.
 
 En cas d'urgence, et lorsque les autorités mentionnées à l'alinéa 1 ne peuvent
 être atteintes, le service chargé de la protection civile dans le canton prend les
-mesures provisoires commandées par les circonstances. Il en informe sans
-délai l'autorité chargée de convoquer.
+mesures provisoires commandées par les circonstances. Il en informe sans délai
+l'autorité chargée de convoquer.
 3
 
 Le Conseil d'Etat arrête les règles applicables à la convocation.
@@ -326,10 +392,13 @@ b) en particulier
 Art. 20 1Les membres des OPC peuvent être convoqués pour des
 interventions au profit de la collectivité ainsi que pour des travaux de remise en
 état.
+5
+
+521.1
 2
 
-Le service accorde les autorisations nécessaires et statue sur la répartition
-des frais.
+Le service accorde les autorisations nécessaires et statue sur la répartition des
+frais.
 Tenue des
 contrôles
 
@@ -345,8 +414,8 @@ l'instruction de base, aux cours de cadres, de spécialistes et de
 perfectionnement.
 2
 
-Les OPC sont chargées de convoquer les personnes astreintes à des cours
-de répétition.
+Les OPC sont chargées de convoquer les personnes astreintes à des cours de
+répétition.
 b) ajournement du
 service
 
@@ -378,9 +447,6 @@ besoins des organisations partenaires.
 
 Les frais d'acquisition et d'entretien du matériel sont supportés par les OPC.
 
-5
-
-521.1
 Section 4: Ouvrages de protection
 Tâches du Conseil Art. 26 1Le Conseil d'Etat veille à l'exécution des prescriptions fédérales et
 d'Etat
@@ -403,8 +469,12 @@ b) permettre aux propriétaires de renoncer à la réalisation d'abris de protec
 civile lorsque les places protégées existantes couvrent les besoins de
 l'ensemble d'une région, pour autant qu'ils s'acquittent de la contribution de
 remplacement;
-c) désigner l'autorité chargée de statuer sur les litiges auxquels peut donner
-lieu la contribution de remplacement due par les propriétaires d'immeubles
+
+6
+
+521.1
+c) désigner l'autorité chargée de statuer sur les litiges auxquels peut donner lieu
+la contribution de remplacement due par les propriétaires d'immeubles
 dispensés d'aménager un abri conformément aux prescriptions en vigueur;
 d) désigner l'autorité chargée de pourvoir, aux frais du responsable, à
 l'exécution des aménagements prescrits qui n'ont pas été exécutés.
@@ -428,19 +498,19 @@ protégées de la protection de la population conformément aux prescriptions
 fédérales.
 b) des communes
 
-Art. 29 1A la demande du Conseil d'Etat, les communes sont tenues de
-réaliser des abris publics permettant de couvrir les besoins en places
-protégées de l'ensemble de leur population.
+Art. 29 1A la demande du Conseil d'Etat, les communes sont tenues de réaliser
+des abris publics permettant de couvrir les besoins en places protégées de
+l'ensemble de leur population.
 2
 
-Elles veillent à équiper, à entretenir et à moderniser les abris publics
-existants.
+Elles veillent à équiper, à entretenir et à moderniser les abris publics existants.
+
 c) des
 propriétaires
 
 Art. 30 1Lors de la construction de maisons d'habitation, de homes et
-d'hôpitaux, les propriétaires d'immeubles doivent réaliser des abris, les
-équiper, et par la suite les entretenir.
+d'hôpitaux, les propriétaires d'immeubles doivent réaliser des abris, les équiper,
+et par la suite les entretenir.
 2
 
 A défaut de réalisation, ils doivent verser la contribution de remplacement.
@@ -450,8 +520,6 @@ A défaut de réalisation, ils doivent verser la contribution de remplacement.
 Les dispositions fédérales
 d'accumulation sont réservées.
 Biens culturels
-
-6
 
 concernant
 
@@ -464,8 +532,6 @@ d'ouvrages
 Art. 31 1L'Etat peut obliger les propriétaires et les possesseurs de biens
 culturels meubles et immeubles à prendre ou à tolérer des mesures de
 construction destinées à protéger ces biens.
-
-521.1
 2
 
 La législation cantonale sur la protection des biens culturels est réservée.
@@ -486,8 +552,8 @@ protégées.
 2
 
 Elles peuvent accessoirement servir à couvrir les frais d'entretien des abris
-publics et ceux des constructions protégées, les frais d'équipement des abris
-sis dans les bâtiments appartenant aux collectivités publiques et les frais de
+publics et ceux des constructions protégées, les frais d'équipement des abris sis
+dans les bâtiments appartenant aux collectivités publiques et les frais de
 contrôle périodique des abris.
 3
 
@@ -497,6 +563,10 @@ contributions peuvent être affectées à d'autres mesures de protection civile.
 
 Le Conseil d'Etat arrête les dispositions concernant l'utilisation des
 contributions de remplacement.
+
+7
+
+521.1
 b) calcul
 
 Art. 34 1Les contributions de remplacement sont fixées conformément aux
@@ -512,29 +582,28 @@ des abris et des
 constructions
 protégées
 
-Art. 35 1Les frais d'entretien des abris publics et autres aménagements sont
-à la charge des communes.
+Art. 35 1Les frais d'entretien des abris publics et autres aménagements sont à
+la charge des communes.
 2
 
-Les frais d'entretien des constructions protégées sont à la charge des OPC
-qui ont l'obligation de les entretenir, à l'exception des unités d'hôpital protégé.
-Elles utilisent à cet effet la contribution forfaitaire versée par la Confédération.
+Les frais d'entretien des constructions protégées sont à la charge des OPC qui
+ont l'obligation de les entretenir, à l'exception des unités d'hôpital protégé. Elles
+utilisent à cet effet la contribution forfaitaire versée par la Confédération.
 
 Section 5: Financement
 a) répartition des
 coûts
 
-Art. 36 1Les frais des OPC sont supportés par les communes selon une clé
-de répartition.
+Art. 36 1Les frais des OPC sont supportés par les communes selon une clé de
+répartition.
 2
 
-Pour garantir une répartition équitable des coûts pour chaque OPC, les
-comités directeurs sont tenus d'établir un budget, contrôlé et approuvé par le
-service.
+Pour garantir une répartition équitable des coûts pour chaque OPC, les comités
+directeurs sont tenus d'établir un budget, contrôlé et approuvé par le service.
 3
 
-Le service fixe un coût global par habitant en fonction des différentes
-dépenses des OPC et de la participation cantonale.
+Le service fixe un coût global par habitant en fonction des différentes dépenses
+des OPC et de la participation cantonale.
 4
 
 Un fonds cantonal est créé aux fins d'assurer les dépenses occasionnées par
@@ -549,15 +618,13 @@ b) instruction
 Art. 37 Les frais des cours d'instruction de base, de cadres, de spécialistes et
 de perfectionnement sont à la charge de l'Etat, ceux de répétition à la charge
 des OPC.
-7
 
-521.1
 c) charges
 salariales
 
 Art. 38 1Sur la base d'un tableau des fonctions établi pour chaque OPC par le
-département, l'Etat participe aux charges à raison de 20% de la masse
-salariale fixée par le Conseil d'Etat.
+département, l'Etat participe aux charges à raison de 20% de la masse salariale
+fixée par le Conseil d'Etat.
 2
 
 En contrepartie, les OPC mettent à disposition le personnel d'instruction
@@ -567,77 +634,65 @@ d) matériel et frais
 administratifs
 
 Art. 39 1Les frais d'acquisition du matériel, des véhicules, des systèmes
-d'alarme et de transmission de même que leurs frais d'entretien et
-d'exploitation sont à la charge des OPC.
+d'alarme et de transmission de même que leurs frais d'entretien et d'exploitation
+sont à la charge des OPC.
 2
 
 Les frais administratifs liés au fonctionnement et à l'équipement des OPC
 incombent à ces dernières.
 e) abris publics
 
-Art. 40 Les communes assument le financement de la construction et de
-l'entretien des abris publics non couverts par les contributions de
-remplacement.
+8
 
+Art. 40 Les communes assument le financement de la construction et de
+l'entretien des abris publics non couverts par les contributions de remplacement.
+
+521.1
 f) divers
 
 Art. 41 L'Etat peut prendre à sa charge, totalement ou partiellement, des
 actions spéciales menées ponctuellement en vue d'uniformiser l'acquisition de
 matériel, de véhicules, de systèmes d'alarme ou de transmission.
 
-CHAPITRE 4A4)
+CHAPITRE 4A12)
 Approvisionnement économique du pays
 Conseil d'Etat
 
-Art. 41a5) 1Le Conseil d'Etat est chargé d'édicter les dispositions relatives à
+Art. 41a13) 1Le Conseil d'Etat est chargé d'édicter les dispositions relatives à
 l'exécution des mesures fédérales pour assurer l'approvisionnement
-économique du canton en biens et en services d'importance vitale lors de
-graves pénuries auxquelles l'économie n'est pas en mesure de remédier par
-ses propres moyens.
-2
-
+économique du canton en biens et en services d'importance vitale lors de graves
+pénuries auxquelles l'économie n'est pas en mesure de remédier par ses
+propres moyens.
 Il désigne le département chargé de mettre en œuvre les mesures
 d'approvisionnement économique.
+2
 
 Section 6: Procédure et voies de droit
-CHAPITRE 4B6)
+CHAPITRE 4B14)
 Procédure, voies de droit et dispositions pénales
 Procédure
 
-Art. 427) 1La procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19798).
+Art. 4215) 1La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197916).
 2
 
 Abrogé
 
-4)
-5)
-6)
-7)
-8)
-
-8
-
-Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
-Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
-Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
-RSN 152.130
-
-521.1
 Voies de droit
 a) en général
 
-Art. 42a9) Les décisions prises en application de la présente loi et de ses
+Art. 42a17) Les décisions prises en application de la présente loi et de ses
 dispositions d'exécution peuvent faire l'objet d'un recours au département puis
 au Tribunal cantonal, conformément à la LPJA.
 
 b) en matière
-Art. 42b10) 1Les décisions en matière d'approvisionnement économique
-d'approvisionne peuvent faire l'objet d'une opposition écrite dans les dix jours auprès de
+d'approvisionne
 -ment
-l'autorité qui les a rendues.
 économique
+
+Art. 42b18) 1Les décisions en matière d'approvisionnement économique
+peuvent faire l'objet d'une opposition écrite dans les dix jours auprès de l'autorité
+qui les a rendues.
 2
 
 La décision sur opposition est susceptible d'un recours au département
@@ -654,17 +709,35 @@ L'opposition et le recours n'ont pas d'effet suspensif.
 Prétentions
 pécuniaires
 
-Art. 4311) 1Le Tribunal cantonal est l'autorité compétente pour statuer en
-première instance dans le cadre de la législation fédérale sur les dommagesintérêts et les actions récursoires liées à des prestations de service organisées
+Art. 4319) 1Le Tribunal cantonal est l'autorité compétente pour statuer en
+première instance dans le cadre de la législation fédérale sur les dommages12)
+
+Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
+Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
+14) Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
+15) Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
+16) RSN 152.130
+17) Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
+(FO 2010 N° 45) avec effet au 1er janvier 2011
+18) Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
+(FO 2010 N° 45) avec effet au 1er janvier 2011
+19) Teneur selon L du 29 septembre 2009 (FO 2009 N° 41) et L du 2 novembre 2010 (FO 2010
+N° 45) avec effet au 1er janvier 2011
+13)
+
+9
+
+521.1
+intérêts et les actions récursoires liées à des prestations de service organisées
 par la commune ou l'Etat.
 2
 
 La LPJA est au surplus applicable.
 
-Section 712)
+Section 720)
 Avertissement
 
-Art. 4413)
+Art. 4421)
 dossier.
 
 1
@@ -685,7 +758,7 @@ Disposition
 abrogée
 
 Art. 45 La loi d'exécution de la législation fédérale sur la protection civile, du
-20 novembre 199614), est abrogée.
+20 novembre 199622), est abrogée.
 
 Référendum
 
@@ -694,33 +767,20 @@ Art. 46 La présente loi est soumise au référendum facultatif.
 Promulgation et
 entrée en vigueur
 
-Art. 47 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
+Art. 47 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
+de la présente loi.
 2
 
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 1er décembre 2004.L'entrée en vigueur
 est fixée avec effet au 1er janvier 2005.
-9)
 
-Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
-er
-(FO 2010 N° 45) avec effet au 1 janvier 2011
-10)
-Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
-er
-(FO 2010 N° 45) avec effet au 1 janvier 2011
-11)
-Teneur selon L du 29 septembre 2009 (FO 2009 N° 41) et L du 2 novembre 2010 (FO 2010
-er
-N° 45) avec effet au 1 janvier 2011
-12)
+20)
+
 Abrogée par L du 29 septembre 2009 (FO 2009 N° 41)
-13)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-14)
-FO 1996 N° 90
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+22) FO 1996 N° 90
+21)
 
-9
+10
