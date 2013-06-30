@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.210.2"
 title: "Ausführungsbestimmungen über die berufliche Vorsorge"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/83168/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/83170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16838"
 format: "pdf-layout"
 ---
@@ -21,18 +21,20 @@ beschliesst:
 
 # I. Geltungsbereich, Aufsichtsbehörde
 
-###### § 1 Geltungsbereich
+###### § 1[^4] Geltungsbereich
 
-<sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über folgende Vorsorgeeinrichtungen mit Sitz in einem der Konkordatskantone:
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über folgende Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, mit Sitz in einem der Konkordatskantone:
 
-- a) Vorsorgeeinrichtungen des privaten und des öffentlichen Rechts, die an der Durchführung der obligatorischen Versicherung gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) teilnehmen (Art. 48 ff. BVG);
-- b) Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind (Art. 89<sup>bis</sup> Abs. 6 ZGB).
+- a) Vorsorgeeinrichtungen des privaten und des öffentlichen Rechts, die an der Durchführung der obligatorischen Versicherung gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)4 teilnehmen (Art. 48 ff. BVG),
+- b) Personalfürsorgestiftungen, die, ohne an der obligatorischen Versicherung teilzunehmen, auf dem Gebiet der beruflichen Alters-, Hinterlassenen- und Invalidenvor-sorge tätig sind (Art. 89a Abs. 6 ZGB),
+- c) Freizügigkeitsstiftungen (Art. 10 Abs. 3 FZV6),
+- d) Säule-3a-Stiftungen (Art. 1 Abs. 1 Bst. b und Abs. 3 BVV 37).
 
-<sup>2</sup> Die Ausführungsbestimmungen sind nicht anwendbar auf Vorsorgeeinrichtungen, die unter der Aufsicht des Bundes stehen (Art. 61 Abs. 2 BVG).
+<sup>2</sup> Die Ausführungsbestimmungen sind nicht anwendbar auf Stiftungen, die unter Aufsicht des Bundes stehen (Art. 64a Abs. 2 BVG).
 
-###### § 2 Aufsichtsbehörde
+###### § 2[^5] Aufsichtsbehörde
 
-Die Aufsicht über die Vorsorgeeinrichtungen im Sinne von Art. 61 Abs. 1 BVG wird von der Geschäftsstelle des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet) ausgeübt.
+Aufsichtsbehörde über die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, ist im Sinn von Art. 61 Abs. 1 BVG die Geschäftsstelle des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet).
 
 # II. Aufgaben der Aufsichtsbehörde
 
@@ -44,58 +46,58 @@ Die Aufsicht über die Vorsorgeeinrichtungen im Sinne von Art. 61 Abs. 1 BVG wir
 
 <sup>3</sup> Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen Weisungen und Richtlinien erlassen.
 
-###### § 4 Prüfung der Berichterstattung
+###### § 4[^6] Prüfung der Berichterstattung
 
-Die Aufsichtsbehörde prüft die Tätigkeitsberichte und Jahresrechnungen der Vorsorgeeinrichtungen und nimmt davon mittels Verfügung Kenntnis. Im Rahmen ihrer Kontrolle und der gesetzlichen Arbeitsteilung nimmt sie auch Einsicht in die Berichte der Kontrollstellen und der Experten für berufliche Vorsorge sowie in die Protokolle der Vorsorgeeinrichtungen. Sie ist befugt, weitere sachdienliche Unterlagen einzuverlangen.
+Die Aufsichtsbehörde prüft die Tätigkeitsberichte und Jahresrechnungen der Vorsorgeeinrichtungen sowie der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, und nimmt davon mittels Verfügung Kenntnis. Im Rahmen ihrer Kontrolle und der gesetzlichen Arbeitsteilung nimmt sie auch Einsicht in die Berichte der Revisions-stellen und der Experten für berufliche Vorsorge sowie in die Protokolle der Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen. Sie ist befugt, weitere sachdienliche Unterlagen einzuverlangen.
 
-###### § 5 Aufsichtsmittel
+###### § 5[^7] Aufsichtsmittel
 
 Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderlichen Massnahmen. Zu diesem Zweck stehen ihr insbesondere folgende Aufsichtsmittel zur Verfügung:
 
-- a) die Erteilung von verbindlichen Weisungen an die Organe der Vorsorgeeinrichtungen, an die Kontrollstellen und die Experten für berufliche Vorsorge;
-- b) die Ermahnung, die Verwarnung und die Abberufung von Organen;
-- c) die Einsetzung einer kommissarischen Verwaltung;
-- d) die Einsetzung einer ausserordentlichen Kontrollstelle;
-- e) die Aufhebung und Änderung von Entscheiden der Organe;
-- f) die Anordnung von Expertisen;
-- g) die Ersatzvornahme;
-- h) die Verhängung von Ordnungsbussen bis zu 4 000 Franken;
-- i) die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der Vorsorgeeinrichtung.
+- a) die Erteilung von verbindlichen Weisungen an die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, sowie an die Revisionsstellen und die Experten für berufliche Vorsorge,10
+- b) die Ermahnung, die Verwarnung und die Abberufung von Organen,
+- c) die Einsetzung einer amtlichen Verwaltung,
+- d) die Einsetzung einer ausserordentlichen Revisionsstelle,
+- e) die Aufhebung und Änderung von Entscheiden der Organe,
+- f) die Anordnung von Expertisen,
+- g) die Ersatzvornahme,
+- h) die Verhängung von Ordnungsbussen bis zu 4000 Franken,
+- i) die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der Vorsorgeeinrichtung oder der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient.
 
-###### § 6 Änderung der Stiftungsurkunde
+###### § 6[^8] Änderung der Stiftungsurkunde
 
-<sup>1</sup> Die Aufsichtsbehörde entscheidet auf Antrag des zuständigen Organs der Vorsorgeeinrichtung über die Änderungen der Stiftungsurkunde. Ihr Entscheid hat konstitutive Wirkung.
+<sup>1</sup> Die Aufsichtsbehörde entscheidet auf Antrag des zuständigen Organs der Vorsorgeeinrichtung oder der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient, über die Änderungen der Stiftungsurkunde. Ihr Entscheid hat konstitutive Wirkung.
 
 <sup>2</sup> Die Änderungen werden auf Veranlassung der Aufsichtsbehörde im Handelsregister eingetragen.
 
-###### § 7 Reglementsprüfung
+###### § 7[^9] Reglementsprüfung
 
-<sup>1</sup> Gestützt auf Art. 62 Abs. 1 Bst. a BVG und Art. 89<sup>bis</sup> Abs. 6 Ziff. 12 ZGB prüft die Aufsichtsbehörde im Sinne einer generell-abstrakten Normenkontrolle die reglementarischen Bestimmungen und deren Änderungen und nimmt davon Kenntnis. Sie kann die Korrektur oder Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen.
+<sup>1</sup> Gestützt auf Art. 62 Abs. 1 Bst. a BVG und Art. 89a Abs. 6 Ziff. 12 ZGB prüft die Aufsichtsbehörde im Sinne einer generell-abstrakten Normenkontrolle die reglementarischen Bestimmungen und deren Änderungen und nimmt davon Kenntnis. Sie kann die Korrektur oder Aufhebung von gesetzes- oder urkundenwidrigen Reglementsbestimmungen verfügen.
 
 <sup>2</sup> Gemäss Art. 53b Abs. 2 BVG prüft die Aufsichtsbehörde die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren zur Teilliquidation einer Vorsorgeeinrichtung und genehmigt diese durch Verfügung. Ihr Entscheid hat konstitutive Wirkung.
 
-###### § 8 Aufhebung der Vorsorgeeinrichtung, Vermögensübertragung und Liquidation
+###### § 8[^10] Aufhebung der Vorsorgeeinrichtung und der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient; Vermögensübertragung und Liquidation
 
-<sup>1</sup> Beschlüsse betreffend die globale Vermögensübertragung auf einen anderen Rechtsträger oder betreffend die Vermögensaufteilung sowie Beschlüsse über die Liquidation und die Fusion von Vorsorgeeinrichtungen bedürfen vor ihrem Vollzug der Genehmigung der Aufsichtsbehörde und soweit erforderlich der Eintragung des Übertragungsvertrages im Handelsregister.
+<sup>1</sup> Beschlüsse betreffend die globale Vermögensübertragung auf einen anderen Rechtsträger oder betreffend die Vermögensaufteilung sowie Beschlüsse über die Liquidation und die Fusion von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, bedürfen vor ihrem Vollzug der Genehmigung der Aufsichtsbehörde und soweit erforderlich der Eintragung des Übertragungsvertrages im Handelsregister.
 
 <sup>2</sup> Die Aufsichtsbehörde stellt die Aufhebung einer Stiftung fest, wenn ihr Zweck unerreichbar geworden ist (Art. 88 Abs. 1 ZGB).
 
-###### § 9 Beschwerden betreffend Informationsrechte
+###### § 9[^11] Beschwerden betreffend Informationsrechte
 
-Die Aufsichtsbehörde beurteilt als Beschwerdeinstanz Streitigkeiten betreffend das Recht der versicherten Person auf Informationen gemäss Art. 65a (Transparenz) und Art. 86b Abs. 2 BVG (Informationspflicht der Vorsorgeeinrichtungen). Dieses Verfahren ist gemäss Art. 62 Abs. 1 Bst. e BVG für die Versicherten in der Regel kostenlos.
+Die Aufsichtsbehörde beurteilt als Beschwerdeinstanz Streitigkeiten betreffend das Recht der versicherten Person auf Informationen gemäss Art. 65a (Transparenz) und Art. 86b Abs. 2 BVG (Information der Versicherten). Dieses Verfahren ist gemäss Art. 62 Abs. 1 Bst. e BVG für die Versicherten in der Regel kostenlos.
 
-###### § 10 Entscheide der Aufsichtsbehörde
+###### § 10[^12] Entscheide der Aufsichtsbehörde
 
-<sup>1</sup> Die Aufsichtsbehörde verfügt von Gesetzes wegen insbesondere:
+<sup>1</sup> Die Aufsichtsbehörde verfügt von Gesetzes wegen insbesondere
 
-- a) die Aufsichtsübernahme und die Entlassung von Vorsorgeeinrichtungen aus der Aufsicht;
-- b) die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen Register für berufliche Vorsorge;
-- c) die Änderung und Löschung im jeweiligen kantonalen Register für berufliche Vorsorge;
-- d) die Genehmigung des Schlussberichtes von im jeweiligen kantonalen Register zu löschenden Vorsorgeeinrichtungen;
-- e) die Änderung von Stiftungsurkunden;
-- f) den Zusammenschluss und die Aufhebung mit und ohne Liquidation von Vorsorgeeinrichtungen;
-- g) die Genehmigung des Verteilungsplans bei der Gesamtliquidation einer Vorsorgeeinrichtung (Art. 53c BVG);
-- h) die Genehmigung der reglementarischen Bestimmungen über die Teilliquidation (Art. 53b Abs. 2 BVG);
+- a) die Aufsichtsübernahme und die Entlassung von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, aus der Aufsicht,
+- b) die Registrierung von Vorsorgeeinrichtungen im jeweiligen kantonalen Register für berufliche Vorsorge,
+- c) die Änderung im und Streichung aus dem jeweiligen kantonalen Register für berufliche Vorsorge,
+- d) die Genehmigung des Schlussberichtes von im jeweiligen kantonalen Register zu streichenden Vorsorgeeinrichtungen,
+- e) die Änderung von Stiftungsurkunden,
+- f) den Zusammenschluss und die Aufhebung mit und ohne Liquidation von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen,
+- g) die Genehmigung des Verteilungsplans bei der Gesamtliquidation einer Vorsorge-einrichtung (Art. 53c BVG),
+- h) die Genehmigung der reglementarischen Bestimmungen über die Teilliquidation (Art. 53b Abs. 2 BVG),
 - i) behördliche Massnahmen zur Behebung von Mängeln.
 
 <sup>2</sup> Die Aufsichtsbehörde beurteilt ausserdem als Beschwerdeinstanz:
@@ -103,29 +105,29 @@ Die Aufsichtsbehörde beurteilt als Beschwerdeinstanz Streitigkeiten betreffend 
 - a) Anfechtungen der Rechtmässigkeit von reglementarischen Bestimmungen (Normenkontrolle);
 - b) Streitigkeiten betreffend das Recht der versicherten Person auf Informationen.
 
-# III. Aufgaben der Vorsorgeeinrichtungen
+# III.[^13] Aufgaben der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen
 
-###### § 11 Grundsatz
+###### § 11[^14] Grundsatz
 
-Die Organe der Vorsorgeeinrichtungen erfüllen die ihnen durch Gesetz, Verordnungen, Stiftungsurkunde und weitere Bestimmungen (Reglemente, aufsichtsbehördliche Weisungen) zugewiesenen Aufgaben.
+Die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, erfüllen die ihnen durch Gesetz, Verordnungen, Stiftungsurkunde und weitere Bestimmungen (Reglemente, aufsichtsbehördliche Weisungen) zugewiesenen Aufgaben.
 
-###### § 12 Jährliche Berichterstattung
+###### § 12[^15] Jährliche Berichterstattung
 
-<sup>1</sup> Die Vorsorgeeinrichtungen haben der Aufsichtsbehörde alljährlich ohne Verzug, jedoch spätestens sechs Monate nach Abschluss des Geschäftsjahres, die vollständigen Berichterstattungsunterlagen einzureichen.
+<sup>1</sup> Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, haben der Aufsichtsbehörde alljährlich ohne Verzug, jedoch spätestens sechs Monate nach Abschluss des Geschäftsjahres, die vollständigen Berichterstattungsunterlagen einzureichen.
 
 <sup>2</sup> Die Aufsichtsbehörde legt die Anforderungen an die Berichterstattung in Richtlinien fest.
 
-###### § 13 Reglemente
+###### § 13[^16] Reglemente
 
-<sup>1</sup> Die Vorsorgeeinrichtungen reichen der Aufsichtsbehörde ihre reglementarischen Bestimmungen und deren Änderungen unmittelbar nach dem Erlass durch das Organ unaufgefordert und in doppelter Ausfertigung inkl. Beschlussprotokoll zur Prüfung und Kenntnisnahme ein.
+<sup>1</sup> Die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, reichen der Aufsichtsbehörde ihre reglementarischen Bestimmungen und deren Änderungen unmittelbar nach dem Erlass durch das Organ unaufgefordert und in doppelter Ausfertigung inklusive Beschlussprotokoll zur Prüfung und Kenntnisnahme ein.
 
 <sup>2</sup> Bei der Aufhebung von Reglementen oder einzelnen Bestimmungen ist der Aufsichtsbehörde das entsprechende Beschlussprotokoll des Organs zuzustellen.
 
 # IV. Rechtspflege
 
-###### § 14 Entscheide der Aufsichtsbehörde
+###### § 14[^17] Entscheide der Aufsichtsbehörde
 
-Gegen Entscheide der Aufsichtsbehörde können die Betroffenen bei der Eidgenössischen Beschwerdekommission BVG Beschwerde führen (Art. 74 Abs. 2 Bst. a BVG und Art. 89<sup>bis</sup> Abs. 6 Ziff. 19 ZGB).
+Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG und Art. 89a Abs. 6 Ziff. 19 ZGB).
 
 ###### § 15 Streitigkeiten und Verantwortlichkeitsansprüche
 
@@ -133,7 +135,7 @@ Die Erledigung von Streitigkeiten und Verantwortlichkeitsansprüchen richtet sic
 
 # V. Gebühren
 
-###### § 16 Grundsatz
+###### § 16[^18] Grundsatz
 
 <sup>1</sup> Die Aufsichtsbehörde erhebt für ihre Tätigkeit Gebühren.
 
@@ -142,7 +144,7 @@ Die Erledigung von Streitigkeiten und Verantwortlichkeitsansprüchen richtet sic
 - a) einer jährlichen Aufsichtsgebühr,
 - b) Gebühren für Verfügungen und Dienstleistungen.
 
-<sup>3</sup> Die jährliche Aufsichtsgebühr wird auf Grund des Bruttovermögens und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen in Rechnung gestellt.
+<sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, in Rechnung gestellt.
 
 ###### § 17 Jährliche Aufsichtsgebühr
 
@@ -150,13 +152,35 @@ Die Erledigung von Streitigkeiten und Verantwortlichkeitsansprüchen richtet sic
 
 <sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
 
+###### § 17a[^19] Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe
+
+<sup>1</sup> Die Aufsichtsbehörde belastet die Kosten, die ihr nach den bundesrechtlichen Bestimmungen über die Oberaufsicht als jährliche Aufsichtsabgabe in Rechnung gestellt wer-den (Art. 64c BVG), den Vorsorgeeinrichtungen weiter.
+
+<sup>2</sup> Für die Weiterbelastung sind die für die Bemessung der jährlichen Aufsichtsabgabe massgebenden bundesrechtlichen Bestimmungen sinngemäss anwendbar.
+
 # VI. Schlussbestimmungen
 
 ###### § 18 Inkrafttreten
 
-Diese Ausführungsbestimmungen über die berufliche Vorsorge treten am 1. Januar 2006 in Kraft.[^4] Sie sind in den Publikationsorganen der Konkordatskantone zu veröffentlichen.
+Diese Ausführungsbestimmungen über die berufliche Vorsorge treten am 1. Januar 2006 in Kraft. Sie sind in den Publikationsorganen der Konkordatskantone zu veröffentlichen.[^20]
 
-[^1]: GS 21-35.
+[^1]: GS 21-35 mit Änderungen vom 28. November 2011 (GS 23-101) und vom 17. Mai 2013 (GS 23-102).
 [^2]: SR 831.40.
 [^3]: SRSZ 211.210.1.
-[^4]: Abl 2005 1684.
+[^4]: Fassung vom 17. Mai 2013.
+[^5]: Fassung vom 17. Mai 2013.
+[^6]: Fassung vom 17. Mai 2013.
+[^7]: Fassung vom 17. Mai 2013.
+[^8]: Abs. 1 in der Fassung vom 17. Mai 2013.
+[^9]: Abs. 1 in der Fassung vom 17. Mai 2013.
+[^10]: Überschrift und Abs. 1 in der Fassung vom 17. Mai 2013.
+[^11]: Fassung vom 17. Mai 2013.
+[^12]: Abs. 1 in der Fassung vom 17. Mai 2013.
+[^13]: Überschrift in der Fassung vom 17. Mai 2013.
+[^14]: Fassung vom 17. Mai 2013.
+[^15]: Abs. 1 in der Fassung vom 17. Mai 2013.
+[^16]: Abs. 1 in der Fassung vom 17. Mai 2013.
+[^17]: Fassung vom 17. Mai 2013.
+[^18]: Abs. 3 in der Fassung vom 17. Mai 2013.
+[^19]: Neu eingefügt am 28. November 2011.
+[^20]: Abl 2005 1684; Änderungen vom 28. November 2011 am 1. Januar 2012 (Abl 2014 2696) und vom 17. Mai 2013 am 1. Juli 2013 (Abl 2014 2699) in Kraft getreten.
