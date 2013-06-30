@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "863.10"
 title: "Loi sur la préservation et l'assurance des bâtiments"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/59901/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/59906/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11342"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la préservation et l'assurance des bâtiments (LAB)
 
 Etat au
 er
-1 février 2013
+1 juillet 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b et j, et 55 de la Constitution de la
@@ -56,7 +56,7 @@ Son siège est à Neuchâtel.
 
 2. Missions
 
-Art. 3
+Art. 32)
 
 1
 
@@ -65,25 +65,30 @@ L'établissement a pour missions essentielles:
 a) de gérer l'assurance des bâtiments;
 b) de contribuer aux mesures visant à réduire et prévenir les risques dus au
 feu et aux éléments naturels;
-c) de contribuer au financement de la prévention et de la défense contre les
-dommages assurés, selon les dispositions de la présente loi.
-2
-
-Pour accomplir ses tâches, l'établissement peut participer à des pools de
-réassurance ou de couverture de risques, ainsi qu'à d'autres organisations.
-
+c) de participer à l'organisation et au financement de la défense contre
+l'incendie du canton et d'exécuter à cet effet les missions qui lui sont
+confiées par la législation cantonale et le Conseil d'Etat;
+d) de former les sapeurs-pompiers volontaires.
 o
 
 FO 2003 N 35
 1)
 RSN 101
+2)
+er
+Teneur selon L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 juillet 2013
 
 1
 
 863.10
-Procédure et voies Art. 42) 1Les dispositions de la loi sur la procédure et la juridiction
+2
+
+Pour accomplir ses tâches, l'établissement peut participer à des pools de
+réassurance ou de couverture de risques, ainsi qu'à d'autres organisations.
+
+Procédure et voies Art. 43) 1Les dispositions de la loi sur la procédure et la juridiction
 de recours
-administratives (LPJA), du 27 juin 19793), sont applicables aux décisions prises
+administratives (LPJA), du 27 juin 19794), sont applicables aux décisions prises
 
 en application de la présente loi.
 2
@@ -135,13 +140,9 @@ f) elle statue sur toutes les réclamations au sujet de l'application de la
 présente loi;
 g) elle engage le directeur, l'expert cantonal, et, sur proposition du directeur, le
 personnel de l'établissement, ainsi que les experts d’arrondissements;
-h) elle définit les compétences de la direction et du personnel en matière de
-signature;
-i) elle désigne l'organe de contrôle;
-
-2)
-
 3)
+
+4)
 
 2
 
@@ -151,20 +152,27 @@ er
 RSN 152.130
 
 863.10
+h) elle définit les compétences de la direction et du personnel en matière de
+signature;
+i) elle désigne l'organe de contrôle;
 j) elle désigne ses représentants au sein des organisations dans lesquels
 l'établissement a des intérêts.
 2
 
 La Chambre est convoquée chaque fois que cela est nécessaire dans l'intérêt
 de l'établissement ou si deux membres au moins en font la demande.
-4. Le directeur
+4. La direction
 
-Art. 8 1Le directeur est responsable de la gestion de l'établissement; il le
+Art. 85) 1Le directeur est responsable de la gestion de l'établissement; il le
 représente à l'égard des tiers.
 2
 
 Il participe aux séances de la Chambre avec voix consultative.
 
+3
+
+La direction représente l'établissement au comité de coordination pour la
+défense incendie et les secours.
 5. L'expert
 cantonal
 
@@ -216,6 +224,15 @@ bâtiment principal;
 b) des bâtiments construits pour un usage passager;
 c) des constructions mobiles ou posées sur le sol sans fondement.
 
+5)
+
+er
+
+Teneur selon L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 juillet 2013
+
+3
+
+863.10
 Assurance
 facultative
 
@@ -229,10 +246,6 @@ Eléments exclus
 de l'assurance
 
 Art. 15 Sont exclus de l'assurance:
-
-3
-
-863.10
 a) la valeur du sol;
 b) la valeur des ouvrages spéciaux de consolidation au-dessous du sol qui ne
 peuvent en aucune manière être endommagés par le feu, les éléments
@@ -242,6 +255,7 @@ l'entretien d'un bâtiment qui ne sont pas représentés d'une manière
 tangible;
 d) les droits qui sont attachés au bâtiment;
 e) les avantages résultant de la situation du bâtiment.
+
 Double assurance
 (assurance
 cumulative)
@@ -305,19 +319,19 @@ ou
 a) s'il est avisé par l'autorité compétente en matière de police du feu que le
 propriétaire n'exécute pas dans le délai fixé les mesures qu'elle lui a
 ordonnées;
+
+4
+
+863.10
 b) tant qu'il constate que des bâtiments présentent des risques particuliers dus
 à leur construction, à leur affectation ou à leur emplacement et que le
 propriétaire refuse d'y remédier.
 2. Conséquences
 
-4
-
 Art. 20 1L'établissement n'est pas tenu d'indemniser le propriétaire pour un
 dommage survenu pendant la suspension de l'assurance, à moins que celui-ci
 fournisse la preuve que le dommage n'est pas dû aux défectuosités qui ont
 motivé celle-ci; l'alinéa 3 est réservé.
-
-863.10
 2
 
 En cas de suspension partielle, la prime entière est due; en cas de
@@ -372,6 +386,9 @@ c) les dommages causés à des appareils, conduites électriques sous tension
 et dus à l’effet de l’énergie électrique elle-même ou aux surtensions
 provoquées par une surcharge.
 
+5
+
+863.10
 Risques éléments
 naturels couverts
 
@@ -382,10 +399,8 @@ c) les crues et les inondations dues à des précipitations soudaines et
 exceptionnelles;
 d) les avalanches;
 e) le poids et le glissement de la neige sur les toits;
-5
-
-863.10
 f) les éboulements et les glissements de terrains.
+
 Risques éléments
 naturels non
 couverts
@@ -431,18 +446,17 @@ b) l’étendue des risques exclus;
 c) les risques dont la couverture d'assurance peut éventuellement être limitée
 ou, au contraire, étendue par convention spéciale.
 
+6
+
+863.10
 CHAPITRE 3
 Valeurs d'assurance
 Valeur à neuf
-
-6
 
 Art. 28 1En principe, les bâtiments sont assurés à la valeur à neuf qui doit
 permettre de couvrir les dépenses qu'exigerait la reconstruction, en exécution
 contemporaine, d'un bâtiment de même affectation, de même volume, de
 structure et de qualité similaires et élevé au même emplacement.
-
-863.10
 2
 
 La valeur à neuf s'établit sur la base des prix de construction pratiqués dans
@@ -506,6 +520,10 @@ fonction de l'affectation, de l'âge et de l'état d'entretien des bâtiments.
 
 L'établissement peut, en tout temps, procéder à une nouvelle estimation s’il
 l’estime nécessaire, notamment lorsqu'il y a lieu de supposer la présence
+
+7
+
+863.10
 d'une sous-estimation ou d'une surestimation flagrante d'une part, d'un
 changement d'affectation d'autre part; l'article 57, alinéa 1, est réservé.
 2. A la demande
@@ -519,16 +537,13 @@ Obligations du
 propriétaire
 
 Art. 35 Le propriétaire a l'obligation:
-
-7
-
-863.10
 a) d'assister à l'estimation à laquelle il est convoqué ou de s'y faire
 représenter;
 b) de permettre l'accès à tous les locaux;
 c) de donner tous les renseignements nécessaires à l'estimation;
 d) de produire, à la demande des experts, les plans, devis, récapitulations des
 frais de construction, factures et autres documents utiles à l'estimation.
+
 Procédure
 d'estimation
 
@@ -582,11 +597,15 @@ Obligation
 d'annoncer les
 changements
 
+8
+
 Art. 41 1Le propriétaire a l'obligation d'annoncer à l'établissement, par écrit,
 tous les changements de construction ou d'affectation du bâtiment ainsi que
 les événements susceptibles de modifier la valeur d'assurance ou d'accroître
 les risques assurés, dans les vingt jours dès leur survenance; les articles 57,
 alinéa 2, et 90, lettre h, sont réservés.
+
+863.10
 2
 
 Le cas échéant, la prime est adaptée à partir de la date de réception de l'avis
@@ -602,13 +621,10 @@ Frais d'estimation
 
 Art. 43
 
-8
-
 1
 
 En principe, les estimations sont effectuées sans frais.
 
-863.10
 2
 
 Toutefois, l'établissement peut mettre tout ou partie des frais d'estimation à la
@@ -673,6 +689,9 @@ propriétaire n'a pas exécuté les mesures ordonnées par l'autorité compéten
 
 Lorsque le bâtiment bénéficie de mesures visant à réduire les risques et à
 prévenir les dommages, l'établissement peut réduire la prime de risque.
+9
+
+863.10
 Contribution aux
 frais de prévention
 et de défense
@@ -687,10 +706,6 @@ classes de risque.
 
 Le taux de la contribution ne peut excéder le taux moyen de la prime de
 risque.
-
-9
-
-863.10
 Franchise
 volontaire
 
@@ -752,13 +767,22 @@ indemnités dues.
 
 Garanties
 
-Art. 564) Les primes et contributions des deux années écoulées lors de la
+Art. 566) Les primes et contributions des deux années écoulées lors de la
 réquisition de vente ou l'ouverture de la faillite et les primes et la contribution
 courantes dues à l'établissement par le propriétaire peuvent être garanties par
 une hypothèque légale inscrite au registre foncier, au sens des articles 836 du
-code civil suisse5) et 99 de la loi concernant l'introduction du code civil suisse
-(LI-CC), du 22 mars 19106).
 
+6)
+
+10
+
+er
+
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+
+863.10
+code civil suisse7) et 99 de la loi concernant l'introduction du code civil suisse
+(LI-CC), du 22 mars 19108).
 Primes et
 contributions
 rétroactives et
@@ -768,20 +792,6 @@ Art. 57 1Les primes et contributions résultant d'éventuelles erreurs ou
 omissions de facturation, ainsi que des révisions d'estimation effectuées
 conformément à l'article 33, alinéa 3, sont rectifiées sur une période de cinq
 ans, mais au plus jusqu'à la date de début du contrat.
-
-4)
-5)
-6)
-
-10
-
-er
-
-Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
-RS 210
-RSN 211.1
-
-863.10
 2
 
 Lorsque l'obligation d'annoncer faite à l'assuré n'est pas respectée,
@@ -842,6 +852,15 @@ Le propriétaire est tenu de fournir toutes les informations et documents utiles
 
 Lorsque le bâtiment ou une partie de celui-ci est assuré à une valeur
 inférieure à la valeur à neuf, le montant de l'estimation du dommage sera
+7)
+8)
+
+RS 210
+RSN 211.1
+
+11
+
+863.10
 réduit dans la même proportion que celle existant entre la valeur à neuf et la
 valeur assurée.
 4
@@ -854,10 +873,6 @@ Dommage total
 Art. 62 1Lorsque la destruction du bâtiment est considérée comme totale,
 l’estimation du dommage est calculée sur la base de la valeur d’assurance
 sous déduction de la valeur des restes.
-
-11
-
-863.10
 2
 
 Lorsqu’il y a lieu de supposer que le bâtiment ne sera pas reconstruit, ou qu’il
@@ -917,19 +932,21 @@ cours de
 procédure
 d'opposition
 
+Dommage caché
+
+12
+
 Art. 66 En cas de sinistre après une opposition à la valeur d'assurance et
 avant qu'il ne soit statué sur celle-ci, l'estimation du dommage s'effectue sur la
 base de la valeur d'assurance contestée, à moins qu'il y ait eu une erreur
 manifeste lors de celle-ci.
 
-Dommage caché
-
+863.10
 Art. 67 Lorsqu'un dommage qui n'a pas été pris en compte dans l'estimation
 apparaît ultérieurement, le propriétaire peut demander une nouvelle estimation
 dans les vingt jours à compter du moment où le dommage est devenu
 perceptible, mais au plus tard six mois à compter de la date de la première
 estimation.
-
 Procès-verbal
 d'expertise
 
@@ -939,10 +956,6 @@ l'estimation du dommage et les éléments essentiels du sinistre.
 
 Si l'établissement et l'assuré conviennent d'un délai pour observer l'évolution
 du dommage, celui-ci est indiqué sur le procès-verbal.
-
-12
-
-863.10
 Notification
 
 Art. 69 Le procès-verbal est notifié, par écrit, au propriétaire.
@@ -1006,9 +1019,12 @@ a) principe
 
 Art. 75 Lorsque la destruction du bâtiment est considérée comme totale, et
 que le bâtiment est reconstruit, l'établissement verse une indemnité
+
+13
+
+863.10
 correspondant aux coûts de la reconstruction, mais au maximum à la valeur
 assurée, sous déduction de la valeur des restes éventuels.
-
 b) différente
 
 Art. 76 Lorsque le bâtiment n'est pas reconstruit approximativement au
@@ -1022,9 +1038,6 @@ Art. 77 Lorsque le bâtiment est reconstruit partiellement, les dispositions des
 articles du présent chapitre s'appliquent pour le calcul de l'indemnité de la
 partie reconstruite d'une part, pour celle qui ne l'est pas, d'autre part.
 
-13
-
-863.10
 2. Nonreconstruction:
 a) volontaire
 
@@ -1081,25 +1094,25 @@ supplémentaire
 Art. 81 Une indemnité supplémentaire peut être attribuée pour couvrir:
 a) les dépenses qui sont la conséquence des mesures prises dans le but de
 préserver les restes du bâtiment;
+
+14
+
+863.10
 b) les frais d'enlèvement des décombres, jusqu'à concurrence d'un montant
 exprimé en pour-cent de l'indemnité, fixé dans les dispositions d’exécution
 de la présente loi;
 c) une part équitable du dommage causé aux arbres, aux cultures et aux
 clôtures par les mesures prises pour combattre le sinistre.
-
 Exclusion de
 responsabilité
-
-Paiement
-1. Principe
-
-14
 
 Art. 82 L’établissement n’assume aucune responsabilité pour les dommages
 causés aux personnes, aux choses ou à l’environnement pendant ou après le
 sinistre.
 
-863.10
+Paiement
+1. Principe
+
 Art. 83 1Aucun versement n’est effectué avant que l’enquête officielle ait
 établi la cause du sinistre ou fait constater qu’aucune faute n’est imputable à
 l’assuré.
@@ -1136,7 +1149,7 @@ hypothécaires
 
 Art. 86 Si le bâtiment qui a été endommagé est hypothéqué, l'indemnité n'est
 payée au propriétaire que sur le consentement de tous les créanciers ayant un
-droit de gage sur l'immeuble (art. 804 et 822 CCS)7).
+droit de gage sur l'immeuble (art. 804 et 822 CCS)9).
 
 Restitution
 
@@ -1155,8 +1168,17 @@ subrogé aux droits du propriétaire à des dommages-intérêts contre tout tier
 qui est responsable du dommage.
 2
 
-Cette subrogation est régie par les dispositions du code des obligations8).
+Cette subrogation est régie par les dispositions du code des obligations10).
 
+9)
+10)
+
+RS 210
+RS 220
+
+15
+
+863.10
 3
 
 Le propriétaire répond de tout acte par lequel il porte atteinte à ce droit de
@@ -1170,15 +1192,6 @@ Art. 89 Le propriétaire qui provoque intentionnellement le sinistre ou
 contribue à l'aggraver, par action ou omission, perd tout droit à une indemnité,
 qu'il ait agi comme auteur, instigateur ou complice.
 
-7)
-8)
-
-RS 210
-RS 220
-
-15
-
-863.10
 Réduction
 
 Art. 90 L'indemnité peut être réduite à l'égard du propriétaire qui:
@@ -1219,10 +1232,13 @@ Gestion financière
 Autonomie
 financière
 
+16
+
 Art. 92 L'établissement doit garantir son autonomie financière par les primes
 encaissées, ses réserves, sa réassurance, ainsi que par la couverture offerte
 par les communautés de risques auxquelles il participe.
 
+863.10
 Réserves et
 placements
 
@@ -1238,13 +1254,10 @@ prévention et à la
 lutte contre les
 dommages
 
-16
-
 Art. 94 Les apports de cette contribution sont utilisés exclusivement pour
 financer équitablement les mesures visant à prévenir, réduire et lutter contre
 les dommages couverts par l’assurance obligatoire.
 
-863.10
 Fonds spéciaux
 
 Art. 95 L'établissement peut notamment constituer un fonds pour venir en
@@ -1279,7 +1292,7 @@ demeurent jusqu'à une nouvelle estimation; elles font également règle pour
 établir la valeur à neuf.
 Abrogation
 
-Art. 99 La loi sur l'assurance des bâtiments, du 19 mai 19309), est abrogée.
+Art. 99 La loi sur l'assurance des bâtiments, du 19 mai 193011), est abrogée.
 
 Promulgation
 
@@ -1300,7 +1313,7 @@ Il fixe la date d'entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 26 juin 2003.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2004.
 
-9)
+11)
 
 RLN I 596
 
@@ -1332,7 +1345,7 @@ CHAPITRE 2
 
 Organisation
 
-Organisation: ........................................................................................
+Organisation: .......................................................................................
 1. Principe ...........................................................................................
 2. Le Conseil d'Etat .............................................................................
 3. La Chambre .....................................................................................
@@ -1396,7 +1409,7 @@ Etendue ........................................................................
 
 Valeurs d'assurance
 CHAPITRE 3
-Valeur à neuf ........................................................................................
+Valeur à neuf .......................................................................................
 Valeur actuelle .....................................................................................
 Valeur convenue ..................................................................................
 Valeur de démolition ............................................................................
@@ -1484,7 +1497,7 @@ Estimation du dommage ..........................................................
 Dommage total .....................................................................................
 Dommage partiel ..................................................................................
 Sinistres bagatelles ..............................................................................
-Dommage en cours de construction ou de transformation ....................
+Dommage en cours de construction ou de transformation ...................
 Dommage en cours de procédure d'opposition ....................................
 Dommage caché ..................................................................................
 Procès-verbal d'expertise .....................................................................
@@ -1540,7 +1553,7 @@ Paiement .......................................................................
 1. Principe ...........................................................................................
 2. En cas de dommage important ........................................................
 Franchise .............................................................................................
-Créanciers hypothécaires .....................................................................
+Créanciers hypothécaires ....................................................................
 Restitution
 Subrogation .........................................................................................
 
