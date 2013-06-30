@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521"
 title: "Bundesgesetz vom 4. Oktober 1991 über den Wald (Waldgesetz, WaG)"
 short: "WaG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20080101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 921.0
 
 (Waldgesetz, WaG)
-vom 4. Oktober 1991 (Stand am 1. Januar 2008)
+vom 4. Oktober 1991 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24, 24sexies, 24septies und 31bis der Bundesverfassung1,2
@@ -80,7 +80,7 @@ Bestimmungen entsprechen heute die Art. 74, 77, 78, 94 und 95 der BV vom
 18. April 1999 (SR 101).
 2
 Fassung gemäss Anhang Ziff. 9 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 3
 BBl 1988 III 173
 
@@ -171,68 +171,95 @@ b.
 
 der zu rodende Wald in mehreren Kantonen liegt.
 
-Art. 7
+Art. 76
 
 Rodungsersatz
 
-1 Für jede Rodung ist in derselben Gegend mit vorwiegend standortgerechten Arten
+1 Für jede Rodung ist in derselben Gegend mit standortgerechten Arten Realersatz zu
 
-Realersatz zu leisten.
-2 Ausnahmsweise
+leisten.
+2 Anstelle von Realersatz können gleichwertige Massnahmen zu Gunsten des Natur-
 
-kann zur Schonung landwirtschaftlicher Vorrangflächen sowie
-ökologisch oder landschaftlich wertvoller Gebiete der Realersatz in einer anderen
-Gegend geleistet werden.
+und Landschaftsschutzes getroffen werden:
+a.
 
-3 Anstelle von Realersatz können in Ausnahmefällen Massnahmen zugunsten des
+in Gebieten mit zunehmender Waldfläche;
 
-Natur- und Landschaftsschutzes getroffen werden.
-4 Muss im Hochwasserprofil von Gewässern zur Wiederherstellung der Sicherheit
+b.
 
-neu entstandener Wald gerodet werden, kann auf die Leistung von Realersatz verzichtet werden.
-Art. 8
+in den übrigen Gebieten ausnahmsweise zur Schonung von landwirtschaftlichem Kulturland sowie ökologisch oder landschaftlich wertvoller Gebiete.
 
-Ersatzabgaben
+3 Auf den Rodungsersatz kann verzichtet werden bei Rodungen:
 
-Die Kantone erheben eine Ersatzabgabe, wenn eine Rodungsbewilligung erteilt und
-ausnahmsweise auf gleichwertigen Realersatz im Sinne von Artikel 7 verzichtet
-wird. Die Ersatzabgabe entspricht dem eingesparten Betrag und ist für Walderhaltungsmassnahmen zu verwenden.
-Art. 9
+a.
 
-Ausgleich
+von in den letzten 30 Jahren eingewachsenen Flächen für die Rückgewinnung von landwirtschaftlichem Kulturland;
 
-Die Kantone sorgen dafür, dass durch Rodungsbewilligungen entstehende erhebliche
-Vorteile, die nicht nach Artikel 5 des Raumplanungsgesetzes vom 22. Juni 19796
-erfasst werden, angemessen ausgeglichen werden.
+b.
+
+zur Gewährleistung des Hochwasserschutzes und zur Revitalisierung von
+Gewässern;
+
+c.
+
+für den Erhalt und die Aufwertung von Biotopen nach den Artikeln 18a und
+18b Absatz 1 des Bundesgesetzes vom 1. Juli 19667 über den Natur- und
+Heimatschutz.
+
+4 Wird nach Absatz 3 Buchstabe a rückgewonnenes landwirtschaftliches Kulturland
+
+innerhalb von 30 Jahren einer anderen Nutzung zugeführt, so ist der Rodungsersatz
+nachträglich zu leisten.
 
 4
 
 5
 6
+7
 
 Fassung gemäss Ziff. I 17 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-SR 700
+Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1981; BBl 2011 4397 4425).
+SR 451
 
 3
 
 921.0
-Art. 10
 
 Forstwesen
+
+Art. 88
+Art. 9
+
+Ausgleich
+
+Die Kantone sorgen dafür, dass durch Rodungsbewilligungen entstehende erhebliche
+Vorteile, die nicht nach Artikel 5 des Raumplanungsgesetzes vom 22. Juni 19799
+erfasst werden, angemessen ausgeglichen werden.
+Art. 10
 
 Waldfeststellung
 
 1 Wer ein schutzwürdiges Interesse nachweist, kann vom Kanton feststellen lassen,
 
 ob eine Fläche Wald ist.
-2 Beim Erlass und bei der Revision von Nutzungsplänen nach dem Raumplanungs-
+2 Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz
 
-gesetz vom 22. Juni 19797 ist eine Waldfeststellung in jenem Bereich anzuordnen,
-wo Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen.
+vom 22. Juni 197910 über die Raumplanung ist eine Waldfeststellung anzuordnen in
+Gebieten:
+a.
+
+in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen;
+
+b.
+
+ausserhalb der Bauzonen, in denen der Kanton eine Zunahme des Waldes
+verhindern will.11
+
 3 Steht ein Begehren um Waldfeststellung in Zusammenhang mit einem Rodungs-
 
 gesuch, richtet sich die Zuständigkeit nach Artikel 6.
@@ -244,7 +271,7 @@ Rodung und Baubewilligung
 
 1 Die Rodungsbewilligung befreit nicht von der Einholung der im Raumplanungsge-
 
-setz vom 22. Juni 19798 vorgesehenen Baubewilligung.
+setz vom 22. Juni 197912 vorgesehenen Baubewilligung.
 2 Erfordert ein Bauvorhaben sowohl eine Rodungsbewilligung als auch eine Aus-
 
 nahmebewilligung für das Bauen ausserhalb der Bauzone, so darf diese nur im Einvernehmen mit der nach Artikel 6 dieses Gesetzes zuständigen Behörde erteilt werden.
@@ -253,33 +280,39 @@ Art. 12
 Einbezug von Wald in Nutzungspläne
 
 Die Zuweisung von Wald zu einer Nutzungszone bedarf einer Rodungsbewilligung.
-Art. 13
 
-Abgrenzung von Wald und Bauzonen
-
-1 Gestützt auf rechtskräftige Waldfeststellungen gemäss Artikel 10 dieses Gesetzes
-
-sind in den Bauzonen im Sinne des Raumplanungsgesetzes vom 22. Juni 19799 die
-Waldgrenzen einzutragen.
-2 Neue Bestockungen ausserhalb dieser Waldgrenzen gelten nicht als Wald.
-3 Waldgrenzen sind im Waldfeststellungsverfahren nach Artikel 10 dieses Gesetzes
-
-zu überprüfen, wenn Grundstücke im Rahmen einer Revision des Nutzungsplans aus
-der Bauzone entlassen werden.
-
-7
 8
 9
+10
+11
+12
 
 4
 
+Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Juli 2013
+(AS 2013 1981; BBl 2011 4397 4425).
 SR 700
 SR 700
+Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1981; BBl 2011 4397 4425).
 SR 700
 
 921.0
 
 Waldgesetz
+
+Art. 13
+
+Abgrenzung von Wald und Nutzungszonen13
+
+1 Waldgrenzen, die gemäss Artikel 10 Absatz 2 festgestellt worden sind, werden in
+
+den Nutzungsplänen eingetragen.14
+2 Neue Bestockungen ausserhalb dieser Waldgrenzen gelten nicht als Wald.
+3 Waldgrenzen
+
+können im Waldfeststellungsverfahren nach Artikel 10 überprüft
+werden, wenn die Nutzungspläne revidiert werden und sich die tatsächlichen Verhältnisse wesentlich geändert haben.15
 
 3. Abschnitt: Betreten und Befahren des Waldes
 Art. 14
@@ -315,6 +348,23 @@ dagegen sprechen.
 
 trollen. Wo Signalisation und Kontrollen nicht genügen, können Barrieren angebracht werden.
 
+13
+14
+15
+
+Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1981; BBl 2011 4397 4425).
+Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1981; BBl 2011 4397 4425).
+Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1981; BBl 2011 4397 4425).
+
+5
+
+921.0
+
+Forstwesen
+
 4. Abschnitt: Schutz vor anderen Beeinträchtigungen
 Art. 16
 
@@ -339,13 +389,7 @@ Pflege und Nutzung des Waldes nicht beeinträchtigen.
 
 gen vom Waldrand vor. Sie berücksichtigen dabei die Lage und die zu erwartende
 Höhe des Bestandes.
-
-5
-
-921.0
 Art. 18
-
-Forstwesen
 
 Umweltgefährdende Stoffe
 
@@ -368,6 +412,13 @@ schränkt erfüllen kann (Nachhaltigkeit).
 2 Die Kantone erlassen Planungs- und Bewirtschaftungsvorschriften; sie tragen dabei
 
 den Erfordernissen der Holzversorgung, des naturnahen Waldbaus und des Naturund Heimatschutzes Rechnung.
+
+6
+
+921.0
+
+Waldgesetz
+
 3 Lassen es der Zustand des Waldes und die Walderhaltung zu, so kann namentlich
 
 aus ökologischen und landschaftlichen Gründen auf die Pflege und Nutzung des
@@ -394,13 +445,6 @@ gen nahe kommen, sind verboten.
 2 Für besondere waldbauliche Massnahmen können die Kantone Ausnahmen bewil-
 
 ligen.
-
-6
-
-921.0
-
-Waldgesetz
-
 Art. 23
 
 Wiederbestockung von Blössen
@@ -433,8 +477,17 @@ die Teilung von Wald bedürfen einer kantonalen Bewilligung. Diese darf nur erte
 werden, wenn dadurch die Waldfunktionen nicht beeinträchtigt werden.
 2 Bedarf die Veräusserung oder die Teilung zugleich einer Bewilligung nach dem
 
-Bundesgesetz vom 4. Oktober 199110 über das bäuerliche Bodenrecht, so sorgen die
+Bundesgesetz vom 4. Oktober 199116 über das bäuerliche Bodenrecht, so sorgen die
 Kantone dafür, dass die Bewilligungsverfahren vereinigt und durch einen Gesamtentscheid abgeschlossen werden.
+16
+
+SR 211.412.11
+
+7
+
+921.0
+
+Forstwesen
 
 2. Abschnitt: Verhütung und Behebung von Waldschäden
 Art. 26
@@ -464,17 +517,6 @@ Massnahmen der Kantone
 1 Die Kantone ergreifen die forstlichen Massnahmen gegen die Ursachen und Folgen
 
 von Schäden, welche die Erhaltung des Waldes gefährden können.
-
-10
-
-SR 211.412.11
-
-7
-
-921.0
-
-Forstwesen
-
 2 Sie regeln den Wildbestand so, dass die Erhaltung des Waldes, insbesondere seine
 
 natürliche Verjüngung mit standortgerechten Baumarten, ohne Schutzmassnahmen
@@ -502,8 +544,15 @@ Weiterbildung.
 4 Für die Berufsbildung des Forstpersonals gilt die Gesetzgebung über die Berufsbil-
 
 dung. Der Bundesrat legt die forstlichen Ausbildungsbereiche fest, in denen das
+
+8
+
+921.0
+
+Waldgesetz
+
 Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-diese Gesetzgebung vollzieht.11
+diese Gesetzgebung vollzieht.17
 Art. 30
 
 Ausbildungs- und Beratungsaufgaben der Kantone
@@ -517,11 +566,6 @@ Forschung und Entwicklung
 1 Der Bund kann für folgende Zwecke Arbeiten in Auftrag geben oder mit Finanz-
 
 hilfen unterstützen:
-
-11
-
-8
-
 a.
 
 Erforschung des Waldes;
@@ -535,13 +579,6 @@ c.
 
 Erforschung und Entwicklung von Massnahmen zum Schutz von Menschen
 und erheblichen Sachwerten vor Naturereignissen;
-
-Fassung gemäss Anhang Ziff. II 6 des Berufsbildungsgesetzes vom 13. Dez. 2002,
-in Kraft seit 1. Jan. 2004 (SR 412.10).
-
-921.0
-
-Waldgesetz
 
 d.
 
@@ -571,6 +608,17 @@ nötigenfalls Abklärungen dulden.
 2 Personen, die mit der Durchführung oder der Auswertung von Erhebungen betraut
 sind, unterstehen dem Amtsgeheimnis.
 
+17
+
+Fassung gemäss Anhang Ziff. II 6 des Berufsbildungsgesetzes vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2004 (AS 2003 4557; BBl 2000 5686).
+
+9
+
+921.0
+
+Forstwesen
+
 Art. 34
 
 Information
@@ -579,16 +627,13 @@ Bund und Kantone sorgen für die Information der Behörden und der Öffentlichke
 über die Bedeutung und den Zustand des Waldes sowie über die Wald- und Holzwirtschaft.
 
 2. Abschnitt: Finanzierung
-Art. 3512
+Art. 3518
 
 Grundsätze
 
 1 Förderungsbeiträge nach diesem Gesetz werden im Rahmen der bewilligten Kredite
 
 unter der Voraussetzung gewährt, dass:
-
-12
-
 a.
 
 die Massnahmen wirtschaftlich sind und fachkundig durchgeführt werden;
@@ -601,14 +646,6 @@ ihrem Zusammenwirken beurteilt werden;
 c.
 
 der Empfänger eine Eigenleistung erbringt, die in einem angemessenen Verhältnis zu seiner wirtschaftlichen Leistungsfähigkeit, den übrigen Finanzierungsquellen und der ihm zumutbaren Selbsthilfe steht;
-Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-
-9
-
-921.0
-
-Forstwesen
 
 d.
 
@@ -630,12 +667,31 @@ Schutz vor Naturereignissen
 1 Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen
 
 globale Abgeltungen an Massnahmen, die Menschen und erhebliche Sachwerte vor
-Naturereignissen schützen, namentlich an:13
-a.14 die Erstellung, die Instandstellung und den Ersatz von Schutzbauten und
+Naturereignissen schützen, namentlich an:19
+a.20 die Erstellung, die Instandstellung und den Ersatz von Schutzbauten und
 -anlagen;
 b.
 
+18
+
+19
+
+20
+
+10
+
 die Schaffung von Wald mit besonderer Schutzfunktion sowie die entsprechende Jungwaldpflege;
+
+Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+921.0
+
+Waldgesetz
 
 c.
 
@@ -645,11 +701,11 @@ zur Sicherung von Siedlungen und Verkehrswegen.
 
 2 Ausnahmsweise kann er an Projekte, die eine Beurteilung durch den Bund im
 
-Einzelfall erfordern, Abgeltungen durch Verfügung gewähren.15
+Einzelfall erfordern, Abgeltungen durch Verfügung gewähren.21
 3 Die Höhe der Abgeltungen richtet sich nach der Gefährdung durch Naturereignisse
 
-sowie nach den Kosten und der Wirksamkeit der Massnahmen.16
-Art. 3717
+sowie nach den Kosten und der Wirksamkeit der Massnahmen.22
+Art. 3723
 
 Schutzwald
 
@@ -659,34 +715,8 @@ globale Abgeltungen an Massnahmen, die für die Erfüllung der Funktion des
 Schutzwaldes notwendig sind, namentlich an:
 a.
 
-13
-
-14
-
-15
-
-16
-
-17
-
-10
-
 die Pflege des Schutzwaldes, einschliesslich der Verhütung und Behebung
 von Waldschäden, welche den Schutzwald gefährden;
-Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Eingefügt durch Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Eingefügt durch Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-
-921.0
-
-Waldgesetz
 
 b.
 
@@ -696,13 +726,22 @@ sie auf den Wald als natürliche Lebensgemeinschaft Rücksicht nimmt.
 2 Die Höhe der Abgeltungen richtet sich nach der zu pflegenden Schutzwaldfläche,
 
 der zu verhindernden Gefährdung und der Wirksamkeit der Massnahmen.
-Art. 3818
+Art. 3824
 
 Biologische Vielfalt des Waldes
 
 1 Der Bund gewährt Finanzhilfen an Massnahmen, die zur Erhaltung und Verbesse-
 
 rung der biologischen Vielfalt im Wald beitragen, namentlich an:
+
+21
+
+22
+
+23
+
+24
+
 a.
 
 den Schutz und Unterhalt von Waldreservaten und anderen ökologisch wertvollen Waldlebensräumen;
@@ -723,6 +762,21 @@ e.
 
 die Gewinnung von forstlichem Vermehrungsgut.
 
+Eingefügt durch Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Eingefügt durch Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+11
+
+921.0
+
+Forstwesen
+
 2 Er gewährt Finanzhilfen:
 
 a.
@@ -737,18 +791,13 @@ an Massnahmen nach Absatz 1 Buchstabe e: mit Verfügung des Bundesamtes.
 3 Die Höhe der Finanzhilfen richtet sich nach der Bedeutung der Massnahmen für die
 
 biologische Vielfalt und nach der Wirksamkeit der Massnahmen.
-Art. 38a19
+Art. 38a25
 
 Waldwirtschaft
 
 1 Der Bund gewährt Finanzhilfen an Massnahmen, welche die Wirtschaftlichkeit der
 
 Waldbewirtschaftung verbessern, namentlich an:
-
-18
-
-19
-
 a.
 
 überbetriebliche Planungsgrundlagen;
@@ -764,17 +813,6 @@ befristete gemeinsame Massnahmen der Wald- und Holzwirtschaft für Werbung und A
 d.
 
 die Lagerung von Holz bei aussergewöhnlichem Holzanfall.
-
-Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Eingefügt durch Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-
-11
-
-921.0
-
-Forstwesen
 
 2 Er gewährt Finanzhilfen:
 
@@ -795,11 +833,32 @@ Ausbildung
 
 1 Der Bund leistet an die Ausbildung des Forstpersonals Beiträge nach den Arti-
 
-keln 52–59 des Berufsbildungsgesetzes vom 13. Dezember 200220.21
+keln 52–59 des Berufsbildungsgesetzes vom 13. Dezember 200226.27
 2 In Abweichung zu Absatz 1 übernimmt er bis zu 50 Prozent der berufsspezifischen
 
 Kosten, namentlich für die ortsgebundene praktische Ausbildung des Forstpersonals
-und die Schaffung von Lehrmitteln für das Forstpersonal.22
+und die Schaffung von Lehrmitteln für das Forstpersonal.28
+
+25
+
+26
+27
+28
+
+12
+
+Eingefügt durch Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+SR 412.10
+Fassung gemäss Anhang Ziff. II 6 des Berufsbildungsgesetzes vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2004 (AS 2003 4557; BBl 2000 5686).
+Fassung gemäss Anhang Ziff. II 6 des Berufsbildungsgesetzes vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2004 (AS 2003 4557; BBl 2000 5686).
+
+921.0
+
+Waldgesetz
+
 3 Er übernimmt ausserdem bis zu 50 Prozent der Kosten für:
 
 a.
@@ -821,7 +880,7 @@ a.
 
 als Baukredit;
 
-b.23 zur Finanzierung der Restkosten von Massnahmen, die nach den Artikeln 36,
+b.29 zur Finanzierung der Restkosten von Massnahmen, die nach den Artikeln 36,
 37 und 38a Absatz 1 Buchstabe b subventionierbar sind;
 c.
 
@@ -834,26 +893,7 @@ ner Rückzahlungspflicht nicht nach, so übernimmt der betreffende Kanton an sei
 Stelle die Rückzahlung.
 4 Rückzahlungen sind erneut für Investitionskredite einzusetzen.
 
-20
-21
-22
-23
-
-12
-
-SR 412.10
-Fassung gemäss Anhang Ziff. II 6 des Berufsbildungsgesetzes vom 13. Dez. 2002,
-in Kraft seit 1. Jan. 2004 (SR 412.10).
-Fassung gemäss Anhang Ziff. II 6 des Berufsbildungsgesetzes vom 13. Dez. 2002,
-in Kraft seit 1. Jan. 2004 (SR 412.10).
-Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-
-921.0
-
-Waldgesetz
-
-Art. 4124
+Art. 4130
 
 Bereitstellung der Beiträge
 
@@ -872,7 +912,27 @@ Vergehen
 
 1 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätz-
 
-lich:25
+lich:31
+
+29
+
+30
+
+31
+
+Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+
+13
+
+921.0
+
+Forstwesen
+
 a.
 
 ohne Berechtigung rodet;
@@ -894,14 +954,7 @@ Art. 43
 
 1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich und ohne Berechti-
 
-gung:26
-
-24
-
-25
-26
-27
-
+gung:32
 a.
 
 forstliche Bauten und Anlagen zweckentfremdet;
@@ -931,28 +984,14 @@ g.
 
 die Vorschriften über Massnahmen zur Verhütung und Behebung von Waldschäden sowie Massnahmen gegen Krankheiten und Schädlinge, die den
 Wald bedrohen können, innerhalb oder ausserhalb des Waldes missachtet;
-Artikel 233 Strafgesetzbuch27 bleibt vorbehalten;
-
-Fassung gemäss Ziff. II 30 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-SR 311.0
-
-13
-
-921.0
-
-Forstwesen
+Artikel 233 Strafgesetzbuch33 bleibt vorbehalten;
 
 h.
 
 die Vorschriften über Herkunft, Verwendung, Handel und Sicherung des
 forstlichen Vermehrungsgutes missachtet. Stellt eine Widerhandlung
 zugleich eine Widerhandlung gegen die Zollgesetzgebung dar, wird sie nach
-Massgabe des Zollgesetzes vom 1. Oktober 192528 verfolgt und beurteilt.
+Massgabe des Zollgesetzes vom 1. Oktober 192534 verfolgt und beurteilt.
 
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Handelt der Täter fahrlässig, ist die Strafe Busse.
@@ -963,8 +1002,26 @@ Art. 44
 
 Vergehen und Übertretungen in Geschäftsbetrieben
 
-Wird das Vergehen oder die Übertretung im Geschäftsbetrieb einer juristischen Person, einer Personengesellschaft oder einer Einzelfirma oder im Betrieb einer Körperschaft oder Anstalt des öffentlichen Rechts begangen, so gelten die Artikel 6 und 7
-des Verwaltungsstrafrechtsgesetzes vom 22. März 197429.
+Wird das Vergehen oder die Übertretung im Geschäftsbetrieb einer juristischen Person, einer Personengesellschaft oder einer Einzelfirma oder im Betrieb einer Körper32
+33
+34
+
+14
+
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+SR 311.0
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
+7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
+Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411
+Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
+
+921.0
+
+Waldgesetz
+
+schaft oder Anstalt des öffentlichen Rechts begangen, so gelten die Artikel 6 und 7
+des Verwaltungsstrafrechtsgesetzes vom 22. März 197435.
 Art. 45
 
 Strafverfolgung
@@ -979,43 +1036,14 @@ Rechtspflege
 
 1 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über
 
-die Bundesrechtspflege.30
-1bis und 1ter ...31
-2 Das Bundesamt32 ist berechtigt, gegen Verfügungen der kantonalen Behörden in
+die Bundesrechtspflege.36
+1bis und 1ter …37
+2 Das Bundesamt38 ist berechtigt, gegen Verfügungen der kantonalen Behörden in
 Anwendung dieses Gesetzes und seiner Ausführungserlasse, die Rechtsmittel des
 eidgenössischen und kantonalen Rechts zu ergreifen.
-
-28
-
-29
-30
-31
-
-32
-
-14
-
-[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
-7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
-Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411
-Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
-SR 313.0
-Fassung gemäss Anhang Ziff. 127 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Eingefügt durch Anhang Ziff. 9 des Gentechnikgesetzes vom 21. März 2003 (SR 814.91).
-Aufgehoben durch Anhang Ziff. 127 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Ausdruck gemäss Ziff. I 17 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-921.0
-
-Waldgesetz
-
 3 Das Beschwerderecht der Kantone, Gemeinden und Vereinigungen für Natur- und
 
-Heimatschutz richtet sich nach Artikel 12 des Bundesgesetzes vom 1. Juli 196633
+Heimatschutz richtet sich nach Artikel 12 des Bundesgesetzes vom 1. Juli 196639
 über den Natur- und Heimatschutz. Es ist auch gegen Verfügungen gegeben, die
 gestützt auf Artikel 5, 7, 8, 10, 12 und 13 dieses Gesetzes erlassen werden.
 Art. 47
@@ -1030,16 +1058,41 @@ Enteignung
 
 1 Wenn Massnahmen zur Walderhaltung oder die Erstellung von Bauten und Anla-
 
-gen zum Schutze vor Naturereignissen es erfordern, können sich die Kantone das
-benötigte Grundeigentum und allfällige Dienstbarkeiten durch Enteignung verschaffen.
+gen zum Schutze vor Naturereignissen es erfordern, können sich die Kantone das benötigte Grundeigentum und allfällige Dienstbarkeiten durch Enteignung verschaffen.
+
+35
+36
+37
+
+38
+
+39
+
+SR 313.0
+Fassung gemäss Anhang Ziff. 127 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Eingefügt durch Anhang Ziff. 9 des Gentechnikgesetzes vom 21. März 2003
+(AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 127 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069;
+BBl 2001 4202).
+Ausdruck gemäss Ziff. I 17 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 451
+
+15
+
+921.0
+
+Forstwesen
+
 2 Sie können in ihren Ausführungsvorschriften das Enteignungsgesetz vom 20. Juni
 
-193034 anwendbar erklären, wobei die Kantonsregierung über streitig gebliebene
+193040 anwendbar erklären, wobei die Kantonsregierung über streitig gebliebene
 Einsprachen entscheidet. Erstreckt sich der Gegenstand der Enteignung auf das
 Gebiet mehrerer Kantone, ist das Bundesgesetz über die Enteignung anwendbar.
 
 2. Abschnitt: Vollzug
-Art. 4935
+Art. 4941
 
 Bund
 
@@ -1051,7 +1104,7 @@ das Gesetz direkt übertragenen Aufgaben.
 eine Bundesbehörde gestützt auf ein anderes Bundesgesetz oder einen
 Staatsvertrag eine Verfügung in Anwendung des Waldgesetzes erlässt, hört sie die
 betroffenen Kantone an. Das Bundesamt und die übrigen betroffenen Bundesstellen
-wirken nach den Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199736 beim Vollzug mit.
+wirken nach den Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199742 beim Vollzug mit.
 3 Der Bundesrat erlässt Ausführungsvorschriften.
 
 Art. 50
@@ -1061,26 +1114,6 @@ Kantone
 1 Die Kantone vollziehen dieses Gesetz und erlassen die notwendigen Vorschriften;
 
 vorbehalten bleibt Artikel 49.
-
-33
-34
-35
-
-36
-
-SR 451
-SR 711
-Fassung gemäss Ziff. I 17 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 172.010
-
-15
-
-921.0
-
-Forstwesen
-
 2 Die kantonalen Behörden treffen umgehend die nötigen Massnahmen zur Beseiti-
 
 gung rechtswidriger Zustände. Sie sind zur Erhebung von Kautionen und zur Ersatzvornahme befugt.
@@ -1099,6 +1132,24 @@ Genehmigungsvorbehalt
 
 Die kantonalen Ausführungsbestimmungen zu den Artikeln 16 Absatz 1, 17 Absatz 2
 und 20 Absatz 2 bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes.
+
+40
+41
+
+42
+
+16
+
+SR 711
+Fassung gemäss Ziff. I 17 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 172.010
+
+921.0
+
+Waldgesetz
+
 Art. 53
 
 Mitteilungspflichten
@@ -1116,57 +1167,31 @@ Art. 54
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-37
-38
-39
-40
-
-16
-
 a.
 
-das Bundesgesetz vom 11. Oktober 190237 betreffend die eidgenössische
+das Bundesgesetz vom 11. Oktober 190243 betreffend die eidgenössische
 Oberaufsicht über die Forstpolizei;
 
 b.
 
-das Bundesgesetz vom 21. März 196938 über Investitionskredite für die
+das Bundesgesetz vom 21. März 196944 über Investitionskredite für die
 Forstwirtschaft im Berggebiet;
 
 c.
 
-der Bundesbeschluss vom 21. Dezember 195639 über die Beteiligung des
+der Bundesbeschluss vom 21. Dezember 195645 über die Beteiligung des
 Bundes an der Wiederherstellung der vom Kastanienrindenkrebs befallenen
 Wälder;
 
 d.
 
-der Bundesbeschluss vom 23. Juni 198840 über ausserordentliche Massnahmen zur Walderhaltung.
-
-[BS 9 521; AS 1954 559 Ziff. I 5, 1956 1215, 1965 321 Art. 60, 1969 500, 1971 1190,
-1977 2249 Ziff. I 11.11, 1985 660 Ziff. I 23, 1988 1696 Art. 7]
-[AS 1970 761]
-[AS 1957 317, 1977 2249 Ziff. I 11.12]
-[AS 1988 1696]
-
-921.0
-
-Waldgesetz
+der Bundesbeschluss vom 23. Juni 198846 über ausserordentliche Massnahmen zur Walderhaltung.
 
 Art. 55
 
 Änderung bisherigen Rechts
 
-1. Das Berufsbildungsgesetz vom 19. April 197841 wird wie folgt geändert:
-Art. 1 Abs. 3
-...42
-2. Das Eisenbahngesetz vom 20. Dezember 195743 wird wie folgt geändert:
-Art. 21 Abs. 1 erster und letzter Satz und Abs. 2 letzter Satz
-...
-3. Die Militärorganisation vom 12. April 190744 wird wie folgt geändert:
-Art. 164 Abs. 3 zweiter Satz
-...
+…47
 Art. 56
 
 Übergangsbestimmungen
@@ -1180,42 +1205,37 @@ Rodungsbewilligungen fallen zwei Jahre nach Inkrafttreten dieses
 Gesetzes dahin. Die zuständige Behörde kann auf Gesuch hin im Einzelfall eine
 zusätzliche Frist festlegen, sofern die Rodungsvoraussetzungen erfüllt sind. Das
 Gesuch ist vor Ablauf der Verfallfrist einzureichen. Die Anpassung von Verfügungen an das neue Recht bleibt vorbehalten.
+
+43
+44
+45
+46
+47
+
+[BS 9 521; AS 1954 559 Ziff. I 5, 1956 1215, 1965 321 Art. 60, 1969 500, 1971 1190,
+1977 2249 Ziff. I 11.11, 1985 660 Ziff. I 23, 1988 1696 Art. 7]
+[AS 1970 761]
+[AS 1957 317, 1977 2249 Ziff. I 11.12]
+[AS 1988 1696]
+Die Änderungen können unter AS 1992 2521 konsultiert werden.
+
+17
+
+921.0
 Art. 57
+
+Forstwesen
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199345
-Art. 40 und 54 Bst. b: 1. Januar 199446
+Datum des Inkrafttretens:48 1. Januar 1993
+Art. 40 und 54 Bst. b: 1. Januar 1994
 
-41
-
-42
-43
-44
-
-45
-46
-
-[AS 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288
-Anhang Ziff. 17, 1996 208 2588 Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2,
-2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
-Text eingefügt im genannten BG.
-SR 742.101. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-[BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
-Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 897 Art. 15 Ziff. 3,
-1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10 1412,
-1992 288 Anhang Ziff. 20 2392 Ziff. I 2, 1993 901 Anhang Ziff. 5 3043 Anhang Ziff. 2,
-1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7]
-BRB vom 30. Nov. 1992 (AS 1992 2536).
-BRB vom 30. Nov. 1992 (AS 1992 2536).
-
-17
-
-921.0
+48
 
 18
 
-Forstwesen
+BRB vom 30. Nov. 1992
