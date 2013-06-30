@@ -3,238 +3,187 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/180694/fr"
+version: "2013-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/5445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.21
-Règlement
-du 20 janvier 1998
 
-sur la gestion des déchets (RGD)
+Règlement sur la gestion des déchets
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 13 novembre 1996 sur la gestion des déchets (LGD) ;
-Vu l’ordonnance fédérale du 16 décembre 1985 sur la protection de l’air
-(OPair), notamment son article 3 ;
+(RGD)
+
+du 20.01.1998 (version entrée en vigueur le 01.07.2013)
+
+Le Conseil d'Etat du canton de Fribourg
+
+Vu la loi du 13 novembre 1996 sur la gestion des déchets (LGD);
+
+Vu l'ordonnance fédérale du 16 décembre 1985 sur la protection de l'air (OPair), notamment son article 3;
+
 Sur la proposition de la Direction des travaux publics,
 
-Arrête :
-CHAPITRE PREMIER
-Généralités
-Art. 1
+Arrête:
 
-Directives et normes professionnelles
+# 1 Généralités
 
-1 La Direction de l’aménagement, de l’environnement et des constructions
+###### Art. 1 Directives et normes professionnelles
 
-(ci-après : la Direction) peut, si nécessaire, émettre des directives,
-notamment sur la définition de certaines catégories de déchets, la gestion
-des déchets particuliers et des déchets spéciaux produits en petites quantités
-par les ménages.
-2
-Elle peut aussi prescrire l’application de certaines normes
-professionnelles.
-Art. 2
+<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction) peut, si nécessaire, émettre des directives, notamment sur la définition de certaines catégories de déchets, la gestion des déchets particuliers et des déchets spéciaux produits en petites quantités par les ménages.
 
-Plan cantonal de gestion des déchets
+<sup>2</sup> Elle peut aussi prescrire l'application de certaines normes professionnelles.
 
-1 La procédure prévue aux articles 17 à 19 de la loi du 2 décembre 2008 sur
+###### Art. 2 Plan cantonal de gestion des déchets
 
-l’aménagement du territoire et les constructions (LATeC) et aux articles 10
-à 14 du règlement du 1er décembre 2009 d’exécution de cette loi
-(ReLATeC) est applicable par analogie à l’adoption, la modification et la
-révision du plan cantonal de gestion des déchets (ci-après : le plan).
-2 Lorsqu’une modification du plan a une portée restreinte, seules les
-communes concernées sont consultées.
+<sup>1</sup> La procédure prévue aux articles 17 à 19 de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC) et aux articles 10 à 14 du règlement du 1<sup>er</sup> décembre 2009 d'exécution de cette loi (ReLATeC) est applicable par analogie à l'adoption, la modification et la révision du plan cantonal de gestion des déchets (ci-après: le plan).
 
-1
+<sup>2</sup> Lorsqu'une modification du plan a une portée restreinte, seules les communes concernées sont consultées.
 
-Gestion des déchets – R
+###### Art. 3 …
 
-Art. 3
+###### Art. 4 Service de l'environnement
 
-810.21
+<sup>1</sup> Le Service de l'environnement exerce entre autres les tâches et missions suivantes:
 
-Commission de coordination pour la gestion des déchets
+- a) le suivi de l'application du plan;
+- b) la récolte de données et l'établissement de statistiques;
+- c) …
+- d) le contrôle des installations d'élimination;
+- e) le suivi des assainissements;
+- f) l'information et la formation.
 
-La Commission de coordination pour la gestion des déchets est un organe
-consultatif. Elle donne son avis sur toute révision du plan et collabore à sa
-mise en œuvre. Elle préavise les objets relatifs aux déchets qui lui sont
-soumis.
-Art. 4
-Service de l’environnement
-Le Service de l’environnement exerce entre autres les tâches et missions
-suivantes :
-a) le suivi de l’application du plan ;
-b) la récolte de données et l’établissement de statistiques ;
-c) l’établissement du cadastre des sites contaminés ;
-d) le contrôle des installations d’élimination ;
-e) le suivi des assainissements ;
-f) l’information et la formation.
-Art. 5
-...
+###### Art. 5 Zone d'apport
 
-Elimination des véhicules hors d’usage
+<sup>1</sup> La zone d'apport des déchets combustibles non valorisés (art. 20 al. 1 LGD) est attribuée à l'usine d'incinération des déchets et des boues d'épuration sise sur le territoire de la commune de Hauterive (FR).
 
-CHAPITRE 2
-Autorisations
-Art. 6
+# 2 Autorisations
 
-Installations d’élimination des déchets
-a) Cas
-1 Sont soumises à une autorisation d’exploiter :
-a) les installations d’incinération des déchets urbains et des déchets
-spéciaux ;
-b) les installations pour l’incinération de bois usagé, de déchets de papier
-et d’autres déchets similaires ;
-c) les installations de stockage provisoire, de tri, de conditionnement ou de
-transbordement des déchets, à l’exception des déchetteries
-communales ;
-d) les installations de compostage traitant plus de 100 tonnes de déchets
-verts par an.
-2 Les dispositions fédérales relatives aux autorisations concernant les
-décharges contrôlées sont réservées.
+###### Art. 6 Installations d'élimination des déchets – Cas
 
-2
+<sup>1</sup> Sont soumises à une autorisation d'exploiter:
 
-Gestion des déchets – R
+- a) les installations d'incinération des déchets urbains et des déchets spéciaux;
+- b) les installations pour l'incinération de bois usagé, de déchets de papier et d'autres déchets similaires;
+- c) les installations de stockage provisoire, de tri, de conditionnement ou de transbordement des déchets, à l'exception des déchetteries communales;
+- d) les installations de traitement de la biomasse traitant plus de 100 tonnes par an.
 
-Art. 7
+<sup>2</sup> Les dispositions fédérales relatives aux autorisations concernant les décharges contrôlées sont réservées.
 
-810.21
+###### Art. 7 Installations d'élimination des déchets – Demande d'autorisation
 
-b) Demande d’autorisation
+<sup>1</sup> Le demande d'autorisation d'exploiter doit être déposée auprès de la Direction et doit contenir les éléments suivants:
 
-1 Le
+- a) la justification du projet, en particulier sa conformité au plan;
+- b) la description du fonctionnement de l'installation et sa durée de vie présumée;
+- c) un règlement d'exploitation contenant notamment le cahier des charges du personnel ainsi que sa formation;
+- d) les informations exigées à l'article 19 de l'ordonnance fédérale du 10 décembre 1990 sur le traitement des déchets (OTD).
 
-demande d’autorisation d’exploiter doit être déposée auprès de la
-Direction et doit contenir les éléments suivants :
-a) la justification du projet, en particulier sa conformité au plan ;
-b) la description du fonctionnement de l’installation et sa durée de vie
-présumée ;
-c) un règlement d’exploitation contenant notamment le cahier des charges
-du personnel ainsi que sa formation ;
-d) les informations exigées à l’article 19 de l’ordonnance fédérale du 10
-décembre 1990 sur le traitement des déchets (OTD).
-2 L’autorité peut demander des informations supplémentaires ou accepter
-une demande simplifiée pour certains cas.
-Art. 8
+<sup>2</sup> L'autorité peut demander des informations supplémentaires ou accepter une demande simplifiée pour certains cas.
 
-c) Décision
+###### Art. 8 Installations d'élimination des déchets – Décision
 
-1 La Direction décide de l’octroi ou du rejet de l’autorisation.
-2 Elle peut assortir cette dernière de charges ou de conditions relatives au
-fonctionnement de l’installation et à la durée de l’autorisation.
-3 Pour les entreprises traitant des déchets spéciaux, la Direction peut en
-outre exiger des garanties financières relatives à l’élimination des déchets
-en cas de cessation d’activité.
+<sup>1</sup> La Direction décide de l'octroi ou du rejet de l'autorisation.
 
-Art. 9
+<sup>2</sup> Elle peut assortir cette dernière de charges ou de conditions relatives au fonctionnement de l'installation et à la durée de l'autorisation.
 
-d) Coordination
+<sup>3</sup> Pour les entreprises traitant des déchets spéciaux, la Direction peut en outre exiger des garanties financières relatives à l'élimination des déchets en cas de cessation d'activité.
 
-Lorsque l’installation doit faire l’objet d’une demande de permis de
-construire, l’autorisation d’exploiter est délivrée simultanément,
-conformément à l’article 1 al. 4 ReLATeC.
-Art. 10
+###### Art. 9 …
 
-Vidange et transport de déchets spéciaux
-a) Cas
-1 La vidange des installations de prétraitement et d’épuration des eaux usées
-industrielles et le transport des déchets spéciaux produits ou réceptionnés
-dans le canton ne peuvent être assurés que par une entreprise spécialisée ou
-une commune autorisées.
-2 Les conditions à respecter pour l’autorisation sont les suivantes :
-a) le respect des prescriptions fédérales en matière de transport des
-marchandises dangereuses ;
-b) la conformité du matériel à l’état de la technique ;
-c) la formation adéquate du personnel ;
+###### Art. 10 Vidange et transport de déchets spéciaux – Cas
 
-3
+<sup>1</sup> La vidange des installations de prétraitement et d'épuration des eaux usées industrielles et le transport des déchets spéciaux produits ou réceptionnés dans le canton ne peuvent être assurés que par une entreprise spécialisée ou une commune autorisées.
 
-Gestion des déchets – R
+<sup>2</sup> Les conditions à respecter pour l'autorisation sont les suivantes:
 
-810.21
+- a) le respect des prescriptions fédérales en matière de transport des marchandises dangereuses;
+- b) la conformité du matériel à l'état de la technique;
+- c) la formation adéquate du personnel;
+- d) la conclusion d'une assurance suffisante pour couvrir les risques découlant de la responsabilité civile de l'entreprise.
 
-d) la conclusion d’une assurance suffisante pour couvrir les risques
-découlant de la responsabilité civile de l’entreprise.
-Art. 11
+###### Art. 11 Vidange et transport de déchets spéciaux – Demande d'autorisation
 
-b) Demande d’autorisation
+<sup>1</sup> La demande d'autorisation doit contenir les éléments suivants:
 
-La demande d’autorisation doit contenir les éléments suivants :
-a) un extrait du registre du commerce ;
-b) la description des activités de l’entreprise ;
-c) la description des équipements techniques prévus pour d’éventuelles
-opérations de traitement intermédiaire des déchets ;
-d) la description du parc de véhicules prévus pour les activités de vidange
-et de transport des déchets spéciaux ;
-e) la liste du personnel et ses qualifications ;
-f) la conformité des installations et équipements utilisés aux prescriptions
-légales et à l’état de la technique.
-Art. 12
-c) Décision
-1 La Direction décide de l’octroi ou du rejet de l’autorisation.
-2 Elle peut assortir cette dernière de charges et conditions relatives à
-l’exploitation et à la durée de l’autorisation.
-CHAPITRE 3
-Financement
-Art. 13
-...
+- a) un extrait du registre du commerce;
+- b) la description des activités de l'entreprise;
+- c) la description des équipements techniques prévus pour d'éventuelles opérations de traitement intermédiaire des déchets;
+- d) la description du parc de véhicules prévus pour les activités de vidange et de transport des déchets spéciaux;
+- e) la liste du personnel et ses qualifications;
+- f) la conformité des installations et équipements utilisés aux prescriptions légales et à l'état de la technique.
 
-Frais d’élimination des véhicules hors d’usage
+###### Art. 12 Vidange et transport de déchets spéciaux – Décision
 
-Art. 14
+<sup>1</sup> La Direction décide de l'octroi ou du rejet de l'autorisation.
 
-Subventions
+<sup>2</sup> Elle peut assortir cette dernière de charges et conditions relatives à l'exploitation et à la durée de l'autorisation.
 
-…
-CHAPITRE 4
-Dispositions finales
-Art. 15
+# 3 Financement
 
-Droit transitoire
+###### Art. 13 …
 
-...
+###### Art. 14 …
 
-4
+# 4 Dispositions finales
 
-Gestion des déchets – R
+###### Art. 15 ... (droit transitoire devenu sans objet)
 
-Art. 16
+###### Art. 16 …
 
-810.21
+###### Art. 17 Abrogation
 
-Zone d’apport et péréquation
+<sup>1</sup> L'arrêté du 11 novembre 1996 fixant la taxe pour l'élimination des véhicules hors d'usage (RSF 812.17) est abrogé.
 
-1 La zone d’apport des déchets combustibles non valorisés ne produira ses
+###### Art. 18 Entrée en vigueur et publication
 
-effets qu’après que les capacités d’incinération seront disponibles et
-l’emplacement des installations d’élimination connu.
-2 Les modalités de fixation, de perception et de redistribution de la
-contribution destinée à assurer la péréquation des frais d’acheminement des
-déchets seront réglementées ultérieurement.
-Art. 17
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> février 1998.
 
-Abrogation
+<sup>2</sup> Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 
-L’arrêté du 11 novembre 1996 fixant la taxe pour l’élimination des
-véhicules hors d’usage (RSF 812.17) est abrogé.
-Art. 18
+# A1 ANNEXE 1 ...
 
-Entrée en vigueur et publication
+BL/AGS 1998 f 25 / d 25
 
-1 Le présent règlement entre en vigueur le 1er février 1998.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+# Tableau des modifications – Par date d'adoption
 
-imprimé en livrets.
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 20.01.1998 | Acte | acte de base | 01.02.1998 | BL/AGS 1998 f 25 / d 25 |
+| 15.11.1999 | Art. 5 | abrogé | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| 15.11.1999 | Art. 13 | abrogé | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| 15.11.1999 | Section A1 | abrogé | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
+| 01.12.2009 | Art. 2 | modifié | 01.01.2010 | 2009_133 |
+| 01.12.2009 | Art. 9 | modifié | 01.01.2010 | 2009_133 |
+| 21.06.2011 | Préambule | modifié | 01.07.2011 | 2011_061 |
+| 21.06.2011 | Art. 14 | abrogé | 01.07.2011 | 2011_061 |
+| 04.06.2013 | Art. 3 | abrogé | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 4 | modifié | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 5 | modifié | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 6 | modifié | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 9 | abrogé | 01.07.2013 | 2013_041 |
+| 04.06.2013 | Art. 16 | abrogé | 01.07.2013 | 2013_041 |
 
-Annexe
-fixant les taxes maximales pour l’élimination des véhicules
-hors d’usage
-...
+# Tableau des modifications – Par article
 
-5
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 20.01.1998 | 01.02.1998 | BL/AGS 1998 f 25 / d 25 |
+| Préambule | modifié | 21.06.2011 | 01.07.2011 | 2011_061 |
+| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 | modifié | 01.12.2009 | 01.01.2010 | 2009_133 |
+| Art. 3 | abrogé | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 | modifié | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 5 | abrogé | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| Art. 5 | modifié | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 6 | modifié | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 9 | modifié | 01.12.2009 | 01.01.2010 | 2009_133 |
+| Art. 9 | abrogé | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 13 | abrogé | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
+| Art. 14 | abrogé | 21.06.2011 | 01.07.2011 | 2011_061 |
+| Art. 16 | abrogé | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Section A1 | abrogé | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
