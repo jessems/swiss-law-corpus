@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.28"
 title: "Convention collective de travail pour le métier de ferblantier et installateur sanitaire dans le canton de Genève"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/170575/fr"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/170576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30959"
 format: "pdf"
 ---
@@ -1104,16 +1104,13 @@ Pour le surplus, le règlement de l’assurance est applicable.
 En cas d’accident reconnu par la SUVA, l’assurance paie, sans supplément de prime, 80% du salaire brut dès la survenance de l’accident et les deux premiers jours suivant le jour de
 l’accident.
 En outre, l’assurance prend en charge les heures perdues lors d’accidents bagatelles.
-b) Assurance frais médicaux, pharmaceutiques et d’hospitalisation
-L’affiliation à l’assurance-maladie collective de la métallurgie du bâtiment en Suisse romande (SYMPANY) pour l’assurance de base est recommandée pour tous les travailleurs liés
-par la présente convention collective pour autant qu’ils résident sur territoire suisse.
-Les prestations sont celles prévues par la loi fédérale sur l’assurance-maladie (couverture de base).
+b) (2)
 c) Primes
-Les primes totales pour l’assurance perte de salaire s’élèvent à 2,7% du salaire brut total des travailleurs liés par la convention collective de travail.
-Elles sont versées par chaque employeur à la caisse d’assurance par l’intermédiaire de la Caisse de compensation prévue à l’article 6.02.
-L’employeur prend à sa charge au moins 62,96% de la prime.
-Une cotisation de 1,0% est retenue sur la paie de chaque travailleur; le solde de 1,7% est à la charge de l’employeur.
-Les primes pour l’assurance frais médicaux, pharmaceutiques et d’hospitalisation sont encaissées directement auprès des assurés par la Caisse-maladie SYMPANY.
+Les primes totales pour l’assurance perte de salaire s’élèvent à 2,75% du salaire AVS des travailleurs liés par la convention collective de travail, à l’exclusion du 13 e salaire, des
+bonus et des gratifications.
+Elles sont versées par chaque employeur à la Caisse d’assurance par l’intermédiaire de la Caisse de compensation prévue à l’article 6.02.
+L’employeur prend à sa charge au moins 65,45% de la prime.
+Une cotisation de 0,95% est retenue sur la paie de chaque travailleur; le solde de 1,8% est à la charge de l’employeur. (2)
 Art. 4.07
 
 Assurance-accidents
@@ -1360,11 +1357,11 @@ Paiement
 Le versement du montant de l’amende doit avoir lieu dans les 30 jours suivant la notification de la décision définitive à ce sujet.
 Affectation
 Le produit des peines conventionnelles est affecté à couvrir les frais d’application et de contrôle de la convention collective.
-
 Art. Paix du travail
 7.03
 Pour sauvegarder la paix du travail, les parties chercheront à élucider réciproquement, selon les règles de la bonne foi, les principaux différends et les conflits éventuels et à les
 résoudre sur la base et dans le sens des dispositions mentionnées ci-après.
+
 Les associations contractantes s’engagent à respecter, pendant toute la durée de la convention collective, la paix absolue du travail au sens de l’article 357a, alinéa 2 CO. Cet
 engagement est pris par les associations aussi bien au nom de leurs membres que de leurs représentants.
 Sont considérées comme violation de la paix absolue du travail toutes mesures ou actions, individuelles ou collectives, ayant pour effet d’entraver la bonne marche du travail ou de
@@ -1516,10 +1513,13 @@ vigueur
 01.02.2011
 
 18.05.2011
+24.04.2013
 
 01.08.2011
+01.07.2013
 
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
-Modification :
+Modifications :
 1. n.t. : 3.01, annexe I/2.
+2. n.t. : 4.06/c; a. : 4.06/b
