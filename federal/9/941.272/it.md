@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Ordinanza del 21 novembre 2012 sull'Istituto federale di metrologia (OIFM)"
 short: "OIFM"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’Istituto federale di metrologia
 941.272
 
 (OIFM)
-del 21 novembre 2012 (Stato 1° gennaio 2013)
+del 21 novembre 2012 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 3 capoversi 4 e 5, 4 capoverso 2, 7, 9 capoverso 2 e
@@ -178,6 +178,13 @@ riceve una rendita di vecchiaia della previdenza professionale.
 un anno dalla risoluzione del rapporto di lavoro con il METAS deve restituire
 l’indennità al METAS in proporzione al numero di mesi di assunzione nell’anno in
 questione presso il nuovo datore di lavoro.
+Art. 6a6
+
+Rapporto di lavoro a tempo determinato
+
+Con i collaboratori impiegati in progetti finanziati con mezzi limitati nel tempo può
+essere concluso un rapporto di lavoro a tempo determinato la cui durata non supera
+cinque anni.
 Art. 7
 
 Modifica del diritto vigente
@@ -196,8 +203,10 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
 5
+6
 
 RS 172.220.1
+Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2143).
 
 3
 
@@ -210,10 +219,10 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…6
+…7
 
-6
+7
 
 4
 
-Le modifiche possono essere consultate alla RU 2012 6887.
+Le mod. possono essere consultate alla RU 2012 6887.
