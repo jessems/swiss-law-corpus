@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "910.11.1"
 title: "RÈGLEMENT sur la promotion de l'économie agricole"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1d509e14-e56a-4f67-9867-4dfa1b208044/html"
+version: "2013-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/835cf26e-b115-4eab-8689-6cb6de0f6b45/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18729"
 format: "portal-html"
 ---
@@ -63,7 +63,7 @@ arrête
 
 ###### Art. 4 Demande d'octroi[^7]
 
-<sup>1</sup> La demande d'octroi d'aide financière est adressée par écrit au service avant le début des démarches ou des actions envisagées.
+<sup>1</sup> La demande d'octroi d'aide financière est adressée par écrit au service jusqu'au 30 novembre de l'année précédant l'exercice concerné par la demande.
 
 <sup>2</sup> Le requérant adresse au service une demande motivée, comprenant une description des actions visées et un dossier explicatif contenant tous les documents techniques et financiers demandés par le service ou nécessaires à son évaluation.
 
@@ -117,7 +117,7 @@ arrête
 
 ###### Art. 9 Projets sur plusieurs années[^9]
 
-<sup>1</sup> Les demandes d'aides financières basées sur une convention de subventionnement pluriannuelle sont déposées auprès du service jusqu'au 31 mars de l'exercice concerné sous la forme d'un programme annuel.
+<sup>1</sup> Les demandes d'aides financières basées sur une convention de subventionnement pluriannuelle sont déposées auprès du service jusqu'au 30 novembre de l'année précédant l'exercice concerné par la demande, sous la forme d'un programme annuel.
 
 <sup>2</sup> Le service verse les aides financières annuellement, pour les éléments retenus du programme annuel. Il peut verser des acomptes.
 
@@ -193,6 +193,8 @@ arrête
 <sup>2</sup> Les organisations majoritairement en main de producteurs peuvent bénéficier d'une aide financière de 20 à 35% des frais reconnus pour la réalisation d'études de marché ou de campagnes de promotion durant la phase de démarrage de projets collectifs de vente directe ou en circuits courts, en fonction des disponibilités budgétaires.
 
 <sup>3</sup> La durée maximale de soutien est de 3 ans et l'aide maximale par projet est de 25'000 francs par année.
+
+<sup>4</sup> En dérogation à l'alinéa 3 et dans la limite des disponibilités budgétaires, la durée maximale de soutien peut être prolongée jusqu'à 5 ans et l'aide maximale être exceptionnellement dépassée en fonction de l'ampleur des mesures retenues dans le cadre de projets soutenus par la Confédération.
 
 ###### Art. 20 Prestations pédagogiques et sociothérapeutiques (art. 21 al. 3 LVLAgr)
 
@@ -395,17 +397,17 @@ arrête
 
 <sup>4</sup> L'organisation désignée bénéficie d'une aide financière destinée à couvrir une part des frais d'organisation des marchés publics surveillés, y compris les frais d'assurance, de transport et ceux relatifs à l'attribution des aides individuelles octroyées en vertu de la présente section. Elle est tenue de remettre au service ses comptes, un programme d'actions et son budget dans le courant du premier trimestre de l'année.
 
-<sup>5</sup> L'aide financière est fixée à 45 francs par tête de bétail détenue dans une exploitation vaudoise et amenée sur le marché public surveillé. Elle est plafonnée à un nombre maximum de 7'000 têtes de bétail par année.
+<sup>5</sup> L'aide financière est fixée à 42 francs par tête de bétail détenue dans une exploitation vaudoise et amenée sur le marché public surveillé. Le nombre maximum de têtes de bétail est fixé chaque année par le service, dans la limite des disponibilités budgétaires.
 
 ###### Art. 41 Aides individuelles aux détenteurs de bétail (art. 30 al. 3 LVLAgr)[^16]
 
-<sup>1</sup> Les détenteurs de bétail dont l'exploitation est située dans la région de montagne du territoire cantonal reçoivent une aide individuelle maximale de 300 francs par bête conduite et commercialisée sur un marché public surveillé.
+<sup>1</sup> Les détenteurs de bétail dont l'exploitation est située dans la région de montagne du territoire cantonal reçoivent une aide individuelle unique maximale de 300 francs par bête conduite et commercialisée sur un marché public surveillé.
 
 <sup>2</sup> Dans cette limite et sur proposition de l'organisation désignée, le service peut adapter le montant de l'aide en fonction de la situation du marché, du type d'animal et des disponibilités budgétaires. Il publie le tarif en vigueur.
 
 <sup>3</sup> Le service peut décider, selon l'état du marché et sur proposition de l'organisation désignée, d'allouer durant une période limitée des aides individuelles d'au maximum 200 francs aux détenteurs de bétail des autres zones de production à l'occasion de campagnes spéciales destinées à dégager le marché public surveillé ou à prévenir son engorgement en fonction des variations saisonnières.
 
-<sup>4</sup> Le détenteur de bétail qui reprend une bête n'ayant pas trouvé preneur ne touche aucune aide individuelle.
+<sup>4</sup> Le détenteur de bétail qui reprend une bête n'ayant pas trouvé preneur ou qui retourne sur son exploitation pour une durée de plus de 3 jours ne touche aucune aide individuelle.
 
 ## Section II Transparence des marchés
 
@@ -442,13 +444,7 @@ arrête
 
 <sup>3</sup> Le montant cumulé de ces aides individuelles est limité à 10'000 francs par exploitation.
 
-###### Art. 46 Engraissement des veaux[^18]
-
-<sup>1</sup> Une aide individuelle de 200 francs est octroyée par veau engraissé aux exploitants dont les exploitations sont situées en zones de montagne I à IV ou en région d'estivage.
-
-<sup>2</sup> Afin de garantir une production conforme au marché, le poids des veaux à l'abattage doit correspondre aux minima et maxima du tableau d'estimation de l'interprofession suisse de la filière viande.
-
-<sup>3</sup> L'octroi de cette aide individuelle est limité à huit veaux par exploitation et par année.
+###### Art. 46 …[^18]
 
 ###### Art. 47 Ecoulement du bétail de rente
 
@@ -490,7 +486,7 @@ arrête
 - b. les preuves que les critères relatifs à la représentativité de l'organisation sont remplis ;
 - c. une description de l'utilisation de la contribution pour laquelle l'extension est demandée et de ses objectifs ;
 - d. un argumentaire détaillé concernant la nécessité de l'extension et l'intérêt public de la mesure ;
-- e. le procès-verbal de l'assemblée générale démontrant que la contribution a été acceptée à la majorité des deux tiers des membres présents et qui indique le résultat du vote concernant la demande d'extension ;
+- e. le procès-verbal du vote par correspondance démontrant que la contribution a été acceptée à la majorité des deux tiers des membres de l'organisation requérante et qui indique le résultat du vote concernant la demande d'extension ;
 - f. la description détaillée de la mise en œuvre, du financement et du contrôle des actions financées en tout ou partie par la contribution décidée.
 
 ###### Art. 52 Déclaration de force obligatoire
@@ -545,21 +541,21 @@ arrête
 [^4]: Ordonnance du 09.06.2006 sur l’aide à la promotion des ventes de produits agricoles (RS 916.010)
 [^5]: Ordonnance du 26.11.2003 sur les marchés du bétail de boucherie et de la viande (RS 916.341)
 [^6]: Disponible auprès du Service de l'agriculture et consultable sur le site www.vd.ch/agriculture.
-[^7]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 19, Al. 4; entrée en vigueur au 01.07.2013)
+[^7]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 1; entrée en vigueur au 01.07.2013)
 [^8]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^9]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Art. 19, Al. 4; entrée en vigueur au 01.07.2013)
+[^9]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 1; entrée en vigueur au 01.07.2013)
 [^10]: Historique: Modif. 5 du 21.04.2021 (Introduction Al. 3-6; entrée en vigueur au 01.05.2021; Introduction Art. 41, Al. 1bis; entrée en vigueur au 01.05.2021)
 [^11]: Historique: Modif. 1 du 05.06.2013 (Introduction Al. 4; entrée en vigueur au 01.07.2013)
 [^12]: Loi fédérale du 28.08.1992 sur la protection des marques et des indications de provenance (RS 232.11)
 [^13]: Ordonnance du 07.12.1998 sur l’élevage (RS 916.310)
 [^14]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^15]: Historique: Modif. 1 du 05.06.2013 (Introduction Art. 19, Al. 4; entrée en vigueur au 01.07.2013; Modification Al. 5; entrée en vigueur au 01.07.2013) / Modif. 2 du 04.03.2015 (Modification Al. 5; entrée en vigueur au 01.01.2015; Introduction Art. 48, Al. 3; entrée en vigueur au 01.01.2015)
-[^16]: Historique: Modif. 1 du 05.06.2013 (Introduction Art. 19, Al. 4; entrée en vigueur au 01.07.2013; Modification Al. 1,4; entrée en vigueur au 01.07.2013) / Modif. 2 du 04.03.2015 (Modification Al. 1,3; entrée en vigueur au 01.01.2015; Introduction Art. 48, Al. 3; entrée en vigueur au 01.01.2015) / Modif. 5 du 21.04.2021 (Introduction Art. 13, Al. 3-6; entrée en vigueur au 01.05.2021; Introduction Al. 1bis; entrée en vigueur au 01.05.2021)
+[^15]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 5; entrée en vigueur au 01.07.2013) / Modif. 2 du 04.03.2015 (Modification Al. 5; entrée en vigueur au 01.01.2015; Introduction Art. 48, Al. 3; entrée en vigueur au 01.01.2015)
+[^16]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 1,4; entrée en vigueur au 01.07.2013) / Modif. 2 du 04.03.2015 (Modification Al. 1,3; entrée en vigueur au 01.01.2015; Introduction Art. 48, Al. 3; entrée en vigueur au 01.01.2015) / Modif. 5 du 21.04.2021 (Introduction Art. 13, Al. 3-6; entrée en vigueur au 01.05.2021; Introduction Al. 1bis; entrée en vigueur au 01.05.2021)
 [^17]: Ordonnance du 07.12.1998 sur le cadastre de la production agricole et la délimitation de zones (RS 912.1)
-[^18]: Historique: Modif. 1 du 05.06.2013 (Introduction Art. 19, Al. 4; entrée en vigueur au 01.07.2013; Abrogation Art. 46; entrée en vigueur au 01.07.2013)
+[^18]: Historique: Modif. 1 du 05.06.2013 (Abrogation Art. 46; entrée en vigueur au 01.07.2013)
 [^19]: Historique: Modif. 2 du 04.03.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015; Introduction Al. 3; entrée en vigueur au 01.01.2015)
 [^20]: Règlement du 15.12.2010 d'application de la loi sur l'agriculture vaudoise (BLV 910.03.1)
-[^21]: Historique: Modif. 1 du 05.06.2013 (Introduction Art. 19, Al. 4; entrée en vigueur au 01.07.2013; Modification Al. 1 e; entrée en vigueur au 01.07.2013)
+[^21]: Historique: Modif. 1 du 05.06.2013 (Modification Al. 1 e; entrée en vigueur au 01.07.2013)
 [^22]: Ordonnance du 23.10.2013 sur les paiements directs versés dans l’agriculture (RS 910.13)
 [^23]: Voir l'organigramme de l'Etat de Vaud
 [^24]: Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation, RS 910.91
