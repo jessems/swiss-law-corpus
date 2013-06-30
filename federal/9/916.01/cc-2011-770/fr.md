@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2013-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130624-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 24 juin 2013)
+du 26 octobre 2011 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -8014,24 +8014,24 @@ douane par tarifaire
 0.70
 3.70
 0.00
-2.00 *
-4.00 *
+10.00 *
+12.00 *
 28.35
 51.50
-0.90 *
-0.60 *
+2.55 *
+1.65 *
 45.90
 43.00
-4.00 *
-4.00 *
+12.00 *
+12.00 *
 0.00
 3.35
-4.00 *
-4.00 *
-4.00 *
-4.00 *
-4.00 *
-4.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
 28.35
 
 0508.0091
@@ -8106,25 +8106,25 @@ douane par tarifaire
 0.00
 3.70
 11.90
-0.20 *
-2.00 *
-4.00 *
+1.00 *
+10.00 *
+12.00 *
 0.95
 51.00
 42.00
-4.00 *
+12.00 *
 0.85
 2.00
 0.00
 3.35
-4.00 *
+12.00 *
 1.70
 3.00
 0.00
 3.00
-2.00 *
-2.00 *
-4.00 *
+10.00 *
+10.00 *
+12.00 *
 
 0511.9110
 0709.9991
@@ -8199,24 +8199,24 @@ douane par tarifaire
 0.00
 3.35
 40.00
-0.20 *
-2.00 *
-2.00 *
-4.00 *
+1.00 *
+10.00 *
+5.50 *
+12.00 *
 0.95
 0.00
 0.50
 0.20
 0.95
-4.00 *
+12.00 *
 0.00
 0.05
 0.10
 0.00
 0.10
-0.05 *
-0.05 *
-4.00 *
+0.30 *
+0.30 *
+12.00 *
 
 0511.9911
 0712.9070
@@ -8289,17 +8289,17 @@ douane par
 0.00
 0.00
 3.70
-4.00 *
+12.00 *
 28.35
 55.00
-0.20 *
-0.10
-4.00 *
+1.00 *
+0.35 *
+11.00 *
 0.00
 0.00
 45.90
 0.95
-4.00 *
+12.00 *
 0.00
 0.95
 0.95
@@ -8308,10 +8308,10 @@ douane par
 0.95
 0.95
 57.00
-0.40 *
+1.20 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 21 mai 2013, en vigueur depuis le
-1er juin 2013 (RO 2013 1457).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1941).
 
 59
 
@@ -8386,8 +8386,8 @@ douane par tarifaire
 [1]
 
 0.95
-7.00 *
-7.00 *
+15.00 *
+15.00 *
 4.85
 4.85
 10.35
@@ -8501,19 +8501,19 @@ douane par tarifaire
 (CHF)
 [1]
 
-4.00 *
-4.00 *
-5.00 *
-7.00 *
+12.00 *
+12.00 *
+13.00 *
+15.00 *
 7.00
 7.70
-9.00 *
-8.00 *
+17.00 *
+16.00 *
 10.70
-12.00 *
+19.00 *
 10.70
-6.00 *
-12.00 *
+14.00 *
+19.00 *
 2.70
 10.70
 0.00
@@ -8617,7 +8617,7 @@ douane par tarifaire
 (CHF)
 [1]
 
-2.00 *
+10.00 *
 4.00
 1.70
 38.00
@@ -8733,19 +8733,19 @@ douane par
 (CHF)
 [1]
 
-0.05 *
-7.00 *
-7.00 *
-7.00 *
-8.00 *
+0.30 *
+15.00 *
+15.00 *
+15.00 *
+16.00 *
 0.00
-7.00 *
-9.00 *
-7.00 *
-13.00 *
+15.00 *
+17.00 *
+15.00 *
+21.00 *
 9.70
 0.70
-12.00 *
+20.00 *
 0.00
 0.00
 0.00
@@ -8866,8 +8866,8 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.60 *
-0.60 *
+4.05 *
+4.05 *
 0.00
 
 1209.9991
@@ -9009,12 +9009,12 @@ douane par tarifaire
 8.70
 0.00
 0.00
-2.00 *
+0.00 *
 0.00
 0.00
 0.00
-6.00 *
-160.55 *
+4.00 *
+160.95 *
 11.70
 0.00
 
@@ -9087,7 +9087,7 @@ douane par
 0.00
 2.70
 0.00
-0.60 *
+4.05 *
 17.70
 
 Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
