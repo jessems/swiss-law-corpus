@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.4"
 title: "Organisationsverordnung der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2011-05-01"
-source: "https://zh.odat.ch/cc/172.110.4-073.html"
+version: "2013-07-01"
+source: "https://zh.odat.ch/cc/172.110.4-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23775"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -74,7 +74,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher führt als Direktunterste
 - e. leitet die direktionsinternen Koordinationsgremien in den Querschnittbereichen,
 - f. übt die Aufsicht in den der Volkswirtschaftsdirektion von der Rechtsordnung zugewiesenen Sachgebieten aus.
 
-<sup>2</sup> Das Generalsekretariat gliedert sich in Europafachstelle (EFS), Fach- und Rechtsdienst (FRD), Finanzen und Controlling (F&C), Informatik (VDI), Kommunikation (KOM) und Personal (PER). Deren Leiterinnen oder Leiter bilden zusammen mit der Generalsekretärin oder dem Generalsekretär die Geschäftsleitung des Generalsekretariats.
+<sup>2</sup> Das Generalsekretariat gliedert sich in Fachstelle für grenzüberschreitende Zusammenarbeit (FGZ), Fach- und Rechtsdienst (FRD), Finanzen und Controlling (F&C), Informatik (VDI), Kommunikation (KOM) und Personal (PER). Deren Leiterinnen oder Leiter bilden zusammen mit der Generalsekretärin oder dem Generalsekretär die Geschäftsleitung des Generalsekretariats.[^6]
 
 ###### § 6 Generalsekretärin oder Generalsekretär
 
@@ -104,9 +104,9 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher führt als Direktunterste
 
 Die stellvertretende Generalsekretärin oder der stellvertretende Generalsekretär leitet den Fach- und Rechtsdienst (FRD), übernimmt von der Generalsekretärin oder dem Generalsekretär nach Absprache feste Stellvertretungsaufgaben und vertritt die Generalsekretärin oder den Generalsekretär bei deren oder dessen Verhinderung oder Abwesenheit.
 
-###### § 8 Europafachstelle (EFS)
+###### § 8 Fachstelle für grenzüberschreitende Zusammenarbeit (FGZ)
 
-Die Europafachstelle erfüllt insbesondere folgende Aufgaben:
+Die Fachstelle für grenzüberschreitende Zusammenarbeit erfüllt insbesondere folgende Aufgaben:[^6]
 
 - a. Kompetenzzentrum für europarechtliche und -politische Fragen,
 - b. Führungsunterstützung direktionsintern bei Kontakten auf Direktionsebene mit dem Bund, den Kantonen, den Regionen und dem Ausland,
@@ -289,7 +289,7 @@ Die Europafachstelle erfüllt insbesondere folgende Aufgaben:
 
 <sup>3</sup> Sie führen Rechtsmittelverfahren gegen Anordnungen aus ihrem Zuständigkeitsbereich oder gegen Anordnungen, die sie im Namen der Direktion getroffen haben, im Namen der Direktion.
 
-<sup>4</sup> Ist die Direktion in Rekursverfahren vor dem Regierungsrat mit der Vorbereitung des Entscheids beauftragt, trifft die sachlich zuständige Verwaltungseinheit die Anordnungen gemäss § 4 Abs. 1 der Verordnung über das Rekursverfahren vor dem Regierungsrat[^6] im Namen der Direktion.
+<sup>4</sup> Ist die Direktion in Rekursverfahren vor dem Regierungsrat mit der Vorbereitung des Entscheids beauftragt, trifft die sachlich zuständige Verwaltungseinheit die Anordnungen gemäss § 4 Abs. 1 der Verordnung über das Rekursverfahren vor dem Regierungsrat[^7] im Namen der Direktion.
 
 ## C. Ausgaben
 
@@ -303,29 +303,20 @@ Die Europafachstelle erfüllt insbesondere folgende Aufgaben:
 |---|---|
 | darüber bis 1 Mio. Franken: | Direktionsvorsteherin oder Direktionsvorsteher |
 
-| b. neue oder gebundene wiederkehrende Ausgaben: |
-|---|
-| bis jährlich Fr. 50 000: Verwaltungseinheiten |
-| darüber bis jährlich Fr. 200 000: Direktionsvorsteherin oder Direktionsvorsteher |
-
-- c. gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV[^7] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind:
+- b. neue oder gebundene wiederkehrende Ausgaben: bis jährlich Fr. 50 000: Verwaltungseinheiten darüber bis jährlich Fr. 200 000: Direktionsvorsteherin oder Direktionsvorsteher
+- c. gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV[^8] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind:
 
 | bis jährlich Fr. 50 000: | Verwaltungseinheiten |
 |---|---|
 | über jährlich Fr. 50 000: | Direktionsvorsteherin oder Direktionsvorsteher |
 
-- d. gebundene einmalige Ausgaben, sofern sie aufgrund einer der in Anhang 2 zur FCV[^7] aufgeführten Bestimmungen bewilligt werden:
+- d. gebundene einmalige Ausgaben, sofern sie aufgrund einer der in Anhang 2 zur FCV[^8] aufgeführten Bestimmungen bewilligt werden:
 
 | bis 1,5 Mio. Franken: | Verwaltungseinheiten |
 |---|---|
 | über 1,5 Mio. Franken: | Direktionsvorsteherin oder Direktionsvorsteher |
 
-- e. gebundene wiederkehrende Ausgaben, die gestützt auf eine in Anhang 2 FCV[^7] aufgeführte Bestimmung bewilligt werden:
-
-| bis jährlich Fr. 100 000: | Verwaltungseinheiten |
-|---|---|
-| über jährlich Fr. 100 000: | Direktionsvorsteherin oder Direktionsvorsteher |
-
+- e. gebundene wiederkehrende Ausgaben, die gestützt auf eine in Anhang 2 FCV[^8] aufgeführte Bestimmung bewilligt werden: bis jährlich Fr. 100 000: Verwaltungseinheiten über jährlich Fr. 100 000: Direktionsvorsteherin oder Direktionsvorsteher
 - f. Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, im Zusammenhang mit Bauten des Kantons:
 
 | bis 1,5 Mio. Franken: | Verwaltungseinheiten |
@@ -333,7 +324,7 @@ Die Europafachstelle erfüllt insbesondere folgende Aufgaben:
 | darüber bis 3 Mio. Franken: | Direktionsvorsteherin oder Direktionsvorsteher |
 
 - g. Entscheid über die Führung eines Prozesses oder über den Abschluss eines Vergleichs bei einem Streitwert bzw. einer Verpflichtung des Kantons: bis Fr. 50 000: Verwaltungseinheiten darüber bis Fr. 400 000: Direktionsvorsteherin oder Direktionsvorsteher
-- h. [^8] Für die Zustimmung zu Erwerb und Veräusserung von Grundstücken des Strassenfonds bis 1 Mio. Franken ist das Amt für Verkehr zuständig. Es stellt sicher, dass die Zustimmung ab Fr. 500 000 durch die Leiterin oder den Leiter des Amtes erfolgt.
+- h. [^9] Für die Zustimmung zu Erwerb und Veräusserung von Grundstücken des Strassenfonds bis 1 Mio. Franken ist das Amt für Verkehr zuständig. Es stellt sicher, dass die Zustimmung ab Fr. 500 000 durch die Leiterin oder den Leiter des Amtes erfolgt.
 
 <sup>2</sup> In die ausschliessliche Zuständigkeit der Direktionsvorsteherin oder des Direktionsvorstehers fallen Beteiligungen an Gesellschaften bis zu 1 Mio. Franken sowie Übertragungen ins Finanzvermögen oder Veräusserungen von nicht mehr benötigten Vermögenswerten des Verwaltungsvermögens im Wert von bis zu 1 Mio. Franken.
 
@@ -399,6 +390,10 @@ Die Direktion des ZVV ist in den Bereichen gemäss §§ 26, 27 und 28 selbststä
 
 Die Verwaltungseinheiten sind dafür verantwortlich, dass die Vorgaben des Öffentlichkeitsprinzips in ihrem Zuständigkeitsbereich erfüllt sind. Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu überweisen. Das Generalsekretariat sorgt für eine einheitliche Umsetzung des Öffentlichkeitsprinzips in der Direktion.
 
+###### § 30a[^10] Verwendung von Informationen, die unter das Amtsgeheimnis fallen
+
+Den Mitarbeitenden ist es untersagt, Informationen, die unter das Amtsgeheimnis fallen, zu verwenden, um einen persönlichen Vorteil für sich oder andere zu erlangen. Sie geben gestützt auf diese Informationen keine Empfehlungen oder Hinweise ab. Dies gilt insbesondere dann, wenn das Bekanntwerden nicht öffentlich bekannter Informationen den Wert von Effekten und Devisen in unvorhersehbarer Weise beeinflussen könnte.
+
 # 5. Teil: Schlussbestimmungen
 
 ###### § 31 Umsetzung
@@ -411,7 +406,7 @@ Diese Verordnung tritt am 1. Mai 2010 in Kraft. Sie ersetzt alle Weisungen, die 
 
 # Anhang 1: Gliederung der Ämter
 
-###### § 14OV VD
+§ 14 OV VD
 
 | Amt | Zuständigkeitsbereich |
 |---|---|
@@ -420,7 +415,7 @@ Diese Verordnung tritt am 1. Mai 2010 in Kraft. Sie ersetzt alle Weisungen, die 
 
 # Anhang 2: Unselbstständige Entscheidkompetenzen
 
-###### § 20OV VD
+§ 20 OV VD
 
 <sup>1</sup> Das Amt für Verkehr (AFV) entscheidet über Baulinien in folgenden Fällen im Namen der Direktion (§ 38 Abs. 4 OG RR[^2]):
 
@@ -432,24 +427,26 @@ Diese Verordnung tritt am 1. Mai 2010 in Kraft. Sie ersetzt alle Weisungen, die 
 
 # Anhang 3: Übersicht Ausgabenkompetenzen
 
-§§ 21 ff. OV VD
+§§ 21ff. OV VD
 
 | Ausgabenbereich | Leitungen der Ämter und des Generalsekretariats Ausgabenkompetenz bis Fr. einmalig wiederkehrend | Direktionsvorsteherin oder Direktionsvorsteher Ausgabenkompetenz bis Fr. einmalig wiederkehrend |
 |---|---|---|
 | Neue oder gebundene Ausgaben | ≤ 250 000 ≤ 50 000 | > 250 000 > 50 000 ≤ 1 Mio. ≤ 200 000 |
-| Gebundene wiederkehrende Ausgaben zulasten eines der im Anhang 1 FCV<sup>[^7]</sup> aufgeführten Konten | — ≤ 50 000 | — > 50 000 (nach oben unbegrenzt) |
-| Gebundene einmalige und gebundene wiederkehrende Ausgaben, sofern sie aufgrund einer der im Anhang 2 FCV<sup>[^7]</sup> aufgeführten Bestimmungen bewilligt werden | ≤ 1,5 Mio. ≤ 100 000 | > 1,5 Mio. > 100 000 (nach oben (nach oben unbegrenzt) unbegrenzt) |
+| Gebundene wiederkehrende Ausgaben zulasten eines der im Anhang 1 FCV<sup>[^8]</sup> aufgeführten Konten | — ≤ 50 000 | — > 50 000 (nach oben unbegrenzt) |
+| Gebundene einmalige und gebundene wiederkehrende Ausgaben, sofern sie aufgrund einer der im Anhang 2 FCV<sup>[^8]</sup> aufgeführten Bestimmungen bewilligt werden | ≤ 1,5 Mio. ≤ 100 000 | > 1,5 Mio. > 100 000 (nach oben (nach oben unbegrenzt) unbegrenzt) |
 | Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen für die Vergabe von Aufträgen an Dritte, im Zusammenhang mit Bauten des Kantons | ≤ 1,5 Mio. | ≤ 3 Mio. |
 | Prozesse führen und Vergleiche abschliessen bis zum Streitwert von | ≤ 50 000 | > 50 000 ≤ 400 000 |
 | Beteiligungen an Gesellschaften (z. B. Aktiengesellschaften) | — | ≤ 1 Mio. |
 | Übertragung ins Finanzvermögen oder Veräusserung von nicht mehr benötigten Vermögenswerten des Verwaltungsvermögens | — | ≤ 1 Mio. |
-| Zustimmung zum Erwerb und zur Veräusserung von Grundstücken des Strassenfonds | ≤ 1 Mio.<sup>[^8]</sup> | —<sup>[^8]</sup> |
+| Zustimmung zum Erwerb und zur Veräusserung von Grundstücken des Strassenfonds | ≤ 1 Mio.<sup>[^9]</sup> | —<sup>[^9]</sup> |
 
 [^1]: OS 65, 444.
 [^2]: LS 172.1.
 [^3]: LS 172.11.
 [^4]: LS 740.1.
 [^5]: LS 740.4.
-[^6]: LS 172.15.
-[^7]: LS 611.2.
-[^8]: Fassung gemäss Vfg. vom 10. März 2011 (OS 66, 356; ABl 2011, 901). In Kraft seit 1. Mai 2011.
+[^6]: Fassung gemäss Vfg. vom 15. März 2013 (OS 68, 217; ABl 2013-03-28). In Kraft seit 1. Juli 2013.
+[^7]: LS 172.15.
+[^8]: LS 611.2.
+[^9]: Fassung gemäss Vfg. vom 10. März 2011 (OS 66, 356; ABl 2011, 901). In Kraft seit 1. Mai 2011.
+[^10]: Eingefügt durch Vfg. vom 15. März 2013 (OS 68, 217; ABl 2013-03-28). In Kraft seit 1. Juli 2013.
