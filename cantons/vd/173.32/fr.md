@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.32"
 title: "LOI sur la juridiction constitutionnelle"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7bb21164-d0ab-4e66-8c60-97de9d85e2bb/html"
+version: "2013-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.32?id=5433186b-b792-4921-888a-eb001f565fe0"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20361"
 format: "portal-html"
 ---
@@ -89,14 +89,17 @@ décrète
 
 ###### Art. 10 Contre des actes communaux[^3]
 
-<sup>1</sup> A la qualité pour agir contre une règle de droit communal, toute personne physique ou morale qui a un intérêt digne de protection à ce que l'acte attaqué soit annulé.
+<sup>1</sup> A la qualité pour agir contre une règle de droit communal ou intercommunal, toute personne physique ou morale qui a un intérêt digne de protection à ce que l'acte attaqué soit annulé.
 
 <sup>2</sup> Ont également qualité pour former une requête :
 
 - a. la municipalité ;
-- b. un dixième des membres du conseil communal, un cinquième des membres du conseil général, ou un groupe politique.
+- b. un dixième des membres du conseil communal, un cinquième des membres du conseil général, ou un groupe politique ;
+- c. le conseil exécutif d'une association de communes, d'une fédération de communes ou d'une agglomération ;
+- d. un dixième des membres du conseil intercommunal, ou un groupe politique ;
+- e. le Canton de Vaud, par le Conseil d'Etat.
 
-<sup>3</sup> Seules la municipalité ou une fraction de l'autorité législative, telle que définie sous lettre b ci-dessus peuvent recourir contre le refus d'approbation cantonal d'un règlement communal.
+<sup>3</sup> Seules la municipalité, le conseil exécutif d'une association de communes ou une fraction de l'autorité législative, telle que définie aux lettres b et d ci-dessus peuvent recourir contre le refus d'approbation cantonal d'un règlement communal ou intercommunal. Seul le Conseil d'Etat peut recourir contre le refus d'une autorité communale de soumettre à approbation les règlements, arrêtés ou tarifs communaux et intercommunaux, contenant des règles de droit pour lesquels l'approbation cantonale est requise.
 
 ## Chapitre III Règles générales de procédure
 
@@ -190,6 +193,6 @@ décrète
 [^4]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
 [^5]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^6]: Historique: Modif. 1 du 12.04.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005)
-[^7]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[^7]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 [^8]: Historique: Modif. 2 du 12.06.2007 (Modification Al. 1,3; entrée en vigueur au 01.01.2008)
-[^9]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^9]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
