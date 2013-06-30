@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20130401-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. April 2013)
+vom 9. November 2001 (Stand am 1. Juli 2013)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -35,12 +35,9 @@ Pharmacopoea Europaea, 7. Ausgabe7 (Ph. Eur. 7), vom Dezember 2009,
 Nachtrag 7.1 zur Pharmacopoea Europaea vom März 2010, Nachtrag 7.2
 zur Pharmacopoea Europaea vom Juni 2010, Nachtrag 7.3 zur Pharmacopoea Europaea vom November 2010, Nachtrag 7.4 zur Pharmacopoea
 Europaea vom März 2011, Nachtrag 7.5 zur Pharmacopoea Europaea vom
-Juni 2011, Nachtrag 7.6 zur Pharmacopoea Europaea vom November 2011
-und Nachtrag 7.7 zur Pharmacopoea Europaea vom April 2012;
-
-b.
-
-Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11) vom März 2012.
+Juni 2011, Nachtrag 7.6 zur Pharmacopoea Europaea vom November 2011,
+Nachtrag 7.7 zur Pharmacopoea Europaea vom April 2012 und Nachtrag
+7.8 zur Pharmacopoea Europaea vom Juni 2012;
 
 AS 2001 3008
 1
@@ -56,8 +53,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 7. Dez. 2012, in Kraft seit
-1. April 2013 (AS 2013 569).
+Fassung gemäss Ziff. I der V des Institutsrats vom 28. März 2013, in Kraft seit
+1. Juli 2013 (AS 2013 1025).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim BBL, Verkauf Bundespublikationen,
@@ -66,18 +63,17 @@ Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen bezogen
 werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher
 Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen
 Heilmittelinstituts (Swissmedic) bezogen werden.
-8
-Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim
-BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, zu den in
-der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11)
-vorgesehenen Bedingungen bezogen werden.
 
 1
 
 812.214.11
-Art. 1a9
+b.
 
 Heilmittel
+
+Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11) vom März 2012.
+
+Art. 1a9
 
 Anerkannte Arzneibücher
 
@@ -89,10 +85,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
+8
+
 9
 
 2
 
+Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim
+BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, zu den in
+der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11)
+vorgesehenen Bedingungen bezogen werden.
 Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 

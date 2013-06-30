@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20130401-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° aprile 2013)
+del 9 novembre 2001 (Stato 1° luglio 2013)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -37,11 +37,8 @@ Pharmacopoea Europaea, 7a edizione7 (Ph. Eur. 7), del dicembre 2009, il
 supplemento 7.1 alla Pharmacopoea Europaea del marzo 2010, il supplemento 7.2 alla Pharmacopoea Europaea del giugno 2010, il supplemento
 7.3 alla Pharmacopoea Europaea del novembre 2010, il supplemento 7.4
 alla Pharmacopoea Europaea del marzo 2011, il supplemento 7.5 alla
-Pharmacopoea Europaea del giugno 2011, il supplemento 7.6 alla Pharmacopoea Europaea del novembre 2011 e il supplemento 7.7 alla Pharmacopoea Europaea dell’aprile 2012;
-
-b.
-
-Pharmacopoea Helvetica, 11a edizione8 (Ph. Helv. 11), del marzo 2012.
+Pharmacopoea Europaea del giugno 2011, il supplemento 7.6 alla Pharmacopoea Europaea del novembre 2011, il supplemento 7.7 alla Pharmacopoea Europaea dell’aprile 2012 e il supplemento 7.8 alla Pharmacopoea
+Europaea del giugno 2012;
 
 RU 2001 3008
 1
@@ -57,8 +54,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 dic. 2012, in vigore dal
-1° apr. 2013 (RU 2013 569).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 28 mar. 2013, in vigore dal
+1° lug. 2013 (RU 2013 1025).
 7
 La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa.
 L’edizione originale francese può essere ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch, alle condizioni previste
@@ -66,17 +63,17 @@ dall’O del 23 nov. 2005 sugli emolumenti per le pubblicazioni (RS 172.041.11).
 pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono
 ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti
 terapeutici (Swissmedic).
-8
-La Pharmacopoea Helvetica è edita da Swissmedic e può essere ottenuta presso l’UFCL,
-Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch, alle condizioni previste dall’O del 23 nov. 2005 sugli emolumenti per le pubblicazioni
-(RS 172.041.11).
 
 1
 
 812.214.11
-Art. 1a9
+b.
 
 Sostanze terapeutiche
+
+Pharmacopoea Helvetica, 11a edizione8 (Ph. Helv. 11), del marzo 2012.
+
+Art. 1a9
 
 Farmacopee riconosciute
 
@@ -87,10 +84,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
+8
+
 9
 
 2
 
+La Pharmacopoea Helvetica è edita da Swissmedic e può essere ottenuta presso l’UFCL,
+Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch, alle condizioni previste dall’O del 23 nov. 2005 sugli emolumenti per le pubblicazioni
+(RS 172.041.11).
 Introdotto dal n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari e
 fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 
