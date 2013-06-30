@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.135"
 title: "Verordnung über die von der Kantonspolizei zu beziehenden Gebühren"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.135/versions/674/show_as_json"
+version: "2013-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.135/versions/1838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/790"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die von der Kantonspolizei zu beziehenden Gebühren
 
-Vom 24.04.1996 (Stand 01.01.2007)
+Vom 24.04.1996 (Stand 01.07.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -61,6 +61,8 @@ beschliesst:
 <sup>1</sup> Die Gebühr für Einsatzkräfte der Kantonspolizei bei sportlichen, kulturellen oder anderen Anlässen beträgt Fr. 120.– pro Stunde und Einsatzkraft. Sie wird zu Lasten der Veranstalterin oder des Veranstalters erhoben. Teile einer Stunde werden anteilsmässig berechnet. \*
 
 <sup>2</sup> Bei gemeinnützigen Veranstaltungen oder bei Anlässen der Jugend- und Nachwuchsförderung kann das Departement Volkswirtschaft und Inneres auf die Kosten des Polizeieinsatzes Ermässigungen bis maximal 50 % gewähren. Bei jährlich mehrmals stattfindenden Sportveranstaltungen kann im Rahmen einer Vereinbarung eine Jahrespauschale festgelegt werden, die mindestens ein Viertel der effektiven Kosten ausmachen muss. \*
+
+<sup>3</sup> Die Gebühr für eine Bewilligung gemäss Art. 3a Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^3] beträgt je nach Aufwand Fr. 50.– bis Fr. 2'000.–. \*
 
 ###### § 2e \* Verkehrsunterricht
 
@@ -110,9 +112,9 @@ beschliesst:
 
 ###### § 5 Aufhebung bisherigen Rechts
 
-<sup>1</sup> § 1 lit. d der Verordnung über die Kanzleigebühren vom 14. Oktober 1991[^3] ist aufgehoben.
+<sup>1</sup> § 1 lit. d der Verordnung über die Kanzleigebühren vom 14. Oktober 1991[^4] ist aufgehoben.
 
-<sup>2</sup> Die §§ 13 Abs. 2 und 3, 15 Abs. 7, 26a sowie 29 der Verordnung über die Steuern, Abgaben und Gebühren im Strassenverkehr vom 5. November 1984[^4] sind aufgehoben. \*
+<sup>2</sup> Die §§ 13 Abs. 2 und 3, 15 Abs. 7, 26a sowie 29 der Verordnung über die Steuern, Abgaben und Gebühren im Strassenverkehr vom 5. November 1984[^5] sind aufgehoben. \*
 
 ###### § 6 Inkrafttreten
 
@@ -158,6 +160,7 @@ Gut
 | 23.11.2005 | 01.01.2006 | § 2d Abs. 2 | geändert | 2005 S. 763 |
 | 27.09.2006 | 01.01.2007 | § 2 Abs. 3 | eingefügt | 2006 S. 186 |
 | 27.09.2006 | 01.01.2007 | § 2k | eingefügt | 2006 S. 186 |
+| 15.05.2013 | 01.07.2013 | § 2d Abs. 3 | eingefügt | 2013/3-23 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -176,6 +179,7 @@ Gut
 | § 2d | 04.09.2002 | 01.01.2003 | Titel geändert | 2002 S. 300 |
 | § 2d Abs. 1 | 04.09.2002 | 01.01.2003 | geändert | 2002 S. 300 |
 | § 2d Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 763 |
+| § 2d Abs. 3 | 15.05.2013 | 01.07.2013 | eingefügt | 2013/3-23 |
 | § 2e | 04.09.2002 | 01.01.2003 | eingefügt | 2002 S. 300 |
 | § 2f | 04.09.2002 | 01.01.2003 | eingefügt | 2002 S. 300 |
 | § 2g | 04.09.2002 | 01.01.2003 | eingefügt | 2002 S. 300 |
@@ -188,5 +192,6 @@ Gut
 
 [^1]: SAR 661.110
 [^2]: SAR 221.150
-[^3]: AGS Bd. 13 S. 623 (SAR 661.113)
-[^4]: AGS Bd. 11 S. 413, 554; Bd. 12 S. 247; Bd. 13 S. 105, 573; Bd. 14 S. 483; 1996 S. 105, 389; 1998 S. 321; 1999 S. 365; 2000 S. 61, 275, 291; 2001 S. 273 (SAR 755.111)
+[^3]: SAR 533.100
+[^4]: AGS Bd. 13 S. 623 (SAR 661.113)
+[^5]: AGS Bd. 11 S. 413, 554; Bd. 12 S. 247; Bd. 13 S. 105, 573; Bd. 14 S. 483; 1996 S. 105, 389; 1998 S. 321; 1999 S. 365; 2000 S. 61, 275, 291; 2001 S. 273 (SAR 755.111)
