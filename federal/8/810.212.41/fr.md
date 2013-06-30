@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordonnance du DFI du 2 mai 2007 sur l'attribution d'organes destinés à une transplantation (Ordonnance du DFI sur l'attribution d'organes)"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20120701-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’attribution d’organes destinés à une transplantation
 (Ordonnance du DFI sur l’attribution d’organes)
-du 2 mai 2007 (Etat le 1er juillet 2012)
+du 2 mai 2007 (Etat le 1er juillet 2013)
 
 Le Département fédéral de l’intérieur,
 vu l’ordonnance du 16 mars 2007 sur l’attribution d’organes destinés à
@@ -63,7 +63,7 @@ RO 2007 2007
 RS 810.212.4
 2
 Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3139).
+1er juil. 2012 (RO 2012 3139).
 
 1
 
@@ -113,7 +113,7 @@ l’instance compétente de ce pays certifiant la durée de l’attente.5
 
 2
 
-Introduit par le ch. I de l'O du DFI du 3 nov. 2010, en vigueur depuis le 1er déc. 2010
+Introduit par le ch. I de l’O du DFI du 3 nov. 2010, en vigueur depuis le 1er déc. 2010
 (RO 2010 5073). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
 (RO 2008 4469).
@@ -266,11 +266,11 @@ membrane extracorporelle et sous ventilation mécanique invasive;
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
 15 oct. 2008 (RO 2008 4469).
-Nouvelle teneur selon le ch. I de l’O du DFI du 1er juillet 2011, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le
 1er août 2011 (RO 2011 3377).
 Introduite par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
 (RO 2008 4469).
-Nouvelle teneur selon le ch. I de l’O du DFI du 1er juillet 2011, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le
 1er août 2011 (RO 2011 3377).
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
 15 oct. 2008 (RO 2008 4469).
@@ -345,25 +345,33 @@ c.
 
 en troisième lieu à un patient âgé de 18 ans ou plus.
 
-2 A l’intérieur des catégories d’âge définies à l’al. 1, lorsque le donneur est âgé de
+2 Si aucun patient n’est exposé à un risque de mort immédiate au sens de l’art. 10,
 
-18 ans ou plus, le foie est attribué au patient qui a obtenu le plus des points selon le
-système fixé à l’annexe 1.
+al. 1, et que le donneur se situe dans la tranche d’âge de 18 à moins de 50 ans, le foie
+est attribué en premier lieu à un patient pesant 25 kg au maximum.
 
 11
 12
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 1er juillet 2011, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le
 1er août 2011 (RO 2011 3377).
-Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
-15 oct. 2008 (RO 2008 4469).
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1709).
 
 5
 
 810.212.41
-Art. 12
 
 Médecine et dignité humaine
+
+3 A l’intérieur des priorités définies aux al. 1 et 2, le foie est attribué au patient qui a
+
+obtenu le plus de points selon le système fixé à l’annexe 1.
+4 Si aucun patient n’est exposé à un risque de mort immédiate au sens de l’art. 10,
+
+al. 1, et que le donneur est âgé de 50 ans ou plus, le foie est attribué au patient qui a
+obtenu le plus de points selon le système fixé à l’annexe 1.
+Art. 12
 
 Attribution en présence de degrés de priorité identiques
 
@@ -433,6 +441,13 @@ b.
 en deuxième lieu au patient âgé de 20 ans ou plus, si son groupe sanguin est
 compatible avec celui du donneur;
 
+Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4469).
+
+Ordonnance du DFI sur l’attribution d’organes
+
+810.212.41
+
 c.
 
 en troisième lieu au patient de moins de 20 ans, si son groupe sanguin est
@@ -443,14 +458,7 @@ d.
 en quatrième lieu au patient de moins de 20 ans, si son groupe sanguin est
 compatible avec celui du donneur.
 
-Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4469).
-
-Ordonnance du DFI sur l’attribution d’organes
-
 Art. 1414
-
-810.212.41
 
 Compatibilité tissulaire
 
@@ -505,10 +513,23 @@ Art. 16
 Attribution en présence de degrés de priorité identiques
 
 Lorsque le degré de priorité est le même pour plusieurs patients, le rein est attribué:
-
 14
 15
 16
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3139).
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3139).
+Introduit par le ch. I de l’O du DFI du 17 sept. 2008 (RO 2008 4469). Nouvelle teneur
+selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 3139).
+
+7
+
+810.212.41
+
+Médecine et dignité humaine
 
 a.
 
@@ -518,20 +539,6 @@ indiquée, conformément à l’art. 11 de l’ordonnance sur l’attribution d�
 b.
 
 puis au patient qui attend la transplantation depuis le plus longtemps.
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3139).
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3139).
-Introduit par le ch. I de l’O du DFI du 17 sept. 2008 (RO 2008 4469). Nouvelle teneur
-selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juillet 2012
-(RO 2012 3139).
-
-7
-
-810.212.41
-
-Médecine et dignité humaine
 
 Section 6
 
@@ -599,16 +606,12 @@ en quatrième lieu, au patient dont les caractéristiques tissulaires correspond
 2 La compatibilité des caractéristiques tissulaires est évaluée sur la base du système
 
 de points défini à l’annexe 2a.18
-
 17
-18
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3139).
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3139).
+1er juil. 2012 (RO 2012 3139).
 
 Ordonnance du DFI sur l’attribution d’organes
 
@@ -662,6 +665,9 @@ puis au patient qui attend la transplantation depuis le plus longtemps.
 2 Lorsque plusieurs patients ne présentent pas d’urgence médicale, l’intestin grêle est
 
 attribué:
+
+18
+
 a.
 
 en premier lieu, à un patient pour lequel une transplantation multiple est
@@ -676,18 +682,21 @@ c.
 
 enfin, au patient qui attend la transplantation depuis le plus longtemps.
 
-Chapitre 3
-
-Entrée en vigueur
-
-Art. 22
-La présente ordonnance entre en vigueur le 1er juillet 2007.
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3139).
 
 9
 
 810.212.41
 
+Chapitre 3
+
 Médecine et dignité humaine
+
+Entrée en vigueur
+
+Art. 22
+La présente ordonnance entre en vigueur le 1er juillet 2007.
 
 Dispositions transitoires de la modification du 3 novembre 201019
 1 L’art. 3, al. 1bis, s’applique également aux patients qui figurent sur la liste d’attente
@@ -716,8 +725,8 @@ Système de points pour l’attribution d’un foie
 
 Le nombre de points décisif pour l’attribution d’un foie conformément à
 l’art. 11 est déterminé sur la base du Model for End-Stage Liver Disease
-(MELD) Scoring System conformément au ch. 3.6.4.1 de l’Organ Distribution Policy: Allocation of Livers (version du 22 juin 2010)21 de l’United
-Network for Organ Sharing (UNOS).
+(MELD) Scoring System conformément au ch. 3.6.4.1 de l’Organ Distribution Policy: Allocation of Livers (version du 13 décembre 2012)21 de
+l’United Network for Organ Sharing (UNOS).
 
 2.
 
@@ -738,12 +747,12 @@ détermine le nombre de points au cas par cas, après consultation d’experts.
 
 20
 
-Mise à jour selon le ch. II de l’O du DFI du 17 sept. 2008 (RO 2008 4469) et le ch. II al. 1
-de l'O du DFI du 3 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5073).
+Mise à jour selon le ch. II de l’O du DFI du 17 sept. 2008 (RO 2008 4469) et le ch. II de
+l’O du DFI du 30 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1709).
 Le texte de l’Organ Distribution Policy: Allocation of Livers peut être commandé contre
-paiement ou consulté gratuitement auprès de l’Office fédéral de la santé publique,
-division Biomédecine, 3003 Berne; il peut également être téléchargé à l’adresse Internet:
-www.bag.admin.ch/transplantation > Bases légales > Ordonnances.
+paiement ou consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne;
+il peut également être téléchargé à l’adresse Internet: www.ofsp.admin.ch > Thèmes >
+Maladies et médecine > Médecine de la transplantation > Bases légales > Ordonnances.
 
 21
 
@@ -799,7 +808,7 @@ panel)
 12
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3139).
+1er juil. 2012 (RO 2012 3139).
 
 Ordonnance du DFI sur l’attribution d’organes
 
@@ -828,7 +837,7 @@ Pour chaque compatibilité au niveau du locus HLA-A
 23
 
 Introduit par le ch. II al. 2 de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juillet 2012 (RO 2012 3139).
+1er juil. 2012 (RO 2012 3139).
 
 13
 
