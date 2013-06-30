@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865a"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/58338/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/58341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11033"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 865a
 Verordnung
 zum Einführungsgesetz zum Bundesgesetz
 über die Krankenversicherung
-vom 22. Mai 2012* (Stand 1. Oktober 2012)
+vom 22. Mai 2012* (Stand 1. Juli 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 3 Absatz 2m und 5a Absatz 7 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998 1,
@@ -51,7 +51,8 @@ Liste genannt) sind berechtigt
 a. die Luzerner Gemeinden,
 b. die Leistungserbringer gemäss Artikel 35 Absatz 2 KVG,
 c. die Dienststelle Gesundheit,
-d. die Ausgleichskasse Luzern.
+d. das Amt für Migration, 4
+e. die Ausgleichskasse Luzern.
 2
 
 Die Zugriffsberechtigung wird nur jenen natürlichen Personen erteilt, die bei den
@@ -63,8 +64,9 @@ Zahlstellennummer mitzuteilen.
 3
 
 Wer Daten aus der Liste bezieht, ist verantwortlich für die Einhaltung des Berufsbeziehungsweise Amtsgeheimnisses und der Vorschriften des Gesetzes über den Schutz
-von Personendaten vom 2. Juli 1990 4.
+von Personendaten vom 2. Juli 1990 5.
 4
+
 Die Stelle für ausstehende Prämien und Kostenbeteiligungen löscht Zugriffsberechtigungen, wenn davon mehr als ein Jahr lang kein Gebrauch gemacht wird.
 
 §3
@@ -95,7 +97,10 @@ Der Zugriff auf die Liste säumiger Prämienzahlerinnen und -zahler ist kostenlo
 
 4
 
+Eingefügt durch Änderung vom 11. Juni 2013, in Kraft seit dem 1. Juli 2013 (G 2013 275). Der bisherige Absatz 1d wurde neu zu Absatz 1e.
 SRL Nr. 38
+
+5
 
 Nr. 856a
 
@@ -111,7 +116,7 @@ Die Stelle für ausstehende Prämien und Kostenbeteiligungen kann Zugriffsberech
 Notfallbehandlung
 
 Ein Notfall im Sinn von § 5a Absatz 6 des Einführungsgesetzes zum Bundesgesetz über
-die Krankenversicherung vom 23. März 1998 5 liegt vor, wenn ohne sofortige Behandlung erhebliche gesundheitliche Schäden oder der Tod der versicherten Person zu
+die Krankenversicherung vom 23. März 1998 6 liegt vor, wenn ohne sofortige Behandlung erhebliche gesundheitliche Schäden oder der Tod der versicherten Person zu
 befürchten sind.
 
 III. Schlussbestimmungen
@@ -119,7 +124,7 @@ III. Schlussbestimmungen
 
 Aufhebung eines Erlasses
 
-Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. Dezember 2006 6 wird aufgehoben.
+Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. Dezember 2006 7 wird aufgehoben.
 
 §9
 
@@ -132,8 +137,8 @@ Im Namen des Regierungsrates
 Die Präsidentin: Yvonne Schärli-Gerig
 Der Staatsschreiber: Lukas Gresch-Brunner
 
-5
 6
+7
 
 SRL Nr. 865
 G 2006 473 (SRL Nr. 865c)
