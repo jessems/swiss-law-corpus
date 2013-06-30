@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/732"
 title: "Ordonnance du 4 novembre 2009 sur les concessions et le financement de l'infrastructure ferroviaire (OCFIF)"
 short: "OCFIF"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/732/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-732-20100101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/732/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-732-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’infrastructure ferroviaire
 742.120
 
 (OCFIF)
-du 4 novembre 2009 (Etat le 1er janvier 2010)
+du 4 novembre 2009 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 6, 8, 57, al. 2, et 97 de la loi fédérale du 20 décembre 1957
@@ -530,6 +530,32 @@ le cas échéant, des justifications pour les écarts par rapport aux planificat
 
 2 Les documents peuvent être remis sous forme électronique.
 
+Art. 19a6
+
+Examen d’offres alternatives
+
+1 Préalablement à des investissements majeurs dans des tronçons destinés essentiel-
+
+lement au transport régional de voyageurs, les commanditaires vérifient si des offres
+alternatives seraient réalisables avec un meilleur rapport coût-utilité.
+2 Lors de la vérification, ils tiennent notamment compte, en sus de la rentabilité:
+
+a.
+
+des enjeux visés à l’art. 31a, al. 3, LTV7;
+
+b.
+
+des coûts du transport sur les tronçons concernés;
+
+c.
+
+du taux d’utilisation de la ligne aux heures de pointe;
+
+d.
+
+des effets sur la qualité de la desserte.
+
 Art. 20
 
 Convention de financement
@@ -572,6 +598,19 @@ Etablissement de rapports et vérification de l’atteinte des objectifs
 
 documents et les données concernant le secteur d’infrastructure des entreprises
 concessionnaires.
+6
+7
+
+8
+
+Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1649).
+RS 745.1
+
+Concessions et financement de l’infrastructure ferroviaire
+
+742.120
+
 2 Chaque semestre au moins, les entreprises concessionnaires remettent aux com-
 
 manditaires un rapport écrit concernant l’atteinte des objectifs et l’avancement des
@@ -586,10 +625,6 @@ rapport de synthèse consacré à l’atteinte des objectifs.
 tifs ne sont pas atteints ou si les délais fixés ne sont pas respectés, l’OFT peut prendre des mesures pour que les objectifs soient atteints ou exiger le remboursement de
 prestations financières.
 
-8
-
-Concessions et financement de l’infrastructure ferroviaire
-
 Section 7
 
 Dommages causés par les forces naturelles
@@ -597,8 +632,6 @@ Dommages causés par les forces naturelles
 Art. 23
 
 Conditions
-
-742.120
 
 Les aides financières visées à l’art. 59 LCdF peuvent être accordées lorsque la
 réparation des dommages dépasse les moyens financiers des entreprises concessionnaires et des cantons concernés.
@@ -635,15 +668,25 @@ Abrogation du droit en vigueur
 Les ordonnances suivantes sont abrogées:
 a.
 
-ordonnance du 18 décembre 1995 sur les indemnités6;
+8
+
+ordonnance du 18 décembre 1995 sur les indemnités8;
+
+[RO 1996 443, 1999 1070 art. 28 ch. 1]
+
+9
+
+742.120
+
+Chemins de fer
 
 b.
 
-ordonnance du 25 novembre 1998 sur les infrastructures ferroviaires nonassujetties à la loi sur les chemins de fer7;
+ordonnance du 25 novembre 1998 sur les infrastructures ferroviaires nonassujetties à la loi sur les chemins de fer9;
 
 c.
 
-ordonnance du 25 novembre 1998 sur l’octroi de concessions pour les infrastructures ferroviaires8.
+ordonnance du 25 novembre 1998 sur l’octroi de concessions pour les infrastructures ferroviaires10.
 
 Art. 27
 
@@ -652,24 +695,8 @@ Dispositions transitoires
 1 Si une concession octroyée avant 1999 (art. 91, al. 3, LCdF) doit être modifiée ou
 
 transférée, elle doit être remplacée par une concession d’infrastructure selon la
-LCdF et par une concession pour transport de voyageurs selon la LTV9 ayant la
+LCdF et par une concession pour transport de voyageurs selon la LTV11 ayant la
 même durée de validité et le même contenu.
-6
-7
-8
-9
-
-[RO 1996 443, 1999 1070 art. 28 ch. 1]
-[RO 1999 688]
-[RO 1999 689]
-RS 745.1
-
-9
-
-742.120
-
-Chemins de fer
-
 2 Les restrictions des transports ou des horaires d’exploitation prescrites dans le
 
 cadre d’autres procédures (art. 6, let. h) doivent être annoncées à l’OFT dans un
@@ -686,4 +713,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
+9
 10
+11
+
+10
+
+[RO 1999 688]
+[RO 1999 689]
+RS 745.1

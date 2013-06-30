@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/732"
 title: "Ordinanza del 4 novembre 2009 sulle concessioni e sul finanziamento dell'infrastruttura ferroviaria (OCFIF)"
 short: "OCFIF"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/732/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-732-20100101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/732/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-732-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’infrastruttura ferroviaria
 742.120
 
 (OCFIF)
-del 4 novembre 2009 (Stato 1° gennaio 2010)
+del 4 novembre 2009 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 6, 8, 57 capoverso 2 e 97 della legge federale del
@@ -495,6 +495,32 @@ se del caso, le motivazioni delle differenze rispetto alle pianificazioni preced
 
 2 I documenti possono essere presentati in formato elettronico.
 
+Art. 19a6
+
+Verifica di offerte di trasporto alternative
+
+1 Prima di importanti investimenti su tratte destinate prevalentemente al traffico
+
+regionale viaggiatori i committenti verificano se sono possibili offerte di trasporto
+alternative che offrono un migliore rapporto costo/utilità.
+2 Oltre all’economicità, in sede di verifica i committenti considerano in particolare:
+
+a.
+
+i requisiti di cui all’articolo 31a capoverso 3 LTV7;
+
+b.
+
+i costi del trasporto sulla linea interessata;
+
+c.
+
+il grado di sfruttamento della linea negli orari di punta;
+
+d.
+
+le ripercussioni sulla qualità del collegamento.
+
 Art. 20
 
 Convenzione sul finanziamento
@@ -538,6 +564,19 @@ Rendiconto e verifica del raggiungimento degli obiettivi
 1 Per adempiere ai suoi compiti, l’UFT ha diritto di consultare i documenti e i dati
 
 dei concessionari concernenti il settore infrastruttura.
+
+6
+7
+
+8
+
+Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1649).
+RS 745.1
+
+Concessioni e finanziamento dell’infrastruttura ferroviaria
+
+742.120
+
 2 I concessionari presentano ai committenti almeno ogni sei mesi un rapporto scritto
 
 sul raggiungimento degli obiettivi e sullo stato dei progetti di investimento convenuti.
@@ -548,12 +587,6 @@ raggiungimento degli obiettivi.
 
 non sono rispettati, l’UFT può ordinare misure affinché gli obiettivi siano raggiunti
 o esigere il rimborso delle prestazioni finanziarie.
-
-8
-
-Concessioni e finanziamento dell’infrastruttura ferroviaria
-
-742.120
 
 Sezione 7: Danni causati dalle forze della natura
 Art. 23
@@ -589,18 +622,31 @@ Art. 26
 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
+
+8
+9
+
 a.
 
-ordinanza del 18 dicembre 19956 sulle indennità;
+ordinanza del 18 dicembre 19958 sulle indennità;
 
 b.
 
-ordinanza del 25 novembre 19987 sull’infrastruttura ferroviaria non soggetta
+ordinanza del 25 novembre 19989 sull’infrastruttura ferroviaria non soggetta
 alla legge sulle ferrovie;
 
-c.
+[RU 1996 443 2747, 1999 1070 art. 28 n. 1]
+[RU 1999 688]
 
-ordinanza del 25 novembre 19988 sul rilascio di concessioni per l’infrastruttura ferroviaria.
+9
+
+742.120
+
+Ferrovie
+
+ordinanza del 25 novembre 199810 sul rilascio di concessioni per l’infrastruttura ferroviaria.
+
+c.
 
 Art. 27
 
@@ -609,25 +655,8 @@ Disposizioni transitorie
 1 Se una concessione rilasciata prima del 1999 (art. 91 cpv. 3 Lferr) deve essere
 
 modificata o trasferita, essa è sostituita con una concessione per l’infrastruttura
-secondo la Lferr e una concessione per il trasporto di viaggiatori secondo la LTV9
+secondo la Lferr e una concessione per il trasporto di viaggiatori secondo la LTV11
 con la stessa durata di validità e lo stesso contenuto.
-
-6
-7
-8
-9
-
-[RU 1996 443 2747, 1999 1070 art. 28 n. 1]
-[RU 1999 688]
-[RU 1999 689]
-RS 745.1
-
-9
-
-742.120
-
-Ferrovie
-
 2 Le restrizioni relative ai trasporti autorizzati o agli orari di esercizio (art. 6 lett. h)
 
 disposte in altre procedure devono essere notificate all’UFT entro cinque anni
@@ -642,10 +671,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-4 novembre 2009
-
-In nome del Consiglio federale svizzero:
-Il presidente della Confederazione, Hans-Rudolf Merz
-La cancelliera della Confederazione, Corina Casanova
+10
+11
 
 10
+
+[RU 1999 689]
+RS 745.1
