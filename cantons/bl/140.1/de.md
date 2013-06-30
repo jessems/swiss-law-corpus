@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/12999/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/13004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "pdf"
 ---
@@ -14,139 +14,142 @@ format: "pdf"
 140.1
 
 Dekret
-zum Verwaltungsorganisationsgesetz1
-Vom 6. Juni 1983
+zum Verwaltungsorganisationsgesetz *
+Vom 6. Juni 1983 (Stand 1. Juli 2013)
 
-GS 28.448 – Vademekum dieses Erlasses
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf § 48 des Gesetzes vom 6. Juni 19831) über die Organisation des
+Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz), *
+beschliesst:
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 48 des Gesetzes vom
-6. Juni 1983 2 über die Organisation des Regierungsrates und der kantonalen
-Verwaltung (Verwaltungsorganisationsgesetz), beschliesst:3
-
-A.
-
-Aufgaben der Direktionen
-
-§1
+1 Aufgaben der Direktionen
+§ 1
 Leitungsaufgaben des Direktionsvorstehers
+1
 Der Direktionsvorsteher nimmt seine Aufgabe wahr, indem er insbesondere:
-a. Aufgaben und Ziele der Direktion und ihrer Dienststellen periodisch festlegt
-sowie mittel- und langfristige Programme aufstellt,
-b. die zur Erreichung dieser Ziele notwendigen Entscheide und organisatorischen Massnahmen trifft,
-c. die Organisation und die Programme periodisch überprüft und bei Abweichungen die notwendigen Korrekturen vornimmt,
-d. den Vollzug sämtlicher Erlasse gewährleistet und wenn nötig Änderungen
+a.
+Aufgaben und Ziele der Direktion und ihrer Dienststellen periodisch festlegt sowie mittel- und langfristige Programme aufstellt,
+b.
+die zur Erreichung dieser Ziele notwendigen Entscheide und organisatorischen Massnahmen trifft,
+c.
+die Organisation und die Programme periodisch überprüft und bei Abweichungen die notwendigen Korrekturen vornimmt,
+d.
+den Vollzug sämtlicher Erlasse gewährleistet und wenn nötig Änderungen
 der Erlasse vorschlägt,
-e. den Regierungsrat laufend über alle wichtigen Vorgänge in der Direktion unterrichtet und die dem Regierungsrat zustehenden Entscheide vorbereitet,
-f. die Tätigkeiten der Dienststellen koordiniert.
-
-§2
+e.
+den Regierungsrat laufend über alle wichtigen Vorgänge in der Direktion
+unterrichtet und die dem Regierungsrat zustehenden Entscheide vorbereitet,
+f.
+die Tätigkeiten der Dienststellen koordiniert.
+§ 2
 Verkehr mit anderen Behörden
+1
 Die Direktionsvorsteher sind befugt, mit sämtlichen Amtsstellen des Kantons,
-mit den Departementen und den Ämtern des Bundes, mit gleichgestellten Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten,
-soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
+mit den Departementen und den Ämtern des Bundes, mit gleichgestellten Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten, soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
 2
 Sie können diese Befugnisse an ihre Dienststellen abtreten.
+1) SGS 140, GS 28.436
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-1
-2
-3
-
-Fassung vom 23. November 1988 (GS 29.750), in Kraft seit 1. Januar 1989.
-GS 28.436, SGS 140
-Fassung vom 31. Januar 1994 (GS 31.632), in Kraft seit 1. Mai 1994.
-
-91 - 1.9.2013
+GS 28.448
 
 2
-B.
 
 140.1
-Die Direktionen
 
-§3
+2 Die Direktionen
+§ 3
 Bezeichnung der Direktionen
+1
 Die Direktionen werden wie folgt gebildet:
-a. Finanz- und Kirchendirektion,
-b.1 Volkswirtschafts- und Gesundheitsdirektion,
-c.2 Bau- und Umweltschutzdirektion,
-d.3 Sicherheitsdirektion,
-e.4 Bildungs-, Kultur- und Sportdirektion.
-§ 3a5
+a.
+Finanz- und Kirchendirektion,
+b. * Volkswirtschafts- und Gesundheitsdirektion,
+c. * Bau- und Umweltschutzdirektion,
+d. * Sicherheitsdirektion,
+e. * Bildungs-, Kultur- und Sportdirektion.
+§ 3a *
 Bereiche
+1
 Die Sicherheitsdirektion umfasst folgende Bereiche:
-– Generalsekretariat
-– Polizei
-– Sicherheit 1
-– Sicherheit 2
-– Zivilrecht
-§ 46
+a.
+Generalsekretariat
+b.
+Polizei
+c.
+Sicherheit 1
+d.
+Sicherheit 2
+e.
+Zivilrecht
+2
+Die Bau- und Umweltschutzdirektion umfasst folgende Bereiche: *
+a.
+Generalsekretariat
+b.
+Umwelt und Energie
+c.
+Infrastruktur und Mobilität
+d.
+Immobilien
+e.
+Raumentwicklung und Baubewilligung
+§ 4*
 Dienststellen
+1
 Die Direktionen und die Landeskanzlei umfassen die folgenden Dienststellen:
-– Amt für Berufsbildung und Berufsberatung
-– Amt für industrielle Betriebe
-– ...7
-– Amt für Kultur
-– Amt für Migration
-– Amt für Militär und Bevölkerungsschutz
-– Amt für Raumplanung
-– Amt für Umweltschutz und Energie
-– Amt für Volksschulen
-– Bauinspektorat
-– Bezirksschreibereien
-– Dienststelle Gymnasien
-– Fachstelle Erwachsenenbildung
-– Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe
+1.
+Amt für Berufsbildung und Berufsberatung
+2.
+Amt für industrielle Betriebe
+3. * ...
+4.
+Amt für Kultur
+5.
+Amt für Migration
+6.
+Amt für Militär und Bevölkerungsschutz
+7.
+Amt für Raumplanung
+8.
+Amt für Umweltschutz und Energie
+9.
+Amt für Volksschulen
+10. Bauinspektorat
+11. Bezirksschreibereien
+12. Dienststelle Gymnasien
+* Änderungstabellen am Schluss des Erlasses
 
-1
-
-1
-2
-3
-4
-5
-6
-7
-
-Fassung vom 13. Dezember 2007 (GS 36.449), in Kraft seit 1. Januar 2008.
-Fassung vom 23. November 1988 (GS 29.750), in Kraft seit 1. Januar 1989.
-Fassung vom 10. Januar 2008 (GS 36.662), in Kraft seit 1. Juli 2008.
-Fassung vom 5. Juni 2003 (GS 34.1079), in Kraft seit 1. August 2003.
-Ergänzung vom 12. März 2009 (GS 37.208), in Kraft seit 1. September 2010.
-Letzte Änderung vom 17. November 2011 (GS 37.879), rückwirkend in Kraft seit 1. Januar 2012.
-Aufgehoben (Amt für Liegenschaftsverkehr) am 21. März 2013 (GS 38.96), mit Wirkung ab 1. April 2013.
+GS 28.448
 
 3
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-2
 
 140.1
+
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+
+Fachstelle Erwachsenenbildung
+Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe
 Finanzverwaltung
-Amt für W ald beider Basel
+Amt für Wald beider Basel
 Hochbauamt
 Jugendanwaltschaft
 Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
@@ -161,68 +164,71 @@ Polizei Basel-Landschaft
 Rechtsdienst
 Schulpsychologischer Dienst
 Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft
-Sicherheitsinspektorat
-Sportamt
-Staatsanwaltschaft
-Staatsarchiv
-Statistisches Amt
-Steuerverwaltung
-Tiefbauamt
-Amt für Geoinformation
-Ausserdem hat jede Direktion ein Generalsekretariat.1
-
-§5
+31. Sicherheitsinspektorat
+32. Sportamt
+33. Staatsanwaltschaft
+34. Staatsarchiv
+35. Statistisches Amt
+36. Steuerverwaltung
+37. Tiefbauamt
+38. Amt für Geoinformation
+2
+Ausserdem hat jede Direktion ein Generalsekretariat. *
+§ 5
 Anstalten und Vereinigungen
-Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen die
-Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom Regierungsrat zur Erledigung der administrativen Geschäfte einer Direktion oder einer
-Dienststelle zugeordnet.
-§6
-Organisation und Befugnisse der Dienststellen
-Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation
-und die Befugnisse der Dienststellen und ihrer Abteilungen.
-
 1
+Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen
+die Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom Regierungsrat zur Erledigung der administrativen Geschäfte einer Direktion oder einer Dienststelle zugeordnet.
 
-Fassung vom 20. September 2001 (GS 34.257), in Kraft seit 1. Januar 2002.
+* Änderungstabellen am Schluss des Erlasses
 
-91 - 1.9.2013
+GS 28.448
 
 4
-C.
 
 140.1
-Die Landeskanzlei
 
-§7
+§ 6
+Organisation und Befugnisse der Dienststellen
+1
+Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation und die Befugnisse der Dienststellen und ihrer Abteilungen.
+
+3 Die Landeskanzlei
+§ 7
 Aufgaben der Landeskanzlei im besonderen
+1
 Der Landeskanzlei obliegt insbesondere:
-a. die Besorgung der Stabs- und Verwaltungsaufgaben des Regierungsrates
+a.
+die Besorgung der Stabs- und Verwaltungsaufgaben des Regierungsrates
 und des Landrates sowie ihrer Delegationen,
-b. die Vorbereitung und Durchführung von Wahlen und Abstimmungen,
-c. die Veröffentlichung der Erlasse,
-d. die Herausgabe der Gesetzessammlung und des Amtsblattes,
-e. die Information nach innen und aussen.
-§8
+b.
+die Vorbereitung und Durchführung von Wahlen und Abstimmungen,
+c.
+die Veröffentlichung der Erlasse,
+d.
+die Herausgabe der Gesetzessammlung und des Amtsblattes,
+e.
+die Information nach innen und aussen.
+§ 8
 Zuweisung der Geschäfte
+1
 Die Landeskanzlei nimmt alle an den Landrat oder Regierungsrat gerichteten
 Eingaben in Empfang und leitet sie an die zuständigen Behörden weiter.
-§9
+§ 9
 Aufsicht
+1
 Die Aufsicht über die Landeskanzlei übt der Regierungsratspräsident aus.
 § 10
 Dienstordnung
 1
-Der Landschreiber erlässt eine Dienstordnung für die Landeskanzlei. Sie bedarf
-der Genehmigung durch den Regierungsrat.
+Der Landschreiber erlässt eine Dienstordnung für die Landeskanzlei. Sie bedarf der Genehmigung durch den Regierungsrat.
 2
 Der Regierungsrat bezeichnet die Beamten, die zur Vornahme von Beglaubigungen befugt sind.
 
-D.
-
-Bezirksverw altung
-
+4 Bezirksverwaltung
 § 11
 Einteilung der Bezirksschreibereibezirke
+1
 Der Bezirksschreibereibezirk Arlesheim mit Amtssitz in Arlesheim umfasst die
 Gemeinden Aesch, Arlesheim, Birsfelden, Münchenstein, Muttenz, Pfeffingen
 und Reinach.
@@ -230,56 +236,376 @@ und Reinach.
 Der Bezirksschreibereibezirk Binningen mit Amtssitz in Binningen umfasst die
 Gemeinden Allschwil, Biel-Benken, Binningen, Bottmingen, Ettingen, Oberwil,
 Schönenbuch und Therwil.
-3
-Die Bezirksschreibereibezirke Liestal, Sissach und W aldenburg umfassen die
-Gemeinden ihrer Verwaltungsbezirke.
-1
+* Änderungstabellen am Schluss des Erlasses
 
-5
-E.
+GS 28.448
 
 140.1
-Schlussbestimmungen
 
+5
+3
+
+Die Bezirksschreibereibezirke Liestal, Sissach und Waldenburg umfassen die
+Gemeinden ihrer Verwaltungsbezirke.
+
+5 Schlussbestimmungen
 § 12
 Information bei Änderungen der Organisation
-Die Beamten und Angestellten sind bei Änderungen der Organisation frühzeitig
-zu benachrichtigen.
-§ 12a 1
-Genehmigung von Gemeindereglementen
-Der Regierungsrat kann durch Verordnung die Befugnis zur Genehmigung von
-Gemeindereglementen den Direktionen übertragen.
-§ 12b2
-Bei der Aufhebung des Amtes für Schulzahnpflege regelt der Regierungsrat, wo
-erforderlich, mit den Mitarbeitern und Mitarbeiterinnen das berufliche Fortkommen.
+1
+Die Beamten und Angestellten sind bei Änderungen der Organisation frühzeitig zu benachrichtigen.
+§ 12a * Genehmigung von Gemeindereglementen
+1
+Der Regierungsrat kann durch Verordnung die Befugnis zur Genehmigung
+von Gemeindereglementen den Direktionen übertragen.
+§ 12b *
+1
+Bei der Aufhebung des Amtes für Schulzahnpflege regelt der Regierungsrat,
+wo erforderlich, mit den Mitarbeitern und Mitarbeiterinnen das berufliche Fortkommen.
 § 13
 Änderung bisherigen Rechts
-Die Vollziehungsverordnung vom 29. Mai 1933 3 zum Bundesgesetz betreffend
-Massnahmen gegen die Tuberkulose wird wie folgt geändert: ...4
+1
+Die Vollziehungsverordnung vom 29. Mai 1933 1) zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose wird wie folgt geändert: ...2)
 § 14
 Aufhebung bisherigen Rechts
-Die Verordnung vom 28. August 1967 5 zum Organisationsgesetz wird aufgehoben.
+1
+Die Verordnung vom 28. August 19673) zum Organisationsgesetz wird aufgehoben.
 § 15
 Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten 6 dieser Verordnung.
-
 1
-2
-3
-4
-5
-6
+Der Regierungsrat beschliesst das Inkrafttreten4) dieser Verordnung.
 
-Ergänzung vom 9. September 1985 (GS 29.87), in Kraft seit 1. Oktober 1985.
-Ergänzung vom 17. Dezember 1996 (GS 32.721), in Kraft seit 31. Dezember 1996.
+1)
+2)
+3)
+4)
+
 GS 18.17, aufgehoben (GS 28.502).
 GS 18.17, aufgehoben (GS 28.502).
 GS 23.468
 Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
 
-91 - 1.9.2013
+* Änderungstabellen am Schluss des Erlasses
 
-Vademekum
+GS 28.448
+
+140.1
+
+6
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+06.06.1983
+
+01.01.1984
+
+Erlass
+
+Erstfassung
+
+GS 28.448
+
+09.09.1985
+
+01.10.1985
+
+§ 12a
+
+eingefügt
+
+GS 29.87
+
+23.11.1988
+
+01.01.1989
+
+Erlasstitel
+
+geändert
+
+GS 29.750
+
+23.11.1988
+
+01.01.1989
+
+§ 3 Abs. 1, lit. c.
+
+geändert
+
+GS 29.750
+
+31.01.1994
+
+01.05.1994
+
+Ingress
+
+geändert
+
+GS 31.632
+
+17.12.1996
+
+31.12.1996
+
+§ 12b
+
+eingefügt
+
+GS 32.721
+
+20.09.2001
+
+01.01.2002
+
+§ 4 Abs. 2
+
+geändert
+
+GS 34.257
+
+05.06.2003
+
+01.08.2003
+
+§ 3 Abs. 1, lit. e.
+
+geändert
+
+GS 34.1079
+
+13.12.2007
+
+01.01.2008
+
+§ 3 Abs. 1, lit. b.
+
+geändert
+
+GS 36.449
+
+10.01.2008
+
+01.07.2008
+
+§ 3 Abs. 1, lit. d.
+
+geändert
+
+GS 36.662
+
+12.03.2009
+
+01.09.2010
+
+§ 3a
+
+eingefügt
+
+GS 37.208
+
+17.11.2011
+
+01.01.2012
+
+§4
+
+totalrevidiert
+
+GS 37.879
+
+18.10.2012
+
+01.07.2013
+
+§ 3a Abs. 2
+
+geändert
+
+GS 38.338
+
+21.03.2013
+
+01.04.2013
+
+§ 4 Abs. 1, lit. 3.
+
+aufgehoben
+
+GS 38.96
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.448
+
+140.1
+
+7
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+06.06.1983
+
+01.01.1984
+
+Erstfassung
+
+GS 28.448
+
+Erlasstitel
+
+23.11.1988
+
+01.01.1989
+
+geändert
+
+GS 29.750
+
+Ingress
+
+31.01.1994
+
+01.05.1994
+
+geändert
+
+GS 31.632
+
+§ 3 Abs. 1, lit. b.
+
+13.12.2007
+
+01.01.2008
+
+geändert
+
+GS 36.449
+
+§ 3 Abs. 1, lit. c.
+
+23.11.1988
+
+01.01.1989
+
+geändert
+
+GS 29.750
+
+§ 3 Abs. 1, lit. d.
+
+10.01.2008
+
+01.07.2008
+
+geändert
+
+GS 36.662
+
+§ 3 Abs. 1, lit. e.
+
+05.06.2003
+
+01.08.2003
+
+geändert
+
+GS 34.1079
+
+§ 3a
+
+12.03.2009
+
+01.09.2010
+
+eingefügt
+
+GS 37.208
+
+§ 3a Abs. 2
+
+18.10.2012
+
+01.07.2013
+
+geändert
+
+GS 38.338
+
+§4
+
+17.11.2011
+
+01.01.2012
+
+totalrevidiert
+
+GS 37.879
+
+§ 4 Abs. 1, lit. 3.
+
+21.03.2013
+
+01.04.2013
+
+aufgehoben
+
+GS 38.96
+
+§ 4 Abs. 2
+
+20.09.2001
+
+01.01.2002
+
+geändert
+
+GS 34.257
+
+§ 12a
+
+09.09.1985
+
+01.10.1985
+
+eingefügt
+
+GS 29.87
+
+§ 12b
+
+17.12.1996
+
+31.12.1996
+
+eingefügt
+
+GS 32.721
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.448
+
 Erlasstitel
 
 Dekret
@@ -303,8 +629,9 @@ In Kraft seit
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
+Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu
+finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
@@ -313,6 +640,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+18.10.2012
+
+38.338
+
+01.07.2013
+
+wg. Bereiche BUD
+
+22.03.2012
+
+37.1084
+
+01.01.2014
+
+wg. Entlastungspaket 12/15
 
 21.03.2013
 
@@ -392,7 +735,7 @@ Traktandum 15
 
 Traktandum 5
 
-17.12.1996
+19.09.1996
 
 32.721
 
@@ -426,8 +769,4 @@ Nicht online verfügbar
 
 Im Zusammenhang mit dem Finanzkontrollgesetz
 
-7
-
-91 - 1.9.2013
-
-140.1
+2
