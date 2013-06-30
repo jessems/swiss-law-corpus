@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20130401-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er avril 2013)
+du 9 novembre 2001 (Etat le 1er juillet 2013)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -35,9 +35,9 @@ a.
 
 la Pharmacopoea Europaea, 7e édition7 (Ph. Eur. 7), de décembre 2009, le
 supplément 7.1 à la Pharmacopoea Europaea de mars 2010, le supplément 7.2 à la Pharmacopoea Europaea de juin 2010, le supplément 7.3 à la
-Pharmacopoea Europaea de novembre 2010, le supplément 7.4 à la Pharmacopoea Europaea de mars 2011, le supplément 7.5 à la Pharmacopoea
-Europaea de juin 2011, le supplément 7.6 à la Pharmacopoea Europaea de
-novembre 2011 et le supplément 7.7 à la Pharmacopoea Europaea d’avril
+Pharmacopoea Europaea de novembre 2010, le supplément 7.4 à la
+Pharmacopoea Europaea de mars 2011, le supplément 7.5 à la Pharmacopoea Europaea de juin 2011, le supplément 7.6 à la Pharmacopoea Europaea de novembre 2011, le supplément 7.7 à la Pharmacopoea Europaea
+d’avril 2012 et le supplément 7.8 à la Pharmacopoea Europaea de juin
 2012;
 
 RO 2001 3008
@@ -55,8 +55,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 déc. 2012, en vigueur
-depuis le 1er avril 2013 (RO 2013 569).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 28 mars 2013, en vigueur
+depuis le 1er juil. 2013 (RO 2013 1025).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’OFCL, Vente des
