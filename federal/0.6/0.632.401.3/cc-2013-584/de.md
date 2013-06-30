@@ -4,8 +4,8 @@ sr: "0.632.401.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/584"
 title: "Protokoll Nr. 3 vom 15. Dezember 2005 über die Bestimmung des Begriffs «Ursprungserzeugnisse» und über die Methoden der Zusammenarbeit der Verwaltungen (mit Anhängen und gemeinsamen Erkl.)"
 lang: "de"
-version: "2009-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/584/20090713/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-584-20090713-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/584/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-584-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,260 @@ format: "pdf"
 Originaltext
 
 Protokoll Nr. 3
-über die Bestimmung des Begriffs «Ursprungserzeugnisse»
-und über die Methoden der Zusammenarbeit der
-Verwaltungen
-Unterzeichnet am 28. April 20041
-in Kraft getreten am 28. April 2004
+über die Bestimmung des Begriffs «Erzeugnisse
+mit Ursprung in» oder «Ursprungserzeugnisse» und über
+die Methoden der Zusammenarbeit der Verwaltungen
+Angenommen am 15. Dezember 2005
+In Kraft getreten am 15. Dezember 20051
 
-(Stand am 13. Juli 2009)
+(Stand am 1. Juli 2013)
+
+Inhaltsübersicht
+Titel I
+Allgemeines
+Artikel 1
+
+Begriffsbestimmungen
+
+Titel II
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse»
+Artikel 2
+
+Allgemeines
+
+Artikel 3
+
+Kumulierung in der Gemeinschaft
+
+Artikel 4
+
+Kumulierung in der Schweiz
+
+Artikel 5
+
+Vollständig gewonnene oder hergestellte Erzeugnisse
+
+Artikel 6
+
+In ausreichendem Masse be- oder verarbeitete Erzeugnisse
+
+Artikel 7
+
+Nicht ausreichende Be- oder Verarbeitungen
+
+Artikel 8
+
+Massgebende Einheit
+
+Artikel 9
+
+Zubehör, Ersatzteile und Werkzeuge
+
+Artikel 10
+
+Warenzusammenstellungen
+
+Artikel 11
+
+Neutrale Elemente
+
+AS 2013 2833
+1
+Beschluss Nr. 3/2005 des Gemischten Ausschusses EG–Schweiz vom 15. Dez. 2005,
+anwendbar ab dem 1. Jan. 2006 (SR 0.632.401.31).
+
+1
+
+0.632.401.3
+
+Zolltarife
+
+Titel III
+Territoriale Auflagen
+Artikel 12
+
+Territorialitätsprinzip
+
+Artikel 13
+
+Unmittelbare Beförderung
+
+Artikel 14
+
+Ausstellungen
+
+Titel IV
+Zollrückvergütung und Zollbefreiung
+Artikel 15
+
+Verbot der Zollrückvergütung und der Zollbefreiung
+
+Titel V
+Nachweis der Ursprungseigenschaft
+Artikel 16
+
+Allgemeines
+
+Artikel 17
+
+Verfahren für die Ausstellung der Warenverkehrsbescheinigung
+EUR.1 oder EUR-MED
+
+Artikel 18
+
+Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder
+EUR-MED
+
+Artikel 19
+
+Ausstellung eines Duplikats der Warenverkehrsbescheinigung
+EUR.1 oder EUR-MED
+
+Artikel 20
+
+Ausstellung der Warenverkehrsbescheinigung EUR.1 oder EURMED auf der Grundlage eines vorher ausgestellten oder ausgefertigten Ursprungsnachweises
+
+Artikel 21
+
+Buchmässige Trennung
+
+Artikel 22
+
+Voraussetzungen für die Ausfertigung der Erklärung auf der Rechnung oder der Erklärung auf der Rechnung EUR-MED
+
+Artikel 23
+
+Ermächtigter Ausführer
+
+Artikel 24
+
+Geltungsdauer der Ursprungsnachweise
+
+Artikel 25
+
+Vorlage der Ursprungsnachweise
+
+Artikel 26
+
+Einfuhr in Teilsendungen
+
+Artikel 27
+
+Ausnahmen vom Ursprungsnachweis
+
+Artikel 28
+
+Belege
+
+Artikel 29
+
+Aufbewahrung der Ursprungsnachweise und Belege
+
+Artikel 30
+
+Abweichungen und Formfehler
+
+Artikel 31
+
+In Euro ausgedrückte Beträge
+
+2
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
+
+Titel VI
+Methoden der Zusammenarbeit der Verwaltungen
+Artikel 32
+
+Gegenseitige Amtshilfe
+
+Artikel 33
+
+Prüfung der Ursprungsnachweise
+
+Artikel 34
+
+Streitbeilegung
+
+Artikel 35
+
+Sanktionen
+
+Artikel 36
+
+Freizonen
+
+Titel VII
+Ceuta und Melilla
+Artikel 37
+
+Anwendung des Protokolls
+
+Artikel 38
+
+Besondere Bestimmungen
+
+Titel VIII
+Schlussbestimmungen
+Artikel 39
+
+Änderung des Protokolls
+
+Artikel 40
+
+Übergangsbestimmung für Durchgangs- und Lagerwaren
+
+Liste der Anhänge
+Anhang I:
+
+Einleitende Bemerkungen zur Liste in Anhang II
+
+Anhang II:
+
+Liste der Be- oder Verarbeitungen, die an Vormaterialien ohne
+Ursprungseigenschaft vorgenommen werden müssen, um den hergestellten Erzeugnissen die Ursprungseigenschaft zu verleihen
+
+Anhang IIIa:
+
+Muster der Warenverkehrsbescheinigung EUR.1 und des Antrags
+auf Ausstellung einer Warenverkehrsbescheinigung EUR.1
+
+Anhang IIIb:
+
+Muster der Warenverkehrsbescheinigung EUR-MED und des
+Antrags auf Ausstellung einer Warenverkehrsbescheinigung
+EUR-MED
+
+Anhang IVa:
+
+Wortlaut der Erklärung auf der Rechnung
+
+Anhang IVb:
+
+Wortlaut der Erklärung auf der Rechnung EUR-MED
+
+3
+
+0.632.401.3
+
+Gemeinsame Erklärungen
+Gemeinsame Erklärung zu dem Fürstentum Andorra
+Gemeinsame Erklärung zu der Republik San Marino
+
+4
+
+Zolltarife
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
 
 Titel I
 Allgemeines
@@ -29,36 +276,39 @@ Art. 1
 Begriffsbestimmungen
 
 Für die Zwecke dieses Protokolls gelten folgende Begriffsbestimmungen:
+
+2
+
 a)
 
 «Herstellen» ist jede Be- oder Verarbeitung einschliesslich Zusammenbau
-oder besondere Vorgänge;
+oder besondere Vorgänge.
 
 b)
 
 «Vormaterial» sind jegliche Zutaten, Rohstoffe, Komponenten oder Teile
-usw., die beim Herstellen des Erzeugnisses verwendet werden;
+usw., die beim Herstellen des Erzeugnisses verwendet werden.
 
 c)
 
-«Erzeugnis» ist die hergestellte Ware, auch wenn sie zur späteren Verwendung in einem anderen Herstellungsvorgang bestimmt ist;
+«Erzeugnis» ist die hergestellte Ware, auch wenn sie zur späteren Verwendung in einem anderen Herstellungsvorgang bestimmt ist.
 
 d)
 
-«Waren» sind sowohl Vormaterialien als auch Erzeugnisse;
+«Waren» sind sowohl Vormaterialien als auch Erzeugnisse.
 
 e)
 
-«Zollwert» ist der Wert, der gemäss dem Übereinkommen zur Durchführung
+«Zollwert» ist der Wert, der nach dem Übereinkommen zur Durchführung
 des Artikels VII des Allgemeinen Zoll- und Handelsabkommens 19942
-(WTO-Übereinkommen über den Zollwert) festgelegt wird;
+(WTO-Übereinkommen über den Zollwert) festgelegt wird.
 
 f)
 
 «Ab-Werk-Preis» ist der Preis des Erzeugnisses ab Werk, der dem Hersteller
 in der Gemeinschaft oder in der Schweiz gezahlt wird, in dessen Unternehmen die letzte Be- oder Verarbeitung durchgeführt worden ist, sofern dieser
-Preis den Wert aller verwendeten Vormaterialien umfasst, abzüglich aller inländischen Abgaben, die erstattet werden oder erstattet werden können,
-wenn das hergestellte Erzeugnis ausgeführt wird;
+Preis den Wert aller verwendeten Vormaterialien umfasst, abzüglich aller internen Abgaben, die erstattet werden oder erstattet werden können, wenn das
+hergestellte Erzeugnis ausgeführt wird.
 
 g)
 
@@ -66,56 +316,52 @@ g)
 ohne Ursprungseigenschaft zum Zeitpunkt der Einfuhr oder, wenn dieser
 nicht bekannt ist und nicht festgestellt werden kann, der erste feststellbare
 Preis, der in der Gemeinschaft oder in der Schweiz für die Vormaterialien
-gezahlt wird;
-
-AS 2005 3599
-1
-Beschluss 1/2004 des Gemischten Ausschusses Schweiz - EU, anwendbar ab dem
-1. Juli 2002 (SR 0.632.401.31).
-2
-SR 0.632.20 Anhang 1.A.1
-
-1
-
-0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+gezahlt wird.
 
 h)
 
 «Wert der Vormaterialien mit Ursprungseigenschaft» ist der Wert dieser
-Vormaterialien gemäss Buchstabe g), der sinngemäss anzuwenden ist;
+Vormaterialien nach Buchstabe g, der sinngemäss anzuwenden ist.
 
 i)
 
 «Wertzuwachs» ist der Ab-Werk-Preis abzüglich des Zollwerts der verwendeten Vormaterialien, die die Ursprungseigenschaft eines der in den Artikeln
-3 und 4 genannten anderen Länder besitzen, oder, wenn der Zollwert nicht
-bekannt ist und nicht festgestellt werden kann, der erste feststellbare Preis,
-der in der Gemeinschaft oder in der Schweiz für die Vormaterialien gezahlt
-wird;
+3 und 4 genannten anderen Länder, mit denen die Kumulierung zulässig ist,
+besitzen oder, wenn der Zollwert nicht bekannt ist oder nicht festgestellt
+werden kann, der erste feststellbare Preis, der in der Gemeinschaft oder in
+der Schweiz für die Vormaterialien gezahlt wird.
 
 j)
 
 «Kapitel» und «Position» sind die Kapitel und Positionen (vierstellige Codes) der Nomenklatur des Harmonisierten Systems zur Bezeichnung und
 Codierung der Waren (in diesem Protokoll «Harmonisiertes System» oder
-«HS» genannt);
+«HS» genannt).
+
+SR 0.632.20 Anhang 1A.9
+
+5
+
+0.632.401.3
+
+Zolltarife
 
 k)
 
-«einreihen» ist die Einreihung von Erzeugnissen oder Vormaterialien in eine
-bestimmte Position;
+«Einreihen» ist die Einreihung von Erzeugnissen oder Vormaterialien in eine
+bestimmte Position.
 
 l)
 
 «Sendung» sind Erzeugnisse, die entweder gleichzeitig von einem Ausführer
 an einen Empfänger oder mit einem einzigen Frachtpapier oder – bei Fehlen
 eines solchen Papiers – mit einer einzigen Rechnung vom Ausführer an den
-Empfänger versandt werden;
+Empfänger versandt werden.
 
-m) «Gebiete» sind die Gebiete einschliesslich der Küstenmeere.
+m) «Gebiete» sind die Gebiete einschliesslich der Küstengewässer.
 
 Titel II
-Bestimmung des Begriffs «Ursprungserzeugnisse»
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse»
 Art. 2
 
 Allgemeines
@@ -137,18 +383,12 @@ sind;
 c)
 
 Erzeugnisse mit Ursprung im Europäischen Wirtschaftsraum (EWR) im
-Sinne des Protokolls 4 zum Abkommen über den Europäischen Wirtschaftsraum
+Sinne des Protokolls 4 zum Abkommen über den Europäischen Wirtschaftsraum.
 
 (2) Für die Zwecke des Abkommens gelten als Ursprungserzeugnisse der Schweiz:
 a)
 
-2
-
-Erzeugnisse, die im Sinne des Artikels 5 vollständig in der Schweiz gewonnen oder hergestellt worden sind;
-
-0.632.401.3
-
-Protokoll Nr. 3
+Erzeugnisse, die im Sinne des Artikels 5 in der Schweiz vollständig gewonnen oder hergestellt worden sind;
 
 b)
 
@@ -157,107 +397,157 @@ worden sind, vorausgesetzt, dass diese Vormaterialien in der Schweiz im
 Sinne des Artikels 6 in ausreichendem Masse be- oder verarbeitet worden
 sind.
 
-(3) Die Bestimmungen des Artikels 1 c) finden nur unter der Voraussetzung Anwendung, dass zwischen der Schweiz und der Europäischen Gemeinschaft ein
-Freihandelsabkommen besteht.
 Art. 3
 
 Kumulierung in der Gemeinschaft
 
-(1)3 Unbeschadet
-
-des Artikels 2 Absatz 1 gelten als Ursprungserzeugnisse der
+(1)3 Unbeschadet des Artikels 2 Absatz 1 gelten als Ursprungserzeugnisse der
 Gemeinschaft Erzeugnisse, die dort unter Verwendung von Vormaterialien mit
-Ursprung in der Schweiz (einschliesslich Liechtensteins)4, Island, Norwegen, der
-Türkei5 oder in der Gemeinschaft nach den Bestimmungen des Protokolls über die
-Ursprungsregeln im Anhang der Abkommen zwischen der Gemeinschaft und jedem
-dieser Länder hergestellt worden sind, sofern die in der Gemeinschaft vorgenommene Be- oder Verarbeitung über die in Artikel 7 genannte Behandlung hinausgeht.
-Diese Vormaterialien brauchen nicht in ausreichendem Masse be- oder verarbeitet
-worden zu sein.
-(2) Geht die in der Gemeinschaft vorgenommene Be- oder Verarbeitung nicht über
-die in Artikel 7 genannte Behandlung hinaus, so gilt das hergestellte Erzeugnis nur
-dann als Ursprungserzeugnis der Gemeinschaft, wenn der dort erzielte Wertzuwachs
-den Wert der verwendeten Vormaterialien mit Ursprung in einem der in Absatz 1
-genannten anderen Länder übersteigt. Anderenfalls gilt das hergestellte Erzeugnis
-als Ursprungserzeugnis des Landes, auf das der höchste Wert der bei der Herstellung
-in der Gemeinschaft verwendeten Vormaterialien entfällt.
-(3) Ursprungserzeugnisse der in Absatz 1 genannten Länder, die in der Gemeinschaft keiner Be- oder Verarbeitung unterzogen worden sind, behalten ihre Ursprungseigenschaft, wenn sie in eines dieser Länder ausgeführt werden.
-(4) Die Kumulierung nach diesem Artikel ist nur unter der Voraussetzung zulässig,
-dass die Vormaterialien und Erzeugnisse die Ursprungseigenschaft aufgrund von
-Ursprungsregeln erworben haben, die mit den Regeln dieses Protokolls übereinstimmen.
-Die Gemeinschaft teilt der Schweiz über die Kommission der Europäischen Gemeinschaften die Einzelheiten der Abkommen mit den anderen in Absatz 1 genannten Ländern und der jeweiligen Ursprungsregeln mit. Die Kommission der Europäischen Gemeinschaften veröffentlicht im Amtsblatt der Europäischen Gemein3
-
-4
-5
-
-Bereinigt durch Art. 1 Ziff. 1 der Beschlüsse des Gemischten Ausschusses EG - Schweiz
-Nr. 2/2005 vom 17. März 2005 (SR 0.632.401.32) und Nr. 2/2009 vom 13. Juli 2009, in
-Kraft seit 13. Juli 2009 (SR 0.632.401.33). Diese Änd. gilt mit Wirkung vom
-1. Jan. 2007.
-Das Fürstentum Liechtenstein bildet mit der Schweiz eine Zollunion und ist
-Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum.
-Die Kumulierung nach diesem Artikel gilt nicht für die in Anhang V aufgeführten
-Vormaterialien mit Ursprung in der Türkei.
 
 3
 
+6
+
+Bereinigt durch Art. 1 Ziff. 1 des Beschlusses des Gemischten Ausschusses EG - Schweiz
+Nr. 2/2009 vom 13. Juli 2009, in Kraft seit 13. Juli 2009 (AS 2010 95). Diese Änd. gilt
+mit Wirkung vom 1. Jan. 2007.
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Ursprung in der Schweiz (einschliesslich Liechtensteins)4, Island, Norwegen, der
+Türkei oder in der Gemeinschaft hergestellt worden sind, sofern die in der Gemeinschaft vorgenommene Be- oder Verarbeitung über die in Artikel 7 genannte Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in ausreichendem Masse beoder verarbeitet worden zu sein.
+(2) Unbeschadet des Artikels 2 Absatz 1 gelten als Ursprungserzeugnisse der Gemeinschaft Erzeugnisse, die dort unter Verwendung von Vormaterialien mit Ursprung auf den Färöern oder in Teilnehmerländern der Partnerschaft EuropaMittelmeer, die mit der auf der Europa-Mittelmeer-Konferenz vom 27. und 28. November 1995 angenommenen Erklärung von Barcelona begründet wurde, ausgenommen die Türkei5, hergestellt worden sind, sofern die in der Gemeinschaft vorgenommene Be- oder Verarbeitung über die in Artikel 7 genannte Behandlung
+hinausgeht. Diese Vormaterialien brauchen nicht in ausreichendem Masse be- oder
+verarbeitet worden zu sein.
+(3) Geht die in der Gemeinschaft vorgenommene Be- oder Verarbeitung nicht über
+die in Artikel 7 genannte Behandlung hinaus, so gilt das hergestellte Erzeugnis nur
+dann als Ursprungserzeugnis der Gemeinschaft, wenn der dort erzielte Wertzuwachs
+den Wert der verwendeten Vormaterialien mit Ursprung in einem der in den Absätzen 1 und 2 genannten anderen Länder übersteigt. Anderenfalls gilt das hergestellte
+Erzeugnis als Ursprungserzeugnis des Landes, auf das der höchste Wert der bei der
+Herstellung in der Gemeinschaft verwendeten Vormaterialien entfällt.
+(4) Ursprungserzeugnisse der in den Absätzen 1 und 2 genannten Länder, die in der
+Gemeinschaft keiner Be- oder Verarbeitung unterzogen worden sind, behalten ihre
+Ursprungseigenschaft, wenn sie in eines dieser Länder ausgeführt werden.
+(5) Die Kumulierung nach diesem Artikel ist nur unter der Voraussetzung zulässig,
+dass:
+a)
 
-schaften (Reihe C) den Zeitpunkt, ab dem die in Absatz 1 genannten Länder, die die
-Voraussetzungen erfüllen, die Kumulierungsregeln dieses Artikels anwenden können.
+zwischen den am Erwerb der Ursprungseigenschaft beteiligten Ländern und
+dem Bestimmungsland ein Präferenzhandelsabkommen nach Artikel XXIV
+des Allgemeinen Zoll- und Handelsabkommens (GATT)6 Anwendung findet;
+
+b)
+
+die Vormaterialien und Erzeugnisse die Ursprungseigenschaft aufgrund von
+Ursprungsregeln erworben haben, die den Regeln dieses Protokolls entsprechen;
+und
+
+c)
+
+4
+5
+6
+
+Bekanntmachungen über die Erfüllung der Voraussetzungen für die Anwendung der Kumulierung im Amtsblatt der Europäischen Union (Reihe C) und
+in der Schweiz nach deren eigenen Verfahren veröffentlicht worden sind.
+
+Das Fürstentum Liechtenstein bildet mit der Schweiz eine Zollunion und ist Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum.
+Ägypten, Algerien, Israel, Jordanien, Libanon, Marokko, Syrien, Tunesien, Westjordanland und Gazastreifen.
+SR 0.632.21
+
+7
+
+0.632.401.3
+
+Zolltarife
+
+Die Kumulierung nach diesem Artikel ist ab dem Tag zulässig, der in der Bekanntmachung im Amtsblatt der Europäischen Union (Reihe C) angegeben ist.
+Die Gemeinschaft teilt der Schweiz über die Kommission der Europäischen Gemeinschaften die Einzelheiten der Abkommen mit den in den Absätzen 1 und 2
+genannten anderen Ländern mit, einschliesslich des Tages ihres Inkrafttretens und
+der jeweiligen Ursprungsregeln.
 Art. 4
 
 Kumulierung in der Schweiz
 
-(1)6 Unbeschadet des Artikels 2 Absatz 2 gelten als Ursprungserzeugnisse der
+(1)7 Unbeschadet
+
+des Artikels 2 Absatz 2 gelten als Ursprungserzeugnisse der
 Schweiz Erzeugnisse, die dort unter Verwendung von Vormaterialien mit Ursprung
-in der Schweiz (einschliesslich Liechtensteins)7, Island, Norwegen, der Türkei8 oder
-in der Gemeinschaft nach den Bestimmungen des Protokolls über die Ursprungsregeln im Anhang der Abkommen zwischen der Schweiz und jedem dieser Länder
-hergestellt worden sind, sofern die in der Schweiz vorgenommene Be- oder Verarbeitung über die in Artikel 7 genannte Behandlung hinausgeht. Diese Vormaterialien
-brauchen nicht in ausreichendem Masse be- oder verarbeitet worden zu sein.
-(2) Geht die in der Schweiz vorgenommene Be- oder Verarbeitung nicht über die in
+in der Schweiz (einschliesslich Liechtensteins)8, Island, Norwegen, der Türkei oder
+in der Gemeinschaft hergestellt worden sind, sofern die in der Schweiz vorgenommene Be- oder Verarbeitung über die in Artikel 7 genannte Behandlung hinausgeht.
+Diese Vormaterialien brauchen nicht in ausreichendem Masse be- oder verarbeitet
+worden zu sein.
+(2) Unbeschadet des Artikels 2 Absatz 2 gelten als Ursprungserzeugnisse der
+Schweiz Erzeugnisse, die dort unter Verwendung von Vormaterialien mit Ursprung
+auf den Färöern oder in Teilnehmerländern der Partnerschaft Europa-Mittelmeer, die
+mit der auf der Europa-Mittelmeer-Konferenz vom 27. und 28. November 1995
+angenommenen Erklärung von Barcelona begründet wurde, ausgenommen die
+Türkei9, hergestellt worden sind, sofern die in der Schweiz vorgenommene Be- oder
+Verarbeitung über die in Artikel 7 genannte Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in ausreichendem Masse be- oder verarbeitet worden zu sein.
+(3) Geht die in der Schweiz vorgenommene Be- oder Verarbeitung nicht über die in
 Artikel 7 genannte Behandlung hinaus, so gilt das hergestellte Erzeugnis nur dann
 als Ursprungserzeugnis der Schweiz, wenn der dort erzielte Wertzuwachs den Wert
-der verwendeten Vormaterialien mit Ursprung in einem der in Absatz 1 genannten
-anderen Länder übersteigt. Anderenfalls gilt das hergestellte Erzeugnis als Ursprungserzeugnis des Landes, auf das der höchste Anteil am Wert der bei der Herstellung in der Schweiz verwendeten Vormaterialien entfällt.
-(3) Ursprungserzeugnisse der in Absatz 1 genannten Länder, die in der Schweiz
-keiner Be- oder Verarbeitung unterzogen worden sind, behalten ihre Ursprungseigenschaft, wenn sie in eines dieser Länder ausgeführt werden.
-(4) Die Kumulierung nach diesem Artikel ist nur unter der Voraussetzung zulässig,
-dass die Vormaterialien und Erzeugnisse die Ursprungseigenschaft aufgrund von
-Ursprungsregeln erworben haben, die mit den Regeln dieses Protokolls übereinstimmen.
-Die Schweiz teilt der Gemeinschaft über die Kommission der Europäischen
-Gemeinschaften die Einzelheiten der Abkommen mit den anderen in Absatz 1 genannten Ländern und der jeweiligen Ursprungsregeln mit. Die Kommission der
-Europäischen Gemeinschaften veröffentlicht im Amtsblatt der Europäischen Gemeinschaften (Reihe C) den Zeitpunkt, ab dem die in Absatz 1 genannten Länder,
-die die Voraussetzungen erfüllen, die Kumulierungsregeln dieses Artikels anwenden
-können.
-
-6
+der verwendeten Vormaterialien mit Ursprung in einem der in den Absätzen 1 und 2
+genannten anderen Länder übersteigt. Anderenfalls gilt das hergestellte Erzeugnis
+als Ursprungserzeugnis des Landes, auf das der höchste Wert der bei der Herstellung
+in der Schweiz verwendeten Vormaterialien entfällt.
+(4) Ursprungserzeugnisse der in den Absätzen 1 und 2 genannten Länder, die in der
+Schweiz keiner Be- oder Verarbeitung unterzogen worden sind, behalten ihre Ursprungseigenschaft, wenn sie in eines dieser Länder ausgeführt werden.
+(5) Die Kumulierung nach diesem Artikel ist nur unter der Voraussetzung zulässig,
+dass:
+a)
 
 7
+
+8
+9
+
 8
 
-4
+zwischen den am Erwerb der Ursprungseigenschaft beteiligten Ländern und
+dem Bestimmungsland ein Präferenzhandelsabkommen nach Artikel XXIV
 
-Bereinigt durch Art. 1 Ziff. 1 der Beschlüsse des Gemischten Ausschusses EG - Schweiz
-Nr. 2/2005 vom 17. März 2005 (SR 0.632.401.32) und Nr. 2/2009 vom 13. Juli 2009, in
-Kraft seit 13. Juli 2009 (SR 0.632.401.33). Diese Änd. gilt mit Wirkung vom
-1. Jan. 2007.
-Das Fürstentum Liechtenstein bildet mit der Schweiz eine Zollunion und ist
-Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum.
-Die Kumulierung nach diesem Artikel gilt nicht für die in Anhang V aufgeführten
-Vormaterialien mit Ursprung in der Türkei.
+Bereinigt durch Art. 1 Ziff. 1 des Beschlusses des Gemischten Ausschusses EG - Schweiz
+Nr. 2/2009 vom 13. Juli 2009, in Kraft seit 13. Juli 2009 (AS 2010 95). Diese Änd. gilt
+mit Wirkung vom 1. Jan. 2007.
+Das Fürstentum Liechtenstein bildet mit der Schweiz eine Zollunion und ist Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum.
+Ägypten, Algerien, Israel, Jordanien, Libanon, Marokko, Syrien, Tunesien, Westjordanland und Gazastreifen.
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Protokoll Nr. 3
+des Allgemeinen Zoll- und Handelsabkommens (GATT)10 Anwendung findet;
+b)
 
+die Vormaterialien und Erzeugnisse die Ursprungseigenschaft aufgrund von
+Ursprungsregeln erworben haben, die mit den Regeln dieses Protokolls
+übereinstimmen;
+und
+
+c)
+
+Bekanntmachungen über die Erfüllung der Voraussetzungen für die Anwendung der Kumulierung im Amtsblatt der Europäischen Union (Reihe C) und
+in der Schweiz nach deren eigenen Verfahren veröffentlicht worden sind.
+
+Die Kumulierung nach diesem Artikel ist ab dem Tag zulässig, der in der Bekanntmachung im Amtsblatt der Europäischen Union (Reihe C) angegeben ist.
+Die Schweiz teilt der Gemeinschaft über die Kommission der Europäischen Gemeinschaften die Einzelheiten der Abkommen mit den in den Absätzen 1 und 2
+genannten anderen Ländern mit, einschliesslich des Tages ihres Inkrafttretens und
+der jeweiligen Ursprungsregeln.
 Art. 5
 
 Vollständig gewonnene oder hergestellte Erzeugnisse
 
-(1) Als in der Gemeinschaft beziehungsweise in der Schweiz vollständig gewonnen
-oder hergestellt gelten:
+(1) Als in der Gemeinschaft oder in der Schweiz vollständig gewonnen oder hergestellt gelten:
+
+10
+
 a)
 
 dort aus dem Boden oder dem Meeresgrund gewonnene mineralische Erzeugnisse;
@@ -280,17 +570,17 @@ dort erzielte Jagdbeute und Fischfänge;
 
 f)
 
-Erzeugnisse der Seefischerei und andere von Schiffen der Vertragsparteien
-ausserhalb der eigenen Küstenmeere aus dem Meer gewonnene Erzeugnisse;
+Erzeugnisse der Seefischerei und andere von eigenen Schiffen ausserhalb
+der Küstengewässer der Gemeinschaft bzw. der Schweiz aus dem Meer gewonnene Erzeugnisse;
 
 g)
 
-Erzeugnisse, die an Bord von Fabrikschiffen der Vertragsparteien ausschliesslich aus den unter Buchstabe f) genannten Erzeugnissen hergestellt
-werden;
+Erzeugnisse, die an Bord eigener Fabrikschiffe ausschliesslich aus den unter
+Buchstabe f genannten Erzeugnissen hergestellt werden;
 
 h)
 
-dort gesammelte Altwaren, die nur zur Gewinnung von Rohstoffen verwendet werden können, einschliesslich gebrauchte Reifen, die nur zur Runderneuerung oder als Abfall verwendet werden können;
+dort gesammelte Altwaren, die nur zur Gewinnung von Rohstoffen verwendet werden können, einschliesslich gebrauchter Reifen, die nur zur Runderneuerung oder als Abfall verwendet werden können;
 
 i)
 
@@ -298,44 +588,47 @@ bei einer dort ausgeübten Produktionstätigkeit anfallende Abfälle;
 
 j)
 
-aus dem Meeresboden oder Meeresuntergrund ausserhalb des eigenen Küstenmeeres gewonnene Erzeugnisse, sofern die Vertragsparteien zum Zwecke
-der Nutzbarmachung Ausschliesslichkeitsrechte über diesen Teil des Meeresbodens oder Meeresuntergrunds ausübt;
+aus dem Meeresboden oder Meeresuntergrund ausserhalb der eigenen Küstengewässer gewonnene Erzeugnisse, sofern sie zum Zwecke der Nutzbar-
 
+SR 0.632.21
+
+9
+
+0.632.401.3
+
+Zolltarife
+
+machung Ausschliesslichkeitsrechte über diesen Teil des Meeresbodens oder
+Meeresuntergrunds ausüben;
 k)
 
-dort ausschliesslich aus Erzeugnissen gemäss den Buchstaben a) bis j) hergestellte Waren.
+Waren, die dort ausschliesslich aus unter den Buchstaben a–j aufgeführten
+Erzeugnissen hergestellt werden.
 
-(2) Der Begriff «eigene Schiffe» und «eigene Fabrikschiffe» in Absatz 1 f) und g)
-ist nur anwendbar auf Schiffe und Fabrikschiffe,
+(2) Die Begriffe «eigene Schiffe» und «eigene Fabrikschiffe» in Absatz 1 Buchstabe f bzw. g sind nur anwendbar auf Schiffe und Fabrikschiffe:
 a)
 
 die in einem Mitgliedstaat der Gemeinschaft oder in der Schweiz ins Schiffsregister eingetragen oder dort angemeldet sind;
 
 b)
 
-die die Flagge eines Mitgliedstaates der Gemeinschaft oder der Schweiz führen;
+die unter der Flagge eines Mitgliedstaats der Gemeinschaft oder der Schweiz
+fahren;
 
 c)
 
-die mindestens zur Hälfte Eigentum von Staatsangehörigen der Mitgliedstaaten der Gemeinschaft oder der Schweiz oder einer Gesellschaft sind, die ihren Hauptsitz in einem dieser Staaten hat, bei der der oder die Geschäftsführer, der Vorsitzende des Vorstands oder Aufsichtsrates und die Mehrheit der
+die mindestens zur Hälfte Eigentum von Staatsangehörigen der Mitgliedstaaten der Gemeinschaft oder der Schweiz oder einer Gesellschaft sind, die ihren Hauptsitz in einem dieser Staaten hat, bei der der oder die Geschäftsführer, der Vorsitzende des Vorstands oder Aufsichtsrats und die Mehrheit der
 Mitglieder dieser Organe Staatsangehörige der Mitgliedstaaten der Gemeinschaft oder der Schweiz sind und – im Falle von Personengesellschaften und
-Gesellschaften mit beschränkter Haftung – ausserdem das Geschäftskapital
-mindestens zur Hälfte den betreffenden Staaten oder öffentlich-rechtlichen
-Körperschaften oder Staatsangehörigen dieser Staaten gehört;
-
-5
-
-0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Gesellschaften mit beschränkter Haftung – ausserdem das Kapital mindestens zur Hälfte den betreffenden Staaten oder öffentlich-rechtlichen Körperschaften oder Staatsangehörigen dieser Staaten gehört;
 
 d)
 
-deren Schiffsführung aus Staatsangehörigen der Mitgliedstaaten der Gemeinschaft oder der Schweiz besteht; und
+deren Schiffsführung aus Staatsangehörigen der Mitgliedstaaten der Gemeinschaft oder der Schweiz besteht;
+und
 
 e)
 
-deren Besatzung zu mindestens 75 % aus Staatsangehörigen der Mitgliedstaaten der Gemeinschaft oder der Schweiz besteht.
+deren Besatzung zu mindestens 75 Prozent aus Staatsangehörigen der Mitgliedstaaten der Gemeinschaft oder der Schweiz besteht.
 
 Art. 6
 
@@ -343,39 +636,44 @@ In ausreichendem Masse be- oder verarbeitete Erzeugnisse
 
 (1) Für die Zwecke des Artikels 2 gelten Erzeugnisse, die nicht vollständig gewonnen oder hergestellt worden sind, als in ausreichendem Masse be- oder verarbeitet,
 wenn die Bedingungen der Liste in Anhang II erfüllt sind.
-In diesen Bedingungen sind für alle unter das Abkommen fallenden Erzeugnisse die
-Be- oder Verarbeitungen festgelegt, die an den bei der Herstellung der Erzeugnisse
-verwendeten Vormaterialien ohne Ursprungseigenschaft vorgenommen werden
-müssen; sie gelten nur für diese Vormaterialien. Ein Erzeugnis, das nach den Bedingungen der Liste die Ursprungseigenschaft erworben hat und bei der Herstellung
-eines anderen Erzeugnisses verwendet wird, hat die für das andere Erzeugnis geltenden Bedingungen nicht zu erfüllen; die gegebenenfalls bei der Herstellung des
-ersten Erzeugnisses verwendeten Vormaterialien ohne Ursprungseigenschaft bleiben
-demnach unberücksichtigt.
+In den genannten Bedingungen sind für alle unter das Abkommen fallenden Erzeugnisse die Be- oder Verarbeitungen festgelegt, die an den bei der Herstellung der
+Erzeugnisse verwendeten Vormaterialien vorgenommen werden müssen; sie gelten
+nur für diese Vormaterialien. Ein Erzeugnis, das nach den Bedingungen der Liste die
+Ursprungseigenschaft erworben hat und bei der Herstellung eines anderen Erzeugnisses verwendet wird, hat die für das andere Erzeugnis geltenden Bedingungen
+nicht zu erfüllen; die gegebenenfalls bei der Herstellung des ersten Erzeugnisses
+verwendeten Vormaterialien ohne Ursprungseigenschaft bleiben demnach unberücksichtigt.
 (2) Vormaterialien ohne Ursprungseigenschaft, die nach den Bedingungen der Liste
-nicht bei der Herstellung eines Erzeugnisses verwendet werden dürfen, können
-abweichend von Absatz 1 dennoch verwendet werden,
+in Anhang II nicht bei der Herstellung eines Erzeugnisses verwendet werden dürfen,
+können ungeachtet des Absatzes 1 dennoch verwendet werden:
+
+10
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
+
 a)
 
-wenn ihr Gesamtwert 10 % des Ab-Werk-Preises des Erzeugnisses nicht
+wenn ihr Gesamtwert 10 Prozent des Ab-Werk-Preises des Erzeugnisses nicht
 überschreitet;
 
 b)
 
-wenn die gegebenenfalls in der Liste aufgeführten Prozentsätze für den
+wenn die gegebenenfalls in der Liste aufgeführten Vomhundertsätze für den
 höchsten zulässigen Wert von Vormaterialien ohne Ursprungseigenschaft
 durch die Anwendung dieses Absatzes nicht überschritten werden.
 
-Dieser Absatz gilt nicht für Erzeugnisse der Kapitel 50 bis 63 des Harmonisierten
+Dieser Absatz gilt nicht für Erzeugnisse der Kapitel 50–63 des Harmonisierten
 Systems.
-(3) Die Absätze 1 und 2 gelten vorbehaltlich den Bestimmungen des Artikels 7.
+(3) Die Absätze 1 und 2 gelten vorbehaltlich des Artikels 7.
 Art. 7
 
 Nicht ausreichende Be- oder Verarbeitungen
 
-(1) Unbeschadet von Absatz 2 gelten folgende Be- oder Verarbeitungen ohne Rücksicht darauf, ob die Bedingungen des Artikels 6 erfüllt sind, als nicht ausreichend,
-um die Ursprungseigenschaft zu verleihen:
-
-6
-
+(1) Unbeschadet des Absatzes 2 gelten folgende Be- oder Verarbeitungen ohne
+Rücksicht darauf, ob die Bedingungen des Artikels 6 erfüllt sind, als nicht ausreichend, um die Ursprungseigenschaft zu verleihen:
 a)
 
 Behandlungen, die dazu bestimmt sind, die Erzeugnisse während des Transports oder der Lagerung in ihrem Zustand zu erhalten;
@@ -396,10 +694,6 @@ e)
 
 einfaches Anstreichen oder Polieren;
 
-0.632.401.3
-
-Protokoll Nr. 3
-
 f)
 
 Schälen, teilweises oder vollständiges Bleichen, Polieren oder Glasieren von
@@ -411,7 +705,7 @@ Färben von Zucker oder Formen von Würfelzucker;
 
 h)
 
-Enthülsen, Entsteinen oder Schälen von Früchten, Nüssen und Gemüsen;
+Enthülsen, Entsteinen oder Schälen von Früchten, Nüssen und Gemüse;
 
 i)
 
@@ -423,13 +717,14 @@ Sieben, Aussondern, Einordnen, Sortieren (einschliesslich des Zusammenstellens v
 
 k)
 
-einfaches Abfüllen in Flaschen, Dosen, Fläschchen, Säcke, Etuis, Schachteln, Befestigen auf Brettchen sowie alle anderen einfachen Verpackungsvorgänge;
+einfaches Abfüllen in Flaschen, Dosen, Fläschchen, Säcke, Etuis oder
+Schachteln, Befestigen auf Karten oder Brettchen sowie alle anderen einfachen Verpackungsvorgänge;
 
 l)
 
 Anbringen oder Aufdrucken von Marken, Etiketten, Logos oder anderen
 gleichartigen Unterscheidungszeichen auf den Erzeugnissen selbst oder auf
-ihren Umschliessungen;
+ihren Verpackungen;
 
 m) einfaches Mischen von Erzeugnissen, auch verschiedener Arten;
 n)
@@ -439,22 +734,27 @@ einfaches Zusammenfügen von Teilen eines Erzeugnisses zu einem vollständigen E
 o)
 
 Zusammentreffen von zwei oder mehr der unter den Buchstaben a–n genannten Behandlungen;
+11
 
+0.632.401.3
 p)
+
+Zolltarife
 
 Schlachten von Tieren.
 
 (2) Bei der Beurteilung, ob die an einem Erzeugnis vorgenommenen Be- oder
 Verarbeitungen als nicht ausreichend im Sinne des Absatzes 1 gelten, sind alle in der
 Gemeinschaft oder in der Schweiz an diesem Erzeugnis vorgenommenen Be- oder
-Verarbeitungen insgesamt in Betracht zu ziehen.
+Verarbeitungen in Betracht zu ziehen.
+
 Art. 8
 
 Massgebende Einheit
 
-(1) Massgebende Einheit für die Zwecke dieses Protokolls ist die für die Einreihung
-in die Position des Harmonisierten Systems massgebende Einheit jedes Erzeugnisses.
-Daraus ergibt sich,
+(1) Massgebende Einheit für die Anwendung dieses Protokolls ist die für die Einreihung in die Position des Harmonisierten Systems massgebende Einheit jedes
+Erzeugnisses.
+Daraus ergibt sich:
 a)
 
 dass jede Gruppe oder Zusammenstellung von Erzeugnissen, die nach dem
@@ -466,15 +766,10 @@ b)
 dass bei einer Sendung mit gleichen Erzeugnissen, die in dieselbe Position
 des Harmonisierten Systems eingereiht werden, jedes Erzeugnis für sich betrachtet werden muss.
 
-(2) Werden Umschliessungen gemäss der Allgemeinen Vorschrift 5 zum Harmonisierten System wie das darin enthaltene Erzeugnis eingereiht, so werden sie auch für
-die Bestimmung des Ursprungs wie das Erzeugnis behandelt.
-
-7
-
-0.632.401.3
+(2) Werden Verpackungen nach der Allgemeinen Vorschrift 5 zum Harmonisierten
+System wie das darin enthaltene Erzeugnis eingereiht, so werden sie auch für die
+Bestimmung des Ursprungs wie das Erzeugnis behandelt.
 Art. 9
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Zubehör, Ersatzteile und Werkzeuge
 
@@ -489,15 +784,22 @@ Warenzusammenstellungen
 Warenzusammenstellungen im Sinne der Allgemeinen Vorschrift 3 zum Harmonisierten System gelten als Ursprungserzeugnisse, wenn alle Bestandteile Ursprungserzeugnisse sind. Jedoch gilt eine Warenzusammenstellung, die aus Bestandteilen
 mit Ursprungseigenschaft und Bestandteilen ohne Ursprungseigenschaft besteht, in
 ihrer Gesamtheit als Ursprungserzeugnis, sofern der Wert der Bestandteile ohne
-Ursprungseigenschaft 15 % des Ab-Werk-Preises der Warenzusammenstellung nicht
-überschreitet.
+Ursprungseigenschaft 15 Prozent des Ab-Werk-Preises der Warenzusammenstellung
+nicht überschreitet.
 Art. 11
 
 Neutrale Elemente
 
-Bei der Feststellung, ob ein Erzeugnis Ursprungserzeugnis ist, braucht der Ursprung
-folgender gegebenenfalls bei seiner Herstellung verwendeter Erzeugnisse nicht
-berücksichtigt zu werden:
+Bei der Feststellung, ob ein Erzeugnis ein Ursprungserzeugnis ist, braucht der Ursprung folgender gegebenenfalls bei seiner Herstellung verwendeter Erzeugnisse
+nicht berücksichtigt zu werden:
+12
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
+
 a)
 
 Energie und Brennstoffe,
@@ -513,7 +815,7 @@ Maschinen und Werkzeuge,
 d)
 
 Erzeugnisse, die nicht in die endgültige Zusammensetzung des Erzeugnisses
-eingehen oder nicht eingehen sollen.
+eingehen und nicht eingehen sollen.
 
 Titel III
 Territoriale Auflagen
@@ -526,112 +828,114 @@ Absatzes 3 müssen die in Titel II genannten Bedingungen für den Erwerb der Urs
 erfüllt werden.
 (2) Ursprungswaren, die aus der Gemeinschaft oder aus der Schweiz in ein Drittland ausgeführt und anschliessend wieder eingeführt werden, gelten vorbehaltlich
 der Artikel 3 und 4 als Erzeugnisse ohne Ursprungseigenschaft, es sei denn, den
-Zollbehörden kann glaubhaft dargelegt werden,
+Zollbehörden kann glaubhaft dargelegt werden:
 a)
 
-8
-
-dass die wiedereingeführten Waren dieselben wie die ausgeführten Waren
-sind und
-
-Protokoll Nr. 3
+dass die wieder eingeführten Waren dieselben wie die ausgeführten Waren
+sind;
+und
 
 b)
 
-0.632.401.3
-
-dass diese Waren während ihres Aufenthalts in dem betreffenden Drittland
+dass diese Waren während ihres Verbleibs in dem betreffenden Drittland
 oder während des Transports keine Behandlung erfahren haben, die über das
 zur Erhaltung ihres Zustands erforderliche Mass hinausgeht.
 
 (3) Der Erwerb der Ursprungseigenschaft nach Titel II wird durch eine Be- oder
-Verarbeitung, die ausserhalb der Gemeinschaft oder der Schweiz an aus der Gemeinschaft oder aus der Schweiz ausgeführten und anschliessend wieder eingeführten Vormaterialien vorgenommen wird, nicht abgebrochen, sofern
+Verarbeitung, die ausserhalb der Gemeinschaft oder der Schweiz an aus der Gemeinschaft oder aus der Schweiz ausgeführten und anschliessend wieder eingeführten Vormaterialien vorgenommen wird, nicht berührt, sofern
 a)
 
 die genannten Vormaterialien in der Gemeinschaft oder in der Schweiz vollständig gewonnen oder hergestellt oder vor ihrer Ausfuhr einer Be- oder
-Verarbeitung unterzogen worden sind, die über die nicht ausreichenden
-Be- oder Verarbeitungen im Sinne des Artikels 7 hinausgeht,
-
+Verarbeitung unterzogen worden sind, die über die Be- oder Verarbeitungen
+im Sinne des Artikels 7 hinausgeht;
 und
+
 b)
 
-den Zollbehörden glaubhaft dargelegt werden kann,
+den Zollbehörden glaubhaft dargelegt werden kann:
 i) dass die wieder eingeführten Waren durch Be- oder Verarbeitung der
-ausgeführten Vormaterialien hergestellt worden sind
+ausgeführten Vormaterialien hergestellt worden sind;
 und
 ii) dass der nach diesem Artikel ausserhalb der Gemeinschaft oder der
-Schweiz insgesamt erzielte Wertzuwachs 10 v.H. des Ab-Werk-Preises
-des Erzeugnisses, für das die Ursprungseigenschaft beansprucht wird,
-nicht überschreitet.
+Schweiz insgesamt erzielte Wertzuwachs 10 Prozent des Ab-Werk13
 
+0.632.401.3
+
+Zolltarife
+
+Preises des Erzeugnisses, für das die Ursprungseigenschaft beansprucht
+wird, nicht überschreitet.
 (4) Für die Zwecke des Absatzes 3 finden die in Titel II genannten Bedingungen für
 den Erwerb der Ursprungseigenschaft auf die Be- oder Verarbeitung ausserhalb der
 Gemeinschaft oder der Schweiz keine Anwendung. Findet jedoch nach der Liste in
 Anhang II für die Bestimmung des Ursprungs des Erzeugnisses eine Regel Anwendung, die einen höchsten zulässigen Wert für alle verwendeten Vormaterialien ohne
 Ursprungseigenschaft vorsieht, so dürfen der Gesamtwert der im Gebiet der betreffenden Vertragspartei verwendeten Vormaterialien ohne Ursprungseigenschaft und
 der nach diesem Artikel ausserhalb der Gemeinschaft oder der Schweiz insgesamt
-erzielte Wertzuwachs zusammengenommen den angegebenen Prozentsatz nicht
+erzielte Wertzuwachs zusammengenommen den angegebenen Vomhundertsatz nicht
 überschreiten.
 (5) Im Sinne der Absätze 3 und 4 bedeutet der Begriff «insgesamt erzielter Wertzuwachs» alle ausserhalb der Gemeinschaft oder der Schweiz entstandenen Kosten
 einschliesslich des Wertes der dort verwendeten Vormaterialien.
-(6) Die Absätze 3 und 4 gelten nicht für Erzeugnisse, welche die Bedingungen der
-Liste in Anhang II nicht erfüllen und nur durch Anwendung der allgemeinen Toleranz nach Artikel 6 Absatz 2 als in ausreichendem Masse be- oder verarbeitet angesehen werden können.
-(7) Die Absätze 3 und 4 gelten nicht für Erzeugnisse der Kapitel 50 bis 63 des
-Harmonisierten Systems.
+(6) Die Absätze 3 und 4 gelten nicht für Erzeugnisse, die die Bedingungen der Liste
+in Anhang II nicht erfüllen und nur durch Anwendung der allgemeinen Toleranz
+nach Artikel 6 Absatz 2 als in ausreichendem Masse be- oder verarbeitet angesehen
+werden können.
+(7) Die Absätze 3 und 4 gelten nicht für Erzeugnisse der Kapitel 50–63 des Harmonisierten Systems.
 (8) Die unter diesen Artikel fallende Be- oder Verarbeitung ausserhalb der Gemeinschaft oder der Schweiz wird im Rahmen der passiven Veredelung oder eines ähnlichen Verfahrens vorgenommen.
-
-9
-
-0.632.401.3
 Art. 13
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Unmittelbare Beförderung
 
 (1) Die im Rahmen des Abkommens vorgesehene Präferenzbehandlung gilt nur für
-den Voraussetzungen dieses Protokolls entsprechende Erzeugnisse, die unmittelbar
-zwischen der Gemeinschaft und der Schweiz oder im Durchgangsverkehr durch die
-Gebiete der in den Artikeln 3 und 4 genannten anderen Länder befördert werden.
-Jedoch können Erzeugnisse, die eine einzige Sendung bilden, durch andere Gebiete
-befördert werden, gegebenenfalls auch mit einer Umladung oder vorübergehenden
-Einlagerung in diesen Gebieten, sofern sie unter der zollamtlichen Überwachung der
-Behörden des Durchfuhr- oder Einlagerungslandes bleiben und dort nur ent- und
-wiederverladen werden oder eine auf die Erhaltung ihres Zustands gerichtete Behandlung erfahren.
+die den Voraussetzungen dieses Protokolls entsprechenden Erzeugnisse, die unmittelbar zwischen der Gemeinschaft und der Schweiz oder im Durchgangsverkehr
+durch die Gebiete der in den Artikeln 3 und 4 genannten anderen Länder, mit denen
+die Kumulierung zulässig ist, befördert werden. Jedoch können Erzeugnisse, die eine
+einzige Sendung bilden, durch andere Gebiete befördert werden, gegebenenfalls
+auch mit einer Umladung oder vorübergehenden Einlagerung in diesen Gebieten,
+sofern sie unter der zollamtlichen Überwachung der Behörden des Durchfuhr- oder
+Einlagerungslands bleiben und dort nur ent- und wieder verladen werden oder eine
+auf die Erhaltung ihres Zustands gerichtete Behandlung erfahren.
 Ursprungserzeugnisse können in Rohrleitungen durch andere Gebiete als das Gebiet
-der Vertragsparteien befördert werden.
-(2) Der Nachweis, dass die in Absatz 1 genannten Voraussetzungen erfüllt sind, ist
-erbracht, wenn den Zollbehörden des Einfuhrlandes eines der folgenden Papiere
-vorgelegt wird:
+der Gemeinschaft oder der Schweiz befördert werden.
+(2) Der Nachweis, dass die in Absatz 1 genannten Voraussetzungen erfüllt sind,
+wird dadurch erbracht, dass den Zollbehörden des Einfuhrlandes eines der folgenden
+Papiere vorgelegt wird:
 a)
+
+14
 
 ein durchgehendes Frachtpapier, mit dem die Beförderung vom Ausfuhrland
 durch das Durchfuhrland erfolgt ist; oder
 
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
 b)
+
+0.632.401.3
 
 eine von den Zollbehörden des Durchfuhrlandes ausgestellte Bescheinigung
 mit folgenden Angaben:
-i) genaue Beschreibung der Erzeugnisse;
-ii) Datum des Ent- und Wiederverladens der Erzeugnisse oder der Einund Ausschiffung unter Angabe der benutzten Schiffe oder sonstigen
-Beförderungsmittel; und
-iii) Bedingungen des Verbleibs der Waren im Durchfuhrland
+i) einer genauen Beschreibung der Erzeugnisse,
+ii) dem Datum des Ent- und Wiederverladens der Erzeugnisse oder der
+Ein- und Ausschiffung unter Angabe der benutzten Schiffe oder sonstigen Beförderungsmittel,
+und
 
+iii) den Bedingungen des Verbleibs der Erzeugnisse im Durchfuhrland;
 oder
 c)
 
+falls diese Papiere nicht vorgelegt werden können, alle sonstigen beweiskräftigen Unterlagen.
+
 Art. 14
 
-falls diese Papiere nicht vorgelegt werden können, alle sonstigen beweiskräftigen Unterlagen.
 Ausstellungen
 
-(1) Werden Ursprungserzeugnisse zu einer Ausstellung in ein anderes Drittland als
-eines der in den Artikeln 3 und 4 genannten Länder versandt und nach der Ausstellung zur Einfuhr in die Gemeinschaft oder in die Schweiz verkauft, so erhalten sie
-bei der Einfuhr die Begünstigungen des Abkommens, sofern den Zollbehörden
-glaubhaft dargelegt wird,
-
-10
-
+(1) Werden Ursprungserzeugnisse zu einer Ausstellung in ein Land versandt, bei
+dem es sich nicht um eines der in den Artikeln 3 und 4 genannten anderen Länder,
+mit denen die Kumulierung zulässig ist, handelt, und nach der Ausstellung zur
+Einfuhr in die Gemeinschaft oder in die Schweiz verkauft, so erhalten sie bei der
+Einfuhr die Begünstigungen des Abkommens, sofern den Zollbehörden des Einfuhrlandes glaubhaft dargelegt wird:
 a)
 
 dass ein Ausführer diese Erzeugnisse aus der Gemeinschaft oder aus der
@@ -644,23 +948,28 @@ dass dieser Ausführer die Erzeugnisse einem Empfänger in der Gemeinschaft oder
 c)
 
 dass die Erzeugnisse während oder unmittelbar nach der Ausstellung in dem
-Zustand, in dem sie zur Ausstellung versandt worden waren, versandt worden sind; und
-
-0.632.401.3
-
-Protokoll Nr. 3
+Zustand, in dem sie zur Ausstellung versandt worden waren, versandt worden sind;
 
 d)
 
-dass die Erzeugnisse ab dem Zeitpunkt, zu dem sie zur Ausstellung versandt
-wurden, nicht zu anderen Zwecken als zur Vorführung auf dieser Ausstellung verwendet worden sind.
+dass die Erzeugnisse ab dem Zeitpunkt, zu dem sie zu der Ausstellung versandt wurden, nicht zu anderen Zwecken als zur Vorführung auf der Ausstellung verwendet worden sind.
+
+und
 
 (2) Nach Massgabe des Titels V ist ein Ursprungsnachweis auszustellen oder auszufertigen und den Zollbehörden des Einfuhrlandes unter den üblichen Voraussetzungen vorzulegen. Darin sind Bezeichnung und Anschrift der Ausstellung anzugeben.
 Falls erforderlich, kann ein zusätzlicher Nachweis über die Umstände verlangt
 werden, unter denen die Erzeugnisse ausgestellt worden sind.
-(3) Absatz 1 gilt für alle Handels-, Industrie-, Landwirtschafts- und Handwerksmessen oder -ausstellungen und ähnlichen öffentlichen Veranstaltungen, bei denen die
-Erzeugnisse unter zollamtlicher Überwachung bleiben; ausgenommen sind Veranstaltungen zu privaten Zwecken für den Verkauf ausländischer Erzeugnisse in Läden
-oder Geschäftslokalen.
+(3) Absatz 1 gilt für Handels-, Industrie-, Landwirtschafts- und Handwerksmessen
+oder -ausstellungen und ähnliche öffentliche Veranstaltungen, bei denen die Erzeugnisse unter zollamtlicher Überwachung bleiben; ausgenommen sind Veranstaltungen
+
+15
+
+0.632.401.3
+
+Zolltarife
+
+zu privaten Zwecken für den Verkauf ausländischer Erzeugnisse in Läden oder
+Geschäftslokalen.
 
 Titel IV
 Zollrückvergütung und Zollbefreiung
@@ -668,17 +977,19 @@ Art. 15
 
 Verbot der Zollrückvergütung und der Zollbefreiung
 
-(1) a) Vormaterialien ohne Ursprungseigenschaft, die zur Herstellung von Ursprungserzeugnissen der Gemeinschaft, der Schweiz oder eines der in Artikel 3 und 4 genannten Länder und Gebiete verwendet worden sind, für die
-ein Ursprungsnachweis nach Massgabe des Titels V ausgestellt oder ausgefertigt wird, dürfen in der Gemeinschaft oder in der Schweiz nicht Gegenstand einer wie auch immer gearteten Zollrückvergütung oder Zollbefreiung
-sein.
+(1) a) Vormaterialien ohne Ursprungseigenschaft, die in der Gemeinschaft, in der
+Schweiz oder in einem der in den Artikeln 3 und 4 genannten anderen Länder bei der Herstellung von Ursprungserzeugnissen verwendet worden sind
+und für die nach Massgabe des Titels V ein Ursprungsnachweis ausgestellt
+oder ausgefertigt wird, dürfen in der Gemeinschaft oder in der Schweiz nicht
+Gegenstand einer wie auch immer gearteten Zollrückvergütung oder Zollbefreiung sein.
 b)
 
-Erzeugnisse des Kapitels 3 und der Positionen 1604 und 1605 des Harmonisierten Systems, die Ursprungserzeugnisse der Gemeinschaft im Sinne des
-Artikels 2 Absatz 1 Buchstabe c sind und für die nach Massgabe des Titels V ein Ursprungsnachweis ausgestellt oder ausgefertigt wird, dürfen in
+Erzeugnisse des Kapitels 3 und der Positionen 1604 und 1605 des Harmonisierten Systems, die Ursprungserzeugnisse der Gemeinschaft im Sinne
+des Artikels 2 Absatz 1 Buchstabe c sind und für die nach Massgabe des Titels V ein Ursprungsnachweis ausgestellt oder ausgefertigt wird, dürfen in
 der Gemeinschaft nicht Gegenstand einer wie auch immer gearteten Zollrückvergütung oder Zollbefreiung sein.
 
 (2) Das Verbot nach Absatz 1 betrifft in der Gemeinschaft oder in der Schweiz
-geltende Regelungen, nach denen Zölle auf zur Herstellung von Ursprungserzeugnissen verwendete Vormaterialien und auf unter Absatz 1 Buchstabe b fallende
+geltende Regelungen, nach denen Zölle auf bei der Herstellung von Ursprungserzeugnissen verwendete Vormaterialien und auf unter Absatz 1 Buchstabe b fallende
 Erzeugnisse oder Abgaben gleicher Wirkung vollständig oder teilweise erstattet,
 erlassen oder nicht erhoben werden, sofern die Erstattung, der Erlass oder die Nichterhebung ausdrücklich oder faktisch gewährt wird, wenn die aus den betreffenden
 Vormaterialien hergestellten Erzeugnisse ausgeführt werden, nicht dagegen, wenn
@@ -686,20 +997,20 @@ diese Erzeugnisse in der Gemeinschaft oder in der Schweiz in den zollrechtlich
 freien Verkehr übergehen.
 (3) Der Ausführer von Erzeugnissen mit Ursprungsnachweis hat auf Verlangen der
 Zollbehörden jederzeit alle zweckdienlichen Unterlagen vorzulegen, um nachzuweisen, dass für die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien
-11
-
-0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
 ohne Ursprungseigenschaft keine Zollrückvergütung gewährt worden ist und sämtliche für solche Vormaterialien geltenden Zölle und Abgaben gleicher Wirkung
 tatsächlich entrichtet worden sind.
-(4) Die Absätze 1 bis 3 gelten auch für Umschliessungen im Sinne des Artikels 8
-Absatz 2, für Zubehör, Ersatzteile und Werkzeuge im Sinne des Artikels 9 sowie für
+(4) Die Absätze 1–3 gelten auch für Verpackungen im Sinne des Artikels 8 Absatz 2, für Zubehör, Ersatzteile und Werkzeuge im Sinne des Artikels 9 sowie für
 Warenzusammenstellungen im Sinne des Artikels 10, wenn es sich dabei um Erzeugnisse ohne Ursprungseigenschaft handelt.
-(5) Die Absätze 1 bis 4 gelten nur für Vormaterialien, die unter das Abkommen
-fallen. Ferner stehen sie der Anwendung eines Ausfuhrerstattungssystems für landwirtschaftliche Erzeugnisse nicht entgegen, das nach Massgabe des Abkommens bei
-der Ausfuhr gilt.
+(5) Die Absätze 1–4 gelten nur für Vormaterialien, die unter das Abkommen fallen.
+Ferner stehen sie der Anwendung eines Ausfuhrerstattungssystems für landwirtschaftliche Erzeugnisse nicht entgegen, das nach Massgabe des Abkommens bei der
+Ausfuhr gilt.
+16
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
 
 Titel V
 Nachweis der Ursprungseigenschaft
@@ -709,301 +1020,330 @@ Allgemeines
 
 (1) Ursprungserzeugnisse der Gemeinschaft erhalten bei der Einfuhr in die Schweiz
 und Ursprungserzeugnisse der Schweiz erhalten bei der Einfuhr in die Gemeinschaft
-die Begünstigungen des Abkommens, sofern
+die Begünstigungen des Abkommens, sofern einer der folgenden Ursprungsnachweise erbracht wird:
 a)
 
-eine Warenverkehrsbescheinigung EUR.1 nach dem Muster in Anhang III
-vorgelegt wird; oder
+eine Warenverkehrsbescheinigung EUR.1 nach dem Muster in Anhang IIIa;
 
 b)
 
-in den in Artikel 21 Absatz 1 genannten Fällen vom Ausführer eine Erklärung mit dem in Anhang IV angegebenen Wortlaut auf einer Rechnung, einem Lieferschein oder einem anderen Handelspapier abgegeben wird, in
-dem die Erzeugnisse so genau bezeichnet sind, dass die Feststellung der
-Nämlichkeit möglich ist (im Folgenden «Erklärung auf der Rechnung» genannt).
+eine Warenverkehrsbescheinigung EUR-MED nach dem Muster in Anhang IIIb;
 
-(2) Abweichend von Absatz 1 erhalten Ursprungserzeugnisse im Sinne dieses Protokolls in den in Artikel 26 genannten Fällen die Begünstigungen des Abkommens,
-ohne dass einer der in Absatz 1 genannten Nachweise vorgelegt werden muss.
+c)
+
+in den in Artikel 22 Absatz 1 genannten Fällen eine vom Ausführer abgegebene Erklärung mit dem in Anhang IVa oder IVb angegebenen Wortlaut auf
+einer Rechnung, einem Lieferschein oder einem anderen Handelspapier, in
+dem die Erzeugnisse so genau bezeichnet sind, dass die Feststellung der
+Nämlichkeit möglich ist (im Folgenden «Erklärung auf der Rechnung» bzw.
+«Erklärung auf der Rechnung EUR-MED» genannt).
+
+(2) Abweichend von Absatz 1 erhalten Ursprungserzeugnisse im Sinne dieses
+Protokolls in den in Artikel 27 genannten Fällen die Begünstigungen des Abkommens, ohne dass einer der in Absatz 1 genannten Ursprungsnachweise vorgelegt
+werden muss.
 Art. 17
 
 Verfahren für die Ausstellung der Warenverkehrsbescheinigung
-EUR.1
+EUR.1 oder EUR-MED
 
-(1) Die Warenverkehrsbescheinigung EUR.1 wird von den Zollbehörden des Ausfuhrlandes auf schriftlichen Antrag ausgestellt, der vom Ausführer oder unter der
-Verantwortung des Ausführers von seinem bevollmächtigten Vertreter gestellt
-worden ist.
+(1) Die Warenverkehrsbescheinigung EUR.1 oder EUR-MED wird von den Zollbehörden des Ausfuhrlandes auf schriftlichen Antrag ausgestellt, der vom Ausführer
+oder unter der Verantwortung des Ausführers von seinem bevollmächtigten Vertreter gestellt worden ist.
 (2) Der Ausführer oder sein bevollmächtigter Vertreter füllt zu diesem Zweck die
-Formblätter für die Warenverkehrsbescheinigung EUR.1 und den Antrag nach dem
-Muster in Anhang III aus. Die Formblätter sind nach den Rechtsvorschriften des
-Ausfuhrlandes in einer der Sprachen auszufüllen, in denen das Abkommen abgefasst
-ist. Werden sie handschriftlich ausgefüllt, so muss dies mit Tinte in Druckschrift
-12
-
-Protokoll Nr. 3
+Formblätter für die Warenverkehrsbescheinigung EUR.1 oder EUR-MED und den
+Antrag nach dem Muster in Anhang IIIa bzw. IIIb aus. Die Formblätter sind nach
+den nationalen Rechtsvorschriften des Ausfuhrlandes in einer der Sprachen auszufüllen, in denen das Abkommen abgefasst ist. Werden die Formblätter handschriftlich ausgefüllt, so muss dies mit Tinte in Druckschrift erfolgen. Die Warenbezeichnung ist in dem dafür vorgesehenen Feld ohne Zeilenzwischenraum einzutragen. Ist
+das Feld nicht vollständig ausgefüllt, so ist unter der letzten Zeile der Warenbezeichnung ein waagerechter Strich zu ziehen und der nicht ausgefüllte Teil des
+Feldes durchzustreichen.
+(3) Der Ausführer, der die Ausstellung der Warenverkehrsbescheinigung EUR.1
+oder EUR-MED beantragt, hat auf Verlangen der Zollbehörden des Ausfuhrlandes,
+in dem die Warenverkehrsbescheinigung EUR.1 oder EUR-MED ausgestellt wird,
+17
 
 0.632.401.3
 
-erfolgen. Die Warenbezeichnung ist in dem dafür vorgesehenen Feld ohne Zeilenzwischenraum einzutragen. Ist das Feld nicht vollständig ausgefüllt, so ist unter der
-letzten Zeile der Warenbezeichnung ein waagerechter Strich zu ziehen und der nicht
-ausgefüllte Teil des Feldes durchzustreichen.
-(3) Der Ausführer, der die Ausstellung der Warenverkehrsbescheinigung EUR.1
-beantragt, hat auf Verlangen der Zollbehörden des Ausfuhrlandes, in dem die Warenverkehrsbescheinigung EUR.1 ausgestellt wird, jederzeit alle zweckdienlichen
-Unterlagen zum Nachweis der Ursprungseigenschaft der betreffenden Erzeugnisse
-sowie der Erfüllung der übrigen Voraussetzungen dieses Protokolls vorzulegen.
-(4) Die Warenverkehrsbescheinigung EUR.1 wird von den Zollbehörden eines
-Mitgliedstaates der Gemeinschaft oder der Schweiz ausgestellt, wenn die betreffenden Erzeugnisse als Ursprungserzeugnisse der Gemeinschaft, der Schweiz oder
-eines der in den Artikeln 3 und 4 genannten anderen Länder angesehen werden
-können und die übrigen Voraussetzungen dieses Protokolls erfüllt sind.
-(5) Die Zollbehörden, welche die Warenverkehrsbescheinigung EUR.1 ausstellen,
-treffen die erforderlichen Massnahmen, um die Ursprungseigenschaft der Erzeugnisse und die Erfüllung der übrigen Voraussetzungen dieses Protokolls zu überprüfen.
-Sie sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und
-jede Art von Überprüfung der Buchführung des Ausführers oder sonstige von ihnen
-für zweckdienlich erachtete Kontrolle durchzuführen. Sie achten auch darauf, dass
-die in Absatz 2 genannten Formblätter ordnungsgemäss ausgefüllt sind. Sie prüfen
-insbesondere, ob das Feld mit der Warenbezeichnung so ausgefüllt ist, dass jede
-Möglichkeit eines missbräuchlichen Zusatzes ausgeschlossen ist.
-(6) In Feld 11 der Warenverkehrsbescheinigung EUR.1 ist das Datum der Ausstellung anzugeben.
-(7) Die Warenverkehrsbescheinigung EUR.1 wird von den Zollbehörden ausgestellt
-und zur Verfügung des Ausführers gehalten, sobald die Ausfuhr tatsächlich erfolgt
-oder gewährleistet ist.
+Zolltarife
+
+jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft
+der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen
+dieses Protokolls vorzulegen.
+(4) Unbeschadet des Absatzes 5 wird von den Zollbehörden eines Mitgliedstaats der
+Gemeinschaft oder der Schweiz eine Warenverkehrsbescheinigung EUR.1 ausgestellt:
+–
+
+wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
+Vormaterialien mit Ursprung in einem der in Artikel 3 Absatz 2 und Artikel 4 Absatz 2 genannten Länder als Ursprungserzeugnisse der Gemeinschaft, der Schweiz oder eines der in Artikel 3 Absatz 1 und Artikel 4 Absatz 1 genannten anderen Länder, mit denen die Kumulierung zulässig ist,
+angesehen werden können und die übrigen Voraussetzungen dieses Protokolls erfüllt sind;
+
+–
+
+wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
+Vormaterialien mit Ursprung in einem der in den Artikeln 3 und 4 genannten
+Länder als Ursprungserzeugnisse eines der in Artikel 3 Absatz 2 und Artikel 4 Absatz 2 genannten Länder, mit denen die Kumulierung zulässig ist,
+angesehen werden können und die übrigen Voraussetzungen dieses Protokolls erfüllt sind, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED oder eine Erklärung auf der Rechnung EUR-MED ausgestellt bzw. ausgefertigt worden ist.
+
+(5) Eine Warenverkehrsbescheinigung EUR-MED wird von den Zollbehörden eines
+Mitgliedstaats der Gemeinschaft oder der Schweiz ausgestellt, wenn die betreffenden Erzeugnisse als Ursprungserzeugnisse der Gemeinschaft, der Schweiz oder
+eines der in den Artikeln 3 und 4 genannten anderen Länder, mit denen die Kumulierung zulässig ist, angesehen werden können, die Voraussetzungen dieses Protokolls
+erfüllt sind und:
+–
+
+die Kumulierung mit Vormaterialien mit Ursprung in einem der in Artikel 3
+Absatz 2 und Artikel 4 Absatz 2 genannten Länder angewandt wurde; oder
+
+–
+
+die Erzeugnisse als Vormaterialien im Rahmen der Kumulierung bei der
+Herstellung von Erzeugnissen für die Ausfuhr in eines der in Artikel 3 Absatz 2 und Artikel 4 Absatz 2 genannten Länder verwendet werden können;
+oder
+
+–
+
+die Erzeugnisse aus dem Bestimmungsland in eines der in Artikel 3 Absatz 2
+und Artikel 4 Absatz 2 genannten Länder wieder ausgeführt werden können.
+
+(6) In Feld 7 der Warenverkehrsbescheinigung EUR-MED ist einer der folgenden
+Vermerke in englischer Sprache einzutragen:
+–
+
+wenn die Ursprungseigenschaft durch Anwendung der Kumulierung mit
+Vormaterialien mit Ursprung in einem oder mehreren der in den Artikeln 3
+und 4 genannten Länder erworben wurde:
+«CUMULATION APPLIED WITH … (name of the country/countries)»;
+
+18
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+–
+
+0.632.401.3
+
+wenn die Ursprungseigenschaft ohne Anwendung der Kumulierung mit
+Vormaterialien mit Ursprung in einem oder mehreren der in den Artikeln 3
+und 4 genannten Länder erworben wurde:
+«NO CUMULATION APPLIED».
+
+(7) Die Zollbehörden, die die Warenverkehrsbescheinigung EUR.1 oder EUR-MED
+ausstellen, treffen die erforderlichen Massnahmen, um die Ursprungseigenschaft der
+Erzeugnisse und die Erfüllung der übrigen Voraussetzungen dieses Protokolls zu
+überprüfen. Sie sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu
+verlangen und jede Art von Überprüfung der Buchführung des Ausführers oder
+sonstige von ihnen für zweckdienlich erachtete Kontrolle durchzuführen. Sie achten
+auch darauf, dass die in Absatz 2 genannten Formblätter ordnungsgemäss ausgefüllt
+sind. Sie prüfen insbesondere, ob das Feld mit der Warenbezeichnung so ausgefüllt
+ist, dass jede Möglichkeit eines missbräuchlichen Zusatzes ausgeschlossen ist.
+(8) In Feld 11 der Warenverkehrsbescheinigung EUR.1 oder EUR-MED ist das
+Datum der Ausstellung anzugeben.
+(9) Die Warenverkehrsbescheinigung EUR.1 oder EUR-MED wird von den Zollbehörden ausgestellt und zur Verfügung des Ausführers gehalten, sobald die Ausfuhr
+tatsächlich erfolgt oder gewährleistet ist.
 Art. 18
 
-Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1
+Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder
+EUR-MED
 
-(1) Abweichend von Artikel 17 Absatz 7 kann die Warenverkehrsbescheinigung
-EUR.1 ausnahmsweise nach der Ausfuhr der Erzeugnisse, auf die sie sich bezieht,
-ausgestellt werden,
+(1) Abweichend von Artikel 17 Absatz 9 kann die Warenverkehrsbescheinigung
+EUR.1 oder EUR-MED ausnahmsweise nach der Ausfuhr der Erzeugnisse, auf die
+sie sich bezieht, ausgestellt werden:
 a)
 
-wenn sie infolge eines Irrtums, eines unverschuldeten Versehens oder besonderer Umstände bei der Ausfuhr nicht ausgestellt worden ist; oder
+wenn sie infolge eines Irrtums, eines unverschuldeten Versehens oder besonderer Umstände bei der Ausfuhr nicht ausgestellt worden ist;
+oder
 
 b)
 
-wenn den Zollbehörden glaubhaft dargelegt wird, dass eine Warenverkehrsbescheinigung EUR.1 ausgestellt, aber bei der Einfuhr aus formalen Gründen nicht angenommen worden ist.
+wenn den Zollbehörden glaubhaft dargelegt wird, dass eine Warenverkehrsbescheinigung EUR.1 oder EUR-MED ausgestellt, aber bei der Einfuhr aus
+formalen Gründen nicht angenommen worden ist.
 
-(2) Für die Zwecke des Absatzes 1 hat der Ausführer in seinem Antrag Ort und
+(2) Abweichend von Artikel 17 Absatz 9 kann die Warenverkehrsbescheinigung
+EUR-MED nach der Ausfuhr der Erzeugnisse, auf die sie sich bezieht und für die
+bei der Ausfuhr eine Warenverkehrsbescheinigung EUR.1 ausgestellt worden ist,
+ausgestellt werden, sofern den Zollbehörden glaubhaft dargelegt wird, dass die
+Voraussetzungen des Artikels 17 Absatz 5 erfüllt sind.
+(3) Für die Zwecke der Absätze 1 und 2 hat der Ausführer in seinem Antrag Ort und
 Datum der Ausfuhr der Erzeugnisse, auf die sich die Warenverkehrsbescheinigung
-EUR.1 bezieht, sowie die Gründe für den Antrag anzugeben.
+EUR.1 oder EUR-MED bezieht, sowie die Gründe für den Antrag anzugeben.
+(4) Die Zollbehörden dürfen eine Warenverkehrsbescheinigung EUR.1 oder EURMED nachträglich erst ausstellen, nachdem sie geprüft haben, ob die Angaben im
 
-13
+19
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
-(3) Die Zollbehörden dürfen eine Warenverkehrsbescheinigung EUR.1 nachträglich
-erst ausstellen, nachdem sie geprüft haben, ob die Angaben im Antrag des Ausführers mit den Angaben in den entsprechenden Unterlagen übereinstimmen.
-(4)9 Nachträglich ausgestellte Warenverkehrsbescheinigungen EUR.1 müssen einen
-der folgenden Vermerke tragen:
-ES
-CS
-DA
-DE
-ET
-EL
-EN
-FR
-T
-LV
-LT
-HU
-MT
-NL
-PL
-PT
-SL
-SK
-FI
-SV
-
-«EXPEDIDO A POSTERIORI»
-«VYSTAVENO DODATEČNĔ»
-«UDSTEDT EFTERFØLGENDE»
-«NACHTRÄGLICH AUSGESTELLT»
-«TAGANTJÄRELE VÄLJA ANTUD»
-«ΕΚΔΟΘΕΝ ΕΚ ΤΩΝ ΥΣΤΕΡΩΝ»
-«ISSUED RETROSPECTIVELY»
-«DÉLIVRÉ A POSTERIORI»
-«RILASCIATO A POSTERIORI»
-«IZSNIEGTS RETROSPEKTĪVI»
-«RETROSPEKTYVUSIS IŠDAVIMAS»
-«KIADVA VISSZAMENŐLEGES HATÁLLYAL»
-«MAĦRUĠ RETROSPETTIVAMENT»
-«AFGEGEVEN A POSTERIORI»
-«WYSTAWIONE RETROSPEKTYWNIE»
-«EMITIDO A POSTERIORI»
-«IZDANO NAKNADNO»
-«VYSTAVENÉ DODATOČNE»
-«ANNETTU JÄLKIKÄTEEN»
-«UTFÄRDAT I EFTERHAND»
-
-(5) Der in Absatz 4 genannte Vermerk ist in das Feld «Bemerkungen» der Warenverkehrsbescheinigung EUR.1 einzutragen.
+Antrag des Ausführers mit den Angaben in den entsprechenden Unterlagen übereinstimmen.
+(5) Die nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder EURMED ist mit folgendem Vermerk in englischer Sprache zu versehen:
+«ISSUED RETROSPECTIVELY».
+Die nach Absatz 2 nachträglich ausgestellte Warenverkehrsbescheinigung EURMED ist mit folgendem Vermerk in englischer Sprache zu versehen:
+«ISSUED RETROSPECTIVELY (Original EUR.1 No … [date and place of issue])».
+(6) Der in Absatz 5 genannte Vermerk ist in Feld 7 der Warenverkehrsbescheinigung EUR.1 oder EUR-MED einzutragen.
 Art. 19
 
 Ausstellung eines Duplikats der Warenverkehrsbescheinigung
-EUR.1
+EUR.1 oder EUR-MED
 
 (1) Bei Diebstahl, Verlust oder Vernichtung einer Warenverkehrsbescheinigung
-EUR.1 kann der Ausführer bei den Zollbehörden, welche die Bescheinigung ausgestellt haben, schriftlich ein Duplikat beantragen, das anhand der in ihrem Besitz
+EUR.1 oder EUR-MED kann der Ausführer bei den Zollbehörden, die die Bescheinigung ausgestellt haben, ein Duplikat beantragen, das anhand der in ihrem Besitz
 befindlichen Ausfuhrpapiere ausgefertigt wird.
-(2)10 Dieses Duplikat ist mit einem der folgenden Vermerke zu versehen:
-ES
-9
-10
-
-14
-
-«DUPLICADO»
-Fassung gemäss Art. 1 Ziff. 2 des Beschlusses Nr. 2/2005 des Gemischten Ausschusses
-EG - Schweiz vom 17. März 2005 (SR 0.632.401.32).
-Fassung gemäss Art. 1 Ziff. 3 des Beschlusses Nr. 2/2005 des Gemischten Ausschusses
-EG - Schweiz vom 17. März 2005 (SR 0.632.401.32).
-
-0.632.401.3
-
-Protokoll Nr. 3
-
-CS
-DA
-DE
-ET
-EL
-EN
-FR
-IT
-LV
-LT
-HU
-MT
-NL
-PL
-PT
-SL
-SK
-FI
-SV
-
-«DUPLIKÁT»
-«DUPLIKAT»
-«DUPLIKAT»
-«DUPLIKAAT»
-«ΑΝΤΙΓΡΑΦΟ»
-«DUPLICATE»
-«DUPLICATA»
-«DUPLICATO»
-«DUBLIKĀTS»
-«DUBLIKATAS»
-«MÁSODLAT»
-«DUPLIKAT»
-«DUPLICAAT»
-«DUPLIKAT»
-«SEGUNDA VIA»
-«DVOJNIK»
-«DUPLIKÁT»
-«KAKSOISKAPPALE»
-«DUPLIKAT»
-
-(3) Der in Absatz 2 genannte Vermerk ist in das Feld «Bemerkungen» der Warenverkehrsbescheinigung EUR.1 einzutragen.
-(4) Das Duplikat trägt das Datum des Originals und gilt mit Wirkung ab diesem
-Tag.
+(2) Dieses Duplikat ist mit folgendem Vermerk in englischer Sprache zu versehen:
+«DUPLICATE».
+(3) Der in Absatz 2 genannte Vermerk ist in Feld 7 der Warenverkehrsbescheinigung EUR.1 oder EUR-MED einzutragen.
+(4) Das Duplikat trägt das Datum des Originals EUR.1 oder EUR-MED und gilt mit
+Wirkung von diesem Tag.
 Art. 20
 
-Ausstellung von Warenverkehrsbescheinigungen EUR.1
-auf der Grundlage eines vorher ausgestellten Ursprungsnachweises
+Ausstellung der Warenverkehrsbescheinigung EUR.1 oder
+EUR-MED auf der Grundlage eines vorher ausgestellten oder
+ausgefertigten Ursprungsnachweises
 
 Werden Ursprungserzeugnisse in der Gemeinschaft oder in der Schweiz der Überwachung einer Zollstelle unterstellt, so kann der ursprüngliche Ursprungsnachweis
 im Hinblick auf den Versand sämtlicher oder eines Teils dieser Erzeugnisse zu
-anderen Zollstellen in der Gemeinschaft oder in der Schweiz durch eine oder mehrere Warenverkehrsbescheinigungen EUR.1 ersetzt werden. Diese Warenverkehrsbescheinigungen EUR.1 werden von der Zollstelle ausgestellt, unter deren Überwachung sich die Erzeugnisse befinden.
-Art. 20a
+anderen Zollstellen in der Gemeinschaft oder in der Schweiz durch eine oder mehrere Warenverkehrsbescheinigungen EUR.1 oder EUR-MED ersetzt werden. Diese
+Warenverkehrsbescheinigungen EUR.1 oder EUR-MED werden von der Zollstelle
+ausgestellt, unter deren Überwachung sich die Erzeugnisse befinden.
+Art. 21
 
 Buchmässige Trennung
 
 (1) Ist die getrennte Lagerung von Vormaterialien mit Ursprungseigenschaft und
 Vormaterialien ohne Ursprungseigenschaft, die gleich und untereinander austauschbar sind, mit erheblichen Kosten oder tatsächlichen Schwierigkeiten verbunden, so
 können die Zollbehörden dem Beteiligten auf schriftlichen Antrag die Bewilligung
-erteilen, diese Lagerbestände nach der Methode der so genannten buchmässigen
-Trennung zu verwalten.
-15
+20
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-(2) Diese Methode muss gewährleisten, dass in einem bestimmten Bezugszeitraum
+erteilen, diese Lagerbestände nach der so genannten «Methode der buchmässigen
+Trennung» (im Folgenden «Methode» genannt) zu verwalten.
+(2) Die Methode muss gewährleisten, dass in einem bestimmten Bezugszeitraum
 die Zahl der hergestellten Erzeugnisse, die als Ursprungserzeugnisse angesehen
 werden können, der Zahl der Erzeugnisse entspricht, die bei räumlicher Trennung
 der Lagerbestände hätte hergestellt werden können.
-(3) Die Zollbehörden können die Bewilligung von allen ihnen zweckdienlich erscheinenden Voraussetzungen abhängig machen.
+(3) Die Zollbehörden können die in Absatz 1 genannte Bewilligung von allen ihnen
+zweckdienlich erscheinenden Voraussetzungen abhängig machen.
 (4) Die Anwendung der Methode und die Aufzeichnungen richten sich nach den
 allgemein anerkannten Buchführungsgrundsätzen, die im Gebiet des Landes gelten,
 in dem das Erzeugnis hergestellt wird.
-(5) Der Begünstigte dieser Erleichterung kann für die Menge der Erzeugnisse, die
-als Ursprungserzeugnisse angesehen werden können, Ursprungsnachweise ausstellen
+(5) Der Begünstigte der Methode kann für die Menge der Erzeugnisse, die als
+Ursprungserzeugnisse angesehen werden können, Ursprungsnachweise ausfertigen
 bzw. beantragen. Auf Verlangen der Zollbehörden hat der Begünstigte eine Erklärung über die Verwaltung dieser Mengen vorzulegen.
 (6) Die Zollbehörden überwachen die Verwendung der Bewilligung und können
 diese jederzeit widerrufen, wenn der Begünstigte von der Bewilligung in unzulässiger Weise Gebrauch macht oder die übrigen Voraussetzungen dieses Protokolls
 nicht erfüllt.
-Art. 21
+Art. 22
 
-Voraussetzungen für die Ausfertigung einer Erklärung
-auf der Rechnung
+Voraussetzungen für die Ausfertigung der Erklärung auf der
+Rechnung oder der Erklärung auf der Rechnung EUR-MED
 
-(1) Die in Artikel 16 Absatz 1 Buchstabe b genannte Erklärung auf der Rechnung
-kann ausgefertigt werden:
+(1) Die in Artikel 16 Absatz 1 Buchstabe c genannte Erklärung auf der Rechnung
+oder Erklärung auf der Rechnung EUR-MED kann ausgefertigt werden:
 a)
 
-von einem ermächtigten Ausführer im Sinne des Artikels 22; oder
+von einem ermächtigten Ausführer im Sinne des Artikels 23;
 
 b)
 
 von jedem Ausführer für Sendungen von einem oder mehreren Packstücken,
-die Ursprungserzeugnisse enthalten, deren Wert EUR 6000 je Sendung nicht
+die Ursprungserzeugnisse enthalten, deren Wert 6000 EUR je Sendung nicht
 überschreitet.
 
-(2) Eine Erklärung auf der Rechnung kann ausgefertigt werden, wenn die betreffenden Erzeugnisse als Ursprungserzeugnisse der Gemeinschaft, der Schweiz oder
-eines der in den Artikeln 3 und 4 genannten anderen Länder angesehen werden
-können und die übrigen Voraussetzungen dieses Protokolls erfüllt sind.
-(3) Der Ausführer, der eine Erklärung auf der Rechnung ausfertigt, hat auf Verlangen der Zollbehörden des Ausfuhrlandes jederzeit alle zweckdienlichen Unterlagen
-zum Nachweis der Ursprungseigenschaft der betreffenden Erzeugnisse sowie der
-Erfüllung der übrigen Voraussetzungen dieses Protokolls vorzulegen.
-(4) Die Erklärung ist vom Ausführer maschinenschriftlich oder mechanografisch
-auf der Rechnung, dem Lieferschein oder einem anderen Handelspapier mit dem
-Wortlaut und in einer der Sprachfassungen des Anhangs IV nach Massgabe der
-Rechtsvorschriften des Ausfuhrlandes auszufertigen. Die Erklärung kann auch
-handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift
-zu erstellen.
-(5) Die Erklärung auf der Rechnung ist vom Ausführer eigenhändig zu unterzeichnen. Ein ermächtigter Ausführer im Sinne des Artikels 22 braucht jedoch solche
-Erklärungen nicht zu unterzeichnen, wenn er sich gegenüber den Zollbehörden des
-16
+oder
+
+(2) Unbeschadet des Absatzes 3 kann eine Erklärung auf der Rechnung ausgefertigt
+werden:
+–
+
+wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
+Vormaterialien mit Ursprung in einem der in Artikel 3 Absatz 2 und Artikel 4 Absatz 2 genannten Länder als Ursprungserzeugnisse der Gemeinschaft, der Schweiz oder eines der in Artikel 3 Absatz 1 und Artikel 4 Absatz 1 genannten anderen Länder, mit denen die Kumulierung zulässig ist,
+angesehen werden können und die übrigen Voraussetzungen dieses Protokolls erfüllt sind;
+
+–
+
+wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
+Vormaterialien mit Ursprung in einem der in den Artikeln 3 und 4 genannten
+21
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
-Ausfuhrlandes schriftlich verpflichtet, die volle Verantwortung für jede Erklärung
-auf der Rechnung zu übernehmen, die ihn so identifiziert, als ob er sie eigenhändig
-unterzeichnet hätte.
-(6) Die Erklärung auf der Rechnung kann vom Ausführer bei der Ausfuhr der
-Erzeugnisse oder nach deren Ausfuhr ausgefertigt werden, vorausgesetzt, dass sie im
-Einfuhrland spätestens zwei Jahre nach der Einfuhr der betreffenden Erzeugnisse
-vorgelegt wird.
-Art. 22
+Länder als Ursprungserzeugnisse eines der in Artikel 3 Absatz 2 und Artikel 4 Absatz 2 genannten Länder, mit denen die Kumulierung zulässig ist,
+angesehen werden können und die übrigen Voraussetzungen dieses Protokolls erfüllt sind, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED oder eine Erklärung auf der Rechnung EUR-MED ausgestellt bzw. ausgefertigt worden ist.
+(3) Eine Erklärung auf der Rechnung EUR-MED kann ausgefertigt werden, wenn
+die betreffenden Erzeugnisse als Ursprungserzeugnisse der Gemeinschaft, der
+Schweiz oder eines der in den Artikeln 3 und 4 genannten anderen Länder, mit
+denen die Kumulierung zulässig ist, angesehen werden können, die Voraussetzungen
+dieses Protokolls erfüllt sind und:
+–
+
+die Kumulierung mit Vormaterialien mit Ursprung in einem der in Artikel 3
+Absatz 2 und Artikel 4 Absatz 2 genannten Länder angewandt wurde; oder
+
+–
+
+die Erzeugnisse als Vormaterialien im Rahmen der Kumulierung bei der
+Herstellung von Erzeugnissen für die Ausfuhr in eines der in Artikel 3 Absatz 2 und Artikel 4 Absatz 2 genannten Länder verwendet werden können;
+oder
+
+–
+
+die Erzeugnisse aus dem Bestimmungsland in eines der in Artikel 3 Absatz 2
+und Artikel 4 Absatz 2 genannten Länder wieder ausgeführt werden können.
+
+(4) Die Erklärung auf der Rechnung EUR-MED ist mit einem der folgenden Vermerke in englischer Sprache zu versehen:
+–
+
+wenn die Ursprungseigenschaft durch Anwendung der Kumulierung mit
+Vormaterialien mit Ursprung in einem oder mehreren der in den Artikeln 3
+und 4 genannten Länder erworben wurde:
+«CUMULATION APPLIED WITH … (name of the country/countries)»;
+
+–
+
+wenn die Ursprungseigenschaft ohne Anwendung der Kumulierung mit
+Vormaterialien mit Ursprung in einem oder mehreren der in den Artikeln 3
+und 4 genannten Länder erworben wurde:
+«NO CUMULATION APPLIED».
+
+(5) Der Ausführer, der eine Erklärung auf der Rechnung oder eine Erklärung auf der
+Rechnung EUR-MED ausfertigt, hat auf Verlangen der Zollbehörden des Ausfuhrlandes jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen dieses Protokolls vorzulegen.
+(6) Die Erklärung auf der Rechnung oder die Erklärung auf der Rechnung EURMED ist vom Ausführer maschinenschriftlich oder mechanografisch auf der Rechnung, dem Lieferschein oder einem anderen Handelspapier mit dem Wortlaut und in
+einer der Sprachfassungen des Anhangs IVa bzw. IVb nach Massgabe der nationalen
+Rechtsvorschriften des Ausfuhrlandes auszufertigen. Wird die Erklärung handschriftlich erstellt, so muss dies mit Tinte in Druckschrift erfolgen.
+(7) Die Erklärungen auf der Rechnung und die Erklärungen auf der Rechnung EURMED sind vom Ausführer eigenhändig zu unterzeichnen. Ein ermächtigter Ausführer im Sinne des Artikels 23 braucht jedoch solche Erklärungen nicht zu unterzeich22
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
+
+nen, wenn er sich gegenüber den Zollbehörden des Ausfuhrlandes schriftlich verpflichtet, die volle Verantwortung für jede Erklärung auf der Rechnung zu übernehmen, die ihn so identifiziert, als ob er sie eigenhändig unterzeichnet hätte.
+(8) Die Erklärung auf der Rechnung oder die Erklärung auf der Rechnung EURMED kann vom Ausführer bei der Ausfuhr der Erzeugnisse oder nach deren Ausfuhr ausgefertigt werden, vorausgesetzt, dass sie im Einfuhrland spätestens zwei
+Jahre nach der Einfuhr der betreffenden Erzeugnisse vorgelegt wird.
+Art. 23
 
 Ermächtigter Ausführer
 
 (1) Die Zollbehörden des Ausfuhrlandes können einen Ausführer (im Folgenden
-«ermächtigter Ausführer» genannt), der häufig unter das Abkommen fallende Erzeugnisse ausführt, dazu ermächtigen, ohne Rücksicht auf den Wert dieser Erzeugnisse Erklärungen auf der Rechnung auszufertigen. Ein Ausführer, der eine solche
-Bewilligung beantragt, muss jede von den Zollbehörden für erforderlich gehaltene
-Gewähr für die Kontrolle der Ursprungseigenschaft der Erzeugnisse und der Erfüllung der übrigen Voraussetzungen dieses Protokolls bieten.
+«ermächtigter Ausführer» genannt), der häufig unter das Abkommen fallende Erzeugnisse ausführt, dazu ermächtigen, ohne Rücksicht auf den Wert dieser Erzeugnisse Erklärungen auf der Rechnung oder Erklärungen auf der Rechnung EUR-MED
+auszufertigen. Ein Ausführer, der eine solche Bewilligung beantragt, muss jede von
+den Zollbehörden für erforderlich gehaltene Gewähr für die Kontrolle der Ursprungseigenschaft der Erzeugnisse und der Erfüllung der übrigen Voraussetzungen
+dieses Protokolls bieten.
 (2) Die Zollbehörden können die Bewilligung des Status eines ermächtigten Ausführers von allen ihnen zweckdienlich erscheinenden Voraussetzungen abhängig
 machen.
-(3) Die Zollbehörden erteilen dem ermächtigten Ausführer eine Bewilligungsnummer, die in der Erklärung auf der Rechnung anzugeben ist.
+(3) Die Zollbehörden erteilen dem ermächtigten Ausführer eine Bewilligungsnummer, die in der Erklärung auf der Rechnung oder der Erklärung auf der Rechnung
+EUR-MED anzugeben ist.
 (4) Die Zollbehörden überwachen die Verwendung der Bewilligung durch den
 ermächtigten Ausführer.
 (5) Die Zollbehörden können die Bewilligung jederzeit widerrufen. Sie widerrufen
 sie, wenn der ermächtigte Ausführer die in Absatz 1 genannte Gewähr nicht mehr
 bietet, die in Absatz 2 genannten Voraussetzungen nicht mehr erfüllt oder von der
 Bewilligung in unzulässiger Weise Gebrauch macht.
-Art. 23
+Art. 24
 
 Geltungsdauer der Ursprungsnachweise
 
@@ -1012,14 +1352,14 @@ im Ausfuhrland gültig und sind innerhalb dieser Frist den Zollbehörden des Ein
 (2) Ursprungsnachweise, die den Zollbehörden des Einfuhrlandes nach Ablauf der
 in Absatz 1 genannten Vorlagefrist vorgelegt werden, können zur Gewährung der
 Präferenzbehandlung angenommen werden, wenn die Frist aufgrund aussergewöhnlicher Umstände nicht eingehalten werden konnte.
-(3) In allen anderen Fällen können die Zollbehörden des Einfuhrlandes die Ursprungsnachweise annehmen, wenn ihnen die Erzeugnisse vor Ablauf der Vorlagefrist gestellt worden sind.
-
-17
+(3) In allen anderen Fällen verspäteter Vorlage können die Zollbehörden des Einfuhrlandes die Ursprungsnachweise annehmen, wenn ihnen die Erzeugnisse vor
+Ablauf der Vorlagefrist gestellt worden sind.
+23
 
 0.632.401.3
-Art. 24
+Art. 25
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Vorlage der Ursprungsnachweise
 
@@ -1028,15 +1368,15 @@ geltenden Verfahrensvorschriften vorzulegen. Diese Behörden können eine Übers
 Einfuhrzollanmeldung durch eine Erklärung des Einführers ergänzt wird, aus der
 hervorgeht, dass die Erzeugnisse die Voraussetzungen für die Anwendung des
 Abkommens erfüllen.
-Art. 25
+Art. 26
 
 Einfuhr in Teilsendungen
 
 Werden auf Antrag des Einführers und unter den von den Zollbehörden des Einfuhrlandes festgelegten Voraussetzungen zerlegte oder noch nicht zusammengesetzte
 Erzeugnisse der Abschnitte XVI und XVII oder der Positionen 7308 und 9406 des
-Harmonisierten Systems im Sinne der Allgemeinen Vorschrift 2 a zum Harmonisierten System in Teilsendungen eingeführt, so ist den Zollbehörden bei der Einfuhr der
+Harmonisierten Systems im Sinne der Allgemeinen Vorschrift 2a zum Harmonisierten System in Teilsendungen eingeführt, so ist den Zollbehörden bei der Einfuhr der
 ersten Teilsendung ein einziger Ursprungsnachweis vorzulegen.
-Art. 26
+Art. 27
 
 Ausnahmen vom Ursprungsnachweis
 
@@ -1045,140 +1385,147 @@ versandt werden oder die sich im persönlichen Gepäck von Reisenden befinden,
 werden ohne Vorlage eines Ursprungsnachweises als Ursprungserzeugnisse angesehen, sofern es sich um Einfuhren nichtkommerzieller Art handelt und erklärt wird,
 dass die Voraussetzungen dieses Protokolls erfüllt sind, wobei an der Richtigkeit
 dieser Erklärung kein Zweifel bestehen darf. Bei Postversand kann diese Erklärung
-auf der Zollinhaltserklärung CN22/CN23 oder einem dieser beigefügten Blatt abgegeben werden.
+auf der Zollinhaltserklärung CN22/CN23 oder einem dieser Erklärung beigefügten
+Blatt abgegeben werden.
 (2) Als Einfuhren nichtkommerzieller Art gelten solche, die gelegentlich erfolgen
 und ausschliesslich aus Erzeugnissen bestehen, die zum persönlichen Ge- oder
 Verbrauch der Empfänger oder Reisenden oder zum Ge- oder Verbrauch in deren
 Haushalt bestimmt sind; dabei dürfen diese Erzeugnisse weder durch ihre Beschaffenheit noch durch ihre Menge zu der Vermutung Anlass geben, dass ihre Einfuhr
 aus kommerziellen Gründen erfolgt.
-(3) Ausserdem darf der Gesamtwert der Erzeugnisse bei Kleinsendungen 500 Euro
-und bei den im persönlichen Gepäck von Reisenden enthaltenen Waren 1 200 Euro
+(3) Ausserdem darf der Gesamtwert der Erzeugnisse bei Kleinsendungen 500 EUR
+und bei den im persönlichen Gepäck von Reisenden enthaltenen Waren 1200 EUR
 nicht überschreiten.
-Art. 27
+Art. 28
 
 Belege
 
-Bei den in Artikel 17 Absatz 3 und in Artikel 21 Absatz 3 genannten Unterlagen
-zum Nachweis dafür, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung
-EUR.1 oder eine Erklärung auf der Rechnung vorliegt, tatsächlich als Ursprungserzeugnisse der Gemeinschaft, der Schweiz oder eines der in den Artikeln 3 und 4
-genannten anderen Länder angesehen werden können und die übrigen Voraussetzungen dieses Protokolls erfüllt sind, kann es sich unter anderem um folgende Unterlagen handeln:
+Die in Artikel 17 Absatz 3 und Artikel 22 Absatz 5 genannten Unterlagen zum
+Nachweis dafür, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1
+oder EUR-MED oder eine Erklärung auf der Rechnung oder eine Erklärung auf der
+Rechnung EUR-MED vorliegt, tatsächlich als Ursprungserzeugnisse der Gemeinschaft, der Schweiz oder eines der in den Artikeln 3 und 4 genannten anderen Länder angesehen werden können und die übrigen Voraussetzungen dieses Protokolls
+erfüllt sind, können unter anderem folgende Unterlagen sein:
 
-18
+24
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Protokoll Nr. 3
-
 a)
 
-unmittelbarer Nachweis der vom Ausführer oder Lieferanten angewandten
-Verfahren zur Herstellung der betreffenden Waren, z. B. aufgrund seiner geprüften Bücher oder seiner internen Buchführung;
+der unmittelbare Nachweis der vom Ausführer oder Lieferanten angewandten Verfahren zur Herstellung der betreffenden Waren, z. B. aufgrund seiner
+geprüften Bücher oder seiner internen Buchführung;
 
 b)
 
 Belege über die Ursprungseigenschaft der bei der Herstellung verwendeten
 Vormaterialien, sofern diese Belege in der Gemeinschaft oder in der
-Schweiz ausgestellt oder ausgefertigt worden sind, wo sie nach den dort geltenden Rechtsvorschriften verwendet werden;
+Schweiz ausgestellt oder ausgefertigt worden sind, wo sie nach den nationalen Rechtsvorschriften verwendet werden;
 
 c)
 
 Belege über die in der Gemeinschaft oder in der Schweiz an den betreffenden Vormaterialien vorgenommenen Be- oder Verarbeitungen, sofern diese
 Belege in der Gemeinschaft oder in der Schweiz ausgestellt oder ausgefertigt
-worden sind, wo sie nach den dort geltenden Rechtsvorschriften verwendet
-werden;
+worden sind, wo sie nach den nationalen Rechtsvorschriften verwendet werden;
 
 d)
 
-Warenverkehrsbescheinigungen EUR.1 oder Erklärungen auf der Rechnung
-zum Nachweis für die Ursprungseigenschaft der bei der Herstellung verwendeten Vormaterialien, sofern diese Belege in der Gemeinschaft oder in
-der Schweiz nach Massgabe dieses Protokolls oder in einem der in den Artikeln 3 und 4 genannten anderen Länder aufgrund von Ursprungsregeln ausgestellt oder ausgefertigt worden sind, die mit den Regeln dieses Protokolls
+Warenverkehrsbescheinigungen EUR.1 oder EUR-MED oder Erklärungen
+auf der Rechnung oder Erklärungen auf der Rechnung EUR-MED zum
+Nachweis für die Ursprungseigenschaft der bei der Herstellung verwendeten
+Vormaterialien, sofern diese Belege in der Gemeinschaft oder in der
+Schweiz nach Massgabe dieses Protokolls oder in einem der in den Artikeln 3 und 4 genannten anderen Länder aufgrund von Ursprungsregeln ausgestellt bzw. ausgefertigt worden sind, die mit den Regeln dieses Protokolls
 übereinstimmen;
 
 e)
 
-geeignete Belege über die nach Artikel 12 ausserhalb der Gebiete der Gemeinschaft und der Schweiz vorgenommenen Be- oder Verarbeitungen zum
-Nachweis dafür, dass die Voraussetzungen des genannten Artikels erfüllt
-sind.
+geeignete Belege über die nach Artikel 12 ausserhalb der Gemeinschaft oder
+der Schweiz vorgenommenen Be- oder Verarbeitungen zum Nachweis dafür,
+dass die Voraussetzungen des genannten Artikels erfüllt sind.
 
-Art. 28
+Art. 29
 
-Aufbewahrung von Ursprungsnachweisen und Belegen
+Aufbewahrung der Ursprungsnachweise und Belege
 
 (1) Ein Ausführer, der die Ausstellung einer Warenverkehrsbescheinigung EUR.1
-beantragt, hat die in Artikel 17 Absatz 3 genannten Unterlagen mindestens drei Jahre
-lang aufzubewahren.
-(2) Ein Ausführer, der eine Erklärung auf der Rechnung ausfertigt, hat eine Kopie
-dieser Erklärung auf der Rechnung sowie die in Artikel 21 Absatz 3 genannten
-Unterlagen mindestens drei Jahre lang aufzubewahren.
-(3) Die Zollbehörden des Ausfuhrlandes, die eine Warenverkehrsbescheinigung
-EUR.1 ausstellen, haben das in Artikel 17 Absatz 2 genannte Antragsformblatt
+oder EUR-MED beantragt, hat die in Artikel 17 Absatz 3 genannten Unterlagen
 mindestens drei Jahre lang aufzubewahren.
-(4) Die Zollbehörden des Einfuhrlandes haben die ihnen vorgelegten Warenverkehrsbescheinigungen EUR.1 und Erklärungen auf der Rechnung mindestens drei
-Jahre lang aufzubewahren.
-Art. 29
+(2) Ein Ausführer, der eine Erklärung auf der Rechnung oder eine Erklärung auf der
+Rechnung EUR-MED ausfertigt, hat eine Kopie dieser Erklärung sowie die in Artikel 22 Absatz 5 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+(3) Die Zollbehörden des Ausfuhrlandes, die eine Warenverkehrsbescheinigung
+EUR.1 oder EUR-MED ausstellen, haben das in Artikel 17 Absatz 2 genannte
+Antragsformblatt mindestens drei Jahre lang aufzubewahren.
+(4) Die Zollbehörden des Einfuhrlandes haben die ihnen vorgelegten Warenverkehrsbescheinigungen EUR.1 und EUR-MED und Erklärungen auf der Rechnung
+und Erklärungen auf der Rechnung EUR-MED mindestens drei Jahre lang aufzubewahren.
+
+25
+
+0.632.401.3
+Art. 30
+
+Zolltarife
 
 Abweichungen und Formfehler
 
 (1) Bei geringfügigen Abweichungen zwischen den Angaben in den Ursprungsnachweisen und den Angaben in den Unterlagen, die der Zollstelle zur Erfüllung der
-Einfuhrförmlichkeiten für die Erzeugnisse vorgelegt werden, ist der Ursprungs-
-
-19
-
-0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-nachweis nicht allein dadurch ungültig, sofern einwandfrei nachgewiesen wird, dass
+Einfuhrförmlichkeiten für die Erzeugnisse vorgelegt werden, ist der Ursprungsnachweis nicht allein dadurch ungültig, sofern einwandfrei nachgewiesen wird, dass
 sich das Papier auf die gestellten Erzeugnisse bezieht.
 (2) Eindeutige Formfehler wie Tippfehler in einem Ursprungsnachweis dürfen nicht
 zur Ablehnung dieses Nachweises führen, wenn diese Fehler keinen Zweifel an der
 Richtigkeit der Angaben in dem Papier entstehen lassen.
-Art. 30
+Art. 31
 
 In Euro ausgedrückte Beträge
 
-(1) Für die Zwecke des Artikels 21 Absatz 1 Buchstabe b und des Artikels 26
-Absatz 3 in den Fällen, in denen die Erzeugnisse in einer anderen Währung als Euro
-in Rechnung gestellt werden, werden die Beträge in den Landeswährungen der
+(1) Für die Zwecke des Artikels 22 Absatz 1 Buchstabe b und des Artikels 27
+Absatz 3 werden in den Fällen, in denen die Erzeugnisse in einer anderen Währung
+als Euro in Rechnung gestellt werden, die Beträge in den Landeswährungen der
 Mitgliedstaaten der Gemeinschaft, der Schweiz und der in den Artikeln 3 und 4
 genannten anderen Länder, die den in Euro ausgedrückten Beträgen entsprechen,
 von den betreffenden Ländern jährlich festgelegt.
-(2) Für die Begünstigungen des Artikels 21 Absatz 1 Buchstabe b und des Artikels 26 Absatz 3 ist der von dem betreffenden Land festgelegte Betrag in der Währung massgebend, in der die Rechnung ausgestellt ist.
+(2) Für die Begünstigungen des Artikels 22 Absatz 1 Buchstabe b und des Artikels 27 Absatz 3 ist der von dem betreffenden Land festgelegte Betrag in der Währung massgebend, in der die Rechnung ausgestellt ist.
 (3) Für die Umrechnung der in Euro ausgedrückten Beträge in die Landeswährungen gilt der Euro-Kurs der jeweiligen Landeswährung am ersten Arbeitstag des
-Monats Oktober. Die Beträge sind der Kommission der Europäischen Gemeinschaften bis zum 15. Oktober mitzuteilen; sie gelten ab 1. Januar des folgenden Jahres.
-Die Kommission der Europäischen Gemeinschaften teilt die Beträge den betreffenden Ländern mit.
-(4) Ein Land kann den Betrag, der sich aus der Umrechnung eines in Euro ausgedrückten Betrages in seine Landeswährung ergibt, nach oben oder nach unten abrunden. Der abgerundete Betrag darf um höchstens 5 % vom Ergebnis der Umrechnung abweichen. Ein Land kann den Betrag in seiner Landeswährung, der dem in
-Euro ausgedrückten Betrag entspricht, unverändert beibehalten, sofern sich durch
-die Umrechnung dieses Betrages zum Zeitpunkt der in Absatz 3 vorgesehenen
+Monats Oktober eines jeden Jahres. Die Beträge sind der Kommission der Europäischen Gemeinschaften bis zum 15. Oktober mitzuteilen; sie gelten ab 1. Januar des
+folgenden Jahres. Die Kommission der Europäischen Gemeinschaften teilt die
+Beträge den betreffenden Ländern mit.
+(4) Ein Land kann den Betrag, der sich aus der Umrechnung eines in Euro ausgedrückten Betrages in seine Landeswährung ergibt, nach oben oder nach unten abrunden. Der abgerundete Betrag darf um höchstens 5 Prozent vom Ergebnis der
+Umrechnung abweichen. Ein Land kann den Betrag in seiner Landeswährung, der
+dem in Euro ausgedrückten Betrag entspricht, unverändert beibehalten, sofern sich
+durch die Umrechnung dieses Betrages zum Zeitpunkt der in Absatz 3 vorgesehenen
 jährlichen Anpassung der Gegenwert in Landeswährung vor dem Abrunden um
-weniger als 15 % erhöht. Der Gegenwert in Landeswährung kann unverändert
-beibehalten werden, sofern die Umrechnung zu einer Verringerung dieses Gegenwertes führen würde.
+weniger als 15 Prozent erhöht. Der Gegenwert in Landeswährung kann unverändert
+beibehalten werden, sofern die Umrechnung zu einer Verringerung dieses Gegenwerts führen würde.
 (5) Die in Euro ausgedrückten Beträge werden auf Antrag der Gemeinschaft oder
 der Schweiz vom Gemischten Ausschuss überprüft. Bei dieser Überprüfung prüft
 der Gemischte Ausschuss, ob es erstrebenswert ist, die Auswirkungen dieser Beschränkungen in realen Werten zu erhalten. Zu diesem Zweck kann er beschliessen,
 die in Euro ausgedrückten Beträge zu ändern.
 
-20
+26
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Protokoll Nr. 3
-
 Titel VI
 Methoden der Zusammenarbeit der Verwaltungen
-Art. 31
+Art. 32
 
 Gegenseitige Amtshilfe
 
-(1) Die Zollbehörden der Mitgliedstaaten der Gemeinschaft und der Schweiz übermitteln einander über die Kommission der Europäischen Gemeinschaften die Musterabdrücke der Stempel, die ihre Zollstellen bei der Ausstellung der Warenverkehrsbescheinigungen EUR.1 verwenden, und teilen einander die Anschriften der
-Zollbehörden mit, die für die Prüfung dieser Bescheinigungen und der Erklärungen
-auf der Rechnung zuständig sind.
+(1) Die Zollbehörden der Mitgliedstaaten der Gemeinschaft und der Schweiz übermitteln einander über die Kommission der Europäischen Gemeinschaften die Musterabdrücke der Stempel, die ihre Zollstellen bei der Ausstellung der Warenverkehrsbescheinigungen EUR.1 und EUR-MED verwenden, und teilen einander die
+Anschriften der Zollbehörden mit, die für die Prüfung dieser Bescheinigungen, der
+Erklärungen auf der Rechnung und der Erklärungen auf der Rechnung EUR-MED
+zuständig sind.
 (2) Um die ordnungsgemässe Anwendung dieses Protokolls zu gewährleisten,
 leisten die Gemeinschaft und die Schweiz einander über ihre Zollverwaltungen
 Amtshilfe bei der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1
-und der Erklärungen auf der Rechnung sowie der Richtigkeit der Angaben in diesen
-Nachweisen.
-Art. 32
+und EUR-MED, der Erklärungen auf der Rechnung und der Erklärungen auf der
+Rechnung EUR-MED sowie der Richtigkeit der Angaben in diesen Nachweisen.
+Art. 33
 
 Prüfung der Ursprungsnachweise
 
@@ -1187,55 +1534,54 @@ oder immer dann, wenn die Zollbehörden des Einfuhrlandes begründete Zweifel an
 der Echtheit der Papiere, der Ursprungseigenschaft der betreffenden Erzeugnisse
 oder der Erfüllung der übrigen Voraussetzungen dieses Protokolls haben.
 (2) Für die Zwecke des Absatzes 1 senden die Zollbehörden des Einfuhrlandes die
-Warenverkehrsbescheinigung EUR.1 und die Rechnung, wenn sie vorgelegt worden
-ist, die Erklärung auf der Rechnung oder eine Kopie dieser Papiere an die Zollbehörden des Ausfuhrlandes zurück, gegebenenfalls unter Angabe der Gründe, die
-eine Untersuchung rechtfertigen. Zur Begründung des Ersuchens um nachträgliche
-Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände
-mit, die auf die Unrichtigkeit der Angaben in dem Ursprungsnachweis schliessen
-lassen.
+Warenverkehrsbescheinigung EUR.1 oder EUR-MED und die Rechnung, wenn sie
+vorgelegt worden ist, die Erklärung auf der Rechnung oder die Erklärung auf der
+Rechnung EUR-MED oder eine Kopie dieser Papiere an die Zollbehörden des
+Ausfuhrlandes zurück, gegebenenfalls unter Angabe der Gründe für das Ersuchen
+um Prüfung. Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln
+sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der Angaben in dem Ursprungsnachweis schliessen lassen.
 (3) Die Prüfung wird von den Zollbehörden des Ausfuhrlandes durchgeführt. Sie
 sind befugt, zu diesem Zweck die Vorlage von Beweismitteln zu verlangen und jede
 Art von Überprüfung der Buchführung des Ausführers oder sonstige von ihnen für
 zweckdienlich erachtete Kontrolle durchzuführen.
 (4) Beschliessen die Zollbehörden des Einfuhrlandes, bis zum Eingang des Ergebnisses der Nachprüfung die Präferenzbehandlung für die betreffenden Erzeugnisse
 nicht zu gewähren, so bieten sie dem Einführer an, die Erzeugnisse vorbehaltlich der
-für notwendig erachteten Sicherungsmassnahmen freigeben.
+für notwendig erachteten Sicherungsmassnahmen freizugeben.
 (5) Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht
 haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich
 eindeutig feststellen lassen, ob die Papiere echt sind und ob die Erzeugnisse als
-Ursprungserzeugnisse der Gemeinschaft, der Schweiz oder eines der in den Artikeln 3 und 4 genannten anderen Länder angesehen werden können und die übrigen
-Voraussetzungen dieses Protokolls erfüllt sind.
-
-21
+Ursprungserzeugnisse der Gemeinschaft, der Schweiz oder eines der in den Arti27
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
+keln 3 und 4 genannten anderen Länder angesehen werden können und die übrigen
+Voraussetzungen dieses Protokolls erfüllt sind.
 (6) Ist im Falle begründeter Zweifel zehn Monate nach dem Tag des Ersuchens um
 nachträgliche Prüfung noch keine Antwort eingegangen oder enthält die Antwort
 keine ausreichenden Angaben, um über die Echtheit des betreffenden Papiers oder
 den tatsächlichen Ursprung der Erzeugnisse entscheiden zu können, so lehnen die
 ersuchenden Zollbehörden die Gewährung der Präferenzbehandlung ab, es sei denn,
 dass aussergewöhnliche Umstände vorliegen.
-Art. 33
+Art. 34
 
 Streitbeilegung
 
-Streitigkeiten im Zusammenhang mit dem Prüfungsverfahren des Artikels 32, die
+Streitigkeiten im Zusammenhang mit dem Prüfungsverfahren des Artikels 33, die
 zwischen den Zollbehörden, die um eine Prüfung ersucht haben, und den für diese
 Prüfung zuständigen Zollbehörden entstehen, oder Fragen zur Auslegung dieses
 Protokolls sind dem Gemischten Ausschuss vorzulegen.
 Streitigkeiten zwischen dem Einführer und den Zollbehörden des Einfuhrlandes sind
-stets nach dem Recht des betreffenden Landes beizulegen.
-Art. 34
+stets nach dem Recht des Einfuhrlandes beizulegen.
+Art. 35
 
 Sanktionen
 
-Sanktionen werden gegen denjenigen angewendet, der ein Schriftstück mit sachlich
+Sanktionen werden gegen jede Person angewandt, die ein Schriftstück mit sachlich
 falschen Angaben anfertigt oder anfertigen lässt, um die Präferenzbehandlung für
 ein Erzeugnis zu erlangen.
-Art. 35
+Art. 36
 
 Freizonen
 
@@ -1247,48 +1593,51 @@ unterzogen werden.
 Ursprungserzeugnisse der Gemeinschaft oder der Schweiz mit Ursprungsnachweis
 in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen
 werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1
-aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Protokolls
-entspricht.
+oder EUR-MED aus, wenn die Behandlung oder Bearbeitung den Bestimmungen
+dieses Protokolls entspricht.
 
 Titel VII
 Ceuta und Melilla
-Art. 36
+Art. 37
 
 Anwendung des Protokolls
 
 (1) Der Begriff «Gemeinschaft» im Sinne des Artikels 2 umfasst nicht Ceuta und
 Melilla.
-(2) Erzeugnisse mit Ursprung in der Schweiz erhalten bei der Einfuhr nach Ceuta
-und Melilla in jeder Hinsicht die gleiche Zollbehandlung wie diejenige, die nach
-Massgabe des Protokolls Nr. 2 zur Akte über den Beitritt des Königreichs Spanien
-22
+
+28
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Protokoll Nr. 3
-
+(2) Erzeugnisse mit Ursprung in der Schweiz erhalten bei der Einfuhr nach Ceuta
+und Melilla in jeder Hinsicht die gleiche Zollbehandlung wie diejenige, die nach
+Massgabe des Protokolls Nr. 2 zur Akte über den Beitritt des Königreichs Spanien
 und der Portugiesischen Republik zu den Europäischen Gemeinschaften für Erzeugnisse mit Ursprung im Zollgebiet der Gemeinschaft gewährt wird. Die Schweiz
 gewährt bei der Einfuhr von unter das Abkommen fallenden Erzeugnissen mit
 Ursprung in Ceuta und Melilla die gleiche Zollbehandlung wie diejenige, die für aus
 der Gemeinschaft eingeführte Ursprungserzeugnisse der Gemeinschaft gewährt
 wird.
 (3) Für die Zwecke der Anwendung des Absatzes 2 auf Ursprungserzeugnisse
-Ceutas und Melillas gilt dieses Protokoll vorbehaltlich der besonderen Bestimmungen des Artikels 37 sinngemäss.
-Art. 37
+Ceutas und Melillas gilt dieses Protokoll vorbehaltlich der besonderen Bestimmungen des Artikels 38 sinngemäss.
+Art. 38
 
 Besondere Bestimmungen
 
 (1) Vorausgesetzt, dass sie nach Artikel 13 unmittelbar befördert worden sind,
-gelten
+gelten:
 1.
 
 als Ursprungserzeugnisse Ceutas und Melillas:
 a) Erzeugnisse, die in Ceuta und Melilla vollständig gewonnen oder hergestellt worden sind;
 b) Erzeugnisse, die in Ceuta und Melilla unter Verwendung von anderen
 als den unter Buchstabe a genannten Erzeugnissen hergestellt worden
-sind, vorausgesetzt,
+sind, vorausgesetzt:
 i) dass diese Erzeugnisse im Sinne des Artikels 6 in ausreichendem
-Masse be- oder verarbeitet worden sind
+Masse be- oder verarbeitet worden sind,
 oder
 ii) dass diese Erzeugnisse Ursprungserzeugnisse der Schweiz oder
 der Gemeinschaft sind, sofern sie Be- oder Verarbeitungen unterzogen worden sind, die über die in Artikel 7 genannte Behandlung
@@ -1301,43 +1650,61 @@ a) Erzeugnisse, die in der Schweiz vollständig gewonnen oder hergestellt
 worden sind;
 b) Erzeugnisse, die in der Schweiz unter Verwendung von anderen als den
 unter Buchstabe a genannten Erzeugnissen hergestellt worden sind,
-vorausgesetzt,
+vorausgesetzt:
 i) dass diese Erzeugnisse im Sinne des Artikels 6 in ausreichendem
-Masse be- oder verarbeitet worden sind
+Masse be- oder verarbeitet worden sind,
 oder
 ii) dass diese Erzeugnisse Ursprungserzeugnisse Ceutas und Melillas
 oder der Gemeinschaft sind, sofern sie Be- oder Verarbeitungen
 unterzogen worden sind, die über die in Artikel 7 genannte Behandlung hinausgehen.
 
-(2) Ceuta und Melilla gelten als ein Gebiet.
-(3) Der Ausführer oder sein bevollmächtigter Vertreter ist verpflichtet, in Feld 2 der
-Warenverkehrsbescheinigung EUR.1 oder in der Erklärung auf der Rechnung die
-Vermerke «Schweiz» und «Ceuta und Melilla» einzutragen. Bei Ursprungserzeug-
-
-23
+29
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
-nissen Ceutas und Melillas ist ferner die Ursprungseigenschaft in Feld 4 der Warenverkehrsbescheinigung EUR.1 oder in der Erklärung auf der Rechnung einzutragen.
+(2) Ceuta und Melilla gelten als ein Gebiet.
+(3) Der Ausführer oder sein bevollmächtigter Vertreter ist verpflichtet, in Feld 2 der
+Warenverkehrsbescheinigung EUR.1 oder EUR-MED oder in der Erklärung auf der
+Rechnung oder der Erklärung auf der Rechnung EUR-MED die Vermerke
+«Schweiz» und «Ceuta und Melilla» einzutragen. Bei Ursprungserzeugnissen Ceutas
+und Melillas ist ferner die Ursprungseigenschaft in Feld 4 der Warenverkehrsbescheinigung EUR.1 oder EUR-MED oder in der Erklärung auf der Rechnung oder
+der Erklärung auf der Rechnung EUR-MED einzutragen.
 (4) Die spanischen Zollbehörden gewährleisten die Anwendung dieses Protokolls in
 Ceuta und Melilla.
 
 Titel VIII
 Schlussbestimmungen
-Art. 38
+Art. 39
 
 Änderung des Protokolls
 
 Der Gemischte Ausschuss kann beschliessen, die Bestimmungen dieses Protokolls
 zu ändern.
+Art. 40
 
-24
+Übergangsbestimmung für Durchgangs- und Lagerwaren
 
-Protokoll Nr. 3
+Waren, die die Voraussetzungen dieses Protokolls erfüllen und die sich bei Inkrafttreten dieses Protokolls im Durchgangsverkehr oder in der Gemeinschaft oder in der
+Schweiz in vorübergehender Verwahrung, in einem Zolllager oder in einer Freizone
+befinden, können die Begünstigungen des Abkommens erhalten, sofern den Zollbehörden des Einfuhrlandes innerhalb von vier Monaten nach diesem Zeitpunkt eine
+von den Zollbehörden des Ausfuhrlandes nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder EUR-MED sowie Unterlagen zum Nachweis der unmittelbaren Beförderung nach Artikel 13 vorgelegt werden.
+
+30
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
+
+31
+
+0.632.401.3
+
+Zolltarife
+
 Anhang I
 
 Einleitende Bemerkungen zur Liste in Anhang II
@@ -1350,7 +1717,7 @@ Bemerkung 2
 
 Die ersten beiden Spalten in dieser Liste beschreiben die hergestellten Erzeugnisse. In der ersten Spalte steht die Position oder das Kapitel nach dem
 Harmonisierten System, in der zweiten Spalte die Warenbezeichnung, die im
-Harmonisierten System für diese Position oder dieses Kapital verwendet
+Harmonisierten System für diese Position oder dieses Kapitel verwendet
 wird. Für jede Eintragung in den ersten beiden Spalten ist in Spalte 3 oder 4
 eine Regel vorgesehen. Steht vor der Eintragung in der ersten Spalte ein
 «ex», so bedeutet dies, dass die Regel in Spalte 3 oder 4 nur für jenen Teil
@@ -1359,8 +1726,8 @@ der Position oder des Kapitels gilt, der in Spalte 2 genannt ist.
 2.2
 
 In Spalte 1 sind in bestimmten Fällen mehrere Positionen zusammengefasst
-oder Kapitel angeführt; dementsprechend ist die zugehörige Warenbezeichnung in Spalte 2 in allgemeiner Form enthalten. Die entsprechende Regeln
-in Spalte 3 oder 4 bezieht sich dann auf alle Waren, die nach dem Harmonisierten System in die Positionen des Kapitels oder in jede der Positionen
+oder Kapitel angeführt; dementsprechend ist die zugehörige Warenbezeichnung in Spalte 2 in allgemeiner Form enthalten. Die entsprechenden Regeln
+in Spalte 3 oder 4 beziehen sich dann auf alle Waren, die nach dem Harmonisierten System in die Positionen des Kapitels oder in jede der Positionen
 einzureihen sind, die in Spalte 1 zusammengefasst sind.
 
 2.3
@@ -1377,73 +1744,72 @@ zwischen der Regel in Spalte 3 und der Regel in Spalte 4 wählen. Ist in Spalte 
 Bemerkung 3
 3.1
 
+32
+
 Die Vorschriften des Artikels 6 des Protokolls für Erzeugnisse, die die
 Ursprungseigenschaft erworben haben und zur Herstellung anderer Erzeugnisse verwendet werden, gelten ohne Rücksicht darauf, ob die Ursprungseigenschaft in dem Unternehmen erworben wurde, in dem diese Erzeugnisse
-verwendet werden oder in einem anderen Unternehmen in der Gemeinschaft
-oder in Schweiz.
+verwendet werden, oder in einem anderen Unternehmen im Land der Vertragsparteien.
 
-25
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
 Beispiel:
-Ein Motor der Nr. 8407, für den die Regel in dieser Liste vorsieht, dass der
-Wert der verwendbaren Vormaterialien ohne Ursprungseigenschaft 40 % des
-Ab-Werk-Preises nicht übersteigen darf, wird aus vorgeschmiedetem, legiertem Stahl der Nr. ex 7224 hergestellt.
-Wenn dieser vorgeschmiedete Stahl im begünstigten Land oder in der
-Schweiz aus einem Ingot ohne Ursprungseigenschaft geschmiedet wurde,
-hat er bereits die Ursprungseigenschaft durch die Regel der Nr. ex 7224 dieser Liste erworben. Bei der Berechnung der Wertanteile für den Motor kann
-der geschmiedete Stahl daher als Ursprungserzeugnis angerechnet werden,
-ohne Rücksicht darauf, ob er im gleichen oder in einem anderen Unternehmen hergestellt wurde. Der Wert des Ingots ohne Ursprungseigenschaft wird
-daher nicht zu den bei der Herstellung des Motors verwendeten Vormaterialien ohne Ursprungseigenschaft gerechnet.
+Ein Motor der Position 8407, für den die Regel in dieser Liste vorsieht, dass
+der Wert der verwendbaren Vormaterialien ohne Ursprungseigenschaft
+40 Prozent des Ab-Werk-Preises nicht übersteigen darf, wird aus vorgeschmiedetem, legiertem Stahl der Position ex7224 hergestellt.
+Wenn dieser vorgeschmiedete Stahl in der Gemeinschaft aus einem Ingot
+ohne Ursprungseigenschaft geschmiedet wurde, hat er bereits die Ursprungseigenschaft durch die Regel der Position ex7224 dieser Liste erworben. Bei
+der Berechnung der Wertanteile für den Motor kann der geschmiedete Stahl
+daher als Ursprungserzeugnis angerechnet werden, ohne Rücksicht darauf,
+ob er in demselben Unternehmen oder in einem anderen Unternehmen in der
+Gemeinschaft hergestellt wurde. Der Wert des Ingots ohne Ursprungseigenschaft wird daher nicht zu den bei der Herstellung des Motors verwendeten
+Vormaterialien gerechnet.
 3.2
 
 Die Regel in dieser Liste legt das Mindestausmass der erforderlichen Beoder Verarbeitungen fest, ein darüber hinausgehender Herstellungsvorgang
 verleiht gleichfalls die Ursprungseigenschaft; umgekehrt verleiht ein weniger weit gehender Herstellungsvorgang nicht die Ursprungseigenschaft.
-Wenn aber eine Regel vorsieht, dass Vormaterial ohne Ursprungseigenschaft
-einer bestimmten Verarbeitungsstufe verwendet werden kann, ist auch die
-Verwendung von Vormaterial dieser Art auf einer niedrigeren Verarbeitungsstufe zulässig, nicht aber die Verwendung von solchem Vormaterial
+Wenn daher eine Regel vorsieht, dass Vormaterial ohne Ursprungseigenschaft einer bestimmten Verarbeitungsstufe verwendet werden kann, ist auch
+die Verwendung von Vormaterial dieser Art auf einer niedrigeren Verarbeitungsstufe zulässig, nicht aber die Verwendung von solchem Vormaterial
 auf einer höheren Verarbeitungsstufe.
 
 3.3
 
 Wenn eine Regel besagt, dass «Vormaterialien jeder Position» verwendet
-werden können, können unbeschadet der Bemerkung 3.2 Vormaterialien jeder Position (auch die der hergestellten Ware) verwendet werden, wenn die
-besonderen Beschränkungen beachtet werden, die die Regel gegebenenfalls
-enthält.
+werden können, können unbeschadet der Regel 3.2 Vormaterialien jeder Position (auch die der hergestellten Ware) verwendet werden, wenn die besonderen Beschränkungen beachtet werden, die die Regel gegebenenfalls enthält.
 Jedoch bedeutet der Ausdruck «Herstellen aus Vormaterialien jeder Position,
-einschliesslich aus anderen Vormaterialien der Position…» oder «Herstellen
-aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien derselben Position wie der hergestellten Ware», dass Vormaterialien jeder Position verwendet werden können, mit Ausnahme derjenigen, die die
-selbe Warenbeschreibung haben als die, die sich aus Spalte 2 ergibt.
+einschliesslich aus anderen Vormaterialien der Position …» oder «Herstellen
+aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien derselben Position wie der hergestellten Ware», dass Vormaterialien jeder Position verwendet werden können, mit Ausnahme derjenigen, die dieselbe Warenbeschreibung haben wie die, die sich aus Spalte 2 ergibt.
 
 3.4
-
-26
 
 Wenn eine Regel in dieser Liste vorsieht, dass ein Erzeugnis aus mehr als
 einem Vormaterial hergestellt werden kann, bedeutet dies, dass eines oder
 mehrere dieser Vormaterialien verwendet werden können; es müssen aber
 nicht alle verwendet werden.
 
-Protokoll Nr. 3
+33
 
 0.632.401.3
 
+Zolltarife
+
 Beispiel:
-Die Regel für Gewebe der Nrn. 5208–5212 sieht vor, dass natürliche Fasern
-verwendet werden können, dass aber chemische Vormaterialien – neben anderen – ebenfalls verwendet werden können. Das bedeutet nicht, dass beide
-verwendet werden müssen; man kann sowohl die einen als auch die anderen
-oder beide verwenden.
+Die Regel für Gewebe der Positionen 5208–5212 sieht vor, dass natürliche
+Fasern verwendet werden können, dass aber chemische Vormaterialien –
+neben anderen – ebenfalls verwendet werden können. Das bedeutet nicht,
+dass beide verwendet werden müssen; man kann sowohl die einen als auch
+die anderen oder beide verwenden.
 3.5
 
 Wenn eine Regel in dieser Liste vorsieht, dass ein Erzeugnis aus einem
-bestimmten Vormaterial hergestellt werden muss, so schliesst diese Bedingung selbstverständlich die Verwendung anderer Vormaterialien nicht aus,
-die ihrer Natur nach nicht unter diese Regel fallen können (bezüglich Textilien siehe auch Bemerkung 6.2).
+bestimmten Vormaterial hergestellt werden muss, so schliesst diese Bedingung die Verwendung anderer Vormaterialien nicht aus, die ihrer Natur nach
+nicht unter diese Regel fallen können (bezüglich Textilien siehe auch Bemerkung 6.2).
 Beispiel:
-Die Regel für zubereitete Lebensmittel der Nr. 1904 schliesst die Verwendung von Getreide und seinen Folgeprodukten ausdrücklich aus, verhindert
-jedoch nicht die Verwendung von Salzen, Chemikalien und anderen Zusätzen, die nicht aus Getreide hergestellt werden.
+Die Regel für zubereitete Lebensmittel der Position 1904, die die Verwendung von Getreide und seinen Folgeprodukten ausdrücklich ausschliesst,
+verhindert nicht die Verwendung von Salzen, Chemikalien und anderen Zusätzen, die nicht aus Getreide hergestellt werden.
 Dies gilt jedoch nicht für Erzeugnisse, die zwar nicht aus einem bestimmten
 in der Liste aufgeführten Vormaterial hergestellt werden können, wohl aber
 aus einem gleichartigen Vormaterial auf einer niedrigeren Verarbeitungsstufe.
@@ -1451,36 +1817,35 @@ Beispiel:
 Bei einem aus Vliesstoff hergestellten Kleidungsstück des ex Kapitels 62 ist
 die Verwendung nur von Garnen ohne Ursprungseigenschaft zulässig; obwohl Vliesstoffe normalerweise nicht aus Garnen hergestellt werden können,
 darf man jedoch nicht von Vliesstoffen ausgehen. In solchen Fällen müsste
-das zulässige Vormaterial normalerweise eine Stufe vor dem Garn liegen,
-d.h. auf der Stufe der Fasern.
+das zulässige Vormaterial normalerweise eine Stufe vor dem Garn liegen, d.
+h. auf der Stufe der Fasern.
 
 3.6
 
-Sind in einer Regel in dieser Liste als Höchstwert für die zulässigen Vormaterialien ohne Ursprungseigenschaft zwei Prozentsätze vorgesehen, so
+Sind in einer Regel in dieser Liste als Höchstwert für die zulässigen Vormaterialien ohne Ursprungseigenschaft zwei Vomhundertsätze vorgesehen, so
 dürfen diese nicht zusammengezählt werden. Der Gesamtwert aller Vormaterialien ohne Ursprungseigenschaft darf den höchsten der vorgesehenen
-Prozentsätze niemals überschreiten. Darüber hinaus dürfen die einzelnen
-Prozentsätze bezüglich der jeweiligen Vormaterialien, für die sie vorgesehen
-sind, nicht überschritten werden.
+Vomhundertsätze niemals überschreiten. Darüber hinaus dürfen die einzelnen Vomhundertsätze bezüglich der jeweiligen Vormaterialien, für die sie
+vorgesehen sind, nicht überschritten werden.
 
 Bemerkung 4
 4.1
 
+34
+
 Der in dieser Liste verwendete Begriff «natürliche Fasern» bezieht sich auf
-alle Fasern, die nicht künstlich oder synthetisch sind; er ist auf die Verarbeitungsstufen vor dem Spinnen beschränkt und schliesst auch Abfälle ein. Soweit nichts Gegenteiliges bestimmt ist, umfasst er daher auch Fasern, die gekrempelt, gekämmt oder auf andere Weise bearbeitet, aber noch nicht
+alle Fasern, die nicht künstlich oder synthetisch sind; er ist auf die Verarbeitungsstufen vor dem Spinnen beschränkt und schliesst auch Abfälle ein; soweit nichts Gegenteiliges bestimmt ist, umfasst er daher auch Fasern, die gekrempelt, gekämmt oder auf andere Weise bearbeitet, aber noch nicht
 gesponnen sind.
 
-27
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
 4.2
 
-Der Begriff «natürliche Fasern» umfasst Rosshaar der Nr. 0503, Seide der
-Nrn. 5002 und 5003, Wolle, feine und grobe Tierhaare der Nrn. 5101–5105,
-Baumwolle der Nrn. 5201–5203 und andere pflanzliche Spinnstoffe der
-Nrn. 5301–5305.
+Der Begriff «natürliche Fasern» umfasst Rosshaar der Position 0503, Seide
+der Positionen 5002 und 5003, Wolle, feine und grobe Tierhaare der Positionen 5101–5105, Baumwolle der Positionen 5201–5203 und andere pflanzliche Spinnstoffe der Positionen 5301–5305.
 
 4.3
 
@@ -1491,7 +1856,7 @@ Kapitel 50–63 einzureihenden Vormaterialien, die für die Herstellung künstli
 4.4
 
 Der in dieser Liste verwendete Begriff «synthetische oder künstliche Spinnfasern» bezieht sich auf synthetische oder künstliche Spinnfasern oder auf
-Abfälle der Nrn. 5501–5507.
+Abfälle der Positionen 5501–5507.
 
 Bemerkung 5
 5.1
@@ -1499,13 +1864,13 @@ Bemerkung 5
 Wird bei einem Erzeugnis in dieser Liste auf diese Bemerkung verwiesen, so
 werden die in Spalte 3 der Liste vorgesehenen Bedingungen auf alle bei der
 Herstellung dieses Erzeugnisses verwendeten textilen Grundmaterialien
-nicht angewendet, die zusammengenommen 10 % oder weniger des Gesamtgewichts aller verwendeten textilen Grundmaterialien ausmachen (siehe
-auch die Bemerkungen 5.3 und 5.4).
+nicht angewendet, die zusammengenommen 10 Prozent oder weniger des
+Gesamtgewichts aller verwendeten textilen Grundmaterialien ausmachen
+(siehe auch die Bemerkungen 5.3 und 5.4).
 
 5.2
 
-Diese Toleranz kann jedoch nur auf Mischerzeugnisse angewendet werden,
-die aus zwei oder mehr textilen Grundmaterialien hergestellt sind.
+Die in der Bemerkung 5.1 genannte Toleranz kann jedoch nur auf Mischerzeugnisse angewendet werden, die aus zwei oder mehr textilen Grundmaterialien hergestellt sind.
 Textile Grundmaterialien sind:
 – Seide,
 – Wolle,
@@ -1523,29 +1888,31 @@ Textile Grundmaterialien sind:
 – künstliche Filamente,
 – elektrische Leitfilamente,
 – synthetische Spinnfasern aus Polypropylen,
-– synthetische Spinnfasern aus Polyester,
-– synthetische Spinnfasern aus Polyamid,
-– synthetische Spinnfasern aus Polyacrylnitril,
 
-28
-
-Protokoll Nr. 3
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
+35
 
 0.632.401.3
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+–
+
+Zolltarife
+
+synthetische Spinnfasern aus Polyester,
+synthetische Spinnfasern aus Polyamid,
+synthetische Spinnfasern aus Polyacrylnitril,
 synthetische Spinnfasern aus Polyimid,
 synthetische Spinnfasern aus Polytetrafluorethylen,
 synthetische Spinnfasern aus Poly(phenylen sulfid),
@@ -1555,63 +1922,62 @@ künstliche Spinnfasern aus Viskose,
 andere künstliche Spinnfasern,
 Polyurethangarne mit Zwischenstücken aus elastischen Polyethersegmenten, auch umsponnen,
 Polyurethangarne mit Zwischenstücken aus elastischen Polyestersegmenten, auch umsponnen,
-Erzeugnisse der Nr. 5605 (Metallgarne), bestehend aus einer Seele aus
-Aluminiumfolie oder aus Kunststofffolie, auch mit Aluminiumpulver
-überzogen, die durch Kleben mit durchsichtigem oder farbigem Klebstoff zwischen zwei Lagen Kunststofffolie eingefügt ist,
-andere Erzeugnisse der Nr. 5605.
+Erzeugnisse der Position 5605 (Metallgarne), bestehend aus einer Seele
+aus Aluminiumfolie oder aus Kunststofffolie, auch mit Aluminiumpulver überzogen, mit einer Dicke von nicht mehr als 5 mm, die durch
+Kleben mit durchsichtigem oder farbigem Klebstoff zwischen zwei Lagen Kunststofffolie eingefügt ist,
+andere Erzeugnisse der Position 5605.
 
 Beispiel:
-Ein Garn der Nr. 5205, das aus Baumwollfasern der Nr. 5203 und aus synthetischen Spinnfasern der Nr. 5506 hergestellt ist, ist ein Mischgarn. Daher
-können synthetische Spinnfasern ohne Ursprungseigenschaft, welche die Ursprungsregeln nicht erfüllen (die das Herstellen aus chemischen Vormaterialien oder Spinnmasse verlangen), bis zu 10 % des Gewichts des Garns verwendet werden.
+Ein Garn der Position 5205, das aus Baumwollfasern der Position 5203 und
+aus synthetischen Spinnfasern der Position 5506 hergestellt ist, ist ein
+Mischgarn. Daher können synthetische Spinnfasern ohne Ursprungseigenschaft, die die Ursprungsregeln nicht erfüllen (die das Herstellen aus chemischen Vormaterialien oder Spinnmasse verlangen), bis zu 10 Prozent des
+Gewichts des Garns verwendet werden.
 Beispiel:
-Ein Kammgarngewebe aus Wolle der Nr. 5112, das aus Kammgarn aus Wolle der Nr. 5107 und aus Garn aus synthetischen Spinnfasern der Nr. 5509
-hergestellt ist, ist ein Mischgewebe. Daher kann synthetisches Garn, das die
-Ursprungsregeln nicht erfüllt (die das Herstellen aus chemischen Vormaterialien oder Spinnmasse verlangen), oder Kammgarn aus Wolle, das den Ursprungsregeln nicht entspricht (die das Herstellen aus Naturfasern, weder
-gekrempelt noch gekämmt oder anderweit für das Spinnen vorbereitet, verlangen), oder eine Mischung aus diesen beiden Garnarten bis zu 10 % des
-Gewichts des Gewebes verwendet werden.
+Ein Kammgarngewebe aus Wolle der Position 5112, das aus Kammgarn aus
+Wolle der Position 5107 und aus Garn aus synthetischen Spinnfasern der Position 5509 hergestellt ist, ist ein Mischgewebe. Daher kann synthetisches
+Garn, das die Ursprungsregeln nicht erfüllt (die das Herstellen aus chemischen Vormaterialien oder Spinnmasse verlangen), oder Kammgarn aus
+Wolle, das den Ursprungsregeln nicht entspricht (die das Herstellen aus Naturfasern, weder gekrempelt noch gekämmt oder anderweit für das Spinnen
+vorbereitet, verlangen) oder eine Mischung aus diesen beiden Garnarten bis
+zu 10 Prozent des Gewichts des Gewebes verwendet werden.
 Beispiel:
-Ein getuftetes Spinnstofferzeugnis der Nr. 5802, das aus Baumwollgarn der
-Nr. 5205 und aus Baumwollgewebe der Nr. 5210 hergestellt ist, ist nur dann
-ein Mischerzeugnis, wenn das Baumwollgewebe selbst ein Mischgewebe
-aus Garnen ist, die in zwei verschiedenen Positionen eingereiht werden, oder
-wenn die verwendeten Baumwollgarne selbst Mischerzeugnisse sind.
+Ein getuftes Spinnstofferzeugnis der Position 5802, das aus Baumwollgarn
+der Position 5205 und aus Baumwollgewebe der Position 5210 hergestellt
+ist, ist nur dann ein Mischerzeugnis, wenn das Baumwollgewebe selbst ein
+Mischgewebe aus Garnen ist, die in zwei verschiedenen Positionen ein36
 
-29
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
+gereiht werden, oder wenn die verwendeten Baumwollgarne selbst Mischerzeugnisse sind.
 Beispiel:
 Wenn das betreffende getuftete Spinnstofferzeugnis aus Baumwollgarn der
-Nr. 5205 und aus synthetischem Gewebe der Nr. 5407 hergestellt worden ist,
-sind die verwendeten Garne zwei verschiedene textile Grundmaterialien und
-ist das getuftete Spinnstofferzeugnis folglich ein Mischerzeugnis.
+Position 5205 und aus synthetischem Gewebe der Position 5407 hergestellt
+worden ist, sind die verwendeten Garne zwei verschiedene textile Grundmaterialien und ist das getuftete Spinnstofferzeugnis folglich ein Mischerzeugnis.
 5.3
 
-Diese Toleranz erhöht sich auf 20 % für Erzeugnisse aus Polyurethangarnen
-mit Zwischenstücken aus elastischen Polyethersegmenten, auch umsponnen.
+Diese Toleranz erhöht sich auf 20 Prozent für Erzeugnisse aus Polyurethangarnen mit Zwischenstücken aus elastischen Polyethersegmenten, auch umsponnen.
 
 5.4
 
-Diese Toleranz erhöht sich auf 30 % für Erzeugnisse aus Streifen mit einer
-Breite von nicht mehr als 5 mm, bestehend aus einer Seele aus Aluminiumfolie oder aus einem Kunststofffilm, auch mit Aluminiumpulver beschichtet,
-die mit durchsichtigem oder gefärbtem Leim zwischen zwei Lagen Kunststoff geklebt ist.
+Diese Toleranz erhöht sich auf 30 Prozent für Erzeugnisse aus Streifen mit
+einer Breite von nicht mehr als 5 mm, bestehend aus einer Seele aus Aluminiumfolie oder aus einem Kunststofffilm, auch mit Aluminiumpulver beschichtet, die mit durchsichtigem oder gefärbtem Leim zwischen zwei Lagen
+Kunststoff geklebt ist.
 
 Bemerkung 6
 6.1
 
 Im Falle von Spinnstofferzeugnissen, die in dieser Liste mit einer auf diese
-Bemerkung verweisenden Fussnote bezeichnet sind, können textile Vormaterialien, ausgenommen Futter und Einlagestoffe, die nicht die Regel erfüllen, die in Spalte 3 dieser Liste für die betreffenden Konfektionswaren
-vorgesehen ist, dennoch verwendet werden, vorausgesetzt, dass sie zu einer
-anderen Position gehören als das hergestellte Erzeugnis und dass ihr Wert
-8 % des Ab-Werk-Preises des hergestellten Erzeugnisses nicht überschreitet.
+Bemerkung verweisenden Fussnote bezeichnet sind, können textile Vormaterialien, ausgenommen Futter und Einlagestoffe, die nicht die Regel erfüllen, die in Spalte 3 dieser Liste für die betreffenden Konfektionswaren vorgesehen ist, dennoch verwendet werden, vorausgesetzt, dass sie zu einer
+anderen Position gehören als das hergestellte Erzeugnis und ihr Wert
+8 Prozent des Ab-Werk-Preises des hergestellten Erzeugnisses nicht überschreitet.
 
 6.2
 
-Unbeschadet der Bemerkung 6.3 können Vormaterialien, die nicht zu den
-Kapiteln 50–63 gehören, ohne Rücksicht darauf, ob sie Spinnstoffe enthalten
-oder nicht, unbeschränkt verwendet werden.
+Vormaterialien, die nicht zu den Kapiteln 50–63 gehören, können ohne
+Rücksicht darauf, ob sie Spinnstoffe enthalten oder nicht, unbeschränkt verwendet werden.
 Beispiel:
 Wenn eine Regel in der Liste vorsieht, dass für ein bestimmtes Textilerzeugnis, wie etwa lange Hosen, Garn verwendet werden muss, schliesst dies
 nicht die Verwendung von Metallgegenständen wie etwa Knöpfen aus, weil
@@ -1625,39 +1991,33 @@ Der Wert der nicht zu den Kapiteln 50–63 gehörenden Vormaterialien muss
 aber bei der Berechnung des Wertes der verwendeten Vormaterialien ohne
 Ursprungseigenschaft berücksichtigt werden, wenn eine Prozentregel gilt.
 
+37
+
+0.632.401.3
+
+Zolltarife
+
 Bemerkung 7
 7.1
 
-30
-
-Als «begünstigte Verfahren» im Sinne der Nrn. ex 2707, 2713–2715,
-ex 2901, ex 2902 und ex 3403 gelten:
+Als «begünstigte Verfahren» im Sinne der Positionen ex2707, 2713–2715,
+ex2901, ex2902 und ex3403 gelten:
 a) die Vakuumdestillation;
 b) die Redestillation zur weitgehenden Zerlegung;
 c) das Kracken;
 d) das Reformieren;
-
-Protokoll Nr. 3
-
-e)
-f)
-
-g)
-h)
-i)
-7.2
-
-0.632.401.3
-
-die Raffination mit Selektiv-Lösungsmitteln;
-die Behandlung mit konzentrierter Schwefelsäure, Oleum oder Schwefelsäureanhydrid und anschliessender Neutralisation mit Alkalien sowie
+e) die Raffination mit Selektiv-Lösungsmitteln;
+f) die Behandlung mit konzentrierter Schwefelsäure, Oleum oder Schwefelsäureanhydrid und anschliessender Neutralisation mit Alkalien sowie
 Bleichen und Reinigen mit von Natur aktiven Erden, mit Bleicherde
 oder Aktivkohle und Bauxit;
-die Polymerisation;
-die Alkylierung;
-die Isomerisation.
+g) die Polymerisation;
+h) die Alkylierung;
+i) die Isomerisation.
 
-Als «begünstigte Verfahren» im Sinne der Nrn. 2710, 2711 und 2712 gelten:
+7.2
+
+Als «begünstigte Verfahren» im Sinne der Positionen 2710, 2711 und 2712
+gelten:
 a) die Vakuumdestillation;
 b) die Redestillation zur weitgehenden Zerlegung;
 c) das Kracken;
@@ -1668,41 +2028,50 @@ Bleichen und Reinigen mit von Natur aktiven Erden, mit Bleicherde
 oder Aktivkohle oder Bauxit;
 g) die Polymerisation;
 h) die Alkylierung;
-i) die Isomerisation;
-k) nur für Schweröle der Nr. ex 2710: das Entschwefeln unter Verwendung von Wasserstoff, wenn dabei der Schwefelgehalt der Erzeugnisse
-um mindestens 85 % vermindert wird (Methode ASTM D 1266-59 T);
-l) nur für Erzeugnisse der Nr. 2710: das Entparaffinieren, ausgenommen
-einfaches Filtern;
-m) nur für Schweröle der Nr. ex 2710: die Behandlung mit Wasserstoff bei
-einem Druck über 20 bar und einer Temperatur über 250 °C mit Hilfe
-eines Katalysators zu anderen Zwecken als zum Entschwefeln, wenn
-dabei der Wasserstoff aktiv an einer chemischen Reaktion beteiligt ist.
-Die Nachbehandlung von Schmierölen der Nr. ex 2710 mit Wasserstoff
-(z.B. Hydrofinishing oder Entfärbung) zur Verbesserung insbesondere
-der Farbe oder der Stabilität gilt jedoch nicht als begünstigtes Verfahren;
-n) nur für Heizöl der Nr. ex 2710: die atmosphärische Destillation, wenn
-bei der Destillation der Erzeugnisse nach ASTM D 86 bis 300 °C einschliesslich der Destillationsverluste weniger als 30 RHT übergehen;
-o) nur für Schweröle, andere als Gasöl und Heizöl der Nr. ex 2710: die
-Bearbeitung durch elektrische Hochfrequenz-Entladung.
-p) nur für Produkte in Rohform der Nr. ex 2712 (andere als Vaselin, Ozokerit, Montanwachs oder Torfwachs, Paraffin mit einem Gehalt an Öl
-von weniger als 0,75 GHT): die Entölung durch fraktionierte Kristallisation.
-31
+ij) die Isomerisation;
+k) nur für Schweröle der Position ex2710: das Entschwefeln unter Verwendung von Wasserstoff, wenn dabei der Schwefelgehalt der Erzeugnisse um mindestens 85 Prozent vermindert wird (Methode ASTM
+D 1266-59 T);
+l) nur für Erzeugnisse der Position 2710: das Entparaffinieren, ausgenommen einfaches Filtern;
+m) nur für Schweröle der Position ex2710: die Behandlung mit Wasserstoff bei einem Druck über 20 bar und einer Temperatur über 250 °C
+mit Hilfe eines Katalysators zu anderen Zwecken als zum Entschwefeln, wenn dabei der Wasserstoff aktiv an einer chemischen Reaktion
+beteiligt ist. Die Nachbehandlung von Schmierölen der Position ex2710
+mit Wasserstoff (zum Beispiel Hydrofinishing oder Entfärbung) zur
 
-0.632.401.3
+38
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+n)
+o)
+p)
+
 7.3
 
-32
+0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Verbesserung insbesondere der Farbe oder der Stabilität gilt jedoch
+nicht als begünstigtes Verfahren;
+nur für Heizöl der Position ex2710: die atmosphärische Destillation,
+wenn bei der Destillation der Erzeugnisse nach ASTM D 86–300 °C
+einschliesslich der Destillationsverluste weniger als 30 RHT übergehen;
+nur für Schweröle, andere als Gasöl und Heizöl der Position ex2710:
+die Bearbeitung durch elektrische Hochfrequenz-Entladung;
+nur für Produkte in Rohform der Position ex2712 (andere als Vaselin,
+Ozokerit, Montanwachs oder Torfwachs, Paraffin mit einem Gehalt an
+Öl von weniger als 0,75 GHT): die Entölung durch fraktionierte Kristallisation.
 
-Im Sinne der Nrn. ex 2707, 2713–2715, ex 2901, ex 2902 und ex 3403
+Im Sinne der Positionen ex2707, 2713–2715, ex2901, ex2902 und ex3403
 verleihen einfache Behandlungen wie Reinigen, Klären, Entsalzen, Abscheiden des Wassers, Filtern, Färben, Markieren, Erzielung eines bestimmten
 Schwefelgehalts durch Mischen von Erzeugnissen mit unterschiedlichem
 Schwefelgehalt, alle Kombinationen dieser Behandlungen oder ähnliche Behandlungen nicht die Ursprungseigenschaft.
 
+39
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 Anhang II11
 
@@ -1766,19 +2135,21 @@ hergestellt sind
 
 11
 
+40
+
 oder
 
 (4)
 
 Fassung gemäss Art. 1 Ziff. 2 des Beschlusses Nr. 2/2009 des Gemischten Ausschusses
-EG - Schweiz vom 13. Juli 2009, in Kraft seit 13. Juli 2009 (SR 0.632.401.33). Diese
-Änd. gilt mit Wirkung vom 1. Jan. 2007.
-
-33
+EG - Schweiz vom 13. Juli 2009, in Kraft seit 13. Juli 2009 (AS 2010 95). Diese Änd. gilt
+mit Wirkung vom 1. Jan. 2007.
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -1862,15 +2233,15 @@ hergestellt sind
 
 ex 0502
 
-34
-
 oder
 
 (4)
 
+41
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -1933,13 +2304,13 @@ ausgenommen:
 
 ex 1106
 
+42
+
 Mehl, Griess und Pulver
 von getrockneten ausgelösten Hülsenfrüchten der
 Position 0713
 
 oder
-
-(4)
 
 Herstellen, bei dem alle
 verwendeten Vormaterialien des Kapitels 10
@@ -1956,11 +2327,13 @@ Trocknen und Mahlen
 von Hülsenfrüchten der
 Position 0708
 
-35
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -2020,9 +2393,9 @@ Schweinefett (einschliesslich Schweineschmalz)
 und Geflügelfett, ausgenommen solches der
 Position 0209 oder 1503:
 
-36
-
 oder
+
+(4)
 
 Herstellen, bei dem der
 Wert aller verwendeten
@@ -2048,11 +2421,11 @@ Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 
-(4)
+43
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -2090,9 +2463,9 @@ Hausgeflügel der Position
 
 1504
 
-oder
+44
 
-(4)
+oder
 
 Fett von Rindern, Schafen
 oder Ziegen, ausgenommen solches der Position
@@ -2124,11 +2497,13 @@ verwendeten Vormaterialien der Kapitel 2 und 3
 vollständig gewonnen
 oder hergestellt sind
 
-37
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -2192,15 +2567,15 @@ hergestellt sind
 
 1507–1515
 
-38
-
 oder
 
 (4)
 
+45
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -2269,8 +2644,6 @@ Wassertieren
 
 oder
 
-(4)
-
 Herstellen
 – aus Tieren des Kapitels 1 und/oder
 – bei dem alle verwendeten Vormaterialien des
@@ -2282,11 +2655,15 @@ alien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 
-39
+46
+
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -2333,9 +2710,9 @@ Maltose und Fructose
 
 ex 1703
 
-40
-
 oder
+
+(4)
 
 Herstellen aus Vormaterialien jeder Position,
 einschliesslich anderer
@@ -2362,11 +2739,11 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-(4)
+47
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -2425,15 +2802,17 @@ noch inbegriffen:
 
 1901
 
+48
+
 oder
 
 (4)
 
-41
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -2481,9 +2860,9 @@ Fleisch, Schlachtnebenerzeugnisse, Fische, Krebstiere oder
 andere wirbellose
 Wassertiere enthaltend
 
-42
-
 oder
+
+(4)
 
 Herstellen, bei dem alles
 verwendete Getreide und
@@ -2501,11 +2880,11 @@ Vormaterialien der
 Kapitel 2 und 3 vollständig gewonnen oder
 hergestellt sind
 
-(4)
+49
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -2567,9 +2946,9 @@ Position wie die hergestellte Ware
 
 1905
 
-oder
+50
 
-(4)
+oder
 
 Herstellen
 – aus Vormaterialien
@@ -2591,11 +2970,13 @@ getrocknete Teigblätter
 aus Mehl oder Stärke und
 ähnliche Waren
 
-43
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -2624,9 +3005,9 @@ oder haltbar gemacht
 
 ex 2008
 
-44
-
 oder
+
+(4)
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -2674,11 +3055,11 @@ rialien derselben Posigekocht, ohne Zusatz
 tion wie die hergevon Zucker, gefroren
 stellte Ware und
 
-(4)
+51
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -2718,6 +3099,8 @@ ex Kapitel 21 Verschiedene Lebensmittelzubereitungen, ausgenommen:
 
 2103
 
+52
+
 Auszüge, Essenzen und
 Konzentrate aus Kaffee,
 Tee oder Mate und
@@ -2737,8 +3120,6 @@ auch zubereitet, und Senf:
 
 oder
 
-(4)
-
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
@@ -2749,11 +3130,13 @@ Position wie die hergestellte Ware und
 – bei dem alle verwendeten Zichorien vollständig gewonnen oder
 hergestellt sind
 
-45
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -2795,9 +3178,9 @@ ex Kapitel 22 Getränke, alkoholhaltige
 Flüssigkeiten und Essig,
 ausgenommen:
 
-46
-
 oder
+
+(4)
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus zubereiteten oder haltbar
@@ -2820,11 +3203,11 @@ vollständig gewonnen
 oder hergestellt sein
 müssen
 
-(4)
+53
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -2852,9 +3235,9 @@ Gemüsesäfte der Position
 
 2207
 
-oder
+54
 
-(4)
+oder
 
 Herstellen
 – aus Vormaterialien
@@ -2886,11 +3269,13 @@ Arrak bis zu einem
 Anteil von 5 % vol
 verwendet werden darf
 
-47
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -2926,6 +3311,10 @@ Arrak bis zu einem
 Anteil von 5 % vol
 verwendet werden darf
 
+oder
+
+(4)
+
 ex Kapitel 23 Rückstände und Abfälle
 der Lebensmittelindustrie;
 zubereitetes Futter;
@@ -2935,10 +3324,6 @@ ex 2301
 ex 2303
 
 ex 2306
-
-48
-
-oder
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -2968,11 +3353,11 @@ oder hergestellt sind
 Gehalt an Olivenöl von
 mehr als 3 GHT
 
-(4)
+55
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -3023,6 +3408,8 @@ ex 2504
 
 ex 2515
 
+56
+
 Natürlicher, kristalliner
 Grafit, mit Kohlenstoff
 angereichert, gereinigt
@@ -3035,8 +3422,6 @@ Platten, mit einer Dicke
 von 25 cm oder weniger
 
 oder
-
-(4)
 
 Herstellen, bei dem alle
 verwendeten Vormaterialien des Kapitels 24
@@ -3063,11 +3448,13 @@ mit einer Dicke von mehr
 als 25 cm, durch Sägen
 oder auf andere Weise
 
-49
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -3110,6 +3497,10 @@ ex 2525
 ex 2530
 Kapitel 26
 
+oder
+
+(4)
+
 Brennen von nicht gebranntem Dolomit
 Natürliches Magnesium- Herstellen aus Vormaterialien jeder Position,
 carbonat (Magnesit),
@@ -3123,8 +3514,8 @@ zene Magnesia und
 verwendet werden.
 totgebrannte (gesinterte)
 Magnesia
-Gips, zu zahnärztlichen
 Herstellen, bei dem der
+Gips, zu zahnärztlichen
 Zwecken besonders
 Wert der verwendeten
 zubereitet
@@ -3148,19 +3539,15 @@ ex Kapitel 27 Mineralische Brennstoffe,
 Mineralöle und Erzeugnisse ihrer Destillation;
 bituminöse Stoffe; Mineralwachse; ausgenommen:
 
-50
-
-oder
-
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 
-(4)
+57
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -3238,6 +3625,8 @@ hergestellten Ware nicht
 12
 13
 
+58
+
 oder
 
 (4)
@@ -3245,11 +3634,11 @@ oder
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
 Die begünstigten Verfahren sind in der Bemerkung 7.2 aufgeführt.
 
-51
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -3310,18 +3699,18 @@ hergestellten Ware nicht
 14
 15
 
-52
-
 oder
-
-Die begünstigten Verfahren sind in der Bemerkung 7.2 aufgeführt.
-Die begünstigten Verfahren sind in der Bemerkung 7.2 aufgeführt.
 
 (4)
 
+Die begünstigten Verfahren sind in der Bemerkung 7.2 aufgeführt.
+Die begünstigten Verfahren sind in der Bemerkung 7.2 aufgeführt.
+
+59
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -3381,6 +3770,8 @@ hergestellten Ware nicht
 16
 17
 
+60
+
 oder
 
 (4)
@@ -3388,11 +3779,11 @@ oder
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
 
-53
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -3464,8 +3855,6 @@ Schwefeltrioxid
 
 18
 
-54
-
 oder
 
 (4)
@@ -3484,9 +3873,11 @@ Erzeugnisses nicht
 
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
 
+61
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -3507,28 +3898,27 @@ Aluminiumsulfate
 
 ex 2840
 
-Natriumperborat
-
 ex 2852
 
-Quecksilberverbindungen
-innerer Ether und ihre
-Halogen-, Sulfo-, Nitrooder Nitrosoderivate
+(4)
 
 Herstellen, bei dem der
 Wert der verwendeten
 Vormaterialien 50 v. H.
 des Ab-Werk-Preises des
 Erzeugnisses nicht überschreitet
+Natriumperborat
 Herstellen aus Dinatrium- Herstellen, bei dem
 tetraboratpentahydrat
 der Wert aller verwendeten Vormaterialien 40 v. H. des
 Ab-Werk-Preises des
 Erzeugnisses nicht
 überschreitet
-Herstellen aus Vormateri- Herstellen, bei dem
+Quecksilberverbindungen Herstellen aus Vormateri- Herstellen, bei dem
+innerer Ether und ihre
 alien jeder Position.
-der Wert aller verJedoch darf der Wert aller wendeten Vormateriaverwendeten Vormateria- lien 40 v. H. des
+der Wert aller verHalogen-, Sulfo-, NitroJedoch darf der Wert aller wendeten Vormateriaoder Nitrosoderivate
+verwendeten Vormateria- lien 40 v. H. des
 lien der Position 2909
 Ab-Werk-Preises des
 20 v.H. des Ab-WerkErzeugnisses nicht
@@ -3545,9 +3935,9 @@ Verbindungen
 ex Kapitel 29 Organische chemische
 Erzeugnisse; ausgenommen:
 
-oder
+62
 
-(4)
+oder
 
 Herstellen aus Vormaterialien jeder Position.
 Jedoch darf der Wert aller
@@ -3579,11 +3969,11 @@ Ab-Werk-Preises des
 Erzeugnisses nicht
 überschreitet
 
-55
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -3609,8 +3999,6 @@ ex 2905
 
 19
 20
-
-56
 
 oder
 
@@ -3655,8 +4043,6 @@ dürfen Metallalkoholate
 dieser Position verwendet werden, wenn ihr
 Gesamtwert 20 v.H. des
 Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
 
 (4)
 
@@ -3669,9 +4055,11 @@ Erzeugnisses nicht
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
 
+63
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -3688,13 +4076,6 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 2915
 
-Gesättigte acyclische
-einbasische Carbonsäuren
-und ihre Anhydride,
-Halogenide, Peroxide und
-Peroxysäuren; ihre
-Halogen-, Sulfo-, Nitrooder Nitrosoderivate
-
 ex 2932
 
 2933
@@ -3703,12 +4084,20 @@ ex 2932
 
 ex 2939
 
+64
+
 oder
 
-Herstellen aus Vormaterialien jeder Position.
+hergestellten Ware nicht
+überschreitet
+Gesättigte acyclische
+Herstellen aus Vormaterieinbasische Carbonsäuren alien jeder Position.
+und ihre Anhydride,
 Jedoch darf der Wert aller
-verwendeten Vormaterialien der Positionen 2915
-und 2916 20 v.H. des
+Halogenide, Peroxide und verwendeten VormateriaPeroxysäuren; ihre
+lien der Positionen 2915
+Halogen-, Sulfo-, Nitround 2916 20 v.H. des
+oder Nitrosoderivate
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreiten
@@ -3777,11 +4166,11 @@ oder mehr
 des Ab-Werk-Preises des
 Erzeugnisses nicht überschreitet
 
-57
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -3799,8 +4188,6 @@ Ursprungseigenschaft, die Ursprung verleihen
 ex Kapitel 30 Pharmazeutische Erzeugnisse, ausgenommen:
 
 3002
-
-58
 
 Menschliches Blut;
 tierisches Blut, zu therapeutischen, prophylaktischen oder diagnostischen
@@ -3822,6 +4209,8 @@ diesen Zwecken, dosiert oder in Aufmachungen für den Einzelverkauf
 – Menschliches Blut
 
 oder
+
+(4)
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -3851,15 +4240,12 @@ dürfen Vormaterialien
 dieser Beschreibung
 verwendet werden, wenn
 ihr Gesamtwert 20 v.H.
-des Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
 
-(4)
+65
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -3889,56 +4275,61 @@ Serumglobuline
 
 – andere
 
+66
+
 oder
+
+des Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+Herstellen aus Vormaterialien jeder Position,
+einschliesslich aus anderen Vormaterialien der
+Position 3002. Jedoch
+dürfen Vormaterialien
+dieser Beschreibung
+verwendet werden, wenn
+ihr Gesamtwert 20 v.H.
+des Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+Herstellen aus Vormaterialien jeder Position,
+einschliesslich aus anderen Vormaterialien der
+Position 3002. Jedoch
+dürfen Vormaterialien
+dieser Beschreibung
+verwendet werden, wenn
+ihr Gesamtwert 20 v.H.
+des Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+Herstellen aus Vormaterialien jeder Position,
+einschliesslich aus anderen Vormaterialien der
+Position 3002. Jedoch
+dürfen Vormaterialien
+dieser Beschreibung
+verwendet werden, wenn
+ihr Gesamtwert 20 v.H.
+des Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+Herstellen aus Vormaterialien jeder Position,
+einschliesslich aus anderen Vormaterialien der
+Position 3002. Jedoch
+dürfen Vormaterialien
+dieser Beschreibung
+verwendet werden, wenn
+ihr Gesamtwert 20 v.H.
+des Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
 
 (4)
 
-Herstellen aus Vormaterialien jeder Position,
-einschliesslich aus anderen Vormaterialien der
-Position 3002. Jedoch
-dürfen Vormaterialien
-dieser Beschreibung
-verwendet werden, wenn
-ihr Gesamtwert 20 v.H.
-des Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-Herstellen aus Vormaterialien jeder Position,
-einschliesslich aus anderen Vormaterialien der
-Position 3002. Jedoch
-dürfen Vormaterialien
-dieser Beschreibung
-verwendet werden, wenn
-ihr Gesamtwert 20 v.H.
-des Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-Herstellen aus Vormaterialien jeder Position,
-einschliesslich aus anderen Vormaterialien der
-Position 3002. Jedoch
-dürfen Vormaterialien
-dieser Beschreibung
-verwendet werden, wenn
-ihr Gesamtwert 20 v.H.
-des Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-Herstellen aus Vormaterialien jeder Position,
-einschliesslich aus anderen Vormaterialien der
-Position 3002. Jedoch
-dürfen Vormaterialien
-dieser Beschreibung
-verwendet werden, wenn
-ihr Gesamtwert 20 v.H.
-des Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-
-59
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -3967,12 +4358,10 @@ ex 3006
 
 Pharmazeutische Abfälle
 im Sinne der Anmerkung 4 k) zu Kapitel 30
-– sterile Adhäsionsbarrieren zu chirurgischen oder zahnärztlichen Zwecken,
-auch resorbierbar;
-
-60
 
 oder
+
+(4)
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -4005,11 +4394,14 @@ anfänglichen Einreihung
 festgelegten Ursprung des
 Erzeugnisses festzuhalten
 
-(4)
+– sterile Adhäsionsbarrieren zu chirurgischen oder zahnärztlichen Zwecken,
+auch resorbierbar;
+
+67
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -4081,17 +4473,19 @@ ex Kapitel 31 Düngemittel; ausgenommen:
 
 21
 
+68
+
 oder
 
 (4)
 
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
-61
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -4128,8 +4522,7 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet, und
 – Calciumcyanamid
-–
-bei dem der Wert aller
+– bei dem der Wert aller
 – Kaliumsulfat
 verwendeten Vormate– Kaliummagnesiumrialien 50 v. H. des
 sulfat
@@ -4181,15 +4574,15 @@ Ab-Werk-Preises des
 Erzeugnisses nicht
 überschreitet
 
-62
-
 Tannine und ihre Salze,
 Ether, Ester und andere
 Derivate
 
+69
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -4283,6 +4676,8 @@ Erzeugnisses nicht
 
 23
 
+70
+
 oder
 
 (4)
@@ -4294,11 +4689,11 @@ einzureihen.
 Als Warengruppe gilt jeder Teil der Position, der von den übrigen Waren durch einen
 Strichpunkt getrennt ist.
 
-63
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -4334,8 +4729,6 @@ enthaltend
 3404
 
 24
-
-64
 
 Künstliche Wachse und
 zubereitete Wachse:
@@ -4379,22 +4772,23 @@ Position wie die hergestellte Ware verwendet
 werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht
 überschreitet
 
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware. Jedoch
-dürfen Vormaterialien
-derselben Position wie die
-hergestellte Ware verwendet werden, wenn ihr
-Gesamtwert 50 v.H. des
-Ab-Werk-Preises der
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position
+wie die hergestellte Ware.
+Jedoch dürfen Vormaterialien derselben Position
+wie die hergestellte Ware
+verwendet werden, wenn
+ihr Gesamtwert 50 v.H.
+des Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
 
+71
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -4460,15 +4854,17 @@ Ab-Werk-Preises des
 Erzeugnisses nicht
 überschreitet
 
+72
+
 oder
 
 (4)
 
-65
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -4565,11 +4961,11 @@ des Ab-Werk-Preises
 des Erzeugnisses nicht
 überschreitet
 
-66
+73
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -4602,6 +4998,8 @@ Kassetten
 3702
 
 3704
+
+74
 
 Fotografische Filme in
 Rollen, sensibilisiert,
@@ -4670,11 +5068,11 @@ Ab-Werk-Preises des
 Erzeugnisses nicht
 überschreitet
 
-67
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -4739,8 +5137,6 @@ Harzester
 
 Raffinieren von Harzsäuren
 
-68
-
 (4)
 
 Herstellen, bei dem
@@ -4770,9 +5166,11 @@ Ab-Werk-Preises des
 Erzeugnisses nicht
 überschreitet
 
+75
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -4842,7 +5240,21 @@ Erzeugnisses nicht überschreitet
 
 3810
 
+76
+
 oder
+
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 50 v. H.
+des Ab-Werk-Preises des
+Erzeugnisses nicht überschreitet
+
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 50 v. H.
+des Ab-Werk-Preises des
+Erzeugnisses nicht überschreitet
 
 (4)
 
@@ -4852,23 +5264,11 @@ Ab-Werk-Preises des
 Erzeugnisses nicht
 überschreitet
 
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 50 v. H.
-des Ab-Werk-Preises des
-Erzeugnisses nicht überschreitet
-
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 50 v. H.
-des Ab-Werk-Preises des
-Erzeugnisses nicht überschreitet
-
-69
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -4903,8 +5303,6 @@ oder Öl aus bituminösen Mineralien enthaltend
 
 3814
 
-70
-
 Zubereitete Vulkanisationsbeschleuniger;
 zusammengesetzte
 Weichmacher für Kautschuk oder Kunststoffe,
@@ -4918,6 +5316,8 @@ Feuerlöschgranaten und
 Feuerlöschbomben
 
 oder
+
+(4)
 
 Herstellen, bei dem der
 Wert aller verwendeten
@@ -4952,11 +5352,11 @@ noch inbegriffen; Zuberei- Erzeugnisses nicht übertungen zum Entfernen
 schreitet
 von Farben oder Lacken
 
-(4)
+77
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -5007,6 +5407,8 @@ ex 3821
 
 3823
 
+78
+
 Zubereitete Nährsubstrate
 zum Züchten und Erhalten von Mikroorganismen
 (einschliesslich Viren und
@@ -5027,8 +5429,6 @@ Fettsäuren; saure Öle
 aus der Raffination
 
 oder
-
-(4)
 
 Herstellen, bei dem der
 Wert der verwendeten
@@ -5056,11 +5456,13 @@ Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 
-71
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -5083,8 +5485,6 @@ Vormaterialien der
 Position 3823
 
 3824
-
-72
 
 Zubereitete Bindemittel
 für Giessereiformen oder
@@ -5135,9 +5535,11 @@ Ab-Werk-Preises des
 Erzeugnisses nicht
 überschreitet
 
+79
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -5155,6 +5557,8 @@ Ursprungseigenschaft, die Ursprung verleihen
 3901–3915
 
 25
+
+80
 
 oder
 
@@ -5207,11 +5611,11 @@ Bei Erzeugnissen, die aus Vormaterialien der Positionen 3901–3906 einerseits u
 Vormaterialien der Positionen 3907–3911 andererseits zusammengesetzt sind, gilt diese
 Beschränkung nur für jene Gruppe von Vormaterialien, die in der hergestellten Ware gewichtsmässig überwiegt.
 
-73
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -5235,8 +5639,6 @@ ex 3907
 26
 
 27
-
-74
 
 oder
 
@@ -5293,9 +5695,11 @@ Bei Erzeugnissen, die aus Vormaterialien der Positionen 3901–3906 einerseits u
 Vormaterialien der Positionen 3907–3911 andererseits zusammengesetzt sind, gilt diese
 Beschränkung nur für jene Gruppe von Vormaterialien, die in der hergestellten Ware gewichtsmässig überwiegt.
 
+81
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -5334,6 +5738,8 @@ Monomers am Gesamtgehalt des Polymers von mehr als
 28
 
 29
+
+82
 
 oder
 
@@ -5391,11 +5797,11 @@ Bei Erzeugnissen, die aus Vormaterialien der Positionen 3901–3906 einerseits u
 Vormaterialien der Positionen 3907–3911 andererseits zusammengesetzt sind, gilt diese
 Beschränkung nur für jene Gruppe von Vormaterialien, die in der hergestellten Ware gewichtsmässig überwiegt.
 
-75
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -5421,8 +5827,6 @@ ex 3920
 ex 3921
 
 30
-
-76
 
 oder
 
@@ -5485,9 +5889,11 @@ Erzeugnisses nicht
 Die folgenden Folien gelten als hochtransparent: Folien, deren optische Trübung – gemessen nach ASTM-D 1003-16 mit dem Gardner-Nephelometer (d.h. Haze-Faktor) –
 weniger als 2 v.H. beträgt.
 
+83
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -5542,14 +5948,11 @@ Primärformen oder in
 Platten, Blättern oder
 Streifen
 
-(4)
-
 Luftreifen aus Kautschuk,
 runderneuert oder gebraucht; Vollreifen oder
 Hohlkammerreifen, Überreifen und Felgenbänder,
 aus Kautschuk:
-– Luftreifen, Vollreifen
-Runderneuern von geoder Hohlkammerbrauchten Reifen
+– Luftreifen, Vollreifen Runderneuern von geoder Hohlkammerbrauchten Reifen
 reifen, runderneuert,
 aus Kautschuk
 – andere
@@ -5565,6 +5968,8 @@ ausgenommen:
 
 ex 4102
 
+84
+
 oder
 
 rohe Felle von Schafen
@@ -5576,11 +5981,13 @@ Position wie die hergestellte Ware
 Enthaaren von Schaffellen
 oder Lammfellen
 
-77
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -5649,7 +6056,7 @@ wie die hergestellte Ware
 
 ex 4302
 
-78
+(4)
 
 Pelzfelle, gegerbt oder
 zugerichtet, zusammengesetzt:
@@ -5663,11 +6070,11 @@ Herstellen aus nicht
 zusammengesetzten
 gegerbten oder zugerichteten Pelzfellen
 
-(4)
+85
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -5691,10 +6098,6 @@ Waren, aus Pelzfellen
 gegerbten oder zugerichteten Pelzfellen der
 Position 4302
 
-oder
-
-(4)
-
 ex Kapitel 44 Holz und Holzwaren;
 Holzkohle; ausgenommen:
 
@@ -5704,6 +6107,10 @@ ex 4407
 ex 4408
 
 ex 4409
+
+86
+
+oder
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -5745,11 +6152,13 @@ Enden Verbinden
 – gefrieste oder profilier- Friesen oder Profilieren
 te Leisten und Friese
 
-79
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -5793,6 +6202,8 @@ ex 4421
 
 oder
 
+(4)
+
 Herstellen aus noch nicht
 auf die erforderlichen
 Masse zugeschnittenen
@@ -5811,8 +6222,8 @@ werden.
 Friesen oder Profilieren
 
 – gefrieste oder profilierte Leisten und Friese
-Holz für Zündhölzer,
 Herstellen aus Holz jeder
+Holz für Zündhölzer,
 vorgerichtet; Holznägel
 Position, ausgenommen
 für Schuhe
@@ -5840,13 +6251,11 @@ Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 
-80
-
-(4)
+87
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -5930,13 +6339,15 @@ gestellte Ware und
 ex 4818
 ex 4819
 
-(4)
+88
 
-81
+(4)
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -5981,9 +6392,9 @@ Kalender, deren auswechselbarer Block auf
 einer Unterlage angebracht ist, die nicht aus
 Papier oder Pappe besteht
 
-82
-
 oder
+
+(4)
 
 – bei dem der Wert aller
 verwendeten Vormaterialien 50 v. H. des
@@ -6012,11 +6423,11 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
-(4)
+89
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -6054,6 +6465,8 @@ ex 5006
 31
 32
 
+90
+
 Abfälle von Seide (einschliesslich nicht abhaspelbare Kokons,
 Garnabfälle und Reissspinnstoff), gekrempelt
 oder gekämmt
@@ -6086,11 +6499,11 @@ Garnen32
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
-83
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -6143,17 +6556,17 @@ Position wie die hergestellte Ware
 
 33
 
-84
-
 oder
 
 (4)
 
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
+91
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -6212,6 +6625,8 @@ oder
 35
 36
 
+92
+
 oder
 
 (4)
@@ -6220,11 +6635,11 @@ Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
-85
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -6271,8 +6686,6 @@ Kautschukfäden
 37
 38
 
-86
-
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
@@ -6294,9 +6707,11 @@ Garnen38
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
+93
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -6347,17 +6762,19 @@ Position wie die hergestellte Ware
 
 39
 
+94
+
 oder
 
 (4)
 
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
-87
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -6414,8 +6831,6 @@ oder
 41
 42
 
-88
-
 oder
 
 (4)
@@ -6424,9 +6839,11 @@ Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
+95
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -6454,6 +6871,8 @@ Kautschukfäden
 
 43
 44
+
+96
 
 oder
 
@@ -6491,11 +6910,11 @@ Garnen44
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
-89
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -6548,8 +6967,6 @@ oder gekämmt oder
 anders für die Spinnerei bearbeitet,
 – natürlichen Spinnfasern, nicht gekrempelt
 oder gekämmt oder
-nicht anders für die
-Spinnerei bearbeitet,
 – andere
 
 5501–5507
@@ -6558,14 +6975,14 @@ Spinnerei bearbeitet,
 45
 46
 
-90
+Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
-Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+97
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -6584,6 +7001,8 @@ oder
 
 (4)
 
+nicht anders für die
+Spinnerei bearbeitet,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Vormaterialien für die
 Papierherstellung
@@ -6591,6 +7010,8 @@ Papierherstellung
 
 47
 48
+
+98
 
 Gewebe aus synthetischen
 oder künstlichen Spinnfasern:
@@ -6626,11 +7047,11 @@ hergestellten Ware nicht
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
-91
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -6654,8 +7075,6 @@ ausgenommen:
 
 49
 50
-
-92
 
 Filze, auch getränkt,
 bestrichen, überzogen
@@ -6696,9 +7115,11 @@ hergestellten Ware nicht
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
+99
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -6725,6 +7146,8 @@ oder
 
 51
 52
+
+100
 
 Fäden und Kordeln aus
 Kautschuk mit einem
@@ -6757,11 +7180,11 @@ Papierherstellung
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
-93
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -6829,8 +7252,6 @@ Spinnstoffen:
 54
 55
 
-94
-
 oder
 
 (4)
@@ -6843,9 +7264,11 @@ Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
+101
+
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -6866,6 +7289,8 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 56
 57
+
+102
 
 oder
 
@@ -6904,11 +7329,11 @@ Filamenten,
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
-95
-
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -6947,8 +7372,6 @@ Kautschukfäden
 58
 59
 
-96
-
 Herstellen aus einfachen
 Garnen58
 Herstellen aus59
@@ -6961,13 +7384,23 @@ Spinnerei bearbeitet,
 oder
 – chemischen Vormaterialien oder Spinnmasse
 oder
+Bedrucken mit mindestens zwei Vor- oder
+Nachbehandlungen
+(wie Reinigen, Bleichen, Merzerisieren,
+Thermofixieren, Aufhellen, Kalandrieren,
+krumpfecht Ausrüsten,
+Fixieren, Dekatieren,
+Imprägnieren, Ausbessern und Noppen),
+wenn der Wert des
 
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+
+103
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -6988,6 +7421,10 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 5901
 
+5902
+
+104
+
 Tapisserien, handgewebt
 (Gobelins, Flandrische
 Gobelins, Aubusson,
@@ -6999,35 +7436,10 @@ konfektioniert
 Stickereien als Meterware, Streifen oder als
 Motive
 
-Gewebe, mit Leim oder
-stärkehaltigen Stoffen
-bestrichen, von der zum
-Einbinden von Büchern,
-zum Herstellen von
-Futteralen, Kartonagen
-oder zu ähnlichen Zwecken verwendeten Art;
-Pausleinwand; präparierte
-Malleinwand; Bougram
-und ähnliche Erzeugnisse
-für die Hutmacherei
-
 oder
 
-(4)
-
-Bedrucken mit mindestens zwei Vor- oder
-Nachbehandlungen (wie
-Reinigen, Bleichen,
-Merzerisieren, Thermofixieren, Aufhellen,
-Kalandrieren, krumpfecht
-Ausrüsten, Fixieren,
-Dekatieren, Imprägnieren,
-Ausbessern und Noppen),
-wenn der Wert des
-verwendeten unbedruckten Gewebes 47,5 v. H.
-des Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
+verwendeten unbedruckten Gewebes 47,5
+v. H. des Ab-WerkPreises der hergestellten Ware nicht überschreitet
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
@@ -7042,27 +7454,17 @@ hergestellten Ware
 nicht überschreitet
 Herstellen aus Garnen
 
-97
-
-0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-5902
-
+Gewebe, mit Leim oder
+stärkehaltigen Stoffen
+bestrichen, von der zum
+Einbinden von Büchern,
+zum Herstellen von
+Futteralen, Kartonagen
+oder zu ähnlichen Zwecken verwendeten Art;
+Pausleinwand; präparierte
+Malleinwand; Bougram
+und ähnliche Erzeugnisse
+für die Hutmacherei
 Reifencordgewebe aus
 hochfesten Garnen aus
 Nylon oder anderen
@@ -7076,59 +7478,14 @@ von nicht mehr als
 – andere
 Herstellen aus chemischen Vormaterialien oder
 aus Spinnmasse
-Gewebe, mit Kunststoff
-Herstellen aus Garnen
-getränkt, bestrichen,
-oder
-überzogen oder mit Lagen
-aus Kunststoff versehen, Bedrucken mit mindestens zwei Vor- oder
-andere als solche der
-Nachbehandlungen (wie
-Position 5902
-Reinigen, Bleichen,
-Merzerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
-Ausrüsten, Fixieren,
-Dekatieren, Imprägnieren,
-Ausbessern und Noppen),
-wenn der Wert des
-verwendeten unbedruckten Gewebes 47,5 v. H.
-des Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-Herstellen aus60
-Linoleum, auch zugeschnitten; Bodenbeläge,
-bestehend aus einer
-Spinnstoffunterlage mit
-einer Deckschicht oder
-einem Überzug, auch
-zugeschnitten
-Wandverkleidungen aus
-Spinnstoffen:
-– mit Kunststoff geHerstellen aus Garnen
-tränkt, bestrichen,
-überzogen oder mit
-Lagen aus Kautschuk,
-Kunststoff oder anderem Material versehen
-
-5903
-
-5904
-
-5905
-
-60
-
-98
-
-oder
 
 (4)
 
-Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -7143,7 +7500,55 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
+5903
+
+Gewebe, mit Kunststoff
+getränkt, bestrichen,
+überzogen oder mit Lagen
+aus Kunststoff versehen,
+andere als solche der
+Position 5902
+
+5904
+
+Linoleum, auch zugeschnitten; Bodenbeläge,
+bestehend aus einer
+Spinnstoffunterlage mit
+einer Deckschicht oder
+einem Überzug, auch
+zugeschnitten
+Wandverkleidungen aus
+Spinnstoffen:
+– mit Kunststoff getränkt, bestrichen,
+überzogen oder mit
+Lagen aus Kautschuk,
+Kunststoff oder anderem Material versehen
 – andere
+
+Herstellen aus Garnen
+oder
+Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren, Thermofixieren,
+Aufhellen, Kalandrieren,
+krumpfecht Ausrüsten,
+Fixieren, Dekatieren,
+Imprägnieren, Ausbessern
+und Noppen), wenn der
+Wert des verwendeten
+unbedruckten Gewebes
+47,5 v. H. des Ab-WerkPreises der hergestellten
+Ware nicht überschreitet
+Herstellen aus60
+
+5905
+
+60
+61
+
+oder
+
+(4)
+
+Herstellen aus Garnen
 
 Herstellen aus61
 – Kokosgarnen,
@@ -7152,7 +7557,35 @@ Herstellen aus61
 künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
 oder nicht anders für
 die Spinnerei bearbeitet, oder
-– chemischen Vormaterialien oder Spinnmasse
+– chemischen Vormate-
+
+Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+
+105
+
+0.632.401.3
+
+Zolltarife
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+oder
+
+(4)
+
+rialien oder Spinnmasse
 oder
 Bedrucken mit mindestens zwei Vor- oder
 Nachbehandlungen (wie
@@ -7166,15 +7599,13 @@ verwendeten unbedruckten Gewebes 47,5 v. H.
 des Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-
 5906
 
-61
+5907
+
 62
 
-oder
-
-(4)
+106
 
 Kautschutierte Gewebe,
 andere als solche der
@@ -7187,15 +7618,29 @@ oder gekämmt oder
 nicht anders für die
 Spinnerei bearbeitet,
 oder
-
+– chemischen Vormaterialien oder Spinnmasse
+– andere Gewebe aus
+Herstellen aus chemisynthetischem Filaschen Vormaterialien
+mentgarn, mit einem
+Anteil an textilen Materialien von mehr als
+90 GHT
+– andere
+Herstellen aus Garnen
+Andere Gewebe, getränkt, Herstellen aus Garnen
+bestrichen oder überzooder
+gen; bemalte Gewebe für
+Bedrucken mit mindesTheaterdekorationen,
+Atelierhintergründe oder tens zwei Vor- oder
+Nachbehandlungen (wie
+dergleichen
+Reinigen, Bleichen,
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-
-99
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -7210,34 +7655,10 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
-5907
-
-5908
-
-100
-
-– andere Gewebe aus
-synthetischem Filamentgarn, mit einem
-Anteil an textilen Materialien von mehr als
-90 GHT
-– andere
-Andere Gewebe, getränkt,
-bestrichen oder überzogen; bemalte Gewebe für
-Theaterdekorationen,
-Atelierhintergründe oder
-dergleichen
-
 oder
 
-– chemischen Vormaterialien oder Spinnmasse
-Herstellen aus chemischen Vormaterialien
+(4)
 
-Herstellen aus Garnen
-Herstellen aus Garnen
-oder
-Bedrucken mit mindestens zwei Vor- oder
-Nachbehandlungen (wie
-Reinigen, Bleichen,
 Merzerisieren, Thermofixieren, Aufhellen,
 Kalandrieren, krumpfecht
 Ausrüsten, Fixieren,
@@ -7248,6 +7669,12 @@ verwendeten unbedruckten Gewebes 47,5 v. H.
 des Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
+5908
+
+5909–5911
+
+63
+64
 
 Dochte, gewebt, geflochten, gewirkt oder gestrickt, aus Spinnstoffen,
 für Lampen, Kocher,
@@ -7262,12 +7689,28 @@ Glühstrümpfe
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
+Waren des technischen
+Bedarfs aus Spinnstoffen:
+– Polierscheiben und Herstellen aus Garnen,
+ringe, andere als aus
+Abfällen von Geweben
+Filz der Position 5911 oder Lumpen der Position
+6310
+– Gewebe, auch verfilzt, Herstellen aus63
+von der auf Papierma- – Kokosgarnen,
+schinen oder zu ande– folgenden Vormateriaren technischen Zwelien:
+cken verwendeten Art,
+– Garne aus Polytetraauch getränkt oder befluorethylen64,
+strichen, schlauchför– Garne aus Polyamig oder endlos, mit
 
-(4)
+Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+Die Verwendung dieser Ware ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt.
+
+107
 
 0.632.401.3
 
-Protokoll Nr. 3
+Zolltarife
 
 HS-Position
 
@@ -7282,15 +7725,6 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
-5909–5911
-
-Waren des technischen
-Bedarfs aus Spinnstoffen:
-– Polierscheiben und ringe, andere als aus
-Filz der Position 5911
-– Gewebe, auch verfilzt,
-von der auf Papiermaschinen oder zu anderen technischen Zwecken verwendeten Art,
-auch getränkt oder bestrichen, schlauchförmig oder endlos, mit
 einfacher oder mehrfacher Kette und/oder
 einfachem oder mehrfachem Schuss oder
 flach gewebt, mit
@@ -7299,24 +7733,19 @@ und/oder mehrfachem
 Schuss der Position
 5911
 
-63
-64
+– andere
+
 65
 66
+67
+
+108
 
 oder
 
 (4)
 
-Herstellen aus Garnen,
-Abfällen von Geweben
-oder Lumpen der Position
-6310
-Herstellen aus63
-– Kokosgarnen,
-– folgenden Vormaterialien:
-– Garne aus Polytetrafluorethylen64,
-– Garne aus Polyamid, gezwirnt und
+mid, gezwirnt und
 bestrichen, getränkt
 oder überzogen mit
 Phenolharz,
@@ -7330,46 +7759,6 @@ Isophthalsäure,
 aus Poly(pPhenylenterephthalamid),
 – Garne aus Glasfasern, bestrichen mit
 Phenoplast und umsponnen mit Acrylfasern66,
-
-Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-Die Verwendung dieser Ware ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt.
-Die Verwendung dieser Ware ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt.
-Die Verwendung dieser Ware ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt.
-
-101
-
-0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-– andere
-
-Kapitel 60
-
-67
-68
-
-102
-
-Gewirke und Gestricke
-
-oder
-
-(4)
-
 – Monofile aus Copolyester, aus einem
 Polyester, einem
 Terephthalsäureharz, 1,4Cyclohexandincthanol und Isophthalsäure bestehend,
@@ -7383,28 +7772,16 @@ Spinnmasse
 Herstellen aus67
 – Kokosgarnen,
 – natürlichen Fasern,
-– synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt
-oder gekämmt oder
-nicht anders für die
-Spinnerei bearbeitet,
-oder
-– chemischen Vormaterialien oder Spinnmasse
-Herstellen aus68
-– natürlichen Fasern,
-– synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt
-oder gekämmt oder
-nicht anders für die
-Spinnerei bearbeitet,
-oder
 
-Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+Die Verwendung dieser Ware ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt.
+Die Verwendung dieser Ware ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -7423,7 +7800,17 @@ oder
 
 (4)
 
+– synthetischen oder
+künstlichen Spinnfasern, nicht gekrempelt
+oder gekämmt oder
+nicht anders für die
+Spinnerei bearbeitet,
+oder
 – chemischen Vormaterialien oder Spinnmasse
+Kapitel 60
+
+Gewirke und Gestricke
+
 Kapitel 61
 
 Bekleidung und Bekleidungszubehör, aus Gewirken oder Gestricken:
@@ -7434,18 +7821,12 @@ mehr zugeschnittenen
 oder abgepassten gewirkten oder gestrickten Teilen
 – andere
 
-ex Kapitel 62 Bekleidung und Bekleidungszubehör, ausgenommen aus Gewirken
-oder Gestricken, ausgenommen:
-
+68
 69
 70
 71
-72
-73
 
-Herstellen aus Garnen69 70
-
-Herstellen aus71
+Herstellen aus68
 – natürlichen Fasern,
 – synthetischen oder
 künstlichen Spinnfasern, nicht gekrempelt
@@ -7454,19 +7835,24 @@ nicht anders für die
 Spinnerei bearbeitet,
 oder
 – chemischen Vormaterialien oder Spinnmasse
-Herstellen aus Garnen72 73
 
+Herstellen aus Garnen69 70
+
+Herstellen aus71
+– natürlichen Fasern,
+– synthetischen oder
+künstlichen Spinnfasern, nicht gekrempelt
+
+Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Siehe Bemerkung 6.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-Siehe Bemerkung 6.
 
-103
+109
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -7481,15 +7867,24 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
-ex 6202,
-ex 6204,
-ex 6206,
-ex 6209 und
-ex 6211
+oder
 
+(4)
+
+oder gekämmt oder
+nicht anders für die
+Spinnerei bearbeitet,
+oder
+– chemischen Vormaterialien oder Spinnmasse
+ex Kapitel 62 Bekleidung und Bekleidungszubehör, ausgenommen aus Gewirken
+oder Gestricken, ausgenommen:
+ex 6202,
 Bekleidung für Frauen,
-Mädchen oder Kleinkinder, bestickt; anderes
-konfektioniertes Bekleidungszubehör für Kleinkinder, bestickt
+ex 6204,
+Mädchen oder Kleinkinex 6206,
+der, bestickt; anderes
+ex 6209 und konfektioniertes Bekleiex 6211
+dungszubehör für Kleinkinder, bestickt
 
 ex 6210 und
 ex 6216
@@ -7498,6 +7893,25 @@ Feuerschutzausrüstung
 aus Geweben, mit einer
 Folie aus aluminisiertem
 Polyester überzogen
+
+6213 und
+6214
+
+Taschentücher, Ziertaschentücher, Schals,
+Umschlagtücher, Halstücher, Kragenschoner,
+Kopftücher, Schleier und
+ähnliche Waren:
+
+72
+73
+74
+75
+76
+77
+
+110
+
+Herstellen aus Garnen72 73
 
 Herstellen aus Garnen74
 oder
@@ -7517,51 +7931,18 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet77
 
-6213 und
-6214
-
-Taschentücher, Ziertaschentücher, Schals,
-Umschlagtücher, Halstücher, Kragenschoner,
-Kopftücher, Schleier und
-ähnliche Waren:
-– bestickt
-
-74
-75
-76
-77
-78
-79
-80
-
-104
-
-oder
-
-(4)
-
-Herstellen aus ungebleichten einfachen
-Garnen78 79
-oder
-Herstellen aus nicht
-bestickten Geweben,
-wenn der Wert der verwendeten nicht bestickten
-Gewebe 40 v. H. des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet80
-
-Siehe Bemerkung 6.
-Siehe Bemerkung 6.
-Siehe Bemerkung 6.
-Siehe Bemerkung 6.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+Siehe Bemerkung 6.
+Siehe Bemerkung 6.
+Siehe Bemerkung 6.
 Siehe Bemerkung 6.
 Siehe Bemerkung 6.
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -7576,8 +7957,18 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
-– andere
+– bestickt
 
+Herstellen aus ungebleichten einfachen
+Garnen78 79
+oder
+Herstellen aus nicht
+bestickten Geweben,
+wenn der Wert der verwendeten nicht bestickten
+Gewebe 40 v. H. des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet80
 Herstellen aus ungebleichten einfachen
 Garnen81 82
 oder
@@ -7593,12 +7984,16 @@ verwendeten unbedruckten Gewebes der Positionen 6213 und 6214
 47,5 v. H. des Ab-WerkPreises der hergestellten
 Ware nicht überschreitet
 
+– andere
+
 6217
 
+78
+79
+80
 81
 82
 83
-84
 
 Anderes konfektioniertes
 Bekleidungszubehör;
@@ -7612,25 +8007,19 @@ oder
 (4)
 
 Herstellen aus Garnen83
-oder
-Herstellen aus nicht
-bestickten Geweben,
-wenn der Wert der verwendeten nicht bestickten
-Gewebe 40 v. H. des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet84
 
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Siehe Bemerkung 6.
 Siehe Bemerkung 6.
+Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+Siehe Bemerkung 6.
 Siehe Bemerkung 6.
 
-105
+111
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -7647,12 +8036,19 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 oder
 
-(4)
-
-Herstellen aus Garnen85
 oder
 Herstellen aus nicht
+bestickten Geweben,
+wenn der Wert der verwendeten nicht bestickten
+Gewebe 40 v. H. des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet84
+– Feuerschutzausrüstung Herstellen aus Garnen85
+aus Geweben, mit einer oder
+Folie aus aluminisiertem Polyester überzo- Herstellen aus nicht
 überzogenen Geweben,
+gen
 wenn der Wert der verwendeten nicht überzogenen Gewebe 40 v. H. des
 Ab-Werk-Preises der
 hergestellten Ware nicht
@@ -7669,43 +8065,39 @@ hergestellten Ware
 nicht überschreitet
 – andere
 Herstellen aus Garnen87
-– Feuerschutzausrüstung
-aus Geweben, mit einer
-Folie aus aluminisiertem Polyester überzogen
-
 ex Kapitel 63 Andere konfektionierte
 Spinnstoffwaren; Warenzusammenstellungen;
 Altwaren und Lumpen;
 ausgenommen:
 6301–6304
 
+84
 85
 86
 87
-88
 
-106
+112
+
+Decken, Bettwäsche usw.;
+Gardinen usw.; andere
+Waren zur Innenausstattung:
+
+Siehe Bemerkung 6.
+Siehe Bemerkung 6.
+Siehe Bemerkung 6.
+Siehe Bemerkung 6.
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 
-Decken, Bettwäsche usw.;
-Gardinen usw.; andere
-Waren zur Innenausstattung:
-– aus Filz oder VliesHerstellen aus88
-stoffen
-– natürlichen Fasern oder
-– chemischen Vormaterialien oder Spinnmasse
-
-Siehe Bemerkung 6.
-Siehe Bemerkung 6.
-Siehe Bemerkung 6.
-Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+(4)
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -7720,6 +8112,12 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
+– aus Filz oder Vliesstoffen
+
+Herstellen aus88
+– natürlichen Fasern oder
+– chemischen Vormaterialien oder Spinnmasse
+
 – andere
 – bestickt
 
@@ -7727,17 +8125,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 6305
 
-Säcke und Beutel zu
-Verpackungszwecken
-
-6306
-
-Planen und Markisen;
-Zelte; Segel für Wasserfahrzeuge, für Surfbretter
-und für Landfahrzeuge;
-Campingausrüstungen:
-– aus Vliesstoffen
-
+88
 89
 90
 
@@ -7745,8 +8133,9 @@ Campingausrüstungen:
 92
 
 93
-94
-95
+
+Säcke und Beutel zu
+Verpackungszwecken
 
 oder
 
@@ -7775,9 +8164,7 @@ Spinnerei bearbeitet,
 oder
 – chemischen Vormaterialien oder Spinnmasse
 
-Herstellen aus94 95
-– natürlichen Fasern oder
-
+Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Siehe Bemerkung 6.
 Für Waren aus Gewirken und Gestricken, weder gummielastisch noch kautschutiert,
 durch Zusammennähen oder anderes Zusammenfügen der gewirkten (zugeschnittenen
@@ -7787,14 +8174,12 @@ Für Waren aus Gewirken und Gestricken, weder gummielastisch noch kautschutiert,
 durch Zusammennähen oder anderes Zusammenfügen der gewirkten (zugeschnittenen
 oder abgepassten) Teile hergestellt, siehe Bemerkung 6.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-Siehe Bemerkung 6.
 
-107
+113
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -7808,6 +8193,14 @@ Ursprungseigenschaft, die Ursprung verleihen
 (2)
 
 (3)
+
+6306
+
+Planen und Markisen;
+Zelte; Segel für Wasserfahrzeuge, für Surfbretter
+und für Landfahrzeuge;
+Campingausrüstungen:
+– aus Vliesstoffen
 
 – andere
 6307
@@ -7828,10 +8221,23 @@ oder Servietten oder
 ähnlichen Spinnstoffwaren, in Aufmachungen
 für den Einzelverkauf
 
+ex Kapitel 64 Schuhe, Gamaschen und
+ähnliche Waren; Teile
+davon, ausgenommen:
+
+94
+95
+96
+97
+
+114
+
 oder
 
 (4)
 
+Herstellen aus94 95
+– natürlichen Fasern oder
 – chemischen Vormaterialien oder Spinnmasse
 Herstellen aus ungebleichten einfachen
 Garnen96 97
@@ -7850,37 +8256,23 @@ werden, wenn ihr Gesamtwert 15 v.H. des
 Ab-Werk-Preises der
 Warenzusammenstellung
 nicht überschreitet
-
-ex Kapitel 64 Schuhe, Gamaschen und
-ähnliche Waren; Teile
-davon, ausgenommen:
-
-6406
-
-96
-97
-
-108
-
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Zusammensetzungen aus
 Schuhoberteilen, die mit
 einer Brandsohle oder
 anderen Bodenteilen
 verbunden sind, der
 Position 6406
-Herstellen aus VormateriSchuhteile (einschliesslich Schuhoberteile, auch alien jeder Position,
-an Sohlen befestigt, nicht ausgenommen aus Vorjedoch an Laufsohlen);
-materialien derselben
-Einlegesohlen, Fersenstü- Position wie die hergecke und ähnliche heraus- stellte Ware
-nehmbare Waren; Gamaschen und ähnliche Waren
-sowie Teile davon
 
+Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+Siehe Bemerkung 6.
 Wegen der besonderen Vorschrift für Erzeugnisse, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
 Siehe Bemerkung 6.
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -7894,6 +8286,18 @@ Ursprungseigenschaft, die Ursprung verleihen
 (2)
 
 (3)
+
+6406
+
+Schuhteile (einschliesslich Schuhoberteile, auch
+an Sohlen befestigt, nicht
+jedoch an Laufsohlen);
+Einlegesohlen, Fersenstücke und ähnliche herausnehmbare Waren; Gamaschen und ähnliche Waren
+sowie Teile davon
+
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
 
 ex Kapitel 65 Kopfbedeckungen und
 Teile davon, ausgenommen:
@@ -7924,6 +8328,8 @@ Federn oder Daunen;
 künstliche Blumen;
 Waren aus Menschenhaaren
 
+98
+
 oder
 
 (4)
@@ -7945,35 +8351,13 @@ Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 
-ex Kapitel 68 Waren aus Steinen, Gips,
-Zement, Asbest, Glimmer
-oder ähnlichen Stoffen,
-ausgenommen:
-ex 6803
-ex 6812
-
-98
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-Herstellen aus bearbeiteWaren aus Tonschiefer
-tem Schiefer
-oder aus Pressschiefer
-Waren aus Asbest; Waren Herstellen aus Vormaterialien jeder Position
-aus Mischungen auf der
-Grundlage von Asbest
-oder aus Mischungen auf
-der Grundlage von Asbest
-und Magnesiumcarbonat
-
 Siehe Bemerkung 6.
 
-109
+115
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -7988,17 +8372,36 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
+oder
+
+ex Kapitel 68 Waren aus Steinen, Gips,
+Zement, Asbest, Glimmer
+oder ähnlichen Stoffen,
+ausgenommen:
+ex 6803
+ex 6812
+
 ex 6814
-
-Waren aus Glimmer,
-einschliesslich agglomerierter oder rekonstituierter Glimmer, auf Unterlagen aus Papier, Pappe
-oder aus anderen Stoffen
-
-Herstellen aus bearbeitetem Glimmer (einschliesslich agglomeriertem oder
-rekonstituiertem Glimmer)
 
 Kapitel 69
 
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+Herstellen aus bearbeiteWaren aus Tonschiefer
+tem Schiefer
+oder aus Pressschiefer
+Waren aus Asbest; Waren Herstellen aus Vormaterialien jeder Position
+aus Mischungen auf der
+Grundlage von Asbest
+oder aus Mischungen auf
+der Grundlage von Asbest
+und Magnesiumcarbonat
+Waren aus Glimmer,
+Herstellen aus bearbeiteeinschliesslich agglome- tem Glimmer (einschliessrierter oder rekonstituier- lich agglomeriertem oder
+ter Glimmer, auf Unterla- rekonstituiertem Glimgen aus Papier, Pappe
+mer)
+oder aus anderen Stoffen
 Keramische Waren
 
 Herstellen aus Vormaterialien jeder Position,
@@ -8018,54 +8421,30 @@ ex 7004 und
 ex 7005
 7006
 
-7007
-
-7008
-7009
-
-99
-
-110
+116
 
 Glas mit absorbierender
 Schicht
+
 Glas der Position 7003,
 7004 oder 7005, gebogen,
 mit bearbeiteten Kanten,
 graviert, gelocht, emailliert oder anders bearbeitet, jedoch weder gerahmt
 noch in Verbindung mit
 anderen Stoffen:
-– Glasplatten (Substrate)
-von einer dielektrischen Metallschicht
+– Glasplatten (Substrate) Herstellen aus Glasplatten
+von einer dielektri(Substraten) der Position
+schen Metallschicht
+7006
 überzogen, nach den
-Normen des SEMII
-Halbleiter99
-– andere
-
-oder
 
 (4)
 
-Herstellen aus Glasplatten
-(Substraten) der Position
-7006
-
-Herstellen aus Vormaterialien der Position 7001
-Vorgespanntes Einschich- Herstellen aus Vormateriten Sicherheitsglas und
-alien der Position 7001
-Mehrschichten Sicherheitsglas (Verbundglas)
-Mehrschichtige IsolierHerstellen aus Vormateriverglasungen
-alien der Position 7001
-Herstellen aus VormateriSpiegel aus Glas, auch
-alien der Position 7001
-gerahmt, einschliesslich
-Rückspiegel
-
-SEMII – Semiconductor Equipment and Materials Institute Incorporated.
-
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -8080,30 +8459,45 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
-7010
-
-Flaschen, Glasballons,
-Korbflaschen, Flakons,
-Krüge, Töpfe, Röhrchen,
-Ampullen und andere
-Behältnisse aus Glas, zu
-Transport- oder Verpackungszwecken; Konservengläser; Stopfen,
-Deckel und andere Verschlüsse, aus Glas
-
-7013
-
-ex 7019
-
 oder
 
 (4)
 
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-oder
+Normen des SEMII
+Halbleiter99
+– andere
+7007
+
+7008
+7009
+7010
+
+7013
+
+99
+
+Herstellen aus Vormaterialien der Position 7001
+Vorgespanntes Einschich- Herstellen aus Vormaterialien der Position 7001
+ten Sicherheitsglas und
+Mehrschichten Sicherheitsglas (Verbundglas)
+Herstellen aus VormateriMehrschichtige Isolieralien der Position 7001
+verglasungen
+Herstellen aus VormateriSpiegel aus Glas, auch
+alien der Position 7001
+gerahmt, einschliesslich
+Rückspiegel
+Flaschen, Glasballons,
+Herstellen aus VormateriKorbflaschen, Flakons,
+alien jeder Position,
+Krüge, Töpfe, Röhrchen, ausgenommen aus VorAmpullen und andere
+materialien derselben
+Behältnisse aus Glas, zu
+Position wie die hergeTransport- oder Verpastellte Ware
+ckungszwecken; Konser- oder
+vengläser; Stopfen,
 Schleifen von Glaswaren,
-wenn ihr Gesamtwert 50
+Deckel und andere Verwenn ihr Gesamtwert 50
+schlüsse, aus Glas
 v. H. des Ab-WerkPreises der hergestellten
 Ware nicht überschreitet
 Glaswaren zur VerwenHerstellen aus Vormateridung bei Tisch, in der
@@ -8121,21 +8515,14 @@ oder
 mit der Hand ausgeführtes
 Verzieren (ausgenommen
 Siebdruck) von mundgeblasenen Glaswaren,
-wenn ihr Gesamtwert 50
-v. H. des Ab-WerkPreises der hergestellten
-Ware nicht überschreitet
-Waren aus Glasfasern
-Herstellen aus
-(ausgenommen Garne)
-– ungefärbten Glasstapelfasern, Glasseidensträngen (Rovings)
-oder Garnen, geschnittenem Textilglas oder
-– Glaswolle
 
-111
+SEMII – Semiconductor Equipment and Materials Institute Incorporated.
+
+117
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -8149,6 +8536,11 @@ Ursprungseigenschaft, die Ursprung verleihen
 (2)
 
 (3)
+
+ex 7019
+
+Waren aus Glasfasern
+(ausgenommen Garne)
 
 ex Kapitel 71 Echte Perlen oder Zuchtperlen, Edelsteine oder
 Schmucksteine, Edelmetalle, Edelmetallplattierungen und Waren daraus;
@@ -8165,15 +8557,20 @@ Edelmetalle:
 und 7110
 – in Rohform
 
-ex 7107,
-ex 7109 und
-ex 7111
-7116
+– als Halbzeug oder
+Pulver
 
-112
+118
 
 oder
 
+wenn ihr Gesamtwert 50
+v. H. des Ab-WerkPreises der hergestellten
+Ware nicht überschreitet
+Herstellen aus
+– ungefärbten Glasstapelfasern, Glasseidensträngen (Rovings)
+oder Garnen, geschnittenem Textilglas oder
+– Glaswolle
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
@@ -8198,26 +8595,15 @@ oder
 Legieren von Edelmetallen der Position 7106,
 7108 oder 7110 untereinander oder mit unedlen
 Metallen
-Herstellen aus Edel– als Halbzeug oder
-metallen in Rohform
-Pulver
-Metalle, mit Edelmetallen Herstellen aus mit Edelplattiert, als Halbzeug
-metallen plattierten
-Metallen, in Rohform
-Waren aus echten Perlen Herstellen, bei dem der
-Wert der verwendeten
-oder Zuchtperlen, aus
-Vormaterialien 50 v. H.
-Edelsteinen oder
-des Ab-Werk-Preises des
-Schmucksteinen (natürlichen, synthetischen oder Erzeugnisses nicht überschreitet
-rekonstituierten)
+Herstellen aus Edelmetallen in Rohform
 
 (4)
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -8232,10 +8618,23 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
-7117
+ex 7107,
+ex 7109 und
+ex 7111
+7116
 
+Metalle, mit Edelmetallen Herstellen aus mit Edelplattiert, als Halbzeug
+metallen plattierten
+Metallen, in Rohform
+Waren aus echten Perlen Herstellen, bei dem der
+oder Zuchtperlen, aus
+Wert der verwendeten
+Edelsteinen oder
+Vormaterialien 50 v. H.
+Schmucksteinen (natürdes Ab-Werk-Preises des
+lichen, synthetischen oder Erzeugnisses nicht überrekonstituierten)
+schreitet
 Modeschmuck
-
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
@@ -8249,64 +8648,48 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-ex Kapitel 72 Eisen und Stahl; ausgenommen:
-
-7207
-
-Halbzeug aus Eisen oder
-nicht legiertem Stahl
-
-7208–7216
-
-Flachgewalzte Erzeugnisse, Walzdraht, Stabstahl
-und Profile aus Eisen oder
-nicht legiertem Stahl
-
-7217
-
-Draht aus Eisen oder nicht
-legiertem Stahl
-
-ex 7218
-7219–7222
-
-Halbzeug, flachgewalzte
-Erzeugnisse, Walzdraht,
-Stabstahl und Profile aus
-nicht rostendem Stahl
-
-7223
-
-Draht aus nicht rostendem
-Stahl
+7117
 
 oder
 
 (4)
 
+ex Kapitel 72 Eisen und Stahl; ausgenommen:
+
+7207
+
+7208–7216
+
+7217
+ex 7218
+7219–7222
+
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
-Herstellen aus Vormaterialien der Position 7201,
+Halbzeug aus Eisen oder Herstellen aus Vormaterinicht legiertem Stahl
+alien der Position 7201,
 7202, 7203, 7204 oder
 7205
-Herstellen aus nichtrostendem Stahl in Rohblöcken (Ingots) oder
+Flachgewalzte Erzeugnis- Herstellen aus nichtse, Walzdraht, Stabstahl
+rostendem Stahl in Rohund Profile aus Eisen oder blöcken (Ingots) oder
+nicht legiertem Stahl
 anderen Rohformen der
 Position 7206
-Herstellen aus Halbzeug
+Draht aus Eisen oder nicht Herstellen aus Halbzeug
+legiertem Stahl
 aus anderem legierten
 Stahl der Position 7207
-Herstellen aus nichtrostendem Stahl in Rohblöcken (Ingots) oder anderen Rohformen der
+Halbzeug, flachgewalzte Herstellen aus nichtrosErzeugnisse, Walzdraht,
+tendem Stahl in RohblöStabstahl und Profile aus cken (Ingots) oder andenicht rostendem Stahl
+ren Rohformen der
 Position 7218
-Herstellen aus Halbzeug
-aus anderem legierten
-Stahl der Position 7218
 
-113
+119
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -8321,25 +8704,30 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
-ex 7224,
-7225–7228
+7223
 
-Halbzeug, flachgewalzte
+Draht aus nicht rostendem Herstellen aus Halbzeug
+Stahl
+aus anderem legierten
+Stahl der Position 7218
+Halbzeug, flachgewalzte Herstellen aus Stahl in
+Rohblöcken (Ingots) oder
 Erzeugnisse, Walzdraht
-und Stabstahl, warmgewalzt, in Ringen regellos
-aufgehaspelt; Profile, aus
+anderen Rohformen der
+und Stabstahl, warmgewalzt, in Ringen regellos Position 7206, 7218 oder
+aufgehaspelt; Profile, aus 7224
 anderem legierten Stahl;
 Hohlbohrerstäbe aus
 legiertem oder nicht
 legiertem Stahl
 Draht aus anderem
+Herstellen aus Halbzeug
 legierten Stahl
+aus anderem legierten
+Stahl der Position 7224
 
-Herstellen aus Stahl in
-Rohblöcken (Ingots) oder
-anderen Rohformen der
-Position 7206, 7218 oder
-7224
+ex 7224,
+7225–7228
 
 7229
 
@@ -8348,9 +8736,6 @@ Stahl, ausgenommen:
 
 oder
 
-Herstellen aus Halbzeug
-aus anderem legierten
-Stahl der Position 7224
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
@@ -8388,13 +8773,15 @@ Gusseisen) oder Stahl
 7304, 7305
 und 7306
 
-114
+120
 
 (4)
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -8468,11 +8855,11 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
-115
+121
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -8543,13 +8930,15 @@ Ab Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
-116
+122
 
 (4)
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -8616,11 +9005,11 @@ Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 
-117
+123
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -8671,7 +9060,7 @@ Blei in Rohform:
 – raffiniertes Blei
 – andere
 
-118
+124
 
 oder
 
@@ -8697,7 +9086,9 @@ nicht verwendet werden
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -8765,11 +9156,11 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
-119
+125
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -8820,7 +9211,7 @@ davon, aus unedlen
 Metallen; ausgenommen:
 8206
 
-120
+126
 
 Zusammenstellungen von
 Werkzeugen aus zwei
@@ -8857,7 +9248,9 @@ nicht überschreitet
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -8926,11 +9319,11 @@ Position wie die hergestellte Ware. Jedoch
 können Klingen und
 Griffe aus unedlen Metallen verwendet werden.
 
-121
+127
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -8980,7 +9373,7 @@ Statuetten und andere
 Ziergegenstände, aus
 unedlen Metallen
 
-122
+128
 
 oder
 
@@ -9010,7 +9403,9 @@ Ware nicht überschreitet
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -9105,11 +9500,11 @@ Vormaterialien 40 v. H.
 des Ab-Werk-Preises des
 Erzeugnisses nicht überschreitet
 
-123
+129
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -9139,7 +9534,7 @@ mit Fremdzündung
 
 ex 8413
 
-124
+130
 
 oder
 
@@ -9203,7 +9598,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -9286,11 +9683,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 25 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-125
+131
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -9352,7 +9749,7 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
-126
+132
 
 oder
 
@@ -9372,7 +9769,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -9441,11 +9840,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-127
+133
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -9478,7 +9877,7 @@ ex 8431
 
 8441
 
-128
+134
 
 oder
 
@@ -9536,7 +9935,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -9606,11 +10007,11 @@ Preises der Ware nicht
 wiegt
 überschreitet
 
-129
+135
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -9631,7 +10032,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 8480
 
-130
+136
 
 oder
 
@@ -9688,7 +10089,9 @@ Kunststoffe
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -9758,11 +10161,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 25 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-131
+137
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -9779,7 +10182,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 8487
 
-132
+138
 
 oder
 
@@ -9795,8 +10198,8 @@ Wert der verwendeten
 Vormaterialien 50 v. H.
 des Ab-Werk-Preises des
 Erzeugnisses nicht überschreitet
-– Maschinen, Apparate
 Herstellen, bei dem
+– Maschinen, Apparate
 und Geräte zum He– der Wert aller verwenben, Beladen, Entladen
 deten Vormaterialien
 oder Fördern
@@ -9826,7 +10229,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -9907,17 +10312,16 @@ Wert aller verwendeten
 DatenverarbeitungsmaVormaterialien 40 v. H.
 schinen
 des Ab-Werk-Preises des
-Erzeugnisses nicht überschreitet
 
 Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-133
+139
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -9934,6 +10338,15 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 ex 8517
 
+ex 8518
+
+8519
+
+140
+
+oder
+
+Erzeugnisses nicht überschreitet
 andere Sende- oder
 Herstellen, bei dem
 Empfangsgeräte für Töne, – der Wert aller verwenBilder oder andere Daten,
@@ -9969,14 +10382,6 @@ deten Vormaterialien
 ohne Ursprungseigenschaft den Wert aller
 verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet
 
-ex 8518
-
-8519
-
-134
-
-oder
-
 (4)
 
 Herstellen, bei dem
@@ -9993,7 +10398,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -10044,7 +10451,8 @@ und andere Tonträger
 40 v. H. des Ab-Werkoder ähnliche AufPreises der hergestellzeichnungsträger, mit
 ten Ware nicht überAufzeichnung, ausgeschreitet und
 nommen Waren des
-– innerhalb der oben
+–
+innerhalb der oben
 Kapitels 37;
 stehenden Begrenzung,
 der Wert aller verwendeten Vormaterialien
@@ -10067,11 +10475,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-135
+141
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -10125,7 +10533,7 @@ der Position 8541 oder
 überschreitet
 oder
 
-136
+142
 
 (4)
 
@@ -10143,7 +10551,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -10181,7 +10591,9 @@ Rundfunk oder das Fern40 v. H. des Ab-Werksehen, auch mit eingebauPreises der he
 ten Ware nicht überTonaufnahmegerät oder
 schreitet und
 Tonwiedergabegerät;
-Fernsehkameras, digitale – der Wert aller verwendeten Vormaterialien
+–
+der Wert aller verwenFernsehkameras, digitale
+deten Vormaterialien
 Fotoapparate und Videoohne Ursprungseigenkameraaufnahmegeräte;
 schaft den Wert aller
 oder
@@ -10204,11 +10616,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 25 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-137
+143
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -10263,17 +10675,17 @@ Positionen 8525–8528
 bestimmt:
 – erkennbar ausschliess- Herstellen, bei dem der
 lich oder hauptsächlich Wert aller verwendeten
-Vormaterialien 40 v. H.
 für Videogeräte zur
-des Ab-Werk-Preises des
-Bild- und TonaufErzeugnisses nicht überzeichnung oder schreitet
-wiedergabe bestimmt
+Vormaterialien 40 v. H.
+Bild- und Tonaufdes Ab-Werk-Preises des
+zeichnung oder Erzeugnisses nicht überwiedergabe bestimmt
+schreitet
 
 8528
 
 8529
 
-138
+144
 
 oder
 
@@ -10289,7 +10701,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -10357,11 +10771,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-139
+145
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -10407,7 +10821,7 @@ ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 – aus Kupfer
 
-140
+146
 
 oder
 
@@ -10429,7 +10843,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -10511,11 +10927,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 25 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-141
+147
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -10532,7 +10948,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 8544
 
-142
+148
 
 oder
 
@@ -10588,7 +11004,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -10662,7 +11080,7 @@ genannt noch inbegriffen
 Herstellen, bei dem
 elektronische Mikro– der Wert aller verwenschaltungen (Mikrodeten Vormaterialien
 bausteine)
-40 v. H. des Ab-WerkPreises der hergestellten Ware nicht überschreitet und
+40 v. H. des Ab-WerkPreises der hergestellten Ware nicht über-
 
 (4)
 
@@ -10670,11 +11088,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 25 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-143
+149
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -10693,6 +11111,7 @@ oder
 
 (4)
 
+schreitet und
 – innerhalb der oben
 stehenden Begrenzung,
 der Wert aller verwendeten Vormaterialien
@@ -10729,8 +11148,6 @@ Waren verwendeten Art;
 Zugkraftkarren, von der
 auf Bahnhöfen verwendeten Art; Teile davon
 
-144
-
 Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien 40 v. H.
@@ -10746,11 +11163,6 @@ verwendeten Vormaterialien 40 v. H. des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-
-Herstellen, bei dem
-der Wert der verwendeten Vormaterialien
-30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
-
 Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien 40 v. H.
@@ -10762,13 +11174,23 @@ jeder Position, ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 und
 
+– bei dem der Wert aller
+
+150
+
+Herstellen, bei dem
+der Wert der verwendeten Vormaterialien
+30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
+
 Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -10785,7 +11207,6 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 oder
 
-– bei dem der Wert aller
 verwendeten Vormaterialien 40 v. H.
 des Ab-Werk-Preises
 der hergestellten Ware
@@ -10822,8 +11243,7 @@ ger
 – der Wert aller verwendeten Vormaterialien
 ohne Ursprungseigenschaft den Wert aller
 verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet
-3
-– mehr als 50 cm
+– mehr als 50 cm3
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien
 40 v. H. des Ab-WerkPreises der hergestellten Ware nicht überschreitet und
@@ -10842,11 +11262,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 25 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-145
+151
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -10880,7 +11300,7 @@ Fahrzeuge aller Art;
 andere nicht selbstfahrende Fahrzeuge; Teile
 davon;
 
-146
+152
 
 oder
 
@@ -10925,7 +11345,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -11018,11 +11440,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-147
+153
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -11045,7 +11467,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 ex 9005
 
-148
+154
 
 Optische Fasern und
 Bündel aus optischen
@@ -11113,7 +11535,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -11178,11 +11602,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-149
+155
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -11203,7 +11627,7 @@ ex 9014
 
 9015
 
-150
+156
 
 oder
 
@@ -11255,7 +11679,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -11316,11 +11742,6 @@ Herstellen aus Vormaterialien jeder Position, einschliesslich anderer Vormateria
 Herstellen:
 – aus Vormaterialien
 jeder Position, ausgenommen aus Vormaterialien derselben Position wie die hergestellte Ware und
-– bei dem der Wert aller
-verwendeten Vormaterialien 40 v. H. des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
 
 (4)
 
@@ -11333,11 +11754,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 25 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-151
+157
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -11354,8 +11775,23 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 9019
 
-Apparate und Geräte für
+9020
+
+9024
+
+9025
+
+158
+
+oder
+
+– bei dem der Wert aller
+verwendeten Vormaterialien 40 v. H. des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
 Herstellen:
+Apparate und Geräte für
 Mechanotherapie; Massa- – aus Vormaterialien
 geapparate und -geräte;
 jeder Position, ausgeApparate und Geräte für
@@ -11405,29 +11841,6 @@ Pyrometer, Barometer,
 Erzeugnisses nicht überHygrometer und Psychro- schreitet
 meter, auch mit Registriervorrichtung, auch
 miteinander kombiniert
-Instrumente, Apparate
-Herstellen, bei dem der
-und Geräte zum Messen
-Wert aller verwendeten
-oder Überwachen von
-Vormaterialien 40 v. H.
-Durchfluss, Füllhöhe,
-des Ab-Werk-Preises des
-Druck oder anderen
-Erzeugnisses nicht überveränderlichen Grössen
-schreitet
-
-9020
-
-9024
-
-9025
-
-9026
-
-152
-
-oder
 
 (4)
 
@@ -11441,7 +11854,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -11456,31 +11871,43 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 (3)
 
-9027
+9026
 
-9028
-
-von Flüssigkeiten oder
-Gasen (z.B. Durchflussmesser, Flüssigkeitsstandoder Gasstandanzeiger,
-Manometer, Wärmemengenzähler), ausgenommen
 Instrumente, Apparate
-und Geräte der Position
-9014, 9015, 9028 oder
-9032
+und Geräte zum Messen
+oder Überwachen von
+Durchfluss, Füllhöhe,
+Druck oder anderen veränderlichen Grössen von
+Flüssigkeiten oder Gasen
+(z.B. Durchflussmesser,
+Flüssigkeitsstand- oder
+Gasstandanzeiger, Manometer, Wärmemengenzähler), ausgenommen Instrumente, Apparate und
+Geräte der Position 9014,
+9015, 9028 oder 9032
 Instrumente, Apparate
-und Geräte für physikalische oder chemische
-Untersuchungen (z.B.
-Polarimeter, Refraktometer, Spektrometer und
-Untersuchungsgeräte für
-Gase oder Rauch); Instrumente, Apparate und
-Geräte zum Bestimmen
-der Viskosität, Porosität,
-Dilatation, Oberflächenspannung oder dergleichen oder für kalorimetrische, akustische oder
-fotometrische Messungen
-(einschliesslich Belichtungsmesser); Mikrotome
+und Geräte für physikalische oder chemische Untersuchungen (z.B. Polarimeter, Refraktometer,
+Spektrometer und Untersuchungsgeräte für Gase
+oder Rauch); Instrumente,
+Apparate und Geräte zum
+Bestimmen der Viskosität, Porosität, Dilatation,
+Oberflächenspannung
+oder dergleichen oder für
+kalorimetrische, akustische oder fotometrische
+Messungen (einschliesslich Belichtungsmesser);
+Mikrotome
 Gaszähler, Flüssigkeitszähler oder Elektrizitätszähler, einschliesslich
 Eichzähler dafür:
 – Teile und Zubehör
+
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 40 v. H.
+des Ab-Werk-Preises des
+Erzeugnisses nicht überschreitet
+
+9027
+
+9028
 
 – andere
 
@@ -11507,11 +11934,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-153
+159
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -11536,7 +11963,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 9033
 
-154
+160
 
 Andere Zähler (z.B.
 Tourenzähler, Produktionszähler, Taxameter,
@@ -11609,7 +12036,9 @@ Erzeugnisses nicht überschreitet
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -11676,11 +12105,11 @@ Herstellen, bei dem
 der Wert der verwendeten Vormaterialien
 30 v. H. des Ab-WerkPreises des Erzeugnisses nicht überschreitet
 
-155
+161
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -11717,7 +12146,7 @@ versilbert oder aus
 Edelmetallplattierungen
 – andere
 
-156
+162
 
 oder
 
@@ -11767,7 +12196,9 @@ der Wert der verwendeten Vormaterialien
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -11854,11 +12285,11 @@ oder
 
 (4)
 
-157
+163
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -11900,7 +12331,7 @@ ex 9503
 
 ex 9506
 
-158
+164
 
 oder
 
@@ -11937,7 +12368,9 @@ Herstellen von Golfschlägern verwendet werden
 
 0.632.401.3
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 HS-Position
 
@@ -12017,13 +12450,12 @@ jeder Position, ausgenommen aus Vormaterialien derselben Position wie die herges
 verwendeten Vormaterialien 50 v. H. des
 Ab-Werk-Preises der
 hergestellten Ware
-nicht überschreitet
 
-159
+165
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 HS-Position
 
@@ -12058,21 +12490,6 @@ Stempelkissen, auch
 getränkt, auch mit
 Schachteln
 
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware. Jedoch
-können Schreibfedern
-oder Schreibfederspitzen
-derselben Position verwendet werden
-
-Kunstgegenstände,
-Sammlungsstücke und
-Antiquitäten
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-
 9612
 
 ex 9613
@@ -12080,9 +12497,17 @@ ex 9613
 ex 9614
 Kapitel 97
 
-160
+166
 
 oder
+
+nicht überschreitet
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware. Jedoch
+können Schreibfedern
+oder Schreibfederspitzen
+derselben Position verwendet werden
 
 Herstellen:
 – aus Vormaterialien
@@ -12102,264 +12527,138 @@ hergestellten Ware nicht
 überschreitet
 Tabakpfeifen, einschliess- Herstellen aus Pfeifenrohformen
 lich Pfeifenköpfe
+Kunstgegenstände,
+Sammlungsstücke und
+Antiquitäten
+
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
 
 (4)
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
-Anhang III
 
-Warenverkehrsbescheinigung EUR.1 und Antrag auf eine
-Warenverkehrsbescheinigung EUR.1
+Anhang IIIa
+
+Muster der Warenverkehrsbescheinigung EUR.1
+und eines Antrags auf Ausstellung
+einer Warenverkehrsbescheinigung EUR.1
 Druckanweisungen
-1. Die Bescheinigung hat das Format 210 x 297 mm, wobei die Länge höchstens
+1. Jede Bescheinigung hat das Format 210 × 297 mm, wobei die Länge höchstens
 5 mm weniger und 8 mm mehr betragen darf. Es ist weisses, holzfreies, geleimtes
 Schreibpapier mit einem Quadratmetergewicht von mindestens 25 g zu verwenden.
 Dieses ist mit einem grünen guillochierten Überdruck zu versehen, auf dem jede
 mechanisch oder chemisch vorgenommene Fälschung sichtbar wird.
-2. Die zuständigen Behörden der Mitgliedstaaten der Gemeinschaft und Schweiz
-können sich den Druck der Bescheinigungen vorbehalten oder ihn Druckereien
-überlassen, die sie hierzu ermächtigt haben. Im letzteren Fall muss in jeder Bescheinigung auf diese Ermächtigung hingewiesen werden. Jede Bescheinigung muss den
-Namen und die Anschrift oder das Kennzeichen der Druckerei enthalten. Sie trägt
-ferner zur Kennzeichnung eine Seriennummer, die auch eingedruckt sein kann.
+2. Die zuständigen Behörden der Vertragsparteien können sich den Druck der
+Bescheinigungen vorbehalten oder ihn Druckereien überlassen, die sie hierzu ermächtigt haben. Im letzteren Fall muss in jeder Bescheinigung auf diese Ermächtigung hingewiesen werden. Jede Bescheinigung muss den Namen und die Anschrift
+oder das Kennzeichen der Druckerei enthalten. Sie trägt ferner zur Kennzeichnung
+eine Seriennummer, die auch eingedruckt sein kann.
 
-161
-
-0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-WARENVERKEHRSBESCHEINIGUNG
-1. Ausführer/Exporteur (Name, vollständige Anschrift,
-Staat)
-
-EUR.1
-
-Nr. A 000.000
-
-Vor dem Ausfüllen Anmerkungen auf der Rückseite beachten
-2. Bescheinigung für den Präferenzverkehr zwischen
-……………………………………………………………
-3. Empfänger (Name, vollständige Anschrift, Staat)
-(Ausfüllung freigestellt)
-
-und
-……………………………………………………………
-(Angabe der betreffenden Staaten, Staatengruppen oder Gebiete)
-4. Staat, Staatengruppe oder
-Gebiet, als dessen bzw.
-deren Ursprungswaren die
-Waren gelten
-
-6. Angaben über die Beförderung (Ausfüllung freigestellt)
-
-7. Bemerkungen
-
-8. Laufende Nr.; Zeichen, Nummern, Anzahl und Art der Packstücke(1),
-Warenbezeichnung
-
-9. Rohgewicht
-(kg) oder
-andere Masse
-(l, m3 usw.)
-
-10. Rechnungen
-(Ausfüllung
-freigestellt)
-
-12. ERKLÄRUNG DES AUSFÜHRERS/EXPORTEURS
-
-11. SICHTVERMERK DER ZOLLBEHÖRDE
-Die Richtigkeit der Erklärung wird bescheinigt.
-Ausfuhrpapier(2)
-Art/Muster ………………………… Nr. ……
-vom ……………………………………………
-Zollbehörde ……………………………………
-Ausstellender/s Staat/Gebiet ……………………
-
-5. Bestimmungsstaat,
--staatengruppe oder
--gebiet
-
-Stempel
-
-Der Unterzeichner erklärt, dass die vorgenannten Waren die
-Voraussetzungen erfüllen, um diese Bescheinigung zu erlangen
-…………………………………………………………………
-(Ort und Datum)
-
-…………………………………………………
-(Ort und Datum)
-…………………………………………………
-(Unterschrift)
-
-162
-
-…………………………………………………………………
-(Unterschrift)
+167
 
 0.632.401.3
 
-Protokoll Nr. 3
+168
 
-13. ERSUCHEN UM NACHPRÜFUNG, zu übersenden an:
+Zolltarife
 
-14. ERGEBNIS DER NACHPRÜFUNG
-
-Die Nachprüfung hat ergeben, dass diese Bescheinigung(1)
-von der auf ihr angegebenen Zollbehörde ausgestellt
-worden ist und dass die darin enthaltenen Angaben richtig
-sind
-nicht den Erfordernissen für ihre Echtheit und für die
-Richtigkeit der darin enthaltenen Angaben entspricht
-(siehe beigefügte Bemerkungen)
-
-Es wird um Überprüfung dieser Bescheinigung auf ihre Echtheit
-und Richtigkeit ersucht.
-
-……………………………………………
-(Ort und Datum)
-
-………………………………………………
-(Ort und Datum)
-
-Stempel
-
-Stempel
-
-………………………………………………
-(Unterschrift)
-
-……………………………………………
-(Unterschrift)
-(1) Zutreffendes Feld ankreuzen.
-
-ANMERKUNGEN
-1. Die Warenverkehrsbescheinigung darf weder Rasuren noch Übermalungen aufweisen. Etwaige Änderungen sind so vorzunehmen,
-dass die irrtümlichen Eintragungen gestrichen und gegebenenfalls die beabsichtigten Eintragungen hinzugefügt werden. Jede so
-vorgenommene Änderung muss von demjenigen, der die Bescheinigung ausgefüllt hat, gebilligt und von der Zollbehörde des
-ausstellenden Staates oder Gebietes bestätigt werden.
-2. Zwischen den in der Warenverkehrsbescheinigung angeführten Warenposten dürfen keine Zwischenräume bestehen, jeder
-Warenposten muss mit einer laufenden Nummer versehen sein. Unmittelbar unter dem letzten Warenposten ist ein waagerechter
-Schlussstrich zu ziehen. Leerfelder sind durch Streichungen unbrauchbar zu machen.
-3. Die Waren sind nach dem Handelsbrauch so genau zu bezeichnen, dass die Feststellung der Nämlichkeit möglich ist.
-
-(1)
-(2)
-
-Bei unverpackten Waren ist die Anzahl der Gegenstände oder «lose geschüttet»
-anzugeben.
-Nur ausfüllen, wenn nach den internen Rechtsvorschriften des Ausfuhrstaates oder
--gebietes erforderlich.
-
-163
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-ANTRAG AUF AUSSTELLUNG EINER WARENVERKEHRSBESCHEINIGUNG
-1. Ausführer/Exporteur (Name, vollständige Anschrift,
-Staat)
-
-EUR.1
-
-Nr. A 000.000
-
-Vor dem Ausfüllen Anmerkungen auf der Rückseite beachten
-2. Antrag auf Ausstellung einer Bescheinigung für den
-Präferenzverkehr zwischen
-……………………………………………………………
-3. Empfänger (Name, vollständige Anschrift, Staat)
-(Ausfüllung freigestellt)
-
-und
-……………………………………………………………
-(Angabe der betreffenden Staaten, Staatengruppen oder Gebiete)
-4. Staat, Staatengruppe
-oder Gebiet, als dessen
-bzw. deren Ursprungswaren die Waren gelten
-
-6. Angaben über die Beförderung (Ausfüllung freigestellt)
-
-7. Bemerkungen
-
-8. Laufende Nr.; Zeichen, Nummern, Anzahl und Art der Packstücke(1),
-Warenbezeichnung
-
-(1)
-
-164
-
-5. Bestimmungsstaat,
--staatengruppe oder
--gebiet
-
-9. Rohgewicht
-(kg) oder
-andere Masse
-(l, m3 usw.)
-
-10. Rechnungen
-(Ausfüllung
-freigestellt)
-
-Bei unverpackten Waren ist die Anzahl der Gegenstände oder «lose geschüttet»
-anzugeben.
+169
 
 0.632.401.3
 
-Protokoll Nr. 3
+170
 
-ERKLÄRUNG DES AUSFÜHRERS/EXPORTEURS
+Zolltarife
 
-Der Unterzeichner, Ausführer/Exporteur der auf der Vorderseite beschriebenen Waren,
-
-ERKLÄRT, dass diese Waren die Voraussetzungen erfüllen, um die beigefügte Bescheinigung zu erlangen;
-
-BESCHREIBT den Sachverhalt, aufgrund dessen diese Waren die vorgenannten Bedingungen erfüllen, wie folgt:
-
-LEGT folgende Nachweise VOR(1):
-
-VERPFLICHTET SICH, auf Verlangen der zuständigen Behörden alle zusätzlichen Nachweise zu erbringen, die für die Ausstellung
-der beigefügten Bescheinigung erforderlich sind, und gegebenenfalls jede Kontrolle seiner Buchführung und der Herstellungsbedingungen für die oben genannten Waren zu dulden;
-
-BEANTRAGT die Ausstellung der beigefügten Bescheinigung für diese Waren.
-
-……………………………………………………………
-(Ort und Datum)
-
-……………………………………………………………
-(Unterschrift)
-
-(1)
-
-Zum Beispiel Einfuhrpapiere, Warenverkehrsbescheinigungen, Rechnungen, Erklärungen
-des Herstellers usw. über die verwendeten Erzeugnisse oder die in unverändertem
-Zustand wiederausgeführten Waren.
-
-165
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+171
+
+0.632.401.3
+
+Zolltarife
+
+Anhang IIIb
+
+Muster der Warenverkehrsbescheinigung EUR-MED
+und eines Antrags auf Ausstellung
+einer Warenverkehrsbescheinigung EUR-MED
+Druckanweisungen
+1. Jede Bescheinigung hat das Format 210 × 297 mm, wobei die Länge höchstens
+5 mm weniger und 8 mm mehr betragen darf. Es ist weisses, holzfreies, geleimtes
+Schreibpapier mit einem Quadratmetergewicht von mindestens 25 g zu verwenden.
+Dieses ist mit einem grünen guillochierten Überdruck zu versehen, auf dem jede
+mechanisch oder chemisch vorgenommene Fälschung sichtbar wird.
+2. Die zuständigen Behörden der Vertragsparteien können sich den Druck der
+Bescheinigungen vorbehalten oder ihn Druckereien überlassen, die sie hierzu ermächtigt haben. Im letzteren Fall muss in jeder Bescheinigung auf diese Ermächtigung hingewiesen werden. Jede Bescheinigung muss den Namen und die Anschrift
+oder das Kennzeichen der Druckerei enthalten. Sie trägt ferner zur Kennzeichnung
+eine Seriennummer, die auch eingedruckt sein kann.
+
+172
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
+
+173
+
+0.632.401.3
+
+174
+
+Zolltarife
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
+
+175
+
+0.632.401.3
+
+176
+
+Zolltarife
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
 
 Anhang IVa101
 
 Wortlaut der Erklärung auf der Rechnung
 Die Erklärung auf der Rechnung, deren Wortlaut nachstehend wiedergegeben ist, ist
-gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen nicht wiedergegeben
+zu werden.
 Bulgarische Fassung
 Износителят на продуктите, обхванати от този документ (митническо
 разрешение № …102) декларира, че освен кьдето е отбелязано друго, тези
 продукти са с … преференциален произход103.
 Spanische Fassung
 El exportador de los productos incluidos en el presente documento (autorización
-aduanera n° …104) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial …105.
-Tschechische Fassung
-Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …106) prohlašuje,
-že kromě zřetelně označených, mají tyto výrobky preferenční původ v …107.
+aduanera no …104) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial …105.
+
 101
 
 102
@@ -12370,15 +12669,9 @@ Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …106) prohl
 
 105
 
-106
-
-107
-
-166
-
-Vormals Anhang IV. Fassung gemäss Art. 1 Ziff. 3 des Beschlusses Nr. 2/2009 des
-Gemischten Ausschusses EG - Schweiz vom 13. Juli 2009, in Kraft seit 13. Juli 2009 (SR
-0.632.401.33). Diese Änd. gilt mit Wirkung vom 1. Jan. 2007.
+Vormals Anhang IV. Fassung gemäss Art. 1 Ziff. 1 des Beschlusses Nr. 2/2014 des
+Gemischten Ausschusses EU–Schweiz vom 13. Mai 2014, in Kraft seit 13. Mai 2014 und
+mit Wirkung ab 1. Juli 2013 (AS 2014 1717).
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
 Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
@@ -12395,19 +12688,16 @@ Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung g
 oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
 
-Protokoll Nr. 3
+177
 
 0.632.401.3
 
+Zolltarife
+
+Tschechische Fassung
+Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …106) prohlašuje,
+že kromě zřetelně označených, mají tyto výrobky preferenční původ v …107.
 Dänische Fassung
 Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
 tilladelse Nr. …108), erklærer, at varerne, medmindre andet tydeligt er angivet, har
@@ -12416,10 +12706,10 @@ Deutsche Fassung
 Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. …110) der Waren, auf die
 sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anders
 angegeben, präferenzbegünstigte …111 Ursprungswaren sind.
-Estnische Fassung
-Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus Nr. …112)
-deklareerib, et need tooted on …113 sooduspäritoluga, välja arvatud juhul kui on
-selgelt näidatud teisiti.
+
+106
+
+107
 
 108
 
@@ -12429,9 +12719,7 @@ selgelt näidatud teisiti.
 
 111
 
-112
-
-113
+178
 
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
@@ -12458,12 +12746,16 @@ oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 
-167
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
+Estnische Fassung
+Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus Nr. …112)
+deklareerib, et need tooted on …113 sooduspäritoluga, välja arvatud juhul kui on
+selgelt näidatud teisiti.
 Griechische Fassung
 Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια
 τελωνείου υπ΄αριθ. …114) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
@@ -12472,10 +12764,10 @@ Englische Fassung
 The exporter of the products covered by this document (customs authorization
 No …116) declares that, except where otherwise clearly indicated, these products are
 of …117 preferential origin.
-Französische Fassung
-L’exportateur des produits couverts par le présent document (autorisation douanière
-n° …118) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle …119.
+
+112
+
+113
 
 114
 
@@ -12485,12 +12777,6 @@ préférentielle …119.
 
 117
 
-118
-
-119
-
-168
-
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
 Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
@@ -12516,20 +12802,27 @@ oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 
-Protokoll Nr. 3
+179
 
 0.632.401.3
 
+Zolltarife
+
+Französische Fassung
+L’exportateur des produits couverts par le présent document (autorisation douanière
+no …118) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle …119.
+Kroatische Fassung
+Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br …120)
+izjavljuje da su, osim ako je drukčije izričito navedeno, ovi proizvodi…121 preferencijalnog podrijetla.
 Italienische Fassung
 L’esportatore delle merci contemplate nel presente documento (autorizzazione
-doganale n. …120) dichiara che, salvo indicazione contraria, le merci sono di origine
-preferenziale …121.
-Lettische Fassung
-Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. …122),
-deklarē, ka, iznemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no …123.
-Litauische Fassung
-Šiame dokumente išvardintų prekių eksportuotojas (muitinès liudijimo Nr …124)
-deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …125 preferencinès kilmés prekés.
+doganale n. …122) dichiara che, salvo indicazione contraria, le merci sono di origine
+preferenziale …123.
+
+118
+
+119
 
 120
 
@@ -12539,46 +12832,55 @@ deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …125 preferencinès kilmés 
 
 123
 
-124
-
-125
+180
 
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen werden.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
 Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
 oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen werden.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
 Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
 oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen werden.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
 Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
 oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 
-169
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
+Lettische Fassung
+To produktu eksportētājs, kuri ietverti šajā dokumentā (muitas atļauja Nr. …124),
+deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir preferenciāla izcelsme …125.
+Litauische Fassung
+Šiame dokumente išvardytų prekių eksportuotojas (muitinės liudi- jimo Nr. …126)
+deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …127 preferencinės kilmės prekės.
 Ungarische Fassung
-A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …126) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …127 származásúak.
+A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …128) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …129 származásúak.
 Maltesische Fassung
 L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana
-nru. …128) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
-huma ta’ oriġini preferenzjali …129.
-Niederländische Fassung
-De exporteur van de goederen waarop dit document van toepassing is (douanevergunning Nr. …130), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn131.
+nru. …130) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
+huma ta’ oriġini preferenzjali …131.
+
+124
+
+125
 
 126
 
@@ -12592,49 +12894,51 @@ De exporteur van de goederen waarop dit document van toepassing is (douanevergun
 
 131
 
-170
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt, so
+ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt, so
+ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
 
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-
-Protokoll Nr. 3
+181
 
 0.632.401.3
 
+Zolltarife
+
+Niederländische Fassung
+De exporteur van de goederen waarop dit document van toepassing is (douanevergunning Nr. …132), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn133.
 Polnische Fassung
 Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych
-nr …132) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te
-mają …133 preferencyjne pochodzenie.
+nr …134) oświadcza, że – jeśli wyraźnie nie określono inaczej – produkty te mają
+…135 pochodzenie preferencyjne.
 Portugiesische Fassung
-O abaixo-assinado, exportador dos produtos abrangidos pelo presente documento
-(autorização aduaneira n°. …134), declara que, salvo indicação expressa em
-contrário, estes produtos são de origem preferencial …135.
-Rumänische Fassung
-Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală
-nr. …136) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
-produse sunt de origine preferenţială …137.
+O exportador dos produtos cobertos pelo presente documento (autorização aduaneira
+no. …136), declara que, salvo expressamente indicado em contrário, estes produtos
+são de origem preferencial …137.
 
 132
 
@@ -12648,6 +12952,8 @@ produse sunt de origine preferenţială …137.
 
 137
 
+182
+
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
 Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
@@ -12673,23 +12979,23 @@ oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 
-171
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-Slowenische Fassung
-Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …138)
-izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …139
-poreklo.
+Rumänische Fassung
+Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală
+nr. …138) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
+produse sunt de origine preferenţială …139.
 Slowakische Fassung
 Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …140) vyhlasuje,
 že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v …141.
-Finnische Fassung
-Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …142) ilmoittaa, että
-nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja …
-alkuperätuotteita143.
+Slowenische Fassung
+Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …142)
+izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …143
+poreklo.
 
 138
 
@@ -12703,8 +13009,6 @@ alkuperätuotteita143.
 
 143
 
-172
-
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
 Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
@@ -12730,161 +13034,171 @@ oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 
-Protokoll Nr. 3
+183
 
 0.632.401.3
 
+Zolltarife
+
+Finnische Fassung
+Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …144) ilmoittaa, että
+nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja …
+alkuperätuotteita145.
 Schwedische Fassung
-Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd
-Nr. …144) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung145.
-
-146
-
+Exportören av de varor som omfattas av detta dokument (tullmyn- dighetens
+tillstånd Nr. …146) försäkrar att dessa varor, om inte annat tydligt markerats, har
+förmånsberättigande … ursprung147.
+.................................................................................................................................. 148
 (Ort, Datum)
-147
 
-(Unterschrift des Ausführers und Name des Unterzeichners in Druckschrift)
+.................................................................................................................................. 149
+(Unterschrift des Ausführers und Name des Unterzeichners in Druckschrift)»
 
 144
 
+145
+
+146
+
+147
+
+148
+149
+
+184
+
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
 Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
 werden.
-145 Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
 oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
-146 Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind.
-147 In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind.
+In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des
 Unterzeichners.
-
-173
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
-Anhang IVb148
+Anhang IVb150
 
 Wortlaut der Erklärung auf der Rechnung EUR-MED
-Die Erklärung auf der Rechnung, deren Wortlaut nachstehend wiedergegeben ist, ist
-gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
+Die Erklärung auf der Rechnung EUR-MED, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen nicht
+wiedergegeben zu werden.
 Bulgarische Fassung
 Износителят на продуктите, обхванати от този документ (митническо
-разрешение № …149) декларира, че освен кьдето е отбелязано друго, тези
-продукти са с … преференциален произход150:
+разрешение № …151) декларира, че освен кьдето е отбелязано друго, тези
+продукти са с … преференциален произход152:
 –
 
 cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied151.
+no cumulation applied153.
 
 Spanische Fassung
 El exportador de los productos incluidos en el presente documento (autorización
-aduanera n° …152) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial …153:
-–
-
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied154.
-
-148
-
-149
+aduanera no …154) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial …155:
 
 150
 
 151
+
 152
 
 153
-
 154
-
-174
-
-Eingefügt durch Art. 1 Ziff. 3 des Beschlusses Nr. 2/2009 des Gemischten Ausschusses
-EG - Schweiz vom 13. Juli 2009, in Kraft seit 13. Juli 2009 (SR 0.632.401.33). Diese
-Änd. gilt mit Wirkung vom 1. Jan. 2007.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
-
-Protokoll Nr. 3
-
-0.632.401.3
-
-Tschechische Fassung
-Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …155) prohlašuje,
-že kromě zřetelně označených, mají tyto výrobky preferenční původ v …156:
-–
-
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied157.
-
-Dänische Fassung
-Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
-tilladelse Nr. …158), erklærer, at varerne, medmindre andet tydeligt er angivet, har
-præferenceoprindelse i …159:
-–
-
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied160.
-
-Deutsche Fassung
-Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. …161) der Waren, auf die
-sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anders
-angegeben, präferenzbegünstigte …162 Ursprungswaren sind:
 
 155
 
 156
 
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied156.
+
+Eingefügt durch Art. 1 Ziff. 3 des Beschlusses Nr. 2/2009 des Gemischten Ausschusses
+EG - Schweiz vom 13. Juli 2009 (AS 2010 95). Fassung gemäss Art. 1 Ziff. 2 des Beschlusses Nr. 2/2014 des Gemischten Ausschusses EU–Schweiz vom 13. Mai 2014, in
+Kraft seit 13. Mai 2014 und mit Wirkung ab 1. Juli 2013 (AS 2014 1717).
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+
+185
+
+0.632.401.3
+
+Zolltarife
+
+Tschechische Fassung
+Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …157) prohlašuje,
+že kromě zřetelně označených, mají tyto výrobky preferenční původ v …158:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied159.
+
+Dänische Fassung
+Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
+tilladelse Nr. …160), erklærer, at varerne, medmindre andet tydeligt er angivet, har
+præferenceoprindelse i …161:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied162.
+
 157
+
 158
 
 159
-
 160
+
 161
 
 162
 
-163
+186
 
-–
-
-Kumulierung angewendet mit …… (Name des Landes/der Länder)
-
-–
-
-keine Kumulierung angewendet163.
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
 Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
@@ -12903,117 +13217,110 @@ oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 Ausfüllen und Nichtzutreffendes streichen.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
 
-175
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Deutsche Fassung
+Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. …163) der Waren, auf die
+sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anders
+angegeben, präferenzbegünstigte …164 Ursprungswaren sind:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied165.
 
 Estnische Fassung
-Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus Nr. …164)
-deklareerib, et need tooted on …165 sooduspäritoluga, välja arvatud juhul kui on
+Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus Nr. …166)
+deklareerib, et need tooted on …167 sooduspäritoluga, välja arvatud juhul kui on
 selgelt näidatud teisiti:
-–
 
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied166.
-
-Griechische Fassung
-Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια
-τελωνείου υπ΄αριθ. …167) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
-προϊόντα αυτά είναι προτιμησιακής καταγωγής …168:
-–
-
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied169.
+163
 
 164
 
 165
-
 166
+
 167
 
 168
 
-169
-
-176
-
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
-
-Protokoll Nr. 3
-
-0.632.401.3
-
-Englische Fassung
-The exporter of the products covered by this document (customs authorization
-No …170) declares that, except where otherwise clearly indicated, these products are
-of …171 preferential origin:
 –
 
 cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied172.
+no cumulation applied168.
 
-Französische Fassung
-L’exportateur des produits couverts par le présent document (autorisation douanière
-no …173) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle …174:
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+
+187
+
+0.632.401.3
+
+Zolltarife
+
+Griechische Fassung
+Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια
+τελωνείου υπ΄αριθ. …169) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
+προϊόντα αυτά είναι προτιμησιακής καταγωγής …170:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied171.
+
+Englische Fassung
+The exporter of the products covered by this document (customs authorisation
+No …172) declares that, except where otherwise clearly indicated, these products are
+of …173 preferential origin:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied174.
+
+169
 
 170
 
 171
-
 172
+
 173
 
 174
 
-175
-
-–
-
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied175.
+188
 
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
@@ -13034,63 +13341,46 @@ Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezei
 «CM» an.
 Ausfüllen und Nichtzutreffendes streichen.
 
-177
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-Italienische Fassung
-L’esportatore delle merci contemplate nel presente documento (autorizzazione
-doganale n. …176) dichiara che, salvo indicazione contraria, le merci sono di origine
-preferenziale …177:
+Französische Fassung
+L’exportateur des produits couverts par le présent document (autorisation douanière
+no …175) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle …176:
 –
 
 cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied178.
+no cumulation applied177.
 
-Lettische Fassung
-Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. …179),
-deklarē, ka, iznemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no …180:
-–
+Kroatische Fassung
+Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br …178
+izjavljuje da su, osim ako je drukčije izričito navedeno, ovi proizvodi…179 preferencijalnog podrijetla;
 
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied181.
-
-Litauische Fassung
-Šiame dokumente išvardintų prekių eksportuotojas (muitinès liudijimo Nr …182)
-deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …183 preferencinès kilmés prekés:
-–
-
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied184.
+175
 
 176
 
 177
-
 178
+
 179
 
 180
 
-181
-182
+–
 
-183
+cumulation applied with …… (name of the country/countries)
 
-184
+–
 
-178
+no cumulation applied180.
 
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
@@ -13110,77 +13400,107 @@ oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 Ausfüllen und Nichtzutreffendes streichen.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
 
-Protokoll Nr. 3
+189
 
 0.632.401.3
 
-Ungarische Fassung
-A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …185) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …186 származásúak:
+Zolltarife
+
+Italienische Fassung
+L’esportatore delle merci contemplate nel presente documento (autorizzazione
+doganale n. …181) dichiara che, salvo indicazione contraria, le merci sono di origine
+preferenziale …182:
 –
 
 cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied187.
+no cumulation applied183.
 
-Maltesische Fassung
-L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana
-nru. …188) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
-huma ta’ oriġini preferenzjali …189:
+Lettische Fassung
+To produktu eksportētājs, kuri ietverti šajā dokumentā (muitas atļauja Nr …184),
+deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir preferenciāla izcelsme …185:
 –
 
 cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied190.
+no cumulation applied186.
 
-Niederländische Fassung
-De exporteur van de goederen waarop dit document van toepassing is (douanevergunning Nr. …191), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn192:
+181
+
+182
+
+183
+184
 
 185
 
 186
 
+190
+
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
+
+Litauische Fassung
+Šiame dokumente išvardytų prekių eksportuotojas (muitinės liudijimo Nr. …187)
+deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …188 preferencinės kilmės prekės:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied189.
+
+Ungarische Fassung
+A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …190) kijelentem, hogy eltérő jelzés hiányában az áruk kedvezményes …191 származásúak:
+
 187
+
 188
 
 189
-
 190
+
 191
 
 192
 
-193
-
 –
 
 cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied193.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
+no cumulation applied192.
+
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
 Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
@@ -13200,48 +13520,46 @@ Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezei
 «CM» an.
 Ausfüllen und Nichtzutreffendes streichen.
 
-179
+191
 
 0.632.401.3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
-Polnische Fassung
-Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych
-nr …194) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te
-mają …195 preferencyjne pochodzenie:
+Maltesische Fassung
+L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana
+nru. …193) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
+huma ta’ oriġini preferenzjali …194:
 –
 
 cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied196.
+no cumulation applied195.
 
-Portugiesische Fassung
-O abaixo-assinado, exportador dos produtos abrangidos pelo presente documento
-(autorização aduaneira n° …197), declara que, salvo indicação expressa em contrário,
-estes produtos são de origem preferencial …198:
+Niederländische Fassung
+De exporteur van de goederen waarop dit document van toepassing is (douanevergunning Nr. …196), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn197:
 –
 
 cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied199.
+no cumulation applied198.
+
+193
 
 194
 
 195
-
 196
+
 197
 
 198
 
-199
-
-180
+192
 
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
@@ -13262,25 +13580,137 @@ Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezei
 «CM» an.
 Ausfüllen und Nichtzutreffendes streichen.
 
-Protokoll Nr. 3
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
 
-Rumänische Fassung
-Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală
-nr. …200) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
-produse sunt de origine preferenţială …201:
+Polnische Fassung
+Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych
+nr …199) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te
+mają …200 preferencyjne pochodzenie:
 –
 
 cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied202.
+no cumulation applied201.
+
+Portugiesische Fassung
+O abaixo-assinado, exportador dos produtos abrangidos pelo presente documento
+(autorização aduaneira no …202), declara que, salvo indicação expressa em contrário,
+estes produtos são de origem preferencial …203:
+
+199
+
+200
+
+201
+202
+
+203
+
+204
+
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied204.
+
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+
+193
+
+0.632.401.3
+
+Zolltarife
+
+Rumänische Fassung
+Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală
+nr. …205) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
+produse sunt de origine preferenţială …206:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied207.
+
+Slowakische Fassung
+Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …208) vyhlasuje,
+že okrem zreteľne označených, tieto výrobky majú preferenčný pôvod v…209:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied210.
+
+205
+
+206
+
+207
+208
+
+209
+
+210
+
+194
+
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
+
+0.632.401.3
 
 Slowenische Fassung
-Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …203)
-izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …204
+Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …211)
+izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …212
 poreklo:
 –
 
@@ -13288,113 +13718,31 @@ cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied205.
-
-Slowakische Fassung
-Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …206) vyhlasuje,
-že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v …207:
-
-200
-
-201
-
-202
-203
-
-204
-
-205
-206
-
-207
-
-208
-
-–
-
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied208.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
-Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
-so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
-Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
-werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
-oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
-
-181
-
-0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+no cumulation applied213.
 
 Finnische Fassung
-Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …209) ilmoittaa, että
+Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …214) ilmoittaa, että
 nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja …
-alkuperätuotteita210:
-–
-
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied211.
-
-Schwedische Fassung
-Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd
-Nr. …212) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung213:
-–
-
-cumulation applied with …… (name of the country/countries)
-
-–
-
-no cumulation applied214.
-
-215
-
-(Ort, Datum)
-216
-
-(Unterschrift des Ausführers und Name des Unterzeichners in Druckschrift)»
-
-209
-
-210
+alkuperätuotteita215:
 
 211
+
 212
 
 213
-
 214
+
 215
+
 216
 
-182
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied216.
 
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
@@ -13405,6 +13753,49 @@ oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer
 Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
 «CM» an.
 Ausfüllen und Nichtzutreffendes streichen.
+Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
+so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
+Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
+werden.
+Der Ursprung der Waren ist anzugeben. Betrifft die Erklärung auf der Rechnung ganz
+oder teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
+Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
+«CM» an.
+Ausfüllen und Nichtzutreffendes streichen.
+
+195
+
+0.632.401.3
+
+Zolltarife
+
+Schwedische Fassung
+Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd
+Nr. …217) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung218:
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied219.
+
+.................................................................................................................................. 220
+(Ort, Datum)
+
+.................................................................................................................................. 221
+(Unterschrift des Ausführers und Name des Unterzeichners in Druckschrift)»
+
+217
+
+218
+
+219
+220
+221
+
+196
+
 Wird die Erklärung auf der Rechnung von einem ermächtigten Ausführer ausgefertigt,
 so ist die Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen.
 Wird die Erklärung auf der Rechnung nicht von einem ermächtigten Ausführer ausgefertigt, so können die Wörter in Klammern weggelassen bzw. der Raum leergelassen
@@ -13418,425 +13809,39 @@ Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind.
 In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des
 Unterzeichners.
 
-0.632.401.3
-
-Protokoll Nr. 3
-
-Anhang V
-
-Liste der Vormaterialien mit Ursprung in der Türkei, für welche
-die Artikel 3 und 4 nicht gelten, nach Kapiteln und Positionen
-des Harmonisierten Systems (HS)
-Kapitel 1
-Kapitel 2
-Kapitel 3
-0401–0402
-ex 0403
-
-– Buttermilch, saure Milch und saurer Rahm, Joghurt, Kefir und
-andere fermentierte oder gesäuerte Milch (einschliesslich
-Rahm), auch eingedickt, ohne Zusatz von Zucker und anderen
-Süssmitteln
-
-0404–0410
-0504
-0511
-Kapitel 6
-0701–0709
-ex 0710
-
-Gemüse, ungekocht oder in Wasser oder Dampf gekocht, gefroren, ausgenommen Zuckermais des Codes 0704 40 00
-
-ex 0711
-
-– Gemüse, vorläufig haltbar gemacht (z.B. durch Schwefeldioxid
-oder in Wasser, dem Salz, Schwefeldioxid oder andere vorläufig konservierend wirkende Stoffe zugesetzt sind), zum unmittelbaren Genuss nicht geeignet, ausgenommen Zuckermais des
-Codes 0711 90 30
-
-0712–0714
-Kapitel 8
-ex Kapitel 9
-
-– Kaffee, Tee und Gewürze, ausgenommen Mate des Codes
-0903
-
-Kapitel 10
-Kapitel 11
-Kapitel 12
-ex 1302
-
-– Pectinstoffe, Pektinate und Pektate
-
-1501–1514
-ex 1515
-
-– Andere pflanzliche Fette und fette Öle (ausgenommen Jojobaöl
-und seine Fraktionen) sowie deren Fraktionen, auch raffiniert,
-jedoch nicht chemisch modifiziert
-183
+Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
+«Ursprungserzeugnisse» und Methoden der Zusammenarbeit
+der Verwaltungen. Beschluss Nr. 2/2014
 
 0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-ex 1516
-
-– Tierische und pflanzliche Fette und Öle sowie deren Fraktionen, ganz oder teilweise hydriert, umgeestert, wiederverestert
-oder elaidiniert, auch raffiniert, jedoch nicht weiterverarbeitet,
-ausgenommen hydriertes Rizinusöl (so genannter «Opalwachs»)
-
-ex 1517 und
-
-Margarine, Schmalz und andere geniessbare Zubereitungen von
-tierischen Fetten
-
-ex 1518
-ex 1522
-
-– Rückstände aus der Verarbeitung von Fettstoffen oder von
-tierischen oder pflanzlichen Wachsen, ausgenommen Degras
-
-Kapitel 16
-1701
-ex 1702
-
-– Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und Fructose, fest; Zuckersirupe, ohne Zusatz von
-Aroma- oder Farbstoffen; Invertzuckercreme, auch mit natürlichem Honig vermischt; Zucker und Melassen, karamellisiert,
-ausgenommen die Erzeugnisse der Positionen 1702 11 00,
-1702 30 51, 1702 30 59, 1702 50 00 und 1702 90 10
-
-1703
-1801 und 1802
-ex 1902
-
-– Gefüllte Teigwaren, mehr als 20 GHT Fische, Krebstiere oder
-andere wirbellose Wassertiere, Wurst und ähnliche Erzeugnisse, Fleisch und Schlachtnebenerzeugnisse jeglicher Art, einschliesslich Fette jeder Art oder Herkunft, enthaltend
-
-ex 2001
-
-– Gurken und Cornichons, Speisezwiebeln, Mango-Chutney,
-Früchte der Gattung «Capsicum», mit brennendem Geschmack, Pilze und Oliven, in Essig zubereitet oder haltbar
-gemacht
-
-2002 und 2003
-ex 2004
-
-– Andere Gemüse, ohne Essig zubereitet oder haltbar gemacht,
-gefroren, andere als Erzeugnisse der Position 2006, ausgenommen Kartoffeln in Form von Mehl, Griess oder Flocken
-sowie ausgenommen Zuckermais
-
-ex 2005
-
-– Andere Gemüse, ohne Essig zubereitet oder haltbar gemacht,
-nicht gefroren, andere als Erzeugnisse der Position 2006, ausgenommen Kartoffeln in Form von Mehl, Griess oder Flocken
-sowie ausgenommen Zuckermais
-
-2006 und 2007
-
-184
-
-0.632.401.3
-
-Protokoll Nr. 3
-
-ex 2008
-
-– Früchte, Nüsse und andere geniessbare Pflanzenteile, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von
-Zucker, anderen Süssmitteln oder Alkohol, anderweit weder
-genannt noch inbegriffen, ausgenommen Erdnussbutter, Palmenherzen, Mais, Yamswurzeln, Süsskartoffeln und ähnliche
-geniessbare Pflanzenteile, mit einem Stärkegehalt von 5 GHT
-oder mehr, Weinblätter, Hopfentriebe und ähnliche geniessbare
-Pflanzentriebe
-
-2009
-ex 2106
-
-– Zuckersirupe, aromatisiert oder gefärbt
-
-2204
-2206
-ex 2207
-
-– Ethylalkohol mit einem Alkoholgehalt von 80 % vol oder
-mehr, unvergällt, gewonnen aus landwirtschaftlichen Erzeugnissen dieser Liste; Ethylalkohol mit beliebigem Alkoholgehalt, vergällt, aus landwirtschaftlichen Erzeugnissen dieser Liste gewonnen
-
-ex 2208
-
-– Ethylalkohol mit einem Alkoholgehalt von weniger als 80 %
-vol, unvergällt, gewonnen aus landwirtschaftlichen Erzeugnissen dieser Liste
-
-2209
-Kapitel 23
-2401
-4501
-5301 und 5302
 
 Gemeinsame Erklärung
-betreffend das Fürstentum Andorra
+zu dem Fürstentum Andorra
 1.
 
-Erzeugnisse der Kapitel 25 bis 97 des Harmonisierten Systems mit Ursprung
-im Fürstentum Andorra werden von der Schweiz als Ursprungserzeugnisse
-der Gemeinschaft im Sinne dieses Abkommens anerkannt.
+Erzeugnisse der Kapitel 25–97 des Harmonisierten Systems mit Ursprung im
+Fürstentum Andorra werden von der Schweiz als Ursprungserzeugnisse der
+Gemeinschaft im Sinne des Abkommens anerkannt.
 
 2.
 
 Das Protokoll Nr. 3 gilt sinngemäss für die Bestimmung der Ursprungseigenschaft der vorgenannten Erzeugnisse.
 
-185
-
-0.632.401.3
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
 Gemeinsame Erklärung
-betreffend die Republik San Marino
+zu der Republik San Marino
 1.
 
 Erzeugnisse mit Ursprung in der Republik San Marino werden von der
-Schweiz als Ursprungserzeugnisse der Gemeinschaft im Sinne dieses Abkommens anerkannt.
+Schweiz als Ursprungserzeugnisse der Gemeinschaft im Sinne des Abkommens anerkannt.
 
 2.
 
 Das Protokoll Nr. 3 gilt sinngemäss für die Bestimmung der Ursprungseigenschaft der vorgenannten Erzeugnisse.
 
-Gemeinsame Erklärung
-zur Überprüfung der Änderungen der Ursprungsregeln, die sich aus
-Änderungen des Harmonisierten Systems ergeben
-Führen Änderungen der Ursprungsregeln, die sich aus Änderungen der Nomenklatur
-ergeben und mit Beschluss Nr. 1/2004 vorgenommen wurden, zu einer wesentlichen
-Änderung einer bereits vor Beschluss 1/2004 bestehenden Ursprungsregel und stellt
-sich heraus, dass diese wesentliche Änderung die Interessen des betroffenen Sektors
-beeinträchtigt, so prüft der Gemischte Ausschuss auf einen bis zum 31. Dezember
-2004 von einer Vertragspartei zu stellenden Antrag hin baldmöglichst, ob die mit
-Beschluss 1/2004 eingeführte wesentliche Änderung aufrechtzuerhalten ist.
-In jedem Fall entscheidet der Gemischte Ausschuss innerhalb eines Zeitraums von
-drei Monaten nach Antragstellung durch eine der Vertragsparteien, ob die wesentliche Änderung aufrechtzuerhalten ist.
-Ist die wesentliche Änderung nicht aufrechtzuerhalten, stellen die Vertragsparteien
-über entsprechende Rechtsvorschriften sicher, dass alle Zölle auf betroffene Erzeugnisse, die nach dem 1. Januar 2002 eingeführt wurden, erstattet werden können.
-
-186
+197
 
 0.632.401.3
 
-Protokoll Nr. 3
+198
 
-Inhaltsverzeichnis
-Titel I: Allgemeines
-Art. 1
-
-Begriffsbestimmungen
-
-Titel II: Bestimmung des Begriffs «Ursprungserzeugnisse»
-Art. 2
-
-Allgemeines
-
-Art. 3
-
-Kumulierung in der Gemeinschaft
-
-Art. 4
-
-Kumulierung in der Schweiz
-
-Art. 5
-
-Vollständig gewonnene oder hergestellte Erzeugnisse
-
-Art. 6
-
-In ausreichendem Masse be- oder verarbeitete Erzeugnisse
-
-Art. 7
-
-Nicht ausreichende Be- oder Verarbeitungen
-
-Art. 8
-
-Massgebende Einheit
-
-Art. 9
-
-Zubehör, Ersatzteile und Werkzeuge
-
-Art. 10
-
-Warenzusammenstellungen
-
-Art. 11
-
-Neutrale Elemente
-
-Titel III: Territoriale Auflagen
-Art. 12
-
-Territorialitätsprinzip
-
-Art. 13
-
-Unmittelbare Beförderung
-
-Art. 14
-
-Ausstellungen
-
-Titel IV: Zollrückvergütung und Zollbefreiung
-Art. 15
-
-Verbot der Zollrückvergütung und der Zollbefreiung
-
-Titel V: Nachweis der Ursprungseigenschaft
-Art. 16
-
-Allgemeines
-
-Art. 17
-
-Verfahren für die Ausstellung der Warenverkehrsbescheinigung
-EUR.1
-
-Art. 18
-
-Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1
-
-Art. 19
-
-Ausstellung eines Duplikats der Warenverkehrsbescheinigung
-EUR.1
-187
-
-0.632.401.3
-
-Art. 20
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-Ausstellung der Warenverkehrsbescheinigung EUR.1 auf der Grundlage eines vorher ausgestellten Ursprungsnachweises
-
-Art. 20a
-
-Buchmässige Trennung
-
-Art. 21
-
-Voraussetzungen für die Ausfertigung einer Erklärung auf der Rechnung
-
-Art. 22
-
-Ermächtigter Ausführer
-
-Art. 23
-
-Geltungsdauer der Ursprungsnachweise
-
-Art. 24
-
-Vorlage der Ursprungsnachweise
-
-Art. 25
-
-Einfuhr in Teilsendungen
-
-Art. 26
-
-Ausnahmen vom Ursprungsnachweis
-
-Art. 27
-
-Belege
-
-Art. 28
-
-Aufbewahrung von Ursprungsnachweisen und Belegen
-
-Art. 29
-
-Abweichungen und Formfehler
-
-Art. 30
-
-In Euro ausgedrückte Beträge
-
-Titel VI: Methoden der Zusammenarbeit der Verwaltungen
-Art. 31
-
-Gegenseitige Amtshilfe
-
-Art. 32
-
-Prüfung der Ursprungsnachweise
-
-Art. 33
-
-Streitbeilegung
-
-Art. 34
-
-Sanktionen
-
-Art. 35
-
-Freizonen
-
-Titel VII: Ceuta und Melilla
-Art. 36
-
-Anwendung des Protokolls
-
-Art. 37
-
-Besondere Bestimmungen
-
-Titel VIII: Schlussbestimmungen
-Art. 38
-
-188
-
-Änderung des Protokolls
-
-0.632.401.3
-
-Protokoll Nr. 3
-
-Liste der Anhänge
-Anhang I:
-
-Einleitende Bemerkungen zur Liste in Anhang II
-
-Anhang II:
-
-Liste der Be- oder Verarbeitungen, die an Vormaterialien ohne
-Ursprungseigenschaft vorgenommen werden müssen, um der Ware
-die Ursprungseigenschaft zu verleihen
-
-Anhang III:
-
-Muster der Warenverkehrsbescheinigung EUR.1 und des Antrags
-auf Ausstellung einer Warenverkehrsbescheinigung EUR.1
-
-Anhang IVa:
-
-Wortlaut der Erklärung auf der Rechnung
-
-Anhang IVb:
-
-Wortlaut der Erklärung auf der Rechnung EUR-MED
-
-Anhang V:
-
-Liste der Ursprungserzeugnisse der Türkei, für die die Artikel 3
-und 4 nicht gelten, nach HS-Kapiteln und Positionen
-
-Gemeinsame Erklärungen
-Gemeinsame Erklärung betreffend das Fürstentum Andorra
-Gemeinsame Erklärung betreffend die Republik San Marino
-Gemeinsame Erklärung betreffend die Überprüfung der Änderung der Ursprungsregeln aufgrund der Änderung des Harmonisierten Systems
-
-189
-
-0.632.401.3
-
-190
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
