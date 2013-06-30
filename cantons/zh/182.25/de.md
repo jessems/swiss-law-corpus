@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.25"
 title: "Reglement über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (Finanzreglement)"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/182.25-067.html"
+version: "2013-07-01"
+source: "https://zh.odat.ch/cc/182.25-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23036"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -388,7 +388,7 @@ Der Synodalrat setzt jährlich den Normsteuerfuss fest. Er berücksichtigt dabei
 
 Der Synodalrat teilt den Kirchgemeinden die Normaufwandsausgleichsbeiträge bis spätestens zum 15. September mit und bezahlt diese bis zum 15. Dezember. Akontozahlungen sind möglich.
 
-###### § 55 Beitragskürzung und-verweigerung
+###### § 55 Beitragskürzung und -verweigerung
 
 <sup>1</sup> Der Synodalrat kürzt oder verweigert den Normaufwandsausgleichsbeitrag, wenn die Kirchgemeinde diesen nicht ihrem Auftrag entsprechend verwenden kann oder ihren Steuerfuss unter dem Normsteuerfuss ansetzt.
 
@@ -396,7 +396,9 @@ Der Synodalrat teilt den Kirchgemeinden die Normaufwandsausgleichsbeiträge bis 
 
 - a. um 20%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um 0,5 bis 1,0 Prozentpunkte unterschreitet,
 - b. um 55%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um 1,1 bis 2,0 Prozentpunkte unterschreitet,
-- c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um mehr als 2,0 Prozentpunkte unterschreitet.
+- c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um mehr als 2,0 Prozentpunkte unterschreitet,
+- d. [^4] um 50%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2-Fache überschreitet,
+- e. [^4] um 100%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2,5-Fache überschreitet.
 
 <sup>3</sup> Die Kürzung erfolgt nachträglich im Zusammenhang mit der Aufarbeitung der Rechnungswerte der Kirchgemeinden für die Publikation der Berechnungsgrundlagen für den Finanzausgleich.
 
@@ -459,3 +461,4 @@ Die kantonale Körperschaft richtet für das Jahr 2010 aus der Zentralkasse sinn
 [^1]: OS 64, 815.
 [^2]: LS 182.10.
 [^3]: LS 180.1.
+[^4]: Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-07-19). In Kraft seit 1. Juli 2013.
