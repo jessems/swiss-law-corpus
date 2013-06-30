@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/169_169_169"
 title: "Ordonnance du 18 décembre 1995 sur les parts cantonales dans les indemnités et les aides financières pour le trafic régional (OPCTR)"
 short: "OPCTR"
 lang: "fr"
-version: "2011-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20111211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20111211-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,22 +17,22 @@ et les aides financières pour le trafic régional
 742.101.2
 
 (OPCTR)
-du 18 décembre 1995 (Etat le 11 décembre 2011)
+du 18 décembre 1995 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
-vu les art. 57 et 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer
-(LCdF)1,
-vu les art. 33 et 63 de la loi du 20 mars 2009 sur le transport de voyageurs (LTV)2,
-vu l’art. 18a de la loi du 23 juin 2006 sur les installations à câbles (LICa)3,4
+vu les art. 57, al. 2, et 97 de la loi fédérale du 20 décembre 1957 sur les chemins
+de fer (LCdF)1,
+vu les art. 30, al. 2 et 3, et 63, al. 1, de la loi du 20 mars 2009 sur le transport
+de voyageurs (LTV)2,3
 arrête:
-Art. 15
+Art. 14
 
 Objet
 
-La présente ordonnance fixe les parts à verser par les cantons au titre de l’indemnisation de l’offre du transport régional des voyageurs6 commandée en commun par la
+La présente ordonnance fixe les parts à verser par les cantons au titre de l’indemnisation de l’offre du transport régional des voyageurs5 commandée en commun par la
 Confédération et les cantons et au titre du financement de l’infrastructure du trafic
 régional pour les chemins de fer et les transports à câbles.
-Art. 27
+Art. 26
 
 Calcul de la part cantonale
 
@@ -45,24 +45,22 @@ RS 742.101
 2
 RS 745.1
 3
-RS 743.01
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1641).
 4
 Nouvelle teneur selon le ch. I 3 de l’O du 4 nov. 2009 (1re phase de la réforme des
 chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 5
-Nouvelle teneur selon le ch. I 3 de l’O du 4 nov. 2009 (1re phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
-6
 Nouvelle expression selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le
 11 déc. 2011 (RO 2011 5261). Il a été tenu compte de cette mod. dans tout ce texte.
-7
+6
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 11 déc. 2011
 (RO 2011 5261).
 
 1
 
 742.101.2
-Art. 38
+Art. 37
 
 Chemins de fer
 
@@ -71,8 +69,8 @@ Calcul du taux de participation du canton
 1 La participation cantonale à l’indemnisation de l’offre du transport régional des
 
 voyageurs commandée en commun (O) et au financement de l’infrastructure du
-trafic régional (I) est calculée selon la formule suivante, en tenant compte des conditions structurelles, le résultat étant arrondi à l’unité:9
-a.10 taux de participation du canton (O) = CIS(O)3 × 0.525425 + 0.2
+trafic régional (I) est calculée selon la formule suivante, en tenant compte des conditions structurelles, le résultat étant arrondi à l’unité:8
+a.9 taux de participation du canton (O) = CIS(O)3 × 0.525425 + 0.2
 b.
 
 taux de participation du canton (I) = CIS(I)4 × 0.733 + 0.15
@@ -81,14 +79,14 @@ CIS = coefficient d’indice structurel selon l’art. 6, al. 2.
 2 Les participations cantonales sont calculées au moins tous les quatre ans. Elles
 
 figurent dans l’annexe à la présente ordonnance.
-Art. 411
+Art. 410
 
 Variation annuelle maximale de la part de la Confédération
 
 La part annuelle de la Confédération à l’indemnisation de l’offre du transport régional des voyageurs commandée en commun par la Confédération et les cantons peut
-varier au maximum de 5 % par rapport à la part de la Confédération visée à l’art. 33,
-al. 1, LTV.
-Art. 512
+varier au maximum de 5 points de pour-cent par rapport à la part de la Confédération
+visée à l’art. 30, al. 1, LTV.
+Art. 511
 
 Conditions structurelles
 
@@ -115,11 +113,11 @@ IDD = Indice de densité démographique, exprimé comme la valeur inverse
 d’un canton par rapport à la moyenne suisse, la densité démographique
 étant indiquée par le quotient du chiffre de la population recensée et de
 la surface productive.
+7
 8
 9
 10
 11
-12
 
 2
 
@@ -129,8 +127,8 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 11
 (RO 2011 5261).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 11 déc. 2011
 (RO 2011 5261).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 11 déc. 2011
-(RO 2011 5261).
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1641).
 Nouvelle teneur selon le ch. I 3 de l’O du 4 nov. 2009 (1re phase de la réforme des
 chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
@@ -155,15 +153,15 @@ CIS (id) = {600 % – IS(id)} / 600 %;
 
 b.
 
-CIS (ci) = {665 % – IS(ci)} / 665 %.13
+CIS (ci) = {665 % – IS(ci)} / 665 %.12
 
 Art. 7
 
-Calcul de la clef14 de répartition intercantonale
+Calcul de la clef13 de répartition intercantonale
 
 1 Lorsqu’une ligne ou un tronçon touche le territoire de plusieurs cantons, ceux-ci
 
-fixent une clef de répartition des coûts.15
+fixent une clef de répartition des coûts.14
 2 Si les cantons ne peuvent pas se mettre d’accord sur une clef de répartition inter-
 
 cantonale, l’Office fédéral des transports la fixe en tenant compte:
@@ -174,7 +172,7 @@ pour le transport régional de voyageurs, de la longueur de la ligne sur le terr
 b.
 
 pour le financement de l’infrastructure du trafic régional, de la longueur du
-tronçon sur le territoire du canton et du nombre de stations.16
+tronçon sur le territoire du canton et du nombre de stations.15
 
 3 La desserte des stations équivaut au nombre des départs prévus à l’horaire dans le
 
@@ -185,17 +183,17 @@ de quarts.
 4 La longueur de la ligne ou du tronçon se mesure à partir de la frontière cantonale.
 
 Les sections de lignes ou de tronçons dépourvues de station desservant le canton en
-question ne sont pas comptées.17
+question ne sont pas comptées.16
 5 Lorsque les coûts non couverts ne sont connus que pour un ensemble de plusieurs
 
 lignes, la répartition se fait proportionnellement aux kilomètres parcourus.
 
-13
+12
 
+13
 14
 15
 16
-17
 
 Nouvelle teneur selon le ch. I 11 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
@@ -218,7 +216,7 @@ Chemins de fer
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 3 mars 197518 concernant l’exécution de l’art. 60 de la loi sur les
+L’ordonnance du 3 mars 197517 concernant l’exécution de l’art. 60 de la loi sur les
 chemins de fer est abrogée.
 Art. 9
 
@@ -234,7 +232,7 @@ aux conventions relatives à l’offre pour l’année de l’horaire 1998/99;
 b.
 
 aux conventions en matière d’investissements pour lesquelles la proposition
-selon l’art. 19, al. 2, de la loi du 5 octobre 199019 sur les subventions est présentée après le 1er janvier 1996.
+selon l’art. 19, al. 2, de la loi du 5 octobre 199018 sur les subventions est présentée après le 1er janvier 1996.
 
 2 Pour les conventions sur l’offre et les indemnités concernant la période comprise
 
@@ -246,8 +244,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
+17
 18
-19
 
 4
 
@@ -258,10 +256,10 @@ RS 616.1
 
 Parts cantonales pour le trafic régional
 
-Annexe20
+Annexe19
 (art. 3, al. 2)
 
-Participations des cantons21
+Participations des cantons20
 (en %)
 Canton
 
@@ -299,8 +297,8 @@ NE
 GE
 JU
 
+19
 20
-21
 
 66
 45
