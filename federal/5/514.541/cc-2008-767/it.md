@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordinanza del 2 luglio 2008 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle armi, gli accessori di armi e le munizioni
 514.541
 
 (Ordinanza sulle armi, OArm)
-del 2 luglio 2008 (Stato 1° gennaio 2013)
+del 2 luglio 2008 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 19971 sulle armi (LArm);
@@ -887,20 +887,26 @@ d.
 
 l’anno di fabbricazione.12
 
-2 Le armi da fuoco non contrassegnate possono essere introdotte nel territorio sviz-
+2 Sulle armi da fuoco, le parti essenziali di armi da fuoco e gli accessori di armi da
 
-zero per:
+fuoco introdotti nel territorio svizzero, oltre al contrassegno di cui al capoverso 1, i
+titolari di patenti di commercio di armi devono apporre immediatamente, in modo
+chiaramente leggibile e nell’ordine seguente:
 a.
 
-la lavorazione attiva;
+il codice a tre lettere per la Svizzera «CHE»;
 
 b.
 
-l’esposizione e la dimostrazione.
+il numero di contrassegno di cui all’articolo 28a;
+
+c.
+
+le ultime due cifre dell’anno in cui gli oggetti sono stati introdotti in Svizzera.13
 
 3 Per le armi da fuoco assemblate è sufficiente contrassegnarne una sola parte essen-
 
-ziale.13
+ziale.14
 4 Le armi da fuoco, le parti essenziali di armi da fuoco e gli accessori di armi da
 
 fuoco non contrassegnati conformemente alle norme possono essere introdotti nel
@@ -911,12 +917,12 @@ la lavorazione;
 
 b.
 
-l’esposizione e la dimostrazione.14
+l’esposizione e la dimostrazione.15
 
 5 L’Ufficio centrale Armi può autorizzare l’introduzione per altri scopi di armi da
 
-fuoco non contrassegnate. L’autorizzazione è limitata nel tempo.15
-Art. 31a16
+fuoco non contrassegnate. L’autorizzazione è limitata nel tempo.16
+Art. 31a17
 
 Contrassegno di munizioni
 (art. 18b LArm)
@@ -924,6 +930,14 @@ Contrassegno di munizioni
 Sulle unità elementari d’imballaggio di munizioni fabbricate in Svizzera o introdotte
 nel territorio svizzero devono figurare immediatamente, singolarmente e in modo
 chiaramente leggibile:
+
+12
+13
+14
+15
+16
+17
+
 a.
 
 il numero d’identificazione della fornitura;
@@ -940,7 +954,22 @@ d.
 
 il tipo di munizioni.
 
+Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6781).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° lug. 2013
+(RU 2012 6781).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6781).
+Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+
+13
+
+514.541
 Art. 32
+
+Equipaggiamento
 
 Autorizzazione eccezionale per la fabbricazione e la modifica a
 titolo non professionale
@@ -954,26 +983,6 @@ se tali parti sono necessarie per riparare armi già esistenti.
 
 capoverso 1 LArm possono essere rilasciate esclusivamente per scopi professionali o
 sportivi.
-12
-13
-14
-15
-16
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6781).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6781).
-Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-
-13
-
-514.541
-
-Equipaggiamento
-
 3 Non è consentito il rilascio di autorizzazioni eccezionali per la fabbricazione a
 
 titolo non professionale di armi secondo l’articolo 5 capoverso 1 LArm e di munizioni vietate secondo l’articolo 6 LArm, nonché per la modifica a titolo non professionale di armi da fuoco in armi da fuoco per il tiro a raffica.
@@ -1019,7 +1028,13 @@ armi appositamente costruite ai sensi dell’articolo 5 capoverso 1 LArm deve es
 presentata all’Ufficio centrale Armi con l’apposito modulo e gli allegati seguenti:
 a.
 
+14
+
 una copia della patente di commercio di armi;
+
+Ordinanza sulle armi
+
+514.541
 
 b.
 
@@ -1037,20 +1052,16 @@ in possesso dell’autorizzazione eccezionale per gli oggetti in questione.
 
 a titolo professionale di munizioni vietate ai sensi dell’articolo 26 deve essere presentata all’Ufficio centrale Armi con l’apposito modulo e gli allegati seguenti:
 a.
-14
 
 una copia della patente di commercio di armi;
 
-Ordinanza sulle armi
-
 b.
-
-Art. 35
-
-514.541
 
 la prova che le munizioni soggette all’obbligo di autorizzazione eccezionale
 sono necessarie per coprire il fabbisogno delle autorità ai sensi dell’articolo 2 capoverso 1 LArm o delle ditte addette alla sicurezza.
+
+Art. 35
+
 Autorizzazione per l’introduzione nel territorio svizzero a
 titolo non professionale
 (art. 5 e 25 LArm)
@@ -1097,17 +1108,18 @@ Autorizzazione specifica
 fornitura a titolo professionale di armi, parti essenziali di armi, munizioni o elementi
 di munizioni nel territorio svizzero deve essere presentata all’Ufficio centrale Armi
 con l’apposito modulo e una copia della patente di commercio di armi.
-2 L’Ufficio centrale Armi controlla che le condizioni per il rilascio dell’autorizzazione siano adempite.
-3 L’autorizzazione è valida sei mesi. L’autorità competente può prorogarne la vali-
-
-dità di tre mesi al massimo.
 
 15
 
 514.541
-Art. 37
 
 Equipaggiamento
+
+2 L’Ufficio centrale Armi controlla che le condizioni per il rilascio dell’autorizzazione siano adempite.
+3 L’autorizzazione è valida sei mesi. L’autorità competente può prorogarne la vali-
+
+dità di tre mesi al massimo.
+Art. 37
 
 Autorizzazione generale per armi bianche
 (art. 24b LArm)
@@ -1154,13 +1166,16 @@ non professionale
 parti essenziali di armi, munizioni o elementi di munizioni nel territorio svizzero
 deve essere presentata all’Ufficio centrale Armi con l’apposito modulo e gli allegati
 seguenti:
+a.
 
 16
 
-a.
-
 una copia del permesso d’acquisto di armi rilasciato dalla competente autorità cantonale se per l’oggetto da introdurre nel territorio svizzero è necessario
 tale permesso;
+
+Ordinanza sulle armi
+
+514.541
 
 b.
 
@@ -1174,10 +1189,6 @@ una copia del passaporto valido o della carta d’identità valida;
 d.
 
 l’attestazione ufficiale di cui all’articolo 9a LArm.
-
-Ordinanza sulle armi
-
-514.541
 
 2 L’autorizzazione consente l’introduzione simultanea nel territorio svizzero di tre
 
@@ -1193,15 +1204,17 @@ di armi da fuoco nel traffico passeggeri
 
 zioni da uno Stato vincolato da un accordo di associazione alla normativa di Schengen (Stato Schengen) nel territorio svizzero, deve presentare, insieme alla domanda
 di cui all’articolo 39, la carta europea d’arma da fuoco.
-2 Se rilasciata, l’autorizzazione è iscritta nella carta europea d’arma da fuoco. È
+2 Se
 
+rilasciata, l’autorizzazione è iscritta nella carta europea d’arma da fuoco. È
 valida un anno e dà diritto alla ripetuta introduzione temporanea nel territorio svizzero di tre armi al massimo e delle relative munizioni.
+
 3 I cacciatori e i tiratori non necessitano di un’autorizzazione se sono in grado di
 
 dimostrare il motivo del viaggio, segnatamente mediante un invito a un evento di
 caccia o sportivo, e se le armi da fuoco trasportate sono iscritte nella carta europea
 d’arma da fuoco
-4 …17
+4 ...18
 
 Art. 41
 
@@ -1225,8 +1238,15 @@ temporanea di armi da fuoco nel territorio svizzero
 
 Le seguenti categorie di persone non necessitano di alcuna autorizzazione per
 l’introduzione temporanea di armi da fuoco nel territorio svizzero:
+18
+
+Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
 
 17
+
+514.541
+
+Equipaggiamento
 
 a.
 
@@ -1237,19 +1257,12 @@ b.
 
 i membri di forze armate estere nell’ambito del protocollo militare;
 
-Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
-
-17
-
-514.541
 c.
-
-Equipaggiamento
 
 gli agenti di sicurezza con mandato statale nell’ambito di visite ufficiali
 annunciate;
 
-d.18 i collaboratori di autorità estere di protezione dei confini che partecipano in
+d.19 i collaboratori di autorità estere di protezione dei confini che partecipano in
 Svizzera, unitamente a collaboratori delle autorità svizzere di protezione dei
 confini, a impieghi operativi alle frontiere esterne dello spazio Schengen.
 Art. 43
@@ -1259,11 +1272,11 @@ al momento dell’introduzione nel territorio doganale svizzero
 (art. 23 LArm)
 
 Sono esentati dall’obbligo di presentazione e di dichiarazione di cui agli articoli 21 e
-25 della legge del 18 marzo 200519 sulle dogane:
+25 della legge del 18 marzo 200520 sulle dogane:
 a.
 
 i membri stranieri del personale di missioni diplomatiche, missioni permanenti presso organizzazioni internazionali, posti consolari e missioni speciali
-se le armi, le parti essenziali di armi, le munizioni e gli elementi di munizioni sono effetti personali ai sensi della Convenzione del 26 giugno 199020
+se le armi, le parti essenziali di armi, le munizioni e gli elementi di munizioni sono effetti personali ai sensi della Convenzione del 26 giugno 199021
 relativa all’ammissione temporanea;
 
 b.
@@ -1278,14 +1291,14 @@ gli agenti di sicurezza incaricati dalla Svizzera nell’ambito di visite uffici
 annunciate all’estero se reintroducono nel territorio doganale svizzero le loro
 armi e le relative munizioni;
 
-cbis.21 i collaboratori di autorità estere di protezione dei confini che partecipano in
+cbis.22 i collaboratori di autorità estere di protezione dei confini che partecipano in
 Svizzera, unitamente a collaboratori delle autorità svizzere di protezione dei
 confini, a impieghi operativi alle frontiere esterne dello spazio Schengen;
 
-18
 19
 20
 21
+22
 
 18
 
@@ -1310,7 +1323,7 @@ Ordinanza sulle armi
 514.541
 
 Sezione 4: Esportazione
-Art. 4422
+Art. 4423
 
 Obbligo di comunicazione e bolletta di scorta
 (art. 22b LArm)
@@ -1360,7 +1373,7 @@ questione.
 5 Se l’attestazione di cui al capoverso 4 lettera b non può essere presentata, l’Ufficio
 
 centrale Armi può rilasciarne una.
-Art. 4523
+Art. 4524
 Art. 46
 
 Carta europea d’arma da fuoco
@@ -1377,8 +1390,8 @@ per il rilascio della carta europea d’arma da fuoco.
 del Cantone di domicilio.
 3 La domanda deve essere corredata di:
 
-22
 23
+24
 
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010
 (RU 2010 2827).
@@ -1458,7 +1471,7 @@ sulle condizioni legali per l’uso dell’arma.
 
 Ordinanza sulle armi
 
-Art. 4924
+Art. 4925
 
 514.541
 
@@ -1525,7 +1538,7 @@ Condizioni generali per il rilascio delle autorizzazioni; moduli
 1 Le autorizzazioni ai sensi della legge sulle armi sono rilasciate se il richiedente
 
 soddisfa in particolare le seguenti condizioni:
-24
+25
 
 Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6781).
@@ -1564,7 +1577,7 @@ cpv. 1, 37 cpv. 1, 38 cpv. 1, 39 cpv. 1, 44 cpv. 1, 46 cpv. 2, 48 cpv. 1 e 68 cp
 nonché un contratto modello per l’alienazione di un’arma o di una parte essenziale
 di arma senza permesso d’acquisto di armi (art. 11 cpv. 1 LArm). I moduli e il
 contratto modello possono essere richiesti all’autorità cantonale competente o
-all’Ufficio federale delle costruzioni e della logistica.25
+all’Ufficio federale delle costruzioni e della logistica.26
 3 I moduli presentati o rispediti alle autorità competenti devono essere distrutti dopo
 
 15 anni.
@@ -1591,16 +1604,16 @@ essenziali di armi, parti di armi appositamente costruite, munizioni ed elementi
 munizioni.
 Art. 54
 
-Procedura dopo un sequestro senza possibilità di restituzione 26
+Procedura dopo un sequestro senza possibilità di restituzione 27
 (art. 31 cpv. 5 LArm)
 
 1 Se l’oggetto sequestrato conformemente all’articolo 31 LArm è utilizzabile, l’auto-
 
-rità competente può disporne liberamente. 27
+rità competente può disporne liberamente.28
 
-25
 26
 27
+28
 
 22
 
@@ -1618,11 +1631,11 @@ Ordinanza sulle armi
 2 Se l’oggetto non è utilizzabile, l’autorità competente può custodirlo, distruggerlo
 
 oppure consegnarlo a un servizio scientifico della polizia giudiziaria o a un museo
-che appartiene a un ente di diritto pubblico. 28
+che appartiene a un ente di diritto pubblico.29
 3 Il
 
 legittimo proprietario dev’essere indennizzato se l’oggetto non può essergli
-restituito. 29
+restituito.30
 
 4 Se l’oggetto è alienato, l’indennizzo corrisponde al ricavato. Negli altri casi,
 l’indennizzo corrisponde al valore effettivo dell’oggetto. Le spese di custodia e di
@@ -1630,6 +1643,13 @@ alienazione sono dedotte dall’indennizzo.
 5 Se la procedura d’indennizzo non può aver luogo, in particolare perché il legittimo
 
 proprietario è sconosciuto o irreperibile, il ricavato è devoluto allo Stato.
+Art. 54a31
+
+Confisca definitiva in caso di assenza di contrassegno
+(art. 31 LArm)
+
+Le armi da fuoco, le parti essenziali di armi da fuoco e gli accessori di armi da fuoco
+introdotti nel territorio svizzero illecitamente senza il contrassegno di cui all’articolo 31 capoverso 2, sono confiscati definitivamente dall’autorità competente.
 
 Capitolo 8: Emolumenti
 Art. 55
@@ -1643,7 +1663,7 @@ Art. 56
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali,
-vigono le disposizioni dell’ordinanza generale dell’8 settembre 200430 sugli emolumenti.
+vigono le disposizioni dell’ordinanza generale dell’8 settembre 200432 sugli emolumenti.
 Art. 57
 
 Riscossione
@@ -1651,14 +1671,16 @@ Riscossione
 
 Gli emolumenti fino a 1000 franchi possono essere riscossi in anticipo o per contrassegno.
 
-28
 29
 30
+31
+32
 
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010
 (RU 2010 2827).
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010
 (RU 2010 2827).
+Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° lug. 2013 (RU 2012 6781).
 RS 172.041.1
 
 23
@@ -1668,14 +1690,14 @@ RS 172.041.1
 Equipaggiamento
 
 Capitolo 9: Ufficio centrale Armi
-Art. 5831
+Art. 5833
 
 Compiti
 (art. 31c LArm)
 
 L’Ufficio centrale Armi svolge in particolare i compiti seguenti:
 
-31
+33
 
 24
 
@@ -1749,7 +1771,7 @@ Ordinanza sulle armi
 514.541
 
 Capitolo 10: Trattamento e protezione dei dati
-Art. 5932
+Art. 5934
 
 Contenuto della DARUE
 
@@ -1779,7 +1801,7 @@ i segni distintivi del fabbricante e la riproduzione grafica dei modelli di cont
 
 essenziali di armi da fuoco o accessori di armi da fuoco comunicano all’Ufficio
 centrale Armi le informazioni di cui al capoverso 1 lettere a e d.
-Art. 59a33
+Art. 59a35
 
 Contenuto della DANTRAG
 
@@ -1797,7 +1819,7 @@ c.
 
 i dati sul coordinamento delle attività delle autorità cantonali d’esecuzione.
 
-Art. 6034
+Art. 6036
 
 Generalità e altri dati contenuti nelle banche dati
 (art. 32b LArm)
@@ -1816,9 +1838,9 @@ e l’indirizzo.
 
 2 Oltre alle indicazioni di cui all’articolo 32b capoverso 2 LArm figurano:
 
-32
-33
 34
+35
+36
 
 Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6781).
@@ -1841,7 +1863,7 @@ b.
 nella DAWA: i dati sul fabbricante, il calibro e la data del ritiro dell’arma da
 fuoco da parte del servizio competente dell’amministrazione militare.
 
-Art. 6135
+Art. 6137
 
 Diritti d’accesso
 
@@ -1892,16 +1914,16 @@ i comandi di circondario cantonali.
 
 nale di polizia di fedpol possono accedere ai dati della DEWA, della DEBBWA,
 della DAWA e della DANTRAG per mezzo di una procedura di richiamo, al fine di
-adempiere i propri compiti sanciti dalla legge federale del 7 ottobre 199436 sugli
+adempiere i propri compiti sanciti dalla legge federale del 7 ottobre 199438 sugli
 Uffici centrali di polizia giudiziaria della Confederazione, dal Codice di procedura
-penale37 e dalla legge federale del 23 dicembre 201138 sulla protezione extraprocessuale dei testimoni.
+penale39 e dalla legge federale del 23 dicembre 201140 sulla protezione extraprocessuale dei testimoni.
 4 Ai dati della DEWS può accedere unicamente l’Ufficio centrale Armi.
 5 I dettagli dei diritti d’accesso sono disciplinati nell’allegato 3.
 
-35
-36
 37
 38
+39
+40
 
 26
 
@@ -1915,11 +1937,11 @@ Ordinanza sulle armi
 
 514.541
 
-Art. 6339
+Art. 6341
 Art. 64
 
 Comunicazione di dati a uno Stato non vincolato da un accordo di
-associazione alla normativa di Schengen40
+associazione alla normativa di Schengen42
 (art. 32e LArm)
 
 È data una protezione adeguata della persona interessata ai sensi dell’articolo 32e
@@ -1976,12 +1998,12 @@ Art. 65
 
 Diritti degli interessati
 
-I diritti degli interessati sono retti dalle legge federale del 19 giugno 199241 sulla
+I diritti degli interessati sono retti dalle legge federale del 19 giugno 199243 sulla
 protezione dei dati.
 
-39
-40
 41
+42
+43
 
 Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
@@ -1991,7 +2013,7 @@ RS 235.1
 27
 
 514.541
-Art. 6642
+Art. 6644
 
 Equipaggiamento
 
@@ -2000,41 +2022,39 @@ Durata della conservazione dei dati
 
 1 I dati della DEWA, della DEWS, della DEBBWA, della DAWA, dell’ASWA,
 
-della DARUE e della DANTRAG sono conservati per 50 anni.43
+della DARUE e della DANTRAG sono conservati per 50 anni.45
 2 I dati del sistema d’informazione cantonale relativo all’acquisizione di armi da
 
 fuoco sono conservati per almeno 30 anni.
-Art. 66a44
+Art. 66a46
 
 Verbalizzazione
 
 Il trattamento dei dati contenuti nelle banche dati di cui all’articolo 32a capoverso 1
 LArm e all’articolo 59a della presente ordinanza è verbalizzato. I verbali sono conservati per un anno.
-Art. 66b45
+Art. 66b47
 
 Archiviazione
 
-L’offerta di dati personali della banca dati di cui all’articolo 59a all’Archivio federale è retta dall’articolo 21 della legge federale del 19 giugno 199246 sulla protezione
-dei dati e dall’articolo 6 della legge del 26 giugno 199847 sull’archiviazione.
-Art. 66c48
+L’offerta di dati personali della banca dati di cui all’articolo 59a all’Archivio federale è retta dall’articolo 21 della legge federale del 19 giugno 199248 sulla protezione
+dei dati e dall’articolo 6 della legge del 26 giugno 199849 sull’archiviazione.
+Art. 66c50
 
 Sicurezza dei dati
 
-1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 199349 relativa alla legge
+1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 199351 relativa alla legge
 
-federale sulla protezione dei dati, dall’ordinanza del 9 dicembre 201150 sull’informatica nell’Amministrazione federale nonché dalle istruzioni del CIC del 27 settembre 200451 sulla sicurezza informatica nell’Amministrazione federale.
+federale sulla protezione dei dati, dall’ordinanza del 9 dicembre 201152 sull’informatica nell’Amministrazione federale nonché dalle istruzioni del CIC del 27 settembre 200453 sulla sicurezza informatica nell’Amministrazione federale.
 2 L’Ufficio centrale Armi adotta le misure organizzative necessarie per impedire
 l’accesso non autorizzato ai dati.
 
-Art. 66d52
+Art. 66d54
 
 Regolamento sul trattamento dei dati
 
 Fedpol emana un regolamento sul trattamento dei dati nelle banche dati di cui
 all’articolo 32a capoverso 1 LArm e all’articolo 59a della presente ordinanza.
 
-42
-43
 44
 45
 46
@@ -2043,8 +2063,10 @@ all’articolo 32a capoverso 1 LArm e all’articolo 59a della presente ordinanz
 49
 50
 51
-
 52
+53
+
+54
 
 28
 
@@ -2090,7 +2112,7 @@ competente polizia cantonale.
 l’intervento della polizia cantonale non è opportuno o possibile, l’Amministrazione delle dogane, d’intesa con la polizia, stende il verbale di accertamento e
 lo trasmette, insieme agli oggetti sequestrati, al competente giudice istruttore per
 l’apertura di un procedimento penale.
-Art. 6853
+Art. 6855
 
 Comunicazioni delle autorità cantonali all’Ufficio centrale Armi
 (art. 30a e 32k LArm)
@@ -2118,10 +2140,10 @@ Al proscioglimento dall’obbligo militare, la Base logistica dell’esercito, l
 dell’uditore in capo o i comandi di circondario comunicano all’Ufficio centrale Armi
 mediante procedura automatizzata le seguenti indicazioni relative alle persone che
 hanno ricevuto in proprietà un’arma, una parte essenziale di arma o una parte di
-arma appositamente costruita o a cui è stata ritirata l’arma personale in prestito:54
+arma appositamente costruita o a cui è stata ritirata l’arma personale in prestito:56
 
-53
-54
+55
+56
 
 Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6781).
@@ -2134,7 +2156,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 201
 
 Equipaggiamento
 
-a.55 il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e
+a.57 il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e
 il numero d’assicurato AVS nonché, se del caso, le circostanze che hanno
 portato al ritiro dell’arma;
 b.
@@ -2146,7 +2168,7 @@ c.
 
 la data della registrazione nella banca dati.
 
-Art. 7056
+Art. 7058
 Art. 71
 
 Autorizzazioni eccezionali
@@ -2194,8 +2216,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 12 dicembre 2008.
 
-55
-56
+57
+58
 
 30
 
@@ -2207,7 +2229,7 @@ Abrogato dal n. I dell’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2
 
 Ordinanza sulle armi
 
-Allegato 157
+Allegato 159
 (art. 55)
 
 Emolumenti riscossi per le pratiche relative ad autorizzazioni,
@@ -2218,10 +2240,10 @@ Fr.
 
 a.
 
-57
+59
 
 permesso d’acquisto di armi:
-1. …
+1. ...
 2. spray per l’autodifesa
 3. armi da fuoco
 4. altre armi
@@ -2476,7 +2498,7 @@ CR (dibenzo(b,f)-1,4-oxazepina).
 
 Ordinanza sulle armi
 
-Allegato 358
+Allegato 360
 (art. 61 cpv. 5)
 
 Diritti d’accesso
@@ -2597,7 +2619,7 @@ DEWA
 Divisione Indagini,
 Interventi speciali
 
-58
+60
 
 A
 
@@ -2723,20 +2745,20 @@ I
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 21 settembre 199859 sulle armi, gli accessori di armi e le
+ordinanza del 21 settembre 199861 sulle armi, gli accessori di armi e le
 munizioni;
 
 2.
 
-ordinanza del DFGP del 1° febbraio 200260 sulle munizioni vietate.
+ordinanza del DFGP del 1° febbraio 200262 sulle munizioni vietate.
 
 II
 Le ordinanze qui appresso sono modificate come segue:
-…61
+...63
 
-59
-60
 61
+62
+63
 
 [RU 1998 2549, 2001 1009, 2002 319 n. II 2671, 2003 5143, 2005 2695 n. II 4,
 2007 1469 all. 4 n. 11]
