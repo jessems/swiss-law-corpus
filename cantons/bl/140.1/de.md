@@ -3,431 +3,234 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/12999/de"
+version: "2013-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.1/versions/1055/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 140.1
 
-Dekret
-zum Verwaltungsorganisationsgesetz1
-Vom 6. Juni 1983
-
-GS 28.448 – Vademekum dieses Erlasses
-
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 48 des Gesetzes vom
-6. Juni 1983 2 über die Organisation des Regierungsrates und der kantonalen
-Verwaltung (Verwaltungsorganisationsgesetz), beschliesst:3
-
-A.
-
-Aufgaben der Direktionen
-
-§1
-Leitungsaufgaben des Direktionsvorstehers
-Der Direktionsvorsteher nimmt seine Aufgabe wahr, indem er insbesondere:
-a. Aufgaben und Ziele der Direktion und ihrer Dienststellen periodisch festlegt
-sowie mittel- und langfristige Programme aufstellt,
-b. die zur Erreichung dieser Ziele notwendigen Entscheide und organisatorischen Massnahmen trifft,
-c. die Organisation und die Programme periodisch überprüft und bei Abweichungen die notwendigen Korrekturen vornimmt,
-d. den Vollzug sämtlicher Erlasse gewährleistet und wenn nötig Änderungen
-der Erlasse vorschlägt,
-e. den Regierungsrat laufend über alle wichtigen Vorgänge in der Direktion unterrichtet und die dem Regierungsrat zustehenden Entscheide vorbereitet,
-f. die Tätigkeiten der Dienststellen koordiniert.
-
-§2
-Verkehr mit anderen Behörden
-Die Direktionsvorsteher sind befugt, mit sämtlichen Amtsstellen des Kantons,
-mit den Departementen und den Ämtern des Bundes, mit gleichgestellten Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten,
-soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
-2
-Sie können diese Befugnisse an ihre Dienststellen abtreten.
-
-1
-
-1
-2
-3
-
-Fassung vom 23. November 1988 (GS 29.750), in Kraft seit 1. Januar 1989.
-GS 28.436, SGS 140
-Fassung vom 31. Januar 1994 (GS 31.632), in Kraft seit 1. Mai 1994.
-
-91 - 1.9.2013
-
-2
-B.
-
-140.1
-Die Direktionen
-
-§3
-Bezeichnung der Direktionen
-Die Direktionen werden wie folgt gebildet:
-a. Finanz- und Kirchendirektion,
-b.1 Volkswirtschafts- und Gesundheitsdirektion,
-c.2 Bau- und Umweltschutzdirektion,
-d.3 Sicherheitsdirektion,
-e.4 Bildungs-, Kultur- und Sportdirektion.
-§ 3a5
-Bereiche
-Die Sicherheitsdirektion umfasst folgende Bereiche:
-– Generalsekretariat
-– Polizei
-– Sicherheit 1
-– Sicherheit 2
-– Zivilrecht
-§ 46
-Dienststellen
-Die Direktionen und die Landeskanzlei umfassen die folgenden Dienststellen:
-– Amt für Berufsbildung und Berufsberatung
-– Amt für industrielle Betriebe
-– ...7
-– Amt für Kultur
-– Amt für Migration
-– Amt für Militär und Bevölkerungsschutz
-– Amt für Raumplanung
-– Amt für Umweltschutz und Energie
-– Amt für Volksschulen
-– Bauinspektorat
-– Bezirksschreibereien
-– Dienststelle Gymnasien
-– Fachstelle Erwachsenenbildung
-– Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe
-
-1
-
-1
-2
-3
-4
-5
-6
-7
-
-Fassung vom 13. Dezember 2007 (GS 36.449), in Kraft seit 1. Januar 2008.
-Fassung vom 23. November 1988 (GS 29.750), in Kraft seit 1. Januar 1989.
-Fassung vom 10. Januar 2008 (GS 36.662), in Kraft seit 1. Juli 2008.
-Fassung vom 5. Juni 2003 (GS 34.1079), in Kraft seit 1. August 2003.
-Ergänzung vom 12. März 2009 (GS 37.208), in Kraft seit 1. September 2010.
-Letzte Änderung vom 17. November 2011 (GS 37.879), rückwirkend in Kraft seit 1. Januar 2012.
-Aufgehoben (Amt für Liegenschaftsverkehr) am 21. März 2013 (GS 38.96), mit Wirkung ab 1. April 2013.
-
-3
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-2
-
-140.1
-Finanzverwaltung
-Amt für W ald beider Basel
-Hochbauamt
-Jugendanwaltschaft
-Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
-Kantonales Laboratorium
-Kantonales Sozialamt
-Landwirtschaftliches Zentrum Ebenrain
-Lufthygieneamt beider Basel
-Massnahmezentrum für junge Erwachsene Arxhof
-Motorfahrzeugkontrolle
-Personalamt
-Polizei Basel-Landschaft
-Rechtsdienst
-Schulpsychologischer Dienst
-Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft
-Sicherheitsinspektorat
-Sportamt
-Staatsanwaltschaft
-Staatsarchiv
-Statistisches Amt
-Steuerverwaltung
-Tiefbauamt
-Amt für Geoinformation
-Ausserdem hat jede Direktion ein Generalsekretariat.1
-
-§5
-Anstalten und Vereinigungen
-Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen die
-Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom Regierungsrat zur Erledigung der administrativen Geschäfte einer Direktion oder einer
-Dienststelle zugeordnet.
-§6
-Organisation und Befugnisse der Dienststellen
-Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation
-und die Befugnisse der Dienststellen und ihrer Abteilungen.
-
-1
-
-Fassung vom 20. September 2001 (GS 34.257), in Kraft seit 1. Januar 2002.
-
-91 - 1.9.2013
-
-4
-C.
-
-140.1
-Die Landeskanzlei
-
-§7
-Aufgaben der Landeskanzlei im besonderen
-Der Landeskanzlei obliegt insbesondere:
-a. die Besorgung der Stabs- und Verwaltungsaufgaben des Regierungsrates
-und des Landrates sowie ihrer Delegationen,
-b. die Vorbereitung und Durchführung von Wahlen und Abstimmungen,
-c. die Veröffentlichung der Erlasse,
-d. die Herausgabe der Gesetzessammlung und des Amtsblattes,
-e. die Information nach innen und aussen.
-§8
-Zuweisung der Geschäfte
-Die Landeskanzlei nimmt alle an den Landrat oder Regierungsrat gerichteten
-Eingaben in Empfang und leitet sie an die zuständigen Behörden weiter.
-§9
-Aufsicht
-Die Aufsicht über die Landeskanzlei übt der Regierungsratspräsident aus.
-§ 10
-Dienstordnung
-1
-Der Landschreiber erlässt eine Dienstordnung für die Landeskanzlei. Sie bedarf
-der Genehmigung durch den Regierungsrat.
-2
-Der Regierungsrat bezeichnet die Beamten, die zur Vornahme von Beglaubigungen befugt sind.
-
-D.
-
-Bezirksverw altung
-
-§ 11
-Einteilung der Bezirksschreibereibezirke
-Der Bezirksschreibereibezirk Arlesheim mit Amtssitz in Arlesheim umfasst die
-Gemeinden Aesch, Arlesheim, Birsfelden, Münchenstein, Muttenz, Pfeffingen
-und Reinach.
-2
-Der Bezirksschreibereibezirk Binningen mit Amtssitz in Binningen umfasst die
-Gemeinden Allschwil, Biel-Benken, Binningen, Bottmingen, Ettingen, Oberwil,
-Schönenbuch und Therwil.
-3
-Die Bezirksschreibereibezirke Liestal, Sissach und W aldenburg umfassen die
-Gemeinden ihrer Verwaltungsbezirke.
-1
-
-5
-E.
-
-140.1
-Schlussbestimmungen
-
-§ 12
-Information bei Änderungen der Organisation
-Die Beamten und Angestellten sind bei Änderungen der Organisation frühzeitig
-zu benachrichtigen.
-§ 12a 1
-Genehmigung von Gemeindereglementen
-Der Regierungsrat kann durch Verordnung die Befugnis zur Genehmigung von
-Gemeindereglementen den Direktionen übertragen.
-§ 12b2
-Bei der Aufhebung des Amtes für Schulzahnpflege regelt der Regierungsrat, wo
-erforderlich, mit den Mitarbeitern und Mitarbeiterinnen das berufliche Fortkommen.
-§ 13
-Änderung bisherigen Rechts
-Die Vollziehungsverordnung vom 29. Mai 1933 3 zum Bundesgesetz betreffend
-Massnahmen gegen die Tuberkulose wird wie folgt geändert: ...4
-§ 14
-Aufhebung bisherigen Rechts
-Die Verordnung vom 28. August 1967 5 zum Organisationsgesetz wird aufgehoben.
-§ 15
-Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten 6 dieser Verordnung.
-
-1
-2
-3
-4
-5
-6
-
-Ergänzung vom 9. September 1985 (GS 29.87), in Kraft seit 1. Oktober 1985.
-Ergänzung vom 17. Dezember 1996 (GS 32.721), in Kraft seit 31. Dezember 1996.
-GS 18.17, aufgehoben (GS 28.502).
-GS 18.17, aufgehoben (GS 28.502).
-GS 23.468
-Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
-
-91 - 1.9.2013
-
-Vademekum
-Erlasstitel
-
-Dekret
-zum Verwaltungsorganisationsgesetz
+Dekret<br>zum Verwaltungsorganisationsgesetz \*
+
+Vom 06.06.1983 (Stand 01.07.2013)
+
+Der Landrat des Kantons Basel-Landschaft,
+
+gestützt auf § 48 des Gesetzes vom 6. Juni 1983[^1] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz), \*
+
+beschliesst:
+
+# 1 Aufgaben der Direktionen
 
-SGS-Nr.
+###### § 1 Leitungsaufgaben des Direktionsvorstehers
 
-140.1
+<sup>1</sup> Der Direktionsvorsteher nimmt seine Aufgabe wahr, indem er insbesondere:
 
-GS-Nr.
+- a. Aufgaben und Ziele der Direktion und ihrer Dienststellen periodisch festlegt sowie mittel- und langfristige Programme aufstellt,
+- b. die zur Erreichung dieser Ziele notwendigen Entscheide und organisatorischen Massnahmen trifft,
+- c. die Organisation und die Programme periodisch überprüft und bei Abweichungen die notwendigen Korrekturen vornimmt,
+- d. den Vollzug sämtlicher Erlasse gewährleistet und wenn nötig Änderungen der Erlasse vorschlägt,
+- e. den Regierungsrat laufend über alle wichtigen Vorgänge in der Direktion unterrichtet und die dem Regierungsrat zustehenden Entscheide vorbereitet,
+- f. die Tätigkeiten der Dienststellen koordiniert.
 
-28.448
+###### § 2 Verkehr mit anderen Behörden
 
-Erlass-Datum
+<sup>1</sup> Die Direktionsvorsteher sind befugt, mit sämtlichen Amtsstellen des Kantons, mit den Departementen und den Ämtern des Bundes, mit gleichgestellten Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten, soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
 
-6. Juni 1983
+<sup>2</sup> Sie können diese Befugnisse an ihre Dienststellen abtreten.
 
-In Kraft seit
+# 2 Die Direktionen
 
-1. Januar 1984
+###### § 3 Bezeichnung der Direktionen
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
+<sup>1</sup> Die Direktionen werden wie folgt gebildet:
 
-GS-Nr.
+- a. Finanz- und Kirchendirektion,
+- b. \* Volkswirtschafts- und Gesundheitsdirektion,
+- c. \* Bau- und Umweltschutzdirektion,
+- d. \* Sicherheitsdirektion,
+- e. \* Bildungs-, Kultur- und Sportdirektion.
 
-In Kraft seit
+###### § 3a \* Bereiche
 
-Bemerkungen
+<sup>1</sup> Die Sicherheitsdirektion umfasst folgende Bereiche:
 
-21.03.2013
+- a. Generalsekretariat
+- b. Polizei
+- c. Sicherheit 1
+- d. Sicherheit 2
+- e. Zivilrecht
 
-38.96
+<sup>2</sup> Die Bau- und Umweltschutzdirektion umfasst folgende Bereiche: \*
 
-01.04.2013
+- a. Generalsekretariat
+- b. Umwelt und Energie
+- c. Infrastruktur und Mobilität
+- d. Immobilien
+- e. Raumentwicklung und Baubewilligung
 
-wg. Reorganisation BUD
+###### § 4 \* Dienststellen
 
-17.11.2011
+<sup>1</sup> Die Direktionen und die Landeskanzlei umfassen die folgenden Dienststellen:
 
-37.879
+- 1. Amt für Berufsbildung und Berufsberatung
+- 2. Amt für industrielle Betriebe
+- 3. \* ...
+- 4. Amt für Kultur
+- 5. Amt für Migration
+- 6. Amt für Militär und Bevölkerungsschutz
+- 7. Amt für Raumplanung
+- 8. Amt für Umweltschutz und Energie
+- 9. Amt für Volksschulen
+- 10. Bauinspektorat
+- 11. Bezirksschreibereien
+- 12. Dienststelle Gymnasien
+- 13. Fachstelle Erwachsenenbildung
+- 14. Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe
+- 15. Finanzverwaltung
+- 16. Amt für Wald beider Basel
+- 17. Hochbauamt
+- 18. Jugendanwaltschaft
+- 19. Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
+- 20. Kantonales Laboratorium
+- 21. Kantonales Sozialamt
+- 22. Landwirtschaftliches Zentrum Ebenrain
+- 23. Lufthygieneamt beider Basel
+- 24. Massnahmezentrum für junge Erwachsene Arxhof
+- 25. Motorfahrzeugkontrolle
+- 26. Personalamt
+- 27. Polizei Basel-Landschaft
+- 28. Rechtsdienst
+- 29. Schulpsychologischer Dienst
+- 30. Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft
+- 31. Sicherheitsinspektorat
+- 32. Sportamt
+- 33. Staatsanwaltschaft
+- 34. Staatsarchiv
+- 35. Statistisches Amt
+- 36. Steuerverwaltung
+- 37. Tiefbauamt
+- 38. Amt für Geoinformation
 
-01.01.2012
+<sup>2</sup> Ausserdem hat jede Direktion ein Generalsekretariat. \*
 
-wg. Spitalgesetz
+###### § 5 Anstalten und Vereinigungen
 
-12.03.2009
+<sup>1</sup> Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen die Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom Regierungsrat zur Erledigung der administrativen Geschäfte einer Direktion oder einer Dienststelle zugeordnet.
 
-37.85
+###### § 6 Organisation und Befugnisse der Dienststellen
 
-01.01.2011
+<sup>1</sup> Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation und die Befugnisse der Dienststellen und ihrer Abteilungen.
 
-mit EG StPO
+# 3 Die Landeskanzlei
 
-12.03.2009
+###### § 7 Aufgaben der Landeskanzlei im besonderen
 
-37.208
+<sup>1</sup> Der Landeskanzlei obliegt insbesondere:
 
-01.09.2010
+- a. die Besorgung der Stabs- und Verwaltungsaufgaben des Regierungsrates und des Landrates sowie ihrer Delegationen,
+- b. die Vorbereitung und Durchführung von Wahlen und Abstimmungen,
+- c. die Veröffentlichung der Erlasse,
+- d. die Herausgabe der Gesetzessammlung und des Amtsblattes,
+- e. die Information nach innen und aussen.
 
-10.12.2008
+###### § 8 Zuweisung der Geschäfte
 
-36.1128
+<sup>1</sup> Die Landeskanzlei nimmt alle an den Landrat oder Regierungsrat gerichteten Eingaben in Empfang und leitet sie an die zuständigen Behörden weiter.
 
-01.07.2009
+###### § 9 Aufsicht
 
-11.12.2008
+<sup>1</sup> Die Aufsicht über die Landeskanzlei übt der Regierungsratspräsident aus.
 
-36.888
+###### § 10 Dienstordnung
 
-01.02.2009
+<sup>1</sup> Der Landschreiber erlässt eine Dienstordnung für die Landeskanzlei. Sie bedarf der Genehmigung durch den Regierungsrat.
 
-10.01.2008
+<sup>2</sup> Der Regierungsrat bezeichnet die Beamten, die zur Vornahme von Beglaubigungen befugt sind.
 
-36.662
+# 4 Bezirksverwaltung
 
-01.07.2008
+###### § 11 Einteilung der Bezirksschreibereibezirke
 
-13.12.2007
+<sup>1</sup> Der Bezirksschreibereibezirk Arlesheim mit Amtssitz in Arlesheim umfasst die Gemeinden Aesch, Arlesheim, Birsfelden, Münchenstein, Muttenz, Pfeffingen und Reinach.
 
-36.449
+<sup>2</sup> Der Bezirksschreibereibezirk Binningen mit Amtssitz in Binningen umfasst die Gemeinden Allschwil, Biel-Benken, Binningen, Bottmingen, Ettingen, Oberwil, Schönenbuch und Therwil.
 
-01.01.2008
+<sup>3</sup> Die Bezirksschreibereibezirke Liestal, Sissach und Waldenburg umfassen die Gemeinden ihrer Verwaltungsbezirke.
 
-21.04.2005
+# 5 Schlussbestimmungen
 
-35.1103
+###### § 12 Information bei Änderungen der Organisation
 
-01.01.2007
+<sup>1</sup> Die Beamten und Angestellten sind bei Änderungen der Organisation frühzeitig zu benachrichtigen.
 
-Traktandum 8
+###### § 12a \* Genehmigung von Gemeindereglementen
 
-05.06.2003
+<sup>1</sup> Der Regierungsrat kann durch Verordnung die Befugnis zur Genehmigung von Gemeindereglementen den Direktionen übertragen.
 
-34.1079
+###### § 12b \*
 
-01.08.2003
+<sup>1</sup> Bei der Aufhebung des Amtes für Schulzahnpflege regelt der Regierungsrat, wo erforderlich, mit den Mitarbeitern und Mitarbeiterinnen das berufliche Fortkommen.
 
-Traktandum 15
+###### § 13 Änderung bisherigen Rechts
 
-20.09.2001
+<sup>1</sup> Die Vollziehungsverordnung vom 29. Mai 1933[^2] zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose wird wie folgt geändert: ...[^3]
 
-34.257
+###### § 14 Aufhebung bisherigen Rechts
 
-01.01.2002
+<sup>1</sup> Die Verordnung vom 28. August 1967[^4] zum Organisationsgesetz wird aufgehoben.
 
-Traktandum 5
+###### § 15 Inkrafttreten
 
-17.12.1996
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten[^5] dieser Verordnung.
 
-32.721
+GS 28.448
 
-31.12.1996
+# Anhänge
 
-Nicht online verfügbar
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/657)
 
-31.01.1994
+# Änderungstabelle - Nach Beschlussdatum
 
-31.632
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 06.06.1983 | 01.01.1984 | Erlass | Erstfassung | GS 28.448 |
+| 09.09.1985 | 01.10.1985 | § 12a | eingefügt | GS 29.87 |
+| 23.11.1988 | 01.01.1989 | Erlasstitel | geändert | GS 29.750 |
+| 23.11.1988 | 01.01.1989 | § 3 Abs. 1, Bst. c. | geändert | GS 29.750 |
+| 31.01.1994 | 01.05.1994 | Ingress | geändert | GS 31.632 |
+| 17.12.1996 | 31.12.1996 | § 12b | eingefügt | GS 32.721 |
+| 20.09.2001 | 01.01.2002 | § 4 Abs. 2 | geändert | GS 34.257 |
+| 05.06.2003 | 01.08.2003 | § 3 Abs. 1, Bst. e. | geändert | GS 34.1079 |
+| 13.12.2007 | 01.01.2008 | § 3 Abs. 1, Bst. b. | geändert | GS 36.449 |
+| 10.01.2008 | 01.07.2008 | § 3 Abs. 1, Bst. d. | geändert | GS 36.662 |
+| 12.03.2009 | 01.09.2010 | § 3a | eingefügt | GS 37.208 |
+| 17.11.2011 | 01.01.2012 | § 4 | totalrevidiert | GS 37.879 |
+| 18.10.2012 | 01.07.2013 | § 3a Abs. 2 | geändert | GS 38.338 |
+| 21.03.2013 | 01.04.2013 | § 4 Abs. 1, Bst. 3. | aufgehoben | GS 38.96 |
 
-01.05.1994
+# Änderungstabelle - Nach Paragraf
 
-Nicht online verfügbar
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 06.06.1983 | 01.01.1984 | Erstfassung | GS 28.448 |
+| Erlasstitel | 23.11.1988 | 01.01.1989 | geändert | GS 29.750 |
+| Ingress | 31.01.1994 | 01.05.1994 | geändert | GS 31.632 |
+| § 3 Abs. 1, Bst. b. | 13.12.2007 | 01.01.2008 | geändert | GS 36.449 |
+| § 3 Abs. 1, Bst. c. | 23.11.1988 | 01.01.1989 | geändert | GS 29.750 |
+| § 3 Abs. 1, Bst. d. | 10.01.2008 | 01.07.2008 | geändert | GS 36.662 |
+| § 3 Abs. 1, Bst. e. | 05.06.2003 | 01.08.2003 | geändert | GS 34.1079 |
+| § 3a | 12.03.2009 | 01.09.2010 | eingefügt | GS 37.208 |
+| § 3a Abs. 2 | 18.10.2012 | 01.07.2013 | geändert | GS 38.338 |
+| § 4 | 17.11.2011 | 01.01.2012 | totalrevidiert | GS 37.879 |
+| § 4 Abs. 1, Bst. 3. | 21.03.2013 | 01.04.2013 | aufgehoben | GS 38.96 |
+| § 4 Abs. 2 | 20.09.2001 | 01.01.2002 | geändert | GS 34.257 |
+| § 12a | 09.09.1985 | 01.10.1985 | eingefügt | GS 29.87 |
+| § 12b | 17.12.1996 | 31.12.1996 | eingefügt | GS 32.721 |
 
-23.11.1988
-
-29.750
-
-01.01.1989
-
-Nicht online verfügbar
-
-09.09.1985
-
-29.87
-
-01.10.1985
-
-Nicht online verfügbar
-
-Im Zusammenhang mit dem Finanzkontrollgesetz
-
-7
-
-91 - 1.9.2013
-
-140.1
+[^1]: SGS 140, GS 28.436
+[^2]: GS 18.17, aufgehoben (GS 28.502).
+[^3]: GS 18.17, aufgehoben (GS 28.502).
+[^4]: GS 23.468
+[^5]: Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
