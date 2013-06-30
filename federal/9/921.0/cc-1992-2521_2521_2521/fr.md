@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521"
 title: "Loi fédérale du 4 octobre 1991 sur les forêts (Loi sur les forêts, LFo)"
 short: "LFo"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20080101-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les forêts
 921.0
 
 (Loi sur les forêts, LFo)
-du 4 octobre 1991 (Etat le 1er janvier 2008)
+du 4 octobre 1991 (Etat le 1er juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24, 24sexies, 24septies et 31bis de la constitution1,2
@@ -61,15 +61,20 @@ Définition de la forêt
 
 même d’exercer des fonctions forestières. Leur origine, leur mode d’exploitation et
 la mention au registre foncier ne sont pas pertinents.
+2 Sont assimilés aux forêts:
+
+a.
+
+les forêts pâturées, les pâturages boisés, les peuplements de noyers et de châtaigniers;
 
 RO 1992 2521
 1
-[RS 1 3; RO 1962 783, 1971 905, 1980 380, 1996 2503]. Aux dispositions mentionnées
-correspondent actuellement les art. 74, 77, 78, 94 et 95 de la Constitution du 18 avril 1999
+[RS 1 3; RO 1962 783, 1971 905, 1980 380, 1996 2503]. Aux disp. mentionnées
+correspondent actuellement les art. 74, 77, 78, 94 et 95 de la Cst. du 18 avril 1999
 (RS 101).
 2
-Nouvelle teneur selon le ch. 9 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
-en vigueur depuis le 1er janv. 2004 (RS 814.91).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 3
 FF 1988 III 157
 
@@ -78,12 +83,6 @@ FF 1988 III 157
 921.0
 
 Forêts
-
-2 Sont assimilés aux forêts:
-
-a.
-
-les forêts pâturées, les pâturages boisés, les peuplements de noyers et de châtaigniers;
 
 b.
 
@@ -132,9 +131,6 @@ Interdiction de défricher; dérogations
 
 que le défrichement répond à des exigences primant l’intérêt à la conservation de la
 forêt à condition que:
-
-2
-
 a.
 
 l’ouvrage pour lequel le défrichement est sollicité ne puisse être réalisé qu’à
@@ -148,14 +144,15 @@ c.
 
 le défrichement ne présente pas de sérieux dangers pour l’environnement.
 
-921.0
-
-Loi sur les forêts
-
 3 Ne sont pas considérés comme raisons importantes les motifs financiers, tels que le
 
 souhait de tirer du sol le plus gros profit possible ou la volonté de se procurer du terrain bon marché à des fins non forestières.
 4 Les exigences de la protection de la nature et du paysage doivent être respectées.
+
+2
+
+Loi sur les forêts
+
 5 Les dérogations à l’interdiction de défricher doivent être limitées dans le temps.
 
 Art. 64
@@ -187,53 +184,74 @@ b.
 
 lorsque la surface à défricher est située sur le territoire de plusieurs cantons.
 
-Art. 7
+Art. 76
 
 Compensation du défrichement
 
-1 Tout défrichement doit être compensé en nature dans la même région, principale-
+1 Tout défrichement doit être compensé en nature dans la même région, avec des
 
-ment avec des essences adaptées à la station.
-2 Exceptionnellement, la compensation en nature peut être apportée dans une autre
+essences adaptées à la station.
+2 Au lieu de fournir une compensation en nature, il est possible de prendre des mesu-
 
-région si cela permet d’épargner des surfaces agricoles privilégiées ou des zones
-d’une grande valeur écologique ou paysagère.
-3 Au lieu de fournir une compensation en nature, il est possible, à titre exceptionnel,
+res équivalentes en faveur de la protection de la nature et du paysage:
+a.
 
-de prendre des mesures visant à protéger la nature et le paysage.
-4 La compensation en nature n’est pas obligatoire lorsque la surface conquise par la
+dans les régions où la surface forestière augmente;
 
-forêt, qu’il est prévu de défricher, se situe dans le profil des eaux et que le défrichement est nécessaire pour des raisons de sécurité.
+b.
+
+dans les autres régions, à titre exceptionnel, si cela permet d’épargner des
+terres agricoles ou des zones d’une grande valeur écologique ou paysagère.
+
+3 Il est possible de renoncer à la compensation du défrichement:
+
+a.
+
+pour récupérer des terres agricoles sur des surfaces conquises par la forêt au
+cours des 30 dernières années;
+
+b.
+
+pour assurer la protection contre les crues et la revitalisation des cours d’eau;
+
+c.
+
+pour préserver et valoriser des biotopes selon les art. 18a et 18b, al. 1, de la
+loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage7.
+
+4 Si des terres agricoles récupérées au sens de l’al. 3, let. a, sont affectées dans les
+
+30 ans qui suivent à une autre utilisation, la compensation du défrichement doit être
+effectuée ultérieurement.
 
 4
 
 5
+6
+7
 
 Nouvelle teneur selon le ch. I 17 de la LF du 18 juin 1999 sur la coordination et
 la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124 ; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
+RS 451
 
 3
 
 921.0
-Art. 8
 
 Forêts
 
-Taxe de compensation
-
-Les cantons perçoivent une taxe de compensation lorsqu’une autorisation de défrichement est délivrée et que l’on renonce à titre exceptionnel à une compensation en
-nature de même valeur au sens de l’art. 7. La taxe de compensation correspond au
-montant économisé et doit être affectée au financement de mesures de conservation
-des forêts.
+Art. 88
 Art. 9
 
 Compensation
 
 Les cantons veillent à ce que les avantages considérables résultant de l’octroi d’autorisations de défrichement, qui ne sont pas traités selon l’art. 5 de la loi fédérale du
-22 juin 1979 sur l’aménagement du territoire6 soient équitablement compensés.
+22 juin 1979 sur l’aménagement du territoire9 soient équitablement compensés.
 Art. 10
 
 Constatation de la nature forestière
@@ -243,8 +261,17 @@ Constatation de la nature forestière
 décider si un bien-fonds doit être considéré comme forêt ou non.
 2 Lors de l’édiction et de la révision des plans d’affectation au sens de la loi fédérale
 
-du 22 juin 1979 sur l’aménagement du territoire7, une constatation de la nature
-forestière doit être ordonnée là où les zones à bâtir confinent et confineront à la forêt.
+du 22 juin 1979 sur l’aménagement du territoire10, une constatation de la nature
+forestière doit être ordonnée:
+a.
+
+là où des zones à bâtir confinent ou confineront à la forêt;
+
+b.
+
+là où, en dehors des zones à bâtir, le canton veut empêcher une croissance de
+la surface forestière.11
+
 3 Lorsqu’une telle demande est liée à une demande de défrichement, la compétence
 
 est réglée à l’art. 6.
@@ -259,7 +286,7 @@ Défrichement et autorisation de construire
 
 1 L’autorisation de défricher ne dispense pas son titulaire de demander l’autorisation
 
-de construire prévue par la loi fédérale du 22 juin 1979 sur l’aménagement du territoire8.
+de construire prévue par la loi fédérale du 22 juin 1979 sur l’aménagement du territoire12.
 2 Lorsqu’un projet de construction exige aussi bien une autorisation de défrichement
 
 qu’une autorisation exceptionnelle de construire en dehors de la zone à bâtir, cette
@@ -271,35 +298,38 @@ Insertion des forêts dans les plans d’affectation
 L’insertion de forêts dans une zone d’affectation est subordonnée à une autorisation
 de défricher.
 
-6
-7
 8
+9
+10
+11
+12
 
 4
 
+Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er juil. 2013 (RO 2013 1981;
+FF 2011 4085 4115).
 RS 700
 RS 700
+Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
 RS 700
-
-921.0
 
 Loi sur les forêts
 
 Art. 13
 
-Délimitation des forêts par rapport à la zone à bâtir
+Délimitation des forêts par rapport aux zones d’affectation13
 
-1 Dans les zones à bâtir au sens de la loi fédérale du 22 juin 1979 sur l’aménagement
+1 Les limites des bien-fonds dont la nature forestière a été constatée conformément à
 
-du territoire9, les limites de forêts doivent être fixées sur la base de constatations de
-la nature forestière ayant force de chose jugée, conformément à l’art. 10 de la présente loi.
+l’art. 10, al. 2, sont fixées dans les plans d’affectation.14
 2 Les nouveaux peuplements à l’extérieur de ces limites de forêts ne sont pas consi-
 
 dérés comme forêt.
-3 Les limites de forêts doivent être soumises à une procédure en constatation de la
+3 Les limites de forêts peuvent être réexaminées dans le cadre d’une procédure en
 
-nature forestière conformément à l’art. 10 de la présente loi lorsque des biens-fonds
-sont sortis de la zone à bâtir dans le cadre d’une révision du plan d’affectation.
+constatation de la nature forestière conformément à l’art. 10 lorsque les plans
+d’affectation sont révisés et que les conditions effectives se sont sensiblement modifiées.15
 
 Section 3
 
@@ -338,9 +368,16 @@ telle décision ne soit pas contraire à l’intérêt public.
 
 signalisation et les contrôles ne suffisent pas, il est possible d’installer des barrières.
 
-9
+13
+14
+15
 
-RS 700
+Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
+Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
+Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1981; FF 2011 4085 4115).
 
 5
 
@@ -407,8 +444,6 @@ Principes de gestion
 durablement garanties (rendement soutenu).
 
 6
-
-921.0
 
 Loi sur les forêts
 
@@ -478,7 +513,7 @@ Forêts
 
 2 Lorsque la vente ou le partage sont aussi soumis à autorisation en vertu de la loi
 
-fédérale du 4 octobre 1991 sur le droit foncier rural10, les cantons veillent à ce que
+fédérale du 4 octobre 1991 sur le droit foncier rural16, les cantons veillent à ce que
 les procédures d’autorisation soient réunies et aboutissent à une seule décision.
 
 Section 2
@@ -525,13 +560,11 @@ Mesures extraordinaires en cas de catastrophe forestière
 En cas de catastrophe forestière, l’Assemblée fédérale peut prendre des mesures par
 arrêté fédéral de portée générale non sujet au référendum, en particulier pour sauvegarder l’économie forestière et l’industrie du bois.
 
-10
+16
 
 8
 
 RS 211.412.11
-
-921.0
 
 Loi sur les forêts
 
@@ -555,7 +588,7 @@ que.
 4 La formation professionnelle du personnel forestier est régie par la législation fédé-
 
 rale en matière de formation professionnelle. Le Conseil fédéral détermine les domaines de la formation du personnel forestier pour lesquels l’exécution de cette législation incombe au Département fédéral de l’environnement, des transports, de
-l’énergie et de la communication (DETEC).11
+l’énergie et de la communication (DETEC).17
 Art. 30
 
 Tâches des cantons dans les domaines de la formation
@@ -596,10 +629,10 @@ Délégation de tâches aux associations
 
 en rapport avec la conservation des forêts et leur allouer des aides financières à cet
 effet.
-11
+17
 
 Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 13 déc. 2002 sur la formation
-professionnelle, en vigueur depuis le 1er janv. 2004 (RS 412.10).
+professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557).
 
 9
 
@@ -635,7 +668,7 @@ Section 2
 
 Financement
 
-Art. 3512
+Art. 3518
 
 Principes
 
@@ -643,7 +676,7 @@ Principes
 
 limites des crédits accordés et aux conditions suivantes:
 
-12
+18
 
 10
 
@@ -672,9 +705,7 @@ conservation des forêts.
 
 Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-
-921.0
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Loi sur les forêts
 
@@ -689,8 +720,8 @@ Protection contre les catastrophes naturelles
 1 La Confédération alloue aux cantons, sur la base de conventions-programmes, des
 
 indemnités globales pour les mesures destinées à protéger la population et les biens
-d’une valeur notable contre les catastrophes naturelles, notamment:13
-a.14 la construction, la remise en état et le remplacement d’ouvrages et d’installations de protection;
+d’une valeur notable contre les catastrophes naturelles, notamment:19
+a.20 la construction, la remise en état et le remplacement d’ouvrages et d’installations de protection;
 b.
 
 la création et le traitement de jeunes peuplements ayant une fonction protectrice particulière;
@@ -702,11 +733,11 @@ d’alerte, pour assurer la sécurité des agglomérations et des voies de commu
 
 2 Exceptionnellement, elle peut allouer par voie de décision des indemnités pour des
 
-projets impliquant une évaluation individuelle de sa part.15
+projets impliquant une évaluation individuelle de sa part.21
 3 Le montant des indemnités dépend de la mise en danger par des catastrophes natu-
 
-relles, ainsi que du coût et de l’efficacité des mesures.16
-Art. 3717
+relles, ainsi que du coût et de l’efficacité des mesures.22
+Art. 3723
 
 Forêts protectrices
 
@@ -715,15 +746,15 @@ Forêts protectrices
 indemnités globales pour les mesures nécessaires afin que les forêts protectrices
 puissent remplir leur fonction, notamment:
 
-13
+19
 
-14
+20
 
-15
+21
 
-16
+22
 
-17
+23
 
 a.
 
@@ -737,17 +768,17 @@ pour autant qu’elles respectent la forêt en tant que biocénose naturelle.
 
 Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Introduit par le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Introduit par le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 11
 
@@ -758,7 +789,7 @@ Forêts
 2 Le montant des indemnités dépend de l’aire des forêts protectrices à entretenir, du
 
 danger à prévenir et de l’efficacité des mesures.
-Art. 3818
+Art. 3824
 
 Diversité biologique de la forêt
 
@@ -799,7 +830,7 @@ pour la mesure visée à l’al. 1, let. e: par décision de l’office.
 3 Le montant des aides financières dépend de l’importance des mesures pour la
 
 diversité biologique et de l’efficacité des mesures.
-Art. 38a19
+Art. 38a25
 
 Gestion des forêts
 
@@ -827,9 +858,9 @@ l’entreposage de bois en cas de surproduction exceptionnelle.
 
 a.
 
-18
+24
 
-19
+25
 
 12
 
@@ -838,11 +869,9 @@ globales, sur la base de conventions-programmes conclues avec les cantons;
 
 Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Introduit par le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-
-921.0
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Loi sur les forêts
 
@@ -859,12 +888,12 @@ Formation professionnelle
 1 La Confédération encourage la formation du personnel forestier en allouant des
 
 contributions en vertu des art. 52 à 59 de la loi fédérale du 13 décembre 2002 sur la
-formation professionnelle20.21
+formation professionnelle26.27
 2 En dérogation à l’al. 1, elle alloue des aides financières jusqu’à concurrence de
 
 50 % des autres dépenses spécifiques de la formation, notamment des fonds affectés
 à la formation pratique du personnel forestier sur le terrain et à l’élaboration du
-matériel pédagogique destiné au personnel forestier.22
+matériel pédagogique destiné au personnel forestier.28
 3 Elle alloue en outre des aides financières jusqu’à concurrence de 50 % des dépenses consenties:
 
 a.
@@ -887,7 +916,7 @@ a.
 
 pour des crédits de construction;
 
-b.23 pour le financement du solde des frais occasionnés par exécution de mesures
+b.29 pour le financement du solde des frais occasionnés par exécution de mesures
 subventionnables en vertu des art. 36, 37 et 38a, al. 1, let. b;
 c.
 
@@ -903,19 +932,19 @@ place.
 
 tissements.
 
-20
-21
-22
-23
+26
+27
+28
+29
 
 RS 412.10
 Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 13 déc. 2002 sur la formation
-professionnelle, en vigueur depuis le 1er janv. 2004 (RS 412.10).
+professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557).
 Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 13 déc. 2002 sur la formation
-professionnelle, en vigueur depuis le 1er janv. 2004 (RS 412.10).
+professionnelle, en vigueur depuis le 1er janv. 2004 (RO 2003 4557).
 Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 13
 
@@ -923,7 +952,7 @@ vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 Forêts
 
-Art. 4124
+Art. 4130
 
 Mise à disposition des subventions
 
@@ -959,7 +988,7 @@ c.
 
 omet ou empêche l’exécution d’un reboisement prescrit,
 
-est punie d’une peine privative de liberté d'un an au plus ou d’une peine pécuniaire.25
+est punie d’une peine privative de liberté d'un an au plus ou d’une peine pécuniaire.31
 2 Si le délinquant agit par négligence, il est passible d’une amende de 40 000 francs
 
 au plus.
@@ -969,9 +998,9 @@ Contraventions
 
 1 La personne qui intentionnellement et sans autorisation:
 
-24
+30
 
-25
+31
 
 14
 
@@ -1002,11 +1031,9 @@ donnant des indications fausses ou incomplètes, ou refuse de donner des renseig
 
 Nouvelle teneur selon le ch. II 30 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur du par. selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF
-du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-
-921.0
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur du par. selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 
 Loi sur les forêts
 
@@ -1014,15 +1041,15 @@ g.
 
 ne respecte pas, à l’intérieur ou à l’extérieur de la forêt, les prescriptions sur
 les mesures de prévention et de réparation des dégâts aux forêts ainsi que les
-mesures contre les maladies et les parasites, qui peuvent constituer une menace pour les forêts; l’art. 233 du code pénal suisse26 est réservé;
+mesures contre les maladies et les parasites, qui peuvent constituer une menace pour les forêts; l’art. 233 du code pénal suisse32 est réservé;
 
 h.
 
 ne respecte pas les prescriptions sur la provenance, l’utilisation, le commerce
 et la sauvegarde des plants et semences d’essences forestières. Lorsqu’une
-telle infraction constitue en même temps une infraction à la législation douanière, elle sera poursuivie et jugée conformément à la loi fédérale du 1er octobre 1925 sur les douanes27
+telle infraction constitue en même temps une infraction à la législation douanière, elle sera poursuivie et jugée conformément à la loi fédérale du 1er octobre 1925 sur les douanes33
 
-est passible d’une amende de 20 000 francs au plus.28
+est passible d’une amende de 20 000 francs au plus.34
 2 La tentative et la complicité sont punissables.
 3 Si le contrevenant agit par négligence, il est passible de l’amende.
 4 Les cantons peuvent considérer les infractions au droit cantonal comme des con-
@@ -1034,7 +1061,7 @@ Contraventions et délits commis par des entreprises commerciales
 
 Si une contravention ou un délit est commis dans le cadre de la gestion d’une personne morale, d’une société de personnes, d’une entreprise individuelle ou dans le
 cadre de la gestion d’une collectivité ou d’un établissement de droit public, les art. 6
-et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif29 sont applicables.
+et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif35 sont applicables.
 Art. 45
 
 Poursuite pénale
@@ -1053,25 +1080,25 @@ Voies de recours
 
 1 La procédure de recours est régie par les dispositions générales de la procédure
 
-fédérale.30
-26
-27
+fédérale.36
+32
+33
 
-28
-29
-30
+34
+35
+36
 
 RS 311.0
 [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131
-al. 1]. Voir actuellement la loi du 18 mars 2005 sur les douanes (RS 631.0).
-Nouvelle teneur du par. selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF
-du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+al. 1]. Voir actuellement la LF du 18 mars 2005 sur les douanes (RS 631.0).
+Nouvelle teneur du par. selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 RS 313.0
-Nouvelle teneur selon le ch. 127 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 127 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069).
 
 15
 
@@ -1079,15 +1106,15 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Forêts
 
-1bis et 1ter ... 31
-2 L’office32 a qualité pour exercer les recours prévus par le droit fédéral ou par le
+1bis et 1ter …37
+2 L’office38 a qualité pour exercer les recours prévus par le droit fédéral ou par le
 
 droit cantonal pour contester les décisions prises par des autorités cantonales en ce
 qui concerne l’application de la présente loi et de ses dispositions d’exécution.
 3 Le droit de recours des cantons, des communes et des associations pour la protec-
 
 tion de la nature et du paysage est régi par l’art. 12 de la loi fédérale du 1er juillet
-1966 sur la protection de la nature et du paysage33. Il porte aussi sur les décisions
+1966 sur la protection de la nature et du paysage39. Il porte aussi sur les décisions
 prises en vertu des art. 5, 7, 8, 10, 12 et 13 de la présente loi.
 Art. 47
 
@@ -1105,7 +1132,7 @@ forêts ou pour construire des ouvrages ou installations de protection contre le
 nécessaires par voie d’expropriation.
 2 Dans leurs dispositions d’exécution, les cantons peuvent déclarer applicable la loi
 
-fédérale du 20 juin 1930 sur l’expropriation34; les recours en suspens restent cependant du ressort du gouvernement cantonal. La loi fédérale sur l’expropriation est
+fédérale du 20 juin 1930 sur l’expropriation40; les recours en suspens restent cependant du ressort du gouvernement cantonal. La loi fédérale sur l’expropriation est
 applicable dans tous les cas où l’objet de l’expropriation s’étend sur le territoire de
 plusieurs cantons.
 
@@ -1113,7 +1140,7 @@ Section 2
 
 Exécution
 
-Art. 4935
+Art. 4941
 
 Confédération
 
@@ -1121,29 +1148,27 @@ Confédération
 
 lui sont directement attribuées par celle-ci.
 
-31
+37
 
-32
+38
 
-33
-34
-35
+39
+40
+41
 
 16
 
-Introduits par le ch. 9 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
-(RS 814.91). Abrogés par le ch. 127 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Introduits par le ch. 9 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
+(RO 2003 4803; FF 2000 2283). Abrogés par le ch. 127 de l’annexe à la LF du
+17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069).
 Nouvelle expression selon le ch. I 17 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 RS 451
 RS 711
 Nouvelle teneur selon le ch. I 17 de la LF du 18 juin 1999 sur la coordination et
 la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-
-921.0
+(RO 1999 3071; FF 1998 2221).
 
 Loi sur les forêts
 
@@ -1151,7 +1176,7 @@ Loi sur les forêts
 
 autre loi fédérale ou d’un traité international, l’autorité fédérale consulte les cantons
 concernés. L’office et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62a et 62b de la loi fédérale du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration36.
+l’organisation du gouvernement et de l’administration42.
 3 Le Conseil fédéral édicte les dispositions d’exécution.
 
 Art. 50
@@ -1202,10 +1227,10 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 a.
-36
-37
+42
+43
 
-la loi fédérale du 11 octobre 1902 concernant la haute surveillance de la Confédération sur la police des forêts37;
+la loi fédérale du 11 octobre 1902 concernant la haute surveillance de la Confédération sur la police des forêts43;
 RS 172.010
 [RS 9 511; RO 1954 573 ch. I 5, 1956 1297, 1965 321 art. 60, 1969 509, 1971 1191,
 1977 2249 ch. I 11.11, 1985 660 ch. I 23, 1988 1696 art. 7]
@@ -1219,33 +1244,22 @@ Forêts
 b.
 
 la loi fédérale du 21 mars 1969 concernant des crédits d’investissement pour
-l’économie forestière en montagne38;
+l’économie forestière en montagne44;
 
 c.
 
 l’arrêté fédéral du 21 décembre 1956 concernant la participation de la Confédération à la reconstitution des forêts atteintes par le chancre de l’écorce du
-châtaignier39;
+châtaignier45;
 
 d.
 
-l’arrêté fédéral du 23 juin 1988 sur des mesures extraordinaires pour la conservation de la forêt40.
+l’arrêté fédéral du 23 juin 1988 sur des mesures extraordinaires pour la conservation de la forêt46.
 
 Art. 55
 
 Modification du droit en vigueur
 
-1. La loi fédérale du 19 avril 1978 sur la formation professionnelle41 est modifiée
-comme il suit:
-Art. 1, al. 3
-...
-2. La loi fédérale du 20 décembre 1957 sur les chemins de fer42 est modifiée comme
-il suit:
-Art. 21, al. 1, première et dernière phrases, al. 2, dernière phrase
-...
-3. La loi fédérale du 12 avril 1907 sur l’organisation militaire43 est modifiée comme
-il suit:
-Art. 164, al. 3, deuxième phrase
-...
+…47
 Art. 56
 
 Dispositions transitoires
@@ -1258,34 +1272,6 @@ qui continuera de traiter l’affaire.
 
 tion deux ans après l’entrée en vigueur de la présente loi. Le cas échéant, un délai
 supplémentaire peut être fixé par les autorités compétentes en matière d’autorisation,
-38
-39
-40
-41
-
-42
-43
-
-18
-
-[RO 1970 760]
-[RO 1957 317, 1977 2249 ch. I 11.12]
-[RO 1988 1696]
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
-1992 288 annexe ch. 17, 1996 2588 art. 25 al. 2 et annexe ch. 1,
-1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe
-ch. I 1]
-RS 742.101. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2,
-1959 2097 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3,
-1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
-1992 288 annexe ch. 20 2392 ch. I 2, 1993 901 annexe ch. 5 3043 annexe ch. 2,
-1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7]
-
-921.0
-
-Loi sur les forêts
-
 pour autant que les conditions préalables à un défrichement soient remplies. La
 demande doit être présentée avant l’échéance du délai de péremption. L’adaptation
 des décisions au nouveau droit est réservée.
@@ -1296,19 +1282,19 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199344
-Art. 40 let. b: 1er janvier 199445
+Date de l’entrée en vigueur48: 1er janvier 1993
+Art. 40 let. b: 1er janvier 1994
 
 44
 45
+46
+47
+48
 
-ACF du 30 nov. 1992 (RO 1992 2537)
-ACF du 30 nov. 1992 (RO 1992 2537)
+18
 
-19
-
-921.0
-
-20
-
-Forêts
+[RO 1970 760]
+[RO 1957 317, 1977 2249 ch. I 11.12]
+[RO 1988 1696]
+Les mod. peuvent être consultées au RO 1992 2521.
+ACF du 30 nov. 1992
