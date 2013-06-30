@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/11018/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/11019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Tagesbetreuungsgesetz
 
 Gesetz betreffend die Tagesbetreuung von Kindern
 (Tagesbetreuungsgesetz)
-Vom 17. September 2003 (Stand 1. August 2011)
+Vom 17. September 2003 (Stand 1. Juli 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 11 Abs. 2 lit. a der Verfassung des Kantons BaselStadt vom 23. März 2005 1), auf Antrag des Regierungsrates, 2)
 beschliesst folgendes Gesetz:
@@ -79,18 +79,18 @@ Das zuständige Departement plant unter Einbezug der Landgemeinden das Angebot d
 Das Angebot ist so zu planen, dass Eltern bei rechtzeitiger Meldung
 und nach Vorhandensein der notwendigen Unterlagen in der Regel
 innert drei Monaten nach dem gewünschten Termin ein Angebot für
-einen Tagesbetreuungsplatz unterbreitet werden kann. 4)
+einen Tagesbetreuungsplatz unterbreitet werden kann.
 3
 Zum Angebot der Tagesbetreuung gehören insbesondere:
 – Tages- und Halbtagesheime,
 – Tagesfamilien,
 –
 –
-– Spielgruppen. 5)
+– Spielgruppen. 4)
 4
 Das Angebot verteilt sich auf die Quartiere der Stadt und der Landgemeinden. Die Öffnungszeiten sind bedürfnisgerecht ausgestaltet.
 5
-Das Angebot wird in der Regel von privaten Trägerschaften geführt. 6)
+Das Angebot wird in der Regel von privaten Trägerschaften geführt. 5)
 1
 
 II. Förderung durch finanzielle Mittel
@@ -109,14 +109,11 @@ Beiträge an subventionierte Trägerschaften und nicht subventionierte Instituti
 Beiträge können ausnahmsweise bis maximal zum Ende der obligatorischen Schulzeit gewährt werden.
 1
 
-§ 4 Abs. 2 eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 31. 12. 2006;
-Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02); dadurch wurden die bisherigen Abs. 2–4 zu Abs. 3–5.
-5)
 § 4 Abs. 3 (ursprünglich Abs. 2): 3. und 4. Lemma aufgehoben durch GRB
 vom 19. 5. 2010 (wirksam seit 1. 8. 2011; Geschäftsnr.09.2064/10.0413); 5.
 Lemma eingefügt durch GRB vom 21. 10. 2009 (wirksam seit 6. 12. 2009;
 Ratschlag Nr. 09.0409.01, Kommissionsbericht 09.0409.02).
-6)
+5)
 § 4 Abs. 5 (ursprünglich Abs. 4) in der Fassung des GRB vom 19. 5. 2010
 (wirksam seit 1. 8. 2011; Geschäftsnr. 09.2064/10.0413).
 4)
@@ -137,7 +134,7 @@ Beiträge können Trägerschaften in der Form von Subventionen zugesprochen werd
 2
 Tages- und Halbtagesheime haben darüber hinaus den Anforderungen insbesondere im Bereich der Integration, Sprachförderung und
 der Chancengleichheit zwischen den Geschlechtern angemessen
-Rechnung zu tragen. 7)
+Rechnung zu tragen. 6)
 3
 Zur Förderung des Berufsnachwuchses bilden insbesondere grössere
 subventionierte Betriebe entsprechende Berufsleute aus.
@@ -157,7 +154,8 @@ Abs. 1 angemessen erhöht werden.
 
 § 9.
 
-Ergänzende Beiträge für Kinder in nicht subventionierten Institutionen
+Ergänzende Beiträge für Kinder in nicht subventionierten
+Institutionen
 
 Eltern kann für die Betreuung ihrer Kinder in einer nicht subventionierten Institution eine finanzielle Unterstützung in der Form von ergänzenden Beiträgen zugesprochen werden, wenn:
 – die Institution über eine Bewilligung verfügt,
@@ -169,13 +167,9 @@ Eltern kann für die Betreuung ihrer Kinder in einer nicht subventionierten Inst
 Eltern, Indikation gemäss dem Gesetz betreffend kantonale Jugendhilfe vom 17. Oktober 1984),
 – die Qualität der Betreuung gewährleistet ist,
 – die Mindestöffnungszeiten eingehalten werden.
-2
-Die Höhe der ergänzenden Beiträge richtet sich nach den Einkommens- und Vermögensverhältnissen. Sie betragen zusammen mit den
-Elternbeiträgen maximal 75% der durchschnittlichen Tageskosten
-subventionierter Tagesbetreuungsplätze.
 1
 
-7)
+6)
 
 § 7 Abs. 2 geändert durch GRB vom 19. 5. 2010 (wirksam seit 1. 8. 2011;
 Geschäftsnr. 09.2064/10.0413).
@@ -186,8 +180,10 @@ Geschäftsnr. 09.2064/10.0413).
 
 Kinderbetreuung
 
-Die ergänzenden Beiträge werden direkt der betreffenden Institution ausgerichtet.
+Die Höhe der ergänzenden Beiträge richtet sich nach den Einkommens- und Vermögensverhältnissen der Eltern und sie betragen maximal 80% der durchschnittlichen Tageskosten subventionierter Tagesbetreuungsplätze. 7)
 3
+Die ergänzenden Beiträge werden direkt der betreffenden Institution ausgerichtet.
+2
 
 § 9a. 8)
 
@@ -225,16 +221,16 @@ Die massgebliche wirtschaftliche Haushaltseinheit und die Berechnung des massgeb
 Sozialleistungen vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen). 9)
 1
 
-8)
+7)
 
-9)
+8)
 
 4
 
+§ 9 Abs. 2 in der Fassung des GRB vom 15. 5. 2013 (wirksam seit 1. 7. 2013;
+Geschäftsnr. 13.0190).
 § 9a eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 4. 7. 2010;
 Geschäftsnr.09.2064/10.0413).
-§ 11 Abs. 3 beigefügt durch § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009, SG 890.700;
-Ratschlag Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
 
 Tagesbetreuungsgesetz
 
@@ -274,16 +270,21 @@ Das zuständige Departement kann das Erteilen der Bewilligung einer geeigneten I
 1
 
 V. Datenschutz
-§ 15. 10) Datenbearbeitung
+§ 15. 10)
+
+Datenbearbeitung
+
 Für die Bearbeitung der Daten, einschliesslich besonders schützenswerter Personendaten, ist das Gesetz über die Harmonisierung und
 Koordination von bedarfsabhängigen Sozialleistungen im Kanton Basel-Stadt vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen)
 massgebend.
 1
 
+§ 11 Abs. 3 beigefügt durch § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009, SG 890.700;
+Ratschlag Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
 10)
-
 § 15 in der Fassung von § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009, SG 890.700;
 Ratschlag Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
+9)
 
 5
 
@@ -314,8 +315,9 @@ des Regierungsrates und der Verwaltung des Kantons Basel-Stadt
 vom 22. April 1976 ein Rekursrecht an das zuständige Departement
 zu.
 2
-Die Gemeinden ordnen das Rekursverfahren selber. Gegen letztinstanzliche Verfügungen der zuständigen Gemeindebehörden kann gemäss den Bestimmungen des Gemeindegesetzes und des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung an
-den Regierungsrat rekurriert werden.
+Die Gemeinden ordnen das Rekursverfahren selber. Gegen letztinstanzliche Verfügungen der zuständigen Gemeindebehörden kann gemäss den Bestimmungen des Gemeindegesetzes und des Gesetzes
+betreffend die Organisation des Regierungsrates und der Verwaltung
+an den Regierungsrat rekurriert werden.
 1
 
 VII. Übergangs- und Schlussbestimmungen
