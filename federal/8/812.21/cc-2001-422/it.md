@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer)"
 short: "LATer"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti e i dispositivi medici
 812.21
 
 (Legge sugli agenti terapeutici, LATer)
-del 15 dicembre 2000 (Stato 1° gennaio 2013)
+del 15 dicembre 2000 (Stato 1° luglio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 118 capoverso 2 della Costituzione federale1;
@@ -512,8 +512,8 @@ L’Istituto può prevedere un semplice obbligo di notifica per determinati medi
 
 Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010
 (RU 2008 4873, 2010 4027; FF 2007 2181).
-Abrogato dal n. II della LF del 19 dic. 2008, con effetto dal 1° lug. 2007 (RU 2009 2615;
-FF 2008 247).
+Abrogato dal n. II della LF del 19 dic. 2008, con effetto dal 1° lug. 2007
+(RU 2009 2615; FF 2008 247).
 Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010
 (RU 2008 4873, 2010 4027; FF 2007 2181).
 
@@ -582,8 +582,8 @@ delle partite.
 
 8
 
-Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873,
-2010 4027; FF 2007 2181).
+Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010
+(RU 2008 4873, 2010 4027; FF 2007 2181).
 
 Medicamenti e dispositivi medici
 
@@ -2099,18 +2099,17 @@ possono essere conclusi contratti secondo il Codice delle obbligazioni31.
 nomia di cui l’Istituto necessita per adempire i suoi compiti. L’articolo 6a capoversi 1–5 della LPers32 sul personale federale si applica per analogia allo stipendio
 dei quadri dirigenti dell’Istituto e del personale retribuito in modo analogo e alle
 altre condizioni contrattuali convenute con queste persone.33
-Art. 76
+Art. 7634
 
 Cassa pensioni
 
-1 Il personale dell’Istituto è assicurato presso la cassa pensioni della Confederazione.
-2 L’Istituto può, con il consenso del Consiglio federale, gestire una propria cassa
-
-pensioni o affiliarsi ad altri istituti di previdenza.
+Il personale dell’Istituto è assicurato presso la Cassa pensioni della Confederazione.
 
 31
 32
 33
+
+34
 
 RS 220
 RS 172.220.1
@@ -2118,6 +2117,8 @@ Per. introdotto dal n. I 4 della LF del 20 giu. 2003 sulla rimunerazione e su al
 condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli
 organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal
 1° feb. 2004 (RU 2004 297; FF 2002 6688 6705).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013
+(RU 2013 1493; FF 2011 5959).
 
 29
 
@@ -2179,7 +2180,7 @@ Art. 80
 Responsabilità
 
 L’Istituto risponde dei suoi impegni. Per il resto si applica per analogia l’articolo 19
-della legge del 14 marzo 195834 sulla responsabilità.
+della legge del 14 marzo 195835 sulla responsabilità.
 Art. 81
 
 Esenzione fiscale
@@ -2187,7 +2188,7 @@ Esenzione fiscale
 1 L’Istituto beneficia dell’esenzione fiscale a livello federale, cantonale e comunale.
 2 È fatto salvo il diritto federale in materia di:
 
-34
+35
 
 30
 
@@ -2236,26 +2237,26 @@ non espressamente affidati alla Confederazione.
 Capitolo 7: Procedura amministrativa e protezione giuridica
 Art. 84
 
-…35
+…36
 
 1 Per quanto la presente legge non preveda disposizioni derogatorie, la procedura
 
 amministrativa e la protezione giuridica sono rette dalla legge federale del
-20 dicembre 196836 sulla procedura amministrativa, dalla legge del 17 giugno
-200537 sul Tribunale amministrativo federale e dalla legge del 17 giugno 200538 sul
-Tribunale federale.39
+20 dicembre 196837 sulla procedura amministrativa, dalla legge del 17 giugno
+200538 sul Tribunale amministrativo federale e dalla legge del 17 giugno 200539 sul
+Tribunale federale.40
 2 L’Istituto è autorizzato a impugnare le decisioni delle autorità cantonali e del Tri-
 
 bunale amministrativo federale in applicazione della presente legge e della sua
 legislazione d’esecuzione, mediante i rimedi giuridici del diritto cantonale o del
-diritto federale.40
+diritto federale.41
 
-35
 36
 37
 38
 39
 40
+41
 
 Abrogata dal n. 89 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
@@ -2273,16 +2274,16 @@ federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
 
 Sostanze terapeutiche
 
-Art. 8541
+Art. 8542
 
-Capitolo 8: Disposizioni penali42
+Capitolo 8: Disposizioni penali43
 Art. 86
 
 Delitti
 
 1 È punito con la detenzione o con la multa fino a 200 000 franchi, sempreché non si
 
-tratti d’un reato più grave secondo il Codice penale43 o la LStup44, chi intenzionalmente, mettendo in pericolo la salute di persone:
+tratti d’un reato più grave secondo il Codice penale44 o la LStup45, chi intenzionalmente, mettendo in pericolo la salute di persone:
 a.
 
 viola obblighi di diligenza trattando agenti terapeutici;
@@ -2327,11 +2328,11 @@ Contravvenzioni
 
 1 È punito con l’arresto o con la multa fino a 50 000 franchi chi, intenzionalmente:
 
-41
 42
-
 43
+
 44
+45
 
 32
 
@@ -2367,7 +2368,7 @@ viola obblighi di caratterizzazione, contabilità, conservazione e collaborazion
 e.
 
 viola l’obbligo del segreto, per quanto non siano violati gli articoli 162, 320
-o 321 del Codice penale45;
+o 321 del Codice penale46;
 
 f.
 
@@ -2396,14 +2397,14 @@ Applicabilità di altre sanzioni penali
 
 Per falsificazioni, false attestazioni, conseguimento fraudolento di false attestazioni,
 uso di attestazioni false o non veritiere, rilascio non autorizzato di dichiarazioni di
-conformità, applicazione e uso non autorizzato di marchi di conformità e per vantaggi patrimoniali illeciti ai sensi degli articoli 23–29 della legge federale del 6 ottobre 199546 sugli ostacoli tecnici al commercio, si applicano le pene comminate in
+conformità, applicazione e uso non autorizzato di marchi di conformità e per vantaggi patrimoniali illeciti ai sensi degli articoli 23–29 della legge federale del 6 ottobre 199547 sugli ostacoli tecnici al commercio, si applicano le pene comminate in
 quegli articoli.
 Art. 89
 
 Diritto penale amministrativo
 
 Gli articoli 6 e 7 (Infrazioni commesse nell’azienda) della legge federale del
-22 marzo 197447 sul diritto penale amministrativo (DPA) si applicano anche in caso
+22 marzo 197448 sul diritto penale amministrativo (DPA) si applicano anche in caso
 di procedimento penale da parte di autorità cantonali.
 Art. 90
 
@@ -2411,13 +2412,13 @@ Perseguimento penale
 
 1 Il perseguimento penale nell’ambito di competenza della Confederazione è con-
 
-dotto dall’Istituto in virtù delle disposizioni della DPA48.
+dotto dall’Istituto in virtù delle disposizioni della DPA49.
 2 Il perseguimento penale nell’ambito di esecuzione dei Cantoni spetta ai Cantoni.
 
-45
 46
 47
 48
+49
 
 RS 311.0
 RS 946.51
@@ -2500,7 +2501,7 @@ l’entrata in vigore della presente legge.
 2 Le omologazioni cantonali di medicamenti rimangono valide sino al 31 dicembre
 
 2013; i medicamenti possono essere omologati dall’Istituto entro due anni dopo la
-scadenza del termine transitorio.49 Sono fatte salve:
+scadenza del termine transitorio.50 Sono fatte salve:
 a.
 
 la revoca di un’omologazione da parte del Cantone;
@@ -2529,7 +2530,7 @@ federale può tuttavia prevedere deroghe per le persone che forniscono la prova 
 disporre della formazione sufficiente.
 7 Sono fatti salvi i provvedimenti amministrativi dell’Istituto di cui all’articolo 66.
 
-Art. 95a50
+Art. 95a51
 
 Disposizione transitoria alla modifica del 13 giugno 2008
 
@@ -2537,8 +2538,8 @@ Per i medicamenti già omologati al momento dell’entrata in vigore della modif
 del 13 giugno 2008, i termini di cui all’articolo 16a capoverso 1 decorrono dalla data
 dell’entrata in vigore della presente modifica.
 
-49
 50
+51
 
 Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4873; FF 2007 2181).
@@ -2554,10 +2555,10 @@ Art. 96
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:51 1° gennaio 2002
+Data dell’entrata in vigore:52 1° gennaio 2002
 art. 71 e 72: 1° ottobre 2001
 
-51
+52
 
 36
 
@@ -2572,13 +2573,13 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge del 6 ottobre 198952 sulla farmacopea è abrogata.
+La legge del 6 ottobre 198953 sulla farmacopea è abrogata.
 II
 I seguenti testi di legge sono modificati come segue:
-...53
+...54
 
-52
 53
+54
 
 [RU 1990 570]
 Le mod. possono essere consultate alla RU 2001 2790.

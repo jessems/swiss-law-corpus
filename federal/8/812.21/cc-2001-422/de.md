@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"
 short: "HMG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20130101-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 812.21
 
 (Heilmittelgesetz, HMG)
-vom 15. Dezember 2000 (Stand am 1. Januar 2013)
+vom 15. Dezember 2000 (Stand am 1. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 der Bundesverfassung1,
@@ -1573,9 +1573,6 @@ Ethikkommissionen für klinische Versuche (Ethikkommissionen) müssen
 anhand der anerkannten Regeln der Guten Praxis der klinischen Versuche den
 Schutz der Versuchspersonen gewährleisten. Insbesondere beurteilen sie die klinischen Versuche von einem ethischen Standpunkt aus und überprüfen deren wissenschaftliche Qualität unter Berücksichtigung der örtlichen Voraussetzungen.
 
-2 Sie müssen unabhängig sein und die Erfahrung und die Fachkenntnis haben, um
-
-die ihr vorgelegten Versuche zu beurteilen.
 22
 23
 
@@ -1588,6 +1585,9 @@ Arzneimittel und Medizinprodukte
 
 812.21
 
+2 Sie müssen unabhängig sein und die Erfahrung und die Fachkenntnis haben, um
+
+die ihr vorgelegten Versuche zu beurteilen.
 3 Der Bundesrat erlässt zusätzliche Vorschriften über die Ethikkommissionen. Er
 
 umschreibt insbesondere das Verfahren für die Ernennung der Mitglieder dieser
@@ -1639,15 +1639,15 @@ a.
 
 auf das Heilmittel selbst, seine Anwendung oder auf unsachgemässe Kennzeichnung oder Gebrauchsanweisung zurückzuführen sind oder zurückgeführt werden könnten;
 
-b.
-
-die Gesundheit von Konsumentinnen und Konsumenten, Patientinnen und
-Patienten sowie Dritter und behandelter Tiere gefährden oder beeinträchtigen könnten.
 23
 
 812.21
+b.
 
 Heilmittel
+
+die Gesundheit von Konsumentinnen und Konsumenten, Patientinnen und
+Patienten sowie Dritter und behandelter Tiere gefährden oder beeinträchtigen könnten.
 
 2 Wer Heilmittel herstellt oder vertreibt, muss dem Institut zudem Qualitätsmängel
 sowie weitere Erkenntnisse und Bewertungen, welche die Beurteilungsgrundlagen
@@ -1697,7 +1697,14 @@ Schweigepflicht
 
 Die mit dem Vollzug dieses Gesetzes beauftragten Personen unterstehen der
 Schweigepflicht.
+
+24
+
+Arzneimittel und Medizinprodukte
+
 Art. 62
+
+812.21
 
 Vertraulichkeit von Daten
 
@@ -1708,14 +1715,7 @@ vertraulich zu behandeln.
 2 Der Bundesrat kann festlegen, welche Daten von der zuständigen Behörde veröf-
 
 fentlicht werden.
-
-24
-
-Arzneimittel und Medizinprodukte
-
 Art. 63
-
-812.21
 
 Bekanntgabe von Daten unter Vollzugsbehörden in der Schweiz
 
@@ -2071,14 +2071,11 @@ Heilmittel
 
 tragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom
 24. März 200027 sinngemäss.28
-Art. 76
+Art. 7629
 
 Pensionskasse
 
-1 Das Personal des Instituts wird bei der Pensionskasse des Bundes versichert.
-2 Das Institut kann mit Zustimmung des Bundesrats eine eigene Pensionskasse füh-
-
-ren oder sich anderen Vorsorgeeinrichtungen anschliessen.
+Das Personal des Instituts wird bei der Pensionskasse des Bundes versichert.
 
 5. Abschnitt: Finanzhaushalt
 Art. 77
@@ -2123,9 +2120,15 @@ Höhe, so sind die Gebühren zu senken.
 3 Ein Verlust wird auf das kommende Jahr übertragen. Nötigenfalls erhöht das Insti-
 
 tut die Gebühren.
+Art. 80
 
+Haftung
+
+Das Institut haftet für seine Verbindlichkeiten. Im Übrigen gilt Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195830 sinngemäss.
 27
 28
+
+29
 
 30
 
@@ -2134,17 +2137,14 @@ Dritter Satz eingefügt durch Ziff. I 4 des BG vom 20. Juni 2003 über die Entl�
 weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
 von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
 (AS 2004 297; BBl 2002 7496 7514).
+Fassung gemäss Anhang Ziff. 3 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
 
 Arzneimittel und Medizinprodukte
 
-Art. 80
+Art. 81
 
 812.21
-
-Haftung
-
-Das Institut haftet für seine Verbindlichkeiten. Im Übrigen gilt Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195829 sinngemäss.
-Art. 81
 
 Steuerfreiheit
 
@@ -2193,20 +2193,29 @@ nicht ausdrücklich dem Bund übertragen sind.
 7. Kapitel: Verwaltungsverfahren und Rechtsschutz
 Art. 84
 
-…30
+…31
 
 1 Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verwaltungsverfah-
 
-ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 196831 über
+ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 196832 über
+das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 200533 und
+dem Bundesgerichtsgesetz vom 17. Juni 200534.35
 
-29
 30
 31
+32
+33
+34
+35
 
 SR 170.32
 Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 172.021
+SR 173.32
+SR 173.110
+Fassung gemäss Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 31
 
@@ -2214,37 +2223,21 @@ SR 172.021
 
 Heilmittel
 
-das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 200532 und
-dem Bundesgerichtsgesetz vom 17. Juni 200533.34
 2 Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des
 
-Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.35
-Art. 8536
+Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.36
+Art. 8537
 
-8. Kapitel: Strafbestimmungen37
+8. Kapitel: Strafbestimmungen38
 Art. 86
 
 Vergehen
 
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch38 oder dem
+1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch39 oder dem
 
-Betäubungsmittelgesetz vom 3. Oktober 195139 vorliegt, wird mit Gefängnis oder
+Betäubungsmittelgesetz vom 3. Oktober 195140 vorliegt, wird mit Gefängnis oder
 mit Busse bis zu 200 000 Franken bestraft, wer die Gesundheit von Menschen
 gefährdet, indem er oder sie vorsätzlich:
-
-32
-33
-34
-35
-
-36
-37
-
-38
-39
-
-32
-
 a.
 
 Sorgfaltspflichten im Umgang mit Heilmitteln verletzt;
@@ -2275,10 +2268,22 @@ g.
 am Menschen einen klinischen Versuch durchführt oder durchführen lässt,
 der den Anforderungen dieses Gesetzes nicht entspricht.
 
-SR 173.32
-SR 173.110
-Fassung gemäss Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+2 Wer gewerbsmässig handelt, wird mit Gefängnis bis zu fünf Jahren und mit Busse
+bis zu 500 000 Franken bestraft.
+3 Wer fahrlässig handelt, wird mit Gefängnis bis zu sechs Monaten oder mit Busse
+
+bis zu 100 000 Franken bestraft.
+
+36
+
+37
+38
+
+39
+40
+
+32
+
 Fassung gemäss Ziff. I 12 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
 Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -2291,14 +2296,9 @@ SR 812.121
 
 Arzneimittel und Medizinprodukte
 
-812.21
-
-2 Wer gewerbsmässig handelt, wird mit Gefängnis bis zu fünf Jahren und mit Busse
-bis zu 500 000 Franken bestraft.
-3 Wer fahrlässig handelt, wird mit Gefängnis bis zu sechs Monaten oder mit Busse
-
-bis zu 100 000 Franken bestraft.
 Art. 87
+
+812.21
 
 Übertretungen
 
@@ -2324,7 +2324,7 @@ Kennzeichnungs-, Buchführungs-, Aufbewahrungs- oder Mitwirkungspflichten verlet
 e.
 
 die Schweigepflicht verletzt, soweit nicht die Artikel 162, 320 oder 321 des
-Strafgesetzbuches40 verletzt sind;
+Strafgesetzbuches41 verletzt sind;
 
 f.
 
@@ -2353,32 +2353,33 @@ Anwendbarkeit anderer Strafandrohungen
 Für Fälschungen, Falschbeurkundungen, das Erschleichen falscher Beurkundungen,
 den Gebrauch von unechten oder unwahren Bescheinigungen, das unberechtigte
 Ausstellen von Konformitätserklärungen, das unberechtigte Anbringen und Verwenden von Konformitätszeichen sowie für unrechtmässige Vermögensvorteile im
-Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 199541 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
-
-40
-41
-
-SR 311.0
-SR 946.51
-
-33
-
-812.21
+Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 199542 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
 Art. 89
-
-Heilmittel
 
 Verwaltungsstrafrecht
 
 Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) des Bundesgesetzes
-vom 22. März 197442 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
+vom 22. März 197443 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
+41
+42
+43
+
+SR 311.0
+SR 946.51
+SR 313.0
+
+33
+
+812.21
 Art. 90
+
+Heilmittel
 
 Strafverfolgung
 
 1 Die Strafverfolgung im Vollzugsbereich des Bundes wird vom Institut nach den
 
-Bestimmungen des Bundesgesetzes vom 22. März 197443 über das Verwaltungsstrafrecht geführt.
+Bestimmungen des Bundesgesetzes vom 22. März 197444 über das Verwaltungsstrafrecht geführt.
 2 Die Strafverfolgung im Vollzugsbereich der Kantone ist Sache der Kantone.
 
 9. Kapitel: Schlussbestimmungen
@@ -2417,19 +2418,7 @@ Fehlbetrag der Pensionskasse des Bundes
 Auf den Zeitpunkt der Schaffung des Instituts übernimmt der Bund den Fehlbetrag
 der Pensionskasse des Bundes für Versicherte, die vom Bundesamt für Gesundheit
 in das Institut übertreten.
-42
-43
-
-34
-
-SR 313.0
-SR 313.0
-
-Arzneimittel und Medizinprodukte
-
 Art. 94
-
-812.21
 
 Hängige Verfahren
 
@@ -2437,6 +2426,16 @@ Hängige Verfahren
 
 für Gesundheit, dem Bundesamt für Veterinärwesen, der Interkantonalen Kontrollstelle für Heilmittel, den Organen der Interkantonalen Vereinigung für die Kontrolle
 der Heilmittel sowie vor den erstinstanzlichen kantonalen Verwaltungsbehörden
+44
+
+34
+
+SR 313.0
+
+Arzneimittel und Medizinprodukte
+
+812.21
+
 hängig sind, werden nach den Bestimmungen dieses Gesetzes und von den nach diesem Gesetz zuständigen Behörden abgeschlossen.
 2 Verfahrenshandlungen, die von den bisher zuständigen Behörden in diesen Ver-
 
@@ -2453,7 +2452,7 @@ behalten ihre Gültigkeit bis spätestens fünf Jahre nach Inkrafttreten dieses 
 2 Kantonale Zulassungen von Arzneimitteln bleiben noch bis am 31. Dezember 2013
 
 gültig; die Arzneimittel können innert zwei Jahren nach Ablaufen der Übergangsfrist
-vom Institut zugelassen werden.44 Vorbehalten bleiben:
+vom Institut zugelassen werden.45 Vorbehalten bleiben:
 a.
 
 der Widerruf einer Zulassung durch den Kanton;
@@ -2482,17 +2481,7 @@ Inkrafttreten dieses Gesetzes einstellen. Der Bundesrat kann bei Nachweis einer
 genügenden Aus- und Weiterbildung Ausnahmen vorsehen.
 7 Verwaltungsmassnahmen des Instituts nach Artikel 66 bleiben vorbehalten.
 
-44
-
-Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4873; BBl 2007 2393).
-
-35
-
-812.21
-Art. 95a45
-
-Heilmittel
+Art. 95a46
 
 Übergangsbestimmung zur Änderung vom 13. Juni 2008
 
@@ -2500,22 +2489,33 @@ Für Arzneimittel, die im Zeitpunkt des Inkrafttretens der Änderung vom 13. Jun
 zugelassen sind, beginnen die Fristen nach Artikel 16a Absatz 1 mit Datum des
 Inkrafttretens dieser Änderung zu laufen.
 
+45
+46
+
+Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4873; BBl 2007 2393).
+Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
+(AS 2008 4873, 2010 4027; BBl 2007 2393).
+
+35
+
+812.21
+
 2. Abschnitt: Referendum und Inkrafttreten
 Art. 96
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:46 1. Januar 2002
+Datum des Inkrafttretens:47 1. Januar 2002
 Artikel 71 und 72: 1. Oktober 2001
 
-45
-46
+47
 
 36
 
-Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
-(AS 2008 4873, 2010 4027; BBl 2007 2393).
 BRB vom 28. Sept. 2001.
+
+Heilmittel
 
 Arzneimittel und Medizinprodukte
 
@@ -2524,13 +2524,13 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Pharmakopöegesetz vom 6. Oktober 198947 wird aufgehoben.
+Das Pharmakopöegesetz vom 6. Oktober 198948 wird aufgehoben.
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…48
+…49
 
-47
 48
+49
 
 [AS 1990 570]
 Die Änderungen können unter AS 2001 2790 konsultiert werden.
