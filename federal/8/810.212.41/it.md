@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordinanza del DFI del 2 maggio 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza del DFI sull'attribuzione di organi)"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20120701-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente l’attribuzione di organi per il trapianto
 (Ordinanza del DFI sull’attribuzione di organi)
-del 2 maggio 2007 (Stato 1° luglio 2012)
+del 2 maggio 2007 (Stato 1° luglio 2013)
 
 Il Dipartimento federale dell’interno,
 vista l’ordinanza del 16 marzo 20071 concernente l’attribuzione di organi per il
@@ -121,7 +121,7 @@ si trova in un reparto di cure intense e necessita di farmaci inotropi positivi
 ad alto dosaggio o medicamenti vasoattivi equivalenti;
 
 Introdotto dal n. I dell’O del DFI del 3 nov. 2010, in vigore dal 1° dic. 2010
-(RU 2010 5073). Vedi anche la disp. trans. della modifica del 3 nov. 2010 alla fine del
+(RU 2010 5073). Vedi anche la disp. trans. della mod. del 3 nov. 2010 alla fine del
 presente testo.
 Introdotto dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4469).
@@ -334,22 +334,37 @@ c.
 
 in terzo luogo a un paziente di 18 anni o più.
 
-2 All’interno delle fasce d’età previste dal capoverso 1 e se il donatore ha 18 anni o
+2 Se per il paziente non vi è un imminente pericolo di morte ai sensi dell’articolo 10
 
-più, il fegato è attribuito al paziente che ha ottenuto il maggior numero di punti
-secondo l’allegato 1.
+capoverso 1 e se il donatore ha 18 anni o più e meno di 50 anni, il fegato è attribuito
+in primo luogo a un paziente di peso corporeo fino a 25 chilogrammi.
+3 All’interno delle priorità di cui ai capoversi 1 e 2, il fegato è attribuito al paziente
+
+che ha ottenuto il maggior numero di punti secondo l’allegato 1.
+4 Se per il paziente non vi è un imminente pericolo di morte ai sensi dell’articolo 10
+
+capoverso 1 e se il donatore ha 50 anni o più, il fegato è attribuito al paziente che ha
+ottenuto il maggior numero di punti secondo l’allegato 1.
 Art. 12
 
 Attribuzione in caso di pari grado di priorità
 
 Se più pazienti presentano lo stesso grado di priorità, il fegato è attribuito:
+a.
 
 12
 
-a.
-
 in primo luogo a un paziente per il quale è indicato un trapianto multiplo
 secondo l’articolo 11 dell’ordinanza sull’attribuzione di organi;
+
+Nuovo testo giusta il n. I dell’O del DFI del 30 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1709).
+
+5
+
+810.212.41
+
+Medicina e dignità umana
 
 b.
 
@@ -359,15 +374,6 @@ donatore;
 c.
 
 in terzo luogo al paziente con il tempo d’attesa più lungo.
-
-Nuovo testo giusta il n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-
-5
-
-810.212.41
-
-Medicina e dignità umana
 
 Sezione 5: Attribuzione di un rene
 Art. 13
@@ -428,23 +434,13 @@ Compatibilità tissutale
 
 a.
 
-non hanno anticorpi anti-HLA donatore specifici; o
-
-b.
-
-al massimo hanno tanti anticorpi anti-HLA donatore specifici quanti sono
-stati loro autorizzati dal servizio nazionale di attribuzione.
-
-2 Il servizio nazionale di attribuzione autorizza solo anticorpi anti-HLA donatore
-
-specifici:
-a.
 13
 14
 
 6
 
-la cui intensità di fluorescenza media è inferiore a 10 000; o
+non hanno anticorpi anti-HLA donatore specifici; o
+
 Introdotto dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4469).
 Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012
@@ -455,6 +451,18 @@ O del DFI sull’attribuzione di organi
 b.
 
 810.212.41
+
+al massimo hanno tanti anticorpi anti-HLA donatore specifici quanti sono
+stati loro autorizzati dal servizio nazionale di attribuzione.
+
+2 Il servizio nazionale di attribuzione autorizza solo anticorpi anti-HLA donatore
+
+specifici:
+a.
+
+la cui intensità di fluorescenza media è inferiore a 10 000; o
+
+b.
 
 per i quali non sussiste un rischio elevato di rigetto dell’organo.
 
@@ -499,21 +507,13 @@ Art. 17
 Priorità
 
 Un pancreas destinato a un trapianto di isole di Langerhans è attribuito come segue:
+a.
 
 15
 16
 
-a.
-
 in primo luogo ai pazienti che necessitano di un ulteriore trapianto di isole di
 Langerhans entro un anno dal trapianto;
-
-b.
-
-in secondo luogo ai pazienti ai quali devono essere trapiantate per la prima
-volta isole di Langerhans o che necessitano di un ulteriore trapianto di isole
-di Langerhans dopo oltre un anno dal primo trapianto.
-
 Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3139).
 Introdotto dal n. I dell’O del DFI del 17 set. 2008 (RU 2008 4469). Nuovo testo giusta il
@@ -522,9 +522,15 @@ n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 313
 7
 
 810.212.41
-Art. 1817
+b.
 
 Medicina e dignità umana
+
+in secondo luogo ai pazienti ai quali devono essere trapiantate per la prima
+volta isole di Langerhans o che necessitano di un ulteriore trapianto di isole
+di Langerhans dopo oltre un anno dal primo trapianto.
+
+Art. 1817
 
 Trapianto combinato del pancreas o delle isole di Langerhans
 e di un rene
@@ -594,7 +600,6 @@ anno;
 c.
 
 il donatore e il paziente appartengono al gruppo sanguigno B.
-
 Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012
 (RU 2012 3139).
 Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012
@@ -675,9 +680,9 @@ Sistema a punti per l’attribuzione di un fegato
 
 I punti rilevanti per l’attribuzione di un fegato secondo l’articolo 11 sono
 determinati in base al Model for End-Stage Liver Disease (MELD) Scoring
-System, conformemente al numero 3.6.4.1 dell’Organ Distribution Policy:
-Allocation of Livers nella versione del 22 giugno 201021 dello United
-Network for Organ Sharing (UNOS).
+System, conformemente al numero 3.6.4.1 della Organ Distribution Policy:
+Allocation of Livers (versione del 13 dicembre 201221) dello United Network
+for Organ Sharing (UNOS).
 
 2.
 
@@ -697,16 +702,17 @@ punti, previa consultazione di esperti, anche per pazienti di età inferiore ai
 12 anni.
 
 20
+
+Aggiornato dal n. II dell’O del DFI del 17 set. 2008 (RU 2008 4469) e dal n. II dell’O del
+DFI del 30 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1709).
+Il testo della Organ Distribution Policy: Allocation of Livers può essere acquistato dietro
+fattura o consultato gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna, oppure richiamato al seguente indirizzo Internet:
+www.ufsp.admin.ch > Temi > Malattie e medicina > Medicina dei trapianti > Basi legali
+> Ordinanze.
+
 21
 
 10
-
-Aggiornato dal n. II dell’O del DFI del 17 set. 2008 (RU 2008 4469) e dal n. II cpv. 1
-dell’O del DFI del 3 nov. 2010, in vigore dal 1° dic. 2010 (RU 2010 5073).
-Il testo dell’Organ Distribution Policy: Allocation of Livers può essere acquistato dietro
-fattura o consultato gratuitamente presso l’UFSP, Divisione biomedicina, 3003 Berna,
-oppure richiamato all’indirizzo Internet www.bag.admin.ch/transplantation/,
-> Basi legali > Ordinanze.
 
 810.212.41
 

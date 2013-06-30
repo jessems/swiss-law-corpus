@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Verordnung des EDI vom 2. Mai 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung EDI)"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20120701-de-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20130701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Transplantation
 810.212.41
 
 (Organzuteilungsverordnung EDI)
-vom 2. Mai 2007 (Stand am 1. Juli 2012)
+vom 2. Mai 2007 (Stand am 1. Juli 2013)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Verordnung vom 16. März 20071 über die Zuteilung von Organen
@@ -342,8 +342,8 @@ an dritter Stelle einer Patientin oder einem Patienten ab 18 Jahren.
 
 Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3377).
-Fassung gemäss Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
+Fassung gemäss Ziff. I der V des EDI vom 30. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1709).
 
 5
 
@@ -351,10 +351,19 @@ Fassung gemäss Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt.
 
 Medizin und Menschenwürde
 
-2 Innerhalb der Alterskategorien nach Absatz 1 und bei Spenderinnen und Spendern
+2 Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und
 
-ab 18 Jahren ist die Leber der Patientin oder dem Patienten zuzuteilen, der oder dem
-nach Anhang 1 die meisten Punkte zugeordnet wurden.
+ist die Spenderin oder der Spender 18 Jahre alt oder älter und jünger als 50, so ist die
+Leber an erster Stelle der Patientin oder dem Patienten mit einem Körpergewicht bis
+25 Kilogramm zuzuteilen.
+3 Innerhalb der Prioritäten nach den Absätzen 1 und 2 ist die Leber der Patientin
+
+oder dem Patienten zuzuteilen, der oder dem nach Anhang 1 die meisten Punkte
+zugeordnet wurden.
+4 Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und
+
+ist die Spenderin oder der Spender 50 Jahre alt oder älter, so ist die Leber der Patientin oder dem Patienten zuzuteilen, der oder dem nach Anhang 1 die meisten Punkte
+zugeordnet wurden.
 Art. 12
 
 Zuteilung bei gleicher Priorität
@@ -389,6 +398,11 @@ Art. 13a12
 
 oder der Spender 60 oder weniger Jahre alt, so sind Nieren in zweiter Priorität wie
 folgt zuzuteilen:
+
+12
+
+6
+
 a.
 
 an erster Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
@@ -400,8 +414,14 @@ an zweiter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgrup
 c.
 
 an dritter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+
+Organzuteilungsverordnung EDI
 
 d.
+
+810.212.41
 
 an vierter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
 
@@ -410,18 +430,7 @@ an vierter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe 
 zuzuteilen:
 a.
 
-12
-
-6
-
 an erster Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
-
-Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
-
-Organzuteilungsverordnung EDI
-
-810.212.41
 
 b.
 
@@ -475,31 +484,27 @@ Infektionsstatus
 Werden Spenderinnen und Spender auf das Epstein-Barr-Virus negativ getestet, so
 werden Nieren in vierter Priorität Patientinnen und Patienten zugeteilt, die auf das
 Epstein-Barr-Virus ebenfalls negativ getestet wurden.
-Art. 15a15
-
-Zuteilung nach Punktesystem
-
-Nieren sind in fünfter Priorität Patientinnen und Patienten zuzuteilen, denen nach
-Anhang 2 die meisten Punkte zugeordnet wurden.
 
 13
 14
-15
 
 Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3139).
 Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3139).
-Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008 (AS 2008 4469). Fassung
-gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3139).
 
 7
 
 810.212.41
-Art. 16
+Art. 15a15
 
 Medizin und Menschenwürde
+
+Zuteilung nach Punktesystem
+
+Nieren sind in fünfter Priorität Patientinnen und Patienten zuzuteilen, denen nach
+Anhang 2 die meisten Punkte zugeordnet wurden.
+Art. 16
 
 Zuteilung bei gleicher Priorität
 
@@ -538,6 +543,13 @@ oder der Inseln und der Niere
 Patientinnen und Patienten, die nur die Niere benötigen, sind gegenüber Patientinnen
 und Patienten, bei denen die Transplantation der Bauchspeicheldrüse oder der Inseln
 und der Niere indiziert ist, zu bevorzugen, wenn:
+
+15
+
+16
+
+8
+
 a.
 
 nur bei ihnen eine medizinische Dringlichkeit vorliegt; oder
@@ -546,7 +558,17 @@ b.
 
 ihr Anteil an präformierten Anti-HLA-Antikörpern nach Anhang 2 mindestens 90 Prozent beträgt.
 
+Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008 (AS 2008 4469). Fassung
+gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3139).
+Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3139).
+
+Organzuteilungsverordnung EDI
+
 Art. 19
+
+810.212.41
 
 Zuteilung bei gleicher Priorität
 
@@ -555,21 +577,10 @@ Zuteilung bei gleicher Priorität
 Bauchspeicheldrüse oder die Inseln wie folgt zuzuteilen:
 a.
 
-16
-
-8
-
 an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
 ist, mit Ausnahme einer kombinierten Transplantation der Bauchspeicheldrüse oder der Inseln und der Niere;
 
-Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3139).
-
-Organzuteilungsverordnung EDI
-
 b.
-
-810.212.41
 
 an zweiter Stelle der Patientin oder dem Patienten mit einer Blutgruppenübereinstimmung nach Absatz 3;
 
@@ -612,16 +623,24 @@ Medizinische Dringlichkeit
 
 Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und
 Patienten, bei denen die parenterale Ernährung nicht oder nicht mehr möglich ist.
+
+17
+
+Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
+(AS 2012 3139).
+
+9
+
+810.212.41
 Art. 21
+
+Medizin und Menschenwürde
 
 Zuteilung bei gleicher Priorität
 
 1 Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit
 
 vor, so ist ein Dünndarm wie folgt zuzuteilen:
-
-17
-
 a.
 
 an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
@@ -630,15 +649,6 @@ ist;
 b.
 
 an zweiter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
-
-Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3139).
-
-9
-
-810.212.41
-
-Medizin und Menschenwürde
 
 2 Liegt bei mehreren Patientinnen und Patienten keine medizinische Dringlichkeit
 
@@ -688,8 +698,8 @@ Punktesystem für die Zuteilung von Lebern
 
 Die für die Zuteilung von Lebern nach Artikel 11 relevanten Punkte sind
 nach dem Model for End-Stage Liver Disease (MELD) Scoring System nach
-Ziffer 3.6.4.1 der Organ Distribution Policy: Allocation of Livers in der Fassung vom 22. Juni 201020 des United Network for Organ Sharing (UNOS)
-zu ermitteln.
+Ziffer 3.6.4.1 der Organ Distribution Policy: Allocation of Livers in der Fassung vom 13. Dezember 201220 des United Network for Organ Sharing
+(UNOS) zu ermitteln.
 
 2.
 
@@ -710,14 +720,16 @@ Die Nationale Zuteilungsstelle legt die Punktezahl nach Konsultation von
 Expertinnen und Experten auch für Patientinnen und Patienten unter 12 Jahren im Einzelfall fest.
 
 19
-20
 
 Bereinigt gemäss Ziff. II der V des EDI vom 17. Sept. 2008 (AS 2008 4469) und Ziff. II
-Abs. 1 der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5073).
+der V des EDI vom 30. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1709).
 Der Text der Organ Distribution Policy: Allocation of Livers kann beim Bundesamt für
-Gesundheit, Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos
-eingesehen oder unter folgender Internetadresse abgerufen werden:
-www.bag.admin.ch/transplantation > Rechtliche Grundlagen > Verordnungen.
+Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos
+eingesehen oder unter folgender Internetadresse abgerufen werden: www.bag.admin.ch >
+Themen > Krankheiten und Medizin > Transplantationsmedizin > Rechtliche Grundlagen
+> Verordnungen.
+
+20
 
 11
 
