@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordonnance du 2 février 2000 sur la procédure d'approbation des plans pour les installations ferroviaires (OPAPIF)"
 short: "OPAPIF"
 lang: "fr"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20120801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20120801-fr-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20130701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des installations ferroviaires
 742.142.1
 
 (OPAPIF)
-du 2 février 2000 (Etat le 1er août 2012)
+du 2 février 2000 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 97 de la loi du 20 décembre 1957 sur les chemins de fer (LCdF)1,
@@ -96,85 +96,127 @@ La procédure d’approbation des plans et la procédure d’octroi d’une conc
 d’infrastructure peuvent être réunies en une seule. En pareil cas, les plans doivent
 satisfaire aux exigences de la présente ordonnance et à celles de l’ordonnance du
 25 novembre 1998 sur l’octroi de concessions pour les infrastructures ferroviaires7.
-Art. 3
+Art. 38
 
 Demande d’approbation des plans
 
 1 La demande d’approbation des plans doit fournir toutes les indications nécessaires
 
-à l’évaluation du projet. Elle doit comprendre notamment:
-a.
+à l’évaluation du projet.
+2 Pour tout projet, il y a lieu de fournir les documents suivants:
 
-un rapport technique avec justification du projet;
-
-b.
-
-le plan d’ensemble;
-
-c.
-
-les plans de situation;
-
-d.
-
-les profils en long;
-
-e.
-
-les profils normaux de l’infrastructure;
-
-f.
-
-les profils en travers normaux et les profils en travers caractéristiques;
-
-g.
-
-le gabarit des véhicules et le profil d’espace libre;
-
-h.
-
-les plans, schémas, dessins et rapports concernant les installations électriques qui servent à l’exploitation ferroviaire, qui sont situées à proximité de
-l’installation ferroviaire ou qui la croisent;
-
-i.
-
-un rapport sur la sécurité;
-
-j.
-
-les plans d’affectation et de sécurité des ouvrages d’art;
-
-k.
-
-les éléments particuliers d’appréciation, notamment ceux ressortissant à la
-législation sur l’aménagement du territoire et sur la protection de l’environnement, de la nature et du paysage;
-
-l.
-
-les données sur le besoin de terrains et de droits réels ainsi que sur les
-moyens de les acquérir;
-
-m. les propositions éventuelles concernant les procédures de remembrement
-prévues;
-n.
 7
+8
+9
+10
 
 2
 
-un plan de piquetage ou les raisons justifiant que l’on renonce au piquetage.
+a.
 
-RS 742.121
+demande d’approbation des plans;
+
+b.
+
+condensé du projet;
+
+c.
+
+rapport technique;
+
+d.
+
+plan d’ensemble;
+
+e.
+
+plans de situation;
+
+f.
+
+profils en long;
+
+g.
+
+profils normaux et profils en travers caractéristiques;
+
+h.
+
+profils d’espace libre déterminants;
+
+i.
+
+conventions d’utilisation et bases de projet des structures porteuses;
+
+j.
+
+demandes de dérogation aux prescriptions de l’OCF9 et des DE-OCF10 (art.
+5 OCF) et d’approbation, dans des cas particuliers, de dérogations prévues
+par ces prescriptions et possibles à certaines conditions;
+
+k.
+
+rapports de sécurité (art. 8b OCF);
+
+l.
+
+rapports d’évaluation de la sécurité;
+
+[RO 1999 689. RO 2009 5981 art. 26]. Voir actuellement l’O du 4 nov. 2009 sur les
+concessions et le financement de l’infrastructure ferroviaire (RS 742.120).
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1691).
+RS 742.141.1
+RS 742.141.11
 
 Procédure d’approbation des plans pour les installations ferroviaires
 
 742.142.1
 
-2 Au besoin, l’autorité chargée de l’approbation (art. 18, al. 2, LCdF) peut exiger des
+m. rapports d’examen de l’experts accompagnés de la prise de position du
+requérant sur la mise en œuvre des résultats de l’examen;
+n.
 
-documents complémentaires.
-3 L’OFT édicte des directives sur la nature, les caractéristiques, le contenu et le
+rapport d’impact sur l’environnement (pour les projets soumis au régime de
+l’EIE), liste de contrôle environnement (pour les projets non soumis au
+régime de l’EIE);
 
-nombre des documents à remettre.8
+o.
+
+indications sur les terrains requis, d’autres droits réels et de servitudes ainsi
+que sur les moyens prévus pour les acquérir et l’état des négociations;
+
+p.
+
+plan de piquetage.
+
+3 Pour les projets sur des tronçons interopérables (art. 15a, al. 1, let a, OCF), il y a
+
+lieu de fournir, en sus des documents énumérés à l’al. 2:
+a.
+
+tous les autres documents présentés pour contrôle aux organismes de
+contrôle indépendants (art. 15r et 15t OCF);
+
+b.
+
+lorsqu’un organisme notifié est impliqué (art. 15r OCF): la déclaration «CE»
+de vérification, toutes les attestations «CE» de vérification et tous les dossiers techniques établis par les organismes de contrôle indépendants mandatés et concernant la planification du projet jusqu’au dépôt de la demande;
+
+c.
+
+les demandes de dérogation aux STI (art. 15e OCF).
+
+4 Pour les projets sur des tronçons interopérables sans participation d’un organisme
+
+notifié, il y a lieu de fournir, en sus des documents énumérés à l’al. 3, toutes les
+attestations et rapports des organismes de contrôle indépendants mandatés concernant la planification du projet jusqu’au dépôt de la demande.
+5 Au besoin, l’autorité chargée de l’approbation (art. 18, al. 2, LCdF) peut exiger des
+
+documents supplémentaires.
+6 L’OFT édicte des directives sur la nature, les caractéristiques, le contenu et le
+
+nombre des documents à remettre.
 Art. 4
 
 Piquetage
@@ -202,6 +244,12 @@ Modifications importantes du projet; procédure
 
 bation des plans, le projet modifié doit être de nouveau soumis aux intéressés pour
 avis ou, le cas échéant, mis à l’enquête publique.
+3
+
+742.142.1
+
+Chemins de fer
+
 2 Si les plans sont modifiés après avoir été approuvés, les parties modifiées doivent
 faire l’objet d’une nouvelle procédure.
 3 Sauf ordre contraire de l’autorité chargée de l’approbation des plans, les travaux
@@ -219,25 +267,26 @@ opposants.
 2 Elle n’est pas notifiée aux opposants si leurs demandes ont déjà fait l’objet d’une
 
 décision distincte ayant force de chose jugée.
-3 La construction de l’installation ne peut commencer qu’une fois la décision d’ap-
+3 En approuvant les plans, l’autorité chargée de l’approbation peut autoriser le début
 
-probation entrée en force.
+immédiat des travaux de l’installation ou de parties de celle-ci:
+a.
 
-8
+si toutes les oppositions sont réglées;
 
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er août 2012
-(RO 2012 4057).
+b.
 
-3
+si les cantons concernés et les services spécialisés fédéraux n’ont pas formulé d’objection; et
 
-742.142.1
-Art. 6a9
+c.
 
-Chemins de fer
+si le début des travaux n’est pas lié à des modifications irréversibles.11
+
+Art. 6a12
 
 Emoluments
 
-Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT10.
+Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT13.
 Art. 7
 
 Coûts des publications
@@ -265,17 +314,34 @@ c.
 2 Le délai commence à courir dès que l’autorité chargée de l’approbation a reçu tous
 
 les documents à présenter à l’appui de la demande.
+
+11
+12
+13
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1691).
+Introduit par le ch. II de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
+(RO 2001 1081).
+RS 742.102
+
+Procédure d’approbation des plans pour les installations ferroviaires
+
 Art. 9
+
+742.142.1
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 23 décembre 1932 sur les projets de construction de chemins de
-fer11 est abrogée.
+fer14 est abrogée.
 Art. 10
 
 Modification du droit en vigueur
 
-...12
+…15
 Art. 11
 
 Disposition transitoire
@@ -288,29 +354,27 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2000.
 
-9
-10
-11
-12
+14
+15
 
-4
-
-Introduit par le ch. II de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001
-(RO 2001 1081).
-RS 742.102
 [RS 7 31; RO 1984 1436, 1991 1476 art. 34 ch. 2, 1999 689 art. 11, al. 2 704 ch. II 24]
 Les mod. peuvent être consultées au RO 2000 741.
 
-Procédure d’approbation des plans pour les installations ferroviaires
+5
 
 742.142.1
-Annexe13
+
+Chemins de fer
+
+Annexe16
 (art. 1a, al. 1)
 
-Constructions et installations au sens de l’art. 1a14
+Constructions et installations au sens de l’art. 1a17
 
-13
-14
+16
+17
+
+6
 
 a.
 
@@ -376,11 +440,9 @@ Introduite par le ch. II de l’O du 4 juil. 2012, en vigueur depuis le 1er aoû
 4057).
 Terminologie selon SN 588 469 «Conservation des ouvrages», édition 1997, www.sia.ch.
 
-5
+Procédure d’approbation des plans pour les installations ferroviaires
 
 742.142.1
-
-Chemins de fer
 
 ouvrages provisoires placés dans le secteur d’influence des charges ferroviaires et sans mesure de construction modifiant les installations ferroviaires;
 l.
@@ -391,9 +453,7 @@ de sécurité;
 
 m. rénovation de postes de couplage, avec utilisation de composants homologués ou déjà approuvés et sans descendre au-dessous des distances de sécurité;
 
-15
-
-6
+18
 
 n.
 
@@ -410,7 +470,7 @@ ou peu d’incidence sur la sécurité sont concernées;
 p.
 
 installations électriques régies par l’ordonnance du 7 novembre 2001 sur
-les installations à basse tension15, sans modification du concept de mise à la
+les installations à basse tension18, sans modification du concept de mise à la
 terre;
 
 q.
@@ -458,3 +518,11 @@ x.
 démontage de voies sans remplacement, longueur ≤500 m.
 
 RS 734.27
+
+7
+
+742.142.1
+
+8
+
+Chemins de fer

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti ferroviari (OPAPIF)"
 short: "OPAPIF"
 lang: "it"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20120801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20120801-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di impianti ferroviari
 742.142.1
 
 (OPAPIF)
-del 2 febbraio 2000 (Stato 1° agosto 2012)
+del 2 febbraio 2000 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti l’articolo 97 della legge del 20 dicembre 19571 sulle ferrovie (Lferr)
@@ -95,86 +95,129 @@ Le procedure d’approvazione dei piani e di concessione d’infrastruttura poss
 essere riunite. In tal caso, i progetti devono soddisfare le esigenze della presente
 ordinanza, mentre la domanda di concessione deve soddisfare quelle dell’ordinanza
 del 25 novembre 19987 sul rilascio di concessioni per l’infrastruttura ferroviaria.
-Art. 3
+Art. 38
 
 Domanda d’approvazione dei piani
 
 1 La domanda d’approvazione dei piani deve contenere tutti i dati necessari alla
 
-valutazione del progetto, segnatamente i seguenti documenti:
+valutazione del progetto.
+2 Per tutti i progetti si devono presentare:
+
 a.
 
-un rapporto tecnico con la motivazione del progetto;
+la domanda d’approvazione dei piani;
 
 b.
 
-un piano d’insieme;
+la scheda di progetto;
 
 c.
 
-i piani di situazione;
+il rapporto tecnico;
 
 d.
 
-i profili longitudinali;
+il piano d’insieme;
 
 e.
 
-i profili normali della sottostruttura;
+i piani di situazione;
 
 f.
 
-i profili trasversali normali e quelli caratteristici;
+i profili longitudinali;
 
 g.
 
-la sagoma limite dei veicoli e il profilo dello spazio libero;
+i profili normali e quelli trasversali caratteristici;
 
 h.
 
-inoltre i piani, gli schemi, i disegni e i rapporti concernenti gli impianti elettrici che servono all’esercizio ferroviario oppure sono situati in prossimità
-dell’impianto ferroviario o lo incrociano;
+le sagome di spazio libero determinanti;
 
 i.
 
-un rapporto di sicurezza;
+le convenzioni di utilizzazione e le basi di progetto delle strutture portanti;
 
 j.
 
-i piani d’utilizzazione e di sicurezza delle opere di costruzione;
+le domande di deroghe alle prescrizioni Oferr9 e De-Oferr10 (art. 5 Oferr) e
+le richieste di approvazione in singoli casi di deroghe possibili a determinate
+condizioni previste nelle prescrizioni;
 
 k.
 
-particolari prove che risultano dalla legislazione sulla pianificazione del territorio e sulla protezione dell’ambiente, della natura e del paesaggio;
+i rapporti sulla sicurezza (art. 8b Oferr);
 
 l.
 
-i dati relativi al fabbisogno di terreni e di diritti reali, nonché alle modalità
-per acquisirli;
+i rapporti di valutazione della sicurezza;
 
-m. le eventuali proposte concernenti le previste procedure di ricomposizione
-particellare;
-n.
-
-il concetto di picchettamento o la motivazione nel caso in cui vi si rinunci.
-
-2 Se necessario, l’autorità competente per l’approvazione (art. 18 cpv. 2 della Lferr)
-
-può esigere ulteriori documenti.
+m. i rapporti di perizia con il parere del richiedente sull’attuazione dei risultati
+della perizia;
 
 7
+8
+9
+10
 
 2
 
-RS 742.121
+[RU 1999 689. RU 2009 5981 art. 26]. Vedi ora l’O del 4 nov. 2009 sulle concessioni e
+sul finanziamento dell’infrastruttura ferroviaria (RS 742.120).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1691).
+RS 742.141.1
+RS 742.141.11
 
 Procedura d'approvazione dei piani
 
 742.142.1
 
-3 L’UFT emana direttive circa il genere, le caratteristiche, il contenuto e il numero
+n.
 
-dei documenti richiesti.8
+il rapporto sull’impatto ambientale (per progetti sottoposti all’obbligo di
+EIA) oppure il rapporto ambientale (per progetti non sottoposti all’obbligo
+di EIA);
+
+o.
+
+i dati relativi al fabbisogno di terreni e di altri diritti e servitù reali nonché
+quelli relativi alle modalità previste per acquisirli e allo stato delle trattative;
+
+p.
+
+il piano di picchettamento.
+
+3 Per progetti su tratte interoperabili (art. 15a Oferr), oltre ai documenti di cui al
+
+capoverso 2, si devono presentare:
+a.
+
+tutti i documenti ulteriori trasmessi agli organismi di valutazione indipendenti (art. 15r e 15t Oferr) per i loro esami;
+
+b.
+
+qualora vi sia una partecipazione di un organismo notificato di cui all’articolo 15r Oferr: la dichiarazione «CE» di verifica, tutti gli attestati «CE» di
+verifica e i dossier tecnici degli organismi di valutazione incaricati indipendenti, riguardanti la pianificazione e la fase precedente alla presentazione
+della domanda d’approvazione dei piani;
+
+c.
+
+domande di autorizzazione di deroghe alle STI (art. 15e Oferr).
+
+4 Per progetti su tratte interoperabili che non prevedono la partecipazione di un
+
+organismo notificato, oltre ai documenti di cui al capoverso 3, si devono presentare
+tutti gli attestati e i rapporti degli organismi di valutazione incaricati indipendenti,
+riguardanti la pianificazione e precedenti la presentazione della domanda.
+5 Se necessario, l’autorità competente per l’approvazione (art. 18 cpv. 2 Lferr) può
+
+esigere ulteriori documenti.
+6 L’UFT emana direttive circa il genere, le caratteristiche, il contenuto e il numero
+
+dei documenti richiesti.
 Art. 4
 
 Picchettamento
@@ -202,6 +245,11 @@ Procedura in caso di modifiche sostanziali del progetto
 
 nel corso della procedura d’approvazione, i progetti subiscono modifiche
 sostanziali rispetto al progetto iniziale, il progetto modificato deve essere nuovamente sottoposto agli interessati o, se del caso, pubblicato.
+3
+
+742.142.1
+
+Ferrovie
 
 2 Se i piani sono modificati dopo essere stati approvati, le parti interessate devono
 
@@ -221,29 +269,28 @@ agli oppositori.
 2 Gli oppositori non saranno informati se le loro domande sono già state oggetto di
 
 una decisione separata passata in giudicato.
-3 La costruzione dell’impianto può essere iniziata soltanto sulla base di una deci-
+3 Con la decisione d’approvazione dei piani l’autorità competente può permettere
 
-sione d’approvazione dei piani passata in giudicato.
-Art. 6a9
+l’immediato inizio della costruzione dell’impianto o di parti di esso a condizione
+che:
+a.
+
+non vi siano opposizioni inevase;
+
+b.
+
+non vi siano obiezioni da parte dei Cantoni interessati e dei servizi specializzati della Confederazione; e
+
+c.
+
+l’inizio della costruzione non comporti modifiche irreversibili.11
+
+Art. 6a12
 
 Emolumenti
 
-Gli emolumenti si conformano all’ordinanza del 25 novembre 199810 sugli emolumenti dell’UFT.
-8
-9
-10
-
-Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 1° ago. 2012
-(RU 2012 4057).
-Introdotto dal n. II dell’O del 16 mar. 2001, in vigore dal 1° apr. 2001 (RU 2001 1081).
-RS 742.102
-
-3
-
-742.142.1
+Gli emolumenti si conformano all’ordinanza del 25 novembre 199813 sugli emolumenti dell’UFT.
 Art. 7
-
-Ferrovie
 
 Costi delle pubblicazioni
 
@@ -270,16 +317,32 @@ c.
 2 Il termine decorre non appena l’autorità preposta all’approvazione ha ricevuto tutti
 
 i documenti da allegare alla domanda.
+
+11
+12
+13
+
+4
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1691).
+Introdotto dal n. II dell’O del 16 mar. 2001, in vigore dal 1° apr. 2001 (RU 2001 1081).
+RS 742.102
+
+Procedura d'approvazione dei piani
+
 Art. 9
+
+742.142.1
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 dicembre 193211 sui progetti di costruzioni ferroviarie è abrogata.
+L’ordinanza del 23 dicembre 193214 sui progetti di costruzioni ferroviarie è abrogata.
 Art. 10
 
 Modifica del diritto vigente
 
-…12
+…15
 Art. 11
 
 Disposizione transitoria
@@ -291,24 +354,27 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-11
-12
-
-4
+14
+15
 
 [CS 7 31; RU 1984 1436, 1991 1476 art. 34 n. 2, 1999 689 art. 11 cpv. 2 704 n. II 24]
 Le mod. possono essere consultate alla RU 2000 741.
 
-Procedura d'approvazione dei piani
+5
 
 742.142.1
-Allegato13
+
+Ferrovie
+
+Allegato16
 (art. 1a cpv. 1)
 
-Costruzioni e impianti di cui all’articolo 1a14
+Costruzioni e impianti di cui all’articolo 1a17
 
-13
-14
+16
+17
+
+6
 
 a.
 
@@ -374,11 +440,9 @@ Introdotto dal n. II dell’O del 4 lug. 2012, in vigore dal 1° ago. 2012 (RU 2
 Termini di cui alla SN 588 469 «Conservazione delle costruzioni», edizione 1997;
 www.sia.ch
 
-5
+Procedura d'approvazione dei piani
 
 742.142.1
-
-Ferrovie
 
 strutture provvisorie nelle zone d’influenza dei carichi ferroviari, senza
 modifiche edilizie degli impianti ferroviari;
@@ -391,9 +455,7 @@ di sicurezza;
 m. rinnovo di posti di sezionamento, con impiego di componenti muniti di
 un’omologazione di tipo o già approvati, nel rispetto delle distanze di sicurezza;
 
-15
-
-6
+18
 
 n.
 
@@ -409,7 +471,7 @@ poco rilevanti ai fini della sicurezza;
 
 p.
 
-installazioni elettriche che sottostanno all’ordinanza del 7 novembre 200115
+installazioni elettriche che sottostanno all’ordinanza del 7 novembre 200118
 sugli impianti a bassa tensione, senza modifiche della concezione di messa a
 terra;
 
@@ -456,3 +518,11 @@ x.
 rimozione di binari senza loro sostituzione, lunghezza ≤ 500 m.
 
 RS 734.27
+
+7
+
+742.142.1
+
+8
+
+Ferrovie
