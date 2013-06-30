@@ -3,18 +3,18 @@ jurisdiction: "SO"
 number: "127.11"
 title: "Verordnung über das Anwaltsregister"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/75369/de"
+version: "2013-07-01"
+source: "https://www.lexfind.ch/tolv/75372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15003"
 format: "pdf"
 ---
 
 127.11
 Verordnung über das Anwaltsregister
-Vom 25. September 2000 (Stand 1. Januar 2011)
+Vom 25. September 2000 (Stand 1. Juli 2013)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 9 und 19 des Gesetzes über die Rechtsanwälte und Rechtsanwältinnen (Anwaltsgesetz) vom 10. Mai 20001)
+gestützt auf §§ 9 und 19 des Gesetzes über die Rechtsanwälte und Rechtsanwältinnen (Anwaltsgesetz) vom 10. Mai 2000 1)
 beschliesst:
 
 1. Gegenstand und Zuständigkeit
@@ -23,7 +23,7 @@ Gegenstand und Zuständigkeit
 1
 Die Verordnung regelt die Führung
 a)
-des kantonalen Anwaltsregisters nach Artikel 5 ff. des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (BGFA)2)
+des kantonalen Anwaltsregisters nach Artikel 5 ff. des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (BGFA) 2)
 (Anwaltsregister);
 b)* der Liste der Angehörigen von Mitgliedstaaten der EU oder der
 EFTA, die unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen (Art. 27 f. BGFA (EUEFTA-Anwaltsliste);
@@ -164,9 +164,8 @@ Berufshaftpflichtversicherung
 Die Berufshaftpflichtversicherung (Art. 12 lit. f BGFA) muss folgende Anforderungen erfüllen:
 a)
 Versicherer ist eine der Aufsicht des Bundes unterstehende Versicherungseinrichtung;
-b)
-die Versicherungssumme beträgt pro Schadenereignis mindestens 1
-Million Franken;
+b)* die Versicherungssumme beträgt pro Jahr und Rechtsanwalt oder
+Rechtsanwältin oder pro Schadenereignis mindestens 1 Million Franken;
 c)
 ein allfällig vereinbarter Selbstbehalt für Vermögensschäden kann
 vom Versicherer dem Geschädigten gegenüber nicht geltend gemacht werden;
@@ -197,7 +196,7 @@ Publiziert im Amtsblatt vom 15. Dezember 2000.
 Inkrafttreten von Abschnitt III. §§ 7 und 8 am 1. Januar 2003.
 
 127.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 28.05.2002
 28.05.2002
@@ -205,6 +204,7 @@ Beschluss
 28.05.2002
 12.08.2003
 28.09.2010
+19.02.2013
 
 Inkrafttreten
 01.08.2002
@@ -213,6 +213,7 @@ Inkrafttreten
 01.08.2002
 01.11.2003
 01.01.2011
+01.07.2013
 
 Element
 § 1 Abs. 1, b)
@@ -221,6 +222,7 @@ Titel 3.
 § 8 Abs. 1
 § 5 Abs. 2
 § 1 Abs. 2
+§ 10 Abs. 1, b)
 
 Änderung
 geändert
@@ -229,14 +231,15 @@ totalrevidiert
 geändert
 eingefügt
 geändert
+geändert
 
 GS Fundstelle
--
+GS 2013, 4
 
 5
 
 127.11
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 1, b)
 § 1 Abs. 2
@@ -244,6 +247,7 @@ Element
 Titel 3.
 §7
 § 8 Abs. 1
+§ 10 Abs. 1, b)
 
 6
 
@@ -254,6 +258,7 @@ Beschluss
 28.05.2002
 28.05.2002
 28.05.2002
+19.02.2013
 
 Inkrafttreten
 01.08.2002
@@ -262,6 +267,7 @@ Inkrafttreten
 01.08.2002
 01.08.2002
 01.08.2002
+01.07.2013
 
 Änderung
 geändert
@@ -270,6 +276,7 @@ eingefügt
 geändert
 totalrevidiert
 geändert
+geändert
 
 GS Fundstelle
--
+GS 2013, 4
