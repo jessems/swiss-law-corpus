@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Regolamento del 20 novembre 2006 del Tribunale federale (RTF)"
 short: "RTF"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130501-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale federale
 173.110.131
 
 (RTF)
-del 20 novembre 2006 (Stato 1° maggio 2013)
+del 20 novembre 2006 (Stato 1° luglio 2013)
 
 il Tribunale federale,
 fondandosi sull’articolo 13 e sull’articolo 15 capoverso 1 lettera a
@@ -1304,18 +1304,19 @@ l’emanazione di decisioni relative al personale secondo l’ordinanza del
 27 agosto 200140 sul personale del Tribunale federale e la preparazione delle
 decisioni relative al personale di competenza della Commissione amministrativa;
 
-h.
-
-l’autenticazione di firme, di sentenze e di copie nonché di estratti da verbali
-e atti;
-
-Introdotto dal n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012 (RU 2012 3945).
+Introdotto dal n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012
+(RU 2012 3945).
 Originario cpv. 4.
 RS 172.220.114
 
 173.110.131
 
 R del TF
+
+h.
+
+l’autenticazione di firme, di sentenze e di copie nonché di estratti da verbali
+e atti;
 
 i.
 
@@ -1361,20 +1362,19 @@ Capitolo 2: Commissione di ricorso
 Art. 54
 
 Composizione
-(art. 35 cpv. 1 LPers41, art. 28 cpv. 2 LTF)
+(art. 28 cpv. 2 LTF)41
 
 1 La Commissione di ricorso è composta di tre giudici ordinari.
-2 Con riferimento ai ricorsi previsti all’articolo 81 dell’ordinanza del 27 agosto
-
-200142 sul personale del Tribunale federale la Commissione di ricorso è composta di
-tre giudici e di due rappresentanti nominati dal personale.
+2 ...42
 3 È presieduta dal giudice con la maggiore anzianità di servizio.
 
 41
 42
 
-L del 24 mar. 2000 sul personale federale (RS 172.220.1).
-RS 172.220.114
+Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 2461).
+Abrogato dal n. I del R del TF del 24 giu. 2013, con effetto dal 1° lug. 2013
+(RU 2013 2461).
 
 19
 
@@ -1384,14 +1384,13 @@ Art. 55
 Autorità giudiziarie federali
 
 Competenza
-(art. 35 cpv. 1 LPers43, art. 13, 28 cpv. 2 LTF)
+(art. 13 e 28 cpv. 2 LTF) 43
 
 La Commissione di ricorso decide sulle controversie previste dalle seguenti norme:
-a.
-
-articolo 81 dell’ordinanza del 27 agosto 200144 sul personale del Tribunale
-federale;
-
+a.44 articolo 10 capoverso 2 secondo periodo del regolamento del 31 marzo
+200645 sulle tasse amministrative del Tribunale federale; essa decide anche
+sulle controversie concernenti altre decisioni del segretariato generale in
+materia di riscossione delle spese;
 b.
 
 articolo 28 LTF e articolo 64 di questo regolamento concernenti il principio
@@ -1399,12 +1398,12 @@ della trasparenza nell’amministrazione;
 
 c.
 
-articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 199745
+articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 199746
 relativa all’applicazione della legge sull’archiviazione;
 
 d.
 
-articolo 1546 delle direttive del 6 novembre 200647 concernenti la cronaca
+articolo 1547 delle direttive del 6 novembre 200648 concernenti la cronaca
 giudiziaria presso il Tribunale federale.
 
 Art. 56
@@ -1412,7 +1411,7 @@ Art. 56
 Procedura
 (art. 13 LTF)
 
-La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 196848 sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
+La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 196849 sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
 
 Titolo 4: Informazione
 Art. 57
@@ -1441,24 +1440,21 @@ d.
 comunicazioni ai media.
 
 2 Informa i media in modo appropriato sugli affari correnti e su avvenimenti particolari.
-
-Art. 58
-
-Raccolta ufficiale
-(art. 27 LTF)
-
-1 Sentenze di importanza fondamentale vengono pubblicate nella raccolta ufficiale.
 43
 44
 45
 46
 47
 48
+49
 
 20
 
-L del 24 mar. 2000 sul personale federale (RS 172.220.1).
-RS 172.220.114
+Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 2461).
+Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 2461).
+RS 173.110.210.2
 RS 152.21
 Il rimando è stata adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004
 sulle pubblicazioni ufficiali (RS 170.512.1).
@@ -1469,6 +1465,12 @@ RS 172.021
 
 R del TF
 
+Art. 58
+
+Raccolta ufficiale
+(art. 27 LTF)
+
+1 Sentenze di importanza fondamentale vengono pubblicate nella raccolta ufficiale.
 2 La corte competente decide la pubblicazione nella raccolta ufficiale.
 3 La raccolta ufficiale viene resa accessibile con un repertorio.
 
@@ -1523,20 +1525,20 @@ Riprese e registrazioni
 2 Chi presiede può permettere riprese e registrazioni all’inizio dell’udienza e al
 
 momento della pronunzia della sentenza.
+
+21
+
+173.110.131
 Art. 63
+
+Autorità giudiziarie federali
 
 Incaricato della comunicazione e dei contatti con i media
 (art. 27 LTF)
 
 L’incaricato della comunicazione e dei contatti con i media consiglia e coadiuva la
 presidenza e le corti nella comunicazione interna e esterna.
-
-21
-
-173.110.131
 Art. 64
-
-Autorità giudiziarie federali
 
 Principio di trasparenza
 (art. 28 LTF)
@@ -1544,7 +1546,7 @@ Principio di trasparenza
 1 Il servizio competente per l’emanazione di un documento ufficiale amministrativo
 
 può garantire l’accesso al medesimo conformemente alla legge del 17 dicembre
-200449 sulla trasparenza.
+200450 sulla trasparenza.
 2 Di regola viene risposto oralmente a domande orali e per iscritto a domande scritte.
 3 Se l’accesso a un documento dev’essere limitato, differito o negato, la domanda è
 
@@ -1553,16 +1555,16 @@ trasmessa senza indugio al segretariato generale.
 5 Il segretariato generale prende posizione sulle domande scritte tramite una deci-
 
 sione impugnabile ai sensi dell’articolo 5 della legge federale del 20 dicembre
-196850 sulla procedura amministrativa.
+196851 sulla procedura amministrativa.
 6 Autorità di ricorso è la Commissione di ricorso del Tribunale federale. La sua
 
 decisione è definitiva.
 7 Consulente e responsabile per l’esecuzione della legge 17 dicembre 2004 sulla
 
-trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 200651 sulla
+trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 200652 sulla
 trasparenza è la persona incaricata della protezione dei dati del Tribunale federale. È
 pure di sua competenza la redazione del rapporto.
-8 La riscossione degli emolumenti è retta dal regolamento del 31 marzo 200652 sulle
+8 La riscossione degli emolumenti è retta dal regolamento del 31 marzo 200653 sulle
 tasse amministrative del Tribunale federale. Nella misura in cui quest’ultima non
 preveda alcuna disposizione, gli emolumenti vengono fissati secondo la tariffa degli
 emolumenti nell’allegato 1 dell’ordinanza 24 maggio 2006 sulla trasparenza.
@@ -1574,29 +1576,17 @@ Art. 65
 Abrogazione del diritto previgente
 
 I seguenti regolamenti sono abrogati:
+1.
 
-49
 50
 51
 52
 53
 54
-55
 
 22
 
-1.
-
-Regolamento del 14 dicembre 197853 del Tribunale federale;
-
-2.
-
-Regolamento del 16 novembre 199954 del Tribunale federale delle assicurazioni;
-
-3.
-
-Regolamento del 22 febbraio 199355 delle attività accessorie dei membri del
-Tribunale federale;
+Regolamento del 14 dicembre 197854 del Tribunale federale;
 
 RS 152.3
 RS 172.021
@@ -1604,19 +1594,27 @@ RS 152.31
 RS 173.110.210.2
 [RU 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 art. 88 n. 1, 2004
 2343, 2005 483]
-[RU 1999 3019, 2001 965 3287 art. 13]
-[RU 1993 1352]
 
 173.110.131
 
 R del TF
 
+2.
+
+Regolamento del 16 novembre 199955 del Tribunale federale delle assicurazioni;
+
+3.
+
+Regolamento del 22 febbraio 199356 delle attività accessorie dei membri del
+Tribunale federale;
+
 4.
+
+Regolamento del 16 marzo 199357 delle attività accessorie dei membri del
+Tribunale federale delle assicurazioni.
 
 Art. 66
 
-Regolamento del 16 marzo 199356 delle attività accessorie dei membri del
-Tribunale federale delle assicurazioni.
 Disposizioni transitorie
 
 1 Le
@@ -1633,8 +1631,12 @@ Entrata in vigore
 
 Questo regolamento entra in vigore il 1° gennaio 2007.
 
+55
 56
+57
 
+[RU 1999 3019, 2001 965 3287 art. 13]
+[RU 1993 1352]
 [RU 1993 1355]
 
 23
