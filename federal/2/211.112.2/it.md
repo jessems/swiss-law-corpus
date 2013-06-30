@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordinanza del 28 aprile 2004 sullo stato civile (OSC)"
 short: "OSC"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130101-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sullo stato civile
 211.112.2
 
 (OSC)
-del 28 aprile 2004 (Stato 1° gennaio 2013)
+del 28 aprile 2004 (Stato 1° luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 40, 43a, 44 capoverso 2, 45a capoverso 3, 48, 103 e, titolo finale,
@@ -396,7 +396,7 @@ elenchi (Comuni, circondari dello stato civile, Stati, indirizzi);
 b.19 numero d’assicurato ai sensi dell’articolo 50c della legge federale del
 20 dicembre 194620 sull’assicurazione per la vecchiaia e per i superstiti
 (numero d’assicurato AVS);
-bbis. ... 21
+bbis.21 ...
 
 19
 20
@@ -650,7 +650,7 @@ dell’unione domestica registrata
 
 razione di cui all’articolo 30a LUD a qualsiasi ufficiale dello stato civile in Svizzera
 o presso la rappresentanza svizzera all’estero.
-2 La firma è autenticata
+2 La firma è autenticata.
 
 29
 30
@@ -825,10 +825,19 @@ dispone accertamenti supplementari e può esigere che gli interessati vi collabo
 
 capoverso 2, i Cantoni possono prevedere che gli atti siano sottoposti all’esame
 dell’autorità di vigilanza.43
-7 I documenti, per i quali vi è il fondato sospetto che siano stati contraffatti o impie-
+7 L’autorità dello stato civile denuncia alle competenti autorità cantonali di perse-
 
-gati illecitamente, sono ritirati e sottoposti alle autorità cantonali preposte al perseguimento penale.
-Art. 16a44
+guimento penale i reati che constata nell’ambito della sua attività ufficiale (art. 43a
+cpv. 3bis CC); ritira e sottopone loro i documenti per i quali vi è il fondato sospetto
+che siano stati contraffatti o impiegati illecitamente. Le autorità competenti adottano
+senza indugio le misure di protezione necessarie.44
+8 L’autorità
+
+dello stato civile che ha motivo di ritenere nullo un matrimonio o
+un’unione domestica registrata ne informa l’autorità competente per promuovere
+l’azione di nullità (art. 106 cpv. 1 secondo periodo CC e art. 9 cpv. 2 secondo periodo LUD) e avverte l’autorità di vigilanza.45
+
+Art. 16a46
 
 Conferma della correttezza
 
@@ -846,13 +855,6 @@ dell’esame dello stato dei dati disponibili nel sistema.
 2 Prima di ricevere la conferma della correttezza dei dati, l’ufficiale dello stato civile
 
 indica le conseguenze penali del conseguimento fraudolento di una falsa attestazione
-(art. 253 Codice penale45). L’allestimento e la ricezione della conferma sono gratuiti.
-3 L’interessato o il suo rappresentante legale firma la conferma della correttezza dei
-
-dati. Salvo in casi eccezionali particolarmente fondati, la firma va apposta in presenza di un ufficiale dello stato civile.
-4 La conferma della correttezza dei dati è archiviata assieme ai documenti giustifica-
-
-tivi del processo di documentazione.
 
 40
 41
@@ -860,6 +862,7 @@ tivi del processo di documentazione.
 43
 44
 45
+46
 
 12
 
@@ -870,13 +873,22 @@ Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 200
 (RU 2006 2923).
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-RS 311.0
 
 211.112.2
 
 Stato civile. O
 
+(art. 253 Codice penale47). L’allestimento e la ricezione della conferma sono gratuiti.
+3 L’interessato o il suo rappresentante legale firma la conferma della correttezza dei
+
+dati. Salvo in casi eccezionali particolarmente fondati, la firma va apposta in presenza di un ufficiale dello stato civile.
+4 La conferma della correttezza dei dati è archiviata assieme ai documenti giustifica-
+
+tivi del processo di documentazione.
 Art. 17
 
 Prova di dati non controversi (art. 41 CC)
@@ -899,15 +911,20 @@ verità, lo avverte delle conseguenze penali di una falsa dichiarazione e autent
 sua firma.
 3 L’autorità di vigilanza che non si considera competente emana una decisione
 formale e invita la persona interessata ad adire i tribunali competenti per accertare lo
-stato civile.46
+stato civile.48
 
-Art. 1847
+Art. 1849
 
 Firma
 
 1 La firma autografa va apposta in presenza della persona competente per la rice-
 
 zione o la documentazione su:
+
+47
+48
+49
+
 a.
 
 il consenso al riconoscimento (art. 11 cpv. 4);
@@ -929,6 +946,17 @@ dell’unione domestica (art. 12a cpv. 3);
 e.
 
 la dichiarazione concernente il cognome dopo lo scioglimento del matrimonio (art. 13 cpv. 2);
+RS 311.0
+Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463). Con effetto fino al 31 dic. 2013.
+
+13
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
 
 f.
 
@@ -940,27 +968,11 @@ g.
 la dichiarazione concernente il cognome di cui all’articolo 8a titolo finale
 CC (art. 14a cpv. 2);
 
-h.48 la dichiarazione concernente il cognome di cui all’articolo 13d titolo finale
+h.50 la dichiarazione concernente il cognome di cui all’articolo 13d titolo finale
 CC o 37a LUD (art. 14b cpv. 2);
 i.
 
-46
-47
-48
-
 la conferma della correttezza dei dati (art. 16a);
-
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463). Con effetto fino al 31 dic. 2013.
-In vigore fino al 31 dic. 2013.
-
-13
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
 
 j.
 
@@ -975,15 +987,15 @@ l.
 
 il consenso del figlio al cambiamento del cognome (art. 37b cpv. 2);
 
-m. la dichiarazione concernente le condizioni per la celebrazione del matrimonio (art. 65 cpv. 1);
+m.51 la dichiarazione concernente le condizioni per la celebrazione del matrimonio (art. 65 cpv. 1 e 2);
 n.
 
 la conferma della celebrazione del matrimonio (art. 71 cpv. 4);
 
-o.
+o.52
 
-la dichiarazione concernente le condizioni per la costituzione di un’unione
-domestica registrata (art. 75d cpv. 1);
+la dichiarazione concernente le condizioni per la registrazione di un’unione
+domestica registrata (art. 75d cpv. 1 e 2);
 
 p.
 
@@ -994,7 +1006,7 @@ registrata (art. 75k cpv. 2).
 
 funzionario competente secondo l’articolo 4 o 5 annota tale circostanza per scritto e
 ne indica il motivo.
-Art. 18a49
+Art. 18a53
 
 Autenticazione
 
@@ -1006,12 +1018,31 @@ nei casi previsti dalla presente ordinanza. Poco prima verifica la sua identità
 
 mento sia stato allestito dall’autorità competente può chiederne l’autenticazione da
 parte del servizio competente in Svizzera o all’estero.
-Art. 1950
+
+50
+51
+52
+53
+
+14
+
+In vigore fino al 31 dic. 2013.
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+
+211.112.2
+
+Stato civile. O
+
+Art. 1954
 
 Termine per la documentazione dei dati dello stato civile
 
 I dati dello stato civile comprovati vanno documentati senza indugio.
-Art. 19a51
+Art. 19a55
 
 Errori
 
@@ -1023,23 +1054,8 @@ errori all’autorità di vigilanza.
 
 di rettificarli.
 
-49
-50
-51
-
-14
-
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-
-211.112.2
-
-Stato civile. O
-
 Sezione 2: Competenza
-Art. 2052
+Art. 2056
 
 Nascita
 
@@ -1056,7 +1072,7 @@ segni distintivi.
 
 nascita, la documentazione effettuata in virtù del capoverso 3 è radiata su decisione
 dell’autorità di vigilanza e la nascita è nuovamente documentata.
-Art. 20a53
+Art. 20a57
 
 Morte
 
@@ -1071,6 +1087,24 @@ stato civile competente documenta la data e l’ora del rinvenimento del cadaver
 4 Qualora sia successivamente accertato che la morte è avvenuta in un circondario
 
 dello stato civile diverso da quello in cui il cadavere è stato rinvenuto, la documentazione effettuata in virtù del capoverso 3 è radiata su decisione dell’autorità di
+54
+55
+56
+57
+
+Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+
+15
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
 vigilanza e l’ufficio dello stato civile competente documenta nuovamente la morte. I
 dati concernenti il luogo, la data e l’ora della morte possono sempre essere rettificati
 d’ufficio oppure, se la prova è controversa, per ordine dell’autorità giudiziaria.
@@ -1083,27 +1117,14 @@ circostanze della morte o sul rinvenimento del cadavere.
 dello stato civile competente, su decisione dell’autorità di vigilanza, la indica a
 complemento della documentazione effettuata in virtù del capoverso 5 e documenta
 nuovamente la morte.
-
-52
-53
-
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-
-15
-
-211.112.2
-Art. 20b54
-
-Disposizioni di complemento e d’applicazione del Codice civile
+Art. 20b58
 
 Casi particolari di nascita e di morte
 
 1 La competenza per documentare le nascite e le morti che avvengono a bordo di un
 
 aeromobile o di una nave sono rette dagli articoli 18 e 19 dell’ordinanza del
-22 gennaio 196055 su i diritti e i doveri del comandante d’aeromobile e dall’articolo 56 della legge federale del 23 settembre 195356 sulla navigazione marittima
+22 gennaio 196059 su i diritti e i doveri del comandante d’aeromobile e dall’articolo 56 della legge federale del 23 settembre 195360 sulla navigazione marittima
 sotto bandiera svizzera.
 2 Se è considerata certa, la morte di una persona il cui cadavere non è stato rinvenuto
 
@@ -1114,42 +1135,25 @@ civile in cui è verosimilmente avvenuta (art. 34 e 42 CC).
 avvenute all’estero sono documentate sulla base di una decisione giudiziaria
 dall’ufficio dello stato civile della sede dell’autorità giudiziaria competente secondo
 il diritto cantonale (art. 40 cpv. 1 lett. a).
-Art. 2157
+Art. 2161
 
-Celebrazioni di matrimoni e dichiarazioni58
+Celebrazioni di matrimoni e dichiarazioni62
 
 1 Le celebrazioni di matrimoni, nonché le dichiarazioni concernenti la volontà di
 
 costituire l’unione domestica registrata, il riconoscimento di un figlio e il cognome
-sono documentate dall’ufficio dello stato civile che ha effettuato l’atto ufficiale.59
+sono documentate dall’ufficio dello stato civile che ha effettuato l’atto ufficiale.63
 2 L’articolo 23 si applica per analogia alla competenza di documentare la dichiara-
 
-zione concernente il riconoscimento di un figlio o il cognome fatta a una rappresentanza svizzera all’estero.60
-3 Il riconoscimento di un figlio dinanzi al giudice o per disposizione a causa di morte
+zione concernente il riconoscimento di un figlio o il cognome fatta a una rappresentanza svizzera all’estero.64
 
-è documentato dall’ufficio dello stato civile della sede dell’autorità giudiziaria o del
-luogo in cui avviene l’apertura del testamento. È fatta salva la competenza di un
-ufficio dello stato civile speciale in virtù dell’articolo 2 capoverso 2 lettera b.
-4 La
-
-ricezione della dichiarazione a comprova di dati non controversi prevista
-nell’articolo 17 è di competenza dell’ufficio dello stato civile che ha rilevato lo
-straniero nel registro dello stato civile.
-Art. 22
-
-Sentenze giudiziarie, decisioni amministrative e naturalizzazioni
-emanate in Svizzera
-
-1 Le sentenze giudiziarie, le decisioni amministrative e le naturalizzazioni emanate
-in Svizzera sono documentate nel Cantone in cui sono state emanate.
-
-54
-55
-56
-57
 58
 59
 60
+61
+62
+63
+64
 
 16
 
@@ -1169,6 +1173,23 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 
 Stato civile. O
 
+3 Il riconoscimento di un figlio dinanzi al giudice o per disposizione a causa di morte
+
+è documentato dall’ufficio dello stato civile della sede dell’autorità giudiziaria o del
+luogo in cui avviene l’apertura del testamento. È fatta salva la competenza di un
+ufficio dello stato civile speciale in virtù dell’articolo 2 capoverso 2 lettera b.
+4 La
+
+ricezione della dichiarazione a comprova di dati non controversi prevista
+nell’articolo 17 è di competenza dell’ufficio dello stato civile che ha rilevato lo
+straniero nel registro dello stato civile.
+Art. 22
+
+Sentenze giudiziarie, decisioni amministrative e naturalizzazioni
+emanate in Svizzera
+
+1 Le sentenze giudiziarie, le decisioni amministrative e le naturalizzazioni emanate
+in Svizzera sono documentate nel Cantone in cui sono state emanate.
 2 Le sentenze del Tribunale federale sono documentate nel Cantone in cui ha sede la
 
 prima istanza, le decisioni amministrative della Confederazione nel Cantone
@@ -1178,7 +1199,7 @@ d’attinenza della persona interessata.
 e la loro divulgazione avvenga d’ufficio (capitolo 6, sezione 2).
 4 Il diritto cantonale disciplina le competenze interne.
 
-Art. 2361
+Art. 2365
 
 Decisioni e documenti esteri concernenti lo stato civile
 
@@ -1209,41 +1230,42 @@ del Cantone di nascita, se non è data la competenza di cui alle lettere a o b.
 
 3 L’autorità di vigilanza che decide del riconoscimento o del rifiuto di un’iscrizione
 
-conformemente all’articolo 32 capoverso 1 LDIP62 comunica all’autorità cantonale
+conformemente all’articolo 32 capoverso 1 LDIP66 comunica all’autorità cantonale
 competente in materia di migrazione del luogo di soggiorno dell’interessato i fatti
 indicanti che, all’estero, è stato celebrato un matrimonio o è stata conclusa
 un’unione domestica registrata per eludere le disposizioni in materia di ammissione
-e soggiorno di stranieri (art. 82 cpv. 2 e 3 OASA63). Comunica inoltre il risultato di
-eventuali accertamenti e il rifiuto o il riconoscimento dell’iscrizione.
-4 Il diritto cantonale stabilisce quale ufficio sia competente per le documentazioni
-
-previste nell’articolo 2 capoverso 2 lettera a o capoverso 3.
-Art. 23a64
-
-Mandato precauzionale
-
-Su richiesta, qualsiasi ufficio dello stato civile è competente per:
-a.
-
-61
-62
-63
-64
-
-l’iscrizione della costituzione di un mandato precauzionale e del luogo in cui
-lo stesso è depositato;
+65
+66
 
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3061).
 RS 291
-RS 142.201
-Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
 
 17
 
 211.112.2
 
 Disposizioni di complemento e d’applicazione del Codice civile
+
+e soggiorno di stranieri (art. 82 cpv. 2 e 3 OASA67). Comunica inoltre il risultato di
+eventuali accertamenti e il rifiuto o il riconoscimento dell’iscrizione.
+4 Il diritto cantonale stabilisce quale ufficio sia competente per le documentazioni
+
+previste nell’articolo 2 capoverso 2 lettera a o capoverso 3.
+5 La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16
+
+capoverso 7. L’obbligo d’informare l’autorità competente per promuovere l’azione
+di nullità dei matrimoni o delle unioni domestiche registrate viziati da una causa di
+nullità è retto dall’articolo 16 capoverso 8.68
+Art. 23a69
+
+Mandato precauzionale
+
+Su richiesta, qualsiasi ufficio dello stato civile è competente per:
+a.
+
+l’iscrizione della costituzione di un mandato precauzionale e del luogo in cui
+lo stesso è depositato;
 
 b.
 
@@ -1261,7 +1283,7 @@ Nomi
 1 I nomi, se consentito dal set di caratteri standard (art. 80), vengono iscritti come
 
 sono registrati negli atti dello stato civile o, in mancanza di questi, in altri validi
-documenti probatori.65
+documenti probatori.70
 2 Come cognome da celibe o nubile di una persona è registrato il cognome che
 questa:
 
@@ -1272,30 +1294,43 @@ della costituzione della prima unione domestica registrata; oppure
 
 b.
 
-ha acquisito come nuovo cognome da celibe o nubile in seguito alla decisione concernente il cambiamento del cognome.66
+ha acquisito come nuovo cognome da celibe o nubile in seguito alla decisione concernente il cambiamento del cognome.71
 
 3 I nomi ufficiali che non sono né cognomi né nomi sono registrati come «altri nomi
 
 ufficiali».
 4 Non è possibile omettere nomi, tradurli o modificarne l’ordine.
 
+67
+68
+69
+70
+71
+
+18
+
+RS 142.201
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Nuovo testo giusta n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+
+211.112.2
+
+Stato civile. O
+
 Art. 25
 
 Titoli e gradi
 
 Titoli e gradi non sono registrati.
-Art. 2667
+Art. 2672
 
 Nomi di località
 
 È documentato come luogo:
-
-65
-66
-67
-
-18
-
 a.
 
 il nome del Comune svizzero giusta l’elenco ufficiale dei Comuni della
@@ -1304,17 +1339,6 @@ Svizzera;
 b.
 
 il nome dello Stato estero o della regione d’importanza internazionale geograficamente delimitata; i nomi di città, quartieri, località e divisioni territoriali sono registrati a titolo complementare come sono registrati nei documenti probatori, se consentito dal set di caratteri standard (art. 80).
-
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Nuovo testo giusta n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-211.112.2
-
-Stato civile. O
 
 Art. 27
 
@@ -1347,11 +1371,25 @@ Da parte delle autorità dello stato civile
 formemente all’articolo 43 CC è effettuata per ordine dell’autorità di vigilanza;
 tuttavia, le inesattezze constatate prima di documentare un nuovo fatto di stato civile
 possono essere rettificate dall’ufficio dello stato civile che ha commesso l’errore,
-sotto la sua esclusiva responsabilità.68
+sotto la sua esclusiva responsabilità.73
 2 Se concerne più autorità di vigilanza, la modifica è effettuata conformemente alle
 
 direttive dell’UFSC.
-3 e 4 ...69
+72
+73
+
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+19
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
+3 e 4 ...74
 
 Art. 30
 
@@ -1360,23 +1398,7 @@ Da parte dei tribunali
 1 Fatto salvo l’articolo 29, i tribunali decidono in merito alla modifica dei dati dello
 
 stato civile effettuata (art. 42 CC).
-2 ...70
-
-68
-69
-70
-
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Abrogati dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-Abrogato dal n. II 2 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
-civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
-
-19
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
+2 ...75
 
 Sezione 6: Documenti giustificativi
 Art. 31
@@ -1406,20 +1428,31 @@ documenti sono da sostituire mediante copie autenticate.
 
 Capitolo 4: Obblighi di notificazione
 Sezione 1: Nascita e morte
-Art. 3471
+Art. 3476
 
 Nascita
 
 La nascita è notificata:
+a.
 
-71
+74
+75
+76
 
 20
 
-a.
-
 dalla direzione dell’ospedale, della casa per partorienti o di un istituto analogo in cui è avvenuta; la direzione può delegare la notificazione ai propri
 collaboratori, a condizione di assumersene la responsabilità;
+
+Abrogati dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+Abrogato dal n. II 2 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
+civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+211.112.2
+
+Stato civile. O
 
 b.
 
@@ -1436,14 +1469,7 @@ d.
 
 da qualsiasi autorità ne venga a conoscenza se non è stata notificata.
 
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-211.112.2
-
-Stato civile. O
-
-Art. 34a72
+Art. 34a77
 
 Morte
 
@@ -1473,7 +1499,7 @@ incaricare per scritto un terzo della notificazione.
 3 La persona che ha assistito alla morte o ha rinvenuto il cadavere di uno sconosciuto
 
 è tenuta a informare senza indugio l’autorità di polizia. Quest’ultima notifica la
-morte all’ufficio dello stato civile.73
+morte all’ufficio dello stato civile.78
 Art. 35
 
 Autorità competente, forma e termine per la notificazione
@@ -1482,7 +1508,7 @@ Autorità competente, forma e termine per la notificazione
 
 o presentandosi di persona, le morti entro due giorni e le nascite entro tre giorni. La
 notificazione della morte o del rinvenimento del cadavere di uno sconosciuto deve
-essere fatta entro dieci giorni.74
+essere fatta entro dieci giorni.79
 2 L’ufficio dello stato civile riceve anche una notificazione tardiva. Se tra la nascita
 
 o la morte da un lato e la notificazione dall’altro sono trascorsi più di trenta giorni,
@@ -1494,31 +1520,28 @@ tempo il loro obbligo di notificazione (art. 91 cpv. 2).
 
 mente all’articolo 34a capoverso 1 lettera b a notificare la morte a un servizio
 amministrativo del Comune di ultimo domicilio del morto. Tale servizio invia senza
-indugio la notificazione firmata dalla persona tenuta a notificare il decesso
-all’ufficio dello stato civile competente.75
-5 Se è notificata la morte o un infante nato morto, va presentato un certificato
-
-medico.
-
-72
-73
-74
-75
+77
+78
+79
 
 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6463).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6463).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
 
 21
 
 211.112.2
-Art. 36
 
 Disposizioni di complemento e d’applicazione del Codice civile
+
+indugio la notificazione firmata dalla persona tenuta a notificare il decesso
+all’ufficio dello stato civile competente.80
+5 Se è notificata la morte o un infante nato morto, va presentato un certificato
+
+medico.
+Art. 36
 
 Sepoltura o cremazione
 
@@ -1535,7 +1558,7 @@ provvede senza indugio alla notificazione all’ufficio dello stato civile.
 
 avvenuti senza il permesso dell’autorità competente prima della notificazione allo
 stato civile, l’iscrizione può essere fatta soltanto per ordine dell’autorità di vigilanza.
-Art. 3776
+Art. 3781
 
 Cognome del figlio di genitori coniugati
 
@@ -1557,13 +1580,29 @@ All’estero può essere fatta presso la rappresentanza svizzera.
 5 Le firme sono autenticate se la dichiarazione di cui al capoverso 3 non è fatta al
 
 momento della notificazione della nascita.
-Art. 37a77
+Art. 37a82
 
 Cognome del figlio di genitori non coniugati
 
 1 Il cognome del figlio di genitori non uniti in matrimonio è retto dall’articolo 270a
 
 CC.
+
+80
+81
+82
+
+22
+
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+
+211.112.2
+
+Stato civile. O
+
 2 Se l’autorità di protezione dei minorenni attribuisce ai genitori l’autorità parentale
 
 in comune, questi possono, al momento della notificazione della nascita o entro un
@@ -1573,25 +1612,12 @@ scritto e congiuntamente la dichiarazione di cui all’articolo 270a capoverso 2
 
 zione (art. 270a cpv. 3 CC). Se possibile, la madre deve essere informata
 sull’avvenuta dichiarazione (art. 275a cpv. 1 CC).
-
-76
-77
-
-22
-
-Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-
-211.112.2
-
-Stato civile. O
-
 4 In Svizzera la dichiarazione può essere fatta a qualsiasi ufficiale dello stato civile.
 
 All’estero può essere fatta presso la rappresentanza svizzera.
 5 Le firme sono autenticate.
 
-Art. 37b78
+Art. 37b83
 
 Consenso del figlio
 
@@ -1601,7 +1627,7 @@ biato soltanto con il suo consenso (art. 270b CC).
 2 Il figlio deve dare il suo consenso personalmente. In Svizzera può darlo a qualsiasi
 
 ufficiale dello stato civile. All’estero può darlo alla rappresentanza svizzera.
-Art. 37c79
+Art. 37c84
 
 Nomi del figlio
 
@@ -1628,13 +1654,8 @@ dello stato civile.
 
 ti, vanno documentati per ordine dell’autorità di vigilanza.
 
-Sezione 2: Eventi, dichiarazioni e decisioni esteri
-Art. 39
-I cittadini svizzeri e stranieri che hanno un legame sancito dal diritto di famiglia con
-cittadini svizzeri, devono notificare eventi, dichiarazioni e decisioni esteri concernenti lo stato civile alla competente rappresentanza svizzera all’estero.
-
-78
-79
+83
+84
 
 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
 Originario art. 37.
@@ -1644,6 +1665,11 @@ Originario art. 37.
 211.112.2
 
 Disposizioni di complemento e d’applicazione del Codice civile
+
+Sezione 2: Eventi, dichiarazioni e decisioni esteri
+Art. 39
+I cittadini svizzeri e stranieri che hanno un legame sancito dal diritto di famiglia con
+cittadini svizzeri, devono notificare eventi, dichiarazioni e decisioni esteri concernenti lo stato civile alla competente rappresentanza svizzera all’estero.
 
 Capitolo 5: Comunicazioni ufficiali
 Art. 40
@@ -1664,7 +1690,7 @@ c.
 
 la sentenza constatante la scomparsa e la sua revoca;
 
-d.80 la sentenza di divorzio (art. 111 segg. CC) e di nullità del matrimonio
+d.85 la sentenza di divorzio (art. 111 segg. CC) e di nullità del matrimonio
 (art. 104 segg. CC), se del caso indicando che la dichiarazione di nullità è
 avvenuta sulla base dell’articolo 105 n. 4 CC e che il rapporto di filiazione
 sorto con eventuali figli nati durante il matrimonio decade (art. 109 cpv. 3
@@ -1690,34 +1716,20 @@ i.
 
 la sentenza di scioglimento dell’adozione (art. 269 segg. CC);
 
-j.81
-
-la sentenza di cambiamento di sesso e la relativa sentenza di cambiamento
+j.86 la sentenza di cambiamento di sesso e la relativa sentenza di cambiamento
 del nome;
-
-k.82 la sentenza constatante lo stato civile, come pure la sentenza di rettificazione
+k.87 la sentenza constatante lo stato civile, come pure la sentenza di rettificazione
 e di radiazione di dati dello stato civile (art. 42 CC);
-l.83 la sentenza constatante l’unione domestica;
-m.84 la sentenza di scioglimento (art. 29 segg. LUD) e la sentenza di annullamento (art. 9 segg. LUD) dell’unione domestica registrata.
-2 L’obbligo ufficiale di comunicazione include anche il riconoscimento di un figlio
-effettuato dinanzi al tribunale (art. 260 cpv. 3 CC).
-
-Art. 41
-
-Autorità amministrative
-
-Le autorità amministrative comunicano le decisioni seguenti:85
-a.
-80
-81
-82
-83
-84
+l.88 la sentenza constatante l’unione domestica;
+m.89 la sentenza di scioglimento (art. 29 segg. LUD) e la sentenza di annullamento (art. 9 segg. LUD) dell’unione domestica registrata.
 85
+86
+87
+88
+89
 
 24
 
-l’acquisto e la perdita delle attinenze comunali o cantonali;
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5625).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
@@ -1725,22 +1737,32 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
 (RU 2006 2923).
 Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-Introdotto dal n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
+Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
 
 211.112.2
 
 Stato civile. O
 
+2 L’obbligo ufficiale di comunicazione include anche il riconoscimento di un figlio
+effettuato dinanzi al tribunale (art. 260 cpv. 3 CC).
+
+Art. 41
+
+Autorità amministrative
+
+Le autorità amministrative comunicano le decisioni seguenti:90
+a.
+
+l’acquisto e la perdita delle attinenze comunali o cantonali;
+
 b.
 
 l’acquisto e la perdita della cittadinanza svizzera;
 
-c.86 il cambiamento del nome (art. 30 cpv. 1 CC);
-d. 87 il cambiamento del cognome con cambiamento del diritto di cittadinanza e
+c.91 il cambiamento del nome (art. 30 cpv. 1 CC);
+d. 92 il cambiamento del cognome con cambiamento del diritto di cittadinanza e
 di attinenza (art. 271 cpv. 2 CC);
-e.88 l’accertamento della cittadinanza (art. 49 cpv. 1 della L del 29 set. 195289
+e.93 l’accertamento della cittadinanza (art. 49 cpv. 1 della L del 29 set. 195294
 sulla cittadinanza).
 Art. 42
 
@@ -1758,34 +1780,23 @@ b.
 il riconoscimento di un figlio per disposizione a causa di morte (art. 260
 cpv. 3 CC);
 
-c.90 l’istituzione di una curatela generale o l’accertamento dell’efficacia di un
+c.95 l’istituzione di una curatela generale o l’accertamento dell’efficacia di un
 mandato precauzionale per una persona durevolmente incapace di discernimento (art. 449c CC) e la revoca della curatela (art. 399 cpv. 2 CC);
-d.91 il blocco della divulgazione dei dati e la revoca del blocco (art. 46).
+d.96 il blocco della divulgazione dei dati e la revoca del blocco (art. 46).
 2 La comunicazione di cui al capoverso 1 lettera b è fatta dall’autorità competente
 
 per la pubblicazione (art. 557 cpv. 1 CC) in forma di estratto del testamento.
-Art. 43
 
-Autorità competente, forma e termine per la comunicazione
-
-1 La comunicazione è indirizzata all’autorità di vigilanza del luogo in cui ha sede
-
-l’autorità giudiziaria o amministrativa. L’autorità di vigilanza trasmette tale comunicazione all’ufficio dello stato civile competente per la documentazione.92
-2 Le sentenze del Tribunale federale vanno comunicate all’autorità di vigilanza del
-
-luogo in cui ha sede la prima istanza, le decisioni amministrative della Confederazione all’autorità di vigilanza del Cantone di attinenza della persona interessata.
-3 Se il diritto cantonale designa internamente un’altra autorità (art. 2), le comuni-
-
-cazioni sono da trasmettere direttamente a quest’ultima conformemente ai capoversi 1 e 2.
-
-86
-87
-88
-89
 90
 91
 92
+93
+94
+95
+96
 
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6463).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
@@ -1795,15 +1806,25 @@ RS 141.0
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6463).
 Introdotta dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
 
 25
 
 211.112.2
+Art. 43
 
 Disposizioni di complemento e d’applicazione del Codice civile
 
+Autorità competente, forma e termine per la comunicazione
+
+1 La comunicazione è indirizzata all’autorità di vigilanza del luogo in cui ha sede
+
+l’autorità giudiziaria o amministrativa. L’autorità di vigilanza trasmette tale comunicazione all’ufficio dello stato civile competente per la documentazione.97
+2 Le sentenze del Tribunale federale vanno comunicate all’autorità di vigilanza del
+
+luogo in cui ha sede la prima istanza, le decisioni amministrative della Confederazione all’autorità di vigilanza del Cantone di attinenza della persona interessata.
+3 Se il diritto cantonale designa internamente un’altra autorità (art. 2), le comuni-
+
+cazioni sono da trasmettere direttamente a quest’ultima conformemente ai capoversi 1 e 2.
 4 Le
 
 autorità giudiziarie comunicano inoltre le sentenze e i riconoscimenti alle
@@ -1816,16 +1837,16 @@ cpv. 1 lett. c, nel caso di una persona sposata, nonché lett. d, g, h e i);
 b.
 
 all’autorità di protezione dei minori del domicilio della madre al momento
-della nascita del figlio (art. 40 cpv. 1 lett. f e 2).93
+della nascita del figlio (art. 40 cpv. 1 lett. f e 2).98
 
 5 La comunicazione è fatta immediatamente dopo che la sentenza è passata in giudi-
 
 cato. Essa è in forma di estratto che deve contenere i dati personali completi in base
 ai documenti di stato civile, il dispositivo della sentenza e la data alla quale questa è
-passata in giudicato.94
+passata in giudicato.99
 6 L’autorità che comunica la copia di un documento deve certificarne la conformità
 
-con l’originale.95
+con l’originale.100
 
 Capitolo 6: Divulgazione dei dati
 Sezione 1: In generale
@@ -1840,7 +1861,27 @@ anche dopo la cessazione dei rapporti di servizio.
 2 È fatta salva la divulgazione di dati dello stato civile in virtù di particolari prescri-
 
 zioni.
-Art. 44a96
+
+97
+
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+98
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+99
+Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
+100 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+26
+
+211.112.2
+
+Stato civile. O
+
+Art. 44a101
 
 Competenza per la divulgazione
 
@@ -1848,13 +1889,6 @@ Competenza per la divulgazione
 
 effettuato la documentazione.
 2 L’allestimento su richiesta degli atti dello stato civile è disciplinato come segue:
-
-93
-94
-95
-96
-
-26
 
 a.
 
@@ -1868,18 +1902,6 @@ dall’ufficio di stato civile del luogo d’origine o, se la persona non possie
 la cittadinanza svizzera, del luogo di domicilio o di soggiorno oppure del
 luogo di ultimo domicilio;
 
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-
-211.112.2
-
-Stato civile. O
-
 c.
 
 i certificati di famiglia e i certificati relativi all’unione domestica possono
@@ -1889,13 +1911,13 @@ ha documentato l’ultimo evento concernente l’interessato;
 d.
 
 gli estratti di un registro dello stato civile cartacei sono rilasciati dall’ufficio
-dello stato civile che conserva il registro (art. 92a cpv. 1).97
+dello stato civile che conserva il registro (art. 92a cpv. 1).102
 
 Art. 45
 
 Condizioni per la divulgazione
 
-1 ...98
+1 ...103
 2 I dati dello stato civile non ancora documentati definitivamente (art. 28), da modi-
 
 ficare (art. 29 e 30) o bloccati (art. 46) possono essere divulgati soltanto previa
@@ -1912,15 +1934,41 @@ a.
 su richiesta o d’ufficio, se ciò è necessario per la protezione della persona
 interessata o previsto dalla legge;
 
-b.99 sulla base di una decisione giudiziaria;
-c.100 a titolo di provvedimento superprovvisionale in attesa di una decisione giudiziaria; il ricorso non ha effetto sospensivo.
+b.104 sulla base di una decisione giudiziaria;
+c.105 a titolo di provvedimento superprovvisionale in attesa di una decisione giudiziaria; il ricorso non ha effetto sospensivo.
+1bis A titolo di provvedimento superprovvisonale ai sensi del capoverso 1 lettera c,
+l’autorità di vigilanza dispone in particolare il blocco se è in corso una procedura di
+annullamento del matrimonio o dell’unione domestica registrata.106
+
+101
+102
+103
+104
+105
+106
+
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+
+27
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
 2 Se vengono a cadere le condizioni per il blocco, l’autorità di vigilanza dispone la
 
 revoca del blocco.
 3 È fatto salvo il diritto del figlio adottivo all’informazione circa l’identità dei geni-
 
 tori del sangue (art. 268c CC).
-Art. 46a101
+Art. 46a107
 
 Blocco dell’uso
 
@@ -1930,25 +1978,7 @@ presume che una falsa attestazione possa essere conseguita in modo fraudolento.
 2 Essa revoca il blocco non appena può escludere l’eventualità di un uso abusivo dei
 
 dati.
-
-97
-
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-98
-Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-99
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-100 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-101 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-
-27
-
-211.112.2
-Art. 47102
-
-Disposizioni di complemento e d’applicazione del Codice civile
+Art. 47108
 
 Forma della divulgazione
 
@@ -1992,13 +2022,26 @@ Forza probatoria
 I documenti giusta l’articolo 47 hanno la stessa forza probatoria dei supporti di dati
 (registro dello stato civile e documenti giustificativi) a partire dai quali sono divulgati dati dello stato civile.
 
-Sezione 2: Divulgazione d’ufficio103
-Art. 48a104
+107
+108
+
+28
+
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+211.112.2
+
+Stato civile. O
+
+Sezione 2: Divulgazione d’ufficio109
+Art. 48a110
 
 Momento della divulgazione
 
 La divulgazione d’ufficio è effettuata senza indugio.
-Art. 49105
+Art. 49111
 
 All’amministrazione comunale del luogo di domicilio o di soggiorno
 
@@ -2006,9 +2049,6 @@ All’amministrazione comunale del luogo di domicilio o di soggiorno
 
 civile competente per la documentazione comunica all’amministrazione comunale
 dell’attuale o ultimo luogo di domicilio o di soggiorno dell’interessato in particolare:
-
-102
-
 a.
 
 la nascita e la morte;
@@ -2016,19 +2056,6 @@ la nascita e la morte;
 b.
 
 ogni modifica del cognome, dello stato civile o della cittadinanza;
-
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-103 Originario avanti l’art. 49
-104 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-105 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-
-28
-
-211.112.2
-
-Stato civile. O
 
 c.
 
@@ -2042,9 +2069,9 @@ dell’accertamento dell’efficacia di un mandato precauzionale per una persona
 2 Nella comunicazione è indicato il numero d’assicurato AVS dell’interessato, se
 
 l’UCC glielo ha attribuito (art. 8a).
-3 L’invio dei dati avviene automaticamente in forma elettronica.106
+3 L’invio dei dati avviene automaticamente in forma elettronica.112
 
-Art. 49a107
+Art. 49a113
 
 All’ufficio dello stato civile del luogo d’origine
 
@@ -2069,13 +2096,30 @@ c.
 
 ogni modifica dei dati dello stato civile.
 
+109
+110
+111
+
+Originario avanti l’art. 49
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+112 Vedi anche l’art. 99b.
+113 Introdotto dal n. I dell’O del 9 dic. 2005 (RU 2005 5679). Nuovo testo giusta il n. I
+dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+
+29
+
+211.112.2
 Art. 50
 
-All’autorità di protezione dei minori108
+Disposizioni di complemento e d’applicazione del Codice civile
+
+All’autorità di protezione dei minori114
 
 1 L’ufficio dello stato civile competente per la documentazione comunica all’autorità
 
-di protezione dei minori:109
+di protezione dei minori:115
 a.
 
 la nascita di un figlio i cui genitori non sono uniti in matrimonio nonché la
@@ -2099,38 +2143,24 @@ e.
 
 il ritrovamento di un trovatello;
 
-f.110 l’adozione di un figlio avvenuta all’estero.
-106
-107
-
-Vedi anche l’art. 99b.
-Introdotto dal n. I dell’O del 9 dic. 2005 (RU 2005 5679). Nuovo testo giusta il n. I
-dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-108 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-109 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-110 Introdotta dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-
-29
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
-
-2 La comunicazione è fatta all’autorità di protezione dei minori:111
+f.116 l’adozione di un figlio avvenuta all’estero.
+2 La comunicazione è fatta all’autorità di protezione dei minori:117
 
 a.
 
 del domicilio della madre al momento della nascita del figlio (cpv. 1 lett. a
 e c);
 
-b.112 del domicilio del figlio (cpv. 1 lett. b, d e f);
+b.118 del domicilio del figlio (cpv. 1 lett. b, d e f);
 c.
 
 del luogo del rinvenimento (cpv. 1 lett. e).
 
-Art. 51113
+3 L’autorità di vigilanza che riceve una domanda di riconoscimento di un matrimo-
+
+nio celebrato all’estero con un minorenne lo comunica all’autorità di protezione dei
+minori del luogo di domicilio di quest’ultimo.119
+Art. 51120
 
 All’Ufficio federale della migrazione
 
@@ -2138,6 +2168,17 @@ All’Ufficio federale della migrazione
 
 federale della migrazione i seguenti fatti di stato civile concernenti un richiedente
 l’asilo, una persona ammessa provvisoriamente o riconosciuta quale rifugiato:
+
+114
+115
+116
+117
+118
+119
+120
+
+30
+
 a.
 
 le nascite;
@@ -2154,6 +2195,23 @@ d.
 
 le morti.
 
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+Introdotta dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+211.112.2
+
+Stato civile. O
+
 2 L’ufficio
 
 dello stato civile competente per la preparazione del matrimonio o
@@ -2164,10 +2222,10 @@ All’Ufficio federale di statistica
 
 1 L’Ufficio federale di statistica riceve i dati statistici conformemente all’ordinanza
 
-del 30 giugno 1993114 sull’esecuzione di rilevazioni statistiche federali.
-2 Gli invii dei dati avvengono in maniera automatizzata e in forma elettronica.115
+del 30 giugno 1993121 sull’esecuzione di rilevazioni statistiche federali.
+2 Gli invii dei dati avvengono in maniera automatizzata e in forma elettronica.122
 
-Art. 53116
+Art. 53123
 
 Agli organi dell’AVS
 
@@ -2175,35 +2233,10 @@ Agli organi dell’AVS
 
 a.
 
-111
-112
-113
-114
-115
-116
-
-30
-
 i dati di cui all’articolo 8 lettera a numero 1, lettere c, d ed e numeri 1 e 3,
 lettere f, l, m e n numeri 1 e 2, in occasione della nascita (art. 15a cpv. 1)
 oppure del rilevamento successivo nel registro dello stato civile (art. 15a
 cpv. 2);
-
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-RS 431.012.1
-Introdotto dal n. 2 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
-vigore dal 1° gen. 2008 (RU 2007 6719).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-211.112.2
-
-Stato civile. O
 
 b.
 
@@ -2232,14 +2265,29 @@ eccezionali di trasmissione d’ufficio di estratti su richiesta delle autorità
 
 civile direttamente all’UFSC all’attenzione della rappresentanza estera, sempre che
 la convenzione internazionale non preveda un disciplinamento divergente.
+
+121
+122
+
+RS 431.012.1
+Introdotto dal n. 2 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RU 2007 6719).
+123 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+31
+
+211.112.2
 Art. 55
+
+Disposizioni di complemento e d’applicazione del Codice civile
 
 Avvisi di morte alle rappresentanze estere
 
 1 L’ufficio dello stato civile del luogo di morte notifica tutte le morti di cittadini
 
 stranieri che deve registrare alla rappresentanza dello Stato d’origine nella cui circoscrizione consolare è avvenuta la morte (art. 37 lett. a della Conv. di Vienna del
-24 apr. 1963117 sulle relazioni consolari).
+24 apr. 1963124 sulle relazioni consolari).
 2 L’avviso avviene senza indugio e contiene, nella misura in cui siano disponibili, le
 
 indicazioni seguenti:
@@ -2273,23 +2321,10 @@ notificare in virtù del diritto federale o cantonale.
 2 Le persone titolari di un diritto di patriziato o di corporazione sono designate in
 
 quanto tali nel registro, sulla base delle indicazioni fornite dai competenti uffici
-cantonali.118
-117
-118
-
-RS 0.191.02
-Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5679).
-
-31
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
-
+cantonali.125
 3 I principi concernenti il segreto d’ufficio (art. 44) si applicano anche all’autorità
 
-che riceve le comunicazioni o le notificazioni.119
+che riceve le comunicazioni o le notificazioni.126
 Art. 57
 
 Pubblicazione di fatti di stato civile
@@ -2297,7 +2332,7 @@ Pubblicazione di fatti di stato civile
 1I
 
 Cantoni possono prevedere la pubblicazione delle nascite, delle morti, delle
-celebrazioni dei matrimoni e delle registrazioni delle unioni domestiche.120
+celebrazioni dei matrimoni e delle registrazioni delle unioni domestiche.127
 
 2 La rinuncia alla pubblicazione può essere chiesta:
 
@@ -2313,7 +2348,24 @@ c.
 
 in caso di celebrazione del matrimonio dalla fidanzata o dal fidanzato;
 
-d.121 in caso di registrazione dell’unione domestica, da ciascun partner.
+d.128 in caso di registrazione dell’unione domestica, da ciascun partner.
+
+124
+125
+
+RS 0.191.02
+Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5679).
+126 Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
+127 Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
+128 Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+
+32
+
+211.112.2
+
+Stato civile. O
 
 Sezione 3: Divulgazione su richiesta
 Art. 58
@@ -2329,7 +2381,7 @@ A privati
 
 La divulgazione di dati dello stato civile a privati si effettua se è accertato un interesse diretto e degno di protezione e se non è possibile ottenere i dati presso la
 persona interessata o non si può ragionevolmente pretenderlo.
-Art. 60122
+Art. 60129
 
 Ai ricercatori
 
@@ -2340,10 +2392,6 @@ deve essere autorizzata dall’autorità di vigilanza.
 2 I dati sono divulgati tenendo conto del diritto della protezione dei dati che impone
 
 ai ricercatori in particolare di:
-
-119
-120
-
 a.
 
 anonimizzare i dati non appena lo permette lo scopo del trattamento;
@@ -2352,19 +2400,6 @@ b.
 
 comunicare i dati a terzi soltanto con il consenso dell’ufficiale dello stato
 civile;
-
-Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-121 Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-122 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-32
-
-211.112.2
-
-Stato civile. O
 
 c.
 
@@ -2385,6 +2420,8 @@ civile.
 2 La richiesta è indirizzata all’UFSC.
 3 La rappresentanza estera deve provare che:
 
+129
+
 a.
 
 nonostante i dovuti sforzi non ha potuto ottenere l’informazione desiderata
@@ -2394,6 +2431,15 @@ b.
 
 la persona legittimata rifiuta d’informare, senza motivi validi, segnatamente
 per sottrarsi a una disposizione legale svizzera o estera;
+
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+33
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
 
 c.
 
@@ -2408,7 +2454,7 @@ rispetta il principio della reciprocità.
 
 le prove richieste sono state fornite o se si tratta di un atto di morte sollecitato da
 un’autorità dello Stato d’origine del defunto e che questo Stato sia Parte contraente
-della Convenzione di Vienna del 24 aprile 1963123 sulle relazioni consolari.
+della Convenzione di Vienna del 24 aprile 1963130 sulle relazioni consolari.
 L’ufficio dello stato civile trasmette il documento direttamente all’Ufficio federale
 all’attenzione della rappresentanza estera.
 5 Non sono percepiti emolumenti.
@@ -2432,21 +2478,10 @@ all’ufficio dello stato civile che effettua la celebrazione del matrimonio, se
 due fidanzati sono domiciliati all’estero.
 
 2 Un cambiamento ulteriore di domicilio non modifica la competenza.
-
-123
-
-RS 0.191.02
-
-33
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
-
 3 Quando uno dei fidanzati è in pericolo di morte, l’ufficiale dello stato civile del
 
 luogo di soggiorno di tale fidanzato può, dietro presentazione di un attestato medico,
-espletare la procedura preparatoria e celebrare il matrimonio.124
+espletare la procedura preparatoria e celebrare il matrimonio.131
 Art. 63
 
 Inoltro della domanda
@@ -2457,62 +2492,54 @@ fidanzati inoltrano la domanda di esecuzione della procedura preparatoria
 all’ufficio dello stato civile competente.
 2 I fidanzati dimoranti all’estero possono inoltrare la domanda per il tramite della
 
-rappresentanza svizzera competente.125
-Art. 64
+rappresentanza svizzera competente.132
+Art. 64133
 
 Documenti
 
 1 Alla
 
 domanda d’esecuzione della procedura preparatoria i fidanzati allegano i
-documenti seguenti:126
-a.
+documenti seguenti:
 
-i certificati del loro attuale domicilio;
-
-b.127 i documenti concernenti la nascita, il sesso, i nomi, la filiazione, lo stato
-civile (persone che sono state sposate o che hanno vissuto in unione domestica registrata: data dello scioglimento del matrimonio o dello scioglimento
-dell’unione domestica registrata) nonché i luoghi di attinenza e la cittadinanza se i dati dei fidanzati non sono ancora stati documentati nel sistema oppure se i dati disponibili non sono corretti, completi o aggiornati;
-c.128 i documenti concernenti la nascita, il sesso, i nomi e la discendenza dei figli
-in comune se il rapporto di filiazione non è ancora stato documentato nel
-sistema oppure se i dati disponibili non sono corretti, completi o aggiornati.
-2 ...129
-2bis I fidanzati che non hanno la cittadinanza svizzera allegano inoltre un documento
-che provi la legalità del loro soggiorno in Svizzera fino al giorno in cui è prevista la
-celebrazione del matrimonio.130
-3 Se entrambi i fidanzati sono stranieri e se non sono adempiute tutte le condizioni
-
-per la celebrazione del matrimonio secondo il diritto svizzero (art. 94–96 CC), essi
-allegano inoltre la dichiarazione di riconoscimento del matrimonio rilasciata dallo
-Stato d’origine del fidanzato o della fidanzata e l’autorizzazione dell’autorità di
-vigilanza (art. 74).
-
-124
-125
-126
-127
-128
-129
 130
+131
+132
 
-34
-
+RS 0.191.02
 Introdotto dal n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
 Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
 (RU 2006 2923).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-Abrogato dal n. I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6463).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+133 Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+
+34
 
 211.112.2
 
 Stato civile. O
 
+a.
+
+i certificati del loro attuale domicilio;
+
+b.
+
+i documenti concernenti la nascita, il sesso, i nomi, la filiazione, lo stato
+civile (persone che sono state sposate o che hanno vissuto in unione domestica registrata: data dello scioglimento del matrimonio o dello scioglimento
+dell’unione domestica registrata) nonché i luoghi di attinenza e la cittadinanza se i dati dei fidanzati non sono ancora stati documentati nel sistema
+oppure se i dati disponibili non sono corretti, completi o aggiornati;
+
+c.
+
+i documenti concernenti la nascita, il sesso, i nomi e la discendenza dei figli
+in comune se il rapporto di filiazione non è ancora stato documentato nel
+sistema oppure se i dati disponibili non sono corretti, completi o aggiornati.
+
+2 I fidanzati che non hanno la cittadinanza svizzera allegano inoltre un documento
+
+che provi la legalità del loro soggiorno in Svizzera fino al giorno in cui è prevista la
+celebrazione del matrimonio.
 Art. 65
 
 Dichiarazioni
@@ -2523,22 +2550,65 @@ a.
 
 i dati nella domanda e i documenti presentati sono attuali, esatti e completi;
 
-b.
-
-...131
-
-c.132 non sono parenti in linea retta, per discendenza o per adozione, né fratelli o
+b.134 ...
+c.135 non sono parenti in linea retta, per discendenza o per adozione, né fratelli o
 sorelle germani, consanguinei o uterini;
-d.133 non hanno omesso di dichiarare un matrimonio o un’unione domestica registrata ancora esistente.
+d.136 non hanno omesso di dichiarare un matrimonio o un’unione domestica registrata ancora esistente.
 1bis L’ufficiale dello stato civile rammenta ai fidanzati che non può celebrare il
 
-matrimonio se non vi consentono con libera volontà.134
+matrimonio se non vi consentono con libera volontà.137
 2 L’ufficiale dello stato civile rende attenti i fidanzati del loro obbligo di dire la
 
-verità, li avverte delle conseguenze penali di una falsa dichiarazione e autentica le
-loro firme.
+verità e li avverte delle conseguenze penali in caso di:
+
+134
+135
+136
+137
+138
+139
+140
+
+a.
+
+matrimonio forzato (art. 181a del Codice penale138; CP);
+
+b.
+
+reati contro l’integrità sessuale (art. 187–200 CP);
+
+c.
+
+crimini o delitti contro la famiglia (art. 213–220 CP)
+
+d.
+
+falsità in atti (art. 251–257 CP):
+
+e.
+
+violazione agli articoli 115–122 della legge federale del 16 dicembre 2005139
+sugli stranieri.140
+Abrogata dal n. I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6463).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5679).
+Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+RS 311.0
+RS 142.20
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+
+35
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
+2bis L’ufficiale dello stato civile autentica le firme.141
 3 In casi motivati la dichiarazione conformemente al capoverso 1 può essere raccolta
-al di fuori dei locali ufficiali.135
+al di fuori dei locali ufficiali.142
 
 Art. 66
 
@@ -2559,57 +2629,57 @@ c.
 
 è data la capacità al matrimonio per entrambi i fidanzati (art. 94 CC);
 
-d.136 non vi sono impedimenti al matrimonio (art. 95 e 96 CC e 26 LUD: nessun
+d.143 non vi sono impedimenti al matrimonio (art. 95 e 96 CC e 26 LUD: nessun
 impedimento al matrimonio in seguito a parentela, unione domestica registrata o matrimonio ancora esistente);
-e.137 i fidanzati che non hanno la cittadinanza svizzera hanno provato la legalità
-del loro soggiorno in Svizzera (art. 98 cpv. 4 CC).
+e.144 i fidanzati che non hanno la cittadinanza svizzera hanno provato la legalità
+del loro soggiorno in Svizzera (art. 98 cpv. 4 CC);
+f.145 sussistono circostanze secondo cui la domanda manifestamente non corrisponde alla libera volontà dei fidanzati (art. 99 cpv. 1 n. 3 CC).
 3 L’ufficio dello stato civile può verificare la legalità del soggiorno nel Sistema
 
 d’informazione centrale sulla migrazione. In caso di dubbi, può incaricare di tale
-verifica l’autorità cantonale competente in materia di migrazione del luogo di domi-
-
-131
-132
-133
-134
-135
-136
-137
-
-Abrogata dal n. I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6463).
-Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5679).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-Introdotta dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-
-35
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
-
-cilio o di soggiorno di uno dei fidanzati. Questa autorità deve informare l’ufficio
-senza indugio e gratuitamente.138
-Art. 67139
+verifica l’autorità cantonale competente in materia di migrazione del luogo di domicilio o di soggiorno di uno dei fidanzati. Questa autorità deve informare l’ufficio
+senza indugio e gratuitamente.146
+Art. 67147
 
 Chiusura della procedura preparatoria
 
 1 L’ufficiale dello stato civile constata il risultato della procedura preparatoria.
-2 Se sono soddisfatti tutti i requisiti del matrimonio secondo gli articoli 94–96 CC e
+2 Se sono soddisfatti i requisiti secondo l’articolo 66 capoverso 2, l’ufficio dello
 
-se i fidanzati stranieri hanno provato la legalità del loro soggiorno in Svizzera,
-l’ufficio dello stato civile comunica per scritto ai fidanzati che il matrimonio può
-essere celebrato. Concorda con essi i dettagli della celebrazione oppure li indirizza
-all’ufficio dello stato civile che hanno scelto per il matrimonio.
-3 Se i requisiti del matrimonio non sono soddisfatti, se permangono seri dubbi o se i
+stato civile comunica per scritto ai fidanzati che il matrimonio può essere celebrato.
+Concorda con loro i dettagli della celebrazione oppure li indirizza all’ufficio dello
+stato civile che hanno scelto per il matrimonio.148
 
-fidanzati che non hanno la cittadinanza svizzera non hanno provato la legalità del
-loro soggiorno in Svizzera, l’ufficio dello stato civile rifiuta di celebrare il matrimonio.
+141
+142
+143
+144
+145
+146
+147
+148
+
+36
+
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
+Introdotta dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Introdotta dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+
+211.112.2
+
+Stato civile. O
+
+3 Se i requisiti non sono soddisfatti o se permangono seri dubbi, l’ufficio dello stato
+
+civile rifiuta di celebrare il matrimonio.149
 4 L’ufficiale dello stato civile notifica per scritto ai fidanzati il rifiuto di celebrare il
 
 matrimonio indicando i rimedi giuridici.
@@ -2617,6 +2687,9 @@ matrimonio indicando i rimedi giuridici.
 
 vato la legalità del loro soggiorno in Svizzera all’autorità cantonale competente in
 materia di migrazione del luogo di soggiorno dell’interessato.
+6 La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16
+
+capoverso 7.150
 Art. 68
 
 Termini
@@ -2630,7 +2703,7 @@ termine di dieci giorni impedisca la celebrazione del matrimonio, l’ufficiale 
 stato civile del circondario nel quale è stata eseguita la procedura preparatoria o
 scelto per la celebrazione del matrimonio può, dietro presentazione di un attestato
 medico, abbreviare il termine o celebrare immediatamente il matrimonio.
-Art. 69140
+Art. 69151
 
 Collaborazione con altre autorità
 
@@ -2641,22 +2714,6 @@ stato civile del luogo di soggiorno può essere chiamato a collaborare, segnatam
 per ricevere la dichiarazione di cui all’articolo 65 capoverso 1.
 2 I fidanzati che risiedono all’estero possono rilasciare la dichiarazione di cui
 all’articolo 65 capoverso 1 presso una rappresentanza svizzera all’estero. In casi
-
-138
-139
-
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-140 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-36
-
-211.112.2
-
-Stato civile. O
-
 eccezionali motivati, con l’autorizzazione dell’ufficio dello stato civile, la dichiarazione può essere raccolta anche da un pubblico ufficiale straniero che autentica la
 firma.
 
@@ -2668,13 +2725,26 @@ Luogo
 1 Il matrimonio è celebrato nel locale apposito del circondario dello stato civile
 
 prescelto dai fidanzati (art. 67 cpv. 2).
-2 L’ufficiale dello stato civile può celebrare il matrimonio in un altro luogo se i
+149
 
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+150 Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+151 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+37
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
+2 L’ufficiale dello stato civile può celebrare il matrimonio in un altro luogo se i
 fidanzati dimostrano che manifestamente non si può esigere da loro che si rechino
 nel locale dei matrimoni.
 3 Se la procedura preparatoria è stata espletata in un altro circondario dello stato
 
-civile, i fidanzati producono l’autorizzazione per la celebrazione del matrimonio.141
+civile, i fidanzati producono l’autorizzazione per la celebrazione del matrimonio.152
 Art. 71
 
 Forma della celebrazione
@@ -2695,6 +2765,13 @@ stato civile dichiara:
 
 zione della celebrazione è firmato dagli sposi, dai testimoni e dall’ufficiale dello
 stato civile.
+5 Se sussistono circostanze secondo cui la domanda di matrimonio manifestamente
+
+non corrisponde alla libera volontà dei fidanzati, l’ufficiale dello stato civile rifiuta
+di celebrare il matrimonio e annulla l’autorizzazione della celebrazione mediante
+una decisione scritta notificata ai fidanzati e all’ufficiale dello stato civile che ha
+svolto la procedura preparatoria. Denuncia i fatti alle autorità di perseguimento
+penale (art. 16 cpv. 7).153
 Art. 72
 
 Prescrizioni organizzative particolari
@@ -2708,15 +2785,18 @@ l’accordo di tutti i fidanzati.
 3 La celebrazione del matrimonio non può aver luogo la domenica e nei giorni festivi
 
 generali validi per la sede dell’ufficio dello stato civile.
-141
+
+152
+153
+
+38
 
 Introdotto dal n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-
-37
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
 
 211.112.2
 
-Disposizioni di complemento e d’applicazione del Codice civile
+Stato civile. O
 
 Sezione 3: Matrimoni di cittadini stranieri
 Art. 73
@@ -2726,7 +2806,7 @@ Domicilio all’estero
 1 L’autorità di vigilanza decide sulla domanda di autorizzazione alla celebrazione
 
 del matrimonio di fidanzati stranieri, entrambi non domiciliati in Svizzera (art. 43
-cpv. 2 LDIP142).
+cpv. 2 LDIP154).
 2 La domanda deve essere presentata all’ufficio dello stato civile che celebra il
 
 matrimonio. Occorre allegare:
@@ -2735,25 +2815,13 @@ a.
 la dichiarazione di riconoscimento del matrimonio dello Stato di domicilio o
 di origine di entrambi i fidanzati (art. 43 cpv. 2 LDIP);
 
-b.
-
-i documenti di cui all’articolo 64, esclusa l’autorizzazione secondo l’articolo 74.
-
+b.155 i documenti di cui all’articolo 64.
 3 Simultaneamente con la decisione sulla domanda di autorizzazione l’autorità di
 
-vigilanza decide su un’eventuale autorizzazione per la celebrazione del matrimonio
-conformemente al diritto nazionale di uno dei fidanzati (art. 74) e sull’esecuzione
-nella forma scritta della procedura preparatoria del matrimonio (art. 69).
-Art. 74
-
-Condizioni a norma del diritto estero
-
-Quando i presupposti secondo il diritto svizzero (art. 94–96 CC) per la celebrazione
-del matrimonio fra cittadini stranieri non sono adempiuti, l’autorità di vigilanza
-autorizza la celebrazione se conforme ai presupposti del diritto nazionale di uno dei
-fidanzati (art. 44 cpv. 2 LDIP143) e se il matrimonio è compatibile con l’ordine
-pubblico svizzero.
-Art. 74a144
+vigilanza decide sull’esecuzione nella forma scritta della procedura preparatoria del
+matrimonio (art. 69).156
+Art. 74157
+Art. 74a158
 
 Elusione del diritto degli stranieri
 
@@ -2774,20 +2842,6 @@ richieste.
 5 L’audizione dei fidanzati e le informazioni fornite oralmente, di presenza o al
 
 telefono, sono messe a verbale.
-142
-143
-144
-
-38
-
-RS 291
-RS 291
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5625).
-
-211.112.2
-
-Stato civile. O
-
 6 L’ufficiale dello stato civile comunica per scritto il rifiuto di eseguire la procedura
 
 preparatoria al matrimonio o di celebrare il matrimonio a:
@@ -2795,20 +2849,40 @@ a.
 
 i fidanzati, con l’indicazione dei rimedi giuridici;
 
+154
+155
+
+RS 291
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+156 Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+157 Abrogato dal n. I dell’O del 27 mar. 2013, con effetto dal 1° lug. 2013 (RU 2013 1045).
+158 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5625).
+
+39
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
 b.
 
 l’autorità di vigilanza del Cantone d’origine se uno dei fidanzati ha la cittadinanza svizzera;
 
 c.
 
-l’autorità di vigilanza dei Cantoni di domicilio dei fidanzati.145
+l’autorità di vigilanza dei Cantoni di domicilio dei fidanzati.159
 
 7 L’ufficio dello stato civile comunica all’autorità cantonale competente in materia
 
 di migrazione del luogo di soggiorno dell’interessato i fatti indicanti che il matrimonio è previsto o è stato contratto al fine di eludere le disposizioni in materia di
-ammissione e soggiorno di stranieri (art. 82 cpv. 2 e 3 OASA146). Comunica inoltre
+ammissione e soggiorno di stranieri (art. 82 cpv. 2 e 3 OASA160). Comunica inoltre
 il risultato di eventuali accertamenti, la sua decisione e, se del caso, il ritiro della
-domanda. 147
+domanda. 161
+8 La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16
+
+capoverso 7.162
 
 Sezione 4: Certificato di capacità al matrimonio
 Art. 75
@@ -2817,17 +2891,26 @@ Art. 75
 del suo matrimonio all’estero, questo è rilasciato su domanda di entrambi i fidanzati.
 2 La competenza e la procedura sono rette per analogia dalle disposizioni sulla
 
-procedura preparatoria del matrimonio in Svizzera (art. 62–67 e 69). Se non vi è
-domicilio in Svizzera, è competente l’ufficio dello stato civile del luogo di attinenza
-della fidanzata o del fidanzato.
+procedura preparatoria del matrimonio in Svizzera (art. 62–67, 69 e 74a). Se non vi
+è domicilio in Svizzera, è competente l’ufficio dello stato civile del luogo di attinenza della fidanzata o del fidanzato.163
 
-Capitolo 7a:148 Unione domestica registrata
+Capitolo 7a:164 Unione domestica registrata
 Sezione 1: Procedura preliminare
 Art. 75a
 
 Competenza
 
 1 L’esecuzione della procedura preliminare spetta:
+
+159
+160
+161
+162
+163
+164
+165
+
+40
 
 a.
 
@@ -2837,28 +2920,23 @@ partner;
 b.
 
 all’ufficio dello stato civile che dovrebbe registrare l’unione domestica, se i
-due partner sono domiciliati all’estero e almeno uno dei due è cittadino svizzero (art. 43 e 65a LDIP149).
-
-2 Un successivo cambiamento di domicilio non modifica la competenza.
-145
-146
-147
-148
-149
+due partner sono domiciliati all’estero e almeno uno dei due è cittadino svizzero (art. 43 e 65a LDIP165).
 
 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
 (RU 2010 3061).
 RS 142.201
 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
 Introdotto dal n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
 RS 291
 
-39
-
 211.112.2
 
-Disposizioni di complemento e d’applicazione del Codice civile
+Stato civile. O
 
+2 Un successivo cambiamento di domicilio non modifica la competenza.
 3 Quando uno dei partner è in pericolo di morte, l’ufficiale dello stato civile del
 
 luogo di soggiorno di tale persona può, dietro presentazione di un attestato medico,
@@ -2891,11 +2969,11 @@ dell’unione domestica registrata) nonché luoghi di attinenza e cittadinanza s
 i dati dei partner non sono ancora stati documentati nel sistema oppure se i
 dati disponibili non sono corretti, completi o aggiornati.
 
-2 ...150
+2 ...166
 3 I partner che non hanno la cittadinanza svizzera allegano inoltre un documento che
 
 provi la legalità del loro soggiorno in Svizzera fino al giorno in cui è prevista la
-costituzione dell’unione domestica registrata.151
+costituzione dell’unione domestica registrata.167
 Art. 75d
 
 Dichiarazioni
@@ -2907,10 +2985,7 @@ a.
 i dati nella domanda e i documenti presentati sono corretti, completi e
 aggiornati;
 
-b.
-
-...152
-
+b.168 ...
 c.
 
 non sono parenti in linea retta, per discendenza o per adozione, né fratelli o
@@ -2922,30 +2997,50 @@ non hanno omesso di dichiarare un’unione domestica registrata o un matrimonio 
 
 1bis L’ufficiale dello stato civile rammenta ai partner che non può registrare l’unione
 
-domestica se non vi consentono con libera volontà.153
-
-150
-151
-152
-153
-
-40
+domestica se non vi consentono con libera volontà.169
+166
+167
+168
+169
 
 Abrogato dal n. I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6463).
 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 Abrogata dal n. I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6463).
 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 
+41
+
 211.112.2
 
-Stato civile. O
+Disposizioni di complemento e d’applicazione del Codice civile
 
-2 L’ufficiale dello stato civile rende attenti i partner del loro obbligo di dire la verità,
+2 L’ufficiale dello stato civile rende attenti i partner del loro obbligo di dire la verità
 
-li avverte delle conseguenze penali di una falsa dichiarazione e autentica le loro
-firme.
+e li avverte delle conseguenze penali in caso di:
+a.
+
+unione domestica forzata (art. 181a CP170);
+
+b.
+
+reati contro l’integrità sessuale (art. 187–200 CP);
+
+c.
+
+crimini o delitti contro la famiglia (art. 213–220 CP);
+
+d.
+
+falsità in atti (art. 251–257 CP);
+
+e.
+
+violazione agli articoli 115–122 della legge federale del 16 dicembre 2005171
+sugli stranieri.172
+
+2bis L’ufficiale dello stato civile autentica le firme.173
 3 In casi motivati la dichiarazione conformemente al capoverso 1 può essere raccolta
-al di fuori dei locali ufficiali.154
+al di fuori dei locali ufficiali.174
 
 Art. 75e
 
@@ -2962,61 +3057,74 @@ b.
 
 esistono i documenti e le dichiarazioni necessari;
 
-c.155 sono soddisfatte le condizioni per la registrazione e se non sussistono impedimenti alla registrazione (art. 3, 4 e 26 LUD);
-d.156 i partner che non hanno la cittadinanza svizzera hanno provato la legalità del
-loro soggiorno in Svizzera (art. 5 cpv. 4 LUD).
+c.175 sono soddisfatte le condizioni per la registrazione e se non sussistono impedimenti alla registrazione (art. 3, 4 e 26 LUD);
+d.176 i partner che non hanno la cittadinanza svizzera hanno provato la legalità del
+loro soggiorno in Svizzera (art. 5 cpv. 4 LUD);
+e.177 sussistono circostanze secondo cui la domanda manifestamente non corrisponde alla libera volontà dei partner (art. 6 cpv. 1 LUD).
 3 L’ufficio dello stato civile può verificare nel Sistema d’informazione centrale sulla
 
 migrazione la legalità del soggiorno. In caso di dubbi, può incaricare di tale verifica
 l’autorità cantonale competente in materia di migrazione del luogo di domicilio o di
 soggiorno di uno dei due partner. Questa autorità deve informare l’ufficio senza
-indugio e gratuitamente.157
-Art. 75f158
+indugio e gratuitamente.178
+
+170
+171
+172
+173
+174
+175
+176
+177
+178
+
+42
+
+RS 311.0
+RS 142.20
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+Introdotta dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Introdotta dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+
+211.112.2
+
+Stato civile. O
+
+Art. 75f179
 
 Chiusura della procedura preliminare
 
 1 L’ufficiale dello stato civile constata il risultato della procedura preliminare.
-2 Se sono soddisfatti tutti i requisiti e se i partner che non hanno la cittadinanza
+2 Se sono soddisfatti i requisiti secondo l’articolo 75e capoverso 2, l’ufficio dello
 
-svizzera hanno provato la legalità del loro soggiorno in Svizzera, l’ufficio dello stato
-civile comunica per scritto ai partner che l’unione domestica può essere registrata.
-Concorda con essi i dettagli della registrazione oppure li indirizza all’ufficio dello
-stato civile che hanno scelto per la registrazione.
-3 Se i requisiti non sono soddisfatti, se permangono seri dubbi o se i partner che non
+stato civile comunica per scritto ai partner che l’unione domestica può essere registrata. Concorda con loro i dettagli della registrazione oppure li indirizza all’ufficio
+dello stato civile che hanno scelto per la registrazione.180
+3 Se i requisiti non sono soddisfatti o se permangono seri dubbi, l’ufficio dello stato
 
-hanno la cittadinanza svizzera non hanno provato la legalità del loro soggiorno in
-Svizzera, l’ufficio dello stato civile rifiuta di registrare l’unione domestica.
+civile rifiuta di registrare l’unione domestica.181
 4 L’ufficiale dello stato civile notifica per scritto ai partner il rifiuto di registrare
+
 l’unione domestica indicando i rimedi giuridici.
-
-154
-155
-
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-156 Introdotta dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-157 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-158 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-41
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
-
 5 L’ufficio dello stato civile comunica l’identità dei partner che non hanno provato la
 
 legalità del loro soggiorno in Svizzera all’autorità cantonale competente in materia
 di migrazione del luogo di soggiorno dell’interessato.
+6 La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16
+
+capoverso 7.182
 Art. 75g
 
 Momento della registrazione
 
 L’unione domestica può essere registrata subito o al più tardi tre mesi dopo la
 comunicazione della decisione relativa al risultato positivo della procedura preliminare.
-Art. 75h159
+Art. 75h183
 
 Collaborazione con altre autorità
 
@@ -3030,8 +3138,30 @@ la dichiarazione di cui all’articolo 75d capoverso 1.
 colo 75d capoverso 1 presso una rappresentanza svizzera all’estero. In casi eccezionali motivati, con l’autorizzazione dell’ufficio dello stato civile, la dichiarazione può
 essere raccolta anche da un pubblico ufficiale straniero che autentica la firma.
 
-Sezione 2: Costituzione dell’unione domestica registrata160
-Art. 75i161
+179
+180
+181
+182
+183
+
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1045).
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+43
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
+Sezione 2: Costituzione dell’unione domestica registrata184
+Art. 75i185
 
 Luogo
 
@@ -3047,40 +3177,23 @@ ufficiale, se essi dimostrano che non è manifestamente esigibile che vi si rech
 civile, i partner producono l’autorizzazione di costituire l’unione domestica.
 Art. 75k
 
-Forma della costituzione162
+Forma della costituzione186
 
 1 La dichiarazione della volontà dei partner di costituire l’unione domestica regi-
 
-strata è ricevuta in pubblico.163
-159
-160
-161
-162
-163
-
-42
-
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-211.112.2
-
-Stato civile. O
-
+strata è ricevuta in pubblico.187
 2 L’ufficiale dello stato civile riceve la dichiarazione concordante con cui i partner
-esprimono la volontà di costituire un’unione domestica registrata, fa loro firmare il
-certificato d’unione e in seguito lo documenta.164
-3 Le firme vanno autenticate.
 
-Art. 75l165
+esprimono la volontà di costituire un’unione domestica registrata, fa loro firmare il
+certificato d’unione e in seguito lo documenta.188
+3 Le firme vanno autenticate.
+4 Se sussistono circostanze secondo cui la domanda di registrazione manifestamente
+
+non corrisponde alla libera volontà dei partner, l’ufficiale dello stato civile rifiuta la
+registrazione e annulla l’autorizzazione della registrazione mediante una decisione
+scritta notificata ai partner e all’ufficiale dello stato civile che ha svolto la procedura
+preliminare. Denuncia i fatti alle autorità di perseguimento penale (art. 16 cpv. 7).189
+Art. 75l190
 
 Disposizioni organizzative particolari
 
@@ -3092,7 +3205,35 @@ registrata sono allontanate dal locale.
 
 festivi generali osservati nel luogo in cui ha sede l’ufficio dello stato civile.
 
-Sezione 3:166 Unione domestica registrata di cittadini stranieri
+184
+185
+186
+187
+188
+189
+190
+
+44
+
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+Stato civile. O
+
+211.112.2
+
+Sezione 3:191 Unione domestica registrata di cittadini stranieri
 Art. 75m
 1 L’ufficiale dello stato civile competente per l’esecuzione della procedura prelimi-
 
@@ -3122,29 +3263,35 @@ b.
 
 l’autorità di vigilanza del Cantone d’origine se uno dei partner ha la cittadinanza svizzera;
 
-164
-
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-165 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-166 Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5625).
-
-43
-
-211.112.2
 c.
 
-Disposizioni di complemento e d’applicazione del Codice civile
-
-l’autorità di vigilanza dei Cantoni di domicilio dei partner.167
+l’autorità di vigilanza dei Cantoni di domicilio dei partner.192
 
 7 L’ufficio dello stato civile comunica all’autorità cantonale competente in materia
 
 di migrazione del luogo di soggiorno dell’interessato i fatti indicanti che l’unione
 domestica registrata è prevista o è stata contratta al fine di eludere le disposizioni in
-materia di ammissione e soggiorno di stranieri (art. 82 cpv. 2 e 3 OASA168). Comunica inoltre il risultato di eventuali accertamenti, la sua decisione e, se del caso, il
-ritiro della domanda.169
+materia di ammissione e soggiorno di stranieri (art. 82 cpv. 2 e 3 OASA193). Comunica inoltre il risultato di eventuali accertamenti, la sua decisione e, se del caso, il
+ritiro della domanda.194
+8 La denuncia dei reati constatati e le misure di protezione sono rette dall’articolo 16
+
+capoverso 7.195
+
+191
+192
+
+Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5625).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+193 RS 142.201
+194 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+195 Introdotto dal n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013 (RU 2013 1045).
+
+45
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
 
 Capitolo 8: Banca dati centrale Infostar
 Art. 76
@@ -3153,11 +3300,11 @@ Organi responsabili
 
 1 L’Ufficio federale di giustizia gestisce presso il Centro del servizio informatico
 
-(fornitore di prestazioni) del DFGP170 la banca dati centrale Infostar.
+(fornitore di prestazioni) del DFGP196 la banca dati centrale Infostar.
 2 Gli compete la responsabilità della banca dati centrale e l’esame delle domande
 
 d’accesso on line di autorità esterne allo stato civile. Prende in particolare misure
-necessarie a garantire la protezione e la sicurezza dei dati.171
+necessarie a garantire la protezione e la sicurezza dei dati.197
 3 Ai servizi che usano Infostar compete la responsabilità nel loro campo per siffatte
 
 misure.
@@ -3184,27 +3331,8 @@ di vigilanza sullo stato civile.
 3 Le competono in particolare i seguenti compiti:
 
 a.
-167
-168
-169
-170
-171
-
-44
 
 approvare le applicazioni previste per l’esercizio;
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-RS 142.201
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-Nuova espr. giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-
-211.112.2
-
-Stato civile. O
 
 b.
 
@@ -3229,6 +3357,19 @@ convalidare l’ulteriore sviluppo di unità della banca dati centrale.
 
 4 L’UFSC collabora strettamente con gli organi competenti della Conferenza.
 
+196
+
+Nuova espr. giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061). Di detta mod. é tenuto conto in tutto il presente testo.
+197 Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
+
+46
+
+211.112.2
+
+Stato civile. O
+
 Art. 79
 
 Diritti d’accesso
@@ -3239,11 +3380,11 @@ dono dai loro diritti e obblighi disciplinati nella presente ordinanza.
 2 Essi sono illustrati nella tabella in allegato.
 3 Essi sono accordati, modificati e soppressi esclusivamente su richiesta dell’UFSC.
 
-Art. 80172
+Art. 80198
 
 Set di caratteri
 
-I dati sono registrati con il set di caratteri ISO 8859-15173.
+I dati sono registrati con il set di caratteri ISO 8859-15199.
 
 Capitolo 9: Protezione e sicurezza dei dati
 Art. 81
@@ -3255,7 +3396,7 @@ Diritto d’informazione
 d’attinenza se sono tenuti dati che la concernono.
 2 L’informazione è rilasciata sotto forma di estratto del registro o di certificato. Le
 
-spese sono rette dall’ordinanza del 27 ottobre 1999174 sugli emolumenti in materia di
+spese sono rette dall’ordinanza del 27 ottobre 1999200 sugli emolumenti in materia di
 stato civile.
 Art. 82
 
@@ -3268,21 +3409,6 @@ furto.
 2 Gli uffici dello stato civile, le autorità di vigilanza e l’UFSC adottano nel loro
 
 settore le misure organizzative e tecniche necessarie alla garanzia dei dati dello stato
-
-172
-
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-173 La norma è ottenibile presso l’Associazione svizzera di normalizzazione, Bürglistrasse 29, 8400 Winterthur (www.snv.ch). Può inoltre essere consultata sul sito Internet
-dell’Organizzazione internazionale per la normalizzazione (www.iso.org).
-174 RS 172.042.110
-
-45
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
-
 civile e alla salvaguardia della documentazione dei dati dello stato civile in caso di
 un guasto al sistema.
 3 L’UFSC emana, in base alle prescrizioni in materia di sicurezza informatica del
@@ -3297,11 +3423,25 @@ Vigilanza
 
 della sicurezza dei dati compete alle autorità di vigilanza e all’UFSC nell’ambito
 della loro attività di vigilanza e ispezione (art. 84 e 85). Essi provvedono affinché le
+198
+
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+199 La norma è ottenibile presso l’Associazione svizzera di normalizzazione, Bürglistrasse 29, 8400 Winterthur (www.snv.ch). Può inoltre essere consultata sul sito Internet
+dell’Organizzazione internazionale per la normalizzazione (www.iso.org).
+200 RS 172.042.110
+
+47
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
 lacune nella protezione e nella sicurezza dei dati siano eliminate il più rapidamente
 possibile.
 2 L’UFSC consulta l’Incaricato federale della protezione dei dati e della trasparen-
 
-za175 nonché l’Organo strategia informatica della Confederazione.
+za201 nonché l’Organo strategia informatica della Confederazione.
 
 Capitolo 10: Vigilanza
 Art. 84
@@ -3318,7 +3458,7 @@ necessari d’intesa con l’UFSC.
 
 3 L’UFSC è autorizzato a sbrigare autonomamente le seguenti pratiche:
 
-a.176 emanazione d’istruzioni concernenti la documentazione dello stato civile, la
+a.202 emanazione d’istruzioni concernenti la documentazione dello stato civile, la
 preparazione e la celebrazione del matrimonio, la preparazione e la registrazione dell’unione domestica nonché la salvaguardia dei registri e dei documenti giustificativi;
 b.
 
@@ -3332,20 +3472,6 @@ scambio e ottenimento degli atti di stato civile.
 4 Ai fini dello scambio e dell’ottenimento degli atti di stato civile, esso è autorizzato
 
 a corrispondere direttamente con le rappresentanze svizzere all’estero.
-
-175
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-176 Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-
-46
-
-211.112.2
-
-Stato civile. O
-
 Art. 85
 
 Ispezioni e rapporti
@@ -3353,7 +3479,9 @@ Ispezioni e rapporti
 1 Le autorità di vigilanza fanno ispezionare almeno ogni due anni gli uffici dello
 
 stato civile. Se un ufficio dello stato civile non garantisce un’esecuzione tecnicamente corretta dei compiti, esse provvedono alle ispezioni ogni qualvolta sia necessario al fine di eliminare immediatamente le lacune.
-2 Le autorità di vigilanza fanno rapporto ogni anno al DFGP su:177
+2 Le autorità di vigilanza fanno rapporto ogni anno al DFGP su:203
+
+201
 
 a.
 
@@ -3367,6 +3495,19 @@ c.
 
 la gestione degli uffici dello stato civile, in particolare i risultati delle ispezioni e le misure adottate;
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+202 Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
+203 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+
+48
+
+211.112.2
+
+Stato civile. O
+
 d.
 
 la giurisprudenza di base in materia di stato civile;
@@ -3375,7 +3516,7 @@ e.
 
 l’adempimento di compiti, per i quali esiste un obbligo particolare di rapporto, come il rispetto della protezione dei dati, la garanzia della sicurezza dei
 dati nonché i provvedimenti volti all’integrazione dei disabili (art. 18 della
-LF del 13 dic. 2002178 sui disabili);
+LF del 13 dic. 2002204 sui disabili);
 
 f.
 
@@ -3408,19 +3549,7 @@ funzioni o che non adempiono più le condizioni per l’eleggibilità previste
 dall’articolo 4 capoverso 3; se è il caso ne esclude la rielezione.
 2 La procedura e i rimedi giuridici sono retti dagli articoli 89 e 90.
 
-177
-
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-178 RS 151.3
-
-47
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
-
-Art. 88179
+Art. 88205
 
 Capitolo 11: Procedura e rimedi giuridici
 Art. 89
@@ -3433,7 +3562,24 @@ dura davanti agli uffici dello stato civile e alle autorità cantonali di vigila
 dal diritto cantonale.
 2 La procedura davanti alle autorità federali è retta dalle disposizioni generali con-
 
-cernenti l’organizzazione giudiziaria.180
+cernenti l’organizzazione giudiziaria.206
+204
+205
+
+RS 151.3
+Abrogato dal n. II 1 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
+di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
+effetto dal 1° gen. 2008 (RU 2007 4525).
+206 Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+
+49
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
 3 I collaboratori degli uffici dello stato civile e i loro ausiliari, in particolare i media-
 
 tori linguistici che partecipano a operazioni delle autorità dello stato civile o traducono documenti da presentare (art. 3 cpv. 2–6), o i medici che rilasciano un certificato di morte o attestante il parto di un infante nato morto (art. 35 cpv. 5), devono
@@ -3442,7 +3588,7 @@ a.
 
 li concernono personalmente;
 
-b.181 concernono il loro coniuge, il loro partner registrato o una persona con cui
+b.207 concernono il loro coniuge, il loro partner registrato o una persona con cui
 convivono di fatto;
 c.
 
@@ -3457,7 +3603,7 @@ mandato legale o privato;
 e.
 
 se, per altri motivi, non possono fornire tutte le garanzie di indipendenza e
-imparzialità, segnatamente a causa di rapporti di stretta amicizia o di personale inimicizia.182
+imparzialità, segnatamente a causa di rapporti di stretta amicizia o di personale inimicizia.208
 
 Art. 90
 
@@ -3466,77 +3612,66 @@ Rimedi giuridici
 1 Contro le decisioni degli ufficiali dello stato civile è ammesso il ricorso all’autorità
 
 di vigilanza.
-
-179
-
-Abrogato dal n. II 1 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
-di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
-effetto dal 1° gen. 2008 (RU 2007 4525).
-180 Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-181 Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2923).
-182 Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5679).
-
-48
-
-211.112.2
-
-Stato civile. O
-
 2 Contro le decisioni e le decisioni su ricorso dell’autorità di vigilanza è ammesso il
 
-ricorso alle autorità cantonali competenti.183
+ricorso alle autorità cantonali competenti.209
 3 Il ricorso contro le decisioni e le decisioni su ricorso delle autorità federali o delle
 
 ultime istanze cantonali è retto dalle disposizioni generali dell’organizzazione giudiziaria.
 4 L’Ufficio federale di giustizia può presentare ricorso contro le decisioni in materia
 
 di stato civile alle autorità di ricorso cantonali e contro le decisioni cantonali di
-ultima istanza al Tribunale federale.184
+ultima istanza al Tribunale federale.210
 5 Le decisioni su ricorso cantonali devono essere notificate all’UFSC all’indirizzo
 
-dell’Ufficio federale di giustizia. Su richiesta di queste autorità devono essere notificate anche decisioni di prima istanza.185
+dell’Ufficio federale di giustizia. Su richiesta di queste autorità devono essere notificate anche decisioni di prima istanza.211
+
+207
+208
+209
+
+210
+
+211
+
+50
+
+Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5679).
+Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+
+211.112.2
+
+Stato civile. O
 
 Capitolo 12: Disposizione penale
 Art. 91
 1 È punito con la multa fino a 500 franchi chiunque viola intenzionalmente o per
 negligenza gli obblighi di notificazione previsti negli articoli 34–39.
+
 2 Gli uffici dello stato civile sono tenuti a denunciare le violazioni all’autorità di
 
 vigilanza.
 3 I Cantoni designano le autorità competenti a giudicare le violazioni.
 
 Capitolo 13: Disposizioni finali
-Art. 92186
+Art. 92212
 
 Uso dei mezzi informatici attuali
 
 Dopo l’introduzione del sistema di documentazione Infostar, non devono più essere
 compiute documentazioni con altri mezzi informatici. L’UFSC disciplina la transizione.
-
-183
-
-Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-184 Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-185 Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-186 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-49
-
-211.112.2
-Art. 92a187
-
-Disposizioni di complemento e d’applicazione del Codice civile
+Art. 92a213
 
 Accesso ai registri dello stato civile cartacei
 
@@ -3568,13 +3703,26 @@ leggibili su microfilm.
 
 secondo l’articolo 93 capoverso 1 e le modifiche secondo l’articolo 98 vanno
 aggiornate soltanto nella versione elettronica dei registri.
-Art. 92b188
+Art. 92b214
 
 Divulgazione dei dati tratti dai registri dello stato civile cartacei
 
 1 I dati dello stato civile tratti dai registri dello stato civile cartacei e i documenti
 
 giustificativi sono divulgati nella forma prevista nell’articolo 47.
+212
+
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+213 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+214 Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+
+51
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
+
 2 Prima della firma i documenti dello stato civile allestiti in base ai dati registrati su
 
 un supporto elettronico vanno verificati per accertarne la conformità con i dati
@@ -3586,7 +3734,7 @@ introdotto nel registro delle nascite in occasione dell’adozione.
 
 documenti giustificativi, se la divulgazione non è manifestamente esigibile in
 un’altra forma.
-Art. 92c189
+Art. 92c215
 
 Salvaguardia dei registri cartacei
 
@@ -3601,27 +3749,13 @@ accedere ai dati, modificarli o distruggerli senza autorizzazione, né trafugarl
 3 La salvaguardia dei documenti giustificativi relativi ai registri dello stato civile
 
 cartacei è retta dall’articolo 32 capoverso 2.
-187
-188
-189
-
-50
-
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-
-211.112.2
-
-Stato civile. O
-
 Art. 93
 
 Rilevamento retroattivo dei dati dello stato civile
 
 1 I dati dello stato civile tratti dai registri dello stato civile cartacei sono trasferiti
 
-nella banca dati centrale «Infostar» nei seguenti casi:190
+nella banca dati centrale «Infostar» nei seguenti casi:216
 a.
 
 in caso di eventi, dichiarazioni e decisioni attuali concernenti lo stato civile;
@@ -3636,18 +3770,32 @@ c.
 
 su disposizione dell’autorità di vigilanza;
 
-d.191 in caso di domanda d’iscrizione della costituzione di un mandato precauzionale.
+d.217 in caso di domanda d’iscrizione della costituzione di un mandato precauzionale.
 2 L’UFSC emana le istruzioni necessarie.
 
-Art. 94192
+215
+216
+
+Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6463).
+217 Introdotta dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+
+52
+
+211.112.2
+
+Stato civile. O
+
+Art. 94218
 Art. 95
 
-Attestato professionale federale193
+Attestato professionale federale219
 
 1 Gli ufficiali dello stato civile nominati o eletti prima dell’entrata in vigore della
 
 presente ordinanza devono conseguire l’attestato professionale (art. 4 cpv. 3 lett. c)
-soltanto se hanno assunto il loro incarico dopo il 30 giugno 2001.194
+soltanto se hanno assunto il loro incarico dopo il 30 giugno 2001.220
 2 Il termine per conseguire l’attestato è di tre anni a partire dall’entrata in vigore
 
 della presente ordinanza.
@@ -3675,29 +3823,8 @@ la formazione e il perfezionamento sono garantiti.
 2 L’autorità di vigilanza fa rapporto al DFGP in merito alle persone nominate nel
 
 quadro del suo pertinente obbligo (art. 85 cpv. 2).
-190
-191
-192
-193
-194
-
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6463).
-Introdotta dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-51
-
-211.112.2
-
-Disposizioni di complemento e d’applicazione del Codice civile
-
-Art. 97195
-Art. 98196
+Art. 97221
+Art. 98222
 
 Annotazioni a margine e radiazioni
 
@@ -3722,6 +3849,24 @@ il matrimonio successivo dei genitori;
 e.
 
 l’annullamento del rapporto di filiazione con il marito della madre;
+
+218
+219
+
+Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+220 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+221 Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+222 Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 3061).
+
+53
+
+211.112.2
+
+Disposizioni di complemento e d’applicazione del Codice civile
 
 f.
 
@@ -3782,20 +3927,6 @@ l’annullamento nel registro dello stato civile.
 5 Le radiazioni effettuate in conformità del capoverso 4 devono essere motivate; i
 
 fogli così invalidati sono radiati.
-
-195
-196
-
-52
-
-Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-
-211.112.2
-
-Stato civile. O
-
 6 L’ufficio dello stato civile competente per la documentazione comunica i fatti di
 
 stato civile menzionati nei capoversi 1–4 all’ufficio dello stato civile competente per
@@ -3806,21 +3937,34 @@ Abrogazione e modifica del diritto vigente
 
 1 I seguenti atti sono abrogati:
 
+223
+224
+
+54
+
 1.
 
-ordinanza del 22 dicembre 1980197 concernente l’atto d’origine;
+ordinanza del 22 dicembre 1980223 concernente l’atto d’origine;
 
 2.
 
-ordinanza del 1° giugno 1953198 sullo stato civile eccettuati gli articoli 130–
+ordinanza del 1° giugno 1953224 sullo stato civile eccettuati gli articoli 130–
 132 (art. 100 cpv. 3). Gli articoli 130–132 dell’ordinanza del 1° giugno 1953
 sullo stato civile sono abrogati con la messa in vigore degli articoli 22 e 43
 capoversi 1–3 della nuova ordinanza del 28 aprile 2004 sullo stato civile da
 parte del DFGP (art. 100 cpv. 3).
 
-2 ...199
+[RU 1981 34, 2000 2028]
+[RU 1953 645, 1977 265, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
+1999 3028 3480 art. 17 n. 3, 2001 3068, 2004 2915 art. 99 cpv. 1 n. 2. RU 2005 1823]
 
-Art. 99a200
+211.112.2
+
+Stato civile. O
+
+2 ...225
+
+Art. 99a226
 
 Disposizioni transitorie concernenti la modifica
 del 21 novembre 2007
@@ -3833,39 +3977,15 @@ capoverso 1 o 2 è annunciata all’UCC.
 3 La procedura concernente l’attribuzione, la verifica e la divulgazione del numero
 
 d’assicurato AVS è retta dagli articoli 133bis e 134quater dell’ordinanza del 31 ottobre
-1947201 sull’assicurazione per la vecchiaia e per i superstiti.
-Art. 99b202
+1947227 sull’assicurazione per la vecchiaia e per i superstiti.
+Art. 99b228
 
 Disposizione transitoria relativa alla modifica del 7 novembre 2012
 
 Se l’amministrazione comunale del luogo di domicilio o di soggiorno della persona
 interessata non soddisfa le condizioni per l’invio dei dati secondo l’articolo 49
 capoverso 3, i dati sono comunicati in forma cartacea fino al 31 dicembre 2014.
-
-197
-198
-199
-200
-
-201
-202
-
-[RU 1981 34, 2000 2028]
-[RU 1953 645, 1977 265, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
-1999 3028 3480 art. 17 n. 3, 2001 3068, 2004 2915 art. 99 cpv. 1 n. 2. RU 2005 1823]
-Le modifiche possono essere consultate alla RU 2004 2915.
-Introdotto dal n. 2 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri
-(RU 2007 6719). Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal
-1° gen. 2011 (RU 2010 3061).
-RS 831.101
-Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-
-53
-
-211.112.2
 Art. 100
-
-Disposizioni di complemento e d’applicazione del Codice civile
 
 Entrata in vigore
 
@@ -3873,20 +3993,27 @@ Entrata in vigore
 2 L’articolo 9 capoverso 2 entra in vigore il 1° gennaio 2005.
 3 Il DFGP stabilisce la data dell’entrata in vigore degli articoli 22 e 43 capoversi 1–
 
-3.203
+3.229
 
-203
+225
+226
 
-54
-
-Gli art. 22 et 43 cpv. 1 a 3 sono entrati in vigore il 1° lug. 2005 (O del DFGP
+Le modifiche possono essere consultate alla RU 2004 2915.
+Introdotto dal n. 2 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri
+(RU 2007 6719). Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal
+1° gen. 2011 (RU 2010 3061).
+227 RS 831.101
+228 Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+229 Gli art. 22 et 43 cpv. 1 a 3 sono entrati in vigore il 1° lug. 2005 (O del DFGP
 dell’11 apr. 2005 – RU 2005 1823).
+
+55
 
 211.112.2
 
-Stato civile. O
+Disposizioni di complemento e d’applicazione del Codice civile
 
-Allegato204
+Allegato230
 (art. 79)
 
 Diritti d’accesso
@@ -3929,16 +4056,16 @@ Tipo di iscrizione
 D
 Stato dell’iscrizione
 D
-Elenchi (Comuni, circondari dello stato civile, R205
+Elenchi (Comuni, circondari dello stato civile, R231
 Stati, indirizzi)
 
 RE
 RE
-R206
+R232
 
 R
 R
-R207
+R233
 
 R
 R
@@ -4032,19 +4159,19 @@ R
 R
 R
 
-204
+230
 
 Nuovo testo giusta il n. II dell’O del 28 giu. 2006 (RU 2006 2923). Aggiornato dal n. II
 dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-205 D per gli indirizzi documentati dagli SC
-206 D per gli indirizzi documentati dagli SC
-207 D per gli indirizzi documentati dalle AV
+231 D per gli indirizzi documentati dagli SC
+232 D per gli indirizzi documentati dagli SC
+233 D per gli indirizzi documentati dalle AV
 
-55
+56
 
 211.112.2
 
-Disposizioni di complemento e d’applicazione del Codice civile
+Stato civile. O
 
 Nomi dei campi dei dati
 
@@ -4315,4 +4442,10 @@ R
 15.2
 15.3
 
-56
+57
+
+211.112.2
+
+58
+
+Disposizioni di complemento e d’applicazione del Codice civile
