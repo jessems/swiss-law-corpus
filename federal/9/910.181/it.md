@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20130301-it-pdf-a.pdf"
+version: "2013-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20130701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° marzo 2013)
+del 22 settembre 1997 (Stato 1° luglio 2013)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 13 capoverso 3bis, 15 capoverso 2,
@@ -1654,12 +1654,14 @@ Ammesso
 E 153
 
 57
+
 58
 
 Metabisolfito di potassio
 
-Nuovo testo giusta il n. III cpv. 2 dell’O del DEFR del 31 ott. 2012, in vigore dal
-1° gen. 2013 (RU 2012 6357).
+Nuovo testo giusta il n. III cpv. 2 dell’O del DEFR del 31 ott. 2012 (RU 2012 6357).
+Aggiornato dal n. I dell’O del DEFR del 15 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1731).
 RS 817.022.31
 
 25
@@ -2137,17 +2139,23 @@ soluzione colloidale
 Carbone attivato
 Talco
 
-Cellulosa
+Bentonite
+
+Caolino
 
 Ammesso
 Ammesso soltanto nel
 rispetto dei criteri di purezza specifica stabiliti per
 l’additivo alimentare E
 553b
-Ammessa soltanto come
-collante per idromele e nel
-rispetto dei criteri di purezza specifica stabiliti per
-l’additivo alimentare E 558
+Ammessa soltanto nel
+rispetto dei criteri di
+purezza specifica stabiliti
+per l’additivo alimentare
+E 558
+
+Cellulosa
+
 Ammesso soltanto nel
 rispetto dei criteri di purezza specifica stabiliti per
 l’additivo alimentare E 559
@@ -2169,14 +2177,6 @@ Ammessi
 Ammessa
 Ammessa soltanto come
 distaccante
-Ammessa soltanto come
-distaccante
-
-Bentonite
-
-Caolino
-
-Cera Carnauba
 
 Non ammesso
 Non ammesso
@@ -2189,9 +2189,12 @@ Non ammesso
 Non ammesso
 Non ammesso
 
-Ammessa soltanto nel
-rispetto dei criteri di purezza specifica stabiliti per
-l’additivo alimentare E 558
+Ammessa soltanto come
+collante per idromele e nel
+rispetto dei criteri di
+purezza specifica stabiliti
+per l’additivo alimentare
+E 558
 Non ammesso
 
 Ammessa soltanto per la
@@ -2203,13 +2206,26 @@ produzione di gelatina
 Non ammessi
 Non ammessa
 Non ammessa
-Non ammessa
 
 29
 
 910.181
 
+Denominazione
+
+Cera Carnauba
+
 Agricoltura
+
+Condizioni specifiche per la preparazione di derrate alimentari
+di origine vegetale
+
+di origine animale
+
+Ammessa soltanto come
+distaccante
+
+Non ammessa
 
 2. Sostanze ausiliarie e altri prodotti utilizzabili indirettamente per la
 trasformazione degli ingredienti di origine agricola prodotti biologicamente
@@ -2235,13 +2251,13 @@ Agente di rivestimento per uova
 Silicati di calcio e di magnesio
 Cenere
 
-Trattamento della crosta di formaggio
+Agente di rivestimento per uova
 
 Grassi animali naturali
 Coloranti generalmente ammessi dalla
 normativa in materia di derrate alimentari
 
-Agente di rivestimento per uova
+Trattamento della crosta di formaggio
 Agente di rivestimento per uova
 Designazione di uova, carne e formaggio
 
@@ -2259,10 +2275,6 @@ Ribes rosso essiccato (Ribes rubrum L.)
 1.2. Spezie ed erbe aromatiche commestibili
 Pepe del Perù (Schinus molle L.)
 Semi di rafano (Armoracia rusticana)
-Alpinia o galanga minore (Alpinia officinarum)
-Fiori di cartamo (Cartamus tinctoris)
-Crescione acquatico (Nasturtium officinale)
-
 60
 
 30
@@ -2273,6 +2285,9 @@ Agricoltura biologica. O del DEFR
 
 910.181
 
+Alpinia o galanga minore (Alpinia officinarum)
+Fiori di cartamo (Cartamus tinctoris)
+Crescione acquatico (Nasturtium officinale)
 1.3. Prodotti vari
 Alghe, compresa la zostera marina, ammesse per la preparazione di derrate alimentari convenzionali non biologiche
 2. Prodotti vegetali
@@ -2548,20 +2563,21 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2013.
+Data di scadenza dell’inclusione: 31 dicembre 2018.
 
 Nuovo testo giusta il n. I cpv. 3 dell’O del DEFR del 14 dic. 2000 (RU 2001 252).
 Aggiornato dal n. I dell’O del DEFR del 13 mar. 2001 (RU 2001 1322), dal n. II dell’O
 del DEFR del 7 nov. 2001 (RU 2002 228), dal n. II cpv. 2 dell’O del DEFR del 25 nov.
 2002 (RU 2002 4292), dal n. I dell’O del DEFR del 18 giu. 2003 (RU 2003 1854), dai n.
 II cpv. 1 delle O del DEFR del 26 nov. 2003 (RU 2003 5357), del 10 nov. 2004 (RU 2004
-4895), dai n. I delle O del DEFR del 9 giu. 2006 (RU 2006 2491), del 2 nov. 2006 (RU
-2006 5165), del 26 mag. 2008 (RU 2008 2907), dal n. II dell’O del DEFR del 1° mag.
-2009 (RU 2009 2577), dal n. II cpv. 2 dell’O del DEFR del 18 nov. 2009 (RU 2009
+4895), dai n. I delle O del DEFR del 9 giu. 2006 (RU 2006 2491), del 2 nov. 2006
+(RU 2006 5165), del 26 mag. 2008 (RU 2008 2907), dal n. II dell’O del DEFR del 1°
+mag. 2009 (RU 2009 2577), dal n. II cpv. 2 dell’O del DEFR del 18 nov. 2009 (RU 2009
 6337), dal n. II dell’O del DEFR del 25 mag. 2011 (RU 2011 2369), dal n. III dell’O del
 DEFR del 1° dic. 2011 (RU 2011 5975), dal n. I dell’O del DEFR del 23 mag. 2012
-(RU 2012 3427), dal n. III cpv. 1 dell’O del DEFR del 31 ott. 2012 (RU 2012 6357) e dal
-n. I dell’O del DEFR del 12 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 575)
+(RU 2012 3427), dal n. III cpv. 1 dell’O del DEFR del 31 ott. 2012 (RU 2012 6357), dal
+n. I dell’O del DEFR del 12 feb. 2013 (RU 2013 575) e del n. I dell’O del DEFR del
+15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1731).
 
 35
 
@@ -2607,7 +2623,7 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2013.
+Data di scadenza dell’inclusione: 31 dicembre 2018.
 
 Canada
 
@@ -2744,7 +2760,7 @@ Ente che rilascia il certificato di controllo: Ministerio de Agricultura y Ganad
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2013.
+Data di scadenza dell’inclusione: 31 dicembre 2018.
 
 Giappone
 
@@ -2758,9 +2774,13 @@ b. prodotti agricoli trasformati destinati all’uso alimentare composti essenzi
 
 2.
 
-Provenienza: i prodotti di cui al punto 1 lettera a e gli ingredienti ottenuti
-secondo i metodi di produzione biologica secondo il punto 1 lettera b devono
-provenire dal Giappone.
+Provenienza: i prodotti di cui al numero 1 lettera a e gli ingredienti, ottenuti
+secondo i metodi di produzione biologica, dei prodotti secondo il numero 1
+lettera b devono essere stati prodotti in Giappone o essere stati importati in
+Giappone:
+a. dalla Svizzera; oppure
+b. da un Paese terzo di cui il Giappone ha riconosciuto che i prodotti erano
+stati ottenuti e controllati da questo Paese terzo secondo regole equivalenti a quelle previste dal diritto giapponese.
 
 3.
 
@@ -2791,10 +2811,6 @@ www.town.aya.miyazaki.jp/ayatown/organicfarming/index.html
 – Center for Eco-design Certification Co. Ltd,
 www.eco-de.co.jp/list.html
 – Center of Japan Organic Farmers Group, www.yu-ki.or.jp
-– Ecocert Japan Limited, http://ecocert.qai.jp
-– Ehime Organic Agricultural Association,
-www12.ocn.ne.jp/~aiyuken/ninntei20110201.html
-– Environmentally Friendly Rice Network, www.epfnetwork.org/okome
 
 Agricoltura biologica. O del DEFR
 
@@ -2813,9 +2829,16 @@ Agricoltura biologica. O del DEFR
 –
 –
 –
+–
+–
+–
 
 910.181
 
+Ecocert Japan Limited, http://ecocert.qai.jp
+Ehime Organic Agricultural Association,
+www12.ocn.ne.jp/~aiyuken/ninntei20110201.html
+Environmentally Friendly Rice Network, www.epfnetwork.org/okome
 Hiroshima Environment & Health Association,
 www.kanhokyo.or.jp/jigyo/jigyo_05A.html
 Hyogo prefectural Organic Agriculture Society (HOAS),
@@ -2844,18 +2867,18 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2013.
+Data di scadenza dell’inclusione: 31 dicembre 2016.
 
 India
 1.
 
-Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente
-prodotti conformemente all’articolo 1 dell’ordinanza sull’agricoltura biologica.
+Prodotti: prodotti agricoli vegetali non trasformati ai sensi dell’articolo 1
+capoverso 1 lettera a dell’ordinanza sull’agricoltura biologica.
 
 2.
 
-Provenienza: i prodotti vegetali e, se sono stati ottenuti secondo i metodi di
-produzione biologica, i componenti delle derrate alimentari contenenti essenzialmente tali prodotti devono provenire dall’India.
+Provenienza: i prodotti di cui al numero 1 devono essere stati prodotti in
+India.
 
 3.
 
@@ -2873,8 +2896,6 @@ Enti di certificazione:
 – Aditi Organic Certifications Pvt. Ltd., www.aidicert.net
 – APOF Organic Certification Agency (AOCA), www.aoca.in
 – Bureau Veritas Certification India Pvt. Ltd., www.bureauveritas.co.in
-– Chhattisgarh Certification Society (CGERT), www.cgcert.com
-– Control Union Certification, www.controlunion.com
 39
 
 910.181
@@ -2893,9 +2914,13 @@ Enti di certificazione:
 –
 –
 –
+–
+–
 
 Agricoltura
 
+Chhattisgarh Certification Society (CGERT), www.cgcert.com
+Control Union Certification, www.controlunion.com
 Ecocert India Pvt. Ltd., www.ecocert.in
 Food Cert India Pvt. Ltd., www.foodcert.in
 IMO Control Pvt. Ltd., www.imo.ch
@@ -2923,7 +2948,7 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2014.
+Data di scadenza dell’inclusione: 31 dicembre 2014.
 
 Israele
 
@@ -2951,14 +2976,14 @@ b. da uno dei paesi terzi riconosciuti secondo il presente allegato.
 Prescrizioni in materia di produzione: National Standard for organically
 grown plants and their products
 
+Agricoltura biologica. O del DEFR
+
+910.181
+
 4.
 
 Autorità competente: Plant Protection and Inspection Services (PPIS),
 www.ppis.moag.gov.il
-
-Agricoltura biologica. O del DEFR
-
-910.181
 
 5.
 
@@ -2975,7 +3000,7 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2013.
+Data di scadenza dell’inclusione: 31 dicembre 2018.
 
 Nuova Zelanda
 1.
@@ -3030,9 +3055,9 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 4
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2013.
+Data di scadenza dell’inclusione: 31 dicembre 2018.
 
-Stati membri della CE
+Stati membri dell’UE
 
 66
 
@@ -3049,28 +3074,22 @@ sull’agricoltura biologica, esclusi i conigli e i prodotti non trasformati di
 conigli;
 b. prodotti agricoli vegetali e animali trasformati, destinati all’alimentazione umana ai sensi dell’articolo 1 capoverso 1 lettera b dell’ordinanza
 sull’agricoltura biologica, esclusi i prodotti che contengono, nei loro ingredienti ottenuti secondo metodi di produzione biologica, prodotti di
-conigli prodotti nella CE.
+conigli prodotti nell’UE.
 
 2.
 
 Provenienza: i prodotti di cui al numero 1 lettera a e gli ingredienti ottenuti
-secondo i metodi di produzione biologica dei prodotti di cui al numero 1 lettera b devono essere prodotti nella CE o essere importati nella CE:
+secondo i metodi di produzione ecologica dei prodotti di cui al numero 1 lettera b devono essere stati prodotti nell’UE o essere stati importati nell’UE:
 a. dalla Svizzera; o
 b. da un Paese terzo riconosciuto in virtù degli articoli 33 capoverso 2, 38
 lettera d e 40 del regolamento (CE) n. 834/200766, in combinato disposto con l’allegato III del regolamento (CE) n. 1235/200867, a condizione
 che il riconoscimento valga per il pertinente prodotto; o
-c. da un Paese terzo, se un Paese membro della CE ha autorizzato la
+c. da un Paese terzo; i prodotti devono essere stati certificati da un’autorità
+di controllo o da un organismo di controllo riconosciuto come equivalente dall’UE conformemente all’articolo 33 paragrafo 3 del regolamento (CE) n. 834/2007 in combinato disposto con l’allegato IV del regolamento (CE) n. 1235/2008, e questo riconoscimento deve essere
+applicabile alla categoria di prodotti e all’area geografica corrispondenti, oppure
+d. da un Paese terzo, se uno Stato membro dell’UE ha autorizzato la
 commercializzazione del pertinente prodotto in virtù dell’articolo 19 del
 regolamento (CE) n. 1235/2008.
-
-3.
-
-Prescrizioni in materia di produzione: Regolamento (CE) n. 834/2007 del
-Consiglio, del 28 giugno 2007
-
-4.
-
-Autorità competente: European Commission, Agriculture Directorate-General, Unit B3
 
 R (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione biologica e
 all’etichettatura dei prodotti biologici e che abroga il R (CEE) n. 2092/91, GU L 189 del
@@ -3084,6 +3103,15 @@ Agricoltura biologica. O del DEFR
 
 910.181
 
+3.
+
+Prescrizioni in materia di produzione: Regolamento (CE) n. 834/2007 del
+Consiglio, del 28 giugno 2007
+
+4.
+
+Autorità competente: European Commission, Agriculture Directorate-General, Unit B3
+
 5.
 
 Enti di certificazione:
@@ -3096,7 +3124,7 @@ Certificato di controllo: non è necessario alcun certificato di controllo.
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2013.
+Data di scadenza dell’inclusione: 31 dicembre 2018.
 
 Tunisia
 1.
@@ -3138,7 +3166,7 @@ Ente che rilascia il certificato di controllo: vedi il precedente punto 5.
 
 7.
 
-Data di scadenza dell’inclusione: 30 giugno 2013.
+Data di scadenza dell’inclusione: 31 dicembre 2014.
 
 43
 
