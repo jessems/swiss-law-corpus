@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, maîtresses et maîtres stagiaires en responsabilité, suppléantes et suppléants dans l'enseignement primaire, ainsi que suppléantes et suppléants dans l'enseignement secondaire"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/171987/fr"
+version: "2013-07-03"
+source: "https://www.lexfind.ch/tolv/171988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -110,14 +110,14 @@ position 0 de l’échelle des traitements, le traitement maximal à la classe d
 pour l'enseignement.
 
 Chapitre II Enseignement primaire
-Art. 9 (6) Catégories de maîtresses et maîtres non-nommés
+Art. 9 (8) Catégories de maîtresses et maîtres non nommés
 Les différentes catégories de maîtresses et maîtres sont les suivantes :
-a) chargées et chargés d'enseignement au bénéfice de la licence en sciences de l'éducation, mention « enseignement » de la faculté de psychologie et de sciences de l'éducation
-de l'Université de Genève, d'un baccalauréat universitaire et d'un certificat complémentaire d'une année, mention « enseignement primaire », délivré par l'Institut universitaire de
-formation des enseignants (IUFE) ou d'un titre jugé équivalent, notamment le brevet genevois d'aptitude à l'enseignement primaire décerné jusqu'en 1995, ou le diplôme
+a) chargées et chargés d'enseignement au bénéfice d'un baccalauréat universitaire et d'un certificat complémentaire d'une année, mention « enseignement primaire », délivré par
+l'Institut universitaire de formation des enseignants ou d'un titre jugé équivalent, notamment la licence en sciences de l'éducation, mention « enseignement » de la faculté de
+psychologie et des sciences de l'éducation de l'Université de Genève, le brevet genevois d'aptitude à l'enseignement primaire décerné jusqu'en 1995, ou le diplôme
 d'enseignement d'un autre canton reconnu conformément à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993;
-b) suppléantes et suppléants au bénéfice d'une maîtrise universitaire, mais non du titre requis pour l'enseignement, en cas de pénurie de maîtresses et maîtres au bénéfice de
-tous les titres requis pour l'enseignement.
+b) suppléantes et suppléants qui poursuivent régulièrement leurs études en vue de l'obtention du titre requis, en cas de pénurie de maîtresses et maîtres au bénéfice de tous les
+titres requis pour l'enseignement.
 Art. 10(3) Traitements applicables
 Les traitements applicables dans l'enseignement primaire sont basés sur l'échelle des traitements selon les classifications suivantes :
 a) chargées et chargés d'enseignement :
@@ -125,18 +125,13 @@ a) chargées et chargés d'enseignement :
 
 classe 18
 
-2° spécialistes :
-
-classe 16
-
+2° de disciplines artistiques et sportives : classe 16(8)
 b) suppléantes ou suppléants :
 1° généralistes :
 
 classe 16
 
-2° spécialistes :
-
-classe 16
+2° de disciplines artistiques et sportives : classe 14(8)
 
 Chapitre III Enseignement secondaire
 Art. 11(6) Catégories de maîtresses et maîtres
@@ -215,6 +210,7 @@ classe 15
 classe 14
 
 e) suppléantes et suppléants auxiliaires :
+
 1° maîtresses et maîtres d'enseignement général ou professionnel :
 
 classe 16
@@ -244,7 +240,6 @@ Dispositions du 26 février 2003
 annuelles au 1er septembre 2002. Dès cette date, la position dans la classe de traitement est en conséquence augmentée de trois unités.
 2 Les maîtresses et maîtres en formation admis à l’institut de formation de l’enseignement secondaire à la rentrée 2000-2001 se voient octroyer la contre-valeur de deux augmentations
 annuelles au 1er septembre 2002. Dès cette date, la position dans la classe de traitement est en conséquence augmentée de deux unités.
-
 3 Les maîtresses et maîtres en formation admis à l’institut de formation de l’enseignement secondaire à la rentrée 2001-2002 se voient octroyer la contre-valeur d'une augmentation
 annuelle au 1er septembre 2002. Dès cette date, la position dans la classe de traitement est en conséquence augmentée d'une unité.
 
@@ -271,6 +266,7 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (2/2b, 4/2)
 6. n.t. : intitulé du règlement, 9, 11, 12
 7. n.t. : rectification selon 7C/1, B 2 05 (2°cons., 5/2)
+8. n.t. : 9, 10/a 2°, 10/b 2°
 
 22.10.2003 30.10.2003
 29.11.2004 01.09.2003
@@ -279,3 +275,4 @@ Modifications :
 18.05.2010 18.05.2010
 09.06.2010 15.08.2010
 31.08.2010 31.08.2010
+26.06.2013 03.07.2013
