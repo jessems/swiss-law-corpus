@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.13"
 title: "Règlement sur le télétravail"
 lang: "fr"
-version: "2012-12-12"
-source: "https://www.lexfind.ch/tolv/179798/fr"
+version: "2013-07-03"
+source: "https://www.lexfind.ch/tolv/179799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31859"
 format: "pdf"
 ---
@@ -59,9 +59,9 @@ Art. 6 Conduite et contrôle du personnel
 2 Le supérieur hiérarchique peut exclure en tout temps certaines tâches du télétravail.
 
 Chapitre III Procédure et organisation
-Art. 7 Procédure
-Le télétravail est autorisé, au cas par cas, par le secrétaire général du département concerné, sur proposition du supérieur hiérarchique. Le préavis positif du centre des technologies de
-l'information est requis.
+Art. 7 (2) Procédure
+Le télétravail est autorisé, au cas par cas, par le secrétaire général du département concerné, sur proposition du supérieur hiérarchique. Le préavis positif de la direction générale des
+systèmes d’information est requis.
 Art. 8 Convention de télétravail
 1 Les modalités du télétravail sont fixées par un accord écrit entre la personne concernée, son supérieur hiérarchique et le responsable des ressources humaines du département.
 2 La convention porte en particulier sur les missions faisant l'objet du télétravail, la durée du télétravail, sa répartition, la fréquence des contacts entre le télétravailleur et son supérieur
@@ -94,11 +94,12 @@ Art. 13 Aménagement de la place de télétravail
 2 L'espace bureau doit pouvoir être fermé à clé ou tout au moins disposer de meubles de rangement pouvant être fermés à clé.
 3 Le télétravailleur doit veiller à ce que son espace bureau soit conforme aux règles de sécurité, d'hygiène et d'ergonomie.
 Art. 14 Outils de travail et matériel de bureau
-1 Le centre des technologies de l'information, en accord avec le supérieur hiérarchique, évalue les moyens à mettre en œuvre.
+1 La direction générale des systèmes d’information, en accord avec le supérieur hiérarchique, évalue les moyens à mettre en œuvre. (2)
 2 Le petit matériel de bureau (par exemple papier, trombones) mis à disposition au lieu de service ordinaire peut être utilisé si nécessaire pour le télétravail.
 Art. 15 Support technique
-1 Le télétravailleur peut accéder au service d'assistance du centre des technologies de l'information pendant l'horaire ordinaire de travail.
-2 Le centre des technologies de l'information fournit au télétravailleur un service approprié d'appui technique en rapport avec la plateforme d'accès à distance au réseau de l'Etat.
+1 Le télétravailleur peut accéder au service d’assistance de la direction générale des systèmes d’information pendant l’horaire ordinaire de travail. (2)
+2 La direction générale des systèmes d’information fournit au télétravailleur un service approprié d'appui technique en rapport avec la plateforme d'accès à distance au réseau de
+l'Etat. (2)
 3 L'intervention au domicile du télétravailleur est exclue. (1)
 Art. 16 Coûts
 1 Le télétravail ne donne droit à aucune indemnité.
@@ -167,9 +168,14 @@ Entrée en vigueur
 1. n. : 15/3, 18A;
 n.t. : 2/1, 4/3, 8/2, 8/3, 9, 12/2, 17/1, 18;
 a. : 12/3
+2. n.t. : 7, 14/1, 15/1, 15/2
 
 05.12.2012
 
 12.12.2012
+
+26.06.2013
+
+03.07.2013
 
 Modifications :
