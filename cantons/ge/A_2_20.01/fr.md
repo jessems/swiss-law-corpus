@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2013-03-27"
-source: "https://www.lexfind.ch/tolv/179755/fr"
+version: "2013-07-03"
+source: "https://www.lexfind.ch/tolv/179758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -104,8 +104,9 @@ ff) la commission technique et financière concernant le service du feu; (12)
 gg) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers; (12)
 hh) la commission de l'équipement et du matériel des sapeurs-pompiers; (12)
 ii) la commission pour la protection des biens culturels en cas de conflit armé; (12)
-jj) la commission consultative sur le ramonage et les contrôles spécifiques. (12)
+jj) la commission consultative sur le ramonage et les contrôles spécifiques; (12)
 
+kk) la commission de gouvernance des systèmes d’information et de communication. (18)
 Art. 5 Département de l’urbanisme (11)
 Dépendent du département de l’urbanisme : (11)
 a) la commission consultative cantonale pour l'aménagement du territoire;
@@ -184,7 +185,8 @@ r) la commission consultative en matière de gestion des chiens;
 s) la commission cantonale pour la protection des animaux; (6)
 t) la commission cantonale pour les expériences sur les animaux; (6)
 u) la commission consultative en matière d'addictions; (15)
-v) la commission de surveillance des professions de la santé et des droits des patients. (16)
+v) la commission de surveillance des professions de la santé et des droits des patients; (16)
+w) la commission consultative du tourisme. (19)
 
 Chapitre II Nomination des membres des commissions
 Art. 9 Procédure en général
@@ -192,11 +194,11 @@ Art. 9 Procédure en général
 2 Afin qu’une candidature puisse être prise en considération, la personne candidate transmet toutes les informations requises par la loi. Un curriculum vitae doit permettre à l’autorité
 d’apprécier les compétences du candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
 3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A défaut, la candidature est radiée.
-4 Lorsque les dispositions légales ou règlementaires prévoient que la commission est composée de personnes issues des milieux professionnels ou associatifs, l’entité concernée
+4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes issues des milieux professionnels ou associatifs, l’entité concernée
 propose son ou ses représentants au sein de la commission.
+
 5 Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes, l’expérience et les compétences déterminent le choix de l’autorité compétente.
 Art. 10 Procédure lors du choix de membres par le Grand Conseil
-
 1 Le secrétariat général du Grand Conseil veille au respect des articles 5 à 8 de la loi lors du choix des personnes par le Grand Conseil.
 2 Il communique le nom des personnes choisies à la chancellerie d’Etat, en vue de leur nomination par le Conseil d’Etat.
 Art. 11 Compétences du Conseil d’Etat
@@ -206,7 +208,7 @@ Art. 11 Compétences du Conseil d’Etat
 
 Chapitre III Organisation et fonctionnement
 Art. 12 Rattachement
-1 Sauf disposition légale contraire, la commission officielle (ci-après : la commission) est rattachée à un département ou à la chancellerie.
+1 Sauf disposition légale contraire, la commission officielle (ci-après : la commission) est rattachée à un département ou à la chancellerie d'Etat.
 2 Le rattachement de la commission doit apparaître dans la correspondance.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
@@ -274,10 +276,10 @@ est rattachée.(16)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
+
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
-
 4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 6.
 Art. 26 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont rémunérées au tarif fixé à l’article 24.
@@ -308,12 +310,12 @@ Art. 32 Chancellerie d’Etat et départements
 a) le nom de chaque commission officielle et le département auquel elle est rattachée;
 b) les nom, prénom, sexe, date de naissance, qualités et adresse des membres;
 c) la qualité de président, de membre titulaire ou de suppléant de chaque membre;
-d) la base constitutionnelle, légale ou règlementaire, sur laquelle la commission se fonde.
+d) la base constitutionnelle, légale ou réglementaire, sur laquelle la commission se fonde.
 3 Les données suivantes sont publiques :
 a) le nom de chaque commission officielle et le département auquel elle est rattachée;
 b) les nom, prénom, sexe, année de naissance, qualités et lieu de domicile des membres;
 c) la qualité de président, de membre titulaire ou de suppléant de chaque membre;
-d) la base constitutionnelle, légale ou règlementaire, sur laquelle la commission se fonde.
+d) la base constitutionnelle, légale ou réglementaire, sur laquelle la commission se fonde.
 4 Le département auquel une commission est rattachée met à jour régulièrement les données.
 
 Chapitre VI Dispositions finales et transitoires
@@ -375,12 +377,16 @@ Entrée en vigueur
 12.12.2012
 12.12.2012
 20.03.2013
+26.06.2013
+24.07.2013
 
 29.08.2012
 01.01.2013
 19.12.2012
 01.01.2013
 27.03.2013
+03.07.2013
+01.01.2013
 
 Modifications :
 1. n. : 7/k
@@ -404,3 +410,5 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 15. n. : 8/u; a. : 7/j
 16. n. : 8/v, 24/3d, ( d. : 24/5-7 >> 24/6-8) 24/5
 17. n. : 3/aa, 3/bb
+18. n. : 4/kk
+19. n. : 8/w
