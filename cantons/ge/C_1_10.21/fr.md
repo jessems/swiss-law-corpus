@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/174874/fr"
+version: "2013-07-03"
+source: "https://www.lexfind.ch/tolv/174875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -169,25 +169,38 @@ c) relayer les normes institutionnelles;
 d) aider à l’application du plan d’études romand et à l’utilisation des moyens d’enseignement.
 2 Il contribue à l’identification des besoins et facilite la mise en place des dispositifs de formation.
 
+Chapitre IIIA(26) Formation professionnelle initiale
+Art. 12A(26) Formation professionnelle initiale – Enseignement général
+1 Sous la responsabilité de l’Université de Genève, les étudiants sont formés par des études théoriques et pratiques selon les articles 134 et 134A de la loi sur l’instruction publique, du
+6 novembre 1940.
+2 La Conférence suisse des directeurs cantonaux de l’instruction publique est l’autorité habilitée à reconnaître l’équivalence d’une autre formation professionnelle.
+Art. 12B(26) Critères d’admission à la formation initiale – Niveau d’exigence en langues
+Pour être admis à la formation professionnelle initiale, le candidat à la fonction de maître généraliste du degré primaire doit, cumulativement :
+a) avoir réussi le test de français organisé par l’Université de Genève;
+b) avoir le niveau B2 en allemand et en anglais, selon l’échelle du cadre européen commun de référence.
+Art. 12C(26) Etudiants-stagiaires
+1 Les étudiants qui effectuent des stages ou qui participent à des temps de formation prévus dans le cursus universitaire, selon l’article 134A de la loi sur l’instruction publique, du 6
+novembre 1940, sont tenus de respecter le règlement des études de la section des sciences de l’éducation de la faculté de psychologie et des sciences de l’éducation de l’Université de
+Genève, en particulier son article 30. Ils sont tenus aux devoirs professionnels des enseignants, en particulier au secret de fonction.
+2 L’autorisation d’effectuer des stages ou de participer à des temps de formation dans les écoles primaires peut être retirée aux étudiants qui contreviennent à ces devoirs et principes
+ou qui ont un comportement incompatible avec la profession d’enseignant. Cette décision est prise conjointement par la direction générale de l’enseignement primaire, le doyen de la
+faculté de psychologie et des sciences de l’éducation et le directeur de l’Institut universitaire de formation des enseignants.
+Art. 12D(26) Formation professionnelle initiale des maîtres de disciplines artistiques et sportives et titres requis
+1 Les personnes candidates à l’enseignement des branches suivantes de disciplines artistiques et sportives :
+a) arts visuels;
+b) musique et rythmique;
+c) éducation physique,
+dont la candidature a été retenue, sont astreintes à une formation pédagogique dispensée par l’Institut universitaire de formation des enseignants.
+2 Pour dispenser un enseignement dans l’une de ces branches, les candidats doivent être titulaires d’un baccalauréat délivré par une haute école ou un titre jugé équivalent.
+3 L’Université de Genève ou la HES-SO Genève est l’autorité habilitée à reconnaître l’équivalence d’une autre formation professionnelle.
+
 Chapitre IV Droits et devoirs du corps enseignant
 Art. 13(11) Statut et cahier des charges
 Les dispositions relatives aux droits et devoirs du corps enseignant figurent dans le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne
 relevant pas des hautes écoles, du 12 juin 2002.
-Art. 14(21) Formation professionnelle initiale
-1 Sous la responsabilité de l’université de Genève, les enseignants du degré primaire sont formés par des études théoriques et pratiques selon les articles 134 et 134A de la loi sur
-l’instruction publique, du 6 novembre 1940.
-2 La formation des maîtres spécialistes est déterminée par le règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l’enseignement primaire, du 9
-février 1983.
-3 Pour satisfaire aux exigences d’un accord intercantonal ou international, l’autorité compétente, désignée par le département, se détermine de cas en cas sur l’équivalence d’une autre
-formation professionnelle.
-Art. 14A(4) Etudiants-stagiaires
-1 Les étudiants qui effectuent des stages ou qui participent à des temps de formation prévus dans le cursus universitaire, selon l’article 134A de la loi sur l’instruction publique, du 6
-novembre 1940, sont tenus de respecter le règlement des études de la section des sciences de l’éducation de la faculté de psychologie et des sciences de l’éducation de l’Université de
-Genève, en particulier dans son article 30. Ils sont tenus aux devoirs professionnels des enseignants, en particulier au secret de fonction.
-2 L’autorisation d’effectuer des stages ou de participer à des temps de formation dans les écoles primaires peut être retirée aux étudiants qui contreviennent à ces devoirs et principes
-ou qui ont un comportement incompatible avec la profession d’enseignant. Cette décision est prise conjointement par la direction générale de l’enseignement primaire et le doyen de la
-faculté de psychologie et des sciences de l’éducation.
+[Art. 14, 14A] (26)
 [Art. 15] (21)
+
 Art. 16 Réintégration
 1 Les membres du corps enseignant qui étaient au bénéfice d’un arrêté de nomination ou, le cas échéant, d’un arrêté de stabilisation, et qui ont démissionné, peuvent être réintégrés
 dans leurs fonctions, dans la limite des postes disponibles.(8)
@@ -200,7 +213,6 @@ Art. 18 Participation du corps enseignant
 relative à l’instruction publique.
 2 Les membres de la direction générale de l'enseignement primaire et les représentants des associations professionnelles se réunissent régulièrement sous la présidence du directeur
 général de l'enseignement primaire. Le cas échéant, des experts peuvent être convoqués aux séances par chacune des parties.(12)
-
 3 Lorsque l’étude d’une question particulière requiert la mise sur pied d’une commission permanente ou temporaire, les associations professionnelles mandatent les représentants du
 corps enseignant.
 4 L'association représentative des maîtresses ou maîtres et la direction d'établissement scolaire s'informent et se consultent sur les questions qui les concernent. Les modalités de
@@ -269,6 +281,7 @@ Art. 25(22) Classes prescrites
 1 Lorsque le bon déroulement de la scolarité de l'élève et/ou le bon fonctionnement de la classe ou de l'établissement le commande, la direction générale de l'enseignement primaire
 peut placer l'élève dans une autre classe ou un autre établissement scolaire.
 2 Les parents doivent être entendus au préalable.
+
 Art. 26(22) Elèves à besoins éducatifs particuliers ou handicapés
 1 Lorsque l'école pressent chez un élève un besoin susceptible de faire l’objet d’une mesure individuelle en pédagogie spécialisée, elle le signale aux représentants légaux et leur
 propose sa collaboration pour le dépôt d'une demande auprès du secrétariat à la pédagogie spécialisée.
@@ -282,7 +295,6 @@ Art. 27 Absences
 motivée, le cas échéant, avec une pièce justificative à l’appui.(12)
 4 En cas d'absence non motivée ou dont le motif n'est pas reconnu valable, une sanction peut être infligée, soit à l'enfant, soit à ses parents. L'amende infligée aux parents ne peut en
 aucun cas dépasser 10 000 F, conformément à l'article 1, lettre a, de la loi pénale genevoise, du 17 novembre 2006, et à l'article 106 du code pénal suisse.(14)
-
 Art. 28 Absences de courte durée
 1 En principe, aucun élève n’est autorisé à s’absenter de l’école ou à quitter sa classe avant l’heure réglementaire. Des dérogations sont admises pour des traitements médicaux ou des
 mesures de soutien.
@@ -352,6 +364,7 @@ informations de même nature. (12)
 et la vie de l’école publique genevoise. Réciproquement, l’association faîtière peut exprimer son avis et demander des informations de même nature.(9)
 
 Section 8(18) Discipline et sanctions
+
 Art. 38(18) Discipline
 1 L'élève qui, dans le cadre scolaire ou lors d'activités organisées par ou placées sous la responsabilité de l'établissement, enfreint les lois ou les règlements ou ne se conforme pas
 aux instructions des membres du personnel de l'établissement ou d'une autorité scolaire, soit intentionnellement, soit par négligence, commet une faute disciplinaire.
@@ -365,7 +378,6 @@ Art. 38A(18) Interventions pédagogiques
 1 Sont de la compétence de l'enseignante ou de l'enseignant les interventions pédagogiques suivantes :
 a) la notification écrite aux parents ou aux représentants légaux de la transgression commise par l'élève;
 b) la demande à l'élève de réparer sa faute dans la mesure du possible et le cas échéant de présenter ses excuses orales ou écrites;
-
 c) la rédaction par l'élève d'un travail de réflexion;
 d) l'entretien avec l'élève et ses parents ou ses représentants légaux, suivi le cas échéant d'une confirmation écrite et d'une mise en garde de l'élève;
 e) l'exclusion de l'élève de la classe pour 2 heures au plus, accompagnée d'une prise en charge complète dans une autre classe de l'établissement scolaire.
@@ -436,6 +448,7 @@ de 6 (maximum) à 1 (minimum) pour les disciplines notées et d’appréciations
 2 La note ou l'appréciation indique le niveau d'acquisition des connaissances et des compétences définies dans le plan d'études romand. (24)
 3 Dans les disciplines évaluées au moyen d'une note, le niveau d'acquisition des connaissances et des compétences requis est communiqué au moyen de l'échelle suivante :
 Atteint avec grande aisance : 6
+
 Atteint avec aisance :
 
 5
@@ -465,7 +478,6 @@ Disciplines notées
 
 8 Dès la 5 e année primaire, les disciplines suivantes font l'objet de notes durant le trimestre : français I (production orale et écrite, lecture et compréhension orale), français II
 (grammaire, conjugaison, vocabulaire, orthographe) et mathématiques, auxquelles s'ajoutent l'allemand, dès la 6e année primaire, puis les sciences de la nature dès la 7 e année
-
 primaire et enfin les sciences humaines et sociales dès la 8e année primaire. (21)
 9 Les autres disciplines font l'objet d’appréciationsune fois par année, en lien avec les connaissances et compétences requises. (21)
 Bilan certificatif annuel
@@ -533,6 +545,7 @@ Art. 51(21) D’une année scolaire à l'autre, de la 5 e à la 8 e année prima
 l’année suivante.
 2 Lorsque l'élève n'a pas obtenu 4,0, mais au moins 3,0 de moyenne annuelle dans une ou plusieurs des disciplines évaluées certificativement, il est promu par tolérance à l’année
 suivante. Sa promotion estobligatoirement assortie de mesures d'accompagnement. Ces mesures sont prises par la directrice ou le directeur d'établissement scolaire, en accord avec
+
 les enseignantes et les enseignants intervenant auprès de l'élève et après consultation des parents. Mention est faite dans le bulletin scolaire de la promotion par tolérance avec
 mesures d'accompagnement.
 3 Lorsque l'élève n'a pas obtenu 3,0 de moyenne annuelle dans l'une des disciplines évaluées certificativement, la directrice ou le directeur d'établissement scolaire décide, après
@@ -548,7 +561,6 @@ b) le résultat aux épreuves cantonales pour les élèves de 4 e , 6 e et 8 e p
 c) le bilan pédagogique de l'enseignante ou de l'enseignant titulaire de classe, incluant le dossier d'évaluation, et assorti de son préavis ainsi que celui de l'équipe enseignante;
 d) l'issue de la consultation des parents;
 e) si nécessaire, une évaluation pédagogique complémentaire de l'élève concerné. (12)
-
 3 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement.
 Art. 53(10) Passage au cycle d'orientation
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I (production orale et écrite, lecture et compréhension orale), français II
@@ -612,6 +624,7 @@ instances pour les enfants souffrant de difficultés sur le plan familial ou soc
 2 Après examen de la situation, il prend les dispositions qui s’imposent, offre un appui éducatif ou demande au Tribunal tutélaire (2) de prononcer une mesure adéquate.
 3 La directrice ou le directeur d'établissement scolaire et le corps enseignant collaborent avec le service de protection des mineurs dans les situations où l'élève fait l'objet d'un mandat
 tutélaire officiel, le service de protection des mineurs se substituant aux parents dans les cas de tutelle.(12)
+
 Art. 62(12)
 Art. 63(10) Service des loisirs éducatifs(25)
 1 Le service des loisirs éducatifs (25) organise les séjours prévus sur le temps scolaire en collaboration avec les enseignants et avec l'accord de la directrice ou du directeur
@@ -624,7 +637,6 @@ directeur d'établissement scolaire, de l'inspectrice ou de l'inspecteur spécia
 particulières de comportement, de relation, de compréhension, d'acquisition ou tout autre problème de développement psychosensoriel.(21)
 2 Après examen de la situation, il propose les mesures appropriées :
 a) mesures thérapeutiques individuelles ou collectives;
-
 b) mesures pédagogiques sous forme de conseil, d’appui ou de placement dans les classes ou institutions spécialisées.
 3 Il participe à la direction, à l’organisation, à la gestion et à l’animation des structures scolaires spécialisées qui sont définies par des dispositions internes.
 Art. 65(10) Service de santé de l'enfance et de la jeunesse (25)
@@ -705,6 +717,7 @@ représentatives du personnel, les associations de parents et l'Association des 
 directement.(18)
 2 Au niveau de l'établissement scolaire, la directrice ou le directeur établit et précise les délégations de responsabilité ainsi que les directives complémentaires nécessaires en liaison
 avec le corps enseignant ou ses représentants.(12)
+
 Art. 74(21) Dispositions transitoires
 Modifications du 31 août 2011
 
@@ -716,8 +729,10 @@ c) pour l'année scolaire 2013-2014 aux élèves des 8 années primaires.
 3 Les dispositions du présent règlement dans sa version antérieure au 31 août 2011 relatives au plan d'études annuel, à l'évaluation scolaire et au livret scolaire demeurent applicables :
 a) pour l'année scolaire 2011-2012 aux élèves des 3 e , 4 e , 6 e , 7 e et 8 e années primaires;
 b) pour l'année scolaire 2012-2013 aux élèves des 4 e , 7 e et 8 e années primaires.
-Art. 75(21) Clause abrogatoire
-Le règlement de l’enseignement primaire, du 12 juin 1974, est abrogé.
+Art. 75(26) Clause abrogatoire
+Sont abrogés :
+a) le règlement de l’enseignement primaire, du 12 juin 1974;
+b) le règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l’enseignement primaire, du 9 février 1983.
 
 RSG
 
@@ -800,3 +815,7 @@ a. : 4, 5, 6, 7/2, 7/3, 15, 21/3 ( d. : 21/4 >> 21/3), 42/11
 24.04.2013 01.05.2013
 l’enfance et de la jeunesse », « service de santé de l'enfance et de la jeunesse », « service dentaire scolaire » et « service des loisirs éducatifs » : 19/3, 20A/4, 32/2, 38B/3,
 38C/4, chap. VIII, 60/1, 60/2, 63 (note), 63/1, 65 (note), 65/1, 65/2, 66, 67, 68/1, 69, 70/1, 71 (note), 71/1, 71/2, 72/f
+26. n. : chap. IIIA, 12A, 12B, 12C, 12D;
+26.06.2013 03.07.2013
+n.t. : 75;
+a. : 14, 14A
