@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2013-04-03"
-source: "https://www.lexfind.ch/tolv/179973/fr"
+version: "2013-07-03"
+source: "https://www.lexfind.ch/tolv/179975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -72,14 +72,14 @@ c) les prescriptions communales;
 d) la liste des commissions officielles comprenant la désignation de celles‑ci, les noms, prénoms, sexe et année de naissance des membres de celles-ci, la mention des entités
 qu’ils représentent et qui les ont désignés, l’adresse du secrétariat de la commission et le département ou le pouvoir dont la commission dépend.
 2 Elles tiennent à jour les actes visés à la lettre a de l’alinéa 1 et communiquent toute modification de ceux-ci à leur responsable LIPAD ainsi qu’à leur autorité de surveillance.
-3 Une information active par le biais d’Internet suffit à satisfaire au devoir d’information, au sens de l’article 18, alinéa 3, 2 e phrase, de la loi, sauf disposition légale ou règlementaire
+3 Une information active par le biais d’Internet suffit à satisfaire au devoir d’information, au sens de l’article 18, alinéa 3, 2 e phrase, de la loi, sauf disposition légale ou réglementaire
 contraire.
 Art. 5 Documents accessibles sur requête (art. 24 de la loi)
 1 Les types de documents accessibles ainsi que le service auprès duquel ils peuvent être demandés sur la base de l’article 24, alinéa 1, de la loi figurent sur le site Internet de chaque
 département.
 2 Demeurent réservés la faculté pour chaque département de faire également figurer sur son site les documents eux-mêmes, ainsi que les cas des articles 25 à 27 de la loi.
 Art. 6 Notes à usage personnel (art. 25 de la loi)
-Constituent notamment des notes à usage personnel au sens de l’article 25, alinéa 4, de la loi, qu’elles soient manuscrites on non et quels qu’en soit la forme ou le support :
+Constituent notamment des notes à usage personnel au sens de l’article 25, alinéa 4, de la loi, qu’elles soient manuscrites ou non et quels qu’en soient la forme ou le support :
 a) les notes prises en vue de la rédaction future d’un document;
 b) les notes de séance éventuellement prises à défaut d’une obligation légale ou réglementaire d’élaborer des procès-verbaux;
 c) les notes prises dans le cadre d’un entretien d’embauche et les écrits ou tableaux établis dans la suite de la procédure, jusqu’à l’engagement ou la réponse négative à une
@@ -175,10 +175,8 @@ En général
 
 1 Les mesures techniques et organisationnelles nécessaires à la sécurité des données personnelles sont définies notamment :
 a) par le respect des prescriptions :
-1° du règlement concernant la protection des applications et des systèmes informatiques dans l'administration cantonale, du 5 avril 2000,
-2° du règlement sur le centre des technologies de l'information, du 22 décembre 2004,
-3° du règlement sur l'organisation de la gestion des systèmes d'information, du 6 avril 2011,
-4° du règlement relatif à la désignation du support technique du système d'information du territoire à Genève, du 21 août 2001;
+1° du règlement sur l’organisation et la gouvernance des systèmes d’information et de communication, du 26 juin 2013,
+2° du règlement relatif à la désignation du support technique du système d’information du territoire à Genève, du 21 août 2001; (4)
 b) par le respect des directives techniques et des prescriptions d’utilisation des systèmes d’information définies par le collège spécialisé des systèmes d’information, par le comité
 sécurité et par le centre des technologies de l’information, sur la base des compétences qui sont dévolues à ces organes par les règlements visés à la lettre a dans leur état au
 jour de l’entrée en vigueur du présent règlement;
@@ -202,11 +200,11 @@ Systèmes informatiques délocalisés
 localisés sur des serveurs locaux ou sur le poste de l’utilisateur, notamment par la fourniture d’une plateforme technique adaptée fournie par un hébergeur tiers :
 a) est interdit pour toutes les données personnelles sensibles, quel que le soit le type de traitement envisagé;
 b) n’est possible pour les autres données que pour autant que l’intégralité du traitement survienne sur territoire suisse et que les institutions soumises au présent règlement
-concluent un contrat de doit public ou de droit privé tendant au traitement de données placées sous leur responsabilité. Il incombe alors à l’institution de veiller au respect de
+concluent un contrat de droit public ou de droit privé tendant au traitement de données placées sous leur responsabilité. Il incombe alors à l’institution de veiller au respect de
 toutes les prescriptions visées aux alinéas 1 à 6.
 Art. 14 Communication de données personnelles (art. 39 de la loi)
-
 1 Aux fins du présent règlement, et en exécution de l’article 39, alinéa 1, de la loi :
+
 a) doit être considérée comme une « instance hiérarchique supérieure » au bénéfice du droit d’être renseignée toute personne exerçant un pouvoir hiérarchique sur l’organe
 requis au sein du département dont il fait partie (chef de service, directeur, directeur général, secrétaire général, conseiller d’Etat chargé d’un département);
 b) doit être considérée comme intervenant « au sein » d’une même institution publique la communication entre membres d’une même unité organisationnelle (secrétariat général,
@@ -216,12 +214,12 @@ c) doit être considérée comme émanant d’une « autre institution publique 
 organisationnelle, ne revêtant pas la qualité d’instance hiérarchique supérieure, mais faisant partie d’une institution entrant dans le champ d’application de la loi et du présent
 règlement.
 2 La démonstration du respect des conditions posées à l’article 39, alinéa 1, lettres a et b, peut s’effectuer de manière simplifiée en indiquant cumulativement :
-a) le contexte légal ou règlementaire dans lequel s’inscrit la mission de l’institution requérante, y compris l’existence d’éventuelles règles spéciales ou la mention de leur défaut;
+a) le contexte légal ou réglementaire dans lequel s’inscrit la mission de l’institution requérante, y compris l’existence d’éventuelles règles spéciales ou la mention de leur défaut;
 b) le fait que le fichier destiné à recevoir les données personnelles figure ou non dans le catalogue institué par l’article 43 de la loi, avec son numéro de référence;
 c) la finalité de la transmission souhaitée.
 3 Le responsable LIPAD de chaque institution dresse, met à jour régulièrement et rend accessible sous forme d’aide-mémoire à destination des organes saisis et requérants de son
 institution :
-a) une liste indicative des communications d’ores et déjà prévues par la législation genevoise, au sens de l’article 39, alinéas 2 in fine, 5, et 9, lettre a, de la loi;
+a) une liste indicative des communications d’ores et déjà prévues par la législation genevoise, au sens de l’article 39, alinéas 2 in fine, 5 et 9, lettre a, de la loi;
 b) une liste des cas dans lesquels la législation genevoise fait obstacle à la communication souhaitée, au sens de l’article 39, alinéas 1, lettre b, 4, lettre b, 6, lettre b, et 7, de la
 loi.
 4 Ne constitue pas une communication à un tiers de droit privé au sens de l’article 39, alinéa 9, de la loi la transmission d’informations à un mandataire, à un prestataire de service lié à
@@ -312,8 +310,8 @@ d’actualiser la liste de ceux-ci; une déclaration subséquente ou parallèle 
 5 La compétence de mettre à jour et de dresser le catalogue des fichiers incombant au préposé cantonal en vertu de l’article 43, alinéa 1, de la loi doit être exercée au moyen des
 ressources budgétaires propres allouées en vertu de la loi.
 6 Cette compétence n’implique pas le pouvoir de donner des instructions ou d’impartir des délais aux membres des institutions, y compris les responsables LIPAD chargés de
-
 l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de celles-ci.
+
 7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête individuelle d’accès à un document ou requête de communication de
 données personnelles ne peut survenir au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par l’institution pour répondre à des
 requêtes individuelles au regard de chaque fichier dont la déclaration s’impose en vertu de la loi.
@@ -414,8 +412,8 @@ Remise de copies de documents (art. 28, al. 7, de la loi)
 a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F
 supplémentaire par page à partir de la 21e page;
 b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demiheure supplémentaire;
-
 c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
+
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
 e) sont réservés les tarifs de prestations particulières prévus par des règlements spécifiques.
@@ -472,12 +470,15 @@ données personnelles
 03.09.2012
 13.03.2013
 27.03.2013
+26.06.2013
 
 03.09.2012
 20.03.2013
 03.04.2013
+03.07.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
 2. n.t. : 16/5, 16/7, 16/11
 3. n. : 22A, 27/3
+4. n.t. : 13/1a
