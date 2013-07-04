@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "810.102"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/73147/de"
+version: "2013-07-05"
+source: "https://www.lexfind.ch/tolv/73148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14468"
 format: "pdf"
 ---
@@ -460,18 +460,27 @@ Mitteilungspflicht bei Veränderungen
 
 Wesentliche Änderungen, die eine Bewilligung betreffen, wie Modifikationen in Art und Umfang der bewilligten Tätigkeit oder Änderungen der Praxisadresse, sowie Tatsachen, die das Erlöschen einer Bewilligung zur Folge haben, müssen dem Gesundheitsamt
 unaufgefordert und unverzüglich gemeldet werden.
+§ 27
 
-III. Tätigkeit in Institutionen des Gesundheitswesens
-§ 28
-Betriebsbewilligung
+Zulassung zur
+obligatorischen
+Krankenpflegeversicherung
 
 10
 
-Gesuche um Betriebsbewilligungen für Institutionen des Gesundheitswesens im Sinne von Art. 19 GesG sind beim Departement
-des Innern nach den Weisungen des Gesundheitsamtes einzureichen.
-2 Bestehende Bewilligungen werden periodisch, zumindest alle
-zehn Jahre, überprüft und den aktuellen Verhältnissen angepasst.
+bis 13)
+
 1
+Ausnahmezulassungen zur Tätigkeit zulasten der obligatorischen
+Krankenpflegeversicherung im Sinne von Art. 4 der Verordnung
+über die Einschränkung der Zulassung von Leistungserbringern zur
+Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
+14)
+(VEZL) vom 3. Juni 2013 werden in den folgenden Fällen erteilt:
+a) wenn die Nachfolge einer Ärztin bzw. eines Arztes im angestammten Fachgebiet anderweitig nicht sichergestellt werden
+kann;
+b) wenn nach Anhörung der kantonalen Ärztegesellschaft und der
+Spitäler im Kanton Schaffhausen eine regionale Unterversorgung festgestellt wird.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -479,7 +488,22 @@ Verordnung zum Gesundheitsgesetz (GesV)
 
 810.102
 
+2 Die Bestimmungen gemäss Abs. 1 gelten auch für die Zulassung
+von Ärztinnen und Ärzten, die im Sinne von § 29 dieser Verordnung
+in einer Institution des Gesundheitswesens verantwortlich tätig
+sind.
+3
+Die Zulassung verfällt, wenn ihre Inhaberin oder ihr Inhaber nicht
+innert zwölf Monaten nach der Erteilung von ihr Gebrauch macht.
+
+III. Tätigkeit in Institutionen des Gesundheitswesens
+§ 28
+Gesuche um Betriebsbewilligungen für Institutionen des Gesund- Betriebsbewilliheitswesens im Sinne von Art. 19 GesG sind beim Departement gung
+des Innern nach den Weisungen des Gesundheitsamtes einzureichen.
+2 Bestehende Bewilligungen werden periodisch, zumindest alle
+zehn Jahre, überprüft und den aktuellen Verhältnissen angepasst.
 3 Die Institutionen sind verpflichtet, Massnahmen zur Qualitätssicherung nach landesüblichen Normen nachzuweisen.
+1
 
 § 29
 1 Personen, welche medizinische Abteilungen von Institutionen des
@@ -489,26 +513,17 @@ entsprechende Funktion bezogenen Berufsausübungsbewilligung. Fachpersonal
 die Zulassungsvoraussetzungen für die ausgeübte Tätigkeit erfüllt.
 Eine ausreichende persönliche Präsenzzeit sowie eine qualifizierte
 Stellvertretung bei Abwesenheit sind sicherzustellen.
-3 Berufszulassungen, die auf die Tätigkeit in einer Institution bezogen sind, erlöschen beim Austritt aus der Institution.
+3
+Berufszulassungen, die auf die Tätigkeit in einer Institution bezogen sind, erlöschen beim Austritt aus der Institution.
 
 § 30
-1 Die Anstellung weiterer Fachpersonen ist bewilligungsfrei zuläsWeiteres Persig, wenn die Leitung der entsprechenden Abteilung sowie deren sonal
+1
+Die Anstellung weiterer Fachpersonen ist bewilligungsfrei zuläs- Weiteres Persig, wenn die Leitung der entsprechenden Abteilung sowie deren sonal
 Stellvertretung durch hauptamtlich angestellte Personen mit Berufsausübungsbewilligung im entsprechenden Fachbereich wahrgenommen werden und die übrigen in der Betriebsbewilligung der
 Institution festgehaltenen Rahmenvorgaben gewahrt bleiben.
 2 Die Beschäftigung von Assistentinnen und Assistenten ist ohne
 Bewilligung zulässig, wenn eine angemessene Beaufsichtigung
 durch eine zugelassene Medizinalperson gewährleistet ist.
-
-IV. Berufspflichten
-§ 31
-1
-Die Beistandspflicht gemäss Art. 13 Abs. 1 lit. g GesG bezieht Beistandspflicht
-sich auf die spezifischen fachlichen Qualifikationen der einzelnen
-Berufe. Sie gilt auch, wenn die hilfesuchende Person der zum Beistand aufgerufenen Person nicht bekannt ist.
-2 Die Beistandspflicht von Personen in Medizinalberufen gemäss
-MedBG gilt als erfüllt, wenn sich die Medizinalperson persönlich
-des Falles angenommen oder dafür gesorgt hat, dass eine qualifizierte Stellvertretung für sie einspringt.
-3 Die angerufene Person entscheidet verantwortlich, ob ihre persönliche Anwesenheit notwendig ist oder ob sie sich mit einer telefonischen Beratung oder einer Beratung durch eine Drittperson begnügen kann.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -520,54 +535,46 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Gesundheitsgesetz (GesV)
 
-Überweisungsund Meldepflicht
+IV. Berufspflichten
+§ 31
+Beistandspflicht
 
-Wenn der Zustand einer Patientin bzw. eines Patienten eine Abklärung oder Behandlung erfordert, welche die eigenen Kompetenzen übersteigt (Art. 13 Abs. 1 lit. a GesG), so muss die Patientin
-bzw. der Patient an eine Medizinalperson bzw. eine Institution mit
-entsprechenden Spezialkenntnissen überwiesen werden.
-2 In allen Fällen, in denen Anzeichen für eine anzeigepflichtige
-Krankheit bestehen, ist der Kantonsärztliche Dienst zu benachrichtigen.
+1
+Die Beistandspflicht gemäss Art. 13 Abs. 1 lit. g GesG bezieht
+sich auf die spezifischen fachlichen Qualifikationen der einzelnen
+Berufe. Sie gilt auch, wenn die hilfesuchende Person der zum Beistand aufgerufenen Person nicht bekannt ist.
+2 Die Beistandspflicht von Personen in Medizinalberufen gemäss
+MedBG gilt als erfüllt, wenn sich die Medizinalperson persönlich
+des Falles angenommen oder dafür gesorgt hat, dass eine qualifizierte Stellvertretung für sie einspringt.
+3 Die angerufene Person entscheidet verantwortlich, ob ihre persönliche Anwesenheit notwendig ist oder ob sie sich mit einer telefonischen Beratung oder einer Beratung durch eine Drittperson begnügen kann.
 
 § 32
-1
+Überweisungsund Meldepflicht
+
+1 Wenn der Zustand einer Patientin bzw. eines Patienten eine Abklärung oder Behandlung erfordert, welche die eigenen Kompetenzen übersteigt (Art. 13 Abs. 1 lit. a GesG), so muss die Patientin
+bzw. der Patient an eine Medizinalperson bzw. eine Institution mit
+entsprechenden Spezialkenntnissen überwiesen werden.
+2
+In allen Fällen, in denen Anzeichen für eine anzeigepflichtige
+Krankheit bestehen, ist der Kantonsärztliche Dienst zu benachrichtigen.
 
 § 33
 Notfalldienst
+
+12
 
 1 Die Organisation und die Koordination des Notfalldienstes der dazu verpflichteten humanmedizinischen Berufe gemäss Art. 24
 GesG wird den entsprechenden Standesorganisationen übertragen:
 a) der Kantonalen Ärztegesellschaft Schaffhausen;
 b) der Kantonalen Zahnärztegesellschaft Schaffhausen;
 c) dem Apothekerverein Schaffhausen.
-2
-Die genannten Organisationen legen die Einzelheiten des Notfalldienstes in Reglementen fest, die dem Departement des Innern zur
+2 Die genannten Organisationen legen die Einzelheiten des Notfalldienstes in Reglementen fest, die dem Departement des Innern zur
 Kenntnis zu bringen sind.
-3
-Die Tierärztinnen und Tierärzte organisieren den Notfalldienst in
+3 Die Tierärztinnen und Tierärzte organisieren den Notfalldienst in
 gegenseitiger Absprache, unter Mitteilung an das Veterinäramt.
-4
-Der Notfalldienst ist rund um die Uhr zu gewährleisten und so zu
+4 Der Notfalldienst ist rund um die Uhr zu gewährleisten und so zu
 organisieren, dass er innert nützlicher Zeit beansprucht werden
 kann.
-
-§ 34
-Ersatzabgabe
-
-1 Ist eine zum Notfalldienst verpflichtete Person aus objektiven
-Gründen verhindert, Notfalldienst zu leisten, kann sie die zuständige Standesorganisation auf Gesuch hin von der Pflicht zur Notfalldienstleistung befreien.
-2
-Die Einzelheiten betreffend die Ersatzabgabe sind in den Reglementen gemäss § 33 Abs. 2 zu regeln.
-3 Die Abgabe bleibt auf höchstens Fr. 3'000.- pro Person und Jahr
-begrenzt. Für Personen, die nur teilzeitlich im Kanton Schaffhausen
-tätig sind, sind reduzierte Sätze festzulegen.
-
-§ 35
-Aufzeichnungen
-
-12
-
-1 Die Aufzeichnungen über die Berufsausübung im Sinne von Art.
-14 GesG können schriftlich oder elektronisch geführt werden. Die
 
 Schaffhauser Rechtsbuch 1997
 
@@ -575,36 +582,39 @@ Verordnung zum Gesundheitsgesetz (GesV)
 
 810.102
 
+§ 34
+1
+Ist eine zum Notfalldienst verpflichtete Person aus objektiven Ersatzabgabe
+Gründen verhindert, Notfalldienst zu leisten, kann sie die zuständige Standesorganisation auf Gesuch hin von der Pflicht zur Notfalldienstleistung befreien.
+2 Die Einzelheiten betreffend die Ersatzabgabe sind in den Reglementen gemäss § 33 Abs. 2 zu regeln.
+3 Die Abgabe bleibt auf höchstens Fr. 3'000.- pro Person und Jahr
+begrenzt. Für Personen, die nur teilzeitlich im Kanton Schaffhausen
+tätig sind, sind reduzierte Sätze festzulegen.
+
+§ 35
+1 Die Aufzeichnungen über die Berufsausübung im Sinne von Art.
+Aufzeichnungen
+14 GesG können schriftlich oder elektronisch geführt werden. Die
 Authentizität der Eintragungen und der Dokumente muss jederzeit
 gewährleistet sein.
 2 Die Aufzeichnungen von Personen in Medizinalberufen gemäss
 MedBG (Krankengeschichten) umfassen alle Erkenntnisse, Aktivitäten und Berichte aus dem Behandlungsverhältnis.
-3 Die Aufzeichnungspflicht von Angehörigen anderer Gesundheitsberufe beschränkt sich auf Tätigkeiten, die sie aufgrund von ärztlichen Anweisungen bzw. Rezepten erfüllen, sowie auf ihre weiteren
+3
+Die Aufzeichnungspflicht von Angehörigen anderer Gesundheitsberufe beschränkt sich auf Tätigkeiten, die sie aufgrund von ärztlichen Anweisungen bzw. Rezepten erfüllen, sowie auf ihre weiteren
 bewilligungspflichtigen Tätigkeiten zugunsten von kranken bzw.
 beeinträchtigten Personen.
+
 § 36
-Die Aufzeichnungen müssen durch angemessene organisatori- Aufbewahsche und technische Massnahmen gegen unbefugte Einsicht, un- rungspflicht
+1 Die Aufzeichnungen müssen durch angemessene organisatoriAufbewahsche und technische Massnahmen gegen unbefugte Einsicht, un- rungspflicht
 befugtes Bearbeiten und gegen Verlust geschützt werden.
 2 Die Aufzeichnungen einschliesslich der entsprechenden Datenträger bleiben im Eigentum der verantwortlichen Leistungserbringer.
 3 Krankengeschichten im Sinne von § 35 Abs. 2 sind während mindestens zehn Jahren nach Abschluss der letzten Behandlung aufzubewahren. Für andere Aufzeichnungen gilt eine Aufbewahrungspflicht von fünf Jahren.
-1
 
 § 37
 1 Geben Personen in Medizinalberufen gemäss MedBG ihre BeUmgang mit
 rufstätigkeit auf, so sind die Krankengeschichten einer von der Pa- Krankengetientin bzw. vom Patienten durch schriftliche Zustimmung bezeich- schichten bei
 Aufgabe der
 neten Medizinalperson, die weiterhin beruflich aktiv ist, zu überge- Berufstätigkeit
-ben. Die Berufsaufgabe ist zu publizieren. Personen, deren letzte
-Behandlung weniger als fünf Jahre zurückliegt, sind persönlich zu
-informieren, soweit die aktuellen Adressen bekannt sind.
-2 Aufzeichnungen, für die eine Übergabe im Sinne von Abs. 1 nicht
-zustande kommt, sind von der Leistungserbringerin bzw. vom Leistungserbringer selbst unter Beachtung der Sorgfaltspflichten und
-Fristen gemäss § 36 zu archivieren und zugänglich zu halten.
-3
-Ist eine private Archivierung nicht möglich, sind die Aufzeichnungen einer geeigneten Institution zu übergeben, welche die Zugänglichkeit der Aufzeichnungen unter Wahrung des Patientengeheimnisses für die Dauer der Aufbewahrungspflicht sicherstellen kann.
-Die Kosten einer derartigen Archivierung gehen zu Lasten der Leistungserbringerin bzw. des Leistungserbringers.
-4 Aktenübergaben im Sinne von Abs. 3 sind dem Kantonsärztlichen
-Dienst zu melden. Dieser kann eine anderweitige Aufbewahrung
 
 Schaffhauser Rechtsbuch 1997
 
@@ -616,22 +626,33 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Gesundheitsgesetz (GesV)
 
+ben. Die Berufsaufgabe ist zu publizieren. Personen, deren letzte
+Behandlung weniger als fünf Jahre zurückliegt, sind persönlich zu
+informieren, soweit die aktuellen Adressen bekannt sind.
+2 Aufzeichnungen, für die eine Übergabe im Sinne von Abs. 1 nicht
+zustande kommt, sind von der Leistungserbringerin bzw. vom Leistungserbringer selbst unter Beachtung der Sorgfaltspflichten und
+Fristen gemäss § 36 zu archivieren und zugänglich zu halten.
+3 Ist eine private Archivierung nicht möglich, sind die Aufzeichnungen einer geeigneten Institution zu übergeben, welche die Zugänglichkeit der Aufzeichnungen unter Wahrung des Patientengeheimnisses für die Dauer der Aufbewahrungspflicht sicherstellen kann.
+Die Kosten einer derartigen Archivierung gehen zu Lasten der Leistungserbringerin bzw. des Leistungserbringers.
+4 Aktenübergaben im Sinne von Abs. 3 sind dem Kantonsärztlichen
+Dienst zu melden. Dieser kann eine anderweitige Aufbewahrung
 anordnen, wenn die gewählte Institution den Anforderungen nicht
 genügt.
 § 38
 Schweigepflicht
 
+1
 Alle in bewilligungspflichtigen Bereichen des Gesundheitswesens
 tätigen Personen unterliegen dem Berufsgeheimnis gemäss Art. 13
 Abs. 1 lit. f und Art. 15 GesG.
-2 Die in Art. 321 Ziff. 1 des Schweizerischen Strafgesetzbuches
+2
+Die in Art. 321 Ziff. 1 des Schweizerischen Strafgesetzbuches
 10)
 (StGB) genannten Personen unterliegen der Schweigepflicht.
 3 Die Entbindung von der Schweigepflicht verpflichtet die entbundene Person nicht, ein Geheimnis zu offenbaren.
 4 Über die Entbindung von der Schweigepflicht entscheidet das
 Departement des Innern aufgrund eines schriftlichen Gesuches der
 zu entbindenden Person.
-1
 
 V. Patientenrechte
 § 39
@@ -645,22 +666,10 @@ Sinne des GesG.
 Einsichtsrecht in
 die Krankengeschichte
 
-1
-Den Patientinnen und Patienten wird unter Vorbehalt von Art. 41
-Abs. 2 GesG Einsicht in sämtliche zur Krankengeschichte gehörenden Unterlagen gewährt. Auf Wunsch erläutern die behandelnden Ärztinnen und Ärzte die Aufzeichnungen und Unterlagen.
-2 Die Einsicht erfolgt in der Regel unentgeltlich. Für die Anfertigung
-von Kopien, für Abklärungen, die einen erheblichen Verwaltungsaufwand auslösen, sowie bei wiederholter Einsichtnahme in derselben Angelegenheit können kostendeckende Gebühren erhoben
-werden.
-
-§ 41
-Herausgabe
-und Vernichtung
-der Krankengeschichte
-
 14
 
-Nach Ablauf der Mindestaufbewahrungsfrist können Patientinnen
-und Patienten die Vernichtung oder die Herausgabe der Aufzeichnungen verlangen, wenn für deren weitere Aufbewahrung im Interesse der Patientin oder des Patienten oder der öffentlichen Gesundheit kein Bedarf mehr besteht.
+1 Den Patientinnen und Patienten wird unter Vorbehalt von Art. 41
+Abs. 2 GesG Einsicht in sämtliche zur Krankengeschichte gehö-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -668,14 +677,21 @@ Verordnung zum Gesundheitsgesetz (GesV)
 
 810.102
 
+renden Unterlagen gewährt. Auf Wunsch erläutern die behandelnden Ärztinnen und Ärzte die Aufzeichnungen und Unterlagen.
+2 Die Einsicht erfolgt in der Regel unentgeltlich. Für die Anfertigung
+von Kopien, für Abklärungen, die einen erheblichen Verwaltungsaufwand auslösen, sowie bei wiederholter Einsichtnahme in derselben Angelegenheit können kostendeckende Gebühren erhoben
+werden.
+§ 41
+Nach Ablauf der Mindestaufbewahrungsfrist können Patientinnen Herausgabe
+und Patienten die Vernichtung oder die Herausgabe der Aufzeich- und Vernichtung
+nungen verlangen, wenn für deren weitere Aufbewahrung im Inte- der Krankengeschichte
+resse der Patientin oder des Patienten oder der öffentlichen Gesundheit kein Bedarf mehr besteht.
 § 42
-1
-Die Einsicht in die Krankengeschichte durch Dritte und die Ertei- Einsichtsrecht
+1 Die Einsicht in die Krankengeschichte durch Dritte und die ErteiEinsichtsrecht
 lung von Auskünften an Dritte richtet sich nach Art. 41 Abs. 3 und Auskünfte
 an Dritte
 GesG.
-2
-Die Institution kann die Einsicht durch Vertreterinnen und Vertreter von Patientinnen und Patienten vom schriftlichen Nachweis ihrer Berechtigung abhängig machen.
+2 Die Institution kann die Einsicht durch Vertreterinnen und Vertreter von Patientinnen und Patienten vom schriftlichen Nachweis ihrer Berechtigung abhängig machen.
 3 Bei urteilsunfähigen Patientinnen und Patienten steht das Recht
 auf Einsicht und Auskunft der Vertretung gemäss § 39 zu.
 4 Bei verstorbenen Patientinnen und Patienten können die in Art.
@@ -688,17 +704,9 @@ Einer übergangsrechtlichen Bewilligung im Sinne von Art. 53 GesG Tätigkeitsber
 heilkunde, der Homöopathie oder der Traditionellen Chinesischen
 Medizin betätigt.
 § 44
-1 Die nachfolgenden Prüfungsabschlüsse werden als Nachweis eiFachliche Voraussetzungen
+1
+Die nachfolgenden Prüfungsabschlüsse werden als Nachweis ei- Fachliche Voraussetzungen
 ner hinlänglichen fachlichen Qualifikation anerkannt:
-a) Traditionelle Europäische Naturheilkunde: Qualitätslabel der
-NVS / Schulprüfungs- und Anerkennungskommission SPAK;
-b) Homöopathie: Prüfung des Vereins Schweizerische Homöopathie Prüfung (shp);
-c) Traditionelle Chinesische Medizin und Akupunktur: Prüfung der
-Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin (SBO-TCM).
-2 Das Gesundheitsamt kann Prüfungen oder Zulassungen anderer
-landesweit anerkannter Organisationen anerkennen, insbesondere
-den Eintrag ins Erfahrungsmedizinische Register (EMR) oder die
-Anerkennung durch die Schweizerische Stiftung für Komplementärmedizin (ASCA) in einzelnen Methoden bzw. Methodengruppen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -710,40 +718,54 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Gesundheitsgesetz (GesV)
 
+a) Traditionelle Europäische Naturheilkunde: Qualitätslabel der
+NVS / Schulprüfungs- und Anerkennungskommission SPAK;
+b) Homöopathie: Prüfung des Vereins Schweizerische Homöopathie Prüfung (shp);
+c) Traditionelle Chinesische Medizin und Akupunktur: Prüfung der
+Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin (SBO-TCM).
+2 Das Gesundheitsamt kann Prüfungen oder Zulassungen anderer
+landesweit anerkannter Organisationen anerkennen, insbesondere
+den Eintrag ins Erfahrungsmedizinische Register (EMR) oder die
+Anerkennung durch die Schweizerische Stiftung für Komplementärmedizin (ASCA) in einzelnen Methoden bzw. Methodengruppen.
+§ 45
 Befugnisse der
 Naturheilpraktikerinnen und praktiker
 
-Die Naturheilpraktikerin bzw. der Naturheilpraktiker berät und behandelt Personen mit Gesundheitsstörungen im Rahmen der in ihrer bzw. seiner Ausbildung erworbenen Qualifikationen namentlich
+1 Die Naturheilpraktikerin bzw. der Naturheilpraktiker berät und behandelt Personen mit Gesundheitsstörungen im Rahmen der in ihrer bzw. seiner Ausbildung erworbenen Qualifikationen namentlich
 auf der Grundlage folgender Verfahren:
 a) Phytotherapie;
 b) physikalische Anwendungen;
 c) Diäten;
 d) Homöopathie.
-2 Die Verwendung und Abgabe von Heilmitteln richtet sich nach
+2
+Die Verwendung und Abgabe von Heilmitteln richtet sich nach
 den Bestimmungen der eidgenössischen Heilmittelgesetzgebung
 und der kantonalen Heilmittelverordnung.
-
-§ 45
-1
 
 § 46
 Verbote für Naturheilpraktikerinnen und praktiker
 
-1 Der Naturheilpraktikerin bzw. dem Naturheilpraktiker sind insbesondere untersagt:
+16
+
+1
+Der Naturheilpraktikerin bzw. dem Naturheilpraktiker sind insbesondere untersagt:
 a) chirurgische Eingriffe;
 b) geburtshilfliche Verrichtungen;
 c) Manipulationen an der Wirbelsäule und am Bewegungsapparat;
 d) Injektionen, Blutentnahmen und andere die Haut oder Schleimhaut verletzende Massnahmen;
 e) Behandlung von übertragbaren Krankheiten.
-2 Die Verwendung des Titels Naturärztin bzw. Naturarzt oder sonstiger irreführender Berufsbezeichnungen ist untersagt.
+2
+Die Verwendung des Titels Naturärztin bzw. Naturarzt oder sonstiger irreführender Berufsbezeichnungen ist untersagt.
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Gesundheitsgesetz (GesV)
+
+810.102
 
 VII. Übergangs- und Schlussbestimmungen
 § 47
-Übergangsbestimmungen
-
-16
-
-1 Die nach altem Recht gewählten Bezirksärzte wirken als Amtsärzte im Sinne des neuen Rechts. Sie nehmen ihre Aufgaben zu den
+1 Die nach altem Recht gewählten Bezirksärzte wirken als AmtsärzÜbergangsbete im Sinne des neuen Rechts. Sie nehmen ihre Aufgaben zu den stimmungen
 bisherigen Konditionen wahr, so lange keine abweichenden Regelungen getroffen bzw. vereinbart werden.
 2 Die nach altem Recht gewählten Schulärztinnen und -ärzte behalten ihre Funktionen zu den bisherigen Konditionen bei, so lange
 keine abweichenden Regelungen getroffen bzw. vereinbart werden.
@@ -752,12 +774,6 @@ und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen
 11)
 ist das Gesundheitsamt (Humanmedizin) bzw. das Ve(BGMD)
 terinäramt (Tiermedizin) für die Meldung gemäss § 23 Abs. 1 zuständig.
-
-Schaffhauser Rechtsbuch 1997
-
-Verordnung zum Gesundheitsgesetz (GesV)
-
-810.102
 
 § 48
 Die folgenden Erlasse werden aufgehoben:
@@ -770,10 +786,10 @@ SHR 811.005);
 e) Verordnung über Heilversuche und wissenschaftliche Versuche
 am Menschen (SHR 812.112).
 § 49
-1 Diese Verordnung tritt rückwirkend auf den 1. Januar 2013 in
-Inkrafttreten
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2013 in Inkrafttreten
 Kraft.
 2 Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
+1
 
 Fussnoten:
 1) SHR 810.100.
@@ -782,13 +798,6 @@ Fussnoten:
 4) SHR 210.100.
 5) SHR 812.201.
 6) SHR 812.113.
-7) SR 0.631.112.136.
-8) SR 935.81.
-9) SR 943.02.
-10) SR 311.0.
-11) BBl 2012 9733.
-12) Amtsblatt 2013, S. 331.
-
 Schaffhauser Rechtsbuch 1997
 
 1/2014
@@ -797,8 +806,26 @@ Schaffhauser Rechtsbuch 1997
 
 810.102
 
-18
-
 Verordnung zum Gesundheitsgesetz (GesV)
+
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+
+SR 0.631.112.136.
+SR 935.81.
+SR 943.02.
+SR 311.0.
+BBl 2012 9733.
+Amtsblatt 2013, S. 331.
+Eingefügt durch RRB vom 13. August 2013, in Kraft getreten am 5.
+Juli 2013 (Amtsblatt 2013, S. 1171).
+14) SR 832.103.
+
+18
 
 Schaffhauser Rechtsbuch 1997
