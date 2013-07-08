@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/172970/fr"
+version: "2013-07-09"
+source: "https://www.lexfind.ch/tolv/172971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -529,7 +529,7 @@ Paiement
 
 Chapitre XII Taxes
 Art. 33(12) Tarifs
-Listes de données personnelles (art. 3A)
+Listes de données personnelles (art. 3B)(15)
 
 1 Le service fournit les listes de données personnelles exclusivement sous forme de fichier électronique et pour un montant de 100 F par fichier.
 Expédition (art. 62, al. 2, de la loi)
@@ -1608,6 +1608,12 @@ a. : 10/c, 10/d, 10/e, 10/f
 24.04.2013
 
 01.06.2013
+
+15. n.t. : rectification selon 7C/1, B 2 05 (33/1 (sous-note))
+
+09.07.2013
+
+09.07.2013
 
 Modifications :
 
