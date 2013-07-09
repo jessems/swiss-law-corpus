@@ -4,8 +4,8 @@ sr: "0.974.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/546"
 title: "Übereinkommen von Tampere vom 18. Juni 1998 über die Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und Katastrophenhilfseinsätze"
 lang: "de"
-version: "2005-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20050108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-546-20050108-de-pdf-a.pdf"
+version: "2013-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20130710/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-546-20130710-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Tampere (Finnland) am 18. Juni 1998
 Schweizerische Ratifikationsurkunde hinterlegt am 24. April 2002
 Für die Schweiz in Kraft getreten am 8. Januar 2005
 
-(Stand am 8. Januar 2005)
+(Stand am 10. Juli 2013)
 
 Die Vertragsstaaten dieses Übereinkommens
 in der Erkenntnis, dass das Ausmass, die Komplexität, die Häufigkeit und die Auswirkungen von Katastrophen dramatisch zunehmen und besonders schwerwiegende
@@ -120,8 +120,7 @@ der um Unterstützung im Bereich der Telekommunikation gemäss diesem
 
 4.
 
-«Dieses Übereinkommen»: das Übereinkommen von Tampere über die
-Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und
+«Dieses Übereinkommen»: das Übereinkommen von Tampere über die Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und
 Katastrophenhilfseinsätze;
 
 5
@@ -140,19 +139,19 @@ sie auf einen Unfall, ein Naturereignis oder menschliches Handeln zurückzuführ
 «Katastrophenschutz»: Massnahmen, die dazu bestimmt sind, Katastrophen
 zu verhindern, vorherzusagen, sich auf sie vorzubereiten, auf sie zu reagieren, sie zu überwachen und ihre Auswirkungen zu lindern;
 
+8.
+
+«Gefahr für die Gesundheit»: ein plötzlicher Ausbruch einer ansteckenden
+Krankheit, wie einer Epidemie oder Pandemie, oder ein anderer Umstand,
+
 3
 
 0.974.12
 
 Technische und wissenschaftliche Zusammenarbeit
 
-8.
-
-«Gefahr für die Gesundheit»: ein plötzlicher Ausbruch einer ansteckenden
-Krankheit, wie einer Epidemie oder Pandemie, oder ein anderer Umstand,
 der eine bedeutende Bedrohung für Leben und Gesundheit von Menschen
 darstellt und eine Katastrophe auslösen könnte;
-
 9.
 
 «Naturgefahr»: ein Ereignis oder ein Prozess, der eine Katastrophe auslösen
@@ -165,8 +164,8 @@ Katastrophenhilfe und/oder mit der Bereitstellung von Telekommunikationsmitteln 
 einschliesslich der Nichtregierungsorganisationen und der Rotkreuz- und
 Rothalbmondbewegung, die sich mit Katastrophenschutz und Katastrophenhilfe und/oder mit der Bereitstellung von Telekommunikationsmitteln für
 Katastrophenschutz und Katastrophenhilfe befassen;
-12. «Katastrophenhilfseinsätze»: Aktivitäten, die dazu bestimmt sind, bei
-Katastrophen die Zahl der Todesopfer, menschliches Leid und die Schädigung von Gütern und/oder der Umwelt zu verringern;
+12. «Katastrophenhilfseinsätze»: Aktivitäten, die dazu bestimmt sind, bei Katastrophen die Zahl der Todesopfer, menschliches Leid und die Schädigung
+von Gütern und/oder der Umwelt zu verringern;
 13. «Unterstützung im Bereich der Telekommunikation»: die Bereitstellung von
 Telekommunikationsmitteln oder anderen Mitteln und weitere Unterstützung, die den Einsatz von Telekommunikationsmitteln erleichtern soll;
 14. «Telekommunikationsmittel»: Personal, Einrichtungen, Material, Informationen, Schulung, Funkfrequenzbänder, Netz- oder Übermittlungskapazitäten oder andere Mittel, die für die Telekommunikation notwendig sind;
@@ -181,17 +180,17 @@ gemäss Artikel 3, 4, 6, 7, 8 und 9.
 2. Der Nothilfekoordinator bemüht sich um die Zusammenarbeit mit anderen einschlägigen Organisationen der Vereinten Nationen, insbesondere mit der Internationalen Fernmeldeunion (ITU), um sie bei der Erfüllung der im Übereinkommen
 genannten Ziele, insbesondere bei Aufgaben nach Artikel 8 und 9, zu unterstützen
 und die nötige technische Unterstützung gemäss den Zielsetzungen dieser Organisationen zu leisten.
+3. Die Aufgaben des Nothilfekoordinators im Rahmen dieses Übereinkommens
+beschränken sich auf die Koordination der internationalen Aktivitäten.
 
 4
 
 Bereitstellung von Telekommunikationsmitteln
 für Katastrophenschutz und Katastrophenhilfseinsätze
 
-0.974.12
-
-3. Die Aufgaben des Nothilfekoordinators im Rahmen dieses Übereinkommens
-beschränken sich auf die Koordination der internationalen Aktivitäten.
 Art. 3
+
+0.974.12
 
 Allgemeine Bestimmungen
 
@@ -233,8 +232,7 @@ können, die die Bereitstellung von Telekommunikationsmitteln für Katastrophens
 
 b)
 
-anderen Vertragsstaaten, anderen Staaten, nichtstaatlichen und zwischenstaatlichen Organisationen Musterabkommen, Praxisleitlinien und andere
-relevante Informationen über die Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und Katastrophenhilfe elektronisch
+anderen Vertragsstaaten, anderen Staaten, nichtstaatlichen und zwischenstaatlichen Organisationen Musterabkommen, Praxisleitlinien und andere relevante Informationen über die Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und Katastrophenhilfe elektronisch
 oder auf einem anderen geeigneten Weg zur Verfügung zu stellen;
 
 c)
@@ -243,16 +241,16 @@ Systeme und Verfahren zur Erfassung und Verbreitung von Informationen
 zu entwickeln, anzuwenden und zu unterhalten, die für die Umsetzung des
 Übereinkommens erforderlich sind; und
 
+d)
+
+die Staaten über die Bedingungen dieses Übereinkommens zu informieren
+und die entsprechende Zusammenarbeit zwischen den Vertragsstaaten zu erleichtern und zu unterstützen.
+
 5
 
 0.974.12
-d)
 
 Technische und wissenschaftliche Zusammenarbeit
-
-die Staaten über die Bedingungen dieses Übereinkommens zu informieren
-und die entsprechende Zusammenarbeit zwischen den Vertragsstaaten zu
-erleichtern und zu unterstützen.
 
 5. Die Vertragsstaaten arbeiten zusammen, um die Fähigkeit von staatlichen, nichtstaatlichen und zwischenstaatlichen Organisationen zu verbessern: durch Strukturierung der Ausbildung in Handhabung und Einsatz von Telekommunikationsausrüstungen sowie durch Kurse bezüglich Entwicklung, Gestaltung und Aufbau von
 Notfallkommunikationseinrichtungen zur Prävention und Überwachung von Katastrophen sowie zur Milderung von deren Folgen.
@@ -287,6 +285,7 @@ zwischenstaatlichen Organisationen anzufordern, und das Recht nichtstaatlicher u
 zwischenstaatlicher Organisationen, den ersuchenden Vertragsstaaten nach dem für
 sie geltenden Recht Unterstützung im Bereich der Telekommunikation gemäss
 diesem Artikel zu leisten.
+7. Eine nichtstaatliche oder zwischenstaatliche Organisation kann kein «ersuchender Vertragsstaat» sein und kann nicht um Unterstützung im Bereich der Telekommunikation gemäss diesem Übereinkommen ersuchen.
 6
 
 Bereitstellung von Telekommunikationsmitteln
@@ -294,7 +293,6 @@ für Katastrophenschutz und Katastrophenhilfseinsätze
 
 0.974.12
 
-7. Eine nichtstaatliche oder zwischenstaatliche Organisation kann kein «ersuchender Vertragsstaat» sein und kann nicht um Unterstützung im Bereich der Telekommunikation gemäss diesem Übereinkommen ersuchen.
 8. Dieses Übereinkommen berührt nicht das Recht eines Vertragsstaates, die Unterstützung im Bereich der Telekommunikation gemäss diesem Übereinkommen auf
 seinem Hoheitsgebiet nach seinem nationalen Recht zu leiten, zu kontrollieren, zu
 koordinieren und zu beaufsichtigen.
@@ -317,8 +315,7 @@ b)
 
 Befreiung von Steuern, Zöllen und sonstigen Abgaben auf Hilfeleistungen
 oder auf Ausrüstung, Material und anderen Gütern, die zur Unterstützung im
-Bereich der Telekommunikation gemäss diesem Übereinkommen in das
-Hoheitsgebiet des ersuchenden Vertragsstaates gebracht oder dort erworben
+Bereich der Telekommunikation gemäss diesem Übereinkommen in das Hoheitsgebiet des ersuchenden Vertragsstaates gebracht oder dort erworben
 wurden. Die Befreiung gilt nicht für Steuern, Zölle und sonstige Abgaben,
 die normalerweise im Preis von Gütern und Dienstleistungen enthalten sind;
 und
@@ -337,6 +334,10 @@ von der Lizenzierung ausgenommen werden.
 3. Der ersuchende Vertragsstaat gewährleistet den Schutz von Personal, Ausrüstung
 und Material, die gemäss diesem Übereinkommen in sein Hoheitsgebiet gebracht
 werden.
+4. Die Eigentumsrechte an Geräten und Material, die in Anwendung dieses Übereinkommens zur Verfügung gestellt werden, werden durch den Einsatz gemäss den
+Bestimmungen dieses Übereinkommens nicht berührt. Der ersuchende Vertragsstaat
+gewährleistet die unverzügliche Rückgabe von Geräten, Material und Eigentum an
+den unterstützenden Vertragsstaat.
 
 7
 
@@ -344,17 +345,12 @@ werden.
 
 Technische und wissenschaftliche Zusammenarbeit
 
-4. Die Eigentumsrechte an Geräten und Material, die in Anwendung dieses Übereinkommens zur Verfügung gestellt werden, werden durch den Einsatz gemäss den
-Bestimmungen dieses Übereinkommens nicht berührt. Der ersuchende Vertragsstaat
-gewährleistet die unverzügliche Rückgabe von Geräten, Material und Eigentum an
-den unterstützenden Vertragsstaat.
 5. Der ersuchende Vertragsstaat verlangt nicht den Einsatz oder Gebrauch der
 Telekommunikationsmittel, die in Anwendung dieses Übereinkommens zur Verfügung gestellt werden, für Zwecke, die nicht direkt mit der Vorhersage, Vorbereitung,
 Bewältigung, Überwachung und Begrenzung von Katastrophen und deren Folgen zu
 tun haben.
 6. Keine Bestimmung dieses Artikels verpflichtet einen ersuchenden Vertragsstaat,
-seinen Staatsangehörigen oder Personen mit ständigem Wohnsitz auf seinem
-Hoheitsgebiet oder Organisationen mit Hauptsitz oder Sitz auf seinem Hoheitsgebiet
+seinen Staatsangehörigen oder Personen mit ständigem Wohnsitz auf seinem Hoheitsgebiet oder Organisationen mit Hauptsitz oder Sitz auf seinem Hoheitsgebiet
 Vorrechte und Immunitäten zu gewähren.
 7. Alle Personen, die in das Hoheitsgebiet eines Vertragsstaates einreisen, um
 Unterstützung im Bereich der Telekommunikation zu leisten oder auf andere Weise
@@ -380,17 +376,17 @@ und rasche Beendigung der Unterstützung, wobei die Auswirkungen der Einstellung
 auf Menschenleben und laufende Katastrophenhilfseinsätze zu berücksichtigen sind.
 2. Vertragsstaaten, die gemäss diesem Übereinkommen Unterstützung im Bereich
 der Telekommunikation erhalten oder geleistet haben, bleiben auch nach der Einstellung der Unterstützung an die Bestimmungen dieses Übereinkommens gebunden.
+3. Jeder Vertragsstaat, der die Einstellung der Unterstützung im Bereich der Telekommunikation verlangt, setzt den Nothilfekoordinator davon in Kenntnis. Der
+Nothilfekoordinator leistet die gewünschte und notwendige Hilfe, um die Beendigung der Unterstützung im Bereich der Telekommunikation zu erleichtern.
 
 8
 
 Bereitstellung von Telekommunikationsmitteln
 für Katastrophenschutz und Katastrophenhilfseinsätze
 
-0.974.12
-
-3. Jeder Vertragsstaat, der die Einstellung der Unterstützung im Bereich der Telekommunikation verlangt, setzt den Nothilfekoordinator davon in Kenntnis. Der
-Nothilfekoordinator leistet die gewünschte und notwendige Hilfe, um die Beendigung der Unterstützung im Bereich der Telekommunikation zu erleichtern.
 Art. 7
+
+0.974.12
 
 Zahlung oder Rückzahlung von Kosten oder Gebühren
 
@@ -405,15 +401,13 @@ die Bedingungen für eine Zahlung oder Rückzahlung;
 
 b)
 
-die Höhe einer solchen Zahlung oder Rückzahlung und die Art, wie die
-Höhe des Betrags berechnet werden soll; und
+die Höhe einer solchen Zahlung oder Rückzahlung und die Art, wie die Höhe des Betrags berechnet werden soll; und
 
 c)
 
 alle anderen Bestimmungen, Bedingungen oder Beschränkungen, die auf
-diese Zahlung oder Rückzahlung anwendbar sind, einschliesslich unter
-anderem der Währung, in der eine solche Zahlung oder Rückzahlung zu
-leisten ist.
+diese Zahlung oder Rückzahlung anwendbar sind, einschliesslich unter anderem der Währung, in der eine solche Zahlung oder Rückzahlung zu leisten
+ist.
 
 3. Die Bedingungen gemäss Absatz 2 Buchstabe b und c dieses Artikels gelten als
 erfüllt, wenn auf veröffentlichte Gebühren, Tarife oder Preise hingewiesen wird.
@@ -428,11 +422,15 @@ Bedingungen erteilt hat, die von einem unterstützenden Vertragsstaat im Rahmen
 von Absatz 2 dieses Artikels aufgestellt wurden.
 6. Wenn die Bereitstellung von Unterstützung im Bereich der Telekommunikation
 laut diesem Artikel ordnungsgemäss von der Zahlung oder Rückzahlung von Kosten
-oder Gebühren abhängig gemacht wurde, ist diese Zahlung oder Rückzahlung
-unverzüglich zu leisten, sobald der unterstützende Vertragsstaat darum ersucht hat.
+oder Gebühren abhängig gemacht wurde, ist diese Zahlung oder Rückzahlung unverzüglich zu leisten, sobald der unterstützende Vertragsstaat darum ersucht hat.
 7. Geldmittel, die von einem ersuchenden Vertragsstaat im Zusammenhang mit der
 Bereitstellung von Unterstützung im Bereich der Telekommunikation gezahlt oder
 zurückgezahlt werden, dürfen aus dem Hoheitsgebiet des ersuchenden Vertragsstaates frei ausgeführt und weder verzögert ausgezahlt noch zurückgehalten werden.
+8. Bei der Entscheidung, ob die Bereitstellung von Unterstützung im Bereich der
+Telekommunikation von einer Vereinbarung über die Zahlung oder Rückzahlung
+gewisser Kosten oder Gebühren abhängig gemacht werden soll, und bei der Festsetzung der Bedingungen und Beschränkungen, die mit einer solchen Zahlung oder
+Rückzahlung verbunden sind, beachten die Vertragsstaaten neben anderen wichtigen
+Faktoren:
 
 9
 
@@ -440,11 +438,6 @@ zurückgezahlt werden, dürfen aus dem Hoheitsgebiet des ersuchenden Vertragssta
 
 Technische und wissenschaftliche Zusammenarbeit
 
-8. Bei der Entscheidung, ob die Bereitstellung von Unterstützung im Bereich der
-Telekommunikation von einer Vereinbarung über die Zahlung oder Rückzahlung
-gewisser Kosten oder Gebühren abhängig gemacht werden soll, und bei der Festsetzung der Bedingungen und Beschränkungen, die mit einer solchen Zahlung oder
-Rückzahlung verbunden sind, beachten die Vertragsstaaten neben anderen wichtigen
-Faktoren:
 a)
 
 die Grundsätze der Vereinten Nationen für humanitäre Hilfe;
@@ -473,8 +466,7 @@ im betroffenen Gebiet;
 g)
 
 die Möglichkeiten eines von einer Katastrophe, einer Naturgefahr oder von
-einer Gefahr für die Gesundheit betroffenen Vertragsstaates, sich auf das
-Ereignis vorzubereiten oder darauf zu reagieren; und
+einer Gefahr für die Gesundheit betroffenen Vertragsstaates, sich auf das Ereignis vorzubereiten oder darauf zu reagieren; und
 
 h)
 
@@ -490,8 +482,7 @@ Bereich der Telekommunikation für Katastrophenschutz und Katastrophenhilfe einv
 
 b)
 
-die nichtstaatliche oder zwischenstaatliche Organisation, die eine solche
-Unterstützung im Bereich der Telekommunikation bereitstellt, hat dem ersuchenden Vertragsstaat mitgeteilt, dass sie sich durch diesen Artikel und die
+die nichtstaatliche oder zwischenstaatliche Organisation, die eine solche Unterstützung im Bereich der Telekommunikation bereitstellt, hat dem ersuchenden Vertragsstaat mitgeteilt, dass sie sich durch diesen Artikel und die
 Artikel 4 und 5 gebunden fühlt; und
 
 c)
@@ -508,17 +499,10 @@ der Telekommunikation
 1. Jeder Vertragsstaat teilt dem Nothilfekoordinator mit, welche Behörden:
 a)
 
-10
-
 für Fragen im Zusammenhang mit diesem Übereinkommen verantwortlich
 sind und bevollmächtigt sind, Unterstützung im Bereich der Telekommunikation zu beantragen, anzubieten, anzunehmen und zu beenden; und
 
-Bereitstellung von Telekommunikationsmitteln
-für Katastrophenschutz und Katastrophenhilfseinsätze
-
 b)
-
-0.974.12
 
 dafür zuständig sind festzustellen, welche Mittel die öffentliche Verwaltung
 sowie zwischenstaatliche und/oder nichtstaatliche Organisationen zur Verfügung stellen könnten, um den Einsatz von Telekommunikationsmitteln für
@@ -526,8 +510,15 @@ Katastrophenschutz und Katastrophenhilfe, einschliesslich der Bereitstellung
 von Unterstützung im Bereich der Telekommunikation, zu erleichtern.
 
 2. Jeder Vertragsstaat bemüht sich, den Nothilfekoordinator unverzüglich über jede
-Änderung zu informieren, die Auswirkungen auf die gemäss diesem Artikel
-gemachten Angaben hat.
+Änderung zu informieren, die Auswirkungen auf die gemäss diesem Artikel gemachten Angaben hat.
+
+10
+
+Bereitstellung von Telekommunikationsmitteln
+für Katastrophenschutz und Katastrophenhilfseinsätze
+
+0.974.12
+
 3. Der Nothilfekoordinator kann Mitteilungen von nichtstaatlichen oder zwischenstaatlichen Organisationen über ihre Verfahren zur Genehmigung von Unterstützungsangeboten im Bereich der Telekommunikation gemäss diesem Artikel und zu
 deren Beendigung entgegennehmen.
 4. Vertragsstaaten sowie nichtstaatliche oder zwischenstaatliche Organisationen
@@ -563,12 +554,6 @@ Bestimmungen, die die Bewegungsfreiheit von Mitarbeitern einschränken,
 die für die Bedienung der Telekommunikationseinrichtung zuständig sind
 oder für deren effizienten Einsatz wesentlich sind;
 
-11
-
-0.974.12
-
-Technische und wissenschaftliche Zusammenarbeit
-
 d)
 
 Bestimmungen, die den Transport von Telekommunikationsmitteln in das,
@@ -580,6 +565,13 @@ e)
 Verzögerungen bei der Anwendung solcher Bestimmungen.
 
 3. Der Abbau solcher rechtlichen Hindernisse kann unter anderem folgende Massnahmen beinhalten:
+
+11
+
+0.974.12
+
+Technische und wissenschaftliche Zusammenarbeit
+
 a)
 
 Änderung von Bestimmungen;
@@ -611,13 +603,9 @@ Beförderung von Mitarbeitern, Ausrüstung, Material und Informationen im Zusamm
 und Katastrophenhilfe in sein Hoheitsgebiet, aus seinem Hoheitsgebiet oder durch
 sein Hoheitsgebiet im Einklang mit seinem nationalen Recht.
 5. Jeder Vertragsstaat informiert den Nothilfekoordinator und die anderen Vertragsstaaten, direkt oder über den Nothilfekoordinator, über:
-
-12
-
 a)
 
-Massnahmen, die gemäss diesem Übereinkommen zum Abbau oder zur
-Beseitigung solcher rechtlichen Hindernisse getroffen wurden,
+Massnahmen, die gemäss diesem Übereinkommen zum Abbau oder zur Beseitigung solcher rechtlichen Hindernisse getroffen wurden,
 
 b)
 
@@ -626,8 +614,7 @@ Staaten sowie nichtstaatliche und/oder zwischenstaatliche Organisationen
 geltenden Verfahren für den Ausschluss bestimmter für Katastrophenschutz
 und Katastrophenhilfe verwendeter Telekommunikationsmittel aus dem
 Anwendungsbereich dieser Bestimmungen, die vorhergehende Genehmigung oder die beschleunigte Überprüfung dieser Telekommunikationsmittel
-gemäss den geltenden Bestimmungen, die Anerkennung ausländischer
-Typengenehmigungen für diese Telekommunikationsmittel oder die zeitlich
+gemäss den geltenden Bestimmungen, die Anerkennung ausländischer Typengenehmigungen für diese Telekommunikationsmittel oder die zeitlich
 begrenzte Ausserkraftsetzung der üblicherweise geltenden Bestimmungen
 für diese Telekommunikationsmittel; und
 
@@ -636,16 +623,18 @@ c)
 allfällige Bestimmungen, Bedingungen oder Beschränkungen, die mit der
 Anwendung solcher Verfahren verbunden sind.
 
-Bereitstellung von Telekommunikationsmitteln
-für Katastrophenschutz und Katastrophenhilfseinsätze
-
-0.974.12
-
 6. Der Nothilfekoordinator liefert den Vertragsstaaten, anderen Staaten sowie
 nichtstaatlichen und zwischenstaatlichen Organisationen regelmässig und umgehend
 eine aktuelle Liste solcher Massnahmen mit deren Geltungsbereich und gegebenenfalls den Bestimmungen, Bedingungen und Beschränkungen, die mit ihrer Umsetzung im Zusammenhang stehen.
 7. Keine Bestimmung dieses Artikels gestattet eine Verletzung oder Aufhebung von
 Pflichten und Verantwortlichkeiten, die aus dem nationalen Recht, dem Völkerrecht
+12
+
+Bereitstellung von Telekommunikationsmitteln
+für Katastrophenschutz und Katastrophenhilfseinsätze
+
+0.974.12
+
 oder aus bilateralen oder multilateralen Abkommen erwachsen, einschliesslich der
 Pflichten und Verantwortlichkeiten im Zusammenhang mit Zollbestimmungen und
 Ausfuhrbeschränkungen.
@@ -685,26 +674,25 @@ des Internationalen Gerichtshofs für solche Streitigkeiten zum Zeitpunkt der
 Unterzeichnung oder Ratifikation des Übereinkommens, des Beitritts zum
 Übereinkommen oder zu einem späteren Zeitpunkt anerkannt haben.
 
-13
-
-0.974.12
-
-Technische und wissenschaftliche Zusammenarbeit
-
 4. Falls die an der Streitigkeit beteiligten Vertragsstaaten eine Übertragung der
 Streitigkeit an ein Schiedsgericht, dessen Entscheid bindende Wirkung hat, verlangen und diese Streitigkeit beim Internationalen Gerichtshof zur Entscheidung einreichen, so hat die Einreichung beim Internationalen Gerichtshof Vorrang.
 5. Im Falle einer Streitigkeit über die Bereitstellung von Unterstützung im Bereich
 der Telekommunikation gemäss Artikel 4 zwischen einem Vertragsstaat, der um
 Unterstützung im Bereich der Telekommunikation ersucht, und einer nichtstaatlichen oder zwischenstaatlichen Organisation mit Hauptsitz oder Sitz ausserhalb
-seines Hoheitsgebiets kann der Vertragsstaat, in dessen Hoheitsgebiet die nichtstaatliche oder zwischenstaatliche Organisation ihren Hauptsitz oder Sitz hat, die Klage
+seines Hoheitsgebiets kann der Vertragsstaat, in dessen Hoheitsgebiet die nichtstaat13
+
+0.974.12
+
+Technische und wissenschaftliche Zusammenarbeit
+
+liche oder zwischenstaatliche Organisation ihren Hauptsitz oder Sitz hat, die Klage
 der nichtstaatlichen oder zwischenstaatlichen Organisation unterstützen. Der Staat
 kann eine zwischenstaatliche Klage im Sinne dieses Artikels führen, sofern eine
 solche Unterstützung nicht gegen ein bestehendes Abkommen zwischen dem Vertragsstaat und der an der Streitigkeit beteiligten nichtstaatlichen oder zwischenstaatlichen Organisation verstösst.
 6. Bei der Unterzeichnung, Ratifikation, Annahme oder Genehmigung des Übereinkommens oder beim Beitritt zu diesem Übereinkommen kann ein Staat erklären,
 dass er sich durch eines oder beide Streitbeilegungsverfahren gemäss Absatz 3 nicht
 gebunden fühlt. Die anderen Vertragsstaaten sind gegenüber einem Vertragsstaat,
-der eine solche Erklärung abgegeben hat, durch ein Streitbeilegungsverfahren
-gemäss Absatz 3 nicht gebunden.
+der eine solche Erklärung abgegeben hat, durch ein Streitbeilegungsverfahren gemäss Absatz 3 nicht gebunden.
 Art. 12
 
 Inkrafttreten
@@ -727,20 +715,11 @@ c)
 
 Hinterlegung einer Beitrittsurkunde.
 
-3. Das Übereinkommen tritt dreissig (30) Tage nach der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder der endgültigen
-Unterzeichnung durch dreissig (30) Staaten in Kraft.
+3. Das Übereinkommen tritt dreissig (30) Tage nach der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder der endgültigen Unterzeichnung durch dreissig (30) Staaten in Kraft.
 4. Für jeden Staat, der endgültig unterzeichnet oder eine Ratifikations-, Annahme-,
 Genehmigungs- oder Beitrittsurkunde hinterlegt, tritt dieses Übereinkommen dreissig (30) Tage nach der endgültigen Unterzeichnung oder der Zustimmungserklärung
 in Kraft, vorausgesetzt die Bedingungen von Absatz 3 dieses Artikels sind erfüllt.
-
-14
-
-Bereitstellung von Telekommunikationsmitteln
-für Katastrophenschutz und Katastrophenhilfseinsätze
-
 Art. 13
-
-0.974.12
 
 Änderungen
 
@@ -748,6 +727,14 @@ Art. 13
 sie dem Depositar vorlegen, der die Änderungsvorschläge den übrigen Vertragsstaaten zur Zustimmung zukommen lässt.
 2. Die Vertragsstaaten teilen dem Depositar innerhalb von hundertachtzig (180)
 Tagen ab Erhalt mit, ob sie den Änderungsvorschlägen zustimmen oder nicht.
+
+14
+
+Bereitstellung von Telekommunikationsmitteln
+für Katastrophenschutz und Katastrophenhilfseinsätze
+
+0.974.12
+
 3. Jede Änderung, der zwei Drittel der Vertragsstaaten zugestimmt haben, wird in
 einem Protokoll festgehalten, das für die Vertragsstaaten beim Depositar zur Unterzeichnung aufliegt.
 4. Ein Protokoll tritt auf die gleiche Weise wie dieses Übereinkommen in Kraft. Für
@@ -781,13 +768,7 @@ Art. 16
 Depositar
 
 Der Generalsekretär der Vereinten Nationen ist Depositar dieses Übereinkommens.
-
-15
-
-0.974.12
 Art. 17
-
-Technische und wissenschaftliche Zusammenarbeit
 
 Verbindlicher Wortlaut
 
@@ -796,6 +777,13 @@ französischer, russischer und spanischer Wortlaut gleichermassen verbindlich is
 wird beim Depositar hinterlegt. Für die Unterzeichnung in Tampere am 18. Juni
 1998 sind lediglich verbindliche Texte in Englisch, Französisch und Spanisch verfügbar. Der Depositar erarbeitet danach so bald wie möglich verbindliche Texte in
 Arabisch, Chinesisch und Russisch.
+
+15
+
+0.974.12
+
+Technische und wissenschaftliche Zusammenarbeit
+
 Zu Urkund dessen haben die hierzu gehörig Bevollmächtigten dieses Übereinkommen unterzeichnet.
 Geschehen zu Tampere (Finnland), am 18 Juni 1998.
 (Es folgen die Unterschriften)
@@ -807,7 +795,7 @@ Geschehen zu Tampere (Finnland), am 18 Juni 1998.
 Bereitstellung von Telekommunikationsmitteln
 für Katastrophenschutz und Katastrophenhilfseinsätze
 
-Geltungsbereich am 9. Juni 20112
+Geltungsbereich am 10. Juli 20132
 Vertragsstaaten
 
 Ratifikation
@@ -822,6 +810,7 @@ Armenien
 Barbados
 Belgien
 Bulgarien
+Burundi
 Dominica
 Dänemark*
 Färöer
@@ -841,6 +830,7 @@ Libanon
 Liberia
 Liechtenstein
 Litauen
+Luxemburg*
 Marokko
 Montenegro*
 Nicaragua
@@ -848,12 +838,9 @@ Niederlande
 Aruba
 Curaçao
 Sint Maarten
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Oman
-Pakistan
-Panama
-Peru
-Rumänien
-Schweden*
 
 5. Juli
 2007
@@ -865,6 +852,8 @@ Schweden*
 2010 B
 20. Juni
 2000
+23. Januar
+2013
 26. Dezember 2000 B
 2. Juni
 2003
@@ -899,6 +888,8 @@ Schweden*
 8. Juni
 2004 B
 9. Dezember 2004 B
+8. Juni
+2012 B
 11. März
 2003
 21. Juli
@@ -912,16 +903,6 @@ Schweden*
 2001
 6. Juli
 2001
-16. April
-2003
-30. Januar
-2009 B
-5. März
-2003
-27. Oktober
-2003
-17. November 2005
-13. September 2004
 
 4. August
 2007
@@ -933,6 +914,8 @@ Schweden*
 2010
 8. Januar
 2005
+22. Februar
+2013
 8. Januar
 2005
 8. Januar
@@ -969,6 +952,8 @@ Schweden*
 2005
 8. Januar
 2005
+8. Juli
+2012
 8. Januar
 2005
 20. August
@@ -983,22 +968,23 @@ Schweden*
 2005
 8. Januar
 2005
+
+6. Juli
+16. April
+
 8. Januar
-2005
-1. März
-2009
 8. Januar
-2005
-8. Januar
-2005
-17. Dezember 2005
-8. Januar
-2005
 
 2
 
-AS 2011 3855. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
-Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+2001
+2003
+
+2005
+2005
+
+AS 2011 3839 und 2013 2451. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -1015,6 +1001,11 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Pakistan
+Panama
+Peru
+Rumänien
+Schweden*
 Schweiz
 Slowakei
 Spanien*
@@ -1024,10 +1015,19 @@ Tonga
 Tschechische Republik
 Uganda
 Ungarn
+Uruguay
 Venezuela*
 Vereinigtes Königreich*
 Zypern
 
+30. Januar
+2009 B
+5. März
+2003
+27. Oktober
+2003
+17. November 2005
+13. September 2004
 24. April
 2002
 6. Februar
@@ -1045,6 +1045,8 @@ Zypern
 5. September 2002
 7. April
 2004
+19. April
+2012
 13. Mai
 2005
 18. Juni
@@ -1052,37 +1054,47 @@ Zypern
 14. Juli
 2000
 
+1. März
+2009
 8. Januar
+2005
 8. Januar
+2005
+17. Dezember 2005
+8. Januar
+2005
+8. Januar
+2005
+8. Januar
+2005
 29. März
+2006
 8. Januar
+2005
 8. Januar
+2005
 8. Januar
+2005
 8. Januar
+2005
 8. Januar
+2005
 8. Januar
+2005
+19. Mai
+2012
 12. Juni
+2005
 8. Januar
+2005
 8. Januar
+2005
 
 *
 
 18
 
-2005
-2005
-2006
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
