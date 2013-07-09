@@ -4,8 +4,8 @@ sr: "0.974.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/546"
 title: "Convention de Tampere du 18 juin 1998 sur la mise à disposition de ressources de télécommunication pour l'atténuation des effets des catastrophes et pour les opérations de secours en cas de catastrophe"
 lang: "fr"
-version: "2005-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20050108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-546-20050108-fr-pdf-a.pdf"
+version: "2013-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20130710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-546-20130710-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclue à Tampere (Finlande) le 18 juin 1998
 Instrument de ratification déposé par la Suisse le 24 avril 2002
 Entrée en vigueur pour la Suisse le 8 janvier 2005
 
-(Etat le 8 janvier 2005)
+(Etat le 10 juillet 2013)
 
 Les Etats Parties à la présente Convention,
 reconnaissant que les catastrophes sont d’une gravité croissante par leur ampleur,
@@ -842,7 +842,7 @@ effets des catastrophes et pour les opérations de secours en cas de catastrophe
 
 0.974.12
 
-Champ d’application le 9 juin 20111
+Champ d’application le 10 juillet 20131
 Etats parties
 
 Ratification
@@ -856,6 +856,7 @@ Arménie
 Barbade
 Belgique
 Bulgarie
+Burundi
 Canada
 Chypre
 Colombie*
@@ -878,6 +879,7 @@ Liban
 Libéria
 Liechtenstein
 Lituanie
+Luxembourg*
 Maroc
 Monténégro*
 Nicaragua
@@ -891,6 +893,7 @@ Panama
 25 juillet
 2 juillet
 20 juin
+23 janvier
 18 mai
 14 juillet
 12 juin
@@ -913,6 +916,7 @@ Panama
 16 septembre
 8 juin
 9 décembre
+8 juin
 11 mars
 21 juillet
 18 novembre
@@ -930,6 +934,7 @@ Entrée en vigueur
 2003 A
 2010 A
 2000
+2013
 2001
 2000
 2008 A
@@ -952,6 +957,7 @@ Entrée en vigueur
 2005 A
 2004 A
 2004 A
+2012 A
 2003
 2010 A
 1999
@@ -965,6 +971,7 @@ Entrée en vigueur
 8 janvier
 1er août
 8 janvier
+22 février
 8 janvier
 8 janvier
 12 juillet
@@ -987,6 +994,7 @@ Entrée en vigueur
 16 octobre
 8 janvier
 8 janvier
+8 juillet
 8 janvier
 20 août
 8 janvier
@@ -1000,6 +1008,7 @@ Entrée en vigueur
 2005
 2010
 2005
+2013
 2005
 2005
 2008
@@ -1022,6 +1031,7 @@ Entrée en vigueur
 2005
 2005
 2005
+2012
 2005
 2010
 2005
@@ -1030,8 +1040,9 @@ Entrée en vigueur
 2009
 2005
 
-RO 2011 3839. Une version du champ d’application mise à jour est publiée sur le site
-web du DFAE (www.dfae.admin.ch/traites).
+RO 2011 3839, 2013 2451.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 17
 
@@ -1050,6 +1061,8 @@ ratification (Si)
 Pays-Bas
 Aruba
 Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Sint Maarten
 Pérou
 Roumanie
@@ -1061,10 +1074,25 @@ Sri Lanka
 Suisse
 Suède*
 Tonga
+Uruguay
 Venezuela*
 
 6 juillet
 17 juillet
+6 juillet
+
+2001
+2001
+2001
+
+8 janvier
+8 janvier
+8 janvier
+
+2005
+2005
+2005
+
 6 juillet
 6 juillet
 27 octobre
@@ -1077,16 +1105,9 @@ Venezuela*
 24 avril
 13 septembre
 8 mai
+19 avril
 13 mai
 
-*
-
-18
-
-Entrée en vigueur
-
-2001
-2001
 2001
 2001
 2003
@@ -1099,10 +1120,9 @@ Entrée en vigueur
 2002
 2004
 2003 A
+2012
 2005
 
-8 janvier
-8 janvier
 8 janvier
 8 janvier
 8 janvier
@@ -1115,26 +1135,32 @@ Entrée en vigueur
 8 janvier
 8 janvier
 8 janvier
+19 mai
 12 juin
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2012
+2005
+
+*
+
+18
+
+Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
