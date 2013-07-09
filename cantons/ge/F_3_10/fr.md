@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 10"
 title: "Loi sur les manifestations sur le domaine public"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179305/fr"
+version: "2013-07-10"
+source: "https://www.lexfind.ch/tolv/179307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31796"
 format: "pdf"
 ---
@@ -79,10 +79,7 @@ ces coûts.
 Art. 10(2) Dispositions pénales
 Celui qui a omis de requérir une autorisation de manifester, ne s’est pas conformé à sa teneur, a violé l’interdiction édictée à l’article 6, alinéa 1, ou ne s’est pas conformé aux injonctions
 de la police est puni de l’amende jusqu’à 100 000 F.
-Art. 10A(2) Délai de carence
-1 Lorsque le bénéficiaire de l’autorisation de manifester ne respecte pas les conditions et charges posées par l’autorisation, ou lorsque, même sans sa faute, la manifestation donne
-lieu à des atteintes graves aux personnes ou aux biens, le département peut lui refuser toute nouvelle autorisation pendant une période de 1 à 5 ans.
-2 La même mesure s’applique à tout organisateur de fait de la manifestation, même s’il n’est pas le bénéficiaire de l’autorisation de manifester.
+Art. 10A(4)
 Art. 11 Règlement d’application
 Le Conseil d’Etat édicte les dispositions relatives à l’application de la présente loi.
 Art. 12 Entrée en vigueur
@@ -111,8 +108,10 @@ Entrée en vigueur
 21.04.2012
 
 03.09.2012
+10.07.2013
 
 03.09.2012
+10.07.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
@@ -120,3 +119,4 @@ Modifications :
 (d. : 6/2-6 >> 6/3-7) 6/2, 8/2, 10A;
 n.t. : 5/3, 6/4, 10
 3. n.t. : rectification selon 7C/1, B 2 05 (3)
+4. a. : 10A (Arrêt TF 1C_225/2012)
