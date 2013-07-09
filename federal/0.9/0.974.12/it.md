@@ -4,8 +4,8 @@ sr: "0.974.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/546"
 title: "Convenzione di Tampere del 18 giugno 1998 sulla fornitura di risorse di telecomunicazione per l'attenuazione degli effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe"
 lang: "it"
-version: "2005-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20050108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-546-20050108-it-pdf-a.pdf"
+version: "2013-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20130710/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-546-20130710-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclusa a Tampere (Finlandia) il 18 giugno 1998
 Strumento di ratifica depositato dalla Svizzera il 24 aprile 2002
 Entrata in vigore per la Svizzera l’8 gennaio 2005
 
-(Stato 8 gennaio 2005)
+(Stato 10 luglio 2013)
 
 Gli Stati parte della presente Convenzione,
 riconoscendo che le catastrofi sono sempre più gravi per ampiezza, complessità,
@@ -97,7 +97,7 @@ mondiale per la diffusione di elementi d’informazione affidabili e attuali sul
 2
 
 Fornitura di risorse di telecomunicazione per l’attenuazione degli
-effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe.
+effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe
 
 0.974.12
 
@@ -203,7 +203,7 @@ Convenzione si limitano alle attività di coordinamento di portata internazional
 4
 
 Fornitura di risorse di telecomunicazione per l’attenuazione degli
-effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe.
+effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe
 
 Art. 3
 
@@ -316,7 +316,7 @@ materia di telecomunicazione in virtù della presente Convenzione.
 6
 
 Fornitura di risorse di telecomunicazione per l’attenuazione degli
-effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe.
+effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe
 
 0.974.12
 
@@ -413,7 +413,7 @@ del presente articolo.
 8
 
 Fornitura di risorse di telecomunicazione per l’attenuazione degli
-effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe.
+effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe
 
 0.974.12
 
@@ -542,7 +542,7 @@ che non sono Stati e alle organizzazioni intergovernative, a meno che uno Stato
 10
 
 Fornitura di risorse di telecomunicazione per l’attenuazione degli
-effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe.
+effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe
 
 0.974.12
 
@@ -670,7 +670,7 @@ subito dopo la dichiarazione scritta, trasmessa da uno Stato parte a un altro St
 12
 
 Fornitura di risorse di telecomunicazione per l’attenuazione degli
-effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe.
+effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe
 
 0.974.12
 
@@ -760,7 +760,6 @@ strumento di ratifica, accettazione, approvazione o adesione, una volta soddisfa
 condizioni applicabili all’entrata in vigore del protocollo, esso entra in vigore trenta
 (30) giorni dopo la data della firma definitiva o dell’espressione del consenso a
 essere vincolato.
-
 Art. 14
 
 Riserve
@@ -768,10 +767,11 @@ Riserve
 1. Al momento della firma definitiva o della ratifica della presente Convenzione o
 di qualsiasi relativo emendamento, nonché dell’adesione alla Convenzione, uno
 Stato parte può formulare riserve.
+
 14
 
 Fornitura di risorse di telecomunicazione per l’attenuazione degli
-effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe.
+effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe
 
 0.974.12
 
@@ -815,7 +815,7 @@ Fatto a Tampere (Finlandia) il 18 giugno 1998.
 
 Cooperazione tecnica e scientifica
 
-Campo d’applicazione il 9 giugno 20112
+Campo d’applicazione il 10 luglio 20132
 Stati parte
 
 Ratifica Adesione
@@ -828,6 +828,7 @@ Armenia
 Barbados
 Belgio
 Bulgaria
+Burundi
 Canada
 Ceca, Repubblica
 Cipro
@@ -835,7 +836,7 @@ Colombia*
 Danimarca*
 Groenlandia
 Isole Faeröer
-Dominicana, Repubblica
+Dominica
 El Salvador
 Finlandia
 Francia
@@ -849,25 +850,24 @@ Libano
 Liberia
 Liechtenstein
 Lituania
+Lussemburgo*
 Marocco
 Montenegro*
 Nicaragua
 Oman
-Pakistan
-Panama
 Paesi Bassi
 Aruba
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
-Perù
-Romania
-Regno Unito*
 
 5 luglio
 25 marzo
 25 luglio
 2 luglio
 20 giugno
+23 gennaio
 18 maggio
 17 giugno
 14 luglio
@@ -889,31 +889,21 @@ Regno Unito*
 16 settembre
 8 giugno
 9 dicembre
+8 giugno
 11 marzo
 21 luglio
 18 novembre
 16 aprile
-30 gennaio
-5 marzo
 6 luglio
 17 luglio
 6 luglio
-6 luglio
-27 ottobre
-17 novembre
-18 giugno
-
-2
-
-16
-
-Entrata in vigore
 
 2007
 2008 A
 2003 A
 2010 A
 2000
+2013
 2001
 2003
 2000
@@ -935,25 +925,21 @@ Entrata in vigore
 2005 A
 2004 A
 2004 A
+2012 A
 2003
 2010 A
 1999
 2003
-2009 A
-2003
 2001
 2001
 2001
-2001
-2003
-2005
-2003 F
 
 4 agosto
 24 aprile
 8 gennaio
 1° agosto
 8 gennaio
+22 febbraio
 8 gennaio
 8 gennaio
 8 gennaio
@@ -975,18 +961,13 @@ Entrata in vigore
 16 ottobre
 8 gennaio
 8 gennaio
+8 luglio
 8 gennaio
 20 agosto
 8 gennaio
 8 gennaio
-1° marzo
 8 gennaio
 8 gennaio
-8 gennaio
-8 gennaio
-8 gennaio
-8 gennaio
-17 dicembre
 8 gennaio
 
 2007
@@ -994,6 +975,7 @@ Entrata in vigore
 2005
 2010
 2005
+2013
 2005
 2005
 2005
@@ -1015,27 +997,41 @@ Entrata in vigore
 2005
 2005
 2005
+2012
 2005
 2010
 2005
 2005
-2009
-2005
-2005
-2005
-2005
-2005
 2005
 2005
 2005
 
-RU 2011 3854. Una versione aggiornata del campo d’applicazione è pubblicata sul sito
-Internet del DFAE (www.dfae.admin.ch/trattati).
+6 luglio
+6 luglio
+
+2001
+2001
+
+8 gennaio
+8 gennaio
+
+2005
+2005
+
+2
+
+16
+
+Entrata in vigore
+
+RU 2011 3839 e 2013 2451.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.974.12
 
 Fornitura di risorse di telecomunicazione per l’attenuazione degli
-effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe.
+effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe
 
 Stati parte
 
@@ -1044,43 +1040,66 @@ Ratifica Adesione
 Firma senza riserva
 di ratifica (F)
 
+Pakistan
+Panama
+Perù
+Regno Unito*
+Romania
 Saint-Vincent e le Grenadines
 Slovacchia
 Spagna*
 Sri Lanka
-Svizzera
 Svezia*
+Svizzera
 Tonga
 Uganda
 Ungheria
+Uruguay
 Venezuela*
 
+30 gennaio
+5 marzo
+27 ottobre
+18 giugno
+17 novembre
 14 agosto
 6 febbraio
 27 febbraio
 13 ottobre
-24 aprile
 13 settembre
+24 aprile
 8 maggio
 5 settembre
 7 aprile
+19 aprile
 13 maggio
 
 *
 
 Entrata in vigore
 
+2009 A
+2003
+2003
+2003 F
+2005
 2003 A
 2001
 2006 A
 1999
-2002
 2004
+2002
 2003 A
 2002
 2004
+2012
 2005
 
+1° marzo
+8 gennaio
+8 gennaio
+8 gennaio
+17 dicembre
 8 gennaio
 8 gennaio
 29 marzo
@@ -1090,8 +1109,14 @@ Entrata in vigore
 8 gennaio
 8 gennaio
 8 gennaio
+19 maggio
 12 giugno
 
+2009
+2005
+2005
+2005
+2005
 2005
 2005
 2006
@@ -1101,13 +1126,13 @@ Entrata in vigore
 2005
 2005
 2005
+2012
 2005
 
-Riserve e dichiarazioni
+Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 17
 
