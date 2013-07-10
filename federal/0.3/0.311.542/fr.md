@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2012-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20120724/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20120724-fr-pdf-a.pdf"
+version: "2013-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20130711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20130711-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 24 juillet 2011)
+(Etat le 11 juillet 2013)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -538,7 +538,7 @@ Prévention, répression et punition de la traite des personnes. Prot. add.
 
 0.311.542
 
-Champ d’application le 24 juillet 20125
+Champ d’application le 11 juillet 20135
 Etats parties
 
 Ratification
@@ -581,9 +581,9 @@ Chypre
 Colombie*
 Congo (Kinshasa)
 Costa Rica
+Côte d’Ivoire
 Croatie
-Danemark a
-Djibouti
+Cuba*
 
 20 février
 21 août
@@ -620,9 +620,9 @@ Djibouti
 4 août
 28 octobre
 9 septembre
+25 octobre
 24 janvier
-30 septembre
-20 avril
+20 juin
 
 5
 
@@ -663,9 +663,9 @@ Entrée en vigueur
 2004
 2005 A
 2003
+2012 A
 2003
-2003
-2005 A
+2013 A
 
 21 mars
 25 décembre
@@ -702,9 +702,9 @@ Entrée en vigueur
 3 septembre
 27 novembre
 25 décembre
+24 novembre
 25 décembre
-25 décembre
-20 mai
+20 juillet
 
 2004
 2003
@@ -741,11 +741,11 @@ Entrée en vigueur
 2004
 2005
 2003
+2012
 2003
-2003
-2005
+2013
 
-RO 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577 et 2012 4145.
+RO 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -762,6 +762,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Danemark a
+Dominique
+Djibouti
 Egypte
 El Salvador*
 Emirats arabes unis*
@@ -775,6 +778,7 @@ France
 Gabon
 Gambie
 Géorgie
+Ghana
 Grèce*
 Grenade
 Guatemala
@@ -801,11 +805,10 @@ Kiribati
 Koweït
 Laos*
 Lesotho
-Lettonie
-Liban
-Libéria
-Libye
 
+30 septembre
+17 mai
+20 avril
 5 mars
 18 mars
 21 janvier
@@ -819,6 +822,7 @@ Libye
 22 septembre
 5 mai
 5 septembre
+21 août
 11 janvier
 21 mai
 1er avril
@@ -845,15 +849,14 @@ Libye
 12 mai
 26 septembre
 24 septembre
-25 mai
-5 octobre
-22 septembre
-24 septembre
 
 12
 
 Entrée en vigueur
 
+2003
+2013 A
+2005 A
 2004
 2004
 2009 A
@@ -867,6 +870,7 @@ Entrée en vigueur
 2010 A
 2003
 2006
+2012 A
 2011
 2004 A
 2004 A
@@ -893,11 +897,10 @@ Entrée en vigueur
 2006 A
 2003 A
 2003
-2004
-2005
-2004 A
-2004
 
+25 décembre
+16 juin
+20 mai
 4 avril
 17 avril
 20 février
@@ -911,6 +914,7 @@ Entrée en vigueur
 22 octobre
 25 décembre
 5 octobre
+20 septembre
 10 février
 20 juin
 1er mai
@@ -937,11 +941,10 @@ Entrée en vigueur
 11 juin
 25 décembre
 25 décembre
-24 juin
-4 novembre
-22 octobre
-24 octobre
 
+2003
+2013
+2005
 2004
 2004
 2009
@@ -955,6 +958,7 @@ Entrée en vigueur
 2010
 2003
 2006
+2012
 2011
 2004
 2004
@@ -981,10 +985,6 @@ Entrée en vigueur
 2006
 2003
 2003
-2004
-2005
-2004
-2004
 
 Prévention, répression et punition de la traite des personnes. Prot. add.
 
@@ -999,6 +999,10 @@ succession (S)
 
 Entrée en vigueur
 
+Lettonie
+Liban
+Libéria
+Libye
 Liechtenstein
 Lituanie*
 Luxembourg
@@ -1038,11 +1042,11 @@ Pérou
 Philippines
 Pologne
 Portugal
-Qatar*
-République centrafricaine
-République dominicaine
-Roumanie
 
+25 mai
+5 octobre
+22 septembre
+24 septembre
 20 février
 23 juin
 20 avril
@@ -1077,6 +1081,10 @@ Roumanie
 27 juillet
 18 janvier
 
+2004
+2005
+2004 A
+2004
 2008
 2003
 2009
@@ -1111,6 +1119,10 @@ Roumanie
 2005
 2007
 
+24 juin
+4 novembre
+22 octobre
+24 octobre
 21 mars
 25 décembre
 20 mai
@@ -1145,6 +1157,10 @@ Roumanie
 26 août
 18 janvier
 
+2004
+2005
+2004
+2004
 2008
 2003
 2009
@@ -1184,40 +1200,24 @@ Roumanie
 28 mai
 26 septembre
 10 mai
-29 mai
-6 octobre
-5 février
-4 décembre
 
 2010
 2002
 2002
 2003
 2004
-2009 A
-2006 A
-2008
-2002
 
 10 octobre
 25 décembre
 25 décembre
 25 décembre
 9 juin
-28 juin
-5 novembre
-6 mars
-25 décembre
 
 2010
 2003
 2003
 2003
 2004
-2009
-2006
-2008
-2003
 
 13
 
@@ -1232,6 +1232,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Qatar*
+République centrafricaine
+République dominicaine
+Roumanie
 Royaume-Uni
 Russie
 Rwanda
@@ -1247,6 +1251,7 @@ Slovénie
 Suède
 Suisse
 Suriname
+Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
@@ -1264,6 +1269,10 @@ Venezuela
 Vietnam*
 Zambie
 
+29 mai
+6 octobre
+5 février
+4 décembre
 9 février
 26 mai
 26 septembre
@@ -1279,6 +1288,7 @@ Zambie
 1er juillet
 27 octobre
 25 mai
+24 septembre
 8 avril
 8 juillet
 24 mai
@@ -1306,6 +1316,10 @@ c
 
 Entrée en vigueur
 
+2009 A
+2006 A
+2008
+2002
 2006
 2004
 2003
@@ -1321,6 +1335,7 @@ Entrée en vigueur
 2004
 2006
 2007 A
+2012
 2009
 2002 A
 2006
@@ -1338,6 +1353,10 @@ Entrée en vigueur
 2012 A
 2005 A
 
+28 juin
+5 novembre
+6 mars
+25 décembre
 11 mars
 25 juin
 25 décembre
@@ -1353,6 +1372,7 @@ Entrée en vigueur
 31 juillet
 26 novembre
 24 juin
+24 octobre
 8 mai
 25 décembre
 23 juin
@@ -1371,14 +1391,18 @@ Entrée en vigueur
 24 mai
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas aux Iles Féroé et au Groenland.
 Le protocole ne s’applique pas aux Tokélaou.
 Pour le Royaume en Europe.
 
+2009
+2006
+2008
+2003
 2006
 2004
 2003
@@ -1394,6 +1418,7 @@ Pour le Royaume en Europe.
 2004
 2006
 2007
+2012
 2009
 2003
 2006
