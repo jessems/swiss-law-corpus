@@ -4,8 +4,8 @@ sr: "0.672.951.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/333_333_333"
 title: "Convention du 21 janvier 1993 entre la Confédération suisse et le Grand-Duché de Luxembourg en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.)"
 lang: "fr"
-version: "2010-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/333_333_333/20101119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-333_333_333-20101119-fr-pdf-a.pdf"
+version: "2013-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/333_333_333/20130711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-333_333_333-20130711-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19931
 Instruments de ratification échangés le 20 janvier 1994
 Entrée en vigueur le 19 février 1994
 
-(Etat le 19 novembre 2010)
+(Etat le 11 juillet 2013)
 
 Le Conseil fédéral suisse
 et
@@ -127,22 +127,20 @@ l’autre Etat contractant;
 
 g)
 
-l’expression «trafic international» désigne tout transport effectué par un
-navire ou un aéronef exploité par une entreprise dont le siège de direction
-effective est situé dans un Etat contractant, sauf lorsque le navire ou l’aéronef n’est exploité qu’entre des points situés dans l’autre Etat contractant;
+l’expression «trafic international» désigne tout transport effectué par un navire ou un aéronef exploité par une entreprise dont le siège de direction effective est situé dans un Etat contractant, sauf lorsque le navire ou l’aéronef
+n’est exploité qu’entre des points situés dans l’autre Etat contractant;
 
 h)
 
 l’expression «autorité compétente» désigne:
 
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
 
 0.672.951.81
 
 (i)
 
-en ce qui concerne le Luxembourg, le Ministre des Finances ou son
-représentant autorisé;
+en ce qui concerne le Luxembourg, le Ministre des Finances ou son représentant autorisé;
 (ii) en ce qui concerne la Suisse, le Directeur de l’Administration fédérale
 des contributions ou son représentant autorisé.
 2. Pour l’application de la Convention par un Etat contractant, toute expression qui
@@ -169,9 +167,7 @@ l’Etat avec lequel ses liens personnels et économiques sont les plus étroits
 b)
 
 si l’Etat où cette personne a le centre de ses intérêts vitaux ne peut pas être
-déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans
-aucun des Etats, elle est considérée comme un résident de l’Etat où elle
-séjourne de façon habituelle;
+déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans aucun des Etats, elle est considérée comme un résident de l’Etat où elle séjourne de façon habituelle;
 
 c)
 
@@ -276,7 +272,7 @@ exerce son activité (que ce soit par l’intermédiaire d’un établissement s
 
 4
 
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
 
 0.672.951.81
 
@@ -367,15 +363,14 @@ contractant, ou que
 b)
 
 les mêmes personnes participent directement ou indirectement à la direction,
-au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une
-entreprise de l’autre Etat contractant,
+au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une entreprise de l’autre Etat contractant,
 
 et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions convenues ou imposées, qui diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les bénéfices qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais n’ont
 pu l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de
 cette entreprise et imposés en conséquence.
 6
 
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
 
 0.672.951.81
 
@@ -427,8 +422,9 @@ titre des bénéfices qui servent au paiement des dividendes.
 autres parts bénéficiaires à l’exception des créances, ainsi que les revenus d’autres
 2
 
-Nouvelle teneur selon l'art. 1 de l'Avenant du 25 août 2009, approuvé par l'Ass. féd. le
-18 juin 2010 et en vigueur depuis le 19 nov. 2010 (RO 2010 5693 5691; FF 2010 1081).
+Nouvelle teneur selon l’art. 1 de l’Avenant du 25 août 2009, approuvé par l’Ass. féd. le
+18 juin 2010, entré en vigueur par échange de notes le 19 nov. 2010 (RO 2010 5693 5691;
+FF 2010 1081).
 
 7
 
@@ -474,7 +470,7 @@ l’art. 14, suivant les cas, sont applicables.
 
 8
 
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
 
 0.672.951.81
 
@@ -572,14 +568,13 @@ a)
 le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année fiscale considérée,
 et
 
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
 
 0.672.951.81
 
 b)
 
-les rémunérations sont payées par un employeur ou pour le compte d’un
-employeur qui n’est pas un résident de l’autre Etat, et
+les rémunérations sont payées par un employeur ou pour le compte d’un employeur qui n’est pas un résident de l’autre Etat, et
 
 c)
 
@@ -681,7 +676,7 @@ l’art. 14, suivant les cas, sont applicables.
 
 12
 
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
 
 Art. 22
 
@@ -744,16 +739,13 @@ a)
 Lorsqu’un résident de Suisse reçoit des revenus ou possède de la fortune,
 non visés aux sous-paragraphes b) et c), qui sont imposables au Luxembourg
 conformément aux dispositions de la présente Convention, la Suisse exempte
-de l’impôt ces revenus ou cette fortune, mais elle peut, pour calculer le montant de ses impôts sur le reste du revenu ou de la fortune de ce résident,
-appliquer le même taux que si les revenus ou la fortune en question
-n’avaient pas été exemptés. Toutefois, l’exemption ne s’applique aux tantièmes et salaires versés par une des sociétés luxembourgeoises visées à
-l’art. 28 de la présente Convention à un résident de Suisse que pour autant
-qu’une imposition de ces revenus au Luxembourg soit démontrée.
+de l’impôt ces revenus ou cette fortune, mais elle peut, pour calculer le montant de ses impôts sur le reste du revenu ou de la fortune de ce résident, appliquer le même taux que si les revenus ou la fortune en question n’avaient
+pas été exemptés. Toutefois, l’exemption ne s’applique aux tantièmes et salaires versés par une des sociétés luxembourgeoises visées à l’art. 28 de la
+présente Convention à un résident de Suisse que pour autant qu’une imposition de ces revenus au Luxembourg soit démontrée.
 
 b)
 
-Lorsqu’un résident de Suisse reçoit des revenus qui, conformément aux dispositions des art. 10 et 11, sont imposables au Luxembourg, la Suisse
-accorde un dégrèvement à ce résident, à sa demande.
+Lorsqu’un résident de Suisse reçoit des revenus qui, conformément aux dispositions des art. 10 et 11, sont imposables au Luxembourg, la Suisse accorde un dégrèvement à ce résident, à sa demande.
 Ce dégrèvement consiste:
 (i) en l’imputation de l’impôt payé au Luxembourg conformément aux
 dispositions des art. 10 et 11 sur l’impôt suisse qui frappe les revenus
@@ -791,7 +783,7 @@ a)
 
 toutes les personnes physiques qui possèdent la nationalité d’un Etat contractant;
 
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
 
 b)
 
@@ -860,8 +852,7 @@ et que
 
 b)
 
-les autorités compétentes ne parviennent pas à un accord permettant de
-résoudre ce cas en vertu du par. 2 dans un délai de trois ans à compter de la
+les autorités compétentes ne parviennent pas à un accord permettant de résoudre ce cas en vertu du par. 2 dans un délai de trois ans à compter de la
 présentation du cas à l’autorité compétente de l’autre Etat contractant,
 
 les questions non résolues soulevées par ce cas doivent être soumises à arbitrage si la
@@ -883,30 +874,33 @@ Echange de renseignements
 1. Les autorités compétentes des Etats contractants échangent les renseignements
 vraisemblablement pertinents pour appliquer les dispositions de la présente Convention ou pour l’administration ou l’application de la législation interne relative aux
 impôts visés par la Convention, dans la mesure où l’imposition qu’elle prévoit n’est
-pas contraire à la Convention. L’échange de renseignements n’est pas restreint par
-l’art. 1.
+
 3
 
 4
+
 5
 
 16
 
-Nouvelle teneur selon l'art. 2 par. 1 de l'Avenant du 25 août 2009, approuvé par l'Ass. féd.
-le 18 juin 2010 et en vigueur depuis le 19 nov. 2010 (RO 2010 5693 5691; FF 2010
-1081).
-Introduit par l'art. 2 par. 2 de l'Avenant du 25 août 2009, approuvé par l'Ass. féd. le
-18 juin 2010 et en vigueur depuis le 19 nov. 2010 (RO 2010 5693 5691; FF 2010 1081).
-Nouvelle teneur selon l'art. 3 de l'Avenant du 25 août 2009, approuvé par l'Ass. féd. le 18
-juin 2010 et en vigueur depuis le 19 nov. 2010 (RO 2010 5693 5691; FF 2010 1081).
-Selon l'art. 5 par. 3, cette disposition sera applicable en ce qui concerne les années fiscales
-commençant au 1er janv. de l’année civile suivant celle au cours de laquelle ledit avenant
-est entré en vigueur, ou après cette date.
+Nouvelle teneur selon l’art. 2 par. 1 de l’Avenant du 25 août 2009, approuvé par
+l’Ass. féd. le 18 juin 2010, entré en vigueur par échange de notes le 19 nov. 2010
+(RO 2010 5693 5691;
+FF 2010 1081).
+Introduit par l’art. 2 par. 2 de l’Avenant du 25 août 2009, approuvé par l’Ass. féd. le
+18 juin 2010, entré en vigueur par échange de notes le 19 nov. 2010 (RO 2010 5693 5691;
+FF 2010 1081).
+Nouvelle teneur selon l’art. 3 de l’Avenant du 25 août 2009, approuvé par l'Ass. féd. le
+18 juin 2010, entré en vigueur par échange de notes le 19 nov. 2010 (RO 2010 5693 5691;
+FF 2010 1081). Selon l’art. 5 par. 3, cette disp. sera applicable en ce qui concerne les années fiscales commençant au 1er janv. de l’année civile suivant celle au cours de laquelle
+ledit avenant est entré en vigueur, ou après cette date.
 
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
 
 0.672.951.81
 
+pas contraire à la Convention. L’échange de renseignements n’est pas restreint par
+l’art. 1.
 2. Les renseignements reçus en vertu du par. 1 par un Etat contractant sont tenus
 secrets de la même manière que les renseignements obtenus en application de la
 législation interne de cet Etat et ne sont communiqués qu’aux personnes ou autorités
@@ -952,14 +946,14 @@ Agents diplomatiques et fonctionnaires consulaires
 
 1. Les dispositions de la présente Convention ne portent pas atteinte aux privilèges
 fiscaux dont bénéficient les agents diplomatiques ou les fonctionnaires consulaires
-en vertu soit des règles générales du droit des gens, soit des dispositions d’accords
-particuliers.
 17
 
 0.672.951.81
 
 Impôts
 
+en vertu soit des règles générales du droit des gens, soit des dispositions d’accords
+particuliers.
 2. Nonobstant les dispositions de l’art. 4, toute personne physique qui est membre
 d’une mission diplomatique, d’un poste consulaire ou d’une délégation permanente
 d’un Etat contractant qui est situé dans l’autre Etat contractant ou dans un Etat tiers
@@ -973,8 +967,7 @@ pour la fortune située en dehors de cet Etat, et
 
 b)
 
-qu’elle soit soumise dans l’Etat accréditant aux mêmes obligations, en
-matière d’impôts sur l’ensemble de son revenu ou de sa fortune, que les résidents de cet Etat.
+qu’elle soit soumise dans l’Etat accréditant aux mêmes obligations, en matière d’impôts sur l’ensemble de son revenu ou de sa fortune, que les résidents de cet Etat.
 
 3. La présente Convention ne s’applique pas aux organisations internationales, à
 leurs organes ou à leurs fonctionnaires, ni aux personnes qui sont membres d’une
@@ -1015,15 +1008,18 @@ auront été échangés;
 b)
 
 en Suisse:
-(i) aux impôts dus à la source sur les revenus dont la mise en paiement intervient à partir du 1er janvier de l’année au cours de laquelle les instruments de ratification auront été échangés;
 
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
 
 0.672.951.81
 
+(i)
+
+aux impôts dus à la source sur les revenus dont la mise en paiement intervient à partir du 1er janvier de l’année au cours de laquelle les instruments de ratification auront été échangés;
 (ii) aux autres impôts perçus pour les années fiscales commençant le
 1er janvier de l’année au cours de laquelle les instruments de ratification
 auront été échangés et après cette date.
+
 Art. 30
 
 Dénonciation
@@ -1043,8 +1039,7 @@ après le 31 décembre de l’année de la dénonciation;
 b)
 
 en Suisse:
-(i) aux impôts dus à la source sur les revenus dont la mise en paiement
-intervient après le 31 décembre de l’année de la dénonciation;
+(i) aux impôts dus à la source sur les revenus dont la mise en paiement intervient après le 31 décembre de l’année de la dénonciation;
 (ii) aux autres impôts perçus pour des années fiscales commençant après le
 31 décembre de l’année de la dénonciation.
 
@@ -1068,6 +1063,7 @@ Jacques Santer
 Impôts
 
 Protocole6
+
 A l’occasion de la signature de l’Avenant modifiant la Convention en vue d’éviter
 les doubles impositions en matière d’impôts sur le revenu et sur la fortune signée par
 la Confédération suisse et le Grand-Duché de Luxembourg le 21 janvier 1993, les
@@ -1094,31 +1090,37 @@ présenter la demande de renseignements.
 
 b)
 
-Il est entendu que la demande d’assistance administrative prévue à l’art. 26
-ne comprend pas les mesures visant à la simple obtention de preuves (‹pêche
-aux renseignements›).
+Il est entendu que la référence aux renseignements «vraisemblablement pertinents» a pour but de garantir un échange de renseignements en matière fiscale aussi étendu que possible, sans permettre aux Etats contractants d’aller à
+la «pêche aux renseignements» ou de demander des renseignements dont la
+pertinence concernant les affaires fiscales d’un contribuable précis est douteuse. Les renseignements à fournir dans le cadre d’une demande
+d’assistance administrative sont certes des conditions d’ordre procédural importantes pour empêcher la «pêche aux renseignements», mais elles ne doivent pas être interprétées de manière à faire obstacle à un échange effectif de
+renseignements.
 
 c)
 
-Il est entendu que les autorités fiscales de l’Etat requérant fournissent les
-informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles
-présentent une demande de renseignements selon l’art. 26 de la Convention:
-(i) le nom et l’adresse de la ou des personnes visées par le contrôle ou
-l’enquête et, si disponibles, les autres éléments qui facilitent l’identification de cette ou de ces personnes tels que la date de naissance, l’étatcivil ou le numéro d’identification fiscale;
+Il est entendu que les autorités fiscales de l’Etat requérant fournissent les informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles présentent une demande de renseignements selon l’art. 26 de la Convention:
+
+Introduit par l’art. 4 de l’Avenant du 25 août 2009, approuvé par l’Ass. féd. le
+18 juin 2010 (RO 2010 5693 5691; FF 2010 1081). Mis à jour par l’art. 1 du 2e Avenant
+du 11 juil. 2012, approuvé par l’Ass. féd. le 23 déc. 2011, entré en vigueur par échange de
+notes le 11 juil. 2013 (RO 2013 2469 2467; FF 2011 3519).
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Luxembourg
+
+0.672.951.81
+
+(i)
+
+l’identité de la personne faisant l’objet d’un contrôle ou d’une enquête;
+cette identification pouvant être établie par d’autres moyens que le nom
+et l’adresse;
 (ii) la période visée par la demande;
 (iii) une description des renseignements demandés, y compris de leur nature
 et de la forme selon laquelle l’Etat requérant désire recevoir les renseignements de l’Etat requis;
 (iv) l’objectif fiscal qui fonde la demande;
-(v) le nom et l’adresse de toute personne présumée être en possession des
-renseignements requis.
-
-Introduit par l'art. 4 de l'Avenant du 25 août 2009, approuvé par l'Ass. féd. le
-18 juin 2010 et en vigueur depuis le 19 nov. 2010 (RO 2010 5693 5691; FF 2010 1081).
-
-Impôts sur le revenu et sur la fortune – Conv. avec le Luxembourg
-
-0.672.951.81
-
+(v) dans la mesure où ils sont connus, le nom et l'adresse de toute personne
+dont il y a lieu de penser qu’elle est en possession des renseignements
+demandés.
 d)
 
 Il est en outre entendu qu’aucune obligation n’incombe à l’un des Etats
@@ -1132,13 +1134,10 @@ contractant requis demeurent applicables avant que l’information ne soit
 transmise à l’Etat contractant requérant. Il est en outre entendu que cette disposition vise à garantir une procédure équitable au contribuable et non pas à
 éviter ou retarder sans motif le processus d’échange de renseignements.
 
-Art. 5, ch. 2 de l'Avenant du 22 juillet 19977
+Art. 5, ch. 2 de l’Avenant du 22 juillet 19977
 2. Le présent Avenant, qui fait partie intégrante de la Convention et qui introduit en
 outre le Protocole s’y rapportant, entrera en vigueur à la date de la dernière des
 notifications mentionnées au par. 1, et ses dispositions seront applicables:
-
-7
-
 a)
 
 sous réserve de la let. b, aux impôts retenus à la source sur les revenus attribués ou versés à des non-résidents à partir du 1er janvier de l’année civile
@@ -1150,7 +1149,18 @@ aux autres impôts frappant les revenus et les éléments de la fortune pour
 l’année civile suivant l’entrée en vigueur du présent Avenant (y compris
 pour l’exercice commercial correspondant à cette année).
 
+Art. 2, ch. 2 du 2e Avenant du 11 juillet 20128
+2. Le présent Avenant, qui fait partie intégrante de la Convention, entrera en vigueur à la date de la dernière des notifications mentionnées au paragraphe 1, et ses
+dispositions seront applicables dès le 1er jour d’application de l’Avenant du 25 août
+2009 et du Protocole s’y rapportant9, qui modifient la Convention.
+
+7
+8
+9
+
 RO 2010 5691; FF 2010 1081
+RO 2013 2469; FF 2011 3519
+RO 2010 5693
 
 21
 
