@@ -4,8 +4,8 @@ sr: "0.672.951.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/333_333_333"
 title: "Convenzione del 21 gennaio 1993 tra la Confederazione Svizzera e il Granducato di Lussemburgo per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Prot.)"
 lang: "it"
-version: "2010-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/333_333_333/20101119/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-333_333_333-20101119-it-pdf-a.pdf"
+version: "2013-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/333_333_333/20130711/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-333_333_333-20130711-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 29 novembre 19932
 Istrumenti di ratificazione scambiati il 20 gennaio 1994
 Entrata in vigore il 19 febbraio 1994
 
-(Stato 19 novembre 2010)
+(Stato 11 luglio 2013)
 
 Il Consiglio federale svizzero
 e
@@ -109,8 +109,7 @@ il termine «Svizzera» designa la Confederazione Svizzera;
 
 d)
 
-il termine «persona» comprende le persone fisiche, le società e ogni altra
-associazione di persone;
+il termine «persona» comprende le persone fisiche, le società e ogni altra associazione di persone;
 
 e)
 
@@ -402,9 +401,7 @@ Tuttavia, tali dividendi sono imponibili anche nello Stato contraente di cui la
 società che paga i dividendi è residente e in conformità alla legislazione di
 detto Stato, ma, se il beneficiario effettivo dei dividendi è un residente
 dell’altro Stato contraente, l’imposta così applicata non può eccedere:
-(i) il 5 per cento dell’ammontare lordo dei dividendi, se il beneficiario
-effettivo è una società (diversa da una società di persone) che detiene
-direttamente almeno il 10 per cento del capitale della società che paga i
+(i) il 5 per cento dell’ammontare lordo dei dividendi, se il beneficiario effettivo è una società (diversa da una società di persone) che detiene direttamente almeno il 10 per cento del capitale della società che paga i
 dividendi;
 (ii) il 15 per cento dell’ammontare lordo dei dividendi, negli altri casi.
 
@@ -425,8 +422,8 @@ per gli utili con i quali sono pagati i dividendi.
 azioni, da azioni o diritti di godimento, da quote minerarie, da quote di fondatore o
 3
 
-Nuovo testo giusta l’art. 1 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il 18 giu.
-2010 e in vigore dal 19 nov. 2010 (RU 2010 5693 5691; FF 2010 1051).
+Nuovo testo giusta l’art. 1 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il
+18 giu. 2010 e in vigore dal 19 nov. 2010 (RU 2010 5693 5691; FF 2010 1051).
 
 7
 
@@ -715,14 +712,13 @@ Qualora un residente di Lussemburgo ritragga redditi o possieda un patrimonio ch
 Svizzera, il Lussemburgo esenta da imposta detti redditi o detto patrimonio,
 salve le disposizioni delle lettere b) e c), ma può, per determinare l’imposta
 afferente al rimanente reddito o al rimanente patrimonio di questo residente,
-applicare l’aliquota corrispondente all’intero reddito o agli elementi di
-patrimonio senza tener conto dell’esenzione.
+applicare l’aliquota corrispondente all’intero reddito o agli elementi di patrimonio senza tener conto dell’esenzione.
 
 b)
 
 Qualora un residente di Lussemburgo ritragga redditi che giusta le disposizioni degli articoli 10 e 11 sono imponibili in Svizzera, il Lussemburgo concede sull’imposta che preleva sui redditi di detto residente un computo pari
-all’imposta pagata in Svizzera. L’ammontare computato non può tuttavia
-eccedere la frazione dell’imposta, calcolata prima del computo corrispondente ai redditi ritratti in Svizzera.
+all’imposta pagata in Svizzera. L’ammontare computato non può tuttavia eccedere la frazione dell’imposta, calcolata prima del computo corrispondente
+ai redditi ritratti in Svizzera.
 
 c)
 
@@ -747,9 +743,9 @@ Doppia imposizione
 
 detti redditi o detto patrimonio, ma può, per determinare l’imposta afferente
 al rimanente reddito o al rimanente patrimonio di questo residente, applicare
-l’aliquota corrispondente all’intero redelito o all’intero patrimonio, senza
-tener conto dell’esenzione. Questa esenzione non si applica tuttavia ai tantièmes e ai salari versati da una società lussemburghese ai sensi dell’articolo 28 della presente Convenzione ad un residente di Svizzera, a meno che
-non sia provata l’imposizione di questi redditi in Lussemburgo.
+l’aliquota corrispondente all’intero redelito o all’intero patrimonio, senza tener conto dell’esenzione. Questa esenzione non si applica tuttavia ai tantièmes e ai salari versati da una società lussemburghese ai sensi dell’articolo 28
+della presente Convenzione ad un residente di Svizzera, a meno che non sia
+provata l’imposizione di questi redditi in Lussemburgo.
 b)
 
 Qualora un residente di Svizzera ritragga redditi che giusta le disposizioni
@@ -771,8 +767,7 @@ c)
 
 Art. 24
 
-Qualora una società residente di Svizzera riceva dividendi da una società
-residente del Lussemburgo, essa fruisce, per quanto riguarda la riscossione
+Qualora una società residente di Svizzera riceva dividendi da una società residente del Lussemburgo, essa fruisce, per quanto riguarda la riscossione
 dell’imposta svizzera afferente a detti dividendi, dei medesimi vantaggi di
 cui beneficerebbe se la società che paga i dividendi fosse un residente di
 Svizzera.
@@ -781,8 +776,7 @@ Non discriminazione
 1. I nazionali di uno Stato contraente non sono assoggettati nell’altro Stato contraente ad alcuna imposizione o ad alcun obbligo ad essa relativo, diversi o piú onerosi
 di quelli cui sono o potranno essere assoggettati i nazionali di detto altro Stato che si
 trovino nella stessa situazione. La presente disposizione si applica altresì, nonostante
-le disposizioni dell’articolo 1, alle persone che non sono residenti di uno o di
-entrambi gli Stati contraenti.
+le disposizioni dell’articolo 1, alle persone che non sono residenti di uno o di entrambi gli Stati contraenti.
 2. Il termine «nazionali» designa:
 a)
 
@@ -881,13 +875,14 @@ interna di detto Stato e potranno essere rese note soltanto a persone e autorit�
 
 16
 
-Nuovo testo giusta l’art. 2 par. 1 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il 18
-giu. 2010 e in vigore dal 19 nov. 2010 (RU 2010 5693 5691; FF 2010 1051).
-Introdotto dall’art. 2 par. 2 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il 18 giu.
-2010 e in vigore dal 19 nov. 2010 (RU 2010 5693 5691; FF 2010 1051).
-Nuovo testo giusta l’art. 3 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il 18 giu.
-2010 e in vigore dal 19 nov. 2010 (RU 2010 5693 5691; FF 2010 1051). Queste disp. sono
-applicabili per quanto concerne gli anni fiscali che iniziano il 1° gen. dell’anno civile successivo a quello dell’entrata in vigore di detto Acc. agg., o dopo tale data.
+Nuovo testo giusta l’art. 2 par. 1 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il
+18 giu. 2010 e in vigore dal 19 nov. 2010 (RU 2010 5693 5691; FF 2010 1051).
+Introdotto dall’art. 2 par. 2 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il
+18 giu. 2010 e in vigore dal 19 nov. 2010 (RU 2010 5693 5691; FF 2010 1051).
+Nuovo testo giusta l’art. 3 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il
+18 giu. 2010 e in vigore dal 19 nov. 2010 (RU 2010 5693 5691; FF 2010 1051). Queste
+disp. sono applicabili per quanto concerne gli anni fiscali che iniziano il 1° gen. dell’anno
+civile successivo a quello dell’entrata in vigore di detto Acc. agg., o dopo tale data.
 
 Imposte sul reddito e sul patrimonio. Conv. con il Lussemburgo
 
@@ -953,8 +948,8 @@ uno Stato contraente, situati nell’altro Stato contraente o in uno Stato terzo
 che:
 a)
 
-conformemente al diritto internazionale, non sia assoggettata, nello Stato
-accreditatario, ad imposta sui redditi provenienti da fonti esterne a detto Stato o sul patrimonio situato fuori di detto Stato; e
+conformemente al diritto internazionale, non sia assoggettata, nello Stato accreditatario, ad imposta sui redditi provenienti da fonti esterne a detto Stato
+o sul patrimonio situato fuori di detto Stato; e
 
 b)
 
@@ -1079,33 +1074,34 @@ presentare la richiesta di informazioni.
 
 b)
 
-Resta inteso che la domanda di assistenza amministrativa prevista all’articolo 26 non comprende le misure che mirano alla ricerca generalizzata e
-indiscriminata di informazioni («fishing expedition»).
+Resta intesto che il riferimento alle informazioni «verosimilmente rilevanti»
+ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più
+ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca generalizzata e indiscriminata di informazioni («fishing expedition») o di domandare informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. Sebbene le
+informazioni da fornire nella richiesta di assistenza amministrativa costituiscano importanti requisiti procedurali volti a impedire la «fishing expedition», esse non devono essere interpretate in modo da ostacolare uno
+scambio effettivo di informazioni.
 
 c)
 
 Resta inteso che, in occasione della presentazione della richiesta di informazioni secondo l’articolo 26 della Convenzione, le autorità fiscali dello
-Stato richiedente forniscono alle autorità fiscali dello Stato richiesto le
-seguenti informazioni:
-(i) il nome e l’indirizzo della persona o delle persone oggetto del controllo
-o dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti
-l’identificazione della persona o delle persone come la data di nascita,
-lo stato civile, il numero fiscale;
-(ii) il periodo oggetto della domanda;
-(iii) una descrizione delle informazioni ricercate che includa la loro natura e
-la forma in cui lo Stato richiedente desidera ricevere le informazioni
-dallo Stato richiesto;
-(iv) lo scopo fiscale su cui si fonda la domanda;
+Stato richiedente forniscono alle autorità fiscali dello Stato richiesto le seguenti informazioni:
+(i) l’identità della persona oggetto del controllo o dell’inchiesta, fermo restando che questa identificazione può essere effettuata anche in altro
+modo che indicandone il nome e l’indirizzo;
 
-Introdotto dall’art. 4 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il 18 giu. 2010 e
-in vigore dal 19 nov. 2010 (RU 2010 5693 5691; FF 2010 1051).
+Introdotto dall’art. 4 dell’Acc. agg. del 25 ago. 2009, approvato dall’AF il 18 giu. 2010
+(RU 2010 5693 5691; FF 2010 1051). Nuovo testo giusta l’art. 1 del secondo Acc. aggiuntivo dell’11 lug. 2012, approvato dall’AF il 23 dic. 2011 e in vigore per scambio di
+note dall’11 lug. 2013 (RU 2013 2469 2467; FF 2011 3419).
 
 Imposte sul reddito e sul patrimonio. Conv. con il Lussemburgo
 
 0.672.951.81
 
-(v) il nome e l’indirizzo delle persone per cui vi è motivo di ritenere che
-siano in possesso delle informazioni richieste.
+(ii) il periodo oggetto della domanda;
+(iii) una descrizione delle informazioni ricercate che includa la loro natura e
+la forma in cui lo Stato richiedente desidera ricevere le informazioni
+dallo Stato richiesto;
+(iv) lo scopo fiscale su cui si fonda la domanda;
+(v) sempre che le siano noti, il nome e l’indirizzo delle persone per cui vi è
+motivo di ritenere che siano in possesso delle informazioni richieste.
 d)
 
 Resta inteso che, sulla base dell’articolo 26 della Convenzione, gli Stati contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo
@@ -1119,13 +1115,10 @@ Stato contraente richiedente. Resta inoltre inteso che tale disposizione mira a
 garantire una procedura equa per il contribuente e non a evitare o ritardare
 senza motivo la procedura di scambio di informazioni.
 
-Articolo 5 paragrafo 2 dell'Accordo aggiuntivo del 25 agosto 20098
+Articolo 5 paragrafo 2 dell’Accordo aggiuntivo del 25 agosto 20098
 2. Il presente Accordo aggiuntivo, che è parte integrante della Convenzione e che ne
 introduce il relativo Protocollo, entra in vigore alla data dell’ultima notificazione di
 cui al paragrafo 1 e le sue disposizioni sono applicabili:
-
-8
-
 a)
 
 con riserva della lettera b, alle imposte trattenute alla fonte sui redditi pagati
@@ -1138,7 +1131,20 @@ alle altre imposte sul reddito e sul patrimonio per l’anno civile successivo
 all’entrata in vigore del presente Accordo aggiuntivo (compresi gli esercizi
 chiusi in tale anno).
 
+Articolo 2 paragrafo 2 del secondo Accordo aggiuntivo dell’11 luglio
+20129
+2. Il presente Accordo aggiuntivo, che è parte integrante della Convenzione, entra in
+vigore alla data dell’ultima notifica di cui al paragrafo 1 e le sue disposizioni si
+applicano dal primo giorno di applicazione dell’Accordo aggiuntivo del 25 agosto
+200910 e del relativo Protocollo che modificano la Convenzione.
+
+8
+9
+10
+
 RU 2010 5693; FF 2010 1051
+RU 2013 2469; FF 2011 3419
+RU 2010 5693
 
 21
 
