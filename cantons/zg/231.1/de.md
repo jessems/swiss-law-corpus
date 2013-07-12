@@ -3,22 +3,25 @@ jurisdiction: "ZG"
 number: "231.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/107553/de"
+version: "2013-07-13"
+source: "https://www.lexfind.ch/tolv/107570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20353"
 format: "pdf"
 ---
+
+Kanton Zug
 
 231.1
 
 Einführungsgesetz zum Bundesgesetz über
 Schuldbetreibung und Konkurs
-Vom 30. Januar 1997 (Stand 1. Januar 2011)
+(EG SchKG)
+Vom 30. Januar 1997 (Stand 13. Juli 2013)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf Art. 1 der Schlussbestimmungen des Bundesgesetzes vom
-16. Dezember 1994 über Schuldbetreibung und Konkurs1) und auf
-§ 41 Bst. b der Kantonsverfassung2),
+gestützt auf Art. 1 der Schlussbestimmungen vom 16. Dezember 1994 des
+Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs 1)
+und § 41 Bst. b der Kantonsverfassung2), *
 beschliesst:
 
 1. Gebietseinteilung
@@ -83,7 +86,8 @@ Gegen Entscheide der Prüfungskommission kann innert 10 Tagen Beschwerde bei der
 § 6
 Anstellungsverhältnis und Entschädigung
 1
-Die Einwohnergemeinden regeln – soweit nicht Bundesrecht gilt – das Anstellungsverhältnis bzw. die Besoldung der Betreibungsbeamtinnen und -beamten, deren Stellvertretung sowie allfälliger Angestellten.
+Die Einwohnergemeinden regeln – soweit nicht Bundesrecht gilt – das Anstellungsverhältnis bzw. die Besoldung der Betreibungsbeamtinnen und
+-beamten, deren Stellvertretung sowie allfälliger Angestellten.
 2
 Die Entschädigung kann in einer fixen Besoldung für die gesamte Amtstätigkeit oder in den Gebühren gemäss dem vom Bundesrat erlassenen Tarif
 (Sportelsystem) bestehen.
@@ -125,11 +129,14 @@ BGS 154.21
 231.1
 § 10
 
-Schuldbetreibung gegen Gemeinden und andere Körperschaften
-des kantonalen öffentlichen Rechts
+Schuldbetreibung gegen den Kanton Zug sowie gegen
+Gemeinden und andere Körperschaften des kantonalen
+öffentlichen Rechts *
 1
-Bei Schuldbetreibungen gegen Gemeinden und andere Körperschaften des
-kantonalen öffentlichen Rechts übt das Konkursamt die Funktionen des Betreibungsamtes aus.
+Für Schuldbetreibungen gegen den Kanton Zug sowie gegen Gemeinden
+und andere Körperschaften des kantonalen öffentlichen Rechts ist das Betreibungsamt Zug, für solche gegen die Einwohnergemeinde Zug das Betreibungsamt Baar zuständig. *
+2
+Für das Verfahren gegen den Kanton gilt das Bundesgesetz vom 4. Dezember 1947 über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts1) sinngemäss. *
 
 2.3. Die Einzelrichterin bzw. der Einzelrichter am Kantonsgericht
 § 11 *
@@ -137,7 +144,7 @@ Sachliche Zuständigkeit
 1
 Die Einzelrichterin oder der Einzelrichter am Kantonsgericht behandelt im
 summarischen Verfahren alle Geschäfte, die durch Art. 251 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember
-20081) in dieses Verfahren verwiesen werden.
+20082) in dieses Verfahren verwiesen werden.
 § 12 *
 Verfahren
 1
@@ -151,19 +158,23 @@ Die Beschwerdeabteilung ist die kantonale Aufsichtsbehörde zur Überwachung der
 Art. 13 Abs. 1 des Bundesgesetzes. *
 2
 Sie prüft mindestens einmal jährlich die Geschäftsführung der Betreibungsämter und des Konkursamtes. Sie kann diese Aufgabe ganz oder teilweise einem Inspektorat übertragen.
+
+1)
+2)
+
+4
+
+SR 282.11
+SR 272
+
+231.1
 3
+
 Die Prüfung der Rechnungsführung der in die Gemeindeverwaltung integrierten Betreibungsämter durch die gemeindlichen Rechnungsprüfungskommissionen mit Bezug auf die Ablieferung der Gebühren an die Gemeindekasse bleibt vorbehalten.
 4
 Die jährliche Prüfung der Rechnungsführung des Konkursamtes erfolgt,
 soweit diese Aufgabe nicht einem Inspektorat übertragen ist, durch die
 kantonale Finanzkontrolle, die der Beschwerdeabteilung über ihre Ergebnisse Bericht erstattet. *
-1)
-
-4
-
-SR 272
-
-231.1
 § 14
 Als oberes Nachlassgericht
 1
@@ -187,13 +198,6 @@ durch formellen Beschluss der Aufsichtsbehörde zu eröffnen und in welchem die 
 2
 Das Verfahren vor der Beschwerdeabteilung richtet sich nach den Vorschriften des Bundesgesetzes und im Übrigen nach der Zivilprozessordnung1). *
 
-2.5. Haftung
-§ 17
-Grundsatz
-1
-Der Kanton haftet für den Schaden, den die Beamtinnen und Beamten und
-Angestellten, ihre Hilfspersonen, die ausseramtlichen Konkursverwaltungen, die Sachwalterinnen und Sachwalter, Liquidatorinnen und Liquidatoren, die Aufsichts- und Gerichtsbehörden sowie die Polizei bei der Erfüllung der Aufgaben, die ihnen das Bundesgesetz zuweist, widerrechtlich verursachen (Art. 5 Abs. 1 SchKG).
-
 1)
 
 SR 272
@@ -201,6 +205,12 @@ SR 272
 5
 
 231.1
+2.5. Haftung
+§ 17
+Grundsatz
+1
+Der Kanton haftet für den Schaden, den die Beamtinnen und Beamten und
+Angestellten, ihre Hilfspersonen, die ausseramtlichen Konkursverwaltungen, die Sachwalterinnen und Sachwalter, Liquidatorinnen und Liquidatoren, die Aufsichts- und Gerichtsbehörden sowie die Polizei bei der Erfüllung der Aufgaben, die ihnen das Bundesgesetz zuweist, widerrechtlich verursachen (Art. 5 Abs. 1 SchKG).
 § 18
 Anwendbarkeit des Verantwortlichkeitsgesetzes1)
 1
@@ -222,6 +232,13 @@ Kantons eingeschlossen sind.
 2
 Die Aufsichtsbehörde bestimmt die Höhe und Modalitäten der Versicherung und prüft deren Abschluss.
 
+1)
+
+6
+
+BGS 154.11
+
+231.1
 3. Verschiedene Bestimmungen
 § 20
 Depositenanstalten
@@ -237,16 +254,7 @@ Vollstreckbaren Gerichtsurteilen im Sinne von Art. 80 des Bundesgesetzes
 sind gleichgestellt:
 a) Rechtskräftige Entscheide der kantonalen und gemeindlichen Behörden über Verfahrenskosten und Entschädigungen sowie über auferlegte Ordnungsbussen;
 b) rechtskräftige Bussenverfügungen bei Polizeiübertretungen;
-1)
-
-6
-
-BGS 154.11
-
-231.1
-c)
-
-rechtskräftige Entscheide der kantonalen und gemeindlichen Verwaltungsbehörden betreffend Gebühren und Auflage von Steuern.
+c) rechtskräftige Entscheide der kantonalen und gemeindlichen Verwaltungsbehörden betreffend Gebühren und Auflage von Steuern.
 
 4. Schlussbestimmungen
 § 22
@@ -267,10 +275,22 @@ Aufhebung bisherigen Rechts
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden aufgehoben:
 1.
 Die Einführungsbestimmungen zum Bundesgesetz über Schuldbetreibung und Konkurs für den Kanton Zug vom 5. Oktober 18912);
+
+1)
+2)
+
+Gegenstandslos
+GS 7, 200
+
+7
+
+231.1
 2.
+
 Der Regierungsratsbeschluss betreffend die Schuldbetreibung gegen
 Gemeinden und andere Körperschaften des öffentlichen Rechts vom
 29. Oktober 19483).
+
 § 25
 Inkrafttreten
 1
@@ -280,20 +300,17 @@ Kantonsverfassung und der Genehmigung durch den Bund rückwirkend am
 
 Vom Bund genehmigt am: 25. März 1997
 
-1)
-2)
 3)
 
-Gegenstandslos
-GS 7, 200
-GS 16, 159
+8
 
-7
+GS 16, 159
 
 231.1
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+30.01.1997
 26.08.2010
 26.08.2010
 26.08.2010
@@ -303,10 +320,13 @@ Beschluss
 26.08.2010
 26.08.2010
 26.08.2010
-
-8
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
 
 Inkrafttreten
+01.01.1997
 01.01.2011
 01.01.2011
 01.01.2011
@@ -316,8 +336,13 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+13.07.2013
+13.07.2013
+13.07.2013
+13.07.2013
 
 Element
+Erlass
 § 5 Abs. 4
 § 11
 § 12
@@ -327,8 +352,13 @@ Titel 2.4.
 § 14 Abs. 1
 § 15 Abs. 1
 § 16 Abs. 2
+Ingress
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 2
 
 Änderung
+Erstfassung
 eingefügt
 totalrevidiert
 totalrevidiert
@@ -338,8 +368,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 
 GS Fundstelle
+GS 25, 553
 GS 30, 619
 GS 30, 619
 GS 30, 619
@@ -349,12 +384,23 @@ GS 30, 619
 GS 30, 619
 GS 30, 619
 GS 30, 619
+GS 2013/035
+GS 2013/035
+GS 2013/035
+GS 2013/035
+
+9
 
 231.1
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
+Ingress
 § 5 Abs. 4
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 2
 § 11
 § 12
 Titel 2.4.
@@ -364,8 +410,15 @@ Titel 2.4.
 § 15 Abs. 1
 § 16 Abs. 2
 
+10
+
 Beschluss
+30.01.1997
+02.05.2013
 26.08.2010
+02.05.2013
+02.05.2013
+02.05.2013
 26.08.2010
 26.08.2010
 26.08.2010
@@ -376,7 +429,12 @@ Beschluss
 26.08.2010
 
 Inkrafttreten
+01.01.1997
+13.07.2013
 01.01.2011
+13.07.2013
+13.07.2013
+13.07.2013
 01.01.2011
 01.01.2011
 01.01.2011
@@ -387,6 +445,11 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+Erstfassung
+geändert
+eingefügt
+Titel geändert
+geändert
 eingefügt
 totalrevidiert
 totalrevidiert
@@ -398,6 +461,12 @@ geändert
 geändert
 
 GS Fundstelle
+GS 25, 553
+GS 2013/035
+GS 30, 619
+GS 2013/035
+GS 2013/035
+GS 2013/035
 GS 30, 619
 GS 30, 619
 GS 30, 619
@@ -406,6 +475,3 @@ GS 30, 619
 GS 30, 619
 GS 30, 619
 GS 30, 619
-GS 30, 619
-
-9
