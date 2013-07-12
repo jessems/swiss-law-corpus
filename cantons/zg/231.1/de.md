@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "231.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/231.1/versions/913/show_as_json"
+version: "2013-07-13"
+source: "https://bgs.zg.ch/api/de/texts_of_law/231.1/versions/1179/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20353"
 format: "lexwork"
 ---
@@ -13,11 +13,13 @@ format: "lexwork"
 
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
-Vom 30. Januar 1997 (Stand 1. Januar 2011)
+(EG SchKG)
+
+Vom 30. Januar 1997 (Stand 13. Juli 2013)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 1 der Schlussbestimmungen des Bundesgesetzes vom 16. Dezember 1994 über Schuldbetreibung und Konkurs[^1] und auf § 41 Bst. b der Kantonsverfassung[^2],
+gestützt auf Art. 1 der Schlussbestimmungen vom 16. Dezember 1994 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs[^1] und § 41 Bst. b der Kantonsverfassung[^2], \*
 
 beschliesst:
 
@@ -89,15 +91,17 @@ beschliesst:
 
 <sup>1</sup> Das Anstellungsverhältnis der Konkursbeamtin oder des Konkursbeamten, der Stellvertreterin oder des Stellvertreters und der übrigen Angestellten des Konkursamtes richtet sich – soweit das Bundesrecht nichts anderes bestimmt – nach dem Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz)[^3].
 
-###### § 10 Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts
+###### § 10 Schuldbetreibung gegen den Kanton Zug sowie gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts \*
 
-<sup>1</sup> Bei Schuldbetreibungen gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts übt das Konkursamt die Funktionen des Betreibungsamtes aus.
+<sup>1</sup> Für Schuldbetreibungen gegen den Kanton Zug sowie gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts ist das Betreibungsamt Zug, für solche gegen die Einwohnergemeinde Zug das Betreibungsamt Baar zuständig. \*
+
+<sup>2</sup> Für das Verfahren gegen den Kanton gilt das Bundesgesetz vom 4. Dezember 1947 über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts[^4] sinngemäss. \*
 
 ## 2.3. Die Einzelrichterin bzw. der Einzelrichter am Kantonsgericht
 
 ###### § 11 \* Sachliche Zuständigkeit
 
-<sup>1</sup> Die Einzelrichterin oder der Einzelrichter am Kantonsgericht behandelt im summarischen Verfahren alle Geschäfte, die durch Art. 251 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^4] in dieses Verfahren verwiesen werden.
+<sup>1</sup> Die Einzelrichterin oder der Einzelrichter am Kantonsgericht behandelt im summarischen Verfahren alle Geschäfte, die durch Art. 251 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^5] in dieses Verfahren verwiesen werden.
 
 ###### § 12 \* Verfahren
 
@@ -130,7 +134,7 @@ beschliesst:
 
 <sup>1</sup> Der Aussprechung einer Disziplinarmassnahme im Sinne von Art.14 Abs. 2 des Bundesgesetzes hat ein Verfahren vorauszugehen, das durch formellen Beschluss der Aufsichtsbehörde zu eröffnen und in welchem die betroffene Person anzuhören ist.
 
-<sup>2</sup> Das Verfahren vor der Beschwerdeabteilung richtet sich nach den Vorschriften des Bundesgesetzes und im Übrigen nach der Zivilprozessordnung[^5]. \*
+<sup>2</sup> Das Verfahren vor der Beschwerdeabteilung richtet sich nach den Vorschriften des Bundesgesetzes und im Übrigen nach der Zivilprozessordnung[^6]. \*
 
 ## 2.5. Haftung
 
@@ -138,7 +142,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton haftet für den Schaden, den die Beamtinnen und Beamten und Angestellten, ihre Hilfspersonen, die ausseramtlichen Konkursverwaltungen, die Sachwalterinnen und Sachwalter, Liquidatorinnen und Liquidatoren, die Aufsichts- und Gerichtsbehörden sowie die Polizei bei der Erfüllung der Aufgaben, die ihnen das Bundesgesetz zuweist, widerrechtlich verursachen (Art. 5 Abs. 1 SchKG).
 
-###### § 18 Anwendbarkeit des Verantwortlichkeitsgesetzes[^6]
+###### § 18 Anwendbarkeit des Verantwortlichkeitsgesetzes[^7]
 
 <sup>1</sup> Die Bestimmungen des Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) sind massgebend für
 
@@ -173,14 +177,14 @@ beschliesst:
 
 <sup>2</sup> Für den Abschluss einer Haftpflichtversicherung gemäss § 19 wird den Pflichtigen eine Frist von sechs Monaten ab dem Zeitpunkt des Inkrafttretens dieses Gesetzes eingeräumt.
 
-###### § 23 Änderung bisherigen Rechts[^7]
+###### § 23 Änderung bisherigen Rechts[^8]
 
 ###### § 24 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden aufgehoben:
 
-- 1. Die Einführungsbestimmungen zum Bundesgesetz über Schuldbetreibung und Konkurs für den Kanton Zug vom 5. Oktober 1891[^8];
-- 2. Der Regierungsratsbeschluss betreffend die Schuldbetreibung gegen Gemeinden und andere Körperschaften des öffentlichen Rechts vom 29. Oktober 1948[^9].
+- 1. Die Einführungsbestimmungen zum Bundesgesetz über Schuldbetreibung und Konkurs für den Kanton Zug vom 5. Oktober 1891[^9];
+- 2. Der Regierungsratsbeschluss betreffend die Schuldbetreibung gegen Gemeinden und andere Körperschaften des öffentlichen Rechts vom 29. Oktober 1948[^10].
 
 ###### § 25 Inkrafttreten
 
@@ -204,13 +208,21 @@ GS 25, 553
 | 26.08.2010 | 01.01.2011 | § 14 Abs. 1 | geändert | GS 30, 619 |
 | 26.08.2010 | 01.01.2011 | § 15 Abs. 1 | geändert | GS 30, 619 |
 | 26.08.2010 | 01.01.2011 | § 16 Abs. 2 | geändert | GS 30, 619 |
+| 02.05.2013 | 13.07.2013 | Ingress | geändert | GS 2013/035 |
+| 02.05.2013 | 13.07.2013 | § 10 | Titel geändert | GS 2013/035 |
+| 02.05.2013 | 13.07.2013 | § 10 Abs. 1 | geändert | GS 2013/035 |
+| 02.05.2013 | 13.07.2013 | § 10 Abs. 2 | eingefügt | GS 2013/035 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.01.1997 | 01.01.1997 | Erstfassung | GS 25, 553 |
+| Ingress | 02.05.2013 | 13.07.2013 | geändert | GS 2013/035 |
 | § 5 Abs. 4 | 26.08.2010 | 01.01.2011 | eingefügt | GS 30, 619 |
+| § 10 | 02.05.2013 | 13.07.2013 | Titel geändert | GS 2013/035 |
+| § 10 Abs. 1 | 02.05.2013 | 13.07.2013 | geändert | GS 2013/035 |
+| § 10 Abs. 2 | 02.05.2013 | 13.07.2013 | eingefügt | GS 2013/035 |
 | § 11 | 26.08.2010 | 01.01.2011 | totalrevidiert | GS 30, 619 |
 | § 12 | 26.08.2010 | 01.01.2011 | totalrevidiert | GS 30, 619 |
 | Titel 2.4. | 26.08.2010 | 01.01.2011 | geändert | GS 30, 619 |
@@ -223,9 +235,10 @@ GS 25, 553
 [^1]: SR 281.1
 [^2]: BGS 111.1
 [^3]: BGS 154.21
-[^4]: SR 272
+[^4]: SR 282.11
 [^5]: SR 272
-[^6]: BGS 154.11
-[^7]: Gegenstandslos
-[^8]: GS 7, 200
-[^9]: GS 16, 159
+[^6]: SR 272
+[^7]: BGS 154.11
+[^8]: Gegenstandslos
+[^9]: GS 7, 200
+[^10]: GS 16, 159
