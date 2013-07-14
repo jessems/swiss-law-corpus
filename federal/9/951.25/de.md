@@ -4,8 +4,8 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Bundesgesetz vom 6. Oktober 2006 über die Finanzhilfen an Bürgschaftsorganisationen für KMU"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20130101-de-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20130715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20130715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bürgschaftsorganisationen
 
 951.25
 
-vom 6. Oktober 2006 (Stand am 1. Januar 2013)
+vom 6. Oktober 2006 (Stand am 15. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 103 der Bundesverfassung1,
@@ -167,11 +167,7 @@ Finanzierung
 1 Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss zeitlich befris-
 
 tete Rahmenkredite für:
-a.
-
-Eventualverpflichtungen aus der Übernahme von Bürgschaftsverlusten nach
-Artikel 5 Absatz 1;
-
+a.7 …
 b.
 
 nachrangige Darlehen nach Artikel 5 Absatz 2.
@@ -188,7 +184,7 @@ Art. 9
 
 Anerkennung und Überwachung
 
-1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)7
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)8
 
 anerkennt auf Gesuch hin Organisationen, welche die Voraussetzungen nach den
 Artikeln 3 und 4 erfüllen. Die Anerkennung kann mit Auflagen verbunden werden.
@@ -205,7 +201,10 @@ Rechtschutz
 Entscheide des WBF unterliegen der Beschwerde an das Bundesverwaltungsgericht.
 
 7
+8
 
+Aufgehoben durch Ziff. I des BG vom 30. Sept. 2011, mit Wirkung seit 15. Juli 2013
+(AS 2013 2283; BBl 2011 2337).
 Ausdruck gemäss Ziff. I 37 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änderung wurde im ganzen Text vorgenommen.
 
@@ -235,18 +234,18 @@ Art. 13
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Der Bundesbeschluss vom 22. Juni 19498 über die Förderung der gewerblichen
+1 Der Bundesbeschluss vom 22. Juni 19499 über die Förderung der gewerblichen
 
 Bürgschaftsgenossenschaften wird aufgehoben.
 2 Die nachstehenden Gesetze werden wie folgt geändert:
 
-...9
+...10
 Art. 14
 
 Übergangsbestimmung
 
 Für Bürgschaften, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, gilt der
-Bundesbeschluss vom 22. Juni 194910 über die Förderung der gewerblichen Bürgschaftsgenossenschaften.
+Bundesbeschluss vom 22. Juni 194911 über die Förderung der gewerblichen Bürgschaftsgenossenschaften.
 Art. 15
 
 Referendum und Inkrafttreten
@@ -255,14 +254,14 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens:
-Art. 1-12: 15. März 200711
-Art. 13-15: 15. Juli 200712
+Art. 1-12: 15. März 200712
+Art. 13-15: 15. Juli 200713
 
-8
 9
 10
 11
 12
+13
 
 4
 
