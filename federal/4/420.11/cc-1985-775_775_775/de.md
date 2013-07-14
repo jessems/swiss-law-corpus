@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Verordnung vom 10. Juni 1985 zum Forschungs- und Innovationsförderungsgesetz (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20130101-de-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20130715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20130715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Forschungs- und Innovationsförderungsgesetz
 420.11
 
 (Forschungs- und Innovationsförderungsverordnung, V-FIFG)1
-vom 10. Juni 1985 (Stand am 1. Januar 2013)
+vom 10. Juni 1985 (Stand am 15. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16b Absatz 1 Buchstabe d und 32 des Forschungs- und
@@ -216,7 +216,7 @@ periodisch eine Auswahl von Vorschlägen für neue Programme und unterbreitet
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
 Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
 (AS 2004 4263).
 Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
@@ -918,13 +918,11 @@ liche Exzellenz eines Projekts dies rechtfertigen, kann das Staatssekretariat vo
 Grundsatz der Reziprozität absehen, sofern die Träger der Projekte oder Institutionen
 der Forschungsförderung angemessene Mittel zur Verfügung stellen.
 Art. 10g
-
 Leading House
-
-1 Das
-
 Staatssekretariat bezeichnet nach Konsultation der Rektorenkonferenz der
 Schweizer Universitäten (CRUS) und der Rektorenkonferenz der Fachhochschulen
+
+1 Das
 
 44
 45
@@ -1054,21 +1052,27 @@ Art. 10l
 
 Auswahl der Projekte und Entscheid
 
-1 Der nationale Steuerungsausschuss prüft die Projekte unter dem Gesichtspunkt der
+1
 
+Der nationale Steuerungsausschuss prüft die Projekte unter dem Gesichtspunkt der
 schweizerischen Politik im Bereich der wissenschaftlichen Zusammenarbeit.
-2 Die vom nationalen Steuerungsausschuss ausgewählten Projekte werden an die
 
+2
+
+Die vom nationalen Steuerungsausschuss ausgewählten Projekte werden an die
 bilateralen Arbeitsgruppen weitergeleitet, die die Projekte aufgrund der Grundsätze
 in den bilateralen Abkommen, der Prioritäten der bilateralen wissenschaftlichen
 Zusammenarbeit und der von beiden Seiten zur Verfügung gestellten Mittel prüfen.
+
+3
+
 Die von den bilateralen Arbeitsgruppen ausgewählten Projekte werden in einem
 Leistungsvertrag zwischen dem Staatssekretariat und dem Leading House festgehalten. Der Leistungsvertrag vermerkt für jedes Projekt den Inhalt, die Dauer, die
 Finanzierungsmodalitäten und Beträge, die Beteiligung Dritter und das Reporting.
 
-3
+4
 
-4 Das Staatssekretariat teilt den Projektverantwortlichen die Entscheide mit.
+Das Staatssekretariat teilt den Projektverantwortlichen die Entscheide mit.
 
 49
 50
@@ -1512,43 +1516,11 @@ d.
 
 die Kompetenzen der Gesuchstellerinnen und Gesuchsteller, die zur erfolgreichen Durchführung des Projekts erforderlich sind.
 
-4 Ist die beteiligte Forschungsinstitution noch nicht bekannt, so kann ein Umset-
-
-zungspartner vorerst ein Gesuch um eine Kostengutsprache einreichen. Das Gesuch
-muss umfassen:
-
-56
-
-a.
-
-einen Projektbeschrieb, der den Innovationsgehalt, gemessen am aktuellen
-Stand der Forschung und der Technologie sowie an der Konkurrenzsituation
-am Markt, erkennen lässt;
-
-b.
-
-die voraussichtlichen Projektkosten;
-
-c.
-
-die beantragte Kostengutsprache;
-
-d.
-
-die voraussichtlichen Eigenleistungen der Umsetzungspartner.56
-
-Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2013 (AS 2011 3151).
-
-21
-
-420.11
-
-Förderung der Forschung und Innovation
+4 ... 56
 
 Art. 10y
 
-Gewährung von Fördermassnahmen57
+Vertrag über die Gewährung von Fördermassnahmen
 (Art. 16f Abs. 1 und 28a Abs. 1 Bst. c FIFG)
 
 1 Heisst die KTI ein Gesuch um Beiträge oder andere Fördermassnahmen gut, so
@@ -1568,6 +1540,18 @@ die Pflichten der Gesuchstellerinnen und Gesuchsteller.
 schungs- und die Umsetzungspartner eine Vereinbarung über das geistige Eigentum
 und die Nutzungsrechte vorlegen, oder reichen die Forschungs- und die Umsetzungspartner eine solche Vereinbarung vor dem Abschluss des Vertrags nach Absatz
 1 der KTI ein, so muss diese Vereinbarung namentlich festlegen:
+
+56
+
+Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2013 (AS 2011 3151).
+
+21
+
+420.11
+
+Förderung der Forschung und Innovation
+
 a.
 
 dass die Umsetzungspartner im Bereich der Güter und Dienstleistungen, die
@@ -1591,13 +1575,8 @@ aber das Recht der Umsetzungspartner auf die unentgeltliche Nutzung und Verwertu
 4 Die KTI ist über jede im Zusammenhang mit einem laufenden Projekt erfolgte
 
 Patentanmeldung zu informieren.
-5 Heisst die KTI ein Gesuch um Kostengutsprache nach Artikel 10x Absatz 4 gut, so
+5 ...57
 
-sichert sie mit Verfügung einen entsprechenden Höchstbetrag zu und legt die Frist
-fest, innert welcher ein Gesuch nach Artikel 10x Absätze 1–3 eingereicht werden
-muss. Sie kann die Verfügung mit weiteren Bedingungen und Auflagen versehen.
-Der für die Kostengutsprache zur Verfügung stehende Gesamtbetrag richtet sich
-nach den vom Parlament bewilligten Krediten.58
 Art. 10z
 
 Internationale Programme und Projekte
@@ -1608,20 +1587,7 @@ Internationale Programme und Projekte
 unter dem Vorbehalt von Absatz 2, die folgenden Aufgaben:
 a.
 
-57
-58
-
-22
-
 Es bereitet die Grundlagen für Vereinbarungen über die Teilnahme an internationalen Programmen im Bereich der Innovation vor;
-Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2013 (AS 2011 3151).
-Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2013 (AS 2011 3151).
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
 
 b.
 
@@ -1635,6 +1601,11 @@ Es fördert die Information über internationale Programme.
 2 Die KTI hat im Bereich der internationalen Programme und Projekte die folgenden
 
 Aufgaben:
+
+57
+
+22
+
 a.
 
 Sie wirkt in internationalen Gremien mit bei der Konzipierung, Planung und
@@ -1648,10 +1619,17 @@ b.
 Sie fördert die Information über Programme, soweit in den völkerrechtlichen
 Verträgen keine andere Zuständigkeit vorgesehen ist.
 
+Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2013 (AS 2011 3151).
+
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
+
 4. Abschnitt: Forschungspolitische Planung
 (Art. 20–27 FIFG)
 
-Art. 1159
+Art. 1158
 
 Ziele für eine schweizerische Forschungspolitik
 
@@ -1684,25 +1662,10 @@ welche personellen und finanziellen Auswirkungen zu erwarten sind.
 
 2 Das Staatssekretariat setzt den Institutionen der Forschungsförderung und der KTI
 
-eine Frist, in der sie ihre Mehrjahresprogramme einzureichen haben.60
-
-59
-60
-
-Fassung gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
-Kraft seit 1. Jan. 2013 (AS 2012 3631).
-Fassung gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
-Kraft seit 1. Jan. 2013 (AS 2012 3631).
-
-23
-
-420.11
-
-Förderung der Forschung und Innovation
-
+eine Frist, in der sie ihre Mehrjahresprogramme einzureichen haben.59
 3 Die Eidgenössischen Technischen Hochschulen und ihre Annexanstalten koordi-
 
-nieren ihre Mehrjahresprogramme mit der Planung nach dem Universitätsförderungsgesetz vom 8. Oktober 199961.62
+nieren ihre Mehrjahresprogramme mit der Planung nach dem Universitätsförderungsgesetz vom 8. Oktober 199960.61
 Art. 13
 
 Überprüfung der Mehrjahresprogramme
@@ -1712,58 +1675,54 @@ Art. 13
 schungsorgan sein Mehrjahresprogramm auf dessen Gültigkeit.
 2 Das Forschungsorgan teilt dem WBF gegebenenfalls mit, aus welchen Gründen
 
-Änderungen erforderlich sind.63
+Änderungen erforderlich sind.62
 Art. 14
 
 Verteilungsplan der Institutionen der Forschungsförderung
 
 Der Verteilungsplan zeigt, wie die Mittel im kommenden Jahr verwendet werden
 sollen. Die Darstellung erfolgt in Franken und Anteilen am Gesamtaufwand; zum
-Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die
-geplante Verteilung ist zu begründen.
-
-5. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
-(Art. 28a, 31 und 31a FIFG)64
-
-Art. 15
-
-Berichterstattung65
-
-1 Die Institutionen der Forschungsförderung und die Schweizerische Universitäts-
-
-konferenz berichten dem WBF summarisch zuhanden den Geschäftsbericht über ihre
-Tätigkeit.66
-2 Über
-
-die in den vier vorangegangenen Jahren mit Bundesmitteln finanzierten
-Tätigkeiten berichten die Institutionen der Forschungsförderung in den Mehrjahresprogrammen.
-
+58
+59
+60
 61
 62
-63
-64
-65
-66
 
-24
-
+Fassung gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
+Fassung gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
 SR 414.20
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
 Fassung gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
 Kraft seit 1. Jan. 2013 (AS 2012 3631).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
 
-Forschungs- und Innovationsförderungsverordnung
-
-Art. 15a67
+23
 
 420.11
+
+Förderung der Forschung und Innovation
+
+Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die
+geplante Verteilung ist zu begründen.
+
+5. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
+(Art. 28a, 31 und 31a FIFG)63
+
+Art. 15
+
+Berichterstattung64
+
+1 Die Institutionen der Forschungsförderung und die Schweizerische Universitäts-
+
+konferenz berichten dem WBF summarisch zuhanden den Geschäftsbericht über ihre
+Tätigkeit.65
+2 Über
+
+die in den vier vorangegangenen Jahren mit Bundesmitteln finanzierten
+Tätigkeiten berichten die Institutionen der Forschungsförderung in den Mehrjahresprogrammen.
+Art. 15a66
 
 Geistiges Eigentum
 
@@ -1771,6 +1730,15 @@ Geistiges Eigentum
 
 rung der Verwertung von Forschungsergebnissen, so umfassen diese Bedingungen
 insbesondere folgende Punkte:
+
+63
+64
+65
+66
+67
+
+24
+
 a.
 
 Immaterialgüterrechte an Forschungsresultaten, welche der oder die Forschende in Ausübung seiner oder ihrer mit Bundesmitteln finanzierten Tätigkeit erzeugt, gehören der arbeitgebenden Institution;
@@ -1789,16 +1757,30 @@ beeinträchtigen;
 d.
 
 Verwertet die arbeitgebende Institution Immaterialgüterrechte an Forschungsresultaten, so leistet sie dem oder der Forschenden eine angemessene
-Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des Obligationenrechts68;
+Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des Obligationenrechts67;
+
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+SR 220
+
+Forschungs- und Innovationsförderungsverordnung
 
 e.
+
+420.11
 
 Verwertet die arbeitgebende Institution die Immaterialgüterrechte an den
 Forschungsresultaten nicht innerhalb von sechs Monaten nach erfolgter
 Information durch den oder die Forschende, kann der oder die Forschende
 die Rückübertragung der Immaterialgüterrechte verlangen;
 
-f.69 Werden in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate
+f.68 Werden in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate
 erzeugt, so ist die vom Bund unterstützte Institution mindestens im Verhältnis der Bundesmittel zu den Gesamtkosten des betreffenden Forschungsprojektes an den Immaterialgüterrechten beteiligt. Ausgenommen sind Projekte
 der anwendungsorientierten Forschung und Entwicklung nach Artikel 10o.
 Die Bestimmungen der Buchstaben b–e kommen sinngemäss zur Anwendung.
@@ -1806,27 +1788,11 @@ Die Bestimmungen der Buchstaben b–e kommen sinngemäss zur Anwendung.
 
 geknüpften Verpflichtungen nicht nach, kann der Bund die ausgerichteten Subventionen kürzen oder zurückfordern.
 
-67
-68
-69
-
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-SR 220
-Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5461).
-
-25
-
-420.11
-
-Förderung der Forschung und Innovation
-
 6. Abschnitt: Inkrafttreten
 Art. 16
 Diese Verordnung tritt am 1. Juli 1985 in Kraft.
 
-Übergangsbestimmungen zur Änderung vom 26. September 200870
+Übergangsbestimmungen zur Änderung vom 26. September 200869
 Für das Jahr 2009 gilt Folgendes:
 a.
 
@@ -1836,26 +1802,29 @@ b.
 
 Die Auszahlung der Beiträge erfolgt einmalig spätestens Ende Jahr.
 
-Übergangsbestimmung zur Änderung vom 24. November 201071
+Übergangsbestimmung zur Änderung vom 24. November 201070
 Overheadbeiträge können, abweichend von Artikel 10s Absatz 6, bis zum
 31. Dezember 2013 auch weiteren Forschungsinstitutionen nach Artikel 10p gewährt
 werden, wenn sie eine Vollkostenrechnung aufweisen und vor dem Inkrafttreten der
 Änderung vom 24. November 2010 dieser Verordnung von der KTI Beiträge für
 Overhead erhalten haben.
 
+68
+69
 70
-71
 
-26
-
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
 AS 2008 4617
 AS 2010 5461
 
+25
+
 420.11
 
-Forschungs- und Innovationsförderungsverordnung
+Förderung der Forschung und Innovation
 
-Anhang72
+Anhang71
 (Art. 10s Abs. 7)
 
 Bemessung der KTI-Beiträge für Projekte
@@ -1940,21 +1909,28 @@ Tarif B: Er wird für Hochschulen, die nicht unter den Tarif A fallen, sowie
 für nicht-gewinnorientierte Forschungsstätten angewendet und schliesst
 Sozialzulagen des Arbeitgebers ein. Vorbehalten bleibt die Übergangsbestimmung zur Änderung vom 24. November 2010.
 
-72
+71
+
+26
 
 Eingefügt durch Ziff. II der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5461).
 
-27
+Forschungs- und Innovationsförderungsverordnung
 
-420.11
 4.
 
-28
-
-Förderung der Forschung und Innovation
+420.11
 
 Die maximal anrechenbare Anzahl Arbeitsstunden sind:
 a.
 152 Arbeitsstunden pro Person und Monat;
 b. 1824 Arbeitsstunden pro Person und Jahr.
+
+27
+
+420.11
+
+28
+
+Förderung der Forschung und Innovation

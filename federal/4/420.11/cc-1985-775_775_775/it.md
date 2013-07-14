@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordinanza del 10 giugno 1985 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20130101-it-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20130715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20130715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della ricerca e dell’innovazione
 420.11
 
 (Ordinanza sulla promozione della ricerca e dell’innovazione, O-LPRI)1
-del 10 giugno 1985 (Stato 1° gennaio 2013)
+del 10 giugno 1985 (Stato 15 luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16b capoverso 1 lettera d e 32 della legge federale
@@ -467,7 +467,8 @@ istituzioni di ricerca interessate;
 
 b.
 
-chiede il parere del Consiglio svizzero della scienza e della tecnologia in vista della proposta di cui alla lettera c;
+chiede il parere del Consiglio svizzero della scienza e della tecnologia in
+vista della proposta di cui alla lettera c;
 
 c.
 
@@ -745,8 +746,10 @@ il DEFR conclude con i beneficiari una convenzione sulle prestazioni.33
 
 7 Il DEFR può, nei limiti dei crediti autorizzati, accordare a istituzioni scientifiche,
 
-segnatamente alle università cantonali e alle scuole universitarie professionali, contributi destinati a sostenere i loro sforzi a favore della valorizzazione del sapere e del
-trasferimento di tecnologia e di sapere; può sostenere questi sforzi con altri provvedimenti. In merito sono applicabili principi seguenti:34
+segnatamente alle università cantonali e alle scuole universitarie professionali,
+contributi destinati a sostenere i loro sforzi a favore della valorizzazione del sapere e
+del trasferimento di tecnologia e di sapere; può sostenere questi sforzi con altri
+provvedimenti. In merito sono applicabili principi seguenti:34
 
 31
 32
@@ -1493,26 +1496,7 @@ d.
 
 competenze dei richiedenti necessarie per la riuscita del progetto.
 
-4 Se l’istituzione di ricerca non è ancora stata individuata, il partner attuatore può
-
-richiedere la garanzia di assunzione dei costi. La domanda include:
-a.
-
-una descrizione del progetto che fornisca informazioni sul livello innovativo
-rispetto allo stato attuale della ricerca e della tecnologia nonché in relazione
-alla situazione di concorrenza sul mercato;
-
-b.
-
-i costi di progetto previsti;
-
-c.
-
-la garanzia di assunzione dei costi richiesta;
-
-d.
-
-le prestazioni proprie dei partner attuatori previste.56
+4 ... 56
 
 Art. 10y
 
@@ -1534,21 +1518,6 @@ gli obblighi dei richiedenti.
 
 ricerca e il partner attuatore abbiano stipulato una convenzione sulla proprietà intellettuale e sui diritti di utilizzazione, oppure se il partner di ricerca e il partner attuatore presentano tale convenzione alla CTI prima della stipula del contratto di cui al
 capoverso 1, tale convenzione deve stabilire segnatamente:
-
-56
-57
-
-20
-
-Introdotto dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
-14 lug. 2013 (RU 2011 3151).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto
-fino al 14 lug. 2013 (RU 2011 3151).
-
-420.11
-
-Ordinanza
-
 a.
 
 che i partner attuatori, in relazione ai beni e ai servizi che si basano sui risultati del progetto sostenuto, hanno diritto all’utilizzo e alla valorizzazione gratuiti dei risultati del progetto sostenuto nonché alla proprietà intellettuale;
@@ -1565,18 +1534,28 @@ la tutela del segreto e i diritti di pubblicazione.
 
 sono convenire un disciplinamento che deroghi alle disposizioni di cui al capoverso
 2 lettera a. La deroga può interessare il diritto alla proprietà intellettuale ma non il
+
+56
+57
+
+20
+
+Introdotto dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
+14 lug. 2013 (RU 2011 3151).
+Nuovo testo giusta il n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto
+fino al 14 lug. 2013 (RU 2011 3151).
+
+420.11
+
+Ordinanza
+
 diritto dei partner attuatori all’utilizzo e alla valorizzazione gratuiti dei risultati del
 progetto sostenuto.
 4 La CTI deve essere informata di tutti i depositi di brevetto effettuati in relazione ad
 
 un progetto in corso.
-5 Se approva una domanda di garanzia di assunzione dei costi ai sensi dell’arti-
+5 ...58
 
-colo 10x capoverso 4, la CTI assicura mediante decisione un importo massimo
-corrispondente e fissa il termine entro il quale deve essere presentata una domanda ai
-sensi dell’articolo 10x capoversi 1–3. La CTI può vincolare la decisione a ulteriori
-condizioni e oneri. L’importo complessivo disponibile per la garanzia di assunzione
-dei costi è determinato tenendo conto dei crediti approvati dal Parlamento.58
 Art. 10z
 
 Programmi e progetti internazionali
@@ -1602,9 +1581,6 @@ promuove l’informazione sui programmi internazionali.
 2 La CTI ha i seguenti compiti nell’ambito dei programmi e dei progetti internazio-
 
 nali:
-
-58
-
 a.
 
 partecipa alla concezione, alla pianificazione e alla realizzazione di attività di
@@ -1616,15 +1592,6 @@ b.
 
 promuove l’informazione sui programmi, per quanto negli accordi internazionali non sia prevista una diversa assegnazione delle competenze.
 
-Introdotto dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
-14 lug. 2013 (RU 2011 3151).
-
-21
-
-420.11
-
-Promozione della ricerca e dell’innovazione
-
 Sezione 4: Politica di ricerca, pianificazione
 (art. 20 a 27 LPRI)
 
@@ -1634,7 +1601,21 @@ Finalità della politica svizzera di ricerca
 
 Il DEFR fissa il termine entro il quale il Consiglio svizzero della scienza e della
 tecnologia deve presentare le sue proposte concernenti le finalità della politica svizzera di ricerca.
+
+58
+59
+
+Introdotto dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
+14 lug. 2013 (RU 2011 3151).
+Nuovo testo giusta il n. I 8 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
+vigore dal 1° gen. 2013 (RU 2012 3631).
+
+21
+
+420.11
 Art. 12
+
+Promozione della ricerca e dell’innovazione
 
 Programmi pluriennali
 
@@ -1682,8 +1663,9 @@ Piano di ripartizione delle istituzioni di promovimento della ricerca
 
 Il piano di ripartizione indica il modo in cui, nel corso del prossimo anno, devono
 essere utilizzati i fondi; gli importi sono espressi in franchi e in percentuale
+dell’onere complessivo; a titolo di comparazione, devono essere menzionate le cifre
+corrispondenti dei due anni precedenti. La ripartizione prevista dev’essere motivata.
 
-59
 60
 61
 62
@@ -1691,8 +1673,6 @@ essere utilizzati i fondi; gli importi sono espressi in franchi e in percentuale
 
 22
 
-Nuovo testo giusta il n. I 8 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
-vigore dal 1° gen. 2013 (RU 2012 3631).
 Nuovo testo giusta il n. I 8 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
 vigore dal 1° gen. 2013 (RU 2012 3631).
 RS 414.20
@@ -1704,9 +1684,6 @@ vigore dal 1° gen. 2013 (RU 2012 3631).
 420.11
 
 Ordinanza
-
-dell’onere complessivo; a titolo di comparazione, devono essere menzionate le cifre
-corrispondenti dei due anni precedenti. La ripartizione prevista dev’essere motivata.
 
 Sezione 5: Disposizioni comuni per gli organi della ricerca
 (art. 28a, 31 e 31a LPRI)64
@@ -1730,12 +1707,6 @@ Proprietà intellettuale
 
 tive al promovimento della valorizzazione dei risultati della ricerca, tali condizioni
 comprendono in particolare i seguenti punti:
-
-64
-65
-66
-67
-
 a.
 
 i diritti di proprietà intellettuale sui risultati che il ricercatore ha ottenuto
@@ -1764,11 +1735,22 @@ se l’istituzione per la quale il ricercatore lavora non sfrutta i diritti di p
 parte del ricercatore, quest’ultimo può chiedere il ritrasferimento dei diritti di
 proprietà intellettuale;
 
+f.68 se nell’esercizio di un’attività finanziata dalla Confederazione e da terzi si
+ottengono risultati rilevanti in materia di diritti di proprietà intellettuale,
+l’istituzione sostenuta dalla Confederazione partecipa allo sfruttamento di tali diritti almeno nella proporzione in cui la Confederazione ha partecipato al
+64
+65
+66
+67
+68
+
 Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1861).
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
 RS 220
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5461).
 
 23
 
@@ -1776,9 +1758,6 @@ RS 220
 
 Promozione della ricerca e dell’innovazione
 
-f.68 se nell’esercizio di un’attività finanziata dalla Confederazione e da terzi si
-ottengono risultati rilevanti in materia di diritti di proprietà intellettuale,
-l’istituzione sostenuta dalla Confederazione partecipa allo sfruttamento di tali diritti almeno nella proporzione in cui la Confederazione ha partecipato al
 costo complessivo del progetto in questione. Sono esclusi i progetti di ricerca
 applicata e di sviluppo di cui all’articolo 10o. Le disposizioni di cui alle lettere b-e sono applicabili per analogia.
 2 Se l’istituzione per la quale il ricercatore lavora non adempie i suoi obblighi vin-
@@ -1807,14 +1786,11 @@ all’articolo 10p se tali istituzioni dimostrano di tenere una contabilità ana
 hanno ricevuto dalla CTI i contributi per l’overhead prima dell’entrata in vigore
 della modifica del 24 novembre 2010 della presente ordinanza.
 
-68
 69
 70
 
 24
 
-Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5461).
 RU 2008 4617
 RU 2010 5461
 
