@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2013-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20130415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20130415-de-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20130715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20130715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit Rohdiamanten
 946.231.11
 
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 15. April 2013)
+vom 29. November 2002 (Stand am 15. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -266,7 +266,6 @@ Kambodscha
 Kamerun
 Kanada
 Kasachstan
-Kroatien
 Laos
 Lesotho
 Libanon
@@ -297,7 +296,6 @@ Ukraine
 Vereinigte Arabische Emirate
 Vereinigte Staaten von Amerika
 Vietnam
-Zentralafrikanische Republik
 
 Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 
@@ -311,7 +309,8 @@ gemäss Ziff. I der V des WBF vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
 28. Nov. 2006 (AS 2006 4865), 19. Febr. 2007 (AS 2007 509), 24. Mai 2007
 (AS 2007 2423), 28. Aug. 2007 (AS 2007 4155), 11. Dez. 2007 (AS 2007 6877),
 27. Jan. 2009 (AS 2009 489), 30. Jan. 2012 (AS 2012 613), 26. Okt. 2012
-(AS 2012 5835) und vom 25. März 2013, in Kraft seit 15. April 2013 (AS 2013 951).
+(AS 2012 5835), vom 25. März 2013 (AS 2013 951) und vom 1. Juni 2013, in Kraft seit
+15. Juli 2013 (AS 2013 2153).
 
 5
 
