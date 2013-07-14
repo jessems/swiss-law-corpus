@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordonnance du 10 juin 1985 relative à la loi sur l'encouragement de la recherche et de l'innovation (Ordonnance sur l'encouragement de la recherche et de l'innovation, O-LERI)"
 short: "O-LERI"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20130101-fr-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20130715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20130715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et de l’innovation
 
 (Ordonnance sur l’encouragement de la recherche
 et de l’innovation, O-LERI)1
-du 10 juin 1985 (Etat le 1er janvier 2013)
+du 10 juin 1985 (Etat le 15 juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 16b, al. 1, let. d, et 32 de la loi du 7 octobre 1983 sur l’encouragement
@@ -35,16 +35,16 @@ Art. 1
 Reconnaissance
 
 Peuvent être reconnues comme nouvelles institutions chargées d’encourager la
-recherche, des institutions scientifiques
+recherche, des institutions scientifiques:
 a.
 
-Qui accomplissent, au sens des art. 7 et 9 de la LERI, des tâches présentant
+qui accomplissent, au sens des art. 7 et 9 de la LERI, des tâches présentant
 un intérêt public appréciable et qui ne sont pas assumées par des institutions
 déjà reconnues; et
 
 b.
 
-Qui ne peuvent pas être incorporées à une institution déjà reconnue.
+qui ne peuvent pas être incorporées à une institution déjà reconnue.
 
 Art. 2
 
@@ -869,8 +869,8 @@ affaires européennes (DFAE), l’Office fédéral de l’énergie (DETEC) et l�
 
 12
 
-Introduit par le ch. I de l’O du 10 juin 1996, en vigueur depuis le 1er juil. 1996 (RO 1996
-1807).
+Introduit par le ch. I de l’O du 10 juin 1996, en vigueur depuis le 1er juil. 1996
+(RO 1996 1807).
 Introduit par le ch. I de l’O du 10 juin 1996 (RO 1996 1807). Nouvelle teneur selon le
 ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le
 1er janv. 2013 (RO 2012 3631).
@@ -1031,7 +1031,7 @@ d’un représentant du Secrétariat d’Etat, qui co-préside le groupe de trav
 
 b.
 
-d’un représentant du Département fédéral des affaires étrangères (DFAE);
+d’un représentant de l’OFFT;
 
 La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
 les publications officielles (RS 170.512).
@@ -1046,11 +1046,15 @@ Ordonnance
 
 c.
 
-d’un représentant de la leading house.49
+d’un représentant du Département fédéral des affaires étrangères (DFAE);
+
+d.
+
+d’un représentant de la leading house.
 
 3 Des représentants d’autres institutions peuvent être invités à participer aux séances.
 
-Art. 10k50
+Art. 10k49
 
 Mise au concours et évaluation scientifique des projets
 de coopération
@@ -1096,10 +1100,7 @@ montants du financement, la participation de tiers et le reporting.
 4 Le Secrétariat d’Etat notifie les décisions aux responsables des projets.
 
 49
-50
 
-Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
-en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5461).
 
@@ -1109,7 +1110,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1e
 
 Encouragement de la recherche et de l’innovation
 
-Section 3ter51
+Section 3ter50
 
 Encouragement de l’innovation
 
@@ -1166,7 +1167,7 @@ contributions uniquement si les partenaires chargés de la mise en valeur attest
 qu’une commercialisation efficace des résultats de la recherche peut être escomptée.
 Il convient de tenir compte:
 
-51
+50
 
 16
 
@@ -1212,12 +1213,12 @@ domaine des EPF;
 b.
 
 les universités et les institutions universitaires ayant droit à des subventions
-en vertu de la loi du 8 octobre 1999 sur l’aide aux universités52;
+en vertu de la loi du 8 octobre 1999 sur l’aide aux universités51;
 
 c.
 
 les hautes écoles spécialisées autorisées selon la loi fédérale du 6 octobre
-1995 sur les hautes écoles spécialisées53;
+1995 sur les hautes écoles spécialisées52;
 
 d.
 
@@ -1261,16 +1262,16 @@ a.
 fixer un taux inférieur à 10 % si la capacité économique du partenaire chargé
 de la mise en valeur n’est pas suffisante;
 
-abis.54 ...
+abis.53 ...
 
+51
 52
 53
-54
 
 RS 414.20
 RS 414.71
-Introduite par le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au
-14 juil. 2012 (RO 2011 3151).
+Introduite par le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au 14 juil. 2012
+(RO 2011 3151).
 
 17
 
@@ -1382,7 +1383,7 @@ ayants droit aux contributions. Dans des cas dûment motivés, elles couvrent é
 projet. Des contributions CTI plus élevées destinées aux projets visés aux art. 10q, al.
 3, let. a et b, et 10r sont réservées.
 6 Les contributions aux coûts de projet indirects (overhead) peuvent être attribuées
-uniquement à des hautes écoles spécialisées disposant d’un calcul des coûts complets. Elles sont incluses dans les contributions aux frais de personnel.55
+uniquement à des hautes écoles spécialisées disposant d’un calcul des coûts complets. Elles sont incluses dans les contributions aux frais de personnel.54
 7 Les détails concernant le calcul des contributions sont réglés à l’annexe.
 
 Art. 10t
@@ -1417,7 +1418,7 @@ des jeunes entrepreneurs avant et après la création d’entreprise.
 
 2 Les programmes doivent répondre au moins aux exigences suivantes:
 
-55
+54
 
 Voir aussi la disp. trans. mod. 24 nov. 2010 à la fin du texte.
 
@@ -1541,44 +1542,11 @@ d.
 
 les compétences du requérant qui sont nécessaires pour mener à bien le projet.
 
-4 Si l’institution de recherche impliquée n’a pas encore été choisie, le partenaire
-
-chargé de la mise en valeur peut, dans un premier temps, déposer une demande de
-garantie de prise en charge des frais. La demande doit comporter:
-
-56
-
-a.
-
-un descriptif du projet qui indique clairement le potentiel d’innovation par
-rapport à l’état actuel de la recherche et de la technologie et à la situation de
-concurrence sur le marché;
-
-b.
-
-une estimation du coût du projet;
-
-c.
-
-la garantie demandée pour la prise en charge des frais;
-
-d.
-
-une estimation des prestations propres du partenaire chargé de la mise en
-valeur. 56
-
-Introduit par le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au
-14 juil. 2013 (RO 2011 3151).
-
-21
-
-420.11
-
-Encouragement de la recherche et de l’innovation
+4 ...55
 
 Art. 10y
 
-Octroi de mesures d’encouragement57
+Contrat relatif à l’octroi de mesures d’encouragement
 (art. 16f, al. 1, et 28a, al. 1, let. c, LERI)
 
 1 Lorsque
@@ -1599,6 +1567,17 @@ sur la propriété intellectuelle et la titularité des droits, ou si les parten
 la recherche et les partenaires chargés de la mise en valeur remettent une convention
 de ce type à la CTI avant la conclusion du contrat visé à l’al. 1, la convention doit
 notamment définir:
+
+55
+
+Introduit par le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au 14 juil. 2013
+(RO 2011 3151).
+
+21
+
+420.11
+
+Encouragement de la recherche et de l’innovation
 
 a.
 
@@ -1623,12 +1602,8 @@ soutenu.
 4 La CTI doit être informée de chaque dépôt de brevet dans le cadre d’un projet en
 
 cours.
-5 Lorsque la CTI approuve une demande de garantie de prise en charge des frais
+5 ...56
 
-selon l’art. 10x, al. 4, elle fixe dans une décision le montant maximal garanti et
-définit le délai de la demande de contributions visée à l’art. 10x, al. 1 à 3. La CTI
-peut assortir cette décision d’autres conditions et obligations. Le montant total disponible pour la garantie de prise en charge des frais est fixé en fonction des crédits
-autorisés par le Parlement. 58
 Art. 10z
 
 Programmes et projets internationaux
@@ -1637,20 +1612,6 @@ Programmes et projets internationaux
 1 L’OFFT assume, sous réserve de l’al. 2, les tâches suivantes dans le domaine des
 
 programmes et des projets internationaux:
-57
-58
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au
-14 juil. 2013 (RO 2011 3151).
-Introduit par le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au
-14 juil. 2013 (RO 2011 3151).
-
-420.11
-
-Ordonnance
-
 a.
 
 il prépare les bases des accords sur la participation à des programmes internationaux dans le domaine de l’innovation;
@@ -1666,6 +1627,11 @@ il promeut l’information sur des programmes internationaux.
 2 La CTI assume les tâches suivantes dans le domaine des programmes et des projets
 
 internationaux:
+
+56
+
+22
+
 a.
 
 elle collabore, au sein d’organes internationaux, à la conception, à la planification et à l’exécution d’activités d’encouragement ainsi qu’à l’évaluation de
@@ -1676,12 +1642,19 @@ b.
 
 elle promeut l’information sur des programmes dans la mesure où les compétences ne sont pas définies autrement dans les accords internationaux.
 
+Introduit par le ch. I de l’O du 22 juin 2011, en vigueur du 15 juil. 2011 au 14 juil. 2013
+(RO 2011 3151).
+
+420.11
+
+Ordonnance
+
 Section 4
 
 Politique de la recherche, planification
 (art. 20 à 27 LERI)
 
-Art. 1159
+Art. 1157
 
 Objectifs de la politique suisse en matière de recherche
 
@@ -1694,9 +1667,6 @@ Programmes pluriannuels
 1 Les organes de recherche renseignent, dans leurs programmes pluriannuels, sur les
 
 activités envisagées au cours de la prochaine législature, notamment sur:
-
-59
-
 a.
 
 les objectifs principaux et les priorités qu’ils ont fixés et leur concordance
@@ -1717,23 +1687,14 @@ d.
 les conséquences auxquelles il faut s’attendre en ce qui concerne le personnel
 et les finances.
 
-Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
-en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-
-23
-
-420.11
-
-Encouragement de la recherche et de l’innovation
-
 2 Le Secrétariat d’Etat fixe l’échéance à laquelle les institutions chargées d’encou-
 
-rager la recherche et la CTI doivent présenter leurs programmes pluriannuels.60
+rager la recherche et la CTI doivent présenter leurs programmes pluriannuels.58
 3 Les
 
 écoles polytechniques fédérales et les établissements annexes coordonnent
 leurs programmes pluriannuels avec la planification prévue par la loi fédérale du
-8 octobre 1999 sur l’aide aux universités61.62
+8 octobre 1999 sur l’aide aux universités59.60
 
 Art. 13
 
@@ -1744,7 +1705,30 @@ Vérification des programmes pluriannuels
 qu’il établit sa planification annuelle conformément à l’art. 27 de la LERI.
 2 Le cas échéant, l’organe de recherche communique au DEFR les raisons pour
 
-lesquelles il juge des adaptations nécessaires.63
+lesquelles il juge des adaptations nécessaires.61
+
+57
+58
+59
+60
+61
+
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+RS 414.20
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
+en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+
+23
+
+420.11
+
+Encouragement de la recherche et de l’innovation
+
 Art. 14
 
 Plan de répartition des institutions chargées d’encourager
@@ -1757,11 +1741,11 @@ titre de comparaison. La répartition projetée doit être motivée.
 
 Section 5
 Dispositions générales concernant les organes de recherche
-(art. 28a, 31 et 31a LERI)64
+(art. 28a, 31 et 31a LERI)62
 
 Art. 15
 
-Rapports65
+Rapports63
 
 1 Les institutions chargées d’encourager la recherche et la Conférence universitaire
 
@@ -1771,9 +1755,14 @@ gestion.
 
 pluriannuels un rapport des activités financées au moyen des subsides fédéraux au
 cours des quatre années précédentes.
+Art. 15a64
 
-60
-61
+Propriété intellectuelle
+
+1 Si la Confédération lie l’octroi d’une aide financière à des conditions relatives à
+
+l’encouragement de la mise en valeur des résultats de recherches, ces conditions doivent inclure en particulier les points suivants:
+
 62
 63
 64
@@ -1781,29 +1770,6 @@ cours des quatre années précédentes.
 
 24
 
-Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
-en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-RS 414.20
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Nouvelle teneur selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements),
-en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-
-420.11
-
-Ordonnance
-
-Art. 15a66
-
-Propriété intellectuelle
-
-1 Si la Confédération lie l’octroi d’une aide financière à des conditions relatives à
-
-l’encouragement de la mise en valeur des résultats de recherches, ces conditions doivent inclure en particulier les points suivants:
 a.
 
 les droits de propriété intellectuelle sur les résultats que le chercheur a obtenus dans l’exercice d’une activité financée par la Confédération appartiennent à l’institution à laquelle le chercheur est rattaché;
@@ -1823,7 +1789,19 @@ d.
 
 si l’institution d’attache exploite les droits sur les résultats de recherches, elle
 doit verser au chercheur une rétribution spéciale équitable conformément à
-l’art. 332, al. 4, du code des obligations67;
+l’art. 332, al. 4, du code des obligations65;
+
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1861).
+RS 220
+
+420.11
+
+Ordonnance
 
 e.
 
@@ -1831,7 +1809,7 @@ si l’institution d’attache n’exploite pas les droits dans les six mois qui
 l’annonce faite par le chercheur en application de la let. b, le chercheur peut
 exiger la rétrocession des droits de propriété intellectuelle;
 
-f.68 si, dans l’exercice d’une activité cofinancée par la Confédération et par des
+f.66 si, dans l’exercice d’une activité cofinancée par la Confédération et par des
 tiers, le chercheur obtient des résultats productifs de droits de propriété intellectuelle, l’institution soutenue par la Confédération participe aux revenus
 générés par l’exploitation des droits au moins dans la proportion où la
 Confédération a participé au coût total du projet de recherche concerné. Cette
@@ -1847,23 +1825,7 @@ Entrée en vigueur
 Art. 16
 La présente ordonnance entre en vigueur le 1er juillet 1985.
 
-66
-67
-68
-
-Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
-RS 220
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5461).
-
-25
-
-420.11
-
-Encouragement de la recherche et de l’innovation
-
-Dispositions transitoires de la modification du 26 septembre 200869
+Dispositions transitoires de la modification du 26 septembre 200867
 Pour l’année 2009:
 a.
 
@@ -1874,26 +1836,29 @@ b.
 
 les contributions sont versées en une fois au plus tard en fin d’année.
 
-Disposition transitoire de la modification du 24 novembre 201070
+Disposition transitoire de la modification du 24 novembre 201068
 Par dérogation à l’art. 10s, al. 6, des contributions overhead peuvent être, jusqu’au
 31 décembre 2013, également attribuées à d’autres institutions de recherche selon
 l’art. 10p, à condition que celles-ci disposent d’un calcul des coûts complets et
 qu’elles aient reçu des contributions overhead de la CTI avant l’entrée en vigueur de
 la modification du 24 novembre 2010 de la présente ordonnance.
 
-69
-70
+66
+67
+68
 
-26
-
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5461).
 RO 2008 4617
 RO 2010 5461
 
+25
+
 420.11
 
-Ordonnance
+Encouragement de la recherche et de l’innovation
 
-Annexe71
+Annexe69
 (art. 10s, al. 7)
 
 Calcul des contributions CTI à des projets de recherche
@@ -1985,15 +1950,9 @@ a.
 152 heures de travail par personne par mois;
 b. 1824 heures de travail par personne par an.
 
-71
+69
 
 Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5461).
 
-27
-
-420.11
-
-28
-
-Encouragement de la recherche et de l’innovation
+26
