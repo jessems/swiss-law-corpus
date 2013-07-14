@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Bundesgesetz vom 8. Oktober 1999 über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz, EntsG)"
 short: "EntsG"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20130501-de-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20130715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20130715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ vorgesehenen Mindestlöhne
 823.20
 
 (Entsendegesetz, EntsG)1
-vom 8. Oktober 1999 (Stand am 1. Mai 2013)
+vom 8. Oktober 1999 (Stand am 15. Juli 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 110 Absatz 1 Buchstaben a und b der Bundesverfassung2,
@@ -42,12 +42,6 @@ b.
 
 in einer Niederlassung oder einem Betrieb arbeiten, der zur Unternehmensgruppe des Arbeitgebers gehört.
 
-2 Es
-
-regelt ebenfalls die Kontrolle der Arbeitgeber, die Arbeitnehmerinnen und
-Arbeitnehmer in der Schweiz anstellen, und die Sanktion gegen solche Arbeitgeber,
-wenn sie gegen Bestimmungen über den Mindestlohn verstossen, die in einem
-
 AS 2003 1370
 1
 Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
@@ -66,14 +60,20 @@ BBl 2012 3397).
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
+2 Es
+
+regelt ebenfalls die Kontrolle der Arbeitgeber, die Arbeitnehmerinnen und
+Arbeitnehmer in der Schweiz anstellen, und die Sanktion gegen solche Arbeitgeber,
+wenn sie gegen Bestimmungen über den Mindestlohn verstossen, die in einem
 Normalarbeitsvertrag im Sinne von Artikel 360a des Obligationenrechts5 (OR)
-vorgeschrieben sind.6
+vorgeschrieben sind. Das Gesetz regelt zudem die solidarische Haftung des Erstunternehmers für die Nichteinhaltung der minimalen Arbeits- und Lohnbedingungen
+durch die Subunternehmer.6 7
 3 Der
 
 Begriff der Arbeitnehmerin und des Arbeitnehmers bestimmt sich nach
-schweizerischem Recht (Art. 319–362 OR).7
+schweizerischem Recht (Art. 319–362 OR).8
 
-Art. 1a8
+Art. 1a9
 
 Nachweis der selbstständigen Erwerbstätigkeit
 durch ausländische Dienstleistungserbringerinnen und
@@ -87,6 +87,19 @@ der selbstständigen Erwerbstätigkeit bestimmt sich nach schweizerischem Recht.
 2 Die Dienstleistungserbringerin oder der Dienstleistungserbringer muss den Kon-
 
 trollorganen bei einer Kontrolle vor Ort die folgenden Dokumente vorweisen:
+
+5
+6
+
+7
+8
+
+9
+
+10
+
+2
+
 a.
 
 Kopie der Meldung nach Artikel 6 oder Kopie der erteilten Bewilligung,
@@ -96,33 +109,17 @@ unterliegt;
 b.
 
 Bescheinigung nach Artikel 19 Absatz 2 der Verordnung (EG) Nr. 987/2009
-(Formular A1)9;
+(Formular A1)10;
 
 c.
 
 Kopie des Vertrags mit der Auftraggeberin oder dem Auftraggeber beziehungsweise der Bestellerin oder dem Besteller; wenn kein schriftlicher Vertrag vorhanden ist, eine schriftliche Bestätigung der Auftraggeberin oder des
 Auftraggebers beziehungsweise der Bestellerin oder des Bestellers für den in
-der Schweiz auszuführenden Auftrag oder Werkvertrag; die Dokumente
-müssen in einer Amtssprache vorgelegt werden.
-
-3 Kann sie oder er die Dokumente nach Absatz 2 nicht vorweisen, so setzt das Kon-
-
-trollorgan ihr oder ihm eine Nachfrist von maximal zwei Tagen an.
-
-5
-6
-
-7
-
-8
-
-9
-
-2
-
 SR 220
 Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
 BBl 2012 3397).
+Letzter Satz eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 15. Juli 2013
+(AS 2012 2121; BBl 2012 3397).
 Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
 BBl 2012 3397).
 Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
@@ -137,6 +134,11 @@ Flankierende Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und K
 
 823.20
 
+der Schweiz auszuführenden Auftrag oder Werkvertrag; die Dokumente
+müssen in einer Amtssprache vorgelegt werden.
+3 Kann sie oder er die Dokumente nach Absatz 2 nicht vorweisen, so setzt das Kon-
+
+trollorgan ihr oder ihm eine Nachfrist von maximal zwei Tagen an.
 4 Können die Kontrollorgane gestützt auf die vorgelegten Unterlagen sowie allfällige
 
 Beobachtungen vor Ort nicht abschliessend beurteilen, ob eine selbstständige Erwerbstätigkeit vorliegt, so holen sie weitere Auskünfte und Unterlagen ein.
@@ -144,7 +146,7 @@ Beobachtungen vor Ort nicht abschliessend beurteilen, ob eine selbstständige Er
 
 hungsweise ihre Bestellerin oder ihr Besteller müssen den Kontrollorganen auf
 Verlangen alle Dokumente zustellen, die dem Nachweis der selbstständigen Erwerbstätigkeit der kontrollierten Person dienen und die Auskunft über das bestehende Vertragsverhältnis geben.
-Art. 1b10
+Art. 1b11
 
 Massnahmen bei Verletzung der Dokumentationspflicht oder
 misslungenem Nachweis der selbstständigen Erwerbstätigkeit
@@ -184,19 +186,14 @@ Minimale Arbeits- und Lohnbedingungen
 1 Die Arbeitgeber müssen den entsandten Arbeitnehmerinnen und Arbeitnehmern
 
 mindestens die Arbeits- und Lohnbedingungen garantieren, die in Bundesgesetzen,
-Verordnungen des Bundesrates, allgemein verbindlich erklärten Gesamtarbeitsverträgen und Normalarbeitsverträgen im Sinne von Artikel 360a OR11 in den folgenden Bereichen vorgeschrieben sind:
-a.12 die minimale Entlöhnung inklusive Zuschläge;
-
-10
-
+Verordnungen des Bundesrates, allgemein verbindlich erklärten Gesamtarbeitsverträgen und Normalarbeitsverträgen im Sinne von Artikel 360a OR12 in den folgenden Bereichen vorgeschrieben sind:
 11
+
 12
 
 Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
 BBl 2012 3397).
 SR 220
-Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
-BBl 2012 3397).
 
 3
 
@@ -204,6 +201,7 @@ BBl 2012 3397).
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
+a.13 die minimale Entlöhnung inklusive Zuschläge;
 b.
 
 Arbeits- und Ruhezeit;
@@ -230,15 +228,13 @@ spielsweise Ferien, Feiertage oder Kinderzulagen, Beiträge an Ausgleichskassen
 oder vergleichbare Einrichtungen durch allgemein verbindlich erklärte Gesamtarbeitsverträge vorgesehen, so gelten diese Bestimmungen auch für Arbeitgeber, die
 Arbeitnehmerinnen und Arbeitnehmer in die Schweiz entsenden. Diese Bestimmung
 gilt nicht, wenn der Arbeitgeber nachweist, dass er für den gleichen Zeitabschnitt
-Beiträge an eine solche Einrichtung im Staat seines Sitzes leistet.13
+Beiträge an eine solche Einrichtung im Staat seines Sitzes leistet.14
 2bis Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag einen obligatorischen Beitrag an Weiterbildungskosten vor, so gelten die entsprechenden Bestimmungen auch für Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die
-Schweiz entsenden, sofern deren Entsendung länger als 90 Tage dauert.14
+Schweiz entsenden, sofern deren Entsendung länger als 90 Tage dauert.15
 2ter Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag die Hinterlegung
 
 einer Kaution durch den Arbeitgeber vor, so gelten die entsprechenden Bestimmungen auch für Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die Schweiz
-entsenden.15
-2quater Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag die Möglichkeit
-der Verhängung einer Konventionalstrafe durch die mit der Durchsetzung des Vertrages betrauten paritätischen Organe vor, so gelten die entsprechenden Bestimmun
+entsenden.16
 
 13
 
@@ -246,8 +242,12 @@ der Verhängung einer Konventionalstrafe durch die mit der Durchsetzung des Vert
 
 15
 
+16
+
 4
 
+Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
+BBl 2012 3397).
 Fassung gemäss Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
 Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
@@ -271,8 +271,10 @@ Flankierende Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und K
 
 823.20
 
+2quater Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag die Möglichkeit
+der Verhängung einer Konventionalstrafe durch die mit der Durchsetzung des Vertrages betrauten paritätischen Organe vor, so gelten die entsprechenden Bestimmun
 gen bei Verstössen gegen Artikel 2 auch für Arbeitgeber, die Arbeitnehmerinnen
-und Arbeitnehmer in die Schweiz entsenden.16
+und Arbeitnehmer in die Schweiz entsenden.17
 3 Die im Zusammenhang mit der Entsendung gewährten Entschädigungen gelten als
 
 Lohnbestandteil, sofern sie keinen Ersatz für tatsächlich getätigte Aufwendungen
@@ -289,7 +291,7 @@ Unterkunft
 
 Der Arbeitgeber muss den entsandten Arbeitnehmerinnen und Arbeitnehmern eine
 Unterkunft garantieren, die dem üblichen Standard am Einsatzort bezüglich Hygiene
-und Komfort genügt.17 Die Abzüge für Unterkunft und Verpflegung dürfen das
+und Komfort genügt.18 Die Abzüge für Unterkunft und Verpflegung dürfen das
 ortsübliche Mass nicht übersteigen.
 Art. 4
 
@@ -313,18 +315,10 @@ der betroffenen Arbeitnehmerinnen und Arbeitnehmer.
 3 Die Bereiche des Bauhaupt- und des Baunebengewerbes sowie des Hotel- und
 
 Gastgewerbes sind von Absatz 1 ausgenommen. Der Bundesrat kann weitere Branchen von Absatz 1 ausnehmen.
-Art. 5
-
-Subunternehmer
-
-1 Werden die Arbeiten von Subunternehmern mit Wohnsitz oder Sitz im Ausland
-
-ausgeführt, so muss der Erstunternehmer, wie beispielsweise Total-, General- oder
-Hauptunternehmer, die Subunternehmer vertraglich verpflichten, dieses Gesetz
-einzuhalten.
-16
 
 17
+
+18
 
 Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
 Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
@@ -341,13 +335,30 @@ BBl 2012 3397).
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-2 Fehlt eine solche Verpflichtung, so kann der Erstunternehmer für Verstösse von
+Art. 519
 
-Subunternehmern gegen dieses Gesetz mit den Sanktionen nach Artikel 9 belegt
-werden; der Erstunternehmer haftet zudem zivilrechtlich für die Nichteinhaltung der
-Mindestbedingungen nach Artikel 2. Erstunternehmer und Subunternehmer haften in
-diesem Fall solidarisch.
-Art. 618
+Subunternehmer
+
+1 Werden
+
+im Bauhaupt- oder Baunebengewerbe Arbeiten von Subunternehmern
+ausgeführt, so haftet der Erstunternehmer (Total- General- oder Hauptunternehmer)
+zivilrechtlich für die Nichteinhaltung der Netto-Mindestlöhne und der Arbeitsbedingungen gemäss Artikel 2 Absatz 1 durch die Subunternehmer.
+
+2 Der Erstunternehmer haftet solidarisch für sämtliche ihm nachfolgenden Subun-
+
+ternehmer in einer Auftragskette. Er haftet nur, wenn der Subunternehmer zuvor
+erfolglos belangt wurde oder nicht belangt werden kann.
+3 Der Erstunternehmer kann sich von der Haftung gemäss Absatz 1 befreien, wenn
+
+er nachweist, dass er bei jeder Weitervergabe der Arbeiten die nach den Umständen
+gebotene Sorgfalt in Bezug auf die Einhaltung der Lohn- und Arbeitsbedingungen
+angewendet hat. Die Sorgfaltspflicht ist namentlich erfüllt, wenn sich der Erstunternehmer von den Subunternehmern die Einhaltung der Lohn- und Arbeitsbedingungen anhand von Dokumenten und Belegen glaubhaft darlegen lässt.
+4 Der Erstunternehmer kann zudem mit den Sanktionen nach Artikel 9 belegt wer-
+
+den, wenn er seine Sorgfaltspflichten gemäss Absatz 3 nicht erfüllt hat. Artikel 9
+Absatz 3 ist nicht anwendbar.
+Art. 620
 
 Meldung
 
@@ -356,7 +367,7 @@ Meldung
 Absatz 1 Buchstabe d bezeichneten Behörde schriftlich und in der Amtssprache des
 Einsatzortes die für die Durchführung der Kontrollen notwendigen Angaben melden,
 insbesondere:
-a.19 die Identität und den Lohn der in die Schweiz entsandten Personen;
+a.21 die Identität und den Lohn der in die Schweiz entsandten Personen;
 b.
 
 die in der Schweiz ausgeübte Tätigkeit;
@@ -372,6 +383,29 @@ verpflichtet, sie einzuhalten.
 3 Die Arbeit darf frühestens acht Tage, nachdem der Einsatz gemeldet worden ist,
 
 aufgenommen werden.
+
+19
+20
+
+21
+
+6
+
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 15. Juli 2013
+(AS 2012 2121; BBl 2012 3397).
+Fassung gemäss Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979; BBl 2004 5891 6565).
+Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Mai 2013 (AS 2012 6703;
+BBl 2012 3397).
+
+Flankierende Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und Kontrolle der vorgesehenen Mindestlöhne. BG
+
+823.20
+
 4 Die vom Kanton nach Artikel 7 Absatz 1 Buchstabe d bezeichnete Behörde über-
 
 mittelt der kantonalen tripartiten Kommission sowie gegebenenfalls der durch den
@@ -391,26 +425,7 @@ werden kann.
 
 6 Er regelt das Verfahren.
 
-18
-
-19
-
-6
-
-Fassung gemäss Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
-Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
-EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
-EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
-flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979; BBl 2004 5891 6565).
-Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Mai 2013 (AS 2012 6703;
-BBl 2012 3397).
-
-Flankierende Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und Kontrolle der vorgesehenen Mindestlöhne. BG
-
 Art. 7
-
-823.20
 
 Kontrolle
 
@@ -423,7 +438,7 @@ betrauten paritätischen Organen;
 
 b.
 
-bezüglich der Bestimmungen eines Normalarbeitsvertrages über Minimallöhne im Sinne von Artikel 360a OR20: von den durch die Kantone oder den
+bezüglich der Bestimmungen eines Normalarbeitsvertrages über Minimallöhne im Sinne von Artikel 360a OR22: von den durch die Kantone oder den
 Bund eingesetzten tripartiten Kommissionen (Art. 360b OR);
 
 c.
@@ -437,7 +452,7 @@ bezüglich der andern Bestimmungen: von den durch die Kantone bezeichneten Behö
 2 Der Arbeitgeber muss den Organen nach Absatz 1 auf Verlangen alle Dokumente
 
 zustellen, welche die Einhaltung der Arbeits- und Lohnbedingungen der Arbeitnehmerinnen und Arbeitnehmer belegen. Die Dokumente müssen in einer Amtssprache
-vorgelegt werden.21
+vorgelegt werden.23
 3 Sind die notwendigen Dokumente nicht oder nicht mehr vorhanden, so hat der
 
 Arbeitgeber das Einhalten der gesetzlichen Bestimmungen zu beweisen, sofern er
@@ -446,41 +461,33 @@ Verschulden trifft.
 4 Der Arbeitgeber muss den Kontrollorganen jederzeit freien Zutritt zum Arbeits-
 
 platz und den Verwaltungsräumen gewähren.
-4bis Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag eine Regelung
-
-über die Auferlegung von Kontrollkosten vor, so gelten die entsprechenden Bestimmungen auch für Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die
-Schweiz entsenden. In diesem Fall ist Artikel 9 Absatz 2 Buchstabe c nicht anwendbar.22
-5 Bundesrat und Kantone regeln die Entschädigung der Organe, die mit der Kon-
-
-trolle der Gesetzesanwendung betraut sind.
-
-20
-21
 
 22
+23
 
 SR 220
 Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
 BBl 2012 3397).
-Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
-Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
-EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
-EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
-flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979; BBl 2004 5891 6565).
 
 7
 
 823.20
-Art. 7a23
 
 Arbeitsmarkt und Arbeitsbeschaffung
+
+4bis Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag eine Regelung
+über die Auferlegung von Kontrollkosten vor, so gelten die entsprechenden Bestimmungen auch für Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die
+Schweiz entsenden. In diesem Fall ist Artikel 9 Absatz 2 Buchstabe c nicht anwendbar.24
+5 Bundesrat und Kantone regeln die Entschädigung der Organe, die mit der Kon-
+
+trolle der Gesetzesanwendung betraut sind.
+Art. 7a25
 
 Inspektoren
 
 1 Zur Erfüllung der Kontrollaufgaben nach Artikel 7 Absatz 1 Buchstabe b sowie
 
-der Beobachtungsaufgaben der tripartiten Kommissionen nach Artikel 360b Absätze 3–5 OR24 müssen die Kantone über eine ausreichende Zahl von Inspektoren
+der Beobachtungsaufgaben der tripartiten Kommissionen nach Artikel 360b Absätze 3–5 OR26 müssen die Kantone über eine ausreichende Zahl von Inspektoren
 verfügen. Sie können zur Erfüllung der Kontrollaufgaben nach Artikel 7 Absatz 1
 Buchstabe a eine Zusammenarbeit mit den paritätischen Organen vorsehen.
 2 Die Zahl der Inspektoren nach Absatz 1 bestimmt sich insbesondere nach der
@@ -489,7 +496,7 @@ Grösse und der Struktur des betreffenden Arbeitsmarkts. Die Inspektoren arbeite
 nach Möglichkeit mit anderen Arbeitsmarktinspektoren zusammen.
 3 Der Bund übernimmt 50 Prozent der von den Inspektoren verursachten Lohnkos-
 
-ten. Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung25 oder
+ten. Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung27 oder
 das von ihm bezeichnete Bundesamt kann mit den Kantonen Leistungsvereinbarungen treffen.
 4 Der Bundesrat regelt die Einzelheiten.
 
@@ -503,21 +510,11 @@ Kontrollorgane nach Artikel 7 koordinieren ihre Tätigkeiten und arbeiten
 zusammen, soweit dies zur Erfüllung ihrer Aufgabe notwendig ist.
 
 2 Sie tauschen untereinander die erforderlichen Auskünfte und Unterlagen aus.
-3 Die zuständigen Behörden können mit den Behörden anderer Länder zusammen-
-
-arbeiten, um über die grenzüberschreitende Beschäftigung von Arbeitnehmerinnen
-und Arbeitnehmern Informationen auszutauschen, die Verstösse gegen dieses Gesetz
-verhindern.
-4 Die Arbeitslosenkassen informieren die kantonalen tripartiten Kommissionen nach
-
-Artikel 360b OR26 sowie die mit der Durchsetzung eines allgemeinverbindlich
-erklärten Gesamtarbeitsvertrags betrauten paritätischen Organe über Feststellungen,
-die sie im Rahmen ihrer Tätigkeit machen und die Anhaltspunkte für eine Verletzung der orts- und berufsüblichen Lohn- und Arbeitsbedingungen sind.27
-
-23
 
 24
+
 25
+
 26
 27
 
@@ -529,18 +526,31 @@ EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
 (AS 2006 979; BBl 2004 5891 6565).
+Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979; BBl 2004 5891 6565).
 SR 220
 Ausdruck gemäss Ziff. I 20 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-SR 220
-Eingefügt durch Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. April 2011
-(AS 2011 1167; BBl 2008 7733).
 
 Flankierende Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und Kontrolle der vorgesehenen Mindestlöhne. BG
 
-Art. 9
-
 823.20
+
+3 Die zuständigen Behörden können mit den Behörden anderer Länder zusammen-
+
+arbeiten, um über die grenzüberschreitende Beschäftigung von Arbeitnehmerinnen
+und Arbeitnehmern Informationen auszutauschen, die Verstösse gegen dieses Gesetz
+verhindern.
+4 Die Arbeitslosenkassen informieren die kantonalen tripartiten Kommissionen nach
+
+Artikel 360b OR28 sowie die mit der Durchsetzung eines allgemeinverbindlich
+erklärten Gesamtarbeitsvertrags betrauten paritätischen Organe über Feststellungen,
+die sie im Rahmen ihrer Tätigkeit machen und die Anhaltspunkte für eine Verletzung der orts- und berufsüblichen Lohn- und Arbeitsbedingungen sind.29
+Art. 9
 
 Sanktionen
 
@@ -549,10 +559,16 @@ Sanktionen
 kantonalen Behörde.
 2 Die zuständige kantonale Behörde nach Artikel 7 Absatz 1 Buchstabe d kann:
 
+28
+29
+30
+31
+32
+
 a.
 
 bei Verstössen gegen Artikel 1a Absatz 2, bei geringfügigen Verstössen gegen Artikel 2 und bei Verstössen gegen die Artikel 3 und 6 eine Verwaltungssanktion aussprechen, die eine Belastung durch einen Betrag bis
-5000 Franken vorsieht; Artikel 7 des Bundesgesetzes vom 22. März 197428
+5000 Franken vorsieht; Artikel 7 des Bundesgesetzes vom 22. März 197430
 über das Verwaltungsstrafrecht ist anwendbar;
 
 b.
@@ -566,45 +582,36 @@ c.
 
 gegen Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in der
 Schweiz anstellen und die gegen Bestimmungen über den Mindestlohn, die
-in einem Normalarbeitsvertrag im Sinne von Artikel 360a OR29 vorgeschrieben sind, verstossen, eine Verwaltungssanktion aussprechen, die eine
+in einem Normalarbeitsvertrag im Sinne von Artikel 360a OR31 vorgeschrieben sind, verstossen, eine Verwaltungssanktion aussprechen, die eine
 Belastung durch einen Betrag bis 5000 Franken vorsieht; Artikel 7 des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht ist anwendbar;
 
 d.
 
 den fehlbaren Unternehmen oder Personen die Kontrollkosten ganz oder
-teilweise auferlegen.30
+teilweise auferlegen.32
+
+SR 220
+Eingefügt durch Ziff. II 2 des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
+SR 313.0
+SR 220
+Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
+BBl 2012 3397).
+
+9
+
+823.20
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 3 Die Behörde, die eine Sanktion ausspricht, stellt dem Staatssekretariat für Wirt-
 
 schaft und dem zuständigen Kontrollorgan nach Artikel 7 Absatz 1 Buchstabe a eine
 Kopie ihres Entscheides zu. Das Staatssekretariat für Wirtschaft führt eine Liste der
 Unternehmen und Personen, die Gegenstand einer rechtskräftigen Sanktion gewesen
-sind. Diese Liste ist öffentlich.31
-Art. 1032
-
-28
-29
-30
-
-31
-
-32
-
-SR 313.0
-SR 220
-Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
-BBl 2012 3397).
-Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
-BBl 2012 3397).
-Aufgehoben durch Anhang Ziff. 102 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-9
-
-823.20
+sind. Diese Liste ist öffentlich.33
+Art. 1034
 Art. 11
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Klagerecht
 
@@ -616,7 +623,7 @@ Strafbestimmungen
 
 1 Mit Busse bis zu 40 000 Franken wird bestraft, sofern nicht ein mit höherer Strafe
 
-bedrohtes Vergehen des Strafgesetzbuches33 vorliegt, wer:
+bedrohtes Vergehen des Strafgesetzbuches35 vorliegt, wer:
 a.
 
 in Verletzung der Auskunftspflicht wissentlich falsche Auskünfte erteilt oder
@@ -627,17 +634,45 @@ b.
 sich der Kontrolle der zuständigen Behörde widersetzt oder in irgendeiner
 Weise die Kontrolle verunmöglicht;
 
-c.34 einer rechtskräftigen Dienstleistungssperre nach Artikel 9 Absatz 2 Buchstabe b nicht Folge leistet;
-d.35 Arbeitnehmerinnen und Arbeitnehmer in der Schweiz anstellt und systematisch und in gewinnsüchtiger Absicht gegen Bestimmungen über den Mindestlohn, die in einem Normalarbeitsvertrag im Sinne von Artikel 360a
-OR36 vorgeschrieben sind, verstösst.
+c.36 einer rechtskräftigen Dienstleistungssperre nach Artikel 9 Absatz 2 Buchstabe b nicht Folge leistet;
+d.37 Arbeitnehmerinnen und Arbeitnehmer in der Schweiz anstellt und systematisch und in gewinnsüchtiger Absicht gegen Bestimmungen über den Mindestlohn, die in einem Normalarbeitsvertrag im Sinne von Artikel 360a
+OR38 vorgeschrieben sind, verstösst.
 2 In leichten Fällen kann die Behörde von einer Strafverfolgung absehen.
+
+33
+
+34
+35
+36
+
+37
+
+38
+
+10
+
+Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
+BBl 2012 3397).
+Aufgehoben durch Anhang Ziff. 102 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 311.0
+Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
+BBl 2012 3397).
+Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
+BBl 2012 3397).
+SR 220
+
+Flankierende Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und Kontrolle der vorgesehenen Mindestlöhne. BG
+
+823.20
+
 3 Mit Busse bis zu 1 000 000 Franken wird bestraft, sofern nicht ein mit höherer
 
 Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches vorliegt, wer in
 seiner Funktion als Arbeitgeber einer Arbeitnehmerin oder einem Arbeitnehmer die
 in Artikel 2 genannten Mindestbedingungen systematisch und in gewinnsüchtiger
 Absicht nicht garantiert.
-4 Die Artikel 70–72 des Strafgesetzbuchs sind anwendbar.37
+4 Die Artikel 70–72 des Strafgesetzbuchs sind anwendbar.39
 
 Art. 13
 
@@ -645,73 +680,84 @@ Strafverfolgung
 
 Strafbare Handlungen gegen dieses Gesetz werden von den Kantonen verfolgt und
 beurteilt.
-
-33
-34
-
-35
-
-36
-37
-
-10
-
-SR 311.0
-Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
-BBl 2012 3397).
-Eingefügt durch Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
-BBl 2012 3397).
-SR 220
-Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-
-Flankierende Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und Kontrolle der vorgesehenen Mindestlöhne. BG
-
-Art. 1438
-
-823.20
+Art. 1440
 
 Aufsicht über den Vollzug
 
 Das Staatssekretariat für Wirtschaft beaufsichtigt den Vollzug dieses Gesetzes. Es
 kann den Kontrollorganen nach Artikel 7 Weisungen erteilen.
+Art. 14a41
+
+Übergangsbestimmungen zur Änderung vom 14. Dezember 2012
+(Art. 5 Subunternehmer)
+
+1 Der Erstunternehmer haftet nicht nach Artikel 5 in der Fassung vom 14. Dezember
+
+2012 für Subunternehmer, wenn der Vertrag, mit dem er die betreffenden Arbeiten
+an den ersten Subunternehmer der Auftragskette übertragen hat, vor dem Inkrafttreten dieser Änderung abgeschlossen worden ist.
+2 Der
+
+Bundesrat erstattet der Bundesversammlung spätestens fünf Jahre nach
+Inkrafttreten von Artikel 5 in der Fassung vom 14. Dezember 2012 Bericht über die
+Wirksamkeit der Massnahmen dieses Artikels; im Bericht unterbreitet er Vorschläge
+für das weitere Vorgehen.
+
+39
+40
+
+41
+
+Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
+BBl 2012 3397).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 15. Juli 2013
+(AS 2012 2121; BBl 2012 3397).
+
+11
+
+823.20
 Art. 15
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes; es gilt so lange das
 
-Abkommen vom 21. Juni 199939 zwischen der Schweizerischen Eidgenossenschaft
+Abkommen vom 21. Juni 199942 zwischen der Schweizerischen Eidgenossenschaft
 einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft ist.
-Datum des Inkrafttretens:40
+Datum des Inkrafttretens:43
 Anhang Ziff. 2 (Art. 360b und 360c OR): 1. Juni 2003
 alle übrigen Bestimmungen: 1. Juni 2004
 
-38
+42
+43
 
-39
-40
+12
 
-Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703;
-BBl 2012 3397).
 SR 0.142.112.681
 BRB vom 14. Mai 2003
 
-11
+Flankierende Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und Kontrolle der vorgesehenen Mindestlöhne. BG
 
 823.20
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-…41
+…44
 
-41
-
-12
+44
 
 Die Änderungen können unter AS 2003 1370 konsultiert werden.
+
+13
+
+823.20
+
+14
+
+Arbeitsmarkt und Arbeitsbeschaffung
