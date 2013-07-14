@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2013-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130515-it-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui lavoratori distaccati in Svizzera
 823.201
 
 (ODist)
-del 21 maggio 2003 (Stato 15 maggio 2013)
+del 21 maggio 2003 (Stato 15 luglio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 4, 6, 7, 9, 14 e 15 della legge federale dell’8 ottobre 19991
@@ -300,19 +300,36 @@ legge, se l’entrata in Svizzera dei lavoratori distaccati è sottomessa a una 
 di autorizzazione in virtù della legislazione sulla dimora e il domicilio degli stranieri
 in Svizzera.
 2 In questo caso l’autorità di rilascio trasmette una copia delle autorizzazioni accordate all’autorità cantonale competente per ricevere la notifica.
+3 Nei rami dotati di contratti collettivi di lavoro di obbligatorietà generale l’autorità
+
+di rilascio delle autorizzazioni o l’autorità cantonale competente in materia di notifiche trasmette una copia della decisione di autorizzazione ai competenti organi
+d’esecuzione paritetici.10
 
 Sezione 3: Prova del versamento dei contributi sociali all’estero
 Art. 8
 Gli organi di controllo possono esigere dal datore di lavoro estero l’esibizione di un
 documento che provi i versamenti dei contributi sociali all’estero a favore dei suoi
 lavoratori se:
-
 7
 
 8
 9
+10
 
 4
+
+[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
+art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]. Vedi ora
+l’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione
+(RS 142.513).
+RS 142.513
+Introdotto dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
+Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013 (RU 2013 2123).
+
+Lavoratori distaccati. O
+
+823.201
 
 a.
 
@@ -324,25 +341,153 @@ b.
 il datore di lavoro non soddisfa spontaneamente o soddisfa solo in modo
 incompleto all’obbligo di notifica ai sensi dell’articolo 6 della legge;
 
-[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
-art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]. Vedi ora
-l’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione
-(RS 142.513).
-RS 142.513
-Introdotto dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
-d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
-
-Lavoratori distaccati. O
-
 c.
-
-823.201
 
 altri elementi fanno sorgere nell’autorità il dubbio sul mancato rispetto della
 legge da parte del datore di lavoro.
 
-Capitolo 2: Finanziamento delle commissioni paritetiche10
-Art. 8a11
+Sezione 4:11
+Obbligo di diligenza dell’appaltatore primario nell’attribuzione
+di lavori ai subappaltatori
+Art. 8a
+
+Salario minimo netto
+
+1 È considerato salario minimo netto il salario minimo secondo l’articolo 2 capo-
+
+verso 1 lettera a della legge, da cui sono dedotti gli importi a carico del lavoratore,
+che il datore di lavoro versa per:
+a.
+
+le assicurazioni sociali,
+
+b.
+
+le imposte, segnatamente le imposte alla fonte;
+
+c.
+
+altri contributi del lavoratore, in particolare per le spese d’esecuzione e di
+formazione continua, sulla base di contratti collettivi di lavoro di obbligatorietà generale.
+
+Art. 8b
+
+Rispetto delle condizioni salariali e lavorative minime
+
+1 L’appaltatore primario può esigere che il subappaltatore dimostri che rispetta le
+
+condizioni salariali minime di cui all’articolo 2 capoverso 1 lettera a della legge in
+particolare sulla base dei seguenti documenti:
+
+11
+
+a.
+
+la conferma del distaccamento firmata dal subappaltatore e dal lavoratore
+con indicazioni concernenti:
+1. il salario attuale nel Paese d’origine,
+2. le indennità supplementari accordate e le indennità di cui all’articolo 1,
+3. l’assegnazione alla classe salariale, i salari minimi e i periodi di lavoro
+secondo il contratto collettivo di lavoro di obbligatorietà generale applicabile per l’impiego in Svizzera;
+
+b.
+
+una dichiarazione firmata dal subappaltatore in cui questi si impegna a
+garantire le condizioni salariali minime, con i seguenti complementi:
+1. l’elenco dei nominativi dei lavoratori previsti per l’esecuzione dei
+lavori o di quelli appartenenti al personale fisso in Svizzera,
+2. indicazioni concernenti l’assegnazione alla classe salariale, i salari
+minimi e i periodi di lavoro secondo il contratto collettivo di lavoro di
+obbligatorietà generale applicabile,
+
+Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013 (RU 2013 2123).
+
+5
+
+823.201
+3.
+
+Mercato del lavoro e occasioni di lavoro
+
+la conferma scritta dei lavoratori in cui dichiarano di ricevere la retribuzione minima prescritta per la loro classe salariale,
+
+c.
+
+la conferma degli organi d’esecuzione paritetici previsti dai contratti collettivi di lavoro di obbligatorietà generale secondo cui il rispetto delle condizioni salariali e lavorative da parte del subappaltatore è stato controllato e
+non sono state riscontrate infrazioni;
+
+d.
+
+l’iscrizione del subappaltatore in un registro tenuto dai datori di lavoro e dai
+lavoratori o da un’autorità (registro professionale), che:
+1. è stata effettuata in seguito a un precedente controllo del rispetto delle
+condizioni salariali e lavorative minime, e
+2. attesta che non sono in corso procedimenti per infrazione alle condizioni salariali e lavorative minime e non sussistono simili infrazioni.
+
+2 L’appaltatore primario può esigere che il subappaltatore dimostri che rispetta le
+
+condizioni lavorative minime di cui all’articolo 2 capoverso 1 lettere b–f della legge
+in particolare sulla base dei seguenti documenti:
+a.
+
+una dichiarazione firmata dal subappaltatore in cui questi si impegna a
+rispettare le prescrizioni concernenti:
+1. i periodi di lavoro e di riposo,
+2. la durata minima delle vacanze,
+3. la sicurezza sul posto di lavoro e la protezione della salute,
+4. la particolare tutela dei giovani e delle lavoratrici, e
+5. la parità salariale;
+
+b.
+
+certificazioni riconosciute, in particolare per quanto concerne la sicurezza
+sul posto di lavoro e la protezione della salute.
+
+3 I subappaltatori con sede o domicilio in Svizzera che sono iscritti nel registro di
+
+commercio svizzero da meno di due anni e che non sono in grado di presentare le
+pezze giustificative menzionate al capoverso 1 lettere c o d devono inoltre
+dimostrare di avere trasmesso le dichiarazioni di cui ai capoversi 1 e 2 anche ai
+competenti organi paritetici di cui all’articolo 7 capoverso 1 lettera a della legge.
+4 Se l’appaltatore primario ha già attribuito più volte lavori allo stesso subappaltatore
+e quest’ultimo ha reso verosimile che rispettava le condizioni salariali e lavorative in
+occasione di precedenti subappalti, l’appaltatore primario deve esigere solo in casi
+motivati che il subappaltatore evidenzi nuovamente il rispetto di queste condizioni.
+5 Sono considerati casi motivati in particolare:
+
+6
+
+a.
+
+importanti modifiche delle condizioni salariali e lavorative nei contratti collettivi di lavoro di obbligatorietà generale;
+
+b.
+
+modifiche concernenti una parte sostanziale del personale fisso in Svizzera;
+
+c.
+
+modifiche concernenti una parte sostanziale dei lavoratori abitualmente
+distaccati in Svizzera;
+
+d.
+
+infrazioni a condizioni salariali e lavorative vincolanti commesse dal subappaltatore di cui l’appaltatore primario è a conoscenza.
+
+Lavoratori distaccati. O
+
+Art. 8c
+
+823.201
+
+Provvedimenti contrattuali e organizzativi
+
+L’obbligo di diligenza dell’appaltatore primario comprende anche i provvedimenti
+contrattuali e organizzativi necessari affinché egli possa esigere che i subappaltatori
+incaricati di eseguire lavori nell’ambito o al termine della catena contrattuale dimostrino che rispettano le condizioni salariali e lavorative minime.
+
+Capitolo 2: Finanziamento delle commissioni paritetiche
+Art. 8d12
 
 Contributi alle spese di controllo e alle spese d’esecuzione
 
@@ -353,36 +498,35 @@ sono debitori nei confronti degli organi paritetici istituiti dal CCL dell’imp
 dei contributi a carico dei datori di lavoro e dei lavoratori.
 Art. 9
 
-Indennità degli interlocutori sociali12
+Indennità degli interlocutori sociali13
 
 1 Gli interlocutori sociali che sono parte contraente di un CCL di obbligatorietà
 
 generale hanno diritto a un’indennità per le spese causate dall’applicazione della
-legge in aggiunta all’esecuzione abituale del CCL.13
+legge in aggiunta all’esecuzione abituale del CCL.14
 1bis Essi hanno diritto a un’indennità per le spese non coperte causate, nell’esecuzione del CCL, dai controlli delle assunzioni di impiego soggette all’obbligo di
 notificazione secondo l’articolo 9 capoverso 1bis dell’ordinanza del 22 maggio
-200214 sull’introduzione della libera circolazione delle persone.15
+200215 sull’introduzione della libera circolazione delle persone.16
 2 Le indennità previste nei capoversi 1 e 1bis sono a carico della Confederazione o
 
 del Cantone a seconda di chi dei due abbia deciso il conferimento del carattere
-obbligatorio generale.16
+obbligatorio generale.17
 3 L’importo e le modalità dei diritti all’indennità previsti nei capoversi 1 e 1bis sono
 fissati dalla Direzione del lavoro della Segreteria di Stato dell’economia (SECO) o
 dall’autorità designata a tale scopo dal Cantone. Le indennità sono calcolate sulla
 base dei costi generati dai compiti d’esecuzione. Le autorità possono stipulare convenzioni sulle prestazioni con gli interlocutori sociali. Gli articoli 16b capoversi 2 e
-3 e 16c lettere c–h si applicano per analogia.17
+3 e 16c lettere c–h si applicano per analogia.18
 
-10
-11
 12
 13
 14
 15
 16
 17
+18
 
-Originario avanti l’art. 9.
-Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+Originario art. 8a. Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006
+(RU 2006 965).
 Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006
 (RU 2006 965).
@@ -393,7 +537,7 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° dic. 2010
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5655).
 
-5
+7
 
 823.201
 
@@ -408,7 +552,7 @@ Nomina
 La Confederazione e i Cantoni designano i rappresentanti degli interlocutori sociali
 in seno alle commissioni tripartite scegliendo tra i nomi proposti dalle associazioni
 rappresentative dei datori di lavoro e dei lavoratori, purché queste ultime abbiano
-fatto uso del loro diritto di proposta (art. 360b cpv. 2 CO18).
+fatto uso del loro diritto di proposta (art. 360b cpv. 2 CO19).
 Art. 11
 
 Compiti delle commissioni tripartite
@@ -428,8 +572,8 @@ presso la Confederazione e i Cantoni;
 
 c.
 
-osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360a capoverso 1 e 360b capoverso 3 CO19 e dell’articolo 1a della legge
-federale del 28 settembre 195620 concernente il conferimento del carattere
+osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360a capoverso 1 e 360b capoverso 3 CO20 e dell’articolo 1a della legge
+federale del 28 settembre 195621 concernente il conferimento del carattere
 obbligatorio generale al contratto collettivo;
 
 d.
@@ -469,11 +613,11 @@ redigere un rapporto annuale di attività all’attenzione della Direzione del
 lavoro della SECO.
 
 2 È tenuto un verbale dei lavori della commissione tripartita.
-18
 19
 20
+21
 
-6
+8
 
 RS 220
 RS 220
@@ -538,7 +682,7 @@ Organizzazione
 
 sione tripartita della Confederazione.
 
-7
+9
 
 823.201
 
@@ -546,19 +690,19 @@ Mercato del lavoro e occasioni di lavoro
 
 2 La commissione tripartita della Confederazione si compone di 18 membri, ossia di
 
-sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.21
+sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.22
 3 La rappresentanza della Confederazione è composta da un collaboratore dell’Uffi-
 
 cio federale della migrazione e da due collaboratori della Direzione del lavoro della
-SECO.22
+SECO.23
 4 La commissione tripartita della Confederazione è presieduta da un membro della
 
 Direzione del lavoro della SECO. Alla Direzione del lavoro incombe pure il segretariato della commissione. Per il resto la commissione si costituisce autonomamente.
 Essa emana un regolamento che fissa i dettagli della sua organizzazione, in particolare delle proprie competenze, di quelle delle sottocommissioni, dei membri e della
 presidenza. Il suo regolamento è sottoposto all’approvazione del Dipartimento
-federale dell’economia, della formazione e della ricerca (DEFR)23.24
+federale dell’economia, della formazione e della ricerca (DEFR)24.25
 
-Sezione 4:25 Ispettori
+Sezione 4:26 Ispettori
 Art. 16a
 
 Entità dell’attività d’ispezione
@@ -566,15 +710,15 @@ Entità dell’attività d’ispezione
 L’entità dell’attività d’ispezione secondo l’articolo 7a della legge è determinata in
 base ai seguenti elementi:
 
-21
 22
 23
-
 24
+
 25
 26
+27
 
-8
+10
 
 a.
 
@@ -600,7 +744,7 @@ f.
 
 collaborazione esistente tra il Cantone e gli interlocutori sociali ai fini di
 un’esecuzione comune della legge e dell’osservazione della situazione sul
-mercato del lavoro secondo l’articolo 360b capoverso 3 CO26;
+mercato del lavoro secondo l’articolo 360b capoverso 3 CO27;
 
 g.
 
@@ -713,13 +857,13 @@ non sono invece prese in considerazione.
 
 tra le autorità cantonali e gli interlocutori sociali.
 
-9
+11
 
 823.201
 
 Mercato del lavoro e occasioni di lavoro
 
-Sezione 5:27 Numero di controlli
+Sezione 5:28 Numero di controlli
 Art. 16e
 Gli organi paritetici incaricati dell’esecuzione di contratti collettivi di lavoro e le
 commissioni tripartite incaricate dell’attività di ispezione conformemente all’articolo 7a della legge devono eseguire in totale 27 000 controlli all’anno. Il numero di
@@ -735,9 +879,9 @@ Art. 17
 
 DEFR è l’autorità federale competente per trattare i litigi che sorgono
 dall’esecuzione di controlli da parte della commissione tripartita ai sensi
-dell’articolo 360b capoverso 5 CO28.29
+dell’articolo 360b capoverso 5 CO29.30
 
-Art. 17a30
+Art. 17a31
 
 Elenco dei datori di lavoro sanzionati
 
@@ -758,16 +902,16 @@ divieto temporaneo di offrire i propri servizi in Svizzera.
 Capitolo 5: Disposizioni finali
 Sezione 1: Modifica del diritto previgente
 Art. 18
-…31
+…32
 
-27
 28
 29
-
 30
-31
 
-10
+31
+32
+
+12
 
 Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
 RS 220
@@ -786,17 +930,17 @@ Art. 19
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° giugno 2003.
 2 Gli articoli 1–9 e 17–18 entrano in vigore il 1° giugno 2004.
 
-11
+13
 
 823.201
 
 Mercato del lavoro e occasioni di lavoro
 
-Allegato32
+Allegato33
 
-32
+33
 
-12
+14
 
 Abrogato dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
 d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
