@@ -4,8 +4,8 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Loi fédérale du 6 octobre 2006 sur les aides financières aux organisations de cautionnement en faveur des PME"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20130101-fr-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20130715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20130715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ moyennes entreprises
 
 951.25
 
-du 6 octobre 2006 (Etat le 1er janvier 2013)
+du 6 octobre 2006 (Etat le 15 juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 103 de la Constitution1,
@@ -173,10 +173,7 @@ Financement
 1 L’Assemblée fédérale approuve par arrêté fédéral simple des crédits-cadres limités
 
 dans le temps pour financer:
-a.
-
-les engagements conditionnels résultant de la reprise de pertes sur cautionnement prévue par l’art. 5, al. 1;
-
+a.7 …
 b.
 
 les prêts de rang subordonné prévus par l’art. 5, al. 2.
@@ -196,7 +193,7 @@ Art. 9
 
 Reconnaissance et surveillance
 
-1 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)7
+1 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)8
 
 reconnaît sur demande les organisations qui remplissent les conditions fixées aux
 art. 3 et 4. La reconnaissance peut être assortie de charges.
@@ -214,7 +211,10 @@ Les décisions du DEFR peuvent faire l’objet d’un recours au Tribunal admini
 fédéral.
 
 7
+8
 
+Abrogée par le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 15 juil. 2013
+(RO 2013 2283; FF 2011 2175).
 Nouvelle expression selon le ch. I 37 de l’O du 15 juin 2012 (Réorganisation des
 départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
 de cette mod. dans tout le texte.
@@ -253,17 +253,17 @@ Abrogation et modification du droit en vigueur
 
 1 L’arrêté fédéral du 22 juin 1949 tendant à encourager les coopératives de caution-
 
-nement des arts et métiers8 est abrogé.
+nement des arts et métiers9 est abrogé.
 2 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...9
+…10
 Art. 14
 
 Disposition transitoire
 
 Les cautionnements accordés avant l’entrée en vigueur de la présente loi continuent
 à être traités sur la base de l’arrêté fédéral du 22 juin 1949 tendant à encourager les
-coopératives de cautionnement des arts et métiers10.
+coopératives de cautionnement des arts et métiers11.
 Art. 15
 
 Référendum et entrée en vigueur
@@ -272,14 +272,14 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Date de l’entrée en vigueur
-Art. 1 à 12: 15 mars 200711
-Art. 13 à 15: 15 juillet 200712
+Art. 1 à 12: 15 mars 200712
+Art. 13 à 15: 15 juillet 200713
 
-8
 9
 10
 11
 12
+13
 
 4
 
