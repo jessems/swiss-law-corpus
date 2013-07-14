@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/861"
 title: "Verordnung vom 7. Dezember 2007 zum Bundesgesetz über die von der Schweiz als Gaststaat gewährten Vorrechte, Immunitäten und Erleichterungen sowie finanziellen Beiträge (Gaststaatverordnung, V-GSG)"
 short: "V-GSG"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20110701-de-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20130715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20130715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die von der Schweiz als Gaststaat
 gewährten Vorrechte, Immunitäten und Erleichterungen
 sowie finanziellen Beiträge
 (Gaststaatverordnung, V-GSG)
-vom 7. Dezember 2007 (Stand am 1. Juli 2011)
+vom 7. Dezember 2007 (Stand am 15. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 33 des Gaststaatgesetzes vom 22. Juni 20071 (GSG),
@@ -84,9 +84,10 @@ b.
 
 die ständigen Vertretungen bei der Abrüstungskonferenz;
 
-c.
+c.4
 
-die ständigen Delegationen zwischenstaatlicher Organisationen bei den zwischenstaatlichen Organisationen;
+die ständigen Delegationen von institutionellen Begünstigten nach Artikel 2
+Absatz 1 Buchstaben a, b, i und k GSG bei den zwischenstaatlichen Organisationen;
 
 d.
 
@@ -96,7 +97,7 @@ Art. 3
 
 Begriff der Sondermission
 
-Als Sondermission im Sinne des Übereinkommens vom 8. Dezember 19694 über
+Als Sondermission im Sinne des Übereinkommens vom 8. Dezember 19695 über
 Sondermissionen gelten:
 a.
 
@@ -125,26 +126,27 @@ Begriff der Mitglieder des lokalen Personals
 
 Als Mitglieder des lokalen Personals gelten Personen, die von einem Staat mit der
 Wahrnehmung dienstlicher Aufgaben im Sinne des Wiener Übereinkommens vom
-18. April 19615 über diplomatische Beziehungen, des Wiener Übereinkommens vom
-24. April 19636 über konsularische Beziehungen oder des Übereinkommens vom
-8. Dezember 19697 über Sondermissionen beauftragt worden sind, jedoch nicht dem
-versetzbaren Personal des Entsendestaates angehören. Diese Personen können An4
+18. April 19616 über diplomatische Beziehungen, des Wiener Übereinkommens vom
+24. April 19637 über konsularische Beziehungen oder des Übereinkommens vom
+4
 5
 6
 7
 
 2
 
+Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 15. Juli 2013
+(AS 2013 2107).
 SR 0.191.2
 SR 0.191.01
 SR 0.191.02
-SR 0.191.2
 
 Gaststaatverordnung
 
 192.121
 
-gehörige des Entsendestaates oder eines anderen Staates sein. Sie nehmen im Allgemeinen die Aufgaben des dienstlichen Hauspersonals im Sinne der genannten
+8. Dezember 19698 über Sondermissionen beauftragt worden sind, jedoch nicht dem
+versetzbaren Personal des Entsendestaates angehören. Diese Personen können Angehörige des Entsendestaates oder eines anderen Staates sein. Sie nehmen im Allgemeinen die Aufgaben des dienstlichen Hauspersonals im Sinne der genannten
 Übereinkommen wahr, können jedoch auch andere der in den genannten Übereinkommen aufgeführten Aufgaben übernehmen.
 
 2. Kapitel:
@@ -203,20 +205,19 @@ Schiedsgerichten.
 
 2 Für die diplomatischen Missionen und die ständigen Missionen oder anderen
 Vertretungen bei zwischenstaatlichen Organisationen gilt insbesondere das Wiener
-Übereinkommen vom 18. April 19618 über diplomatische Beziehungen.
+Übereinkommen vom 18. April 19619 über diplomatische Beziehungen.
 3 Für die konsularischen Posten gilt insbesondere das Wiener Übereinkommen vom
 
-24. April 19639 über konsularische Beziehungen.
+24. April 196310 über konsularische Beziehungen.
 4 Für die Sondermissionen gilt insbesondere das Übereinkommen vom 8. Dezember
 
-196910 über Sondermissionen.
-5 Die Vorrechte, Immunitäten und Erleichterungen werden unabhängigen Kommis-
-
-sionen für die vorgesehene Dauer ihrer Tätigkeit gewährt. Die Gewährung der
+196911 über Sondermissionen.
 8
 9
 10
+11
 
+SR 0.191.2
 SR 0.191.01
 SR 0.191.02
 SR 0.191.2
@@ -227,6 +228,9 @@ SR 0.191.2
 
 Internationale Organisationen
 
+5 Die Vorrechte, Immunitäten und Erleichterungen werden unabhängigen Kommis-
+
+sionen für die vorgesehene Dauer ihrer Tätigkeit gewährt. Die Gewährung der
 Vorrechte, Immunitäten und Erleichterungen kann um einen befristeten Zeitraum
 verlängert werden, sofern die Umstände dies rechtfertigen, insbesondere wenn das
 Mandat der unabhängigen Kommission verlängert wird oder wenn sie eine Fristverlängerung benötigt, um ihren Bericht zu verfassen und zu veröffentlichen.
@@ -281,16 +285,17 @@ Grundsätze
 terungen dienen den betreffenden institutionellen Begünstigten und nicht den Einzelpersonen. Sie haben nicht den Zweck, Einzelne zu bevorzugen, sondern den
 institutionellen Begünstigten die wirksame Wahrnehmung ihrer Aufgaben zu
 gewährleisten.
-2 Handelt es sich um Personen nach Artikel 2 Absatz 2 Buchstaben a und b GSG, so
 
-sind die Vorrechte, Immunitäten und Erleichterungen davon abhängig, dass das
-EDA eine tatsächliche Wahrnehmung dienstlicher Aufgaben festgestellt hat. Handelt
 4
 
 Gaststaatverordnung
 
 192.121
 
+2 Handelt es sich um Personen nach Artikel 2 Absatz 2 Buchstaben a und b GSG, so
+
+sind die Vorrechte, Immunitäten und Erleichterungen davon abhängig, dass das
+EDA eine tatsächliche Wahrnehmung dienstlicher Aufgaben festgestellt hat. Handelt
 es sich um Personen nach Artikel 2 Absatz 2 Buchstabe c GSG, so sind sie von der
 vom EDA gewährten Berechtigung abhängig, die hauptberechtigte Person zu begleiten.
 3 Alle Fragen betreffend die Feststellung der tatsächlichen Wahrnehmung dienst-
@@ -356,16 +361,16 @@ b.
 
 die Anklägerinnen und Ankläger, ihre Stellvertreterinnen und Stellvertreter
 und das Personal der Anklagebehörde;
-
-c.
-
-die Kanzlerinnen und Kanzler, ihre Stellvertreterinnen und Stellvertreter und
-das Personal der Kanzlei;
 5
 
 192.121
 
 Internationale Organisationen
+
+c.
+
+die Kanzlerinnen und Kanzler, ihre Stellvertreterinnen und Stellvertreter und
+das Personal der Kanzlei;
 
 d.
 
@@ -443,7 +448,6 @@ die Befreiung von den schweizerischen Einreise- und Aufenthaltsbestimmungen.
 oder jeglichen anderen entsprechenden Organs der quasizwischenstaatlichen Organisation kann für Handlungen, die sie in Wahrnehmung ihrer Aufgaben vorgenommen
 haben, die Immunität von der Straf-, Zivil- und Verwaltungsgerichtsbarkeit sowie
 die Unverletzlichkeit der Schriftstücke gewährt werden.
-
 6
 
 Gaststaatverordnung
@@ -483,15 +487,15 @@ gewährt werden, soweit diese Verordnung (3. Kap.) nichts anderes bestimmt.
 3 Die Vorrechte, Immunitäten und Erleichterungen, die privaten Hausangestellten
 
 gewährt werden, enden mit Ablauf der Frist, während der die privaten Hausangestellten eine andere Arbeitgeberin oder einen anderen Arbeitgeber im Sinne von
-Artikel 13 der Verordnung vom 6. Juni 201111 über die privaten Hausangestellten
-suchen können.12
+Artikel 13 der Verordnung vom 6. Juni 201112 über die privaten Hausangestellten
+suchen können.13
 4 Das EDA entscheidet im Einzelfall, ob nach dem Ende der dienstlichen Aufgaben
 
 und in Übereinstimmung mit den internationalen Gepflogenheiten (Höflichkeitsfrist)
 für einen befristeten Zeitraum eine Verlängerung eingeräumt wird, um den betreffenden Personen zu erlauben, die Modalitäten ihrer Abreise zu regeln.
 
-11
 12
+13
 
 SR 192.126
 Fassung gemäss Anhang der V vom 6. Juni 2011 über die privaten Hausangestellten, in
@@ -531,9 +535,10 @@ sowie den zu ihrer Begleitung berechtigten Personen eine ordentliche Aufenthalts
 
 die Schweiz, bestätigt die Vorrechte und Immunitäten ihres Inhabers und befreit
 diesen für die Dauer seiner dienstlichen Aufgaben von der Visumpflicht.
-4 Die begünstigten Personen, die über eine Legitimationskarte des EDA verfügen,
+4 Die begünstigten Personen, die über eine Legitimationskarte des EDA verfügen
 
-sind von der Pflicht befreit, sich bei den zuständigen kantonalen Einwohnerkontrollbehörden anzumelden. Sie können sich jedoch freiwillig anmelden.
+und die nicht Schweizer Staatsangehörigkeit sind, sind von der Pflicht befreit, sich
+bei den zuständigen kantonalen Einwohnerkontrollbehörden anzumelden. Sie können sich jedoch freiwillig anmelden.14
 Art. 18
 
 Arbeitsbedingungen
@@ -553,17 +558,21 @@ möglich.
 schen Posten, ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen sowie von Sondermissionen unterstehen ungeachtet des Ortes,
 an dem sie angestellt wurden, dem Schweizer Arbeitsrecht. Eine Rechtswahl zwecks
 Anwendung der Rechtsvorschriften eines fremden Staates ist in dem vom Schweizer
-Recht bestimmten Rahmen möglich. Besitzt ein Mitglied des lokalen Personals die
-Staatsangehörigkeit des Entsendestaates und ist es in diesem Staat angestellt worden,
+14
 
 8
+
+Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 15. Juli 2013
+(AS 2013 2107).
 
 Gaststaatverordnung
 
 192.121
 
+Recht bestimmten Rahmen möglich. Besitzt ein Mitglied des lokalen Personals die
+Staatsangehörigkeit des Entsendestaates und ist es in diesem Staat angestellt worden,
 so können die Arbeitsbeziehungen dem Recht des betreffenden Staates unterstellt
-werden.13
+werden.15
 Art. 19
 
 Sozialfürsorge
@@ -616,8 +625,7 @@ zum 25. Altersjahr, wenn diese oder dieser die Sorgepflicht offiziell übernimmt
 
 erhalten, die hauptberechtigte Person zu begleiten, sofern sie mit ihr im gemeinsamen Haushalt leben; sie erhalten eine Legitimationskarte, kommen jedoch nicht in
 den Genuss von Vorrechten, Immunitäten oder Erleichterungen:
-
-13
+15
 
 Fassung gemäss Anhang der V vom 6. Juni 2011 über die privaten Hausangestellten, in
 Kraft seit 1. Juli 2011 (AS 2011 2425).
@@ -667,7 +675,7 @@ volle Sorgepflicht übernimmt, wenn es nicht möglich ist, sie im Herkunftsland 
 3 Private Hausangestellte können vom EDA die Erlaubnis erhalten, die hauptberech-
 
 tigte Person zu begleiten, wenn sie die Voraussetzungen der Verordnung vom
-6. Juni 201114 über die privaten Hausangestellten erfüllen.15
+6. Juni 201116 über die privaten Hausangestellten erfüllen.17
 4 Anträge auf Erlaubnis zur Begleitung der hauptberechtigten Person durch die in
 
 diesem Artikel genannten Personen sind vor der Einreise der begleitenden Personen
@@ -677,8 +685,8 @@ in die Schweiz zu stellen.
 Person begleiten will, die gemäss diesem Artikel erforderlichen Voraussetzungen
 erfüllt. Alle diesbezüglichen Fragen werden in Übereinstimmung mit den diplomatischen Gepflogenheiten in Absprache zwischen dem EDA und dem betreffenden
 institutionellen Begünstigten und unter Ausschluss jeglicher persönlichen Intervention der begünstigten Person geregelt.
-14
-15
+16
+17
 
 10
 
@@ -697,7 +705,7 @@ die in offizieller Eigenschaft tätig sind
 
 1 Personen, die in offizieller Eigenschaft bei einem institutionellen Begünstigten
 
-tätig sind, müssen grundsätzlich ihre dienstlichen Aufgaben vollzeitlich wahrnehmen. Die besonderen Vorschriften für Honorar-Konsularbeamte aufgrund des Wiener Übereinkommens vom 24. April 196316 über konsularische Beziehungen sowie
+tätig sind, müssen grundsätzlich ihre dienstlichen Aufgaben vollzeitlich wahrnehmen. Die besonderen Vorschriften für Honorar-Konsularbeamte aufgrund des Wiener Übereinkommens vom 24. April 196318 über konsularische Beziehungen sowie
 für Personen, deren Aufgaben auf ein spezifisches Mandat beschränkt sind, darunter
 Anwältinnen und Anwälte, die an Verfahren vor internationalen Gerichtshöfen oder
 Schiedsgerichten teilnehmen, bleiben vorbehalten.
@@ -729,7 +737,7 @@ rechtigten Person erleichterten Zugang zum Schweizer Arbeitsmarkt, sofern sie
 gemäss Artikel 20 Absatz 1 berechtigt sind, die hauptberechtigte Person zu begleiten, und sofern sie in der Schweiz wohnen und mit der hauptberechtigten Person im
 gemeinsamen Haushalt leben:
 
-16
+18
 
 a.
 
@@ -972,7 +980,7 @@ massnahmen, deren voraussichtliche Kosten bei einmaligen Leistungen 3 Millionen
 Franken und bei wiederkehrenden Leistungen 2 Millionen Franken pro Jahr übersteigen.
 2 Das EDA:
 
-a.17 entscheidet über einmalige finanzielle Beiträge und Sachleistungen bis
+a.19 entscheidet über einmalige finanzielle Beiträge und Sachleistungen bis
 höchstens 3 Millionen Franken;
 b.
 
@@ -1005,12 +1013,12 @@ sind Gegenstand einer Vereinbarung, die mit jedem betroffenen Kanton zu schliess
 7. Kapitel: Internationale Nichtregierungsorganisationen
 Art. 29
 Internationale Nichtregierungsorganisationen (INGO), die in den Genuss der in der
-Bundesgesetzgebung vorgesehenen Massnahmen kommen wollen, darunter insbesondere der Befreiung von der Steuerpflicht gemäss Bundesgesetz vom 14. Dezember 199018 über die direkte Bundessteuer und der in der Schweizer Gesetzgebung vorgesehenen erleichterten Anstellung von ausländischem Personal, müssen
+Bundesgesetzgebung vorgesehenen Massnahmen kommen wollen, darunter insbesondere der Befreiung von der Steuerpflicht gemäss Bundesgesetz vom 14. Dezember 199020 über die direkte Bundessteuer und der in der Schweizer Gesetzgebung vorgesehenen erleichterten Anstellung von ausländischem Personal, müssen
 die gesetzlichen Voraussetzungen erfüllen; sie müssen ihr Gesuch an die vom
 Gesetz bestimmte zuständige Behörde richten.
 
-17
-18
+19
+20
 
 AS 2009 1747
 SR 642.11
@@ -1101,9 +1109,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…19
+…21
 
-19
+21
 
 18
 
