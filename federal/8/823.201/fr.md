@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2013-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130515-fr-pdf-a.pdf"
+version: "2013-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les travailleurs détachés en Suisse
 823.201
 
 (Odét)
-du 21 mai 2003 (Etat le 15 mai 2013)
+du 21 mai 2003 (Etat le 15 juillet 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 4, 6, 7, 9, 14 et 15 de la loi fédérale du 8 octobre 1999
@@ -315,18 +315,18 @@ l’entrée en Suisse des travailleurs détachés est soumise à une procédure 
 2 Dans ce cas, les autorités qui délivrent les autorisations remettront une copie des
 
 autorisations accordées à l’autorité cantonale chargée de recevoir les annonces.
+3 Dans les branches régies par une convention collective de travail déclarée de force
 
-Section 3
-Preuve du versement des contributions sociales à l’étranger
-Art. 8
-Les organes de contrôle peuvent exiger de l’employeur étranger qu’il prouve par un
-document qu’il a effectivement versé des contributions sociales à l’étranger en
-faveur de ses travailleurs:
+obligatoire, l’autorité qui délivre les autorisations ou l’autorité cantonale chargée de
+recevoir les annonces transmet aux organes d’exécution paritaires compétents une
+copie de la décision d’autorisation.10
+
 6
 7
 
 8
 9
+10
 
 4
 
@@ -339,11 +339,19 @@ migration (RS 142.513).
 RS 142.513
 Introduit par le ch. 11 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
 central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
+Introduit par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 15 juil. 2013
+(RO 2013 2123).
 
 Travailleurs détachés. O
 
 823.201
 
+Section 3
+Preuve du versement des contributions sociales à l’étranger
+Art. 8
+Les organes de contrôle peuvent exiger de l’employeur étranger qu’il prouve par un
+document qu’il a effectivement versé des contributions sociales à l’étranger en
+faveur de ses travailleurs:
 a.
 
 si un contrôle au sens de l’art. 7 de la loi a établi que l’employeur n’a pas
@@ -359,11 +367,155 @@ c.
 si d’autres éléments amènent l’autorité à douter que l’employeur ait respecté
 la loi.
 
+Section 411
+Devoir de diligence de l’entrepreneur contractant lors de l’attribution
+de travaux à des sous-traitants
+Art. 8a
+
+Salaire minimum net
+
+1 Le salaire minimum net est le salaire minimum selon l’art. 2, al. 1, let. a, de la loi
+
+après déduction des montants à la charge du travailleur versés par l’employeur pour:
+a.
+
+les assurances sociales;
+
+b.
+
+les impôts, notamment les impôts à la source;
+
+c.
+
+d’autres contributions, en particulier celles liées aux frais d’exécution et de
+formation continue imposés par des conventions collectives de travail déclarées de force obligatoire.
+
+Art. 8b
+
+Respect des conditions minimales de salaire et de travail
+
+1 L’entrepreneur contractant peut se faire présenter par le sous-traitant en particulier
+
+les documents suivants mettant en évidence que ce dernier respecte les conditions
+salariales minimales, conformément à l’art. 2, al. 1, let. a, de la loi:
+a.
+
+11
+
+l’attestation de détachement signée par le sous-traitant et par le travailleur,
+fournissant des indications sur:
+1. le salaire actuel dans le pays d’origine,
+2. les indemnités de détachement et les suppléments octroyés en vertu de
+l’art. 1,
+
+Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 15 juil. 2013
+(RO 2013 2123).
+
+5
+
+823.201
+3.
+
+Marché du travail et possibilité de travail
+
+l’affectation à la classe de salaire, les salaires minimaux et la durée du
+travail fixés dans la convention collective de travail déclarée de force
+obligatoire applicable à la mission en Suisse;
+
+b.
+
+une déclaration signée par le sous-traitant, selon laquelle il garantit les
+conditions minimales de salaire, complétée par les éléments suivants:
+1. la liste des travailleurs prévus pour exécuter les travaux ou la liste du
+personnel régulier employé en Suisse,
+2. l’indication de l’affectation à la classe de salaire, des salaires minimaux
+et de la durée du travail fixés dans la convention collective de travail
+déclarée de force obligatoire applicable,
+3. l’attestation écrite des travailleurs certifiant qu’ils reçoivent la rémunération minimale prescrite pour leur classe de salaire;
+
+c.
+
+une attestation des organes d’exécution paritaires des conventions collectives de travail déclarées de force obligatoire applicables selon laquelle elles
+ont contrôlé le respect des conditions de salaire et de travail par le soustraitant et qu’elles n’ont pas constaté d’infraction;
+
+d.
+
+la mention du sous-traitant dans un registre tenu par les employeurs et les
+travailleurs ou par une autorité (registre professionnel) qui:
+1. a été effectuée sur la base d’un contrôle préalable du respect des conditions minimales de salaire et de travail, et qui
+2. atteste l’absence de procédure en cours pour infraction à l’encontre des
+conditions minimales de salaire et de travail ainsi que l’absence de
+telles infractions.
+
+2 L’entrepreneur contractant peut se faire présenter par le sous-traitant en particulier
+
+les documents suivants mettant en évidence que ce dernier respecte les conditions de
+travail minimales, conformément à l’art. 2, al. 1, let. b à f, de la loi:
+a.
+
+une déclaration signée par le sous-traitant, selon laquelle il s’engage à respecter les prescriptions sur:
+1. la durée du travail et du repos,
+2. la durée minimale des vacances,
+3. la sécurité au travail et la protection de la santé,
+4. la protection spéciale des jeunes et des travailleuses,
+5. l’égalité des salaires;
+
+b.
+
+certificats reconnus, en particulier ceux pour la sécurité au travail et la protection de la santé.
+
+3 Les sous-traitants ayant leur siège ou leur domicile en Suisse enregistrés dans le
+
+registre suisse du commerce depuis moins de deux ans et ne pouvant présenter les
+justificatifs mentionnés à l’al. 1, let. c ou d, doivent en outre prouver qu’ils ont
+également transmis les déclarations mentionnées aux al. 1 et 2 aux organes paritaires
+compétents en vertu de l’art. 7, al. 1, let. a, de la loi.
+4 Si l’entrepreneur contractant a déjà confié plusieurs fois des travaux à un même
+
+sous-traitant et que, lors de ces sous-traitances, ce dernier a rendu vraisemblable
+6
+
+Travailleurs détachés. O
+
+823.201
+
+qu’il respectait les conditions de salaire et de travail, l’entrepreneur contractant n’est
+tenu d’exiger de nouveau la démonstration de ce respect par le sous-traitant que si
+une occasion particulière le justifie.
+5 Les occasions particulières sont notamment:
+
+a.
+
+les modifications importantes des conditions de salaire et de travail fixées
+par la convention collective de travail déclarée de force obligatoire;
+
+b.
+
+des modifications affectant une part importante du personnel régulier occupé
+en Suisse;
+
+c.
+
+des modifications affectant une part importante des travailleurs habituellement détachés en Suisse;
+
+d.
+
+la connaissance par l’entrepreneur contractant d’une infraction du soustraitant à l’encontre des conditions impératives de salaire et de travail.
+
+Art. 8c
+
+Dispositions contractuelles et organisationnelles
+
+Le devoir de diligence de l’entrepreneur contractant lui impose de prendre les dispositions contractuelles et organisationnelles nécessaires afin d’être en mesure d’exiger
+des sous-traitants censés effectuer des travaux dans le cadre ou à la fin de la chaîne
+contractuelle qu’ils démontrent leur respect des conditions minimales de salaire et de
+travail.
+
 Chapitre 2
 
-Financement des commissions paritaires10
+Financement des commissions paritaires
 
-Art. 8a11
+Art. 8d12
 
 Contributions aux frais de contrôle et d’exécution
 
@@ -374,53 +526,45 @@ force obligatoire (CCT). Ils s’acquitteront envers les organes paritaires inst
 la CCT de la totalité des contributions dues par les employeurs et par les travailleurs.
 Art. 9
 
-Indemnisation des partenaires sociaux12
+Indemnisation des partenaires sociaux13
 
 1 Les partenaires sociaux parties à une CCT déclarée de force obligatoire ont droit à
 
 l’indemnisation des frais qu’entraîne pour eux l’application de la loi en sus de
-l’exécution habituelle de la CCT.13
+l’exécution habituelle de la CCT.14
 1bis Ils ont droit à l’indemnisation des frais non couverts qu’entraîne pour eux, dans
 l’exécution de la CCT, le contrôle des prises d’emploi soumises à l’obligation
-d’annonce en vertu de l’art. 9, al. 1bis, de l’ordonnance du 22 mai 2002 sur
-l’introduction à la libre circulation des personnes14.15
-2 L’indemnité prévue par les al. 1 et 1bis est prise en charge par la Confédération s’il
-s’agit d’une déclaration de force obligatoire prononcée par la Confédération et par le
-canton qui a rendu la décision s’il s’agit d’une déclaration de force obligatoire
-cantonale.16
-3 Le montant et les modalités du droit à l’indemnité prévue aux al. 1 et 1bis sont
 
-fixés, selon les cas, soit par la Direction du travail du Secrétariat d’Etat à l’économie
-(SECO), soit par l’autorité désignée à cet effet par le canton. L’indemnité est calculée sur la base du coût des tâches d’exécution concernées. Les autorités peuvent
-10
-11
 12
 13
 14
-15
-16
 
-Anciennement avant l’art. 9.
-Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 965).
+Anciennement art. 8a. Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis
+le 1er avril 2006 (RO 2006 965).
 Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
-RS 142.203
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5655).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5655).
 
-5
+7
 
 823.201
 
 Marché du travail et possibilité de travail
 
+d’annonce en vertu de l’art. 9, al. 1bis, de l’ordonnance du 22 mai 2002 sur
+l’introduction à la libre circulation des personnes15.16
+2 L’indemnité prévue par les al. 1 et 1bis est prise en charge par la Confédération s’il
+
+s’agit d’une déclaration de force obligatoire prononcée par la Confédération et par le
+canton qui a rendu la décision s’il s’agit d’une déclaration de force obligatoire
+cantonale.17
+3 Le montant et les modalités du droit à l’indemnité prévue aux al. 1 et 1bis sont
+
+fixés, selon les cas, soit par la Direction du travail du Secrétariat d’Etat à l’économie
+(SECO), soit par l’autorité désignée à cet effet par le canton. L’indemnité est calculée sur la base du coût des tâches d’exécution concernées. Les autorités peuvent
 conclure des accords de prestations avec les partenaires sociaux. Les art. 16b, al. 2 et
-3, et 16c, let. c à h s’appliquent par analogie.17
+3, et 16c, let. c à h s’appliquent par analogie.18
 
 Chapitre 3
 Section 1
@@ -433,19 +577,21 @@ Art. 10
 Nomination
 
 La Confédération et les cantons désignent les représentants des partenaires sociaux
-au sein des commissions tripartites parmi les personnes proposées par les associations représentatives des employeurs et des travailleurs, pour autant que ces dernières aient fait usage de leur droit de faire des propositions (360b, al. 2, CO18).
+au sein des commissions tripartites parmi les personnes proposées par les associations représentatives des employeurs et des travailleurs, pour autant que ces dernières aient fait usage de leur droit de faire des propositions (360b, al. 2, CO19).
 Art. 11
 
 Tâches des commissions tripartites
 
 1 Les commissions tripartites doivent au moins:
 
+15
+16
 17
 18
 19
 20
 
-6
+8
 
 a.
 
@@ -461,9 +607,23 @@ canton;
 c.
 
 observer le marché du travail et constater les abus au sens des art. 360a,
-al. 1, et 360b, al. 3, CO19 et de l’art. 1a de la loi fédérale du 28 septembre
-1956 permettant d’étendre le champ d’application de la convention collective de travail20;
+al. 1, et 360b, al. 3, CO20 et de l’art. 1a de la loi fédérale du 28 septembre
 
+RS 142.203
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5655).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5655).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5655).
+RS 220
+RS 220
+
+Travailleurs détachés. O
+
+823.201
+
+1956 permettant d’étendre le champ d’application de la convention collective de travail21;
 d.
 
 examiner les cas individuels et rechercher un accord avec l’employeur concerné, conformément à l’art. 360b, al. 3, CO;
@@ -491,15 +651,6 @@ i.
 
 examiner les possibilités d’abus ou d’infraction, tels les faux indépendants,
 les séjours inférieurs à trois mois, etc.;
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5655).
-RS 220
-RS 220
-RS 221.215.311
-
-Travailleurs détachés. O
-
-823.201
 
 j.
 
@@ -537,6 +688,16 @@ des commissions tripartites et des commissions paritaires concernées.
 
 Confédération-cantons ad hoc ou permanent.
 
+21
+
+RS 221.215.311
+
+9
+
+823.201
+
+Marché du travail et possibilité de travail
+
 Section 2
 
 Financement des commissions tripartites
@@ -562,12 +723,6 @@ tripartite fédérale.
 
 locaux, le personnel et le matériel nécessaires à son activité.
 
-7
-
-823.201
-
-Marché du travail et possibilité de travail
-
 Section 3
 
 Commission tripartite fédérale
@@ -582,17 +737,37 @@ la commission tripartite fédérale.
 2 La commission tripartite fédérale se compose de 18 membres, à savoir de six
 
 représentants des associations de travailleurs, de six représentants des associations
-d’employeurs ainsi que de trois représentants de la Confédération et de trois représentants des cantons.21
+d’employeurs ainsi que de trois représentants de la Confédération et de trois représentants des cantons.22
 3 La représentation de la Confédération est composée d’une personne de l’Office
 
-fédéral des migrations et de deux personnes de la Direction du travail du SECO.22
+fédéral des migrations et de deux personnes de la Direction du travail du SECO.23
 4 La commission tripartite fédérale est placée sous la présidence d’un membre de la
 
 Direction du travail du SECO La Direction en assure aussi le secrétariat. La commission se constitue elle-même. Elle édicte un règlement qui fixe les modalités de
 son organisation et notamment ses compétences, celles des sous-commissions, des
-membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)23.24
+membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)24.25
 
-Section 425
+22
+23
+24
+
+25
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5655).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5655).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5655).
+
+Travailleurs détachés. O
+
+Section 426
 
 Inspecteurs
 
@@ -600,17 +775,9 @@ Art. 16a
 
 Volume de l’activité d’inspection
 
+823.201
+
 Le volume de l’activité d’inspection visé à l’art. 7a de la loi est déterminé en fonction des éléments suivants:
-
-21
-22
-23
-
-24
-25
-
-8
-
 a.
 
 nombre de places de travail sur le marché du travail cantonal;
@@ -632,26 +799,10 @@ e.
 
 relations transfrontalières;
 
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5655).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5655).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5655).
-Introduite par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 965).
-
-Travailleurs détachés. O
-
-823.201
-
 f.
 
 collaboration mise en place entre le canton et les partenaires sociaux dans le
-but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360b, al. 3, CO26;
+but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360b, al. 3, CO27;
 
 g.
 
@@ -700,6 +851,7 @@ Tâches de l’inspection
 Les activités de l’inspection portent sur les tâches suivantes:
 
 26
+27
 
 a.
 
@@ -708,6 +860,16 @@ vérification des annonces reçues;
 b.
 
 transmission des annonces;
+
+Introduite par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+RS 220
+
+11
+
+823.201
+
+Marché du travail et possibilité de travail
 
 c.
 
@@ -737,14 +899,7 @@ h.
 
 préparation des décisions à l’intention des autorités compétentes.
 
-RS 220
-
-9
-
-823.201
 Art. 16d
-
-Marché du travail et possibilité de travail
 
 Financement de l’activité d’inspection
 
@@ -758,7 +913,7 @@ ne sont en revanche pas pris en compte.
 
 et les partenaires sociaux a été fixée.
 
-Section 527
+Section 528
 
 Nombre de contrôles
 
@@ -777,11 +932,23 @@ Art. 17
 1 L’autorité fédérale compétente au sens des art. 9, al. 3, et 14 de la loi est la Direc-
 
 tion du travail du Secrétariat d’Etat à l’économie.
+
+28
+
+12
+
+Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5655).
+
+Travailleurs détachés. O
+
+823.201
+
 2 L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution
 
-de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO28 est le
-DEFR.29
-Art. 17a30
+de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO29 est le
+DEFR.30
+Art. 17a31
 
 Liste des employeurs sanctionnés
 
@@ -797,35 +964,14 @@ b.
 interdiction temporaire d’offrir leurs services en Suisse.
 
 2 Les sanctions sont biffées de la liste cinq ans après leur prononcé.
-27
-28
-29
-
-30
-
-10
-
-Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5655).
-RS 220
-Nouvelle teneur selon le ch. II 86 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 965).
-
-Travailleurs détachés. O
 
 Chapitre 5
 Section 1
 
-823.201
-
 Dispositions finales
 Modification du droit en vigueur
 
-Art. 18
-…31
+Art. 1832
 
 Section 2
 
@@ -835,21 +981,31 @@ Art. 19
 1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er juin 2003.
 2 Les art. 1 à 9, 17 et 18 entrent en vigueur le 1er juin 2004.
 
-31
+29
+30
 
+31
+32
+
+RS 220
+Nouvelle teneur selon le ch. II 86 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4705).
+Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
 Les mod. peuvent être consultées au RO 2003 1380.
 
-11
+13
 
 823.201
 
 Marché du travail et possibilité de travail
 
-Annexe32
+Annexe33
 
-32
+33
 
-12
+14
 
-Abrogée par le ch. 11 de l’annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+Abrogée par le ch. 11 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
