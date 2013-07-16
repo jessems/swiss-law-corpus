@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2013-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130618/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130618-de-pdf-a.pdf"
+version: "2013-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130717/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130717-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.116.9
 
-vom 28. Juni 2006 (Stand am 18. Juni 2013)
+vom 28. Juni 2006 (Stand am 17. Juli 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -185,9 +185,10 @@ Finanzsanktionen richten
 
 4
 
-Ursprünglich: Anhang 1. In der AS nicht veröffentlicht (siehe AS 2013 255 2071). Der
-Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
-bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Ursprünglich: Anhang 1. In der AS nicht veröffentlicht (siehe AS 2013 255 2071 2447).
+Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003
+Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft >
+Sanktionen/Embargos eingesehen werden.
 
 Masnahmen gegenüber Belarus
 
@@ -196,9 +197,8 @@ Anhang 28
 
 8
 
-Aufgehoben durch Ziff. I 10 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, mit Wirkung seit 1. Febr. 2012 (AS 2013 255
-2074).
+Aufgehoben durch Ziff. I 10 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, mit Wirkung seit 1. Febr. 2012
+(AS 2013 255 2074).
 
 5
 
